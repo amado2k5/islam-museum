@@ -1,0 +1,1440 @@
+{
+ "course": "ASP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 493,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T01:51:25Z",
+  "chat_ended": "2026-12-13T02:10:53Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (97 findings): ChatGPT extracted the whole 493-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (54 findings, ids ASP512-R2-*): a further selective pass at our request over the later lessons. Model not shown in the interface. Instructions to take a verse's meaning from a published translation were removed, and AI-written Qur'an and hadith commentaries were replaced. Facts were confirmed on opened pages; page locators and published translation wording that could not be verified were softened or set as learner tasks. One finding was rejected: the lesson 5.1 prompt has no duplicate term.",
+  "review_file": "reviews/ASP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ASP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 2,
+   "high": 40,
+   "medium": 102,
+   "low": 7
+  },
+  "total": 151,
+  "by_decision": {
+   "fixed": 150,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ASP512-001",
+   "severity": "critical",
+   "location": "Spec; pp. 12–13, 16, 18, 20; module 10 summary, practice, objectives, r12, authentic brief and scope",
+   "summary": "Spec told learners to take or give verse meanings from published translations.",
+   "decision": "fixed",
+   "reason": "Course.yaml (10 summary, practice, objectives, brief, scope notes, r12) and lessons now cite verses by reference only, with no wording; 10.2 compares paratext and an invented sentence.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-002",
+   "severity": "high",
+   "location": "Spec; pp. 14–17; readings r1–r22, 1.4, 6–10",
+   "summary": "Many readings are library or purchase and comparisons cannot be done from supplied text.",
+   "decision": "fixed",
+   "reason": "Partial: scope notes and lessons give the fallback of comparing two of one's own drafts and mark public-domain works; no verified open edition list was built.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-003",
+   "severity": "medium",
+   "location": "Spec; pp. 18–20; final assessment and blueprint",
+   "summary": "Final blueprint gives O8 weight with no creation task.",
+   "decision": "fixed",
+   "reason": "Final description now says O8 is checked by a short bilingual unit with note and glossary line; portfolio is assessed separately.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-004",
+   "severity": "medium",
+   "location": "Spec; pp. 3–20; assessment and workshop allocations",
+   "summary": "Workload of workshops and portfolio not allowed for.",
+   "decision": "fixed",
+   "reason": "Portfolio brief and 1.4 now say drafting happens in workshops and the weekly half hour is inside the portfolio hours; partial (no extended/minimum path table).",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-005",
+   "severity": "low",
+   "location": "Spec; p. 17; terms madda, siyaq, sharh, mutarjim",
+   "summary": "Glossary definitions of madda, siyaq, sharh, turjuman were too narrow.",
+   "decision": "fixed",
+   "reason": "Glosses rewritten in course.yaml; 3.1 distinguishes jidhr and madda.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-006",
+   "severity": "medium",
+   "location": "1.1; pp. 23–24; Nord and c2",
+   "summary": "Nord's documentary and instrumental types were treated as local techniques.",
+   "decision": "fixed",
+   "reason": "Defined as functions of the whole translation; c2 item, summary and explanation rewritten.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-007",
+   "severity": "medium",
+   "location": "1.1; pp. 24–27; default reader and worked example",
+   "summary": "A reader without Arabic was said to check the Arabic.",
+   "decision": "fixed",
+   "reason": "1.1 now states the limited checking such a reader can do.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-008",
+   "severity": "high",
+   "location": "1.1; pp. 25–28; brief limit and q6 model",
+   "summary": "Brief lines told learners to take a published verse meaning and drop chain formulas.",
+   "decision": "fixed",
+   "reason": "References-only rule; transmission formulas are kept, benedictions have a declared rule.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-009",
+   "severity": "high",
+   "location": "1.2; pp. 31, 35–38; opening and q6",
+   "summary": "Opening said neither hadith rendering had made a slip.",
+   "decision": "fixed",
+   "reason": "B is now labelled a deliberately inadequate rendering; rubric and model count the narrowing as an error of sense.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-010",
+   "severity": "medium",
+   "location": "1.2; p. 35; worked example step 1",
+   "summary": "Said only the first noun has the article.",
+   "decision": "fixed",
+   "reason": "Both nouns identified as definite; nominal sentence and possible restrictive force noted without naming a commentator.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-011",
+   "severity": "medium",
+   "location": "1.2; pp. 34–37; source and models",
+   "summary": "Five objects of nasiha lacked a sourced gloss.",
+   "decision": "fixed",
+   "reason": "Added al-Khattabi's gloss as reported in Ibn Rajab (checked on Arabic Wikisource); partial: no page beyond the museum record's range.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-012",
+   "severity": "medium",
+   "location": "1.2; pp. 33–34; Venuti comparison table and cards",
+   "summary": "Venuti columns equated with close and free, plus unsupported universal negative.",
+   "decision": "fixed",
+   "reason": "Columns relabelled as loose analogies; universal negative removed.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-013",
+   "severity": "medium",
+   "location": "1.3; pp. 41, 44–45; four kinds, log item 3",
+   "summary": "Transliteration of ma ziltu uslihuha was wrong.",
+   "decision": "fixed",
+   "reason": "Corrected with feminine object pronoun throughout.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-014",
+   "severity": "high",
+   "location": "1.3; p. 45; worked example item 5",
+   "summary": "la-ma was analysed as lamma.",
+   "decision": "fixed",
+   "reason": "Corrected to la- of the answer plus negative ma.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-015",
+   "severity": "high",
+   "location": "1.3; pp. 43–48; source, q6 and q7",
+   "summary": "Diagnostic had no complete model.",
+   "decision": "fixed",
+   "reason": "Added a clause-aligned model table with guidance on alternatives; q6 model points to it.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-016",
+   "severity": "low",
+   "location": "1.3; pp. 42, 45–46; c2 and q3",
+   "summary": "Pronoun referent asked about a book, not the copy.",
+   "decision": "fixed",
+   "reason": "q3 now asks which copy and says why.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-017",
+   "severity": "medium",
+   "location": "1.4; pp. 50–56; choosing texts and q6",
+   "summary": "Portfolio comparison rule conflicted with the sample plan.",
+   "decision": "fixed",
+   "reason": "Two comparisons stated as enough; verse edition and provisional marking added; Sells removed for Imru' al-Qays.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-018",
+   "severity": "low",
+   "location": "1.4; p. 49; pre1 distractor explanation",
+   "summary": "Distractor claimed no publisher requires a brief.",
+   "decision": "fixed",
+   "reason": "Reworded to say the course requires one whatever a publisher may also ask.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-019",
+   "severity": "medium",
+   "location": "2.1; pp. 58–66; Gutas summary and cards",
+   "summary": "Scope of the Greek translation movement was overstated.",
+   "decision": "fixed",
+   "reason": "Attributed to Gutas's description of non-literary, non-historical secular Greek books (publisher page) in 2.1 and course.yaml.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-020",
+   "severity": "medium",
+   "location": "2.1; pp. 59–60, 64–66; House of Wisdom",
+   "summary": "Unnamed scholars supporting a larger House of Wisdom.",
+   "decision": "fixed",
+   "reason": "Popular picture now marked as an uncited claim to check; court library, gatherings and academy distinguished.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-021",
+   "severity": "medium",
+   "location": "2.1; pp. 61–62; technical vocabulary",
+   "summary": "Coinage and route of technical terms asserted without evidence.",
+   "decision": "fixed",
+   "reason": "Added caveats and pointed to the Glossarium Graeco-Arabicum; calque claim hedged.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-022",
+   "severity": "low",
+   "location": "2.1; pp. 63–65; 200-word summary and model",
+   "summary": "Model summaries shorter than labelled.",
+   "decision": "fixed",
+   "reason": "Both summaries expanded from lesson material to 170 and 155+ words and labelled accurately.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-023",
+   "severity": "high",
+   "location": "2.2; pp. 68–71; letter and source",
+   "summary": "Hunayn's story had no identified work and the source was a composite paraphrase.",
+   "decision": "fixed",
+   "reason": "Named On Demonstration and On Sects; replaced paraphrase with the Arabic quoted by Ibn Abi Usaybi'a; partial: letter's date and entry numbers left to the edition.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-024",
+   "severity": "medium",
+   "location": "2.2; p. 71; constructed model",
+   "summary": "Fictional scenario used real names without saying so.",
+   "decision": "fixed",
+   "reason": "Label now says the names are used only illustratively.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-025",
+   "severity": "high",
+   "location": "2.2; pp. 70–74; Arabic reading objective and q6–7",
+   "summary": "Lesson had no Arabic of the epistle to read.",
+   "decision": "fixed",
+   "reason": "Added a real Arabic passage with parsing questions and answers.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-026",
+   "severity": "high",
+   "location": "2.3; pp. 76–82; al-Jahiz author context",
+   "summary": "al-Jahiz's Mu'tazili affiliation omitted.",
+   "decision": "fixed",
+   "reason": "Stated as a school outside the Sunni theological traditions, without reading it into his translation remarks.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-027",
+   "severity": "medium",
+   "location": "2.3; pp. 76–82; conditions and source",
+   "summary": "No pages and religious-text caveat dropped.",
+   "decision": "fixed",
+   "reason": "Restored the religion caveat from the quoted Arabic; cited pp. 75-79 as given by one study; poetry pages not given (partial).",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-028",
+   "severity": "medium",
+   "location": "2.3; pp. 78–79; checklist and worked example",
+   "summary": "English competence depended on an outside reader.",
+   "decision": "fixed",
+   "reason": "Added a self-check procedure needing no second person.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-029",
+   "severity": "medium",
+   "location": "2.4; pp. 84–85; al-Safadi and c1",
+   "summary": "Claimed Greek words stayed in Greek letters.",
+   "decision": "fixed",
+   "reason": "Changed to their Greek form; partial: no edition cited for al-Safadi.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-030",
+   "severity": "medium",
+   "location": "2.4; pp. 84–92; Gutas's three criticisms and Burnett",
+   "summary": "Gutas's three criticisms and Burnett's claim not traceable.",
+   "decision": "fixed",
+   "reason": "Reasons now presented as the course's own, to be checked against Gutas; Burnett restated from the article abstract.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-031",
+   "severity": "medium",
+   "location": "2.4; p. 87; Arabic-Latin etymologies",
+   "summary": "Latin sinus explained as a translator's misreading.",
+   "decision": "fixed",
+   "reason": "Replaced with the Sanskrit, Arabic jayb, Latin sequence.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-032",
+   "severity": "medium",
+   "location": "3.1; pp. 94–96; root definition and Kitab al-Ayn",
+   "summary": "Root described as two to four consonants against later five.",
+   "decision": "fixed",
+   "reason": "Verb roots, five-radical nouns and weak roots distinguished, with qala worked example.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-033",
+   "severity": "high",
+   "location": "3.1; pp. 99–100; kitab worked example step 2",
+   "summary": "kitab said to contain only radicals.",
+   "decision": "fixed",
+   "reason": "alif identified as pattern letter of fi'al.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-034",
+   "severity": "medium",
+   "location": "3.1; pp. 95–102; dictionary history",
+   "summary": "Dictionary arrangement overgeneralised.",
+   "decision": "fixed",
+   "reason": "Added weak-letter treatment and the first-letter systems of Asas and Maqayis. Maqayis letter order confirmed on the Univ. of Bejaia lecture (elearning.univ-bejaia.dz/mod/resource/view.php?id=506312).",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-035",
+   "severity": "medium",
+   "location": "3.1; pp. 97–102; proof by reports",
+   "summary": "A report clause was said to show first-period language.",
+   "decision": "fixed",
+   "reason": "Now evidence adduced by a lexicographer, with date, wording and authenticity separated.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-036",
+   "severity": "high",
+   "location": "3.2; pp. 103–111; Lane coverage and cards",
+   "summary": "Said Lane ends before the alphabet does.",
+   "decision": "fixed",
+   "reason": "Corrected (parts 6-8 edited by Lane-Poole; Book II never published; Wellcome).",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-037",
+   "severity": "medium",
+   "location": "3.2; pp. 105–109; authorities and c1",
+   "summary": "Dictionary signs treated as independent attestation.",
+   "decision": "fixed",
+   "reason": "Now says works copy one another; key of signs and oldest-source rule added; c1 changed.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-038",
+   "severity": "high",
+   "location": "3.2; pp. 107–109; source and q6",
+   "summary": "Lane lesson had no real signs or entry.",
+   "decision": "fixed",
+   "reason": "Added sign key verified from Lane's table and a task on a real entry online; partial: no transcribed entry.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-039",
+   "severity": "medium",
+   "location": "3.2; pp. 103–111; coverage of technical words",
+   "summary": "Lane said to omit technical vocabulary altogether.",
+   "decision": "fixed",
+   "reason": "Now selective coverage.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-040",
+   "severity": "medium",
+   "location": "3.3; pp. 115–117; ten words table",
+   "summary": "jami' and jami'a used as a same-form change.",
+   "decision": "fixed",
+   "reason": "Labelled a false friend of form; other classical senses said to survive.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-041",
+   "severity": "medium",
+   "location": "3.3; pp. 116–117; constructed source",
+   "summary": "Grammar of wa-ma'ahum kitab wrong.",
+   "decision": "fixed",
+   "reason": "Fronted predicate and delayed nominative subject explained.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-042",
+   "severity": "medium",
+   "location": "3.3; pp. 114–117; period ladder and c3",
+   "summary": "Period ladder put late references first.",
+   "decision": "fixed",
+   "reason": "Date of evidence separated from date of compilation; author's definitions first.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-043",
+   "severity": "medium",
+   "location": "3.4; pp. 122–130; administrative anecdote",
+   "summary": "sahib al-barid and 'amil rendered vaguely.",
+   "decision": "fixed",
+   "reason": "Now chief of post and intelligence service, and revenue official.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-044",
+   "severity": "medium",
+   "location": "4.1; pp. 131–140; source and clause count",
+   "summary": "Doctor 'came at once', wrong final doer and sentence count.",
+   "decision": "fixed",
+   "reason": "Corrected to 'who came', pain as subject, five sentences.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-045",
+   "severity": "high",
+   "location": "4.2; pp. 141–151; source and worked explanation",
+   "summary": "yadrusu transliterated as teach.",
+   "decision": "fixed",
+   "reason": "Vocalised yudarrisu throughout.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-046",
+   "severity": "low",
+   "location": "4.2; source and notes on emphasis",
+   "summary": "'burst into tears' called equally faithful.",
+   "decision": "fixed",
+   "reason": "Now a contextual alternative that shifts emphasis.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-047",
+   "severity": "medium",
+   "location": "4.3; pp. 152–162; intentions hadith",
+   "summary": "Intentions hadith lacked numbers and named commentator.",
+   "decision": "fixed",
+   "reason": "Added al-Bukhari 1 and Muslim 1907 and variant note; Ibn Rajab's report of the implied word quoted from the text.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-048",
+   "severity": "medium",
+   "location": "4.4; pp. 163–173; fabricated Basra fire in AH 230",
+   "summary": "Only an invented chronicle paragraph.",
+   "decision": "fixed",
+   "reason": "Partial: added a task on a real paragraph with edition, volume and page; no real Arabic supplied.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-049",
+   "severity": "medium",
+   "location": "5.1; pp. 174–184; legal/hadith terms and policy",
+   "summary": "Opening example blurred author's grading with the translator's.",
+   "decision": "fixed",
+   "reason": "Labelled invented; the judgement is the author's.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-050",
+   "severity": "medium",
+   "location": "5.2; pp. 185–194; definitions and model glossary",
+   "summary": "Glossary paraphrases without exact wording.",
+   "decision": "fixed",
+   "reason": "Added al-Jurjani's Arabic entries (digital transcriptions) with translation; partial: printed pages and al-Tahanawi not verified.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-051",
+   "severity": "medium",
+   "location": "5.3; pp. 195–205; dates section",
+   "summary": "656 AH said to run January to December 1258.",
+   "decision": "fixed",
+   "reason": "Julian and Gregorian ranges given; rough formula labelled an estimate.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-052",
+   "severity": "medium",
+   "location": "5.3; transliteration exercise and guide",
+   "summary": "Plain-convention key did not show IJMES or ALA-LC.",
+   "decision": "fixed",
+   "reason": "Said so and linked the IJMES guide and ALA-LC table; partial: no fully diacritical key (no macrons in course text).",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-053",
+   "severity": "medium",
+   "location": "5.4; pp. 206–215; four constructed disciplinary sentences",
+   "summary": "Constructed analogy sentence could be read as a rule.",
+   "decision": "fixed",
+   "reason": "Sentence 1 labelled constructed with no ruling following; partial: no school-specific statement added.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-054",
+   "severity": "high",
+   "location": "6.1; pp. 216–225; biographical workshop",
+   "summary": "No real bilingual biographical entry compared.",
+   "decision": "fixed",
+   "reason": "Partial: invented status and composed second version made explicit; real comparison remains the learner's task.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-055",
+   "severity": "medium",
+   "location": "6.2; pp. 226–235; annal and chain workshop",
+   "summary": "Chain workshop used only a constructed report.",
+   "decision": "fixed",
+   "reason": "Added al-Bukhari no. 1 with chain map, grading nothing.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-056",
+   "severity": "high",
+   "location": "6.3; pp. 236–245; source and model",
+   "summary": "aghfal and travel idiom mistranslated.",
+   "decision": "fixed",
+   "reason": "Now people of no distinction and natural idiom; lexicon note hedged.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-057",
+   "severity": "medium",
+   "location": "6.3; terms and comparative exercise",
+   "summary": "'Umran narrowed to settled life.",
+   "decision": "fixed",
+   "reason": "Now human social organisation, nomadic and sedentary.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-058",
+   "severity": "medium",
+   "location": "6.4; pp. 246–255; q7 model and portfolio",
+   "summary": "Error log model had labels only.",
+   "decision": "fixed",
+   "reason": "Model now has six rows with before, after and kind.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-059",
+   "severity": "high",
+   "location": "7.1; pp. 256–266; constructed legal primer",
+   "summary": "Invented fiqh primer with unattributed rules.",
+   "decision": "fixed",
+   "reason": "Replaced by invented reading-room house rules, stated to be no legal text; layers and formulas kept.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-060",
+   "severity": "high",
+   "location": "7.2; pp. 267–276; Risala comparison",
+   "summary": "Risala comparison never demonstrated.",
+   "decision": "fixed",
+   "reason": "Partial: added a real-comparison task; no Khadduri or Lowry wording or locators verified.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-061",
+   "severity": "high",
+   "location": "7.2; pp. 267–276; scope rule",
+   "summary": "Told learners to give a verse meaning from Abdel Haleem.",
+   "decision": "fixed",
+   "reason": "References only.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-062",
+   "severity": "high",
+   "location": "7.3; pp. 277–286; constructed kalam argument",
+   "summary": "Invented theological argument on the world's origination.",
+   "decision": "fixed",
+   "reason": "Replaced by a neutral exchange on a garment's whiteness.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-063",
+   "severity": "medium",
+   "location": "7.3; term table and q3",
+   "summary": "wajib keyed by discipline only.",
+   "decision": "fixed",
+   "reason": "Contextual contrast added, c3 and summary changed.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-064",
+   "severity": "high",
+   "location": "7.4; pp. 287–296; taʾwil, iman, bidʿa and model",
+   "summary": "Positions on ta'wil, iman, bid'a unattributed and flattened.",
+   "decision": "fixed",
+   "reason": "Named al-Bukhari, al-Tahawi, al-Shafi'i via al-Bayhaqi, Ibn Taymiyya; tafwid of modality and meaning separated; partial: no page locators and Ash'ari authors unnamed. al-Tahawi's wording confirmed on Arabic Wikisource; the modality/meaning distinction confirmed on islamqa.info/ar/answers/138920 (Athari self-description).",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-065",
+   "severity": "medium",
+   "location": "7.4; seminar objective and model",
+   "summary": "Fairness test unverifiable.",
+   "decision": "fixed",
+   "reason": "Replaced by a five-question evidence check; course.yaml objective updated.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-066",
+   "severity": "high",
+   "location": "8.1; pp. 297–305; al-Jahiz anecdote",
+   "summary": "Anecdote invented, Serjeant comparison impossible.",
+   "decision": "fixed",
+   "reason": "Partial: invented model labelled warm-up; real anecdote and Serjeant comparison set as a task.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-067",
+   "severity": "medium",
+   "location": "8.2; pp. 306–314; rhymed prose model",
+   "summary": "nazaltu al-madina rendered 'came down into'.",
+   "decision": "fixed",
+   "reason": "Now 'arrived', with a note.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-068",
+   "severity": "high",
+   "location": "8.3; pp. 315–323; Cooperson seminar",
+   "summary": "No actual Cooperson comparison.",
+   "decision": "fixed",
+   "reason": "Partial: publisher's description added, English-only noted, free Chenery and Steingass route given; no real assembly compared.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-069",
+   "severity": "medium",
+   "location": "8.4; pp. 324–332; two-way maqama workshop",
+   "summary": "Twelve-line task had only a six-clause model.",
+   "decision": "fixed",
+   "reason": "Labelled a scaffold with criteria for the real twelve lines; partial.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-070",
+   "severity": "high",
+   "location": "9.1–9.4; pp. 333–370; reading list and default poem; also 11.4",
+   "summary": "Sells does not contain Imru' al-Qays's ode.",
+   "decision": "fixed",
+   "reason": "Verified on the publisher page; removed as comparison for that ode in 9, 11 and 12 and course.yaml r7.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-071",
+   "severity": "medium",
+   "location": "9.2; pp. 343–351; ten-line table, line 1",
+   "summary": "Line 1 punctuation and place names.",
+   "decision": "fixed",
+   "reason": "Retranslated with al-Zawzani's gloss of siqt al-liwa and the continuing list.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-072",
+   "severity": "medium",
+   "location": "9.2; ten-line table, line 2",
+   "summary": "Line 2 obscure.",
+   "decision": "fixed",
+   "reason": "Readable rendering and al-Zawzani's three construals added.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-073",
+   "severity": "high",
+   "location": "9.2; ten-line table, lines 5–6; 9.3",
+   "summary": "Lines 5 and 6 mistranslated.",
+   "decision": "fixed",
+   "reason": "'stopped beside me' and 'a tear shed', with note on inna.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-074",
+   "severity": "medium",
+   "location": "9.2; ten-line table, lines 8–9; 9.4 notes",
+   "summary": "Lines 8 and 9 tense and sword-belt.",
+   "decision": "fixed",
+   "reason": "'breeze that has come' and sword strap.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-075",
+   "severity": "medium",
+   "location": "9.3; pp. 352–360; literary version and ledger",
+   "summary": "Literary version's five-stress claim not met and simile dropped.",
+   "decision": "fixed",
+   "reason": "Relabelled free verse; simile restored; ledger rewritten.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-076",
+   "severity": "medium",
+   "location": "9.4; pp. 361–370; six model notes and q6",
+   "summary": "Notes lacked commentator locators.",
+   "decision": "fixed",
+   "reason": "Partial: notes now rest on al-Zawzani's glosses by line; colocynth explanation corrected.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-077",
+   "severity": "high",
+   "location": "10.1; pp. 371–381; policy steps and q6",
+   "summary": "10.1 policy allowed published verse meaning.",
+   "decision": "fixed",
+   "reason": "Rewritten to references only.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-078",
+   "severity": "high",
+   "location": "10.1; al-Shatibi's two meanings and modern debate table",
+   "summary": "al-Shatibi not pinpointed and modern positions unnamed.",
+   "decision": "fixed",
+   "reason": "Added vol. 2 p. 105 and his two terms, and al-Maraghi and Muhammad Shakir from Pickthall's account; partial: the three positions stay general. al-Shatibi's two terms confirmed on the islamweb.net page of al-Muwafaqat vol. 2.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-079",
+   "severity": "high",
+   "location": "10.2; pp. 382–391; grid and tasks",
+   "summary": "Verse-word comparison of sura 103.",
+   "decision": "fixed",
+   "reason": "10.2 rewritten: paratext comparison of published books and an invented sentence; no verse wording or grid on verses.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-080",
+   "severity": "medium",
+   "location": "10.2; three problems, loss noun",
+   "summary": "Unnamed commentators on the loss noun.",
+   "decision": "fixed",
+   "reason": "The whole verse-level discussion was removed.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-081",
+   "severity": "critical",
+   "location": "10.3; pp. 392–402; constructed tafsir source",
+   "summary": "AI-composed tafsir of 103:2-3.",
+   "decision": "fixed",
+   "reason": "Removed; replaced by al-Zarkashi's definition and a commentary on an invented non-scriptural maxim.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-082",
+   "severity": "high",
+   "location": "10.3; same source, reading and indefiniteness",
+   "summary": "Unattributed variant reading and interpretation.",
+   "decision": "fixed",
+   "reason": "Removed with the constructed tafsir.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-083",
+   "severity": "high",
+   "location": "10.4; pp. 403–412; hadith commentary source",
+   "summary": "Invented hadith commentary.",
+   "decision": "fixed",
+   "reason": "Replaced by quoted sentences of al-Nawawi and Ibn Rajab.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-084",
+   "severity": "high",
+   "location": "10.4; hadith source and chain task",
+   "summary": "Chain exercise lacked a full chain.",
+   "decision": "fixed",
+   "reason": "al-Bukhari no. 1 given with full chain and matn, not merged with the Forty.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-085",
+   "severity": "medium",
+   "location": "11.1; pp. 413–422; bilingual edition layout",
+   "summary": "Facing pages without narrow-screen alternative.",
+   "decision": "fixed",
+   "reason": "Stacked unit template with language and direction added.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-086",
+   "severity": "medium",
+   "location": "11.2; pp. 423–431; constructed chronicle notes",
+   "summary": "No real textual note demonstrated.",
+   "decision": "fixed",
+   "reason": "Added a real two-reading note from two digital texts of Hunayn's account; partial: printed editions not checked.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-087",
+   "severity": "medium",
+   "location": "11.3; pp. 432–441; q7 model",
+   "summary": "Change log model omitted before and after.",
+   "decision": "fixed",
+   "reason": "Full rows with category tally.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-088",
+   "severity": "medium",
+   "location": "11.4; pp. 442–452; rights table and text",
+   "summary": "Copyright table too categorical.",
+   "decision": "fixed",
+   "reason": "Conditional wording with term, jurisdiction and Berne minimum.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-089",
+   "severity": "medium",
+   "location": "11.4; paragraph on facing-page Arabic",
+   "summary": "Transcription offered as a rights basis.",
+   "decision": "fixed",
+   "reason": "Lawful basis required; Berne Article 10 quotation limit noted.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-090",
+   "severity": "high",
+   "location": "12.1; pp. 453–463; inventory and c1",
+   "summary": "Assembly repeated the published-meaning rule.",
+   "decision": "fixed",
+   "reason": "References only, stated as forbidden, with an audit step.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-091",
+   "severity": "medium",
+   "location": "12.1; inventory word count",
+   "summary": "Word-count arithmetic misleading.",
+   "decision": "fixed",
+   "reason": "Prose words and verse lines stated separately.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-092",
+   "severity": "low",
+   "location": "12.2; pp. 464–472; worked audit date",
+   "summary": "220 AH given as 'about 835'.",
+   "decision": "fixed",
+   "reason": "835 CE tabular with convention.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-093",
+   "severity": "medium",
+   "location": "12.2; source and corrected translation",
+   "summary": "Fault counts not transparent.",
+   "decision": "fixed",
+   "reason": "One-to-one audit table added.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-094",
+   "severity": "medium",
+   "location": "12.3; pp. 473–482; model decision",
+   "summary": "Commentary model had a placeholder instead of a comparison.",
+   "decision": "fixed",
+   "reason": "Placeholder removed and the requirements of a real compared decision stated; partial: no real published wording supplied.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-095",
+   "severity": "low",
+   "location": "12.3; model closing statement",
+   "summary": "Closing statement said portfolio shows no proficiency.",
+   "decision": "fixed",
+   "reason": "Now shows practised skills, not professional competence or credential.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-096",
+   "severity": "high",
+   "location": "12.4; pp. 483–493; retrieval sheet source",
+   "summary": "Retrieval sheet lacked the planted errors.",
+   "decision": "fixed",
+   "reason": "Both errors now appear in the before-checking text.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-097",
+   "severity": "medium",
+   "location": "12.4; review and reference cards",
+   "summary": "No separate unseen self-assessment set.",
+   "decision": "fixed",
+   "reason": "Added a set on al-Zawzani's gloss with model and checklist; partial: no published comparison pair.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-001",
+   "severity": "medium",
+   "location": "3.3 (pp. 112–121), context and period; ten-word table, q3",
+   "summary": "Root evidence used for the noun thaqafa.",
+   "decision": "fixed",
+   "reason": "Table and q3 now require a dated quotation of the noun; partial: no quotation supplied.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 116–117, constructed chronicle and its explanation",
+   "summary": "Chronicle dated only to a dynasty.",
+   "decision": "fixed",
+   "reason": "Stipulated Basra, 240s AH, as an exercise date.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-003",
+   "severity": "medium",
+   "location": "3.3, q6 model and word-file reference",
+   "summary": "Model did not separate classical and modern evidence.",
+   "decision": "fixed",
+   "reason": "Lane for caravan, Wehr for car, unconsulted marked.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-004",
+   "severity": "medium",
+   "location": "3.4, pp. 122–130, twenty-word table; q6",
+   "summary": "wali and waliyy confused.",
+   "decision": "fixed",
+   "reason": "Vocalised and distinguished.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-005",
+   "severity": "medium",
+   "location": "3.4, twenty-word table and source",
+   "summary": "bayna yadayhi assigned one root.",
+   "decision": "fixed",
+   "reason": "b-y-n and y-d-y listed.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-006",
+   "severity": "high",
+   "location": "3.4, q6 model",
+   "summary": "q6 model incomplete.",
+   "decision": "fixed",
+   "reason": "Five complete entries, within 200 words.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-007",
+   "severity": "medium",
+   "location": "3.4, q7 model",
+   "summary": "q7 dropped qala and assigned responsibility.",
+   "decision": "fixed",
+   "reason": "Both corrected.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-008",
+   "severity": "medium",
+   "location": "3.4, twenty-word table, diwan and amil",
+   "summary": "Old senses of diwan and 'amil labelled modern.",
+   "decision": "fixed",
+   "reason": "Relabelled as old but unsuited here.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-009",
+   "severity": "medium",
+   "location": "3.4, worked example, qirtas entry",
+   "summary": "qirtas entry lacked second reference and change condition.",
+   "decision": "fixed",
+   "reason": "Added.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-010",
+   "severity": "medium",
+   "location": "4.1 (pp. 131–140), q6 model",
+   "summary": "Five sentences against three or four.",
+   "decision": "fixed",
+   "reason": "Four-sentence model; 'so' marked as mechanical gloss.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-011",
+   "severity": "medium",
+   "location": "4.2 (pp. 141–151), classification item and q7 model",
+   "summary": "sallama taslaman wrong.",
+   "decision": "fixed",
+   "reason": "tasliman, vocalised.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-012",
+   "severity": "medium",
+   "location": "4.3 (pp. 152–162), q6 model, item 1",
+   "summary": "Fronting treated as always restrictive.",
+   "decision": "fixed",
+   "reason": "Qualified in model and rubric.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-013",
+   "severity": "medium",
+   "location": "4.4 (pp. 163–173), constructed fire paragraph, middle version",
+   "summary": "'goods' and 'long after' added.",
+   "decision": "fixed",
+   "reason": "'property' and 'after'.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-014",
+   "severity": "medium",
+   "location": "4.4, q6 free version and rubric",
+   "summary": "Free version added a letter carried by the doctor.",
+   "decision": "fixed",
+   "reason": "Actions kept separate and object restored.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-015",
+   "severity": "medium",
+   "location": "5.1 (pp. 174–184), q6 model",
+   "summary": "Claimed duplicate 'ulama' in a twelve-term list.",
+   "decision": "rejected",
+   "reason": "The prompt lists twelve distinct terms (ijma', qiyas, 'aql, ruh, tasawwuf, dhikr, waqf, jizya, hisba, 'ulama', muhtasib, amir), each once; only the missing apostrophe in the model was normalised.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-016",
+   "severity": "medium",
+   "location": "5.1, q6 model; hisba and muhtasib",
+   "summary": "hisba and muhtasib both called offices.",
+   "decision": "fixed",
+   "reason": "Function and official distinguished.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-017",
+   "severity": "medium",
+   "location": "5.2 (pp. 185–194), Read the source; ijtihad",
+   "summary": "ijtihad paraphrase conflated.",
+   "decision": "fixed",
+   "reason": "Replaced with al-Jurjani's Arabic including jurist and second formulation.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-018",
+   "severity": "medium",
+   "location": "5.2, Read the source; taqlid",
+   "summary": "taqlid entry abridged.",
+   "decision": "fixed",
+   "reason": "Both formulations and the collar image given.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-019",
+   "severity": "medium",
+   "location": "5.3 (pp. 195–205), Read the source, al-Bukhari’s name",
+   "summary": "Bukhari's name called full.",
+   "decision": "fixed",
+   "reason": "Called a common form; Bardizbah noted from the museum record.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-020",
+   "severity": "high",
+   "location": "5.4 (pp. 206–215), Read the source, sentence 2",
+   "summary": "Sentence 2 is al-Jurjani's definition.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Ta'rifat, confirmed on two transcriptions.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-021",
+   "severity": "medium",
+   "location": "6.1 (pp. 216–225), constructed entry, model verse",
+   "summary": "Verse run inline.",
+   "decision": "fixed",
+   "reason": "Set on separate lines and labelled unmetrical.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-022",
+   "severity": "medium",
+   "location": "6.1, constructed entry, career and works",
+   "summary": "lahu rendered 'he left'.",
+   "decision": "fixed",
+   "reason": "'He had'.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-023",
+   "severity": "medium",
+   "location": "6.2, q7 model",
+   "summary": "Rubric and model disagreed on second qala.",
+   "decision": "fixed",
+   "reason": "Both read it as the uncle's.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-024",
+   "severity": "medium",
+   "location": "6.3 (pp. 236–245), opening Muqaddima source",
+   "summary": "Excerpt ending unmarked.",
+   "decision": "fixed",
+   "reason": "[...] added with note; partial: no edition page.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-025",
+   "severity": "medium",
+   "location": "6.4 (pp. 246–255), faulty source entry and revision",
+   "summary": "No length and continuity check.",
+   "decision": "fixed",
+   "reason": "Partial: check procedure added; no real portfolio piece shown.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-026",
+   "severity": "high",
+   "location": "7.1 (pp. 256–266), Read the source, ownership/agency example",
+   "summary": "Ownership and agency confused.",
+   "decision": "fixed",
+   "reason": "The sales rule was removed with the invented primer.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-027",
+   "severity": "high",
+   "location": "7.1, q6 constructed line on eating in public",
+   "summary": "Anonymous ruling on eating in public.",
+   "decision": "fixed",
+   "reason": "Replaced with an invented rule about a borrowed book.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-028",
+   "severity": "medium",
+   "location": "7.2 (pp. 267–276), q6 model comparison of bayan",
+   "summary": "One occurrence said to show consistency.",
+   "decision": "fixed",
+   "reason": "Model and rubric corrected.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-029",
+   "severity": "medium",
+   "location": "7.3 (pp. 277–286), q6 model",
+   "summary": "Objections not on own lines.",
+   "decision": "fixed",
+   "reason": "Labelled, separated blocks.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-030",
+   "severity": "high",
+   "location": "7.3, q6 constructed theological exercise",
+   "summary": "Second invented theological argument.",
+   "decision": "fixed",
+   "reason": "Replaced with a colour exercise.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-031",
+   "severity": "medium",
+   "location": "8.1 (pp. 297–305), Read the source, punchline",
+   "summary": "Punchline unnatural.",
+   "decision": "fixed",
+   "reason": "'enjoy my company, not to eat his fill'.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-032",
+   "severity": "medium",
+   "location": "8.2 (pp. 306–314), source, final clause",
+   "summary": "Unsupported 'for'.",
+   "decision": "fixed",
+   "reason": "'I recognised him; he used to sell'.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-033",
+   "severity": "medium",
+   "location": "8.3 (pp. 315–323), source version X and q7 model",
+   "summary": "Version X not audited.",
+   "decision": "fixed",
+   "reason": "X's choices audited, including ajr.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-034",
+   "severity": "medium",
+   "location": "8.4 (pp. 324–332), worked example, steps 7–8",
+   "summary": "Ledger total wrong.",
+   "decision": "fixed",
+   "reason": "Six entries counted explicitly.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-035",
+   "severity": "medium",
+   "location": "8.4, worked example, rhymed version, ledger",
+   "summary": "Refusal turned into emotion.",
+   "decision": "fixed",
+   "reason": "Added as a shift in ledger and totals.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-036",
+   "severity": "medium",
+   "location": "9.1, metre section, tawil",
+   "summary": "Two feet transliterated identically.",
+   "decision": "fixed",
+   "reason": "Vocalised Arabic and distinct spellings.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-037",
+   "severity": "medium",
+   "location": "9.2 (pp. 343–351), q6 transliteration and model",
+   "summary": "Model claimed no additions.",
+   "decision": "fixed",
+   "reason": "Shifts stated; recension reading given.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-038",
+   "severity": "medium",
+   "location": "9.2, Read the source, line 3",
+   "summary": "qi'an rendered hollows.",
+   "decision": "fixed",
+   "reason": "Level flats, following al-Zawzani.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-039",
+   "severity": "medium",
+   "location": "9.3 (pp. 352–360), source lines 4–6, line 4",
+   "summary": "tahammalu rendered loaded up.",
+   "decision": "fixed",
+   "reason": "'struck camp and departed' in 9.2 and 9.3.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-040",
+   "severity": "medium",
+   "location": "9.4 (pp. 361–370), q6 model note on line 9",
+   "summary": "Note added chest and weapon.",
+   "decision": "fixed",
+   "reason": "Strap only.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-041",
+   "severity": "medium",
+   "location": "10.2 (pp. 382–391), Sources, Yusuf Ali; subsequent date labels",
+   "summary": "Yusuf Ali edition mislabelled.",
+   "decision": "fixed",
+   "reason": "Parts from 1934, complete 1938, later revisions. Serial issue 1934 to 1937 confirmed on dawn.com/news/1976701.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-042",
+   "severity": "high",
+   "location": "10.2, Read the source, quran: 103:1–3 and note",
+   "summary": "10.2 source rendered Pickthall via quran marker.",
+   "decision": "fixed",
+   "reason": "Marker removed; invented sentence used.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-043",
+   "severity": "high",
+   "location": "10.3 (pp. 392–402), q6 Arabic exercise, answer and rubric",
+   "summary": "Constructed exercise on 103:1.",
+   "decision": "fixed",
+   "reason": "Replaced with an invented maxim.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-044",
+   "severity": "high",
+   "location": "10.3, sources and teaching paragraph comparing al-Tabari and al-Zamakhshari",
+   "summary": "al-Zamakhshari's theology unlabelled.",
+   "decision": "fixed",
+   "reason": "Mu'tazili theology and Hanafi law stated.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-045",
+   "severity": "high",
+   "location": "10.4 (pp. 403–412), q6 constructed commentary and answer",
+   "summary": "Second invented hadith commentary.",
+   "decision": "fixed",
+   "reason": "Replaced with Ibn Rajab's own sentence.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-046",
+   "severity": "medium",
+   "location": "11.1 (pp. 413–422) and 12.1 (pp. 453–463), Sources, [lal]",
+   "summary": "LAL dated from 2008.",
+   "decision": "fixed",
+   "reason": "Date removed (founding year could not be verified).",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-047",
+   "severity": "medium",
+   "location": "11.1, LAL discussion; 12.1 source description",
+   "summary": "LAL described as all facing-page.",
+   "decision": "fixed",
+   "reason": "Parallel-text and English-only formats stated.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-048",
+   "severity": "medium",
+   "location": "11.2 (pp. 423–431), q7 model notes 3 and 5",
+   "summary": "Institution notes without sources.",
+   "decision": "fixed",
+   "reason": "Model notes now claim only what the passage says.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-049",
+   "severity": "medium",
+   "location": "11.3, terms file and revised English date 120/737–8",
+   "summary": "737-8 given without calendar.",
+   "decision": "fixed",
+   "reason": "Julian convention stated, with the Gregorian alternative.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-050",
+   "severity": "medium",
+   "location": "11.3, revised English following change log",
+   "summary": "Present tense 'He has a book'.",
+   "decision": "fixed",
+   "reason": "'He had a book' in model, log and 11.1.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-051",
+   "severity": "medium",
+   "location": "11.4 (pp. 442–452), q7 model and rubric",
+   "summary": "q7 model short and without rights basis.",
+   "decision": "fixed",
+   "reason": "Expanded with a rights statement.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-052",
+   "severity": "medium",
+   "location": "12.1 (pp. 453–463), q7 model, Arabic vowelled edition",
+   "summary": "Vowels not attributed.",
+   "decision": "fixed",
+   "reason": "Note on whose vowels and changes; rubric added.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-053",
+   "severity": "medium",
+   "location": "12.3 (pp. 473–482), q7 model commentary",
+   "summary": "Connective unnamed.",
+   "decision": "fixed",
+   "reason": "Invented Arabic exchange with fa-, no causation added.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  },
+  {
+   "id": "ASP512-R2-054",
+   "severity": "medium",
+   "location": "12.4 (pp. 483–493), q7 model retrieval sheet",
+   "summary": "Model sheet short.",
+   "decision": "fixed",
+   "reason": "Expanded with titles and years.",
+   "commit": "ee1807dfb2b23d8fe0b80be48eb4b7cd82783f58"
+  }
+ ],
+ "data_side_issues": [
+  "passage/arbaun-07: content/en prose is a machine translation reading 'Forty nuclear' and 'built on it in doors [[concept/nasiha|Advice]]' (garbled English; not used by the course wording)"
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "04-01",
+   "04-02",
+   "04-03",
+   "05-02",
+   "06-02",
+   "06-03",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-04",
+   "12-01",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

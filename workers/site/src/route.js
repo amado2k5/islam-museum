@@ -25,6 +25,11 @@ export function resolve(pathname) {
     return { type: "r2", key: pathname.endsWith("/") ? pathname.slice(1) + "index.html" : pathname.slice(1) };
   }
   if (!isLangPath(pathname)) return { type: "assets" };
+  // Legacy year URLs (/en/time-browser/-1000/) from the retired year route:
+  // search engines still crawl thousands of them (GSC 404 report, Dec 2026).
+  // Send them to the Timeline Explorer front page in the same language.
+  const legacyYear = pathname.match(/^\/(ar|en|ur|fr|es|tr|id)\/time-browser\/-?\d{1,4}\/?$/);
+  if (legacyYear) return { type: "redirect", location: `/${legacyYear[1]}/time-browser/` };
   if (pathname === "/ar" || pathname === "/en" || pathname === "/ur" || pathname === "/fr" || pathname === "/es" || pathname === "/tr" || pathname === "/id") {
     return { type: "redirect", location: `${pathname}/` };
   }

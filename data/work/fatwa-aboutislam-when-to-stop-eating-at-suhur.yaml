@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-when-to-stop-eating-at-suhur
+class: work
+kind: fatwa
+label: { ar: "وقت الإمساك عن السحور", en: "When to stop eating at suhur", ur: "سحری میں کھانا بند کرنے کا وقت", fr: "Quand cesser de manger au suhur", es: "Cuándo dejar de comer en el suhur", tr: "Sahurda yemeğin ne zaman kesileceği", id: "Kapan berhenti makan sahur" }
+summary:
+  ar: "سؤال عن وقت الإمساك قبل الفجر ووقت الإفطار، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 18 فبراير 2026، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 1 مارس 2025، وهو أقدم تاريخ فيُعتمد هنا؛ وتذكر الصفحة أن الجواب نُشر أول مرة قبل ذلك."
+  en: "A question about when eating must stop before dawn and when the fast may be broken, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page shows 18 February 2026, but its metadata records first publication on 1 March 2025, taken here as the earliest date; the page says the answer was first published earlier."
+  ur: "فجر سے پہلے کھانا بند کرنے اور افطار کے وقت کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 18 فروری 2026 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 1 مارچ 2025 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے؛ صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur le moment où il faut cesser de manger avant l'aube et celui de la rupture du jeûne, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 18 février 2026, mais ses métadonnées indiquent une première publication le 1er mars 2025, date la plus ancienne retenue ici; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre cuándo hay que dejar de comer antes del alba y cuándo puede romperse el ayuno, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 18 de febrero de 2026, pero sus metadatos registran una primera publicación el 1 de marzo de 2025, la fecha más antigua y la que aquí se toma; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: fecirden önce yemeğin ne zaman kesileceği ve orucun ne zaman açılacağı. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 18 Şubat 2026 tarihi görünür; ancak üst verileri ilk yayımı 1 Mart 2025 olarak kaydeder ve burada bu en erken tarih esas alınır; sayfa, cevabın ilk kez daha önce yayımlandığını belirtir."
+  id: "Pertanyaan tentang kapan harus berhenti makan sebelum fajar dan kapan boleh berbuka, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 18 Februari 2026, tetapi metadatanya mencatat penerbitan pertama pada 1 Maret 2025, yang di sini diambil sebagai tanggal paling awal; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/fasting/what-is-the-correct-time-to-stop-eating-suhor/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/suhur, sources: [source/aboutislam] }
+  - { type: about, target: practice/sawm-ramadan, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 18 February 2026; page metadata datePublished 2025-03-01 (UTC), kept as the earliest defensible date; the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-3
+status: { review: published, completeness: 1 }
