@@ -2,7 +2,7 @@
  "course": "RES501",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 480,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T12:26:00Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (89 findings): ChatGPT extracted the complete 480-page PDF; the specification and lessons 1.1-3.3 were inspected closely and lessons 3.4-12.4 selectively. Round 2 (40 findings, ids RES501-R2-*): a deeper pass at our request; lesson 3.4 read line by line, lessons 4.1-12.4 still selectively. Model not shown in the interface. Regulations, licences and codes suggested by the reviewer were cited only where Claude opened the issuing text (45 CFR 46, GDPR, Berne, CC legal code, ICMJE, ORI, Singapore Statement and others); unverified details were softened.",
-  "review_file": "reviews/RES501/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/RES501/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/RES501/chatgpt-review-2026-12-10-round2.md"
+   "reviews/RES501/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1236,7 +1236,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",

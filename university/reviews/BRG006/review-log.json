@@ -2,7 +2,7 @@
  "course": "BRG006",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 131,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T14:54:55Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (98 findings): ChatGPT extracted the 131-page PDF and reviewed the specification and all 20 lessons. Round 2 (21 findings, ids BRG006-R2-*): a deeper pass at our request over every lesson. Model not shown in the interface. Claude recomputed every changed worked example and answer key. Facts suggested by the reviewer were cited only where Claude opened a source (OpenStax section numbers, Euclid Book I Definitions 15 to 17 in David Joyce's edition following Heath's numbering, the inheritance lab's source code); unverified page ranges were left out.",
-  "review_file": "reviews/BRG006/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/BRG006/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/BRG006/chatgpt-review-2026-12-10-round2.md"
+   "reviews/BRG006/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1128,7 +1128,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",

@@ -1,0 +1,1058 @@
+{
+ "course": "MSP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 445,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T17:21:46Z",
+  "chat_ended": "2026-12-12T17:41:34Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (73 findings): ChatGPT extracted the whole 445-page PDF, indexed all 48 lessons and reviewed substantial passages across all 12 modules, not every line. Round 2 (36 findings, ids MSP410-R2-*): a deeper pass at our request, of which ChatGPT states it read lesson 12.2 in full and the rest selectively. Model not shown in the interface. Manuscript and inscription facts were used only where Claude opened the source (Chester Beatty, the Birmingham radiocarbon and imaging reports, the museum's own records, Arabic Wikisource, Gacek); Hijri spans were recomputed; unverified catalogue and page details were left out.",
+  "review_file": "reviews/MSP410/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/MSP410/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 32,
+   "medium": 76,
+   "low": 1
+  },
+  "total": 109,
+  "by_decision": {
+   "fixed": 109,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "MSP410-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–20; all modules",
+   "summary": "The PDF contains no embedded manuscript photographs (PDF object inspection found zero raster images); worked examples repeatedly supply descriptions or already transliterated text, not handwriting.",
+   "decision": "fixed",
+   "reason": "Partial. The English course description now states that the worked examples are composed practice, not handwriting, and that the reading is done on real library images the learner finds and cites; the formative and final assessment texts say the course does not yet supply its own image bank or exemplars. Curated rights-cleared real images, crops and keyed transcriptions cannot be supplied in this text-only revision and remain an implementation task.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-002",
+   "severity": "high",
+   "location": "Specification pp. 15–17; 3.2, 4.2, 6.2, 7.2, 8.1, 9.1",
+   "summary": "Essential sources are listed as library access, and many passages deliberately omit page numbers.",
+   "decision": "fixed",
+   "reason": "Partial. Exact locators were added where verified: Qalqashandi, Subh al-a'sha (Cairo reprint of the Amiriya edition) with volume and page; Rice 1955 p. 3 and his folio and measurement data; Gacek, Vademecum, by entry (s.v.) and Fig. 1 for Leiden Or. 298; Ibn al-Salah, Muqaddima, type 25, with the open Arabic Wikisource text; Birmingham pages. The r8 note now says the Chester Beatty Library publishes a PDF of Rice (verified by opening it). Plate numbers for Moritz and Vajda, Voorhoeve pages and Minorsky pages were not verified and are not supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-003",
+   "severity": "medium",
+   "location": "Specification pp. 5–15, 19–20",
+   "summary": "48 × 70 min + 12 × 80 min + 300 + 180 = 4,800 min (80 h), which is consistent.",
+   "decision": "fixed",
+   "reason": "The English formative and final assessment texts now say the course text does not yet supply a bank of images with model transcriptions or exemplar answers and that images are drawn from openly published library collections, so nothing implies this PDF evidences them; the 80-hour total is unchanged.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-004",
+   "severity": "high",
+   "location": "Specification p. 4; 1.1–1.4; 5.4; 12.2",
+   "summary": "O2 requires diplomatic transcription of an actual page in Arabic-script hands, yet most worked transcriptions use Latin transliteration with fully interpreted vowels and consonants.",
+   "decision": "fixed",
+   "reason": "Partial. 1.4 now defines three layers: a diplomatic layer in Arabic script (with Unicode dotless forms or bracketed letters for undotted letters), transliteration as a teaching and accessibility aid that hides dotting and joining, and a normalised layer; it states that the submitted transcription is in Arabic script. The worked examples throughout remain in transliteration; paired Arabic-script samples checked against an image are not supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-005",
+   "severity": "low",
+   "location": "Specification pp. 15–16, readings r6–r8; source blocks throughout",
+   "summary": "Modern plate albums and Rice’s scholarly study are labelled primary wholesale; invented practice data also carry kind: primary.",
+   "decision": "fixed",
+   "reason": "Partial. The English notes of readings r6, r7 and r8 now say the plates are the primary evidence and the editors' captions, descriptions and Rice's text are secondary; in 4.2 the Rice source was re-labelled secondary. The language-neutral 'kind' field of r6-r8 was left unchanged, since only English fields may be edited, and synthetic exercise sources keep kind primary but are labelled composed in their cites.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-006",
+   "severity": "high",
+   "location": "1.1 pp. 24–28, worked step 5",
+   "summary": "The bint/bayt example says a dot below the medial tooth leaves both readings depending on which letter carries it.",
+   "decision": "fixed",
+   "reason": "1.1 Learn and worked step 5 rewritten: in an ordinary eastern hand one dot above the medial tooth points to nun and two below to ya'; a single dot below is recorded as observed and is not evidence for either; the scenario now reads daughter versus household (bayt used of a family), so both words are plausible.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-007",
+   "severity": "medium",
+   "location": "1.1 pp. 24–29; 1.3 pre2",
+   "summary": "Images are said not to identify a copyist unless a note names him.",
+   "decision": "fixed",
+   "reason": "1.1 now says a copyist's name cannot be established from generic style alone, that a signature can be copied, and that comparison with a securely attributed hand plus documentary evidence can sometimes support an attribution with stated uncertainty; summary line and the 1.3 pre2 feedback revised to match.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-008",
+   "severity": "medium",
+   "location": "1.2 pp. 32–37; 3.4; 12.4",
+   "summary": "Citation instructions assume a numeral exists on the leaf and privilege it over catalogue foliation.",
+   "decision": "fixed",
+   "reason": "1.2 citation rules rewritten: the library's foliation (record or canvas label) is kept, any numeral seen on the leaf is recorded separately with its numeral system, unfoliated items are cited by canvas/image with the sequence said to be assigned, the canvas address is added as the version identifier beside the access date; worked step 2, q2 pair, q7 model and rubric, common mistake and summary revised.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-009",
+   "severity": "medium",
+   "location": "1.2 pp. 33–37",
+   "summary": "CC0 is presented as a Creative Commons licence alongside attribution licences.",
+   "decision": "fixed",
+   "reason": "1.2 rights paragraph now separates attribution licences, CC0 (a waiver/public-domain dedication with fallback licence, not an ordinary licence) and the Public Domain Mark, records IIIF rights and requiredStatement separately, and says a rights statement is not the whole legal position; review card updated. The conservative reuse policy is kept.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-010",
+   "severity": "medium",
+   "location": "1.3 pp. 39–46",
+   "summary": "The alif height is described as four times the line-space, without defining line-space; if it means baseline-to-baseline distance the ratio is implausible for ordinary text.",
+   "decision": "fixed",
+   "reason": "1.3 now defines body height, interlinear gap and baseline distance separately and asks which is used, with pixel measurement on a calibrated crop or an explicit estimate; the 'line-space' ratio is replaced throughout (opening, Learn, source); head-serif variation is now recorded as an observation and not taken as proof of speed or training.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-011",
+   "severity": "medium",
+   "location": "1.3 pp. 42–45 worked step 4 and q6 model",
+   "summary": "The worked answer introduces a cropped right margin not supplied among the stated observations; q6 model invents ratios, crossing height and image/line numbers not given by its prompt.",
+   "decision": "fixed",
+   "reason": "1.3: the cropped right margin is now among the stated observations of the worked task; the q6 model no longer invents ratios or a crossing height and labels its image/line references as composed for the answer.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-012",
+   "severity": "medium",
+   "location": "1.4 pp. 48–54; 2.3; 12.2",
+   "summary": "The notation legend does not explicitly define unknown-length gaps, yet later uses [...] at a torn edge; it conflates physically lost and illegible in the same sign and relies on notes that may be detached.",
+   "decision": "fixed",
+   "reason": "1.4 legend gains [...] for unknown extent (e.g. at a torn edge); the note now records reason, extent, unit and method, with a pointer to TEI gap attributes for machine-readable encoding; an uncertain erasure is marked as loss with 'deletion possible, not established'. The 2.3 and 12.2 usage now has a defined sign.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-013",
+   "severity": "medium",
+   "location": "1.4 pp. 50–53 worked steps 2–5 and q7",
+   "summary": "The source places the gap after a third word, although line 2 begins fi-l-madina before the gap; line 3 describes a third word but the missing ya is in the initial bi-l-bard.",
+   "decision": "fixed",
+   "reason": "1.4 source and worked step 2 place the hole after the first word (fi-l-madina) and the missing ya' in the first word of line 3 (bi-l-bard); the addition's hand and attachment are marked tentative; q7 now supplies the readable letters of the second word (fa', lam, alif, giving fulan) and the model gives the full bracketed line instead of a placeholder.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-014",
+   "severity": "high",
+   "location": "2.1 pp. 56–63; 2.2–2.4",
+   "summary": "The arithmetic 22 Nabataean letters versus 28 Arabic is used to explain five different sounds sharing a single sign, as if all five descended from one letter.",
+   "decision": "fixed",
+   "reason": "2.1 now separates two processes: the 22/28 shortfall explains sounds with no letter of their own (tha', kha', dhal), while the medial tooth family arose from the cursive convergence of once distinct Nabataean letters (ba', nun, ya', ta'), best followed in Gruendler's letter-by-letter tables; key idea, c1 feedback, q2 explain, q6 rubric and model, summary and card revised.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-015",
+   "severity": "high",
+   "location": "2.1 pp. 57–63; 2.4",
+   "summary": "The lesson treats four selected inscriptions as the fixed points of pre-Islamic Arabic and treats all as undotted, with no attention to additional dated transitional texts or pre-Islamic dotting evidence.",
+   "decision": "fixed",
+   "reason": "2.1 now presents the four texts as a bounded teaching selection, not the fixed points of the period; it notes the earlier Raqosh epitaph at al-Hijr (267 CE, Arabic mixed with Aramaic) as given in the museum's own record concept/aqdam-al-nuqush-al-arabiyya, and that further dated and transitional texts are published; 'no dots' becomes 'no systematic pointing', with an explicit statement that the course does not claim no pre-Islamic text carried a dot and that absence of dots is not a chronology. Reviewer's OCIANA and Al-Jallad pointers were not cited (not opened).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-016",
+   "severity": "medium",
+   "location": "2.1 pp. 57–63",
+   "summary": "Zabad 512, Jabal Usays 528 and Harran 568 are given as exact single years without era/uncertainty, and Jabal Usays is characterized as a traveller’s note instead of explaining the named ruler and frontier assignment.",
+   "decision": "fixed",
+   "reason": "2.1 now explains that the dates are converted from local eras and gives the alternatives (Zabad 512 or 511, Jabal Usays 528 or 529 with an alternative reading 532/533, Harran 568 or 567), and describes Jabal Usays as Ruqaym son of Ma'arrif's record of being sent as frontier guard by al-Harith the king. Verified by opening the museum's record concept/aqdam-al-nuqush-al-arabiyya (the reviewer-suggested cross-check); original editions not cited. Summary, q1 explain and card updated.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-017",
+   "severity": "high",
+   "location": "2.2 pp. 65–71; 10.1; date conversions throughout",
+   "summary": "The approximate formula is repeatedly treated as if its rounded decimal supplies the civil-year span or an exact date.",
+   "decision": "fixed",
+   "reason": "2.2 now says the formula is an estimate only and names the method for spans: tabular civil calendar (1 Muharram 1 = 16 July 622 Julian), Julian before 1582; computed spans given (22 AH = 30 Nov 642 to 18 Nov 643; 58 AH = 3 Nov 677 to 22 Oct 678; 72 AH = 4 Jun 691 to 22 May 692), year-only conversions written 642-43 and 677-78, the usual citation forms 22/643 and 58/678 explained, sighting variance noted; c1 explain, worked steps, mistake, summary, card and the 2.3 worked step (Rajab 22 = 26 May to 24 June 643 Julian) revised. Spans computed by script; they agree with the reviewer's start dates. 10.1 handled under its own findings.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-018",
+   "severity": "high",
+   "location": "2.2 pp. 67–68, dam inscription",
+   "summary": "The permission is attributed to the caliph in the teaching text; the inscription actually attributes permission to God.",
+   "decision": "fixed",
+   "reason": "2.2 corrected: the dam belongs to Mu'awiya, 'Abd Allah ibn Sakhr built it with the permission of God, and 'Amr ibn Habbab wrote it; the lesson now separates patron, builder and writer. Reviewer-supplied citation Miles, JNES 7 (1948), pp. 236-242, added as a source after opening the Islamic Awareness page, which gives the line-by-line translation and that reference.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-019",
+   "severity": "medium",
+   "location": "2.2–2.4 pp. 64–89",
+   "summary": "Grohmann is repeatedly cited only as an entire field of work, expressly without volume/page, for specific formulas and a historical theory.",
+   "decision": "fixed",
+   "reason": "Partial. Grohmann is now named as background only in 2.2 and 2.3 (no specific claim rests on him; the 2.3 formula pattern is labelled composed) and as an in-substance attribution in 2.4, with the source note saying the publication and page are not identified. PERF 558 is now 'cited in the literature as PERF 558', with a note that no inventory record or edition page is given. Exact Grohmann pages and the Austrian National Library record were not verified and are not supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-020",
+   "severity": "medium",
+   "location": "2.3 pp. 74–80",
+   "summary": "The word kitab is described as written all in one sweep including final ba; alif does not join to the following letter.",
+   "decision": "fixed",
+   "reason": "2.3: kitab is now written as one joined unit kaf-ta'-alif and a separate final ba', since alif does not join forward; the month's doubtful letter is the second of its three Arabic letters (worked step, q5 prompt and option); the q6 model counts fa-inni as four Arabic letters with the doubling as a sign; also corrected word 7 to word 6 in line 2 and placed the line 5 hole after the first word (source, q4 item, q6 prompt).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-021",
+   "severity": "high",
+   "location": "2.4 pp. 82–89; 6.2",
+   "summary": "The argument treats the existence of a surviving rounded papyrus earlier than one angular monument as a falsification of all angular-to-rounded genealogies.",
+   "decision": "fixed",
+   "reason": "2.4 now states that a surviving dated object is not the first occurrence of its style: early coexistence undermines a simple late-descent story but does not establish first appearance or genealogical independence; c2 feedback, results paragraph, q6 and q7 models and summary revised. Added D. S. Rice (1955), p. 3, verified by opening the Chester Beatty PDF, as a named mid-century statement of the parallel-development view. 6.2 handled under MSP410-039. Named older proponents of the angular-to-rounded view are not supplied (partial on that point).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-022",
+   "severity": "medium",
+   "location": "3.1 pp. 91–98; 3.3–3.4",
+   "summary": "Groups of oblique verse-divider strokes are repeatedly described as groups of five or ten and at line ends.",
+   "decision": "fixed",
+   "reason": "3.1 now distinguishes the cluster of strokes at each verse end from separate counting signs after every fifth or tenth verse, and says neither need fall at a writing-line end; the 3.1 worked description and step 4, the 3.3 pre2 prompt and the 3.4 source passage, worked notes and step 4 were rewritten to match, by shape and position only, with no verse words. Documented folios with coordinates are not supplied (partial on that point).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-023",
+   "severity": "medium",
+   "location": "3.1 pp. 93–98; 11.2",
+   "summary": "Mingana 1572a is linked to Paris leaves without a shelfmark, and its published probability is approximated at 95%.",
+   "decision": "fixed",
+   "reason": "3.1 now gives Mingana Islamic Arabic 1572a, the Oxford Radiocarbon Accelerator Unit result OxA-29418, 568-645 CE at 95.4 per cent, and states as a suggestion on palaeographic grounds the link with BnF Arabe 328c (sixteen leaves); verified by opening the University of Birmingham FAQ and research pages (reviewer-supplied link), added as source [bham]; the 'verify this figure' instruction removed. 11.2 handled under MSP410-065.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-024",
+   "severity": "high",
+   "location": "3.2 pp. 101–107; 3.4; specification module 3",
+   "summary": "Déroche’s classification is incorrectly reduced to A–D.",
+   "decision": "fixed",
+   "reason": "3.2 corrected to six early Abbasid groups A to F with types (D.I) and sub-types (C.Ia, D.Vb) in the Learn text, q2 match pair, summary and cards; Déroche pp. 34-42 and NS pp. 132-137 cited as given in Gacek's Vademecum, s.v. 'Early Abbasid scripts' and 'New Abbasid Style', which was opened and read (archive.org copy) to verify; six groups also confirmed by Sahragard, Getty Research Journal 19. No A-D occurrence remains in 3.4 or course.yaml.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-025",
+   "severity": "high",
+   "location": "3.2 pp. 101–107; 3.4",
+   "summary": "The lesson gives its own six test-letter list as a proxy for Déroche’s actual criteria and repeatedly asks learners to assign a group without supplying the criteria.",
+   "decision": "fixed",
+   "reason": "3.2 now gives Déroche's six diagnostic letterforms (independent and final alif, medial 'ayn/ghayn, final mim, final nun, medial ha') as reported by Gacek (verified by reading the entry), keeps the course's general test letters as a separate description set, and lists Gacek's common features of the early Abbasid groups; 3.4 placings now name which diagnostic forms are missing. Partial: no real assigned specimen per group is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-026",
+   "severity": "high",
+   "location": "3.2 pp. 102–107",
+   "summary": "New Style is reduced to vertical, more rounded, flowing lettering.",
+   "decision": "fixed",
+   "reason": "3.2 New Style rewritten after Gacek's entry (verified): two groups NS.I and NS.III, vertical formats, strong thick/thin contrast and angular, broken forms (NS.I straight alif with left-sloping head-serif, NS.III wavy alif, final alif spur), Blair's label 'broken cursive', use from the 4th/10th to 6th/12th century; it warns against 'rounded' and against identification by format alone; q2 pair, q5 item, summary, card and the 3.4 family-sorting step revised.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-027",
+   "severity": "medium",
+   "location": "3.2 worked step 7/q7; 3.4 pp. 117–125",
+   "summary": "A model claims a borrowed range of about a century without naming a specific group or giving actual endpoints; the exercise lacks a comparator.",
+   "decision": "fixed",
+   "reason": "3.2 worked step 7, composed entry and q7 model and rubric, and the 3.4 source passage, Learn rule, q7 rubric and model no longer borrow an unspecified 'about a century'; a range is borrowed only from a named group with its published endpoints, otherwise the date is left unresolved.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-028",
+   "severity": "medium",
+   "location": "3.3 pp. 110–116",
+   "summary": "The two scholars credited with the system of consonantal pointing under al-Hajjaj are unnamed and the source only points to Gacek generally.",
+   "decision": "fixed",
+   "reason": "Partial. 3.3 now names Nasr ibn 'Asim al-Laythi and Yahya ibn Ya'mar (d. 129/746) as the figures the tradition credits, with Yahya credited with systematising letter-pointing, verified in Gacek's Vademecum entries 'Letter-pointing' and 'Vocalization' (after Abbott 1939: 39), and says these are later attributions, not proof; variant death dates for Abu l-Aswad (69/688 or 67/686) and al-Khalil (170/786 or 175/791) noted from the same source. Exact al-Dani passages, Dutton article pages and colour-system examples were not added.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-029",
+   "severity": "medium",
+   "location": "4.1 pp. 126–133",
+   "summary": "The dot–alif–circle model is presented as an uncomplicated measurement system, while the lab has no image of a nib or authentic proportion chart, and the claim that a written rule could transmit style independently of teaching is speculative.",
+   "decision": "fixed",
+   "reason": "Partial. 4.1 now says which dimension of the rhomboid dot is the unit and how the alif is measured, states that no historical chart or nib image is supplied and that the composed numbers are hypothetical, points to Gacek's description of rhombic-dot measurement with al-Qalqashandi (1963 ed., vol. III, pp. 41-43) as Gacek cites it (verified in the Vademecum), and replaces the claim that a written rule transmitted style apart from teaching with an explicit statement that this would be speculation. No sourced historical diagram is added.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-030",
+   "severity": "high",
+   "location": "4.2 pp. 134–141",
+   "summary": "The central dated manuscript is not given its shelfmark or a specific folio; the learner is told to retrieve figures from Rice and a catalogue.",
+   "decision": "fixed",
+   "reason": "Partial. 4.2 now gives Chester Beatty Library Is 1431, 'The Ibn al-Bawwab Qur'an' (verified by opening viewer.cbl.ie), and Rice's figures (verified in the Chester Beatty PDF of Rice 1955): old number MS. K. 16, 286 folios, 17.5 x 13.5 cm, written surface 13.5 x 9.0 cm, 15 lines, ff. 1-6 a later addition, Qur'an ff. 6v-286r, colophon fol. 284 in Rice's foliation; it tells learners to keep viewer labels apart from Rice's foliation and to copy the rights statement from the viewer. The reviewer's Corpus Coranicum figures (287 digitised/280 original, f. 284r) could not be opened and are not used; the item rights statement was not visible in the viewer page and is not quoted.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-031",
+   "severity": "medium",
+   "location": "4.3–4.4 pp. 142–157",
+   "summary": "The large/small six-pen pairs are made into a decision tree driven by size and use.",
+   "decision": "fixed",
+   "reason": "Partial. 4.3 and 4.4 now present the large/small pairs as a mnemonic and not a decision tree: letterforms and proportions make the placing, size and use (which overlap) only support it, with 'closest to' and 'not assigned' as results; 4.3 worked steps, 4.4 Learn headings, key idea, worked example, q1 feedback, q3 cloze, q4 order, q6 prompt/rubric/model, mistakes, summary and card rewritten. Specific pages of Gacek's 1989 Mamluk article were not verified and are not cited; real examples at multiple scales are not supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-032",
+   "severity": "medium",
+   "location": "5.1 pp. 158–165; specification module 5",
+   "summary": "The assertion that most surviving Arabic manuscripts were written by scholars/students in quick informal naskh rather than by professional copyists is sweeping and not supported by a defined corpus.",
+   "decision": "fixed",
+   "reason": "5.1 and the module 5 summary in course.yaml now say informal hands are widespread among surviving books, claim no numerical majority, and state that a style does not show whether its writer was a scholar, student or paid copyist; the module 5 objective was reworded from 'most surviving books' to 'so common among surviving books'.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-033",
+   "severity": "high",
+   "location": "5.2 pp. 167–173, enumeration, c1 and worked example",
+   "summary": "Bayt, bint, nabt and thabat have two initial/medial teeth plus a final ta bowl, not three teeth plus a bowl.",
+   "decision": "fixed",
+   "reason": "5.2 now describes bayt, bint, nabt and thabat as two teeth plus a final ta'-shaped stroke (not three teeth and a bowl); the c1 feedback contrasts final ta' of bayt with final nun of bayn; the opening, passage and worked steps are corrected.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-034",
+   "severity": "high",
+   "location": "5.2 pp. 168–173, narrowing by grammar",
+   "summary": "The first noun of an idafa is described as genitive simply because it is the first term.",
+   "decision": "fixed",
+   "reason": "5.2 grammar step now says the first term of an idafa takes its case from syntax (here accusative, bayta, as object) and the second term is genitive (al-jari); the worked step is aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-035",
+   "severity": "medium",
+   "location": "5.2 pp. 168–173",
+   "summary": "The course demands every possible reading but gives a short list with fixed second/third letters and excludes non-dictionary candidates.",
+   "decision": "fixed",
+   "reason": "5.2 now separates graphic possibilities (five letters per tooth, three for the final stroke, 75 combinations) from plausible lexical readings, calls the word list a selection rather than exhaustive, keeps names, rare words, inflections and historical spellings as candidates, and states that a letter is fixed only when its dots are seen or its outline is unique (the khabar outline now specifies the ba' dot as seen). A card was added.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-036",
+   "severity": "medium",
+   "location": "5.3 pp. 174–181, shadda example and worked step 5",
+   "summary": "Alima and allama are said to differ only in doubled lam, although their vocalization also differs.",
+   "decision": "fixed",
+   "reason": "5.3 now says 'alima and 'allama share a consonantal outline but differ in doubling and vowel pattern; worked step 5 keeps the sign identifications tentative and assigns the readings they suggest to a possibly later layer rather than fixing the original reading; c2 pair text says the shadda 'indicates' rather than 'fixes'.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-037",
+   "severity": "high",
+   "location": "5.4 pp. 182–189",
+   "summary": "Leiden Or.",
+   "decision": "fixed",
+   "reason": "Partial. 5.4 now adds Gacek's Vademecum (s.v. 'Codicology', verified in the archive.org copy) calling Or. 298 the oldest dated paper codex, with his Fig. 1 captioned Or. 298, f. 239b, as one published locator; it names Voorhoeve's printed Leiden handlist as the catalogue to check, without page numbers, and states that the course gives no keyed reading. The reviewer's Voorhoeve page numbers (9, 24, 95) and f. 241 were not verified and are not used; no later dated comparator, image URI or item rights statement is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-038",
+   "severity": "medium",
+   "location": "6.1 pp. 190–198; 6.4; 10.1",
+   "summary": "Regional pointing and western abjad are taught as if a western-looking hand determines the numeric system.",
+   "decision": "fixed",
+   "reason": "6.1 now treats the western pointing and abjad values as hypotheses for each hand, tested on secure words, dates in words or numbered quires in the same hand, notes that hands can mix traditions and later notes may differ, and forbids deciding abjad from script family alone; 6.4's date paragraph adds the same caveat. 10.1 was left as is apart from its own fixes (partial on 10.1).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-039",
+   "severity": "high",
+   "location": "6.2 pp. 199–207",
+   "summary": "The lesson’s objective is to identify dated manuscripts decisive to the debate, but the text expressly avoids naming them or providing shelfmarks.",
+   "decision": "fixed",
+   "reason": "Partial. 6.2 still names no dated manuscripts, because none could be verified in a holding library's catalogue in this pass (Bongianino's appendix was not accessible); the lesson already directs learners to find and cite dated western books. The van den Boogert attributions were corrected (see R2-012). Supplying verified dated specimens remains open.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-040",
+   "severity": "medium",
+   "location": "6.3 pp. 208–216",
+   "summary": "The West African discussion gives generic broad features and treats Ajami as added marks for non-Arabic sounds without supplying a language-specific specimen.",
+   "decision": "fixed",
+   "reason": "Partial. 6.3 now says its descriptions are general and cannot separate regional traditions, that distinct traditions (Saharan, central and western Sahel) must be learned from catalogued, dated examples in named collections, and that a writer's ethnic identity or precise location must never be inferred from one feature; no documented specimen or named Ajami-language example is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-041",
+   "severity": "medium",
+   "location": "6.4 pp. 217–225, lines 1 and 6",
+   "summary": "The final letter of faqih is ha (ه), not a letter normally distinguished from a dotted partner; a swept undotted final alone does not support the stated reading.",
+   "decision": "fixed",
+   "reason": "6.4 now gives the final of faqih as a small undotted closed loop (ha' or undotted ta marbuta), favouring faqih by the masculine verb and sense, with the doubt marked on that letter only; the years are given as spans by the tabular civil calendar (760 AH = 3 Dec 1358 to 22 Nov 1359 Julian; 790 AH = 11 Jan to 30 Dec 1388 Julian, computed by the course team's script), with the formula labelled an approximate label. The classify item text in q (text/notes/count) was changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-042",
+   "severity": "medium",
+   "location": "7.1 pp. 226–233; 7.3; 8.3",
+   "summary": "The term ta’liq is used as one script without explicitly separating Persian ta’liq from Ottoman ta’lik (a name applied to nasta’liq).",
+   "decision": "fixed",
+   "reason": "Partial. 7.1 adds a terminology note, verified in Gacek's Vademecum (s.v. 'Ta'liq script', 'Nasta'liq script'): Persian ta'liq is the chancery script (ta'liq-i qadim/asl), while the Ottomans used ta'liq/ta'lik for a variant of nasta'liq; it adds Gacek's report of recent research (Wright 2003; Blair 2006: 274-276) that nasta'liq developed from naskh and that the name means 'hanging naskh', and says the name-combination does not prove a single inventor. No region-specific cited specimens are supplied; 7.3 and 8.3 were not changed for this finding.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-043",
+   "severity": "medium",
+   "location": "7.2 pp. 234–242; specification reading r5",
+   "summary": "The Safavid treatise is dated circa 1606 but its multiple recensions are not identified.",
+   "decision": "fixed",
+   "reason": "Partial. 7.2 now says the date about 1015/1606 is the one Minorsky's title gives, that such treatises were revised by their authors and learners must check which version Minorsky translated, and places the author in Safavid Iran with Twelver Shi'ism as the state religion, reading religious claims in that setting without dismissing the art-historical evidence. The Smithsonian page (four versions, 1596-1606) returned 403 and its details are not used.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-044",
+   "severity": "medium",
+   "location": "7.2 pp. 235–242",
+   "summary": "Contemporaneity is treated as near-eyewitness evidence, and the model encourages classifying statements as first-hand based on era.",
+   "decision": "fixed",
+   "reason": "7.2 now requires explicit evidence of personal witnessing (he says he saw, met or was present) for a first-hand statement and sorts uncorroborated contemporary reports as received hearsay. A short locatable passage is not supplied (partial on that point).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-045",
+   "severity": "high",
+   "location": "7.3 pp. 243–250",
+   "summary": "The lab promises reading Arabic nasta’liq, yet supplies composed sentences and descriptions rather than an actual stacked Arabic-script folio.",
+   "decision": "fixed",
+   "reason": "Partial. 7.3 now says the composed lab cannot by itself teach segmentation of real stacked nasta'liq and that the skill needs real, dated, rights-cleared pages (Vajda's plates) checked against a published transcription; the opening no longer claims the lab teaches reading stacks. No real specimen, crops or keyed Arabic-script transcription are supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-046",
+   "severity": "medium",
+   "location": "7.4 pp. 251–259",
+   "summary": "Bihari is presented chiefly through large Qur’an pages and heavy horizontals; no dated specimen or specific collection is supplied.",
+   "decision": "fixed",
+   "reason": "Partial. 7.4 now uses Gacek's Vademecum entry 'Bihari script' (verified): Sultanate and early Mughal India, mostly Qur'ans and prayer books, 8th/14th (or earlier) to 10th/16th centuries, the earliest dated witness a Qur'an copied in Gwalior by Mahmud Sha'ban in 801/1399 (Sadruddin Aga Khan collection, as Gacek reports), Brac de la Perriere's description, and a comparison with contemporary Indian hands; Qur'an use is no longer exclusive. No holder's catalogue record or image is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-047",
+   "severity": "high",
+   "location": "8.1 pp. 260–268",
+   "summary": "The main reading objective asks for scripts named by al-Qalqashandi and their actual uses, but the text replaces the list with generic categories and sends the learner to an unspecified extract.",
+   "decision": "fixed",
+   "reason": "Partial. 8.1 now cites the Cairo 1963 reprint of the Amiriya edition (1913-1920) and gives locatable pages as Gacek's Vademecum cites them (verified): the scripts in vol. III (e.g. 9, 24, 37-48, 59, 128-129, 151-162), paper sizes in II, 487-488 and VI, 189-196; and it adds statements located by Gacek: muhaqqaq used in the chancery for tughras and rulers' letters (III, 48), ghubar from riqa' and naskh against al-Nuwayri and al-Athari (III, 48, 128-129), the measuring dot (III, 41-43), old paper sizes as fractions of the tumar (VI, 189), Baghdadi paper for Qur'ans (II, 487; VI, 189). The full list of named pens with ranks is still not supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-048",
+   "severity": "medium",
+   "location": "8.2 pp. 269–277",
+   "summary": "Ahmed Karahisari is described as part of the later masters carrying on Hamdullah’s school, which can imply direct stylistic lineage.",
+   "decision": "fixed",
+   "reason": "8.2 no longer places Ahmed Karahisari in Hamdullah's school: it says Ottoman calligraphy had competing lineages and that his relation to Hamdullah's manner and to older models is to be checked in Blair or a catalogue of his work (table and passage aligned). The reviewer's statement that he followed a Yaqut-oriented tradition was not verified from an opened source and is not asserted.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-049",
+   "severity": "medium",
+   "location": "8.3 pp. 278–286",
+   "summary": "Diwani’s difficulty/security and siyaqat’s compression are explained as deliberate functional causes without a precise documentary citation.",
+   "decision": "fixed",
+   "reason": "8.3 now holds the diwani functional reasons as modern explanations with no documentary citation, contrasts ruq'a (رقعة) with riqa' (رقاع) as different scripts, ruq'a developing from diwani in the 12th/18th century per Gacek's Vademecum (verified), and separates siyaqat the script (ligatures and logographs, used apparently from the Umayyad period in financial registers, qirmah in Ottoman Egypt, per Gacek) from its numeral system; pre2 feedback, mistake 2, summary and cards changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-050",
+   "severity": "medium",
+   "location": "8.4 pp. 287–295",
+   "summary": "The frame model risks generalizing a single imperial document pattern to other document types.",
+   "decision": "fixed",
+   "reason": "Partial. 8.4 now says the frame is that of the imperial decree and other genres (petitions, court records, private letters) differ, positions vary, distinguishes tughra, seal and signature, and permits 'absent' or 'unclear' fields. No real documents are supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-051",
+   "severity": "high",
+   "location": "9.1 pp. 296–304; 9.2; specification r2–r3",
+   "summary": "The central Sunni scholarly reading is paraphrased without the exact chapter number or page; al-Qadi Iyad is cited alongside Ibn al-Salah without mapping individual prescriptions.",
+   "decision": "fixed",
+   "reason": "Partial. 9.1 now identifies the chapter as Ibn al-Salah's twenty-fifth type, 'On the writing of hadith and the manner of fixing and recording the book' (heading and contents checked on the Arabic Wikisource text), and attributes individual rules to him as verified there: right-hand margin preferred for omissions (collision reason), long additions written upward, sahha at the end of an addition (some add raja'a), striking through better than scraping or wiping; it states that 'Iyad is named in the chapter but no rule is mapped to sections of al-Ilma', and labels the reasons as the course's explanation. Page numbers in Dickinson's translation and an Arabic edition are not given.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-052",
+   "severity": "medium",
+   "location": "9.1 pp. 298–304",
+   "summary": "Names are said to have no surrounding contextual help.",
+   "decision": "fixed",
+   "reason": "9.1 now says grammar and sentence sense do little to fix a name, but chains, known teachers and pupils, nisbas, generations and biographical dictionaries give cautious contextual help, and that recognising a name never shows a report is sound; the c1 correct option and feedback, the match pair, summary and card were changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-053",
+   "severity": "medium",
+   "location": "9.2 pp. 305–313; 9.4",
+   "summary": "Confirmation, doubt, cancellation and margin signs are taught with one-to-one functions even where manuscript signs overlap, and the language of a confirmed/sound reading may be confused with hadith grading.",
+   "decision": "fixed",
+   "reason": "Partial. 9.2 now shows the overlap of forms with Arabic and attribution to Gacek's Vademecum ('Transcription marks', 'Abbreviations', verified): sahha (صح) over a word and at the close of an addition, the dabba (tadbib/tamrid) resembling initial sad (صـ), the small sad read later as sahha, dad for dabbabtuhu, sad for asl, and a figure captioned 'dabba or sahha'; it allows 'function uncertain' as an acceptable result and restates that 'correct' means faithfully copied, never a hadith grade. No ambiguous real specimen is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-054",
+   "severity": "high",
+   "location": "9.3 pp. 314–322",
+   "summary": "The variant sign kha is called the first letter of nuskha, although nuskha (نسخة) begins with nun.",
+   "decision": "fixed",
+   "reason": "9.3 now calls kha' a conventional abbreviation of nuskha (which begins with nun), adds nun and kha'-lam as recorded by Gacek (verified), and qualifies chains as usual in works that give isnads, with abridgements and suspended or abbreviated chains recorded without grading; passage, worked step, summary and card aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-055",
+   "severity": "medium",
+   "location": "9.3 pp. 314–322; 10.1",
+   "summary": "The text requires expansions without a thought and describes supplying omitted qala, while the diplomatic policy prohibits silent additions.",
+   "decision": "fixed",
+   "reason": "9.3 now keeps abbreviations in the diplomatic layer with expansions in a note or the normalised layer, treats Ibn al-Salah's unwritten qala as a reading-aloud rule supplied only as ⟨qala⟩ in the normalised layer (c2 pair text and worked step 3 changed), and labels the digit table as modern printed forms, not historical handwritten forms.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-056",
+   "severity": "high",
+   "location": "9.4 pp. 323–330",
+   "summary": "The task to record every intervention is performed on invented marks already described in prose.",
+   "decision": "fixed",
+   "reason": "Partial. 9.4 now states that the composed page's marks were invented to fit the rules and are not evidence of practice, and its counting and closing-sign fixes (R2-026) apply; no real annotated non-Qur'anic page or keyed list is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-057",
+   "severity": "medium",
+   "location": "10.1 pp. 331–340",
+   "summary": "Ghurra and salkh are treated as vague opening and last days.",
+   "decision": "fixed",
+   "reason": "10.1 now distinguishes exact terms from imprecise phrases, citing Gacek's Vademecum (verified): ghurra the first day and salkh (also insilakh, munsalakh, sarar) the last day, ghurar the first three nights; salkh keeps a one-day uncertainty from month length; muntasaf is treated as context-dependent and no longer attributed to Gacek. The matching exercise was not changed, as its pairing remains correct.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-058",
+   "severity": "medium",
+   "location": "10.1 pp. 331–340, words and weekday",
+   "summary": "The course says date phrases have fixed order and should be read from the left, then rebuilt from the right.",
+   "decision": "fixed",
+   "reason": "10.1 now says date phrases are read right to left with each word given its role, that the units-tens-hundreds order is common but other orders (hundreds first) are attested, that place value rebuilds the number, and that digit direction is separate; sittin is now counted as sin, ta', ya', nun (no 'ayn), and the c1 pair text for figures was reworded.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-059",
+   "severity": "medium",
+   "location": "10.1 pp. 331–340; 10.2–10.4",
+   "summary": "The tabular tables checked for 564, 587, 630, 700, 745, 667, 677, 697, 641 and 678 match the civil epoch algorithm.",
+   "decision": "fixed",
+   "reason": "10.1 now states the convention (tabular civil calendar, epoch Friday 16 July 622 Julian; Julian before 1582) as a choice, notes that adoption of the Gregorian reform varied and that converters may give proleptic Gregorian dates, and treats the weekday as evidence: one day accepted, two a weaker match, three or more a likely wrong reading, with a scribal slip still possible. The reviewer's confirmed table entries were left unchanged.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-060",
+   "severity": "medium",
+   "location": "10.2 pp. 341–349, worked steps 5–6",
+   "summary": "The composed date chooses AH 677 from 667/677/697 with a Saturday weekday.",
+   "decision": "fixed",
+   "reason": "10.2 now excludes 667 by the letter shapes (sittin has no 'ayn) rather than by the weekday, and tests 677 against 697 only (697 three days off, beyond the wider two-day allowance, as evidence not proof); it notes that 667 would have stayed as a less likely reading under a two-day allowance; q1 option and feedback and the summary were changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-061",
+   "severity": "medium",
+   "location": "10.3 pp. 350–358; 10.4",
+   "summary": "Ownership/endowment/audition notes are treated as date bounds on the host copy in places before authenticity or attachment has been established.",
+   "decision": "fixed",
+   "reason": "10.3 now attaches every bound to the physical unit carrying the note, and to the text block only when the note is original and the leaf demonstrably belonged to it (binding, quires, reference to this copy), stating the copied-note and transferred-leaf alternatives; worked step 7, the q6 model and mistake 1 are aligned. No new legal ruling on waqf was added.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-062",
+   "severity": "medium",
+   "location": "10.4 pp. 359–368, q3 and related cards",
+   "summary": "A certificate is said to show that the book existed by the session date, unconditionally in q3, despite a later paragraph explaining copied certificates.",
+   "decision": "fixed",
+   "reason": "10.4 now conditions the latest date on an original certificate demonstrably pertaining to the copy, distinguishes attendance, audition, reading and explicit ijaza, and keeps the no-grading qualification; the q3 cloze text and explanation, and mistake 3, were changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-063",
+   "severity": "high",
+   "location": "11.1 pp. 369–378; 11.4",
+   "summary": "The fabricated comparison ladders give an apparent quantitative nearest-neighbour method and turn resemblance into a bounded date range, without validating representativeness or calibrating feature weights.",
+   "decision": "fixed",
+   "reason": "Partial. 11.1 now calls the comparison range a stylistic estimate, never a terminus, makes the early end soft (first appearance in the sample is not first existence), lists the confounders (representativeness, region and register, survival bias, feature dependence), says genuine termini come only from dated evidence attached to the object, labels the numbers as invented practice, and keeps confidence qualitative; key idea, worked steps 2, 5 and 6 aligned. Real dated comparators are not supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-064",
+   "severity": "high",
+   "location": "11.2 pp. 379–389; 3.1",
+   "summary": "The radiocarbon report is said to give an earliest point for writing or a lower bound.",
+   "decision": "fixed",
+   "reason": "11.2 now describes the calibrated range as a conditional, probabilistic lower constraint on the writing (sample original to the leaf, about one chance in twenty outside a 95.4% range, writing possibly much later), says results may have several stretches and a multimodal distribution best given in full, and aligns the classify item and feedback (text and why changed), worked steps 6 and 8 and the summary; 3.1 had already been corrected.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-065",
+   "severity": "medium",
+   "location": "11.2 pp. 379–389, Birmingham case",
+   "summary": "The published 568–645 CE/95.4% result is correct; the discussion of reuse should distinguish general possibility from this specimen’s subsequent examination.",
+   "decision": "fixed",
+   "reason": "11.2 now adds the Birmingham facts verified on the University's FAQ and research pages: shelfmark Mingana Islamic Arabic 1572a, Oxford Radiocarbon Accelerator Unit sample OxA-29418, 2017 multispectral imaging finding no hidden text (not a palimpsest), 2018 XRF characterising iron-gall-type brown and red-lead red inks without dating them, and the Paris match as a palaeographic suggestion; palimpsest reuse is marked as a general possibility not supported for these leaves. The reviewer's reference Higham et al., Archaeometry 60(3), 2018 was not verified and is not cited (partial on that point).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-066",
+   "severity": "medium",
+   "location": "11.2 pp. 379–389, composed calibration and worked example",
+   "summary": "The synthetic lab report uses invented BP and calibrated ranges, which may not correspond to any actual calibration curve; the model suggests overlap of writing and death ranges is agreement, but if the skin died later than the proposed writing, the candidate is incompatible.",
+   "decision": "fixed",
+   "reason": "11.2 now labels the composed report's figures as a probability-reading exercise not generated from the calibration curve, states the constraint death earlier than or equal to writing, says compatibility is tested by that order not by overlap, rejects zero storage time and an overlap-derived writing range, and notes that a death range later than the writing would be incompatible (worked step 5 changed).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-067",
+   "severity": "medium",
+   "location": "11.3 pp. 390–399",
+   "summary": "Changes in hand, paper, ink, layout and colophon are used as warning signs of replacement or forgery.",
+   "decision": "fixed",
+   "reason": "Partial. 11.3 now says a change is not in itself a sign of fraud, names ordinary alternatives first (original composite production by several scribes or paper stocks, repair or supplied leaves, openly added notes), warns that photographs distort colour, and sets out categories: original production, later replacement or repair, added note, deliberate alteration (only on strong specific evidence) and unresolved. No documented case with a source is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-068",
+   "severity": "medium",
+   "location": "11.4 pp. 400–408, worked example",
+   "summary": "The model turns resemblance and chain-line distances in imaginary comparators into a precise 360–411 AH bracket with moderate confidence.",
+   "decision": "fixed",
+   "reason": "11.4 worked example now separates the soft stylistic early end (about 360) from the late end set by the ownership note of 411 only if the note is genuine and attached, and labels the exercise as method practice on invented data, not a calibrated dating model; q1 option and feedback and q6/q7 models aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-069",
+   "severity": "high",
+   "location": "12.1 pp. 409–418, read source and worked example",
+   "summary": "The normalized sample restores al-sh[...2]kh as al-sh⟨ay⟩kh.",
+   "decision": "fixed",
+   "reason": "12.1 now counts gaps in Arabic letters: the hole in shaykh is [...1] (one ya' between shin and kha'), the supplied ya' is shown in Arabic script beside the transliteration with a note that only the ya' is supplied and it stays marked in the normalised layer; the worked line now marks only the initial joined head of qarib as doubtful (⸢q⸣arib) and identifies its joined position.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-070",
+   "severity": "high",
+   "location": "12.2 pp. 419–427, source and worked step 4",
+   "summary": "Line 3 is fa-kharaja yawman..., but the description/model calls the doubtful kha the first letter of the second word.",
+   "decision": "fixed",
+   "reason": "12.2 now locates the doubtful kha' as the first letter of the verb kharaja after the prefixed fa- in word 1 (source, worked step 4 and its note), states a whitespace tokenisation rule, and the legend step says only the needed signs (half and square brackets) are used in lines 1 to 6; 12.3 change-log entry 2 corrected to word 1 as well.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-071",
+   "severity": "medium",
+   "location": "12.2 pp. 419–427, line 11",
+   "summary": "The transliterated fragment kath plus two illegible letters encourages counting Latin characters instead of Arabic letters.",
+   "decision": "fixed",
+   "reason": "Partial. 12.2 now says extents are counted in Arabic letters, describes line 11 as kaf and tha' followed by a stain over space for about two Arabic letters, and the q6 model and rubric say a completion such as kathir is a proposal, not a reading, and is not supplied. A masked image cannot be supplied in the text.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-072",
+   "severity": "medium",
+   "location": "12.3 pp. 428–436",
+   "summary": "The table calls a different printed word a real variant, but the text later correctly notes it may be an editor’s conjecture or a misprint.",
+   "decision": "fixed",
+   "reason": "12.3 now calls the case 'a difference from the printed edition', separates attested manuscript variant, editorial reading or conjecture and printing error, says a printed text is a manuscript witness only where its readings are traced to an identified manuscript (Learn, table, heading, q explain, q-respond rubric and model, mistake 3, summary).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-073",
+   "severity": "medium",
+   "location": "12.4 pp. 437–445; specification authentic assessment",
+   "summary": "The 700–1,000-word budget (760 plus table) omits a separately budgeted dating argument even though comparison with three dated specimens is mandatory.",
+   "decision": "fixed",
+   "reason": "Partial. 12.4 and the English authentic brief in course.yaml now set a counting rule (the test-letter table is not counted; the dating argument is a separate section of about 300 to 500 words plus its feature table) and require lines with no Qur'an quotation, or, if unavoidable, a sura and verse reference in a note with the omitted span marked. A completed accessible sample report is not supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-001",
+   "severity": "medium",
+   "location": "4.1, pp. 126–133, Learn and Read the source",
+   "summary": "The composed biography is treated as evidence of historical belief, and the lesson claims every sentence starts with a reporting phrase.",
+   "decision": "fixed",
+   "reason": "4.1 passage now flagged in 'What it shows': only some sentences carry a reporting phrase, the closing superlative is unsupported, and as a modern composition it is evidence only of the course author's reconstruction, with Qadi Ahmad's treatise (Minorsky) named as a real account to read in module 7. The reviewer's Smithsonian PDF page (chapter 1, para. 16) could not be opened (403) and is not cited.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-002",
+   "severity": "medium",
+   "location": "4.1, Learn, final paragraph; 4.2, introductory historical framing",
+   "summary": "The Ibn al-Bawwab Qur’an is called the first dated book to which scholars point after Ibn Muqla.",
+   "decision": "fixed",
+   "reason": "4.1 now says the Dublin Qur'an is not the first dated book after Ibn Muqla: Rice (1955, p. 3, verified in the Chester Beatty PDF, the reviewer-supplied link) discusses al-Niffari's work of 344/955-6 and a paper Qur'an of 361/972 in 'semi-Kufic' and calls the Dublin book the earliest surviving naskhi Qur'an known to him; the q3 feedback no longer says 'first dated book'.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-003",
+   "severity": "medium",
+   "location": "4.2, pp. 134–141, Learn, What to record; script naming",
+   "summary": "The course says scholars disagree about naming the script but names no actual alternatives or their proponents.",
+   "decision": "fixed",
+   "reason": "4.2 now contrasts Rice's term naskhi (verified, Rice 1955 p. 3) with Gacek's view that the main text appears to be in a masahif script that Ibn al-Bawwab is reported to have used for medium-size Qur'ans, with the headings in a distinct display script (verified in the Vademecum, s.v. 'Ibn al-Bawwab'), both attributed and left unsettled.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-004",
+   "severity": "medium",
+   "location": "4.2, Worked example, composed leaf",
+   "summary": "The synthetic leaf immediately following the real Dublin case is explicitly wider than tall, while the actual Dublin book is vertically formatted.",
+   "decision": "fixed",
+   "reason": "4.2 worked task and q7 now name the invented leaf (Leaf X) and say it is not the Dublin book, which is taller than wide (Rice's 17.5 x 13.5 cm), and that its red vowel signs are invented; a verified physical description of Is 1431 is given in the Learn text from Rice (see MSP410-030). A keyed folio-level observation of the images is not supplied (partial on that point).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-005",
+   "severity": "medium",
+   "location": "4.3, Read the source and What it shows; 4.4, Read the source",
+   "summary": "The fabricated generic treatise is used to infer how historical authors arranged entries, defined pens and taught the art.",
+   "decision": "fixed",
+   "reason": "Partial. The 4.3 and 4.4 passages are now labelled as modern instructional abstractions that are not evidence of how historical treatises were arranged or that Mamluk authors used such a checklist, and the 'What it shows' text no longer draws historical inferences; learners are pointed to al-Qalqashandi (module 8) and Gacek's article. No real excerpt with page is supplied.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-006",
+   "severity": "medium",
+   "location": "4.4, Worked example, specimen A, step 1",
+   "summary": "The prompt merely says A has a large leaf and describes long horizontals; the answer says size comes from the library’s dimensions and line count, even though neither is supplied numerically and no real library is involved.",
+   "decision": "fixed",
+   "reason": "4.4 worked task now says only relative size is supplied and no specimen comes from a real library; steps for A and B record 'described as large/small; no measurement supplied' and claim no library measurement or absolute size.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-007",
+   "severity": "medium",
+   "location": "5.1, Learn, personal ligatures and Read the source",
+   "summary": "A ligature is defined solely by writing several letters in one movement.",
+   "decision": "fixed",
+   "reason": "5.1 now separates ordinary contextual joining from a ligature as a special fused or composite form (lam-alif as the shared example, plus personal fused forms), notes that the movement is inferred from the visible form and that a ligature may need several strokes, and the passage no longer says formal letters are 'separate shapes'; the ligature card is rewritten.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-008",
+   "severity": "medium",
+   "location": "5.3, pp. 174–181, Learn, The hamza in a working hand",
+   "summary": "The omitted-hamza category (seat alone) and the alleged replacement-by-seat category are not distinguished by observable writing: the example of wolf with ya and no hamza is again a seat without a hamza sign.",
+   "decision": "fixed",
+   "reason": "5.3 hamza section now treats a seat without a hamza sign as the observation (sa'ala, dhi'b) and any phonological replacement as an unproven hypothesis, and adds the independent, unseated hamza (shay') as a separate case; the card is aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-009",
+   "severity": "medium",
+   "location": "5.4, pp. 182–189, Comparing with a later hand",
+   "summary": "The text calls 552 AH / 1157 CE three centuries later than 252 AH / 866 CE, without specifying lunar centuries.",
+   "decision": "fixed",
+   "reason": "5.4 now says three Hijri centuries (300 lunar years, about 291 solar years), so 552 AH is about 1157 CE, contrasts three solar centuries (about 1166 CE), and asks learners to state the calendar; the card is aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-010",
+   "severity": "high",
+   "location": "6.1, pp. 190–198, Worked example, outline one",
+   "summary": "The described order is a head (qaf), an alif and a swept final stroke, but the key proposes qara’a (قرأ), whose consonant order is qaf–ra–alif/hamza; an alif immediately following qaf cannot yield that order.",
+   "decision": "fixed",
+   "reason": "6.1 worked outline one now reads a round head with a dot above, a ra' below the line and a free alif with hamza, giving qaf-ra'-alif for qara'a; the inconsistent alif-after-qaf description is gone.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-011",
+   "severity": "medium",
+   "location": "6.1, Learn, pointing examples and Worked example, outline two",
+   "summary": "The lesson says a round closed head with a single lower dot would be read as ba in an eastern hand and yields baras.",
+   "decision": "fixed",
+   "reason": "6.1 now says a round head with a single dot below in an eastern hand is anomalous and is recorded as uncertain rather than converted to ba'; the contrast taught is western versus eastern pointing of the same head shape, and the baras reading is removed from the Learn text and worked step 2.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-012",
+   "severity": "medium",
+   "location": "6.2, pp. 199–207, Read the source, statements A–C",
+   "summary": "Statement B, a generic position of caution, is later attributed to van den Boogert without identifying a specific argument, and is described as not disagreeing with either descent proposal on facts.",
+   "decision": "fixed",
+   "reason": "6.2 now presents Statement B and the third table row as the course's own methodological caution, attributed to no scholar; van den Boogert's article is cited as descriptive and the course explicitly does not report his position on the descent; c3 and q1 pair text, worked step 3, mistake 2, summary, card and Going further are aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-013",
+   "severity": "medium",
+   "location": "6.3, pp. 208–216, Read the source, marginal note example",
+   "summary": "The possible Ajami identification is based on extra marks alone.",
+   "decision": "fixed",
+   "reason": "6.3 now says extra marks alone do not identify a language (they may be orthographic, reading, recitation or annotation signs), records the margin note as 'language undetermined' with ajami as one hypothesis, in the passage, worked step 7, the q choice (correct option and feedback changed), mistake 3 and the card.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-014",
+   "severity": "medium",
+   "location": "6.4, pp. 217–225, six-line source and worked example",
+   "summary": "The model claims six places where the western rule settled a reading but gives no list of six positions or actual dots.",
+   "decision": "fixed",
+   "reason": "6.4 count now enumerates the round heads read by the western rule in the described words (8: line 1 word 2 two, line 2 word 1 one, line 3 word 2 two, line 4 word 2 two, line 5 word 1 one), states that undescribed words and the date are not counted, and drops the unreconstructable figure of six.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-015",
+   "severity": "medium",
+   "location": "7.1, pp. 226–233, traditional attribution to Mir Ali Tabrizi",
+   "summary": "The eponymous inventor is treated as a single unambiguous historical person.",
+   "decision": "fixed",
+   "reason": "Partial. 7.1 now says the tradition's Mir 'Ali of Tabriz is a figure whose identification modern scholars discuss, that other famous calligraphers bear the name (Mir 'Ali of Herat), and that a catalogue's attribution must be recorded with which person it means. The reviewer's distinction between 'Ali b. Hasan and 'Ali b. Ilyas (Iranica) and the Smithsonian items could not be opened (403) and are not cited.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-016",
+   "severity": "high",
+   "location": "7.3, pp. 243–250, q1, q6 and summary/review cards",
+   "summary": "Che, pe, zhe and gaf are treated as evidence that a marginal note is probably Persian or almost certainly not Arabic.",
+   "decision": "fixed",
+   "reason": "7.3 now teaches pe, che, zhe and gaf as letters of Persian and of other Arabic-script languages (Ottoman Turkish, Urdu) that may also appear in foreign names in Arabic, with a slip still possible; the language is identified from several readable words and context. q1 options and feedback, q6 rubric and model, the classify feedback, mistake 1, summary and card were changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-017",
+   "severity": "medium",
+   "location": "7.3, Learn, transcription instructions; Read the source and worked step 5; q7",
+   "summary": "The initial letter alone is doubtful (dal or ra) in daqiq/raqiq, but the model puts the entire word and its inflection in half brackets.",
+   "decision": "fixed",
+   "reason": "7.3 now brackets only the doubtful letter, bi-qalamin ⸢d⸣aqiqin, with ra' (raqiqin) in the note, in the passage, worked step 5 and the q7 model and rubric; the count is given in doubtful letters.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-018",
+   "severity": "medium",
+   "location": "7.3, worked step 5 and q7",
+   "summary": "The key prefers daqiq on the asserted ground that it is commoner with qalam, although the course provides no usage evidence and says the sense does not choose.",
+   "decision": "fixed",
+   "reason": "7.3 no longer prefers daqiq on an unsupported frequency claim; both readings stay unresolved, with a dated parallel or second copy named as what could decide (passage, worked step 5, q7 model).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-019",
+   "severity": "medium",
+   "location": "7.4, pp. 251–259, Learn, The Indian hands and Bihari",
+   "summary": "The origin of the label Bihari is asserted as a fact (from Bihar), whereas its derivation and even vocalization are disputed.",
+   "decision": "fixed",
+   "reason": "Partial. 7.4 now presents Bihar as one proposed derivation, citing the variant names khatt-i bahar, khatt-i Bihar and bihari recorded by Gacek (verified in the Vademecum), and says the label does not give the origin of a codex. Blair 2006 p. 426 and the Library of Congress page (403) were not verified and are not cited.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-020",
+   "severity": "medium",
+   "location": "7.4, Learn, Bihari chronology",
+   "summary": "The claimed period from the eighth/fourteenth to tenth/sixteenth centuries is illustrated by 800–1000 AH, which are the ends of those Hijri centuries, not their beginnings.",
+   "decision": "fixed",
+   "reason": "7.4 now explains that the eighth Hijri century is 701-800 AH and the tenth 901-1000 AH, gives the range as about 701 AH (about 1302 CE) to 1000 AH (about 1592 CE) as derived labels, and anchors it with the earliest dated witness Gacek names (801/1399).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-021",
+   "severity": "medium",
+   "location": "8.3, pp. 278–286, Learn, Diwani",
+   "summary": "Dense decorative filling of spaces is taught as a core diwani feature, with jali diwani described merely as richer decoration.",
+   "decision": "fixed",
+   "reason": "8.3 now says dense infill is typical above all of jali diwani and plain diwani can be much less filled, to be compared on density, layout and marks as tendencies (Learn, key idea, table, passage, summary, card).",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-022",
+   "severity": "medium",
+   "location": "8.4, pp. 287–295, Worked example, date step 5",
+   "summary": "The given date includes the middle ten days of Rajab 1100 AH, yet the answer says only the year and that the month decides which CE year.",
+   "decision": "fixed",
+   "reason": "8.4 now uses the month: 11-20 Rajab 1100 = 21-30 April 1689 Julian, 1-10 May 1689 proleptic Gregorian, by the tabular civil calendar (computed by script, matching the reviewer), with a day or two for observation; H/33 is shown as 33.33; 1100 AH is shown to run October 1688 to October 1689; worked step 5, q6 rubric and model, and mistake 3 changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-023",
+   "severity": "medium",
+   "location": "9.1, pp. 296–304; 9.4, Worked example and stated lab task",
+   "summary": "The lab tells learners to tick each rule from Ibn al-Salah’s chapter as they find it applied, but the synthetic page combines invented marks and supplies no mapping of a particular rule to its author.",
+   "decision": "fixed",
+   "reason": "9.4 (source paragraph and Going further) and 9.1 now replace 'tick each rule' with an attributed comparison: source and section, rule as reported, observation, alternative explanation and confidence, stating that consistency with a rule does not show the copyist followed it and that the composed page is not evidence of actual observance.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-024",
+   "severity": "high",
+   "location": "9.3, p. 319, worked example, step 4",
+   "summary": "The rendered PDF shows the Arabic-Indic digits from left to right as ٠ ٦ ٧ (067), while the key says seven, six, zero from the left and gives 760.",
+   "decision": "fixed",
+   "reason": "9.3 now renders the figures as one direction-isolated Arabic-Indic sequence (U+2066 ٧٦٠ U+2069) and names them in words, seven, six, zero from the left, in the composed description and worked step 4. The rendered PDF was not regenerated to confirm.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-025",
+   "severity": "high",
+   "location": "9.4, p. 326, worked example step 2, line 6",
+   "summary": "The model prints [[...ca.",
+   "decision": "fixed",
+   "reason": "9.4 worked step 2 now has a double backslash in the source, so the rendered text shows \\'inda-hu/ with both delimiters; step 3 records that 'inda-hu is written over the erased patch.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-026",
+   "severity": "medium",
+   "location": "9.4, p. 326, source and What it shows; subsequent worked steps",
+   "summary": "The source summary says there are seven different interventions but enumerates eight types if the uninterpreted mark is included.",
+   "decision": "fixed",
+   "reason": "9.4 'What it shows' now counts seven interventions as events plus an eighth uninterpreted trace, explains that counted as individual marks there are more, and worked step 3 records the small sign after risalatan by form with its function uncertain.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-027",
+   "severity": "high",
+   "location": "10.2, pp. 341–349, source and worked steps 3–4",
+   "summary": "The tens word is described as tooth, sin, ayn, closing nun.",
+   "decision": "fixed",
+   "reason": "10.2 now gives a coherent outline: the tens word ends in 'ayn, tooth, nun, with a sin and one tooth before the 'ayn in an order hidden by rubbed ink, giving sab'in or tis'in, with sittin excluded for lack of 'ayn; the weekday exercise was recomputed for 677 and 697. The Nasr argument now concerns the second letter (sad against the shin of Bishr), in the worked step, q6 rubric and model.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-028",
+   "severity": "medium",
+   "location": "10.3, pp. 350–358, Learn, seals; worked example and q4",
+   "summary": "A seal date is described as usually the date of cutting, then treated in places as placing the owner in time.",
+   "decision": "fixed",
+   "reason": "10.3 now treats a seal's date as a hypothesis (cutting, commemoration, an earlier seal's date, a reused or inherited die), says an impression does not alone prove the user's identity or possession, and asks for the inscribed date, its possible meanings and the impression's position to be recorded separately; the c-choice correct option and explanation, the overlap paragraph, worked step 7, q model, mistake and card were changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-029",
+   "severity": "medium",
+   "location": "10.4, pp. 359–368, Read the source, What it shows, worked steps 2 and 7",
+   "summary": "The first certificate is described as having all seven fields, but the transmission source is lost and an appended sahha with Ibrahim’s name is not authenticated by comparison.",
+   "decision": "fixed",
+   "reason": "10.4 now records the lost source of the authority and the appended sahha with Ibrahim's name as separate fields, noting the different hand and ink, the uncertain attribution and that the confirmation is a reported act, neither a hadith judgement nor a licence; 'What it shows' no longer calls the first certificate complete, and one classify feedback was changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-030",
+   "severity": "medium",
+   "location": "11.1, pp. 369–378, worked steps 1–2 and 6",
+   "summary": "The model gives D3 four exact matches and D4 three, then uses “four to five features agree with D3 and D4” for confidence without stating how partial matches or union-of-features are counted.",
+   "decision": "fixed",
+   "reason": "11.1 worked steps now report exact per-comparator counts (D3 4/6, D4 3/6), report the mixed pointing as a partial match added to neither count, and the confidence reasons and the 'five features' sentence now say they describe the union of D3 and D4, not a count.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-031",
+   "severity": "medium",
+   "location": "11.4, pp. 400–408, worked step 9",
+   "summary": "The model says its specimens are forty years apart, but M3, M4 and M5 are dated 360, 390 and 420 AH: consecutive gaps are 30 years.",
+   "decision": "fixed",
+   "reason": "11.4 now says the specimens M3, M4 and M5 (360, 390, 420) are thirty years apart (worked steps, q1 option, models), and records partial agreement and tension with the library's fifth/eleventh century, which overlaps only 401-411, instead of 'conflicts: none'.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-032",
+   "severity": "medium",
+   "location": "12.1, pp. 409–418, composed source, normalised layer",
+   "summary": "The hamza restoration example saala → sa’ala uses two Latin a characters before normalization, but the original Arabic orthography is not supplied.",
+   "decision": "fixed",
+   "reason": "12.1 now gives the diplomatic and normalised forms in Arabic script, سال and سأل, with the transliteration separate and the restored hamza explicit, and the source note says saala transliterates a bare alif with no hamza sign.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-033",
+   "severity": "medium",
+   "location": "12.2, pp. 419–427, source line 6, worked step 6",
+   "summary": "The undotted initial tooth of nanzil is said to allow nun, ya and ta only, despite the course’s five-way initial/medial tooth rule.",
+   "decision": "fixed",
+   "reason": "12.2 source and worked step 6 now list all five letters the initial tooth allows by shape (ba', ta', tha', nun, ya') before filtering by language to nanzil, yanzil and tanzil, note that an imperative is not what the outline shows and is not supplied, and mark the exact initial letter; 12.3's q6 model was aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-034",
+   "severity": "medium",
+   "location": "12.2, Learn, Counting uncertain readings, q5, summary; cross-reference 12.3",
+   "summary": "Corrections and notes-only marks are excluded from uncertainty on the ground that the scribe’s act is not in doubt, although the module itself requires hedged identification of the sign over al-sayl and allows uncertainty about hand, attachment and erasure.",
+   "decision": "fixed",
+   "reason": "12.2 now says corrections and notes-only marks are excluded from the count of doubtful readings because that count is of uncertain letters, not because the corrections are secure, and adds separate fields for uncertain intervention identity and for hand or sequence; the q5 explanation, the q7 model (one uncertain intervention, the mark over al-sayl) and the summary were changed.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-035",
+   "severity": "high",
+   "location": "12.3, pp. 428–436, Read the source, change-log entries 1 and 5; q6 model",
+   "summary": "The change log points to line 2 word 5 for lana, but line 2 of 12.2 reads qala (1) al-rajul (2) kana (3) lana (4) jar (5).",
+   "decision": "fixed",
+   "reason": "12.3 change log now states the whitespace tokenisation rule (hyphenated prefixes belong to their word) and corrects lana to line 2 word 4 and nanzil to line 6 word 3 (entries 1 and 5) and the q6 model location; 12.2 states the same rule.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  },
+  {
+   "id": "MSP410-R2-036",
+   "severity": "medium",
+   "location": "12.4, pp. 437–445, composed plan and assessment brief",
+   "summary": "The assessment asks for a region and a range with at least three dated comparators, but a learner whose chosen page lacks geographic evidence can be pressured into a positive region claim.",
+   "decision": "fixed",
+   "reason": "12.4 and the English authentic brief and top rubric level in course.yaml now give an explicit path for insufficient evidence: a reasoned 'region not established', with competing hypotheses and missing evidence, meets the brief, and a date may be left wide or indeterminate; worked step 7 aligned.",
+   "commit": "660728971a9bc5a596ef03ea006a599f64b94446"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-04",
+   "02-03",
+   "03-02",
+   "03-03",
+   "04-01",
+   "04-02",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-03",
+   "07-04",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-03",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-02",
+   "11-04",
+   "12-02",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

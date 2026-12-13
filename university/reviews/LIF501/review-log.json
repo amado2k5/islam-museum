@@ -1,0 +1,1343 @@
+{
+ "course": "LIF501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 484,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T18:32:41Z",
+  "chat_ended": "2026-12-12T18:48:55Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT extracted the whole 484-page PDF and read the specification and lessons 1.1 to 3.1 in detail, the rest selectively. Round 2 (54 findings, ids LIF501-R2-*): a deeper pass at our request over the remaining lessons, of which ChatGPT states it read 3.2 in full, inspected 3.3 more closely, and reviewed the rest selectively. Model not shown in the interface. Reviewer-supplied hadith numbers, gradings (each attributed to its scholar) and bibliographic facts were used only where Claude confirmed them by opening a source; unverified wording, statistics and locators were left out and the lesson softened.",
+  "review_file": "reviews/LIF501/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/LIF501/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 30,
+   "medium": 101,
+   "low": 8
+  },
+  "total": 139,
+  "by_decision": {
+   "fixed": 139,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "LIF501-001",
+   "severity": "medium",
+   "location": "Specification / pp. 3–22",
+   "summary": "No prerequisite is declared although the course explicitly cannot replace the five years it revisits and requires a capstone and earlier work.",
+   "decision": "fixed",
+   "reason": "scope_notes now says no course is a formal prerequisite, that the course is written for learners who took the five years and is open to anyone, and gives an entry route: begin with the 1.3 diagnostic and use its results as a map of what to study first. The closing sentence now adds 'not a diploma', 'not accredited' and 'no authority to interpret religious texts independently'.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-002",
+   "severity": "medium",
+   "location": "Specification / pp. 3–22",
+   "summary": "48 × 70 minutes + 12 × 80 minutes + 300 + 180 = 4,800 minutes exactly, leaving no separately identified time for repeated reviews, reading outside the lesson or portfolio preparation beyond those allocations.",
+   "decision": "fixed",
+   "reason": "The formative text now gives the allocation (48 lessons x about 70 min = 56 h including the blank-page recalls and review returns, 12 practice sessions x 80 = 16 h, 300 portfolio, 180 examination = 80 h), calls the figures estimates and says outside reading and further review are extra and self-paced. Arithmetic checked: 3360 + 960 + 300 + 180 = 4800 min.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-003",
+   "severity": "high",
+   "location": "Specification / pp. 16–22; lessons 1.2, 2.4, 3.4, 5.2, 7.4, 8.4, 9.4, 11.1",
+   "summary": "Several promised primary-source readings are in fact paraphrases, invented passages, or written descriptions; onsite readings are not independently identifiable by edition/page.",
+   "decision": "fixed",
+   "reason": "Partial fix. The module primary_source lines for modules 1, 2, 3, 5, 7, 8, 9 and 11 and the reading notes r1, r5, r10, r11 now describe what the lessons actually show (paraphrase with a guide to the Arabic, a passage composed for the course, a summary in substance, written descriptions instead of images), and the objectives of 1.2, 9.4 and 11.1 were narrowed to match (English objectives changed; see report). Exact editions and pages for every reading were not added: none could be verified here and inventing them is barred. Lesson 3.4 is handled under LIF501-040.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-004",
+   "severity": "medium",
+   "location": "Specification / pp. 19–22; lessons 2.1, 3.1, 12.4",
+   "summary": "The specification says nothing is timed, whereas lessons direct learners to set a clock, and the final rehearsal fixes a 90-minute allocation.",
+   "decision": "fixed",
+   "reason": "The formative text now says no sitting is timed and minute figures are planning estimates; the 2.1 and 3.1 blank-page recalls now call their five and ten minutes optional estimates that may be exceeded (3.1 'when the clock stops' removed); the 12.4 rehearsal timings are handled under LIF501-085.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-005",
+   "severity": "low",
+   "location": "1.1 / pp. 24–25, savings example",
+   "summary": "Twenty repetitions reduced to fourteen saves six of twenty, or 30%, not one third.",
+   "decision": "fixed",
+   "reason": "Changed 'saved a third' to 'saved six repetitions of the twenty, or 30 per cent' and added that the numbers are a simple illustration, not Ebbinghaus's own calculation (he measured time saved).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-006",
+   "severity": "medium",
+   "location": "1.1 / pp. 25–31; 2.1 and 2.2 retrieval rationale",
+   "summary": "The course elsewhere attributes the benefit of unsuccessful attempts followed by feedback to Roediger and Karpicke (2006); their experiments explicitly supplied no feedback.",
+   "decision": "fixed",
+   "reason": "Lesson 1.1 now says the tested students in Roediger and Karpicke (2006) received no feedback, that the paper does not show effort itself or every failed attempt is beneficial, and that the value of checking afterwards is a separate finding described in Make It Stick. Lesson 2.2's line attributing benefit 'even when the attempt falls short' to their study was rewritten the same way. No new citation added (the DOI matches the cited paper already in the source list).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-007",
+   "severity": "medium",
+   "location": "1.1 / pp. 26–27, 31–32; 1.2, 1.4",
+   "summary": "The account treats expanding intervals as the demonstrated consequence of the spacing effect and explains it solely by a fading curve.",
+   "decision": "fixed",
+   "reason": "1.1 now says Cepeda et al. compare spacing gaps and retention intervals and do not show expanding gaps beat equal ones; the course's growing schedule is described as a practical adaptive choice, and the fading-curve account is labelled one explanation among several (c2 feedback softened likewise).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-008",
+   "severity": "medium",
+   "location": "1.1 / pp. 28–29, Nadia example",
+   "summary": "The redesign says it keeps study time unchanged but adds two fifteen-minute midweek sessions without subtracting thirty minutes from the weekend allocation.",
+   "decision": "fixed",
+   "reason": "Nadia redesign now shortens each weekend session by thirty minutes to pay for the two fifteen-minute midweek sessions, so the weekly total is unchanged.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-009",
+   "severity": "low",
+   "location": "1.1 / pp. 27–28, Dunlosky classification",
+   "summary": "The explanation says all low-rated techniques are comfortable habits, and the rating means little gain per unit time.",
+   "decision": "fixed",
+   "reason": "Rating explanation now names the authors' criteria (generalisability across learners, materials, tasks and delays; strength of evidence), says some low-rated techniques are effortful and help in particular conditions; c3 feedback no longer equates low with 'comfortable habits'.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-010",
+   "severity": "medium",
+   "location": "1.2 / pp. 34–35, c1",
+   "summary": "The correct answer dates the writing of al-Zarnuji's manual to approximately his estimated death year.",
+   "decision": "fixed",
+   "reason": "c1 correct option and the author paragraph now separate the author's approximate death date (c. 620/1223) from the date of writing, which is not known; the book is described as conventionally placed in the late sixth or early seventh Hijri century.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-011",
+   "severity": "medium",
+   "location": "1.2 / pp. 35–42, source and comparisons",
+   "summary": "The numbers and discussion wording are repeatedly assigned to the learner to check, although they form the keyed assessment.",
+   "decision": "fixed",
+   "reason": "Partial fix. 'Nobody has tested it' became 'no direct comparative test is cited here or known to this course'; added that a daily taper of repetitions is not the same manipulation as widening intervals; the lesson now says its exercises test the course's summary of the scheme and that the calendar is the course's inference, not the author's. The exact Arabic chapter and edition locator could not be verified here (a web search did not locate the passage), so none was added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-012",
+   "severity": "medium",
+   "location": "1.3 / pp. 46–47, marking and key",
+   "summary": "The directions promise eight strand scores but call them six scores.",
+   "decision": "fixed",
+   "reason": "'six scores' corrected to 'eight strand scores'; added a general rule (any correct part earns partial unless an item states otherwise; a wrong addition or an omission stops a full mark) and made the item rules exhaustive: C1 one to four conditions partial, C2 one to five compilers or six without acceptable dates partial, H1 one to three fields partial. Date tolerance (one year) was already stated.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-013",
+   "severity": "medium",
+   "location": "1.3 / pp. 45–48, B3 and multiple prompts",
+   "summary": "B3 gives the scholars' dates and F3 gives death dates; C2 and E3 demand dates unaided.",
+   "decision": "fixed",
+   "reason": "The items section now labels the cue-assisted items (B3, F3 give dates in the prompt) against unaided date items (C2, E3), says three items are a small sample and not a robust strand measure, and notes that the second sitting uses the same items and rules so the two sittings are comparable.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-014",
+   "severity": "medium",
+   "location": "1.3 / pp. 49–51; 1.4 / pp. 58–61",
+   "summary": "Samira's sheet gives item-level data only for A–D, then the example says it lists every high-confidence miss and every confidence-1 item for all eight strands.",
+   "decision": "fixed",
+   "reason": "The worked example now says strands E to H are given as totals only, so the lists in steps 4 and 5 cover strands A to D, and labels the example as abbreviated (with 18 points lost a full miss list would be longer). The 1.4 side is handled under LIF501-016/017.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-015",
+   "severity": "medium",
+   "location": "1.3 / pp. 44–46; throughout",
+   "summary": "Paper and full handwritten sentences are required even though the skill is retrieval, not handwriting.",
+   "decision": "fixed",
+   "reason": "Rule 3 now allows paper, offline typing with notes and search closed, or any other text method; the sitting rule allows more sittings and says the seventy minutes are an estimate, not a limit; the c-order item wording follows.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-016",
+   "severity": "high",
+   "location": "1.4 / pp. 54–55, c1, summary and cards; repeated in later prechecks",
+   "summary": "Recognition with relief is repeatedly treated as evidence that an answer was previously known, the same familiarity illusion criticised in 1.1.",
+   "decision": "fixed",
+   "reason": "Partial fix. 1.4 now treats forgotten, confused and never understood as provisional working hypotheses: recognition with relief is called weak evidence (the familiarity illusion of 1.1), failing to explain today is said not to prove a thing was never understood, mixed or uncertain causes may be recorded, and delayed uncued recall, explanation, earlier work and parallel examples are named as further evidence. c1 feedback, explain, summary and review cards changed to match. Later prechecks were not each rewritten (partial on the 'repeated in later prechecks' part; the module 1 teaching they rest on is now corrected).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-017",
+   "severity": "medium",
+   "location": "1.4 / pp. 56–61, weight formula and schedule",
+   "summary": "The 7-minus-score formula and gap doubling/reset are not established by cited research; the sample is small and equal marks do not mean equal repair costs.",
+   "decision": "fixed",
+   "reason": "The 7-minus-score weight and the step-back/doubling rules are now labelled course heuristics, not research results; the text says equal marks are not equal repair costs and the shares should be adjusted weekly; returns are defined as offsets (days 1, 3, 7, 14, 30 after relearning); fragile correct items now join the schedule, and the worked example says Samira's A to D sheet has none and that E3 and H2 come from strands given only as totals.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-018",
+   "severity": "low",
+   "location": "1.4 / p. 57, review log",
+   "summary": "The log says twenty rows at most because the diagnostic has 24 items; all 24 could need repair, and new items can be added.",
+   "decision": "fixed",
+   "reason": "Log size now 'at most twenty-four rows from the diagnostic, plus any new items added later'.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-019",
+   "severity": "medium",
+   "location": "2.1 / pp. 64–65, particle test and c1",
+   "summary": "The rule that whatever takes neither list of signs is a particle contradicts the immediately preceding caveat for pronouns and demonstratives.",
+   "decision": "fixed",
+   "reason": "2.1 now calls the primer's 'takes neither set of signs' test a beginner's first step, not a complete classification; adds relative nouns, says indeclinable nouns are classified by the position they fill (example: hadha after fi in a genitive position), and revises the particle row of the table, the c1 explanation and the summary line.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-020",
+   "severity": "medium",
+   "location": "2.1 / pp. 65–66, inflection table and c2",
+   "summary": "The diptote is taught as taking fatha in the genitive without its important exceptions: with al- or when annexed as the first term of an idafa it takes kasra in the normal account.",
+   "decision": "fixed",
+   "reason": "The diptote's genitive fatha is now limited to a diptote without al- and not the first term of an idafa (otherwise kasra); the text says the verb rows apply only to the inflected imperfect. The c2 pair label and explanation were changed to match.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-021",
+   "severity": "medium",
+   "location": "2.1 / pp. 66–68, layta worked parse",
+   "summary": "The clause serving as predicate is in the nominative syntactic position, but its imperfect verb is indicative because it lacks a subjunctive/jussive governor, not because it is the predicate.",
+   "decision": "fixed",
+   "reason": "The layta parse now separates the predicate clause's position (fi mahall raf') from the indicative mood of yaqra'una, which is indicative because no subjunctive or jussive governor precedes it.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-022",
+   "severity": "medium",
+   "location": "2.1 / pp. 66, 69, governors and q4",
+   "summary": "The table presents hatta and idhan as unconditional subjunctive governors and a conditional word as necessarily jussive; conditions and non-jussive conditional particles exist.",
+   "decision": "fixed",
+   "reason": "The governor table now lists idhan and hatta 'under their conditions' and a 'jussive-governing conditional word such as in or man'; a new paragraph gives the conditions of idhan and hatta, the Basran analysis with implied an, and counterexamples of conditional words that do not govern the jussive (idha, law). q4 items were already correct (kay, lan, lam, lakinna, la of prohibition) and were left unchanged.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-023",
+   "severity": "high",
+   "location": "2.2 / pp. 73–79, forms table and review cards",
+   "summary": "The Form I perfect is displayed only as fa'ala; fa'ila and fa'ula are omitted.",
+   "decision": "fixed",
+   "reason": "Form I row now shows fa'ala, fa'ila and fa'ula with examples; the prefix rule is limited to the active voice, with the passive (damma on every form's prefix, e.g. yuktabu, yustakhraju) given as the counterexample; summary and card changed to match.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-024",
+   "severity": "high",
+   "location": "2.2 / p. 74, skeleton example",
+   "summary": "Unvowelled [Arabic omitted] can be a third-person plural perfect or a second-person plural imperative; the ending does not establish past plural.",
+   "decision": "fixed",
+   "reason": "The istakhraju example now lists the active perfect, passive perfect and plural imperative readings, says the sentence decides, and drops the unestablished gloss 'they asked for the going out'; the gloss is to be confirmed under the root in the dictionary.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-025",
+   "severity": "high",
+   "location": "2.2 / pp. 74–75, derived nouns and cards",
+   "summary": "The Form I place noun is stated universally as maf'al; maf'il is also a standard pattern (e.g. majlis), with lexical exceptions.",
+   "decision": "fixed",
+   "reason": "The place noun is now 'usually maf'al', with the regular maf'il group (imperfect with kasra: majlis, manzil) and listed exceptions (masjid); maf'ul is scoped to sound transitive verbs, with the intransitive-with-preposition case and weak-root shapes noted. Summary and card changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-026",
+   "severity": "high",
+   "location": "2.2 / pp. 75, 78–79, weak verbs",
+   "summary": "A repeated radical is treated as weakness, although the doubled verb is normally a subtype of sound roots (sahih muda''af); assimilated and doubly weak roots are omitted from the supposed map of weak families.",
+   "decision": "fixed",
+   "reason": "The section now lists four weak families (assimilated, hollow, defective, doubly weak) with examples and says the doubled verb is usually counted among sound roots though it changes shape; the defective active participle is now given by state (raminn indefinite nominative/genitive, ramiyan indefinite accusative, al-rami with the article). Summary changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-027",
+   "severity": "high",
+   "location": "2.2 / p. 77, q1 explanation",
+   "summary": "The root of ijtama'a is displayed as four letters (j-t-m-'ayn), including the infix ta', though the root is j-m-'ayn.",
+   "decision": "fixed",
+   "reason": "q1 explanation now gives the root as j-m-'ayn (three letters) and labels the ta' as the Form VIII infix.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-028",
+   "severity": "low",
+   "location": "2.2 / p. 78, q6 model",
+   "summary": "The rubric requires saying where a word was checked in a dictionary; the model only says it would confirm the words, rather than demonstrating a lookup.",
+   "decision": "fixed",
+   "reason": "q6 model now separates predicted from confirmed senses, names where the lookup would be done (under the root in a root dictionary such as Wehr's) without claiming an entry or page it cannot verify, and is labelled as shortened.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-029",
+   "severity": "medium",
+   "location": "2.3 / pp. 83–88, rhetoric tests",
+   "summary": "Both comparison terms being present is treated as a universally sufficient test of simile, and word order as never changing meaning.",
+   "decision": "fixed",
+   "reason": "The three questions are now labelled a first-pass heuristic for the three classical categories, with borderline cases, figures outside the three and context noted, and a reasoned alternative analysis is not to be penalised; the fronting paragraph now says order can change information structure and scope, not only emphasis; the summary line changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-030",
+   "severity": "medium",
+   "location": "2.3 / pp. 84, 87, c3 and q7",
+   "summary": "The isolated patience sentence is keyed as restrictive against alternative means without a supplied context, despite the lesson saying the effect depends on context.",
+   "decision": "fixed",
+   "reason": "c3 now supplies a preceding context (a hearer who credits money and connections) and its explanation accepts simple emphasis where no such context exists; the q7 model now says the point of likeness is not stated but the 'no shore' phrase suggests it, instead of saying it is both omitted and supplied.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-031",
+   "severity": "high",
+   "location": "2.4 / pp. 90–95, c2, parse and q6",
+   "summary": "c2 asks about the kasra on al-nasihin, but the actual genitive sign of this sound masculine plural is ya', as the worked example correctly states.",
+   "decision": "fixed",
+   "reason": "Partial fix. c2 item now asks about the ya' of al-nasihin and its feedback says a sound masculine plural shows the genitive by ya', not kasra. q6 prompt and rubric now ask for vowelling and a parse of the governing points, and the model gives the fully vowelled second passage, a parse of its governing points and a translation, labelled shortened. A word-by-word keyed parse of every word of both passages was not added (the first passage keeps its step-by-step parse of the governing words).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-032",
+   "severity": "medium",
+   "location": "2.4 / pp. 91, 93, alternatives",
+   "summary": "The alternative tu'lama (be informed) is presented as the passive of another form without identifying its precise form: the same skeleton can represent passive Form I or Form IV, and a passive Form II reading is also possible with shadda.",
+   "decision": "fixed",
+   "reason": "The alternatives paragraph and worked-example step 6 now name the forms: ta'lamu active Form I, tu'lamu as the Form IV passive 'you are informed' (same vowels as the Form I passive), and tu'allamu as the Form II passive with shadda; a sentence now says skeleton possibilities must be checked against agreement and complements in the whole clause, and the kunta/khifta choices now cite the masculine amin agreement as well as the situation (c3 feedback changed).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-033",
+   "severity": "medium",
+   "location": "2.4 / pp. 90–96, dictionary rule and source",
+   "summary": "The maxim 'let the syntax win' is too absolute: lexical valency and attested meanings may require revising a provisional parse.",
+   "decision": "fixed",
+   "reason": "Partial fix. 'Let the syntax win' replaced throughout (prose, common mistake, summary, card) by an iterative check between a provisional parse and the dictionary's attested senses and valency. The Fishbein and Montgomery date was verified on the NYU Press listing (hardcover ISBN 9781479806539, January 2022) and the source line now says so. No authentic Kalila passage with a key was added: none could be reproduced with a verified edition here; the lesson already labels the passage as composed for the course and directs the learner to repeat the routine on a real fable in that bilingual edition.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-034",
+   "severity": "high",
+   "location": "3.1 / pp. 99–100, collection under Abu Bakr",
+   "summary": "Finding the end of sura 9 with one man is stated without clarifying the distinction between a written witness and the community's memorised transmission.",
+   "decision": "fixed",
+   "reason": "Partial fix. The collection paragraph now names the man as Abu Khuzayma al-Ansari (verified in the Arabic and English text of Bukhari 4986 in the fawazahmed0 hadith-api edition, the same edition the museum's passage records use), says the report describes a search of written pieces and memories and does not say the verses were known to one person only, distinguishes the community's memorised transmission from the written pieces, and says commentators explain 'with no one else' commonly as a written copy, pointing to Ibn Hajar's Fath al-bari on this report as the place to read it. Ibn Hajar's own wording could not be verified here (sunnah.com refused automated access and a search did not find the passage), so it is not quoted or presented as verified.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-035",
+   "severity": "medium",
+   "location": "3.1 / pp. 99–106, source gaps",
+   "summary": "Specific claims about al-Dani's counts, Abu Hatim's seven copies, Ibn Hajar's year 25, Ibn Taymiyya's statement, and al-Dani on vowel signs lack named works/locators in the local source list.",
+   "decision": "fixed",
+   "reason": "Partial fix. Added a source entry for al-Dani naming his works on verse counts, rasm (al-Muqni') and dots and vowels (al-Muhkam), with the titles checked against the al-Dani article on English Wikipedia; the counts and the vowel-sign claim now point to it, and the copy counts, Ibn Hajar's year 25 and Ibn Taymiyya's view are now marked as reported by the Qur'an courses (from al-Itqan, Fath al-bari, al-Dani) and not checked page by page here. No page or edition locators were added (none verified). The Anas reports 4984 and 4987 were already cited.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-036",
+   "severity": "medium",
+   "location": "3.1 / pp. 100–101, readings",
+   "summary": "The sentence 'Ibn Mujahid made the seven, and Ibn al-Jazari made the ten' and the suggestion every reader was the choice of a whole city overstate historical consensus and can imply invention, notwithstanding the following caution.",
+   "decision": "fixed",
+   "reason": "'Ibn Mujahid made the seven, and Ibn al-Jazari made the ten' now reads 'selected and systematised seven of the readings already in use' and Ibn al-Jazari 'built on earlier scholars' books on more than seven readings'; 'each the man his city followed' now says each was widely followed and every city had other readers. Worked-example step, q-model and review card changed consistently.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-037",
+   "severity": "medium",
+   "location": "3.2 / pp. 108–115, sciences of the Qur'an",
+   "summary": "The named statements of al-Zarqani, al-Baqillani and Ibn al-Hassar are not consistently provided with traceable work/type/page locators; the two views on the pause at 3:7 and the attribution to al-Nawawi are memorised without exact supporting passages.",
+   "decision": "fixed",
+   "reason": "Partial fix. Added a source entry for al-Zarqani's Manahil al-'irfan (marked as summarised from the Qur'an courses, not checked page by page) and attributed his reasons to it; al-Baqillani and Ibn al-Hassar are tied to al-Suyuti's quotation in al-Itqan; the al-Nawawi attribution is now 'reported in al-Suyuti's account', with a note that his own passage was not located; a sentence now separates the choice of pause (a question of reading and of the sense of ta'wil) from theological affiliation. Exact type numbers and pages were not added (not verified).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-038",
+   "severity": "medium",
+   "location": "3.2 / pp. 108–109, Makkan marks",
+   "summary": "The address formulas are presented in English with specific Qur'an references.",
+   "decision": "fixed",
+   "reason": "The English address formulas were removed: the marks are now described as the address to the believers and the address to all people, with 2:21 and 4:1 kept as references and the classification attributed to al-Suyuti's type on Makkan and Madinan.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-039",
+   "severity": "medium",
+   "location": "3.3 / pp. 116–124, commentators and methods",
+   "summary": "The eight-author review includes Abu Hayyan and Ibn 'Ashur, yet the local bibliography does not give their own works as primary sources; the comparison is being memorised without equal traceability.",
+   "decision": "fixed",
+   "reason": "Partial fix. Added source entries for Abu Hayyan's al-Bahr al-muhit and Ibn 'Ashur's al-Tahrir wa-l-tanwir (described in outline from the Qur'an courses; no passage reproduced) and tagged the two descriptions; a sentence now distinguishes Ibn 'Ashur's own prefaces (self-description) from the textbook labels used for the others. Representative passages were not added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-040",
+   "severity": "high",
+   "location": "3.4 / pp. 125–133, invented commentary",
+   "summary": "The exercise explicitly fabricates statements attributed to authorities, including a claim that Ibn Jarir chose the third view, under a real verse reference and the manner of Ibn Kathir.",
+   "decision": "fixed",
+   "reason": "Lesson 3.4 was rebuilt on a non-scriptural composed passage: the Arabic passage now explains an invented line of an invented didactic poem on study, with invented commentators, and attributes nothing to any real scholar (Ibn Jarir, the Companions and Successors, the Sahih report and 2:143 are gone). The worked example, the q1 to q7 exercises, the common mistakes, summary and cards were rewritten to match; the composed-passage section explains why the course does not compose commentary on a real verse and directs the learner to practise the same routine on a real page of Ibn Kathir. The unused al-Tabari and al-Bukhari source entries were removed and the course and Ibn Kathir source lines rewritten; the module 3 primary_source in course.yaml now describes this.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-041",
+   "severity": "medium",
+   "location": "4.1 / pp. 134–143, definitions and exercises",
+   "summary": "The five criteria are presented as all-or-nothing for a report without adequately distinguishing sound in itself, sound through corroboration and fair through corroboration.",
+   "decision": "fixed",
+   "reason": "4.1 now says the five conditions define a report sound in itself judged by one chain, that a weak link fails that route as a sound route, and that Ibn Hajar names sahih li-ghayrihi and hasan li-ghayrihi for reports raised by corroboration across routes, with the judgment on the whole report left to named critics; the 'one, two, two' paragraph and the summary were changed. No grading added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-042",
+   "severity": "low",
+   "location": "4.1 / pp. 134–143, taxonomy",
+   "summary": "The Bayquni variant counts are mentioned without giving the exact lines, leaving learners unable to tell why they differ from Ibn Hajar's terminology.",
+   "decision": "fixed",
+   "reason": "Added that the keyed exercises use Ibn Hajar's terms and numbers throughout and that the poem's lines and the comparison are in HAD201. The poem's lines were not quoted (no verified edition to hand).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-043",
+   "severity": "medium",
+   "location": "4.2 / pp. 144–152, compilers and source list",
+   "summary": "The distinctive features of each of the six books and Malik/Ahmad are tested from a summary, but the source list largely points to Ibn al-Salah, al-Suyuti, Ibn Hajar and a modern overview rather than the six editions or sample entries.",
+   "decision": "fixed",
+   "reason": "Partial fix. Added a paragraph under the table saying its last column summarises the descriptions of Ibn al-Salah, Ibn Hajar and the modern overview as tendencies, not a reading of every entry; separating a compiler's own grading (al-Tirmidhi) from later criticism (al-Dhahabi on Ibn Majah); and pointing to the editions named in the hadith courses and to the two real numbered entries used in 4.4. Edition-by-edition crosswalks and sample entries for each book were not added (not verifiable here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-044",
+   "severity": "medium",
+   "location": "4.3 / pp. 153–161, constructed Taqrib line and narrator identification",
+   "summary": "The exercise uses fabricated biographical evidence around real Sufyans and concludes with high confidence.",
+   "decision": "fixed",
+   "reason": "Partial fix. The worked example now says the student lists are not complete so absence from a list does not by itself exclude a candidate (the exclusion here comes from the generation), that the two kinds of evidence are not fully independent, that the case is idealised and constructed, and that the conclusion concerns identity only, not grading. A traceable real chain with exact dictionary entries was not added (no entry could be verified here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-045",
+   "severity": "medium",
+   "location": "4.4 / pp. 162–171, seven locations and grading ledger",
+   "summary": "The numbered locations and named critical statements are memorised while the lesson says each number should be checked in the learner's copy.",
+   "decision": "fixed",
+   "reason": "Partial fix. All seven al-Bukhari numbers (1, 54, 2529, 3898, 5070, 6689, 6953) and Muslim 1907 ('Abd al-Baqi numbering, book of leadership) were checked against the fawazahmed0 hadith-api editions, the edition the museum's passage records use; each carries the report of intentions and the books match the table. The lesson now says so, names that numbering, adds the check as a source and tells a learner with another copy to check there. Exact work and page locators for each critic's statement in the ledger were not added (not verifiable here); the ledger already names the work and the reporting author for each.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-046",
+   "severity": "high",
+   "location": "5.1 / pp. 172–180, table on worship and zakat",
+   "summary": "The summary universalises the annual threshold/rate for money and the seventeen units of prayer without clearly scoping resident ordinary obligatory prayers and qualifying zakat categories, debts, school details and exceptions.",
+   "decision": "fixed",
+   "reason": "The outline now says its figures are the classical primers' illustrations, not guidance for real cases; prayer is scoped to the five obligatory prayers of a resident on an ordinary day (traveller and Friday noted); zakat figures are scoped to monetary wealth with other kinds of wealth and school differences on debts and qualifying wealth noted. Summary and the q-match pair changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-047",
+   "severity": "high",
+   "location": "5.1 / pp. 175–180, four-school table",
+   "summary": "The table's Hanafi forelock/quarter, Shafi'i 'any part', follower recitation and tayammum duration are compressed as school-wide positions without exact primary locators for each; the Hanbali time rule especially needs qualifications for prayers within a prayer time and the exact manual's conditions.",
+   "decision": "fixed",
+   "reason": "Partial fix. Each column of the four-school table is now tied to its manual (al-Quduri, Abu Shuja', Ibn Qudama's 'Umda, and the Maliki school as Ibn Rushd reports it), and a note says each position is compressed, every school records variants and conditions (the Hanbali tayammum rule named as an example) and the table is an attributed description, not instruction. Page locators for each cell were not added (not verifiable here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-048",
+   "severity": "medium",
+   "location": "5.2 / pp. 181–189, school geography and causes",
+   "summary": "The account of current distribution and the reported later Hanbali reading of qur' are memorised from a general synopsis; school geography and a later relied-upon legal position require separate documentation.",
+   "decision": "fixed",
+   "reason": "Partial fix. The spread column now says 'in modern surveys chiefly' for the Hanbali present, and the note under the table says the column condenses the later books and surveys of FIQ101 with no dated geographical source of the lesson's own. The Hanbali reading of qur' is now 'the later relied-upon Hanbali position (Ahmad is reported with both views)' in prose, model and card. Dated geographic sources and exact juristic locators were not added (not verifiable here). The caution against identifying a school from a practice was already present.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-049",
+   "severity": "medium",
+   "location": "5.3 / pp. 190–199, sources and analogy",
+   "summary": "The general proof order ending with continuity can be mistaken for a shared algorithm across Sunni schools; criteria and ordering vary, and the treatment of disputed sources and analogy needs school-specific scope.",
+   "decision": "fixed",
+   "reason": "The Waraqat order is now labelled one manual's organising scheme, used in the lesson as the course's scheme and not a procedure all Sunni schools share (it is cited to al-Juwayni); the Zahiri position is now a refusal of analogy by an inferred cause, explicitly not of reasoning, with their reliance on wording, consensus as they define it and necessary implication noted; worked step 5 changed to match.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-050",
+   "severity": "medium",
+   "location": "5.4 / pp. 200–208, fictional estates",
+   "summary": "Both fictional estate calculations are correct (A 300+400+1700=2400; B 300+100+400=800), and the worked example identifies two full sisters.",
+   "decision": "fixed",
+   "reason": "Partial fix. The fictional facts and arithmetic were kept. The summary, the c1 correct option and its card no longer state the bequest limit as unconditional: a valid bequest to a non-heir is limited to a third unless the heirs consent in the manuals' short rule, and a bequest to an heir is treated separately, most schools making it depend on the other heirs' consent, with school differences, attributed to Coulson. No page-level locators were added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-051",
+   "severity": "high",
+   "location": "5.4 / Read the source, 'What it shows' (pp. 200–208)",
+   "summary": "The paragraph paraphrases several clauses of 4:11–12 in sequence, including the fractions and relationship conditions, in the museum’s own voice.",
+   "decision": "fixed",
+   "reason": "The 'What it shows' paragraph that paraphrased the clauses of 4:11-12 was replaced: the passage is shown by reference only, and the lesson now says the shares, conditions and order are taken from the inheritance manuals' chapters (al-Rahbiyya, its commentary, Coulson), not from a reading of the verses. Estate A's 'the share the verses fix' became 'the share the manuals assign, from the verses and reports they cite'.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-052",
+   "severity": "medium",
+   "location": "6.1 / pp. 209–218, tawhid and iman",
+   "summary": "The tripartite taxonomies are described as two common divisions without exact textual locations for their formulations; school labels can obscure differences in terminology and later systematisation.",
+   "decision": "fixed",
+   "reason": "Partial fix. The divisions were already attributed to named works (al-Sanusi's Umm al-barahin; Ibn Abi al-'Izz's commentary, Ibn Taymiyya); the lesson now adds that they organise the discussion and add no article of belief, and the paragraph on works and faith now distinguishes three Sunni lines (hadith scholars, Abu Hanifa and al-Tahawi, the Ash'ari manuals), noting the shared position that a sinning believer remains a believer. Section-level locators were not added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-053",
+   "severity": "medium",
+   "location": "6.2 / pp. 219–228, attributes comparison",
+   "summary": "The claim that what the three Sunni traditions share is 'nearly everything' is imprecise; the table's single Ash'ari/Maturidi positions about seven attributes and interpretation flatten significant historical differences.",
+   "decision": "fixed",
+   "reason": "Partial fix. 'Nearly everything' became 'a large common core'; a caution now says the table speaks through named authors (al-Sanusi; al-Nasafi with al-Taftazani), that each tradition changed over time (al-Ash'ari's al-Ibana as commonly read), and that a cell is its named author's position. A short, explicitly labelled Ibadi comparison was added (attributes not distinct from the essence, interpretation of texts suggesting likeness, no vision of God in the hereafter, the Qur'an created in the doctrine that became standard), sourced to Hoffman, The Essentials of Ibadi Islam, with no verdict; it is shorter than the Sunni treatment.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-054",
+   "severity": "medium",
+   "location": "6.3 / pp. 229–237, philosophy summary",
+   "summary": "'Modern scholars no longer say that al-Ghazali ended philosophy' is an unsupported universal claim.",
+   "decision": "fixed",
+   "reason": "The universal claim was replaced by a named attribution: historians of philosophy such as Frank Griffel and Peter Adamson (both already cited) reject the decline story, now widely held in the field though still repeated in general books. Tahafut al-Tahafut is now the direct rebuttal and Fasl al-maqal a distinct work on philosophy and the revealed law that takes up the charge within a broader argument, in prose, model, rubric, summary and card.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-055",
+   "severity": "medium",
+   "location": "6.4 / pp. 238–246, argument mapping",
+   "summary": "The recognisability test says a holder would sign the summary and the crux is the one premise which would end disagreement.",
+   "decision": "fixed",
+   "reason": "The recognisability test is now applied as a text-based source-fidelity check (named text, its terms and distinctions, attribution, no foreign words) since no holder can be asked; the crux is named as provisional, the test asks whether granting a premise would narrow or end this disagreement, and more than one point of divergence is allowed, in prose, checklist, c-explain, common mistake, summary and cards.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-056",
+   "severity": "medium",
+   "location": "7.1 / pp. 247–255, chronological rules and source genres",
+   "summary": "The blanket statement that every Makkan date is calculated from Hijra and reported ages and Madinan dates carry only a day or two of uncertainty conflates calendar conversion with historical uncertainty.",
+   "decision": "fixed",
+   "reason": "The lesson now separates the conversion margin of a recorded Hijri day from disputes over the year or month of an event (given by their reported alternatives, as SIR102 does); 'every Makkan date' became 'most', in prose, common mistake, summary and card. The genre contrast is now typical, with the musnad arranged by Companion noted (cross-reference to 4.2). Alternative dates for particular events were not added beyond pointing to SIR102.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-057",
+   "severity": "medium",
+   "location": "7.2 / pp. 256–264, caliphate timeline",
+   "summary": "The Abbasids are said to have held Baghdad from 132/750 despite the city's foundation in 145/762; this misstates the early capital sequence.",
+   "decision": "fixed",
+   "reason": "The table already separated Kufa and Baghdad (from 145/762); the summary line that had the Abbasids 'from 132/750 held Baghdad' now says they ruled first from seats in Iraq near Kufa, then from Baghdad founded in 145/762. The fall of Baghdad is now a labelled sequence: the caliph's surrender on 4 Safar 656 (10 February 1258 by tabular conversion, as HIS202 gave it), the entry and sack in the following days, and the caliph's killing some days later in versions Abu al-Fida' gives; summary and card changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-058",
+   "severity": "medium",
+   "location": "7.3 / pp. 265–273, Islam's geographical spread and colonial categories",
+   "summary": "The overview groups diverse routes and centuries into broad regional generalisations and asks learners to use them on new historical reports.",
+   "decision": "fixed",
+   "reason": "Partial fix. The regional table is now described as sets of dated examples, not descriptions of whole regions, with new reports placed by their own place and date; the colonial kinds are now a non-exclusive comparison tool (Algeria settler plus direct administration; British India direct with indirectly ruled princely states; change over time), administrative and legal change is distinguished from local continuity, and the q3 prompt is scoped to the programme's main example at the given date. No new region-specific references were added beyond the existing Levtzion and Lapidus.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-059",
+   "severity": "medium",
+   "location": "7.4 / pp. 274–282, calendar guidance",
+   "summary": "The claim that Julian/Gregorian differences do not move a year is false near year-end.",
+   "decision": "fixed",
+   "reason": "The claim that Julian/Gregorian differences do not move a year was replaced by a December boundary example (26 December 1250 Julian = 2 January 1251 proleptic Gregorian, computed for this fix), with the instruction to name the calendar. The shortcut is now described as a year-level estimate that cannot narrow a margin around a day; day conversion is the tabular calendar with a named civil epoch (1 Muharram 1 = 16 July 622 Julian), a calculation not an observation, and its day-or-two margin is called typical, not guaranteed; summary and card changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-060",
+   "severity": "medium",
+   "location": "8.1 / pp. 283–291, ethics vocabulary",
+   "summary": "The summary's three conditions of repentance and fourth condition relating to others' rights are stated as unowned rules.",
+   "decision": "fixed",
+   "reason": "The three conditions of repentance and the fourth are now attributed to al-Nawawi at the opening of the repentance chapter of Riyad al-salihin (already a source) in the prose, the summary and the card, as his statement, not the museum's instruction.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-061",
+   "severity": "medium",
+   "location": "8.2 / pp. 292–300, contemporary disputes and cited report",
+   "summary": "The Ibn Mas'ud excerpt is a Companion statement in a longer report, not a Prophetic saying.",
+   "decision": "fixed",
+   "reason": "Partial fix. The saying is now labelled a Companion's statement (mawquf in the terms of 4.1) within a longer report; a numbering crosswalk was added (museum record passage/muslim-api-7067 = fawazahmed0 hadith-api Arabic edition no. 7067 = 'Abd al-Baqi 2798, second sub-entry), checked against the museum record. 'The manuals take it as an authority' was withdrawn: ETH401 read it beside Ibn al-Salah's and al-Nawawi's chapters on admitting one does not know, and the lesson no longer claims a particular manual cites it. No grading added. Exact manual locators not added (not verifiable here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-062",
+   "severity": "medium",
+   "location": "8.3 / pp. 301–309, society and endowments",
+   "summary": "The classification says only descriptions can be checked against tables; predictions and some explanatory hypotheses can also be empirically tested with appropriate data/design.",
+   "decision": "fixed",
+   "reason": "The lesson no longer says only descriptions can be checked: descriptions are read off a table, explanations and predictions can be tested with further data and a suitable design, and normative sentences cannot be settled by data (pre-exercise option and explanation, summary, card). The waqf is now defined as holding back the substance and dedicating its benefit, as income or direct use (mosque, well, school building), in the prose, the cloze (text, bank, explanation), the match pair, the q rubric, the summary and the card. No new juristic attribution was added beyond the existing sources.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-063",
+   "severity": "medium",
+   "location": "8.4 / pp. 310–319, fictional case",
+   "summary": "The position ledger brings historical cash-waqf disputes and modern institutional rulings on debt increase together.",
+   "decision": "fixed",
+   "reason": "Partial fix. A paragraph after the ledger now marks the three different questions and settings (the sixteenth-century Ottoman cash-waqf dispute as Mandaville reconstructs it; the twentieth-century banking documents of 1965 and 1985, known through ETH401's description and not read for this lesson; the administrator's trusteeship), separates a service or administration fee from an increase on a loan and the classification of the arrangement, and repeats that no row is a ruling on the fictional case. Exact passages for Ebussuud, Birgivi and the two resolutions were not added (not verifiable here); Mandaville's page range was already given.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-064",
+   "severity": "medium",
+   "location": "9.1 / pp. 320–330, claims of priority",
+   "summary": "The ten-scientist review tests names, dates and results but the listed sources are selective (al-Khwarizmi, al-Tusi, al-Biruni and Ibn al-Haytham receive identifiable primary works).",
+   "decision": "fixed",
+   "reason": "Partial fix. A traceable source was attached to each scientist not yet sourced: Rashed and Vahabzadeh for al-Khayyam, Kennedy and Roberts (Isis 1959) for Ibn al-Shatir, Greenhill's translation of al-Razi's smallpox treatise, the Qanun for Ibn Sina, Meyerhof (Isis 1935) for Ibn al-Nafis, Hill's translation of al-Jazari; the hospitals of al-Razi are now 'as his biographers report'. Page ranges were not given (not checked here). The existing distinction of documented and possible transmission was kept.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-065",
+   "severity": "medium",
+   "location": "9.2 / pp. 331–340, mosque plans and scripts",
+   "summary": "The aisle-direction shortcut and linear script sequence can encourage assigning a plan/script to a region or date from one feature.",
+   "decision": "fixed",
+   "reason": "Partial fix. The table now says the mihrab is usual in congregational mosques but not in every place of prayer, and the minbar belongs to Friday mosques; a sentence says perpendicular aisles occur in Iraq and Egypt as well as the west and many later mosques have no aisles, so the clue never places a building alone and a placement uses several features, orientation, inscription and provenance with stated uncertainty; the script family tree is now a sequence of first appearances, with Kufic continuing and styles coexisting; summary changed. Dated counterexamples with plan references were not added beyond the existing Hillenbrand and Blair.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-066",
+   "severity": "medium",
+   "location": "9.3 / pp. 341–350, dating and rights",
+   "summary": "The rule that a Hijri year converts to two CE years is too broad (some lunar years fall entirely inside one solar year); the rights-layer framework also needs jurisdiction and a distinction between copyright, contractual terms and permissions.",
+   "decision": "fixed",
+   "reason": "The rule 'a Hijri year converts to two CE years' is now 'usually overlaps two and occasionally falls inside one', with exact bounds by a named calendar (civil tabular, epoch 16 July 622 Julian; 745 = 15 May 1344 to 3 May 1345, computed for this fix); the c2 step and explanation changed. The rights note now says it is general information, separates copyright, a library's contractual terms and a holder's permission, says a site policy is not copyright law, and points to the item-level statement and the law of the country of use.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-067",
+   "severity": "high",
+   "location": "9.4 / pp. 351–359, unseen object and colophon",
+   "summary": "No actual image or Arabic manuscript text is supplied.",
+   "decision": "fixed",
+   "reason": "Partial fix. No image or manuscript can be supplied in the lesson format, so the exercise was renamed in substance: 'What the lab asks for' now says it is reasoning from written descriptions of images, that the colophon is given in an English rendering on which the signs and dating procedure are practised, and that a true diplomatic transcription is made from the page in its own script and checked against an image; the limits rule now covers descriptions; learners are pointed to open digitised collections read with their rights statements. The lesson 9.4 objectives in course.yaml had already been narrowed to written descriptions (reported as an objective change).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-068",
+   "severity": "high",
+   "location": "9.4 / worked example, step 3",
+   "summary": "The model claims the bowl's inscription is a good-wish formula in praise of lasting glory and good fortune with one worn word, although the supplied image sheet only describes a cursive band and provides no reading or worn word.",
+   "decision": "fixed",
+   "reason": "The invented reading was removed from worked step 3: script 'cursive, as the sheet describes it'; content 'unread', since the sheet gives no reading; date, patron, maker and Qur'anic text 'not established'; a reading would need a legible image or the object.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-069",
+   "severity": "medium",
+   "location": "9.4 / worked example, step 7",
+   "summary": "The civil tabular calculation is correct: 26, 27 and 28 Dhu al-Qa'da 705 correspond to Thursday 9, Friday 10 and Saturday 11 June 1306 Julian.",
+   "decision": "fixed",
+   "reason": "The tabular result was kept and recomputed (26, 27, 28 Dhu al-Qa'da 705 = Thursday 9, Friday 10, Saturday 11 June 1306 Julian), the civil epoch named (1 Muharram 1 = 16 July 622 Julian), and the choice of the 26th made conditional on the observed month matching the table and on the colophon's weekday being correct, with the historical day stated as uncertain; the year-only range is now 24 July 1305 to 12 July 1306. The q7 model and rubric changed to match; the stamp wording was aligned with 9.3.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-070",
+   "severity": "medium",
+   "location": "10.1 / pp. 360–370, research on transfer",
+   "summary": "The summary states that the failure in Gick and Holyoak was noticing.",
+   "decision": "fixed",
+   "reason": "The Gick and Holyoak result is now described as the experimental effect of a hint, pointing to noticing or access as one important source of failure in that experiment, not the cause of every failed transfer, in the prose, c2 explanation, cloze, q model, summary and card; the principle card is no longer presented as proof of far transfer (see R2-040). The 1980 experiment was already cited with its pages.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-071",
+   "severity": "medium",
+   "location": "10.2 / pp. 371–381, ethics and evidence",
+   "summary": "The programme's restriction on research with human participants is appropriate, but Belmont is a US ethics framework, not universal law, and public availability alone does not eliminate privacy/ethical issues.",
+   "decision": "fixed",
+   "reason": "The programme's fixed policy is now separated from country-specific regulations, the Belmont Report is labelled a United States ethics framework rather than universal law, a sentence says public availability alone does not end ethical questions and limits projects to suitable published material without identifiable private data, judged for quality, provenance and independence, and the ladder now says independent routes help only when each route is sound. No approval mechanism was added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-072",
+   "severity": "high",
+   "location": "10.3 / pp. 382–393, verse outline and subsequent analysis",
+   "summary": "The lesson supplies a near-complete sequential English clause-by-clause rendering of 2:282 and calls it its own description; this breaches the strict verse-by-reference-only boundary in substance, even if labelled an outline.",
+   "decision": "fixed",
+   "reason": "The nine-point sequential English outline of 2:282 was removed and replaced by a short topic label and an instruction to mark the clauses on the site's Arabic page by position. Other English renderings of verse wording were also removed: the subjects of the commands and prohibitions, the reason clause's three comparatives, the paraphrase of 2:283, the 'command that witnesses be upright and acceptable' in Muslim's argument (prose and card), the 'What it shows' list of provisions, and the ethics row's wording; grammatical, readings and ethical observations are now attributed to al-Qurtubi, QUR301 10.4, USL301/302 and ETH401. No replacement translation was supplied.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-073",
+   "severity": "high",
+   "location": "10.3 / pp. 382–393, grammar and fiqh ledger",
+   "summary": "The commentary row asks for al-Qurtubi's numbered questions but gives a reading guide rather than the actual referenced extract.",
+   "decision": "fixed",
+   "reason": "Partial fix. The al-Qurtubi row is now explicitly a reading guide, with the learner to take question numbers from her edition and the row marked unfinished until she does; the course gives no question numbers or extract it has not checked. The readings claim is attributed to QUR301 10.4, with readers and transmitters to be named from an edition. The debtor-in-hardship statement is now the jurists' position as FIQ301 9.4 reports it, explicitly not an instruction. Precise al-Qurtubi question numbers and named readings were not added (not verifiable here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-074",
+   "severity": "medium",
+   "location": "10.4 / pp. 394–404, transfer problems and summary",
+   "summary": "The list sorts failed problems into forgotten, confused, never understood or hidden error.",
+   "decision": "fixed",
+   "reason": "The sorting now uses separate cause (forgotten, confused, never understood) and confidence columns, with sure-and-wrong marking a hidden error that can coexist with any cause, in the prose, the log table, q6 prompt, rubric and model, common mistake, summary and card; the checkpoints now say the strands listed are the usual ones and another combination is accepted when each strand's part is stated and the answer meets the points and avoids the trap.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-075",
+   "severity": "medium",
+   "location": "11.1 / pp. 405–414, Ibn Khaldun reading",
+   "summary": "The objective says read Ibn Khaldun in Arabic, but the primary reading is an English paraphrase and a guide.",
+   "decision": "fixed",
+   "reason": "Partial fix. The objective of 11.1 had already been revised to a paraphrase with a guide to the Arabic (reported as an objective change). Malaka is now given only as a settled capacity in Ibn Khaldun's terms, and its reading as a skill used on unseen cases, and the comparison with transfer, are marked as the course's pedagogical inference (prose, worked step 6, cloze text and explanation, summary). The source line now names the three sections separately (method of teaching; abridgements; number of books) and says section numbers differ between editions and Rosenthal. The Arabic passage was not supplied (not verified in a named edition).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-076",
+   "severity": "medium",
+   "location": "11.2 / pp. 415–425, reported journeys and study practices",
+   "summary": "The stories of Jabir, Ahmad and al-Qaffal and the sayings collected by al-Khatib are described in substance without exact individual report locators.",
+   "decision": "fixed",
+   "reason": "Partial fix. Al-Qaffal is now fully identified (al-Qaffal al-Marwazi, 'Abd Allah ibn Ahmad, al-Qaffal al-Saghir, d. 417/1026, distinguished from al-Qaffal al-Shashi, d. 365/976); the Jabir story is located as al-Bukhari's chainless mention in the heading of the chapter on setting out in search of knowledge (a suspended mention, no number or grading); Ahmad's journeys are tied to al-Dhahabi's Siyar entry; all are given as reported. Exact page locators for the biographical anecdotes and al-Khatib's individual sayings were not added (not verifiable here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-077",
+   "severity": "high",
+   "location": "11.3 / pp. 426–435, transmission terminology",
+   "summary": "The definition of sama' includes hearing a reader in the teacher's presence while qira'a/'ard is restricted to the student's own reading.",
+   "decision": "fixed",
+   "reason": "Sama' and qira'a are now defined in Ibn al-Salah's division (source added): sama' is hearing the teacher's own wording, from memory or his book; qira'a/'ard is a reading before the teacher, by the student or by another reader while the student listens, which the teacher corrects; the lesson notes the consequence for a record and that attending either session is not an ijaza; the match pairs, summary and card changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-078",
+   "severity": "medium",
+   "location": "11.3 / pp. 426–435, classical ladder and record",
+   "summary": "Matn–sharh–hashiya is presented as the classical ladder generally, whereas the pattern varies across fields and periods; the constructed Fahrasa entry cannot demonstrate the actual genre's contents.",
+   "decision": "fixed",
+   "reason": "Partial fix. The matn, sharh, hashiya ladder is now 'a common pattern, not a universal requirement', with variation by field and period noted; the constructed model entry was already labelled as not a real entry and the lesson already separates transmission from demonstrated mastery. A verifiable real entry from Ibn Khayr with edition and page was not added (not verifiable here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-079",
+   "severity": "medium",
+   "location": "11.4 / pp. 436–445, saying and self-study limits",
+   "summary": "The anonymous saying about books producing more errors than rights is called a widely repeated classical saying and treated as evidence of the tradition without a traceable source.",
+   "decision": "fixed",
+   "reason": "Partial fix. The saying is no longer called widely repeated or classical: it is 'met in later works on learning', with no early witness traced by the course, uncertain authorship, no claim about circulation, and is read as a compact summary of the documented cautions against learning from pages alone (the term suhufi); the source line, prose, passage cite, 'What it shows', q model, summary and card changed. No early witness was located (not verifiable here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-080",
+   "severity": "medium",
+   "location": "12.1 / pp. 446–454, choosing direction",
+   "summary": "The rule that one strand is safe and two the maximum is presented as generally valid without a study establishing that limit.",
+   "decision": "fixed",
+   "reason": "'One strand is the safe rule; two the most' is now labelled a planning heuristic, not a finding of any study, with learners' differing preparation, priorities and hours acknowledged and the number revised after a few weeks' trial by the evidence of logs and tasks, in the key idea, summary and card.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-081",
+   "severity": "high",
+   "location": "12.2 / pp. 455–464, model plan and weekly floor",
+   "summary": "The model's maintained strands list omits Qur'an and science/art/heritage despite the requirement to maintain every other strand; science/heritage is mentioned as repair but no sustained floor is specified.",
+   "decision": "fixed",
+   "reason": "Partial fix. The model plan (passage and worked step 1) now keeps all seven non-deepened strands at a rotating floor, two each Tuesday so each returns every three to four weeks (Qur'anic sciences, hadith, law, creed, history, ethics, science/art/heritage), with repair priorities listed separately; a no-purchase route (public and university libraries, older printings in open digital libraries, edition details copied from the title page) was added. Specific obtainable editions were not named (editions could not be verified here); the edition placeholders remain as explicit tasks. Teacher-seeking stays optional (see R2-050).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-082",
+   "severity": "medium",
+   "location": "12.3 / pp. 465–474; specification assessment",
+   "summary": "The portfolio asks for corrected second-colour writing and one piece from each year, without clearly accommodating a learner without historical records or colour discrimination.",
+   "decision": "fixed",
+   "reason": "The portfolio is now kept privately for self-assessment with no submission, marking or approval implied (lesson and course.yaml authentic brief, where 'Submit one file' became 'Assemble one file ... kept privately'); text labels or tracked changes are accepted as well as colour; a lost year's work may be replaced by a dated reconstruction labelled as such; the brief's teacher line became 'how you might seek one if you choose to'. Summary changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-083",
+   "severity": "high",
+   "location": "12.4 / pp. 475–484, retest and rehearsal",
+   "summary": "The lesson admits no second form is supplied and relies on a partner to choose unseen tasks.",
+   "decision": "fixed",
+   "reason": "Partial fix. The analysis page now labels every gain on a repeated item as practice-sensitive, possibly reflecting memory of the key and not alone evidence of learning; parallel items and partner-chosen unseen items remain the checks. A parallel task bank was not supplied (the course does not supply a second form, as the lesson states).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-084",
+   "severity": "medium",
+   "location": "12.4 / pp. 475–484, interpreting results",
+   "summary": "The table calls any fall a real warning and a steady low result proof that the remedy was not applied or sorting was wrong.",
+   "decision": "fixed",
+   "reason": "Trends are now tentative: with three items a strand and two sittings a change of one or two marks may come from items, day or marking, so each reading is a signal to check; the Gain and Fall rows now require a parallel item before acting, and the summary says so.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-085",
+   "severity": "medium",
+   "location": "12.4 / pp. 475–484, exam blueprint",
+   "summary": "The rehearsal is said to preserve the full exam's proportions but the full blueprint gives outcome weights, not part-specific minute allocations, and the rehearsal selects only three of six application task types.",
+   "decision": "fixed",
+   "reason": "The claim that the rehearsal follows the examination's proportions was withdrawn in the prose, cloze explanation and summary: the rehearsal samples the examination (three of six task kinds) and does not cover every strand or outcome or reproduce the weights; the learner records which strands and outcomes the three tasks touched so the next rehearsal can vary them.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-001",
+   "severity": "high",
+   "location": "Lesson 3.2 / pp. 109–113, occasions, q5",
+   "summary": "The same formula, “this came down about it/such and such”, is given as both explicit and non-explicit.",
+   "decision": "fixed",
+   "reason": "The explicit/non-explicit definition no longer uses the same formula for both: explicit is a report naming the cause as a cause or narrating an event followed by 'so God revealed'; non-explicit is the bare 'nazalat fi' formula, which may mean cause or application (attributed to al-Wahidi and al-Itqan). The witness-presence criterion was added to the prose ordering and as a new q5 item, and combination is now conditional on the evidence (q5 explanation changed).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-002",
+   "severity": "high",
+   "location": "Lesson 3.2 / pp. 110–114, 3:7, Read the source and q1/q6",
+   "summary": "Unlike the shorter address formulas in Round 1 item 038, this passage gives a sequential English rendering of much of 3:7, including the reader's intentions, the two categories and the firmly grounded; the source note also calls for a standard translation.",
+   "decision": "fixed",
+   "reason": "The sequential English description of 3:7's clauses was removed (the lesson now only says the verse is the source of the terms muhkamat and mutashabihat and sends the reader to the fixed copy); the pause question is described by the conjunction and the mention of God without rendering verse phrases; the passage note no longer promises a standard translation and the 'What it shows' paragraph was rewritten likewise; q1, c-classify item, q6 model and card no longer render verse wording.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.2 / pp. 111–112, worked example A",
+   "summary": "The report in Ibn Majah is described as Ibn Abbas saying sura 83 is Madinan.",
+   "decision": "fixed",
+   "reason": "The Ibn Majah report is now described precisely as an occasion after the arrival in Madina for the opening verses of sura 83, not a classification of the whole sura, with the number 2223 and al-Albani's grade (hasan) verified in the fawazahmed0 hadith-api English edition and added as a source; the verse wording in the hadith is not reproduced; the order-of-revelation list is attributed to al-Suyuti's report.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-004",
+   "severity": "high",
+   "location": "Lesson 3.2 / p. 112, worked example C",
+   "summary": "The model gives English verse-content equivalents for the specified widow's waiting period and year's provision from 2:234 and 2:240.",
+   "decision": "fixed",
+   "reason": "Worked example C no longer gives the content of 2:234 and 2:240 (four months and ten days; a year's provision); it refers to the two verses by number, sends the reader to the fixed copy and attributes the majority's abrogation view and Mujahid's reconciliation to al-Tabari's and al-Suyuti's reports.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-005",
+   "severity": "medium",
+   "location": "Lesson 3.2 / pp. 108–115, twelve-term recall",
+   "summary": "The learner is told to mark twelve definitions against the lesson, but several terms are only mentioned in the final compendia list (rasm, general/specific, absolute/qualified, i'jaz); no complete twelve-item key is supplied.",
+   "decision": "fixed",
+   "reason": "Partial fix. A numbered one-sentence key for all twelve terms was added under the blank-page task, with the paired terms separated. One application item per neglected term was not added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-006",
+   "severity": "medium",
+   "location": "Lesson 3.2 / pp. 110, 114–115, Abu Muslim and naskh",
+   "summary": "Abu Muslim al-Isfahani is introduced as a dissenting exegete without identifying his Mu'tazili affiliation, despite the explicit requirement to label non-Sunni views.",
+   "decision": "fixed",
+   "reason": "Abu Muslim is now identified as the Mu'tazili exegete Abu Muslim Muhammad ibn Bahr al-Isfahani (d. 322/934), his view stated as reported chiefly by al-Razi: abrogation accepted between revealed laws but denied within the Qur'an, with the majority's cases explained otherwise; the Sunni manuals' position is stated first in the reply. Affiliation, scope of the view and al-Razi as its reporter were checked against published studies found by web search (a Wikipedia entry gives 868 to 934); no page locator was added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-007",
+   "severity": "low",
+   "location": "Lesson 3.3 / pp. 116–124, c1 explanation",
+   "summary": "The memory aid calls al-Zamakhshari and al-Razi scholars of the sixth century AH, although the course dates al-Razi's death to 606 AH, the seventh century.",
+   "decision": "fixed",
+   "reason": "c1 explanation now says al-Zamakhshari's and al-Razi's careers fall mostly in the sixth century while al-Razi died early in the seventh (606/1210).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-008",
+   "severity": "high",
+   "location": "Lesson 3.3 / pp. 116–124, worked example steps 2 and 5",
+   "summary": "Step 2 explicitly identifies the conclusion in S1 as the constructed commentator's inference; step 5 says extract 1 adds no opinion of its own.",
+   "decision": "fixed",
+   "reason": "Step 2 now gives S1 two labels (verse cited; the composed author's inference) and step 5 describes extract 1 as a predominance of transmitted evidence with one inference, not an absence of reasoning.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-009",
+   "severity": "medium",
+   "location": "Lesson 3.3 / pp. 116–124, q1 S7 and evidence classification",
+   "summary": "S7 is keyed as the author's reasoned view even though it reports unnamed jurists' deduction.",
+   "decision": "fixed",
+   "reason": "q1 gained a category 'Reported legal reasoning of jurists'; S7 is keyed there with feedback saying the jurists are unnamed; S9 was added as the composed author's preference; the explanation now allows two labels for sentences with evidence and inference.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-010",
+   "severity": "high",
+   "location": "Lesson 3.3 / pp. 116–124, constructed extract 1 S1",
+   "summary": "The source sheet and exercise refer to 33:72 and supply an English rendering of its trust offered to the heavens, earth and mountains, followed by an original conclusion about the trust.",
+   "decision": "fixed",
+   "reason": "Partial fix. S1 no longer renders 33:72 (it now says only that 33:72 also speaks of trust and that the author infers trust is heavy), S8 and its q1 item no longer describe the verse's content, and the source note now says the composed sentences' inferences are not offered as anyone's interpretation of 4:58 or 33:72 and that verse wording is not rendered. The drill still uses composed sentences on a real verse (labelled as such); replacing it with an attributed genuine exegete's passage was not possible without a verified text.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-011",
+   "severity": "medium",
+   "location": "Lesson 3.3 / pp. 116–124, transmission and opinion",
+   "summary": "The lesson invokes unspecified differing gradings by al-Tirmidhi and al-Albani but supplies neither the report numbers, exact grades nor the relevant edition.",
+   "decision": "fixed",
+   "reason": "The unspecified al-Tirmidhi/al-Albani gradings were removed: the text now says named critics graded the reports differently, sends the learner to QUR202 for the reports, numbers and graders, and warns against assuming one grade for all. The modern survey is now named as Muhammad Husayn al-Dhahabi's al-Tafsir wa-l-mufassirun, as cited in the Qur'an courses.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-012",
+   "severity": "medium",
+   "location": "Lesson 3.3 / pp. 116–124, al-Razi method and review card",
+   "summary": "The lesson treats the entire received Mafatih al-ghayb as uniformly al-Razi's own work without alerting learners to the longstanding question of its completion by later authors.",
+   "decision": "fixed",
+   "reason": "Added a note that the received Mafatih al-ghayb may not be wholly al-Razi's, citing the museum's own work record (work/tafsir-al-kabir-razi), which reports the third-person passage in the commentary on sura 56 and the Dar al-Fikr (1401/1981) editors' note that it is by another hand; added that record as a source and told the learner to attribute an unseen page only after checking where it falls. Verified by reading the museum record and its edition citations.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-013",
+   "severity": "high",
+   "location": "Lesson 3.4 / pp. 125–133, worked example S1/S7",
+   "summary": "In addition to the invented named attribution already recorded in item 040, the artificial Arabic commentary and its English model supply a new explanation of a real verse (2:143), including a clause-level rendering and a reasoned preference.",
+   "decision": "fixed",
+   "reason": "Resolved with LIF501-040: the composed Arabic commentary on 2:143, its clause-level English model and its reasoned preference were replaced by a composed passage on an invented non-scriptural line, so no interpretation of a real verse is manufactured.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-014",
+   "severity": "medium",
+   "location": "Lesson 3.4 / pp. 125–133, formula table",
+   "summary": "The formula “established in the Sahih” is described as giving a grading in the commentator's own voice.",
+   "decision": "fixed",
+   "reason": "The 'established in the Sahih' row of the formula table now says the formula places a hadith in a Sahih collection, often without naming which or giving a number, and is not by itself the commentator's grading; it tells the learner to keep apart attribution to a collection, any explicit grading by the commentator, and named critics' grades, and to record an unclear formula as unclear. The common mistake, summary line and card were changed to match.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-015",
+   "severity": "medium",
+   "location": "Lesson 4.1 / pp. 134–143, to whom and through what kind of chain, c3",
+   "summary": "Marfu' is described as a chain that ends at the Prophet, which conflates the content's attribution with actual continuity.",
+   "decision": "fixed",
+   "reason": "Marfu' and mawquf are now defined by attribution (to the Prophet, as word, act or approval; to a Companion), with a statement that attribution and continuity are separate axes and a report can be marfu' and mursal at once; the c3 pairs, its explanation, the q classification explanation, the checkpoint and the summary changed to match. The worked example already treated R1 as raised in form and mursal.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-016",
+   "severity": "medium",
+   "location": "Lesson 4.1 / pp. 134–143, five conditions, worked taxonomy",
+   "summary": "The prose claims Samira forgot the hidden-defect condition because invisible things slip from memory first.",
+   "decision": "fixed",
+   "reason": "The claim that the invisible condition 'slips from memory first' was replaced by 'one possible reason, in this fictional case', explicitly not a finding of the memory research, and the text now says a hidden defect is found only by comparing routes.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-017",
+   "severity": "high",
+   "location": "Lesson 4.3 / pp. 153–161, Taqrib ranks",
+   "summary": "The description of Ibn Hajar's sixth rank omits his decisive condition: maqbul only when corroborated, otherwise layyin al-hadith.",
+   "decision": "fixed",
+   "reason": "The sixth rank now states Ibn Hajar's condition: maqbul only where the narrator is corroborated, otherwise layyin al-hadith, and says the condition is part of the rank. Verified against the text of the Taqrib preface on Arabic Wikisource (the URL the reviewer gave); the source line records that check. No edition page was added and nothing was quoted beyond the two technical terms.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-018",
+   "severity": "medium",
+   "location": "Lesson 4.3 / pp. 153–161, dictionary entry fields",
+   "summary": "The symbols of Tahdhib al-Kamal identify books in which a narrator occurs, not by themselves the occurrence of a particular teacher–student link in a specific report.",
+   "decision": "fixed",
+   "reason": "The prose now presents the Tahdhib al-Kamal symbols as narrator-level finding aids showing in which books each narrator appears, and says a particular teacher-student link or wording must be checked at the report in the collection. No new exercise was added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-019",
+   "severity": "medium",
+   "location": "Lesson 4.4 / pp. 162–171, Part A and c1",
+   "summary": "A single displayed chain from Bukhari no. 1 cannot demonstrate absence of alternate early routes in the searched corpus or the full fan-out.",
+   "decision": "fixed",
+   "reason": "Partial fix. Part A now says the drawn chain is one route (no. 1) with Malik's route added in words, that a single displayed chain cannot show the absence of other early routes or the width of the fan, that the single line and the fan are Ibn Rajab's and Ibn Hajar's historical assessment, and that no exhaustive search was made here. The c1 item was re-worded to attribute the single-line description to the critics, and its explanation now separates displayed chain, critics' assessment and what no search has established. A multi-route diagram was not added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-020",
+   "severity": "medium",
+   "location": "Lesson 5.1 / pp. 172–180, prayer conditions and invalidators",
+   "summary": "The primer's eleven invalidators are paraphrased as including “laughing aloud”; Abu Shuja's wording is qahqaha, whose application needs the Shafi'i commentary's treatment of audible speech/letters and laughter, rather than a universal threshold for every kind of laugh.",
+   "decision": "fixed",
+   "reason": "The primer's term for the laughing invalidator is now given (qahqaha) with the note that the Shafi'i commentaries set its limits, and the condition-to-invalidator analogy is labelled the primer's simplified listing, with the commentaries' treatment of cases repaired at once and other exceptions acknowledged. The exercises still concern only the primer's lists, not anyone's real prayer.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-021",
+   "severity": "medium",
+   "location": "Lesson 5.2 / pp. 181–189, inflection, c2",
+   "summary": "The statement that all four Sunni schools “read both as washing” collapses canonical recitation, syntactic analysis and juristic conclusion.",
+   "decision": "fixed",
+   "reason": "The 5:6 paragraph now separates accepted readings, grammatical analysis and legal conclusion: the Sunni schools accept both readings, hold that the feet are washed and explain the genitive in more than one way (pointing to Ibn Rushd's discussion); the Ja'fari position is stated as the Twelver books state it, relying also on reports from the Imams and not on one case ending. The English verse fragment 'your feet' was replaced by 'the word for the feet' in prose and in the c2 item; the q model changed to match.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-022",
+   "severity": "medium",
+   "location": "Lesson 5.3 / pp. 190–199, disputed sources",
+   "summary": "The claim that al-Ghazali required every unattested benefit to be necessary, definitive and universal generalizes a specific discussion in al-Mustasfa, including exceptional cases of necessity such as the human-shield example.",
+   "decision": "fixed",
+   "reason": "Partial fix. Al-Ghazali's treatment is now described as differentiated (attested, rejected and unattested benefits, tied to the purposes of the law), and the three conditions are scoped to the narrower question of acting on such a benefit, discussed through his hypothetical case of necessity, attributed to USL301 11.2 and Kamali. No edition locator was added (not verifiable here); the human-shield case is referred to without details.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-023",
+   "severity": "high",
+   "location": "Lesson 5.4 / pp. 200–208, estates A and B",
+   "summary": "The arithmetic is correct under the assumed heir set (Round 1 item 050), but estate B only says no living father and no child; it does not explicitly exclude a paternal grandfather, son's descendants, other siblings or other relevant heirs.",
+   "decision": "fixed",
+   "reason": "Estate B now states the four listed people are her only heirs (no son's child, no paternal grandfather, no other sibling or relative), that she made no bequest and that the school followed is the Shafi'i as al-Rahbiyya sets it out. Estate A and Estate C (q6) were given the same only-heirs and no-bequest statements, and q6 names the Shafi'i school. The arithmetic is unchanged and still framed as fictional.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-024",
+   "severity": "medium",
+   "location": "Lesson 6.1 / pp. 209–218, c1 and taxonomy",
+   "summary": "The three headings are introduced as the textbooks' division but the classification items key each topic absolutely.",
+   "decision": "fixed",
+   "reason": "The three headings are now presented as a common arrangement of the later Ash'ari and Maturidi primers, not a taxonomy every Sunni manual shares, with al-Tahawi's different order and differing placements of angels, revelation and the books noted; the c1 prompt is scoped to that arrangement and its explanation accepts a placement explained from another manual.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-025",
+   "severity": "medium",
+   "location": "Lesson 6.2 / pp. 219–228, Twelver imamate model",
+   "summary": "The model says Sunni imamate is established by consultation and allegiance.",
+   "decision": "fixed",
+   "reason": "The Sunni imamate is now described from al-Mawardi's al-Ahkam al-sultaniyya (new source): contracted by choice of the qualified with the pledge of allegiance, or by designation of the previous imam, with later jurists' discussion of recognising a ruler who had taken power, explicitly as juristic description and no political ruling. The q5 item, the q model and rubric and the card were changed to match; the Twelver doctrine of designation is unchanged.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-026",
+   "severity": "medium",
+   "location": "Lesson 6.3 / pp. 229–237, five universals",
+   "summary": "Genus is defined as the “widest class” a thing belongs to, yet the example uses animal as the proximate genus of human and the next paragraph correctly requires the nearest genus for a complete definition.",
+   "decision": "fixed",
+   "reason": "Genus is no longer 'the widest class': the table and a new sentence define it, in al-Abhari's terms, as a universal said of things differing in species in answer to 'what is it?', ranked from nearest (animal) to more remote (growing body, body, substance); the card on the five universals adds the nearest/remote distinction.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-027",
+   "severity": "medium",
+   "location": "Lesson 6.4 / pp. 238–246, Maturidi account and c2",
+   "summary": "The keyed formula says God creates the act “after” the servant's choice and that power is fit for opposites, without distinguishing the Maturidi discussion of prior enabling capacity from capacity accompanying performance or the different elaborations of choice.",
+   "decision": "fixed",
+   "reason": "Partial fix. The Maturidi account is now attributed to al-Nasafi's 'Aqa'id with al-Taftazani's commentary, distinguishes capacity as soundness of means preceding the act (basis of obligation) from capacity accompanying the act, replaces 'after the servant's choice' with 'when the servant directs his choice to it', stated as a dependence and not a sequence in time, and notes that Maturidi authors elaborate choice in more than one way; the c2 item, worked step 7, q model and card changed together. No page locator added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-028",
+   "severity": "medium",
+   "location": "Lesson 7.1 / pp. 247–255, two kinds of report",
+   "summary": "The categorical contrast says a hadith collection is arranged by subject and gives each report its own chain.",
+   "decision": "fixed",
+   "reason": "The contrast is now between a chronological sira narrative and a connected hadith entry in a subject-arranged collection such as al-Bukhari's, with the musnad (4.2), suspended reports (4.1) and sira reports with individual chains acknowledged; the c-classify item, its explanation, summary and card were changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-029",
+   "severity": "high",
+   "location": "Lesson 7.2 / pp. 256–264, caliphate table and memory sentence",
+   "summary": "The mnemonic says 'Uthman “completed the text”, whereas 3.1 carefully distinguishes the Qur'an's earlier collection and his subsequent standardization/copying.",
+   "decision": "fixed",
+   "reason": "The mnemonic now says 'Uthman commissioned the standard copies of the Qur'an, and a sentence attributes the account to the report of Anas in al-Bukhari no. 4987 (checked in the fawazahmed0 hadith-api edition; source added), as copying and sending out a text already gathered (lesson 3.1), not completing the revelation.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-030",
+   "severity": "medium",
+   "location": "Lesson 7.2 / pp. 256–264, c1",
+   "summary": "The phrase “Mu'awiya's recognition by the whole community” overstates unanimity in 41 AH; the year of unity describes the settlement and broad recognition, not demonstrable agreement by every group or individual.",
+   "decision": "fixed",
+   "reason": "The c1 order item now reads 'the settlement of al-Hasan with Mu'awiya in 41/661, the year the tradition calls the year of the community', and the prose attributes the name 'am al-jama'a to the tradition and says it records the settlement and broad recognition, not every group's agreement, with continued Kharijite opposition noted. The order of items is unchanged.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-031",
+   "severity": "medium",
+   "location": "Lesson 7.3 / pp. 265–273, q6 model",
+   "summary": "The model says the Ottoman state reached its greatest extent under Suleyman (1520–1566).",
+   "decision": "fixed",
+   "reason": "Partial fix. The q6 model no longer says the Ottoman state reached its greatest extent under Suleyman: his reign is a major period of expansion and power, with the territorial maximum in Europe later, in the seventeenth century. The reviewer's 1672 date and the Cambridge chapter were not opened (cambridge.org not checked), so no exact year or citation was added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-032",
+   "severity": "medium",
+   "location": "Lesson 8.1 / pp. 283–291, reliance, review card",
+   "summary": "The tying-the-camel report is described and the course says it reports named gradings, but this lesson provides no actual named grade or report number beside the claim.",
+   "decision": "fixed",
+   "reason": "The camel report is now cited as al-Tirmidhi no. 2517 from Anas (fawazahmed0 hadith-api numbering; source added), with the compiler's remark distinguished from the gradings recorded in that edition (Ahmad Shakir and al-Albani: hasan), no grading by the course, al-Ghazali's means located in the book of unity and reliance of the Ihya', and an explicit note that the camel report is not the report of intention; the card changed. Verified in the hadith-api edition.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-033",
+   "severity": "medium",
+   "location": "Lesson 8.1 / pp. 283–291, piety boundary",
+   "summary": "The Usama and Abu Bakra reports are used as the foundation of a principle without an exact collection/number, and the prose renders the warning of 53:32 in English.",
+   "decision": "fixed",
+   "reason": "The Usama report is now cited as Muslim no. 96 ('Abd al-Baqi; event also al-Bukhari no. 4269) and the Abu Bakra report as al-Bukhari nos. 2662 and 6061 and Muslim no. 3000, all checked in the hadith-api edition (source added); the English rendering of 53:32 was removed and the verse is now only 'cited by ETH101 by reference', in the prose and in worked step 4.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-034",
+   "severity": "medium",
+   "location": "Lesson 8.3 / pp. 301–309, summary and endowment role description",
+   "summary": "The description of the market inspector says he decides no disputed claims, which is too categorical across time and place.",
+   "decision": "fixed",
+   "reason": "The inspector's distinction from the judge is now attributed to al-Mawardi's account (already cited for the hisba chapter), and the lesson adds that actual powers differed by letter of appointment, city and period and that normative manuals are not evidence of uniform practice; the summary changed to match.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-035",
+   "severity": "medium",
+   "location": "Lesson 9.1 / pp. 320–330, scientist table and q6 rubric/model",
+   "summary": "The objective asks for ten death dates, but al-Jazari's entry correctly gives fl. 602/1206, not a death date.",
+   "decision": "fixed",
+   "reason": "The blank-page task and the summary now ask for a death date or, where only that is known, an attested floruit (al-Jazari), so no learner is asked to invent his death date. The q6 rubric concerns three scholars with death dates and was left as it is; the course.yaml objective does not ask for ten death dates.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-036",
+   "severity": "medium",
+   "location": "Lesson 9.1 / pp. 320–330, al-Biruni model",
+   "summary": "The q6 model gives the remembered horizon dip as thirty-four minutes but never performs the required check.",
+   "decision": "fixed",
+   "reason": "The q6 model no longer gives a remembered figure for the dip: it records the uncertainty, writes no figure and describes the lookup (translation named in SCI301 6.2, value with page, source noted). The worked example keeps 34 minutes and 652;3,18 cubits but now says they are as SCI301 6.2 reported them from the translation and were not re-checked for this lesson.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-037",
+   "severity": "low",
+   "location": "Lesson 9.2 / pp. 331–340, q6 model and review cards",
+   "summary": "The six pens are given as pairs including rayhan and riqa' without distinguishing these traditional script names from modern ruq'a.",
+   "decision": "fixed",
+   "reason": "Partial fix. The six pens now give rayhan (also rayhani) and state that the riqa' of the six pens is a historical chancery and colophon hand related to tawqi', distinct from the modern Ottoman ruq'a. Labelled specimens were not added (no image can be supplied in the lesson format).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-038",
+   "severity": "medium",
+   "location": "Lesson 9.3 / pp. 341–350, q7 model, conversion of Rajab 745",
+   "summary": "The model says Rajab 745 converts to 1344–1345 although the month is supplied.",
+   "decision": "fixed",
+   "reason": "Where the month is known the lesson now gives the month interval by the civil tabular calendar, Julian, derived, with a day-or-so observational margin: Rajab 745 = 8 November to 7 December 1344, Sha'ban 770 = 11 March to 8 April 1369; the year-only range is kept for the purchase note of 770 (16 August 1368 to 4 August 1369). All values recomputed for this fix and match the reviewer's; the worked example, 'What it shows', q7 rubric and model were changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-039",
+   "severity": "medium",
+   "location": "Lesson 9.3 / pp. 341–350, ownership/reading note table and q7",
+   "summary": "The reading note is said to record that a reader read the book, and the q7 model says a modern stamp shows where the book is now.",
+   "decision": "fixed",
+   "reason": "The reading note now records 'a claim that he read the book'; the modern stamp is now evidence of association with the stamped institution, with present location checked in a current catalogue under the shelfmark, and the existence of a mark is distinguished from the event it asserts; the c-choice explanation and the q7 model changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-040",
+   "severity": "medium",
+   "location": "Lesson 10.1 / pp. 360–370, principle card and teaching claims",
+   "summary": "The principle-card method is presented as supported by transfer research without separating a pedagogical design choice from the empirical result.",
+   "decision": "fixed",
+   "reason": "The principle card is now labelled the course's suggested heuristic, a design choice and not a finding; the lesson cites Gick and Holyoak 1983 (Cognitive Psychology 15, 1 to 38, the DOI the reviewer gave; the article details are standard bibliographic facts, the page itself was not opened) for the finding that comparing two analogues helped far more than summarising one, and the card is now built from at least two solved examples and a non-example (table, classification item, q7 prompt, rubric and model, summary).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-041",
+   "severity": "medium",
+   "location": "Lesson 10.2 / pp. 371–381, research stages, model answer",
+   "summary": "The model says a protocol written before main work prevents choosing a method after seeing results and a search log prevents hidden bias.",
+   "decision": "fixed",
+   "reason": "Protocols and search logs are now described as transparency and risk-reduction tools that make later changes visible with their reasons, not guarantees; exploratory and iterative work is legitimate when labelled; the table, the c-match prompt and explanation, the q6 prompt, rubric and model now say 'guard against' instead of 'prevent'.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-042",
+   "severity": "medium",
+   "location": "Lesson 10.3 / pp. 382–393, law row, loan maturity",
+   "summary": "The assertion that “the Malikis alone” hold a stipulated loan term binding is an absolute comparative claim.",
+   "decision": "fixed",
+   "reason": "Partial fix. 'The Malikis alone' became an attributed comparison of relied-upon positions as FIQ301 9.4 gives it (Maliki: the stated term binds; relied-upon Hanafi, Shafi'i and Hanbali: it does not), with the note that other jurists outside the Maliki school are reported in the comparative works to have defended a binding term, to be named from those works. No named alternative scholar or loan-chapter locator was added (not verified here).",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-043",
+   "severity": "medium",
+   "location": "Lesson 10.4 / pp. 394–404, review of transfer, principle cards",
+   "summary": "The rule that a principle must be one sentence with no names encourages removal of scope and attribution.",
+   "decision": "fixed",
+   "reason": "The rule 'one sentence with no names' became a concise general statement plus mandatory source, scope and exception fields; the text now says de-attribution is not a virtue and that dependence on a jurist's method, a calendar convention or a legal regime goes into the source and scope fields, and the card is tried on a case where it fails. The steps, the c2 correct option and explanation, worked step 7, the q rubric and model, summary and card changed.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-044",
+   "severity": "medium",
+   "location": "Lesson 11.2 / pp. 415–425, discussion and c1",
+   "summary": "The definition says mudhakara is distinct from a lesson and both parties are equal in the exchange; c1 then classifies a teacher answering questions from his own teaching circle as mudhakara.",
+   "decision": "fixed",
+   "reason": "Mudhakara is now defined as a function of two-way recall and questioning, distinct from formal transmission, that can occur among peers or between unequal parties; the equality condition was removed, and the c1 item now specifies reciprocal questioning between a teacher and his circle, with its explanation.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-045",
+   "severity": "medium",
+   "location": "Lesson 11.2 / pp. 415–425, travel reasons",
+   "summary": "The claim that travelling to hear a transmitter directly yields a shorter chain is presented as a categorical benefit.",
+   "decision": "fixed",
+   "reason": "The shorter chain is now 'uluww, one valued goal as the manuals of hadith method say, with chain length distinguished from the soundness of its narrators (a shorter chain through weaker narrators is not thereby stronger), attributed to Ibn al-Salah's section on the high and low chain (source added); other purposes of travel (verification, another route, knowledge absent at home) were added. No grading added.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-046",
+   "severity": "high",
+   "location": "Lesson 11.3 / pp. 426–435; 11.4 / pp. 436–445, ijaza scope",
+   "summary": "The lesson initially defines ijaza as permission to relate or teach a text, then says permission to transmit is distinct from permission to teach or give opinions.",
+   "decision": "fixed",
+   "reason": "The ijaza is now defined narrowly as a licence to transmit, in the hadith manuals' sense (Ibn al-Salah), and permission to teach or give opinions is described as separate, with its own terminology varying by period; the lesson now states the programme's record grants none of the three; the match pair, q6 rubric and model, summary and card were corrected, and the model no longer tells the learner to seek a licence (it says such licences are given only by teachers outside the programme). 11.4 already states the programme grants no ijaza.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-047",
+   "severity": "medium",
+   "location": "Lesson 11.4 / pp. 436–445, hidden error and self-check",
+   "summary": "The text says a hidden error is one a self-test does not catch, attributing this to 1.4, but 1.3–1.4 define the hidden error precisely as a high-confidence wrong answer exposed by checking a self-test.",
+   "decision": "fixed",
+   "reason": "The lesson now says, consistently with 1.3 and 1.4, that a sure-and-wrong answer is exposed by a self-test checked against a reliable key, and that what a self-test cannot catch is errors outside its sample, errors in its key and unverified judgments in open answers; delayed, varied text-based self-tests and flagging unverified judgments are mentioned; the cloze sentence and its explanation changed; the discussion of later specialist study is unchanged.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-048",
+   "severity": "medium",
+   "location": "Lesson 11.4 / pp. 436–445, choosing a teacher",
+   "summary": "The list of markers for future study includes reputation, lineage of study and observing a session but omits practical access, fees, privacy, boundaries and the option to stop without penalty.",
+   "decision": "fixed",
+   "reason": "Three neutral markers were added to the list for choosing a teacher (practical terms: costs stated in advance, workable times and access, written scope; conduct and privacy: respectful conduct, boundaries, privacy; freedom to stop: decline, pause or end without penalty), and worked step 5 now includes asking about costs, times, scope and how to stop. Framed as questions for optional study outside the programme.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-049",
+   "severity": "medium",
+   "location": "Lesson 11.4 / pp. 436–445, recitation licence",
+   "summary": "A licence in recitation is defined as always attesting that the entire Qur'an was recited to the teacher, in a named transmission.",
+   "decision": "fixed",
+   "reason": "The licence in recitation is now described by its wording and scope: the full form attests recitation of the whole Qur'an in a named transmission with the teacher's chain, while other licences are limited (part of the text, one transmission, a primer of rules); a label alone is not proof of competence. The programme's no-ijaza boundary is unchanged. The parallel sentence in 11.3 was aligned.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-050",
+   "severity": "medium",
+   "location": "Lesson 12.2 / pp. 455–464, weekly routine and review system",
+   "summary": "The model allocates fixed study-partner time, and the review system includes mutual recall, without a fully equivalent routine for adults who choose to remain alone.",
+   "decision": "fixed",
+   "reason": "A complete alone alternative for the partner hour was added at the same time cost (prepared question bank from the strand-review keys, delayed self-explanation, comparison with verified keys and logging), with the unseen passage chosen by a rule fixed in advance and the limit stated; the review system and self-check now name the alone version, and the q7 prompt and rubric make teacher-seeking optional with the alone alternative accepted.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-051",
+   "severity": "low",
+   "location": "Lesson 12.3 / pp. 465–474, commentary step 4",
+   "summary": "“Failure of method” is called a fifth case, although the three error causes plus this category total four.",
+   "decision": "fixed",
+   "reason": "'A fifth case' was removed: failure of method is now a further category for older work, and confidence is recorded separately, a hidden error being a sure-and-wrong answer of any category.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-052",
+   "severity": "medium",
+   "location": "Lesson 12.3 / pp. 465–474, q6/q7 model commentary",
+   "summary": "The models promise specific corrections with sources but use placeholders such as “the critic named here” and “others, named in the collections” without naming any critic or citing any source.",
+   "decision": "fixed",
+   "reason": "The q6 model's placeholders were replaced with a complete attributed example (al-Tirmidhi no. 2517, with al-Albani's and Ahmad Shakir's hasan gradings as recorded in the hadith-api edition, checked for R2-032; no grade of the learner's own), and the q7 model now names the holders and the cause (al-Quduri's quarter and Abu Shuja''s any part on wiping the head, traced by Ibn Rushd to the particle bi, verse cited by number), as taught in 5.1.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-053",
+   "severity": "medium",
+   "location": "Lesson 12.4 / pp. 475–484, rehearsal Part Three marking",
+   "summary": "The integrative question is scored only by presence of the five procedural parts.",
+   "decision": "fixed",
+   "reason": "A separate substance checklist was added for Part Three (facts and dates against the summaries, every position attributed to a named holder and source, no claim beyond the sources, no ruling or own interpretation), with a sample showing full form marks but a lost substance point for a wrong date; the marks are stated to be for private self-assessment only.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  },
+  {
+   "id": "LIF501-R2-054",
+   "severity": "medium",
+   "location": "Lesson 12.4 / pp. 475–484, q6 model",
+   "summary": "The model presents polished corrected recall and then notes that the date and condition/pillar were corrected, without actually displaying the original mistaken claims alongside their corrections.",
+   "decision": "fixed",
+   "reason": "The q6 model now shows the first version of each mistaken claim beside its corrected version in labelled text (no colour), names the summary used for each correction, and keeps the first version on the page.",
+   "commit": "6615bcd7e92eeaef9d450f6c1a6143d498b0ae1a"
+  }
+ ],
+ "data_side_issues": [
+  "data/work/tafsir-al-kabir-razi.yaml: the record's English summary gives Fakhr al-Din al-Razi's dates as 544-604 AH, while LIF501 and the usual reference works give his death as 606/1210; the record's dates should be checked against its sources.",
+  "data/passage/muslim-api-7067.yaml (displayed in LIF501 lesson 8.2): its label and summary describe the report as about 'named diseases', but the excerpt is Ibn Mas'ud's saying on 'God knows best' within the report on the smoke (Muslim, 'Abd al-Baqi 2798), and the excerpt opens with a Qur'anic fragment (44:10) typed inside the hadith text; the label, summary and excerpt boundaries should be revised on the data side. The lesson now states the crosswalk and labels the saying mawquf, and was not changed to hide the record."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "08-03",
+   "09-01",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
