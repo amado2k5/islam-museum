@@ -1092,6 +1092,27 @@
      "deferred-low": 1
     }
    }
+  },
+  {
+   "course": "TSP410",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/TSP410/review-log.json",
+   "review_file": "reviews/TSP410/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 46,
+     "medium": 58,
+     "low": 4
+    },
+    "total": 108,
+    "by_decision": {
+     "fixed": 108,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }

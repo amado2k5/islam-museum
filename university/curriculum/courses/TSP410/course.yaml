@@ -280,6 +280,11 @@ scope_notes:
     their texts in English; they do not supply the Arabic text or a single fixed edition, so the learner reads
     the Arabic in a named edition and gives its locators. The course does not qualify anyone to teach creed.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/TSP410/review-log.json"
