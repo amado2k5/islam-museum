@@ -1,0 +1,1291 @@
+{
+ "course": "CSP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 447,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T19:45:48Z",
+  "chat_ended": "2026-12-12T19:58:47Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (92 findings): ChatGPT extracted the whole 447-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (43 findings, ids CSP510-R2-*): a further selective pass at our request over the later lessons, with fresh extracts. Model not shown in the interface. Every new or changed specific fact was confirmed by Claude on an opened page (publisher, library, Shamela, OpenITI, encyclopaedia and journal pages); where a passage, page or folio could not be confirmed, the lesson now says what it cannot show and where to look.",
+  "review_file": "reviews/CSP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/CSP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 42,
+   "medium": 89,
+   "low": 4
+  },
+  "total": 135,
+  "by_decision": {
+   "fixed": 135,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "CSP510-001",
+   "severity": "high",
+   "location": "Course specification; 20, 15–17; assessment and readings.",
+   "summary": "The schedule adds to 80 hours exactly (48×70 + 12×80 + 300 + 180 = 4,800 minutes), but there is no allowance for locating and obtaining numerous library-only texts or learning the mapping tools.",
+   "decision": "fixed",
+   "reason": "partial: activities stay within the 80 hours; scope notes in course.yaml now say that lessons label every paraphrase or constructed model, name the published text, and let a learner without library access complete the practice and record the limit; real licensed excerpts were not added.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-002",
+   "severity": "high",
+   "location": "Course specification; 6, 8–10, 13–14; primary_source fields.",
+   "summary": "Promises facing Arabic and English readings for Muqaddasi, Jubayr, Battuta, learning documents, merchant letters, Accounts of China and India and Ibn Fadlan; lessons instead routinely supply course paraphrases or constructed texts, not the promised source passages.",
+   "decision": "fixed",
+   "reason": "partial: the seven primary_source fields in course.yaml were rewritten honestly to say what the lessons actually supply (course paraphrases, constructed models) and which edition to check; lessons 2.2, 3.2, 4.2, 6.2, 7.2 and 11.1 carry matching limitation notes; no Arabic excerpts were added.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-003",
+   "severity": "medium",
+   "location": "Course specification; 15; r4, also 11.1 and 12.3.",
+   "summary": "The 2017 Mission to the Volga is cited as an edited/translated Arabic source, but the 2017 paperback is English-only and the volume editor is Shawkat M. Toorawa.",
+   "decision": "fixed",
+   "reason": "partial: r4 note now says the 2017 paperback is English only and that the facing Arabic is in Two Arabic Travel Books (2014); the cite field itself is not an en: field and was left as it is; 11.1 and 12.3 give Montgomery's date and the Lunde and Stone variant.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-004",
+   "severity": "medium",
+   "location": "Course specification; 8; module 5 summary.",
+   "summary": "Every year tens of thousands, fixed roads, fixed days is a sweeping quantitative historical claim across centuries without a period or source.",
+   "decision": "fixed",
+   "reason": "Module 5 summary rewritten: rites on fixed lunar dates, roads, caravans and numbers varied, figures need a source.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-005",
+   "severity": "high",
+   "location": "Course specification; 18–19; glossary and 1.3, 12.3.",
+   "summary": "The glossary and schema restrict ties to six types, but later rows use presence, travel, investment, agency, carriage, captivity, death, apprenticeship and others.",
+   "decision": "fixed",
+   "reason": "partial: glossary 'tie' gloss now names the core kinds plus stage, presence, carriage, investment and forced movement and excludes conjectures; 1.1 and 1.3 explain the extra row kinds; a full separate node and edge vocabulary was not built.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-006",
+   "severity": "medium",
+   "location": "Course specification; 19–20; assessment.",
+   "summary": "Final blueprint assigns 10% to O8 creation of a network map, but the final description specifies recall, tables and extended answer, with no drawing or equivalent output.",
+   "decision": "fixed",
+   "reason": "Final assessment description now includes a map task (or an accessible plain-text edge list with grades and description) assessing O8.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-007",
+   "severity": "high",
+   "location": "Module 1, lesson 1.1; 24–26; six ties and Read the source.",
+   "summary": "Five historical exemplars are called documented but the citation is only standard biographical reports, despite the insistence on a passage for every tie; no specific primary source is listed for any of the five.",
+   "decision": "fixed",
+   "reason": "partial: passage introduction and 'What it does not show' say items 1-5 have no named work or page; no real locators were added.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-008",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1; 25–28; c2, q5 and q7.",
+   "summary": "c2 only has five classifications and omits initiation, although the objective is classifying ten ties across six categories. q5 tells learner to add another tie only if its own source says so, yet its brother/father examples already state kinship.",
+   "decision": "fixed",
+   "reason": "Initiation is classified in the later exercise and Read-the-source set; c2 explain says why its five headings omit it, and q5 explain revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-009",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1; 23, 29; wakil al-tujjar.",
+   "summary": "A recognized broker in each port asserts universal coverage; 6.3 itself says recognition and functions differ by place and time.",
+   "decision": "fixed",
+   "reason": "Wakil al-tujjar softened to some ports, Goitein's description, office varied by place and time; card revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-010",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2; 31–34, 37–38; nisba.",
+   "summary": "A nisba proves a connection to a place is overstrong, despite acknowledging tribal, occupational and school affiliations; names can be conventional, ambiguous or inaccurately transmitted.",
+   "decision": "fixed",
+   "reason": "Nisba recast as a reported or possible association with a referent check in key idea, exercise option, prompt, rubric, model, summary, card and common mistake.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-011",
+   "severity": "high",
+   "location": "Module 1, lesson 1.2; 34–37; dossier, worked steps 4–5, q5.",
+   "summary": "Different kinds and different hands are treated as proof of independence; D is asserted to repeat C although the invented dossier never establishes dependence, and B does not explicitly date presence to 601.",
+   "decision": "fixed",
+   "reason": "Dossier 'What it shows', worked steps and q5/q7 answers no longer infer more than the documents state.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-012",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2; 32; material remains, c1.",
+   "summary": "Coin hoards establish movement of coins, not probably goods between mint and find spot as a particular route; coins can pass through many intermediaries.",
+   "decision": "fixed",
+   "reason": "Coin hoard statements limited to deposition and circulation; match text, explain, table row and material-remains sentence revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-013",
+   "severity": "low",
+   "location": "Module 1, lesson 1.2; 35; q1.",
+   "summary": "Abu Bakr is labelled a given name with a kunya; it is a kunya in form and can be used as the familiar designation, not necessarily a given name.",
+   "decision": "fixed",
+   "reason": "q1 distractor corrected: Abu Bakr is a kunya, not a nisba.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-014",
+   "severity": "high",
+   "location": "Module 1, lesson 1.3; 40–47; grading rules and c2.",
+   "summary": "C explicitly includes inferred links from names and shared place while the text says unsupported links belong outside the table; it grades two people sharing al-Baghdadi as possible study together with no relational evidence.",
+   "decision": "fixed",
+   "reason": "Grade C redefined as a stated tie on hearsay or a doubtful source; conjectures from a shared name, place or date get no grade; 'contradicted' status added; classify exercise gains a no-grade category.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-015",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3; 43–44; worked example and finished table.",
+   "summary": "The table puts kinship in Tunis from the site of hearing, and assigns Cairo–Aden to the letter and carrier though the notice gives Cairo as origin and Aden as later findspot, not destination or actual journey.",
+   "decision": "fixed",
+   "reason": "Worked example now records birth, unstated kinship place, unstated origin of the Cairo stage, carriage row, return, teaching and death.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-016",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3; 43–44; finished table.",
+   "summary": "The lab says extract each stage and claim but omits the stated Cairo trip, return to Tunis, birth/death and teaching there.",
+   "decision": "fixed",
+   "reason": "Finished table rows added to match the worked steps.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-017",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3; 44–46; q1 and q7.",
+   "summary": "Studied in Damascus does not prove a journey to Damascus; origin is not given and the scholar could have been born there. q7 likewise treats studying in Baghdad as a stage.",
+   "decision": "fixed",
+   "reason": "q1 option and explain treat presence separately from a tie.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-018",
+   "severity": "high",
+   "location": "Module 1, lesson 1.3; 45; q6 model.",
+   "summary": "The model attributes brotherhood to the original letter, but the prompt only states kinship in the narrator's sentence; it grants A to the relationship while lowering a partnership stated by the same contemporary letter to B. It omits the explicitly stated shipment/custody tie.",
+   "decision": "fixed",
+   "reason": "q6 rubric and model rewritten: narrator versus letter separated, partnership graded A from the letter, custody row added, model labelled shortened.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-019",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4; 51, 53–54; c2/q4.",
+   "summary": "The exercise assigns the camel-driver's silence to never written down without evidence, contrary to the lesson's own alternatives; q4 requires one ordering but teaching lists expected mention before completeness and the key reverses them.",
+   "decision": "fixed",
+   "reason": "q4 order fixed with the expected item first and explain accepting either defensible order; camel-driver item reworded.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-020",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4; 50–51; whose movements.",
+   "summary": "Many of the least recorded travelled most and enslaved people among the most numerous travellers are comparative quantitative assertions with no population denominator.",
+   "decision": "fixed",
+   "reason": "'Travelled most' and 'most numerous' softened to what the sources record.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-021",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1; 58–64; book and post.",
+   "summary": "The generic definition that a road book is made by a government official is contradicted by later regional geography by travellers and by the lesson's own acknowledgment that derivation from post files is inference.",
+   "decision": "fixed",
+   "reason": "Statement that the post was closed to the public and that road books came only from officials softened to administrative texts.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-022",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1; 60; inference from post files.",
+   "summary": "Grade B is given to inferred documentary dependence from the author's office; the course's own scale reserves B for a stated claim and C for inference.",
+   "decision": "fixed",
+   "reason": "'Grade B tie at best' replaced by a hypothesis with no grade; common mistake revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-023",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1; 60–64; constructed route and exercises.",
+   "summary": "The only supplied road-book data are invented, though the objective is to read a documented route and the course demands primary evidence.",
+   "decision": "fixed",
+   "reason": "partial: Read the source labels the warm-up and adds a self-exercise to find the passage in de Goeje's edition; no page given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-024",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2; 67–70; seen/told/read and q6.",
+   "summary": "Classification assumes a visitor's distinctive detail signals sight, and the learner is expected to compare visited/unvisited regions without actual passages.",
+   "decision": "fixed",
+   "reason": "'Mixed or uncertain' row and caution on vivid detail added; q6 model softened.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-025",
+   "severity": "high",
+   "location": "Module 2, lesson 2.2; 68–72; Read the source.",
+   "summary": "The preface is only paraphrased, without a page reference or Arabic despite the specification promising a facing text; learners cannot verify the author's precise categories or spy anecdote onsite.",
+   "decision": "fixed",
+   "reason": "partial: note says no page is given and the promised facing Arabic is not supplied, with a task to locate the spy anecdote.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-026",
+   "severity": "high",
+   "location": "Module 2, lesson 2.3; 74–80; computation sheet, q6 and cards.",
+   "summary": "Five route legs are equated to five days and called an independent check, though the source gives only farsakhs, not daily stages, and the preceding lesson warns that relay stations need not match caravan halts.",
+   "decision": "fixed",
+   "reason": "Cross-check limited to stages stated in days; steps, table, q5, q6 prompt/rubric/model, card and summary revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-027",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3; 74–80; assumptions and range.",
+   "summary": "25–35 km/day and 5–6.5 km/farsakh are described as wide enough for evidence without a source for pace; ranges omit rest and terrain and are not confidence intervals or guaranteed bounds.",
+   "decision": "fixed",
+   "reason": "Assumptions labelled illustrative, not confidence intervals; travel days separated from elapsed days.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-028",
+   "severity": "high",
+   "location": "Module 2, lesson 2.4; 84–89; distance ratio.",
+   "summary": "A central conversion ratio below 1 is treated as physical impossibility without testing the whole farsakh range or coordinate uncertainty.",
+   "decision": "fixed",
+   "reason": "Ratios now tested across an illustrative 5.5-6.5 km farsakh range and placing uncertainty; high ratios can be ordinary in hard terrain; a disagreement is declared only when every defensible combination stays below one; exercise feedback, model and card revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-029",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4; 85–89; Baghdad–Hamadan worked example.",
+   "summary": "Modern straight-line values are not reproducible: no coordinates, map tool, datum or point choices.",
+   "decision": "fixed",
+   "reason": "partial: straight-line figures are now flagged as unreproducible as given, with instructions to record coordinates, tool and geodesic method, and the invented-figure disagreement is said to tell nothing about the real road; no coordinates were supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-030",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4; 82, 87; dictionary.",
+   "summary": "Neither kind of book gives coordinates (q1 distractor) is too categorical; historical geographers including Yaqut sometimes report latitude/longitude, though not exact modern coordinates.",
+   "decision": "fixed",
+   "reason": "q1 feedback now says Yaqut's entries often give a longitude and latitude in medieval systems, to be treated as the source's claim, not modern coordinates (confirmed on the Library of Congress catalogue record of Mu'jam al-buldan).",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-031",
+   "severity": "low",
+   "location": "Module 3, lesson 3.1; 92, 98; redactor discussion.",
+   "summary": "The next lesson goes deeper into Ibn Juzayy refers to 3.2, which is Ibn Jubayr, not 3.3.",
+   "decision": "fixed",
+   "reason": "Cross-reference corrected to Lesson 3.3.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-032",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1; 93–94; other travel books.",
+   "summary": "Nasir-i Khusraw and Evliya Celebi are described with translations by Thackston and Dankoff, but neither is in the lesson's bibliography.",
+   "decision": "fixed",
+   "reason": "Nasir-i Khusraw labelled an Isma'ili Shi'i author; Thackston and Dankoff-Kim editions added to sources.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-033",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1; 94; What it shows.",
+   "summary": "The preface paraphrase is used to declare verses and other additions are not the traveller's, yet the preface does not identify which items were added and the lesson elsewhere acknowledges verse may be his own.",
+   "decision": "fixed",
+   "reason": "Preface additions marked as not assignable to traveller or redactor.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-034",
+   "severity": "high",
+   "location": "Module 3, lesson 3.2; 99–100, 103, 106–107; itinerary.",
+   "summary": "Alexandria and Cairo are dated 579/1183 but Ibn Jubayr's own entries are 29 Dhu al-Qa'da 578 and 11 Dhu al-Hijja 578.",
+   "decision": "fixed",
+   "reason": "Ibn Jubayr dates corrected (Granada 8 Shawwal 578, Tarifa 26 Shawwal, Ceuta on a Genoese ship, Alexandria 29 Dhu al-Qa'da, Cairo 11 Dhu al-Hijja; Sicily Dec 1184 to Jan 1185).",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-035",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2; 100; route table, 106.",
+   "summary": "The table reduces embarkation to Granada then Ceuta, whereas the traveller reached Tarifa and boarded before the Ceuta portion.",
+   "decision": "fixed",
+   "reason": "Qus, 'Aydhab and Jidda dates left for the learner to take from the text; hook sentence and step 3 fixed.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-036",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2; 101–107; seen/told/judged labels.",
+   "summary": "The four-way scheme silently drops read/borrowed, although the preceding lesson makes it central.",
+   "decision": "fixed",
+   "reason": "Labels section renamed 'Seen, told, read and judged', with Read/borrowed and Unknown labels and multiple labels allowed.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-037",
+   "severity": "high",
+   "location": "Module 3, lesson 3.2; 102–106; al-Idrisi corroboration.",
+   "summary": "Different purpose and period are declared proof of independent information and differing accounts proof of position.",
+   "decision": "fixed",
+   "reason": "Al-Idrisi independence claim softened in prose, card, summary and step 7.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-038",
+   "severity": "high",
+   "location": "Module 3, lesson 3.3; 109; Ibn Juzayy.",
+   "summary": "The travel redactor is described as also known for law and Qur'an commentary, conflating him with his father Abu al-Qasim Muhammad ibn Ahmad ibn Juzayy al-Kalbi (d. 741/1340), author of al-Tashil and al-Qawanin al-fiqhiyya.",
+   "decision": "fixed",
+   "reason": "Ibn Juzayy the redactor (Abu 'Abd Allah Muhammad ibn Muhammad) distinguished from his father Abu al-Qasim (d. 741/1340), author of al-Tashil and al-Qawanin.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-039",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; 109; key idea.",
+   "summary": "Ibn Battuta is said to dictate in old age, though he left aged 21 and dictation occurred about 30 years later, approximately age 50.",
+   "decision": "fixed",
+   "reason": "Key idea corrected to the early fifties of his life.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-040",
+   "severity": "high",
+   "location": "Module 3, lesson 3.3; 111–115; disputed travels, comparison.",
+   "summary": "Unnamed supporters and sceptics are presented as scholarly positions on China and Volga; model A/B is fictional, so it cannot fulfill the actual comparison outcome.",
+   "decision": "fixed",
+   "reason": "partial: unnamed positions flagged as unattributed and corroboration separated from presence; named scholars were not supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-041",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; Read the source and evidence sorting.",
+   "summary": "The assignment about Mali requires sentence-level scrutiny of Ibn Battuta, but the course's approach substitutes paraphrases/model classifications for original wording and lacks a complete locatable dossier.",
+   "decision": "fixed",
+   "reason": "partial: Read the source notes there are no pages and the block is a paraphrase.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-042",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1; Learn; high chain, Careful box.",
+   "summary": "A strong historical grade tells you nothing about a hadith grade (and vice versa) is too absolute.",
+   "decision": "fixed",
+   "reason": "Careful box rewritten to separate the traveller's claim from the course's evidence grade.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-043",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1; Learn; Jabir example, sources.",
+   "summary": "The Bukhari chapter heading is correctly distinguished from a full report, but the later versions of the Jabir account are unnamed and the heading locator is not exact enough for the promised source exercise.",
+   "decision": "fixed",
+   "reason": "partial: Bukhari chapter heading and Jabir's ta'liq (no chain) identified; later versions are said to be uncited.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-044",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2; Learn; documents of learning.",
+   "summary": "The table says ijaza in person usually establishes meeting, but the course elsewhere rightly distinguishes permission from hearing.",
+   "decision": "fixed",
+   "reason": "Table separates ijaza in person from licence by correspondence; worked steps give the event with participant roles and attendance note.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-045",
+   "severity": "high",
+   "location": "Module 4, lesson 4.2; Read the source; model note/licence.",
+   "summary": "A constructed audition note/licence cannot meet the promised actual licence reading.",
+   "decision": "fixed",
+   "reason": "partial: Read the source says the licence is a constructed model and points to published audition notes; no real document supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-046",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3; Learn; nisbas and Petry.",
+   "summary": "The Suyuti and Ibn Hajar examples and Petry's counting method are stated without entry/page-level anchors; the conclusion that neither made the journey their nisba suggests overstates the evidence that their birthplace differs from family origin.",
+   "decision": "fixed",
+   "reason": "partial: Suyuti/Ibn Hajar wording on nisba fixed and a no-entry note added; entries not located.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-047",
+   "severity": "high",
+   "location": "Module 4, lesson 4.4; Worked example; invented scholar itinerary.",
+   "summary": "The assessment asks for a scholar's itinerary from a biographical notice, but the data are an invented notice, not the historical source promised.",
+   "decision": "fixed",
+   "reason": "partial: fictional notice labelled with its limits; no real notice supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-048",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1; Learn; Syrian caravan and Ottoman forts.",
+   "summary": "The repeated 726/1326 route should be cited by specific Gibb volume/page; later Ottoman stations cannot corroborate the exact course or participation of the 1326 caravan.",
+   "decision": "fixed",
+   "reason": "partial: route persistence separated from the 1326 journey; no page given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-049",
+   "severity": "high",
+   "location": "Module 5, lesson 5.2; Read the source; Meccan sojourners.",
+   "summary": "The paraphrase claims Ibn Jubayr received licences from some unnamed teachers, then uses that as evidence of ties without specifying which teachers or passage.",
+   "decision": "fixed",
+   "reason": "partial: unverified licence sentence removed from the Ibn Jubayr passage and 'What it shows/does not show'.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-050",
+   "severity": "high",
+   "location": "Module 5, lesson 5.3; Read the source; three notices.",
+   "summary": "Ibn Khaldun is said to repeat the effect on gold; this specific attribution is not anchored to the Corpus passage.",
+   "decision": "fixed",
+   "reason": "partial: gold figure attributed to al-'Umari only, Ibn Khaldun and al-Sa'di left to check; table rows, step, q4 category and models revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-051",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4; Read the source; Snouck's residence.",
+   "summary": "Says he lived in Makka for part of 1884 and 1885.",
+   "decision": "fixed",
+   "reason": "Snouck Hurgronje dates corrected: Jeddah Aug 1884, Makka about six or seven months from Jan 1885, in lessons 5.2 and 5.4.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-052",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4; Learn and Read the source; steam numbers.",
+   "summary": "The module requires explaining changes from published figures, but its source paraphrase explicitly gives no count.",
+   "decision": "fixed",
+   "reason": "partial: Low's argument attributed and a note added that no dated series is given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-053",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1; Read the source; Geniza and Quseir.",
+   "summary": "The summaries identify neither archive shelfmarks nor any individual Muslim merchant family member or document.",
+   "decision": "fixed",
+   "reason": "partial: Quseir site and 'Sheikh's house' corrected, deliberate deposit versus chance separated; shelfmarks not supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-054",
+   "severity": "high",
+   "location": "Module 6, lesson 6.2; Read the source; model letter.",
+   "summary": "The course promises two actual letters, one in Goitein and one in Guo, but supplies a fictional letter.",
+   "decision": "fixed",
+   "reason": "partial: 6.2 now says plainly it does not reproduce the two real letters and tells the learner to choose one from Goitein and one from Guo with document number and page; the model stays as a warm-up.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-055",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; Learn; commenda and key idea.",
+   "summary": "General statements about capital/loss/profit and claims that one party travelled risk sounding like universal Islamic contract law; a commenda can be local and the contract indicates authorized activity rather than a journey completed.",
+   "decision": "fixed",
+   "reason": "Commenda and partnership rules attributed to Udovitch's account of the Hanafi and Maliki manuals, historical and not current advice; authorised trade separated from recorded movement.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-056",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; Learn; informal agency.",
+   "summary": "The claim that informal reciprocal obligations could not be enforced in court is too categorical and pre-decides the legal/informal debate that 6.4 is supposed to test.",
+   "decision": "fixed",
+   "reason": "Unenforceability claim attributed to Goitein's account and the court question left open for lesson 6.4.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-057",
+   "severity": "high",
+   "location": "Module 6, lesson 6.4; Seminar; three accounts.",
+   "summary": "The objective asks for judging Goitein, Greif and Goldberg against two letters read in this module, but 6.2 provides an invented letter and 6.3 an invented contract.",
+   "decision": "fixed",
+   "reason": "partial: 6.4 says the invented letter and contract cannot adjudicate the debate, asks which claim each real letter could support, and warns that two letters are too few; real letters not supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-058",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1; Learn; Belitung wreck.",
+   "summary": "Wreck discussion needs exact evidence for origin, date and destination; construction technique and Chinese cargo do not establish crew identity or a completed voyage to a specific port.",
+   "decision": "fixed",
+   "reason": "Belitung paragraph now separates hull tradition, cargo origin and proposed destination, notes the voyage was not completed and points to the catalogue for object data.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-059",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2; Learn and Read the source; route.",
+   "summary": "The modern identifications of stages (Langabalus and others) are given as usual without individual editor-note locators, and the course claims an Arabic/English reading but gives a paraphrase.",
+   "decision": "fixed",
+   "reason": "partial: note says the facing Arabic is not supplied and that the identifications need Mackintosh-Smith's notes and pages; no locators given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-060",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3; Learn; latitude and instruments.",
+   "summary": "Polaris altitude is equated to latitude with insufficient historical caveat: it was significantly farther from the celestial pole in the fifteenth century than today.",
+   "decision": "fixed",
+   "reason": "Polaris offset added (a little over three degrees from the pole in 1547, Gemma Frisius), Calicut 11 degrees labelled a modern map value, worked example labelled schematic.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-061",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3; Learn; isba, zam and kamal.",
+   "summary": "The text calls zam a larger angular unit of fixed isbas, without a locator; the zam is also used as a time/distance measure in nautical reckoning, so the exact relationship needs definition.",
+   "decision": "fixed",
+   "reason": "Zam redefined as a watch of about three hours used in distance reckoning, separate from the angular isba; kamal description labelled a modern reconstruction.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-062",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4; Learn; Ma Huan and diaspora.",
+   "summary": "The Hadrami diaspora and Malabar models are presented predominantly through modern scholarship; the learner needs to distinguish named Sunni Shafi'i scholarly traditions from descent claims and other local communities without assuming sect from place or ancestry.",
+   "decision": "fixed",
+   "reason": "Hadrami descent and religious authority attributed to the families' tradition; no school or affiliation inferred from place or ancestry.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-063",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1; Learn; routes, commodities and seasons.",
+   "summary": "The broad network map needs explicit period and source for each route, since the northern/southern termini and the dominance of goods changed over centuries.",
+   "decision": "fixed",
+   "reason": "Note added that the axes table is a composite index; time slices, period and source labels, and the difference between described routes and recorded journeys required.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-064",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2; Read the source; al-Bakri and Ibn Battuta.",
+   "summary": "The stated goal is extracting stations and distances from al-Bakri and ties from Ibn Battuta, but a summary with unnamed merchants and guide leaves key fields unverifiable.",
+   "decision": "fixed",
+   "reason": "partial: outline flagged as not the passage; names and units to be checked in the Corpus and Gibb; gaps in the outline separated from gaps in the source.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-065",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3; Learn; early Ibadis and Juula.",
+   "summary": "The Ibadis are identified as one community of Islam; clarify explicitly that Ibadi Islam is distinct from Sunni and Shi'a traditions, and differentiate historical Ibadi traders from later Maliki Sunni scholarly networks.",
+   "decision": "fixed",
+   "reason": "Ibadi Islam stated to be distinct from Sunni and Shi'i Islam; later Maliki Sunni scholars of the Sahel set apart; no school assigned to unnamed Juula or Wangara traders.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-066",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3; Learn; Ahmad Baba.",
+   "summary": "The statement attributes Ahmad Baba's deportation to al-Sa'di and later sources but does not pinpoint the relevant notice.",
+   "decision": "fixed",
+   "reason": "Conquest (999/1591), arrest (1592 or 1593 in modern accounts), deportation (1594) and return (1608) separated; Marrakesh versus Fez noted as a source difference.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-067",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4; Learn and Read the source; contracts.",
+   "summary": "The lesson admits no historical nineteenth-century contract in translation is supplied, despite the specified practice of analyzing one as summarized in a published study.",
+   "decision": "fixed",
+   "reason": "partial: 8.4 states that a constructed contract cannot meet the aim and tells the learner to use a contract summarised by Lydon with chapter and page.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-068",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1; Learn; uwaysi.",
+   "summary": "Uways al-Qarani is described as having known the Prophet only in spirit without attribution.",
+   "decision": "fixed",
+   "reason": "Uways: Sunni hadith account (Sahih Muslim, merits of the Companions; he did not meet the Prophet) separated from later Sufi uwaysi claims, which are attributed.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-069",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1; Learn; orders and lodges.",
+   "summary": "No order started on a known date is a categorical statement unsupported by the named periodization, and lodge names are defined by regions too exclusively.",
+   "decision": "fixed",
+   "reason": "Categorical 'no order started on a known date' softened; lodge words given as tendencies of usage, not fixed regions.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-070",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2; Learn; West Africa, India and Malay world.",
+   "summary": "The text gives a large set of teacher/pupil relationships and dates but few exact page/biography references.",
+   "decision": "fixed",
+   "reason": "partial: Shah Wali Allah's dates given as varying between accounts (1143/1730-31 to 1145/1732-33, or return in 1732), with separate rows for departure, study and return; per-student locators not added.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-071",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3; Read the source; twenty ties.",
+   "summary": "Objective requires twenty attested teacher/student ties; supplied dataset is explicitly constructed, with invented people and claims.",
+   "decision": "fixed",
+   "reason": "partial: 9.3 says the constructed set teaches the method only and instructs the learner to repeat the lab with twenty real ties with sources; objective revised accordingly; no real list supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-072",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4; Learn; neo-Sufism debate.",
+   "summary": "The modern model is discussed, but broad terms such as revival, reform and shared programme require exact author/page attribution and distinction from Sunni scholarly self-description.",
+   "decision": "fixed",
+   "reason": "Modern labels attributed to their authors and set apart from the scholars' self-description; shared teacher not taken as shared doctrine; page references said to be needed.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-073",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1; Learn; slave trades and routes.",
+   "summary": "The regional trade categories encompass very different periods, buyers and forms of coerced movement.",
+   "decision": "fixed",
+   "reason": "Dated layers and separate labels for capture, sale, deportation, recruitment and manumission required; estimates said to need method, period and denominator.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-074",
+   "severity": "high",
+   "location": "Module 10, lesson 10.2; Learn and Read the source; Austen.",
+   "summary": "The objective asks to report a contested historical figure as a range with its source, but the lesson omits Austen's actual tables and substitutes an invented estimate.",
+   "decision": "fixed",
+   "reason": "partial: 10.2 says the invented table cannot meet the aim and asks the learner to report one of Austen's figures with page, method and cautions; Austen's tables not reproduced.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-075",
+   "severity": "high",
+   "location": "Module 10, lesson 10.3; Learn; jurists' framework and c1.",
+   "summary": "The lesson has a disclaimer but labels lawful causes in broad, present-tense categories, with only a modern survey and no precise school-level attribution for several propositions (including umm walad, inheritance of status and protection).",
+   "decision": "fixed",
+   "reason": "Jurists' framework recast as a historical description of classical Sunni positions from Brown and Ahmad Baba, with no present permission; enslavement separated from transfer; exercise labels now report the jurists' positions.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-076",
+   "severity": "high",
+   "location": "Module 10, lesson 10.3; Learn; Mitigations.",
+   "summary": "The museum paraphrases meanings of 24:33, 4:92 and 9:60 in its own voice and attributes derivation of distinct institutions to them without exact juristic support.",
+   "decision": "fixed",
+   "reason": "Verse paraphrases of 24:33, 4:92 and 9:60 removed; references only; institutions attributed to the jurists; umm walad treated as a separate doctrine.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-077",
+   "severity": "high",
+   "location": "Module 10, lesson 10.4; Learn; what the text says.",
+   "summary": "The phrase describing Sura 67 as praising God as the one in whose hand is dominion closely renders 67:1.",
+   "decision": "fixed",
+   "reason": "Rendering of 67:1 removed; reference to Qur'an 67 only, with the Library of Congress catalogue noting the sura heading.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-078",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4; Learn; narrative and audience.",
+   "summary": "The course references Alryyes and others but does not give page/manuscript folio for the statement about the author's name, family and beliefs.",
+   "decision": "fixed",
+   "reason": "partial: three kinds of statement (author, enslavers, editors) separated and the Library of Congress digitised manuscript named; no folios given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-079",
+   "severity": "high",
+   "location": "Module 11, lesson 11.1; Learn; departure date; also 12.3 model.",
+   "summary": "The course repeatedly gives 11 Safar 309 as departure and equates it to about 21 June 921.",
+   "decision": "fixed",
+   "reason": "Departure given as 12 Safar 309 in Montgomery's translation, with Lunde and Stone's 11 Safar as a variant, in 11.1 table, exercise, summary, card and 12.3 ID 1.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-080",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1; Learn; embassy and route.",
+   "summary": "A prose summary of the mission and itinerary is not the Arabic-with-Montgomery reading promised.",
+   "decision": "fixed",
+   "reason": "partial: source lists and course.yaml say no Arabic passage is supplied and point to the 2014 bilingual edition; no real passage added.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-081",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2; Learn; safe-conduct and intelligence.",
+   "summary": "Historical safe-conduct (aman) is treated as a generic grant to foreign merchants/envoys.",
+   "decision": "fixed",
+   "reason": "Aman generalisation removed: no single law, schools differed, state practice to be cited from its documents, a grant is permission not proof of travel.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-082",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3; Read the source; al-Ghassani.",
+   "summary": "The outline says the envoy describes Arabic books at Escorial and uses it as evidence, but supplies no passage locator or detail enabling verification.",
+   "decision": "fixed",
+   "reason": "partial: note says no page is given and separates visit, request for books and what was obtained.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-083",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4; Learn; date table and c1.",
+   "summary": "The first-report intervals for Cairo, Gaza and Damascus overlap, yet c1 imposes a unique order and worked example infers transmission along Cairo–Damascus route.",
+   "decision": "fixed",
+   "reason": "Gaza removed from the order exercise because its interval overlaps Cairo's; dates drawn as intervals; roads marked as possible routes, not transmission.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-084",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4; Read the source; 5728.",
+   "summary": "Attribution says from Usama ibn Zayd only.",
+   "decision": "fixed",
+   "reason": "Bukhari 5728 attribution corrected: Ibrahim ibn Sa'd heard Usama relate it to Sa'd, who did not deny it.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-085",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4; Learn and Read the source; 5707.",
+   "summary": "The phrase denial of contagion may be read as a literal Sunni doctrinal conclusion, while classical Sunni commentators distinguish denial of autonomous causation and other explanations.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's Fath al-Bari named as the classical Sunni commentary with reconciling readings; 'no contagion' said not to be a plain denial on those readings; no advice given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-086",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; Learn; printing.",
+   "summary": "Printing with movable type came late to the Arabic-script lands, followed only by Muteferrika, risks erasing earlier Arabic-script printing by Christian communities, including Aleppo in 1706, and conflates Ottoman Turkish printing with Arabic-language printing.",
+   "decision": "fixed",
+   "reason": "Printing history now separates script, language, place and owner: Fano 1514, Medici press 1584, Aleppo 1706, Muteferrika printing Ottoman Turkish.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-087",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; Learn; transport comparison and worked example.",
+   "summary": "The Damascus–Madina 40 versus 4–5 days is called commonly reported rather than tied to a specific source and timetable; the Bombay/Jeddah comparison has no comparable numeric figures despite objective of two routes.",
+   "decision": "fixed",
+   "reason": "partial: note says the forty versus four or five days figure has no page or timetable and the Indian route has no matching figures; objective not changed.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-088",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2; Learn; test three ties.",
+   "summary": "Quseir archive, Mansa Musa's pilgrimage and plague chronology are called ties, but they are a collection, an event and an order of reports, not three defined two-node relations with references.",
+   "decision": "fixed",
+   "reason": "12.2 now says the three items are bodies of evidence, not ties, asks for real rows, and separates consistency from a discriminating test.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-089",
+   "severity": "high",
+   "location": "Module 12, lesson 12.3; Learn; project selection and table.",
+   "summary": "Two kinds of source are introduced as a de facto project requirement, whereas the specification permits one traveller and does not require two types.",
+   "decision": "fixed",
+   "reason": "Single-source itinerary allowed with limits; an edition said not to be an independent source; rubric, model, exercise feedback and summary revised; stage rows need both endpoints and coordinate provenance.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-090",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3; Read the source; sample ID 6.",
+   "summary": "Introduces last two rows as invented to show a tie only possible, but ID 6 is grade A (audition note); ID 5 is C. This confuses the status of fictional training material with certainty inside a scenario.",
+   "decision": "fixed",
+   "reason": "Sample rows 5 and 6 described as illustrating simulated grades C and A, both fictional and excluded from historical projects.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-091",
+   "severity": "high",
+   "location": "Module 12, lesson 12.4; Review; grades and proof.",
+   "summary": "Repeats the flawed C category for name/shared place/shared date and the automatic A rule.",
+   "decision": "fixed",
+   "reason": "Review scale updated: C for stated hearsay, conjectures get no grade, contradicted ties marked, A qualified by authenticity and independence; q3 gains a no-grade category and accepts justified alternatives; card revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-092",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4; Read the source; final project rubric.",
+   "summary": "A 25-row map and 1,200–1,500-word commentary have criteria but no complete reference-quality example or accessibility equivalence visible in this PDF.",
+   "decision": "fixed",
+   "reason": "partial: self-check list and accessible plain-text edge list with map description added; no full model project supplied.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-001",
+   "severity": "high",
+   "location": "Module 3, lesson 3.3; Sources; [janicsek]; q5 and cards.",
+   "summary": "The bibliography assigns Janicsek's 1929 paper to Islamic Culture 3.",
+   "decision": "fixed",
+   "reason": "Janicsek citation corrected to JRAS 61(4), October 1929, pp. 791-800, with DOI.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; Learn; q2; summary; review card.",
+   "summary": "Final return is uniformly dated 754/1354; the cited AH year spans 1353–54, and Beckingham places arrival in Fez in Dhu al-Qa'da 754/December 1353.",
+   "decision": "fixed",
+   "reason": "Note on 754/1353-54 added and the year corrected throughout.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-003",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; Read the source; What it shows; worked example step 3; q6.",
+   "summary": "The invented B passage says that the judge recited lines; it does not contain any actual lines of verse.",
+   "decision": "fixed",
+   "reason": "Verse recitation wording fixed in c1, 'What it shows', steps 3 and 5, and q6 model.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-004",
+   "severity": "low",
+   "location": "Module 3, lesson 3.3; c1 and c2.",
+   "summary": "c1 promises six comparison headings but tests only four and omits attribution and wording. c2 calls accurate information about paper money external confirmation without limiting what is confirmed; such detail does not corroborate the traveller's presence.",
+   "decision": "fixed",
+   "reason": "'External confirmation' renamed content corroboration in c2 and q4.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-005",
+   "severity": "low",
+   "location": "Module 3, lesson 3.4; Learn; c1.",
+   "summary": "The exercise claims to test the five evidence tests but has only four pairs; corroboration is missing.",
+   "decision": "fixed",
+   "reason": "Corroboration pair added to the c1 match with explain.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-006",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; Read the source, statement 10; worked classifications.",
+   "summary": "The claim that Timbuktu is mentioned only briefly is a comparative interpretation, not a simple primary-source observation.",
+   "decision": "fixed",
+   "reason": "Statement 10 rewritten (Massufa at Timbuktu, governor appointing the amir, poet's grave) and worked steps 7-8 aligned.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-007",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1; Learn; high chain.",
+   "summary": "The statement attributed to Ahmad ibn Hanbal about the high chain is cited only as a saying in this literature, without a work or report locator.",
+   "decision": "fixed",
+   "reason": "partial: Ahmad's saying attributed through Ibn al-'Attar's collection and Ibn al-Jazari; not traced to Ibn al-Salah.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-008",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2; Read the source; What it shows.",
+   "summary": "The fictional note names five distinct people (reader Yusuf, shaykh Ali, Ahmad, Fatima and writer Ibrahim).",
+   "decision": "fixed",
+   "reason": "'What it shows' now names five people and gives month and year only.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-009",
+   "severity": "high",
+   "location": "Module 4, lesson 4.2; Learn; Three kinds of contact.",
+   "summary": "The licence-by-correspondence row labels the method mukataba, collapsing written transmission (kitaba/mukataba) and ijaza issued by letter.",
+   "decision": "fixed",
+   "reason": "Mukataba separated from ijaza, citing Ibn al-Salah's eight modes; table rows split.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-010",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2; Learn; What a licence does and does not show.",
+   "summary": "The text says a licence proves a teacher held a book and trusted a student.",
+   "decision": "fixed",
+   "reason": "Licence defined as a specified grant, not possession or trust.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-011",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3; Sources and counts; Learn.",
+   "summary": "Counts derived from names of origin can mix persons, aliases and multiple nisbas.",
+   "decision": "fixed",
+   "reason": "Steps 3-4 define the unit, deduplication, original labels, unknown rule and denominator.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-012",
+   "severity": "high",
+   "location": "Module 5, lesson 5.1; Learn; Four main caravans.",
+   "summary": "The claim that anyone travelling in a mixed caravan formed ties with others from distant places contradicts the course's central distinction between co-presence and an attested personal relation.",
+   "decision": "fixed",
+   "reason": "Caravan described as an opportunity, not a tie.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-013",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1; Learn; commander and surre.",
+   "summary": "The governor of Damascus is described as usually commander under the Ottomans without periodization.",
+   "decision": "fixed",
+   "reason": "Syrian caravan command periodised: mamluks of Damascus to 1571, local leaders, governor of Damascus from 1708.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-014",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3; Learn; pilgrimage introduction.",
+   "summary": "A royal visit is asserted to create ties between the merchants of the two regions and between household members and scholars, before identifying any such parties or evidence.",
+   "decision": "fixed",
+   "reason": "Court meeting separated from hypotheses.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-015",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3; Learn; event and route.",
+   "summary": "The text states that Musa spent some months in Cairo before the Hijaz, without distinguishing the outward stay, the return visit and uncertain durations.",
+   "decision": "fixed",
+   "reason": "Cairo stay duration corrected to what the notices state.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-016",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4; Learn; railway and quarantine.",
+   "summary": "The railway is presented as part of a response to health and administrative control; the course should distinguish a connection argued by Low from documented purpose and from evidence of effectiveness.",
+   "decision": "fixed",
+   "reason": "Low's argument attributed; motives, effects and health separated.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-017",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1; Learn; Quseir.",
+   "summary": "The broad place name Quseir is used without consistently distinguishing medieval Quseir al-Qadim from the modern town.",
+   "decision": "fixed",
+   "reason": "Quseir al-Qadim placed about 8 km north of modern al-Qusayr.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-018",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; Learn; suftaja.",
+   "summary": "A transfer instrument is represented as moving value without moving coin.",
+   "decision": "fixed",
+   "reason": "Bill of transfer described as a simplified outline: advance, repayment place and settlement separated, and legal classification attributed to the jurists.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-019",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; Learn; suftaja paragraph [guo].",
+   "summary": "The text cites [guo] for the Quseir example but no [guo] entry appears in the lesson's source list, although Guo is listed in 6.1–6.2.",
+   "decision": "fixed",
+   "reason": "Li Guo's full entry added to the 6.3 source list.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-020",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4; Learn; criticism after Goldberg.",
+   "summary": "The 2012 criticism by Edwards and Ogilvie is referred to in the prose but omitted from the lesson's sources list.",
+   "decision": "fixed",
+   "reason": "Edwards and Ogilvie (EHR 65(2), 2012, 421-444) and Greif's reply (445-469) added to sources, with the criticism stated; no pages for the specific points.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-021",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1; Learn; port table and discussion.",
+   "summary": "The monsoon model risks being used as an exact timetable for an individual voyage: a route can require several distinct sailing windows, including the Gulf, straits and Chinese coastal waters.",
+   "decision": "fixed",
+   "reason": "Monsoon table labelled schematic, with several sailing windows and waits per voyage; not a timetable.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-022",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2; Learn; dating of Abu Zayd; key idea and cards.",
+   "summary": "The lesson says the second part was completed about 303/916.",
+   "decision": "fixed",
+   "reason": "303/915-916 identified as the year of Abu Zayd's move to Basra, not the composition date; the second part dated to the early fourth/tenth century.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-023",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2; Learn; sea route comparison.",
+   "summary": "The Belitung wreck is placed on the stretch between the Strait and the Chinese port.",
+   "decision": "fixed",
+   "reason": "Belitung findspot said to lie off the listed stages; destination a hypothesis; card, summary and model revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-024",
+   "severity": "high",
+   "location": "Module 7, lesson 7.4; Learn; Ma Huan.",
+   "summary": "The 1451 original printed edition is treated as the text on which translations rest.",
+   "decision": "fixed",
+   "reason": "Foreword of 1416, Gu Po's afterword and the 1451 edition (not known to survive) separated from the later witnesses Mills uses.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-025",
+   "severity": "high",
+   "location": "Module 7, lesson 7.4; Learn; Ma Huan and fleet ports.",
+   "summary": "The text lists Aden, Jidda, Mecca and the East African coast as if they all belong to Ma Huan's own port survey and implies short firsthand stays at each.",
+   "decision": "fixed",
+   "reason": "Chapter coverage said not to prove a visit; Mecca visit left to Mills; seen, mission report and fleet visits separated.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-026",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2; Read the source; statement 2 and worked ties.",
+   "summary": "The paraphrase attributes hiring/sending the Massufa man to Ibn Battuta personally and says he was sent ahead to arrange lodging.",
+   "decision": "fixed",
+   "reason": "Takshif hiring now collective (\"we\"), with letters to friends at Walata for lodgings; guide and takshif not merged; rows, exercises and card revised.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-027",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2; Learn; chronology and dates.",
+   "summary": "The text says the dates in the table are inferences by Hrbek, not the traveller's own statements.",
+   "decision": "fixed",
+   "reason": "Stated Hijri dates (beginning of Muharram 753, 14 Jumada I 753, 22 Muharram 754) kept as his own statements and separated from Hrbek's inferences.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-028",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2; Learn; source table.",
+   "summary": "The row cites [muhibbi] for both al-Muhibbi and al-Muradi; the source list contains only the former.",
+   "decision": "fixed",
+   "reason": "[muhibbi] restricted to Khulasat al-athar and a separate [muradi] entry added for Silk al-durar; no edition given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-029",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3; Learn; chain date test.",
+   "summary": "A path is said to have one tie before and one after each person, including the endpoints.",
+   "decision": "fixed",
+   "reason": "Path defined for one selected line with endpoints and interior nodes; alternative chains kept.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-030",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3; Worked example; steps 3–6.",
+   "summary": "The graph uses teacher-to-student directed arrows but the removal test uses undirected connectivity without saying so.",
+   "decision": "fixed",
+   "reason": "Removal test defined as weak connectivity and separated from paths of transmission; step 4 notes both arrows point into Badr.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-031",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3; Worked example; step 5.",
+   "summary": "The lesson acknowledges that Yusuf and Salim also sit on every route between the circles but declares that a hub on the route is not a broker.",
+   "decision": "fixed",
+   "reason": "Two-places broker definition separated from cut points and betweenness; hub and broker not exclusive.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-032",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1; Learn; Mamluk chronology.",
+   "summary": "The Mamluk Sultanate endpoint is given as 922/1517.",
+   "decision": "fixed",
+   "reason": "Mamluk end corrected to 923/1517, with Marj Dabiq in 922/1516, in prose and cloze.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-033",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1; Learn; Richard Eaton and Clavijo.",
+   "summary": "The text invokes Richard Eaton's scholarship and Clavijo's eyewitness account without providing either work in the lesson bibliography.",
+   "decision": "fixed",
+   "reason": "Eaton's Social History of the Deccan (ch. 5, pp. 105-128) and Clavijo in Le Strange's translation (pp. 287-288) added; Clavijo said to see the craftsmen at Samarqand in 1404 and report their deportation.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-034",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2; Learn; estimates and comparisons.",
+   "summary": "The statement that no register of everyone carried across the Sahara or Indian Ocean ever existed is not demonstrable.",
+   "decision": "fixed",
+   "reason": "'No register ever existed' changed to none known to survive or underlying the estimates.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-035",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2; Learn; comparisons; Miers and Kopytoff.",
+   "summary": "A contrast between household absorption and chattel slavery risks implying that incorporation removed coercion or that African institutions were generally benign.",
+   "decision": "fixed",
+   "reason": "Miers and Kopytoff limited to the institutions in their volume; incorporation not freedom; coercion kept explicit; Lovejoy's critique attributed.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-036",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4; Learn; journey as a table.",
+   "summary": "The table says all events in the autobiography happened twenty-four years or more before 1831.",
+   "decision": "fixed",
+   "reason": "Each event given its own interval before 1831 instead of one figure.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-037",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1; Sources; [lunde].",
+   "summary": "The source list describes Lunde and Stone as the second English translation, which may imply only two exist or a chronological order.",
+   "decision": "fixed",
+   "reason": "Lunde and Stone described as another English translation in an anthology.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-038",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2; Read the source; 2763 attribution.",
+   "summary": "The attribution lists Umm Hani only; the chain in this numbering explicitly records Ibn Abbas transmitting her report.",
+   "decision": "fixed",
+   "reason": "Abu Dawud 2763 attributed to Ibn 'Abbas reporting from Umm Hani by way of Kurayb; grading scope note added, no grade given.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-039",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3; Learn; dates of al-Hajari and sources.",
+   "summary": "The chronology gives Mawlay Zaydan's reign as beginning 1012/1603 without clarifying the succession struggle after Ahmad al-Mansur, including rival claims and changing control.",
+   "decision": "fixed",
+   "reason": "Mawlay Zaydan's reign described as contested after 1603, with rival brothers and loss of Marrakesh in 1612.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-040",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; Learn; telegraph.",
+   "summary": "The Bombay–London cable is said to run by way of Suez without identifying the specific 1870 line and relay chain.",
+   "decision": "fixed",
+   "reason": "1870 cable identified as the British-Indian Submarine Telegraph Company's Bombay-Aden-Suez line with Egyptian land lines; opening and first message dates said to differ.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-041",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; Learn; print journal.",
+   "summary": "The standing tie between writer and a scattered readership is asserted before proving that particular people read anything.",
+   "decision": "fixed",
+   "reason": "Journal described as potential circulation; reader ties only from documented reception; editorial ties separated.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-042",
+   "severity": "high",
+   "location": "Module 12, lesson 12.3; Worked example, steps 2–6.",
+   "summary": "Rows 1 and 2 are drawn as solid lines even though step 2 says the first is B if the narrative is a single later account and supplies no qualifying corroboration; the second receives no explicit grade.",
+   "decision": "fixed",
+   "reason": "Rows 1-2 graded B under a stated single later narrator and drawn dashed; no solid line without an A row.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  },
+  {
+   "id": "CSP510-R2-043",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3; Worked example, steps 1–6.",
+   "summary": "Step 1 identifies five distinct assertions including the brother's trade; only four rows appear in the subsequent solution.",
+   "decision": "fixed",
+   "reason": "Brother's trade added as row 5; Cairo recorded as presence with origin not stated.",
+   "commit": "6d4e7ebc9c84f55e0f2a50a1a9352b5881dace97"
+  }
+ ],
+ "data_side_issues": [
+  "islam.museum journey page granada-to-cairo (https://islam.museum/en/journey/granada-to-cairo/) gives Ibn Jubayr's departure from Granada as 8 Shawwal 578 in one place and refers to Jaen on 19 Shawwal in another; the record should be checked against Broadhurst for internal consistency. Museum passage records passage/abudawud-api-2763 and passage/bukhari-api-5728 carry abbreviated attributions (Umm Hani alone; Usama alone); the chains give Ibn 'Abbas from Umm Hani, and Usama relating to Sa'd, which the records may wish to note."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-03",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "05-02",
+   "05-03",
+   "05-04",
+   "07-02",
+   "08-02",
+   "08-03",
+   "09-02",
+   "10-01",
+   "10-03",
+   "11-01",
+   "11-04",
+   "12-01",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

@@ -1,0 +1,1119 @@
+{
+ "course": "FSP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 366,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T21:25:02Z",
+  "chat_ended": "2026-12-12T21:48:09Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (84 findings): ChatGPT extracted the whole 366-page PDF and read the specification and lessons 1.1 to 3.2 in depth, the rest selectively. Round 2 (30 findings, ids FSP510-R2-*): a deeper pass at our request; ChatGPT states it read lessons 3.3 and 3.4 in full and 4.1 to 12.4 selectively. Model not shown in the interface. Legal positions and passages were confirmed on opened pages (OpenITI and Shamela texts of the classical works, encyclopaedia pages); where a locator or law-book position could not be confirmed, the lesson labels it as a course summary or to be checked.",
+  "review_file": "reviews/FSP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FSP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 41,
+   "medium": 60,
+   "low": 13
+  },
+  "total": 114,
+  "by_decision": {
+   "fixed": 114,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FSP510-001",
+   "severity": "medium",
+   "location": "Course specification; all modules",
+   "summary": "The total reconciles exactly (48 × 75 = 3,600 min;",
+   "decision": "fixed",
+   "reason": "Hours checked (48x75 + 12x60 + 300 + 180 = 4,800 min = 80 h) and left unchanged; the formative text now gives the breakdown, calls the times estimates, says module practice is additional to lesson time and planned, and the final description says the 180 minutes are an estimate of working time, not a limit.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-002",
+   "severity": "medium",
+   "location": "Course specification, readings r1 and r2; all lessons",
+   "summary": "Public-domain is applied to Ibn Rushd alongside the modern Nyazee translation;",
+   "decision": "fixed",
+   "reason": "partial: reading r1's note now separates the medieval Arabic text (free of copyright, editions in public online libraries) from Nyazee's modern copyrighted translation, which is marked optional. Stable open editions with exact locators for every reading were not added: none could be verified edition by edition here.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-003",
+   "severity": "high",
+   "location": "Course specification O3; 2.3–12.1 reading lessons (especially 2.3, 2.4, 3.3, 3.4, 4.2)",
+   "summary": "Arabic close reading is required but many Read the source blocks are only English paraphrases with no Arabic, page or passage boundaries.",
+   "decision": "fixed",
+   "reason": "partial: O3 now says the Arabic is read in an edition the learner obtains and that lessons mostly give labelled course paraphrases; the scope note says many reading blocks are paraphrases or constructed models. Verified Arabic passages with edition, volume, page and first and last words were not added: inventing locators is barred and they could not be verified for every reading.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-004",
+   "severity": "high",
+   "location": "Course specification assessment; 1.4, 2.1–12.4",
+   "summary": "Worked examples repeatedly have placeholders such as '(page)' and '(pages noted)' while assessment requires exact citations.",
+   "decision": "fixed",
+   "reason": "partial: every '(page)', '(pages)' and '(pages noted)' placeholder was removed from worked examples and models across the course, and 'Source' steps now ask the learner to record the page in their own edition. A complete four-witness dossier example was not added, as it would need verified locators in four law books and four works of theory.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-005",
+   "severity": "low",
+   "location": "Course specification; 2.1–12.4 recurring 'Working with a study partner'",
+   "summary": "Optional partner activities are not inherently wrong but offer no parallel solo instructions in numerous lessons despite the autonomous format.",
+   "decision": "fixed",
+   "reason": "Every 'Working with a study partner' paragraph (44 lessons) now adds a solo route: do both parts in turn in two columns, compare against the lesson and its sources, and mark corrections with a written label.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-006",
+   "severity": "medium",
+   "location": "Course specification assessment; modules 2–12, recurring Your turn",
+   "summary": "Many distractors are absurd (e.g.",
+   "decision": "fixed",
+   "reason": "partial: the clearly implausible distractors were replaced with plausible near-misses and explanations (2.2 pre1 'Greek logic alone', 3.1 pre1 and 4.1 pre1 'no style', 4.2 pre2 'poetry'). A course-wide rewrite of every distractor and rubric with unseen cited excerpts is beyond a safe revision.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-007",
+   "severity": "medium",
+   "location": "Course specification, O3/O7/O8; 12.4",
+   "summary": "The PDF gives a final assessment blueprint, not the actual unseen passage, assessment questions or answer key, so the promised end-point performance cannot be tested from this copy.",
+   "decision": "fixed",
+   "reason": "partial: the final assessment description now says it is planned, that its unseen passage, questions and key are not yet written, that it is not offered as a test yet, that 12.4 is the nearest practice, and that it confers no qualification. A sample unseen passage with key was not written, as it would need a verified Arabic passage.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-008",
+   "severity": "medium",
+   "location": "Course specification, summary Module 3",
+   "summary": "Maliki theorists are asserted to list more sources than any other school.",
+   "decision": "fixed",
+   "reason": "Module 3 summary no longer says Maliki theorists list more sources than any other school; it says al-Qarafi enumerates nineteen proofs used by jurists, some reported without endorsement (confirmed on al-Qarafi's text, turath.io book 21813, printed p. 445).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-009",
+   "severity": "high",
+   "location": "1.1, pp.25–29, riba paragraph and q7",
+   "summary": "The Maliki food rationale is reduced to storable staple food without distinguishing riba al-fadl and riba al-nasi'a;",
+   "decision": "fixed",
+   "reason": "1.1 now follows Ibn Rushd's separation of the ground for excess (tafadul) from the ground for delay (nasi'a): Hanafi measure by volume or weight with sameness of kind; Shafi'i food with sameness of kind; Malik storable staple for the foodstuffs and standard of prices and values for gold and silver; Hanbali transmissions noted but not set out. q7 model aligned. Confirmed on Bidayat al-mujtahid, Kitab al-buyu', ar.wikisource.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-010",
+   "severity": "medium",
+   "location": "1.1, pp.26–29, real/verbal differences and worked example",
+   "summary": "A difference is treated as real only if an action differs, while genuine epistemic/theoretical disagreement can exist without a known differing case.",
+   "decision": "fixed",
+   "reason": "partial: 1.1 adds a three-way sorting (substantive in theory, demonstrated practical effect, terminological) and says 'practical effect not yet shown' is not 'verbal'. Worked example step (b) now says no particular good is named, so the effect is stated in principle, and tells the learner to find a named good in Ibn Rushd; no specific pair of goods was added because none was verified.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-011",
+   "severity": "low",
+   "location": "1.2, pp.32–40, opening, tables, worked example",
+   "summary": "Claims twelve works are placed, but the three main tables total 4 + 4 + 3 = 11;",
+   "decision": "fixed",
+   "reason": "1.2 now says eight works in two tables plus three combined works (eleven), and the module 1 practice in course.yaml says eleven; Book A's description now states that its examples come from several schools, so the worked example's inference is supported.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-012",
+   "severity": "high",
+   "location": "1.3, p.45, Read the source Arabic",
+   "summary": "Editorial bracket identifies Qur'an 2:160 in Ibn Rushd's example about repentance, slander and witness eligibility.",
+   "decision": "fixed",
+   "reason": "The editorial bracket in the Arabic of 1.3 now names al-Nur 24:5 (context 24:4-5) instead of al-Baqara 160, and the cite line and lead-in explain that some electronic copies mislabel it 2:160. The verse context (slanderer's repentance and testimony) confirmed via the tafsir pages for sura 24 aya 5 (quran.ksu.edu.sa) and dorar.net's fiqh encyclopedia citing the Bidaya. No verse wording added.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-013",
+   "severity": "medium",
+   "location": "1.3, pp.44–49, plan, q2 and cards",
+   "summary": "Every chapter is said to separate agreement and dispute and every disputed question to end with its cause.",
+   "decision": "fixed",
+   "reason": "1.3 now describes the plan as the usual pattern: chapters usually separate agreed and disputed questions, many entries end with their cause, not every entry has every element; worked example step 5, q2 explain, model and card revised so the learner records the actual layout.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-014",
+   "severity": "high",
+   "location": "1.4, pp.51–52, case 2; 7.4",
+   "summary": "Maliki/Hanbali followers are said to recite in silent prayers as the relied-upon answer to 'must the follower recite?' This merges recommendation with obligation;",
+   "decision": "fixed",
+   "reason": "1.4 case 2 now separates obligation and recommendation: Shafi'i required in every prayer; Hanafi not recited, disliked; Maliki recommended in silent and disliked in loud prayers; Hanbali recommended in silent prayers and the imam's pauses, disliked while he recites aloud; stated that for Maliki and Hanbali this is recommendation, not obligation. Confirmed on fiqh.islamonline.net (qira'at al-ma'mum lil-Fatiha). 7.4 handled under FSP510-051.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-015",
+   "severity": "high",
+   "location": "1.4, p.52, case 3",
+   "summary": "Maliki touch rule reduced to touch with desire.",
+   "decision": "fixed",
+   "reason": "1.4 case 3 now gives the school conditions: Shafi'i skin contact without barrier, both of the age of desire, unmarriageable kin excluded; Maliki pleasure intended or felt as separate grounds; Hanbali touch with desire without barrier as relied-upon view with other transmissions. Confirmed on al-Jaziri, al-Fiqh 'ala al-madhahib al-arba'a (shamela.ws book 9849 p. 74) and fiqh.islamonline.net. A flag names al-Jaziri as the later compilation summarised and tells the learner to check school books.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-016",
+   "severity": "medium",
+   "location": "1.4, pp.51–57; 12.4 dossier",
+   "summary": "A draft based on Ibn Rushd is presented as the four schools' relied-upon views, even while the lesson admits it cannot establish them;",
+   "decision": "fixed",
+   "reason": "partial: 1.4's flag now separates what Ibn Rushd reports (often founders' views) from each school's later relied-upon view, says the course supplies no source pack and that unfilled cells stay 'not yet found'; q6 model says the relied-upon view is provisional and not from the Bidaya. Case-by-case source packs with exact places were not added (unverifiable here).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-017",
+   "severity": "high",
+   "location": "2.1, pp.60–65, plan and model",
+   "summary": "Claims both Bazdawi and Sarakhsi begin with the classification of Qur'an expressions, then commands/prohibitions.",
+   "decision": "fixed",
+   "reason": "2.1 now describes the two plans separately: al-Sarakhsi, after his introduction, opens with the command (requirement, repetition, time, unbelievers, opposites), then bases of laws, acts of worship, strict rule and concession, then the specific and general; al-Bazdawi with the kinds of expression. The fabricated-looking 'opening' paraphrase was replaced by a labelled summary of the table of contents; summary, q6 model and card updated. Confirmed on darseashrafi.org (Usul al-Sarakhsi, al-Afghani edition contents).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-018",
+   "severity": "high",
+   "location": "2.1, pp.63–65; 2.2, 2.3; 7.1–7.4",
+   "summary": "The Fatiha case is taught as an example of general expression restriction, as well as addition to the text.",
+   "decision": "fixed",
+   "reason": "2.1 worked example now presents the Fatiha case as the Hanafi books treat it, chiefly under addition to the text (a probable report cannot add a condition removing the sufficiency the verse gives), not as straightforward narrowing of a general expression, noting that the verse speaks of an unspecified recitation; q6 model aligned. 7.1-7.4 handled under 048 and 051.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-019",
+   "severity": "high",
+   "location": "2.2 pp.67–72; 7.2, 5.4, 12.4",
+   "summary": "Addition is repeatedly equated with abrogation without preserving the key qualification: an addition that changes an established text's legal sufficiency/effect.",
+   "decision": "fixed",
+   "reason": "2.2, its worked example, model, summary and cards, the module 2 and 7 summaries and the glossary now state the qualification: an addition attached to a text's ruling that changes what the text made sufficient counts as abrogation; a wholly separate ruling, an explanation or a matter of timing does not. 7.2 and 12.4 handled in their lessons.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-020",
+   "severity": "medium",
+   "location": "2.2, pp.68–72; 6.1, 6.2",
+   "summary": "Transmitter acting against a report is listed as a uniform rejection condition;",
+   "decision": "fixed",
+   "reason": "partial: 2.2 now qualifies the transmitter-acting-against test (contrary practice known to come after transmission, not explainable by another reading; a test of legal force, not a grading) and calls general need a reason for caution, not an automatic bar. A documented case with a named Hanafi theorist's locator was not added (not verified).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-021",
+   "severity": "medium",
+   "location": "2.3, pp.74–79; 7.1",
+   "summary": "The argument that probable general commands would lose binding force is attributed to Sarakhsi without exact passage;",
+   "decision": "fixed",
+   "reason": "2.3 no longer presents the 'probable commands would lose binding force' argument as al-Sarakhsi's; it says the wording is not shown from his text, would be weak as stated because all schools act on probable evidence, and that the dispute is over certainty of coverage and what may narrow it; the learner records his own argument.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-022",
+   "severity": "medium",
+   "location": "2.3, p.76, Who al-Sarakhsi was",
+   "summary": "The Mabsut is described simply as commentary on Muhammad al-Shaybani's works.",
+   "decision": "fixed",
+   "reason": "2.3 now says the Mabsut comments on an epitome by Muhammad ibn Muhammad al-Marwazi condensing al-Shaybani's works, that biographies report he composed it in prison drawing on memory, and that the well-at-Uzjand dictation story belongs to later accounts and is not verified; no claim that every volume was dictated. Confirmed on en.wikipedia.org/wiki/Al-Sarakhsi.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-023",
+   "severity": "medium",
+   "location": "2.4, pp.80–86; specification r5",
+   "summary": "Ta'sis al-nazar attribution is treated as certain, though alternative attribution to Abu al-Layth al-Samarqandi / Ta'sis al-naza'ir is reported in modern cataloguing;",
+   "decision": "fixed",
+   "reason": "2.4 adds a note that some researchers ascribe the text to Abu al-Layth al-Samarqandi (Ta'sis al-naza'ir) while the course keeps the conventional attribution; the plan now mentions the companions' disagreements with each other and tells the learner to record the edition's headings. Confirmed on darseashrafi.org (Ta'sis al-nazar page). Model aligned. No edition named (none verified).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-024",
+   "severity": "high",
+   "location": "2.4, pp.81–85, Read source, worked example and q6",
+   "summary": "The two candidate principles and usurious-sale case are offered as if entries in Ta'sis but no actual Arabic entry or page is supplied;",
+   "decision": "fixed",
+   "reason": "partial: 2.4's worked example is now flagged as an illustration of the form, not a checked entry; the vague 'usurious sale, similar consequences' case was replaced by an instruction to take a second case from the edition and state each party's ruling; the first-person 'introduction' passage was relabelled as a third-person course summary. No actual numbered principle or Arabic entry was added (not verifiable here).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-025",
+   "severity": "medium",
+   "location": "2.4, p.82, al-Karkhi's principles",
+   "summary": "The Qur'an and report maxims are compressed into 'interpreted, abrogated or preferred against', obscuring that Karkhi sets separate possibilities and seeks reconciliation/preference based on evidence, not arbitrary dismissal.",
+   "decision": "fixed",
+   "reason": "2.4 now gives al-Karkhi's two maxims separately: principle 28 on a verse (abrogated or outweighed, the better course being reconciling interpretation) and principle 29 on a report (abrogated, opposed by an equal, outweighed, or reconciled, according to the evidence), framed as his method of reconciling inherited positions, not a museum rule or licence to set texts aside. Confirmed on the OpenITI text of Usul al-Karkhi (0340AbuHasanKarkhi.Usul, Shamela 0037496).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-026",
+   "severity": "high",
+   "location": "3.1, pp.88–93, al-Qarafi's list, q6 and cards",
+   "summary": "The numbered list stops at 15, combines two items in that row and omits istidlal, consensus of the Prophet's family and consensus of the four caliphs.",
+   "decision": "fixed",
+   "reason": "3.1 now gives al-Qarafi's exact nineteen proofs from chapter 20, section 1 (including istidlal, consensus of Kufa, of the Prophet's family and of the four caliphs), says it is a list of proofs jurists used, not nineteen Maliki endorsements, and glosses al-bara'a al-asliyya as original non-liability, not permissibility; model, summary and cards updated. Confirmed on turath.io book 21813, printed p. 445.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-027",
+   "severity": "high",
+   "location": "3.2, pp.95–100; 6.3, 6.4 and 12.4",
+   "summary": "Session option and raising hands are grouped with definitively transmitted public practices without establishing that each is naqli rather than disputed reasoning or another ground.",
+   "decision": "fixed",
+   "reason": "partial: 3.2 now says raising the hands and the option of the session are cases where Maliki authors cite practice, that their classification as transmitted or reasoned practice is disputed and not shown from a Maliki text, so the type is recorded as uncertain, and that tawatur force is claimed only for transmitted practice. 6.3, 6.4 and 12.4 handled in those lessons.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-028",
+   "severity": "medium",
+   "location": "3.2, p.97, Abu Yusuf and the sa'",
+   "summary": "The inherited-measures narrative is assigned generically to Bayhaqi or Maliki biographies;",
+   "decision": "fixed",
+   "reason": "3.2 now presents the Abu Yusuf sa' anecdote as an unlocated later report with varying versions, not established biography, and the worked example uses it only as a labelled illustration; the vague pointer to al-Bayhaqi was removed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-029",
+   "severity": "high",
+   "location": "3.3, pp.102–106, Malik's letter, c1 and q6",
+   "summary": "The summary says the Qur'an was revealed in Madina, without qualification, including in the keyed ordering exercise.",
+   "decision": "fixed",
+   "reason": "3.3 now says Madina was the Prophet's city of migration where much revelation came and he lived and died, that revelation began in Mecca, and asks the learner to check Malik's phrasing; c1 item, model updated.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-030",
+   "severity": "medium",
+   "location": "3.3, pp.101–107, two letters",
+   "summary": "The lesson initially says both letters are quoted by both later authors, then specifically points to Iyad for Malik and Ibn al-Qayyim for Layth.",
+   "decision": "fixed",
+   "reason": "3.3 now says the course uses 'Iyad for Malik's letter and Ibn al-Qayyim for al-Layth's reply and does not assume both preserve both; the Shafi'i praise of al-Layth is attributed to the biographical reports in al-Dhahabi's Siyar and al-Shirazi's Tabaqat (confirmed on tarajm.com/people/11156); al-Layth's examples are labelled as reported in summaries, not checked line by line.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-031",
+   "severity": "high",
+   "location": "3.4, pp.109–114; 9.3; 5.4",
+   "summary": "Ghazali's necessary, definitive and universal test is made the sole condition for all unattested interests.",
+   "decision": "fixed",
+   "reason": "3.4 now sets out al-Ghazali's ranks of interest from al-Mustasfa: needs and embellishments need a supporting root (then it is analogy); necessities may be reached without a specific root; the three descriptions are stated in the exceptional shield case. Model, cards and summary updated. Confirmed on the OpenITI text of al-Mustasfa (0505Ghazali.Mustasfa.Shamela0005459, vol. 1 pp. 174-175). 9.3 and 5.4 handled there.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-032",
+   "severity": "medium",
+   "location": "3.4, pp.109–114; 10.4",
+   "summary": "The three types of means are taught as 'Malikis block them, others do not' for disputed deferred sales, despite Hanbali rejection and Hanafi restrictions acknowledged in module 10.",
+   "decision": "fixed",
+   "reason": "3.4 now attributes 'the Malikis take the means into account and others differ' to al-Qarafi's own framing and says module 10 shows the Hanbali school also invalidates some such sales and that Hanafi and Shafi'i authors have their own conditions; the classify item, worked example and model updated. Confirmed on turath.io book 21813, printed pp. 448-449.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-033",
+   "severity": "low",
+   "location": "4.1, pp.115–121",
+   "summary": "Claim that most Shafi'i students have memorised the handbooks is unbounded and unsupported;",
+   "decision": "fixed",
+   "reason": "partial: 4.1 now calls the works 'historically influential manuals', gives al-Baydawi's death as 685/1286 by one report with the other reported dates 691/1292 and 719/1319, and rewrites pre2; the Minhaj edition and commentary distinction is not given, since no edition was confirmed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-034",
+   "severity": "high",
+   "location": "4.2, pp.123–127, proof 3, c2/q3",
+   "summary": "Umar's acceptance of compensation for a fetus is used as an unqualified one-witness example;",
+   "decision": "fixed",
+   "reason": "partial: 4.2 proof 3 now follows the Risala as opened on Wikisource: al-Dahhak ibn Sufyan for the wife's share of blood money, Hamal ibn Malik for the fetus, and the Bukhari/Muslim version with al-Mughira and Muhammad ibn Maslama noted as a different account; c2/q3 items were aligned. Risala paragraph numbers are not given, since no numbered edition was opened.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-035",
+   "severity": "medium",
+   "location": "4.2, pp.122–128",
+   "summary": "All later Sunni theory is said to start from Shafi'i's position, despite independent earlier Hanafi/Maliki report traditions and the course's own discussion of Isa ibn Aban.",
+   "decision": "fixed",
+   "reason": "4.2 'what the chapter established' is softened to what al-Shafi'i argues, attributed to him.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-036",
+   "severity": "high",
+   "location": "4.3, p.130–135, mursal supports; 6.3",
+   "summary": "The fifth listed 'support' (the Successor naming only reliable authorities when naming them) is presented as an independently sufficient alternative to corroboration.",
+   "decision": "fixed",
+   "reason": "4.3 now follows the Risala (Shakir's edition, about pp. 461-465, as opened in OpenITI): corroboration in descending strength (connected report, another mursal, a Companion's statement, the fatwas of the generality of scholars) is separated from the screening of the transmitter; al-Shafi'i's 'we like to accept' and his reservation are reported; the Sa'id ibn al-Musayyab claim is reduced to a note on a later debate; model, cards, summary and mistakes aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-037",
+   "severity": "medium",
+   "location": "4.3, pp.130–135, Ibtal al-istihsan",
+   "summary": "The famous 'man istahsana fa-qad shara'a' is attributed widely but the lesson provides no exact source and tests attribution.",
+   "decision": "fixed",
+   "reason": "4.3 now gives the sentence actually located in the Risala chapter on istihsan ('istihsan is only taking pleasure', about p. 507) and marks 'man istahsana fa-qad shara'a' as later-attributed wording not located in his own books; the passage is relabelled as a course summary.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-038",
+   "severity": "medium",
+   "location": "4.4, pp.136–142, four poles; 9.1",
+   "summary": "The four-pole table correctly places analogy under the third pole but 9.1 says al-Ghazali's fourth pole treats analogy.",
+   "decision": "fixed",
+   "reason": "4.4 now says the preference among conflicting evidences sits in the third part of the fourth pole, and 9.1 now says al-Ghazali treats analogy in the third pole (ways of deriving), not the fourth, as the Mustasfa's plan shows.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-039",
+   "severity": "low",
+   "location": "5.1, pp.143–149, Hanbali theorists",
+   "summary": "The Musawwada is attributed to three generations but the middle author's name and death date are absent despite the dating objective.",
+   "decision": "fixed",
+   "reason": "5.1 now names the three Al Taymiyya authors with death dates (Majd al-Din d. 652, 'Abd al-Halim d. 682, Taqi al-Din d. 728) and the later compiler al-Harrani (d. 745), as the Shamela book card gives them; the card was aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-040",
+   "severity": "high",
+   "location": "5.2, pp.150–156; 6.1, 12.4",
+   "summary": "Ahmad's 'weak' is equated to later hasan or slightly below, and the later threefold classification is treated as a settled historical fact.",
+   "decision": "fixed",
+   "reason": "5.2 now attributes the 'weak includes the later hasan' explanation to Ibn al-Qayyim and Ibn Taymiyya as a retrospective account, keeps the exclusion of rejected and accused reports and of reports with evidence against them, says it is no automatic conversion, and gives no grade of the course's own; model, cards, summary and mistakes aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-041",
+   "severity": "medium",
+   "location": "5.3, pp.157–163; 10.1",
+   "summary": "The argument Ibn Qudama favours is stated with generic proof summaries, including praise reports with no collection number.",
+   "decision": "fixed",
+   "reason": "partial: 5.3 was rewritten from the Rawda text itself (al-Sa'id edition via OpenITI): the question as he states it, 'some' Hanafis (not most), Abu al-Khattab's choice and the three counter-arguments, the narrower caliphs views, and his actual grounds (the 'stars' report, closeness to revelation, the reply comparing the reasoning jurist); arguments not in this section (possible hearing, 9:100 praise) are flagged as not his; the 'stars' report is left ungraded with an instruction to cite a named critic. No page number is given and no grading is supplied, since none was located.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-042",
+   "severity": "low",
+   "location": "5.4, pp.164–170, eight questions",
+   "summary": "Unattested interest is assigned to module 10 in row 7, although its dedicated lesson is 9.3.",
+   "decision": "fixed",
+   "reason": "5.4 row 7 now points to module 9, lesson 9.3, and row 8 to lesson 10.1; c1 was corrected.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-043",
+   "severity": "high",
+   "location": "5.4, pp.164–170, comparison table; 12.4",
+   "summary": "The first table labels Hanafi, Maliki, Shafi'i and Hanbali positions with no actual named authorities or page citations;",
+   "decision": "fixed",
+   "reason": "partial: 5.4 now labels the table provisional and a teaching sketch, adds notes on the cells that hide internal disagreement (mursal, general expression, counter-implication, Companion's opinion, unattested interest) with the lessons that treat them, and requires a named theorist and reference per cell; named authorities are not written into every cell, and 12.4 is where the completed table is built.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-044",
+   "severity": "medium",
+   "location": "6.1, pp.171–177, shared ground",
+   "summary": "The majority view of probable knowledge is stated alongside an overly uniform claim of connected chain, although the mursal exception itself is material.",
+   "decision": "fixed",
+   "reason": "6.1 shared ground now separates the conditions of a connected report from the mursal question, attributes the epistemic positions to al-Ghazali (Mustasfa: no knowledge) and to Ibn Qudama's report of two transmissions from Ahmad, including the view that a solitary report yields knowledge (traditionists and Zahiris, labelled) and the restriction to agreed-reliable, community-received reports, and the role of circumstantial signs; the creed paragraph now attributes its views.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-045",
+   "severity": "high",
+   "location": "6.2, pp.178–184, transmitters and musarrat",
+   "summary": "The Abu Hurayra example could read as a school-wide judgement on his legal expertise.",
+   "decision": "fixed",
+   "reason": "6.2 now gives al-Sarakhsi's own distinction from his Usul (al-Afghani ed., about vol. 1 pp. 338-341, via OpenITI), including his explicit statement that it casts no doubt on Abu Hurayra's integrity and his compensation rationale (like or value, by Book, Sunna and consensus); 'Isa ibn Aban's condition and al-Karkhi's disagreement are given as Kashf al-asrar reports them (about vol. 2 pp. 557-558); Bedir is limited to 'Isa's views in al-Jassas; the musarrat report is located in al-Bukhari and Muslim as Bulugh al-maram lists it. Bedir's DOI was not added, since it was not opened.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-046",
+   "severity": "medium",
+   "location": "6.3, pp.185–191; 4.3; glossary",
+   "summary": "Mursal is defined by a single missing Companion;",
+   "decision": "fixed",
+   "reason": "6.3 now gives the hadith specialists' definition (the missing link may be a Successor or several people) separately from the broader Hanafi usage, reports al-Sarakhsi's positions from his Usul (Companions, second and third generations, later generations with al-Karkhi and 'Isa ibn Aban, about vol. 1 pp. 359-360, via OpenITI), attributes the 'stronger than connected' claim and its rationale to 'Isa ibn Aban, and asks the learner to keep generations, reliability and corroboration apart; 4.3 and the glossary gloss of mursal were corrected to match.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-047",
+   "severity": "high",
+   "location": "6.4, pp.192–198; 1.1, 12.4",
+   "summary": "Malik's actual statement about lack of a known limit or adopted practice is turned into a definite assertion of transmitted Madinan practice overriding a report;",
+   "decision": "fixed",
+   "reason": "6.4 now gives Malik's remark located in the Muwatta' (Yahya's recension, book of sales, chapter on the sale with an option, report 79, Dar Ihya' al-Turath 1406/1985 vol. 2 p. 671, via OpenITI) as a course translation, says it states only that no known limit or followed practice existed and is not itself evidence of a contrary practice, and separates it from Ibn Rushd's account (no Madinan practice found, plus the broken Ibn Mas'ud report) and from the later Maliki arguments (5:1 by reference, analogy, interpretation); model, summary, c2, classify item and cards aligned. The summary table in 12.4 was not changed in this item.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-048",
+   "severity": "medium",
+   "location": "7.1, pp.199–205; 2.2, 2.3",
+   "summary": "First specification is repeatedly presented as automatically making general language probable;",
+   "decision": "fixed",
+   "reason": "7.1 now reports al-Sarakhsi's own account (Usul, al-Afghani ed., about vol. 1 pp. 143-147, via OpenITI): the three Hanafi views on a narrowed general (al-Karkhi's suspension and two others) and his own view that it remains a proof with a doubt; it distinguishes narrowing by an independent accompanying statement from an attached exception and from later abrogation, and qualifies the 'first narrowing' rule in the model, summary, order explain, choice explain and card. The 4:24 English fragment was removed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-049",
+   "severity": "medium",
+   "location": "7.2, pp.206–212, examples and q6",
+   "summary": "Intention in ablution is assigned to ziyada without proving that this is the actual Hanafi theorist's argument;",
+   "decision": "fixed",
+   "reason": "7.2 now separates al-Sarakhsi's own examples of addition (banishment with flogging and the 'believing' slave in expiation, Usul about vol. 2 pp. 81-82, via OpenITI, with his argument that the fixed penalty is indivisible) from connections drawn in comparative summaries (intention in ablution, labelled as such, with al-Sarakhsi's separate worship argument noted); the 'discretionary banishment' claim, not found in that passage, is no longer stated as his; the worked example, model and card are framed as historical doctrine, described not prescribed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-050",
+   "severity": "medium",
+   "location": "7.3, pp.213–219, definitions and model",
+   "summary": "Same ruling/different cause is collapsed into a majority formula while methods differ on whether carrying restriction is linguistic or analogical;",
+   "decision": "fixed",
+   "reason": "7.3 now separates the routes in the disputed case from named texts: by language alone (al-Qadi Abu Ya'la, the Malikis and some Shafi'is, as Ibn Qudama reports; called arbitrary by al-Ghazali), by analogy (al-Shafi'i as al-Ghazali reports him; Abu al-Khattab), and not at all (Abu Hanifa; a transmission from Ahmad chosen by Ibn Shaqila), with locators from the Mustasfa and Rawda via OpenITI; the zihar example is labelled historical doctrine, not advice; model and summary aligned. The four-case scheme is kept as a teaching summary (Ibn Qudama gives three divisions).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-051",
+   "severity": "high",
+   "location": "7.4, pp.220–226, four school positions",
+   "summary": "Hanafi minimum recitation is stated as a verse or three short verses 'in another view' without naming Abu Hanifa and his two companions or clarifying one long verse.",
+   "decision": "fixed",
+   "reason": "partial: 7.4 now gives, from Ibn Rushd (Bidaya, book of prayer, via OpenITI), Abu Hanifa's minimum (any verse) and his companions' (three short verses or one long verse, such as the verse on debts), limited to the first two units with Abu Hanifa's preference for glorification in the last two; it separates the follower's case, separates forgetful from deliberate omission (the latter to be recorded from al-Mawsili, not assumed), adds the second Maliki transmission, and states that it describes doctrine, not how to pray. al-Ikhtiyar and al-Hidaya were not opened, so their wording and pages are not given.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-052",
+   "severity": "medium",
+   "location": "8.1, pp.227–233, standard examples",
+   "summary": "59:8 is described as share of 'spoils', which obscures fay' (property acquired without fighting, distinct from ghanima in classical law).",
+   "decision": "fixed",
+   "reason": "8.1 now uses fay' (property gained without fighting, distinguished from ghanima) as al-Sarakhsi does for 59:8, and attributes the lapsed-ownership inference to him with his reasoning on 'poor' (Usul, al-Afghani ed., about vol. 1 pp. 235-236, via OpenITI); 59:8 is cited by reference only; model aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-053",
+   "severity": "medium",
+   "location": "8.1, pp.227–233, required sense",
+   "summary": "The hadith on error and forgetfulness is glossed as necessarily supplying only sin;",
+   "decision": "fixed",
+   "reason": "8.1 now uses al-Sarakhsi's own required-sense example ('free your slave on my behalf', implied transfer of ownership), and presents the error-and-forgetfulness report with al-Sarakhsi's distinctions: al-Shafi'i's general scope, the Hanafi reply (sin lifted, worldly effects remain) and his own view that it is ellipsis, not iqtida' (about vol. 1 pp. 250-251); classify, match, model and the supplied-word paragraph aligned; no grading given.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-054",
+   "severity": "high",
+   "location": "8.2, pp.234–240, counter-implication examples",
+   "summary": "65:6 is said to imply no such maintenance for a divorced non-pregnant woman 'in the majority reading' without distinguishing revocable divorce, irrevocable divorce, housing and maintenance;",
+   "decision": "fixed",
+   "reason": "8.2 now presents 65:6 by reference only as the condition example, with al-Ghazali's report (Mustasfa, degrees of dalil al-khitab, about vol. 1 pp. 269-271, via OpenITI) that Ibn Surayj took it to imply no maintenance for others, Abu Hanifa denied this, and al-Ghazali denied it while reaching a similar result on another ground; it says maintenance, housing and revocable or final divorce are settled on other evidence and records no ruling; model aligned. Typed verse fragments (65:6, 2:187, 24:4, 4:23, 2:230) were removed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-055",
+   "severity": "medium",
+   "location": "8.3, pp.241–247, Ghazali conclusion and proof examples",
+   "summary": "Attribution of the rich-man-delay argument, number example and qualified acceptance of condition/limit to Ghazali is not anchored to an actual text.",
+   "decision": "fixed",
+   "reason": "8.3 now anchors each argument and answer to the Mustasfa (section on the counter-implication, about vol. 1 pp. 264-267, and the eight degrees, pp. 269-272, via OpenITI): the language argument is restated as al-Shafi'i's and Abu 'Ubayd's authority with the 'delay of one able to pay' example and al-Ghazali's answer; the 'pointless' argument with his answer; the Ya'la/'Umar report with his base-rule answer; the seventy-times argument; his general conclusion (siding with al-Baqillani and Ibn Surayj) and his kind-by-kind grading (rejects title, passing attribute, condition; restriction apparent; limit weaker). Worked example, model, choice, cards aligned; reports are given as al-Ghazali cites them, with no collection numbers or gradings added, since none was opened.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-056",
+   "severity": "medium",
+   "location": "8.4, pp.248–254, pasturing sheep",
+   "summary": "Hanafi rationale says fed animals 'are not growing wealth in the same way' without distinguishing the technical zakat condition of grazing for most of the year and animals held for trade;",
+   "decision": "fixed",
+   "reason": "8.4 now locates the grazing report in Abu Bakr's letter to Anas for Bahrain in al-Bukhari (1454 in the common numbering, as a hadith reference site gives it, with fi sa'imatiha and the forty-to-120 tier), confines the comparison to livestock zakat and its grazing condition, and replaces the unconfirmed Maliki 'usual case' rationale with Ibn Rushd's actual account (Malik and al-Layth; unrestricted against restricted, generality against counter-implication, and the growth analogy; Bidaya about vol. 1 pp. 182-183, via OpenITI); the Hanafi reasoning is to be checked in a named Hanafi law book. The stepdaughter worked example (4:23 fragment, unverified 'Ali report) was replaced by the 'delay of one able to pay' example from the Mustasfa.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-057",
+   "severity": "medium",
+   "location": "9.1, pp.255–261, analogy pillars",
+   "summary": "Another intoxicant as the new case is poor as a demonstration of analogy when a general hadith already covers intoxicants (indeed 12.1 uses the direct-text argument).",
+   "decision": "fixed",
+   "reason": "partial: 9.1 now uses al-Ghazali's own pillar example from the Mustasfa (wine, intoxicating intensity, date wine) and notes that some hold a general report covers nabidh directly (12.1), so the example shows the form of analogy on his framing; no new rule is asked of the learner. A case of disputed textual coverage is shown in the grave-robber worked example rather than in the pillars section.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-058",
+   "severity": "high",
+   "location": "9.1, pp.255–261, fixed penalties",
+   "summary": "The argument that penalties are averted by doubts is attributed vaguely to a report, without distinguishing legal maxim from the debated prophetic report;",
+   "decision": "fixed",
+   "reason": "9.1 now attributes 'avert the fixed penalties by doubts' to al-Sarakhsi, who cites it as the Prophet's, notes al-Ghazali's condition 'after the report is established' and its limits, labels the maxim/report distinction and gives no grading; the majority view is no longer uniform: al-Ghazali's position (refining the basis of a ruling allowed, fixed amounts not extended; Mustasfa about vol. 1 p. 330, via OpenITI) is given, and creating a new penalty is distinguished from extending a known one.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-059",
+   "severity": "medium",
+   "location": "9.2, pp.262–268, types of istihsan",
+   "summary": "Fourfold list by text, consensus, necessity and hidden analogy is taught as the kinds in Sarakhsi, but may be a later pedagogical classification;",
+   "decision": "fixed",
+   "reason": "9.2 now separates al-Sarakhsi's own arrangement (Usul, chapter on analogy and istihsan, about vol. 2 pp. 199-204, via OpenITI: two kinds of istihsan in jurists' usage; analogy left by text, consensus or necessity; weighing by strength of effect) from the later fourfold handbook list, locates his examples (forgetful eating and salam by text; istisna' by consensus of practice, distinguished from formal consensus; wells, pools and tubs, and ijara, by necessity; birds of prey; recitation prostration), and marks custom and interest as later additions; the famous 'has legislated' line is marked as a later attribution; model, summary, cards aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-060",
+   "severity": "high",
+   "location": "9.3, pp.269–275, human-shield discussion",
+   "summary": "An extreme historical legal-theory case is explained in a way that can be mistaken for a general contemporary licence to harm.",
+   "decision": "fixed",
+   "reason": "9.3 now keeps the human-shield case strictly as a historical account of al-Ghazali's exceptional hypothetical: it gives his scope (necessary interests may be reached without a specific source; needed and improving ones not), ties the three descriptions to a case that would set aside a specific prohibition, gives his excluded cases (fortress, boat, famine), his 'close to certain' qualification, the two Iraqi Shafi'i views and his own conclusion that the question is a matter of reasoning in which forbidding is not far-fetched (Mustasfa about vol. 1 pp. 174-179, via OpenITI), and states that it is not guidance for any present situation; the 'if any condition fails' overgeneralisation and 'al-Ghazali allows striking' were removed; worked example, model, summary and cards aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-061",
+   "severity": "medium",
+   "location": "9.4, pp.276–282, test for verbal disagreement",
+   "summary": "The test conflates no identified different ruling with proof that every case is decided identically.",
+   "decision": "fixed",
+   "reason": "9.4 now uses three statuses (demonstrated real disagreement, demonstrated verbal disagreement on a specified proposition, insufficient evidence of practical effect), requires a documented case for each claimed divergence or convergence, states that agreement on text overriding analogy does not make every version of istihsan equivalent, and reassigns each kind, the fard/wajib worked example, c1, c2, the verdict, model, summary and cards accordingly.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-062",
+   "severity": "medium",
+   "location": "10.1, pp.283–289, tacit consensus",
+   "summary": "Widespread Companion opinion without known dissent is described as tacit consensus or close to it by most;",
+   "decision": "fixed",
+   "reason": "10.1 now gives Ibn Qudama's three views on a spread opinion met with silence (consensus, indicated by Ahmad and held by most Shafi'is; a proof but not consensus; neither unless circumstances show consent), the reasons given for silence without consent and his replies (Rawda, section on tacit consensus, about vol. 1 pp. 150-152, via OpenITI), separates conditions, evidence and the later jurist's uncertainty, and adds that hadith scholars exclude cases such as Isra'iliyyat before assigning hukm al-raf'; rawda source added; model, summary, card and choice why revised.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-063",
+   "severity": "medium",
+   "location": "10.2, pp.290–296, custom and model",
+   "summary": "Fish/meat oath example is presented as a general rule rather than a named school's treatment of customary language, and explicit stipulation is said always to prevail without lawful-condition qualification.",
+   "decision": "fixed",
+   "reason": "10.2 now attributes the fish/meat oath to al-Sarakhsi, Mabsut, book of oaths (about vol. 8 p. 175, via OpenITI), with his reasons (incomplete meat, custom, 'custom is taken into account in oaths', intention) and Malik's contrary reading by Qur'anic wording; the stipulation condition now requires the stipulation itself to be valid under the school's rules; custom is distinguished from Madinan practice as transmission; mabsut source added.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-064",
+   "severity": "medium",
+   "location": "10.2, pp.290–296, Ibn Abidin thesis",
+   "summary": "Teaching wages and witness investigation are attributed to Ibn Abidin's custom treatise without exact text;",
+   "decision": "fixed",
+   "reason": "partial: 10.2 now gives the full title Nashr al-'arf fi bina' ba'd al-ahkam 'ala al-'urf, marks the teaching-wages and witness examples as commonly cited and still to be located in the treatise (the exact passage could not be opened), grounds the teaching case in Ibn 'Abidin's own statement in Radd al-muhtar (necessity, fear of the Qur'an being lost, against the base doctrine; about vol. 8 p. 511, via OpenITI), and distinguishes necessity, changed circumstances, custom and school authority; passage relabelled as a course summary; model, q5 and summary aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-065",
+   "severity": "high",
+   "location": "10.3, pp.297–303, missing person",
+   "summary": "The example 'for the Hanafis, no' to inheritance conflicts with the share being held in reserve;",
+   "decision": "fixed",
+   "reason": "10.3 now gives al-Sarakhsi's own statements (Usul about vol. 2 pp. 221-225, via OpenITI: treated as alive for his own property; does not inherit from a relative who dies before his state is known; some Shafi'is make the presumption a proof there because inheritance is succession), separates interim holding, proof of survival at the opening of the estate, judicial declaration and final distribution, removes the unconfirmed 'share set aside and given to the other heirs' and the uniform Shafi'i/Hanbali claim, treats the wife's remarriage as a separate classical question (al-Ghazali's report of 'Umar's four years and al-Shafi'i's old and new doctrines, Mustasfa) and states it is not guidance for present cases; c2 pair, model, card aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-066",
+   "severity": "medium",
+   "location": "10.3, pp.297–303, earlier laws and last resort",
+   "summary": "Mu'adh's dispatch report is used as an argument without collection or named evaluation of its debated chain.",
+   "decision": "fixed",
+   "reason": "10.3 now names al-Ghazali as the authority who uses the Mu'adh report as his first argument against earlier laws binding (Mustasfa about vol. 1 p. 165, via OpenITI), gives no grading and says named assessments must be cited; 'all theorists agree it is the weakest' became 'those who accept it as a residual proof' with the disagreement about scope; the English renderings of 2:183 and 5:45 were removed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-067",
+   "severity": "high",
+   "location": "10.4, pp.304–310, repurchase sale",
+   "summary": "The school matrix risks equating formal validity with permissibility and all repurchases with a prohibited device.",
+   "decision": "fixed",
+   "reason": "10.4 now separates validity, moral assessment and proof of prearrangement; gives Ibn Rushd's nine forms with two disputed and the named positions (Malik and most of Madina against; al-Shafi'i, Dawud and Abu Thawr for, with al-Shafi'i's 'carrying people on suspicions is not allowed'; al-Thawri and some Kufans where goods lost value; Bidaya about vol. 2 pp. 105-106, via OpenITI); the Hanafi scope is tied to repurchase before payment at a lower price and the Hanbali and Hanafi details are marked to be checked in the named school texts; states that formal validity is not endorsement and that the comparison is not transaction advice; the weapons worked example (unverified 'all four forbid') was replaced by the nine-forms analysis; arithmetic left as is; c1, q1, c-match, model, summary and cards aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-068",
+   "severity": "medium",
+   "location": "11.1, pp.311–317, genre and author aims",
+   "summary": "Authors' stated motives are paraphrased as precise historical claims with no introduction pages;",
+   "decision": "fixed",
+   "reason": "11.1 now grounds each description in the introductions and opening pages read in open digital copies: al-Zanjani's stated method and aim (Takhrij, Salih ed., about pp. 33-35), al-Isnawi's three kinds of cases and aim (Tamhid, about pp. 45-46), al-Tilimsani's division and four conditions of a transmitted source (Miftah, opening pages); it separates the authors' aims from the course's inference (al-Tilimsani's introduction is a dedication with no stated aim), marks the dependence of al-Isnawi on the Minhaj as to be checked, and states that the genre's aim of deriving rulings is not the course's objective; model, classify whys, summary and cards aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-069",
+   "severity": "high",
+   "location": "11.2, pp.318–324, entries 1 and 2",
+   "summary": "The lesson says cases are to be checked and explicitly admits the second entry may present the difference differently, yet asks learners to read and assess them as entries.",
+   "decision": "fixed",
+   "reason": "11.2 now presents the two actual entries from al-Zanjani's Takhrij (ed. Muhammad Adib Salih, 2nd ed., Mu'assasat al-Risala 1398, read in an open digital copy): question 5 of the book of purity on unbelievers being addressed (about pp. 97-101) and question 3 on the unrestricted command (about pp. 74-78), with positions, arguments and cases as he gives them; the conjectural content and the 'may present the difference differently' caveat were removed; the passage is relabelled as a course summary with its locator; Qur'an references kept by number only and the 'O people' rendering removed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-070",
+   "severity": "medium",
+   "location": "11.2, pp.319–324, entry one and case set",
+   "summary": "Accountability for subsidiary rulings is used as a sufficient explanation for practical cases such as missed prayers during apostasy and zihar of a protected non-Muslim;",
+   "decision": "fixed",
+   "reason": "11.2 now gives al-Zanjani's actual case list (apostate's missed prayers and fasts; prior obligations; zihar of a dhimmi with the Hanafi ground of incapacity for expiation; seized property), states that his tracing is not a sufficient explanation and that other grounds bear on the cases, separates accountability in the hereafter, validity and worldly enforceability, and removes the undocumented Ramadan-day conversion example from the keyed practice; c1, c2, match item, worked example, model and cards aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-071",
+   "severity": "high",
+   "location": "11.3, pp.325–331, reading one entry",
+   "summary": "The text says 'such an entry might read', then supplies inheritance and crop-zakat cases as though Tilimsani's entry.",
+   "decision": "fixed",
+   "reason": "11.3 now reads an actual entry of al-Tilimsani's Miftah (the repetition of the command, under clear indication, about pp. 383-387 in an open digital copy: Ibn Khuwayz Mandad's tracing of the dry-ablution case, the investigators' view, the pilgrimage 'for ever' report, given ungraded), replacing the conjectural inheritance/crop sketch; his arrangement is corrected to his own division of evidence and four conditions of a transmitted source; course comparisons and inferences are labelled; passage relabelled as a course summary; worked example rewritten (now over 120 words); c1, c3, q1, q4, q5, model, summary and cards aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-072",
+   "severity": "medium",
+   "location": "11.3, pp.325–331, crop zakat",
+   "summary": "The general text on what the earth produces is called a general verse but the debate also centrally invokes the general hadith on irrigated produce and the five awsuq report.",
+   "decision": "fixed",
+   "reason": "11.3 now attributes the crop case to Ibn Rushd (Bidaya, book of zakat, about vol. 1 pp. 192-193, via OpenITI): agreement on a tenth and half a tenth, the majority's five awsuq against Abu Hanifa's no minimum, and his tracing to the general report on what the sky waters against the specific report on five awsuq, both of which he says are established; it notes the general text here is a report, not a verse, separates the minimum from the kinds of produce, and says not to attribute the tracing to al-Tilimsani or al-Zanjani without locating their entries; q3 rewritten.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-073",
+   "severity": "high",
+   "location": "11.4, pp.332–338, Jackson/Hallaq/Zysow",
+   "summary": "Detailed claims about the typical function of legal theory, two-way relationship, and Zysow's theory shaping particular rulings are attributed at book level;",
+   "decision": "fixed",
+   "reason": "partial: 11.4 now labels the Jackson, Hallaq and Zysow summaries as the course's book-level summaries to be located with pages (Jackson's chapter pp. 177-201 as cited), removes the unverified claim that Zysow notes theory framed to fit inherited rulings, labels the two-way relation as a course synthesis, and turns the Fatiha assessment into a documented-chronology exercise that draws causation only from dated attestations; the fasting example now follows al-Sarakhsi's own explanation (Usul about vol. 2 pp. 162-163). The modern books themselves could not be opened, so no page for Hallaq or Zysow was added; passage relabelled as a course summary; q4, model, summary aligned; sarakhsi and mustasfa sources added.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-074",
+   "severity": "medium",
+   "location": "12.1, pp.339–345, Zahiri sources",
+   "summary": "The indication is listed as a fourth independent source, while Ibn Hazm treats it as necessarily derived from text or consensus.",
+   "decision": "fixed",
+   "reason": "12.1 now gives Ibn Hazm's own fourfold wording (Ihkam, Dar al-Hadith 1404, about vol. 1 p. 68, via OpenITI), explains that the indication is drawn from text or consensus and is not an independent source or analogy, quoting his 'this indication is the text itself' (Nubdha, ed. 'Abd al-'Aziz, 1405, about p. 54), and labels the Zahiris a historically Sunni tradition outside the four surviving mainstream schools, distinct from the Zaydi, Twelver and Ibadi traditions; model aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-075",
+   "severity": "medium",
+   "location": "12.2, pp.346–352, Akhbari/Usuli comparison",
+   "summary": "Gleave's Usuli counterpart is unnamed in the comparison, then al-Bihbahani is given as d.1205/1791.",
+   "decision": "fixed",
+   "reason": "12.2 now names Gleave's two jurists (Yusuf al-Bahrani, d. 1186/1772, and his Usuli rival Muhammad Baqir al-Bihbahani), asks the learner to record the two works from the book, and gives al-Bihbahani's death as 1205/1791 in some listings of Gleave's chapter and 1206/1791-2 in others, to follow the cited study and note the alternative (confirmed only from catalogue and listing pages, not the book itself); model aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-076",
+   "severity": "medium",
+   "location": "12.2, pp.346–352, four sources",
+   "summary": "The four-source scheme is described as generic Twelver theory before the Akhbari distinction.",
+   "decision": "fixed",
+   "reason": "partial: 12.2 now labels the four-source scheme as the standard Imami Usuli account (al-Sadr), distinguishes Akhbari views on consensus and independent reason, says the course adopts none of the theology, and notes that the tradition's definition of who is ma'sum is wider than the twelve imams, to be taken from the source; Fatima is not named because no source naming her was opened; model aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-077",
+   "severity": "medium",
+   "location": "12.3, pp.353–359, Zaydi and Ibadi sources",
+   "summary": "The two named primary works are listed without exact chapters/pages and no corresponding primary passage is reproduced;",
+   "decision": "fixed",
+   "reason": "partial: 12.3 now gives a specific passage for the Ibadi work, al-Warjalani's own division of the revealed law (source: Book, Sunna, consensus; what is understood from it, including analogy as 'ibra; continuity of the source's state, including istihsan; al-'Adl wa-l-insaf about vol. 1 p. 16, via OpenITI) and points to his chapter on consensus (about p. 229), relabelling the passage as a course summary of it; the unverified Ibadi community-consensus claim is now to be taken from a named passage; the Zaydi claims are labelled as the course's summary of the secondary literature, to be located in Hidayat al-'uqul or Haider, since no Zaydi passage could be opened.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-078",
+   "severity": "high",
+   "location": "12.4, pp.360–366, synthesis and table",
+   "summary": "The recap repeats the unqualified additions rule, weak reports, Fatiha pillar/required split without prayer roles, and session option as transmitted practice;",
+   "decision": "fixed",
+   "reason": "partial: 12.4 now carries the lesson corrections into the recap, five disagreements, c1/c2 keys, worked example, model, summary and cards (Opening with prayer roles; the session option with the Bukhari/Muslim identification and Malik's Muwatta' remark; fed livestock per Ibn Rushd; the zihar slave's three routes; the repurchase sale per Ibn Rushd with validity separated from endorsement; Ahmad's 'weak' as Ibn al-Qayyim's retrospective explanation; transmitted Madinan practice attributed to Maliki theorists) and allows 'disputed' or 'not established' cells; a completed source-linked twelve-row model table was not supplied, since several cells could not be verified from opened sources, and the lesson says so.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-079",
+   "severity": "high",
+   "location": "4.3 p.130; 6.4 p.193; 7.1 pp.200,203; 7.4 p.221; 8.1 pp.228,231; 8.2 pp.235–236; 8.3 p.245; 8.4 pp.251–252; 10.2 pp.291,294; 10.3 p.299; 11.2 pp.319–320",
+   "summary": "Despite the phrase 'cited by reference', these lessons print English verse wording or fragments: 75:36, 5:1, 4:24, 6:121, 73:20, 2:233, 17:23, 2:187, 65:6, 24:4, 4:23, 4:101, 5:38, 2:183, 5:45 and 2:21.",
+   "decision": "fixed",
+   "reason": "Every remaining English verse rendering found by a course-wide search was replaced by a reference plus a description of the jurist's use, marked 'described, not quoted': 6:121 (7.1), 2:187 and 17:23 including all 'uff' cards and keys and 2:233 (8.1), 73:20 in the 7.4 learn text, extract and model, 5:38 (8.4), 2:233 'according to what is recognised' (10.2); 2:183, 5:45 and the 11.2 verses had been removed earlier; the remaining mentions of 75:36, 5:1, 4:24, 4:101, 65:6, 2:183 and 5:45 are references with descriptions, not renderings.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-080",
+   "severity": "high",
+   "location": "Course specification assessment, pp.19–20; 1.3 p.45; 2.3–12.4 reading exercises",
+   "summary": "Dossier asks to quote evidence from law books;",
+   "decision": "fixed",
+   "reason": "The dossier brief already told learners to give verses by reference and mark the omission and never copy Qur'an text or a rendering; 1.3 now tells learners to replace any verse a jurist quotes with its reference and a marked omission; the course.yaml scope note now extends the reference-only rule explicitly to every quote, copy, vocalise-and-translate task and to model answers.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-081",
+   "severity": "high",
+   "location": "6.4 pp.192–198; 7.4 pp.220–226; 10.4 pp.304–310 and 12.4 review",
+   "summary": "Individual reports are called sound or weak without a named grading authority, e.g.",
+   "decision": "fixed",
+   "reason": "Gradings are now attributed in 6.4 (the session-option report identified in al-Bukhari and Muslim via a hadith reference work, chain strength per Ibn Rushd), 7.4 (the 'Ubada report graded as Ibn Rushd gives it), 10.4 (al-Shafi'i and his companions held the 'A'isha report 'not established', as Ibn Rushd reports; the 'ina/tails-of-cattle report left ungraded with a call for a named critic) and in the 12.4 recap, which no longer says 'sound' in the course's voice.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-082",
+   "severity": "high",
+   "location": "10.4, pp.304–310, blocking across schools",
+   "summary": "Claim 'no school allows selling grapes to someone known to make wine' erases differences between Abu Hanifa and his companions and between validity and reprehensibility in other schools.",
+   "decision": "fixed",
+   "reason": "partial: the 'no school allows selling grapes to a wine-maker' claim was replaced by a statement that schools and jurists within them (Abu Hanifa and his companions reported to differ) separate validity, moral evaluation and knowledge, with named positions to be recorded from the school books (no school text was opened for the grape case); the pre2 recall now distinguishes increase stipulated in a loan from impermissible deferment in ribawi exchanges.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-083",
+   "severity": "high",
+   "location": "11.2, pp.318–324, entry 1 and 2",
+   "summary": "Zanjani explicitly attributes repetition of the unrestricted command to al-Shafi'i and a group and non-repetition to the Hanafis, contrary to the course's claim that majorities of both schools hold once.",
+   "decision": "fixed",
+   "reason": "11.2 entry two now follows al-Zanjani's text: he attributes repetition of the unrestricted command to al-Shafi'i and a group of scholars and non-repetition to the Hanafis (Takhrij about pp. 75-76), with his arguments and cases (one tayammum per obligatory prayer, no tayammum before the time, repeated amputation), and it is distinguished from later Shafi'i views; the unsupported conversion example was removed; the dry-ablution card was replaced.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-084",
+   "severity": "medium",
+   "location": "Course specification scope_notes pp.21, 1.1, 1.4, 12.4",
+   "summary": "The specification says the course does not train anyone to derive rulings and is not fatwa, but the course PDF does not prominently restate non-accreditation/no degree, diploma, credit, ijaza, licence, or qualification as mufti, judge...",
+   "decision": "fixed",
+   "reason": "The non-credential notice (no degree, diploma, credit, ijaza or licence; no qualification as mufti, judge or jurist; classical qualifications described are not learner attainments; no fatwa) was already in course.yaml scope_notes and 01-01; a closing section with the same notice was added to 12.4 and its summary.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-001",
+   "severity": "medium",
+   "location": "3.3, pp.102–107, neutral statement, c3 and model",
+   "summary": "The proposed neutral statement alternates between the sole and the decisive carrier of the Sunna and claims both authors could accept this formulation.",
+   "decision": "fixed",
+   "reason": "3.3 now separates three questions (preservation of the Prophet's teaching, authority of Madinan practice, disagreement among Madinan scholars), says Malik's argument does not deny transmission elsewhere, and labels the synthesis a course summary not endorsed by either author; worked example, model and summary aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-002",
+   "severity": "low",
+   "location": "3.3, p.103, What the letters show",
+   "summary": "The statement that the debate began in the founders' own generation claims an origin date from the survival of a documented exchange.",
+   "decision": "fixed",
+   "reason": "3.3 now says the debate 'was already articulated in' the founders' generation and that this does not show it began then.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-003",
+   "severity": "medium",
+   "location": "3.4, pp.109–114, definition of dhari'a, worked example and pre2",
+   "summary": "A means is defined as a lawful act leading to an unlawful end.",
+   "decision": "fixed",
+   "reason": "3.4 now gives al-Qarafi's broad definition (a means is what leads to something), says blocking concerns means to harm and that means may also be opened (required, disliked, recommended, permitted); pre2, worked example, passage and glossary updated. Confirmed on turath.io book 21813, printed pp. 448-449.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-004",
+   "severity": "medium",
+   "location": "3.4, pp.109–110, 113–114, Companion measures and q5",
+   "summary": "The reference to compiling the Qur'an into one copy makes the historical measure sound like a single physical copy and conflates the collection of the text with later standardisation.",
+   "decision": "fixed",
+   "reason": "3.4 now uses al-Qarafi's own example, the writing of the mushaf, with his other examples (Abu Bakr's designation of 'Umar; 'Umar's registers, coinage, prisons); q5 and the card revised; no claim about the number of copies. Confirmed on turath.io book 21813, printed p. 446.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-005",
+   "severity": "medium",
+   "location": "3.4, pp.110–114; 9.3, c3 and comparison of schools",
+   "summary": "The course turns al-Qarafi's observation about other schools relying on interests without a particular attesting precedent into a general claim that the methods differ only in name.",
+   "decision": "fixed",
+   "reason": "3.4 now presents al-Qarafi's 'found in all the schools' remark as his comparative observation (they reason through suitability without a specific attesting text) and says it does not show agreement on unattested interest as an independent proof, its conditions or admissibility; c3, model and card revised; 9.3 likewise now states that shared reasoning from interests does not show agreement on the authority, admissibility or conditions of unattested interest (c3, comparison, model, summary and card revised).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-006",
+   "severity": "medium",
+   "location": "4.1, pp.115–117, pre2 and Minhaj cross-reference",
+   "summary": "The pre-question asks which Shafi'i handbook the learner read in FSP410, with al-Nawawi's Minhaj as the keyed answer.",
+   "decision": "fixed",
+   "reason": "4.1 pre2 was rewritten (prompt and options) so that it no longer depends on an unexplained Minhaj cross-reference; the 'Poetry' type distractors were replaced.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-007",
+   "severity": "medium",
+   "location": "4.2, pp.123–127, transmitter conditions and worked example",
+   "summary": "The seven-item list combines the comparison with reliable transmitters and avoidance of tadlis, but does not separately state al-Shafi'i's condition against ascribing a report to the Prophet contrary to what reliable transmitters report.",
+   "decision": "fixed",
+   "reason": "4.2 now lists al-Shafi'i's further condition (not reporting from the Prophet what reliable memorisers report differently), as found in the Risala chapter on the single report, and the worked example follows the list.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-008",
+   "severity": "low",
+   "location": "4.2, pp.123–127, proof 1 and q3",
+   "summary": "The answer key says Mu'adh was sent alone to Yemen.",
+   "decision": "fixed",
+   "reason": "4.2 proof 1 now presents Mu'adh as an individual envoy as the Risala argues, and q3 items were aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-009",
+   "severity": "high",
+   "location": "5.1, pp.143–149, Rawda and Mustasfa, c2, comparison exercise",
+   "summary": "The Rawda is presented as following al-Ghazali's four poles in sequence.",
+   "decision": "fixed",
+   "reason": "5.1 now gives the Rawda's own eight-chapter plan from the author's introduction (al-Sa'id edition, 1399 AH, via OpenITI) and says it maps onto al-Ghazali's poles in concept, not in sequence; c2, q3, pre1 explain, model and summary were corrected.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-010",
+   "severity": "medium",
+   "location": "6.1, pp.171–177, c2 explanation",
+   "summary": "The c2 explanation says the Shafi'is insist on a connected chain without content tests.",
+   "decision": "fixed",
+   "reason": "6.1 c2 explanation and the Shafi'i bullet now say only that the Hanafi general-need test and the Maliki practice weighing are not adopted in the same way, cross-refer to the 4.2 check against reliable memorisers and to qualified mursal acceptance in 4.3, and no longer say the chain alone suffices.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-011",
+   "severity": "low",
+   "location": "6.1, pp.171–177, Tabulating the conditions",
+   "summary": "The instruction calls for four columns but lists five: shared conditions, Hanafi additions, Maliki weighing, Shafi'i chain requirements and Hanbali preference.",
+   "decision": "fixed",
+   "reason": "6.1 table instruction now puts the shared conditions in a heading and uses four school columns.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-012",
+   "severity": "medium",
+   "location": "6.4, pp.192–198, additional workshop case",
+   "summary": "The learner is asked to select a further case from the course list, such as judgment by one witness and oath or touching the private parts.",
+   "decision": "fixed",
+   "reason": "6.4 now asks for the further case from the six on the 1.4 course list (for example reciting the Opening behind the imam) and labels the one-witness-and-oath worked example as an additional practice case outside the list; 'touching the private parts' was removed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-013",
+   "severity": "high",
+   "location": "7.3, pp.213–219, worked example step 2 and q5",
+   "summary": "The example says oath expiation requires three days of fasting, omitting the condition that fasting is the fallback when the preceding alternatives cannot be fulfilled.",
+   "decision": "fixed",
+   "reason": "7.3 worked example step 2 now gives, from Ibn Rushd (Bidaya, book of oaths, via OpenITI), that most jurists make fasting the option only for one unable to feed, clothe or free a slave; 5:89 is cited by reference only; q5 was aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-014",
+   "severity": "medium",
+   "location": "7.3, pp.213–219, worked example step 5",
+   "summary": "The Shafi'i entry states two views on consecutive fasting without identifying the relied-upon one or the authors, and the worked example leaves the Maliki position out entirely.",
+   "decision": "fixed",
+   "reason": "partial: 7.3 step 5 now gives Ibn Rushd's report that Malik and al-Shafi'i did not require consecutive days (recommending them) and that Abu Hanifa did, with his two causes; the Shafi'i relied-upon view and the Hanbali position are marked as to be found in named school texts, since no page confirming them was opened.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-015",
+   "severity": "high",
+   "location": "8.2, pp.234–240, conditions and q4",
+   "summary": "The statement that stepdaughters not in one's care are also forbidden is presented without the qualifying condition concerning consummation of the marriage with their mother.",
+   "decision": "fixed",
+   "reason": "8.2 no longer uses the stepdaughter example; the usual-case condition is illustrated with al-Ghazali's own examples (4:35 by reference, and the report on marriage without the guardian's permission), which he says even proponents exclude because the specification follows custom; q4 rewritten.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-016",
+   "severity": "medium",
+   "location": "8.2, pp.234–240, counter-implication of number and c3",
+   "summary": "The eighty-lash example demonstrates the stated fixed number, but does not isolate whether a school accepts an inference from a number to an unmentioned case.",
+   "decision": "fixed",
+   "reason": "8.2 now separates following a prescribed number (spoken meaning) from a contrary implication for an unmentioned case, and uses the documented disputed 'seventy times' argument (9:80 by reference) with al-Ghazali's three answers (about vol. 1 pp. 265-266); c3 updated; the 24:4 rendering removed.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-017",
+   "severity": "low",
+   "location": "8.2, pp.234–240, For your dossier; 8.3, pp.241–247, case reference",
+   "summary": "Grazing-animal zakat is treated as a dossier topic and 8.3 points to module 1's list.",
+   "decision": "fixed",
+   "reason": "8.2 and 8.3 now call grazing-animal zakat a separate course example, not one of the six dossier cases of lesson 1.4.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-018",
+   "severity": "medium",
+   "location": "8.4, pp.248–254, c3 ordering exercise",
+   "summary": "The keyed sequence derives the negative legal conclusion first and checks whether the conditions for counter-implication apply afterward.",
+   "decision": "fixed",
+   "reason": "8.4 c3 now orders: identify the text, identify the attribute, formulate a candidate implication, test conditions and competing evidence, report each named jurist's conclusion (5 items).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-019",
+   "severity": "medium",
+   "location": "8.4, pp.248–254, classification explanation; 9.1, distinction between indication and analogy",
+   "summary": "The classification says the genuine difference is the counter-implication, as if the remaining categories were simply equivalents.",
+   "decision": "fixed",
+   "reason": "8.4 now teaches the correspondence as an approximate mapping of terms, not an identity, cross-refers to the 9.1 disagreement over the evident sense and analogy, and the c2/q4 explanations and summary say so.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-020",
+   "severity": "medium",
+   "location": "9.1, pp.255–261, fasting-expiation example and c3",
+   "summary": "The phrase deliberate violation of the fast and the keyed statement about eating deliberately can be read as extending expiation to all intentional invalidations of any fast.",
+   "decision": "fixed",
+   "reason": "9.1 now frames the example as the classical discussion of the obligatory Ramadan fast, sends the learner to the Mabsut for the Hanafi conditions, gives al-Sarakhsi's actual explanation from his Usul (a report worded with breaking the fast and the equality of eating and intercourse, not analogy; about vol. 2 pp. 162-163, via OpenITI) beside al-Ghazali's view that it is analogy, marks the Shafi'i position to be checked, and labels it historical doctrine; c3, model, summary and cards aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-021",
+   "severity": "high",
+   "location": "9.2, pp.262–268, hidden analogy, worked example and cards",
+   "summary": "Al-Sarakhsi is presented as preferring hidden analogy over obvious analogy.",
+   "decision": "fixed",
+   "reason": "9.2 now teaches al-Sarakhsi's criterion that preference is by strength of effect, not apparentness or hiddenness, with a case where he follows the analogy; the bird-of-prey worked example now gives his reasoning (dry bone beak, absence of impure moisture in the drinking instrument), his support from the cat report's hardship cause and his denial that this specifies the cause; the unconfirmed 'dislike' detail is sent to a Hanafi law book; key, choice explain, classify item and cards updated.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-022",
+   "severity": "medium",
+   "location": "10.1, pp.283–289, Why it matters most and c3",
+   "summary": "The statement that when a sound report addresses a case all schools follow it and the Companion opinion is set aside suggests there can be no role for the opinion in assessing the report.",
+   "decision": "fixed",
+   "reason": "10.1 now separates a text accepted as authentic, applicable and not outweighed from a report whose authority, meaning or applicability is disputed, cross-refers to lessons 6.1-6.3 on a transmitter's contrary practice, and states that weighing Companion practice there is not letting a Companion's opinion override the Qur'an or established Sunna; c3 item and explain revised.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-023",
+   "severity": "low",
+   "location": "11.3, pp.325–331, c2 classification",
+   "summary": "The lesson introduces four steps and immediately asks the learner to classify questions using only the first three categories.",
+   "decision": "fixed",
+   "reason": "11.3 c2 now has all four of al-Tilimsani's conditions as categories, including preponderance, with a source-based conflict example (Ibn 'Umar's report of a single pilgrimage against Anas's report of combining, preferred by the Malikis because Ibn 'Umar was older, Miftah about pp. 620-622) and feedback on why it differs from a question of authenticity or meaning.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-024",
+   "severity": "medium",
+   "location": "12.1, pp.339–345, sources and model",
+   "summary": "The unqualified statement that any matter for which no specific text, consensus or indication applies falls under original permissibility is too broad: non-liability, no new obligation and permissibility are not interchangeable in every...",
+   "decision": "fixed",
+   "reason": "12.1 now states Ibn Hazm's approach in his own terms (Nubdha about pp. 16 and 67: no obligation affirmed or denied without proof; no fatwa, judgment or religious act except by text, sound report or certain consensus; what is neither commanded nor forbidden is mubah, citing 2:29 by reference and two reports), distinguishes non-liability, no new obligation and permissibility, and says the default does not license new worship; model, card, match pair and dossier line aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-025",
+   "severity": "high",
+   "location": "12.2, pp.346–352, procedural principles and model answers",
+   "summary": "The attributed account of al-Sadr presents exemption as the straightforward starting point in doubt.",
+   "decision": "fixed",
+   "reason": "12.2 now gives al-Sadr's distinction: precaution as the primary rational principle grounded in God's right to obedience, and exemption as a revealed principle (citing 17:15 by reference), as summarised on an introduction to his Lessons on a Twelver study site, to be checked in Mottahedeh's translation; each principle's conditions are restated as a labelled Twelver Usuli account, not a directive; model and summary aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-026",
+   "severity": "medium",
+   "location": "12.2, pp.346–352, procedural principle 3, c3",
+   "summary": "Choice is described as involving two options one of which must be done, but its example is a single act possibly obligatory or forbidden.",
+   "decision": "fixed",
+   "reason": "12.2 now distinguishes caution (a known duty, unsure which of several acts fulfils it) from choice (a single act either obligatory or forbidden, where the alternatives are action and omission); the mislabelled order exercise c3 is now a match pairing each principle with its type of doubt, with limits in the feedback.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-027",
+   "severity": "high",
+   "location": "12.3, pp.353–359, Zaydi agreement/difference and recap",
+   "summary": "The phrase infallible hidden imams misstates the Twelver comparison: the occultation doctrine concerns the twelfth Imam, not all the imams being hidden.",
+   "decision": "fixed",
+   "reason": "12.3 now separates the Twelver doctrine of imamic infallibility from the occultation of the twelfth imam, Muhammad al-Mahdi, and states the classical Zaydi conditions as general reference works summarise them (descent from al-Hasan or al-Husayn, merit and knowledge, and in some doctrine rising against unjust rule; no infallibility, no explicit designation), with internal variation, to be checked in Haider; both labelled, no verdict; model and common mistake aligned.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-028",
+   "severity": "low",
+   "location": "12.4, pp.360–366, c3 study ordering",
+   "summary": "The question asks learners to put legal theory, maxims and purposes in the order of the questions they ask.",
+   "decision": "fixed",
+   "reason": "12.4 c3 is now a match pairing legal theory, maxims and purposes with the questions they ask, with feedback that they are complementary, not an intrinsic sequence.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-029",
+   "severity": "low",
+   "location": "3.3–12.4, recurrent classification prompts (e.g. 3.3 c2, 5.1 c2, 6.1 c1, 12.3 c2)",
+   "summary": "The prompts repeatedly call historical propositions and positions made-up, even when the keyed options are presented as attributed summaries of actual jurists and books.",
+   "decision": "fixed",
+   "reason": "All 77 'made-up' labels in exercise prompts were relabelled: prompts over attributed summaries now drop the word, and hypothetical items are called 'constructed' (examples, cases, doubts, questions, reports and similar).",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  },
+  {
+   "id": "FSP510-R2-030",
+   "severity": "low",
+   "location": "4.2, pp.122–128, Testing yourself",
+   "summary": "The self-check directs learners to correct in another colour.",
+   "decision": "fixed",
+   "reason": "4.2 colour-based self-check replaced by a written label; the testing items were aligned with the corrected proofs.",
+   "commit": "512b2577f414c0a4a34f7266240960e849557b77"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
