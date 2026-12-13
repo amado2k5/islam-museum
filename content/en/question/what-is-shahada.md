@@ -15,3 +15,6 @@ The shahada is tied to the root principle of tawhid, covered in the entry [[conc
 
 ## Not covered here
 Details and jurisprudential disagreements are added in the related entries.
+
+## How it brings a person into Islam
+Ibn Baz says that whoever makes the two testimonies truthfully, knowing their meaning and acting on it, has entered Islam and is then asked for the prayer and the other rulings {cite:binbaz-fatwa-1263}. See [[question/how-does-a-person-become-muslim|How does a person become a Muslim?]].

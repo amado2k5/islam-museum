@@ -1,0 +1,1110 @@
+{
+ "course": "HER501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 503,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T18:16:51Z",
+  "chat_ended": "2026-12-12T18:32:37Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (87 findings): ChatGPT extracted the whole 503-page PDF and examined the specification and lessons 1.1 to 3.2 in greater detail, the rest selectively. Round 2 (29 findings, ids HER501-R2-*): a deeper pass at our request over the remaining lessons; ChatGPT states it completed no fully line-by-line review of any lesson, that 3.3 received the closest reading, and the rest were reviewed selectively. Model not shown in the interface. Reviewer-supplied facts (treaty articles, ICOM Code dates, standards clauses, object histories) were used only where Claude confirmed them by opening the official text or a scholarly source; a few came from search-result summaries and are named as such in the log; unverified details were left out and the lesson softened.",
+  "review_file": "reviews/HER501/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HER501/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 26,
+   "medium": 88,
+   "low": 2
+  },
+  "total": 116,
+  "by_decision": {
+   "fixed": 116,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HER501-001",
+   "severity": "high",
+   "location": "Specification pp. 15–16, r6; 1.2 pp. 31, 35–42; 3.2 pp. 111–120; 6.1–6.4; 12.4 pp. 493–503 and all other [icom] references",
+   "summary": "The course, built 12 December 2026, repeatedly presents the 2004 ICOM Code as the current professional framework.",
+   "decision": "fixed",
+   "reason": "Partial. Verified on ICOM's news page that a revised Code was adopted on 25 June 2026 by the 41st Ordinary General Assembly, and on ICOM's Code page that the Code was first adopted in 1986 and revised in 2004. Every ICOM cite line in 17 lessons now says that a revised Code was adopted on 25 June 2026 and that the course describes the 2004 text as historical; Going further lines say to check the current text; 6.1 marks sections 2.5 and 4.3 as 2004 numbering; spec r6 cite and note updated; the 12.4 cumulative table updated. Partial because the 2026 wording and numbering were not available to map, so lessons still teach from the 2004 text, labelled as such.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-002",
+   "severity": "medium",
+   "location": "Specification pp. 3–14, 19–20; 12.1",
+   "summary": "The stated 80 hours does not reconcile if all listed work is additional: 48 × 70 min + 12 × 80 min + 300 + 180 = 4,800 minutes (80 hours), but module practice and final project may overlap lesson workshops.",
+   "decision": "fixed",
+   "reason": "The formative note in course.yaml now breaks the 80 hours down (48 lessons, module practice, assessment) and says the package reuses drafts made in the lessons, so the totals reconcile without extra hours.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-003",
+   "severity": "high",
+   "location": "Specification pp. 19–20, assessment rubric; 5.3; 6.4; 11.3–11.4; 12.1–12.3",
+   "summary": "The top audience-fit rubric requires testing on a reader, whereas the brief allows delayed self-review.",
+   "decision": "fixed",
+   "reason": "The top rubric band for audience fit now requires a documented review by a reader or by delayed self-review of at least two days, with equal credit; the brief and lesson 5.3 (both routes complete) say the same.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-004",
+   "severity": "medium",
+   "location": "Specification pp. 19–20; 5.3 pp. 205–214; 10.4; 12.1",
+   "summary": "The blanket statement that testing on visitors or pupils is necessarily human-participant research requiring ethics approval is too broad.",
+   "decision": "fixed",
+   "reason": "Brief and scope notes reworded: not testing on visitors or pupils is a boundary of this programme, not a statement of law; whether ethics approval is needed depends on purpose, institution and country. Lesson 5.3 keeps the editing check versus research distinction.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-005",
+   "severity": "medium",
+   "location": "Specification p. 17 terms: waqf; 2.1 pp. 65–73; 2.3 pp. 84–90",
+   "summary": "The definition of waqf as necessarily perpetual and its property as incapable of sale or transfer is presented as universal.",
+   "decision": "fixed",
+   "reason": "Waqf gloss in course.yaml and the 2.1 text now say perpetuity and inalienability are the usual rule, that the Maliki school accepts a temporary waqf, and that exchange (istibdal) of endowed property is discussed by jurists; checked against secondary sources found by search.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-006",
+   "severity": "high",
+   "location": "Specification pp. 15–17, readings and throughout lesson sources",
+   "summary": "Many required primary readings are labelled onsite/open or described as read in full, yet the PDF provides only paraphrases and repeatedly instructs learners to find/check the original.",
+   "decision": "fixed",
+   "reason": "Partial. Reading notes now state what the lessons give: r1 Ibn Jama'a names no edition and the course summary suffices; r2 says open access is not confirmed and points to the open JAIS article; r3 to r6 say the lessons paraphrase the texts and the official texts are free from UNESCO and ICOM; r11 and r18 notes say what is needed. Partial because the access enum values (onsite, open) are not English fields and were left unchanged; recommend changing r2 to library and r3 to r6 to open.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-007",
+   "severity": "high",
+   "location": "1.1 pp. 23, 26, 29–30: turath; Read the source; cards",
+   "summary": "The course moves from Qur'an 89:19 to questions about what modern cultural heirs are owed, claiming the verse supports this framework.",
+   "decision": "fixed",
+   "reason": "Lesson 1.1 no longer derives modern heritage claims from Qur'an 89:19: the verse is kept by reference only, turath is described as inherited property, and the inheritance questions are labelled the course's own heuristic. Any Arabic verse text in the review comes from the PDF export rendering the [[quran:]] marker from the frozen Tanzil files and is not a lesson defect.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-008",
+   "severity": "medium",
+   "location": "1.1 pp. 24, 27–30: Smith and Burra Charter; q3 and cards",
+   "summary": "The counterarguments are attributed to unnamed critics and the alleged response by Smith is introduced as how her book is 'usually read'; no specific passage demonstrates that reply.",
+   "decision": "fixed",
+   "reason": "The objection and reply around Smith are now labelled as course-constructed; the Burra Charter is dated 1979 with its revisions and the 2013 version named as current (checked on Australia ICOMOS); q3, card, summary and common mistake revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-009",
+   "severity": "medium",
+   "location": "1.1 pp. 25, 29: Córdoba example and q7",
+   "summary": "The real monument's inscription history is vague and unsourced: the mosque was listed in 1984, and the inscription was extended to the historic centre in 1994, rather than being listed as part of that centre in the 1980s.",
+   "decision": "fixed",
+   "reason": "Cordoba now dated: the mosque inscribed in 1984, extended to the historic centre in 1994 (UNESCO records via search summary). The q7 model uses the composed Marj Qays lamp instead.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-010",
+   "severity": "medium",
+   "location": "1.1 p. 25, Who decides; worked example and review",
+   "summary": "A state's heritage designation is said to have the force of law within its territory without distinguishing administrative listing, statutory protection and international designation.",
+   "decision": "fixed",
+   "reason": "The text now says a designation's legal effect depends on national legislation and the kind of designation (listing, statutory protection, international inscription); q4 feedback revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-011",
+   "severity": "medium",
+   "location": "1.2 pp. 31, 34, 38–40: 2003 Convention",
+   "summary": "The opening says UNESCO's 2003 Convention created the idea of intangible cultural heritage; it established an international safeguarding instrument, not the underlying idea or practices.",
+   "decision": "fixed",
+   "reason": "1.2 now says the 2003 Convention established an international framework for safeguarding, not the idea itself; sustainable development added to step 1 and the q6 model.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-012",
+   "severity": "medium",
+   "location": "1.2 pp. 32–33: Article 1; 38–39 q7",
+   "summary": "The first exposition of the sites category omits human-made works alone, although the later paraphrase includes them.",
+   "decision": "fixed",
+   "reason": "Sites now read 'works of humankind alone, or combined' with nature; definition separated from nomination and inscription in the worked steps, the q7 model, the summary and the 12.4 table.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-013",
+   "severity": "medium",
+   "location": "1.3 pp. 44–52: archive provenance, c2, q2–q3 and cards",
+   "summary": "The course conflates respect for provenance with original order.",
+   "decision": "fixed",
+   "reason": "1.3 now distinguishes respect for provenance (fonds) from original order, and creator from custodian; c2 correct option, explanations, q5 explain, summary and card revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-014",
+   "severity": "medium",
+   "location": "1.4 pp. 54–62: workshop plan, map sample, q6–q7",
+   "summary": "Eight to twelve collection rows including live terms and contact data in 70 minutes is demanding; the supplied finished model only has four rows and some dates omit the year.",
+   "decision": "fixed",
+   "reason": "The 1.4 workshop now asks for a core of two to four rows with optional extras, marks row 2 as study-only, and notes that scenario dates carry no year; worked step 6, q7 model, summary and card revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-015",
+   "severity": "high",
+   "location": "2.1 pp. 64, 67–69, 73: Ibn Jama’a reading",
+   "summary": "Objective requires reading Arabic, but the 'Read the source' is a thematic English paraphrase, not the chapter; no edition/page or section-by-section Arabic locator is supplied.",
+   "decision": "fixed",
+   "reason": "Partial. The 2.1 objective now asks the learner to describe Ibn Jama'a's advice from the course summary and its glossary of Arabic terms; the summary is labelled as an unchecked course summary with no edition; a glossary of seven Arabic terms was added. Partial because no edition or page could be verified, so the chapter itself is not reproduced.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-016",
+   "severity": "medium",
+   "location": "2.1 pp. 65–73; 2.3 pp. 83–84",
+   "summary": "'Most often' and 'usually' characterize medieval Arabic libraries as parts of foundations, with no quantified corpus or time/place scope; the course's surveys cannot establish this for all libraries including private collections.",
+   "decision": "fixed",
+   "reason": "Endowed libraries are now scoped to those the cited surveys (Eche, Pedersen) studied, with private collections noted; 12.4 table row kept in that scope.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-017",
+   "severity": "medium",
+   "location": "2.1 pp. 68, 72–73: Ottoman libraries",
+   "summary": "The shift to independent library buildings is placed from the eighteenth century although the lesson itself cites the seventeenth-century Köprülü library as an example.",
+   "decision": "fixed",
+   "reason": "Partial. The Ottoman shift is now placed by the seventeenth century with Koprulu's library as an early example; no page reference could be verified.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-018",
+   "severity": "high",
+   "location": "2.2 pp. 74–82: Ashrafiyya throughout, 1.3 p. 46 and 2.3 references",
+   "summary": "The catalogue studied by Hirschler is attributed to the Ashrafiyya dar al-hadith college of al-Malik al-Ashraf Musa.",
+   "decision": "fixed",
+   "reason": "Rewritten from Hirschler, 'Catching the Eel', JAIS 12 (2012), 224 to 234, pp. 226 to 227 (opened and read): the catalogue is of the library in the Ashrafiyya mausoleum near Salah al-Din's tomb, endowed by al-Ashraf Ahmad b. al-Qadi al-Fadil, distinct from the dar al-hadith; manuscript Fatih 5433, fols 246v to 270r. Mentions in 1.3 and 2.3 aligned.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-019",
+   "severity": "high",
+   "location": "2.2 pp. 75–82: organization, c1, q6, summaries and cards",
+   "summary": "The real Ashrafiyya catalogue is taught as arranged by subject and not by author.",
+   "decision": "fixed",
+   "reason": "Arrangement now taught as Hirschler gives it (JAIS 2012, pp. 226 to 227): alphabetical by first letter of title, then size, then 15 thematic categories, with composite volumes listed by shape; the sample page is labelled as a simpler subject-only model; c1, q6, summary and cards revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-020",
+   "severity": "high",
+   "location": "2.2 pp. 75–82: date/form objective, source block and q7",
+   "summary": "The stated objective asks for the catalogue's date and form, but the lesson deliberately withholds the date, compiler, size and format and supplies only a fictional page.",
+   "decision": "fixed",
+   "reason": "Date and form now given: most likely 670s AH / 1270s CE, most likely by the librarian al-Ansari, 48 pages, more than 2,000 books (Cambridge Core abstract of Medieval Damascus ch. 2, opened); objective reworded; books versus entries explained.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-021",
+   "severity": "medium",
+   "location": "2.2 pp. 76, 80–82: absence and q5",
+   "summary": "The answer assumes no astronomy section means no astronomy holdings or that the list does not cover them.",
+   "decision": "fixed",
+   "reason": "Absence reasoning revised: a missing section can mean works filed elsewhere, under a title or in a composite volume; q5 correct option changed.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-022",
+   "severity": "medium",
+   "location": "2.3 pp. 83–90: Istanbul, Cairo, Ardabil, Mshatta",
+   "summary": "Major real museum histories are given with 'details should be checked' instead of precise source locators.",
+   "decision": "fixed",
+   "reason": "Partial. Ardabil (Shah Abbas I's gift of porcelain in 1020/1611, Encyclopaedia Iranica, opened) and Mshatta (gift of Abdulhamid II to Wilhelm II, arrived in Berlin 23 December 1903, Berlin State Museums pages, opened) now cited; the Istanbul and Cairo outline is labelled provisional because no locator was verified.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-023",
+   "severity": "medium",
+   "location": "2.3 p. 84: opening and keeping before museums",
+   "summary": "The lamp is said to give merit to the donor in the narrative voice.",
+   "decision": "fixed",
+   "reason": "The donor's merit is now attributed to the donor's hope as stated in the deed, not asserted in the narrative voice.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-024",
+   "severity": "medium",
+   "location": "2.3 pp. 87–89: source, worked example, q4",
+   "summary": "The exercise orders the lamp hanging in the shrine as a known event, although the source explicitly says the deed does not establish actual use.",
+   "decision": "fixed",
+   "reason": "The q4 ordering no longer treats hanging in the shrine as a known event, and 1893.27 is explained as a registration-year number; q4 item, explain, worked steps and q7 model revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-025",
+   "severity": "medium",
+   "location": "2.4 pp. 93–100: Blair and Bloom; Met case",
+   "summary": "The title's 'mirage' is simplified as a claim about unity; the model claims what the authors would say without pages.",
+   "decision": "fixed",
+   "reason": "Partial. The Blair and Bloom summary is labelled the course's own reading, without pages; the Met galleries are named in full with their opening on 1 November 2011 (Met press releases via search). Partial because no page references for the article were verified.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-026",
+   "severity": "medium",
+   "location": "2.4 pp. 94–99: findability and title claims",
+   "summary": "'Many visitors search for Islamic art' and the claim that title A is easy to find are unmeasured behavior claims; the exercise presents them as established even while disclaiming visitor testing.",
+   "decision": "fixed",
+   "reason": "Findability is now marked as a hypothesis to be tested, not a measured behaviour, in What it shows, the worked steps and the q6 model.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-027",
+   "severity": "medium",
+   "location": "3.1 p. 101: opening",
+   "summary": "'For most objects the path is quiet and lawful' is an unsupported prevalence claim with no defined population.",
+   "decision": "fixed",
+   "reason": "The prevalence claim 'for most objects the path is quiet and lawful' was removed.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-028",
+   "severity": "high",
+   "location": "3.1 pp. 103–104; 2.3 p. 86: gifts and partage",
+   "summary": "A diplomatic gift is said to have a giver with authority and a partage object to have left lawfully.",
+   "decision": "fixed",
+   "reason": "3.1 now says a gift record or a partage share does not by itself establish lawful title or authority; Mshatta cited; Article 11 described as later and distinct.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-029",
+   "severity": "high",
+   "location": "3.1 pp. 105, 108–110; 3.2 pre1: 1970 threshold",
+   "summary": "The claim that states are bound from the date they join is imprecise; Article 21 sets entry into force for subsequent states three months after deposit.",
+   "decision": "fixed",
+   "reason": "Article 21 entry into force (three months after deposit) now stated, checked in the official English text on a treaty portal; the sorting rule now needs evidence of export, not an ownership note.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-030",
+   "severity": "high",
+   "location": "3.1 pp. 105–109, composed codex and exercises",
+   "summary": "A catalogue lot in 1911 is described as an actual sale; an undated dealer ticket as a sale through that dealer; a seal as proven ownership.",
+   "decision": "fixed",
+   "reason": "The 1911 lot is 'offered' at auction, the undated ticket shows only a dealer association, and the seal is a claim of ownership.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-031",
+   "severity": "low",
+   "location": "3.1 p. 106; 4.2 pp. 155–157",
+   "summary": "The 1190/1776 and 1215/1800 dates are used as exact single Gregorian years in the provenance example, despite lack of month/day and the later double-date rule.",
+   "decision": "fixed",
+   "reason": "Double dates now used: 1190 AH = 1776-77, 1215 AH = 1800-01; 4.2 now says a Hijri year usually, not always, spans two Gregorian years.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-032",
+   "severity": "high",
+   "location": "3.2 pp. 113–120: Article 5, c1, q6, cards",
+   "summary": "Article 5(e) concerns professional ethical rules; the detailed dealer-register obligation is Article 10(a), subject to appropriateness for each country.",
+   "decision": "fixed",
+   "reason": "Article 5(e) (ethical rules) separated from Article 10(a) (dealers' register, as appropriate for each country), checked in the official text; match pair changed.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-033",
+   "severity": "high",
+   "location": "3.2 pp. 113, 115–119: Article 7 and worked case",
+   "summary": "Article 7(b)(ii) recovery/return summary omits the separate import timing condition, diplomatic channel, evidence and expenses of the requesting state; 7(a) notification is qualified by 'whenever possible.' The case treats any unprovenanced offer as possibly requiring notification without explaining the conditions.",
+   "decision": "fixed",
+   "reason": "Article 7 split into 7(a), 7(b)(i) and 7(b)(ii) with a table of conditions: diplomatic channel, evidence and costs borne by the requesting state, 'whenever possible' for informing; checked in the official text.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-034",
+   "severity": "medium",
+   "location": "3.2 pp. 112–113: UNIDROIT outline",
+   "summary": "Private restitution and interstate return are collapsed into one route through courts.",
+   "decision": "fixed",
+   "reason": "UNIDROIT 1995 now distinguishes Chapter II (stolen objects, claims by possessors with compensation for a diligent possessor) from Chapter III (illegally exported objects, requests by a Contracting State), checked on unidroit.org.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-035",
+   "severity": "medium",
+   "location": "3.2 pp. 114–116: code and convention key idea",
+   "summary": "Following a professional code is presented as equivalent to fulfilling a treaty's requirements at institutional scale.",
+   "decision": "fixed",
+   "reason": "The key idea no longer equates following the Code with meeting a treaty; national implementing law is named as the link.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-036",
+   "severity": "medium",
+   "location": "3.3 pp. 121–130: provenance statement convention",
+   "summary": "The semicolon convention and bracket marks are a local teaching scheme; if the objective is a published standard, learners need a distinction between this house style and a specific museum's rules.",
+   "decision": "fixed",
+   "reason": "Partial. The provenance convention is labelled a local template and other published conventions are said to be acceptable; no real published example was added, as none was verified.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-037",
+   "severity": "medium",
+   "location": "3.4 pp. 131–141: return, retention, sharing",
+   "summary": "Cuno, Hicks, Sarr/Savoy and the 2002 declaration represent different historical debates.",
+   "decision": "fixed",
+   "reason": "The scope of each position is now stated (Cuno on antiquities, the 2002 Declaration, Sarr and Savoy, Hicks on Benin 1897), and digital return is described as access, not restitution.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-038",
+   "severity": "medium",
+   "location": "4.1 pp. 142–151, summary, Object ID; 12.4 p. 495",
+   "summary": "Object ID is repeatedly called the minimum public catalogue standard, but its purpose is identification and recovery, and its fourth step is keeping documentation securely.",
+   "decision": "fixed",
+   "reason": "Object ID now taught as nine categories and four steps (photographs, categories, short description, secure keeping), an identification baseline, not a public catalogue standard, from ICOM's Object ID page (opened); a source line added; 4.1 summary, card, spec note r11 and the 12.4 table revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-039",
+   "severity": "medium",
+   "location": "4.1 pp. 145–146; 4.4 pp. 172–182: attribution ladder",
+   "summary": "A signature is described as the strongest evidence and resemblance weakest.",
+   "decision": "fixed",
+   "reason": "4.1 and 4.4 now say a signature may be false, later, copied, or name a patron or workshop, that strength depends on corroboration, and that the ladder names grounds rather than ranking reliability; 'not examined' is a status, not a degree.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-040",
+   "severity": "high",
+   "location": "4.2 pp. 155–161: double dates, summary and cards",
+   "summary": "The assertion that a lunar Hijri year always overlaps two Gregorian years is false.",
+   "decision": "fixed",
+   "reason": "4.2 now says a Hijri year usually, not always, overlaps two Gregorian years, with the reason, and that spans are checked in a table; summary, cloze, common mistake and card revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-041",
+   "severity": "medium",
+   "location": "4.2 pp. 155–157: CE/Gregorian labels",
+   "summary": "The examples include medieval 505 AH and refer to Gregorian dates without indicating proleptic Gregorian versus historical Julian reckoning.",
+   "decision": "fixed",
+   "reason": "A fifth rule added: for early dates, name Julian or proleptic Gregorian for any day-and-month conversion; the 505 row notes it.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-042",
+   "severity": "medium",
+   "location": "4.3 pp. 164–171: image measurements, inscription",
+   "summary": "A scale bar alone is not sufficient for reliable measurement of curved or differently oriented surfaces.",
+   "decision": "fixed",
+   "reason": "4.3 now states the three conditions for measuring with a scale bar (same plane, square view, resolution), gives a worked uncertainty range, and says curved surfaces give only approximate sizes; card and summary revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-043",
+   "severity": "medium",
+   "location": "4.4 pp. 172–182: workshop, data mapping",
+   "summary": "The text says the record can map into Dublin Core or CIDOC CRM, but a short object record is not automatically interoperable: authority identifiers, event roles, units, provenance and uncertainty need defined mappings.",
+   "decision": "fixed",
+   "reason": "4.1 now says mapping is never automatic and lists what each mapping must define; 4.4 notes the losses of its sample Dublin Core crosswalk and that mapping a course record claims no conformance.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-044",
+   "severity": "medium",
+   "location": "5.1 pp. 183–193: main idea and Tilden",
+   "summary": "The course's subject/verb/consequence and 25-word format is a useful teaching convention but not a universal requirement of Tilden or museum interpretation.",
+   "decision": "fixed",
+   "reason": "5.1 now separates Tilden's principles, Serrell's big idea and the course's house form (subject, verb, consequence, 25 words), and allows a factual main idea with a consequence.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-045",
+   "severity": "medium",
+   "location": "5.2 pp. 194–204: label lengths and reading level",
+   "summary": "The limits (8/150/100/60 words) are identified as local, but the rationale assumes a standing visitor with limited attention.",
+   "decision": "fixed",
+   "reason": "5.2 now calls the word limits targets for a standing gallery visitor, notes online, assistive-technology and Arabic readers, and asks writers to judge information load too.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-046",
+   "severity": "high",
+   "location": "5.3 pp. 205–214: workshop, reader check and parity",
+   "summary": "The specification objective and model require testing the English and Arabic texts on a reader, and mention native editing, although autonomous text study is the programme design.",
+   "decision": "fixed",
+   "reason": "5.3 now offers two equal routes, a willing reader or the read-back and interval method, and the worked example uses the self-review route; the spec objective for lesson 5.3 was revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-047",
+   "severity": "medium",
+   "location": "5.3 pp. 208–214; 4.3 pp. 165–171: inscriptions",
+   "summary": "The general allowance to quote an object's inscription could be read to cover Qur'anic inscriptions; 4.3 expressly forbids typing Qur'an, but the bilingual label guidance should carry the same exception.",
+   "decision": "fixed",
+   "reason": "5.3 now says that Qur'anic text in an inscription is never typed or rendered in either label and is identified by sura and verse only; only non-Qur'anic parts may be quoted.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-048",
+   "severity": "medium",
+   "location": "5.4 pp. 215–224: claim audit and sources",
+   "summary": "Checking a label solely against the existing record cannot establish that the record itself is accurate.",
+   "decision": "fixed",
+   "reason": "5.4 adds a source trace to the third test for every material claim: follow it to the record's evidence, note date and disagreement, and attribute unsupported catalogue statements.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-049",
+   "severity": "medium",
+   "location": "6.1 pp. 227–229: ritual purity and source discussion",
+   "summary": "The majority Sunni position on touching the mushaf and the Zahiri exception are broadly framed correctly, but 'al-Nawawi sets out the views' lacks an exact section/page and can blur touching, handling through a barrier, reading and display.",
+   "decision": "fixed",
+   "reason": "Partial. 6.1 now distinguishes touching, handling through a barrier, reading and viewing, says museum handling is policy and not a ruling, and the cite says no volume or page is given. Partial because no pinpoint in al-Majmu' was verified.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-050",
+   "severity": "medium",
+   "location": "6.1 p. 228; 1.1 p. 26: Tanzil and English translation",
+   "summary": "The text asserts that the site inserts Pickthall's translation and a public-domain English translation; global copyright status of a translation/edition is not uniform, and the PDF does not establish the actual runtime configuration.",
+   "decision": "fixed",
+   "reason": "6.1 and 1.1 now name the Tanzil Uthmani text version 1.1 under Tanzil's own terms and Pickthall's translation of 1930, treated by the site as out of copyright with status varying by country; confirmed against the repository's quranCredit string and tools/passage.mjs. Lessons keep references only.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-051",
+   "severity": "medium",
+   "location": "6.1 pp. 228–234: display expectations",
+   "summary": "Statements about what 'many' believers think about display, cropping and relative placement are not supported by surveys or precisely attributed sources.",
+   "decision": "fixed",
+   "reason": "'Many readers' statements are now attributed to the literature (Encyclopaedia of the Qur'an and RES501's sources), with community prevalence left to consultation.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-052",
+   "severity": "high",
+   "location": "6.2 pp. 237–245: images, music and prayer examples",
+   "summary": "The text emphasizes disagreement but does not establish the mainstream Sunni legal framework before other views on image-making and music; statements such as some jurists forbid music and others dispute it flatten distinctions between instruments, context, representation and use.",
+   "decision": "fixed",
+   "reason": "Partial. 6.2 now opens the images and music discussion with the Sunni juristic frame, describing the distinctions the four schools draw, before other views and the academic account, with no ruling. Partial because no named legal work or passage was verified, so the frame is described in outline and labelled as such.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-053",
+   "severity": "high",
+   "location": "6.2 pp. 238–239: tabarruk and Ibn Taymiyya",
+   "summary": "Ibn Taymiyya is paraphrased as separating companions' blessing during the Prophet's lifetime from later objects/places, an overbroad binary that risks conflating authentic Prophetic relics with places and later persons.",
+   "decision": "fixed",
+   "reason": "Partial. Ibn Taymiyya's position is narrowed to caution about places and later persons rather than the Companions' practice with the Prophet's own traces, labelled as a reported outline; a new paragraph separates relics, authenticity, other persons and places, grave visitation and worship. Partial because no pinpoint passage was verified.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-054",
+   "severity": "medium",
+   "location": "6.3 pp. 246–255: consultation fictional gallery plans",
+   "summary": "The classify exercise assigns the shrine committee authority as if that role always follows from the label, despite possible overlapping trusteeship, ownership, management and religious/community roles.",
+   "decision": "fixed",
+   "reason": "The composed shrine deed now names the committee as trustee; the c1 prompt and feedback say so and that without such a document authority is recorded as claimed.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-055",
+   "severity": "medium",
+   "location": "6.4 pp. 256–266: sensitivity check",
+   "summary": "The checklist tests broad wording and sacred text rules, but a separate check for Sunni first, named school/source and labelled academic versus devotional accounts is needed to meet the programme frame.",
+   "decision": "fixed",
+   "reason": "A T4 row added to the 6.4 checklist for the Sunni scholarly view first, attributed, with other views and academic and devotional accounts labelled; the worked example applies it.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-056",
+   "severity": "medium",
+   "location": "7.1 pp. 267–276: three layers and contract",
+   "summary": "The three-layer model is useful but can obscure separate rights in metadata/database, moral and personality rights and statutory cultural heritage restrictions.",
+   "decision": "fixed",
+   "reason": "7.1 now marks the three layers as a heuristic, names database, moral, personality and cultural-property rights as separate questions, and says whether website terms bind depends on presentation, acceptance and the law.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-057",
+   "severity": "high",
+   "location": "7.2 pp. 279–286: RightsStatements.org",
+   "summary": "The blanket claim that rights statements grant nothing is technically a useful distinction from licenses, but it obscures that InC-EDU and InC-NC explicitly communicate the authorized educational/noncommercial permission and can be used only by authorized providers.",
+   "decision": "fixed",
+   "reason": "7.2 now says InC-EDU and InC-NC report a permission the rights holder has given, within its scope, and are not standard licences; summary and card revised. Checked on rightsstatements.org.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-058",
+   "severity": "medium",
+   "location": "7.2 pp. 280–281; 7.4 pp. 299–305: standard statements",
+   "summary": "The lessons list twelve codes but teach only a subset in detail.",
+   "decision": "fixed",
+   "reason": "Partial. 7.2 now gives all twelve statements with name and definition in substance (from rightsstatements.org, opened), including NoC-NC's public-private partnership scope and NKC as not conclusively determined. Partial because no new code-to-definition exercise was added.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-059",
+   "severity": "medium",
+   "location": "7.3 pp. 287–295: finding images and IIIF",
+   "summary": "The recall explanation says rights and credit travel to any viewer.",
+   "decision": "fixed",
+   "reason": "7.3 now explains the rights, requiredStatement and provider properties of IIIF Presentation 3.0 (checked on iiif.io), with a valid fragment and an invalid one; the pre2 option and explanation no longer promise that terms travel to any viewer.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-060",
+   "severity": "high",
+   "location": "7.4 pp. 298–305: CC conditions and twelve examples",
+   "summary": "Simplified permissions such as no derivatives forbids adapted versions, or NC forbids commercial use, can be read as absolute legal prohibitions rather than conditions of the license grant.",
+   "decision": "fixed",
+   "reason": "7.4 now says every answer is under the statement, that a licence 'no' is not an absolute prohibition, that exceptions in law and separate permissions are separate grounds, that ND 4.0 allows private adaptation, and that the programme's stricter policy is policy.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-061",
+   "severity": "high",
+   "location": "8.1 pp. 306–315; 9.4 pp. 372–381; specification p. 18 and 12.4 p. 495",
+   "summary": "ShareAlike is repeatedly defined as requiring the same license, though the lesson itself acknowledges CC-approved compatible licenses.",
+   "decision": "fixed",
+   "reason": "ShareAlike now reads 'the same licence, a later version, or a licence Creative Commons lists as compatible' in 7.4, 8.1 (pre-question option), 8.2, 9.4, 12.2, 12.4 and the spec gloss; BY-SA for the course is called a policy choice.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-062",
+   "severity": "medium",
+   "location": "8.1 pp. 306–315: components limit the whole; 8.4; 12.2",
+   "summary": "A whole contribution is said to be limited by the strictest component, yet collections can retain separate terms and adapted material has a narrower legal definition.",
+   "decision": "fixed",
+   "reason": "8.1 now separates aggregation from adaptation, gives the 4.0 definition of Adapted Material, says a fresh drawing may be independent, scopes the ceiling to adapted parts, and records programme criteria as policy.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-063",
+   "severity": "medium",
+   "location": "8.2 pp. 316–324: attribution; 9.4 p. 374",
+   "summary": "8.2 correctly calls TASL recommended, but 9.4 treats title as a mandatory element of 4.0.",
+   "decision": "fixed",
+   "reason": "8.2 and 9.4 now give the full section 3(a)(1) list and say title is good practice, not a condition; checked in the CC BY 4.0 legal code.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-064",
+   "severity": "high",
+   "location": "8.3 pp. 325–334: font distribution",
+   "summary": "The lesson teaches shipping open font files and provides a credit line as the practical solution; a credit line alone does not meet OFL redistribution terms.",
+   "decision": "fixed",
+   "reason": "8.3 now separates using a font from distributing its files, requires the original notice and OFL.txt with any reserved font name, says the font is never relicensed under CC, and gives a sample package note; the 8.3 worked example and 12.2 follow it.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-065",
+   "severity": "medium",
+   "location": "8.3 pp. 326–327, 330: maps",
+   "summary": "An OSM-derived map is credited only with contributors in the worked line; an attribution should also communicate the ODbL basis and distinguish raw data, adapted database and produced work.",
+   "decision": "fixed",
+   "reason": "8.3 now gives a complete OpenStreetMap attribution with the Open Database Licence and a pointer to the copyright page, and separates raw data, adapted database, produced map and tile policy; checked on openstreetmap.org/copyright.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-066",
+   "severity": "medium",
+   "location": "8.4 pp. 335–344: audit decisions; 12.2 p. 475",
+   "summary": "'Restricted never ends in keep' is a conservative course release policy, not a general rule of copyright.",
+   "decision": "fixed",
+   "reason": "8.4 and 12.2 now define restricted as incompatible with the package's required permissions, call never-keep a programme release policy, and allow a documented keep for a component whose own terms fit.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-067",
+   "severity": "high",
+   "location": "9.1 pp. 347–353: UNESCO definition and 5Rs; 7.2, 7.4, 12.4",
+   "summary": "The UNESCO definition includes no-cost access; several summaries omit it.",
+   "decision": "fixed",
+   "reason": "UNESCO's definition now includes no-cost access (quoted from unesco.org, opened) in 7.2, 7.4, 9.1 and 12.4; ND is said to fail it; NC is treated separately; the 9.1 worked example and matrix updated.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-068",
+   "severity": "medium",
+   "location": "9.2 pp. 354–362: designing for reuse",
+   "summary": "Editable/open formats and modularity are helpful but do not alone ensure accessibility or practical reuse.",
+   "decision": "fixed",
+   "reason": "9.2 now says formats and modularity alone do not ensure accessibility or reuse, and requires a self-contained learner version first, with teacher notes as an optional extra.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-069",
+   "severity": "medium",
+   "location": "9.3 pp. 363–371: converting EDU401 lesson",
+   "summary": "The workshop depends on retaining an earlier EDU401 draft.",
+   "decision": "fixed",
+   "reason": "9.3 now supplies a complete composed starter lesson with outcomes, plan, questions and a six-component inventory, earning the same credit; the spec objective for 9.3 mentions it.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-070",
+   "severity": "medium",
+   "location": "9.4 pp. 372–381: adaptation",
+   "summary": "The teaching contrast between rearranging content and merely copying can suggest any editorial rearrangement is a legal adaptation.",
+   "decision": "fixed",
+   "reason": "9.4 now cites the 4.0 definition of Adapted Material (section 1) and technical modifications (section 2(a)(4)), says whether a rearrangement needs permission depends on the law, and keeps the marking convention as the course's.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-071",
+   "severity": "medium",
+   "location": "10.1 pp. 382–390: WCAG AA and AAA",
+   "summary": "The wording that AAA is 'not asked of whole sites' is imprecise: WCAG advises against requiring AAA as a general policy for entire sites because some content cannot satisfy all criteria; AAA conformance is still defined.",
+   "decision": "fixed",
+   "reason": "10.1 now says WCAG defines AAA but does not recommend requiring it as a general policy for entire sites, and names WCAG2ICT (an informative W3C Group Note, verified on w3.org) for non-web documents, with PDF-specific checks.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-072",
+   "severity": "medium",
+   "location": "10.1 pp. 384–385; 10.4 p. 414: contrast",
+   "summary": "The contrast explanation gives 4.5:1 and 3:1 for large text but needs the large-text threshold and the separate 3:1 non-text criterion for essential icons/controls and graphics.",
+   "decision": "fixed",
+   "reason": "10.1 and 10.4 now give large text as 18 point or 14 point bold, the exceptions, and criterion 1.4.11 for non-text contrast, with fixed sample ratios.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-073",
+   "severity": "medium",
+   "location": "10.2 pp. 391–400: alt text and description",
+   "summary": "The recall item says an inference does not belong in alt text.",
+   "decision": "fixed",
+   "reason": "10.2 now teaches decorative, informative, functional and complex images with their equivalents, and allows attributed interpretation where the image's purpose needs it.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-074",
+   "severity": "high",
+   "location": "10.3 pp. 403–411; 5.3 p. 208; 10.4 p. 414: bidirectional text",
+   "summary": "The universal instruction to wrap Arabic-containing parentheses in LRI U+2066/PDI sets an LTR base even for Arabic-dominant text or RTL surrounding paragraphs.",
+   "decision": "fixed",
+   "reason": "Partial. 10.3 now teaches LRI, RLI, FSI and PDI and HTML dir and bdi for both directions, with a test at the boundary. Partial because the project's rule of wrapping Arabic parentheticals in U+2066 and U+2069 is kept, now labelled as a house convention, since the lesson check and project rules enforce it.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-075",
+   "severity": "medium",
+   "location": "10.3 p. 405: plain transliteration",
+   "summary": "The ASCII scheme is claimed to survive every font/device and be read well by speech software.",
+   "decision": "fixed",
+   "reason": "10.3 now calls the plain scheme a display and search convention, not a guarantee of accessibility, gives collision examples, and asks for the Arabic original, identifiers and variants.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-076",
+   "severity": "medium",
+   "location": "10.4 pp. 414–420: accessibility check",
+   "summary": "Reflow is described as fitting a narrow screen without two-direction scrolling; WCAG 1.4.10 has an exception for content requiring two-dimensional layout, including some data tables and diagrams.",
+   "decision": "fixed",
+   "reason": "10.4 now runs 200 per cent resize and 320 CSS pixel reflow as separate tests, says 320 equals 400 per cent only from a 1280 pixel window, and states the two-dimensional exception; card revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-077",
+   "severity": "medium",
+   "location": "10.4 p. 414: O3 and P6",
+   "summary": "The checklist treats anything flashing more than three times per second as a failure and all words as necessarily real text.",
+   "decision": "fixed",
+   "reason": "O3 now cites the flash thresholds and marks no flashing as house policy; P6 allows essential images of text such as a manuscript page, with a text alternative.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-078",
+   "severity": "medium",
+   "location": "10.4 pp. 416–419: exercise recitation clip",
+   "summary": "The fictional accessibility case includes a recitation clip and asks for a transcript.",
+   "decision": "fixed",
+   "reason": "The 10.4 case now uses a curator's recorded welcome instead of a recitation clip; P3 says any recitation is identified by reference only; match pair, worked steps, q prompt and model revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-079",
+   "severity": "medium",
+   "location": "11.1 pp. 422–431: metadata for discovery",
+   "summary": "The lesson correctly identifies 15 elements, but a prose rights field is described as machine-readable.",
+   "decision": "fixed",
+   "reason": "11.1 now calls the prose rights box a fallback and gives a structured DCMI-terms example with a licence URI, rightsHolder, language tags and source in separate fields.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-080",
+   "severity": "medium",
+   "location": "11.1 pp. 426–431: IIIF crosswalk",
+   "summary": "The statement that a manifest carries the same facts via label, summary, metadata, rights, requiredStatement and provider obscures that provider is not necessarily rights holder and rights is a URI for content of that resource, not a universal umbrella clearance.",
+   "decision": "fixed",
+   "reason": "11.1 now says provider is not necessarily the rights holder, rights is one allowed URI for that resource's content and not a blanket clearance, and gives a minimal manifest fragment.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-081",
+   "severity": "medium",
+   "location": "11.2 pp. 432–441: publication, versions",
+   "summary": "A personal page is declared not publication; public self-hosted release can be publication without a formal repository.",
+   "decision": "fixed",
+   "reason": "11.2 now distinguishes public release from durable deposit, calls the course's versioning a convention, and explains concept-level and version-specific identifiers without promising a DOI.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-082",
+   "severity": "medium",
+   "location": "11.3 pp. 442–451: review example, lamp 1893.27",
+   "summary": "The repeated fictional accession 1893.27 is described as 'accession: before 1893' in the sample record, whereas 2.3 states received in 1893.",
+   "decision": "fixed",
+   "reason": "The 11.3 record now says registered 1893 under a registration-year number, matching 2.3; the course cite notes that the imaginary museum's name differs between 2.3 and 11.3 and that a reviewer should flag it.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-083",
+   "severity": "medium",
+   "location": "11.4 pp. 452–461: review responses and release history",
+   "summary": "Release notes say who reviewed, but the examples may encourage a learner to conflate AI feedback, self-review and independent scholarly review.",
+   "decision": "fixed",
+   "reason": "11.4 now separates self-review, AI feedback, informal reading and independent scholarly review, each with scope and date, says composed reviews confer no endorsement, and dates the programme-document description.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-084",
+   "severity": "medium",
+   "location": "12.1 pp. 462–472: package assembly",
+   "summary": "Three independently licensed images are required for the heritage route even for a single folio or object with one accessible photograph.",
+   "decision": "fixed",
+   "reason": "The brief, 12.1 and 12.2 now allow three meaningful images or fewer with a stated reason, supplemented by the learner's own diagram or table, with evidence kept apart from illustration.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-085",
+   "severity": "medium",
+   "location": "12.2 pp. 473–482: final audit and release",
+   "summary": "The rule to ask for permission then replace by a deadline is sensible as a real-world option, but learners may rely on a reply to meet requirements.",
+   "decision": "fixed",
+   "reason": "12.2 now says replace or omit is always a complete route without sending requests, and asks for a machine-readable manifest beside the human statement, with component terms never overridden by the package licence.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-086",
+   "severity": "medium",
+   "location": "12.3 pp. 483–492: release notes, names and credits",
+   "summary": "'Give people's names only with agreement' is too broad if read as overriding the attribution obligations for public works; distinguish reviewer/participant privacy from attribution under a license.",
+   "decision": "fixed",
+   "reason": "12.3 now separates licensed author credit, institutional credit and private names, says contact details are never published, and labels the case's dates as scenario dates.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-087",
+   "severity": "high",
+   "location": "12.4 pp. 493–503: review and cumulative assessment",
+   "summary": "The review's compressed answer table repeats the old ICOM framework, abbreviated ShareAlike and Object ID explanations, and 'ND forbids adapted versions.' These recall aids reinforce errors from prior modules.",
+   "decision": "fixed",
+   "reason": "12.4 cumulative tables, the c2 classify feedback and cards regenerated from the corrected lessons: ICOM 2026 note, Object ID baseline, main idea as house form, source trace, rights statements, ShareAlike, NC and ND under the licence, OER with no-cost access, 1972 sites.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-001",
+   "severity": "medium",
+   "location": "3.3, conventions table, rules 3–4, c1, q1 and review cards",
+   "summary": "The house-style gloss of 'by 1911' requires the holding to be documented at that date and earlier holding to be unknown.",
+   "decision": "fixed",
+   "reason": "3.3 now glosses 'by' as no later than, with earlier holding possibly documented; c1 pairs, q1 option, explanations, summary and card revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-002",
+   "severity": "medium",
+   "location": "3.3, worked example, steps 3–5; q6–q7",
+   "summary": "The astrolabe gap from an unspecified eighteenth-century date to 1884 is described as more than a century.",
+   "decision": "fixed",
+   "reason": "The astrolabe gap is now of unknown length, at least 84 years; the q6 and q7 models name every undocumented interval.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-003",
+   "severity": "medium",
+   "location": "3.3, c2 classify",
+   "summary": "'Private collection, Europe; museum, 1960' is assigned solely to unnamed owner, but its own feedback recognizes a missing transfer route; the place is vague too.",
+   "decision": "fixed",
+   "reason": "c2 prompt and feedback now allow that one entry can show more than one gap, naming the missing transfer route and the vague place.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-004",
+   "severity": "medium",
+   "location": "3.4, short history and “case for” sections",
+   "summary": "Named positions are surrounded by unnamed 'critics' and 'Cuno's supporters', notwithstanding seminar rule 3 that 'some say' is not attribution.",
+   "decision": "fixed",
+   "reason": "Unnamed critics and replies in 3.4 are now labelled as the course's constructed counterarguments.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-005",
+   "severity": "medium",
+   "location": "4.2, date fields in the constructed authority record, astrolabe 1958.6",
+   "summary": "'Before 1958 (gift)' is used as a date field for the astrolabe even though the gift is dated 1958.",
+   "decision": "fixed",
+   "reason": "4.2 now gives the gift as an event dated 1958 and the manufacture as no later than the gift, and no later than the owner's note; worked step revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-006",
+   "severity": "medium",
+   "location": "4.3, Object C data sheet; “What it does not show”",
+   "summary": "The summary says the sheets give no date or place for any object, yet the coin legend expressly gives Marj Qays and a partially readable minting year.",
+   "decision": "fixed",
+   "reason": "4.3 What it does not show now says the coin's legend carries a claimed mint and a partly legible year in the 610s AH, given as a statement of the coin, not a checked fact.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-007",
+   "severity": "medium",
+   "location": "4.3, Object A data sheet; 5.3 q7 model",
+   "summary": "The bilingual brief permits quoting the bowl opening as fully clear, including al-baraka, despite 4.3's worked transcription marking letters in that word as doubtful (half brackets).",
+   "decision": "fixed",
+   "reason": "The 5.3 q7 model now keeps the doubt mark on the last letters of al-baraka and says not to quote the word as fully clear.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-008",
+   "severity": "medium",
+   "location": "5.3, worked example steps 4–8 and result",
+   "summary": "The promised worked bilingual label gives a complete English draft but only describes how to draft the Arabic and supplies isolated Arabic date phrases.",
+   "decision": "fixed",
+   "reason": "5.3 worked example now gives the full composed Arabic label, an actual parity table for both drafts, and real word counts (English 51 then 56, Arabic 52), with a note that the languages count differently.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-009",
+   "severity": "medium",
+   "location": "5.3, worked example step 8",
+   "summary": "The revised closing sentence 'made before that year, when it was his' is ambiguous: when could attach to the period before 1172 rather than the dated ownership note.",
+   "decision": "fixed",
+   "reason": "The closing sentence now claims only that the astrolabe existed when the owner's note was made, in 5.3 and 5.2 and the 4.4 date fields.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-010",
+   "severity": "medium",
+   "location": "5.3, q7 response and rubric",
+   "summary": "The prompt permits an Arabic counterpart instead of a 100-word brief, but min_words is 100 for both.",
+   "decision": "fixed",
+   "reason": "The q7 prompt now asks an Arabic-writing learner to add an English note so the whole answer reaches 100 words, so min_words fits both routes.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-011",
+   "severity": "medium",
+   "location": "6.4, checklist table and paragraph immediately after it",
+   "summary": "'Where the answer is no … look' assumes a uniform failure polarity.",
+   "decision": "fixed",
+   "reason": "The 6.4 checklist now has a pass-value column, splits S1 into S1 (typed wording) and S4 (references checked), and records pass, fail or not applicable with the triggering evidence.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-012",
+   "severity": "medium",
+   "location": "6.4, Images and photographs, I2",
+   "summary": "A photo caption 'A woman prays at the shrine' is presented as what the photograph shows.",
+   "decision": "fixed",
+   "reason": "6.4 now separates what a still image shows (posture, place) from documented context, with sample captions, and does not name the act or guess identity without a source.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-013",
+   "severity": "high",
+   "location": "7.2, Public Domain Mark and standard statements; 7.4 table, NKC",
+   "summary": "The lesson gives affirmative Yes decisions for reuse, adaptation and commercial use under No Known Copyright.",
+   "decision": "fixed",
+   "reason": "7.4 now answers NKC with 'assess' for all three uses, a documented status-based assessment, never an unconditional yes; 7.2 matches.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-014",
+   "severity": "medium",
+   "location": "7.1, object copyright section, worked example step 2, q6",
+   "summary": "'Every country that has a term of protection measured in years' is not a safe worldwide conclusion.",
+   "decision": "fixed",
+   "reason": "7.1 now says a medieval design will ordinarily be outside modern economic copyright terms, that this is not a worldwide clearance, and that special regimes may apply; worked step 2 and q6 model revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-015",
+   "severity": "medium",
+   "location": "7.3, IIIF rights/source workflow; 11.1, IIIF comparison",
+   "summary": "The model teaches reading an address in a manifest as the rights field but does not give learners the field's validity rules or a realistic validation exercise.",
+   "decision": "fixed",
+   "reason": "7.3 gives a valid JSON fragment and an invalid generic-URL example with the allowed kinds of rights URI and the language-map form of requiredStatement; 11.1 matches.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-016",
+   "severity": "high",
+   "location": "8.2, “What a credit has to do”, credit table and c exercises",
+   "summary": "The purported requirements for CC 4.0 omit supplied copyright and warranty-disclaimer notices.",
+   "decision": "fixed",
+   "reason": "8.2 now gives every element of section 3(a)(1), including supplied copyright and disclaimer notices and designated attribution parties, with a complete worked credit.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-017",
+   "severity": "medium",
+   "location": "8.1–8.2, licence choice and credit checklists; 12.2 audit",
+   "summary": "The audit does not explicitly test whether downstream terms or technical access controls restrict the permissions granted by the CC licence.",
+   "decision": "fixed",
+   "reason": "8.1 and 12.2 now check for further terms or effective technological measures that restrict the licensed rights, distinguishing delivery format from restrictions; checked in CC BY 4.0 section 2(a)(5)(B).",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-018",
+   "severity": "medium",
+   "location": "8.3, typefaces section",
+   "summary": "A system font is categorically described as licensed for use on that system.",
+   "decision": "fixed",
+   "reason": "8.3 now treats a system font as a source, not a rights status, asks for the file, version and terms, and says downloading is not proof of an accepted agreement.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-019",
+   "severity": "medium",
+   "location": "9.2, file formats, q7 model",
+   "summary": "The model says the slide deck is editable only in the program that made it.",
+   "decision": "fixed",
+   "reason": "9.2 replaces the fifty-year assurance with why documented, widely implemented formats improve preservation prospects; the q7 model names formats and fidelity limits.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-020",
+   "severity": "medium",
+   "location": "9.1, five-permissions teaching and worked example",
+   "summary": "The combined classification 'fails keep or use', 'fails change', 'fails share', 'passes all five' cannot uniquely classify material missing several permissions.",
+   "decision": "fixed",
+   "reason": "9.1 worked example now has a five-permission matrix with yes, no or uncertain, plus no-cost access recorded apart; the q3 prompt says it sorts by first failure only.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-021",
+   "severity": "medium",
+   "location": "10.1, language marking section, summary and cards; 10.3",
+   "summary": "The instruction to mark every passage in another language omits WCAG 3.1.2 exceptions, including proper names, technical terms, indeterminate language, and words incorporated into the surrounding language.",
+   "decision": "fixed",
+   "reason": "10.1 now gives 3.1.1 and 3.1.2 with the exceptions for proper names, technical terms, indeterminate words and absorbed words, and calls extra marking optional; summary revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-022",
+   "severity": "medium",
+   "location": "10.4, checklist and six tests",
+   "summary": "The hand checklist does not test accessible alternatives to dragging, minimum pointer target size, or focus being obscured by overlays.",
+   "decision": "fixed",
+   "reason": "10.4 adds checks O4 (2.5.7 dragging), O5 (2.5.8 target size with exceptions) and O6 (2.4.11 focus not obscured), verified in WCAG 2.2, with a hand test that does not claim a live failure.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-023",
+   "severity": "medium",
+   "location": "10.4, accessibility lab; 10.3, bilingual rendering",
+   "summary": "The resizing checks do not cover author-overridden text spacing.",
+   "decision": "fixed",
+   "reason": "10.4 adds R3 for 1.4.12 text spacing with its four values and script exception, verified in WCAG 2.2, and a hand test for clipped Arabic vowel marks.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-024",
+   "severity": "medium",
+   "location": "11.1, faulty-record analysis and q model",
+   "summary": "'R.",
+   "decision": "fixed",
+   "reason": "11.1 now says inconsistent labels make identity matching unreliable rather than guaranteeing a count, and the model records 0.9 as a version statement, not a relation.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-025",
+   "severity": "medium",
+   "location": "11.2, persistent identifiers section, c2 and review cards",
+   "summary": "'If you change a word, the identifier no longer names' the work is not a DOI rule.",
+   "decision": "fixed",
+   "reason": "11.2 now says an identifier names its registered referent at the granularity set by policy, separates metadata correction, a new file version and a concept identifier, and the DOI card is revised.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-026",
+   "severity": "low",
+   "location": "12.1, contents list and explanatory paragraph",
+   "summary": "The prose says file numbers match the contents list, but rows 6–11 map to file prefixes 10, 11, 12, 13/14, 15 and 00, not their row numbers.",
+   "decision": "fixed",
+   "reason": "12.1 now says the file prefixes are an independent file order and the table's last column maps rows to files, with examples.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-027",
+   "severity": "medium",
+   "location": "12.3, worked example step 2 vs rewritten release notes",
+   "summary": "Step 2 explicitly requires recording Hana's informal comments in the review history.",
+   "decision": "fixed",
+   "reason": "The rewritten release notes now include Hana's informal comments with her agreed attribution and date, marked as not a formal review.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-028",
+   "severity": "medium",
+   "location": "12.3, “What it does not show” following faulty release notes",
+   "summary": "The lesson claims that a tired author drafting quickly is a more usual cause of misleading release notes than intent to mislead.",
+   "decision": "fixed",
+   "reason": "The motive comparison was deleted; the text says the records do not establish the author's motive.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  },
+  {
+   "id": "HER501-R2-029",
+   "severity": "medium",
+   "location": "Cross-lesson: 3.3 q7; 3.4 q6–q7; 4.2 q7; 4.4 q6; 6.4 q6; 11.4 q6",
+   "summary": "Several displayed minima disagree with min_words: 3.3 q7 100 vs 90; 3.4 q6/q7 120 vs 110; 4.2 q7 100 vs 90; 4.4 q6 100 vs 90.",
+   "decision": "fixed",
+   "reason": "min_words aligned to the prompt in 15 exercises (100 or 120); 2.4 q6 prompt lowered from 150 to 120 to match its model; 6.4 q6 and 11.4 q6 models labelled as shortened. Three other mismatches (5.2 q7, 5.3 q6, 5.4 q6) are label lengths, not answer minimums.",
+   "commit": "d067f149e726862052d278ae29b861ddc9807609"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-03",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-02",
+   "03-03",
+   "04-02",
+   "05-03",
+   "06-03",
+   "07-03",
+   "08-01",
+   "09-01",
+   "10-04",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

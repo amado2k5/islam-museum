@@ -1,0 +1,27 @@
+id: work/fatwa-aboutislam-zakat-on-gold-jewellery
+class: work
+kind: fatwa
+label: { ar: "زكاة حلي الذهب", en: "Zakat on gold jewellery", ur: "سونے کے زیورات کی زکوٰۃ", fr: "La zakat sur les bijoux en or", es: "El zakat de las joyas de oro", tr: "Altın takıların zekâtı", id: "Zakat perhiasan emas" }
+summary:
+  ar: "سؤال عن زكاة الحلي من الذهب، أجاب عنه المجلس الإسلامي السنغافوري، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 24 فبراير 2025، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 23 فبراير 2024، وهو أقدم تاريخ فيُعتمد هنا؛ وتنسبه الصفحة إلى muis.gov.sg."
+  en: "A question about whether zakat is due on gold jewellery that a person owns, answered by the Islamic Religious Council of Singapore and published in AboutIslam's Ask the Scholar section. The page shows 24 February 2025, but its metadata records first publication on 23 February 2024, taken here as the earliest date; the page credits muis.gov.sg."
+  ur: "ملکیت میں سونے کے زیورات پر زکوٰۃ کے بارے میں سوال، جس کا جواب اسلامی مذہبی کونسل سنگاپور نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 24 فروری 2025 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 23 فروری 2024 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے؛ صفحہ اسے muis.gov.sg سے منسوب کرتا ہے۔"
+  fr: "Une question sur l'obligation de la zakat sur les bijoux en or que l'on possède, à laquelle a répondu le Conseil religieux islamique de Singapour, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 24 février 2025, mais ses métadonnées indiquent une première publication le 23 février 2024, date la plus ancienne retenue ici ; la page renvoie à muis.gov.sg."
+  es: "Una pregunta sobre si se debe el zakat por las joyas de oro que se poseen, respondida por el Consejo Religioso Islámico de Singapur y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 24 de febrero de 2025, pero sus metadatos registran una primera publicación el 23 de febrero de 2024, la fecha más antigua y la que aquí se toma; la página remite a muis.gov.sg."
+  tr: "Konu: sahip olunan altın takılardan zekât verilip verilmeyeceği. Soruyu cevaplayan: Singapur İslam Dini Konseyi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 24 Şubat 2025 tarihi görünür; ancak üst verileri ilk yayımı 23 Şubat 2024 olarak kaydeder ve burada bu en erken tarih esas alınır; sayfa kaynak olarak muis.gov.sg adresini gösterir."
+  id: "Pertanyaan tentang apakah perhiasan emas yang dimiliki wajib dizakati, dijawab oleh Majelis Agama Islam Singapura dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 24 Februari 2025, tetapi metadatanya mencatat penerbitan pertama pada 23 Februari 2024, yang di sini diambil sebagai tanggal paling awal; halaman itu mencantumkan muis.gov.sg sebagai sumber."
+wings: [words]
+publisher: group/muis
+url: "https://aboutislam.net/counseling/ask-the-scholar/zakah-and-charity/is-there-zakah-on-gold-jewelry/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/zakat, sources: [source/aboutislam] }
+  - { type: about, target: concept/dhahab-fiqh, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by the Islamic Religious Council of Singapore; page date as shown 24 February 2025; page metadata datePublished 2024-02-23 (UTC), kept as the earliest defensible date; the page credits muis.gov.sg; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-1
+status: { review: published, completeness: 1 }

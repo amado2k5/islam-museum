@@ -1,0 +1,25 @@
+id: work/fatwa-aboutislam-interrupting-tawaf-for-a-prayer
+class: work
+kind: fatwa
+label: { ar: "قطع الطواف لأداء الصلاة", en: "Interrupting tawaf for a prayer", ur: "نماز کے لیے طواف روکنا", fr: "Interrompre le tawaf pour prier", es: "Interrumpir el tawaf para rezar", tr: "Namaz için tavafa ara vermek", id: "Menghentikan tawaf untuk salat" }
+summary:
+  ar: "سؤال عن إيقاف الطواف للصلاة ثم إكماله، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 24 مايو 2026."
+  en: "A question about pausing the circling of the Kaaba to pray and then resuming it, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 24 May 2026."
+  ur: "طواف روک کر نماز پڑھنے اور پھر اسے مکمل کرنے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 24 مئی 2026 ہے۔"
+  fr: "Une question sur l'interruption des circumambulations pour prier puis leur reprise, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 24 mai 2026."
+  es: "Una pregunta sobre detener las vueltas a la Kaaba para rezar y luego reanudarlas, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 24 de mayo de 2026."
+  tr: "Konu: tavafa namaz için ara verip sonra sürdürmek. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 24 Mayıs 2026."
+  id: "Pertanyaan tentang menghentikan tawaf untuk salat lalu melanjutkannya, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 24 Mei 2026."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/hajj/is-it-permissible-to-interrupt-tawaf-for-prayer/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/tawaf, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 24 May 2026; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-4
+status: { review: published, completeness: 1 }

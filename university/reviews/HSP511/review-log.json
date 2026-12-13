@@ -1,0 +1,878 @@
+{
+ "course": "HSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 356,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T22:35:53Z",
+  "chat_ended": "2026-12-12T22:53:34Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (68 findings): ChatGPT extracted the whole 356-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (21 findings, ids HSP511-R2-*): a further selective pass at our request over the later lessons. Model not shown in the interface. Terms, reports and routes were checked against online transcriptions of Ibn al-Salah, Nuzhat al-Nazar, Hady al-Sari and OpenITI texts (not printed editions); where a printed page, facsimile or numbered entry could not be opened, the finding is partial.",
+  "review_file": "reviews/HSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 47,
+   "medium": 42,
+   "low": 0
+  },
+  "total": 89,
+  "by_decision": {
+   "fixed": 89,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HSP511-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–20; 1.1–12.4",
+   "summary": "Time budget internally unexplained and overlapping.",
+   "decision": "fixed",
+   "reason": "course.yaml formative text now states the 60+12+5+3 hours, that practice extends lesson tasks, extensions are optional and solo study is possible.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-002",
+   "severity": "high",
+   "location": "Specification, pp. 3–4, 15–20",
+   "summary": "HSP510 and HAD301 are assumed but HSP510 is not a listed prerequisite.",
+   "decision": "fixed",
+   "reason": "Partial: said in course.yaml (HSP510 alongside, HAD301 via HAD401) and added a short refresher in 1.1; requires list left unchanged as a structural field.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-003",
+   "severity": "high",
+   "location": "Specification, pp. 4, 10, 19; 1.1, 1.4, 2.3, 7.4, 11.4, 12.2–12.4",
+   "summary": "Outcomes and rubric treat branch-specific variants as historical origins.",
+   "decision": "fixed",
+   "reason": "O1, O5, the rubric, lesson 7.4 and 1.x now speak of observed attestation in the searched corpus, unresolved as an option and attributed historical conclusions.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-004",
+   "severity": "high",
+   "location": "Specification, p. 19; 2.2, 3.4, 8.2–8.4, 9.2–9.3, 12.2",
+   "summary": "No menu of reports or completed example for the assignment and labs.",
+   "decision": "fixed",
+   "reason": "Partial: assignment brief lists verified starting cases with sources and says none is counted against the thresholds; 3.4 and 12.2 give worked cases; no prechecked 12-route set was built.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-005",
+   "severity": "high",
+   "location": "All modules; especially reading lessons 1.3, 3.2, 4.2, 6.2, 7.2, 8.2–8.3, 9.2–9.3",
+   "summary": "Source blocks are templates without locators or Arabic.",
+   "decision": "fixed",
+   "reason": "Partial: every block is now labelled a composed summary, several carry checked locators (al-Jami 2:212, Ibn al-Salah types, Ibn Rajab pages, Tirmidhi); placeholders removed from model answers; full Arabic excerpts not supplied.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-006",
+   "severity": "high",
+   "location": "Across modules; 1.4 p. 44; 2.4 p. 73; 3.4 p. 99; 8.2 p. 224; 9.1 p. 247; 9.2 p. 252; 9.3 p. 261; 10.2 pp. 281–283; 10.3 pp. 288–289; 11.4 pp. 323–325; 12.2 p. 337",
+   "summary": "Instructions assume teachers, fellow students or assigned seminar roles.",
+   "decision": "fixed",
+   "reason": "Replaced with solo choices, a delayed self-check and a solo seminar procedure.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-007",
+   "severity": "medium",
+   "location": "Across modules; especially 1.1–3.2",
+   "summary": "Easy distractors, placeholder models and no full fifteen-pair set.",
+   "decision": "fixed",
+   "reason": "Partial: added a keyed set of fifteen composed pairs in 1.1 and near-miss items in 9.1 and 12.4; not all quizzes rewritten.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-008",
+   "severity": "medium",
+   "location": "1.1, pp. 22–27; 1.2, pp. 29–34",
+   "summary": "Agreement called confirmation and variants said to enter at a link.",
+   "decision": "fixed",
+   "reason": "1.1 now treats agreement as observation, not independent corroboration, and uses first attestation.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-009",
+   "severity": "medium",
+   "location": "1.1, pp. 22, 26; c1 and q5",
+   "summary": "Chain typology overlaps and qalb subtypes are merged.",
+   "decision": "fixed",
+   "reason": "Types are non-exclusive; transposition split into name exchange, replacement and reassignment.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-010",
+   "severity": "high",
+   "location": "1.2, pp. 29–34; 1.3, pp. 36–41",
+   "summary": "Ibn al-Salah said to reserve witness for different wording.",
+   "decision": "fixed",
+   "reason": "Rewritten from type 15 (opened): more distant support may be called witness; Ibn Hajar compared from the Nuzha; tables, items, cards and summary updated.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-011",
+   "severity": "high",
+   "location": "1.3, pp. 36–41; 2.1 pre1",
+   "summary": "Hammad schema attributed to Ibn al-Salah and search order altered.",
+   "decision": "fixed",
+   "reason": "1.3 attributes the illustration to Ibn Hibban as quoted by Ibn al-Salah, keeps his order and adds the al-Bayhaqi example.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-012",
+   "severity": "medium",
+   "location": "1.3, p. 37, c3",
+   "summary": "Match item could read as excluding every weak narrator.",
+   "decision": "fixed",
+   "reason": "Reworded to say not all weak narrators are fit to serve as support.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-013",
+   "severity": "high",
+   "location": "1.4, pp. 44–48; 2.3, pp. 65–69",
+   "summary": "Collation may replace Arabic with summaries and conflates blank cells.",
+   "decision": "fixed",
+   "reason": "Arabic evidence table required, summaries display-only, five blank-cell codes, non-colour key.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-014",
+   "severity": "medium",
+   "location": "2.1, pp. 50–55",
+   "summary": "Gathering sayings have no entry numbers.",
+   "decision": "fixed",
+   "reason": "Added al-Jami 2:212 entries 1639 to 1641, checked in the OpenITI text, and noted the unnamed intermediary for Ibn al-Madini.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-015",
+   "severity": "high",
+   "location": "2.1, p. 51 c2; pp. 53–55",
+   "summary": "Any raising by a reliable narrator treated as error.",
+   "decision": "fixed",
+   "reason": "Item now depends on a critic judging it mistaken.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-016",
+   "severity": "medium",
+   "location": "2.1, pp. 51–54",
+   "summary": "Claim that one route can reveal nothing is absolute.",
+   "decision": "fixed",
+   "reason": "Softened and names other kinds of evidence.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-017",
+   "severity": "medium",
+   "location": "2.2, pp. 57–62; specification pp. 5, 15–16",
+   "summary": "Ithaf said to cover ten works while listing eleven.",
+   "decision": "fixed",
+   "reason": "Eleven listed with the reason for the title, checked in al-Risala al-mustatrafa.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-018",
+   "severity": "medium",
+   "location": "2.2, pp. 57–59; 1.3 p. 38",
+   "summary": "Indexes said to list every route with opening words.",
+   "decision": "fixed",
+   "reason": "Atraf defined as identifying portions; coverage limits stated.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-019",
+   "severity": "medium",
+   "location": "2.2, p. 60 worked example",
+   "summary": "Worked example counts do not add up.",
+   "decision": "fixed",
+   "reason": "Ten explicit made-up routes with collections and one unlocated reference.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-020",
+   "severity": "high",
+   "location": "2.3, pp. 64–67",
+   "summary": "Transmission terms and muanan presented as uniform.",
+   "decision": "fixed",
+   "reason": "Conventions said to vary; Muslim and the opposing view (as Ibn al-Salah notes) stated.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-021",
+   "severity": "high",
+   "location": "2.4, pp. 71–76; worked example and q6",
+   "summary": "Four students claimed but three tabulated.",
+   "decision": "fixed",
+   "reason": "Now three students, nine routes, one bypass.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-022",
+   "severity": "medium",
+   "location": "2.4, pp. 71–75; 1.2 p. 29; glossary p. 17",
+   "summary": "Pivot definition forces one pivot and excludes Companions.",
+   "decision": "fixed",
+   "reason": "Defined relative to family and search; bypasses reported.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-023",
+   "severity": "medium",
+   "location": "2.4, p. 71; 3.1 pp. 80–83",
+   "summary": "Unresolved narrator entered twice and one route read as solitary report.",
+   "decision": "fixed",
+   "reason": "One node with candidates; observed route distinguished from solitary report.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-024",
+   "severity": "medium",
+   "location": "3.1, pp. 77–83",
+   "summary": "Card loses Muslim conditions; translation record unverified.",
+   "decision": "fixed",
+   "reason": "Card restates the conditions from the opened introduction; unverified translation reference removed rather than confirmed (partial).",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-025",
+   "severity": "high",
+   "location": "3.2, pp. 85–90",
+   "summary": "Ranks of al-Zuhri students attributed to the wrong or a merged scheme.",
+   "decision": "fixed",
+   "reason": "Ibn Rajab and al-Hazimi ranks now separate, both checked on opened pages, with two names per rank.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-026",
+   "severity": "high",
+   "location": "3.3, pp. 91–97; pre2, q5/q6",
+   "summary": "Narrator assessments given without named critics.",
+   "decision": "fixed",
+   "reason": "Named critics from Tahdhib al-Tahdhib with volume and page; harder-reading rule labelled a modern heuristic.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-027",
+   "severity": "high",
+   "location": "3.4, pp. 98–104",
+   "summary": "Documented case was a template.",
+   "decision": "fixed",
+   "reason": "Replaced with Ibn Hajar Hady al-sari chapter 8 first case on Abu Ishaq, with named students and judgments.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-028",
+   "severity": "medium",
+   "location": "4.1–4.3, pp. 105–125",
+   "summary": "Unverified most/many distinction and always versus exception.",
+   "decision": "fixed",
+   "reason": "Ibn al-Salah text shows he quotes al-Khatib on most; al-Khatib chooses acceptance, others exclude contradiction; stated by holder.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-029",
+   "severity": "high",
+   "location": "4.4, pp. 126–132; 4.2 pp. 113–116",
+   "summary": "al-Bukhari judgment placed in al-Tirmidhi Jami.",
+   "decision": "fixed",
+   "reason": "Separated: al-Tirmidhi own preference; al-Bukhari via al-Khatib al-Kifaya and Ibn al-Salah.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-030",
+   "severity": "high",
+   "location": "4.4, pp. 127–130; 4.2 pp. 113–114",
+   "summary": "Yunus routes and Sufyan variant omitted.",
+   "decision": "fixed",
+   "reason": "Added both Yunus forms, the Sufyan companions form with al-Tirmidhi comment, other Companion reports, and limited the pivot to the Abu Musa family.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-031",
+   "severity": "high",
+   "location": "4.4, pp. 128–132",
+   "summary": "Family tie, hearing and judgments blended.",
+   "decision": "fixed",
+   "reason": "Each indication now with its holder, including Ibn Hajar in al-Nukat.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-032",
+   "severity": "medium",
+   "location": "5.1, pp. 134–139; 5.2, pp. 141–146",
+   "summary": "Isolated confused with fard and al-Khalili applied to a phrase.",
+   "decision": "fixed",
+   "reason": "Note on terms and a one-isnad limit for al-Khalili.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-033",
+   "severity": "high",
+   "location": "5.2, pp. 141–146",
+   "summary": "al-Nasai judgment on Abu Zukayr unsupported.",
+   "decision": "fixed",
+   "reason": "Removed; Ibn al-Salah own judgment and full chain given from type 14.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-034",
+   "severity": "medium",
+   "location": "5.2, pp. 141–146",
+   "summary": "Intermediate hasan case omitted.",
+   "decision": "fixed",
+   "reason": "Third category and item added.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-035",
+   "severity": "medium",
+   "location": "5.2, p. 142; 9.2",
+   "summary": "Inheritance example lacks chain and attribution.",
+   "decision": "fixed",
+   "reason": "Chain given and judgment attributed to Muslim as transmitted by Ibn al-Salah; no unverified number added.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-036",
+   "severity": "high",
+   "location": "5.3, pp. 148–153; 5.4 pp. 156–160",
+   "summary": "Two additions taught without routes.",
+   "decision": "fixed",
+   "reason": "Routes checked on opened pages (Bukhari, Muslim 521 and 522 numbering as on Wikisource, al-Tirmidhi al-Ilal al-saghir); witnesses distinguished.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-037",
+   "severity": "high",
+   "location": "5.3, pp. 148–150; 5.4 p. 156",
+   "summary": "Rule applied to real hadiths with legal conclusions.",
+   "decision": "fixed",
+   "reason": "Legal effect left to jurists; rule applied only to invented cases.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-038",
+   "severity": "high",
+   "location": "6.1, pp. 162–167",
+   "summary": "Insertions called without named critics.",
+   "decision": "fixed",
+   "reason": "al-Khatib, Ibn Hajar, al-Suyuti, Ibn al-Salah cited; uncertainty of intent stated.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-039",
+   "severity": "high",
+   "location": "6.2, pp. 169–174",
+   "summary": "Separation routes and causal claim unsourced.",
+   "decision": "fixed",
+   "reason": "Abu Dawud 970 and al-Khatib al-Fasl routes checked; localisation attributed to Ibn al-Salah; al-Daraqutni Sunan claim and most-count removed.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-040",
+   "severity": "medium",
+   "location": "6.3, pp. 176–181",
+   "summary": "Misreading examples lack Arabic and sources.",
+   "decision": "fixed",
+   "reason": "Arabic forms and named critics from type 35; the unverified Utba/Uyayna pair replaced.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-041",
+   "severity": "medium",
+   "location": "6.3, pp. 176–178",
+   "summary": "Baghdad account lacks chain.",
+   "decision": "fixed",
+   "reason": "al-Khatib chain through Ibn Adi and unnamed shaykhs stated, checked in Hady al-sari.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-042",
+   "severity": "high",
+   "location": "6.4, pp. 183–188",
+   "summary": "Ibn Hajar reservation presented as tentative.",
+   "decision": "fixed",
+   "reason": "His argument (al-Nukat 2:773 ff.) stated; five forms from Ibn al-Salah listed.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-043",
+   "severity": "high",
+   "location": "6.4, pp. 183–185",
+   "summary": "Preferred version said to stand and others labelled isolated.",
+   "decision": "fixed",
+   "reason": "Relative preference distinguished from grading.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-044",
+   "severity": "high",
+   "location": "7.1, pp. 190–195; 7.2 pp. 197–202",
+   "summary": "Positions on transmission by sense lack passages.",
+   "decision": "fixed",
+   "reason": "Partial: chapter headings and the Ibn Umar and Wathila reports checked in al-Kifaya; other named figures remain as summaries without entry numbers.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-045",
+   "severity": "medium",
+   "location": "7.1, pp. 191–195",
+   "summary": "Claim that the question closed once books were written.",
+   "decision": "fixed",
+   "reason": "Narrowed to Ibn al-Salah point about written books; objective changed.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-046",
+   "severity": "high",
+   "location": "7.3, pp. 204–209; 7.4 pp. 210–216",
+   "summary": "Abridgement origin inferred from absence.",
+   "decision": "fixed",
+   "reason": "Partial: unresolved direction and compiler excerpt distinguished; no new numbered Bukhari example.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-047",
+   "severity": "high",
+   "location": "8.1, pp. 218–223",
+   "summary": "al-Hakim ten kinds wrong at item 6.",
+   "decision": "fixed",
+   "reason": "All ten restated from al-Suyuti, with al-Hakim examples, and examples-not-exhaustive note; checked against both texts.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-048",
+   "severity": "medium",
+   "location": "8.1, pp. 218–223",
+   "summary": "Non-impairing illa omitted.",
+   "decision": "fixed",
+   "reason": "Added from type 18 with the Yala b. Ubayd example.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-049",
+   "severity": "high",
+   "location": "8.2, pp. 224–230; 8.3 pp. 231–237; 8.4 pp. 238–244",
+   "summary": "No real entries from the two Ilal books.",
+   "decision": "fixed",
+   "reason": "Partial: keyed starting entries (Habib via the Nuzha; al-Daraqutni via Ibn Hajar); not six numbered entries from printed editions.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-050",
+   "severity": "medium",
+   "location": "8.3, p. 233 and following",
+   "summary": "Unsupported scale of certainty for al-Daraqutni formulas.",
+   "decision": "fixed",
+   "reason": "Scale removed; literal translation in context.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-051",
+   "severity": "medium",
+   "location": "9.1, pp. 245–251; 2.3 pp. 66–69",
+   "summary": "Cross-references filled as exact words.",
+   "decision": "fixed",
+   "reason": "Compiler note recorded literally, wording marked described.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-052",
+   "severity": "high",
+   "location": "9.2, pp. 252–258",
+   "summary": "No actual Tamyiz case.",
+   "decision": "fixed",
+   "reason": "Ibn Lahia case from the opened text with routes and Muslim explanation; single-manuscript claim removed.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-053",
+   "severity": "high",
+   "location": "9.3, pp. 259–265; 9.4 pp. 266–272",
+   "summary": "Criticisms, replies and counts missing.",
+   "decision": "fixed",
+   "reason": "Two real cases from Hady al-sari and 110/32/78 with scope; a concession type added.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-054",
+   "severity": "high",
+   "location": "9.4, pp. 267–272",
+   "summary": "al-Nawawi and Ibn Hajar claims merged and unsupported.",
+   "decision": "fixed",
+   "reason": "Both al-Nawawi statements as Ibn Hajar quotes them, and his own qualifications.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-055",
+   "severity": "medium",
+   "location": "10.1, pp. 273–279; 10.4 pp. 294–300",
+   "summary": "Unquantified prevalence and origin inferred from level.",
+   "decision": "fixed",
+   "reason": "Quantifiers removed; level of observation separated from origin.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-056",
+   "severity": "high",
+   "location": "10.2, pp. 280–286",
+   "summary": "Sigla lab gives no key or page.",
+   "decision": "fixed",
+   "reason": "Partial: invented keyed record and text method; no real facsimile or sigla table (none verified).",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-057",
+   "severity": "high",
+   "location": "10.3, pp. 287–293",
+   "summary": "Recension examples are not named.",
+   "decision": "fixed",
+   "reason": "Partial: says the course names none, adds search log and bounded wording of absence; no verified examples.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-058",
+   "severity": "high",
+   "location": "10.4, pp. 295–300",
+   "summary": "Apparatus model infers origin from one recension.",
+   "decision": "fixed",
+   "reason": "Observation, possibilities and attribution separated; model note rewritten.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-059",
+   "severity": "medium",
+   "location": "11.1, pp. 301–307",
+   "summary": "Juynboll definitions lack locators.",
+   "decision": "fixed",
+   "reason": "Partial: marked as summaries, shape versus inference separated; introduction not opened.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-060",
+   "severity": "high",
+   "location": "11.2, pp. 308–314; 11.4 pp. 322–328",
+   "summary": "Correlation presented as proof.",
+   "decision": "fixed",
+   "reason": "Framed as supporting a hypothesis with conditions.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-061",
+   "severity": "medium",
+   "location": "11.2, p. 308; 11.3–11.4; 12.4 p. 350",
+   "summary": "Motzki pages marked to be checked.",
+   "decision": "fixed",
+   "reason": "Pages 204 to 253 confirmed by search of bibliographic records and the tag removed.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-062",
+   "severity": "medium",
+   "location": "11.2, p. 310",
+   "summary": "Schoeler results merged.",
+   "decision": "fixed",
+   "reason": "Partial: stated per episode; no chapter page added.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-063",
+   "severity": "medium",
+   "location": "11.3, pp. 315–321; 11.4 pp. 323–328",
+   "summary": "Comparison treats methods as using same pivot and evidence.",
+   "decision": "fixed",
+   "reason": "Classical observations first, modern layer separate, fixed dataset, carry not preserve.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-064",
+   "severity": "high",
+   "location": "11.4, pp. 324–325; 12.2 p. 339",
+   "summary": "Two-by-two threshold stated as criterion.",
+   "decision": "fixed",
+   "reason": "Labelled a course rule of thumb with dependency and chance caveats.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-065",
+   "severity": "high",
+   "location": "12.1, pp. 329–335; 12.2 pp. 336–342; 12.3 pp. 343–349",
+   "summary": "No complete model case.",
+   "decision": "fixed",
+   "reason": "Partial: completed chain-only example in 12.2 from the opened texts; not a full report with Arabic and text divergences.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-066",
+   "severity": "medium",
+   "location": "12.2, pp. 337–339; 12.3 pp. 343–349",
+   "summary": "Lab features overstated.",
+   "decision": "fixed",
+   "reason": "Described from the lab source code with a table fallback; neutral codes.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-067",
+   "severity": "medium",
+   "location": "12.4, pp. 350–356; specification pp. 19–20",
+   "summary": "Final assessment does not test O6 to O8.",
+   "decision": "fixed",
+   "reason": "Added attributed comparison and claim check; O8 assigned to the authentic assignment.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-068",
+   "severity": "medium",
+   "location": "All modules, especially 1.4, 2.3, 7.4, 12.2–12.3",
+   "summary": "No instruction for Quran wording in matn.",
+   "decision": "fixed",
+   "reason": "Instruction to use sura and verse references in 1.4, 2.3, 7.4 and 12.2.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-001",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, pp. 92–93, “The indications,” “Strong from one teacher, weak from another.”",
+   "summary": "Indications worded as automatic presumptions.",
+   "decision": "fixed",
+   "reason": "Now possible indications weighed only as a named critic does.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-002",
+   "severity": "high",
+   "location": "Module 3, lesson 3.4, pp. 99–103, student table and worked example.",
+   "summary": "One row per student cannot hold two versions.",
+   "decision": "fixed",
+   "reason": "Rows per student and version; students counted apart; real double case.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-003",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, p. 102, q2; p. 104 review material.",
+   "summary": "Preferred version called preserved.",
+   "decision": "fixed",
+   "reason": "Comparative formulas kept; cloze replaced.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-004",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, p. 109, worked example steps 1–4.",
+   "summary": "Reliability premise missing.",
+   "decision": "fixed",
+   "reason": "Invented case stipulates reliable connectors.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-005",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1, pp. 134–139, comparison of definitions and model.",
+   "summary": "Definitions said to narrow as nested.",
+   "decision": "fixed",
+   "reason": "Stated as different axes with two invented cases.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-006",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2, p. 141, “Ibn al-Salah's three chapters”; 12.4 pp. 351, 355.",
+   "summary": "Three chapters called consecutive.",
+   "decision": "fixed",
+   "reason": "Types 13, 14 and 16 named, 15 noted.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-007",
+   "severity": "high",
+   "location": "Module 5, lesson 5.3, p. 148, Malik's min al-muslimin example; related model and cards.",
+   "summary": "Objection to Malik example not identified.",
+   "decision": "fixed",
+   "reason": "al-Tirmidhi qualification quoted; al-Nawawi objection as in al-Nukat; routes checked.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-008",
+   "severity": "high",
+   "location": "Module 6, lesson 6.1, p. 163, fourth kind of chain insertion, Thabit b. Musa and Sharik.",
+   "summary": "Thabit anecdote told as fact.",
+   "decision": "fixed",
+   "reason": "Presented as al-Hakim and Ibn Hibban explanations from al-Suyuti; Ibn Majah named without number.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-009",
+   "severity": "high",
+   "location": "Module 6, lesson 6.3, pp. 176–177, chain and text transposition/misreading examples.",
+   "summary": "Misreading attributions missing.",
+   "decision": "fixed",
+   "reason": "Named critics and chain elements added from type 35.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-010",
+   "severity": "medium",
+   "location": "Module 7, lessons 7.1–7.2, pp. 190–191, 197–198, conditions and early authorities.",
+   "summary": "Conditions tested as one fixed list.",
+   "decision": "fixed",
+   "reason": "Ordering item replaced by classify item and a comparison table.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-011",
+   "severity": "high",
+   "location": "Module 8, lesson 8.1, p. 219, al-Hakim's list, kind 4.",
+   "summary": "Kind 4 direction wrong.",
+   "decision": "fixed",
+   "reason": "Restored from al-Suyuti.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-012",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1, pp. 218–219, chronological survey of 'ilal literature.",
+   "summary": "Timeline confuses death dates with composition.",
+   "decision": "fixed",
+   "reason": "Labelled author death dates, genre note added.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-013",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1, p. 246, c1, phrases signaling support and difference.",
+   "summary": "Neutral formula keyed as support.",
+   "decision": "fixed",
+   "reason": "Added cannot-tell category.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-014",
+   "severity": "high",
+   "location": "Module 9, lessons 9.3–9.4, pp. 260–268, Ibn Hajar's framing of the criticisms.",
+   "summary": "Consensus qualification omitted.",
+   "decision": "fixed",
+   "reason": "Added with Ibn al-Salah exception; three questions separated.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-015",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1, p. 274, definition of recension.",
+   "summary": "Recension definition conflates hearing with copy.",
+   "decision": "fixed",
+   "reason": "Event, authorization, exemplar, witness and edition separated with invented example.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-016",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2, pp. 280–286, source and workshop on sigla.",
+   "summary": "No text alternative for marginal sigla.",
+   "decision": "fixed",
+   "reason": "Structured text record and keyed invented sample.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-017",
+   "severity": "high",
+   "location": "Module 11, lesson 11.3, pp. 316–317, “Where the inferences differ.”",
+   "summary": "Classical critics said to presume reception.",
+   "decision": "fixed",
+   "reason": "Corrected: identified the narrator, then investigated the links.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-018",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4, p. 326, worked example; q6 and related feedback.",
+   "summary": "Eight-route example counts not computable.",
+   "decision": "fixed",
+   "reason": "Explicit feature matrix with unknown fields and denominators.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-019",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2, pp. 337–340, case requirements and outputs; lesson 12.3, drafting.",
+   "summary": "Lab minimum below assignment minimum.",
+   "decision": "fixed",
+   "reason": "Lab labelled rehearsal with expansion checklist.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-020",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4, pp. 351–352, 354, causes of differing assessments.",
+   "summary": "Cause of differing assessments overstated.",
+   "decision": "fixed",
+   "reason": "Known, mentioned, unavailable and unknown separated; cause-not-established category.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  },
+  {
+   "id": "HSP511-R2-021",
+   "severity": "high",
+   "location": "Modules 3–12; specifically 3.3 pp. 92–93 and the final term review 12.4 p. 351.",
+   "summary": "Ikhtilat missing.",
+   "decision": "fixed",
+   "reason": "Subsection from type 62 with Ata example, exercise, card and review term.",
+   "commit": "200a6a5b5b9c38ce0eeb1c7f591873563635266a"
+  }
+ ],
+ "data_side_issues": [
+  "passage/muslim-1031: the record's text gives the usual order of the charity clause (left hand / right hand), while Ibn Hajar's Nuzha says Muslim's route has the reverse; check against the edition. No lesson relies on the record."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-02",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "06-02",
+   "06-04",
+   "07-01",
+   "07-04",
+   "09-01",
+   "09-04",
+   "11-02",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

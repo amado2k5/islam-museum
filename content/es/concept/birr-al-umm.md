@@ -2,15 +2,18 @@
 id: concept/birr-al-umm
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/birr-al-umm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-13, source: content/en/concept/birr-al-umm.md}
 ---
+
 ## Definición
-El deber hacia la madre consiste en hacerle el bien de palabra y obra: alimentarla, vestirla, honrarla, ser amable con ella en su vejez, orar por ella y fortalecer los lazos que ella solía unir; estas son algunas de las mayores devociones en la Sunnah. {cite:sahih-al-bukhari} {cite:sahih-muslim}
+El cumplimiento del deber a la madre le hace bien en palabras y en obras: alimentarla, vestirla, honrarla, tenerla en su vejez, orar por ella y unir los lazos que solía unir — entre las mayores devociones de la Sunna. {cite:sahih-al-bukhari} {cite:sahih-muslim}
 
 ## Tu madre, tres veces
-En el relato de Abu Hurayra en los dos Sahihs, un hombre se acercó y preguntó: «Mensajero de Dios, ¿quién merece más mi compañía?». Él respondió: «Tu madre». Él preguntó: «¿Y después quién?». Él respondió: «Y después tu madre». Él preguntó: «¿Y después quién?». Él respondió: «Y después tu madre». Él preguntó: «¿Y después quién?». Él respondió: «Y después tu padre». La madre es nombrada tres veces, por todo lo que llevó consigo: embarazo, parto, lactancia y crianza, como dicen los comentaristas. {cite:sahih-al-bukhari} {cite:sahih-muslim}
+En el informe de Abu Hurayra en los dos Sahihs vino un hombre y dijo: Mensajero de Dios, ¿quién merece más mi buena compañía? Dijo: tu madre. Dijo: ¿entonces quién? Dijo: entonces tu madre. Dijo: ¿entonces quién? Dijo: entonces tu madre. Dijo: ¿entonces quién? Dijo: entonces tu padre — la madre es nombrada tres veces, por lo que soportó durante el embarazo, el parto, la lactancia y la crianza, como dicen los comentaristas. {cite:sahih-al-bukhari} {cite:sahih-muslim}
 
-## En su vejez y después de su
-El Corán une la obediencia a los padres con Su adoración, prohíbe incluso un suspiro de impaciencia hacia ellos en su vejez y ordena la humildad y la oración «¡Señor mío, ten misericordia de ellos como me criaron cuando era pequeño!». En la Sunnah, el Paraíso se encuentra bajo los pies de las madres, y el birr continuo consiste en reunirse con los seres queridos de los padres después de su muerte —como hizo el Profeta con la amiga de Jadiya— y su cuidado de Umm Ayman, quien lo había amamantado de pequeño. {cite:tanzil-quran} {cite:sahih-muslim} {cite:muwatta-malik}
+## En su vejez y después de ella
+El Corán une el buen trato a los padres con la adoración a Dios, prohíbe incluso una palabra de impaciencia hacia ellos en la vejez y ordena humildad y oración por ellos, [[passage/quran-17-23|Corán 17:23]] y [[passage/quran-17-24|Corán 17:24]]; recuerda la dificultad de la madre al llevar y amamantar: [[passage/quran-31-14|Corán 31:14]] y [[passage/quran-46-15|Corán 46:15]]. {cite:tanzil-quran} En el hadiz de Abu Hurayra, la culpa recae en quien encuentra a sus padres viejos y no entra así en el Paraíso. {cite:sahih-muslim 2551} Ibn Mas'ud preguntó al Profeta qué acción ama más Dios, y nombró la oración en su momento y luego el cumplimiento del deber hacia los padres. {cite:sahih-al-bukhari 5970} Una diferencia de religión no resuelve el lazo: el Profeta permitió que Asma bint Abi Bakr mantuviera lazos con su madre, que era idólatra. {cite:sahih-al-bukhari 2620} Tras la muerte de un padre, parte del cumplimiento del deber es mantener lazos con quienes amaba. {cite:sahih-muslim 2552}
+
+## El paraíso a los pies de la madre
+al-Nasa'i e Ibn Majah relatan que un hombre consultó al Profeta sobre salir a luchar; preguntó por la madre del hombre, le dijo que se quedara con ella y dijo que el Paraíso estaba a sus pies. {cite:sunan-al-nasai 3104} {cite:sunan-ibn-majah 2781} Sobre el Islam, Elfwine Mischler relata dos lecturas del dicho de que el Paraíso está a los pies de las madres: que la madre enseña a sus hijos lo que les lleva allí, o que el niño se lo gana sirviéndole toda su vida. {cite:aboutislam-mother-mischler}

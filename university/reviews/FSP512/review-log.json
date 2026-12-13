@@ -1,0 +1,1077 @@
+{
+ "course": "FSP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 362,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T22:04:47Z",
+  "chat_ended": "2026-12-12T22:17:51Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (75 findings): ChatGPT extracted the whole 362-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (36 findings, ids FSP512-R2-*): a selective deeper pass at our request over lessons 5.1 to 12.4. Model not shown in the interface. Published resolutions, fatwas and court decisions were confirmed on opened pages (International Islamic Fiqh Academy, Shamela, Dar al-Ifta and journal pages); what could not be confirmed was removed or marked. Lessons 7.3, 8.2 and 8.4 were rebuilt. One finding was rejected: the fictional reply's general pointer to a qualified scholar is part of the objective and names no one.",
+  "review_file": "reviews/FSP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FSP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 50,
+   "medium": 61,
+   "low": 0
+  },
+  "total": 111,
+  "by_decision": {
+   "fixed": 110,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FSP512-001",
+   "severity": "high",
+   "location": "Course specification; pp. 3–20",
+   "summary": "The advertised 80 hours match the schedule: 48 × 70 + 12 × 60 + 540 + 180 = 4,800 minutes, actually exactly 80 hours, but the 540-minute project is expected to include 3,500–4,500 words, at least three primary documents, classical tracing, criticism and audit; many sources are not supplied.",
+   "decision": "fixed",
+   "reason": "Kept 80 h; brief now calls the 540 minutes an estimate including retrieval and Arabic reading, gives a staged split and points to the course document list.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-002",
+   "severity": "high",
+   "location": "Course specification; pp. 5, 15–20; 1.2",
+   "summary": "Court judgments are a promised document type but no identified court judgment, jurisdiction, docket, decision date, or extract is supplied in the teaching examples inspected.",
+   "decision": "fixed",
+   "reason": "Added a verified published judgment to 1.2 (Egypt Supreme Constitutional Court, case 20 of year 1, 4 May 1985) with a text-only annotation key; partial: an annotated record, not an extract of the judgment text.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-003",
+   "severity": "high",
+   "location": "Course specification; pp. 15–18; all lessons",
+   "summary": "Many citations specify any edition, any volume, current edition, or entire books; Read the source often presents a constructed English summary and explicitly omits the page.",
+   "decision": "fixed",
+   "reason": "Partial: official or reproduced web locators added for most modern documents and summaries labelled; classical works still lack edition and page and no excerpts were added.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-004",
+   "severity": "high",
+   "location": "All modules; e.g. 1.1 pp. 25, 27; 1.4 pp. 45–47",
+   "summary": "Instructor's list, consult your instructor, instructor can advise, and recurrent study-partner activities presume resources not part of the autonomous programme.",
+   "decision": "fixed",
+   "reason": "Instructor references removed, all partner sections replaced by an independent second pass, fixed document list and exclusion criteria added.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-005",
+   "severity": "high",
+   "location": "All modules; e.g. 1.1 q6 p. 27; 1.3 q6 p. 41",
+   "summary": "Model answers repeatedly contain placeholders such as page, session, number and author, sometimes claim a source was checked or versions match although no source is identified.",
+   "decision": "fixed",
+   "reason": "All model answers labelled as templates that report no research; placeholder locators removed; 1.3 model uses a real record and claims no version comparison.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-006",
+   "severity": "medium",
+   "location": "All modules; e.g. 1.2 p. 31; 5.2; 11.1",
+   "summary": "Most classification/choice questions use obvious distractors and repeat the teaching summary rather than testing unfamiliar Arabic documents; several objective counts are not met by the supplied examples.",
+   "decision": "fixed",
+   "reason": "Partial: a fixed list of 17 documents added and several invented items replaced; most classification items still test the teaching summary, not authentic Arabic excerpts.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-007",
+   "severity": "medium",
+   "location": "Course specification glossary p. 19; 6.3",
+   "summary": "The glossary definition of darura states an operative legal consequence in unqualified museum voice, with only 'strict conditions' as caveat.",
+   "decision": "fixed",
+   "reason": "Glossary darura gloss now attributes the maxim to maxim works and says it is applied to no one's case.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-008",
+   "severity": "medium",
+   "location": "1.1 pp. 23–28",
+   "summary": "The al-Qarafi distinction between judicial compulsion and advisory opinion is extended to claim application belongs to the questioner, judge or informed mufti, without distinguishing the mufti's own case-specific analysis from lay reliance.",
+   "decision": "fixed",
+   "reason": "1.1 separates the mufti's answer on stated facts, the judge's finding and decision, and a person's reliance.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-009",
+   "severity": "medium",
+   "location": "1.2 pp. 30–35; 2.1; 3.4; 4.1",
+   "summary": "Statements that every collective resolution binds only if adopted, a standard binds institutions that choose it, and a court judgment binds parties are broad legal generalizations without jurisdiction or distinction between enforceability, contractual obligation, precedent and religious authority.",
+   "decision": "fixed",
+   "reason": "1.2 states these are typical features and separates enforceability, contract, precedent and religious authority; 2.1 and 3.4 adjusted.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-010",
+   "severity": "high",
+   "location": "1.3 pp. 37–42",
+   "summary": "The worked example of recording a resolution supplies no actual title, number, date or page; the q6 model asserts no differences between print and website without identifying either.",
+   "decision": "fixed",
+   "reason": "Worked example and sample record now use resolution 52 (3/6) from the Academy's page; no comparison claimed.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-011",
+   "severity": "medium",
+   "location": "1.4 pp. 44–49",
+   "summary": "Variation and different issuing bodies are presented as optional or preferred, but the culminating brief requires different bodies or scholars and a meaningful difference in conclusion or reasoning.",
+   "decision": "fixed",
+   "reason": "1.4 criteria now require different bodies or scholars and a real difference; three identified documents per suggested topic.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-012",
+   "severity": "medium",
+   "location": "2.1 pp. 51–56",
+   "summary": "Modern adoption by a regulator is asserted to be justified by public interest under al-Qarafi's scheme.",
+   "decision": "fixed",
+   "reason": "2.1 presents the act-of-government link as a limited analogy and separates claimed rationale from justification; partial: question numbers not cited.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-013",
+   "severity": "high",
+   "location": "2.2 pp. 58–63",
+   "summary": "Five ranks are taught as a simple hierarchy and the third and fourth dependent categories are reduced to preference versus transmission.",
+   "decision": "fixed",
+   "reason": "2.2 rewritten from Ibn al-Salah's text (OpenITI): two kinds and four states, with the course labels identified as such; al-Nawawi not re-checked.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-014",
+   "severity": "medium",
+   "location": "2.3 pp. 65–70",
+   "summary": "The statement that a new custom must be general and only general custom counts is overbroad; the passage quoted in the lesson itself includes necessity and corruption of the age, not just custom.",
+   "decision": "fixed",
+   "reason": "2.3 separates custom, necessity and corruption of the age, notes general and particular custom and drops the checklist claim.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-015",
+   "severity": "medium",
+   "location": "2.3 pp. 66–70",
+   "summary": "Wages for Qur'an teaching are classified solely as custom, although the lesson's own explanation concerns disappearance of stipends and the need to preserve teaching.",
+   "decision": "fixed",
+   "reason": "Wages for Qur'an teaching now described as change of circumstance and need; exercise item replaced.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-016",
+   "severity": "high",
+   "location": "2.4 pp. 73–77",
+   "summary": "Caeiro's four texts are not identified: the lesson says 'possibly a modern manual' but tests the asserted findings as known.",
+   "decision": "fixed",
+   "reason": "Unverified findings removed from 2.4, exercises, summary and cards; learner reads and reports the article. Partial: the four manuals could not be confirmed on an opened page.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-017",
+   "severity": "medium",
+   "location": "2.4 pp. 72–76",
+   "summary": "The checklist treats acknowledging a disputed view as acknowledging uncertainty, although a mufti can report disagreement while expressing certainty in a position.",
+   "decision": "fixed",
+   "reason": "Disagreement, uncertainty and deferral separated, restatement separated from fact verification, 'not evidenced' allowed.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-018",
+   "severity": "medium",
+   "location": "3.1 pp. 79–84",
+   "summary": "The century column mixes dates of jurists with dates of compilation; Ibn Taymiyya's Majmu' al-fatawa is labelled eighth/fourteenth century despite the note that it was compiled later (the widely used compilation is modern, by Abd al-Rahman ibn Qasim and his son).",
+   "decision": "fixed",
+   "reason": "Century column relabelled; note separates author, compilation and edition dates, with the Majmu' fatawa as a later compilation. Partial: no per-row bibliography.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-019",
+   "severity": "medium",
+   "location": "3.1 p. 79",
+   "summary": "The references for ten collections mainly identify only Mi'yar and Hindiyya; the date 974/1567 for Ibn Hajar al-Haytami is commonly rendered 974/1566–67 depending on the exact date.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar given as 974/1566 or 1567 and conversion noted; partial: row references not added.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-020",
+   "severity": "high",
+   "location": "3.2 pp. 86–91",
+   "summary": "No actual Mi'yar fatwa is selected.",
+   "decision": "fixed",
+   "reason": "Invented water-rights answer replaced by a letter-placeholder schema; partial: no real Mi'yar fatwa supplied, learner selects one.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-021",
+   "severity": "medium",
+   "location": "3.2 p. 88",
+   "summary": "Al-mashhur is equated too readily with the relied-upon Maliki position, often identified with Khalil; Maliki usage distinguishes mashhur, rajih and mu'tamad, and practice may differ.",
+   "decision": "fixed",
+   "reason": "3.2 no longer equates the well-known with the relied-upon opinion; partial: no named Maliki authority quoted on the distinction.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-022",
+   "severity": "medium",
+   "location": "3.3 pp. 93–98",
+   "summary": "The lesson describes Hallaq's evidence and Ibn 'Abidin's citation practice but offers no actual paired fatwa and later rule; responses to Hallaq are attributed to unnamed 'others'.",
+   "decision": "fixed",
+   "reason": "Unnamed responses to Hallaq removed and replaced by a test on a text pair; partial: no paired example supplied.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-023",
+   "severity": "medium",
+   "location": "3.4 pp. 100–105",
+   "summary": "A generic comparison is presented as a completed example; q1 treats recommendations to authorities as having no classical counterpart, an absolute claim not established by the source.",
+   "decision": "fixed",
+   "reason": "Recommendations now described as a formal heading of some modern resolutions; resolutions 40 and 41 named as a real example.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-024",
+   "severity": "medium",
+   "location": "4.1 pp. 107–112; specification r11",
+   "summary": "The printed Egyptian series is credited to Ministry of Awqaf in the lesson but Supreme Council for Islamic Affairs in the specification.",
+   "decision": "fixed",
+   "reason": "Publisher statement now says references differ and to copy the title page; arrangement softened; medium not treated as a boundary.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-025",
+   "severity": "medium",
+   "location": "4.1 pp. 107–112",
+   "summary": "The founding of the modern post and capital-sentence referral function, plus Muhammad Abduh's alleged savings-interest fatwa, are compressed without decree, legal provision or exact fatwa; the latter in particular needs careful product-specific attribution.",
+   "decision": "fixed",
+   "reason": "Founding reframed from the office's page; Abduh savings-interest claim removed; referral statute left to be checked (partial).",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-026",
+   "severity": "high",
+   "location": "4.2 pp. 115–120; 5.1 pp. 137–142",
+   "summary": "The English IIFA numbering convention is described as N (session/order), but official English references commonly use N (ordinal/session), e.g.",
+   "decision": "fixed",
+   "reason": "Numbering convention now follows official English examples 52 (3/6) and 179 (5/19) and says to copy the printed form.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-027",
+   "severity": "medium",
+   "location": "4.2 pp. 114–120",
+   "summary": "Founding dates are approximate and both statutes are unnamed by version/article despite the stated objective of exact institutional comparison.",
+   "decision": "fixed",
+   "reason": "IIFA dates from the Academy's history page; partial: statute article numbers not given, MWL founding marked to be checked.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-028",
+   "severity": "medium",
+   "location": "4.2 p. 115",
+   "summary": "IIFA membership is described as broader by its state basis without explaining participation of non-Sunni legal traditions; readers may assume every IIFA resolution is a four-school Sunni consensus.",
+   "decision": "fixed",
+   "reason": "States that IIFA membership includes Sunni and Shi'i representatives (Padela et al.) and that a resolution is not a four-school consensus.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-029",
+   "severity": "medium",
+   "location": "4.2–5.1; 4.4 pp. 129–135",
+   "summary": "Caeiro's 'studies of collective fatwa bodies, as listed in course readings' is not a retrievable citation: r20 is his four-manual article, not a specific ECFR study.",
+   "decision": "fixed",
+   "reason": "Vague 'Caeiro studies' replaced everywhere by his 2011 article with URL; ECFR claims limited to what that article reports.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-030",
+   "severity": "medium",
+   "location": "4.3 pp. 123–127",
+   "summary": "AAOIFI founding is stated as around 1990–1991 in Bahrain; official history distinguishes agreement in Algiers (26 February 1990) from Bahrain registration (27 March 1991).",
+   "decision": "fixed",
+   "reason": "Algiers 26 February 1990 agreement and Bahrain registration 27 March 1991 given.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-031",
+   "severity": "medium",
+   "location": "4.3 pp. 123–128",
+   "summary": "India and Malaysia bodies are not given their own source references; Hooker's Indonesia study cannot verify their founding or legal authority.",
+   "decision": "fixed",
+   "reason": "Gazette effect made conditional on the enactment; Hooker stated not to cover India or Malaysia. Partial: no official India or Malaysia histories added.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-032",
+   "severity": "medium",
+   "location": "5.1 pp. 137–142",
+   "summary": "Recommendations are categorically said not to state rulings; actual resolutions can include operative decisions and recommendations in mixed clauses.",
+   "decision": "fixed",
+   "reason": "5.1 treats headings as clues and uses the third clause of resolution 9 (9/2) as a real mixed clause.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-033",
+   "severity": "high",
+   "location": "5.2 pp. 143–149",
+   "summary": "No actual debate or named paper is supplied despite the objective to read one resolution with discussion.",
+   "decision": "fixed",
+   "reason": "Interventions, speakers and votes separated, adoption method 'not stated', two resolutions with journal places named; partial: no model of real interventions.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-034",
+   "severity": "high",
+   "location": "5.3 pp. 150–156",
+   "summary": "The 2006 El-Gamal book is cited for the sequence including the 2009 Sharjah resolution; it cannot document that later decision.",
+   "decision": "fixed",
+   "reason": "El-Gamal limited to pre-2006 background; resolution 179 cited from the Academy's page; MWL 2003 dated.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-035",
+   "severity": "high",
+   "location": "5.3 pp. 150–156",
+   "summary": "A 'documented case of recorded dissent' is assigned but not actually identified; the learner must find one without a verified exemplar.",
+   "decision": "fixed",
+   "reason": "Named recorded exception supplied (MWL first-session resolution 5, al-Zarqa); debate, reservation, minority statement and vote formula distinguished.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-036",
+   "severity": "medium",
+   "location": "5.4 pp. 157–163",
+   "summary": "The ten-field record omits a standalone recommendation field, merges dissent and subsequent revisions, and does not encode source version or scope explicitly.",
+   "decision": "fixed",
+   "reason": "Sub-fields added under the ten rows for version, scope, recommendations, later revisions and evidence status.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-037",
+   "severity": "high",
+   "location": "6.1 pp. 164–170; 7.4",
+   "summary": "Classifying a patient as legally dead rather than alive is presented as a factual difference with no difference of law, although the same clinical facts may be accepted and legally characterised differently.",
+   "decision": "fixed",
+   "reason": "6.1 separates clinical description, test, legal definition and consequence; keys and cards revised.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-038",
+   "severity": "high",
+   "location": "6.2 pp. 171–177",
+   "summary": "Classical and organised tawarruq are treated as exactly two characterisations of the same arrangement.",
+   "decision": "fixed",
+   "reason": "6.2 and module 8 compare structures first and cite resolution 179; abstract case labelled.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-039",
+   "severity": "medium",
+   "location": "6.2 pp. 171–177",
+   "summary": "Bank current accounts, istisna and murabaha examples lack exact resolution identifiers and sometimes present inferred consequences as explicit rulings.",
+   "decision": "fixed",
+   "reason": "Added 86 (3/9), 65 (3/7) and 40 and 41 from the Academy's pages; inferred consequences removed; passage box corrected (solvency, not ownership).",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-040",
+   "severity": "high",
+   "location": "6.3 pp. 178–185",
+   "summary": "Necessity, need and combining opinions are condensed into cross-school conditions without a precise authority for each, and examples can read as direct permissions.",
+   "decision": "fixed",
+   "reason": "Maxims tied to Majalla articles 21, 22, 32 and 33 as a Hanafi codification; home-loan example replaced by an abstract outline; partial: no Arabic page locators in al-Suyuti.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-041",
+   "severity": "medium",
+   "location": "6.4 pp. 186–192",
+   "summary": "The map describes 'three columns' but displays four (step, premise, kind, source); a conditional clause is treated as evidence conditions are met, although it states a requirement, not actual satisfaction.",
+   "decision": "fixed",
+   "reason": "Four columns; condition kept apart from premise and verified fact.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-042",
+   "severity": "high",
+   "location": "7.1 pp. 193–199",
+   "summary": "Chronology gives an earlier MWL transplantation decision as eighth session around 1405/1985 without a number or exact official title; the timeline puts the 1988 Jeddah decision before the 1987 Mecca decision.",
+   "decision": "fixed",
+   "reason": "Chronology sorted with numbers and dates for IIFA and session dates for MWL; MWL texts marked as reproductions.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-043",
+   "severity": "high",
+   "location": "7.2 pp. 200–206",
+   "summary": "The two death resolutions lack their precise identifiers and clause locators; the lesson directs exact Arabic reading but supplies only English paraphrases.",
+   "decision": "fixed",
+   "reason": "Resolution 17 (5/3) with official English URL and MWL tenth session dated; partial: no Arabic wording quoted and no clinical use.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-044",
+   "severity": "high",
+   "location": "7.3 pp. 207–213",
+   "summary": "The Jeddah transplantation resolution is presented as expressly permitting removal of one kidney under conditions.",
+   "decision": "fixed",
+   "reason": "Rebuilt from resolution 26 (1/4) categories with deferred remainder; no express kidney clause stated; exercises and cards rewritten; 6.4 kidney example replaced.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-045",
+   "severity": "high",
+   "location": "7.3 pp. 207–213",
+   "summary": "The purported earlier Egyptian corneal-graft fatwa is not identified by mufti/date/register; the course nevertheless asserts that such fatwas permitted grafting with consent and compared harms, and that both documents relied on consent.",
+   "decision": "fixed",
+   "reason": "Generic Egyptian position replaced by fatwa 5309 of 14 April 1959 (Hasan Ma'mun) from Dar al-Ifta's page.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-046",
+   "severity": "high",
+   "location": "7.3 pp. 208–213",
+   "summary": "Four maxims and the purpose of life are offered as ones the resolution invokes, although the operative resolution and its preamble do not name each maxim in this form; the course itself says to record only actually cited items.",
+   "decision": "fixed",
+   "reason": "Named objectives and mapped maxims now in separate lists; spec practice and objective revised.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-047",
+   "severity": "high",
+   "location": "7.4 pp. 214–220",
+   "summary": "Padela et al.'s analysis is simplified to a divergence over medical presentation and legal characterisation; the article specifically flags ambiguity over which brain functions count, including whole-brain versus brainstem.",
+   "decision": "fixed",
+   "reason": "7.4 rewritten from the article itself (pages opened), erratum cited, no medical guidance.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-048",
+   "severity": "medium",
+   "location": "8.1 pp. 221–227",
+   "summary": "Murabaha references omit exact resolution numbers and dates and the classical promise positions lack specific texts.",
+   "decision": "fixed",
+   "reason": "8.1 cites 40 and 41 with dates and URL and records possession and risk as historical clauses; partial: classical positions lack page locators.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-049",
+   "severity": "high",
+   "location": "8.2 pp. 228–234; 8.4 pp. 242–248; specification pp. 11–12",
+   "summary": "Major curriculum mismatch: specification promises three resolutions on tawarruq (MWL 1998/2003, IIFA 2009) and a standard.",
+   "decision": "fixed",
+   "reason": "Lessons 8.2 and 8.4 rewritten on tawarruq with four documents (MWL 1998 and 2003, AAOIFI Standard 30, IIFA 179), matching the specification; partial: MWL texts from reports and the standard's clauses not accessible.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-050",
+   "severity": "high",
+   "location": "8.2 pp. 229–234",
+   "summary": "Dubai 1979 or Kuwait 1983 conference is treated as an interchangeable document, with broad approval, limited risk detail and a binding promise attributed to unspecified formulations.",
+   "decision": "fixed",
+   "reason": "The conference documents no longer form part of the set after the tawarruq alignment.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-051",
+   "severity": "high",
+   "location": "8.3 pp. 235–241",
+   "summary": "The insurance comparison calls Mustafa al-Zarqa's position a recorded dissent but the cited book/collection does not identify a formal dissent in a particular meeting.",
+   "decision": "fixed",
+   "reason": "Zarqa described as named exception in the resolution note, reasons from his separate book; IIFA 9 (9/2) limited to fixed-premium contract and gharar; MWL grounds from a reproduction.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-052",
+   "severity": "medium",
+   "location": "8.3 pp. 235–241",
+   "summary": "Tantawi's 1989 view and al-Azhar's 2002 decision are characterized without exact text/date or product distinctions.",
+   "decision": "fixed",
+   "reason": "Tantawi 1989 and Azhar 28 November 2002 dated, products distinguished, El-Gamal marked secondary; partial: original texts not quoted.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-053",
+   "severity": "medium",
+   "location": "8.4 pp. 242–248",
+   "summary": "The matrix example treats differences in promise rules as demonstrated facts despite the early and further documents being unidentified.",
+   "decision": "fixed",
+   "reason": "New matrix separates scope, disagreement and missing evidence.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-054",
+   "severity": "high",
+   "location": "9.1 pp. 249–255",
+   "summary": "Mutarrif ibn Abd Allah, Ibn Surayj and Ibn Qutayba are grouped as holding the same calculation opinion; classical reports distinguish them and question some attributions (including the report about Mutarrif).",
+   "decision": "fixed",
+   "reason": "Attributions now distinguished and Ibn 'Abd al-Barr's dispute recorded; partial: relied on a secondary summary, al-Nawawi not opened.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-055",
+   "severity": "medium",
+   "location": "9.1 pp. 249–255",
+   "summary": "Hadiths on sighting and Kurayb are only given by broad book/chapter instruction, not reproducible source locators.",
+   "decision": "fixed",
+   "reason": "Muslim 1087 located and visibility prediction marked as a model with uncertainty; partial: no astronomy source or other hadith numbers added.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-056",
+   "severity": "high",
+   "location": "9.2 pp. 256–262",
+   "summary": "IIFA lunar-month decision omits its number and source-language discrepancy: Arabic official page gives 18 (3/6), whereas English 2024 collection renders 18 (6/3) and adds wording limiting obligation to Muslims 'in that country'.",
+   "decision": "fixed",
+   "reason": "Arabic and English pages of resolution 18 cited, numbering and 'in that country' discrepancy recorded without resolving it.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-057",
+   "severity": "high",
+   "location": "9.2 pp. 256–262",
+   "summary": "The Saudi resolution and FCNA 2006 statement are not identified precisely.",
+   "decision": "fixed",
+   "reason": "Saudi resolution 34 of 1395 and FCNA 2006 criterion identified from opened pages; inferred Ibn Surayj link removed.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-058",
+   "severity": "high",
+   "location": "9.3 pp. 263–269",
+   "summary": "The phrase rendering the substance of Q 2:286 ('God does not burden a soul beyond its capacity') is effectively an English verse rendering despite the claim 'cited by sura and verse only'.",
+   "decision": "fixed",
+   "reason": "Verse rendering removed; the reference is cited only.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-059",
+   "severity": "high",
+   "location": "9.3 pp. 263–269",
+   "summary": "Mecca and Saudi decisions on high latitude prayer/fasting are unnamed or tentative; several estimation methods (Mecca, nearest region, 45 degrees, proportional division) and harm dispensations are taught without assigning them to actual dated clauses.",
+   "decision": "fixed",
+   "reason": "Saudi resolution 61 of 1398 and the MWL three-region text given with their own methods; unattributed methods no longer assigned; partial: MWL session numbers to be checked.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-060",
+   "severity": "medium",
+   "location": "9.4 pp. 270–276",
+   "summary": "The lesson says documents largely share astronomy and that differences are reading or method, without showing comparable factual statements from the unidentified documents.",
+   "decision": "fixed",
+   "reason": "9.4 records stated premises first, uses 'not stated', and labels the worship-principle mapping as interpretation.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-061",
+   "severity": "high",
+   "location": "10.1 pp. 277–283",
+   "summary": "The summary describes fax/telephone but downplays that resolution 52 explicitly includes computer screens and a fifth clause on forgery, distortion and error; preamble includes exceptions to session requirements (wills, delegated wills, agency).",
+   "decision": "fixed",
+   "reason": "All clauses of resolution 52 reported including computer screens, preamble exceptions and forgery clause.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-062",
+   "severity": "high",
+   "location": "10.2 pp. 284–291",
+   "summary": "The Maliki and Shafi'i schools are grouped under medium-of-price as the 'illa for gold/silver riba; this obscures classical Shafi'i discussions restricting the monetary cause to gold and silver versus absolute pricehood and variant Hanbali/Maliki positions.",
+   "decision": "fixed",
+   "reason": "Restricted (Shafi'i) and absolute pricehood positions separated with holders; keys revised; partial: school manuals not quoted.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-063",
+   "severity": "high",
+   "location": "10.2 pp. 284–291",
+   "summary": "IIFA 1986 paper-money decision is used to support per-currency kinds, exchange and zakat details not all explicit in its concise text.",
+   "decision": "fixed",
+   "reason": "Resolution 21 (9/3) limited to its clause with its deferral; MWL detail kept separate.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-064",
+   "severity": "medium",
+   "location": "10.2 pp. 284–291",
+   "summary": "The intellectual-rights decision's customary financial value is explicit, but the lesson attributes a specific majority-school theory of corporeal property and rights to the resolution without showing it states this basis.",
+   "decision": "fixed",
+   "reason": "Resolution 43 (5/5) reported as stating financial value only; it names neither custom nor a property theory.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-065",
+   "severity": "high",
+   "location": "10.3 pp. 292–298",
+   "summary": "The conditional permission document [other] is a placeholder, not a source; the 2017–2018 Egyptian Bitcoin fatwa is not identified, yet the comparison gives both positions and reasons as if documented.",
+   "decision": "fixed",
+   "reason": "Placeholder opinion replaced by the April 2018 Blossom Finance paper labelled as a private advisory paper; Dar al-Ifta fatwa 4205 identified.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-066",
+   "severity": "high",
+   "location": "10.3 pp. 292–298",
+   "summary": "The IIFA deferral needs its actual identifier and dates.",
+   "decision": "fixed",
+   "reason": "Resolution 237 (24/8) with Arabic and English URLs, Hijri typo noted and open questions listed.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-067",
+   "severity": "high",
+   "location": "10.4 pp. 299–305",
+   "summary": "The five internal checks sometimes import external standards, e.g.",
+   "decision": "fixed",
+   "reason": "Checks separate the document's method from checklist and genre, allow 'not assessable', and give clause-level worked examples.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-068",
+   "severity": "high",
+   "location": "11.1 pp. 306–313",
+   "summary": "The culminating insurance example inherits the unspecified al-Zarqa dissent and council source; a completed matrix requires actual clause-level references, which are not demonstrated.",
+   "decision": "fixed",
+   "reason": "Matrix rebuilt with resolution numbers and labelled columns separating note and book; partial: not every cell has a clause locator.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-069",
+   "severity": "high",
+   "location": "11.2 pp. 314–320",
+   "summary": "The method assumes a linear first divergence establishes causal dependence; in the insurance example it speculates that different evidence would disappear if characterisations agreed.",
+   "decision": "fixed",
+   "reason": "11.2 allows independent, mutual and indeterminate divergences and requires textual support for links.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-070",
+   "severity": "medium",
+   "location": "11.3 pp. 321–327",
+   "summary": "A school minority selected by a council is categorized as a departure only when presented as the school's position; the labels 'selects' and 'departs' conflate legitimate selection with misrepresentation.",
+   "decision": "fixed",
+   "reason": "11.3 separates open selection from misattribution and adds context for Ibn 'Abidin; partial: exact passage locator not given.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-071",
+   "severity": "medium",
+   "location": "11.4 pp. 328–334",
+   "summary": "A rule to remove all evaluative words is too broad: factual source discrepancies, logical inconsistency and textual omissions can be described in the museum voice without grading religious conclusions.",
+   "decision": "fixed",
+   "reason": "11.4 distinguishes audit findings from verdicts with examples.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-072",
+   "severity": "medium",
+   "location": "12.1 pp. 335–341",
+   "summary": "Every third citation is a useful exercise but a systematic sample with fixed starting position is not necessarily representative.",
+   "decision": "fixed",
+   "reason": "Sampling limits stated, full check triggered by any substantive error, model figures labelled invented; partial: no error-row table.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-073",
+   "severity": "high",
+   "location": "12.2 pp. 342–348; specification p. 15",
+   "summary": "The fictional reply requires telling the enquirer where to turn and lists qualified scholars, community/school authority and specialists.",
+   "decision": "rejected",
+   "reason": "The general pointer to a qualified scholar is required by the lesson objective and course scope note and recommends no person, body or course of action; a sentence now says the course assesses no circumstances and refers no one.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-074",
+   "severity": "medium",
+   "location": "12.3 pp. 349–355; 12.4 pp. 356–362",
+   "summary": "The scope template permits naming sources read only secondhand, while specification requires every primary document in official publication.",
+   "decision": "fixed",
+   "reason": "Secondhand reports moved to an excluded or limited-source log in 12.1, 12.3 and 12.4.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-075",
+   "severity": "medium",
+   "location": "12.4 pp. 356–362",
+   "summary": "The closing advice about further study with qualified teachers, repeated in the summary, model and card, is not part of the fixed self-paced programme.",
+   "decision": "fixed",
+   "reason": "External-study advice replaced by a written skills inventory and an explicit no-qualification statement.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-001",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; PDF pp. 93–98",
+   "summary": "Hallaq's account is taught as a single five-stage pipeline in which collection precedes incorporation.",
+   "decision": "fixed",
+   "reason": "Primary and secondary fatwas named; five steps labelled one teaching route.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; PDF pp. 94, 96–98",
+   "summary": "The model and cards say abstraction loses facts, conditions, local custom and disagreement categorically.",
+   "decision": "fixed",
+   "reason": "'May be lost', with retained, generalised and omitted compared.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-003",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; PDF pp. 100–105",
+   "summary": "The worked example says to fill two rows but supplies five substantive rows (parts, explicit, unstated, audience and authority).",
+   "decision": "fixed",
+   "reason": "Five rows, observed and expected features marked.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-004",
+   "severity": "high",
+   "location": "Module 4, lesson 4.1; PDF pp. 107, 111–112",
+   "summary": "The quiz, summary and cards date the creation of the post of Grand Mufti itself to 1895. The office's modern institutional register dates to 1895, but the title and function existed earlier.",
+   "decision": "fixed",
+   "reason": "1895 reframed as the institution's order (21 November 1895); earlier muftis noted; decree number not given as unverified.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-005",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1; PDF pp. 107–108, 112",
+   "summary": "Online fatwas are described as a separate, more recent body, and the common mistakes tell learners not to mix them with print fatwas.",
+   "decision": "fixed",
+   "reason": "Print and web copies matched by date, mufti, text and register number.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-006",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4; PDF pp. 130–135",
+   "summary": "The replies attributed generically to advocates include the empirical assertion that collective bodies have disagreed with governments.",
+   "decision": "fixed",
+   "reason": "Generic reply labelled an illustrative possible argument.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-007",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1; PDF pp. 137–142",
+   "summary": "The heading is said to contain the complete metadata for every resolution, but the lesson later acknowledges collected texts sometimes omit parts.",
+   "decision": "fixed",
+   "reason": "Heading 'typically' complete; sources of metadata distinguished.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-008",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2; PDF pp. 144–145",
+   "summary": "c1 classes an expert's statement that the facts are unclear as a request for deferral.",
+   "decision": "fixed",
+   "reason": "Added 'raises a factual question / no procedural request' and multiple codes.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-009",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3; PDF pp. 151–156",
+   "summary": "A note of majority is treated as proof of disagreement in c1 and the model.",
+   "decision": "fixed",
+   "reason": "Vote formula recorded literally; who opposed unknown.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-010",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4; PDF pp. 158–163",
+   "summary": "The instructions to revise the fixed record when one genre does not fit create a comparability problem: the final model says a new field was added, but there is no method for migrating older entries or tracking the record schema version.",
+   "decision": "fixed",
+   "reason": "Versioned schema with migration and cross-version self-check.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-011",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1; PDF pp. 165–170",
+   "summary": "The source taxonomy permits 'common knowledge' as a fact's source.",
+   "decision": "fixed",
+   "reason": "Common knowledge removed as an issuer premise.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-012",
+   "severity": "high",
+   "location": "Module 6, lesson 6.3; PDF pp. 178–185",
+   "summary": "The IIFA dispensation resolution is treated as a single list of conditions for taking dispensations and combining schools.",
+   "decision": "fixed",
+   "reason": "Resolution 70 clauses 1 to 6 mapped from the Arabic page, including judicial ruling and prior action.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-013",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4; PDF pp. 188–192",
+   "summary": "The three tests for the first premise an objector would challenge collapse logical dependence, degree of dispute and evidential weakness into a single result.",
+   "decision": "fixed",
+   "reason": "Dependence, dispute and support scored separately.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-014",
+   "severity": "high",
+   "location": "Module 7, lesson 7.1; PDF pp. 194–199",
+   "summary": "The worked example specifically says the Jeddah resuscitation resolution's preamble refers to physicians and the Kuwait seminar.",
+   "decision": "fixed",
+   "reason": "Seminar reference removed from the preamble claim; quoted preamble content only.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-015",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3; PDF pp. 208, 211–213",
+   "summary": "The autograft paraphrase ends at restoring function or appearance.",
+   "decision": "fixed",
+   "reason": "Autograft purposes stated as in clause 1.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-016",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3; PDF pp. 208, 211–213",
+   "summary": "The regenerative-tissue entry gives donor capacity, consent and absence of serious harm as the full set of conditions.",
+   "decision": "fixed",
+   "reason": "Competence and other-conditions cross-reference kept; removed-part category added.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-017",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3; PDF pp. 208",
+   "summary": "The lesson calls loss of a 'serious' function the criterion of prohibition and describes payment/reward as treated 'with caution'.",
+   "decision": "fixed",
+   "reason": "Complete versus partial loss; expenses and gift left under study.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-018",
+   "severity": "high",
+   "location": "Module 7, lesson 7.4; PDF pp. 214–220",
+   "summary": "The lesson describes Padela, Arozullah and Moosa's 2013 article as primarily examining the Jeddah and Mecca councils with the Kuwait seminar.",
+   "decision": "fixed",
+   "reason": "Focal verdicts stated as the OIC academy and IOMS.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-019",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4; PDF pp. 216, 219–220",
+   "summary": "c3 says only dating the document stays within analysis.",
+   "decision": "fixed",
+   "reason": "Narrow methodological observation allowed; verdicts excluded.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-020",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1; PDF pp. 222–227",
+   "summary": "The three operative clauses of IIFA 40–41 are taught without the two appended recommendations, even though module 5 requires recording recommendations separately.",
+   "decision": "fixed",
+   "reason": "Both recommendations added and recorded apart.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-021",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1; PDF pp. 222–227",
+   "summary": "The third clause explicitly cites a prophetic report on selling what one does not possess, but the teaching treats the concern as an abstract rationale and does not identify the report.",
+   "decision": "fixed",
+   "reason": "Cited prohibition recorded with Abu Dawud 3503 and al-Tirmidhi 1232 and al-Tirmidhi's grading.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-022",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3; PDF pp. 264–265, 268–269",
+   "summary": "Persistent evening twilight is said to mean both isha and fajr cannot be marked.",
+   "decision": "fixed",
+   "reason": "Each twilight sign treated separately by latitude, date and criterion.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-023",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4; PDF pp. 270–276",
+   "summary": "The lesson's first taxonomy has fact, reading and method, whereas the main course matrix has fact, characterisation, evidence and method.",
+   "decision": "fixed",
+   "reason": "Crosswalk from 'reading' to the matrix with a worked entry.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-024",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1; PDF pp. 278, 281–283",
+   "summary": "The absent-party clause is repeatedly paraphrased as the contract being concluded once the offer reaches the offeree and the offeree accepts.",
+   "decision": "fixed",
+   "reason": "Both communications stated in text, q4, model and summary.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-025",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1; PDF pp. 278–279, 281–283",
+   "summary": "Clause 3 binds an offeror who specifies a time period.",
+   "decision": "fixed",
+   "reason": "Only the fixed-period rule reported.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-026",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1; PDF pp. 279–280",
+   "summary": "The explanation says the modern means cannot themselves satisfy the requirements of the excepted contracts; this general impossibility is not the wording of clause 4. The decision excludes these contracts from its preceding rules for their specific requirements, rather than deciding every possible technology-based method of satisfying those requirements.",
+   "decision": "fixed",
+   "reason": "Exclusions reported without the impossibility claim; email and video left as a question.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-027",
+   "severity": "high",
+   "location": "Module 10, lesson 10.2; PDF pp. 285–291",
+   "summary": "The course says paper-money zakat is valued by gold or silver without explaining which threshold the Mecca council actually specifies.",
+   "decision": "fixed",
+   "reason": "Lower-threshold and aggregation detail could not be confirmed on an opened page; the unsupported 'valued by gold or silver' wording removed and the question marked to be read in the full MWL text. Partial.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-028",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2; PDF pp. 284–291",
+   "summary": "The alternatives section says treating paper money as merchandise would mean 'no riba applies'.",
+   "decision": "fixed",
+   "reason": "Broad 'no riba applies' replaced; named proponent to be checked in the papers (partial).",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-029",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3; PDF pp. 293–298",
+   "summary": "The lesson defines silence as a body not having taken up a question and therefore having no position.",
+   "decision": "fixed",
+   "reason": "Four situations of absence and deferral distinguished.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-030",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4; PDF pp. 300–305",
+   "summary": "The characterisation check treats describing something as a sale in one clause and a loan in another as an example of inconsistency.",
+   "decision": "fixed",
+   "reason": "Same thing, stage and condition required before calling a contradiction.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-031",
+   "severity": "high",
+   "location": "Module 11, lesson 11.1; PDF pp. 307–312",
+   "summary": "The running matrix and c3 claim that only the Jeddah decision addresses cooperative insurance, and q5 repeats this asymmetric treatment.",
+   "decision": "fixed",
+   "reason": "Matrix and c3 corrected: both councils accept cooperative insurance; grounds differ in formulation.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-032",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3; PDF pp. 322–327",
+   "summary": "The tracing instruction says if no principle is named, identify the principle from the wording, and the insurance example says both sides appeal 'in effect' to al-Qarafi's distinction.",
+   "decision": "fixed",
+   "reason": "Four link labels added; al-Qarafi marked as analytical parallel.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-033",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4; PDF pp. 329–334",
+   "summary": "The recognition test asks learners to imagine a council member accepting their summary.",
+   "decision": "fixed",
+   "reason": "Recognition a heuristic only; claim-to-clause mapping and unstated-premise self-check.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-034",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; PDF pp. 335–341",
+   "summary": "The audit checks the wording of quotations 'within the course's limit' but neither this lesson nor the visible course specification gives a numerical or source-specific quotation limit.",
+   "decision": "fixed",
+   "reason": "40-word quotation limit, translation and paraphrase rules and a Qur'an reference check added.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-035",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3; PDF pp. 350–355",
+   "summary": "The selection-criteria example claims coverage of 'all resolutions of the two international academies on the question', while the limits say other or later documents may exist.",
+   "decision": "fixed",
+   "reason": "Completeness limited to documented search of named collections.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  },
+  {
+   "id": "FSP512-R2-036",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4; PDF pp. 357–362",
+   "summary": "The closing inventory states that all completers have been equipped to carry out high-level tasks, even when the practice may be repeated, ungraded and without proof of individual performance.",
+   "decision": "fixed",
+   "reason": "Framed as practised skills with self-evidence; tahqiq al-manat defined from al-Amidi as quoted in a study.",
+   "commit": "f9e64d8ba8098b8fd29a3594a2cbfd1682176dec"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "02-03",
+   "02-04",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-03",
+   "05-02",
+   "05-03",
+   "06-01",
+   "06-04",
+   "07-01",
+   "07-03",
+   "07-04",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "12-01",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
