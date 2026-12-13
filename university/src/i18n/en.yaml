@@ -8,7 +8,7 @@ site:
   skip: Skip to the content
   draft: "Preview. These courses are drafts written with AI and have not yet been reviewed by qualified scholars. The programme grants no degree, credit or licence."
   draftMore: What this means
-  released: "Written with AI. A course released after AI review was reviewed by an AI model (ChatGPT) and revised by the AI named on its page, not by a scholar or any other person. Not accredited: the programme grants no degree, credit or licence."
+  released: "Written with AI. No released course has been reviewed by a scholar or any other person. Most were reviewed by an AI model (ChatGPT) and revised by AI; some were released without that review, and their pages say so. Not accredited: the programme grants no degree, credit or licence."
   nodegree: This is an open-learning programme. It grants no degree, academic credit, ijaza or licence.
   museum: Back to the museum
 nav:
@@ -76,7 +76,7 @@ level:
   create: Create
 home:
   h1: Five years of Islamic studies. Open to everyone.
-  lede: "Sixty courses in order, from the alphabet to original research, planned so that every lesson holds its sources, its practice and its review on this site. Lessons are written with AI; a released course has been reviewed by an AI model, not by a scholar. Free. No account. At your own pace."
+  lede: "Sixty courses in order, from the alphabet to original research, planned so that every lesson holds its sources, its practice and its review on this site. Lessons are written with AI; no released course has been reviewed by a scholar, and each course page says whether an AI model reviewed it. Free. No account. At your own pace."
   start: Start with lesson one
   resume: Continue where you stopped
   map: Open the explorer
@@ -90,7 +90,7 @@ home:
   covTitle: "Written so far"
   covLessons: "Lessons written: {n} of {m}"
   covSpecs: "Courses with a full specification: {n} of {m}"
-  covNote: "A course is released after its English text has been reviewed by an AI model and revised by AI. No lesson has been reviewed by a qualified scholar."
+  covNote: "Most released courses had their English text reviewed by an AI model and revised by AI; some were released without that review. No lesson has been reviewed by a qualified scholar."
   yoursTitle: Your study
   yoursEmpty: "You have not started yet. Your progress is kept on this device only; nothing is sent anywhere."
   yoursDue: cards to review today
@@ -126,7 +126,7 @@ home:
   honestTitle: What this is, and what it is not
   honest1: "A complete course of study that you can follow alone, in order or as you choose."
   honest2: "Mainstream Sunni in its centre, and accurate and fair about every other tradition."
-  honest3: "Written with AI and reviewed by an AI model before release. No qualified scholar has reviewed them, and each page says so."
+  honest3: "Written with AI. Most courses were reviewed by an AI model before release, some were not. No qualified scholar has reviewed them, and each page says which."
   honest4: "Not a university, not a degree, not a fatwa service, and not a replacement for a teacher."
 prog:
   title: The programme
@@ -221,6 +221,7 @@ course:
   status: Status
   statusDraft: "Draft written with AI ({by}). Awaiting review by qualified scholars: {needs}."
   statusReleased: "Written with AI ({by}). The English text was reviewed by an AI model (ChatGPT) on {ai}, revised by {reviser} and released on {date} without human review. No scholar has reviewed it."
+  statusReleasedUnreviewed: "Written with AI ({by}). Released on {date} by the founder's decision without any review: neither a second AI model nor a scholar or any other person has reviewed it."
   path: Where this course sits
   start: Start the course
   continue: Continue
@@ -268,6 +269,7 @@ lesson:
   machine: "This translation was made by machine from the English lesson and no person has read it yet. The English lesson is the reference."
   draft: "Draft written with AI, not yet reviewed by a qualified scholar."
   released: "Written with AI. The English text was reviewed by an AI model (ChatGPT) on {ai}, revised by {reviser} and released on {date} without human review; no scholar has reviewed it."
+  releasedUnreviewed: "Written with AI and released on {date} by the founder's decision without any review: neither a second AI model nor a scholar or any other person has reviewed it."
   time: "{n} min"
   pendingTitle: This lesson is being written
   pendingBody: "Its objectives are below. The full lesson will appear here when it has passed its checks."

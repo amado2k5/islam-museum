@@ -35,6 +35,16 @@ describe("review state", () => {
     expect(errs({ ...released, revised_by: "Claude" }).join()).toMatch(/revised_by/);
     expect(errs(released, "XYZ101").join()).toMatch(/reviews\/XYZ101/);
   });
+  it("accepts a founder release without the AI review only when it says so and claims no review", () => {
+    const bare = { status: "released", authored_by: "AI draft (Claude), 2026-12-01", ai_review: "none", released: "2026-12-13", released_by: "founder", human_review: "none", scope: "en" };
+    expect(errs(bare)).toEqual([]);
+    expect(errs({ ...bare, released_by: "Claude" }).join()).toMatch(/founder/);
+    expect(errs({ ...bare, revised_by: "Claude (AI)" }).join()).toMatch(/neither/);
+    const course = { code: "ABC101", spec: { review: bare }, hasSpec: true, lessons: [{ id: "01-01", written: true, parsed: { meta: { review: { status: "released" } } } }] };
+    const out = applyAiReleases({ courses: new Map([["ABC101", course]]) });
+    expect(out.problems).toEqual([]);
+    expect((course as any).aiRelease).toMatchObject({ ai_review: "none", released_by: "founder", human_review: "none" });
+  });
   it("releases a course whole: every English lesson or none", () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "rel-"));
     const fm = (s: string) => `---\ncourse: ABC101\nreview: { status: ${s}, authored_by: "x" }\n---\n`;
