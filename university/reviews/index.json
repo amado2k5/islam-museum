@@ -2100,6 +2100,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "THE201",
+   "released": "2026-12-13",
+   "release_status": "released",
+   "log": "reviews/THE201/review-log.json",
+   "review_file": "reviews/THE201/chatgpt-review-2026-12-13.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 41,
+     "medium": 80,
+     "low": 3
+    },
+    "total": 124,
+    "by_decision": {
+     "fixed": 124,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
