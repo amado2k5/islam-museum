@@ -2,7 +2,7 @@
  "course": "BRG001",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 206,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T13:34:20Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (77 findings): ChatGPT extracted the complete 206-page PDF; the specification and lessons 1.1-5.3 were read closely and the rest selectively. Round 2 (27 findings, ids BRG001-R2-*): a deeper pass at our request; lessons 5.4-8.4 read fully. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (publisher contents PDFs, ar.wikisource for the Jazariyya, Wiktionary); unverified references were left out.",
-  "review_file": "reviews/BRG001/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/BRG001/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/BRG001/chatgpt-review-2026-12-10-round2.md"
+   "reviews/BRG001/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1001,7 +1001,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",

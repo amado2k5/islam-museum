@@ -49,13 +49,13 @@ modules:
     summary: { en: "Grammar is an argued science with a history. You survey the tradition from Sibawayh's Book through the Basran and Kufan schools to Ibn Malik, Ibn Hisham and the glossators, and learn its genres of base text, commentary and gloss. You study the grammarians' evidence as al-Suyuti sets it out: transmitted usage, analogy, consensus and the presumption of continuity. You read one question from Ibn al-Anbari's book on the disagreements of the two schools, and begin the craft of working with evidence verses." }
     outcomes: [ASP410.O1, ASP410.O2, ASP410.O7]
     practice_minutes: 60
-    practice: { en: "Draw a timeline of twelve grammarians with one work each; summarise one question of the Insaf as positions, evidence and verdict; find the point of evidence in five verses quoted by Ibn 'Aqil and parse each verse fully." }
+    practice: { en: "Draw a timeline of twelve grammarians with one work each; summarise one question of the Insaf as positions, evidence and verdict; find the point of evidence in five verses quoted by Ibn 'Aqil and parse the quoted half of each fully." }
     primary_source: { en: "Abu al-Barakat Ibn al-Anbari, al-Insaf fi masa'il al-khilaf, one question: read in Arabic, setting out the Kufan position, the Basran position, the evidence of each and the author's reply." }
     lessons:
       - { n: 1, kind: lesson, minutes: 75, title: { en: "From Sibawayh to the commentators", ar: "من سيبويه إلى الشُّرّاح" }, objectives: ["Name ten grammarians with their death dates and chief works", "Distinguish a base text, a commentary and a gloss", "Place the Alfiyya and Mughni al-labib in the tradition"] }
       - { n: 2, kind: lesson, minutes: 75, title: { en: "The grammarians' evidence", ar: "أدلة النحو" }, objectives: ["Define transmitted usage, analogy, consensus and presumption of continuity as al-Suyuti presents them", "State whose speech the grammarians accept as evidence and up to what period", "Explain the debate over citing hadith as grammatical evidence, naming Ibn Malik and his critics"] }
       - { n: 3, kind: reading, minutes: 75, title: { en: "A question from the Insaf", ar: "مسألة من كتاب الإنصاف" }, objectives: ["Read one question in Arabic", "State the Basran and Kufan positions and the evidence of each", "State the author's verdict and his reply to the other side"] }
-      - { n: 4, kind: workshop, minutes: 75, title: { en: "Working with evidence verses", ar: "التعامل مع الشواهد الشعرية" }, objectives: ["Identify the point of evidence in five verses quoted by Ibn 'Aqil", "Parse each of the five verses fully", "Look up one verse in Khizanat al-adab and report what is disputed about it"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Working with evidence verses", ar: "التعامل مع الشواهد الشعرية" }, objectives: ["Identify the point of evidence in five verses quoted by Ibn 'Aqil", "Parse the quoted half of each of the five verses fully", "Look up one verse in Khizanat al-adab and report what is disputed about it"] }
   - n: 2
     title: { en: "Reading the Alfiyya with its commentaries", ar: "قراءة الألفية بشروحها" }
     summary: { en: "The Alfiyya packs a rule and its conditions into a line of verse, and each commentary unpacks it differently. You study the poem's plan and its source in the author's longer poem, then read one passage, on beginning a sentence with an indefinite noun, in three commentaries at once. Ibn Malik's lines give a handful of cases; Ibn 'Aqil lists two dozen; Ibn Hisham reduces them to a principle. You learn how a gloss such as al-Sabban's works, and you parse the lines themselves." }
@@ -178,9 +178,9 @@ modules:
     summary: { en: "The later parts of the Mughni teach judgment. The fifth lists the ways a parser goes wrong, and the first of them is to follow what the craft seems to require while neglecting the meaning. The eighth gives general rules under which countless particular cases fall, such as giving a thing the ruling of what resembles it or stands beside it. You read these, then give a full parsing of an unseen passage, and review the course." }
     outcomes: [ASP410.O6, ASP410.O8, ASP410.O9]
     practice_minutes: 60
-    practice: { en: "Summarise five of the ten ways of error with one of Ibn Hisham's examples each; state four general rules with an example of each; retrieve from memory the plan of the Alfiyya and of the Mughni and the rulings of ten chapters." }
+    practice: { en: "Summarise five of the ten ways of error with one example each, Ibn Hisham's own where you have read it in the edition; state four general rules with an example of each; retrieve from memory the plan of the Alfiyya and of the Mughni and the rulings of ten chapters." }
     lessons:
-      - { n: 1, kind: reading, minutes: 75, title: { en: "How the parser goes wrong", ar: "الجهات التي يدخل منها الاعتراض على المعرب" }, objectives: ["Read the first of the ten ways of error in Arabic", "State his rule that the parser must first understand the meaning", "Explain three of his examples of parsing that follows form and spoils sense"] }
+      - { n: 1, kind: reading, minutes: 75, title: { en: "How the parser goes wrong", ar: "الجهات التي يدخل منها الاعتراض على المعرب" }, objectives: ["Read the first of the ten ways of error in Arabic", "State his rule that the parser must first understand the meaning", "Explain three examples of parsing that follows form and spoils sense, and compare them with his own cases in the edition"] }
       - { n: 2, kind: lesson, minutes: 75, title: { en: "The general rules of the eighth part", ar: "القواعد الكلية في الباب الثامن" }, objectives: ["State four of the general rules of the eighth part", "Explain giving a thing the ruling of what resembles it or neighbours it, with an example of each", "Explain implication and predominance as general rules"] }
       - { n: 3, kind: project, minutes: 75, title: { en: "A full parsing of an unseen passage", ar: "إعراب تام لنص غير مدروس" }, objectives: ["Parse every word and sentence of a passage of about eighty words", "Give the rule and a reference for each difficult decision", "Report one disputed construction with both parsings attributed"] }
       - { n: 4, kind: review, minutes: 75, title: { en: "Review, and rhetoric next", ar: "المراجعة ثم البلاغة" }, objectives: ["Recall the plan of the Alfiyya and of the Mughni without notes", "Retrieve the rulings of ten chapters from memory", "Explain how the chapters on sentences and particles prepare the rhetoric of ASP510"] }
@@ -238,7 +238,7 @@ terms:
   - { term: mamnu' min al-sarf, ar: الممنوع من الصرف, gloss: { en: "A noun barred from full declension, a diptote." } }
   - { term: mizan sarfi, ar: الميزان الصرفي, gloss: { en: "The morphological scale on which words are weighed." } }
   - { term: tasghir, ar: التصغير, gloss: { en: "The diminutive form of a noun." } }
-  - { term: nasab, ar: النسب, gloss: { en: "The relative adjective formed with a doubled ya'." } }
+  - { term: nasab, ar: النسب, gloss: { en: "The relative adjective (nisba) formed with a doubled ya'; al-nasab is the name of the grammar books' chapter on it, and is not to be confused with nasab meaning lineage." } }
   - { term: i'lal, ar: الإعلال, gloss: { en: "Change of a weak letter by conversion, transfer or deletion." } }
   - { term: idgham, ar: الإدغام, gloss: { en: "Assimilation of one letter into the next." } }
   - { term: tadmin, ar: التضمين, gloss: { en: "Implication: giving a word the sense and ruling of another." } }
@@ -252,7 +252,7 @@ assessment:
   authentic:
     title: { en: "A justified parsing and grammatical commentary of an unseen passage" }
     minutes: 300
-    brief: { en: "Choose one passage from the course bank of unseen texts: about one hundred and twenty words of classical Arabic, part prose and part verse, printed without vowels. Vowel it fully. Parse every word, and state for every sentence whether it has a place in the parsing and which. Name the kind of each particle studied in the course in Ibn Hisham's terms, and give the attachment of every adverb and prepositional phrase. Analyse the form of six marked words on the morphological scale. Then choose three difficult constructions and write a commentary on each: the rule and its conditions, a reference to the relevant lines of the Alfiyya with a commentary or to the Mughni, and, where the grammarians differ, each parsing attributed to its holders with their reasons and your reasoned preference by their own criteria. Close with a short note on what your parsing shows about the meaning of the passage." }
+    brief: { en: "Choose a passage you have not studied in the course: about one hundred and twenty words of classical Arabic, part prose and part verse, from a work you can cite by edition and page (for example a page of one of the public-domain readings, with an evidence verse it quotes), and copy it without vowels. The course does not yet supply a bank of unseen texts, so the choice is yours; the eighty-word composed passage of lesson 12.3 is practice for this task, not the task itself. Vowel it fully. Parse every word, and state for every sentence whether it has a place in the parsing and which. Name the kind of each particle studied in the course in Ibn Hisham's terms, and give the attachment of every adverb and prepositional phrase. Analyse the form of six marked words on the morphological scale. Then choose three difficult constructions and write a commentary on each: the rule and its conditions, a reference to the relevant lines of the Alfiyya with a commentary or to the Mughni, and, where the grammarians differ, each parsing attributed to its holders with their reasons and your reasoned preference by their own criteria. Close with a short note on what your parsing shows about the meaning of the passage. Mark your own work against the rubric below, criterion by criterion, and check every rule you state against the lesson that taught it." }
     rubric:
       - { criterion: "Accuracy of vowelling and parsing", levels: ["Many errors in endings and functions", "Common constructions are right; advanced ones are missed", "Every word is correctly vowelled and parsed, with few slips", "The parsing is complete and exact, including sentences, attachments and estimated words"] }
       - { criterion: "Justification from the sources", levels: ["Decisions are given without rules", "Rules are stated loosely without reference", "Each difficult decision has its rule, conditions and a reference", "References are precise, and the commentary shows how the commentators state the rule differently"] }
@@ -279,8 +279,22 @@ scope_notes:
     modern usage. The grammarians' examples from the Qur'an are cited by reference only, and the course does not
     interpret verses or judge between canonical readings. Rhetoric is left to ASP510 and metre to ASP511. The
     Basran and Kufan positions are reported with their evidence; the preferences of Ibn Malik and Ibn Hisham are
-    reported as theirs.
+    reported as theirs. The 80 hours are estimated, untimed study time: 48 lessons of 75 minutes (60 hours), 12
+    module practice sets of 60 minutes (12 hours), the authentic task (5 hours) and the final assessment (3 hours).
+    Several primary readings are marked for library access; where a lesson's reading cannot be reached, the
+    public-domain readings and the free online text of Ibn 'Aqil's commentary
+    (https://alnahwalkafi.com/mutun/ibn_aqil/) serve instead, and a lesson that gives only a paraphrase says so.
+    Sources are cited by work and chapter, not by page, unless a lesson gives more; where a lesson reports a view
+    it has not verified at a page, it says so, and the learner is asked to check it in the edition. Terms: 'subject'
+    renders mubtada', 'agent' renders fa'il as a grammatical role (not necessarily a doer), and 'deputy of the agent'
+    renders na'ib al-fa'il; nominative, accusative and genitive are cases of nouns, and indicative, subjunctive and
+    jussive are moods of verbs (where an earlier lesson calls a present verb 'nominative', read 'indicative').
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/ASP410/review-log.json"
