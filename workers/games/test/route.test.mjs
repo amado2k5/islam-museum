@@ -119,3 +119,12 @@ test("only the title fonts are shared across origins, and only with the museum's
   assert.deepEqual(crossOrigin("media/music/a.m4a", "https://islam.museum"), {});
   assert.equal(contentType("media/models/fonts/granada-latin.woff2"), "font/woff2");
 });
+
+test("host crawler files + IndexNow key serve only when robots allowed", async () => {
+  const { hostFile, INDEXNOW_KEY } = await import("../src/route.js");
+  assert.equal(hostFile("/robots.txt", { ROBOTS: "disallow" }), null);
+  assert.match(hostFile("/robots.txt", { ROBOTS: "allow" }).body, /Allow: \//);
+  assert.match(hostFile("/sitemap.xml", { ROBOTS: "allow" }).body, /<urlset/);
+  assert.match(hostFile("/llms.txt", { ROBOTS: "allow" }).body, /Crawlers/);
+  assert.equal(hostFile(`/${INDEXNOW_KEY}.txt`, { ROBOTS: "allow" }).body.trim(), INDEXNOW_KEY);
+});

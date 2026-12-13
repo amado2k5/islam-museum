@@ -98,3 +98,19 @@ jobs:
       build_run_id: ${{ inputs.build_run_id }}
       allow_preview: ${{ inputs.allow_preview }}
     secrets: inherit
+
+  # After a production release only: ping IndexNow (Bing/Yandex/...) with this host's sitemap URLs.
+  # Never on check/rollback/preview; repo variable INDEXNOW=off skips it. See docs/indexnow.md.
+  notify-indexnow:
+    name: Notify IndexNow (university.islam.museum)
+    needs: [production]
+    if: ${{ !cancelled() && needs.production.result == 'success' && inputs.action == 'release' && inputs.allow_preview != true && vars.INDEXNOW != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Submit university.islam.museum URLs to IndexNow
+        run: node scripts/indexnow.mjs --host university.islam.museum
