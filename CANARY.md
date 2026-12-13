@@ -13,6 +13,11 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.5.1 — 2026-12-13
+
+### Fixed
+- The 3D tour's shahada stop now cites the same twelve sources as the shahada record itself, including the four added when its becoming-Muslim section was written, so the tour and the record agree again.
+
 ## v3.5.0 — 2026-12-10
 
 ### Changed
