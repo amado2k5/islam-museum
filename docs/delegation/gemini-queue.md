@@ -654,3 +654,4 @@ GEMINI: Monzer Kahf — is there a defined source stating his Sunni affiliation 
 GEMINI: Ahmad Kutty, Muzammil H. Siddiqi, Mustafa Umar — find a defined source that states each one's Sunni affiliation or madhhab outright; the cards rest on training at Sunni institutions.
 GEMINI: Kifah Mustapha and Faysal Mawlawi — independent, dated biography of each, with scholarly training and Sunni affiliation. Their answers are held until the founder rules.
 GEMINI: newmuslimacademy.org — who owns or runs the Academy, its legal status and country, and any stated school or leaning? The card states only what its public pages say.
+GEMINI: Muhammad ibn Salih al-Uthaymin and Muhammad Salih al-Munajjid, first used as answerers in this index: find a defined source other than Wikipedia that states each one's Sunni affiliation. The card rests on the Wikipedia infobox.
