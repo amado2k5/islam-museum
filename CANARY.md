@@ -19,6 +19,10 @@ open a new block on top with the new version and today's date.
 - Crawlers are now allowed everywhere on islam.museum hosts: Open Islamic Education preview builds (draft labels kept), games and the main site, production and UAT alike, serve robots Allow with no noindex header; only an explicit ROBOTS=disallow setting closes a host.
 
 ### Added
+- The fatwa index gains twenty-five more AboutIslam questions on money, work and family, each with who answered, the page date and a link and no answer text. 9 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains twenty-five more AboutIslam questions on pilgrimage, sacrifice and food, each with who answered, the page date and a link and no answer text. 2 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains twenty-five more AboutIslam questions on fasting, zakat and worship, each with who answered, the page date and a link and no answer text.
+- The fatwa index gains twenty-five more AboutIslam questions on prayer, purity and supplication, each with who answered, the page date and a link and no answer text. One of them is on a contested subject and is marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains twenty-four more AboutIslam questions on money, family, inheritance and funerals, each with who answered, the page date and a link and no answer text.
 - The fatwa index gains twenty-five more AboutIslam questions, mostly on zakat and the pilgrimage, each with who answered, the page date and a link and no answer text.
 - The fatwa index gains twenty-five more AboutIslam questions, mostly on fasting and food, each with who answered, the page date and a link and no answer text.
