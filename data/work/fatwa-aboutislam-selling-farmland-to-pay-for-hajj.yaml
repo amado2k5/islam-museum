@@ -1,0 +1,27 @@
+id: work/fatwa-aboutislam-selling-farmland-to-pay-for-hajj
+class: work
+kind: fatwa
+label: { ar: "بيع الأرض لنفقة الحج", en: "Selling land to pay for Hajj", ur: "حج کے خرچ کے لیے زمین بیچنا", fr: "Vendre une terre pour financer le hajj", es: "Vender tierras para costear el hach", tr: "Hac masrafı için arazi satmak", id: "Menjual tanah untuk biaya haji" }
+summary:
+  ar: "سؤال عن وجوب بيع الأرض التي لا مورد لصاحبها غيرها ليحج، أجابت عنه دائرة الإفتاء العام الأردنية، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 6 أغسطس 2019."
+  en: "A question about whether someone whose only means is a plot of land must sell it to perform Hajj, answered by Jordan's General Iftaa Department and published in AboutIslam's Ask the Scholar section. The page is dated 6 August 2019."
+  ur: "جس کا واحد ذریعہ زمین ہو اس پر حج کے لیے اسے بیچنے کے لازم ہونے کے بارے میں سوال، جس کا جواب اردن کے جنرل افتاء ڈیپارٹمنٹ نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 6 اگست 2019 ہے۔"
+  fr: "Une question sur l'obligation pour celui qui n'a d'autre ressource que sa terre de la vendre afin de faire le hajj, à laquelle a répondu le Département général de l'iftaa de Jordanie, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 6 août 2019."
+  es: "Una pregunta sobre si quien no tiene más recurso que sus tierras debe venderlas para peregrinar, respondida por el Departamento General de Iftaa de Jordania y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 6 de agosto de 2019."
+  tr: "Konu: tek geçim kaynağı arazisi olan kişinin hac için onu satmak zorunda olup olmadığı. Soruyu cevaplayan: Ürdün Genel Fetva Dairesi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 6 Ağustos 2019."
+  id: "Pertanyaan tentang apakah orang yang hanya punya sebidang tanah wajib menjualnya untuk berhaji, dijawab oleh Departemen Fatwa Umum Yordania dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 6 Agustus 2019."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/hajj/selling-land-cover-hajj-expenses-permissible/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/hajj, sources: [source/aboutislam] }
+  - { type: about, target: concept/wujub-al-hajj-fawran-aw-tarakhi, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Jordan's General Iftaa Department; page date as shown 6 August 2019; page metadata datePublished 2019-08-06 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-15
+status: { review: published, completeness: 1 }

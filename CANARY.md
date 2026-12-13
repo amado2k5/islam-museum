@@ -15,6 +15,12 @@ open a new block on top with the new version and today's date.
 
 ## v3.5.1 — 2026-12-13
 
+### Added
+- The fatwa index gains 25 more AboutIslam questions on belief, the Qur'an, the Prophet and knowledge, each with who answered, the page date and a link and no answer text. 12 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains 25 more AboutIslam questions on work, family, society and daily conduct, each with who answered, the page date and a link and no answer text. 15 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains 25 more AboutIslam questions on pilgrimage, fasting, sacrifice and prayer, each with who answered, the page date and a link and no answer text. 4 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains 25 more AboutIslam questions on prayer and ablution, each with who answered, the page date and a link and no answer text. 3 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+
 ### Fixed
 - The 3D tour's shahada stop now cites the same twelve sources as the shahada record itself, including the four added when its becoming-Muslim section was written, so the tour and the record agree again.
 
