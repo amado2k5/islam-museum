@@ -1,11 +1,21 @@
 ---
-id: concept/qaswat-al-qalb-wa-amradih
-lang: ar
-source_lang: ar
+id: "concept/qaswat-al-qalb-wa-amradih"
+lang: "ar"
+source_lang: "ar"
 translators: []
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-7", "source": "sources cited in the text; see the data record"}
 ---
 ## موجز
 يقول الشيخ عمر عبد الكافي إنه لا عقوبة للعبد أعظم من قسوة القلب والبعد عن الله. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:08:00} ويذكر أن القلب يتضرر بأربعة أشياء إذا زادت عن حدها، وأن القلب يُحيا بالذكر ويُسقى بالتفكر. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:14:30}
+
+## في القرآن
+يصف القرآن قلوبًا قست حتى صارت كالحجارة أو أشد: [[passage/quran-2-74|البقرة 74]]، ويتوعد القاسية قلوبهم من ذكر الله في [[passage/quran-39-22|الزمر 22]]، ويعاتب المؤمنين في [[passage/quran-57-16|الحديد 16]] على أن لا تخشع قلوبهم لذكر الله، ويحذرهم من قسوة من طال عليهم الأمد. {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8464}
+
+## في الحديث
+في حديث النعمان بن بشير أن في الجسد مضغة إذا صلحت صلح الجسد كله، وهي القلب. {cite:sahih-al-bukhari 52} وفي حديث أبي هريرة أن العبد إذا أخطأ خطيئة نُكتت في قلبه نكتة سوداء، فإن تاب صُقل، وإن عاد زيد فيها، وأنه الران المذكور في [[passage/quran-83-14|المطففين 14]]. {cite:jami-al-tirmidhi 3334} {cite:sunan-ibn-majah 4244} وفي حديث ابن عمر النهي عن كثرة الكلام بغير ذكر الله لأنها قسوة للقلب، وقال الترمذي فيه: حسن غريب. {cite:jami-al-tirmidhi 2411} وكان النبي يكثر الدعاء بأن يثبّت مقلب القلوب قلبه على دينه. {cite:jami-al-tirmidhi 2140}
+
+## مقال في AboutIslam
+تعدّد كاتبة باسم تبسّم، في مقال على AboutIslam، ستة أسباب لقسوة القلب: الذنوب، وكثرة المزاح والضحك، وكثرة الكلام بغير ذكر الله، وكثرة الأكل، والانشغال بالدنيا، وترك السنن. {cite:aboutislam-harden-tabassum}
 
 ## أسباب قسوة القلب: الأكل والنوم والكلام والمخالطة
 يقول الشيخ إن القلب يتضرر بأربعة أشياء: زيادة الأكل، وزيادة النوم، وزيادة الكلام، وزيادة مخالطة الناس. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30}

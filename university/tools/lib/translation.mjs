@@ -139,8 +139,13 @@ function clozeWalk(x, tr, inline, all = false) {
   const newBank = bank ? bank.map((b) => (isAr(b) ? b : plain(tr(mdToRuns(b), "text")).trim())) : null;
   const notes = [];
   const fix = (ans) => ans.replace(/[{}|]/g, "").replace(/[\s.,;:!?؟،]+$/, "").trim();
-  const sent = [...whole.matchAll(/\{\{([^}]+)\}\}/g)].map((m) => m[1]).filter((g) => !isAr(g));
-  let k = 0;
+  // Gaps are told apart by position, not by script: into Arabic or Urdu every translated answer is Arabic script too
+  // (12 December 2026: the filter by script threw the whole form away for every Arabic and Urdu cloze).
+  const order = parts.filter((p) => p.startsWith("{{")).map((p) => (isAr(altsOf(p)[0]) ? "keep" : "send"));
+  const found = [...whole.matchAll(/\{\{([^}]+)\}\}/g)];
+  const sent = found.length === order.length ? found.filter((_, n) => order[n] === "send") : [];
+  let k = 0, g0 = 0;
+  const chosen = new Map(); // English answer -> its rendering, so a repeated gap reads the same
   const gapText = (ans, alts) => {
     const keepAlts = alts.slice(1).filter((a) => isArabicText(a) || ans === alts[0]);
     return `{{${[ans, ...keepAlts.filter((a) => a !== ans)].join("|")}}}`;
@@ -148,9 +153,10 @@ function clozeWalk(x, tr, inline, all = false) {
   let outText;
   if (sent.length === sendGaps.length || all) {
     outText = whole.replace(/\{\{([^}]+)\}\}/g, (m0, g) => {
-      if (isAr(g)) return m0;
+      if (all ? isAr(g) : order[g0++] === "keep") return m0;
       const alts = sendGaps[k++] || [g];
-      const ans = fix(g);
+      const ans = chosen.get(alts[0]) ?? fix(g);
+      chosen.set(alts[0], ans);
       if (newBank) { const j = bank.indexOf(alts[0]); if (j >= 0) newBank[j] = ans; }
       return gapText(ans, alts);
     });
@@ -161,7 +167,8 @@ function clozeWalk(x, tr, inline, all = false) {
       if (cut[n] !== null) return cut[n];
       const alts = altsOf(p);
       const own = cutAns[c++];
-      const ans = fix(own ?? newBank[bank.indexOf(alts[0])]);
+      const ans = chosen.get(alts[0]) ?? fix(own ?? newBank[bank.indexOf(alts[0])]);
+      chosen.set(alts[0], ans);
       return gapText(ans, alts);
     }).join("");
     notes.push(`~cloze ${x.id}: ${sendGaps.length - sent.length} underline(s) lost, used the cut form`);
@@ -299,6 +306,9 @@ const HONORIFICS_RAW = [
 const HONORIFICS = HONORIFICS_RAW.map((re) => new RegExp(re.source.replace(/ /g, "\\s+"), re.flags));
 /** Clean one translated file body: honorifics out, em dashes out, Arabic parentheticals isolated. */
 export function cleanTranslated(s) {
+  // Code spans are literal text: set them aside and put them back untouched.
+  const code = [];
+  s = s.replace(/`[^`\n]+`/g, (m) => `\u0000${code.push(m) - 1}\u0000`);
   // Direction marks first: Word puts them inside phrases, where they hide a formula from the patterns below.
   s = s.replace(/[⁦-⁩‎‏؜]/g, "");
   // Repeat until nothing changes: removing one formula can bring two halves of another together.
@@ -307,7 +317,7 @@ export function cleanTranslated(s) {
   s = s.replace(/(\S) {2,}/g, "$1 ").replace(/ +([,.;:!?،؛؟])(?=\s|$)/g, "$1");
   // Arabic parentheticals are wrapped in U+2066 ... U+2069 (AGENTS.md).
   s = s.replace(/\([^()\n]*[؀-ۿ][^()\n]*\)/g, (m) => "⁦" + m + "⁩");
-  return s;
+  return s.replace(/\u0000(\d+)\u0000/g, (m, i) => code[i]);
 }
 
 // ---------- frontmatter of a translation ----------
@@ -333,7 +343,9 @@ export function translatedFrontmatter(md, info) {
 // ---------- the checker ----------
 const SKEL = (runs, kind) => (kind === "cloze" ? [{ t: "§", u: false }, ...runs.filter((r) => r.u && hasLetters(r.t)).map(() => ({ t: "§", u: true }))] : [{ t: "§" }]);
 /** The lesson with every translatable stretch replaced by §: English and translation must give the same skeleton. */
-export function skeleton(raw) { return transform(raw, SKEL, { all: true }).md.replace(/^---\n[\s\S]*?\n---\n/, ""); }
+// Direction marks and Arabic punctuation are how a correct translation is written, not a change of structure.
+const samePunct = (s) => s.replace(/[\u2066-\u2069]/g, "").replace(/\u060C/g, ",").replace(/\u061B/g, ";").replace(/\u061F/g, "?");
+export function skeleton(raw) { return transform(samePunct(raw), SKEL, { all: true }).md.replace(/^---\n[\s\S]*?\n---\n/, ""); }
 function textsOf(raw) { const out = []; transform(raw, (runs) => { out.push(plain(runs)); return runs; }, { all: true }); return out; }
 
 /**
@@ -394,9 +406,9 @@ export function checkTranslation(enRaw, trRaw, lang, { forbidden, typedQuran, ch
       const g = (s) => (String(s).match(/\{\{[^}]+\}\}/g) || []).length;
       if (g(x.text) !== g(y.text)) E(`${at}: ${g(y.text)} gaps, the English has ${g(x.text)}`);
       if (Array.isArray(x.bank) && x.bank.length !== (y.bank || []).length) E(`${at}: the bank lost entries`);
-      if (Array.isArray(y.bank) && new Set(y.bank.map(String)).size !== y.bank.length) E(`${at}: two bank entries came back the same`);
+      if (Array.isArray(y.bank) && new Set(y.bank.map(String)).size < new Set((x.bank || []).map(String)).size) E(`${at}: two bank entries came back the same`);
     }
-    if (x.type === "match" && new Set((y.pairs || []).map((p) => String(p.left))).size !== (y.pairs || []).length) E(`${at}: two left sides came back the same`);
+    if (x.type === "match" && new Set((y.pairs || []).map((p) => String(p.left))).size < new Set((x.pairs || []).map((p) => String(p.left))).size) E(`${at}: two left sides came back the same`);
   });
   // Translated at all, and not much longer or shorter.
   const a = textsOf(enRaw), b = textsOf(trRaw);

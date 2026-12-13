@@ -130,6 +130,15 @@ function glossary(code, lang) {
   const fn = (s) => { let t = s; for (const [re, ar] of res) t = t.replace(re, ar); return t; };
   GLOSS.set(code, fn); return fn;
 }
+/** The course glossary and the books, as [english, arabic] pairs (for a model's prompt). */
+function glossaryPairs(code) {
+  const pairs = Object.entries(BOOKS_AR);
+  try {
+    const spec = parse(read(path.join(COURSES, code, "course.yaml")));
+    for (const t of spec.terms || []) if (t && t.ar && String(t.term).length >= 3 && !STOP.has(String(t.term).toLowerCase()) && /^[A-Za-z' -]+$/.test(String(t.term)) && /[؀-ۿ]/.test(String(t.ar))) pairs.push([String(t.term), String(t.ar).replace(/[()⁦-⁩]/g, "").trim()]);
+  } catch { /* no course file */ }
+  return pairs;
+}
 /** Word's habits in Arabic that these courses do not use: "school" as a teaching school instead of a madhhab, "course" as a cycle. */
 // "school" becomes «مذهب» only in the courses where a school is a madhhab (not in history, where a madrasa is a school);
 // "course" becomes «مقرر» except where «الدورة» is a cycle (menstrual, of the moon, of blood).
@@ -218,6 +227,31 @@ function build(args) {
 const DIGITS = (s) => s.replace(/[٠-٩]/g, (d) => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[۰-۹]/g, (d) => "۰۱۲۳۴۵۶۷۸۹".indexOf(d));
 /** A translated stretch that brings in a run of Qur'anic words or a forbidden term stays in English (the Qur'an is never typed, not even by a translator). */
 const unsafe = (s) => !!typedQuran(s) || forbidden(s).length > 0;
+/**
+ * One lesson rebuilt from its English with translated segments (got: a list of runs per segment, in segmentsOf()
+ * order), cleaned, given its translation frontmatter and checked. Throws when a check fails. Shared by the Word
+ * import and tools/translate-local.mjs (a local model, 12 December 2026).
+ */
+export function finishLesson(raw, got, { lang, code, file, sha, engine, run }) {
+  const notes = [];
+  let k = 0, keptEn = 0;
+  const built = transform(raw, (en) => {
+    const tr = trimRuns(got[k++] || []).map((r) => ({ ...r, t: post(r.t, lang, code) }));
+    if (unsafe(cleanTranslated(plain(tr)))) { keptEn++; return en; }
+    return tr;
+  }, { lang });
+  const hard = built.notes.filter((x) => !x.startsWith("~"));
+  if (hard.length) throw new Error(hard.join("; "));
+  for (const x of built.notes.filter((x) => x.startsWith("~"))) notes.push(x.slice(1));
+  if (keptEn) notes.push(`${keptEn} stretch(es) kept in English (a run of Qur'anic words or a forbidden term)`);
+  const fmEnd = /^---\n[\s\S]*?\n---\n/.exec(built.md)[0].length;
+  let md = built.md.slice(0, fmEnd) + cleanTranslated(built.md.slice(fmEnd));
+  md = translatedFrontmatter(md, { lang, source: file, sha, engine, run, date: TODAY });
+  if (!md.endsWith("\n")) md += "\n";
+  const res = checkTranslation(raw, md, lang, { forbidden, typedQuran, checkExercise });
+  if (res.errors.length) throw new Error(res.errors.join("; "));
+  return { md, notes };
+}
 function importFile(args) {
   const map = JSON.parse(read(args.map)), lang = map.lang || args.lang;
   if (args.lang && args.lang !== lang) throw new Error(`the map is for ${lang}, not ${args.lang}`);
@@ -240,22 +274,8 @@ function importFile(args) {
       if (rec.kind === "lesson") {
         const src = path.join(UNI, rec.file), raw = read(src);
         if (sha256(raw) !== rec.sha256) throw new Error("the English lesson changed since the file was built");
-        let k = 0, keptEn = 0;
-        const built = transform(raw, (en) => {
-          const tr = trimRuns(got[k++] || []).map((r) => ({ ...r, t: post(r.t, lang, rec.code) }));
-          if (unsafe(cleanTranslated(plain(tr)))) { keptEn++; return en; }
-          return tr;
-        }, { lang });
-        const hard = built.notes.filter((x) => !x.startsWith("~"));
-        if (hard.length) throw new Error(hard.join("; "));
-        for (const x of built.notes.filter((x) => x.startsWith("~"))) notes.push(`${rec.key}: ${x.slice(1)}`);
-        if (keptEn) notes.push(`${rec.key}: ${keptEn} stretch(es) kept in English (a run of Qur'anic words or a forbidden term)`);
-        const fmEnd = /^---\n[\s\S]*?\n---\n/.exec(built.md)[0].length;
-        let md = built.md.slice(0, fmEnd) + cleanTranslated(built.md.slice(fmEnd));
-        md = translatedFrontmatter(md, { lang, source: rec.file, sha: rec.sha256, engine, run, date: TODAY });
-        if (!md.endsWith("\n")) md += "\n";
-        const res = checkTranslation(raw, md, lang, { forbidden, typedQuran, checkExercise });
-        if (res.errors.length) throw new Error(res.errors.join("; "));
+        const { md, notes: n2 } = finishLesson(raw, got, { lang, code: rec.code, file: rec.file, sha: rec.sha256, engine, run });
+        for (const x of n2) notes.push(`${rec.key}: ${x}`);
         texts[rec.key] = md; lessonsOut.push([rec, translationOf(src, lang), md]);
       } else {
         const eng = specEnglish(rec);
@@ -378,4 +398,4 @@ if (isMain) {
     else { console.error("usage: translate-word.mjs build | import | check | status | polish (see the head of the file)"); process.exit(1); }
   } catch (e) { console.error(e.message); process.exit(1); }
 }
-export { parts };
+export { parts, scanBlocked, glossaryPairs, translationOf, staleOf, post };

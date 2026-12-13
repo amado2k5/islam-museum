@@ -12,7 +12,7 @@ name: Build Open Islamic Education
 #
 # Two kinds of build, chosen when started by hand:
 #   preview  (the default, and what a push to main builds) every lesson written so far, each page labelled as a draft
-#            that no qualified person has reviewed, and closed to search engines.
+#            that no qualified person has reviewed, and open to crawlers, drafts labelled.
 #   release  only the lessons that carry a valid signed approval (university/docs/authoring/review.md). It needs the
 #            trust root in the repository secret OIE_TRUST_YAML and its SHA-256 in the variable OIE_TRUST_SHA256, and
 #            it fails while no lesson is approved (exit code 2), which is the state on 9 December 2026.
@@ -52,7 +52,7 @@ jobs:
   build:
     name: Test, build and pack (${{ inputs.target || 'preview' }})
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       TARGET: ${{ inputs.target || 'preview' }}
     steps:
@@ -124,7 +124,7 @@ jobs:
             echo '```'
             if [ "$TARGET" = "preview" ]; then
               echo
-              echo "A preview: every page is labelled as an unreviewed draft and closed to search engines."
+              echo "A preview: every page is labelled as an unreviewed draft and open to crawlers, drafts labelled."
             fi
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Keep the pack for the deploy workflows

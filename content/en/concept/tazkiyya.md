@@ -1,9 +1,21 @@
 ---
-id: concept/tazkiyya
-lang: en
-source_lang: ar
-translators: []
+id: "concept/tazkiyya"
+lang: "en"
+source_lang: "ar"
+translators: ["Claude (claude-sonnet-5-5), draft translation of the sections written or corrected on 13 December 2026"]
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-7", "source": "content/ar/concept/tazkiyya.md"}
 ---
+## Overview
+*Tazkiyya* comes from a root meaning goodness and growth; purifying the soul means making it grow in good and cleansing it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009} Purifying oneself by deed is praised, while declaring oneself pure, that is, praising oneself, is blamed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5010}
+
+## In the Qur'an
+The Qur'an says that one who purifies his soul has succeeded and one who corrupts it has failed: [[passage/quran-91-9|Qur'an 91:9]] and [[passage/quran-91-10|91:10]], and it joins success to self-purification in [[passage/quran-87-14|87:14]]. {cite:tanzil-quran} It makes purification part of the Messenger's work, with reciting the verses and teaching the Book and wisdom: [[passage/quran-2-129|2:129]] and [[passage/quran-62-2|62:2]]. {cite:tanzil-quran} It forbids declaring oneself pure in [[passage/quran-53-32|53:32]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5010} {cite:tanzil-quran}
+
+## In the hadith
+In the hadith of Zayd ibn Arqam, the Prophet used to pray that God give his soul its God-consciousness and purify it, He being the best of those who purify it. {cite:sahih-muslim 2722}
+
+## An article on AboutIslam
+Brian Wright holds, in an article on AboutIslam, that *tazkiyya* is a broad idea covering the purification of deeds, words and wealth, that intention is at its centre, and he draws on the story of Abraham. {cite:aboutislam-tazkiya-wright}
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
 The Sheikh holds that purification of the soul, cleansing it of the impurities of sin and bad character, has obstacles that must be removed, as a child is protected from germs and polluted water so that he grows; among them he lists insincerity in word and deed, lying, little knowledge of the religious sciences, consuming the unlawful and doubtful, attachment to the world, extremism and severity, an inflated ego, many imagined enmities, and diseases of the heart such as envy, hatred and rancour. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:04:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:06:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:09:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:10:00}

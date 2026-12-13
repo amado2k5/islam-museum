@@ -1,0 +1,1227 @@
+{
+ "course": "ASP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 450,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T19:25:06Z",
+  "chat_ended": "2026-12-12T19:45:41Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (90 findings): ChatGPT extracted the whole 450-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (39 findings, ids ASP511-R2-*): a deeper pass at our request; ChatGPT states it went deeper into 3.3 to 3.4 and read modules 4 to 12 selectively. Model not shown in the interface. Facts were used only where Claude confirmed them on an opened page; claims about the fourth poet of Ibn Sallam's first Islamic class and the reunion line in Ibn Zaydun's ode could not be verified and were removed. A few reviewer points were rejected inside fixed items with reasons (scansion, spelling, a date and a PDF rendering artefact).",
+  "review_file": "reviews/ASP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ASP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 39,
+   "medium": 87,
+   "low": 3
+  },
+  "total": 129,
+  "by_decision": {
+   "fixed": 129,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ASP511-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–20; all modules",
+   "summary": "The scheduled time adds to 80 hours exactly (48 × 75 min = 60 h; 12 × 60 min = 12 h; 300 + 180 min = 8 h).",
+   "decision": "fixed",
+   "reason": "Partial. The course description now says the hours are indicative and that reading whole works and the annotated reading take longer; 12.3 says the minute plan is a guide, not a time limit. The hours figure and the scheduled minutes (structural fields) were not changed, and the portfolio was not reduced.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-002",
+   "severity": "high",
+   "location": "Specification pp. 3–20; 2.2–2.4, 5.2, 6.2, 7.1–7.3, 8.2–8.4, 9.2–9.3, 10.2–10.4, 11.1–11.2, 12.1–12.3",
+   "summary": "The stated Arabic reading outcomes exceed the supplied text.",
+   "decision": "fixed",
+   "reason": "Partial. The description now says the lessons print selected passages, whole works are read in editions and composed passages are labelled; objectives and primary_source lines that promised whole texts were revised to say what is printed and what is read in an edition (module 1 and 2 summaries and sources, 2.2, 2.3, 4.2, module 4 and 5 sources, 5.2, module 6 source, 6.2, 6.3, 7.2), and many lessons now say plainly where the objective is met outside the page. No complete vowelled texts, links or keyed self-checks were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-003",
+   "severity": "high",
+   "location": "Specification readings r1–r22; throughout",
+   "summary": "Many references identify a work or an unspecified printed edition rather than the edition and page used.",
+   "decision": "fixed",
+   "reason": "Partial. Unverified paraphrases are now labelled as course summaries throughout (for example 1.1, 5.1, 5.3, 8.2, 9.3, 11.2) and learners are told to fix edition and page themselves; new sources were added only where verified (Monroe, Lord, al-Isaba, al-Qali). No volume and page locators were invented and no evidence ledger was built.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-004",
+   "severity": "high",
+   "location": "Specification r2, r5, r7, r8, r11, r14, r16–r22; 2.4 and 10.4",
+   "summary": "Several essential readings are marked library or purchase, and the lessons assume a learner can obtain them.",
+   "decision": "fixed",
+   "reason": "Partial. Lessons now point to lawful no-cost alternatives where they exist: the public-domain Blunts translation in 2.4, the Preston, Chenery and Steingass translations in 10.4, Dieterici's edition of al-Wahidi in 6.2; access labels in the reading list were not changed and no worked comparison key was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-005",
+   "severity": "medium",
+   "location": "Specification p. 15, r8",
+   "summary": "The bibliography names Saqt al-zand and Risalat al-ghufran but omits Luzum ma la yalzam, a central text for module 6 and its rhyme practice.",
+   "decision": "fixed",
+   "reason": "Partial. Luzum ma la yalzam is now named in the English note of reading r8, with the advice to read the author's preface first; the cite field itself (not an English-language field) was not edited, and no specific edition or page range was added because none was verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-006",
+   "severity": "medium",
+   "location": "Specification pp. 18–19, terms qafiya, rawiyy, maqama, sajʿ",
+   "summary": "The glossary defines rhyme as an ending, and maqama as a short fiction necessarily featuring a roguish hero; sajʿ as same last letter.",
+   "decision": "fixed",
+   "reason": "The glossary now gives the technical definition of qafiya (from the last quiescent back to the one before it, with the preceding vowelled letter), describes the maqama as usually having a narrator and an often roguish hero with varying plots, and defines saj' by agreement of sound in pause, usually in the final letter; the lessons (1.2, 10.2, 12.4) carry the exceptions.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-007",
+   "severity": "low",
+   "location": "Specification r5 and 1.3, 5.3; r15",
+   "summary": "Abu Tammam is given 231/845 while Ibn Sallam is 231/846.",
+   "decision": "fixed",
+   "reason": "All English lesson occurrences of 231/845 and 231/846 (Abu Tammam, Ibn Sallam, Ibn al-A'rabi) now read 231/845 to 846. The reading-list cite strings in course.yaml were not edited, since they are not English-language fields, so r5 and r15 keep their single CE years.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-008",
+   "severity": "medium",
+   "location": "1.1, pp. 23, 29, summary and q6",
+   "summary": "The summary says each hemistich is self-contained in sense.",
+   "decision": "fixed",
+   "reason": "1.1 now says the whole line, not each half, is the usual unit of sense, points out that the opening line's sentence runs across both halves, names enjambment (tadmin) and says it occurs; the summary, the q6 model and the common-mistakes line follow.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-009",
+   "severity": "low",
+   "location": "1.1 p. 24, “mimiyya of ʿAntara”",
+   "summary": "A rhyme-letter title alone cannot uniquely identify a poem; many poets have multiple odes rhyming in the same letter.",
+   "decision": "fixed",
+   "reason": "1.1 now says the phrase points to 'Antara's famous ode in context but a poet may have several poems on one rhyme letter, so a poem is identified exactly by incipit, poet and edition.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-010",
+   "severity": "medium",
+   "location": "1.1 p. 24; 1.2 and glossary, taṣrīʿ",
+   "summary": "The lesson equates any rhyming of the two opening hemistichs with taṣrīʿ, without distinguishing the prosodic adjustment of the ʿarūḍ to match the ḍarb from mere agreement in rhyme (taqfiya in stricter usage).",
+   "decision": "fixed",
+   "reason": "1.1 adds a note that the course uses tasri' in the broad literary sense and that the prosodists distinguish tasri' (the 'arud altered to match the darb) from taqfiya (the two already match without alteration).",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-011",
+   "severity": "medium",
+   "location": "1.1 pp. 26–29; 1.3 p. 46",
+   "summary": "“Read the source” contains only an English paraphrase of Ibn Qutayba or a constructed commentary, not a source passage.",
+   "decision": "fixed",
+   "reason": "Partial. The 1.1 Read the source text now calls the passage a course paraphrase, not a source text, says the exercises can be done from it and makes the Arabic in Shakir's edition outside work with a checklist; the module 1 primary_source line says the same. No Arabic excerpt was added: the wording of the edition could not be verified here. The 1.3 model entry was already labelled a constructed model not to be cited. The heading is kept because the lesson format requires it.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-012",
+   "severity": "medium",
+   "location": "1.2 pp. 32–40, sixteen metres",
+   "summary": "Al-Akhfash al-Awsaṭ is presented as al-Khalīl’s pupil and the addition of mutadārik as established fact in multiple answers; the attribution is traditional and disputed.",
+   "decision": "fixed",
+   "reason": "The addition of the mutadarik is now 'traditionally credited' to al-Akhfash al-Awsat, described as a later Basran grammarian rather than al-Khalil's pupil, in the text, the c1 explanation, the summary and the card.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-013",
+   "severity": "high",
+   "location": "1.2 p. 33, metre table; p. 34 and q6",
+   "summary": "The ṭawīl final foot is named mafāʿīlun but shown as u–u–.",
+   "decision": "fixed",
+   "reason": "Real: the tawil row named the last foot mafa'ilun while showing u-u-. The table now gives the feet in Arabic, فعولن مفاعيلن فعولن مفاعلن, a note explains the theoretical مفاعيلن and the common shortened (maqbud) last foot مفاعلن and why the macron-free spelling cannot show the difference, and the scansion of Imru' al-Qays, the q6 rubric and model and the card name the shortened foot.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-014",
+   "severity": "medium",
+   "location": "1.2 p. 33, counting syllables and rhyme",
+   "summary": "The blanket rule that every short case vowel counts, and that the last syllable is always simply heavy, hides pausal/rhyme conventions, vowel lengthening, pronoun hāʾ and elision/shortening of long vowels in connected speech.",
+   "decision": "fixed",
+   "reason": "Rule 1 now teaches prosodic writing (al-kitaba al-'arudiyya) with three effects: shortening of a long vowel before a quiescent letter, lengthening of the pronoun -hu/-hi, and the unpronounced hamzat al-wasl; rule 6 now explains the final heavy as the drawn-out vowel of a released rhyme (ishba') or the closed syllable of a bound rhyme, and no longer says every hemistich end is heavy.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-015",
+   "severity": "medium",
+   "location": "1.2 p. 33, variants",
+   "summary": "Qabḍ of faʿūlun is described as losing its final heavy and becoming light; it loses the final nūn (a consonant), leaving the last syllable light.",
+   "decision": "fixed",
+   "reason": "Qabd is now described as dropping the final n of fa'ulun so the last syllable becomes light, with a note that the handbooks restrict its positions; idmar is now allowed in any foot of the kamil, with the 'Antara line given as an example in the second hemistich.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-016",
+   "severity": "high",
+   "location": "1.2 p. 34, ṭawīl sample",
+   "summary": "The worked scansion of qifā nabki marks the wrong foot name and asserts the third foot of the second hemistich is da-khu-li, which does not correspond to connected pronunciation.",
+   "decision": "fixed",
+   "reason": "The foot name was wrong and is corrected (shortened مفاعلن). The second hemistich is now scanned in a table with foot boundaries. The claim that da-khu-li does not match connected pronunciation was checked and is not right: bayna d-dakhuli is said bay-nad-da-khu-li, and the reviewer's own transcription gives the same third foot, u-u, the permitted fa'ulu; the lesson now shows this.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-017",
+   "severity": "medium",
+   "location": "1.2 pp. 34, 37, Abū Tammām basīṭ example",
+   "summary": "The weights and basic foot pattern are consistent, but the lesson uses ambiguous romanization without long vowels or emphatic consonants and leaves the learner to infer exact foot boundaries.",
+   "decision": "fixed",
+   "reason": "Both halves of the Abu Tammam line are now segmented into feet with weights, the pronounced hamza of asdaqu and the liaison haddihi l-haddu are explained, and the differing second feet are named. The weights were checked and were already right. Long vowels are not marked because the house style forbids macrons; the weight row marks them.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-018",
+   "severity": "medium",
+   "location": "1.2 pp. 34–35, wāfir example",
+   "summary": "The printed first-half sequence i dha gha mar ta fi sha ra fin ma ru mi does not visibly segment feet or indicate vowel length.",
+   "decision": "fixed",
+   "reason": "Both halves of the wafir line are now segmented into feet (u--- | u-uu- | u-- and u--- | u--- | u--), as the reviewer proposes; weights were already correct.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-019",
+   "severity": "high",
+   "location": "1.2 pp. 36–39, q4 and q6",
+   "summary": "The model of Labīd’s first hemistich calls the final foot mafāʿīlun although its pattern is u–u–; its 14 syllables are otherwise consistent with the displayed grouping.",
+   "decision": "fixed",
+   "reason": "The q6 model and rubric now name the last foot of Labid's hemistich as the shortened مفاعلن and show the foot boundaries (the syllables and weights were correct). In q4 the ambiguous 'alimun item is replaced by 'ilmun (knowledge, two heavies), which does not fit, and the explanation says when several readings fit.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-020",
+   "severity": "medium",
+   "location": "1.2 pp. 35–36, rhyme rules and c3",
+   "summary": "Dropping “any extension” to identify rawiyy is insufficient; pronominal hāʾ is not always the waṣl, and a rhyme may have ridf, taʾsīs and dakhīl.",
+   "decision": "fixed",
+   "reason": "The rhyme section now says a pronoun ha' is not always the wasl and that the handbooks set conditions (with Wright vol. 2 named), adds ridf, ta'sis and dakhil with Labid's batilu as worked example (alif = ta'sis, ta' = dakhil, lam = rawiyy), and calls the three-line check a preliminary heuristic.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-021",
+   "severity": "medium",
+   "location": "1.3 pp. 42–49, early collections",
+   "summary": "The table credits the “seven or ten odes” to Ḥammād, while 2.1 distinguishes the expanded collections.",
+   "decision": "fixed",
+   "reason": "The 1.3 table, summary and card now credit the seven odes to Hammad by tradition and say the lists of nine or ten are later expansions by commentators such as al-Tibrizi.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-022",
+   "severity": "medium",
+   "location": "1.3 pp. 41–49, transmission chronology",
+   "summary": "The opener presents a linear chain memory → notebooks → collections, whereas 1.4 explicitly introduces intertwined writing and oral transmission.",
+   "decision": "fixed",
+   "reason": "The 1.3 opener now describes oral and written transmission as intertwined rather than a linear chain and points to al-Asad and Schoeler as set out in 1.4.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-023",
+   "severity": "medium",
+   "location": "1.4 pp. 51–59, first writer, Nöldeke and Ahlwardt",
+   "summary": "“The first writer to raise the question” and “that view held until the 1920s” are overly broad historical claims.",
+   "decision": "fixed",
+   "reason": "1.4 now says Ibn Sallam gives the earliest major surviving discussion, not the first; Noldeke and Ahlwardt are distinguished (Ahlwardt questioned particular poems and the transmission) and the line 'that view held until the 1920s' is removed; the c1 match and the card follow. No pages are cited because none could be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-024",
+   "severity": "medium",
+   "location": "1.4 pp. 52–58, authenticity debate",
+   "summary": "James Monroe (1972), Parry and Lord are named without full references to the works being summarized; the “middle position” is unnamed.",
+   "decision": "fixed",
+   "reason": "Partial. Monroe's article ('Oral Composition in Pre-Islamic Poetry', Journal of Arabic Literature 3, 1972, pp. 1-53) and Lord's The Singer of Tales (1960) were added as sources; the middle position is now labelled the course's summary of the field, not one named book's thesis. No Parry edition or page numbers were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-025",
+   "severity": "medium",
+   "location": "1.4 pp. 52–53, 58, religious controversy",
+   "summary": "The lesson reports Ṭāhā Ḥusayn’s religious controversy and distinguishes poetic transmission from Qurʾanic transmission, but does not identify the Sunni scholarly responses to his claims.",
+   "decision": "fixed",
+   "reason": "1.4 now names two replies by Muslim scholars, Muhammad al-Khidr Husayn's Naqd kitab fi al-shi'r al-jahili and Mustafa Sadiq al-Rafi'i's Tahta rayat al-Qur'an, says they objected on literary and religious grounds, and separates the literary question from the theological one (the Qur'anic accounts resting on revelation in Sunni belief), which is left to the theology courses. Dates of the two replies were not added because they were not confirmed.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-026",
+   "severity": "medium",
+   "location": "2.1 pp. 61–68, Jamhara and commentator table",
+   "summary": "The claimed list of seven in the Jamhara and the five-poet overlap are taught as exact while the edition is not named.",
+   "decision": "fixed",
+   "reason": "Partial. 2.1 now says the Jamhara's seven is given as modern accounts describe it and has not been collated against a named edition, so it is a list to check; the name is given in Arabic as عبيد بن الأبرص, conventionally 'Abid, with 'Ubayd explained as a Western romanisation, not a second name (text and card). No edition pages were added for the hanging report or Ibn al-Nahhas because none could be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-027",
+   "severity": "low",
+   "location": "2.1 p. 65, q2 explanation",
+   "summary": "It says the two later commentators belong to the fifth/eleventh century; al-Tibrīzī died in 502/1109, i.e.",
+   "decision": "fixed",
+   "reason": "The q2 explanation now says the two later commentators span the fifth/eleventh and early sixth/twelfth centuries, al-Tibrizi dying in 502/1109.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-028",
+   "severity": "high",
+   "location": "2.2 p. 70, reading routine",
+   "summary": "It says every line ends in -lu or -li or -la, whereas this particular lāmiyya uses kasra, -li/-lī, as taught in 1.2.",
+   "decision": "fixed",
+   "reason": "2.2 now says every line ends in -li, lam with kasra drawn out in recitation, and that a different ending in an edition is a variant or misprint to check.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-029",
+   "severity": "medium",
+   "location": "2.2 pp. 70–78, opening and Fatima passage",
+   "summary": "The text repeatedly asks the learner to read with vowels, but the actual Arabic lines lack full vowelling.",
+   "decision": "fixed",
+   "reason": "The opening three lines and the four Fatima lines are now fully vowelled in the tables (and lines 1 to 6 in the passage); the gloss is corrected to azma'ti (feminine), a-gharraki is explained as feminine address, and mahlan ba'da hadha t-tadalluli is now translated and explained as a request to ease off some of her coyness.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-030",
+   "severity": "high",
+   "location": "2.2 pp. 73–78, coverage and q7",
+   "summary": "Only six opening lines and two lines addressing Fatima are displayed as complete verses; the remainder of the nasīb is summarized.",
+   "decision": "fixed",
+   "reason": "Partial. 2.2 now states plainly that only six opening lines and four Fatima lines are printed and the episodes summarised, that reading the rest line by line is done in al-Zawzani, and that the exercises are keyed to the printed lines; the 2.2 objective, module 2 summary, primary_source and the course description were revised to match. No further lines were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-031",
+   "severity": "medium",
+   "location": "2.3 pp. 80–88, horse passage",
+   "summary": "The four words mikarr, mifarr, muqbil, mudbir are called four participles; mikarr and mifarr are mِfʿal-type intensive nouns/adjectives, not ordinary active participles.",
+   "decision": "fixed",
+   "reason": "2.3 now distinguishes mikarr and mifarr, intensive forms on the pattern mif'al, from the active participles muqbil and mudbir, and says the commentators mean turns so fast they seem one, not literal simultaneous motion (worked example, explanation and card).",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-032",
+   "severity": "medium",
+   "location": "2.3 pp. 81–87, horse simile",
+   "summary": "The phrase “as rain slips off a smooth rock” in كما زلت الصفواء بالمتنزل is presented as settled while the lesson admits the difficult final word is disputed.",
+   "decision": "fixed",
+   "reason": "The line's grammar is now explained: al-safwa' is the subject and zallat bi- means 'made to slip'; the course translation keeps the rock as subject, the hard word al-mutanazzil is glossed as the commentators' 'rain' or 'what alights', and 'rain slips off a smooth rock' is labelled an interpretive rendering; the passage, q6 prompt, rubric and model, and the summary follow. No commentary text is quoted because none could be verified here.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-033",
+   "severity": "high",
+   "location": "2.3 p. 83, storm",
+   "summary": "After quoting كأن السباع فيه غرقى عشية ...",
+   "decision": "fixed",
+   "reason": "The claim that more lines follow the drowned-beasts line is removed: 2.3 now says that in al-Zawzani's recension that line is the last of the poem and that other recensions order the storm lines differently. This matches the commonly printed text and the reviewer's report of the digitised al-Zawzani.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-034",
+   "severity": "medium",
+   "location": "2.3 pp. 83–88, storm readings",
+   "summary": "Three interpretations of the storm are stated, but the first and third have no named proponent or precise locus, despite the exercise requiring attribution.",
+   "decision": "fixed",
+   "reason": "The first and third readings of the storm are now labelled course hypotheses, not a named scholar's reading, and only Stetkevych's is attributed; the q6 model, q5 option and card follow, and learners are told to cite a scholar or present such a reading as their own.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-035",
+   "severity": "high",
+   "location": "2.4 pp. 90–97, comparison workshop",
+   "summary": "The first table cites [diwan], absent from this lesson’s Sources list.",
+   "decision": "fixed",
+   "reason": "Partial. The missing [diwan] source is added to 2.4; the text now says the course's descriptions of Arberry and the Blunts are a summary to be checked on the page, that the Blunts' 1903 version is often in the public domain and online while Arberry's is in copyright, and that agreement does not show a translator used a commentator. The constructed model was already labelled; no real excerpts were added because their wording could not be verified here.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-036",
+   "severity": "medium",
+   "location": "2.4 pp. 92–97, line 6 transcription and worked example",
+   "summary": "The transliteration “mihraqa” is not a full connected vocalization of مُهْرَاقَةٌ (commonly muhrāqatun, check variant), and the step “copy Arabic with vowels” supplies romanization without full case endings.",
+   "decision": "fixed",
+   "reason": "The transliteration is corrected to muharaqatun (مُهَرَاقَةٌ), passive participle of haraqa, with the spelling muhraqa noted as found in some books, and the lesson now shows that the metre requires mu-ha-ra-qa-tun (the scanned first hemistich is given); learners are told to record variants from their edition.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-037",
+   "severity": "medium",
+   "location": "3.1 pp. 98–107, opening and order",
+   "summary": "The “second line of the usual opening” is given as وقوفا بها صحبي.",
+   "decision": "fixed",
+   "reason": "3.1 now says the wuqufan line is the second line in many printings but some texts place another line before it, so cite it by first words; the pre1 explanation now says Tarafa opens at a camp by naming Khawla, not with the dual imperative. No base recension numbering was added, since none could be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-038",
+   "severity": "medium",
+   "location": "3.1 pp. 100–104, camel section worked example",
+   "summary": "The same word تروح is transliterated tarwahu in the worked example, instead of tarūḥu (تَرُوحُ); the glossary “lahib” for اللحب should be checked as laḥb, not a separate inserted vowel.",
+   "decision": "fixed",
+   "reason": "tarwahu is corrected to taruhu (تَرُوحُ وَتَغْتَدِي) in the worked example and the grammar step. The second point was checked and rejected: the word in the line is لاحب (lahib, 'a well-trodden track'), which the lesson's Arabic prints, not اللحب; the transliteration lahib is correct.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-039",
+   "severity": "medium",
+   "location": "3.1 pp. 101–107, creed of youth",
+   "summary": "The three pleasures are summarized, while the exercise asks learners to explain the speaker’s view from lines not provided.",
+   "decision": "fixed",
+   "reason": "Partial. 3.1 now says the lines on the three pleasures are summarised, not printed, and are to be read in an edition; the q7 task is limited to lines printed in the lesson and now asks the learner to distinguish speaker from poet. No further lines were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-040",
+   "severity": "medium",
+   "location": "3.2 pp. 109–117, praise and maxims",
+   "summary": "The explanation that the chiefs were the “best” is stronger than the conventional praise صيغة نعم; the line addresses them as excellent chiefs.",
+   "decision": "fixed",
+   "reason": "La-ni'ma is now translated as the exclamation 'how excellent the two chiefs', with a note that it is not a comparative 'best', in the text, passage and both classification items; the passage note now says the oath and payment lines are not printed and that what the poem says of the payment must be kept apart from later figures.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-041",
+   "severity": "medium",
+   "location": "3.2 pp. 111–117, six wisdom lines",
+   "summary": "The translation/model “death is without design” converts the speaker’s metaphor of blind striking into a broad claim.",
+   "decision": "fixed",
+   "reason": "The maxims table, q6 model and a new caution note now present the night-blind camel as the speaker's image of how death looks to a human being, not a doctrinal statement; 'death is without design' is removed.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-042",
+   "severity": "medium",
+   "location": "3.3 pp. 118–127, Labīd’s ode",
+   "summary": "The rule “rhymes in mim followed by -ha” identifies the main rhyme letter but does not distinguish the technical constituents or explain the case endings in the examples.",
+   "decision": "fixed",
+   "reason": "Partial. 3.3 now analyses the rhyme in the terms of 1.2: long a before the mim = ridf, mim = rawiyy with damma (nominative rhyme words), pronoun ha' = wasl, final alif = khuruj, with two attested rhyme words. Edition line numbers for the two animal sequences were not added because they could not be verified against one edition.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-043",
+   "severity": "medium",
+   "location": "3.4 pp. 128–137, ʿAntara opening",
+   "summary": "The first line’s second hemistich is described as a separate question about recognizing the abode, but the rhetorical relation of أم هل and بعد توهم is not resolved; the lesson treats mutaraddam as a “scrap” rather than the place requiring patching.",
+   "decision": "fixed",
+   "reason": "Partial. 3.4 now prints the opening line fully vowelled with a pointer to its kamil scansion in 1.2, explains am as the 'or rather' am munqati'a that turns from the poets to the camp, and explains mutaraddam as the place needing patching rather than a 'scrap'; translation updated here and in 1.2. Specific quoted glosses of al-Zawzani or al-Tibrizi were not added because their text could not be verified; learners are told to check them.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-044",
+   "severity": "medium",
+   "location": "4.1 pp. 138–146, al-Shanfarā and al-Khansāʾ",
+   "summary": "The al-Shanfarā attribution is appropriately qualified, but “some philologists” and the claim about Khalaf al-Aḥmar need an exact witness; the al-Khansāʾ line ترتع ما رتعت is presented without a sufficient diwan locator.",
+   "decision": "fixed",
+   "reason": "Partial. The vague 'some philologists' is replaced by the actual witness: al-Qali's al-Amali, reporting from Ibn Durayd, that Khalaf al-Ahmar composed the lam-ode (added as a source; text, mistakes, summary, card and q-option updated). Verified by a web search of Arabic studies describing that report as the main early witness; no page given. For al-Khansa', the preceding line naming the bereaved she-camel (fa-ma 'ajulun 'ala bawwin tutifu bihi) is now cited and the context explained; no diwan page was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-045",
+   "severity": "high",
+   "location": "4.2 pp. 147–155, Kaʿb ode",
+   "summary": "The objective is to read twenty lines and identify five grammatical points from Ibn Hishām, but the lesson supplies selected lines and broad examples without a verified twenty-line edition range and a corresponding complete key.",
+   "decision": "fixed",
+   "reason": "Partial. 4.2 now says plainly that the twenty-line objective is met in an edition, asks for the twenty lines to be named by incipits, and adds a self-check listing the five kinds of grammar point to find; the objective and module 4 primary_source now say a selection is printed in the lesson. No twenty-line edition range or key was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-046",
+   "severity": "high",
+   "location": "4.3 pp. 156–163, “reading a pair of extracts”",
+   "summary": "The two examples are not a naqaʾiḍ pair: the Jarīr line targets Numayr/al-Rāʿī, not al-Farazdaq, and the lines do not share metre and rhyme.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson already said the two lines are not a matched pair; it now tells the learner that al-Farazdaq's boast of the house opens a poem answered by Jarir on the same metre and rhyme in Abu 'Ubayda's collection and to compare corresponding lines in Bevan's edition. Jarir's reply is not printed because its wording could not be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-047",
+   "severity": "high",
+   "location": "4.4 pp. 164–172, Jamil quotations",
+   "summary": "The Arabic reads هل أبينت ليلة and لقرت بالبله.",
+   "decision": "fixed",
+   "reason": "The Arabic in the lesson source is already correct (أبيتن ليلة and لقرت بلابله); the forms the reviewer saw are PDF-export ligature and direction artefacts of correctly stored Arabic, not lesson defects. The transliteration of the gloss was wrong (bala'il) and is corrected to la-qarrat balabiluhu with vowelled Arabic and a gloss of qarrat; abitanna is explained as the energetic first-person form. The following line was not added because its wording could not be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-048",
+   "severity": "medium",
+   "location": "5.1 pp. 173–182, moderns and Ibn al-Muʿtazz",
+   "summary": "“Reigned for a day in 296/908” conflates the Hijri year with the wrong CE year for the December 909 episode.",
+   "decision": "fixed",
+   "reason": "Partial: the composition date of Kitab al-Badi' is now given as 274 AH (887 to 888 CE), the year only, in the text, cloze, summary and card. The date of the one-day caliphate was checked and kept: it fell in Rabi' I 296, which is December 908, not 909 (296 AH runs from about September 908 to September 909), so 296/908 is right and that part of the finding is rejected.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-049",
+   "severity": "medium",
+   "location": "5.1 pp. 173–182, examples of badīʿ",
+   "summary": "The historical five categories and the later supplementary figures are explained but the lesson supplies no verified original passage from Ibn al-Muʿtazz; it risks conflating the technical vocabulary of later rhetorical handbooks with his own classifications.",
+   "decision": "fixed",
+   "reason": "Partial. 5.1 now says the five headings are Ibn al-Mu'tazz's own as modern accounts give them, that tibaq is the later handbooks' term beside his mutabaqa, that later rhetoric redivided his figures and his further list, and that the course does not quote his enumeration; learners are sent to Kratchkovsky's edition. No excerpt was added because its wording could not be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-050",
+   "severity": "high",
+   "location": "5.2 pp. 183–190, Amorium ode",
+   "summary": "The lesson claims the whole ode as an objective while giving seven nonconsecutive lines.",
+   "decision": "fixed",
+   "reason": "Partial. 5.2 now says the seven lines are a teaching selection, that reading the whole ode with al-Tibrizi is done in the Diwan and that the exercises are keyed to these lines; the 5.2 objective now says selected lines in the lesson and the rest in the edition. Sources for critics' specific objections were not added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-051",
+   "severity": "medium",
+   "location": "5.3 pp. 191–199, al-Muwāzana",
+   "summary": "A constructed comparison is used to assess whether al-Āmidī is even-handed, but it cannot test his actual procedure; the claims about each party lack passage-level locators.",
+   "decision": "fixed",
+   "reason": "Partial. 5.3 now says the constructed entry only trains the five checks and is no evidence about al-Amidi, that the question can be answered only from his own comparisons, and tells a learner with the book to apply the checks to one real paired comparison with page; the claims about each party are labelled the course's summaries. No real passage was added because none could be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-052",
+   "severity": "high",
+   "location": "5.4 pp. 200–208, Qaṭarī ibn al-Fujāʾa",
+   "summary": "The poet is identified only as Umayyad-era; his role as a leader of the Azāriqa Khārijites is omitted, while the lesson praises the courage and “noble meaning” of his verse.",
+   "decision": "fixed",
+   "reason": "Qatari b. al-Fuja'a is now identified as a leader of the Azariqa, the most militant branch of the Khawarij, who fought the Umayyad armies; the Sunni frame is given with attribution (the Sunni heresiographers, such as 'Abd al-Qahir al-Baghdadi in al-Farq bayn al-firaq, count the Khawarij as having broken with the community, and Sunni scholars condemned their declaring other Muslims unbelievers); the lesson says Abu Tammam chose the lines for their literary force and reading them is not endorsement; 'noble' is qualified as the old critics' standard. The al-Tibrizi page the reviewer cites was not opened and is not cited.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-053",
+   "severity": "medium",
+   "location": "5.4 pp. 200–208, al-Samawʾal and Qurayṭ pieces",
+   "summary": "The phrase “opening lines” for Qurayṭ refers to lines later in the opening poem, not its actual opening لو كنت من مازن.",
+   "decision": "fixed",
+   "reason": "Partial. The Qurayt lines are now called selected lines from the opening poem, with the poem's actual incipit (law kuntu min Mazinin lam tastabih ibili) given, in the text and passage citation. The rival attribution of the Samaw'al lines is still unnamed because the name could not be verified; the text keeps 'as the Hamasa gives it'.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-054",
+   "severity": "medium",
+   "location": "6.1 pp. 209–217, famous line الخيل والليل",
+   "summary": "The lesson says the mīm rhyme has a long vowel before the rhyme letter; the displayed final word القلم has no long vowel before mīm (al-qalamu, released rhyme -mū).",
+   "decision": "fixed",
+   "reason": "6.1 now says the rhyme is mim with damma, ending al-qalamu with no long vowel before the mim and the damma drawn out in recitation.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-055",
+   "severity": "high",
+   "location": "6.2 pp. 218–225, al-Ḥadath ode",
+   "summary": "The course promises to paraphrase and resolve syntax for each line but the text provides six selected lines; the quoted ode is much longer.",
+   "decision": "fixed",
+   "reason": "Partial. 6.2 now says the passage gives six of the ode's many lines, that the exercises are keyed to them, and that paraphrasing every line is done in an edition with al-Wahidi (Dieterici's public-domain edition named); the 6.2 objective now refers to the printed lines. No numbered full range or extra key was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-056",
+   "severity": "high",
+   "location": "6.3 pp. 226–233, charge of borrowing",
+   "summary": "The worked example presents a constructed charge and invented anonymous lines, not the actual charge against al-Mutanabbī required by the module practice.",
+   "decision": "fixed",
+   "reason": "Partial. 6.3 now labels the constructed case a scaffold and tells the learner to judge one real charge from the Wasata, copying both lines and al-Jurjani's verdict with edition and page. No real charge was printed because none could be verified against an edition.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-057",
+   "severity": "medium",
+   "location": "6.4 pp. 234–241, Luzūmiyyāt",
+   "summary": "The extra rhyme constraint is described as always a further consonant before rawiyy.",
+   "decision": "fixed",
+   "reason": "Partial. 6.4 now distinguishes the obligatory rhyme (rawiyy, its vowel, and ridf or ta'sis once chosen) from the commitment beyond it that the title names, presents the fixed letter before the rawiyy as its most visible form rather than the only one, sends learners to the author's preface, and states the arrangement by rhyme letter and by vowel or sukun. No genuine pair was added because none could be checked against an edition.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-058",
+   "severity": "medium",
+   "location": "6.4 pp. 234–241, al-Maʿarrī beliefs",
+   "summary": "Ibn Khallikān’s report of ascetic habits is treated as a competing religious interpretation, but abstinence does not establish theological orthodoxy.",
+   "decision": "fixed",
+   "reason": "Partial. Ibn al-'Adim's defence is now named (al-Insaf wa-l-taharri fi daf' al-zulm wa-l-tajarri 'an Abi al-'Ala'); the lesson says a report of abstinence and seclusion describes a way of life and does not settle belief; the three labels are called the course's shorthand, each covering differing positions. No passages from the Sunni biographers were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-059",
+   "severity": "high",
+   "location": "7.1 pp. 242–249, Ibn Zaydūn nūniyya",
+   "summary": "It generalizes the -īnā ending as the first-person plural pronoun.",
+   "decision": "fixed",
+   "reason": "7.1 now names the rawiyy nun, the ridf long i and the drawn-out a, separates the sound -ina from the morphology, gives attested endings that carry the suffix (tadanina, tajafina, na'ina) and the well-known amina ending that does not, and updates c1, the classify item, rubric, summary and card.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-060",
+   "severity": "high",
+   "location": "7.2 pp. 250–257, muwashshaḥ terminology",
+   "summary": "The table assigns ghusn to a line of the dawr.",
+   "decision": "fixed",
+   "reason": "Partial. The vocabulary table now follows the usage of Ibn Sana' al-Mulk's Dar al-tiraz as modern handbooks summarise it (aghsan = units of matla' and qufl; asmat = units of the dawr), adds simt, notes that usage varies (English 'branches', bayt for the dawr), and corrects the worked example, q1 match, model, summary and card. No real strophic scheme was printed beside the constructed one.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-061",
+   "severity": "medium",
+   "location": "7.2 pp. 250–257, example Jādaka al-ghayth",
+   "summary": "The quoted opening is insufficient to identify the full recurring rhyme pattern and the kharja, yet the lesson objective includes drawing a scheme of an actual muwashshaḥ.",
+   "decision": "fixed",
+   "reason": "Partial. 7.2 now says plainly that the scheme exercises use a constructed poem and that drawing the scheme of an actual muwashshah means taking a complete text from an edition and marking its parts against the editor's layout; the course prints no complete poem or key. The 7.2 objective was revised to match.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-062",
+   "severity": "high",
+   "location": "7.3 pp. 258–266, Burda and devotional controversy",
+   "summary": "The “disputed lines” section attributes criticism to unnamed scholars in the tradition of Ibn Taymiyya and reform movements, and the defence to unnamed commentators.",
+   "decision": "fixed",
+   "reason": "Partial. 7.3 now distinguishes tawassul, shafa'a and istighatha; attributes the objection, without a page, to Sulayman b. 'Abd Allah Al al-Shaykh (d. 1233/1818) in Taysir al-'Aziz al-Hamid 'as a secondary account reports', commenting on lines of the poem including its claim of no refuge but the Prophet. Secondary page seen: islamqa.info/ar/answers/115502, which quotes him and cites Taysir al-'Aziz al-Hamid 1/187-189; the book itself was not opened. Ibn Taymiyya is given as the source of the principle, not cited on a Burda line; the defenders' Day of Judgement reading and the limits of the partitive reading are stated; the positions are said to come from secondary accounts. No commentator's page was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-063",
+   "severity": "medium",
+   "location": "7.3 pp. 259–263, Burda place names",
+   "summary": "Dhu Salam, Kāẓima and Iḍam are all placed in the Hijaz between Mecca and Medina.",
+   "decision": "fixed",
+   "reason": "7.3 no longer places all three names between Mecca and Medina: the commentators commonly put Dhu Salam and Idam in the Hijaz, Kazima is also a place near the head of the Gulf and uncertain here, and the names are called poetic names, not an itinerary; the choice option, summary and card now say 'place names of the old poetry'. No named geographical source was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-064",
+   "severity": "medium",
+   "location": "7.3 pp. 260–266, ten sections and line numbering",
+   "summary": "Approximate section starts and the 160-line total are taught without a named edition; the task requires exact line numbers.",
+   "decision": "fixed",
+   "reason": "Partial. The worked example's line numbers are now labelled illustrative and not from a named edition, and the learner is told to replace them with their edition's numbers and incipits; the lesson already said the parts are the commentators' and numbering varies. No keyed edition table was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-065",
+   "severity": "high",
+   "location": "7.4 pp. 267–274, Ibn al-Fāriḍ symbols and views",
+   "summary": "The code combines commentators of different traditions into one scheme.",
+   "decision": "fixed",
+   "reason": "Partial. 7.4 now states the shared Sunni baseline (Creator distinct from creation, in the Ash'ari, Maturidi and Hanbali creeds) and says the dispute was whether the poems deny it; labels al-Qaysari and al-Farghani as one metaphysical school not held by every Sufi; marks the code table as a composite of commentaries on both poems to be checked per poem; removes the Sufi/jurist dichotomy from the table with a note that jurists were on both sides; qualifies the q2 answer ('in their reading'); flags the literal drinking-song reading as no named commentator's. No line-by-line glosses were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-066",
+   "severity": "medium",
+   "location": "7.4 pp. 269–274, al-Suyūṭī and al-Biqāʿī",
+   "summary": "The defence and criticism are attributed only in general to al-Suyūṭī and al-Biqāʿī with no title or page, despite being central to the religious boundary.",
+   "decision": "fixed",
+   "reason": "Partial. Al-Biqa'i's works are now named (Tanbih al-ghabi ila takfir Ibn 'Arabi; Tahdhir al-'ibad min ahl al-'inad bi-bid'at al-ittihad, against both men), and al-Suyuti's Tanbih al-ghabi bi-tabri'at Ibn 'Arabi is named as his defence of Ibn 'Arabi in the same controversy; the lesson says no verified title of a Suyuti work on Ibn al-Farid is given and that Ibn Taymiyya's fatwa locus is from Homerin, unchecked. Titles checked by a web search (Wikipedia entry on Tanbih al-Ghabi bi-Tabri'at Ibn 'Arabi and Arabic catalogue pages); no pages.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-067",
+   "severity": "medium",
+   "location": "8.1 pp. 275–284, early oratory",
+   "summary": "“Nobody wrote down his words at the time” is a categorical claim about early oratory that cannot be established, and conflicts with the course’s earlier caution on written transmission.",
+   "decision": "fixed",
+   "reason": "8.1 no longer says nobody wrote speeches down; it says contemporary records mostly do not survive and distinguishes oral transmission, early written notes and later compilation.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-068",
+   "severity": "high",
+   "location": "8.1 pp. 277–284, Nahj al-balāgha and sajʿ hadith",
+   "summary": "The passage starts with Shiʿi acceptance and gives vague “some Sunni and modern scholars” for objections, contrary to the requested Sunni-first frame.",
+   "decision": "fixed",
+   "reason": "8.1 now puts the Sunni assessments of Nahj al-balagha first and names them (Ibn Khallikan's report in his entry on al-Sharif al-Murtada; al-Dhahabi's judgement in Mizan al-i'tidal), then modern scholars, then the labelled Shi'i view, with al-Sharif al-Radi as compiler. The rhymed-speech report is now identified as the fetus-compensation case, narrated from Abu Hurayra among others, located by book and chapter in al-Bukhari (medicine, chapter on soothsaying; blood-money) and Muslim (al-qasama), with no numbers; al-Nawawi's two reasons for the censure are reported from his commentary. No ruling and no grading. Ibn Khallikan's, al-Dhahabi's and al-Nawawi's wording were not opened, so they are given in substance without page numbers.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-069",
+   "severity": "medium",
+   "location": "8.2 pp. 285–293, epistle to secretaries",
+   "summary": "The lesson supplies a paraphrase, not the Arabic epistle.",
+   "decision": "fixed",
+   "reason": "Partial. 8.2 now limits the 'nothing about law or theology' point to the course's summary, notes the epistle's wider counsel on religious duty, conduct and ethics, and tells the learner to check order and contents in an edition (named as preserved in al-Qalqashandi's Subh al-a'sha). The Arabic passage was not added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-070",
+   "severity": "medium",
+   "location": "8.3 pp. 294–301, Kalīla wa-Dimna transmission",
+   "summary": "The Old Syriac version is treated as an independent direct witness to the lost Middle Persian without identifying edition or the distinction from the later Syriac version based on Arabic.",
+   "decision": "fixed",
+   "reason": "8.3 now separates the Old Syriac Kalilag and Damnag (sixth century, reported translator Bud, one incomplete manuscript, edited by Bickell 1876 and Schulthess 1911) from the later Syriac version made from the Arabic, and calls the Old Syriac a shorter translation and the nearest witness, not a copy of the Persian. Editions given from the standard scholarly account; not opened.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-071",
+   "severity": "high",
+   "location": "8.4 pp. 302–309, plain style workshop",
+   "summary": "The constructed king-and-minister story does not allow a learner to verify style of Ibn al-Muqaffaʿ.",
+   "decision": "fixed",
+   "reason": "Partial. 8.4 now says the constructed model is not evidence about Ibn al-Muqaffa', that comparing it with a real preface confuses author and example, and that the objective is met only on a printed page (Task A). No verified Arabic paragraphs and no annotated count key were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-072",
+   "severity": "medium",
+   "location": "9.1 pp. 310–318, four pillars of adab",
+   "summary": "The statement that only al-Jāḥiẓ among the four is a great stylist is an unattributed value judgement; Ibn Khaldūn’s report concerns the four foundations of the art, not a stylistic ranking.",
+   "decision": "fixed",
+   "reason": "9.1 now says the stylistic remark is the course's, not Ibn Khaldun's, and that he reports the four as foundations without ranking them by style. His four titles were checked against the Muqaddima's list as standardly reported (Adab al-katib, al-Kamil, al-Bayan wa-l-tabyin, al-Nawadir) and are correct; no page was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-073",
+   "severity": "medium",
+   "location": "9.2 pp. 319–327, al-Jāḥiẓ",
+   "summary": "The lesson discusses the author’s moral argument and uses a constructed anecdote instead of the required two real anecdotes; the author’s Muʿtazilī affiliation is relevant when evaluating theological or moral claims and should not be silently flattened into Sunni material.",
+   "decision": "fixed",
+   "reason": "Partial. 9.2 now labels al-Jahiz's Mu'tazili affiliation with the Sunni frame (a school whose distinctive positions the Sunni scholars rejected) and tells the learner not to read a character's argument as al-Jahiz's doctrine or as Sunni teaching. The lesson already says the anecdote is constructed and sends the learner to two real anecdotes in al-Hajiri's edition; no authentic passages or key were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-074",
+   "severity": "medium",
+   "location": "9.3 pp. 328–336, ʿUyūn al-akhbār",
+   "summary": "The lesson’s objective is to read the introduction in Arabic; the text gives a generic preface template and a paraphrase.",
+   "decision": "fixed",
+   "reason": "Partial. 9.3 now says the six moves are a general pattern, not a map of Ibn Qutayba's introduction, tells the learner not to force his preface into it, and labels the summary as the course's from secondary accounts with no Arabic or page. No excerpt or keyed map was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-075",
+   "severity": "medium",
+   "location": "9.4 pp. 337–345, al-Tanūkhī and al-Tawḥīdī",
+   "summary": "The named report collections and the account of isnād are taught mainly through constructed examples and generalizations.",
+   "decision": "fixed",
+   "reason": "Partial. 9.4 now says a chain is evidence of claimed transmission and not proof, that judging it is the work of the hadith sciences, and softens 'made central' to 'most fully worked out'; al-Tanukhi's reported Hanafi and Mu'tazili affiliation is labelled. The constructed model stays (already labelled); no real located reports were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-076",
+   "severity": "medium",
+   "location": "10.1 pp. 346–354, invention of maqāma",
+   "summary": "The title and specification state al-Hamadhānī invented the form.",
+   "decision": "fixed",
+   "reason": "Partial. The 10.1 title is now 'al-Hamadhani and the making of the form' (lesson and course.yaml) and the module summary says he is traditionally credited with establishing the literary maqama; the lesson adds that this concerns the recognised form, not a proof that nothing like it existed, and recalls the earlier senses of the word. No Hameen-Anttila page numbers were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-077",
+   "severity": "high",
+   "location": "10.2 pp. 355–363, Baghdad maqāma",
+   "summary": "The lesson says in both Baghdad and Maḍīra maqāmas the hero is Abū al-Fatḥ.",
+   "decision": "fixed",
+   "reason": "10.2 now gives the correct cast: in the Maqama of Baghdad (incipit ishtahaytu al-azadh) 'Isa b. Hisham himself tricks a countryman who names himself Abu 'Ubayd, and Abu al-Fath does not appear; in the Madira Abu al-Fath tells the story. The outline table now allows a piece with no recognition; the summary is corrected. Verified on Arabic Wikisource, Maqamat Badi' al-Zaman al-Hamadhani / al-Maqama al-Baghdadiyya (text opens with Isa b. Hisham's craving for al-azadh; the countryman says 'ana Abu 'Ubayd'; Abu al-Fath absent). No full plot keys were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-078",
+   "severity": "medium",
+   "location": "10.2 pp. 357–363, rhymed-prose exercise",
+   "summary": "The table says “in pause” but transliterates ʿaraftuhu, mawʿiẓatahu and thamanahu with pronounced final u.",
+   "decision": "fixed",
+   "reason": "The saj' table now separates the connected reading (-hu) from the end word in pause (-h), and the lesson says that a run of the same pronoun suffix is weak evidence of deliberate saj' and points to different words sharing the rhyme (al-Basra / hasra) as stronger evidence.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-079",
+   "severity": "high",
+   "location": "10.3 pp. 364–372, al-Ḥarīrī with al-Sharīshī",
+   "summary": "The objective is one actual maqāma with commentary; the demonstration is an invented sentence including Zarqāʾ al-Yamāma and Saḥbān Wāʾil.",
+   "decision": "fixed",
+   "reason": "Partial. 10.3 now suggests a real starting maqama (the first, al-San'aniyya), says the constructed model shows only the kinds of note and is no evidence of what al-Sharishi says, and that the objective is met only on a real maqama with his notes and page. No verified excerpt or key was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-080",
+   "severity": "medium",
+   "location": "10.4 pp. 373–381, translations and reception",
+   "summary": "The comparison of two published English versions is illustrated only with fabricated English versions of an invented pun.",
+   "decision": "fixed",
+   "reason": "Partial. 10.4 now says the three English versions in the reading list (Preston 1850, Chenery 1867, Steingass 1898) are in the public domain, so the comparison is made on them with page, and that the constructed versions are no evidence about real translators; the charge of mere display stays attributed to critics reported by Allen. No excerpt and no named individual critic were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-081",
+   "severity": "medium",
+   "location": "11.1 pp. 382–390, Ibn Sallām’s classification",
+   "summary": "The source’s structure is described as two groups of ten classes each, with four poets per class, plus town poets etc., but the first Islamic class is given as just three poets in summary/cards.",
+   "decision": "fixed",
+   "reason": "Partial. 11.1 now says the first Islamic class includes Jarir, al-Farazdaq and al-Akhtal, that each class has four poets, and that the learner takes the fourth name from the edition; class membership is distinguished from comparisons within a class. The reviewer's fourth name (al-Ra'i al-Numayri) could not be verified on an opened page (Shamela's card for the book, shamela.ws/book/6738, and Arabic university handouts found by search did not list the class), so it was removed rather than asserted.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-082",
+   "severity": "medium",
+   "location": "11.2 pp. 391–398, Ibn Qutayba four kinds",
+   "summary": "The four categories are given in a paraphrase rather than the author’s actual examples.",
+   "decision": "fixed",
+   "reason": "Partial. 11.2 now gives Ibn Qutayba's own descriptions of the kinds in transliteration (the second: fine and sweet wording, but no benefit found in the meaning when searched), names his best-known example of the second kind by its first words (wa-lamma qadayna min Mina kulla hajatin) with the note that Ibn Jinni later defended it, and says he judges lines, not poets. No page numbers were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-083",
+   "severity": "medium",
+   "location": "11.3 pp. 399–406, Kitāb al-Aghānī",
+   "summary": "The biographical paragraph describes Umayyad descent without the author’s often-reported Shiʿi sympathies; the source is literary, not a Sunni religious authority.",
+   "decision": "fixed",
+   "reason": "Partial. 11.3 now labels Abu al-Faraj's reported Shi'i sympathies (with his Maqatil al-Talibiyyin) as a reported affiliation that does not affect literary study and says the Aghani is not an authority for Sunni religious questions; it adds that the Hundred Songs is only a starting frame, revised after Harun's time and discussed in his introduction. No page numbers were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-084",
+   "severity": "high",
+   "location": "11.4 pp. 407–415, Ibn Rashīq on merit of poetry",
+   "summary": "The lesson says Ibn Rashīq cites the first Muslims on poetry’s merit but uses a general paraphrase; the programme’s requested Sunni scholarly frame is not demonstrated by named citations.",
+   "decision": "fixed",
+   "reason": "Partial. 11.4 now separates Qur'an (reference only to 26:224 to 227), hadith (al-Bukhari, Kitab al-adab, chapter on what is permitted of poetry, from Ubayy b. Ka'b, that some poetry is wisdom; no number, no grading) and literary anecdote, and tells the learner to take hadith from the collection, not from al-'Umda. No pages of al-'Umda were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-085",
+   "severity": "medium",
+   "location": "12.1 pp. 416–424, Ṭawq al-ḥamāma",
+   "summary": "The thirty chapters are summarized in three movements; Ibn Ḥazm’s own divisions should be preserved more exactly (principles, accidents, afflictions and concluding ethical chapters).",
+   "decision": "fixed",
+   "reason": "Partial. 12.1 now gives Ibn Hazm's own division from the preface (ten chapters on principles, twelve on accidents, six on afflictions, two closing chapters) and labels the three movements as the course's simplification (text, summary, card); the claim of anonymity is narrowed to 'many', noting that some stories name people. The constructed chapter stays; no real excerpt or key was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-086",
+   "severity": "medium",
+   "location": "12.2 pp. 425–432, Usāma’s Iʿtibār",
+   "summary": "The single manuscript claim is not accompanied by an Escorial shelfmark; the claim that Derenbourg “found” it requires bibliographical precision.",
+   "decision": "fixed",
+   "reason": "Partial. 12.2 now says the work is known from a single Escorial manuscript that Derenbourg identified and first edited in 1886, leaves the catalogue number to his and Hitti's editions, and distinguishes survival, publication and editorial conjecture. The reviewer's shelfmark (Escorial Arabic 1888) was not verified and is not used; no Arabic episode locations or key were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-087",
+   "severity": "high",
+   "location": "12.3 pp. 433–441, annotated reading project",
+   "summary": "The fully vowelled 25–35-line poem and 400-word prose submission is modelled only by a single unvowelled opening line and notes.",
+   "decision": "fixed",
+   "reason": "Partial. 12.3's model entry now gives the opening line of Imru' al-Qays fully vowelled with a worked scansion of the first half, corrects 'four feet' to four in each half, adds a shortened self-assessment example for one criterion, and says the minute plan is a guide, not a time limit. No full poem or prose sample and no complete calibration were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-088",
+   "severity": "medium",
+   "location": "12.4 pp. 442–450, cumulative review",
+   "summary": "The review repeats the standard qasida order as if universal and the formulaic maqāma plot as definitive; earlier lessons acknowledge exceptions.",
+   "decision": "fixed",
+   "reason": "Partial. 12.4's review now makes the ode order Ibn Qutayba's account with Abu Tammam's Amorium ode as a counterexample, and makes the maqama pattern usual with the Maqama of Baghdad as a counterexample (text, comparison table, summary). The retrieval cards and exercises were left as they are; no keyed unseen-reading practice was added. The reviewer's point about the final assessment not being visible in the export is not treated as a defect.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-089",
+   "severity": "medium",
+   "location": "Course-wide; specification pp. 15–17 and 2.4, 10.4, 12.3",
+   "summary": "The export explicitly labels most English renderings as course translations or paraphrases and says the modern translations are not reproduced.",
+   "decision": "fixed",
+   "reason": "Partial. Per-excerpt provenance is already given on each passage (cite plus 'Course translation' or 'paraphrase'); in this round the course added explicit public-domain notes where it relies on old translations (Blunts versus Arberry in 2.4; Preston, Chenery and Steingass in 10.4; Dieterici in 6.2) and kept modern translations unquoted. No per-excerpt licence register was built.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-090",
+   "severity": "medium",
+   "location": "Course-wide; 1.4 p. 53 and 9.4 p. 339, Qurʾan references",
+   "summary": "The course uses references (26:224, 36:69 and 94:5–6) but accompanies them with prose summaries.",
+   "decision": "fixed",
+   "reason": "1.4 now gives the poets passage as 26:224 'running to verse 227' and 36:69 as references only, with the argument left unattributed to the Qur'an and the literary questions separated from the theological; 9.4 now attributes the link between 94:5 to 6 and relief literature to al-Tanukhi himself, whose book opens with a chapter on what the Qur'an says of relief after hardship, and adds no interpretation. The references remain references only.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-001",
+   "severity": "medium",
+   "location": "Lesson 3.3, pp. 119–120, poet biography",
+   "summary": "The biography says Labid met the Prophet’s community but does not identify him as a Companion, despite his established inclusion in Companion biographies.",
+   "decision": "fixed",
+   "reason": "3.3 now says Labid became a Muslim and is counted among the Companions in the Sunni dictionaries of the Companions, with Ibn Hajar's al-Isaba (entry on Labid) added as a source; the death date is given as most often 41/661 with other dates reported, and his great age as differing reports, not fact. Verified: the al-Isaba entry (Wikisource scan of vol. 6) reports differing ages, and the 41 AH death date was confirmed in a narrator database (sunnah.com).",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-002",
+   "severity": "high",
+   "location": "Lesson 3.3, pp. 121–122, oryx episode; q6 and summary",
+   "summary": "The lesson identifies the predators that took the calf as hunting dogs.",
+   "decision": "fixed",
+   "reason": "Real. The predators that took the calf are now the grey wolves (ghubsun kawasibu, glossed as wolves) and the subject of sadafna is the wolves; the hunters' dogs that attack the mother in the morning, and her fight and survival, are now a separate incident, in the text, the passage note, the q6 model and the summary. The rendering of fa-asabnaha is now 'struck her', with the blow explained as the loss of the calf.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.3, p. 121, خنساء ضيعت الفرير; repeated Read the source",
+   "summary": "The paraphrase assigns “does not leave” directly to the cow.",
+   "decision": "fixed",
+   "reason": "The second hemistich is now translated with tawfuha wa-bughamuha as the coordinated subjects ('her roaming and her lowing have not left the breadth of the sandy tracts'), and the idiomatic paraphrase is labelled as such.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-004",
+   "severity": "high",
+   "location": "Lesson 3.3, p. 122, tribal boast and جشامها",
+   "summary": "The gloss treats جشامها as a burdensome quality of the affair, rather than a person who undertakes the burdensome task.",
+   "decision": "fixed",
+   "reason": "Jashshamuha is now explained as an intensive fa''al noun from jashima, 'the one who shoulders' the great matter, describing a man of the tribe, and the line's translation, passage, match item and explanation are corrected.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-005",
+   "severity": "medium",
+   "location": "Lesson 3.3, pp. 124–126, outline worked example and q7",
+   "summary": "The outline groups the two animal episodes under one heading in one place but numbers them separately elsewhere, and the worked answer leaves line numbers blank.",
+   "decision": "fixed",
+   "reason": "Partial. The worked example is now a consistent four-part outline with the animal scenes nested as 3a and 3b; the boast line is described as an excerpt within the section, not its opening; the blank line-number placeholders are removed from the example and the q7 model, and learners add line ranges from a named edition (or say none was used). Filled line ranges were not supplied because they could not be verified.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-006",
+   "severity": "high",
+   "location": "Lesson 3.4, p. 130, address to the abode; q6 model",
+   "summary": "The transliteration of وعمي صباحا is given as a masculine imperative although the Arabic is feminine عِمِي.",
+   "decision": "fixed",
+   "reason": "The transliteration is now 'imi sabahan (عِمِي صَبَاحًا), the three imperatives are explained as feminine because the addressee is the abode (dar), and the later battle line is now dhakartuki and thaghriki, addressing 'Abla herself; the q6 rubric and model follow.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-007",
+   "severity": "high",
+   "location": "Lesson 3.4, p. 131, self-presentation, hunger and neighbour’s wife",
+   "summary": "The lines about bearing hunger until an honourable meal and lowering the gaze until a neighbour’s woman is hidden are associated with other poems attributed to ʿAntara, not the mīm-rhymed Muʿallaqa being read.",
+   "decision": "fixed",
+   "reason": "Real. The lines on hunger and lowered gaze are removed from the account of the Mu'allaqa: 3.4 now says they come from other poems attributed to 'Antara (as their rhymes show) and must be cited as such; the comparison table and summary no longer list endurance of hunger and restraint as claims of this ode.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-008",
+   "severity": "medium",
+   "location": "Lesson 3.4, p. 131, وإذا ظلمت فإن ظلمي باسل",
+   "summary": "“My wrong is fierce” suggests a wrongdoing the speaker commits.",
+   "decision": "fixed",
+   "reason": "The line is now rendered 'if I am wronged, my answer to the wrong is harsh' with a note that zulmi here is his retaliation, not a wrong he commits; passage updated.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-009",
+   "severity": "medium",
+   "location": "Lesson 3.4, pp. 132–133, wounded horse",
+   "summary": "The rendering of فازور من وقع القنا بلبانه can imply that the horse turns aside to ward off spears.",
+   "decision": "fixed",
+   "reason": "The horse now swerves because of the impact of the spears on his breast (fa-zwarra min waq'i l-qana bi-labanihi), and the complaint is tied to the wound.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-010",
+   "severity": "high",
+   "location": "Lesson 3.4, pp. 132–135, poem structure and q4",
+   "summary": "The outline says the beloved is present at both ends and treats the horse scene as the conclusion.",
+   "decision": "fixed",
+   "reason": "The outline table now adds the closing battle lines ending with the two sons of Damdam and calls the horse a high point, not the end; the text says the beloved's return is thematic, not the last word; the q4 order item list gains the closing lines (exercise changed), the comparison table and passage note follow.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-011",
+   "severity": "medium",
+   "location": "Lesson 4.1, Lamiyyat al-ʿArab, rhyme description",
+   "summary": "The claim that most lines end in -ulu conflates the vowel on the rhyme letter with vowels elsewhere in the final word.",
+   "decision": "fixed",
+   "reason": "4.1 now says the rawiyy is lam with damma so every line ends in -lu, and that the preceding vowel varies, with three attested endings (la-amyalu, muta'azzalu, ya'qilu).",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-012",
+   "severity": "medium",
+   "location": "Lesson 4.1, al-Khansaʾ elegy, matching exercise c2",
+   "summary": "The abbreviated answer to قذى بعينك أم بالعين عوار أم ذرفت drops the second alternative (a defect or affliction of the eye).",
+   "decision": "fixed",
+   "reason": "The c2 match answer now keeps all three alternatives (a mote, a sore in the eye, or tears), matching the Read the source rendering.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-013",
+   "severity": "medium",
+   "location": "Lesson 4.2, Kaʿb’s ode, rhyme explanation",
+   "summary": "The ending description -ulu fails to mark the long ū before the lām: متبولُ، مكبولُ، مأمولُ.",
+   "decision": "fixed",
+   "reason": "4.2 now marks the long u before the lam as the ridf, with matbulu, makbulu, ma'mulu in vowelled Arabic, and the lam with damma as rawiyy drawn out in recitation.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-014",
+   "severity": "medium",
+   "location": "Lesson 4.2, Kaʿb’s apology, أوعدني and عند رسول الله",
+   "summary": "The transliteration of أوعدني is inconsistent with the form IV verb awʿadanī; the rendering of عند رسول الله as physical presence is narrower than the construction warrants.",
+   "decision": "fixed",
+   "reason": "The transliteration aw'adani was checked and is already used consistently, so that part is not a defect; the claim that aw'ada and wa'ada differ 'by one vowelling' is corrected (form IV with prefixed hamza versus form I), and 'inda rasuli llahi is now rendered 'with the Messenger of God', pardon hoped for from him, without asserting physical presence (text and worked example).",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-015",
+   "severity": "medium",
+   "location": "Lesson 4.3, flyting definition and related exercises",
+   "summary": "The description of a reply as retaining the rhyme letter and “often” its vowel understates the formal obligation of the naqīḍa: the response conventionally matches the metre and rhyme, including the rhyme vowel where applicable.",
+   "decision": "fixed",
+   "reason": "4.3 now defines the naqida norm as taking the metre and the whole rhyme, rhyme vowel included, with departures noted as departures.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-016",
+   "severity": "medium",
+   "location": "Lesson 5.2, pp. 185–187, Amorium ode selected sequence",
+   "summary": "The selected lines are organised as if they represent the textual progression, but فتح الفتوح occurs earlier than أبقيت جد بني الإسلام in the standard textual order.",
+   "decision": "fixed",
+   "reason": "5.2 now says the seven lines are arranged for teaching, that apart from the opening three this is not the poem's order and is no evidence of sequence (fath al-futuh comes early in the editions, well before abqayta jadda), and that each line is to be located by its first words.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-017",
+   "severity": "medium",
+   "location": "Lesson 5.2, caliphal praise, line containing المعتصم",
+   "summary": "The gloss “the caliph who clings to God” does not adequately identify the wordplay on the ruler’s regnal name al-Muʿtaṣim (bi-llāh).",
+   "decision": "fixed",
+   "reason": "5.2 now explains the pun: the caliph's regnal title al-Mu'tasim bi-llah and the description mu'tasimin bi-llahi are the same words, the following epithets copy its pattern, and the learner is asked how to keep both senses in English; the passage translation shows the Arabic.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-018",
+   "severity": "high",
+   "location": "Lesson 5.4, p. 202, seventh element of ʿamūd al-shiʿr",
+   "summary": "The explanation of شدة اقتضائهما للقافية reverses the direction of the relation: the course says the rhyme needs the wording and meaning.",
+   "decision": "fixed",
+   "reason": "Element seven is corrected: wording and meaning strongly call for the rhyme, so the rhyme word seems demanded, with a note on the direction of the relation; the card and summary follow.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-019",
+   "severity": "medium",
+   "location": "Lesson 5.4, p. 202, paragraph on judging the seven elements",
+   "summary": "The claim that the list does not indicate how much of each quality is required overlooks the introduction’s explicit discussion of a معيار for each category and the grading of poetic excellence.",
+   "decision": "fixed",
+   "reason": "5.4 now says al-Marzuqi gives a test (mi'yar or 'iyar) for each element right after the list, such as presenting the meaning to sound reason, but no numerical scale, and that the course's element-by-element profile is its own teaching adaptation.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-020",
+   "severity": "medium",
+   "location": "Lesson 5.4, pp. 203–205, al-Samawʾal-attributed poem, وإنا لقوم لا نرى القتل سبة",
+   "summary": "“We do not count killing a disgrace” is ambiguous in English and readily understood as killing other people.",
+   "decision": "fixed",
+   "reason": "The line is now rendered 'we do not count being slain a disgrace', with the next line cited to show the death meant is the speakers' own in battle, in the text and passage.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-021",
+   "severity": "medium",
+   "location": "Lesson 6.4, elegy quoted at غير مجد في ملتي واعتقادي",
+   "summary": "The citation does not securely identify the particular elegy and its place in Saqt al-Zand, despite its conventional identification as the dāliyya elegy on Abu Hamza the jurist.",
+   "decision": "fixed",
+   "reason": "6.4 now identifies the pair as the opening two lines of al-Ma'arri's elegy on the jurist Abu Hamza in Saqt al-zand, in the khafif metre, rhyming in dal with kasra, says it is not an isolated maxim and that the claim is made inside a lament, and leaves verse numbers to the edition used. Identification checked by a web search (Arabic poetry sites giving the poem and its addressee); no edition or verse numbers were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-022",
+   "severity": "high",
+   "location": "Lesson 7.1, pp. 245–246, tone of Ibn Zaydun’s nūniyya",
+   "summary": "The course states that the ode makes no request and expresses no hope of return.",
+   "decision": "fixed",
+   "reason": "Partial. 7.1 now says the grief is restrained but not without wishes: a later line asks the east wind to carry his greeting to her, so the tone still reaches toward the beloved. The east-wind line was verified in the text of the poem on islamonline.net (archive page 'Nuniyyat Ibn Zaydun': ويا نسيم الصبا بلغ تحيتنا), as was the amina line used in the 7.1 rhyme note (فقال الدهر آمينا). The reviewer's line on time granting a reunion could not be confirmed in a reliable reading (the page's text was ambiguous), so the claim of hope of reunion was removed.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-023",
+   "severity": "medium",
+   "location": "Lesson 7.1, pp. 245–246, second opening line",
+   "summary": "The explanation of حَيْنٌ فقام بنا للحَيْن ناعينا as simply an arriving hour loses the established sense of ḥayn (destruction/death), distinct from ḥīn (time).",
+   "decision": "fixed",
+   "reason": "7.1 now glosses hayn as doom or destruction, distinct from hin (time), with vowelled forms, explains the sound-play with hana and li-l-hayni, gives a literal gloss, and corrects the passage translation and the earlier paragraph that called it 'a fated hour'. The Arabic passage line was left unvowelled.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-024",
+   "severity": "medium",
+   "location": "Lesson 7.2, kharja and Andalusi Romance",
+   "summary": "The description of the Romance dialect as the speech of Christians and as what scholars now call Mozarabic compresses disputed terminology and a multilingual society into a single confessional group.",
+   "decision": "fixed",
+   "reason": "The kharja language is now 'Andalusi Romance, often called Mozarabic in older scholarship', with a note that Romance was spoken by more than one community, Muslims included, so the language of a kharja does not show the speaker's or poet's religion.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-025",
+   "severity": "medium",
+   "location": "Lesson 7.2, Stern’s 1948 discovery and Geniza",
+   "summary": "The account and cloze present the Cairo Geniza provenance as a single settled description of the corpus of Hebrew muwashshahs in Stern’s original publication.",
+   "decision": "fixed",
+   "reason": "The unverified Cairo Geniza provenance was removed from the text, cloze (blank now 'Hebrew', bank changed), q4 option, summary and card; the lesson says Stern published, in Al-Andalus, Romance kharjas at the end of Hebrew muwashshahs in Hebrew script, and leaves manuscript provenance to his article and the 1974 collected studies.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-026",
+   "severity": "high",
+   "location": "Lesson 7.3, p. 258, [hisham] source entry",
+   "summary": "The source entry combines Ibn Hisham al-Ansari (d.",
+   "decision": "fixed",
+   "reason": "The [hisham] source now names only Ibn Hisham al-Ansari (d. 761/1360), the grammarian, and his commentary on Banat Su'ad, and says he is not 'Abd al-Malik Ibn Hisham (d. 218/833), the editor of the Sira. Dates verified on en.wikipedia.org/wiki/Ibn_Hisham (13 Rabi' II 218 / 7 May 833) and en.wikipedia.org/wiki/Ibn_Hisham_al-Ansari (5 Dhu al-Qa'da 761 / 1360). An alternative date of 213/828 that I had added was not verified and was removed.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-027",
+   "severity": "medium",
+   "location": "Lesson 7.3, p. 259, al-Busiri birth date; any repetitions in 12.4",
+   "summary": "The paired birth date 608/1213 is calendrically incompatible: 608 AH overlaps 1211–1212 CE, not 1213.",
+   "decision": "fixed",
+   "reason": "The birth date is now 608 AH (1211 to 1212 CE) in 7.3 (text, summary, card) and in the 12.4 table.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-028",
+   "severity": "medium",
+   "location": "Lesson 7.4, p. 268, Ibn al-Farid’s surname",
+   "summary": "The occupational explanation gives “fariʿ or farid,” conflating forms.",
+   "decision": "fixed",
+   "reason": "The surname is now explained as farid (فارِض), versed in the fara'id, with the occupation called the father's as the biographers report it and no claim that the poet held the post.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-029",
+   "severity": "medium",
+   "location": "Lesson 7.4, pp. 268–269, two odes and their form",
+   "summary": "The lesson says both poems have a first-person speaker but does not distinguish the striking plural opening شربنا of the Khamriyya from the singular voice elsewhere.",
+   "decision": "fixed",
+   "reason": "Partial. 7.4 now says both poems are in the tawil, separates the wine ode's plural sharibna/sakirna (a grammatical voice) from the singular of the great ode, and scans the first half of the wine ode as the course's own scansion. No hemistich of the great ode and no feedback exercise were added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-030",
+   "severity": "medium",
+   "location": "Lesson 8.3, first chapter description, summary and review card",
+   "summary": "The repeated assertion that the Lion and the Ox is the first chapter of the Arabic book elides the introductory chapters in many recensions.",
+   "decision": "fixed",
+   "reason": "8.3 now calls the Lion and the Ox the first of the main animal stories after the introductory chapters, whose order and number differ among recensions, in the text, summary, explain and card.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-031",
+   "severity": "medium",
+   "location": "Lesson 8.4, connective count and interpretation; classification exercises",
+   "summary": "The analysis treats counts of wa/fa/thumma as indicators of sequential prose too readily.",
+   "decision": "fixed",
+   "reason": "8.4 now asks learners to mark each connective's function (temporal, causal or consequential, additive, other) before counting, says wa- does not by itself mark succession and fa- can mark consequence, response or reason, warns that rhymed prose can also be full of sequential connectives, and revises the worked example, the q-choice answer and explanation. No contrasting rhymed example was added.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-032",
+   "severity": "medium",
+   "location": "Lesson 9.1, historical development table, q1 and model",
+   "summary": "The lesson converts disputed etymology and overlapping historical senses of adab into a firm linear progression from inherited custom to official training to literature.",
+   "decision": "fixed",
+   "reason": "9.1 now says the senses of adab are attested in overlapping periods, that the table follows the usual modern account and is a simplification with rough dates, and aligns the q-choice answer, model, key idea and summary with that caveat.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-033",
+   "severity": "high",
+   "location": "Lesson 9.3, p. 329 and recurring answers/cards, ten books of ʿUyun al-akhbar",
+   "summary": "The first book is repeatedly called al-Sulta.",
+   "decision": "fixed",
+   "reason": "The first book of 'Uyun al-akhbar is now Kitab al-Sultan, glossed 'rulership', in the table, match, worked example, classify item, rubric and card. Verified on youm7.com/5728921, which lists the ten books beginning with كتاب السلطان (the list also appears in Shamela's book card, shamela.ws/book/23790, per search).",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-034",
+   "severity": "high",
+   "location": "Lesson 9.4, al-Tanukhi biography",
+   "summary": "The biographical passage places al-Tanukhi’s death in Basra.",
+   "decision": "fixed",
+   "reason": "9.4 now says al-Tanukhi was born in Basra and died in Baghdad (text, summary, card) and distinguishes him from his father and other men of the family. Verified on tarajm.com/people/61965 (born Basra 327, died Baghdad 384); search results also cite al-Khatib al-Baghdadi and al-Zirikli for death at Baghdad in Muharram 384.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-035",
+   "severity": "medium",
+   "location": "Lesson 9.4, al-Tanukhi’s religious-intellectual context",
+   "summary": "The lesson’s description of the judge and his religiously inflected stories omits his reported Muʿtazili intellectual background.",
+   "decision": "fixed",
+   "reason": "9.4 now adds, attributed to modern reference works, that he was Hanafi in law and, like his father, Mu'tazili in theology, with the Sunni frame stated, and says this matters only where a story makes a claim about providence; it does not make every anecdote Mu'tazili.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-036",
+   "severity": "medium",
+   "location": "Lesson 10.4, p. 375, jinas definition and matching/classification",
+   "summary": "Jinas is defined as two words of the same sound, but the example dhahaba al-rajulu bi-l-dhahabi contains different vowel patterns and inflection.",
+   "decision": "fixed",
+   "reason": "10.4 now defines jinas as two words alike in sound wholly or in part, distinguishes complete (tamm) from incomplete (naqis), gives Abu Tammam's yahya / Yahya as the handbooks' complete example, analyses dhahaba (verb) versus al-dhahab (noun), and updates the table and the classify item.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-037",
+   "severity": "medium",
+   "location": "Lesson 10.4, p. 375, constraints of the Maqamat",
+   "summary": "The claim that pieces maintain absence of dots through the whole text is broader than the well-known undotted sermon within maqama 28.",
+   "decision": "fixed",
+   "reason": "10.4 now says the undotted constraint applies to Abu Zayd's sermon within the twenty-eighth maqama (al-Samarqandiyya), not its narrative frame, names the alternating letter of the twenty-sixth (al-Raqta'iyya), and requires textual evidence for any whole-piece claim.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-038",
+   "severity": "medium",
+   "location": "Lesson 12.1, chapter on essence of love and Ibn Hazm’s account of souls",
+   "summary": "The account of the theory of affinity between souls needs to distinguish Ibn Hazm’s own stated opinion from the philosophers’ account he reports through Muhammad b.",
+   "decision": "fixed",
+   "reason": "12.1 now separates the philosophers' account of souls as divided spheres, which Ibn Hazm reports through Muhammad b. Dawud and rejects, from his own view (wa-lladhi adhhabu ilayhi): a connection between parts of souls divided in this creation in their lofty original element, not as Muhammad b. Dawud reported; supported by the affinity of like for like. Verified on Arabic Wikisource, Tawq al-hamama, chapter al-Kalam fi mahiyyat al-hubb (والذي أذهب إليه أنه اتصال بين أجزاء النفوس المقسومة في هذه الخليقة في أصل عنصرها الرفيع، لا على ما حكاه محمد بن داود ... الأرواح أكر مقسومة; والمثل إلى مثله ساكن). A clause about recognising at a glance, not in that passage, was removed.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  },
+  {
+   "id": "ASP511-R2-039",
+   "severity": "high",
+   "location": "Lesson 12.2, p. 426, Usama’s departure from Egypt and Shayzar earthquake",
+   "summary": "The biography says that when Usama left Egypt the family seat had already been shattered by the earthquake.",
+   "decision": "fixed",
+   "reason": "12.2 now puts Usama's arrival in Damascus after leaving Egypt in 549 (June 1154) and the Shayzar earthquake in 551 to 552 (1157), departure first. Verified on en.wikipedia.org/wiki/Usama_ibn_Munqidh ('in June 1154 he safely reached Damascus'; 'In 1157, Shaizar was destroyed by an earthquake'); the Hijri years are derived conversions, given as a range where the month is not stated.",
+   "commit": "198030e4fa58b17c979bb13a344a0026a41b7b40"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-03",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "05-01",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-04",
+   "09-01",
+   "09-03",
+   "10-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

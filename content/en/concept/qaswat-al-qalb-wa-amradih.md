@@ -1,11 +1,21 @@
 ---
-id: concept/qaswat-al-qalb-wa-amradih
-lang: en
-source_lang: ar
-translators: []
+id: "concept/qaswat-al-qalb-wa-amradih"
+lang: "en"
+source_lang: "ar"
+translators: ["Claude (claude-sonnet-5-5), draft translation of the sections written or corrected on 13 December 2026"]
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-7", "source": "content/ar/concept/qaswat-al-qalb-wa-amradih.md"}
 ---
 ## Summary
 Sheikh Omar Abdelkafy says that no punishment is greater for a servant than hardness of heart and distance from God. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:08:00} He says that the heart is harmed by four things when they exceed their limit, and that it is revived by remembrance and watered by reflection. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:14:30}
+
+## In the Qur'an
+The Qur'an speaks of hearts that hardened like stones or worse: [[passage/quran-2-74|Qur'an 2:74]]; it warns those whose hearts are hard toward the remembrance of God in [[passage/quran-39-22|39:22]]; and in [[passage/quran-57-16|57:16]] it reproaches believers whose hearts have not yet grown humble at God's remembrance, warning against the hardness of those for whom a long time passed. {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8464}
+
+## In the hadith
+In the hadith of al-Nu'man ibn Bashir, there is in the body a piece of flesh which, when sound, makes the whole body sound: the heart. {cite:sahih-al-bukhari 52} In the hadith of Abu Hurayra, a sin marks a black spot on the heart; if the person repents it is polished away, and if he returns it grows, this being the covering named in [[passage/quran-83-14|83:14]]. {cite:jami-al-tirmidhi 3334} {cite:sunan-ibn-majah 4244} The hadith of Ibn Umar warns against much talk without the remembrance of God because it hardens the heart; al-Tirmidhi graded it good and rare. {cite:jami-al-tirmidhi 2411} The Prophet often prayed that the Turner of hearts keep his heart firm on His religion. {cite:jami-al-tirmidhi 2140}
+
+## An article on AboutIslam
+A writer under the name Tabassum lists, in an article on AboutIslam, six causes of hardness of heart: sins, much joking and laughing, much talk without the remembrance of God, overeating, preoccupation with worldly life and neglect of the sunna practices. {cite:aboutislam-harden-tabassum}
 
 ## Causes of hardness: food, sleep, talk and mixing
 The Sheikh says that the heart is harmed by four things: excess food, excess sleep, excess talk and excess mixing with people. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30}

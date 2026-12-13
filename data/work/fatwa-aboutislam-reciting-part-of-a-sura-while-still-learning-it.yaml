@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-reciting-part-of-a-sura-while-still-learning-it
+class: work
+kind: fatwa
+label: { ar: "قراءة بعض السورة لمن لم يكمل حفظها", en: "Reciting part of a sura while learning", ur: "سیکھنے کے دوران سورت کا کچھ حصہ پڑھنا", fr: "Réciter une partie de sourate en cours d'apprentissage", es: "Recitar parte de una azora mientras se aprende", tr: "Öğrenirken surenin bir kısmını okumak", id: "Membaca sebagian surah yang belum dihafal penuh" }
+summary:
+  ar: "سؤال عن اقتصار المسلم الجديد على ما حفظه من السورة، أجاب عنه موقع «الإسلام سؤال وجواب»، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 22 مايو 2022، وفي بياناتها الوصفية 21 مايو 2022؛ وتنسبه الصفحة إلى islamqa.info، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about a new Muslim reciting only the verses of a sura he has so far learned, answered by the Fatwa Center at Islam Q&A and published in AboutIslam's Ask the Scholar section. The page is dated 22 May 2022 and its metadata 21 May 2022; the page credits islamqa.info, so this is likely a republication date."
+  ur: "نو مسلم کے سورت میں سے صرف یاد کی ہوئی آیات پڑھنے کے بارے میں سوال، جس کا جواب ویب سائٹ «اسلام سوال و جواب» نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 22 مئی 2022 اور اس کے میٹا ڈیٹا میں 21 مئی 2022 ہے؛ صفحہ اسے islamqa.info سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question sur le cas d'un nouveau musulman qui ne récite d'une sourate que les versets déjà appris, à laquelle a répondu le centre de fatwas du site Islam Q&A, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 22 mai 2022 et ses métadonnées du 21 mai 2022; la page renvoie à islamqa.info, il s'agit donc probablement d'une date de republication."
+  es: "Una pregunta sobre el caso de un nuevo musulmán que recita solo los versículos que ya ha aprendido de una azora, respondida por el centro de fatuas del sitio Islam Q&A y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 22 de mayo de 2022 y sus metadatos del 21 de mayo de 2022; la página remite a islamqa.info, por lo que probablemente sea una fecha de republicación."
+  tr: "Konu: yeni Müslümanın bir sureden yalnız öğrendiği ayetleri okuması. Soruyu cevaplayan: Islam Q&A sitesinin fetva merkezi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 22 Mayıs 2022, üst verilerindeki tarih ise 21 Mayıs 2022; sayfa kaynak olarak islamqa.info adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang seorang mualaf yang hanya membaca ayat yang sudah dihafalnya dari suatu surah, dijawab oleh pusat fatwa situs Islam Q&A dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 22 Mei 2022 dan metadatanya 21 Mei 2022; halaman itu mencantumkan islamqa.info sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/dhikr-supplication/can-new-muslims-recite-partially-memorized-surahs/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/salah, sources: [source/aboutislam] }
+  - { type: about, target: practice/hifz-al-quran, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by the Fatwa Center at Islam Q&A; page date as shown 22 May 2022; page metadata datePublished 2022-05-21 (UTC); the page credits islamqa.info; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-6
+status: { review: published, completeness: 1 }

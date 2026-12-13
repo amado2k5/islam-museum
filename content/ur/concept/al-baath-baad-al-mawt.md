@@ -1,13 +1,21 @@
 ---
 id: concept/al-baath-baad-al-mawt
 lang: ur
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/al-baath-baad-al-mawt.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-13, source: content/en/concept/al-baath-baad-al-mawt.md}
 ---
-
 ## خلاصہ
-کارڈ اپنی مختصر تعریف میں کہتا ہے: "موت کے بعد قیامت ایک حقیقت ہے جو وحی کے ذریعے قائم کی جاتی ہے اور خدا کی طاقت پر غور و فکر سے ثابت ہوتی ہے۔"
+موت کے بعد قیامت قیامت کے دن لوگوں کو قبروں سے اٹھانا ہے، جسے قرآن کئی جگہوں پر تصدیق کرتا ہے۔ {cite:tanzil-quran} آخرت [[concept/akhira|]] دیکھیں۔
+
+## قرآن میں
+قرآن کہتا ہے کہ قیامت بلا شبہ آ رہی ہے اور خدا قبروں میں موجود لوگوں کو زندہ کرے گا [[passage/quran-22-7|22:7]]، کہ لوگ قیامت کے دن زندہ ہوں گے [[passage/quran-23-16|23:16]]، اور ان لوگوں کا جواب دیتا ہے جو دعویٰ کرتے ہیں کہ انہیں زندہ نہیں کیا جائے گا اور پھر بتایا گیا کہ انہوں نے کیا کیا [[passage/quran-64-7|64:7]]۔ {cite:tanzil-quran} یہ پہلی تخلیق سے دوسری تک دلیل دیتا ہے: جس نے سب سے پہلے ہڈیاں پیدا کیں، وہی انہیں زندہ کرتا ہے [[passage/quran-36-78|36:78]]، [[passage/quran-36-79|36:79]]، اور لوگ بے جان تھے اور انہوں نے انہیں زندگی دی، پھر انہیں مروا دیا، پھر انہیں زندہ کیا [[passage/quran-2-28|2:28]]۔ {cite:tanzil-quran}
+
+## حدیث میں
+ابو ہریرہ کی ایک حدیث میں دو بگل کے درمیان چالیس آوازیں ہیں، راوی یہ نہیں بتاتا کہ دن، مہینے یا سال؛ پھر آسمان سے پانی گرتا ہے اور لوگ پودوں کی طرح اگتے ہیں، جسم کا سارا حصہ گل چکا ہوتا ہے سوائے دم کی ہڈی کے، جس سے انسان دوبارہ جوڑا جاتا ہے۔ {cite:sahih-al-bukhari 4935} ایک اور حدیث کہتی ہے کہ لوگ خدا سے ننگے پاؤں، ننگے، پیدل اور بغیر ختنہ ملتے ہیں۔ {cite:sahih-al-bukhari 6524}
+
+## اس بات کا ایک نقطہ نظر کہ اس پر کیا یقین بدلتا ہے
+ابو العلا مودودی کا کہنا ہے کہ موت کے بعد زندگی صرف فلسفیانہ سوال نہیں ہے، کیونکہ اس کا نظریہ اخلاقی عمل کو متاثر کرتا ہے: جو اس زندگی کو پہلا اور آخری سمجھتا ہے وہ اس کے خلاف عمل کرتا ہے جو حساب دینے کی توقع رکھتا ہے۔ {cite:aboutislam-life-after-death-mawdudi}
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ اپنی مختصر تعریف میں کہتا ہے: "موت کے بعد قیامت ایک حقیقت ہے جو وحی کے ذریعے قائم کی جاتی ہے اور خدا کی طاقت پر غور و فکر سے ثابت ہوتی ہے۔" {cite:islamenc 115/35862}
+یہ کارڈ موت کے بعد قیامت کو ایک حقیقت قرار دیتا ہے جو وحی کے ذریعے قائم ہوتی ہے اور خدا کی طاقت پر غور و فکر سے تقویت پاتی ہے۔ {cite:islamenc 115/35862}

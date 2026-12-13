@@ -26,17 +26,14 @@ periods:
 regions:
 - global
 relations:
-  - { type: part_of, target: concept/iman, sources: [source/ibn-rajab-jami-ulum-hikam] }
+  - { type: related_to, target: concept/iman, sources: [source/ibn-rajab-jami-ulum-hikam] }
 provenance:
   layer: own-research
-  source: "جامع العلوم والحكم، الحديث الثامن والأربعون ص 901 ⁦(ط دار ابن كثير 1429هـ/2008م)⁩"
+  source: "جامع العلوم والحكم، الحديث الثامن والأربعون ص 901 ⁦(ط دار ابن كثير 1429هـ/2008م)⁩; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-5): definition and two kinds from the fiqh encyclopaedia, Qur'an and hadith, an attributed AboutIslam note; the part_of relation to faith corrected to related_to"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-jami-ulum-hikam-batch-17
-sources:
-- source/ibn-rajab-jami-ulum-hikam
-- source/assabile-omar-abdelkafy
-- source/tafsir-tabari-shakir-v01
+sources: [source/ibn-rajab-jami-ulum-hikam, source/assabile-omar-abdelkafy, source/tafsir-tabari-shakir-v01, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/sahih-al-bukhari, source/sahih-muslim, source/tanzil-quran, source/aboutislam-hypocrisy-darwazah]
 status:
-  review: draft
+  review: published
   completeness: 1
   generated_by: "Devin (SWE-2 High); the four traits, the partial-hypocrisy clause and the rejected irja' ta'wil verified against OCR of printed p. 901; needs_source annotations in prose (omar-abdelkafy-include-all-1)"

@@ -27,6 +27,7 @@ periods:
 regions:
 - global
 provenance:
+  converts_section: "Section on becoming Muslim added in Arabic and English by Claude (claude-sonnet-5-5), lane web-sources, 13 December 2026, run web-becoming-muslim-1; AI draft"
   layer: own-research
   source: صحيح البخاري، كتاب الإيمان، الأحاديث 8 و46 و50
   generated_by: Claude (maintainer session)
@@ -43,6 +44,10 @@ sources:
 - source/encyclopaedia-of-islam-2
 - source/oxford-dictionary-of-islam
 - source/islamenc
+- source/terminologyenc
+- source/binbaz-fatwa-1263
+- source/islamweb-fatwa-57749
+- source/sahih-muslim
 importance: 1
 status:
   review: published

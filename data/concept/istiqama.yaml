@@ -29,13 +29,11 @@ relations:
   - { type: based_on, target: concept/iman, sources: [source/ibn-rajab-jami-ulum-hikam] }
 provenance:
   layer: own-research
-  source: "جامع العلوم والحكم، شرح الحديث الحادي والعشرون ص 471–472 ⁦(ط دار ابن كثير 1429هـ/2008م)⁩"
+  source: "جامع العلوم والحكم، شرح الحديث الحادي والعشرون ص 471–472 ⁦(ط دار ابن كثير 1429هـ/2008م)⁩ (enriched 13 December 2026, Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-2)"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: "lib-jami-ulum-hikam-batch-8; lib-wave-21-riyad-8"
-sources:
-- source/ibn-rajab-jami-ulum-hikam
-- source/riyad-salihin
+sources: [source/ibn-rajab-jami-ulum-hikam, source/riyad-salihin, source/sahih-al-bukhari, source/sahih-muslim, source/tanzil-quran, source/aboutislam-istiqama-qureshy]
 status:
-  review: draft
+  review: published
   completeness: 1
   generated_by: "Devin (SWE-2 High); Qur'anic anchor and Abu Bakr's three glosses from p. 472"

@@ -2,11 +2,17 @@
 id: concept/afw
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/afw.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/concept/afw.md}
 ---
 ## Özet
 Dilde affetmek, bolluk, bırakma ve verme anlamına gelen yansıtma anlamına gelir ve hukukçular bunu genellikle aşmak ve aşmak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674} anlamında kullanırlar.
+
+## Affedersiniz
+Kur'an, insanları affedenleri Al-İmran 134 [[passage/quran-3-134|'te över]], affeden ve islah eden kişinin ödülünün Şura 40'ta Allah'ta olduğunu [[passage/quran-42-40|belirtir]], El-Bekarah 237'de [[passage/quran-2-237|ceyiz konusunda bağışlamayı takvayla ilişkilendirir]] ve En-Nur 22'de [[passage/quran-24-22|bağışlanma ve af çağrısında]] bulunur. {cite:tanzil-quran} Ebu Hureyre'nin hadisinde, Allah bir hizmetkârı sadece onurla bağışlar. {cite:sahih-muslim 2588} Aişe, Peygamber'in sadece Allah'ın kutsallığının ihlal edildiği için intikamını aldığını söyler. {cite:sahih-al-bukhari 6126} Leylat el-Kadr için ona öğrettiği duada, Allah'tan af diledi çünkü O bağışlayıcıdır ve affetmeyi sever. {cite:jami-al-tirmidhi 3513} Hudud (hudud) hadisinde: "Bölge cezalarını aranızda yeniden verin, çünkü ulaştığım her ceza muazzamdır." {cite:sunan-abi-dawud 4376}
+
+## AboutIslam makalesi
+AboutIslam adlı bir makalede, Müftü, bu dünyada bir kişiyi anlaşmazlığını Kıyamet Günü'ne ertelemek yerine affetmenizi ve Allah'ın ona merhametle davranmasını ummanızı ister. {cite:aboutislam-forgive-menk}
 
 ## Gerçeğe göre yargısı
 Eğer hak tamamen hizmetkâra aitse, affedilmesi tavsiye edilir; ancak eğer Tanrı'ya ait bir haksa, örneğin hudud, yargıca sevk edildikten sonra affedilmez {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11675}.
@@ -18,7 +24,7 @@ Hukukçular, kan, irin ve sokak çamuru gibi küçük kirli şeyler için aff, z
 Önlem kaldırılır, alacaklı borçludan muaf tutulur ve eş çeyizden tamamen veya kısmen {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11680} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11681} muaf tutulur.
 
 ## İntikam olarak
-Af, intikam için yasalaştırılır; bazı hak sahibi kişiler affederse, intikam çoğunluğa göre feragat edilir ve diğerlerinin payı tersine çevrilir. Hukukçular, ölümden önce yaralanma sonrası affın etkisi, iyileşme hakkı ve mal üzerindeki affın {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11681}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11683}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11689}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11690} konularında farklı görüşler sergiler.
+Aff, intikam için belirlenir; bazı hak eden kişiler affedilirse, intikam kaldırılır ve diğerlerinin payı paraya dönüşür. Ansiklopedi, Yoldaşların bu konudaki uzlaşmasını bildirir. Hukukçular, ölümden önce yaralanmadan sonra affetmenin etkisi, iyileşme uygunluğu ve mülke affedilme {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11681}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11683}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11689}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11690} konularında farklı görüşler sergiler.
 
 ## Sınırlarda ve cezada
 Zina ve hırsızlık cezasında af yoktur. İftira cezası konusunda anlaşmazlıklar vardır. Çoğunluk, insan hakkı veya Sultanlık {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11691}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11692}, {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11693} ile ilgili olup olmamasına bağlı olarak takdire bağlı cezalarda af kabul eder.
