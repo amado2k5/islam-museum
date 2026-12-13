@@ -269,6 +269,11 @@ scope_notes:
     attention to their other uses. Where a lesson gives a passage composed or paraphrased for the course in place of a historical text, it is labelled as such and is a practice reconstruction, not evidence; a reading marked library, purchase or onsite is an optional companion, and every required outcome can be met from the lessons themselves. The course is not a modern mathematics course and assumes only the
     mathematics of SCI301 and its bridge unit.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/SSP410/review-log.json"

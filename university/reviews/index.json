@@ -1134,6 +1134,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "SSP410",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/SSP410/review-log.json",
+   "review_file": "reviews/SSP410/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 23,
+     "medium": 75,
+     "low": 11
+    },
+    "total": 109,
+    "by_decision": {
+     "fixed": 109,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
