@@ -657,3 +657,4 @@ GEMINI: newmuslimacademy.org — who owns or runs the Academy, its legal status 
 GEMINI: Muhammad ibn Salih al-Uthaymin and Muhammad Salih al-Munajjid, first used as answerers in this index: find a defined source other than Wikipedia that states each one's Sunni affiliation. The card rests on the Wikipedia infobox.
 GEMINI: Salih al-Fawzan: person/saleh-al-fawzan on origin/main records sunni-hanbali as documented, resting on Wikipedia and Wikidata. A defined source other than these two stating the affiliation would strengthen it; nothing read shows a tie to a listed organisation.
 GEMINI: Muhammad Zubayr Siddiqi (answerer on an AboutIslam page about food cooked with wine): a dated source on his training and affiliation; the page is held.
+GEMINI: Salih al-Fawzan rest on Wikipedia for affiliation. Find a defined source other than Wikipedia stating the Sunni affiliation, and confirm no tie to an organisation on the museum block list.

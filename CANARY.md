@@ -16,6 +16,10 @@ open a new block on top with the new version and today's date.
 ## v3.5.1 — 2026-12-13
 
 ### Added
+- The fatwa index gains 25 more AboutIslam questions on family, food, money and daily life, each with who answered, the page date and a link and no answer text. 9 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains 25 more AboutIslam questions on worship, fasting, zakat and belief, each with who answered, the page date and a link and no answer text. 7 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains 25 more AboutIslam questions on prayer, purity and slaughter, each with who answered, the page date and a link and no answer text. 6 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- The fatwa index gains 25 more AboutIslam questions on the pilgrimage, the sacrifice and prayer, each with who answered, the page date and a link and no answer text. 5 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains 25 more AboutIslam questions on belief, the Qur'an, the Prophet and knowledge, each with who answered, the page date and a link and no answer text. 12 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains 25 more AboutIslam questions on work, family, society and daily conduct, each with who answered, the page date and a link and no answer text. 15 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains 25 more AboutIslam questions on pilgrimage, fasting, sacrifice and prayer, each with who answered, the page date and a link and no answer text. 4 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
