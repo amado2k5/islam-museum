@@ -44,7 +44,7 @@ export function shell(site, lang, { page, title, desc, body, rest = "", altRest 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc || T("site.desc"))}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+${site.target === "release" ? '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">' : '<meta name="robots" content="noindex, nofollow">'}
 <link rel="canonical" href="${HOST}/${lang}/${rest}">
 ${alts}
 <meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc || T("site.desc"))}"><meta property="og:type" content="website"><meta property="og:url" content="${HOST}/${lang}/${rest}"><meta property="og:image" content="${HOST}/assets/icon.svg"><meta property="og:site_name" content="Open Islamic Education"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="${esc(full)}"><meta name="twitter:description" content="${esc(desc || T("site.desc"))}">
