@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-buying-shares-and-unit-trusts
+class: work
+kind: fatwa
+label: { ar: "شراء الأسهم وصناديق الاستثمار", en: "Buying shares and unit trusts", ur: "حصص اور یونٹ ٹرسٹ خریدنا", fr: "Acheter des actions et des parts de fonds", es: "Comprar acciones y fondos de inversión", tr: "Hisse senedi ve yatırım fonu almak", id: "Membeli saham dan reksa dana" }
+summary:
+  ar: "سؤال عن الاستثمار في أسهم الشركات وصناديق الاستثمار، أجاب عنه المجلس الإسلامي السنغافوري، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 24 يونيو 2022، وفي بياناتها الوصفية 23 يونيو 2022؛ وتذكر الصفحة أن الجواب نُشر أول مرة قبل ذلك."
+  en: "A question about investing in company shares and unit trusts, answered by the Islamic Religious Council of Singapore and published in AboutIslam's Ask the Scholar section. The page is dated 24 June 2022 and its metadata 23 June 2022; the page says the answer was first published earlier."
+  ur: "کمپنیوں کے حصص اور یونٹ ٹرسٹ میں سرمایہ کاری کے بارے میں سوال، جس کا جواب اسلامی مذہبی کونسل سنگاپور نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 24 جون 2022 اور اس کے میٹا ڈیٹا میں 23 جون 2022 ہے؛ صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur l'investissement dans des actions et des fonds de placement, à laquelle a répondu le Conseil religieux islamique de Singapour, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 24 juin 2022 et ses métadonnées du 23 juin 2022; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre invertir en acciones de empresas y fondos de inversión, respondida por el Consejo Religioso Islámico de Singapur y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 24 de junio de 2022 y sus metadatos del 23 de junio de 2022; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: şirket hisselerine ve yatırım fonlarına yatırım yapmak. Soruyu cevaplayan: Singapur İslam Dini Konseyi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 24 Haziran 2022, üst verilerindeki tarih ise 23 Haziran 2022; sayfa, cevabın ilk kez daha önce yayımlandığını belirtir."
+  id: "Pertanyaan tentang berinvestasi pada saham perusahaan dan reksa dana, dijawab oleh Majelis Agama Islam Singapura dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 24 Juni 2022 dan metadatanya 23 Juni 2022; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/financial-issues/buying-shares-or-investing-in-companies-with-haram-products-ok/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/trade-in-islam, sources: [source/aboutislam] }
+  - { type: about, target: concept/halal-haram, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by the Islamic Religious Council of Singapore; page date as shown 24 June 2022; page metadata datePublished 2022-06-23 (UTC); the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-11
+status: { review: published, completeness: 1 }

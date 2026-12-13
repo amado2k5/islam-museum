@@ -591,7 +591,7 @@ elective, specialization: Arabic language and literature · 80 hours · 48 lesso
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
-This course reads works that every educated reader of Arabic was once expected to know, in Arabic, with the classical commentaries. The first half is poetry. You learn the form of the ode, enough metre to scan a line, and how early verse was transmitted, including the old and the modern debate over its authenticity. You read the ode of Imru' al-Qays in full with al-Zawzani and substantial parts of four other suspended odes. You follow poetry into the Umayyad period with the ode of Ka'b b. Zuhayr, the flytings and the love poets, then to the Abbasid moderns: Abu Tammam and the quarrel he caused, al-Mutanabbi and al-Ma'arri. A module covers al-Andalus and the poetry of devotion. The second half is prose: early oratory and epistles, Ibn al-Muqaffa', al-Jahiz and the anthologists of adab, the maqamas of al-Hamadhani and al-Hariri, and later memoir. A module on the classical critics asks how the canon was made. Throughout you practise the slow, annotated reading that the commentators model, and you compare their readings with those of modern scholars.
+This course reads works that every educated reader of Arabic was once expected to know, in Arabic, with the classical commentaries. The first half is poetry. You learn the form of the ode, enough metre to scan a line, and how early verse was transmitted, including the old and the modern debate over its authenticity. You read the key passages of the ode of Imru' al-Qays in the lessons and the whole ode in an edition with al-Zawzani, and selected passages of four other suspended odes. You follow poetry into the Umayyad period with the ode of Ka'b b. Zuhayr, the flytings and the love poets, then to the Abbasid moderns: Abu Tammam and the quarrel he caused, al-Mutanabbi and al-Ma'arri. A module covers al-Andalus and the poetry of devotion. The second half is prose: early oratory and epistles, Ibn al-Muqaffa', al-Jahiz and the anthologists of adab, the maqamas of al-Hamadhani and al-Hariri, and later memoir. A module on the classical critics asks how the canon was made. Throughout you practise the slow, annotated reading that the commentators model, and you compare their readings with those of modern scholars. The lessons print selected passages; whole works are read in editions from the reading list, and passages composed for teaching are labelled. The hours are indicative; whole works and the annotated reading take longer.
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
@@ -809,7 +809,7 @@ This course completes the Education and computational humanities track. DSP410 p
 
 #### ESP512: Contemporary social research: ethics, evidence and the case study
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 8 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 48 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
 
 *Learn the ethics of research on people and communities, how to read surveys, statistics and published studies critically, how to review a body of research, and complete the track with an ethical research case study built only on public data and published work.*
 

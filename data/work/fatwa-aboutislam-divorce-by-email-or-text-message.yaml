@@ -1,0 +1,25 @@
+id: work/fatwa-aboutislam-divorce-by-email-or-text-message
+class: work
+kind: fatwa
+label: { ar: "الطلاق بالبريد الإلكتروني أو الرسائل النصية", en: "Divorce by email or text message", ur: "ای میل یا ایس ایم ایس سے طلاق", fr: "Le divorce par courriel ou SMS", es: "El divorcio por correo electrónico o mensaje de texto", tr: "E-posta veya kısa mesajla boşama", id: "Talak lewat surel atau pesan singkat" }
+summary:
+  ar: "سؤال عن وقوع الطلاق المرسل عبر البريد الإلكتروني أو رسالة الهاتف، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 20 يناير 2025، وفي بياناتها الوصفية 19 يناير 2025؛ وتذكر الصفحة أن الجواب نُشر أول مرة قبل ذلك."
+  en: "A question about whether a divorce sent by email or text message takes effect, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 20 January 2025 and its metadata 19 January 2025; the page says the answer was first published earlier."
+  ur: "ای میل یا ایس ایم ایس سے بھیجی گئی طلاق کے واقع ہونے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 20 جنوری 2025 اور اس کے میٹا ڈیٹا میں 19 جنوری 2025 ہے؛ صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur la validité d'un divorce envoyé par courriel ou SMS, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 20 janvier 2025 et ses métadonnées du 19 janvier 2025; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre la validez de un divorcio enviado por correo electrónico o mensaje de texto, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 20 de enero de 2025 y sus metadatos del 19 de enero de 2025; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: e-posta veya kısa mesajla gönderilen boşamanın geçerli olup olmadığı. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 20 Ocak 2025, üst verilerindeki tarih ise 19 Ocak 2025; sayfa, cevabın ilk kez daha önce yayımlandığını belirtir."
+  id: "Pertanyaan tentang keabsahan talak yang dikirim lewat surel atau pesan singkat, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 20 Januari 2025 dan metadatanya 19 Januari 2025; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/family/is-it-permissible-for-a-muslim-to-divorce-by-e-mail-or-sms/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/talaq, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 20 January 2025; page metadata datePublished 2025-01-19 (UTC); the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-5
+status: { review: published, completeness: 1 }

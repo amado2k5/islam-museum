@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-a-lease-after-the-death-of-the-lessor
+class: work
+kind: fatwa
+label: { ar: "عقد الإيجار بعد وفاة المؤجر", en: "A lease after the lessor's death", ur: "مالک کی وفات کے بعد کرایہ داری", fr: "Le bail après le décès du bailleur", es: "El arrendamiento tras la muerte del arrendador", tr: "Kiraya verenin ölümünden sonra kira sözleşmesi", id: "Sewa setelah pemberi sewa wafat" }
+summary:
+  ar: "سؤال عن انتهاء عقد الإيجار بوفاة المؤجر وحق الورثة في فسخه، أجابت عنه دائرة الإفتاء العام الأردنية، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 1 أغسطس 2017، وفي بياناتها الوصفية 31 يوليو 2017."
+  en: "A question about whether a lease ends on the death of the lessor and whether the heirs may cancel it, answered by Jordan's General Iftaa Department and published in AboutIslam's Ask the Scholar section. The page is dated 1 August 2017 and its metadata 31 July 2017."
+  ur: "مالک کی وفات سے کرایہ داری ختم ہونے اور ورثا کے اسے فسخ کرنے کے حق کے بارے میں سوال، جس کا جواب اردن کے جنرل افتاء ڈیپارٹمنٹ نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 1 اگست 2017 اور اس کے میٹا ڈیٹا میں 31 جولائی 2017 ہے۔"
+  fr: "Une question pour savoir si le bail prend fin au décès du bailleur et si les héritiers peuvent le résilier, à laquelle a répondu le Département général de l'iftaa de Jordanie, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 1er août 2017 et ses métadonnées du 31 juillet 2017."
+  es: "Una pregunta sobre si el arrendamiento termina con la muerte del arrendador y si los herederos pueden rescindirlo, respondida por el Departamento General de Iftaa de Jordania y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 1 de agosto de 2017 y sus metadatos del 31 de julio de 2017."
+  tr: "Konu: kiraya verenin ölümüyle sözleşmenin sona erip ermediği ve mirasçıların feshedip edemeyeceği. Soruyu cevaplayan: Ürdün Genel Fetva Dairesi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 1 Ağustos 2017, üst verilerindeki tarih ise 31 Temmuz 2017."
+  id: "Pertanyaan tentang apakah sewa berakhir karena pemberi sewa wafat dan bolehkah ahli waris membatalkannya, dijawab oleh Departemen Fatwa Umum Yordania dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 1 Agustus 2017 dan metadatanya 31 Juli 2017."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/financial-issues/death-lessor-entitle-heirs-rescind-rent-contract/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/ijara, sources: [source/aboutislam] }
+  - { type: about, target: concept/mirath, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Jordan's General Iftaa Department; page date as shown 1 August 2017; page metadata datePublished 2017-07-31 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-9
+status: { review: published, completeness: 1 }

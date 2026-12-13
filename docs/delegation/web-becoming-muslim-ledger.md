@@ -1,0 +1,12 @@
+- 2026-12-13 | web-becoming-muslim-1 | 5 new questions, 12 new source pages, 8 records enriched. Sunni sources; SeekersGuidance and NewMuslims.com not used.
+- Leaning check: the pages used are from IslamWeb (the Qatar Ministry of Endowments fatwa portal), IslamQA and the official Ibn Baz archive, all Sunni and largely Salafi or Hanbali-leaning; Hanafi, Maliki and Shafii positions appear only as these pages report them.
+- The schools on male circumcision are cited to al-Mawsua al-Fiqhiyya p.7551 as the museum record concept/khitan-circumcision already cites it; that page was not reread.
+- Cited only as the pages quote them, not read in the original: al-Mughni 1/101, al-Nawawi on Sahih Muslim, the Permanent Committee fatwa.
+- The two answers on telling family concern particular askers; only the advice is restated, with no details about the asker beyond what the advice needs.
+- 2026-12-13 | web-becoming-muslim-1 exclusion proposal | exhibit/path-creed-iman | the verified packet entr-path-rooms-03 already edits this file; two packets may not edit it at once
+- 2026-12-13 | web-becoming-muslim-1 exclusion proposal | exhibit/path-islam-in-30-minutes | a new step would change the step count and prose in all seven languages; nothing else cited to add
+- 2026-12-13 | web-becoming-muslim-1 exclusion proposal | concept/islam-din, concept/five-pillars, question/what-are-five-pillars, question/what-is-islam | nothing in the sources read adds to what these records already cite about becoming Muslim
+- 2026-12-13 | web-becoming-muslim-1 exclusion proposal | concept/shirk | no source read here gives a general Sunni definition beyond what the record holds
+- 2026-12-13 | web-becoming-muslim-1 exclusion proposal | concept/maana-al-shahadatayn | only a one-line gloss was available (given in the new question); kept out to stay within 25 entities
+- 2026-12-13 | web-becoming-muslim-1 exclusion proposal | practice/greeting-salam | no new cited material on the greeting of or to a new Muslim was read
+- 2026-12-13 | web-becoming-muslim-1 exclusion proposal | IslamWeb fatwas 33821, 65903, 300157 and search-result summaries | read or listed but not cited: they duplicate cited pages, or were not read in full
