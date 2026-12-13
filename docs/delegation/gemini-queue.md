@@ -665,3 +665,4 @@ GEMINI: concept/laylat-al-qadr - Ibn Kathir's judgement on the report of al-Tirm
 GEMINI: Abd al-Karim al-Khudayr (answerer on muslim-creed/is-prophet-muhammad-dead): a defined source stating his Sunni affiliation and showing no tie to a listed organisation; the page is held.
 GEMINI: Abd al-Rahman al-Barrak (answerer on funeral/funeral-prayer-anonymous-woman-recommended): a defined source stating his Sunni affiliation and showing no tie to a listed organisation; the page is held.
 GEMINI: Abd Allah ibn Jibrin rests on Wikipedia for affiliation. Find a defined source other than Wikipedia stating the Sunni affiliation, and confirm no tie to an organisation on the museum block list.
+GEMINI: concept/qaswat-al-qalb-wa-amradih | is there a sound hadith number for hearts being between two fingers of the Merciful in Sahih Muslim | card cites al-Tirmidhi 2140 only | the local Muslim epub entry 2654 did not show that text | the Abd al-Baqi number
