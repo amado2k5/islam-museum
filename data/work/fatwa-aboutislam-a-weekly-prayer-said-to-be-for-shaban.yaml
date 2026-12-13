@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-a-weekly-prayer-said-to-be-for-shaban
+class: work
+kind: fatwa
+label: { ar: "صلاة متداولة في شعبان", en: "A prayer circulated for Shaban", ur: "شعبان سے منسوب ایک نماز", fr: "Une prière attribuée au mois de chaabane", es: "Una oración atribuida a shaban", tr: "Şaban'a atfedilen bir namaz", id: "Salat yang dinisbahkan pada bulan Syakban" }
+summary:
+  ar: "سؤال عن صحة خبر متداول في صلاة ركعتين كل خميس من شعبان، أجاب عنه الشيخ محمد صالح المنجد، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 23 يناير 2026، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 13 فبراير 2024، وهو أقدم تاريخ فيُعتمد هنا؛ وتذكر الصفحة أن الجواب نُشر أول مرة قبل ذلك."
+  en: "A question about the soundness of a circulated report about a special two-unit prayer on Thursdays in Sha'ban, answered by Sheikh Muhammad Salih al-Munajjid and published in AboutIslam's Ask the Scholar section. The page shows 23 January 2026, but its metadata records first publication on 13 February 2024, taken here as the earliest date; the page says the answer was first published earlier."
+  ur: "شعبان کی ہر جمعرات کو دو رکعت کی ایک مشہور روایت کی صحت کے بارے میں سوال، جس کا جواب شیخ محمد صالح المنجد نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 23 جنوری 2026 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 13 فروری 2024 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے؛ صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur l'authenticité d'un récit diffusé sur une prière de deux unités chaque jeudi de chaabane, à laquelle a répondu le cheikh Muhammad Salih al-Munajjid, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 23 janvier 2026, mais ses métadonnées indiquent une première publication le 13 février 2024, date la plus ancienne retenue ici; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre la autenticidad de un relato difundido sobre una oración de dos ciclos cada jueves de shaban, respondida por el jeque Muhammad Salih al-Munajjid y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 23 de enero de 2026, pero sus metadatos registran una primera publicación el 13 de febrero de 2024, la fecha más antigua y la que aquí se toma; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: Şaban'ın her perşembesinde kılınacak iki rekatlık namazla ilgili dolaşan rivayetin sıhhati. Soruyu cevaplayan: Şeyh Muhammed Salih el-Müneccid. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 23 Ocak 2026 tarihi görünür; ancak üst verileri ilk yayımı 13 Şubat 2024 olarak kaydeder ve burada bu en erken tarih esas alınır; sayfa, cevabın ilk kez daha önce yayımlandığını belirtir."
+  id: "Pertanyaan tentang kesahihan riwayat yang beredar tentang salat dua rakaat setiap Kamis di bulan Syakban, dijawab oleh Syekh Muhammad Salih al-Munajjid dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 23 Januari 2026, tetapi metadatanya mencatat penerbitan pertama pada 13 Februari 2024, yang di sini diambil sebagai tanggal paling awal; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/hadith-ask-the-scholar/hadith-special-prayer-shaban-authentic/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/shaban-month, sources: [source/aboutislam] }
+  - { type: about, target: practice/salah, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Muhammad Salih al-Munajjid; page date as shown 23 January 2026; page metadata datePublished 2024-02-13 (UTC), kept as the earliest defensible date; the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-9
+status: { review: published, completeness: 1 }

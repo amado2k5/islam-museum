@@ -70,8 +70,8 @@ const FIX = [[/\bعن أبو /g, "عن أبي "], [/بالشهادتان/g, "ب�
 const fix = (s) => FIX.reduce((t, [re, v]) => t.replace(re, v), s).replace(/^```(?:json)?|```$/g, "").trim();
 
 // ---------- the model ----------
-async function chat(system, user, host) {
-  const body = { model: MODEL, stream: false, think: false, format: "json", options: { temperature: 0.2, num_ctx: 16384, num_predict: 8192 }, messages: [{ role: "system", content: system }, { role: "user", content: user }] };
+async function chat(system, user, host, { plain = false, predict = 8192 } = {}) {
+  const body = { model: MODEL, stream: false, think: false, ...(plain ? {} : { format: "json" }), options: { temperature: 0.2, num_ctx: 16384, num_predict: predict }, messages: [{ role: "system", content: system }, { role: "user", content: user }] };
   const r = await fetch(`${host}/api/chat`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(900000) });
   if (!r.ok) throw new Error(`ollama ${r.status}: ${(await r.text()).slice(0, 200)}`);
   return (await r.json()).message.content;
@@ -103,11 +103,26 @@ async function translateAll(items, head, host) {
     const res = await translateBatch(b.map((i) => items[i]), head, host);
     b.forEach((i, j) => { out[i] = res[j]; });
   }
-  // What did not come back right goes again, alone, twice at most.
+  // What did not come back right goes again, alone: once in JSON, then up to twice as plain text.
+  for (let i = 0; i < items.length; i++) if (out[i] === null) out[i] = (await translateBatch([items[i]], head, host))[0];
   for (let attempt = 0; attempt < 2; attempt++) {
-    for (let i = 0; i < items.length; i++) if (out[i] === null) out[i] = (await translateBatch([items[i]], head, host))[0];
+    for (let i = 0; i < items.length; i++) if (out[i] === null) out[i] = await translatePlain(items[i], head, host);
   }
   return out;
+}
+
+/** One stretch as plain text, for what JSON mode cannot carry: a quotation mark in the Arabic sends the model into a
+ * run of blank space. Returns the string, or null. */
+async function translatePlain(x, head, host) {
+  const n = gaps(x.s);
+  const system = SYSTEM.replace(/You receive a JSON object[\s\S]*?Rules:/, "You receive one stretch of a lesson. Rules:").replace("10. Output only the JSON object.", "10. Output only the Arabic translation of the stretch, on one line: no JSON, no preface.");
+  const note = n ? `\nThe stretch has exactly ${n} {{ }} pairs: the Arabic must have exactly ${n}.` : "";
+  let v = "";
+  try { v = await chat(system, `${head}${note}\n\nTranslate into Arabic:\n${x.s}`, host, { plain: true, predict: Math.min(8192, 512 + x.s.length * 2) }); } catch { return null; }
+  v = v.trim().replace(/^```\w*\s*|\s*```$/g, "").replace(/\s*\n\s*/g, " ");
+  if (!v) return null;
+  if (!n) v = v.replace(/\{\{([^{}]*)\}\}/g, "$1");
+  return gaps(v) === n ? fix(v) : null;
 }
 
 // ---------- one lesson ----------
@@ -125,8 +140,25 @@ async function lesson(code, l, spec, host) {
   const tr = await translateAll(items, head, host);
   const missing = tr.filter((x) => x === null).length;
   if (missing) throw new Error(`${missing} of ${items.length} stretches did not come back right: ${items.filter((_, i) => tr[i] === null).map((x) => JSON.stringify(x.s.slice(0, 80))).join(" | ")}`);
-  const got = tr.map(toRuns);
-  const { md, notes } = finishLesson(raw, got, { lang: LANG, code, file: rel(l.file), sha: sha256(raw), engine: ENGINE, run: RUN });
+  const finish = () => finishLesson(raw, tr.map(toRuns), { lang: LANG, code, file: rel(l.file), sha: sha256(raw), engine: ENGINE, run: RUN });
+  let result;
+  for (let attempt = 0; !result; attempt++) {
+    try { result = finish(); } catch (e) {
+      // An exercise whose answers or choices no longer agree: translate that exercise's stretches again, together.
+      const ids = [...new Set([...e.message.matchAll(/(?:exercise|cloze|classify|label) (q\d+)/g)].map((m) => m[1]))];
+      if (attempt >= 2 || !ids.length) throw e;
+      const bare = (s) => s.replace(/[{}*]/g, "");
+      for (const id of ids) {
+        const block = [...raw.matchAll(/```exercise\n([\s\S]*?)```/g)].map((m) => m[1]).find((b) => new RegExp(`^id: ${id}$`, "m").test(b));
+        if (!block) throw e;
+        const idx = items.map((x, i) => i).filter((i) => bare(block).includes(bare(items[i].s)));
+        const note = `${head}\nThese stretches belong to one exercise. A first translation failed this check: ${e.message.slice(0, 200)}. Every answer in a sentence between {{ }} must be worded exactly as its choice in the list of choices, the same answer must be worded the same each time, and different English choices must get different Arabic wording.`;
+        const res = await translateBatch(idx.map((i) => items[i]), note, host);
+        idx.forEach((i, j) => { if (res[j] !== null) tr[i] = res[j]; });
+      }
+    }
+  }
+  const { md, notes } = result;
   const hits = scanBlocked({ [`${code}/${l.id}`]: md });
   if (hits[`${code}/${l.id}`]) throw new Error("names a blocked organisation: " + hits[`${code}/${l.id}`].join("; "));
   fs.writeFileSync(translationOf(l.file, LANG), md);
