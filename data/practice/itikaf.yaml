@@ -17,7 +17,7 @@ summary:
   ur: "عبادت کے لیے مسجد میں قیام کرنا، خصوصاً رمضان کے آخری عشرہ میں؛ نبی نے اسے اپنی وفات تک اور آپ کے بعد آپ کی ازواج مطہرات کو برقرار رکھا۔"
   tr: "Özellikle Ramazan'ın son on gecesinde ibadet etmek için camide kaldı; Peygamber vefat edene kadar i'tikaf etti, ondan sonra eşleri ise tikif tuttu."
   id: "Ia tinggal di masjid untuk beribadah, terutama selama sepuluh malam terakhir Ramadan; Nabi merayakan i'tikaf hingga wafat, dan istri-istrinya setelahnya merayakan i'tikaf."
-wings: []
+wings: [living]
 themes: [worship-and-the-pillars, sacred-time]
 obligation: recommended
 when:
@@ -33,14 +33,14 @@ relations:
   target: passage/quran-2-187
   sources: [source/tanzil-quran]
 external_ids: { wikidata: "Q3241108" }
-sources: [source/tanzil-quran, source/sahih-al-bukhari, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/islamenc]
+sources: [source/tanzil-quran, source/sahih-al-bukhari, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/islamenc, source/sahih-muslim, source/aboutislam-itikaf-rhodus]
 provenance:
   layer: own-research
-  source: Qur'an refs via Tanzil; fiqh via standard madhhab literature
+  source: "Qur'an refs via Tanzil; fiqh via standard madhhab literature; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-1): hadith, school positions on the place, a woman's retreat, length and fasting (Kuwaiti fiqh encyclopaedia pp. 3001-3004), one attributed AboutIslam note"
   generated_by: Devin (SWE-2 High), practices lane
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 3
   generated_by: Devin (SWE-2 High), 2026-10-16
 tags: [ibadat-browser, ibadat-practices, ibadat-sawm]

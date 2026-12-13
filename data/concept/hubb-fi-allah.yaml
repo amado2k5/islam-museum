@@ -23,14 +23,10 @@ regions: [global]
 periods: [period/prophetic-era]
 relations:
   - { type: based_on, target: concept/ukhuwwa }
-sources:
-  - source/sahih-al-bukhari
-  - source/sahih-muslim
-  - source/muwatta-malik
-  - source/islamenc
+sources: [source/sahih-al-bukhari, source/sahih-muslim, source/muwatta-malik, source/islamenc, source/sunan-abi-dawud, source/aboutislam-love-best]
 provenance:
   layer: own-research
-  source: "Sahih al-Bukhari 660 and Sahih Muslim 1031 (the seven shaded); Muwatta, kitab al-shi'r ⁦(التحابب)⁩"
+  source: "Sahih al-Bukhari 660 and Sahih Muslim 1031 (the seven shaded); Muwatta, kitab al-shi'r ⁦(التحابب)⁩ (enriched 13 December 2026, Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-2)"
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: ukhuwwa-browser-seeds

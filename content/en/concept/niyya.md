@@ -1,11 +1,29 @@
 ---
-id: concept/niyya
-lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+id: "concept/niyya"
+lang: "en"
+source_lang: "ar"
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Claude (claude-sonnet-5-5), draft translation of the sections written or corrected on 13 December 2026"]
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-5", "source": "content/ar/concept/niyya.md"}
 ---
 ## Overview
 *Niyya* (intention) is the purpose and will from which the deed arises. [[person/ibn-rajab|Ibn Rajab]] notes that in the words of the scholars it has two meanings. The first is distinguishing acts of worship from one another and from customs, which is the prevalent usage in the books of jurists. The second is distinguishing the aim of the deed: whether it is for God alone or for something else, which is prevalent in the speech of the early generations and is the companion of sincerity. {cite:ibn-rajab-jami-ulum-hikam p.29-69}
+
+## In the Qur'an and hadith
+The Qur'an commands worshipping God with sincere devotion to Him in [[passage/quran-98-5|Qur'an 98:5]]. {cite:tanzil-quran} In the hadith of Umar, deeds are by intentions and each person has what he intended, illustrated by emigration to God and His Messenger and emigration for worldly gain or to marry a woman. {cite:sahih-al-bukhari 1} {cite:sahih-muslim 1907} In the hadith of Abu Hurayra, God does not look at forms and wealth but at hearts and deeds. {cite:sahih-muslim 2564} In the hadith of Ibn Abbas, whoever intends a good deed and does not do it has a full good deed written for him. {cite:sahih-al-bukhari 6491}
+
+## How the jurists define it
+The Hanafis defined it as intending obedience and drawing near to God in bringing about the act; the Malikis as a person's intending in his heart what he means by his act; the Shafi'is as intending a thing together with doing it; the Hanbalis as the heart's resolve to perform an act of worship to draw near to God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16314} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16315}
+
+## What needs it
+Where the outward act is enough to secure its purpose, as in paying debts, returning deposits and maintaining relatives, the duty is discharged even without intention; where the outward form is not enough, as with prayer, purification, fasting and the rites of pilgrimage, intention is needed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16316}
+
+:::perspectives
+- **Sunni, Most jurists: the Hanafis, the Malikis on the stronger view, the Hanbalis and one Shafi'i opinion**: intention is a condition of acts of worship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16317}
+- **Most Shafi'is**: intention is an integral part of them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16317}
+:::
+
+## An article on AboutIslam
+Jamal Badawi holds, in an article on AboutIslam, that ordinary lawful acts, such as eating, spending on one's family or planting a tree, become worship through a good intention. {cite:aboutislam-intentions-badawi}
 
 ## The hadith on intentions
 On the hadith "deeds are only by intentions," al-Shafi'i held that it is a third of knowledge, and that it enters into seventy chapters of jurisprudence. Al-Bukhari opened his *Sahih* with it. {cite:ibn-rajab-jami-ulum-hikam p.29-69}

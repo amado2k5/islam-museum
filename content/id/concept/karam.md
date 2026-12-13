@@ -2,11 +2,18 @@
 id: concept/karam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/karam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/concept/karam.md}
 ---
+
 ## Ringkasan
-Menurut Sheikh Omar Abdul Kafi, kemurahan hati adalah memberi tanpa ditanya kepada siapa ia memberi atau berapa banyak yang ia berikan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:13:00}. Ia percaya bahwa makna ini hanya berlaku untuk kebenaran kepada Tuhan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:00}, yang menyediakan untuk semua orang dan menjaga matahari, hujan, dan udara {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:15:00}.
+Kemurahan hati menciptakan kemurahan hati dengan kekayaan dan diri dalam cara-cara kebaikan. Hadits menggambarkan Nabi sebagai orang yang paling murah hati, dan ia adalah yang terbaik di Ramadan. {cite:sahih-al-bukhari 6}
+
+## Dalam Al-Qur'an dan Hadis
+Al-Qur'an mengaitkan pencapaian kebenaran dengan pengeluaran dari apa yang dicintai seseorang: [[passage/quran-3-92|Al-Imran 92]]. {cite:tanzil-quran} Anas berkata bahwa Nabi tidak pernah ditanya tentang Islam tentang apa pun kecuali bahwa dia memberikannya, dan bahwa dia memberikan seekor domba di antara dua gunung. {cite:sahih-muslim 2312} Dalam hadis Ibn Umar: "Kelebihan lebih baik daripada tangan bawah," dan keunggulan dijelaskan sebagai pengeluaran. {cite:sahih-al-bukhari 1429} Dan dalam hadis Abu Huraira: "Amal tidak mengurangi kekayaan." {cite:sahih-muslim 2588} Di antara kemurahan hati adalah menghormati tamu, dan hadis mengaitkannya dengan iman kepada Allah dan Hari Terakhir. {cite:sahih-al-bukhari 6019}
+
+## Di seorang penulis di situs AboutIslam
+Aisha Stacey di AboutIslam percaya bahwa kemurahan hati tidak terbatas pada uang tetapi juga mencakup waktu dan perilaku baik, dan bahwa itu bukan tentang memberi apa yang sudah tidak berguna, melainkan tentang memberi apa yang dibutuhkan dan dicintai. {cite:aboutislam-generosity-stacey}
 
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 08)
 

@@ -1,12 +1,24 @@
 ---
-id: concept/ihsan
-lang: ar
-source_lang: ar
+id: "concept/ihsan"
+lang: "ar"
+source_lang: "ar"
 translators: []
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-4", "source": "sources cited in the text; see the data record"}
 ---
-
 ## موجز
 «الإحسان» هو الذي عرّفه النبي في حديث جبريل بقوله: «أن تعبد الله كأنك تراه، فإن لم تكن تراه فإنه يراك» {cite:sahih-al-bukhari 50}.
+
+## في القرآن
+يأمر القرآن بالإحسان ويذكر أن الله يحب المحسنين في [[passage/quran-2-195|البقرة 195]]، ويقرنه بالعدل في [[passage/quran-16-90|النحل 90]]. {cite:tanzil-quran}
+
+## حديث جبريل من رواية عمر
+يرويه مسلم عن عمر بن الخطاب، وفيه أن السائل سأل عن الإيمان والإسلام والإحسان والساعة، ثم أخبر النبي أنه جبريل جاء يعلّم الناس دينهم. {cite:sahih-muslim 8}
+
+## الإحسان في كل شيء
+في حديث شداد بن أوس أن الله كتب الإحسان على كل شيء، ومن أمثلته فيه الإحسان في القتل والذبح، وأن يحدّ الذابح شفرته ويريح ذبيحته. {cite:sahih-muslim 1955} فالكلمة في النصوص تشمل إتقان العبادة والرفق بالمخلوقات.
+
+## مقال في AboutIslam
+يشبّه مقال لفريق «Discovering Islam» على AboutIslam حال المحسن بحال سائق يقود وهو يعلم أنه مُراقَب، فيزداد انتباهه لما يفعل. {cite:aboutislam-ihsan-discovering}
 
 ## موضعه في الحديث
 يجيء الإحسان ثالثاً بعد سؤالين عن [[concept/iman|الإيمان]] و[[concept/islam-din|الإسلام]] {cite:sahih-al-bukhari 50}. والحديث هو الذي أورده البخاري في «كتاب الإيمان» بباب سؤال جبريل النبي {cite:sahih-al-bukhari 50}.

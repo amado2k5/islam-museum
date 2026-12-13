@@ -1,0 +1,1260 @@
+{
+ "course": "QSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 358,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T23:30:29Z",
+  "chat_ended": "2026-12-12T23:49:53Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (88 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (42 findings, ids QSP511-R2-*): a further selective pass at our request. Model not shown in the interface. Positions of the mufassirun and rhetoricians were checked against pages opened through a fetch tool that returns a model's report of each page, not the raw text, and OpenITI texts; no printed volume or page numbers were verified or added. Where no page could be opened, source blocks are labelled as composed summaries or invented examples.",
+  "review_file": "reviews/QSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/QSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 1,
+   "high": 58,
+   "medium": 67,
+   "low": 4
+  },
+  "total": 130,
+  "by_decision": {
+   "fixed": 130,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "QSP511-001",
+   "severity": "high",
+   "location": "All / specification",
+   "summary": "Sunni ordering is explicitly reversed.",
+   "decision": "fixed",
+   "reason": "Description no longer names al-Zamakhshari first for every topic; Sunni positions stated first where doctrine is at issue; 2.4 and 7.4 reordered; the Kashshaf kept as start of the reception line, labelled Mu'tazili.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-002",
+   "severity": "high",
+   "location": "All / specification and 1.1–12.4",
+   "summary": "Unverified source summaries are presented as readings.",
+   "decision": "fixed",
+   "reason": "partial: source blocks either re-paraphrased from texts opened online (and say so) or relabelled as composed study summaries or invented examples; speculative attributions removed from keys and models where checked.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-003",
+   "severity": "high",
+   "location": "All / specification and lessons",
+   "summary": "Source access and locator gaps.",
+   "decision": "fixed",
+   "reason": "partial: online texts named for the entries actually opened (quran-tafsir.net, OpenITI, khzanah.com, shamela); added what to do without a library and 'not read'; no printed volume or page could be verified, so none was added.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-004",
+   "severity": "medium",
+   "location": "All / specification and lessons",
+   "summary": "No transparent time budget for lengthy readings.",
+   "decision": "fixed",
+   "reason": "partial: formative note says times are estimates and a reader may stop at the named passage; 12.3 has a time plan; no per-segment timings for every lesson.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-005",
+   "severity": "medium",
+   "location": "All / specification glossary",
+   "summary": "Technical terminology lacks consistent disambiguation.",
+   "decision": "fixed",
+   "reason": "partial: glossary entries tightened (balagha, ijaz distinguished from i'jaz, tamthil, majaz 'aqli, fasila, mushakala); macrons are not allowed, so spelling is unchanged.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-006",
+   "severity": "high",
+   "location": "All / specification O4, O8 and authentic assessment",
+   "summary": "Unbounded student-created alternatives.",
+   "decision": "fixed",
+   "reason": "Brief and 12.3 allow 'not stated'; anything supplied only for indexing is marked as the learner's own and not attributed; 1.4 says the same.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-007",
+   "severity": "medium",
+   "location": "All / assessment",
+   "summary": "Rubric omits boundary and source-access checks.",
+   "decision": "fixed",
+   "reason": "Added a rubric criterion for reference-only handling, editions, 'not stated' and record status.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-008",
+   "severity": "medium",
+   "location": "All / specification formative and final",
+   "summary": "Adaptive retake and feedback claims not demonstrated.",
+   "decision": "fixed",
+   "reason": "Claim of different passages removed: repeats show the same exercises; a varied final is described as planned.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-009",
+   "severity": "medium",
+   "location": "1.1 pp. 22–28",
+   "summary": "Origin story overgeneralizes.",
+   "decision": "fixed",
+   "reason": "1.1 now names inimitability and philology as major drivers alongside grammar and literary criticism; 'first needed' and 'most' removed, also from the specification.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-010",
+   "severity": "low",
+   "location": "1.1 pp. 25–27",
+   "summary": "Module roadmap contradicts course.",
+   "decision": "fixed",
+   "reason": "Roadmap table corrected (attribute seminar is 7.4; module 11 extends sura 93 with three later commentators).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-011",
+   "severity": "medium",
+   "location": "1.1 pp. 23,26; spec glossary",
+   "summary": "Balagha definition loses fasaha.",
+   "decision": "fixed",
+   "reason": "Balagha now includes fasaha with its conditions, checked against al-Idah (OpenITI); cards, glossary and 2.1 recall synced.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-012",
+   "severity": "medium",
+   "location": "1.2 pp. 30–35",
+   "summary": "False contrast between rhetoric-only and balanced list.",
+   "decision": "fixed",
+   "reason": "1.2 says both accounts treat rhetoric as necessary and neither as sufficient; 'tempered' removed; comparison labelled as the course's own.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-013",
+   "severity": "medium",
+   "location": "1.2 pp. 31–35",
+   "summary": "Theological colour left to learner to identify.",
+   "decision": "fixed",
+   "reason": "partial: says which theological points are not checked and gives 'none identified from a source' as the answer form; no preface passage or Sunni gloss could be verified.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-014",
+   "severity": "medium",
+   "location": "1.3 pp. 37–42",
+   "summary": "Death-date uncertainty not consistently recorded.",
+   "decision": "fixed",
+   "reason": "Variants recorded: al-Jurjani 471 (474 reported), al-Rummani 384 or 386 (both seen on pages).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-015",
+   "severity": "medium",
+   "location": "1.3 pp. 38–42",
+   "summary": "Death-order and similarity are not proof of borrowing.",
+   "decision": "fixed",
+   "reason": "Timeline and worked example now say death order does not show borrowing; 'earliest among the sources consulted'.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-016",
+   "severity": "low",
+   "location": "1.3 pp. 37–38; 1.1, spec r9",
+   "summary": "Unmeasured superlatives.",
+   "decision": "fixed",
+   "reason": "'fullest', 'first rank' and 'first theories' replaced by descriptive wording.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-017",
+   "severity": "high",
+   "location": "1.4 pp. 44–49",
+   "summary": "Misattribution of the 2:2 demonstrative explanation.",
+   "decision": "fixed",
+   "reason": "Verified on quran-tafsir.net: al-Zamakhshari gives completed speech, sender to receiver, or the promised Book; the rank answer is Abu al-Su'ud's. Source block, examples, keys and cards rewritten.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-018",
+   "severity": "medium",
+   "location": "1.4 pp. 44–49",
+   "summary": "Three-part template treated as universal.",
+   "decision": "fixed",
+   "reason": "Three-part anatomy presented as a heuristic with 'not stated' and marked reconstruction.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-019",
+   "severity": "high",
+   "location": "1.4 pp. 44,47–48",
+   "summary": "Close rendering of 1:5 in notes and model.",
+   "decision": "fixed",
+   "reason": "Semantic rendering of 1:5 removed across 1.4, 3.3 and 5.2; verse, clause and device only.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-020",
+   "severity": "medium",
+   "location": "1.4 pp. 44–46,49",
+   "summary": "Unnamed analysts in 2:2 and 2:5.",
+   "decision": "fixed",
+   "reason": "2:5 claims now attributed to al-Zamakhshari and Abu al-Su'ud from their entries.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-021",
+   "severity": "medium",
+   "location": "2.1 pp. 51–56",
+   "summary": "Catalogue caricatures al-Rummani.",
+   "decision": "fixed",
+   "reason": "al-Rummani's definition (checked) added; the criticism is labelled the course's teaching comparison, not al-Jurjani's.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-022",
+   "severity": "medium",
+   "location": "2.1 pp. 51–56",
+   "summary": "Al-Khattabi theological label lacks basis.",
+   "decision": "fixed",
+   "reason": "Unsupported Ash'ari leaning removed; al-Khattabi given as Shafi'i hadith scholar and jurist, stated first.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-023",
+   "severity": "medium",
+   "location": "2.2 pp. 58–63",
+   "summary": "Unverified order of book taught as factual ordering exercise.",
+   "decision": "fixed",
+   "reason": "Outline labelled a thematic map, not chapter order; exercise prompt changed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-024",
+   "severity": "medium",
+   "location": "2.2 pp. 60,63",
+   "summary": "Direct critique of al-Baqillani by al-Jurjani not established.",
+   "decision": "fixed",
+   "reason": "Recast as the course's conceptual comparison, not a documented reply.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-025",
+   "severity": "medium",
+   "location": "2.3 pp. 65–69; 3.2 pp. 86–91",
+   "summary": "Interrogative focus overgeneralized.",
+   "decision": "fixed",
+   "reason": "Checked against Dala'il (OpenITI): hamza examples, doubt about act versus doer, not an open 'who' question; 2.3 and 3.2 keys and cards updated.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-026",
+   "severity": "high",
+   "location": "2.3 pp. 66–67",
+   "summary": "Theological reduction of nazm.",
+   "decision": "fixed",
+   "reason": "partial: theological reduction removed; Larkin's conclusions said to be unchecked and none attributed; no pages available.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-027",
+   "severity": "medium",
+   "location": "2.4 pp. 71–77",
+   "summary": "Seminar requires group interaction.",
+   "decision": "fixed",
+   "reason": "Group instruction replaced by a solo two-column exercise.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-028",
+   "severity": "high",
+   "location": "2.4 pp. 72–77",
+   "summary": "Sarfa variants collapsed.",
+   "decision": "fixed",
+   "reason": "partial: al-Nazzam, al-Murtada (removal of needed knowledge, via al-Tusi as quoted on a shamela page) and Ibn Hazm separated; Ibn Hazm's formulation said to be unchecked; Sunni majority family stated first.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-029",
+   "severity": "medium",
+   "location": "2.4 pp. 73–77",
+   "summary": "Anonymous second refutation and reception claims.",
+   "decision": "fixed",
+   "reason": "partial: the 'wonder of the Arabs' reply is marked unattributed; attributions to al-Khattabi and al-Baqillani made conditional on the reader's page.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-030",
+   "severity": "high",
+   "location": "3.1 pp. 79–84",
+   "summary": "Mechanical emphasis counting contradicts quoted source summary.",
+   "decision": "fixed",
+   "reason": "Degrees defined by hearer and situation, per al-Idah, with its non-Qur'anic examples; table, classify, keys and cards revised.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-031",
+   "severity": "high",
+   "location": "3.1 pp. 79–84",
+   "summary": "Verse renderings and anonymous 23:15 reading.",
+   "decision": "fixed",
+   "reason": "Verse paraphrases replaced by clause references; the 23:15 account is al-Qazwini's (checked), not al-Zamakhshari's, whose note there concerns a variant reading.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-032",
+   "severity": "medium",
+   "location": "3.2 pp. 86–91",
+   "summary": "Sibawayh called founder of Arabic grammar.",
+   "decision": "fixed",
+   "reason": "Sibawayh now 'author of al-Kitab, a foundational surviving grammar'.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-033",
+   "severity": "medium",
+   "location": "3.2 pp. 86–87",
+   "summary": "Second type of fronting illustrated unclearly.",
+   "decision": "fixed",
+   "reason": "Replaced with al-Jurjani's own non-Qur'anic pairs (OpenITI) and both parses.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-034",
+   "severity": "medium",
+   "location": "3.2 p. 87",
+   "summary": "Kashshaf on 21:62 not in source list.",
+   "decision": "fixed",
+   "reason": "Checked: al-Zamakhshari does not discuss word order at 21:62; al-Jurjani does. Attribution corrected.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-035",
+   "severity": "medium",
+   "location": "3.3 pp. 93–98",
+   "summary": "Repeated pronoun claim not established by main cited excerpt.",
+   "decision": "fixed",
+   "reason": "Repetition effect attributed to Abu Hayyan (and Ibn 'Ashur), not to al-Zamakhshari.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-036",
+   "severity": "high",
+   "location": "3.3 pp. 92–98",
+   "summary": "Repeated verse gloss and Sunni ordering.",
+   "decision": "fixed",
+   "reason": "Renderings replaced by clause indices; lead reframed with Ibn 'Ashur and Abu Hayyan; dispute described as grammatical.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-037",
+   "severity": "high",
+   "location": "3.4 pp. 101–105",
+   "summary": "Ibn Ashur's actual position reversed.",
+   "decision": "fixed",
+   "reason": "Verified: Ibn 'Ashur rejects restriction at 2:4 and criticises the Kashshaf line; source block, table and models rewritten.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-038",
+   "severity": "high",
+   "location": "3.4 pp. 101–105",
+   "summary": "Hypothetical Abu Hayyan answer becomes factual.",
+   "decision": "fixed",
+   "reason": "Abu Hayyan's actual 2:4 note (care and verse-endings, silent on restriction) replaces the hypothetical.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-039",
+   "severity": "medium",
+   "location": "3.4 pp. 100,104",
+   "summary": "Classification test is too narrow.",
+   "decision": "fixed",
+   "reason": "Claim-by-claim classification with 'mixed' and 'silent'; implied incompatibility covered.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-040",
+   "severity": "high",
+   "location": "4.1 pp. 107–112",
+   "summary": "Close paraphrases of 2:96 and 2:179.",
+   "decision": "fixed",
+   "reason": "2:96 and 2:179 renderings replaced by noun and definiteness labels; rhetorical purposes attributed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-041",
+   "severity": "high",
+   "location": "4.1 pp. 108–112",
+   "summary": "Deterrence asserted as museum fact / legal implication.",
+   "decision": "fixed",
+   "reason": "Deterrence presented as the named authors' argument; no factual guarantee or legal conclusion.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-042",
+   "severity": "medium",
+   "location": "4.1 pp. 108,111",
+   "summary": "Length comparison without counting convention.",
+   "decision": "fixed",
+   "reason": "al-Qazwini's eight points and his count (the phrase, ten against fourteen letters) given from al-Idah.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-043",
+   "severity": "high",
+   "location": "4.2 pp. 114–119",
+   "summary": "Verse 39:73 rendered and quotation fragment.",
+   "decision": "fixed",
+   "reason": "Verse renderings and the quoted English clause removed from 4.2; 2:238 handled structurally, 97:4 dropped.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-044",
+   "severity": "high",
+   "location": "4.2 pp. 114–119",
+   "summary": "Ellipsis assumed despite rival parses.",
+   "decision": "fixed",
+   "reason": "al-Zamakhshari and al-Alusi verified; rival syntactic accounts named with holders and marked competing; q4, worked example and models replaced.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-045",
+   "severity": "medium",
+   "location": "4.2 pp. 115–119",
+   "summary": "Second fullness example not supplied.",
+   "decision": "fixed",
+   "reason": "Named examples: al-Zamakhshari at 2:238 (particular after general) and 15:66 (explanation after vagueness), both opened.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-046",
+   "severity": "high",
+   "location": "4.3 pp. 122–126",
+   "summary": "Explicit verse renderings.",
+   "decision": "fixed",
+   "reason": "3:144 and 35:28 renderings removed; absolute restriction taught with invented Arabic examples.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-047",
+   "severity": "medium",
+   "location": "4.3 pp. 122–126",
+   "summary": "Scope missing from model for 35:28.",
+   "decision": "fixed",
+   "reason": "35:28 scope recorded as not stated in the note consulted; q6 and rubric aligned.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-048",
+   "severity": "medium",
+   "location": "4.4 pp. 128–133",
+   "summary": "Technical wasl definition too broad.",
+   "decision": "fixed",
+   "reason": "Definition, focus on wa, four relations and the anti-ambiguity exception added from al-Idah, with its non-Qur'anic example.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-049",
+   "severity": "high",
+   "location": "4.4 pp. 129–133",
+   "summary": "Opening of al-Baqara rendered and anonymous junction analyses.",
+   "decision": "fixed",
+   "reason": "Glosses replaced by clause indices; branches of al-Zamakhshari and Abu al-Su'ud on 2:5 and 2:6 set out from their entries.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-050",
+   "severity": "medium",
+   "location": "5.1 pp. 134–140",
+   "summary": "Iltifat definition needs same-referent constraint.",
+   "decision": "fixed",
+   "reason": "Same-referent condition and non-Qur'anic counterexamples added.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-051",
+   "severity": "high",
+   "location": "5.2 pp. 141–147",
+   "summary": "Source paraphrase turns into verse rendering.",
+   "decision": "fixed",
+   "reason": "Source block rewritten without the restatement; duplicate glosses removed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-052",
+   "severity": "medium",
+   "location": "5.3 pp. 148–154",
+   "summary": "Ibn al-Athir objection and catalogue lack exact anchors.",
+   "decision": "fixed",
+   "reason": "partial: source block relabelled as composed; headings marked as the course's summary; edition, volume and page left to the reader as none could be verified.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-053",
+   "severity": "high",
+   "location": "5.4 pp. 155–161",
+   "summary": "10:22–23 rendered and analyses combined.",
+   "decision": "fixed",
+   "reason": "10:22 described structurally; al-Razi's three accounts and Ibn 'Ashur's purposes taken from their entries; 10:23 marked unchecked.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-054",
+   "severity": "medium",
+   "location": "6.1 pp. 162–168; glossary",
+   "summary": "Tamthil conflated with composite imagery.",
+   "decision": "fixed",
+   "reason": "Interpretation criterion (al-Jurjani) separated from the handbook's composite-ground definition (al-Idah); glossary updated.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-055",
+   "severity": "high",
+   "location": "6.2 pp. 169–175",
+   "summary": "Invented or unverified mapping and preference.",
+   "decision": "fixed",
+   "reason": "Mapping corrected from al-Zamakhshari's entry (lightning is not 'proofs'); preference for composite kept; verse descriptions removed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-056",
+   "severity": "medium",
+   "location": "6.3 pp. 176–182",
+   "summary": "Parable functions assigned collectively.",
+   "decision": "fixed",
+   "reason": "Ibn 'Ashur's purposes at 2:17 taken from his entry and placed with Sunni label; al-Zamakhshari's 2:26 account verified.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-057",
+   "severity": "high",
+   "location": "6.4 pp. 183–189",
+   "summary": "14:24–26 near-rendering and conflated identifications.",
+   "decision": "fixed",
+   "reason": "Verse renderings replaced by first/second word and tree; al-Tabari's reports separated from his gloss; others from their entries.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-058",
+   "severity": "high",
+   "location": "7.1 pp. 190–196",
+   "summary": "19:4 and 17:29 glosses / overly narrow metaphor definition.",
+   "decision": "fixed",
+   "reason": "19:4 and 17:29 renderings removed; only al-Zamakhshari's label (tamthil) kept as verified; al-Qazwini and al-Sakkaki difference on implicit metaphor noted.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-059",
+   "severity": "high",
+   "location": "7.2 pp. 197–203",
+   "summary": "Figurative attribution reduced to non-agent.",
+   "decision": "fixed",
+   "reason": "Definition and relations from al-Idah incl. non-agent cases; 2:19, 12:82, 73:17 treated by reference with verified classifications.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-060",
+   "severity": "medium",
+   "location": "7.3 pp. 204–211",
+   "summary": "Historical and doctrinal terminology flattened.",
+   "decision": "fixed",
+   "reason": "Early broad sense of majaz separated from the later taxonomy.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-061",
+   "severity": "high",
+   "location": "7.4 pp. 212–218",
+   "summary": "Attribute verse reproduced in near-full English rendering.",
+   "decision": "fixed",
+   "reason": "39:67 opening and table rewritten without verse wording.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-062",
+   "severity": "high",
+   "location": "7.4 pp. 213–218",
+   "summary": "Theological and hadith attribution requires correction.",
+   "decision": "fixed",
+   "reason": "Verified: al-Zamakhshari cites a report with Jibril; Bukhari 4811 has a Jewish rabbi and the narrator's 'confirming'; blanket 'no attributes' removed; Sunni accounts first.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-063",
+   "severity": "high",
+   "location": "7.4 pp. 213–218",
+   "summary": "Ash'ari and Maturidi positions compressed into generic schools.",
+   "decision": "fixed",
+   "reason": "partial: al-Razi's and Ibn Kathir's 39:67 entries used; al-Maturidi's comment not available, so said unchecked; no separate tafwid source beyond al-Razi's own report of it and Ibn Kathir.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-064",
+   "severity": "medium",
+   "location": "8.1 pp. 219–225",
+   "summary": "Verse-ending and saj' definitions require distinction.",
+   "decision": "fixed",
+   "reason": "partial: closing word, sound and boundary distinguished and common ground limited to the authors cited; individual definitions of al-Rummani and Ibn Sinan not verified.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-065",
+   "severity": "high",
+   "location": "8.2 pp. 226–232",
+   "summary": "Mushakala example includes direct gloss.",
+   "decision": "fixed",
+   "reason": "42:40 gloss removed; mushakala defined with actual or presumed company and al-Qazwini's poetic example; doctrinal accounts kept attributed by school.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-066",
+   "severity": "high",
+   "location": "8.3 pp. 233–239; spec",
+   "summary": "Unsubstantiated superlative and count; verse rendering.",
+   "decision": "fixed",
+   "reason": "Superlative and fixed count removed; rendering replaced by clause positions; titles changed in course.yaml and frontmatter (ar titles not edited).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-067",
+   "severity": "high",
+   "location": "8.4 pp. 240–246",
+   "summary": "Refrain scope and personal annotations.",
+   "decision": "fixed",
+   "reason": "Assigned range said to hold only the first refrain; recurrence to be checked by number; marks only from named commentators.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-068",
+   "severity": "medium",
+   "location": "9.1 pp. 247–253",
+   "summary": "Two senses of mutashabih presented as mutually exclusive.",
+   "decision": "fixed",
+   "reason": "Two senses no longer presented as exclusive; 'earliest surviving' qualified.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-069",
+   "severity": "high",
+   "location": "9.2 pp. 254–260",
+   "summary": "Direct English quotation of variant verse clauses.",
+   "decision": "fixed",
+   "reason": "English quotations removed; al-Iskafi's entry re-read on khzanah.com: fa/wa by dependence and reading of the command; it does not explain the adverb.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-070",
+   "severity": "high",
+   "location": "9.3 pp. 261–267",
+   "summary": "Ibn al-Zubayr attribution expressly uncertain.",
+   "decision": "fixed",
+   "reason": "partial: Ibn al-Zubayr source block replaced by an invented example, explanations marked as possibilities, renderings removed; his entry could not be opened.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-071",
+   "severity": "high",
+   "location": "9.4 pp. 268–274",
+   "summary": "Modern reading has no identified pair or entry.",
+   "decision": "fixed",
+   "reason": "partial: source block is now a composed example said not to be al-Samarra'i; learner locates a real entry; no page invented.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-072",
+   "severity": "medium",
+   "location": "9.4 pp. 268–274",
+   "summary": "Reversibility treated as decisive.",
+   "decision": "fixed",
+   "reason": "Reversibility now 'does not discriminate by itself'; further evidence or unresolved.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-073",
+   "severity": "high",
+   "location": "10.1 pp. 275–281",
+   "summary": "Kashshaf omission account embellished.",
+   "decision": "fixed",
+   "reason": "Verified: al-Zamakhshari gives only verbal brevity (evident object); verse-endings come from al-Baydawi. Block, tables, keys and cards revised.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-074",
+   "severity": "high",
+   "location": "10.1 pp. 275–281",
+   "summary": "Verse 93:3 explicitly rendered.",
+   "decision": "fixed",
+   "reason": "93:3 and whole-sura renderings removed; verse and grammatical positions only.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-075",
+   "severity": "high",
+   "location": "10.2 pp. 282–288",
+   "summary": "Al-Tibi's courtesy point is speculative and contains a verse rendering.",
+   "decision": "fixed",
+   "reason": "partial: speculative al-Tibi block replaced by an invented example; courtesy attributed to al-Alusi (checked); transliterated gloss targets removed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-076",
+   "severity": "high",
+   "location": "10.3 pp. 289–295",
+   "summary": "Al-Baydawi falsely credited with three reasons.",
+   "decision": "fixed",
+   "reason": "Verified: al-Baydawi gives two reasons; block, table and q6 corrected.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-077",
+   "severity": "critical",
+   "location": "10.4 pp. 296–302",
+   "summary": "Chronologically impossible transmission narrative.",
+   "decision": "fixed",
+   "reason": "Fictional al-Shihab genealogy removed; two branches from the Kashshaf; no dependence on al-Tibi assumed (one reported date for al-Baydawi is later, so not called impossible).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-078",
+   "severity": "medium",
+   "location": "11.1 pp. 303–309",
+   "summary": "Originality claims based on small comparison.",
+   "decision": "fixed",
+   "reason": "'His own' became 'not found in the two consulted'; Abu al-Su'ud's 93:3 and 93:6 entries checked.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-079",
+   "severity": "high",
+   "location": "11.1 pp. 303–309",
+   "summary": "Direct fragment of 93:6 and reconstructed verse speech.",
+   "decision": "fixed",
+   "reason": "93:6 fragment and reconstructed speech replaced by a checked indirect paraphrase.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-080",
+   "severity": "high",
+   "location": "11.2 pp. 310–316",
+   "summary": "Al-Alusi's weighing is materially misrepresented.",
+   "decision": "fixed",
+   "reason": "Verified al-Alusi 93:3: three reasons, no names, no preference; block, model and examples corrected; weighing now illustrated from 39:73 (checked).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-081",
+   "severity": "medium",
+   "location": "11.2 pp. 310–316",
+   "summary": "Source nicknames and evaluation signals overgeneralized.",
+   "decision": "fixed",
+   "reason": "Titles treated as conventions to check in context; strength of wa fihi nazar varies.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-082",
+   "severity": "medium",
+   "location": "11.3 pp. 317–323",
+   "summary": "Ibn Ashur's inimitability list needs exact structure.",
+   "decision": "fixed",
+   "reason": "partial: grouping labelled as the course's summary with a request to record his own headings and limits; page mapping not verified.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-083",
+   "severity": "high",
+   "location": "11.4 pp. 324–330",
+   "summary": "Hypothetical objection presented as attributed criticism.",
+   "decision": "fixed",
+   "reason": "Hypothetical al-Shatibi objection removed; principle stated separately; documented application (93:4) and restriction (93:7) from Ibn 'Ashur's entries.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-084",
+   "severity": "high",
+   "location": "12.1 pp. 331–337",
+   "summary": "Anonymous fabricated gloss as primary reading.",
+   "decision": "fixed",
+   "reason": "Block now an invented dialogue, not attributed to any gloss.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-085",
+   "severity": "high",
+   "location": "12.1 pp. 331–337",
+   "summary": "Museum voice decides restriction in disputed case.",
+   "decision": "fixed",
+   "reason": "1:5 reversal framed holder by holder and marked inconclusive; invented non-Qur'anic pair added.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-086",
+   "severity": "high",
+   "location": "12.2 pp. 338–344",
+   "summary": "Unverified composite 2:7 source.",
+   "decision": "fixed",
+   "reason": "2:7 rebuilt from al-Zamakhshari's entry (usage, verbal noun as his rule, understood word); renderings removed; unverified explanations dropped.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-087",
+   "severity": "medium",
+   "location": "12.3 pp. 345–351",
+   "summary": "Project requirements risk scope and workload mismatch.",
+   "decision": "fixed",
+   "reason": "partial: time plan, 'not stated', Sunni accounts first; still four commentators and 8 to 12 verses.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-088",
+   "severity": "medium",
+   "location": "12.4 pp. 352–358",
+   "summary": "Cumulative review repeats unverified simplifications.",
+   "decision": "fixed",
+   "reason": "12.4 asks to mark each record checked, online or provisional and to carry nothing provisional as a commentator's view.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-001",
+   "severity": "medium",
+   "location": "3.3 — The handbooks after the dispute",
+   "summary": "False binary between grammar and rhetoric.",
+   "decision": "fixed",
+   "reason": "Disciplinary binary removed; described as one dispute.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-002",
+   "severity": "medium",
+   "location": "3.4 — pre2 and workshop preparation",
+   "summary": "Confirmation bias in an unseen comparison.",
+   "decision": "fixed",
+   "reason": "Neutral prompt; silence recorded.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-003",
+   "severity": "high",
+   "location": "3.4 — pre1, c2, source block and q6 model",
+   "summary": "Additional English lexical renderings of 2:4.",
+   "decision": "fixed",
+   "reason": "2:4 lexical renderings removed; positions of phrase and verb only.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-004",
+   "severity": "high",
+   "location": "4.1 — 2:179 teaching, Read the source, q6 model",
+   "summary": "Two explanations in al-Kashshaf merged into one.",
+   "decision": "fixed",
+   "reason": "Two analyses restored from the entry (magnification by history; kind by deterrence).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-005",
+   "severity": "medium",
+   "location": "4.1 — The saying of the Arabs",
+   "summary": "Unsubstantiated pre-Islamic dating of a maxim.",
+   "decision": "fixed",
+   "reason": "Pre-Islamic dating removed; a maxim cited by the rhetoricians.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-006",
+   "severity": "low",
+   "location": "4.2 — Ellipsis and doctrine",
+   "summary": "Wrong forward reference.",
+   "decision": "fixed",
+   "reason": "Now points to lesson 7.4.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-007",
+   "severity": "medium",
+   "location": "4.2 — Fullness, not padding; common mistakes",
+   "summary": "Unqualified universal claim about commentators.",
+   "decision": "fixed",
+   "reason": "Claim limited to the commentators cited.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-008",
+   "severity": "high",
+   "location": "4.3 — 35:28; When forms combine; q4 and q6",
+   "summary": "Conflation of focus placement with an independent restriction device.",
+   "decision": "fixed",
+   "reason": "Particle restricts and order sets the focus at 35:28, per al-Zamakhshari; questions rewritten.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-009",
+   "severity": "medium",
+   "location": "4.3 — What restriction is",
+   "summary": "Ambiguous English focus example.",
+   "decision": "fixed",
+   "reason": "Replaced by two invented Arabic examples with context and both terms named.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-010",
+   "severity": "high",
+   "location": "4.4 — 2:5; comparison; model answer",
+   "summary": "Reported alternative promoted to Abu al-Su'ud's own account.",
+   "decision": "fixed",
+   "reason": "Branches recorded separately for both commentators.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-011",
+   "severity": "high",
+   "location": "4.4 — 2:6: a new beginning",
+   "summary": "Unverified classification of the transition as perfect separation.",
+   "decision": "fixed",
+   "reason": "Abu al-Su'ud's term (resumption) used; no handbook label assigned to him.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-012",
+   "severity": "medium",
+   "location": "4.4 — q6 prompt, rubric and model",
+   "summary": "Model does not perform the promised junction-by-junction comparison.",
+   "decision": "fixed",
+   "reason": "Junction table added and shortened model covers each junction.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-013",
+   "severity": "high",
+   "location": "5.1 — The six shifts of person",
+   "summary": "All six theoretical transitions incorrectly claimed to occur in the Qur'an.",
+   "decision": "fixed",
+   "reason": "Verified in Abdel Haleem's article; six are theoretical directions.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-014",
+   "severity": "high",
+   "location": "5.1 — The majority definition; An example that divides them",
+   "summary": "Al-Zamakhshari assigned the wrong side of a definitional distinction.",
+   "decision": "fixed",
+   "reason": "Verified in al-Idah: al-Zamakhshari counts three, explained under both definitions; Abu Hayyan says two. Attribution of the narrow definition removed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-015",
+   "severity": "medium",
+   "location": "5.1 — c2 classification",
+   "summary": "Classification conflates properties of definitions with classes of examples.",
+   "decision": "fixed",
+   "reason": "c2 now classifies invented instances: both, al-Sakkaki only, neither.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-016",
+   "severity": "medium",
+   "location": "5.2 — introductory explanation of the sura in prayer",
+   "summary": "Overbroad statement about all Muslims' recitation.",
+   "decision": "fixed",
+   "reason": "Now 'central to Muslim ritual prayer'.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-017",
+   "severity": "medium",
+   "location": "5.2 — reception of the shift; hadith discussion",
+   "summary": "Hadith-based explanation left without a named interpreter.",
+   "decision": "fixed",
+   "reason": "Report cited as Sahih Muslim 395; the link to iltifat marked unattributed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-018",
+   "severity": "high",
+   "location": "5.3 — An example of shift of tense; q5",
+   "summary": "Previously unlisted rendering of 35:9.",
+   "decision": "fixed",
+   "reason": "35:9 rendering replaced by verb positions and forms.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-019",
+   "severity": "medium",
+   "location": "5.3 — c2/c3 and general versus particular explanation; 5.4 corresponding model",
+   "summary": "Generic vividness is graded as case-specific evidence.",
+   "decision": "fixed",
+   "reason": "Naming the event no longer counts as tied to place; item key changed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-020",
+   "severity": "medium",
+   "location": "5.4 — q6 and source list",
+   "summary": "Exercise range exceeds the demonstrated source record.",
+   "decision": "fixed",
+   "reason": "partial: all sources state 10:22; 10:23 marked unchecked for the reader to verify.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-021",
+   "severity": "high",
+   "location": "6.1 — worked examples, assessment and models on 10:24 and 18:45",
+   "summary": "Additional verse content reproduced in examples.",
+   "decision": "fixed",
+   "reason": "10:24 and 18:45 descriptions replaced; only 10:24 called composite (checked), 18:45 not.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-022",
+   "severity": "medium",
+   "location": "6.1 — c2 and q3",
+   "summary": "Qur'anic imagery disguised as made-up practice material.",
+   "decision": "fixed",
+   "reason": "Scriptural adaptations replaced with invented similes.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-023",
+   "severity": "medium",
+   "location": "6.1 — q4 and feedback on omission of comparison marker",
+   "summary": "An optional rhetorical effect is taught as an invariant rule.",
+   "decision": "fixed",
+   "reason": "Marker and ground omissions separated, with al-Qazwini's ranking and context qualification.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-024",
+   "severity": "medium",
+   "location": "6.3 — discussion of 2:26 and 29:41",
+   "summary": "Imprecise identification of the subject of a parable.",
+   "decision": "fixed",
+   "reason": "partial: restated as al-Zamakhshari's account of fit; no target asserted for 29:41.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-025",
+   "severity": "high",
+   "location": "7.2 — classification exercise with the wine example",
+   "summary": "Previously unlisted verse fragment used as an invented example.",
+   "decision": "fixed",
+   "reason": "Replaced by an invented future-state example.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-026",
+   "severity": "medium",
+   "location": "7.3 — source list and course specification r16",
+   "summary": "Inconsistent Common Era death date for al-Shinqiti.",
+   "decision": "fixed",
+   "reason": "1393/1974 in lesson and specification (date checked).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-027",
+   "severity": "high",
+   "location": "8.2 — Antithesis and associated feedback",
+   "summary": "Incorrect definition of tibaq al-salb.",
+   "decision": "fixed",
+   "reason": "al-Qazwini's definition of tibaq al-salb and al-ijab, with invented examples.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-028",
+   "severity": "high",
+   "location": "8.2 — 18:18, 92:5–10, 30:55, 5:116; c2, q5, q6 and cards",
+   "summary": "Multiple additional translated fragments and extended paraphrases.",
+   "decision": "fixed",
+   "reason": "Lexical renderings removed from 8.2 teaching, matching and model; invented wordplay used.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-029",
+   "severity": "medium",
+   "location": "8.2 — Paired contrast; bibliography and model answer",
+   "summary": "92:5–10 example has no matching primary commentary locator.",
+   "decision": "fixed",
+   "reason": "92:5 to 10 attributed to al-Idah, which cites it (checked).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-030",
+   "severity": "medium",
+   "location": "8.2 — opening and title",
+   "summary": "Frequency ranking without evidence.",
+   "decision": "fixed",
+   "reason": "Frequency ranking removed; title changed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-031",
+   "severity": "medium",
+   "location": "8.3 — description of sequence in 11:44",
+   "summary": "Conjunction pattern described imprecisely.",
+   "decision": "fixed",
+   "reason": "Now says clauses are mostly linked by wa; analyse which links are made.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-032",
+   "severity": "high",
+   "location": "8.4 — opening description of 55:1–13; worked example and q6 model",
+   "summary": "Extended close paraphrase of the opening of sura 55.",
+   "decision": "fixed",
+   "reason": "Opening outline, worked example and model rewritten by verse ranges.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-033",
+   "severity": "medium",
+   "location": "8.4 — list of expected features",
+   "summary": "Repetition conflated with mushakala.",
+   "decision": "fixed",
+   "reason": "Repetition distinguished from mushakala.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-034",
+   "severity": "medium",
+   "location": "8.4 — counting and comparing annotations",
+   "summary": "Counts without comparable units.",
+   "decision": "fixed",
+   "reason": "Common unit (one place with one named device); unmatched granularity marked.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-035",
+   "severity": "medium",
+   "location": "9.1 — The genre and its authors",
+   "summary": "Overstatement of the genre's exclusion of other exegetical concerns.",
+   "decision": "fixed",
+   "reason": "Organising question stated; other grounds allowed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-036",
+   "severity": "medium",
+   "location": "10.2 — categories of gloss functions; classification exercise",
+   "summary": "Non-exclusive functions forced into single labels.",
+   "decision": "fixed",
+   "reason": "Multiple labels allowed, claim by claim.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-037",
+   "severity": "medium",
+   "location": "10.2 — overview of al-Tibi's gloss",
+   "summary": "Claim about relative frequency not demonstrated.",
+   "decision": "fixed",
+   "reason": "Frequency claim replaced by a count for the learner to make.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-038",
+   "severity": "medium",
+   "location": "10.3 — comparison exercise on retained and compressed material",
+   "summary": "Retention and compression are not mutually exclusive.",
+   "decision": "fixed",
+   "reason": "Argument and wording tagged separately; categories and match changed.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-039",
+   "severity": "high",
+   "location": "11.3 — Ibn 'Ashur on sura 93; worked example, q6; 11.4 reuse",
+   "summary": "Actual analysis at 93:3 does not supply the claimed multiple reasons.",
+   "decision": "fixed",
+   "reason": "Verified: at 93:3 Ibn 'Ashur gives only recoverability and verbal brevity; application moved to 93:4, restriction to 93:7 (both checked).",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-040",
+   "severity": "low",
+   "location": "12.1 — source list; compare lesson 1.3",
+   "summary": "Al-Taftazani death date inconsistent across course.",
+   "decision": "fixed",
+   "reason": "793/1390 used, 792 noted.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-041",
+   "severity": "medium",
+   "location": "12.3 — Choosing the passage",
+   "summary": "Ambiguous and overstated exclusions from final project.",
+   "decision": "fixed",
+   "reason": "Exact excluded passages listed, defined as those set for close reading.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  },
+  {
+   "id": "QSP511-R2-042",
+   "severity": "medium",
+   "location": "12.4 — worked example step 6, 1:5 dossier",
+   "summary": "Contradiction about the nature of disagreement at 1:5.",
+   "decision": "fixed",
+   "reason": "Dossier entry now records a grammatical disagreement about the force of the order.",
+   "commit": "b0bd88085bf44be54b3237c66e371c49baf4c80d"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-04",
+   "02-01",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-02",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

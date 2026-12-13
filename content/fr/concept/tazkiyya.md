@@ -2,9 +2,20 @@
 id: concept/tazkiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tazkiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/concept/tazkiyya.md}
 ---
+## Vue d'ensemble
+*Tazkiyya* vient d'une racine signifiant bonté et croissance ; purifier l'âme signifie la faire grandir en bien et la purifier. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009} Se purifier par l'acte est loué, tandis que se déclarer pur, c'est-à-dire se louer soi-même, est blâmé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5010}
+
+## Dans le Coran
+Le Coran dit que celui qui purifie son âme a réussi et celui qui la corrompt a échoué : [[passage/quran-91-9|le Coran 91:9]] et [[passage/quran-91-10|91:10]], et il lie succès à purification de soi dans [[passage/quran-87-14|87:14]]. {cite:tanzil-quran} Il fait de la purification une partie intégrante de l'œuvre du Messager, avec la récitation des versets et l'enseignement du Livre et de la sagesse : [[passage/quran-2-129|2:129]] et [[passage/quran-62-2|62:2]]. {cite:tanzil-quran} Il interdit de se déclarer pur dans [[passage/quran-53-32|53:32]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5010} {cite:tanzil-quran}
+
+## Dans le hadith
+Dans le hadith de Zayd ibn Arqam, le Prophète priait pour que Dieu donne à son âme sa conscience divine et la purifie, étant le meilleur de ceux qui la purifient. {cite:sahih-muslim 2722}
+
+## Un article sur About Islam
+Brian Wright soutient, dans un article sur About Islam, que *tazkiyya* est une idée large couvrant la purification des actes, des paroles et de la richesse, que l'intention est au centre, et qu'il s'appuie sur l'histoire d'Abraham. {cite:aboutislam-tazkiya-wright}
 
 ## Extrait du programme d'Omar Abdelkafy Wa Nafsin wa ma Sawwaha
 Le cheikh soutient que la purification de l'âme, la purifiant des impuretés du péché et du mauvais caractère, comporte des obstacles qu'il faut enlever, car un enfant est protégé des germes et de l'eau polluée pour qu'il grandisse ; parmi eux, il mentionne l'insincérité dans les paroles et les actes, le mensonge, le manque de connaissance des sciences religieuses, la consommation de l'illégal et du douteux, l'attachement au monde, l'extrémisme et la gravité, un ego gonflé, de nombreuses inimitiés imaginées et des maladies du cœur telles que l'envie, la haine et la rancune. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:04:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:06:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:09:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep24 00:10:00}

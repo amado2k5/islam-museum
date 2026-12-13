@@ -183,3 +183,10 @@ test("a missing page gets the not-found page in its URL's language; other paths 
   assert.equal(notFoundKey("/english/x/"), null);
   assert.equal(notFoundKey("/media/x.png"), null);
 });
+
+test("legacy time-browser year URLs redirect to the explorer front page", () => {
+  assert.deepEqual(resolve("/en/time-browser/-1000/"), { type: "redirect", location: "/en/time-browser/" });
+  assert.deepEqual(resolve("/ar/time-browser/632"), { type: "redirect", location: "/ar/time-browser/" });
+  assert.deepEqual(resolve("/en/time-browser/all/"), { type: "r2", key: "en/time-browser/all/index.html" });
+  assert.deepEqual(resolve("/en/time-browser/guide/"), { type: "r2", key: "en/time-browser/guide/index.html" });
+});

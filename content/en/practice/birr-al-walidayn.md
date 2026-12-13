@@ -39,3 +39,6 @@ The card makes honoring parents one of the most obligatory duties and greatest a
 
 ## In the Encyclopedia of Translated Islamic Terms and Dictionaries
 The translated encyclopedia of Islamic terms and dictionaries presents this entry under the title 'Honoring Parents,' classifying it under 'virtues and manners, then virtues, then virtues of piety to parents.' Its title is translated into English as 'Dutifulness to one's parents,' into Urdu as 'Good Conduct with Parents,' into French as 'La piété filiale (Birr Al Wâlidayn),' into Spanish as 'Bir Al Walidain (Obediencia y respeto por los padres),' into Turkish as 'Anne-Babaya İtaat Etmek,' and into Indonesian as 'Berbakti pada Kedua Orang Tua.' {cite:terminologyenc 3622}
+
+## Parents who are not Muslim
+The Qur'an asks a child to keep decent company with parents in this world even when they press toward associating others with God, while not obeying them in that: [[passage/quran-31-15|Surat Luqman]], and see also [[passage/quran-29-8|the verse in Surat al-Ankabut]]. Sahih al-Bukhari relates that Asma bint Abi Bakr asked the Prophet about her polytheist mother who had come to her, and he told her to keep the tie with her {cite:sahih-al-bukhari 2620}. For new Muslims see [[question/how-do-new-muslims-tell-their-families|How do new Muslims tell their families?]].

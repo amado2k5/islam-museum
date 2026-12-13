@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-praying-while-seated-in-a-car
+class: work
+kind: fatwa
+label: { ar: "الصلاة داخل السيارة", en: "Praying inside a car", ur: "گاڑی کے اندر نماز", fr: "Prier dans une voiture", es: "Rezar dentro de un coche", tr: "Arabanın içinde namaz", id: "Salat di dalam mobil" }
+summary:
+  ar: "سؤال عن أداء الصلاة داخل السيارة، أجاب عنه الشيخ مصطفى عمر، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 14 فبراير 2023، وفي بياناتها الوصفية 13 فبراير 2023؛ وتنسبه الصفحة إلى AsktheScholar.com، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about whether one may pray while sitting inside a car, answered by Sheikh Mustafa Umar and published in AboutIslam's Ask the Scholar section. The page is dated 14 February 2023 and its metadata 13 February 2023; the page credits AsktheScholar.com, so this is likely a republication date."
+  ur: "گاڑی میں بیٹھے بیٹھے نماز پڑھنے کے بارے میں سوال، جس کا جواب شیخ مصطفیٰ عمر نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 14 فروری 2023 اور اس کے میٹا ڈیٹا میں 13 فروری 2023 ہے؛ صفحہ اسے AsktheScholar.com سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question pour savoir si l'on peut prier assis dans une voiture, à laquelle a répondu le cheikh Mustafa Umar, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 14 février 2023 et ses métadonnées du 13 février 2023; la page renvoie à AsktheScholar.com, il s'agit donc sans doute d'une date de republication."
+  es: "Una pregunta sobre si se puede rezar sentado dentro de un coche, respondida por el jeque Mustafa Umar y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 14 de febrero de 2023 y sus metadatos del 13 de febrero de 2023; la página remite a AsktheScholar.com, por lo que probablemente es una fecha de republicación."
+  tr: "Konu: arabada oturarak namaz kılınıp kılınamayacağı. Soruyu cevaplayan: Şeyh Mustafa Umar. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 14 Şubat 2023, üst verilerindeki tarih ise 13 Şubat 2023; sayfa kaynak olarak AsktheScholar.com adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang bolehkah salat sambil duduk di dalam mobil, dijawab oleh Syekh Mustafa Umar dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 14 Februari 2023 dan metadatanya 13 Februari 2023; halaman itu mencantumkan AsktheScholar.com sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/prayer/can-you-pray-inside-your-car/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/salah, sources: [source/aboutislam] }
+  - { type: about, target: concept/qiyam-standing, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Mustafa Umar; page date as shown 14 February 2023; page metadata datePublished 2023-02-13 (UTC); the page credits AsktheScholar.com; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-14
+status: { review: published, completeness: 1 }

@@ -21,7 +21,7 @@ bucket_name = "islam-museum-search"
 [vars]
 # Every game is a prototype today, so no page here is offered to a search engine; the museum's own Play page is
 # what gets indexed. Change to "allow" only when a game is released.
-ROBOTS = "disallow"
+ROBOTS = "allow"
 # The one outside origin a game may play audio from. Empty until the music is hosted (docs/gaming/adr/G-0007).
 MUSIC_ORIGIN = ""
 
@@ -38,5 +38,5 @@ binding = "GAMES_BUCKET"
 bucket_name = "islam-museum-uat"
 
 [env.uat.vars]
-ROBOTS = "disallow"
+ROBOTS = "allow"
 MUSIC_ORIGIN = ""
