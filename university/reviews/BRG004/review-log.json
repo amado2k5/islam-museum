@@ -2,7 +2,7 @@
  "course": "BRG004",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 106,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T14:24:40Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (96 findings): ChatGPT examined the complete extracted text of the 106-page PDF, the specification and all 16 lessons. Round 2 (29 findings, ids BRG004-R2-*): a second pass at our request over every lesson's teaching, sources, exercises, feedback, model responses and review cards. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (Pew 2009 and 2025, the 2023 US State Department report on Oman, NASA's calendar page, Kamali via the IIIT PDF, Hallaq 1986, tanzil.net); unverified hadith numbers and dictionary locators were left out and the text softened.",
-  "review_file": "reviews/BRG004/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/BRG004/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/BRG004/chatgpt-review-2026-12-10-round2.md"
+   "reviews/BRG004/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1170,7 +1170,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",
