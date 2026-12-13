@@ -1,0 +1,1020 @@
+{
+ "course": "HSP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T17:06:28Z",
+  "chat_ended": "2026-12-12T17:21:39Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (63 findings): ChatGPT extracted the whole 357-page PDF and read the specification and lessons 1.1 to 4.3 most closely, the rest selectively. Round 2 (41 findings, ids HSP410-R2-*): a deeper pass at our request over the remaining lessons, of which ChatGPT states it read 4.4 line by line and the rest selectively. Model not shown in the interface. Compilers' stated methods and later scholars' descriptions of them were checked against the texts (OpenITI transcriptions, Wikisource, Islamweb, the Bukhari Project) before use; report numbers that could not be matched to a stated edition were softened, and nothing was invented.",
+  "review_file": "reviews/HSP410/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HSP410/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 32,
+   "medium": 72,
+   "low": 0
+  },
+  "total": 104,
+  "by_decision": {
+   "fixed": 104,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HSP410-001",
+   "severity": "high",
+   "location": "Course specification (pp. 3–21)",
+   "summary": "The authentic profile requires at least ten reports in one chapter, whereas 12.3 recommends five to fifteen and invites Ahmad and other musnad authors whose units are not topical chapters.",
+   "decision": "fixed",
+   "reason": "Authentic brief (course.yaml) now requires at least ten consecutive reports and says how to proceed for a musnad or lexicon with no topical chapter; 12.3 aligned.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-002",
+   "severity": "high",
+   "location": "Course specification; all 48 lessons",
+   "summary": "The draft requires exact edition, page and recension in almost every exercise, yet primary readings are typically listed as any edition and worked examples use page placeholders.",
+   "decision": "fixed",
+   "reason": "Partial: scope_notes in course.yaml state that no single edition is prescribed and that '(page noted)' markers show citation form; bracket placeholders in worked examples, models and items across the lessons rephrased. Real edition-specific pages are not supplied everywhere.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-003",
+   "severity": "high",
+   "location": "Course specification; all modules",
+   "summary": "The free programme lists library and purchase readings (r7, r9–11, r14–22) and repeatedly makes them necessary to complete tasks, without an identified free equivalent in the PDF.",
+   "decision": "fixed",
+   "reason": "Partial: scope_notes say tasks need only the classical texts (free in digital libraries) and that library and purchase readings are optional, with a rule for answering without them; the reading list itself is unchanged.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-004",
+   "severity": "medium",
+   "location": "Course specification, assessment (pp. 19–20)",
+   "summary": "48 × 75 minutes = 60 hours; module practices add 12 hours, profile 5 hours and final 3 hours, exactly 80.",
+   "decision": "fixed",
+   "reason": "Lesson workloads trimmed where the review flagged overload (for example 5.4 now uses a fixed excerpt of three to five chapters) so tasks fit the stated hours.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-005",
+   "severity": "medium",
+   "location": "Course specification, authentic/final assessment; 12.3–12.4",
+   "summary": "The rubric is generic and extended answers rely on self-checking against placeholder models; the PDF does not contain the promised unseen chapters, alternate attempts or feedback on source-specific errors.",
+   "decision": "fixed",
+   "reason": "Partial: rubric criterion 1 revised, final.description now says the assessment is planned and retakable without a bank, self-assessment sentence added to the brief; no unseen chapters or answer bank were written.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-006",
+   "severity": "medium",
+   "location": "1.1, pp. 23–28, c2, worked example and review cards",
+   "summary": "The binary stated/inferred framework collapses reported remarks and direct observations into later scholarly inferences, even though 1.3 correctly distinguishes reported remarks.",
+   "decision": "fixed",
+   "reason": "1.1 separates the compiler's own statements, reported remarks, direct observation and later inference; c2, worked example and cards revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-007",
+   "severity": "medium",
+   "location": "1.2, pp. 30–35, genre taxonomy",
+   "summary": "Primary collections are defined by their own isnads, but mustadraks and mustakhrajs also transmit with their own isnads.",
+   "decision": "fixed",
+   "reason": "1.2 taxonomy now states the criterion for each genre and notes that mustadraks and mustakhrajs also transmit with their own chains.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-008",
+   "severity": "medium",
+   "location": "1.2, 3.4, 9.4, 11.2, definitions of derivative works",
+   "summary": "The mustadrak definition omits reports al-Hakim considered sound by his own standard; the mustakhraj description sounds exhaustive; zawa'id is taught as simply removing every duplicate in 3.4, while 11.2 correctly notes substantive wording additions.",
+   "decision": "fixed",
+   "reason": "Definitions in 1.2, 3.4, 9.4 and 11.2 corrected: al-Hakim's own standard named, mustakhraj coverage not presented as exhaustive, zawa'id defined relative to a named reference set.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-009",
+   "severity": "medium",
+   "location": "1.3, pp. 37–42, evidence for compilers",
+   "summary": "The class 'left none' conflates no formal preface with no surviving statement, despite the text immediately acknowledging titles and reported remarks by al-Bukhari and Ahmad.",
+   "decision": "fixed",
+   "reason": "1.3 distinguishes no formal preface from no surviving statement and includes titles and reported remarks as evidence.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-010",
+   "severity": "medium",
+   "location": "1.4, pp. 44–49, worked example and q3",
+   "summary": "The al-Humaydi entry is described as recorded exactly and cross-checked in Siddiqi, but neither edition nor page is supplied; the quiz marks placeholders as complete citations.",
+   "decision": "fixed",
+   "reason": "1.4 worked example and q3 no longer claim an exact cross-check without a locator; Siddiqi entry described as a pointer to be checked.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-011",
+   "severity": "medium",
+   "location": "2.1, pp. 51–55, reasons for recension differences",
+   "summary": "Malik's alleged progressive reduction and Yahya's indirect hearing of the i'tikaf section are presented without exact reports; q3 treats earlier copies having more items as proof of authorial reduction, although transmitter selection or other factors can produce the same observation.",
+   "decision": "fixed",
+   "reason": "Partial: 2.1 attributes the reduction account and Yahya's i'tikaf section to the reporting sources and treats them as reports, q3 revised; exact report wording not supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-012",
+   "severity": "high",
+   "location": "2.2, pp. 58–63, q3 and source block",
+   "summary": "A synthetic composite al-Shaybani comment with bracketed legal details is called a source summary.",
+   "decision": "fixed",
+   "reason": "2.2 source block relabelled as a composed illustration without bracketed legal details; q3 corrected so Malik's statements of practice are not assigned to one recension only.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-013",
+   "severity": "medium",
+   "location": "2.3, pp. 65–70, kinds of report and q5",
+   "summary": "Connected (muttasil) and musnad are treated as interchangeable for all purposes, and mursal is explained as simply omission of the Companion, whereas one or more intervening transmitters may also be missing.",
+   "decision": "fixed",
+   "reason": "2.3 distinguishes muttasil from musnad and gives mursal with its scholarly variants; q5 revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-014",
+   "severity": "high",
+   "location": "2.3, pp. 65–70, four balaghat and practice of Madina",
+   "summary": "The 'four' is repeated without identifying the exact population (balaghat and other disconnected reports in the relevant discussion) or naming the later work that addresses them.",
+   "decision": "fixed",
+   "reason": "Partial: 2.3 identifies the population of the 'four' and Ibn al-Salah's treatise on connecting the balaghat (verified); no page numbers given.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-015",
+   "severity": "medium",
+   "location": "2.4, pp. 71–77, survival and Motzki",
+   "summary": "Both Musannafs are described as surviving in full without evidence of textual completeness.",
+   "decision": "fixed",
+   "reason": "Partial: 2.4 no longer asserts complete survival and states Motzki's argument as his; no manuscript evidence added.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-016",
+   "severity": "medium",
+   "location": "3.1, pp. 79–84, order and size",
+   "summary": "A single idealized order of the Musnad is repeatedly memorized despite the stated exceptions; the lesson gives no edition-specific TOC evidence and 'all' reports of a Companion may be dispersed or absent.",
+   "decision": "fixed",
+   "reason": "3.1 presents the order as typical with stated exceptions and says to check the edition's table of contents.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-017",
+   "severity": "medium",
+   "location": "3.2, pp. 86–91, additions and wijada",
+   "summary": "The rule that 'my father told me' necessarily proves Ahmad chose the item for the Musnad overstates what the isnad establishes; a son could transmit supplementary material from his father, and wijada can be an editorial/transmission category.",
+   "decision": "fixed",
+   "reason": "3.2 says 'my father told me' shows the report is Ahmad's transmission, not that Ahmad chose it for the Musnad; wijada treated separately.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-018",
+   "severity": "medium",
+   "location": "3.2, pp. 87–91, transmission chain",
+   "summary": "The final transmitter is given only as Hibat Allah b.",
+   "decision": "fixed",
+   "reason": "Partial: 3.2 gives the final transmitter as Ibn al-Husayn al-Shaybani with the transmission chain; no primary locator added.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-019",
+   "severity": "high",
+   "location": "3.3, pp. 93–98, Ahmad's reported statement",
+   "summary": "The report is attributed vaguely to his son or another student, but the model says through his son as fact.",
+   "decision": "fixed",
+   "reason": "3.3 attributes the reported statement through the route given in the cited source (Hanbal b. Ishaq, verified) and the model no longer asserts 'through his son'.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-020",
+   "severity": "medium",
+   "location": "3.3, pp. 93–98, Ibn Hajar's defence and al-'Iraqi",
+   "summary": "The nine reports and 'some two dozen' counts are provisional, and the source block makes Ibn Hajar speak in first person without exact locator.",
+   "decision": "fixed",
+   "reason": "Partial: counts in 3.3 marked provisional and attributed, the Ibn Hajar block no longer speaks in first person; exact locators for al-'Iraqi not supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-021",
+   "severity": "high",
+   "location": "3.4, pp. 100–105, al-Bazzar's critical notes",
+   "summary": "The text correctly cautions that uniqueness is not a grade but q1, summary, model and card explicitly classify single routes/lone narrators as defects.",
+   "decision": "fixed",
+   "reason": "3.4 q1, summary, model and card no longer classify single routes or lone narrators as defects; uniqueness notes kept apart from grades.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-022",
+   "severity": "medium",
+   "location": "4.1, pp. 107–112, reported accounts",
+   "summary": "The review of the book by Ahmad, Yahya b.",
+   "decision": "fixed",
+   "reason": "4.1 separates the reported review by Ahmad, Ibn Ma'in and Ibn al-Madini from accounts transmitted through al-Bukhari's students.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-023",
+   "severity": "medium",
+   "location": "4.1, p. 107, Qur'an headings",
+   "summary": "The historical claim that al-Bukhari's headings quote Qur'anic verses 'by reference' confuses what the compiler did with the museum's reference-only display policy.",
+   "decision": "fixed",
+   "reason": "4.1 now describes al-Bukhari's headings as citing verses and explains that the course shows verses by reference only as its own display rule.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-024",
+   "severity": "high",
+   "location": "4.2, pp. 114–119; 1.3; 5.1–5.3; specification r4",
+   "summary": "The ten-section map of Hady al-sari is demonstrably wrong: headings belong to section 2, cutting/repetition to 3, suspended reports to 4, vocabulary to 5, problematic names/kunyas/nisbas to 6, unnamed or ambiguous teachers to 7.",
+   "decision": "fixed",
+   "reason": "4.2 section map of Hady al-sari corrected to the actual ten sections (headings, cutting and repetition, suspended reports, vocabulary and so on), checked against the text; cross-references in 1.3 and 5.1 to 5.3 updated.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-025",
+   "severity": "high",
+   "location": "4.2, pp. 115–119, Ibn Hajar's conditions",
+   "summary": "The synthetic first-person summary of conditions conflates Ibn Tahir's formulation of consensus on narrators, al-Hazimi's rank model, and Ibn Hajar's discussion of exceptions.",
+   "decision": "fixed",
+   "reason": "4.2 separates Ibn Tahir's formulation, al-Hazimi's ranks and Ibn Hajar's account, each attributed; no first-person composite.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-026",
+   "severity": "medium",
+   "location": "4.3, pp. 121–126, al-Hazimi ranks",
+   "summary": "Al-Hazimi's fifth tier is taught as a terminal category with no explanation of the limited use of these narrators by the Sunan compilers; selective use of second-tier narrators by al-Bukhari is narrowed to mainly corroboration without evidence.",
+   "decision": "fixed",
+   "reason": "4.3 explains the limited use of al-Hazimi's lower tiers by the Sunan compilers and selective use for corroboration.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-027",
+   "severity": "medium",
+   "location": "4.3, pp. 122–126, al-Hakim and 'aziz",
+   "summary": "The course equates al-Hakim's described requirement of two transmitters from each transmitter with the later minimum of two at every tier.",
+   "decision": "fixed",
+   "reason": "4.3 distinguishes al-Hakim's described requirement from the later 'aziz minimum.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-028",
+   "severity": "high",
+   "location": "4.4, pp. 128–133, sigla lab",
+   "summary": "The sigla lesson teaches no actual siglum and supplies no page image, exact word, legend or worked variant; the model claims four variants on an unspecified page.",
+   "decision": "fixed",
+   "reason": "Partial: 4.4 now teaches actual sigla of the Yunini tradition with a legend and the Bukhari Project as a source; no page image or real variant supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-029",
+   "severity": "medium",
+   "location": "5.1, pp. 135–140, headings",
+   "summary": "The example 'Chapter: the ablution is from the elbows' is presented like an actual Bukhari heading, but no chapter number or Arabic is given; the explanations of empty headings are unnamed except the al-Mustamli report.",
+   "decision": "fixed",
+   "reason": "5.1 marks the example heading as an invented pattern for illustration, not a quoted heading.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-030",
+   "severity": "medium",
+   "location": "5.2, pp. 142–147, cutting and repetition",
+   "summary": "A long farewell pilgrimage report with inheritance and trade sections is used as an apparent example without an identifiable Bukhari report.",
+   "decision": "fixed",
+   "reason": "Partial: 5.2 example labelled constructed and repetition definitions clarified; no identifiable Bukhari report supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-031",
+   "severity": "high",
+   "location": "5.3, pp. 149–154, suspended reports",
+   "summary": "Taghliq al-ta'liq is described as finding a connected chain for every suspended report and Companion/Successor statement, an unsupported universal claim; finding a route also does not guarantee its soundness.",
+   "decision": "fixed",
+   "reason": "5.3 says Taghliq al-ta'liq connects many but not all suspended reports and attributes the claim to Ibn Hajar's stated aim.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-032",
+   "severity": "high",
+   "location": "5.4, pp. 156–161, workshop",
+   "summary": "The learner is asked to annotate 20–50 chapters, all chains, headings, variants, repetitions, supporting routes and commentaries in 75 minutes; Kitab al-'ilm itself is longer than the stated range in common divisions.",
+   "decision": "fixed",
+   "reason": "5.4 workshop reduced to a fixed excerpt of three to five chapters, with the rest optional, and the worksheet scoped.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-033",
+   "severity": "high",
+   "location": "6.1, pp. 163–168, Muslim's three classes",
+   "summary": "The course presents the attribution of the unfinished plan to both al-Hakim and al-Bayhaqi and 'Iyad's reply without exact locators.",
+   "decision": "fixed",
+   "reason": "6.1 gives Muslim's two comparisons as stated in his introduction (verified), reports the al-Hakim/al-Bayhaqi view via al-Nawawi and 'Iyad's reply with page, and says order is a clue, not a rank.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-034",
+   "severity": "medium",
+   "location": "6.2, pp. 170–175, the unnamed opponent",
+   "summary": "The later attributions to al-Qadi 'Iyad, al-Nawawi, Ibn Hajar and alternative candidates are listed without passages; the unnamed target in Muslim is not proven.",
+   "decision": "fixed",
+   "reason": "6.2 separates who held the stricter condition from whom Muslim attacked and attributes the later identifications.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-035",
+   "severity": "medium",
+   "location": "6.3, pp. 177–182; 12.4, headings and route order",
+   "summary": "The nuanced claim that printed headings are usually al-Nawawi's becomes 'His chapter titles are al-Nawawi's' in 12.4.",
+   "decision": "fixed",
+   "reason": "Partial: 6.3 and 12.4 (and 12.1) now say headings in most printed copies are usually al-Nawawi's and depend on the edition; route order attributed to commentators with a caution; no real counterexample supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-036",
+   "severity": "medium",
+   "location": "6.4, pp. 184–189, criticism and replies",
+   "summary": "The scale is given as 'some two hundred' without an identified counted unit or source; the proportion comparison uses undefined denominators.",
+   "decision": "fixed",
+   "reason": "Partial: 6.4 replaces 'some two hundred' with counting caveats (unit, counter, denominators) and keeps Brown's and the classical accounts apart; no criticism quoted.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-037",
+   "severity": "medium",
+   "location": "7.1, pp. 191–196, letter and route choice",
+   "summary": "The course says the letter's hadith count varies across copies but identifies no variant or edition.",
+   "decision": "fixed",
+   "reason": "7.1 source cite now names the al-Sabbagh edition with Shamela and OpenITI; route-choice and count statements rewritten from the letter (verified on OpenITI).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-038",
+   "severity": "high",
+   "location": "7.2, pp. 198–203, Ibn Hajar and silence; 7.1 and 12.4",
+   "summary": "The lesson's repeated conclusion that silence proves absence of severe weakness in Abu Dawud's view is specifically undermined by Ibn Hajar's discussion: silence may reflect prior criticism, oversight, manifest weakness, or recension differences.",
+   "decision": "fixed",
+   "reason": "7.2 rewritten: Ibn Hajar's position that silence alone neither establishes a grade nor rules out severe weakness, with his reasons (verified, Islamweb al-Fanar 168243); 7.1 and 12.4 aligned. Nukat page range not verified and not cited.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-039",
+   "severity": "medium",
+   "location": "7.3, pp. 205–210, recensions",
+   "summary": "The last-reading claim for al-Lu'lu'i and regional dominance of Ibn Dasa are taught without specific source locations; the learner is asked to compare comments without actual paired witnesses.",
+   "decision": "fixed",
+   "reason": "Partial: 7.3 softens and attributes the last-reading and regional-spread claims and treats the opening chain as a clue; no actual variant supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-040",
+   "severity": "medium",
+   "location": "7.4, pp. 212–217, large and small Sunan",
+   "summary": "The ruler-of-Ramla story is attributed only to 'some later scholars'; Ibn al-Sunni's authorship is attributed to al-Dhahabi without exact wording.",
+   "decision": "fixed",
+   "reason": "Partial: 7.4 gives al-Dhahabi's report and rejection of the emir story and his Ibn al-Sunni entry (verified in Siyar); real chapter numbers not supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-041",
+   "severity": "medium",
+   "location": "8.1, pp. 219–224; specification module 8; 12.4",
+   "summary": "The specification says al-Tirmidhi gives a judgment, parallel Companions and juristic practice after each report, whereas 8.1 rightly says not every chapter has all four.",
+   "decision": "fixed",
+   "reason": "Partial: course.yaml module 8 summary now says 'often' and 'not every chapter has all of these'; 8.1 says 'typical chapter'; no example chapters supplied.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-042",
+   "severity": "high",
+   "location": "8.2, pp. 226–231, definitions and two reports",
+   "summary": "The hasan definition is first accurately phrased 'no one accused of lying', then restated as 'absence of liars' (a different threshold).",
+   "decision": "fixed",
+   "reason": "Partial: 8.2 uses 'no one accused of lying' consistently and gives the two reports in the closing book with their wording (verified on OpenITI 'Ilal); Jami' report numbers not given.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-043",
+   "severity": "medium",
+   "location": "8.2, pp. 227–231, gharib",
+   "summary": "The claim that al-Tirmidhi defines a report as gharib merely because it is known from one region is presented without an exact passage, unlike the clearer examples of a unique route or an added wording.",
+   "decision": "fixed",
+   "reason": "8.2 now gives al-Tirmidhi's three kinds of gharib as he states them (one route, an addition, a chain); the region claim removed (verified).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-044",
+   "severity": "high",
+   "location": "8.3, pp. 233–238, hasan sahih explanations",
+   "summary": "Three competing interpretations are assigned to Ibn al-Salah, Ibn Hajar and Ibn Daqiq al-'Id, plus an intermediate grade assigned to Ibn Kathir, but no precise passages support the attributions.",
+   "decision": "fixed",
+   "reason": "Partial: 8.3 attributes each view with verified passages from Ibn al-Salah, Ibn Hajar's Nuzha and Nukat, including Ibn Kathir's view and Ibn Hajar's objections; Ibn Daqiq al-'Id's al-Iqtirah was not opened and his view is given as reported.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-045",
+   "severity": "medium",
+   "location": "8.4, pp. 240–245, sixth book",
+   "summary": "Preference for al-Darimi is conflated with actual adoption as the sixth.",
+   "decision": "fixed",
+   "reason": "Partial: 8.4 separates preference for al-Darimi from adoption and gives the 4,341 entries in 'Abd al-Baqi's edition (search-verified); al-Busiri's zawa'id criteria not stated.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-046",
+   "severity": "medium",
+   "location": "9.1, pp. 247–252, Ibn Khuzayma's title and extant text",
+   "summary": "The full title is presented as a paraphrase despite an objective to state it exactly.",
+   "decision": "fixed",
+   "reason": "Partial: 9.1 marks the 'about a quarter' figure as an estimate and softens the lost-part inference; exact title and the conditional heading wording not verified.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-047",
+   "severity": "medium",
+   "location": "9.2, pp. 254–259, Ibn Hibban divisions",
+   "summary": "The lesson asks learners to record the number of kinds but withholds the stated total (400); the fifth division is reduced to acts 'which others did not share', a potentially misleading shorthand for acts peculiar to the Prophet.",
+   "decision": "fixed",
+   "reason": "9.2 gives the five divisions in Ibn Hibban's wording and the total of 400 kinds (verified in the Ihsan preface).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-048",
+   "severity": "medium",
+   "location": "9.2, pp. 254–259, narrator conditions",
+   "summary": "The treatment of little-known narrators needs the distinction between Ibn Hibban's stated five conditions and later reconstructions of his practice.",
+   "decision": "fixed",
+   "reason": "9.2 separates Ibn Hibban's stated conditions from his stated practice and moves the no-known-wounding formula to later accounts (verified).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-049",
+   "severity": "high",
+   "location": "9.3, pp. 261–266, al-Dhahabi silence",
+   "summary": "The debate over silence/repetition in Talkhis is attributed to 'some' and 'others'; the workflow asks the learner to label agreement from an abridgement despite the caution that repetition may not be endorsement.",
+   "decision": "fixed",
+   "reason": "9.3 attributes the debate, adds al-Dhahabi's Siyar remark on the Mustadrak (verified) and uses four categories for Talkhis notes.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-050",
+   "severity": "medium",
+   "location": "9.4, pp. 268–273, extractions",
+   "summary": "The claim about additions being judged sound merely because their chains are sound risks conflating isnad assessment and report assessment, and does not reproduce Ibn al-Salah's qualification about reliable extractions.",
+   "decision": "fixed",
+   "reason": "9.4 distinguishes a sound chain from a sound report for additions in an extraction and attributes the view.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-051",
+   "severity": "medium",
+   "location": "10.1, pp. 275–280, al-Tabarani",
+   "summary": "The small lexicon's one or occasionally two reports per teacher is a tendency, not a reliable rule; the large lexicon's gaps and absence of Abu Hurayra material need qualification, and the 'my soul' remark has no reporter/source.",
+   "decision": "fixed",
+   "reason": "10.1 gives the small lexicon's one-per-teacher habit as a tendency and al-Dhahabi's remark on the large lexicon (no musnad of Abu Hurayra, not exhaustive), verified in Siyar.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-052",
+   "severity": "medium",
+   "location": "10.2, pp. 282–287, al-Daraqutni's Sunan",
+   "summary": "The singular aim 'collecting to show defects' is a reduction of a complex work; legal evidence, variants and explicit assessments appear alongside defects.",
+   "decision": "fixed",
+   "reason": "Partial: 10.2 presents the aim as an inference and notes legal evidence, variants and assessments alongside defects; no real passage supplied (passage marked composed).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-053",
+   "severity": "medium",
+   "location": "10.3, pp. 289–294, al-Tahawi and al-Bayhaqi",
+   "summary": "The reconstruction of each compiler's jurisprudential purpose is broadly plausible but the parallel-school exercise does not supply the actual passages and named positions.",
+   "decision": "fixed",
+   "reason": "Partial: 10.3 gives al-Tahawi's preface as verified and fixes one topic for the comparison; no page numbers.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-054",
+   "severity": "high",
+   "location": "10.4, pp. 296–301, manuscript audition exercise",
+   "summary": "The objective asks the learner to read an actual heading and audition note, but the text only supplies a generic fabricated template without a manuscript shelfmark, folio or legible transcription.",
+   "decision": "fixed",
+   "reason": "Partial: 10.4 passage and worked example now say plainly they are composed models with roles instead of bracketed names; the practice points to Leder's catalogue or an edition that prints notes, with the reference to record; no real note or shelfmark supplied (none invented).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-055",
+   "severity": "high",
+   "location": "11.1, pp. 303–308, Tuhfat al-ashraf",
+   "summary": "The lesson requires searching the Tuhfa but describes its entry number and routing without a real numbered entry, Arabic sigla or edition-specific legend.",
+   "decision": "fixed",
+   "reason": "11.1 now gives a real entry (entry 1, Abyad b. Hammal, sigla d t s q, with al-Tirmidhi's remark) and the full sigla key from al-Mizzi's preface, both verified in the OpenITI transcription of the Tuhfa; the composed entry is labelled.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-056",
+   "severity": "medium",
+   "location": "11.2, pp. 310–315, Majma' al-zawa'id",
+   "summary": "The formula rijaluhu rijal al-sahih is glossed alternately as actual narrators appearing in a Sahih and 'of the kind used' (not equivalent).",
+   "decision": "fixed",
+   "reason": "11.2 distinguishes 'its men are the men of the sound book' as al-Haythami's formula from a claim of actual appearance in a Sahih.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-057",
+   "severity": "medium",
+   "location": "11.3, pp. 317–322, Masabih and Mishkat",
+   "summary": "The claim that al-Baghawi omitted Companions is too broad: many entries name a Companion, although full isnads and detailed source attributions are generally omitted.",
+   "decision": "fixed",
+   "reason": "Partial: 11.3 says al-Tabrizi named sources and supplied missing Companions (not every Companion was absent in al-Baghawi) and treats the third section as a general plan; c3, summary and card revised; Bulugh worked example labelled constructed. No real paired passage.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-058",
+   "severity": "high",
+   "location": "11.4, pp. 324–329, Shah Wali Allah's ranks",
+   "summary": "The text inserts al-Bayhaqi and al-Tabarani in the third rank without identifying an explicit placement, and simplifies the fourth rank and further class.",
+   "decision": "fixed",
+   "reason": "11.4 levels rewritten from the chapter Bab tabaqat kutub al-hadith via the Dar al-Tahqiq translation (verified): works he names explicitly, Ahmad's Musnad 'almost' second level with his qualifications, fourth-level works, the fifth category, and no conversion of book level to report grade.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-059",
+   "severity": "high",
+   "location": "12.1, pp. 331–336; specification module 12",
+   "summary": "The specification requires al-Bukhari, Muslim or Abu Dawud, and al-Tirmidhi, but the lesson's only worked comparison instead uses al-Bukhari, Muslim and Abu Dawud.",
+   "decision": "fixed",
+   "reason": "Partial: 12.1 aligned with the specification (al-Bukhari, Muslim or Abu Dawud, and al-Tirmidhi); sample table filled for al-Bukhari, Muslim and al-Tirmidhi from the OpenITI texts, Muslim nos. 390 and 391 given, missing-information rule added. al-Bukhari report numbers not given because the transcription's numbering differs from common editions.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-060",
+   "severity": "medium",
+   "location": "12.2, pp. 338–343, chain explorer",
+   "summary": "The worked comparison supplies Bukhari 1 and Muslim 1907 but leaves Abu Dawud no.",
+   "decision": "fixed",
+   "reason": "12.2 now gives Tuhfa entry 10612 (vol. 8, pp. 90-92 in the OpenITI printing) and Abu Dawud no. 2201, both verified, plus a plain-text table of words of transmission.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-061",
+   "severity": "high",
+   "location": "12.2, pp. 339–343, choice of routes",
+   "summary": "The lab asserts routes fit compiler conditions and labels Ibn 'Uyayna a first-rank student of Yahya without a specific scholarly ranking relative to that teacher; al-Hazimi's al-Zuhri rankings cannot be transferred automatically to Yahya.",
+   "decision": "fixed",
+   "reason": "12.2 step 4 separates observed links, a named scholar's explanation and 'not established'; Ibn 'Uyayna's rank and Hazimi transfer removed; q5 pairs, model and summary revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-062",
+   "severity": "medium",
+   "location": "12.3, pp. 345–350, evidence plan",
+   "summary": "List A groups reported remarks, headings and direct written statements as equivalent; 'Neither: your own inference' lacks a distinction between legitimate observations and new authoritative interpretation.",
+   "decision": "fixed",
+   "reason": "12.3 evidence plan uses separate source-kind columns, limits learner observations to descriptive points with locators and adds the cross-collection comparison section.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-063",
+   "severity": "medium",
+   "location": "12.4, pp. 352–357, recap and edition table",
+   "summary": "The table labels the Mujtaba or Kubra as a recension although they are distinct collections/versions, and puts 'Abd al-Baqi or other in the Ibn Maja edition field without precise details.",
+   "decision": "fixed",
+   "reason": "Partial: 12.4 table separates work, recension, edition and numbering, says the Mujtaba and Kubra are distinct works and gives a completed Muslim row; publisher, place and year are left to the learner's title page rather than invented.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-001",
+   "severity": "high",
+   "location": "4.4, pp. 129, 132; collation and q5/model",
+   "summary": "The collation is dated to the 660s/1260s; the Bukhari Project identifies 670 AH (1271–72 CE) and 71 sessions.",
+   "decision": "fixed",
+   "reason": "4.4 collation dated to 670 AH with 71 sessions from the Bukhari Project (verified) and the named witnesses corrected.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-002",
+   "severity": "medium",
+   "location": "4.4, p. 128, al-Firabri transmission",
+   "summary": "The text states that al-Firabri heard the book in Firabr but gives no indication whether this was one of several readings.",
+   "decision": "fixed",
+   "reason": "Partial: 4.4 says al-Firabri's hearing was one of the reported readings and attributes the detail; no further locator.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-003",
+   "severity": "medium",
+   "location": "4.4, pp. 127–133; 7.3 and 6.1, Robson citation",
+   "summary": "The recurring reference to Robson's 1949 article on Muslim plus unspecified companion articles is used for al-Bukhari and Abu Dawud's transmission.",
+   "decision": "fixed",
+   "reason": "Robson citations corrected: JRAS 1949 for Muslim and BSOAS 14 no. 3 (1952), 579-588 for Abu Dawud (verified); not used for al-Bukhari.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-004",
+   "severity": "medium",
+   "location": "5.1, pp. 135–140, headings as questions",
+   "summary": "The course attributes a question heading to al-Bukhari's seeing the issue as open or reports pointing in different directions.",
+   "decision": "fixed",
+   "reason": "5.1 gives several commentator explanations of question headings, each attributed.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-005",
+   "severity": "medium",
+   "location": "5.2, pp. 142–147, definition of true repetition",
+   "summary": "The paragraph defines true repetition as identical chain and wording but then treats a changed heading as sufficient to distinguish most repetitions.",
+   "decision": "fixed",
+   "reason": "5.2 definition of true repetition clarified and kept apart from a changed heading.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-006",
+   "severity": "high",
+   "location": "5.3, pp. 149–154, definition and forms",
+   "summary": "The modern structural definition of mu'allaq is ascribed to Ibn al-Salah, and both assertive and passive introductions are included without noting his historical usage.",
+   "decision": "fixed",
+   "reason": "5.3 mu'allaq definition rewritten from Ibn al-Salah (type 1 note, assertive and non-assertive forms) and Ibn Hajar's Nuzha, verified.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-007",
+   "severity": "medium",
+   "location": "5.4, pp. 156–161, totals and worksheet",
+   "summary": "The sheet asks for totals of connected reports, suspended material and supporting-route signals without a rule for whether a suspended supporting route is counted in both categories, or multiple routes within a numbered item are counted separately.",
+   "decision": "fixed",
+   "reason": "5.4 worksheet gives a counting rule for suspended supporting routes.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-008",
+   "severity": "high",
+   "location": "6.1, p. 164, examples of Muslim's classes",
+   "summary": "The text says Muslim's comparison of 'Ata' b.",
+   "decision": "fixed",
+   "reason": "6.1 gives Muslim's two comparisons as two separate cases from his introduction (verified).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-009",
+   "severity": "medium",
+   "location": "6.2, pp. 170–175, mudallis narrators apart",
+   "summary": "The final rule says a mudallis's 'an is never taken as hearing unless he states hearing.",
+   "decision": "fixed",
+   "reason": "6.2 tadlis rule given with its nuance and attributed; learners do not authenticate.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-010",
+   "severity": "medium",
+   "location": "6.3, pp. 177–182, joining chains",
+   "summary": "The procedure says the ha of switching is inserted at the same meeting point in both chains, followed by a common upper chain.",
+   "decision": "fixed",
+   "reason": "6.3 says a switch may join chains at different points and multiple switches occur.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-011",
+   "severity": "medium",
+   "location": "6.3, pp. 177–182, marking words of transmission",
+   "summary": "The account says Muslim distinguishes which teacher used haddathana/akhbarana, but a compiler's transmission formula is the compiler's claim about receipt and the quoted intermediate formulas belong to the named narrator.",
+   "decision": "fixed",
+   "reason": "6.3 explains who speaks each word of transmission.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-012",
+   "severity": "high",
+   "location": "6.3, p. 179, steps 5–6 and testing order",
+   "summary": "The task asks learners to mark whether any narrator is of Muslim's second class and determine whether stronger narrators come first.",
+   "decision": "fixed",
+   "reason": "6.3 restricts class and order testing to narrators Muslim names or a named critic describes; 'not established' allowed; q4 and model revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-013",
+   "severity": "medium",
+   "location": "6.4, pp. 184–189, Brown and classical accounts",
+   "summary": "The text sets up a single contrasting classical account in which the books' standing was recognised early, whereas Brown's account describes historical formation.",
+   "decision": "fixed",
+   "reason": "6.4 presents Ibn al-Salah on reception and al-Nawawi's qualification, keeping historical and epistemic accounts apart.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-014",
+   "severity": "high",
+   "location": "7.1, pp. 192–196, abandoned narrators and munkar",
+   "summary": "The course says Abu Dawud explained a munkar report 'or' gave it because there was nothing else on the subject.",
+   "decision": "fixed",
+   "reason": "7.1 states the munkar condition as a conjunction from the letter (verified on OpenITI).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-015",
+   "severity": "medium",
+   "location": "7.1, pp. 192–196, letter as a model",
+   "summary": "The draft claims Abu Dawud's letter became a model for later compilers and directs students to Ibn Hibban.",
+   "decision": "fixed",
+   "reason": "7.1 'letter as a model' replaced by a descriptive comparison.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-016",
+   "severity": "medium",
+   "location": "7.2, pp. 198–203, introductory definition of hasan",
+   "summary": "The lesson describes the later grade hasan only as acceptable but below sahih in narrator accuracy.",
+   "decision": "fixed",
+   "reason": "7.2 explains hasan li-dhatihi and li-ghayrihi from Ibn al-Salah (verified).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-017",
+   "severity": "medium",
+   "location": "7.3, pp. 205–210, identifying a recension by first chain",
+   "summary": "Step 3 instructs checking an opening formula naming al-Lu'lu'i to determine the recension, but a single opening formula is not proof that every report/remark in a critical edition belongs to that recension; the same lesson admits mixed readings.",
+   "decision": "fixed",
+   "reason": "7.3 treats the opening chain as a clue, not proof of recension; c3 and items revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-018",
+   "severity": "medium",
+   "location": "7.4, pp. 212–217, al-Nasa'i comparison",
+   "summary": "The stated practice is to compare one chapter in large and small Sunan and list omissions, yet chapter boundaries and order can differ and an item absent in the matched chapter might appear elsewhere.",
+   "decision": "fixed",
+   "reason": "7.4 search across the whole book with three categories instead of chapter-by-chapter omission lists.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-019",
+   "severity": "high",
+   "location": "8.1, pp. 219–224, jurists' practice",
+   "summary": "The text says al-Tirmidhi reports views 'without judging between them'.",
+   "decision": "fixed",
+   "reason": "Partial: 8.1 says he often records several positions and at times prefers one; no example chapters.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-020",
+   "severity": "medium",
+   "location": "8.2, pp. 226–228, his debt to al-Bukhari",
+   "summary": "The source account limits the origin of the critical material to conversations with al-Bukhari, al-Darimi and Abu Zur'a; al-Tirmidhi also explicitly mentions extracting material from Kitab al-tarikh, and includes history along with defects and narrators.",
+   "decision": "fixed",
+   "reason": "8.2 adds the books of history as a source alongside discussions with al-Bukhari, al-Darimi and Abu Zur'a (verified).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-021",
+   "severity": "medium",
+   "location": "8.3, pp. 233–238, categorising ten judgments",
+   "summary": "The categories 'single', 'compound with gharib', 'compound hasan sahih' and 'remark on a chain' overlap: hasan sahih gharib fits two, and a grade can accompany a chain remark.",
+   "decision": "fixed",
+   "reason": "8.3 classification uses two columns (formula, remarks) and counts entries and tokens separately.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-022",
+   "severity": "medium",
+   "location": "8.4, pp. 240–245, biography of al-Busiri",
+   "summary": "Al-Busiri is described as 'a student of Ibn Hajar's circle', which is vague and can suggest a direct pedagogical relationship without evidence.",
+   "decision": "fixed",
+   "reason": "8.4 describes al-Busiri as an Egyptian contemporary of Ibn Hajar and points to al-Daw' al-lami' for his teachers.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-023",
+   "severity": "high",
+   "location": "9.1, pp. 248–252, Ibn al-Salah's list and ranking",
+   "summary": "The lesson specifically credits Ibn al-Salah with listing Ibn Khuzayma among the three works and with the ranking Ibn Khuzayma above Ibn Hibban above al-Hakim.",
+   "decision": "fixed",
+   "reason": "9.1 gives Ibn al-Salah's actual statement and marks the three-way ranking as a later synthesis (al-Suyuti).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-024",
+   "severity": "medium",
+   "location": "9.2, pp. 254–259, five divisions",
+   "summary": "The first two divisions are described only as commands and prohibitions of the Prophet; Ibn Hibban's stated formulation describes what God commanded and prohibited for His servants.",
+   "decision": "fixed",
+   "reason": "9.2 divisions given as God's commands and prohibitions to His servants, per the Ihsan preface (verified).",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-025",
+   "severity": "medium",
+   "location": "9.2, pp. 254–259, rearrangement provenance",
+   "summary": "The lesson states that Ibn Balban rearranged the book while noting every report's division and kind.",
+   "decision": "fixed",
+   "reason": "Partial: 9.2 leaves the marking of division and kind to the editor's introduction rather than asserting Ibn Balban did it; the editor attribution itself not verified.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-026",
+   "severity": "medium",
+   "location": "9.3, pp. 261–266, agreement formula",
+   "summary": "The notes list 'sound' as a brief form of al-Dhahabi's agreement even before the discussion of whether he is merely abridging.",
+   "decision": "fixed",
+   "reason": "9.3 notes that a bare 'sound' is ambiguous and uses separate categories.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-027",
+   "severity": "medium",
+   "location": "9.4, pp. 268–273, benefits of a higher chain",
+   "summary": "The benefit of fewer links is correctly relative to a later reader's transmission of the original through its book transmitters, but students are not taught to distinguish chain length from quality or from the original compiler's own isnad.",
+   "decision": "fixed",
+   "reason": "9.4 explains the higher chain relative to the book transmitters.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-028",
+   "severity": "medium",
+   "location": "10.1, pp. 275–280, notes on single routes and q/model",
+   "summary": "The teaching says every uniqueness note concerns one named link; the model itself includes 'not narrated from the Prophet except by this chain', a claim about the whole known route.",
+   "decision": "fixed",
+   "reason": "10.1 distinguishes local uniqueness from whole-route exclusivity; model and items revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-029",
+   "severity": "medium",
+   "location": "10.2, pp. 282–287, attribution of the commentary",
+   "summary": "The commentary al-Ta'liq al-mughni is introduced as al-'Azimabadi's work, but the source-key spelling [talig] and shorthand citations do not differentiate editorial material from the commentary or later print annotations.",
+   "decision": "fixed",
+   "reason": "10.2 separates the layers of al-Ta'liq al-mughni and its author.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-030",
+   "severity": "high",
+   "location": "10.3, pp. 289–294, Tahawi's introductory purpose",
+   "summary": "The paraphrase makes the impetus people of his time doubting the reports.",
+   "decision": "fixed",
+   "reason": "10.3 preface paraphrase follows the text (a companion asked; abrogation; what to act on), verified via search and Shamela summary.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-031",
+   "severity": "medium",
+   "location": "10.4, pp. 296–301, dictation history",
+   "summary": "The statement that Ibn Hajar and al-Suyuti revived dictation in later centuries omits evidence of continuity and implies a general interruption; the same lesson cites Davidson on continuing transmission.",
+   "decision": "fixed",
+   "reason": "10.4 now says Ibn Hajar and al-Suyuti held prominent dictation sessions in their time and that the course claims no general interruption.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-032",
+   "severity": "medium",
+   "location": "11.1, pp. 303–308, index scope",
+   "summary": "The list of supplementary works includes Marasil, Shama'il and the day/night work, but omits Muslim's Muqaddima and al-Tirmidhi's closing 'Ilal, both explicitly named in al-Mizzi's preface.",
+   "decision": "fixed",
+   "reason": "11.1 lists the five further works named in al-Mizzi's preface (Muslim's introduction, Marasil, the closing 'Ilal, Shama'il, 'Amal al-yawm wa-l-layla) and their sigla, and notes the Kubra witnesses, verified in the OpenITI transcription.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-033",
+   "severity": "medium",
+   "location": "11.1, pp. 303–308, routes and searching",
+   "summary": "The prose says the index arrangement serves the critic 'not the jurist', and that one Tuhfa number takes the learner to all routes in the other collections.",
+   "decision": "fixed",
+   "reason": "11.1 states the primary advantage for the study of routes without excluding jurists, and says 'routes recorded in this entry', with parallel entries and Ibn Hajar's notes to check.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-034",
+   "severity": "medium",
+   "location": "11.2, pp. 310–315, general comparison of additions and digests",
+   "summary": "The lesson concludes that both genres drop the chains.",
+   "decision": "fixed",
+   "reason": "11.2 restricts the chain-dropping claim to named works and notes al-Matalib al-'aliya as a counterexample; edition not checked.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-035",
+   "severity": "medium",
+   "location": "11.3, pp. 317–322, al-Muntaqa and Umdat",
+   "summary": "The phrase 'those both narrate or nearly so' obscures the explicit criterion of 'Umdat al-ahkam and its exceptions.",
+   "decision": "fixed",
+   "reason": "11.3 states 'Umdat al-ahkam's rule (reports both Sahihs agree on) separately from the exceptions noted by commentators and editors; no exception named because none was verified.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-036",
+   "severity": "medium",
+   "location": "11.4, pp. 324–329, comparative framework",
+   "summary": "The text says Shah Wali Allah's fame criterion and Brown's canon describe 'the same phenomenon'.",
+   "decision": "fixed",
+   "reason": "11.4 frames Shah Wali Allah's fame criterion and Brown's canon as partly overlapping concepts, with scope and aims defined and one similarity and one difference asked for.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-037",
+   "severity": "high",
+   "location": "12.1, pp. 332–336, Muslim chapter example",
+   "summary": "The worked/model comparison says Muslim gathers Ibn 'Umar, Malik b.",
+   "decision": "fixed",
+   "reason": "12.1 Muslim column limited to nos. 390 and 391 (Ibn 'Umar, Malik b. al-Huwayrith); Wa'il's report noted as in a later chapter (no. 401) for cross-chapter use, verified in the OpenITI text; model revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-038",
+   "severity": "high",
+   "location": "12.1, pp. 332–336, al-Bukhari supporting routes",
+   "summary": "The model says al-Bukhari does not comment here, but the actual raising-hands passage at Bukhari 739 appends two supporting-route notices (Hammad b.",
+   "decision": "fixed",
+   "reason": "12.1 records al-Bukhari's two transmission notices (Hammad b. Salama; Ibn Tahman) as route signals, not gradings, verified in the OpenITI text; model revised.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-039",
+   "severity": "medium",
+   "location": "12.2, pp. 338–343, route count and transmission labels",
+   "summary": "The instruction asks for three routes entered from the Prophet to compiler, but language such as 'above', 'below', 'down' and 'first name after' varies across the course, and some arrows are labelled by the word spoken by the recipient, not the sender.",
+   "decision": "fixed",
+   "reason": "12.2 arrows defined from earlier source to later recipient, word and speaker recorded per book, different labels kept on shared links, and a plain-text adjacency table added from the three texts.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-040",
+   "severity": "medium",
+   "location": "12.3, pp. 345–350, gathering passages",
+   "summary": "The instruction to 'copy the passage ...",
+   "decision": "fixed",
+   "reason": "12.3 separates quotation, paraphrase, locator and observation in an evidence ledger and forbids quoting Qur'an text.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  },
+  {
+   "id": "HSP410-R2-041",
+   "severity": "medium",
+   "location": "12.4, pp. 352–357, narrator dictionaries",
+   "summary": "The description says Tahdhib al-kamal covers narrators of the Six, without indicating that al-Mizzi's biographical project includes narrators of additional works and uses corresponding symbols.",
+   "decision": "fixed",
+   "reason": "12.4 explains from Tahdhib al-kamal's own preface (verified in OpenITI) that it covers other works of the six authors with their own signs, separate from the Tuhfa key.",
+   "commit": "b554a08d59f65079e80c9d9e066c3f1f4bc01cdb"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-02",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-03",
+   "05-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "09-01",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

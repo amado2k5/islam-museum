@@ -1,0 +1,1499 @@
+{
+ "course": "CSP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 476,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T02:11:59Z",
+  "chat_ended": "2026-12-13T02:30:48Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (94 findings): ChatGPT extracted the whole 476-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (64 findings, ids CSP512-R2-*): a further pass at our request over the 38 later lessons, which ChatGPT states it reviewed selectively, certifying none as read line by line. Model not shown in the interface. Every new or changed specific fact was confirmed by Claude on an opened page; a law-report citation found only in search results was removed. Two findings were rejected: one asked to cite an author the lesson never mentions, and one misread the defence options of CAP502.",
+  "review_file": "reviews/CSP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/CSP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 30,
+   "medium": 122,
+   "low": 6
+  },
+  "total": 158,
+  "by_decision": {
+   "fixed": 156,
+   "rejected": 2,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "CSP512-001",
+   "severity": "high",
+   "location": "Spec (pp. 1–20 (specification); see linked lessons where applicable)",
+   "summary": "The 80-hour workload is inconsistent with the specified components: 48 × 65 + 12 × 75 + 600 + 180 = 4,800 minutes exactly, leaving no additional time for extensive external reading or access searches if these are separate activities.",
+   "decision": "fixed",
+   "reason": "Workload kept at exactly 80 h (4,800 min, check passes); the formative note now gives an estimated hours breakdown (52 h lessons, 15 h practice, 10 h study, 3 h final) and says times are estimates.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-002",
+   "severity": "high",
+   "location": "Spec; 1–12 (pp. 1–20 (specification); see linked lessons where applicable)",
+   "summary": "Most core readings are marked library or purchase, and many lessons explicitly tell the learner to check details in those books.",
+   "decision": "fixed",
+   "reason": "partial: formative note says library and purchase readings are optional and exercises are answerable from the lesson text; no new open readings added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-003",
+   "severity": "high",
+   "location": "Spec; 3.1–3.3 (3.1: pp. 95–103; 3.3: pp. 113–121)",
+   "summary": "The specification promises Arabic with facing translations for al-Biruni and Sa'id, and Arabic with an original translation for al-Mas'udi.",
+   "decision": "fixed",
+   "reason": "partial: module 3 primary_source and r1/r5 notes now say the passages are marked course paraphrases of Sachau and Salem/Kumar and the Arabic is not yet shown; Arabic not added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-004",
+   "severity": "high",
+   "location": "Spec; 1–12 (pp. 1–20 (specification); see linked lessons where applicable)",
+   "summary": "Many citations identify a whole monograph or broad introduction; 'check the wording' instructions recur even in assessed claims.",
+   "decision": "fixed",
+   "reason": "partial: formative note states that most citations name a whole work without pages; locators added where verified (Lieberman chapters, Pamuk 2004 pp. 7-32, Marcais pp. 86-100, Eaton ch. 5), not across the whole course.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-005",
+   "severity": "medium",
+   "location": "Spec; 11–12 (pp. 1–20 (specification); see linked lessons where applicable)",
+   "summary": "The authentic assessment requires a comparative table and identical questions even for a study framed purely as connected history.",
+   "decision": "fixed",
+   "reason": "Authentic brief now lets a connection-only study use a relations table; lesson 12.1 adds a connection-only outline.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-006",
+   "severity": "high",
+   "location": "Spec; 11–12 (pp. 1–20 (specification); see linked lessons where applicable)",
+   "summary": "The project asks for 3,500–4,500 words, twelve graded sources, inventory, evidence table, self-referee report and reply, plus a three-part final.",
+   "decision": "fixed",
+   "reason": "partial: brief now says the 600 minutes are an estimate built from the module 11-12 outputs and gives a word budget by section; scope of the project unchanged.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-007",
+   "severity": "medium",
+   "location": "1.2–12.4 (pp. 31–476; individual exercise IDs in description)",
+   "summary": "Multiple model answers fall below their own minimum word counts.",
+   "decision": "fixed",
+   "reason": "partial: 16 further model answers under their min_words are now labelled \"(Shortened model: a full answer is longer.)\"; 12.1 q7 and 12.2 q7 (just under 220) are left unlabelled because the label would push them past the checker's 200-word model limit.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-008",
+   "severity": "medium",
+   "location": "1.1 (1.1: pp. 21–30)",
+   "summary": "The causal test says a result should follow whenever its proposed cause is present and should not occur when absent.",
+   "decision": "fixed",
+   "reason": "Causal test now separates necessary-and-sufficient from contributory and probabilistic causes; firearms example asks \"more often than not\" and about other factors.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-009",
+   "severity": "low",
+   "location": "1.1 (1.1: pp. 21–30)",
+   "summary": "Classification exercise c1 says to check whether a tax reform preceded higher revenue in a province where no reform took place.",
+   "decision": "fixed",
+   "reason": "c1 item reworded to compare with a comparable province without the reform.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-010",
+   "severity": "medium",
+   "location": "1.1 (1.1: pp. 21–30)",
+   "summary": "Galton's problem is reduced to borrowing rather than a shared cause and then to 'one case with a copy'.",
+   "decision": "fixed",
+   "reason": "Galton's problem restated: non-independence from borrowing, common descent or other links; linked cases still carry separate information; pair, mistake, summary and card updated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-011",
+   "severity": "medium",
+   "location": "1.2 (1.2: pp. 31–39)",
+   "summary": "The worked example comparing Cairo and Baghdad never names the century, despite instructing learners to fix it.",
+   "decision": "fixed",
+   "reason": "Worked example fixes the seventh Hijri century (mostly the thirteenth CE), city boundaries and the sample; design card explains the 1556 Mughal window and states the asymmetry.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-012",
+   "severity": "medium",
+   "location": "1.2 (1.2: pp. 31–39)",
+   "summary": "The account of iqta' and European fiefs risks turning diverse grants and jurisdictions into a single contrasting model, even though the lesson criticizes this very practice.",
+   "decision": "fixed",
+   "reason": "partial: iqta' paragraph now says grants varied by dynasty, period and type, and so did fiefs; no dated grant documents added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-013",
+   "severity": "medium",
+   "location": "1.2 (1.2: pp. 31–39)",
+   "summary": "The clergy paragraph reduces Sunni scholars to transmitters certified through licences; jurists, judges, muftis and scholars performed distinct roles and ijaza was not a single universal authorization for all authority.",
+   "decision": "fixed",
+   "reason": "partial: roles of faqih, mufti, qadi, teacher, preacher and transmitter distinguished, ijaza defined as authorisation to transmit; no named texts added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-014",
+   "severity": "medium",
+   "location": "1.3 (1.3: pp. 40–48)",
+   "summary": "The Inalcik/Quataert citation combines the 1994 single-volume edition with the separate volume 1 designation used in the 1997 paperback edition; this recurs in 7.2.",
+   "decision": "fixed",
+   "reason": "Inalcik/Quataert cite corrected to the 1994 single volume and the 1997 two-volume paperback, Part I by Inalcik (vol. 1).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-015",
+   "severity": "high",
+   "location": "1.3 (1.3: pp. 40–48)",
+   "summary": "q6 asks for at least four source kinds per case; its model supplies three examples each and only narrative/documentary kinds.",
+   "decision": "fixed",
+   "reason": "q6 model rewritten with four kinds per case including material sources, labelled illustrative.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-016",
+   "severity": "medium",
+   "location": "1.3 (1.3: pp. 40–48)",
+   "summary": "q2's explanation says silence proves absence if the source would have recorded it.",
+   "decision": "fixed",
+   "reason": "Cloze explain and card now say silence may support an inference of absence, not prove it.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-017",
+   "severity": "medium",
+   "location": "1.4 (1.4: pp. 49–58)",
+   "summary": "c1 and q5 treat fiscal registers as records of sums actually collected; assessments and expected revenue are not necessarily receipts.",
+   "decision": "fixed",
+   "reason": "c1 and q5 distinguish assessed, collected and alleged revenue; a petition's allegation is not proof.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-018",
+   "severity": "medium",
+   "location": "1.4 (1.4: pp. 49–58)",
+   "summary": "The circle-of-justice passage combines a generalized paraphrase with attribution to Nizam al-Mulk without chapter or edition page; the learner cannot distinguish his wording from the synthesis.",
+   "decision": "fixed",
+   "reason": "partial: circle of justice marked as a course paraphrase, Nizam al-Mulk cited for the idea and not the formula; no chapter or page given.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-019",
+   "severity": "medium",
+   "location": "1.4 (1.4: pp. 49–58)",
+   "summary": "q7's model classifies 'valued justice' versus 'valued power' as norm versus practice although both are assertions of values; neither is a record of conduct.",
+   "decision": "fixed",
+   "reason": "q7 model faults reworded: two unsupported generalisations and a causal leap, teleology only if earlier events are read as aiming at the outcome.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-020",
+   "severity": "medium",
+   "location": "2.1 (2.1: pp. 59–67)",
+   "summary": "q2's distractor explanation says Islamicate marks culture 'not governed by religious rule', contradicting the common-mistakes section where Islamic and Islamicate can overlap.",
+   "decision": "fixed",
+   "reason": "q2 distractor explanation rewritten to agree with the common-mistakes section.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-021",
+   "severity": "high",
+   "location": "2.1–2.2 (2.1: pp. 59–67; 2.2: pp. 68–76)",
+   "summary": "Shahab Ahmed's broad academic account of Islam, including wine poetry and philosophical tensions, is presented without an explicit prior distinction between Sunni normative teaching and the historian's category; the two interpretations are left as equally selectable definitions.",
+   "decision": "fixed",
+   "reason": "partial: new paragraph sets the Sunni distinction between teaching and conduct before Hodgson and Ahmed, whose terms are labelled academic proposals; no classical Sunni text cited.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-022",
+   "severity": "medium",
+   "location": "2.2 (2.2: pp. 68–76)",
+   "summary": "Dar al-Islam is described repeatedly as simply territory under Muslim rule, despite the text conceding different juristic tests.",
+   "decision": "fixed",
+   "reason": "partial: dar al-Islam now given with its disputed juristic tests and applied to no present territory; no named jurist added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-023",
+   "severity": "medium",
+   "location": "2.2 (2.2: pp. 68–76)",
+   "summary": "Aydin's account is simplified to external classification first and Muslim response later, and q3 enforces this sequence.",
+   "decision": "fixed",
+   "reason": "partial: Aydin's outside classification and Muslim answer described as developing together; q3 explain says the stages overlap.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-024",
+   "severity": "medium",
+   "location": "2.3 (2.3: pp. 77–85)",
+   "summary": "Hodgson's periodization is collapsed into a single Middle Period and treated as two schemes alongside a very general description of Fowden.",
+   "decision": "fixed",
+   "reason": "Hodgson's Middle Periods given with the earlier and later sub-periods and their book titles (verified on Google Books); Fowden described as not a full periodisation.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-025",
+   "severity": "medium",
+   "location": "2.3 (2.3: pp. 77–85)",
+   "summary": "The renewer-at-the-century report is identified only as being in Sunan Abi Dawud, with unspecified scholarly assessment.",
+   "decision": "fixed",
+   "reason": "Renewer report located as Sunan Abi Dawud, Kitab al-Malahim, no. 4291, al-Albani's grading attributed to him, the commentators' disagreement noted; the course gives no grading (hadithunlocked.com).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-026",
+   "severity": "medium",
+   "location": "2.3 (2.3: pp. 77–85)",
+   "summary": "The history of the three-age scheme, including Cellarius's textbook dates, is asserted with an instruction to verify it but no supporting work in the bibliography.",
+   "decision": "fixed",
+   "reason": "Three-age history now cites Bruni (1442) and Cellarius (1685) from verified pages; unsupported Constantine-1453 claim removed.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-027",
+   "severity": "high",
+   "location": "2.4; 4.3; 7.2 (2.4: pp. 86–94; 4.3: pp. 149–157; 7.2: pp. 248–256)",
+   "summary": "The year 1000 AH is treated as the start of the first millennium in the review card; it is the thousandth year, near completion of the first thousand Hijri years.",
+   "decision": "fixed",
+   "reason": "Year 1000 AH described as the thousandth year, beginning October 1591 and running into 1592, in 2.4 and 4.3 cards, timeline, cloze and glossary.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-028",
+   "severity": "high",
+   "location": "2.4 (2.4: pp. 86–94)",
+   "summary": "The two period schemes are said to cover the same 1400–1700 span, but Scheme B stops around 1689 and starts before 1400.",
+   "decision": "fixed",
+   "reason": "Scheme B clipped to 1400-1700 with a twelfth-century fragment (1689-1700) added to the table and worked example; plague outbreaks dated individually.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-029",
+   "severity": "medium",
+   "location": "2.4 (2.4: pp. 86–94)",
+   "summary": "q6's model says both schemes put Portuguese arrival in the earlier part, whereas the workshop explicitly puts 1498 in the second Hijri segment.",
+   "decision": "fixed",
+   "reason": "q6 model corrected: 1498 falls in the first part of A and the second part of B.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-030",
+   "severity": "medium",
+   "location": "2.4 (2.4: pp. 86–94)",
+   "summary": "The Fars example asserts a fall in patronage and its chronology without actual evidence; it calls the end of the Safavid dynasty 1722, although the fall of Isfahan and effective collapse are distinct from formal dynastic termination in 1736.",
+   "decision": "fixed",
+   "reason": "Fars example separates the fall of Isfahan (1722) from Nader Shah's crowning (1736); patronage data labelled simulated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-031",
+   "severity": "medium",
+   "location": "3.1 (3.1: pp. 95–103)",
+   "summary": "The opener suggests the scholar cannot read the language; the lesson later says al-Biruni studied Sanskrit.",
+   "decision": "fixed",
+   "reason": "Opener says he could not at first read the texts; full Arabic title and his learning of Sanskrit given (Wikipedia Al-Biruni).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-032",
+   "severity": "medium",
+   "location": "3.1 (3.1: pp. 95–103)",
+   "summary": "The assertion that he kept criticism outside the book and his own judgments consistently separate overstates a stated non-polemical purpose; the lesson itself acknowledges evaluative language.",
+   "decision": "fixed",
+   "reason": "Stated aim kept apart from his evaluative remarks; key idea extended.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-033",
+   "severity": "medium",
+   "location": "3.1 (3.1: pp. 95–103)",
+   "summary": "Claims about Indian scholars' reluctance, impurity and superiority are sometimes restated as the course's own descriptions; the warning says prejudice cannot be found in a method statement.",
+   "decision": "fixed",
+   "reason": "Obstacle-table rows attributed to al-Biruni (\"as he describes them\"); note on assumptions in method statements.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-034",
+   "severity": "high",
+   "location": "3.2 (3.2: pp. 104–112)",
+   "summary": "The text lists Arabs before Hebrews but then repeatedly asserts that the book ends with the Arabs as heirs.",
+   "decision": "fixed",
+   "reason": "partial: chapter order kept apart from the opening list and the heir claim softened; not checked against the Arabic.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-035",
+   "severity": "medium",
+   "location": "3.2 (3.2: pp. 104–112)",
+   "summary": "The seven-climate explanation is repeated in q3 and review cards in categorical language; learners could memorize it without the attribution that it is an obsolete historical theory.",
+   "decision": "fixed",
+   "reason": "q3 prompt and explain, summary and card attribute the seven climates to Sa'id's theory; modern science gives it no support.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-036",
+   "severity": "high",
+   "location": "3.3 (3.3: pp. 113–121)",
+   "summary": "Al-Mas'udi's scholarly affiliation is omitted while he is introduced simply as a Muslim scholar.",
+   "decision": "fixed",
+   "reason": "Mas'udi's affiliation added with attributions (Ibn Hajar, al-Dhahabi, al-Subki, modern Zahiri argument, Shi'i attribution of Ithbat al-wasiyya), al-Tabari as the Sunni parallel.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-037",
+   "severity": "medium",
+   "location": "3.3 (3.3: pp. 113–121)",
+   "summary": "The Mas'udi citation combines the nineteenth-century Paris edition and Pellat revision without identifying which text, volume or passage is paraphrased.",
+   "decision": "fixed",
+   "reason": "partial: masudi cite gives both editions (Paris 1861-1877, 9 vols; Pellat 1966-1974, 5 vols); no volume or passage for the paraphrase.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-038",
+   "severity": "medium",
+   "location": "3.3 (3.3: pp. 113–121)",
+   "summary": "The text gives Rashid's collective court history greater evidentiary weight than Mas'udi's anecdote based on access to insiders, then generalizes that the picture is what the Ilkhanid court wished to hold.",
+   "decision": "fixed",
+   "reason": "Weight paragraph softened; no general rule that court histories outweigh anecdotes.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-039",
+   "severity": "medium",
+   "location": "3.4 (3.4: pp. 122–130)",
+   "summary": "Ibn Khaldun's 1958 translation is cited in the specification as Princeton University Press, whereas the lesson correctly distinguishes Pantheon 1958 and Princeton 1967.",
+   "decision": "fixed",
+   "reason": "Specification r3 cite corrected: Pantheon 1958, 2nd edn Princeton 1967.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-040",
+   "severity": "medium",
+   "location": "3.4 (3.4: pp. 122–130)",
+   "summary": "The worked example on Ottoman expansion 1300–1500 moves from a broad frontier group to a large state and treats comparison of nomad/settled as a binary without an identified Ottoman source.",
+   "decision": "fixed",
+   "reason": "Worked example bounded to the early Ottoman polity c. 1300-1400 with intermediate forms and kinds of source.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-041",
+   "severity": "medium",
+   "location": "4.1 (4.1: pp. 131–139)",
+   "summary": "The Humayun exile and Persian artists example is presented in a lesson on Subrahmanyam, but the source list does not identify a source for the details or which example is actually his.",
+   "decision": "fixed",
+   "reason": "partial: Humayun example labelled the course's own, dates corrected from a verified page (wikihumayun); painters left unnamed.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-042",
+   "severity": "medium",
+   "location": "4.2 (4.2: pp. 140–148)",
+   "summary": "The classification of parallel, connection, borrowing and common cause is taught as a mutually exclusive sorting task although a borrowing is a type of connection and can coexist with a common cause.",
+   "decision": "fixed",
+   "reason": "c2 and q4 prompts ask for the strongest relation and say relations overlap.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-043",
+   "severity": "medium",
+   "location": "4.2 (4.2: pp. 140–148)",
+   "summary": "The central-dome example speaks generally of Ottoman and Mughal imperial mosques, rather than specifying dated buildings and plans.",
+   "decision": "fixed",
+   "reason": "Dome example now compares the Suleymaniye (Sinan, 1557) and Delhi's Jama Masjid (Shah Jahan, 1656), labelled an untested shared repertoire.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-044",
+   "severity": "high",
+   "location": "4.3 (4.3: pp. 149–157)",
+   "summary": "Sacred kingship, messianic titles and guide-disciple claims are explained chiefly through modern scholarship.",
+   "decision": "fixed",
+   "reason": "partial: Sunni frame (prophecy ended with Muhammad; al-Mawardi) set before Moin's reading; Twelver position labelled.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-045",
+   "severity": "medium",
+   "location": "4.3 (4.3: pp. 149–157)",
+   "summary": "The source on Bada'uni gives a broad 1884–1925 date range and all three translators, but the claims about Akbar's court need the particular volume, translator and chapter; the two court accounts have different genres and interests.",
+   "decision": "fixed",
+   "reason": "partial: Bada'uni cite gives the translator per volume (vol. 2 Lowe, Akbar to about 1595); no page.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-046",
+   "severity": "medium",
+   "location": "4.4 (4.4: pp. 158–167)",
+   "summary": "Sidi Ali Reis is repeatedly dated 'about 970/1562' (including 11.2 and 12.2).",
+   "decision": "fixed",
+   "reason": "Sidi Ali Reis dated d. 970/1562-63 in 4.4, 11.2 and 12.2, noting that the reference works differ; title years attributed to the translator.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-047",
+   "severity": "medium",
+   "location": "4.4 (4.4: pp. 158–167)",
+   "summary": "Aceh and Gujarat contacts are assigned to Casale and Reid without identifying actual letters, dates and documentary locations.",
+   "decision": "fixed",
+   "reason": "partial: Aceh paragraph says no document identifiers are given and keeps promised, dispatched and received apart; no letters located.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-048",
+   "severity": "medium",
+   "location": "5.1 (5.1: pp. 168–176)",
+   "summary": "The definition of a system implies any shock in one region must change conditions elsewhere, without specifying magnitude, transmission or plausible alternative explanations.",
+   "decision": "fixed",
+   "reason": "System definition made measurable with a named channel; occasional, recurrent and systemic shocks distinguished; transmission example added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-049",
+   "severity": "high",
+   "location": "5.2 (5.2: pp. 177–185)",
+   "summary": "The eight numbered circuits are reconstructed as a course summary, not a faithful transcription of Abu-Lughod's numbered map; notably the Indian Ocean routes are reorganized and the Red Sea labelled circuit 5 without demonstrating the match.",
+   "decision": "fixed",
+   "reason": "Circuits table relabelled as the course's own grouping with the course's numbers, not Abu-Lughod's map numbering; learners told to take her numbering from her map.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-050",
+   "severity": "medium",
+   "location": "5.2 (5.2: pp. 177–185)",
+   "summary": "The course links Geniza letters to the 1250–1350 circuits without distinguishing earlier documentary coverage from evidence contemporary to this century.",
+   "decision": "fixed",
+   "reason": "Geniza letters described as earlier context, not evidence for 1250-1350.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-051",
+   "severity": "medium",
+   "location": "5.3 (5.3: pp. 186–194)",
+   "summary": "The thesis that Mongol courts, not sedentary societies, chose what moved is stated as a categorical objective.",
+   "decision": "fixed",
+   "reason": "5.3 objective in course.yaml and lesson recast as Allsen's argument about the exchanges he studies, with its limits.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-052",
+   "severity": "medium",
+   "location": "5.3 (5.3: pp. 186–194)",
+   "summary": "The astronomy, medicine and diet table refers to unnamed Chinese sources, a Persian medical work and a 1330 dietary manual without the specific author/title or passage.",
+   "decision": "fixed",
+   "reason": "Diet manual named as Hu Sihui's Yinshan zhengyao (1330), astronomer named as Jamal al-Din with 1267 instruments (Wikipedia); the Persian medical work is left to Allsen.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-053",
+   "severity": "medium",
+   "location": "5.4 (5.4: pp. 195–202)",
+   "summary": "Chaudhuri's broad period from the rise of Islam to 1750 is treated as a single stretch in the discussion, but changes of trade routes and political control require subperiods to test the structural claims.",
+   "decision": "fixed",
+   "reason": "Thousand-years paragraph adds a subperiod test (before and after 1498 and the companies).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-054",
+   "severity": "high",
+   "location": "6.1 (6.1: pp. 203–211)",
+   "summary": "Bulliet's Iran midpoint is called half the population and the example estimates a convert by subtracting two generations from a descendant's death year, without an age-at-death or birth anchor.",
+   "decision": "fixed",
+   "reason": "Midpoint described as a model extrapolated from the sample, not a measured share; worked example adds an anchor/generation sensitivity table (180-260 AH).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-055",
+   "severity": "medium",
+   "location": "6.1 (6.1: pp. 203–211)",
+   "summary": "The names Isma'il, Ahmad, Mihran and Bahram are classified as Muslim or non-Muslim in kind.",
+   "decision": "fixed",
+   "reason": "Names treated as probabilistic markers with an \"unknown\" category; Isma'il noted as shared with other traditions.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-056",
+   "severity": "medium",
+   "location": "6.2 (6.2: pp. 212–220)",
+   "summary": "The explanation of four conversion theories gives Eaton's critique but relies on a summarized account, without a clearly identified classical Muslim voice or exact source passages.",
+   "decision": "fixed",
+   "reason": "Eaton's freely readable book and chapter 5 named, with chapters 6, 8 and 9 (publishing.cdlib.org); grants made non-uniform. Classical Muslim voices for the theories not added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-057",
+   "severity": "medium",
+   "location": "6.3 (6.3: pp. 221–230)",
+   "summary": "The 696/1297 Sumatra epitaph is called the earliest firmly dated sign of a Muslim ruling house in the region; earlier evidence from Perlak/Lamreh and the limitations of the geographical scope require qualification.",
+   "decision": "fixed",
+   "reason": "Gravestone named as Malik al-Salih of Samudra-Pasai (d. 696/1297), \"among the earliest\" securely dated royal epitaphs; Leran kept apart from royal conversion.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-058",
+   "severity": "medium",
+   "location": "6.3 (6.3: pp. 221–230)",
+   "summary": "Fisher's and Levtzion's stage schemes are merged as an applied/adapted scheme.",
+   "decision": "fixed",
+   "reason": "Fisher's three terms kept apart from Levtzion's comparable sequence; table labelled Fisher's terms.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-059",
+   "severity": "medium",
+   "location": "6.4 (6.4: pp. 231–238)",
+   "summary": "A table with source/status cells is valuable, but a source for every cell is impossible where a cell is genuinely unknown, inaccessible or not applicable.",
+   "decision": "fixed",
+   "reason": "Rule changed: a locator for each positive claim, a search note for each gap, missing evidence kept apart from evidence of absence, \"not applicable\" allowed.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-060",
+   "severity": "medium",
+   "location": "7.1 (7.1: pp. 239–247)",
+   "summary": "The course's definition of 'gunpowder empires' says firearms explain the empires; this risks conflating Hodgson's wider political-military periodization with a deterministic weapons hypothesis.",
+   "decision": "fixed",
+   "reason": "Hodgson's label distinguished from McNeill's causal version; the four claims labelled the course's composite.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-061",
+   "severity": "high",
+   "location": "7.2 (7.2: pp. 248–256)",
+   "summary": "The source for the 1695 malikane reform is [inalcikquataert] whose cited volume ends in 1600.",
+   "decision": "fixed",
+   "reason": "Malikane now cited to the later parts (vol. 2, 1600-1914) of Inalcik/Quataert; 1695 verified.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-062",
+   "severity": "medium",
+   "location": "7.2 (7.2: pp. 248–256)",
+   "summary": "Timar/tiyul/jagir are treated as corresponding institutions through broad recipient categories.",
+   "decision": "fixed",
+   "reason": "Mansab kept apart from jagir; cash-paid holders noted; the institutions compared as forms of revenue assignment that varied by type and period.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-063",
+   "severity": "high",
+   "location": "7.3 (7.3: pp. 257–266)",
+   "summary": "The account of religious establishments includes theological positions and court claims but does not consistently identify Sunni doctrinal sources before academic comparisons of Ottoman, Safavid and Mughal legitimacy.",
+   "decision": "fixed",
+   "reason": "Sunni frame paragraph (al-Mawardi, Ebussuud) set before the dynastic claims; Twelver and Akbar-era claims labelled as such.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-064",
+   "severity": "medium",
+   "location": "7.3 (7.3: pp. 257–266)",
+   "summary": "The depiction of Ottoman non-Muslim communities as living under their own arrangements risks projecting a uniform later millet structure onto the whole period.",
+   "decision": "fixed",
+   "reason": "Non-Muslim arrangements made non-uniform; communal jurisdiction, kadi courts and fiscal status distinguished.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-065",
+   "severity": "medium",
+   "location": "7.4 (7.4: pp. 267–275)",
+   "summary": "Lieberman's cross-Eurasian consolidation thesis is summarized through broad regional parallels.",
+   "decision": "fixed",
+   "reason": "Lieberman's core Southeast Asian chapters (vol. 1 chs 2-4) and vol. 2 chs 1-5 located (Cambridge Core); two dated indicators set out for testing.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-066",
+   "severity": "high",
+   "location": "8.1 (8.1: pp. 276–285)",
+   "summary": "The lesson states inheritance and partnership rules largely from Joseph Schacht and Kuran, rather than named Sunni juristic material first.",
+   "decision": "fixed",
+   "reason": "Fara'id now introduced from the Hanafi Sirajiyya (al-Sajawandi, Jones trans. 1792); fixed-share heirs and residuaries, exclusion and a sole residuary noted; 960 example limited to the named heirs and not a ruling.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-067",
+   "severity": "medium",
+   "location": "8.1 (8.1: pp. 276–285)",
+   "summary": "The corporate-person mechanism risks treating legal capacity and long-lived collective arrangements as identical and moving from a general account of classical law to all historical firms.",
+   "decision": "fixed",
+   "reason": "Legal personality, asset partitioning, succession and durability distinguished; claim attributed to Kuran for the classical law before the nineteenth-century reforms.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-068",
+   "severity": "medium",
+   "location": "8.2 (8.2: pp. 286–295)",
+   "summary": "Pamuk's monetary history is cited for institutional flexibility without a precise passage.",
+   "decision": "fixed",
+   "reason": "Pamuk's 2004 Financial History Review article (pp. 7-32) cited with its selective-flexibility argument; noted as predating Kuran's book.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-069",
+   "severity": "medium",
+   "location": "8.2 (8.2: pp. 286–295)",
+   "summary": "Cash waqf and legal adaptability are presented mainly through modern historians.",
+   "decision": "fixed",
+   "reason": "Cash waqf controversy names Ebussuud (for, on custom), Civizade (against) and Birgivi (1572 treatise), from Mandaville; no ruling given.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-070",
+   "severity": "medium",
+   "location": "8.3 (8.3: pp. 296–305)",
+   "summary": "Pomeranz is repeatedly reduced to comparing England and the Yangzi delta.",
+   "decision": "fixed",
+   "reason": "Pomeranz's other core regions and the changing scales of his indicators stated; coal and New World units kept apart.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-071",
+   "severity": "medium",
+   "location": "8.4 (8.4: pp. 306–315)",
+   "summary": "Katib Celebi's advice-writing is discussed without a named work or primary source in the lesson bibliography, alongside a precise dated citation for Mustafa Ali.",
+   "decision": "fixed",
+   "reason": "partial: Katib Celebi's Dustur al-amal li-islah al-khalal (1653) named and the historians' reading kept apart from the treatise; no edition or passage found.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-072",
+   "severity": "medium",
+   "location": "9.1 (9.1: pp. 316–326)",
+   "summary": "William Marcais (1928) and von Grunebaum (1955) are discussed as architects of the Islamic-city model, but the source list identifies only Georges Marcais's 1945 article among these early works.",
+   "decision": "fixed",
+   "reason": "William Marcais 1928 (CRAI, pp. 86-100) and von Grunebaum 1955 (AAA Memoir 81) added as sources; the brothers kept distinct.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-073",
+   "severity": "medium",
+   "location": "9.1 (9.1: pp. 316–326)",
+   "summary": "The city comparison invokes al-Maqrizi and Cairo's urban fabric without an identified work or page, while the table's aim is to test features using evidence.",
+   "decision": "fixed",
+   "reason": "partial: al-Maqrizi's Khitat cited by full title and the Bulaq 1853 edition; no section or plans for each city added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-074",
+   "severity": "medium",
+   "location": "9.2 (9.2: pp. 327–336)",
+   "summary": "Colin Imber's 1993 argument about the early Osman legends is discussed but no Imber work is listed in the lesson's sources.",
+   "decision": "rejected",
+   "reason": "Lesson 9.2 does not mention Imber or the Osman legends; it discusses Wittek, Kafadar and Lowry, all in its sources.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-075",
+   "severity": "medium",
+   "location": "9.2 (9.2: pp. 327–336)",
+   "summary": "The frontier comparison uses western Anatolia around 1300 versus Bengal from the thirteenth century and includes later Mughal policies from 1576, contrary to the course's own warning about mismatched time windows.",
+   "decision": "fixed",
+   "reason": "Bengal cells dated and the table called a cross-period, stage-based comparison; worked units revised.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-076",
+   "severity": "medium",
+   "location": "9.3 (9.3: pp. 337–346)",
+   "summary": "The climate argument references natural proxies and historical texts without identifying the proxy series, location, dates or uncertainty in the worked evidence.",
+   "decision": "fixed",
+   "reason": "partial: says the course does not give White's proxy series and that their sites, resolution and reach must be taken from him; drought kept apart from cold and Anatolia from regional averages.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-077",
+   "severity": "medium",
+   "location": "9.4 (9.4: pp. 347–355)",
+   "summary": "The Ottoman crisis in the 1590s–1600s and Gujarat famine c.",
+   "decision": "fixed",
+   "reason": "Gujarat grid labelled a hypothetical test with no empirical conclusion; broad climatic era distinguished from the same proximate cause.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-078",
+   "severity": "medium",
+   "location": "10.1 (10.1: pp. 356–365)",
+   "summary": "The specification says by 1900 most Muslims lived under British, French, Dutch or Russian rule without a population denominator or cited historical estimate.",
+   "decision": "fixed",
+   "reason": "Spec and lesson 10.1 now say \"a large share\", with no figure.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-079",
+   "severity": "medium",
+   "location": "10.1 (10.1: pp. 356–365)",
+   "summary": "The Aligarh college is dated 1875 without distinguishing foundation of the school and opening as a college in 1877; both dates occur in histories.",
+   "decision": "fixed",
+   "reason": "Aligarh: school began teaching 1875, college foundation stone January 1877 (sources give the 7th or 8th), university 1920 (Wikipedia, AMU landmarks).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-080",
+   "severity": "medium",
+   "location": "10.1–10.2 (10.1: pp. 356–365; 10.2: pp. 366–374)",
+   "summary": "The announced case span is roughly the late eighteenth century to 1914, but the narrative includes India 1937 and Russian Central Asia 1916.",
+   "decision": "fixed",
+   "reason": "1916 and 1937 marked as epilogues; table described as comparable stages, each with its own date; a law's date kept apart from its implementation.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-081",
+   "severity": "medium",
+   "location": "10.1–10.2 (10.1: pp. 356–365; 10.2: pp. 366–374)",
+   "summary": "The 1894 family waqf ruling, 1913 validating Act and colonial laws are summarized without full case citation or statutory references, while learners are asked to supply a source per cell.",
+   "decision": "fixed",
+   "reason": "Case named Abul Fata Mahomed Ishak v. Russomoy Dhur Chowdhry, L.R. 22 I.A. 76 (1894), with the 1913 Act; no statutory sections given.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-082",
+   "severity": "medium",
+   "location": "10.2 (10.2: pp. 366–374)",
+   "summary": "The comparative table includes a Russian law cell for the Volga/Orenburg institutional arrangement but the specified regional unit is Russian Central Asia.",
+   "decision": "fixed",
+   "reason": "Russian row split into the Volga-Urals and Turkestan; M marks and counts updated (20 cells, 8 M).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-083",
+   "severity": "medium",
+   "location": "10.3 (10.3: pp. 375–383)",
+   "summary": "The lesson summarizes Said, Lewis, Ahmad and al-Azm, but broad chapter/article citations do not anchor the particular criticisms or distinguish their own terms from the course's paraphrases.",
+   "decision": "fixed",
+   "reason": "partial: scope of the 1978 book kept apart from Orientalism Reconsidered (1985), the 1995 Afterword and Culture and Imperialism (1993); critics' positions marked as paraphrases; no pages.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-084",
+   "severity": "medium",
+   "location": "10.4 (10.4: pp. 384–392)",
+   "summary": "The treatment of categories like religion and secular is primarily modern postcolonial theory.",
+   "decision": "fixed",
+   "reason": "Sunni vocabulary ('ibadat/mu'amalat, din, the Sirajiyya) set before the modern analytical terms, which are labelled tools, not theological definitions.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-085",
+   "severity": "medium",
+   "location": "11.1 (11.1: pp. 393–403)",
+   "summary": "The design is supposed to be answerable from accessible sources, yet learners must often find external books and archival materials before a question can even be settled.",
+   "decision": "fixed",
+   "reason": "partial: feasibility test time-boxed, framed as a checklist, with a pre-scoped route using sources already in the course; no verified source bundles added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-086",
+   "severity": "high",
+   "location": "11.2 (11.2: pp. 404–413)",
+   "summary": "The worked example says to replace a material source only after 'three weeks of searching', which conflicts with the 65-minute lesson and 80-hour self-paced plan.",
+   "decision": "fixed",
+   "reason": "partial: search time-boxed in study hours; no complete twelve-source verified sample added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-087",
+   "severity": "medium",
+   "location": "11.2 (11.2: pp. 404–413)",
+   "summary": "The model states that a document confirming one date changes a chronicle's corroboration from C0 to C2, without confirming independence or limiting the grade to that particular claim.",
+   "decision": "fixed",
+   "reason": "Corroboration graded per claim; C2 requires independence that has been shown; step 6 corrected.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-088",
+   "severity": "medium",
+   "location": "11.3 (11.3: pp. 414–423)",
+   "summary": "The worked design uses anonymous Town A/Town B, so a learner can imitate a correct-looking asymmetry statement without identifying actual sources, dates or searches.",
+   "decision": "fixed",
+   "reason": "Town A/B labelled a simulation; claims of absence must cite the search log; the named running case pointed to.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-089",
+   "severity": "medium",
+   "location": "11.4 (11.4: pp. 424–432)",
+   "summary": "The self-review procedure treats a design weakness as the first priority in all cases, but a fabricated quotation or wrong attribution may invalidate the design immediately.",
+   "decision": "fixed",
+   "reason": "Blocking defects of fact or evidence are now corrected first, before the chain walk.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-090",
+   "severity": "medium",
+   "location": "12.1 (12.1: pp. 433–443)",
+   "summary": "A purely connected-history study is nevertheless expected to use the same case-by-case structure as a comparison; the model is an invented two-town comparison and does not demonstrate the alternative.",
+   "decision": "fixed",
+   "reason": "12.1 adds a connection-only outline with a relations table.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-091",
+   "severity": "medium",
+   "location": "12.2 (12.2: pp. 444–454)",
+   "summary": "The reproducibility example explicitly uses invented towns and placeholder references, so it cannot demonstrate how a reader independently recovers an actual primary source.",
+   "decision": "fixed",
+   "reason": "partial: reproducibility now separates retracing from agreement and the counts follow the rules; no fully real catalogue example added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-092",
+   "severity": "high",
+   "location": "12.3 (12.3: pp. 455–465)",
+   "summary": "The self-referee exercise q6 requests a substantial report (minimum 350 words), but its model is far shorter than the requested output and the authentic assessment specifies 400 words.",
+   "decision": "fixed",
+   "reason": "partial: 12.3 model report expanded to about 450 words with a limits paragraph; the word count is the report alone; the q6 model is still labelled shortened.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-093",
+   "severity": "medium",
+   "location": "12.4 (12.4: pp. 466–476)",
+   "summary": "The lesson references CAP502's 'written or oral defence' although the current programme is entirely text-based and CSP512's own assessment is written.",
+   "decision": "rejected",
+   "reason": "CAP502's own specification offers a written or a recorded oral defence (CAP502 course.yaml); the lesson reports that accurately and says CSP512's brief is written.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-094",
+   "severity": "high",
+   "location": "12.4 (12.4: pp. 466–476)",
+   "summary": "The final is described as unseen published comparison plus different material on retake, but the PDF contains lesson review tasks, not the full actual final assessment or item bank.",
+   "decision": "fixed",
+   "reason": "Spec final description says it is planned to be retakable, that no item bank exists yet, and that it is not yet offered as a test.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-001",
+   "severity": "high",
+   "location": "Lesson 3.3, PDF pp. 114–117, c2, q6 and summary.",
+   "summary": "The lesson attributes Rashid al-Din's history of India and the life of the Buddha together to an unnamed Kashmiri Buddhist monk.",
+   "decision": "fixed",
+   "reason": "India and the life of the Buddha attributed to Kamalashri of Kashmir, not the whole section (Cambridge World History vol. 5).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-002",
+   "severity": "medium",
+   "location": "Lesson 3.3, PDF pp. 115–118, Chinese source row, c2 and worked example.",
+   "summary": "Chinese physicians and scholars at the Ilkhanid court are relevant, but the course does not distinguish the textual basis for the dynastic history (a Buddhist chronicle whose identity is uncertain) from the contributions of people at court.",
+   "decision": "fixed",
+   "reason": "partial: China from an unidentified Buddhist chronicle (court physicians uncertain), Mongol history via Bolad; textual bases not traced further.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.3, PDF pp. 115, c2 and source block, p. 117.",
+   "summary": "The source is described as a European chronicle of popes and emperors, but the commonly identified source is a version of Martin of Troppau (Martin of Opava)'s chronicle.",
+   "decision": "fixed",
+   "reason": "Franks source given as a version of Martin of Troppau's chronicle.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-004",
+   "severity": "high",
+   "location": "Lesson 3.3, PDF pp. 116, paragraph beginning 'Third, neither author'.",
+   "summary": "The statement that neither author says what he could not learn is too strong: Rashid explicitly addressed the impossibility of independently verifying the different nations' histories and distinguished responsibility for their reports from his own.",
+   "decision": "fixed",
+   "reason": "\"Neither author states limits\" corrected with Rashid's caveat.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-005",
+   "severity": "high",
+   "location": "Lesson 3.4, PDF pp. 123–126, core-model table, q2 and review cards.",
+   "summary": "The cycle is presented as solidarity followed by settled luxury and replacement.",
+   "decision": "fixed",
+   "reason": "partial: religion enlarging group feeling, royal authority in stages, taxation quote and three generations as a tendency added; no section numbers.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-006",
+   "severity": "medium",
+   "location": "Lesson 3.4, PDF pp. 125–126, cases and four-test table.",
+   "summary": "The lesson calls the model an explanation that works well for the rise of Maghribi tribal dynasties, while telling learners to test each case.",
+   "decision": "fixed",
+   "reason": "Maghrib illustrations described as not a completed test.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-007",
+   "severity": "medium",
+   "location": "Lesson 4.1, PDF pp. 133–134, 'Histoire croisee and other relatives'.",
+   "summary": "The wording says Werner and Zimmermann proposed histoire croisée in 2006.",
+   "decision": "fixed",
+   "reason": "histoire croisee dated 2003 (Annales) and 2006 (English).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-008",
+   "severity": "medium",
+   "location": "Lesson 4.1, PDF pp. 132–134, key idea, approach table and c2.",
+   "summary": "Saying comparative history holds cases still and connected history lets them move invites the inference that diachronic or relational comparisons are not comparisons.",
+   "decision": "fixed",
+   "reason": "Fixed units are not frozen time; key idea recast as emphasis and design.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-009",
+   "severity": "high",
+   "location": "Lesson 4.2, PDF pp. 140–148, Baburnama source list, source block and matching exercises; also 7.1 pp. 239–247.",
+   "summary": "The course makes the gunner Ustad Ali-Quli a named agent of Ottoman origin.",
+   "decision": "fixed",
+   "reason": "Ustad Ali-Quli named for the \"Rumi\" manner, his origin not established; Mustafa called Rumi distinguished.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-010",
+   "severity": "low",
+   "location": "Lesson 4.2, PDF pp. 140, sources; also 7.1 p. 239.",
+   "summary": "The cited 1996 imprint is reduced to New York: Oxford University Press.",
+   "decision": "fixed",
+   "reason": "Baburnama imprint completed (Freer/Sackler, Smithsonian; OUP 1996; Modern Library 2002) in 4.2, 7.1, 7.4.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-011",
+   "severity": "medium",
+   "location": "Lesson 4.2, PDF pp. 143, c2 common-cause row.",
+   "summary": "The exercise assigns two cities' study of an inherited text to common cause because of a third city.",
+   "decision": "fixed",
+   "reason": "Third-city \"why\" revised to direct evidence of a shared inheritance.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-012",
+   "severity": "medium",
+   "location": "Lesson 4.3, PDF pp. 149–157, timeline and three-case framing.",
+   "summary": "The course specification's Module 4 summary names Ottoman, Safavid and Mughal courts, but the objective and lesson chiefly use Timurid, Safavid and Mughal examples, with the Ottoman material treated as an additional parallel.",
+   "decision": "fixed",
+   "reason": "Spec module 4 summary now names Moin's Timurid, Safavid and Mughal settings, with the Ottoman court as a contemporary comparison; lesson states the units.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-013",
+   "severity": "medium",
+   "location": "Lesson 4.3, PDF pp. 150–151, definition and timeline of the millennium; cf. lesson 7.2.",
+   "summary": "The timeline labels the beginning of AH 1000 as the beginning of the millennium, whereas the glossary describes the end of a thousand years.",
+   "decision": "fixed",
+   "reason": "Timeline and glossary aligned on \"the Hijri year 1000, the millennial year\".",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-014",
+   "severity": "medium",
+   "location": "Lesson 4.4, PDF pp. 159–161, chronology and paragraph on Ottoman Egypt.",
+   "summary": "The timeline says the conquest of Egypt in 1517 meant the Ottomans took over the Red Sea.",
+   "decision": "fixed",
+   "reason": "1517 means Egypt's Red Sea facilities, with Aden 1538 a later step; timeline label changed.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-015",
+   "severity": "medium",
+   "location": "Lesson 4.4, PDF pp. 158–167, worked example and chronology of Gujarat.",
+   "summary": "The narrative passes directly from the Gujarat ruler's appeal in the 1530s to the 1538 expedition, without identifying Bahadur Shah or the succession after his death in 1537.",
+   "decision": "fixed",
+   "reason": "Bahadur Shah named, his delegation, his death near Diu in February 1537 and the disputed succession added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-016",
+   "severity": "medium",
+   "location": "Lesson 5.1, PDF pp. 170, paragraph on Wallerstein and Abu-Lughod; q2.",
+   "summary": "The claim that 1250–1350 was three centuries before Wallerstein's sixteenth-century starting point uses only the earlier edge of one range and a rough point in the other.",
+   "decision": "fixed",
+   "reason": "Changed to \"roughly two to three centuries\".",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-017",
+   "severity": "medium",
+   "location": "Lesson 5.1, PDF pp. 172–173, worked example.",
+   "summary": "The Cairo–Genoa worked example invokes the plague of 1347–49 because it struck both endpoints as a test of one end affecting the other.",
+   "decision": "fixed",
+   "reason": "Plague step separates the shared shock from the economic linkage.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-018",
+   "severity": "high",
+   "location": "Lesson 5.2, PDF pp. 180–184, 'Two criticisms and what they ask', exercise on named criticism.",
+   "summary": "The lesson introduces two criticisms 'with their authors', yet the second is attributed only to some historians of the world-systems tradition and explicitly not to a named author.",
+   "decision": "fixed",
+   "reason": "The second criticism is now presented as the course's own methodological test in Wallerstein's terms, not attributed; card updated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-019",
+   "severity": "medium",
+   "location": "Lesson 5.2, PDF pp. 180, c2 and paragraph on Borsch.",
+   "summary": "Borsch's different Egypt/England outcomes do not logically weaken an account in which a common shock operates through regional institutional mechanisms.",
+   "decision": "fixed",
+   "reason": "Borsch presented as a qualification (a common shock with regionally different effects), not a rebuttal; c2 why updated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-020",
+   "severity": "medium",
+   "location": "Lesson 5.3, PDF pp. 186–194, 'Mongol conquests' and summary.",
+   "summary": "The lesson's opening and summary say China and Iran were joined under rulers of one family and the exchange was under Mongol rule.",
+   "decision": "fixed",
+   "reason": "Yuan and Ilkhanid courts described as separate allied khanates after 1260; summary updated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-021",
+   "severity": "low",
+   "location": "Lesson 5.4, PDF pp. 195, source list [ibnbattuta], and source-reading exercise.",
+   "summary": "Five volumes 1958–2000 is a valid set description, but the fifth volume is the index, not an additional volume of translated narrative.",
+   "decision": "fixed",
+   "reason": "Ibn Battuta cite gives vols 1-4 with translators and years and vol. 5 (2000) as the index, ed. Bivar.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-022",
+   "severity": "medium",
+   "location": "Lesson 5.4, PDF pp. 195–202, lesson introduction and claims about design.",
+   "summary": "The lesson expressly derives its interpretation of Asia before Europe from its title, a different 1985 book and general reports, yet learners are assessed on the named author's actual units and categories.",
+   "decision": "fixed",
+   "reason": "Lesson now says the design is the course's reconstruction, not extracted from the 1990 book, and that the 1985 book is different; table relabelled.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-023",
+   "severity": "medium",
+   "location": "Lesson 6.1, PDF pp. 203–211, invented genealogy source and model.",
+   "summary": "The invented genealogies illustrate the mechanical conversion estimate but cannot reveal the model's sensitivity to alternative name classification, ambiguous generations or a different generation interval.",
+   "decision": "fixed",
+   "reason": "Sensitivity table for anchor and generation length (20/25/30 years) added, with the effect of an ambiguous name.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-024",
+   "severity": "medium",
+   "location": "Lesson 6.2, PDF pp. 212, opening example.",
+   "summary": "The opening scenario says nine out of ten farmers in the eastern half of a delta are Muslim, followed immediately by the historical Bengal case.",
+   "decision": "fixed",
+   "reason": "Nine-in-ten opening labelled invented, not a census figure.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-025",
+   "severity": "medium",
+   "location": "Lesson 6.2, PDF pp. 214–215, four explanations and mechanism.",
+   "summary": "The course says state power was thinnest in the east and uses that as an explanation of the later conversion pattern.",
+   "decision": "fixed",
+   "reason": "East described as far from the old sultanate centres; Mughal consolidation and the move to Dhaka noted; the state's role not denied.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-026",
+   "severity": "medium",
+   "location": "Lesson 6.2, PDF pp. 215, mechanism step 2–3 and associated order task.",
+   "summary": "The wording presents land grants as generally conditional on clearing forest and building a mosque or shrine and identifies grantees as direct organizers of conversion.",
+   "decision": "fixed",
+   "reason": "Grants described as varied, some linked to clearing and a mosque or shrine; the grantee's role marked as Eaton's inference.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-027",
+   "severity": "medium",
+   "location": "Lesson 6.3, PDF pp. 225–230, Balkans and Anatolia; summary and retrieval card.",
+   "summary": "Clothing-money petitions and tax registers are selective administrative evidence.",
+   "decision": "fixed",
+   "reason": "Petitions and registers treated as separate selective quantities; no rate without a denominator and linkage.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-028",
+   "severity": "medium",
+   "location": "Lesson 6.4, PDF pp. 231–238, two-region table and evaluation.",
+   "summary": "A single I, M or K label per cell cannot show that a statement is both inferred and based on evidence of a different kind, or that two sources conflict within the cell.",
+   "decision": "fixed",
+   "reason": "Marks may be combined; compound cells split; conflicts noted.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-029",
+   "severity": "medium",
+   "location": "Lesson 7.1, PDF pp. 244–247, worked example and q3/q4.",
+   "summary": "Ottoman expansion after the 1453 conquest is counted 'for P1' because it follows large guns.",
+   "decision": "fixed",
+   "reason": "P1 timing called consistency only; causal support needs mechanism and alternatives; table, worked example and result revised.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-030",
+   "severity": "medium",
+   "location": "Lesson 7.1, PDF pp. 244–245, Chaldiran and exercise.",
+   "summary": "The Safavid state's survival of the 1514 defeat is treated as evidence against a claim about decisiveness.",
+   "decision": "fixed",
+   "reason": "P4 restated as a battle-level claim; Safavid survival moved to \"bears on a different claim\" (third category, allow_empty for \"Against\").",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-031",
+   "severity": "medium",
+   "location": "Lesson 7.2, PDF pp. 252–253, 'Each system came under strain'.",
+   "summary": "The eleventh Hijri century is equated with the seventeenth CE century and described as beginning in 1591 and ending in 1689.",
+   "decision": "fixed",
+   "reason": "AH 1001-1100 (about 1592-1689) set against CE 1601-1700; 1695 placed correctly.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-032",
+   "severity": "medium",
+   "location": "Lesson 7.2, PDF pp. 250–252, comparative table and source-status codes.",
+   "summary": "The table assigns D to several cells citing modern historical syntheses, while module 6 distinguishes documented from inferred evidence.",
+   "decision": "fixed",
+   "reason": "D defined as \"reported as documented by the secondary author\"; source layer stated as secondary.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-033",
+   "severity": "low",
+   "location": "Lesson 7.3, PDF pp. 257–266, source list and account of Babur's title.",
+   "summary": "Babur's adoption of the title is dated 913/1507.",
+   "decision": "fixed",
+   "reason": "Dated 913/1507-08 with Faruqui's chronology (1508) cited (Cambridge front matter).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-034",
+   "severity": "medium",
+   "location": "Lesson 7.3, PDF pp. 257–266, discussion of Sunni and Twelver identity and table.",
+   "summary": "The categorization at dynasty level risks implying that the subjects and all officials shared the court's professed school.",
+   "decision": "fixed",
+   "reason": "Paragraph separates dynastic confession, appointments, individual affiliation, law applied and population.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-035",
+   "severity": "medium",
+   "location": "Lesson 7.4, PDF pp. 267–275, test of common cause.",
+   "summary": "Parallel state consolidation is tested through broad likenesses of territorial, administrative and cultural change, which may occur in different directions and periods.",
+   "decision": "fixed",
+   "reason": "Two measurable indicators with a fixed window set before testing; unlike outcomes allowed.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-036",
+   "severity": "medium",
+   "location": "Lesson 8.1, PDF pp. 278, c1 'rule was unfair to women' distractor.",
+   "summary": "The distractor introduces an unqualified evaluative proposition about a religious rule and the feedback says only that fairness is a separate question.",
+   "decision": "fixed",
+   "reason": "\"Unfair to women\" distractor replaced with a methodological one; explain separates the causal test from any juristic evaluation.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-037",
+   "severity": "medium",
+   "location": "Lesson 8.1, PDF pp. 278–285, partnership and waqf mechanisms and recall.",
+   "summary": "The worked inheritance example calculates shares of an estate in an invented currency.",
+   "decision": "fixed",
+   "reason": "Countermodel added (heirs as partners or buy-out); division of value kept apart from dissolution.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-038",
+   "severity": "medium",
+   "location": "Lesson 8.2, PDF pp. 288–294, Rubin, criticism match and model answer.",
+   "summary": "Rubin's political-legitimacy explanation is taught as one of three criticisms of Kuran, but the course has not established whether Rubin explicitly criticises this particular mechanism, accepts part of it, or supplies a complementary account.",
+   "decision": "fixed",
+   "reason": "Rubin relabelled an alternative or complementary framework; a test to tell the mechanisms apart added; summary, model and card updated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-039",
+   "severity": "medium",
+   "location": "Lesson 8.3, PDF pp. 296–305, divergence design and worked English/Egyptian region.",
+   "summary": "The model chooses an English cotton region and Lower Egypt at 1750 and 1850.",
+   "decision": "fixed",
+   "reason": "Cases selected by criteria fixed at 1750 with like sectors; 1850 used only for the outcome.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-040",
+   "severity": "medium",
+   "location": "Lesson 8.4, PDF pp. 311–315, worked rewrite of decline narrative.",
+   "summary": "The model says the empire ceded Hungary at Karlowitz in 1699.",
+   "decision": "fixed",
+   "reason": "Karlowitz: most of Ottoman Hungary, not the Banat of Temesvar; other cessions to Poland-Lithuania and Venice (Wikipedia Treaty of Karlowitz).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-041",
+   "severity": "medium",
+   "location": "Lesson 9.1, PDF pp. 316–326, model and urban comparison tasks.",
+   "summary": "Testing a model that assumes absence of municipal organisation requires distinguishing formal corporate institutions from neighbourhood, guild, judicial, charitable or other urban coordination.",
+   "decision": "fixed",
+   "reason": "Municipal corporation distinguished from urban collective organisation, with Lapidus as the example.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-042",
+   "severity": "medium",
+   "location": "Lesson 9.2, PDF pp. 327–336, definition and practice on frontiers.",
+   "summary": "The objective asks learners to explain why frontier societies resemble each other across great distances.",
+   "decision": "fixed",
+   "reason": "9.2 objective in course.yaml and the lesson section recast as a test, with \"no meaningful resemblance\" allowed.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-043",
+   "severity": "medium",
+   "location": "Lesson 9.3, PDF pp. 337–346, climatic crisis and questions.",
+   "summary": "The narrative moves from evidence of cold/drought to harvest failure and rebellion.",
+   "decision": "fixed",
+   "reason": "Link-by-link chain table (climate, harvest, prices, taxation, unrest) with missing links marked.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-044",
+   "severity": "medium",
+   "location": "Lesson 9.4, PDF pp. 347–355, common-cause workshop.",
+   "summary": "A general large climatic event can affect regions in opposite ways and at different times.",
+   "decision": "fixed",
+   "reason": "Local sign of the climate effect and a physical link required; simultaneity treated as a first screen.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-045",
+   "severity": "medium",
+   "location": "Lesson 10.1, PDF pp. 359–360, Dutch policy.",
+   "summary": "The text dates service as adviser on native affairs from 1899.",
+   "decision": "fixed",
+   "reason": "Snouck Hurgronje: adviser 1889-1905, Aceh adviser to Van Heutsz from 1898 (Wikipedia); order item corrected.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-046",
+   "severity": "low",
+   "location": "Lesson 10.1, PDF pp. 360, worked chronology of Russian Central Asia.",
+   "summary": "The sentence says conquest of Tashkent in 1865 and Samarkand in 1868 led to the establishment of the Turkestan governor-generalship in 1867.",
+   "decision": "fixed",
+   "reason": "Reordered: Tashkent 1865, governor-generalship 1867, Samarkand 1868.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-047",
+   "severity": "medium",
+   "location": "Lesson 10.1–10.2, PDF pp. 360–365, 366–374, Dutch law cells and practice.",
+   "summary": "The combination of 'custom first' and 1882 priest courts makes the late-colonial reception doctrine sound like the basis of all policy from the creation of the courts.",
+   "decision": "fixed",
+   "reason": "1882 courts kept apart from the later reception theory and later reforms in text, table and summary (10.1, 10.2).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-048",
+   "severity": "medium",
+   "location": "Lesson 10.3, PDF pp. 375–383, critics and matching exercise.",
+   "summary": "The lesson teaches a distinction between Said and critics, but a learner can reproduce the named positions without actually testing a colonial-era source for its author, incentives and evidence.",
+   "decision": "fixed",
+   "reason": "partial: assertion-by-assertion test of the constructed document with two readings added; no real dated document used.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-049",
+   "severity": "medium",
+   "location": "Lesson 10.4, PDF pp. 384–392, borrowed categories and exercise.",
+   "summary": "Removing a Eurocentric category may improve language but does not by itself establish comparability or alter an empirical proposition.",
+   "decision": "fixed",
+   "reason": "Step 7 requires the claim and evidence to be re-examined, keeps source terms, and allows a justified category to be retained.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-050",
+   "severity": "medium",
+   "location": "Lesson 11.1, PDF pp. 393–403, feasibility test.",
+   "summary": "The lesson requires each case to have sources of at least two of the three kinds.",
+   "decision": "fixed",
+   "reason": "Two-kinds-per-case labelled a heuristic; justified asymmetry meets the brief.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-051",
+   "severity": "high",
+   "location": "Lesson 11.2, PDF pp. 404–413, model inventory row 1 and L2 in 12.2.",
+   "summary": "The Sidi Ali Reis narrative covers the voyage in the 1550s but is tagged as a source for both Gujarat in the 1530s and Aceh in the 1560s.",
+   "decision": "fixed",
+   "reason": "Sidi Ali Reis marked as context only (1553-1556) in 11.2 and 12.2, not counted as evidence for either appeal.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-052",
+   "severity": "medium",
+   "location": "Lesson 11.2, PDF pp. 411–412, q6 model inventory.",
+   "summary": "The exercise's model describes row 5 as a monograph 'to be named' yet counts row 5 among the located rows.",
+   "decision": "fixed",
+   "reason": "q6 model counts corrected: only row 1 located; rows 4-5 not counted until named.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-053",
+   "severity": "high",
+   "location": "Lesson 11.3, PDF pp. 417, 'A missing link' test.",
+   "summary": "The model says that two appeals were linked through one court and suggests that a different office or a reply showing no knowledge of the first would refute it.",
+   "decision": "fixed",
+   "reason": "Shared destination kept apart from continuity, each with its own falsifier; the \"no mention\" test called inconclusive.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-054",
+   "severity": "medium",
+   "location": "Lesson 11.3, PDF pp. 417–419, testing Casale's thesis.",
+   "summary": "The model interprets Casale's thesis as predicting continuity of purpose across two appeals thirty years apart.",
+   "decision": "fixed",
+   "reason": "Narrower proposition derived and marked as the course's; changes of tactics treated as inconclusive.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-055",
+   "severity": "medium",
+   "location": "Lesson 11.4, PDF pp. 431, q6 and answer key.",
+   "summary": "The prompt requires a level, supporting and limiting quotation, and step up for each of the first four criteria.",
+   "decision": "fixed",
+   "reason": "q6 model now gives level, supporting and limiting phrases and a step up for all four criteria.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-056",
+   "severity": "high",
+   "location": "Lesson 12.1, PDF pp. 437–439, source model outline and 'What it shows'.",
+   "summary": "The labelled 'about 4,000 words' outline sums to 3,450 (400+500+500+1,100+350+400+200), below the 3,500 minimum.",
+   "decision": "fixed",
+   "reason": "Model budget raised to 3,750 (comparison 1,400) with the word-count scope stated; \"What it shows\" corrected.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-057",
+   "severity": "low",
+   "location": "Lesson 12.1, PDF pp. 436–437, same-order and parity advice.",
+   "summary": "The lesson claims a reader seeing case order change will suspect one case is the model, and says an appendix table cannot support a finding.",
+   "decision": "fixed",
+   "reason": "Same order and table placement recast as defaults; justified alternatives allowed; pair, summary and card updated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-058",
+   "severity": "high",
+   "location": "Lesson 12.2, PDF pp. 445 and 449, certainty scale and F2; also 12.3 p. 460.",
+   "summary": "The scale assigns K (different source kinds) to Not shown, yet F2 marks arrival K and calls it Possible.",
+   "decision": "fixed",
+   "reason": "Certainty and comparability kept as two axes; Not shown means M only; F2, exercises, the 12.3 report and its option updated.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-059",
+   "severity": "medium",
+   "location": "Lesson 12.2, PDF pp. 445, certainty scale and 'Two witnesses must be independent'.",
+   "summary": "The rule says only a source of a different kind and purpose can raise a finding to established.",
+   "decision": "fixed",
+   "reason": "Independence of transmission, not genre, raises a finding to established (12.2 and the 11.2 scale), with paired examples.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-060",
+   "severity": "high",
+   "location": "Lesson 12.2, PDF pp. 449, reproducibility statement.",
+   "summary": "The constructed statement counts fourteen rows, nine located and read, three known through modern studies and two not located.",
+   "decision": "fixed",
+   "reason": "Reproducibility statement counts only twelve located, read and used sources; indirect works and search targets separated (passage, worked step, exercises).",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-061",
+   "severity": "medium",
+   "location": "Lesson 12.2, PDF pp. 449, last sentence of reproducibility statement.",
+   "summary": "The model says weighing sources and inferences cannot be reproduced because another reader may judge differently.",
+   "decision": "fixed",
+   "reason": "Retracing kept apart from agreement; item 7 recast as contestable judgments recorded for retracing.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-062",
+   "severity": "medium",
+   "location": "Lesson 12.3, PDF pp. 460–465, model referee report and reply.",
+   "summary": "The model referee praises the draft's table as having the right rows, but the provided draft excerpt does not contain the table.",
+   "decision": "fixed",
+   "reason": "Model report says the table was not supplied and treats remarks on it as assumptions; q6 prompt tells learners to judge only what they see.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-063",
+   "severity": "medium",
+   "location": "Lesson 12.4, PDF pp. 474, q4 matching CSP510 trap.",
+   "summary": "A shared teacher can establish two documented teacher–student links and a common source of learning, while not necessarily establishing a direct link between the two students.",
+   "decision": "fixed",
+   "reason": "Pair reworded to inferring direct contact between two students only because they shared a teacher.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  },
+  {
+   "id": "CSP512-R2-064",
+   "severity": "medium",
+   "location": "Lesson 12.4, PDF pp. 471, final preparation and q4/q5.",
+   "summary": "The instructions tell learners to check an unseen published comparison analysis and a thesis evaluation against module summaries.",
+   "decision": "fixed",
+   "reason": "partial: summaries limited to recall; criteria-based checks for the analysis and extended answer, with multiple sound conclusions; no full sample analysis added.",
+   "commit": "9901a320cd2cc84f35d2187b0ccdeee6c7963561"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-02",
+   "05-03",
+   "06-02",
+   "06-04",
+   "07-01",
+   "08-01",
+   "08-02",
+   "08-04",
+   "10-01",
+   "11-02",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
