@@ -25,8 +25,9 @@ description:
     al-Tabari and the transmission-based encyclopaedias, the Mu'tazili tradition and the Kashshaf, the kalam
     commentaries of al-Maturidi and al-Razi and their heirs, legal commentary in the schools of law, Sufi allusive
     commentary and the debate about it, Twelver, Zaydi and Ibadi works under their accurate names, the grammatical
-    commentaries and the glosses of the madrasa, and the modern currents. In every module you read a preface or a
-    sample passage in Arabic and ask the same questions: what does this author say he is doing, what are his
+    commentaries and the glosses of the madrasa, and the modern currents. In every module you are asked to read a preface or a
+    sample passage in Arabic in an edition you can reach (the lessons describe and paraphrase the passages, marked as
+    such, and do not reproduce the Arabic), and to ask the same questions: what does this author say he is doing, what are his
     sources, and what does he do with them? You finish by writing a documented profile of one commentary.
 why:
   en: >-
@@ -49,7 +50,7 @@ modules:
     summary: { en: "Before the history, the maps. You read how al-Suyuti lists the generations of commentators at the end of the Itqan, how al-Dhahabi arranged the whole literature in the twentieth century and how Goldziher arranged it in 1920. You then test the most familiar division, transmission against opinion, on three real passages and see where it fails. The module ends with the working categories this course uses, which are descriptive and rank nothing." }
     outcomes: [QSP410.O2, QSP410.O3, QSP410.O7]
     practice_minutes: 60
-    practice: { en: "Sort twenty commentaries into the categories of al-Suyuti, al-Dhahabi and Goldziher and record every case where the three disagree; write one paragraph on a commentary that fits none of the schemes cleanly." }
+    practice: { en: "Sort twenty commentaries (or a core sample of ten, with the other ten optional) into the categories of al-Suyuti, al-Dhahabi and Goldziher and record every case where the three disagree; write one paragraph on a commentary that fits none of the schemes cleanly." }
     primary_source: { en: "al-Suyuti, al-Itqan, the closing chapter on the generations of commentators: read in Arabic, with the names, the works and his judgments on each group set out in a table." }
     lessons:
       - { n: 1, kind: lesson, minutes: 75, title: { en: "Tafsir as a genre and as a library", ar: "التفسير فنًّا ومكتبةً" }, objectives: ["Describe the form of a running commentary: lemma, gloss, reported opinions, evidence and preference", "Distinguish a full commentary from the partial genres of meanings, rare words, legal verses and glosses", "Use a bibliographic survey to estimate how much of the corpus is printed, lost or still in manuscript"] }
@@ -118,16 +119,16 @@ modules:
       - { n: 4, kind: lesson, minutes: 75, title: { en: "The long line: Abu al-Su'ud and al-Alusi", ar: "الامتداد المتأخر: أبو السعود والآلوسي" }, objectives: ["Describe the aims and the patronage of Irshad al-'aql al-salim", "Identify the layers of a passage of Ruh al-ma'ani, including its section on allusion", "Explain how al-Alusi reports earlier schools, including those he disagrees with"] }
   - n: 7
     title: { en: "Legal commentary in the schools of law", ar: "التفسير الفقهي: أحكام القرآن في المذاهب" }
-    summary: { en: "Books called Ahkam al-Qur'an treat only the verses from which jurists draw rulings, and each is written from inside a school. You read the Hanafi al-Jassas, the Shafi'i al-Kiya al-Harrasi and the Maliki Ibn al-'Arabi, then al-Qurtubi, who turned the genre into a complete commentary. In the workshop you tabulate how four books reason about one verse. The course reports the reasoning; it draws no ruling and ranks no school." }
+    summary: { en: "Books called Ahkam al-Qur'an treat only the verses from which jurists draw rulings, and each is written from inside a school. You read the Hanafi al-Jassas, the Shafi'i al-Kiya al-Harrasi and the Maliki Ibn al-'Arabi, then al-Qurtubi, who turned the genre into a complete commentary. In the workshop you tabulate how five books from four schools reason about one verse. The course reports the reasoning; it draws no ruling and ranks no school." }
     outcomes: [QSP410.O1, QSP410.O4, QSP410.O6]
     practice_minutes: 60
-    practice: { en: "Tabulate for one legal verse the question each of four books asks, the evidence it cites and the conclusion it reports for its school; identify the passages where an author argues against another school and restate the other school's view fairly." }
+    practice: { en: "Tabulate for one legal verse the question each of five books (four Ahkam works and al-Mughni, from four schools) asks, the evidence it cites and the conclusion it reports for its school; identify the passages where an author argues against another school and restate the other school's view fairly." }
     primary_source: { en: "al-Qurtubi, al-Jami' li-ahkam al-Qur'an, the author's preface and one legal verse: read in Arabic, noting his stated conditions for himself and his way of numbering the questions." }
     lessons:
       - { n: 1, kind: lesson, minutes: 75, title: { en: "The genre and its Hanafi model: al-Jassas", ar: "فن أحكام القرآن ونموذجه الحنفي: الجصاص" }, objectives: ["Define the ahkam al-Qur'an genre and its selection of verses", "Describe the arrangement and the argumentative style of al-Jassas", "Identify where he defends a Hanafi principle of legal theory"] }
       - { n: 2, kind: lesson, minutes: 75, title: { en: "Shafi'i and Maliki works: al-Kiya al-Harrasi and Ibn al-'Arabi", ar: "عند الشافعية والمالكية: الكيا الهراسي وابن العربي" }, objectives: ["Describe the collection of al-Shafi'i's statements made by al-Bayhaqi and the work of al-Kiya al-Harrasi", "Describe the method of Ibn al-'Arabi's Ahkam al-Qur'an", "Explain where Hanbali reasoning on legal verses is to be found, given that no comparable Hanbali work is in print"] }
       - { n: 3, kind: reading, minutes: 75, title: { en: "al-Qurtubi: from legal verses to a complete commentary", ar: "القرطبي: من آيات الأحكام إلى تفسير كامل" }, objectives: ["Read the preface in Arabic and state the conditions al-Qurtubi sets himself", "Outline one verse as he divides it into questions", "Show how he reports the views of schools other than his own"] }
-      - { n: 4, kind: workshop, minutes: 75, title: { en: "One legal verse in four books", ar: "آية أحكام واحدة في أربعة كتب" }, objectives: ["Build a table of question, evidence and reported conclusion for four books", "State each school's reasoning in words its jurists would accept", "Explain why the table is a description and not a ruling"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "One legal verse in five books", ar: "آية أحكام واحدة في أربعة كتب" }, objectives: ["Build a table of question, evidence and reported conclusion for five books from four schools", "State each school's reasoning in words its jurists would accept", "Explain why the table is a description and not a ruling"] }
   - n: 8
     title: { en: "Sufi commentary: allusion and its conditions", ar: "التفسير الإشاري عند الصوفية وشروطه" }
     summary: { en: "Sufi authors wrote of allusions that the verses bring to the heart of one who is travelling the path, and most of them said plainly that this is not commentary in the ordinary sense. You read the early layer in al-Tustari and al-Sulami, a passage of al-Qushayri, and the later works of Ruzbihan, al-Kashani and Isma'il Haqqi. The seminar sets out the debate: the conditions scholars laid down for accepting allusive readings and the objections of those who rejected them, each in its own words." }
@@ -181,7 +182,7 @@ modules:
     summary: { en: "The course ends by turning the history into a method. You learn a checklist for profiling any commentary: its preface, its sources, the shape of a typical entry, its affiliations in law and theology and its reception. You then run one passage through commentaries of eight currents in the comparison lab and draw the lines of dependence among them. The final lesson reviews the whole map and prepares the profile you will submit." }
     outcomes: [QSP410.O1, QSP410.O3, QSP410.O5, QSP410.O8]
     practice_minutes: 60
-    practice: { en: "Cumulative retrieval across all twelve modules; an untimed drill placing fifteen unseen extracts by current with one reason each; a first outline of the profile with its edition and page references." }
+    practice: { en: "Cumulative retrieval across all twelve modules; an untimed drill placing fifteen short course-composed descriptions of extracts by current with one reason each (a sourced drill of real extracts is planned, not yet supplied); a first outline of the profile with its edition and page references." }
     lessons:
       - { n: 1, kind: workshop, minutes: 75, title: { en: "A method for profiling a commentary", ar: "طريقة لوصف تفسير وتعيين موقعه" }, objectives: ["Apply a five-part checklist to a commentary's preface and one sample passage", "Separate what the author claims from what the pages show", "Record every finding with edition, volume and page"] }
       - { n: 2, kind: lab, minutes: 75, title: { en: "Comparison studio: one passage across eight currents", ar: "مختبر المقارنة: مقطع واحد في ثمانية اتجاهات" }, objectives: ["Align eight commentaries on one passage in the comparison lab", "Record what each adds that the others lack", "Describe the differences without deciding between them"] }
@@ -189,12 +190,12 @@ modules:
       - { n: 4, kind: review, minutes: 75, title: { en: "Review, and the road to the next three courses", ar: "المراجعة والطريق إلى المقررات الثلاثة التالية" }, objectives: ["Recall the authors, dates and works of every current without notes", "Explain how this map serves thematic, rhetorical and comparative study", "Choose the commentary for your profile and justify the choice"] }
 readings:
   - { id: r1, kind: primary, access: onsite, cite: "al-Suyuti (d. 911/1505), al-Itqan fi 'ulum al-Qur'an, the closing chapter on the generations of commentators.", note: { en: "The tradition's own short history of commentary. Read in Arabic in module 1." } }
-  - { id: r2, kind: primary, access: public-domain, cite: "al-Tabari (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an.", note: { en: "The base of the transmission-based tradition. Passages are reproduced in the lessons of modules 2 to 4." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "al-Tabari (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an.", note: { en: "The base of the transmission-based tradition. The lessons of modules 2 to 4 describe or paraphrase its entries, marked as such; they do not reproduce its Arabic. The full text is public domain and freely available online." } }
   - { id: r3, kind: primary, access: onsite, cite: "al-Tha'labi (d. 427/1035), al-Kashf wa-l-bayan 'an tafsir al-Qur'an, the author's preface.", note: { en: "A commentator's own list of sources and predecessors. Read in module 4." } }
   - { id: r4, kind: primary, access: public-domain, cite: "al-Zamakhshari (d. 538/1144), al-Kashshaf 'an haqa'iq al-tanzil.", note: { en: "The preface and sample passages are read in module 5." } }
   - { id: r5, kind: primary, access: public-domain, cite: "Fakhr al-Din al-Razi (d. 606/1210), Mafatih al-ghayb, also known as al-Tafsir al-kabir.", note: { en: "The model of commentary by numbered questions. Read in module 6." } }
   - { id: r6, kind: primary, access: public-domain, cite: "al-Qurtubi (d. 671/1273), al-Jami' li-ahkam al-Qur'an.", note: { en: "Preface and one legal verse, read in module 7 beside al-Jassas and Ibn al-'Arabi." } }
-  - { id: r7, kind: primary, access: library, cite: "al-Qushayri (d. 465/1072), Lata'if al-isharat.", note: { en: "The chief text for allusive commentary in module 8. The lessons reproduce the passages studied." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Qushayri (d. 465/1072), Lata'if al-isharat.", note: { en: "The chief text for allusive commentary in module 8. The lessons describe and paraphrase the passages studied, marked as such; they do not reproduce the Arabic." } }
   - { id: r8, kind: primary, access: library, cite: "al-Tabrisi (d. 548/1154), Majma' al-bayan fi tafsir al-Qur'an.", note: { en: "A Twelver commentary with clearly headed sections. Read in module 9." } }
   - { id: r9, kind: primary, access: library, cite: "Abu Hayyan al-Andalusi (d. 745/1344), al-Bahr al-muhit.", note: { en: "The preface sets out a method step by step. Read in module 10." } }
   - { id: r10, kind: primary, access: library, cite: "Muhammad al-Tahir Ibn 'Ashur (d. 1393/1973), al-Tahrir wa-l-tanwir, the general preface and the ten introductions.", note: { en: "A modern commentator's account of the field. Read in module 11." } }
@@ -206,7 +207,7 @@ readings:
   - { id: r16, kind: secondary, access: library, cite: "Kristin Zahra Sands, Sufi Commentaries on the Qur'an in Classical Islam (Routledge, 2006).", note: { en: "Background for module 8, including the debate over allusive readings." } }
   - { id: r17, kind: secondary, access: library, cite: "Karen Bauer (ed.), Aims, Methods and Contexts of Qur'anic Exegesis (2nd/8th to 9th/15th c.) (Oxford University Press in association with the Institute of Ismaili Studies, 2013).", note: { en: "Studies of commentators' prefaces and stated aims, the method this course uses." } }
   - { id: r18, kind: secondary, access: library, cite: "Andreas Görke and Johanna Pink (eds), Tafsir and Islamic Intellectual History: Exploring the Boundaries of a Genre (Oxford University Press in association with the Institute of Ismaili Studies, 2014).", note: { en: "Chapters on the edges of the genre, including modern commentary. Further reading for modules 10 and 11." } }
-  - { id: r19, kind: secondary, access: library, cite: "Walid A. Saleh, 'The Gloss as Intellectual History: The Hashiyahs on al-Kashshaf', Oriens 41 (2013).", note: { en: "The case for studying glosses, read for the workshop in module 10." } }
+  - { id: r19, kind: secondary, access: library, cite: "Walid A. Saleh, 'The Gloss as Intellectual History: The Hashiyahs on al-Kashshaf', Oriens 41, no. 3-4 (2013), pp. 217-259, doi:10.1163/18778372-13413402.", note: { en: "The case for studying glosses, read for the workshop in module 10." } }
   - { id: r20, kind: secondary, access: library, cite: "Feras Hamza and Sajjad Rizvi, with Farhana Mayer (eds), An Anthology of Qur'anic Commentaries, vol. 1: On the Nature of the Divine (Oxford University Press in association with the Institute of Ismaili Studies, 2008).", note: { en: "Translated passages from Sunni, Shi'i, Ibadi and Sufi commentaries on the same verses, useful for module 12." } }
   - { id: r21, kind: reference, access: library, cite: "Jane Dammen McAuliffe (ed.), Encyclopaedia of the Qur'an, 6 vols (Leiden: Brill, 2001 to 2006).", note: { en: "For articles on the periods of exegesis and on individual commentators." } }
 terms:
@@ -241,11 +242,11 @@ terms:
   - { term: madhhab, ar: المذهب, gloss: { en: "A school of law or doctrine to which a commentator belongs." } }
   - { term: manhaj, ar: المنهج, gloss: { en: "A commentator's method, as stated in his preface and as shown in his practice." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on authors, dates and works met earlier and closes with practice on a passage, with feedback on each answer. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different passages." }
+  formative: { en: "Every lesson opens with a short recall check on authors, dates and works met earlier and closes with practice on a passage, with feedback on each answer. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; a repeat shows the same items. The 80 hours are an estimate of self-paced study: 48 lessons of about 75 minutes (60 h), 12 module practice sets of about 60 minutes (12 h), the profile (5 h) and the final assessment (3 h). Locating editions takes longer for some learners: where a lesson asks for many works or rows, a smaller core sample is acceptable and the rest is optional extension." }
   authentic:
     title: { en: "A documented profile of one commentary" }
     minutes: 300
-    brief: { en: "Choose one commentary from the course list that you did not read closely in QUR301 or QUR401. Read its preface and its treatment of two assigned passages in Arabic, one legal or doctrinal and one narrative. Write 1,500 to 1,800 words that set out: the author, his dates, region and affiliations in law and theology as the sources document them; what he says he is doing; the shape of a typical entry; at least three sources he uses, named or unnamed, traced to their origin; where al-Suyuti or al-Dhahabi and one modern study place the work; and whether the two passages bear that placing out. Tie every claim to a volume and page of a named edition or to a named study. Mark what you could not verify. Do not say which interpretation of the passages is correct: the profile describes a book." }
+    brief: { en: "Choose one commentary from the course list that you did not read closely in QUR301 or QUR401. Read its preface and its treatment of two passages in Arabic that you choose and name by verse reference, one legal or doctrinal and one narrative where the work has both (if it has no legal or narrative material, say so and choose another kind of passage). Write 1,500 to 1,800 words that set out: the author, his dates, region and affiliations in law and theology as the sources document them; what he says he is doing; the shape of a typical entry; at least three sources he uses, named or unnamed, traced to their origin; where al-Suyuti or al-Dhahabi and one modern study place the work (if neither classical author nor any modern study you can reach places it, record that absence and what you searched); and whether the two passages bear that placing out. Tie every claim to a volume and page of a named edition or to a named study. Mark what you could not verify; a documented 'not found' or 'unknown' is a valid finding. No complete sourced model profile is supplied yet; lesson 12.1 gives the checklist and a partial example, and the rubric below is for self-assessment. Cite verses by reference only and do not type or translate verse wording. Do not say which interpretation of the passages is correct: the profile describes a book." }
     rubric:
       - { criterion: "Accuracy of the description", levels: ["Author, date or school is wrong or confused", "Basic facts are right; the method is described vaguely", "Facts and method are accurate and drawn from the text", "Accurate, precise, and alert to where the author's practice departs from his preface"] }
       - { criterion: "Use of the Arabic text", levels: ["Relies on secondary summaries only", "Quotes the text but misreads parts of it", "Reads the preface and both passages correctly and cites them by page", "Reads closely, marks the parts of each entry and notes difficulties of reading"] }
@@ -253,7 +254,7 @@ assessment:
       - { criterion: "Fair attribution and restraint", levels: ["Ranks schools or decides between interpretations", "Mostly descriptive; some loaded labels", "Every position is attributed and neutrally labelled", "Each position is stated as its holders would state it, and the limits of the profile are stated"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of authors, dates, works and terms; placing and marking of unseen passages from commentaries of several currents; and one extended answer that tests a published classification against a passage supplied. It is not timed and can be retaken after review, with different passages." }
+    description: { en: "A cumulative assessment in three parts: recall of authors, dates, works and terms; placing and marking of unseen passages from commentaries of several currents; and one extended answer that tests a published classification against a passage supplied. It is not timed. It is planned to be retakable after review; no bank of alternative passages exists yet, and it is not yet offered as a test." }
     blueprint:
       - { outcome: QSP410.O1, weight: 20, demand: analyze }
       - { outcome: QSP410.O2, weight: 10, demand: remember }
@@ -270,8 +271,25 @@ scope_notes:
     new authoritative interpretation of any verse. It draws no legal ruling from the legal commentaries and ranks no
     school of law or theology. Athari, Ash'ari, Maturidi, Mu'tazili, Sufi, Twelver, Zaydi, Isma'ili and Ibadi works
     are described from their own books and labelled accurately. Assessments of narrators and reports are quoted
-    from the scholars who made them. No verse is typed here; verses are cited by number.
+    from the scholars who made them. The main frame is Sunni: the course starts from the Sunni commentators and the
+    Sunni accounts of the tradition (the Ash'ari and Maturidi baseline is taught in QUR202 and QUR401 and restated
+    where module 5 needs it), and other traditions are labelled and attributed. The labels used are not one set of
+    rival sects: theology (Athari, Ash'ari, Maturidi, Mu'tazili), law (the schools), spiritual practice (Sufi) and
+    method (transmission, philology, kalam) are overlapping axes, so one commentator can carry several. No verse is
+    typed here, in Arabic or in English: verses are cited by number, and the lessons neither translate nor closely
+    paraphrase verse wording; learners do the same in their own work. Where a lesson gives an example invented for
+    practice, it says so; such examples are not historical findings. The readings marked public domain (al-Tabari,
+    al-Zamakhshari, al-Razi, al-Qurtubi, Goldziher) can be read free online; the library readings may be out of reach,
+    and a learner without a library can do the exercises on the lessons' descriptions and record which checks against
+    an edition remain to be made. Sources are mostly cited by work and section, not by page. The course is free, self-paced and not
+    accredited: it gives no degree, credential, ijaza or religious authority, and completing it does not qualify
+    anyone to perform tafsir or to give rulings.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/QSP410/review-log.json"
