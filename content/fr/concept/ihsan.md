@@ -2,12 +2,23 @@
 id: concept/ihsan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/ihsan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/concept/ihsan.md}
 ---
-
 ## Résumé
 « Ihsan » est ce que le Prophète définit dans le hadith de Gabriel, disant : « Que tu vénères Dieu comme si tu Le voyais ; si tu ne Le vois pas, Lui te voit » {cite:sahih-al-bukhari 50}.
+
+## Dans le Coran
+Le Coran ordonne de faire le bien et dit que Dieu aime ceux qui le font dans [[passage/quran-2-195|le Coran 2:195]], et associe cela à la justice dans [[passage/quran-16-90|le Coran 16:90]]. {cite:tanzil-quran}
+
+## Le hadith de Gabriel tel qu'Umar le raconte
+Muslim le transmet d'Umar ibn al-Khattab : le questionneur a posé des questions sur la foi, l'islam, l'ihsan et l'Heure, et le Prophète a alors répondu que c'était Gabriel qui était venu enseigner leur religion au peuple. {cite:sahih-muslim 8}
+
+## Excellence en tout
+Dans le hadith de Shaddad ibn Aws, Dieu a prescrit l'ihsan en toutes choses ; ses exemples y sont le bon meurtre et l'abattage, affûter la lame et épargner la souffrance de l'animal. {cite:sahih-muslim 1955} Dans ces textes, la parole couvre donc à la fois l'excellence dans le culte et la douceur envers les créatures.
+
+## Un article sur About Islam
+Un article de l'équipe Discovering Islam sur AboutIslam compare l'état de la personne d'ihsan à celui d'un conducteur qui sait qu'il est observé et prête donc plus attention à ce qu'il fait. {cite:aboutislam-ihsan-discovering}
 
 ## Sa place dans le hadith
 Ihsan arrive en troisième, après les deux questions sur [[concept/iman|la foi]] et [[concept/islam-din|l'islam]] {cite:sahih-al-bukhari 50}. Le hadith est ce qu'al-Bukhari a inclus dans le « Livre de la foi » dans le chapitre de Gabriel sur l'interrogatoire du Prophète {cite:sahih-al-bukhari 50}.

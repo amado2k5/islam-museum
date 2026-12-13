@@ -21,10 +21,10 @@ summary:
 wings: [ideas]
 themes: [creed]
 external_ids: { wikidata: "Q12209731" }
-sources: [source/sahih-al-bukhari, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/assabile-omar-abdelkafy, source/islamenc]
+sources: [source/sahih-al-bukhari, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/assabile-omar-abdelkafy, source/islamenc, source/sahih-muslim, source/jami-al-tirmidhi, source/aboutislam-haya-islahi]
 provenance:
   layer: own-research
-  source: "wikidata-import deferred Q12209731; Bukhari 'bab al-haya min al-iman' + Kuwaiti enc verified in OCR"
+  source: "wikidata-import deferred Q12209731; Bukhari 'bab al-haya min al-iman' + Kuwaiti enc verified in OCR (enriched 13 December 2026, Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-2)"
   generated_by: "Devin (SWE-2 Medium)"
   run: wd-deferred-11
-status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
+status: { review: published, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }

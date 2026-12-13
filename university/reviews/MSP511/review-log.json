@@ -1,0 +1,1104 @@
+{
+ "course": "MSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 356,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T02:49:10Z",
+  "chat_ended": "2026-12-13T03:11:05Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (77 findings): ChatGPT extracted the whole 356-page PDF and read the specification and lessons 1.1 to 3.2 closely, the rest selectively. Round 2 (36 findings, ids MSP511-R2-*): ChatGPT states it read lessons 6.3 and 11.2 in full and the rest selectively. Model not shown in the interface. Facts were confirmed on opened pages (editions, TEI, Unicode, IIIF, ALTO and tool documentation); where an article could not be read, the lesson words the point as a course summary. The XML, ALTO and PAGE samples were checked for well-formedness only, not against their schemas, and the CollateX run was not executed. Error-rate arithmetic was recomputed.",
+  "review_file": "reviews/MSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/MSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 44,
+   "medium": 67,
+   "low": 2
+  },
+  "total": 113,
+  "by_decision": {
+   "fixed": 113,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "MSP511-001",
+   "severity": "high",
+   "location": "Spec",
+   "summary": "The 80 hours leave no realistic budget for reading, sourcing and projects.",
+   "decision": "fixed",
+   "reason": "Partial: description states that the hours count lessons, practice and assessment, that finding witnesses and reading are extra and that lesson examples can stand in; lesson 12.4 gives a 300-minute split. Hours not changed.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-002",
+   "severity": "high",
+   "location": "Spec; all modules",
+   "summary": "Exercises rely on datasets and machine output that the text does not supply.",
+   "decision": "fixed",
+   "reason": "Partial: scope notes say no data files or output are supplied; composed inputs added (collation table, stemma matrix, sigla practice page, TEI, IIIF, ALTO, PAGE, CollateX JSON). No downloadable package or workspace export.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-003",
+   "severity": "high",
+   "location": "All modules (especially 1.2, 2.3, 3.2, 7.4, 9.3, 10.4, 12.1)",
+   "summary": "Model answers describe tasks without reproducible inputs or outputs.",
+   "decision": "fixed",
+   "reason": "Partial: model answers relabelled as composed with invented personal details; worked inputs and outputs added in 2.3, 3.2, 4.2, 7.4, 9.3, 10.4, 11 and 12.1. Not every lesson has a full dataset or rubric of alternatives.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-004",
+   "severity": "high",
+   "location": "All modules; source blocks",
+   "summary": "Unverified paraphrases are treated as authoritative attributions.",
+   "decision": "fixed",
+   "reason": "Partial: passages marked as composed for the course, not quotations; 'to be checked' wording replaced; unchecked points (al-Munajjid, Rosenthal, Witkam, Bedier) are worded as the course's summary. Page locators mostly not available.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-005",
+   "severity": "medium",
+   "location": "All modules; partner activities",
+   "summary": "Partner activities have no solo route.",
+   "decision": "fixed",
+   "reason": "All partner sections replaced by a solo second-pass check; specialist and partner mentions removed.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-006",
+   "severity": "high",
+   "location": "1.1; 5.2",
+   "summary": "Best-text and critical editions are presented as exclusive.",
+   "decision": "fixed",
+   "reason": "1.1 now says they overlap and separates witness count, target and method; q4, summary, cards and model revised; 5.2 notes a base-copy edition can be critical.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-007",
+   "severity": "medium",
+   "location": "1.1",
+   "summary": "Worked example calls the apparatus selective without evidence.",
+   "decision": "fixed",
+   "reason": "Now says the scope of the apparatus is unknown.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-008",
+   "severity": "medium",
+   "location": "1.2; 5.1; specification r4",
+   "summary": "Harun's 1954 publisher is wrong and priority unqualified.",
+   "decision": "fixed",
+   "reason": "Corrected to Maktabat al-Khanji and al-Muthanna 1954 (library records), second edition al-Halabi 1965; 'first manual' reworded as 'often described as'.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-009",
+   "severity": "medium",
+   "location": "1.2",
+   "summary": "Quizzes present one print layout as universal.",
+   "decision": "fixed",
+   "reason": "c1 and q1 reworded as common practice; group sigla require stated membership and exceptions.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-010",
+   "severity": "medium",
+   "location": "1.3",
+   "summary": "Sahle's own English chapter is not cited.",
+   "decision": "fixed",
+   "reason": "Cites 'What is a Scholarly Digital Edition?' pp. 19-39 with his sentence on print loss; book title corrected to Digital Scholarly Editing.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-011",
+   "severity": "medium",
+   "location": "1.3",
+   "summary": "Digital and print contrast and prevalence claims are overstated.",
+   "decision": "fixed",
+   "reason": "Softened; comparative prevalence claims removed.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-012",
+   "severity": "medium",
+   "location": "1.4; 7.3",
+   "summary": "Stated normalisation is not reversible.",
+   "decision": "fixed",
+   "reason": "1.4 distinguishes disclosure from recoverability and asks for original strings to be kept.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-013",
+   "severity": "medium",
+   "location": "1.4",
+   "summary": "Ibn al-Salah's correction rules are compressed into one prescription.",
+   "decision": "fixed",
+   "reason": "Partial: presented as a simplified summary that omits his distinctions; no section or page numbers added because none were verified.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-014",
+   "severity": "high",
+   "location": "2.1",
+   "summary": "A named chain is equated with a fixed textual lineage.",
+   "decision": "fixed",
+   "reason": "2.1 separates authorisation, session, physical copy and variants; q4, model, summary and mistakes revised. Partial: no new documented example added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-015",
+   "severity": "medium",
+   "location": "2.1",
+   "summary": "Scribal signs are presented as uniform and decisive.",
+   "decision": "fixed",
+   "reason": "Partial: signs described as varying, sahha does not establish truth, glosses may carry marks. No sign illustrations (text-only).",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-016",
+   "severity": "high",
+   "location": "2.2; 2.3; 2.4",
+   "summary": "Yunini chronology, witnesses and sigla are unresolved.",
+   "decision": "fixed",
+   "reason": "Partial: sessions given as 660s AH with one account's 666 and 71 sittings, Ibn Malik's Shawahid named, key letters given from modern accounts, Quiring-Zoche pages added; Quiring-Zoche's article itself not read.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-017",
+   "severity": "high",
+   "location": "2.2; 2.3",
+   "summary": "Sultaniyya printing is treated as direct reproduction.",
+   "decision": "fixed",
+   "reason": "Reworded: prepared by al-Azhar scholars by order of 'Abd al-Hamid II, through later copies; Aydin and Albayrak's Basri-copy argument attributed; not a facsimile.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-018",
+   "severity": "high",
+   "location": "2.3",
+   "summary": "The siglum lab cannot be done from the text.",
+   "decision": "fixed",
+   "reason": "Partial: verified key letters added and a composed practice page with complete model table; no page of the printing is reproduced.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-019",
+   "severity": "high",
+   "location": "2.3; 5.3; 8.4",
+   "summary": "No operational Qur'an exclusion in mixed texts.",
+   "decision": "fixed",
+   "reason": "Screening and skip rule added in 2.3, 3.2, 10.4, 11.3; 5.3 and 8.4 note differences by position only, without the words.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-020",
+   "severity": "medium",
+   "location": "2.4; 4.3–4.4",
+   "summary": "Classical and modern aims are too binary.",
+   "decision": "fixed",
+   "reason": "Described as tendencies with overlap; Rosenthal marked as the course's summary without page check.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-021",
+   "severity": "high",
+   "location": "3.1; 4.2",
+   "summary": "Elimination of derived witnesses is overconfident.",
+   "decision": "fixed",
+   "reason": "3.1 and 4.2 treat copying as a candidate relation needing distinctive evidence; data retained.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-022",
+   "severity": "medium",
+   "location": "3.1",
+   "summary": "Bibliography search example looks real but is not reproducible.",
+   "decision": "fixed",
+   "reason": "Partial: labelled invented; no real work with verified locators added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-023",
+   "severity": "medium",
+   "location": "3.2",
+   "summary": "Blank cells are ambiguous.",
+   "decision": "fixed",
+   "reason": "Explicit codes, anchors and a filled invented table added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-024",
+   "severity": "medium",
+   "location": "3.3",
+   "summary": "Maghribi fa/qaf misclassified as shape confusion.",
+   "decision": "fixed",
+   "reason": "Now a dot-convention case; positional limits of the tooth shape stated.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-025",
+   "severity": "high",
+   "location": "3.4; 4.1",
+   "summary": "Maas's two tests are conflated.",
+   "decision": "fixed",
+   "reason": "Joining and separating tests taught separately with a counterexample in 3.4 and 4.1; source passage replaced. Partial: no Maas page numbers.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-026",
+   "severity": "medium",
+   "location": "3.4",
+   "summary": "Variant counting units and classes are undefined.",
+   "decision": "fixed",
+   "reason": "Counting unit defined; uncertain, mixed, authorial allowed; sample rows added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-027",
+   "severity": "medium",
+   "location": "3.4; 4.1",
+   "summary": "Shared suspicious reading taken as proof of a flawed archetype.",
+   "decision": "fixed",
+   "reason": "Stated as one hypothesis with alternatives.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-028",
+   "severity": "medium",
+   "location": "4.1; 2.4; specification glossary",
+   "summary": "Archetype defined as necessarily lost and non-authorial.",
+   "decision": "fixed",
+   "reason": "Defined by genealogical position in 4.1, 2.4, exercises, cards and glossary.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-029",
+   "severity": "high",
+   "location": "4.1; 4.2",
+   "summary": "Stemma rules taught as deterministic.",
+   "decision": "fixed",
+   "reason": "Framed as conditional on a stated model; 4.2 q4 and cards revised.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-030",
+   "severity": "medium",
+   "location": "4.1",
+   "summary": "Worked stemma lacks separative evidence for A and D.",
+   "decision": "fixed",
+   "reason": "Added separative errors for A and D and marked families as hypotheses.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-031",
+   "severity": "high",
+   "location": "4.2",
+   "summary": "Twelve-error table does not prove direct copying.",
+   "decision": "fixed",
+   "reason": "Added a full matrix, stated physical evidence as an input, and gave both trees without it.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-032",
+   "severity": "high",
+   "location": "4.3; 4.4",
+   "summary": "Marginal variant mistaken for contamination.",
+   "decision": "fixed",
+   "reason": "Contamination limited to readings entering the text; generalisations about Arabic traditions removed.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-033",
+   "severity": "medium",
+   "location": "4.3",
+   "summary": "Open recension misdefined.",
+   "decision": "fixed",
+   "reason": "Defined as non-mechanical recension, often but not only from contamination (lexicon of stemmatology).",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-034",
+   "severity": "medium",
+   "location": "4.4",
+   "summary": "Witkam's position taught without the article's cases.",
+   "decision": "fixed",
+   "reason": "Partial: summary marked as the course's reconstruction, colophons to be corroborated, q3 corrected; article not read.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-035",
+   "severity": "high",
+   "location": "5.1; 5.2",
+   "summary": "Harun and al-Munajjid contrast unverified.",
+   "decision": "fixed",
+   "reason": "Partial: Harun points now checked against the 1965 edition (pp. 30, 35, 39); influence and strictness claims withdrawn; al-Munajjid marked unchecked.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-036",
+   "severity": "medium",
+   "location": "5.1",
+   "summary": "Dating test requires everyone to predecease the author.",
+   "decision": "fixed",
+   "reason": "c1 item now asks whether persons and events could have been known to the author.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-037",
+   "severity": "medium",
+   "location": "5.1",
+   "summary": "Fair copy treated as final intention.",
+   "decision": "fixed",
+   "reason": "Rank by documented relation, date and textual state.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-038",
+   "severity": "medium",
+   "location": "5.2–5.3",
+   "summary": "Negative apparatus adequacy assumed from naming the base.",
+   "decision": "fixed",
+   "reason": "5.2 requires known witness set, coverage and omissions, with equivalent entries example.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-039",
+   "severity": "medium",
+   "location": "5.4",
+   "summary": "Sample judgement lacks denominator and selection.",
+   "decision": "fixed",
+   "reason": "Example marked invented with words, lines and selection rule; conclusion limited to the sample.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-040",
+   "severity": "medium",
+   "location": "6.1; glossary",
+   "summary": "Unicode character claims too absolute.",
+   "decision": "fixed",
+   "reason": "Code point, grapheme cluster, unencoded signs and shaping engine explained; glossary revised.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-041",
+   "severity": "high",
+   "location": "6.2",
+   "summary": "Dotless final yeh converted to alef maksura by appearance.",
+   "decision": "fixed",
+   "reason": "Policy keeps the intended letter and records dotlessness; 6.2 and 6.4 revised.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-042",
+   "severity": "medium",
+   "location": "6.3",
+   "summary": "Canonical order presented as display recipe.",
+   "decision": "fixed",
+   "reason": "Added rendering note with UAX #53, isolate example and test advice. Partial: no rendered output shown.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-043",
+   "severity": "medium",
+   "location": "6.4",
+   "summary": "Search normalisation underspecified.",
+   "decision": "fixed",
+   "reason": "Order of steps, code points, test vectors and exact search added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-044",
+   "severity": "medium",
+   "location": "7.1",
+   "summary": "TEI structure simplified without a file.",
+   "decision": "fixed",
+   "reason": "Minimal invented file added (checked well-formed only); other structures and optional declaration stated.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-045",
+   "severity": "medium",
+   "location": "7.2",
+   "summary": "Gap, omission and blank space conflated.",
+   "decision": "fixed",
+   "reason": "Three cases separated with examples of gap and space.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-046",
+   "severity": "high",
+   "location": "7.3",
+   "summary": "Correction exercise lacks XML and identifiers.",
+   "decision": "fixed",
+   "reason": "Complete invented file with handNote and respStmt ids and the two views added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-047",
+   "severity": "high",
+   "location": "7.4",
+   "summary": "Validation is said to catch undeclared pointers.",
+   "decision": "fixed",
+   "reason": "Five check layers, broken file and a pointer script (run on the file) added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-048",
+   "severity": "medium",
+   "location": "7.4",
+   "summary": "Invalid-example diagnostic unverified.",
+   "decision": "fixed",
+   "reason": "Replaced with a p inside lb; messages said to differ.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-049",
+   "severity": "high",
+   "location": "8.1",
+   "summary": "Nested witness elements advised.",
+   "decision": "fixed",
+   "reason": "Nested listWit with fragment.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-050",
+   "severity": "high",
+   "location": "8.1–8.2",
+   "summary": "Reconstruction and coverage assumptions overstated.",
+   "decision": "fixed",
+   "reason": "Scope limited to declared active layer; one-wit rule conditional; unknown separated from omission.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-051",
+   "severity": "medium",
+   "location": "8.2",
+   "summary": "Cause values have no controlled taxonomy.",
+   "decision": "fixed",
+   "reason": "Taxonomy and ana fragment added with pointer test.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-052",
+   "severity": "high",
+   "location": "8.3",
+   "summary": "Calendar references and conversion precision wrong.",
+   "decision": "fixed",
+   "reason": "#hijri references, range caveats, Julian/Gregorian note and AH 701 example. Partial: year-only bounds, no day conversion.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-053",
+   "severity": "high",
+   "location": "8.4",
+   "summary": "cRef mixed with prefixDef.",
+   "decision": "fixed",
+   "reason": "One mechanism (target with prefixDef) used consistently; fragment and resolver test added; exercises updated.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-054",
+   "severity": "high",
+   "location": "8.4",
+   "summary": "Full verse display could misrepresent partial quotation.",
+   "decision": "fixed",
+   "reason": "Display shows labelled reference and extent; verified text only separately labelled; learners do not transcribe or OCR verses.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-055",
+   "severity": "medium",
+   "location": "9.1",
+   "summary": "IIIF manifest description overgeneralised.",
+   "decision": "fixed",
+   "reason": "Third-party publication, service optionality and requiredStatement clarified; 2.1 and 3.0 invented manifests added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-056",
+   "severity": "medium",
+   "location": "9.2",
+   "summary": "Canvas transform oversimplified.",
+   "decision": "fixed",
+   "reason": "Transform conditions, service crop behaviour and limits stated.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-057",
+   "severity": "high",
+   "location": "9.3",
+   "summary": "graphic url points at a service base.",
+   "decision": "fixed",
+   "reason": "Full image request used; surface and zone fragment and crop path added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-058",
+   "severity": "high",
+   "location": "9.4; 12.2",
+   "summary": "Rights and licensing stated too broadly.",
+   "decision": "fixed",
+   "reason": "Rightsholder, status, terms and permission separated; license only rights held; CC0 distinguished.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-059",
+   "severity": "medium",
+   "location": "10.1",
+   "summary": "Pipeline described as universal.",
+   "decision": "fixed",
+   "reason": "Stated as typical; output varies; reading order and omissions as separate failures.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-060",
+   "severity": "high",
+   "location": "10.2; 11.2; specification r17",
+   "summary": "OCR article authors in preprint order.",
+   "decision": "fixed",
+   "reason": "Journal order and pages 1-13 used throughout.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-061",
+   "severity": "high",
+   "location": "10.2",
+   "summary": "Accuracy figures not supplied.",
+   "decision": "fixed",
+   "reason": "Journal corpus figures and preprint accuracy figures with conditions, labelled as preprint.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-062",
+   "severity": "medium",
+   "location": "10.2",
+   "summary": "Tool versions and format details not pinned.",
+   "decision": "fixed",
+   "reason": "Partial: ALTO 4.4 units, Tesseract 5, Apache licences, invented ALTO and PAGE files (well-formed only); Transkribus openness left to its documentation; Kraken and eScriptorium versions not pinned.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-063",
+   "severity": "high",
+   "location": "10.3–10.4",
+   "summary": "Same-page test lines do not show generalisation.",
+   "decision": "fixed",
+   "reason": "Grouped splits, demonstration label, model training sources and validation set added.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-064",
+   "severity": "high",
+   "location": "10.3",
+   "summary": "Ground truth may include text not in the line image.",
+   "decision": "fixed",
+   "reason": "Target limited to the line image; other text separate; masking rule.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-065",
+   "severity": "high",
+   "location": "10.4",
+   "summary": "Segmentation count inconsistent.",
+   "decision": "fixed",
+   "reason": "Recomputed inventory: 19 automatic, 18 main plus 2 margin after corrections.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-066",
+   "severity": "high",
+   "location": "10.4; 11.3",
+   "summary": "No non-Qur'an filter for OCR sample.",
+   "decision": "fixed",
+   "reason": "Screen-and-exclude rule in 10.4 and 11.3.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-067",
+   "severity": "medium",
+   "location": "11.1",
+   "summary": "WER described as number of wrong words.",
+   "decision": "fixed",
+   "reason": "S+D+I over reference words, tokenisation, over 100 per cent and empty reference stated.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-068",
+   "severity": "medium",
+   "location": "11.1",
+   "summary": "No filled dynamic programming matrix.",
+   "decision": "fixed",
+   "reason": "Matrix added as text with insertion and tie example.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-069",
+   "severity": "high",
+   "location": "11.2; 11.4",
+   "summary": "CER converted to word errors without assumptions.",
+   "decision": "fixed",
+   "reason": "Independence assumption explicit throughout; 58 given as edit operations.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-070",
+   "severity": "medium",
+   "location": "11.2",
+   "summary": "Word length computed with spaces.",
+   "decision": "fixed",
+   "reason": "Recomputed: 344 word characters, 4.4, about 19.7 per cent.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-071",
+   "severity": "medium",
+   "location": "11.3",
+   "summary": "Correction log cannot be audited.",
+   "decision": "fixed",
+   "reason": "Invented before and after strings, classes, confirmed versus doubtful, raw output kept.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-072",
+   "severity": "medium",
+   "location": "11.4",
+   "summary": "Fitness thresholds too general.",
+   "decision": "fixed",
+   "reason": "Stated as scenarios with retrieval and critical-token checks.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-073",
+   "severity": "high",
+   "location": "12.1",
+   "summary": "Collation arithmetic inconsistent.",
+   "decision": "fixed",
+   "reason": "Sites and events accounted on both sides (14, 13, 3) with settings mismatch explicit.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-074",
+   "severity": "high",
+   "location": "12.1",
+   "summary": "No CollateX run or data.",
+   "decision": "fixed",
+   "reason": "Partial: fixed JSON input, command and hand-worked expected table; the tool was not run.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-075",
+   "severity": "medium",
+   "location": "12.2",
+   "summary": "Version numbering and DOI guarantee wrong.",
+   "decision": "fixed",
+   "reason": "1.0.0 then 1.0.1; DOI persistence distinguished; local release, deposit optional.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-076",
+   "severity": "medium",
+   "location": "12.3",
+   "summary": "Declaration does not verify reversibility.",
+   "decision": "fixed",
+   "reason": "Line-level coverage, transformation list, status and versioned raw output required.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-077",
+   "severity": "high",
+   "location": "12.4; specification authentic assessment",
+   "summary": "Capstone scope inconsistent and demanding.",
+   "decision": "fixed",
+   "reason": "Lesson aligned with brief (two witnesses or manuscript plus public-domain print, 20-30 lines), time split, local release, no qualification.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-001",
+   "severity": "medium",
+   "location": "3.3, pp. 93, 95; repetition and worked example step 3",
+   "summary": "Catchword mistaken for dittography.",
+   "decision": "fixed",
+   "reason": "Catchword, text-block and witness checks added; example revised.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-002",
+   "severity": "low",
+   "location": "3.3, pp. 92–93; eye-skip mechanism",
+   "summary": "Homoeoarcton not distinguished.",
+   "decision": "fixed",
+   "reason": "Both mechanisms and the general term taught with invented examples.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-003",
+   "severity": "medium",
+   "location": "4.2, pp. 113, 115; grouping by shared errors",
+   "summary": "Unsupported shared-error threshold.",
+   "decision": "fixed",
+   "reason": "Marked as classroom guide only.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-004",
+   "severity": "medium",
+   "location": "4.3, p. 124, q5",
+   "summary": "Two colophon dates taken as revision.",
+   "decision": "fixed",
+   "reason": "q5 now requires textual change; dates alone are insufficient.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-005",
+   "severity": "medium",
+   "location": "4.4, pp. 128–130; when to decline; worked example",
+   "summary": "Documented genealogy opposed to stemma.",
+   "decision": "fixed",
+   "reason": "Stemma may carry labelled documented and inferred lines.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-006",
+   "severity": "medium",
+   "location": "5.2, pp. 141–142, strengths and apparatus requirements",
+   "summary": "Positive apparatus said to be required.",
+   "decision": "fixed",
+   "reason": "Stated as course preference with equivalent negative entry.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-007",
+   "severity": "high",
+   "location": "5.4, pp. 155–156; criterion 6 and checking against images",
+   "summary": "Accuracy criterion penalises non-base readings.",
+   "decision": "fixed",
+   "reason": "Transcription accuracy and fidelity to method scored separately.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-008",
+   "severity": "medium",
+   "location": "6.1, pp. 162–163; tatweel and presentation forms",
+   "summary": "Tatweel and kashida conflated.",
+   "decision": "fixed",
+   "reason": "Character, stretching and mark carriers distinguished.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-009",
+   "severity": "medium",
+   "location": "6.2, p. 170; detecting mixed look-alikes",
+   "summary": "Presentation-form detector spans unrelated blocks.",
+   "decision": "fixed",
+   "reason": "Two block ranges and U+FEFF note.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-010",
+   "severity": "high",
+   "location": "6.3, pp. 176–177; prediction method",
+   "summary": "NFC algorithm stops at first mark.",
+   "decision": "fixed",
+   "reason": "Blocking rule and U+0627 U+064E U+0654 case (checked with Python unicodedata) in text and exercise.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-011",
+   "severity": "medium",
+   "location": "6.3, p. 176; canonical equivalence and c1",
+   "summary": "Identical rendering and bidi cause overpromised.",
+   "decision": "fixed",
+   "reason": "Equivalence limited; concrete string; c1 reworded.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-012",
+   "severity": "medium",
+   "location": "6.4, pp. 183–184; normalisation table rule 4",
+   "summary": "Final-yeh rule is global.",
+   "decision": "fixed",
+   "reason": "Renamed an all-position fold with final-only option.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-013",
+   "severity": "medium",
+   "location": "7.2, pp. 197–198, 201; supplied text",
+   "summary": "source and resp treated as substitutes.",
+   "decision": "fixed",
+   "reason": "Separated.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-014",
+   "severity": "high",
+   "location": "7.3, pp. 204–205; hands of the manuscript",
+   "summary": "Wrong handShift attribute.",
+   "decision": "fixed",
+   "reason": "new on handShift, hand on add and del.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-015",
+   "severity": "medium",
+   "location": "7.3, p. 204; marginal variants",
+   "summary": "Marginal variant cannot be add at all.",
+   "decision": "fixed",
+   "reason": "Physical add allowed when classified as variant and kept out of the reading text.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-016",
+   "severity": "high",
+   "location": "8.2, pp. 225–226; entries and long variations",
+   "summary": "rdgGrp offered for overlapping spans.",
+   "decision": "fixed",
+   "reason": "Replaced by one larger entry or stand-off method.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-017",
+   "severity": "medium",
+   "location": "8.3, pp. 233–234; value of shared identifiers",
+   "summary": "Identifier said to settle identity.",
+   "decision": "fixed",
+   "reason": "Identifier makes a proposal explicit; confidence and merges noted.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-018",
+   "severity": "medium",
+   "location": "8.4, pp. 240–241; scope paragraph",
+   "summary": "Specialist referral breaks self-study.",
+   "decision": "fixed",
+   "reason": "Out-of-scope marker and stop condition.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-019",
+   "severity": "medium",
+   "location": "9.1, pp. 246–247; label property",
+   "summary": "IIIF 2.x and 3.0 labels conflated.",
+   "decision": "fixed",
+   "reason": "Both forms and examples given.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-020",
+   "severity": "medium",
+   "location": "9.1, p. 247; interoperability",
+   "summary": "Any-viewer compatibility guaranteed.",
+   "decision": "fixed",
+   "reason": "Conditional, with troubleshooting steps.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-021",
+   "severity": "medium",
+   "location": "9.3, pp. 260–261; zones and line pointers; 12.4 file plan",
+   "summary": "Folio-only ids collide.",
+   "decision": "fixed",
+   "reason": "Witness-prefixed ids and cross-file pointer note.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-022",
+   "severity": "medium",
+   "location": "10.3, pp. 291–292; worked example steps 1 and 4",
+   "summary": "Print assumed fully dotted and clean.",
+   "decision": "fixed",
+   "reason": "Stated as properties of the invented example; annotation layer policy.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-023",
+   "severity": "medium",
+   "location": "10.3, pp. 291–292; worked example step 5; 10.4, pp. 298–299",
+   "summary": "Sample changes from three pages to two.",
+   "decision": "fixed",
+   "reason": "Both lessons use the same two pages.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-024",
+   "severity": "medium",
+   "location": "10.4, pp. 298–299; worked example step 5",
+   "summary": "Excluded lines unexplained.",
+   "decision": "fixed",
+   "reason": "Full inventory with reasons.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-025",
+   "severity": "medium",
+   "location": "11.1, pp. 302, 305–306; example and q5",
+   "summary": "Edit operation direction changes.",
+   "decision": "fixed",
+   "reason": "Reference-to-hypothesis convention throughout; q5 revised.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-026",
+   "severity": "medium",
+   "location": "11.1, p. 303; WER rationale",
+   "summary": "WER said always higher than CER.",
+   "decision": "fixed",
+   "reason": "Qualified with counterexample.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-027",
+   "severity": "high",
+   "location": "11.2, p. 310; format of the statement",
+   "summary": "Impossible percentages.",
+   "decision": "fixed",
+   "reason": "4.9 (20 of 412) and 19.2 (15 of 78).",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-028",
+   "severity": "high",
+   "location": "11.2, pp. 310–311, 313–314; normalisation paragraph, q2, summary and cards",
+   "summary": "Removing vowels said always to lower CER.",
+   "decision": "fixed",
+   "reason": "Replaced with calculation example; q2, summary and cards revised.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-029",
+   "severity": "low",
+   "location": "11.2, pp. 310, 313; no rounding up and q6 rubric",
+   "summary": "Rounding rule contradicts practice.",
+   "decision": "fixed",
+   "reason": "Conventional rounding with counts.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-030",
+   "severity": "medium",
+   "location": "11.2, p. 313, q5; 11.4, p. 327, q5",
+   "summary": "Incomplete reports keyed as sufficient.",
+   "decision": "fixed",
+   "reason": "Both q5 items now separate completeness from honesty.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-031",
+   "severity": "medium",
+   "location": "11.3, p. 320; q6 model",
+   "summary": "Correction events mixed with edit counts.",
+   "decision": "fixed",
+   "reason": "Events distinguished from edit operations; missed lines separate.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-032",
+   "severity": "high",
+   "location": "11.4, pp. 327–328; q6 model",
+   "summary": "Model invents CER and sample.",
+   "decision": "fixed",
+   "reason": "Model reports them as unknown.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-033",
+   "severity": "medium",
+   "location": "12.1, pp. 330–331; normalisation effects",
+   "summary": "No normalisation said exhaustive.",
+   "decision": "fixed",
+   "reason": "Tokenisation, joining and export limits stated with test.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-034",
+   "severity": "medium",
+   "location": "12.2, pp. 337–338; licence explanation",
+   "summary": "ShareAlike described as applying to all derivatives.",
+   "decision": "fixed",
+   "reason": "Condition applies on sharing; compatible licences noted.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-035",
+   "severity": "high",
+   "location": "12.3, pp. 347–348; worked example steps 2, 4, 5 and q6",
+   "summary": "All-variants claim contradicts scope.",
+   "decision": "fixed",
+   "reason": "Scope and exclusions stated in example and model.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  },
+  {
+   "id": "MSP511-R2-036",
+   "severity": "medium",
+   "location": "12.4, pp. 350–352; choosing passage and file plan",
+   "summary": "Colophon as common passage.",
+   "decision": "fixed",
+   "reason": "Removed; colophons compared separately.",
+   "commit": "172eba7edb54d0616844228bb1fcba54d51dc054"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-03",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

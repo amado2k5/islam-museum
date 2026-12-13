@@ -2,9 +2,18 @@
 id: concept/husn-al-khatima
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/husn-al-khatima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/concept/husn-al-khatima.md}
 ---
+## Ringkasan
+Akhir yang baik adalah mengakhiri seseorang dengan perbuatan benar sebelum kematiannya. Dalam hadits Anas, ketika Allah bermaksud baik untuk seorang hamba, Dia menggunakannya, dan Dia menjelaskan ini dengan memberinya keberhasilan dalam perbuatan benar sebelum kematian. {cite:jami-al-tirmidhi 2142}
+
+## Karya Rings
+Dalam hadis Sahl ibn Sa'd, dinyatakan bahwa seorang hamba dapat bertindak sesuai dengan perbuatan umat Neraka saat ia berada di antara umat Surga, dan dapat bertindak sesuai dengan perbuatan umat Surga selama ia berada di antara umat Neraka, "dan perbuatan hanya berlaku dengan akhir." {cite:sahih-al-bukhari 6607} Dan hal yang sama juga berlaku dalam hadis Ibn Mas'ud. {cite:sahih-muslim 2643} Dalam hadis Jabir, setiap hamba dibangkitkan berdasarkan apa yang ia perjuangkan mati. {cite:sahih-muslim 2878}
+
+## Di ambang kematian
+Al-Qur'an memerintahkan umat beriman untuk tidak mati kecuali sebagai Muslim dalam [[passage/quran-3-102|keluarga Imran 102]]. {cite:tanzil-quran} Dalam hadis Mu'adh, siapa pun yang mengakhiri dengan frasa "Tidak ada Tuhan selain Allah" akan masuk ke Surga. {cite:sunan-abi-dawud 3116} Dalam hadis Jabir, Nabi berkata tiga hari sebelum kematiannya: "Tidak ada dari kalian yang akan mati kecuali selama dia masih memiliki harapan baik kepada Allah." {cite:sahih-muslim 2877} Ensiklopedia Fiqih Kuwait menyebutkan bahwa harapan baik kepada Allah dikonfirmasi di masa bencana dan kematian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4653} Lihat [[concept/husn-al-zann-billah|Harapan Baik Allah]].
+
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 9)
 
 Sang Sheikh menceritakan tentang seorang penyanyi terkenal yang bertengkar selama berbulan-bulan, sehingga ia meminta agar diberi sebuah drum untuk dipukul mengikuti iramanya, dan jiwanya pergi mengikuti irama genderang (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:00}. Disebutkan bahwa Abu Hamid al-Ghazali mendedikasikan satu bab untuk akhir yang baik dan membuatnya semakin buruk {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:30}. Ia menceritakan tentang seorang pria yang bekerja di lelang yang mengulang frasa lelang saat diperdebatkan, bertanya siapa yang menaikkan harga setiap kali diminta mengucapkan kata monoteisme (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:30}.
