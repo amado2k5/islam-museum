@@ -2,15 +2,31 @@
 id: concept/adab-al-tilawa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/adab-al-tilawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-13, source: content/en/concept/adab-al-tilawa.md}
 ---
+## Visión general
+La etiqueta de la recitación es lo que se recomienda para quien lee el Corán: pureza, búsqueda de refugio, basmala, recitación medida, reflexión y escucha atenta, tal como se recoge en la [[work/al-mawsua-al-fiqhiyya|Enciclopedia del Fiqh]] y en los libros de hadices. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5764}
 
-## Comenzando con el isti'adha y la basmala
-El Corán ordena desde el principio: «cuando recites el Corán, busca refugio en Dios del maldito Satanás» (al-Nahl 98), y los recitadores comienzan con el isti'adha y luego con la basmala, salvo al principio de Bara'a, como manuales de registro de actuación {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+## Buscando refugio y la basmala
+El Corán ordena a quien está a punto de recitar que busque refugio en Dios del maldito Satán: [[passage/quran-16-98|Corán 16:98]]. {cite:tanzil-quran} La expresión preferida es «Busco refugio en Dios del maldito Satán», y los recitadores discrepan entre decirlo en voz alta o en voz baja. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5765} Mantener la basmala al principio de cada sura excepto al-Tawba forma parte de la etiqueta, ya que la mayoría de los estudiosos la consideran un versículo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5765}
 
-## El estado del recitador
-Los libros de etiqueta nombran la pureza del recitador, cubriendo, frente a la qibla, la humildad y la reflexión, y la recitación sin prisa en tartil en lugar de hadr — y Dios alabó el tilawa hecho como merece en "lo recitan como merece ser recitado" (al-Baqara 121) {cite:fiqh-mawsua-kuwaitiyya-noor-v3}. En el hadiz de al-Bara' ibn 'Azib escuchó al Profeta recitar en 'isha' en uno de los rak'as y alargar su voz, de modo que no escuchó a nadie con una voz más refinada — el hadiz está en al-Bukhari de al-Bara' ibn 'Azib, quien escuchó al Profeta recitar en 'isha' (Sahih al-Bukhari 7546 y 769, narrado también por Muslim) {cite:sahih-al-bukhari} {cite:sahih-muslim}.
+## La condición del lector
+Se recomienda la ablución antes de recitar; se recomienda un lugar limpio, siendo la mezquita la mejor; el lector afronta la qibla con humildad y dignidad y limpia los dientes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5764} La recitación no requiere intención, como otras formas de recuerdo, a menos que haya sido votada. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5766}
 
-## Escucha, silencio y el khatm
-Dios dice: "y cuando se recite el Corán, escúchalo y guarda silencio, para que recibas misericordia" (al-A'raf 204). Los comentaristas explican insat como silencio por escuchar la recitación — y sobre él se basa el conocido desacuerdo sobre la recitación detrás del imán {cite:fiqh-mawsua-kuwaitiyya-noor-v3}. Las primeras generaciones completaban el Corán a menudo durante el Ramadán, y la gente se reunía para la du'a del khatm; los libros de informes cuentan que uno de ellos reunió a su familia al finalizar y dijo: la misericordia descende al finalizar el Corán {cite:ibn-sad-tabaqat-bewley}.
+:::perspectives
+- **Suní, como lo dice la enciclopedia**: la recitación está prohibida a quien se encuentre en un estado de gran impureza y a una mujer menstruante, que puede mirar el mushaf y transmitir las palabras a través del corazón. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5764}
+- **Ibn Abbas, al-Tabari e Ibn al-Mundhir**: Ibn Abbas no veía daño alguno en la recitación por parte de alguien de gran impureza, y al-Tabari e Ibn al-Mundhir sostenían lo mismo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5764}
+:::
+
+## Recitación y reflexión medidas
+El Corán alaba a quienes recitan el Libro tal como debe ser recitado: [[passage/quran-2-121|2:121]]. {cite:tanzil-quran} La recitación medida es una sunna, siguiendo el mandato del Corán en [[passage/quran-73-4|73:4]], y se acepta que la prisa excesiva es de desagrado. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5766} {cite:tanzil-quran} La reflexión y la comprensión son una sunna y el objetivo principal, como en [[passage/quran-38-29|38:29]] y [[passage/quran-47-24|47:24]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5767} No se objeciona repetir un versículo, y se recomienda llorar mientras recitas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5767} Véase [[concept/tadabbur-al-quran|la reflexión sobre el Corán]].
+
+## Embelleciendo la voz
+Se recomienda embellecer la voz en la recitación, mientras que el exceso en alargar y alargar las vocales es detestado o prohibido por quienes la sostienen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5768} {cite:sunan-ibn-majah 1342} En el hadiz de al-Bara, escuchó al Profeta recitar Surat al-Tin en la oración nocturna y no había oído mejor voz. {cite:sahih-al-bukhari 769} {cite:sahih-al-bukhari 7546} [[concept/husn-al-sawt-bil-quran|Véase embellecer la voz con el Corán]].
+
+## Escuchar, silencio y completar la lectura
+El Corán ordena escuchar y guardar silencio cuando se recita: [[passage/quran-7-204|7:204]]. Los comentaristas explicaron el silencio como mantener silencio para escuchar la recitación, con el conocido desacuerdo sobre la oración detrás de un imán {cite:fiqh-mawsua-kuwaitiyya-noor-v3}. Las primeras generaciones completaban el Corán a menudo durante el Ramadán y se reunían para la súplica al finalizarla, y los libros de informes relatan de uno de ellos que reunió a su familia entonces y dijo que la misericordia descende cuando el Corán está completado {cite:ibn-sad-tabaqat-bewley}.
+
+## En la Enciclopedia de Términos y Diccionarios Islámicos Traducidos
+La Enciclopedia de Términos y Diccionarios Islámicos traducida presenta esta entrada bajo el título "Etiqueta de la Recitación", clasificándola como "Virtudes y Etiqueta, luego Etiqueta Legal, luego Etiqueta de la Recitación del Corán." Su título se traduce al inglés como "Manners of Recitation", al urdu como "Etiqueta de la Recitación", al francés como "Les régles de bienséance lors de la récitation [du Coran]" y al indonesio como "Adab-adab membaca Al-Qur'ān." {cite:terminologyenc 14773}
