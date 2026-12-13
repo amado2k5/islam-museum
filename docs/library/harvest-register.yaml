@@ -32472,6 +32472,51 @@ websites:
     - missing issue list
     - ocr.quality
   # END websites:woking-islamic-review
+  # BEGIN websites:four-sites-pilot
+  - id: web-aboutislam-pilot
+    title: AboutIslam
+    site_url: https://aboutislam.net/
+    licence: 'all rights reserved; robots.txt allows all agents; no terms page found (read 13 Dec 2026); facts and links only'
+    lane: fatwa
+    completion: ingested
+    state: 'pilot of 13 Dec 2026: about page and counselling sitemaps listed, Ask the Scholar pages opened, 18 to 19 indexed; no text or files kept'
+    pages:
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/prayer/can-the-friday-khutbah-be-delivered-in-english/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/zakah-and-charity/can-zakah-be-given-to-poor-non-muslims/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/zakah-and-charity/is-there-zakah-on-the-debt-someone-owes-you/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/fasting/should-the-new-moon-for-ramadan-be-sighted-or-calculated/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/family/qualifications-witnesses-marriage/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/family/is-marriage-contract-via-whatsapp-valid/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/food-slaughter/mechanical-slaughter-acceptable/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/prayer/is-responding-to-a-greeting-during-prayer-allowed/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/zakah-and-charity/zakah-retirement-accounts/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/health-science/is-blood-donation-permissible-from-muslim-to-non-muslim-permissible/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/fasting/does-using-asthma-inhaler-break-your-fast/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/financial-issues/is-dropshipping-allowed-in-islam/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/food-slaughter/is-lab-grown-meat-halal/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/financial-issues/can-muslims-use-credit-cards/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/zakah-and-charity/is-there-zakah-on-gold-jewelry/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/health-science/is-donating-umbilical-cord-blood-permissible-in-islam/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/prayer/reading-from-the-mushaf-during-prayer-allowed/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/food-slaughter/every-gelatin-haram/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/prayer/praying-behind-imam-different-juristic-school-permissible/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    - {url: 'https://aboutislam.net/counseling/ask-the-scholar/prayer/praying-chair-permissible/', taken: 'opened for the fatwa index', date: '2026-12-13', lane: fatwa, state: cited}
+    unverified:
+    - pages_not_listed
+  - id: web-newmuslimacademy
+    title: New Muslim Academy
+    site_url: https://www.newmuslimacademy.org/
+    licence: 'copyright asserted in the footer; no terms page found (read 13 Dec 2026); facts only'
+    lane: web-sources
+    completion: ingested
+    state: 'pilot of 13 Dec 2026: directory entry only; nothing behind a login read'
+    pages:
+    - {url: 'https://www.newmuslimacademy.org/', taken: 'read for the directory entry', date: '2026-12-13', lane: web-sources, state: cited}
+    - {url: 'https://www.newmuslimacademy.org/faq-section/', taken: 'read for the directory entry', date: '2026-12-13', lane: web-sources, state: cited}
+    - {url: 'https://www.newmuslimacademy.org/our-courses/', taken: 'read for the directory entry', date: '2026-12-13', lane: web-sources, state: cited}
+    unverified:
+    - pages_not_listed
+  # END websites:four-sites-pilot
   # END websites
 
 datasets:

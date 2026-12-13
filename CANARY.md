@@ -16,6 +16,10 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- Proposal for harvesting AboutIslam, New Muslim Academy, NewMuslims.com and SeekersGuidance recorded with the founder's approval, with a draft permission letter to SeekersGuidance.
+- New Muslim Academy, an online academy offering free courses to new Muslims, is now listed with what its public pages say, dated.
+- The fatwa index gains nineteen questions answered in AboutIslam's Ask the Scholar section, on prayer, zakat, fasting, marriage, food, health and money, each with who answered, the page date and a link and no answer text, and the site itself is now listed.
+- Becoming Muslim: five new question pages (how a person enters Islam, whether witnesses, a new name or circumcision are needed, and how new Muslims tell their families), each cited to hadith and published fatwas that were opened and read, and new cited sections in Arabic and English on eight existing records. AI drafts no human has read; the added prose is not yet in Urdu, French, Spanish, Turkish or Indonesian.
 - Four event pages from the records' own sides and dates: معركة الرها سنة 1480م بين الدولة الآق قويونلو بقيادة أوزون حسن والمماليك; معركة بلنسية سنة 1130م بين الدولة المرابطية ومملكة أرغون; معركة وادي الخزندار سنة 1299م بين الجيش المغولي بقيادة غازان والجيش المملوكي; معركة فوكولياس سنة 1897م بين مملكة اليونان والدولة العثمانية
 - Four event pages from the records' own sides and dates: معركة سطاولي سنة 1830م بين جيش داي الجزائر والجيش الفرنسي الغازي; معركة سبْلانتزا سنة 1822م بين اليونانيين والدولة العثمانية; معركة السويس سنة 1541م بين الأسطول البرتغالي وحامية السويس العثمانية; معركة تبريز سنة 1757م بين الأفغان وقبيلة قاجار
 - Four event pages from the records' own sides and dates: معركة سيكا سنة 771م بين الدولة العباسية والإمبراطورية البيزنطية; معركة تَبفَرِيلّا سنة 1056م بين الدولة المرابطية وجدالة; معركة تبرشق سنة 908م بين الدولة الأغلبية وكتامة; معركة سواكن سنة 1541م بين القوات العثمانية والبرتغاليين
