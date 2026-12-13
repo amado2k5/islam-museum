@@ -275,6 +275,11 @@ scope_notes:
     are never presented as Qur'an. The Qur'anic text is shown from the fixed copy and never retyped. Completing
     the seminar is a record of study, not a degree, a credit, an ijaza or a licence to interpret or to rule.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/SYN501/review-log.json"
