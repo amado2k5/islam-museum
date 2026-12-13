@@ -519,7 +519,7 @@ elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 writte
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
-QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 made you read seven or eight commentators closely. This course fills in the whole map. You begin with the classifications themselves: the closing chapter of al-Suyuti's Itqan, al-Dhahabi's survey and Goldziher's scheme, and you test the old division into commentary by transmission and commentary by opinion against real pages. You then work through the tradition in historical order: the first generations and the earliest written commentaries, the philologists, al-Tabari and the transmission-based encyclopaedias, the Mu'tazili tradition and the Kashshaf, the kalam commentaries of al-Maturidi and al-Razi and their heirs, legal commentary in the schools of law, Sufi allusive commentary and the debate about it, Twelver, Zaydi and Ibadi works under their accurate names, the grammatical commentaries and the glosses of the madrasa, and the modern currents. In every module you read a preface or a sample passage in Arabic and ask the same questions: what does this author say he is doing, what are his sources, and what does he do with them? You finish by writing a documented profile of one commentary.
+QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 made you read seven or eight commentators closely. This course fills in the whole map. You begin with the classifications themselves: the closing chapter of al-Suyuti's Itqan, al-Dhahabi's survey and Goldziher's scheme, and you test the old division into commentary by transmission and commentary by opinion against real pages. You then work through the tradition in historical order: the first generations and the earliest written commentaries, the philologists, al-Tabari and the transmission-based encyclopaedias, the Mu'tazili tradition and the Kashshaf, the kalam commentaries of al-Maturidi and al-Razi and their heirs, legal commentary in the schools of law, Sufi allusive commentary and the debate about it, Twelver, Zaydi and Ibadi works under their accurate names, the grammatical commentaries and the glosses of the madrasa, and the modern currents. In every module you are asked to read a preface or a sample passage in Arabic in an edition you can reach (the lessons describe and paraphrase the passages, marked as such, and do not reproduce the Arabic), and to ask the same questions: what does this author say he is doing, what are his sources, and what does he do with them? You finish by writing a documented profile of one commentary.
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
@@ -793,7 +793,7 @@ The track ends with the reader becoming a translator. ARB302 introduced translat
 
 #### CSP512: Comparative global history: comparing and connecting Muslim societies
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 32 written · requires HIS301, RES401, CSP410, CSP510, CSP511
+elective, specialization: History and civilization · 80 hours · 48 lessons, 36 written · requires HIS301, RES401, CSP410, CSP510, CSP511
 
 *The methods and the pitfalls of comparing regions and tracing connections between them, ending in a multi-source historical study of your own.*
 
