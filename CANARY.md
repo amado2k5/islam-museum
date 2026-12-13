@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.1 — 2026-12-13
 
 ### Changed
+- University: the About page no longer says each course's English text is evaluated in full. It now says the whole text is submitted to the second AI model, that coverage of most lessons was selective where the model's reports say so, and that each review log records it. Not yet deployed.
 - University: the About page now says that the courses released on 13 December without review have since had the AI review. No scholar or other person has reviewed them. Not yet deployed.
 - A few more harvest pages gained Urdu machine translations made with Microsoft Word, not yet read by a person.
 - Remaining harvest pages gained machine translations made with Microsoft Word, not yet read by a person.
