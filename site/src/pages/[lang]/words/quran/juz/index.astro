@@ -1,0 +1,56 @@
+---
+// The juz' index: the mushaf's thirty juz' as cards into the juz' reader (words/quran/juz/[n].astro). The starts and
+// the spans come from site/src/lib/quran-juz.ts, which holds the printed Madinah mushaf's starts and checks them
+// against the frozen passage records at build time — nothing is counted or typed here.
+import BaseLayout from "../../../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../../../components/PageHeader.astro";
+import { ui, LANGS, fmt, type Lang } from "../../../../../lib/i18n";
+import { labelOf } from "../../../../../lib/graph";
+import { JUS } from "../../../../../lib/quran-juz";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const R = T.reader;
+const cards = JUS.map((j) => {
+  const first = j.suras[0];
+  const last = j.suras[j.suras.length - 1];
+  return {
+    n: j.n,
+    from: `${j.start.sura}:${j.start.aya}`,
+    to: `${j.end.sura}:${j.end.aya}`,
+    verses: j.ayahs.length,
+    // one sura wholly inside the juz' (a short sura) reads as its name; otherwise the span between the two ends
+    suras: first.sura === last.sura ? labelOf(first.node, lang) : fmt(R.juz_suras, { a: labelOf(first.node, lang), b: labelOf(last.node, lang) }),
+  };
+});
+---
+<BaseLayout lang={lang} title={R.juz_index_title} description={R.juz_index_lede} path={`/${lang}/words/quran/juz/`}>
+  <PageHeader
+    title={R.juz_index_title}
+    lede={R.juz_index_lede}
+    crumbs={[
+      { label: T.entity.breadcrumb, href: `/${lang}/` },
+      { label: T.wings.words.title, href: `/${lang}/words/` },
+      { label: R.title, href: `/${lang}/words/quran/` },
+      { label: R.juz_index_title },
+    ]}
+    crumbsLabel={T.entity.breadcrumb}
+    wing="words"
+  />
+  <div class="wrap" style="padding-block:20px" data-pagefind-ignore>
+    <p class="ui muted" style="max-width:var(--measure);margin:0 0 16px">{R.juz_index_note}</p>
+    <p class="ui muted" style="max-width:var(--measure);margin:0 0 16px">{R.juz_index_suras} <a href={`/${lang}/words/quran/`}>{R.title}</a>.</p>
+    <ol class="grid-cards" style="list-style:none;margin:0;padding:0">
+      {cards.map((c) => (
+        <li>
+          <a class="card" href={`/${lang}/words/quran/juz/${c.n}/`}>
+            <span class="ui kicker">{fmt(R.juz_starts, { n: String(c.n) })} <bdi>{c.from}</bdi></span>
+            <h2 class="card-title">{fmt(R.juz_n, { n: String(c.n) })}</h2>
+            <span class="ui">{fmt(R.juz_verses, { n: String(c.verses) })} · {c.suras}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </div>
+</BaseLayout>

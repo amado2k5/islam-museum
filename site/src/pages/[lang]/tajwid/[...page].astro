@@ -31,6 +31,7 @@ const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang);
 const G = (T as any).tajwid;
 const AR = (ui("ar") as any).tajwid; // the Arabic names, set in the display faces on every language's page
+const TQ = (T as any).tajwidquiz; // the quiz beside the browser (/{lang}/tajwid/quiz/)
 const label = (n: Node) => labelOf(n, lang);
 const summaryText = (n: Node) => stripNeedsSource(n.summary?.[lang] ?? n.summary?.ar ?? n.summary?.en ?? "").replace(/\s*\{cite:[^}]*\}/g, "").replace(/\s+([.,؛،])/g, "$1"); // citation markers belong to the entity page's footnotes
 const EXCERPT = 220;
@@ -70,6 +71,7 @@ const searchText = (i: (typeof tajwidItems)[number]) =>
           <p class="tj-naskh" lang="ar" dir="rtl" aria-hidden="true">{AR.hero_naskh}</p>
           <p class="tj-lede">{G.lede}</p>
           <p class="ui tj-status">{status}</p>
+          <p class="ui tj-status"><a href={`/${lang}/tajwid/quiz/`}>{TQ.title}</a> · {TQ.about}</p>
         </div>
       </header>
       <h2 id="topics-title" class="tj-h2">{G.topics_title}</h2>

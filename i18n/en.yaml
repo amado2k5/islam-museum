@@ -928,6 +928,17 @@ reader:
   juz_nav: The thirty juz' of the mushaf
   juz_n: Juz {n}
   juz_starts: Juz {n} begins at
+  juz_index_title: "The thirty juz'"
+  juz_index_lede: "The mushaf read by juz': thirty continuous portions, each beginning where the juz' begins in the printed mushaf, and every verse a door to its museum page."
+  juz_index_note: "Most juz' begin in the middle of a sura and end in another; each card names where its juz' begins, how many verses it holds and the suras it crosses."
+  juz_index_suras: The whole mushaf, sura by sura, is in the Mushaf reader.
+  juz_read_title: 'Juz {n} — read'
+  juz_read_lede: 'Juz {n} in full: {verses} verses, from {from} to {to}, in the Tanzil Uthmani text; every verse leads to its museum page.'
+  juz_verses: '{n} verses'
+  juz_suras: '{a} to {b}'
+  juz_span: 'Verses {from} to {to}'
+  juz_between: "Between the juz'"
+  juz_read_sura: Read the whole sura
 poetry:
   title: The Poetry Anthology
   lede: The poems and verse pieces documented in the museum, arranged under their
@@ -13514,3 +13525,21 @@ views_guide:
       see: "A larger, thicker cloud: three thousand records, with the lines that only say one record mentions another."
       tells: "Mentions add many quieter links; turn them off again to see the strongest ties more clearly."
       alt: "A larger and denser cloud of points and lines than the first example."
+
+tajwidquiz:
+  title: The questions
+  about: Eleven questions on the rules the browser gathers; marked on your device, and a pass puts a stamp in your passport.
+  nojs: Marking needs JavaScript; the questions and their answer key read and print without it.
+  q: 'Question {i} of {n}'
+  check: Check
+  again: Try again
+  correct: Correct
+  wrong: Not this one
+  pass: Well done! You passed, and a new stamp is in your passport.
+  retry: Read the records below, then try again.
+  unanswered: Answer every question first.
+  result: '{n} of {total}'
+  key: Answer key, for the teacher
+  teaches: 'Where this is taught:'
+  taught_title: Where each answer is taught
+  taught_note: Every question points at the record that carries its answer, with the sources that record cites.
