@@ -56,7 +56,7 @@ directory = "../../dist-assets"
 binding = "ASSETS"
 not_found_handling = "404-page"
 # Same list as production plus /api/* (so UAT's API redirects use uat-api, via HOST_REWRITES) and
-# /robots.txt, which the Worker answers with "Disallow: /" in UAT.
+# /robots.txt, which the Worker serves from the build in UAT too (crawlers allowed everywhere).
 run_worker_first = ["/ar", "/en", "/ur", "/fr", "/es", "/tr", "/id", "/ar/*", "/en/*", "/ur/*", "/fr/*", "/es/*", "/tr/*", "/id/*", "/media/*", "/edu/*", "/timeline-data/*", "/gift-shop/*", "/brand/*", "/openapi/*", "/podcast/*", "/sitemap*", "/feed.xml", "/llms*", "/search-synonyms*", "/favicon*", "/apple-touch-icon.png", "/.well-known/api-catalog", "/api/*", "/robots.txt", "/pagefind-ar/*", "/pagefind-en/*", "/pagefind-ur/*", "/pagefind-fr/*", "/pagefind-es/*", "/pagefind-tr/*", "/pagefind-id/*"]
 
 [[env.uat.r2_buckets]]
@@ -74,5 +74,5 @@ bucket_name = "islam-museum-uat"
 # The "Learn as a university student" banner links to the programme's production host (university.islam.museum); in UAT
 # it becomes uat-university.islam.museum (workers/university, deployed by university-deploy-uat.yml).
 HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum,dive.islam.museum=uat-dive.islam.museum,university.islam.museum=uat-university.islam.museum"
-# Never index UAT: /robots.txt answers "Disallow: /" and every response carries X-Robots-Tag: noindex.
-ROBOTS = "disallow"
+# Crawlers allowed in UAT too (founder, 13 December 2026): robots Allow, no X-Robots-Tag.
+ROBOTS = "allow"

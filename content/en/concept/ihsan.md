@@ -1,12 +1,24 @@
 ---
-id: concept/ihsan
-lang: en
-source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+id: "concept/ihsan"
+lang: "en"
+source_lang: "ar"
+translators: ["Devin (SWE-2), draft translation", "Claude (claude-sonnet-5-5), draft translation of the sections written or corrected on 13 December 2026"]
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-4", "source": "content/ar/concept/ihsan.md"}
 ---
-
 ## Summary
 "Ihsan" is what the Prophet defined in Gabriel's hadith, saying: "That you worship God as though you see Him; if you do not see Him, He sees you" {cite:sahih-al-bukhari 50}.
+
+## In the Qur'an
+The Qur'an commands doing good and says that God loves those who do it in [[passage/quran-2-195|Qur'an 2:195]], and pairs it with justice in [[passage/quran-16-90|Qur'an 16:90]]. {cite:tanzil-quran}
+
+## Gabriel's hadith as Umar tells it
+Muslim transmits it from Umar ibn al-Khattab: the questioner asked about faith, Islam, ihsan and the Hour, and the Prophet then said that it was Gabriel, who had come to teach the people their religion. {cite:sahih-muslim 8}
+
+## Excellence in everything
+In the hadith of Shaddad ibn Aws, God has prescribed ihsan in all things; its examples there are killing and slaughtering well, sharpening the blade and sparing the animal suffering. {cite:sahih-muslim 1955} In these texts the word therefore covers both excellence in worship and gentleness towards creatures.
+
+## An article on AboutIslam
+An article by the Discovering Islam team on AboutIslam compares the state of the person of ihsan to a driver who knows he is being watched and so pays closer attention to what he does. {cite:aboutislam-ihsan-discovering}
 
 ## Its place in the hadith
 Ihsan comes third, after the two questions on [[concept/iman|faith]] and [[concept/islam-din|Islam]] {cite:sahih-al-bukhari 50}. The hadith is what al-Bukhari included in the "Book of Faith" in the chapter of Gabriel's questioning the Prophet {cite:sahih-al-bukhari 50}.

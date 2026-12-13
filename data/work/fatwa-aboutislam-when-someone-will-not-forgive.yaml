@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-when-someone-will-not-forgive
+class: work
+kind: fatwa
+label: { ar: "إذا أبى المظلوم أن يسامح", en: "When someone will not forgive", ur: "جب کوئی معاف کرنے سے انکار کرے", fr: "Quand l'autre refuse de pardonner", es: "Cuando el otro no quiere perdonar", tr: "Karşı taraf affetmezse", id: "Bila orang tidak mau memaafkan" }
+summary:
+  ar: "سؤال عن حال من طلب العفو ممن أساء إليه فلم يعفه، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 1 يناير 2024، وفي بياناتها الوصفية 31 ديسمبر 2023."
+  en: "A question about where a person stands who has asked forgiveness from someone they wronged and been refused, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 1 January 2024 and its metadata 31 December 2023."
+  ur: "زیادتی کی معافی مانگنے پر انکار کیے جانے والے شخص کی حالت کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 1 جنوری 2024 اور اس کے میٹا ڈیٹا میں 31 دسمبر 2023 ہے۔"
+  fr: "Une question sur la situation de celui qui a demandé pardon à la personne lésée et s'est vu refuser, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 1er janvier 2024 et ses métadonnées du 31 décembre 2023."
+  es: "Una pregunta sobre la situación de quien pide perdón a la persona agraviada y no lo recibe, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 1 de enero de 2024 y sus metadatos del 31 de diciembre de 2023."
+  tr: "Konu: haksızlık ettiği kişiden helallik isteyip reddedilen kimsenin durumu. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 1 Ocak 2024, üst verilerindeki tarih ise 31 Aralık 2023."
+  id: "Pertanyaan tentang keadaan orang yang meminta maaf kepada yang dizaliminya tetapi ditolak, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 1 Januari 2024 dan metadatanya 31 Desember 2023."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/morals-manners/friend-refuses-forgive/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/tawba, sources: [source/aboutislam] }
+  - { type: about, target: concept/akhlaq, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 1 January 2024; page metadata datePublished 2023-12-31 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-16
+status: { review: published, completeness: 1 }

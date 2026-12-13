@@ -1,0 +1,25 @@
+id: work/fatwa-aboutislam-library-late-fines-and-interest
+class: work
+kind: fatwa
+label: { ar: "غرامة تأخير الكتب المستعارة والربا", en: "Library late fines and interest", ur: "لائبریری کا تاخیر جرمانہ اور سود", fr: "Les amendes de retard en bibliothèque et l'usure", es: "Las multas de biblioteca y la usura", tr: "Kütüphane gecikme cezası ve faiz", id: "Denda keterlambatan perpustakaan dan riba" }
+summary:
+  ar: "سؤال عن اعتبار غرامة تأخير إرجاع الكتب من الربا، أجاب عنه موقع «الإسلام سؤال وجواب»، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 31 ديسمبر 2018، وفي بياناتها الوصفية 30 ديسمبر 2018؛ وتنسبه الصفحة إلى islamqa.info، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about whether a library fine for returning books late counts as interest, answered by the Fatwa Center at Islam Q&A and published in AboutIslam's Ask the Scholar section. The page is dated 31 December 2018 and its metadata 30 December 2018; the page credits islamqa.info, so this is likely a republication date."
+  ur: "کتابیں دیر سے لوٹانے کے جرمانے کے سود ہونے کے بارے میں سوال، جس کا جواب ویب سائٹ «اسلام سوال و جواب» نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 31 دسمبر 2018 اور اس کے میٹا ڈیٹا میں 30 دسمبر 2018 ہے؛ صفحہ اسے islamqa.info سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question sur la question de savoir si l'amende pour retour tardif de livres relève de l'usure, à laquelle a répondu le centre de fatwas du site Islam Q&A, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 31 décembre 2018 et ses métadonnées du 30 décembre 2018; la page renvoie à islamqa.info, il s'agit donc probablement d'une date de republication."
+  es: "Una pregunta sobre si la multa por devolver libros tarde es usura, respondida por el centro de fatuas del sitio Islam Q&A y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 31 de diciembre de 2018 y sus metadatos del 30 de diciembre de 2018; la página remite a islamqa.info, por lo que probablemente sea una fecha de republicación."
+  tr: "Konu: kitapları geç iade cezasının faiz sayılıp sayılmayacağı. Soruyu cevaplayan: Islam Q&A sitesinin fetva merkezi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 31 Aralık 2018, üst verilerindeki tarih ise 30 Aralık 2018; sayfa kaynak olarak islamqa.info adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang apakah denda terlambat mengembalikan buku termasuk riba, dijawab oleh pusat fatwa situs Islam Q&A dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 31 Desember 2018 dan metadatanya 30 Desember 2018; halaman itu mencantumkan islamqa.info sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/financial-issues/fines-late-return-borrowed-books-riba/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/riba, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by the Fatwa Center at Islam Q&A; page date as shown 31 December 2018; page metadata datePublished 2018-12-30 (UTC); the page credits islamqa.info; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-5
+status: { review: published, completeness: 1 }

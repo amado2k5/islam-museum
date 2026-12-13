@@ -4,17 +4,28 @@ kind: legal
 label:
   ar: "الصيام المسنون"
   en: "Recommended voluntary fasts"
+  ur: "مسنون نفلی روزے"
+  fr: "Les jeûnes surérogatoires recommandés"
+  es: "Los ayunos voluntarios recomendados"
+  tr: "Sünnet olan nafile oruçlar"
+  id: "Puasa sunah"
 summary:
   ar: "تعدد البطاقة الصيام المسنون ومنه ستة أيام من شوال وتسع ذي الحجة وآكدها يوم عرفة وثلاثة أيام من كل شهر والاثنين والخميس. {cite:islamenc 114/20804}"
+  en: "The card lists the recommended fasts, among them six days of Shawwal, the nine days of Dhu al-Hijjah with the Day of Arafah the most stressed, three days of each month, and Mondays and Thursdays. {cite:islamenc 114/20804}"
+  ur: "کارڈ مسنون روزے گنواتا ہے، جن میں شوال کے چھ روزے، ذوالحجہ کے نو دن جن میں یومِ عرفہ کی سب سے زیادہ تاکید ہے، ہر مہینے کے تین روزے، اور پیر اور جمعرات کے روزے شامل ہیں۔ {cite:islamenc 114/20804}"
+  fr: "La fiche énumère les jeûnes recommandés, dont six jours de Shawwal, les neuf jours de Dhu al-Hijja avec surtout le jour d’Arafa, trois jours de chaque mois, ainsi que les lundis et les jeudis. {cite:islamenc 114/20804}"
+  es: "La ficha enumera los ayunos recomendados, entre ellos seis días de Shawwal, los nueve días de Du al-Hiyya, con especial insistencia en el día de Arafa, tres días de cada mes, y los lunes y jueves. {cite:islamenc 114/20804}"
+  tr: "Kart sünnet olan oruçları sayar; bunlar arasında Şevval’den altı gün, en vurgulusu Arefe günü olmak üzere Zilhicce’nin dokuz günü, her aydan üç gün ve pazartesi ile perşembe oruçları vardır. {cite:islamenc 114/20804}"
+  id: "Kartu ini menyebutkan puasa sunah, di antaranya enam hari Syawal, sembilan hari Zulhijah dengan Hari Arafah sebagai yang paling ditekankan, tiga hari setiap bulan, serta hari Senin dan Kamis. {cite:islamenc 114/20804}"
 wings: [ideas]
 themes: [worship-and-the-pillars]
 periods: [period/prophetic-era]
 regions: [global]
-sources: [source/islamenc]
-status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+sources: [source/islamenc, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/sahih-al-bukhari, source/sahih-muslim, source/jami-al-tirmidhi, source/aboutislam-shawwal-alouda]
+status: { review: published, completeness: 2, generated_by: "Claude Code (claude-sonnet-5-5); run web-aboutislam-topics-6" }
 provenance:
   generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
   model: claude-sonnet-5-5
   run: islamenc-114
   layer: own-research
-  source: "islamenc.com card 114/20804 read from the saved page on 3 December 2026; restated in the museum's own words; Arabic only, other languages to follow in the bulk translation stage"
+  source: "islamenc.com card 114/20804 read from the saved page on 3 December 2026; restated in the museum's own words; Arabic first; labels and summaries given in seven languages on 13 December 2026; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-6): hadith, the schools' positions on the six days of Shawwal from the fiqh encyclopaedia, an attributed AboutIslam note"

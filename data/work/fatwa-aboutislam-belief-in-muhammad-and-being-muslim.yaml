@@ -1,0 +1,27 @@
+id: work/fatwa-aboutislam-belief-in-muhammad-and-being-muslim
+class: work
+kind: fatwa
+label: { ar: "الإيمان بنبوة محمد والدخول في الإسلام", en: "Belief in Muhammad's prophethood and being Muslim", ur: "نبوتِ محمدی پر ایمان اور مسلمان ہونا", fr: "La foi en la prophétie de Muhammad et le fait d'être musulman", es: "La fe en la profecía de Muhammad y ser musulmán", tr: "Muhammed'in peygamberliğine iman ve Müslüman olmak", id: "Iman kepada kenabian Muhammad dan keislaman" }
+summary:
+  ar: "سؤال عن إسلام من يرى محمدا معلما أو مصلحا لا نبيا، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 19 يوليو 2025."
+  en: "A question about whether someone who sees Muhammad only as a teacher or reformer, not a prophet, is a Muslim, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 19 July 2025."
+  ur: "حضرت محمد کو صرف معلم یا مصلح ماننے اور نبی نہ ماننے والے کے مسلمان ہونے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 19 جولائی 2025 ہے۔"
+  fr: "Une question pour savoir si l'on peut être musulman en voyant en Muhammad un simple maître ou réformateur et non un prophète, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 19 juillet 2025."
+  es: "Una pregunta sobre si puede ser musulmán quien ve a Muhammad solo como maestro o reformador y no como profeta, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 19 de julio de 2025."
+  tr: "Konu: Muhammed'i peygamber değil yalnız öğretmen veya ıslahatçı gören kişinin Müslüman sayılıp sayılmayacağı. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 19 Temmuz 2025."
+  id: "Pertanyaan tentang apakah orang yang menganggap Muhammad hanya guru atau pembaru, bukan nabi, masih Muslim, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 19 Juli 2025."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/muslim-creed/can-you-be-muslim-without-believing-in-prophet-muhammad/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/iman, sources: [source/aboutislam] }
+  - { type: about, target: concept/shahada, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 19 July 2025; page metadata datePublished 2025-07-19 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-17
+status: { review: published, completeness: 1 }

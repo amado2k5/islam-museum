@@ -1,0 +1,1134 @@
+{
+ "course": "QSP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 356,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T23:10:29Z",
+  "chat_ended": "2026-12-12T23:27:20Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (73 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (44 findings, ids QSP510-R2-*): a further selective pass at our request. Model not shown in the interface. Claims about tafsir works and mufassirun were checked on pages opened through a fetch tool that returns processed text; word-root counts in lesson 9.1 were checked by script against the repository's Qur'an text. One finding was rejected: the opened pages give the Cuypers title as the lesson has it. Two labs are now described as in preparation.",
+  "review_file": "reviews/QSP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/QSP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 56,
+   "medium": 61,
+   "low": 0
+  },
+  "total": 117,
+  "by_decision": {
+   "fixed": 116,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "QSP510-001",
+   "severity": "medium",
+   "location": "Specification pp. 3, 21–27, 50, 84",
+   "summary": "The claim that thematic writing is the commonest modern form is repeated without a defined corpus, time range, language or quantitative evidence; “fullest” and “largest” labels for Nuzhat, Tibyan and Nazm similarly lack a comparison.",
+   "decision": "fixed",
+   "reason": "Replaced 'commonest' claims with 'a prominent form' in course why and 1.1; removed 'fullest' and 'largest' labels for Nuzhat, Tibyan, Nazm and Izutsu.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-002",
+   "severity": "high",
+   "location": "Specification pp. 3–20; 12.3 pp. 343–349",
+   "summary": "The nominal 80 hours match 48 × 75 min + 12 × 60 min + 300 min dossier + 180 min final = 80 hours.",
+   "decision": "fixed",
+   "reason": "Course spec now states the 80-hour split, the workshop pieces as rehearsal or optional portfolio, a new term for the dossier, a size bound (about sixty occurrences) and a longer reading allowance. Partial: no separate reference exemplar beyond the composed models and the checked s-b-r list.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-003",
+   "severity": "high",
+   "location": "Specification pp. 15–17; all lessons",
+   "summary": "Most readings cite “any edition,” “page noted,” a chapter subject or a broad encyclopedia entry; models routinely omit the edition/page required of learners.",
+   "decision": "fixed",
+   "reason": "Partial: added locators or stable identifiers only where a page was opened (Bukhari numbers, Tabari Shakir report numbers, Itqan kinds 62, 66, 67, Nazm 18:349-350, Shawkani at 2:40); no edition-by-edition pinning, and the access note says to record pages from the copy used.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-004",
+   "severity": "medium",
+   "location": "Specification p. 16; 1.1, 1.2, 7.3 and 12.4",
+   "summary": "The repeated date 1977 is presented as first publication of al-Farmawi's Bidaya.",
+   "decision": "fixed",
+   "reason": "Partial: the second-edition detail could not be verified (the cited pages refused access), so every 'first published 1977' claim was removed in favour of 'printing of 1977', and the recall question was replaced.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-005",
+   "severity": "medium",
+   "location": "Specification pp. 16–17; 7.3–8.3 and 12.2–12.4",
+   "summary": "Farmawi, Mustafa Muslim and other modern theorists are secondary sources in the specification but primary in lessons when they are the direct object of study.",
+   "decision": "fixed",
+   "reason": "Course reading note and lessons explain primary versus secondary use of al-Farmawi; 1980 and 2009 Rahman editions are distinguished.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-006",
+   "severity": "high",
+   "location": "Specification pp. 15–19; 6–8, 12.2",
+   "summary": "The course assumes access to numerous copyrighted, library-only or purchase-only works, and gives no specific no-cost access path or fallback for required reading. “Library” is not universal access.",
+   "decision": "fixed",
+   "reason": "Partial: scope note says readings may be out of reach and how to complete practice without them; labs marked in preparation with free fallbacks (concordance, online Corpus). No new public links or excerpts were supplied.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-007",
+   "severity": "high",
+   "location": "Specification pp. 18–20; 12.3–12.4",
+   "summary": "Scope says no verse is typed but does not explicitly prohibit translation, partial rendering or close paraphrase, nor expressly state no qualification as mufassir.",
+   "decision": "fixed",
+   "reason": "Scope note, brief, rubric and 12.2 to 12.4 now forbid typing, translating or paraphrasing verses, require attribution and school labels, forbid own tafsir, grading and rulings, and state no qualification as commentator.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-008",
+   "severity": "medium",
+   "location": "1.1 pp. 22–26",
+   "summary": "The list of examples attaches [tabari] to several other commentaries, and [suyuti] (actually Jalalayn by two authors) to the classification of al-Sa'di.",
+   "decision": "fixed",
+   "reason": "Tag renamed jalalayn; al-Sa'di claim softened; examples replaced with real course works; q3 now has ten cases. Partial: no real modern comparative study could be verified, so the QSP410 studio is the separate-form example.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-009",
+   "severity": "medium",
+   "location": "1.2 pp. 29–34; 1.4, 9.1",
+   "summary": "A word, lemma and root are repeatedly treated as interchangeable units; a concordance is said to fix the evidence base regardless of the selected unit.",
+   "decision": "fixed",
+   "reason": "1.2 defines token, form, lemma, root and verse count and marks 49 as invented; 9.1 counts tokens and verses separately with a checked list.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-010",
+   "severity": "medium",
+   "location": "1.2 pp. 29–31; 2.1 p. 49",
+   "summary": "Selection is called the commonest criticism and lexical gathering the oldest without evidence establishing priority or frequency.",
+   "decision": "fixed",
+   "reason": "'Oldest' and 'commonest criticism' softened; 1.2 separates classical connections from the modern Ibn 'Ashur. Partial: no named critics added.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-011",
+   "severity": "high",
+   "location": "1.3 pp. 36–41",
+   "summary": "Ibn Taymiyya's source order is rendered as a rigid ladder; the Followers are described as a conditional fourth step without the distinction between their agreement and disagreement, and legitimate informed interpretation is underdeveloped. “Using a text for a new purpose is legitimate” is the museum's unqualified normative judgment.",
+   "decision": "fixed",
+   "reason": "Added Ibn Taymiyya's distinction on agreeing and differing Followers and on opinion with knowledge (checked on Wikisource); removed the museum-voice judgment on reuse; asks for the whole section.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-012",
+   "severity": "medium",
+   "location": "1.3 pp. 37–40",
+   "summary": "The statement that al-Farmawi explicitly calls the method a development rather than repetition and the claim about what modern authors usually omit lack locators.",
+   "decision": "fixed",
+   "reason": "Removed the unlocated Farmawi 'development' claim and the claim about what modern authors omit; 'lesson 4' is now 'module 4'.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-013",
+   "severity": "high",
+   "location": "1.4 pp. 43–48",
+   "summary": "The worked example is only a procedure with an unnamed root; q6 demands both totals but its model supplies neither, and assumes the discrepancy is caused by one excerpt and a wrong root.",
+   "decision": "fixed",
+   "reason": "Partial: 1.4 now has a complete five-token table for r-b-t from the Corpus and replaces the teacher with an independent reader; it is not reconciled with the printed concordance, which the lesson says.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-014",
+   "severity": "medium",
+   "location": "1.4 pp. 43–45; 9.1–9.2",
+   "summary": "The lab is asserted to support root/lemma/form search and a particular morphology.",
+   "decision": "fixed",
+   "reason": "The repository has no word explorer or comparison lab module, so both are now described as in preparation (the explorer matches written forms only); the Quranic Arabic Corpus is the named root tool.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-015",
+   "severity": "medium",
+   "location": "2.1 pp. 50–55",
+   "summary": "Five-work history merges title variants (especially Muqatil's Ashbah and Damghani's Wujuh/Islah), and alleges direct dependence of Yahya b.",
+   "decision": "fixed",
+   "reason": "Partial: asks for editor, edition and title checks, separates similar titles, and states that shared material does not prove copying; editors' dependence claim softened. No catalogue records added.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-016",
+   "severity": "medium",
+   "location": "2.1 pp. 50–54",
+   "summary": "The alternative definition and criticism of the genre are both assigned to al-Zarkashi without distinguishing what he reports, endorses or quotes from another author.",
+   "decision": "fixed",
+   "reason": "2.1 now asks whose definition al-Zarkashi records and who holds the objection; worked-example count placeholders replaced. Partial: no real matched entry supplied.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-017",
+   "severity": "high",
+   "location": "2.2 pp. 57–62",
+   "summary": "The lesson promises an actual entry, but gives no stated count, edition, full list or exact order; the source box claims first/second/third/fourth senses while saying exact order is not shown.",
+   "decision": "fixed",
+   "reason": "Source box replaced with an explicitly composed form with no counts or order; senses listed as a checklist to verify; worked row consistent with traced rules. Partial: no real entry transcribed from a fixed edition.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-018",
+   "severity": "high",
+   "location": "2.2 pp. 57–61; 2.4 pp. 71–75",
+   "summary": "English renderings or close glosses at 7:156, 1:6, 2:5, 13:7 and 20:50 appear in the prose, source box, matches and model responses.",
+   "decision": "fixed",
+   "reason": "Removed verse renderings and close glosses at 7:156, 1:6, 2:5, 13:7, 20:50 in 2.2 and 2.4.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-019",
+   "severity": "high",
+   "location": "2.2 pp. 58–61; 2.4 pp. 71–76",
+   "summary": "A worked row for 13:7 labels the report traced despite no named authority in the row, contrary to the preceding traced/not found/no authority categories.",
+   "decision": "fixed",
+   "reason": "Rows now separate agreement in sense from tracing a named transmission; chain is not authentication.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-020",
+   "severity": "high",
+   "location": "2.3 pp. 65–68",
+   "summary": "The course maps specific Ibn al-Jawzi categories to al-Raghib's four types itself, including a partial mapping of animal instinct and steadfastness, then marks these correct.",
+   "decision": "fixed",
+   "reason": "Crosswalk of senses onto al-Raghib's kinds is now labelled the learner's hypothesis in text, exercises and model.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-021",
+   "severity": "medium",
+   "location": "2.3 pp. 64–69",
+   "summary": "The account of al-Raghib's disputed theological affiliation relies only on [ei]; the third guidance category is narrowed to those accepting the first guidance and the first reduced to moral knowledge.",
+   "decision": "fixed",
+   "reason": "Affiliation claim cut to 'record who holds it'; third and first categories loosened; modern comparison called an analogy of method.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-022",
+   "severity": "high",
+   "location": "2.4 pp. 70–76",
+   "summary": "Al-Zamakhshari is used throughout as a principal comparator with no local Mu'tazili label, including recall and model answers.",
+   "decision": "fixed",
+   "reason": "al-Zamakhshari labelled Mu'tazili with al-Tabari read first; the unsupported Twelver-citation claim removed and report authentication kept apart.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-023",
+   "severity": "medium",
+   "location": "2.4 pp. 71–75",
+   "summary": "The root of the verb at 7:156 is posed as a possible choice, then the model claims the concordance places it under the other root.",
+   "decision": "fixed",
+   "reason": "Stated from the Corpus root dictionary (opened) that the verb at 7:156 belongs to h-w-d, not h-d-y, and separated morphology from the wujuh filing category.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-024",
+   "severity": "medium",
+   "location": "3.1 pp. 78–83",
+   "summary": "The Itqan is said to name earlier monographs and summarize their content in each chapter, and learners are asked to find a chapter for every table topic, including stories.",
+   "decision": "fixed",
+   "reason": "3.1 gives Itqan kinds 66 to 68 (checked), drops the claim that each chapter names and summarises monographs, and allows 'no separate chapter found'.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-025",
+   "severity": "medium",
+   "location": "3.1 pp. 79–83; 3.4 pp. 100–104",
+   "summary": "The course implies concept-based classical collections are largely absent and a modern study's purpose is synthesis rather than serving law/theology, while acknowledging theological and ethical exceptions.",
+   "decision": "fixed",
+   "reason": "Contrast now limited to the selected works with exceptions; 'largely absent' softened.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-026",
+   "severity": "high",
+   "location": "3.2 pp. 85–90; 3.4 p. 99",
+   "summary": "The model says Ibn al-Qayyim follows the order of the written copy; the actual chapter sequence after preliminaries starts with Qiyama (75), Shams (91), Fajr (89), Balad (90), Tin (95), Layl (92), etc., not ascending sura order.",
+   "decision": "fixed",
+   "reason": "Claim that he follows written order removed; the actual section order is stated from an online table of contents (opened) without guessing a rationale.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-027",
+   "severity": "high",
+   "location": "3.2 pp. 84–90",
+   "summary": "Opening lists oath objects in wording close to Qur'anic openings; worked example and q6 model render 89:1–2, without verse references in several places.",
+   "decision": "fixed",
+   "reason": "Oath openings, dawn example, invented al-Farra' attribution and renderings removed; invented items labelled.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-028",
+   "severity": "high",
+   "location": "3.3 pp. 91–97; 10.1, 10.4",
+   "summary": "Introduction, table and q5 reproduce short English renderings of 2:17, 13:17, 14:24, 24:35, 29:41, 62:5 and close paraphrase of 25:67; cards repeat them.",
+   "decision": "fixed",
+   "reason": "Parable renderings replaced by references in 3.3, 10.1 to 10.4, including tables, cards and exercises.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-029",
+   "severity": "high",
+   "location": "3.3 pp. 93–97; 10.3 pp. 287–293",
+   "summary": "Claims that almost every author cites six examples and that all three treat 2:17 and 14:24, only al-Suyuti includes latent parables and only al-Hakim includes hadith are unsupported by actual source pages.",
+   "decision": "fixed",
+   "reason": "Replaced 'cited by nearly every author' with a blank candidate matrix with status values and pages; al-Husayn b. al-Fadl named. Partial: the matrix is not filled.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-030",
+   "severity": "medium",
+   "location": "3.4 pp. 100–104",
+   "summary": "The formal oath inventory is said to be obtainable through a concordance, and a fictional study claims all oaths using particles.",
+   "decision": "fixed",
+   "reason": "3.4 requires a definition covering unmarked and implied oaths, manual reading and classical lists; concordance finds candidates only.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-031",
+   "severity": "high",
+   "location": "4.1 pp. 106–111",
+   "summary": "Examples and assessments reproduce English verse wording or close renderings of 1:7, 4:69, 2:37, 5:1, 5:3, 6:145, 2:228, 65:4 and 33:49; q2 completes wording.",
+   "decision": "fixed",
+   "reason": "Examples are reference and kind only, attributed to a named commentator, with legal positions not stated; exercises rewritten.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-032",
+   "severity": "medium",
+   "location": "4.1 pp. 106–110",
+   "summary": "Khass is defined as an expression that excludes members, confusing a specific expression with the act of specification; the fourth relation (brief/detailed narrative) is illustrated by a legal exception, not a narrative.",
+   "decision": "fixed",
+   "reason": "Khass redefined with takhsis; the legal exception no longer illustrates narrative; near and distant are descriptive only. Partial: no real narrative pairing supplied, the learner is told to find one.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-033",
+   "severity": "medium",
+   "location": "4.2 pp. 113–118",
+   "summary": "The lesson asks for Shinqiti's exact treatment of readings but never states the rule, and q6 asks four verse examples while model supplies placeholders. “Two books in one” is a metaphor but may obscure overlap of explanatory and legal argument.",
+   "decision": "fixed",
+   "reason": "Added his readings rule as reported by a study opened on tafsir.net and his endpoint; q6 model labelled shortened with no placeholders; two-books metaphor softened. Partial: preface page locators and verse examples not supplied.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-034",
+   "severity": "high",
+   "location": "4.3 pp. 120–125",
+   "summary": "Table has no note column despite later requiring one for chains, no row for unsearched earlier commentaries, and a single page field for three sources. “No” can be confused with not checked; a later selection of fifteen risks replacing a complete map.",
+   "decision": "fixed",
+   "reason": "Table now has per-commentator status, edition and page, chain and note columns, unique links, complete map apart from sample; classmates and copying verse phrases removed.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-035",
+   "severity": "high",
+   "location": "4.3 pp. 121–125; 4.4 pp. 127–132",
+   "summary": "Similarity to an earlier commentator is described as inherited and lack of matches as possibly the later author's own.",
+   "decision": "fixed",
+   "reason": "Inheritance and originality inferences removed; stated source and observed reception are separate axes with 'unknown'; sample must be named.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-036",
+   "severity": "high",
+   "location": "4.4 pp. 127–132",
+   "summary": "The Prophetic cross-reference 6:82/31:13 is rendered in English in teaching and repeated assessment; the citation says merely book of faith and commentary.",
+   "decision": "fixed",
+   "reason": "Renderings removed; report identified as Ibn Mas'ud's, Bukhari 4776 (checked on a hadith site), other versions kept separate. Partial: no other version number cited.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-037",
+   "severity": "medium",
+   "location": "5.1 pp. 134–139",
+   "summary": "The list purporting to reproduce the works named by al-Suyuti in Itqan includes al-Biqa'i and Suyuti's Tanasuq al-durar, without exact text.",
+   "decision": "fixed",
+   "reason": "Itqan list checked online: Asrar al-tanzil and Tanasuq al-durar named, the openings-and-closings work removed; asks to verify titles.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-038",
+   "severity": "high",
+   "location": "5.2 pp. 141–146",
+   "summary": "The central rule is correctly credited to al-Mashaddali, but his fuller name is Abu al-Fadl Muhammad b.",
+   "decision": "fixed",
+   "reason": "Full name of al-Mashaddali and al-Biqa'i's own sura 34, tenth-year observation added from the preface (opened). Partial: critics and Saleh pages not named.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-039",
+   "severity": "high",
+   "location": "5.3 pp. 148–153",
+   "summary": "Examples of adjacent suras must distinguish the author's explanation from the course's description; teaching the links through short renderings of opening/closing verse clauses risks violating the reference-only rule.",
+   "decision": "fixed",
+   "reason": "Renderings removed from the adjacent-sura examples; links given by reference with named authors.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-040",
+   "severity": "high",
+   "location": "5.4 pp. 155–160",
+   "summary": "The reply attributed to Wali al-Din al-Mallawi is said to be reported by al-Zarkashi.",
+   "decision": "fixed",
+   "reason": "al-Mallawi reply is now quoted from the Itqan (checked); Shawkani fixed at 2:40; verse order and sura order kept apart, no conclusion on critics' views they do not state.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-041",
+   "severity": "medium",
+   "location": "6.1 pp. 162–167",
+   "summary": "The scale of weak/middle/strong unity claims is a course-created framework, but it risks collapsing al-Shatibi's contextual principle, Ibn 'Ashur's aims and Biqa'i's purposes into a single continuum.",
+   "decision": "fixed",
+   "reason": "Scale labelled a course teaching tool in text, quiz and cards; Shaltut's extent hedged to his title.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-042",
+   "severity": "high",
+   "location": "6.2 pp. 169–174",
+   "summary": "Draz's second aim is said to run 40–162, the third begins around 163 or 178; the table leaves 163–177 unassigned under one alternative.",
+   "decision": "fixed",
+   "reason": "Table now covers 2:1 to 2:286 using ranges from a published summary (opened), with 26 to 39 flagged as unassigned there. Partial: not checked against Draz's own text.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-043",
+   "severity": "medium",
+   "location": "6.3 pp. 176–181",
+   "summary": "Farahi's theory is summarized as order/proportion/unity and pairs/groups are credited as Islahi's additions; these historical distinctions and the criticism attributed to Mir need specific pages.",
+   "decision": "fixed",
+   "reason": "'Went further than any classical author' softened; pairs and groups presented through Mir with antecedents to be checked; Mir criticism not extended. Partial: no Mir pages.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-044",
+   "severity": "medium",
+   "location": "6.4 pp. 183–188",
+   "summary": "The lesson names Cuypers's work on sura 5 and asks for comparison of two published divisions of sura 2 using Robinson and Draz; no complete published boundaries or page numbers are supplied.",
+   "decision": "fixed",
+   "reason": "Partial: Robinson's ranges are not printed because unverified; learner records them with pages; modern academic analysis distinguished from Sunni tafsir; invented findings labelled.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-045",
+   "severity": "medium",
+   "location": "7.1 pp. 189–195; specification p. 11",
+   "summary": "Bint al-Shati's four rules are paraphrased as a numbered formulation and the classical maxim about generality is flattened into a claim about causes.",
+   "decision": "fixed",
+   "reason": "Rules labelled the course's summary; maxim stated with scope and limits; al-Khuli labelled modern literary reform. Partial: no page or named usul discussion added.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-046",
+   "severity": "high",
+   "location": "7.2 pp. 196–202",
+   "summary": "The exercise asks learners to independently derive a word's sense before reading Bint al-Shati' and compare the outcome; the lesson promises no new tafsir.",
+   "decision": "fixed",
+   "reason": "Independent derivation of a word's sense replaced by inventory and comparison of named readings; course practice string and module texts changed; grading only as cited.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-047",
+   "severity": "high",
+   "location": "7.3 pp. 203–209; 7.4 pp. 211–216",
+   "summary": "The 1977 work is used as the central modern method without accounting for Ahmad al-Sayyid al-Kumi's earlier role; the contrast says al-Farmawi starts only from the text, while 3.4's own paraphrase says a subject from life or the Qur'an.",
+   "decision": "fixed",
+   "reason": "Added al-Kumi's role from Mustafa Muslim's statement (opened), softened the inside/outside contrast and labelled steps as a course summary. Partial: title pages and exact step wording not verified.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-048",
+   "severity": "medium",
+   "location": "7.4 pp. 210–216",
+   "summary": "Al-Sadr is correctly labelled Twelver, but lecture dates “1979 and 1980,” publication from recordings, exact title and the modernized stage sequence are not tied to a particular edition or lecture.",
+   "decision": "fixed",
+   "reason": "Dates hedged as usually given, lecture details to be recorded, table and order exercise labelled the course's reconstruction, Twelver label kept.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-049",
+   "severity": "medium",
+   "location": "8.1 pp. 217–223; 1.2 pp. 29–34",
+   "summary": "Izutsu is presented as a model of complete term study, though 8.2 explicitly says he selects representative verses and does not list every occurrence.",
+   "decision": "fixed",
+   "reason": "8.1 calls it a selective comparative semantic-field method, not exhaustive; basic meaning is an assumption of his model.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-050",
+   "severity": "high",
+   "location": "8.2 pp. 224–230",
+   "summary": "Field of kufr table assigns opposition/nearness/conduct relations to Izutsu without actual pages, while verses 14:7, 27:40, 76:3, 2:34 are offered as likely evidence rather than verified citations.",
+   "decision": "fixed",
+   "reason": "Candidate verses and field relations marked as to-be-checked hypotheses; objective and practice now ask whether evidence is enough, allowing yes.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-051",
+   "severity": "medium",
+   "location": "8.3 pp. 232–237",
+   "summary": "The second edition's preface is said to note changes Rahman made.",
+   "decision": "fixed",
+   "reason": "2009 Chicago edition with Ebrahim Moosa foreword distinguished from 1980; full second appendix title (publisher page opened).",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-052",
+   "severity": "medium",
+   "location": "8.3 pp. 233–237",
+   "summary": "The lesson requires two published criticisms of Major Themes.",
+   "decision": "fixed",
+   "reason": "Partial: criticisms are prompts, not attributed; reviews separated from double-movement critiques and modernist label required; no named reviews supplied.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-053",
+   "severity": "high",
+   "location": "8.4 pp. 239–244",
+   "summary": "If no treatment exists, learners are instructed to apply Bint al-Shati's rules themselves and describe the word's semantic field themselves in Izutsu's terms.",
+   "decision": "fixed",
+   "reason": "Removed the instruction to apply al-Shati''s rules or build a field oneself; only published treatments plus an inventory.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-054",
+   "severity": "high",
+   "location": "9.1 pp. 246–251",
+   "summary": "Worked example says five rows but uses five verse references including two root tokens in 3:200: six rows.",
+   "decision": "fixed",
+   "reason": "Six rows for five verses, plus a full list of the 103 Corpus tokens in 93 verses, each checked against the frozen Tanzil text.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-055",
+   "severity": "high",
+   "location": "9.1 pp. 246–250; 9.3 pp. 261–265",
+   "summary": "Translations of specific verb forms at 3:200, 19:65, 20:132, 14:5, 31:31 and 2:175 are supplied, with cloze and matching questions. 9.3 gives near-renderings of 2:45, 2:153 and the imperatives of 3:200.",
+   "decision": "fixed",
+   "reason": "Form translations removed from 9.1 and 9.3; grammatical features by reference.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-056",
+   "severity": "medium",
+   "location": "9.2 pp. 253–258",
+   "summary": "The lesson says a sura's place tells when it began and broad labels are usually reliable without a basis for all cases.",
+   "decision": "fixed",
+   "reason": "Labels are traditional proposals about a sura, with disputed/unknown states and edition to be recorded.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-057",
+   "severity": "high",
+   "location": "9.3 pp. 259–265",
+   "summary": "The groupings by calamity, obedience, opposition and other are keyed before demonstrating named source evidence.",
+   "decision": "fixed",
+   "reason": "Unsourced pre-assigned groups replaced by two sourced frameworks; verses assigned only with a named source, else unassigned.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-058",
+   "severity": "high",
+   "location": "9.4 pp. 266–272; 12.3",
+   "summary": "The report on patience is said to become part of a combined dossier with the parables and sura 49, although final specification requires a different term and comparison with one modern study.",
+   "decision": "fixed",
+   "reason": "Report is a rehearsal; final dossier is a different term; classmate and tutor replaced by self-audit. Partial: no completed cited sample beyond labelled invented models.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-059",
+   "severity": "high",
+   "location": "10.1 pp. 274–279",
+   "summary": "Search strategy explicitly samples suras for likenesses without m-th-l; cannot support a complete inventory of all parables.",
+   "decision": "fixed",
+   "reason": "Bounded candidate universe and sampling limit stated; renderings removed; inclusion rule distinguished from interpretation.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-060",
+   "severity": "high",
+   "location": "10.2 pp. 280–286",
+   "summary": "The lesson renders 14:24–26 closely in English and gives unnamed commentators' links of Ibn 'Umar's tree report to 14:24. Some versions do not explicitly cite that verse.",
+   "decision": "fixed",
+   "reason": "Bukhari 61 cited (checked) as naming no verse; commentator linking it must be recorded with page; renderings removed. Partial: no commentator passage supplied.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-061",
+   "severity": "high",
+   "location": "10.2 pp. 281–286",
+   "summary": "The model asks for published gradings yet supplies “states their grading,” “[as stated]” and a presence/absence placeholder.",
+   "decision": "fixed",
+   "reason": "Placeholders replaced by 'not yet checked'; omission is not weakness and inclusion is the compiler's judgment only; maxim attributed with limits. Partial: no real route-specific gradings supplied.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-062",
+   "severity": "medium",
+   "location": "10.3 pp. 288–293",
+   "summary": "The course requires comparing two published studies, but uses a monograph chapter and a handbook chapter, not necessarily two modern thematic studies, and expects causes of omissions to be inferred.",
+   "decision": "fixed",
+   "reason": "Lesson states it compares two classical treatments, modern one optional; stated reason separated from inference. Partial: no filled reference matrix or locators.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-063",
+   "severity": "high",
+   "location": "10.4 pp. 295–300",
+   "summary": "The worked case renders imagery of 2:17–20, and the draft grouping list includes near-renderings of 10:24, 18:45, 57:20, 14:24–26 and other examples, assigning thematic categories to verses without specific exegetes at each row.",
+   "decision": "fixed",
+   "reason": "Verse imagery and pre-assigned grouping list removed; rows need a named commentator, with disagreement and unknown states.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-064",
+   "severity": "high",
+   "location": "11.1 pp. 302–307",
+   "summary": "The main source's purpose of sura 49 is described through unnamed “commentators who summarise” and reduced to manners toward the Prophet and believers; his explicit opening connects outward conduct to inward faith and emphasizes reverence for the Prophet.",
+   "decision": "fixed",
+   "reason": "al-Biqa'i's opening summarised from the page opened (Nazm 18:349-350), including outward conduct and inward faith; Masa'id to be checked separately.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-065",
+   "severity": "high",
+   "location": "11.1 pp. 302–307; 11.2–11.4",
+   "summary": "The course's “plain outline” of sura 49 is constructed before commentators are read and uses close clause summaries for verses 6–13, repeated in exercises.",
+   "decision": "fixed",
+   "reason": "Plain outline replaced by a broad topic index labelled as the course's own; close summaries removed.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-066",
+   "severity": "high",
+   "location": "11.2 pp. 309–314",
+   "summary": "The lesson promises Ibn 'Ashur's list of aims, chronology and occasions but asks the learner to retrieve the details; the comparison is decided in advance as one versus many.",
+   "decision": "fixed",
+   "reason": "Partial: six aims given as a secondary summary reports them, Bukhari 4845 and the Dahhak report separated; no Tunis volume/page or numbered Arabic list.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-067",
+   "severity": "high",
+   "location": "11.3 pp. 316–321",
+   "summary": "The table of three divisions assumes each commentator explicitly divides into sections.",
+   "decision": "fixed",
+   "reason": "Separate per-author fields, stated/editorial/reconstructed distinction, verse 1 excluded, zero-break case; presumed breaks removed.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-068",
+   "severity": "medium",
+   "location": "11.4 pp. 323–328",
+   "summary": "The lesson says al-Biqa'i explains every transition and offers example claims about al-Razi's links and al-Tabari's omissions without complete citations.",
+   "decision": "fixed",
+   "reason": "Partial: lab marked in preparation, manual grid with span and not-checked states, invented summaries removed; the 49:6, 11, 14 cells are not filled with real citations.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-069",
+   "severity": "medium",
+   "location": "12.1 pp. 330–335; 12.2 pp. 337–342",
+   "summary": "The five faults and ten-point checklist lack an explicit check for no verse renderings, no new tafsir, no fatwa and clear school labels; the same checklist is applied to learners as to published scholars.",
+   "decision": "fixed",
+   "reason": "12.1 and 12.2 separate method faults from the course's own writing rules and do not penalise outside works for quoting.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-070",
+   "severity": "medium",
+   "location": "12.2 pp. 337–342",
+   "summary": "A root-only search is marked “partly met” for not searching synonyms even when a term study is deliberately root-bounded.",
+   "decision": "fixed",
+   "reason": "Checklist branches by study type and adds no-defect-found and not-checked.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-071",
+   "severity": "high",
+   "location": "12.3 pp. 344–349",
+   "summary": "The four-part dossier asks for at least two commentators and optional workshop findings; specification requires three of different currents on four verses and comparison against one modern study.",
+   "decision": "fixed",
+   "reason": "12.3 aligned with the brief: new term, two lexicons, four key verses, three commentators, modern study, word count, no verse wording in quotations.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-072",
+   "severity": "medium",
+   "location": "12.3 pp. 345–349",
+   "summary": "A citation al-Tabari ed. al-Turki 1:614 is offered as a format example without identifying the verse or claim; models use placeholders and refer to an unknown text.",
+   "decision": "fixed",
+   "reason": "Partial: the unexplained al-Turki locator removed; a labelled composed citation form replaces it; no real verified worked citation.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-073",
+   "severity": "high",
+   "location": "12.4 pp. 351–356",
+   "summary": "The review declares the course typed no verse text, offered no own interpretation and cited occasion reports with published gradings.",
+   "decision": "fixed",
+   "reason": "12.4 now states what the course asks and checks, not that it was achieved, and states no degree, licence, ijaza or qualification.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-001",
+   "severity": "medium",
+   "location": "3.3 pp. 92–97; 10.3 p. 288",
+   "summary": "The report about proverbial expressions is repeatedly attributed only to al-Mawardi and an anonymous scholar in 3.3, although 10.3 identifies al-Husayn b. al-Fadl.",
+   "decision": "fixed",
+   "reason": "Chain al-Mawardi, Ibrahim b. Mudarib, his father, al-Husayn b. al-Fadl checked in an online Itqan and added in 3.3 and 10.3.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-002",
+   "severity": "medium",
+   "location": "3.3 pp. 93–95, c2 and comparison table",
+   "summary": "The explicit/latent classification is treated as exhaustive for all three authors, despite the lesson itself saying mathal can mean a description and the authors use different definitions.",
+   "decision": "fixed",
+   "reason": "Matrix records treated, cited, other purpose, absent, not checked and the author's own category.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-003",
+   "severity": "medium",
+   "location": "3.4 pp. 102–103, worked example and q6 model",
+   "summary": "The invented modern oath study is not given a bibliography or statement about citing Ibn al-Qayyim, but the worked answer concludes it does not cite al-Tibyan.",
+   "decision": "fixed",
+   "reason": "Cases A and B are now distinct composed cases with stated bibliography evidence.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-004",
+   "severity": "high",
+   "location": "4.1 pp. 106, 109–110, worked example",
+   "summary": "The cross-reference 2:37 to 7:23 is presented as the explanation of Ibn Kathir and others without distinguishing the early authorities he reports from his own assessment or whether he treats other explanations.",
+   "decision": "fixed",
+   "reason": "4.1 separates reported authority from the author's preference and states no link is the only one.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-005",
+   "severity": "high",
+   "location": "4.2 pp. 114, 116–118, c2, q3 and cards",
+   "summary": "The explanation-by-reading category is taught as using a canonical reading, without distinguishing al-Shinqiti's stated restriction to the seven readings as a basis of explanation from his statement that the additional three are not anomalous.",
+   "decision": "fixed",
+   "reason": "Seven-readings basis, anomalous support and the three readings stated from the study opened; coding, cards and exercise updated.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-006",
+   "severity": "medium",
+   "location": "4.3 pp. 120–125, sample row and models",
+   "summary": "The coding sheet in 4.2 uses S1–Sn for distinct causes of mujmal, but the worked row uses undifferentiated S and q3 teaches that as the label.",
+   "decision": "fixed",
+   "reason": "Sub-codes roll up into S, one primary code per link, roll-up example added.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-007",
+   "severity": "medium",
+   "location": "4.3 p. 122, What the map shows",
+   "summary": "A comparison of results with classmates is suggested as a means of establishing patterns across passages.",
+   "decision": "fixed",
+   "reason": "Classmate comparison replaced by an optional second passage with a sample limit.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-008",
+   "severity": "high",
+   "location": "4.4 pp. 127–132, transmitted links and agreement",
+   "summary": "Prophetic reports, Companion reports and Follower reports are grouped under transmitted, with no separate provenance field in the answer classification.",
+   "decision": "fixed",
+   "reason": "Report levels (marfu', mawquf, maqtu'), assessments and dependence recorded; exercises and cards changed.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-009",
+   "severity": "medium",
+   "location": "5.1 pp. 135–139, commentators and models",
+   "summary": "The course says named commentators often supply the earliest link, and the science was widely practised before it was written up, but the list includes Ibn 'Ashur and other later authors, whose presence cannot establish early priority.",
+   "decision": "fixed",
+   "reason": "Commentators are witnesses, not earliest; Ibn 'Ashur noted as modern.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-010",
+   "severity": "medium",
+   "location": "5.2 pp. 141–142, sura names",
+   "summary": "The statement that on most accounts sura names were not all fixed in the earliest period is a majority claim with no named authority or precise meaning of fixed.",
+   "decision": "fixed",
+   "reason": "Name-dating majority claim removed; al-Biqa'i on sura 2 checked and attributed.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-011",
+   "severity": "high",
+   "location": "5.3 pp. 148–153, second worked connection",
+   "summary": "The report attributed to Ubayy about suras 105 and 106 is made to establish that early codices differed in both boundary and order.",
+   "decision": "fixed",
+   "reason": "al-Zamakhshari's words on Ubayy's codex checked; absent separator kept apart from order evidence; al-Baghawi noted.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-012",
+   "severity": "medium",
+   "location": "5.3 pp. 147–153; 8.4 pp. 238–244",
+   "summary": "Al-Kashshaf is used in the adjacent-sura example and then as the only prescribed check of two modern lexical claims in 8.4, without local identification of al-Zamakhshari's Mu'tazili theology.",
+   "decision": "fixed",
+   "reason": "al-Zamakhshari labelled Mu'tazili in 5.3, 7.2 and 8.4, with a Sunni commentary first in 8.4.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-013",
+   "severity": "medium",
+   "location": "5.4 pp. 155–160, opposition and replies",
+   "summary": "Al-Shawkani is identified only as Yemeni, although his background in Zaydi scholarship and later independent approach are relevant when contrasting scholarly traditions.",
+   "decision": "fixed",
+   "reason": "Zaydi upbringing and later stance stated from a page opened, not as representative of any group.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-014",
+   "severity": "medium",
+   "location": "6.1 pp. 162–167, comparison of authors",
+   "summary": "The lesson orders three degrees of unity as an exercise with one correct sequence, although the distinction is constructed by the course rather than a historical classification that all authors accepted.",
+   "decision": "fixed",
+   "reason": "Ordering exercise and cards labelled a course scale that authors may combine.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-015",
+   "severity": "medium",
+   "location": "6.2 pp. 168–174, transition evidence and translation exercise",
+   "summary": "The learner is asked to translate Draz's image from Arabic and to record his exact wording for aims.",
+   "decision": "fixed",
+   "reason": "Translate and copy only Draz's own prose, with references in place of verse words.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-016",
+   "severity": "medium",
+   "location": "6.3 pp. 175–181, Arabic and Urdu readings",
+   "summary": "The module expects direct comparison of Dala'il and an Urdu commentary while using Mir's English account.",
+   "decision": "fixed",
+   "reason": "Mir-mediated route is sufficient; Urdu and Arabic reading optional.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-017",
+   "severity": "medium",
+   "location": "6.4 p. 182, [cuypers]; p. 185, editions",
+   "summary": "The English title is given as The Banquet: A Reading of the Fifth Sura of the Qur'an and omits its translator, although the lesson expressly asks learners to identify translated editions.",
+   "decision": "rejected",
+   "reason": "The title 'A Reading of the Fifth Sura' matches the publisher-listing and encyclopedia pages opened; the proposed 'A New Reading' title and the translator's name could not be confirmed on a page opened (both refused), so no translator was added. Edition note says to record the translator.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-018",
+   "severity": "medium",
+   "location": "7.1 p. 189, introduction and pre2",
+   "summary": "The introduction calls the Cairo literary programme the first and most influential statement of thematic method, without defining the scope of first or demonstrating comparative influence.",
+   "decision": "fixed",
+   "reason": "'First and most influential' and 'every commentary' claims softened.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-019",
+   "severity": "medium",
+   "location": "7.1 pp. 189–190; 8.4 p. 238, [bayani]",
+   "summary": "The second volume is dated 1969 uniformly.",
+   "decision": "fixed",
+   "reason": "Volume 2 dated only to the late 1960s with the printing to be recorded.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-020",
+   "severity": "medium",
+   "location": "7.2 pp. 197–202, c2 and worked example",
+   "summary": "The method is repeatedly described as exhaustive for each significant word, yet the learner is asked to compare counts of exact forms and roots without being told how to handle her selection of an expression, contextual usage, or a derived form.",
+   "decision": "fixed",
+   "reason": "Compare like units, record selective gathering, token positions. Partial: no source-derived matched case supplied.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-021",
+   "severity": "high",
+   "location": "7.4 p. 211, dialogue with text",
+   "summary": "The saying attributed to 'Ali in Nahj al-balagha is invoked as the basis of al-Sadr's dialogue method.",
+   "decision": "fixed",
+   "reason": "Sermon 158 (page opened), al-Sharif al-Radi as compiler and Sunni rejection of attribution (Wikipedia, opened); no new grading.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-022",
+   "severity": "medium",
+   "location": "8.1 p. 220, placing Izutsu",
+   "summary": "The lesson calls Izutsu the first author in the course whose method comes from modern linguistics, but 6.4 already introduces El-Awa's relevance-theory approach and other modern linguistic/structural analyses.",
+   "decision": "fixed",
+   "reason": "Izutsu is the sustained semantic-field case in this module, not the first linguistics-based author.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-023",
+   "severity": "medium",
+   "location": "8.1 pp. 218–223, conceptual vocabulary",
+   "summary": "Basic and relational meaning are taught as if basic meaning were an invariant lexical core applicable to every use, with no distinction between Izutsu's analytic model and independently established historical semantics.",
+   "decision": "fixed",
+   "reason": "Basic meaning labelled his analytic distinction with a non-scriptural illustration.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-024",
+   "severity": "medium",
+   "location": "8.2 pp. 225–226, evidence checks",
+   "summary": "The exercise asks the learner to determine directly whether uncited occurrences fit Izutsu's interpretation and whether the root retains an earlier meaning.",
+   "decision": "fixed",
+   "reason": "Uncited occurrences are judged by named commentators or marked not checked.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-025",
+   "severity": "medium",
+   "location": "8.3 pp. 232–237, selection and review tasks",
+   "summary": "The lesson requires finding two relevant omitted verses even if the chosen section does not claim exhaustiveness and no omissions can be supported from a named commentator.",
+   "decision": "fixed",
+   "reason": "Section and inclusion rule stated first; zero omissions allowed; course practice string changed.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-026",
+   "severity": "medium",
+   "location": "8.4 p. 241, Read the source table",
+   "summary": "The source table declares four columns (Row and three methods), then provides a separate row label plus four cells including an extra explanatory description.",
+   "decision": "fixed",
+   "reason": "The columns and cells match by the renderer and the lesson check (label column has no header); the first header was renamed from 'Row' to 'What it records' for clarity.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-027",
+   "severity": "medium",
+   "location": "8.4 pp. 239–244, Notices and Misses",
+   "summary": "The lesson says wujuh entries do not usually give a root sense, and proposes that absence as a standard comparison cell.",
+   "decision": "fixed",
+   "reason": "Wujuh root-sense absence is no longer predetermined.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-028",
+   "severity": "medium",
+   "location": "9.1 pp. 247–251, inventory fields",
+   "summary": "The addressee and context fields ask learners to identify recipients themselves and use a description as evidence for later grouping.",
+   "decision": "fixed",
+   "reason": "Grammatical address separated from named historical recipient, which needs a source.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-029",
+   "severity": "high",
+   "location": "9.3 pp. 260–265, grouping table",
+   "summary": "The calamity group includes the full range 2:155–157 as example occurrences of the root.",
+   "decision": "fixed",
+   "reason": "2:155 as token, 2:155 to 157 as context.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-030",
+   "severity": "high",
+   "location": "9.4 p. 268, Disputed and uncertain",
+   "summary": "The example about the third imperative of 3:200 is ambiguous in a report focused on s-b-r.",
+   "decision": "fixed",
+   "reason": "Third imperative identified as root r-b-t and moved to context; form III explanation from Ibn 'Ashur (page opened).",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-031",
+   "severity": "medium",
+   "location": "9.4 p. 267, classical precedent",
+   "summary": "The difference between the traditional approximate ninety mentions and the modern root-token count is explained by saying Ahmad or Ibn al-Qayyim counts mentions of patience, not every form.",
+   "decision": "fixed",
+   "reason": "Earlier figure and modern count reported separately; counting unit not established.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-032",
+   "severity": "high",
+   "location": "10.1 p. 275, candidate examples",
+   "summary": "The candidate list includes a close rendering of the agricultural image at 2:261. This is a different verse and occurrence from the parable examples specifically enumerated in Round 1-028 and 059. Similar wording can leak into candidate and feedback cells.",
+   "decision": "fixed",
+   "reason": "2:261 rendering removed.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-033",
+   "severity": "high",
+   "location": "10.2 p. 281, Verse 1: 2:26",
+   "summary": "The lesson merges the reports attributed to Ibn 'Abbas and Qatada into a single account about objections to animal parables.",
+   "decision": "fixed",
+   "reason": "Three report groups with different referents and al-Tabari's preference given from the text opened; not a grading.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-034",
+   "severity": "high",
+   "location": "10.2 pp. 281–286, Verse 1 and exercises",
+   "summary": "The opening explanation of 2:26 is a close English rendering of the verse, including its contrast between audiences.",
+   "decision": "fixed",
+   "reason": "Rendering of 2:26 removed from text, exercise and model.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-035",
+   "severity": "medium",
+   "location": "10.3 pp. 288–293, reconstruction table",
+   "summary": "The task asks for every verse treated as a parable, but the comparison of depth distinguishes a long treatment and a passing reference without a clear rule for secondary verses used to explain a parable.",
+   "decision": "fixed",
+   "reason": "Focal, supporting, merely cited and ambiguous roles; passages and verses counted separately.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-036",
+   "severity": "high",
+   "location": "10.4 pp. 297–300, worked case and review card",
+   "summary": "The worked example and review card render the descriptions in 24:36–40, including the imagery at 24:39–40. Round 1 named other examples, notably 2:17–20, 10:24, 18:45, 57:20 and 14:24–26, but did not identify these neighboring verses' rendering in the worked case and card.",
+   "decision": "fixed",
+   "reason": "24:36 to 40 renderings removed from the worked case and card.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-037",
+   "severity": "medium",
+   "location": "11.1 p. 303, transitions and c2",
+   "summary": "The second transition is described as from mockery and backbiting at verse 12 to verse 13, although the former theme also belongs to verse 11. The exercise trains learners to map verse-to-verse transitions while silently relying on a larger passage boundary.",
+   "decision": "fixed",
+   "reason": "Unit 49:11 to 12 distinguished from the local 49:12 to 13 transition.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-038",
+   "severity": "high",
+   "location": "11.2 pp. 308–314, occasion of opening",
+   "summary": "The lesson vaguely groups the delegation's conduct and the disagreement of two Companions as reports attached to the opening verses, without identifying the strongest readily traceable report or its particular verse.",
+   "decision": "fixed",
+   "reason": "Bukhari 4845 (checked) for 49:2 with Abu Bakr and 'Umar; 49:4 reports kept apart; Ibn 'Ashur's 49:1 citation noted.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-039",
+   "severity": "medium",
+   "location": "11.3 pp. 317–321, grid and q3",
+   "summary": "A single fourth criterion column serves three authors even when the whole purpose of the exercise is to distinguish their different reasons for the same or different breaks.",
+   "decision": "fixed",
+   "reason": "One row per author and boundary with criterion, stated or inferred, and page; unclear and not-checked states.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-040",
+   "severity": "medium",
+   "location": "11.4 pp. 323–328, comparison grid",
+   "summary": "The lesson treats an author's silence about a transition as comparable with a positive link.",
+   "decision": "fixed",
+   "reason": "Both sides of each transition, span consulted, unavailable distinguished from no link found.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-041",
+   "severity": "high",
+   "location": "12.1 p. 333, worked example",
+   "summary": "The invented labor-equality claim is rejected by asserting what 49:13 concerns and that its commentators do not use the proposed category, without naming any exegete or source.",
+   "decision": "fixed",
+   "reason": "Worked example now uses al-Tabari and Ibn 'Ashur on 49:13 (pages opened) and tests support only.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-042",
+   "severity": "medium",
+   "location": "12.2 p. 341, q6 model",
+   "summary": "The fictional gratitude article model claims one citation of al-Tabari at 14:7 is accurate but partial, then advises relying on the article's commentators' readings generally.",
+   "decision": "fixed",
+   "reason": "Reliance narrowed to verified claims; unnamed second reading stated generically in an invented study.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-043",
+   "severity": "high",
+   "location": "12.3 pp. 344–349, inventory and revision",
+   "summary": "The dossier switches from every occurrence (token) in 9.1 to every verse with the root in 12.3, requiring every verse to appear in a group.",
+   "decision": "fixed",
+   "reason": "Token ID is the key, multiple sourced senses allowed, tokens and verses reported separately.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  },
+  {
+   "id": "QSP510-R2-044",
+   "severity": "high",
+   "location": "12.4 pp. 354–356, worked example and q6 model",
+   "summary": "The model asserts that Ibn 'Ashur explains 3:200 by two other verses and that al-Tabari explains it by reports, without identifying either reference, the explained token or the cited passage.",
+   "decision": "fixed",
+   "reason": "Unverified 3:200 cross-reference claim removed (Ibn 'Ashur's page on 3:200 cites no other verse); comparison stated complete only for the sample.",
+   "commit": "81c3d20457ec3a0d36b94776f3df33424db33a6c"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "02-01",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "08-02",
+   "08-04",
+   "09-01",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

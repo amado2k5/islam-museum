@@ -1,0 +1,1454 @@
+{
+ "course": "CSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 456,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T19:58:54Z",
+  "chat_ended": "2026-12-12T20:15:27Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (98 findings): ChatGPT extracted the whole 456-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (57 findings, ids CSP511-R2-*): a deeper pass at our request; ChatGPT states it read some lessons from 3.3 to 4.2 more fully and the remaining 35 lessons selectively. Model not shown in the interface. Every new or changed specific fact was confirmed by Claude on an opened page; where a deed, law article, coin, poem or page could not be confirmed, the claim was softened or removed and the finding marked partial.",
+  "review_file": "reviews/CSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/CSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 59,
+   "medium": 94,
+   "low": 2
+  },
+  "total": 155,
+  "by_decision": {
+   "fixed": 155,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "CSP511-001",
+   "severity": "high",
+   "location": "Specification pp. 3–21",
+   "summary": "The scheduled components total exactly 80 hours (48×70 + 12×80 + 300 + 180 = 4,800 minutes).",
+   "decision": "fixed",
+   "reason": "Partial: the 80 hours stay a nominal total; the authentic brief now says the 300 minutes are a nominal estimate and not a time limit, since finding, obtaining and reading sources may take longer. No preassembled source packet or staged estimates were added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-002",
+   "severity": "high",
+   "location": "Specification O7; 2.2, 2.3, 4.2, 5.2",
+   "summary": "The outcome promises reading Arabic documentary clauses and actual notices.",
+   "decision": "fixed",
+   "reason": "Partial: O7 now promises recognising the standard formulae of deeds and court entries with a glossary and in translation, not reading Arabic clauses, and the module 2, 4 and 5 primary-source lines say the lessons give notices in substance and practise on constructed deeds and entries, with no real clause or entry reproduced. No Arabic excerpts from editions were added (none verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-003",
+   "severity": "medium",
+   "location": "Specification readings r8",
+   "summary": "Little's catalogue is labelled primary, although the catalogue is a modern finding aid for primary documents.",
+   "decision": "fixed",
+   "reason": "The r8 note now describes Little's catalogue as a modern finding aid listed for the documents it describes, with the documents themselves as the primary sources, cited by catalogue number; the reading's kind was left unchanged (metadata, not an English field). Partial: no individual catalogue numbers added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-004",
+   "severity": "high",
+   "location": "Specification glossary; 1.1, 4.1",
+   "summary": "Waqf is categorically defined as perpetual, with no school qualification; this excludes the possibility of limited-duration waqf in Maliki doctrine.",
+   "decision": "fixed",
+   "reason": "The waqf gloss now says perpetuity belongs to the Hanafi, Shafi'i and Hanbali formulations and that the Maliki school also allowed a fixed-term endowment (al-Dardir, as quoted in Aouidad 2021, already cited in 4.1, where the lesson also keeps practice separate).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-005",
+   "severity": "medium",
+   "location": "Specification glossary; 6.1–6.4",
+   "summary": "Khul‘ is defined as divorce at the wife's instance for compensation, which obscures contractual agreement and juristic disagreements about classification and effect.",
+   "decision": "fixed",
+   "reason": "Partial: the khul' gloss now describes a separation in which the wife gives or forgoes compensation, agreed between the spouses and recorded in court, and refers classification to FIQ302; no named Sunni text on classification and effect was added (not verified), and no current rule is stated.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-006",
+   "severity": "high",
+   "location": "Specification formative/final; 12.4",
+   "summary": "The specification promises different documents on retakes and an unseen document each module, but the PDF exposes fixed examples and their solutions.",
+   "decision": "fixed",
+   "reason": "Partial: the formative and final descriptions now say that a bank of different documents for later attempts and retake versions are planned and that the printed course shows one set; 12.4 tells learners to attempt the practice document before reading on, and its objective now says 'practice document'. The variant bank itself is not implemented.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-007",
+   "severity": "high",
+   "location": "Specification and course-wide",
+   "summary": "Core scholarly works are frequently library/purchase items and the lesson repeatedly sends learners to them to verify AI summaries; this makes required independent exercises inaccessible to some learners in a free global course.",
+   "decision": "fixed",
+   "reason": "Partial: the scope notes now say that several readings are library or purchase items, that the lessons summarise them in substance, and that where a book cannot be obtained the learner treats the summary as the course's report, not a checked citation. No open-access alternatives with complete citations were added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-008",
+   "severity": "high",
+   "location": "1.1 pp. 24, 28–30",
+   "summary": "The household supposedly has no record of its own and is seen only through other institutions; private letters, family accounts and household papers contradict the generalization (and 1.3 itself uses a merchant letter).",
+   "decision": "fixed",
+   "reason": "1.1 table, household paragraph, c1 explain, q4 cloze sentence, summary and card now say the household kept no deed or register, that private letters, accounts and household papers survive in some places (the Geniza merchant letters used in 1.3), and that it is mostly seen through other institutions.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-009",
+   "severity": "medium",
+   "location": "1.1 pp. 24–25",
+   "summary": "The Geniza explanation implies all preserved papers were treated as sacred.",
+   "decision": "fixed",
+   "reason": "1.1 point 4 now describes the Geniza as a synagogue storeroom where written material was deposited rather than destroyed, a custom with religious reasons, and says the deposits included ordinary letters, accounts, contracts and court papers.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-010",
+   "severity": "medium",
+   "location": "1.1 worked example steps 3, 6; pp. 26–27",
+   "summary": "The invented deed lists posts and names only the administrator, yet the model says the deed names those paid and can establish who held the posts.",
+   "decision": "fixed",
+   "reason": "The record sheet now says the deed creates the posts of teacher and doorkeeper with stipends but names no holder, and names only the administrator; 'What it shows' and worked steps 3 and 6 separate authorised posts, the named administrator and actual officeholders or payment, which need the account or a notice.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-011",
+   "severity": "medium",
+   "location": "1.1 q6 model p. 28–29",
+   "summary": "The answer invents a causal explanation for why five deeds survived (registration and copying) when the prompt provides only survival.",
+   "decision": "fixed",
+   "reason": "q6 model now offers registration and copying only as a possible reason for survival and says only the archival history of the five deeds could show how they survived.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-012",
+   "severity": "medium",
+   "location": "1.2 pp. 32–38",
+   "summary": "Scott's gender analysis is presented as a neutral counting question alone.",
+   "decision": "fixed",
+   "reason": "1.2 now sets out Scott's two-part definition (gender resting on perceived differences between the sexes and as a primary way of signifying relationships of power), places the article in the theoretical debate among historians of women and gender drawing on the linguistic turn, Derrida and Foucault, neither adopts nor rejects it, and labels the four questions as the course's own adaptation. Partial: no page pinpoint is given because it could not be verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-013",
+   "severity": "medium",
+   "location": "1.2 p. 34",
+   "summary": "The claim that actual absence is a rare explanation for silence is unsupported; likelihood depends on genre, period and expected coverage.",
+   "decision": "fixed",
+   "reason": "Deleted 'the first cause is rare'; the text now says the likely cause depends on genre, period and expected coverage and none can be assumed in advance.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-014",
+   "severity": "high",
+   "location": "1.2 q6 model p. 37",
+   "summary": "A family administrator is said to suggest a family endowment, although the only named beneficiaries are poor women, and the administrator is not individually named.",
+   "decision": "fixed",
+   "reason": "q6 model now says the clause requires a male family administrator (not individually named) and names only charitable female beneficiaries, that a family administrator does not make it a family waqf, and that one clause cannot show whether other clauses of the deed admit women to office.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-015",
+   "severity": "medium",
+   "location": "1.2 review card p. 38",
+   "summary": "A single notice allegedly supports a claim about the woman and others like her in the work; without other notices it supports only a claim about the individual as recorded.",
+   "decision": "fixed",
+   "reason": "Card now says a single notice supports a claim about that woman as the work records her; others need other notices.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-016",
+   "severity": "high",
+   "location": "1.3 pp. 42–48; 1.4 pre1; 10.1",
+   "summary": "The axiom that no one condemns what nobody does treats every prohibition as proof of real conduct.",
+   "decision": "fixed",
+   "reason": "1.3 replaces 'no one writes against what no one does' with a conditional rule: prohibitions may be hypothetical, inherited, rhetorical or preventive, so a complaint is evidence that an author reports or anticipates a practice until observation, borrowing, genre and independent evidence are tested. Hook, al-Hakim and Ibn al-Hajj paragraphs, c2 explain, worked step 5, q5 explain, q6 model, summary and card revised; 1.4 pre1 and the module 10 repetitions corrected too (see 10.1).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-017",
+   "severity": "high",
+   "location": "1.3 pp. 41, 45, 48",
+   "summary": "The table and card assert a single court entry proves an act.",
+   "decision": "fixed",
+   "reason": "The 1.3 table, key idea and card now say a document attests that an act, declaration or decision was recorded in a stated form, that declared facts may need corroboration, and that it shows neither motive nor pattern.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-018",
+   "severity": "medium",
+   "location": "1.3 q7 p. 47",
+   "summary": "Extract 8 says forty dinars are to be paid immediately, but the model says they were paid.",
+   "decision": "fixed",
+   "reason": "q7 model now says forty dinars were due at once, not paid, and that only a receipt or acknowledgment would show payment.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-019",
+   "severity": "high",
+   "location": "1.4 pp. 50–57",
+   "summary": "Ahmed's ethical/technical dichotomy is taught in detail but the criticisms are expressly unattributed and there is no named classical Sunni account of the relevant rights before the academic reading.",
+   "decision": "fixed",
+   "reason": "Partial: Ahmed's book is now labelled a modern academic interpretation within late twentieth-century scholarship on women and gender, distinguished from the Sunni jurists' own statements of rights in the manuals of the schools (covered in FIQ302 and cited by name in later modules); the two criticisms are explicitly labelled as methodological questions posed by the course, not named reviews (also on the card). Exact chapter and page locators and named published critiques were not added because they could not be verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-020",
+   "severity": "medium",
+   "location": "1.4 q7 pp. 56–57",
+   "summary": "The model fails its own rubric requiring a specific time and setting: it says four phases without naming their dates or a place.",
+   "decision": "fixed",
+   "reason": "q7 model now names a setting (Sunni transmitters as the dictionaries record them) and periods from Sayeed's introduction: revival from the mid-fourth/tenth century, large-scale participation sixth/twelfth to ninth/fifteenth, decline from the early second/eighth and contraction in the tenth/sixteenth. The 1.4 table summary of Sayeed was corrected to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-021",
+   "severity": "medium",
+   "location": "2.1 pp. 59–66",
+   "summary": "Ibn Sa‘d vol. 8 and al-Sakhawi vol. 12 are treated as universal despite warnings about edition variation.",
+   "decision": "fixed",
+   "reason": "Partial: 2.1 no longer asserts a particular placement for al-Isaba's women; it says the women's notices are kept apart from the men's and arranged by name and tells the learner to check whether the edition prints them as one part after the men; the table and finding aid were brought into line. The lesson now says openly that it gives no edition-specific volume and page ranges beyond the women's volumes of Ibn Sa'd and al-Sakhawi, because none was verified for a specific edition. Specific editions with page ranges were not added (could not be verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-022",
+   "severity": "medium",
+   "location": "2.1 worked example pp. 63–64",
+   "summary": "The task is to search six dictionaries for Asma’, but Ibn ‘Asakir is skipped and no completed table with actual citations or search outcomes is supplied.",
+   "decision": "fixed",
+   "reason": "Partial: the worked example now includes a step for Ibn 'Asakir with an explicit scope decision (search the women's section of a modern edition, or record 'not searched: scope uncertain'), and the note step requires found / not found / not searched in each cell; the lesson says it does not supply page references because none were verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-023",
+   "severity": "medium",
+   "location": "2.1 pp. 61–62",
+   "summary": "Roded's numerical work is described but its tables and denominators are not provided, and the two explanations are not individually located in her work or another named author's text.",
+   "decision": "fixed",
+   "reason": "Partial: the two explanations are now labelled as the course's summary of the main lines of argument, set out as hypotheses, not located on a page of Roded or another author, with an instruction to find the passage before attributing either. Roded's tables and denominators are not reproduced (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-024",
+   "severity": "medium",
+   "location": "2.2 p. 69, 72–76",
+   "summary": "Ibn Sa‘d allegedly witnessed nothing he wrote, and the entire women's volume is described as written about two centuries after its subjects.",
+   "decision": "fixed",
+   "reason": "2.2 now limits the eyewitness point to the first generations, says the gap is shorter for later women in the volume, and computes the gap from death in the first century to compilation before 230/845 (about a century and a half to two centuries), in the hook, the caution section, q7 rubric and model, summary and card.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-025",
+   "severity": "high",
+   "location": "2.2 source pp. 72–73",
+   "summary": "Asma’ notice mixes the biographical source with familiar hadith details while expressly admitting it is not known which details actually appear in Ibn Sa‘d.",
+   "decision": "fixed",
+   "reason": "Partial: the 'Asma' outline is now cited as an outline of kinds of statement found in Ibn Sa'd and in the hadith collections, with an explicit note that which details stand in Ibn Sa'd's notice, and with which chains, has not been checked; the waist-band and date-stones items carry 'check in which source' notes; the land is stated to be her husband al-Zubayr's, not hers, and 'What it shows' now speaks of her labour on her husband's land. No page, entry or hadith number was added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-026",
+   "severity": "medium",
+   "location": "2.2 pp. 70–76",
+   "summary": "The constructed notice uses Khalid ibn Zayd (the famous name of Abu Ayyub al-Ansari) and Banu Najjar while calling all names invented; it risks attaching a fictitious marriage to a real Companion.",
+   "decision": "fixed",
+   "reason": "The constructed notice now uses Banu Fulan and Khalid ibn Fulan (fulan being the Arabic placeholder 'so-and-so', explained in the lesson) in place of Banu Najjar and Khalid ibn Zayd, throughout the label exercise, passage, worked example, q3 and q6 model.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-027",
+   "severity": "medium",
+   "location": "2.2 pp. 71, 74–76",
+   "summary": "The repeated definition of narrators as witnesses conflates a transmitter with an eyewitness; a chain may also be interrupted or contain indirect links.",
+   "decision": "fixed",
+   "reason": "Narrators are now called claimed transmitters, not witnesses; the lesson says only someone reporting her own observation is an eyewitness and that chains may have gaps or indirect links; the chain is now described as three named transmitters before the subject; q4 cloze key changed from 'witnesses' to 'transmitters'; no-grading policy kept.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-028",
+   "severity": "medium",
+   "location": "2.3 p. 78",
+   "summary": "The Arabic transliteration waladat sana means she gave birth, not she was born in a year; the glossary earlier correctly uses waladat for bearing a child.",
+   "decision": "fixed",
+   "reason": "The birth formula in the 2.3 table is now wulidat sana, 'she was born in the year', with a note that waladat ('she bore') belongs to the family part.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-029",
+   "severity": "high",
+   "location": "2.3 pp. 79, 82–85; 3.3",
+   "summary": "Hearing, attendance and ijaza are treated as an ordered hierarchy from least to most active; a licence can be given without hearing, as lesson 3.3 itself explains.",
+   "decision": "fixed",
+   "reason": "2.3 now treats presence, hearing and licence as separate recorded facts, not a ladder: a licence could be given without hearing (as 3.3 explains), and none of them shows comprehension or adulthood; learners record presence, extent of hearing, licence scope and age as separate fields. c1 pairs, worked step 3, common mistakes, summary and card revised; the q3 ordering exercise was replaced by a choice item on what a licence alone shows.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-030",
+   "severity": "medium",
+   "location": "2.3 pp. 79–85",
+   "summary": "A teacher's name supposedly establishes where she studied, and a father's name explains how she entered study; neither name alone proves the location or cause.",
+   "decision": "fixed",
+   "reason": "Teachers' and fathers' names are now research leads: place is coded only when stated (a licence could be given by letter), and a family route into study only when the notice says so; q5 pairs, summary and card revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-031",
+   "severity": "low",
+   "location": "2.3 p. 82",
+   "summary": "Subtracting 773 from 849 produces 76 lunar years, not a precise age in solar years, and the claim about old age for a woman is ungrounded.",
+   "decision": "fixed",
+   "reason": "Worked step 6 now says about seventy-six Hijri years, about seventy-four solar years, dependent on the two stated dates; the claim about old age for a woman was removed.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-032",
+   "severity": "high",
+   "location": "2.4 pp. 87–94",
+   "summary": "The real comparison pools notices from Ibn Sa‘d and al-Sakhawi despite their different periods and inclusion rules.",
+   "decision": "fixed",
+   "reason": "2.4 now requires counts within each work (Ibn Sa'd women against Ibn Sa'd men; al-Sakhawi against al-Sakhawi), set side by side and never pooled without stated weighting; the checklist requires work, sex, date and status per row; Sex was added to the worked template; q7 model and rubric report the two works separately.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-033",
+   "severity": "medium",
+   "location": "2.4 pp. 90–92",
+   "summary": "The invented dataset says teachers are named but does not provide their names, though the data schema requires names; the q6 rubric says two women have teachers or hearing, while the model correctly gives three.",
+   "decision": "fixed",
+   "reason": "The constructed dataset now gives teacher identifiers (T1 to T4) for the women whose teachers are named; the q6 rubric now says three women have study or hearing recorded, two with a teacher stated.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-034",
+   "severity": "medium",
+   "location": "2.4 pp. 88–93",
+   "summary": "The claim five and five cannot support a percentage is mathematically false; proportions are descriptive even for small samples, not precise population estimates.",
+   "decision": "fixed",
+   "reason": "The claim that five and five cannot support a percentage was removed: the lesson, mistakes, summary and card now say a percentage such as 3 of 5 (60%) correctly describes the sample but must be given with its denominator and estimates no population rate.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-035",
+   "severity": "high",
+   "location": "3.1 pp. 96–102; 3.4; 12.4",
+   "summary": "Sayeed explicitly locates the revival in the middle of the fourth/tenth century, not the fifth/eleventh as taught.",
+   "decision": "fixed",
+   "reason": "Checked against Sayeed's Introduction (Cambridge excerpt, pp. 3-5): 3.1 now dates the revival to the middle of the fourth/tenth century, describes phase two as professionalisation from the early second/eighth century with women's participation negligible for about two and a half centuries, links the revival to canonisation, written transmission, kinship groupings and the Companion precedent, links phase four to Sunni traditionalism, and adds the tenth/sixteenth-century contraction with its turn to legal training and organised Sufism. Teaching table, worked example, q1 items, q6 rubric and model, summary and cards revised; 1.4, 3.2 and 3.4 and 12.4 references corrected.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-036",
+   "severity": "medium",
+   "location": "3.1 q6 pp. 101–102",
+   "summary": "The objective and rubric ask one named transmitter with a city and date for each phase, but phase 2 gives no named example in the table or model.",
+   "decision": "fixed",
+   "reason": "Since Sayeed finds women's participation negligible in phase two, the lesson now explains why it names no typical transmitter for that phase; the teaching table, q6 rubric and model, summary, and the lesson objective in course.yaml were revised to match (objective now asks for a transmitter for each phase in which the lesson's sources name one).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-037",
+   "severity": "high",
+   "location": "3.1–3.2 pp. 97–110",
+   "summary": "The explanation of a high chain as automatically more trustworthy or carrying more confidence neglects the Sunni hadith distinction between elevation and soundness; weak elevated chains need not outrank sound lower ones.",
+   "decision": "fixed",
+   "reason": "3.1 and 3.2 now say scholars valued elevation as leaving fewer places for error but kept it separate from soundness: Ibn Hajar's Nuzhat al-nazar (as summarised in a standard study aid) treats elevation as a matter of intermediaries, not authenticity, with the preference applying between otherwise equally sound versions; a short chain through a weak transmitter is not thereby sound. Key idea, q7 rubric and model and cards revised; no hadith is graded. Partial: Ibn Hajar is cited rather than Ibn al-Salah's Muqaddima, whose passage could not be opened.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-038",
+   "severity": "medium",
+   "location": "3.2 pp. 104, 108",
+   "summary": "Karima's chain is called three links between her and the author; two intermediary persons intervene, while three transmission edges connect the four people.",
+   "decision": "fixed",
+   "reason": "3.2 now says two intermediaries (al-Kushmihani and al-Firabri) stand between Karima and al-Bukhari, three steps of transmission, with a simple chain diagram; q6 model corrected. Partial: no primary entry for Karima is cited (the lesson says to check the chain in the primary notices).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-039",
+   "severity": "high",
+   "location": "3.2 pp. 105–107; 12.2",
+   "summary": "The Ibn Battuta/Zaynab attribution is introduced as the AI's reading and then treated as an independent confirmed witness, without a page, Arabic name or exact statement of hearing versus licensing.",
+   "decision": "fixed",
+   "reason": "The Ibn Battuta passage is no longer used as evidence: 3.2 and 12.2 now say whether his account of Damascus names Zaynab, and as hearing, licence or meeting, has not been checked, and treat it as a lead. The source passage is now a paraphrase of Ibn Hajar, al-Durar al-kamina (Cairo, 1966), 2:209-210, after Sayeed's partial translation (Introduction, p. 1), with its 'What it shows / does not show', q7 model, rubric and card revised; 12.2 notes Ibn Hajar's dependence on al-Dhahabi.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-040",
+   "severity": "medium",
+   "location": "3.2 p. 108 q3",
+   "summary": "The feedback infers that centres of women's teaching moved across three centuries from three biographies, contrary to the lesson's own common mistake warning.",
+   "decision": "fixed",
+   "reason": "q3 feedback now says the three careers show teaching in three cities at different dates and cannot show a geographical shift.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-041",
+   "severity": "medium",
+   "location": "3.3 pp. 112–118",
+   "summary": "The summary calls licences and audition notes documents written at the session, although its own second example is an independently written licence.",
+   "decision": "fixed",
+   "reason": "3.3 now distinguishes notes normally written at the session, licences written at a session or separately, later copies and later certifications; the claim that a child present could later simply say she had heard the book is replaced by a statement that early presence could be cited for her chain and that its weight, as against a recognised hearing, is a question the hadith manuals treat; summary and card revised. Partial: no actual dated certificate is cited.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-042",
+   "severity": "high",
+   "location": "3.4 pp. 120–121",
+   "summary": "Sayeed's explanation is reduced to standards and short chains, omitting the role she gives canonization, written transmission, family networks, Sunni traditionalism and the precedent of female Companions.",
+   "decision": "fixed",
+   "reason": "Partial: 3.4 now gives Sayeed's explanation as she states it in her Introduction (pp. 3-4): professionalisation for the decline; canonisation, written transmission, kinship-based groupings and the Companion precedent for the revival; Sunni traditionalism for the full extent. Nadwi is introduced as a scholar writing within the Sunni tradition, and his continuity claim is limited to continuous presence, explicitly weaker than an absence of gaps; coexisting mechanisms are distinguished from genuinely competing claims (only those predicting different findings). Passage, worked example, q1, q6, summary, cards and the 3.4 objective in course.yaml revised. Nadwi page locators were not added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-043",
+   "severity": "high",
+   "location": "4.1 pp. 127–135",
+   "summary": "Abu Yusuf and al-Shaybani are both described as making waqf binding once declared; the classic Hanafi disagreement includes Muhammad al-Shaybani's requirement of delivery to a trustee, unlike Abu Yusuf.",
+   "decision": "fixed",
+   "reason": "4.1 now reports the three Hanafi positions as al-Hidaya gives them (quoted in a textual study on Islamweb English): Abu Hanifa, not until a judge ruled or it was tied to death; Abu Yusuf, a simple declaration; Muhammad al-Shaybani, appointment of an administrator and handing over. The claim that later Hanafi practice followed both disciples is removed, and Ibn 'Abidin is named as the place for the later discussion; cloze text and card revised. Partial: al-Hidaya is cited through a secondary quotation, with no edition or page.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-044",
+   "severity": "high",
+   "location": "4.1 pp. 129–135",
+   "summary": "Founder stipulation maxim is taught as if the founder's conditions always bind.",
+   "decision": "fixed",
+   "reason": "The maxim is now limited: it governs how a founder's wording is read and followed, does not make the founder a lawgiver, a condition contrary to law is void and an impossible one goes to the judge; the Ottoman courts studied are identified as Hanafi; summary and card revised. Partial: no page locator in Ibn 'Abidin.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-045",
+   "severity": "high",
+   "location": "4.2 pp. 136–143",
+   "summary": "The specification promises Haseki deed clauses, but the actual exercise uses a constructed deed and generalized formulas;",
+   "decision": "fixed",
+   "reason": "Partial: no real deed clause could be verified, so 4.2 now says plainly that it quotes no clause from any real deed, the Jerusalem deed included, and gives no page or archival locator; the composed deed trains the method, and applying it to an identified clause is left to the learner's reading of Singer. The module 4 primary-source line in course.yaml was revised to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-046",
+   "severity": "medium",
+   "location": "4.3 pp. 145–152",
+   "summary": "About 37% is plausible as a rounded reported figure, but the unit alternates between founders and endowments, and the exact count/denominator is absent.",
+   "decision": "fixed",
+   "reason": "Checked against Hayashi Kayoko's article on the 1546 register (Memoirs of the Toyo Bunko 50, 1992, section 2 and Table 2): the 37.1 per cent figure belongs to Hayashi's count of all 2,447 endowments (908 by women), while Baer analysed a random sample of 500 and found about one-third; the unit is endowments by sex of founder throughout, and the composed revenue share is now described as a share of yearly revenue, distinct from asset value and from control. q1 prompt and feedback, summary, cards, q7 rubric and model (the unsupported 'women of ordinary rank' removed, since the register lacks social class) revised. Partial: Baer's own page numbers were not added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-047",
+   "severity": "medium",
+   "location": "4.3 module practice",
+   "summary": "Specification asks comparison of two published founder shares, but the lesson gives one historical percentage plus invented arithmetic and qualitative Petry/Singer cases.",
+   "decision": "fixed",
+   "reason": "4.3 now compares two documented counts of the same register with their definitions (Baer: random sample of 500, about one-third; Hayashi: all 2,447 endowments, 37.1 per cent, mostly small) and tells the learner not to pool them; the module 4 practice line in course.yaml was revised to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-048",
+   "severity": "medium",
+   "location": "4.4 pp. 153–161",
+   "summary": "The earliest-source claim for Qarawiyyin rests on an unspecified Rawd al-qirtas edition, without independent examination of earlier evidence or a locator for the account.",
+   "decision": "fixed",
+   "reason": "Partial: 4.4 now separates the earliest account the course has consulted from the earliest known attestation, says the course has not checked the Rawd al-qirtas in an edition and gives no page, and tells the learner to record the page before citing; it keeps the traditional account labelled and the mosque and university questions apart. No edition or page was added because none was verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-049",
+   "severity": "medium",
+   "location": "5.1 pp. 162–171",
+   "summary": "The ten-point list ascribed to al-Mawardi includes supervision of deputies/witnesses and equal treatment as if verbatim enumeration; the actual enumeration needs comparison (including examining witness qualifications and judging without weakness or preference).",
+   "decision": "fixed",
+   "reason": "The ten matters are now given in substance after a modern Arabic summary of al-Mawardi's chapter (Muhammad Ra'fat 'Uthman, al-Nizam al-qada'i fi al-fiqh al-islami, as shown on usul.ai): exacting delayed rights, guardianship with restriction of the spendthrift and bankrupt, a woman without a guardian, examining witnesses and trusted agents and choosing deputies, and equal treatment of strong and weak; unconfirmed items ('the absent', 'guardians who refuse') removed; the passage is relabelled as a course paraphrase after that summary, and the prescriptive text is still kept apart from practice. Partial: no page in Wahba or an Arabic edition.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-050",
+   "severity": "high",
+   "location": "5.2 pp. 172–181",
+   "summary": "The claimant/oath maxim is ascribed to a hadith without collection, number, wording variant or named assessment; it is generalized into the courts' procedure.",
+   "decision": "fixed",
+   "reason": "The maxim is now attributed: the shorter report of Ibn 'Abbas placing the oath on the defendant (Muslim no. 1711; al-Bukhari nos. 2514, 2668, 4552) and the fuller wording in al-Bayhaqi, al-Sunan al-kubra 10:252, whose chain Ibn Hajar is reported (Fath al-bari) to have called hasan, all as given by a HadithAnswers reference answer; the course grades nothing, and the five steps are presented as an outline, not one school's rules. Partial: no named procedural manual or exceptions added; Bayhaqi edition not stated.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-051",
+   "severity": "high",
+   "location": "5.2 pp. 172–181",
+   "summary": "A synthetic entry is used instead of actual translated entries from Peirce/Tucker promised in the specification.",
+   "decision": "fixed",
+   "reason": "Partial: no real entry could be verified, so 5.2 now says plainly that it reproduces no real entry and gives no register number, folio or page, and sends the learner to Peirce and Tucker to find and record one; the synthetic texts remain labelled as composed skill practice.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-052",
+   "severity": "medium",
+   "location": "5.3 pp. 182–190",
+   "summary": "The survey of Jennings, Gerber, Peirce and Tucker lacks precise pages, register IDs or actual data for the historical examples.",
+   "decision": "fixed",
+   "reason": "Partial: no pages, register numbers or data could be verified, so 5.3 now says the table summarises each study in outline without figures, pages or case numbers, forbids invented rates, tells learners to take cases and tables from the works with page and register locators, and distinguishes counts of cases, parties and transactions.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-053",
+   "severity": "medium",
+   "location": "5.4 pp. 191–199; 1.4",
+   "summary": "Repeated shorthand that a register records only people who came to court excludes represented parties, absent owners, witnesses named in records and estate subjects.",
+   "decision": "fixed",
+   "reason": "The shorthand that a register shows only 'those who came' is replaced across the English lessons (1.1, 1.4, 5.1-5.4, 10.3, 11.2, 12.2, 12.4) by 'the cases that reached the court and the people they named', and 5.4 now defines the distinction between presence, appearance in the record (agents, absent owners and heirs, witnesses, estates) and access; 1.4 already carried the fuller caution.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-054",
+   "severity": "high",
+   "location": "6.1 pp. 200–208",
+   "summary": "The guardian is offered as the standard person making the offer, and school differences in conditions are deferred without a named primary position.",
+   "decision": "fixed",
+   "reason": "6.1 now sets out the Sunni school differences on the guardian, attributed through a published summary of the school texts (al-Kasani, Bada'i' al-sana'i'; al-Hidaya; al-Shafi'i, al-Umm; al-Mawsu'a al-fiqhiyya): Shafi'i and Maliki, and the preferred Hanbali view, require a guardian for validity; the relied-upon Hanafi view of Abu Hanifa lets a free, sane adult woman contract her own marriage, with the narrations on suitability and al-Shaybani's reported change of view; the table no longer makes the guardian the standard offeror, and the text says a father's offer is not evidence that an adult Hanafi bride lacked capacity. No ruling is given. Partial: Ibn Qudama on stipulations not added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-055",
+   "severity": "medium",
+   "location": "6.1 pp. 200–208",
+   "summary": "The objectives promise three examples from surviving contracts, but the model is fabricated and the lesson presents kinds of clauses, not three locatable historical instances.",
+   "decision": "fixed",
+   "reason": "Partial: no dated contracts could be verified, so the lesson keeps presenting three kinds of condition reported by the studies (now said explicitly, with the constructed contract labelled as such and the reason no real contract is reproduced), and the 6.1 objective in course.yaml now promises kinds of condition reported in studies, not three examples from surviving contracts.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-056",
+   "severity": "medium",
+   "location": "6.2 pp. 209–217",
+   "summary": "The Qur'an 4:4 reference block itself is reference-only, but its source note promises Arabic and Pickthall from the site.",
+   "decision": "fixed",
+   "reason": "The 4:4 block stays a reference only; the source note no longer promises the Arabic and a translation, the prose no longer interprets the verse's legal effect in the museum's voice, the jurists' discussion is pointed to named commentaries and manuals (FIQ302), and Rapoport's socioeconomic argument is kept separate from the verse; summary and card revised. Whether the deployed site renders its approved frozen text is a site matter outside the lesson file.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-057",
+   "severity": "high",
+   "location": "6.3 pp. 220–226",
+   "summary": "The course titled How common was divorce? explicitly withholds published rates and gives only fabricated counts.",
+   "decision": "fixed",
+   "reason": "6.3 now gives Rapoport's published estimate, confirmed on the Cambridge page of the article (Continuity and Change 16/2, 2001, 201-218): for elite households of late fifteenth-century Cairo, from a contemporary chronicle, about a third of marriages ended in divorce, with wives initiating at least as often as husbands; it is labelled a marriage-level figure for one class, city and period, not transferable, separate from the notices practised on, and the book's other samples are left to be checked in the book. Summary and Going further revised. Partial: the chronicle and sample size are not given (the abstract does not name them).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-058",
+   "severity": "medium",
+   "location": "6.3 pp. 220–226",
+   "summary": "The synthetic example excludes notice 7 from usable history even though it records marriage and children; denominator depends on whether the question is any marriage or known marriage trajectory.",
+   "decision": "fixed",
+   "reason": "The teaching text, c1 feedback and worked steps 2, 4 and 5 now code three woman-level denominators (all 8; 7 stating any marriage; 6 detailed histories), keep notice 7's missing outcome separate from 'no divorce', and add the marriage-level count (7 of 13 marriages ending in divorce).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-059",
+   "severity": "high",
+   "location": "6.4 pp. 227–234",
+   "summary": "Ali's academic analysis of marriage/slavery analogies leads the seminar; named classical Sunni jurists and exact passages on maintenance/repudiation are not given in equivalent detail.",
+   "decision": "fixed",
+   "reason": "6.4 now opens with a section on the Sunni jurists' own frame: the manuals of the four schools treat marriage, dower, maintenance, repudiation and separation for compensation in their own chapters and are the primary evidence for what the jurists held (read in FIQ302), marriage is presented as a contract with its own conditions, purposes and effects, not reducible to one analogy; Ali is then introduced as a modern academic reading, with a warning not to use it to reduce marriage in the jurists' law to ownership. Partial: no named primary passages with locators on maintenance and repudiation were added, because none was verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-060",
+   "severity": "high",
+   "location": "7.1 pp. 235–244",
+   "summary": "The discussion paraphrases Qur'an 23:6, 70:30, 24:33, 90:13 and 4:92 in English, including a near-literal phrase about freeing a neck.",
+   "decision": "fixed",
+   "reason": "The English verse-derived phrases (the 'right hands' phrase, 'freeing a neck', and the readings of 24:33 and 4:92) are removed from 7.1; 23:6, 70:30, 24:33, 90:13 and 4:92 are now cited by reference only, as passages the jurists cite.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-061",
+   "severity": "high",
+   "location": "7.1 pp. 235–244",
+   "summary": "The legal consequences of umm walad, paternity, marriage, manumission and wala’ are stated generically as the usual doctrine; disagreements are mentioned without named school texts, and patron inheritance is oversimplified as absence of nearer male kin.",
+   "decision": "fixed",
+   "reason": "The patron's inheritance is now described as residuary succession after the heirs whom the law of inheritance places first, with the division left to the manuals' inheritance chapters, and the doctrines are attributed to the Sunni schools rather than a generic 'usual doctrine'; the summary, card and q7 model were revised. Partial: no named manual chapters with locators were added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-062",
+   "severity": "high",
+   "location": "7.1 pp. 235–244",
+   "summary": "The description of concubinage uses ownership as the sufficient explanation for lawfulness and says marriage required consent of the parties without distinguishing historical guardianship/compulsion doctrines.",
+   "decision": "fixed",
+   "reason": "Concubinage is now described as a distinct legal category that the Sunni jurists grounded in passages they cite and hedged with restrictions differing among the schools, explicitly not lawful by ownership alone; the 'consent of the parties' rule for marriage is replaced by a note that the schools differed on consent, including a guardian's power over certain wards; and the text adds that the category says nothing of the enslaved woman's will, that the sources seldom record her consent, and that law describes status, not coercion or conditions of life. Partial: the specific restrictions are not listed, because no manual page was verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-063",
+   "severity": "medium",
+   "location": "7.2 pp. 245–254",
+   "summary": "Al-Aghani anecdotes and the Epistle on Singing-Girls are used for a general description without individual entry/page references; literary and polemical material can carry an author's stance rather than a reliable record of ordinary life.",
+   "decision": "fixed",
+   "reason": "Partial: no individual Aghani entry or Jahiz page was verified, so 7.2 now says it cites no particular entry or page and that details must be checked against named entries with their narrators; it labels both works' literary stance and says neither author is a legal authority, any view on singing belonging to named jurists, whose positions are not set out.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-064",
+   "severity": "medium",
+   "location": "7.3 pp. 255–263",
+   "summary": "The synthetic obituary uses Jawhar al-Salihi and Aybak, historically plausible identifying names, while no identifiable real obituary is supplied for a lesson on Marmon's findings.",
+   "decision": "fixed",
+   "reason": "The obituary's historically plausible names are replaced by placeholders (Fulan al-Khadim, an amir Fulan), the text says the lesson cites no real obituary and sends learners to Marmon for identified cases with her page and chronicle, and the model now distinguishes enslavement, castration, manumission and office. Partial: no actual case with a Marmon page was added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-065",
+   "severity": "high",
+   "location": "7.4 pp. 264–272",
+   "summary": "Abu Dawud's Barira report and the conditional statement about a free husband are paraphrased without identifying whether the latter is the narrator's comment or Prophetic wording in the chosen version.",
+   "decision": "fixed",
+   "reason": "Checked against the Arabic of Abu Dawud no. 2233 held by the museum (passage/abudawud-api-2233): in that version the clause about a free husband follows within the words introduced by 'she said' with no separate marker of speaker; passage A and 'What it shows' now say so and tell the learner to compare parallel versions before attributing the clause to 'A'isha or a later narrator. No grading and no school treatment are given. Partial: parallel variants and named school authorities were not added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-066",
+   "severity": "medium",
+   "location": "7.4 pp. 264–272",
+   "summary": "The combined citation says all names, places and details invented although A and D paraphrase actual historical sources.",
+   "decision": "fixed",
+   "reason": "The combined passage is split into three separately sourced blocks: A (course paraphrase of the Arabic of Abu Dawud no. 2233 held by the museum), B and C (labelled constructed) and D (course paraphrase after the Alryyes edition); the composed source note and the introduction no longer label all four as invented. Partial: no Alryyes page could be verified, so D says no page is given.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-067",
+   "severity": "high",
+   "location": "8.1 pp. 273–282",
+   "summary": "The purported close paraphrase of Juzjani combines a designation of Radiyya, clothing/elephant narrative, named nobles and aftermath without exact pages or separating later narrative layers.",
+   "decision": "fixed",
+   "reason": "Partial: the Juzjani block is now labelled a course summary in substance that condenses the whole section, with no page locations, and 'What it does not show' tells learners to find each detail in Raverty's volume 1 with its page and to keep Raverty's footnotes (which bring in other writers) apart from Juzjani's text. No pages were added because none could be opened and verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-068",
+   "severity": "medium",
+   "location": "8.2 pp. 283–292",
+   "summary": "Coin and khutba are treated as a uniform test for sovereignty; the presence of a name can mark legitimacy, co-rule or claimed authority and a chronicle's report of a sermon is not a contemporaneous document itself.",
+   "decision": "fixed",
+   "reason": "8.2 now says the coin and the sermon are not a uniform test of sovereignty: a name may mark sole rule, co-rule, a contested claim or a regency, a claim is not control, and a chronicle's report of a sermon is testimony about it, not a document of it, to be cited with its page; key idea and pre-question feedback revised. Partial: no catalogued coins or chronicle page references were added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-069",
+   "severity": "high",
+   "location": "8.2 pp. 288–292",
+   "summary": "The Sunni position on supreme imamate is described as commonly male with no named classical source, whereas Mernissi's modern critique receives attribution before named juristic detail.",
+   "decision": "fixed",
+   "reason": "Partial: the jurists' positions now come first (imamate, the Abu Bakra report with its Sunni acceptance through its place in al-Bukhari's collection, the judge as Ibn Rushd reports the schools), and Mernissi follows as a labelled modern feminist critique, not in their place; no grading or verdict. The male condition for the imamate is still stated generally, with an explicit note that no passage in a named work was checked and that al-Mawardi's and al-Juwayni's treatises are where to read it.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-070",
+   "severity": "medium",
+   "location": "8.3 pp. 293–301",
+   "summary": "The Ottoman succession and one-mother/one-son interpretation is presented through Peirce without page-specific evidence, and the exercise replaces a royal deed with an invented foundation.",
+   "decision": "fixed",
+   "reason": "Partial: 8.3 now says it gives no Peirce page or dated case for each step, that the one-son pattern is a tendency with exceptions such as Hurrem rather than a formal rule, and that the deed is constructed (its founder renamed to a clear placeholder) with Singer's study named as the place for a real royal deed. No page or real deed reference was added because none was verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-071",
+   "severity": "high",
+   "location": "8.4 pp. 302–310",
+   "summary": "The Bhopal timeline says Sikandar ruled from 1844 and Shah Jahan only from 1868.",
+   "decision": "fixed",
+   "reason": "Checked against the official Bhopal district history table: the 8.4 table now distinguishes regency, formal accession and effective power (Qudsia regent 1819 to 1837; Shah Jahan's first, titular reign 1844 to 1860 under her mother's regency; Sikandar regent from 1844 and ruler 1860 to 1868; Shah Jahan again 1868 to 1901; 1901 to 1926 for the last begum), with an explanatory paragraph; q5 order items (structural) and a card were revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-072",
+   "severity": "medium",
+   "location": "8.4 pp. 302–310",
+   "summary": "Nur Jahan's coin couplet is attributed broadly to Findly without an actual coin's mint/date/object number; the exercise cannot establish every coin issue carried the same legend.",
+   "decision": "fixed",
+   "reason": "Partial: the couplet is now attributed to Findly's report, with the caution that the lesson identifies no catalogued specimen, that not every issue need carry the same legend, and that a catalogued coin with mint, date and object number should be cited before quoting it; the coin is still read as an honour by order, not co-sovereignty. No specimen was added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-073",
+   "severity": "medium",
+   "location": "9.1 pp. 311–319; 12.3",
+   "summary": "Makdisi vs Chamberlain is framed as simply different questions, though the institutional/social-practice disagreement may also involve definitions and competing explanatory claims.",
+   "decision": "fixed",
+   "reason": "9.1 no longer says there is simply no disagreement: it says much of the difference comes from asking different questions but that competing definitions (what counts as an institution) and competing explanations of the same pattern are real tension, to be located in each author's definitions and arguments; worked text revised. Partial: no chapter pages given (not verified), as the lesson now says.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-074",
+   "severity": "high",
+   "location": "9.2 pp. 320–328",
+   "summary": "The specification and lesson universalize absence of women in salaried endowed professorships while the evidence is mainly Berkey's Cairo sample; the absence is not proof for all colleges, roles or centuries.",
+   "decision": "fixed",
+   "reason": "9.2 now limits the absence to Berkey's Mamluk Cairo sources and to one defined office (the salaried endowed teaching post, distinct from transmission, supervision, heading a house or teaching in a circle), says it is not proof for other colleges, roles, cities or centuries, and the heading, summary and the 9.2 objective in course.yaml were revised. Partial: no page or documented exceptions added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-075",
+   "severity": "high",
+   "location": "9.3 pp. 329–337",
+   "summary": "The course promises three notices from al-Sulami and a passage of al-Ba‘uniyya, but supplies two broad real summaries, a fictional notice and no actual identified passage of the latter's work.",
+   "decision": "fixed",
+   "reason": "Partial: no real numbered notices or Homerin passage could be verified, so 9.3 now says plainly that it gives no notice numbers or pages in Cornell and no passage of al-Ba'uniyya, and asks learners to find and record them; Rabi'a's 185/801 is labelled traditional, with other dates reported and attributions of sayings discussed. The 9.3 objective in course.yaml was revised to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-076",
+   "severity": "medium",
+   "location": "9.3 pp. 329–337",
+   "summary": "Sufi devotional authority is generalized from men's testimony in notices; distinct claims about spiritual authority versus legal/hadith authority need named Sunni source context.",
+   "decision": "fixed",
+   "reason": "9.3 now distinguishes devotional authority (what the memorial records) from juristic and hadith authority, certified by teachers, licences and the judgment of scholars in those disciplines, describes the memorial as a Sufi work compiled by a male author whose picture is his report, and attributes interpretive readings to modern interpreters such as Cornell without endorsing doctrine.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-077",
+   "severity": "high",
+   "location": "9.4 pp. 338–346",
+   "summary": "Specific Mansuri hospital provisions (admission, wards, staff and administration) alternate between the actual deed, accounts and generic hospital patterns.",
+   "decision": "fixed",
+   "reason": "Partial: 9.4 now says it gives the general pattern of hospital deeds and accounts, not dated clauses of the Mansuri deed, with no edition, page or clause for any provision, that the wards come from accounts, and that deed provision, descriptive accounts and documented operation must be kept apart; the unverified Ibn al-Nafis connection was removed. No real clause was added (none verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-078",
+   "severity": "high",
+   "location": "10.1 pp. 347–355",
+   "summary": "The source is a course paraphrase of kinds of complaints, not a specific Arabic Madkhal passage as promised.",
+   "decision": "fixed",
+   "reason": "Partial: no Arabic passage or edition page could be verified, so 10.1 now says plainly that it falls short of the promised identifiable passage, gives no volume or page, and asks learners to locate each complaint in a named edition; the passage translation label names it a course paraphrase after Lutfi; Lutfi's reading is labelled a modern historiographical method, and the review card now separates reported concern from demonstrated practice (an inherited topic is not evidence of a fresh practice). The module 10 primary source note in course.yaml was revised to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-079",
+   "severity": "medium",
+   "location": "10.2 pp. 356–364",
+   "summary": "The occupations and claims about wages are grouped from Shatzmiller, Rapoport and manuals without one-to-one occupation/source locator; the only nursing contract is constructed.",
+   "decision": "fixed",
+   "reason": "Partial: 10.2 now says its occupation table groups the surveys and manuals by kind of source without place, period, page or wage unit for any attestation, so it is a guide to where to look and the learner builds the attestation table; the nursing contract is stated to be constructed and to show nothing of historical practice. No real contract or locators were added (none verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-080",
+   "severity": "medium",
+   "location": "10.2 pp. 356–364",
+   "summary": "The prose derives payment for nursing directly from references 2:233 and 65:6 without naming jurists or distinguishing the circumstances addressed.",
+   "decision": "fixed",
+   "reason": "The prose no longer derives the meaning of 2:233 and 65:6: it says jurists discuss nursing wages in their chapters on hire and maintenance with reference to these verses, cited by number only, that circumstances differ, and that a named manual must be found before reporting a position. Partial: no named jurist added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-081",
+   "severity": "high",
+   "location": "10.3 pp. 365–373",
+   "summary": "The distinction between a woman's own property, dower and trousseau becomes blurred in the classification exercise where land the bride brings is called her dower.",
+   "decision": "fixed",
+   "reason": "10.3 now keeps mahr (the husband's marriage gift) and jihaz (the bride's trousseau) apart in the opening scenario and in both classify items (item text changed, keys unchanged), and the Maliki discussion is restated with guardianship and interdiction from Shatzmiller's abstract, doctrine kept apart from application and from her argument. Partial: no Maliki manual chapter or named jurist's opinion on gifts was added (not verified); learners are told to check one.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-082",
+   "severity": "medium",
+   "location": "10.3 pp. 365–373",
+   "summary": "The source is a synthetic property-deed summary, while Granada's documentary collections are not given usable deed identifiers and the geographically wider article is used as evidence for Nasrid Granada.",
+   "decision": "fixed",
+   "reason": "Partial: 10.3 now says Shatzmiller's article covers al-Andalus and the Maghrib from the tenth to fifteenth centuries, not Granada alone, that a later Maghribi opinion in the Mi'yar is not contemporary Granadan evidence, and that the lesson gives no identifier, edition or page for any Nasrid deed. No actual deed was added (none verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-083",
+   "severity": "high",
+   "location": "10.4 pp. 374–382",
+   "summary": "The school table generalizes that all schools used the same reports and conditions and differences were only degree; the Hanafi chronology is called a steady narrowing even though it shows the disciples broadening older women's attendance relative to Abu Hanifa.",
+   "decision": "fixed",
+   "reason": "10.4 no longer says all schools used the same reports with differences only of degree: it says they drew on a shared body of reports read with their own methods, distinguishes conditions from recommendations, notes differences of substance, and puts Katz after the jurists; the Hanafi chronology now shows the disciples' early broadening and the later restriction (prose, worked step, model, summary, card). Partial: no chapter references per school were added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-084",
+   "severity": "medium",
+   "location": "10.4 pp. 374–382",
+   "summary": "The report number 530 is edition-dependent and the Arabic transmission/source of the wording is not precisely given.",
+   "decision": "fixed",
+   "reason": "Partial: the source line now gives the Ma'ruf edition, volume 1 and the chapter (from the museum record) and says the number is edition-dependent; 'What it shows' says the instruction presupposes some attendance but is not a measure of it, that parallel versions were cited in particular discussions, and that the lesson does not grade the report. The recension and a Bukhari/Muslim parallel comparison were not added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-085",
+   "severity": "high",
+   "location": "11.1 pp. 383–391",
+   "summary": "The 1917 Ottoman Family Rights Law supposedly applied only to Muslims and left other communities' family authorities intact.",
+   "decision": "fixed",
+   "reason": "11.1 now says the 1917 decree contained separate provisions for Jews and Christians (Yaman, Ilahiyat Studies 2014) and drew family matters further into the state's courts and registers (marriage before the court and registered), extending state reach over all communities; the repeal in 1919 and the successor states were added. Partial: no article numbers of the decree are cited.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-086",
+   "severity": "high",
+   "location": "11.1 pp. 383–391",
+   "summary": "The lesson puts long absence among Egyptian Law 25 of 1920's dissolution provisions.",
+   "decision": "fixed",
+   "reason": "Partial: the 1920 and 1929 Egyptian laws could not be checked article by article, so 'long absence' was removed from the 1920 law and placed with the 1929 law 'as usually reported', with a note that the original enactments and articles must be checked and that the lesson gives no article numbers; the q7 model and card were revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-087",
+   "severity": "medium",
+   "location": "11.1 pp. 383–391",
+   "summary": "The Privy Council case of 1894 and subsequent validating act are unnamed and uncited at case/section level, despite being a central example.",
+   "decision": "fixed",
+   "reason": "The case is now named, Abul Fata Mahomed Ishak v. Russomoy Dhur Chowdhry (1894) 22 Cal 619 (PC), with its holding (family endowment with deferred charity not substantially charitable, so invalid), a note that it did not concern all endowments, and the 1913 Act (Act 6 of 1913) with its prospective scope and the 1930 extension, from the Law Commission of India's Report No. 250 entry.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-088",
+   "severity": "high",
+   "location": "11.1–11.2 pp. 383–400",
+   "summary": "The codification debate contrasts Sonbol/Tucker with an unnamed protection argument, and generic later Hanafi doctrine is used as the baseline instead of named primary legal texts.",
+   "decision": "fixed",
+   "reason": "The protection argument in 11.2 is already attributed to Anderson and Welchman; the Hanafi baseline is now labelled as the reformers' and historians' baseline as the course reads Anderson, not Hanafi doctrine from its own texts, with an instruction to find it in a named manual, and no judgment of religious correctness; in 11.1 the unnamed critics of endowment abolition became a course question. Partial: no named Hanafi primary text cited (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-089",
+   "severity": "high",
+   "location": "11.3 pp. 401–408",
+   "summary": "Specification promises two actual instructional poems, but a constructed model about the teaching network is the main reading and no poem is identified with text, title, original language and edition page.",
+   "decision": "fixed",
+   "reason": "Partial: no poem could be identified by title and page on an opened page, so 11.3 now says plainly that it falls short of two real poems and does not identify them, and asks learners to choose two in Boyd and Mack's edition and record title, original language and page before the practice; the constructed model stays as a labelled warm-up. The module 11 primary source note in course.yaml was revised to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-090",
+   "severity": "medium",
+   "location": "11.3 pp. 401–408",
+   "summary": "Nana Asma‘u's 1280/1864 pairing in the source list is too definite given the lesson's own 1864/1865 variant; the difference is speculatively attributed to calendar calculation without evidence.",
+   "decision": "fixed",
+   "reason": "The source line now gives 'd. 1864 or 1865; sources differ' with no Hijri year, and the speculative calendar explanation is removed: the lesson keeps the documented variant (1864 in the 1997 edition's title, 1865 in Boyd's 1989 title, 1864/5 elsewhere) and asks for the exact date from a primary biography before assigning a Hijri year.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-091",
+   "severity": "medium",
+   "location": "11.3 pp. 401–408",
+   "summary": "The scholar is presented as an educator within Sokoto but her documented Maliki/Qadiri Sunni intellectual setting is not made clear in the account of religious instruction.",
+   "decision": "fixed",
+   "reason": "11.3 now states her Sunni setting: born into her father's Qadiri Sufi path, with her father's movement working within the Maliki school, attributed to Faatimah Knight's account, and says the course describes this as background and does not present the network as a religious authority for learners.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-092",
+   "severity": "high",
+   "location": "11.4 pp. 409–417",
+   "summary": "Amin's paraphrase is supplied instead of primary texts by Nasif and Rokeya, though objective requires comparison from their own writings; religious reform positions are summarized through modern authors without clearly named classical Sunni context.",
+   "decision": "fixed",
+   "reason": "Partial: no short locatable writings of Nasif or Hossain could be verified, so 11.4 now says the lesson's passage paraphrases Amin only, that no essay by either woman is identified by title, page and language, and asks learners to choose and record one from each named edition; Amin is labelled a modernist reformer, the Sunni schools' positions are said to be in their own manuals (not summarised), his traditionalist respondents are reported, and Nasif and Hossain are labelled modern reformist writers; unnamed readers of Amin became course questions.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-093",
+   "severity": "high",
+   "location": "12.1 pp. 418–427",
+   "summary": "The capstone model is an invented institution and fictitious sources, including an unspecified university library, despite requiring independently obtainable evidence; no fully usable real-source inventory is provided in the model.",
+   "decision": "fixed",
+   "reason": "Partial: the fictional case sheet is now labelled as for format practice only, its vague 'university library' replaced by a line for the full reference to be recorded, and 'What it does not show' says a real sheet records edition, pages or record number and how each source is obtained. No complete real-source inventory with pages or record IDs was added, because none could be verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-094",
+   "severity": "medium",
+   "location": "12.2 pp. 428–437",
+   "summary": "The constructed deed gives the judge as successor and supervisor, while the three accounts are treated as automatically separate witnesses.",
+   "decision": "fixed",
+   "reason": "12.2 now asks for a dependence column (dates, shared wording, likely common source) rather than treating the three genres as automatically independent, and distinguishes the deed's appointment of the judge as a condition from an office actually held, and the chronicle's continuing prayers as the chronicler's claim.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-095",
+   "severity": "medium",
+   "location": "12.3 pp. 438–446",
+   "summary": "The polished model gives only broad author/work references, although the aim is fair reporting that can be checked; it repeats the simplification that different records imply no substantive disagreement.",
+   "decision": "fixed",
+   "reason": "12.3 no longer reduces Makdisi and Chamberlain to different records: it names real tension over definitions and competing explanations, adds Sayeed and Nadwi as an example of genuinely competing, testable explanations, and the fairness rule now requires a pinpoint citation for each thesis; the worked model is said to lack them. Partial: no page citations were added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-096",
+   "severity": "high",
+   "location": "12.4 pp. 447–456",
+   "summary": "The practice document called unseen is displayed alongside its analysis; the model gives an administration succession within a year but does not establish why the founder's lifetime tenure ended.",
+   "decision": "fixed",
+   "reason": "Partial: the layout cannot hide the analysis, so 12.4 now tells learners to cover everything after the passage and write their own analysis first, and to ask a tutor or partner for a fresh pair (the course gives only one); the founder's end of tenure is now marked unknown with an explicit warning not to infer her death. No fresh variant with answer key was added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-097",
+   "severity": "medium",
+   "location": "Course-wide boundaries; specification and all modules",
+   "summary": "The specification contains historical scope disclaimers but the visible course specification does not plainly state the programme's non-accredited, no-degree/no-ijaza status.",
+   "decision": "fixed",
+   "reason": "The scope notes now state plainly that the course is not accredited, awards no degree, credit, licence or ijaza, and qualifies no one to teach, transmit or give legal opinions.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-098",
+   "severity": "medium",
+   "location": "Course-wide source blocks (e.g. 1.1, 2.3, 7.3, 12.4)",
+   "summary": "English-only invented materials are repeatedly marked Course translation, sometimes also paraphrase:true.",
+   "decision": "fixed",
+   "reason": "Every constructed or English-only teaching passage now carries an explicit label ('Composed in English for this course; not a translation of any original', or a course paraphrase or summary label naming its basis) instead of 'Course translation'; 'translation' is kept only for passages rendered from an identified original.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-001",
+   "severity": "medium",
+   "location": "Lesson 3.3, teaching table and paragraph on reader/writer (pp. 112–113)",
+   "summary": "The lesson infers from the male reader/writer in the examples who was taught and trusted to read and write, but its actual supplied certificate is invented.",
+   "decision": "fixed",
+   "reason": "3.3 no longer infers who was taught and trusted to read and write from the constructed note: it says the male reader and writer are a choice made in writing the model, that a model cannot show a pattern, and that frequency needs a real sample counted by role and sex with unknowns (not supplied); the table rows for reader and writer no longer claim women were rare.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-002",
+   "severity": "medium",
+   "location": "Lesson 3.3, Telling an adult from a child; c1 and review cards (pp. 112–118)",
+   "summary": "The isolated expression fi al-khamisa is not a sufficient diplomatic transcription to determine that four full years had elapsed; the lesson also treats an ordinal age marker as necessarily a child-present category.",
+   "decision": "fixed",
+   "reason": "The age formula is now presented as the bare core of a fuller formula whose governing noun and reckoning must be read in an identified certificate, with 'past her fourth birthday' given as the usual reading to check; age, role and extent are separate facts; a full hearing with no stated age is coded 'full hearer, age not stated' (c1 categories, q1 labels, worked step 3, summary, card). Partial: no identified certificate is quoted.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.3, From notes to a table and first constructed note (pp. 114–117)",
+   "summary": "The specified role vocabulary omits partial hearer although Sitt al-'Ulama' is explicitly one.",
+   "decision": "fixed",
+   "reason": "The table headings are now separate columns for participant role, stated age, hearing (full, partial, presence only), licence scope, relation, place and date, and who vouches; a completed table of Maryam, Khadija, A'isha and Sitt al-'Ulama' was added, showing that all present were also licensed.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-004",
+   "severity": "medium",
+   "location": "Lesson 3.3, sources, both constructed notes; Going further (pp. 111, 114–118)",
+   "summary": "The citation to the 1996 selected Damascus certificate catalogue lacks a single actual certificate number.",
+   "decision": "fixed",
+   "reason": "Partial: Going further now distinguishes the 1996 transcription catalogue from the 2000 facsimile volume (added as a source, details confirmed in the University of Chicago Mamluk Bibliography) and says the lesson cites no particular item; no certificate number or shelfmark was added because none could be verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-005",
+   "severity": "medium",
+   "location": "Lesson 3.4, What evidence would decide, worked example steps 4–5, q4 and q7 (pp. 122–125)",
+   "summary": "The proposed comparisons cannot distinguish the two causal mechanisms as cleanly as advertised: a difference between dictionaries with different inclusion criteria is compatible with genuine changes in transmission, and a selected corpus of Damascus certificates spanning 550–750 AH cannot directly test the early professionalisation phase.",
+   "decision": "fixed",
+   "reason": "3.4 now states the range of each test: the Damascus certificates (550-750) speak only for the later phase in one city and cannot test the second/eighth-century decline or mid-fourth/tenth revival; a two-dictionary comparison is a clean test only when matched in city, decade and population, since otherwise a difference fits both real change and selection; coexisting explanations are treated as compatible unless they predict different findings. Worked step 5 and q7 model revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-006",
+   "severity": "medium",
+   "location": "Lesson 4.1, property and family-endowment subsections (pp. 128–131)",
+   "summary": "The lesson first makes ownership of the endowed asset an absolute prerequisite, then says a royal founder could dedicate state-land revenues rather than the soil.",
+   "decision": "fixed",
+   "reason": "Partial: 4.1 now limits the ownership condition to private founders and says royal dedications of state revenue on Ottoman state land, where the soil stayed state land, rested on the ruler's authority over revenue and must not be read as an ordinary waqf of private land; the learner is sent to Singer for how the given foundation was arranged. The Ottoman land categories and a named juristic discussion were not added because no page was verified.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-007",
+   "severity": "medium",
+   "location": "Lesson 4.1, family-endowment debate (pp. 129–131)",
+   "summary": "The two historical readings (keeping property in a family versus public services) are introduced as attributed to studies, but only a general Cizakca citation follows; no individual study or author is mapped to either argument.",
+   "decision": "fixed",
+   "reason": "The two readings of family endowments are now presented as two questions the course proposes, with an explicit warning not to attribute either to a named author without finding the passage.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-008",
+   "severity": "high",
+   "location": "Lesson 4.2, constructed deed clause 2, worked example step 5, q4 (pp. 139–142)",
+   "summary": "The perpetuity formula about God giving the earth and those upon it appears to be a corrupted English version of a common waqf formula alluding to Qur'an 19:40.",
+   "decision": "fixed",
+   "reason": "The English formula alluding to scripture is removed from clause 2, the teaching text, worked step 5 and q4, and replaced by a plain legal 'formula of perpetuity' ('for all time and without end'); the teaching text notes that some such formulas allude to scripture and that the course does not render them. q4 item text changed (key unchanged).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-009",
+   "severity": "high",
+   "location": "Lesson 4.2, constructed deed clause 5; What it shows; worked example steps 1–4; q6 (pp. 139–142)",
+   "summary": "Four salaried posts are specified in clause 5, not five.",
+   "decision": "fixed",
+   "reason": "'What it shows', worked steps 1, 2 and 4 and the q6 rubric and model now give four salaried posts (40, 20, 10, 10: eighty a month), ten orphan boys as beneficiaries rather than post holders, and the administrator's separate tenth in clause 7; the claim that clause 5 is the only clause on pay is removed.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-010",
+   "severity": "medium",
+   "location": "Lesson 4.2, stipend interpretation; worked example step 2 and q6 (pp. 137–142)",
+   "summary": "The teacher's stipulated 40 versus the reciter's 20 is treated as evidence of what the founder valued most.",
+   "decision": "fixed",
+   "reason": "The teaching text, worked step 2 and q6 rubric and model now report the 2:1 stipulated ratio first and offer the founder's priorities as one hypothesis beside hours, expertise, workload and customary pay.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-011",
+   "severity": "medium",
+   "location": "Lesson 4.2, property boundaries, teaching text and q7 (pp. 136–143)",
+   "summary": "The lesson infers a street full of foundations from a single neighbouring endowment mentioned in the model deed.",
+   "decision": "fixed",
+   "reason": "The boundary text now says an endowed neighbour shows only that the adjoining property was endowed, that a named person identifies the adjoining property as the scribe did without proving ownership, and that only named features are recorded; q7 model, a common mistake and a card revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-012",
+   "severity": "medium",
+   "location": "Lesson 4.2, worked example step 6, q4 and q7 (pp. 140–143)",
+   "summary": "The lesson uses an exclusive formula/particular rule, yet classifies similar management clauses inconsistently: the short-lease rule is particular in step 6, clause 8 is closer to formula in q7, and clause 9 is exclusively formula in q4.",
+   "decision": "fixed",
+   "reason": "The lesson now allows dual coding (conventional in structure, particular in the terms set); worked step 6 codes clauses 8 and 9 as both, the q4 adaptation item keeps its key but its feedback accepts a reasoned note, and the q7 rubric and model are aligned.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-013",
+   "severity": "high",
+   "location": "Lesson 4.2, q5 and feedback (pp. 141–142)",
+   "summary": "The cloze says registration by a judge makes the deed enforceable, implying a universal constitutive requirement.",
+   "decision": "fixed",
+   "reason": "The q5 cloze (key unchanged) now says the composed deed closes with registration before the judge, giving a court record for later proof, and the feedback distinguishes registration from the moment an endowment became binding, on which the jurists differed (lesson 4.1). No present-day rule is stated.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-014",
+   "severity": "medium",
+   "location": "Lesson 4.4, How to test the tradition and worked example (pp. 153–161)",
+   "summary": "The proposed test treats a securely dated early building phase as evidence favouring the named founder.",
+   "decision": "fixed",
+   "reason": "4.4 now splits the story into date of construction, founder, purpose and later teaching, and says that archaeology can bear only on the date of construction and cannot name Fatima or her legal act without an inscription or document; summary and card revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-015",
+   "severity": "high",
+   "location": "Lesson 5.1, The people around the judge and qadi table (pp. 164–166)",
+   "summary": "Professional witnesses ('udul) are conflated with the more general shuhud and with witnesses of the session.",
+   "decision": "fixed",
+   "reason": "5.1 now distinguishes the court's professional witnesses ('udul) from shuhud, the general word for witnesses including those a party brought to testify, and says that attestation and registration served as proof while validity depended on the conditions each school set (capacity, consent, terms); the table and the paragraph were revised. Partial: no named Mamluk or Ottoman record formula or manual page is cited.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-016",
+   "severity": "medium",
+   "location": "Lesson 5.1, Mamluk and Ottoman settings (pp. 165–167)",
+   "summary": "The reign-wide description of Baybars's judicial appointments omits the date and geographic sequence and implies the same arrangement allowed any litigant to find a judge of his own school in all major cities.",
+   "decision": "fixed",
+   "reason": "5.1 now dates Baybars's four chief judges to Cairo in 663/1265 (with an earlier step of reform in 661/1263) and Damascus in Muharram 664/October 1265, when judges of the other three schools were added beside the Shafi'i chief judge Ibn Khallikan, citing Mahamid, Religions 14 (2023); the claim that any litigant could find a judge of his own school is removed and jurisdiction is to be read city by city in Tyan and later studies; summary revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-017",
+   "severity": "medium",
+   "location": "Lesson 5.2, entry table and opening formula (pp. 173–175)",
+   "summary": "The diagnostic rule that an acknowledgment verb means an entry is not a dispute is too categorical: the lesson's own contested entry includes an acknowledgment of dower and denial of maintenance.",
+   "decision": "fixed",
+   "reason": "5.2 now treats the first verb as a strong clue rather than a rule, notes that an acknowledgment can sit inside a dispute (the model's admitted dower and denied maintenance) and that a sale can rest on proof of title, and asks learners to classify each head; q2 feedback, summary and card revised. Partial: no new mixed-entry exercise was added, to keep the exercise set unchanged; the model entry serves as the counterexample.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-018",
+   "severity": "high",
+   "location": "Lesson 5.2, constructed entry, maintenance claim (pp. 176–181)",
+   "summary": "The fictional judge orders four months of maintenance on proof of non-payment.",
+   "decision": "fixed",
+   "reason": "The composed court is now to be imagined as Hanafi, the model says the maintenance had earlier been fixed by the court, and 'What it shows' says the order is an invented outcome, that recovering arrears depended on the school and on prior facts such as an earlier fixing, and that current maintenance, arrears and deferred dower are three different claims. Partial: no manual page cited.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-019",
+   "severity": "medium",
+   "location": "Lesson 5.3, constructed entry A and explanation (pp. 185–190)",
+   "summary": "Entry A says Fatima appeared before the judge and acted through an agent, yet the explanation concludes she did not appear in person.",
+   "decision": "fixed",
+   "reason": "Entry A now uses an agent-as-appearing-party formula (the agent appeared and acknowledged on her behalf), and the explanation says the entry records his presence and does not state whether she was present.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-020",
+   "severity": "medium",
+   "location": "Lesson 5.3, constructed entry B, date (pp. 185–190)",
+   "summary": "The entry gives only Rabi’ as month; the Hijri calendar has Rabi’ I and Rabi’ II.",
+   "decision": "fixed",
+   "reason": "Entry B's month is now Rabi' al-Awwal.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-021",
+   "severity": "medium",
+   "location": "Lesson 5.3, constructed entry B, sanction (pp. 185–190)",
+   "summary": "The unspecified fine described as what the law sets presents a generic judicial sanction without naming a school, jurisdiction or applicable rule.",
+   "decision": "fixed",
+   "reason": "The unspecified fine 'as the law sets' is removed; the composed outcome is now only that the judge ordered him reproved, as the entry records, with no claim about a legal tariff.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-022",
+   "severity": "medium",
+   "location": "Lesson 5.4, constructed summary, worked example steps 2 and 7 (pp. 195–199)",
+   "summary": "The 80/2,000 = 4% arithmetic is right but the numerator is women named as parties, not necessarily adult residents of the town.",
+   "decision": "fixed",
+   "reason": "The constructed summary now stipulates that all 80 women are adult residents of the town, explains what would have to be removed in a real register (minors through guardians, villagers, non-residents, duplicates, unidentified parties), and worked step 2 says the division is valid only because of that stipulation and now speaks of being named as a party, not of using the court.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-023",
+   "severity": "medium",
+   "location": "Lesson 6.1, Read the source introductory sentence (pp. 204–205)",
+   "summary": "The sentence that real contracts are copyrighted editions confuses historical documents with modern editorial apparatus and translations.",
+   "decision": "fixed",
+   "reason": "The sentence that real contracts are copyrighted editions is replaced: the historical documents are no one's copyright, modern editions, transcriptions and translations may be, some transcriptions and images are open, and the lesson reproduces none only because none was checked here with its identifier and rights. Partial: no rights-checked real example added.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-024",
+   "severity": "high",
+   "location": "Lesson 6.2, Qur'an 4:4 source block, What it shows (pp. 212–215)",
+   "summary": "In addition to R1-056's attribution concern, this specific prose passage paraphrases both parts of 4:4 in English, including the second clause on voluntary remission.",
+   "decision": "fixed",
+   "reason": "The English paraphrase of both parts of 4:4 (including the clause on remission) is removed from 'What it shows'; the verse is cited by reference only, and the related review card and summary line were revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-025",
+   "severity": "medium",
+   "location": "Lesson 6.2, worked example steps 3–6 and q2 (pp. 214–217)",
+   "summary": "The 70+60=130 addition is arithmetically correct but is then treated as a claim against the husband.",
+   "decision": "fixed",
+   "reason": "Worked steps 2, 3 and 6 now separate the 70 receivable, the trousseau's 60 listed value (owned goods, not a debt, and not necessarily later market value), the 30 prompt dower already received and not necessarily held, and unknown earnings; 130 is labelled a nominal illustrative combined value, not a sum owed by the husband. The q2 deferred-dower feedback notes it is also the wife's claim, an asset, while keeping the key.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-026",
+   "severity": "high",
+   "location": "Lesson 6.4, constructed texts A/B and worked example steps 3–5, 8 (pp. 230–234)",
+   "summary": "B says Salma would release the remainder of her deferred dower if Khalid paid the maintenance and that Khalid agreed.",
+   "decision": "fixed",
+   "reason": "'What it shows', worked steps 3 to 6 and 8 and the q6 model now report a conditional agreement (if he paid, she would release the remainder of the deferred dower in return for a divorce) and say the entry records neither payment, release nor divorce; 'part' is corrected to 'remainder'.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-027",
+   "severity": "medium",
+   "location": "Lesson 7.2, source [ibnsai] (pp. 245–246)",
+   "summary": "The 2015 Consorts of the Caliphs edition credits Shawkat M.",
+   "decision": "fixed",
+   "reason": "The 2015 edition is now credited as the NYU Press page gives it: edited by Shawkat M. Toorawa, translated by the Editors of the Library of Arabic Literature, introduction by Julia Bray, foreword by Marina Warner; the text and card no longer call Toorawa the translator, and the introduction's interpretations are kept apart from Ibn al-Sa'i's text.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-028",
+   "severity": "high",
+   "location": "Lesson 7.2, explanation of mothers' status, c2 (pp. 248–251)",
+   "summary": "The lesson says some mothers remained umm walad until their sons came to the throne, implying that they might still be enslaved after the father/master's death.",
+   "decision": "fixed",
+   "reason": "The claim that some mothers remained umm walad until their sons' accession is replaced: under the Sunni doctrine of 7.1 an umm walad became free at her master's death, a title, slave origin or the label in a report does not show continuing enslavement, and for each mother origin, acknowledged maternity, manumission, the master's death and later title are to be kept apart.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-029",
+   "severity": "high",
+   "location": "Lesson 7.3, Who the eunuchs were, role discussion (pp. 256–258)",
+   "summary": "The lesson weakens the historical Sunni juristic position on human castration to general disapproval and states categorically that men were castrated before acquisition.",
+   "decision": "fixed",
+   "reason": "7.3 now gives the juristic position first: the Sunni jurists held castration of a human being prohibited, with Ibn Hajar quoted (al-Mawsu'a al-fiqhiyya 19:120-121) as saying there is no difference of opinion on it, and the report of Ibn Mas'ud (al-Bukhari no. 4787, Muslim no. 1404), all as cited in an IslamQA reference answer; practice is set against doctrine, and the categorical claims that all were castrated before acquisition and that the operation was done away from the central lands are replaced by a rule that routes are shown only for identified cases. Summary and card revised. Partial: Fath al-bari is cited through the Mawsu'a quotation.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-030",
+   "severity": "medium",
+   "location": "Lesson 7.3, constructed obituary, What it shows/does not show (pp. 259–263)",
+   "summary": "The constructed man receives a salary and house and founds a waqf, but the lesson expressly leaves his manumission unknown.",
+   "decision": "fixed",
+   "reason": "The fictional notice now states that the sultan freed him and that he bought the shops he endowed, and the text and worked step 4 explain that salary, a house or an office would not by themselves show capacity or title to endow (lesson 4.1).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-031",
+   "severity": "medium",
+   "location": "Lesson 7.4, constructed court entry C (pp. 267–272)",
+   "summary": "The entry's two witnesses testify to a master's acknowledgment of his son, but the model compresses the woman's freedom and the son's status into one ruling without recording the legal facts linking them (mother's status at birth, identity of the acknowledged child and master's death).",
+   "decision": "fixed",
+   "reason": "Constructed entry C now states the linking facts (she bore Idris while Karim's slave, Karim acknowledged Idris as his son before witnesses, Karim has died), places the invented court in the Hanafi school, and records two separate findings (the son's status, then hers); worked step 6 says the entry records one invented decision and the jurists' conditions are in the manuals, not a one-step rule.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-032",
+   "severity": "medium",
+   "location": "Lesson 8.1, reading objective and source commentary (pp. 273–282)",
+   "summary": "The task asks learners to distinguish later additions from Juzjani's testimony, but the supplied reading is a single paraphrase and the later retelling is not provided as a separately identifiable text.",
+   "decision": "fixed",
+   "reason": "Partial: no real later text could be verified, so the worked example now says the constructed retelling is practice in method only, explains that genuine later additions need an actual dated later text, and gives the comparison grid (agreement, omission, addition, uncertain dependence) with the caution that a first attestation is not proof of invention; the 8.1 objective in course.yaml was revised to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-033",
+   "severity": "medium",
+   "location": "Lesson 8.2, Shajar al-Durr coin table and source list (pp. 284–286)",
+   "summary": "The supposed material evidence is described by titles in general and no specimen is identified by mint, date, catalogue identifier or inscription transcription.",
+   "decision": "fixed",
+   "reason": "Partial: no specimen could be verified, so 8.2 now says it identifies no coin by collection, number, mint or legend, that the titles are given as the literature reports them, and that learners must find a catalogued coin of 648 and transcribe it before quoting titulature, keeping it apart from chronicle accounts of the sermon.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-034",
+   "severity": "medium",
+   "location": "Lesson 8.3, reproduction and succession section and c1 (pp. 294–297)",
+   "summary": "The argument for one mother/one son is taught as a deterministic claim that a woman had no relatives in the state and her whole interest lay in her son's success.",
+   "decision": "fixed",
+   "reason": "The one-mother/one-son rationale is now attributed to Peirce as an institutional tendency, with an explicit caution that slave origin does not prove a woman had no relatives, patrons or other interests and that documented family or patronage ties must be stated; c1 correct option and feedback (structural) and the card were revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-035",
+   "severity": "medium",
+   "location": "Lesson 8.4, early Mughal household section (pp. 303–305)",
+   "summary": "Lal's account is followed by two purported scholarly criticisms (seclusion grew stronger and men's sources obscure motives) but no critic or work is identified.",
+   "decision": "fixed",
+   "reason": "The two unattributed criticisms of Lal are now presented as questions of scope and evidence posed by the course, not claims of unnamed historians, with an instruction to find named published responses before reporting a disagreement.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-036",
+   "severity": "medium",
+   "location": "Lesson 9.1, constructed records A/B and What it shows (pp. 315–319)",
+   "summary": "The biographical notice says Yusuf married a teacher's daughter and the teacher gave him a licence.",
+   "decision": "fixed",
+   "reason": "'What it shows', the q6 rubric and model now say the notice records a marriage to a teacher's daughter, a licence from that teacher and later succession by his son, without stating that the marriage caused the licence or that the post was inherited by right.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-037",
+   "severity": "medium",
+   "location": "Lesson 9.2, constructed hospice, What it shows (pp. 324–328)",
+   "summary": "The passage says the four roles in the table appear in the invented hospice: founder, administrator, head and reader.",
+   "decision": "fixed",
+   "reason": "'What it shows' now codes founder, administrator, head, reciter and residents separately and marks listener and teacher as not evidenced in the constructed deed, warning against sliding from reader to teacher or resident to listener.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-038",
+   "severity": "low",
+   "location": "Lesson 9.4, source [ragab] (p. 338)",
+   "summary": "Ragab's book is cited as Cambridge 2018 with no edition qualification, although Cambridge's first print and online publication was 2015.",
+   "decision": "fixed",
+   "reason": "Ragab's book is now dated 2015, the first Cambridge publication confirmed on the publisher's page.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-039",
+   "severity": "high",
+   "location": "Lesson 9.4, The bimaristan as an endowed institution, c1 (pp. 339–341)",
+   "summary": "The lesson says the Mansuri hospital's deed and opening belong to 683/1284.",
+   "decision": "fixed",
+   "reason": "Partial: construction is now dated 683/1284 to 684/1285 from the Discover Islamic Art entry, and the lesson says the endowment documents are dated separately and that their dates and archive references are to be taken from the studies; the hujja number and Safar 685 dates were not added because the archival record itself was not opened. Cloze, rubric, model, summary and card revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-040",
+   "severity": "medium",
+   "location": "Lesson 9.4, constructed hospital summary and What it shows (pp. 343–346)",
+   "summary": "The summary claims learners can extract a pay scale from chief physician downward, but the fictional document supplies no amounts or ranks below the highest-paid chief physician.",
+   "decision": "fixed",
+   "reason": "'What it shows' and the worked-example step now say the summary gives a single statement about pay (the chief physician receives the most) and leaves every other amount unspecified, so no scale below him can be drawn; the summary line no longer claims pay by rank.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-041",
+   "severity": "medium",
+   "location": "Lesson 10.1, worked source and classification of public practices (pp. 347–355)",
+   "summary": "Ibn al-Hajj's judgments are historical Sunni moral discourse, but teaching the complaints only as a window on behaviour can erase which particular practices he objects to and on what grounds.",
+   "decision": "fixed",
+   "reason": "10.1 now separates Ibn al-Hajj's Maliki normative objections (which practice, on what ground, in his own Sunni frame) from Lutfi's modern social-history reading, attributes the latter to her as method rather than the source's meaning, replaces the 'women should stay home' gloss, and asks for both to be recorded for each complaint.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-042",
+   "severity": "medium",
+   "location": "Lesson 10.2, midwife and broker discussion (pp. 358–361)",
+   "summary": "The discussion states that midwives' testimony mattered and that their word was heard as if acceptance had a uniform procedural effect.",
+   "decision": "fixed",
+   "reason": "Partial: the midwife paragraph no longer treats her word as having a uniform legal effect; it says the Sunni schools set rules (number, probity, subject) for women's statements in matters men could not examine, that the lesson names no manual or chapter, and that the opinions show her as a recognised figure; the classify item text and the card were revised (classify keys unchanged). No named manual was added (not verified).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-043",
+   "severity": "high",
+   "location": "Lesson 10.3, Law and practice together (pp. 367–370)",
+   "summary": "Shatzmiller's actual abstract emphasizes guardianship (wilaya) and interdiction (hajr) as constraints on effective control of property, not merely discrepancies between discourse of seclusion and practical ownership.",
+   "decision": "fixed",
+   "reason": "Confirmed from the article's abstract: 10.3 now names guardianship (wilaya) and interdiction (hajr) as the constraints Shatzmiller identifies on women's effective control of property in adulthood, separates Maliki doctrine, its application in documents, and her academic argument, and keeps gifts as a narrower question; the q6 model was revised to match.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-044",
+   "severity": "medium",
+   "location": "Lesson 10.4, source and school position attribution (pp. 374–382)",
+   "summary": "The course's source commentary states that all schools had to read the specific report in Malik's Muwatta.",
+   "decision": "fixed",
+   "reason": "The 'all schools had to read it' claim is removed: 10.4 now says the report and its parallel versions were cited in particular juristic discussions and that the version a given author used must be checked in his own text.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-045",
+   "severity": "medium",
+   "location": "Lesson 11.1, Ottoman decree timeline (pp. 385–388)",
+   "summary": "The explanation of the 1917 decree's short duration jumps from enactment to dissolution of the empire and the Turkish Republic's civil code.",
+   "decision": "fixed",
+   "reason": "The 1919 repeal is now stated in the prose and as its own row in the timeline table, distinguished from continued use in successor states (Syria, Jordan, Lebanon, Palestinian Muslims in Israel) and from the 1926 Turkish civil code.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-046",
+   "severity": "medium",
+   "location": "Lesson 11.1, Egypt minimum age statement (pp. 386–388)",
+   "summary": "The lesson says only a law of the early 1920s set minimum ages for marriage registration.",
+   "decision": "fixed",
+   "reason": "Partial: Law 56 of 1923 and its ages could not be confirmed on an opened page, so the lesson now says that another early-1920s law, not identified here, dealt with minimum ages for registering a marriage, and distinguishes that procedural rule from validity in law.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-047",
+   "severity": "high",
+   "location": "Lesson 11.1, Mecelle article 39, What it shows (pp. 388–390)",
+   "summary": "The lesson asserts article 39 is the legal ground for a later state commission's choice of another school's rules.",
+   "decision": "fixed",
+   "reason": "'What it shows' now says article 39 is a general maxim, not a grant of authority to choose rules across schools; the reformers' use of selection is attributed to historians such as Anderson and Coulson, and the restriction to custom-based rulings is labelled an interpretation to be attributed to a named commentary.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-048",
+   "severity": "high",
+   "location": "Lesson 11.2, fictional A/B case and What it shows (pp. 395–400)",
+   "summary": "The model asserts both paragraphs are accurate, but the eighteenth-century town and twentieth-century state/code are unspecified.",
+   "decision": "fixed",
+   "reason": "Partial: the composed A/B paragraphs are now presented as a hypothetical; 'What it shows' no longer calls them accurate, says town, century, state and code are unspecified so neither the judge's freedom to consult other schools nor the woman's independence from an advocate can be known, and asks for one real pre-code jurisdiction and one real code; paragraph B softened ('might no longer need').",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-049",
+   "severity": "medium",
+   "location": "Lesson 11.3, Languages and why they matter; c1 (pp. 402–404)",
+   "summary": "The language-to-audience matching key treats Arabic, Fulfulde and Hausa as exclusive audience categories.",
+   "decision": "fixed",
+   "reason": "Language is now described as one clue, not proof of audience, with multilingual scholars, oral translation and ajami circulation noted and the poem's address, dedication, occasion and circulation required; the c1 explanation and classify feedback were revised (keys unchanged).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-050",
+   "severity": "medium",
+   "location": "Lesson 11.3, Verse as a method of teaching (pp. 403–408)",
+   "summary": "The course says poems are instruction and not diary and should not be read for private feelings, yet lists elegies and writings about her own life among the works.",
+   "decision": "fixed",
+   "reason": "The blanket 'instruction not diary' rule is replaced by a distinction between instructional poems, elegies, autobiographical passages and praise, with criteria for reading an expression of feeling as evidence of self-presentation while remembering it is a composed public statement.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-051",
+   "severity": "medium",
+   "location": "Lesson 11.4, Hossain chronology and ordering exercise (pp. 412–416)",
+   "summary": "The 1911 Calcutta school is described as a foundation without mentioning the earlier school she opened in Bhagalpur in 1909.",
+   "decision": "fixed",
+   "reason": "Checked against Banglapedia: 11.4 now says she first opened her girls' school in Bhagalpur on 1 October 1909 and re-established it in Calcutta on 16 March 1911; the order exercise gained a 1909 item and the 1911 item now reads 're-establishes' (structural).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-052",
+   "severity": "medium",
+   "location": "Lesson 12.1, choosing case, worked example step 4 (pp. 423–425)",
+   "summary": "The example selects the Baghdadiyya as best candidate despite conceding it has not checked whether the essential deed wording exists in the named studies and has not identified a notice about the same institution rather than hospices generally.",
+   "decision": "fixed",
+   "reason": "Worked step 4 now says C has not yet passed the availability test (deed wording in a published study and a notice about the Baghdadiyya itself are both unverified) and is a provisional candidate; the fallback now says C fails test 2 if the conditions cannot be found and the student moves to candidate B.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-053",
+   "severity": "high",
+   "location": "Lesson 12.2, constructed sources, What it does not show, worked example step 5 (pp. 432–435)",
+   "summary": "The notice is explicitly written in 716 AH and the chronicle in 760 AH, but the lesson asks whether the earlier notice used the later chronicle and says only comparing wording could establish this.",
+   "decision": "fixed",
+   "reason": "The impossible direction is corrected: on the constructed dates the 716 notice cannot have used the 760 chronicle, so 'What it does not show' and worked step 5 now ask whether the chronicle used the notice or both drew on a shared informant or family account.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-054",
+   "severity": "medium",
+   "location": "Lesson 12.2, worked example steps 2, 4 and 6 (pp. 433–435)",
+   "summary": "The notice reports that Fatima married twice and left a daughter, not that she was widowed.",
+   "decision": "fixed",
+   "reason": "The three-source convergence is limited to a woman named Fatima founding a house for women; widowhood is attributed to the chronicle and deed only (the notice says she married twice), and the daughter is no longer treated as support for an estate balance (What it shows, steps 2, 4 and 6).",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-055",
+   "severity": "medium",
+   "location": "Lesson 12.3, worked example and exercise assessment (pp. 441–446)",
+   "summary": "The lesson evaluates fairness partly by giving each position two to three sentences.",
+   "decision": "fixed",
+   "reason": "Equal length is no longer the fairness test: 12.3 now uses an attributed thesis with pinpoint citation, evidence, material caveats, the real point of disagreement and uncertainty, allowing different space for differently scoped arguments; worked step 6 revised.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-056",
+   "severity": "medium",
+   "location": "Lesson 12.4, What it shows and worked example step 5 (pp. 451–454)",
+   "summary": "The model says the judge adapted the founder's conditions, but the supplied deed contains no restriction on lease duration and expressly prioritizes upkeep.",
+   "decision": "fixed",
+   "reason": "'What it shows', worked step 5 and the models now say the judge's leave may implement the deed (no lease limit, upkeep first) rather than modify it, and the deed is classed as a documentary record of the founding containing prescriptive conditions, matching the review table.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  },
+  {
+   "id": "CSP511-R2-057",
+   "severity": "medium",
+   "location": "Lesson 12.4, constructed sources A/B and What it shows (pp. 451–454)",
+   "summary": "The deed is dated Muharram 780 AH and the court entry Safar 781 AH.",
+   "decision": "fixed",
+   "reason": "'Within a year' is replaced by 'about a year and a month later (Muharram 780 to Safar 781; the days are not given)'.",
+   "commit": "125b76b00e2c8c83b6511c844c8467a0ff64a815"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-04",
+   "02-02",
+   "02-03",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "08-03",
+   "08-04",
+   "11-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

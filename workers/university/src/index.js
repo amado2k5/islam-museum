@@ -36,15 +36,14 @@ async function channelOf(env, now) {
 export default {
   async fetch(request, env) {
     const head = request.method === "HEAD";
-    // R5-11: kept out of search engines unless the environment says exactly "allow" and the live release is not a preview.
-    let noindex = robotsDisallowed(env);
+    // Crawlers allowed everywhere (founder, 13 December 2026), preview included; draft labels stay on pages.
+    const noindex = robotsDisallowed(env);
     const build = (body, status, headers, scriptHashes = []) => new Response(head || status === 304 ? null : body, { status, headers: { ...headers, ...securityHeaders({ noindex, scriptHashes }) } });
     if (request.method !== "GET" && !head) return build(null, 405, { allow: "GET, HEAD", "cache-control": "no-store" });
 
     const url = new URL(request.url);
     // The pointer is read first, so that every answer, redirects and errors included, knows whether a preview is live.
     const { channel, hashes } = await channelOf(env, Date.now());
-    if (!channel || channel.target === "preview") noindex = true;
     if (url.pathname === "/robots.txt" && noindex) return build(ROBOTS_DISALLOW_TEXT, 200, { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" });
 
     const target = resolve(url.pathname);

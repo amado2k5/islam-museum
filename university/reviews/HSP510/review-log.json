@@ -1,0 +1,1129 @@
+{
+ "course": "HSP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 356,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T22:19:02Z",
+  "chat_ended": "2026-12-12T22:34:48Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (86 findings): ChatGPT extracted the whole 356-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (31 findings, ids HSP510-R2-*): a further selective pass at our request over the later lessons. Model not shown in the interface. Narrator entries, dates and rules were checked against online transcriptions of Taqrib al-Tahdhib, Ibn al-Salah's Muqaddima, Nuzhat al-Nazar and related works (not printed editions) and museum records; the composed practice chains are labelled as composed.",
+  "review_file": "reviews/HSP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HSP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 1,
+   "high": 56,
+   "medium": 58,
+   "low": 2
+  },
+  "total": 117,
+  "by_decision": {
+   "fixed": 117,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HSP510-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–20; all modules",
+   "summary": "Worked blocks use placeholder locators.",
+   "decision": "fixed",
+   "reason": "partial: [n] placeholders in citations removed; real Taqrib entry numbers and classical passages added where read online; other examples labelled composed or made up; scope note added. Edition pages for real reports are still not supplied.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-002",
+   "severity": "medium",
+   "location": "Specification, description; 1.1, 3.1, 7.1",
+   "summary": "Absolute claim that nothing can be said before every link is identified.",
+   "decision": "fixed",
+   "reason": "Rewritten in lesson 1.1 and the course description: person-specific claims depend on identity, open links are stated.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-003",
+   "severity": "medium",
+   "location": "Specification, hours and assessment",
+   "summary": "Hours and workload not set out.",
+   "decision": "fixed",
+   "reason": "Formative text now gives 60+12+5+3 = 80 hours as estimates.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-004",
+   "severity": "medium",
+   "location": "Specification, terms; all modules",
+   "summary": "Uncommon English labels without Arabic terms or siglum key.",
+   "decision": "fixed",
+   "reason": "partial: Arabic terms and plain glosses in 1.1; Arabic siglum list in 2.2; Arabic vowelled pairs in 5.1.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-005",
+   "severity": "high",
+   "location": "Specification, authentic assessment; 12.2–12.3",
+   "summary": "Two assessments required even where none or one exists.",
+   "decision": "fixed",
+   "reason": "Brief and lessons 12.2, 12.3 now allow 'one located' or 'none located' with search log, and candidate-specific quotations for unresolved links.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-006",
+   "severity": "medium",
+   "location": "Specification, formative and labs; 4.4, 8.4, 9.4, 12.2",
+   "summary": "Retry variation and lab behaviour claimed without evidence.",
+   "decision": "fixed",
+   "reason": "partial: varied retries and step checking marked as planned; composed keyed fallbacks in 3.4, 4.4, 12.2; scope note says tools are not tested. No software testing done.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-007",
+   "severity": "medium",
+   "location": "1.1, Women’s names; 1.2, How categories differ; 3.1; 4.2",
+   "summary": "Anonymous persons sent to module 9 instead of 7.",
+   "decision": "fixed",
+   "reason": "Cross-references corrected across the course (also other wrong module numbers).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-008",
+   "severity": "medium",
+   "location": "1.1, five parts; glossary",
+   "summary": "Nisba defined as ending in -i with al-Bazzaz as example.",
+   "decision": "fixed",
+   "reason": "Occupational by-names now distinguished.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-009",
+   "severity": "medium",
+   "location": "1.1, worked full name",
+   "summary": "Al-Zuhri lineage shortened without saying so.",
+   "decision": "fixed",
+   "reason": "Marked as shortened, with the fuller lineage from Taqrib no. 6296.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-010",
+   "severity": "medium",
+   "location": "1.1, c2 and q3/q6",
+   "summary": "Exercises test only some name parts; model claims pages.",
+   "decision": "fixed",
+   "reason": "c2 and q3 extended to all kinds; model cites the Taqrib number.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-011",
+   "severity": "medium",
+   "location": "1.2, categories and common mistakes; 4.1",
+   "summary": "Shared names treated as full names only.",
+   "decision": "fixed",
+   "reason": "Overlap with bare shared names stated from Ibn al-Salah type 54.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-012",
+   "severity": "medium",
+   "location": "1.2, compound example; q6",
+   "summary": "Aqil/Uqayl pair without identities.",
+   "decision": "fixed",
+   "reason": "Sourced to Ibn Hajar's Nuzha (Naysabur and al-Faryab).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-013",
+   "severity": "medium",
+   "location": "1.3, list as syllabus",
+   "summary": "Module map in 1.3 wrong.",
+   "decision": "fixed",
+   "reason": "Map corrected.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-014",
+   "severity": "high",
+   "location": "1.3, kinds of knowledge, q4, review cards",
+   "summary": "Course order presented as Ibn Hajar's; q4 depends on it.",
+   "decision": "fixed",
+   "reason": "List rewritten in the Nuzha's order, shared and alike names moved out of the conclusion, q4, q3, passage, model and summary updated.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-015",
+   "severity": "high",
+   "location": "1.4, source, worked example, q6",
+   "summary": "'Real' Bukhari chain without number.",
+   "decision": "fixed",
+   "reason": "partial: labelled as composed for the course on the pattern of Kufan chains; no full six-link real case added.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-016",
+   "severity": "medium",
+   "location": "1.4, why not look up; review card",
+   "summary": "Unsupported generalisation that most chains are undiscussed.",
+   "decision": "fixed",
+   "reason": "Limited to some chains not discussed in references the learner can reach.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-017",
+   "severity": "medium",
+   "location": "2.1–2.3, coverage and sigla; 2.4 pre1",
+   "summary": "Coverage abbreviated as the Six.",
+   "decision": "fixed",
+   "reason": "Scope (other works and distinction entries) stated in 2.1.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-018",
+   "severity": "medium",
+   "location": "2.1, chronology exercise c1",
+   "summary": "Order of death presented as dependence.",
+   "decision": "fixed",
+   "reason": "Labelled a timeline; direct line of revision stated separately.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-019",
+   "severity": "high",
+   "location": "2.1–2.2, every teacher/student has a siglum; q4",
+   "summary": "Contradiction on whether every teacher or student has a siglum.",
+   "decision": "fixed",
+   "reason": "Corrected: sigla only where recorded; absence proves nothing; not proof of hearing.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-020",
+   "severity": "medium",
+   "location": "2.2, list of sigla",
+   "summary": "Supplementary works grouped under one vague siglum.",
+   "decision": "fixed",
+   "reason": "Arabic sigla with expansions from the Taqrib preface.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-021",
+   "severity": "high",
+   "location": "2.2, source Hammad entry; worked example",
+   "summary": "Hammad entry shows illustrative sigla as data.",
+   "decision": "fixed",
+   "reason": "partial: invented sigla removed; Taqrib no. 1498 given; no real Tahdhib al-Kamal excerpt.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-022",
+   "severity": "high",
+   "location": "2.3, twelve ranks; 10.3",
+   "summary": "Ranks 6, 8 and 10 mistranslated.",
+   "decision": "fixed",
+   "reason": "Ranks rewritten from the Taqrib preface, with the propagandist note in rank 5.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-023",
+   "severity": "high",
+   "location": "2.3, generations, date rule, c2/q1/q6; 8.1–8.4",
+   "summary": "Death-date rule lacks exceptions; group 6 called Successors.",
+   "decision": "fixed",
+   "reason": "Exception clause added; fifth and sixth defined; categories renamed in 2.3 and 8.1.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-024",
+   "severity": "medium",
+   "location": "2.3, q6 second decoded entry",
+   "summary": "Five sample entries not supplied.",
+   "decision": "fixed",
+   "reason": "Five real decoded entries with numbers, one with no death date.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-025",
+   "severity": "high",
+   "location": "2.3, using generation",
+   "summary": "Different generations said to exclude.",
+   "decision": "fixed",
+   "reason": "Generation now contextual; dates exclude; reference to module 8.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-026",
+   "severity": "high",
+   "location": "2.4, pre2 and Thiqat",
+   "summary": "Ibn Hibban criticism with no named critic.",
+   "decision": "fixed",
+   "reason": "Attributed to Ibn Hajar's Lisan al-Mizan introduction, with Ibn Hibban's rule stated.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-027",
+   "severity": "high",
+   "location": "2.4, worked example step 2; model",
+   "summary": "Failed search treated as absence from the Six.",
+   "decision": "fixed",
+   "reason": "Rewritten as 'not located under the forms tried'; example labelled made up. partial: no real Musnad narrator.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-028",
+   "severity": "high",
+   "location": "3.1, rule, c2/q2/q3/summary/cards; 3.2, 3.4; 4.2–4.4; 8.4; 12.1",
+   "summary": "One match in incomplete lists treated as established.",
+   "decision": "fixed",
+   "reason": "Class definitions and keys revised in 3.1, 3.4, 4.4, 5.3, 12.1, 12.2; dependence of sources stated.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-029",
+   "severity": "high",
+   "location": "3.1, q4, model; 3.4 q4; 4.3 pre2; 7.3; 10.4",
+   "summary": "Uncited consequence that a chain cannot be assessed.",
+   "decision": "fixed",
+   "reason": "Removed; Ibn Hajar's remark limited to two trustworthy candidates; no consequence drawn.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-030",
+   "severity": "medium",
+   "location": "3.1, source list; 3.4 source list",
+   "summary": "Bare-name material cited to an unspecified chapter.",
+   "decision": "fixed",
+   "reason": "Cited as type 54, sixth division (no page number given).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-031",
+   "severity": "critical",
+   "location": "3.2, students of the Sufyans, c2/q4; 3.4 c2/q6",
+   "summary": "Ahmad and Ibn al-Madini said to have heard al-Thawri.",
+   "decision": "fixed",
+   "reason": "Removed; both now point only to Ibn 'Uyayna by birth dates; al-Dhahabi's old students named; c2, q4, model, cards and 3.4 cases rebuilt.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-032",
+   "severity": "high",
+   "location": "3.2, rule for Hammads, c3, source, q6",
+   "summary": "Hammad rule misattributed; Affan keyed as both.",
+   "decision": "fixed",
+   "reason": "Rewritten from al-Dhahabi's section and Ibn al-Salah (Ibn Khallad, al-Dhuhli, Affan); Musaddad verified.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-033",
+   "severity": "high",
+   "location": "3.2, why Hammads matter",
+   "summary": "Unattributed claims on Ibn Salama and al-Bukhari.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's words and sigla quoted; no motive inferred.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-034",
+   "severity": "high",
+   "location": "3.3, worked example; recensions",
+   "summary": "Four evidences asserted with no case.",
+   "decision": "fixed",
+   "reason": "Replaced by two real entries from Hady al-sari chapter 7 and a probable-class worked case with dependence noted.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-035",
+   "severity": "medium",
+   "location": "3.4, report on Abd Allah, source and cards",
+   "summary": "City rule blurred with a 'further city'.",
+   "decision": "fixed",
+   "reason": "Salama b. Sulayman's and al-Khalili's statements separated; al-Kifaya citation removed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-036",
+   "severity": "high",
+   "location": "3.4, six cases and model",
+   "summary": "No six chains; impossible Ahmad parallel.",
+   "decision": "fixed",
+   "reason": "partial: six composed fragments with a key, one unresolved; example replaced. Real chains left to the learner.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-037",
+   "severity": "high",
+   "location": "4.1, Ibn al-Salah’s kinds and model",
+   "summary": "Taxonomy of shared names wrong.",
+   "decision": "fixed",
+   "reason": "Seven divisions restored with Ibn al-Salah's examples.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-038",
+   "severity": "medium",
+   "location": "4.1, six Khalils; 4.2",
+   "summary": "Six Khalils details and coverage.",
+   "decision": "fixed",
+   "reason": "Coverage and discriminators restored.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-039",
+   "severity": "high",
+   "location": "4.2, read the source; 4.4",
+   "summary": "Synthetic al-Khatib entry used as real.",
+   "decision": "fixed",
+   "reason": "Passage and worked example relabelled composed; real Taqrib entries used.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-040",
+   "severity": "medium",
+   "location": "4.2, purpose of reports, q1 and cards",
+   "summary": "Authorial purpose inferred from the reports.",
+   "decision": "fixed",
+   "reason": "Presented as the course's inference; report is evidence of an attribution only.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-041",
+   "severity": "high",
+   "location": "4.3, Ibn Jabir and Ibn Tamim, c2 and model",
+   "summary": "Unnamed critics and an allegation of passing off.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's Taqrib judgments quoted; allegation removed; Abu Usama claim replaced by an instruction to read critics' statements.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-042",
+   "severity": "medium",
+   "location": "4.3, disputed class and cross-references",
+   "summary": "'Disputed' as a fourth class; wrong module.",
+   "decision": "fixed",
+   "reason": "Disputed is now a flag; references point to module 10.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-043",
+   "severity": "high",
+   "location": "4.4, circles table",
+   "summary": "Harb b. Shaddad listed as al-Alhani's student.",
+   "decision": "fixed",
+   "reason": "Confirmed wrong in Tahdhib al-Tahdhib; replaced with its listed students.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-044",
+   "severity": "medium",
+   "location": "4.4, source and q6",
+   "summary": "Unverified generations; incomplete worksheet.",
+   "decision": "fixed",
+   "reason": "Set, generations and four composed decisions supplied.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-045",
+   "severity": "medium",
+   "location": "4.4, flagging probable decisions, q3",
+   "summary": "Student under both classed probable.",
+   "decision": "fixed",
+   "reason": "Now unresolved.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-046",
+   "severity": "high",
+   "location": "5.1, four pairs; source; cards",
+   "summary": "Sallam/Salam exceptions incomplete.",
+   "decision": "fixed",
+   "reason": "All five from type 53.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-047",
+   "severity": "high",
+   "location": "5.1–5.4, Arabic script and reading practice",
+   "summary": "Script-level lessons without Arabic.",
+   "decision": "fixed",
+   "reason": "partial: vowelled Arabic pairs with descriptions in 5.1 only; no edition variants.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-048",
+   "severity": "medium",
+   "location": "5.2, historical survey and worked example",
+   "summary": "Unnamed bearers in Hizam/Haram survey.",
+   "decision": "fixed",
+   "reason": "partial: claims of counts and disputed bearers removed; learner records what each work lists. No side-by-side entries supplied.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-049",
+   "severity": "high",
+   "location": "5.3, two classical examples and source",
+   "summary": "Musa example without the other man.",
+   "decision": "fixed",
+   "reason": "Abu 'Isa al-Khuttali and the pronunciation dispute added (type 55, Taqrib 6994).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-050",
+   "severity": "low",
+   "location": "5.3–5.4, textual errors references",
+   "summary": "Errors sent to module 10.",
+   "decision": "fixed",
+   "reason": "Corrected to module 11.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-051",
+   "severity": "high",
+   "location": "5.4, worked example",
+   "summary": "Edition disagreement without data.",
+   "decision": "fixed",
+   "reason": "partial: example labelled made up; unverified wording of a Taqrib fixing removed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-052",
+   "severity": "medium",
+   "location": "6.1, nicknames bibliography",
+   "summary": "Nickname books not identifiable.",
+   "decision": "fixed",
+   "reason": "partial: al-Shirazi named as Ibn al-Salah names him; unverified death date removed; no edition for Ibn al-Jawzi.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-053",
+   "severity": "high",
+   "location": "6.2, source and worked example",
+   "summary": "Preface paraphrase and cases without identities.",
+   "decision": "fixed",
+   "reason": "partial: preface summary marked unchecked; worked case labelled made up. No real cases supplied.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-054",
+   "severity": "high",
+   "location": "6.3, tadlis al-shuyukh, example",
+   "summary": "Abu Sa'id example without source; intent implied.",
+   "decision": "fixed",
+   "reason": "Replaced by Ibn al-Salah's Ibn Mujahid example and the Nuzha's al-Kalbi case; motives limited to Ibn al-Salah's four.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-055",
+   "severity": "high",
+   "location": "6.4, merge/split cases",
+   "summary": "No three documented merge/split cases.",
+   "decision": "fixed",
+   "reason": "partial: lesson says the course does not yet supply them; passage labelled composed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-056",
+   "severity": "medium",
+   "location": "7.1, anonymous pilgrim example",
+   "summary": "Pilgrimage questioner not named.",
+   "decision": "fixed",
+   "reason": "al-Aqra' b. Habis as Ibn al-Salah type 59 reports, from another narration of Ibn 'Abbas; no collection number.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-057",
+   "severity": "medium",
+   "location": "7.2, reading of anonymous books",
+   "summary": "Three entries and arrangements unpinned.",
+   "decision": "fixed",
+   "reason": "partial: arrangement claims softened, introduction summary labelled composed; no real al-Khatib entries.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-058",
+   "severity": "high",
+   "location": "7.3, reliable man told me",
+   "summary": "'Reliable man' views without exact attribution.",
+   "decision": "fixed",
+   "reason": "Rewritten from Ibn al-Salah type 23 and the Nuzha; unsupported chain statement attributed to Ibn al-Salah removed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-059",
+   "severity": "high",
+   "location": "7.4, route tracing",
+   "summary": "Route tracing remains an outline; index overstated.",
+   "decision": "fixed",
+   "reason": "partial: index coverage caveat added, questioner attributed; record labelled made up; no two real routes.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-060",
+   "severity": "medium",
+   "location": "8.1, generation practice",
+   "summary": "Ten generation assignments not keyed.",
+   "decision": "fixed",
+   "reason": "Ten real entries with numbers added.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-061",
+   "severity": "medium",
+   "location": "8.2, dual dates",
+   "summary": "Year conversion and inferred births.",
+   "decision": "fixed",
+   "reason": "Both CE years where only the Hijri year is known; inferred births marked.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-062",
+   "severity": "medium",
+   "location": "8.2, possibility of meeting",
+   "summary": "Fixed age threshold for hearing.",
+   "decision": "fixed",
+   "reason": "Birth after death is the hard exclusion; age judged by discernment (Nuzha).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-063",
+   "severity": "medium",
+   "location": "8.3, earlier/later example",
+   "summary": "Earlier-and-later example unnamed.",
+   "decision": "fixed",
+   "reason": "Replaced by al-Sarraj, al-Bukhari (256) and al-Khaffaf (393) from type 46.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-064",
+   "severity": "high",
+   "location": "8.4, timeline table and cases",
+   "summary": "Three Yahyas lack numbers; al-Umawi excluded without birth.",
+   "decision": "fixed",
+   "reason": "Entry numbers, inferred births (about 114, 120) and Taqrib dates added.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-065",
+   "severity": "medium",
+   "location": "9.1, nisbas",
+   "summary": "Nisba examples need entries and testing.",
+   "decision": "fixed",
+   "reason": "partial: composed example and Miqsam corrected; al-Ansab content no longer asserted; no annotated entry set.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-066",
+   "severity": "high",
+   "location": "9.2, Ismail b. Ayyash",
+   "summary": "Regional judgment attributed to two critics without words.",
+   "decision": "fixed",
+   "reason": "Replaced with Ibn Hajar's Taqrib no. 473; learner quotes earlier critics separately.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-067",
+   "severity": "high",
+   "location": "9.3, Tarikh Baghdad",
+   "summary": "Chain treated as evidence of place.",
+   "decision": "fixed",
+   "reason": "Corrected; worked example and passage labelled composed. partial: no real visitor entry.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-068",
+   "severity": "medium",
+   "location": "9.4, network and cross-checks",
+   "summary": "Common-teacher exercise unbounded; dependence ignored.",
+   "decision": "fixed",
+   "reason": "partial: resolve-then-compare method with a real-name drill and dependence note.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-069",
+   "severity": "medium",
+   "location": "10.1, early corrections",
+   "summary": "Account of the reading to Abu Zur'a unverified.",
+   "decision": "fixed",
+   "reason": "partial: softened to what the learner must read in the opening; summary marked unchecked.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-070",
+   "severity": "high",
+   "location": "10.2, one disputed person in three books",
+   "summary": "No real disputed person in three books.",
+   "decision": "fixed",
+   "reason": "partial: lesson now says no verified case is supplied and the illustration is invented; teacher dependence removed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-071",
+   "severity": "high",
+   "location": "10.3, unknown narrator and assessment",
+   "summary": "Unnamed holders on the unknown narrator; wuhdan as one route.",
+   "decision": "fixed",
+   "reason": "Rewritten with al-Khatib, Ibn al-Salah and Ibn Hajar separately; one student, not one report.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-072",
+   "severity": "high",
+   "location": "10.4, reporting unresolved identity",
+   "summary": "Preferred Hammad without chain or evidence.",
+   "decision": "fixed",
+   "reason": "Model replaced by a composed unresolved case grounded in al-Dhahabi; invented page numbers removed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-073",
+   "severity": "medium",
+   "location": "11.1, tashif/tahrif taxonomy",
+   "summary": "Tashif/tahrif taxonomy wrong.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's dots/vowels distinction and Ibn al-Salah's eye/ear division restored; 11.1 objective changed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-074",
+   "severity": "medium",
+   "location": "11.1, classical bibliography",
+   "summary": "al-Khattabi keyed to al-Daraqutni.",
+   "decision": "fixed",
+   "reason": "Separate source with edition; al-Daraqutni's authorship attributed to Ibn al-Salah and Ibn Hajar.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-075",
+   "severity": "high",
+   "location": "11.2, Tuhfat al-ashraf",
+   "summary": "Tuhfa described as giving full chains.",
+   "decision": "fixed",
+   "reason": "Described as an index; learner opens the collection.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-076",
+   "severity": "high",
+   "location": "11.3, correction note",
+   "summary": "Correction note asserts origin in this print.",
+   "decision": "fixed",
+   "reason": "Origin unknown without printing history; conditional class.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-077",
+   "severity": "medium",
+   "location": "11.4, databases",
+   "summary": "Database exercise without record; invalid level.",
+   "decision": "fixed",
+   "reason": "Composed record with identifiers and snapshot date; one level.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-078",
+   "severity": "high",
+   "location": "12.1, evidence ranking and worked example; 12.2–12.4",
+   "summary": "'al-Dhahabi's rule' on Sufyan from 'Amr unsupported.",
+   "decision": "fixed",
+   "reason": "The Siyar passage does give a rule on the two Sufyans, by the students' age; restated correctly and the 'Amr version removed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-079",
+   "severity": "high",
+   "location": "12.1, evidence hierarchy",
+   "summary": "Rigid hierarchy and counting of derivative sources.",
+   "decision": "fixed",
+   "reason": "Context and dependence added; Case B and C made consistent.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-080",
+   "severity": "high",
+   "location": "12.2, full case lab",
+   "summary": "No complete two-chain model.",
+   "decision": "fixed",
+   "reason": "partial: two composed fragments with a key from Taqrib entries; second-scholar column left to the learner.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-081",
+   "severity": "high",
+   "location": "12.3, drafting file",
+   "summary": "Model without entries; absence used to reject.",
+   "decision": "fixed",
+   "reason": "Entry numbers added; 'excluded' distinguished from 'not supported'.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-082",
+   "severity": "high",
+   "location": "12.4, route-analysis worked example",
+   "summary": "Shared node taken to locate a variant.",
+   "decision": "fixed",
+   "reason": "Origin of variant left open; one level used.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-083",
+   "severity": "high",
+   "location": "All modules, reading objectives and worked examples",
+   "summary": "Arabic-reading objectives without Arabic access.",
+   "decision": "fixed",
+   "reason": "partial: short Arabic excerpts from al-Dhahabi in 3.2; scope note says what can be done without a library. No source packet.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-084",
+   "severity": "medium",
+   "location": "All modules, especially 1.1, 4.4, 7.3, 10.3",
+   "summary": "Above/below direction ambiguous.",
+   "decision": "fixed",
+   "reason": "Direction defined in 1.1 and scope notes.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-085",
+   "severity": "high",
+   "location": "All modules, assessment language",
+   "summary": "Generic 'critics say' attributions.",
+   "decision": "fixed",
+   "reason": "Named or removed in the affected lessons; made-up examples labelled.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-086",
+   "severity": "low",
+   "location": "4.4, partner worksheet; course-wide practice",
+   "summary": "Partner exchange as default.",
+   "decision": "fixed",
+   "reason": "Self-check against keys (4.4, 10.4, 12.3).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-001",
+   "severity": "medium",
+   "location": "3.3, pp. 93–94 and 96, Original or gloss; q4 and summary",
+   "summary": "Gloss treated as early evidence.",
+   "decision": "fixed",
+   "reason": "Conditional on who added it and when; q4 and summary updated.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-002",
+   "severity": "medium",
+   "location": "4.1, p. 107, six Khalils, fifth and sixth entries",
+   "summary": "Fifth and sixth Khalil discriminators missing.",
+   "decision": "fixed",
+   "reason": "Restored with a table.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-003",
+   "severity": "high",
+   "location": "4.2, pp. 116–117; 4.4, pp. 126–132, candidate scope, lab and model",
+   "summary": "Muhammad b. Ziyad said to be two in the Six.",
+   "decision": "fixed",
+   "reason": "All five Taqrib entries tabulated; the pair called selected candidates; lists verified in Taqrib.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-004",
+   "severity": "medium",
+   "location": "4.4, pp. 127, 130–132, c1/c2 and summary",
+   "summary": "al-Alhani siglum not decoded.",
+   "decision": "fixed",
+   "reason": "Both printed forms reported (Taqrib transcription kh 4, Tahdhib al-Tahdhib bkh 4); learner compares editions.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-005",
+   "severity": "high",
+   "location": "5.1, pp. 135, 138–139, four classical pairs, c3, q6, review cards",
+   "summary": "'Imara dispute erased.",
+   "decision": "fixed",
+   "reason": "Dispute stated in 5.1 text, match item and card.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-006",
+   "severity": "high",
+   "location": "5.1, pp. 135, 138–139, c3/q6/cards; 5.2 pre2",
+   "summary": "'Abida exception only al-Salmani, no scope.",
+   "decision": "fixed",
+   "reason": "Four names with the three-book scope; Abu 'Ubayda separate.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-007",
+   "severity": "medium",
+   "location": "5.1, pp. 134–135, c1, c3, q3; 5.2, pp. 141, 144–145, reading Hizam/Haram",
+   "summary": "Hizam/Haram vowels omitted.",
+   "decision": "fixed",
+   "reason": "Vowels and dot both taught; classify item relabelled; note that it is not exclusive. al-Iraqi not cited (not opened).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-008",
+   "severity": "medium",
+   "location": "5.1, p. 133 opening, pp. 135, 137–139 q4 and cards",
+   "summary": "Context and unique reading overstated.",
+   "decision": "fixed",
+   "reason": "Rewritten.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-009",
+   "severity": "medium",
+   "location": "5.2, p. 140 source [ikmal], p. 141 title/translation",
+   "summary": "Ikmal title ends al-alqab.",
+   "decision": "fixed",
+   "reason": "Corrected to al-ansab with 'attributives'.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-010",
+   "severity": "high",
+   "location": "5.2, pp. 140, 142–143; chronological diagram/summary",
+   "summary": "Tabsir said to draw on Tawdih.",
+   "decision": "fixed",
+   "reason": "Dependence claim and ordering removed.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-011",
+   "severity": "medium",
+   "location": "5.2, pp. 140, 143; 11.2, p. 308 [tabsir]",
+   "summary": "Tabsir edition credited to al-Bajawi alone.",
+   "decision": "fixed",
+   "reason": "al-Najjar and al-Bajawi both credited in 5.2, 5.3, 5.4, 11.2.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-012",
+   "severity": "medium",
+   "location": "5.3, p. 148, Two classical examples and c2; review/model",
+   "summary": "Shurayh/Surayj attributed to Ibn al-Salah.",
+   "decision": "fixed",
+   "reason": "Attributed to Ibn Hajar's Nuzha; Ibn al-Salah's own examples given.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-013",
+   "severity": "medium",
+   "location": "6.1, p. 164, Names in combination",
+   "summary": "Ambiguous 'one man' sentence.",
+   "decision": "fixed",
+   "reason": "Two-row table.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-014",
+   "severity": "medium",
+   "location": "6.3, pp. 176–177, Forms of disguise; c1 and motive examples",
+   "summary": "Any ancestor naming labelled concealment.",
+   "decision": "fixed",
+   "reason": "Condition of non-recognition and anonymity distinction added.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-015",
+   "severity": "medium",
+   "location": "7.1, pp. 190–191, Four forms, c2; 7.3 and 7.4 cross-reference",
+   "summary": "Universal ranking of anonymity forms.",
+   "decision": "fixed",
+   "reason": "Order exercise replaced by classification.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-016",
+   "severity": "medium",
+   "location": "7.2, pp. 196–198, Ibn Bashkuwal and pre2",
+   "summary": "Ghawamid title and scope.",
+   "decision": "fixed",
+   "reason": "Full title, editors and 1407/1987 edition; scope from the title.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-017",
+   "severity": "medium",
+   "location": "8.3, p. 232, Peers from each other; matching/review definition",
+   "summary": "Peers definition omits al-Hakim's qualification.",
+   "decision": "fixed",
+   "reason": "Added from type 42.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-018",
+   "severity": "high",
+   "location": "8.4, pp. 238–240; 8.1 worked example; 12.1 case C",
+   "summary": "Only three Yahya b. Sa'id in the Six claimed.",
+   "decision": "fixed",
+   "reason": "Restricted to a selected three, with Taqrib 7555 and 7556 named.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-019",
+   "severity": "medium",
+   "location": "8.4, p. 239, timeline data; 8.1/12.1 reused cases",
+   "summary": "al-Umawi birth recoverable.",
+   "decision": "fixed",
+   "reason": "About 114 inferred from age eighty.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-020",
+   "severity": "medium",
+   "location": "8.4, p. 239, death range for al-Ansari",
+   "summary": "al-Ansari death reports incomplete.",
+   "decision": "fixed",
+   "reason": "partial: now 'Taqrib: 144 or after' with check of other reports; the 146 report was not verified and is not stated.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-021",
+   "severity": "medium",
+   "location": "9.1, p. 247, misleading nisbas; model and cards if repeated",
+   "summary": "Miqsam's patron unnamed.",
+   "decision": "fixed",
+   "reason": "'Abd Allah b. al-Harith b. Nawfal (type 58, Taqrib 6873).",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-022",
+   "severity": "high",
+   "location": "9.4, pp. 267–268, Common teachers; c2 and diagram method",
+   "summary": "Common teachers joined by strings.",
+   "decision": "fixed",
+   "reason": "Resolve persons first; false-string and alias drill.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-023",
+   "severity": "medium",
+   "location": "10.1, p. 275, Why correctors were not always followed, fifth reason",
+   "summary": "Respect listed as a reason for defence.",
+   "decision": "fixed",
+   "reason": "Separated from evidence.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-024",
+   "severity": "high",
+   "location": "10.3, p. 289–290, What removes the label",
+   "summary": "Endorsement view misattributed to report.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's own choice and condition stated from the Nuzha.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-025",
+   "severity": "high",
+   "location": "11.2, pp. 308, 310, source [ithaf] and teaching text",
+   "summary": "Ithaf said to cover ten collections.",
+   "decision": "fixed",
+   "reason": "Eleven sources listed with the 1415/1994 edition.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-026",
+   "severity": "medium",
+   "location": "11.2, p. 308 pre2 and pp. 309–310; 7.4 index instructions",
+   "summary": "Tuhfa scope stated as the Six only.",
+   "decision": "fixed",
+   "reason": "Appended works stated in 11.2 and 7.4.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-027",
+   "severity": "high",
+   "location": "12.2, p. 337, Choosing the two chains",
+   "summary": "Choose chains with a teacher.",
+   "decision": "fixed",
+   "reason": "Removed; self-study with composed fragments and difficulty test.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-028",
+   "severity": "medium",
+   "location": "12.2, pp. 337–338; 12.3 model/assessment",
+   "summary": "Lab only Sahih chains.",
+   "decision": "fixed",
+   "reason": "Second composed fragment outside the Sahih manner, with requirement and tools for outside-Sahih chains. partial: no real curated chain.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-029",
+   "severity": "high",
+   "location": "12.4, pp. 351, 355–356, Recall categories, q6 model, summary and review cards",
+   "summary": "majhul replaced mutashabih in the six categories.",
+   "decision": "fixed",
+   "reason": "Original six restored; majhul taught as related.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-030",
+   "severity": "medium",
+   "location": "12.4, pp. 351–352, Recall and c2; p. 353 last retrieval",
+   "summary": "Recall answers shown at once.",
+   "decision": "fixed",
+   "reason": "partial: prompts come first and answers under 'Check yourself'; no collapsing interface.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  },
+  {
+   "id": "HSP510-R2-031",
+   "severity": "high",
+   "location": "12.4, p. 352, False convergence, q6 model",
+   "summary": "Two Hammads treated as independent corroboration.",
+   "decision": "fixed",
+   "reason": "Distinct nodes, not necessarily independent; no standing inferred.",
+   "commit": "9f86c330b0e431762deb958a478fab6650c0627f"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-03",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-03",
+   "05-04",
+   "06-03",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "09-01",
+   "09-02",
+   "10-03",
+   "11-01",
+   "11-02"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

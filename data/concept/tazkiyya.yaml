@@ -3,32 +3,30 @@ class: concept
 kind: term
 label:
   ar: "التزكية"
-  en: "Tazkiyya"
-  es: "Tazkiyya"
-  fr: "Tazkiyya"
+  en: "Tazkiyya (purification of the soul)"
   ur: "تزکیہ"
-  tr: "Tavsiye"
-  id: "Rekomendasi"
+  fr: "Tazkiyya (la purification de l'âme)"
+  es: "Tazkiyya (la purificación del alma)"
+  tr: "Tezkiye"
+  id: "Tazkiyah"
 summary:
-  ar: "بطاقة أولية للتزكية، تطهير النفس وتنميتها في التراث الإسلامي من القرآن إلى كتب التصوف؛ لم تُراجع الصفحة بعد."
-  en: "Draft card for tazkiyya, purification and cultivation of the self in Islamic tradition from Qur'anic usage to Sufi literature; the page not yet checked."
-  es: "Boceto de ficha para tazkiyya, purificación y cultivo del yo en la tradición islámica desde el uso coránico hasta la literatura sufí; la página aún no ha sido revisada."
-  fr: "Fiche de brouillon pour la tazkiyya, purification et culture de soi dans la tradition islamique, de l'usage coranique à la littérature soufie; page non encore vérifiée."
-  ur: "قرآنی استعمال سے لے کر صوفی ادب تک اسلامی روایت میں تزکیہ، تزکیہ اور نفس کی آبیاری کے لیے ڈرافٹ کارڈ؛ صفحہ ابھی تک چیک نہیں ہوا ہے۔"
-  tr: "Arınma, ruhun arındırılması ve Kur'an'dan Sufi kitaplarına kadar İslami mirasta gelişimi için ön kart; sayfa henüz gözden geçirilmedi."
-  id: "Kartu awal untuk pemurnian, penyucian jiwa, dan perkembangan warisan Islam dari Al-Qur'an hingga kitab Sufi; halamannya belum ditinjau."
+  ar: "تطهير النفس وتنميتها بالخير؛ قرنها القرآن بالفلاح وجعلها من عمل الرسول، ومدحها بالفعل وذمّ تزكية المرء نفسه بالقول {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009}."
+  en: "Purifying the soul and making it grow in good: the Qur'an joins it to success and makes it part of the Messenger's work, praises it by deed and blames declaring oneself pure {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009}."
+  ur: "نفس کو پاک کرنا اور بھلائی میں بڑھانا: قرآن اسے کامیابی سے جوڑتا اور رسول کے کام میں شمار کرتا ہے، عمل سے تزکیے کی تعریف اور اپنی زبان سے اپنی پاکی بیان کرنے کی مذمت کرتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009}."
+  fr: "Purifier l'âme et la faire croître dans le bien : le Coran l'associe à la réussite et en fait une part de l'œuvre du Messager ; il la loue dans les actes et blâme le fait de se déclarer pur {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009}."
+  es: "Purificar el alma y hacerla crecer en el bien: el Corán la une al éxito y la incluye en la obra del Mensajero; la elogia en los actos y censura declararse puro a sí mismo {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009}."
+  tr: "Nefsi arındırmak ve hayırda geliştirmek: Kur'an onu kurtuluşa bağlar ve Resul'ün görevleri arasında sayar; amelle arınmayı över, kişinin kendini temize çıkarmasını yerer {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009}."
+  id: "Menyucikan jiwa dan menumbuhkannya dalam kebaikan: Al-Qur'an mengaitkannya dengan keberuntungan dan menjadikannya bagian tugas Rasul, memujinya lewat perbuatan dan mencela menganggap diri suci {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5009}."
 wings: [ideas]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/duha-islam, source/assabile-omar-abdelkafy]
+sources: [source/duha-islam, source/assabile-omar-abdelkafy, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/sahih-muslim, source/tanzil-quran, source/aboutislam-tazkiya-wright]
 external_ids:
   wikidata: Q101977041
 provenance:
   layer: own-research
-  source: "Wikidata candidate; book source: cited encyclopedia — entry not yet checked on the page"
+  source: "Wikidata candidate; book source: cited encyclopedia — entry not yet checked on the page; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-7): draft card replaced: linguistic sense from the fiqh encyclopaedia, Qur'an passages, hadith, an attributed AboutIslam note; Turkish and Indonesian labels that meant recommendation corrected; summaries rewritten in seven languages"
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-audit
-status:
-  review: draft
-  completeness: 1
+status: { review: published, completeness: 2, generated_by: "Claude Code (claude-sonnet-5-5); run web-aboutislam-topics-7" }

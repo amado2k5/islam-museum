@@ -527,7 +527,7 @@ elective, specialization: Science and architecture · 80 hours · 48 lessons, 48
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
-SCI301 let you reproduce a few famous results. This course makes you a careful worker of historical mathematics across four centuries of texts. Every module has the same discipline: first carry out the procedure as the author states it, in his terms and with his numbers; then restate it in modern notation, labelled as modern; then check the result independently. You begin with the three arithmetics in use (finger reckoning, the astronomers' base sixty and Hindu reckoning on the dust board) and with decimal fractions in al-Uqlidisi. You work al-Khwarizmi's equations and their geometric proofs in full, then the algebra of Abu Kamil with irrational quantities, the arithmetic of polynomials in al-Karaji and al-Samaw'al, and Omar Khayyam's solution of cubic equations by intersecting conics. In geometry you study the Arabic debate on Euclid's parallel postulate and the constructions and measurements of the Banu Musa and Abu l-Wafa'. You build plane trigonometry from chord to sine, follow al-Kashi's great computations, and work through amicable numbers and counting problems. The course ends with transmission to Latin and with the careful weighing of claims about who discovered what.
+SCI301 let you reproduce a few famous results. This course makes you a careful worker of historical mathematics across about six centuries of texts, from the third/ninth to the ninth/fifteenth century. Every module has the same discipline: first carry out the procedure as the author states it, in his terms and with his numbers; then restate it in modern notation, labelled as modern; then check the result independently. You begin with the three arithmetics in use (finger reckoning, the astronomers' base sixty and Hindu reckoning on the dust board) and with decimal fractions in al-Uqlidisi. You work al-Khwarizmi's equations and their geometric proofs in full, then the algebra of Abu Kamil with irrational quantities, the arithmetic of polynomials in al-Karaji and al-Samaw'al, and Omar Khayyam's solution of cubic equations by intersecting conics. In geometry you study the Arabic debate on Euclid's parallel postulate and the constructions and measurements of the Banu Musa and Abu l-Wafa'. You build plane trigonometry from chord to sine, follow al-Kashi's great computations, and work through amicable numbers and counting problems. The course ends with transmission to Latin and with the careful weighing of claims about who discovered what.
 
 #### TSP410: Classical creed texts
 
@@ -535,7 +535,7 @@ elective, specialization: Theology and intellectual history · 80 hours · 48 le
 
 *The short texts in which each tradition stated its creed, read in Arabic with their commentaries and compared clause by clause without ranking.*
 
-For a thousand years Muslims have learned their creed from short texts made to be memorised and explained: a page of prose, a poem of a hundred lines, a commentary, a gloss. THE101 and THE201 read four of them. This course reads the genre across its whole range. You begin with the earliest statements attributed to Abu Hanifa and Ahmad b. Hanbal and the traditionist creeds of the third and fourth centuries, and see one text, the creed of al-Tahawi, read by three commentators of different outlook. You then read the teaching texts of each Sunni tradition in turn: for the Ash'aris, al-Ash'ari, al-Ghazali, the series of al-Sanusi, the Jawhara and the Kharida; for the Maturidis, Bad' al-amali and al-Sabuni; for the Atharis, Ibn Qudama, Ibn Taymiyya and al-Saffarini. You compare how they word the same articles, using the lists of differences that classical scholars themselves drew up, and you read Mu'tazili, Twelver, Zaydi and Ibadi creeds in their own words. The course also teaches how questions of attribution and edition are argued. Every position is stated as its holders would state it, and none is ranked.
+For a thousand years Muslims have learned their creed from short texts made to be memorised and explained: a page of prose, a poem of a hundred lines, a commentary, a gloss. THE101 and THE201 read four of them. This course reads the genre across its whole range. You begin with the earliest statements attributed to Abu Hanifa and Ahmad b. Hanbal and the traditionist creeds of the third and fourth centuries, and see one text, the creed of al-Tahawi, read closely in two commentaries of different outlook, with a third named for context. You then read the teaching texts of each Sunni tradition in turn: for the Ash'aris, al-Ash'ari, al-Ghazali, the series of al-Sanusi, the Jawhara and the Kharida; for the Maturidis, Bad' al-amali and al-Sabuni; for the Atharis, Ibn Qudama, Ibn Taymiyya and al-Saffarini. You compare how they word the same articles, using the lists of differences that classical scholars themselves drew up, and you read Mu'tazili, Twelver, Zaydi and Ibadi creeds in their own words. The course also teaches how questions of attribution and edition are argued. Every position is stated as its holders would state it, and none is ranked.
 
 ## Year 5
 
@@ -591,7 +591,7 @@ elective, specialization: Arabic language and literature · 80 hours · 48 lesso
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
-This course reads works that every educated reader of Arabic was once expected to know, in Arabic, with the classical commentaries. The first half is poetry. You learn the form of the ode, enough metre to scan a line, and how early verse was transmitted, including the old and the modern debate over its authenticity. You read the ode of Imru' al-Qays in full with al-Zawzani and substantial parts of four other suspended odes. You follow poetry into the Umayyad period with the ode of Ka'b b. Zuhayr, the flytings and the love poets, then to the Abbasid moderns: Abu Tammam and the quarrel he caused, al-Mutanabbi and al-Ma'arri. A module covers al-Andalus and the poetry of devotion. The second half is prose: early oratory and epistles, Ibn al-Muqaffa', al-Jahiz and the anthologists of adab, the maqamas of al-Hamadhani and al-Hariri, and later memoir. A module on the classical critics asks how the canon was made. Throughout you practise the slow, annotated reading that the commentators model, and you compare their readings with those of modern scholars.
+This course reads works that every educated reader of Arabic was once expected to know, in Arabic, with the classical commentaries. The first half is poetry. You learn the form of the ode, enough metre to scan a line, and how early verse was transmitted, including the old and the modern debate over its authenticity. You read the key passages of the ode of Imru' al-Qays in the lessons and the whole ode in an edition with al-Zawzani, and selected passages of four other suspended odes. You follow poetry into the Umayyad period with the ode of Ka'b b. Zuhayr, the flytings and the love poets, then to the Abbasid moderns: Abu Tammam and the quarrel he caused, al-Mutanabbi and al-Ma'arri. A module covers al-Andalus and the poetry of devotion. The second half is prose: early oratory and epistles, Ibn al-Muqaffa', al-Jahiz and the anthologists of adab, the maqamas of al-Hamadhani and al-Hariri, and later memoir. A module on the classical critics asks how the canon was made. Throughout you practise the slow, annotated reading that the commentators model, and you compare their readings with those of modern scholars. The lessons print selected passages; whole works are read in editions from the reading list, and passages composed for teaching are labelled. The hours are indicative; whole works and the annotated reading take longer.
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
@@ -793,7 +793,7 @@ The track ends with the reader becoming a translator. ARB302 introduced translat
 
 #### CSP512: Comparative global history: comparing and connecting Muslim societies
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 40 written · requires HIS301, RES401, CSP410, CSP510, CSP511
+elective, specialization: History and civilization · 80 hours · 48 lessons, 48 written · requires HIS301, RES401, CSP410, CSP510, CSP511
 
 *The methods and the pitfalls of comparing regions and tracing connections between them, ending in a multi-source historical study of your own.*
 
@@ -801,7 +801,7 @@ This is the last course of the History and civilization track and it carries the
 
 #### DSP512: Open educational software: building, releasing and evaluating a learning resource
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 0 written · requires EDU401, RES402, DSP410, DSP510, DSP511
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 48 written · requires EDU401, RES402, DSP410, DSP510, DSP511
 
 *Build and release a small open learning resource with sound licences, correct Arabic on the screen, tested accessibility, a build that others can repeat, and an honest evaluation that claims no benefit it has not measured.*
 
@@ -809,7 +809,7 @@ This course completes the Education and computational humanities track. DSP410 p
 
 #### ESP512: Contemporary social research: ethics, evidence and the case study
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 0 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 48 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
 
 *Learn the ethics of research on people and communities, how to read surveys, statistics and published studies critically, how to review a body of research, and complete the track with an ethical research case study built only on public data and published work.*
 

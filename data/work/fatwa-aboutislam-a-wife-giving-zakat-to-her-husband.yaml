@@ -1,0 +1,27 @@
+id: work/fatwa-aboutislam-a-wife-giving-zakat-to-her-husband
+class: work
+kind: fatwa
+label: { ar: "دفع الزوجة زكاتها إلى زوجها", en: "A wife giving zakat to her husband", ur: "بیوی کا شوہر کو زکوٰۃ دینا", fr: "La zakat d'une épouse à son mari", es: "El zakat de la esposa a su marido", tr: "Kadının kocasına zekât vermesi", id: "Istri memberi zakat kepada suami" }
+summary:
+  ar: "سؤال عن إعطاء الزوجة زكاة مالها لزوجها، أجاب عنه الشيخ مصطفى عمر، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 9 أغسطس 2022، وفي بياناتها الوصفية 8 أغسطس 2022."
+  en: "A question about whether a wife may give her zakat to her husband, answered by Sheikh Mustafa Umar and published in AboutIslam's Ask the Scholar section. The page is dated 9 August 2022 and its metadata 8 August 2022."
+  ur: "بیوی کے اپنے شوہر کو زکوٰۃ دینے کے بارے میں سوال، جس کا جواب شیخ مصطفیٰ عمر نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 9 اگست 2022 اور اس کے میٹا ڈیٹا میں 8 اگست 2022 ہے۔"
+  fr: "Une question pour savoir si une épouse peut donner sa zakat à son mari, à laquelle a répondu le cheikh Mustafa Umar, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 9 août 2022 et ses métadonnées du 8 août 2022."
+  es: "Una pregunta sobre si una esposa puede dar su zakat a su marido, respondida por el jeque Mustafa Umar y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 9 de agosto de 2022 y sus metadatos del 8 de agosto de 2022."
+  tr: "Konu: kadının zekâtını kocasına verip veremeyeceği. Soruyu cevaplayan: Şeyh Mustafa Umar. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 9 Ağustos 2022, üst verilerindeki tarih ise 8 Ağustos 2022."
+  id: "Pertanyaan tentang apakah istri boleh memberikan zakatnya kepada suami, dijawab oleh Syekh Mustafa Umar dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 9 Agustus 2022 dan metadatanya 8 Agustus 2022."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/zakah-and-charity/giving-zakah-husband-permitted/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/zakat, sources: [source/aboutislam] }
+  - { type: about, target: practice/zakat, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Mustafa Umar; page date as shown 9 August 2022; page metadata datePublished 2022-08-08 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-20
+status: { review: published, completeness: 1 }

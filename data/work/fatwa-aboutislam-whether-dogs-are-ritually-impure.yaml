@@ -1,0 +1,27 @@
+id: work/fatwa-aboutislam-whether-dogs-are-ritually-impure
+class: work
+kind: fatwa
+label: { ar: "طهارة الكلب ونجاسته", en: "Whether dogs are ritually impure", ur: "کتے کی نجاست", fr: "Le chien est-il impur", es: "Si los perros son impuros", tr: "Köpek necis midir", id: "Apakah anjing itu najis" }
+summary:
+  ar: "سؤال عن حكم لعاب الكلب ونجاسته، أجاب عنه الشيخ مصطفى عمر، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 17 أغسطس 2022، وفي بياناتها الوصفية 16 أغسطس 2022."
+  en: "A question about whether dogs and their saliva are ritually impure, answered by Sheikh Mustafa Umar and published in AboutIslam's Ask the Scholar section. The page is dated 17 August 2022 and its metadata 16 August 2022."
+  ur: "کتے اور اس کے لعاب کے نجس ہونے کے بارے میں سوال، جس کا جواب شیخ مصطفیٰ عمر نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 17 اگست 2022 اور اس کے میٹا ڈیٹا میں 16 اگست 2022 ہے۔"
+  fr: "Une question sur l'impureté rituelle des chiens et de leur salive, à laquelle a répondu le cheikh Mustafa Umar, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 17 août 2022 et ses métadonnées du 16 août 2022."
+  es: "Una pregunta sobre si los perros y su saliva son ritualmente impuros, respondida por el jeque Mustafa Umar y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 17 de agosto de 2022 y sus metadatos del 16 de agosto de 2022."
+  tr: "Konu: köpeğin ve salyasının necis olup olmadığı. Soruyu cevaplayan: Şeyh Mustafa Umar. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 17 Ağustos 2022, üst verilerindeki tarih ise 16 Ağustos 2022."
+  id: "Pertanyaan tentang apakah anjing dan air liurnya najis, dijawab oleh Syekh Mustafa Umar dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 17 Agustus 2022 dan metadatanya 16 Agustus 2022."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/prayer/are-dogs-impure/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/najasa, sources: [source/aboutislam] }
+  - { type: about, target: concept/dog, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Mustafa Umar; page date as shown 17 August 2022; page metadata datePublished 2022-08-16 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-16
+status: { review: published, completeness: 1 }
