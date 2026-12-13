@@ -22,7 +22,7 @@ test("serves the live release with the host's headers", async () => {
   assert.equal(page.headers.get("cache-control"), "public, max-age=60");
   assert.ok(page.headers.get("content-security-policy").startsWith("default-src 'none'"));
   assert.equal(page.headers.get("x-content-type-options"), "nosniff");
-  assert.equal(page.headers.get("x-robots-tag"), "noindex");
+  assert.equal(page.headers.get("x-robots-tag"), null);
   const script = await ask(bucket, "/assets/granada-new.js");
   assert.equal(script.headers.get("content-type"), "text/javascript; charset=utf-8");
   assert.equal(script.headers.get("cache-control"), "public, max-age=31536000, immutable");
@@ -112,7 +112,7 @@ test("a release goes live when the pointer changes, and rolls back the same way"
   }
 });
 
-test("UAT and production both tell robots to stay out while every game is a prototype", async () => {
+test("crawlers allowed by default in UAT and production; only explicit disallow closes", async () => {
   const bucket = memoryBucket({ "games/channel.json": channel(B), ...release(B, filesOf("new")) });
   const robots = await ask(bucket, "/robots.txt", {}, { ROBOTS: "disallow" });
   assert.equal(await robots.text(), "User-agent: *\nDisallow: /\n");

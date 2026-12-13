@@ -53,7 +53,7 @@ test("serves the live release with the host's headers, and reads nothing outside
   assert.equal(await page.text(), "<title>en new</title>");
   assert.equal(page.headers.get("content-type"), "text/html; charset=utf-8");
   assert.ok(page.headers.get("content-security-policy").includes(HASH));
-  assert.equal(page.headers.get("x-robots-tag"), "noindex, nofollow");
+  assert.equal(page.headers.get("x-robots-tag"), null);
   const sw = await ask(bucket, "/sw.js");
   assert.equal(sw.headers.get("service-worker-allowed"), "/");
   assert.equal((await ask(bucket, "/en")).headers.get("location"), "/en/");
@@ -146,20 +146,12 @@ test("with nothing released it says so; a damaged pointer never replaces a good 
   }
 });
 
-test("robots are kept out unless the environment says otherwise", async () => {
-  const bucket = memoryBucket({ "university/channel.json": channel(A), ...release(A, filesOf("new")) });
-  assert.equal(await (await ask(bucket, "/robots.txt")).text(), "User-agent: *\nDisallow: /\n");
-  assert.equal((await ask(bucket, "/", {}, { ROBOTS: "allow" })).headers.get("x-robots-tag"), null);
-});
-
-test("R5-11: a typo or an empty setting keeps robots out, and a preview is kept out even when the setting says allow", async () => {
-  const bucket = memoryBucket({ "university/channel.json": channel(A), ...release(A, filesOf("new")) });
-  for (const ROBOTS of ["typo", "", "Allow", "ALLOW", "allow ", undefined]) {
-    assert.equal((await ask(bucket, "/en/", {}, { ROBOTS })).headers.get("x-robots-tag"), "noindex, nofollow", String(ROBOTS));
-    assert.equal((await ask(bucket, "/nothing", {}, { ROBOTS })).headers.get("x-robots-tag"), "noindex, nofollow", String(ROBOTS));
+test("crawlers are allowed by default, preview included; only an explicit disallow keeps them out", async () => {
+  const bucket = memoryBucket({ "university/channel.json": channel(B), ...release(B, filesOf("draft")) });
+  for (const env of [{}, { ROBOTS: "allow" }, { ROBOTS: "typo" }]) {
+    assert.equal((await ask(bucket, "/en/", {}, env)).headers.get("x-robots-tag"), null, JSON.stringify(env));
   }
-  forgetChannel();
-  const preview = memoryBucket({ "university/channel.json": channel(B), ...release(B, filesOf("draft")) });
-  for (const path of ["/en/", "/assets/chunks/c-draft.js", "/nothing"]) assert.equal((await ask(preview, path, {}, { ROBOTS: "allow" })).headers.get("x-robots-tag"), "noindex, nofollow", path);
-  assert.equal(await (await ask(preview, "/robots.txt", {}, { ROBOTS: "allow" })).text(), "User-agent: *\nDisallow: /\n");
+  const closed = await ask(bucket, "/robots.txt", {}, { ROBOTS: "disallow" });
+  assert.equal(await closed.text(), "User-agent: *\nDisallow: /\n");
+  assert.equal((await ask(bucket, "/en/", {}, { ROBOTS: "disallow" })).headers.get("x-robots-tag"), "noindex, nofollow");
 });

@@ -38,5 +38,5 @@ binding = "GAMES_BUCKET"
 bucket_name = "islam-museum-uat"
 
 [env.uat.vars]
-ROBOTS = "disallow"
+ROBOTS = "allow"
 MUSIC_ORIGIN = ""
