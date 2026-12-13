@@ -278,6 +278,11 @@ scope_notes:
     page, so compare an edition before you quote one. The editions in the reading list are mostly in libraries or for
     purchase; you do not need them to work through the lessons.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-13" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-13"
+  human_review: none
+  scope: en
+  log: "reviews/HIS202/review-log.json"
