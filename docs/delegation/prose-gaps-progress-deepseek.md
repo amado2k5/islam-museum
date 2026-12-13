@@ -416,3 +416,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **12 Dec 2026, packet `deepseek-work-151` (4 event pages).** Carniola, Catalonia, the upper Nile and Galicia.
 - **12 Dec 2026, packet `deepseek-work-152` (4 event pages).** Fars, Azerbaijan, the Niger bend and the Black Sea coast.
 - **12 Dec 2026, packet `deepseek-work-153` (4 event pages).** Azerbaijan, Epirus, Armenia and Borneo.
+- **12 Dec 2026, packet `deepseek-work-154` (4 event pages).** Nigeria, Gujarat, Bessarabia and Sicily.
