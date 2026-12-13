@@ -49,7 +49,7 @@ modules:
     outcomes: [TSP511.O1, TSP511.O2]
     practice_minutes: 60
     practice: { en: "Tabulate six definitions of knowledge with their authors and the objection raised to each; classify twenty items as conception or assent and as necessary or acquired; summarise al-Razi's argument that knowledge cannot be defined in 150 words." }
-    primary_source: { en: "al-Iji, al-Mawaqif, with al-Jurjani's commentary, the section on the definition of knowledge: read in Arabic, listing the positions reported and the objection to each." }
+    primary_source: { en: "al-Iji, al-Mawaqif, with al-Jurjani's commentary, the section on the definition of knowledge: read in Arabic (from an edition you obtain; the lessons give English summaries), listing the positions reported and the objection to each." }
     lessons:
       - { n: 1, kind: lesson, minutes: 75, title: { en: "Definitions and their difficulties", ar: "التعريفات وما يرد عليها" }, objectives: ["State four classical definitions of knowledge with their authors", "Give the objection raised against each", "State al-Razi's position that knowledge is known without definition"] }
       - { n: 2, kind: reading, minutes: 75, title: { en: "al-Iji and al-Jurjani on defining knowledge", ar: "الإيجي والجرجاني في حدّ العلم" }, objectives: ["Read the section in Arabic", "List the three positions on whether knowledge can be defined", "State the definition the commentator prefers and why"] }
@@ -192,8 +192,8 @@ readings:
   - { id: r3, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), al-Munqidh min al-dalal. English: Richard J. McCarthy, Freedom and Fulfillment (Boston: Twayne, 1980).", note: { en: "His account of doubt and certainty. Read in modules 3 and 10." } }
   - { id: r4, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Tahafut al-falasifa. English: The Incoherence of the Philosophers, ed. and trans. Michael E. Marmura (Brigham Young University Press, 1997; 2nd ed. 2000). Also his Mi'yar al-'ilm and al-Qistas al-mustaqim.", note: { en: "Two discussions are read closely in module 7, with his logical works." } }
   - { id: r5, kind: primary, access: library, cite: "al-Farabi (d. 339/950), Ihsa' al-'ulum, and Kitab al-Huruf, ed. Muhsin Mahdi (Beirut: Dar al-Mashriq, 1969).", note: { en: "On the order of the sciences and on language, religion and philosophy. Used in module 4." } }
-  - { id: r6, kind: primary, access: public-domain, cite: "Abu Hayyan al-Tawhidi (d. 414/1023), al-Imta' wa-l-mu'anasa, the eighth night. English: D. S. Margoliouth, 'The Discussion between Abu Bishr Matta and Abu Sa'id al-Sirafi on the Merits of Logic and Grammar', Journal of the Royal Asiatic Society (1905).", note: { en: "The debate on logic and grammar. Read in module 4." } }
-  - { id: r7, kind: primary, access: library, cite: "Ibn Sina (d. 428/1037), al-Isharat wa-l-tanbihat, with the commentaries of Fakhr al-Din al-Razi (d. 606/1210) and Nasir al-Din al-Tusi (d. 672/1274), ed. Sulayman Dunya (Cairo: Dar al-Ma'arif).", note: { en: "Read in modules 5, 6 and 9, with both commentators." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Abu Hayyan al-Tawhidi (d. about 414/1023, date uncertain), al-Imta' wa-l-mu'anasa, the eighth night. English: D. S. Margoliouth, 'The Discussion between Abu Bishr Matta and Abu Sa'id al-Sirafi on the Merits of Logic and Grammar', Journal of the Royal Asiatic Society (1905).", note: { en: "The debate on logic and grammar. Read in module 4." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Sina (d. 428/1037), al-Isharat wa-l-tanbihat, with the commentary of Nasir al-Din al-Tusi (d. 672/1274), ed. Sulayman Dunya (Cairo: Dar al-Ma'arif); and Fakhr al-Din al-Razi (d. 606/1210), Sharh al-Isharat wa-l-tanbihat, ed. 'Ali Reza Najafzadah, 2 vols (Tehran, 2004-6).", note: { en: "Read in modules 5, 6 and 9, with both commentators." } }
   - { id: r8, kind: primary, access: library, cite: "Ibn Sina (d. 428/1037), al-Shifa': al-Ilahiyyat. English: The Metaphysics of The Healing, ed. and trans. Michael E. Marmura (Brigham Young University Press, 2005). Also Fazlur Rahman, Avicenna's Psychology (Oxford University Press, 1952).", note: { en: "For the metaphysics read in module 6 and the psychology of module 5." } }
   - { id: r9, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Fasl al-maqal. English: Decisive Treatise and Epistle Dedicatory, trans. Charles E. Butterworth (Brigham Young University Press, 2001).", note: { en: "The legal argument for demonstration. Read in module 8." } }
   - { id: r10, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Tahafut al-Tahafut. English: Averroes' Tahafut al-Tahafut (The Incoherence of the Incoherence), trans. Simon van den Bergh, 2 vols (London: Luzac, 1954).", note: { en: "His reply on causality is read in module 8." } }
@@ -218,11 +218,11 @@ terms:
   - { term: tasdiq, ar: التصديق, gloss: { en: "Assent: judging that something is or is not so." } }
   - { term: daruri, ar: الضروري, gloss: { en: "Necessary knowledge, which arises without inference." } }
   - { term: nazari, ar: النظري, gloss: { en: "Acquired knowledge, reached by inference." } }
-  - { term: hadd, ar: الحدّ, gloss: { en: "A definition by genus and specific difference." } }
-  - { term: burhan, ar: البرهان, gloss: { en: "Demonstration: a syllogism from certain premises." } }
-  - { term: jadal, ar: الجدل, gloss: { en: "Dialectic: argument from generally accepted or conceded premises." } }
-  - { term: khataba, ar: الخطابة, gloss: { en: "Rhetoric: argument from persuasive premises." } }
-  - { term: safsata, ar: السفسطة, gloss: { en: "Sophistry: argument that only appears sound." } }
+  - { term: hadd, ar: الحدّ, gloss: { en: "A definition by genus and specific difference; strictly, a complete (tamm) hadd uses the proximate genus and difference, an incomplete (naqis) one less than that, and a description (rasm) uses a property or accident." } }
+  - { term: burhan, ar: البرهان, gloss: { en: "Demonstration: a valid syllogism from certain premises (first principles, observations, tested things, intuited matters, mass-transmitted reports, and propositions carrying their proof, called fitriyyat); some authors also require that the middle term give the cause." } }
+  - { term: jadal, ar: الجدل, gloss: { en: "Dialectic: argument from widely accepted (mashhurat) or conceded (musallamat) premises." } }
+  - { term: khataba, ar: الخطابة, gloss: { en: "Rhetoric: argument from received (maqbulat) or supposed (maznunat) premises." } }
+  - { term: safsata, ar: السفسطة, gloss: { en: "Sophistry: argument from estimative (wahmiyyat) or resembling (mushabbihat) premises that only appears sound. The fifth art, poetry (shi'r), argues from imaginative (mukhayyalat) premises." } }
   - { term: awwaliyyat, ar: الأوّليات, gloss: { en: "First principles, to which the mind assents on grasping their terms." } }
   - { term: mushahadat, ar: المشاهدات, gloss: { en: "Observations of the outer senses or of inner awareness." } }
   - { term: mujarrabat, ar: المجرَّبات, gloss: { en: "Things known by repeated experience." } }
@@ -249,19 +249,19 @@ terms:
   - { term: tawatur, ar: التواتر, gloss: { en: "Mass transmission of a report." } }
   - { term: hikma, ar: الحكمة, gloss: { en: "Wisdom; in later usage, philosophy as taught in the colleges." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on terms, authors and positions and closes with practice in reading or reconstructing an argument, with model answers for self-correction. Every module ends with a practice set. Nothing is timed and everything can be repeated." }
+  formative: { en: "Every lesson opens with a short recall check on terms, authors and positions and closes with practice in reading or reconstructing an argument, with model answers for self-correction. Every module ends with a practice set. Nothing is timed and everything can be repeated; a repeat shows the same items. The 80 hours are estimates: 60 hours for the 48 lessons of 75 minutes, 12 hours of module practice, 5 hours for the project and 3 for the final. The project and final are counted on top of lessons 12.3 and 12.4, which prepare them. Reading Arabic slowly takes longer. Anyone who studies alone can do each partner task as a written two-column dialogue." }
   authentic:
     title: { en: "A critical analysis of one argument about knowledge" }
     minutes: 300
-    brief: { en: "Choose one argument from the course list, for example the suspended man, al-Ghazali on the connection of causes and effects, Ibn Rushd's legal argument for demonstration, al-Suhrawardi on knowledge by presence, or Ibn Taymiyya on definition. Quote the Arabic passage from a named edition and translate it. Reconstruct the argument as premises and conclusion, and grade each premise by the logicians' kinds. Say what the argument is meant to establish and for whom. Then give two responses to it by later authors of different outlook, each from its own text with a reference, and say which premise each response attacks or accepts. Evaluate the argument: is it valid, which premise bears the weight, and what does each side need to be true? Write 2,000 to 2,500 words. Label every author's school accurately, state each position in words its holders would accept, and rank no tradition." }
+    brief: { en: "Choose one argument from the course list, for example the suspended man, al-Ghazali on the connection of causes and effects, Ibn Rushd's legal argument for demonstration, al-Suhrawardi on knowledge by presence, or Ibn Taymiyya on definition. Quote the Arabic passage from a named edition and translate it. Reconstruct the argument as premises and conclusion, and grade each premise by the logicians' kinds; where an author rejects that scheme or the passage is a pointer and not a syllogism, explain why a kind does not apply and keep the author's own grading apart from yours. Say what the argument is meant to establish and for whom. Then give two responses to it by later authors of different outlook, each from its own text with a reference, and say which premise each response attacks or accepts. Evaluate the argument: is it valid, which premise bears the weight, and what does each side need to be true? Write 2,000 to 2,500 words. Label every author's school accurately, state each position in words its holders would accept, and rank no tradition." }
     rubric:
       - { criterion: "Reading and reconstruction", levels: ["The argument is taken from a summary", "The passage is quoted but the reconstruction does not match it", "The argument is reconstructed faithfully from the quoted Arabic", "The reconstruction also marks supplied premises and notes a variant statement of the argument elsewhere in the author"] }
-      - { criterion: "Use of logical tools", levels: ["No grading of premises", "Premises are graded with errors", "Each premise is correctly graded and the art of the argument identified", "The grading is used to show exactly how much the conclusion can claim"] }
+      - { criterion: "Use of logical tools", levels: ["No grading of premises", "Premises are graded with errors", "Each premise is graded, or shown with reasons not to fit the scheme, and the art of the argument identified where there is one", "The grading is used to show exactly how much the conclusion can claim"] }
       - { criterion: "Later responses", levels: ["No responses, or unattributed ones", "Responses are reported at second hand", "Two responses of different outlook are given from their own texts and tied to premises", "The responses are set against each other and what each concedes is shown"] }
       - { criterion: "Evaluation with fairness", levels: ["Declares a tradition right or misstates a position", "Evaluates loosely, with some loaded wording", "Evaluates validity and weight-bearing premises, with every position fairly stated", "The evaluation makes plain what remains disputed and the limits of the analysis"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of authors, works and terms; grading of the premises of two supplied arguments and reading of an unseen passage of philosophical Arabic for its thesis and argument; and a short evaluative comparison of two routes to certainty with each position fairly stated. It is not timed and can be retaken after review." }
+    description: { en: "A cumulative assessment in three parts: recall of authors, works and terms; grading of the premises of two supplied arguments and reading of an unseen passage of philosophical Arabic for its thesis and argument; and a short evaluative comparison of two routes to certainty with each position fairly stated. It is not timed and is meant to be retakable after review. It is planned: no question set, unseen Arabic passage or marking guide has been written yet, so do not treat it as a test or a measure of attainment." }
     blueprint:
       - { outcome: TSP511.O1, weight: 10, demand: remember }
       - { outcome: TSP511.O2, weight: 15, demand: understand }
@@ -279,7 +279,10 @@ scope_notes:
     whom is labelled accurately. Reading a philosopher is not endorsing him: the theologians' objections and the
     charges al-Ghazali brought are part of the course. Evaluating an argument means testing whether it is valid and
     what it needs, not deciding which creed is true. The course does not teach Sufi practice and makes no claim
-    about anyone's inner states.
+    about anyone's inner states. The Sunni theologians' starting points, such as al-Nasafi's three causes of knowledge,
+    are the frame against which the philosophers' and others' claims are read; differences among Sunni authors are
+    noted. The lessons give English summaries, not the Arabic texts, and no page numbers: record the edition and page
+    you read. Passages marked 'in substance' or composed for the course are not quotations.
 review:
   status: draft
   authored_by: "AI draft (Claude), 2026-12-09"
