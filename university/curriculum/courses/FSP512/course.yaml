@@ -273,6 +273,11 @@ scope_notes:
     questions. A learner with a real question is directed to qualified scholars. Completing the course gives no
     degree, diploma, credit, ijaza or licence and does not qualify anyone as a mufti, judge or jurist.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/FSP512/review-log.json"
