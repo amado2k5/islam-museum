@@ -17,6 +17,9 @@
 //        checks every translation on disk against its English; fails on any problem not in translation-baseline.tsv
 //   node tools/translate-word.mjs status
 //   node tools/translate-word.mjs polish [--lang ar]
+//   node tools/translate-word.mjs refresh [--lang ur]
+//        a translation whose English changed only in its review line (a course re-released after another AI review)
+//        gets the new source_sha256 and nothing else; the text it was made from is found in git by its old hash
 //        applies the fixed Arabic corrections (POST_AR) to every Arabic file already imported
 // <work> is $OIE_WORD_DIR, or ~/Documents/oie-word. tools/word-auto.sh drives Word for Mac through build and import
 // unattended; on Windows an agent drives Word by computer use (docs/translation.md).
@@ -365,6 +368,39 @@ function polish(lang) {
   console.log(`polished ${n} files`);
 }
 
+/**
+ * A translation records the sha256 of the English it was made from. When a course is released again after another AI
+ * review, only the English review line changes, yet every translation turns stale. The translation's own review is a
+ * draft of its own (lib/translation.mjs translatedFrontmatter), so such a change does not touch it: find the English it
+ * was made from in git (by that hash), and if it differs from the English now only in the review line, record the new
+ * hash. Anything else stays stale and is translated again (12 December 2026).
+ */
+function refresh(langs) {
+  const noReview = (s) => s.replace(/^review: .*$/m, "");
+  const git = (...a) => execFileSync("git", a, { cwd: REPO, encoding: "utf8", maxBuffer: 1 << 28 });
+  let fixed = 0, kept = 0, unknown = 0;
+  for (const code of fs.readdirSync(COURSES)) {
+    const dir = path.join(COURSES, code, "lessons");
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".en.md"))) for (const lang of langs) {
+      const en = path.join(dir, f), tf = translationOf(en, lang);
+      if (!fs.existsSync(tf) || !staleOf(en, lang)) continue;
+      const tr = read(tf), want = /^ {2}source_sha256: (\w+)/m.exec(tr)?.[1], now = read(en);
+      const rel = path.relative(REPO, en);
+      let old = null;
+      for (const c of git("log", "--format=%H", "--", rel).split("\n").filter(Boolean)) {
+        let s; try { s = git("show", `${c}:${rel}`); } catch { continue; }
+        if (sha256(s) === want) { old = s; break; }
+      }
+      if (old === null) { unknown++; continue; }
+      if (noReview(old) !== noReview(now)) { kept++; continue; }
+      fs.writeFileSync(tf, tr.replace(/^ {2}source_sha256: \w+$/m, `  source_sha256: ${sha256(now)}`));
+      fixed++;
+    }
+  }
+  console.log(`refresh: ${fixed} translation(s) brought up to date (the English changed only in its review line); ${kept} stale because the text changed; ${unknown} whose English source is not found in git`);
+}
+
 const isMain = !!process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   const argv = process.argv.slice(2), cmd = argv[0], args = {};
@@ -375,6 +411,7 @@ if (isMain) {
     else if (cmd === "check") check(args);
     else if (cmd === "status") status();
     else if (cmd === "polish") polish(args.lang || "ar");
+    else if (cmd === "refresh") refresh(args.lang ? [args.lang] : TR_LANGS);
     else { console.error("usage: translate-word.mjs build | import | check | status | polish (see the head of the file)"); process.exit(1); }
   } catch (e) { console.error(e.message); process.exit(1); }
 }
