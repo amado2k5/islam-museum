@@ -284,6 +284,11 @@ scope_notes:
     noted. The lessons give English summaries, not the Arabic texts, and no page numbers: record the edition and page
     you read. Passages marked 'in substance' or composed for the course are not quotations.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/TSP511/review-log.json"
