@@ -24,8 +24,8 @@ description:
     commentaries of other Muslim traditions accurately labelled. You learn to take a page of commentary apart
     statement by statement and label the source of each. The last third turns to the readings: the report of the
     seven ahruf, the conditions of an accepted reading, the seven and the ten readers and their transmitters,
-    what a variant is, and how commentators use variants. Verses are cited by number and variants in
-    transliteration; nothing here teaches or certifies recitation.
+    what a variant is, and how commentators use variants. Verses are cited by number and variants are
+    described in words; nothing here teaches or certifies recitation.
 why:
   en: >-
     QUR301 opens al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi in Arabic and expects you to recognise each
@@ -49,7 +49,7 @@ modules:
     practice: { en: "Define tafsir, ta'wil and usul al-tafsir in your own words; classify thirty short exegetical statements by source type; fill a first alignment table for half a page of Ibn Kathir given with a facing translation." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "What you have, and what is still missing", ar: "ما حصّلتَه وما بقي" }, objectives: ["State what QUR102 and QUR201 taught and the question they left open", "Define tafsir and ta'wil and give two ways scholars have distinguished them", "Define the principles of commentary as a discipline"] }
-      - { n: 2, kind: lesson, minutes: 70, title: { en: "Two short books on principles and their authors", ar: "رسالتان في أصول التفسير ومؤلفاهما" }, objectives: ["Place Ibn Taymiyya and Shah Wali Allah in their times and places", "Outline the contents of the Muqaddima and of al-Fawz al-kabir", "State in what language al-Fawz al-kabir was written and how it is usually read today"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Two short books on principles and their authors", ar: "رسالتان في أصول التفسير ومؤلفاهما" }, objectives: ["Place Ibn Taymiyya and Shah Wali Allah in their times and places", "Outline the contents of the Muqaddima and of al-Fawz al-kabir", "State in what language al-Fawz al-kabir was written and how it is often read today"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "The source types of an exegetical statement", ar: "أنواع مصادر القول التفسيري" }, objectives: ["List seven source types a statement in a commentary may rest on", "Give the usual wording that signals each", "Classify fifteen statements and justify each label"] }
       - { n: 4, kind: workshop, minutes: 70, title: { en: "Aligning a page of commentary with its sources", ar: "محاذاة صفحة من التفسير بمصادرها" }, objectives: ["Separate a page of commentary into numbered statements", "Label each statement with its source type and the authority named", "Mark the statements whose source the commentator does not give"] }
   - n: 2
@@ -90,12 +90,12 @@ modules:
       - { n: 4, kind: reading, minutes: 70, title: { en: "Reading al-Tabari's introduction", ar: "قراءة في مقدمة تفسير الطبري" }, objectives: ["State al-Tabari's division of the meanings of the Qur'an by who can know them", "Explain how he answers the reports that warn against commentary by opinion", "Compare his account with the closing section of the Muqaddima"] }
   - n: 5
     title: { en: "Commentary by reasoned opinion and its conditions", ar: "التفسير بالرأي وشروطه" }
-    summary: { en: "Scholars who allowed commentary by reasoning required much of the one who attempts it. Al-Suyuti lists fifteen sciences, from grammar and rhetoric to legal theory and the readings. You study that list and then the commentaries built on such tools: those that put language and rhetoric first, such as al-Zamakhshari's Kashshaf, a Mu'tazili work that Sunni scholars used, abridged and answered, and al-Baydawi's; and those that bring in theology and every science of their day, above all al-Razi's. You compare al-Tabari and al-Razi on one verse." }
+    summary: { en: "Scholars who allowed commentary by reasoning required much of the one who attempts it. Al-Suyuti quotes a list of fifteen sciences, from grammar and rhetoric to legal theory and the readings. You study that list and then the commentaries built on such tools: those that put language and rhetoric first, such as al-Zamakhshari's Kashshaf, a Mu'tazili work that Sunni scholars used, abridged and answered, and al-Baydawi's; and those that bring in theology and every science of their day, above all al-Razi's. You compare al-Tabari and al-Razi on one verse." }
     outcomes: [QUR202.O4, QUR202.O1, QUR202.O5]
     practice_minutes: 80
-    practice: { en: "Reproduce al-Suyuti's list of the sciences a commentator needs and say what each is for; match eight commentaries to their main method; align one verse in al-Tabari and in al-Razi from extracts with facing translation and describe the difference of method in eighty words." }
+    practice: { en: "Reproduce the list, quoted by al-Suyuti, of the sciences a commentator needs and say what each is for; match eight commentaries to their main method; align one verse in al-Tabari and in al-Razi from extracts with facing translation and describe the difference of method in eighty words." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 70, title: { en: "The sciences a commentator needs", ar: "العلوم التي يحتاج إليها المفسر" }, objectives: ["List the fifteen sciences al-Suyuti names in the Itqan", "Explain what each contributes with one example", "State which of them this programme has begun to teach you and which lie ahead"] }
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The sciences a commentator needs", ar: "العلوم التي يحتاج إليها المفسر" }, objectives: ["List the fifteen sciences al-Suyuti quotes in the Itqan", "Explain what each contributes with one example", "State which of them this programme has begun to teach you and which lie ahead"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Language and rhetoric: al-Zamakhshari, al-Baydawi, Abu Hayyan", ar: "التفسير اللغوي والبياني: الزمخشري والبيضاوي وأبو حيان" }, objectives: ["Describe the Kashshaf and why its rhetoric was valued by scholars who rejected its theology", "Describe how al-Baydawi's commentary relates to the Kashshaf", "State what distinguishes Abu Hayyan's commentary"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "Theology and the sciences: al-Razi and after", ar: "التفسير الكلامي والعقلي: الرازي ومن بعده" }, objectives: ["Describe the method of al-Razi's commentary: questions, objections and answers", "Name three later commentaries of reasoned opinion with their authors", "Report one classical criticism of al-Razi's breadth and one defence"] }
       - { n: 4, kind: lab, minutes: 70, title: { en: "One verse in al-Tabari and in al-Razi", ar: "آية واحدة عند الطبري وعند الرازي" }, objectives: ["Align the statements of both commentators on one verse by source type", "Identify what each asks of the verse that the other does not", "Describe the difference without calling either better"] }
@@ -153,18 +153,18 @@ modules:
     practice: { en: "Complete from memory the table of the ten readers with city and two transmitters each; match five books on the readings to their authors and contents; label a map with the transmissions recited in six regions today; order eight events from Ibn Mujahid to the Cairo edition of 1342/1924." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn Mujahid and the choice of seven", ar: "ابن مجاهد واختيار السبعة" }, objectives: ["State who Ibn Mujahid was and what his book did", "Give the reasons reported for choosing these seven", "Report the regret of later scholars that the number seven invited confusion with the ahruf"] }
-      - { n: 2, kind: lesson, minutes: 70, title: { en: "The seven readers and their fourteen transmitters", ar: "القراء السبعة ورواتهم الأربعة عشر" }, objectives: ["Name the seven readers with their cities", "Name the two transmitters of each", "Explain why a transmitter may have lived generations after his reader"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The seven readers and their fourteen transmissions", ar: "القراء السبعة ورواتهم الأربعة عشر" }, objectives: ["Name the seven readers with their cities", "Name the two transmitters of each", "Explain why a transmitter may have lived generations after his reader"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "The three who complete the ten, and the books", ar: "القراء الثلاثة المتممون للعشرة وكتب القراءات" }, objectives: ["Name the three further readers and their transmitters", "Describe the Taysir, the Shatibiyya and the Nashr and how they relate", "Distinguish the lesser ten from the greater ten in outline"] }
       - { n: 4, kind: lab, minutes: 70, title: { en: "The readings on the map today", ar: "القراءات على الخريطة اليوم" }, objectives: ["State which transmission is most widely recited today and name three others with their regions", "Describe how the Cairo edition of 1342/1924 fixed a printed standard for one transmission", "Identify the transmission of a printed copy from its closing note"] }
   - n: 11
     title: { en: "What a variant is, and what commentators do with it", ar: "حقيقة اختلاف القراءات وأثره في التفسير" }
-    summary: { en: "Most differences among the readings are rules of pronunciation that run through the whole text and change no meaning. A smaller number are differences in single words, and some of these bear on meaning or law. You learn the two classes, study a few well-known cases by verse number and in transliteration, and see how commentators and grammarians explain each reading and treat both as Qur'an. You then learn how to speak of the readings accurately: which words mislead, and how to report what academic studies say without overstating it. Recitation itself is learned from a qualified teacher." }
+    summary: { en: "Many differences among the readings are rules of pronunciation that run through the whole text and change no meaning. Others are differences in single words, and some of these bear on meaning or law. You learn the two classes, study a few well-known cases by verse number, described in words, and see how commentators and grammarians explain each reading and treat both as Qur'an. You then learn how to speak of the readings accurately: which words mislead, and how to report what academic studies say without overstating it. Recitation itself is learned from a qualified teacher." }
     outcomes: [QUR202.O7, QUR202.O1, QUR202.O8]
     practice_minutes: 80
     practice: { en: "Classify twenty described differences as a general rule or a single word; write an accurate description of six variants from a reference work, each with readers, kind and effect; summarise how two commentators explain the two readings of one verse; rewrite eight careless sentences about the readings." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 70, title: { en: "General rules and single words", ar: "الأصول والفرش" }, objectives: ["Define the usul and the farsh of the readings", "Name six general rules on which readers differ", "Explain why most differences do not touch meaning"] }
-      - { n: 2, kind: lesson, minutes: 70, title: { en: "Variants that bear on meaning, described with care", ar: "اختلاف القراءات المؤثر في المعنى ووصفه بدقة" }, objectives: ["Describe the two readings at Qur'an 1:4 in transliteration and what each means", "Describe the two readings at Qur'an 5:6 and how jurists of different schools reasoned from them", "Write a description of a variant that names the readers and avoids calling either reading the original"] }
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "General rules and single words", ar: "الأصول والفرش" }, objectives: ["Define the usul and the farsh of the readings", "Name six general rules on which readers differ", "Explain why many differences do not touch meaning"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Variants that bear on meaning, described with care", ar: "اختلاف القراءات المؤثر في المعنى ووصفه بدقة" }, objectives: ["Describe the two readings at Qur'an 1:4 in words and what each means", "Describe the two readings at Qur'an 5:6 and how jurists of different schools reasoned from them", "Write a description of a variant that names the readers and avoids calling either reading the original"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "Explaining the readings: commentators and grammarians", ar: "توجيه القراءات عند المفسرين والنحاة" }, objectives: ["Define the explanation of readings as a genre and name three works", "Show from an extract how a commentator treats two readings as two meanings that complete each other", "Report one case where an early scholar criticised a canonical reading and how later scholars replied"] }
       - { n: 4, kind: seminar, minutes: 70, title: { en: "Speaking about the readings: accuracy and care", ar: "الحديث عن القراءات: الدقة والتحري" }, objectives: ["Explain why version is a misleading word for a reading", "Summarise what one academic study argues about the transmission of the readings, with attribution and without endorsement", "State what this course does not teach about recitation and where that is learned"] }
   - n: 12
@@ -179,8 +179,8 @@ modules:
       - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing it up without ruling", ar: "كتابة المقارنة دون ترجيح" }, objectives: ["Write a comparison that describes methods and attributes every view", "Remove wording that prefers an interpretation or a reading", "State what the comparison shows about why commentators differ"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the order of sources in the Muqaddima and the five sciences of the Fawz without notes", "Reproduce the table of the ten readers and their transmitters", "State what QUR301 will ask you to do with each skill"] }
 readings:
-  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site wherever a lesson cites a verse by number. The site's Arabic follows one transmission; other readings are described in transliteration and never typed." } }
-  - { id: r2, kind: primary, access: onsite, cite: "Ibn Taymiyya (d. 728/1328), Muqaddima fi usul al-tafsir.", note: { en: "The first backbone text, read in full in modules 2 and 3 in Arabic with a facing translation." } }
+  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown by the site in the verse panel wherever a lesson cites a verse by number; the lessons themselves neither type nor quote verse wording. The site's Arabic follows one transmission; other readings are described in words and never typed." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Taymiyya (d. 728/1328), Muqaddima fi usul al-tafsir.", note: { en: "The first backbone text, followed closely in modules 2 and 3, with selected passages in Arabic with a course translation." } }
   - { id: r3, kind: primary, access: onsite, cite: "Shah Wali Allah al-Dihlawi (d. 1176/1762), al-Fawz al-kabir fi usul al-tafsir.", note: { en: "The second backbone text, written in Persian and read here in Arabic translation with facing English in module 7." } }
   - { id: r4, kind: primary, access: onsite, cite: "al-Suyuti (d. 911/1505), al-Itqan fi 'ulum al-Qur'an: the types on the readings, on the conditions of the commentator and on the ranks of the commentators.", note: { en: "The manual studied in QUR201, used here for the sciences a commentator needs and for the classes of readings." } }
   - { id: r5, kind: primary, access: library, cite: "al-Tabari (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an.", note: { en: "The great commentary by transmission. Its introduction is read in module 4 and extracts are aligned in modules 2, 5 and 8." } }
@@ -225,8 +225,8 @@ terms:
   - { term: rawi, ar: الراوي, gloss: { en: "A transmitter of a reading from its reader." } }
   - { term: ikhtiyar, ar: الاختيار, gloss: { en: "A reader's choice among the transmitted ways he had received." } }
   - { term: rasm, ar: الرسم, gloss: { en: "The consonantal spelling of the 'Uthmanic copies, with which a reading must agree." } }
-  - { term: mutawatir, ar: المتواتر, gloss: { en: "Mass-transmitted; of a reading, canonical and recited in prayer." } }
-  - { term: shadhdh, ar: الشاذ, gloss: { en: "Non-canonical: a reading that lacks one of the conditions of acceptance." } }
+  - { term: mutawatir, ar: المتواتر, gloss: { en: "Mass-transmitted: carried at every stage by so many that they could not have agreed on a lie. Whether every detail of a canonical reading must be so is discussed by the scholars (lesson 9.4)." } }
+  - { term: shadhdh, ar: الشاذ, gloss: { en: "Irregular or isolated. Usage differs by author: al-Suyuti uses it for a reading whose chain is not sound, while common usage also covers soundly transmitted readings outside the canon (lesson 9.4)." } }
   - { term: al-qurra' al-sab'a, ar: القراء السبعة, gloss: { en: "The seven readers of Ibn Mujahid's book." } }
   - { term: al-qira'at al-'ashr, ar: القراءات العشر, gloss: { en: "The ten readings: the seven with three more." } }
   - { term: usul al-qira'at, ar: أصول القراءات, gloss: { en: "The general rules of pronunciation on which readers differ throughout the text." } }
@@ -235,11 +235,11 @@ terms:
   - { term: imala, ar: الإمالة, gloss: { en: "Inclining the sound of a toward e: one of the general rules on which readers differ." } }
   - { term: idgham, ar: الإدغام, gloss: { en: "Merging one letter into the next: another general rule on which readers differ." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on earlier principles, works and readers and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set, and from module 1 you build alignment tables of growing size. None of it is timed and all of it can be repeated; later attempts draw different extracts." }
+  formative: { en: "Every lesson opens with a short recall check on earlier principles, works and readers and closes with practice that gives feedback on each answer. The module practice lines in this specification describe mixed sets that are planned and not yet all supplied; from module 1 the lessons have you build alignment tables of growing size. None of it is timed and all of it can be repeated. A repeated lesson shows the same items: there is no item bank yet." }
   authentic:
     title: { en: "A source-aligned comparison of four commentaries on one passage" }
     minutes: 300
-    brief: { en: "Choose one of four passages of two to four verses. For each the site supplies extracts from four commentaries in Arabic with a facing translation: al-Tabari, one commentary of reasoned opinion, al-Qurtubi and Ibn Kathir. At least one passage in each choice involves a variant reading. Build an alignment table. Break each extract into numbered statements and record for every statement its source type, the authority named, and the method at work. Where commentators discuss a variant reading, describe it from the reference supplied: the readers, whether it is a general rule or a single word, and what it changes, using verse numbers and transliteration only. Then write 800 to 1,000 words: what the four share, where they part, which principles from the two treatises their pages illustrate, and what the comparison shows about why commentators differ. Add no interpretation of your own and prefer none of theirs or any reading." }
+    brief: { en: "Choose one of four passages of two to four verses. Passage packets with extracts from four commentaries in Arabic with a facing translation (al-Tabari, one commentary of reasoned opinion, al-Qurtubi and Ibn Kathir), at least one passage in each choice with a variant reading, are planned and are not yet supplied. Until they are, read the four commentaries on your passage in editions you can reach, or, without a library, practise on Qur'an 49:6 from the summaries, extracts and table of lessons 12.2 and 12.3 and compare your work with their models. Build an alignment table. Break each extract into numbered statements and record for every statement its source type, the authority named, and the method at work. Where commentators discuss a variant reading, describe it from the reference supplied: the readers, whether it is a general rule or a single word, and what it changes, using verse numbers and descriptions in words only, never typing either reading. Then write 800 to 1,000 words: what the four share, where they part, which principles from the two treatises their pages illustrate, and what the comparison shows about why commentators differ. Add no interpretation of your own and prefer none of theirs or any reading." }
     rubric:
       - { criterion: "Alignment by source", levels: ["Statements are not separated or sources are not labelled", "Most statements are labelled; several source types are wrong", "Every statement is labelled correctly with its authority", "Correct throughout, including shared statements and statements with no stated source"] }
       - { criterion: "Identification of method", levels: ["Methods are not named", "Methods are named but not shown from the extracts", "Each commentator's method is named and shown from his own page", "Shown, and tied to the principles of the Muqaddima and the Fawz"] }
@@ -247,7 +247,7 @@ assessment:
       - { criterion: "Fairness and restraint", levels: ["An interpretation or a reading is preferred, or a new one is offered", "Mostly descriptive; some wording takes a side", "Descriptive throughout with every view attributed", "Descriptive, attributed, and each tradition or author is labelled in terms its holders would accept"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in four parts: recall of the principles, the commentaries and the readers; classification of unseen exegetical statements by source and method; accurate description of two variants from a supplied reference; and a short alignment of two unseen extracts on one verse with a written comparison. It is not timed and can be retaken with different extracts." }
+    description: { en: "Planned (no item bank exists yet). A cumulative assessment in four parts: recall of the principles, the commentaries and the readers; classification of unseen exegetical statements by source and method; accurate description of two variants from a supplied reference; and a short alignment of two unseen extracts on one verse with a written comparison. It is to be untimed and retakeable with different extracts once those exist." }
     blueprint:
       - { outcome: QUR202.O1, weight: 20, demand: analyze }
       - { outcome: QUR202.O2, weight: 14, demand: understand }
@@ -262,16 +262,19 @@ scope_notes:
   en: >-
     This course compares what commentators wrote; it produces no interpretation of its own and prefers none. It
     describes the readings and does not teach, test or certify recitation, which is learned from a qualified
-    teacher. No verse and no variant is typed in Arabic: verses are cited by number and variants are given in
-    transliteration. The two backbone treatises are presented as their authors wrote them, not as the only
+    teacher. No verse and no variant is typed, in Arabic or in Latin letters: verses are cited by number and variants are
+    described in words. The two backbone treatises are presented as their authors wrote them, not as the only
     account of principles. Commentaries of other Muslim traditions are labelled accurately and not ranked.
     Close reading of the commentaries in Arabic belongs to QUR301, and the history of the exegetical schools in
-    depth to QSP410.
+    depth to QSP410. It gives no qualification as a commentator or a reciter, and no degree, academic credit,
+    ijaza or licence. The reading list names works; the edition a lesson used is given in that lesson's source
+    list, and wording, report numbers and page references should be checked against an edition before quoting.
 review:
   status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  ai_review: none
+  ai_review: { by: ChatGPT, date: "2026-12-13" }
+  revised_by: "Claude (AI)"
   released: "2026-12-13"
-  released_by: founder
   human_review: none
   scope: en
+  log: "reviews/QUR202/review-log.json"
