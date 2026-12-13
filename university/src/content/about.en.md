@@ -47,8 +47,7 @@ public in the repository. A released course is still not reviewed by a scholar, 
 machine drafts.
 
 On 13 December 2026, by the founder's decision, the courses that had not yet had that AI review were also released,
-**without any review**. Their course and lesson pages say so. A course of this kind that is reviewed later carries
-the review record in its place.
+**without any review**. All of them have since had the AI review, and their pages now carry the review record.
 
 Rules every lesson is held to:
 
