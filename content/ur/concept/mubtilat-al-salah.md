@@ -1,9 +1,9 @@
 ---
 id: concept/mubtilat-al-salah
 lang: ur
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mubtilat-al-salah.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-13, source: content/en/concept/mubtilat-al-salah.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,13 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 یہ کارڈ نماز کو باطل کر دیتا ہے، جس میں کھانا، پینا، اس سے باہر بولنا، ہنسنا اور ہنسنا، جان بوجھ کر کسی ستون یا فرض کو چھوڑنا، جان بوجھ کر ستون یا رکعہ شامل کرنا، امام کے سامنے جان بوجھ کر سلام بھیجنا، بغیر ضرورت کے نماز کی نوعیت سے ہٹ کر کئی مسلسل حرکات کرنا، اور اس کی شرائط کے خلاف کوئی بھی عمل کرنا شامل ہے۔ {cite:islamenc 114/20780}
+
+## المرغنانی کی الہدایہ میں
+
+المرغنانی نے حنفی مکتب کے مطابق سوال پیش کیا ہے۔ نماز میں تقریر اسے باطل کر دیتی ہے، چاہے جان بوجھ کر ہو یا غلطی سے، اور وہ لکھتے ہیں کہ الشافعی میں فرق ہے جہاں یہ غلطی یا بھول جانا ہو۔ اختتامی سلام جو بھول کر کہا جائے اسے اللہ کی یاد کے طور پر شمار کیا جاتا ہے اور اسے باطل نہیں کرتا۔ {cite:hidaya-bakdash-v1 p.508}
+
+آہ و بکا، آہ بھرنا یا زور سے رونا نماز کو نہیں کاٹتا اگر وہ جنت یا جہنم کے خیال سے ہو، لیکن اگر وہ درد یا بدقسمتی سے ہو تو کاٹتی ہے۔ {cite:hidaya-bakdash-v1 p.509} چھینکنے کا جواب دینا اسے باطل کر دیتا ہے، جیسا کہ اپنے امام کے علاوہ کسی اور کو ترغیب دینا بھی منسوخ کرتا ہے۔ {cite:hidaya-bakdash-v1 p.510} اپنے امام کو ترغیب دینا فقہی ترجیح کے مطابق نہیں جب تک امام پہلے ہی کسی اور آیت کی طرف نہ جا چکا ہو۔ {cite:hidaya-bakdash-v1 p.511} ایک تعریف کا جملہ جو کسی کو بتانے کے لیے کہا جائے کہ وہ نماز میں ہے اسے باطل نہیں کرتا۔ {cite:hidaya-bakdash-v1 p.513}
+
+اگر امام تحریری نقل سے پڑھتا ہے تو ابو حنیفہ کے مطابق اس کی نماز باطل ہے، جبکہ اس کے دونوں صحابہ اسے مکمل سمجھتے ہیں لیکن ناپسند کرتے ہیں۔ {cite:hidaya-bakdash-v1 p.513} جو شخص آگے سے گزرتا ہے وہ نماز کاٹتا نہیں، اگرچہ گزرنے والا گناہ کرتا ہے، اور جو شخص کھلے میدان میں نماز پڑھتا ہے اسے ایک یا اس سے زیادہ اونچائی کی دیوار کھڑی کرنی چاہیے۔ {cite:hidaya-bakdash-v1 p.514} {cite:hidaya-bakdash-v1 p.515}
+
+کتاب دعا کو باطل کرنے والی چیز اور اس میں ناپسندیدہ چیزوں کو الگ کرتی ہے: اپنے کپڑوں یا جسم سے کھیلنا، انگلیاں توڑنا اور ادھر ادھر دیکھنا ناپسندیدہ اعمال میں شامل ہیں۔ {cite:hidaya-bakdash-v1 p.518} {cite:hidaya-bakdash-v1 p.519} سلام کا جواب لفظ سے نہیں دیا جاتا، کیونکہ یہ گفتگو ہے۔ {cite:hidaya-bakdash-v1 p.520}
