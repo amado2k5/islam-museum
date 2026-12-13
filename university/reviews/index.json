@@ -2060,6 +2060,27 @@
    }
   },
   {
+   "course": "HAD202",
+   "released": "2026-12-13",
+   "release_status": "released",
+   "log": "reviews/HAD202/review-log.json",
+   "review_file": "reviews/HAD202/chatgpt-review-2026-12-13.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 21,
+     "medium": 99,
+     "low": 11
+    },
+    "total": 131,
+    "by_decision": {
+     "fixed": 129,
+     "rejected": 2,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
    "course": "HIS202",
    "released": "2026-12-13",
    "release_status": "released",

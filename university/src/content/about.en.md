@@ -46,6 +46,10 @@ review**. The course page says when this happened and which AI did the revision,
 public in the repository. A released course is still not reviewed by a scholar, and its translations are still
 machine drafts.
 
+On 13 December 2026, by the founder's decision, the courses that had not yet had that AI review were also released,
+**without any review**. Their course and lesson pages say so. A course of this kind that is reviewed later carries
+the review record in its place.
+
 Rules every lesson is held to:
 
 - Only real sources, cited as fully as is certain. No invented quotation, reference or address.
