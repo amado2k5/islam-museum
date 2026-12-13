@@ -18,8 +18,8 @@ name: Deploy islam.museum to UAT
 # never takes a release-branch build: deploy.yml passes no source branch, and the shared
 # workflow refuses a non-main source for the production environment.
 #
-# UAT is never indexed: the UAT Worker answers /robots.txt with "Disallow: /" and marks every
-# response noindex; the pages still carry production canonical URLs, as the build is the same.
+# Crawlers are allowed in UAT too (founder, 13 December 2026): the UAT Worker serves robots Allow
+# with no X-Robots-Tag; the pages still carry production canonical URLs, as the build is the same.
 on:
   workflow_dispatch:
     inputs:

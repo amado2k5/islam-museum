@@ -22,6 +22,7 @@ open a new block on top with the new version and today's date.
 - The fatwa index gains 25 more AboutIslam questions on prayer and ablution, each with who answered, the page date and a link and no answer text. 3 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 
 ### Fixed
+- DIVE now welcomes crawlers and AI on its UAT host as well as production, and its configuration test expects robots Allow on both, so the DIVE build passes again.
 - The 3D tour's shahada stop now cites the same twelve sources as the shahada record itself, including the four added when its becoming-Muslim section was written, so the tour and the record agree again.
 
 ## v3.5.0 — 2026-12-10
