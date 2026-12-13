@@ -15,6 +15,9 @@ open a new block on top with the new version and today's date.
 
 ## v3.5.0 — 2026-12-10
 
+### Changed
+- Crawlers are now allowed everywhere on islam.museum hosts: Open Islamic Education preview builds (draft labels kept), games and the main site, production and UAT alike, serve robots Allow with no noindex header; only an explicit ROBOTS=disallow setting closes a host.
+
 ### Added
 - The fatwa index gains twenty-four more AboutIslam questions on money, family, inheritance and funerals, each with who answered, the page date and a link and no answer text.
 - The fatwa index gains twenty-five more AboutIslam questions, mostly on zakat and the pilgrimage, each with who answered, the page date and a link and no answer text.

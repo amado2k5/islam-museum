@@ -24,7 +24,7 @@ on:
         required: false
         type: string
       allow_preview:
-        description: "Publish a preview build: every page labelled as an unreviewed draft, closed to search engines."
+        description: "Publish a preview build: every page labelled as an unreviewed draft, open to crawlers, drafts labelled."
         required: false
         type: boolean
         default: false
@@ -100,11 +100,11 @@ jobs:
     secrets: inherit
 
   # After a production release only: ping IndexNow (Bing/Yandex/...) with this host's sitemap URLs.
-  # Never on check/rollback/preview; repo variable INDEXNOW=off skips it. See docs/indexnow.md.
+  # Never on check/rollback; preview releases ping too; repo variable INDEXNOW=off skips it. See docs/indexnow.md.
   notify-indexnow:
     name: Notify IndexNow (university.islam.museum)
     needs: [production]
-    if: ${{ !cancelled() && needs.production.result == 'success' && inputs.action == 'release' && inputs.allow_preview != true && vars.INDEXNOW != 'off' }}
+    if: ${{ !cancelled() && needs.production.result == 'success' && inputs.action == 'release' && vars.INDEXNOW != 'off' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

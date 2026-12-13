@@ -153,10 +153,10 @@ export function parseChannel(text) {
 }
 
 export const ROBOTS_DISALLOW_TEXT = "User-agent: *\nDisallow: /\n";
-export const robotsDisallowed = (env) => (env?.ROBOTS ?? "disallow") === "disallow";
+export const robotsDisallowed = (env) => env?.ROBOTS === "disallow";
 
 // Crawler files served by the host itself in production (ROBOTS=allow), mirroring the 12 Dec 2026 dashboard
-// edits into source so a source deploy keeps them. In UAT (disallow) none of these is served.
+// edits into source so a source deploy keeps them. Served in production and UAT (crawlers allowed everywhere).
 export const INDEXNOW_KEY = "bd61acf7f31c8b82c6ffa0d125ef28cd";
 export const ROBOTS_ALLOW_TEXT = "User-agent: *\nAllow: /\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nSitemap: https://games.islam.museum/sitemap.xml\n";
 export const SITEMAP_XML = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + ["/","/granada/","/golden-age/","/atlas/","/hudhud/","/five/","/kalima/","/thread/","/lantern/","/lamp/"].map((p) => `<url><loc>https://games.islam.museum${p}</loc></url>`).join("\n") + "\n</urlset>\n";
