@@ -272,8 +272,9 @@ scope_notes:
 review:
   status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  ai_review: none
+  ai_review: { by: ChatGPT, date: "2026-12-13" }
+  revised_by: "Claude (AI)"
   released: "2026-12-13"
-  released_by: founder
   human_review: none
   scope: en
+  log: "reviews/QUR202/review-log.json"

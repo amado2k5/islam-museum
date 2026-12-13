@@ -1,0 +1,1237 @@
+{
+ "course": "QUR202",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-13",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 470,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T21:20:26Z",
+  "chat_ended": "2026-12-13T21:36:56Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (93 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (35 findings, ids QUR202-R2-*): a further selective pass at our request. Model not shown in the interface. Hadith, tafsir and biographical claims were checked on opened pages. Three findings were rejected because the lessons already attribute or contain what was asked. The course had been released without AI review on 13 December 2026 (decision 12); this completed review replaces that record.",
+  "review_file": "reviews/QUR202/chatgpt-review-2026-12-13.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/QUR202/chatgpt-review-2026-12-13-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 38,
+   "medium": 80,
+   "low": 10
+  },
+  "total": 128,
+  "by_decision": {
+   "fixed": 125,
+   "rejected": 3,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "QUR202-001",
+   "severity": "high",
+   "location": "Course specification, pp. 3, 14–16, 20–21; outcomes O7/O8, assessment, scope notes",
+   "summary": "The specification permitted transliterated variants.",
+   "decision": "fixed",
+   "reason": "All transliterated variant and verse words removed from English lessons and English course.yaml fields; readings and verses are now given by reference and description. Arabic (ar) strings not touched and may still speak of transliteration.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-002",
+   "severity": "high",
+   "location": "Course specification, pp. 15–16; r1; throughout lesson source lists",
+   "summary": "Lessons reproduced English verse renderings.",
+   "decision": "fixed",
+   "reason": "Removed English verse renderings from lesson text, exercises and cards; the reading note now says the verse panel shows text and translation and lessons neither type nor quote verse wording. Partial: the source lists still cite Pickthall as the translation the panel shows.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-003",
+   "severity": "medium",
+   "location": "Course specification, pp. 4–15, 20; module practices and authentic assignment",
+   "summary": "The specification promised supplied extracts and sets that are not shown to exist.",
+   "decision": "fixed",
+   "reason": "Partial: passage packets, module practice sets and the final are now marked planned or not supplied, and a learner without a library is told what to do with lessons 12.2 and 12.3. No packets were created.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-004",
+   "severity": "medium",
+   "location": "Course specification, pp. 16–17; reading r5, r6, r7, r8, r9, r10, r11, r12, r14; recurring lesson lists",
+   "summary": "Reading entries lack edition and locator detail.",
+   "decision": "fixed",
+   "reason": "Partial: scope notes now say the edition is given in each lesson source list and locators must be checked before quoting; no page numbers added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-005",
+   "severity": "medium",
+   "location": "Course specification, p. 20; formative and final assessments",
+   "summary": "Assessment promises not borne out by static items.",
+   "decision": "fixed",
+   "reason": "Partial: formative and final texts now say there is no item bank, a repeat shows the same items, and the final is planned; no new keys written.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-006",
+   "severity": "high",
+   "location": "Course specification, pp. 18–19; terms mutawatir and shadhdh",
+   "summary": "Glossary collapsed mass transmission, canonicity and recitation.",
+   "decision": "fixed",
+   "reason": "Glossary entries for mutawatir and shadhdh rewritten to separate transmission, canon membership and author usage.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-007",
+   "severity": "medium",
+   "location": "Course specification, p. 21; scope notes; course introduction",
+   "summary": "Non-accreditation statement incomplete.",
+   "decision": "fixed",
+   "reason": "Added to scope notes: no qualification as commentator or reciter, no degree, credit, ijaza or licence.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-008",
+   "severity": "high",
+   "location": "1.1, pp. 22, 25–26, 29–31; opening, Abu Talib example, c2, q4, cards",
+   "summary": "Lesson 1.1 reproduced verse words.",
+   "decision": "fixed",
+   "reason": "Transliterated words and their direct glosses in 1.1 replaced by verse position and description; scholars stay attributed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-009",
+   "severity": "medium",
+   "location": "1.1, pp. 25–26; two axes table and c2",
+   "summary": "Certainty was conflated with report versus reasoning.",
+   "decision": "fixed",
+   "reason": "Certainty is now a third line of distinction (al-Maturidi) in prose, table, exercise c2, summary and cards.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-010",
+   "severity": "medium",
+   "location": "1.2, pp. 32–39; introduction, worked example step 2",
+   "summary": "Composition in Damascus stated without evidence.",
+   "decision": "fixed",
+   "reason": "Place and date of composition now said to be not fixed by the text.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-011",
+   "severity": "low",
+   "location": "1.2, pp. 35–37, 40–41; Fawz reception and chapter five",
+   "summary": "Broad reception claim unsupported.",
+   "decision": "fixed",
+   "reason": "Partial: unsupported set-text and generations claims removed and \"usually\" softened to \"often\"; no curriculum source or companion-edition bibliography added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-012",
+   "severity": "high",
+   "location": "1.3, pp. 43–47; seven labels, hard cases, c1–c3; propagated throughout",
+   "summary": "Seven labels combine different axes.",
+   "decision": "fixed",
+   "reason": "Partial: 1.3 now says the seven tags mix speaker, origin and method, to be recorded separately when they differ, with two labels and \"not stated\" allowed; the seven-tag exercises are kept.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-013",
+   "severity": "medium",
+   "location": "1.3, pp. 43–45, 50; source table and review cards",
+   "summary": "Imprecise generation definitions.",
+   "decision": "fixed",
+   "reason": "Companion and Successor definitions corrected (belief and death as a Muslim; meeting does not prove transmission).",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-014",
+   "severity": "medium",
+   "location": "1.3, pp. 44–45, 50; formula for labelling P",
+   "summary": "Last-name rule presented as nearly universal.",
+   "decision": "fixed",
+   "reason": "Added nested speech and mursal hard case; the last-name rule is limited to simple chains, also in summary and cards.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-015",
+   "severity": "medium",
+   "location": "1.3, pp. 43–44, 47–50; linguistic evidence and authorless glosses",
+   "summary": "Language classed only as reasoned.",
+   "decision": "fixed",
+   "reason": "Language evidence may be transmitted or inferred; an unsourced gloss is no longer assumed to be the commentator's own.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-016",
+   "severity": "high",
+   "location": "1.3, pp. 48–49; q1–q2, q5; 1.4, pp. 53–59",
+   "summary": "Drills reproduced verse wording.",
+   "decision": "fixed",
+   "reason": "Verse words and fragments removed from 1.3 and 1.4 drills, worked example and models. The capitalised name al-Kawthar (sura and river in the hadith) is kept as a proper name.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-017",
+   "severity": "medium",
+   "location": "1.4, pp. 54–59; rules 1–2, worked table, q2, q5 model",
+   "summary": "Statement rules inconsistent.",
+   "decision": "fixed",
+   "reason": "Statement redefined as one claim with authorities and routes recorded; the timing of revelation added as its own row 3a.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-018",
+   "severity": "medium",
+   "location": "1.4, pp. 55–59; Move 3, worked table, q5",
+   "summary": "Hadith assessment merged with linguistic argument.",
+   "decision": "fixed",
+   "reason": "Ibn Kathir's judgment on a report's soundness is now separated from his argument from language.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-019",
+   "severity": "medium",
+   "location": "2.1, pp. 61–65, 69–70; opening hypothetical and evidence",
+   "summary": "Lead oversimplified provenance.",
+   "decision": "fixed",
+   "reason": "Opening now frames it as Ibn Taymiyya's argument about the Companions as a body, not every gloss.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-020",
+   "severity": "high",
+   "location": "2.1, pp. 62–63; evidence 1 and 4, c1; 3.1 pp. 99–103",
+   "summary": "Verses closely paraphrased.",
+   "decision": "fixed",
+   "reason": "Verse paraphrases replaced by references and attributed descriptions.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-021",
+   "severity": "medium",
+   "location": "2.1, pp. 66–67; report of al-Sulami",
+   "summary": "al-Sulami report lacks primary locator.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says the card is secondary, the Musnad number and chain were not checked, and wording may differ.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-022",
+   "severity": "medium",
+   "location": "2.2, pp. 73–79; examples, worked steps 3–6, c4, summary",
+   "summary": "Course voiced the no-disagreement conclusion.",
+   "decision": "fixed",
+   "reason": "The conclusion on 1:6 is attributed to Ibn Taymiyya and al-Tabari and the grouping called the lesson's own.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-023",
+   "severity": "high",
+   "location": "2.2, pp. 73–75; 20:124, 35:32; 2.3 pp. 85–89",
+   "summary": "Verse tokens in excerpts and tables.",
+   "decision": "fixed",
+   "reason": "Verse words redacted from tables, exercises and Arabic and English extracts in 2.2, 2.3 and 2.4.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-024",
+   "severity": "high",
+   "location": "2.3, pp. 82–83, 87–89; Key idea, c1, q1, q5 and cards",
+   "summary": "Abu Ayyub report used only as an example of scope.",
+   "decision": "fixed",
+   "reason": "al-Tirmidhi 2972 added with his grading; occasion and reach of wording treated as two questions.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-025",
+   "severity": "low",
+   "location": "2.3, pp. 86–87; worked example, steps 1 and 6",
+   "summary": "Count level of glosses unclear.",
+   "decision": "fixed",
+   "reason": "Now states four headings, five gloss wordings, eleven numbered reports (13405 to 13415).",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-026",
+   "severity": "medium",
+   "location": "2.4, pp. 91–95; worked example, recording form",
+   "summary": "Claimed one row per report while grouping.",
+   "decision": "fixed",
+   "reason": "Table described as a grouped synopsis; summary updated.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-027",
+   "severity": "medium",
+   "location": "2.4, pp. 93–98; c2, worked steps 3–6, q4 and cards",
+   "summary": "Course merged opinions as one intended meaning.",
+   "decision": "fixed",
+   "reason": "Groupings are presented as possible, for comparison, and not made by al-Tabari.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-028",
+   "severity": "high",
+   "location": "2.4, pp. 93–98; homonym source and q1–q5; 74:51 and 81:17",
+   "summary": "Verse words reproduced in 2.4.",
+   "decision": "fixed",
+   "reason": "Verse words and the close rendering of 81:18 removed; word positions and attributed senses used.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-029",
+   "severity": "high",
+   "location": "3.1, pp. 100–106; examples table, c1, q2/q5",
+   "summary": "Fragments of verses in 3.1.",
+   "decision": "fixed",
+   "reason": "English verse fragments removed from the 3.1 table, exercises and models.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-030",
+   "severity": "medium",
+   "location": "3.1, pp. 102–103, 106–107; al-Shafi’i’s saying, model q5 and summary",
+   "summary": "Saying overgeneralised to the whole Sunna.",
+   "decision": "fixed",
+   "reason": "al-Shafi'i's saying limited to the Prophet's judgments in prose, model and summary.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-031",
+   "severity": "medium",
+   "location": "3.1, pp. 100–101, 107; hierarchy key idea and review card",
+   "summary": "Card could lead learners to discard Sunna.",
+   "decision": "fixed",
+   "reason": "Order of resort framed as Ibn Taymiyya's formulation; a proposed cross-reference does not set aside a Prophetic explanation.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-032",
+   "severity": "low",
+   "location": "3.2, pp. 109–110; Ibn Mas’ud chronology and timeline",
+   "summary": "Date arithmetic.",
+   "decision": "fixed",
+   "reason": "Explained that year numbers give 35 or 36 and the thirty-six is the author's reckoning.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-033",
+   "severity": "medium",
+   "location": "3.3, pp. 118–126; three kinds, application of 18:22",
+   "summary": "Learners could judge Isra'ili reports themselves.",
+   "decision": "fixed",
+   "reason": "Illustrations labelled as composed for the course; classification belongs to the scholar; doctrinal consistency separated from chain soundness.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-034",
+   "severity": "medium",
+   "location": "3.4, pp. 127–135; forbidden opinion and early caution exercises",
+   "summary": "Binary rule too simple.",
+   "decision": "fixed",
+   "reason": "The quoted writers' conditions are now called necessary, not a blanket permission.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-035",
+   "severity": "medium",
+   "location": "4.1, pp. 136–144; map of early circles, table and summary",
+   "summary": "Madina column misleading.",
+   "decision": "fixed",
+   "reason": "Abu al-'Aliya marked as living in Basra; table called an outline of teaching lines.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-036",
+   "severity": "medium",
+   "location": "4.1, pp. 136–144; earliest generations, death of caliphs",
+   "summary": "Single cause asserted.",
+   "decision": "fixed",
+   "reason": "Early death given as al-Suyuti's offered explanation, not an established cause.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-037",
+   "severity": "medium",
+   "location": "4.2, pp. 145–152; structure of al-Tabari’s page and 112:2/112:4 examples",
+   "summary": "Typical page overgeneralised.",
+   "decision": "fixed",
+   "reason": "Partial: page layout now said not to be a fixed template, with one counterexample; no new exercise option.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-038",
+   "severity": "medium",
+   "location": "4.3, pp. 153–162; Ibn Abi Hatim, al-Tha’labi and al-Baghawi; summary",
+   "summary": "Claims from prefaces lack locators.",
+   "decision": "fixed",
+   "reason": "Partial: stated methods marked as the author's own, not a certificate for reports; figures attributed to al-Tha'labi; no preface page locators added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-039",
+   "severity": "medium",
+   "location": "4.4, pp. 163–172; three classes, 2:11 example and questions",
+   "summary": "Course mapping attributed to al-Tabari.",
+   "decision": "fixed",
+   "reason": "The 2:11 mapping is now identified as the course's, not al-Tabari's clause by clause.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-040",
+   "severity": "medium",
+   "location": "5.1, pp. 173–182; list of sciences, heading, summary and cards",
+   "summary": "List misattributed to al-Suyuti.",
+   "decision": "fixed",
+   "reason": "List now called the one al-Suyuti quotes from an unnamed author, in lessons and English course.yaml.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-041",
+   "severity": "medium",
+   "location": "5.1, pp. 173–182; end-of-Year-2 curriculum mapping",
+   "summary": "Curriculum claim unsupported.",
+   "decision": "fixed",
+   "reason": "Partial: wording now says the table shows where subjects are planned, with no completion or qualification; wrong QUR201 lesson and module numbers corrected.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-042",
+   "severity": "high",
+   "location": "5.1–5.4, pp. 173–209; 2:228, 17:71, 1:1, 112:2 and 112:4 examples",
+   "summary": "Verse forms in module 5.",
+   "decision": "fixed",
+   "reason": "Verse words replaced by descriptions in 5.1 to 5.4.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-043",
+   "severity": "medium",
+   "location": "5.2, pp. 183–191; al-Baydawi’s relation to Kashshaf",
+   "summary": "Abridgment read as complete filtration.",
+   "decision": "fixed",
+   "reason": "al-Suyuti's remark given as his assessment, not proof of complete removal; al-Baydawi's orientation stated.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-044",
+   "severity": "medium",
+   "location": "5.3, pp. 192–200; opening and defence on 7:54",
+   "summary": "Claim and rebuttal framing.",
+   "decision": "fixed",
+   "reason": "Partial: al-Razi's defence is no longer presented as a reply to Abu Hayyan; no further page locator added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-045",
+   "severity": "medium",
+   "location": "5.4, pp. 201–209; comparison, source alignment",
+   "summary": "Comparison could imply common transmission.",
+   "decision": "fixed",
+   "reason": "Added: matching glosses do not show a common chain; use \"not located\".",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-046",
+   "severity": "medium",
+   "location": "6.1, pp. 210–219; basmala and legal commentary examples",
+   "summary": "Jurists compressed into schools.",
+   "decision": "fixed",
+   "reason": "Added that an author's view is not automatically his school's relied-upon view; no legal guidance.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-047",
+   "severity": "high",
+   "location": "6.2, pp. 220–228; worked example A/B, exercise and summary",
+   "summary": "Course passed verdicts on allusions.",
+   "decision": "fixed",
+   "reason": "Worked example now records what the page shows and reports al-Bulqini's judgment; no course verdict on an allusion.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-048",
+   "severity": "medium",
+   "location": "6.2, pp. 220–228; definitions and five-condition checklist",
+   "summary": "Five conditions presented as a single standard.",
+   "decision": "fixed",
+   "reason": "Checklist labelled a course teaching synthesis, not an agreed classical formulation. Partial: no page references added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-049",
+   "severity": "high",
+   "location": "6.2–6.3, pp. 220–237; 2:255 and 75:23 examples",
+   "summary": "Verse fragments in 6.2 and 6.3.",
+   "decision": "fixed",
+   "reason": "Fragments at 2:255 and 75:23 removed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-050",
+   "severity": "medium",
+   "location": "6.3, pp. 229–237; al-Qummi and al-Ayyashi; other traditions",
+   "summary": "Early works' received forms.",
+   "decision": "fixed",
+   "reason": "Partial: caveat added on transmission history and attribution; no edition details added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-051",
+   "severity": "medium",
+   "location": "6.4, pp. 238–246; scientific exegesis, Ibn Ashur on 81:1",
+   "summary": "Speculative reading could be taken as science.",
+   "decision": "fixed",
+   "reason": "Partial: labelled a historical proposal, not science or proof; no quotation added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-052",
+   "severity": "medium",
+   "location": "7.1, pp. 247–255; five sciences and classification exercises",
+   "summary": "Forced single category.",
+   "decision": "fixed",
+   "reason": "Keys described as the main science as the course reads it; a reasoned secondary science is allowed. Keys unchanged.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-053",
+   "severity": "medium",
+   "location": "7.2, pp. 256–265; abrogation summary, classification and worked example",
+   "summary": "Wording implied established abrogation.",
+   "decision": "fixed",
+   "reason": "Five cases attributed to Shah Wali Allah's analysis as his count, not agreed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-054",
+   "severity": "medium",
+   "location": "7.2, pp. 256–265; occasions and naskh examples",
+   "summary": "Scope of al-Wahidi's maxim.",
+   "decision": "fixed",
+   "reason": "Added that al-Wahidi's sentence is about the importance of the story, not a claim every verse has one.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-055",
+   "severity": "high",
+   "location": "7.3, pp. 266–274; linguistic examples, matching cards",
+   "summary": "Verse words and renderings in 7.3.",
+   "decision": "fixed",
+   "reason": "Lesson 7.3 rewritten to describe each example grammatically; renderings and Pickthall mention removed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-056",
+   "severity": "medium",
+   "location": "7.3, pp. 266–274; early clarity statement",
+   "summary": "Overstatement of early clarity.",
+   "decision": "fixed",
+   "reason": "Clarity claim attributed to Shah Wali Allah, noting early questions and disagreement.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-057",
+   "severity": "medium",
+   "location": "7.4, pp. 275–283; verse length, breath, rhyme and sura openings",
+   "summary": "Literary observations generalised.",
+   "decision": "fixed",
+   "reason": "Observations attributed to him; not a rule for verse endings or for breathing in recitation.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-058",
+   "severity": "high",
+   "location": "8.1, pp. 284–292; context examples 44:49, 44:17, 12:45, 16:120; cards",
+   "summary": "Verse epithets and words in 8.1.",
+   "decision": "fixed",
+   "reason": "44:49 and the four-verse noun rewritten without verse words or renderings.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-059",
+   "severity": "medium",
+   "location": "8.2, pp. 293–301; apparent sense, 2:45 and 112:2 examples",
+   "summary": "Exercises could invite judging figurative readings.",
+   "decision": "fixed",
+   "reason": "Partial: note added to record \"not specified\" and to separate lexical possibility from verdicts.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-060",
+   "severity": "low",
+   "location": "8.3, pp. 302–309; summary and cards, 2:238",
+   "summary": "Preference versus report assessment.",
+   "decision": "fixed",
+   "reason": "Added that al-Qurtubi's overall preference is not a grading of any one report; the passage citation already names the second issue.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-061",
+   "severity": "medium",
+   "location": "8.4, pp. 310–318; four-way table and source types on 2:3",
+   "summary": "Single dominant method per commentator.",
+   "decision": "fixed",
+   "reason": "Partial: tag each statement, allow two labels, support a method description with two observations.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-062",
+   "severity": "high",
+   "location": "8.4, pp. 310–318; opening, 2:3 comparison and pre-check",
+   "summary": "Verse words at 2:3 and 12:52.",
+   "decision": "fixed",
+   "reason": "Verse words and renderings removed from 8.4 prose, table notes and cards. Partial: the theological noun for the unseen stays in the quoted commentators' own Arabic prose.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-063",
+   "severity": "high",
+   "location": "9.1, pp. 319–328; seven kinds table, examples from 4:37, 2:37, 10:30",
+   "summary": "Variant forms in 9.1.",
+   "decision": "fixed",
+   "reason": "Seven-kinds table and exercises now describe each difference without the words.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-064",
+   "severity": "medium",
+   "location": "9.1, pp. 319–328; four interpretations and positions on Uthmanic copies",
+   "summary": "Positions compressed.",
+   "decision": "fixed",
+   "reason": "Partial: noted that the four views are simplifications and the majority claim is Ibn al-Jazari's report; no volume or page added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-065",
+   "severity": "medium",
+   "location": "9.2, pp. 329–337; definition and three conditions, comparison with 9.4",
+   "summary": "Third condition reduced to sound chain.",
+   "decision": "fixed",
+   "reason": "Key idea now includes recognised standing among experts in the third condition.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-066",
+   "severity": "high",
+   "location": "9.2, pp. 329–337; examples and hypothetical reading tests",
+   "summary": "Transliterated forms in 9.2.",
+   "decision": "fixed",
+   "reason": "Forms at 2:54, 1:4 and the city-copy examples replaced by descriptions.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-067",
+   "severity": "medium",
+   "location": "9.3, pp. 338–345; four levels, wajh definition and options",
+   "summary": "Wajh could read as arbitrary.",
+   "decision": "fixed",
+   "reason": "Option defined as an allowed choice within the transmission's constraints.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-068",
+   "severity": "high",
+   "location": "9.3, pp. 338–345; ladder example and questions at 1:6",
+   "summary": "Forms of the word at 1:6.",
+   "decision": "fixed",
+   "reason": "Word at 1:6 no longer reproduced; consonant realisation described by reader and path.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-069",
+   "severity": "medium",
+   "location": "9.4, pp. 346–355; taxonomy, legal use and examples 4:12, 5:89",
+   "summary": "Legal positions compressed.",
+   "decision": "fixed",
+   "reason": "Class column marked as al-Suyuti's; note separating prayer, other recitation and study as report.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-070",
+   "severity": "high",
+   "location": "9.4, pp. 349–355; noncanonical evidence examples and source passage",
+   "summary": "Noncanonical wording rendered.",
+   "decision": "fixed",
+   "reason": "Renderings of additions at 4:12, 2:198, 5:89 removed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-071",
+   "severity": "medium",
+   "location": "10.1, pp. 356–365; Ibn Mujahid and canonization",
+   "summary": "Canon could look like invention.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating transmission, selection, teaching custom and recognition of ten.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-072",
+   "severity": "medium",
+   "location": "10.2, pp. 366–374; table of readers/transmitters and q2",
+   "summary": "Slot and person count ambiguity.",
+   "decision": "fixed",
+   "reason": "Stated fourteen transmissions by thirteen people and twenty by nineteen; 10.2 title changed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-073",
+   "severity": "medium",
+   "location": "10.2, pp. 366–374; dates and biography table",
+   "summary": "Competing death dates not reproducible.",
+   "decision": "rejected",
+   "reason": "Lesson 10.2 already gives each competing date (al-Dani, Ibn al-Jazari) with its named source, says which it follows and tells the learner to say whose date is quoted; page numbers were not verified, so none are added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-074",
+   "severity": "low",
+   "location": "10.3, pp. 375–384; al-Nashr path count; lesser/greater ten",
+   "summary": "Path counts confusable.",
+   "decision": "fixed",
+   "reason": "Eighty principal paths and 980 routes distinguished in prose, table, match and summary.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-075",
+   "severity": "high",
+   "location": "10.3, pp. 375–384; Khalaf exception at 21:95",
+   "summary": "Possible verse token at 21:95.",
+   "decision": "rejected",
+   "reason": "The text at 21:95 already gives only a feature (a long vowel) with no word, transliteration or rendering.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-076",
+   "severity": "medium",
+   "location": "10.4, pp. 385–393; modern map, geography table and recall",
+   "summary": "Modern distribution unverified.",
+   "decision": "fixed",
+   "reason": "Partial: regional lines now called a broad pattern without a dated survey, separating printing, teaching and recitation; no new dated evidence.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-077",
+   "severity": "high",
+   "location": "10.4, pp. 385–393; identification exercise 1:4 and recap",
+   "summary": "Transliterated token at 1:4.",
+   "decision": "fixed",
+   "reason": "1:4 identification now uses the presence or absence of the long-vowel sign.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-078",
+   "severity": "high",
+   "location": "11.1, pp. 394–403; “why most differences do not touch meaning”",
+   "summary": "Unsupported quantitative inference.",
+   "decision": "fixed",
+   "reason": "\"Most\" softened to \"many\" with a statement that no count is claimed; English summaries and objective updated; 11.1 title unchanged.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-079",
+   "severity": "high",
+   "location": "11.1, pp. 394–403; rules, farsh examples and exercises",
+   "summary": "Verse forms in 11.1.",
+   "decision": "fixed",
+   "reason": "Forms and glosses removed from 11.1.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-080",
+   "severity": "high",
+   "location": "11.2, pp. 404–412; introduction, 1:4 and 5:6 tables, q1–q5, cards",
+   "summary": "Variants typed and rendered in 11.2.",
+   "decision": "fixed",
+   "reason": "11.2 rewritten around accusative/genitive and long/short vowel with named readers; Pickthall rendering removed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-081",
+   "severity": "medium",
+   "location": "11.2, pp. 406–412; legal reasoning on 5:6",
+   "summary": "Translation treated as diagnostic.",
+   "decision": "fixed",
+   "reason": "Translation no longer said to follow or show a reading; positions stay attributed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-082",
+   "severity": "high",
+   "location": "11.3, pp. 413–422; the 2:259 and 6:137 discussions",
+   "summary": "Verse words in 11.3.",
+   "decision": "fixed",
+   "reason": "11.3 describes 2:259, 2:282 and 6:137 grammatically.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-083",
+   "severity": "medium",
+   "location": "11.3, pp. 413–422; criticism of Ibn Amir’s reading",
+   "summary": "Criticism could become museum verdict.",
+   "decision": "rejected",
+   "reason": "Each criticism and defence is already named with its source; the \"no weight\" phrase is attributed to al-Zarkashi wherever it appears and no task asks the learner to accept or reject the reading.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-084",
+   "severity": "high",
+   "location": "11.4, pp. 423–432; definition of reading, summary",
+   "summary": "One spelling claim.",
+   "decision": "fixed",
+   "reason": "Now says within the 'Uthmanic written tradition, allowing differences between its copies.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-085",
+   "severity": "medium",
+   "location": "11.4, pp. 423–432; Nasser academic study",
+   "summary": "Thesis summary precision.",
+   "decision": "fixed",
+   "reason": "Partial: summary marked as not checked against the book and not to be read as denying reliable transmission; publisher pages refused the fetch, so no new claim added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-086",
+   "severity": "high",
+   "location": "12.1, pp. 433–442; alignment design, model on 5:6",
+   "summary": "Forms in 12.1 model.",
+   "decision": "fixed",
+   "reason": "Transliterated 5:6 forms removed from the worked answer and brief.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-087",
+   "severity": "medium",
+   "location": "12.1, pp. 433–442; rules for grouping shared statements",
+   "summary": "Grouping could erase differences.",
+   "decision": "fixed",
+   "reason": "Grouping rules require checked equivalence, keep routes, and split different meanings.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-088",
+   "severity": "high",
+   "location": "12.2, pp. 443–452; reference panel on 49:6, q1–q5 and model",
+   "summary": "Forms and rendering in 12.2.",
+   "decision": "fixed",
+   "reason": "49:6 readings now described by their roots; the Pickthall rendering removed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-089",
+   "severity": "medium",
+   "location": "12.2, pp. 443–452; al-Tabari cross-check on 49:6 and 4:94",
+   "summary": "Discrepancy at 49:6.",
+   "decision": "fixed",
+   "reason": "Added that al-Tabari predates the list of ten and his city labels differ from it; mismatch still recorded, unresolved.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-090",
+   "severity": "medium",
+   "location": "12.3, pp. 453–461; worked model on 49:6 and conclusion",
+   "summary": "Overgeneralised conclusion.",
+   "decision": "fixed",
+   "reason": "Silence no longer read as a position; disagreement classification limited to the extracts.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-091",
+   "severity": "medium",
+   "location": "12.3, pp. 453–461; essay instructions and worked model",
+   "summary": "One column per paragraph rule.",
+   "decision": "fixed",
+   "reason": "Alternative structures accepted; paragraph check of rows and citations added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-092",
+   "severity": "medium",
+   "location": "12.4, pp. 462–470; review table, “Three traps”, summary",
+   "summary": "\"Two al-Duris\".",
+   "decision": "fixed",
+   "reason": "Replaced with one al-Duri in two slots; twenty slots, nineteen people.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-093",
+   "severity": "high",
+   "location": "12.4, pp. 462–470; review questions and al-Baydawi 49:6 extract",
+   "summary": "Forms repeated in final review.",
+   "decision": "fixed",
+   "reason": "12.4 review, items and glosses now use abstract descriptions.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-001",
+   "severity": "medium",
+   "location": "3.3, pp. 118–126; sources [islamenc], discussion of neither affirming nor denying",
+   "summary": "Card was the only citation.",
+   "decision": "fixed",
+   "reason": "Added al-Bukhari 4485 from Abu Hurayra, confirmed on an opened page. Partial: the second number (7362) was not confirmed and is not added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 118–126; channels of transmission",
+   "summary": "Ibn Ishaq implied to be a convert.",
+   "decision": "fixed",
+   "reason": "Heading changed to transmitters of this material.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-003",
+   "severity": "low",
+   "location": "3.3, pp. 118–126; “Material that arrives in disguise”",
+   "summary": "\"Disguise\" implies deceit.",
+   "decision": "fixed",
+   "reason": "Retitled \"Uncertain provenance and attribution\".",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-004",
+   "severity": "high",
+   "location": "3.3, pp. 118–126; worked example, 2:73, step 1",
+   "summary": "Anonymous opinions given to a named authority.",
+   "decision": "fixed",
+   "reason": "Anonymous tongue and tail suggestions separated, checked against Ibn Kathir's page.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-005",
+   "severity": "medium",
+   "location": "3.3, pp. 118–126; worked example, 2:73, step 1",
+   "summary": "Inventory incomplete.",
+   "decision": "fixed",
+   "reason": "al-Hasan's unspecified report and the like report from Mujahid added.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-006",
+   "severity": "medium",
+   "location": "3.3, pp. 118–126; 18:22 application and earlier recall",
+   "summary": "18:22 specified versus inferred.",
+   "decision": "fixed",
+   "reason": "What the verse says (read in the panel) separated from Ibn Taymiyya's inference.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-007",
+   "severity": "high",
+   "location": "3.3, pp. 118–126; worked example 2:73",
+   "summary": "Verse fragment in 2:73 exercise.",
+   "decision": "fixed",
+   "reason": "Fragment replaced.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-008",
+   "severity": "medium",
+   "location": "3.4, pp. 127–135; source list [tirmidhi], three reports on opinion",
+   "summary": "Missing collection number.",
+   "decision": "fixed",
+   "reason": "al-Tirmidhi 2952 with his remarks added to the source.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-009",
+   "severity": "medium",
+   "location": "3.4, pp. 127–135; Ibn Taymiyya’s reconciliation, concealment of knowledge",
+   "summary": "No locator for concealment report.",
+   "decision": "fixed",
+   "reason": "Partial: Abu Dawud 3658 cited as a report of this kind; which wording Ibn Taymiyya used is not identified.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-010",
+   "severity": "medium",
+   "location": "3.4, pp. 127–135; four kinds of commentary, q3, summary and cards",
+   "summary": "Normative class read as universal knowledge.",
+   "decision": "fixed",
+   "reason": "\"Known to all\" replaced by \"no one is excused for not knowing\" with explanation.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-011",
+   "severity": "medium",
+   "location": "3.4, pp. 127–135; exercise on Ibn Abbas’s four kinds",
+   "summary": "Example decided a disputed matter.",
+   "decision": "fixed",
+   "reason": "Letters example replaced by an abstract one.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-012",
+   "severity": "high",
+   "location": "3.4, pp. 127–135; examples and recall concerning 80:31",
+   "summary": "Transliterated verse word.",
+   "decision": "fixed",
+   "reason": "Word at 80:31 removed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-013",
+   "severity": "medium",
+   "location": "4.1, pp. 136–144; summary of early circles",
+   "summary": "Source does not rank them.",
+   "decision": "fixed",
+   "reason": "Kufa and Madina no longer ranked.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-014",
+   "severity": "medium",
+   "location": "4.1, pp. 136–144; quantity of reports and al-Shafi‘i saying",
+   "summary": "Saying not traceable.",
+   "decision": "fixed",
+   "reason": "Presented as an untraced historical report about one criterion, not a count.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-015",
+   "severity": "high",
+   "location": "4.2, pp. 145–152; 2:224 discussion",
+   "summary": "Verse word in 4.2.",
+   "decision": "fixed",
+   "reason": "Arabic verse word removed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-016",
+   "severity": "medium",
+   "location": "5.1, pp. 173–182; q4 and course map",
+   "summary": "Wrong QUR201 module numbers.",
+   "decision": "fixed",
+   "reason": "Corrected against the repository: occasions module 8, abrogation module 9; lesson references 11.1 and 11.2 also fixed.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-017",
+   "severity": "low",
+   "location": "5.3, pp. 192–200; criticism of al-Razi",
+   "summary": "Modern political connotation.",
+   "decision": "fixed",
+   "reason": "\"Extremist\" replaced by \"given to excess\".",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-018",
+   "severity": "high",
+   "location": "6.3, pp. 229–237; c2 correct option and review card on al-Tusi",
+   "summary": "Keyed option reversible in meaning.",
+   "decision": "fixed",
+   "reason": "al-Tusi option, prose and card now say the denial of deficiency fits his school.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-019",
+   "severity": "medium",
+   "location": "6.4, pp. 238–246; opening of thematic commentary",
+   "summary": "Contradicted lesson 6.1.",
+   "decision": "fixed",
+   "reason": "Opening sentence corrected.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-020",
+   "severity": "medium",
+   "location": "6.4, pp. 238–246; modern thematic and literary approaches",
+   "summary": "Modern scholars unanchored.",
+   "decision": "fixed",
+   "reason": "Partial: summaries marked as without page references and not quoted from the books.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-021",
+   "severity": "high",
+   "location": "6.4, pp. 238–246; worked example steps 3 and 5 on 81:1",
+   "summary": "Independent evaluation.",
+   "decision": "fixed",
+   "reason": "Ibn 'Ashur's own presentation reported; course no longer certifies his conditions are met.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-022",
+   "severity": "medium",
+   "location": "7.2, pp. 256–265; name Muhammad ibn Ishaq al-Kalbi",
+   "summary": "Name conflation not explained.",
+   "decision": "fixed",
+   "reason": "Note added that the printed name joins two names; identity left open.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-023",
+   "severity": "medium",
+   "location": "7.2, pp. 256–265; examples involving Mary and Harun, Aisha and Safa, shortened prayer",
+   "summary": "Reports lacked collection references.",
+   "decision": "fixed",
+   "reason": "Added Muslim 2135, al-Bukhari 1643 and Muslim 686, each confirmed on an opened page.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-024",
+   "severity": "low",
+   "location": "7.3, pp. 266–274; q5 written response",
+   "summary": "Model below minimum.",
+   "decision": "fixed",
+   "reason": "Model answer lengthened past 120 words.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-025",
+   "severity": "medium",
+   "location": "9.2, pp. 329–337; pre1, early consonantal writing",
+   "summary": "Complete absence of dots asserted.",
+   "decision": "fixed",
+   "reason": "Now \"without the full and systematic dots and vowel signs of later copies\". Partial: no manuscript study cited.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-026",
+   "severity": "high",
+   "location": "9.2, pp. 329–337; regional rasm examples",
+   "summary": "Same-city condition implied.",
+   "decision": "fixed",
+   "reason": "Rule restated as any one codex; city examples called illustrations.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-027",
+   "severity": "low",
+   "location": "9.2, pp. 329–337; Arabic criterion",
+   "summary": "\"Weak on purpose\".",
+   "decision": "fixed",
+   "reason": "Now \"deliberately broad\".",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-028",
+   "severity": "medium",
+   "location": "10.4, pp. 385–393; transmission history in al-Andalus, timeline",
+   "summary": "Priority claim too broad.",
+   "decision": "fixed",
+   "reason": "Stated as Ibn al-Jazari's claim about the transmitted discipline, not first recitation.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-029",
+   "severity": "medium",
+   "location": "11.3, pp. 413–422; c3 feedback and summary",
+   "summary": "Second reading said always to add meaning.",
+   "decision": "fixed",
+   "reason": "Further reading may carry a distinct compatible meaning or the same.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-030",
+   "severity": "medium",
+   "location": "11.3, pp. 413–422; examples at 2:259 and 2:282",
+   "summary": "Scope of \"others\".",
+   "decision": "fixed",
+   "reason": "Lists limited to al-Dani's seven where stated.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-031",
+   "severity": "medium",
+   "location": "11.3, pp. 413–422; 2:282 grammatical contrast",
+   "summary": "Syntactic pairing missing.",
+   "decision": "fixed",
+   "reason": "Added Hamza's conditional particle, confirmed on al-Baghawi's page.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-032",
+   "severity": "medium",
+   "location": "12.2, pp. 443–452; c2, worked example and summary on al-Qurtubi",
+   "summary": "Five versus six legal issues.",
+   "decision": "fixed",
+   "reason": "Count made consistent: six further issues after the first, chiefly legal. Partial: subjects of all seven not rechecked in the edition.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-033",
+   "severity": "medium",
+   "location": "12.2, pp. 443–452; t1, fifth issue of al-Razi",
+   "summary": "Analyses called readings.",
+   "decision": "fixed",
+   "reason": "Called grammatical analyses.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-034",
+   "severity": "medium",
+   "location": "12.2, pp. 443–452; t1 explanation, al-Razi",
+   "summary": "Unchained report treated as non-transmitted.",
+   "decision": "fixed",
+   "reason": "Feedback separates source type, chain supplied or not, and the reasoning about the report.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  },
+  {
+   "id": "QUR202-R2-035",
+   "severity": "low",
+   "location": "12.4, pp. 462–470; [qur301] bibliography",
+   "summary": "Old programme name.",
+   "decision": "fixed",
+   "reason": "Cite now says Open Islamic Education, matching programme.yaml.",
+   "commit": "3cdbfc8aa3e69d8dd9e4ab437492541b911ecb3a"
+  }
+ ],
+ "data_side_issues": [
+  "passage/islamenc-101-8246: secondary card for the al-Sulami report gives no Musnad report number or full chain (lesson 2.1 now says so); record not changed"
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-04",
+   "05-01",
+   "05-03",
+   "06-03",
+   "07-01",
+   "07-02",
+   "07-03",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "10-03",
+   "11-01",
+   "11-02",
+   "11-03",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-13",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
