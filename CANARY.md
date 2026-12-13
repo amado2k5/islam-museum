@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.1 — 2026-12-13
 
 ### Added
+- University: released courses no longer read as drafts. A released course page names the AI that wrote it without the words 'AI draft', and the English home and catalogue pages say lessons are written, and that released courses were reviewed by an AI model and not by a scholar. The other six interface languages still carry the older wording until they are translated. Not yet deployed.
 - The fatwa index gains 25 more AboutIslam questions on family, food, money and daily life, each with who answered, the page date and a link and no answer text. 9 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains 25 more AboutIslam questions on worship, fasting, zakat and belief, each with who answered, the page date and a link and no answer text. 7 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains 25 more AboutIslam questions on prayer, purity and slaughter, each with who answered, the page date and a link and no answer text. 6 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
