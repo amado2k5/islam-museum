@@ -269,6 +269,11 @@ scope_notes:
     Twelver scholars and academic critics, are labelled accurately and described in terms they would accept.
     Describing a proposal is not endorsing it, and the replies of the scholars are always reported beside it.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/TSP512/review-log.json"
