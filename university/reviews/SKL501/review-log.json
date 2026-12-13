@@ -1,0 +1,1233 @@
+{
+ "course": "SKL501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 495,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T00:59:43Z",
+  "chat_ended": "2026-12-13T01:10:34Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (90 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (38 findings, ids SKL501-R2-*): ChatGPT states it read lessons 3.3 and 3.4 in full and 4.1 to 12.4 selectively. Model not shown in the interface. Facts were confirmed on opened pages; lesson 1.3 now follows the published Arabic text and translation of Tashkopruzade's primer. One finding was rejected because the source key it reported missing was already listed.",
+  "review_file": "reviews/SKL501/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SKL501/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 25,
+   "medium": 91,
+   "low": 12
+  },
+  "total": 128,
+  "by_decision": {
+   "fixed": 127,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SKL501-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–19; 2.3, 3.4, 4.1–4.2, 12.1",
+   "summary": "The specification promises a 3,000-word paper, an audit of its citations and readings of two actual classical entries.",
+   "decision": "fixed",
+   "reason": "Brief now says the sample is a constructed digest with excerpts and a 15-note audit pack, not a 3,000-word text; 4.1-4.2 now say real entries are not reproduced. Partial: no full fictional paper or linked classical entries supplied.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-002",
+   "severity": "medium",
+   "location": "Specification, pp. 14–18; all [craft] references",
+   "summary": "The 2016 fourth edition of The Craft of Research is repeatedly attributed only to Booth, Colomb and Williams.",
+   "decision": "fixed",
+   "reason": "4th edition credited with Bizup and FitzGerald in every citation; 1995 first edition kept distinct.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-003",
+   "severity": "medium",
+   "location": "Specification, r12 p. 15; 2.1–2.3, 5.2 and other [weston] references",
+   "summary": "The fifth edition of Anthony Weston’s A Rulebook for Arguments is dated 2017.",
+   "decision": "fixed",
+   "reason": "5th edition year set to 2018 everywhere (Open Library record).",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-004",
+   "severity": "low",
+   "location": "Specification, r14 p. 15; 10.1–10.4, 11.3 and other [williams] references",
+   "summary": "The 1990 Style: Toward Clarity and Grace citation omits Gregory G. Colomb’s coauthorship of two chapters.",
+   "decision": "fixed",
+   "reason": "Added that two chapters are coauthored with Colomb. Partial: individual chapter locators not added.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-005",
+   "severity": "medium",
+   "location": "Specification, pp. 3, 18–19; 12.1–12.4",
+   "summary": "The course totals 72 hours of module lessons and practice plus five hours authentic assessment and three hours final assessment, correctly totaling 80.",
+   "decision": "fixed",
+   "reason": "Brief says the 300 minutes assemble and check pieces already made and may be exceeded.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-006",
+   "severity": "high",
+   "location": "Specification pp. 13–14, 18; 12.2 pp. 467–476",
+   "summary": "The authentic assessment includes an optional reader review and the course instructs learners to obtain one where possible.",
+   "decision": "fixed",
+   "reason": "Own-review path stated as complete and reader optional; an unseen invented review added to 12.2 and labelled a simulation. Partial: no full annotated model for it beyond the guidance.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-007",
+   "severity": "medium",
+   "location": "Specification p. 19; 12.4",
+   "summary": "The final assessment claims it can be retaken with different material, but the PDF contains only the blueprint, not the unseen paper, source pages, alternative forms or answer keys.",
+   "decision": "fixed",
+   "reason": "Final described as planned retakable, with the unseen paper, forms and keys not part of the course text (specification and 12.4). Partial.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-008",
+   "severity": "medium",
+   "location": "Specification pp. 15–16; throughout",
+   "summary": "Many listed sources are library/purchase-only and references typically point to broad topics rather than a chapter, section or page.",
+   "decision": "fixed",
+   "reason": "Scope notes say commercial and library books are optional, summarised in outline and not checked page by page. Partial: no excerpts or locators added.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-009",
+   "severity": "medium",
+   "location": "1.1 pp. 21, 23, 26–28; repeated 1.2 pre1",
+   "summary": "The name-removal test is presented as sufficient to separate criticism from personal attack.",
+   "decision": "fixed",
+   "reason": "Name-removal test restated as a first check with limits, plus support and proportion (1.1 text, cards, summary; 1.2 pre1).",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-010",
+   "severity": "medium",
+   "location": "1.1 pp. 24–25",
+   "summary": "The lesson calls the report in Nawawi no. 7 the source of the term nasiha.",
+   "decision": "fixed",
+   "reason": "Now 'a prominent place where the word appears', Muslim commonly numbered 55 (museum record passage/arbaun-07); duty claim removed. Partial: no named commentary added.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-011",
+   "severity": "medium",
+   "location": "1.1 p. 24; 8.3; 9.1",
+   "summary": "The al-Shafi‘i old/new example in 1.1 has no named source, although 8.3 names biographical works.",
+   "decision": "fixed",
+   "reason": "Claim that open revision was no loss of honour softened. Partial: no Manaqib locator added.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-012",
+   "severity": "low",
+   "location": "1.1 p. 27, q6 model",
+   "summary": "The model predicts public correction as inevitable, claims most authors are grateful and judges a friendship that cannot survive criticism.",
+   "decision": "fixed",
+   "reason": "q6 model made conditional.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-013",
+   "severity": "low",
+   "location": "1.1 p. 27, q7 model; 3.1",
+   "summary": "The model says uncited bibliography entries should be dropped.",
+   "decision": "fixed",
+   "reason": "q7 model and rubric now follow the venue's rule on uncited works.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-014",
+   "severity": "medium",
+   "location": "1.2 pp. 31–32, 34–39; glossary p. 17",
+   "summary": "Peer review is defined as necessarily prepublication and double-anonymous as neither party knowing the other.",
+   "decision": "fixed",
+   "reason": "Journal review before publication named as the course's case; names 'withheld'; open-review dimensions listed.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-015",
+   "severity": "medium",
+   "location": "1.2 pp. 34–35",
+   "summary": "The claim about publishers withdrawing dozens of papers for fake reviewer addresses is not linked to any named publisher, notice or case.",
+   "decision": "fixed",
+   "reason": "Unsourced publisher anecdote replaced with COPE's statement on impersonation and its compromised-review case.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-016",
+   "severity": "medium",
+   "location": "1.2 pp. 35–37, worked example and q6",
+   "summary": "The fictional journal’s claim that papers are reviewed by two reviewers is treated as proof that two specialists actually assessed the paper and supported its method.",
+   "decision": "fixed",
+   "reason": "Worked example and q6 separate the journal's stated policy from what is verified.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-017",
+   "severity": "high",
+   "location": "1.3 pp. 40–48; 1.4 pp. 51–52; spec r1",
+   "summary": "The primer is cited without edition, stable locator or original passage; the seven conduct rules are explicitly a general synthesis but c2 and subsequent teaching repeatedly call them the primer’s rules.",
+   "decision": "fixed",
+   "reason": "Primer identified (ed. al-Nabhan 1433/2012) with Arif 2020 open translation; its real moves, ending and nine rules of conduct replace the seven-rule synthesis.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-018",
+   "severity": "medium",
+   "location": "1.3 pp. 42–47; 2.1–2.2",
+   "summary": "The naqd ijmali explanation equates a counterexample to a general premise with proof that the form of reasoning is unsound.",
+   "decision": "fixed",
+   "reason": "Naqd now an objection to the proof as a whole, supported by evidence, distinct from invalid form; examples labelled analogies.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-019",
+   "severity": "medium",
+   "location": "1.3 p. 45, worked example",
+   "summary": "The second objection attacks the claim that every book with a name was lent, which the claimant had not made; the stated reason was the association of the note “out” with borrowers on three entries.",
+   "decision": "fixed",
+   "reason": "Worked exchange now identifies the reconstructed premise and tests it with a case.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-020",
+   "severity": "high",
+   "location": "1.4 pp. 50–57; 5.3; 6.3",
+   "summary": "The conflict guidance repeatedly says declaring a tie leaves the decision to the editor and that having a tie is not a fault.",
+   "decision": "fixed",
+   "reason": "1.4, 5.3 and 6.3 now separate disclosure from declining, with COPE's same-institution and three-year examples.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-021",
+   "severity": "medium",
+   "location": "1.4 pp. 51–52, q6 model p. 55",
+   "summary": "The comparison makes all classical disputations public, face-to-face and about an hour long, with no risk of appropriation, and equates sincerity with conflict disclosure.",
+   "decision": "fixed",
+   "reason": "Disputation settings varied; hour duration removed; sincerity and disclosure kept distinct.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-022",
+   "severity": "high",
+   "location": "1.4 pp. 52–53; 56–57",
+   "summary": "Al-Ghazali’s conditions are summarized as truth-seeking, willingness to concede, partnership and preference for private settings.",
+   "decision": "fixed",
+   "reason": "Labelled a selection of eight conditions, with more of them given and Faris's translation named. Partial: no section or page of an Arabic edition.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-023",
+   "severity": "medium",
+   "location": "2.1 pp. 59–60, 66–67",
+   "summary": "One main claim and three to six supporting claims for a 3,000-word paper is an unsupported numerical generalization.",
+   "decision": "fixed",
+   "reason": "Numerical range removed; central answer separated from load-bearing premises.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-024",
+   "severity": "medium",
+   "location": "2.1 p. 61–62, worked example p. 64; 2.4 and 3.3",
+   "summary": "“Regular” is taught as Toulmin’s qualifier, but it is a substantive claim of frequency, not the modal strength of the inference like “probably.”",
+   "decision": "fixed",
+   "reason": "'Regular' treated as part of the claim, not a Toulmin qualifier (2.1, 2.4, 2.3, 3.3).",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-025",
+   "severity": "medium",
+   "location": "2.1 pp. 60–63",
+   "summary": "Evidence is defined as reported, not argued, and the lesson says a warrant is false if the evidence could admit another explanation.",
+   "decision": "fixed",
+   "reason": "Observation, report and reading separated; warrants presented as defeasible with exceptions.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-026",
+   "severity": "medium",
+   "location": "2.2 pp. 70–71, c2; p. 74 q2",
+   "summary": "The correct answer to the ownership example establishes access to a copy, not ownership: a borrowed or library copy is another obvious alternative.",
+   "decision": "fixed",
+   "reason": "c2 includes ownership versus access; q2 uses a general rule and the case-specific premise separated.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-027",
+   "severity": "medium",
+   "location": "2.2 pp. 71, 75, q5",
+   "summary": "A catalogue’s contemporaneous holdings are marked safe without establishing its purpose, scope or completeness.",
+   "decision": "fixed",
+   "reason": "Catalogue assumption now needs provenance; counter-cases to universals and to defeasible rules distinguished.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-028",
+   "severity": "medium",
+   "location": "2.3 pp. 81–84, map weights and q6",
+   "summary": "The model says W5 is the only support for regularity/as a matter of course while R4 and R7 are additional supports for M2.",
+   "decision": "fixed",
+   "reason": "W5 weight corrected, R5 shown resting on E3, W1 explanation aligned and a text map added.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-029",
+   "severity": "medium",
+   "location": "2.3 p. 81; 3.3",
+   "summary": "The visitor’s pledge is said to show nothing about practice if he knew the deed.",
+   "decision": "fixed",
+   "reason": "Knowledge of the deed explains wording but does not cancel first-hand testimony of an act.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-030",
+   "severity": "medium",
+   "location": "2.4 pp. 90–96, worked example and q7",
+   "summary": "The lesson requires preserving the author’s concessions but its worked summary intentionally omits both stated limits.",
+   "decision": "fixed",
+   "reason": "Worked summary and q7 model keep both stated limits; rubric updated.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-031",
+   "severity": "low",
+   "location": "2.4 pp. 90–91, 94–97",
+   "summary": "“Claims,” “asserts,” and “attempts” are treated as inherently loaded and “small” is said to report the same fact as a count.",
+   "decision": "fixed",
+   "reason": "Reporting verbs and adverbs described as context-dependent implications.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-032",
+   "severity": "medium",
+   "location": "3.1 pp. 99–102, 107; 3.4",
+   "summary": "The four citation fault types conflate undisclosed secondary use with legitimate attributed secondary citations.",
+   "decision": "fixed",
+   "reason": "Fault renamed unacknowledged second-hand; witnesses weighed by provenance and quality, not age.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-033",
+   "severity": "high",
+   "location": "3.1 pp. 102, 106 q7",
+   "summary": "Every third/fourth note is called random sampling, without random start, and the exercise’s model says 23 unaudited notes after 15 of 40 while later correctly saying 25.",
+   "decision": "fixed",
+   "reason": "Systematic or random sampling with chance start; 23 corrected to 25; overlap specified; risk sample not a rate.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-034",
+   "severity": "low",
+   "location": "3.1 pp. 103–104, note 15",
+   "summary": "77 versus 71 is called a transposition of two digits; it is a substitution of one digit.",
+   "decision": "fixed",
+   "reason": "Now one digit differing; second-hand use stays a question.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-035",
+   "severity": "medium",
+   "location": "3.2 pp. 109, 114, 117",
+   "summary": "The general rule that every omission requires an ellipsis and all unmarked differences are faults conflicts with the later admission that many styles omit ellipses at a quotation’s boundaries.",
+   "decision": "fixed",
+   "reason": "Style guide, boundary versus internal omission and added emphasis covered.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-036",
+   "severity": "medium",
+   "location": "3.2 pp. 110–111, c2",
+   "summary": "The answer says “The custodian lent the volume” from “would have lent the volume, but…” is only a cut; it also changes/removes the modal auxiliary.",
+   "decision": "fixed",
+   "reason": "c2 now names the cut modal and condition; distractor explanation corrected.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-037",
+   "severity": "high",
+   "location": "3.2 pp. 112–117, dates, c4 and cards",
+   "summary": "The year-only Hijri span is said to be longer than a Gregorian year, although Hijri years are about 354–355 days.",
+   "decision": "fixed",
+   "reason": "Hijri year shorter, usually overlapping two; calendar stated; 'first part' for 1339.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-038",
+   "severity": "medium",
+   "location": "3.2 pp. 112–114; 3.4; later revisions and audiences",
+   "summary": "The lesson says the visitor date variant 746 does not disturb the claim.",
+   "decision": "fixed",
+   "reason": "Variant 746 carried into chronology.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-039",
+   "severity": "medium",
+   "location": "3.2 pp. 111–116, q6 model",
+   "summary": "The model says the prohibition-with-exception makes leaving exceptional in actual frequency, and that changing it to permission makes lending the rule.",
+   "decision": "fixed",
+   "reason": "q6 model and rubric separate deontic force and necessary condition from frequency.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-040",
+   "severity": "medium",
+   "location": "3.2 pp. 110–111; 11.2 pp. 431–436",
+   "summary": "A learner without Arabic is told to ask an Arabic reader; the bilingual abstract also calls for a reader’s judgment.",
+   "decision": "fixed",
+   "reason": "Unverifiable Arabic is recorded as not checked; no reader of Arabic required.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-041",
+   "severity": "medium",
+   "location": "3.3 pp. 118–127; 3.4 and later sample paper",
+   "summary": "The lesson uses the same constructed lending dataset repeatedly, so the learner already knows the preferred diagnosis of nonrepresentativeness and dependent evidence.",
+   "decision": "fixed",
+   "reason": "Contrasting invented dataset with independent routes added in 3.3 with what changes and why.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-042",
+   "severity": "medium",
+   "location": "3.4 pp. 128–137; 12.1 pp. 459–462",
+   "summary": "The 15-note pack is preselected, but the model claims the learner chose all heavy-step notes, quotations and random remaining notes.",
+   "decision": "fixed",
+   "reason": "Pack described as supplied and purposive; learner does not draw it; other 19 not given.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-043",
+   "severity": "medium",
+   "location": "3.4 p. 134, q1–q2; p. 137 tally; 5.4, 6.4, 12.1",
+   "summary": "A6 is classified accurate despite unreported copy provenance, A9 accurate despite book/volume shift, while the definition of loose includes imprecision and omission.",
+   "decision": "fixed",
+   "reason": "One verdict rule; provenance and translation as notes; A6 recorded as the paper's own labelled translation; tallies unchanged.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-044",
+   "severity": "high",
+   "location": "4.1 pp. 139–142; 1.1 p. 22; 4.4",
+   "summary": "Al-Daraqutni is described as applying only the reconstructed compilers’ own conditions, including that every transmitter met the preceding one.",
+   "decision": "fixed",
+   "reason": "Standard presented as disputed, with Brown 2004 (stricter than al-Bukhari and Muslim) from its abstract. Partial: no Hady al-sari argument cited.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-045",
+   "severity": "high",
+   "location": "4.1–4.2 pp. 138–157; spec pp. 6–7",
+   "summary": "The actual Arabic objections and replies promised in outcomes and primary-source description are not reproduced or identified by entry or hadith number.",
+   "decision": "fixed",
+   "reason": "Models labelled; real entries not reproduced; Arabic reading made optional in objectives and specification. Partial: the two actual entries with locators are not supplied.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-046",
+   "severity": "medium",
+   "location": "4.1 pp. 139–143",
+   "summary": "The distinction between Ilzamat and Tatabbu is generally plausible, but the lesson says the latter gave the book its fame and all entries show five features including explicitly limited scope.",
+   "decision": "fixed",
+   "reason": "Fame claim removed; five questions already labelled a course device.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-047",
+   "severity": "high",
+   "location": "4.2 pp. 148–157; 3.1–3.2, 8.3 p. 323",
+   "summary": "Hady al-sari is the introduction to Ibn Hajar’s commentary on Bukhari; elsewhere the course says that it answers the objections to reports in the two Sahihs without qualification.",
+   "decision": "fixed",
+   "reason": "Replies limited to objections about al-Bukhari in 3.1, 3.2, 8.3 and the specification.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-048",
+   "severity": "medium",
+   "location": "4.3 pp. 158–167",
+   "summary": "Al-Radd ala al-mantiqiyyin and al-Zarkashi’s al-Ijaba are introduced in the teaching text but have no specific source entry in the lesson.",
+   "decision": "fixed",
+   "reason": "Source entries added for the two titles and the Ibn Rushd taxonomy labelled the course's analysis. Partial: no editions, sections or single concession located.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-049",
+   "severity": "medium",
+   "location": "4.3 pp. 160–167",
+   "summary": "The Mustadrak is described as only adding reports meeting the conditions of one or both Sahihs.",
+   "decision": "fixed",
+   "reason": "Talkhis described as abridgment with remarks; silence not read as agreement; no grade given.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-050",
+   "severity": "medium",
+   "location": "4.3 pp. 160–162; glossary p. 16",
+   "summary": "Radd, istidrak, ta’aqqub, tatabbu and hashiya are portrayed as mutually exclusive genres with fixed scope and tone.",
+   "decision": "fixed",
+   "reason": "Genres described as overlapping; glosses may digress; follow-ups may be selective.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-051",
+   "severity": "medium",
+   "location": "4.3 p. 160",
+   "summary": "The statement “within or beside the Sunni tradition, with Ash‘ari and other views among the first and the Peripatetic philosophers among the second” is vague and can conflate a philosopher’s intellectual orientation with his legal affiliation.",
+   "decision": "fixed",
+   "reason": "Al-Ghazali (Shafi'i, Ash'ari) and Ibn Rushd (Maliki judge, Aristotelian) distinguished from positions critiqued.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-052",
+   "severity": "medium",
+   "location": "4.4 pp. 170–177",
+   "summary": "Ibn al-Salah’s rules on transmitter criticism and Ibn Taymiyya’s account of scholarly disagreement are summarized without precise sections and are extended into modern review etiquette.",
+   "decision": "fixed",
+   "reason": "Ibn al-Salah's type 23 cited with his positions; modern uses labelled analogies. Partial: Raf' al-malam sections not cited.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-053",
+   "severity": "medium",
+   "location": "5.1 pp. 179–188; 5.4 pp. 209–217",
+   "summary": "The fictional rubric treats five criteria as sufficient for scoring, but originality cannot be established from a paper alone or the author’s assertion that she knows of no earlier study.",
+   "decision": "fixed",
+   "reason": "Originality scored as plausibility only or 'not assessed'.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-054",
+   "severity": "medium",
+   "location": "5.2 pp. 189–198",
+   "summary": "The course’s fallacy exercises classify isolated sentences as unfair or fallacious.",
+   "decision": "fixed",
+   "reason": "Surrounding argument, germaneness and an ambiguous case added. Partial: existing sorting items unchanged.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-055",
+   "severity": "low",
+   "location": "5.3 pp. 199–208",
+   "summary": "The Mahoney and Tomkins studies are named and broadly summarized, but “small number” and “one study” do not give learners an auditable sense of the evidence.",
+   "decision": "fixed",
+   "reason": "Mahoney (75 recruited, 67 returned, one journal) and Tomkins (WSDM 2017 design) detailed; conference distinguished from journal.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-056",
+   "severity": "medium",
+   "location": "5.4 pp. 210–217; 6.4",
+   "summary": "The prescribed scoring order is said to prevent readability halo and numerical thresholds automatically imply major revision.",
+   "decision": "fixed",
+   "reason": "Order and thresholds labelled course conventions with justified deviations.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-057",
+   "severity": "medium",
+   "location": "6.1 pp. 218–227; 6.4; 12.1",
+   "summary": "The simulated Part B houses scores and recommendation exclusively.",
+   "decision": "fixed",
+   "reason": "Part B described as this fictional journal's convention with an alternative and consistency rule.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-058",
+   "severity": "high",
+   "location": "6.2 pp. 228–237; glossary p. 17; 12.2",
+   "summary": "A major point is defined solely as one on which the conclusion depends.",
+   "decision": "fixed",
+   "reason": "Second axis for integrity, traceability and ethics plus confidential escalation; glossary updated. Partial: sorting cases and keys not revised since they raise no such issue.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-059",
+   "severity": "high",
+   "location": "6.3 pp. 241–242; earlier COPE summaries",
+   "summary": "The duties table categorically says not to retain a manuscript after review but the next page correctly says to follow the journal’s retention rules.",
+   "decision": "fixed",
+   "reason": "Retention follows the journal's rule; published versus still confidential; no outside tool without permission.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-060",
+   "severity": "medium",
+   "location": "6.4 pp. 248–257",
+   "summary": "The full report is constructed from the previously supplied map, findings and keys, rather than an unseen full paper.",
+   "decision": "fixed",
+   "reason": "Short unseen invented page added as a second test. Partial: not a full manuscript.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-061",
+   "severity": "medium",
+   "location": "7.1 pp. 258–267; spec p. 9",
+   "summary": "The specification asserts that most published scholarly criticism is a book review.",
+   "decision": "fixed",
+   "reason": "Claim replaced in the specification.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-062",
+   "severity": "medium",
+   "location": "7.2 pp. 268–277",
+   "summary": "Three sample reviews are explicitly invented and compared with a constructed book description.",
+   "decision": "fixed",
+   "reason": "Lesson says page-level statements cannot be checked from the description given. Partial: no book excerpts supplied.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-063",
+   "severity": "high",
+   "location": "7.3 pp. 279–287",
+   "summary": "The task permits a review of a whole book after only introduction, conclusion and two main chapters.",
+   "decision": "fixed",
+   "reason": "Whole-book review requires the whole book; otherwise a declared chapter review. Partial: no open-access extract offered.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-064",
+   "severity": "medium",
+   "location": "7.4 pp. 288–298",
+   "summary": "The lesson connects public criticism to signing a name, which may be an appropriate fictional convention but not universally safe or necessary.",
+   "decision": "fixed",
+   "reason": "Accountability separated from naming oneself; pseudonymity discussed; public posting not required.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-065",
+   "severity": "medium",
+   "location": "8.1 pp. 299–308; 8.3; 12.2",
+   "summary": "The course treats reviewer misunderstanding as usually evidence the author was unclear and frames reading first for feeling then content as a normal universal pattern.",
+   "decision": "fixed",
+   "reason": "Misreading treated as a hypothesis; written triage offered.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-066",
+   "severity": "medium",
+   "location": "8.2 pp. 309–318; 8.4; 12.2",
+   "summary": "Response drafting precedes actual revision; the course warns against promises but model language can use completed-change wording in a plan.",
+   "decision": "fixed",
+   "reason": "Action plan separated from final response letter with a verification pass.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-067",
+   "severity": "medium",
+   "location": "8.3 pp. 323–324; source list p. 319",
+   "summary": "The al-Ash‘ari account is hedged but says “those who hold what he left describe it differently” without identifying a specific Mu‘tazili source or scholar; “modern scholars discuss” likewise has no named source.",
+   "decision": "fixed",
+   "reason": "Unsupported Mu'tazili and modern-scholar contrast removed; Ibn 'Asakir's standpoint kept.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-068",
+   "severity": "medium",
+   "location": "8.3 pp. 323–324; 9.1",
+   "summary": "The lesson generalizes that earlier Shafi‘i views were kept visible and that al-Shafi‘i’s own revision happened “in the open.” Survival through later school transmission does not prove an intentional public record of every earlier view.",
+   "decision": "fixed",
+   "reason": "Now says later sources preserve reports unevenly, not a full public record.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-069",
+   "severity": "medium",
+   "location": "8.3 p. 323",
+   "summary": "The statement that editorial disagreement stays between author and editor is too categorical; formal appeals, confidential institutional channels and authorized public discussion can be appropriate.",
+   "decision": "fixed",
+   "reason": "Appeals, complaint routes, records and confidentiality added.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-070",
+   "severity": "medium",
+   "location": "8.4 pp. 329–338",
+   "summary": "The worked response concerns the same fictional review known from module 6.",
+   "decision": "fixed",
+   "reason": "Unseen invented two-point review added with guidance. Partial: no separate full model or rubric.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-071",
+   "severity": "medium",
+   "location": "9.1 pp. 339–348",
+   "summary": "The source attribution for the tradition’s treatment of retraction is broad (Manaqib and unspecified later Shafi‘i literature).",
+   "decision": "fixed",
+   "reason": "General favourable framing of retraction removed. Partial: no section of the Manaqib located.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-072",
+   "severity": "medium",
+   "location": "9.2 pp. 349–357",
+   "summary": "The worked argument uses the absence of a craftsman’s title as an answer to binding, though it is not strong evidence of occupation and does not address scribes or custody.",
+   "decision": "fixed",
+   "reason": "Absent craftsman's title stated as non-diagnostic; visitor as one report.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-073",
+   "severity": "medium",
+   "location": "9.3 pp. 358–367",
+   "summary": "The reverse outline is supplied from an eighteen-paragraph digest, not the full text, so learners cannot test whether paragraphs really perform the claimed function or omit multiple functions.",
+   "decision": "fixed",
+   "reason": "9.3 says the paragraphs are not printed and a table or list both serve. Partial: paragraphs not supplied.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-074",
+   "severity": "medium",
+   "location": "9.4 pp. 368–377; 12.3",
+   "summary": "The change-log model supplies versions and status but a complete before-and-after manuscript is not present in the PDF, so the claimed revision cannot be checked end to end.",
+   "decision": "fixed",
+   "reason": "9.4 says only extracts are given; unresolved-items list already required. Partial.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-075",
+   "severity": "low",
+   "location": "10.1 pp. 378–387",
+   "summary": "The actors/actions principles are useful heuristics, but shorter sentences and active subjects are not inherently clearer in all situations.",
+   "decision": "fixed",
+   "reason": "Counterexample where passive and longer is clearer; meaning checked before length.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-076",
+   "severity": "low",
+   "location": "10.2 pp. 388–397",
+   "summary": "The topic-first, old-to-new sequence is taught as a general method.",
+   "decision": "fixed",
+   "reason": "Old-to-new and topic-first labelled a default with a contrast-first example.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-077",
+   "severity": "medium",
+   "location": "10.3 pp. 399–402; 406–407",
+   "summary": "The simplified programme scheme intentionally collapses ayn and hamza to an apostrophe.",
+   "decision": "fixed",
+   "reason": "IJMES comparison table added; programme scheme called a deliberate house style.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-078",
+   "severity": "medium",
+   "location": "10.3 p. 399; spec p. 3",
+   "summary": "The lesson relies on CAP502 lesson 10.1 as previously taught, although CAP502 is described as running beside SKL501 and the specification says concurrent: [].",
+   "decision": "fixed",
+   "reason": "10.3 procedure self-contained and 'It runs beside' softened; concurrency metadata left unchanged.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-079",
+   "severity": "medium",
+   "location": "10.4 pp. 408–418; spec p. 12",
+   "summary": "Reading aloud is included as a stated objective and editing method.",
+   "decision": "fixed",
+   "reason": "Silent boundary pass offered as equal path in 10.4 and objectives.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-080",
+   "severity": "medium",
+   "location": "11.1 pp. 419–427, particularly p. 423",
+   "summary": "The report from Ali in Bukhari’s Book of Knowledge is given as a paraphrase without a number and expanded with “leave aside what they do not recognise.” The chapter heading and report are not clearly separated as distinct textual evidence.",
+   "decision": "fixed",
+   "reason": "Companion statement numbered 127, separated from heading; unsupported clause removed. Partial: no Ibn Hajar locator.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-081",
+   "severity": "high",
+   "location": "11.2 pp. 431–436",
+   "summary": "The English/Arabic abstract is required, but independent checking is left to a reader of Arabic and the PDF provides only one model.",
+   "decision": "fixed",
+   "reason": "Clause-by-clause facts, terms, two formulations and self-check added; not proof of translation skill.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-082",
+   "severity": "low",
+   "location": "11.2 p. 436",
+   "summary": "The summary includes an implementation instruction about Unicode isolate characters U+2066/U+2069 as if it were a learning takeaway.",
+   "decision": "fixed",
+   "reason": "Bidi implementation notes removed from lesson text, summary and card.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-083",
+   "severity": "medium",
+   "location": "11.3 pp. 437–446; 11.4 pp. 450–452",
+   "summary": "The revised fictional narrative is repeatedly written as “the library lent” rather than “a visitor reports that the custodian allowed him to take a book.” The later audiences may infer a verified event instead of a single-source inference.",
+   "decision": "fixed",
+   "reason": "Specialist, general, community and talk versions attribute the loan to the visitor's report.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-084",
+   "severity": "medium",
+   "location": "11.4 pp. 447–456; spec pp. 13, 18",
+   "summary": "The short-talk task specifies spoken timing, rehearsals, visuals and a room, while the course is text-only.",
+   "decision": "fixed",
+   "reason": "Written script path and no claim about delivery or duration; text alternatives. Partial: lesson keeps spoken-talk framing.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-085",
+   "severity": "medium",
+   "location": "11.4 pp. 450–452",
+   "summary": "The model talk says the traveller took a book “home” in the slide title while the source says lodging.",
+   "decision": "fixed",
+   "reason": "Lodging, 740 as 1339-40 and ratio placed after 31 of 212.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-086",
+   "severity": "high",
+   "location": "12.1 pp. 457–466",
+   "summary": "The final simulation reuses the familiar sample with its model review and audit key already taught.",
+   "decision": "fixed",
+   "reason": "12.1 labelled a rehearsal, not independent assessment. Partial: no unseen paper and key supplied.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-087",
+   "severity": "medium",
+   "location": "12.2 pp. 467–476",
+   "summary": "A one-week interval is said to remove memory gap-filling and make the learner read as a stranger.",
+   "decision": "fixed",
+   "reason": "Delay described as reducing familiarity, not independence; separate simulated review added.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-088",
+   "severity": "medium",
+   "location": "12.2 pp. 469–471; 12.3",
+   "summary": "“When both reviews are in” assumes an optional reader actually exists.",
+   "decision": "fixed",
+   "reason": "Wording covers self-review with optional reader or prewritten review.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-089",
+   "severity": "high",
+   "location": "12.3 pp. 477–485, cross-check model",
+   "summary": "The cross-check concludes no limits dropped and numbers identical, yet the talk date is simplified and the source variant, scope and evidence distinctions are not equally explicit across formats.",
+   "decision": "fixed",
+   "reason": "Cross-check marks each item and no longer claims identical scope; visitor report status and variant flagged.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-090",
+   "severity": "medium",
+   "location": "12.4 pp. 486–495; specification final assessment",
+   "summary": "Recall cards and a reflective model are useful but do not demonstrate the independent unseen-paper audit promised in the final blueprint.",
+   "decision": "fixed",
+   "reason": "12.4 separates retrieval, reflection and transfer and says the final materials are not supplied. Partial.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-001",
+   "severity": "high",
+   "location": "3.3, pp. 119–122, 124, q1",
+   "summary": "The lesson says the paper has three good instances of outside lending and q1 calls the three sources independent, although a deed is a prescription rather than an instance, the catalogue notes admit other readings, and the lesson explicitly says independence has not been established.",
+   "decision": "fixed",
+   "reason": "q1 asks which claim has the strongest support; one reported instance stated.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 120, 123–124, worked example step 4",
+   "summary": "The interval between the deed and visit is fixed at 43 Hijri years (about 42 solar years), even though the variant 746 is explicitly retained.",
+   "decision": "fixed",
+   "reason": "Year-number difference separated from elapsed time (about 42 or 43 Gregorian years).",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-003",
+   "severity": "medium",
+   "location": "3.3, pp. 120, 124–126, q2, q6 and rubric",
+   "summary": "The visitor’s duration of stay is unknown in the teaching text but is called short in the exercise explanation and q6 rubric.",
+   "decision": "fixed",
+   "reason": "Stay of unknown length in analysis, keys and rubric.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-004",
+   "severity": "high",
+   "location": "3.3, p. 126, q6 model",
+   "summary": "After correctly saying the visitor reported a custom, the model narrows the claim to a visitor “was told” that townspeople could borrow.",
+   "decision": "fixed",
+   "reason": "Model says the visitor reported it; how he learned it is unknown.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-005",
+   "severity": "medium",
+   "location": "3.3, pp. 122, 124, 127; worked example step 6 and card on missing sources",
+   "summary": "The lesson correctly uses conditional language about potentially surviving records, then claims that pledge books, later catalogues and other travellers would exist if lending were regular.",
+   "decision": "fixed",
+   "reason": "Records 'might have been made'; never made, lost, search failed and negative evidence distinguished.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-006",
+   "severity": "medium",
+   "location": "3.3, pp. 120, 124, 126, q7",
+   "summary": "The reviewer is told the author needs to say why the twelve notes lack returns.",
+   "decision": "fixed",
+   "reason": "Missing return notes reported with possible causes or as unknown.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-007",
+   "severity": "medium",
+   "location": "3.4, p. 129, stage 2",
+   "summary": "The lab allocates 35 minutes for 15 items at three to four minutes each.",
+   "decision": "fixed",
+   "reason": "Time table has the learner audit six new items at about five minutes each.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-008",
+   "severity": "high",
+   "location": "3.4, pp. 129, 131–133, A3–A5 and A13",
+   "summary": "Several items described as source pages are actually the reviewer’s precomputed counts or observations.",
+   "decision": "fixed",
+   "reason": "Counts and readings labelled reported results the learner cannot check. Partial: no 31-row register.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-009",
+   "severity": "high",
+   "location": "3.4, pp. 132, 134, q1, A6",
+   "summary": "The key says the clause is exact and the prompt describes a matching quotation.",
+   "decision": "fixed",
+   "reason": "Paper's English stated to be its own translation, differing from Rahim's words.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-010",
+   "severity": "medium",
+   "location": "3.4, p. 134, worked example step 7",
+   "summary": "The intermediate audit paragraph says “I audited 15” while it has only reported nine completed rows and the other six are assigned to the learner afterwards.",
+   "decision": "fixed",
+   "reason": "Draft now says 'plan to audit 15; nine checked so far'.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-011",
+   "severity": "medium",
+   "location": "3.4, p. 130, c2 explanation; pp. 129–131 checklist",
+   "summary": "The distractor explanation says loose notes are not faulty, although the course defines a loose verdict as imprecision that can mislead and records faults and repair requests for those rows.",
+   "decision": "fixed",
+   "reason": "Distractor explanation distinguishes loose from misleading and unfindable.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-012",
+   "severity": "low",
+   "location": "3.4, p. 134, q2 A7",
+   "summary": "The explanation says the source gives the Gregorian year, despite the audit pack explicitly saying Gregorian dates are derived and the source giving only 5 Rabi I 702.",
+   "decision": "fixed",
+   "reason": "Source gives the Hijri date; 1302 stated as derived.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-013",
+   "severity": "medium",
+   "location": "4.1, pp. 141–142, precise objection and c3",
+   "summary": "The example of a vague statement reporting that al-Daraqutni called a report weak is rejected partly because weak is a grade.",
+   "decision": "fixed",
+   "reason": "Attributed report of a scholar's judgment distinguished from the learner grading; direct quotation not required.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-014",
+   "severity": "medium",
+   "location": "4.3, pp. 159–160, radd definition and c1",
+   "summary": "The lesson calls radd the written form of the classical disputation and defines it by answering another work.",
+   "decision": "fixed",
+   "reason": "Radd defined broadly; disputation parallel labelled analogy; twenty discussions used.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-015",
+   "severity": "high",
+   "location": "4.4, pp. 170–171, numbered rules and c2",
+   "summary": "The lesson promises to attribute differing positions on unexplained transmitter criticism but names none of the scholars who held those positions.",
+   "decision": "fixed",
+   "reason": "Ibn al-Salah's positions, al-Khatib's report, the objection and answer stated; match item attributed. Partial: rival positions not named.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-016",
+   "severity": "medium",
+   "location": "5.3, p. 201, c1",
+   "summary": "Time spent and fault counts are treated as the signature of confirmation bias.",
+   "decision": "fixed",
+   "reason": "Unequal time is a warning sign; same documented criteria and risk-based checking.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-017",
+   "severity": "medium",
+   "location": "5.3, p. 202, status bias teaching",
+   "summary": "The remedy tells reviewers to read the paper before the references.",
+   "decision": "fixed",
+   "reason": "Identity hidden on first pass without setting references aside.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-018",
+   "severity": "medium",
+   "location": "5.3, p. 202, [raf] reference",
+   "summary": "The passage about Ibn Taymiyya’s treatise uses [raf], but the lesson’s own source list does not define that key.",
+   "decision": "rejected",
+   "reason": "The [raf] key was already defined in lesson 5.3's own source list before any change.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-019",
+   "severity": "medium",
+   "location": "6.3, pp. 243–244, worked example; q2",
+   "summary": "The simulated case on a former doctoral supervisor says the editor could simply send the paper to another reviewer as well if the supervisor thinks he can be objective.",
+   "decision": "fixed",
+   "reason": "Recent supervision: declare and decline; editor replaces rather than adds.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-020",
+   "severity": "medium",
+   "location": "6.4, p. 251, bad-review checklist",
+   "summary": "The checklist requires three to five major points, less than one third of words for minor points and at least one named strength.",
+   "decision": "fixed",
+   "reason": "Counts and shares labelled this exercise's budget; no invented strengths.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-021",
+   "severity": "medium",
+   "location": "7.1, p. 261, taqriz paragraph",
+   "summary": "The classical taqriz is described categorically as praise not intended to assess, without a named source or actual example.",
+   "decision": "fixed",
+   "reason": "Universal negative removed. Partial: no dated taqriz example supplied.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-022",
+   "severity": "medium",
+   "location": "7.2, p. 271, descriptive review discussion",
+   "summary": "The lesson guesses that descriptive reviews are often produced by reviewers who are unsure of the field, afraid to criticize a colleague or short of time.",
+   "decision": "fixed",
+   "reason": "Motive guesses removed.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-023",
+   "severity": "high",
+   "location": "7.3, p. 281, model assessment sentence",
+   "summary": "The example says that because 41 of 63 notes naming a trade or office come from one town, the claim about craftsmen rests on a single unusually rich library.",
+   "decision": "fixed",
+   "reason": "Now a concentration in one town with trades, offices and distinct readers to be separated.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-024",
+   "severity": "high",
+   "location": "8.3, p. 322, model reply “Clarified” vs 2.3, pp. 83–84",
+   "summary": "The model says the author did not mean the visitor’s pledge to establish that the deed was in force.",
+   "decision": "fixed",
+   "reason": "Model reply in 8.3, 8.2 and 8.4 accepts and withdraws the inference and logs it.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-025",
+   "severity": "high",
+   "location": "9.1, p. 341, narrowed claim",
+   "summary": "The example calls the 31 names “readers” and claims the rewritten sentence is true to everything checked.",
+   "decision": "fixed",
+   "reason": "Claim now '31 of the 212 entries... beside a personal name' without classing people.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-026",
+   "severity": "medium",
+   "location": "9.2, p. 351, discriminating evidence discussion",
+   "summary": "The lesson says evidence helps only if it would look different under the claim and the rival, and that evidence fitting both adds no force.",
+   "decision": "fixed",
+   "reason": "Relative likelihood, shared premises and documented basis for durations.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-027",
+   "severity": "medium",
+   "location": "10.2, p. 390, c1 explanation",
+   "summary": "The explanation claims each sentence begins on the last words of the previous sentence (catalogue, a name, binding).",
+   "decision": "fixed",
+   "reason": "Explanation describes the real links of reference and idea.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-028",
+   "severity": "medium",
+   "location": "10.3, p. 401, style sheet and examples",
+   "summary": "The date example 745/1344–45 is appropriate only for a year-level reference; the actual visitor date has a known month and a variant.",
+   "decision": "fixed",
+   "reason": "Year-only and dated-event formats with variant and derived marking.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-029",
+   "severity": "medium",
+   "location": "11.2, p. 433, worked example step 7",
+   "summary": "The learner is instructed to begin each finding sentence with its verb so that it reads like original Arabic rather than translation.",
+   "decision": "fixed",
+   "reason": "Verbal or nominal by emphasis, with two equivalent Arabic sentences.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-030",
+   "severity": "low",
+   "location": "11.2, p. 433, worked example steps 3–5",
+   "summary": "The example says a 241-word first draft is shortened to 203 and then 194 words, but only the final abstract is supplied, so learners cannot see the actual edits or verify the effects on method and findings.",
+   "decision": "fixed",
+   "reason": "Counts labelled a worked budget with drafts not printed. Partial: drafts not supplied.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-031",
+   "severity": "medium",
+   "location": "11.3, pp. 438–439; 10.2, ISO attribution",
+   "summary": "The course invokes ISO 24495-1 through find, understand and use, then translates this into sentence length and placement.",
+   "decision": "fixed",
+   "reason": "All four ISO principles named with course tests labelled a simplification.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-032",
+   "severity": "high",
+   "location": "11.4, pp. 451–452, model talk and “What it shows”",
+   "summary": "The model claims approximately 720 words.",
+   "decision": "fixed",
+   "reason": "Model labelled a spoken-point outline of about 355 words (counted).",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-033",
+   "severity": "medium",
+   "location": "11.4, p. 451, slide 1 vs p. 452 Q3",
+   "summary": "The talk says none of the three sources settles the question alone, then the answer to Q3 says that the visitor’s report is enough for the narrower claim of one loan.",
+   "decision": "fixed",
+   "reason": "Opening and Q and A both use one reported instance and no frequency.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-034",
+   "severity": "low",
+   "location": "11.4, p. 452, accessibility model slide 6",
+   "summary": "The model claims a description and text alternative for every visual, but slide 6 only says “Visual: the title only” and provides no explicit text alternative or description field.",
+   "decision": "fixed",
+   "reason": "Slide 6 title is real heading text needing no separate alternative.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-035",
+   "severity": "medium",
+   "location": "12.1, p. 459, round one step 1 vs 2.3, pp. 81–84",
+   "summary": "The final simulation calls four steps heavy, including the deed’s provision-to-practice inference.",
+   "decision": "fixed",
+   "reason": "12.1 explains the deed step is medium on the map yet a major report point, using 2.3's definitions.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-036",
+   "severity": "medium",
+   "location": "12.2, p. 469, step 3 vs specification p. 18",
+   "summary": "The lesson requires an audit of at least ten of the learner’s own citations even when the chosen earlier paper may have fewer than ten.",
+   "decision": "fixed",
+   "reason": "Own paper: all citations if fewer than ten, otherwise at least ten (12.2 and brief).",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-037",
+   "severity": "medium",
+   "location": "12.3, p. 479, sentence-check rule",
+   "summary": "The rule that any Stronger or new sentence must be removed is too broad if “new” includes a gloss, an explanatory bridge or a faithfully derived ratio introduced for a different audience.",
+   "decision": "fixed",
+   "reason": "Glosses, bridges and correct derived values allowed; new substantive claims removed.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  },
+  {
+   "id": "SKL501-R2-038",
+   "severity": "medium",
+   "location": "12.4, p. 489, c2 explanation",
+   "summary": "The item says “regular” is never defined and the key explains that the conclusion states more than the argument supports.",
+   "decision": "fixed",
+   "reason": "Explanation calls it an undefined term and keeps evidential support a separate question.",
+   "commit": "a0d3cea645ef2a3c40e5375838193e44cd179176"
+  }
+ ],
+ "data_side_issues": [
+  "person/tashkopruzade and person/taskopruzade: two records for the same scholar (different slugs; one dates the death EDTF 1560~, the other says 1561); SKL501 does not rely on either"
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-03",
+   "05-04",
+   "06-02",
+   "06-03",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-03",
+   "09-01",
+   "10-02",
+   "10-04",
+   "11-02",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

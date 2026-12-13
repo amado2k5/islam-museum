@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-asthma-inhaler-while-fasting
+class: work
+kind: fatwa
+label: { ar: "بخاخ الربو للصائم", en: "The asthma inhaler and the fast", ur: "روزے میں دمے کا انہیلر", fr: "L'inhalateur contre l'asthme pendant le jeûne", es: "El inhalador para el asma durante el ayuno", tr: "Oruçluyken astım spreyi", id: "Inhaler asma saat berpuasa" }
+summary:
+  ar: "سؤال عن استعمال بخاخ الربو في نهار رمضان، أجاب عنه الدكتور مزمل صديقي ونقلت الصفحة فيه قولًا للشيخ عبد العزيز بن باز، وتذكرهما معًا مجيبَين، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 25 فبراير 2026، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 14 مارس 2024، وهو أقدم تاريخ فيُعتمد هنا؛ وتذكر الصفحة أن الجواب من الأرشيف ونُشر أول مرة قبل ذلك."
+  en: "A question about using an asthma inhaler during the Ramadan fast, answered by Dr. Muzammil H. Siddiqi with a quoted statement of Sheikh Abd al-Aziz ibn Baz (the page names both as answerers) and published in AboutIslam's Ask the Scholar section. The page shows 25 February 2026, but its metadata records first publication on 14 March 2024, taken here as the earliest date; the page says the answer was first published earlier."
+  ur: "رمضان کے روزے میں دمے کے انہیلر کے استعمال کے بارے میں سوال، جس کا جواب ڈاکٹر مزمل صدیقی نے دیا، ساتھ شیخ عبدالعزیز بن باز کا قول نقل ہے ⁦(صفحہ دونوں کو مجیب بتاتا ہے)⁩، اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 25 فروری 2026 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 14 مارچ 2024 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے؛ صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur l'usage d'un inhalateur contre l'asthme pendant le jeûne du Ramadan, à laquelle a répondu le Dr Muzammil H. Siddiqi, avec une citation du cheikh Abd al-Aziz ibn Baz (la page les présente tous deux comme auteurs de la réponse), publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 25 février 2026, mais ses métadonnées indiquent une première publication le 14 mars 2024, date la plus ancienne retenue ici ; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre el uso de un inhalador para el asma durante el ayuno de ramadán, respondida por el Dr. Muzammil H. Siddiqi con una cita del jeque Abd al-Aziz ibn Baz (la página presenta a ambos como autores de la respuesta) y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 25 de febrero de 2026, pero sus metadatos registran una primera publicación el 14 de marzo de 2024, la fecha más antigua y la que aquí se toma; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: Ramazan orucunda astım spreyi kullanılması. Soruyu cevaplayan: Dr. Muzammil H. Siddiqi; Şeyh Abdülaziz bin Baz’ın bir sözü de aktarılır (sayfa ikisini de cevap veren olarak gösterir). AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 25 Şubat 2026 tarihi görünür; ancak üst verileri ilk yayımı 14 Mart 2024 olarak kaydeder ve burada bu en erken tarih esas alınır; sayfa, cevabın ilk kez daha önce yayımlandığını belirtir."
+  id: "Pertanyaan tentang penggunaan inhaler asma saat puasa Ramadan, dijawab oleh Dr. Muzammil H. Siddiqi dengan kutipan pernyataan Syekh Abdul Aziz bin Baz (halaman mencantumkan keduanya sebagai penjawab) dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 25 Februari 2026, tetapi metadatanya mencatat penerbitan pertama pada 14 Maret 2024, yang di sini diambil sebagai tanggal paling awal; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/fasting/does-using-asthma-inhaler-break-your-fast/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/sawm-ramadan, sources: [source/aboutislam] }
+  - { type: about, target: concept/tadawi, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, byline Dr. Muzammil H. Siddiqi and Sheikh Abd al-Aziz ibn Baz (Ibn Baz is quoted within the answer); page date as shown 25 February 2026; page metadata datePublished 2024-03-14 (UTC), modified 2026-02-24, the earlier kept as the earliest defensible date; the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-1
+status: { review: published, completeness: 1 }

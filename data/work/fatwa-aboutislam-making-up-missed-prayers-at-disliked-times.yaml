@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-making-up-missed-prayers-at-disliked-times
+class: work
+kind: fatwa
+label: { ar: "قضاء الفوائت في أوقات الكراهة", en: "Making up missed prayers at disliked times", ur: "مکروہ اوقات میں قضا نماز", fr: "Rattraper des prières aux heures déconseillées", es: "Recuperar oraciones en las horas desaconsejadas", tr: "Kerahet vakitlerinde kaza namazı", id: "Mengqada salat pada waktu makruh" }
+summary:
+  ar: "سؤال عن قضاء الصلوات الفائتة في الأوقات التي تكره فيها الصلاة، أجابت عنه دار الإفتاء المصرية، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 9 أكتوبر 2018؛ وتنسبه الصفحة إلى dar-alifta.org، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about whether missed prayers may be made up at the times when prayer is disliked, answered by Dar al-Ifta al-Misriyya and published in AboutIslam's Ask the Scholar section. The page is dated 9 October 2018; the page credits dar-alifta.org, so this is likely a republication date."
+  ur: "نماز کے مکروہ اوقات میں قضا نمازیں پڑھنے کے بارے میں سوال، جس کا جواب دار الافتاء المصریہ نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 9 اکتوبر 2018 ہے؛ صفحہ اسے dar-alifta.org سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question pour savoir si l'on peut rattraper des prières manquées aux heures où la prière est déconseillée, à laquelle a répondu Dar al-Ifta al-Misriyya, la maison de la fatwa d'Égypte, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 9 octobre 2018; la page renvoie à dar-alifta.org, il s'agit donc sans doute d'une date de republication."
+  es: "Una pregunta sobre si las oraciones omitidas pueden recuperarse en las horas en que se desaconseja orar, respondida por Dar al-Ifta al-Misriyya, la casa de la fatua de Egipto y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 9 de octubre de 2018; la página remite a dar-alifta.org, por lo que probablemente es una fecha de republicación."
+  tr: "Konu: kaçırılan namazların kerahet vakitlerinde kaza edilip edilemeyeceği. Soruyu cevaplayan: Mısır Fetva Kurumu Dârü'l-İftâ. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 9 Ekim 2018; sayfa kaynak olarak dar-alifta.org adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang bolehkah salat yang terlewat diqada pada waktu yang dimakruhkan, dijawab oleh Darul Ifta Mesir dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 9 Oktober 2018; halaman itu mencantumkan dar-alifta.org sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/prayer/making-missed-prayers-times-praying-disliked-permissible/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/salah, sources: [source/aboutislam] }
+  - { type: about, target: concept/awqat-al-salat, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Dar al-Ifta al-Misriyya; page date as shown 9 October 2018; page metadata datePublished 2018-10-09 (UTC); the page credits dar-alifta.org; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-14
+status: { review: published, completeness: 1 }

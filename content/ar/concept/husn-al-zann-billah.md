@@ -1,10 +1,20 @@
 ---
-id: concept/husn-al-zann-billah
-lang: ar
-source_lang: ar
+id: "concept/husn-al-zann-billah"
+lang: "ar"
+source_lang: "ar"
 translators: []
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-5", "source": "sources cited in the text; see the data record"}
 ---
 ## موجز
+حسن الظن بالله أن يرجو المؤمن رحمته وخيره، وتذكر الموسوعة الفقهية الكويتية أنه يجب على المؤمن، ويتأكد عند نزول المصائب وعند الموت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4653}
+
+## في القرآن والحديث
+ينهى القرآن عن القنوط من رحمة الله في [[passage/quran-39-53|الزمر 53]]، ويذكر قول يعقوب لبنيه ألا ييأسوا من روح الله في [[passage/quran-12-87|يوسف 87]]. {cite:tanzil-quran} وفي الحديث القدسي: «أنا عند ظن عبدي بي». {cite:sahih-al-bukhari 7405} {cite:sahih-muslim 2675} وفي حديث جابر: «لا يموتن أحدكم إلا وهو يحسن بالله الظن». {cite:sahih-muslim 2877}
+
+## الخوف والرجاء
+ترى الكاتبة دانييل لودوكا في مقال على AboutIslam أن الإسلام يحث على تذكر قصر الحياة مع رجاء المستقبل، وأن من أخطأ لا ييأس بل يتوب ويحاول أن يكون أفضل. {cite:aboutislam-hope-loduca} انظر [[concept/khawf|الخوف]].
+
+## عند الشيخ عمر عبد الكافي
 يعرّف الشيخ عمر عبد الكافي الاستبشار بأنه توقّع الخير، فيفرح المرء بالولد الصالح والعمل الصالح والبنت المطيعة. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:16:00} وينتقد الشيخ المتشائم الذي لا يرى إلا الشوك والصحراء، ويقول إن الأمة المسلمة ينبغي أن تكون متفائلة وفاعلة. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:04:30}
 
 ## رأي الشيخ: البشرى وانتظار الخير

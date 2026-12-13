@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-visiting-graves-on-the-day-of-eid
+class: work
+kind: fatwa
+label: { ar: "زيارة القبور يوم العيد", en: "Visiting graves on the day of Eid", ur: "عید کے دن قبروں کی زیارت", fr: "Visiter les tombes le jour de l'Aïd", es: "Visitar las tumbas el día del Eid", tr: "Bayram günü kabir ziyareti", id: "Ziarah kubur pada hari raya" }
+summary:
+  ar: "سؤال عن زيارة القبور في يوم العيد، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 30 مارس 2025، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 15 يونيو 2024، وهو أقدم تاريخ فيُعتمد هنا."
+  en: "A question about visiting graves on the day of Eid, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page shows 30 March 2025, but its metadata records first publication on 15 June 2024, taken here as the earliest date."
+  ur: "عید کے دن قبروں کی زیارت کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 30 مارچ 2025 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 15 جون 2024 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے۔"
+  fr: "Une question sur la visite des tombes le jour de l'Aïd, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 30 mars 2025, mais ses métadonnées indiquent une première publication le 15 juin 2024, date la plus ancienne retenue ici."
+  es: "Una pregunta sobre la visita a las tumbas el día del Eid, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 30 de marzo de 2025, pero sus metadatos registran una primera publicación el 15 de junio de 2024, la fecha más antigua y la que aquí se toma."
+  tr: "Konu: bayram günü kabir ziyareti. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 30 Mart 2025 tarihi görünür; ancak üst verileri ilk yayımı 15 Haziran 2024 olarak kaydeder ve burada bu en erken tarih esas alınır."
+  id: "Pertanyaan tentang ziarah kubur pada hari raya, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 30 Maret 2025, tetapi metadatanya mencatat penerbitan pertama pada 15 Juni 2024, yang di sini diambil sebagai tanggal paling awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/funeral/visiting-graves-on-the-day-of-eid-ok/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/ziyarat-al-qubur, sources: [source/aboutislam] }
+  - { type: about, target: practice/eid-al-fitr, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 30 March 2025; page metadata datePublished 2024-06-15 (UTC), kept as the earliest defensible date; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-8
+status: { review: published, completeness: 1 }

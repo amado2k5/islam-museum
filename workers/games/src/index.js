@@ -1,7 +1,7 @@
 // The games host: one Worker that answers https://games.islam.museum (and, as its UAT twin, uat-games.islam.museum)
 // from objects under games/ in the environment's own R2 bucket. It runs no game logic and keeps no state about a
 // visitor: a path comes in, one object goes out, with the headers the host decides.
-import { CHANNEL_KEY, MEDIA_CACHE, ROBOTS_DISALLOW_TEXT, cacheControl, contentType, crossOrigin, mediaKey, parseChannel, parseRange, releaseKey, resolve, robotsDisallowed, securityHeaders } from "./route.js";
+import { CHANNEL_KEY, MEDIA_CACHE, ROBOTS_DISALLOW_TEXT, cacheControl, contentType, crossOrigin, mediaKey, parseChannel, parseRange, releaseKey, resolve, robotsDisallowed, hostFile, securityHeaders } from "./route.js";
 
 /** How long one running copy of the Worker trusts the pointer before reading it again. A release is live everywhere within this time. */
 export const CHANNEL_TTL_MS = 30_000;
@@ -33,6 +33,8 @@ export default {
 
     const url = new URL(request.url);
     if (url.pathname === "/robots.txt" && robotsDisallowed(env)) return respond(ROBOTS_DISALLOW_TEXT, 200, { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" });
+    const hostServed = hostFile(url.pathname, env);
+    if (hostServed) return respond(hostServed.body, 200, { "content-type": hostServed.contentType, "cache-control": "public, max-age=3600" });
 
     const target = resolve(url.pathname);
     if (target.type === "bad") return respond(null, 404, { "cache-control": "no-store" });

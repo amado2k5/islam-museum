@@ -376,7 +376,7 @@ jobs:
 
   # Production only: pings IndexNow with the URLs changed in the deployed commit
   # (scripts/indexnow.mjs), so Bing/Yandex pick up new and updated pages without waiting for
-  # a crawl. UAT is never announced to search engines (it is noindex throughout).
+  # a crawl. UAT welcomes crawlers too (founder, 13 December 2026).
   # Set the repository variable INDEXNOW to "off" to skip it.
   notify-indexnow:
     if: inputs.environment == 'production' && vars.INDEXNOW != 'off'

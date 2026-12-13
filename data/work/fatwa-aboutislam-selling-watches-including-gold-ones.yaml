@@ -1,0 +1,27 @@
+id: work/fatwa-aboutislam-selling-watches-including-gold-ones
+class: work
+kind: fatwa
+label: { ar: "العمل في بيع الساعات ومنها الذهبية", en: "Selling watches, including gold ones", ur: "سونے کی گھڑیوں سمیت گھڑیاں بیچنا", fr: "Vendre des montres, y compris en or", es: "Vender relojes, también de oro", tr: "Altın olanlar dahil saat satmak", id: "Menjual jam, termasuk jam emas" }
+summary:
+  ar: "سؤال عن حل راتب بائع في محل ساعات تباع فيه ساعات ذهبية للرجال والنساء، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 27 سبتمبر 2026، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 22 يوليو 2025، وهو أقدم تاريخ فيُعتمد هنا."
+  en: "A question about the earnings of a salesperson in a watch shop that sells solid gold watches to men and women, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page shows 27 September 2026, but its metadata records first publication on 22 July 2025, taken here as the earliest date."
+  ur: "گھڑیوں کی ایسی دکان کے سیلز مین کی کمائی جہاں مردوں اور عورتوں کو سونے کی گھڑیاں بکتی ہوں کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 27 ستمبر 2026 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 22 جولائی 2025 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے۔"
+  fr: "Une question sur le revenu d'un vendeur dans une horlogerie qui vend des montres en or massif aux hommes et aux femmes, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 27 septembre 2026, mais ses métadonnées indiquent une première publication le 22 juillet 2025, date la plus ancienne retenue ici."
+  es: "Una pregunta sobre el sueldo de un dependiente en una relojería que vende relojes de oro macizo a hombres y mujeres, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 27 de septiembre de 2026, pero sus metadatos registran una primera publicación el 22 de julio de 2025, la fecha más antigua y la que aquí se toma."
+  tr: "Konu: erkeklere ve kadınlara som altın saat satan bir mağazada satış elemanının kazancı. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 27 Eylül 2026 tarihi görünür; ancak üst verileri ilk yayımı 22 Temmuz 2025 olarak kaydeder ve burada bu en erken tarih esas alınır."
+  id: "Pertanyaan tentang penghasilan pramuniaga toko jam yang menjual jam emas murni kepada pria dan wanita, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 27 September 2026, tetapi metadatanya mencatat penerbitan pertama pada 22 Juli 2025, yang di sini diambil sebagai tanggal paling awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/financial-issues/is-income-from-selling-gold-watches-halal/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/bay-al-muharramat, sources: [source/aboutislam] }
+  - { type: about, target: concept/dhahab-fiqh, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 27 September 2026; page metadata datePublished 2025-07-22 (UTC), kept as the earliest defensible date; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-16
+status: { review: published, completeness: 1 }

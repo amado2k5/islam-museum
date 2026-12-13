@@ -1,17 +1,27 @@
 ---
-id: concept/adl
-lang: ar
-source_lang: ar
+id: "concept/adl"
+lang: "ar"
+source_lang: "ar"
 translators: []
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-4", "source": "sources cited in the text; see the data record"}
 ---
 ## موجز
 العدل في اللغة خلاف الجور، وهو القصد في الأمور والمتوسط بين الإفراط والتفريط. وفي اصطلاح الفقهاء هو من تكون حسناته غالبة على سيئاته، وهو ذو المروءة غير المتهم {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512}.
 
+## في القرآن
+يأمر القرآن بالعدل مقرونًا بالإحسان في [[passage/quran-16-90|النحل 90]]، ويأمر بالحكم بالعدل وأداء الأمانات في [[passage/quran-4-58|النساء 58]]، وبالقيام بالقسط ولو على النفس والوالدين والأقربين في [[passage/quran-4-135|النساء 135]]، وينهى أن تحمل عداوةُ قوم على ترك العدل معهم في [[passage/quran-5-8|المائدة 8]]. {cite:tanzil-quran}
+
+## في الحديث
+في صحيح مسلم أن المقسطين عند الله على منابر من نور، وهم الذين يعدلون في حكمهم وأهليهم وما ولوا. {cite:sahih-muslim 1827} والإمام العادل أول السبعة الذين يظلهم الله في ظله في حديث رواه البخاري. {cite:sahih-al-bukhari 660} ويقابل العدلَ الظلمُ: ففي الحديث القدسي أن الله حرّم الظلم على نفسه وجعله محرمًا بين عباده {cite:sahih-muslim 2577}، وفي حديث ابن عمر أن الظلم ظلمات يوم القيامة. {cite:sahih-al-bukhari 2447} وفي حديث النعمان بن بشير أن أباه أعطاه عطية دون سائر ولده، فأمره النبي أن يرجعها. {cite:sahih-al-bukhari 2586}
+
+## مقال في AboutIslam
+ترى الكاتبة كلوديا عزيزة في مقال لها أن العدل يشمل إعطاء الناس حقوقهم وترك التحيز وكف الأذى عن الحيوان والبيئة أيضًا، وأنه يبدأ من الأسرة. {cite:aboutislam-justice-azizah}
+
 ## الألفاظ ذات الصلة
-القسط أعم من العدل في معناه، والظلم أصله الجور ومجاوزة الحد، والفسق خروج عن الطاعة وهو أعم من الظلم {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}.
+القسط أعم من العدل في معناه، والظلم أصله الجور ومجاوزة الحد، والفسق خروج عن الطاعة، والظلم أعم منه {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}.
 
 ## الحكم الإجمالي
-يشترط الفقهاء العدالة في مواضع متعددة وبخلاف بينهم في بعضها: إمامة الصلاة، فلم يشترطها الحنفية والشافعية واشترطها الحنابلة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ وعامل الزكاة، وهو متفق على اشتراط العدالة فيه {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ ورؤية هلال رمضان، والقبلة، وطهارة الماء ونجاسته، وولاية النكاح، والوصاية، ونظارة الوقف، وولاية الصغير، والإمامة العظمى، والقضاء، والشهادة، ورواية الحديث، مع اختلاف في نوع العدالة المشروطة بين الظاهرة والباطنة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11518}. وفي تعديل الراوي وجرحه ترجح الجرح المفسر على التعديل عند الاجتماع {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11519}. وتجب العدالة في الحكم بين الرعية، وفي العدل بين الزوجات وبين الأولاد في العطايا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
+يشترط الفقهاء العدالة في مواضع متعددة وبخلاف بينهم في بعضها: إمامة الصلاة، فلم يشترطها الحنفية والشافعية، واشترطها الحنابلة وهو المشهور عند المالكية {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ وعامل الزكاة، وهو متفق على اشتراط العدالة فيه {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ ورؤية هلال رمضان، والقبلة، وطهارة الماء ونجاسته، وولاية النكاح، والوصاية، ونظارة الوقف، وولاية الصغير، والإمامة العظمى، والقضاء، والشهادة، ورواية الحديث، مع اختلاف في نوع العدالة المشروطة بين الظاهرة والباطنة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11518}. وفي تعديل الراوي وجرحه ترجح الجرح المفسر على التعديل عند الاجتماع {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11519}. ويتحدث الفقهاء عن العدل في الحكم بين الرعية، وعن العدل بين الزوجات، وعن مراعاته بين الأولاد في الهبات والعطايا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
 
 ## مواطن البحث
 تُذكر مسائل العدالة في مواضعها: مصطلح «إمامة الصلاة»، و«قضاء»، و«ولاية»، و«شهادة»، و«وقف»، و«الإمامة الكبرى»، و«رؤية الهلال»، و«تسوية» في العدل بين الزوجات والأولاد {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
