@@ -16,6 +16,10 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- Proposal for harvesting AboutIslam, New Muslim Academy, NewMuslims.com and SeekersGuidance recorded with the founder's approval, with a draft permission letter to SeekersGuidance.
+- New Muslim Academy, an online academy offering free courses to new Muslims, is now listed with what its public pages say, dated.
+- The fatwa index gains nineteen questions answered in AboutIslam's Ask the Scholar section, on prayer, zakat, fasting, marriage, food, health and money, each with who answered, the page date and a link and no answer text, and the site itself is now listed.
+- Becoming Muslim: five new question pages (how a person enters Islam, whether witnesses, a new name or circumcision are needed, and how new Muslims tell their families), each cited to hadith and published fatwas that were opened and read, and new cited sections in Arabic and English on eight existing records. AI drafts no human has read; the added prose is not yet in Urdu, French, Spanish, Turkish or Indonesian.
 - Four event pages from the records' own sides and dates: معركة سيكا سنة 771م بين الدولة العباسية والإمبراطورية البيزنطية; معركة تَبفَرِيلّا سنة 1056م بين الدولة المرابطية وجدالة; معركة تبرشق سنة 908م بين الدولة الأغلبية وكتامة; معركة سواكن سنة 1541م بين القوات العثمانية والبرتغاليين
 - Four event pages from the records' own sides and dates: الهجوم على سوسة سنة 1537م بين قوات سليمان القانوني وحامية سوسة; ثورات بابان زاده (1806–1812) بين الثوار وسلطات سليم الثالث; انتفاضة باختروني سنة 1659م بين الثوار وسلطات محمد الرابع; ثورة الباشكير سنة 1704م بين الثوار وسلطات أحمد الثالث
 - Four event pages from the records' own sides and dates: الحرب النمساوية العثمانية سنة 1663م بين الدولة العثمانية بقيادة محمد الرابع وإمبراطورية هابسبورغ; الحرب النمساوية العثمانية سنة 1716م بين الدولة العثمانية بقيادة أحمد الثالث وإمبراطورية هابسبورغ; حرب البهمنية وفيجاياناجار سنة 1469م بين السلطنة البهمنية وإمبراطورية فيجاياناجار; حرب بختشيساراي سنة 1525م بين خانية القرم وقبارديا
