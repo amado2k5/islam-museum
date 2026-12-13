@@ -495,7 +495,7 @@ elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written ·
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
-The core fiqh courses met a first primer from each school. This course goes deep into one. You choose one of four reading routes, Hanafi, Maliki, Shafi'i or Hanbali, and for the whole course you read the intermediate text of that school with its classical commentary in Arabic: al-Mawsili's al-Mukhtar with his own al-Ikhtiyar; al-Dardir's Aqrab al-masalik with his al-Sharh al-saghir; al-Nawawi's Minhaj al-talibin with al-Shirbini's Mughni al-muhtaj; or al-Hajjawi's Zad al-mustaqni' with al-Buhuti's al-Rawd al-murbi'. The four routes run in parallel through the same twelve modules. Each module teaches one reading skill in lessons common to all routes and then applies it to the same chapter in each route's own text, so that every learner studies the preface, wiping over footgear, the prayer, fasting, options in sale, oaths, and judgeship in the words of their own school. You learn how the text marks the standing of an opinion, how the commentary defines, restricts and argues, what a gloss adds, and how to follow an issue upward into the school's larger works. No route mixes the schools into one ruling, and none is ranked above another. The course teaches reading and gives no ruling for anyone's case.
+This course goes deep into one school. You choose one of four reading routes, Hanafi, Maliki, Shafi'i or Hanbali, and for the whole course you read the intermediate text of that school with its classical commentary in Arabic: al-Mawsili's al-Mukhtar with his own al-Ikhtiyar; al-Dardir's Aqrab al-masalik with his al-Sharh al-saghir; al-Nawawi's Minhaj al-talibin with al-Shirbini's Mughni al-muhtaj; or al-Hajjawi's Zad al-mustaqni' with al-Buhuti's al-Rawd al-murbi'. The four routes run in parallel through twelve modules, each teaching one reading skill and applying it to the same chapter in each route's own text. You learn how the text marks the standing of an opinion, how the commentary defines, restricts and argues, what a gloss adds, and how to follow an issue into the school's larger works. No route mixes the schools into one ruling, and none is ranked above another. The course teaches reading and gives no ruling for anyone's case. You need your own Arabic edition: the course names the works but supplies neither their text nor links, and its passages are labelled course summaries or composed examples. It carries no degree or credit and confers no ijaza, licence or qualification to teach, judge or give fatwa.
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
@@ -675,7 +675,7 @@ In HAD301 you traced a report through its sources and drew its chains as a tree.
 
 #### MSP510: Codicology and bibliography: the book as an object and the text as a work
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires HER401, RES401, MSP410
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 48 written · requires HER401, RES401, MSP410
 
 *Describe a manuscript as a made object (paper, quires, ruling, ink, binding), trace its life through its notes, identify its text with the classical and modern bibliographical tools, and write a catalogue record that marks every doubt.*
 
@@ -683,7 +683,7 @@ HER401 showed you the parts of a codex and a basic catalogue entry, and MSP410 t
 
 #### MSP511: Digital editions and OCR: from the witnesses to a published text
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires HER401, RES402, MSP410
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 48 written · requires HER401, RES402, MSP410
 
 *Learn how a text is established from its witnesses, in the classical tradition and in modern textual criticism, then encode a transcription and apparatus in TEI, link it to images, and measure what automatic transcription really delivers.*
 
@@ -775,7 +775,7 @@ Scholarship advances by criticism: someone reads your work closely, says where i
 
 #### SYN501: Integrative classical text seminar
 
-core · 80 hours · 48 lessons, 32 written · requires ARB401, QUR401, HAD401
+core · 80 hours · 48 lessons, 48 written · requires ARB401, QUR401, HAD401
 
 *One classical passage read slowly with every instrument at once: language, interpretation and the criticism of sources.*
 
@@ -785,7 +785,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP512: Translation seminar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 0 written · requires ARB302, ASP410, ASP510, ASP511
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB302, ASP410, ASP510, ASP511
 
 *Translating classical Arabic across its genres, with lexica, a terms policy and notes, ending in an annotated bilingual portfolio.*
 
@@ -793,7 +793,7 @@ The track ends with the reader becoming a translator. ARB302 introduced translat
 
 #### CSP512: Comparative global history: comparing and connecting Muslim societies
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401, CSP410, CSP510, CSP511
+elective, specialization: History and civilization · 80 hours · 48 lessons, 16 written · requires HIS301, RES401, CSP410, CSP510, CSP511
 
 *The methods and the pitfalls of comparing regions and tracing connections between them, ending in a multi-source historical study of your own.*
 
@@ -833,7 +833,7 @@ This course closes the hadith track. It treats the transmission and criticism of
 
 #### MSP512: Preservation data and ethics: keeping manuscripts, their images and their rights
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires HER401, RES402, MSP410, MSP510, MSP511
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 20 written · requires HER401, RES402, MSP410, MSP510, MSP511
 
 *Learn how manuscripts are lost and kept, how digital files are preserved and described, how rights and provenance are audited, and complete the track with a rights-cleared transcription in which every doubt is annotated.*
 
@@ -849,7 +849,7 @@ This is the last course of the Qur'an and tafsir track, and it ends in the track
 
 #### SSP512: Architectural geometry and conservation: patterns, vaults and the care of buildings
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 12 written · requires ART301, SSP410, SSP510, SSP511
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires ART301, SSP410, SSP510, SSP511
 
 *Construct star patterns, muqarnas and arches from documented procedures, test the large claims made about them, learn how buildings are recorded and conserved, and complete the track with a reproducible experiment.*
 
