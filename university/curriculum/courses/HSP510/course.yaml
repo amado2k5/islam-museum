@@ -19,8 +19,8 @@ description:
   en: >-
     A chain says only "Sufyan" or "Hammad" or "a man", and two famous scholars bore each of those names. Two
     names look identical in unpointed script and are pronounced differently. One man appears under a name, a
-    teknonym and a nickname and is taken for three; two men of one name are taken for one. Before anything can be
-    said about a chain, each link must be a known person. Hadith scholars built a whole group of sciences for this,
+    teknonym and a nickname and is taken for three; two men of one name are taken for one. Anything said about a
+    particular person in a chain depends on knowing who he is, and where a link stays open that limit is stated. Hadith scholars built a whole group of sciences for this,
     and this course teaches them from their books. You learn the anatomy of a name and the reference shelf from
     al-Bukhari's Tarikh to al-Mizzi's Tahdhib al-Kamal. You then take the problems one at a time: the undetermined
     name, shared names, names alike in script, one person under several names, and the anonymous person. You learn
@@ -170,7 +170,7 @@ modules:
     practice_minutes: 60
     practice: { en: "Find and document the error in eight printed chains using parallel routes and the index; write a correction note for two of them in a fixed form; check five identifications given by a database against the reference works and record the result." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 75, title: { en: "Kinds of error in names", ar: "أنواع التصحيف والتحريف في الأسماء" }, objectives: ["Distinguish errors of dots, of letter shape and of hearing", "Name two classical works on the errors of transmitters", "Explain how one wrong particle can merge two narrators or split one"] }
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Kinds of error in names", ar: "أنواع التصحيف والتحريف في الأسماء" }, objectives: ["Distinguish errors of dots, of vowelling and of hearing", "Name two classical works on the errors of transmitters", "Explain how one wrong particle can merge two narrators or split one"] }
       - { n: 2, kind: workshop, minutes: 75, title: { en: "Catching an error", ar: "اكتشاف الخطأ" }, objectives: ["Compare a printed chain with its parallels in other collections", "Use al-Mizzi's index to confirm the expected route", "State the likely error and how it arose"] }
       - { n: 3, kind: lesson, minutes: 75, title: { en: "Editions, apparatus and the correction note", ar: "الطبعات وحواشيها وتوثيق التصويب" }, objectives: ["Read an editor's note on a disputed name", "Write a correction note that gives the reading found, the reading proposed and the evidence", "Explain why nothing is corrected silently"] }
       - { n: 4, kind: workshop, minutes: 75, title: { en: "Databases and identifiers, used critically", ar: "قواعد البيانات والمعرّفات واستعمالها النقدي" }, objectives: ["Name three kinds of error that databases of narrators commonly carry", "Check a database identification against two reference works", "Design a record for an identification with fields for evidence, source and confidence"] }
@@ -234,19 +234,19 @@ terms:
   - { term: al-sabiq wa-l-lahiq, ar: السابق واللاحق, gloss: { en: "Two students of one teacher whose deaths lie far apart." } }
   - { term: mudabbaj, ar: المدبَّج, gloss: { en: "Two peers who each transmit from the other." } }
   - { term: riwayat al-akabir 'an al-asaghir, ar: رواية الأكابر عن الأصاغر, gloss: { en: "Transmission by an elder from someone junior to him." } }
-  - { term: tashif, ar: التصحيف, gloss: { en: "A misreading caused by the dots or shape of letters." } }
-  - { term: tahrif, ar: التحريف, gloss: { en: "A corruption of a word in its letters or vowels." } }
+  - { term: tashif, ar: التصحيف, gloss: { en: "A misreading, used widely by earlier scholars; in Ibn Hajar's narrower usage, a change of dots that keeps the written form." } }
+  - { term: tahrif, ar: التحريف, gloss: { en: "A corruption of a word; in Ibn Hajar's narrower usage, a change of vowels that keeps the written form." } }
   - { term: dabt, ar: الضبط, gloss: { en: "Fixing the exact pronunciation of a name; elsewhere, a narrator's accuracy." } }
   - { term: saqt, ar: السقط, gloss: { en: "An omission of a word or a link in a copy." } }
   - { term: rumuz, ar: الرموز, gloss: { en: "The sigla that mark in which collections a narrator or a link occurs." } }
   - { term: tarjama, ar: الترجمة, gloss: { en: "A biographical entry on a narrator." } }
   - { term: mawla, ar: المولى, gloss: { en: "A client or freedman, whose attributive follows that of his patron." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on categories, works and rules and closes with practice on names from real chains, with feedback on each answer. Every module ends with a practice set, and the lab cases are checked step by step. Nothing is timed and everything can be repeated; later attempts draw different chains." }
+  formative: { en: "Every lesson opens with a short recall check on categories, works and rules and closes with practice on names from real chains, with feedback on each answer. Every module ends with a practice set, and the labs can be worked from fragments composed for the course and checked against keys given in the lessons. The 80 hours are estimates: 48 lessons of 75 minutes (60 hours), 12 module practice sets of 60 minutes (12 hours), the project (5 hours) and the final assessment (3 hours). Nothing is timed and everything can be repeated; a repeat shows the same items, and fresh chains for later attempts and automatic step-by-step lab checking are planned, not yet built." }
   authentic:
     title: { en: "A documented identification file for the narrators of three chains" }
     minutes: 300
-    brief: { en: "You are given three chains from collections outside the two Sahihs, chosen so that they contain between them an undetermined name, a shared name, a name alike in script to another, a teknonym and an anonymous person. For every narrator give: the full name with its pronunciation fixed from a reference work; the category of problem, if any; the candidates considered; the evidence used, in order of strength; a level of confidence (established, probable or unresolved); and the assessments of the narrator by at least two named scholars, quoted with work, volume and page. Note any likely error in the printed chain and document it. Write 300 words on what remains unresolved. Do not grade the narrators or the reports yourself, and do not say what follows for the standing of the reports beyond quoting what a named scholar has said." }
+    brief: { en: "You are given three chains from collections outside the two Sahihs, chosen so that they contain between them an undetermined name, a shared name, a name alike in script to another, a teknonym and an anonymous person. For every narrator give: the full name with its pronunciation fixed from a reference work; the category of problem, if any; the candidates considered; the evidence used, in order of strength; a level of confidence (established, probable or unresolved); and the assessments of the narrator by two named scholars where they can be located, quoted with work, volume and page (otherwise 'one located' or 'none located', with what you searched; for an unresolved link, each candidate's assessments under his own name). Note any likely error in the printed chain and document it. Write 300 words on what remains unresolved. Do not grade the narrators or the reports yourself, and do not say what follows for the standing of the reports beyond quoting what a named scholar has said." }
     rubric:
       - { criterion: "Correctness of identification", levels: ["Several narrators are misidentified", "Clear cases are right; ambiguous ones are guessed", "All narrators are identified or correctly left unresolved", "All are handled correctly and the hardest case is argued from several independent kinds of evidence"] }
       - { criterion: "Use of the reference works", levels: ["Relies on a database or a summary alone", "Reference works are cited but misread in places", "Entries are read correctly in Arabic and cited by volume and page", "Several works are compared and differences between them are noted"] }
@@ -254,7 +254,7 @@ assessment:
       - { criterion: "Attribution and restraint", levels: ["Narrators or reports are graded on the writer's own authority", "Assessments are quoted loosely or at second hand", "Every assessment is quoted from a named scholar with a reference", "Assessments are quoted exactly, disagreements among scholars are shown, and no consequence is drawn beyond what they state"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of categories, works and rules; reading of unseen entries from the Taqrib and Tahdhib al-Kamal with their sigla; and the identification of the narrators of one unseen chain with evidence and levels of confidence, using the references supplied. It is not timed and can be retaken after review, with different chains." }
+    description: { en: "A cumulative assessment in three parts: recall of categories, works and rules; reading of unseen entries from the Taqrib and Tahdhib al-Kamal with their sigla; and the identification of the narrators of one unseen chain with evidence and levels of confidence, using the references supplied. It is planned to be untimed and retakable after review with different chains; no item bank has been written yet, so it is not offered as a test." }
     blueprint:
       - { outcome: HSP510.O1, weight: 25, demand: analyze }
       - { outcome: HSP510.O2, weight: 10, demand: remember }
@@ -271,7 +271,14 @@ scope_notes:
     scholar with its source, and where the critics differ the difference is reported. The course does not grade
     any report and draws no conclusion about the standing of a report from an identification beyond quoting what
     scholars have said. Identifications are given with a stated level of confidence, and unresolved cases are left
-    unresolved. Corrections to printed texts are documented, never made silently.
+    unresolved. Corrections to printed texts are documented, never made silently. Where a lesson says a chain,
+    database record or example is composed or made up, it is an exercise of the course and not a report from any
+    collection. The course's tables taken from Ibn Hajar's books were read in online transcriptions and should be
+    checked against a printed edition. Direction: a student narrates from a teacher; where a diagram lists a chain
+    from the Prophet downward, each name is the teacher of the name after it. A learner without access to the
+    printed reference works can work the composed fragments and keys, but the real-chain tasks need those books or
+    faithful digital copies of them. Where a lesson mentions a lab tool, the worksheet and keys in the
+    lesson are the fallback; this course makes no claim that the tools have been tested. This course does not qualify anyone as a hadith scholar.
 review:
   status: draft
   authored_by: "AI draft (Claude), 2026-12-09"
