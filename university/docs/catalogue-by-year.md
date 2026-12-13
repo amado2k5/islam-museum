@@ -833,7 +833,7 @@ This course closes the hadith track. It treats the transmission and criticism of
 
 #### MSP512: Preservation data and ethics: keeping manuscripts, their images and their rights
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 24 written · requires HER401, RES402, MSP410, MSP510, MSP511
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 28 written · requires HER401, RES402, MSP410, MSP510, MSP511
 
 *Learn how manuscripts are lost and kept, how digital files are preserved and described, how rights and provenance are audited, and complete the track with a rights-cleared transcription in which every doubt is annotated.*
 
