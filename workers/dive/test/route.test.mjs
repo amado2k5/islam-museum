@@ -109,7 +109,7 @@ test("production and UAT name different Workers, hosts and buckets, and neither 
   // Both environments keep the same binding and variable, so the same code runs in each; no music origin exists.
   for (const name of ["DIVE_BUCKET", "ROBOTS"]) assert.equal(text.split(name).length - 1 >= 2, true, name);
   assert.ok(!text.includes("MUSIC_ORIGIN"));
-  assert.match(text, /^\[vars\]\nROBOTS = "disallow"|^\[vars\]\n(#.*\n)+ROBOTS = "disallow"/m);
+  assert.match(text, /^\[vars\]\nROBOTS = "allow"|^\[vars\]\n(#.*\n)+ROBOTS = "allow"/m);
 });
 
 test("media has its own place under dive/, outside every release", () => {
@@ -137,4 +137,13 @@ test("a span of bytes is read strictly", () => {
   assert.deepEqual(parseRange("bytes=0-99999", 1000), { offset: 0, length: 1000 });
   for (const bad of ["bytes=1000-", "bytes=500-100", "bytes=-0"]) assert.equal(parseRange(bad, 1000), "invalid", bad);
   for (const ignored of [null, undefined, "", "bytes=-", "bytes=a-b", "items=0-5", "bytes=0-5,10-15"]) assert.equal(parseRange(ignored, 1000), null, String(ignored));
+});
+
+test("host crawler files + IndexNow key serve only when robots allowed", async () => {
+  const { hostFile, INDEXNOW_KEY } = await import("../src/route.js");
+  assert.equal(hostFile("/robots.txt", { ROBOTS: "disallow" }), null);
+  assert.match(hostFile("/robots.txt", { ROBOTS: "allow" }).body, /Allow: \//);
+  assert.match(hostFile("/sitemap.xml", { ROBOTS: "allow" }).body, /<urlset/);
+  assert.match(hostFile("/llms.txt", { ROBOTS: "allow" }).body, /Crawlers/);
+  assert.equal(hostFile(`/${INDEXNOW_KEY}.txt`, { ROBOTS: "allow" }).body.trim(), INDEXNOW_KEY);
 });

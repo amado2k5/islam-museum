@@ -1,10 +1,20 @@
 ---
-id: concept/muraqaba
-lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+id: "concept/muraqaba"
+lang: "en"
+source_lang: "ar"
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Claude (claude-sonnet-5-5), draft translation of the sections written or corrected on 13 December 2026"]
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-4", "source": "content/ar/concept/muraqaba.md"}
 ---
 ## Summary
+In the language, muraqaba is guarding and observing; watchfulness before God is fearing and revering Him in what one does, and the technical sense does not depart from the linguistic one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14106}
+
+## Its standing
+The Kuwaiti fiqh encyclopaedia says that every accountable person is to be mindful of God in what he does and leaves, since he will be called to account for it, and it quotes Ibn Ata that the best act of obedience is watching for God at all times. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14106} It quotes al-Zabidi that the Prophet's words in Gabriel's hadith, "if you do not see Him, He sees you", point to this state: the servant's knowledge that his Lord sees him, and keeping that knowledge alive. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14106} {cite:sahih-al-bukhari 50}
+
+## Proof texts
+The Qur'an says that God is watcher over people in [[passage/quran-4-1|Qur'an 4:1]], and that every word is recorded by a ready watcher in [[passage/quran-50-18|Qur'an 50:18]]. {cite:tanzil-quran} In the hadith of Ibn Abbas the Prophet told him: "Be mindful of God and He will protect you; be mindful of God and you will find Him before you." {cite:jami-al-tirmidhi 2516}
+
+## In Omar Abdelkafy's lessons
 In the Sheikh's account, watchfulness means that the heart watches over its owner: whoever does not have a watchful heart gains nothing from being watched by others. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:00}
 
 ## The watchful heart

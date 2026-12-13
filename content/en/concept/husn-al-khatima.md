@@ -1,9 +1,19 @@
 ---
-id: concept/husn-al-khatima
-lang: en
-source_lang: ar
-translators: ["Claude Sonnet, draft translation"]
+id: "concept/husn-al-khatima"
+lang: "en"
+source_lang: "ar"
+translators: ["Claude Sonnet, draft translation", "Claude (claude-sonnet-5-5), draft translation of the sections written or corrected on 13 December 2026"]
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-4", "source": "content/ar/concept/husn-al-khatima.md"}
 ---
+## Summary
+A good ending is that a person's life closes on a righteous deed. In the hadith of Anas, when God wills good for a servant He puts him to use, explained as guiding him to a righteous deed before death. {cite:jami-al-tirmidhi 2142}
+
+## Deeds are judged by their endings
+In the hadith of Sahl ibn Sa'd, a servant may do the deeds of the people of the Fire while being of the people of Paradise, and the reverse, "and deeds are judged by their endings." {cite:sahih-al-bukhari 6607} The hadith of Ibn Mas'ud is to the same effect. {cite:sahih-muslim 2643} In the hadith of Jabir every servant is raised upon what he died on. {cite:sahih-muslim 2878}
+
+## At the time of death
+The Qur'an tells the believers not to die except as those who have submitted to God in [[passage/quran-3-102|Qur'an 3:102]]. {cite:tanzil-quran} In the hadith of Mu'adh, whoever's last words are "there is no god but God" enters Paradise. {cite:sunan-abi-dawud 3116} In the hadith of Jabir, the Prophet said three days before his death: "Let none of you die except while thinking well of God." {cite:sahih-muslim 2877} The Kuwaiti fiqh encyclopaedia says that thinking well of God is stressed especially at times of calamity and at death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4653} See [[concept/husn-al-zann-billah|good opinion of God]].
+
 ## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 9)
 
 The Sheikh tells of a famous female singer who lay dying for months, asked for a drum to be brought and beaten to her rhythm, and whose soul departed to the beat of the drum (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:00}. He mentions that Abu Hamid al-Ghazali devoted a chapter to good endings and bad endings {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:30}. He recounts a man who worked in auctions and who, while dying, kept repeating the calls of the auction, asking who would bid higher, each time he was told to say the declaration of oneness (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:22:30}.

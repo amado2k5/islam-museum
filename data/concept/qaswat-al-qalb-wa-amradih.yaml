@@ -8,7 +8,7 @@ label:
   es: "La dureza del corazón y sus dolencias"
   fr: "L'endurcissement du cœur et ses maux"
   tr: "Kalbin sertliği ve hastalıkları"
-  id: "Kekerasan jantung dan penyakitnya"
+  id: "Kerasnya hati dan penyakitnya"
 summary:
   ar: "يقول الشيخ عمر عبد الكافي إنه لا عقوبة للعبد أعظم من قسوة القلب والبعد عن الله. ويذكر أن الإفراط في الأكل والنوم والكلام والمخالطة يضر بالقلب، وأن القلب يحيا بالذكر ويُسقى بالتفكر."
   en: "Sheikh Omar Abdelkafy says that no punishment is greater for a servant than hardness of heart and distance from God. He names excess food, sleep, talk and mixing with people as harms to the heart, and says that the heart is revived by remembrance and watered by reflection."
@@ -20,6 +20,6 @@ summary:
 wings: [ideas]
 themes: [ethics-and-character]
 regions: [global]
-sources: [source/assabile-omar-abdelkafy, source/tafsir-tabari-shakir-v01]
-provenance: { layer: copyrighted-reference, source: "Assabile, sharh-ketab-al-fawaed (transcripts pass5-qwen; engine Qwen3-ASR, oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2)", generated_by: "Claude Code (claude-haiku-5-5)", model: claude-haiku-5-5, run: omar-abdelkafy-sharh-ketab-1 }
-status: { review: published, generated_by: "Claude Code (claude-haiku-5-5); run omar-abdelkafy-sharh-ketab-1; needs_source annotations in prose" }
+sources: [source/assabile-omar-abdelkafy, source/tafsir-tabari-shakir-v01, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/sahih-al-bukhari, source/jami-al-tirmidhi, source/sunan-ibn-majah, source/tanzil-quran, source/aboutislam-harden-tabassum]
+provenance: { layer: copyrighted-reference, source: "Assabile, sharh-ketab-al-fawaed (transcripts pass5-qwen; engine Qwen3-ASR, oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2); enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-7): Qur'an passages, hadith, an attributed AboutIslam note", generated_by: "Claude Code (claude-haiku-5-5)", model: claude-haiku-5-5, run: omar-abdelkafy-sharh-ketab-1 }
+status: { review: published, completeness: 2, generated_by: "Claude Code (claude-sonnet-5-5); run web-aboutislam-topics-7" }

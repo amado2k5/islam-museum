@@ -16,7 +16,7 @@ summary:
   ur: "شہادت اس بات کی گواہی ہے کہ اللہ کے سوا کوئی معبود نہیں اور محمد اللہ کے رسول ہیں۔ یہ ستونوں میں سے پہلا ستون ہے اور اس سے آدمی اسلام میں داخل ہوتا ہے۔"
   tr: "Allah'tan başka bir ilah olmadığına ve Muhammed'in Allah'ın Elçisi olduğuna dair tanıklık, bir kişinin İslam'a girdiği ilk sütundur."
   id: "Kesaksian bahwa tidak ada tuhan selain Allah dan bahwa Muhammad adalah Rasulullah, adalah pilar pertama yang melalui mana seseorang memasuki Islam."
-wings: []
+wings: [ideas]
 question:
   ar: ما الشهادة في الإسلام؟
 short_answer:
@@ -34,13 +34,15 @@ audience:
 - newcomer
 sensitivity: none
 status:
-  review: draft
+  review: published
   completeness: 1
   generated_by: Claude (maintainer session)
 sources:
 - source/sahih-al-bukhari
 - source/tanzil-quran
+- source/binbaz-fatwa-1263
 provenance:
+  converts_section: "Section on becoming Muslim added in Arabic and English by Claude (claude-sonnet-5-5), lane web-sources, 13 December 2026, run web-becoming-muslim-1; AI draft"
   layer: own-research
   source: صحيح البخاري 8؛ مداخل الموسوعة المرتبطة
   generated_by: Claude (maintainer session)

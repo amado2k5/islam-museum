@@ -25,6 +25,11 @@ export function resolve(pathname) {
     return { type: "r2", key: pathname.endsWith("/") ? pathname.slice(1) + "index.html" : pathname.slice(1) };
   }
   if (!isLangPath(pathname)) return { type: "assets" };
+  // Legacy year URLs (/en/time-browser/-1000/) from the retired year route:
+  // search engines still crawl thousands of them (GSC 404 report, Dec 2026).
+  // Send them to the Timeline Explorer front page in the same language.
+  const legacyYear = pathname.match(/^\/(ar|en|ur|fr|es|tr|id)\/time-browser\/-?\d{1,4}\/?$/);
+  if (legacyYear) return { type: "redirect", location: `/${legacyYear[1]}/time-browser/` };
   if (pathname === "/ar" || pathname === "/en" || pathname === "/ur" || pathname === "/fr" || pathname === "/es" || pathname === "/tr" || pathname === "/id") {
     return { type: "redirect", location: `${pathname}/` };
   }
@@ -185,9 +190,9 @@ export function rewriteBodyHosts(text, rewrites) {
   return out;
 }
 
-// A non-production environment must never be indexed: ROBOTS="disallow" in the wrangler
-// environment makes the Worker answer /robots.txt with a blanket Disallow and add an
-// X-Robots-Tag to every response. Production leaves ROBOTS unset and serves the site's own robots.txt.
+// Crawlers are allowed on every host (founder, 13 December 2026): production and UAT set
+// ROBOTS="allow". Only an explicit ROBOTS="disallow" would make the Worker answer /robots.txt
+// with a blanket Disallow and add an X-Robots-Tag to every response; no environment sets it.
 export const ROBOTS_DISALLOW_TEXT = "User-agent: *\nDisallow: /\n";
 export const ROBOTS_NOINDEX_TAG = "noindex, nofollow";
 export const robotsDisallowed = (env) => String(env?.ROBOTS ?? "").toLowerCase() === "disallow";

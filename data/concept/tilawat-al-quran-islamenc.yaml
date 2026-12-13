@@ -4,17 +4,28 @@ kind: ethical
 label:
   ar: "تلاوة القرآن"
   en: "Reciting the Qur'an"
+  ur: "تلاوتِ قرآن"
+  fr: "La récitation du Coran"
+  es: "La recitación del Corán"
+  tr: "Kur’an tilaveti"
+  id: "Tilawah Al-Qur’an"
 summary:
   ar: "تذكر البطاقة أن الله جعل آية نبينا كتابًا يتلى إلى يوم القيامة وأن من آمن به وفق ومن عمل به فاز. {cite:islamenc 114/22426}"
+  en: "The card states that God made the sign given to our Prophet a book to be recited until the Day of Resurrection, and that whoever believes in it is guided aright and whoever acts upon it succeeds. {cite:islamenc 114/22426}"
+  ur: "کارڈ کے مطابق اللہ نے ہمارے نبی کی نشانی کو ایک ایسی کتاب بنایا جس کی قیامت تک تلاوت کی جائے گی، جو اس پر ایمان لایا اسے توفیق ملی اور جس نے اس پر عمل کیا وہ کامیاب ہوا۔ {cite:islamenc 114/22426}"
+  fr: "La fiche indique que Dieu a fait du signe donné à notre Prophète un livre récité jusqu’au Jour de la Résurrection, et que celui qui y croit est bien guidé et celui qui le met en pratique réussit. {cite:islamenc 114/22426}"
+  es: "La ficha indica que Dios hizo del signo dado a nuestro Profeta un libro que se recita hasta el Día de la Resurrección, y que quien cree en él va bien encaminado y quien obra según él triunfa. {cite:islamenc 114/22426}"
+  tr: "Karta göre Allah, Peygamberimize verilen mucizeyi kıyamet gününe kadar okunacak bir kitap kılmıştır; ona iman eden muvaffak olur, onunla amel eden kurtuluşa erer. {cite:islamenc 114/22426}"
+  id: "Kartu ini menyatakan bahwa Allah menjadikan mukjizat Nabi kita sebuah kitab yang dibaca hingga hari Kiamat; siapa yang mengimaninya mendapat taufik dan siapa yang mengamalkannya beruntung. {cite:islamenc 114/22426}"
 wings: [ideas]
 themes: [worship-and-the-pillars]
 periods: [period/prophetic-era]
 regions: [global]
-sources: [source/islamenc]
-status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+sources: [source/islamenc, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/sahih-al-bukhari, source/sahih-muslim, source/jami-al-tirmidhi, source/sunan-abi-dawud, source/tanzil-quran, source/aboutislam-tilawa-murad]
+status: { review: published, completeness: 2, generated_by: "Claude Code (claude-sonnet-5-5); run web-aboutislam-topics-6" }
 provenance:
   generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
   model: claude-sonnet-5-5
   run: islamenc-114
   layer: own-research
-  source: "islamenc.com card 114/22426 read from the saved page on 3 December 2026; restated in the museum's own words; Arabic only, other languages to follow in the bulk translation stage"
+  source: "islamenc.com card 114/22426 read from the saved page on 3 December 2026; restated in the museum's own words; Arabic first; labels and summaries given in seven languages on 13 December 2026; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-6): meaning from the fiqh encyclopaedia, hadith, an attributed AboutIslam note"
