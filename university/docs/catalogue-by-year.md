@@ -535,7 +535,7 @@ elective, specialization: Theology and intellectual history · 80 hours · 48 le
 
 *The short texts in which each tradition stated its creed, read in Arabic with their commentaries and compared clause by clause without ranking.*
 
-For a thousand years Muslims have learned their creed from short texts made to be memorised and explained: a page of prose, a poem of a hundred lines, a commentary, a gloss. THE101 and THE201 read four of them. This course reads the genre across its whole range. You begin with the earliest statements attributed to Abu Hanifa and Ahmad b. Hanbal and the traditionist creeds of the third and fourth centuries, and see one text, the creed of al-Tahawi, read by three commentators of different outlook. You then read the teaching texts of each Sunni tradition in turn: for the Ash'aris, al-Ash'ari, al-Ghazali, the series of al-Sanusi, the Jawhara and the Kharida; for the Maturidis, Bad' al-amali and al-Sabuni; for the Atharis, Ibn Qudama, Ibn Taymiyya and al-Saffarini. You compare how they word the same articles, using the lists of differences that classical scholars themselves drew up, and you read Mu'tazili, Twelver, Zaydi and Ibadi creeds in their own words. The course also teaches how questions of attribution and edition are argued. Every position is stated as its holders would state it, and none is ranked.
+For a thousand years Muslims have learned their creed from short texts made to be memorised and explained: a page of prose, a poem of a hundred lines, a commentary, a gloss. THE101 and THE201 read four of them. This course reads the genre across its whole range. You begin with the earliest statements attributed to Abu Hanifa and Ahmad b. Hanbal and the traditionist creeds of the third and fourth centuries, and see one text, the creed of al-Tahawi, read closely in two commentaries of different outlook, with a third named for context. You then read the teaching texts of each Sunni tradition in turn: for the Ash'aris, al-Ash'ari, al-Ghazali, the series of al-Sanusi, the Jawhara and the Kharida; for the Maturidis, Bad' al-amali and al-Sabuni; for the Atharis, Ibn Qudama, Ibn Taymiyya and al-Saffarini. You compare how they word the same articles, using the lists of differences that classical scholars themselves drew up, and you read Mu'tazili, Twelver, Zaydi and Ibadi creeds in their own words. The course also teaches how questions of attribution and edition are argued. Every position is stated as its holders would state it, and none is ranked.
 
 ## Year 5
 
@@ -801,7 +801,7 @@ This is the last course of the History and civilization track and it carries the
 
 #### DSP512: Open educational software: building, releasing and evaluating a learning resource
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 0 written · requires EDU401, RES402, DSP410, DSP510, DSP511
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 4 written · requires EDU401, RES402, DSP410, DSP510, DSP511
 
 *Build and release a small open learning resource with sound licences, correct Arabic on the screen, tested accessibility, a build that others can repeat, and an honest evaluation that claims no benefit it has not measured.*
 
