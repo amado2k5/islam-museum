@@ -1,0 +1,1261 @@
+{
+ "course": "ASP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 462,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T19:08:13Z",
+  "chat_ended": "2026-12-12T19:24:56Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (74 findings): ChatGPT extracted the whole 462-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (59 findings, ids ASP510-R2-*): a deeper pass at our request over the remaining lessons, which ChatGPT describes as deeper but still selective. Model not shown in the interface. Two findings were rejected because the stored Arabic is already correct and the reported vowels are PDF extraction artifacts. Reviewer-supplied page and attribution facts were used only where Claude confirmed them by opening a source (Shamela, OpenITI text of the Talkhis, library pages); unverified facts were not added and the claims were softened instead.",
+  "review_file": "reviews/ASP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ASP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 41,
+   "medium": 91,
+   "low": 1
+  },
+  "total": 133,
+  "by_decision": {
+   "fixed": 131,
+   "rejected": 2,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ASP510-001",
+   "severity": "medium",
+   "location": "Specification pp. 3–21; all modules",
+   "summary": "Source retrieval is not self-contained.",
+   "decision": "fixed",
+   "reason": "Partial: course.yaml scope_notes now say which readings a learner without a library can use (r4, r7 to r10, r12, r13) and that library editions are cited by edition and chapter; individual free links and page anchors for every passage are not supplied because they could not be verified.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-002",
+   "severity": "medium",
+   "location": "Specification pp. 19–20; 12.4",
+   "summary": "Assessment cannot be independently calibrated.",
+   "decision": "fixed",
+   "reason": "Partial: final.description now states that the final is a plan whose items and keys are not yet published, and the authentic brief accepts defensible alternative readings with evidence; benchmark scripts and point allocations remain to be written.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-003",
+   "severity": "low",
+   "location": "Specification pp. 3–5, 19–20",
+   "summary": "Workload has no slack.",
+   "decision": "fixed",
+   "reason": "assessment.formative now breaks down the 80 hours (48 x 75 min, 12 x 60 min, 300 and 180 min), says checking and retries are included, and notes extra time for edition retrieval.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-004",
+   "severity": "medium",
+   "location": "Specification pp. 17–19; 2.3, 5.3, 12.4",
+   "summary": "Incomplete definition of balagha.",
+   "decision": "fixed",
+   "reason": "The glossary now defines balagha of speech as conformity to muqtada al-hal together with fasaha, with the speaker sense, and treats majaz as an umbrella separating lexical majaz from majaz 'aqli.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-005",
+   "severity": "high",
+   "location": "1.1 pp. 24, 28–29",
+   "summary": "Fifth means of signification misnamed.",
+   "decision": "fixed",
+   "reason": "The fifth means is now nasba (spelt with sad; some editions vocalise nusba), distinguished from nisba 'relation', in the text, the card and the summary.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-006",
+   "severity": "medium",
+   "location": "1.1 pp. 25–28",
+   "summary": "Bishr reading is not supplied.",
+   "decision": "fixed",
+   "reason": "Partial: the timing point is now marked as the course's grouping of Bishr's advice and the model answers as summaries of the summary; no excerpt of Bishr is quoted because the edition text could not be verified.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-007",
+   "severity": "medium",
+   "location": "1.2 pp. 31–37",
+   "summary": "Invented the label conflicts with own history.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson no longer says Ibn al-Mu'tazz invented or named the label badi'; it says the word was in use and he collected and named the figures in a dedicated book. The 274 AH date was not added because it could not be verified.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-008",
+   "severity": "medium",
+   "location": "1.2 pp. 33–37",
+   "summary": "Speculative distinction between lists.",
+   "decision": "fixed",
+   "reason": "The claim that his separate list was uncontested is softened to an interpretation throughout (text, c2 explain, q7 model, mistakes and card).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-009",
+   "severity": "medium",
+   "location": "1.3 pp. 40–45",
+   "summary": "Unreproducible counts of figures.",
+   "decision": "fixed",
+   "reason": "Partial: the rubric no longer requires approximate counts of figures; a verified table of counted headings by edition is not supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-010",
+   "severity": "medium",
+   "location": "1.3 pp. 42–43",
+   "summary": "Worked comparison fails to complete its own row.",
+   "decision": "fixed",
+   "reason": "The tajnis row now marks the Qudama and al-'Askari cells as not yet checked and limits the conclusion to what was checked.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-011",
+   "severity": "medium",
+   "location": "1.4 pp. 47–53",
+   "summary": "Unnamed modern readings.",
+   "decision": "fixed",
+   "reason": "Partial: the modern reading is labelled as the course's summary with no modern author named, and al-Jurjani is described as making a general critique of the wording/meaning split, not a located reply to the remark.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-012",
+   "severity": "medium",
+   "location": "1.4 pp. 49–53; 3.4, 10.2",
+   "summary": "Evaluation prohibited rather than scaffolded.",
+   "decision": "fixed",
+   "reason": "Lessons 1.4 and 3.4 now allow a provisional, evidence-based evaluation marked as the writer's own, in the method, rubrics, explains and summary.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-013",
+   "severity": "high",
+   "location": "2.1 pp. 55, 59–63",
+   "summary": "Sunni account not presented first.",
+   "decision": "fixed",
+   "reason": "Lesson 2.1 now opens with a section 'The Sunni frame first' and orders the treatises al-Khattabi, al-Baqillani, al-Rummani, then sarfa.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-014",
+   "severity": "high",
+   "location": "2.1 p. 55",
+   "summary": "Al-Rummani's seven aspects reduced to six.",
+   "decision": "fixed",
+   "reason": "Al-Rummani's seven aspects are now given in Arabic, distinguished from his ten parts of balagha; verified on quranpedia.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-015",
+   "severity": "high",
+   "location": "2.1 p. 55; 11.2, 12.4; specification r3",
+   "summary": "Al-Rummani death date requires correction.",
+   "decision": "fixed",
+   "reason": "Partial: the course keeps d. 384/994, the date the reference works give, and lesson 2.1 and the 12.4 timeline now note that the title page of one printing of al-Nukat gives 296 to 386 AH (verified on quranpedia); the reviewer's 386/996 is reported as a variant, not adopted, and the r3 and 11.2 cites keep 384.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-016",
+   "severity": "high",
+   "location": "2.1 pp. 55–56",
+   "summary": "Challenge verses paraphrased in museum voice.",
+   "decision": "fixed",
+   "reason": "The challenge verses are given as references only, with no description of their content.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-017",
+   "severity": "medium",
+   "location": "2.1 pp. 59–63",
+   "summary": "Origin of eloquence definitions overstated.",
+   "decision": "fixed",
+   "reason": "The q7 model and text now say the treatises developed definitions building on al-Jahiz, not that they gave the earliest definitions.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-018",
+   "severity": "high",
+   "location": "2.2 pp. 65–72",
+   "summary": "Ibn Sinan's actual eight conditions are not taught.",
+   "decision": "fixed",
+   "reason": "Partial: Ibn Sinan's eight conditions are now listed; seven were verified on qaf.ai and the eighth (the diminutive) is given 'as usually reported'; the handbook table is marked as the handbooks' grouping.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-019",
+   "severity": "high",
+   "location": "2.2 pp. 64–72; 11.2 pp. 399–400",
+   "summary": "Ibn Sinan's doctrinal context omitted.",
+   "decision": "fixed",
+   "reason": "Partial: Ibn Sinan of Aleppo and his own sarfa view are now described (verified on qaf.ai); no doctrinal school label is assigned because none could be verified.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-020",
+   "severity": "high",
+   "location": "2.2–2.4 pp. 66, 74–79, 82–88",
+   "summary": "Al-Qazwini's rejected fourth fault represented as adopted.",
+   "decision": "fixed",
+   "reason": "The fourth word fault is now reported as a proposal of others that al-Qazwini questions, in the text, worked steps, model, mistakes, summary and card.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-021",
+   "severity": "high",
+   "location": "2.3 pp. 75, 77–80",
+   "summary": "Repetition and successive genitives falsely made absolute faults.",
+   "decision": "fixed",
+   "reason": "Repetition and successive genitives are now reported as others' proposed faults that al-Qazwini questions, not absolute faults.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-022",
+   "severity": "medium",
+   "location": "2.2 p. 66; 2.4 pp. 82, 85–89",
+   "summary": "Arabic examples have inaccurate transliteration and sense.",
+   "decision": "fixed",
+   "reason": "Partial: qurba is now explained as a locative and the fronted predicate of laysa, the full line of the graves is given, and al-jirishsha is corrected; the romanisation hu'khu' is kept because it already renders all the letters of the Arabic.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-023",
+   "severity": "high",
+   "location": "2.4 p. 84 c3",
+   "summary": "Pronoun before its referent not automatically faulty.",
+   "decision": "fixed",
+   "reason": "The two conditions are explained and the c3 item now specifies 'later in wording and rank' with ضَرَبَ غُلَامُهُ زَيْدًا against ضَرَبَ زَيْدًا غُلَامُهُ; the key is unchanged.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-024",
+   "severity": "medium",
+   "location": "2.4 pp. 82–88",
+   "summary": "Fault-identification workshop supplies labels rather than independent evidence.",
+   "decision": "fixed",
+   "reason": "Partial: the workshop now adds a 'to test yourself' note on further cited lines, described only; ten unlabelled verified examples with full lines are not supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-025",
+   "severity": "medium",
+   "location": "3.1 pp. 91, 94–97",
+   "summary": "Comparison does not hold the word form constant.",
+   "decision": "fixed",
+   "reason": "Lesson 3.1 now says the lexical word is the same but the definite and indefinite forms differ (الليلُ against ليلٌ), and worked step 5 is revised.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-026",
+   "severity": "medium",
+   "location": "3.2 pp. 99–105",
+   "summary": "Joining and separation oversimplified.",
+   "decision": "fixed",
+   "reason": "The separation row now covers complete union, explanation and an answer to an implied question, not only complete break.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-027",
+   "severity": "medium",
+   "location": "3.2 pp. 98–106",
+   "summary": "Predicate and temporal meaning too categorical.",
+   "decision": "fixed",
+   "reason": "A caveat now distinguishes al-Jurjani's abstract contrast from tense and aspect, with habitual and future readings, and step 5 says 'in the context assumed here'.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-028",
+   "severity": "high",
+   "location": "3.3 pp. 107–114",
+   "summary": "Question answer test misstates Arabic interrogatives.",
+   "decision": "fixed",
+   "reason": "The answer test now says yes/no answers are possible for all three questions and contrasts tasawwur with أم.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-029",
+   "severity": "high",
+   "location": "3.3 pp. 111–113",
+   "summary": "Wrong i'rab for the independent pronoun.",
+   "decision": "fixed",
+   "reason": "Worked step 2 now parses أنت as mubtada' with the verbal clause as khabar and the attached -ta as agent, contrasting أزيدًا ضربتَ.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-030",
+   "severity": "medium",
+   "location": "3.3 p. 112 q3",
+   "summary": "Possible incorrect nominative display of the five nouns.",
+   "decision": "rejected",
+   "reason": "The stored text already reads أخوك with the correct nominative; the reported fatha is a PDF extraction artifact. The q3 item was nevertheless fully vowelled as أَسَافَرَ أَخُوكَ.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-031",
+   "severity": "high",
+   "location": "3.3 pp. 108–109",
+   "summary": "Unnamed Qur'anic rhetorical attribution.",
+   "decision": "fixed",
+   "reason": "21:62 is now attributed to al-Jurjani's chapter in the Dala'il, by reference, and the passage paraphrase revised.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-032",
+   "severity": "medium",
+   "location": "3.4 pp. 115–123",
+   "summary": "Modern comparison lacks direct evidence.",
+   "decision": "fixed",
+   "reason": "Partial: a careful note says no excerpts or pages are given and the comparison is limited to research questions; chapter locators for the modern works are not supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-033",
+   "severity": "high",
+   "location": "4.1 p. 128; 4.2 p. 135; 4.3 p. 145",
+   "summary": "Qur'anic examples attributed to collective tradition.",
+   "decision": "fixed",
+   "reason": "In 4.1 the 27:22 reference is removed, in 4.2 the 62:5 item is replaced with a constructed analogy, and in 4.3 2:16 is removed.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-034",
+   "severity": "medium",
+   "location": "4.3 pp. 143–145",
+   "summary": "Lexical versus predicative diagnostic is internally incoherent.",
+   "decision": "fixed",
+   "reason": "Lesson 4.3 now uses a sense test (do the words keep their senses while the attribution is figurative?) instead of word counting, with the al-Qazwini and al-Sakkaki note.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-035",
+   "severity": "medium",
+   "location": "4.4 pp. 151–154",
+   "summary": "Modern theory stated as al-Jurjani's without evidence.",
+   "decision": "fixed",
+   "reason": "The make-believe account is marked as the course's modern analogy, distinct from al-Jurjani's technical takhyil, with no moral or legal judgment.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-036",
+   "severity": "medium",
+   "location": "5.1 pp. 160–163; specification module 5",
+   "summary": "Sunni-first framing needs explicit orientation.",
+   "decision": "fixed",
+   "reason": "Partial: lesson 5.1 now opens with 'The Sunni frame first' (al-Jurjani, al-Razi's Mafatih al-ghayb, Ibn al-Munayyir); no located method passage is quoted.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-037",
+   "severity": "medium",
+   "location": "5.2 pp. 170–176; 5.3",
+   "summary": "Definitions assigned to Arabic reading are only paraphrased.",
+   "decision": "fixed",
+   "reason": "Partial: al-Sakkaki's explanation is added in Arabic (verified on rafed.net, Miftah p. 247) and al-Qazwini's differing definition noted; full side-by-side definitions from one edition are not supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-038",
+   "severity": "high",
+   "location": "5.4 pp. 187–195",
+   "summary": "Commentary-layer workshop lacks a real page.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson states it cannot supply a real transcribed commentary page, corrects the same-author comparison, and assigns the model gloss by layout.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-039",
+   "severity": "high",
+   "location": "6.1 p. 200",
+   "summary": "Unattributed Qur'anic example.",
+   "decision": "fixed",
+   "reason": "11:37 is attributed to al-Qazwini's Talkhis by reference only (verified in the OpenITI Talkhis text), and a constructed analogue إِنَّهُ لَا يَرُدُّ دَيْنًا is used.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-040",
+   "severity": "high",
+   "location": "6.2 pp. 207–210",
+   "summary": "Al-Sakkaki's treatment of figurative attribution oversimplified.",
+   "decision": "fixed",
+   "reason": "Lesson 6.2 now says al-Sakkaki likens the figurative subject to the real agent with the attribution as indicator, and notes real versus imagined indicator.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-041",
+   "severity": "high",
+   "location": "6.3 p. 219",
+   "summary": "Iltifat attributed to unnamed handbooks.",
+   "decision": "fixed",
+   "reason": "Imru' al-Qays's 'you' is read as the poet himself, 1:2-5 is attributed to the Talkhis with al-Zamakhshari's Kashshaf mentioned, by reference only.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-042",
+   "severity": "high",
+   "location": "6.4 pp. 227–229",
+   "summary": "Several verse examples fail strict reference-only and attribution rules.",
+   "decision": "fixed",
+   "reason": "18:18 is attributed to al-Jurjani with no content, 10:25 removed, 1:5 attributed to the Talkhis, and the unnamed conditional generalised.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-043",
+   "severity": "medium",
+   "location": "7.2 pp. 246–247",
+   "summary": "Innama contrast turned into inflexible choice.",
+   "decision": "fixed",
+   "reason": "The 'false note' claim is softened to the ordinary case with a departure caveat, and the c1 option why says 'ordinarily'.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-044",
+   "severity": "medium",
+   "location": "7.3 pp. 253–262; 7.4 pp. 263–271",
+   "summary": "Contextual reading of performatives under-assessed.",
+   "decision": "fixed",
+   "reason": "Partial: the 7.4 scoring note now accepts supported alternative readings; minimally contextualised items with revealed readings are not added.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-045",
+   "severity": "medium",
+   "location": "8.1 pp. 273–281",
+   "summary": "Definition of wasl too general.",
+   "decision": "fixed",
+   "reason": "Lesson 8.1 now gives the technical definition الوصل عطف بعض الجمل على بعض بالواو and separates fa, thumma and shared grammatical function from the chapter.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-046",
+   "severity": "high",
+   "location": "8.2 p. 285",
+   "summary": "Unattributed analysis of 2:2.",
+   "decision": "fixed",
+   "reason": "2:2 is now attributed by reference to al-Qazwini's Talkhis as complete union by emphasis, with al-Taftazani's explanation; verified in the OpenITI Talkhis text.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-047",
+   "severity": "medium",
+   "location": "8.3 p. 294 c1",
+   "summary": "Equivalence exercise conflicts with own non-numerical method.",
+   "decision": "fixed",
+   "reason": "The c1 equivalence item no longer relies on word count, and the brevity item gives the licensing question so the recovered element and benefit are stated.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-048",
+   "severity": "high",
+   "location": "8.3 pp. 295–296",
+   "summary": "Anonymous Qur'anic rhetoric examples.",
+   "decision": "fixed",
+   "reason": "Partial: 2:238, 102:3-4, 76:8 and 35:43 are each attributed to al-Qazwini's Talkhis by reference (verified in the OpenITI text) and the 76:8-like example replaced; the holders of the two readings of 35:43 are not named because they could not be verified.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-049",
+   "severity": "medium",
+   "location": "8.4 pp. 302–311",
+   "summary": "Speech annotation not fully reproducible.",
+   "decision": "fixed",
+   "reason": "Partial: the workshop now says the keyed text is the constructed oration and that the learner's own card is checked by method, with numbered clauses and a note of editorial punctuation; a fixed retrievable speech is not supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-050",
+   "severity": "high",
+   "location": "9.1 pp. 314–315",
+   "summary": "Inclusion incorrectly dismissed as only a partial meaning.",
+   "decision": "fixed",
+   "reason": "Partial: the argument no longer says a part can never be the intended meaning; it reports inclusion and implication as al-Qazwini's 'intellectual' significations and leaves the commentators' reasoning to al-Taftazani, without quoting it.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-051",
+   "severity": "medium",
+   "location": "9.2 pp. 323–326; 4.2 p. 134",
+   "summary": "Vowelling of Imru' al-Qays and al-Mutanabbi lines needs an edition.",
+   "decision": "rejected",
+   "reason": "The stored text already reads يَسهُلِ and الحَشَفُ correctly in 4.2, 9.2 and 9.4; the displaced vowels are a PDF display artifact, as the reviewer allows.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-052",
+   "severity": "medium",
+   "location": "9.3 pp. 332–340",
+   "summary": "Primary reading not anchored by edition pages.",
+   "decision": "fixed",
+   "reason": "Partial: lesson 9.3 now gives the second purpose returning to the model with the Talkhis's example (verified in the OpenITI text) and distinguishes it from reversal; a full page-anchored extraction and answer table are not supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-053",
+   "severity": "high",
+   "location": "9.4 pp. 341–349",
+   "summary": "Forty-line simile task is not fully supplied in the export.",
+   "decision": "fixed",
+   "reason": "Partial: lesson 9.4 now says there is no fixed forty-line text or full key in the course, that the keyed exercise is the six-verse register, and that defensible alternative grounds are recorded.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-054",
+   "severity": "medium",
+   "location": "10.1 pp. 352–354",
+   "summary": "Cause/effect example is ambiguous.",
+   "decision": "fixed",
+   "reason": "The cloud example is replaced by رَعَتِ المَاشِيَةُ الغَيْثَ, whose literal sense is excluded, in the table and the match pair.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-055",
+   "severity": "high",
+   "location": "10.1 p. 354",
+   "summary": "12:82 rendering and collective attribution.",
+   "decision": "fixed",
+   "reason": "12:82 is now attributed by reference to al-Qazwini's Talkhis as majaz by omission (verified in the OpenITI text), with no rendering, and q7 uses a constructed town sentence.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-056",
+   "severity": "high",
+   "location": "10.2 p. 361",
+   "summary": "28:8 described in substance.",
+   "decision": "fixed",
+   "reason": "28:8 is now attributed by reference to al-Qazwini's Talkhis for the particle of purpose (verified in the OpenITI text), and a constructed Arabic example teaches the derived metaphor in a particle.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-057",
+   "severity": "medium",
+   "location": "10.3 pp. 368–376; 6.2",
+   "summary": "Three accounts need explicit conceptual comparison with source wording.",
+   "decision": "fixed",
+   "reason": "Lesson 10.3 now separates, for each account, what the makniyya is and what the takhyiliyya is, anchored to al-Hashimi, Jawahir al-balagha p. 262 (Shamela) and the Talkhis text.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-058",
+   "severity": "medium",
+   "location": "10.4 pp. 377–385",
+   "summary": "Kinaya literal possibility needs contextual qualification.",
+   "decision": "fixed",
+   "reason": "Lesson 10.4 now says the test is whether the wording permits the literal sense, not its factual truth, with paired literal and kinaya contexts and the three target types.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-059",
+   "severity": "high",
+   "location": "11.1 pp. 388–389",
+   "summary": "Several verses rendered or analysed under anonymous sources.",
+   "decision": "fixed",
+   "reason": "42:40 is removed; mushakala now cites 5:116 and 2:138, 'aks 30:19 and qawl bi-l-mujib 63:8 by reference with al-Qazwini's labels (verified in the OpenITI Talkhis), with a non-Qur'anic line for the second kind.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-060",
+   "severity": "high",
+   "location": "11.2 pp. 398–404",
+   "summary": "Palindromic and derivational Qur'an examples lack named attribution.",
+   "decision": "fixed",
+   "reason": "74:3 (with 21:33) and 26:168 are attributed by reference to al-Qazwini's Talkhis under palindromic qalb and resembling derivation (verified in the OpenITI text), with a constructed qala/qala illustration.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-061",
+   "severity": "high",
+   "location": "11.2 pp. 399–400",
+   "summary": "Sunni debate over saj' presented after Mu'tazili account.",
+   "decision": "fixed",
+   "reason": "The saj' debate now opens with the Ash'ari al-Baqillani as one Sunni position, then the Mu'tazili al-Rummani and Ibn Sinan as history, without claiming a single Sunni view.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-062",
+   "severity": "high",
+   "location": "11.3 pp. 409–410",
+   "summary": "Museum voice gives a permissibility statement.",
+   "decision": "fixed",
+   "reason": "The permission sentence is replaced by al-Qazwini's own la ba'sa statement, attributed and described as classification, not permission (verified in the OpenITI Talkhis); the anonymous juristic positions are removed.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-063",
+   "severity": "medium",
+   "location": "11.3 pp. 409–410",
+   "summary": "Constructed hadith quotation is not clearly distinguished from exact text.",
+   "decision": "fixed",
+   "reason": "The hadith is now marked as the opening words of al-Nawawi's Forty no. 1 (also al-Bukhari no. 1 and Muslim) with no museum grading, and the clerk's petition is labelled the course's invention.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-064",
+   "severity": "high",
+   "location": "11.4 pp. 418, 420–424",
+   "summary": "Actual al-Hilli ten-line primary task replaced by al-Busiri.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says the ten-line al-Hilli task is done in the public-domain edition with the author's commentary, and that the Burda lines are a warm-up, not a substitute; verified al-Hilli lines are not supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-065",
+   "severity": "medium",
+   "location": "11.4 p. 418",
+   "summary": "English model does not show the claimed double meaning.",
+   "decision": "fixed",
+   "reason": "Partial: the English model now says it cannot show Arabic wordplay and that 'layer' is not a tawriya; no verified Arabic badi'iyya line is supplied.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-066",
+   "severity": "medium",
+   "location": "11.4 pp. 417–419",
+   "summary": "Genre generalization needs historical qualification.",
+   "decision": "fixed",
+   "reason": "Partial: 'mnemonic' and naming the figure in the line are qualified as features of some later poems and the course's description; specific poets are not named.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-067",
+   "severity": "medium",
+   "location": "12.1 pp. 426–433",
+   "summary": "Outside voices chronology and context.",
+   "decision": "fixed",
+   "reason": "Lesson 12.1 now gives the chronology (Ibn al-Athir d. 637/1239 before al-Qazwini) and calls his book a contemporary alternative, not a reply; Ibn Abi al-Hadid's al-Falak al-da'ir was already named.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-068",
+   "severity": "high",
+   "location": "12.2 pp. 436–439",
+   "summary": "Abu Tammam line 2 i'rab is incorrect.",
+   "decision": "fixed",
+   "reason": "The line 2 i'rab now gives two levels: بِيضُ الصَّفَائِحِ topic, la-coordination, and an inner clause with فِي مُتُونِهِنَّ as fronted predicate and جَلَاءُ as delayed subject.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-069",
+   "severity": "high",
+   "location": "12.2 pp. 436–443",
+   "summary": "Twenty-line lab lacks the complete primary text and complete key.",
+   "decision": "fixed",
+   "reason": "Partial: the lab now says there is no complete printed twenty-line text or full key, names the keyed eight lines, and asks for numbered lines, page references and variants from the edition.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-070",
+   "severity": "medium",
+   "location": "12.2 pp. 437–438",
+   "summary": "Transliteration of ascent/descent and imagery needs precision.",
+   "decision": "fixed",
+   "reason": "Partial: sabab is now explained as صَبَب with sad, not سَبَب, and حُفَّلًا is glossed with a note to confirm it in al-Tibrizi; the course keeps its plain romanisation without diacritics.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-071",
+   "severity": "medium",
+   "location": "12.3 pp. 446–448",
+   "summary": "Abu Bakr speech grammatical reading under-specified.",
+   "decision": "fixed",
+   "reason": "Lesson 12.3 now numbers the clauses, gives an explicit grammatical test for the circumstantial wa against coordination, and marks motive as a possible pragmatic reading.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-072",
+   "severity": "medium",
+   "location": "12.3 pp. 446–453",
+   "summary": "Final source task should exclude scriptural wording in annotation.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says the address is a report transmitted by Ibn Hisham from Ibn Ishaq, asks the learner to record the chain and variants, marks punctuation as editorial and any embedded verse as reference only; the chain itself is not given.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-073",
+   "severity": "medium",
+   "location": "12.4 pp. 455–462",
+   "summary": "Retrieval-learning claim is absolute.",
+   "decision": "fixed",
+   "reason": "Partial: the retrieval claim is softened to a general finding with correction and spacing, and a later cumulative attempt is added; no named study is cited because none was verified.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-074",
+   "severity": "medium",
+   "location": "12.4 p. 456; specification readings",
+   "summary": "Timeline omits principal authors and trains an erroneous date.",
+   "decision": "fixed",
+   "reason": "Partial: al-'Askari (d. after 395/1005) is added to the timeline, uncertain dates are flagged and core is separated from extension; al-Rummani keeps 384 with the 386 variant noted (see 015).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-001",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, PDF pp. 107–114; opening, worked example and q6.",
+   "summary": "The comparison changes more than word order.",
+   "decision": "fixed",
+   "reason": "The q opening now explains the added independent pronoun, and the q6 model keeps the second person ('whether you wrote').",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, PDF pp. 115–123; opening and modern readings.",
+   "summary": "Contradiction asserted before evidence.",
+   "decision": "fixed",
+   "reason": "The 3.4 opening now compares research questions instead of asserting a disagreement.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-003",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, PDF pp. 116–118; analogy table and c2.",
+   "summary": "Composite metaphor's literal reading confused with representation.",
+   "decision": "fixed",
+   "reason": "The analogy row now says the source scene is kept in view as a likeness, not asserted, as isti'ara tamthiliyya.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-004",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, PDF pp. 124–132; two devices and proverb.",
+   "summary": "Jinas definition needs a vowel-level Arabic demonstration.",
+   "decision": "fixed",
+   "reason": "man jadda wajada is now shown with segmentation and gemination and said not to be complete jinas.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-005",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, PDF pp. 125–132; Asrar chronology.",
+   "summary": "Course order can be mistaken for historical sequence.",
+   "decision": "fixed",
+   "reason": "Asrar is now called the second book studied in this course, with no claim about composition order.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-006",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2, PDF pp. 134–141; comparison and examples.",
+   "summary": "Interpretation criterion is not simply sensory versus intellectual.",
+   "decision": "fixed",
+   "reason": "The table row now says courage is grasped by immediate judgment, with a heuristic note on sensory and intellectual grounds.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-007",
+   "severity": "high",
+   "location": "Module 4, lesson 4.3, PDF pp. 142–150; explicit metaphor example.",
+   "summary": "Zayd is a sea misclassified as lexical metaphor.",
+   "decision": "fixed",
+   "reason": "زيد بحر is now reclassified as tashbih baligh, and رأيتُ بحرًا يُعطي الفقراءَ is the explicit metaphor in the text, c2, the match pair and the explains.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-008",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3, PDF pp. 143–150; relations and model examples.",
+   "summary": "River running is not a decisive diagnostic of figurative predication.",
+   "decision": "fixed",
+   "reason": "A note now gives the lexical ambiguity of جرى النهر and adds the unambiguous constructed ازدحمت الطريق.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-009",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4, PDF pp. 151–159; poetic example and model analysis.",
+   "summary": "Poetic cause depends on a mistaken pragmatic inference.",
+   "decision": "fixed",
+   "reason": "The invention is now located in the patron's motive, not the wolves' hope.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-010",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1, PDF pp. 160–168; account of al-Razi and demand for digests.",
+   "summary": "Causal history of readership unsupported.",
+   "decision": "fixed",
+   "reason": "The demand claim is softened to a hypothesis.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-011",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2, PDF pp. 169–177; definition breakdown and table.",
+   "summary": "Distinct meanings of the definition's elements need to be retained.",
+   "decision": "fixed",
+   "reason": "Al-Sakkaki's explanation التراكيب الصادرة عمن له فضل تمييز ومعرفة is added, verified on rafed.net (Miftah p. 247), with al-Qazwini's differing definition.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-012",
+   "severity": "high",
+   "location": "Module 5, lesson 5.3, PDF pp. 178–186; Read the source, worked example, common mistakes, card.",
+   "summary": "Al-Qazwini's preface explicitly says more than abridging.",
+   "decision": "fixed",
+   "reason": "The preface now also announces rearranging and additions, with three Arabic phrases verified at ablibrary (al-Atwal p. 9), and the extract is marked abbreviated with an ellipsis.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-013",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4, PDF pp. 187–195; two commentaries comparison.",
+   "summary": "Same authorship falsely described as a difference.",
+   "decision": "fixed",
+   "reason": "The same-author comparison is corrected: the difference is the order of composition.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-014",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4, PDF pp. 188–195; layer identification.",
+   "summary": "Qawluhu and quoted lemmas are not a sufficient authorship test.",
+   "decision": "fixed",
+   "reason": "The names/qawluhu/musannif heuristic is qualified and the model gloss is assigned by page layout.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-015",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1, PDF pp. 196–205; emphasis table, story and examples.",
+   "summary": "The forms are too mechanical for the requesting degree.",
+   "decision": "fixed",
+   "reason": "The caravan example is now vowelled Arabic in three degrees with a bi-hasab al-inkar proportion note.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-016",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2, PDF pp. 206–214; definition and time example.",
+   "summary": "Speaker-belief qualification becomes a theological binary.",
+   "decision": "fixed",
+   "reason": "A speaker-belief caution now says no creed is inferred and ordinary cause talk is distinguished.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-017",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2, PDF pp. 207–208; relations table.",
+   "summary": "Source/agent relations not demonstrated.",
+   "decision": "fixed",
+   "reason": "The relation rows now give سرّ كاتم and سيل مفعم; the match pair and choice option changed accordingly.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-018",
+   "severity": "high",
+   "location": "Module 6, lesson 6.3, PDF pp. 215–224; iltifat section, q6, summary and cards.",
+   "summary": "Al-Sakkaki's scope of iltifat is reversed.",
+   "decision": "fixed",
+   "reason": "Al-Sakkaki's iltifat is now the broader account (verified in the Mukhtasar, p. 188 at arabicdawateislami) throughout, with a constructed contrast; the q6 rubric line was also corrected.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-019",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3, PDF pp. 215–224; musnad ilayh review card.",
+   "summary": "Subject definition omits passive and other constructions.",
+   "decision": "fixed",
+   "reason": "musnad ilayh now includes na'ib al-fa'il with كُتِبَ الخِطَابُ.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-020",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4, PDF pp. 225–234; opening example of object omission.",
+   "summary": "No distinction between non-specification and grammatical ellipsis in initial example.",
+   "decision": "fixed",
+   "reason": "The opening contrasts أَبْصَرَ as tanzil al-muta'addi manzilat al-lazim with رَأَيْتُ answering أَرَأَيْتَ الأَمِيرَ؟.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-021",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1, PDF pp. 235–243; restriction examples and test.",
+   "summary": "One diagnostic works only for one direction of qasr.",
+   "decision": "fixed",
+   "reason": "Two scope tests are given with مَا خَالِدٌ إِلَّا طَبِيبٌ and مَا نَجَحَ إِلَّا خَالِدٌ.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-022",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1, PDF pp. 235–243; real versus relative restriction.",
+   "summary": "Real restriction described as an all-or-nothing binary.",
+   "decision": "fixed",
+   "reason": "Claimed (idda'i) real restriction is added beside the actual kind.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-023",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2, PDF pp. 244–252; Farazdaq quotation and analysis.",
+   "summary": "Word order in quoted poetry needs a grammatical contrast.",
+   "decision": "fixed",
+   "reason": "The Farazdaq line is parsed: أنا subject in the first half; delayed independent-pronoun agent with أو مثلي in the second.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-024",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3, PDF pp. 253–262; command table.",
+   "summary": "Practice set's count and labels are inconsistent.",
+   "decision": "fixed",
+   "reason": "The command catalogue is numbered and the two added rows marked, with an explanation.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-025",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3, PDF pp. 253–262; opening definition and table.",
+   "summary": "Wish distinguished from hope by an overly rigid criterion.",
+   "decision": "fixed",
+   "reason": "The wish definition is revised, with law, hal and la'alla used for a wish.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-026",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4, PDF pp. 263–271; market speech model.",
+   "summary": "English lab does not test Arabic form recognition.",
+   "decision": "fixed",
+   "reason": "A full vowelled Arabic parallel of the twelve-sentence speech is added with a form key.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-027",
+   "severity": "high",
+   "location": "Module 8, lesson 8.1, PDF pp. 272–281; five situations, key idea and assessment.",
+   "summary": "One joining situation wrongly stated as the only one.",
+   "decision": "fixed",
+   "reason": "Lesson 8.1 now teaches two joining situations, the middle and complete break with a false impression, in the key idea, heading, cloze wording, mistakes and summary (the Talkhis example verified in the OpenITI text).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-028",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1, PDF pp. 272–281; near-break example.",
+   "summary": "Three-clause scope problem is taught without brackets.",
+   "decision": "fixed",
+   "reason": "The example is now given in Arabic with two explicit bracketings, labelled constructed, with the context favouring the speaker's assertion.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-029",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2, PDF pp. 282–291; account of wa and implied question.",
+   "summary": "A syntactic rule is applied beyond its domain.",
+   "decision": "fixed",
+   "reason": "Lesson 8.2 now distinguishes clauses with a place in i'rab (زَيْدٌ يَكْتُبُ وَيَشْعُرُ) from independent clauses, for which a separate rhetorical test is needed.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-030",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3, PDF pp. 292–301; equivalence examples and constructed contrasts.",
+   "summary": "Baseline paraphrases are not semantically equivalent.",
+   "decision": "fixed",
+   "reason": "The equivalent wording now keeps the same temporal claim, and the long version marks the cock and the leave-taking as added content.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-031",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.4, PDF pp. 302–311; segmentation rule 3 and c1.",
+   "summary": "Waw identification rule misstates Arabic orthography.",
+   "decision": "fixed",
+   "reason": "Rule 3 now teaches segmentation by morphology (وَجَدَ against وَجَاءَ) and requires the wa's function (state, oath, resumption) before J/S scoring.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-032",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4, PDF pp. 302–311; model speech line 3 and J2.",
+   "summary": "Circumstantial clause automatically scored as coordination.",
+   "decision": "fixed",
+   "reason": "J2 now gives both readings of وَقَدْ قَلَّتِ الغَلَّةُ (hal clause or coordination); J10 is flagged the same way in the key.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-033",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1, PDF pp. 312–321; definition and contrast with plain statement.",
+   "summary": "Illustrative plain statement inconsistently inside and outside bayan.",
+   "decision": "fixed",
+   "reason": "The plain statement is now the baseline of comparison without supplying degrees, and the categorical dismissal is removed in the text, objection reply, model and mistakes.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-034",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2, PDF pp. 322–331; pillars and comparison definitions.",
+   "summary": "Real sharing of a ground treated as mandatory even in imaginative simile.",
+   "decision": "fixed",
+   "reason": "Partial: a paragraph now says grounds may be imagined (takhyili) or composite and that rhetoric can suppose a shared feature, while a coherent ground must be stated; the handbook's division is pointed to, not quoted.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-035",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3, PDF pp. 332–340; purposes returning to model.",
+   "summary": "Second purpose returning to mushabbah bihi omitted.",
+   "decision": "fixed",
+   "reason": "The second purpose returning to the model, bayan al-ihtimam bihi (also izhar al-matlub), is added with the Talkhis's hungry-man example (verified in the OpenITI text).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-036",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3, PDF pp. 332–340; accepted/rejected tests and c2.",
+   "summary": "A physical brightness comparison is treated as determinate without specifying measure.",
+   "decision": "fixed",
+   "reason": "The candle and moon item is replaced by a model that lacks the ground altogether, and the explain is revised.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-037",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4, PDF pp. 341–349; verse 1 and register.",
+   "summary": "Preposition and genitive in the night verse need to be shown.",
+   "decision": "fixed",
+   "reason": "Verse 1 is vowelled and the waw rubba, the genitive لَيْلٍ and كَمَوْجِ البَحْرِ are parsed.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-038",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1, PDF pp. 350–358; diagnostic and relation taxonomy.",
+   "summary": "The boundary between implied content and lexical transfer is under-specified.",
+   "decision": "fixed",
+   "reason": "A competing-analysis check (omission, polysemy, figurative attribution, whole-expression figure) is required before a majaz mursal tie is named.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-039",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2, PDF pp. 359–367; primary and derived metaphor.",
+   "summary": "Primary metaphor reduced to non-derived nouns.",
+   "decision": "fixed",
+   "reason": "Primary metaphor is now defined by ism jins, including by interpretation, and derived by derivation, verified in al-Hashimi, Jawahir al-balagha p. 267 (Shamela).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-040",
+   "severity": "high",
+   "location": "Module 10, lesson 10.2, PDF pp. 359–367; three states of metaphor and exercises.",
+   "summary": "Bare metaphor omits the both-additions case.",
+   "decision": "fixed",
+   "reason": "The bare metaphor now has both cases with an example, and the indicator is separated from optional additions, verified in al-Hashimi, Jawahir al-balagha p. 272 (Shamela).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-041",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2, PDF pp. 359–367; proverb translation and exercises.",
+   "summary": "Frozen feminine address in proverb not taught.",
+   "decision": "fixed",
+   "reason": "The proverb is now vowelled الصَّيْفَ ضَيَّعْتِ اللَّبَنَ, with الصَّيْفَ as adverb of time and the frozen feminine address explained.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-042",
+   "severity": "high",
+   "location": "Module 10, lesson 10.3, PDF pp. 368–376; second and third accounts, table, c1, q2, q5–q7 and cards.",
+   "summary": "Al-Sakkaki and al-Qazwini's takhyiliyya accounts interchanged.",
+   "decision": "fixed",
+   "reason": "The al-Sakkaki and al-Qazwini columns are rewritten: al-Sakkaki's takhyiliyya is a word for an imagined form, al-Qazwini's makniyya a hidden simile marked by attributing real claws, in the prose, table, c1, c2, q1, q2, q5 to q7, summary and cards (al-Hashimi p. 262 and the Talkhis text).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-043",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3, PDF pp. 368–376; introductory premise and review card.",
+   "summary": "The shared-definition premise contradicts the dispute itself.",
+   "decision": "fixed",
+   "reason": "The opening now says shared vocabulary but different definitions, and the indicator question is conditional on lexical transfer, with 'what marks the hidden simile' for al-Qazwini.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-044",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3, PDF pp. 368–376; Abu Dhu'ayb example, q5.",
+   "summary": "Model's comparison target is underspecified.",
+   "decision": "fixed",
+   "reason": "q5 now fixes one model (a person combing), separates the fingers from the act, and notes that 'combed' can be a further derived metaphor.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-045",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4, PDF pp. 377–385; hint definition.",
+   "summary": "Ta'rid definition conflates possible literal meaning with asserted truth.",
+   "decision": "fixed",
+   "reason": "Partial: ta'rid is now defined by the contextual direction of the meaning, with a case where the literal utterance is only a vehicle; no particular commentator's treatment is cited.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-046",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1, PDF pp. 386–395; istikhdam definition.",
+   "summary": "One subtype presented as the entire definition.",
+   "decision": "fixed",
+   "reason": "Istikhdam now has both forms from the Talkhis, with the line on al-Ghada for the two-pronoun form parsed (verified in the OpenITI text).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-047",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1, PDF pp. 386–395; tawjih and comparison table.",
+   "summary": "Tawjih limited to praise and blame.",
+   "decision": "fixed",
+   "reason": "Tawjih is now wording that admits two different aspects, with praise and blame as the common pair and the Talkhis's one-eyed-man example (verified in the OpenITI text).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-048",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2, PDF pp. 396–405; compound jinas, table and model.",
+   "summary": "Al-Busti's compound jinas assigned to wrong subtype.",
+   "decision": "fixed",
+   "reason": "The Busti line is now mutashabih in al-Qazwini's classification (verified in the OpenITI text), with ذَا هِبَةٍ, ذَاهِبَةٌ and the pausal rhyme.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-049",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2, PDF pp. 396–405; reversal classification and 12.2 link.",
+   "summary": "Jinas of reversal mixed with a palindrome.",
+   "decision": "fixed",
+   "reason": "Full and partial reversal (constructed فَتْح/حَتْف; صَفَائِح/صَحَائِف) are now separated from the palindrome, for which 74:3 and 21:33 are cited by reference (verified in the OpenITI Talkhis).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-050",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2, PDF pp. 396–405; self-imposed rhyme.",
+   "summary": "Figure incorrectly restricted to verse and large corpus.",
+   "decision": "fixed",
+   "reason": "Luzum ma la yalzam is now defined for verse and saj' (verified in the OpenITI Talkhis) with a small constructed pair marking the rhyme letter.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-051",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3, PDF pp. 406–415; hidden borrowing list.",
+   "summary": "Shared stock put inside hidden borrowing.",
+   "decision": "fixed",
+   "reason": "Shared stock is now a preliminary check outside the kinds of hidden borrowing.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-052",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3, PDF pp. 406–415; iqtibas and tadmin section.",
+   "summary": "Technical vocabulary across lessons is not disambiguated.",
+   "decision": "fixed",
+   "reason": "The tadmin note now separates its senses by author and discipline, including the Talkhis's use as a name for luzum (verified in the OpenITI text).",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-053",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4, PDF pp. 416–424; worked example on Burda's second line.",
+   "summary": "Parts of speech in the antithesis pair oversimplified.",
+   "decision": "fixed",
+   "reason": "The Burda line is vowelled and la and na'am are analysed as answer particles mentioned as quoted words after qawl.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-054",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1, PDF pp. 425–433; Ibn al-Athir and Hazim comparisons.",
+   "summary": "Practice collapses poetics into a claim about what handbooks exclude.",
+   "decision": "fixed",
+   "reason": "Lesson 12.1 now says the difference is often one of emphasis, the heading and q5 say 'leave out or treat less centrally', and objective 3 in course.yaml was revised to match.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-055",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2, PDF pp. 434–443; opening analysis, line 3.",
+   "summary": "The source word's grammatical form is lost in translation.",
+   "decision": "fixed",
+   "reason": "Partial: line 3 now parses لَامِعَةً as a hal of the non-human plural شُهُب with the prepositional predicate; the commentary's analysis is to be confirmed.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-056",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2, PDF pp. 434–443; line of conquest, translation.",
+   "summary": "Active verb in heaven-gates line mistranslated as passive.",
+   "decision": "fixed",
+   "reason": "Partial: the line is vowelled فَتْحٌ تَفَتَّحُ أَبْوَابُ السَّمَاءِ لَهُ and translated 'open', with أبواب as subject; the vocalisation was not confirmed in an edition.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-057",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2, PDF pp. 434–443; line 2, c2 and q2.",
+   "summary": "Partial reversal not specified in wordplay.",
+   "decision": "fixed",
+   "reason": "The pair is now identified as partial reversal (qalb al-ba'd) with the exchanged letters, in the text, step 4, match pair and card.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-058",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3, PDF pp. 444–453; opening quote and historical context.",
+   "summary": "Citation labels do not identify the actual transmission of Abu Bakr's speech.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now states the Ibn Hisham-from-Ibn Ishaq transmission, asks for the chain and variants, and marks punctuation as editorial; the chain itself is not given.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  },
+  {
+   "id": "ASP510-R2-059",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4, PDF pp. 454–462; map and final review.",
+   "summary": "Retrieval key cannot reveal error in a disputed definition.",
+   "decision": "fixed",
+   "reason": "A self-check table of author-differing definitions (iltifat, figurative attribution, makniyya, takhyiliyya, measure of brevity, bare metaphor) is added with the lessons to check against.",
+   "commit": "effa3ca23588c1a9fa6b5dd412899e271322f2da"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "02-02",
+   "02-04",
+   "03-03",
+   "03-04",
+   "04-02",
+   "04-03",
+   "06-02",
+   "08-01",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-03",
+   "10-01",
+   "10-03",
+   "12-02"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
