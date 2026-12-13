@@ -28,7 +28,7 @@ why:
     familiar. A learner who has met those terms calmly can give ISL101's attention to the map itself. This
     unit prepares for that course and does not repeat it. It lies outside the programme's hours.
 outcomes:
-  - { id: BRG004.O1, level: remember, text: { en: "Recall the plain meaning of about sixty common Islamic terms met in the first courses of the programme." } }
+  - { id: BRG004.O1, level: remember, text: { en: "Recall the plain meaning of the common Islamic terms taught in this unit: the forty in its term list and others introduced in the lessons." } }
   - { id: BRG004.O2, level: understand, text: { en: "Explain why Arabic words vary in Latin spelling, how a classical Arabic name is built, and how a date in two calendars is read." } }
   - { id: BRG004.O3, level: understand, text: { en: "Describe in outline, with the correct terms, the acts of worship, the Islamic year and its two festivals." } }
   - { id: BRG004.O4, level: understand, text: { en: "Explain in a sentence each what the Qur'an, the Sunna and hadith are, who the Companions were, and how sharia differs from fiqh." } }
@@ -39,18 +39,18 @@ modules:
     summary: { en: "Four small keys that open every later page. You learn the first three words, Allah, Islam and Muslim. You see why the same Arabic word turns up as Quran, Qur'an and Koran, and what the small marks in careful spellings stand for. You take a long classical name apart and find the piece by which its owner is known. And you learn to read a date such as 505/1111." }
     outcomes: [BRG004.O1, BRG004.O2]
     practice_minutes: 40
-    practice: { en: "Match ten terms in varying spellings to one glossary entry each; take eight classical names apart and say which part is the usual short name; read ten double dates aloud and say which number belongs to which calendar." }
+    practice: { en: "Match ten terms in varying spellings to one glossary entry each; take eight classical names apart and say which part is the usual short name; read ten double dates, aloud or silently, and say or write which number belongs to which calendar." }
     lessons:
       - { n: 1, kind: lesson, minutes: 40, title: { en: "Allah, Islam, Muslim: the first words", ar: "الله والإسلام والمسلم: الكلمات الأولى" }, objectives: ["State the plain meaning of the words Allah, Islam and Muslim", "Explain that Allah is the Arabic word for God, used also by Arabic-speaking Christians and Jews", "Explain that Islam names the religion and Muslim a person who follows it"] }
       - { n: 2, kind: lesson, minutes: 40, title: { en: "Arabic words in Latin letters", ar: "الكلمات العربية بالحروف اللاتينية" }, objectives: ["Explain why one Arabic word appears in several Latin spellings", "Recognise the marks that stand for the letters 'ayn and hamza in careful spellings", "Find a term in the glossary whatever spelling you first met"] }
       - { n: 3, kind: lesson, minutes: 40, title: { en: "How a classical name is built", ar: "كيف يُبنى الاسم العربي القديم" }, objectives: ["Recognise the words for son of, daughter of, father of and mother of inside a name", "Explain what an ending such as al-Bukhari or al-Baghdadi tells you about a person", "Find the part of a long name by which a scholar is usually known"] }
-      - { n: 4, kind: workshop, minutes: 40, title: { en: "Dates in two calendars", ar: "ورشة: التاريخ بتقويمين" }, objectives: ["Explain that the Hijri calendar counts lunar years from the emigration to Medina in 622", "Read a double date such as 505/1111 and say which number is which", "Explain what the letters d. and c. mean before a date"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Dates in two calendars", ar: "ورشة: التاريخ بتقويمين" }, objectives: ["Explain that the Hijri calendar counts lunar years from the year of the emigration to Medina, 622", "Read a double date such as 505/1111 and say which number is which", "Explain what the letters d. and c. mean before a date"] }
   - n: 2
     title: { en: "Words of worship and of the year", ar: "ألفاظ العبادة والسنة الهجرية" }
     summary: { en: "Much of what you will read assumes that you know the names of the acts of worship. This module gives the names and one plain sentence on each: the five pillars, the daily prayers and the mosque, the lunar year with Ramadan and the two festivals, and a few everyday phrases. How each act is performed, and how the schools differ, is left to FIQ101." }
     outcomes: [BRG004.O1, BRG004.O3]
     practice_minutes: 40
-    practice: { en: "Match the five pillars and the five daily prayers to their Arabic names; label a simple plan of a mosque; put six events of the Islamic year in order; match eight everyday phrases to their meanings." }
+    practice: { en: "Match the five pillars and the five daily prayers to their Arabic names; name the main parts of a mosque from a list or description; put six events of the Islamic year in order; match eight everyday phrases to their meanings." }
     lessons:
       - { n: 1, kind: lesson, minutes: 40, title: { en: "The five pillars, named", ar: "أركان الإسلام الخمسة بأسمائها" }, objectives: ["Name the five pillars in Arabic and in English", "State in one sentence what each of the five is", "Explain that the details differ among the schools and are taught in FIQ101"] }
       - { n: 2, kind: lesson, minutes: 40, title: { en: "Prayer and the mosque", ar: "الصلاة والمسجد" }, objectives: ["Name the five daily prayers and the time of day of each", "Explain the words wudu, adhan, qibla and jumu'a", "Name three things found in a mosque: the mihrab, the minbar and the minaret"] }
@@ -62,11 +62,11 @@ modules:
     outcomes: [BRG004.O1, BRG004.O4]
     practice_minutes: 40
     practice: { en: "Match fifteen words of belief and scripture to plain meanings; find six verses from their references and read the translation shown; sort ten sentences into what the Qur'an is, what a hadith is and what a scholar's saying is." }
-    primary_source: { en: "The report of Jibril, the second in al-Nawawi's Forty, read in English translation with the Arabic shown beside it: the learner finds in it the words islam, iman and ihsan and the five pillars by name, leaving its study to ISL101." }
+    primary_source: { en: "The report of Jibril, the second in al-Nawawi's Forty, read in a course translation (the Arabic is not shown in this unit): the learner finds in it the words islam, iman and ihsan and the five pillars by name, or the English that stands for them, leaving its study to ISL101." }
     lessons:
       - { n: 1, kind: lesson, minutes: 40, title: { en: "God, prophets and messengers", ar: "الله والأنبياء والرسل" }, objectives: ["Explain the word tawhid as the affirmation that God is one", "Explain the words nabi and rasul, and match five prophets' Arabic names to their English forms", "Explain that a short prayer of blessing is customarily said after the Prophet's name, and that the site adds such phrases itself"] }
       - { n: 2, kind: lesson, minutes: 40, title: { en: "The Qur'an: sura, aya and how a verse is cited", ar: "القرآن: السورة والآية وطريقة الإحالة" }, objectives: ["Explain that the Qur'an is the scripture of Islam, in Arabic, in 114 suras", "Explain the words sura and aya and read a reference such as 2:255", "Explain that the programme shows the Arabic from a fixed copy and marks every translation as a translation"] }
-      - { n: 3, kind: lesson, minutes: 40, title: { en: "Sunna, hadith and the Companions", ar: "السنة والحديث والصحابة" }, objectives: ["Explain the word Sunna as the Prophet's way and hadith as a report of what he said or did", "Explain who the Companions were and who the Followers were", "Explain that scholars grade reports and that the programme always says whose grading it gives"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Sunna, hadith and the Companions", ar: "السنة والحديث والصحابة" }, objectives: ["Explain the word Sunna as the Prophet's way and hadith as a report of what he said, did or approved", "Explain who the Companions were and who the Followers were", "Explain that scholars grade reports and that the programme always says whose grading it gives"] }
       - { n: 4, kind: reading, minutes: 40, title: { en: "One report, many words: a first look at the report of Jibril", ar: "حديث واحد وكلمات كثيرة: نظرة أولى إلى حديث جبريل" }, objectives: ["Read the report of Jibril in English translation", "Find in it the words islam, iman and ihsan and the names of the five pillars", "List the six things it names as matters of faith, leaving their explanation to ISL101"] }
   - n: 4
     title: { en: "Words of learning and of community", ar: "ألفاظ العلم والجماعة" }
@@ -76,7 +76,7 @@ modules:
     practice: { en: "Sort ten statements under sharia or fiqh; match eight titles of learned people to what each does; look up six unfamiliar terms in the glossary and in one reference dictionary and record meaning and source; add twenty entries to your own glossary." }
     lessons:
       - { n: 1, kind: lesson, minutes: 40, title: { en: "Sharia, fiqh and the schools of law", ar: "الشريعة والفقه والمذاهب" }, objectives: ["Distinguish sharia, the revealed way, from fiqh, the human effort to understand its rules", "Explain what a madhhab is and name the four Sunni schools of law", "Explain that the word sunna has more than one sense and tell two of them apart"] }
-      - { n: 2, kind: lesson, minutes: 40, title: { en: "People of learning: scholar, imam, mufti, judge", ar: "أهل العلم: العالم والإمام والمفتي والقاضي" }, objectives: ["Explain the words 'alim, shaykh, mufti and qadi", "Explain three senses of the word imam", "Explain that a fatwa is a qualified scholar's answer to a question, and that this programme never gives one"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "People of learning: scholar, imam, mufti, judge", ar: "أهل العلم: العالم والإمام والمفتي والقاضي" }, objectives: ["Explain the words 'alim, shaykh, mufti and qadi", "Explain three common senses of the word imam", "Explain that a fatwa is a qualified jurist's legal opinion in answer to a question, and that this programme never gives one"] }
       - { n: 3, kind: lesson, minutes: 40, title: { en: "Communities: umma, Sunni, Shi'i, and the word Sufi", ar: "الجماعات: الأمة وأهل السنة والشيعة وكلمة الصوفي" }, objectives: ["Explain the word umma", "Say in a sentence each who Sunni, Shi'i and Ibadi Muslims are, in words each would accept", "Explain that Sufism names a tradition of spiritual discipline and is not a separate sect"] }
       - { n: 4, kind: workshop, minutes: 40, title: { en: "Looking a word up and keeping a glossary", ar: "ورشة: البحث عن الكلمة ومسرد خاص بك" }, objectives: ["Look up a term in the programme's glossary and in a reference dictionary", "Record the term, its Arabic, a plain meaning and where you found it", "Notice when a reference work is old or one-sided, and say so in your note"] }
 readings:
@@ -86,7 +86,7 @@ readings:
   - { id: r4, kind: reference, access: library, cite: "Ian Richard Netton, A Popular Dictionary of Islam (Curzon Press, 1992).", note: { en: "A compact dictionary of terms and names for the general reader." } }
   - { id: r5, kind: secondary, access: library, cite: "Annemarie Schimmel, Islamic Names (Edinburgh University Press, 1989).", note: { en: "A short book on how names are built and what they mean. Further reading for module 1." } }
   - { id: r6, kind: secondary, access: purchase, cite: "Sachiko Murata and William C. Chittick, The Vision of Islam (Paragon House, 1994).", note: { en: "An introduction arranged around the report of Jibril. Optional reading after this unit; its interpretations are its authors' own." } }
-  - { id: r7, kind: reference, access: public-domain, cite: "The Encyclopaedia of Islam, first edition, ed. M. Th. Houtsma and others, 4 vols and supplement (Leiden: Brill, 1913 to 1936).", note: { en: "Old and in places superseded, but free to use. Check its judgments against later work." } }
+  - { id: r7, kind: reference, access: public-domain, cite: "The Encyclopaedia of Islam, first edition, ed. M. Th. Houtsma and others, 4 vols and supplement (Leiden: Brill, 1913 to 1936).", note: { en: "Old and in places superseded. Out of copyright in many countries, but whether scans of a given volume can be read freely depends on where you live. Check its judgments against later work." } }
   - { id: r8, kind: reference, access: public-domain, cite: "Thomas Patrick Hughes, A Dictionary of Islam (London: W. H. Allen, 1885).", note: { en: "Written by a Christian missionary; dated and in places hostile. Used in module 4 as an example of why the age and standpoint of a reference work matter." } }
 terms:
   - { term: Allah, ar: الله, gloss: { en: "The Arabic word for God, the one God." } }
@@ -96,45 +96,45 @@ terms:
   - { term: sura, ar: السورة, gloss: { en: "A chapter of the Qur'an." } }
   - { term: aya, ar: الآية, gloss: { en: "A verse of the Qur'an; literally, a sign." } }
   - { term: Sunna, ar: السنة, gloss: { en: "The way of the Prophet: what he said, did and approved." } }
-  - { term: hadith, ar: الحديث, gloss: { en: "A report of what the Prophet said, did or approved." } }
-  - { term: sahaba, ar: الصحابة, gloss: { en: "The Companions: those who met the Prophet as believers." } }
+  - { term: hadith, ar: الحديث, gloss: { en: "A report of what the Prophet said, did or approved, or a description of him." } }
+  - { term: sahaba, ar: الصحابة, gloss: { en: "The Companions: in the usual Sunni definition, those who met the Prophet as believers and died as Muslims." } }
   - { term: nabi, ar: النبي, gloss: { en: "A prophet, one who receives revelation from God." } }
-  - { term: rasul, ar: الرسول, gloss: { en: "A messenger, a prophet sent with a message to a people." } }
+  - { term: rasul, ar: الرسول, gloss: { en: "A messenger; in the prophetic sense, a prophet sent with a message to a people." } }
   - { term: tawhid, ar: التوحيد, gloss: { en: "The affirmation that God is one." } }
   - { term: iman, ar: الإيمان, gloss: { en: "Faith; belief in what God has revealed." } }
   - { term: shahada, ar: الشهادة, gloss: { en: "The testimony of faith, the first of the five pillars." } }
-  - { term: salat, ar: الصلاة, gloss: { en: "The ritual prayer, performed five times a day." } }
-  - { term: zakat, ar: الزكاة, gloss: { en: "The obligatory annual alms on wealth above a set amount." } }
+  - { term: salat, ar: الصلاة, gloss: { en: "The ritual prayer, including the five prescribed daily prayers." } }
+  - { term: zakat, ar: الزكاة, gloss: { en: "Obligatory almsgiving on specified kinds of wealth, under conditions set out by the jurists." } }
   - { term: sawm, ar: الصوم, gloss: { en: "Fasting, above all the fast of the month of Ramadan." } }
   - { term: hajj, ar: الحج, gloss: { en: "The pilgrimage to Mecca in the twelfth month of the year." } }
-  - { term: wudu, ar: الوضوء, gloss: { en: "The washing performed before prayer." } }
+  - { term: wudu, ar: الوضوء, gloss: { en: "The minor ritual washing associated with the state of purity for prayer." } }
   - { term: adhan, ar: الأذان, gloss: { en: "The call to prayer." } }
   - { term: qibla, ar: القبلة, gloss: { en: "The direction of prayer, toward the Ka'ba in Mecca." } }
   - { term: masjid, ar: المسجد, gloss: { en: "A mosque, a place of prayer." } }
   - { term: jumu'a, ar: الجمعة, gloss: { en: "Friday, and the congregational prayer held at midday on it." } }
   - { term: Ramadan, ar: رمضان, gloss: { en: "The ninth month of the Islamic year, the month of fasting." } }
   - { term: Eid, ar: العيد, gloss: { en: "A festival; there are two in the year." } }
-  - { term: hijra, ar: الهجرة, gloss: { en: "The Prophet's emigration from Mecca to Medina in 622, from which the calendar is counted." } }
+  - { term: hijra, ar: الهجرة, gloss: { en: "The Prophet's emigration from Mecca to Medina in 622, from whose year the calendar is counted." } }
   - { term: sharia, ar: الشريعة, gloss: { en: "The way revealed by God for human life." } }
   - { term: fiqh, ar: الفقه, gloss: { en: "The human understanding of the rules of the sharia; jurisprudence." } }
-  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law, named after a founding scholar." } }
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law, named after an early jurist and developed over generations." } }
   - { term: halal, ar: الحلال, gloss: { en: "What is permitted, in food, earnings or conduct." } }
   - { term: haram, ar: الحرام, gloss: { en: "What is forbidden, in food, earnings or conduct." } }
-  - { term: fatwa, ar: الفتوى, gloss: { en: "A qualified scholar's answer to a question about the law." } }
+  - { term: fatwa, ar: الفتوى, gloss: { en: "A qualified jurist's legal opinion in answer to a question about the law." } }
   - { term: mufti, ar: المفتي, gloss: { en: "A scholar qualified to give fatwas." } }
   - { term: qadi, ar: القاضي, gloss: { en: "A judge who decides cases in court." } }
   - { term: imam, ar: الإمام, gloss: { en: "A leader: of the prayer, of a school of learning, or, for Shi'i Muslims, of the community." } }
   - { term: "'alim", ar: العالم, gloss: { en: "A learned person, a scholar; the plural is ulama." } }
   - { term: shaykh, ar: الشيخ, gloss: { en: "An elder; a title of respect for a teacher or scholar." } }
   - { term: umma, ar: الأمة, gloss: { en: "The community of Muslims as a whole." } }
-  - { term: du'a, ar: الدعاء, gloss: { en: "Supplication; calling on God in one's own words." } }
+  - { term: du'a, ar: الدعاء, gloss: { en: "Supplication; calling on God in one's own words or in words handed down." } }
   - { term: nisba, ar: النسبة, gloss: { en: "The part of a name that tells of a place, tribe or school, such as al-Baghdadi." } }
 assessment:
-  formative: { en: "Each lesson ends with a short matching or sorting exercise that gives the answer at once. Words from earlier lessons return in every later exercise, so each is met several times. Your own glossary grows lesson by lesson and is checked against the programme's. Nothing is timed, and everything can be repeated." }
+  formative: { en: "Each lesson has matching, sorting, ordering and choice exercises that show the answer and an explanation at once. Open-response tasks come with a rubric and a model answer, which you compare with your own; nobody marks them. Many lessons open with a check on words from an earlier lesson, so words return, though not every exercise revisits earlier ones. Word counts on open responses are guides: a short list, table or calculation that answers fully is acceptable. Your own glossary grows lesson by lesson and you can compare it with the programme's. The times are estimates: each lesson's 40 minutes include its own exercises, and each module's further 40 minutes of practice are for the module practice tasks, partly begun inside the lessons; take as long as you need. Nothing is timed, and everything can be repeated." }
   authentic:
     title: { en: "A first glossary and a labelled passage" }
     minutes: 60
-    brief: { en: "Hand in two things. First, your own glossary of forty terms from this unit. For each, give the term in Latin letters, its Arabic as shown on the site, a plain meaning of no more than fifteen words in your own words, and where you checked it. Do not copy the programme's wording. Second, take the passage of about 300 words provided, of the kind you will meet in ISL101. Underline every term from this unit that appears in it and explain ten of them in the margin. Take apart the three names in the passage, saying what each part means, and read its two double dates, saying which calendar each number belongs to. You are not asked for opinions or for beliefs, only for accurate plain meanings." }
+    brief: { en: "Prepare two things, save them, and check them yourself against the rubric below; nothing is handed in or marked by anyone. First, your own glossary of forty terms from this unit, built up lesson by lesson; the 60 minutes are for final assembly, not for all the lookups. For each term, give the term in Latin letters, its Arabic as shown on the site, a plain meaning of about fifteen words in your own words (a standard gloss may be kept if you say whose it is), and where you checked it. Second, a labelled passage. A set passage for this task, with its three names, two double dates and a reference key, is planned and not yet provided. Until it is, choose a passage of about 300 words from any page of this programme that contains at least three classical names and two double dates. Underline every term from this unit that appears in it and explain ten of them in the margin. Take apart three names, saying what each part means, and read two double dates, saying which calendar each number belongs to. You are not asked for opinions or for beliefs, only for accurate plain meanings." }
     rubric:
       - { criterion: "Accuracy of meanings", levels: ["Many meanings are wrong or missing", "Most meanings are roughly right; several pairs are confused", "Meanings are accurate and plain", "Accurate, plain, and careful with words that have more than one sense"] }
       - { criterion: "Own words and sources", levels: ["Copied wording with no source", "Partly own words; sources missing", "Own words, with the place checked recorded", "Own words throughout, with sources recorded and old or one-sided ones noted"] }
@@ -142,7 +142,7 @@ assessment:
       - { criterion: "Reading the passage", levels: ["Few terms are found", "Terms are found but explained out of context", "Terms are found and explained as used in the passage", "All terms are found and explained, with what remains unclear noted for ISL101"] }
   final:
     minutes: 40
-    description: { en: "A short check in four parts: match thirty terms to plain meanings; explain five pairs that are often confused, such as sharia and fiqh or sura and aya; take two names apart and read two double dates; and look up one unfamiliar term and record its meaning and source. It is not timed and can be retaken with different items." }
+    description: { en: "A short check in four parts is planned: match thirty terms to plain meanings; explain five pairs that are often confused, such as sharia and fiqh or sura and aya; take two names apart and read two double dates; and look up one unfamiliar term and record its meaning and source. Its item bank is not yet written, so it is not yet offered; until then, the exercises and review cards of each lesson serve as self-checks. When offered it will not be timed." }
     blueprint:
       - { outcome: BRG004.O1, weight: 40, demand: remember }
       - { outcome: BRG004.O2, weight: 15, demand: understand }
@@ -158,6 +158,11 @@ scope_notes:
     assumes nothing about the learner's own belief. It is optional, lies outside the programme's hours, and
     gives no credit, certificate or licence.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/BRG004/review-log.json"
