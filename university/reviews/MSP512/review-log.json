@@ -1,0 +1,1395 @@
+{
+ "course": "MSP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T03:11:21Z",
+  "chat_ended": "2026-12-13T03:21:59Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (98 findings): ChatGPT extracted the whole 357-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (48 findings, ids MSP512-R2-*): ChatGPT states it read lesson 8.2 in full and the rest selectively. Model not shown in the interface. Standards, conventions, licences and incidents were confirmed on the issuing bodies' own pages where possible; many book page references could not be opened and are marked to be checked. Invented data is labelled. Legal and religious questions are described with attributed positions, not ruled on.",
+  "review_file": "reviews/MSP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/MSP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 57,
+   "medium": 88,
+   "low": 1
+  },
+  "total": 146,
+  "by_decision": {
+   "fixed": 146,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "MSP512-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–20; all modules",
+   "summary": "Unclear whether module practice and project are additional to lesson time.",
+   "decision": "fixed",
+   "reason": "course.yaml formative text now lists the four separate allocations (52+15+10+3 h) with a sample pace; every lesson practice note says practice time is separate from lesson time.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-002",
+   "severity": "high",
+   "location": "Specification, pp. 16–17; lessons 1.1–12.4, source blocks",
+   "summary": "Source records carry placeholders and missing pinpoints.",
+   "decision": "fixed",
+   "reason": "Partial: pinned ICOM 2026, OAIS CCSDS 650.0-M-3 / ISO 14721:2025, NDSA 2.0/2.1, FADGI 3rd ed. 2023, Ibn Jama'a ch. 4, Tanzil 1.1, Segou credit and others; many book page pinpoints (Eche, Gacek, Kominko, English) could not be opened and stay marked to be checked.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-003",
+   "severity": "high",
+   "location": "Specification, p. 4, M1 primary source; 1.1–1.2",
+   "summary": "Module 1 promises a translated chapter and two real endowment notes that are not supplied.",
+   "decision": "fixed",
+   "reason": "Partial: course.yaml now says the chapter is read in Arabic with no translation supplied and that the two notes are composed for the course; 1.2 supplies both composed notes in full. No real shelfmarked notes.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-004",
+   "severity": "medium",
+   "location": "Specification pp. 19–21; M11–12",
+   "summary": "Rights-cleared could imply universal legal certification.",
+   "decision": "fixed",
+   "reason": "Description, O1, scope notes and 9.1 define it as a documented decision for a stated use and place.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-005",
+   "severity": "medium",
+   "location": "Specification p. 20; 12.4",
+   "summary": "Final blueprint weights creation with no creation task.",
+   "decision": "fixed",
+   "reason": "Final description now includes a small creation task separate from the project.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-006",
+   "severity": "medium",
+   "location": "All modules, recurring “Working with a study partner”; 12.1, 12.4",
+   "summary": "Partner activities and the capstone assume other people.",
+   "decision": "fixed",
+   "reason": "Solo alternative added under every study-partner section; 12.4 capstone no longer mentions supervision or external readers.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-007",
+   "severity": "high",
+   "location": "All modules, q6 model answers and “Read the source” blocks",
+   "summary": "Model answers omit real citations.",
+   "decision": "fixed",
+   "reason": "Partial: all models are now labelled as models of form, not completed answers; composed inputs are labelled. Real sourced exemplars and primary extracts were not added.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-008",
+   "severity": "medium",
+   "location": "All modules, repeated pre/c/q exercises and glossary",
+   "summary": "Implausible distractors and verbal-cue tasks.",
+   "decision": "fixed",
+   "reason": "Partial: about thirty exercises revised with near-miss or boundary options; not every one of the 48 lessons was rewritten.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-009",
+   "severity": "high",
+   "location": "1.1 pp. 22–28, borrowing, handling and correction",
+   "summary": "Ibn Jama'a rules unverified, including a pledge rule.",
+   "decision": "fixed",
+   "reason": "Checked against the Arabic text of chapter four (OpenITI copy, pages 58-65): pledge rule removed, rules restated, Shafi'i context kept. The review says fifth chapter; it is the fourth. The print edition behind the digital text is not identified (partial).",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-010",
+   "severity": "high",
+   "location": "1.1 pp. 23–24, correction rule; c2 and cards",
+   "summary": "Ban on correcting a borrowed book stated without qualification.",
+   "decision": "fixed",
+   "reason": "Added his exception for endowed books open to unspecified readers (qualified person, overseer asked), verified in the text; keys and card revised.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-011",
+   "severity": "medium",
+   "location": "1.1 pp. 23–26, stacking and author setting",
+   "summary": "Stacking hierarchy reduced to a short formula.",
+   "decision": "fixed",
+   "reason": "Full order given as his advice, not a universal practice.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-012",
+   "severity": "high",
+   "location": "1.2 pp. 30–35, waqf definition, c1, q2, cards",
+   "summary": "Waqf defined as categorically permanent and unsaleable.",
+   "decision": "fixed",
+   "reason": "Restated as usually perpetual, with Maliki fixed term (Wikipedia) and Shafi'i restriction on istibdal (journal abstract); c1, q2 and card revised. Partial: no jurist's manual quoted.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-013",
+   "severity": "high",
+   "location": "1.2 pp. 31–35, worked example and q6",
+   "summary": "Endowment notes not real transcriptions and over-read.",
+   "decision": "fixed",
+   "reason": "Two complete composed notes with a faded name; removal and use inside separated; unknown fields kept.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-014",
+   "severity": "high",
+   "location": "1.2 p. 33, illustrative endowment formula",
+   "summary": "Endowment formula echoes a Qur'anic verse.",
+   "decision": "fixed",
+   "reason": "Formula removed; reference-only marker to 2:181.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-015",
+   "severity": "medium",
+   "location": "1.2 pp. 31–32, Eche examples",
+   "summary": "Fatimid house of knowledge not labelled; claims lack pages.",
+   "decision": "fixed",
+   "reason": "Labelled Fatimid Ismaili. Partial: Eche pages could not be checked and the lesson says so.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-016",
+   "severity": "high",
+   "location": "1.3 pp. 36–42; 10.2, ICOM references",
+   "summary": "ICOM code references predate the June 2026 revision.",
+   "decision": "fixed",
+   "reason": "Rewritten against the 2026 code PDF (sections C.2-C.10, E.5, P.9, P.10) in 1.3, 9.1, 10.2 and cites.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-017",
+   "severity": "high",
+   "location": "1.3 pp. 38–39, ICOM and consent",
+   "summary": "Over-general valuation and consent claims.",
+   "decision": "fixed",
+   "reason": "Professional conduct quoted in substance from P.9; agreements, enforceability and custody distinguished.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-018",
+   "severity": "medium",
+   "location": "1.3 pp. 40–41, worked example/model",
+   "summary": "Worked example asserts a real project for an unnamed library.",
+   "decision": "fixed",
+   "reason": "Example marked invented; a real named collection (Djenne, EAP879) offered with its source and unknowns.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-019",
+   "severity": "medium",
+   "location": "1.4 pp. 43–49, unattributed statements",
+   "summary": "Unattributed statements said to be uncorrectable.",
+   "decision": "fixed",
+   "reason": "Now: the old claim's basis cannot be weighed; correction on new evidence is possible. Objective, c3, card and summary revised.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-020",
+   "severity": "medium",
+   "location": "1.4 pp. 44–45, certainty and source",
+   "summary": "Evidence type confused with certainty level.",
+   "decision": "fixed",
+   "reason": "Evidence type, confidence and reasoning separated, with a copied-colophon row.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-021",
+   "severity": "medium",
+   "location": "2.1 pp. 51–56; 2.4 q5",
+   "summary": "Mould treated only as humidity.",
+   "decision": "fixed",
+   "reason": "CCI page confirmed: microorganisms are pests; multiple classification allowed.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-022",
+   "severity": "medium",
+   "location": "2.1 pp. 52–56, diagnosis exercises",
+   "summary": "Appearance taken to prove the agent.",
+   "decision": "fixed",
+   "reason": "Observation separated from hypothesis; examples say likely or uncertain.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-023",
+   "severity": "high",
+   "location": "2.2 pp. 57–63, historical evidence",
+   "summary": "No counts or independent source for loss comparison.",
+   "decision": "fixed",
+   "reason": "Partial: states that no counts are given, requires an independent second source and unit distinctions; Sarajevo figures not added.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-024",
+   "severity": "high",
+   "location": "2.3 pp. 64–70, Timbuktu",
+   "summary": "Conflicting Timbuktu counts not identified.",
+   "decision": "fixed",
+   "reason": "Source table (AP/Dawn 5 Feb 2013, National Geographic April 2014, ArabLit June 2013). Partial: no English page references and no published reply to the book identified; the unsupported organisers' rebuttal was removed.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-025",
+   "severity": "medium",
+   "location": "2.3 pp. 66–69, evidence categories",
+   "summary": "Three exclusive evidence bins blur quality and agreement.",
+   "decision": "fixed",
+   "reason": "Separate questions: kind, independence, corroboration, agreement.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-026",
+   "severity": "medium",
+   "location": "2.4 pp. 71–77; 3.1 introduction; specification M2",
+   "summary": "Most loss is slow asserted without data.",
+   "decision": "fixed",
+   "reason": "Changed to many losses are gradual, relative totals not established (course.yaml, 2.4, 3.1).",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-027",
+   "severity": "medium",
+   "location": "2.4 pp. 73–77, no record/no proof",
+   "summary": "Uncatalogued books said to be unprovable and unrecoverable.",
+   "decision": "fixed",
+   "reason": "Softened; alternative evidence and work-versus-copy distinction added.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-028",
+   "severity": "high",
+   "location": "Specification M2; 2.4 worked example",
+   "summary": "Promised Baghdad 2003 case missing.",
+   "decision": "fixed",
+   "reason": "Added to 2.4 with a Library of Congress team report and Wikipedia figures that differ; worked example compares three documented cases.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-029",
+   "severity": "medium",
+   "location": "3.1 pp. 79–84, climate thresholds",
+   "summary": "Climate thresholds unsourced and universal.",
+   "decision": "fixed",
+   "reason": "CCI figures with material and duration dependence; 40-60 per cent marked as unchecked older guidance; 50 lux qualified.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-030",
+   "severity": "low",
+   "location": "3.1 pp. 79–83, light, q2 and cards",
+   "summary": "Lux and reciprocity imprecise.",
+   "decision": "fixed",
+   "reason": "Illuminance and lux-hours defined, reciprocity qualified by light and material.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-031",
+   "severity": "high",
+   "location": "3.2 pp. 86–91, scale anchors and ranking",
+   "summary": "ABC scale anchors and bands missing.",
+   "decision": "fixed",
+   "reason": "Full A, B, C table and priority bands from the ICCROM-CCI guide; C defined as share of value.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-032",
+   "severity": "medium",
+   "location": "3.2 pp. 89–90, worked example/q6",
+   "summary": "Only five of six risks scored.",
+   "decision": "fixed",
+   "reason": "Sixth (dissociation) scored and all six ranked.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-033",
+   "severity": "high",
+   "location": "3.3 pp. 93–98, environmental lab",
+   "summary": "Environmental lab has no data.",
+   "decision": "fixed",
+   "reason": "Invented six-day CSV with a missing reading; maxima, means, durations and episodes computed by script.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-034",
+   "severity": "medium",
+   "location": "3.3 pp. 93–97, threshold rule",
+   "summary": "Rapid-change rule ambiguous.",
+   "decision": "fixed",
+   "reason": "Rolling 24-hour pairwise rule; boundary and missing-data handling stated.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-035",
+   "severity": "high",
+   "location": "3.4 pp. 100–104, c3 and worked handling",
+   "summary": "Tape mending shown as conservator treatment; handling continues despite flaking.",
+   "decision": "fixed",
+   "reason": "Three categories (safe, ask specialist, never); tape is never; worked example stops on flaking.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-036",
+   "severity": "medium",
+   "location": "3.4 pp. 100–105, storage and handling",
+   "summary": "Handling instructions too prescriptive; acid-free insufficient.",
+   "decision": "fixed",
+   "reason": "Item-specific condition and staff instruction; suitability of enclosures left to conservation staff.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-037",
+   "severity": "medium",
+   "location": "4.1 pp. 107–112, imaging limitations",
+   "summary": "Imaging limits overstated.",
+   "decision": "fixed",
+   "reason": "Not reliably recoverable from ordinary images; capture order checked against records.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-038",
+   "severity": "medium",
+   "location": "4.1 pp. 109–110, comparison across dates",
+   "summary": "Fading inferred without comparable capture.",
+   "decision": "fixed",
+   "reason": "Comparable calibration and recorded conditions required.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-039",
+   "severity": "medium",
+   "location": "4.2 pp. 114–119, storage lab",
+   "summary": "Only one full worked case for four leaves.",
+   "decision": "fixed",
+   "reason": "Four complete cases with rounding rule; figures recomputed. The word count on q6 is kept: it is the lesson format.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-040",
+   "severity": "medium",
+   "location": "4.2 p. 116, IIIF info.json",
+   "summary": "info.json dimensions equated with capture pixels.",
+   "decision": "fixed",
+   "reason": "info.json reports the served image; read the actual file.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-041",
+   "severity": "high",
+   "location": "4.3 pp. 120–126, FADGI targets",
+   "summary": "Targets and FADGI conformance confused.",
+   "decision": "fixed",
+   "reason": "Third edition 2023 (opened): conformance testing per day or batch separated from in-frame targets (p. 92 recommendation).",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-042",
+   "severity": "medium",
+   "location": "4.3 pp. 122–126, masters",
+   "summary": "Compression statement contradicts lossless allowance.",
+   "decision": "fixed",
+   "reason": "Irreversible and lossless changes distinguished; role not format makes a master.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-043",
+   "severity": "medium",
+   "location": "4.3 p. 124, worked example",
+   "summary": "Image 6 missing.",
+   "decision": "fixed",
+   "reason": "Image 6 and overall tally added.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-044",
+   "severity": "medium",
+   "location": "4.4 pp. 128–133, EAP",
+   "summary": "No specific EAP project, dates or custody.",
+   "decision": "fixed",
+   "reason": "Partial: EAP start 2004 and Arcadia funding confirmed, EAP879 named from a project page, custody wording corrected; no chapter of the volume could be opened.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-045",
+   "severity": "medium",
+   "location": "4.4 pp. 129–132, agreements",
+   "summary": "Agreement clauses presented as binding on everyone.",
+   "decision": "fixed",
+   "reason": "Parties and later users distinguished; current terms to be checked per grant; ethics versus enforceability.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-046",
+   "severity": "high",
+   "location": "5.1 pp. 135–140, PREMIS source; 5.3 pp. 148–154",
+   "summary": "PREMIS 3.0 described with five entities.",
+   "decision": "fixed",
+   "reason": "Data Dictionary opened: four entities, intellectual entity is an Object category; prose, passage, keys and cards corrected.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-047",
+   "severity": "medium",
+   "location": "5.1 pp. 135–139, classification",
+   "summary": "Metadata kinds keyed as exclusive.",
+   "decision": "fixed",
+   "reason": "Declared as a teaching scheme; reasoned alternatives accepted.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-048",
+   "severity": "medium",
+   "location": "5.1 p. 136, PREMIS rights bases",
+   "summary": "PREMIS rights bases wrong.",
+   "decision": "fixed",
+   "reason": "rightsBasis values copyright, license, statute, other; policy recorded as other.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-049",
+   "severity": "medium",
+   "location": "5.2 pp. 142–147, mapping",
+   "summary": "Manuscript and image rights mixed in one record.",
+   "decision": "fixed",
+   "reason": "Separate work, copy and surrogate treatment; rights per resource.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-050",
+   "severity": "medium",
+   "location": "5.2 pp. 142–145, DC mapping lab",
+   "summary": "No full crosswalk.",
+   "decision": "fixed",
+   "reason": "Invented input with a complete 15-element crosswalk; literal versus URI values explained.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-051",
+   "severity": "medium",
+   "location": "5.3 pp. 149–154, event example",
+   "summary": "PREMIS lab has placeholders.",
+   "decision": "fixed",
+   "reason": "Partial: complete outline with identifiers, times, links and computed SHA-256 of stand-in files; explicitly not schema-valid XML.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-052",
+   "severity": "medium",
+   "location": "5.4 pp. 155–161, identifiers",
+   "summary": "Identifier syntax confused with persistence; no resolvable example.",
+   "decision": "fixed",
+   "reason": "Distinction added. Partial: examples use the reserved example.org domain, not real identifiers.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-053",
+   "severity": "medium",
+   "location": "6.1 pp. 162–168; specification r9",
+   "summary": "OAIS edition and package parts missing.",
+   "decision": "fixed",
+   "reason": "Pinned CCSDS 650.0-M-3 / ISO 14721:2025; Content Information, PDI, Packaging Information, Package Description.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-054",
+   "severity": "high",
+   "location": "6.2 pp. 169–175, BagIt verification",
+   "summary": "No runnable package; tag manifest omitted.",
+   "decision": "fixed",
+   "reason": "Complete three-file bag with real SHA-256 and tag manifest; RFC 8493 completeness, validity and SHA-512 default.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-055",
+   "severity": "medium",
+   "location": "6.2 pp. 171–175, failure test",
+   "summary": "Alteration without disposable copy.",
+   "decision": "fixed",
+   "reason": "Work on a copy stated.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-056",
+   "severity": "medium",
+   "location": "6.3 pp. 176–182; 4.2 and 6.4",
+   "summary": "NDSA 2.0 treated as current.",
+   "decision": "fixed",
+   "reason": "Marked 2.0 as the version paraphrased; 2.1 (March 2026) noted from the NDSA page.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-057",
+   "severity": "medium",
+   "location": "6.4 pp. 183–189, storage level and assessment",
+   "summary": "Levels matrix not provided; places vague.",
+   "decision": "fixed",
+   "reason": "Partial: different disaster threats and no automatic fulfilment by deposit; the 2.1 matrix cells are not reproduced.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-058",
+   "severity": "medium",
+   "location": "7.1 pp. 190–196, FAIR examples",
+   "summary": "Heading contradicts example; DOI and XML insufficient.",
+   "decision": "fixed",
+   "reason": "Renamed Open but not FAIR; F1 and I1 evidence tightened.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-059",
+   "severity": "medium",
+   "location": "7.1 pp. 191–196; 7.3 pp. 204–210",
+   "summary": "A2 simplified.",
+   "decision": "fixed",
+   "reason": "Accessible metadata need not be fully public; minimal tombstone record described.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-060",
+   "severity": "medium",
+   "location": "7.2 pp. 197–203, CARE context",
+   "summary": "Unsupported demographic claim about Muslims.",
+   "decision": "fixed",
+   "reason": "Removed; identities may overlap; 2019 endorsement and 2020 article distinguished.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-061",
+   "severity": "high",
+   "location": "7.3 pp. 204–210, FAIR assessment",
+   "summary": "No fixed dataset for FAIR lab.",
+   "decision": "fixed",
+   "reason": "Invented record with a complete 15-row assessment including cannot tell.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-062",
+   "severity": "medium",
+   "location": "7.4 pp. 211–217, balancing interests",
+   "summary": "Ethical choices taught as universal rights.",
+   "decision": "fixed",
+   "reason": "Composed case, representation and authority gaps, multiple reasoned outcomes.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-063",
+   "severity": "high",
+   "location": "8.1 pp. 218–224, legal layers",
+   "summary": "EU rule unnamed and over-broad.",
+   "decision": "fixed",
+   "reason": "Directive (EU) 2019/790 art. 14 text confirmed and limits stated.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-064",
+   "severity": "high",
+   "location": "8.1 pp. 219–224; 9.3",
+   "summary": "Transcriptions and metadata said to carry rights.",
+   "decision": "fixed",
+   "reason": "Rights only may exist in original contributions; no claim over old text or facts (8.1, 9.3).",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-065",
+   "severity": "high",
+   "location": "8.2 pp. 225–231, CC legal codes",
+   "summary": "Irrevocability without termination rules.",
+   "decision": "fixed",
+   "reason": "Section 6 termination and 30-day cure added from the legal code.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-066",
+   "severity": "high",
+   "location": "8.2 pp. 226–231; 9.3",
+   "summary": "NC and SA compatibility wrong.",
+   "decision": "fixed",
+   "reason": "Collections versus adaptations, NC not decided by free access, listed compatible licences.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-067",
+   "severity": "medium",
+   "location": "8.2 pp. 226–231, CC0 and PDM",
+   "summary": "CC0 and PDM overstated.",
+   "decision": "fixed",
+   "reason": "CC0 residual rights and PDM jurisdiction caveat from the official pages.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-068",
+   "severity": "high",
+   "location": "8.3 pp. 232–238, rights statements",
+   "summary": "NoC-NC and NoC-US misapplied.",
+   "decision": "fixed",
+   "reason": "Statement pages opened; eligibility corrected in teaching, matching and worked cases.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-069",
+   "severity": "high",
+   "location": "8.3 pp. 233–238, NoC-CR and permissions",
+   "summary": "NoC-CR on terms acceptance alone.",
+   "decision": "fixed",
+   "reason": "Requires a documented restriction from acquisition or digitisation agreements; group description corrected.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-070",
+   "severity": "high",
+   "location": "8.4 pp. 239–245, six institutions",
+   "summary": "No checkable six-institution evidence.",
+   "decision": "fixed",
+   "reason": "Partial: six invented evidence packets with model readings; no real institutions or archived snapshots.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-071",
+   "severity": "medium",
+   "location": "8.4 pp. 240–245, IIIF",
+   "summary": "Manifest rights and requiredStatement over-read.",
+   "decision": "fixed",
+   "reason": "IIIF 3.0 definitions applied; nested resources and terms checked.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-072",
+   "severity": "high",
+   "location": "9.1 pp. 246–252, audit scope",
+   "summary": "Audit lacks use, jurisdiction and per-action fields.",
+   "decision": "fixed",
+   "reason": "Action table with authority, use, jurisdiction and open issues.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-073",
+   "severity": "high",
+   "location": "9.2 pp. 253–259, item B",
+   "summary": "Open access treated as noncommercial.",
+   "decision": "fixed",
+   "reason": "Full use description required; unresolved if unclear.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-074",
+   "severity": "medium",
+   "location": "9.2 pp. 253–259, attribution and item C",
+   "summary": "Archive assumed creator; names assumed private harm.",
+   "decision": "fixed",
+   "reason": "Creator, licensor and credit separated; dates and sensitivity recorded.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-075",
+   "severity": "high",
+   "location": "9.3 pp. 260–266, licensing own work",
+   "summary": "Own work listed as rights-bearing without test.",
+   "decision": "fixed",
+   "reason": "Component rights table; license only rights held; compatibility rules.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-076",
+   "severity": "medium",
+   "location": "9.4 pp. 267–273, institutional harm",
+   "summary": "Unevidenced harm claims; uncleared equated with unlawful.",
+   "decision": "fixed",
+   "reason": "Harms stated conditionally; exceptions and public domain distinguished.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-077",
+   "severity": "medium",
+   "location": "9.4 pp. 268–273, permission request",
+   "summary": "Request promises withdrawal.",
+   "decision": "fixed",
+   "reason": "No promise of removal; asks acceptable terms and duration; refusal and no-reply cases.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-078",
+   "severity": "high",
+   "location": "10.1 pp. 274–280, Hague Convention",
+   "summary": "Hague scope omits article 19.",
+   "decision": "fixed",
+   "reason": "Arts 1, 3, 4, 18, 19 stated; application depends on parties and facts.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-079",
+   "severity": "high",
+   "location": "10.1 pp. 275–280, UNESCO 1970",
+   "summary": "UNESCO 1970 dealer and return duties unqualified.",
+   "decision": "fixed",
+   "reason": "Official text opened: arts 5-7, 10 as appropriate, compensation and diplomatic channel.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-080",
+   "severity": "high",
+   "location": "10.1 pp. 276–280; 10.2 pre-question",
+   "summary": "UNIDROIT compensation and limits oversimplified.",
+   "decision": "fixed",
+   "reason": "Official page opened: arts 3-7 and 10 in a two-branch table; keys and pre-question corrected.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-081",
+   "severity": "medium",
+   "location": "10.2 pp. 281–287, due diligence",
+   "summary": "1970 benchmark presented as standard of title.",
+   "decision": "fixed",
+   "reason": "Framed as a policy benchmark; warning signs are not proof.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-082",
+   "severity": "high",
+   "location": "10.3 pp. 288–294; specification lesson objective",
+   "summary": "Segou custody date.",
+   "decision": "fixed",
+   "reason": "BnF record opened: held since 1892; 518 volumes, not 518 texts.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-083",
+   "severity": "high",
+   "location": "10.3 pp. 289–294, Sarr–Savoy",
+   "summary": "Critics unnamed; cost claim unsubstantiated.",
+   "decision": "fixed",
+   "reason": "Partial: Martin, Wallace and Pavis and Simonis named via a Wikipedia summary (original pieces not opened); cost claim removed; report and law distinguished.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-084",
+   "severity": "medium",
+   "location": "10.3 pp. 289–294, sword and French law",
+   "summary": "Sword law unpinned.",
+   "decision": "fixed",
+   "reason": "Loi 2020-1673 art. 2 and annex read; attribution distinguished from ownership history.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-085",
+   "severity": "medium",
+   "location": "10.4 pp. 295–301, provenance punctuation",
+   "summary": "Punctuation convention unsourced.",
+   "decision": "fixed",
+   "reason": "Partial: convention attributed to the Yale University Art Gallery page actually opened, not the AAM Guide; explicit gap labels; chain marked invented.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-086",
+   "severity": "high",
+   "location": "11.1 pp. 302–308, ethical publishing",
+   "summary": "Audit itself can disclose private data.",
+   "decision": "fixed",
+   "reason": "Private record and public redacted summary; minimisation in metadata and filenames.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-087",
+   "severity": "high",
+   "location": "11.2 pp. 309–315, sacred text",
+   "summary": "No attributed Sunni positions on mushaf handling.",
+   "decision": "fixed",
+   "reason": "Ibn Qudama (Hanbali) and al-Nawawi (Shafi'i) positions, attributed, no ruling. Partial: Hanafi and Maliki only as reported in the Ibn Qudama excerpt.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-088",
+   "severity": "high",
+   "location": "11.2 pp. 310–315; 12.1",
+   "summary": "Tanzil edition unpinned; wording may enter learner files.",
+   "decision": "fixed",
+   "reason": "Tanzil 1.1 frozen files and CC BY 3.0 licence; reference placeholder in the diplomatic layer. Partial: reading not named by the course.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-089",
+   "severity": "high",
+   "location": "11.2 pp. 310–315, changed conditions and withdrawal",
+   "summary": "Changed conditions implied to cancel licences.",
+   "decision": "fixed",
+   "reason": "Access arrangements, consent and licences separated.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-090",
+   "severity": "medium",
+   "location": "11.3 pp. 316–322, witness choice",
+   "summary": "Cleared images presented as legal necessity.",
+   "decision": "fixed",
+   "reason": "Labelled the exercise's cautious rule; invented practice witness added. Partial: no pre-sourced real witness set.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-091",
+   "severity": "medium",
+   "location": "11.4 pp. 323–329; 12.1",
+   "summary": "Uncertainty taxonomy double counts.",
+   "decision": "fixed",
+   "reason": "One item counted once; corrections separate; certainty defined; TEI examples. Examples are not validated against a named schema.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-092",
+   "severity": "medium",
+   "location": "12.1 pp. 330–336, annotation exercise",
+   "summary": "Supplied example lacks certainty.",
+   "decision": "fixed",
+   "reason": "Certainty added; gaps with no reading carry none.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-093",
+   "severity": "high",
+   "location": "12.1 pp. 330–336, diplomatic transcription",
+   "summary": "No encoding for undotted letters or verse spans.",
+   "decision": "fixed",
+   "reason": "Invented TEI examples with U+066E and reference placeholder rule.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-094",
+   "severity": "high",
+   "location": "12.2 pp. 337–343; 11.4; 12.3",
+   "summary": "Public payload included private records.",
+   "decision": "fixed",
+   "reason": "Public audit summary; private record kept separately; payload check.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-095",
+   "severity": "medium",
+   "location": "12.2 pp. 337–343, packaging and DOI",
+   "summary": "DOI added after verification breaks manifest.",
+   "decision": "fixed",
+   "reason": "Reserve DOI or record it in repository metadata; new version for changes.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-096",
+   "severity": "medium",
+   "location": "12.2 pp. 337–343, package sequence",
+   "summary": "Package precedes the statement.",
+   "decision": "fixed",
+   "reason": "12.2 package is a draft, rebuilt and verified after 12.3.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-097",
+   "severity": "medium",
+   "location": "12.3 pp. 344–350, model statement",
+   "summary": "Statement only outlined.",
+   "decision": "fixed",
+   "reason": "Complete invented statement with rights, ethics, limits and a count table.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-098",
+   "severity": "medium",
+   "location": "12.4 pp. 351–357, cumulative review",
+   "summary": "Capstone includes supervision; cumulative set repeats simplifications.",
+   "decision": "fixed",
+   "reason": "Self-review described; corrected treaty and PREMIS summaries.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-001",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, pp. 93–98, data quality and summary statistics",
+   "summary": "Missing data and timestamps not handled.",
+   "decision": "fixed",
+   "reason": "Raw file kept, flags, coverage; gap cause not assumed.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, pp. 93–97, c2, threshold lab and worked example",
+   "summary": "No low-humidity or heat rules; overlaps.",
+   "decision": "fixed",
+   "reason": "Low and heat flags, multiple flags, boundary cases.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-003",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, pp. 94–98, q4 and review card on inspection",
+   "summary": "Inspection said to prove damage.",
+   "decision": "fixed",
+   "reason": "Exposure, condition and cause separated; q4 and card replaced.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-004",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, pp. 101–105, storage, summary and cards",
+   "summary": "Labels rule universalised.",
+   "decision": "fixed",
+   "reason": "Reader's no-marking policy; keeper decides labelling.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-005",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, pp. 107–112, c1, q1 and image condition",
+   "summary": "Images keyed as recording all text.",
+   "decision": "fixed",
+   "reason": "Visibility versus coverage; gutter case added.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-006",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2, pp. 114–119, pixel formula and storage planning",
+   "summary": "No rounding rule.",
+   "decision": "fixed",
+   "reason": "Round up; 17 cm at 400 ppi = 2,678.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-007",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3, pp. 122–126, master and derivative",
+   "summary": "Derivative defined by size.",
+   "decision": "fixed",
+   "reason": "Defined by derivation and purpose; keep non-reproducible ones.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-008",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4, pp. 127–133, course specification versus lesson",
+   "summary": "HMML promised but not taught.",
+   "decision": "fixed",
+   "reason": "HMML model added from Wikipedia and HMML Mali page, contrasted with EAP.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-009",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1, pp. 135–140, examples and rights",
+   "summary": "TIFF given as format and version.",
+   "decision": "fixed",
+   "reason": "TIFF 6.0 with characteristics; identification versus validation.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-010",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2, pp. 143–145, mapping, worked example",
+   "summary": "Coverage used for places of production.",
+   "decision": "fixed",
+   "reason": "Coverage limited to topic per DCMI.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-011",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3, pp. 148–154, c2 versus worked example",
+   "summary": "RAW checksum missing.",
+   "decision": "fixed",
+   "reason": "Baselines for raw and TIFF; order question aligned.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-012",
+   "severity": "high",
+   "location": "Module 5, lesson 5.3, pp. 149–154, migration example",
+   "summary": "Raw conversion treated as lossless.",
+   "decision": "fixed",
+   "reason": "Treated as rendering with property checks; raw kept.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-013",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3, pp. 149–154, authenticity and rights",
+   "summary": "Rights entry said to show lawfulness.",
+   "decision": "fixed",
+   "reason": "Records stated basis only.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-014",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4, pp. 155–161, worked example and cards",
+   "summary": "Canvas said to be exactly one page.",
+   "decision": "fixed",
+   "reason": "Canvas as a view; opening and region example.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-015",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1, pp. 162–168, SIP and DIP",
+   "summary": "One-in one-out package model.",
+   "decision": "fixed",
+   "reason": "DIP from parts of two AIPs with restriction.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-016",
+   "severity": "high",
+   "location": "Module 6, lesson 6.2, pp. 170–175, c1 and matching-checksum card",
+   "summary": "Mismatch keyed as proof of change.",
+   "decision": "fixed",
+   "reason": "Check algorithm, path, baseline; never regenerate; question revised.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-017",
+   "severity": "high",
+   "location": "Module 6, lesson 6.3, pp. 176–182, copies, storage model",
+   "summary": "Separation alone said sufficient.",
+   "decision": "fixed",
+   "reason": "Shared credentials and sync deletion, independent control, restore test.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-018",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3, pp. 177–182, formats, c2",
+   "summary": "Proprietary formats generically inferior.",
+   "decision": "fixed",
+   "reason": "Disclosure and patents separated; DOCX/OOXML acceptable per Library of Congress page.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-019",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3, pp. 178–182, emulation and migration",
+   "summary": "Emulation shows original exactly.",
+   "decision": "fixed",
+   "reason": "Attempted reproduction with testing.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-020",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4, pp. 183–189, repository selection",
+   "summary": "Repository questions omit correction and withdrawal.",
+   "decision": "fixed",
+   "reason": "Versioning, restriction, tombstone, export and a restricted-records case.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-021",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1, pp. 191–196, restricted FAIR access",
+   "summary": "Clear conditions read as sufficient for FAIR.",
+   "decision": "fixed",
+   "reason": "Only some A principles; failing I1 and R1.2 example.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-022",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3, pp. 204–210, worked A-group",
+   "summary": "A1.2 scored on openness.",
+   "decision": "fixed",
+   "reason": "Scored on protocol capability.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-023",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3, pp. 204–210, worked R-group",
+   "summary": "R1.3 met by naming TEI.",
+   "decision": "fixed",
+   "reason": "Profile, version and validation needed.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-024",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3, pp. 204–210, cheapest improvements, c3",
+   "summary": "Adding a licence presented as cheap and sufficient.",
+   "decision": "fixed",
+   "reason": "Only an already authorised licence; unresolved rights recorded.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-025",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4, pp. 211–217, benefits of open access",
+   "summary": "Viewing equated with reuse and preservation.",
+   "decision": "fixed",
+   "reason": "Distinguished in teaching and exercise.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-026",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2, pp. 225–231, BY, TASL, model and review cards",
+   "summary": "Attribution conditions incomplete.",
+   "decision": "fixed",
+   "reason": "Section 3(a) items and sharing condition from the legal code.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-027",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2, pp. 226–231, ND, q3 and review card",
+   "summary": "ND said to forbid adaptation.",
+   "decision": "fixed",
+   "reason": "Private adaptation allowed, sharing not; technical changes (BY-NC-ND legal code).",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-028",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2, pp. 226–231, licence scope, q5, summary",
+   "summary": "Exceptions and added restrictions missing.",
+   "decision": "fixed",
+   "reason": "Sections 2(a)(2), 2(a)(5) and two invented cases.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-029",
+   "severity": "high",
+   "location": "Module 8, lesson 8.3, pp. 232–238, twelve statements and matching",
+   "summary": "Orphan status not explained.",
+   "decision": "fixed",
+   "reason": "InC-OW-EU and InC-RUU distinguished from statement pages.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-030",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3, pp. 233–238, InC example",
+   "summary": "InC read as total prohibition.",
+   "decision": "fixed",
+   "reason": "No general reuse permission identified.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-031",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1, pp. 246–252, audit record and dated evidence",
+   "summary": "URL and date may not preserve terms.",
+   "decision": "fixed",
+   "reason": "Private snapshot or clause extract with checksum.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-032",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4, pp. 267–273, permission requests",
+   "summary": "No response-validation exercise.",
+   "decision": "fixed",
+   "reason": "Four invented replies and a cleared fallback.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-033",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1, pp. 275–280, UNESCO scope, q1 distractor and model",
+   "summary": "UNESCO 1970 called peacetime only.",
+   "decision": "fixed",
+   "reason": "Article 11 added; distractors and model revised.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-034",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1, pp. 275–280; 10.3 introduction; 12.4 review",
+   "summary": "Article 15 omitted.",
+   "decision": "fixed",
+   "reason": "Added as special agreements, not retroactive duty.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-035",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1, pp. 274–280, definitions and instrument table",
+   "summary": "Definition thresholds missing.",
+   "decision": "fixed",
+   "reason": "Art. 1 / Art. 2 and Annex thresholds with invented case.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-036",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1, pp. 276–280, UNIDROIT return",
+   "summary": "Art. 5(2) and 6 omitted.",
+   "decision": "fixed",
+   "reason": "Two-branch table with temporary export.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-037",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1, pp. 276–280, UNIDROIT temporal scope",
+   "summary": "Temporal scope and art. 7 missing.",
+   "decision": "fixed",
+   "reason": "Art. 10 conditions and art. 7 exclusions.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-038",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3, pp. 288–294, [ghali], inventory",
+   "summary": "Inventory credit and count wrong.",
+   "decision": "fixed",
+   "reason": "Ghali and Mahibou with Brenner participating (Persee); 518 volumes.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-039",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4, pp. 295–301, certainty and chronological statement",
+   "summary": "Undated notes placed in order.",
+   "decision": "fixed",
+   "reason": "Earliest and latest dates, unknown sequence, example and item.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-040",
+   "severity": "high",
+   "location": "Module 11, lesson 11.1, pp. 302–308, redaction",
+   "summary": "Masking treated as redaction.",
+   "decision": "fixed",
+   "reason": "Real removal and testing exercise on invented data.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-041",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2, pp. 309–315, consent c3, q5 and model",
+   "summary": "Incomplete consent keyed adequate.",
+   "decision": "fixed",
+   "reason": "Full record keyed adequate; partial ones inadequate.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-042",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2, pp. 309–315, sacred text beyond Qur'an and formulae",
+   "summary": "Embedded verses and hadith authenticity unhandled.",
+   "decision": "fixed",
+   "reason": "Verses reference-only; attribution kept; grading only from a named scholar.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-043",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4, pp. 323–329, conventions and test",
+   "summary": "No versioning of conventions.",
+   "decision": "fixed",
+   "reason": "Revision number and re-encoding scenario.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-044",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1, pp. 330–336, validation and second check",
+   "summary": "Valid XML not distinguished from accurate.",
+   "decision": "fixed",
+   "reason": "Valid-but-wrong and invalid samples; schema version.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-045",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2, pp. 337–343, technical metadata and payload",
+   "summary": "Schema and dependencies not packaged.",
+   "decision": "fixed",
+   "reason": "ODD or schema and dependencies in payload; validate from package.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-046",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2, pp. 337–343, bag-info and package",
+   "summary": "Personal contact data in package.",
+   "decision": "fixed",
+   "reason": "Public name only, invented contact, private record separate.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-047",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3, pp. 344–350, rights statement worked example",
+   "summary": "Degree missing for supplied reading.",
+   "decision": "fixed",
+   "reason": "Cross-tab with totals reconciled; gaps have no degree.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  },
+  {
+   "id": "MSP512-R2-048",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4, pp. 351–357, cumulative retrieval",
+   "summary": "No unseen integrated case.",
+   "decision": "fixed",
+   "reason": "Invented integrated case with answers and scoring.",
+   "commit": "1d190ed1ee54e1d066f4a85c21d7f900d71e657f"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "05-03",
+   "05-04",
+   "06-02",
+   "06-04",
+   "07-01",
+   "07-03",
+   "07-04",
+   "08-02",
+   "08-03",
+   "09-01",
+   "09-02",
+   "09-03",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-02",
+   "12-01",
+   "12-02"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
