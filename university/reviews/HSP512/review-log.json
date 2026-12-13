@@ -1,0 +1,1279 @@
+{
+ "course": "HSP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T22:54:49Z",
+  "chat_ended": "2026-12-12T23:09:14Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (84 findings): ChatGPT extracted the whole 357-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (49 findings, ids HSP512-R2-*): a further selective pass at our request over the later lessons. Model not shown in the interface. Facts were checked on pages opened through a fetch tool that returns extracted or summarised text (including the Arabic texts), so these are not character-level checks against printed editions; where excerpts, pages or shelfmarks could not be confirmed, the finding is partial. The source summaries are now labelled as outlines composed for the course.",
+  "review_file": "reviews/HSP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HSP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 35,
+   "medium": 93,
+   "low": 5
+  },
+  "total": 133,
+  "by_decision": {
+   "fixed": 133,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HSP512-001",
+   "severity": "high",
+   "location": "Spec pp. 3–21; 2.4; 12.4",
+   "summary": "The title and historical-research outcome suggest a broad modern historical debate, but the course focuses largely on comparing Sunni gradings and the writing debate.",
+   "decision": "fixed",
+   "reason": "Partial: lesson 2.4 now separates the writing and compilation questions and adds a compact table on Schacht, Juynboll and Motzki with limits, plus Goldziher restated; spec description and module 2 summary say so; no primary passages of these authors are taught.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-002",
+   "severity": "high",
+   "location": "Spec pp. 19–20; 1.4; 8.3; 12.3",
+   "summary": "Eight to ten reports with five assessors each requires at least 40–50 primary-source records, including an early critic, Mamluk scholar and two differently oriented modern scholars per report.",
+   "decision": "fixed",
+   "reason": "Partial: spec brief now says 40 to 50 or more records are needed, to be gathered in modules 8 to 11, that the estimate is untested and that no checked candidate bank is supplied; no bank was built and the 8 to 10 requirement is unchanged.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-003",
+   "severity": "high",
+   "location": "Spec r2–r22 and throughout",
+   "summary": "Most required sources are marked library or purchase; the PDF does not supply persistent access links, editions or extracts for the required readings.",
+   "decision": "fixed",
+   "reason": "Partial: spec now states that many books must be borrowed or bought, that no copies are supplied, and what a learner without them can do; no free editions or extracts were added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-004",
+   "severity": "medium",
+   "location": "Spec r4; 4.2–4.3; 7.3",
+   "summary": "The frequently cited Dickinson 2006 item is the English translation, yet exercises require reading Arabic from an unspecified edition.",
+   "decision": "fixed",
+   "reason": "Partial: Dickinson's English title added to r4 and lessons 4.2 and 4.3; an Arabic edition (Itr, Damascus 1998) named as separate, with no page claimed. Not done: no page or section locators.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-005",
+   "severity": "medium",
+   "location": "Spec terms p. 18; 5.3",
+   "summary": "la asla lahu is defined simply as no chain known; 5.3 itself acknowledges contextual differences between no chain and no reliable basis.",
+   "decision": "fixed",
+   "reason": "glossary gloss now context-dependent and keeps the speaker's words.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-006",
+   "severity": "medium",
+   "location": "Spec pp. 18–19; 4.4; 8.3",
+   "summary": "The early/later glossary treats 300 AH as a universal classification of scholars, although the lesson acknowledges that al-Dhahabi's statement occurs in a dictionary's inclusion context.",
+   "decision": "fixed",
+   "reason": "glossary and lesson 4.4 state that 300 AH is al-Dhahabi's contextual convention, distinct from an operational date rule.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-007",
+   "severity": "medium",
+   "location": "Spec pp. 19–21; all lessons",
+   "summary": "The course advertises 80 hours; 48×70 + 12×60 + 540 + 180 = 4,800 minutes, correct.",
+   "decision": "fixed",
+   "reason": "Partial: spec formative text now breaks down the minutes and says reading and tracing outside lessons are not fully counted; estimate not tested.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-008",
+   "severity": "medium",
+   "location": "1.1 pp. 22–28",
+   "summary": "The claim that a student grading cannot be checked in the same way is framed as if reproducibility were intrinsically unavailable for a grading.",
+   "decision": "fixed",
+   "reason": "1.1 reason, q4 and explanation reworded: documents are verified; grading is not authorised, not said to be uncheckable.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-009",
+   "severity": "medium",
+   "location": "1.1 pp. 25–26",
+   "summary": "The worked example asks how Muslim assessed the six-days-of-Shawwal report and what reason he gave, treating inclusion in his Sahih as an explicit reasoned assessment.",
+   "decision": "fixed",
+   "reason": "worked example names Muslim 1164 and separates inclusion from a report-specific grading; no reason invented.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-010",
+   "severity": "medium",
+   "location": "1.2 pp. 29–35; 9.4",
+   "summary": "The 1996 Leder catalogue is marked 'to be checked'; the facsimile volume is a distinct 2000 publication.",
+   "decision": "fixed",
+   "reason": "Partial: 1996 catalogue kept and 2000 facsimile volume added (confirmed records), with the difference between summaries and images explained. Not done: no entry or folio cross-reference.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-011",
+   "severity": "low",
+   "location": "1.2 pp. 30–35",
+   "summary": "The categorical statement that biographical dictionaries cannot show narrators' reports in full and handbooks cannot show application is overbroad; both genres can contain illustrative reports and practical discussions.",
+   "decision": "fixed",
+   "reason": "qualified as not necessarily or comprehensively.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-012",
+   "severity": "high",
+   "location": "1.3 pp. 37–42; 2.1, 2.4, 3.3, 4.4, 5.1–5.4, 6.1, 7.4, 8.1–8.4, 9.2, 10.3–10.4, 12.1–12.4",
+   "summary": "The text repeatedly requires or suggests teachers, seminars with others, group disagreement records or classmates (e.g. 2.1 'with your teacher', 12.3 q4/review card classmate testing).",
+   "decision": "fixed",
+   "reason": "teacher, group and classmate tasks replaced with solo steps, delayed self-rechecks and model comparison across lessons; self-checks are labelled as not equal to another reader.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-013",
+   "severity": "medium",
+   "location": "1.3 pp. 37–41",
+   "summary": "Quotation marks are treated as a sign that grading is attributed, but a quotation without a named source is still unowned; attributed paraphrase need not use quotation marks.",
+   "decision": "fixed",
+   "reason": "1.3 now makes named owner, exact object and place the test; quotation marks are not the test.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-014",
+   "severity": "medium",
+   "location": "1.4 pp. 44–48; 5.1",
+   "summary": "Tuhfat al-ashraf is presented as a way to find every route; its scope is the Six Books and specified related material, not all surviving routes.",
+   "decision": "fixed",
+   "reason": "Tuhfa scope stated and further searches added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-015",
+   "severity": "medium",
+   "location": "1.4 pp. 45–48",
+   "summary": "The worked example counts six assessors without identifying a report, a single number, or any actual verdict location; the q6 model says six while explicitly naming only five (al-Tirmidhi, Abu Hatim, Ibn Hajar, al-Albani, al-Arna'ut).",
+   "decision": "fixed",
+   "reason": "worked example marked invented and names six assessors; q6 model names all six.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-016",
+   "severity": "high",
+   "location": "2.1 pp. 51–56",
+   "summary": "The three-part layout of Taqyid al-ʿilm and the attribution to al-Khatib of all four reconciliations (including same-sheet writing and temporal abrogation) are asserted without textual locators.",
+   "decision": "fixed",
+   "reason": "Partial: lesson 2.1 now follows the chapter headings of an opened text and separates al-Khatib's own explanation from others; no page locators added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-017",
+   "severity": "high",
+   "location": "2.1 p. 52 c2",
+   "summary": "The made-up phrase 'Do not write from me anything but the Qur'an, lest it be mixed' combines a recognizable hadith with an explanatory clause not part of the familiar Muslim wording.",
+   "decision": "fixed",
+   "reason": "made-up prophetic wording replaced with non-quotation descriptions.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-018",
+   "severity": "medium",
+   "location": "2.1 pp. 51–54",
+   "summary": "Five selected reports are assigned, but the practice then requests counts of all reports in each part, without defining unit (unique report versus repeated chain), inclusion or page ranges.",
+   "decision": "fixed",
+   "reason": "Partial: bounded sample, counting unit and parallel chains defined; no sample count supplied. Not done: no checked sample answer.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-019",
+   "severity": "low",
+   "location": "2.1 p. 50; 2.2 p. 57; 2.3 p. 64",
+   "summary": "The Cook and Motzki citations still contain 'to be checked'.",
+   "decision": "fixed",
+   "reason": "Partial: Cook and Motzki citations confirmed by Crossref records; draft tags removed. Not done: no page locators added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-020",
+   "severity": "medium",
+   "location": "2.2 pp. 57–63",
+   "summary": "Hammam's death is given as c. 131/748 here and c. 131/749 in the specification; 131 AH spans 748–749, and biographical reports differ on his death date.",
+   "decision": "fixed",
+   "reason": "both death-date traditions given (101/102 and 131/132 AH) in lesson and spec; source-name check asked of the learner.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-021",
+   "severity": "high",
+   "location": "2.2 pp. 59–63",
+   "summary": "Agreement of extant recensions is repeatedly said to 'show stability after Ma'mar'; shared downstream ancestry is not proof of the exact wording at Ma'mar's time.",
+   "decision": "fixed",
+   "reason": "agreement now described as consistent with a shared tradition, dating inferences attributed; Muslim formula no longer said to show a fixed order; q3, q4 and card updated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-022",
+   "severity": "medium",
+   "location": "2.2 pp. 60–63",
+   "summary": "The worked example uses report N, five unshown units, and the model supplies 20 identical, two particle and one synonym out of 23 without showing texts.",
+   "decision": "fixed",
+   "reason": "Partial: example and model counts labelled invented; no real aligned report or second practice item could be verified.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-023",
+   "severity": "high",
+   "location": "2.3 pp. 64–70",
+   "summary": "No papyrus number, shelfmark, individual dating range, transcription or plate is given, despite the central objective being Abbott's actual papyri and their dates. 'Some she placed earlier' is unsubstantiated.",
+   "decision": "fixed",
+   "reason": "Partial: added one item (PERF 731 Muwatta folio, Abbott p. 114) and removed the unsupported 'earlier' claim; no inventory, plate or transcription set for hadith items.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-024",
+   "severity": "medium",
+   "location": "2.3 pp. 66–70",
+   "summary": "The reservations about Abbott's dates, sample size and dating by script are assigned collectively to Schoeler/Motzki without identifying who questioned which date.",
+   "decision": "fixed",
+   "reason": "reservations split into Schoeler's published position and unowned general limitations; objective and keys updated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-025",
+   "severity": "medium",
+   "location": "2.3 pp. 67–69; 2.4",
+   "summary": "Reports discouraging writing are automatically listed as evidence against widespread writing, though an injunction can coexist with or even presuppose writing; second/third-century material alone cannot establish prevalence in the first century.",
+   "decision": "fixed",
+   "reason": "2.3 distinguishes direct and retrospective evidence and says injunctions can presuppose writing.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-026",
+   "severity": "high",
+   "location": "2.4 pp. 71–77",
+   "summary": "The worked example attributes a strong claim (no writing until the second century) to vague 'early Western scholarship' and presents Goldziher as its support, even though Goldziher's position is more nuanced and acknowledges early writing.",
+   "decision": "fixed",
+   "reason": "Partial: Goldziher restated; the strong claim is now a labelled sample claim with no author; no page quotation.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-027",
+   "severity": "medium",
+   "location": "2.4 pp. 72–77",
+   "summary": "German-only Sezgin reading is assigned with an unspecified English summary; the learner cannot identify the summary or compare it against the original.",
+   "decision": "fixed",
+   "reason": "Sezgin noted as German; learners without German report a named English study as second-hand.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-028",
+   "severity": "medium",
+   "location": "3.1 pp. 79–83",
+   "summary": "Shu'ba's death is recorded as 160/776 and Yahya al-Qattan as 198/813 while other 198 AH deaths are 814. These may be valid conversions, but without dates or locators readers cannot tell; general Hijri-to-CE equivalents span years.",
+   "decision": "fixed",
+   "reason": "Partial: Hijri years with CE ranges noted and ambiguity explained; no day-level dates.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-029",
+   "severity": "medium",
+   "location": "3.1 pp. 79–83",
+   "summary": "The course says Sufyan al-Thawri is remembered more as a transmitter than a critic, and generalizes from a short selective list that Basra had the greatest concentration of critics.",
+   "decision": "fixed",
+   "reason": "Partial: comparative ranking and the 'more transmitter than critic' remark removed; no quotation of al-Thawri added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-030",
+   "severity": "medium",
+   "location": "3.2 pp. 85–91",
+   "summary": "The blanket label 'their students' conflates generations with documented teacher-student ties; the timeline is specified as 12 critics but asks learners to add all 11 to the previous eight.",
+   "decision": "fixed",
+   "reason": "teacher links now recorded only where documented; 12 stated as a minimum from the 19.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-031",
+   "severity": "medium",
+   "location": "3.2 p. 88",
+   "summary": "fihi nazar is glossed as merely 'there is doubt about him', which may understate al-Bukhari's severe critical usage in many contexts.",
+   "decision": "fixed",
+   "reason": "Arabic phrase preserved; al-Dhahabi's remark in Mizan attributed; no grade assigned.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-032",
+   "severity": "medium",
+   "location": "3.3 pp. 93–98",
+   "summary": "The actual Taqdima section and Arabic reading are never identified by pages; worked example refers to three unidentified Shu'ba reports.",
+   "decision": "fixed",
+   "reason": "Partial: example reports labelled composed; the four praise and four criticism ranks added from Ibn al-Salah's chapter; no Taqdima pages.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-033",
+   "severity": "high",
+   "location": "3.4 pp. 100–105",
+   "summary": "The earliest record is defined as 'the one closest to the critic in the chain of transmission'.",
+   "decision": "fixed",
+   "reason": "earliest witness located redefined; book date, copy, chain and dependence separated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-034",
+   "severity": "medium",
+   "location": "3.4 pp. 102–105",
+   "summary": "If a work is unavailable the learner is told to say plainly it is lost, conflating known loss, unedited manuscript, inaccessible edition and failure to locate.",
+   "decision": "fixed",
+   "reason": "lost, unedited, unavailable and not located now separate statuses.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-035",
+   "severity": "medium",
+   "location": "4.1 pp. 106–112",
+   "summary": "al-Daraqutni is called 'the greatest critic of hidden defects of his age' in the opening in museum voice, even though the lesson subsequently attributes a similar description to al-Dhahabi.",
+   "decision": "fixed",
+   "reason": "unattributed superlative removed; card now names Ibn al-Salah.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-036",
+   "severity": "high",
+   "location": "4.1 pp. 107–112; 11.3",
+   "summary": "The Talkhis is said to 'often agree' with al-Hakim, conflating reproduced wording with independent approval, a distinction the course later stresses.",
+   "decision": "fixed",
+   "reason": "Talkhis described as abridging and repeating; agreement counted only when al-Dhahabi's own.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-037",
+   "severity": "medium",
+   "location": "4.1 pp. 107–112",
+   "summary": "The statement that criticism moved from narrators to collections implies a sharp replacement and overlooks earlier collection-level criticism and later narrator criticism.",
+   "decision": "fixed",
+   "reason": "reframed as new attention to collections alongside continuing criticism.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-038",
+   "severity": "medium",
+   "location": "4.2 pp. 114–119",
+   "summary": "The review cards reduce hasan li-dhatihi to upright narrators of lighter precision and omit connectedness and lack of shudhudh and effective ʿilla; hasan li-ghayrihi lacks independence/appropriate corroboration.",
+   "decision": "fixed",
+   "reason": "conditions restored in keys and cards; more routes alone not enough.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-039",
+   "severity": "high",
+   "location": "4.3 pp. 121–126",
+   "summary": "Ibn al-Salah's position is recast as later authentication being 'at best provisional', a formulation not located in the primary text; Nawawi's reasoning and Ibn Hajar's 'conditions' are also presented without exact passages.",
+   "decision": "fixed",
+   "reason": "'provisional' removed; wording and reason from Ibn al-Salah and al-Nawawi's reply checked against opened texts.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-040",
+   "severity": "high",
+   "location": "4.4 pp. 129–133",
+   "summary": "The continuity side of the modern methodological dispute is repeatedly 'others', unnamed, and both sides are said to agree the early critics had more routes.",
+   "decision": "fixed",
+   "reason": "Partial: al-Malibari's edition confirmed; continuity side now explicitly not attributed because no published proponent was verified.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-041",
+   "severity": "medium",
+   "location": "5.1 pp. 135–140",
+   "summary": "Majmaʿ al-zawa'id is described as covering reports beyond the Six Books with a note on narrators of each.",
+   "decision": "fixed",
+   "reason": "six source collections specified; uniform narrator note claim removed.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-042",
+   "severity": "medium",
+   "location": "5.1 p. 137",
+   "summary": "Lisan al-Mizan is described simply as adding narrators outside the Six Books to Mizan al-iʿtidal.",
+   "decision": "fixed",
+   "reason": "Lisan's selection taken from Ibn Hajar's introduction; not a superset.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-043",
+   "severity": "high",
+   "location": "5.2 pp. 141–147",
+   "summary": "The source-tracing exercises rely on hypothetical quotes from actual scholars without a real entry or full Arabic text.",
+   "decision": "fixed",
+   "reason": "Partial: qultu inside quotations and owner undetermined added; invented entry labelled; no real Nasb or Talkhis entry supplied.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-044",
+   "severity": "medium",
+   "location": "5.3 pp. 149–154",
+   "summary": "The count 'about thirteen hundred' entries in al-Maqasid is too imprecise for an index-based exercise and the phrase maʿnahu sahih is summarized without an actual entry.",
+   "decision": "fixed",
+   "reason": "entry count now 'at least 1,356 in one printing'; meaning-approval kept apart from authentication.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-045",
+   "severity": "high",
+   "location": "5.4 pp. 155–161",
+   "summary": "The bibliography lists al-Suyuti as author of al-Qawl al-musaddad and then distinguishes Ibn Hajar's work with the same title; the well-known Dhayl al-Qawl al-musaddad is by Muhammad Sibghat Allah al-Madrasī (d. 1280 AH), not al-Suyuti.",
+   "decision": "fixed",
+   "reason": "al-Qawl al-musaddad is Ibn Hajar's; al-Madrasi's supplement named separately; al-Suyuti supplement claim removed.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-046",
+   "severity": "medium",
+   "location": "5.4 pp. 156–161",
+   "summary": "Al-Nukat al-badiʿat and al-Taʿaqqubat are offered as alternative titles of a short response without a confirmed edition, and learners are told to check which library title they find.",
+   "decision": "fixed",
+   "reason": "Partial: title variants stated with instruction to record the printing held; no real cross-referenced case supplied.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-047",
+   "severity": "medium",
+   "location": "6.1 pp. 162–168",
+   "summary": "Shakir's edition is described as fifteen volumes and roughly one third of the Musnad but no final report number is given, nor an identified continuation; al-Arna'ut is sometimes treated as sole assessor despite a team.",
+   "decision": "fixed",
+   "reason": "Shakir endpoint (8,099 reports) added; team and signed notes recorded.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-048",
+   "severity": "high",
+   "location": "6.2 pp. 169–175",
+   "summary": "Criticisms of al-Albani are summarized by orientation and unnamed groups instead of specific critics, titles and pages; Amin's research is generic rather than presenting its defined Abu al-Zubayr/Jabir sample and argument.",
+   "decision": "fixed",
+   "reason": "named critics with works where confirmed; Amin's 360 and 125 given as his academic argument; unverified A'zami item removed; no page references.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-049",
+   "severity": "medium",
+   "location": "6.2 pp. 170–175; 7.3",
+   "summary": "The claim that weak routes may raise a report directly to sound merely by being many and not severely weak collapses hasan li-ghayrihi and sahih li-ghayrihi into a single rule.",
+   "decision": "fixed",
+   "reason": "direct raising of weak to sound separated from fair through another and sound from fair; Ibn al-Salah's limit cited in 7.3.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-050",
+   "severity": "high",
+   "location": "6.3 pp. 176–182",
+   "summary": "The objective asks for named principal works of both Ghumari brothers, but ʿAbd Allah's works remain unnamed, and Ahmad's works lack primary bibliographic references; grouping them as uniformly Ashʿari/Sufi obscures individual positions.",
+   "decision": "fixed",
+   "reason": "Partial: Ahmad al-Ghumari's two works confirmed; 'Abd Allah's titles not verified and none named.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-051",
+   "severity": "medium",
+   "location": "6.3 pp. 176–182",
+   "summary": "The author/editor identity of Qawaʿid fi ʿulum al-hadith should be made explicit; the text uses various printings and vague essays on hadith in Maqalat al-Kawthari.",
+   "decision": "fixed",
+   "reason": "Partial: Inha' al-sakan and Abu Ghudda as editor stated; no specific Maqalat essay identified.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-052",
+   "severity": "medium",
+   "location": "6.4 pp. 183–189",
+   "summary": "The table says a chain may be sound but a report weak without explaining the qualified meaning of a chain-only assessment; it may imply a fully assessed chain is sound despite a defect in that very chain.",
+   "decision": "fixed",
+   "reason": "apparent soundness and Ibn al-Salah's distinction, including the critic who states only chain soundness, explained.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-053",
+   "severity": "medium",
+   "location": "7.1 pp. 190–196",
+   "summary": "The namesake example calls al-Thawri and Ibn ʿUyayna 'both reliable' in museum voice, and asserts that different reliability assessments will necessarily change the chain verdict.",
+   "decision": "fixed",
+   "reason": "narrator judgments attributed to critics the learner cites; verdict 'may' change.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-054",
+   "severity": "high",
+   "location": "7.2 pp. 197–203",
+   "summary": "The three-class list is presented as al-Dhahabi's but mixes a specific passage with names 'others have added'; the rule about a lenient critic's fault is also attributed wholesale.",
+   "decision": "fixed",
+   "reason": "list replaced with the names and rule from an opened copy of al-Dhahabi's introduction; later additions labelled as others'; objective and keys updated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-055",
+   "severity": "high",
+   "location": "7.3 pp. 204–210",
+   "summary": "Al-Shafi'i's conditions for accepting mursal are expressed as alternatives including 'or that the Successor be one of the senior ones'.",
+   "decision": "fixed",
+   "reason": "al-Shafi'i's conditions rewritten from al-Risala; seniority is eligibility, not support.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-056",
+   "severity": "high",
+   "location": "7.3 pp. 204–210",
+   "summary": "Malik, Abu Hanifa and Ahmad are grouped as accepting the mursal of a trustworthy Successor, without specific school texts or distinguishing Ahmad's qualified use and variants of his transmitted positions.",
+   "decision": "fixed",
+   "reason": "positions taken from Ibn Hajar's report and al-Nawawi, not as blanket school rules.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-057",
+   "severity": "medium",
+   "location": "7.3 pp. 204–210",
+   "summary": "The source on weak reports in virtues is marked 'to be checked'; separate accepting transmission, acting on a report and calling it authentic.",
+   "decision": "fixed",
+   "reason": "al-Sakhawi and al-Kifaya checked; transmitting, acting and authenticating separated; Ibn Mahdi misattribution replaced by the names found in the chapter.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-058",
+   "severity": "medium",
+   "location": "7.4 pp. 211–217",
+   "summary": "The typology codes 'further route' as different information and 'weighing narrator' as difference in assessment.",
+   "decision": "fixed",
+   "reason": "Partial: stated and inferred reasons separated, multiple codes and a composed two-code case added. Not done: the two-code case is composed, not real.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-059",
+   "severity": "medium",
+   "location": "8.1 pp. 218–224",
+   "summary": "The National Academies definition of reproducibility is adapted to textual research, but identical coding is not guaranteed by source access; a difference in interpretation can be legitimate.",
+   "decision": "fixed",
+   "reason": "traceability, transcription and coding agreement distinguished; repeat coding added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-060",
+   "severity": "high",
+   "location": "8.2 pp. 225–231; 11.1–11.2",
+   "summary": "The field 'Arabic term' is defined as Arabic words 'in transliteration' and then repeatedly described as exact Arabic.",
+   "decision": "fixed",
+   "reason": "schema now stores Arabic script, search form, transliteration and gloss separately.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-061",
+   "severity": "high",
+   "location": "8.2 pp. 225–231; 8.4",
+   "summary": "The schema lacks an explicit route/chain identifier and sufficient variant identifier, although it distinguishes chain, report and narrator levels; opening words alone cannot identify a chain-specific judgment.",
+   "decision": "fixed",
+   "reason": "entity type, IDs, scope, witness, claimant and judgment date added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-062",
+   "severity": "high",
+   "location": "8.3 pp. 232–238",
+   "summary": "The protocol example uses five reports and three assessors instead of eight to ten and five; 'once fixed, the list does not change' conflicts with logged amendments, and counting reported assessments may conflict with the at-source rubric.",
+   "decision": "fixed",
+   "reason": "protocol example now ten reports and five assessors; versioned amendments; repeated quotation counted once.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-063",
+   "severity": "medium",
+   "location": "8.4 pp. 239–245",
+   "summary": "A 'silent assessment' node risks modeling silence as an assessment; the work author is assumed to be an assessor and edition editor provenance is underspecified.",
+   "decision": "fixed",
+   "reason": "silence and absence are observations; person roles separated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-064",
+   "severity": "medium",
+   "location": "9.1 pp. 246–252",
+   "summary": "The example gives Mustadrak 1/123 for an unspecified report and alleged agreement; the number looks genuine but has no edition or report identity.",
+   "decision": "fixed",
+   "reason": "Partial: dummy reference labelled invented; no sourced counterexample added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-065",
+   "severity": "medium",
+   "location": "9.2 pp. 253–259",
+   "summary": "Differing grades between editions may come from authorial revision, recension, editor's interpolation, or different reports.",
+   "decision": "fixed",
+   "reason": "Partial: lineage, apparatus and editor judgment separated; no real edition extracts supplied.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-066",
+   "severity": "medium",
+   "location": "9.3 pp. 260–266",
+   "summary": "Samaʿ is defined as including qira'a ʿala al-shaykh and then the combined category is called the highest mode.",
+   "decision": "fixed",
+   "reason": "audition and reading to the shaykh now separate with disputed ranking; course confers no licence.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-067",
+   "severity": "high",
+   "location": "9.4 pp. 267–273",
+   "summary": "The manuscript lab offers a synthetic certificate with X/Y/Z and no identifiable manuscript, shelfmark, folio or image; the objective requires reading a real facsimile and extracting persons, dates and places.",
+   "decision": "fixed",
+   "reason": "Partial: certificate stated to be a composed template; facsimile volume named as uninspected candidate; no real certificate or key.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-068",
+   "severity": "medium",
+   "location": "9.4 pp. 269–270",
+   "summary": "The certificate is said to establish the copy was 'probably checked', relationships, and potentially ownership.",
+   "decision": "fixed",
+   "reason": "session, hearing, ownership, collation and inference distinguished; unknown fields stay unknown.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-069",
+   "severity": "medium",
+   "location": "10.1 pp. 275–280",
+   "summary": "Sayeed's four periods are attributed with sweeping dates and reasons but no chapter/page; the historical examples do not explicitly represent the decline period. ʿAmra's death date is disputed; 463 AH spans 1070–1071.",
+   "decision": "fixed",
+   "reason": "Partial: periods now follow Sayeed's four chapter titles; decline-period example left to the learner with its page; no page citations.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-070",
+   "severity": "medium",
+   "location": "10.1 pp. 275–280",
+   "summary": "Al-Dhahabi's statement that he knew no woman accused of fabrication or abandoned is paraphrased without a location; it must not be inflated into blanket narrator reliability.",
+   "decision": "fixed",
+   "reason": "Mizan sentence confirmed in an opened text and limited to what it says.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-071",
+   "severity": "medium",
+   "location": "10.2 pp. 281–287",
+   "summary": "The ʿAmr b.",
+   "decision": "fixed",
+   "reason": "chain spelled out, pronoun ambiguity and critics' views attributed from an opened entry.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-072",
+   "severity": "medium",
+   "location": "10.2 pp. 282–287",
+   "summary": "The ruler asking who leads learning in each city is an unnamed anecdote, while claims about family writing, regional expertise and geographic centers are broad and unsourced.",
+   "decision": "fixed",
+   "reason": "unsourced ruler anecdote removed; regional list labelled chosen examples.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-073",
+   "severity": "medium",
+   "location": "10.3 pp. 288–294",
+   "summary": "Graph analysis asks whether shared teachers/sources correlate with agreement; shared sources can cause dependent observations, and death-date/city nodes alone can be misleading.",
+   "decision": "fixed",
+   "reason": "source dependence, uncertainty, roles added; shared background not treated as dependence.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-074",
+   "severity": "medium",
+   "location": "10.4 pp. 295–301",
+   "summary": "The statement that a critic who weakens a report 'usually says why' is unsubstantiated and conflicts with the repeated treatment of bare verdicts.",
+   "decision": "fixed",
+   "reason": "'usually says why' removed; bare verdicts and motive claims distinguished.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-075",
+   "severity": "high",
+   "location": "11.1 pp. 302–308",
+   "summary": "Grouping sahih and sahih li-ghayrihi as 'agreeing in family' risks imposing an equivalence between scopes and historical terms; death date sorting can be mistaken for chronological ordering of individual judgments.",
+   "decision": "fixed",
+   "reason": "same object and scope, exact versus family grouping, date proxy labelled.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-076",
+   "severity": "medium",
+   "location": "11.2 pp. 309–315",
+   "summary": "Example claims Ibn Hajar replies to al-Daraqutni about a connected form supported by a second student without an actual hadith or page; this may be a fictional case rather than a historical response.",
+   "decision": "fixed",
+   "reason": "exchange replaced with letter scholars labelled invented; reply distinguished from parallel assessment.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-077",
+   "severity": "high",
+   "location": "11.3 pp. 316–322",
+   "summary": "The account of Abu Dawud's salih includes multiple later interpretations; the modern positions and the sides on al-Dhahabi's silence are left as unnamed 'some writers'/'other scholars'.",
+   "decision": "fixed",
+   "reason": "Partial: Ibn al-Salah, al-Nawawi, Ibn Kathir, Ibn Hajar and 'Awwama named; modern positions on al-Dhahabi's silence left unnamed and said so.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-078",
+   "severity": "medium",
+   "location": "11.4 pp. 323–329",
+   "summary": "Neutrality checks focus on individual evaluative words and counts; one can imply a verdict through selective quotations, headings, causal structure or unequal inclusion without any flagged term.",
+   "decision": "fixed",
+   "reason": "coverage and argument checklist and a biased and neutral pair added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-079",
+   "severity": "medium",
+   "location": "12.1 pp. 330–336",
+   "summary": "The random-start example uses a die for every fourth record without specifying how to handle 5 or 6; adding records to cover omitted assessors changes inclusion probabilities; the combined raw error rate is not a probability-sample estimate of the whole dataset.",
+   "decision": "fixed",
+   "reason": "die reroll, separate supplement, nonresponse and denominators stated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-080",
+   "severity": "medium",
+   "location": "12.1 pp. 330–336",
+   "summary": "The model reports 3/11 ≈27%, example 2/10=20%, and teaching example 3/30=10% (correct); however, no rule addresses zero rechecked records or systematic missingness.",
+   "decision": "fixed",
+   "reason": "undefined rate, inaccessible counts and sensitivity example added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-081",
+   "severity": "medium",
+   "location": "12.2 pp. 337–343",
+   "summary": "The attribution check passes a sentence simply if it has an owner/reference, even if the reference points to the wrong wording or source or the judgment concerns another route.",
+   "decision": "fixed",
+   "reason": "five-point match for owner, words, object, source and scope; seeded error with answer.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-082",
+   "severity": "medium",
+   "location": "12.3 pp. 344–350",
+   "summary": "The appendix statement says it shows what each assessor said about each report, despite absent and unlocated records.",
+   "decision": "fixed",
+   "reason": "claims limited to located assessments; FAIR four taught separately; licence own data only.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-083",
+   "severity": "medium",
+   "location": "12.4 pp. 351–357",
+   "summary": "The final historical recap groups Ibn Abi Hatim's fourth-century compilation with third-century critics, omits the early written evidence and the modern historical-method debate, and its defense examples include unlocatable asserted cases.",
+   "decision": "fixed",
+   "reason": "Partial: compiler date separated from critics, early evidence and method debate recalled; the source case is al-Dhahabi's rule, checked by the learner.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-084",
+   "severity": "high",
+   "location": "All modules 1.1–12.4, Read the source / Worked example / model answers",
+   "summary": "A systemic pattern is pseudo-extracts labelled paraphrase with no page, then 'correct this summary where it differs'; named historical scholars are sometimes assigned invented example words with page/no. placeholders.",
+   "decision": "fixed",
+   "reason": "Partial: every passage relabelled as a composed outline that is not a quotation, worked examples and model answers marked as unchecked; authentic excerpts with edition and locator were not supplied.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-001",
+   "severity": "medium",
+   "location": "3.3, pp. 93–98, Learn / q4 / review cards",
+   "summary": "The lesson treats Dickinson’s interpretive reading as the only answer to why the introduction ends with particular critics; it supplies no parallel account of Ibn Abi Hatim’s own stated purpose for the work.",
+   "decision": "fixed",
+   "reason": "author's stated purpose recorded before Dickinson; counterexample task added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 94–95, qualities and ranks",
+   "summary": "The qualities are introduced as qualities Ibn Abi Hatim ascribes, even though the teaching later describes reports transmitted from others.",
+   "decision": "fixed",
+   "reason": "speaker, recorder and framing fields added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-003",
+   "severity": "medium",
+   "location": "3.4, pp. 100, 104, c1 and q1",
+   "summary": "The named transmitter is treated as determining the earlier book.",
+   "decision": "fixed",
+   "reason": "named transmitter taught as a lead; immediate source verified or unresolved; q1 updated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-004",
+   "severity": "low",
+   "location": "3.4, p. 101, c2",
+   "summary": "The categories “abridgement” and “context dropped” are not mutually exclusive: deleting a qualification or comparative context is itself an abridgement.",
+   "decision": "fixed",
+   "reason": "labels can co-occur.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-005",
+   "severity": "medium",
+   "location": "4.1, pp. 107, 110, c1 / q1",
+   "summary": "The c1 keyed answer calls the Mustadrak “sound reports the two did not include” without an attribution.",
+   "decision": "fixed",
+   "reason": "keys say reports al-Hakim judged sound, including by both or one compiler's criteria.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-006",
+   "severity": "medium",
+   "location": "4.1, p. 107, al-Hakim’s works",
+   "summary": "The History of Nishapur is said to survive “in part” without distinguishing fragments of the lost original from abridgements and citations in other works.",
+   "decision": "fixed",
+   "reason": "original stated lost; Persian version and quotations distinguished.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-007",
+   "severity": "medium",
+   "location": "4.1, pp. 108–112, Brown’s canonisation / q5",
+   "summary": "The history of canonisation is presented only as Brown’s four-step narrative; the lesson does not independently explain the classical distinction between the authority of the two books and the treatment of specific disputed reports.",
+   "decision": "fixed",
+   "reason": "Ibn al-Salah's statement and exception given first; Ilzamat and Tatabbu' separated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-008",
+   "severity": "high",
+   "location": "4.2, pp. 114–118, Ibn al-Salah two kinds / c2 / q6",
+   "summary": "The first kind is taught as a supported report with a narrator of undetermined standing, but the exercise omits the exclusion of frequent error, accusation of lying and other disqualifying conduct and the requirement of absence of shudhudh/nakara.",
+   "decision": "fixed",
+   "reason": "missing qualifications restored from an opened reproduction.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-009",
+   "severity": "medium",
+   "location": "4.2, pp. 115, 118–119, Ibn Hajar / c3 / final card",
+   "summary": "The wording “Ibn Hajar named them” and the question “Who named these two kinds?” assert historical priority without demonstrating it.",
+   "decision": "fixed",
+   "reason": "priority claim replaced by use and systematisation.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-010",
+   "severity": "medium",
+   "location": "4.3, pp. 123–126, worked example, q1, summary",
+   "summary": "The summary and q1 explanation turn Ibn al-Salah’s concern about modes of reception, reliance on written copies and diminished precision among later transmitters into “the weakness of later chains”.",
+   "decision": "fixed",
+   "reason": "context of the remark stated; late book chains distinguished from the original isnad.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-011",
+   "severity": "high",
+   "location": "4.4, pp. 127–133, al-Malibari / c2",
+   "summary": "The presentation makes the modern methodological distinction primarily a chronological division at 300 AH. Al-Malibari explicitly says the comparison concerns two methods, not an exhaustive delimitation of their individual adherents, and distinguishes the methods of hadith critics and jurists.",
+   "decision": "fixed",
+   "reason": "Partial: lesson says method groups are not the same as a date line; al-Malibari's introduction could not be opened, so his wording is not quoted.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-012",
+   "severity": "low",
+   "location": "4.4, p. 127, bibliography [malibari]",
+   "summary": "The citation is explicitly marked “to be checked” although the 2001 Dar Ibn Hazm edition and author can be corroborated.",
+   "decision": "fixed",
+   "reason": "second edition 1422/2001 confirmed; draft marker removed.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-013",
+   "severity": "medium",
+   "location": "5.1, pp. 134–139, table and bibliography",
+   "summary": "The table labels nine scholars as eight, then asks the learner to choose eight, whereas q6 requires five and the course specification asks for eight.",
+   "decision": "fixed",
+   "reason": "nine listed, eight core named, five a warm-up.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-014",
+   "severity": "medium",
+   "location": "5.1, p. 135 and p. 138, al-Zayla’i",
+   "summary": "The surname alone is insufficient for an author-identification exercise because two well-known al-Zayla’is are easily confused: the hadith source-tracer and the Hanafi jurist who wrote Tabyin al-haqa’iq.",
+   "decision": "fixed",
+   "reason": "full name of Jamal al-Din al-Zayla'i and the distinct Fakhr al-Din added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-015",
+   "severity": "medium",
+   "location": "5.1, p. 136, dictionaries of the period",
+   "summary": "The claim that Taqrib al-Tahdhib reduces “each narrator to a one-line assessment” omits name, tabaqa, dates where supplied, collection sigla and other identity data.",
+   "decision": "fixed",
+   "reason": "entry structure described with a real Taqrib entry summarised.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-016",
+   "severity": "medium",
+   "location": "5.2, p. 143–144, comparing source-tracing books",
+   "summary": "Learners are told to record al-Zayla’i as Ibn Hajar’s source where wording repeats.",
+   "decision": "fixed",
+   "reason": "explicit citation, documented dependency and similarity separated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-017",
+   "severity": "medium",
+   "location": "5.3, pp. 149–151, terms for no known chain",
+   "summary": "“It is from the words of X” and “it is not a report” are placed in a single group of terms for reports with no known chain.",
+   "decision": "fixed",
+   "reason": "source not found, attribution denied and alternative speaker separated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-018",
+   "severity": "medium",
+   "location": "5.4, p. 156–157, Ibn Arraq’s synthesis",
+   "summary": "The description suggests every entry gives Ibn al-Jawzi’s verdict and al-Suyuti’s response.",
+   "decision": "fixed",
+   "reason": "three-part arrangement taken from Ibn 'Arraq's introduction; absence is not agreement.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-019",
+   "severity": "medium",
+   "location": "6.1, p. 163, two editions / c1",
+   "summary": "The Risala numbering is called “the standard reference numbering”, a stronger assertion than the lesson’s own evidence establishes.",
+   "decision": "fixed",
+   "reason": "'widely used' and edition crosswalk.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-020",
+   "severity": "medium",
+   "location": "6.2, pp. 169–175, publication history",
+   "summary": "The series bibliographies give 1995 onward and 1992 onward without telling readers these refer to particular Riyadh printings rather than the origins of the series.",
+   "decision": "fixed",
+   "reason": "Partial: series dates labelled as Ma'arif printings; printing to be recorded. Not done: no title-page details of a specific printing.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-021",
+   "severity": "medium",
+   "location": "6.3, p. 177, al-Kawthari and al-Mubarakfuri",
+   "summary": "The named Ta’nib al-Khatib is not included as an actual bibliographic entry; Maqalat is cited instead, and the fuller title is absent.",
+   "decision": "fixed",
+   "reason": "full Ta'nib title added and distinguished from Maqalat.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-022",
+   "severity": "medium",
+   "location": "6.4, p. 184, table of terms",
+   "summary": "The table equates sahih li-ghayrihi and sahih bi-shawahidihi as a single phrase.",
+   "decision": "fixed",
+   "reason": "two expressions kept separate in the table and rules.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-023",
+   "severity": "high",
+   "location": "7.1, p. 191, c1 answer key",
+   "summary": "The exercise marks a second Companion’s mildly weak route and a follower via another student categorically as “Strengthens”, although its explanation says only “may raise”.",
+   "decision": "fixed",
+   "reason": "three categories of potential corroboration, possible defect and not enough information; no grade.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-024",
+   "severity": "high",
+   "location": "7.3, pp. 205–206, unknown narrator",
+   "summary": "Majhul al-ayn is defined as a narrator with only one known student without qualifying the role of explicit accreditation; majhul al-hal is defined solely as having no recorded verdict, with no distinction between unknown outward and inward standing.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's definitions from Nuzha.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-025",
+   "severity": "medium",
+   "location": "7.4, pp. 212–215, testing typology / counting",
+   "summary": "The lesson correctly permits multiple codes and admits that counts may exceed cases, but its test tells learners to merge overlapping categories merely when they cannot choose.",
+   "decision": "fixed",
+   "reason": "independent dimensions and a composed two-code case.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-026",
+   "severity": "medium",
+   "location": "8.1, pp. 219–222, chain of verification",
+   "summary": "The definition treats a missing page as necessarily breaking the verification chain even where stable hadith/entry identifiers, chapter and exact incipit locate the passage uniquely.",
+   "decision": "fixed",
+   "reason": "other precise locators allowed; born-digital editions, facsimiles and transcriptions distinguished.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-027",
+   "severity": "medium",
+   "location": "8.2, pp. 226–228, fields and translation",
+   "summary": "A fixed English rendering must be reused every time the same Arabic term appears, even though the lesson teaches that terms have author-specific meanings.",
+   "decision": "fixed",
+   "reason": "literal gloss kept consistent; contextual meaning a separate attributed field.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-028",
+   "severity": "high",
+   "location": "8.2, pp. 226–228, record schema",
+   "summary": "The stated reason field uses a binary value “reason” or “no reason stated”.",
+   "decision": "fixed",
+   "reason": "reason status values added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-029",
+   "severity": "medium",
+   "location": "8.3, pp. 233–234, repeated assessments and inclusion",
+   "summary": "Choosing the “latest” assessment presupposes a reliable chronology of composition, revision or utterance; printing date and death date cannot establish the date a judgement was made.",
+   "decision": "fixed",
+   "reason": "all records kept; display rule separate; date certainty marked.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-030",
+   "severity": "high",
+   "location": "8.4, pp. 240–241, c2 completeness key",
+   "summary": "The purported complete graph record is defined in c2 by term, level, assessor and edition/location links alone, omitting the actual report link, reason status, ownership and provenance required by the schema.",
+   "decision": "fixed",
+   "reason": "full mandatory fields; secondary versus verified completeness.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-031",
+   "severity": "medium",
+   "location": "9.1, pp. 247–248, classification of alterations",
+   "summary": "The seven categories mix quotation accuracy, bibliographic accuracy and retrieval outcome.",
+   "decision": "fixed",
+   "reason": "retrieval, wording, attribution and scope, and locator recorded separately.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-032",
+   "severity": "medium",
+   "location": "9.2, p. 254, edition quality criteria / c2",
+   "summary": "The number and age of manuscripts are presented as key quality criteria without emphasising independent textual ancestry or that a later checked copy may be more informative than an early corrupt copy.",
+   "decision": "fixed",
+   "reason": "descent, recension, collation and independence added.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-033",
+   "severity": "medium",
+   "location": "9.3, pp. 261–263, short chains",
+   "summary": "Fewer links are presented as fewer chances of error without explaining that this is a rationale for seeking uluww, not a guarantee or a sufficient indicator of textual reliability; a longer route may have stronger transmitters or a better documented text.",
+   "decision": "fixed",
+   "reason": "rationale attributed to Ibn Hajar, absolute and relative elevation, no judgment from length.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-034",
+   "severity": "medium",
+   "location": "9.3, p. 262, Davidson / transmission culture",
+   "summary": "“Books whose texts were secure” overstates textual stability after canonisation and conflicts with 9.2’s variant readings and 9.4’s manuscript practices.",
+   "decision": "fixed",
+   "reason": "secure-text claim replaced.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-035",
+   "severity": "medium",
+   "location": "9.4, p. 269, extraction and uncertainty",
+   "summary": "Question marks and an “illegible” label are recommended but there is no distinction between missing material due to damage, a doubtful reading, supplied expansion of an abbreviation, and editorial reconstruction.",
+   "decision": "fixed",
+   "reason": "transcription key for lacuna, doubtful reading, expansion, reconstruction and illegible.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-036",
+   "severity": "medium",
+   "location": "10.1, pp. 275–280, review of women transmitters",
+   "summary": "The lesson frames women’s participation predominantly through a modern periodisation; the biographical teaching should distinguish transmission of texts, teaching, juristic authority and criticism instead of treating every person called a transmitter as occupying the same role.",
+   "decision": "fixed",
+   "reason": "Partial: roles recorded per notice. Not done: classical notices per woman not cited.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-037",
+   "severity": "medium",
+   "location": "10.3, pp. 289–290, uses links",
+   "summary": "A work-use edge from an assessor to an entire book is treated as evidence for dependence of a specific judgement.",
+   "decision": "fixed",
+   "reason": "uses and relies-on links separated.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-038",
+   "severity": "medium",
+   "location": "10.4, p. 296, c1",
+   "summary": "The keyed proposition “If affiliation discredits one side, it discredits all” is not a logically valid inference: contextual evidence could differ in kind or relevance across assessors.",
+   "decision": "fixed",
+   "reason": "affiliation alone does not show a judgment wrong.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-039",
+   "severity": "medium",
+   "location": "11.1, pp. 303–305, marks and table accessibility",
+   "summary": "The marks for silent, not treated and not located omit works unavailable and assessments not checked even though earlier protocol and later audit distinguish these.",
+   "decision": "fixed",
+   "reason": "statuses added as text labels, multiple per cell.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-040",
+   "severity": "medium",
+   "location": "11.2, p. 311, model paragraph / p. 314 q6",
+   "summary": "The model says an assessor calls a report gharib with no reason, then compares it as a verdict alongside munkar and hasan li-ghayrihi.",
+   "decision": "fixed",
+   "reason": "gharib recorded as a transmission remark, not a grade.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-041",
+   "severity": "medium",
+   "location": "11.3, p. 318, c2 answer key",
+   "summary": "A narrator being criticised in Mizan is automatically classified as evidence against agreement on a Mustadrak report.",
+   "decision": "fixed",
+   "reason": "explicit disagreement, possible tension and insufficient evidence.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-042",
+   "severity": "low",
+   "location": "11.4, p. 324, neutral alternatives table",
+   "summary": "The table treats “shows” as always loaded.",
+   "decision": "fixed",
+   "reason": "observational 'shows' retained.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-043",
+   "severity": "high",
+   "location": "12.1, p. 335–336, q6 model calculation",
+   "summary": "The sample contains 12 of 48 records plus one additional al-Hakim record = 13. The answer accounts for only 11 rechecked + one unavailable = 12. One sampled record is unaccounted for.",
+   "decision": "fixed",
+   "reason": "12 random records (11 rechecked, one unavailable, 3/11) plus a separate supplement, 13 in all.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-044",
+   "severity": "medium",
+   "location": "12.1, p. 332, “Why a quarter”",
+   "summary": "The statement that one quarter gives enough records to determine whether errors are rare or common is unsupported for all dataset sizes and error frequencies.",
+   "decision": "fixed",
+   "reason": "a quarter described as a workload convention.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-045",
+   "severity": "medium",
+   "location": "12.2, pp. 338–340, fairness test / c2",
+   "summary": "Fairness is assessed by comparable length of treatment and what a scholar “would accept”.",
+   "decision": "fixed",
+   "reason": "observable fidelity criteria replace length and hypothetical approval.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-046",
+   "severity": "medium",
+   "location": "12.3, pp. 345–346, appendix and editions",
+   "summary": "The appendix requires a full record and a summary table but provides no explicit versioned crosswalk between claim IDs, assessment records and the original image/text evidence.",
+   "decision": "fixed",
+   "reason": "stable IDs, crosswalk, manifest and superseded records.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-047",
+   "severity": "high",
+   "location": "12.4, p. 354, Read the source",
+   "summary": "The supposed paraphrase of Ibn al-Salah’s opening adds the clause “it is not held only by the people of truth.” This is not in the located opening paragraph, which instead praises the discipline, mentions accomplished scholars who devote themselves to it and criticises those who disdain it.",
+   "decision": "fixed",
+   "reason": "unsupported clause removed; opening checked against an opened text.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-048",
+   "severity": "medium",
+   "location": "12.4, p. 355, q3 answer key",
+   "summary": "The key approves “Two assessments could not be located (Appendix F)”.",
+   "decision": "fixed",
+   "reason": "Appendix H, with parts A to H listed.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  },
+  {
+   "id": "HSP512-R2-049",
+   "severity": "medium",
+   "location": "12.4, pp. 352–356, six standards / c3",
+   "summary": "“The writer decides which scholar is right” is marked not carrying over, and the prose extends the no-verdict boundary to any capstone topic.",
+   "decision": "fixed",
+   "reason": "no rulings or hadith grading carried over; academic evaluation in other fields allowed.",
+   "commit": "12a2d7cad3945d5beb82beb6a9f5fa51aaac0ab4"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-04",
+   "06-02",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-02",
+   "09-03",
+   "10-01",
+   "10-04",
+   "11-01",
+   "11-03",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
