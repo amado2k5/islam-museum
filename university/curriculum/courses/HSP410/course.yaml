@@ -69,7 +69,7 @@ modules:
       - { n: 4, kind: reading, minutes: 75, title: { en: "The early topical compilations: 'Abd al-Razzaq and Ibn Abi Shayba", ar: "المصنفات الأولى: عبد الرزاق وابن أبي شيبة" }, objectives: ["Read a chapter of each in Arabic and classify each report by its source", "Describe how each compilation was transmitted and edited", "Summarise how Motzki used the compilation of 'Abd al-Razzaq as a historical source"] }
   - n: 3
     title: { en: "The musnad: Ahmad b. Hanbal and others", ar: "المسانيد: مسند أحمد وغيره" }
-    summary: { en: "A musnad arranges reports under the Companion who narrated them, and so serves someone who seeks all that a Companion transmitted, not someone who seeks the reports on a legal question. You study Ahmad's Musnad: its arrangement, what his son 'Abd Allah and al-Qati'i added, what Ahmad is reported to have said of it, and what later scholars wrote about the standing of its contents. You then look at other works of the genre, including al-Bazzar's, which notes hidden defects." }
+    summary: { en: "A musnad arranges reports under the Companion who narrated them, and so serves someone who seeks what the book holds from a Companion, not someone who seeks the reports on a legal question. You study Ahmad's Musnad: its arrangement, what his son 'Abd Allah and al-Qati'i added, what Ahmad is reported to have said of it, and what later scholars wrote about the standing of its contents. You then look at other works of the genre, including al-Bazzar's, which notes hidden defects." }
     outcomes: [HSP410.O1, HSP410.O3, HSP410.O7]
     practice_minutes: 60
     practice: { en: "Find three reports in the Musnad from the name of their Companion and identify which are additions of 'Abd Allah; summarise two scholarly statements on the standing of the Musnad's contents with their sources; compare the arrangement of three works of the genre." }
@@ -96,7 +96,7 @@ modules:
     outcomes: [HSP410.O1, HSP410.O4, HSP410.O5]
     practice_minutes: 60
     practice: { en: "Classify the headings of one book of the Sahih by kind and state the link of each to its reports as a commentator explains it; follow one report through all its repetitions and note what changes; mark the suspended reports in two chapters and the form of each." }
-    primary_source: { en: "al-Bukhari, al-Jami' al-sahih, one short book with all its headings and suspended reports, read beside the third and fourth chapters of Ibn Hajar's Hady al-sari, in Arabic." }
+    primary_source: { en: "al-Bukhari, al-Jami' al-sahih, one short book with all its headings and suspended reports, read beside the third and fourth chapters of Ibn Hajar's Hady al-sari, and the part of his second chapter on the headings, in Arabic." }
     lessons:
       - { n: 1, kind: lesson, minutes: 75, title: { en: "The chapter headings and their kinds", ar: "التراجم وأنواعها" }, objectives: ["Distinguish a plain heading from one that needs inference", "Explain a heading with no report beneath it and a chapter with no heading", "Name two works written to explain the headings"] }
       - { n: 2, kind: reading, minutes: 75, title: { en: "Cutting and repeating a report", ar: "تقطيع الحديث وتكراره" }, objectives: ["Read the chapter of Hady al-sari on cutting and repetition in Arabic", "State the reasons Ibn Hajar gives for repetition", "Trace one report through its repetitions and record the differences of chain and wording"] }
@@ -128,7 +128,7 @@ modules:
       - { n: 4, kind: lesson, minutes: 75, title: { en: "al-Nasa'i: the large and the small Sunan", ar: "النسائي: السنن الكبرى والمجتبى" }, objectives: ["Describe the relation of the two works and the debate over who made the selection", "Explain how al-Nasa'i notes differences among narrators within his chapters", "Report what scholars said of his strictness in narrators"] }
   - n: 8
     title: { en: "al-Tirmidhi and Ibn Maja", ar: "الترمذي وابن ماجه" }
-    summary: { en: "Al-Tirmidhi's Jami' is the most explicit of the Six: after each report he gives a judgment in terms of his own, names other Companions who narrated on the subject and says what the jurists did with it. You read the book of defects that closes the Jami', where he explains his terms, and study Ibn Rajab's commentary on it. You then turn to Ibn Maja and to the history of how his book came to be counted as the sixth." }
+    summary: { en: "Al-Tirmidhi's Jami' is the most explicit of the Six: after a report he often gives a judgment in terms of his own, names other Companions who narrated on the subject and says what the jurists did with it, though not every chapter has all of these. You read the book of defects that closes the Jami', where he explains his terms, and study Ibn Rajab's commentary on it. You then turn to Ibn Maja and to the history of how his book came to be counted as the sixth." }
     outcomes: [HSP410.O1, HSP410.O3, HSP410.O4, HSP410.O7]
     practice_minutes: 60
     practice: { en: "Read ten of al-Tirmidhi's judgments and classify the terms he uses; set out three explanations scholars give of his compound term for a report that is both good and sound; list three books that different scholars counted as the sixth, with who counted each." }
@@ -241,19 +241,19 @@ terms:
   - { term: al-kutub al-sitta, ar: الكتب الستة, gloss: { en: "The Six Books: the two Sahihs and the four Sunan, with the sixth counted differently by some." } }
   - { term: tabaqat kutub al-hadith, ar: طبقات كتب الحديث, gloss: { en: "The ranks into which scholars such as Shah Wali Allah ordered the hadith books." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on compilers, dates and terms and closes with practice on a real chapter or preface, with feedback on each answer. Every module ends with a practice set. Nothing is timed and everything can be repeated; later attempts draw different chapters." }
+  formative: { en: "Every lesson opens with a short recall check on compilers, dates and terms and closes with practice on a chapter or preface, with feedback on each answer. Nothing is timed and everything can be repeated; a repeat shows the same items and does not draw new chapters. The module practice sets described with each module are planned: the site does not yet offer them as separate sets, so for now the exercises of each module's lessons carry its practice. The 80 notional hours are the sum of four parts: 48 lessons of about 75 minutes (60 hours), 12 module practice periods (12 hours), the profile (5 hours) and the final (3 hours); all of these times are estimates, not timers. Where a lesson task names a whole chapter, several editions or a commentary, a short passage of a few reports in one edition is enough to do the task, and the wider reading is an optional extension; locating a text is not counted in the estimate." }
   authentic:
     title: { en: "A documented profile of one compiler's method" }
     minutes: 300
-    brief: { en: "Choose one compiler studied in the course and one chapter of his book of at least ten reports. Read the chapter in Arabic and write 1,500 to 1,800 words describing his method under six headings: selection, arrangement, repetition, headings, terms and comments. Support each point first from the compiler's own words where he left any, then from the chapter, then from a named scholar who studied him. Compare his treatment of two of the reports with the way two other compilers present them. State the recension and the edition you used. Where scholars disagree about his conditions, report the disagreement with its parties. Do not grade any report yourself: where a grading is relevant, quote the scholar who gave it." }
+    brief: { en: "Choose one compiler studied in the course and one chapter of his book of at least ten reports; for a musnad or a lexicon, which has no topical chapters, take a run of at least ten consecutive reports from one Companion's or one teacher's section. Read the chapter in Arabic and write 1,500 to 1,800 words describing his method under six headings: selection, arrangement, repetition, headings, terms and comments. Support each point first from the compiler's own words where he left any (where he left no preface or letter, say so, and use his title, his headings and any reported statements, each marked as what it is), then from the chapter, then from a named scholar who studied him. Compare his treatment of two of the reports with the way two other compilers present them. State the recension and the edition you used. Where scholars disagree about his conditions, report the disagreement with its parties. Do not grade any report yourself: where a grading is relevant, quote the scholar who gave it. The profile is self-assessed: there is no marker and no worked sample profile yet, so check your draft against the rubric below and against the evidence ledger of lesson 12.3, confirming that every sentence rests on a passage with a real locator and that each claim is marked as the compiler's words, a named scholar's reading or your own labelled observation." }
     rubric:
-      - { criterion: "Use of the compiler's own words", levels: ["The compiler's statements are not used", "They are quoted at second hand", "They are read in Arabic and cited accurately", "They are read closely and set against his practice in the chapter"] }
+      - { criterion: "Use of the compiler's own words", levels: ["The compiler's statements are not used, or their absence is not stated", "They are quoted at second hand", "They are read in Arabic and cited accurately", "They are read closely and set against his practice in the chapter"] }
       - { criterion: "Description of method from the chapter", levels: ["Fewer than three headings are covered", "All headings are covered, thinly", "Each heading is supported by examples from the chapter", "Each heading is supported, exceptions are noted and nothing is claimed beyond the sample"] }
       - { criterion: "Comparison across collections", levels: ["No comparison is made", "Differences are listed without explanation", "Differences are explained from each compiler's method", "Differences are explained and the limits of the explanation are stated"] }
       - { criterion: "Attribution and restraint", levels: ["Reports are graded on the writer's own authority", "Mostly attributed; some unsourced judgments", "Every judgment is attributed to a named scholar with a reference", "Fully attributed, disagreements among scholars are set out fairly, and recension and edition are stated"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of compilers, dates, genres and terms; reading and marking of an unseen chapter from one of the Six for its features of method; and an extended answer that tests a general claim about a collection against the compiler's words and the scholars' discussion. It is not timed and can be retaken after review, with different chapters." }
+    description: { en: "A cumulative assessment in three parts: recall of compilers, dates, genres and terms; reading and marking of an unseen chapter from one of the Six for its features of method; and an extended answer that tests a general claim about a collection against the compiler's words and the scholars' discussion. It is not timed. It is planned to be retakable after review with different chapters, but no bank of chapters or items exists yet; this specification sets its parts and weights, and the site does not yet offer the final as a test." }
     blueprint:
       - { outcome: HSP410.O1, weight: 20, demand: analyze }
       - { outcome: HSP410.O2, weight: 10, demand: remember }
@@ -271,7 +271,20 @@ scope_notes:
     a collection or of a report is discussed, the assessments are those of named scholars, quoted with their
     sources, and where scholars differ the difference is left standing. Modern academic accounts are reported
     fairly beside the classical ones.
+    The course prescribes no single printed edition. The "Read the source" passages are summaries composed for the
+    course and marked as paraphrase, not quotations; where a lesson builds a practice passage or a chapter of its own
+    to show a form, it says so. Worked examples and model answers show the form of a citation with markers such as
+    "(page noted)" because the page depends on the edition the learner uses; they are not finished citations, and
+    the learner records the real edition and page. The tasks need only the classical texts, which are commonly
+    available in free digital libraries such as al-Maktaba al-Shamila; the modern studies and the library and
+    purchase items in the reading list are optional. A learner who cannot reach one does the task from the classical
+    text and the lesson's account, and says in the answer which work was not consulted.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/HSP410/review-log.json"

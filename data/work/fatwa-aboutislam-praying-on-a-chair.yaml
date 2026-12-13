@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-praying-on-a-chair
+class: work
+kind: fatwa
+label: { ar: "الصلاة على الكرسي", en: "Praying on a chair", ur: "کرسی پر نماز", fr: "La prière sur une chaise", es: "La oración en una silla", tr: "Sandalyede namaz", id: "Salat di atas kursi" }
+summary:
+  ar: "سؤال عن أداء الصلاة على كرسي، أجابت عنه دائرة الإفتاء العام الأردنية، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 14 أكتوبر 2017، وتنسبه الصفحة إلى aliftaa.jo، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about performing the prayer on a chair, answered by the General Iftaa Department of Jordan and published in AboutIslam's Ask the Scholar section. The page is dated 14 October 2017; the page credits aliftaa.jo, so this is likely a republication date."
+  ur: "کرسی پر بیٹھ کر نماز ادا کرنے کے بارے میں سوال، جس کا جواب اردن کا جنرل افتاء ڈیپارٹمنٹ نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 14 اکتوبر 2017 ہے، اور صفحہ اسے aliftaa.jo سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question sur l'accomplissement de la prière sur une chaise, à laquelle a répondu le Département général de l'iftaa de Jordanie, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 14 octobre 2017 ; la page renvoie à aliftaa.jo, il s'agit donc probablement d'une date de republication."
+  es: "Una pregunta sobre realizar la oración en una silla, respondida por el Departamento General de Iftaa de Jordania y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 14 de octubre de 2017; la página remite a aliftaa.jo, por lo que probablemente sea una fecha de republicación."
+  tr: "Konu: namazın sandalyede kılınması. Soruyu cevaplayan: Ürdün Genel Fetva Dairesi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 14 Ekim 2017; sayfa kaynak olarak aliftaa.jo adresini gösteriyor, dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang mengerjakan salat di atas kursi, dijawab oleh Departemen Fatwa Umum Yordania dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 14 Oktober 2017; halaman itu mencantumkan aliftaa.jo sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+publisher: group/general-iftaa-department-jordan
+url: "https://aboutislam.net/counseling/ask-the-scholar/prayer/praying-chair-permissible/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/salah, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by the General Iftaa Department of Jordan; page date as shown 14 October 2017; the page credits aliftaa.jo, so this is likely a republication date; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-1
+status: { review: published, completeness: 1 }
