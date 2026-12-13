@@ -16,6 +16,10 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- The fatwa index gains twenty-four more AboutIslam questions on money, family, inheritance and funerals, each with who answered, the page date and a link and no answer text.
+- The fatwa index gains twenty-five more AboutIslam questions, mostly on zakat and the pilgrimage, each with who answered, the page date and a link and no answer text.
+- The fatwa index gains twenty-five more AboutIslam questions, mostly on fasting and food, each with who answered, the page date and a link and no answer text.
+- The fatwa index gains twenty-five more questions answered in AboutIslam's Ask the Scholar section, mostly on prayer and purity, each with who answered, the page date and a link and no answer text.
 - Proposal for harvesting AboutIslam, New Muslim Academy, NewMuslims.com and SeekersGuidance recorded with the founder's approval, with a draft permission letter to SeekersGuidance.
 - New Muslim Academy, an online academy offering free courses to new Muslims, is now listed with what its public pages say, dated.
 - The fatwa index gains nineteen questions answered in AboutIslam's Ask the Scholar section, on prayer, zakat, fasting, marriage, food, health and money, each with who answered, the page date and a link and no answer text, and the site itself is now listed.

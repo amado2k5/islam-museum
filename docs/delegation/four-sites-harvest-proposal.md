@@ -68,3 +68,9 @@ Each wave needs a yes, informed by what the pilot yields.
 4. SeekersGuidance, according to D1.
 
 Time and cost are not estimated yet.
+
+## Later founder instructions (13 December 2026, in chat)
+
+- "Yes, next 100", then "continue waves non stop": waves run one after another without a new approval each. This replaces "each wave needs a yes" in section 6.
+- Each wave is committed, pushed, raised as a pull request and merged to `main`.
+- One-answer fatwa cards are allowed for contested and sensitive subjects (the "single answer card" hold is relaxed), with `sensitivity` set. The hard block and the exclusion of private people's cases stand. SeekersGuidance answers still wait for written permission.
