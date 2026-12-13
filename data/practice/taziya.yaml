@@ -23,14 +23,14 @@ obligation: recommended
 basis:
 - tradition: sunni
   value: prophetic-practice
-sources: [source/wikidata, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/oxford-dictionary-of-islam]
+sources: [source/wikidata, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/oxford-dictionary-of-islam, source/sahih-al-bukhari, source/sahih-muslim, source/sunan-abi-dawud, source/jami-al-tirmidhi, source/tanzil-quran]
 provenance:
   layer: own-research
-  source: Fiqh of the four madhhabs; Qur'an refs via Tanzil
+  source: Fiqh of the four madhhabs; Qur'an refs via Tanzil (enriched 13 December 2026, Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-3)
   generated_by: Devin (SWE-2 High), practices lane
   oxford_captures: "t125/e2364: http://www.oxfordislamicstudies.com:80/article/opr/t125/e2364 ; https://web.archive.org/web/20190515231033/http://www.oxfordislamicstudies.com:80/article/opr/t125/e2364"
 status:
-  review: draft
+  review: published
   completeness: 3
   generated_by: Devin (SWE-2 High), 2026-10-16
 tags: [aayad-browser, aayad-death]

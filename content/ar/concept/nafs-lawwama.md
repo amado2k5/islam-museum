@@ -1,11 +1,29 @@
 ---
-id: concept/nafs-lawwama
-lang: ar
-source_lang: ar
+id: "concept/nafs-lawwama"
+lang: "ar"
+source_lang: "ar"
 translators: []
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-7", "source": "sources cited in the text; see the data record"}
 ---
-
 ## موجز
+النفس اللوامة هي التي تلوم صاحبها، وقد ورد ذكرها في [[passage/quran-75-2|القيامة 2]]. {cite:tanzil-quran} وفي معناها أقوال نقلها الطبري، ورجّح أنها تلوم صاحبها على الخير والشر وتندم على ما فات. {cite:tafsir-tabari-quran-com 75:2} ويقابلها في القرآن ذكر النفس الأمارة بالسوء في [[passage/quran-12-53|يوسف 53]]، والنفس المطمئنة في [[passage/quran-89-27|الفجر 27]]. {cite:tanzil-quran}
+
+## أقوال المفسرين
+:::perspectives
+- **أهل السنة، ترجيح الطبري**: الأقوال متقاربة المعاني، وأشبهها بظاهر التنزيل أنها تلوم صاحبها على الخير والشر وتندم على ما فات. {cite:tafsir-tabari-quran-com 75:2}
+- **سعيد بن جبير وعكرمة**: تلوم على الخير والشر. {cite:tafsir-tabari-quran-com 75:2}
+- **مجاهد**: تندم على ما فات وتلوم عليه. {cite:tafsir-tabari-quran-com 75:2}
+- **قتادة**: هي الفاجرة. {cite:tafsir-tabari-quran-com 75:2}
+- **رواية عن ابن عباس**: هي المذمومة. {cite:tafsir-tabari-quran-com 75:2}
+:::
+
+## القسم بها
+نقل الطبري خلافًا في أن القرآن أقسم بالنفس اللوامة أو لم يقسم بها، فروى عن قتادة أنه أقسم بها وبيوم القيامة جميعًا، وعن الحسن أنه لم يقسم بالنفس اللوامة، ورجّح الطبري القسم بهما. {cite:tafsir-tabari-quran-com 75:2}
+
+## مقال في AboutIslam
+تتحدث مروى عبد الله، في مقال على AboutIslam لا يذكر اللوامة باسمها، عن أربع نزعات في النفس: البهيمية والسبعية والشيطانية والملكية، وترى أن التزكية كبح الثلاث الأولى وتقوية الرابعة. {cite:aboutislam-nafs-abdalla}
+
+## قراءة الشعراوي
 يتحدث الشعراوي عن ثلاث حالات للنفس في سياق تشريع الله وانحراف الناس عنه: النفس اللوامة، والنفس الأمارة بالسوء، والجماعة التي تردّ الإنسان إلى الصواب {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1525}.
 
 ## النفس اللوامة

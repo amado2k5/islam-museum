@@ -2,10 +2,19 @@
 id: concept/husn-al-zann-billah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/husn-al-zann-billah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/concept/husn-al-zann-billah.md}
 ---
 ## Ringkasan
+Memiliki iman kepada Allah berarti orang beriman berharap akan rahmat dan kebaikan-Nya. Ensiklopedia Fiqih Kuwait menyebutkan bahwa wajib bagi orang beriman untuk memastikan kapan bencana datang dan saat kematian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4653}
+
+## Dalam Al-Qur'an dan Hadis
+Al-Qur'an melarang keputusasaan atas rahmat Allah dalam [[passage/quran-39-53|Az-Zumar 53]], dan menyebutkan kata-kata Yakub kepada anak-anaknya agar tidak putus asa terhadap Roh Allah dalam [[passage/quran-12-87|Yusuf 87]]. {cite:tanzil-quran} Dan dalam hadis Qudsi: "Aku sebagaimana hamba-Ku pikirkan tentang-Ku." {cite:sahih-al-bukhari 7405} {cite:sahih-muslim 2675} Dan dalam hadis Jabir: "Tidak ada dari kalian yang akan mati kecuali saat dia berfikir baik kepada Allah." {cite:sahih-muslim 2877}
+
+## Ketakutan dan harapan
+Penulis Daniel Lodoka menulis dalam sebuah artikel di AboutIslam bahwa Islam mendorong untuk mengingat singkatnya hidup dengan harapan untuk masa depan, dan bahwa mereka yang melakukan kesalahan tidak boleh putus asa tetapi bertobat dan berusaha menjadi lebih baik. {cite:aboutislam-hope-loduca} Lihat [[concept/khawf|ketakutan]].
+
+## Bersama Sheikh Omar Abd El Kafi
 Sheikh Omar Abdul Kafi mendefinisikan optimisme sebagai mengharapkan kebaikan, membuat seseorang bahagia dengan anak yang benar, perbuatan benar, dan putri yang taat. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:16:00} Ia mengkritik sheikh pesimis yang hanya melihat duri dan gurun, dengan mengatakan bahwa bangsa Muslim harus optimis dan aktif. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:04:30}
 
 ## Pendapat Sheikh: Kabar baik dan menunggu kabar baik
@@ -28,3 +37,6 @@ Dia berkata bahwa siapa yang kehilangan kepercayaan pada sesuatu menjadi putus a
 
 ## Dari program 'Taman Harapan' oleh Omar Abdelkafi
 Sheikh percaya bahwa hari esok bukan di tangan manusia, melainkan di tangan Tuhan, dan bahwa tindakan ibadah terbesar yang dilakukan seorang hamba adalah memiliki harapan yang baik kepada Tuhan. Ia mengatakan hal ini kepada orang tua yang khawatir tentang masa depan putri mereka. {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:05:00}
+
+## Dalam Ensiklopedia Istilah dan Kamus Islam yang Diterjemahkan
+Ensiklopedia Istilah dan Kamus Islam yang telah diterjemahkan mencantumkan entri ini dengan judul "Harapan Baik Allah," mengklasifikasikannya sebagai "Iman, kemudian Kepercayaan pada Keputusan Ilahi dan Predestinasi, kemudian Isu Dekrit Ilahi dan Predestinasi." Judulnya diterjemahkan ke dalam bahasa Inggris sebagai "Memiliki harapan baik kepada Allah," ke dalam bahasa Urdu sebagai "Memiliki harapan baik kepada Allah," ke dalam bahasa Prancis sebagai "La bonne opinion à l'égard d'Allah," dan ke dalam bahasa Indonesia sebagai "Husnuzan kepada Allah." {cite:terminologyenc 14933}

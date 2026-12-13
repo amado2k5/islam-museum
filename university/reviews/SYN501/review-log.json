@@ -1,0 +1,1032 @@
+{
+ "course": "SYN501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 461,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T03:35:34Z",
+  "chat_ended": "2026-12-13T03:48:37Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (74 findings): ChatGPT extracted the whole 461-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (32 findings, ids SYN501-R2-*): a further selective pass at our request. Model not shown in the interface. Facts were checked on pages opened through a fetch tool that returns a model's summary of each page, not the raw text; al-Tabari's report numbers and groupings and the outlines of later commentaries should be spot-checked in an edition. Lessons tell learners to check them.",
+  "review_file": "reviews/SYN501/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SYN501/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 54,
+   "medium": 48,
+   "low": 4
+  },
+  "total": 106,
+  "by_decision": {
+   "fixed": 106,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SYN501-001",
+   "severity": "high",
+   "location": "Course specification, pp. 3–15; 1.2–1.3, 5.1–6.4, 10.1, 11.1–11.3.",
+   "summary": "A seminar on an actual text with no checked model of that text.",
+   "decision": "fixed",
+   "reason": "partial: checked outline with report numbers added to 1.3 and 5.1 and report tables to 5.4, 6.1, 9.1, from an online transcription; no edition pages or full numbered index, and learners still verify in an edition.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-002",
+   "severity": "high",
+   "location": "Specification readings r1–r22, pp. 15–18; throughout, especially 3.4, 7.1, 9.2–9.4 and 11.3.",
+   "summary": "Bibliographic records need reproducible primary-source access.",
+   "decision": "fixed",
+   "reason": "partial: online text and common hadith numbers added to readings and lessons; print-edition pages not supplied.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-003",
+   "severity": "medium",
+   "location": "1.1, pp. 26–30, 'How the twelve modules are laid out'; specification pp. 19–21; 12.4.",
+   "summary": "Source and assessment scope confused in course introduction.",
+   "decision": "fixed",
+   "reason": "1.1 now separates the 300-minute assignment, the 180-minute final and the practice.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-004",
+   "severity": "medium",
+   "location": "Specification glossary pp. 18–19; 1.3, 5.3 and 12.4.",
+   "summary": "Incomplete definitions of Companion, Successor and severed report.",
+   "decision": "fixed",
+   "reason": "Glossary and 5.3 attribute Companion, Successor and maqtu to Ibn Hajar (Nuzha) and contrast maqtu with munqati.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-005",
+   "severity": "high",
+   "location": "1.1 p. 23; 2.1 pp. 60–65; 2.3 pp. 80–87; 4.1, 10.1 and 12.4; examples detailed below.",
+   "summary": "Boundary ambiguity: continuous paraphrases of canonical verses.",
+   "decision": "fixed",
+   "reason": "Sentence-by-sentence renderings in 1.1, 1.3, 2.1, 2.3, 3.3, 10.4, 11.x, 12.4 replaced by topic labels; thematic headings and reported non-canonical additions kept.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-006",
+   "severity": "high",
+   "location": "1.3 pp. 45–46, miniature and worked example step 3; pp. 47–48, q7 and model; recurs 5.2, 8.4 and 11.4.",
+   "summary": "Unwarranted conclusion about Aisha's position.",
+   "decision": "fixed",
+   "reason": "Miniature now uses 'A'isha's direct statement (no. 5393) and keeps the Muwatta dictation as separate contested evidence.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-007",
+   "severity": "medium",
+   "location": "1.3 pp. 45–46, worked example; source disclaimer p. 41.",
+   "summary": "Constructed miniature voices an invented scholarly preference.",
+   "decision": "fixed",
+   "reason": "Invented preference replaced by a short attributed statement of al-Tabari's actual preference.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-008",
+   "severity": "medium",
+   "location": "1.2 pp. 35–40, edition table, coverage advice and review card asking why Shakir is not enough for the whole course; 12.3.",
+   "summary": "Actual edition coverage not supplied.",
+   "decision": "fixed",
+   "reason": "Shakir edition stated to end at 14:27 (Shamela note), covering all required passages; table, q and card corrected.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-009",
+   "severity": "medium",
+   "location": "1.2 pp. 33–36, life and works, edition discussion; q6, q7 and review cards.",
+   "summary": "Attribution of source notes and historical disclaimer.",
+   "decision": "fixed",
+   "reason": "Editorial layers distinguished; history-introduction statement narrowed.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-010",
+   "severity": "high",
+   "location": "1.3 pp. 42–49; specification p. 4.",
+   "summary": "The first reading is not realistic within the given allocation.",
+   "decision": "fixed",
+   "reason": "First reading may span several sittings with chains skimmed; outline supplied for checking; course.yaml reading text updated.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-011",
+   "severity": "medium",
+   "location": "1.4 pp. 52–57, three tags and statuses; 2.4 p. 91 onward; 3.1 q4.",
+   "summary": "Dossier taxonomy and status are inconsistent.",
+   "decision": "fixed",
+   "reason": "Claim kind, access status and open or disputed are separated in 1.4.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-012",
+   "severity": "low",
+   "location": "1.4 p. 50, [booth], and p. 58.",
+   "summary": "Fourth-edition research handbook authors incomplete.",
+   "decision": "fixed",
+   "reason": "Booth citation now lists all five authors of the 4th ed.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-013",
+   "severity": "medium",
+   "location": "2.1 p. 61 'Where the two verses fall'; p. 65 q1; pp. 67–68 review card.",
+   "summary": "Arithmetic error in the verse count.",
+   "decision": "fixed",
+   "reason": "Three verses after the pair, in prose, option, model and card.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-014",
+   "severity": "medium",
+   "location": "2.1 pp. 61–67; 2.4 pp. 93–94 model context note.",
+   "summary": "Reader's thematic unit made an objective textual division.",
+   "decision": "fixed",
+   "reason": "Unit labelled as the seminar scope; deletion framing replaced.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-015",
+   "severity": "medium",
+   "location": "2.1 pp. 62–63, Makki/Madani table and codex ordering; p. 65 q2.",
+   "summary": "Verse order and place-based classification imprecise.",
+   "decision": "fixed",
+   "reason": "By-place answer restored with surroundings; verse order attributed to the tawqifi account (al-Suyuti), distinct from sura order and chronology.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-016",
+   "severity": "high",
+   "location": "2.2 pp. 71–78, c1, worked example and q6; 2.4 pre1 and model note.",
+   "summary": "Razi's explanation of the placing is inaccurately summarised.",
+   "decision": "fixed",
+   "reason": "Al-Razi's three explanations taught from an online text; protection link removed as his.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-017",
+   "severity": "high",
+   "location": "2.2 pp. 71–72, c1; 2.4 pp. 90–96.",
+   "summary": "Ibn Ashur's two alternatives flattened.",
+   "decision": "fixed",
+   "reason": "Ibn 'Ashur's stepped alternatives with their tentativeness taught.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-018",
+   "severity": "high",
+   "location": "2.2 pp. 74–76, constructed worked example and q6; 2.4 model note and q6.",
+   "summary": "Hypothetical descriptions are assessed as scholarly facts.",
+   "decision": "fixed",
+   "reason": "partial: models now rest on online texts and are marked as not checked in an edition; no print locators.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-019",
+   "severity": "medium",
+   "location": "2.2 p. 69, [farrin]; pp. 72, 78.",
+   "summary": "Unverified modern bibliographic entry.",
+   "decision": "fixed",
+   "reason": "Farrin article title, The Muslim World 100 (Jan 2010) 17 to 32 added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-020",
+   "severity": "high",
+   "location": "2.3 pp. 80–81, key idea and observation 4; pp. 85–88, q1, q6, review cards.",
+   "summary": "Grammatical claim that 2:239 speaks of 'the prayer'.",
+   "decision": "fixed",
+   "reason": "Removed the claim that 2:239 names 'the prayer'; ellipsis and the separate imperative described.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-021",
+   "severity": "high",
+   "location": "2.3 pp. 80–84, 'what changes under fear is the manner and not the duty', 'variation not replacement'; q1/q6 and review cards; 2.4 context model.",
+   "summary": "Unattributed legal interpretation in the museum's voice.",
+   "decision": "fixed",
+   "reason": "Legal readings now framed as attributed readings; observations separated.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-022",
+   "severity": "medium",
+   "location": "2.4 pp. 90, 93–96; q6 model.",
+   "summary": "Context-note model violates its own checklist.",
+   "decision": "fixed",
+   "reason": "Five materials; full model about 300 words with tags and identifiers; short q6 model labelled shortened.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-023",
+   "severity": "high",
+   "location": "3.1 pp. 100–101, 'Naming the form', third-form examples and c2; 3.2 pp. 109–110.",
+   "summary": "Form I vocalisation and loss of contrast in morphology.",
+   "decision": "fixed",
+   "reason": "Vowelled Arabic forms added for hafiza, kataba/kaataba, qatala/qaatala and the two w-s-t forms (no macrons used).",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-024",
+   "severity": "medium",
+   "location": "3.1 p. 101, third-form tendencies table, last row.",
+   "summary": "Invented or insufficiently identified Form I travel example.",
+   "decision": "fixed",
+   "reason": "'safara' no longer presented as a Form I equivalent.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-025",
+   "severity": "high",
+   "location": "3.1 pp. 102–103, 'Two accounts'; p. 106 q7 and summary; p. 107 card.",
+   "summary": "Incorrect attribution of reciprocity in Abu Hayyan.",
+   "decision": "fixed",
+   "reason": "Reciprocity assigned to Abu Hayyan (servant and Lord) and al-Samin and al-Razi (also servant and prayer); [samin] entry added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-026",
+   "severity": "medium",
+   "location": "3.1 p. 103, 'The word it governs'.",
+   "summary": "Sound feminine plural inaccurately tied to paucity.",
+   "decision": "fixed",
+   "reason": "Numerical claim about the sound plural removed.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-027",
+   "severity": "medium",
+   "location": "3.2 pp. 109–112, derivation and lexical meanings; c1/c2 and related models.",
+   "summary": "Elative and lexical argument need precision.",
+   "decision": "fixed",
+   "reason": "Patterns named separately, construction explained; 'all prayers' no longer a dictionary deduction.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-028",
+   "severity": "medium",
+   "location": "3.3 pp. 117–124, senses, c1 and evidence discussion.",
+   "summary": "Missing actual lexical witnesses and wrong feedback count.",
+   "decision": "fixed",
+   "reason": "partial: fifth pair added and Muslim 756 cited; no al-Nawawi explanation supplied, learner told a named commentary is needed.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-029",
+   "severity": "medium",
+   "location": "3.4 pp. 125–132, dictionary descriptions and lab instructions.",
+   "summary": "Lane coverage is presented misleadingly.",
+   "decision": "fixed",
+   "reason": "Lane's posthumous volumes and unpublished supplement described.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-030",
+   "severity": "high",
+   "location": "4.1 pp. 133–142, numbered parse item 8 and corresponding feedback.",
+   "summary": "Hollow plural imperative incorrectly described.",
+   "decision": "fixed",
+   "reason": "Plural imperative keeps the long vowel; singular shortens.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-031",
+   "severity": "medium",
+   "location": "4.1 pp. 134–136, parsing rules and numbered items 9–10.",
+   "summary": "Case signs and word segmentation are imprecise.",
+   "decision": "fixed",
+   "reason": "Case signs given as ya'/waw without nun; item 9 split into particle and noun.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-032",
+   "severity": "medium",
+   "location": "4.2 pp. 143–151, 'Other examples, by verse number', reference to 33:7.",
+   "summary": "Wrong count of named prophets in rhetorical example.",
+   "decision": "fixed",
+   "reason": "Five singled out, four named (checked against the passage record).",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-033",
+   "severity": "high",
+   "location": "4.2 and 4.4, sections on what the first conjunction implies; 4.3.",
+   "summary": "Rhetorical construction taught as the only possible syntax.",
+   "decision": "fixed",
+   "reason": "Particular-after-general attributed to al-Qurtubi and al-Samin; al-Razi's number argument added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-034",
+   "severity": "high",
+   "location": "4.3 pp. 152–160, lists of points to look for; 4.4 pp. 161–169.",
+   "summary": "Actual readings and parsing alternatives missing from central reading lesson.",
+   "decision": "fixed",
+   "reason": "partial: readings and analyses from online Kashshaf and Bahr added; canonical status left to a qiraat work.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-035",
+   "severity": "high",
+   "location": "5.1, pp. 170–178, outline method; 5.2 and 5.4.",
+   "summary": "Actual first section insufficiently modelled.",
+   "decision": "fixed",
+   "reason": "Opening gloss and Masruq reports, unit order and post-preference reports added to 5.1.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-036",
+   "severity": "high",
+   "location": "5.2 pp. 179–187, names suggested for the afternoon view, report groups; 5.4.",
+   "summary": "Reports attributed to holders without separating actual variants.",
+   "decision": "fixed",
+   "reason": "'A'isha and Hafsa variants separated by report number; no camp assignment from a conjunction.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-037",
+   "severity": "high",
+   "location": "5.3 pp. 188–196, classification; 6.4; 8.1–8.3.",
+   "summary": "Three endpoint labels do not exhaust relevant hadith types.",
+   "decision": "fixed",
+   "reason": "Separate fields, marfu' hukman and maqtu' versus munqati' added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-038",
+   "severity": "high",
+   "location": "5.4 pp. 197–205, report-table workshop; specification module 5.",
+   "summary": "Table exercise lacks a checked real answer set.",
+   "decision": "fixed",
+   "reason": "partial: unit roster, keyed practice set and identical-chain case added; no full 15-chain answer set.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-039",
+   "severity": "high",
+   "location": "6.1 pp. 206–215, opinion descriptions and comparison work.",
+   "summary": "The noon, sunset and dawn evidence is left at generic survey level.",
+   "decision": "fixed",
+   "reason": "Checked table of noon, sunset and dawn reasons with report numbers; Qabisa's reasoning and al-Tabari's explanation separated.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-040",
+   "severity": "high",
+   "location": "6.2 pp. 216–224, 'The opinion that it was left unspecified'; 6.4 and 12.4.",
+   "summary": "Non-identification conflated with deliberate concealment.",
+   "decision": "fixed",
+   "reason": "6.2 rewritten: non-identification (5490 to 5492) separated from al-Razi's concealment thesis.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-041",
+   "severity": "high",
+   "location": "6.3 pp. 225–233; 6.4 pp. 234–242; 12.4.",
+   "summary": "Al-Tabari's weighing inadequately taught despite accessible explicit conclusion.",
+   "decision": "fixed",
+   "reason": "Al-Tabari's distinct grounds mapped with report numbers, conjecture flagged.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-042",
+   "severity": "high",
+   "location": "6.4 pp. 234–242, 'Marking evidence by kind', classification activity.",
+   "summary": "Argument-map code contradicts its own answer key.",
+   "decision": "fixed",
+   "reason": "Endpoint and function fields separated; the codex item keyed C like the prose; hearing claims distinguished.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-043",
+   "severity": "high",
+   "location": "7.1 pp. 243–252; 7.4; 10.2; 12.4.",
+   "summary": "Available standard hadith references withheld from mandatory tracing.",
+   "decision": "fixed",
+   "reason": "partial: Bukhari 4533 and Muslim 627 to 630 cited with links; other collections left as leads.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-044",
+   "severity": "high",
+   "location": "7.1, 'Finding the other collections'.",
+   "summary": "Al-Bara' wording and module reference incorrect.",
+   "decision": "fixed",
+   "reason": "Replacement not addition, Muslim 630, module 8.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-045",
+   "severity": "high",
+   "location": "7.2 pp. 253–261, two museum chains, tree instructions.",
+   "summary": "Chain trees need an authentic shared-route comparison.",
+   "decision": "fixed",
+   "reason": "Verified tree of Bukhari 4533 two lines and Muslim 627a meeting at Hisham, with Ibn Hajar identifications; first Muslim line recovered.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-046",
+   "severity": "medium",
+   "location": "7.2, 'Extracting the chains'; 9.1–9.2.",
+   "summary": "Transmission verbs not proof of actual hearing in every case.",
+   "decision": "fixed",
+   "reason": "Verbs record claimed manner of receipt; Ibn Hajar (Nuzha) cited.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-047",
+   "severity": "high",
+   "location": "7.3 pp. 262–270 and 7.4 pp. 271–279, treatment of the naming phrase and commentator readings.",
+   "summary": "Variant analysis fails to provide an explicit named-source result on idraj.",
+   "decision": "fixed",
+   "reason": "partial: 627 routes (Shutayr names the afternoon prayer) and a warning against default idraj added; no al-Nawawi passage or full completed matrix.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-048",
+   "severity": "high",
+   "location": "8.1 pp. 280–288; 8.4 pp. 307–315; 6.4 and 11.4.",
+   "summary": "Aisha's claim and Hafsa's parallel must remain recension-specific.",
+   "decision": "fixed",
+   "reason": "Comparisons qualified by collection and route; al-Tabari's Hafsa hearing variants added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-049",
+   "severity": "medium",
+   "location": "8.1, 'The two chains and what they share'.",
+   "summary": "Codex reports: technical corroboration and source identity.",
+   "decision": "fixed",
+   "reason": "Mutaba'a, shahid and two events distinguished without judging strength.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-050",
+   "severity": "high",
+   "location": "8.2 pp. 289–297, 'The canonical readings in outline' and 'Three uses of the word'.",
+   "summary": "Canonical criteria and historical labels need precise attribution.",
+   "decision": "fixed",
+   "reason": "Ibn al-Jazari's three conditions and the Abu Bakr, 'Umar, Hafsa custody with Bukhari 4986 to 4987; tawatur dispute noted.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-051",
+   "severity": "high",
+   "location": "8.2 legal-theory table and exercises; 8.4 third line.",
+   "summary": "School positions on irregular readings are insufficiently supported.",
+   "decision": "fixed",
+   "reason": "partial: school table marked unchecked leads from USL301; four questions separated; invalid inference in 8.4 removed; no primary locators.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-052",
+   "severity": "high",
+   "location": "8.3 pp. 298–306, voices, chain and source sections.",
+   "summary": "Al-Bara' questioner and secondary route not fully identified.",
+   "decision": "fixed",
+   "reason": "Chain and second route of Muslim 630 and the man's inference mapped from the text.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-053",
+   "severity": "high",
+   "location": "8.4 pp. 307–315, readings A/B and third line; 12.1.",
+   "summary": "Unattributed alternative explanations of the conjunction.",
+   "decision": "fixed",
+   "reason": "al-Zamakhshari and Ibn Kathir named for the two readings; inference attributed to the museum summary, not the editor.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-054",
+   "severity": "medium",
+   "location": "9.1 pp. 316–324, five chain families, constructed models and exercise.",
+   "summary": "Recurring families should be demonstrated in the actual entry.",
+   "decision": "fixed",
+   "reason": "partial: four chains (5509, 5512 to 5514) tabulated; no full occurrence table.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-055",
+   "severity": "medium",
+   "location": "9.1 and 9.2 pp. 325–333, Muhammad ibn Sa'd worked case.",
+   "summary": "Narrator identification using a deliberately incomplete Awfi family chain.",
+   "decision": "fixed",
+   "reason": "partial: 5509 pronouns expanded and the dictionary-coverage limit noted; persons not named.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-056",
+   "severity": "high",
+   "location": "9.3 pp. 334–342, route table and Ahmad's statement; 9.2.",
+   "summary": "Critical assessments are anonymously summarised.",
+   "decision": "fixed",
+   "reason": "Anonymous evaluative labels removed; named statements on 'Ali ibn Abi Talha given (Duhaym, Abu Hatim, Ibn Hajar, Ahmad on the copy); other routes left for named statements.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-057",
+   "severity": "medium",
+   "location": "9.4 pp. 343–351, Berg and Motzki comparisons.",
+   "summary": "Modern methodological debate lacks exact evidence and scoped conclusions.",
+   "decision": "fixed",
+   "reason": "partial: outlines flagged as unverified at passage level with an illustrative made-up example; no chapter or page locators.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-058",
+   "severity": "high",
+   "location": "10.1 pp. 352–360, 'The five opinions and the dictionary senses', c1, summaries and later integration.",
+   "summary": "Incorrect number and taxonomy of al-Tabari's qunut opinions.",
+   "decision": "fixed",
+   "reason": "Four divisions (obedience, silence, bowing and humility, supplication) with report ranges; long standing kept as a lexical sense.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-059",
+   "severity": "high",
+   "location": "10.1, preference discussion; 10.4 and 12.1.",
+   "summary": "Al-Tabari's explicit preference and rationale not provided.",
+   "decision": "fixed",
+   "reason": "Preference for obedience and his argument added, attributed.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-060",
+   "severity": "high",
+   "location": "10.2 pp. 361–369 and 3.3, 10.1, 12.4.",
+   "summary": "Zayd ibn Arqam report has readily available precise citations.",
+   "decision": "fixed",
+   "reason": "Bukhari 1200 and 4534, Muslim 539 cited and versions compared.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-061",
+   "severity": "high",
+   "location": "10.3 pp. 370–378, 'The difficulty' and four families of reconciliation.",
+   "summary": "The chronology knot imports details not stated by the two reports.",
+   "decision": "fixed",
+   "reason": "10.3 rebuilt on Ibn Hajar's sequence from an online Fath text; constructed possibilities labelled; page not cited.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-062",
+   "severity": "medium",
+   "location": "10.1 'The later life of the word: the jurists' qunut'; 10.2 and 10.4.",
+   "summary": "Legal-practice material needs actual school sources.",
+   "decision": "fixed",
+   "reason": "Unsourced school positions removed from 10.1, 10.2 and 10.4; referred to fiqh courses.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-063",
+   "severity": "high",
+   "location": "11.1 pp. 387–395; 12.4.",
+   "summary": "Qurtubi's explicit ten-opinion count is not a variable guess.",
+   "decision": "fixed",
+   "reason": "al-Qurtubi's ten opinions tabled in his order with his preference.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-064",
+   "severity": "high",
+   "location": "11.2 pp. 396–404; 11.4.",
+   "summary": "Ibn Kathir's position and scholarly reasoning are not merely provisional.",
+   "decision": "fixed",
+   "reason": "Ibn Kathir's explicit conclusion and his report of the non-identification view added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-065",
+   "severity": "high",
+   "location": "11.2, 'Al-Razi: setting out the arguments'; 11.4; 4.2.",
+   "summary": "Razi's substantive arguments absent from the comparison.",
+   "decision": "fixed",
+   "reason": "al-Razi's seven views and number argument summarised from an online text.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-066",
+   "severity": "medium",
+   "location": "11.2, 'Two further voices: a modern commentary and a monograph', [dimyati].",
+   "summary": "Unverified monograph citation.",
+   "decision": "fixed",
+   "reason": "Dimyati title, author and manuscript record given; marked optional.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-067",
+   "severity": "high",
+   "location": "11.3 pp. 405–413, table and Shafi'i subsection; 11.4, 12.4.",
+   "summary": "Madhhab positions lack distinction between founder, transmitted positions and later authority.",
+   "decision": "fixed",
+   "reason": "partial: school rows marked as unconfirmed leads; Malik's preference and al-Shafi'i's instruction (via Ibn Kathir) kept; no manual locators or al-Nawawi wording.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-068",
+   "severity": "high",
+   "location": "11.3, 'What does and does not turn on it'; 11.4 fair summary.",
+   "summary": "Unattributed legal effect and hypothetical cases.",
+   "decision": "fixed",
+   "reason": "partial: speculative will case removed; remaining propositions flagged to be checked in named manuals.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-069",
+   "severity": "medium",
+   "location": "11.4 pp. 414–423, 'The common evidence', summary; also 1.1, 6.4, 12.1.",
+   "summary": "Shared evidence is not necessarily identical for every commentator.",
+   "decision": "fixed",
+   "reason": "Source-presence table introduced; shared-evidence claim removed.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-070",
+   "severity": "high",
+   "location": "12.1 pp. 424–432, three points of contact.",
+   "summary": "Integration plan inherits unresolved or erroneous source claims.",
+   "decision": "fixed",
+   "reason": "partial: three integration points corrected and checked facts added; the plan model keeps blanks by design.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-071",
+   "severity": "high",
+   "location": "12.2 pp. 433–442, four levels and statement of uncertainty; specification assessment rubric.",
+   "summary": "Uncertainty scale can become a disguised verdict or hadith grading.",
+   "decision": "fixed",
+   "reason": "Scale limited to textual findings and attributed disagreement; no ranking of religious positions; rubric wording and examples updated.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-072",
+   "severity": "high",
+   "location": "12.3 pp. 443–451, 'A one-hour trial of each candidate'; course specification pp. 19–20, 300-minute assignment.",
+   "summary": "Trial reading and authentic assignment workload underestimated.",
+   "decision": "fixed",
+   "reason": "One brief trial suffices, reading boundary stated, pauses and realistic time noted.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-073",
+   "severity": "high",
+   "location": "12.3 project start sheet and 12.4 assessment instructions; specification pp. 19–21.",
+   "summary": "Capstone is not fully self-checkable from an unfilled model.",
+   "decision": "fixed",
+   "reason": "partial: short checked exemplar on the sunset opinion added to 12.3; no full exemplar, and final-assessment items are not in the lesson text.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-074",
+   "severity": "medium",
+   "location": "12.4 pp. 452–461, 'Recall without notes', principal reports table and c1.",
+   "summary": "Cumulative retrieval omits important variants and repeats misleading wording.",
+   "decision": "fixed",
+   "reason": "Recall table rebuilt with Muslim 627 routes, 630, 539, Bukhari 4533/4534 and corrected non-identification wording.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-001",
+   "severity": "high",
+   "location": "3.3, source list `[muslim]` and “The evidence for two of the senses.”",
+   "summary": "Jabir's report placed in the wrong book of Muslim.",
+   "decision": "fixed",
+   "reason": "Jabir cited as Muslim 756 in the Book of the Travellers' Prayer; Zayd as 539.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-002",
+   "severity": "high",
+   "location": "3.3, “Two lives of one word,” q3, q5, q7, common mistakes and review cards; related statements in 10.1, 10.2 and 11.1.",
+   "summary": "Unsupported chronology of the technical sense of qunut.",
+   "decision": "fixed",
+   "reason": "Early usage (Anas, Bukhari 1002) distinguished from later juristic classification.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-003",
+   "severity": "medium",
+   "location": "3.3 q7, rubric and model.",
+   "summary": "Witness requirement not met by the model answer.",
+   "decision": "fixed",
+   "reason": "Model now gives a witness per sense or says not yet located; rubric allows it.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-004",
+   "severity": "medium",
+   "location": "3.3 “Which senses fit the construction,” worked example step 4, q6 and review cards; related 4.4.",
+   "summary": "An arbitrary semantic test masquerades as syntax.",
+   "decision": "fixed",
+   "reason": "Duration test removed; syntax kept apart from scope.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-005",
+   "severity": "medium",
+   "location": "3.4 “Reading each dictionary,” paragraph on al-Sihah and Lisan, and c1.",
+   "summary": "Source dependence asserted from mere agreement.",
+   "decision": "fixed",
+   "reason": "Agreement of Sihah and Lisan recorded as uncertain dependence.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-006",
+   "severity": "medium",
+   "location": "4.1 “How the parse is written,” paragraph beginning “A word whose last letter is a long vowel.”",
+   "summary": "Misleading generalisation about estimated inflection.",
+   "decision": "fixed",
+   "reason": "Estimated endings restricted to maqsur, manqus explained.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-007",
+   "severity": "medium",
+   "location": "4.1 “How the parse is written” and “The imperative: form and force.”",
+   "summary": "Mood generalisation applied to every verb.",
+   "decision": "fixed",
+   "reason": "Mood limited to the imperfect; column allows fixed forms.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-008",
+   "severity": "medium",
+   "location": "4.4 q7, model answer.",
+   "summary": "Language note answer falls below its own minimum length.",
+   "decision": "fixed",
+   "reason": "partial: model labelled shortened rather than lengthened.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-009",
+   "severity": "medium",
+   "location": "5.3 “Why the distinction matters in weighing,” paragraph beginning “The academic study of early exegesis.”",
+   "summary": "Citation key points to the wrong author in the modern debate.",
+   "decision": "fixed",
+   "reason": "Motzki given its own source key.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-010",
+   "severity": "medium",
+   "location": "5.4 “Marking the chains that share a name,” c1, and “Shares with” instructions.",
+   "summary": "Report-table directions treat repeated names as different routes.",
+   "decision": "fixed",
+   "reason": "Full ordered chains compared; identical-chain practice added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-011",
+   "severity": "medium",
+   "location": "5.4 “The columns,” treatment of Muslim's chain-switch symbol and instruction to record “the right” teacher.",
+   "summary": "Multi-chain transmission flattened to one teacher column.",
+   "decision": "fixed",
+   "reason": "Report and route ids with a teacher per route and a separate wording field.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-012",
+   "severity": "medium",
+   "location": "6.3 “The sentence in which he states his preference.”",
+   "summary": "Arabic comparative described as a verb.",
+   "decision": "fixed",
+   "reason": "awla described as an elative.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-013",
+   "severity": "medium",
+   "location": "6.3 c1, constructed agreement statement.",
+   "summary": "Agreement example can obscure the scope of the actual dispute.",
+   "decision": "fixed",
+   "reason": "Consensus example replaced by a neutral invented one.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-014",
+   "severity": "high",
+   "location": "7.2 “Drawing the levels and finding the meeting points,” c2 and later reasoning; 12.2 uncertainty example.",
+   "summary": "“Only at the Prophet” ignores a shared compiler and does not establish historical independence.",
+   "decision": "fixed",
+   "reason": "Statement restricted to intermediate transmitters in the displayed routes; no independence claim, in 7.2 and 12.2.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-015",
+   "severity": "medium",
+   "location": "7.2, paragraph beginning “Inside the trunk of 'Ali.”",
+   "summary": "False restriction on possible chain meeting points.",
+   "decision": "fixed",
+   "reason": "Any verified node or segment may be shared, including al-Hakam.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-016",
+   "severity": "medium",
+   "location": "7.4 “Reading a page of a commentary,” c2, and the five sentence labels.",
+   "summary": "Scholar's method falsely inferred from a reporting formula.",
+   "decision": "fixed",
+   "reason": "qila does not decide adoption.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-017",
+   "severity": "low",
+   "location": "7.1 “Three voices have to stay apart,” c1 explanation.",
+   "summary": "Five source voices described as four inconsistently.",
+   "decision": "fixed",
+   "reason": "Voice list made open-ended.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-018",
+   "severity": "medium",
+   "location": "8.2 “The canonical readings in outline,” first paragraph.",
+   "summary": "Uthman's directive softened into merely setting aside copies.",
+   "decision": "fixed",
+   "reason": "Burning order reported as attributed by Bukhari 4987.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-019",
+   "severity": "medium",
+   "location": "8.2 “The canonical readings in outline,” Key idea, and “Three uses of the word.”",
+   "summary": "False universal claim about the meaning of shadhdh.",
+   "decision": "fixed",
+   "reason": "Label alone establishes neither fabrication nor authenticity.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-020",
+   "severity": "medium",
+   "location": "9.1 “What a family of chains is.”",
+   "summary": "Direction of a chain depends on script and display.",
+   "decision": "fixed",
+   "reason": "Semantic endpoints instead of right and left.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-021",
+   "severity": "medium",
+   "location": "7.2 “Two ways of reading the same tree”; related methodological comparison in module 9.",
+   "summary": "Citation to Azami and Brown lacks identified works.",
+   "decision": "fixed",
+   "reason": "Azami's book added; Brown's name removed.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-022",
+   "severity": "high",
+   "location": "3.3 “The evidence for two of the senses” and source paraphrase; 10.2 “What the report says about the verse,” c2; 10.3 c1; 12.4 recall table.",
+   "summary": "Zayd's report changes from a verse to one revealed word.",
+   "decision": "fixed",
+   "reason": "Revelation of the verse (Muslim cites the final clause), not of a word, in 3.3, 10.2 to 10.4, 12.4.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-023",
+   "severity": "high",
+   "location": "10.2, numbered four-point summary and c2; 3.3 source paraphrase.",
+   "summary": "Distinct ending clauses merged across Bukhari and Muslim.",
+   "decision": "fixed",
+   "reason": "Separate Bukhari and Muslim rows; Muslim's extra prohibition kept.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-024",
+   "severity": "high",
+   "location": "10.2 “What the report says about the verse,” discussion of the passive command.",
+   "summary": "Named classical judgement of implicit marfu' omitted and treated as unresolved.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's marfu' classification reported, apart from grading.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-025",
+   "severity": "high",
+   "location": "10.3 “Families of reconciliation,” c2 and cards.",
+   "summary": "Ibn Hajar's specific reconciliation argument lost from the lesson's taxonomy.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's actual sequence with holders and objections added; page not cited.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-026",
+   "severity": "medium",
+   "location": "10.2 and 10.4, discussion of the meaning of silence; 3.3 construction test.",
+   "summary": "Silence defined without the classical qualification.",
+   "decision": "fixed",
+   "reason": "Ibn Hajar's qualification of silence added.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-027",
+   "severity": "medium",
+   "location": "10.4 q7.",
+   "summary": "Integration workshop model does not meet its word requirement.",
+   "decision": "fixed",
+   "reason": "partial: model labelled shortened.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-028",
+   "severity": "high",
+   "location": "11.3 c1, last item and feedback.",
+   "summary": "School-position exercise contradicts its four-level taxonomy.",
+   "decision": "fixed",
+   "reason": "Fourth category for narration from the founder; key corrected.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-029",
+   "severity": "low",
+   "location": "11.3 paragraph beginning “For the Maliki row.”",
+   "summary": "Cross-reference sends the learner to the wrong lesson for Malik's preference.",
+   "decision": "fixed",
+   "reason": "Cross-reference now points to 6.1; 8.4 secondary.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-030",
+   "severity": "low",
+   "location": "12.1 “The six parts and the questions that join them.”",
+   "summary": "Planned section word counts cover only one end of the required range.",
+   "decision": "fixed",
+   "reason": "Uncertainty statement counted within part six; full budget given.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-031",
+   "severity": "medium",
+   "location": "12.1 q7 (198 vs 250); 12.2 q7 (155 vs 250); 12.3 q7 (152 vs 250).",
+   "summary": "Three late-stage models fail their minimum word counts.",
+   "decision": "fixed",
+   "reason": "partial: models labelled shortened.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  },
+  {
+   "id": "SYN501-R2-032",
+   "severity": "medium",
+   "location": "12.4 “Recall without notes.”",
+   "summary": "Fixed recall timer conflicts with untimed accessibility.",
+   "decision": "fixed",
+   "reason": "Twenty minutes is now an optional suggestion.",
+   "commit": "42735d3d74cb62e0823be1f0fcad6a7a5127ff7d"
+  }
+ ],
+ "data_side_issues": [
+  "passage/muwatta-1-367: the summary states an interpretive reading (that 'A'isha's dictation shows the middle prayer is the afternoon prayer) without showing it is the editor's; lessons now attribute it to the museum summary.",
+  "passage/muwatta-1-367 and 1-368: non-Arabic summaries (id, tr) look badly machine-translated (for example 'salat 40 hari', 'khazi'); please check.",
+  "passage/muslim-api-1424: excerpt begins part-way through; its first chain is Muslim's Waki'-Shu'ba-al-Hakam-Yahya ibn al-Jazzar route (read online); the label 'the obligatory (fard)' does not describe the report.",
+  "passage/muslim-api-1426: label 'mentions of non-Muslim nations' does not describe the report's subject in this course.",
+  "passage/lubab-s002-a238: lists the same related_to relation twice."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-03",
+   "03-04",
+   "04-01",
+   "05-04",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-02",
+   "07-04",
+   "08-03",
+   "09-01",
+   "10-01",
+   "10-02",
+   "10-03",
+   "11-03",
+   "12-02",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

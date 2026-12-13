@@ -1766,6 +1766,279 @@
    }
   },
   {
+   "course": "MSP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/MSP511/review-log.json",
+   "review_file": "reviews/MSP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 44,
+     "medium": 67,
+     "low": 2
+    },
+    "total": 113,
+    "by_decision": {
+     "fixed": 113,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "MSP512",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/MSP512/review-log.json",
+   "review_file": "reviews/MSP512/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 57,
+     "medium": 88,
+     "low": 1
+    },
+    "total": 146,
+    "by_decision": {
+     "fixed": 146,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "QSP510",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/QSP510/review-log.json",
+   "review_file": "reviews/QSP510/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 56,
+     "medium": 61,
+     "low": 0
+    },
+    "total": 117,
+    "by_decision": {
+     "fixed": 116,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "QSP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/QSP511/review-log.json",
+   "review_file": "reviews/QSP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 1,
+     "high": 58,
+     "medium": 67,
+     "low": 4
+    },
+    "total": 130,
+    "by_decision": {
+     "fixed": 130,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "QSP512",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/QSP512/review-log.json",
+   "review_file": "reviews/QSP512/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 3,
+     "high": 69,
+     "medium": 49,
+     "low": 2
+    },
+    "total": 123,
+    "by_decision": {
+     "fixed": 123,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SKL501",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/SKL501/review-log.json",
+   "review_file": "reviews/SKL501/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 25,
+     "medium": 91,
+     "low": 12
+    },
+    "total": 128,
+    "by_decision": {
+     "fixed": 127,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SSP510",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/SSP510/review-log.json",
+   "review_file": "reviews/SSP510/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 32,
+     "medium": 80,
+     "low": 10
+    },
+    "total": 122,
+    "by_decision": {
+     "fixed": 122,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SSP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/SSP511/review-log.json",
+   "review_file": "reviews/SSP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 18,
+     "medium": 98,
+     "low": 18
+    },
+    "total": 134,
+    "by_decision": {
+     "fixed": 134,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SSP512",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/SSP512/review-log.json",
+   "review_file": "reviews/SSP512/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 47,
+     "medium": 81,
+     "low": 6
+    },
+    "total": 134,
+    "by_decision": {
+     "fixed": 134,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SYN501",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/SYN501/review-log.json",
+   "review_file": "reviews/SYN501/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 54,
+     "medium": 48,
+     "low": 4
+    },
+    "total": 106,
+    "by_decision": {
+     "fixed": 106,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "TSP510",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/TSP510/review-log.json",
+   "review_file": "reviews/TSP510/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 73,
+     "medium": 74,
+     "low": 2
+    },
+    "total": 149,
+    "by_decision": {
+     "fixed": 149,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "TSP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/TSP511/review-log.json",
+   "review_file": "reviews/TSP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 48,
+     "medium": 87,
+     "low": 1
+    },
+    "total": 136,
+    "by_decision": {
+     "fixed": 136,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "TSP512",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/TSP512/review-log.json",
+   "review_file": "reviews/TSP512/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 50,
+     "medium": 102,
+     "low": 8
+    },
+    "total": 160,
+    "by_decision": {
+     "fixed": 159,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
    "course": "ESP512",
    "released": "2026-12-13",
    "release_status": "released",

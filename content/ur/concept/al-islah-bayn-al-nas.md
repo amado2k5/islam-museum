@@ -2,12 +2,29 @@
 id: concept/al-islah-bayn-al-nas
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/al-islah-bayn-al-nas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-13, source: content/ar/concept/al-islah-bayn-al-nas.md}
 ---
 
 ## خلاصہ
 یہ کارڈ لوگوں کے درمیان مفاہمت کو اس طرح بیان کرتا ہے کہ تنازعہ، دشمنی اور اختلاف کی وجوہات کو ختم کرنا، رواداری، معافی اور باہمی سمجھ بوجھ پھیلانا، اور مسلمانوں کے درمیان تنازعات کے دروازے بند کرنا۔
+
+## قرآن میں
+قرآن لوگوں کے درمیان مصالحت اور بھائیوں کے درمیان مصالحت کا حکم [[passage/quran-8-1|دیتا ہے: الانفال 1]] اور [[passage/quran-49-10|الحجرات 10]]، اور لوگوں کے درمیان مصالحت کے حکم کو حد سے زیادہ نجی گفتگو سے مستثنیٰ قرار دیتا ہے: [[passage/quran-4-114|النسیٰ 114]]۔ {cite:tanzil-quran}
+
+## حدیث اور سوانح حیات میں
+ابو دردہ کی حدیث میں کہا گیا ہے کہ صلح روزے، نماز اور صدقہ سے بہتر ہے، اور لوگوں کے درمیان فساد ہی انہیں شیو کرتا ہے۔ یہ الترمذی سے تصدیق شدہ ہے۔ {cite:sunan-abi-dawud 4919} {cite:jami-al-tirmidhi 2509} جب نبینے سنا کہ قبہ کے لوگ اس وقت تک لڑ رہے ہیں جب تک کہ ان پر پتھر نہ مارا گیا، تو انہوں نے فرمایا: "ہمارے ساتھ چلو، ہم انہیں صلح کریں گے۔" {cite:sahih-al-bukhari 2693} انہوں نے الحسن بن علی کی تعریف کی اور امید کی کہ اللہ دو گروہوں کے درمیان صلح کرے گا۔ {cite:sahih-al-bukhari 2704} ابو ہریرہ کی حدیث میں لوگوں کے درمیان انصاف صدقہ ہے۔ {cite:sahih-al-bukhari 2707}
+
+## بولنے کا لائسنس
+ام کلثوم بنت عقبہ کی حدیث میں: وہ جھوٹا نہیں ہے جو لوگوں میں صلح کرے اور نیکی کو فروغ دے یا نیک بات کرے۔ {cite:sahih-al-bukhari 2692} {cite:sahih-muslim 2605} مسلم نے ابن شہاب سے روایت کی کہ انہوں نے کوئی جھوٹ نہیں سنا سوائے تین صورتوں کے: جنگ، لوگوں میں مصالحت، اور مرد کی اپنی بیوی اور اس کے شوہر کے ساتھ گفتگو۔ {cite:sahih-muslim 2605}
+
+## اصلاح پسند کا زکات سے حصہ
+جو شخص لوگوں کے درمیان مصالحت کے لیے دولت رکھتا ہے اسے قرض داروں کے حصص پر زکات دی جا سکتی ہے۔ اس حدیث کی اصل قبیسہ ابن مخرق کی حدیث سے ہے: انہوں نے ایک حامل اٹھایا اور نبی سے اس بارے میں پوچھا۔ {cite:sahih-muslim 1044} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9167}
+
+:::perspectives
+- **اہل السنہ، مالکی، شافعی اور حنبلی**: مقروض کو اختلافات حل کرنے کا اختیار دیا جاتا ہے، چاہے وہ امیر ہی کیوں نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7290} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9171}
+- **حنفیہ**: یہ صرف ضرورت پڑنے پر لیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9171}
+:::
 
 ## اسلامی مواد کے انسائیکلوپیڈیا میں
 کارڈ میں ذکر ہے کہ لوگوں کے درمیان صلح ایک بڑا عمل ہے جسے بہت سے مسلمان نظر انداز کرتے ہیں، کیونکہ مسلمانوں کے درمیان محبت کے رشتے مضبوط کرنا اور دلوں کو بغض و نفرت سے پاک کرنا ایمان پر مبنی بھائی چارے کا فرض ہے۔ یہ اسے تنازعہ، دشمنی اور اختلاف کی وجوہات کو ختم کرنے، برداشت، معافی اور باہمی سمجھ بوجھ پھیلانے، اور تنازعات کے دروازے بند کرنے کے طور پر بیان کرتا ہے۔ {cite:islamenc 114/22450}

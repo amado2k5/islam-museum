@@ -1,0 +1,1273 @@
+{
+ "course": "SSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 356,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T01:30:59Z",
+  "chat_ended": "2026-12-13T01:47:49Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (92 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (42 findings, ids SSP511-R2-*): a further selective pass at our request, none certified as read line by line. Model not shown in the interface. Worked computations were mostly recomputed by script; facts were confirmed on opened pages; pages, figures and locators that could not be verified are stated as unverified. Three reviewer points were only partly right and the reasons say so.",
+  "review_file": "reviews/SSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 18,
+   "medium": 98,
+   "low": 18
+  },
+  "total": 134,
+  "by_decision": {
+   "fixed": 134,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SSP511-001",
+   "severity": "medium",
+   "location": "Course specification / description, scope",
+   "summary": "The two parts were described as halves.",
+   "decision": "fixed",
+   "reason": "Course description now says eight optics and four mechanics modules.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-002",
+   "severity": "high",
+   "location": "Course specification / readings r1–r10 and all lessons, Read the source",
+   "summary": "Specification promised Arabic extracts and figures the lessons do not give.",
+   "decision": "fixed",
+   "reason": "Readings notes and primary_source lines now describe course-written synopses; every lesson says its passage is a synopsis. Partial: no editions' extracts, pages or figures added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-003",
+   "severity": "high",
+   "location": "All modules / reading access and model responses",
+   "summary": "Tasks seemed to require library books and pages.",
+   "decision": "fixed",
+   "reason": "Every lesson's source note now says no exercise needs a library and to write 'page not consulted'. Partial: no source packets or open-access list.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-004",
+   "severity": "medium",
+   "location": "All modules / workshop and lab practice",
+   "summary": "Expected data and first-person models could pass as observations.",
+   "decision": "fixed",
+   "reason": "Lab models labelled composed with invented readings; 5.1 table marked predicted with a blank-table instruction. Partial: no new varied practice sets.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-005",
+   "severity": "medium",
+   "location": "All modules / diagrams, study partner and glossary",
+   "summary": "Partner tasks and drawings lacked solo and accessible paths.",
+   "decision": "fixed",
+   "reason": "Solo path added to every partner section; siphon, tube and drum tasks have solo or data alternatives. Partial: no diagrams, coordinate tables or definitions added to glossary words.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-006",
+   "severity": "medium",
+   "location": "Course specification / objectives O1, O5, O7 and rubric",
+   "summary": "Verify, validate and quantified error conflated test and validation.",
+   "decision": "fixed",
+   "reason": "Outcomes O1 and O7 and the rubric now separate rounding, model and measurement uncertainty; a calculation-only sample plan was added in 12.4.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-007",
+   "severity": "low",
+   "location": "1.1 / modern account, pp. 25–26",
+   "summary": "Modern account mentioned only reflected light.",
+   "decision": "fixed",
+   "reason": "Now emitted, transmitted or reflected light enters; no visual rays leave the eye.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-008",
+   "severity": "medium",
+   "location": "1.1 / difficulties and worked example, pp. 24–27",
+   "summary": "Objections presented as refutations of all versions.",
+   "decision": "fixed",
+   "reason": "Framed as objections a theory could answer, with the atomist form specified.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-009",
+   "severity": "low",
+   "location": "1.2 / computing the visual angle, q3, review cards, pp. 30–35",
+   "summary": "Visual angle formula assumptions missing.",
+   "decision": "fixed",
+   "reason": "Degrees, units, face-on flat object and the exact sphere formula stated; card updated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-010",
+   "severity": "low",
+   "location": "1.2 / c2, p. 31",
+   "summary": "45 degree distractor explanation was wrong.",
+   "decision": "fixed",
+   "reason": "Now s/d about 0.83 (recomputed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-011",
+   "severity": "medium",
+   "location": "1.2 / Euclid in Arabic tradition, p. 32",
+   "summary": "Every later author said to have Euclid's text.",
+   "decision": "fixed",
+   "reason": "Sentence restricted.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-012",
+   "severity": "medium",
+   "location": "1.3 / shadow arguments and worked example, pp. 37–42",
+   "summary": "Shadow narrowing applies to the umbra only and the worked width was missing.",
+   "decision": "fixed",
+   "reason": "Umbra and penumbra defined; example gives zero umbra and 10 cm partial shadow at 60 cm (recomputed); exercises and cards updated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-013",
+   "severity": "medium",
+   "location": "1.3 / opening argument, c2, q4, pp. 37–42",
+   "summary": "All rays from the lamp top said to land low.",
+   "decision": "fixed",
+   "reason": "Small opening and middle ray specified; drawing, item order, q4, cards and mistakes revised.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-014",
+   "severity": "medium",
+   "location": "1.4 / worked example and q5, pp. 47–48",
+   "summary": "Historical coats mapped to modern parts as exact.",
+   "decision": "fixed",
+   "reason": "Added approximate correspondence table; uvea and arachnoid qualified.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-015",
+   "severity": "medium",
+   "location": "1.4 / cataract, pp. 44–49",
+   "summary": "Cataract theory never corrected for the modern reader.",
+   "decision": "fixed",
+   "reason": "Modern cataract as lens clouding and couching as risky displacement stated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-016",
+   "severity": "low",
+   "location": "2.1 / chronology and authorship, pp. 50–56",
+   "summary": "Name truncated and merged-list claim unlocated.",
+   "decision": "fixed",
+   "reason": "Full name al-Hasan ibn al-Hasan; replaced claim with Rashed's 1993 proposal and Sabra's rejection. Partial: no Sabra page.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-017",
+   "severity": "medium",
+   "location": "2.1 / Latin text and printing, pp. 51–56",
+   "summary": "Risner credited with all divisions and figures.",
+   "decision": "fixed",
+   "reason": "Now says which features are his must be checked in Smith. Partial: no edition page.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-018",
+   "severity": "medium",
+   "location": "2.1 / Arabic editions, p. 52",
+   "summary": "Arabic edition of Books IV-V had no details.",
+   "decision": "fixed",
+   "reason": "Added Kuwait 2002 Arabic edition, distinct from Smith's Latin editions.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-019",
+   "severity": "medium",
+   "location": "2.2 / disagreement, q1 and model, pp. 58–63",
+   "summary": "Preface and historians' synthesis run together.",
+   "decision": "fixed",
+   "reason": "Separated; q1 and model now name Lindberg's reading. Partial: no Sabra paragraph locator.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-020",
+   "severity": "medium",
+   "location": "2.2 / worked quotation, pp. 60–61",
+   "summary": "Quotation taught without page or translator.",
+   "decision": "fixed",
+   "reason": "Rendering labelled translator not identified; task now says record translator and page only when checked. Partial: no page supplied.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-021",
+   "severity": "high",
+   "location": "2.3 / lab geometry and c2, q1, pp. 65–70",
+   "summary": "Five degree turn and partial cover not reliably hiding the object.",
+   "decision": "fixed",
+   "reason": "Tube 40 cm by 2 cm, centred eye, full cover, stationary card and solo method (geometry recomputed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-022",
+   "severity": "medium",
+   "location": "2.3 / hypothesis, worked example and conclusion, pp. 66–70",
+   "summary": "Test said to exclude all non-straight paths.",
+   "decision": "fixed",
+   "reason": "Conclusion limited to direct sight in these conditions; scattering noted and worked example tests competing causes.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-023",
+   "severity": "medium",
+   "location": "2.4 / c2, q4, model and cards, pp. 72–77",
+   "summary": "Test and display dichotomy enforced without locator.",
+   "decision": "fixed",
+   "reason": "Marked as the course's illustration with overlap between kinds. Partial: no page from Smith or Sabra.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-024",
+   "severity": "medium",
+   "location": "2.4 / word origin and Latin, pp. 72–77",
+   "summary": "Uniform Latin rendering of i'tibar asserted.",
+   "decision": "fixed",
+   "reason": "Softened to Sabra-reported experimentum word family, to be compared. Partial: no aligned passages or proceedings data.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-025",
+   "severity": "medium",
+   "location": "3.1 / perpendicular ray, pp. 79–84",
+   "summary": "Every object point said to get a distinct point on the crystalline.",
+   "decision": "fixed",
+   "reason": "Restricted to visible points in distinct directions; depth not preserved.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-026",
+   "severity": "medium",
+   "location": "3.1 / assumption, q5, cards, pp. 80–84",
+   "summary": "Only perpendicular rays stated categorically despite refracted vision.",
+   "decision": "fixed",
+   "reason": "Book I direct sight separated from refracted vision; keys and cards qualified.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-027",
+   "severity": "high",
+   "location": "3.2 / arguments against extramission, p. 87",
+   "summary": "Sun pain example lacked a local warning.",
+   "decision": "fixed",
+   "reason": "Explicit do-not-reproduce warning added beside it.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-028",
+   "severity": "medium",
+   "location": "3.2 / first theory, pp. 85, 91",
+   "summary": "Sweeping first attributed to Lindberg.",
+   "decision": "fixed",
+   "reason": "Replaced with a synthesis of approaches; card changed.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-029",
+   "severity": "medium",
+   "location": "3.3 / visible properties, Learn",
+   "summary": "Twenty-two properties said to be beyond light and colour.",
+   "decision": "fixed",
+   "reason": "Count removed and light and colour said to belong to the list. Partial: no numbered list or locator.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-030",
+   "severity": "medium",
+   "location": "3.3 / worked coin example and errors of sight",
+   "summary": "Coin outline treated as pure sensation and all errors as judgement.",
+   "decision": "fixed",
+   "reason": "Outline is judged; errors claim narrowed and Book III flagged; objective reworded.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-031",
+   "severity": "medium",
+   "location": "3.4 / Why this matters",
+   "summary": "Six centuries of Latin rule overstated.",
+   "decision": "fixed",
+   "reason": "About four centuries of Latin reception, six since composition.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-032",
+   "severity": "medium",
+   "location": "3.4 / diagram and modern comparison",
+   "summary": "Diagram contradicted concentric geometry and focusing idealised.",
+   "decision": "fixed",
+   "reason": "Crystalline arc is concentric; aberration, diffraction and defocus noted.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-033",
+   "severity": "high",
+   "location": "4.1 / lab materials and safety",
+   "summary": "Candles near cardboard and paper.",
+   "decision": "fixed",
+   "reason": "Battery LEDs only; flames excluded.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-034",
+   "severity": "medium",
+   "location": "4.1 / setting up, table and worked example",
+   "summary": "Lamp spacing and screen width unspecified.",
+   "decision": "fixed",
+   "reason": "Box and screen widths, 5 cm spacing, viewing convention; worked example now 7.5 cm (recomputed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-035",
+   "severity": "high",
+   "location": "4.1 / c3 and Why the hole must be small",
+   "summary": "Overlap classed as contradicting independence.",
+   "decision": "fixed",
+   "reason": "c3 and text require predicted separation and excluded stray light; lesson 2.4 wording already compatible.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-036",
+   "severity": "medium",
+   "location": "4.2 / overlap description and objective",
+   "summary": "Images described as many round patches.",
+   "decision": "fixed",
+   "reason": "Now small images of the source, with both decompositions; course.yaml objective changed.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-037",
+   "severity": "medium",
+   "location": "4.2 / worked example",
+   "summary": "Finite lamp shift ignored.",
+   "decision": "fixed",
+   "reason": "Lamp size and distance given; shift 2.2 mm (recomputed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-038",
+   "severity": "medium",
+   "location": "4.2 / c1 distractor",
+   "summary": "Moon illusion located in Book VII in one lesson and II in another.",
+   "decision": "fixed",
+   "reason": "3.3 now says the Moon case is taken up in the refraction part (Book VII) and theory in Book II; distractor reworded.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-039",
+   "severity": "medium",
+   "location": "4.3 / blur tradeoff, worked example and review cards",
+   "summary": "Smaller aperture called sharper despite diffraction.",
+   "decision": "fixed",
+   "reason": "Blur labelled geometric; Airy estimate for 2 and 4 mm at 3 m (recomputed); 1 per cent threshold removed.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-040",
+   "severity": "medium",
+   "location": "4.4 / earlier notices and priority, c2 and cards",
+   "summary": "First-correct wording became categorical in quizzes.",
+   "decision": "fixed",
+   "reason": "Consistently 'the earliest Lindberg knows of'; Raynaud subtitle not treated as proof.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-041",
+   "severity": "high",
+   "location": "5.1 / safety and method",
+   "summary": "Laser pointer offered unsupervised.",
+   "decision": "fixed",
+   "reason": "Removed; LED torch with slit, secured mirror, pin alternative.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-042",
+   "severity": "medium",
+   "location": "5.1 / worked example step 6",
+   "summary": "70 degrees called the total turn.",
+   "decision": "fixed",
+   "reason": "70 between outward segments, 110 deviation.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-043",
+   "severity": "low",
+   "location": "5.1 / law, c3",
+   "summary": "Opposite-sides rule omitted normal incidence.",
+   "decision": "fixed",
+   "reason": "Added retracing at zero incidence and tangent reference.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-044",
+   "severity": "medium",
+   "location": "5.2 / convex mirror and Book V in brief",
+   "summary": "Convex image construction and left-right reversal overstated.",
+   "decision": "fixed",
+   "reason": "Labelled historical apparent image; plane mirror reverses front and back.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-045",
+   "severity": "medium",
+   "location": "5.3 / lemmas and hyperbola",
+   "summary": "Lemmas described but not reproducible.",
+   "decision": "fixed",
+   "reason": "Lesson now says it describes and does not reconstruct; Sabra pages added. Partial: no lemmas or construction.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-046",
+   "severity": "medium",
+   "location": "5.3–5.4 / quartic and physical roots",
+   "summary": "Roots equated with reflection points.",
+   "decision": "fixed",
+   "reason": "Added surface, side, blocking and degenerate conditions.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-047",
+   "severity": "low",
+   "location": "5.4 / numeric verification and history",
+   "summary": "Rounded point treated as exact and 1997 proof date unsubstantiated.",
+   "decision": "fixed",
+   "reason": "Normalised by actual length with tolerance; Neumann 1998 pp. 523-528 and Elkin 1965 cited.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-048",
+   "severity": "medium",
+   "location": "6.1 / parabola demonstration",
+   "summary": "Three rays taken to prove the focal property.",
+   "decision": "fixed",
+   "reason": "Added general coordinate proof labelled modern.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-049",
+   "severity": "medium",
+   "location": "6.2 / Ibn Sahl source and index",
+   "summary": "Ibn Sahl ratio lacked figure locator and orientation.",
+   "decision": "fixed",
+   "reason": "Said which-segment ambiguity and that no page was verified; modern restatement attributed. Partial: no pages or figure numbers.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-050",
+   "severity": "medium",
+   "location": "6.3 / ray angle, Learn step 3",
+   "summary": "Angle 2t called the direction change.",
+   "decision": "fixed",
+   "reason": "Reference direction defined; turn is 180 minus 2t.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-051",
+   "severity": "medium",
+   "location": "6.3 / crossing formula and burning region",
+   "summary": "Crossing formula used outside its domain.",
+   "decision": "fixed",
+   "reason": "Limit at h about 0.866R, blocking and finite Sun noted.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-052",
+   "severity": "medium",
+   "location": "6.4 / magnification, evidence of craft",
+   "summary": "Book VII magnification and craft dating broad.",
+   "decision": "fixed",
+   "reason": "Says place and geometry in Book VII are unverified. Partial: no section or artefact locator.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-053",
+   "severity": "low",
+   "location": "7.1 / accuracy discussion",
+   "summary": "Half a degree claim conflicted with table.",
+   "decision": "fixed",
+   "reason": "Two-thirds of a degree for 10 to 70.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-054",
+   "severity": "medium",
+   "location": "7.1 / data smoothing inference",
+   "summary": "Constant differences taken to show good observation and accepted smoothing.",
+   "decision": "fixed",
+   "reason": "Now evidence of a computing rule only; Smith position marked to be checked; unsupported acceptance claim removed.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-055",
+   "severity": "medium",
+   "location": "7.2 / density comparison and worked example",
+   "summary": "Mass density treated as determining bending.",
+   "decision": "fixed",
+   "reason": "Historical density distinguished from refractive index; comparison marked approximate.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-056",
+   "severity": "low",
+   "location": "7.3 / modern refraction formula and table",
+   "summary": "Sine law assumptions unstated.",
+   "decision": "fixed",
+   "reason": "General n1 sin i = n2 sin r, illustrative 1.333, degree mode.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-057",
+   "severity": "high",
+   "location": "7.4 / historical parameters, computation, exercises and cards",
+   "summary": "Twilight parameters and model did not reproduce 52 miles.",
+   "decision": "fixed",
+   "reason": "Added finite-Sun computation giving 51.8 miles from A. Mark Smith's 1992 study; secant model labelled simplified. The 19 degrees is kept (Smith), with 18 degrees noted as given elsewhere, so that part of the finding was not adopted.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-058",
+   "severity": "high",
+   "location": "7.4 / evidence of authorship and survival",
+   "summary": "Arabic original said to be identified.",
+   "decision": "fixed",
+   "reason": "Now not known to survive; manuscript evidence from Smith replaces the Hebrew-naming claim.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-059",
+   "severity": "medium",
+   "location": "7.4 / modern scattering limit",
+   "summary": "Scattering ceiling and validation overclaimed.",
+   "decision": "fixed",
+   "reason": "Model-derived height, no validation, no upper scattering figure claimed. Partial: no atmospheric-optics source added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-060",
+   "severity": "low",
+   "location": "7.4 / prayer-times note",
+   "summary": "Two prayers unnamed.",
+   "decision": "fixed",
+   "reason": "Fajr and Isha named; no universal angle, no ruling.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-061",
+   "severity": "medium",
+   "location": "8.1 / rainbow observation and worked example",
+   "summary": "Hand span unreliable and full circle expectation.",
+   "decision": "fixed",
+   "reason": "Calibration formula and ground obstruction added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-062",
+   "severity": "high",
+   "location": "8.2 / tracing ray worked example",
+   "summary": "Ray direction and reference axis unclear.",
+   "decision": "fixed",
+   "reason": "Downward direction kept (round 2 withdraws that criticism); 138.7 degree turn and 41.3 below backward horizontal stated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-063",
+   "severity": "medium",
+   "location": "8.2 / colour explanation and dark room",
+   "summary": "Historical colour account not separated from modern.",
+   "decision": "fixed",
+   "reason": "Kept historical; Rashed pages 109-140 added. Partial: no Tanqih volume and page.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-064",
+   "severity": "medium",
+   "location": "8.3 / ray direction and worked example steps 3–4",
+   "summary": "Deviation derivation wrong in wording.",
+   "decision": "fixed",
+   "reason": "D = 2(i-r) + (180-2r), both reference directions defined.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-065",
+   "severity": "medium",
+   "location": "8.3 / crowding and colour",
+   "summary": "Crowding and edge claims too absolute.",
+   "decision": "fixed",
+   "reason": "Monochromatic geometric scope, rim rays excluded, 42.08 maximum.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-066",
+   "severity": "medium",
+   "location": "8.4 / evidence table and model",
+   "summary": "Absence of transmission turned into proven independence.",
+   "decision": "fixed",
+   "reason": "Now consistent with evidence, no dependence demonstrated; separate treatise caveat.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-067",
+   "severity": "low",
+   "location": "8.4 and course r3 / death date",
+   "summary": "Al-Farisi death year given two ways.",
+   "decision": "fixed",
+   "reason": "718/1319 used throughout (colophon date confirmed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-068",
+   "severity": "medium",
+   "location": "9.1 / lever formula and worked example",
+   "summary": "Lever idealisation and load limit not stated.",
+   "decision": "fixed",
+   "reason": "Assumptions, consistent units and no capacity claim.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-069",
+   "severity": "medium",
+   "location": "9.2 / historical heavy beam",
+   "summary": "Thabit proposition unidentified and modern notation blended.",
+   "decision": "fixed",
+   "reason": "Modern notation flagged, beam weights marked invented, r8 note corrected. Partial: no proposition or pages.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-070",
+   "severity": "medium",
+   "location": "9.3 / historical table and specific gravity",
+   "summary": "Table values compared as pure accuracy.",
+   "decision": "fixed",
+   "reason": "Called differences; sample state and reference conditions noted. Partial: cast-sample attribution not verified, so stated generally.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-071",
+   "severity": "medium",
+   "location": "9.3 / ring worked example",
+   "summary": "Ring said to be likely gold.",
+   "decision": "fixed",
+   "reason": "Only compatible; other causes, checks and no valuation.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-072",
+   "severity": "medium",
+   "location": "9.3 / precision",
+   "summary": "1 per cent loss weighing said sufficient.",
+   "decision": "fixed",
+   "reason": "Uncertainty propagation: about 0.07 g per reading (recomputed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-073",
+   "severity": "medium",
+   "location": "9.4 / alloy model and c3",
+   "summary": "All metals said to sink.",
+   "decision": "fixed",
+   "reason": "Restricted to gold and silver; data-feasibility rule added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-074",
+   "severity": "medium",
+   "location": "9.4 / volume additivity",
+   "summary": "Volume additivity called nearly true without data.",
+   "decision": "fixed",
+   "reason": "Now a simplifying assumption, not an assay.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-075",
+   "severity": "medium",
+   "location": "10.1 / Greek source and worked example",
+   "summary": "Made-up jar called a new application.",
+   "decision": "fixed",
+   "reason": "Labelled made up; no priority claim without numbered device and Greek passages.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-076",
+   "severity": "medium",
+   "location": "10.2 / siphon states and explanation",
+   "summary": "Siphon priming treated as automatic.",
+   "decision": "fixed",
+   "reason": "Priming, leak, inflow conditions and water-only method added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-077",
+   "severity": "high",
+   "location": "10.3 / device and its parts, course primary-source task",
+   "summary": "Teaching figure stood in for a source device.",
+   "decision": "fixed",
+   "reason": "Marked a course reconstruction with own letters, not a numbered device; primary_source line changed. Partial: no Hill model number or figure.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-078",
+   "severity": "medium",
+   "location": "10.3 / predictions and c3",
+   "summary": "Basin stays full however much is drawn.",
+   "decision": "fixed",
+   "reason": "Supply and valve limits and possible hunting added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-079",
+   "severity": "medium",
+   "location": "10.4 / feedback control classification and worked example",
+   "summary": "Proportional control asserted.",
+   "decision": "fixed",
+   "reason": "Proportionality not claimed; feedback described by causality.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-080",
+   "severity": "medium",
+   "location": "11.1 / worked example on washing device",
+   "summary": "Materials attributed to a generic device.",
+   "decision": "fixed",
+   "reason": "Labelled a hypothetical reconstruction.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-081",
+   "severity": "medium",
+   "location": "11.2 / constant head and seasonal adjustment",
+   "summary": "Constant outflow and seasonal disc unqualified.",
+   "decision": "fixed",
+   "reason": "Conditions and orifice equation added; disc to be checked for a particular clock.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-082",
+   "severity": "low",
+   "location": "11.2 / fall of float and display",
+   "summary": "Wheel turn overstated as a quarter and no multi-turn display.",
+   "decision": "fixed",
+   "reason": "0.265 turn, 3.18 turns in 12 h (recomputed), water depth and gearing noted.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-083",
+   "severity": "medium",
+   "location": "11.3 / source figure and historical pump",
+   "summary": "No figure or letter mapping for the pump.",
+   "decision": "fixed",
+   "reason": "Marked a simplified modern outline; category 5 fifth machine cited. Partial: no figure or pages.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-084",
+   "severity": "medium",
+   "location": "11.3 / suction and delivery",
+   "summary": "10 m suction as practical and steady flow.",
+   "decision": "fixed",
+   "reason": "10.3 m ideal, lower in practice; pulsation remains.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-085",
+   "severity": "medium",
+   "location": "11.4 / peg timing and pump motion",
+   "summary": "Peg drum presented as the castle clock mechanism and yoke as close.",
+   "decision": "fixed",
+   "reason": "Drum labelled illustrative; yoke called ideal translating yoke with no closeness claim. Partial: no Hill figure.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-086",
+   "severity": "medium",
+   "location": "12.1 / qanat calculation and safe practice",
+   "summary": "Qanat calculation could read as design and level ground confusion.",
+   "decision": "fixed",
+   "reason": "Paper-only, level stretch explained, sketch of slopes, mean-velocity assumption.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-087",
+   "severity": "medium",
+   "location": "12.1 / windmill and water-wheel attribution",
+   "summary": "Windmill reports and later machines merged.",
+   "decision": "fixed",
+   "reason": "Separated; early design not inferred. Partial: no passage or translation located.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-088",
+   "severity": "medium",
+   "location": "12.2 / clock treatise date and setting",
+   "summary": "Clock treatise date left open and clock source unidentified.",
+   "decision": "fixed",
+   "reason": "1559 Nablus and Ali Pasha's collection from the encyclopedia article; other dates noted.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-089",
+   "severity": "medium",
+   "location": "12.2 / six-cylinder pump and worked example",
+   "summary": "Overlap said to imply steady flow.",
+   "decision": "fixed",
+   "reason": "Half-open interval, hypothetical, no constant-flow claim.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-090",
+   "severity": "low",
+   "location": "12.2 / Others after al-Jazari",
+   "summary": "Al-Muradi listed as after al-Jazari.",
+   "decision": "fixed",
+   "reason": "Moved into an earlier tradition and heading renamed.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-091",
+   "severity": "medium",
+   "location": "12.3 / priority exercise and evidence",
+   "summary": "Priority claims lack numbered evidence.",
+   "decision": "fixed",
+   "reason": "Added rule to name chapter or figure and mark unchecked; pump named category 5, fifth. Partial: no evidence table.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-092",
+   "severity": "medium",
+   "location": "12.4 / report model and rubric",
+   "summary": "Report model did not show source verification.",
+   "decision": "fixed",
+   "reason": "Model rewritten, sample calculation-only plan and self-check added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-001",
+   "severity": "medium",
+   "location": "3.3 / The Moon near the horizon, c2, model and review cards",
+   "summary": "Intervening-object cue assigned wholly to Ibn al-Haytham.",
+   "decision": "fixed",
+   "reason": "Both cues described with a note on later writers; the pages opened attribute the cue to him too, so it was not removed. Partial: no Sabra or Ross pages.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-002",
+   "severity": "low",
+   "location": "3.3 / The Moon near the horizon and q4",
+   "summary": "Sign of the topocentric distance change not given.",
+   "decision": "fixed",
+   "reason": "Added slightly nearer overhead and larger angle (computed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-003",
+   "severity": "medium",
+   "location": "3.4 / Comparing fairly, common mistakes",
+   "summary": "Claim that he could not have known the retina's role.",
+   "decision": "fixed",
+   "reason": "Replaced with the framework difference and anatomy versus image formation.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-004",
+   "severity": "medium",
+   "location": "4.1 / What the result shows, review card on application to vision",
+   "summary": "Forms said to cross at the eye's centre unmixed.",
+   "decision": "fixed",
+   "reason": "Now refracted before the centre, consistent with 3.2.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-005",
+   "severity": "medium",
+   "location": "4.2 / The conditions, c3 and common mistakes",
+   "summary": "Image shapes treated as two exhaustive cases.",
+   "decision": "fixed",
+   "reason": "Added blurred intermediate category and crescent thickness.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-006",
+   "severity": "low",
+   "location": "4.3 / Combining image size and blur",
+   "summary": "Relative blur said to keep falling.",
+   "decision": "fixed",
+   "reason": "Exact ratio given with limit a/S.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-007",
+   "severity": "medium",
+   "location": "4.4 / Earlier notices, Shen Kuo, c1, q2 and review cards",
+   "summary": "Bird example unsourced.",
+   "decision": "fixed",
+   "reason": "Confirmed bird and pagoda on an opened page citing Needham; wording corrected. Partial: no Needham page.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-008",
+   "severity": "medium",
+   "location": "5.1 / Sources [heron], Why this matters and common mistakes",
+   "summary": "Euclid named for the Catoptrics and Hero listed as primary.",
+   "decision": "fixed",
+   "reason": "Pseudo-Euclid wording; Hero entry now Smith's secondary discussion.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-009",
+   "severity": "medium",
+   "location": "5.3 / Sources [vanbrummelen] and [rashed]",
+   "summary": "Irrelevant sources for the conic solution.",
+   "decision": "fixed",
+   "reason": "Removed Van Brummelen and Rashed volume; Sabra pages added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-010",
+   "severity": "medium",
+   "location": "5.4 / Neumann’s proof, q4 and model",
+   "summary": "Conic called uniquely necessary.",
+   "decision": "fixed",
+   "reason": "A method beyond ruler and compass, not the only one.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-011",
+   "severity": "low",
+   "location": "5.4 / numerical verification, step 7",
+   "summary": "Side test described by y component.",
+   "decision": "fixed",
+   "reason": "Replaced with 2D determinant: 9.41 and -8.28 (recomputed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-012",
+   "severity": "medium",
+   "location": "6.1 / Constructing a parabola, string method",
+   "summary": "String construction underspecified.",
+   "decision": "fixed",
+   "reason": "Graph paper default; string length and set square defined with why it works.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-013",
+   "severity": "medium",
+   "location": "6.4 / What is attested as made, Visby lenses",
+   "summary": "Visby lenses lacked a study and distinctions.",
+   "decision": "fixed",
+   "reason": "Added Schmidt, Wilms and Lingelbach 1999 and limits of inference (confirmed via Wikipedia reference list).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-014",
+   "severity": "high",
+   "location": "7.2 / No single law, Historians’ view",
+   "summary": "Sine law said stated only in the 17th century.",
+   "decision": "fixed",
+   "reason": "Rewritten: early modern European history separate from Ibn Sahl reading; quiz wording too.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-015",
+   "severity": "medium",
+   "location": "7.2 / The rules, Growth with incidence and Reversibility",
+   "summary": "No critical angle limit for denser to rarer.",
+   "decision": "fixed",
+   "reason": "Labelled modern note with 48.6 degrees.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-016",
+   "severity": "medium",
+   "location": "8.1 / Aristotle’s account, Reflection not refraction",
+   "summary": "Aristotle's reflection mixed with incoming sunlight.",
+   "decision": "fixed",
+   "reason": "Reflection of sight to the Sun, modern account separate (checked in a public translation).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-017",
+   "severity": "medium",
+   "location": "8.2 / The paths, secondary bow and q4",
+   "summary": "Internal reflections looked total.",
+   "decision": "fixed",
+   "reason": "Partial reflection note; secondary dimmer for that reason.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-018",
+   "severity": "high",
+   "location": "8.3 / Comparison with observation, History",
+   "summary": "Descartes traced thousands of rays.",
+   "decision": "fixed",
+   "reason": "Now published computed values for many entry heights.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-019",
+   "severity": "medium",
+   "location": "8.3 / The second bow",
+   "summary": "Secondary deviation convention undefined.",
+   "decision": "fixed",
+   "reason": "Formula D2 = 360+2i-6r, i about 71.8, radius about 51 (recomputed).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-020",
+   "severity": "medium",
+   "location": "8.4 / Sources and Theodoric’s account",
+   "summary": "No edition of Theodoric listed.",
+   "decision": "fixed",
+   "reason": "Added Wurschmidt 1914 edition and said the comparison rests on historians' accounts.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-021",
+   "severity": "medium",
+   "location": "9.1 / The law of the lever, worked and Why the law holds",
+   "summary": "Replacement weights placed arbitrarily.",
+   "decision": "fixed",
+   "reason": "Average distance condition stated, labelled modern.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-022",
+   "severity": "high",
+   "location": "9.2 / Why the beam’s weight matters, In practice",
+   "summary": "Weightless-marked steelyard said to read more.",
+   "decision": "fixed",
+   "reason": "Now reads less, with sign condition.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-023",
+   "severity": "medium",
+   "location": "9.2 / Why the beam’s weight matters, c1",
+   "summary": "Arm weight rules unconditional.",
+   "decision": "fixed",
+   "reason": "Conditional on symmetric or uniform beams and centre of gravity.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-024",
+   "severity": "medium",
+   "location": "9.3 / The balance with five pans, Sources",
+   "summary": "Al-Asfizari omitted.",
+   "decision": "fixed",
+   "reason": "Added with the two movable pans per Hall.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-025",
+   "severity": "medium",
+   "location": "9.3 / Computing a specific gravity, the table, c2 and model; 9.4 / volumes",
+   "summary": "Grams, volume and density versus specific gravity blurred.",
+   "decision": "fixed",
+   "reason": "Modern idealisation with water density, air buoyancy and units stated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-026",
+   "severity": "medium",
+   "location": "9.4 / Solving the alloy problem, assumptions and answer check",
+   "summary": "No feasibility check in alloy inversion.",
+   "decision": "fixed",
+   "reason": "Bounds 5.18 to 9.52, 0 to W, and an impossible case (-22.5).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-027",
+   "severity": "medium",
+   "location": "10.2 / The siphon, While running and c1",
+   "summary": "Siphon explained by weight of the longer column.",
+   "decision": "fixed",
+   "reason": "Head difference, continuity and cavitation; vacuum account kept historical.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-028",
+   "severity": "medium",
+   "location": "10.2 / The air hole, modern account, c2 and model",
+   "summary": "Pressure added to weight.",
+   "decision": "fixed",
+   "reason": "Static balance p_in + rho g h = p_out with conditions; order item updated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-029",
+   "severity": "high",
+   "location": "10.2 / Safety in the lab",
+   "summary": "Mouth priming with water allowed.",
+   "decision": "fixed",
+   "reason": "Prohibited; filled-tube method and table-of-states alternative.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-030",
+   "severity": "low",
+   "location": "10.2 / The conical valve, c3 and review cards",
+   "summary": "Conical valve sealing too absolute.",
+   "decision": "fixed",
+   "reason": "Made conditional; key and cards updated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-031",
+   "severity": "medium",
+   "location": "10.4 / Mayr’s definition and Regulating or switching, c3",
+   "summary": "Unbounded disturbances and switch versus feedback dichotomy.",
+   "decision": "fixed",
+   "reason": "Range stated; on-off level controller added as regulating example.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-032",
+   "severity": "medium",
+   "location": "11.1 / The maker and his patron, His service",
+   "summary": "Diyar Bakr glossed as only the modern city.",
+   "decision": "fixed",
+   "reason": "Region with chief city Amid; no court seat asserted.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-033",
+   "severity": "high",
+   "location": "11.2 / The castle clock and the elephant clock",
+   "summary": "Elephant clock said to use the float chamber.",
+   "decision": "fixed",
+   "reason": "Separated as a sinking holed-bowl timer; calculation not applied to it.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-034",
+   "severity": "medium",
+   "location": "11.2 / Working with a study partner, bottle practical",
+   "summary": "Bottle piercing without safety or alternative.",
+   "decision": "fixed",
+   "reason": "Safer cup, tray, interval and synthetic data set.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-035",
+   "severity": "medium",
+   "location": "11.4 / Gear ratio and output speed, Trains",
+   "summary": "Multiply ratios rule unrestricted.",
+   "decision": "fixed",
+   "reason": "Compound shaft stages versus idler example (48-24-16 gives 3).",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-036",
+   "severity": "low",
+   "location": "11.4 / Piston displacement, Speed",
+   "summary": "Speed claim without uniform angular speed.",
+   "decision": "fixed",
+   "reason": "Condition stated with velocity expression.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-037",
+   "severity": "medium",
+   "location": "12.1 / Sources [karaji], survey reading",
+   "summary": "Karaji edition year discrepancy.",
+   "decision": "fixed",
+   "reason": "Both years stated with the ISMI source of 1941.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-038",
+   "severity": "low",
+   "location": "12.1 / Discharge calculation, c1 and q4",
+   "summary": "Mean velocity and rectangle assumptions unexplained.",
+   "decision": "fixed",
+   "reason": "Added area times mean velocity.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-039",
+   "severity": "high",
+   "location": "12.2 / The six-cylinder pump, Worked example steps 3–4",
+   "summary": "Delivering stroke left conditional.",
+   "decision": "fixed",
+   "reason": "Cam lift is intake, lead weight delivers, per Al-Hassani and Al-Lawati; source added.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-040",
+   "severity": "medium",
+   "location": "12.3 / Four claims rewritten, claim 2, vocabulary",
+   "summary": "Double-acting misleading.",
+   "decision": "fixed",
+   "reason": "Descriptive name used and older usage explained.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-041",
+   "severity": "high",
+   "location": "12.4 / Cumulative review, Module 8",
+   "summary": "Minimum deviation said near 42 degrees.",
+   "decision": "fixed",
+   "reason": "About 138 degrees deviation, 42 degrees bow radius.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  },
+  {
+   "id": "SSP511-R2-042",
+   "severity": "medium",
+   "location": "12.4 / Drafting the report plan, Primary and secondary sources",
+   "summary": "Primary and secondary sources misclassified.",
+   "decision": "fixed",
+   "reason": "Reclassified, with Smith's translation and commentary separated.",
+   "commit": "ceafca8ef9fc1f6d64074d5481aefc02a44b4e02"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03",
+   "01-04",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-03",
+   "04-01",
+   "04-02",
+   "04-04",
+   "05-03",
+   "05-04",
+   "07-01",
+   "08-03",
+   "09-02",
+   "10-02",
+   "10-04",
+   "12-02"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

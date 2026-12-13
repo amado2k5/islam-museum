@@ -18,7 +18,7 @@ binding = "DIVE_BUCKET"
 bucket_name = "islam-museum-search"
 
 [vars]
-# DIVE is a prototype, so production welcomes crawlers/AI (founder, 12-13 Dec 2026); UAT below stays disallow.
+# Production and UAT both welcome crawlers/AI (founder, 12-13 Dec 2026).
 ROBOTS = "allow"
 
 # ---------------------------------------------------------------------------------------------
@@ -34,4 +34,4 @@ binding = "DIVE_BUCKET"
 bucket_name = "islam-museum-uat"
 
 [env.uat.vars]
-ROBOTS = "disallow"
+ROBOTS = "allow"

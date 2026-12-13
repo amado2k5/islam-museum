@@ -4,17 +4,28 @@ kind: legal
 label:
   ar: "قضاء رمضان وحكم تأخيره"
   en: "Making up Ramadan fasts and delaying them"
+  ur: "رمضان کے روزوں کی قضا اور اس میں تاخیر کا حکم"
+  fr: "Le rattrapage du jeûne de Ramadan et son report"
+  es: "La recuperación del ayuno de Ramadán y su aplazamiento"
+  tr: "Ramazan orucunun kazası ve geciktirilmesinin hükmü"
+  id: "Qada puasa Ramadan dan hukum menundanya"
 summary:
   ar: "تذكر البطاقة أن قضاء صيام رمضان يجب فيما بينه وبين رمضان التالي وأن الأفضل المبادرة إليه وأنه لا يجوز تأخيره إلى ما بعد رمضان التالي. {cite:islamenc 114/20800}"
+  en: "The card states that missed fasts of Ramadan must be made up before the next Ramadan, that it is best to do so promptly, and that delaying past the next Ramadan is not allowed. {cite:islamenc 114/20800}"
+  ur: "کارڈ کے مطابق رمضان کے روزوں کی قضا اگلے رمضان سے پہلے واجب ہے، اس میں جلدی کرنا افضل ہے، اور اسے اگلے رمضان کے بعد تک مؤخر کرنا جائز نہیں۔ {cite:islamenc 114/20800}"
+  fr: "La fiche indique que les jours de Ramadan manqués doivent être rattrapés avant le Ramadan suivant, qu’il est préférable de le faire sans tarder et qu’il n’est pas permis de reporter au-delà du Ramadan suivant. {cite:islamenc 114/20800}"
+  es: "La ficha indica que los días de Ramadán no ayunados deben recuperarse antes del siguiente Ramadán, que es preferible hacerlo pronto y que no está permitido aplazarlo más allá del siguiente Ramadán. {cite:islamenc 114/20800}"
+  tr: "Karta göre kaçırılan Ramazan oruçları bir sonraki Ramazan’dan önce kaza edilmelidir; bunu geciktirmeden yapmak daha faziletlidir ve sonraki Ramazan’dan sonraya bırakmak caiz değildir. {cite:islamenc 114/20800}"
+  id: "Kartu ini menyatakan bahwa puasa Ramadan yang terlewat wajib diqada sebelum Ramadan berikutnya, lebih utama disegerakan, dan tidak boleh ditunda hingga lewat Ramadan berikutnya. {cite:islamenc 114/20800}"
 wings: [ideas]
 themes: [worship-and-the-pillars]
 periods: [period/prophetic-era]
 regions: [global]
-sources: [source/islamenc]
-status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+sources: [source/islamenc, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/sahih-al-bukhari, source/sahih-muslim, source/tanzil-quran]
+status: { review: published, completeness: 2, generated_by: "Claude Code (claude-sonnet-5-5); run web-aboutislam-topics-6" }
 provenance:
   generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
   model: claude-sonnet-5-5
   run: islamenc-114
   layer: own-research
-  source: "islamenc.com card 114/20800 read from the saved page on 3 December 2026; restated in the museum's own words; Arabic only, other languages to follow in the bulk translation stage"
+  source: "islamenc.com card 114/20800 read from the saved page on 3 December 2026; restated in the museum's own words; Arabic first; labels and summaries given in seven languages on 13 December 2026; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-6): Qur'an and hadith, rulings and differences from the fiqh encyclopaedia"

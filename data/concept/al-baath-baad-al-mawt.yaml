@@ -2,19 +2,41 @@ class: concept
 id: concept/al-baath-baad-al-mawt
 kind: doctrine
 label:
-  ar: "البعث بعد الموت"
-  en: "Resurrection after death"
+  ar: البعث بعد الموت
+  en: Resurrection after death
+  ur: موت کے بعد دوبارہ اٹھایا جانا
+  fr: La résurrection après la mort
+  es: La resurrección tras la muerte
+  tr: Öldükten sonra diriliş
+  id: Kebangkitan sesudah mati
 summary:
-  ar: "تقول البطاقة في تعريفها المختصر: «البعث بعد الموت حقيقة يثبتها الوحي ويؤيدها النظر في قدرة الله». {cite:islamenc 115/35862}"
-wings: [ideas]
-themes: [creed]
-periods: [period/prophetic-era]
-regions: [global]
-sources: [source/islamenc]
-status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+  ar: إحياء الناس من قبورهم يوم القيامة للحساب، ويستدل له القرآن بالخلق الأول ({cite:tanzil-quran}).
+  en: The raising of people from their graves on the Day of Resurrection for the reckoning; the Qur'an argues for it from the first creation {cite:tanzil-quran}.
+  ur: قیامت کے دن حساب کے لیے لوگوں کا قبروں سے اٹھایا جانا؛ قرآن پہلی تخلیق سے اس پر استدلال کرتا ہے {cite:tanzil-quran}۔
+  fr: La résurrection des hommes hors de leurs tombes au jour de la Résurrection pour le jugement ; le Coran la fonde sur la première création {cite:tanzil-quran}.
+  es: La resurrección de las personas desde sus tumbas el Día de la Resurrección para rendir cuentas; el Corán argumenta a partir de la primera creación {cite:tanzil-quran}.
+  tr: İnsanların hesap için kıyamet günü kabirlerinden diriltilmesi; Kur’an buna ilk yaratılışı delil getirir {cite:tanzil-quran}.
+  id: Dibangkitkannya manusia dari kubur pada hari Kiamat untuk dihisab; Al-Qur’an berdalil dengan penciptaan pertama {cite:tanzil-quran}.
+wings:
+- ideas
+themes:
+- creed
+periods:
+- period/prophetic-era
+regions:
+- global
+sources:
+- source/islamenc
+- source/tanzil-quran
+- source/sahih-al-bukhari
+- source/aboutislam-life-after-death-mawdudi
+status:
+  review: published
+  completeness: 2
+  generated_by: Claude Code (claude-sonnet-5-5); run web-aboutislam-topics-8
 provenance:
-  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  generated_by: Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code
   model: claude-sonnet-5-5
   run: islamenc-115
   layer: own-research
-  source: "islamenc.com card 115/35862 read from the saved page on 3 December 2026; restated in the museum's own words; Arabic only, other languages to follow in the bulk translation stage"
+  source: 'islamenc.com card 115/35862 read from the saved page on 3 December 2026; restated in the museum''s own words; Arabic only, other languages to follow in the bulk translation stage; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-8): added passage links, al-Bukhari 4935 and 6524 and an attributed article; labels and summaries in seven languages'

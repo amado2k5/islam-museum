@@ -655,3 +655,14 @@ GEMINI: Ahmad Kutty, Muzammil H. Siddiqi, Mustafa Umar — find a defined source
 GEMINI: Kifah Mustapha and Faysal Mawlawi — independent, dated biography of each, with scholarly training and Sunni affiliation. Their answers are held until the founder rules.
 GEMINI: newmuslimacademy.org — who owns or runs the Academy, its legal status and country, and any stated school or leaning? The card states only what its public pages say.
 GEMINI: Muhammad ibn Salih al-Uthaymin and Muhammad Salih al-Munajjid, first used as answerers in this index: find a defined source other than Wikipedia that states each one's Sunni affiliation. The card rests on the Wikipedia infobox.
+GEMINI: Salih al-Fawzan: person/saleh-al-fawzan on origin/main records sunni-hanbali as documented, resting on Wikipedia and Wikidata. A defined source other than these two stating the affiliation would strengthen it; nothing read shows a tie to a listed organisation.
+GEMINI: Muhammad Zubayr Siddiqi (answerer on an AboutIslam page about food cooked with wine): a dated source on his training and affiliation; the page is held.
+GEMINI: Salih al-Fawzan rest on Wikipedia for affiliation. Find a defined source other than Wikipedia stating the Sunni affiliation, and confirm no tie to an organisation on the museum block list.
+GEMINI: concept/muhasabat-al-nafs - al-Tirmidhi calls hadith 2459 hasan, al-Dhahabi rejects al-Hakim's soundness verdict; is there a critical edition page for al-Albani's grade that can be cited?
+GEMINI: concept/hubb-fi-allah - the card calls love for God's sake the firmest bond of faith in other words (hadith awthaq ura al-iman, Ahmad); which edition number and grade can be cited?
+GEMINI: concept/siyam-al-tatawwu - the Malik Shawwal dislike as reported in the encyclopaedia; confirm against the Muwatta passage.
+GEMINI: concept/laylat-al-qadr - Ibn Kathir's judgement on the report of al-Tirmidhi 3350 about the Umayyads (volume and page)?
+GEMINI: Abd al-Karim al-Khudayr (answerer on muslim-creed/is-prophet-muhammad-dead): a defined source stating his Sunni affiliation and showing no tie to a listed organisation; the page is held.
+GEMINI: Abd al-Rahman al-Barrak (answerer on funeral/funeral-prayer-anonymous-woman-recommended): a defined source stating his Sunni affiliation and showing no tie to a listed organisation; the page is held.
+GEMINI: Abd Allah ibn Jibrin rests on Wikipedia for affiliation. Find a defined source other than Wikipedia stating the Sunni affiliation, and confirm no tie to an organisation on the museum block list.
+GEMINI: concept/qaswat-al-qalb-wa-amradih | is there a sound hadith number for hearts being between two fingers of the Merciful in Sahih Muslim | card cites al-Tirmidhi 2140 only | the local Muslim epub entry 2654 did not show that text | the Abd al-Baqi number
