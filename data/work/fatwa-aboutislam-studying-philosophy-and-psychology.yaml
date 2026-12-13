@@ -1,0 +1,27 @@
+id: work/fatwa-aboutislam-studying-philosophy-and-psychology
+class: work
+kind: fatwa
+label: { ar: "دراسة الفلسفة وعلم النفس", en: "Studying philosophy and psychology", ur: "فلسفہ اور نفسیات کا مطالعہ", fr: "Étudier la philosophie et la psychologie", es: "Estudiar filosofía y psicología", tr: "Felsefe ve psikoloji okumak", id: "Mempelajari filsafat dan psikologi" }
+summary:
+  ar: "سؤال عن جواز دراسة الفلسفة وعلم النفس، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 4 مارس 2023، وفي بياناتها الوصفية 3 مارس 2023؛ وتنسبه الصفحة إلى AsktheScholar.com، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about whether philosophy and psychology may be studied, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 4 March 2023 and its metadata 3 March 2023; the page credits AsktheScholar.com, so this is likely a republication date."
+  ur: "فلسفہ اور نفسیات پڑھنے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 4 مارچ 2023 اور اس کے میٹا ڈیٹا میں 3 مارچ 2023 ہے؛ صفحہ اسے AsktheScholar.com سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question pour savoir si l'on peut étudier la philosophie et la psychologie, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 4 mars 2023 et ses métadonnées du 3 mars 2023; la page renvoie à AsktheScholar.com, il s'agit donc sans doute d'une date de republication."
+  es: "Una pregunta sobre si se pueden estudiar filosofía y psicología, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 4 de marzo de 2023 y sus metadatos del 3 de marzo de 2023; la página remite a AsktheScholar.com, por lo que probablemente es una fecha de republicación."
+  tr: "Konu: felsefe ve psikoloji okunup okunamayacağı. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 4 Mart 2023, üst verilerindeki tarih ise 3 Mart 2023; sayfa kaynak olarak AsktheScholar.com adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang boleh tidaknya mempelajari filsafat dan psikologi, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 4 Maret 2023 dan metadatanya 3 Maret 2023; halaman itu mencantumkan AsktheScholar.com sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/muslim-creed/can-muslims-study-philosophy-and-psychology/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/ilm, sources: [source/aboutislam] }
+  - { type: about, target: concept/ilm-al-kalam, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 4 March 2023; page metadata datePublished 2023-03-03 (UTC); the page credits AsktheScholar.com; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-17
+status: { review: published, completeness: 1 }
