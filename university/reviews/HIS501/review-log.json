@@ -2,7 +2,7 @@
  "course": "HIS501",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 444,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T12:42:54Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT extracted the complete 444-page PDF; the specification and lessons 1.1-3.3 received the most detailed reading and lessons 3.4-12.4 a selective one. Round 2 (61 findings, ids HIS501-R2-*): a deeper pass at our request; lessons 3.4 and 4.1 read line by line, 4.2-12.4 still selectively. Model not shown in the interface. Dates and institutional facts suggested by the reviewer were cited only where Claude found them in a source (institution pages, archive catalogues, reference works); unverified pages, folios and dates were left out or softened.",
-  "review_file": "reviews/HIS501/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/HIS501/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/HIS501/chatgpt-review-2026-12-10-round2.md"
+   "reviews/HIS501/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1374,7 +1374,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",

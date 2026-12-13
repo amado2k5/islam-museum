@@ -1,0 +1,1225 @@
+{
+ "course": "ESP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 474,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T16:20:42Z",
+  "chat_ended": "2026-12-12T16:44:48Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (89 findings): ChatGPT extracted the whole 474-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (40 findings, ids ESP410-R2-*): a deeper pass at our request over lessons 3.3 to 12.4, of which ChatGPT states it read 3.3 and 3.4 line by line and the rest selectively. Model not shown in the interface. Reviewer-supplied studies, DOIs and statistics were cited only where Claude opened the source (Crossref, publisher and journal pages, PubMed Central, the World Bank API, Pew, the Home Office bulletin); one wrong reviewer DOI was corrected, and unverified laws and sections were left out with the text softened.",
+  "review_file": "reviews/ESP410/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ESP410/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 43,
+   "medium": 80,
+   "low": 6
+  },
+  "total": 129,
+  "by_decision": {
+   "fixed": 129,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ESP410-001",
+   "severity": "high",
+   "location": "Course specification; reading list, primary sources and assessment",
+   "summary": "Specification promised real extracts, survey tables and published counts that the lessons replace with paraphrase and composed material.",
+   "decision": "fixed",
+   "reason": "Partial. Rewrote the English spec to match what the lessons deliver: module 2 primary_source, module 2 practice and reading r1 note now say the Muqaddima is given as marked course paraphrases with key Arabic terms; the module 12 primary_source now says the survey item and methods note are composed on the model of published reports, beside a paraphrase of Bennabi, and points learners with internet access to Pew's free report; module 8 and 9 practice and reading r5 note label the tables as composed; the formative text says many cases are composed and train method only. Lesson 11.2 now carries the real published figures of Adida et al. (see 075/076). No further real extracts or real-data labs were added: lawfully usable extracts with verified locators could not be produced here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-002",
+   "severity": "high",
+   "location": "Course specification and lesson source lists",
+   "summary": "Whole-book references, a 'check it in the book' note shifting verification to learners, and [course] classed as a primary source.",
+   "decision": "fixed",
+   "reason": "Partial. Every lesson's [course] source changed from kind primary to kind reference, so composed material is no longer classed as evidence; every 'should be checked against the book/article/works' note was rewritten to say the summary is the course's own reading, given without page-level locators, a teaching summary and not evidence. Specific locators were corrected where verifiable (e.g. 2.2 chapter II section 16, Durkheim Book II chapter VII, Zubaida, Schielke, Rahman, Adida). Page locators for every claim were not added: inventing pages is barred.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-003",
+   "severity": "medium",
+   "location": "Course specification; formative and final assessment",
+   "summary": "Recycled recall tasks with weak distractors; final assessment promises unseen variant material that does not exist.",
+   "decision": "fixed",
+   "reason": "Partial. The formative text no longer claims later attempts use different cases and tables (a repeat shows the same items; no bank yet); the final is now described as planned, with items not yet written and not offered as a test. Individual exercises were sharpened where specific findings asked (e.g. 3.3, 6.3, 12.4 now accept partial or undetermined answers); a course-wide rewrite of distractors was not attempted.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-004",
+   "severity": "high",
+   "location": "Course specification r1; module 2 primary_source",
+   "summary": "Spec promised Arabic extracts with Rosenthal's translation; lessons give English paraphrase.",
+   "decision": "fixed",
+   "reason": "Module 2 primary_source, practice and the r1 note now describe exactly what the lessons give: marked paraphrases in the course's words with key Arabic terms and the Rosenthal volume named, no Arabic extract or quoted translation, and that a learner with library access can set each paraphrase beside Rosenthal. Adding Arabic extracts from a named edition was not done: no edition and page could be verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-005",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1; three kinds of sentence, q3, summary",
+   "summary": "Prediction wrongly equated with explanation pointed at the future.",
+   "decision": "fixed",
+   "reason": "The text now states prediction is a distinct fourth kind, gives a noncausal forecast example (births next year close to births this year) and notes an explanation can forecast poorly; q3 feedback and the summary bullet revised to match.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-006",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1; common mistakes, rivals paragraph",
+   "summary": "'Because' claims called explanations only if they say how; 'no verdict where scholars disagree' conflicts with O6.",
+   "decision": "fixed",
+   "reason": "Common mistakes now distinguish an explanatory claim from an adequately supported explanation; the rivals paragraph and the mistakes bullet now allow a qualified judgement of which explanation the stated evidence favours, without religious or moral verdict.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-007",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1; Durkheim definition, q1, summary, card",
+   "summary": "Social fact reduced to generality plus constraint and equated with patterns.",
+   "decision": "fixed",
+   "reason": "Both formulations from Rules chapter 1 now appear in the source discussion, q1 match pair, summary and card; added that a social fact is not merely a frequency of repeated events, though often detected through rates.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-008",
+   "severity": "high",
+   "location": "Module 1, lesson 1.2; composed fertility table, model answer and card",
+   "summary": "Equal within-country TFRs said to show the gap has 'nothing to do' with religion.",
+   "decision": "fixed",
+   "reason": "The teaching paragraph, the q7 model answer and the card now say only that the table shows no difference between women and cannot establish an individual-level religious effect; religion could still act through country-level institutions or other pathways, and equal conditional averages do not identify the mechanism.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-009",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2; examples on banks and Abbasid science",
+   "summary": "Interest and translation-movement examples carry no specific sources; bank rewrite names no country or institution.",
+   "decision": "fixed",
+   "reason": "Partial. The four-schools sentence is now marked as given for its form, with a note that used as evidence it would name a manual and passage; the Abbasid rewrite now cites Dimitri Gutas, Greek Thought, Arabic Culture (Routledge, 1998), added as a source; the bank exercise feedback now says the best option shows only the shape of a rewrite and real work would name country, institution and source. No named bank or manual passage was added: none could be verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-010",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3; four marks, step 2, card",
+   "summary": "Essentialism described as inherently untestable; four marks presented as necessary conditions.",
+   "decision": "fixed",
+   "reason": "Added a paragraph distinguishing refutable universal claims from claims immunised against counterevidence; the four marks are now labelled a course heuristic drawing on el-Zein and others, neither necessary nor sufficient; worked-example step 2 and the card revised accordingly.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-011",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3; Marx, waqf and Ramadan examples",
+   "summary": "Marx's 1844 passage uncited; waqf and Ramadan examples used as uncited evidence.",
+   "decision": "fixed",
+   "reason": "Partial. Added a [marx] source for the 1844 Introduction to the Critique of Hegel's Philosophy of Right; the waqf and Ramadan examples are now introduced as general illustrations of the kind of claim, not evidence, with a note that a study would cite a documented case. No specific waqf or Ramadan study was added: none verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-012",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3; Said and Lewis",
+   "summary": "Criticism that Said treats the West as one whole attributed to unnamed 'other critics'; 'best-known' ranking unmeasured.",
+   "decision": "fixed",
+   "reason": "Partial. The criticism is now labelled a reported line of argument the lesson summarises without naming its authors, not an attributed finding; 'best-known attack' and 'best-known reply' changed to 'widely cited' and 'prominent' in the text, feedback and further reading. The reviewer's suggested Clifford citation was not added because the passage could not be checked here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-013",
+   "severity": "high",
+   "location": "Module 1, lesson 1.4; commitment and method",
+   "summary": "Listing Shi'i, Sufi, Ibadi and secular positions as parallel categories implies Sufism is a non-Sunni confession.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: Shi'i and Ibadi positions and secular analytical positions are named as different kinds of label; Sufism is described as a dimension of practice and family of orders found among Sunni Muslims (many Sufi scholars and orders are Sunni) and in other communities, stated alongside a school or community affiliation, not in its place; affiliations are labelled only where relevant and source-supported.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-014",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4; source discussion and q7",
+   "summary": "Analysis says both statements give language and other details although statement 1 does not; model project uses fieldwork beyond the learner's desk-only task.",
+   "decision": "fixed",
+   "reason": "'What it shows' now says Statement 1 omits the language of the work and its funding while Statement 2 names both; q7 prompt now asks for a desk-based project using published materials only, and the model answer was rewritten to a desk-based project (published prospectus and timetables, no observation of pupils, no outside reader of field notes). The existing rubric on the five headings serves as the self-check.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-015",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4; seminar round 2",
+   "summary": "Weber's value-freedom assigned to the view that a researcher should have no position.",
+   "decision": "fixed",
+   "reason": "Round 2 now labels the 'no position at all' voice a composed extreme, not Weber's view, and states his narrower distinction (method cannot settle ultimate values; values may guide choice of topic; keep empirical analysis apart from value judgement), linked to the earlier correct explanation, to be used to answer the extreme.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-016",
+   "severity": "high",
+   "location": "Module 2, lesson 2.1; test of reports, pre-check feedback, q7 model, key idea",
+   "summary": "Ibn Khaldun shown simply adding a second test, missing his distinction between normative religious reports and historical events and the priority of possibility.",
+   "decision": "fixed",
+   "reason": "Added a paragraph on the passage at Rosenthal vol. 1, pp. 76-77: transmitter criticism is the means for reports about religious norms; for reports of events conformity with the conditions of society is checked, and first; transmitter reliability is not sufficient. Cited Bruce Lawrence's introduction to the 2005 abridged Princeton edition, pp. xix-xx (added as a source), and stated that the method is for historical reports and is applied by the course to no hadith. The key idea, the caution box, the pre-check feedback and the q7 model were revised to match. Reviewer-supplied locator verified by opening the Princeton intro PDF (it quotes the passage and footnotes Rosenthal 1:76-77).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-017",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1; composed siege, steps 4-5",
+   "summary": "Worked example concludes impossibility from a general picture of pastoral life.",
+   "decision": "fixed",
+   "reason": "Step 4 now concludes 'doubtful on the stated assumptions, needs corroboration', distinguishes logical impossibility, contextual improbability and absence of evidence, and says what quantitative evidence a claim of impossibility would need; step 5 and the q7 model softened to match.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-018",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1; al-Azmeh and Alatas, summary, card",
+   "summary": "'Both agree on the text' overstates their agreement.",
+   "decision": "fixed",
+   "reason": "Text, summary and card now say the two work from the same text with different aims and that the lesson compares two approaches without claiming agreement on interpretation.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-019",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2; source block and source list",
+   "summary": "Section on royal authority as the goal of group feeling located in chapter 3; it is in chapter 2.",
+   "decision": "fixed",
+   "reason": "Source list and passage cite now place the section on royal authority as the goal of group feeling in chapter 2, with related material at the opening of chapter 3. The section number was left out: the reviewer's '§16' could not be checked (the linked Stanford PDF is a page scan without text) and the chapter placement rests on the course's own knowledge.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-020",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2; desert/settled life, table",
+   "summary": "'Desert' versus 'settled' mislabels badawa; unnamed 'historians today' are not a cited voice.",
+   "decision": "fixed",
+   "reason": "Partial. The definition now says badawa covers rural and non-urban life, farmers as well as herders, and that 'desert' is a translator's narrower label kept only for brevity; the Maghrib sentence no longer appeals to unnamed historians but says the lesson does not settle the question and names no study, and that his claim concerns particular groups and period, not Arab nomads in general. No named challenging historian was added: none verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-021",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3; hired soldiers, step 4, summary, card",
+   "summary": "Clients and paid troops described as having 'no bond' to the dynasty, contradicting 2.2.",
+   "decision": "fixed",
+   "reason": "The hired-soldiers paragraph now distinguishes founding kin solidarity, client ties (which can become group feeling), paid service and entrenched dynastic allegiance that can carry an established dynasty for a time; step 4, the summary and the card revised. Section numbers (chapter III sections 2-3) were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-022",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3; c3 feedback, Israelites example",
+   "summary": "Composed cases said to show an occurrence; the Israelites example's evidential status is unclear.",
+   "decision": "fixed",
+   "reason": "c3 item feedback and explanation now say composed cases only illustrate the category and record no occurrence; only a documented case is evidence. The Israelites example is now described as a report from scripture and sacred history that he accepts as historical, a different kind of evidence from observation, with no Qur'an text or rendering.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-023",
+   "severity": "high",
+   "location": "Module 2, lesson 2.4; kinds of rule, summary",
+   "summary": "Lesson denied that his classification of natural rule, rational rule and caliphate is a ranking, removing the normative element of a Sunni Maliki author.",
+   "decision": "fixed",
+   "reason": "The paragraph now says the classification is descriptive and also, in his own text, an evaluation: as a Maliki jurist he presents the caliphate as serving religious and worldly interests under revealed law, judges rule by force blameworthy and rule by reason alone as falling short, and treats caliphate and imamate with Sunni juristic reasoning; the lesson reports this as his and issues or extends no ruling. Summary bullet revised.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-024",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4; livelihood, q3 feedback, summary, card",
+   "summary": "Service described as not based on one's own labour producing value, suggesting paid service creates no value.",
+   "decision": "fixed",
+   "reason": "Service is now described as counted by him among the non-natural ways because it rests on dependence on rulers and men of rank in his own society; text says this is historically specific, not a claim that paid work creates no value and no judgement on wage work; feedback, summary and card revised.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-025",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4; argument map spine and q7 model",
+   "summary": "Model says a smaller tax base raises costs again, and the spine implies restraint causes group feeling.",
+   "decision": "fixed",
+   "reason": "The q7 model loop now runs rising spending, tax pressure, reduced activity and base, lower revenue, greater fiscal pressure; model steps 3-4 and a note under the spine now make group feeling the condition enabling effective authority, not an effect of the need for restraint. The chain block itself was left unchanged.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-026",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1; Ottoman reading and European editions",
+   "summary": "Two receptions treated as coherent camps; Ottoman 'less use' of solidarity and European 'ancestor' motive unsupported by sources.",
+   "decision": "fixed",
+   "reason": "Partial. The opening now says the two readers are composed types and the two-camp contrast a teaching simplification; the claim that Ottoman readers made less use of group feeling is now marked as the course's own inference to be tested against Fleischer and Lewis; the comparison table separates philology, colonial uses and later sociological reception. No passage-level locators in Naima, Katip Celebi or Fleischer, and no bibliographic detail on Pirizade's portion or Ahmed Cevdet Pasha's completion, were added: not verified here (the lesson already says the remainder was translated 'later by others').",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-027",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2; first sense of founder, pre-check, q1, summary, card",
+   "summary": "Says Comte coined 'sociology' in the 1830s; standard accounts give Sieyes's unpublished use around 1780 and Comte's public reintroduction in 1838.",
+   "decision": "fixed",
+   "reason": "Text, pre-check feedback, q1 feedback, worked example, summary and card now distinguish Sieyes's first known manuscript use (about 1780) from Comte's public introduction (1838); OpenStax Introduction to Sociology 3e section 1.2 added as a source. Reviewer-supplied fact verified by opening the OpenStax page.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-028",
+   "severity": "high",
+   "location": "Module 3, lesson 3.2; c1 feedback and q1",
+   "summary": "c1 feedback says the first two statements are supported by the Muqaddima though the second is about later readers; q1 treats defining a science as proof of priority.",
+   "decision": "fixed",
+   "reason": "c1 explanation now says only the first statement can be supplied by the Muqaddima, the others need documents about later readers or followers, and independence needs evidence of his reading in its intellectual context. q1's correct option and feedback now say his text shows he defined a distinct subject and that priority needs comparison with earlier thinkers.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-029",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2; objections, q6 model, summary",
+   "summary": "Objection of 'no stated method of testing evidence' contradicts module 2's account of his method.",
+   "decision": "fixed",
+   "reason": "Partial. The objection now distinguishes his stated critical method for historical reports from a continuous institutional lineage and from modern systematic empirical methods; the q6 model and summary bullet revised; the objection is now labelled as put in the course's own words, not attributed to a named scholar at a page. Named, page-located critics were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-030",
+   "severity": "high",
+   "location": "Module 3, lesson 3.3; Almoravid worked example",
+   "summary": "The main historical case is sourced only to [course] yet assigns firm fits on recruitment, taxation and cohesion.",
+   "decision": "fixed",
+   "reason": "Partial. The [course] note and task now say the outline is the course's own, undocumented at page level, and the marks are teaching judgements; the task separates broadly dated facts from interpretations and treats undocumented points as undecided; the marks were downgraded (P1 consistent only, P2/P3/P5/P6 partly, P4 and the tax-base part of P5 undecided). Amira K. Bennison, The Almoravid and Almohad Empires (Edinburgh UP, 2016) added as the place to test the outline, not as support for any sentence: its existence and scope were verified by a catalogue search, but no pages were read, so no claim is assigned to it.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-031",
+   "severity": "high",
+   "location": "Module 3, lesson 3.3; propositions and worked example",
+   "summary": "P1 is probabilistic; P4 needs change over time; P5 needs a shrinking base, which the case does not show.",
+   "decision": "fixed",
+   "reason": "Added a paragraph after the table on the different kinds of proposition (P1 probabilistic, P4 a claim about change needing two periods and a mechanism, P5 two-part); the worked example now marks P4 undecided (no baseline, share over time or rival explanation) and P5 partly fits on rates and undecided on the base, and the result line separates incomplete from contradictory evidence.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-032",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; al-Wardi biography, thesis and objections",
+   "summary": "No named modern critical analysis of al-Wardi's thesis; biography left to learners to check; a countervoice is needed.",
+   "decision": "fixed",
+   "reason": "Partial. Added two verified sources: Zahra Ali, Women and Gender in Iraq (Cambridge UP, 2018), ch. 1, pp. 42-74, section 'Reflecting on Pioneer Research' (opened and read: three principles, and her judgement that his analysis is binary, closer to psychoanalysis than strict sociology, and silent on gender); and Kamran Rabiei, 'Understanding Iraqi Society: Reading Ali Al-Wardi (1913-1995)', Sociology Compass 18:1 (2024), e13157 (the reviewer's suggestion; only the abstract was read, so only abstract-level claims are made). The criticism section, worked example and model now cite Ali as a named countervoice. Biographical details are still given in substance without page support, now said so in the [course] note rather than asking learners to check.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-033",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1; definition and collective effervescence",
+   "summary": "The composed Friday prayer illustration can reduce Muslim ritual to social function unless its Sunni meaning and the sociological hypothesis are distinguished; effervescence not precisely located.",
+   "decision": "fixed",
+   "reason": "Partial. Before the illustration the lesson now states that for worshippers and in Sunni legal teaching the Friday prayer is an act of worship prescribed in revelation (sura 62 named by reference only, no text) and treated in the law manuals' chapters on prayer, and that the Durkheimian reading is a hypothesis about a social effect, not a religious explanation or a finding; the c2 exercise already treats it as a hypothesis. Collective effervescence is now located in book 2, chapter 7 (section 3 in Swain), with book 3 for rites, verified against Swain's contents on Project Gutenberg. No specific Sunni manual and passage was cited: none verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-034",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2; ideal types and Protestant ethic",
+   "summary": "Ideal type cited broadly to Economy and Society rather than the 1904 objectivity essay; historians' objections unnamed.",
+   "decision": "fixed",
+   "reason": "Partial. Added the 1904 objectivity essay (English in The Methodology of the Social Sciences, trans. Shils and Finch, 1949) as the classic statement of the ideal type, with Economy and Society as its application; the objections to the Protestant Ethic are now labelled a line of criticism summarised without naming authors, a pointer and not an attributed finding. The reviewer's suggested Samuelsson citation was not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-035",
+   "severity": "high",
+   "location": "Module 4, lesson 4.3; four claims attributed to Weber",
+   "summary": "No exact Weber passages; the paraphrases can read as a uniform account of Islamic law and societies.",
+   "decision": "fixed",
+   "reason": "Partial. Added three cautions before the list: no passage-level locators are given (the list follows Turner's summaries, a reading of a reading); the claims concern particular periods and polities as Weber understood them, not Islamic law or Muslim societies in general; and the formal versus substantive rationality distinction, with kadi justice as an ideal type. Turner's argument on law now distinguishes Weber's ideal type, the substantive rationality of a sacred law, and real qadi practice within the doctrine of a Sunni school, studied from court records. Claim 3 now separates patrimonial from sultanistic rule. A passage-level Weber-Turner comparison and a verified Hallaq chapter were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-036",
+   "severity": "high",
+   "location": "Module 4, lesson 4.4; Mevlevi documented case and model",
+   "summary": "Case says succession ran first through Rumi's son, conflating Sultan Walad's later leadership with Husam al-Din Chalabi's immediate succession.",
+   "decision": "fixed",
+   "reason": "The passage, step 4 and the model now say Husam al-Din Chalabi succeeded Rumi in 1273 (with Sultan Walad reported to have acknowledged him), Sultan Walad succeeded on Husam al-Din's death in 1284, and the order took institutional form under Sultan Walad and his successors. Verified by opening Mohammad Estelami, 'Hosam-al-Din Calabi', Encyclopaedia Iranica 12/5 (2004), pp. 490-491, now added as a source. The lesson now also states that the Mawlawi are a Sufi order that grew up among Sunni Muslims in Seljuk and Ottoman Anatolia, not a separate religion.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-037",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4; worked example step 3",
+   "summary": "The invented Idris case is said to show the pattern is not only a feature of the real case.",
+   "decision": "fixed",
+   "reason": "Step 3 now says the composed case shows only that the analytical procedure transfers, is no evidence of a second occurrence, and that comparative evidence needs a second documented case.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-038",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1; Gellner's two styles and pendulum",
+   "summary": "Binary town/tribe formulation may reify the model and equate Sunni orthodoxy with towns and Sufism with tribes; no counterexample beside the table.",
+   "decision": "fixed",
+   "reason": "Partial. After the table the lesson now presents the columns as Gellner's ideal types (linking lesson 4.2), states that they do not equate Sunni orthodoxy with town residence or Sufi practice with tribal religion (urban learned Sufis; reform from the tribal edge), and points to Zubaida's reply as the adjacent counterpoint. The lesson already uses Gellner's high/low labels and notes the scripturalist reform alliance. Exact chapter numbers in Muslim Society and a specific Zubaida counterexample with page were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-039",
+   "severity": "high",
+   "location": "Module 5, lesson 5.2; Morocco/Java figures and c1",
+   "summary": "Al-Yusi shown chiefly as a saint of action without his scholarly and Sufi context; classification asks learners to sort whole societies from stylised traits.",
+   "decision": "fixed",
+   "reason": "Named Abu 'Ali al-Hasan al-Yusi (1631-1691) as one of the most learned Moroccan scholars of his century and a Sufi, author of al-Muhadarat, and separated Geertz's hagiographical portrait from the historical biography; the Kalijaga stories are labelled reported traditions; both societies are said to be diverse. The c1 exercise now asks which of Geertz's idealised styles a statement represents, with categories renamed accordingly (exercise items changed: listed under translation_structural). Dates and works verified from a recorded Wikipedia page for al-Yusi (an entity-fact use); his Maliki affiliation was not stated because it was not verified there.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-040",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3; defenders' reply",
+   "summary": "The defence of Gellner is hypothetical and could be mistaken for a documented scholarly debate.",
+   "decision": "fixed",
+   "reason": "The defence section, the classification prompt and the summary now label the replies as course reasoning, not a documented published defence and not attributed to any writer. The Zubaida citation now gives 24:2 (1995), 151-188 and the DOI, verified against the Crossref record for the reviewer's DOI. No passage of Gellner or named later defence was added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-041",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4; worked example steps 2-7",
+   "summary": "A synthetic river kingdom is used to infer a scope condition and refute a universal model; the unchanged dynasty is treated as a test of the cycle without a time window.",
+   "decision": "fixed",
+   "reason": "Partial. Step two now states that composed cases expose logical implications only and cannot empirically refute a model or establish a scope condition; step 5 recasts Society B as a hypothetical counterexample that refutes nothing, with the scope condition a hypothesis to be tested on dated, sourced real cases with scope and refutation criteria stated in advance; step 3 notes P5 states no time window, so an unchanged dynasty does not test it; step 7 labels the scoped claim a hypothesis. Two real sourced cases were not added: none verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-042",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1; older answer and difficulty for believers",
+   "summary": "El-Zein's position could be read as a finding that Sunni doctrinal unity does not exist; some positions are framed generically.",
+   "decision": "fixed",
+   "reason": "Partial. Added a fourth clarification: el-Zein's view is a contested analytical proposal, not a finding against Sunni doctrinal unity, and three levels are distinguished (believer's theological claim, anthropologist's category, empirical variation). The high/low distinction is now attributed to Gellner by name, and the other labels are said to be from writers the lesson does not name. No scripture is quoted. Exact el-Zein and Asad page locators were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-043",
+   "severity": "high",
+   "location": "Module 6, lesson 6.2; limits and replies",
+   "summary": "Four criticisms of Asad and the defenders' replies are mostly unattributed.",
+   "decision": "fixed",
+   "reason": "Partial. Only the coherence objection is attributed, to Schielke, now with a full citation (JRAI 15 s1, 2009, S24-S40, DOI verified on the Wiley article page). The other three limits are labelled course questions, not attributed scholarship, and the replies are labelled course reasoning, not a documented exchange; the summary and a review card were reworded to match. Named published critics and Asad page locators were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-044",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; objections to Mahmood",
+   "summary": "Objections and replies on docility, harm and excluded women are not attributed; risk of generalising from one movement.",
+   "decision": "fixed",
+   "reason": "Partial. Only the coherence objection is attributed (to Schielke, with full verified citation); the other three are labelled course questions and the reply course reasoning. The Cairo scope is kept, the Schielke objection is said to bear on a different population, and the lesson now separates participants' understanding from the wider range of Sunni scholarly views on modesty and the veil. Named published reviews were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-045",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 (and 6.3); [schielke09]",
+   "summary": "Source title changed to 'young Egyptian men'; published title is 'young Egyptians'.",
+   "decision": "fixed",
+   "reason": "Title corrected in 6.3 and 6.4 to 'Being Good in Ramadan: Ambivalence, Fragmentation, and the Moral Self in the Lives of Young Egyptians', JRAI 15, issue s1 (2009), S24-S40, DOI 10.1111/j.1467-9655.2009.01540.x, all verified on the Wiley article page (and Crossref). The abstract describes young people of Muslim faith in a northern Egyptian village, so the lesson's descriptions of the article now say young people and refer the make-up of informants to the article; composed scenes about young men are unchanged.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-046",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4; everyday lives and comparison with Mahmood",
+   "summary": "Article and book summarised without setting; contrast with Mahmood may read as a direct empirical rebuttal.",
+   "decision": "fixed",
+   "reason": "Partial. The setting is now a village in northern Egypt (verified from the article abstract), and a paragraph states that Schielke and Mahmood study different populations with different questions, so neither is a direct test of the other. Fieldwork dates and page-level cases were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-047",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1; endowments and state regulation",
+   "summary": "Turkish 1924 and Egyptian 1961 changes compressed into closure/control claims without statutory provisions or distinctions.",
+   "decision": "fixed",
+   "reason": "Partial. A paragraph now distinguishes management of endowment property, state direction with curriculum expansion (al-Azhar 1961), and closure (Turkey 1924), separates the date of a law from its implementation, says the endowment's independence varied by place, deed and appointment, and states that statute numbers and articles are not cited. The reviewer's 'Law 430' and 'Law 103 of 1961' were not added: not verified by opening a source (a recorded Wikipedia page confirmed only that al-Azhar became a university with secular faculties in 1961).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-048",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2; Deoband and Pakistan cases",
+   "summary": "Deoband and Pakistan described broadly with checking deferred to the book; Barelwi and Ahl-i Hadith given as bare labels.",
+   "decision": "fixed",
+   "reason": "Partial. Deobandi, Barelwi and Ahl-i Hadith are identified as South Asian Sunni currents with their documented positions (Deobandi Hanafi and taqlid; Barelwi largely Hanafi and tied to Sufi orders, defending practices Deobandis criticised; Ahl-i Hadith rejecting binding adherence to one school), attributed without ruling; checked against recorded Wikipedia pages for the three movements (entity facts only). Curricular periods are distinguished, and 'to be checked' deferrals replaced by plain statements of what the lesson does not give. Exact Metcalf and Zaman chapters were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-049",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3; print, internet and trust",
+   "summary": "'Any person' may publish ignores access, censorship and platforms; trust statements lack a named study.",
+   "decision": "fixed",
+   "reason": "The internet paragraph now says many more people can publish, subject to access, skill, censorship, law and platform rules; Bunt's survey is dated to its 2009 publication; the list of what shapes trust is labelled course hypotheses, not findings of a named study. Robinson's print argument was already dated (1993, South Asia) and marked as debated.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-050",
+   "severity": "high",
+   "location": "Module 7, lesson 7.4; Wadi Salim survey and judging accounts",
+   "summary": "The survey mixes channel (website/video) with actor (scholar, state office), so a medium shift can look like declining scholarly authority.",
+   "decision": "fixed",
+   "reason": "A coding rule is now stated (actors coded when named; the website/video row when only a medium was named) with its weakness; F2 is rescored as partly fits in the text and worked example; the q1 item on the 22% website/video share is reclassified to 'Neither or both' with a channel-not-actor explanation (exercise key changed: listed under translation_structural); the q7 model notes the confound; and a three-question design (actor, channel, grounds of trust) is recommended.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-051",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4; 500 respondents in each wave",
+   "summary": "Counts in a fixed-size sample are not population counts; school and title growth need denominators and consistent registration.",
+   "decision": "fixed",
+   "reason": "A paragraph now labels the converted counts as sample counts within 500, states that population figures are needed for district counts, that school, pupil and title growth must be set against population and consistent registration, and that institutional growth is distinct from authority and trust; the c2 steps say 'respondents in the sample'.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-052",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1; classical thesis and Berger",
+   "summary": "The classical thesis bundles traditions and unnamed thinkers; Casanova's distinction may read as a universal refutation.",
+   "decision": "fixed",
+   "reason": "Partial. The classical thesis is now labelled the course's composite of a family of views, not one theorist's statement, with the debate described as never unanimous; Berger's two positions are said to be reported in substance without page locators; Casanova's separation is described as a conceptual decomposition tested on four cases, not a universal empirical refutation. Specific Berger passages and named rival theorists with locators were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-053",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2; survey lab and specification",
+   "summary": "Both tables are composed with no real results or wave metadata, though real Pew reports are available.",
+   "decision": "fixed",
+   "reason": "Partial. A section 'A real published example' now gives verified figures from Pew's The World's Muslims: Unity and Diversity (2012), opened online: 38,000+ face-to-face interviews in 80+ languages in 39 countries; fieldwork in two waves (15 sub-Saharan countries in 2008-2009, 24 in 2011-2012), so report year is not fieldwork year; Azerbaijan 70% pray several times a day including 21% all five; Albania 7% and Kazakhstan 4% several times a day; women's excess in never attending mosque (+78 points in Afghanistan; 56 in Iraq to 2 in Egypt and Morocco). The [pew] cite was updated. A full table with exact question wording, per-country sample sizes and weighting was not reproduced; learners are directed to the report's questionnaire and methods appendix. The objective ('Read a cross-national table') was left unchanged.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-054",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2; margin-of-error comparisons",
+   "summary": "The A-F prayer gap is called borderline by adding margins; for independent SRS the SE of the difference is about 2.06 points and the interval about 2.0 to 10.0.",
+   "decision": "fixed",
+   "reason": "Recomputed: SE(diff) = sqrt(0.68x0.32/990 + 0.74x0.26/940) = 2.06 points, 95% margin 4.04, interval about 2.0 to 10.0, so the gap is significant under SRS; the lesson now teaches the formula, says interval overlap and adding margins are not the test, shows that a design effect of 2 widens the margin to about 5.7 (borderline), notes multiple comparisons, and corrects the A-C margin (about 4.2), the 'three points' example (margin about 4.2), the common mistake and the summary line.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-055",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2; change across waves",
+   "summary": "Earlier wave denominators and design absent; C and E changes called large without valid uncertainty.",
+   "decision": "fixed",
+   "reason": "The lesson now states the exercise's assumption (same Muslim bases in both waves and SRS) and recomputes each change's margin: C prayer 9 vs 4.5 (established), E prayer 6 vs 7.8 (not established), D 5 vs 4.7 (borderline), B 3 vs 4.0 (not established); C and E salience changes exceed margins (5.0, 8.2) but are not comparable because the scale changed. The worked example sentence was corrected to say E's prayer fall is within its margin; 'no margin could remove' was replaced.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-056",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2; prayer, fasting and mosque indicators",
+   "summary": "Practice comparisons neglect eligibility and dispensations; lower frequency need not mean weaker commitment.",
+   "decision": "fixed",
+   "reason": "Partial. The interpretation paragraph now says who the practice is expected of differs, citing Pew's summary that the fast is required of physically fit adults and the existing classical-law point that the Friday congregation is addressed to men, so a lower figure need not mean weaker commitment; the real example adds Pew's verified gender gaps in mosque non-attendance. No named classical jurist's text with locator was added: not verified here. No ruling is given.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-057",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3; Asad and responses",
+   "summary": "Replies to Asad and to Abd al-Raziq lack named, located sources; sociological and juristic claims not separated.",
+   "decision": "fixed",
+   "reason": "Partial. Named two historical Sunni critics of 'Abd al-Raziq: Muhammad al-Khidr Husayn (1876-1958; Shaykh of al-Azhar 1952-1954), author of the refutation Naqd kitab al-Islam wa usul al-hukm, and Muhammad Bakhit al-Muti'i, former Grand Mufti and Hanafi jurist, who defended the classical caliphate view against the book; both verified from recorded Wikipedia pages (English page on al-Muti'i citing Skovgaard-Petersen; Arabic pages on al-Khidr Husayn and his book), used for entity facts only. A [khidr] source was added without a publication year (not verified). The text now separates the sociological claim (about the debate) from attributed juristic positions, and the 'what Asad is not saying' section is labelled the course's reading. Page locators in Asad were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-058",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4; comparing states",
+   "summary": "Constitutional arrangements are date-sensitive; no dated, located legal-source comparison; wording not separated from practice.",
+   "decision": "fixed",
+   "reason": "Partial. The comparison is now dated where verified: Turkey's 1926 civil code replaced from 1 January 2002 by the code of 2001; Tunisia given as a historical 2014 row and a 2022 row (Articles 1 and 5); Malaysia's Federal Territories exception under Act 505 and the disputed reach of article 121(1A). The 'check the current text' deferral in the constitutions cite was replaced by the texts actually read. A complete article-by-article locator set and case law for every state was not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-059",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1; Kandiyoti's two family systems",
+   "summary": "Stylised regions risk being read as fixed types; the framework is not a Sunni legal account and does not explain all motives.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the regions are stylised settings, not fixed types, with variation by class, place and generation; that the concept explains strategies under institutions, not all motives; and (with R2-025) separates her analytical use of patriarchy from Sunni legal teaching. The cite already gives pp. 274-290. A named counterstudy and passage-level locators were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-060",
+   "severity": "high",
+   "location": "Module 9, lesson 9.2; Charrad comparison and worked example",
+   "summary": "Colonial power, legal tradition and nationalism are said to be held constant though Algeria's settler colonisation and war differed fundamentally from the protectorates.",
+   "decision": "fixed",
+   "reason": "The lesson now says the cases share broad features, not identical experiences, held only roughly constant; it contrasts Algeria (conquered from 1830, a settler colony organised into departments, independence by war in 1962) with the Tunisian and Moroccan protectorates (independence 1956), names colonial institutions and state formation as rival explanations, notes interaction, and distinguishes Charrad's argument from causal identification. The compare row, the q2 correct option text and explanation (exercise item changed: listed under translation_structural), the 'what it shows' paragraph, worked step 2 and a review card were revised. Colonial facts checked against recorded Wikipedia pages on French Algeria and the two protectorates (entity facts only).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-061",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2; codes, source block and q1",
+   "summary": "Reformist/conservative labels and legal details are given without article references; historical codes may be read as current law.",
+   "decision": "fixed",
+   "reason": "Partial. A paragraph now attributes 'reformist' and 'conservative' to Charrad as evaluative shorthand, notes other readings, dates each code as first issued and says each has since been amended, and distinguishes code text from jurisprudence and practice; the q1 explanation repeats the attribution and dating (feedback only). Article-level references to the 1956, 1957-58 and 1984 codes and chapter numbers in Charrad were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-062",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3; six-country series and Iran",
+   "summary": "The objective requires a published six-country series; all six countries are invented and Iran has only approximate endpoints.",
+   "decision": "fixed",
+   "reason": "Kept the composed ASFR exercise and added a section with a real published series: World Bank WDI SP.DYN.TFRT.IN (last updated 11 Nov 2026, retrieved from the World Bank API on 12 Dec 2026) for Bangladesh, Egypt, Indonesia, Iran, Tunisia and Turkiye, 1990 and 2020, with recomputed changes (Iran 4.934 to 1.700, minus 3.234, minus 65.5 percent; Indonesia minus 0.925, minus 29.7 percent; etc.). Iran's trend is now given from the same series (6.433 in 1984, 6.242 in 1985, 4.934 in 1990, 2.852 in 1995, 1.999 in 2000, 1.756 in 2005). A [wb] source was added, the opening paragraph and the module 9 practice text in course.yaml were revised (English only), and the 9.3 objective is now met as written, so it was not changed.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-063",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3; regional TFR",
+   "summary": "A pooled TFR cannot be had by weighting national TFRs by women; it needs age-specific births and exposures.",
+   "decision": "fixed",
+   "reason": "The paragraph now explains that the pooled rate is built from summed age-specific births over summed age-specific women, then the TFR formula, and that weighting national TFRs by women is not the method; the unweighted means 4.95 and 3.07 (rechecked: 29.7/6 = 4.95; 18.4/6 = 3.07) are kept as averages of six numbers.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-064",
+   "severity": "low",
+   "location": "Module 9, lesson 9.3; replacement level and ASFR",
+   "summary": "ASFR units unclear (per woman versus per 1,000); replacement should state no migration and survival and sex-ratio conditions.",
+   "decision": "fixed",
+   "reason": "The ASFR definition now says births per woman, usually multiplied by 1,000; the replacement level is described as long-run generational replacement assuming no migration, under the population's survival rates and sex ratio at birth, not current growth.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-065",
+   "severity": "high",
+   "location": "Module 9, lesson 9.4; four-district exercise step 6",
+   "summary": "Subtracting the baseline is treated as a test of additive causal effects.",
+   "decision": "fixed",
+   "reason": "The text, step 6 and the summary now call the 0.9 shortfall descriptive non-additivity in a composed table, not a causal interaction, because starting conditions, selection and other causes are uncontrolled, and say causal interaction needs identified counterfactuals from a factorial or defensible quasi-experimental design. Arithmetic rechecked: 2.7 + 1.7 = 4.4; 4.4 - 3.5 = 0.9.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-066",
+   "severity": "high",
+   "location": "Module 9, lesson 9.4; doctrine argument and step 8",
+   "summary": "The claim that a shared doctrine cannot explain differences or change is overstrong; interpretation, implementation and interaction can vary.",
+   "decision": "fixed",
+   "reason": "The argument now rejects a doctrine-only explanation treating doctrine as invariant, not religious mechanisms; a new clarification names interpretation, implementation, observance and interaction with changing conditions, and notes a constant may affect levels or combine with changing factors, all to be tested with attributed evidence; step 8, the c-items, the cloze text ('On its own, a constant...'), the q-model, summary and review card were revised (exercise items changed: listed under translation_structural). No legal verdict is given.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-067",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1; worked example step 2 and measures",
+   "summary": "A stable grievance is said incapable of explaining change; meeting attendance and signatures are not like-for-like.",
+   "decision": "fixed",
+   "reason": "The grievance section and step 2 now say a constant grievance is insufficient on its own to explain timing but may be necessary and may interact with changing resources and opportunities; step 1 notes that attendance (36) and signatures (210) are different measures with different costs and asks for like-for-like comparison with signatures kept as a separate indicator over 600 households.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-068",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1; [wik] source",
+   "summary": "A broad edited volume is recommended for its method only without scoped excerpt; the content boundary calls for a scoped reading rather than an invitation to its case chapters.",
+   "decision": "fixed",
+   "reason": "The edited volume was removed from the sources, the text, the summary, a review card and Going further; the general method of applying social movement concepts to collective action among Muslims is now attributed to the sources already listed (McCarthy and Zald, Tarrow and McAdam, Snow and colleagues), with the course's restriction to peaceful cases kept. No blocked organisation is named in the lesson.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-069",
+   "severity": "high",
+   "location": "Module 10, lesson 10.2; Bayat post-Islamism and objections",
+   "summary": "The glossary reduces post-Islamism to a move from duty to rights; the criticism of quiet encroachment is the course's formulation attributed to unnamed literature.",
+   "decision": "fixed",
+   "reason": "Partial. The course.yaml glossary entry (English) now gives both senses, condition and project, first used in 1996, and says neither means abandoning faith or is a universal sequence; the lesson adds the 1996 origin, Bayat, 'The Coming of a Post-Islamist Society', Critique 5:9 (1996), 43-52, DOI 10.1080/10669929608720091 (verified via Crossref), as a [bayat96] source; the criticism and replies are labelled course questions and course reasoning, not attributed findings. The reviewer's DOI 10.1093/jis/etn012 is a 2008 review of Bayat's book by El-Affendi (Crossref), not the 1996 origin, so it was not cited as such. Page locators in the 2007 and 2010 books were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-070",
+   "severity": "high",
+   "location": "Module 10, lesson 10.3; patient table and class inference",
+   "summary": "Patients are compared with district households; different units, need and repeat visits; representation is not utilisation.",
+   "decision": "fixed",
+   "reason": "The composed record now counts 200 distinct patients once each from the clinic's catchment, set against shares of district residents (same unit and catchment); a paragraph says the representation ratio is not a utilisation rate (which needs band populations as denominators) and is not need-adjusted, and that repeat visits could change it. Arithmetic rechecked: 38/200 = 19.0%, 124/200 = 62.0%, 19/45 = 0.42, 62/35 = 1.77, 19/20 = 0.95. Clark's findings are kept separate from the composed figures.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-071",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3; Clark's evidence",
+   "summary": "The middle-class networks conclusion summarises a multi-country book without chapter, institutions or dated evidence.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now states that it reports Clark at the level of the book's argument without chapter, page, institutions or dates, that the finding concerns the institutions she studied in three countries and not every charitable body or low-income person, and that the composed figures are not hers. A specific Clark clinic case with country, period and page was not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-072",
+   "severity": "high",
+   "location": "Module 10, lesson 10.4; one case, two explanations",
+   "summary": "40% of new members (persons) is compared with 25% of households, so the 1.6 ratio mixes units; member data cannot show who joins.",
+   "decision": "fixed",
+   "reason": "The neighbourhood comparison is now 25 per cent of adults (persons), from a public survey, so both shares count persons and the ratio 40.0/25 = 1.6 is like for like; the text, step 3, the q-model and a review card were updated. A paragraph separates associations observed among members from evidence on who joins, which needs non-member data such as invited neighbours who declined. The cloze text was not changed.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-073",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4; limits and description/judgement debate",
+   "summary": "Cites unnamed critics; the no-armed-action boundary is narrower than the programme's exclusion of designated organisations even for peaceful activities.",
+   "decision": "fixed",
+   "reason": "The describing/judging concern is now labelled a question the course puts to its own method, not an attributed criticism; the boundary now excludes any case about or from designated organisations, including their non-violent activities, and names none, while allowing unrelated documented peaceful civic cases.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-074",
+   "severity": "high",
+   "location": "Module 11, lesson 11.1; Roy and counter-accounts",
+   "summary": "The rival account relies on general migration literature and a fictional survey, not published studies of Muslim-origin youth; Roy cited as a whole.",
+   "decision": "fixed",
+   "reason": "Partial. Portes and Rumbaut are now labelled a general framework on the children of migrants to the United States, not direct evidence about Muslim religiosity, with its application to religion an inference to test; the Roy cite says it is read for one thesis without locators; the composed survey's design weakness is stated (with R2-031). A precise Roy chapter and a real published study of Muslim-origin youth with population and field dates were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-075",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2; French design, c1 and course specification",
+   "summary": "A generic same-vacancy Christian/Muslim pairing is taught as the French design; the study used three CVs and matched pairs of vacancies.",
+   "decision": "fixed",
+   "reason": "Verified by reading the PNAS article on PMC: the lesson now describes three CVs (Khadija Diouf, Marie Diouf, reference Aurelie Menard), matched pairs of announcements with the Aurelie/Khadija pair sent to one and the Aurelie/Marie pair to the other, and Marie and Khadija never sent to the same vacancy. The 500-pair table is labelled the classic paired structure, not the French study's; the c1 item on the vacancy and its feedback were rewritten (exercise item changed: listed under translation_structural); the pairing habit and the glossary text were revised. In course.yaml (English) the module 11 summary and the 'correspondence experiment' gloss were corrected.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-076",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2; signal, population, outcome and results",
+   "summary": "Origin, occupations, fieldwork year and results omitted; signals were bundled; outcome coding imprecise.",
+   "decision": "fixed",
+   "reason": "Added from the article: spring 2009, secretarial and accounting announcements from the national employment agency website, single French citizens aged 24 with 2 years of post-secondary education and 3 years of experience, Senegalese surname for both religious CVs; the bundled cues (first name, Secours Islamique/Catholique, Scouts Musulmans de France/Scouts et Guides de France); outcome coded positive only for a call or e-mail inviting to interview; Aurelie 27% and 25%; Marie 21% vs Khadija 8%, 13 points, significant at 99%; 38 per 100, about 2.5 times fewer. Ratio computed from rounded rates (21/8 = 2.625) and the difference from the authors' 2.5 explained. Employer motives kept separate. The 11.2 objective was changed to 'Compute the ratio of callback rates from published rates and from composed counts' since the article gives rates, not counts.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-077",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2; discordant pairs and sign test",
+   "summary": "Concordant pairs are said to show the signal made no difference; the test's null and independence assumptions are not stated.",
+   "decision": "fixed",
+   "reason": "The text now says concordant pairs do not show no effect, only that they do not contribute to a test conditioned on discordant pairs; the null (a discordant pair equally likely to favour either) and the assumptions (independent pairs, random assignment of signals) are stated, and the composed paired table is labelled as not the French design.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-078",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3; Runnymede definition and hate crime recording",
+   "summary": "Definitions summarised without section or dated counting rule; perception is a flagging criterion and an underlying offence is still needed.",
+   "decision": "fixed",
+   "reason": "Partial. The Home Office definition is now quoted from the bulletin Hate crime, England and Wales, year ending March 2025 (sections 1.2, 1.3, 1.5, opened on GOV.UK): any criminal offence perceived by the victim or any other person to be motivated by hostility or prejudice; the lesson separates a recorded offence, a non-crime hate incident (not collected in these figures) and proof in court, and the recording-improvements statement is reworded to what section 1.2 says. The Runnymede report's exact section was not verified; the cite now says it is read without locators.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-079",
+   "severity": "high",
+   "location": "Module 11, lesson 11.3; reporting example",
+   "summary": "Police incidents are divided by estimated victims; stable estimates do not prove stable incidence; improved reporting is called supported.",
+   "decision": "fixed",
+   "reason": "The composed series now states an explicit one-victim, one-incident assumption that puts both on one unit; the survey's uncertainty is carried through (about 620 to 980 victims, so the recorded share lies about 12 to 19 per cent in year one and 15 to 24 per cent in year two); 'no change' is rephrased as no detectable change, which does not prove stability; better reporting is described as consistent with the observations, not demonstrated (text, step 8).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-080",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4; two studies and religiosity",
+   "summary": "The objective calls for two published findings but P and Q are invented; religiosity debate uses unnamed sides.",
+   "decision": "fixed",
+   "reason": "Partial. The religiosity paragraph now names and cites Foner and Alba, International Migration Review 42:2 (2008) 360-392, DOI 10.1111/j.1747-7379.2008.00128.x (verified on Crossref, argument taken from its abstract): religion is seen as a bridge in the United States and a barrier in Western Europe, depending on the receiving society; the lesson states it does not treat religious practice as a measure of failure to integrate (text, common mistake, summary). P and Q stay composed but are now labelled as practice for the method, with the learner directed to real sources. Two real published integration findings with populations and dates were not added (not verified here); the objective 'Compare two published findings that seem to disagree and explain why' was left unchanged and the gap is flagged.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-081",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; Bennabi bibliography and colonial frame",
+   "summary": "1949 edition cited under a short title without Arabic edition or passage; colonisability needs framing so that responsibility is not placed on the colonised.",
+   "decision": "fixed",
+   "reason": "Partial. The cite now gives Les conditions de la renaissance (Algiers, 1949) with Bennabi's dates (1905-1973, French Wikipedia) and states that the full first-edition catalogue title and the Arabic translator and edition were not verified (the BnF catalogue link the reviewer gave returned 503 and the full title was not added). The text now sets the book in colonial Algeria, attributes colonisability to Bennabi with the note that some accounts date its first full statement to Vocation de l'islam (1954) (French Wikipedia), notes he opposed French colonial rule (French Wikipedia), says the concept is not a judgement that the colonised were responsible, and sets beside it the different emphasis of historians on external colonial structures (no named historian: not verified). The unnamed critics are relabelled a course question in the text and q-model.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-082",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; Rawda worked example",
+   "summary": "Family mutual aid is treated as an indicator of trust in strangers; bonding and bridging ties are not equivalent.",
+   "decision": "fixed",
+   "reason": "The task now separates the outcome (trust in strangers, measured by a stated trust item) from forms of association as explanatory variables, and distinguishes ties within families and groups from ties across them; steps 4 and 5 present kin funds as a possible explanatory factor whose effect is for the data, not as a measure of trust, and the repair as hypotheses stated in advance.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-083",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2; [rahman], [abusulayman]",
+   "summary": "Rahman's response cited vaguely; AbuSulayman's source unspecified; both examined.",
+   "decision": "fixed",
+   "reason": "Partial. Rahman: cite now 'Islamization of Knowledge: A Response', AJISS 5:1 (1988) 3-11, DOI 10.35632/ajis.v5i1.2876 (Crossref), and the article itself was opened (AJIS PDF): his position was rewritten to what the text says, with pages (knowledge good in itself, misuse the problem, pp. 4, 6; minds not maps and charts, p. 10; no mechanical Islamizing of Durkheim and Weber, p. 11); the unverified claim about 'textbooks with verses added' was removed from text and q1 feedback; c1, c2, cloze, rubric, model, mistake, summary and cards updated. AbuSulayman: no publication or passage could be verified, so the cite says so, the text reports the usual summary as unverified, and the c1 pair, the summary line and the review card built on it were removed or replaced.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-084",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2; later critics and common ground",
+   "summary": "Anonymous critics and defenders; 'what all sides agree' is an unestablished synthesis.",
+   "decision": "fixed",
+   "reason": "Partial. 'Later critics' and 'Defenders' are relabelled questions the course raises and possible replies composed by the course; the c2 category 'A later critic' became 'A course question'; 'What all sides agree' became 'Possible common ground: a course synthesis', with each point tied to what is verified (Rahman) or hedged; the q-respond prompt, rubric and model now ask for a labelled synthesis; passage cards mark replies as the course's. English objectives 12.2.2 and 12.2.3 in course.yaml were revised accordingly. Precise sources for named critics were not added (not verified).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-085",
+   "severity": "high",
+   "location": "Module 12, lesson 12.3; lab objective and questionnaire",
+   "summary": "The lab promises a real survey report but uses only an invented Q14.",
+   "decision": "fixed",
+   "reason": "Partial. A section 'A real published figure, read the same way' now reads one published Pew 2012 result (verified on the Pew chapter page: Azerbaijan 70 per cent several times a day including 21 per cent all five salat; Albania 7 per cent; Kazakhstan 4 per cent) through the four steps (item categories, base, weights and margins in the methods appendix, translation), and directs the learner to the topline questionnaire; the [pew] cite now names the chapter and URL. The full authentic item wording, codebook, sample base and weight documentation were not reproduced or verified here; the composed Q14 remains as separate practice.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-086",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3; response rate and weights",
+   "summary": "80% is a crude completion fraction; sex-only weighting ignores selection probabilities and nonresponse; effective n does not establish validity.",
+   "decision": "fixed",
+   "reason": "The note's row is relabelled a completion rate under assumed eligibility, with a paragraph on standard response rates and disposition codes; a paragraph explains base weights for one-adult-per-household selection, non-response adjustment and calibration to several totals; the margin paragraph states simplified assumptions, design effects, and that a margin is not evidence of representativeness. Arithmetic unchanged and rechecked (61.0, 62.5, 3.0, 3.1, 4.5, 4.0).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-087",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3; base and wording",
+   "summary": "50.8% is Muslim AND yes, not a prayer rate for Marlanders; travel or illness framed as wording only.",
+   "decision": "fixed",
+   "reason": "The base paragraph, summary and review card now call 610 of 1,200 the intersection of being Muslim and answering yes, and say that because Q14 was asked only of Muslims no prayer rate for all adults is measured. The wording point now says a no can mix non-practice with non-applicability, noting only that the legal schools have their own rules, with no ruling or detail given.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-088",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4; essay pairing and model plan",
+   "summary": "The model uses composed figures; the household vs population pair spans units without a bridge.",
+   "decision": "fixed",
+   "reason": "Partial. A new section adds a sourced model outline using the verified World Bank SP.DYN.TFRT.IN series for Iran (1985 6.242, 1990 4.934, 1995 2.852, 2000 1.999; fall 4.243 = 68.0 per cent, recomputed), states the units of analysis of each framework and makes the missing household-level bridge an explicit, stated gap (a cited household study is required before the mechanism can be more than a hypothesis); the Bayt al-Zaytun plan is labelled a structural example. No household study was added because none was verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-089",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4; self-assessment",
+   "summary": "The rubric lacks operational self-check criteria for a 2,000-word synthesis.",
+   "decision": "fixed",
+   "reason": "Partial. A 'Checking your own draft' section adds seven self-check questions (locator, reproducibility, denominator, distinct frameworks, alternative explanation, limits, justified conclusion) and model feedback for four common errors (cause from co-movement, points versus per cent, unnamed sources, false winner). Contrasting annotated excerpts of a full essay were not added.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-001",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; q3, recording misfits",
+   "summary": "q3 offers three of the four result categories and marks P4 and P6 as full fits on partial evidence.",
+   "decision": "fixed",
+   "reason": "q3 now has all four categories; the P4 item is split into a full-fit version (evidence for both periods) and a partly-fits version (late paid regiments only); the P6 item now states cohesion and span are unrecorded and is keyed partly fits; feedback explains where mixed evidence goes. Exercise items changed: lesson listed under translation_structural.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; recording misfits, q4, card, summary",
+   "summary": "'One misfit does not refute a model' is wrong for strict universal propositions.",
+   "decision": "fixed",
+   "reason": "The misfits section now distinguishes strict universal, probabilistic and scope-limited propositions (one reliable in-scope counterexample refutes a strict universal; probabilistic claims need distributional evidence) and warns against redrawing scope after a misfit; the q4 cloze text and feedback, the summary and the card were revised to match.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-003",
+   "severity": "low",
+   "location": "Module 3, lesson 3.3; numeric example, c2, q7 model",
+   "summary": "118 is the difference in year labels; the two-year gap is not explained by rounding.",
+   "decision": "fixed",
+   "reason": "The calculation now calls 118 the difference in year labels, gives the possible elapsed range (about 117 to 119 years), says rounding accounts for at most about a year and that agreement with 120 depends on a tolerance set in advance; c2 steps and feedback and the q7 model revised.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-004",
+   "severity": "high",
+   "location": "Module 3, lesson 3.4; thesis, q6 model, cards",
+   "summary": "Al-Wardi's duality taught only as tribal versus settled, omitting ideals versus conduct and social discord.",
+   "decision": "fixed",
+   "reason": "Added a paragraph, citing Zahra Ali's summary (verified by opening the chapter at the reviewer's DOI), distinguishing three connected strands: nomadic versus settled struggle, a spirit of social discord, and the split between professed traditional, religious and ideological ideals and modern material realities; his evaluations are attributed to him, not presented as findings or religious teaching. The q6 model and summary revised. Locating each strand in his 1965 book page by page was not possible here (partial on that point).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-005",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; mechanism, worked example, summary, card",
+   "summary": "Nineteenth-century settlement conflated with the modern Iraqi state.",
+   "decision": "fixed",
+   "reason": "The mechanism now separates late Ottoman settlement and land policy in the nineteenth century from twentieth-century developments under the Iraqi state formed after the First World War under British mandate; the worked example, paragraph, summary and card no longer compress the process into one century. The exact passage of al-Wardi was not located (the lesson says it summarises rather than quotes).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-006",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; comparison with Ibn Khaldun, q3, card, summary",
+   "summary": "Contrast drawn as cycle of replacement versus coexistence, though Ibn Khaldun also studies contemporaneous rural-urban relations.",
+   "decision": "fixed",
+   "reason": "The comparison now contrasts analytical emphasis: Ibn Khaldun's cycle concerns ruling groups over generations and he also treats rural and urban peoples side by side; al-Wardi concentrates on simultaneous conflicting norms in one society and person. The q3 correct option and feedback, summary and card revised (exercise option changed).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-007",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; doubled personality and c2",
+   "summary": "Ordinary code-switching between office and family treated as evidence of a doubled personality.",
+   "decision": "fixed",
+   "reason": "Added a feature 'It is not ordinary role difference' requiring evidence of incompatible norms or profession-conduct tension, and a note that the term is a sociological label of its time, not a clinical diagnosis (with Ali's remark). c2 now has a fourth category 'Ordinary role difference' with a new item, and the first item was rewritten to show incompatible norms. Exercise items changed: lesson listed under translation_structural.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-008",
+   "severity": "low",
+   "location": "Module 4, lesson 4.1; [durkheim] source list",
+   "summary": "Swain's title lacks 'the' before 'Religious Life'; collective effervescence is mainly Book II chapter VII, not only Book III.",
+   "decision": "fixed",
+   "reason": "The source now gives the French title and both English titles separately (Swain 1915: The Elementary Forms of the Religious Life; Fields 1995: The Elementary Forms of Religious Life) and directs learners to book 2, chapter 7, section 3 for collective effervescence alongside book 3. Verified by opening Swain's title page and contents on Project Gutenberg.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-009",
+   "severity": "high",
+   "location": "Module 4, lesson 4.2; forms of rule, review card",
+   "summary": "Patrimonialism defined by the ruler's unlimited will, conflating it with sultanism.",
+   "decision": "fixed",
+   "reason": "Patrimonialism is now defined by traditional legitimacy and a personal administrative staff, with tradition binding the ruler; unchecked personal discretion is assigned to the sultanistic extreme. The card was revised. Lesson 4.3 was checked and contains no definition repeating the error. No Roth-Wittich section numbers were added: the reviewer advised checking numbering by edition and it was not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-010",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1; segmentary lineage explanation",
+   "summary": "Says no one wishes to start a fight, overstating deterrence in Gellner's model.",
+   "decision": "fixed",
+   "reason": "The mechanism is now phrased as a tendency that can fail: feuds still occur and can last, deterrence is distinct from recorded conflict, and whether balance deterred violence in a place is a question for evidence. An attributed example of breakdown was not added: none verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-011",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4; c1 feedback and worked example",
+   "summary": "Rural tax collection offered as a counterexample to the claim that the state cannot control rural areas, though it is one dimension of control.",
+   "decision": "fixed",
+   "reason": "Step one now operationalises rural control into extraction, adjudication, appointment and policing and asks for evidence per dimension, accepting partial results; the c1 feedback and the Society B record on P2 now say tax collection bears on one dimension only.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-012",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2; opening definition and fasting example",
+   "summary": "Asad's analytic criterion is turned into an empirical claim that every Muslim practice is consciously related to the founding texts.",
+   "decision": "fixed",
+   "reason": "The sentence now presents the relation to the texts as an analytical criterion for identifying a tradition (practice authorised, taught or argued about by reference to the texts), states that it does not require each practitioner's conscious citation, gives non-literate practitioners and instruction by parents, preachers and teachers, and keeps the Sunni doctrinal claim apart from the analyst's use. Asad section locators were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-013",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; movement and method",
+   "summary": "Fieldwork dates omitted; publication date not distinguished from observation period.",
+   "decision": "fixed",
+   "reason": "The method paragraph now states two years of fieldwork, 1995 to 1997, in Cairo, and separates the study period from the 2005 publication date. Verified by opening the book's introduction in the archive copy the reviewer named ('For two years (1995-97) I conducted fieldwork'); no page number added because the copy is unpaginated.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-014",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; c2 classification",
+   "summary": "An item premised on pressure is explained as willing compliance; acts alone do not establish motive.",
+   "decision": "fixed",
+   "reason": "The c2 prompt now asks which lens a researcher's interpretation applies and states that the act alone does not show motive, capacity or voluntariness; the two resistance-lens items were rewritten as researchers' conclusions, removing the pressure premise and the 'willing compliance' feedback; the explanation says neither lens settles a particular woman's motive (exercise items changed: listed under translation_structural). No insufficient-evidence category was added; the reworded prompt makes the items interpretations, not evidence.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-015",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1; lineage of teachers",
+   "summary": "A licence to transmit a book and Makdisi's licence to teach are treated as one uniform credential.",
+   "decision": "fixed",
+   "reason": "The lesson now distinguishes a licence to transmit a book or reports from a licence to teach a subject such as law, says neither by itself confers the right to issue opinions (which rested on recognised competence within a school), and says scope varied by period, place and teacher and needs evidence from the licence's wording. No technical terms or page locators from Makdisi were added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-016",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3; mass schooling and inference about authority",
+   "summary": "Literacy is treated as sufficient to check religious claims; a prior scholarly monopoly is assumed without scope.",
+   "decision": "fixed",
+   "reason": "The lesson now separates general literacy, Arabic competence, source literacy and specialist training, gives a case of wider access without independent checking (a reader of a translated hadith collection), and names three variables (access, interpretive competence, granted authority). The 'monopoly' is recast as the authors' historically scoped hypothesis of concentration, with other holders of influence named in general terms; the chain wording was changed to match.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-017",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4; evidence table, grounds for choosing a guide",
+   "summary": "Grounds such as charm, convenience or training are treated as uniquely identifying fragmentation or continuity.",
+   "decision": "fixed",
+   "reason": "The table row now reads grounds together with who the guide is, and its limit cell says grounds alone do not identify either account; a paragraph adds the mixed case (a trained scholar chosen for convenience) and asks for separate items on training, medium, stated reason, question type and behaviour, analysed jointly and over time. Exercise items were not changed for this finding.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-018",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1; pre2 feedback",
+   "summary": "Feedback calls state takeover of schools, courts and endowments a clear case of differentiation.",
+   "decision": "fixed",
+   "reason": "The pre2 explanation (feedback only; options and key unchanged) now says state control is not by itself differentiation, gives the counterexample of a ministry directly administering religious affairs, and asks for evidence of separated functions and independent decision-making.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-019",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2; composed table introduction",
+   "summary": "The text says every percentage after the first two columns uses Muslim adults, wrongly including the third column.",
+   "decision": "fixed",
+   "reason": "The sentence now says the third column is a share of all adults sampled and the four practice and salience columns are shares of Muslim respondents; each table header now labels its base.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-020",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2; interpretation and c3",
+   "summary": "Fasting described as done once a year; different windows and thresholds confound the ordered comparison.",
+   "decision": "fixed",
+   "reason": "The interpretation now describes the fasting item as completion of a whole month of daily fasts in the year, contrasts it with a five-times-daily and a weekly practice, and states that different windows and thresholds mean the ordering does not show which practice is easier or more salient. The c3 item ('larger share report fasting... than praying') was kept as a supported description of the table.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-021",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3; the secular has its own history",
+   "summary": "Fiqh books are said to be uniformly arranged in two parts with family, crimes and procedure under mu'amalat.",
+   "decision": "fixed",
+   "reason": "Partial. The paragraph now says many Sunni manuals open with acts of worship and then treat matters between people, often grouped broadly as mu'amalat, that this is not a uniform table of contents, and that many manuals treat marriage and divorce, crimes and penalties and judicial procedure as separate divisions; it is labelled the course's illustration, not Asad's example. A sourced example of one named manual's table of contents was not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-022",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4; Turkey paragraph and table",
+   "summary": "The table says the Civil Code of 1926 applies to all; it was replaced by the code of 2001, effective 1 January 2002.",
+   "decision": "fixed",
+   "reason": "The paragraph, table row and a new reference entry now say the 1926 code applied until 1 January 2002, when the code adopted in 2001 replaced it. Verified from the recorded English Wikipedia page on the 1926 code (entity fact); the NATLEX record the reviewer gave could not be opened (bot check), so the law number 4721 and the adoption date of 22 November 2001 were not added.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-023",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4; Tunisia paragraph and table",
+   "summary": "The 2014 state-religion and guardian wording is presented as current; the 2022 constitution replaced it with Article 5.",
+   "decision": "fixed",
+   "reason": "The paragraph now marks the 2014 wording historical and describes the 2022 text: Article 1 says only that Tunisia is a free, independent and sovereign state, and Article 5 says Tunisia is part of the Islamic nation and the state alone must work within a democratic order for the objectives of Islam in preserving life, honour, property, religion and freedom; verified by opening the English translation on the Constitute Project. The table has dated 2014 and 2022 rows, and the later paragraph, the q6 rubric and model, and the summary were dated to match. No legal or theological judgement is given.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-024",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4; Malaysia paragraph and c2",
+   "summary": "Says the states, not the federation, have shari'a courts; the Federal Territories have their own under federal law.",
+   "decision": "fixed",
+   "reason": "The paragraph now says Islamic law is mainly a state matter with shari'a courts under state law, except the Federal Territories, administered under the Administration of Islamic Law (Federal Territories) Act 1993 (Act 505) with their own shari'a courts, and that article 121(1A) does not settle every contested jurisdiction question. Act 505's title verified by opening the official AGC PDF (cover page); the exception verified from the recorded Wikipedia page on sharia courts in Malaysia. Section 46 and Act 303 were not cited: not verified. The table, the c2 right-hand side (exercise text changed: listed under translation_structural) and the summary were updated.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-025",
+   "severity": "high",
+   "location": "Module 9, lesson 9.1; two family systems and summary table",
+   "summary": "Property passing through men and husbands owing less support could be read as legal statements contradicting Sunni inheritance shares and maintenance duties.",
+   "decision": "fixed",
+   "reason": "Wording now speaks of customary control and transmission of household assets and of support observed in practice; a paragraph separates Kandiyoti's types (customary control, observed patterns) from Sunni law, which in the schools assigns women fixed inheritance shares on the basis of sura 4, verses 11-12 (reference only, no verse text), and holds that a husband owes maintenance; the comparison row and the c3 feedback were reworded (feedback only; categories and keys unchanged). No ruling is given. A page locator in Kandiyoti for her empirical contexts was not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-026",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1; political opportunity illustration",
+   "summary": "The example claims resources stayed the same while the case adds an engineer and a hall; the opportunity effect cannot be isolated.",
+   "decision": "fixed",
+   "reason": "The opportunity sentence is now a hypothetical ceteris-paribus contrast, followed by a statement that in the composed case resources changed too, so the factors changed together and the case cannot isolate the effect of the election or the rule.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-027",
+   "severity": "low",
+   "location": "Module 10, lesson 10.1; frames and attribution",
+   "summary": "Frame alignment is folded into Snow and Benford without separating the earlier four-author source.",
+   "decision": "fixed",
+   "reason": "The text now attributes the three framing tasks and resonance to Snow and Benford (1988) and frame alignment to Snow, Rochford, Worden and Benford (1986); the [sb] cite now gives the 1986 article in full (ASR 51:4, beginning p. 464, DOI 10.2307/2095581), verified against its Crossref record. The end page and the 1988 chapter's pages and the relation to Goffman were not added: not verified here.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-028",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2; composed market interpretation",
+   "summary": "From stall counts the example infers vendors acted separately because they saw others not moved.",
+   "decision": "fixed",
+   "reason": "The mechanism is now a Bayat-inspired hypothesis; the text says counts and licences record outcomes, not decisions, cannot establish motive or absence of coordination, and would need chronology and vendors' own reports, so the mechanism is scored not established; steps 4 and 6 were revised (the passive-network step now rests only on the tea seller's reported choice). The exercise stays analytical.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-029",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3; fee and doctors' residence",
+   "summary": "A fee at 25% of a private price does not show affordability; a doctor's district does not show class or ties.",
+   "decision": "fixed",
+   "reason": "The text and steps 5 to 7 now call price and residence descriptive proxies: affordability needs the fee against household income or budgets, and residence does not establish a doctor's class or ties to patients, which need referral and acquaintance data; the test of the network account now calls the staff figure suggestive, not proof.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-030",
+   "severity": "high",
+   "location": "Module 11, lesson 11.1; Rivergate step 5",
+   "summary": "66 of 330 are inferred to attend a non-origin mosque by subtraction, though the complement includes non-attenders; the 20% is not established.",
+   "decision": "fixed",
+   "reason": "The composed data are now exhaustive for both groups (330 = 264 origin + 33 non-origin + 33 none; 150 = 90 non-origin + 30 origin + 30 none), and step 5 compares 90/150 = 60.0% with 33/330 = 10.0%, noting the comparison rests on stated counts, not subtraction. Recomputed: 264/330 = 80.0%.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-031",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1; response groups",
+   "summary": "The forced trichotomy combines practice frequency with source of teaching.",
+   "decision": "fixed",
+   "reason": "Partial. The case now states the measurement defect explicitly and describes a better design (separate items for frequency, sources of teaching with multiple answers, similarity to parents, congregation including none, analysed by cross-tabulation). The worked figures still use the three composed groups as an exercise in arithmetic, with the defect flagged.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-032",
+   "severity": "low",
+   "location": "Module 11, lesson 11.2; Bertrand and Mullainathan comparison",
+   "summary": "Cities unnamed and the effect paraphrased vaguely.",
+   "decision": "fixed",
+   "reason": "Now states Boston and Chicago newspaper advertisements, randomly assigned White- or African-American-sounding names, and 50 per cent more callbacks for interviews for White names, explained as a relative difference (ratio about 1.5), not percentage points; verified from the article abstract on the AEA page the reviewer gave (and the Adida paper's own summary). The [bm] cite now gives 94:4, 991-1013 and the DOI.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-033",
+   "severity": "high",
+   "location": "Module 11, lesson 11.3; split-sample mode experiment",
+   "summary": "Random assignment of mode not stated; the gap is over-interpreted.",
+   "decision": "fixed",
+   "reason": "The case now states random assignment to mode, identical wording and the same frame; the difference is given as 5 points with an approximate 95 per cent interval of 1.1 to 8.9 points (recomputed: SE = sqrt(0.09x0.91/500 + 0.14x0.86/500) = 0.0201, 1.96 x 2.01 = 3.94); it notes a significant difference can still arise by chance, that without randomisation only an association could be reported, and that neither figure is the true level (text and step 4).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-034",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3; response scale",
+   "summary": "A neutral midpoint is treated as having no view.",
+   "decision": "fixed",
+   "reason": "The scale bullet now distinguishes a neutral midpoint from no opinion, don't know and prefer not to answer, which should be offered and coded separately. No exercise item treated the midpoint as lack of opinion.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-035",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4; Study Q, model, q3 and card",
+   "summary": "Age-matched cross-sectional first and second generations are called parents and children and a gain or gap closure is claimed.",
+   "decision": "fixed",
+   "reason": "Study Q now states that all three groups are the same age at one date, the first generation is not the second's parents and no change over time is observed; 33 points is a between-group difference; 82.5 per cent compares two contemporaneous gaps (33/40, arithmetic rechecked); progress needs linked parent-child data or comparable cohorts at equivalent ages. Updated: opening headline, comparison-group list, table, passage, steps 2, 4, 5, 6, 8, q3 prompt, options and explain, cloze blank ('parents' changed to 'first', bank updated), q-model, rubric, common mistake, summary and review card (exercise items changed: listed under translation_structural).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-036",
+   "severity": "low",
+   "location": "Module 11, lesson 11.4; [oecd]",
+   "summary": "The 2012 Settling In is credited to OECD and the EU; its author is OECD.",
+   "decision": "fixed",
+   "reason": "The cite now reads OECD, Settling In: OECD Indicators of Immigrant Integration 2012 (2012), DOI 10.1787/9789264171534-en (verified on Crossref: author OECD, issued 3 December 2012), with later joint OECD/EU editions to be cited by date; the text sentence was corrected.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-037",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; captive mind clarifications",
+   "summary": "The extension of the captive mind to uncritical borrowing from one's own past is not separated from Alatas's definition.",
+   "decision": "fixed",
+   "reason": "The clarification now states that Alatas wrote of dependency on a dominant outside centre and labels the application to one's own tradition a course-created analogy, not his definition or a documented extension, with its limit stated. q5's correct option, a distractor and its explain, and the q1 explain were rewritten to assess the distinction (exercise items changed: listed under translation_structural).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-038",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2; names of the programme",
+   "summary": "Using the word Islamization is treated as assent to its premise.",
+   "decision": "fixed",
+   "reason": "The paragraph now says a name can signal a stance but is not evidence of assent, separates descriptive, quoted and normative use, and gives the verified example of Rahman titling his critical response with the programme's name.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-039",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3; revised item",
+   "summary": "Revised scale merges don't know and refusal and lacks not applicable; one-day item cannot capture habit.",
+   "decision": "fixed",
+   "reason": "The revised Q14 now offers 'Not applicable to me yesterday', 'Do not know' and 'Prefer not to say' separately, with no reason asked, and the text predefines coding and the denominator; a separate seven-day item (with the same options) is proposed for habitual observance, with a note that the two items measure different things.",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  },
+  {
+   "id": "ESP410-R2-040",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4; framework pairings and c1",
+   "summary": "The c1 key calls Zaman and Eickelman/Piscatori rivals although lesson 7.4 says they can both hold.",
+   "decision": "fixed",
+   "reason": "The pair test now asks whether the frameworks address a common outcome or different questions and accepts a qualified conclusion supporting both; the c1 Zaman item and feedback were rewritten, a new c1 item on apparently competing accounts that answer different questions was added (Poor pair when presented as rivals with a verdict), and the explain and review card were updated (exercise items changed: listed under translation_structural).",
+   "commit": "706b4761426c145560622377ea0c999c82152141"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "05-02",
+   "06-03",
+   "07-04",
+   "08-04",
+   "09-02",
+   "09-04",
+   "11-02",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

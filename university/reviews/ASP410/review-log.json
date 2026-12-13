@@ -2,7 +2,7 @@
  "course": "ASP410",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 429,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T15:38:03Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (123 findings): ChatGPT extracted the whole 429-page PDF and read the specification and lessons 1.1 to 3.3 substantially, the rest selectively. Round 2 (50 findings, ids ASP410-R2-*): a deeper pass at our request over lesson 3.4 and modules 4 to 12, which ChatGPT states it could still only review selectively. Model not shown in the interface. Grammatical rules suggested by the reviewer were cited only where Claude opened the text (the free online Sharh Ibn 'Aqil, the table of contents of an online Mughni al-Labib, the frozen Tanzil text in the repository); unverified Mughni page locators and named analysts of verses were left out and the text softened.",
-  "review_file": "reviews/ASP410/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/ASP410/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/ASP410/chatgpt-review-2026-12-10-round2.md"
+   "reviews/ASP410/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1620,7 +1620,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",
