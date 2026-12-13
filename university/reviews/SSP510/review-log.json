@@ -1,0 +1,1165 @@
+{
+ "course": "SSP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T01:11:51Z",
+  "chat_ended": "2026-12-13T01:29:49Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (37 findings, ids SSP510-R2-*): a further selective pass at our request. Model not shown in the interface. Worked numbers were recomputed by script; one reviewer figure was wrong and the lesson's value stands. Facts were confirmed on opened pages; legal attributions on prayer times and the qibla rest partly on web answer pages and an encyclopaedia rather than primary law books. Sun-safety warnings were added or strengthened.",
+  "review_file": "reviews/SSP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SSP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 32,
+   "medium": 80,
+   "low": 10
+  },
+  "total": 122,
+  "by_decision": {
+   "fixed": 122,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SSP510-001",
+   "severity": "high",
+   "location": "Course specification; all modules",
+   "summary": "Source locators and placeholders missing.",
+   "decision": "fixed",
+   "reason": "Partial: removed the placeholders from model answers, relabelled all 48 Read the source passages as composed summaries (not translations or quotations), added a scope note that most references lack pages; page locators were not verified, so none were added.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-002",
+   "severity": "high",
+   "location": "Course specification; all modules",
+   "summary": "Labs use modern mathematics or invented tables.",
+   "decision": "fixed",
+   "reason": "Partial: labelled hybrid and composed exercises (2.4, 4.3, 6.3, 6.4, 7.2, 8.3, scope note); no historical table is transcribed because none could be opened and verified.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-003",
+   "severity": "medium",
+   "location": "Course specification, assessment",
+   "summary": "80-hour arithmetic ambiguous.",
+   "decision": "fixed",
+   "reason": "Scope note now says module practice, reconstruction and final are additional time; partial: no separate answer set per practice block.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-004",
+   "severity": "high",
+   "location": "Course specification, assessment; 12.3",
+   "summary": "Capstone tasks differ between specification and lesson 12.3.",
+   "decision": "fixed",
+   "reason": "12.3 now states the specification's two tasks (astrolabe or table) with the report length; the final description says where O4 and O8 are assessed.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-005",
+   "severity": "high",
+   "location": "Course specification; 7.1, 7.4, 9.3, 12.3",
+   "summary": "Global learners told to build for own latitude with northern-only construction.",
+   "decision": "fixed",
+   "reason": "Course short text, authentic brief, 7.1 and 7.4 now restrict the construction to northern latitudes with 30 N as the fallback; partial: no southern adaptation is taught.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-006",
+   "severity": "medium",
+   "location": "Course specification r3; 7.1",
+   "summary": "Farghani called earliest treatise.",
+   "decision": "fixed",
+   "reason": "Reading r3 now says one of the earliest, and that the British Library catalogue calls it the earliest known Arabic one.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-007",
+   "severity": "medium",
+   "location": "Course specification r6; 1.1, 1.4, 7–8 Tafhim citations",
+   "summary": "Wright's English derives from the Persian version.",
+   "decision": "fixed",
+   "reason": "Added David King's statement to 1.1 and reading r6 (confirmed on al-furqan.com).",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-008",
+   "severity": "medium",
+   "location": "Course specification glossary; 1.1",
+   "summary": "Glossary conflates sphere, circle and ascensions.",
+   "decision": "fixed",
+   "reason": "Glossary and 1.1 now distinguish mintaqat al-buruj from falak and right from oblique ascensions.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-009",
+   "severity": "medium",
+   "location": "All lessons, practice and review cards",
+   "summary": "Partner tasks and made-up labels on real items.",
+   "decision": "fixed",
+   "reason": "Removed 'made-up' from exercise prompts about real items and added a solo route to every study-partner paragraph; partial: no new benchmark answers for drawings.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-010",
+   "severity": "medium",
+   "location": "1.1, Learn; summary, q4 and cards",
+   "summary": "Equal day and night everywhere; pole altitude sign.",
+   "decision": "fixed",
+   "reason": "1.1 adds the point-Sun and no-refraction condition, the pole exception, negative altitudes, southern pole.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-011",
+   "severity": "medium",
+   "location": "1.1, coordinates and worked example",
+   "summary": "Coordinate independence and equinox example idealisation.",
+   "decision": "fixed",
+   "reason": "1.1 adds geocentric coordinates of date, parallax, right ascension definition and an idealised equinox day.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-012",
+   "severity": "medium",
+   "location": "1.2, His arguments; q6 and review cards",
+   "summary": "Eclipse seen by all; horizon halving not proof.",
+   "decision": "fixed",
+   "reason": "1.2 qualifies visibility and says the halving fits an observer-centred sphere.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-013",
+   "severity": "medium",
+   "location": "1.2, First and second motions; c2 and summary",
+   "summary": "Planetary motion always west to east.",
+   "decision": "fixed",
+   "reason": "1.2 adds retrogradation and latitude.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-014",
+   "severity": "high",
+   "location": "1.3, noon altitude; q4, summary/cards; 5.2, 5.3, 9.2, 10.1",
+   "summary": "Noon altitude rule presented as universal.",
+   "decision": "fixed",
+   "reason": "General rule h = 90 - |lat - dec| added with a checked counterexample; solstice method restricted; 5.2, 5.3, 9.2, 10.1 aligned.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-015",
+   "severity": "medium",
+   "location": "1.3, Why a better value mattered; spec module 1",
+   "summary": "Obliquity said to affect qibla and every latitude.",
+   "decision": "fixed",
+   "reason": "1.3 limited to solar tables; geographic qibla and equatorial day length excluded; objective reworded.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-016",
+   "severity": "low",
+   "location": "1.3, q1 distractor",
+   "summary": "Wrong distractor value 63.5.",
+   "decision": "fixed",
+   "reason": "Replaced with 73.58 degrees and a correct explanation.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-017",
+   "severity": "high",
+   "location": "1.4, Criticism and defence; summary and q6",
+   "summary": "Unsupported attributions to al-Farabi, Abu Ma'shar, al-Biruni.",
+   "decision": "fixed",
+   "reason": "Partial: softened al-Farabi and al-Biruni, separated natural effects, prediction and law; no passage locators verified.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-018",
+   "severity": "high",
+   "location": "1.4, Criticism and defence",
+   "summary": "Unnamed jurists and ungraded hadith on astrology.",
+   "decision": "fixed",
+   "reason": "Named report (Abu Dawud 3905, hasan per al-Albani) and al-Khattabi's distinction, marked as legal as against philosophical criticism.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-019",
+   "severity": "medium",
+   "location": "2.1, The two new rules and historical claims",
+   "summary": "Tangent rule conditions and priority claims.",
+   "decision": "fixed",
+   "reason": "Right angle at C stated, theorems distinguished, priority claims marked as not all about one theorem; partial: no Debarnot pages.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-020",
+   "severity": "medium",
+   "location": "2.1 worked example; 2.2 tables/worked example/q5/q6; 2.4",
+   "summary": "Inconsistent trig intermediates.",
+   "decision": "fixed",
+   "reason": "Recomputed by script and corrected (sin, cos, products, alpha at 60 and 240).",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-021",
+   "severity": "medium",
+   "location": "2.2, A table for the twelve signs",
+   "summary": "32.115 contradicts table.",
+   "decision": "fixed",
+   "reason": "Corrected to 32.210.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-022",
+   "severity": "medium",
+   "location": "2.2, Right ascension and interpolation",
+   "summary": "atan quadrant and interpolation example.",
+   "decision": "fixed",
+   "reason": "Added atan2 form and a worked coarse interpolation with its error.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-023",
+   "severity": "medium",
+   "location": "2.3, Ascensional difference, q1, cards",
+   "summary": "Ascensional difference doubled; polar cases.",
+   "decision": "fixed",
+   "reason": "Reworded to delta on each side; both polar limits and the poles stated; equinox items exclude poles.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-024",
+   "severity": "low",
+   "location": "2.3 worked example and q6",
+   "summary": "tan values in 2.3.",
+   "decision": "fixed",
+   "reason": "Recomputed: 0.43654, 0.28712, 0.36630, 21.488.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-025",
+   "severity": "high",
+   "location": "2.4, Historical rules as modern formulas",
+   "summary": "Quoted ascensional difference rule is wrong.",
+   "decision": "fixed",
+   "reason": "Removed the recipe; gave a rearrangement explicitly derived for the lesson; other historical wordings labelled as composed.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-026",
+   "severity": "medium",
+   "location": "2.4, Sines for a radius of sixty; worked example, q6",
+   "summary": "Sine of 23;35 given as 24;0,17.",
+   "decision": "fixed",
+   "reason": "Now 24;0,18, labelled as computed, not read from al-Battani.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-027",
+   "severity": "medium",
+   "location": "3.1, Arabic translations; q6",
+   "summary": "Translation history stated too firmly.",
+   "decision": "fixed",
+   "reason": "Hedged al-Hajjaj's source and the Ishaq-Thabit popularity; partial: no page locators.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-028",
+   "severity": "medium",
+   "location": "3.1, Model, parameters and tables; worked example and q4",
+   "summary": "Every entry changes with a parameter.",
+   "decision": "fixed",
+   "reason": "Corrected in text, worked example, q4, model, summary and card.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-029",
+   "severity": "high",
+   "location": "3.2, Computing the equation; 4.3 reused sign",
+   "summary": "Sign of the solar equation can be applied twice.",
+   "decision": "fixed",
+   "reason": "3.2 and 4.3 now separate the signed formula from the unsigned table rule, with an M = 270 check.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-030",
+   "severity": "medium",
+   "location": "3.2, Equivalent epicycle",
+   "summary": "Epicycle equivalence lacks orientation.",
+   "decision": "fixed",
+   "reason": "Added the parallel-radius condition.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-031",
+   "severity": "high",
+   "location": "3.3, What the apogee showed; spec and review",
+   "summary": "al-Battani presented as discovering apogee motion.",
+   "decision": "fixed",
+   "reason": "Now says he confirmed the finding of al-Ma'mun's astronomers (confirmed on ISMI BEA page).",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-032",
+   "severity": "medium",
+   "location": "3.3, The name al-Sabi'",
+   "summary": "Battani's religion without source.",
+   "decision": "fixed",
+   "reason": "Attributed to the BEA entry's inference from his name.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-033",
+   "severity": "medium",
+   "location": "3.4, Three devices, summary/cards and 11.1",
+   "summary": "Outer-planet geometry generalised.",
+   "decision": "fixed",
+   "reason": "Labelled as outer-planet case, Mercury noted, accuracy claim softened.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-034",
+   "severity": "medium",
+   "location": "4.1, Standard sections; worked example and review",
+   "summary": "Zij sections presented as uniform.",
+   "decision": "fixed",
+   "reason": "Marked as typical; wraparound noted; headings labelled composed.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-035",
+   "severity": "high",
+   "location": "4.2, Why this matters, q6 model; 12.1 intro",
+   "summary": "Sighting stated categorically.",
+   "decision": "fixed",
+   "reason": "4.2 and 12.1 now attribute sighting or thirty days (Bukhari 1909) and note modern differences.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-036",
+   "severity": "medium",
+   "location": "4.2, Counting days from epoch",
+   "summary": "Day count is one-based.",
+   "decision": "fixed",
+   "reason": "Explicitly a day number; elapsed = number - 1; weekday text aligned.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-037",
+   "severity": "medium",
+   "location": "4.2, Persian and Seleucid eras",
+   "summary": "Seleucid era treated as one calendar.",
+   "decision": "fixed",
+   "reason": "Syrian reckoning specified, other forms noted.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-038",
+   "severity": "medium",
+   "location": "4.3, The mean longitude; practice and final",
+   "summary": "Hybrid exercise and sexagesimal precision.",
+   "decision": "fixed",
+   "reason": "Labelled hybrid; thirds, not seconds; partial: no historical table excerpt.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-039",
+   "severity": "medium",
+   "location": "4.3, Comparing with a modern value",
+   "summary": "Accuracy conclusion too broad.",
+   "decision": "fixed",
+   "reason": "Added a near-perigee row, an eccentricity sensitivity (computed) and limits; USNO accuracy corrected to about 1 arcminute.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-040",
+   "severity": "medium",
+   "location": "4.4, Using precession; q6 and cards",
+   "summary": "Constant precession presented as exact.",
+   "decision": "fixed",
+   "reason": "Labelled first-order model with modern caveats.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-041",
+   "severity": "medium",
+   "location": "5.1, Cairo/Damascus tables; office",
+   "summary": "Cairo corpus details unsupported.",
+   "decision": "fixed",
+   "reason": "Partial: removed the 200-page figure, distinguished universal from local tables, duties qualified.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-042",
+   "severity": "medium",
+   "location": "5.1, Seasonal/equal hours; 5.3",
+   "summary": "Noon prayer equated with end of sixth seasonal hour.",
+   "decision": "fixed",
+   "reason": "Sixth hour ends at apparent noon; juristic time follows the passing.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-043",
+   "severity": "high",
+   "location": "5.2, Exact relation and approximate rule",
+   "summary": "No domain or branch checks.",
+   "decision": "fixed",
+   "reason": "Added domain conditions, morning and afternoon branch, T range, local apparent time.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-044",
+   "severity": "high",
+   "location": "5.3, Noon shadow and afternoon definitions",
+   "summary": "Afternoon and twilight positions unattributed.",
+   "decision": "fixed",
+   "reason": "Named Abu Yusuf, Muhammad ibn al-Hasan, Malik, al-Shafi'i, Ahmad; red and white twilight attributed (SeekersGuidance pages); partial: no edition locators.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-045",
+   "severity": "high",
+   "location": "5.3, Twilight as depression angle; 5.4",
+   "summary": "Twilight angles without astronomer.",
+   "decision": "fixed",
+   "reason": "Partial: labelled as modelling choices of particular tables, not matched to names.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-046",
+   "severity": "medium",
+   "location": "5.3, Noon shadow and q6",
+   "summary": "Noon shadow can be negative.",
+   "decision": "fixed",
+   "reason": "Used h0 = 90 - |lat - dec| with positive altitude and direction.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-047",
+   "severity": "medium",
+   "location": "5.4, Definition and computation; course position",
+   "summary": "Gabriel report uncited and a directive.",
+   "decision": "fixed",
+   "reason": "Cited Tirmidhi 149 with named gradings; directive replaced by a scope statement.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-048",
+   "severity": "high",
+   "location": "6.1, Longitude from a lunar eclipse; Why errors dominated",
+   "summary": "Sunset-based hours treated as comparable.",
+   "decision": "fixed",
+   "reason": "6.1 requires a common time convention, conversion by half-day arc, altitude ambiguity and parallax.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-049",
+   "severity": "medium",
+   "location": "6.2, The construction; Where it works",
+   "summary": "Approximate method quadrant and zero cases.",
+   "decision": "fixed",
+   "reason": "Added atan2, zero cases and the distant-case failure.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-050",
+   "severity": "high",
+   "location": "6.3, Following an exact method; worked example",
+   "summary": "al-Biruni's result not actually reproduced.",
+   "decision": "fixed",
+   "reason": "Partial: stated plainly, objective revised, added a computed right-triangle route labelled as modern; his values are not quoted.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-051",
+   "severity": "high",
+   "location": "6.4, Reading al-Khalili's table; practice",
+   "summary": "No table cell and count mismatch.",
+   "decision": "fixed",
+   "reason": "Partial: count given as published (2,880) with the 47 x 60 discrepancy, recomputed practice grid labelled as not al-Khalili's, objective revised.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-052",
+   "severity": "high",
+   "location": "6.4, Sacred geography and misaligned mosques; spec",
+   "summary": "'Misaligned' presumes modern bearing.",
+   "decision": "fixed",
+   "reason": "Title and wording changed to 'mosques that face other directions'; 'ayn and jiha stated; no mosque judged.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-053",
+   "severity": "medium",
+   "location": "7.1, projection properties, c2 and summary",
+   "summary": "Projection exceptions.",
+   "decision": "fixed",
+   "reason": "Added equator and pole limiting cases.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-054",
+   "severity": "medium",
+   "location": "7.2, Worked example (plate reading)",
+   "summary": "No image and wrong longest day.",
+   "decision": "fixed",
+   "reason": "Recomputed 14.20 h; example labelled as a composed description; partial: no catalogue image supplied.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-055",
+   "severity": "medium",
+   "location": "7.3, radius table and drawing",
+   "summary": "No calibration for sub-millimetre differences.",
+   "decision": "fixed",
+   "reason": "Added calibration and repeated measurement; removed unsupported engraving-accuracy claims.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-056",
+   "severity": "high",
+   "location": "7.4, Horizon, circles of altitude and other latitudes",
+   "summary": "Formulas outside their domain.",
+   "decision": "fixed",
+   "reason": "Restricted to 0 to 90 N and h >= 0, degenerate case and clipping explained.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-057",
+   "severity": "high",
+   "location": "8.1, Dividing into signs; c2",
+   "summary": "Two ring intersections ambiguous.",
+   "decision": "fixed",
+   "reason": "Selection by right ascension, all twelve radii and right ascensions given; the suggested value 53.4447 mm was not adopted: recomputation gives 53.446, so 53.45 stands.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-058",
+   "severity": "medium",
+   "location": "8.2, Finding time; precision",
+   "summary": "Resolution treated as accuracy.",
+   "decision": "fixed",
+   "reason": "Added zero reading, computed altitude sensitivity and the antipodal rising degree warning.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-059",
+   "severity": "high",
+   "location": "8.3, Shadow square; 2.4 shadow definitions",
+   "summary": "Shadow square names reversed.",
+   "decision": "fixed",
+   "reason": "Confirmed (and checked on Wikipedia's shadow square page): below 45 degrees is the reversed shadow (tangent side); text, exercise, model corrected.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-060",
+   "severity": "high",
+   "location": "8.3, Reading altitude and tower example",
+   "summary": "Safety and geometry assumptions.",
+   "decision": "fixed",
+   "reason": "Explicit no-viewing, no-optics warning; level ground assumptions; two-sighting formula; also 5.2, 9.1, 9.4.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-061",
+   "severity": "high",
+   "location": "8.4, Nastulus catalogue and worked example",
+   "summary": "Nastulus signature and placeholder.",
+   "decision": "fixed",
+   "reason": "Short signature separated from biographical name, plate latitudes and back added from the BEA entry; inventory number omitted as the collection page refused access.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-062",
+   "severity": "medium",
+   "location": "9.1, Sine quadrant precision and application",
+   "summary": "Quadrant precision conflated.",
+   "decision": "fixed",
+   "reason": "Separated Sine and arc error, grid construction and symmetries added.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-063",
+   "severity": "medium",
+   "location": "9.2, Worked example and shadow tracks",
+   "summary": "Two points do not prove a straight track.",
+   "decision": "fixed",
+   "reason": "Constant north component g tan(lat) derivation and above-horizon limit added.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-064",
+   "severity": "medium",
+   "location": "9.3, Hour-line angles, shadow tracks",
+   "summary": "Polar style foot, atan quadrant, no coordinates.",
+   "decision": "fixed",
+   "reason": "Foot defined, atan2, horizon domain, six-point coordinates computed.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-065",
+   "severity": "high",
+   "location": "9.4, Ibn al-Shatir's sundial",
+   "summary": "Small dials not described; copy versus original.",
+   "decision": "fixed",
+   "reason": "Partial: says the small dials are not checked, objective revised, original and copy distinguished; copy date left as disputed.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-066",
+   "severity": "medium",
+   "location": "9.4, Celestial globe and armillary",
+   "summary": "Ecliptic latitude circles ambiguous; armillary rings.",
+   "decision": "fixed",
+   "reason": "Terminology explained; ring list labelled simplified; partial: no diagram.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-067",
+   "severity": "medium",
+   "location": "10.1, al-Khujandi observations and value",
+   "summary": "Obliquity value variants and solstice observations.",
+   "decision": "fixed",
+   "reason": "Now 23;32,19 per MacTutor with variants noted and observation days around the solstices.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-068",
+   "severity": "medium",
+   "location": "10.1, al-Ma'mun programme",
+   "summary": "Mumtahan survival and team roles.",
+   "decision": "fixed",
+   "reason": "Partial: hedged survival and roles.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-069",
+   "severity": "medium",
+   "location": "10.2, Istanbul and scope",
+   "summary": "Scope ends in ninth/fifteenth century.",
+   "decision": "fixed",
+   "reason": "Description now names a sixteenth-century epilogue; Istanbul causation marked as interpretation.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-070",
+   "severity": "medium",
+   "location": "10.2, Samarqand; 4.4",
+   "summary": "Re-observed stars and arc radius.",
+   "decision": "fixed",
+   "reason": "Inherited positions and magnitudes noted; radius marked as reconstruction.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-071",
+   "severity": "medium",
+   "location": "10.3, Comparing obliquity",
+   "summary": "Obliquity polynomial mislabelled.",
+   "decision": "fixed",
+   "reason": "Identified as the older IAU polynomial (Explanatory Supplement), mean not true, extrapolation stated; Laskar source replaced.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-072",
+   "severity": "low",
+   "location": "10.3, scale precision",
+   "summary": "Units and resolution versus accuracy.",
+   "decision": "fixed",
+   "reason": "Both stated.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-073",
+   "severity": "medium",
+   "location": "10.4, Worked example; institutional explanations",
+   "summary": "Weighting attributed to Sayili.",
+   "decision": "fixed",
+   "reason": "Softened as this lesson's summary to be checked.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-074",
+   "severity": "medium",
+   "location": "11.1, Ibn al-Haytham's doubts; 3.4",
+   "summary": "Date and physics wording of the Shukuk.",
+   "decision": "fixed",
+   "reason": "Date hedged; objection tied to his physical premises.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-075",
+   "severity": "high",
+   "location": "11.2, The two circles; all related cards and q6",
+   "summary": "Tusi couple rotation frame.",
+   "decision": "fixed",
+   "reason": "Relative and fixed-frame rotations stated throughout.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-076",
+   "severity": "high",
+   "location": "11.3, al-'Urdi lemma",
+   "summary": "'Urdi lemma ambiguous.",
+   "decision": "fixed",
+   "reason": "Corresponding and interior angle cases stated (verified on the BEA-based search and McGill 'Urdi page); also removed a wrong location of the new deferent centre.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-077",
+   "severity": "medium",
+   "location": "11.3, Ibn al-Shatir lunar model; 12.2",
+   "summary": "Lunar extremes and 'fixed'.",
+   "decision": "fixed",
+   "reason": "68 and 52 labelled outer bounds, phase behaviour left to Roberts, 'reduced' instead of 'fixed'; partial.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-078",
+   "severity": "medium",
+   "location": "11.4, Why this matters; debate and review",
+   "summary": "Heliocentrism as first ever.",
+   "decision": "fixed",
+   "reason": "Reworded; Aristarchus noted; partial: no page citations for each row.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-079",
+   "severity": "high",
+   "location": "12.1, The quantities, threshold and q6",
+   "summary": "48-minute rule attribution and elongation.",
+   "decision": "fixed",
+   "reason": "Lag degrees distinguished from elongation; rule marked as the lesson's summary, not checked in Kennedy; partial.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-080",
+   "severity": "medium",
+   "location": "12.1, Modern criteria and legal framing",
+   "summary": "Odeh citation and legal framing.",
+   "decision": "fixed",
+   "reason": "Added title and journal volume, Yallop note number, Bukhari 1909 background without a verdict.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-081",
+   "severity": "medium",
+   "location": "12.1, Conjunction and lag",
+   "summary": "Categorical conjunction statements.",
+   "decision": "fixed",
+   "reason": "Qualified, including negative or undefined lag.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-082",
+   "severity": "medium",
+   "location": "12.2, Three kinds of statement; classification",
+   "summary": "Mathematical tools classed as hypotheses.",
+   "decision": "fixed",
+   "reason": "Added direct versus derived and tool versus hypothesis distinctions.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-083",
+   "severity": "medium",
+   "location": "12.2, close/far values and comparison",
+   "summary": "Comparisons without dates.",
+   "decision": "fixed",
+   "reason": "Present-day year labelled, date-matched comparison and 'inaccurate' allowed about numbers.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-084",
+   "severity": "high",
+   "location": "12.3, Choosing reconstruction, model plan and worked example",
+   "summary": "No real specimen or historical values.",
+   "decision": "fixed",
+   "reason": "Partial: checks now require the table's own values; obliquity irrelevance noted; no specimen supplied.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-085",
+   "severity": "medium",
+   "location": "12.4, cumulative review and unseen astrolabe/timekeeping problems",
+   "summary": "Unseen problems solved at once.",
+   "decision": "fixed",
+   "reason": "Attempt-first note and a second set with computed answers and tolerances.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-001",
+   "severity": "medium",
+   "location": "3.3 — worked example, step 6 and concluding paragraph",
+   "summary": "0.401 read as maximum error.",
+   "decision": "fixed",
+   "reason": "Restated as same-anomaly difference; same-mean-longitude maximum computed (0.78).",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-002",
+   "severity": "medium",
+   "location": "3.3 — comparison table, reading the table",
+   "summary": "Eccentricity column mixes quantities.",
+   "decision": "fixed",
+   "reason": "Added note on the eccentric-circle equivalent.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-003",
+   "severity": "medium",
+   "location": "3.4 — Three devices; retrograde motion; diagram task",
+   "summary": "Coplanar model cannot show loops.",
+   "decision": "fixed",
+   "reason": "Labelled longitude model; numerical retrograde illustration computed.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-004",
+   "severity": "medium",
+   "location": "4.2 — thirty-year cycle and counting days algorithm",
+   "summary": "No date validation.",
+   "decision": "fixed",
+   "reason": "Added validation rules with rejected and accepted examples.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-005",
+   "severity": "medium",
+   "location": "4.3 — interpolation between table entries",
+   "summary": "Interpolation versus direct answers.",
+   "decision": "fixed",
+   "reason": "Method and tolerances specified.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-006",
+   "severity": "high",
+   "location": "4.4 — The Samarqand catalogue, Accuracy; q6 model",
+   "summary": "Quarter-degree accuracy claim.",
+   "decision": "fixed",
+   "reason": "Replaced with Verbunt and van Gent widths (arXiv abstract).",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-007",
+   "severity": "medium",
+   "location": "4.4 — The Samarqand catalogue; q6; 10.2 result",
+   "summary": "Magnitudes inherited.",
+   "decision": "fixed",
+   "reason": "Stated that magnitudes come from al-Sufi.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-008",
+   "severity": "medium",
+   "location": "4.4 — Using precession; c3; q4 and worked example instructions",
+   "summary": "No modulo 360.",
+   "decision": "fixed",
+   "reason": "Added reduction, signed years and wraparound example.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-009",
+   "severity": "high",
+   "location": "5.1 — The hour angle and the time since rising; 5.2 pre2",
+   "summary": "Hour angle defined as small-circle arc.",
+   "decision": "fixed",
+   "reason": "Redefined as polar angle measured on the equator, 5.1 and 5.2 pre2.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-010",
+   "severity": "low",
+   "location": "5.1 — Worked example, steps 2–3 and winter comparison",
+   "summary": "Rounded multiplication.",
+   "decision": "fixed",
+   "reason": "Unrounded products shown.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-011",
+   "severity": "high",
+   "location": "5.2 — The approximate rule; c3 explanation; q4, q6 and review cards",
+   "summary": "Exact cases inconsistent.",
+   "decision": "fixed",
+   "reason": "Declination or latitude zero; endpoints; new classify item.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-012",
+   "severity": "medium",
+   "location": "5.2 — Time since sunrise, c2",
+   "summary": "Morning not specified; no afternoon result.",
+   "decision": "fixed",
+   "reason": "c2 specifies morning; afternoon values added in text.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-013",
+   "severity": "medium",
+   "location": "5.4 — Why tables differ, point 3; worked example",
+   "summary": "Latitude said to change declination.",
+   "decision": "fixed",
+   "reason": "Inputs separated; twilight crossing condition added.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-014",
+   "severity": "medium",
+   "location": "6.1 — Three quantities; distance claim and c1",
+   "summary": "Angular versus linear distance.",
+   "decision": "fixed",
+   "reason": "Stated with initial shorter arc.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-015",
+   "severity": "high",
+   "location": "6.3 — Restating the modern exact method; q6 and worked example",
+   "summary": "Coincident and antipodal points.",
+   "decision": "fixed",
+   "reason": "Domain checks and poles added.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-016",
+   "severity": "medium",
+   "location": "6.4 — Misaligned mosques, Bonine sentence",
+   "summary": "Bonine reduced to one influence.",
+   "decision": "fixed",
+   "reason": "Case-by-case wording with terrain and older streets; partial: no city detail.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-017",
+   "severity": "medium",
+   "location": "7.2 — Reading a plate, abjad notation and glossary exercise",
+   "summary": "Abjad prerequisites.",
+   "decision": "fixed",
+   "reason": "Separators, western variants (Wikipedia) and a composed decode added; the letter list was already present.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-018",
+   "severity": "medium",
+   "location": "7.4 — Azimuth lines and a check; task to add cardinal directions",
+   "summary": "Azimuth halves.",
+   "decision": "fixed",
+   "reason": "Branches, zenith singularity and coordinate checklist added.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-019",
+   "severity": "low",
+   "location": "8.1 — The ecliptic ring and Placing a star pointer; rete terminology",
+   "summary": "Plate versus rete wording.",
+   "decision": "fixed",
+   "reason": "Ring wording moved to the rete.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-020",
+   "severity": "medium",
+   "location": "8.2 — Setting the Sun’s place, calendar-scale note",
+   "summary": "Calendar scale drift.",
+   "decision": "fixed",
+   "reason": "Calendar system, epoch and lunar-date caveat added.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-021",
+   "severity": "medium",
+   "location": "8.2 — Time at night",
+   "summary": "Night method underspecified.",
+   "decision": "fixed",
+   "reason": "Composed computed example with east and west branches.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-022",
+   "severity": "medium",
+   "location": "8.3 — Digits and feet, conversion; worked example step 5",
+   "summary": "Digits and feet as lengths.",
+   "decision": "fixed",
+   "reason": "Restated as ratios including 6.5.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-023",
+   "severity": "low",
+   "location": "8.4 — Before you start, pre2 distractor; 7.3 obliquity dependency",
+   "summary": "Obliquity treated as fixed.",
+   "decision": "fixed",
+   "reason": "Distractor explanation corrected (7.3 already shows the dependence).",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-024",
+   "severity": "medium",
+   "location": "9.1 — The instrument, grid description",
+   "summary": "Square grid wording.",
+   "decision": "fixed",
+   "reason": "Quarter-disc lattice defined.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-025",
+   "severity": "low",
+   "location": "9.2 — Noon shadows in digits; c2",
+   "summary": "1.34 rounding.",
+   "decision": "fixed",
+   "reason": "Now 1.35.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-026",
+   "severity": "medium",
+   "location": "9.2 — The shape of the shadow path, other days",
+   "summary": "Conic conditions.",
+   "decision": "fixed",
+   "reason": "Added |lat|+|dec| cases.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-027",
+   "severity": "medium",
+   "location": "9.3 — The afternoon curve, drawing instructions",
+   "summary": "Three points do not define the curve.",
+   "decision": "fixed",
+   "reason": "Computed table every 30 degrees of longitude.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-028",
+   "severity": "medium",
+   "location": "9.4 — The celestial globe, example and mounting",
+   "summary": "Globe mounting.",
+   "decision": "fixed",
+   "reason": "Sphere and mounting separated.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-029",
+   "severity": "low",
+   "location": "10.4 — pre2, third distractor explanation",
+   "summary": "No observatory lasted so long.",
+   "decision": "fixed",
+   "reason": "Replaced with the Istanbul dates.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-030",
+   "severity": "medium",
+   "location": "10.4 — Endowment and patronage, legal explanation",
+   "summary": "Waqf lawfulness framing.",
+   "decision": "fixed",
+   "reason": "Framed as Sayili's thesis; ruler can endow; no verdict.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-031",
+   "severity": "medium",
+   "location": "10.4 — Why most were short-lived, cost and completed-task explanations",
+   "summary": "Income and completed-task claims.",
+   "decision": "fixed",
+   "reason": "Softened; hypothesis labelled unattributed.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-032",
+   "severity": "low",
+   "location": "11.1 — Before you start, pre1 and pre2; 10.1 pre1; 12.3 pre1",
+   "summary": "Wrong cross-references.",
+   "decision": "fixed",
+   "reason": "Corrected in 10.1, 11.1, 12.3.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-033",
+   "severity": "low",
+   "location": "11.2 — Straight motion from circles, speed analogy",
+   "summary": "Pendulum analogy.",
+   "decision": "fixed",
+   "reason": "Projection of circular motion; pendulum only small-angle.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-034",
+   "severity": "medium",
+   "location": "11.4 — The case for transmission, c2; Case for independent discovery",
+   "summary": "Missing documentation treated as evidence.",
+   "decision": "fixed",
+   "reason": "Three categories; c2 reclassified with a fourth item.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-035",
+   "severity": "medium",
+   "location": "12.2 — Twelve statements and c1, refraction",
+   "summary": "Refraction as modern only.",
+   "decision": "fixed",
+   "reason": "Ptolemy's recognition noted (A. T. Young, C. R. Physique); item reworded.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-036",
+   "severity": "medium",
+   "location": "12.2 — Close and far values, c2 and q6 rubric",
+   "summary": "Close and far undefined.",
+   "decision": "fixed",
+   "reason": "Metric stated.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  },
+  {
+   "id": "SSP510-R2-037",
+   "severity": "medium",
+   "location": "12.4 — final review, q6 prompt/model",
+   "summary": "Rubric versus model.",
+   "decision": "fixed",
+   "reason": "Rubric revised and model given sources.",
+   "commit": "f92dd070f84267041774302c5cdd23c3a4eca63b"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03",
+   "02-02",
+   "02-03",
+   "03-01",
+   "04-04",
+   "05-02",
+   "06-01",
+   "08-01",
+   "08-03",
+   "08-04",
+   "09-02",
+   "10-01",
+   "10-04",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

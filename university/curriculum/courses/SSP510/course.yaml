@@ -6,7 +6,7 @@ title:
   en: "Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe"
   ar: "علم الفلك وآلاته: الأزياج والميقات والقبلة والأسطرلاب"
 short:
-  en: Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.
+  en: Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate (for 30 degrees north or your own northern latitude outside the tropics and polar regions), and say at each step what is historical model and what is modern astronomy.
   ar: احسب كما حسب فلكيو بغداد والقاهرة ومراغة وسمرقند، وارسم صفيحة أسطرلاب لعرض بلدك، وبيّن في كل خطوة ما هو نموذج تاريخي وما هو فلك حديث.
 domain: science
 domains: [science, history]
@@ -18,7 +18,7 @@ concurrent: []
 description:
   en: >-
     This course teaches mathematical astronomy as it was practised from the third/ninth to the ninth/fifteenth
-    century, by doing it. You start with the sphere of the sky and its circles as al-Farghani describes them, then
+    century, with a sixteenth-century epilogue (the Istanbul observatory and Copernicus), by doing it. You start with the sphere of the sky and its circles as al-Farghani describes them, then
     use the trigonometry of SSP410 on the sphere to compute declinations, ascensions and the length of daylight.
     You work the solar model of the Almagest with al-Battani's corrected values, learn how an astronomical
     handbook is laid out and compute a position from its tables. Two modules treat the sciences that served
@@ -54,7 +54,7 @@ modules:
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Horizon, meridian, equator, ecliptic", ar: "الأفق ونصف النهار ومعدّل النهار وفلك البروج" }, objectives: ["Define the four great circles and their poles with the Arabic terms", "Define altitude, azimuth, declination and celestial longitude", "State which coordinates change with the place of the observer and which do not"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Farghani's elements", ar: "جوامع علم النجوم للفرغاني" }, objectives: ["Summarise al-Farghani's arguments that the sky is spherical and the Earth at its centre", "Draw the sphere with its circles from his description", "Label this account as the historical model and state in one sentence what modern astronomy says instead"] }
-      - { n: 3, kind: workshop, minutes: 70, title: { en: "Latitude, obliquity and the noon Sun", ar: "عرض البلد والميل الأعظم وارتفاع الشمس عند الزوال" }, objectives: ["Compute the noon altitude of the Sun from latitude and declination", "Compare the values of the obliquity given by Ptolemy, by the astronomers of al-Ma'mun and by al-Battani with the modern value", "Explain why a better value of the obliquity mattered for every later table"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Latitude, obliquity and the noon Sun", ar: "عرض البلد والميل الأعظم وارتفاع الشمس عند الزوال" }, objectives: ["Compute the noon altitude of the Sun from latitude and declination", "Compare the values of the obliquity given by Ptolemy, by the astronomers of al-Ma'mun and by al-Battani with the modern value", "Explain why a better value of the obliquity mattered for the solar tables built after it"] }
       - { n: 4, kind: lesson, minutes: 70, title: { en: "Astronomy and astrology in the sources", ar: "علم الهيئة وأحكام النجوم في المصادر" }, objectives: ["Distinguish the science of the configuration of the heavens from the judgments of the stars as the classical authors do", "Report the criticism of astrology by named scholars and its defence by others", "State that this course teaches the mathematics and practises no astrology"] }
   - n: 2
     title: { en: "Trigonometry on the sphere", ar: "حساب المثلثات الكروية" }
@@ -103,16 +103,16 @@ modules:
       - { n: 4, kind: seminar, minutes: 70, title: { en: "What the astronomer computed and what he left to the jurist", ar: "ما حسبه الفلكي وما تركه للفقيه" }, objectives: ["Separate the legal definition of a prayer time from its astronomical computation", "Explain why tables differ when definitions or parameters differ", "State why this course issues no prayer times and no ruling"] }
   - n: 6
     title: { en: "The qibla as a problem of the sphere", ar: "القبلة مسألةً في الهندسة الكروية" }
-    summary: { en: "Finding the direction of Makka from a city needs the latitudes of both and their difference of longitude. You apply an approximate method attributed to al-Battani and an exact method, follow al-Biruni as he determines the qibla of Ghazna in several ways, use the table of al-Khalili, and learn how longitude differences were found from lunar eclipses. You also learn from King's studies why many early mosques face directions that no computation gives." }
+    summary: { en: "Finding the direction of Makka from a city needs the latitudes of both and their difference of longitude. You apply an approximate method attributed to al-Battani and an exact method, follow al-Biruni as he determines the qibla of Ghazna in several ways, use the table of al-Khalili, and learn how longitude differences were found from lunar eclipses. You also learn from King's studies why many early mosques face directions that differ from a computed bearing." }
     outcomes: [SSP510.O1, SSP510.O5, SSP510.O7]
     practice_minutes: 80
     practice: { en: "Compute the qibla of three cities by the approximate and the exact method using coordinates from a historical table; repeat with modern coordinates, labelled as modern, and explain the differences; derive a longitude difference from the local times of one eclipse." }
-    primary_source: { en: "Al-Biruni's determination of the qibla of Ghazna in the Tahdid nihayat al-amakin, in Jamil Ali's translation with the Arabic terms: the learner follows one of his methods step by step and reproduces the result from his coordinates." }
+    primary_source: { en: "Al-Biruni's determination of the qibla of Ghazna in the Tahdid nihayat al-amakin, in Jamil Ali's translation with the Arabic terms (a library book): the learner follows one of his methods step by step and reproduces the result from his coordinates. The lesson itself works illustrative coordinates and does not quote his." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Coordinates of cities and the shape of the problem", ar: "إحداثيات البلدان وصورة المسألة" }, objectives: ["State the three quantities the problem needs", "Explain how a difference of longitude was found from a lunar eclipse observed in two cities", "Explain why errors in longitude were the main source of error in the qibla"] }
       - { n: 2, kind: workshop, minutes: 70, title: { en: "An approximate method", ar: "طريقة تقريبية" }, objectives: ["Carry out the approximate construction attributed to al-Battani", "Compute the qibla of one city by it", "State for which places the approximation is good and for which it fails"] }
-      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Biruni at Ghazna: an exact method", ar: "البيروني في غزنة: طريقة دقيقة" }, objectives: ["Follow one of al-Biruni's exact methods step by step", "Reproduce his result from the coordinates he uses", "Restate the method as a modern formula, labelled as modern"] }
-      - { n: 4, kind: lab, minutes: 70, title: { en: "Al-Khalili's table, sacred geography and misaligned mosques", ar: "جدول الخليلي والجغرافيا الشرعية ومساجد منحرفة" }, objectives: ["Read a qibla value from al-Khalili's table for a given latitude and longitude difference", "Describe the schemes that divided the world into sectors around the Ka'ba", "Summarise King's explanation of why early mosques often follow other directions"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Biruni at Ghazna: an exact method", ar: "البيروني في غزنة: طريقة دقيقة" }, objectives: ["Follow one of al-Biruni's exact methods step by step", "Work a result from stated illustrative coordinates and say what is needed to compare it with his", "Restate the method as a modern formula, labelled as modern"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Al-Khalili's table, sacred geography and mosques that face other directions", ar: "جدول الخليلي والجغرافيا الشرعية ومساجد منحرفة" }, objectives: ["Explain how a qibla value is read from al-Khalili's table and recompute one", "Describe the schemes that divided the world into sectors around the Ka'ba", "Summarise King's explanation of why early mosques often follow other directions"] }
   - n: 7
     title: { en: "The astrolabe I: projection and plate", ar: "الأسطرلاب: الإسقاط والصفيحة" }
     summary: { en: "The astrolabe is a flat model of the sphere made by projecting it from the south pole onto the plane of the equator. You learn the two properties of this projection that make the instrument possible, the names of its parts, and the computation of every circle on the plate: the equator and tropics, then the horizon, the circles of altitude and the lines of azimuth for a chosen latitude. You draw a plate with compass and ruler." }
@@ -146,7 +146,7 @@ modules:
       - { n: 1, kind: workshop, minutes: 70, title: { en: "The sine quadrant", ar: "الربع المجيّب" }, objectives: ["Describe the grid, the arc and the thread of the sine quadrant", "Find the sine of an arc and the arc of a sine with the thread", "Solve for the declination of the Sun from its longitude on the quadrant"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The theory of the sundial", ar: "نظرية المزولة" }, objectives: ["Explain why the tip of a gnomon's shadow traces a straight line at the equinox and a curve at other dates", "Compute the noon shadow at the solstices and equinox for a latitude", "Describe Thabit ibn Qurra's treatise on sundials"] }
       - { n: 3, kind: lab, minutes: 70, title: { en: "Drawing a horizontal sundial for your latitude", ar: "رسم مزولة أفقية لعرض بلدك" }, objectives: ["Compute the hour-line angles for equal hours at your latitude", "Plot the shadow track for the two solstices and the equinox", "Mark the afternoon prayer curve by the shadow rule, as historical sundials do"] }
-      - { n: 4, kind: lab, minutes: 70, title: { en: "Ibn al-Shatir's sundial, the globe and the armillary sphere", ar: "مزولة ابن الشاطر والكرة السماوية وذات الحلق" }, objectives: ["Describe the three dials of Ibn al-Shatir's sundial and what each shows", "Identify the circles and star markings of a celestial globe", "Name the rings of an armillary sphere and what each represents"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Ibn al-Shatir's sundial, the globe and the armillary sphere", ar: "مزولة ابن الشاطر والكرة السماوية وذات الحلق" }, objectives: ["Describe Ibn al-Shatir's sundial and its main dial, and say what must still be read about the two smaller dials", "Identify the circles and star markings of a celestial globe", "Name the rings of an armillary sphere and what each represents"] }
   - n: 10
     title: { en: "Observatories and observation", ar: "المراصد والرصد" }
     summary: { en: "Tables rest on observations and observations on instruments and institutions. You study the programme of al-Ma'mun's astronomers, al-Khujandi's great arc at Rayy, the observatories of Maragha, Samarqand and Istanbul, and Sayili's account of the observatory as an institution. You compute how the size of an instrument limits its precision and read a description of the Maragha instruments by the man who built them." }
@@ -184,10 +184,10 @@ modules:
 readings:
   - { id: r1, kind: primary, access: library, cite: "Ptolemy, Almagest. English: Ptolemy's Almagest, trans. G. J. Toomer (London: Duckworth, 1984).", note: { en: "The work the Arabic astronomers translated, used and criticised. Book III is read in module 3." } }
   - { id: r2, kind: primary, access: onsite, cite: "al-Farghani (d. after 247/861), Jawami' 'ilm al-nujum wa-usul al-harakat al-samawiyya.", note: { en: "An elementary account of the sphere and the motions, read in module 1." } }
-  - { id: r3, kind: primary, access: library, cite: "al-Farghani (d. after 247/861), treatise on the construction of the astrolabe. Edition and English: Al-Farghani on the Astrolabe, ed. and trans. Richard Lorch (Franz Steiner, 2005).", note: { en: "The earliest surviving treatise on the mathematical construction of the astrolabe. Used in module 7." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Farghani (d. after 247/861), treatise on the construction of the astrolabe. Edition and English: Al-Farghani on the Astrolabe, ed. and trans. Richard Lorch (Franz Steiner, 2005).", note: { en: "One of the earliest surviving treatises on the mathematical construction of the astrolabe; the British Library catalogue calls it the earliest known Arabic one. Used in module 7." } }
   - { id: r4, kind: primary, access: public-domain, cite: "al-Battani (d. 317/929), al-Zij al-Sabi'. Arabic with Latin translation: Al-Battani sive Albatenii Opus astronomicum, ed. C. A. Nallino, 3 vols (Milan, 1899 to 1907).", note: { en: "The handbook whose solar parameters are compared with Ptolemy's in module 3." } }
   - { id: r5, kind: primary, access: library, cite: "al-Biruni (d. c. 440/1048), Tahdid nihayat al-amakin li-tashih masafat al-masakin. English: The Determination of the Coordinates of Positions for the Correction of Distances between Cities, trans. Jamil Ali (American University of Beirut, 1967).", note: { en: "The qibla of Ghazna is worked from this book in module 6." } }
-  - { id: r6, kind: primary, access: library, cite: "al-Biruni (d. c. 440/1048), Kitab al-tafhim li-awa'il sina'at al-tanjim. Arabic facsimile and English: The Book of Instruction in the Elements of the Art of Astrology, trans. R. Ramsay Wright (London: Luzac, 1934).", note: { en: "A primer in question and answer on geometry, arithmetic, astronomy and the astrolabe. A source of definitions for modules 1 and 7." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Biruni (d. c. 440/1048), Kitab al-tafhim li-awa'il sina'at al-tanjim. Arabic facsimile and English: The Book of Instruction in the Elements of the Art of Astrology, trans. R. Ramsay Wright (London: Luzac, 1934).", note: { en: "A primer in question and answer on geometry, arithmetic, astronomy and the astrolabe. A source of definitions for modules 1 and 7. David King notes that the facing English was originally made from a manuscript of the Persian version, so check Arabic terms in the Arabic text." } }
   - { id: r7, kind: primary, access: library, cite: "Nasir al-Din al-Tusi (d. 672/1274), al-Tadhkira fi 'ilm al-hay'a. Edition and English: Nasir al-Din al-Tusi's Memoir on Astronomy, ed. and trans. F. J. Ragep, 2 vols (Springer, 1993).", note: { en: "The source of the couple of two circles, read in module 11." } }
   - { id: r8, kind: primary, access: library, cite: "Ibn al-Haytham (d. c. 430/1040), al-Shukuk 'ala Batlamyus, ed. A. I. Sabra and N. Shehaby (Cairo, 1971).", note: { en: "The criticism of Ptolemy's models, read in extract in module 11." } }
   - { id: r9, kind: primary, access: onsite, cite: "'Abd al-Rahman al-Sufi (d. 376/986), Kitab suwar al-kawakib al-thabita.", note: { en: "The illustrated revision of the star catalogue, described in module 4." } }
@@ -210,10 +210,10 @@ terms:
   - { term: "muwaqqit", ar: "الموقِّت", gloss: { en: "The timekeeper employed by a mosque or school." } }
   - { term: "zij", ar: "الزيج", gloss: { en: "An astronomical handbook of tables with instructions for their use." } }
   - { term: "mu'addil al-nahar", ar: "معدّل النهار", gloss: { en: "The celestial equator, the great circle midway between the poles of the sky." } }
-  - { term: "falak al-buruj", ar: "فلك البروج", gloss: { en: "The ecliptic, the Sun's yearly path through the zodiac." } }
+  - { term: "falak al-buruj", ar: "فلك البروج", gloss: { en: "The ecliptic, the Sun's yearly path through the zodiac; mintaqat al-buruj names the great circle or belt, and falak can also mean the sphere that carries it." } }
   - { term: "al-mayl al-a'zam", ar: "الميل الأعظم", gloss: { en: "The obliquity of the ecliptic, its greatest distance from the equator." } }
   - { term: "mayl", ar: "الميل", gloss: { en: "Declination: angular distance north or south of the celestial equator." } }
-  - { term: "matali'", ar: "المطالع", gloss: { en: "Ascensions: the arc of the equator that rises with a given arc of the ecliptic." } }
+  - { term: "matali'", ar: "المطالع", gloss: { en: "Ascensions: the arc of the equator that rises with a given arc of the ecliptic, in the right sphere (right ascensions) or at a given latitude (oblique ascensions)." } }
   - { term: "irtifa'", ar: "الارتفاع", gloss: { en: "Altitude: angular height above the horizon." } }
   - { term: "samt", ar: "السمت", gloss: { en: "Azimuth: direction along the horizon; the source of the English word." } }
   - { term: "samt al-ra's", ar: "سمت الرأس", gloss: { en: "The zenith, the point directly overhead." } }
@@ -243,7 +243,7 @@ assessment:
   authentic:
     title: { en: "A reconstructed instrument or table, with a laboratory report" }
     minutes: 300
-    brief: { en: "Choose one of two tasks. Either construct an astrolabe plate and rete for your own latitude by stereographic projection, with every radius and centre computed and tabulated, and use it to solve four problems of time, altitude and rising sign. Or compute, by a documented historical method named with its source, a table for one latitude of the Sun's noon altitude, the length of daylight and the afternoon altitude for the start of each zodiacal sign, and the qibla of your city by an approximate and an exact method. In either case write a laboratory report of 1,000 to 1,400 words: source and method, parameters adopted and why, results, a check of each result against a modern calculation labelled as modern, the size and causes of the differences, and the limits of your reconstruction. State plainly that the table is a historical exercise and not a schedule of prayer times or a ruling. Another reader must be able to repeat the work from your report." }
+    brief: { en: "Choose one of two tasks. Either construct an astrolabe plate and rete for your own latitude by stereographic projection, with every radius and centre computed and tabulated, and use it to solve four problems of time, altitude and rising sign. Or compute, by a documented historical method named with its source, a table for one latitude of the Sun's noon altitude, the length of daylight and the afternoon altitude for the start of each zodiacal sign, and the qibla of your city by an approximate and an exact method. The astrolabe task is taught for northern latitudes between the tropic and the polar circle; learners elsewhere use 30 degrees north. In either case write a laboratory report of 1,000 to 1,400 words: source and method, parameters adopted and why, results, a check of each result against a modern calculation labelled as modern, the size and causes of the differences, and the limits of your reconstruction. State plainly that the table is a historical exercise and not a schedule of prayer times or a ruling. Another reader must be able to repeat the work from your report." }
     rubric:
       - { criterion: "Method and sources", levels: ["No historical method or source is named", "A method is named but not followed consistently", "A documented method is followed and its source named", "As before, with the parameters adopted justified from the sources"] }
       - { criterion: "Accuracy of computation or construction", levels: ["Many results are wrong or unchecked", "Most results are right; some steps are missing", "All results are correct to the stated precision", "All results are correct and the precision claimed is justified"] }
@@ -251,7 +251,7 @@ assessment:
       - { criterion: "Reproducibility and limits", levels: ["The work cannot be repeated from the report", "Steps are recorded in part", "Steps, data and parameters allow the work to be repeated", "As before, with the limits of the reconstruction stated and no claim beyond them"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of terms, authors, instruments and dates; six computations to be done by a named historical method with a labelled modern check, including one on the astrolabe plate; and one extended answer weighing the arguments on Copernicus and the Maragha models. It is not timed and can be retaken after review with different data." }
+    description: { en: "A cumulative assessment in three parts: recall of terms, authors, instruments and dates; six computations to be done by a named historical method with a labelled modern check, including one on the astrolabe plate; and one extended answer weighing the arguments on Copernicus and the Maragha models. Describing an instrument from its record (outcome O4) is assessed among the recall items and by the module 8 practice, and the reconstruction report (O8) is the authentic task above. It is not timed and can be retaken after review with different data." }
     blueprint:
       - { outcome: SSP510.O1, weight: 25, demand: apply }
       - { outcome: SSP510.O2, weight: 15, demand: apply }
@@ -271,7 +271,13 @@ scope_notes:
     reported from the schools as FIQ101 sets them out and are not ranked. Astrology is described as part of the
     historical record and is not taught or practised. The debate over Copernicus is reported with each position
     attributed and is not settled here.
+    Of the 80 hours, the 80 minutes of practice in each module are additional to the four lessons of that module, as are the reconstruction (300 minutes) and the final assessment (180 minutes). The passages headed Read the source are summaries composed for the course, not translations or quotations, and many references name a work without a page: a learner with no library can work the computations from the lessons, but cannot check a historical attribution or table entry without the cited works. Several exercises are hybrids that use modern values in a historical form and are labelled so. The astrolabe and sundial constructions assume a northern latitude.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/SSP510/review-log.json"
