@@ -35,16 +35,16 @@ why:
     This is the fourth and final course of the Education and computational humanities track and carries its
     culminating work. It gathers the design of DSP410, the data methods of DSP510 and the measurement of DSP511
     into one released resource. The track's aim, a maker of open, tested learning resources and datasets, is
-    shown here, and its boundary is kept: data and method are published and no unmeasured benefit is claimed.
+    shown here, and its boundary is kept: method and safe-to-share data are published and no unmeasured benefit is claimed.
 outcomes:
   - { id: DSP512.O1, level: understand, text: { en: "Explain the definitions of open source and of open educational resources, the main families of licence, and the standards for learning content, with what each permits or requires." } }
   - { id: DSP512.O2, level: apply, text: { en: "Make a rights inventory for a project, choosing compatible licences for code, content, fonts and data and recording them with standard identifiers." } }
   - { id: DSP512.O3, level: apply, text: { en: "Set Arabic and bilingual text correctly on the web (encoding, direction, language and fonts), with sacred text taken by reference from a verified source and checked for integrity." } }
   - { id: DSP512.O4, level: apply, text: { en: "Build a small project that another person can rebuild from a fresh copy, with version control, pinned dependencies, automatic checks, documentation, a versioned release and a citation file." } }
-  - { id: DSP512.O5, level: analyze, text: { en: "Analyse a resource against the Web Content Accessibility Guidelines 2.2 at level AA by automated and manual testing, recording each failure with its success criterion." } }
+  - { id: DSP512.O5, level: analyze, text: { en: "Analyse a resource against the level A and AA success criteria of the Web Content Accessibility Guidelines 2.2 by automated and manual testing within a stated scope, recording each failure with its success criterion." } }
   - { id: DSP512.O6, level: analyze, text: { en: "Analyse the usability of a resource by heuristic inspection and under constraints of bandwidth, device and offline use." } }
   - { id: DSP512.O7, level: evaluate, text: { en: "Evaluate a claim made for a piece of educational software (openness, accessibility, reproducibility or learning benefit) against the evidence offered for it." } }
-  - { id: DSP512.O8, level: create, text: { en: "Produce an accessible, reproducible educational resource with its evaluation report, publishing data and method and claiming no learning benefit that has not been measured." } }
+  - { id: DSP512.O8, level: create, text: { en: "Produce an accessible, reproducible educational resource with its evaluation report, publishing its method and the evaluation data that are safe to share, and claiming no learning benefit that has not been measured." } }
 modules:
   - n: 1
     title: { en: "Software as a teaching instrument: promises and evidence", ar: "البرمجيات أداةً للتعليم: الوعود والأدلة" }
@@ -71,12 +71,12 @@ modules:
       - { n: 4, kind: workshop, minutes: 65, title: { en: "Open in name only", ar: "انفتاح بالاسم فقط" }, objectives: ["Find the actual licence or terms of a resource that calls itself open", "Test the terms against a stated definition", "Report which permissions are missing from the terms"] }
   - n: 3
     title: { en: "Licences and rights", ar: "التراخيص والحقوق" }
-    summary: { en: "Copyright arises automatically, so without a licence nobody may reuse your work. You learn the families of software licence, permissive (MIT, Apache 2.0) and copyleft (the GNU General Public License and its relatives), the Creative Commons licences for content, the SIL Open Font License for fonts, and the special case of data. You learn which licences can be combined, how to record them with SPDX identifiers, and how to make a rights inventory. Sacred text has its own terms: the Tanzil text may be copied verbatim with attribution and may not be changed. This is orientation and not legal advice." }
+    summary: { en: "Copyright arises automatically, so an unlicensed protected work allows reuse only where the law itself does (public domain, unprotected facts, statutory exceptions); this course reuses only material whose licence or terms permit it. You learn the families of software licence, permissive (MIT, Apache 2.0) and copyleft (the GNU General Public License and its relatives), the Creative Commons licences for content, the SIL Open Font License for fonts, and the special case of data. You learn which licences combine, how to record them with SPDX identifiers, and how to make a rights inventory. Sacred text has its own terms: the Tanzil text may be copied verbatim with attribution and may not be changed. This is orientation and not legal advice." }
     outcomes: [DSP512.O2, DSP512.O1]
     practice_minutes: 75
     practice: { en: "Make a rights inventory for a sample project with code, text, two images, a font and a data file, giving the SPDX identifier and attribution for each; decide for four pairs of licences whether material under one can be included in a work under the other; write the attribution notice for the Tanzil text as its terms require." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 65, title: { en: "Copyright and the licence as permission", ar: "حق المؤلف والترخيص بوصفه إذنًا" }, objectives: ["Explain why a work without a licence may not be reused", "Distinguish the public domain, an open licence and all rights reserved", "State what attribution requires in practice"] }
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Copyright and the licence as permission", ar: "حق المؤلف والترخيص بوصفه إذنًا" }, objectives: ["Explain why a licence is the usual basis for reusing protected work, and what the law allows without one", "Distinguish the public domain, an open licence and all rights reserved", "State what attribution requires in practice"] }
       - { n: 2, kind: lesson, minutes: 65, title: { en: "Software licences: permissive and copyleft", ar: "تراخيص البرمجيات: المتساهلة وتراخيص الحقوق المتروكة" }, objectives: ["Distinguish permissive from copyleft licences with an example of each", "State what the Apache licence adds about patents", "Explain what copyleft requires of someone who distributes a modified version"] }
       - { n: 3, kind: lesson, minutes: 65, title: { en: "Content, fonts and data", ar: "المحتوى والخطوط والبيانات" }, objectives: ["Name the elements of the Creative Commons licences and say which combinations are open", "State what the SIL Open Font License permits", "Explain why facts and databases are treated differently from creative text", "State the terms under which the Tanzil text may be used"] }
       - { n: 4, kind: workshop, minutes: 65, title: { en: "The rights inventory", ar: "جرد الحقوق" }, objectives: ["List every third-party item in a project with its source and licence", "Record each licence with its SPDX identifier", "Check that the licences can be combined under the project's own licence"] }
@@ -180,7 +180,7 @@ modules:
       - { n: 1, kind: project, minutes: 65, title: { en: "Usability and constraint tests", ar: "اختبارات سهولة الاستعمال والقيود" }, objectives: ["Inspect the release candidate against the ten heuristics", "Test it on a throttled connection, a small screen and offline", "Record findings of any think-aloud session anonymously and under the stated rules"] }
       - { n: 2, kind: project, minutes: 65, title: { en: "Measuring what can be measured", ar: "قياس ما يمكن قياسه" }, objectives: ["Keep a dated record of your own retrieval of the content and state how little one participant shows", "Report any figures with the number of participants and their limits", "State the pre-specified study that a wider evaluation would need"] }
       - { n: 3, kind: workshop, minutes: 65, title: { en: "The evaluation report and statement of claims", ar: "تقرير التقويم وبيان الدعاوى" }, objectives: ["Report each evaluation with its method, result and data", "Separate what was measured from what was not", "Write a statement of claims that asserts no unmeasured benefit"] }
-      - { n: 4, kind: review, minutes: 65, title: { en: "Release, archive and review of the track", ar: "الإصدار والأرشفة ومراجعة المسار" }, objectives: ["Publish the release with its licence, citation file and evaluation data", "Deposit the release in an archive and record its identifier", "Recall the principles of design, data, assessment and open software from the four courses"] }
+      - { n: 4, kind: review, minutes: 65, title: { en: "Release, archive and review of the track", ar: "الإصدار والأرشفة ومراجعة المسار" }, objectives: ["Publish the release with its licence, citation file and the evaluation data that are safe to share", "Deposit the release in an archive and record its identifier", "Recall the principles of design, data, assessment and open software from the four courses"] }
 readings:
   - { id: r1, kind: primary, access: open, cite: "Open Source Initiative, The Open Source Definition; with Free Software Foundation, 'What is Free Software?' (the four freedoms).", note: { en: "The two definitions read in module 2 and applied throughout." } }
   - { id: r2, kind: primary, access: open, cite: "World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation (2023).", note: { en: "The standard against which every resource in the course is audited." } }
@@ -220,7 +220,7 @@ terms:
   - { term: "rights inventory", gloss: { en: "A list of every item in a project with its source and licence." } }
   - { term: "SPDX identifier", gloss: { en: "A short standard name for a licence, such as MIT or CC-BY-4.0." } }
   - { term: "licence compatibility", gloss: { en: "Whether material under one licence may be combined with material under another." } }
-  - { term: "Unicode", gloss: { en: "The standard that assigns a number to every character of every script." } }
+  - { term: "Unicode", gloss: { en: "The standard that assigns numbers (code points) to the characters it encodes, covering Arabic and most of the world's scripts; some written forms are sequences of several code points." } }
   - { term: "bidirectional text", gloss: { en: "Text that mixes right-to-left and left-to-right scripts." } }
   - { term: "logical property", gloss: { en: "A style rule stated by start and end instead of left and right." } }
   - { term: "integrity check", gloss: { en: "A test that a stored file is byte for byte unchanged." } }
@@ -228,7 +228,7 @@ terms:
   - { term: "conformance level", gloss: { en: "One of the three levels, A, AA and AAA, at which criteria are set." } }
   - { term: "semantic HTML", gloss: { en: "Markup that states what each part of a page is, not how it looks." } }
   - { term: "WAI-ARIA", gloss: { en: "A set of attributes that describe custom controls to assistive technology." } }
-  - { term: "screen reader", gloss: { en: "Software that reads a screen aloud for people who cannot see it." } }
+  - { term: "screen reader", gloss: { en: "Assistive software that presents what an application exposes in its accessibility tree as speech or braille, for people who cannot see the screen or have difficulty reading it." } }
   - { term: "text alternative", gloss: { en: "Words that convey the purpose of an image to someone who cannot see it." } }
   - { term: "heuristic evaluation", gloss: { en: "Inspection of an interface against a list of usability principles." } }
   - { term: "think-aloud test", gloss: { en: "Watching a person use a product while they say what they are thinking." } }
@@ -236,7 +236,7 @@ terms:
   - { term: "progressive enhancement", gloss: { en: "Building a page that works in its simplest form and improves where it can." } }
   - { term: "localisation", gloss: { en: "Adapting a product to a language and region, beyond translating its words." } }
   - { term: "version control", gloss: { en: "A system that records every change to a set of files." } }
-  - { term: "lock file", gloss: { en: "A file that fixes the exact version of every dependency." } }
+  - { term: "lock file", gloss: { en: "A file that records the exact resolved versions of a project's dependencies in one packaging ecosystem; the language version, operating system and tools are recorded separately." } }
   - { term: "continuous integration", gloss: { en: "Automatic building and checking of a project on every change." } }
   - { term: "reproducible build", gloss: { en: "A build that another person can repeat from the source to the same result." } }
   - { term: "semantic versioning", gloss: { en: "A numbering of releases that signals breaking changes, additions and fixes." } }
@@ -249,12 +249,12 @@ assessment:
   authentic:
     title: { en: "An accessible, reproducible educational resource with its evaluation" }
     minutes: 600
-    brief: { en: "Build and release a small open educational resource giving one to two hours of self-study on a topic from this programme, preferably the unit you designed in DSP410 with the test you made in DSP511, and drawing on data prepared in DSP510 where it fits. It may be a set of web pages, a notebook or a deck of review cards with its source data. It must be open: code, content, fonts and data under stated, compatible licences, with a rights inventory. It must be accessible: level AA of the Web Content Accessibility Guidelines 2.2, correct Arabic and bilingual text, and any sacred text taken by reference from a verified source with an integrity check. It must be reproducible: a public history of changes, pinned dependencies, a one-command build, automatic checks, a read-me file, a changelog, a version number and a citation file, deposited in a public archive with a persistent identifier or, if you cannot deposit, supplied as a complete archive file with its checksum. With it submit an evaluation report of 2,500 to 3,000 words: the accessibility audit by tool, keyboard and screen reader; a rebuild in a second environment; a heuristic usability inspection with page weight and offline tests; a check of the content against its cited sources; the pre-specified plan for measuring learning and any measurement actually made, with its figures and limits; and a statement of claims that separates what was measured from what was not. Publish all evaluation data. Claim no learning benefit that you have not measured." }
+    brief: { en: "Build and release a small open educational resource giving one to two hours of self-study on a topic from this programme, preferably the unit you designed in DSP410 with the test you made in DSP511, and drawing on data prepared in DSP510 where it fits. It may be a set of web pages, a notebook or a deck of review cards with its source data. It must be open: code, content, fonts and data under stated, compatible licences, with a rights inventory. It must be accessible: audited against every level A and AA success criterion of the Web Content Accessibility Guidelines 2.2 for the pages and states in a stated scope (a notebook or a deck is audited for its web or exported form, and the scope says so), correct Arabic and bilingual text, and any sacred text taken by reference from a verified source with an integrity check. It must be reproducible: a public history of changes, pinned dependencies, a one-command build, automatic checks, a read-me file, a changelog, a version number and a citation file, deposited in a public archive with a persistent identifier or, if you cannot deposit, supplied as a complete archive file with its checksum. With it submit an evaluation report of 2,500 to 3,000 words: the accessibility audit by tool, keyboard and screen reader; a rebuild in a second environment; a heuristic usability inspection with page weight and offline tests; a check of the content against its cited sources; the pre-specified plan for measuring learning and any measurement actually made, with its figures and limits; and a statement of claims that separates what was measured from what was not. Publish the evaluation data that are safe to share: aggregate figures, synthetic examples and your method. Withhold any row, timestamp, free-text note or consent record that could identify a volunteer, and say what was withheld and why; a volunteer who withdraws before a stated cut-off date is removed from the data. Claim no learning benefit that you have not measured. Time: the 600 minutes of this task are in addition to the 65-minute lessons of modules 11 and 12, which guide each stage; they cover the building, testing and writing that go beyond the tasks set in those lessons." }
     rubric:
       - { criterion: "Openness and rights", levels: ["Licences are missing or sources are used without permission", "A licence is stated; the rights inventory is incomplete", "Compatible licences for code, content, fonts and data with a complete rights inventory", "As before, with standard identifiers throughout and sacred text used strictly within its terms"] }
-      - { criterion: "Accessibility and bilingual text", levels: ["Fails basic criteria; Arabic is broken or sacred text is retyped", "Passes an automated check only; direction or language tagging is faulty", "Meets level AA by automated and manual testing, with correct bilingual text and sacred text by reference", "As before, with a published audit table, screen reader results for Arabic passages and an integrity check in the build"] }
+      - { criterion: "Accessibility and bilingual text", levels: ["Fails basic criteria; Arabic is broken or sacred text is retyped", "Passes an automated check only; direction or language tagging is faulty", "No unresolved failure of a level A or AA criterion in the audited scope, by automated and manual testing, reported as a partial audit unless every page and state is covered, with correct bilingual text and sacred text by reference", "As before, with a published audit table, screen reader results for Arabic passages and an integrity check in the build"] }
       - { criterion: "Reproducibility and release", levels: ["Cannot be rebuilt by another person", "Rebuilds with undocumented steps; no versioned release", "Rebuilds from a fresh copy by documented steps, with tests, read-me, changelog, version and citation file", "As before, with a successful rebuild recorded in a second environment and the release archived"] }
-      - { criterion: "Evaluation", levels: ["No evaluation is reported", "Evaluation is anecdotal or has no data", "Accessibility, rebuild and usability evaluations are reported with method, results and data, and a pre-specified plan for measuring learning", "As before, with failures reported as fully as successes and every data file published"] }
+      - { criterion: "Evaluation", levels: ["No evaluation is reported", "Evaluation is anecdotal or has no data", "Accessibility, rebuild and usability evaluations are reported with method, results and data, and a pre-specified plan for measuring learning", "As before, with failures reported as fully as successes and every data file that is safe to share published, with withheld items listed and the reason given"] }
       - { criterion: "Honesty of claims and fitness for the learner", levels: ["A learning benefit is claimed without measurement", "No false claim, but measured and unmeasured are not distinguished", "A statement of claims separates what was measured from what was not; the resource serves its stated outcomes", "As before, with limits, maintenance and the next study stated, and content checked against cited sources"] }
   final:
     minutes: 180
@@ -271,7 +271,7 @@ assessment:
 labs: [teaching-studio, review-studio, arabic-script, evidence-inspector]
 scope_notes:
   en: >-
-    This course publishes its data and method and claims no learning benefit it has not measured: a resource
+    This course publishes its method and the data that are safe to share, and claims no learning benefit it has not measured: a resource
     built here is described by what was tested, and a benefit to learners is asserted only where a measurement
     supports it. The course is not a programming course and does not train professional developers,
     accessibility auditors or lawyers; what it says about licences is orientation and not legal advice. It
@@ -281,6 +281,11 @@ scope_notes:
     retyped. The resemblance between the tradition's care for books and modern openness is noted as a
     resemblance and is not presented as a legal equivalence.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/DSP512/review-log.json"

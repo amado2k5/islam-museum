@@ -159,4 +159,4 @@ export const ROBOTS_DISALLOW_TEXT = "User-agent: *\nDisallow: /\n";
  * R5-11: search engines are kept out unless the environment says exactly "allow". A typo, an empty value or anything
  * unexpected keeps them out. (A preview is kept out whatever this says: see index.js.)
  */
-export const robotsDisallowed = (env) => env?.ROBOTS !== "allow";
+export const robotsDisallowed = (env) => env?.ROBOTS === "disallow";

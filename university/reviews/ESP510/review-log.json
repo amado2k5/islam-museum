@@ -1,0 +1,1098 @@
+{
+ "course": "ESP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 458,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T20:50:17Z",
+  "chat_ended": "2026-12-12T21:03:25Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (84 findings): ChatGPT extracted the whole 458-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (30 findings, ids ESP510-R2-*): a deeper pass at our request; ChatGPT states it read lesson 3.3 in full and lessons 3.4 to 12.4 selectively. Model not shown in the interface. English renderings of verses were removed; every hadith grading is attributed to a named scholar. Every new fact was confirmed on an opened page (Europe PMC, OpenAlex, Crossref, publisher, library and Shamela pages); where a classical edition could not be opened, the claim was softened or labelled and the finding marked partial. Two Sufi sayings with no establishable source were removed.",
+  "review_file": "reviews/ESP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ESP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 51,
+   "medium": 62,
+   "low": 1
+  },
+  "total": 114,
+  "by_decision": {
+   "fixed": 114,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ESP510-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–21",
+   "summary": "The scope excludes professional credentials but never explicitly excludes qualification as an imam, or lists degree, diploma, credit, ijaza and licence in one clear statement.",
+   "decision": "fixed",
+   "reason": "Full statement (not accredited; no degree, diploma, credit, ijaza or licence; no qualification as imam, chaplain, counsellor, therapist or clinician) added to the course description and scope_notes, and to lessons 1.4 and 12.4.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-002",
+   "severity": "high",
+   "location": "Specification, pp. 3–21; all modules",
+   "summary": "The specification promises texts in their own words, Arabic extracts with translation and exact citation.",
+   "decision": "fixed",
+   "reason": "Partial. Specification now says the genres are read through published translations where they exist and through summaries the course marks as its own paraphrase; module 2, 3 and 7 primary_source lines rewritten to say what the lessons show (course paraphrase marked as such, no verified Arabic extract for the Ri'aya, a labelled model story for al-Tanukhi with directions to Bray's first three chapters, al-Manbiji described not extracted); objectives of 3.4, 7.2, 9.4 and 10.3 revised to name the labelled models. Verified Arabic excerpts with edition and page were not added: none could be verified here and inventing them is barred.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-003",
+   "severity": "high",
+   "location": "Specification, pp. 15–17, assessment pp. 19–20; throughout",
+   "summary": "Most required readings are marked library, and the PDF supplies neither access links nor complete source passages.",
+   "decision": "fixed",
+   "reason": "Partial. Added verified free routes in the readings: Arberry's translation of al-Razi in the Online Library of Liberty (page opened), Badri's al-Balkhi translation listed open access via DOAB (OpenAlex record for DOI 10.2307/j.ctvh4zfhk; translation chapter pp. 26-71 per Crossref), and a second al-Kindi translation (Jayyusi-Lehn, BJMES 29/2, 2002, 121-135, per Crossref); Bray volume described as the first three chapters (NYU Press page). Formative text now says models flag what could not be verified and the learner with the book checks it. Complete source packets for every assessed task were not possible.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-004",
+   "severity": "medium",
+   "location": "Specification, pp. 19–20; all modules",
+   "summary": "The formative specification promises model answers with citations, but many models provide only generic author names or say the student should check the edition.",
+   "decision": "fixed",
+   "reason": "Formative text rewritten: models name author, work and passage and say where an edition, page or wording could not be verified; module practice sets marked planned; repeats show the same items. Final described as planned with no published item set.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-005",
+   "severity": "medium",
+   "location": "Specification, p. 20",
+   "summary": "The final gives O8 (create a comparative study) 10% but its described tasks are recall, analysis, evaluation and case analysis, not creation of a comparative study with modern research.",
+   "decision": "fixed",
+   "reason": "Final description now includes a short comparative outline setting the two unseen passages beside a labelled modern model, stated as the part that represents O8, with the comparative study assessing O8 in full.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-006",
+   "severity": "high",
+   "location": "Specification, modules 1–12; 1.3, 6.3, 12.2–12.3",
+   "summary": "Repeated generic warnings use professional help or emergency service as if interchangeable, and the threshold ordinary sorrow versus serious distress is vague.",
+   "decision": "fixed",
+   "reason": "scope_notes now has a three-tier notice in neutral words: immediate danger, contact local emergency services now; urgent concerns such as thoughts of suicide, prompt help from a doctor, crisis line or emergency department; ongoing distress, a doctor or qualified mental-health professional; the learner is not asked to judge severity. The same tiers were added in 1.3, 6.3, 12.2 and 12.3. Not attributed to a named guidance document because none was opened; worded as signposting, not clinical instruction.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-007",
+   "severity": "medium",
+   "location": "Specification; 3–6, 7–9, 12",
+   "summary": "Sensitive topics include bereavement, self-harm, religious scrupulosity, historical fasting, medical interventions and abusive relationships; a repeated general disclaimer does not warn readers before these specific passages.",
+   "decision": "fixed",
+   "reason": "scope_notes lists the sensitive topics by module and states that no exercise asks for disclosure or self-examination; short topic notices were added before the passages in 2.4, 3.4, 5.3, 6.3, 7.3, 8.1, 9.3 and 12.3. Separate text-only alternative exercises were not added (partial).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-008",
+   "severity": "medium",
+   "location": "1.1, pp. 24–29, history, summary and review cards",
+   "summary": "The timeline implies institutional chaplain appointments are a twentieth-century development and presents a single linear progression from Church office to profession.",
+   "decision": "fixed",
+   "reason": "1.1 now separates the old thread (clergy attached to households, courts, regiments and hospitals for centuries) from the twentieth-century change in method (Boisen's 1925 summer programme at Worcester State Hospital, confirmed on the English Wikipedia article 'Anton Boisen', added as source [boisen]) and from the later multifaith professionalisation; the order exercise feedback and summary say the order is of first appearance, not a single line.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-009",
+   "severity": "medium",
+   "location": "1.1, pp. 25–29, reservation and worked example step 5",
+   "summary": "The reservation is attributed to unnamed groups and described as the most frequent without evidence.",
+   "decision": "fixed",
+   "reason": "Partial. The frequency ranking is removed; the reservation is attributed to the research on Muslim chaplaincy [gilliat], with the learner directed to its chapters for who makes it (no page could be verified, so no page is given). Step 5 corrected: the Christian idea of a flock under an ordained minister fits a Sunni setting less well.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-010",
+   "severity": "medium",
+   "location": "1.1, pp. 25–26 and 29, Gregory source and card",
+   "summary": "The composite Gregory paraphrase covers fitness, pastoral conduct and speaking differently to hearers but cites only Book I opening chapters.",
+   "decision": "fixed",
+   "reason": "Gregory source now gives separate locators confirmed on New Advent's translation: Book 1 chapter 1 (art of arts, fitness), Book 2 (the pastor's life), Book 3 chapters 2-3 (poor and rich, joyful and sad); text and card say 'a classic early statement', not the first.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-011",
+   "severity": "medium",
+   "location": "1.2, p. 33, visiting the sick; 9.1–9.2",
+   "summary": "The five rights in 1.2 include accepting invitations and returning greetings, but the lesson never identifies which variant it uses; later the six-rights wording is used.",
+   "decision": "fixed",
+   "reason": "1.2 now names the report of Abu Hurayra (Muslim no. 2162, 'Abd al-Baqi numbering) and gives both of Muslim's wordings: five rights (return the greeting, visit, follow the funeral, accept an invitation, answer one who sneezes) and six rights (greet on meeting, accept an invitation, counsel when asked, answer the sneezer who praises God, visit, follow the funeral), confirmed on tohed.com's page for Muslim 2162; it notes that 9.1 uses the six-right wording.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-012",
+   "severity": "medium",
+   "location": "1.2, pp. 33–38, nasiha",
+   "summary": "The source list [nawawi] names Adhkar and Riyad but the teaching expressly attributes lexical and hadith commentary to al-Nawawi on Muslim 55.",
+   "decision": "fixed",
+   "reason": "Partial. Added a separate source [nawawisharh] for al-Nawawi's commentary on Sahih Muslim at the report of Tamim al-Dari (no. 55), edition and page left to the learner since none could be verified; the lesson now distinguishes nasiha toward God, His book and His messenger (sincerity and faithfulness) from counsel toward people.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-013",
+   "severity": "medium",
+   "location": "1.2, pp. 34–38, comparative table and cards",
+   "summary": "Classical acts are presented as usually brief/communal and modern spiritual care as sustained, planned, recorded and employed.",
+   "decision": "fixed",
+   "reason": "Table and prose now present the contrasts as typical tendencies, not categorical differences (family care may last years; a chaplain's visit may be brief, voluntary or unrecorded); 'employed' widened to employed, approved or volunteer.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-014",
+   "severity": "high",
+   "location": "1.3, pp. 40–46; 12.1–12.3",
+   "summary": "The extension from physicians’ liability to untrained helpers is explicitly acknowledged as analogy, yet statements and answer keys call it the line the physician’s law draws and assert that the law ends in referral.",
+   "decision": "fixed",
+   "reason": "1.3, the module 1 summary and the lesson-3 objective now separate the jurists' doctrine on physicians from the course's own modern competence comparison: the key idea, c1, c2 and q4 feedback, worked step 4, q6 and q7 models and summary say the extension to helpers is the course's labelled comparison, not a line the physician's law draws, and the four questions are said to be the course's, with no claim about legal liability today. Course-wide check of 12.1-12.3 done when those lessons were revised.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-015",
+   "severity": "high",
+   "location": "1.3, pp. 41–46, liability table and q2",
+   "summary": "The table reduces liability to fault, permission and skill; q2 labels an untrained practitioner liable even though its question does not specify actual injury.",
+   "decision": "fixed",
+   "reason": "Partial. Table row and q2 now specify that the untrained man's treatment caused harm; added that causation, direct and indirect injury and compensation differ between the schools, that the table is the course's outline and the named classification is Ibn Qayyim's in Zad al-ma'ad (exact cases to be read there), and that a case without the needed facts cannot be placed. No passage-level attribution to other named jurists was added: none could be verified.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-016",
+   "severity": "high",
+   "location": "1.3, pp. 39, 42–43, Hana and Idris",
+   "summary": "The case gives prolonged insomnia and hopelessness with thoughts of not going on, but qualified help and emergency help are presented as alternatives without an explicit urgent escalation pathway.",
+   "decision": "fixed",
+   "reason": "Why-this-matters and summary now give the three-tier notice; worked step 4 says talk of not going on may be a sign of suicide risk, points to urgent help (doctor, crisis line or helpline) and emergency services where someone may be about to harm himself, citing the NHS page 'Help for suicidal thoughts' (opened) as an example, and says Hana is not asked to judge severity or diagnose.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-017",
+   "severity": "medium",
+   "location": "1.4, pp. 48–54, risk table and q5",
+   "summary": "The lay-kindness risk is reduced to a hurt friend or bad word, and study risk to inaccurate texts; both can cause significant harm through misinformation, confidentiality breaches or delayed help.",
+   "decision": "fixed",
+   "reason": "1.4 risk row now lists examples, not a full list: misinformation from study; broken confidences, health misinformation and delayed help from lay kindness; lay kindness paragraph adds consent and privacy; q5 feedback says the sort is about role, not a guarantee of safety.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-018",
+   "severity": "medium",
+   "location": "2.1, pp. 56–63, four terms and q1",
+   "summary": "The first senses are collectively described as bodily or lower, but the first sense of intellect is knowledge of realities, not bodily or morally lower.",
+   "decision": "fixed",
+   "reason": "2.1 prose, c2 prompt, q1 option and summary now teach four distinct first senses (bodily for heart and spirit, the faculty of anger and appetite for self, the knowledge of realities for intellect, which is neither bodily nor lower); the module 2 summary in course.yaml was corrected the same way.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-019",
+   "severity": "high",
+   "location": "2.1, pp. 57–59; 2.2, pp. 66–72; 3.2, pp. 102–108; 3.3, pp. 111–113; 3.4, p. 120; 4.3, pp. 148–150 and subsequent scripture discussions",
+   "summary": "The strict references-only Qur’an policy is breached by course-typed English renderings or near-renderings (notably 17:85, 2:44, 12:53, 89:27–30, 91:7–10, 59:18, 114:4–6).",
+   "decision": "fixed",
+   "reason": "Close English renderings and paraphrases of verses were removed across the course and replaced by references only, with at most a topic label: 02-01, 02-02, 03-02, 03-03, 03-04, 04-03, 05-02, 05-04, 06-01, 06-02, 06-03, 07-02, 07-03, 08-03 and 09-01 (for example 4:5, 2:282, 48:17, 31:18, 59:18, 114:4-6, 7:20, 113:5, 4:54, 32:24, 94:5-6, 65:2-3, 3:134, 66:6, 12:84, 15:29, 4:36). The traditional names of the three states of the self (from 12:53, 75:2, 89:27-30) were kept as technical terms.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-020",
+   "severity": "medium",
+   "location": "2.1, p. 60, Read the source",
+   "summary": "A block expressly described as a paraphrase is marked translation: Course translation.",
+   "decision": "fixed",
+   "reason": "Passage translation metadata changed to 'Course paraphrase in summary, not a translation' in 2.1 and 'Course paraphrase, not a translation' in 2.3, with paraphrase:true kept; other paraphrase blocks already say 'Course paraphrase' or carry no translation label.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-021",
+   "severity": "medium",
+   "location": "2.1, p. 62, q7 model",
+   "summary": "The model reverses its own logic: a reader taking nafs as lower appetite is said to think the whole person is to be destroyed.",
+   "decision": "fixed",
+   "reason": "q7 model swapped: reading nafs only as the true self produces the 'destroy the person' misunderstanding; reading it only as appetite misses the passages where the nafs is the true self that may come to rest.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-022",
+   "severity": "high",
+   "location": "2.2, pp. 66–72, three stages and worked diary example",
+   "summary": "General cautions about all spiritual writers and stage movement are not traced to particular texts.",
+   "decision": "fixed",
+   "reason": "Partial. The cautions are now labelled as the course's summary of points in the literature on training, to be checked in Winter's Book 22 (no passage could be verified). The diary worked example and q4 order items were rewritten: the reader asks what the scheme would need, may describe the lapse and self-reproach in al-Ghazali's terms as a labelled interpretation, and states that an afternoon's calm is insufficient evidence for the self at peace; mood is not equated with spiritual rank.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-023",
+   "severity": "medium",
+   "location": "2.2, pp. 67–72, psychoanalytic comparison",
+   "summary": "The text asks learners to name a modern comparison with a psychoanalytic model and its critics but names neither the proponent nor the critic.",
+   "decision": "fixed",
+   "reason": "Named a published proponent and critic, both confirmed on the PMC full text of Rothman and Coyle (2018, DOI 10.1007/s10943-018-0651-x): Abu-Raiya's proposed Qur'anic theory of personality (Mental Health, Religion and Culture 15/3, 2012, 217-233, metadata from Crossref) draws comparisons with Freudian theory, and Rothman and Coyle criticise it for following Freudian assumptions and a largely negative view of human nature; two sources added and q5 model updated.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-024",
+   "severity": "medium",
+   "location": "2.3, pp. 75–82, animal motive faculties",
+   "summary": "Ibn Sina’s motive faculty is reduced to desire and anger.",
+   "decision": "fixed",
+   "reason": "2.3 table, prose, passage paraphrase, worked step 6, q1 feedback, summary and card now give Ibn Sina's division of the motive faculty into the impelling power (with desire and anger as its two branches) and the executive power spread through nerves and muscles, confirmed in Fazlur Rahman's translation, Avicenna's Psychology (1952), chapter on the animal soul (selection opened online); source [rahman] added.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-025",
+   "severity": "medium",
+   "location": "2.3, pp. 75–82, intellect stages",
+   "summary": "Actual intellect is glossed as actually thinking, while acquired intellect alone is described as receiving from the Active Intellect.",
+   "decision": "fixed",
+   "reason": "Partial. The glosses of actual and acquired intellect are now marked as simplifications: the distinction is between intelligibles possessed and available and intelligibles actually present in thought (SEP 'Arabic and Islamic Psychology and Philosophy of Mind' on the acquired intellect as active conjunction with its object), and the Active Intellect is said to be the source of intelligibles at every stage (SEP entries 'Ibn Sina' and the mind entry). Ibn Sina's own definitions are left to Rahman's translation since the opened selection does not give them; order items and card reworded (exercise wording only).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-026",
+   "severity": "high",
+   "location": "2.3, p. 78, reception and q7",
+   "summary": "The Sunni response to Ibn Sina is left as a generic disagreement.",
+   "decision": "fixed",
+   "reason": "2.3 now states al-Ghazali's specific critique, confirmed on the SEP entry 'al-Ghazali' (Griffel): twenty discussions; most argue that proofs fail to demonstrate (criticism of proof, not always of conclusion), including those on the soul; the twentieth rejects the denial of bodily resurrection; the conclusion names three positions as unbelief when taught publicly (world without beginning, God knowing only universals, souls not returning to bodies). Discussion numbers for the soul discussions were not given (not confirmed). Ibn Sina's and Ibn Rushd's views are labelled philosophical positions; no museum verdict. Source [sepghazali] added; q7 model updated.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-027",
+   "severity": "medium",
+   "location": "2.4, pp. 84–91, taxonomy and worked sentence 10",
+   "summary": "The worksheet says four communities then lists five.",
+   "decision": "fixed",
+   "reason": "2.4 now says five communities, matching the five rows; worked step 4 and the q-model distinguish al-Ghazali's scheme, where the self at peace is the second sense (E), from other authors' possible use of the word for the quieted lower self (D).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-028",
+   "severity": "high",
+   "location": "2.4, pp. 87–88, invented sentence 1",
+   "summary": "A constructed Sufi imperative tells readers to keep the self hungry and awake, repeated verbatim in the worked example.",
+   "decision": "fixed",
+   "reason": "The constructed Sufi sentence and the worked example now read 'restrain it when it rises in anger' instead of keeping the self hungry and awake, keeping the lexical objective (sense D); a short notice before the passage says hunger and sleeplessness in historical manuals are described as history only, never as practice, and nothing in the lesson is advice about food or sleep.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-029",
+   "severity": "high",
+   "location": "3.1, pp. 92–100, Ahmad/Abu Zur’a reports",
+   "summary": "The lesson repeatedly claims reports contain no words of Ahmad himself and implies only Abu Zur’a warned against books.",
+   "decision": "fixed",
+   "reason": "Partial. 3.1 now distinguishes speech reported by narrators in al-Khatib's entry (evidence to be weighed through its chain) from a text written by Ahmad, which is not known; the recall, rubric, summary and feedback say 'only as narrated speech' instead of 'no text of Ahmad's own'; the lesson adds that other reports of objections, Hanbali works among them, may exist and have not been surveyed, so Abu Zur'a is not presented as the only one to warn. Chains and edition locators were not supplied: none could be verified.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-030",
+   "severity": "medium",
+   "location": "3.1, p. 93, Baghdad",
+   "summary": "Largest city of the Muslim world within a century and main centre of learning are asserted without a population source or definition of main.",
+   "decision": "fixed",
+   "reason": "Replaced 'largest city ... main centre of learning' with 'the Abbasid capital, a great metropolis and a leading centre of learning', noting that comparative population figures are uncertain and none is given.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-031",
+   "severity": "high",
+   "location": "3.2, pp. 103–109, c1, Hind worked example and q7",
+   "summary": "Observable longer prayer, mention of night prayers and visible charity are treated as evidence of riya’, even though the lesson correctly says motive, not visibility, defines it.",
+   "decision": "fixed",
+   "reason": "3.2 table examples and c1 pairs now stipulate the motive (praise sought) in each fictional case; a note says a longer prayer, a mention of night prayer or a visible gift is at most a possible sign and never by itself evidence; the Hind worked example now concludes 'insufficient evidence' (the story establishes neither a wish for praise nor an aim for God alone); q7 prompt gives Karim's stated motive and the rubric/model add that without it visible giving would not establish riya'; a common mistake and a card on visibility versus motive were added.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-032",
+   "severity": "high",
+   "location": "3.2, pp. 104–109, attributed five-part outline",
+   "summary": "The five-part outline and specific signs/causes are attributed to Ri’aya while relying on Smith, Picken and comparison with al-Ghazali; the text itself admits the source and count are not checked.",
+   "decision": "fixed",
+   "reason": "Partial. The five headings are now stated to be the course's teaching arrangement and the number five the course's; each sign, cause and treatment is labelled as Smith's and Picken's secondary account ('Smith and Picken describe al-Muhasibi as saying'), not checked by the course against Smith's 1940 edition, which the learner is directed to. The course.yaml module 3 practice and primary_source lines say the same. No passage-level locators were added: none could be verified.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-033",
+   "severity": "medium",
+   "location": "3.2, pp. 108–109, common mistakes and final card",
+   "summary": "The final card refers to a museum record labelled showing off but containing swearing by other than God; no such record is introduced or identified in the lesson.",
+   "decision": "fixed",
+   "reason": "The orphaned common mistake and card about a record on swearing were removed and replaced by a mistake and a card on visibility versus motive in defining riya'.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-034",
+   "severity": "medium",
+   "location": "3.3, pp. 111–118, pride and self-deception",
+   "summary": "The contrast of kibr as necessarily ranking oneself over another person is treated as al-Muhasibi’s definition, although the text acknowledges the clearest form is in al-Ghazali.",
+   "decision": "fixed",
+   "reason": "Partial. 3.3 now keeps three layers apart: the hadith's two-part definition (rejecting the truth, which needs no status comparison, and looking down on people, which is relational), al-Muhasibi's analysis as Smith and Picken describe it (an elevated view that despises others and resists the truth, without the 'lesser person' narrowing), and al-Ghazali's analysis of pride as ranking oneself above another; the table, paraphrase, q1 option, q6 rubric and model, summary and card follow. Exact Ri'aya and Ihya passages were not cited: none could be verified.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-035",
+   "severity": "high",
+   "location": "3.4, pp. 119–127, three moments and influence",
+   "summary": "The three-moment self-examination scheme is a course arrangement, yet presented as al-Muhasibi’s method; al-Ghazali’s more developed scheme of self-monitoring is cited without identifying its six components and precise relationship.",
+   "decision": "fixed",
+   "reason": "Partial. 3.4 and the course.yaml objective now say the Ri'aya, as Smith and Picken describe it, gives counsel spread across chapters and that the three moments are the course's arrangement, not mapped to particular passages of Smith's edition; the account of Book 38's six stages is kept as studies' summary, and the Munqidh naming is marked as documented reading, not by itself evidence of borrowing in any passage. Passage-by-passage mapping of the Ri'aya to Ihya Book 38 was not possible (no edition at hand).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-036",
+   "severity": "medium",
+   "location": "4.1, p. 128, source list",
+   "summary": "Jayyusi-Lehn’s translation is left as publication details to be confirmed, though a complete citation is readily available.",
+   "decision": "fixed",
+   "reason": "Jayyusi-Lehn's translation now fully cited (BJMES 29, no. 2, 2002, 121-135, DOI 10.1080/1353019022000012632, confirmed via Crossref) in 4.1 and in reading r2; Adamson and Pormann's place of publication corrected to Karachi: Oxford University Press, 2012 (confirmed in the SEP entry 'al-Kindi' bibliography).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-037",
+   "severity": "medium",
+   "location": "4.1, pp. 128–136, historical philosophical context",
+   "summary": "Al-Kindi’s normative claim about eliminating sorrow by altering attachments can be heard as a judgment of bereaved people.",
+   "decision": "fixed",
+   "reason": "Added a box in 4.1 keeping three things apart: al-Kindi's claim attributed as a philosopher's in the Greek consolation tradition, not a Sunni consensus; a contrasting Sunni treatment named (al-Ghazali on patience in lesson 7.3, where grief and tears stand beside patience and protest and lamentation are what is discouraged); and no modern health claim in either text.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-038",
+   "severity": "medium",
+   "location": "4.2, pp. 137–145, reason and passion",
+   "summary": "The description of al-Razi’s controversial religious positions relies on secondary labels and general descriptions.",
+   "decision": "fixed",
+   "reason": "Partial. 4.2's chapter structure now follows Arberry's verified chapter titles (I reason, II restraining passion, III prolegomena, IV discovering one's vices, V-XVIII particular faults with chapter numbers, XIX the virtuous life, XX fear of death), checked on the Online Library of Liberty copy of the translation; the claim that the 'method is the same wherever you open the book' is limited to the chapters on particular faults. Other points of the finding that would need the Arabic edition were softened, not supplied.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-039",
+   "severity": "high",
+   "location": "4.3, pp. 146–154, kinds of sadness",
+   "summary": "The table has three rows, while the teaching says he distinguishes two kinds of sorrow.",
+   "decision": "fixed",
+   "reason": "Partial. The table now says the lesson's teaching is two kinds of sorrow and marks the third row as the course's own contrast with ordinary low spirits, not a third kind of the author's; the c2 category is relabelled the same way. Badri's chapter and page for the distinction, and the Arabic, could not be opened (JSTOR and DOAB blocked automated access), so no chapter page is cited and the count stays 'to be checked in the book'.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-040",
+   "severity": "high",
+   "location": "4.3, pp. 146–154; 4.4, pp. 155–163",
+   "summary": "The primary source exercise in 4.3 is only a reference to Qur’an 114:4–6, not an extract from al-Balkhi. 4.4 gives a model term row that explicitly says its Arabic is unconfirmed.",
+   "decision": "fixed",
+   "reason": "Partial. 4.3 now says openly that it cannot give a verified extract of al-Balkhi and directs the learner to the complete translation, pp. 26-71 of Badri's open-access volume (DOI 10.2307/j.ctvh4zfhk; chapter pages confirmed via Crossref, open-access status via OpenAlex), also in Going further and reading r4. The Qur'an 114 reference stays as scriptural setting only. No al-Balkhi extract was added because none could be checked against the text. 4.4's term row handled under 040/041 there.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-041",
+   "severity": "medium",
+   "location": "4.4, pp. 155–163, modern labels",
+   "summary": "The course treats modern clinical vocabulary as the translator’s choice but does not distinguish words in the translation proper from Badri’s parenthetical annotation, headings or interpretive introduction.",
+   "decision": "fixed",
+   "reason": "Partial. 4.4's list of places to look now separates five layers: title and subtitle, introduction, chapter headings (translator-supplied or rendering the Arabic), the translation proper, and the translator's notes and brackets; the learner records each term's layer, and the lesson states that only the translation proper shows how the author is rendered and only the Arabic what he wrote. No verified page examples of each layer were added: the volume could not be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-042",
+   "severity": "medium",
+   "location": "5.1, pp. 164–173, virtue and fear of death",
+   "summary": "Miskawayh’s ethical and metaphysical accounts are summarised without exact discourse or page.",
+   "decision": "fixed",
+   "reason": "Partial. The fear-of-death list is now marked as the course's selection of four sources, not Miskawayh's complete list, and the learner is told to check how many he names and which are omitted; the soul doctrine is labelled a philosophical position, not the Sunni view, with a Sunni contrast (creed on death, grave and resurrection from revelation; al-Ghazali's dispute over bodily resurrection, lesson 2.3) stated without a verdict. Exact discourse and page references were not added: Zurayk's translation could not be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-043",
+   "severity": "high",
+   "location": "5.2, pp. 174–182, comparison and summary",
+   "summary": "The conclusion contrasts Miskawayh as reason alone with al-Ghazali as reason plus law.",
+   "decision": "fixed",
+   "reason": "Partial. 5.2 no longer contrasts 'reason alone' with 'reason and the law': it describes a difference of emphasis, says Miskawayh does not exclude the religious law and that education and the making of laws are among his supports (already in the lesson's table), and asks the learner to check his use of religious instruction in the discourse on character; the table row, match items, rubric, model, summary and card follow. Section references in the Tahdhib were not added: Zurayk could not be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-044",
+   "severity": "high",
+   "location": "5.3, pp. 183–191, Book 23 food example",
+   "summary": "Historical restraint of food is repeated as a worked method.",
+   "decision": "fixed",
+   "reason": "5.3's worked example now uses miserliness, pride and love of rank instead of gluttony; the food passage of Book 23 is kept as historical description only, marked never to be imitated, with no figures; a safety note says nothing in the lesson is a reason to reduce food and points anyone worried about eating, weight or restriction to a doctor or an eating-disorder service, and to emergency services in immediate danger; q7 now asks for a non-food example (prompt, rubric and model changed).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-045",
+   "severity": "high",
+   "location": "5.4, pp. 192–201, child and guide",
+   "summary": "The principle versus period-specific advice classification is devised by the course and risks turning al-Ghazali’s child-rearing prescriptions into current authoritative guidance.",
+   "decision": "fixed",
+   "reason": "Partial. 5.4 now says 'principle' means a point for which the author states a general reason, a classification of a historical text and not current guidance; the child-rearing summary is marked as a selection that omits material on reproof and discipline the course has not checked, warning that a selective summary can make the text look gentler; the careful box says nothing is to be adopted in practice and that modern child protection and children's rights frameworks govern how children are treated. The omitted passages themselves are not described, since the translation could not be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-046",
+   "severity": "high",
+   "location": "6.1, pp. 202–210, plan, anger, envy and answer keys",
+   "summary": "The lesson says it cannot vouch from memory for the work’s headings/order/wording and infers its plan from genre.",
+   "decision": "fixed",
+   "reason": "Partial. 6.1 now says plainly that the course has not checked an edition (table of contents, whether there are separate chapters on anger and envy, their wording, the reports cited), names one edition (ed. 'Abd Allah Badran, Beirut: Dar al-Khayr, 1992, confirmed in a library catalogue record), and recasts the plan and the anger/envy material as the genre's, to be checked against the book; it states that the anger report being the genre's usual base does not show that Ibn al-Jawzi cites it; summary lines and two course.yaml objectives (6.1 #1 and #2) were reworded. Actual chapters and passages could not be cited: no edition text was accessible.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-047",
+   "severity": "medium",
+   "location": "6.2, pp. 211–219, two diseases and three hearts",
+   "summary": "The sound-heart verse pair is described as the source of all three hearts, although it supplies only the sound heart; the sound/dead/sick taxonomy and disease-of-doubt/desire distinction belong to named authorial texts.",
+   "decision": "fixed",
+   "reason": "Partial. 6.2 now says the verses 26:88-89 supply only the sound heart and that the three-heart scheme and the doubt/desire division are Ibn Qayyim's synthesis from these and other texts, not evidenced by the verse reference; the passage note, worked step, q7 rubric and model follow. Exact locations in Ighathat al-lahfan and Amrad al-qulub were not supplied (no edition accessible); the lesson says the course has not checked them and the learner is to locate both.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-048",
+   "severity": "high",
+   "location": "6.3, pp. 220–227; 12.3, Case A",
+   "summary": "Muslim 133 is repeatedly summarised as the whisperings themselves being pure faith.",
+   "decision": "fixed",
+   "reason": "6.3 now names 'Abd Allah ibn Mas'ud as narrator of Muslim 133 (no. 133, 'Abd al-Baqi; confirmed earlier on tohed.com and sunnah.com's in-book reference) and renders the answer as 'that is pure faith'; it distinguishes a related report narrated from Abu Hurayra with the wording 'that is clear faith' (narrator confirmed on surahquran.com); the explanation is attributed to al-Nawawi's commentary (quoted in al-'Utaybi's book on Shamela, citing vol. 1 p. 318: it is the hearers' finding the speech grave that is called clear faith), added as source nawawi133; headline, passage, q1, common mistakes, summary and card no longer say the whisperings are faith, and the course states it does not apply the reading to anyone's symptoms. 12.3 Case A is handled there.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-049",
+   "severity": "high",
+   "location": "6.3, pp. 220–227, washing and prayer",
+   "summary": "A discussion of historical responses to repetitive worship can be mistaken for an OCD self-treatment or a religious ruling on the validity of worship, especially given the fictional cases.",
+   "decision": "fixed",
+   "reason": "6.3 adds a box separating involuntary unwanted thoughts, repeated acts done to relieve distress, and the jurists' categories for doubts in worship; it says the lesson diagnoses no one, is not a protocol, the advice is not a treatment, validity questions are for a qualified scholar and repeated distressing thoughts and acts are for a doctor or qualified mental-health professional; repeated theological reassurance ('the trouble is not weak faith') is replaced by 'the course makes no assessment of anyone's faith'; the opening notice, worked step 5, q7 prompt and rubric, and models follow.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-050",
+   "severity": "medium",
+   "location": "6.4, pp. 228–236, comparison",
+   "summary": "The contrast reason for philosophers and revelation for Sunni authors is over-binary: the course’s own earlier lessons show al-Razi invoking God and al-Ghazali using rational and medical analogies.",
+   "decision": "fixed",
+   "reason": "6.4 now says 'reason against revelation' is too blunt and adds a four-dimension matrix (source of normative authority, method of argument, stated end, genre) with an overlap column citing the module's own examples (al-Razi's reference to the true religious law in ch. XX, verified in Arberry; Miskawayh's laws and education; al-Ghazali's medical analogy; the shared title al-Tibb al-ruhani); the q1 distractor 'reason alone' was reworded.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-051",
+   "severity": "medium",
+   "location": "7.1, pp. 237–245, plague and bereavement literature",
+   "summary": "The date, title and connection to plague of al-Munbiji’s work, al-Sakhawi’s treatise and Ibn Abi al-Dunya’s multiple collections need precise editions and passages.",
+   "decision": "fixed",
+   "reason": "Partial. 7.1 now separates chronological background from motive: al-Munbiji's plague-century date is background, not evidence that plague prompted the book, and the plague paragraph and q7 model say the same; Giladi's two articles are now cited in full (Poetics Today 14, no. 2 (1993), from p. 367, DOI 10.2307/1773124; Studia Islamica 81 (1995), from p. 197, DOI 10.2307/1596026; both confirmed via Crossref). The exact titles and editions of al-Munbiji's, al-Sakhawi's and Ibn Abi al-Dunya's works could not be confirmed and remain marked to be checked.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-052",
+   "severity": "high",
+   "location": "7.2, pp. 246–253, stories of deliverance",
+   "summary": "The objectives require summaries of two actual al-Tanukhi stories.",
+   "decision": "fixed",
+   "reason": "Partial. Two actual al-Tanukhi stories with numbers and pages could not be supplied: Bray's volume could not be opened. The lesson keeps its labelled constructed model, and the 7.2 objective and module practice in course.yaml (changed under an earlier finding) now say the learner practises on the model and then on stories from the first three chapters in Bray's bilingual volume; no invented story is attributed to al-Tanukhi.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-053",
+   "severity": "high",
+   "location": "7.3, pp. 254–263, mourning and patience",
+   "summary": "The summary combines loud lamentation, striking the face, tearing clothes, protest and a bounded period of mourning into generic source positions.",
+   "decision": "fixed",
+   "reason": "Partial. 7.3 now separates tears and ordinary grief from particular acts discussed by the jurists; distinguishes ta'ziya (condolence, an act of others) from ihdad (formal mourning, a legal state with a term) in the table, rubric, model and summary; states that no text sets a timetable for grief; drops the unverified 'about three days' for condolence; names Ibn Baz's explanation listing the prohibited acts and not weeping (binbaz.org.sa fatwa 16935). Specific positions of named jurists of each school were not supplied and are left for the learner to check in the schools' digests.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-054",
+   "severity": "high",
+   "location": "7.3, pp. 254–263, first blow",
+   "summary": "Bukhari 1283 is correctly identifiable but its emphasis on patience at first shock could be read as moral failure if a person is initially overwhelmed.",
+   "decision": "fixed",
+   "reason": "The first-blow saying is now explained with an attributed commentary: Ibn Baz (binbaz.org.sa fatwa 16935) explains it as the patience that earns the great reward being that shown at the start of a calamity, without panic or prohibited acts; the lesson says this concerns conduct and reward, not a failing for being overwhelmed at first, and the course does not use it to assess any bereaved person; a common-mistake line follows. A classical commentary (e.g. Fath al-Bari) could not be opened and is not cited.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-055",
+   "severity": "medium",
+   "location": "7.4, pp. 264–273; 12.4, modern grief comparison",
+   "summary": "Continuing-bonds writers are used as critics without a specific critique of the dual-process model.",
+   "decision": "fixed",
+   "reason": "7.4 now separates the continuing-bonds writers' criticism of the older grief-work theories from criticism of the dual process model, and cites the 2010 integration (Stroebe, Schut and Boerner, Clinical Psychology Review 30, no. 2: 259-268, DOI 10.1016/j.cpr.2009.11.007) as evidence that the two are not simply competitors; the 1999 paper now carries pp. 197-224 and DOI 10.1080/074811899201046, and the 2010 Omega paper 61, no. 4: 273-289, DOI 10.2190/om.61.4.b (all confirmed via Crossref); the summary follows. 12.4 needs no change: it does not present continuing bonds as critics of the model.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-056",
+   "severity": "high",
+   "location": "8.1, pp. 274–282, Ishaq ibn Imran source",
+   "summary": "The text openly states it does not have the treatise before it, yet presents a composite account of symptoms and remedies as a source.",
+   "decision": "fixed",
+   "reason": "Partial. 8.1 now names the critical edition (Karl Garbers, Hamburg: H. Buske, 1977, Arabic with Constantine's Latin and a German translation, ISBN 3871182699; confirmed in the Wellcome Collection catalogue), states that the course has not read it, and relabels the account and the passage as a composite of the Galenic tradition as Dols reports it, not Ishaq's text, with the one point attributed to Ishaq through Dols kept marked. Exact Dols page locators and a symptom-by-symptom assignment to Ishaq's text were not possible without the edition.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-057",
+   "severity": "high",
+   "location": "8.1, pp. 274–282, historical treatments",
+   "summary": "Historical bleeding/purging and regimen are mentioned as treatments.",
+   "decision": "fixed",
+   "reason": "8.1 now says, in an opening notice, in the care paragraph and in the passage, that historical bleeding and purging are reported as history only and must never be tried as mental-health care; no procedural detail is given; the opening notice adds the three-tier help line (emergency, urgent incl. thoughts of suicide, ongoing).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-058",
+   "severity": "medium",
+   "location": "8.2, pp. 283–291, hospital timeline",
+   "summary": "Foundation dates (372/982, 549/1154, 683/1284, 893/1488) are presented as single exact equivalents, while dates can depend on foundation, completion, opening and Hijri month.",
+   "decision": "fixed",
+   "reason": "Partial. 8.2's timeline labels now name the kind of event (foundation, opening, construction) and mark each year approximate; a note says a single-year marker is for drawing only, that foundation, completion and opening may differ, that a Hijri year does not convert to one CE year, and that a foundation date is not evidence of a ward for the mentally ill, which needs separate attestation; the q6 model adds the point. Exact sources and dates for each institution could not be verified (Dols and Ragab not accessible), so the learner is still directed to check them.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-059",
+   "severity": "high",
+   "location": "8.2, pp. 283–291, Cairo deed",
+   "summary": "The deed paraphrase is an evidentiary anchor but the exact deed clause, archival edition and pages of Dols/Ragab are not given.",
+   "decision": "fixed",
+   "reason": "Partial. 8.2 now states that the course has not seen the deed's text, an edition, or the relevant pages of Dols and Ragab, so the paraphrase is an outline to be checked and not an evidentiary anchor; it names the populations the paraphrase covers (the sick of both sexes, rich and poor) and repeats that prescribed provision is not demonstrated operation. A verified deed excerpt with pages could not be supplied.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-060",
+   "severity": "high",
+   "location": "8.3, pp. 292–299, juristic categories",
+   "summary": "The legal consequences of lacking reason are generalised across jurists, including worship, transactions and guardianship, without precise school passages.",
+   "decision": "fixed",
+   "reason": "Partial. 8.3 adds a box separating historical doctrine (which differs between schools and authors, given in outline, to be checked school by school in al-Zuhayli), current law (a matter for a qualified lawyer) and clinical diagnosis (not a legal category and not by itself decisive of capacity at a given time), and says the lesson draws no conclusion about any person; the q7 model adds that the account is historical doctrine, not current law; close paraphrases of 4:5, 2:282 and 48:17 were removed. Named school positions with exact passages could not be supplied: no school manual was accessible.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-061",
+   "severity": "medium",
+   "location": "8.4, pp. 300–308, wise fool and music claims",
+   "summary": "The lesson’s exercise asks for attested/inferred/unsupported claims but relies on general Dols references and model statements; the precise hospital-specific source for music and its date is not supplied.",
+   "decision": "fixed",
+   "reason": "Partial. 8.4 now separates music recommended in medical regimens, entertainment played in a hospital or court, and modern music therapy, and states that a single anecdote, even dated, does not show routine practice; the q7 model adds these limits; pre1 and the worked step were aligned with 8.2's four support categories. Dated primary accounts and hospital-specific pages from Dols could not be supplied (book not accessible), so the claim about a named hospital stays marked as needing a source of that hospital.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-062",
+   "severity": "medium",
+   "location": "9.1, pp. 309–318, roles in a city",
+   "summary": "A broad account of the imam, jurist, judge and market inspector combines normative manuals with practice across Muslim societies.",
+   "decision": "fixed",
+   "reason": "Partial. 9.1 adds a box separating normative works (al-Mawardi, the hisba manuals) from observed practice, noting that institutions differed between cities, periods and dynasties and that the role map is a model of roles as the manuals describe them, not one real city; Ibn al-Ukhuwwa's sections are marked to be checked in an edition. A dated, sourced city example and exact sections were not supplied: no source for them was opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-063",
+   "severity": "high",
+   "location": "9.2, pp. 319–327, bedside and dying",
+   "summary": "The ten-point conduct list is expressly unverified in al-Nawawi and can be interpreted as a bedside protocol.",
+   "decision": "fixed",
+   "reason": "Partial. 9.2 adds a box stating that the points are historical recommended conduct attributed to al-Nawawi, summarised by the course without each being checked against an Adhkar chapter, and not a bedside or deathbed protocol; it puts the person's own wishes and consent, the institution's visiting rules, infection control and medical safety first, and says end-of-life decisions belong to the person, family and clinical team; the worked example says the ten points remain the course's summary until tied to chapters. Chapter-by-chapter locators were not added (no edition accessible).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-064",
+   "severity": "high",
+   "location": "9.3, pp. 328–336, safeguards and modern criticisms",
+   "summary": "Claims about al-Ghazali’s qualifications for a guide, Ibn Taymiyya’s view and modern abuse concerns lack exact named passages/studies.",
+   "decision": "fixed",
+   "reason": "Partial. 9.3 now states in an opening notice and in the modern-concerns paragraph that spiritual authority does not remove consent, access to outside support, or safeguarding and legal protection, with help routes; it separates Book 22's four ways of knowing one's faults from the guide's qualifications, which the course has not located passage by passage; the worked example's limit names the safeguarding concern. Exact primary locations for al-Ghazali's qualifications and Ibn Taymiyya's view, and named modern studies, were not supplied: none could be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-065",
+   "severity": "high",
+   "location": "9.4, pp. 337–345, letter reading",
+   "summary": "The lesson’s outcome is analysis of one letter by Ibn ’Abbad, but the source and model are a constructed letter.",
+   "decision": "fixed",
+   "reason": "Partial. 9.4 now says the recurring concerns have not been assigned to numbered letters and turns the list into things to look for, with the learner to note a letter number for each and drop any unfound; the constructed letter is labelled a scaffold, with the analysis meant to end on one of Ibn 'Abbad's own letters; the course.yaml objective and practice (changed earlier) allow Renard's letters. An actual numbered letter with location and translation was not supplied: Renard's volume could not be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-066",
+   "severity": "medium",
+   "location": "10.1, pp. 346–355, five-stage history",
+   "summary": "A single sequence (presence, informal help, recognition, paid role, standards) is portrayed as the history across sectors and countries, without dates or institutional examples.",
+   "decision": "fixed",
+   "reason": "Partial. 10.1 now labels the five stages as the course's analytic heuristic and reading aid, not a documented history every sector or country passed through, notes that steps may be skipped or reordered, and distinguishes Britain, the United States and Canada as differing in law, funding and endorsement; key idea, common mistake and summary follow. Dated counterexamples and laws or policies by jurisdiction were not added: the books could not be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-067",
+   "severity": "high",
+   "location": "10.2, pp. 356–364, research method and findings",
+   "summary": "The actual British study’s dates, participants, sampling, methods and limitations are absent or left to learner verification.",
+   "decision": "fixed",
+   "reason": "Partial. 10.2 adds a box saying the course has not read the book's introduction and method and so gives no dates, participants, sampling, methods or limits and no sample sizes; the learner records these from the real introduction with pages and then summarises three chapter-level findings; the constructed findings sheet is labelled preliminary practice with nothing in it a finding of the real study. A sourced summary of the real study could not be supplied: the book and Cardiff project pages were not accessible.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-068",
+   "severity": "high",
+   "location": "10.3, pp. 365–373, first-person accounts",
+   "summary": "No two actual accounts from Mantle of Mercy are named or analysed; the lesson supplies invented first-person texts.",
+   "decision": "fixed",
+   "reason": "Partial. 10.3 now names two chapters from the publisher's table of contents (Jaye Starr, 'Paradise Beneath Her Feet: Chaplaincy in Birthing Spaces'; Khalid Latif, 'Dua: The Heart of Chaplaincy'; both confirmed on the UBC Press page) for the learner to read, or two others named with author, title and pages, and adds the foreword by Ingrid Mattson to the source; the constructed accounts stay clearly labelled as practice. The chapters are not summarised and no answer key from them is given, because the book was not read; the learner must check that each is a first-person account.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-069",
+   "severity": "medium",
+   "location": "10.4, pp. 374–383, authority and gender debates",
+   "summary": "Three authority positions are attributed loosely to frameworks of Zaman and Eickelman/Piscatori; the gender and prayer-leadership debate is also not grounded in specific named Sunni positions and sources.",
+   "decision": "fixed",
+   "reason": "Partial. 10.4 now labels the three authority positions as the course's synthesis, not statements by Gilliat-Ray and co-authors, Zaman or Eickelman and Piscatori, and says applying the two frameworks to chaplaincy is the course's suggestion; on prayer leadership it states no positions (none verified from texts) and tells the learner to name jurists and works, put Sunni schools first, label other views and keep contexts apart, with no verdict. Named jurists were not supplied: no primary text was opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-070",
+   "severity": "medium",
+   "location": "10.4, pp. 374–383, accreditation",
+   "summary": "The US route of degree, clinical education, endorsement and certification is treated as broadly standard but is body-, role- and institution-specific; the references ask the learner to check current standards.",
+   "decision": "fixed",
+   "reason": "Partial. 10.4 adds a box separating employer requirements, voluntary certification and statutory regulation, says the table outlines a route often described for US hospital chaplaincy and is not a standard for every body, role or country, and states that studying the routes is not training or accreditation; the uncertain 'as far as the course is certain' phrase was replaced. Named, dated certification standards were not supplied because none was checked.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-071",
+   "severity": "medium",
+   "location": "11.1, pp. 384–392, Badri and criticism",
+   "summary": "The four positions in the Islamization debate and three objections are pedagogical types but the authors and passages making the psychology-specific criticisms are not identified; Hoodbhoy’s natural-science critique does not automatically establish a criticism of Badri.",
+   "decision": "fixed",
+   "reason": "Partial. 11.1 labels the four positions as the course's own typology, says Hoodbhoy's book concerns the natural sciences and is not a criticism of Badri or psychology, reframes the four points as the course's questions about the wider debate (no published critique of Badri located), asks the learner to find and cite published critiques by author and page, and extends the 'Western psychology' caution to broad claims for or against. Specific critiques of Badri were not cited: none was opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-072",
+   "severity": "high",
+   "location": "11.2, pp. 393–401, Rothman",
+   "summary": "The lesson cites the 2018 article but defers checking method and sample.",
+   "decision": "fixed",
+   "reason": "11.2 now reports Rothman and Coyle 2018 from the open-access article (J Relig Health 57(5):1731-1744, DOI 10.1007/s10943-018-0651-x): grounded theory interviews; 40 invited, 18 took part (17 men, one woman, aged 39-89, nine countries, four continents), with the five sub-groups, theoretical sampling and saturation; the limits are stated (invited expert sample, almost all male, conceptual model not clinical validation). The constructed ten-interview exercise remains clearly marked as fictional practice.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-073",
+   "severity": "high",
+   "location": "11.2, pp. 393–401, integrated therapies",
+   "summary": "Keshavarzi et al.’s edited volume is used as evidence for a broad approach but no chapter author or particular empirical evaluation is supplied.",
+   "decision": "fixed",
+   "reason": "Partial. 11.2 no longer implies tested effectiveness: it says the course has not identified chapter authors or any controlled study, makes no claim of effectiveness, has the learner sort the volume and later literature into theoretical model, case reports and controlled efficacy evidence with named authors and dated summaries, and states that nothing is a treatment recommendation. Chapter authors were not named: the volume's contents were not opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-074",
+   "severity": "high",
+   "location": "11.3, pp. 402–410, research lab",
+   "summary": "The objective calls for reading published research; the main abstract is fictional (212 adults) and no real dataset, coefficients, confidence intervals, instruments or actual article findings are analysed. “Small to moderate” cannot be independently checked.",
+   "decision": "fixed",
+   "reason": "Partial. 11.3 now labels the constructed abstract and its figures (212 adults, 'small to moderate') as hypothetical practice and no evidence, adds that 'small to moderate' cannot be checked and real articles must be read for effect sizes and confidence intervals, and states that the module practice applies the method to at least one real open-access empirical article and a second study. A real article with its figures was not supplied: none was opened and analysed.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-075",
+   "severity": "medium",
+   "location": "11.3, pp. 402–410, Brief RCOPE and Islamic religiousness",
+   "summary": "The scales are named but not taught with sufficient scoring and validation details to critique measurement, and a fictional translated short form is not a verified adaptation.",
+   "decision": "fixed",
+   "reason": "11.3 now cites Pargament, Feuille and Burdzy 2011 (Religions 2(1):51-76, DOI 10.3390/rel2010051): 14 items in two seven-item subscales scored separately; explains that a subscale score is not a faith grade and the two are not combined into a verdict; adds the PMIR's published development stages and seven factors; states the measures are research instruments, not for self-assessment. Partial: adaptation and psychometric evidence for a particular translated population were not supplied (left to the learner, 'for whom').",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-076",
+   "severity": "medium",
+   "location": "11.4, pp. 411–419, anticipation ladder",
+   "summary": "Resemblance, anticipation, influence and identity are presented as a linear ladder of increasing claim strength.",
+   "decision": "fixed",
+   "reason": "11.4 no longer presents a ladder: resemblance, chronological priority, documented transmission and conceptual equivalence are four independent questions; the lesson states that evidence of influence does not establish identity and vice versa; q1 (now asking which statement about the four questions is correct), the match explanation, the common mistake, the summary and the card were rewritten.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-077",
+   "severity": "medium",
+   "location": "11.4, pp. 411–419, Haque and Badri",
+   "summary": "The assignment asks for published claims and cited passages, but only Badri’s subtitle is directly supplied, and Haque’s examples remain unlocated.",
+   "decision": "fixed",
+   "reason": "Partial. 11.4 cites Haque 2004 with issue and pages (JRH 43(4):357-377), separates a title's framing from the argument in the introduction and commentary, and makes the comparison self-checkable by requiring the learner to record, for one claim from each author, the page and the classical source location. Exact passages with pages were not supplied: neither book nor article text was opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-078",
+   "severity": "high",
+   "location": "12.1, pp. 420–428, confidentiality exceptions",
+   "summary": "Abu Dawud 4869 is treated as a general contemporary confidentiality framework.",
+   "decision": "fixed",
+   "reason": "Partial. 12.1 attributes the grading of Abu Dawud 4869 only to named scholars as listed in the hadith data consulted (weak, da'if, per al-Albani, Shu'ayb al-Arna'ut and Zubair Ali Zai) and separates grading from use; adds a box that the three exceptions are a historical text, not an exhaustive list or safeguarding rule, that modern disclosure duties are set by local law and organisational safeguarding policy, and that no rule or fatwa is derived, with neutral help routes. A named commentary and edition for al-Nawawi's exact occasions were not added: no edition was opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-079",
+   "severity": "high",
+   "location": "12.2, pp. 429–438, codes and constructed code",
+   "summary": "The constructed code asks for disclosure of anything suggesting harm, a sweeping trigger; the lesson does not specify lawful basis, proportionate disclosure, minimum necessary information or what to do if the organisation’s designated person is implicated.",
+   "decision": "fixed",
+   "reason": "Partial. 12.2 now explains limits on disclosure (lawful basis, proportionate, minimum necessary, to those who can act), independent routes if the designated person is implicated (local safeguarding or social-care authority, police; emergency services in immediate danger) and local legal variation; the constructed code is labelled not a procedure, and its sweeping 'anything that suggests harm' clause is flagged as a weakness to compare with a dated published policy; a three-tier 'Before you read' notice was added. A dated actual policy was not quoted: none was opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-080",
+   "severity": "high",
+   "location": "12.2, pp. 429–438, capacity",
+   "summary": "The parallel between classical lack of reason and modern capacity is oversimplified.",
+   "decision": "fixed",
+   "reason": "12.2 now says the parallel between the jurists' lack of reason and modern capacity is loose: modern frameworks are described as decision- and time-specific, adults are not presumed incapable because of disability, diagnosis, age or an unwise choice, supported decision-making is noted, details vary by country, and assessing capacity is for those trained and responsible, with no learner to judge another's capacity. Described in general terms without citing a particular statute (none opened).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-081",
+   "severity": "high",
+   "location": "12.3, pp. 439–448, Case A and model",
+   "summary": "The model advises the fictional circle leader to say the burden is not a sign of empty faith and invokes Satan and pure faith.",
+   "decision": "fixed",
+   "reason": "12.3 Case A no longer has the helper tell Samir that the burden is not a sign of empty faith: the helper makes no judgement of his faith either way and offers no theological reassurance (noting that repeated reassurance may feed checking), the long and distressing burden is reason to help him toward a doctor or qualified professional, and no cure is promised; Ibn Qayyim's and al-Nawawi's explanations are kept as attributed history not applied to Samir; the classify item, worked steps 2 and 4 and the summary were changed.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-082",
+   "severity": "high",
+   "location": "12.3, pp. 439–448, Cases B and D",
+   "summary": "The neglected elder lacks food and access to medicines, and a person hears voices with little sleep.",
+   "decision": "fixed",
+   "reason": "12.3 adds three urgency levels (immediate danger or severe inability to meet basic needs: emergency services; urgent: same-day medical, mental-health or safeguarding help; ongoing: referral), marks Case B's lack of food and medicine as a possible urgent unmet need and Case D as possibly needing prompt assessment, says care is not delayed for religious consultation, and keeps no investigation or confrontation; a three-tier 'Before you read' notice was added.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-083",
+   "severity": "medium",
+   "location": "12.3, pp. 439–448, Case C",
+   "summary": "The student is nineteen, an adult; the lesson’s emphasis on keeping meetings from family may suggest family disclosure is automatically appropriate.",
+   "decision": "fixed",
+   "reason": "12.3 Case C now states that Rania is nineteen, an adult whose autonomy and privacy are hers, that nothing means her family must be told, that secrecy and money requests are warning signs and not proof of an offence, and names independent safeguarding or victim-support services and emergency routes without requiring family involvement.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-084",
+   "severity": "medium",
+   "location": "12.4, pp. 449–458, comparative study plan",
+   "summary": "The model plan names broad texts and a modern model but omits the exact passages, edition for al-Munbiji and named critical studies even though the task expressly requires these.",
+   "decision": "fixed",
+   "reason": "Partial. 12-04 now gives the full no-credential statement (not accredited; no degree, diploma, credit, ijaza or licence; qualifies no one), adds a post-drafting self-assessment checklist (located passages actually read, conclusion from evidence, every citation and DOI checked, no invented sample), and gives verified details for the modern sources (Stroebe and Schut 1999, Death Studies 23(3):197-224, DOI 10.1080/074811899201046; Stroebe, Schut and Boerner 2010, CPR 30(2):259-268) as named contrasting scholarship. An edition and pages for al-Munbiji and exact passages were not supplied: no edition was opened; the model plan says the edition is to be named after checking.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-001",
+   "severity": "high",
+   "location": "3.3 (03-03.en.md), pp. 111–118; opening, worked example, q6 and review cards",
+   "summary": "The lesson alternates between an unwanted passing thought and a settled, endorsed attitude.",
+   "decision": "fixed",
+   "reason": "Added a note distinguishing settled, endorsed attitudes from passing thoughts (linked to 3.2's resisted/accepted distinction) and ordinary satisfaction or gratitude from 'ujb, which needs the forgetting of the giver; the worked example now stipulates that Idris dwells on, endorses and acts on each attitude and says the labels would not apply to thoughts he let go; q6 rubric and model add the forgetting condition and say plain gladness at having prayed is not the fault.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 111, 113, 116–118; pre2, self-deception, q4 and common mistakes",
+   "summary": "The exercises teach a rigid author-specific vocabulary distinction, ghirra for al-Muhasibi and ghurur for al-Ghazali, as if each term belonged exclusively to one author.",
+   "decision": "fixed",
+   "reason": "pre2 rewritten: the correct option says the course reports the Ri'aya under ghirra and al-Ghazali's book has ghurur in its title, both from one root; the reversed-term distractor is replaced by 'each author uses only one of the two words', with feedback that a heading is not evidence of exclusive usage; the common mistake was rewritten the same way. The exact Arabic occurrences in both works were not checked (no edition available), so no claim of exclusivity remains.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-003",
+   "severity": "high",
+   "location": "3.4 (03-04.en.md), pp. 120–121, 125–127; table, q4, q6, review cards",
+   "summary": "Unlike 3.2 and 3.3, the self-examination workshop gives a repeated before/during/after monitoring sequence in second-person or imperative language without the same topic-specific warning about compulsive checking.",
+   "decision": "fixed",
+   "reason": "Table converted to attributed past-tense descriptions ('what the author is described as recommending'); the 'hold back if the motive is not sound' suggestion removed from the table and the q6 model; a note before the table says the exercise is textual only, gives no practice and that distressing, repeated self-checking merits qualified mental-health support; q6 prompt, summary and card reworded in the past tense.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-004",
+   "severity": "medium",
+   "location": "3.4, pp. 121–125; five checkpoints, c2 and q3",
+   "summary": "The number of sentences is used as a proxy for the number of claims, and the learner is told to assign each answer one of five moves.",
+   "decision": "fixed",
+   "reason": "Checkpoints now segment by claims, not sentences, with premises and conclusions marked; an answer may make several moves; links may branch; the move table adds 'Reply'; the c2 combined line is split into an objection and its reply; the key idea accepts different justified segmentations; the worked example segments A2 into premises and conclusion; q3 order items reworded.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-005",
+   "severity": "medium",
+   "location": "4.1 (04-01.en.md), pp. 130–132; argument that sorrow is not necessary by nature",
+   "summary": "The prose says that if any step is false the whole falls.",
+   "decision": "fixed",
+   "reason": "Replaced 'if any step is false, the whole falls' with: a false indispensable premise means this argument fails to establish the conclusion, not that the conclusion is false; a step the conclusion does not need can fail without harm; and the learner is asked whether the argument is deductive, inductive or persuasive.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-006",
+   "severity": "high",
+   "location": "4.2 (04-02.en.md), pp. 139–142; fear-of-death paragraph and all dependent comparisons",
+   "summary": "The lesson attributes a completed two-branch argument to al-Razi, including that if the soul survives, the person who has lived justly has grounds for hope in God’s justice.",
+   "decision": "fixed",
+   "reason": "The fear-of-death account was rewritten from Arberry's chapter XX (begins p. 103, checked on the Online Library of Liberty copy): al-Razi sets aside the survival view as needing a long discussion, argues for those who hold that the soul perishes, and only briefly says that the righteous person who fulfils the true religious law need not fear death and the doubter should search; the c-classify items, summary and card follow. A 'read as history' notice distinguishes it from Sunni teaching on death and points anyone troubled by fear of death to a doctor or qualified mental-health professional, and in immediate danger to emergency services.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-007",
+   "severity": "medium",
+   "location": "4.2, pp. 138–140; author and book, rule of reason, c1",
+   "summary": "The assertion that the book gave the genre its name is a historical priority claim with no supporting history of the term.",
+   "decision": "fixed",
+   "reason": "'The work that gave the genre its name' replaced by 'an influential early work to bear the title' with a note that the course does not settle whether it was the first; the chapter list now distinguishes general chapters from chapters on particular faults, using Arberry's chapter titles.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-008",
+   "severity": "medium",
+   "location": "4.2, pp. 139–140; c1 and explanation of hawa",
+   "summary": "The matching key equates hawa with passion that goes unexamined.",
+   "decision": "fixed",
+   "reason": "The hawa matching key changed from 'Passion that goes unexamined' to 'Passion, desire or caprice', so the term is not defined by the course's own gloss of al-Razi's complaint.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-009",
+   "severity": "medium",
+   "location": "4.3 (04-03.en.md), pp. 146–154; introduction and summary of al-Balkhi’s reception",
+   "summary": "The claim that the book was little known for centuries and came into view mostly through one translation conflates modern English-language reception with the entire transmission and study of the Arabic work.",
+   "decision": "fixed",
+   "reason": "The claim that the book was 'little known for centuries' and came into view through one translation was replaced by a limited claim: in current English-language discussion it is known mostly through Badri's translation, and the course does not survey the earlier transmission and study of the Arabic work.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-010",
+   "severity": "medium",
+   "location": "5.1 (05-01.en.md), pp. 164–173; virtue-as-mean paragraph, c1, q6",
+   "summary": "The course says each virtue is a mean between excess and deficiency of a faculty, but its own list treats justice as harmony of the three faculties, without a corresponding fourth faculty.",
+   "decision": "fixed",
+   "reason": "The virtue-as-mean paragraph now pairs three faculties with three mean-virtues and presents justice as the resulting order with no fourth faculty, noting that Miskawayh's treatment of extremes around justice is to be checked in the discourse on justice; the q6 model and a rubric line were revised to match.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-011",
+   "severity": "medium",
+   "location": "5.4 (05-04.en.md), pp. 192–201; seminar tasks on the guide and the child; 9.3, pp. 328–336",
+   "summary": "The learner is asked to treat knowledge, gentleness and a teacher’s apparent personal character as indicators of the suitability of a guide.",
+   "decision": "fixed",
+   "reason": "Handled in 5.4 (box on conditions in a text versus testing a real person, modern safeguards) and in 9.3 ('what it shows' now says identifying an author's listed conditions is reading, not a test of a real person's trustworthiness, and contrasts historical moral qualifications with verifiable modern safeguards); no exercise asks the learner to assess a real guide.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-012",
+   "severity": "high",
+   "location": "6.2 (06-02.en.md), pp. 211–219; teaching and exercises contrasting doubt and desire",
+   "summary": "Doubt in the moral-theological taxonomy can be mistaken for involuntary intrusive doubt or ordinary sincere intellectual questioning.",
+   "decision": "fixed",
+   "reason": "6.2 adds a box separating four senses of 'doubt': the authors' polemical-theological category of shubuhat, honest questions, unwanted involuntary thoughts (lesson 6.3), and distressing intrusive thoughts that may be a clinical matter for a qualified professional; the division applies only to the first, and no person, real or invented, is labelled as having a diseased heart; the c-classify item now names the authors' category instead of 'a persistent doubt', and the q6 rubric and model add the distinction.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-013",
+   "severity": "medium",
+   "location": "7.1–7.2 (07-01/02.en.md), pp. 237–253; al-Tanukhi source descriptions and edition scope",
+   "summary": "The assigned Bray volume is repeatedly described as a selection, but its precise textual coverage is omitted.",
+   "decision": "fixed",
+   "reason": "7.1 and 7.2 now describe Bray's volume as a bilingual Arabic and English edition of the first three chapters of the work (confirmed on the NYU Press page), not a selection or sample; 'Bray's selection' was replaced throughout, and both lessons warn that a story mentioned in descriptions of the whole anthology may not be in it and that claims about the whole need a complete Arabic edition.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-014",
+   "severity": "medium",
+   "location": "7.1, pp. 239–241; Ibn Abi al-Dunya and transmission",
+   "summary": "The statement that a collection gives a sense of what was said to the sorrowful across the early centuries even where the attribution is uncertain needs a distinction between circulation in the compiler’s milieu and historical utterance at the time ascribed.",
+   "decision": "fixed",
+   "reason": "7.1's claim that the collections give a sense of what was said 'across the early centuries even where attribution is uncertain' is replaced by a distinction between historical authenticity, genre and reception: uncertain material is evidence of what the compilation preserves and what circulated in the compiler's milieu, not that the words were spoken at the time ascribed or used in real encounters; a report's standing is cited from a named critic, never graded by the course.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-015",
+   "severity": "medium",
+   "location": "7.3 (07-03.en.md), p. 255; pre2 answer feedback",
+   "summary": "The incorrect ruh option says that ruh has two senses and then states it is not the reality that knows.",
+   "decision": "fixed",
+   "reason": "pre2 rewritten to ask what al-Ghazali's four terms share: the correct option says each has a first, more outward sense and in its second, subtle sense names the one knowing reality; the distractor feedback no longer denies the second sense of ruh or nafs.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-016",
+   "severity": "medium",
+   "location": "7.3, pp. 254–256; source list and guidance on reading Book 32",
+   "summary": "The lesson cites Winter’s Books 22–23 for background and expressly states that it does not translate Book 32, but omits an identifiable published English translation of the actual assigned book.",
+   "decision": "fixed",
+   "reason": "Added Henry T. Littlejohn (trans.), Al-Ghazali on Patience and Thankfulness, Book XXXII (Islamic Texts Society, 2016; paperback ISBN 9781911141310, confirmed on the ITS page) as a source and named it in the text as the English translation of the assigned book. Partial: section locators were not added, since the translation could not be opened.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-017",
+   "severity": "medium",
+   "location": "7.4 (07-04.en.md), pp. 264–273; opening comparison and pre2",
+   "summary": "The recall says weeping is a feeling, whereas weeping is an observable expression or behaviour; grief or sorrow is the feeling.",
+   "decision": "fixed",
+   "reason": "pre2 feedback now says grief is the feeling and weeping one possible outward expression, so neither tears nor their absence shows a person's patience or level of distress.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-018",
+   "severity": "medium",
+   "location": "8.2 (08-02.en.md), pp. 286–288; four kinds of source table and c2",
+   "summary": "The later-retelling row says it cannot establish anything unless it names a checkable source, even though the preceding column correctly says it can establish what a later writer believes or wishes.",
+   "decision": "fixed",
+   "reason": "The later-retelling row and the c-match key now say a later text establishes what it claims and, in context, how a story was received, but not by itself the earlier event; the status scheme adds 'contradicted' beside 'unsupported' and explains the difference, and the c2 classify exercise gains a fourth category with a contradicted item drawn from Dols's judgment as the lesson already reports it.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-019",
+   "severity": "high",
+   "location": "8.3 (08-03.en.md), pp. 292–299; description of legal capacity and guardianship",
+   "summary": "The assertion that a person is never treated as a thing and his property is never forfeit is a universal historical claim inferred from normative doctrine.",
+   "decision": "fixed",
+   "reason": "The universal claim that a person is 'never treated as a thing' and his property 'never forfeit' is replaced by a statement that the manuals' normative doctrine recognises legal personality and ownership, and that how far this was honoured in practice the doctrine cannot show; the key idea is reframed the same way, as what jurists prescribed and not evidence of actual treatment.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-020",
+   "severity": "medium",
+   "location": "8.4 (08-04.en.md), pp. 301–308; wise fool and holy fool, c1",
+   "summary": "The prose insists the literary and religious figures must not be merged, while c1 feedback says three figures overlap in the sources.",
+   "decision": "fixed",
+   "reason": "8.4 now distinguishes the genre of a passage, the claim made about a person and the historical person behind it; the three figures are presented as lenses rather than boxes, overlapping labels are allowed where justified, and historical words for madness are said to be neither diagnoses nor sanctity tests; the c1 prompt and explanation were rewritten to match.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-021",
+   "severity": "high",
+   "location": "9.3 (09-03.en.md), pp. 329–331; saying about Satan as teacher and tree/gardener",
+   "summary": "The course supplies two specific traditional images while leaving attribution to the learner: that someone without a teacher has Satan as teacher and that an untended tree bears unsweet fruit.",
+   "decision": "fixed",
+   "reason": "The two aphorisms (no teacher means Satan as teacher; the untended tree) were removed because their wording and speaker could not be established in an edition; the lesson explains that such sayings are reported Sufi aphorisms, not hadith or binding Sunni doctrine, and are neither claims of exclusive spiritual authority nor obligations to submit; the c-classify item using the tree image was replaced with the manuals' argument.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-022",
+   "severity": "high",
+   "location": "10.3 (10-03.en.md), pp. 365–373; description of Mantle of Mercy and source selection; 10.4",
+   "summary": "The anthology includes explicitly non-Sunni perspectives, including Sameer Ali’s chapter on grief as a Shi’a chaplain, and the course’s generic description of chaplains drawing on Islamic sources gives learners no chapter-level labels for these perspectives.",
+   "decision": "fixed",
+   "reason": "10.3 adds a box on perspective: the volume includes chaplains writing outside the Sunni frame, with Sameer Ali's 'Lasting Grief' identified, per the publisher's description, as a hospice chaplain drawing on Shi'a teachings on grief; learners label documented perspectives, keep individual pastoral theology apart from Sunni scholarly material, put Sunni material first in doctrinal comparisons, and do not guess undocumented perspectives; the summary follows.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-023",
+   "severity": "medium",
+   "location": "11.2 (11-02.en.md), pp. 394–396; Rothman model paragraph and c1",
+   "summary": "The heart is described as a central organ of knowing and responding in a proposed model of the soul.",
+   "decision": "fixed",
+   "reason": "11.2 now gives the 2018 article's four categories and four aspects from its Table 1, quotes participants' description of the qalb as the 'spiritual center' and says it is a spiritual/psychological concept, not anatomy (consistent with 2.1); the nafs is shown as both an aspect ('lower self' in the article's table) and the subject of the three stages, to be compared with al-Ghazali's two senses; the match exercise drops the unverified 'body (jism)' and the collapsed 'self or lower self' key.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-024",
+   "severity": "medium",
+   "location": "11.3 (11-03.en.md), pp. 403–405; teaching on positive/negative coping, q6 and model",
+   "summary": "The lesson presents the claim that the labels are partly named for associations with outcomes and therefore may be circular as a criticism raised in the literature, without identifying a critic or showing that the scoring itself includes outcome items.",
+   "decision": "fixed",
+   "reason": "The circularity point is no longer presented as a criticism raised in the literature: it is a question for learners, explicitly with no published critique identified; the lesson explains that an independently measured outcome is not circular because a predictor carries a label, and separates item-content overlap and criterion contamination as the real tests; the 1998 pattern study (JSSR 37(4), DOI 10.2307/1388152) and the 2011 Brief RCOPE paper are cited; q6 rubric and model updated.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-025",
+   "severity": "medium",
+   "location": "11.3, pp. 404–405; reliability and validity paragraph",
+   "summary": "The ruler analogy equates reliability with consistent results and validity with measuring what the instrument claims to measure, without distinguishing types of reliability or evidence supporting validity for a particular interpretation and population.",
+   "decision": "fixed",
+   "reason": "The ruler analogy is replaced: reliability is split into internal consistency and test-retest; validity is defined as evidence for a given use and population that does not carry over automatically to another translation or population; two fictional numerical examples (a scale consistently 3 kg heavy; a coping score that changes because coping changed) are added; the lesson states that no learner completes any coping, clinical or spiritual self-assessment.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-026",
+   "severity": "medium",
+   "location": "11.3, pp. 404–405; PMIR description",
+   "summary": "The text speculates about the domains of an available named instrument instead of naming its seven published factors.",
+   "decision": "fixed",
+   "reason": "The PMIR description now uses the abstract of Abu-Raiya, Pargament, Mahoney and Stein 2008 (IJPR 18(4):291-315, DOI 10.1080/10508610802229270, checked via OpenAlex): 60 items; three separate stages (25 interviews, 64 pilot participants from the US and Israel, 340 in an international Internet-recruited final sample, not representative by default); the seven published factors named, including Punishing Allah Reappraisal and Islamic Religious Conversion.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-027",
+   "severity": "high",
+   "location": "12.3 (12-03.en.md), pp. 439–448; Case D, q7 and model",
+   "summary": "The q7 model juxtaposes a person hearing voices with Ibn Qayyim’s historical account of two kinds of falling sickness and says the course takes no side between the readings.",
+   "decision": "fixed",
+   "reason": "The falling-sickness account was removed from Case D, the q7 rubric and model (and the now-unused Zad al-ma'ad source from the lesson); the lesson states that neither historical texts nor the fictional description establishes a cause, that historical views on unseen causes lack the standing of a clinical assessment, and that no religious assessment or diagnosis is made; urgent referral is kept and the q7 model now meets its 100-word minimum (141 words).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-028",
+   "severity": "medium",
+   "location": "12.4 (12-04.en.md), pp. 449–458; criteria/plan mapping and key idea",
+   "summary": "The lesson claims that a plan filling seven parts already answers the rubric.",
+   "decision": "fixed",
+   "reason": "The key idea and summary no longer say a complete plan answers the rubric: a complete plan only ensures nothing is left out, while the rubric judges the finished study's accuracy, exact sources, explanatory comparison and argument; a new worked step adds a text-based self-check after drafting (evidence actually read, reasoned conclusion, every citation verified).",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-029",
+   "severity": "medium",
+   "location": "12.4, pp. 450–458; boundary/limits and q7 model",
+   "summary": "The model limits paragraph refers to the modern study’s design and sample, but the exemplar plan selects Stroebe and Schut’s 1999 theoretical model article.",
+   "decision": "fixed",
+   "reason": "12.4 now distinguishes a conceptual model article, an empirical study and a review in the statement of limits; the model plan and the q7 model label Stroebe and Schut 1999 as a conceptual model article with no sample of its own, judged by its theoretical claims and cited evidence; no sample is invented.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  },
+  {
+   "id": "ESP510-R2-030",
+   "severity": "low",
+   "location": "4.4 q6; 6.2 q6; 7.2 q7; 8.2 q6 and q7; 8.3 q7; 8.4 q7; 12.4 q6 (files 04-04, 06-02, 07-02, 08-02, 08-03, 08-04 and 12-04)",
+   "summary": "Eight model responses fail their own min_words field under a whitespace-token count of the extracted model text: 4.4 q6 96/100; 6.2 q6 109/110; 7.2 q7 109/110; 8.2 q6 115/120; 8.2 q7 119/120; 8.3 q7 112/120; 8.4 q7 97/100; 12.4 q6 103/120.",
+   "decision": "fixed",
+   "reason": "Every respond model now meets its min_words, checked by script across all 48 lessons: lengthened with substantive content in 04-04, 06-02 q6, 07-02 q7, 08-02 q6 and q7, 08-03 q7, 08-04 q7, 12-03 q7 and 12-04 q6 (139 words) and q7; no model needed the shortened label.",
+   "commit": "eee84894343bc820f5a68fda6f70b4fcfc341794"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03",
+   "02-01",
+   "02-02",
+   "02-03",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-02",
+   "04-03",
+   "05-02",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-03",
+   "07-04",
+   "08-02",
+   "08-04",
+   "09-03",
+   "11-02",
+   "11-04",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

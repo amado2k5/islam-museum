@@ -1,0 +1,1192 @@
+{
+ "course": "DSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 521,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T20:34:27Z",
+  "chat_ended": "2026-12-12T20:50:09Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (82 findings): ChatGPT extracted the whole 521-page PDF and read the specification and lessons 1.1 to 3.2 closely, the rest selectively. Round 2 (43 findings, ids DSP511-R2-*): a selective second pass at our request over lessons 3.3 to 12.4, none certified as read line by line. Model not shown in the interface. Every code sample runs and prints what the lesson shows. Research figures were confirmed on opened pages (article PDFs, OpenAlex and library records, the Ibn al-Salah and al-Nawawi texts); figures that could not be confirmed, or recomputed from data in the lesson, were left out and the findings marked partial.",
+  "review_file": "reviews/DSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/DSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 32,
+   "medium": 86,
+   "low": 7
+  },
+  "total": 125,
+  "by_decision": {
+   "fixed": 125,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "DSP511-001",
+   "severity": "medium",
+   "location": "Specification, pp. 3–20",
+   "summary": "The 80-hour total is arithmetically correct: 48 × 70 + 12 × 80 + 300 + 180 = 4,800 minutes exactly.",
+   "decision": "fixed",
+   "reason": "Module 12 practice now says to start the record early, that elapsed time is not study time, and that a learner on a compressed schedule may use the simulated record the lessons supply (12.2); no four-week gate added.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-002",
+   "severity": "medium",
+   "location": "Specification, readings r1–r22; all modules",
+   "summary": "Core citations frequently lack chapter/page/section locators and stable open links; the course repeatedly asks the learner to check the author’s own remembered claims.",
+   "decision": "fixed",
+   "reason": "partial: scope_notes now say library or onsite readings are optional and that lessons carry attributed accounts; no chapter or page locators were added because none were confirmed on an opened page.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-003",
+   "severity": "medium",
+   "location": "Specification, terms; lessons 1.4, 10.2",
+   "summary": "Random assignment is defined as making groups alike; it balances measured and unmeasured pretreatment characteristics in expectation, not in each realised finite trial.",
+   "decision": "fixed",
+   "reason": "Glossary entries for control group and random assignment rewritten (balance in expectation, measured and unmeasured), and 1.4 definitions aligned.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-004",
+   "severity": "high",
+   "location": "Specification, assessment authentic rubric; 12.3",
+   "summary": "Requires uncertainty of each statistic at the highest rubric level without teaching uncertainty intervals for alpha, D, kappa or item correlations.",
+   "decision": "fixed",
+   "reason": "partial: rubric top level and 12.3 now ask for uncertainty only where a method is taught, plus a note of small-sample instability; publication replaced by a reproducible record that is shared only if the learner chooses, never personal logs; no bootstrap worked example added.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-005",
+   "severity": "medium",
+   "location": "Specification, term summative assessment; 1.2",
+   "summary": "Summative assessment is repeatedly defined as certifying achievement.",
+   "decision": "fixed",
+   "reason": "Summative assessment redefined in the glossary and in 1.2 as summarising learning at a point, which may or may not certify.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-006",
+   "severity": "medium",
+   "location": "1.1, worked example steps 3–5, pp. 26–27",
+   "summary": "A plain answer key is asserted to be reliable, but a stable marking rule is only scoring consistency, not evidence of score reliability.",
+   "decision": "fixed",
+   "reason": "1.1 now distinguishes scoring consistency from reliability, and a one-point gap is described as uncertain.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-007",
+   "severity": "high",
+   "location": "1.1, pp. 25, 29–30; 2.1 pre1",
+   "summary": "An ijaza is generalized as an attestation that a named person read or heard a named text.",
+   "decision": "fixed",
+   "reason": "1.1 describes the ijaza as a permission; a bare licence attests no hearing, reading or competence.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-008",
+   "severity": "high",
+   "location": "1.2, pp. 33–34, table and formative reading",
+   "summary": "A change on the same q4 from 1/8 to 6/8 is said to show that teaching worked; the same item was repeated, and no comparison or control for guessing/practice exists.",
+   "decision": "fixed",
+   "reason": "1.2 no longer reads the repeated q4 change from 1/8 to 6/8 as showing that teaching worked.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-009",
+   "severity": "low",
+   "location": "1.2, p. 33, summative reading",
+   "summary": "Pass marks are cross-referenced to module 10, but the cut-score lesson is 9.3.",
+   "decision": "fixed",
+   "reason": "Cross-reference corrected from module 10 to lesson 9.3.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-010",
+   "severity": "medium",
+   "location": "1.2, pp. 34–39, c3 and checklist",
+   "summary": "Identical timing/conditions are presented as a requirement for fairness, without accommodations; formative tests are described as necessarily short and summative tests as long/rare.",
+   "decision": "fixed",
+   "reason": "1.2 states standard conditions with accommodations; the c3 item text, checklist, summary and card revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-011",
+   "severity": "medium",
+   "location": "1.3, pp. 45–46, source paraphrase",
+   "summary": "Roediger and Karpicke Experiment 1 is described as using 5-minute and 1-week delays but omits the 2-day group.",
+   "decision": "fixed",
+   "reason": "1.3 passage rewritten from the opened Roediger and Karpicke PDF: 120 students, three delay groups (5 minutes, 2 days, 1 week), no feedback, method on pp. 250-251.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-012",
+   "severity": "high",
+   "location": "1.3, pp. 44–49, c4, q1, summary, cards",
+   "summary": "Immediate test performance is repeatedly said to overstate learning categorically; familiar exposure is keyed as raising performance only, and a good score supposedly shows the explanation was clear.",
+   "decision": "fixed",
+   "reason": "1.3 heading, c4 categories, q1 and q3 options, summary and cards now say an immediate test may overestimate later retention, with the reverse case noted.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-013",
+   "severity": "low",
+   "location": "1.3, pp. 43–44, constructed table",
+   "summary": "Displayed B means 12.33 and 11.17 subtract to 1.16, whereas loss is printed 1.17.",
+   "decision": "fixed",
+   "reason": "Rounding note added for the constructed table, with the totals stated.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-014",
+   "severity": "high",
+   "location": "1.4, pp. 54–59, worked example and q6 model",
+   "summary": "The allegedly honest rewrite inserts unsupported details: 30 completers, same form, published scores, no comparison, immediate post-test.",
+   "decision": "fixed",
+   "reason": "1.4 worked step 5 now uses only the facts supplied, with a conditional richer version; q6 model rewritten.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-015",
+   "severity": "high",
+   "location": "1.4, pp. 52–60, rule and q3",
+   "summary": "Measure, comparison and published data are treated as sufficient for a claim of benefit.",
+   "decision": "fixed",
+   "reason": "1.4 now presents measure, comparison and available data as a minimum transparency checklist that does not show cause; confounded comparisons described; q3 revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-016",
+   "severity": "low",
+   "location": "1.4, p. 54, effect-size example",
+   "summary": "The large-sample d interval is reported without its formula at this point.",
+   "decision": "fixed",
+   "reason": "SE(d) formula added with worked numbers (SE 0.468, interval -0.04 to 1.80), recomputed; a raw difference is described as interpretable in the test's units.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-017",
+   "severity": "high",
+   "location": "2.1, pp. 62–71, ladder, c1, q5, summary/cards",
+   "summary": "The order in Ibn al-Salah’s chapter is misrepresented as a strict evidential ranking in which bare ijaza stands above all munawala.",
+   "decision": "fixed",
+   "reason": "2.1 rewritten: the modes are his order of exposition with attributed disagreements, not a strict ladder; c1, q5, summary and cards changed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-018",
+   "severity": "high",
+   "location": "2.1, pp. 62–65, pre2, c2, q1 and cards",
+   "summary": "Reading to the shaykh is said to establish the named student’s own performance.",
+   "decision": "fixed",
+   "reason": "2.1 notes, from the opened Wikisource text, that reading back covers another person reading while the student listens; pre2, c2 and cards revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-019",
+   "severity": "high",
+   "location": "2.1, pp. 63–66, modes 4–7",
+   "summary": "Correspondence is reduced to a message with permission; munawala and correspondence can be with or without ijaza, and scholars differed on the latter forms.",
+   "decision": "fixed",
+   "reason": "Munawala, correspondence, informing and bequest now described with and without licence and with the disputes Ibn al-Salah reports (confirmed on Wikisource, type 24).",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-020",
+   "severity": "high",
+   "location": "2.1, pp. 65–66, licence conditions, c4 and cards",
+   "summary": "Recommendations and disputed conditions are presented as universally required by Ibn al-Salah, including fitness of the licensee and a definite work.",
+   "decision": "fixed",
+   "reason": "Licence conditions now separate what Ibn al-Salah prefers from the stricter views he reports (al-Hafiz Abu Umar; Malik via Abu al-Walid ibn Bakr), and the child licence is described as disputed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-021",
+   "severity": "medium",
+   "location": "2.1, pp. 64–65, q3 and review card",
+   "summary": "The course infers that all authorities in the hearing-versus-reading dispute shared one criterion, “constraining error.” It explicitly admits its rationale is speculative but later tests it as historical fact.",
+   "decision": "fixed",
+   "reason": "q3 and the card rewritten to report the three named views on hearing against reading without a shared criterion inferred.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-022",
+   "severity": "high",
+   "location": "2.2, pp. 73–81, definition of precision and q1",
+   "summary": "Dabt is repeatedly equated with exact word-for-word reproduction, although the same lesson acknowledges transmission by meaning by a person who knows what alters meaning.",
+   "decision": "fixed",
+   "reason": "2.2 defines dabt as accuracy, distinguishes dabt al-sadr and dabt al-kitab, and reports the transmission-by-meaning dispute (Wikisource, type 26).",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-023",
+   "severity": "medium",
+   "location": "2.2, pp. 74–76, “How a reading back was done”",
+   "summary": "A fixed public standard, immediate correction, single sitting and a teacher’s go/no-go decision are asserted as general features of historical reading back.",
+   "decision": "fixed",
+   "reason": "partial: the description of a reading back is softened to 'one form described in the manuals', with correction that 'can be' immediate; no specific manuscript records were cited.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-024",
+   "severity": "low",
+   "location": "2.2, pp. 76–78, binomial example and worked step 5",
+   "summary": "The observed 2/300 rate is rounded to 0.7 per 100 and the 16% probability is calculated for p=0.007, not the exact estimate p=2/300.",
+   "decision": "fixed",
+   "reason": "Binomial step recomputed at p = 2/300 (14.2 per cent), with 16.1 per cent at 0.7 shown as the rounded variant.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-025",
+   "severity": "medium",
+   "location": "2.2, pp. 75–81, repeat hearing and collation",
+   "summary": "Repeated hearings and collation are presented as the scholars’ answer to measurement sampling noise.",
+   "decision": "fixed",
+   "reason": "Repeated hearing and collation are labelled a modern analogy, not the scholars' stated reason.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-026",
+   "severity": "high",
+   "location": "2.3, pp. 83–91, conditions for giving opinions",
+   "summary": "The qualifications of muftis are compressed into a generic list.",
+   "decision": "fixed",
+   "reason": "2.3 now follows al-Nawawi's independent and non-independent muftis in four states (OpenITI text, quoting Ibn al-Salah), keeping permission, competence, appointment and standing apart.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-027",
+   "severity": "medium",
+   "location": "2.3, pp. 87–88, composed licence and worked steps 1–4",
+   "summary": "Model says eight years of study of the one book and several judges assessed performance.",
+   "decision": "fixed",
+   "reason": "Worked steps 1, 2 and 7 corrected: a witness is not a rater, and eight years is attendance, not assessed performance.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-028",
+   "severity": "medium",
+   "location": "2.3, pp. 86–91, Ottoman hierarchy",
+   "summary": "The Ottoman progression is presented as a single universal linear path beginning with the fifteenth-century hierarchy headed by the Shaykh al-Islam.",
+   "decision": "fixed",
+   "reason": "partial: the Ottoman sequence is now 'one stylised route'; no page references added.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-029",
+   "severity": "medium",
+   "location": "2.3, pp. 87, 89–91, debated comparison",
+   "summary": "Unnamed historians are said to doubt Makdisi’s influence thesis; Berkey’s description of personal licences does not itself establish that he rejected the proposed transmission to Europe.",
+   "decision": "fixed",
+   "reason": "partial: the unnamed historians were removed from the Makdisi debate; no named critic is cited because none was confirmed on an opened page.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-030",
+   "severity": "medium",
+   "location": "2.4, pp. 93, 97, q1, summary/cards",
+   "summary": "The saying about ijaza making travel pointless is assigned to Shu‘ba alone, though Ibn al-Salah explicitly reports it from the two Shafi‘i jurists Husayn al-Marwazi and Abu al-Hasan al-Mawardi and then reports it also from Shu‘ba and others.",
+   "decision": "fixed",
+   "reason": "The travel saying is attributed, as on Wikisource type 24, to al-Qadi Husayn al-Marwazi and al-Mawardi, and also reported from Shu'ba and others; q1, model, summary, cards and mistakes changed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-031",
+   "severity": "high",
+   "location": "2.4, pp. 94–100, c2, q5 and cards",
+   "summary": "The modern three-question rubric is turned into a general Sunni criterion of validity for ijaza, implying all permissions require prior contact and observed fitness.",
+   "decision": "fixed",
+   "reason": "The three-question rubric is labelled a modern course tool, and authenticity, validity under a named view, reception and competence are kept distinct; c2 and q5 revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-032",
+   "severity": "high",
+   "location": "2.4, p. 100, Common mistakes",
+   "summary": "The course claims many licences rested on real study “as lesson 2.3’s constructed example shows.” A fictional record cannot establish historical frequency or existence.",
+   "decision": "fixed",
+   "reason": "The claim that many licences rested on real study, resting on a fictional example, was removed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-033",
+   "severity": "medium",
+   "location": "2.4, pp. 94–95, terminology",
+   "summary": "A licence or career appointment is treated literally as a score, and connection is labelled construct-irrelevant variance.",
+   "decision": "fixed",
+   "reason": "Construct-irrelevant variance is labelled an analogy; the table, paragraph and c2 cloze rewritten.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-034",
+   "severity": "medium",
+   "location": "3.1, pp. 103–111, evidence and consequences",
+   "summary": "All consequences of testing are loosely treated as validity evidence.",
+   "decision": "fixed",
+   "reason": "3.1 compares the broad treatment of consequences with the Standards' narrower reading.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-035",
+   "severity": "high",
+   "location": "3.1, pp. 106, 109–110, q7 model",
+   "summary": "The fairness section says DIF tools belong to a later module (11.2, not immediately identified).",
+   "decision": "fixed",
+   "reason": "DIF cross-reference names lesson 11.2; the q7 model is now a hypothetical plan for the learner alone.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-036",
+   "severity": "medium",
+   "location": "3.2, pp. 115–118, SEM preview and weakest link",
+   "summary": "The ±1 SEM range around 15 is used to infer uncertainty without identifying its approximate 68% coverage under normal constant error.",
+   "decision": "fixed",
+   "reason": "3.2 states the one-SEM band at about 68 per cent, gives the 95 per cent band (plus or minus 3.22, 11.8 to 18.2) and notes conditional precision.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-037",
+   "severity": "medium",
+   "location": "3.2, pp. 116–118, table and worked step 7",
+   "summary": "Content proximity is rated well-supported extrapolation without actual performance evidence, and the repair proposes observing only admitted learners, whose restricted range excludes those wrongly rejected.",
+   "decision": "fixed",
+   "reason": "Use 1 extrapolation rated 'Preliminary'; worked step 7 addresses range restriction and proposes a study only.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-038",
+   "severity": "medium",
+   "location": "3.3, lab, correlation example",
+   "summary": "Near-perfect .99 correlation of reading ability with 14 reading items and zero typing association are idealised; a learner cannot infer real-world magnitude or fairness from these constructed correlations.",
+   "decision": "fixed",
+   "reason": "3.3 data labelled hand-written and idealised with no seed; a runnable Python correlation block added that prints the table's values.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-039",
+   "severity": "medium",
+   "location": "3.4, validity argument workshop",
+   "summary": "A paper validity argument can specify evidence but cannot establish actual validity of the learner’s newly written test.",
+   "decision": "fixed",
+   "reason": "3.4 table now separates evidence provided, not yet gathered and proposed; the argument specifies evidence and does not claim validity.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-040",
+   "severity": "medium",
+   "location": "4.1, classical test theory, glossary and formula",
+   "summary": "True score is described as the real amount of ability, or as fixed across parallel tests, without consistently distinguishing the expected score for a specified measurement procedure from an underlying construct.",
+   "decision": "fixed",
+   "reason": "True score defined as T = E(X | person) and as procedure-specific in 4.1 and the glossary.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-041",
+   "severity": "medium",
+   "location": "4.2, pp. 155–164, interpretation of alpha",
+   "summary": "Alpha is described as a share of common signal, and very easy/hard items as unable to separate learners.",
+   "decision": "fixed",
+   "reason": "4.2 reframes alpha through covariances, adds a negative-alpha example (-4) and the undefined case, notes that easy items may be informative, and states tau-equivalence and uncorrelated errors.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-042",
+   "severity": "medium",
+   "location": "4.3, SEM lab",
+   "summary": "Using a symmetric normal-error band on a bounded discrete score can imply impossible scores and an unconditional SEM can conceal variation at the cut.",
+   "decision": "fixed",
+   "reason": "4.3 bands now framed as covering the true score, with clipping not restoring coverage and the continuous approximation stated.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-043",
+   "severity": "medium",
+   "location": "4.4, split-half and length predictions",
+   "summary": "The Spearman–Brown correction is applied to odd/even halves of a five-item test, which have different lengths and maximum scores.",
+   "decision": "fixed",
+   "reason": "4.4 now says the odd/even split of five items gives unequal, non-parallel halves, so 2r/(1+r) is an illustrative approximation only, and a proper split needs parallel halves.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-044",
+   "severity": "medium",
+   "location": "5.1, Constructed-response items, c3",
+   "summary": "The claim that an explain/compare/describe outcome must always use constructed response ignores scenario-based selected-response items that can assess reasoning or recognition of explanations.",
+   "decision": "fixed",
+   "reason": "5.1 and 5.2 say the format follows the evidence the inference needs: scenario-based selected response can show recognition or evaluation, construction is needed to show production.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-045",
+   "severity": "medium",
+   "location": "5.2, blueprint workshop; specification O3",
+   "summary": "Counts of items can be an inadequate blueprint for a rubric-scored extended task because its point weight and cognitive demand may differ from a one-point item.",
+   "decision": "fixed",
+   "reason": "5.2 adds columns for points, share of score, time and cognitive demand for rubric-scored tasks, with coverage checked by count and by point weight.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-046",
+   "severity": "medium",
+   "location": "5.3, upper/lower groups and item correlations",
+   "summary": "Sorting by total including the item introduces part-whole effects into D as well as the uncorrected point-biserial; in small groups a tie-break can alter the index.",
+   "decision": "fixed",
+   "reason": "5.3 frames Kelley's 27 per cent as a heuristic under a normal criterion, adds tie reporting, the part-whole effect on D and a rest-score sensitivity check.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-047",
+   "severity": "high",
+   "location": "5.4, re-keying item 6",
+   "summary": "A wrong key is inferred from distractor behavior; the printed re-keyed item has p=.30 and D=1.0, which looks excellent partly because groups are re-ranked on the changed item.",
+   "decision": "fixed",
+   "reason": "5.4 explains that D = 1.00 after re-keying is partly an artefact of re-formed groups (0.67 on the original groups, recomputed), names the corrected correlation as the fairer figure, and says only the source can justify the key.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-048",
+   "severity": "medium",
+   "location": "6.1, levels and shuffle test",
+   "summary": "Four levels are claimed sufficient; two supposedly cannot show progress and six/seven cannot be distinguished.",
+   "decision": "fixed",
+   "reason": "6.1 no longer fixes four levels as sufficient; the number of levels is chosen for the task and tested in trial marking; summary and one 'why' line changed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-049",
+   "severity": "medium",
+   "location": "6.2, agreement and kappa",
+   "summary": "Chance agreement in kappa is modelled from the two marginal distributions, not a direct measurement of actual guessing.",
+   "decision": "fixed",
+   "reason": "6.2 describes chance agreement as an independence null model from the margins and asks for the full table, po, kappa and the weights.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-050",
+   "severity": "medium",
+   "location": "6.3, training raters, simulation of double marking",
+   "summary": "A reduction from error SD 1.0 to about .70 for double marking assumes independent equal-variance zero-mean errors.",
+   "decision": "fixed",
+   "reason": "6.3 adds Var((E1+E2)/2) = (Var E1 + Var E2 + 2 Cov)/4 with a correlated-error example (correlation 0.5 gives SD 0.87, not 0.71) and states the simulation's assumptions.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-051",
+   "severity": "high",
+   "location": "6.4, research on self-assessment, Panadero paragraph",
+   "summary": "Panadero, Jonsson and Botella’s 2017 paper is described as four meta-analyses including performance.",
+   "decision": "fixed",
+   "reason": "6.4 reports the abstract as confirmed on the British Library record: 19 studies, 2,305 students, three SRL meta-analyses (0.23, 0.65, 0.43) and one on self-efficacy (0.73), with no separate achievement meta-analysis; c-classify item revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-052",
+   "severity": "medium",
+   "location": "7.1, one scale, separation",
+   "summary": "Ability and item difficulty entering through their difference does not by itself ensure sample-independent item estimates; the Rasch property depends on model fit, connected design, calibration and identification.",
+   "decision": "fixed",
+   "reason": "7.1 states that specific objectivity holds only with model fit, a connected design and calibration, with an arbitrary origin, sampling error and no guaranteed invariance across groups.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-053",
+   "severity": "low",
+   "location": "7.2, probability lab",
+   "summary": "A formula written as 1/(1+exp(−(theta−b))) is mathematically correct but numerical overflow is possible for extreme negative differences.",
+   "decision": "fixed",
+   "reason": "7.2 notes overflow below about -710 and gives the stable branch (exp(x)/(1+exp(x)) for x < 0), checked in Python; a table of points is offered as a full alternative to drawing.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-054",
+   "severity": "medium",
+   "location": "7.3, assumptions and misfit",
+   "summary": "Equal discrimination and local independence are presented at outline level; local independence must be conditional on the latent variable, not unconditional zero correlations.",
+   "decision": "fixed",
+   "reason": "7.3 states local independence as conditional on ability, adds the testlet case, Yen's Q3 residual correlations as the diagnostic and polytomous scoring as a remedy.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-055",
+   "severity": "medium",
+   "location": "7.4, item bank, anchors and adaptive testing",
+   "summary": "Large anchor-gap differences are treated as proof an anchor changed meaning; estimation error or local misfit can also create discrepancies.",
+   "decision": "fixed",
+   "reason": "7.4 treats anchor discrepancies as flags to compare with standard errors and fit, adds linking error, and says a link alone does not make decisions comparable.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-056",
+   "severity": "medium",
+   "location": "8.1, Fuchs and Fuchs example",
+   "summary": "The .70 estimate is accurate, but calling it a strong source for its setting without reporting the 21 studies, 96 effects and variable study quality obscures dependence and limitations.",
+   "decision": "fixed",
+   "reason": "8.1 reports 21 studies, 96 effect sizes and a weighted mean of 0.70 (abstract via OpenAlex), notes dependence and moderators, and says it is not evidence about autonomous adults.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-057",
+   "severity": "medium",
+   "location": "8.1, percentile effect-size conversion",
+   "summary": "Percentile statements for d=.2/.4/.7 assume normally distributed comparison scores and a common SD.",
+   "decision": "fixed",
+   "reason": "8.1 states the normal, common-SD assumption for Phi(d) and adds the probability of superiority Phi(d/sqrt 2): about 56, 61 and 69 per cent, recomputed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-058",
+   "severity": "low",
+   "location": "8.2, Kingston and Nash; Wiliam 2004",
+   "summary": "The paper counts and mean effects are left approximate with a directive to verify before quoting.",
+   "decision": "fixed",
+   "reason": "partial: Kingston and Nash now give 13 studies, 42 independent effect sizes, weighted mean 0.20 and median 0.25 (abstract via OpenAlex), and Wiliam et al. 0.32 with 24 teachers in six schools; the 0.16-0.48 interval was not found on the opened page and is not given.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-059",
+   "severity": "medium",
+   "location": "8.2, later Black and Wiliam definition",
+   "summary": "The lesson interprets “better than decisions ...",
+   "decision": "fixed",
+   "reason": "8.2 now says the 2009 definition counts a better-founded decision even when it is the same decision.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-060",
+   "severity": "medium",
+   "location": "8.3, Kluger and DeNisi discussion",
+   "summary": "The negative-feedback result is discussed as if it directly established learning effects.",
+   "decision": "fixed",
+   "reason": "8.3 reports 607 effect sizes, 23,663 observations and d = 0.41 (abstract via OpenAlex), says the outcome is performance across settings, not durable learning or online adult study, and retitles the section heading.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-061",
+   "severity": "medium",
+   "location": "8.4, automatic feedback workshop",
+   "summary": "The text says free-text feedback can offer only a model and checklist.",
+   "decision": "fixed",
+   "reason": "8.4 adds rule-based numeric, symbolic and structured checks and learner-run diagnostics as forms of automatic text feedback; card revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-062",
+   "severity": "medium",
+   "location": "9.1, Bloom two sigma",
+   "summary": "Comparing average tutored learners to the 98th percentile is dependent on distribution assumptions and not a universal guarantee; teaching conditions bundle tutoring, corrective practice and time.",
+   "decision": "fixed",
+   "reason": "9.1 states the normality assumption behind the 98 per cent reading and that the tutoring condition bundles tutoring, correctives and extra time (Bloom PDF opened and OCR-read).",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-063",
+   "severity": "medium",
+   "location": "9.2, Kulik et al. citation",
+   "summary": "The lesson asserts that the abstract gives 0.52.",
+   "decision": "fixed",
+   "reason": "9.2 no longer gives 0.52; it reports 108 controlled evaluations and positive effects on examinations with no single mean in the abstract (OpenAlex); table, passage, worked example, q6, summary and card revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-064",
+   "severity": "medium",
+   "location": "9.2, VanLehn comparison",
+   "summary": "The answer-based .31 comparison was imported from Kulik and Kulik (1991), rather than generated by the same set of tutoring experiments.",
+   "decision": "fixed",
+   "reason": "VanLehn now given as 0.79 and 0.76 from his abstract; the answer-based and substep figures were removed rather than attributed, and similar means are not presented as formal equivalence.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-065",
+   "severity": "medium",
+   "location": "9.3, Angoff uncertainty and Bookmark",
+   "summary": "A t interval over five judges assumes independent draws from a meaningful judge population; judges selected purposively and trained together may not satisfy this.",
+   "decision": "fixed",
+   "reason": "9.3 states the independent-judges assumption behind the t interval, and that RP67 uses ln(0.67/0.33) = 0.708, not ln 2 = 0.693 (cuts would be 0.015 lower), recomputed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-066",
+   "severity": "medium",
+   "location": "9.4, retakes",
+   "summary": "Independent repeated chances assume unchanged ability and error independence; real practice/feedback may improve genuine knowledge as well as item familiarity.",
+   "decision": "fixed",
+   "reason": "9.4 states the unchanged-ability and independent-error assumptions, notes that practice can raise real knowledge, and that a later pass on a new form with delayed confirmation may be stronger evidence.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-067",
+   "severity": "medium",
+   "location": "10.1, threats and regression",
+   "summary": "Regression toward the mean is sometimes treated as an inevitable individual drift, rather than an expectation for extreme groups under imperfect repeated measurement.",
+   "decision": "fixed",
+   "reason": "10.1 now presents regression as an expectation for groups chosen for extreme scores on an imperfect measure, not an individual drift; matching item and card revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-068",
+   "severity": "medium",
+   "location": "10.2, causal designs",
+   "summary": "Difference-in-differences cannot establish its parallel-trends assumption from a single before measurement, and a cutoff design requires continuity/no manipulation plus appropriate local specification.",
+   "decision": "fixed",
+   "reason": "10.2 says parallel trends cannot be checked from one before-measurement, and adds continuity, no manipulation and local-specification sensitivity for the cut-off design; crossover already limited to non-durable effects.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-069",
+   "severity": "medium",
+   "location": "10.3, pooled SD definition",
+   "summary": "The first sentence says pooled SD is a weighted average of SDs, though the formula correctly takes the square root of a weighted average of variances.",
+   "decision": "fixed",
+   "reason": "10.3 defines the pooled SD as the square root of a weighted average of variances, with brackets corrected, and states the equal-variance condition, naming Welch as the alternative.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-070",
+   "severity": "medium",
+   "location": "10.4, pre-specified plan",
+   "summary": "A plan written before data exist does not by itself prevent selective reporting; it needs a dated/versioned record, documented deviations and a distinction between exploratory and confirmatory analysis.",
+   "decision": "fixed",
+   "reason": "10.4 adds dated and versioned records, documented deviations, confirmatory kept apart from exploratory, and says a plan does not prevent selective reporting by itself.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-071",
+   "severity": "medium",
+   "location": "11.1, international assessments",
+   "summary": "PISA is described simply as testing age 15 in school, while coverage/exclusions and grade eligibility matter; TIMSS/PIRLS target grades with national exceptions.",
+   "decision": "fixed",
+   "reason": "11.1 describes PISA's age and grade bounds, exclusions and coverage, target grades with national definitions for TIMSS and PIRLS, and flags the design-effect formula as an equal-cluster approximation; no unconfirmed numeric bounds added.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-072",
+   "severity": "medium",
+   "location": "11.2, rankings and DIF",
+   "summary": "Simulated rank ranges using independent normal perturbations of published estimates are not automatically official confidence sets for ranks, particularly where estimates share dependencies or multiple comparisons matter.",
+   "decision": "fixed",
+   "reason": "11.2 says the simulated rank ranges assume independence and are not official or joint confidence sets.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-073",
+   "severity": "medium",
+   "location": "11.3, OULAD counts and source",
+   "summary": "The course withholds exact dataset counts and asks learners not to trust recalled numbers despite having an open data descriptor.",
+   "decision": "fixed",
+   "reason": "partial: 11.3 now gives 22 courses (module presentations), 32,593 students and CC BY 4.0 (Europe PMC abstract) and seven modules (UCI repository page); the 10,655,280 click-row count was not confirmed on an opened page and is not given.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-074",
+   "severity": "medium",
+   "location": "11.3, OULAD joins and simulation",
+   "summary": "The simulation reports r=.52, partial r=−.02 and quartile means without providing its generated rows or code in the lesson passage.",
+   "decision": "fixed",
+   "reason": "11.3 now prints a full seeded Python simulation whose output is shown (correlation 0.47, gap 12.3, -0.02 once motivation is removed); the table, q-numeric item (answer 12.3), summary and card updated; informative attrition noted.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-075",
+   "severity": "high",
+   "location": "11.4, privacy, k-anonymity",
+   "summary": "“Age alone is safe” is too strong even with minimum group size seven; k-anonymity addresses a specified reidentification threat, not attribute disclosure, linkage or membership inference.",
+   "decision": "fixed",
+   "reason": "11.4 replaces 'age alone is safe' with k = 7 meeting the threshold for re-identification only, names attribute disclosure, linkage and membership inference, and says complementary suppression is necessary but not sufficient.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-076",
+   "severity": "high",
+   "location": "11.4, programme privacy claims",
+   "summary": "Design records said to have been read 12 Dec 2026 are used to claim no analytics, cookies or collection; the lesson admits it has not audited hosting logs, then says there is nothing to leak and no consent to obtain.",
+   "decision": "fixed",
+   "reason": "11.4 presents the design-record statements as intended design that was not verified, with no claim of nothing to leak; the conclusion is now conditional; model and summary revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-077",
+   "severity": "medium",
+   "location": "12.1, one-participant design and specification",
+   "summary": "Alternating conditions across different item sets can conflate treatment and materials, and repeated retrieval itself teaches.",
+   "decision": "fixed",
+   "reason": "12.1 notes that item sets mix condition and material (reduced, not removed, by matching), that retrieval teaches, and that own consent covers neither publication nor third-party data.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-078",
+   "severity": "high",
+   "location": "12.2, randomisation test and interval",
+   "summary": "The exact randomisation calculation treats words within weekly blocks as exchangeable units; the normal interval treats 48 binary observations as independent.",
+   "decision": "fixed",
+   "reason": "12.2 states the exchangeability assumed by the randomisation test (and the within-pair alternative), and the independence and normal-approximation limits of the interval; figures 0.1668, 17.5, 0.083 and 0.208 +/- 0.125 recomputed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-079",
+   "severity": "medium",
+   "location": "12.3, re-keyed item table",
+   "summary": "The post-rekey D column cannot be reproduced by stable descending sort on total with ties kept in original order and using the first/last five.",
+   "decision": "fixed",
+   "reason": "12.3 table recomputed with a stated stable-sort rule (D = 0.2, 0.4, 0.8, 1.0, 0.2, 0.6, 0.4, 0.6, 0.8, 0.2); ties at both edges noted; interpretation and c-item text revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-080",
+   "severity": "high",
+   "location": "12.3, re-keyed item 7 and model validity argument",
+   "summary": "The binary column is flipped as though all originally incorrect responses chose the newly correct option.",
+   "decision": "fixed",
+   "reason": "12.3 states that the column flip holds only because the constructed data are built that way, and that real data need rescoring from chosen options.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-081",
+   "severity": "high",
+   "location": "12.3, planned self-study, failure criterion",
+   "summary": "The plan says a difference less than three items OR p>.05 counts against the unit, while also saying a null result is inconclusive.",
+   "decision": "fixed",
+   "reason": "12.3 failure criterion is now an interval wholly below a quarter, says non-significance is inconclusive, and notes that Fisher's exact test equals a randomisation test only for a simple random split (p values 0.036 and 0.21 recomputed); card revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-082",
+   "severity": "medium",
+   "location": "12.4, worked app claim, effect size",
+   "summary": "A pre/post gain of 8 divided by SD 9 is described as d=.89 without identifying whether 9 is baseline SD, pooled pre/post SD or SD of paired differences.",
+   "decision": "fixed",
+   "reason": "12.4 worked step names the standardiser problem: 0.89 with a baseline SD of 9 against about 0.99 with the SD of changes (8.05), recomputed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-001",
+   "severity": "medium",
+   "location": "3.3, p. 123, two kinds of irrelevant variance",
+   "summary": "A demand that lowers every score by exactly the same amount is called construct-irrelevant variance.",
+   "decision": "fixed",
+   "reason": "3.3 now separates a uniform shift (no variance added) from differential construct-irrelevant variance.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-002",
+   "severity": "medium",
+   "location": "3.3, p. 127, Lab 3, item 2",
+   "summary": "The rewrite of the double-negative stem as “Why did the shop open late?” is asserted to preserve meaning.",
+   "decision": "fixed",
+   "reason": "Item 2 revised to 'According to the author, why did the shop not open early?', preserving the meaning.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-003",
+   "severity": "high",
+   "location": "3.4, pp. 137–138, constructed placement argument",
+   "summary": "The withdrawal rule compares coping ratings of students placed in different courses.",
+   "decision": "fixed",
+   "reason": "3.4 withdrawal condition uses a common criterion and notes range restriction; c-classify and q-classify item texts changed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-004",
+   "severity": "high",
+   "location": "3.4, p. 138, worked construct; downstream 5.1–5.2 and 6.1 historical tasks",
+   "summary": "The quiz operationalises transmission knowledge as ordering all eight modes by closeness of contact.",
+   "decision": "fixed",
+   "reason": "Worked construct now uses his order of exposition and does not penalise qualified answers; narrowing remedy added.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-005",
+   "severity": "medium",
+   "location": "4.1, pp. 145–147, interpretation of reliability 0 and 1",
+   "summary": "A reliability of zero is said to rank people no better than a lottery, and reliability one is said to make every difference real.",
+   "decision": "fixed",
+   "reason": "4.1 rewritten on what reliability 0 and 1 mean, without the lottery and exact-ranking overstatements.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-006",
+   "severity": "medium",
+   "location": "4.2, p. 162, q4 explanation",
+   "summary": "The nested binary response ladder (111,110,100,000) is described as items agreeing perfectly.",
+   "decision": "fixed",
+   "reason": "4.2 q4 explanation now says 'perfectly nested', with the item correlations 0.577, 0.333 and 0.577 recomputed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-007",
+   "severity": "high",
+   "location": "4.3, p. 167, bands for a parallel sitting",
+   "summary": "The text says X±1 SEM covers a future parallel score about two times in three, and X±1.96 SEM covers it 95% of the time.",
+   "decision": "fixed",
+   "reason": "4.3 now gives the next-score coverage (about 52 and 83 in 100) and the widened bands of sqrt 2 SEM and 2.77 SEM, recomputed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-008",
+   "severity": "high",
+   "location": "4.3, p. 170, c4, third classification",
+   "summary": "The item marks “The same SEM applies to every learner, so the error cannot be blamed on the marker” as a fair reading.",
+   "decision": "fixed",
+   "reason": "The c4 item 'same SEM ... marker' re-keyed to Misreading, with mistakes, summary and card aligned.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-009",
+   "severity": "medium",
+   "location": "5.1, p. 193, worked example step 5",
+   "summary": "The stated misconception “any contact with a written book is wijada” is said to draw the learner to munawala.",
+   "decision": "fixed",
+   "reason": "5.1 step 5 rewritten: a learner who confuses finding with handing over is drawn to munawala; misconceptions labelled hypothetical, to be checked against data.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-010",
+   "severity": "medium",
+   "location": "5.1, p. 193, worked example step 7",
+   "summary": "The worked instruction directly says to give the item to a trial group, without labeling the step a hypothetical research plan.",
+   "decision": "fixed",
+   "reason": "5.1 step 7 labelled a hypothetical external trial; DSP511 learners practise on supplied response tables.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-011",
+   "severity": "medium",
+   "location": "5.2, pp. 199–203, worked format choices",
+   "summary": "The lesson chooses format by the outcome’s verb, then labels C (classify) as suited to selected response but actually assigns a short written task to it.",
+   "decision": "fixed",
+   "reason": "5.2 chooses format by evidence needed and explains the short written C item (2 marks: mode and reason); the 'ranking one mode below another' item text also corrected; card revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-012",
+   "severity": "medium",
+   "location": "6.1, pp. 235–236, trial rubric and worked step 5",
+   "summary": "The repaired rubric is declared to have already passed the shuffle test, but the example is expressly composed and tried on no one.",
+   "decision": "fixed",
+   "reason": "6.1 shuffle test done alone; a correct sort shows logical order only; the constructed log's reader is fictional; step 5 asks for borderline cases.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-013",
+   "severity": "medium",
+   "location": "6.1, p. 236, criterion A",
+   "summary": "The top band gives credit for contrasting hearing with the learner personally reading to the teacher, but the historical source also recognises reading by another person in the recipient’s presence.",
+   "decision": "fixed",
+   "reason": "6.1 criterion A accepts the case of another reader with the student listening and does not penalise historically careful answers.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-014",
+   "severity": "high",
+   "location": "6.2, pp. 244, 247–249, uncertainty for kappa",
+   "summary": "The rough SE formula sqrt(po(1−po)/(n(1−pe)^2)) treats estimated pe as fixed.",
+   "decision": "fixed",
+   "reason": "6.2 labels the rough SE as treating pe as fixed and adds a runnable Fleiss, Cohen and Everitt (1969) large-sample SE (0.111 and 0.077); citation confirmed via search results and the R psych documentation.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-015",
+   "severity": "high",
+   "location": "6.2, p. 249, worked steps 1–3",
+   "summary": "The overlap of two separate 95% kappa ranges is used to establish that criterion C is weaker than D.",
+   "decision": "fixed",
+   "reason": "6.2 reports the paired difference 0.292 descriptively and explains that separate ranges cannot show C is weaker for paired kappas.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-016",
+   "severity": "medium",
+   "location": "6.2, p. 247, ICC explanation",
+   "summary": "Consistency ICC is described as asking only whether raters put answers in the same relative order.",
+   "decision": "fixed",
+   "reason": "6.2 says consistency ICC removes additive rater differences but is not a rank correlation.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-017",
+   "severity": "medium",
+   "location": "6.2, p. 249, worked step 5",
+   "summary": "Requiring a reason to appear “in a clause of its own, beginning with a word such as because” rewards a particular grammatical form rather than the quality of reasoning.",
+   "decision": "fixed",
+   "reason": "6.2 step 5 boundary now asks for an explicit, relevant, linked reason in any form, with examples and a counterexample.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-018",
+   "severity": "low",
+   "location": "6.3, p. 263, q6",
+   "summary": "The response task frames a learner’s own study group marking each other’s work as the default assignment, despite the programme’s solo design.",
+   "decision": "fixed",
+   "reason": "6.3 q6 and the worked example now use a fictional group, designed on paper with supplied scripts and ratings.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-019",
+   "severity": "medium",
+   "location": "7.3, pp. 298–301, fit simulation",
+   "summary": "The simulation computes infit/outfit at generating person abilities and fixed item parameters, including for the artificial anomalous person.",
+   "decision": "fixed",
+   "reason": "7.3 output labelled oracle-parameter residual diagnostics; estimation, information use, extreme totals and the non-transfer of cut-offs explained.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-020",
+   "severity": "medium",
+   "location": "7.4, pp. 310–311, adaptive testing",
+   "summary": "The adaptive demonstration describes choosing the closest remaining item as ensuring no time goes to items far too easy or hard.",
+   "decision": "fixed",
+   "reason": "7.4 says selection is relative to the current estimate and the remaining bank, reports item 2.5 at 1.5 logits above theta with P about 0.18 (recomputed), and labels the run illustrative.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-021",
+   "severity": "medium",
+   "location": "8.2, pp. 331–333, selective-reporting simulation interpretation",
+   "summary": "The simulation is used to say “small studies are not biased in themselves” because mean d rounds to .20.",
+   "decision": "fixed",
+   "reason": "8.2 notes the small-sample bias of uncorrected d (expected about 0.2056 at 15 per group, recomputed) and Hedges' correction.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-022",
+   "severity": "medium",
+   "location": "8.3, pp. 340–341, normal distribution illustration",
+   "summary": "The mean effect .41 and proportion of negative effects are called the same finding seen in two ways.",
+   "decision": "fixed",
+   "reason": "8.3 calls the mean and the negative share distinct summaries, notes that observed effects include sampling error; normal shares verified (8.59, 24.72, 33.30, 36.63 per cent).",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-023",
+   "severity": "medium",
+   "location": "9.1, p. 363, conventional group percentile",
+   "summary": "The conventional class’s mean is the 50th percentile “by definition.” The 50th percentile is the median; the mean equals it under symmetry, not by definition.",
+   "decision": "fixed",
+   "reason": "Table row now says the median is the 50th percentile by definition and the mean only under symmetry.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-024",
+   "severity": "medium",
+   "location": "9.1, pp. 360–364, Bloom study conditions and source paraphrase",
+   "summary": "Tutoring is repeatedly reduced to one-to-one tutoring.",
+   "decision": "fixed",
+   "reason": "9.1 describes tutoring as one tutor per student or two or three at once, and names Anania and Burke, grades 4, 5 and 8, probability and cartography, eleven periods (Bloom 1984 PDF, OCR-read).",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-025",
+   "severity": "medium",
+   "location": "9.2, pp. 370–374, chronology and constructed comparison",
+   "summary": "The narrative groups Cohen, Kulik and Kulik (1982) into “later” syntheses after Bloom’s 1984 report, even though the lesson’s own reference date is two years earlier.",
+   "decision": "fixed",
+   "reason": "Cohen, Kulik and Kulik 1982 now described as an earlier synthesis, two years before Bloom; opening paragraph adjusted.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-026",
+   "severity": "medium",
+   "location": "9.2, pp. 371, 374, effect-size terminology and selection simulation",
+   "summary": "The worked calculation uses the comparison group SD only and implies the same calculation underlies the synthesis of studies.",
+   "decision": "fixed",
+   "reason": "pre2 explanation names Glass's delta against pooled Cohen's d; the simulation's 0.31 is explained conditionally as small-sample bias plus noise (0.308 expected, recomputed).",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-027",
+   "severity": "medium",
+   "location": "9.4, p. 393, regression and remedies",
+   "summary": "The text tells the reader to subtract the simulated regression gain or compare with a group that did not retake.",
+   "decision": "fixed",
+   "reason": "9.4 no longer tells the reader to subtract the simulated gain or use a no-retest group; it describes estimating regression from the programme's own data or comparing similar re-tested learners.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-028",
+   "severity": "medium",
+   "location": "9.4, p. 393, retake design and programme application",
+   "summary": "The course refers to a “certifying attempt” and connects averaging independent repeated measurements to the scholars’ historical reasons for repeated hearing.",
+   "decision": "fixed",
+   "reason": "'Certifying attempt' replaced by 'decision attempt', with a note that the programme awards no credential; the repeated-hearing link labelled a modern analogy only.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-029",
+   "severity": "medium",
+   "location": "10.1, pp. 401–402, expected retest formula",
+   "summary": "The text gives E(X2|X1)=μ+r(X1−μ) as a general expectation for parallel tests.",
+   "decision": "fixed",
+   "reason": "10.1 says the formula is the best linear prediction, exact under joint normality or a linear conditional model; card revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-030",
+   "severity": "medium",
+   "location": "10.3, pp. 422–423, power table and winner’s curse",
+   "summary": "The 21% power at d=.3 is two-sided significance, but the selected simulated mean .67 is ambiguous as to whether it includes both significant tails or only positive effects.",
+   "decision": "fixed",
+   "reason": "10.3 says two-sided significance and that the mean is about 0.67 whether or not negative results are counted; course rerun 20.6 per cent, 0.666 and 0.669.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-031",
+   "severity": "high",
+   "location": "10.4, pp. 433–434, model and worked steps 5–7",
+   "summary": "The planned 100 participants/group is justified by 80% power for rejecting d=0 at true d=.4.",
+   "decision": "fixed",
+   "reason": "10.4 success rule now requires only an interval above zero, with the estimate reported against 0.4, and explains that the joint rule has about 50 per cent success at true d = 0.4 (recomputed); passage, steps and q6 model revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-032",
+   "severity": "high",
+   "location": "10.4, pp. 433–434, stopping rule and missing outcomes",
+   "summary": "The model says no analysis until all 200 learners have completed the quiz while simultaneously allowing withdrawal, switches and missing quizzes.",
+   "decision": "fixed",
+   "reason": "10.4 stopping rule is a fixed date when the last quiz window closes, and missing outcomes use a stated method plus sensitivity analysis; counting missing quizzes is not ITT; c-sort item text changed.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-033",
+   "severity": "medium",
+   "location": "11.1, pp. 442–443, plausible values",
+   "summary": "“Each set of draws is an unbiased picture of the distribution” is too unconditional: proper imputation and a correctly specified conditioning/measurement model matter.",
+   "decision": "fixed",
+   "reason": "11.1 makes the plausible-values claim conditional on proper imputation and a correct model, and notes that a single set is noisy.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-034",
+   "severity": "medium",
+   "location": "11.2, p. 452, rank-range interpretation",
+   "summary": "“Only the bottom two keep their places” converts a middle-95% range of 9–9 and 10–10 into an absolute claim.",
+   "decision": "fixed",
+   "reason": "11.2 says the bottom two hold their places within the middle 95 per cent of repeats, with rare reversals not ruled out.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-035",
+   "severity": "medium",
+   "location": "11.3, p. 463, causal interpretation of activity",
+   "summary": "“Only a design that changes activity for some students and not others” can separate the explanations.",
+   "decision": "fixed",
+   "reason": "11.3 says a randomised intervention on a defined activity can identify that intervention's effect, other designs may help, and raising clicks is not the same intervention.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-036",
+   "severity": "medium",
+   "location": "11.4, p. 472, constructed disclosure table",
+   "summary": "The table’s disability-inclusive results (18 groups, eight unique rows, seven disabled learners) are not derivable from the supplied age-by-region counts because the joint disability counts are not given.",
+   "decision": "fixed",
+   "reason": "partial: 11.4 now says the constructed table's rows are not given and the disability row cannot be rederived; the rows and seed were not added.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-037",
+   "severity": "high",
+   "location": "12.1, pp. 483–485, schedule and worked steps 4–5",
+   "summary": "The massed condition finishes on day 1 and the spaced condition on day 10; tests are described as week 1 through week 4 without specifying a common origin.",
+   "decision": "fixed",
+   "reason": "12.1 tests now run from a common origin (day 10, the end of spacing), and the remaining confound of time since last exposure is named with the alternative.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-038",
+   "severity": "medium",
+   "location": "12.1, p. 483, matching simulation",
+   "summary": "Unmatched allocation is described as a separate coin for each word, while the comparison refers to means for two sets intended to contain twelve words each.",
+   "decision": "fixed",
+   "reason": "partial: 12.1 no longer describes the unmatched comparison as one coin per word and explains why the mechanism matters; the 0.46 and 38 per cent figures were not recomputed because the ratings are not in the lesson.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-039",
+   "severity": "medium",
+   "location": "12.1, p. 483, alternation explanation",
+   "summary": "The claim that random alternating order shares a trend equally is too strong: random allocation balances in expectation, and simple alternation can still confound a linear trend with odd/even days.",
+   "decision": "fixed",
+   "reason": "12.1 says random order balances trend in expectation only, that fixed alternation can align with a trend, and that -1.9 may include timing imbalance.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-040",
+   "severity": "medium",
+   "location": "12.2, p. 494, rival-explanation table",
+   "summary": "The table proposes marking by someone else if a record is shared.",
+   "decision": "fixed",
+   "reason": "The rival-explanations row now suggests blind self-scoring against the key with labels hidden, not marking by another person.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-041",
+   "severity": "high",
+   "location": "12.3, pp. 505–507, outcome-level score inference; 12.4 pre1",
+   "summary": "The Spearman–Brown length-halving result .52 is used as the reliability of a specific five-item outcome subscore.",
+   "decision": "fixed",
+   "reason": "12.3 and 12.4 present 0.52 as a parallel five-item test only, note that there is no item-outcome mapping, and say a profile shows what to review, not what lesson to rewrite; options, cards and passage revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-042",
+   "severity": "medium",
+   "location": "12.3, p. 507, worked step 7",
+   "summary": "Adjacent rubric disagreements are used to conclude that wording should be sharpened “and not to retrain the raters.” Adjacent disagreement could arise from severity, drift, inconsistent exemplars or item ambiguity, so the table does not select one remedy uniquely.",
+   "decision": "fixed",
+   "reason": "12.3 step 7 lists severity, drift and exemplars as alternatives to vague wording and says to read the disagreeing scripts before choosing a remedy.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  },
+  {
+   "id": "DSP511-R2-043",
+   "severity": "medium",
+   "location": "12.4, pp. 515–516, cumulative research summary",
+   "summary": "The heading “what the research shows” generalises that later and larger studies usually yield smaller effects.",
+   "decision": "fixed",
+   "reason": "12.4 heading changed to 'What the research reviewed in this course reports', and the shrinkage pattern is described as true of the selected cases, not a law; c-item 'why' revised.",
+   "commit": "16d8a712d14953918e29cbdb287c74483f666261"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-04",
+   "03-04",
+   "04-03",
+   "05-01",
+   "05-02",
+   "06-01",
+   "06-04",
+   "09-02",
+   "10-01",
+   "10-04",
+   "11-03",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

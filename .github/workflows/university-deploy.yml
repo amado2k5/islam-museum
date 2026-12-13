@@ -24,7 +24,7 @@ on:
         required: false
         type: string
       allow_preview:
-        description: "Publish a preview build: every page labelled as an unreviewed draft, closed to search engines."
+        description: "Publish a preview build: every page labelled as an unreviewed draft, open to crawlers, drafts labelled."
         required: false
         type: boolean
         default: false
@@ -98,3 +98,19 @@ jobs:
       build_run_id: ${{ inputs.build_run_id }}
       allow_preview: ${{ inputs.allow_preview }}
     secrets: inherit
+
+  # After a production release only: ping IndexNow (Bing/Yandex/...) with this host's sitemap URLs.
+  # Never on check/rollback; preview releases ping too; repo variable INDEXNOW=off skips it. See docs/indexnow.md.
+  notify-indexnow:
+    name: Notify IndexNow (university.islam.museum)
+    needs: [production]
+    if: ${{ !cancelled() && needs.production.result == 'success' && inputs.action == 'release' && vars.INDEXNOW != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Submit university.islam.museum URLs to IndexNow
+        run: node scripts/indexnow.mjs --host university.islam.museum

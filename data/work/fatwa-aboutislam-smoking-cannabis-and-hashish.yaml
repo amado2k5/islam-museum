@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-smoking-cannabis-and-hashish
+class: work
+kind: fatwa
+label: { ar: "تدخين الحشيش", en: "Smoking cannabis and hashish", ur: "چرس اور بھنگ پینا", fr: "Fumer du cannabis", es: "Fumar cannabis", tr: "Esrar içmek", id: "Mengisap ganja" }
+summary:
+  ar: "سؤال عن حكم تدخين الحشيش بأنواعه، أجاب عنه موقع «الإسلام سؤال وجواب»، ونشره موقع AboutIslam في باب أسئلة العلماء. وينقل الجواب كما في الصفحة أقوال علماء آخرين أيضا. تاريخ الصفحة 10 يوليو 2024؛ وتنسبه الصفحة إلى islamqa.info، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about whether smoking cannabis of any kind is a sin, answered by the Fatwa Center at Islam Q&A and published in AboutIslam's Ask the Scholar section. The answer as printed also quotes other scholars. The page is dated 10 July 2024; the page credits islamqa.info, so this is likely a republication date."
+  ur: "ہر قسم کی چرس پینے کے گناہ ہونے کے بارے میں سوال، جس کا جواب ویب سائٹ «اسلام سوال و جواب» نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر درج جواب میں دوسرے علماء کے اقوال بھی نقل ہیں۔ صفحے پر تاریخ 10 جولائی 2024 ہے؛ صفحہ اسے islamqa.info سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question pour savoir si fumer du cannabis sous toutes ses formes est un péché, à laquelle a répondu le centre de fatwas du site Islam Q&A, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La réponse telle qu'elle est publiée cite aussi d'autres savants. La page est datée du 10 juillet 2024; la page renvoie à islamqa.info, il s'agit donc sans doute d'une date de republication."
+  es: "Una pregunta sobre si fumar cannabis de cualquier tipo es pecado, respondida por el centro de fatuas del sitio Islam Q&A y publicada en la sección «Ask the Scholar» de AboutIslam. La respuesta publicada cita también a otros sabios. La página lleva fecha del 10 de julio de 2024; la página remite a islamqa.info, por lo que probablemente es una fecha de republicación."
+  tr: "Konu: her türlü esrar içmenin günah olup olmadığı. Soruyu cevaplayan: Islam Q&A sitesinin fetva merkezi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfadaki cevapta başka âlimlerden de alıntı vardır. Sayfanın tarihi 10 Temmuz 2024; sayfa kaynak olarak islamqa.info adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang apakah mengisap ganja jenis apa pun berdosa, dijawab oleh pusat fatwa situs Islam Q&A dan dimuat di rubrik «Ask the Scholar» AboutIslam. Jawaban di halaman itu juga mengutip ulama lain. Halaman bertanggal 10 Juli 2024; halaman itu mencantumkan islamqa.info sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/food-slaughter/is-smoking-weed-a-sin-in-islam/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/khamr, sources: [source/aboutislam] }
+  - { type: about, target: concept/halal-haram, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by the Fatwa Center at Islam Q&A; page date as shown 10 July 2024; page metadata datePublished 2024-07-10 (UTC); the page credits islamqa.info; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-12
+status: { review: published, completeness: 1 }

@@ -1,0 +1,25 @@
+id: work/fatwa-aboutislam-keeping-a-cat-at-home
+class: work
+kind: fatwa
+label: { ar: "تربية القط في البيت", en: "Keeping a cat at home", ur: "گھر میں بلی پالنا", fr: "Avoir un chat chez soi", es: "Tener un gato en casa", tr: "Evde kedi beslemek", id: "Memelihara kucing di rumah" }
+summary:
+  ar: "سؤال عن اقتناء القط في البيت، أجاب عنه موقع «الإسلام سؤال وجواب»، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 5 يناير 2022، وفي بياناتها الوصفية 4 يناير 2022؛ وتنسبه الصفحة إلى islamqa.info، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about keeping a cat in the house, answered by the Fatwa Center at Islam Q&A and published in AboutIslam's Ask the Scholar section. The page is dated 5 January 2022 and its metadata 4 January 2022; the page credits islamqa.info, so this is likely a republication date."
+  ur: "گھر میں بلی رکھنے کے بارے میں سوال، جس کا جواب ویب سائٹ «اسلام سوال و جواب» نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 5 جنوری 2022 اور اس کے میٹا ڈیٹا میں 4 جنوری 2022 ہے؛ صفحہ اسے islamqa.info سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question sur le fait de garder un chat à la maison, à laquelle a répondu le centre de fatwas du site Islam Q&A, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 5 janvier 2022 et ses métadonnées du 4 janvier 2022; la page renvoie à islamqa.info, il s'agit donc probablement d'une date de republication."
+  es: "Una pregunta sobre tener un gato en casa, respondida por el centro de fatuas del sitio Islam Q&A y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 5 de enero de 2022 y sus metadatos del 4 de enero de 2022; la página remite a islamqa.info, por lo que probablemente sea una fecha de republicación."
+  tr: "Konu: evde kedi bulundurmak. Soruyu cevaplayan: Islam Q&A sitesinin fetva merkezi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 5 Ocak 2022, üst verilerindeki tarih ise 4 Ocak 2022; sayfa kaynak olarak islamqa.info adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang memelihara kucing di dalam rumah, dijawab oleh pusat fatwa situs Islam Q&A dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 5 Januari 2022 dan metadatanya 4 Januari 2022; halaman itu mencantumkan islamqa.info sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/fiqh/can-muslims-keep-cats/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/cat, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by the Fatwa Center at Islam Q&A; page date as shown 5 January 2022; page metadata datePublished 2022-01-04 (UTC); the page credits islamqa.info; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-2
+status: { review: published, completeness: 1 }
