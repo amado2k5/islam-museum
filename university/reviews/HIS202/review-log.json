@@ -1,0 +1,1665 @@
+{
+ "course": "HIS202",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-13",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 471,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T20:59:17Z",
+  "chat_ended": "2026-12-13T21:13:33Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (129 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (49 findings, ids HIS202-R2-*): a further selective pass at our request. Model not shown in the interface. Dates and facts were checked on opened pages, many of them encyclopaedia pages; page locators and modern estimates that could not be verified are softened. The merchant's account exercise in 9.4 was rebuilt from the Princeton Geniza translation. One finding was rejected because the course's year for Ibn Khaldun's arrival in Cairo is correct.",
+  "review_file": "reviews/HIS202/chatgpt-review-2026-12-13.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HIS202/chatgpt-review-2026-12-13-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 30,
+   "medium": 144,
+   "low": 4
+  },
+  "total": 178,
+  "by_decision": {
+   "fixed": 177,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HIS202-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–22; all modules",
+   "summary": "The stated outcome O6 promises reading primary sources in translation, but numerous Read the source blocks explicitly give course paraphrases; r3 and r21 are purchase-only, most other readings are library-only.",
+   "decision": "fixed",
+   "reason": "partial: Scope notes now say the passages are AI course translations or marked paraphrases and that no reading-list edition is needed; no source packet or facsimiles are supplied.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-002",
+   "severity": "high",
+   "location": "Specification pp. 16–18, 21; all 48 lessons",
+   "summary": "Many cited editions are identified only by a work, chapter or broad annal; AI-generated translations often lack volume/page, exact Arabic passage or OpenITI text/version identifier.",
+   "decision": "fixed",
+   "reason": "partial: Scope notes now say most passages are cited by work and year, not page, and were not collated; no locators were invented.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-003",
+   "severity": "medium",
+   "location": "Specification pp. 20–22; 12.1–12.4",
+   "summary": "The final blueprint assigns 12% to O9 (creation of a network narrative), but the described final four parts contain no narrative-writing task.",
+   "decision": "fixed",
+   "reason": "Final assessment now has a fifth part, a short evidence-tied narrative, so O9 in the blueprint is assessed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-004",
+   "severity": "medium",
+   "location": "Specification p. 20; 2.2, 6.1, 10.2",
+   "summary": "The glossary defines iqta as a single revenue-for-service arrangement and waqf as invariably perpetual; both are compressed definitions of historically variable institutions.",
+   "decision": "fixed",
+   "reason": "Glossary entries for iqta' and waqf, and lesson 2.2, now say the forms varied.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-005",
+   "severity": "medium",
+   "location": "Specification p. 16 r1; 1.3 and repeated Rihla references",
+   "summary": "The abbreviated title of the Rihla in r1 omits its second half; the Hakluyt edition combines four text volumes and a later index, not five volumes of travel text.",
+   "decision": "fixed",
+   "reason": "Full Rihla title and four text volumes plus 2000 index in reading r1.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-006",
+   "severity": "high",
+   "location": "1.1 pp. 24–25; 2.3 preamble",
+   "summary": "The Fatimid foundation is repeatedly 297/910, whereas the establishment of the caliphate is conventionally dated 297/909; the public installation at Raqqada in early 910 is a distinct milestone.",
+   "decision": "fixed",
+   "reason": "Foundation given as 297, dated to 909, with proclamation at Raqqada in January 910 (lessons 1.1, 2.3).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-007",
+   "severity": "medium",
+   "location": "1.1 pp. 25, 30; 4.1",
+   "summary": "Hisham II is listed with only 366–399/976–1009 as his reign.",
+   "decision": "fixed",
+   "reason": "Hisham II's span labelled as first reign; restoration 1010 and end 1013 added.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-008",
+   "severity": "medium",
+   "location": "1.1 pp. 26–31",
+   "summary": "The Samanid state is said to have been divided in a single year and the Oxus made a settled frontier from 389/999.",
+   "decision": "fixed",
+   "reason": "Oxus now a broad, contested frontier; central Samanid rule ended, with later resistance.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-009",
+   "severity": "medium",
+   "location": "1.1 pp. 23–30",
+   "summary": "The repeated statements that al-Qadir ruled nothing and kept only legitimacy turn a major reduction of political power into an absolute.",
+   "decision": "fixed",
+   "reason": "Removed 'ruled nothing'; the Buyids held army and revenue, the caliph kept household and standing.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-010",
+   "severity": "low",
+   "location": "1.1 p. 28, q1",
+   "summary": "The prompt requests each caliph but includes a Buyid amir, explicitly not a caliph.",
+   "decision": "fixed",
+   "reason": "q1 prompt now asks about three caliphs and one amir.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-011",
+   "severity": "medium",
+   "location": "1.1 pp. 27–28; 1.2, 1.4",
+   "summary": "Al-Muqaddasi’s regional list is used to establish shared road system and language of learning, beyond what the supplied list states.",
+   "decision": "fixed",
+   "reason": "The list is said to show regions only; shared language and roads are labelled the course's inference.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-012",
+   "severity": "medium",
+   "location": "1.2 pp. 32–40",
+   "summary": "The seven source kinds are described as if coins of every dynasty name ruler, caliph, mint and year.",
+   "decision": "fixed",
+   "reason": "Coins 'may name' these fields; anonymous, undated and worn examples noted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-013",
+   "severity": "medium",
+   "location": "1.2 pp. 32–33, 38",
+   "summary": "The claim that death date tells how far a source stands from the event confuses death with composition, especially for long careers and retrospective texts.",
+   "decision": "fixed",
+   "reason": "Death date, lifetime, composition and copy dates now distinguished.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-014",
+   "severity": "medium",
+   "location": "1.2 pp. 36–40",
+   "summary": "Iran and Iraq are characterized as nearly empty of surviving documents and as having trade at least as important as Fustat without a comparative dataset.",
+   "decision": "fixed",
+   "reason": "Iran and Iraq described as far paler in survival, not empty; unsupported trade ranking removed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-015",
+   "severity": "medium",
+   "location": "1.3 pp. 42–49; 8.1, 8.3",
+   "summary": "The broad Mali journey is stated as 753–754/1352–1354 even though the course uses 754 for the return and the conventional tour ended in December 1353.",
+   "decision": "fixed",
+   "reason": "Mali journey dated early 1352 to early 1354 (stay 753/1352-1353).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-016",
+   "severity": "high",
+   "location": "1.3 pp. 43–48, c2, q2",
+   "summary": "First-person statements and descriptive details are classified as eyewitness evidence too confidently, while an unspecified block of measurements is keyed as borrowed although no earlier parallel is supplied.",
+   "decision": "fixed",
+   "reason": "Exercise labels are now 'Claimed firsthand' and 'Possibly borrowed'; comparison needed to confirm borrowing.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-017",
+   "severity": "medium",
+   "location": "1.3 pp. 44–48",
+   "summary": "“Ibn Battuta wanted to be honoured” and the intended purposes of all three contributors are presented as known motives, not interpretations.",
+   "decision": "fixed",
+   "reason": "Motive framed as a reading; judgeships no longer called confirmed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-018",
+   "severity": "medium",
+   "location": "1.3 pp. 45–48",
+   "summary": "The Land of Darkness story is treated as proof that particular furs reached the Volga and that the informants did not see the trade.",
+   "decision": "fixed",
+   "reason": "Land of Darkness passage now evidence of stories, not of the trade; informants' experience unknown.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-019",
+   "severity": "high",
+   "location": "1.4 pp. 50–58; 12.2, 12.4",
+   "summary": "The 0.97 approximation is taught as reliable enough to infer the exact CE start year and a “safe” reverse result.",
+   "decision": "fixed",
+   "reason": "Conversion rule taught as an estimate; 479 explained as running into 1087; table or algorithm advised for real dates.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-020",
+   "severity": "medium",
+   "location": "1.4 pp. 51–54, 58",
+   "summary": "Only five classification options are offered in c2 for the six timeline bands; South Asia is missing.",
+   "decision": "fixed",
+   "reason": "partial: Timeline starts 389, c2 says why only five bands are offered (renderer limit), table alternative to drawing added; no printable map.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-021",
+   "severity": "medium",
+   "location": "1.4 pp. 51–58",
+   "summary": "The physical layer is said not to change and only the states layer carries a date, yet river courses, ports, trade routes and city relevance do change and the lesson itself dates cities.",
+   "decision": "fixed",
+   "reason": "City and route layers are dated; physical layer changes little rather than never.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-022",
+   "severity": "high",
+   "location": "2.1 pp. 60–68",
+   "summary": "The exercise attributes the Somnath victory framing jointly to al-Utbi and Ibn al-Athir.",
+   "decision": "fixed",
+   "reason": "Al-Utbi limited to the earlier campaigns (his history ends 410-411/1020); Somnath attributed to Ibn al-Athir.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-023",
+   "severity": "high",
+   "location": "2.1 pp. 61–68; 2.4; 12.4",
+   "summary": "The defeat/death of al-Basasiri is paired with 451/1059 throughout, although his death is generally dated January 1060, distinct from the restoration of the caliph in late 1059.",
+   "decision": "fixed",
+   "reason": "Caliph's return and al-Basasiri's death now January 1060 (451), lessons 2.1 and 2.4.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-024",
+   "severity": "high",
+   "location": "2.1 pp. 60–68",
+   "summary": "The course’s own key idea and model state that the caliph made the sultan’s power lawful, rather than explicitly limiting this to juristic and caliphal theories.",
+   "decision": "fixed",
+   "reason": "Legitimacy claims attributed to the caliph's court and named jurists; no ruling on lawful government.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-025",
+   "severity": "medium",
+   "location": "2.1 pp. 63–68",
+   "summary": "The assertion that all army figures in Ibn al-Athir are far above possible numbers is not substantiated with an estimate or named study; the model makes the smaller number equally impossible.",
+   "decision": "fixed",
+   "reason": "partial: Army figures are now unverifiable chronicler claims to treat with caution; no modern estimate added.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-026",
+   "severity": "medium",
+   "location": "2.2 pp. 69–77",
+   "summary": "The hook supplies a young man’s intervention and the founder’s emotional response as a vivid scene; the body only says that al-Shirazi heard of material/land seizures.",
+   "decision": "fixed",
+   "reason": "Unanchored young-man scene and the founder's rage removed from the hook.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-027",
+   "severity": "medium",
+   "location": "2.2 pp. 72–76",
+   "summary": "“Land and peasants belong to the sultan” is repeated unqualified in source analysis and the learner model, while the opening states peasants are not a grant-holder’s property.",
+   "decision": "fixed",
+   "reason": "'Land and peasants belong to the sultan' marked as Nizam al-Mulk's political language.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-028",
+   "severity": "low",
+   "location": "2.2 pp. 70–77",
+   "summary": "A distractor explanation says Nizam al-Mulk served three sultans as vizier and guardian, while the lesson documents two sultans as grand vizier.",
+   "decision": "fixed",
+   "reason": "Now 'served Alp Arslan and Malikshah as grand vizier'.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-029",
+   "severity": "medium",
+   "location": "2.3 pp. 78–87",
+   "summary": "The opening derives the European word for assassin from the garden/drug story; the etymology is associated with a polemical designation, not the later developed garden legend itself.",
+   "decision": "fixed",
+   "reason": "Word derived from the hostile name hashishiyya; garden legend described as later.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-030",
+   "severity": "high",
+   "location": "2.3 pp. 81–86",
+   "summary": "The Nizari state is described as ending completely at Alamut in 654/1256 although the Syrian strongholds continued until later Mamluk subjugation in the 1270s.",
+   "decision": "fixed",
+   "reason": "1256 ended the Iranian centre; Syrian castles held until about 1270-1273 and the community continued.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-031",
+   "severity": "high",
+   "location": "2.3 pp. 81–87",
+   "summary": "The account of authoritative teaching names al-Ghazali’s refutation but neither titles it nor explains what he disputed.",
+   "decision": "fixed",
+   "reason": "partial: Al-Ghazali's Fada'ih al-Batiniyya / al-Mustazhiri named with what it attacks; allegation, doctrine and event separated; no page citations.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-032",
+   "severity": "medium",
+   "location": "2.3 pp. 82–86",
+   "summary": "The c4 answer classifies Hasan’s teaching as a modern finding based on Ismaili texts, but the rationale identifies al-Shahrastani’s medieval report, a different source category.",
+   "decision": "fixed",
+   "reason": "c4 now has three categories: polemic, community teaching via a medieval outside witness, modern conclusion.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-033",
+   "severity": "medium",
+   "location": "2.4 pp. 88–96",
+   "summary": "The strong Sunni revival thesis is presented in quotation marks as two sentences one might find in books, without author or notice that these are invented summaries; the critique gets named authors while the positive thesis lacks a precise advocate.",
+   "decision": "fixed",
+   "reason": "partial: Both opening statements labelled as composed summaries and the strong thesis as a composite; no single proponent with page was added.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-034",
+   "severity": "medium",
+   "location": "2.4 pp. 90–96",
+   "summary": "The text gives a second reading of al-Qadir’s creed in 460/1068, while the listed Ibn al-Jawzi annals do not include 460.",
+   "decision": "fixed",
+   "reason": "Unsupported second reading of 460/1068 removed from text and card.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-035",
+   "severity": "medium",
+   "location": "2.4 pp. 91–96",
+   "summary": "Hanafis, Shafiis, Hanbalis and Asharis are listed as equivalent competing schools; the first three are law schools, the latter is a theological tradition with overlapping memberships.",
+   "decision": "fixed",
+   "reason": "Law schools distinguished from Ash'ari theology, with overlap.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-036",
+   "severity": "medium",
+   "location": "3.1 pp. 98–99, c1",
+   "summary": "A 490/1097 map exercise places Jerusalem under a governor appointed by al-Afdal by 491/1098, mixing snapshots.",
+   "decision": "fixed",
+   "reason": "1097 layer shows the Artuqids; Fatimid capture is a separate 1098 change marker.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-037",
+   "severity": "high",
+   "location": "3.1 pp. 100–107",
+   "summary": "The model, summary and review cards place Antioch’s June 1098 fall in Jumada I 491.",
+   "decision": "fixed",
+   "reason": "Jumada I removed; Antioch now June 1098 (491) everywhere.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-038",
+   "severity": "medium",
+   "location": "3.1 pp. 102–107; 3.2 pre1",
+   "summary": "Edessa is described as on the upper Euphrates, although the city lies east of the river in the Balikh drainage (modern Şanlıurfa).",
+   "decision": "fixed",
+   "reason": "Edessa placed east of the Euphrates in upper Mesopotamia.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-039",
+   "severity": "medium",
+   "location": "3.1 pp. 101–107",
+   "summary": "The chronicle table and model give the destruction of Abraham’s tomb as a historical event rather than clearly distinguishing the report from archaeological confirmation; similar precision is needed for the synagogue account.",
+   "decision": "fixed",
+   "reason": "Synagogue and tomb details marked as Ibn al-Qalanisi's unconfirmed reports.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-040",
+   "severity": "medium",
+   "location": "3.1 p. 105 q5",
+   "summary": "Subtracting event year from the historian’s death year is correctly calculated but cannot give how many years after the event he wrote.",
+   "decision": "fixed",
+   "reason": "q5 feedback says the subtraction measures the gap to his death, not to composition.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-041",
+   "severity": "medium",
+   "location": "3.2 pp. 108–117; specification M3",
+   "summary": "Ayyubid rule is summarized as ending in 648/1250, without consistently specifying Egypt; Ayyubid branches remained in Syria after that and at Hama much longer.",
+   "decision": "fixed",
+   "reason": "Ayyubid end dates given separately for Egypt (1250), Damascus (1260) and Hama.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-042",
+   "severity": "medium",
+   "location": "3.2 pp. 108–117",
+   "summary": "Ibn Shaddad’s biography is characterized as close to a portrait of a saint; the evaluative label risks dismissing his historical testimony without specifying its literary features.",
+   "decision": "fixed",
+   "reason": "'Portrait of a saint' replaced by admiring participant biography with named themes of praise.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-043",
+   "severity": "medium",
+   "location": "3.3 pp. 118–126",
+   "summary": "The lesson treats Ibn Jubayr’s figures for taxes and the village tenure he reports as strong evidence for a whole stretch of road.",
+   "decision": "fixed",
+   "reason": "Text says rates and tenure may be learned from hosts; evidence is for the terms he reports.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-044",
+   "severity": "medium",
+   "location": "3.3 pp. 118–126",
+   "summary": "The lesson describes Usama’s memoir as dictated in old age; composition in old age is plausible, but the method of dictation is not substantiated by the supplied citations.",
+   "decision": "fixed",
+   "reason": "'Dictated' changed to 'composed' in old age.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-045",
+   "severity": "medium",
+   "location": "3.4 pp. 127–136",
+   "summary": "The comparison uses later accounts to resolve the child’s ransom amount by a third source and treats agreement as the answer.",
+   "decision": "fixed",
+   "reason": "Better-supported ransom figure described as the agreed term, not what was collected.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-046",
+   "severity": "medium",
+   "location": "4.1 pp. 137–146",
+   "summary": "Kairouan is called abandoned in 449/1057.",
+   "decision": "fixed",
+   "reason": "Court moved; Kairouan sacked and declined but stayed inhabited (lesson 4.1, 12.4).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-047",
+   "severity": "medium",
+   "location": "4.1 pp. 137–146; specification M4",
+   "summary": "Taifa states are generalized as wealthy and weak and as arising only after 422/1031, although fragmentation preceded formal abolition and their strength differed.",
+   "decision": "fixed",
+   "reason": "Fragmentation began in the civil war; kingdoms of unequal strength (course summary and worked example).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-048",
+   "severity": "medium",
+   "location": "4.2 pp. 147–156",
+   "summary": "Marrakesh is attributed solely to Yusuf ibn Tashfin with a single approximate foundation date.",
+   "decision": "fixed",
+   "reason": "Founding traditions of Marrakesh reported (Abu Bakr c. 1070, or 1062), Yusuf as builder.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-049",
+   "severity": "high",
+   "location": "4.2 pp. 147–156",
+   "summary": "The summary asserts Sunni scholars widely rejected Ibn Tumart’s claim without identifying who or what texts support that generalization.",
+   "decision": "fixed",
+   "reason": "partial: Unsupported 'widely rejected' removed; infallibility claim set against the general Sunni position; no individual critics cited.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-050",
+   "severity": "high",
+   "location": "4.3 pp. 157–165; 12.4",
+   "summary": "The founding of the Nasrid kingdom is dated about 635/1238, conflating Ibn al-Ahmar’s emergence as ruler at Arjona in 1232 with his establishment at Granada in 1238.",
+   "decision": "fixed",
+   "reason": "1232 emergence at Arjona distinguished from the move to Granada c. 1237-1238.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-051",
+   "severity": "medium",
+   "location": "4.3 pp. 157–165; 10.2",
+   "summary": "The Maghribi madrasa sequence is presented as a single expansion from the Baghdad Nizamiyya; earlier local institutions and distinct Maliki patronage do not establish direct institutional descent.",
+   "decision": "fixed",
+   "reason": "College dates called comparative, not a demonstrated transmission.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-052",
+   "severity": "medium",
+   "location": "4.4 pp. 166–173; 10.4",
+   "summary": "A biographical itinerary is used as evidence that family ties, merchant ships and patronage connected entire regions; not all movements in the source establish each type of connection.",
+   "decision": "fixed",
+   "reason": "Carriers now to be shown move by move; general pattern labelled inference; 'often Italian' removed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-053",
+   "severity": "high",
+   "location": "5.1 pp. 174–183; 12.4",
+   "summary": "The cumulative dynasty table ends the Khwarazmshahs in 617/1220, the death of Muhammad, despite Jalal al-Din continuing rule and resistance until 628/1231.",
+   "decision": "fixed",
+   "reason": "Jalal al-Din bridge added; dynasty ends 628/1231 (lesson 5.1 and 12.4).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-054",
+   "severity": "medium",
+   "location": "5.1 pp. 174–183",
+   "summary": "The introduction announces the opening of Ibn al-Athir’s year 617 will be read in full; the supplied block is explicitly shortened and contains omissions.",
+   "decision": "fixed",
+   "reason": "Introduction now 'opening, abridged'.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-055",
+   "severity": "medium",
+   "location": "5.1 pp. 174–183",
+   "summary": "The lesson generalizes the outcomes of surrender and resistance across Mongol campaigns as a near-uniform rule.",
+   "decision": "fixed",
+   "reason": "Surrender and resistance outcomes stated as a tendency in selected cases.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-056",
+   "severity": "high",
+   "location": "5.2 pp. 184–192",
+   "summary": "The claim that modern estimates of Baghdad’s deaths are probably above a specified threshold is not backed by a precise modern study or defensible population estimate in the lesson.",
+   "decision": "fixed",
+   "reason": "Unsupported threshold of 100,000 removed throughout; no reliable total.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-057",
+   "severity": "high",
+   "location": "5.2 pp. 184–192",
+   "summary": "The accusations against Ibn al-Alqami are grouped by Sunni versus Shii writers and modern historians without making clear which specific source makes which allegation and which independently supports it.",
+   "decision": "fixed",
+   "reason": "partial: Which writer alleges what is now stated and repetition is not independent proof; no passage locators added.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-058",
+   "severity": "medium",
+   "location": "5.2 pp. 184–192",
+   "summary": "The phrase “Egypt was never invaded” is too broad and confuses the outcome of the 1260 campaign with all subsequent Mongol-Mamluk wars.",
+   "decision": "fixed",
+   "reason": "1260 victory stopped that army; war with the Ilkhans continued.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-059",
+   "severity": "medium",
+   "location": "5.3 pp. 193–201; specification M5",
+   "summary": "The four khanates are presented as forming only after Möngke’s death.",
+   "decision": "fixed",
+   "reason": "Pre-1259 appanages and gradual separation stated.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-060",
+   "severity": "medium",
+   "location": "5.3 pp. 193–201",
+   "summary": "Ghazan’s sincerity is a debated personal motive; the course’s summary of political and sincere conversion should not imply historians can conclusively know his inner faith.",
+   "decision": "fixed",
+   "reason": "partial: Inner sincerity said to be unknowable; Melville's article cited without page.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-061",
+   "severity": "medium",
+   "location": "5.4 pp. 202–210",
+   "summary": "The plague route is taught using Dols (1977) alone as a modern reconstruction.",
+   "decision": "fixed",
+   "reason": "Spyrou et al. 2022 added (verified on PubMed), separating pathogen origin from route.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-062",
+   "severity": "medium",
+   "location": "5.4 pp. 202–210",
+   "summary": "A single broad death-rate estimate for Egypt and Syria is treated as representative despite uneven evidence and major regional variation.",
+   "decision": "fixed",
+   "reason": "partial: Dols figure labelled one reconstruction with regional variation; his method not described.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-063",
+   "severity": "high",
+   "location": "6.1 pp. 211–219",
+   "summary": "The statement that sons of mamluks could not enter the system is too absolute.",
+   "decision": "fixed",
+   "reason": "Awlad al-nas could serve; dynastic succession noted; exercise text and summary adjusted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-064",
+   "severity": "medium",
+   "location": "6.1 pp. 211–219",
+   "summary": "The labels Bahri and Circassian are treated as a clean ethnic break at 784/1382; military affiliation and origins are not identical, and Barquq’s reign had an interruption.",
+   "decision": "fixed",
+   "reason": "Bahri/Circassian described as a convention; 784 is Barquq's first accession.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-065",
+   "severity": "medium",
+   "location": "6.2 pp. 220–228",
+   "summary": "Counts of colleges and lodges in the Khitat are approximate without a specified edition or counting rule.",
+   "decision": "fixed",
+   "reason": "Unsupported counts replaced with 'dozens'; entries are not all simultaneous institutions.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-066",
+   "severity": "medium",
+   "location": "6.2 pp. 220–228",
+   "summary": "Four chief judges are discussed as if the appointment itself created four equal legal jurisdictions, while the relationship to the Shafii chief judge and changing authority needs qualification.",
+   "decision": "fixed",
+   "reason": "partial: Shafi'i's retained oversight stated and arrangement labelled historical; no new modern study.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-067",
+   "severity": "medium",
+   "location": "6.3 pp. 229–237",
+   "summary": "The claim that Barsbay’s monopoly ended the independence of the Karimi is categorical and treats a changing group of merchants as a single institution.",
+   "decision": "fixed",
+   "reason": "Barsbay's monopoly narrowed independent trade; not every merchant stopped.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-068",
+   "severity": "medium",
+   "location": "6.3 pp. 229–237",
+   "summary": "The explanation that al-Maqrizi leaves out plague and Timur in his famine analysis needs to distinguish omission from absence of these subjects anywhere in his work.",
+   "decision": "fixed",
+   "reason": "Omission limited to the three causes in that book; he records the plague elsewhere.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-069",
+   "severity": "medium",
+   "location": "6.4 pp. 238–245",
+   "summary": "The assertion that the Khitat omits Barquq’s college is attributed to Raymond but lacks an exact reference and could depend on edition, building name or selection.",
+   "decision": "fixed",
+   "reason": "Verified in Raymond's article: Barquq's madrasa absent (p. 147); page references added.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-070",
+   "severity": "medium",
+   "location": "6.4 pp. 238–245",
+   "summary": "The borrowing from al-Awhadi attributed to Bauden is presented as broad dependence without defining which material or manuscript evidence was studied.",
+   "decision": "fixed",
+   "reason": "partial: Bauden's basis described as autograph manuscripts and the lesson says it does not assign sentences; no pages.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-071",
+   "severity": "medium",
+   "location": "7.1 pp. 246–255; 12.4",
+   "summary": "Iltutmish’s reign begins 607/1210 in the summary, but Peter Jackson’s standard dating is 607/1211–633/1236; Aybak died in 607/1210–11 and Aram Shah intervened.",
+   "decision": "fixed",
+   "reason": "Iltutmish's reign dated from 1211.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-072",
+   "severity": "medium",
+   "location": "7.1 pp. 246–255; specification M7",
+   "summary": "Founding the sultanate in 602/1206 is stated as establishment at Delhi, whereas Aybak’s autonomous government was based at Lahore and the effective Delhi-centered sultanate emerged under Iltutmish.",
+   "decision": "fixed",
+   "reason": "Aybak based at Lahore, consolidation at Delhi (lesson 7.1 and course summary).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-073",
+   "severity": "medium",
+   "location": "7.1 pp. 246–255",
+   "summary": "Juzjani’s comments about Raziyya risk being reduced to a generic statement that men would not accept a woman; the source’s own gender judgment must not be reframed as a museum ruling.",
+   "decision": "fixed",
+   "reason": "partial: Juzjani's judgement attributed as his own view; no translator page added.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-074",
+   "severity": "medium",
+   "location": "7.2 pp. 256–265",
+   "summary": "The lesson uses Barani’s price controls and Ibn Battuta’s later descriptions as agreement on the core, without identifying exactly which items are corroborated.",
+   "decision": "fixed",
+   "reason": "partial: Text now lists which items both witnesses report and which only one; purpose is Barani's explanation; no table.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-075",
+   "severity": "medium",
+   "location": "7.2 pp. 256–265",
+   "summary": "The end of invasions after 706/1306 is expressed as a definitive cessation; the later political history and regional incursions require a bounded claim.",
+   "decision": "fixed",
+   "reason": "Great invasions largely ceased for about a generation.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-076",
+   "severity": "medium",
+   "location": "7.3 pp. 266–274",
+   "summary": "The summary calls the Chishti masters Sunni scholars but discusses sama as an uncomplicated common practice.",
+   "decision": "fixed",
+   "reason": "Sunni disagreement over sama' stated without ruling.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-077",
+   "severity": "medium",
+   "location": "7.3 pp. 266–274",
+   "summary": "The lodge’s independence of rulers and unsolicited gifts are taught as general characteristics even though the lesson documents royal grants and political pressure.",
+   "decision": "fixed",
+   "reason": "Lodge customs labelled as the tradition's ideal, with grants and pressure noted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-078",
+   "severity": "medium",
+   "location": "7.4 pp. 275–283",
+   "summary": "The conversion explanations are organized as separate competing theories, although migration, local patronage, economic change, and religious teaching can coexist.",
+   "decision": "fixed",
+   "reason": "partial: Explanations can coexist and later evidence is labelled; no new dated medieval source.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-079",
+   "severity": "medium",
+   "location": "7.4 pp. 275–283",
+   "summary": "The use of the term Khurasanis for foreigners at the Delhi court is generalized beyond Ibn Battuta’s reported usage.",
+   "decision": "fixed",
+   "reason": "'Khurasani' attributed to Ibn Battuta's report of court usage, not birthplace.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-080",
+   "severity": "medium",
+   "location": "8.1 pp. 284–293",
+   "summary": "Awlil is grouped with desert salt mines, but it is associated with coastal salt production in the western Sahara/Atlantic zone.",
+   "decision": "fixed",
+   "reason": "Awlil is coastal salt production, not a mine.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-081",
+   "severity": "medium",
+   "location": "8.1 pp. 284–293; 11.4",
+   "summary": "A price ratio for salt between Walata and Mali is used as evidence of carriage cost, though prices also reflect scarcity, local demand, units, taxes and source reporting.",
+   "decision": "fixed",
+   "reason": "Price ratio is a reported gap only; no inferred carriage cost.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-082",
+   "severity": "medium",
+   "location": "8.2 pp. 294–302",
+   "summary": "The two towns in al-Bakri’s account are called “the capital” as if archaeologically identified; the precise location and identification of the royal town remain debated.",
+   "decision": "fixed",
+   "reason": "Two towns attributed to al-Bakri; neither securely identified.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-083",
+   "severity": "medium",
+   "location": "8.2 pp. 294–302",
+   "summary": "The statement that Ibn Khaldun alone speaks of conquest risks conflating absence from selected sources with absence from all sources.",
+   "decision": "fixed",
+   "reason": "Silence limited to the sources discussed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-084",
+   "severity": "medium",
+   "location": "8.3 pp. 303–312",
+   "summary": "The chronology of Mali lists selected rulers as though complete; the succession between Mari Jata and Musa included additional rulers.",
+   "decision": "fixed",
+   "reason": "King list labelled a selection.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-085",
+   "severity": "medium",
+   "location": "8.3 pp. 303–312; 11.4",
+   "summary": "The decline in gold’s silver price is stated as a broad Cairo market effect with figures drawn from retrospective testimony.",
+   "decision": "fixed",
+   "reason": "Gold price fall is one writer's Cairo report, not a series or a wider market claim.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-086",
+   "severity": "medium",
+   "location": "8.4 pp. 313–321",
+   "summary": "The assertion that Ibn Battuta is the earliest outside witness to jali is a priority claim requiring more than the supplied examples.",
+   "decision": "fixed",
+   "reason": "'An early' outside witness, not the earliest.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-087",
+   "severity": "medium",
+   "location": "8.4 pp. 313–321",
+   "summary": "Archaeology is said to confirm Tadmakka’s unstamped dinars; evidence of gold processing and moulds supports production of unmarked gold pieces but does not necessarily identify each item with the textual dinar.",
+   "decision": "fixed",
+   "reason": "Moulds support al-Bakri; identifying blanks with his dinars is inference.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-088",
+   "severity": "medium",
+   "location": "9.1 pp. 322–330",
+   "summary": "The monsoon pattern is generalized to the whole Indian Ocean; the lesson’s chief port Zafar is listed with Gulf ports although Dhofar is on the Arabian Sea coast.",
+   "decision": "fixed",
+   "reason": "Zafar placed on the Arabian Sea; sailing windows labelled approximate.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-089",
+   "severity": "medium",
+   "location": "9.1 pp. 322–330",
+   "summary": "A statement that goods necessarily changed ships because different seas used different vessels turns one common pattern into a rule; long direct voyages and variations existed.",
+   "decision": "fixed",
+   "reason": "Goods often changed ships; direct voyages noted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-090",
+   "severity": "medium",
+   "location": "9.2 pp. 331–339",
+   "summary": "Kilwa’s control of Sofala gold is treated as exclusive and geographically fixed.",
+   "decision": "fixed",
+   "reason": "Kilwa's influence bounded in time and not over mines.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-091",
+   "severity": "medium",
+   "location": "9.2 pp. 331–339",
+   "summary": "The contrast between Ibn Battuta’s wooden buildings and stone monuments is used to make the traveller appear contradicted without testing whether he described houses rather than every structure.",
+   "decision": "fixed",
+   "reason": "partial: Lesson says his words may mean ordinary houses; the Arabic term was not checked.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-092",
+   "severity": "medium",
+   "location": "9.3 pp. 340–348",
+   "summary": "The Maldives conversion story is presented through Ibn Battuta and an inscription he reports reading; the rival local tradition assigning conversion to a different figure needs clear attribution and uncertainty.",
+   "decision": "fixed",
+   "reason": "Traveller's story labelled as one tradition; later Maldivian tradition attributed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-093",
+   "severity": "medium",
+   "location": "9.3 pp. 340–348",
+   "summary": "The claim that all Maldivians were Muslim is derived from one traveller and should not be read as census-quality evidence.",
+   "decision": "fixed",
+   "reason": "Both statements now 'Ibn Battuta describes'.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-094",
+   "severity": "medium",
+   "location": "9.3 pp. 340–348",
+   "summary": "The Samudra tombstone of 696/1297 attests a Muslim ruler by that date; Marco Polo and the later Hikayat do not independently establish the precise date of conversion or the same ruler’s identity.",
+   "decision": "fixed",
+   "reason": "Stone, Polo and chronicle said not to confirm one identical claim.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-095",
+   "severity": "high",
+   "location": "9.4 pp. 349–357, table and summary",
+   "summary": "The summary says 30 bahars were sold at 37 dinars each.",
+   "decision": "fixed",
+   "reason": "Table and summary distinguish 30 bahars bought from 21 bahars 70 lb sold (PGP).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-096",
+   "severity": "high",
+   "location": "9.4 pp. 349–357, table, worked example, numeric exercise; 11.4",
+   "summary": "The course uses 235 dinars for 100 Egyptian mithqals and 21¾ for Jibli half-dinars, yielding a perfectly balanced exercise.",
+   "decision": "fixed",
+   "reason": "Now 253 and 21¼ per the PGP translation; numeric exercise totals 641.25 and shows the 17½ gap; no forced balance.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-097",
+   "severity": "medium",
+   "location": "9.4 pp. 349–357, arithmetic feedback",
+   "summary": "The statement that matching a total confirms every figure was read correctly is logically false; compensating mistakes can yield the same total, particularly in a damaged document.",
+   "decision": "fixed",
+   "reason": "A matching total is said not to prove the reading.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-098",
+   "severity": "low",
+   "location": "9.4 pp. 349–357, second letter",
+   "summary": "The second excerpt cites only T-S 18J2.7 verso, whereas the source list gives the joined fragments T-S 6J4.14 + T-S 18J2.7.",
+   "decision": "fixed",
+   "reason": "Both shelfmarks, verso, India Book II no. 14 and PGP link given.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-099",
+   "severity": "medium",
+   "location": "10.1 pp. 358–367",
+   "summary": "The hadith citation gives Muslim 2699 with a museum record path but no numbered-edition convention.",
+   "decision": "fixed",
+   "reason": "partial: Numbering system and book named from the museum record; no claim about how named scholars understood it.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-100",
+   "severity": "medium",
+   "location": "10.1 pp. 358–367",
+   "summary": "Ijaza methods are compressed into a ranking and a universal meaning of authorization.",
+   "decision": "fixed",
+   "reason": "partial: Ranking attributed to Ibn al-Salah, ways of receiving already distinguished, no permission conferred; no chapter or edition.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-101",
+   "severity": "medium",
+   "location": "10.1 pp. 358–367",
+   "summary": "The chain length between al-Hajjar’s hearers and al-Bukhari is a precise count but the counting convention and complete chain are not consistently made transparent.",
+   "decision": "fixed",
+   "reason": "Counting convention stated.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-102",
+   "severity": "medium",
+   "location": "10.2 pp. 368–377",
+   "summary": "The chronological sequence of madrasas is described as evidence of movement from Nishapur to Baghdad and then across the world.",
+   "decision": "fixed",
+   "reason": "Foundation dates said not to prove transmission.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-103",
+   "severity": "medium",
+   "location": "10.2 pp. 368–377",
+   "summary": "A Sufi order’s cloak and chain are said to have the same shape as the licence to transmit.",
+   "decision": "fixed",
+   "reason": "Khirqa/silsila and ijaza analogous in form only.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-104",
+   "severity": "low",
+   "location": "10.2 pp. 368–377",
+   "summary": "The lesson advertises four Sufi orders but summary includes the Chishtiyya as a fifth.",
+   "decision": "fixed",
+   "reason": "Four featured orders plus the Chishtiyya as a comparison.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-105",
+   "severity": "medium",
+   "location": "10.3 pp. 378–386",
+   "summary": "The Egyptian caravan is said to leave after the Rajab parade; ceremonial display and the actual annual departure could be separate events.",
+   "decision": "fixed",
+   "reason": "Rajab parade distinguished from departure.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-106",
+   "severity": "medium",
+   "location": "10.3 pp. 378–386",
+   "summary": "The pilgrimage example of Yahya ibn Ibrahim treats the founding narrative of the Almoravid movement as a simple transfer of ideas.",
+   "decision": "fixed",
+   "reason": "Yahya story attributed to al-Bakri, with the chronology caution kept.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-107",
+   "severity": "high",
+   "location": "10.4 pp. 387–396; 4.4",
+   "summary": "Ibn Khaldun’s arrival at Cairo is repeatedly 784/1383 in the lesson, while 4.4 says 784/1382.",
+   "decision": "rejected",
+   "reason": "The lesson's 784/1383 is the arrival in Cairo: the lessons give it as Dhu al-Qa'da 784, which falls in January 1383; late 1382 was the arrival in Alexandria. Lesson 4.4 now states both arrivals so the two lessons agree.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-108",
+   "severity": "medium",
+   "location": "10.4 pp. 387–396",
+   "summary": "Al-Wadi Ashi is described as the chief teacher overall, while the lesson also documents study with al-Abili, often identified as Ibn Khaldun’s principal master, especially in intellectual sciences.",
+   "decision": "fixed",
+   "reason": "Al-Wadi Ashi named as hadith teacher; al-Abili's influence stated.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-109",
+   "severity": "high",
+   "location": "10.4 pp. 387–396, chart and comparison",
+   "summary": "The prose says Ibn Hajar and Ibn Khaldun agree on dates/posts but explicitly reports Ibn Hajar’s date 753 for going to Fez versus the chart’s 755 for the summons.",
+   "decision": "fixed",
+   "reason": "753 versus 755 Fez disagreement shown as unresolved.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-110",
+   "severity": "medium",
+   "location": "11.1 pp. 397–406",
+   "summary": "The pepper route model asserts at least five changes of carrier and every stage as a single journey, though the evidence is drawn from different places and times.",
+   "decision": "fixed",
+   "reason": "Pepper chain labelled composite; solid and dotted corrected; carrier versus owner.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-111",
+   "severity": "medium",
+   "location": "11.1 pp. 397–406",
+   "summary": "The claim that long-distance goods were light and valuable omits bulk commodities documented in the same lesson’s wider trade networks (salt, grain, timber, metals).",
+   "decision": "fixed",
+   "reason": "Bulk goods also travelled.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-112",
+   "severity": "high",
+   "location": "11.2 pp. 407–416",
+   "summary": "The qirad and suftaja definitions state legal consequences and charges as universal facts in the museum’s voice.",
+   "decision": "fixed",
+   "reason": "Loss rule attributed to Goitein's account; terms depend on contract and tradition.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-113",
+   "severity": "medium",
+   "location": "11.2 pp. 407–416",
+   "summary": "The suftaja is glossed as simply a letter of credit payable elsewhere for a charge; this maps a historical loan/remittance instrument onto a modern banking term and may imply all charged a fee.",
+   "decision": "fixed",
+   "reason": "Suftaja is a written remittance; charge tied to the letter shown.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-114",
+   "severity": "medium",
+   "location": "11.2 pp. 407–416",
+   "summary": "The claim that later manual additions demonstrate rules became more formal is inferred from two prescriptive works; authorship, genre and regional circumstances could explain differences.",
+   "decision": "fixed",
+   "reason": "Later manual only adds prescriptions.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-115",
+   "severity": "medium",
+   "location": "11.3 pp. 417–425",
+   "summary": "A papal ban after 690/1291 is treated as an interruption of Italian trade until licences restored it, although prohibitions, enforcement, exemptions and continued trade were uneven.",
+   "decision": "fixed",
+   "reason": "Ban unevenly enforced with licences and evasions.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-116",
+   "severity": "medium",
+   "location": "11.3 pp. 417–425",
+   "summary": "Greif’s coalition thesis and the counterarguments from Edwards/Ogilvie and Goldberg need page-specific attribution, especially for whether formal courts or informal reputation explain particular transactions.",
+   "decision": "fixed",
+   "reason": "partial: Arguments labelled as short summaries; no page citations.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-117",
+   "severity": "high",
+   "location": "11.4 pp. 426–434",
+   "summary": "The text concludes that large single-time price gaps imply weak integration and small gaps close integration; price integration concerns co-movement or convergence net of costs, and quality, units and dates must be comparable.",
+   "decision": "fixed",
+   "reason": "Gaps described as descriptive; conditions for testing integration stated.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-118",
+   "severity": "medium",
+   "location": "11.4 pp. 426–434",
+   "summary": "The model calls the Cairo gold-price episode a shock demonstrating linked markets, although one local price movement after an influx establishes no price response in a second market.",
+   "decision": "fixed",
+   "reason": "Gold episode is a local price effect, not proof of cross-market integration.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-119",
+   "severity": "medium",
+   "location": "11.4 pp. 426–434",
+   "summary": "The thesis’s “no centre” is equated with no single empire, two different propositions; a trade system could have commercial centres without a single ruler.",
+   "decision": "fixed",
+   "reason": "Political dominance separated from commercial centres.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-120",
+   "severity": "medium",
+   "location": "12.1 pp. 435–444",
+   "summary": "The assignment requires at least five primary sources of three kinds, but the model starts with one travel account and calls a link attested even if it is merely a reported customary practice.",
+   "decision": "fixed",
+   "reason": "partial: Claim type and corroboration graded separately; no multi-source practice packet.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-121",
+   "severity": "high",
+   "location": "12.2 pp. 445–453, evidence table L3–L5",
+   "summary": "The table represents Kazarun→Calicut and Kazarun→Zaytun as links of movement; a lodge in another city receiving vows does not establish the movement of its master or funds from Kazarun.",
+   "decision": "fixed",
+   "reason": "L3 and L5 are affiliations; movement drawn dotted; China account marked doubted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-122",
+   "severity": "medium",
+   "location": "12.2 pp. 445–453, evidence table L4, L6–L8",
+   "summary": "Kinship or presence at successive places is used as evidence of travel between those places.",
+   "decision": "fixed",
+   "reason": "L4 is kinship, not a journey; report and observation distinguished in L6-L8.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-123",
+   "severity": "medium",
+   "location": "12.2 pp. 445–453",
+   "summary": "The guided exercise promises a network of six places and one moving thing under the previous lesson’s rules, yet includes nine named places and two separate strands that the source does not join.",
+   "decision": "fixed",
+   "reason": "Worked network labelled a deliberately difficult model; how to count places stated.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-124",
+   "severity": "medium",
+   "location": "12.3 pp. 454–462",
+   "summary": "The claim audit calls the merchant’s audience, Hormuz house and ruin eyewitness; a visible house or meeting does not establish ownership, commercial history or cause of financial ruin.",
+   "decision": "fixed",
+   "reason": "Sight separated from ownership and causation.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-125",
+   "severity": "medium",
+   "location": "12.3 pp. 454–462",
+   "summary": "The instruction “never invent a disagreement” is sound, but the limits model assumes the only real disagreement relevant to the Kazarun network is the China itinerary.",
+   "decision": "fixed",
+   "reason": "Uncertainties separated from documented disagreement.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-126",
+   "severity": "high",
+   "location": "12.4 pp. 463–471",
+   "summary": "The cumulative recall includes a seventeenth-century chronicle dated 1065/1655 among the ten West African key dates, even though the historical period ends around 1500.",
+   "decision": "fixed",
+   "reason": "Al-Sa'di date replaced by Sunni Ali's taking of Timbuktu, 1468.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-127",
+   "severity": "medium",
+   "location": "12.4 pp. 463–471; 1.4",
+   "summary": "The stated six regional bands are not always mutually exclusive: Indian Ocean and South Asia overlap and Anatolia lacks a named band despite important events.",
+   "decision": "fixed",
+   "reason": "Overlap and Anatolia explained; words as well as colour.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-128",
+   "severity": "medium",
+   "location": "12.4 pp. 463–471; 1.2",
+   "summary": "The cumulative review’s eight primary-source categories omit coins and buildings as separately taught kinds, while adding memoir, advice and topography as subgenres.",
+   "decision": "fixed",
+   "reason": "Eight labelled selected examples; coins and buildings noted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-129",
+   "severity": "medium",
+   "location": "12.4 pp. 463–471",
+   "summary": "The model and cards re-teach earlier chronological errors (notably Khwarazmshah end and Nasrid founding) as required recall.",
+   "decision": "fixed",
+   "reason": "Khwarazm and Nasrid dates synchronised in the review lesson.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-001",
+   "severity": "high",
+   "location": "3.3, pp. 118–126, opening, episode 3, worked example and summary",
+   "summary": "The opening assigns the conversion to a church to the Aqsa mosque, whereas Usama distinguishes the Templar headquarters in al-Aqsa from the adjacent small mosque converted into a chapel.",
+   "decision": "fixed",
+   "reason": "Chapel beside al-Aqsa distinguished from the Templar headquarters (Yale University Press page).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 119–126, episode 1, c2, summary and cards",
+   "summary": "The summary parenthetical “Franks lack sense” and the c2 response detach an ethnic stereotype from its speaker.",
+   "decision": "fixed",
+   "reason": "Judgement attributed to Usama's portrayal in summary, match and card.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-003",
+   "severity": "medium",
+   "location": "3.3, pp. 119–126, Key idea, q5 and review cards",
+   "summary": "The lesson teaches that a remarkable story cannot tell us what was ordinary, then assumes remarkable stories are selected precisely because unusual.",
+   "decision": "fixed",
+   "reason": "Anecdotes alone cannot establish frequency.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-004",
+   "severity": "medium",
+   "location": "3.3, pp. 120–126, Frankish medicine, q3, q6 and review card",
+   "summary": "The scrofula remedy is reported as effective because Usama says he used it.",
+   "decision": "fixed",
+   "reason": "Reported improvement, not proof of efficacy; no medical advice.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-005",
+   "severity": "medium",
+   "location": "3.4, pp. 127–136, step one, c1 feedback",
+   "summary": "The feedback says the two chroniclers have the same distance from the event and therefore their position explains most differences.",
+   "decision": "fixed",
+   "reason": "Access, sources and genre separated; patronage is a hypothesis.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-006",
+   "severity": "medium",
+   "location": "3.4, pp. 129–136, comparison rows 7–8 and step three",
+   "summary": "The row comparing freed Muslim captives with the number in Balian’s reported threat compares a realised outcome with a threatened outcome; the numbers are not competing counts of the same population.",
+   "decision": "fixed",
+   "reason": "Threatened count separated from freed; money accounts not necessarily exclusive.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-007",
+   "severity": "medium",
+   "location": "3.4, pp. 129–136, comparison row 9",
+   "summary": "One table cell gives the first Friday sermon on the conquest day, another on the following Friday, but the exercise does not adequately distinguish prayer, sermon and the date of formal restoration of worship.",
+   "decision": "fixed",
+   "reason": "Prayer timing left unresolved pending comparison.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-008",
+   "severity": "medium",
+   "location": "4.1, pp. 137–146, Why this matters",
+   "summary": "The assertion that al-Andalus was richer, more populous and more learned than the Christian kingdoms combines three comparisons without measures, dates or a definition of the populations compared.",
+   "decision": "fixed",
+   "reason": "Unmeasured comparison of wealth, population and learning removed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-009",
+   "severity": "medium",
+   "location": "4.1, pp. 139–146, parias explanation",
+   "summary": "The statement that tribute bought only time and a king who paid could not refuse the next demand treats variable diplomatic bargaining as an inevitable outcome.",
+   "decision": "fixed",
+   "reason": "Tribute could buy temporary peace; outcomes varied.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-010",
+   "severity": "medium",
+   "location": "4.2, pp. 147–156, opening",
+   "summary": "The phrase describing Saharan nomads as people who had barely heard of the law books of Kairouan is an unsupported collective judgment and conflicts with the lesson’s treatment of established regional religious contacts.",
+   "decision": "fixed",
+   "reason": "Replaced with al-Bakri's account of Yahya and the Maliki teacher.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-011",
+   "severity": "medium",
+   "location": "4.2, pp. 147–156, final discussion of al-Iqab",
+   "summary": "The statement that within forty years almost all al-Andalus except Granada had fallen compresses the sequence: several Muslim-held places, including Murcia under Castilian overlordship, had distinct political and religious statuses.",
+   "decision": "fixed",
+   "reason": "Direct conquest, Murcia's protectorate and Granada distinguished.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-012",
+   "severity": "medium",
+   "location": "4.3, pp. 157–165, great losses table",
+   "summary": "Castile and Aragon are described as united in purpose, obscuring separate campaigns, agreements over spheres of conquest, and competition.",
+   "decision": "fixed",
+   "reason": "Separate campaigns of Castile and Aragon.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-013",
+   "severity": "high",
+   "location": "4.4, pp. 166–173, Ibn Khaldun career table",
+   "summary": "The table dates departure in October 1382 and says Alexandria was reached on the feast after Ramadan without reconciling the reported arrival with the chronology.",
+   "decision": "fixed",
+   "reason": "Alexandria (December 1382) and Cairo (January 1383) separated in 4.4.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-014",
+   "severity": "medium",
+   "location": "4.4, pp. 166–173, Sijilmasa gold discussion",
+   "summary": "Holding Sijilmasa is equated with holding the source of the gold, although the same lesson places the mines far south and calls Sijilmasa an entrepot.",
+   "decision": "fixed",
+   "reason": "Sijilmasa controlled an entrepot, not the mines.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-015",
+   "severity": "medium",
+   "location": "5.1, pp. 174–183, opening and summary",
+   "summary": "The Khwarazmian empire is called the largest Muslim state of its day without specifying area, date or method of comparison.",
+   "decision": "fixed",
+   "reason": "One of the largest powers of the eastern lands.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-016",
+   "severity": "medium",
+   "location": "5.2, pp. 184–192, opening",
+   "summary": "Baghdad is called the greatest city of the Islamic world at the time of the conquest.",
+   "decision": "fixed",
+   "reason": "Abbasid capital and major centre, not a ranking.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-017",
+   "severity": "high",
+   "location": "5.3, pp. 193–201, Why this matters",
+   "summary": "The scene begins “One winter morning” but describes the afternoon prayer.",
+   "decision": "fixed",
+   "reason": "Afternoon.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-018",
+   "severity": "high",
+   "location": "5.3, pp. 193–201, Why this matters",
+   "summary": "Rashid al-Din is said to have written the first history of the world.",
+   "decision": "fixed",
+   "reason": "Wide-ranging universal history; no priority claim.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-019",
+   "severity": "medium",
+   "location": "5.4, pp. 202–210, opening",
+   "summary": "The opening attributes to the governor the order for collective fasting but does not differentiate the prescribed observance reported by Ibn Battuta from historical proof that the entire city participated.",
+   "decision": "fixed",
+   "reason": "Reported order and gathering, written later, not a count.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-020",
+   "severity": "medium",
+   "location": "6.1, pp. 211–219, Why this matters",
+   "summary": "The opening states Baybars killed his predecessor as settled personal agency.",
+   "decision": "fixed",
+   "reason": "Qutuz assassinated in a plot; agency of the blow not asserted (6.1, 5.2).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-021",
+   "severity": "medium",
+   "location": "6.2, pp. 220–228, opening, qualification discussion and q3",
+   "summary": "The contrast “not a university” and “qualifications came from teachers” risks mapping a modern binary onto medieval educational practices and turning all learning into a single credential pathway.",
+   "decision": "fixed",
+   "reason": "Licence, post, competence and income distinguished; no course credential.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-022",
+   "severity": "medium",
+   "location": "6.3, pp. 229–237, first mention of Karimi; 12.4",
+   "summary": "The text calls 574/1178 the first mention of the Karimi, though the evidence presented is the first mention identified in al-Maqrizi’s chronicle, not an exhaustive survey of documentary references.",
+   "decision": "fixed",
+   "reason": "Early notice under 574 in al-Maqrizi's later chronicle (6.3, 11.1, 12.4).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-023",
+   "severity": "medium",
+   "location": "6.4, pp. 238–245, opening",
+   "summary": "The Khitat is labelled the richest description of any medieval Islamic city, an unqualified comparison with no criteria.",
+   "decision": "fixed",
+   "reason": "Major, detailed topographical history; no global ranking.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-024",
+   "severity": "medium",
+   "location": "7.1, pp. 246–255, Delhi arrival opening",
+   "summary": "The opening merges Ibn Battuta’s arrival from the Indus, arrival in Delhi, appointment as judge and subsequent conversations into a single immediate scene.",
+   "decision": "fixed",
+   "reason": "Arrival and judgeship separated; story attributed to the chief judge.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-025",
+   "severity": "medium",
+   "location": "7.2, pp. 256–265, opening",
+   "summary": "The narrative claims Ibn Battuta found Delhi almost empty on arrival, while the dramatic account of depopulation concerns an earlier forced transfer and is presented through reports.",
+   "decision": "fixed",
+   "reason": "His own sight of the thinly peopled city (in the quoted passage) separated from what he was told of the order; no measured decline.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-026",
+   "severity": "medium",
+   "location": "7.3, pp. 266–274, Chishti masters table and introductory text",
+   "summary": "The death dates of the later Chishti masters are called firm, but Baba Farid’s death year is transmitted with variants.",
+   "decision": "fixed",
+   "reason": "partial: Death year now 664/1265-1266; no list of other transmitted years.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-027",
+   "severity": "medium",
+   "location": "7.3, pp. 266–274, Chishti masters, Fawaid al-fuad",
+   "summary": "The work is described as the first book of its kind in India without defining what qualifies as malfuzat or showing that earlier examples are excluded.",
+   "decision": "fixed",
+   "reason": "Early and important dated collection, not the first.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-028",
+   "severity": "medium",
+   "location": "7.4, pp. 275–283, opening",
+   "summary": "The narrative attributes surprise to the British government as a single actor on the basis of a census distribution.",
+   "decision": "fixed",
+   "reason": "Census pattern described; surprised government removed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-029",
+   "severity": "medium",
+   "location": "8.1, pp. 284–293, opening",
+   "summary": "The course states that only enslaved salt workers lived at Taghaza all year.",
+   "decision": "fixed",
+   "reason": "Attributed to Ibn Battuta.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-030",
+   "severity": "medium",
+   "location": "8.2, pp. 294–302, opening",
+   "summary": "Al-Bakri’s account is called the earliest detailed description of a West African kingdom in any written source.",
+   "decision": "fixed",
+   "reason": "One of the earliest substantial surviving Arabic descriptions.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-031",
+   "severity": "medium",
+   "location": "8.3, pp. 303–312, Mansa Sulayman subsection, summary",
+   "summary": "The summary says Ibn Battuta found the king miserly rather than that he portrayed him as miserly.",
+   "decision": "fixed",
+   "reason": "Criticised as ungenerous, later gifts noted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-032",
+   "severity": "medium",
+   "location": "8.4, pp. 313–321, Sunjata opening and discussion",
+   "summary": "The opening presents Niane’s reconstruction as a single oral performance; the reader is not clearly shown the editorial and literary mediation that separates a published retelling from an audio-verbatim transcript or a medieval oral record.",
+   "decision": "fixed",
+   "reason": "Mediation by narrator, French editor and translator explained.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-033",
+   "severity": "medium",
+   "location": "9.1, pp. 322–330, sailing calendar and summary",
+   "summary": "The seasonal sailing formula treats departure from Arabia to India in spring or late summer as a general itinerary without distinguishing vessel route, coastal departure point, monsoon onset and destination.",
+   "decision": "fixed",
+   "reason": "partial: Windows labelled approximate and route dependent; no route-specific table.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-034",
+   "severity": "medium",
+   "location": "9.2, pp. 331–339, geographical opening",
+   "summary": "The lesson groups Mogadishu and all the coast towns under a single term for the inhabitants, Zanj, without explaining historical variation in Arabic usage and the different linguistic and political communities along the coast.",
+   "decision": "fixed",
+   "reason": "Zanj explained as outsiders' word; Somali and Swahili towns distinguished.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-035",
+   "severity": "medium",
+   "location": "9.3, pp. 340–348, opening",
+   "summary": "The claim that no Muslim army ever reached Zaytun is an absolute negative spanning an unspecified time.",
+   "decision": "fixed",
+   "reason": "Universal negative removed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-036",
+   "severity": "medium",
+   "location": "9.4, pp. 349–357, opening of source discussion, q1 and summary",
+   "summary": "The source-date lesson asks for a Hijri date as though the use of a Hijri date in a document follows from its writer’s faith.",
+   "decision": "fixed",
+   "reason": "Date follows the document, not religion.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-037",
+   "severity": "medium",
+   "location": "10.1, pp. 358–367, transmission discussion and summary",
+   "summary": "The text compresses multiple activities into “al-Hajjar read the Sahih”, even though the lesson’s own discussion of the formal reading differentiates the reader and the transmitting teacher.",
+   "decision": "fixed",
+   "reason": "Al-Birzali read aloud, al-Hajjar transmitted, hearers listed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-038",
+   "severity": "medium",
+   "location": "10.2, pp. 368–377, Ibn Khaldun’s explanation of founders’ motives",
+   "summary": "The summary presents protecting families and creating livelihoods as general explanations of Mamluk foundations; these are Ibn Khaldun’s historically situated interpretation, not demonstrable motives of every founder.",
+   "decision": "fixed",
+   "reason": "Kept as Ibn Khaldun's interpretation.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-039",
+   "severity": "medium",
+   "location": "10.3, pp. 378–386, opening and source discussion",
+   "summary": "The opening says people from the Niger to the Oxus stood together at the first pilgrimage scene, although the supplied account identifies several caravans and particular dignitaries, not the origins of all pilgrims.",
+   "decision": "fixed",
+   "reason": "Only regions named in the account for that year; wider reach stated generally.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-040",
+   "severity": "medium",
+   "location": "10.4, pp. 387–396, journey chart and summary",
+   "summary": "The chart describes one market for scholars as reaching Central Asia.",
+   "decision": "fixed",
+   "reason": "Meeting with Timur separated from the posts.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-041",
+   "severity": "medium",
+   "location": "11.1, pp. 397–406, opening and horse price discussion",
+   "summary": "The comparison calls the horses at origin and destination “one animal, two prices” despite using reported typical prices for different animals in separate markets, not tracking the sale of a particular horse.",
+   "decision": "fixed",
+   "reason": "Reported prices in two markets; unknowns listed.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-042",
+   "severity": "medium",
+   "location": "11.2, pp. 407–416, commercial instruments",
+   "summary": "The 42,000-dinar obligation at Awdaghust is used as another example of paper-based credit in a discussion of the suftaja; the report establishes a written debt but not necessarily a remittance instrument of that kind.",
+   "decision": "fixed",
+   "reason": "Awdaghust obligation is not shown to be a suftaja.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-043",
+   "severity": "medium",
+   "location": "11.3, pp. 417–425, opening",
+   "summary": "The phrase “a world without banks” is an anachronistic absolute and obscures the money-changing, deposit and credit institutions described in 11.2.",
+   "decision": "fixed",
+   "reason": "No modern banks; intermediaries and courts noted.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-044",
+   "severity": "high",
+   "location": "11.4, pp. 426–434, opening, thesis’s geography",
+   "summary": "The 1250–1350 system is introduced with Malacca as a city at its heart, although 9.3 and 12.4 date the foundation of Malacca to about 1400.",
+   "decision": "fixed",
+   "reason": "Straits of Malacca; the port founded later.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-045",
+   "severity": "medium",
+   "location": "12.1, pp. 435–444, opening and summary",
+   "summary": "The lesson describes vows to a deceased Sufi master as historical practices but the opening directly narrates the procedure in generalized present tense, risking interpretation as a devotional instruction.",
+   "decision": "fixed",
+   "reason": "Framed as a reported practice; no ruling or instruction.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-046",
+   "severity": "medium",
+   "location": "12.2, pp. 445–453, opening",
+   "summary": "The narrative identifies the arriving group and describes boats coming out to meet “the sultan of Delhi’s embassy” as an established event at the stated time.",
+   "decision": "fixed",
+   "reason": "Framed as the Rihla's account of the reception.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-047",
+   "severity": "medium",
+   "location": "12.3, pp. 454–462, opening",
+   "summary": "The opening calls the limits paragraph the component that the assignment rubric weighs most heavily at the top level.",
+   "decision": "fixed",
+   "reason": "Assessed in accuracy-and-limits criterion; no weighting implied.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-048",
+   "severity": "medium",
+   "location": "12.4, pp. 463–471, dynasty table",
+   "summary": "The table includes Songhay only as “in the later chronicles”, despite the course ending around 1500 and Songhay’s rise under Sunni Ali and Askia Muhammad occurring in the fifteenth century.",
+   "decision": "fixed",
+   "reason": "Sunni Ali and Askia Muhammad chronology added (8.4, 12.4).",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  },
+  {
+   "id": "HIS202-R2-049",
+   "severity": "medium",
+   "location": "12.4, pp. 463–471, band table and recall exercise",
+   "summary": "The review asks learners to place each dynasty in exactly one band although its feedback acknowledges the Ghaznavids and Mongols span bands.",
+   "decision": "fixed",
+   "reason": "Primary-region prompt; transregional powers may sit in several bands.",
+   "commit": "740003a071be011f58f147815891693ad4e8f146"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-03",
+   "02-02",
+   "02-03",
+   "03-01",
+   "03-02",
+   "03-03",
+   "04-02",
+   "06-03",
+   "07-01",
+   "08-01",
+   "08-04",
+   "09-04",
+   "10-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-13",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
