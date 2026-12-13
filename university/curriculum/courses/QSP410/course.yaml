@@ -285,6 +285,11 @@ scope_notes:
     accredited: it gives no degree, credential, ijaza or religious authority, and completing it does not qualify
     anyone to perform tafsir or to give rulings.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/QSP410/review-log.json"
