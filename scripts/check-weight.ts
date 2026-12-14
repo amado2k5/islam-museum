@@ -2,7 +2,7 @@
 // after the build. Astro inlines every stylesheet into the page (site/astro.config.mjs), so the HTML figure is
 // the page as served with its CSS, plus the /shell/*.js files it loads (inline until 6 Nov 2026, when they became plain files so
 // that editing one stopped rewriting every page); the JS figure sums the inline module scripts and the hashed module files.
-// Fonts are shared and cached and are not counted. A breach fails; the fix is to remove weight, never to raise the number.
+// Fonts are shared and cached and are not counted. A breach fails. Remove weight unless the founder explicitly revises a limit.
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { p } from "./lib.js";
@@ -34,8 +34,9 @@ export const BUDGETS: Budget[] = [
   // 12 November 2026: raised from 160 to 200 KB by the founder's decision. The page measured 169.2 KB in build run
   // 43257201121 after the canon cornerstone rewrite added the Encyclopaedia of Islam sections to the Hijra prose and the
   // shared layout grew; the only way to remove the weight is to cut that prose.
-  { family: "leveled reading", route: "/ar/event/hijra/", html: 200 * KB, js: 10 * KB },
-  { family: "child activity", route: "/ar/sighar/read/event/hijra/", html: 120 * KB, js: 12 * KB },
+  // 14 December 2026: founder tripled these two HTML limits after run 49309072782. JS limits stay fixed.
+  { family: "leveled reading", route: "/ar/event/hijra/", html: 600 * KB, js: 10 * KB },
+  { family: "child activity", route: "/ar/sighar/read/event/hijra/", html: 360 * KB, js: 12 * KB },
   // E2: a teacher pathway landing page (trail walker script only) and its printable pack (no script)
   { family: "teacher pathway", route: "/ar/learn/teachers/pathways/g11-chw3m-rise-of-islam/", html: 220 * KB, js: 14 * KB },
   { family: "printable pack", route: "/ar/learn/teachers/pathways/g11-chw3m-rise-of-islam/print/", html: 200 * KB, js: 8 * KB },

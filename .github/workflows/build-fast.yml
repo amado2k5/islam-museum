@@ -21,8 +21,7 @@ name: Build islam.museum by language (fast)
 #    skip.
 # 4. A swap file is added before the language builds. The runners that died in run 47639475640 died one to two
 #    minutes into Pagefind, with free memory falling from 11.5 GB to 2.8 GB in a minute; swap lets the peak pass.
-# 5. Pagefind is its own command with its own retry, so a failed index is made again in minutes without rendering
-#    the language again; the resource report names the largest process of any kind, not only node.
+# 5. Run each build command once. A fix on main needs a fresh dispatch at the new commit.
 # 6. Only the history that is needed is fetched: the language, test, validate and api jobs take a shallow checkout
 #    (they read no history: the dates are in the compiled cache); `prebuild` and `shared` fetch the whole history of
 #    the built commit and nothing else (build-exp.yml fetched 808 branches and every tag in six jobs).
@@ -391,9 +390,6 @@ jobs:
           tar --use-compress-program=unzstd -xf prebuild-cache.tar.zst
           rm prebuild-cache.tar.zst
           test -f .cache/graph.json && test -f site/public/edu/daily-schedule.json && echo ".cache restored: $(du -sm .cache | cut -f1) MB"
-      # astro (this language's pages) → pagefind (this language) → books. Astro retries up to 3 times, as in
-      # build-exp.yml. Pagefind is its own command (site/package.json build:lang:search) and retries up to 3 times
-      # from a clean index folder, without rendering again.
       - name: Build one language (astro, pagefind, books)
         if: steps.want.outputs.go == 'true'
         run: |
@@ -410,24 +406,16 @@ jobs:
           ( while sleep 60; do report; done ) &
           reporter=$!
           trap 'pkill -P "$reporter" 2>/dev/null || true; kill "$reporter" 2>/dev/null || true' EXIT
-          ok=false
-          for attempt in 1 2 3; do
-            if npm --prefix site run build:lang:pages; then ok=true; break; fi
-            echo "::warning::astro build failed on attempt $attempt of 3; starting over"
-          done
-          if [ "$ok" != true ]; then echo "::error::astro build failed 3 times"; exit 1; fi
+          npm --prefix site run build:lang:pages
           report
           # Every 10 seconds while Pagefind runs: its memory peak comes and goes inside a minute.
-          ( while sleep 10; do report; done ) &
-          fast=$!
-          ok=false
-          for attempt in 1 2 3; do
+          (
+            ( while sleep 10; do report; done ) &
+            fast=$!
+            trap 'pkill -P "$fast" 2>/dev/null || true; kill "$fast" 2>/dev/null || true' EXIT
             rm -rf "dist/pagefind-$BUILD_LANG"
-            if npm --prefix site run build:lang:search; then ok=true; break; fi
-            echo "::warning::pagefind failed on attempt $attempt of 3; indexing again"
-          done
-          pkill -P "$fast" 2>/dev/null || true; kill "$fast" 2>/dev/null || true
-          if [ "$ok" != true ]; then echo "::error::pagefind failed 3 times"; exit 1; fi
+            npm --prefix site run build:lang:search
+          )
           npm run books
           report
         env:
@@ -552,12 +540,7 @@ jobs:
       - name: Build the shared parts (astro)
         if: steps.want.outputs.go == 'true'
         run: |
-          ok=false
-          for attempt in 1 2 3; do
-            if npm --prefix site run build:shared; then ok=true; break; fi
-            echo "::warning::shared astro build failed on attempt $attempt of 3; starting over"
-          done
-          if [ "$ok" != true ]; then echo "::error::shared astro build failed 3 times"; exit 1; fi
+          npm --prefix site run build:shared
         env:
           PUBLIC_PAGEFIND_BASE: ${{ vars.PAGEFIND_BASE_URL }}
           NODE_OPTIONS: --max-old-space-size=6144

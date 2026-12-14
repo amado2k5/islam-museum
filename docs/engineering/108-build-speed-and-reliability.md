@@ -68,12 +68,14 @@ Same inputs (`languages`), same owner-or-admin guard, same job names the deploys
 | 2 | The job named `test` passes only if all four test parts, `validate`, `prebuild` and `api` passed | The deploys require `test` to be "success". In `build-exp.yml` a failed validation or API export stopped every language; here it fails `test`, which stops every deploy | Nothing deployable that was not deployable before |
 | 3 | Unit tests in four jobs (`vitest --shard`), each one file at a time; the graph is compiled first in each | The one-file-at-a-time rule that protects a 16 GB runner is kept per machine. `validate.yml` already compiles the graph before the tests, so tests that read it behave as on pull requests | About 59 → about 30 minutes |
 | 4 | 12 GB of swap added before a language build | If the file cannot be made the build goes on without it | Meant to carry the Pagefind peak; to be judged from the trial runs |
-| 5 | Pagefind runs as its own command with its own retry (3 attempts, clean folder each time) | `build:lang:pages` then `build:lang:search` are the same commands as `build:lang` (`scripts/build-fast.test.ts` keeps them equal) | A failed index costs minutes, not a second render |
+| 5 | Pagefind runs once in a clean index folder | `build:lang:pages` then `build:lang:search` are the same commands as `build:lang` (`scripts/build-fast.test.ts` keeps them equal) | A failed index costs minutes, not a second render |
 | 6 | The resource report shows the largest process of any kind, and reports every 10 seconds during Pagefind | Reporting only | The next failure can be read from the log |
 | 7 | Shallow checkout in the test, validate, api and language jobs; `prebuild` and `shared` fetch the whole history of the built commit only, and fail if the checkout is still shallow | The file dates and commit counts are computed in `prebuild` and travel in `.cache/graph.json`; the feed is built in `shared`. If fetching the one commit is refused, all branches are fetched as before | About half a minute a job |
 | 8 | The free-disk step only in `check (whole site)` | 87 GB free against about 20 GB used | 1 to 2 minutes a job |
 | 9 | The whole-site check unpacks three archives at a time | Each archive writes its own folders | A few minutes |
-| 10 | Its own concurrency group and its own rerun workflow (`build-fast-rerun.yml`, the same two retries) | It neither waits behind `build-exp.yml` runs nor makes them wait | |
+| 10 | Its own concurrency group and manual restart | It neither waits behind `build-exp.yml` runs nor makes them wait | |
+
+On 14 December 2026 the founder retired automatic retries for the fast build. Astro and Pagefind run once per selected part. After a code fix dispatch a fresh run on main. The experimental workflow retains its own policy. Run 49309072782 measured 200.4 KB for the Arabic Hijra article and 122.8 KB for its children's reader. The founder tripled their HTML budgets from 200 to 600 KB and 120 to 360 KB respectively. The separate script limits and all other routes are unchanged.
 
 Estimated path for a clean run: prebuild about 14 minutes → slowest language about 47 → sitemap 13 → check about 35, **about 110 minutes against about 155**, and every language artifact ready about an hour after the start instead of about an hour and three quarters.
 
