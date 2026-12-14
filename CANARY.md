@@ -13,6 +13,12 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.6.2 — 2026-12-14
+
+### Fixed
+- Production and UAT storage cleanup now slows down when Cloudflare limits requests and records each confirmed deletion. It protects games, Dive and university files that are published separately.
+- The collection gallery now follows the museum’s light or dark setting and lets visitors switch themes inside the gallery.
+
 ## v3.6.1 — 2026-12-14
 
 ### Fixed
