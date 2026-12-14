@@ -303,7 +303,15 @@ footer.site, .grid-cards { content-visibility: auto; contain-intrinsic-size: aut
 .chip.soon { font-size: .72rem; border: 1px solid var(--gold); background: transparent; padding: 0 8px; }
 .nav-tools { margin-inline-start: auto; display: flex; align-items: center; gap: 8px; flex: none; flex-wrap: wrap; }
 .nav-tools .chip { white-space: nowrap; justify-content: center; text-align: center; }
-@media (max-width: 720px) {
+.nav-tools .programme-link { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
+@media (max-width: 720px), (max-height: 500px) {
+  html.js .menu-btn { display: inline-flex; margin-inline-start: auto; }
+  html.js .nav-row { gap: 6px; padding-block: 6px; }
+  html.js .nav-row .brand { min-width: 0; overflow-wrap: anywhere; }
+  html.js .nav-links .nav-tools { padding-block: 12px; }
+  html.js .nav-links .lang-switch { white-space: normal; flex-wrap: wrap; max-width: 100%; }
+  html.js .nav-links .a11y-prefs[open] { width: 100%; }
+  html.js .nav-links .a11y-panel { position: static; min-width: 0; max-height: none; }
   html.js .nav-links { display: none; }
   html.js .nav-links.open { display: flex; flex-direction: column; align-items: stretch; position: absolute; top: 100%; inset-inline: 0; background: var(--card); border-bottom: 1px solid var(--line); padding: 10px 16px 14px; gap: 0; box-shadow: 0 12px 24px rgba(10,37,51,.12); box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
   html.js .nav-links.open .top-link, html.js .nav-links.open .dd > summary { padding: 11px 6px; border-bottom: 1px solid var(--line); border-radius: 0; }

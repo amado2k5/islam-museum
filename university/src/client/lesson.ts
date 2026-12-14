@@ -3,6 +3,8 @@ import { state, save, today } from "./store";
 import { t, $, $$, paint, addCards, toast } from "./model";
 import { hydrateExercises, exerciseTally } from "./exercises";
 
+import { revealLink } from "./navigation";
+
 interface LessonData { course: string; id: string; key: string; title: string; module: number; minutes: number; exercises: { id: string; type: string; section: string }[]; cards: number; prev: string | null; next: string | null; courseTitle: string }
 
 export function initLesson(): void {
@@ -26,7 +28,13 @@ export function initLesson(): void {
     if (overlay) { studio.classList.toggle("show-" + side); return; }
     state.prefs[side] = state.prefs[side] === false; save(true); apply();
   });
-  $(".st-main")?.addEventListener("click", () => studio.classList.remove("show-left", "show-right"));
+  studio.addEventListener("click", e => {
+    const el = e.target as Element;
+    if (!el.closest("[data-toggle]") && el.closest(".st-main, .lo a")) studio.classList.remove("show-left", "show-right");
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") studio.classList.remove("show-left", "show-right");
+  });
 
   // Focus: the lesson alone, as large as the screen allows.
   const focusBtn = $<HTMLButtonElement>("[data-focus]");
@@ -60,21 +68,49 @@ export function initLesson(): void {
   const seen = new Set<string>();
   const steps = new Map($$<HTMLAnchorElement>(".step[data-step]").map((a) => [a.dataset.step!, a]));
   const outline = new Map($$<HTMLAnchorElement>(".lo a[data-step]").map((a) => [a.dataset.step!, a]));
-  const stepBar = $<HTMLElement>(".steps");
-  // Bring the active step into the horizontal step bar only. Calling scrollIntoView() here would scroll the
-  // page too: the sticky bar sits inside the root scroll-padding area, so every section change yanks the page up.
-  const centerStep = (a: HTMLAnchorElement | undefined): void => {
-    if (!a || !stepBar) return;
-    const r = a.getBoundingClientRect(), b = stepBar.getBoundingClientRect();
-    stepBar.scrollLeft += (r.left - b.left) - (stepBar.clientWidth - r.width) / 2;
-  };
-  const io = new IntersectionObserver((entries) => {
-    for (const e of entries) {
-      const k = (e.target as HTMLElement).dataset.section!;
-      if (e.isIntersecting) { seen.add(k); for (const [key, a] of steps) { a.classList.toggle("now", key === k); a.classList.toggle("seen", seen.has(key)); } for (const [key, a] of outline) a.classList.toggle("now", key === k); centerStep(steps.get(k)); }
+  const sections = $$(".ls[data-section]");
+  const positionKey = "oie:reading:" + location.pathname;
+  // Offer a deliberate return. Never override a deep link, history position or manual scroll.
+  try {
+    const last = localStorage.getItem(positionKey);
+    const link = last && steps.get(last);
+    if (link && !location.hash) {
+      const resume = document.createElement("a");
+      resume.href = link.hash;
+      resume.className = "btn";
+      resume.textContent = t("js.resumeAt", { t: link.textContent || last });
+      $(".lh")?.append(resume);
     }
-  }, { rootMargin: "-30% 0px -60% 0px" });
-  for (const s of $$(".ls[data-section]")) io.observe(s);
+  } catch { /* storage may be disabled */ }
+  let current = "", scheduled = false;
+  function updateSection() {
+    scheduled = false;
+    const edge = ($(".st-bar")?.getBoundingClientRect().bottom || 0) + 32;
+    const active = sections.filter(s => s.getBoundingClientRect().top <= edge).pop();
+    const key = active?.dataset.section || "";
+    if (current === key) return;
+    current = key;
+    if (key) seen.add(key);
+    for (const group of [steps, outline]) for (const [id, link] of group) {
+      link.classList.toggle("now", id === key);
+      if (id === key) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    }
+    for (const [id, link] of steps) link.classList.toggle("seen", seen.has(id));
+    const link = steps.get(key);
+    if (link) revealLink(link);
+  }
+  function schedule() {
+    if (!scheduled) { scheduled = true; requestAnimationFrame(updateSection); }
+  }
+  function remember() {
+    try { if (current) localStorage.setItem(positionKey, current); } catch { /* optional */ }
+  }
+  document.addEventListener("scroll", schedule, { passive: true, capture: true });
+  window.addEventListener("resize", schedule);
+  window.addEventListener("pagehide", remember);
+  document.addEventListener("visibilitychange", () => { if (document.hidden) remember(); });
+  schedule();
 
   // Exercises and the count in the bar.
   const ids = L.exercises.map((e) => e.id);

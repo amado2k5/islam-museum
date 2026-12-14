@@ -27,7 +27,7 @@
 :root[data-theme="dark"] .st-arabic { --st: #e98b62; } :root[data-theme="dark"] .st-quran { --st: #4fc9ab; } :root[data-theme="dark"] .st-hadith { --st: #6fb1ee; } :root[data-theme="dark"] .st-law { --st: #ab8fe0; } :root[data-theme="dark"] .st-creed { --st: #d6b54d; } :root[data-theme="dark"] .st-history { --st: #e880a4; } :root[data-theme="dark"] .st-society { --st: #63c7cf; } :root[data-theme="dark"] .st-civilization { --st: #f0a15e; } :root[data-theme="dark"] .st-scholarship { --st: #a3b1c2; } :root[data-theme="dark"] .st-specialization { --st: #e0b454; } :root[data-theme="dark"] .st-bridge { --st: #a8b8a2; }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: calc(var(--top) + 60px); }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: var(--anchor-offset, calc(var(--top) + 12px)); }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--ui); min-height: 100vh; display: flex; flex-direction: column; }
 html[lang="ar"] body, html[lang="ur"] body { font-family: var(--arabic), var(--ui); font-size: 17px; line-height: 1.8; }
 main { flex: 1; width: 100%; }
@@ -184,7 +184,7 @@ a.cite { display: inline-block; min-width: 1.5em; padding: 0 .35em; margin-inlin
 .lf { max-width: 84ch; margin: 40px auto 0; padding-top: 24px; border-top: 1px solid var(--line); text-align: center; } .lf-hint { color: var(--ink-3); font-size: .9rem; } .lf-report { margin: 18px 0 6px; } .lf-report small { display: inline-block; margin-top: 6px; max-width: 60ch; } .lf-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 26px; } .lf-nav .btn { max-width: 48%; text-align: start; } @media (max-width: 640px) { .lf-nav .btn { max-width: 100%; } }
 .tabs { display: flex; gap: 2px; margin-bottom: 12px; padding: 3px; border-radius: 10px; background: var(--line); } .tabs button { flex: 1; padding: 7px 4px; border: 0; border-radius: 8px; background: transparent; font-size: .76rem; font-weight: 700; color: var(--ink-2); cursor: pointer; } .tabs button[aria-selected="true"] { background: var(--card); color: var(--ink); } .lo { list-style: none; padding: 0; margin: 0; font-size: .88rem; } .lo > li { margin-bottom: 4px; } .lo a { display: block; padding: 5px 8px; border-radius: 8px; text-decoration: none; color: var(--ink-2); } .lo a:hover { background: var(--card); } .lo a.now { background: var(--card); color: var(--ink); font-weight: 700; } .lo ol { list-style: none; padding-inline-start: 14px; margin: 0; font-size: .82rem; } .st-right .terms { grid-template-columns: minmax(0, 1fr); margin-top: 10px; } .st-right .gl-row { padding: 8px 10px; } .st-right textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1.5px solid var(--line-2); background: var(--card); font: .92rem/1.5 var(--ui); resize: vertical; } .st-right label { display: block; font-size: .8rem; color: var(--ink-3); margin-bottom: 6px; }
 @media (max-width: 1280px) { .studio, .studio.no-left, .studio.no-right { grid-template-columns: 280px minmax(0, 1fr) 0; } .studio.no-left { grid-template-columns: 0 minmax(0, 1fr) 0; } .st-right { position: fixed; inset-inline-end: 0; top: var(--top); width: min(360px, 92vw); z-index: 30; box-shadow: var(--shadow); display: none; } .studio.show-right .st-right { display: block; } }
-@media (max-width: 900px) { .studio, .studio.no-left, .studio.no-right { grid-template-columns: 0 minmax(0, 1fr) 0; } .st-left { position: fixed; inset-inline-start: 0; top: var(--top); width: min(330px, 92vw); z-index: 30; box-shadow: var(--shadow); display: none; } .studio.show-left .st-left { display: block; } .steps .step span { display: none; } }
+@media (max-width: 900px) { .studio, .studio.no-left, .studio.no-right { grid-template-columns: 0 minmax(0, 1fr) 0; } .st-left { position: fixed; inset-inline-start: 0; top: var(--top); width: min(330px, 92vw); z-index: 30; box-shadow: var(--shadow); display: none; } .studio.show-left .st-left { display: block; } }
 
 /* ---- exercises */
 .ex { margin: 1.4em 0; padding: 20px 22px; border-radius: 16px; border: 1.5px solid var(--line-2); background: var(--card); font-family: var(--ui); font-size: .92rem; line-height: 1.5; } .ex.ok { border-color: var(--ok); } .ex.no { border-color: var(--gold); } .ex-prompt { font-weight: 700; font-size: 1.04em; margin-bottom: 14px; max-width: none !important; } .ex-prompt::before { content: "?"; display: inline-grid; place-items: center; width: 24px; height: 24px; margin-inline-end: 10px; border-radius: 50%; background: var(--green); color: var(--paper); font-size: .8rem; } .ex.ok .ex-prompt::before { content: "✓"; background: var(--ok); }
@@ -266,3 +266,28 @@ a.cite { display: inline-block; min-width: 1.5em; padding: 0 .35em; margin-inlin
 .fden { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 14px; font-size: .92rem; } .fden dt { font-weight: 700; } .fden dd { margin: 0; color: var(--ink-2); } .fden dd b { color: var(--ink); }
 .fprof { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 14px; margin: 14px 0; } .fprof article { padding: 14px 16px; border-radius: var(--r); border: 1px solid var(--line); background: var(--paper-2); } .fprof h3 { margin: 0 0 6px; font-size: 1rem; } .fprof ul { margin: 6px 0; padding-inline-start: 1.2em; } .fprof p { margin: 6px 0 0; font-size: .88rem; color: var(--ink-2); }
 .fb-zero { color: var(--ink-3); } .fkind { display: block; font: 600 .74rem var(--ui); color: var(--ink-3); }
+
+/* Navigation follows the available width, including translated labels and large text. */
+.studio:fullscreen { scroll-padding-top: var(--anchor-offset); }
+.main, .steps, .jump { scrollbar-width: thin; }
+.jump a[aria-current] { background: var(--paper-2); color: var(--green); }
+.main.open { max-height: calc(100dvh - var(--top)); overflow-y: auto; }
+.main.open a { white-space: normal; overflow-wrap: anywhere; }
+.course-side { overflow-wrap: anywhere; }
+.course-side .cpath-col { min-width: 0; }
+.xp-track, .xp-legend, .xp-btns { flex-wrap: wrap; max-width: 100%; }
+.xp-track select { min-width: 0; max-width: min(260px, 100%); }
+@media screen and (max-width: 1100px) {
+  .st-bar { flex-wrap: wrap; justify-content: space-between; padding-inline: 6px; gap: 4px; }
+  .steps { order: 1; flex: 1 0 100%; min-width: 0; padding: 2px; }
+  .steps .step { min-height: 36px; }
+  .st-count { flex: 1; min-width: 0; white-space: normal; overflow-wrap: anywhere; font-size: .72rem; }
+}
+@media screen and (max-width: 520px) {
+  .brand-t b { white-space: normal; overflow-wrap: anywhere; line-height: 1.1; }
+  .top .brand .mark { width: 24px; }
+  .st-bar .icon-btn { min-width: 32px; padding-inline: 4px; }
+}
+@media screen and (max-width: 359px) {
+  .top .brand-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}

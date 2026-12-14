@@ -203,14 +203,15 @@ function reportHref(c, m, l, lang) {
 export function lessonPage(site, lang, c, l) {
   const T = site.T(lang);
   const s = c.spec;
-  const tl = l.tr?.[lang];
+  // Empty translation files must use the existing labelled fallback, never an empty outline.
+  const tl = l.tr?.[lang]?.sections?.length ? l.tr[lang] : undefined;
   const R = renderLesson(tl ? { ...l, parsed: tl } : l, T);
   const m = s.modules.find((x) => x.n === l.module);
   const i = c.lessons.findIndex((x) => x.id === l.id);
   const near = (step) => { for (let k = i + step; k >= 0 && k < c.lessons.length; k += step) if (c.lessons[k].written) return c.lessons[k]; return null; };
   const prev = near(-1), next = near(1);
   const terms = (s.terms || []).map((t) => `<div class="gl-row"><dt>${esc(t.term)}${t.ar ? ` <span lang="ar" dir="rtl" class="ar">${esc(t.ar)}</span>` : ""}</dt><dd>${esc(bi(t.gloss, lang))}</dd></div>`).join("");
-  const steps = R.outline.map((o) => `<a href="#${o.id}" class="step" data-step="${o.key}"><i></i><span>${esc(T("sec." + o.key))}</span></a>`).join("");
+  const steps = R.outline.map((o) => `<a href="#${o.id}" class="step" aria-label="${esc(T("sec." + o.key))}" data-step="${o.key}"><i></i><span>${esc(T("sec." + o.key))}</span></a>`).join("");
   const outline = R.outline.map((o) => `<li><a href="#${o.id}" data-step="${o.key}">${esc(T("sec." + o.key))}</a>${o.sub.length ? `<ol>${o.sub.map((x) => `<li><a href="#${x.id}">${x.title}</a></li>`).join("")}</ol>` : ""}</li>`).join("");
   const data = { course: c.code, id: l.id, key: `${c.code}/${l.id}`, title: l.title.en, module: l.module, minutes: l.minutes, exercises: R.exercises, cards: R.cards.length, prev: prev ? `/${lang}/courses/${c.code}/${prev.id}/` : null, next: next ? `/${lang}/courses/${c.code}/${next.id}/` : null, courseTitle: bi(s.title, lang) };
   const body = `
