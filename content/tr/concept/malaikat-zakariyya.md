@@ -30,7 +30,7 @@ Zekeriya'nın melekleri, Yahya'nın müjdesini kutsal mekânda çağırdığı k
 İbn Kathir, meleklerin Yahya'nın müjdesini alarak kutsal mekânda Zekeriya'yı çağırdıklarını ve [[passage/quran-3-40|El-İmran 40]]'ta "meleklerin onu çağırdığını" belirtir {cite:tafsir-ibn-kathir}. El-Kurtubi, meleklerin insan formunda Zekeriya'ya indiğine inanır {cite:mufhim-qurtubi-v7}.
 
 ## Melek miydiler yoksa insan mıydılar?
-- **En yaygın görüş**: Onlar melektir, çünkü Kur'an onları [[passage/quran-3-40|İmran 40 {cite:tafsir-ibn-kathir} ailesinde]] "melekler" olarak adlandırmıştır.
+- **En yaygın görüş**: Onlar melektir, çünkü Kur'an onları [[passage/quran-3-40|İmran 40]] {cite:tafsir-ibn-kathir} ailesinde "melekler" olarak adlandırmıştır.
 - **Başka bir ifade**: Onlar, Tanrı'dan bir mesaj taşıyan insanlardır ve içinde bir yansıma {cite:tafsir-tabari-shakir-v02} vardır.
 - Temel yorum, Tanrı'nın sadece peygamberlere melek gönderdiği için melek oldukları {cite:tafsir-ibn-kathir}.
 

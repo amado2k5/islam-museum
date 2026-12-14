@@ -13,7 +13,7 @@ Bu ders, çeşitli zamanlardan, toplumlardan ve yerlerden drama ve tiyatro temal
 Beklentiyi düşünün: farklı zamanlardan ve yerlerden temalar ve gelenekler arar. Hangi oyun veya oyun yazarının yazarlarının kaydı, hangi dilde, hangi izleyici kitlesi için ve siz neleri davet ediyorsunuz?
 
 ## derinleşmek
-1850 ile 1857 yılları arasında Mirza Fath Ali Akhundzada [[person/mirza-fatali-akhundov|]] Azerbaycan Türkçesiyle altı komedi yazdı. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353} Birkaç oyunu resmi resmi gazete 'Kafkasya'da Rusça olarak yayımlandı ve Tiflis ile Saint Petersburg'da Rusça olarak sahnelendi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353-354} Azerbaycan devlet okulu öğrencileri, 1870'lerin sonunda orijinal dilde ilk kez sahne aldı. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353-354}
+1850 ile 1857 yılları arasında Mirza Fath Ali Akhundzada Azerbaycan Türkçesiyle altı komedi yazdı. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353} Birkaç oyunu resmi resmi gazete 'Kafkasya'da Rusça olarak yayımlandı ve Tiflis ile Saint Petersburg'da Rusça olarak sahnelendi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353-354} Azerbaycan devlet okulu öğrencileri, 1870'lerin sonunda orijinal dilde ilk kez sahne aldı. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353-354}
 
 ## Neden bunu yaptılar?
 İslam Ansiklopedisi, askeri vali Prens Vorontsov döneminde Tiflis'te tiyatronun yükselişinin onu tiyatro faaliyetlerine yönelttiğini, çünkü prensin sarayında Doğu dilleri tercümanı olarak çalıştığını belirtir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353} Ayrıca, Kafkasya'daki Müslümanların modern yaşama geçişini kolaylaştırmak için Rus yetkililerine sadakat çağrısında bulunduğu belirtilir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 353-354}

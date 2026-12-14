@@ -2,11 +2,11 @@
 id: event/hilf-al-mutayyibin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/hilf-al-mutayyibin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/event/hilf-al-mutayyibin.md}
 ---
 ## Özet
-Qureyş [[group/quraysh|]] iki gruba ayrıldı. İbn al-Athir'e göre, Banu Abd Manaf, onurları nedeniyle onları Banu Abd'dar'dan daha fazla örtü, sulama, destek, toplanma ve bayrak sahibi olarak gördü. {cite:kamil-ibn-al-athir p.337-338}
+Qureyşler [[group/quraysh|iki gruba]] bölündü. İbn al-Athir'e göre, Banu Abd Manaf, onurları nedeniyle onları Banu Abd al-Dar'dan daha fazla başörtüsü, sulama, destek, toplanma ve bayrak taşımaya daha fazla hak kazandıran kişiler olarak görüyordu. {cite:kamil-ibn-al-athir p.337-338}
 
 ## El-Hilfan
 Banu Abd Manaf, Banu Asad, Banu Zuhrah, Banu Taym ve Banu Al-Harith ibn Fihr'e katıldı. Banu Abd al-Dar'a Banu Makhzum, Sahm, Hamh ve Uday katıldı. Amir ibn Lu'ayy ve Muharib ibn Fihr tarafsız kaldı. {cite:kamil-ibn-al-athir p.337-338}

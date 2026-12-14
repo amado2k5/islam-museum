@@ -13,7 +13,7 @@ Muhammad ibn Ajlan de Medina es descrito por [[person/al-dhahabi|al-Dhahabi]] en
 ## Fiabilidad y la cuestión de su memoria
 :::perspectives
 - **Suní: declarado digno de confianza**: [[person/ahmad-ibn-hanbal|Ahmad]], [[person/yahya-ibn-main|Ibn Ma'in]], [[person/sufyan-ibn-uyayna|Ibn Uyayna]] y Abu Hatim lo declararon digno de confianza; Ibn Ma'in dijo que Ibn Ajlan es más fiable que Muhammad ibn Amr y nadie lo duda; preguntado por su hijo sobre Ibn Ajlan y Musa ibn Uqba, Ahmad dijo: ambos dignos de confianza — ¡qué cercanías son! {cite:mizan-itidal-bijawi-v3 p. 644} {cite:mizan-itidal-bijawi-v3 p. 646}
-- **Suní: crítica a su memoria**: al-Hakim dijo que Muslim cita trece de sus hadices, todos como informes de apoyo, y que más tarde los imames hablaron de su mala memoria; al-Qattan dijo que era inconsistente en [[person/nafi-mawla-ibn-umar|los hadices de Nafi. {cite:mizan-itidal-bijawi-v3 p. 644}]]
+- **Suní: crítica a su memoria**: al-Hakim dijo que Muslim cita trece de sus hadices, todos como informes de apoyo, y que más tarde los imames hablaron de su mala memoria; al-Qattan dijo que era inconsistente en [[person/nafi-mawla-ibn-umar|los hadices de Nafi.]] {cite:mizan-itidal-bijawi-v3 p. 644}
 :::
 
 Al-Dhahabi señala que al-Du'afa' de al-Bukhari cita a al-Qattan en el sentido de que Ibn Ajlan tenía informes de Sa'id al-Maqburi, de su padre de Abu Hurayra, y de un hombre de Abu Hurayra, los confundieron y dieron ambos como de Abu Hurayra; al-Dhahabi prefiere esta interpretación, ya que al-Maqburi fue sincero y mantuvo sus dos rutas separadas. {cite:mizan-itidal-bijawi-v3 p. 645} Concluye que Ibn Ajlan tenía una memoria media, aunque los informes muestran su aguda inteligencia. {cite:mizan-itidal-bijawi-v3 p. 645}

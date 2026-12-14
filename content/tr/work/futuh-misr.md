@@ -2,17 +2,17 @@
 id: work/futuh-misr
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/work/futuh-misr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/work/futuh-misr.md}
 ---
 ## Özet
-"Mısır ve Mağrip'in Fethi", [[person/ibn-abd-al-hakam|İbn Abdül-Hakam el-Mısır'ın (ö. 257 Hicri) bir kitabıdır. Editörü Abdül-Mun'im Amer, bu eseri Mısır'ın fethi tarihi üzerine en önemli erken dönem Arapça kaynaklardan biri olarak kabul etmektedir. Kitap sadece Mısır'ın fethini değil, aynı zamanda]] [[person/amr-ibn-al-as|Amr ibn el-As]] ve ondan sonra gelen valiler ve komutanlar döneminde Kuzey Afrika'nın fetihlerini de ele almaktadır. {cite:futuh-misr-amir-1999 intro p. ج}
+"Mısır ve Mağrip'in Fetihleri" [[person/ibn-abd-al-hakam|İbn Abd al-Hakam]] al-Masri (ö. 257 Hicri) tarafından yazılmış bir kitaptır. Editörü Abd al-Munim Amer, kitabı Mısır'ın fethi tarihine dair en önemli erken Arapça kaynaklardan biri olarak kabul eder. Kitap, sadece Mısır'ın fethi ile sınırlı kalmamış, aynı zamanda Amr ibn al-As'ın [[person/amr-ibn-al-as|döneminde Kuzey Afrika'nın fetihlerini ve sonraki valiler]] ile komutanları da takip etmiştir. {cite:futuh-misr-amir-1999 intro p. ج}
 
 ## Kapıları
-Yazar, dini anlatılar ve hikaye anlatıcıları tarafından aktarılan, fetih öncesi Mısır'a dair anlatılarla başlıyor. {cite:futuh-misr-amir-1999 intro p. ج} Ardından Peygamber'in Mukavkis'e yazdığı mektubu [[person/al-muqawqis|]], Mısır'ın fethi ve kuşatmasını, İskenderiye'nin fethini, Amr'ın Fustat'a taşınmasını [[place/al-fustat|ve]] planlamasını, Amr'ın Ömer ile etkileşimlerini, Kuzey Afrika ve Endülüs'ün fetihlerini ve İfrikiye valilerinin anlatılarını ele alıyor. {cite:futuh-misr-amir-1999 p. 52} {cite:futuh-misr-amir-1999 p. 133} {cite:futuh-misr-amir-1999 p. 262}
+Yazar, dini hikâyelerle ve Qisas'ın anlattığı şekilde fetih öncesi Mısır hikayesini tanıtır. {cite:futuh-misr-amir-1999 intro p. ج} Sonra Peygamber'in [[person/al-muqawqis|Muqawqis'e yazdığı mektuptan]], ardından Mısır'ın fethi ve kuşatması, İskenderiye'nin fethi, ardından Amr [[place/al-fustat|Fustat]] ve planları, ardından Amr ve Ömer haberinden, ardından Mağrip ve el-Endülüs'ün fetihlerinden ve İfriqiyye valilerinin haberlerinden bahseder. {cite:futuh-misr-amir-1999 p. 52} {cite:futuh-misr-amir-1999 p. 133} {cite:futuh-misr-amir-1999 p. 262}
 
 ## Metodoloji
-İbn Abdül-Hakam, rivayetlerini hadis âlimlerinin tarzında, kaynaklarını tartışmadan, tam isnad zincirleriyle aktarır. {cite:futuh-misr-amir-1999 intro p. ك} Ravîlerinin çoğu Mısırlıdır; bunlar arasında Osman ibn Salih, İbn Lahi'ah, [[person/layth-ibn-sad|el-Layth ibn Sa'd]] ve [[person/yazid-ibn-abi-habib|Yezid ibn Abi Habib]] bulunur. {cite:futuh-misr-amir-1999 intro p. ك} Planlar bölümüne gelince, isnad zincirlerinden nadiren bahseder, çünkü bilgilerini Fustat halkı arasında yaygın olanlardan ve bizzat şahit olduklarından almıştır. {cite:futuh-misr-amir-1999 intro p. ل}
+İbn Abd al-Hakam, haberlerini hadis âlimleri tarzında tam zincirlerle aktarır ve kaynaklarını tartışmaz. {cite:futuh-misr-amir-1999 intro p. ك} Rivayetçilerinin çoğu Mısırlıdır; bunlar arasında Osman bin Salih, İbn Lahi'ah, [[person/layth-ibn-sad|Al-Layth ibn Sa'd]] ve [[person/yazid-ibn-abi-habib|Yazid bin Ebi Habib]]. bulunur. {cite:futuh-misr-amir-1999 intro p. ك} Planlar bölümüne gelince, aktarım zincirlerinden çok azı bahseder; çünkü bunu Fustat halkı arasında yaygın olanlardan ve şahsen tanık olduklarından almıştır. {cite:futuh-misr-amir-1999 intro p. ل}
 
-## Haber Bültenleri
-Araştırmacı, Paris, Britanya Müzesi ve Leiden'deki el yazmalarına ve Britanya Müzesi'ndeki bir el yazmasına dayanan oryantalist Torrey'in baskısına başvurdu. {cite:futuh-misr-amir-1999 intro p. ص}
+## Bültenler
+Araştırmacı, Paris, British Museum ve Leiden el yazmalarına ve ayrıca British Museum el yazmasına dayanan Oryantalist Torrey'nin broşürüne dayandı. {cite:futuh-misr-amir-1999 intro p. ص}

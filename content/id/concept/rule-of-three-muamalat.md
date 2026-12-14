@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/rule-of-three-muamalat.md}
 ---
 ## Ringkasan
-Prinsip Transaksi adalah bab singkat dalam [[work/al-jabr-wal-muqabala|buku]] Al-Khwarizmi Al-Jabr wa Muqabal [[person/al-khwarizmi|, di mana ditetapkan bahwa semua transaksi manusia—jual beli, pertukaran, sewa, dan lainnya—didasarkan pada empat angka yang diucapkan oleh penanya: harga harga, harga, harga, dan penilai. {cite:khwarizmi-jabr-cairo-1939 p.69}]]
+Prinsip Transaksi adalah bab singkat dalam [[work/al-jabr-wal-muqabala|buku]] Al-Khwarizmi Al-Jabr wa Muqabal, di mana ditetapkan bahwa semua transaksi manusia—jual beli, pertukaran, sewa, dan lainnya—didasarkan pada empat angka yang diucapkan oleh penanya: harga harga, harga, harga, dan penilai. {cite:khwarizmi-jabr-cairo-1939 p.69}
 
 ## Kaidah
 Harganya 'berbeda' dengan harga, harganya berbeda dengan oktaver, dan tiga dari empat angka tidak pernah diketahui, dan satu angka yang tidak diketahui adalah apa yang ditanyakan oleh pertanyaan 'berapa banyak.' {cite:khwarizmi-jabr-cairo-1939 p.69} Jadi dua angka tampak yang berbeda dikalikan satu sama lain, dan angka yang diperoleh dibagi dengan angka tampak ketiga, sehingga yang tidak diketahui tertinggal. {cite:khwarizmi-jabr-cairo-1939 p.69}

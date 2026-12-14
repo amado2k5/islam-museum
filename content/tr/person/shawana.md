@@ -21,7 +21,7 @@ Ruh ibn Salama, Mudar'dan rivayetle, ondan daha çok ağlayabilen birini hiç g�
 Rivayet edildiğine göre, [[person/al-fudayl-ibn-iyad|Fudayl ibn İyad]] ona gelmiş, ona şikayette bulunmuş ve kendisi için dua etmesini istemiştir. O da, "Ey Fudayl, seninle Allah arasında öyle bir şey yok mu ki, O'na dua etsen sana cevap versin?" demiştir. Fudayl nefes nefese kalmış ve bayılmıştır. {cite:sifat-al-safwa-tartusi-2012 p.724} Ayrıca, o kadar üzülmüştür ki, ibadet etmeyi bırakmıştır. Sonra rüyasında birinin kendisine iki ayet okuduğunu ve onu iyi ameller işlemeye teşvik ettiğini görmüş, bunun üzerine ibadetine devam etmiştir. Ve İbrahim ibn Abdülmalik'in rivayet ettiğine göre, kocasıyla birlikte Mekke'ye gelmişler ve Kâbe'yi tavaf etmişlerdir. Farsça olarak, "Dağlarda her hastalığın şifası vardır, ama aşıkların şifası orada yetişmez" derdi. {cite:sifat-al-safwa-tartusi-2012 p.724}
 
 ## Hizmetçisi
-İbn el-Cevzi, Basra'daki kadın müminler arasında ona hizmet eden [[person/kurdawiyya-bint-amr|Kurdaviye bint Amr'ı zikreder. {cite:sifat-al-safwa-tartusi-2012 p.716}]]
+İbn el-Cevzi, Basra'daki kadın müminler arasında ona hizmet eden [[person/kurdawiyya-bint-amr|Kurdaviye bint Amr'ı zikreder.]] {cite:sifat-al-safwa-tartusi-2012 p.716}
 
 ## Genç ziyaretçiler için
 Şavana, El-Abla şehrinden dindar bir kadındı. Toplandığı yerde insanlara vaaz verir ve Allah korkusundan ağlardı. Alim El-Fadil bin İyad ona gelerek kendisi için dua etmesini istedi.

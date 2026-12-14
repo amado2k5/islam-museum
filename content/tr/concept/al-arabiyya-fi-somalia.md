@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-arabiyya-fi-somalia.md}
 ---
 ## Özet
-Bu sayfa, Somali'[[language/arabic|de Arapça'nın]] durumunu [[place/somalia|İngiliz Ansiklopedisi'nin Somali makalesinde ve Dünya Gerçekler Kitabı'ndaki Somali sayfasında belirtildiği şekilde sunmaktadır. Her ifade kendi sayfasına atfedilmiştir ve konuşmacı sayısını tahmin etmez. Anayasa kararının metni, müzenin sayfada doğrulamadığı bir araştırma özetinde belirtildiği şekilde orijinal diliyle eklenmiştir]].
+Bu sayfa, Somali'[[language/arabic|de Arapça'nın]] durumunu İngiliz Ansiklopedisi'nin Somali makalesinde ve Dünya Gerçekler Kitabı'ndaki Somali sayfasında belirtildiği şekilde sunmaktadır. Her ifade kendi sayfasına atfedilmiştir ve konuşmacı sayısını tahmin etmez. Anayasa kararının metni, müzenin sayfada doğrulamadığı bir araştırma özetinde belirtildiği şekilde orijinal diliyle eklenmiştir.
 
 ## Resmi statü
 Ansiklopedi, Somali'deki birincil dilin [[language/somali|Somalice]] olduğunu, ülke halkı tarafından anlaşıldığını ve resmi olduğunu, ayrıca Arapçanın da resmi olduğunu belirtir {cite:britannica-somalia}. Dünya Gerçekler Kitabı şöyle der: Somalice resmi, Arapça resmi, İtalyanca resmi ve İngilizce {cite:cia-factbook-somalia}. Ansiklopedi, Semitik diller üzerine makalede Arapça'nın Somali'de Somali ile birlikte resmi olduğunu belirtir {cite:britannica-semitic-languages}. Üç kaynak da hem Arapça hem de Somali'nin resmi statüsü konusunda hemfikirdir.

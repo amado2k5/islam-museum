@@ -54,7 +54,7 @@ Başlıca belirtiler arasında Mawest ve Canavar'dan güneşin doğuşu, İsa'n�
 
 Güneş gün batımından doğduğunda, daha önce inanmadığı bir ruhun tövbe ve inancının fayda sağlamayacağını söyler. Başörtüsü takmayı reddeden ve sonra geri dönmenin ona fayda sağlamayacağı birinin örneğini verir {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:13:30}.
 
-Şeyh, gökyüzünün [[passage/quran-78-19|Al-Naba 19]] kapılarına kadar açıldığı sahneyi ve dağların—taş oyulmayan devasa kayalar—[[passage/quran-78-20|Al-Naba 20 {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:14:30} serabına]] dönüşmesini anlatır.
+Şeyh, gökyüzünün [[passage/quran-78-19|Al-Naba 19]] kapılarına kadar açıldığı sahneyi ve dağların—taş oyulmayan devasa kayalar—[[passage/quran-78-20|Al-Naba 20]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:14:30} serabına dönüşmesini anlatır.
 
 Bir zamanlar kazıklar olan dağları, yumuşak tekstillerin yapıldığı kabarık yüne benzetir ve ardından yerin ve gökyüzünün yerini almaktan bahseder {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:15:00}.
 

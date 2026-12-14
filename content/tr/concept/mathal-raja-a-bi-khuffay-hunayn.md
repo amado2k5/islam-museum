@@ -2,11 +2,11 @@
 id: concept/mathal-raja-a-bi-khuffay-hunayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mathal-raja-a-bi-khuffay-hunayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/concept/mathal-raja-a-bi-khuffay-hunayn.md}
 ---
 ## Atasözü ve anlamı
-'Gizli bir özlemle döndü' atasözü, müzeye on seçilmiş atasözünde sunulan araştırma özetinde sunulan eski atasözü kitaplarında belgelenen Arap atasözünden biridir. Özete göre anlamı şudur: hiçbir şey olmadan dönmek, hayal kırıklığına uğramış ve eli boş dönmek demektir. Arapça Atasözleri sayfasında {cite:arrafid-article-amthal-stories} ele alınan başlıca Araca atasözleri kitaplarında yer alan atasözleri arasındadır [[concept/kutub-al-amthal-al-arabiyya|]].
+'Özlemle gizlenmiş olarak döndü' atasözü, eski atasözü kitaplarında belgelenmiş Arap atasözünden biridir ve müzeye on seçilmiş atasözünde sunulan bir araştırma özetinde sunulmuştur. Özetindeki anlamı: hiçbir şey olmadan dönmek, yani hayal kırıklığına uğramış ve eli boş dönmek. Araca atasözü [[concept/kutub-al-amthal-al-arabiyya|sayfasında yer alan başlıca atasözü kitaplarında yer alan atasözünden biridir]] {cite:arrafid-article-amthal-stories}.
 
 ## Kitaplar aracılığıyla anlatılan hikaye
 Hunayn El-Hirah'ta ayakkabıcıydı, bu yüzden iki deri çorabın fiyatı konusunda bir bedevi ile anlaşmazlık yaşadı. Hunayn intikam almak istedi, bu yüzden deri ayakkabılardan birini çöldeki bir yolun üzerine attı, diğerini ise daha uzağa attı. Bedevi devesini bırakıp ilk deri çorabı aldı, böylece Hunayn deveyi ve yükünü çaldı, Bedevi ise sadece Hunayn'ın derisiyle halkına döndü. {cite:arrafid-article-amthal-stories}

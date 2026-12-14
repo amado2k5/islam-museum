@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Abdul Muttalib [[person/abd-al-muttalib|]], Zemzam kazında, Allah ona Kabe'de birini katletmeyi engellemek için on oğul verirse, işleri bittiğinde Abdullah üzerine lamba söndü [[person/abdullah-ibn-abd-al-muttalib|ve]] o da yüz deve fidye verdi. Bununla birlikte, kan parası Kureyş ve Araplar arasında yüz {cite:mubarakpuri-raheeq p.51}, {cite:mubarakpuri-raheeq p.52}, {cite:mubarakpuri-raheeq p.53}, {cite:ibn-hisham-sira 1/151-155} olarak ödendi.
+Abdul Muttalib, Zemzam kazında, Allah ona Kabe'de birini katletmeyi engellemek için on oğul verirse, işleri bittiğinde Abdullah üzerine lamba söndü [[person/abdullah-ibn-abd-al-muttalib|ve]] o da yüz deve fidye verdi. Bununla birlikte, kan parası Kureyş ve Araplar arasında yüz {cite:mubarakpuri-raheeq p.51}, {cite:mubarakpuri-raheeq p.52}, {cite:mubarakpuri-raheeq p.53}, {cite:ibn-hisham-sira 1/151-155} olarak ödendi.
 
 ## yemin etmek
 Abdul Muttalib, Kureyş Zamzam konusunda kendisiyle tartıştığında yemin etti: 'Eğer Allah ona on oğul bahşederse ve bunlar Kabe yakınlarında birini katletmeyi engellemeye yetiyorsa {cite:mubarakpuri-raheeq p.51}.' Oğulları on yaşına geldiğinde ve onların kendisini engellendiğini fark ettiğinde, yeminini onlara bildirdi ve onlar da ona itaat etti {cite:mubarakpuri-raheeq p.52}.

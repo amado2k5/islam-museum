@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Kürdün Genel Fetva Dairesi [[group/general-iftaa-department-jordan|'nin orucun bahane nedeniyle açılmasının uygun olduğu ve Ramazan ayının altı gününü önceliklendirmeye ilişkin bir soru, orucun bir]] bahane nedeniyle açılmasının caiz olduğunu, geçerli bir sebep olmadan orucu bozanın hemen tamamlaması gerektiğini, her iki niyeti birleştirmenin ve ayırmanın daha temkinli olduğunu belirtti. {cite:aliftaa-jo fatwa 4178}
+Kürdün Genel Fetva Dairesi 'nin orucun bahane nedeniyle açılmasının uygun olduğu ve Ramazan ayının altı gününü önceliklendirmeye ilişkin bir soru, orucun bir bahane nedeniyle açılmasının caiz olduğunu, geçerli bir sebep olmadan orucu bozanın hemen tamamlaması gerektiğini, her iki niyeti birleştirmenin ve ayırmanın daha temkinli olduğunu belirtti. {cite:aliftaa-jo fatwa 4178}
 
 ## Soru
 

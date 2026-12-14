@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/killing-of-shihab-al-din-ghuri-602.md}
 ---
 ## Özet
-602 Hicri yılında, Şaban'ın ilk gecesinde, [[person/shihab-al-din-ghuri|Gazni ve Horasan'ın bazı üyelerinin kralı Şihabeddin el-Guri, İşa namazı zamanında Lahav'dan dönerken Damik adlı bir evde öldürüldü. {cite:kamil-ibn-al-athir p. 303-305}]]
+602 Hicri yılında, Şaban'ın ilk gecesinde, Gazni ve Horasan'ın bazı üyelerinin kralı Şihabeddin el-Guri, İşa namazı zamanında Lahav'dan dönerken Damik adlı bir evde öldürüldü. {cite:kamil-ibn-al-athir p. 303-305}
 
 ## Nasıl öldürüldüğünü
 İbn el-Athir, bir grup Kukri'nin kampını kuşattığını, yaşadıkları katliamlar, esaret ve esaret nedeniyle onu öldürmek istediklerini belirtir. Yoldaşları ayrıldığında ve o çadırında yalnız kaldığında, çadırının kapısında bazı muhafızları öldürdüler. Yoldaşları isyan etti ve mevzilerini terk ettiler, bu yüzden Kukri ona saldırdı ve yirmi iki kez bıçakladı, onu namaz yerinde secde ederken buldu. Ayrıca İsmaililerin onu Horasan'a gitmesinden korktukları için öldürdüğünü belirtir. {cite:kamil-ibn-al-athir p. 303-305}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Buharut suresinin [[passage/quran-85|7. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Buharut suresinin [[passage/quran-85|7. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 22 ayetten 7. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

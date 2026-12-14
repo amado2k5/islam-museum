@@ -19,7 +19,7 @@ Kuveyt Finans Evi (KFH), 1977 yılında kurulmuş ve Kuveyt'te İslami Şeriat h
 Birleşmeden sonra, Kuveyt Kamu Yatırım Otoritesi hisselerinin %16,80'ine, Sosyal Sigorta Genel Örgütü %9,19, Reşit Olmayanlar İşleri Kamu Otoritesi %7,32'sine ve Genel Vakıf Genel Sekreterliği %5,09'una sahiptir. {cite:wikipedia-kuwait-finance-house-en} 2025 yıllık raporuna göre, 631 lokasyonu ve yaklaşık 17.500 çalışanı vardı; varlıkları 42,7 milyar Kuveyt dinarı tutarındadır. {cite:wikipedia-kuwait-finance-house-en}
 
 ## Sıralamalar ve Ödüller
-Forbes Middle East'in [[award/forbes-middle-east-lists|2025 yılı için en değerli 30 banka listesinde beşinci, en iyi 100 halka açık şirket listesinde ise dokuzuncu sırada yer aldı. {cite:wikipedia-kuwait-finance-house-en} {cite:forbes-middle-east-lists-2025} 2015 yılında EMEA Finance tarafından "Kuveyt'in En İyi Bankası" ve "Kuveyt'in En İyi İslami Bankası" ve 2016'da Global Finance tarafından "Körfez'in En İyi İslami Finans Kurumu" gibi bankacılık ödülleri aldı. {cite:wikipedia-kuwait-finance-house-en}]]
+Forbes Middle East'in 2025 yılı için en değerli 30 banka listesinde beşinci, en iyi 100 halka açık şirket listesinde ise dokuzuncu sırada yer aldı. {cite:wikipedia-kuwait-finance-house-en} {cite:forbes-middle-east-lists-2025} 2015 yılında EMEA Finance tarafından "Kuveyt'in En İyi Bankası" ve "Kuveyt'in En İyi İslami Bankası" ve 2016'da Global Finance tarafından "Körfez'in En İyi İslami Finans Kurumu" gibi bankacılık ödülleri aldı. {cite:wikipedia-kuwait-finance-house-en}
 
 ## Kaynaklar
 - İngilizce Vikipedi, "Kuveyt Finans Evi," inceleme 1360362892. {cite:wikipedia-kuwait-finance-house-en}

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/founding-of-al-hadath.md}
 ---
 ## Özet
-Al-Baladhuri, [[place/al-hadath|Al-Hadad şehrinin tarihini sunar: Ömer döneminde]] Habib ibn Maslama tarafından [[person/habib-ibn-maslama|fethedilmiş, Mervan ibn Muhammed'in isyanı sırasında Bizanslılar tarafından yıkılmış, ardından]] [[person/al-mahdi|al-Mahdi döneminde yeniden inşa]] edilmiş ve [[person/harun-al-rashid|al-Rashid]] tarafından yeniden inşa edilmiştir. {cite:futuh-buldan-maarif-1407 p.267}
+Al-Baladhuri, [[place/al-hadath|Al-Hadad şehrinin tarihini sunar: Ömer döneminde]] Habib ibn Maslama tarafından fethedilmiş, Mervan ibn Muhammed'in isyanı sırasında Bizanslılar tarafından yıkılmış, ardından [[person/al-mahdi|al-Mahdi döneminde yeniden inşa]] edilmiş ve [[person/harun-al-rashid|al-Rashid]] tarafından yeniden inşa edilmiştir. {cite:futuh-buldan-maarif-1407 p.267}
 
 ## İsim
 Al-Baladhuri, Emeviyelerin Hadas yoluna 'el-Salama' dediklerini, çünkü Müslümanların bu yoldan etkilendiğini söyler. Başka bir rivayet, Romalılardan genç bir adamın yolda onlarla savaştığını ve onun adını aldığını belirtir. {cite:futuh-buldan-maarif-1407}

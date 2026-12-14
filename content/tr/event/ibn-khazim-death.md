@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ibn-khazim-death.md}
 ---
 ## Özet
-Abdullah bin Khazim Al-Sulami, [[person/abdallah-ibn-khazim-al-sulami|Horasan'da Marw yakınlarında öldürüldü. Al-Baladhuri bunu anlatıyor. {cite:futuh-buldan-maarif-1407}]]
+Abdullah bin Khazim Al-Sulami, Horasan'da Marw yakınlarında öldürüldü. Al-Baladhuri bunu anlatıyor. {cite:futuh-buldan-maarif-1407}
 
 ## Tamim ile anlaşmazlık
 İbn Hazim, oğlu Muhammed'i Herat olarak atadı, bunun üzerine Banu Temim onu kışkırtıp öldürdü. Babası Osman bin Beşîr bin Muhtafiz zafer kazandı, onu Sabra'da öldürdü ve Tamim'den bir adamı öldürdü. Tamim onu tahttan indirmeyi planladı ve bir grup [[person/bujayr-ibn-waraqa|Bujayr bin Warqa ile]] birlikte Abarşehr'e taşındı. {cite:futuh-buldan-maarif-1407}

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-İbn el-Heytham, bir [[person/ibn-al-haytham|sayının 2, 3, 4, 5 ve 6'ya bölündüğünde bir kaldığı ve artık olmadan 7'ye bölünebildiği problemini sunar. Sayıları çarpan ve ardından bir toplayan bir yapıyı açıklar: 6!+1=721. Bu, her kalıntı hesaplamanın ya da çoklu koşullu her problemin icadı değildir {cite:haytham-mactutor number-theory}]].
+İbn el-Heytham, bir sayının 2, 3, 4, 5 ve 6'ya bölündüğünde bir kaldığı ve artık olmadan 7'ye bölünebildiği problemini sunar. Sayıları çarpan ve ardından bir toplayan bir yapıyı açıklar: 6!+1=721. Bu, her kalıntı hesaplamanın ya da çoklu koşullu her problemin icadı değildir {cite:haytham-mactutor number-theory}.
 
 Sunum, şimdi Wilson teoremi olarak adlandırılan yöntemi kullanır ve tüm çözümleri sunan ikinci bir yöntemin haberi vardır. Mactotter bu yöntemin ayrıntılarını listelemez. Bu nedenle, tarihsel iletilen cevabı modern müze türevi 301+420j'den ayırır ve 721'i en küçük pozitif cevap olarak adlandırmıyoruz; 301 ondan küçüktür ve aynı koşulları sağlar {cite:haytham-mactutor number-theory} {cite:weisstein-wilson-theorem eq1}.
 

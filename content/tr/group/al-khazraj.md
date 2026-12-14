@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Hazraj [[group/al-aws|]], Ehslerle birlikte [[group/kahlan|Yatrib'in iki kabilesinden biridir]]; Kahlan el-Kahtaniyya [[person/thalaba-ibn-amr|klanlarında mühürlü nektar olarak kabul]] edilirler ve Haritha ibn [[group/al-azd|Tha'laba ibn Amr]]'in oğulları onları Yemen'den Azd'ın [[place/medina|göçünden sonra Medine'ye yerleşen Azdlardan {cite:mubarakpuri-raheeq p.16}, {cite:mubarakpuri-raheeq p.17} ve {cite:qalb-jazirat-al-arab p.231-235} olarak kabul ederler]].
+Hazraj, Ehslerle birlikte [[group/kahlan|Yatrib'in iki kabilesinden biridir]]; Kahlan el-Kahtaniyya [[person/thalaba-ibn-amr|klanlarında mühürlü nektar olarak kabul]] edilirler ve Haritha ibn [[group/al-azd|Tha'laba ibn Amr]]'in oğulları onları Yemen'den Azd'ın [[place/medina|göçünden sonra Medine'ye yerleşen Azdlardan]] {cite:mubarakpuri-raheeq p.16}, {cite:mubarakpuri-raheeq p.17} ve {cite:qalb-jazirat-al-arab p.231-235} olarak kabul ederler.
 
 ## Soy hakkı anlaşmazlığı
 Yazar, Süleyman el-Nadvi'nin Ensar'ın Eht'ten değil, Khazraj'ın [[person/nabit|Nebit' bin İsmail]] ailesinden olmasını tercih ettiğini bildirir {cite:mubarakpuri-raheeq p.20} {cite:tarikh-ard-al-quran 2/78-86}.

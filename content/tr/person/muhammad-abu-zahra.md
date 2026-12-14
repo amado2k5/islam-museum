@@ -2,8 +2,8 @@
 id: person/muhammad-abu-zahra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-abu-zahra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/muhammad-abu-zahra.md}
 ---
 ## Genel Bakış
 Muhammed ibn Ahmed Abu Zahra, el-Zerkali tarafından döneminin en büyük İslam hukuku âlimi olarak tanımlanır {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 25-26}. Mahalla el-Kubra şehrinde doğmuş, Ahmedi Camii'nde büyümüş ve 1916'dan 1925'e kadar Şeriat Yargı Okulu'nda eğitim görmüştür {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 25-26}. Tarihi 1316-1394 Hâr arasıdır ve 1898-1974 yıllarına karşılık gelir {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 25-26}.
@@ -20,4 +20,4 @@ Kahire'de {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 25-26} öldü.
 ## Oxford İslam Sözlüğü'nde
 Oxford İslam Sözlüğü, 1974'te vefat eden Ebu Zehra'yı genel bir Mısır entelektüeli, muhafazakar, İslam hukuku alimi ve yazar olarak anmaktadır. Ahmediye Okulu, Şeriat Yargı Fakültesi ve Dar Al-Uloom'da eğitim gördüğünü, ardından El-Ezher'deki Din Temelleri Fakültesi'nde eğitim aldığını, ardından Kahire Üniversitesi'nde İslam hukuku profesörü olduğunu ve El-Ezher'deki İslami Araştırmalar Akademisi üyesi olduğunu belirtir. {cite:oxford-dictionary-of-islam e41}
 
-Ayrıca Ebu Hanifa [[person/abu-hanifa|]], Malik [[person/malik-ibn-anas|, El-Şafii, İbn Hanbel, Zayd bin Ali, Ca'far al-Sadiq]], İbn Hazm [[person/ibn-hazm|ve]] İbn Teymiyye [[person/ibn-taymiyya|biyografileri ile kişisel statü, vakıf, mülkiyet, suç ve şeriatta ceza üzerine kitaplar dahil olmak üzere kırktan fazla kitap yazdığını ekler. {cite:oxford-dictionary-of-islam e41} Bu özet, Şeriat Yargı Okulu'nda ve basılı kitaplarda yapılan çalışmalarla örtüşmektedir; maddede Daral-Uloom, Araştırma Akademisi üyeliği ve 1974 ölüm yılı yer almaktadır. "Vali" tanımı sözlüktür]].
+Ayrıca, [[person/abu-hanifa|Ebu Hanife]], [[person/malik-ibn-anas|Malik]], Al-Shafi'i, İbn Hanbel, Zayd ibn Ali ve Ja'far al-Sadiq, [[person/ibn-hazm|Ibn Hazm]] [[person/ibn-taymiyya|Ibn Teymiyye]]'nin biyografileri ile kişisel durum, vakıf, mülkiyet, suç ve şeriatta ceza üzerine kitaplar da dahil olmak üzere kırktan fazla kitap yazdığını ekler. {cite:oxford-dictionary-of-islam e41} Bu özet, Şeriat Yargı Okulu'nda ve basılı kitaplarda yapılan yukarıdaki kayıtlarla örtüşmektedir; maddede Dar al-Ulum, Araştırma Akademisi üyeliği ve ölüm yılı 1974 eklenmiştir. "Vali" tanımı sözlüktür.

@@ -2,15 +2,15 @@
 id: person/fatima-bint-al-khattab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/fatima-bint-al-khattab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/fatima-bint-al-khattab.md}
 ---
 
 ## Özet
-Fatime bint Al-Khattab Al-Adawiyyah Al-Qurashi, Ömer bin Al-Khattab'ın kız kardeşi ve Sa'id ibn Zayd'in eşi, [[event/al-dawa-al-sirriyya|Mekke'de mühürlü nektar sayımı için gizli görevde]] en erken Müslümanlardan biri ve ilk Müslüman kadınlardan biriydi {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
+Fatimah bint Al-Khattab Al-Adawiyah Al-Qurashiyye, Ömer bin Al-Khattab'ın kız kardeşi ve Saeed ibn Zayd'in eşi, Mekke'deki gizli [[event/al-dawa-al-sirriyya|mühürlü nektar saymada]] dönemindeki en erken Müslümanlardan biriydi. İlk Müslüman kadınlardan biriydi {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
 
 ## Mühürlü nektarda
-Kitap, onu eşi [[person/said-ibn-zayd|Saeed bin Zaid Al-Adawi ile birlikte birinci neslin soyundan gelenler arasında anıyor ve ona]] Umar bin Al-Khattab'ın {cite:mubarakpuri-raheeq p.76} [[person/umar-ibn-al-khattab|{cite:ibn-hisham-sira 1/245-262} kız kardeşi Fatimah bint Al-Khattab Al-Adawiyyah]] adını veriyor. Kitap, kardeşi Omar'ın İslam'a geçişindeki rolüne uygun bağlamda atıfta bulunuyor.
+Kitap, onu eşi [[person/said-ibn-zayd|Saeed bin Zayd]] Al-Adawi'nin ilk neslin soyundan gelenler arasında anmakta ve ona [[person/umar-ibn-al-khattab|Umar bin Al-Khattab]] {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262} ('ın kız kardeşi Fatimah bint Al-Khattab Al-Adawiyya'nın adını vermektedir. Kitap, kardeşi Omar'ın İslam'a geçişindeki rolüne uygun bağlamda atıfta bulunur.
 
 ## Burada bahsedilmeyenler
 Kitabın bu bölümü sadece erken İslam'ından bahseder; tüm raporları kitap ve diğer kaynaklardan kendi yerlerinde tamamlanmıştır.

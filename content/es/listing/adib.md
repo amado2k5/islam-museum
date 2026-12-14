@@ -2,8 +2,8 @@
 id: listing/adib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/listing/adib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-13, source: content/en/listing/adib.md}
 ---
 
 ## Resumen
@@ -16,7 +16,7 @@ ADIB fue fundada el 20 de mayo de 1997 como sociedad anónima pública por el De
 Comenzó a operar en Egipto en 2007 tras adquirir el Banco Nacional de Desarrollo de Egipto, abrió en Doha en 2011 y en Bagdad en 2012, se lanzó en Sudán con su primera sucursal en Jartum en diciembre de 2012, y abrió su primera sucursal en Arabia Saudí en 2018. {cite:wikipedia-abu-dhabi-islamic-bank-en} En agosto de 2025 lanzó Remit!, un servicio de transferencia transfronteriza en tiempo real, con Visa. {cite:wikipedia-abu-dhabi-islamic-bank-en}
 
 ## Clasificaciones
-Fue 12.º en [[award/forbes-middle-east-lists|la lista de los 30 bancos más valiosos de Forbes en Oriente Medio 2025 y 27.º en su lista de las 100 mejores empresas cotizadas 2025. {cite:wikipedia-abu-dhabi-islamic-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Fue 12º en la lista de los 30 bancos más valiosos de [[award/forbes-middle-east-lists|Forbes]] Oriente Medio 2025 y 27º en su lista de las 100 Empresas Listadas 2025. {cite:wikipedia-abu-dhabi-islamic-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Referencias
 - Wikipedia en inglés, "Abu Dhabi Islamic Bank", revisión 1378850816. {cite:wikipedia-abu-dhabi-islamic-bank-en}

@@ -2,11 +2,11 @@
 id: work/abdullah-ibn-unays-verses-on-ibn-nubayh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/abdullah-ibn-unays-verses-on-ibn-nubayh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/work/abdullah-ibn-unays-verses-on-ibn-nubayh.md}
 ---
 ## Özet
-Abdullah ibn Anis [[person/abdullah-ibn-unays|]] tarafından aktarılan ayetler, İbn İshaq [[event/killing-of-khalid-ibn-sufyan-al-hudhali|değil, Halid bin Sufyan el-Hudhali]]'yi öldürmesiyle ilgili olarak anlatılır. {cite:ibn-hisham-saqqa 4/268}
+İbn Hişam tarafından anlatılan ayetler, İbn İshaq değil, [[person/abdullah-ibn-unays|Abdullah ibn Anis]] [[event/killing-of-khalid-ibn-sufyan-al-hudhali|'de Halid bin Sufyan el-Hudhali tarafından]] tarafından öldürülmüştür. {cite:ibn-hisham-saqqa 4/268}
 
 ## İçeriği
 Şair, İbn Tâwr'u bir sohbet gibi, yani genç dişi devenin çocuğu gibi terk ettiğini, her cebini yırtarak ağlayan bir şekilde terk ettiğini söyler. Onu ve öldürülenleri arkasından ve arkasından demir sudan yapılmış beyaz bir kılıçla aldı, inledi, çobanların alınlarını ghada ağaçlarındaki kayan yıldız gibi ısırdı; ve ona kılıçla başını tutarak dedi ki: Ben Anis'in oğluyum, dinlenmemiş bir şövalyeyim, kaderi zamana inmemiş olanın oğluyum, evin geniş avlusu vurulmadan yere bulaşmamış; ve ona dedim ki: Majid Hanif'ten Peygamber Muhammed'in dinine karşı bir darbe ile al; ve Peygamber bir kâfirle ilgilendiğinde, dilim ve elimle ondan önce giderdim. {cite:ibn-hisham-saqqa 4/268} {cite:ibn-hisham-saqqa 4/269}

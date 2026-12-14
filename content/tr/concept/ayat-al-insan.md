@@ -19,7 +19,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Parmak İzi, Tutarlılık ve Ay
 Şeyh, kendi zamanında dünya nüfusunun yaklaşık altı milyar olduğunu, her insanın benzersiz bir parmak izi olduğunu ve bazı bankaların sesli parmak izlerine güvenmeye başladığını belirtir; bunu rafine karakterin kanıtı olarak görür ⁦(needs_source: عدد السكان وبصمة الصوت المصرفية لم يُسندا)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:23:30}
-Şeyh, açık ellerin uzunluğunun beden uzunluğuna oranından ve başın kalbe oranından bahseder; bunu yaratılışta aklı şaşırtan kesin bir yazılı biçim olarak görür. At-Tin Suresi'nin dördüncü ayetini, [[passage/quran-95-4|Teen Suresi'nin dördüncü ayetini ⁦(needs_source: نسب التناسب دون مصدر)⁩ aktarır. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:26:00}]]
+Şeyh, açık ellerin uzunluğunun beden uzunluğuna oranından ve başın kalbe oranından bahseder; bunu yaratılışta aklı şaşırtan kesin bir yazılı biçim olarak görür. At-Tin Suresi'nin dördüncü ayetini, Teen Suresi'nin dördüncü ayetini ⁦(needs_source: نسب التناسب دون مصدر)⁩ aktarır. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:26:00}
 Şeyh, karısına boşanmış olduğunu, hatta aydan daha güzel olduğunu söyleyen bir prens ya da hükümdarın hikayesini anlatır. Bir âlim, insanın Tanrı'nın yarattığı en güzel şey olduğunu, bu yüzden boşanmadığını söyledi ⁦(needs_source: القصة دون مصدر، ولم يتضح من هو الأمير)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:26:30}
 
 ## Üyelerin uyumu ve Yaratıcı'nın birliği

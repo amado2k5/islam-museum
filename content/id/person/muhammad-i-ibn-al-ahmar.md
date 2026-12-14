@@ -15,7 +15,7 @@ Ketika perjuangan Almohad melemah, ia memberontak melawan Ibn Hud, dan pada tahu
 Hayyan dan Shuraish menaatinya pada tahun 630 H, dan memasuki Sevilla pada tahun 632 H. Ia kemudian menaklukkan Granada pada tahun 635 H dengan campur tangan rakyatnya, dan menetap di sana setelah kekalahan Ibn Hud. {cite:tarikh-ibn-khaldun-ibar p.1008-1009}
 
 ## Di program "Tariq Al-Suwaidan"
-Tariq Al-Suwaidan [[person/tariq-al-suwaidan|membahas Ibn al-Ahmar dalam episode kedua dan ketiga programnya]] "Ajari Saya Sejarah," [[work/allamani-al-tarikh-program|sebagai bagian dari seri tentang kejatuhan al-Andalus, mengatakan ia menceritakannya untuk mengambil pelajaran dan hukum, bukan hanya cerita {cite:assabile-tareq-al-suwaidan alamani-al-tarikh/ep02 00:01:00} {cite:assabile-tareq-al-suwaidan alamani-al-tarikh/ep02 00:02:30}]].
+Tariq Al-Suwaidan [[person/tariq-al-suwaidan|membahas Ibn al-Ahmar dalam episode kedua dan ketiga programnya]] "Ajari Saya Sejarah," sebagai bagian dari seri tentang kejatuhan al-Andalus, mengatakan ia menceritakannya untuk mengambil pelajaran dan hukum, bukan hanya cerita {cite:assabile-tareq-al-suwaidan alamani-al-tarikh/ep02 00:01:00} {cite:assabile-tareq-al-suwaidan alamani-al-tarikh/ep02 00:02:30}.
 
 ### Nama dan Nama Belakang
 Al-Suwaidan menyebutkan bahwa Ibn al-Ahmar adalah Muhammad ibn Yusuf ibn Nasr, dan bahwa 'Ibn al-Ahmar' adalah gelar, bukan nama, mengingat rambutnya yang memerah. Gelar itu menyebar di antara keturunannya setelahnya hingga pemerintahan Banu al-Ahmar dan gelar mereka bertahan hingga akhir pemerintahan Muslim di Granada {cite:assabile-tareq-al-suwaidan alamani-al-tarikh/ep02 00:08:00} {cite:assabile-tareq-al-suwaidan alamani-al-tarikh/ep02 00:08:30}.

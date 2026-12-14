@@ -2,9 +2,9 @@
 id: person/abd-allah-al-sharqawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-allah-al-sharqawi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/abd-allah-al-sharqawi.md}
 ---
 ## Özet
 Abdullah el-Şerkavi (1150–1227 Hicri / 1737–1812 M.S), tam adı Abdullah ibn Hicazi ibn İbrahim el-Şerkavi, 1208 Hicri yılında Şeyh Ahmed el-Arousi'nin ölümünden sonra Ezher'in liderliğini üstlenen ve ölümüne kadar orada kalan Mısırlı bir Azhari âlimiydi. Kendi döneminde Şafii âlimlerinin şeyhi ve müftüsü ile Halvatiyye tarikatının şeyhiydi; Mısır tarihindeki çalkantılı bir dönemde fıkıh, tasavvuf ve halk liderliğini birleştirdi. {cite:wikipedia-abd-allah-al-sharqawi-ar} {cite:wikipedia-abd-allah-al-sharqawi-en}
@@ -25,4 +25,4 @@ Fransızların ayrılması ve durumun huzursuzluğundan sonra, El-Şarkavi, 1805
 Al-Jabarti'nin aktardığına göre, 2 Şevval 1227 Hicri (1812 M.S.) Perşembe günü Kahire'de öldü ve çöldeki harabe vakıf arazisinde inşa ettiği caminin yanındaki mezarına defnedildi. Eserleri arasında Şafii fıkıhi üzerine "Al-Tuhfa al-Bahiyya fi Tabaqat al-Shafi'iyya" ve "Hashiya 'ala Sharh al-Tahrir" ile biyografi yazarlarının fıkıh eserleri arasında bahsettiği Tahrir Tanqih al-Lubab üzerine kenar yazıları yer alır. Öğrencileri, okulunun fikıhını öğrendiği Muhammed al-Dawakhli dahil olmak üzere onun yanında hukuk eğitimi almıştır. {cite:wikipedia-abd-allah-al-sharqawi-ar} {cite:alsufi-abd-allah-al-sharqawi}
 
 ## Verme kuralının açıklaması
-Al-Sharqawi, [[work/hikam-al-ataiyya|Al-Hakam Al-'Atiya üzerine]] Al-Manah Al-Qudsiyya adlı bir tefsir [[work/al-minah-al-qudsiyya|yazdı; burada önce kendisini 'Abdullah ibn Hicazi Al-Khaluti, yani Al-Sharqawi' olarak adlandırdı, sonunda ise 13 Şevval 1204 Hicri Cumartesi günü tamamladığını belirtti. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 2} {cite:minah-qudsiyya-sharqawi-ilmiyya p. 176} Muhammed Abdul Maqsoud Heikal bunun neredeyse İbbad Al-Rundi'nin tefsirinin bir özeti olduğunu söyler. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 36}]]
+Al-Sharqawi, Al-Hakam Al-Atiya'nın [[work/hikam-al-ataiyya|üzerine bir şerhi vardır]] [[work/al-minah-al-qudsiyya|Al-Manah Al-Qudsiyyah]] adını verir. Başlangıçta kendisine 'Abdullah ibn Hicazi Al-Khalluti, diğer adıyla Al-Sharqawi' der ve sonunda bunu 13 Şevval 1204 Cumartesi günü tamamladığını belirtir. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 2} {cite:minah-qudsiyya-sharqawi-ilmiyya p. 176} Muhammed Abd al-Maqsoud Heikal bunun neredeyse İbbad al-Rundi'nin tefhitinin bir özeti olduğunu söyler. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 36}

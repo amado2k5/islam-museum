@@ -33,4 +33,4 @@ Artikel tersebut menyebutkan bahwa Cruz Hernandez melihat sia-sia memilih sebelu
 - [[person/aflatun|Plato]]: Posisinya dalam pemikiran Yunani akhir dan sumber-sumber yang digunakan penulis Arab untuk memperkenalkannya.
 
 ## Coba ini
-Baca catatan Ibn Rushd [[person/ibn-rushd|]] dan catatan [[work/fasl-al-maqal|bab]] artikelnya. Buat garis waktu singkat tiga poin: dari mana Aristoteles berasal, apa yang dia lakukan dengannya, dan ke mana bukunya mencapai.
+Baca catatan Ibn Rushd dan catatan [[work/fasl-al-maqal|bab]] artikelnya. Buat garis waktu singkat tiga poin: dari mana Aristoteles berasal, apa yang dia lakukan dengannya, dan ke mana bukunya mencapai.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Abdullah ibn Abd al-Muttalib [[person/abdullah-ibn-abd-al-muttalib|, yirmi beş yaşında, babasının Yammar'a gönderdiği bir yolculuk sırasında ya da ticaretten Levant'a dönüş sırasında Medine'de öldü. El-Nabigha el-Ca'di {cite:mubarakpuri-raheeq p.53} {cite:ibn-hisham-sira 1/156-158} evine gömüldü. Çoğu tarihçi onun oğlunun doğumundan önce öldüğünü belirtir ve bunun iki ay sonra olduğu söylenir {cite:mubarakpuri-raheeq p.53} {cite:fiqh-al-sira-al-ghazali p.45}]]. [[place/medina|]]
+Abdullah ibn Abd al-Muttalib, yirmi beş yaşında, babasının Yammar'a gönderdiği bir yolculuk sırasında ya da ticaretten Levant'a dönüş sırasında Medine'de öldü. El-Nabigha el-Ca'di {cite:mubarakpuri-raheeq p.53} {cite:ibn-hisham-sira 1/156-158} evine gömüldü. Çoğu tarihçi onun oğlunun doğumundan önce öldüğünü belirtir ve bunun iki ay sonra olduğu söylenir {cite:mubarakpuri-raheeq p.53} {cite:fiqh-al-sira-al-ghazali p.45}. 
 
 ## Seyahat ve ölüm
 Abdullah, Mekke'de Amina bint Wahb [[person/amina-bint-wahb|'ı inşa]] etti ve kısa süre sonra [[person/abd-al-muttalib|Abdul Muttalib onu hurma sağlamak]] için Medine'ye gönderdi; burada öldü {cite:mubarakpuri-raheeq p.53} {cite:ibn-hisham-sira 1/156-158}. Başka bir rivayette, tüccar olarak Levant'a gitti, Kureyş kampına geldi ve hastayken Medine'de kaldı {cite:mubarakpuri-raheeq p.53} {cite:rahma-lil-alamin 2/91}. El-Nabigha Al-Ca'di'nin evine gömüldü ve o zaman yirmi beş yaşındaydı {cite:mubarakpuri-raheeq p.53} {cite:ibn-hisham-sira 1/156-158}.

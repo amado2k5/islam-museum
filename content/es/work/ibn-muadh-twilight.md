@@ -12,7 +12,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 ## Contenido y parámetros
 
-La entrada del método de altura [[invention/ibn-muadh-twilight-height|]] distingue el resultado histórico de alrededor de 52 millas de la enseñanza moderna más simple de los museos. Calvo da 18 grados, distancia solar 1110 radios terrestres, relación de tamaño lineal 5.5:1 y circunferencia 24000 millas. No convertimos estos en mediciones atmosféricas modernas ni copiamos un error decimal en otro ejemplo web para forzar la concordancia {cite:calvo-ibn-muadh-bea PDF1-2} {cite:tdv-ibn-muadh-dizer geometry}.
+La entrada del método de altura distingue el resultado histórico de alrededor de 52 millas de la enseñanza moderna más simple de los museos. Calvo da 18 grados, distancia solar 1110 radios terrestres, relación de tamaño lineal 5.5:1 y circunferencia 24000 millas. No convertimos estos en mediciones atmosféricas modernas ni copiamos un error decimal en otro ejemplo web para forzar la concordancia {cite:calvo-ibn-muadh-bea PDF1-2} {cite:tdv-ibn-muadh-dizer geometry}.
 
 Smith informa un análisis técnico centrado en el amanecer sobre la base de una similitud general entre la mañana y la tarde, con una distinción de color reportada: predominancia de la blancura en la primera, y de la rojez en la segunda. Esto describe su nota, no un nuevo experimento de observación ni una prueba de condiciones de visión idénticas {cite:smith-muadh-twilight-1992 note6}.
 

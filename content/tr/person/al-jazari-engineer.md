@@ -39,7 +39,7 @@ Saat bölümünün ilk bölümü, [[invention/jazari-castle-clock|kale saatini]]
 
 ## Müzikli tekne ve tanımının sınırları
 
-Bölüm II, Bölüm 4, [[invention/jazari-musical-boat|içinde tutulan suyu partiler halinde tüketen ve elleri hareket ettiren ve düdük çıkaran bir müzik performans teknesini anlatır; su gövdede toplanır ve ertesi gün geri verilir {cite:jazari-hill-1974 pp.107–109}. Yaylı çalgıcının parmakları tellere değmez ve çizim listesindeki çivi sayısı önceki tanımla çelişmektedir; Hill, denizci mekanizmalarının olmamasını ve su damlalarıyla aralıkların uzadığını belirtir {cite:jazari-hill-1974 pp.109,256}. Bu, ilk programlanmış robotun veya kalıcı hareketin kanıtı değildir, sınırlı bir kurulum tanımıdır. Freire Paper F1930.73 kopya 1315, Faroukh ibn Abd al-Latif'in el yazısıyla yazılmış, orijinal enstrüman veya yazar fotoğrafı yok {cite:freer-jazari-musical-boat catalogue}]].
+Bölüm II, Bölüm 4, içinde tutulan suyu partiler halinde tüketen ve elleri hareket ettiren ve düdük çıkaran bir müzik performans teknesini anlatır; su gövdede toplanır ve ertesi gün geri verilir {cite:jazari-hill-1974 pp.107–109}. Yaylı çalgıcının parmakları tellere değmez ve çizim listesindeki çivi sayısı önceki tanımla çelişmektedir; Hill, denizci mekanizmalarının olmamasını ve su damlalarıyla aralıkların uzadığını belirtir {cite:jazari-hill-1974 pp.109,256}. Bu, ilk programlanmış robotun veya kalıcı hareketin kanıtı değildir, sınırlı bir kurulum tanımıdır. Freire Paper F1930.73 kopya 1315, Faroukh ibn Abd al-Latif'in el yazısıyla yazılmış, orijinal enstrüman veya yazar fotoğrafı yok {cite:freer-jazari-musical-boat catalogue}.
 
 ## Çeşme ve koşullu dönüşüm
 
@@ -51,7 +51,7 @@ Bölüm I.7 [[invention/jazari-swordsman-candle-clock|, kılıç saatini]] anlat
 
 ## Kutuyu ve koşullarını kilitleyin
 
-VI.3. Bölüm, her biri [[invention/jazari-twelve-letter-lock|üç harf pozisyonu olan dört gruptan oluşan on iki harfli kutu kilidini ve iki harf, dört ve altı harften daha eski kilitlerin açıkça tanınmasını {cite:jazari-hill-1974 pp.199–201} tanımlar. Hill, çizimdeki eksik veya tutarsız kısımlar ile modern yorumunu ayırt eder; pozisyon sayısı bir güvenlik sertifikası değildir {cite:jazari-hill-1974 pp.268–269}. Bu, harfli ilk kilit değil, geliştirilmiş bir kurulum oranıdır ve her karşılaştırmalı kutu veya modern kilidin oranlarının kanıtı değildir]].
+VI.3. Bölüm, her biri üç harf pozisyonu olan dört gruptan oluşan on iki harfli kutu kilidini ve iki harf, dört ve altı harften daha eski kilitlerin açıkça tanınmasını {cite:jazari-hill-1974 pp.199–201} tanımlar. Hill, çizimdeki eksik veya tutarsız kısımlar ile modern yorumunu ayırt eder; pozisyon sayısı bir güvenlik sertifikası değildir {cite:jazari-hill-1974 pp.268–269}. Bu, harfli ilk kilit değil, geliştirilmiş bir kurulum oranıdır ve her karşılaştırmalı kutu veya modern kilidin oranlarının kanıtı değildir.
 
 ## Su Vinci ve Gizli Motor
 

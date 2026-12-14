@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/al-hadi-march-to-wasaha-and-governor-appointed-284.md}
 ---
 ## Özet
-Kitap, el-Hadi'nin [[person/al-hadi-yahya-al-rassi|Necran'dan Saada'ya döndükten]] [[place/saada|sonra, Şevval'ın sekizinci Salı günü Washa {cite:sira-hadi-ila-al-haqq p.80} adlı bir kasabaya gittiğini]] [[place/wasaha-yemen|anlatır]]. Bu, imama prestij atfeden bir Zeydi rivayetidir ve anlatıcıya göre öyledir.
+Kitap, el-Hadi'nin [[person/al-hadi-yahya-al-rassi|Necran'dan Saada'ya döndükten]] [[place/saada|sonra, Şevval'ın sekizinci Salı günü Washa]] {cite:sira-hadi-ila-al-haqq p.80} adlı bir kasabaya gittiğini [[place/wasaha-yemen|anlatır]]. Bu, imama prestij atfeden bir Zeydi rivayetidir ve anlatıcıya göre öyledir.
 
 ## Ülke ve Al Yaafar haberleri
 Editörün kenar boşlukta belirttiği gibi, Wasah, 'Washhah' olarak da adlandırılır ve Haradh'a {cite:sira-hadi-ila-al-haqq p.80} yakındır. Engebeli dağların arasında yer alır; bu dağlar, sadece Ya'far ailesinin sultanı bu bölgeyi ziyaret etmiştir. Muhammad ibn Sa'id al-Yarsami ve güvenilir arkadaşları, binlerce [[group/banu-yafur|kişinin Ya'far ailesinin]] Sultanı ile birlikte döndüğünü, Banu Bahr ve kabilesinden Al-Bahri [[person/al-bahri-of-banu-bahr|adında bir adamla karşılaşıp]] onları öldürdüğünü ve kasaba engebeli ve dağlık olduğu için yüzün altında kaçtığını bildirmiştir {cite:sira-hadi-ila-al-haqq p.80}.

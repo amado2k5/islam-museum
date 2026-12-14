@@ -2,13 +2,13 @@
 id: invention/equatorium-al-zarqali
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/invention/equatorium-al-zarqali.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/invention/equatorium-al-zarqali.md}
 ---
 ## Ringkasan
 
-[[person/al-zarqali|Ibrahim ibn Yahya al-Zarqali]] mengembangkan ekuatorarium independen di al-Andalus, sebuah mesin yang mewakili geometri gerak planet untuk membantu menghitung posisi mereka {cite:zarqali-puig-bea pp. 1258–1260}. Lempeng pembawa dan lingkaran terkait dikumpulkan di wajahnya, dan pelat kedua menyimpan rotasi; Roser Bouig menempati dua huruf tentang konstruksi dan penggunaan sekitar tahun 1080/1081 dan 1081/1082 {cite:zarqali-puig-bea pp. 1258–1260}. Lempeng ini didahului oleh ekuatorarium Ibn al-Samh, sehingga cerita tidak dimulai dengan penemuan kalkulus planet tanpa {cite:zarqali-puig-bea pp. 1258–1260}. Lempeng ini berbeda dari [[invention/universal-astrolabe-al-zarqali|]] lempeng astrolab universalnya, dan gambar itu adalah mesin yang lebih baru, bukan karya yang ia buat dengan tangan {cite:zarqali-puig-bea pp. 1258–1260} {cite:commons-liverpool-equatorium Description}.
+[[person/al-zarqali|Ibrahim ibn Yahya al-Zarqali mengembangkan]] ekuatorarium independen di al-Andalus, yaitu mesin yang mewakili geometri gerak planet untuk menentukan posisi mereka {cite:zarqali-puig-bea pp. 1258–1260}. Lempeng pembawa dan lingkaran terkait dikumpulkan di wajahnya, dan lempeng kedua dapat berputar; Roser Bouig menempati tanggal dua huruf tentang konstruksi dan penggunaan sekitar tahun 1080/1081 dan 1081/1082 {cite:zarqali-puig-bea pp. 1258–1260}. Huruf ini didahului oleh ekuatorarium Ibn al-Samh, sehingga cerita tidak dimulai dengan penemuan perhitungan planet dari ketiadaan {cite:zarqali-puig-bea pp. 1258–1260}. Ia berbeda dari [[invention/universal-astrolabe-al-zarqali|pelat astrolabe universalnya]], dan gambarnya adalah alat musik yang lebih baru, bukan karya yang ia buat dengan tangan {cite:zarqali-puig-bea pp. 1258–1260} {cite:commons-liverpool-equatorium Description}.
 
 ## Apa itu
 
@@ -20,7 +20,7 @@ Para astronom tidak menunggu Zarqali mengetahui perhitungan atau membuat mesin; 
 
 ## Cerita
 
-Biografi ilmiah Al-Zarqali menempatkan pengolahan logam dengan pembelajaran dan pengamatan, menggambarkan karyanya di sekitar [[place/tulaytula|Toledo]] dan kemudian kepindahannya ke [[place/cordoba|Cordoba]] pada periode yang tidak pasti antara tahun 1081 dan 1085 {cite:zarqali-puig-bea pp. 1258–1260}. Dua surat dari Equatorium didedikasikan untuk Al-Mu'tamid, bukan untuk Al-Ma'mun si Abbasiyah; perhatian di sini adalah dalam konteks kerajaan Al-Andalus {cite:zarqali-puig-bea pp. 1258–1260}. Petunjuk-petunjuk ini tidak cukup untuk menentukan kota bengkel desain, sehingga catatan menyebut Al-Andalus dan tidak menandai titik konstruksi pasti pada peta {cite:zarqali-puig-bea pp. 1258–1260}.
+Biografi ilmiah Al-Zarqali menempatkan pengolahan logam dengan pembelajaran dan pengamatan, menggambarkan karyanya di sekitar [[place/tulaytula|Toledo]] kemudian perpindahannya ke [[place/cordoba|Cordoba]] pada periode yang tidak pasti antara tahun 1081 dan 1085 {cite:zarqali-puig-bea pp. 1258–1260}. Dua huruf khatulistiwa didedikasikan untuk Al-Mu'tamid, bukan untuk Al-Ma'mun si Abbasiyah; perhatian di sini adalah dalam konteks kerajaan al-Andalus {cite:zarqali-puig-bea pp. 1258–1260}. Petunjuk-petunjuk ini tidak cukup untuk menandai kota bengkel desain, sehingga catatan menyebut al-Andalus dan tidak menandai titik konstruksi pasti di peta {cite:zarqali-puig-bea pp. 1258–1260}.
 
 Kedua huruf tersebut memisahkan pembuatan mesin dan penggunaannya, yang merupakan perbedaan penting bagi pengunjung: mendeskripsikan lokasi lingkaran adalah satu hal, dan menjelaskan apa yang dilakukan pengguna dengan lingkaran adalah hal lain {cite:zarqali-puig-bea pp. 1258–1260}. Tanggalnya tetap perkiraan, sehingga kita tidak menjadikan hari penemuan sebagai dokumen atau tanggal sisa bagian {cite:zarqali-puig-bea pp. 1258–1260}.
 
@@ -88,8 +88,8 @@ Bayangkan sebuah gambar yang membantu Anda melacak posisi sebuah planet: Al-Zarq
 
 ## Referensi
 
-- [[source/zarqali-puig-bea|Rosser Bouygue, Biografi Zarqali]], hlm. 1258–1260, bagian Equatorium dan daftar referensi.
+- [[source/zarqali-puig-bea|Rosser Bouygue, Biografi Al-Zarqali]], hlm. 1258–1260, bagian ekuatorium dan daftar referensi.
 - [[source/zarqali-mactutor|McTotter]], pengantar lengkap dan paragraf tentang Merkurius serta kesimpulannya.
 - [[source/bibalex-astrolabe-949|Bibliotheca Alexandrina]], Peran Astronom Muslim.
-- [[source/cambridge-equatorie-project|Proyek Cambridge]], Comparative Institutional Account, bukan Manuskrip Zarqali.
-- [[source/commons-liverpool-equatorium|Data gambar Liverpool]], deskripsi, lisensi, dan foto yang diperiksa.
+- [[source/cambridge-equatorie-project|Cambridge]] Project, Comparative Institutional Account, bukan manuskrip Zarqali.
+- [[source/commons-liverpool-equatorium|Liverpool]] data gambar, deskripsi, lisensi, dan foto yang diperiksa.

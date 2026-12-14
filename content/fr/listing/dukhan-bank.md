@@ -2,8 +2,8 @@
 id: listing/dukhan-bank
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/listing/dukhan-bank.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/listing/dukhan-bank.md}
 ---
 
 ## Résumé
@@ -19,7 +19,7 @@ En 2022, elle a introduit Google Pay et Samsung Pay au Qatar ; en 2024, elle a �
 Il a été rapporté qu'il s'agissait de l'une des deux banques qatariennes détenant 6 milliards de dollars américains de fonds iraniens gelés, transférées au Qatar en 2023 dans le cadre d'un accord d'échange de prisonniers, puis de nouveau gelées. {cite:wikipedia-dukhan-bank-en} En avril 2026, des sources iraniennes ont déclaré que les États-Unis avaient accepté de les libérer ; les États-Unis l'ont nié. {cite:wikipedia-dukhan-bank-en}
 
 ## Reconnaissance
-Global Finance l'a nommée meilleure banque privée islamique au monde en 2024, 2025 et 2026, et elle a été 23e dans [[award/forbes-middle-east-lists|la liste des 30 banques les plus valorisées 2025 de Forbes pour le Moyen-Orient. {cite:wikipedia-dukhan-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Global Finance l'a désignée meilleure banque privée islamique au monde en 2024, 2025 et 2026, et elle s'est classée 23e [[award/forbes-middle-east-lists|dans la liste des 30 banques les plus précieuses de Forbes pour le Moyen-Orient]] 2025. {cite:wikipedia-dukhan-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Références
 - Wikipédia en anglais, « Dukhan Bank », révision 1383446076. {cite:wikipedia-dukhan-bank-en}

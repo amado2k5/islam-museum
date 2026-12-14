@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Şerif Kureyşi, Banu Emir bin Luayy'den [[group/quraysh|Şerif Kureyşi]]; halkı adına Hudeybiye Antlaşması'na tanıklık etti, ardından Mekke'nin fethi yılında İslam'ı benimsedi. Peygamber, [[place/al-jirana|]] kalplerini [[concept/al-muallafa-qulubuhum|barıştıran ve uzun ömür süren kişinin]] payı olarak ona Ja'ranah'ta yüz deve verdi {cite:ibn-hisham-saqqa 4/136}.
+Şerif Kureyşi, Banu Emir bin Luayy'den [[group/quraysh|Şerif Kureyşi]]; halkı adına Hudeybiye Antlaşması'na tanıklık etti, ardından Mekke'nin fethi yılında İslam'ı benimsedi. Peygamber, kalplerini [[concept/al-muallafa-qulubuhum|barıştıran ve uzun ömür süren kişinin]] payı olarak ona Ja'ranah'ta yüz deve verdi {cite:ibn-hisham-saqqa 4/136}.
 
 ## Peygamberlik Biyografisinde
 Huwib, Kureyş'in bilge figürlerinden biriydi, Hudeybiye Antlaşması'nın olaylarına katıldı, ardından fetih gününde Allah kalbini İslam'a açtı; Peygamber ona aklını rahatlatmak ve inancını güçlendirmek için El-Ca'ranah'ta yüz deve verdi {cite:ibn-hisham-saqqa 4/136}. Yüz yirmi yılı aşana kadar yaşadı ve Muaviye bin Ebi Sufyan'ın {cite:ibn-hisham-saqqa 4/136} halifeliği sırasında Medine'de öldü.

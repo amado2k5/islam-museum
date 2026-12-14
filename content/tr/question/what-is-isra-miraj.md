@@ -11,7 +11,7 @@ El-İsra ve Mi'raj, Peygamber Muhammed'in Mescid'den Mescid-i Mescid'e gece yolc
 
 ## Detaylı cevap
 El-İsra ve Mi'raj, Peygamber Muhammed'in gece yolculuğudur; Mekke'deki Mescid'den Kudüs'teki Mescid-i Aksa'ya kadar başlar, ardından göklere yükselir ve [[event/isra-and-miraj|El-İsra ile Mi'raj]]'ın girişini gösterir.
-Heritage, [[practice/salah|bu yolculukta günde beş duanın zorunlu olduğunu ve dua içinde dua ile bağlantılı]] olduğunu belirtir.
+Heritage, bu yolculukta günde beş duanın zorunlu olduğunu ve dua içinde dua ile bağlantılı olduğunu belirtir.
 Girişte roman bir gelenek olarak sunulur, bilginlerin farklılıklarının detayları ve zamanlaması belirtilir.
 
 ## Burada bahsedilmeyenler

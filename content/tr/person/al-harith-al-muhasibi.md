@@ -12,7 +12,7 @@ Al-Harit ibn Asad Al-Muhasibi Al-Baghdadi, ibadet eden, dünyevi konularda münz
 Kendisi bir hukukçu ve ilahiyatçı, hadis kitaplarında öncü ve münzevi okullar konusunda bilgiliydi. 'Fihrist'e göre 243 Hicri'de öldü. 'Düşünce ve Düşünce Kitabı'nı yazdı. El-Hatib, onun münzeviyet, dinin temelleri ve Mu'tazilcilerin çürütülmesi üzerine birçok kitap yazdığını belirtir. {cite:fihrist-ibn-al-nadim p.261}
 
 ## Azizlerin süslemesinde
-Ebu Nuaym [[person/abu-nuaym-al-asbahani-ahmad|, onu ']] Hilyat al-Awliya [[work/hilyat-al-awliya|'nın onuncu cildinde (biyografi 465) betimler; onu dikkatli bir gözlemci, yardımcı muhasebeci olarak tanımlar; ilkeler bilimine sıkı sıkıya bağlı olduğunu, merakına dalmaktan kaçındığını, muhaliflerini bastırdığını ve müritlerine öğüt verdiğini belirtir. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/73-74}]]
+Ebu Nuaym [[person/abu-nuaym-al-asbahani-ahmad|, onu ']] Hilyat al-Awliya 'nın onuncu cildinde (biyografi 465) betimler; onu dikkatli bir gözlemci, yardımcı muhasebeci olarak tanımlar; ilkeler bilimine sıkı sıkıya bağlı olduğunu, merakına dalmaktan kaçındığını, muhaliflerini bastırdığını ve müritlerine öğüt verdiğini belirtir. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/73-74}
 
 **Meselenin Anlamı.** Al-Junayd, bir gün Al-Harit'in bir lokma yediğini, yediğinde ruhunun huzursuzlandığını, yutmayı reddettiğini ve bir antreye attığını anlatır. Sonra dedi ki: Eğer bu yemek Allah'a hoşsa, kabul ettim, çünkü o lokmayı girişe attım. Yoksulluğun ağır olduğunu, ancak yiyecek elde etmeye çalıştığını ve Allah'ın hoşuna gitmeyen hiçbir şeyi kabul etmediğini belirtti. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/75}
 

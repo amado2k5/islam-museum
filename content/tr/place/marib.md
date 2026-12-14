@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Marib, [[polity/kingdom-of-saba|Sirwah]]'tan sonra Saba [[place/sirwah|'nın ikinci]] başkentidir: Saba kralları, mühürlü nektarla tahmin edilen dönemde MÖ 650'den MÖ 115'e kadar burayı başkent yapmıştır. Kalıntıları [[place/sanaa|Sana'a]] 'dan doğu tarafına {cite:mubarakpuri-raheeq p.24} altmış mil uzaklıktadır {cite:tafhim-al-quran 4/195-198}.
 
 ## Baraj
-Yanında [[building/marib-dam|, Sirwah'taki Makarabah döneminde inşaatına başlanan ve Yemen tarihinde önemli bir yere sahip]] olan Marib Barajı bulunur; ta ki 450 veya 451 yılında patlayarak [[event/flood-of-al-aram|El-Aram]] selini {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24} başlatana kadar. Surva, Marib'in batı tarafına bir günlük mesafededir {cite:mubarakpuri-raheeq p.23}.
+Yanında, Sirwah'taki Makarabah döneminde inşaatına başlanan ve Yemen tarihinde önemli bir yere sahip olan Marib Barajı bulunur; ta ki 450 veya 451 yılında patlayarak [[event/flood-of-al-aram|El-Aram]] selini {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24} başlatana kadar. Surva, Marib'in batı tarafına bir günlük mesafededir {cite:mubarakpuri-raheeq p.23}.
 
 ## Saba'dan sonra
 [[group/himyar|Himyar]] Saba Krallığı'nı fethettiğinde, Marib yerine Raydan başkent oldu {cite:mubarakpuri-raheeq p.24}.

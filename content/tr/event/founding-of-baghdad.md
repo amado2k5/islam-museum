@@ -14,7 +14,7 @@ Abdullah ibn Hasan'ın oğulları Muhammed ve İbrahim'i öğrenince Kufa'ya dö
 Şehrin topraklarını Paduria köy lordları, Qartbal, Nahr Buq ve Nahr Bain'den satın aldı ve ailesi, liderleri, askerleri ve memurları arazileri paylaştı. Karkh'ta bir pazar kompleksi kurdu, iki cami ve türbe üzerine yeni bir köprü inşa etti. {cite:futuh-buldan-maarif-1407 p.414}
 
 ## Rusafa
-Al-Mehdi, doğu tarafında Mahdi Ordusu olarak adlandırılan Al-Rusafa'yı inşa [[person/al-mahdi|etti. Al-Mahdi, Rayy'den döndüğünde 151 Hicri yılında, oraya yerleşti. {cite:futuh-buldan-maarif-1407 p.414}]]
+Al-Mehdi, doğu tarafında Mahdi Ordusu olarak adlandırılan Al-Rusafa'yı inşa etti. Al-Mahdi, Rayy'den döndüğünde 151 Hicri yılında, oraya yerleşti. {cite:futuh-buldan-maarif-1407 p.414}
 
 ## Al-Suyuti'nin Anlatımı
 Al-Suyuti'ye göre, Al-Mansur Bağdat'ın inşasına 40 Hicri'de başladı ve 1949'da tamamladı; bu da önceki ifadeyle çelişiyor. {cite:tarikh-khulafa-minhaj-1434 p.424-425}
@@ -29,4 +29,4 @@ Abbasi Halifesi Ebu Ca'far el-Mansur, 145 Hicri yılında Bağdat şehrini kurdu
 Barış Şehri'nin (Bağdat) kuruluşu, ikinci Abbasi Halifesi Ebu Ca'far el-Mansur tarafından 145 Hicri (762) yılında Dicle Nehri'nin batı kıyısında Abbasi devletinin merkezi başkenti olarak hizmet vermek üzere inşa edilmiştir. Şehir, çift duvarları, hendekleri ve dört ana kapısı ile (Kufa, Basra, Şam, Horasan) benzersiz dairesel tasarımıyla, Halifelik Sarayı ve Büyük Camii ile ayrılmıştır. Bağdat hızla İslam dünyasının başkenti, bilim, sanat ve uluslararası ticaretin başkenti haline gelmiş, Bilgelik Evi, kütüphaneler, okullar ve hastanelere ev sahipliği yaparak İslam medeniyetinin altın çağının simgesi olmuştur.
 
 ## Al-Dinawari'de
-El-Dinaweri, [[person/abu-hanifa-al-dinawari|halifeliğin 138 Hicri yılında Ebu Ca'fer el-Mansur için kurulduğunu ve o dönemde Bağdat'ın her ay bir pazarla kurulan bir köy olduğunu anlatır. Şehrini inşa etti, ona Barış Şehri adını verdi, sarayını ortasına yerleştirdi ve cemaat camiisinin yanında sarayını koydu, Horasan'ın her bölgesinden bir ilçe ayırdı ve suyu Fırat Nehri'nden sekiz farsakh nehir kazarak suyu buraya taşıdı. {cite:akhbar-tiwal-amir p. 383} İnşaatı 139 Hile yılına tarihlendirilir, ancak 145 Hicri yılına dayandıranların aksine. {cite:akhbar-tiwal-amir p. 383}]]
+El-Dinaweri, halifeliğin 138 Hicri yılında Ebu Ca'fer el-Mansur için kurulduğunu ve o dönemde Bağdat'ın her ay bir pazarla kurulan bir köy olduğunu anlatır. Şehrini inşa etti, ona Barış Şehri adını verdi, sarayını ortasına yerleştirdi ve cemaat camiisinin yanında sarayını koydu, Horasan'ın her bölgesinden bir ilçe ayırdı ve suyu Fırat Nehri'nden sekiz farsakh nehir kazarak suyu buraya taşıdı. {cite:akhbar-tiwal-amir p. 383} İnşaatı 139 Hile yılına tarihlendirilir, ancak 145 Hicri yılına dayandıranların aksine. {cite:akhbar-tiwal-amir p. 383}

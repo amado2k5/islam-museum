@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 112 Hicri yılında, [[person/hisham-ibn-abd-al-malik|Hisham]], Horasan'ın başına Al-Junaid bin Abdulrahman Al-Marri'yi atadı ve Türklerle savaştı. {cite:futuh-buldan-maarif-1407}
 
 ## Savaş
-Al-Junayd [[person/al-junayd-ibn-abd-al-rahman|]] Türklerle karşılaştı, onlarla savaştı ve avcılıkta olan İbn al-Kagan'ın öncülerini yönetti. Al-Junayd onu getirdi ve Hisham'a gönderdi. Türklerle savaşmaya devam etti ve onları kovdu. {cite:futuh-buldan-maarif-1407}
+Al-Junayd Türklerle karşılaştı, onlarla savaştı ve avcılıkta olan İbn al-Kagan'ın öncülerini yönetti. Al-Junayd onu getirdi ve Hisham'a gönderdi. Türklerle savaşmaya devam etti ve onları kovdu. {cite:futuh-buldan-maarif-1407}
 
 ## Tedarik
 Al-Junayd, Hisham'a yazdı ve Amr ibn Muslim'a Basra'dan on bin, Abd al-Rahman ibn Nu'aym'a ise Kufe halkından on bin verdi. Ona otuz bin kanal ve otuz bin ekipman getirdi, yükümlülükte serbestçe hareket etti, böylece on beş bin adam atadı. {cite:futuh-buldan-maarif-1407}

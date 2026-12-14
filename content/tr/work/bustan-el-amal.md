@@ -224,7 +224,7 @@ Bunlar, serinin bölümlerinden yazılmış müze kayıtlarıdır; her konunun i
 
 ### 17. Bölüm
 - [[practice/kafalat-al-yatim|Yetime kefil olmak]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:01:00}
-- [[person/ahmad-ibn-hanbal|Ahmed b. Hanbel; İbnü'n-Nedîm'e göre Ebû Abdillah Ahmed b. Hanbel ve onun «el-İlel» adlı kitabı vardır {cite:fihrist-ibn-al-nadim p. 320}]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:05:30}
+- Ahmed b. Hanbel; İbnü'n-Nedîm'e göre Ebû Abdillah Ahmed b. Hanbel ve onun «el-İlel» adlı kitabı vardır {cite:fihrist-ibn-al-nadim p. 320} {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:05:30}
 
 ### 18. Bölüm
 - [[concept/al-tadkhin|Sigara]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep18 00:07:30}

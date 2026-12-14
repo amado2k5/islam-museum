@@ -15,7 +15,7 @@ Amr ve caminin çevresinde Qurayş, Ensar, Aslam, Gaffar ve Juhaynah ile sancağ
 Bali, Amr'in sancağının sağında durarak Kharijah bin Hudhafah'ın arkasından Wardan pazarına indi çünkü um al-As ibn Wa'il Bali'dendi. {cite:futuh-misr-amir-1999 p. 161} Yazid ibn Abi Habib'e göre, Amr Mısır'a girdiğinde halkın üçüncüsüydü ve Mahra ile Lakhm arasında çekildi. {cite:futuh-misr-amir-1999 p. 166} Mahra başlangıçta Yashkur Dağı'nın eteğindeki Dar al-Khayl'e yerleşti ve camisi siyah kubbeydi, sonra Amr ona yaklaştı. {cite:futuh-misr-amir-1999 p. 164}
 
 ## Denizanası Sokağı
-El-Kânadil sokağı, Amr'in caminin bir tarafında, Ka [[person/kab-ibn-dinna-al-absi|'b ibn Dannah ise Berber pazarının yakınında olduğu için Eşrefler Sokağı olarak]] adlandırılıyordu. Aralarında Ebu Dharr al-Ghifari'nin de bulunduğu bir grup yoldaşın evleri vardı. {cite:futuh-misr-amir-1999 p. 156}
+El-Kânadil sokağı, Amr'in caminin bir tarafında, Ka 'b ibn Dannah ise Berber pazarının yakınında olduğu için Eşrefler Sokağı olarak adlandırılıyordu. Aralarında Ebu Dharr al-Ghifari'nin de bulunduğu bir grup yoldaşın evleri vardı. {cite:futuh-misr-amir-1999 p. 156}
 
 ## Ünlü roller
 Bahsedilen evler arasında [[building/dar-al-baida-fustat|Casablanca]], [[building/dar-al-raml-fustat|Dar Al-Raml]] ve [[building/dar-al-fulful-fustat|Dar El Felfel]] bulunmaktadır. {cite:futuh-misr-amir-1999 p. 142} {cite:futuh-misr-amir-1999 p. 143} {cite:futuh-misr-amir-1999 p. 152}

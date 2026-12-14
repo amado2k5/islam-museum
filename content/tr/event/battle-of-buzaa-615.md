@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-of-buzaa-615.md}
 ---
 ## Özet
-[[person/sibt-ibn-al-jawzi|]] 615 Hicri yılındaki olaylarda [[work/mirat-al-zaman|, Subt İbn el-Cevzi]], [[person/al-malik-al-ashraf|'Zamanın Aynası]]' nda [[person/kaykawus-i|Kral el-Eşref Musa bin el-Adil]]'in, Halep bölgesindeki Baza'a yakınlarında [[place/buzaa|Rabi'l-Thani'nin on ikinci günü]] Cuma günü Roma sultanı [[place/aleppo|Kikawus'u yendiğini]] anlatır. {cite:mirat-al-zaman-risala-2013-v22 p.227}
+ 615 Hicri yılındaki olaylarda [[work/mirat-al-zaman|, Subt İbn el-Cevzi]], [[person/al-malik-al-ashraf|'Zamanın Aynası]]' nda [[person/kaykawus-i|Kral el-Eşref Musa bin el-Adil]]'in, Halep bölgesindeki Baza'a yakınlarında [[place/buzaa|Rabi'l-Thani'nin on ikinci günü]] Cuma günü Roma sultanı [[place/aleppo|Kikawus'u yendiğini]] anlatır. {cite:mirat-al-zaman-risala-2013-v22 p.227}
 
 ## Sebep
 El-Eşref, doğu ve Halep ordularını toplamış ve Frankların topraklarına "onları Damietta'dan uzaklaştırmak için" girmiş, ardından Safita ve Kürt kalesinde kamp kurmuştu. Roma kralı [[person/al-malik-al-afdal-ali|Halep'i ele geçirmek amacıyla yola çıktı ve Samisat]]'ın [[place/sumaysat|en iyileri ona]] ulaştı, böylece Raaban ve Tal Beşir'i ele geçirdiler. El-Eşref, Roma kralı önden önce [[place/manbij|Manbic'e Safita'dan Halep']] e döndü ve bazı birlikleri Baza'a'ya ilerledi. {cite:mirat-al-zaman-risala-2013-v22 p.227}

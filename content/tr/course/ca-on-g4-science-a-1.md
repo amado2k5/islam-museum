@@ -13,7 +13,7 @@ Bu ders, bilimin ve teknolojinin mesleklerde, ustalıklı zanaatlar da dahil olm
 Beklentiler, bir meslek, kullanılan bilim veya teknoloji ve ele aldığı gerçek sorun hakkında soru sorar. Okuduğunuz her kişi için, sorun, kullanılan araç veya fikir ve bundan kimin faydalandığı değil.
 
 ## derinleşmek
-El-Cezeri [[person/al-jazari-engineer|]], Amid'de [[place/amid|Arteqiys'e hizmet eden bir mühendisti]] ve Prens Nasir al-Din Mahmoud'un isteği üzerine bir hile kitabı yazdı {cite:tdv-cezeri pp. 505–506}. Kitabın altı bölümünde su kaldırma makineleri bölümü vardı {cite:tdv-cezeri pp. 505–506}. [[person/ibn-al-haytham|İbn el-Heytham ise]] Mısır'a gidip Nil'in akışını düzenlemeye çalıştı, ancak bunun imkansız olduğunu fark edince görevi bıraktı {cite:encyclopaedia-of-islam-2 vol. 3 p. 820}. Bundan sonra Kahire'de bilimsel el yazmalarını kopyalayarak geçimini sağladı {cite:encyclopaedia-of-islam-2 vol. 3 p. 820}.
+El-Cezeri, Amid'de [[place/amid|Arteqiys'e hizmet eden bir mühendisti]] ve Prens Nasir al-Din Mahmoud'un isteği üzerine bir hile kitabı yazdı {cite:tdv-cezeri pp. 505–506}. Kitabın altı bölümünde su kaldırma makineleri bölümü vardı {cite:tdv-cezeri pp. 505–506}. [[person/ibn-al-haytham|İbn el-Heytham ise]] Mısır'a gidip Nil'in akışını düzenlemeye çalıştı, ancak bunun imkansız olduğunu fark edince görevi bıraktı {cite:encyclopaedia-of-islam-2 vol. 3 p. 820}. Bundan sonra Kahire'de bilimsel el yazmalarını kopyalayarak geçimini sağladı {cite:encyclopaedia-of-islam-2 vol. 3 p. 820}.
 
 ## Bunu düşünün
 İbn el-Heytem, Nil görevini imkansız olduğunu fark edince terk etti. Çözülemeyen bir konuyu bilgi eksikliği olarak mı yoksa iyi uygulamasının bir parçası olarak mı bıraktı ve neden?

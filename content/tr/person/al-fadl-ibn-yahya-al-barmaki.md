@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-fadl-ibn-yahya-al-barmaki.md}
 ---
 ## Özet
-Barmaklılardan olan El-Fadl ibn Yahya ibn Halid ibn Barmak [[group/barmakids|]], Yahya ibn Halid [[person/yahya-ibn-khalid-al-barmaki|'in oğludur]]. Harun [[person/harun-al-rashid|'un emzirerek kardeşiydi. {cite:tarikh-dawla-abbasiyya-taqqush p.98}]]
+Barmaklılardan olan El-Fadl ibn Yahya ibn Halid ibn Barmak, Yahya ibn Halid [[person/yahya-ibn-khalid-al-barmaki|'in oğludur]]. Harun [[person/harun-al-rashid|'un emzirerek kardeşiydi.]] {cite:tarikh-dawla-abbasiyya-taqqush p.98}
 
 ## Ülkede
 El-Reşid, oğlu Al-Amin'in yetiştirilmesini denetlemekle ona emanet etti. Özellikle Doğu'da idari ve liderlik pozisyonlarında bulundu. {cite:tarikh-dawla-abbasiyya-taqqush p.98}

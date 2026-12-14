@@ -2,19 +2,19 @@
 id: invention/jazari-hidden-drive-water-lifter
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/invention/jazari-hidden-drive-water-lifter.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/invention/jazari-hidden-drive-water-lifter.md}
 ---
 ## Ringkasan
 
-Seekor sapi tampak seperti sedang berputar untuk memutar poros, tetapi di sini sapi itu berwarna kayu dan ringan, dan lengannya membawanya agar kakinya tidak menyentuh platform; air adalah yang menggerakkan mesin {cite:jazari-hill-1974 pp.182–183}. [[person/al-jazari-engineer|Pada bagian ketiga bagian pengangkatan air, Al-Jazari menggambarkan sebuah]] baskom di bawahnya sebuah roda dan mesin tersembunyi, dan di atasnya sebuah traktor yang naik bersama air ke saluran {cite:jazari-hill-1974 pp.182–183}. Struktur ini menggabungkan pengangkatan dan presentasi visual, bukan gaya hewan dan gerakan konstan. Untuk memahaminya, kita membutuhkan dua pertanyaan terpisah: apa yang bergerak di depan mata, dan apa yang menyediakan energi untuk bergerak? Jawaban untuk yang pertama tidak cukup bukti untuk yang kedua.
+Seekor sapi tampak seperti sedang berputar untuk memutar poros, tetapi di sini sapi itu berbentuk kayu dan ringan, dibawa oleh lengan, sehingga kakinya tidak menyentuh platform; airlah yang menggerakkan mesin {cite:jazari-hill-1974 pp.182–183}. [[person/al-jazari-engineer|Al-Jazari menggambarkan]] pada bagian ketiga bagian pengangkatan air sebagai sebuah baskom yang menyembunyikan roda dan mesin, di atasnya terdapat traktor yang naik bersama air ke saluran {cite:jazari-hill-1974 pp.182–183}. Struktur ini menggabungkan pengangkatan dan penyajian visual, bukan kekuatan hewan dan gerakan konstan. Untuk memahaminya, kita membutuhkan dua pertanyaan terpisah: apa yang bergerak di depan mata, dan apa yang memberikan energi pada gerakan itu? Jawaban untuk yang pertama tidak cukup bukti untuk yang kedua.
 
 ## Apa itu
 
 Sebuah derek traktor dengan mesin air tersembunyi: di atas baskom terdapat sebuah kolom, cakram, sapi holografik, roda, dan cincin dua tali yang membawa wadah yang masuk dan keluar air ke saluran yang terangkat {cite:jazari-hill-1974 p.182}. Di bawah dasar kolam terdapat ruang tempat air drainase melewati roda, dari mana pergerakan melewati di atasnya {cite:jazari-hill-1974 pp.182–183}. Ini adalah mesin komposit, dan sapi bukanlah bagian hidup yang menarik sisa perangkat.
 
-Kami membatasinya hanya pada seluruh instalasi V.3. Ini berbeda dari [[invention/jazari-double-piston-pump|pompa dual-piston V.5]], karena tidak ada katup hisap dan dua katup piston yang berlawanan dalam lebar ini {cite:jazari-hill-1974 pp.182–183,265}. Kami tidak menganggap as roda, roda gigi, dan traktor sebagai penemuan terpisah; nilainya di sini terletak pada hubungannya dalam urutan tertentu, bukan pada memperkuat jumlah dengan elemen-elemennya.
+Kami membatasi diri pada seluruh instalasi V.3. Ini berbeda dari [[invention/jazari-double-piston-pump|pompa dual-piston]] di V.5, karena tidak ada katup hisap dan dua katup piston yang berlawanan dalam lebar ini {cite:jazari-hill-1974 pp.182–183,265}. Kami tidak menganggap as as, roda gigi, dan traktor sebagai penemuan terpisah; nilainya di sini terletak pada hubungannya dalam urutan tertentu, bukan pada pembesaran angka dengan elemennya.
 
 ## Dunia ada di hadapannya
 
@@ -26,7 +26,7 @@ Yang penting dalam tampilan adalah integrasi elemen yang sudah dikenal dalam sus
 
 Penulis pertama-tama menyajikan apa yang akan dilihat penonton: sebuah baskom indah, sebuah tiang, seekor sapi, sebuah roda, tali sutra, dan traktor berwarna, lalu menjelaskan ruang di bawah baskom dan jalur pergerakan {cite:jazari-hill-1974 p.182}. Transisi dari adegan ke apa yang disembunyikannya adalah bagian dari cerita geometris. Gambar yang ditampilkan bukanlah foto taman atau catatan saksi yang menghadiri lokasi operasi.
 
-Teks menyebutkan mesin lain di dalam fasilitas tersebut, dan Hill menunjukkan bahwa mesin tersebut tidak dideskripsikan; kami tidak menyelesaikannya hanya dari tebakan atau menambahkannya sebagai penemuan kedua {cite:jazari-hill-1974 pp.182,265}. Adapun waktu buku, tetap 1204 atau 1206 di Hill dibandingkan 1205 di TDV, dalam layanan peningkatan di [[place/amid|Amed]], bukan tanggal pemasangan pasti dari basin ini {cite:jazari-hill-1974 introduction-life} {cite:tdv-cezeri pp.505–506}.
+Teks menyebutkan mesin lain di dalam fasilitas tersebut, dan Hill menunjukkan bahwa mesin tersebut tidak dideskripsikan; kita tidak menyelesaikannya hanya dari tebakan atau menambahkannya sebagai penemuan kedua {cite:jazari-hill-1974 pp.182,265}. Adapun waktu buku, tetap 1204 atau 1206 di Hill versus 1205 di TDV, dalam layanan tertier di [[place/amid|Amed]], bukan tanggal pemasangan kolam ini {cite:jazari-hill-1974 introduction-life} {cite:tdv-cezeri pp.505–506}.
 
 ## Sang penemu dan para inovator
 
@@ -106,6 +106,6 @@ Gambar panah terpisah bernama "Air Masuk Menggerakkan Roda," panah lain untuk ai
 
 ## Referensi
 
-- [[source/jazari-hill-1974|Diterjemahkan oleh Donald Hill 1974]], V.3, hlm. 182–183 dan komentar 265; pembacaan nyata dan pratinjau halaman, bukan penerbitan ulang.
-- [[source/tdv-cezeri|Saadeddin Okten, CEZERÎ]], TDV Vol. 7, 1993, hlm. 505–506; Biografi dan Dasar Identitas Individu.
-- [[source/commons-jazari-hidden-drive|Data tentang gambar lift air dan hak-haknya]], salinan naskah yang dikaitkan dengan Ahmed III 3472, dan pernyataan kepemilikan umum; tanggal dan batas pengindeksan tetap dipertahankan.
+- [[source/jazari-hill-1974|Terjemahan Donald Hill 1974]], V.3 hlm. 182–183 dan komentar 265; pembacaan aktual dan pratinjau halaman, bukan penerbitan ulang.
+- [[source/tdv-cezeri|Saadeddine Okten, CEZERÎ]], TDV Vol. 7, 1993, hlm. 505–506; Biografi dan Dasar Identitas Individu.
+- [[source/commons-jazari-hidden-drive|Data tentang gambar water lift dan hak-haknya]], salinan naskah yang dikaitkan dengan Ahmed III 3472 dan pernyataan kepemilikan umum; batas penanggalan dan pengindeksan tetap dijaga.

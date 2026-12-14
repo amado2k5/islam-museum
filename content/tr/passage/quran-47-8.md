@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Muhammed suresinin 8 [[passage/quran-47|]]. ayeti, Medine suresidir. {cite:tanzil-quran}
+Muhammed suresinin 8. ayeti, Medine suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 38 ayetten 8. ayet. Metin Mushaf Tazil al-Mujjard'dan korunmuş olup burada yeniden yazılmamıştır.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Abdul-Muttalib [[person/abd-al-muttalib|]] Mekke'de öldü ve torunu [[person/muhammad|Muhammed]] sekiz yaş, iki ay ve on günlüktü. Ölümünden önce, vasiliğini [[person/abu-talib|babasının kardeşi {cite:mubarakpuri-raheeq p.58}, {cite:talqih-fuhum-ahl-al-athr p.7} ve {cite:ibn-hisham-sira 1/169}]]) amcası Ebu Talib'e emanet etmeye karar verdi.
+Abdul-Muttalib Mekke'de öldü ve torunu [[person/muhammad|Muhammed]] sekiz yaş, iki ay ve on günlüktü. Ölümünden önce, vasiliğini [[person/abu-talib|babasının kardeşi]] {cite:mubarakpuri-raheeq p.58}, {cite:talqih-fuhum-ahl-al-athr p.7} ve {cite:ibn-hisham-sira 1/169}) amcası Ebu Talib'e emanet etmeye karar verdi.
 
 ## Merhametli Büyükbaba
 Yazar, Abdul Muttalib'in annesinin ölümünden sonra [[event/death-of-amina|yetim torununa karşı kalbinde gelişen şefkat duygularını anlatır. Ona, çocuklarına göstermediği bir]] şefkat gösterdi ve yalnızlığı yüzünden onu terk etmedi, çocuklarından daha çok onu tercih etti {cite:mubarakpuri-raheeq p.57}. İbn Hişam'dan rivayet edilir ki, Abdul Muttalib için Kabe'nin gölgesinde bir yatak konmuştu, oğulları ona saygı duyduğu için oturmazdı. Çocuk oturmaya gelir ve amcaları onu ondan alırdı. Abdul Muttalib derdi ki: Bu oğlunu rahat bırak, çünkü bir işi var. Sonra yatağına oturur, elini sırtına sürer ve gördüğü her şeyi hafiflederdi. {cite:mubarakpuri-raheeq p.57}, {cite:mubarakpuri-raheeq p.58}, {cite:ibn-hisham-sira 1/168}.

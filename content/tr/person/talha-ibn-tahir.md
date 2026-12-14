@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Talha ibn [[person/tahir-ibn-al-husayn|Tahir ibn al-Husayn]] al-Khuza'i, [[place/khurasan|Horasan Emiri]] ve emirinin oğlu, biyografisine göre 'Al-A'lam'ın ilk baskısında. {cite:alam-zirikli-1927-v2 p. 50}
 
 ## Eyaleti
-El-Zerkali, babası [[person/abd-allah-al-mamun|Tahir'in 207 Hicri yılındaki ölümünden sonra el-Memun el-Abbasi'nin onu Horasan'a atadığını ve ölümüne kadar orada kaldığını belirtir ve onu cömert ve bilge olarak tanımlar. {cite:alam-zirikli-1927-v2 p. 50}]]
+El-Zerkali, babası Tahir'in 207 Hicri yılındaki ölümünden sonra el-Memun el-Abbasi'nin onu Horasan'a atadığını ve ölümüne kadar orada kaldığını belirtir ve onu cömert ve bilge olarak tanımlar. {cite:alam-zirikli-1927-v2 p. 50}
 
 ## Burada bahsedilmeyenler
 Çevirinin başında ölüm yılı fotometinde net olmadığı için burada kaydedilmemiştir.

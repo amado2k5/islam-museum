@@ -162,6 +162,23 @@ def _pairs(src, lang):
     return {(x, v[0]): v[1] for x, v in best.items()}
 
 
+LINK = re.compile(r"\[\[([^\[\]|]+)\|([^\[\]]*)\]\]")
+
+
+def bad_link(src_body, tr_body):
+    """A link whose label came back unusable (13 December 2026): Word and Google move a link's markers or hyperlink
+    when the word order changes, leaving an empty label, a label that swallows a citation or half a sentence, or one
+    link inside another. An empty label renders as an invisible link. Passage links are exempt from the length test."""
+    longest = {}
+    for i, x in LINK.findall(src_body): longest[i] = max(longest.get(i, 0), len(x))
+    if re.search(r"\[\[[^\]\n]*\[\[", tr_body): return "a link inside a link"
+    for i, x in LINK.findall(tr_body):
+        if not x.strip(): return f"empty link label: {i}"
+        if "{cite:" in x: return f"link label swallows a citation: {i}"
+        if i in longest and not i.startswith("passage/") and len(x) > 3 * longest[i] + 30: return f"link label stretched: {i}"
+    return None
+
+
 def check_any(src_body, tr_body, src, lang):
     """The structural checks of translate.check() for pairs other than English -> Spanish/French."""
     links = lambda b: sorted(m.group(1).strip() for m in re.finditer(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]", b))
@@ -287,6 +304,7 @@ def main():
                     out.append(l["prefix"] + done)
                 tr_body = "\n".join(out)
                 problem = check(body, tr_body, lang) if plain_pair else check_any(body, tr_body, a.src, lang)
+                problem = problem or bad_link(body, tr_body)
                 if not problem:  # numbers must come through unchanged (Google once turned "1429" into "149" and swapped the calendar)
                     dg = digit_strings  # joins thousands-separated groups (1,500 = 1.500 = 1 500 = 1500); Arabic-Indic and Urdu digits count as Western ones (scripts/local-mt/digit_strings.py)
                     # a number a translator writes in digits for a number the source spells in WORDS (the nineties -> 1990, twenty -> 20) is

@@ -33,4 +33,4 @@ Schipel, mozaik küplerdeki altın, lobların paranın altınının saflığına
 - [[invention/tiraz|Stil]]: giysinin üzerine yazılan kurdele, bu dersin üçüncü perdesidir.
 
 ## Bunu dene
-Kaya [[building/dome-of-the-rock|Kubbesi kütüğünü]], altın kaplama cam mozaik blokların [[concept/gold-leaf-glass-tesserae|günlüğünü ve model günlüğü]] okuyun [[invention/tiraz|. Her biri için amaç hakkında, günlükte bahsedilen malzemeler hakkında bir cümle ve onu yaratan toplum hakkında bir cümle yazın]].
+Kaya [[building/dome-of-the-rock|Kubbesi kütüğünü]], altın kaplama cam mozaik blokların [[concept/gold-leaf-glass-tesserae|günlüğünü ve model günlüğü]] okuyun. Her biri için amaç hakkında, günlükte bahsedilen malzemeler hakkında bir cümle ve onu yaratan toplum hakkında bir cümle yazın.

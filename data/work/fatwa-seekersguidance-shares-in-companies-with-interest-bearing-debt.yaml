@@ -1,0 +1,27 @@
+id: work/fatwa-seekersguidance-shares-in-companies-with-interest-bearing-debt
+class: work
+kind: fatwa
+label: { ar: "أسهم منشآت تقترض بفائدة", en: "Stocks of firms that borrow at interest", ur: "سود پر ادھار لینے والے اداروں کے شیئر", fr: "Titres de firmes empruntant à intérêt", es: "Títulos de firmas que piden prestado con interés", tr: "Faizle borç alan firmaların senetleri", id: "Efek badan usaha peminjam berbunga" }
+summary:
+  ar: "سؤال عن شراء أسهم شركات نافعة عليها دين بفائدة، أجاب عنه الشيخ محمد كار في أجوبة SeekersGuidance، قسم الفقه الشافعي. يأخذ بمعيار هيئة المحاسبة والمراجعة للمؤسسات المالية الإسلامية، فيمنع أسهم الشركة التي يتجاوز دينها الربوي ثلاثين في المئة ولو موّل إنتاجاً حقيقياً؛ ولا يبيّن الجواب إلى أي شيء تُنسب هذه النسبة. تاريخ الصفحة 16 يونيو 2026."
+  en: "A question on buying shares in productive companies that borrow at interest, answered by Sheikh Muhammad Carr in SeekersGuidance Answers, Shafi'i fiqh category. Following the AAOIFI screening standard, Carr excludes a company whose interest-bearing debt is above thirty per cent, even where the borrowing finances real production; the answer does not say what that percentage is measured against. The page is dated 16 June 2026."
+  ur: "سود پر قرض لینے والی پیداواری کمپنیوں کے حصص خریدنے کے بارے میں سوال، جس کا جواب شیخ محمد کار نے SeekersGuidance کے سوال و جواب میں فقہِ شافعی کے تحت دیا۔ کار AAOIFI کے معیار کے مطابق ایسی کمپنی کو خارج کرتے ہیں جس کا سودی قرض تیس فیصد سے زائد ہو، خواہ قرض حقیقی پیداوار میں لگا ہو؛ جواب میں یہ نہیں بتایا گیا کہ یہ فیصد کس چیز کے مقابلے میں ہے۔ صفحے کی تاریخ 16 جون 2026 ہے۔"
+  fr: "Une question sur l'achat d'actions d'entreprises productives qui empruntent à intérêt, à laquelle a répondu le cheikh Muhammad Carr dans SeekersGuidance Answers, rubrique de fiqh chaféite. Suivant la norme de l'AAOIFI, Carr écarte toute société dont la dette à intérêt dépasse trente pour cent, même si elle finance une production réelle ; la réponse ne précise pas à quoi ce pourcentage est rapporté. La page est datée du 16 juin 2026."
+  es: "Una pregunta sobre la compra de acciones de empresas productivas que se endeudan con interés, respondida por el jeque Muhammad Carr en SeekersGuidance Answers, sección de fiqh shafií. Siguiendo la norma de la AAOIFI, Carr excluye a la empresa cuya deuda con interés pasa del treinta por ciento, aunque financie producción real; la respuesta no dice respecto de qué se calcula ese porcentaje. La página está fechada el 16 de junio de 2026."
+  tr: "Konu: faizle borçlanan üretken şirketlerin hisselerini almak. SeekersGuidance Answers sitesinin Şâfiî fıkhı bölümünde cevaplayan: Şeyh Muhammad Carr. AAOIFI ölçütünü izleyen Carr, borç gerçek üretimi finanse etse bile faizli borcu yüzde otuzu aşan şirketi dışarıda bırakır; cevap bu oranın neye göre hesaplandığını belirtmez. Sayfanın tarihi 16 Haziran 2026."
+  id: "Pertanyaan tentang membeli saham perusahaan produktif yang meminjam dengan bunga, dijawab oleh Syekh Muhammad Carr di SeekersGuidance Answers, rubrik fikih Syafii. Mengikuti standar penyaringan AAOIFI, Carr mengecualikan perusahaan yang utang berbunganya di atas tiga puluh persen, sekalipun membiayai produksi nyata; jawaban itu tidak menyebut terhadap apa persentase tersebut diukur. Halaman bertanggal 16 Juni 2026."
+wings: [words]
+url: "https://seekersguidance.org/answers/shafii-fiqh/is-it-permissible-to-invest-in-companies-that-carry-interest-based-debt/"
+languages: [en]
+sources: [source/seekersguidance-answers]
+sensitivity: contested
+relations:
+  - { type: about, target: concept/riba, sources: [source/seekersguidance-answers] }
+  - { type: about, target: concept/muamalat, sources: [source/seekersguidance-answers] }
+provenance:
+  layer: own-research
+  source: "seekersguidance.org answer page, answered by Sheikh Muhammad Carr; page date 16 June 2026; read 13 December 2026. Facts and the position in the own words of the museum; no answer text taken."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-seekersguidance-1
+status: { review: published, completeness: 1 }

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Peygamber [[person/muhammad|on iki yaşına geldiğinde, amcası]] Ebu Talib [[person/abu-talib|onunla birlikte tüccar olarak Levant'a seyahat etti ve Bosra'ya ulaştı]][[place/busra|. Rahip]], Beyr'de onlara gitti, [[person/bahira|çocuğu unvanı ve peygamberlik mührü ile tanıdı ve Yahudilerden korktuğu için amcasından onu geri göndermesini istedi. Onu bazı hizmetçileriyle birlikte Mekke'ye {cite:mubarakpuri-raheeq p.58}, {cite:mubarakpuri-raheeq p.59}, {cite:ibn-hisham-sira 1/180-183}, {cite:mukhtasar-sirat-al-rasul-al-najdi p.16} gönderdi]].
+Peygamber [[person/muhammad|on iki yaşına geldiğinde, amcası]] Ebu Talib onunla birlikte tüccar olarak Levant'a seyahat etti ve Bosra'ya ulaştı[[place/busra|. Rahip]], Beyr'de onlara gitti, çocuğu unvanı ve peygamberlik mührü ile tanıdı ve Yahudilerden korktuğu için amcasından onu geri göndermesini istedi. Onu bazı hizmetçileriyle birlikte Mekke'ye {cite:mubarakpuri-raheeq p.58}, {cite:mubarakpuri-raheeq p.59}, {cite:ibn-hisham-sira 1/180-183}, {cite:mukhtasar-sirat-al-rasul-al-najdi p.16} gönderdi.
 
 ## Bosra gezisi
 Yazar, Peygamber'in on iki yılı, bazılarına göre ise İbn al-Jawzi {cite:mubarakpuri-raheeq p.58} dediği gibi iki ay on gün olduğunu belirtir {cite:talqih-fuhum-ahl-al-athr p.7}. Kervan, Levan'a ve o dönemde Roma yönetimi altındaki Arap topraklarının başkenti olan Hauran bölgesine dahil edilen Bosra'ya ulaştı {cite:mubarakpuri-raheeq p.58}.

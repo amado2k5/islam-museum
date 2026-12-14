@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Kabileler dinden döndüğünde ve [[person/abu-bakr|Ebu Bekir]] bizzat Dhu al-Qissa'ya dinden dönenlerle savaşmak için göründüğünde, ona [[person/ali-ibn-abi-talib|kendini tehlikeye atmamasını ve Medine'ye dönmesini tavsiye etti {cite:sallabi-ali-vol1 p.124-125}]].
+Kabileler dinden döndüğünde ve [[person/abu-bakr|Ebu Bekir]] bizzat Dhu al-Qissa'ya dinden dönenlerle savaşmak için göründüğünde, ona kendini tehlikeye atmamasını ve Medine'ye dönmesini tavsiye etti {cite:sallabi-ali-vol1 p.124-125}.
 
 ## Tavsiyeler
 Kitap, İbn Ömer'den Ali'nin Ebu Bekir'e, Peygamber'in Uhud gününde söylediği sözleri aktarır: "Kendinle üzülme, Medine'ye dönelim; Allah aşkına, eğer senin için yas tutarsak, İslam asla düzene kavuşamaz," ve geri döndü {cite:sallabi-ali-vol1 p.125}.

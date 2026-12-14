@@ -6,10 +6,10 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-marash.md}
 ---
 ## Özet
-Al-Baladhuri, Manbij'de bulunan Ebu Ubeyde'nin [[person/khalid-ibn-al-walid|Halid bin el-Velid]]'i Mareş bölgesine [[place/marash|]] gönderdiğini anlatır. Kaleyi ele geçirip halkını kovup sonra yok etmiştir. {cite:futuh-buldan-maarif-1407 p.265}
+Al-Baladhuri, Manbij'de bulunan Ebu Ubeyde'nin [[person/khalid-ibn-al-walid|Halid bin el-Velid]]'i Mareş bölgesine gönderdiğini anlatır. Kaleyi ele geçirip halkını kovup sonra yok etmiştir. {cite:futuh-buldan-maarif-1407 p.265}
 
 ## Kentleşme ve Yıkım
-Muaviye, [[person/muawiya-ibn-abi-sufyan|Maraş şehrini kurdu ve oraya asker konuşlandırdı. Yezid bin Muaviye öldüğünde, Romalılar şehre baskın düzenleyip uzaklaştılar. 75 Hicri yılında, Müslümanlar ve Romalılar Maraş'ın derinliklerinde buluşup şiddetle savaştılar ve Romalıları yendi. {cite:futuh-buldan-maarif-1407 p.265}]]
+Muaviye, Maraş şehrini kurdu ve oraya asker konuşlandırdı. Yezid bin Muaviye öldüğünde, Romalılar şehre baskın düzenleyip uzaklaştılar. 75 Hicri yılında, Müslümanlar ve Romalılar Maraş'ın derinliklerinde buluşup şiddetle savaştılar ve Romalıları yendi. {cite:futuh-buldan-maarif-1407 p.265}
 
 Sonra el-Abbas ibn al-Walid ibn Abd al-Malik burayı inşa etti, tahkim etti ve cemaat camisi yaptı. Mervan ibn Muhammed döneminde, köy Romalılar tarafından kuşatıldı, ta ki halkı tahliye konusunda uzlaşana kadar, ardından yıktılar. {cite:futuh-buldan-maarif-1407 p.266}
 

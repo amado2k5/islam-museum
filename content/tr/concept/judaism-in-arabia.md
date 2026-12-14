@@ -19,7 +19,7 @@ Babil ve Asur fetihleri sırasında Yahudilerin Filistin'e göçü: Bu, üzerler
 İslam geldiğinde, ünlü Yahudi kabileleri Haybar, [[group/banu-nadir|Al-Nadir]], Al-Mustaliq, [[group/banu-qurayza|Qureyze]] ve [[group/banu-qaynuqa|Qaynuqa]] idi. Al-Samhudi, Wafa Al-Wafa'da Yahudi kabilelerinin sayısının yirmiden {cite:mubarakpuri-raheeq p.40} {cite:wafa-al-wafa p.116} üzerinde olduğunu belirtmiştir. Bkz. [[group/jewish-tribes-of-hijaz|Hicaz'daki Yahudi]] kabileleri.
 
 ## Yemen
-Yahudilik, [[person/tuban-asad-abu-karib|savaşçı olarak Yathrib'e giden Tibban As'ad Abu Karb aracılığıyla Yemen'e girdi; Sabah savaşçı olarak Yahudiliğe geçti ve Banu Qurayza'dan iki hahamı Yemen'e getirdi. Yahudilik orada yayılmaya ve büyümeye başladı, ardından oğlu]] Dhi Nuwas'tan [[person/dhu-nuwas|Necran Hristiyanları]] oldu [[event/massacre-of-najran|{cite:mubarakpuri-raheeq p.40}, {cite:tafhim-al-quran 6/297-298}, {cite:ibn-hisham-sira 1/20-36}]].
+Yahudilik, savaşçı olarak Yathrib'e giden Tibban As'ad Abu Karb aracılığıyla Yemen'e girdi; Sabah savaşçı olarak Yahudiliğe geçti ve Banu Qurayza'dan iki hahamı Yemen'e getirdi. Yahudilik orada yayılmaya ve büyümeye başladı, ardından oğlu Dhi Nuwas'tan [[person/dhu-nuwas|Necran Hristiyanları]] oldu {cite:mubarakpuri-raheeq p.40}, {cite:tafhim-al-quran 6/297-298}, {cite:ibn-hisham-sira 1/20-36}.
 
 ## Yazar Takdiri
 Yazar, İslam geldiğinde Yahudiliğin ikiyüzlülüğe ve kontrole dönüştüğüne, liderlerinin insanları kontrol ettiğine ve kişisel kaygılar için bile hesap vermeye zorladığına, ana endişelerinin ise zenginlik ve liderlik peşinde koştuğuna inanıyor {cite:mubarakpuri-raheeq p.42}.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Filistin'den Yahudi göçünden sonra Yathrib (Medine [[place/medina|]]), Haybar [[place/khaybar|ve]] Tayma [[place/tayma|'ya yerleşen Yahudi kabileleri]] burada köyler, yerleşimler ve kaleler kurdular {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}.
+Filistin'den Yahudi göçünden sonra Yathrib (Medine ), Haybar [[place/khaybar|ve]] Tayma [[place/tayma|'ya yerleşen Yahudi kabileleri]] burada köyler, yerleşimler ve kaleler kurdular {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}.
 
 ## İki göç
 Mühürlü nektar, yarımadadaki Yahudiler için iki rolden bahseder: MÖ 587'[[person/bukhtanasar|de Bakhtanesar]] Filistin'inin yıkımından sonra kuzey Hicaz'a göç ve 70 yılında birçok kabilenin Hicaz'a göç ettiği 70 yılında Filistin'in Roma işgali sonrası {cite:mubarakpuri-raheeq p.40} göç. [[concept/judaism-in-arabia|Arap Yarımadası'ndaki Yahudilikteki]] ayrıntılar.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-İbrahim suresinin 16 [[passage/quran-14|]]. ayeti, Mekke suresidir. {cite:tanzil-quran}
+İbrahim suresinin 16. ayeti, Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 52 ayetten 16. ayet. Metin Mushaf Tazil al-Mujaddad'dan korunmuş olup burada yeniden yazılmamıştır.

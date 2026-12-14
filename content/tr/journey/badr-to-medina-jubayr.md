@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-İbn Cubeyr [[person/ibn-jubayr-muhammad|'in]] Bedr [[place/badr|'den]] Medine [[place/medina|'ye yaptığı yolculuğundan, El-Safra ve]] El-Ruha'dan geçen bir [[place/al-rawha|pasaj. Metinde, Medine'ye Pazartesi günü, Muharrem'in üçüncü günü, beş yüz seksen {cite:rihla-ibn-jubayr-1907 pp.233–234} vardıkları belirtilir]].
+İbn Cubeyr [[person/ibn-jubayr-muhammad|'in]] Bedr [[place/badr|'den]] Medine [[place/medina|'ye yaptığı yolculuğundan, El-Safra ve]] El-Ruha'dan geçen bir pasaj. Metinde, Medine'ye Pazartesi günü, Muharrem'in üçüncü günü, beş yüz seksen {cite:rihla-ibn-jubayr-1907 pp.233–234} vardıkları belirtilir.
 
 ## Yol
 Bedr'den El-Safra'ya, oradan Lidde'ye, oradan Dhat Al-'Alam Kuyusu'na, diğer adıyla Al-Ruha'ya, oradan Ali, Tharban ve Al-Bayda vadilerine ve ardından Quba deniz fenerinin göründüğü Wadi Al-Aqiq'e gittiler. Bundan sonra öğle saatlerinde {cite:rihla-ibn-jubayr-1907 pp.233–234} Medine'ye girdiler.

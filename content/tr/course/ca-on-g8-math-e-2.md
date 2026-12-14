@@ -30,4 +30,4 @@ Bir meslektaşınız size 6.2831853071795865 sayının pi olduğunu söylüyor. 
 - [[invention/kashi-muqarnas-mensuration|Muqarnas standart karosunun alanını ölçmek]]: Kompozit tavan alanlarının nasıl birleştirileceği.
 
 ## Bunu dene
-Ölçüm [[concept/ilm-al-misaha|]], bir dairenin çevresinin kesin karosunu [[invention/al-kashi-pi-calculation|hesaplama ve]] muqarnas alanının standart karosunu ölçmek [[invention/kashi-muqarnas-mensuration|hakkında okuyun]]. Bir kural seçin, sınıfınızdaki bir şekle uygulayın ve sonucunuzu bildiğiniz bir formülle karşılaştırın.
+Ölçüm, bir dairenin çevresinin kesin karosunu [[invention/al-kashi-pi-calculation|hesaplama ve]] muqarnas alanının standart karosunu ölçmek [[invention/kashi-muqarnas-mensuration|hakkında okuyun]]. Bir kural seçin, sınıfınızdaki bir şekle uygulayın ve sonucunuzu bildiğiniz bir formülle karşılaştırın.

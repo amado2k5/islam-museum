@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-"Kifayat al-Muntaha fi Sharh Bidayat al-Mubtadi", [[person/burhan-al-din-al-marghinani|Al-Marghinani]] tarafından "[[work/bidayat-al-mubtadi|Bidayat al-Mubtadi"nin başında vaat edilen önemli]] yorumdur, bu yüzden başladı. Bitirmeye yaklaştığında biraz uzun konuşma buldu ve kitabın kendi hatırı için terk edilebileceğinden korktu, bu yüzden dikkatini "[[work/al-hidayah-marghinani|rehberliğe" çevirdi. {cite:hidaya-bakdash-v1 p.7} {cite:hidaya-bakdash-v1 p.31} {cite:hidaya-bakdash-v1 p.32}]]
+"Kifayat al-Muntaha fi Sharh Bidayat al-Mubtadi", [[person/burhan-al-din-al-marghinani|Al-Marghinani]] tarafından "[[work/bidayat-al-mubtadi|Bidayat al-Mubtadi"nin başında vaat edilen önemli]] yorumdur, bu yüzden başladı. Bitirmeye yaklaştığında biraz uzun konuşma buldu ve kitabın kendi hatırı için terk edilebileceğinden korktu, bu yüzden dikkatini "[[work/al-hidayah-marghinani|rehberliğe" çevirdi.]] {cite:hidaya-bakdash-v1 p.7} {cite:hidaya-bakdash-v1 p.31} {cite:hidaya-bakdash-v1 p.32}
 
 ## Kendisine rehberlik yönlendirmeleri
 

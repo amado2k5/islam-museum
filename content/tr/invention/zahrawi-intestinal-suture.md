@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Abu al-Qasim al-Zahravi, '[[person/al-zahrawi|Drainage'dan 'Surgery' adlı kitabında bağırsak dikişini tartışırken hayvanların bağırsaklarından çıkan iplikleri tanımlar; Leclerc'in Fransızca çevirisi önemli bir ifadeyi korur: Bu yaklaşım ve bitişiğindeki karınca mühürleme yöntemi hâlâ denenmektedir {cite:zahrawi-leclerc-chirurgie-1861 ch.87 p.211}. Azim Majid, cerrahi teknikleri arasında katı bağırsak ipliklerini kaydeder; konumuz dikiş konusuna yapılan bu özel katkıdır, tüm dikişin icadı ya da çağdaş bir tedavinin başarısının tanıklığı değil {cite:majeed-islam-medicine-2005 pp.1486–1487}]].
+Abu al-Qasim al-Zahravi, 'Drainage'dan 'Surgery' adlı kitabında bağırsak dikişini tartışırken hayvanların bağırsaklarından çıkan iplikleri tanımlar; Leclerc'in Fransızca çevirisi önemli bir ifadeyi korur: Bu yaklaşım ve bitişiğindeki karınca mühürleme yöntemi hâlâ denenmektedir {cite:zahrawi-leclerc-chirurgie-1861 ch.87 p.211}. Azim Majid, cerrahi teknikleri arasında katı bağırsak ipliklerini kaydeder; konumuz dikiş konusuna yapılan bu özel katkıdır, tüm dikişin icadı ya da çağdaş bir tedavinin başarısının tanıklığı değil {cite:majeed-islam-medicine-2005 pp.1486–1487}.
 
 ## Nedir
 

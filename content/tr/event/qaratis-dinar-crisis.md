@@ -15,7 +15,7 @@ Roma Kralı ona şöyle yazdı: Defterlerine bizim hoşlanmadığımız yazılar
 Halid [[person/khalid-ibn-yazid-ibn-muawiya|bin Yezid ibn Muaviye'ye]] gönderdi; o da ona Roma dinarlarını yasaklasını, ticareti yasaklamasını ve halk için madeni para basmasını tavsiye etti. Abd al-Malik serbest bırakıldığını ve dinarların basıldığını söyledi. {cite:futuh-buldan-maarif-1407}
 
 ## Awana'nın Romanı
-Awana ibn al-Hakam [[person/awana-ibn-al-hakam|]], Kıptilerin parşömenlerin üstünde İsa'yı anıp onu ilahi bir aday olarak atfettiğini, Basmala'nın yerine haç koyduklarını söylemiştir. Bu nedenle, Roma kralı Abd al-Malik'i değiştirme konusunda çok katı oldu. {cite:futuh-buldan-maarif-1407}
+Awana ibn al-Hakam, Kıptilerin parşömenlerin üstünde İsa'yı anıp onu ilahi bir aday olarak atfettiğini, Basmala'nın yerine haç koyduklarını söylemiştir. Bu nedenle, Roma kralı Abd al-Malik'i değiştirme konusunda çok katı oldu. {cite:futuh-buldan-maarif-1407}
 
 ## Al-Mada'ini'nin Romanı
 [[person/al-madaini|El-Medeyni]], Maslamah bin Muhharip'ten Halid'in dinarlarının yasaklanmasını ve onlarla işlem yapmalarını yasakladığını, ayrıca Romalıların topraklarına kağıtlarla girmemelerini tavsiye ettiğini anlatmıştır. Bu yüzden bir süre kalmadan onlara getirilmemiştir. {cite:futuh-buldan-maarif-1407}

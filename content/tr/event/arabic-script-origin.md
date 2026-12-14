@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 El-Baladhuri, El-Şerqi bin el-Qatemi'den Arap alfabesinin kökenine dair bir anlatım anlatır. Tayyi'den üç kişi, Maramer ibn Murrah, Aslam ibn Sidra ve Emir ibn Jadrah, Baka'da toplanarak yazıyı oluşturdular ve Arap hicivini Süryani hiciviyle karşılaştırdılar. {cite:futuh-buldan-maarif-1407}
 
 ## Hat aktarımı
-Anbar halkından bazıları tarafından eğitildi, ardından Anbar halkından [[place/al-hira|El-Hirah]]'dan eğitim aldı. Ayrıca, [[person/bishr-ibn-abd-al-malik-al-kindi|Dumat el-Cendal'ın hükümdarı Akidir'in kardeşi Bişr bin Abdülmalik tarafından da eğitildi; kendisi El-Hirah halkından bir Hristiyan idi. {cite:futuh-buldan-maarif-1407}]]
+Anbar halkından bazıları tarafından eğitildi, ardından Anbar halkından [[place/al-hira|El-Hirah]]'dan eğitim aldı. Ayrıca, Dumat el-Cendal'ın hükümdarı Akidir'in kardeşi Bişr bin Abdülmalik tarafından da eğitildi; kendisi El-Hirah halkından bir Hristiyan idi. {cite:futuh-buldan-maarif-1407}
 
 Sonra Bişr Mekke'ye geldi ve [[person/sufyan-ibn-umayya|Sufyan ibn Umayyah]] ile [[person/abu-qays-ibn-abd-manaf|Ebu Kays ibn Abd Manaf]]'tan hiciv, ardından hat sanatı öğrendi. Taif'te [[person/ghaylan-ibn-salama|Ghilan ibn Salamah al-Thaqafi]] tarafından eğitildi. Sonra Bişr Mudar topraklarına gitti, burada [[person/amr-ibn-zurara|Amr ibn Zurara]] ondan öğrendi ve 'Amr al-Katib olarak anıldı. Levant'taki insanlar da ondan öğrendi. {cite:futuh-buldan-maarif-1407}
 

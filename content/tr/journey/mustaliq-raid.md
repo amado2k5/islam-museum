@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Şaban 6 Hicri'deki Banu el-Mustaliq Savaşı'nın güzergahı: Peygamber, Medine'den ayrılarak [[place/qudayd|Kadid bölgesindeki El-Mureisi sularına]] gitmiş, ardından ayrılmasına izin verildikten sonra Medine'ye dönmüştür {cite:mubarakpuri-raheeq pp.325-331}.
 
 ## Yol
-Peygamber, Şaban'dan iki gece önce yola çıktı ve [[person/zayd-ibn-haritha|Zeyd bin Haritha'yı {cite:mubarakpuri-raheeq pp.325-326} Medine'nin başına]] atadı. El-Rahiq, Medine ile Muraisi arasındaki yerleşimlerden bahsetmedi, burada da hiçbirinden bahsetmedi.
+Peygamber, Şaban'dan iki gece önce yola çıktı ve [[person/zayd-ibn-haritha|Zeyd bin Haritha'yı]] {cite:mubarakpuri-raheeq pp.325-326} Medine'nin başına atadı. El-Rahiq, Medine ile Muraisi arasındaki yerleşimlerden bahsetmedi, burada da hiçbirinden bahsetmedi.
 
 Peygamber, seferin gerçekleştiği Kadid bölgesinde Banu Al-Mustaliq için su kaynağı olan Al-Murais'e ulaştı {cite:mubarakpuri-raheeq p.326}. Görevi bitirdikten sonra Peygamber, Al-Murais'te kaldı; burada Ömer'den bir kiralanan adam ile Juhaynah'dan bir kişi arasında su yüzünden [[person/abdullah-ibn-ubayy|bir tartışma çıktı. Abdullah ibn Ubeyy]], halkı kızdıran sözler söyledi, ardından Peygamber, seyahat etmediği bir saatte ayrılmasına izin verdi {cite:mubarakpuri-raheeq pp.327-330}.
 

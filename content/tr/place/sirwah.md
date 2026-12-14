@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mühürlü Nektar'ın tahminine göre, Sirwah, MÖ 650'den önceki yüzyıllarda [[polity/kingdom-of-saba|Saba'nın]] Mukarriblerinin başkentiydi ; kalıntıları [[place/marib|Ma'rib'in batı tarafına bir günlük yolculuk mesafesinde yer almaktadır]] ve Khuraybah {cite:mubarakpuri-raheeq p.23} {cite:tafhim-al-quran 4/195-198} olarak bilinmektedir.
+Mühürlü Nektar'ın tahminine göre, Sirwah, MÖ 650'den önceki yüzyıllarda [[polity/kingdom-of-saba|Saba'nın]] Mukarriblerinin başkentiydi; kalıntıları Ma'rib'in batı tarafına bir günlük yolculuk mesafesinde yer almaktadır ve Khuraybah {cite:mubarakpuri-raheeq p.23} {cite:tafhim-al-quran 4/195-198} olarak bilinmektedir.
 
 ## baraj
 Mukarribler döneminde, [[place/yemen|Yemen]] tarihinde büyük öneme sahip olan [[building/marib-dam|Marib Barajı olarak bilinen barajın inşasına başlandı]] {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24}. Daha sonra Saba kralları "Mukarrib" unvanını terk ederek Sirwah yerine Marib'i başkentleri yaptılar {cite:mubarakpuri-raheeq p.24}.

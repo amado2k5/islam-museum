@@ -2,11 +2,11 @@
 id: place/al-mirbad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/al-mirbad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/place/al-mirbad.md}
 ---
 ## Ringkasan
-Al-Murbad adalah Alun-Alun Basra [[place/basra|dan pasarnya di gerbang baratnya. Suleiman ibn Ali ibn Abdullah ibn al-Abbas, gubernur Basra di bawah Abu al-Abbas, berpaling kepadanya dan menetap di sana. {cite:futuh-buldan-maarif-1407}]]
+Al-Murbad adalah alun-alun [[place/basra|Basra]] dan pasarnya di gerbang baratnya. Sulayman ibn Ali ibn Abdullah ibn al-Abbas, gubernur Basra di bawah Abu al-Abbas, menoleh kepadanya dan menampungnya. {cite:futuh-buldan-maarif-1407}
 
 Menurut Ibn al-Jawzi, Abu Tahir al-Janabi al-Qarmati membakarnya pada tahun 311 H, hari ia memasuki Basra. {cite:muntazam-ibn-al-jawzi p.466}
 

@@ -11,9 +11,9 @@ Al-Baladhuri'nin anlatımı, Nahavand'ın 'Mah Dinar' olarak adlandırıldığı
 ## Aileler ve Uzlaşma
 Samak ibn Ubayd al-Absi, sekiz süvariyle Medine'den gelen bir adamı takip etti. Kendisine gelen herkesi öldürdü, ta ki adam yalnız bırakılana kadar. Silahını bıraktı ve Samak'ı esir aldı. Farsça sözlerinin bir çevirmeni ona bir biyografi verdi ve karada barış yapıp cizye ödemeyi teklif etti. Adı Dinar'dı. {cite:futuh-buldan-maarif-1407 p.429}
 
-Hudhayfah onunla [[person/hudhayfa-ibn-al-yaman|haraç ve cizye konusunda barıştı ve Nahavand halkı servetlerini, surlarını ve evlerini güvence altına aldı. Şehre 'Mah Dinar' adı verildi ve Dinar]] Samak'ı [[person/simak-ibn-ubayd-al-absi|ziyaret etmeye ve hediye etmeye devam etti. {cite:futuh-buldan-maarif-1407 p.429}]]
+Hudhayfah onunla haraç ve cizye konusunda barıştı ve Nahavand halkı servetlerini, surlarını ve evlerini güvence altına aldı. Şehre 'Mah Dinar' adı verildi ve Dinar Samak'ı [[person/simak-ibn-ubayd-al-absi|ziyaret etmeye ve hediye etmeye devam etti.]] {cite:futuh-buldan-maarif-1407 p.429}
 
 ## Basra nedir ve Kufa nedir?
 Nahavand, Kufe halkının fetihlerinden biriydi ve El-Dinawar da Basra halkının fetihleri arasındaydı. Kufa'daki Müslüman sayısı arttığında, onlara El-Dinawar verildi ve Basra halkının yerine Nahavand'lar getirildi; böylece Nahavand 'Mah al-Basra' ve el-Dinur 'Mah al-Kufa' olarak adlandırıldı. Bu, rivayete göre Muaviye halifeliği dönemindeydi. {cite:futuh-buldan-maarif-1407 p.429}
 
-Dinar [[person/dinar|]], Nahavand [[place/nihawand|, Kharaj]] [[concept/kharaj|ve]] cizya [[concept/jizya|hakkında bağımsız sayfalar]].
+Dinar, Nahavand [[place/nihawand|, Kharaj]] [[concept/kharaj|ve]] cizya [[concept/jizya|hakkında bağımsız sayfalar]].

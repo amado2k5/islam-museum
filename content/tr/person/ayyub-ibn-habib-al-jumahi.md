@@ -2,18 +2,18 @@
 id: person/ayyub-ibn-habib-al-jumahi
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/ayyub-ibn-habib-al-jumahi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/ayyub-ibn-habib-al-jumahi.md}
 ---
 ## Özet
-[[place/medina|Medine'nin]] güvenilir ehli ve [[person/malik-ibn-anas|Malik'in]] hocalarından biri olan Eyyub ibn Habib el-Cumahi el-Kureşi'nin, Malik'in Muvatta'sında sadece bir hadisi vardır. {cite:tamhid-furqan-2017-v1 p. 667}
+Eyyub bin Habib el-Cumahi el-Kuraşi, [[place/medina|Medine]] halkının güvenilir figürlerinden biri ve [[person/malik-ibn-anas|Malik]]'ın öğretmenlerinden biriydi. Muwatta'sında sadece bir hadis vardır. {cite:tamhid-furqan-2017-v1 p. 667}
 
-## oran
-[[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas'ın]] azatlı kölesine atfeder ve onun Beni Cuma kabilesinden Ayyub ibn Habib al-Jumahi al-Qurashi olduğunu söylerler. {cite:tamhid-furqan-2017-v1 p. 667} Mus'ab al-Zubayri onun soyunu şöyle takip etmiştir: Ayyub ibn Habib ibn Ayyub ibn 'Alqamah ibn Rabi'ah ibn al-A'war ve al-A'war'ın adı Khalaf ibn 'Amr ibn Wahib ibn Hudhafah ibn Jumah'tır ve onun Qudayd'da öldürüldüğünü belirtmiştir. {cite:tamhid-furqan-2017-v1 p. 667}
+## Yüzde
+Malik ve diğerleri onu [[person/saad-ibn-abi-waqqas|Sa'd bin Abi Wakkas'ın özgür bırakılmış adamı Ebi Vakkas'a]] ve Banu Cuma kökenli Eyyüb ibn Habib el-Cumahi el-Kuraşi olduğunu söylerler. {cite:tamhid-furqan-2017-v1 p. 667} Mus'ab al-Zubeyri soyunu izlemiştir: Ayyub ibn Habib ibn Eyyüb ibn Elqama ibn Rabi'ah ibn el-A'var, tek gözlü adı Halaf ibn Amr ibn Wahib ibn Hudhafah ibn Jumah'tır ve Kadid'de öldürüldüğü belirtilir. {cite:tamhid-furqan-2017-v1 p. 667}
 
-## Durumu ve ölümü
-[[person/ibn-abd-al-barr|İbn Abdülberr, onun Medine'nin güvenilir insanlarından biri olduğunu ve Hicri 131 yılında vefat ettiğini]] söylemiştir. {cite:tamhid-furqan-2017-v1 p. 667} Buhari ise Malik, Fulayh ve Abbad ibn İshak'ın ondan rivayet ettiğini söylemiştir. {cite:tamhid-furqan-2017-v1 p. 667}
+## Durumu ve Ölümü
+[[person/ibn-abd-al-barr|İbn Abd al-Barr]], Medine'nin güvenilir halkı arasında olduğunu ve yüz otuz birinci yılda öldüğünü söyler. {cite:tamhid-furqan-2017-v1 p. 667} El-Buhari şöyle dedi: Malik, Falih ve Abbad bin İshaq ondan rivayet etti. {cite:tamhid-furqan-2017-v1 p. 667}
 
-## Al-Muwatta'daki hadisi
-Muvatta'da Ebu el-Muthanna el-Cuhani'den rivayet edilen hadisinde şöyle anlatılır: [[person/marwan-ibn-al-hakam|Mervan bin el-Hakam ile birlikteyken]] [[person/abu-said-al-khudri|Ebu Said el-Hudri]] içeri girdi ve Mervan ona Peygamber'in bir içeceğe üflemeyi yasakladığını duyup duymadığını sordu. O da evet dedi ve bir adamın "Susuzluğu tek nefesle gidermek yetmez" dediğini aktardı. Bunun üzerine Peygamber ona bardağı ağzından uzaklaştırıp nefes vermesini ve içinde gördüğü kiri dökmesini emretti. {cite:tamhid-furqan-2017-v1 p. 667}
+## El-Muwatta'daki hadisi
+Musnad hadisi El-Muvatta'da Ebu el-Muthanna el-Cunani'den: [[person/marwan-ibn-al-hakam|Mervan bin el-Hakam]] ile birlikteydi ve Ebu Said el-Khudri [[person/abu-said-al-khudri|girdi]]. Mervan ona Peygamber'in içkiye üflemeyi yasakladığını duyup duymadığını sordu, o da evet dedi. Bir adamın bunun tek bir ruhtan riwayet edilmediğini söylediğini, bu yüzden kadehi ağzından çıkarmasını, sonra nefes almasını ve içindeki pisliği tükürmesini emrettiğini belirtti. {cite:tamhid-furqan-2017-v1 p. 667}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Hicra'dan sekizinci yıl [[event/conquest-of-mecca|sonra Mekke'nin fethedilmesinden]] sonra, Peygamber [[person/muhammad|Halid bin el-Velid, onları İslam'a davet etmek]] [[person/khalid-ibn-al-walid|için Banu Yahudime'ye gönderdi. Onlar 'Kucaklaştık' demeyi kabul etmediler, bunun yerine 'Sabırsızdık.' dediler. Halid bazılarını öldürmeye başladı, bu yüzden Peygamber]] Ali'[[person/ali-ibn-abi-talib|yi onların işlerini araştırması ve Halid'in hatasından kaçınması için gönderdi {cite:sallabi-ali-vol1 p.108-109}]].
+Hicra'dan sekizinci yıl [[event/conquest-of-mecca|sonra Mekke'nin fethedilmesinden]] sonra, Peygamber [[person/muhammad|Halid bin el-Velid, onları İslam'a davet etmek]] için Banu Yahudime'ye gönderdi. Onlar 'Kucaklaştık' demeyi kabul etmediler, bunun yerine 'Sabırsızdık.' dediler. Halid bazılarını öldürmeye başladı, bu yüzden Peygamber Ali'yi onların işlerini araştırması ve Halid'in hatasından kaçınması için gönderdi {cite:sallabi-ali-vol1 p.108-109}.
 
 ## Hata
 Kitap, Banu Yehudime halkının İslam'ı doğru telaffuz etmediğini, bu yüzden 'Gençlerimiz' dediklerini belirtir. Halid bu cevabın İslam anlamına geldiğini bilmiyordu, bu yüzden bazılarını öldürdü. Kitap, Peygamber'in Halid'in sahabelerinin önünde yaptıklarını reddettiğini belirtir {cite:sallabi-ali-vol1 p.108-109}.

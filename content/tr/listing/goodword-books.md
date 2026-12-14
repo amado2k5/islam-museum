@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 # Godward Kitapları
 
 ## Özet
-Godward, Delhi'de [[place/delhi|İslami ve etik değerler üzerine resimli çocuk kitapları yayımlayan ve yetişkinler için tarih, din, felsefe, vaaz ve Arapça öğrenme alanlarında yayın]] yapan bir Hint yayınevidir. {cite:goodword-books-about}
+Godward, Delhi'de İslami ve etik değerler üzerine resimli çocuk kitapları yayımlayan ve yetişkinler için tarih, din, felsefe, vaaz ve Arapça öğrenme alanlarında yayın yapan bir Hint yayınevidir. {cite:goodword-books-about}
 
 ## Kuruluş
 Her şey, 1976'da Delhi'de alim Wahiduddin Khan tarafından kurulan İslami Merkez ile başladı, ardından oğlu Thaniya Al-Saneen Khan, 1996'da çocuklar için kaliteli kitap ihtiyacını karşılamak amacıyla Dar Godward'ı kurdu. {cite:goodword-books-about}

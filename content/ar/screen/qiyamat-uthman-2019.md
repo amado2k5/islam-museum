@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ---
 
 ## موجز
-"عثمان المؤسس" هو مسلسل درامي تاريخي صدر عام 2019، من إنتاج تركيا وإخراجه [[person/metin-gunay|بقلم متين جوناي]]. أبرز الممثلين هنا [[person/nurettin-sonmez|من بينهم نور الدين سونميز]], [[person/ragip-savas|راغب سافاش]], [[person/burak-ozcivit|بوراك أوزجويتشوت]]، سورخان هونيل [[person/saruhan-hunel|، و]] يوردير أوكور. [[person/yurdaer-okur|]] سلسلة تركية مرتبطة بأرطغرل بعد عثمان الأول وتأسيس الدولة العثمانية؛ وهي واحدة من أكثر المسلسلات التاريخية التركية مشاهدة في العالم. {cite:wikidata} {cite:imdb}
+"عثمان المؤسس" هو مسلسل درامي تاريخي صدر عام 2019، من إنتاج تركيا وإخراجه [[person/metin-gunay|بقلم متين جوناي]]. أبرز الممثلين هنا [[person/nurettin-sonmez|من بينهم نور الدين سونميز]], [[person/ragip-savas|راغب سافاش]], [[person/burak-ozcivit|بوراك أوزجويتشوت]]، سورخان هونيل [[person/saruhan-hunel|، و]] يوردير أوكور. سلسلة تركية مرتبطة بأرطغرل بعد عثمان الأول وتأسيس الدولة العثمانية؛ وهي واحدة من أكثر المسلسلات التاريخية التركية مشاهدة في العالم. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
 يناقش هذا العمل [[person/uthman-i-uthmani|عثمان بن أرطغرل]], [[place/anatolia|الأناضول]]، و [[polity/ottoman-empire|الإمبراطورية العثمانية]].

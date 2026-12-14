@@ -2,15 +2,15 @@
 id: work/abu-kamil-taraif
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/abu-kamil-taraif.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/work/abu-kamil-taraif.md}
 ---
 ## Buku dan Pertanyaannya
 
-Genghis Aydın menggambarkan "Anekdot Aritmetika" [[person/abu-kamil-shuja-ibn-aslam|Abu Kamil]] sebagai salah satu bukti Arab tertua yang masih ada tentang subjeknya dan menunjukkan bahwa hal itu tidak tercatat dalam katalog. Kami tidak menjadikan deskripsi terbatas ini sebagai prioritas bagi semua masalah numerik di dunia. Mactotter menempatkan karya ini pada aritmetika tak pasti dan mengutip Cissiano sebagai argumen tentang posisi dan metode penulisnya yang tidak ditemukan dalam buku aritmetika yang dikenal {cite:tdv-abu-kamil work2} {cite:abu-kamil-mactutor rare-things}.
+Genghis Aydın menggambarkan [[person/abu-kamil-shuja-ibn-aslam|'Anekdot Aritmatika' karya Abu Kamil]] sebagai salah satu bukti Arab tertua yang masih ada tentang subjeknya, dan menunjukkan bahwa hal itu tidak tercatat dalam katalog. Kami tidak menjadikan deskripsi terbatas ini sebagai primitif untuk semua masalah numerik di dunia. Mactotter menempatkan karya ini pada aritmetika tak pasti dan mengutip argumen dari Ciciano tentang posisi dan metode penulisnya yang tidak ditemukan dalam buku aritmetika terkenal {cite:tdv-abu-kamil work2} {cite:abu-kamil-mactutor rare-things}.
 
-Menyelidiki beberapa jawaban benar [[invention/abu-kamil-integer-enumeration|daripada mengandalkan contoh yang valid muncul. Aydin membedakan minat Diophantis pada solusi relativistik dan tujuan bilangan bulat di sini; perbandingan tidak menghilangkan keragaman matematika kuno atau mengubah setiap hasil Diophantine menjadi salinan dari masalah-masalah ini {cite:tdv-abu-kamil work2}]].
+[[invention/abu-kamil-integer-enumeration|mengusulkan beberapa jawaban benar]] daripada hanya mengandalkan contoh yang benar. Eden membedakan minat Diophantis pada solusi relativistik dan tujuan bilangan bulat di sini; perbandingan tidak menghilangkan keragaman matematika kuno atau mengubah setiap hasil Diophantine menjadi salinan dari soal-soal ini {cite:tdv-abu-kamil work2}.
 
 ## Bentuk penerbitan
 
@@ -22,7 +22,7 @@ Istilah ini menggambarkan nama-nama verbal untuk hal yang tidak diketahui sepert
 
 Aydin mencatat preseden India dengan Aryabhata dan isu serupa, tetapi membedakan antara mengetahui masalah dan mengetahui metodenya. Ia menyatakan pendapat umum tentang independensi solusi, dan komentar yang dikaitkan dengan komentator anonim; kami menyajikan ketidaksepakatan sebagai atribut dan tidak memutuskan bahwa kesamaan membuktikan transmisi atau perbedaan penyajian menghilangkan hubungan apa pun {cite:tdv-abu-kamil work2}.
 
-Kami tidak mencampuradukkan buku ini [[work/abu-kamil-al-jabr|dengan buku aljabar]] atau buku survei. Aiden juga merinci "Buku Burung" yang disebutkan dalam indeks dengan isi yang tidak diketahui. Kehadiran burung dalam sebuah model tidak cukup untuk menggabungkan kedua judul, meskipun catatan atau ringkasan terbaru menggunakan judul yang berbeda {cite:tdv-abu-kamil work1-work2-and-conclusion}.
+Kami tidak menyamakan buku [[work/abu-kamil-al-jabr|ini dengan buku aljabar]] atau buku survei. Aydin juga merinci "Buku Burung" yang disebutkan dalam indeks dengan isi yang tidak diketahui. Kehadiran burung dalam sebuah model tidak cukup untuk menggabungkan kedua judul, meskipun catatan atau ringkasan terbaru menggunakan judul yang berbeda {cite:tdv-abu-kamil work1-work2-and-conclusion}.
 
 ## Referensi dan Terjemahan
 

@@ -24,7 +24,7 @@ Kendisi ve çocukları için dua etmemek [[concept/al-dua-ala-al-nafs-wal-awlad|
 
 ## Dördüncü Bölüm: Yoldaşlara Hakaret Etmek
 
-Sahabelere hakaret [[concept/sabb-al-sahaba|etmek çok ciddi bir dert olarak kabul edilir ve onların erdemleriyle ilgili hadislerle, Ebu Bekir, Osman, Ali ve Sa'd'ın erdemlerinden bahsedilir ve onları eleştirenlere verdiği hükmler ona atfedilir. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:06:30}]]
+Sahabelere hakaret etmek çok ciddi bir dert olarak kabul edilir ve onların erdemleriyle ilgili hadislerle, Ebu Bekir, Osman, Ali ve Sa'd'ın erdemlerinden bahsedilir ve onları eleştirenlere verdiği hükmler ona atfedilir. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:06:30}
 
 ## Beşinci Bölüm: Müslümanların Cover'ı
 

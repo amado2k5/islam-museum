@@ -2,12 +2,12 @@
 id: event/umar-marries-umm-kulthum-bint-ali
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/umar-marries-umm-kulthum-bint-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/event/umar-marries-umm-kulthum-bint-ali.md}
 ---
 
 ## Özet
-[[person/umar-ibn-al-khattab|Ömer]] [[person/umm-kulthum-bint-ali|]] Fatimah [[person/ali-ibn-abi-talib|'tan Um Kultum]] bint [[person/fatima|Ali'ye evlenme teklif]] etti ve Ali: "Yaptım." dedi. Ömer mutlu bir şekilde Muhacirün'e döndü ve "Beni rahat bırak" dedi {cite:sallabi-ali-vol1 p.150}.
+[[person/umar-ibn-al-khattab|Ömer]] [[person/umm-kulthum-bint-ali|Um Kultum]] bint [[person/ali-ibn-abi-talib|Ali]] [[person/fatima|Fatimah]]'ye evlenme teklif etti. Ali şöyle dedi: "Evet, yaptım." Ömer ise neşeyle göçmenlere döndü: "Beni kurtarın" {cite:sallabi-ali-vol1 p.150}.
 
 ## Omar'ın bahsettiği gibi sebep
 Ömer, onunla evlenme sebebinin, Peygamber'den Kıyamet Günü'nde nedenlerin ve soyların ayrılması hakkında duyduğu şey olduğunu, kendi nedeni ve soyundan başka bir şey olduğunu belirtmiştir; buradaki metin basılı versiyonda karışıktır, bu yüzden kelimesi kelimesine aktarılmamıştır {cite:sallabi-ali-vol1 p.150}.

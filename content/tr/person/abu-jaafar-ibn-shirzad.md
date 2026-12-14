@@ -15,7 +15,7 @@ Tuzun onu Wasit'ten Bağdat'a gönderdi; burada hüküm sürdü, emretti ve yasa
 ## Tuzon'un ölümünden sonra
 Tuzun, el-Mustakfi döneminde öldü, bu yüzden İbn Şirzad krallığı arzuladı ve orduları kendisi için ittifak kurdu. Halifeyi tahttan indirdi, ardından İbn Buyah Bağdat'a girdi ve ortadan kayboldu. {cite:tarikh-khulafa-minhaj-1434 p. 610-613}
 
-İbn el-Athir'e göre, Bağdat [[person/muizz-al-dawla|Mu'izz al-Dawla'nın işleriyle rahatsız olduğunda el-Mustakfi ile birlikte]] saklandı ve emirliği üç ay yirmi gün sürdü. Sonra Mu'izz al-Dawla onu vergi toplamak ve gelir toplamakla görevlendirdi. {cite:kamil-ibn-al-athir p. 336}
+İbn el-Athir'e göre, Bağdat Mu'izz al-Dawla'nın işleriyle rahatsız olduğunda el-Mustakfi ile birlikte saklandı ve emirliği üç ay yirmi gün sürdü. Sonra Mu'izz al-Dawla onu vergi toplamak ve gelir toplamakla görevlendirdi. {cite:kamil-ibn-al-athir p. 336}
 
 ## Kaynağa ihtiyaç duyulan
 Tam adı ve ölüm tarihi ek kaynaklar gerektirir.

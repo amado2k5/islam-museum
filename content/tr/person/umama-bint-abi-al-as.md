@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/umama-bint-abi-al-as|Umamah]] bint Ebi el-As ibn el-Rabi' el-Abşamiye, annesi [[person/zaynab-bint-muhammad|ise Allah'ın Elçisi]] Zeyneb bint {cite:ibn-hajar-isaba p.1816} idi. El-Zubeyr 'El-Nasab'da şöyle demiştir: Zeyneb Ebu el-As emrindeydi ve ona Umeme ve Ali'yi {cite:ibn-hajar-isaba p.1816} doğurdu. [[person/muhammad|]]
+[[person/umama-bint-abi-al-as|Umamah]] bint Ebi el-As ibn el-Rabi' el-Abşamiye, annesi [[person/zaynab-bint-muhammad|ise Allah'ın Elçisi]] Zeyneb bint {cite:ibn-hajar-isaba p.1816} idi. El-Zubeyr 'El-Nasab'da şöyle demiştir: Zeyneb Ebu el-As emrindeydi ve ona Umeme ve Ali'yi {cite:ibn-hajar-isaba p.1816} doğurdu. 
 
 ## Peygamber onu dua ederken taşıdı
 Ebu Katadah'ın hadisindeki iki sahih'te, Peygamber'in Umeme bint Zeyneb'i omzunda taşıdığı doğrudur; secde ettiğinde onu yere bırakırdı, ayağa kalktığında ise taşırdı {cite:ibn-hajar-isaba p.1816}. Ebu Katadah'tan İbn Sadet rivayetinde: "Biz Allah'ın Resulü'nün kapısındayken, Umamah bint Ebi el-Ebi ibn el-Rabi ve annesi Zeyneb bint'i kız çocuğuyken taşıyarak dışarı çıktı ve o da omzundayken dua etti" {cite:ibn-hajar-isaba p.1816}.

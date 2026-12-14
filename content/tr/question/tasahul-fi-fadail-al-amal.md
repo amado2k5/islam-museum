@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-El-Hatib el-Bağdadi [[person/al-khatib-al-baghdadi-ahmad|, El-Kifaye'de]] "Hüküm Hadislerinde Katılık ve Eylemin Erdemlerinde Kolaylık" başlıklı bir bölüm adar. {cite:kifaya-khatib-hyderabad-1357 p. 133} Başlar, erken nesillerden birkaçından beri helal ve yasakla ilgili hadislerin ancak suçlamadan uzak ve şüpheden uzak birine atfedilmesinin caiz olduğunu rivayet ettiğini belirtir. Cesaret verici hadisler, öğütler ve benzeri şeyler ise diğer şeyhlerden kaydedilebilir. {cite:kifaya-khatib-hyderabad-1357 p. 133} [[work/al-kifaya-fi-ilm-al-riwaya|]]
+El-Hatib el-Bağdadi [[person/al-khatib-al-baghdadi-ahmad|, El-Kifaye'de]] "Hüküm Hadislerinde Katılık ve Eylemin Erdemlerinde Kolaylık" başlıklı bir bölüm adar. {cite:kifaya-khatib-hyderabad-1357 p. 133} Başlar, erken nesillerden birkaçından beri helal ve yasakla ilgili hadislerin ancak suçlamadan uzak ve şüpheden uzak birine atfedilmesinin caiz olduğunu rivayet ettiğini belirtir. Cesaret verici hadisler, öğütler ve benzeri şeyler ise diğer şeyhlerden kaydedilebilir. {cite:kifaya-khatib-hyderabad-1357 p. 133} 
 
 ## Bab'daki Seleflerin sözleri
 - **[[person/sufyan-al-thawri|Sufyan Al-Thawri]]**: Bu bilgiyi, hem büyür hem azalan bilgiyle tanınan liderlerden başka, yasal ve yasadışı konularda kullanmayın; bundan başka hiçbir alimde zarar yoktur. {cite:kifaya-khatib-hyderabad-1357 p. 134}

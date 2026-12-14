@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/credibility-of-ibn-battuta.md}
 ---
 ## Özet
-Fez'e döndükten sonra, İbn Battuta [[person/ibn-battuta-muhammad|]], ülkenin kralları ve mucizeleri hakkında, çoğu Hindistan hükümdarının durumu hakkında haberler anlattı ve bu bazı dinleyicilerini şaşırttı. Bu soru, yolculuk ve baskısından üç sesi bir araya getirir: İbn Battuta'nın kendi sesi, yazarı [[person/ibn-juzayy-muhammad|İbn Juzayy]] ve Kahire baskısı editörü tarafından aktarılan İbn Haldun [[person/ibn-khaldun|'un]] sesi. {cite:rihla-ibn-battuta-khayriyya-1904 p.313}
+Fez'e döndükten sonra, İbn Battuta, ülkenin kralları ve mucizeleri hakkında, çoğu Hindistan hükümdarının durumu hakkında haberler anlattı ve bu bazı dinleyicilerini şaşırttı. Bu soru, yolculuk ve baskısından üç sesi bir araya getirir: İbn Battuta'nın kendi sesi, yazarı [[person/ibn-juzayy-muhammad|İbn Juzayy]] ve Kahire baskısı editörü tarafından aktarılan İbn Haldun [[person/ibn-khaldun|'un]] sesi. {cite:rihla-ibn-battuta-khayriyya-1904 p.313}
 
 :::perspectives
 **İbn Battuta (Maliki, yolcu):** Sultan [[person/muhammad-ibn-tughluq|Muhammed Şah hakkındaki haberlerin çoğunun]] ülkesinde yaşadığı dönemde gördüklerinden olduğunu ve Allah, melekleri ve elçileri aracılığıyla olağanüstü cömertliğinin doğru olduğunu, ancak bazılarının birçok kişinin anlayamayacağı kadar doğru olduğunu ve çoğunun Levant'taki Tawatir'de yerleştiğine inandığını söyler. {cite:rihla-ibn-battuta-khayriyya-1904 p.354} {cite:rihla-ibn-battuta-khayriyya-1904 p.355}

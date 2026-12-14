@@ -27,4 +27,4 @@ Las biografías mencionan ochenta y cinco libros o artículos, la mayoría perdi
 La bibliografía de Anbouba enumera testigos de al-Bahir y una edición moderna, con una discrepancia interna entre 1972 y 1971; ni esos manuscritos ni esa edición fueron inspeccionados aquí {cite:samawal-dsb bibliography}. El razonamiento recursivo temprano descrito por MacTutor no es el principio moderno de inducción en forma rigurosa {cite:samawal-mactutor Biography}. La fuente existente en Sezgin y la atribución original del registro Devin permanecen preservadas; esta adición no valida de forma independiente las páginas no leídas.
 
 ## Referencias
-[[source/samawal-mactutor|Biografía de MacTutor]] y entrada [[source/samawal-dsb|, biografía, álgebra y bibliografía de Adel Anbouba {cite:samawal-mactutor Biography} {cite:samawal-dsb biography} {cite:samawal-dsb algebra} {cite:samawal-dsb bibliography}]].
+[[source/samawal-mactutor|Biografía de MacTutor]] y entrada [[source/samawal-dsb|, biografía, álgebra y bibliografía de Adel Anbouba]] {cite:samawal-mactutor Biography} {cite:samawal-dsb biography} {cite:samawal-dsb algebra} {cite:samawal-dsb bibliography}.

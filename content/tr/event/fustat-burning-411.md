@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/fustat-burning-411.md}
 ---
 ## Özet
-Shawwal 411 H.'de, [[person/al-hakim-bi-amr-allah|Al-Hakim bi-Amr Allah'ın saltanatının en şiddetli anlarından biri Mısır'da yaşandı: kırıntılar]] Mısır demiryollarına yayıldı ve ülkedeki köleleri üç gün uzatmasını istedi. Hükümdar bunları görüp öneminden korktuğunda komutanlarına ve [[place/al-fustat|falcılarına Mısır'ı yakmalarını]], yağmalamalarını ve halkını öldürmelerini emretti. Çatışma üç gün sürdü, ardından kendisi gemiye binip askerleri püskürttü. {cite:muntazam-ibn-al-jawzi j.7 p.301-303}
+Shawwal 411 H.'de, Al-Hakim bi-Amr Allah'ın saltanatının en şiddetli anlarından biri Mısır'da yaşandı: kırıntılar Mısır demiryollarına yayıldı ve ülkedeki köleleri üç gün uzatmasını istedi. Hükümdar bunları görüp öneminden korktuğunda komutanlarına ve [[place/al-fustat|falcılarına Mısır'ı yakmalarını]], yağmalamalarını ve halkını öldürmelerini emretti. Çatışma üç gün sürdü, ardından kendisi gemiye binip askerleri püskürttü. {cite:muntazam-ibn-al-jawzi j.7 p.301-303}
 
 ## Kırpıntılar ve Halılar
 İbn el-Cavazi, kölelerin kırıntıların üzerine yazılar yazıp demiryollarına attıklarını ve devletin Mısır'da genişlemesini istediklerini anlatır. İnsanlar köleleri o kadar uyardı ki, istedikleri gerçekleşirse, geriye sadece aşağılanma kalan güçlü ya da aşağılanan kişi kalmazdı. {cite:muntazam-ibn-al-jawzi j.7 p.301}

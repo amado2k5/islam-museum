@@ -27,4 +27,4 @@ Ansiklopedi, yasağın orijinal yasağının insanları kısıtlamasından kayna
 - [[concept/sabil|Al-Sabeel]]: Bir binanın her gün insanları sulamak için nasıl durduğunu.
 
 ## Bunu dene
-İslam'da Tarım [[concept/agriculture-in-islam|]], Yol [[concept/sabil|ve]] Korunan [[concept/hima-protected-pasture|Mera adlı kitabı okuyun]]. Her biri için karşıladığı ihtiyacı ve düzenlediği kuralı veya kurumu yazın, ardından kayıtta herhangi bir itiraza yanıt olarak hangi kuralları gösterdiğini ve hangilerini göstermediğini belirtin.
+İslam'da Tarım, Yol [[concept/sabil|ve]] Korunan [[concept/hima-protected-pasture|Mera adlı kitabı okuyun]]. Her biri için karşıladığı ihtiyacı ve düzenlediği kuralı veya kurumu yazın, ardından kayıtta herhangi bir itiraza yanıt olarak hangi kuralları gösterdiğini ve hangilerini göstermediğini belirtin.

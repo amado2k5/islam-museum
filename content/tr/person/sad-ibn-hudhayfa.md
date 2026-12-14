@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Sa'd ibn [[person/hudhayfa-ibn-al-yaman|Hudhayfah ibn al-Yaman]]. 36 Hicri yılında kardeşi [[person/safwan-ibn-hudhayfa|Safvan]] ile birlikte Siffin'de şehit edildi. {cite:muruj-al-dhahab p.675}
 
 ## Haberler
-El-Mes'udi, babalarının halka verdiği vaazdan ve Ali'ye bağlılığından yedi gün sonra [[person/ali-ibn-abi-talib|]] öldüğünü ve bazılarına göre kırk gün olduğunu belirtir. {cite:muruj-al-dhahab p.675}
+El-Mes'udi, babalarının halka verdiği vaazdan ve Ali'ye bağlılığından yedi gün sonra öldüğünü ve bazılarına göre kırk gün olduğunu belirtir. {cite:muruj-al-dhahab p.675}
 
 ## Araştırmacılar İçin Notlar
 - Haberler 'Muruj al-Dhahab'dan bir yerden. Ek bir kaynağa ihtiyaç var.

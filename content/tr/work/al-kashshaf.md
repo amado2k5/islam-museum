@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/al-kashshaf.md}
 ---
 ## Özet
-"El-Kaşşaf 'an Haqa'iq al-Tanzil", [[person/al-zamakhshari|İbn al-Imad'ın "Şadharat al-Dhahab"da yazdığı bir tafsir, ondan önce kimsenin yazmadığı bir tafsirdir. {cite:shadharat-dhahab p. 599-600}]]
+"El-Kaşşaf 'an Haqa'iq al-Tanzil", İbn al-Imad'ın "Şadharat al-Dhahab"da yazdığı bir tafsir, ondan önce kimsenin yazmadığı bir tafsirdir. {cite:shadharat-dhahab p. 599-600}
 
 ## Kitabın Vaazı
 İbn al-Imad, yazarın vaazı bestesinin başında "Kur'an'ı yaratan Allah'a hamd olsun" diyerek açtığını bildirir. Kendisine insanların bu haliyle onu terk edeceği söylendiğinde, 'Kur'an'ı yapan' olarak değiştirdi ve onlar için 'Ja'al' yaratılış anlamına gelir. İbn al-Imad, birçok kopyada 'Kur'an'ı indiren Allah'a hamd olsun' gördüğünü ve bunun yazarın islahatı değil, insanların islahatı olduğunu söyler. {cite:shadharat-dhahab p. 599-600}

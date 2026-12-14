@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yunus Suresi'nin 57 [[passage/quran-10|]]. ayeti, ki bu Mekke suresidir. {cite:tanzil-quran}
+Yunus Suresi'nin 57. ayeti, ki bu Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 109 ayetten 57. ayet. Metin Mushaf Tazil al-Mujjad'dan korunmuş olup burada yeniden yazılmamıştır.

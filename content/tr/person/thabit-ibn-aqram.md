@@ -2,12 +2,12 @@
 id: person/thabit-ibn-aqram
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/thabit-ibn-aqram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/thabit-ibn-aqram.md}
 ---
 
 ## Özet
-[[person/thabit-ibn-aqram|Tha 'laba ibn 'Adi ibn al-Ajlan'ın oğlu Tebit bin Aqram el-Ensari, Badr'a tanıklık etmiş ve İbn Rawaha'dan {cite:marifat-sahaba-abu-nuaym ص509} sonra Mu'tah'ta bayrak taşıyıcısı olmuştur]].
+[[person/thabit-ibn-aqram|Thabit ibn Aqram]] el-Ansari, Telabah ibn 'Adi ibn el-Eclan'ın oğludur; Bedr'e tanıklık etmiş ve İbn Rawaha'dan {cite:marifat-sahaba-abu-nuaym ص509} sonra Mu'tah gününde sancak taşıyıcıydı.
 
 ## Badr
 İbn Lahi'ah, Urve'den Ebu el-Esvad'dan Ensar'dan Badr'a tanık olanların isimlendirilmesiyle ilgili olarak "Tebit ibn Aqram ibn Telabah ibn Adi ibn el-Ajlan" diye anmıştır; Musa ibn Uqbah ise Banu el-Aclan'dan Bedr'e tanık olanlar hakkında İbn Şihab'dan bahseder {cite:marifat-sahaba-abu-nuaym ص509}.

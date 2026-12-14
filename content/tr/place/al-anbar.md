@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Baladhuri'ye göre, Al-Anbar böyle adlandırılmıştır çünkü Perslerin Aharası oradaydı. Nu'man halkı ve zanaatları geçimlerini buradan sağlardı. {cite:futuh-buldan-maarif-1407}
 
 ## Fetih ve Uzlaşma
-Halid, [[person/khalid-ibn-al-walid|Bağdat'taki bir pazara yapılan baskından sonra burayı kuşattı ve çevresini yaktı, bu yüzden barıştılar. {cite:futuh-buldan-maarif-1407}]]
+Halid, Bağdat'taki bir pazara yapılan baskından sonra burayı kuşattı ve çevresini yaktı, bu yüzden barıştılar. {cite:futuh-buldan-maarif-1407}
 
 Ömer [[person/umar-ibn-al-khattab|halifeliği]] sırasında, Tasuj, Jarir ibn Abdullah el-Bajali'nin barış antlaşmasıyla yılda dört yüz bin dirhem ve bin Qatvani peleriniyle barıştı. El-Baladhuri başka bir rivayetten bahseder: 'Seksen bin için denir'. {cite:futuh-buldan-maarif-1407}
 

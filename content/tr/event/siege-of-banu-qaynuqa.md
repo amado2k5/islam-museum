@@ -18,5 +18,5 @@ Peygamber, Ebu Lubabah bin Abdülmundir [[person/abu-lubaba|'i Medine'nin vekili
 ## İktidara gelme ve ihraç
 Allah kalplerine korku saldı, bu yüzden kendileri, malları, eşleri ve çocukları hakkında Peygamber'in hükmüne indiler. [[person/abdullah-ibn-ubayy|İslam öncesi dönemde müttefikleri olan Abdullah ibn Ubeyy ibn Salul]] ayağa kalktı, onlar için aracılık etmekte ısrar etti ve Peygamber'in kalkanına tutundu. Peygamber kanları için onlara tazminat verdi ve silahları olmadan Medine'den sürülmelerini emretti. {cite:mubarakpuri-raheeq pp.238-239}
 
-Ube ibn al-Samit [[person/ubada-ibn-al-samit|]] onların sürgün edilmesini üstlendi, Allah ve O'nun Elçisi ile ittifakı reddetti. Vadi el-Kura'ya gittiler, ardından Levant'taki Adhra'at'ta yerleştiler. [[person/muhammad-ibn-maslama|Muhammed bin Maslamah]] onların servetini, silahlarını ve beşte birini Peygamber'e toplamayı üstlendi. {cite:mubarakpuri-raheeq p.239} {cite:zad-al-maad 2/91}
+Ube ibn al-Samit onların sürgün edilmesini üstlendi, Allah ve O'nun Elçisi ile ittifakı reddetti. Vadi el-Kura'ya gittiler, ardından Levant'taki Adhra'at'ta yerleştiler. [[person/muhammad-ibn-maslama|Muhammed bin Maslamah]] onların servetini, silahlarını ve beşte birini Peygamber'e toplamayı üstlendi. {cite:mubarakpuri-raheeq p.239} {cite:zad-al-maad 2/91}
 

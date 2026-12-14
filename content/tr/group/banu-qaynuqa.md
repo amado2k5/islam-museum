@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Genel Bakış
-Banu Kaynuka — Yathrib'in Yahudi zanaatkârları ve pazarı, sürgün edilen ilk kabileydi — [[event/battle-of-badr|Bedir'den sonra şehir devleti ile Yahudileri arasında yaşanan ilk açık çatışma]].
+Banu Kaynuka — Yathrib'in Yahudi zanaatkârları ve pazarı, sürgün edilen ilk kabileydi — Bedir'den sonra şehir devleti ile Yahudileri arasında yaşanan ilk açık çatışma.
 
 ## Tarihçe
 Kaynuka, ittifaktaki Yahudilerin en ateşlisi ve Hazrec'in müttefikiydi. Bedir'den sonra, ölümle sonuçlanan sarhoş bir kavga olan "Kaynuka Pazarı" olayı, devletin iki hafta süren kuşatmasına yol açtı ve sonunda teslim oldular {cite:ibn-ishaq-guillaume}. Sünni geleneğine göre, [[person/abdullah-ibn-ubayy|Abdullah ibn Ubeyy]] onların serbest bırakılmasına aracılık etti -Peygamber, silahsız olarak sınır dışı edilmeleri karşılığında paralarını teminat olarak verme teklifini kabul etti- ve kuzeye, Adhri'at'a göç ettiler {cite:ibn-sad-tabaqat-bewley}.
@@ -15,7 +15,7 @@ Kaynuka, ittifaktaki Yahudilerin en ateşlisi ve Hazrec'in müttefikiydi. Bedir'
 Tarihçiler, olayı, kavganın kendisi için bir ceza olarak değil, Bedir terazisinden sonra Medine belgesini reddedenlere yönelik iç kuşatmanın uygulanması olarak görüyorlar {cite:watt-1956-medina}.
 
 ## Etkisi
-Medine'deki Yahudilere uygulanan muamelede üç modelden ilkidir (Kaynuka, ardından el-Nadir, ardından [[group/banu-qurayza|Kurayza) - Sünni geleneğin kademeli bir ihanet ve cezalandırma dizisi olarak gördüğü, tarihçilerin ise bağımsız kabilelerin kademeli olarak ortadan kaldırılması olarak gördüğü bir dizidir {cite:watt-1956-medina}]]).
+Medine'deki Yahudilere uygulanan muamelede üç modelden ilkidir (Kaynuka, ardından el-Nadir, ardından Kurayza) - Sünni geleneğin kademeli bir ihanet ve cezalandırma dizisi olarak gördüğü, tarihçilerin ise bağımsız kabilelerin kademeli olarak ortadan kaldırılması olarak gördüğü bir dizidir {cite:watt-1956-medina}).
 
 ## Kapalı nektarın girişinde
 Mühürlü Nektar, bu kabileyi İslam'ın ortaya çıkışı zamanındaki bilinen Yahudi kabileleri arasında sayar: Hayber, el-Nadir, el-Mustalık, Kurayza ve Kaynuka. El-Samhudi'nin Yahudi kabilelerinin sayısının yirmiyi aştığını belirttiği rivayet edilir. Hicaz'daki yerleşimleri, Filistin'in Roma işgalinden sonra Yahudilerin Yathrib, Hayber ve Tayma'ya göç etmesinden kaynaklanmaktadır {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151} {cite:wafa-al-wafa p.116}. [[concept/judaism-in-arabia|Arap Yarımadası'nda Yahudilik]] ve [[group/jewish-tribes-of-hijaz|Hicaz'daki Yahudi Kabileleri'ne bakınız]].

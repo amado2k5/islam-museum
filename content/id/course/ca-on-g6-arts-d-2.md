@@ -28,4 +28,4 @@ Dalam novel Al-Baladhuri, ada dua seri guru dengan nama tanpa tanggal, sementara
 - [[place/al-hira|Al-Hirah]]: kota tempat ia belajar kaligrafi dalam novel.
 
 ## Coba ini
-Baca [[concept/islamic-calligraphy|kaligrafi Islam dan Arab]] [[concept/khatt-al-arabi|. Pilih dua aksara yang disebut 'Al-Sajalan,' dan tuliskan satu kalimat tentang masing-masing yang menjelaskan apa yang membuat bentuknya berbeda]].
+Baca [[concept/islamic-calligraphy|kaligrafi Islam dan Arab]]. Pilih dua aksara yang disebut 'Al-Sajalan,' dan tuliskan satu kalimat tentang masing-masing yang menjelaskan apa yang membuat bentuknya berbeda.

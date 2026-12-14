@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi [[group/general-iftaa-department-jordan|, şirketin müşteriye ücretsiz girişin kabul edilebilir olduğunu ve bu durumda tüccardan bir hediye olduğunu yanıtladığı bir kader çarkı]] hakkında bir soru. {cite:aliftaa-jo fatwa 4307}
+Ürdün Genel Fetva Dairesi, şirketin müşteriye ücretsiz girişin kabul edilebilir olduğunu ve bu durumda tüccardan bir hediye olduğunu yanıtladığı bir kader çarkı hakkında bir soru. {cite:aliftaa-jo fatwa 4307}
 
 ## Soru
 

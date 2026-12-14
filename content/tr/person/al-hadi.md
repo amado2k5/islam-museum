@@ -22,7 +22,7 @@ Dördüncü Abbasi halifesi el-Hadi, 169 ile 170 Hicri yılları arasında yakla
 - Ölüm nedenleri Al-Suyuti'nin kendisine göre çelişkilidir; kendisi bunları anlatımlarında şüphesiz belirtmiştir; biz de burada aynısını yaptık.
 
 ## Halife bin Khayyat için Çalışmaları
-Halife ibn Khayyat, [[person/khalifa-ibn-khayyat|bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 446–447}]]
+Halife ibn Khayyat, bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 446–447}
 
 - **Mekke:** Ubeyd Allah ibn Qutham ibn al-Abbas ibn Ubeyd Allah ibn al-Abbas (Musa ölene kadar) {cite:tarikh-khalifa-umari-1985 p. 446}
 - **Yemen:** İbrahim bin Salm bin Qutaybah {cite:tarikh-khalifa-umari-1985 p. 446}
@@ -58,7 +58,7 @@ Al-Mas'udi onu vahşi, cesur ve sert kalpli biri olarak tanımlar; adamların ö
 
 Tarviye Günü Tuzağı'nın sahibi el-Hüseyin bin Ali, Mekke'den altı mil uzakta ortaya çıktı. {cite:muruj-al-dhahab p.314-316}
 
-El-Reşid'i [[person/harun-al-rashid|oğlu Cafer'in tahtından uzaklaştırmak istedi. {cite:muruj-al-dhahab p.314-316}]]
+El-Reşid'i [[person/harun-al-rashid|oğlu Cafer'in tahtından uzaklaştırmak istedi.]] {cite:muruj-al-dhahab p.314-316}
 
 El-Mes'udi, El-Rabi'nin rehberliğini aradığını ve onun öldüğünü belirtir; ayrıca El-Hadi'nin ona bir içki verdiği söylenir. Bu atfedilen bir anlatıdır ve burada kanıtlanmamıştır. {cite:muruj-al-dhahab p.314-316}
 

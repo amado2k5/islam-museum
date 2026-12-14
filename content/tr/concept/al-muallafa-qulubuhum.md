@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-İslami yasalarda kalpleri çekmek, güçlendirmek ve Müslüman topluluğundan kötülüğü uzak tutmak için bir tür zakat ve sadaka vermeyi yetkilendirdi; bu geniş peygamberlik uygulaması, [[place/al-jirana|Peygamber'in Kureyş liderlerine ve Necd {cite:ibn-hisham-saqqa 4/135-138} kabilelerine cömert]] hediyeler vermesiyle Ja'ranah'ta açıkça görüldü.
+İslami yasalarda kalpleri çekmek, güçlendirmek ve Müslüman topluluğundan kötülüğü uzak tutmak için bir tür zakat ve sadaka vermeyi yetkilendirdi; bu geniş peygamberlik uygulaması, [[place/al-jirana|Peygamber'in Kureyş liderlerine ve Necd]] {cite:ibn-hisham-saqqa 4/135-138} kabilelerine cömert hediyeler vermesiyle Ja'ranah'ta açıkça görüldü.
 
 ## Biyografideki kökeni
 Hunayn'dan sonra Peygamber, Hawazin'in ganimetlerini El-Ce'ranah'ta paylaştırarak, Mekke reisleri ve Necd aşiret liderlerine — Ebu Sufyan ibn Harb, Uyaynah ibn Hisn, Al-Aqra' ibn Habis ve Suhail ibn Amr gibi — kalplerini rahatlatmaları ve modern İslam'larını kurmaları için yüz deve verdi {cite:ibn-hisham-saqqa 4/135-136}.

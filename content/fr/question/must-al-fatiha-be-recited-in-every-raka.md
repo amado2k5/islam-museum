@@ -2,13 +2,13 @@
 id: question/must-al-fatiha-be-recited-in-every-raka
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/question/must-al-fatiha-be-recited-in-every-raka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/question/must-al-fatiha-be-recited-in-every-raka.md}
 ---
 
 ## Résumé
 
-Dans le deuxième chapitre de son commentaire sur al-Fatiha, « sur sa révélation et ses jugements », [[person/al-qurtubi|al-Qurtubi]] pose vingt questions, parmi lesquelles la nécessité de la réciter dans la prière. {cite:jami-ahkam-quran-resala-v1 p.176} Il cite les points de vue des juristes tirés de [[person/ibn-abd-al-barr|l'al-Tamhid et de l'Istidhkar d'Ibn Abd al-Barr ainsi que d'autres ouvrages, puis donne sa préférence. {cite:jami-ahkam-quran-resala-v1 p.181} {cite:jami-ahkam-quran-resala-v1 p.182}]]
+Dans le deuxième chapitre de son commentaire sur al-Fatiha, « sur sa révélation et ses jugements », [[person/al-qurtubi|al-Qurtubi]] expose vingt questions, parmi lesquelles la nécessité de la réciter dans la prière. {cite:jami-ahkam-quran-resala-v1 p.176} Il cite les points de vue des juristes tirés de [[person/ibn-abd-al-barr|Tamhid et al-Istidhkar d'Ibn Abd al-Barr]] et d'autres ouvrages, puis donne sa préférence. {cite:jami-ahkam-quran-resala-v1 p.181} {cite:jami-ahkam-quran-resala-v1 p.182}
 
 ## Ce qui est convenu
 

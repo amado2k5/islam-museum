@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Hac suresinin 68 [[passage/quran-22|]]. ayeti, Medine suresidir. {cite:tanzil-quran}
+Hac suresinin 68. ayeti, Medine suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 78 ayetten 68. ayet. Metin Mushaf Tazil al-Mujaddam'dan korunmuş olup burada yeniden yazılmamıştır.

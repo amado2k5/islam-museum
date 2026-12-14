@@ -13,5 +13,5 @@ El-Mes'udi, Baykyal ortaya çıktığında pusunun ortaya çıktığını ve bu 
 
 
 ## Yacoubi'de
-Al-Ya'qubi [[person/al-yaqubi|]], Babakbak'ın ölümünden sonra Yarjug al-Turki'nin Mısır'daki işlerini ve diğer işleri devraldığını, bu yüzden Ahmed ibn Tulun'a Mısır üzerinde kendisini kabul eden bir mektup yazdığını belirtir. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 621}
+Al-Ya'qubi, Babakbak'ın ölümünden sonra Yarjug al-Turki'nin Mısır'daki işlerini ve diğer işleri devraldığını, bu yüzden Ahmed ibn Tulun'a Mısır üzerinde kendisini kabul eden bir mektup yazdığını belirtir. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 621}
 Daha sonra 258 Hicri yılına ait haberlerde, Yarcuc'un gizlice gördüğü biri tarafından öldürüldüğünü ve Mısır ile başka yerlerdeki eserlerinin Ahmad ibn al-Muwaffaq ibn al-Mutawakkil'e atfedildiğini ve Mısır'daki kürsülere davet edildiğini belirtir. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 624}

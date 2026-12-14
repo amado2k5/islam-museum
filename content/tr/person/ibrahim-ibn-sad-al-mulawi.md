@@ -7,7 +7,7 @@ status: {review: draft}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibrahim-ibn-sad-al-mulawi.md}
 ---
 ## Özet
-İbrahim bin Sa'd al-Malavi, nam-ı diğer El-Ayat, bir mucize olarak tanımlanmıştır [[person/abu-nuaym-al-asbahani-ahmad|. Ebu Nuaym, onun biyografisini "]] Hilyat al-Awliya [[work/hilyat-al-awliya|"nın (basılı biyografi 524) onuncu cildinde, sayfa 155-158'de, 525 numaralı sırayla sunmaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/155} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/158}]]
+İbrahim bin Sa'd al-Malavi, nam-ı diğer El-Ayat, bir mucize olarak tanımlanmıştır [[person/abu-nuaym-al-asbahani-ahmad|. Ebu Nuaym, onun biyografisini "]] Hilyat al-Awliya "nın (basılı biyografi 524) onuncu cildinde, sayfa 155-158'de, 525 numaralı sırayla sunmaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/155} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/158}
 
 ## Denize çıkmak ve suyun üzerinde yürümek
 Ebu el-Haris el-Avlasi, denize açılmak amacıyla Awlas kalesinden ayrıldığını anlatır. Bazı kardeşleri şöyle der: "Dışarı çıkma, çünkü sana bir omlet hazırladım." Oturup onunla yemek yedi, sonra kıyıya indi ve İbrahim bin Sa'd'i dua ederken buldu. Onunla su üzerinde yürümesini isteyeceğini düşündü, ama selamlayınca dedi ki: Buyur, Ebu el-Harit, aklında yürü. Dedi ki: Allah'ın adıyla. İbrahim suyun üzerinde yürüdü, yürümeye başladı ve bacağı battı. İbrahim ona döndü ve dedi ki: Ey Ebu el-Haris, çıkıntı senin ayağından alındı. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/156}

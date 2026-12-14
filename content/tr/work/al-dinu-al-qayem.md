@@ -21,7 +21,7 @@ Bunlar, serinin bölümlerinden yazılmış müze kayıtlarıdır; her konunun i
 - [[person/ibn-qayyim-al-jawziyya|İbn Kayyim el-Cevziyye]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:10:30}
 - [[person/abu-hanifa|Ebû Hanîfe Nu'mân b. Sâbit]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:12:30}
 - [[concept/ikhtilaf|İhtilaf]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:16:30}
-- [[person/ahmad-ibn-hanbal|Ahmed b. Hanbel; İbnü'n-Nedîm'e göre Ebû Abdullah Ahmed b. Hanbel'dir ve el-İlel adlı bir kitabı vardır {cite:fihrist-ibn-al-nadim p. 320}]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
+- Ahmed b. Hanbel; İbnü'n-Nedîm'e göre Ebû Abdullah Ahmed b. Hanbel'dir ve el-İlel adlı bir kitabı vardır {cite:fihrist-ibn-al-nadim p. 320} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
 - [[person/al-shafii|Muhammed b. İdris eş-Şâfiî]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
 - [[concept/hudud-penalties|Şer'î hadler]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:24:30}
 - [[person/al-hasan-al-basri|Ebu'l-Hasan el-Basrî]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:29:30}

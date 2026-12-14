@@ -17,4 +17,4 @@ Lisan al-Arab, melez konuşmanın utanç verici olmadığını ve Arap melezinin
 ## Örnekler
 Rivayete göre, bir bedevi hakim Suwara'ya kendi mirası ve kardeşi Wahjin'in mirası hakkında sormuş, Suwara ise paranın eşit olduğunu söylemiştir. Bedevi, Al-Hacin'in kendisini kendisiyle eşitlemesine sinirlenmiştir. {cite:duha-islam}
 
-Halid bin Abdullah el-Kasri, [[person/khalid-ibn-abdallah-al-qasri|annesi Roma kadını olduğu için şairlerden hicivle karşılaştı. {cite:duha-islam}]]
+Halid bin Abdullah el-Kasri, annesi Roma kadını olduğu için şairlerden hicivle karşılaştı. {cite:duha-islam}

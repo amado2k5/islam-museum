@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/umm-awf-wife-of-abu-al-aswad.md}
 ---
 ## Özet
-[[person/abu-al-aswad-al-duali|]] Ebu el-Esvad el-Du'ali'[[person/umar-rida-kahhala|nin eşi um Awf]], onu önde gelen kadınlar [[work/alam-al-nisa-kahhala|arasında hitabet ve]] hitabet kadınlarından biri olarak tanımlar ve kocasıyla [[person/muawiya-ibn-abi-sufyan|Muaviye ibn Ebi Sufyan arasındaki anlaşmazlığı]] anlatır. {cite:alam-al-nisa-kahhala-risala-1984-v3 p.380} {cite:alam-al-nisa-kahhala-risala-1984-v3 p.381}
+ Ebu el-Esvad el-Du'ali'[[person/umar-rida-kahhala|nin eşi um Awf]], onu önde gelen kadınlar [[work/alam-al-nisa-kahhala|arasında hitabet ve]] hitabet kadınlarından biri olarak tanımlar ve kocasıyla [[person/muawiya-ibn-abi-sufyan|Muaviye ibn Ebi Sufyan arasındaki anlaşmazlığı]] anlatır. {cite:alam-al-nisa-kahhala-risala-1984-v3 p.380} {cite:alam-al-nisa-kahhala-risala-1984-v3 p.381}
 
 ## Şikayet
 Arapların yüzleriyle birlikte Muaviye'ye döndü ve konuşmasına onu selamlayıp onun için dua ederek başladı. Sonra, 'Metodolojisi için çok dar bir konuda ona dönüyor.' dedi. Rakibine karşı hakkını vermesini istedi. Kendisine sorduğunda, şöyle dedi: Ebu el-Esvad el-Du'ali. {cite:alam-al-nisa-kahhala-risala-1984-v3 p.381}

@@ -2,12 +2,12 @@
 id: concept/nuzul-an-al-wazaif
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/nuzul-an-al-wazaif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/concept/nuzul-an-al-wazaif.md}
 ---
 ## Résumé
 
-Cette question dans [[work/radd-al-muhtar|Radd al-Muhtar]] est une question pratique, provenant [[person/ibn-abidin|de l'époque d'Ibn Abidin : le titulaire d'un poste de waqf, tel qu'imam, prédicateur, muezzin, gardien de tapis ou portier peut-il le céder à un autre contre de l'argent ? {cite:radd-al-muhtar-bulaq-v4 p.21} Il la traite sous les rubriques « aucune compensation pour les droits nus », « sur la compensation pour les postes et leur abandon » et « selon les coutumes particulières et générales ». {cite:radd-al-muhtar-bulaq-v4 p.21}]]
+Cette question dans [[work/radd-al-muhtar|Radd al-Muhtar]] est une question pratique de l'époque de [[person/ibn-abidin|Ibn Abidin]] : le titulaire d'un poste de waqf, tel qu'imam, prédicateur, muezzin, gardien de tapis ou portier peut-il le céder à un autre contre de l'argent ? {cite:radd-al-muhtar-bulaq-v4 p.21} Il la traite sous les rubriques « aucune compensation pour les droits fondamentaux », « pour la compensation des postes et leur renonciation » et « selon les coutumes particulières et générales ». {cite:radd-al-muhtar-bulaq-v4 p.21}
 
 ## La règle : aucune compensation pour un droit rudimentaire
 
@@ -15,11 +15,11 @@ Il rapporte depuis al-Bada'i que les droits nus ne peuvent pas être transféré
 
 ## Coutumes et changement de fatwa
 
-La doctrine de l'école ne reconnaît pas [[concept/urf|une coutume particulière]], mais beaucoup ont émis des fatwa en la reconnaissant, et sur cette base la fatwa est donnée selon laquelle des postes peuvent être abandonnés contre de l'argent, comme dans al-Ashbah. {cite:radd-al-muhtar-bulaq-v4 p.21} Il rapporte depuis [[person/badr-al-din-al-ayni|les fatwas d'al-Ayni que renoncer à des postes n'a rien sur quoi s'appuyer, mais que les chercheurs et juges l'ont autorisé par nécessité et ont nécessité l'approbation de l'administrateur pour éviter les différends. {cite:radd-al-muhtar-bulaq-v4 p.21} Il rapporte d'al-Hamawi que certains ont comparé l'abandon de postes religieux à la cession de son tour par une épouse à une co-épouse, les deux étant de simples libérations. {cite:radd-al-muhtar-bulaq-v4 p.21}]]
+La doctrine de l'école ne reconnaît pas [[concept/urf|coutume particulière]], mais beaucoup ont émis des fatwa en la reconnaissant, et sur cette base, la fatwa est donnée selon laquelle les postes peuvent être abandonnés contre de l'argent, comme dans al-Ashbah. {cite:radd-al-muhtar-bulaq-v4 p.21} Il rapporte depuis les fatwas de [[person/badr-al-din-al-ayni|al-Ayni]] que renoncer à des postes n'a rien à fonder, mais les chercheurs et les juges l'ont accepté par nécessité et ont nécessité l'approbation de l'administrateur pour éviter les différends. {cite:radd-al-muhtar-bulaq-v4 p.21} Il rapporte d'al-Hamawi que certains ont comparé le fait d'abandonner des postes religieux au fait qu'une épouse donne son tour à une co-épouse, les deux étant de simples libérations. {cite:radd-al-muhtar-bulaq-v4 p.21}
 
 ## Le raisonnement d'Ibn Abidin
 
-Ibn Abidin considère que cette permission ne repose pas sur la reconnaissance d'une coutume particulière mais sur des parallèles au sein de l'école, et que l'interdiction de compensation pour un droit n'est pas absolue. {cite:radd-al-muhtar-bulaq-v4 p.22} Il rapporte d'al-Biri le raisonnement selon lequel une compensation peut être perçue par la libération du droit, comme pour un légataire du service d'un esclave qui le régle, ou un règlement de mille pour cinq cents ; et que les droits de préemption et de tour de rôle de l'épouse n'existent que pour enlever le mal, de sorte qu'une fois que le titulaire accepte de les abandonner, rien ne reste à compenser, contrairement à un droit qui appartient à son détenteur en son propre droit. {cite:radd-al-muhtar-bulaq-v4 p.22} Il rapporte que certains ont plaidé pour obtenir la permission d'[[person/hasan-ibn-ali|al-Hasan ibn Ali]] d'abandonner le califat à [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] pour un retour, et affirme que cela aussi est évident. {cite:radd-al-muhtar-bulaq-v4 p.22} Il rapporte, d'après l'écriture d'un érudit, que le mufti Abu al-Su'ud a accordé une fatwa permettant une compensation pour le droit de titularisation et d'usage et que celle-ci ne peut être récupérée. {cite:radd-al-muhtar-bulaq-v4 p.22} Il conclut que la question est une question de jugement probable, que les parallèles sont similaires et qu'il y a place à la discussion, et que la meilleure voie est celle d'al-Nahr : une libération générale devrait suivre. {cite:radd-al-muhtar-bulaq-v4 p.22}
+Ibn Abidin considère que cette permission ne repose pas sur la reconnaissance d'une coutume particulière mais sur des parallèles au sein de l'école, et que l'interdiction de compensation pour un droit n'est pas absolue. {cite:radd-al-muhtar-bulaq-v4 p.22} Il rapporte d'al-Biri le raisonnement selon lequel une compensation peut être perçue par la libération du droit, comme pour un légataire du service d'un esclave qui le régle, ou un règlement de mille pour cinq cents ; et que les droits de préemption et de tour de l'épouse existent uniquement pour enlever le préjudice, de sorte qu'une fois le titulaire accepté de les renoncer, rien ne reste à compenser, contrairement à un droit qui appartient à son détenteur en soi. {cite:radd-al-muhtar-bulaq-v4 p.22} Il rapporte que certains ont plaidé pour obtenir la permission de [[person/hasan-ibn-ali|al-Hasan ibn Ali]] abandonne le califat à [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] pour un retour, et affirme que cela aussi est évident. {cite:radd-al-muhtar-bulaq-v4 p.22} Il rapporte, d'après l'écriture d'un érudit, que le mufti Abu al-Su'ud a accordé une fatwa permettant une compensation pour le droit de titularisation et d'usage et que celui-ci ne peut être récupéré. {cite:radd-al-muhtar-bulaq-v4 p.22} Il conclut que la question est une question de jugement probable, que les parallèles sont similaires et qu'il y a place à la discussion, et que la meilleure voie est celle d'al-Nahr : une libération générale devrait suivre. {cite:radd-al-muhtar-bulaq-v4 p.22}
 
 ## Si le destinataire n'est pas nommé
 
@@ -27,7 +27,7 @@ Ibn Abidin dit qu'il en va de même pour renoncer au droit de cultivation appel�
 
 ## Monnaie-clé pour les boutiques
 
-Il rapporte depuis al-Ashbah que si une coutume particulière est reconnue, la fatwa devrait être que le khulu des boutiques présentes dans certains marchés du Caire soit contraignant. {cite:radd-al-muhtar-bulaq-v4 p.22} Le sujet a sa propre entrée : [[concept/khullu-fiqh|khulu]].
+Il rapporte depuis al-Ashbah que si une coutume particulière est reconnue, la fatwa devrait être que le khulu des commerces présents dans certains marchés du Caire soit contraignant. {cite:radd-al-muhtar-bulaq-v4 p.22} Le sujet a sa propre entrée : [[concept/khullu-fiqh|khulu]].
 
 ## Vendre une allocation
 

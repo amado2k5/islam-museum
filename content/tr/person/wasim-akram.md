@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/wasim-akram.md}
 ---
 ## Özet
-Wasim Akram, eski bir Pakistanlı kriketçi, yorumcu, antrenör ve Pakistan milli takımının eski kaptanıdır. [[place/lahore|3 Haziran 1966'da Lahor'da doğdu, 'Swing Sultan' olarak bilinir ve tarihin en büyük bowlerlarından biri olarak kabul edilir. {cite:wikipedia-wasim-akram-en} {cite:wikipedia-wasim-akram-ar} {cite:wikipedia-wasim-akram-ur} {cite:wikidata-wasim-akram}]]
+Wasim Akram, eski bir Pakistanlı kriketçi, yorumcu, antrenör ve Pakistan milli takımının eski kaptanıdır. 3 Haziran 1966'da Lahor'da doğdu, 'Swing Sultan' olarak bilinir ve tarihin en büyük bowlerlarından biri olarak kabul edilir. {cite:wikipedia-wasim-akram-en} {cite:wikipedia-wasim-akram-ar} {cite:wikipedia-wasim-akram-ur} {cite:wikidata-wasim-akram}
 
 Ekim 2013'te, Wisden Almanağı'nın 150. yıldönümü vesilesiyle tüm zamanların Dünya Test takımına seçilen tek Pakistanlı oyuncu oldu, Pakistan'ı 1999 Dünya Kupası finaline taşıdı ve 1992 Dünya Kupası'nı kazanan takımın bir parçasıydı. {cite:wikipedia-wasim-akram-en}
 

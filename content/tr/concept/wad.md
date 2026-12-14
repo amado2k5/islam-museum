@@ -2,8 +2,8 @@
 id: concept/wad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/wad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/concept/wad.md}
 ---
 
 ## Özet
@@ -13,7 +13,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Erkekler ile çocukları arasındaki ilişki çeşitli türlerdeydi: bazıları aramızdaki çocukların yerde yürüdüğünü, bazılarının utanç ve harcama korkusuyla kızlarını terk ettiğini, yoksulluk ve yoksulluk korkusuyla oğullarını öldürdüğünü söylerdi {cite:mubarakpuri-raheeq p.45}. Ancak yazar, bunun yaygın bir ahlak olarak kabul edilemeyeceğine inanır; çünkü düşmandan korunmak için oğullara en çok ihtiyaç duyanlar onlardı {cite:mubarakpuri-raheeq p.45}.
 
 ## Kur'an'da
-Yazar, Al-An'151 [[passage/quran-6-151|]], Al-Isra 31 [[passage/quran-17-31|]], Al-Takwir 8 [[passage/quran-81-8|ve]] Al-Nahl 58 [[passage/quran-16-58|{cite:mubarakpuri-raheeq p.45}]] maddelerine atıfta bulunmaktadır.
+Yazar, [[passage/quran-6-151|Al-An'151]], [[passage/quran-17-31|Al-Isra 31]], [[passage/quran-81-8|Al-Taqwir, 8]] ve [[passage/quran-16-58|Al-Nahl 58]] {cite:mubarakpuri-raheeq p.45} maddelerine atıfta bulunmaktadır.
 
 ## Burada bahsedilmeyenler
 Bazı kabilelerde öldürmenin yaygınlığı ve Akhbariler arasında bu raporlar eklenmemiştir; yazar kendisi genelleştirme konusunda uyarıda bulunmuştur.

@@ -16,7 +16,7 @@ Soru soran kişi, [[concept/mayyit|bazen zorunluluktan dolayı ölü tabuta koyu
 
 ## Cevap
 
-Şeyh, bir ülkeden diğerine nakledilen boğulan kişinin mezara konulması gerektiğini ve zarar olmadığını söyledi. {cite:binbaz fatwa 4015} [[practice/dafn|Tabutla birlikte gömülmesi sorulduğunda, şöyle dedi: Eğer tabuttan çıkarmanın zarar göreceğinden]] korkuyorsa, çıkarılmamalıdır; zarar vermiyorsa çıkarılıp mezara konulmalıdır. Ama eğer çıkarılması insanlara zarar verecek ve kötü kokusu çıkaracaksa, tabuta gömülmeli ve bu yeterli olur. Son olarak, Allah'tan herkese başarı, iyi niyet ve iyi işler vermesini diledi. {cite:binbaz fatwa 4015}
+Şeyh, bir ülkeden diğerine nakledilen boğulan kişinin mezara konulması gerektiğini ve zarar olmadığını söyledi. {cite:binbaz fatwa 4015} Tabutla birlikte gömülmesi sorulduğunda, şöyle dedi: Eğer tabuttan çıkarmanın zarar göreceğinden korkuyorsa, çıkarılmamalıdır; zarar vermiyorsa çıkarılıp mezara konulmalıdır. Ama eğer çıkarılması insanlara zarar verecek ve kötü kokusu çıkaracaksa, tabuta gömülmeli ve bu yeterli olur. Son olarak, Allah'tan herkese başarı, iyi niyet ve iyi işler vermesini diledi. {cite:binbaz fatwa 4015}
 
 ## Bu albüm hakkında
 

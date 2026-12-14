@@ -2,8 +2,8 @@
 id: listing/alinma
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/listing/alinma.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/listing/alinma.md}
 ---
 
 ## Résumé
@@ -13,7 +13,7 @@ Alinma Bank est une société anonyme saoudienne constituée par le décret roya
 Elle propose une gamme de services de banque de détail, d'entreprise et d'investissement conformes à la charia, et comptait plus de 2 658 employés. {cite:wikipedia-alinma-bank-en}
 
 ## Classements
-Elle a terminé 10e dans [[award/forbes-middle-east-lists|la liste des 30 banques les plus précieuses 2025 de Forbes pour le Moyen-Orient et 25e dans le Top 100 des entreprises cotées 2025. {cite:wikipedia-alinma-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Elle a pris la 10e place [[award/forbes-middle-east-lists|dans la liste des 30 banques les plus valorisées 2025 de Forbes pour le Moyen-Orient]] et la 25e place dans le classement des 100 meilleures entreprises cotées 2025. {cite:wikipedia-alinma-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Références
 - Wikipédia en anglais, « Alinma Bank », révision 1364754639. {cite:wikipedia-alinma-bank-en}

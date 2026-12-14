@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ahmed Domocao Alonto (1 Ağustos 1914 – 11 Aralık 2002), Filipinler'in güney Lanau'sundan bir avukat, öğretmen, geleneksel lider ve Müslüman bir [[place/philippines|]] siyasetçiydi; Filipinler Senatosu üyesi ve takımadalardaki ilk İslami üniversitenin kurucusuydu. {cite:wikipedia-ahmad-domocao-alonto-en} {cite:wikidata-ahmad-domocao-alonto}
+Ahmed Domocao Alonto (1 Ağustos 1914 – 11 Aralık 2002), Filipinler'in güney Lanau'sundan bir avukat, öğretmen, geleneksel lider ve Müslüman bir siyasetçiydi; Filipinler Senatosu üyesi ve takımadalardaki ilk İslami üniversitenin kurucusuydu. {cite:wikipedia-ahmad-domocao-alonto-en} {cite:wikidata-ahmad-domocao-alonto}
 
 ## Erken yaşamı ve eğitimi
 

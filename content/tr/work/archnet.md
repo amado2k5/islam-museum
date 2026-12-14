@@ -22,7 +22,7 @@ Site, Michel Ekochar, Hassan Fathi ve Rifaat Al-Jaderji gibi mimarların binalar
 
 ## Yönetim
 
-2011'den beri, [[group/aga-khan-trust-for-culture|enstitü kütüphanelerindeki Aga Khan Dokümantasyon Merkezi ile iş birliği içinde Aga Khan Kültür Vakfı tarafından yönetilmekte ve Ocak 2014'te kayıtsız olarak yeniden açılmıştır. {cite:wikipedia-archnet-en}]]
+2011'den beri, enstitü kütüphanelerindeki Aga Khan Dokümantasyon Merkezi ile iş birliği içinde Aga Khan Kültür Vakfı tarafından yönetilmekte ve Ocak 2014'te kayıtsız olarak yeniden açılmıştır. {cite:wikipedia-archnet-en}
 
 ## Günümüz
 

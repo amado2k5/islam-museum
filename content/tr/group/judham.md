@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Jadham, mühürlü nektar tarafından Kahlan'ın en ünlü klanları arasında kabul edilen bir Yemen kabilesidir [[group/kahlan|]]; Hamdan, Anmar, Tayy, Madhhij, Kindah, Lakhm ve Al-Azd {cite:mubarakpuri-raheeq p.16} ile birlikte. Yazar, Lakhm ve Dhamm'ı Kahlan klanlarından gelen ikinci göçmen grup olarak kabul eder ve Lakhmi arasında Al-Hirah'taki Mundhira krallarının babası Nasr ibn Rabi'ah'ın da bulunduğunu belirtir {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
+Jadham, mühürlü nektar tarafından Kahlan'ın en ünlü klanları arasında kabul edilen bir Yemen kabilesidir; Hamdan, Anmar, Tayy, Madhhij, Kindah, Lakhm ve Al-Azd {cite:mubarakpuri-raheeq p.16} ile birlikte. Yazar, Lakhm ve Dhamm'ı Kahlan klanlarından gelen ikinci göçmen grup olarak kabul eder ve Lakhmi arasında Al-Hirah'taki Mundhira krallarının babası Nasr ibn Rabi'ah'ın da bulunduğunu belirtir {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
 ## Burada bahsedilmeyenler
 Nektar, İslam öncesi dönemde cüzzamın yerlerini veya raporlarını belirtmez; diğer kaynaklar ise Mu'tah gününde Herakleios antlaşmasında (bkz. [[event/battle-of-mutah|Mu'tah]]) ve [[person/farwa-ibn-amr-al-judhami|Furva ibn Amr al-Judhami dahil olmak üzere bunu]] belirtir.

@@ -12,7 +12,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## İçerik ve Parametreler
 
-Yükseklik yöntemi kartı, [[invention/ibn-muadh-twilight-height|yaklaşık 52 millik tarihsel bir sonucu basitleştirilmiş modern müze açıklamasından ayırır. Calvo, 18 derecelik bir açını, Dünya'nın güneşten sonra 1110 derece yarıçapını, 5,5'e 1 doğrusal oranı ve 24.000 mil çevresini belirtir. Bu parametreleri gaz katmanlarının modern ölçümlerine dönüştürmüyoruz ve sayıları {cite:calvo-ibn-muadh-bea PDF1-2} {cite:tdv-ibn-muadh-dizer geometry} ile eşleştirmek için başka bir web örneğindeki düşülebilir hatayı kopyalamıyoruz]].
+Yükseklik yöntemi kartı, yaklaşık 52 millik tarihsel bir sonucu basitleştirilmiş modern müze açıklamasından ayırır. Calvo, 18 derecelik bir açını, Dünya'nın güneşten sonra 1110 derece yarıçapını, 5,5'e 1 doğrusal oranı ve 24.000 mil çevresini belirtir. Bu parametreleri gaz katmanlarının modern ölçümlerine dönüştürmüyoruz ve sayıları {cite:calvo-ibn-muadh-bea PDF1-2} {cite:tdv-ibn-muadh-dizer geometry} ile eşleştirmek için başka bir web örneğindeki düşülebilir hatayı kopyalamıyoruz.
 
 Smith, teknik analizin sabah ve akşam arasındaki genel benzerliğe dayanarak şafak üzerine odaklandığını, iletilen renk farkıyla birlikte iletilen bir renk farkı olduğunu belirtir: ilkinde baskın beyazlık, diğerinde kırmızı. Bu, kenar marjının ne ifade ettiğini tanımlar, yeni bir gözlem deneyi ya da tüm görünürlük koşullarının eşit olduğuna dair bir yargı değil {cite:smith-muadh-twilight-1992 note6}.
 

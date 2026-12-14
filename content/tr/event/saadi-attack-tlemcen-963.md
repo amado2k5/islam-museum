@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 963 Hicri {cite:dawlat-uthmaniyya-salabi p. 244} yılında Muhammed Şeyh el-Saadi'nin ordularının Tlemcen'e ani girişi.
 
 ## Zarf
-Muhammed el-Şeyh [[person/muhammad-al-shaykh-al-sadi|]], Osmanlı filosunun İstanbul'a gitmesinden ve Tlemcen'in adamlarının mücahitlere katılmasından faydalanarak Oran'ı geri alma girişiminde bulundu. Şehre girdi ve başına Banu Rashid'in lideri İbn Ghannam'ı {cite:dawlat-uthmaniyya-salabi p. 244} getirdi.
+Muhammed el-Şeyh, Osmanlı filosunun İstanbul'a gitmesinden ve Tlemcen'in adamlarının mücahitlere katılmasından faydalanarak Oran'ı geri alma girişiminde bulundu. Şehre girdi ve başına Banu Rashid'in lideri İbn Ghannam'ı {cite:dawlat-uthmaniyya-salabi p. 244} getirdi.
 
 ## kararlılık
 Mahmud Safa Bey [[person/mahmud-safa-bak|komutasındaki Osmanlı garnizonu]], saldırı kontrol altına alınana kadar Saadi kuvvetlerine direndi {cite:dawlat-uthmaniyya-salabi p. 244}.

@@ -36,6 +36,6 @@ Bu zenginlik, onu Maragha Gözlemevi'nde bir simge yapan ilk ifadeyi düzeltti v
 
 ## Pozitif çözüm analizi
 
-Küpler için pozitif kök analiz kartı, [[invention/sharaf-tusi-positive-cubic-roots|çubuktan ayrı bir katkı kaydeder. Referans, iki pozitif katsayıya sahip x³+a=bx örneğini ve kökün bx−x³ ifadesinin maksimum değerini geçme koşulunu açıklar. Denklem kartı]], [[work/al-muadalat-sharaf-tusi|eser, pasif kısaltması ve tabloların silinmesiyle tanımlanır; Rashid baskısı veya el yazmaları {cite:sharaf-tusi-mactutor equations} {cite:tdv-sharaf-tusi-ozel works1} kontrol]] edilmez.
+Küpler için pozitif kök analiz kartı, çubuktan ayrı bir katkı kaydeder. Referans, iki pozitif katsayıya sahip x³+a=bx örneğini ve kökün bx−x³ ifadesinin maksimum değerini geçme koşulunu açıklar. Denklem kartı, eser, pasif kısaltması ve tabloların silinmesiyle tanımlanır; Rashid baskısı veya el yazmaları {cite:sharaf-tusi-mactutor equations} {cite:tdv-sharaf-tusi-ozel works1} kontrol edilmez.
 
 Buluş kartındaki sayısal örnekler ve cebirsel kimlik, eksik tablodan çıkarılan sayılar değil, bağımsız modern bir açıklamadır. Türevdeki benzerlik tartışması akademik sunuma atfedilir, modern kalkülüsün onun icat edildiğine ya da Newton ve Horner'ın bu yöntemi doğrudan ondan aldığına değil {cite:sharaf-tusi-mactutor derivative-discussion-and-numerical-approximation}.

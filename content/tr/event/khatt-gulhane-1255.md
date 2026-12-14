@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/khatt-gulhane-1255.md}
 ---
 ## Özet
-Şerif Kalkhana alfabesi, 1839 yılında [[person/rashid-pasha-mustafa|Mustafa Raşid Paşa]] tarafından Sultan Abdulmecid I [[person/abd-al-majid-i-uthmani|adıyla]] [[place/istanbul|yayımlanmış ve Müslüman ile gayrimüslim tebaaları hak olarak eşitlemiştir. {cite:dawlat-uthmaniyya-salabi p.375-377}]] İstanbul'da okunmuştur.
+Şerif Kalkhana alfabesi, 1839 yılında [[person/rashid-pasha-mustafa|Mustafa Raşid Paşa]] tarafından Sultan Abdulmecid I [[person/abd-al-majid-i-uthmani|adıyla]] yayımlanmış ve Müslüman ile gayrimüslim tebaaları hak olarak eşitlemiştir. {cite:dawlat-uthmaniyya-salabi p.375-377} İstanbul'da okunmuştur.
 
 ## Tepkiler
 El-Sallabi, yazının Osmanlı Müslüman kamuoyu tarafından hoş karşılanmadığını, alimlerin onu kınadıklarını, Raşid Paşa'yı kâfir ilan ettiklerini ve metnin Kur'an'a tamamen aykırı olduğunu düşündüklerini belirtir. {cite:dawlat-uthmaniyya-salabi p.375-377}

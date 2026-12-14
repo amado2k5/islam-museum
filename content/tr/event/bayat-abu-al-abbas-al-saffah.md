@@ -2,8 +2,8 @@
 id: event/bayat-abu-al-abbas-al-saffah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/bayat-abu-al-abbas-al-saffah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/event/bayat-abu-al-abbas-al-saffah.md}
 ---
 ## Özet
 Ebu el-Abbas Abdullah ibn Muhammed ibn Ali, Suffage olarak bilinir, 132 Hicri yılında bağlılık yemini tarihleri konusunda farklı anlatımlar vardır. {cite:tabari-tarikh-abu-al-fadl j.7 p.420}
@@ -19,4 +19,4 @@ Al-Suyuti, halkla birlikte Cuma namazını yaptığını ve vaazlar verdiğini, 
 Bu nedenle, burada tarih sadece yıl içinde kaydedilir ve durumu 'farklı'dır.
 
 ## Al-Dinawari'de
-El-Dinavari, [[person/abu-hanifa-al-dinawari|El-Hasan bin Kahtaba'nın Kufe'ye geldiğini, Ebu Abbas'ı Büyük Camii'ye götürdüğünü ve bir vaaz verdiğini anlatır. El-Heytam bin 'Adi'den, Ebu Abbas'a halife olarak ve halef olarak Ebu Ca'far'a bağlılık yemininin yüz otuz iki yılın Recep'inde gerçekleştiğini anlatır. {cite:akhbar-tiwal-amir p. 369} {cite:akhbar-tiwal-amir p. 370} Daha önce Muhammed bin Halid el-Kasri'nin, yüz otuz iki yılın Aşura gününde Yemen halkı arasında Kufe'deki Büyük Camii'ye girdiği belirtilmiştir. {cite:akhbar-tiwal-amir p. 367}]]
+[[person/abu-hanifa-al-dinawari|el-Dinavari,]] el-Hasan bin Kahtaba'nın Kufa'ya geldiğini, Ebu Abbas'ı Mescid'e götürüp bir vaaz verdiğini anlatır. El-Heytham bin 'Adi'den, yüz otuz iki yılda Rajap'ta halife olarak Ebu Abbas'a ve veliaht olarak Ebu Ca'far'a olan bağlılık yemininin Rajab'da olduğunu anlatır. {cite:akhbar-tiwal-amir p. 369} {cite:akhbar-tiwal-amir p. 370} Daha önce belirtildiği gibi, Muhammed bin Halid el-Kasri, yüz otuz iki yılın Aşura gününde kararmış Yemenli halkın arasında Kufa'daki Büyük Camii'ne girmiştir. {cite:akhbar-tiwal-amir p. 367}

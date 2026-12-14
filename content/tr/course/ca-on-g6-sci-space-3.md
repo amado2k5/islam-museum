@@ -13,7 +13,7 @@ Bu ders, güneş, Dünya, diğer gezegenler, doğal uydular, kuyruklu yıldızla
 Okuduğunuz her suç için, adı olmadan, kaydın konumu veya hareketi hakkında ne yazdığı ve başka bir kaynaktan bilmeniz gerekenler hakkında bilgi edin.
 
 ## derinleşmek
-İkinci hareket kaydında [[concept/al-harakat-al-thaniya|]], Al-Farghani, ikinci hareketteki ayın kendi yörüngesine sahip olduğunu ve burçtaki batıdan doğuya hareketinin gözlemlendiğini belirtir; ilk hareketin ise dönme yörüngesi {cite:farghani-elements-astronomy p. 183} {cite:farghani-elements-astronomy p. 185} ile birlikte gerçekleşir. İkinci hareketteki beş gezegenin hareketi on dördüncü bölümde {cite:farghani-elements-astronomy p. 187} detaylandırılmıştır.
+İkinci hareket kaydında, Al-Farghani, ikinci hareketteki ayın kendi yörüngesine sahip olduğunu ve burçtaki batıdan doğuya hareketinin gözlemlendiğini belirtir; ilk hareketin ise dönme yörüngesi {cite:farghani-elements-astronomy p. 183} {cite:farghani-elements-astronomy p. 185} ile birlikte gerçekleşir. İkinci hareketteki beş gezegenin hareketi on dördüncü bölümde {cite:farghani-elements-astronomy p. 187} detaylandırılmıştır.
 
 ## Neden bunu yaptılar?
 El-Farghani'nin kaydında neden yazdığını anlatan [[person/al-farghani|bir cümle yoktur]]. Görünen tek şey, Latince baskının kataloğunda otuz bölümden {cite:farghani-elements-astronomy p. 10} bahsedildiği ve bölümlerin metninin el-Ferghani'nin el-Memun {cite:farghani-elements-astronomy p. 100} günlerinde dünyanın çevresini arşin cinsinden derecelerle ölçtüğü gösterilmektedir ().

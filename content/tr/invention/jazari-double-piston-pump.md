@@ -2,12 +2,12 @@
 id: invention/jazari-double-piston-pump
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/invention/jazari-double-piston-pump.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/invention/jazari-double-piston-pump.md}
 ---
 ## Özet
-Akan su başka bir suyu kaldırmaya yardımcı olabilir: bu, [[person/al-jazari-engineer|Al-Jazari'nin kitabında anlattığı iki pistonlu pompa]] fikridir; bu pompa su çarkı, dişliler ve yarıklı bir çubukla çalışır {cite:tdv-cezeri pp. 505–506}. Dönüş, iki pistonun kollarında ileri geri kayar ve Salim Al-Hassani tarafından senkronize çalışan bir çift emiş pompa olarak tanımlanır {cite:tdv-cezeri pp. 505–506} {cite:fstc-jazari-mechanical-genius pump discussion}. Kitap, Sanatçılarla çalışmasının bağlamına geri döner ve okunan referanslar tamamlanma tarihi {cite:tdv-cezeri pp. 505–506} ve {cite:fstc-jazari-mechanical-genius biography} açısından 1205 ile 1206 MS arasında değişir. Belirli bir makine, tüm suyu kaldırmanın icadına değil, mühendislik tarihine katkıda bulunmuştur ve müze modeli bir rekonstrüksiyondur {cite:smg-jazari-double-pump catalogue}.
+Akan su başka bir suyu kaldırmaya yardımcı olabilir: bu, [[person/al-jazari-engineer|Al-Jazari]]'ın kitabında anlattığı iki pistonlu bir pompa fikridir; bir su çarkı, dişliler ve yarıklı bir çubukla {cite:tdv-cezeri pp. 505–506} çalışılır. Dönüş, iki piston kolu arasında ileri geri kayır ve Salim Al-Hassani bunu senkronizasyonda çalışan bir çift emiş pompa olarak tanımlar {cite:tdv-cezeri pp. 505–506} {cite:fstc-jazari-mechanical-genius pump discussion}. Kitap, Artuqidinler hizmetindeki çalışmalarının bağlamına geri döner ve okunan referanslar tamamlanma tarihi için 1205 ile 1206 MS arasında değişir {cite:tdv-cezeri pp. 505–506} {cite:fstc-jazari-mechanical-genius biography}. Belirli bir makinenin mühendislik tarihine katkısı, tüm suyu kaldırmanın icadı değil, müze modeli bir rekonstrüksiyondur {cite:smg-jazari-double-pump catalogue}.
 
 ## Nedir
 Bu, akan suyla çalışan bir pompadır, bir kişinin eliyle kaldırdığı bir kova değil; TDV açıklamasında kuvvet tekerlekten dişliye, oradan da çubuk ve iki piston koluna {cite:tdv-cezeri pp. 505–506} aktarılır. Piston, pompa gövdesinin içinde hareket eden parçadır; referans açıklama, dönen tekerleği çekmek yerine kollarının ileri ve geri hareketini gösterir {cite:tdv-cezeri pp. 505–506}.
@@ -20,7 +20,7 @@ Saad al-Din Okten, el-Cezari'nin TDV'deki çalışmalarını Helenistik dönemde
 Ancak genel bağlam, bu pompanın doğrudan kaynağı olarak belirli bir modeli adlandırmak için yeterli değildir. Bu nedenle, ilişki diyagramı, metni burada doğrulanmamış eski bir yazara özel mekanik atıf olmadan eski gelenekleri sunar; bu sayfada tam olarak izlenebilir olan, makinenin referansla açıklanan düzenidir.
 
 ## Hikaye
-TDV, el-Cezeri' nin [[place/amid|1181 ile 1206 yılları arasında Amed'deki Artuçi sarayına hizmetinden ve kitabı Prens Nasireddin Mahmud'un isteği üzerine yazdığından {cite:tdv-cezeri pp. 505–506} bahseder. Kitap, sadece saatler ve ziyafetler için değil, su toplama için de bir bölüm dahil olmak üzere altı bölümde elli aleti listeler {cite:tdv-cezeri pp. 505–506}]].
+TDV, el-Cezeri'nin 1181 ile 1206 yılları arasında [[place/amid|Amed]]'de Artiqi sarayına hizmetinden ve kitabı Prens Nasir al-Din Mahmud'un isteği üzerine yazdığını {cite:tdv-cezeri pp. 505–506} belirtir. Kitap, sadece saatler ve şölenler için değil, su yükseltme bölümü de dahil olmak üzere altı bölümde elli aleti listeler {cite:tdv-cezeri pp. 505–506}.
 
 Ansiklopedi tamamlanmayı 1205 MS olarak tarihlendirir, Al-Hassani 1206 MS olarak anılmaktadır, Bilim Müzesi kayıtları ise yayımlanan tasarımı 'yaklaşık 1205' {cite:tdv-cezeri pp. 505–506}, {cite:fstc-jazari-mechanical-genius biography}, {cite:smg-jazari-double-pump catalogue} olarak adlandırır. Sayfa farkı korur ve düzeltmek için bir gün uydurmaz. Bunlar yazılı tanıklığın tarihleridir; belirli bir kuyudaki pompa için tarihli bir montaj belgesi yoktur.
 
@@ -102,7 +102,7 @@ Al-Hassani'nin makalesi, pompayı Jazari'nin girişinde saatlerin ve ziyafet cih
 Akan suyun bir tekerleği çalıştırdığını hayal edin. Tekerleğin dişlileri hareketi başka bir dişliye aktarır ve dönen vida ile yarıklı çubuk, {cite:tdv-cezeri pp. 505–506} referansında açıklandığı gibi pompa kollarında ileri geri döner. Al-Jazari bu fikri kitabında anlatmıştır ve Bilim Müzesi'ndeki model, onun hayatından {cite:smg-jazari-double-pump catalogue} orijinal bir makine değil, anlamaya yardımcı olan bir rekonstrüksiyondur.
 
 ## Kaynaklar
-- [[source/jazari-hill-1974|Al-Jazari'nin Kitabı — Donald Hill tarafından çevrildi 1974]]
+- [[source/jazari-hill-1974|Jazari'nin Kitabı — Donald Hill tarafından çevrildi, 1974]]
 
 - Saadeddin Oktan, "CEZERÎ, İsmâil b. Rezzâz," TDV Ansiklopedisi, Cilt 7, 1993, ss. 505–506, özellikle pompa ile ilgili son paragraf. {cite:tdv-cezeri pp. 505–506}
 - Salim al-Hassani, "Al-Jazari: Mekanik Deha," Pompa ve süspansiyon üzerine tartışma, Şekil 6 ve 7. {cite:fstc-jazari-mechanical-genius pump discussion}

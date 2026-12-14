@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/srinagar.md}
 ---
 ## Özet
-Srinagar, Dal Gölü üzerinde, Dal Gölü üzerinde, Brooks'un hatırladığı gibi, [[person/jahangir-mughal|Jahangir]] döneminde yedi yüz meyve bahçesi [[person/john-brookes|inşa edene kadar safran tarlalarıyla verimli Keşmir vadisinin kalbiydi]]. {cite:brookes-gardens-of-paradise-1987 p.136}
+Srinagar, Dal Gölü üzerinde, Dal Gölü üzerinde, Brooks'un hatırladığı gibi, [[person/jahangir-mughal|Jahangir]] döneminde yedi yüz meyve bahçesi inşa edene kadar safran tarlalarıyla verimli Keşmir vadisinin kalbiydi. {cite:brookes-gardens-of-paradise-1987 p.136}
 
 ## Babürler ve Keşmir
 Akbar, Keşmir'i ilk kez 1586 yılında fethettikten [[person/jalal-al-din-akbar|sonra ziyaret]] etti ve burayı kendi bahçesi olarak adlandırdı. Orada inşa ettiği ilk şey, göle bakan Hari Parbat Kalesi, ardından Dhu Bustan'ın Naseem Bagh Sarayı'ydı. O zamanlar Jahangir ve Nur [[person/nur-jahan|Jahan burayı çok]] sevdiler, yazı orada geçirdiler ve bahçeler saltanatları boyunca büyümeye devam etti. {cite:brookes-gardens-of-paradise-1987 p.135} {cite:brookes-gardens-of-paradise-1987 p.136} {cite:brookes-gardens-of-paradise-1987 p.139}

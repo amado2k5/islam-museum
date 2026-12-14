@@ -14,7 +14,7 @@ Muhammed Ali ibn Mustafa el-Tantavi, Ali el-Tantavi olarak da bilinen (1327–14
 
 ## Köken ve eğitim
 
-[[place/damascus|Şam'da ilim sahibi bir ailede]] dünyaya geldi ; babası Şeyh Mustafa el-Tantavi, Şam'ın önde gelen alimlerinden biriydi ve orada müftülük görevini yürütüyordu. Ailesi Mısır'ın Tanta şehrinden geliyordu ve anne tarafından amcası yazar Muhib el-Din el-Hatib'di. Babası on altı yaşındayken vefat etti ve ailesini geçindirme sorumluluğunu üstlenmek zorunda kaldı. Resmi okullarda eğitim gördü ve 1928'de Anbar Ofisi'nden lise diplomasını aldı. Daha sonra Mısır'daki Dar al-Ulum al-Ulya'ya girdi ve ardından Şam Üniversitesi'nde hukuk okumak için geri döndü ve 1933'te mezun oldu. Bu yıllarda, Fransız Mandası'na karşı direnişte aktif olan "Suriye Öğrencileri Yüksek Komitesi"nin yaklaşık üç yıl başkanlığını yaptı. {cite:wikipedia-ali-al-tantawi-ar}
+[[place/damascus|Şam'da ilim sahibi bir ailede]] dünyaya geldi; babası Şeyh Mustafa el-Tantavi, Şam'ın önde gelen alimlerinden biriydi ve orada müftülük görevini yürütüyordu. Ailesi Mısır'ın Tanta şehrinden geliyordu ve anne tarafından amcası yazar Muhib el-Din el-Hatib'di. Babası on altı yaşındayken vefat etti ve ailesini geçindirme sorumluluğunu üstlenmek zorunda kaldı. Resmi okullarda eğitim gördü ve 1928'de Anbar Ofisi'nden lise diplomasını aldı. Daha sonra Mısır'daki Dar al-Ulum al-Ulya'ya girdi ve ardından Şam Üniversitesi'nde hukuk okumak için geri döndü ve 1933'te mezun oldu. Bu yıllarda, Fransız Mandası'na karşı direnişte aktif olan "Suriye Öğrencileri Yüksek Komitesi"nin yaklaşık üç yıl başkanlığını yaptı. {cite:wikipedia-ali-al-tantawi-ar}
 
 ## Gazetecilik ve Eğitim
 
@@ -30,7 +30,7 @@ Yargı sistemine girdi ve yirmi beş yılını burada geçirdi: önce El-Nabk'ta
 
 ## Onur ve Ölüm
 
-[[award/king-faisal-prize|Kral Faysal Ödülü'nü]] aldı. {cite:wikipedia-king-faisal-prize-en} Seksenli yaşlarında radyo ve televizyondan emekli oldu ve 4 Rebiü'l-Evvel 1420 Hicri / 18 Haziran 1999'da Cidde'de vefat etti. Cenaze namazı Mekke'deki Büyük Camii'de kılındı ve orada defnedildi [[place/mecca|]]. Kitapları arasında "Tarihten Adamlar", "Tarihten Hikayeler", "Kutsal Mekânın Kokularından" ve sekiz ciltlik "Ali el-Tantavî'nin Anıları" bulunmaktadır. {cite:wikipedia-ali-al-tantawi-ar}
+[[award/king-faisal-prize|Kral Faysal Ödülü'nü]] aldı. {cite:wikipedia-king-faisal-prize-en} Seksenli yaşlarında radyo ve televizyondan emekli oldu ve 4 Rebiü'l-Evvel 1420 Hicri / 18 Haziran 1999'da Cidde'de vefat etti. Cenaze namazı Mekke'deki Büyük Camii'de kılındı ve orada defnedildi. Kitapları arasında "Tarihten Adamlar", "Tarihten Hikayeler", "Kutsal Mekânın Kokularından" ve sekiz ciltlik "Ali el-Tantavî'nin Anıları" bulunmaktadır. {cite:wikipedia-ali-al-tantawi-ar}
 
 ## Dijital Varlık
 

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/khasais-al-arabiyya.md}
 ---
 ## Özet
-Bu sayfa, İbn Faris'[[person/ibn-faris|in El-Sahibi'de Arapça'nın erdemi ve genişliği üzerine yazdıklarını]], İbn Cinci'nin [[person/ibn-jinni|El-Hasayis'te dilin sınırları ve dilbilgisi sınırları üzerine yazdıklarını, El-Suyuti'nin dilin kökeni hakkındaki görüşlerini ve İngiliz Ansiklopedisi'nin kök ve ölçü hakkında söylediklerini derlemektedir. Buradaki her karar yazarına atfedilir ve müze görüşler arasında yargı yapmaz]].
+Bu sayfa, İbn Faris'in El-Sahibi'de Arapça'nın erdemi ve genişliği üzerine yazdıklarını, İbn Cinci'nin El-Hasayis'te dilin sınırları ve dilbilgisi sınırları üzerine yazdıklarını, El-Suyuti'nin dilin kökeni hakkındaki görüşlerini ve İngiliz Ansiklopedisi'nin kök ve ölçü hakkında söylediklerini derlemektedir. Buradaki her karar yazarına atfedilir ve müze görüşler arasında yargı yapmaz.
 
 ## İbn Faris'in argümanı
 İbn Faris, El-Sahibi'de "Arapça Dili diller arasında en iyi ve en geniş olanıdır" başlıklı bir bölüm derler. Kanıtlar arasında, Tanrı'nın Kur'an'ı [[passage/quran-26-195|El-Şu'ara 195 ve öncesinde açık bir Arapça dili olarak tanımladığı ve]] Ar-Rahman 3 [[passage/quran-55-3|ve]] Ar-Rahman 4 [[passage/quran-55-4|'te yaratıklardan bahsetmekten ziyade hitabetlilik öğretisini önceliklendirdiği]] vardır; bu nedenle ona göre diğer tüm diller bunun altında kalır {cite:sahibi-baydun-1997 p.19}.

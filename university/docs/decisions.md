@@ -111,3 +111,11 @@ variable before it publishes any release. An agent was not permitted to edit tha
 variable (the pack checker accepts an AI-only release whatever the pin), or change the workflow so that a release
 whose manifest names no trust root skips the pin.
 
+## 12. The remaining courses released without the AI review
+
+**Chosen, at the founder's instruction of 13 December 2026 (in chat: "mark all courses released and public").** Three
+courses were complete but had not finished the review of decision 11: HIS202, QUR202 and THE201.
+They are released and public without it. Their records say `ai_review: none` and `released_by: founder`, name no
+reviewer, reviser or log, and their pages say that no AI model, scholar or other person has reviewed them. This
+amends decision 11 for these courses only. A later completed AI review replaces the record with the reviewed form
+([authoring/ai-review.md](authoring/ai-review.md)).

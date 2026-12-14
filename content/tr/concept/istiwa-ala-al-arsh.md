@@ -28,7 +28,7 @@ Bu, Al-Sha'rawi'nin ayeti okumasıdır. İnanç bilginlerinin İstiya ile ilgili
 :::
 
 ## 'Al-Ibanah' adlı eserdeki Al-Ash'ari'ye göre
-Ebu el-Hasan el-Eş'[[person/al-ashari|ri]], "El-İbanah"ta [[work/al-ibana-ashari|"Tahtta Durmak" bölümünü derler; Tanrı'nın dediği gibi Tahtında oturduğunu söyler ve Firavun'un Musa'nın Allah'ına hayranlık duyduğunu ve Müslümanların ellerini göklere doğru kaldırdığını belirten ifadesinden kanıt olarak iyi sözlerin, yükselişin ve yükselişin ayetlerini aktarır. {cite:al-ibana-ashari-dar-ibn-zaydun p. 33-34} İstiyah'ın ele geçirme ve boyun eğdirme yoluyla yorumlanmasını çürütür, bunu Mu'taziller, Jahmiyye ve Harurilere atfeder, Allah'ın her şeyin üzerinde egemen olduğunu varsayar. Eğer el-İstiwa ele geçirilirse, tahtın üzerinde münhasır bir yetkisi olmaz. {cite:al-ibana-ashari-dar-ibn-zaydun p. 34}]]
+Ebu el-Hasan el-Eş'[[person/al-ashari|ri]], "El-İbanah"ta "Tahtta Durmak" bölümünü derler; Tanrı'nın dediği gibi Tahtında oturduğunu söyler ve Firavun'un Musa'nın Allah'ına hayranlık duyduğunu ve Müslümanların ellerini göklere doğru kaldırdığını belirten ifadesinden kanıt olarak iyi sözlerin, yükselişin ve yükselişin ayetlerini aktarır. {cite:al-ibana-ashari-dar-ibn-zaydun p. 33-34} İstiyah'ın ele geçirme ve boyun eğdirme yoluyla yorumlanmasını çürütür, bunu Mu'taziller, Jahmiyye ve Harurilere atfeder, Allah'ın her şeyin üzerinde egemen olduğunu varsayar. Eğer el-İstiwa ele geçirilirse, tahtın üzerinde münhasır bir yetkisi olmaz. {cite:al-ibana-ashari-dar-ibn-zaydun p. 34}
 
 ## Görünmeyenin bağlamında
 En Merhametli Tahta oturdu, bilinen doğası bilinmiyor — O'na inanmak zorunludur ve O'nun nasıl olduğunu sormak Malik'e göre bir yeniliktir.

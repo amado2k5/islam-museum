@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/ibn-hajar-al-asqalani|İbn Hajar]], 'Nuzhat al-Nazar'[[work/nuzhat-al-nazar|da hadisi güçlendiren şeyin]] uydurma olduğuna inandığını [[concept/al-hadith-al-gharib|belirtir: eğer spekülasyon sonrası bulunursa, anlatıcıyla aynı fikirde olan göreceli bir bireydir, o zaman takipçidir; başka bir sahabeden kendisine benzeyen bir metin varsa, o şahittir ve onları aramak dikkate alınır. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68-71}]]
+[[person/ibn-hajar-al-asqalani|İbn Hajar]], 'Nuzhat al-Nazar'[[work/nuzhat-al-nazar|da hadisi güçlendiren şeyin]] uydurma olduğuna inandığını belirtir: eğer spekülasyon sonrası bulunursa, anlatıcıyla aynı fikirde olan göreceli bir bireydir, o zaman takipçidir; başka bir sahabeden kendisine benzeyen bir metin varsa, o şahittir ve onları aramak dikkate alınır. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 68-71}
 
 ## Takip ve sıralamaları
 Düzeylere göre devam: anlatıcıya olursa tamamlanmıştır; öğretmenine olursa sınırlıdır ve güçlenir. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 69}

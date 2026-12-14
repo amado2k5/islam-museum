@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Al-Kashi'nin "Okyanus Mektubu"[[person/al-kashi|]], MacCutter tarafından Temmuz 1424'te Semerkant bilimsel okyanusunda tarihlendirilen, dairenin çevresinin çapına oranını yüksek doğrulukla hesaplama üzerine bir çalışmadır. Bu, hesaplamanın anahtarı değildir; müze, her [[invention/al-kashi-pi-calculation|çemberin hesaplamasının kaynağı olduğunu iddia etmeden okyanus hesaplamasının katkısıyla ilişkilendirir {cite:kashi-mactutor Circumference treatise}]].
+Al-Kashi'nin "Okyanus Mektubu", MacCutter tarafından Temmuz 1424'te Semerkant bilimsel okyanusunda tarihlendirilen, dairenin çevresinin çapına oranını yüksek doğrulukla hesaplama üzerine bir çalışmadır. Bu, hesaplamanın anahtarı değildir; müze, her çemberin hesaplamasının kaynağı olduğunu iddia etmeden okyanus hesaplamasının katkısıyla ilişkilendirir {cite:kashi-mactutor Circumference treatise}.
 
 ## Konu ve Sonuç
 

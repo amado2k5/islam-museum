@@ -13,7 +13,7 @@ Takvimdeki tarihi okuyun ve takvimi kullanarak günleri, haftaları, ayları, ta
 Sınıf takviminizdeki bir aya bakın: günleri sayın, haftalara bakın ve tatil olup olmadığını görün. Sonra sorun: Ay tarafından hesaplanan bir takvimde ne farklıydı?
 
 ## derinleşmek
-Takvim ay cinsinden hesaplanabilir. [[concept/hijri-calendar|Hicri takvim kaydı]], Peygamber'in Mekke'den Medine'ye göçünden {cite:tarikh-khulafa-minhaj-1434} yılları sayılan bir ay takvimi olarak tanımlar. Kuveyt Fıkıh Ansiklopedisi, hilal [[concept/hilal-fiqh|teknik olarak aydan ilk gece {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} görülen şey olduğunu belirtir. Ayrıca hilalin ayın başlangıcını belirlemek için boyutuna veya küçük boyutuna dayanmadığını, bunun yerine görülme gecesinin oğlu olduğunu {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554} belirtir]].
+Takvim ay cinsinden hesaplanabilir. [[concept/hijri-calendar|Hicri takvim kaydı]], Peygamber'in Mekke'den Medine'ye göçünden {cite:tarikh-khulafa-minhaj-1434} yılları sayılan bir ay takvimi olarak tanımlar. Kuveyt Fıkıh Ansiklopedisi, hilal [[concept/hilal-fiqh|teknik olarak aydan ilk gece]] {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} görülen şey olduğunu belirtir. Ayrıca hilalin ayın başlangıcını belirlemek için boyutuna veya küçük boyutuna dayanmadığını, bunun yerine görülme gecesinin oğlu olduğunu {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554} belirtir.
 
 ## Bunu düşünün
 Ansiklopedi, ayın başının Vahiy Gecesi'nin oğlu olduğunu söyler. Bir aile neden yeni bir ayın başladığını söylemeden önce gökyüzüne bakar?

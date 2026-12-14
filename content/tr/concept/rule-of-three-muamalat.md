@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/rule-of-three-muamalat.md}
 ---
 ## Özet
-İşlemlerin İlkesi, [[work/al-jabr-wal-muqabala|Al-Khwarizmi'nin]] Al-Jabr wa Muqabal adlı kitabında kısa bir [[person/al-khwarizmi|bölümdür ve tüm insan işlemlerinin—alım-satım, takas, kiralama ve diğerleri—soru soranın söylediği dört sayıya dayandığı ortaya konur: fiyat belirleyici, fiyat, fiyat ve değer bilemeci. {cite:khwarizmi-jabr-cairo-1939 p.69}]]
+İşlemlerin İlkesi, [[work/al-jabr-wal-muqabala|Al-Khwarizmi'nin]] Al-Jabr wa Muqabal adlı kitabında kısa bir bölümdür ve tüm insan işlemlerinin—alım-satım, takas, kiralama ve diğerleri—soru soranın söylediği dört sayıya dayandığı ortaya konur: fiyat belirleyici, fiyat, fiyat ve değer bilemeci. {cite:khwarizmi-jabr-cairo-1939 p.69}
 
 ## El-Kaide
 Fiyat fiyattan 'farklı'dır, fiyat oktavdan farklıdır ve dört sayıdan üçü asla bilinmez, bir bilinmeyen ise soru soran kişinin 'ne kadar' demesiyle sorulur. {cite:khwarizmi-jabr-cairo-1939 p.69} Böylece iki farklı görünen sayı birbirleriyle çarpılır ve elde edilen sayı üçüncü görünür sayıya bölünür, geriye bilinmeyen kalır. {cite:khwarizmi-jabr-cairo-1939 p.69}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Qureyş, ilk yöntemlerden yorulan zayıflar arasında İslam'a geçenleri Mekke'de işkence etti. Her kabile, İslam'a geçenlere işkence etti, kabilesi olmayanlar ise alçaklar ve Sedat {cite:mubarakpuri-raheeq p.89} tarafından çeşitli zulme maruz kaldı {cite:mubarakpuri-raheeq p.90}. En ünlü işkenceciler arasında [[person/bilal-ibn-rabah|Bilal]], [[person/ammar-ibn-yasir|Ammar]], [[person/yasir-ibn-amir|]] Yasser, [[person/sumayya-bint-khayyat|Sümeyye]] ve [[person/khabbab-ibn-al-aratt|Khabbab]] {cite:mubarakpuri-raheeq p.90} {cite:mubarakpuri-raheeq p.91} vardı.
+Qureyş, ilk yöntemlerden yorulan zayıflar arasında İslam'a geçenleri Mekke'de işkence etti. Her kabile, İslam'a geçenlere işkence etti, kabilesi olmayanlar ise alçaklar ve Sedat {cite:mubarakpuri-raheeq p.89} tarafından çeşitli zulme maruz kaldı {cite:mubarakpuri-raheeq p.90}. En ünlü işkenceciler arasında [[person/bilal-ibn-rabah|Bilal]], [[person/ammar-ibn-yasir|Ammar]], Yasser, [[person/sumayya-bint-khayyat|Sümeyye]] ve [[person/khabbab-ibn-al-aratt|Khabbab]] {cite:mubarakpuri-raheeq p.90} {cite:mubarakpuri-raheeq p.91} vardı.
 
 ## Abu Jahl ve prosedürleri
 [[person/abu-jahl|Ebu Cehl]], İslam'ı benimseyen birini duyduğunda, zayıf olsa bile onu uyarır, azarlar, döver ve ayartırdı {cite:mubarakpuri-raheeq p.89} {cite:ibn-hisham-sira 1/320}. [[person/uthman-ibn-affan|Osman bin Affan'ın amcası]] onu palmiye yapraklarından yapılmış bir haspaya sarar ve altından duman çıkarırdı. [[person/musab-ibn-umayr|Um Mus'ab ibn Umair]] onun İslam'ını öğrendiğinde, onu aç bırakır ve evinden kovdu {cite:mubarakpuri-raheeq p.89} {cite:rahma-lil-alamin 1/57}.

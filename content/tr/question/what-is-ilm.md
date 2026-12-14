@@ -10,5 +10,5 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 İslam'da bilgi, erdem dalları arasında geniş bir bölümdür: onu aramak, bilinen kaynaklarda bir yükümlülüktür ve Kur'an, alimlerin yükseltilmesi konusundaki açıklamasıyla halkını yüceltmiştir.
 
 ## Detaylar
-Bilime giriş, [[concept/ilm|]] inanç ve hukuk alanındaki yerini sunar ve [[concept/adab|ona eşlik eden]] literatürle bağlantılıdır.
+Bilime giriş, inanç ve hukuk alanındaki yerini sunar ve [[concept/adab|ona eşlik eden]] literatürle bağlantılıdır.
 Bilgi hem dini hem de dünyevi meseleleri kapsar ve Şeriat, her ikisinden de fayda aramayı teşvik etmiştir {cite:tanzil-quran}.

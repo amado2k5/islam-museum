@@ -16,7 +16,7 @@ Halk büyük kralı eleştirdi ve bazıları şöyle dedi: "Recep'te gülümseme
 Al-Mu'azzam, Frankların şehri tekrar ele geçirip savunma olarak kullanacağından korkuyordu; ancak yıkım, Franklar gelmeden önce halkın başına geldi. Aynı yıl, Damietta halkından Franklara geçiyordu ve bu durum Levant genelinde büyük bir dehşete yol açtı {cite:shadharat-dhahab p. 66}.
 
 ## Sibt İbn el-Cevzi'nin anlatımı
-Şadharat el-Dhahab hikayesi, [[work/mirat-al-zaman|]] İbn al-Jawzi'nin torunu [[person/sibt-ibn-al-jawzi|tarafından Zaman Aynası'ndan]] alınarak 616 Hicri yılının olaylarını açar, yıkımın nedenini ve benzerliğini ekler. {cite:mirat-al-zaman-risala-2013-v22 p.236} {cite:shadharat-dhahab p.65-66}
+Şadharat el-Dhahab hikayesi, İbn al-Jawzi'nin torunu [[person/sibt-ibn-al-jawzi|tarafından Zaman Aynası'ndan]] alınarak 616 Hicri yılının olaylarını açar, yıkımın nedenini ve benzerliğini ekler. {cite:mirat-al-zaman-risala-2013-v22 p.236} {cite:shadharat-dhahab p.65-66}
 
 ### Sebep
 El-Muazzam, Damietta'da kardeşi El-Kamil'e yaklaşmıştı ve ona Frankların bir fraksiyonunun Kudüs'e saldırmaya kararlı olduğu bildirildi. Prensler harabeleri konusunda hemfikir oldular ve şöyle dediler: "Suriye askerlerden yoksundur; Franklar ele geçirirse Levant'ı yönetecekler." {cite:mirat-al-zaman-risala-2013-v22 p.236} Kudüs'te sevgili [[person/al-malik-al-aziz-banias|kardeşi Osman]] ve evin reisi İzzeddin Eybak vardı. El-Muazzam onlara harabeleri hakkında yazdı ve onlar durup "Biz onu koruyoruz" dediler. Onlara şöyle yazdı: Eğer ele geçirirlerse, içindekileri öldürür ve Şam'ı ve İslam topraklarını yönetirler, "bu yüzden zorunluluk onun yıkımına yol açtı." {cite:mirat-al-zaman-risala-2013-v22 p.236}

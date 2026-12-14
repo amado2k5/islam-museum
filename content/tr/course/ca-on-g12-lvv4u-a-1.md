@@ -34,4 +34,4 @@ Müze, Öklid'in kitabını değil, onun hakkında Arapça anlatımları sergile
 - [[person/aflatun|Platon]]: Plutarkhos'tan İbn al-Nadim ile iki farklı yaşta biyografisi.
 
 ## Bunu dene
-Öklid'in Kökenleri [[work/usul-uqlidis|]], Çeviri Hareketi [[concept/harakat-al-tarjama|ve]] Platon [[person/aflatun|'u okuyun]]. Her biri için her iddianın kaynağını yazın, sonra hangi iddiayı önce ve nerede doğrulayacağınızı belirtin.
+Öklid'in Kökenleri, Çeviri Hareketi [[concept/harakat-al-tarjama|ve]] Platon [[person/aflatun|'u okuyun]]. Her biri için her iddianın kaynağını yazın, sonra hangi iddiayı önce ve nerede doğrulayacağınızı belirtin.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Ankabut suresinin [[passage/quran-29|9. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Ankabut suresinin [[passage/quran-29|9. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Yeri: Suredeki 69 ayetten 9. ayet. Metin, Donmuş Vahiy'in Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 # La Gran Nueva: Traducción Anotada de la Trigésima Parte del Corán (Mahmoud Ayoub)
 
 ## Resumen
-*La Gran Noticia* es una traducción al inglés anotada del Juz' Amma, la última parte del Corán [[work/quran|]], junto con al-Fatiha, por Mahmoud Ayoub, publicada por la Sociedad de la Llamada Islámica de Trípoli, Libia, en 1983. {cite:gloqur-ayoub-great-tiding}
+*La Gran Noticia* es una traducción al inglés anotada del Juz' Amma, la última parte del Corán, junto con al-Fatiha, por Mahmoud Ayoub, publicada por la Sociedad de la Llamada Islámica de Trípoli, Libia, en 1983. {cite:gloqur-ayoub-great-tiding}
 
 ## El traductor
 Ayoub (1935–2021) nació en el sur del Líbano en el seno de una familia chiíta practicante; ciego, asistió a una escuela para niños ciegos dirigida por misioneros británicos y se convirtió en misionero cristiano en su juventud. Regresó al islam durante sus estudios, obtuvo un doctorado de Harvard en 1975 y se convirtió en profesor de estudios islámicos en la Universidad de Temple. {cite:gloqur-ayoub-great-tiding}

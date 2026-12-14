@@ -256,7 +256,7 @@ for (const st of studios) {
   }
 }
 const manifest = { built: new Date().toISOString(), target, stamp, pages, lessons, courses: cov.courses, specified: cov.specified, lessonsPlanned: cov.lessons, lessonsWritten: cov.written, words: cov.words };
-if (target === "preview") { manifest.notice = "PREVIEW BUILD: unreviewed drafts, labelled as such"; }
+if (target === "preview") { manifest.notice = "PREVIEW BUILD: unreviewed drafts, labelled as such"; write("PREVIEW-NOT-FOR-RELEASE.txt", "This folder is a preview build of unreviewed drafts. It must never be deployed as a release.\n"); }
 write("release.json", JSON.stringify(manifest, null, 2));
 
 if (missing.size) console.log(`interface keys with no text: ${[...missing].join(", ")}`);

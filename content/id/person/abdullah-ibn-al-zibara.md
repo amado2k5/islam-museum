@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 [[person/abdullah-ibn-al-zibara|Abdullah ibn al-Zuba'ari]] (dengan kasra di zay) ibn Qays ibn Adi al-Sahmi al-Qurashi, ibunya adalah Atikah bint Abdullah ibn Amr ibn Wahb ibn Hudhafah ibn Jumah {cite:ibn-hajar-isaba p.875}. "Ia termasuk di antara Quraisy yang paling puitis, dan ia keras terhadap Muslim, lalu ia memeluk Islam selama penaklukan" {cite:ibn-hajar-isaba p.875}.
 
 ## Setelah Penaklukan
-Ibn Ishaq bersabda: Ketika Nabi menaklukkan [[event/conquest-of-mecca|Mekah]], Hubayrah ibn Abi Wahb dan Abdullah ibn al-Zuba'ari melarikan diri ke Najran. Hassan membaca [[person/hassan-ibn-thabit|]] ayat-ayat, dan Abdullah sampai pada titik itu lalu kembali serta memeluk Islam {cite:ibn-hajar-isaba p.875}.
+Ibn Ishaq bersabda: Ketika Nabi menaklukkan [[event/conquest-of-mecca|Mekah]], Hubayrah ibn Abi Wahb dan Abdullah ibn al-Zuba'ari melarikan diri ke Najran. Hassan membaca ayat-ayat, dan Abdullah sampai pada titik itu lalu kembali serta memeluk Islam {cite:ibn-hajar-isaba p.875}.
 
 ## Puisinya dalam Islamnya
 Di antara puisinya ketika memeluk Islam adalah bahwa dia berkata kepada Nabi bahwa lidahnya "tidak pernah terbelah ketika aku mandul," dan bahwa dia mengikuti seiring dengan Setan dalam dosa-dosa kesalahan, lalu berkata bahwa hari ini hatinya percaya kepada Nabi Muhammad {cite:ibn-hajar-isaba p.875}.

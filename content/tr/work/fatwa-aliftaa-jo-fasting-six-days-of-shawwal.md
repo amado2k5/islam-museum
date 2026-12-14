@@ -2,13 +2,13 @@
 id: work/fatwa-aliftaa-jo-fasting-six-days-of-shawwal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-fasting-six-days-of-shawwal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/work/fatwa-aliftaa-jo-fasting-six-days-of-shawwal.md}
 ---
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi, Müslümanların [[group/general-iftaa-department-jordan|anlattığı bir hadise dayanarak, Şevval'ın altıncı gününde oruç]] tutmakla ilgili bir soru, Ürdün Genel Fetva Dairesi [[person/muslim-ibn-al-hajjaj|'nin Sünnet olduğunu belirtti; bu hadise göre Ramazan]] 'ı 6 Şevval'de takip eden kişi ömür boyu oruç tutmak gibidir. {cite:aliftaa-jo fatwa 4176}
+Ürdün Genel Fetva Dairesi'nin [[group/general-iftaa-department-jordan|Sünnet olduğunu]] yanıtladığı ve [[person/muslim-ibn-al-hajjaj|Müslüman]] tarafından anlatılan bir hadise dayanarak, Ramazan'ı 6 Şevval'de takip eden kişinin ömür boyu oruç tutmak gibi olduğu yönündeki bir hadise dayandığı bir soru. {cite:aliftaa-jo fatwa 4176}
 
 ## Soru
 

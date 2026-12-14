@@ -2,13 +2,13 @@
 id: question/must-al-fatiha-be-recited-in-every-raka
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/must-al-fatiha-be-recited-in-every-raka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-13, source: content/en/question/must-al-fatiha-be-recited-in-every-raka.md}
 ---
 
 ## Resumen
 
-En el segundo capítulo de su comentario sobre al-Fatiha, «sobre su revelación y sus sentencias», [[person/al-qurtubi|al-Qurtubi]] plantea veinte preguntas, entre ellas si es necesario recitarlo en la oración. {cite:jami-ahkam-quran-resala-v1 p.176} Cita las opiniones de los juristas de [[person/ibn-abd-al-barr|al-Tamhid y al-Istidhkar de Ibn Abd al-Barr y otras obras, y luego da su preferencia. {cite:jami-ahkam-quran-resala-v1 p.181} {cite:jami-ahkam-quran-resala-v1 p.182}]]
+En el segundo capítulo de su comentario sobre al-Fatiha, «sobre su revelación y sus fallos», [[person/al-qurtubi|al-Qurtubi]] plantea veinte preguntas, entre ellas si es necesario recitarlo en la oración. {cite:jami-ahkam-quran-resala-v1 p.176} Cita las opiniones de los juristas de al-Tamhid y al-Istidhkar de [[person/ibn-abd-al-barr|Ibn Abd al-Barr]] y otras obras, y luego da su preferencia. {cite:jami-ahkam-quran-resala-v1 p.181} {cite:jami-ahkam-quran-resala-v1 p.182}
 
 ## Lo que se ha acordado
 

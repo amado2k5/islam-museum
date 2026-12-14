@@ -2,8 +2,8 @@
 id: listing/bank-albilad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/listing/bank-albilad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/listing/bank-albilad.md}
 ---
 
 ## Résumé
@@ -13,7 +13,7 @@ Bank Albilad est une banque islamique saoudienne, une société par actions dont
 Les frères Mohammed et Abdullah Ibrahim Al Subeaei sont des parties prenantes importantes. {cite:wikipedia-bank-albilad-en} En février 2021, Nasser Mohammed Al-Subeaei a été nommé président. {cite:wikipedia-bank-albilad-en} En mai 2022, les actionnaires ont approuvé une augmentation de leur capital à 10 milliards de sar sar par une émission d'actions un pour trois. {cite:wikipedia-bank-albilad-en}
 
 ## Classements
-Elle s'est classée 16e dans [[award/forbes-middle-east-lists|la liste des 30 banques les plus valorisées 2025 de Forbes pour le Moyen-Orient et 38e dans le Top 100 des entreprises cotées. {cite:wikipedia-bank-albilad-en} {cite:forbes-middle-east-lists-2025}]]
+Elle s'est classée 16e dans la liste des 30 banques les plus précieuses 2025 [[award/forbes-middle-east-lists|de Forbes]] Moyen-Orient et la 38e dans le Top 100 des entreprises cotées. {cite:wikipedia-bank-albilad-en} {cite:forbes-middle-east-lists-2025}
 
 ## Références
 - Wikipédia en anglais, « Bank Albilad », révision 1381103539. {cite:wikipedia-bank-albilad-en}

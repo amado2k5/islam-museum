@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi, Ürdün Genel Fetva Dairesi tarafından gürültülü yerlerde, örneğin pazarlarda, mekâna uygun ve zarar vermeyen, gürültülü yerlerde [[group/general-iftaa-department-jordan|hoparlörlerden yüksek sesle zikr edilmesinin izin verildiğini, kalabalık yerleşim alanlarında ise sakinliklerine aykırı yüksek sesin izin verilmediğini, çünkü rahatsızlık ve zarar yasak olduğunu belirtmiştir. {cite:aliftaa-jo fatwa 3778}]]
+Ürdün Genel Fetva Dairesi, Ürdün Genel Fetva Dairesi tarafından gürültülü yerlerde, örneğin pazarlarda, mekâna uygun ve zarar vermeyen, gürültülü yerlerde hoparlörlerden yüksek sesle zikr edilmesinin izin verildiğini, kalabalık yerleşim alanlarında ise sakinliklerine aykırı yüksek sesin izin verilmediğini, çünkü rahatsızlık ve zarar yasak olduğunu belirtmiştir. {cite:aliftaa-jo fatwa 3778}
 
 ## Soru
 

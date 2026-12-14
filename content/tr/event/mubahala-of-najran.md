@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/mubahala-of-najran.md}
 ---
 ## Özet
-Necran Mubahalası, peygamberlik döneminde İslam ile Hristiyanlık arasındaki en ünlü tartışmadır: Necran'dan bir piskopos heyeti [[place/najran|]], peygamberin İsa'nın ilahi olduğunu tartışır, böylece Kur'an kanıt olarak vahyedilir, ardından her iki taraf da Bahala'ya davet edilir ve Hristiyanlar barışır. {cite:ibn-hisham-sira 1/573-577}
+Necran Mubahalası, peygamberlik döneminde İslam ile Hristiyanlık arasındaki en ünlü tartışmadır: Necran'dan bir piskopos heyeti, peygamberin İsa'nın ilahi olduğunu tartışır, böylece Kur'an kanıt olarak vahyedilir, ardından her iki taraf da Bahala'ya davet edilir ve Hristiyanlar barışır. {cite:ibn-hisham-sira 1/573-577}
 
 ## Heyetin geçmişi ve kimler katıldı
 10 Hicri yılında, Necran'dan yaklaşık altmış süvarlıdan oluşan bir heyet geldi; bunlar arasında liderleri Abdülmesih, Seyyid el-Ayham ve okullarının başı Ebu Haritha bin Alkama ile kardeşi veya kuzenleri de vardı. Bazı rivayetlere göre Ebu Haritha daha sonra İslam'a geçmişti. Öğle vakti camiye indiler, Peygamber doğuya doğru namaz kılmalarına izin verdi, sonra oturdular {cite:ibn-hisham-sira 1/573-574}.

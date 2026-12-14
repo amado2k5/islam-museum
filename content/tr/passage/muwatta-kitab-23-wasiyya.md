@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-kitab-23-wasiyya.md}
 ---
 ## Özet
-Vasiyetnameler Kitabı, [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi'nin]] [[person/malik-ibn-anas|Malik ibn Anas'tan]] rivayet ettiği Al- [[work/muwatta-malik|Muwatta'nın yirmi üçüncü kitabıdır]] ve Beşar Awad Maarouf'un (1997) baskısında ikinci ciltte yer almaktadır. PDF dosya numaralandırmasına göre 309-321. sayfaları kapsar ve on bölümde 26 numaralı metin (2214-2239) içerir. Mirasın üçte birini aşan vasiyetler, bir mirasçının mirastan neleri alamayacağı ve çocuklara yapılan bağışlar konularını ele alır [[concept/wasiyya|]]. ([[concept/hiba|{cite:muwatta-maruf-1997 p.309}]]) {cite:muwatta-maruf-1997 p.321}
+Vasiyetnameler Kitabı, [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi'nin]] [[person/malik-ibn-anas|Malik ibn Anas'tan]] rivayet ettiği Al- [[work/muwatta-malik|Muwatta'nın yirmi üçüncü kitabıdır]] ve Beşar Awad Maarouf'un (1997) baskısında ikinci ciltte yer almaktadır. PDF dosya numaralandırmasına göre 309-321. sayfaları kapsar ve on bölümde 26 numaralı metin (2214-2239) içerir. Mirasın üçte birini aşan vasiyetler, bir mirasçının mirastan neleri alamayacağı ve çocuklara yapılan bağışlar konularını ele alır. ({cite:muwatta-maruf-1997 p.309}) {cite:muwatta-maruf-1997 p.321}
 
 ## Kitabın derlediği şeyler
 - **Vasiyetname Yapma Emri ve Zayıf ve Küçükler İçin İzin Verilebilirliği** (2214–2218): Vasiyetname yazmak, vasiyetçinin vasiyetnamesinde neleri değiştirebileceği ve küçüklerin, zayıfların ve müsriflerin vasiyetnamesi. {cite:muwatta-maruf-1997 p.309} {cite:muwatta-maruf-1997 p.311}
@@ -21,4 +21,4 @@ Mülk sahibi mirasçılardan biri olarak kabul edilir ve vasiyet, mirasçı tara
 Araştırmacı, İbn Abdülberr'in Sa'd ibn Abi Vakkas hadisinin rivayet zinciri hakkındaki ifadesini ve el-Zühri'nin hadisin çeşitli kısımları hakkındaki ifadesini aktarıyor. Ayyub, Ubeyd Allah ibn Ömer ve diğerlerinin Nafi'den rivayet ettiği vasiyet hadisiyle ilgili nakletlerinin tutarlı olduğunu belirtiyor. {cite:muwatta-maruf-1997 p.312} {cite:muwatta-maruf-1997 p.309}
 
 ## Müzedeki konumu
-Kitaptaki her metnin kendine ait bir kaydı vardır; bu kayıtta metnin ana rivayetçisi ve bölümü belirtilir, hadisin müze terminolojisiyle özeti verilir ve gerektiğinde editörün yorumu eklenir. Kitaptaki hukuki hükümler [[concept/wasiyya|bölümüne bakınız. {cite:muwatta-maruf-1997 p.309}]]
+Kitaptaki her metnin kendine ait bir kaydı vardır; bu kayıtta metnin ana rivayetçisi ve bölümü belirtilir, hadisin müze terminolojisiyle özeti verilir ve gerektiğinde editörün yorumu eklenir. Kitaptaki hukuki hükümler [[concept/wasiyya|bölümüne bakınız.]] {cite:muwatta-maruf-1997 p.309}

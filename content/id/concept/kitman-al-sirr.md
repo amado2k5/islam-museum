@@ -2,11 +2,11 @@
 id: concept/kitman-al-sirr
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/kitman-al-sirr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/concept/kitman-al-sirr.md}
 ---
 ## Ringkasan
-Sheikh Omar Abdul Kafi menganggap menghafal rahasia sebagai kepercayaan utama [[concept/amanah|]], dan ia memberikan contoh uang yang dipercayakan seseorang kepada teman dan mengembalikannya pada waktu yang ditentukan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}
+Sheikh Omar Abdelkafi menganggap menghafal rahasia sebagai yang utama [[concept/amanah|percaya]], dan ia memberikan contoh uang yang seseorang setorkan kepada teman dan mengembalikannya pada waktu yang ditentukan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}
 Sheikh mengutuk pengungkapan apa yang terjadi di rumah dan pertemuan, dan percaya bahwa apa yang terjadi di pertemuan adalah kepercayaan yang tidak bisa diputuskan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:23:30}
 
 ## Pendapat Sheikh: Mengungkap rahasia rumah tangga

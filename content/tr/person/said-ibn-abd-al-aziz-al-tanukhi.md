@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Said ibn Abdülaziz el-Tanukhi, Ebu Muhammed. El-Şirazi'ye göre, el-Evzai ile birlikte ve ondan sonra Suriye halkının bir hukukçusu. {cite:tabaqat-fuqaha-abbas-1981 p.41}
 
 ## Ölümü
-Hicri 166 yılında {cite:tabaqat-fuqaha-abbas-1981 p.41} Şam'da öldü. Şam'da yaşadı [[place/damascus|]]. Bu yaklaşık olarak MS 782 yılına denk gelir ve dönüşüm buradan türetilir. {cite:tabaqat-fuqaha-abbas-1981 p.41}
+Hicri 166 yılında {cite:tabaqat-fuqaha-abbas-1981 p.41} Şam'da öldü. Şam'da yaşadı. Bu yaklaşık olarak MS 782 yılına denk gelir ve dönüşüm buradan türetilir. {cite:tabaqat-fuqaha-abbas-1981 p.41}
 
 ## Araştırmacılar İçin Notlar
 - Bu materyal yalnızca "Tabaqat al-Fuqaha"dan alınmıştır. Ek bir kaynağa ihtiyaç duymaktadır.

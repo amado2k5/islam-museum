@@ -30,7 +30,7 @@ Makalede, [[person/abida-parvin|Abida Parveen]]'in "Man Kent Mola"yı onlardan �
 
 ## Onurlar
 
-Tüm topluluk [[award/pride-of-performance|1978'de Pakistan Cumhurbaşkanı tarafından Mükemmellik Madalyası aldı ve Maqbool Ahmed Sabri, 2005 yılında Madhya Pradesh Hükümeti'nden Tansen Saman Ödülü'nü aldı. {cite:wikipedia-sabri-brothers-en}]]
+Tüm topluluk 1978'de Pakistan Cumhurbaşkanı tarafından Mükemmellik Madalyası aldı ve Maqbool Ahmed Sabri, 2005 yılında Madhya Pradesh Hükümeti'nden Tansen Saman Ödülü'nü aldı. {cite:wikipedia-sabri-brothers-en}
 
 ## Dijital Varlık
 

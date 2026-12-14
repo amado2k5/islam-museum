@@ -14,7 +14,7 @@ Mescidin [[building/masjid-al-haram|müezzini ve müezzinlerinin şeyhi Ali Ahme
 
 ## Doğum
 
-1366 Hicri yılında Mekke'de [[place/mecca|doğdu. Kaynaklar Gregoryen yılına göre değişiklik göstermektedir: Wikidata 5 Temmuz 1945 tarihini vermektedir, İngilizce makale 5 Temmuz 1947 tarihini vermektedir ve Arapça makale metninde 1366 Hicri yılını 1945 yılına, kutuda ise 1947 yılına bağlar; müze görüşlerden bahseder ancak onları desteklemez. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikidata-ali-ahmad-mulla}]]
+1366 Hicri yılında Mekke'de doğdu. Kaynaklar Gregoryen yılına göre değişiklik göstermektedir: Wikidata 5 Temmuz 1945 tarihini vermektedir, İngilizce makale 5 Temmuz 1947 tarihini vermektedir ve Arapça makale metninde 1366 Hicri yılını 1945 yılına, kutuda ise 1947 yılına bağlar; müze görüşlerden bahseder ancak onları desteklemez. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikidata-ali-ahmad-mulla}
 
 ## Eğitim
 

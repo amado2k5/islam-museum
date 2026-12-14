@@ -13,7 +13,7 @@ Bu ders, sorular sorarak ve sonuçlar çıkararak veri setlerini okumanızı ist
 İki tezgah sayısına bakın. Hangisi daha büyük? Sayıların cevapladığı bir soru ve cevaplamadığınız bir soru yaz. Daha fazla bilgiye kim ihtiyaç duyabilir ki?
 
 ## derinleşmek
-Tezgah ve köy sayımında [[event/egypt-census-837|, 837 Hicri yılı için Şadharat al-Dhahab, İskenderiye ve Mısır köylerinde dokuma sayısından bahseder ve bunu öncekilerle karşılaştırır {cite:shadharat-dhahab p. 226}. İskenderiye'de sekiz yüz tezgah vardı ve on sekizinci yüzyılın sonunda on dört bin tezgah vardı. Ordu kitabı Mısır'daki köyleri saydı; bunların sayısı iki bin yetmiş idi ve erken Fatımi devletinde on bin köy {cite:shadharat-dhahab p. 226} vardı. Kayıtlarda sayıların yalnızca kaynaktan alındığı ve ek bir kaynak gerektiği belirtilir. Nüfus sayımı kimin emrettiği veya nedeni belirtilmemiştir]].
+Tezgah ve köy sayımında, 837 Hicri yılı için Şadharat al-Dhahab, İskenderiye ve Mısır köylerinde dokuma sayısından bahseder ve bunu öncekilerle karşılaştırır {cite:shadharat-dhahab p. 226}. İskenderiye'de sekiz yüz tezgah vardı ve on sekizinci yüzyılın sonunda on dört bin tezgah vardı. Ordu kitabı Mısır'daki köyleri saydı; bunların sayısı iki bin yetmiş idi ve erken Fatımi devletinde on bin köy {cite:shadharat-dhahab p. 226} vardı. Kayıtlarda sayıların yalnızca kaynaktan alındığı ve ek bir kaynak gerektiği belirtilir. Nüfus sayımı kimin emrettiği veya nedeni belirtilmemiştir.
 
 ## Bunu düşünün
 Buradaki sayılar tek bir kitaptan alınmıştır. İkinci kitapta bahsediliyorsa neden daha yüksek bir sayıya güveniyoruz ve ikinci kitap başka bir sayı belirtirse ne yapıyoruz?

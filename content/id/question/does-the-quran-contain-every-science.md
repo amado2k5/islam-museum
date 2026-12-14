@@ -2,11 +2,11 @@
 id: question/does-the-quran-contain-every-science
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/question/does-the-quran-contain-every-science.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/question/does-the-quran-contain-every-science.md}
 ---
 ## Ringkasan
-Isu ini berkaitan dengan luasnya [[concept/ulum-al-quran|ilmu Al-Qur'an]]: [[person/badr-al-din-al-zarkashi|Al-Zarkashi]] memulai pembuktian dengan pernyataan Abu Bakr ibn al-Arabi tentang banyaknya ilmu Al-Qur'an, dan [[person/al-suyuti|'Al-Itqan' (Aqqan) Al-Suuti sebagai jenis pengetahuan yang berasal dari Al-Qur'an, menyatakan bahwa Kitab Allah mencakup segalanya, dan pandangan ini dikritik oleh studi akademis terbaru. {cite:burhan-dar-al-hadith-2006 p.11} {cite:thaqafat-al-mufassir-zarkashi-alexandria p.145} {cite:thaqafat-al-mufassir-zarkashi-alexandria p.146}]]
+Isu ini terkait dengan luasnya [[concept/ulum-al-quran|ilmu Al-Qur'an]]: [[person/badr-al-din-al-zarkashi|al-Zarkashi memulai]] al-Burhan dengan pernyataan Abu Bakr ibn al-Arabi tentang jumlah ilmu Al-Qur'an, dan [[person/al-suyuti|Al-Suuti tentang]] dalam 'Itqan' sebagai jenis ilmu yang berasal dari Al-Qur'an, di mana ia mengatakan bahwa Kitab Allah mencakup segalanya. Pandangan ini telah dikritik dalam sebuah studi akademis terbaru. {cite:burhan-dar-al-hadith-2006 p.11} {cite:thaqafat-al-mufassir-zarkashi-alexandria p.145} {cite:thaqafat-al-mufassir-zarkashi-alexandria p.146}
 
 ## Pernyataan Ibn al-Arabi seperti dalam pengantar bukti
 Muhammad Rizq Satur melaporkan bahwa Hakim Abu Bakr ibn al-Arabi menyebutkan dalam 'Qanun al-Ta'wil' bahwa jumlah ilmu Al-Qur'an adalah lima puluh ilmu, empat ratus tujuh ribu tujuh puluh ribu, menurut jumlah kata Al-Qur'an, dikalikan empat, karena menurut beberapa generasi awal, setiap kata memiliki kata yang tampak dan tersembunyi, tunggal dan terputus-putus, dan ini belum termasuk struktur dan hubungannya, yang hanya Tuhan yang dapat sebutkan. {cite:burhan-dar-al-hadith-2006 p.11} Kemudian ia menganggap akarnya tiga: monoteisme, ingatan, dan keputusan. {cite:burhan-dar-al-hadith-2006 p.11}

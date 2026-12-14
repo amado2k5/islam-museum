@@ -14,4 +14,4 @@ Al-Ma'mun onunla savaşmak için dört binden [[person/tahir-ibn-al-husayn|az ad
 Al-Suyuti, haberin Al-Amin'e balık avlarken geldiğini, bu yüzden muhbire onu rahat bırakmasını söylediğini anlatır; çünkü Kathra iki balık yakalamış ama hiçbir şey yakalayamamıştır. {cite:tarikh-khulafa-minhaj-1434 p. 475}
 
 ## Al-Dinawari'de
-El-Dinaweri, [[person/abu-hanifa-al-dinawari|Ali ibn İsa ibn Mahan'ın altmış bin adamla yürüdüğünü, Tahir ibn al-Hüseyin'in yaklaşık on bin adamla yürüdüğünü ve Ali'nin zırhını delip geçen bir okla vurularak öldüğünü anlatır. {cite:akhbar-tiwal-amir p. 396} {cite:akhbar-tiwal-amir p. 397} {cite:akhbar-tiwal-amir p. 398}]]
+El-Dinaweri, Ali ibn İsa ibn Mahan'ın altmış bin adamla yürüdüğünü, Tahir ibn al-Hüseyin'in yaklaşık on bin adamla yürüdüğünü ve Ali'nin zırhını delip geçen bir okla vurularak öldüğünü anlatır. {cite:akhbar-tiwal-amir p. 396} {cite:akhbar-tiwal-amir p. 397} {cite:akhbar-tiwal-amir p. 398}

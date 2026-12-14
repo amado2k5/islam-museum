@@ -14,7 +14,7 @@ Farouk Abdulrahman Hadrawi (10 Ramazan 1365 Hicri / 7 Ağustos 1946 doğumlu), [
 
 ## Köken
 
-Taif [[place/taif|' te]] doğdu ve çocukluğunu Mekke'nin El-Şamiye mahallesinin güneyinde [[place/mecca|]] geçirdi; babasının evi olan lider Abdul Rahman Hadrawi'nin evi Cebel Hindi Kalesi'nin önünde, kuzey tarafında Mescid'e bakıyordu. Haram'ın müezzinlerinin seslerine kulakları açıldı ve Yaqub Shaker, Hassan Labbani, Abdullah Basnawi, Salih Faydah ve Abdulrahman Muezzin'den etkilendi. {cite:wikipedia-farouk-hadrawi-ar}
+Taif [[place/taif|' te]] doğdu ve çocukluğunu Mekke'nin El-Şamiye mahallesinin güneyinde geçirdi; babasının evi olan lider Abdul Rahman Hadrawi'nin evi Cebel Hindi Kalesi'nin önünde, kuzey tarafında Mescid'e bakıyordu. Haram'ın müezzinlerinin seslerine kulakları açıldı ve Yaqub Shaker, Hassan Labbani, Abdullah Basnawi, Salih Faydah ve Abdulrahman Muezzin'den etkilendi. {cite:wikipedia-farouk-hadrawi-ar}
 
 1371 Hicri'de El-Aziziye İlkokulu'na katıldı ve önce Suudi Okulu'nda, sonra El-Rahmaniye Orta Okulunda ve ardından El-Aziziye Ortaokulu'nda Muhammed Amin Mirdad'ın yanında Kur'an'ın bazı bölümlerini ezberledi. {cite:wikipedia-farouk-hadrawi-ar}
 

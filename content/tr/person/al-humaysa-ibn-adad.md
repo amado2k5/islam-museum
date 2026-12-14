@@ -13,7 +13,7 @@ El-Humeyse bin Adad — Peygamber'in soyundan Adnan'dan İsmail'e doğru yüksel
 Dizide Adad ibn Adad ile Adad arasında yer alır: "Adnan ibn Adad ibn Adad ibn Al-Humaysa' ibn Salman ibn Awf ibn Buz ibn Qamawal ibn Abi ibn al-Awwam ibn Nashid ibn Haza ibn Baldas ibn Yadlaf ibn Tabikh ibn Jahim ibn Nahir ibn Makhi ibn Ais ibn 'Abq ibn Dha'id ibn Nabat ibn Mashih ibn al-Nashtan ibn Adr ibn al-Dhar' ibn Abd ibn Ahmar ibn Nabit ibn Qaydar ibn İsmail ibn İbrahim. Bu, Ibn Sa'd ve al-Tabari'nin aktardığı anlatımdır, bazı isimlerde farklılıklar vardır {cite:tabaqat-ibn-sad} {cite:tarikh-al-tabari}.
 
 ## Soy araştırmacılarının kuralı
-[[concept/waqf-al-nasab-inda-maadd|]] Biyografi ve soybilim alimleri Peygamber'in soyunu üç bölüme ayırır: Adnan ile kabul edilir ve 'Adnan'dan İbrahim'e' ile bunu söyleyenler arasında anlaşmazlık vardır. İbrahim'den Adem'e {cite:mubarakpuri-raheeq p.48-49} ilgili yanlış konular olduğu konusunda hiç şüphe yoktur. Bu ikinci kategoridir. Birçok soybilimci, Ma'ad ibn Adnan'da 'soybilimciler soy duraklaması hakkında yalan söyledi' hadisi için duraklar.
+ Biyografi ve soybilim alimleri Peygamber'in soyunu üç bölüme ayırır: Adnan ile kabul edilir ve 'Adnan'dan İbrahim'e' ile bunu söyleyenler arasında anlaşmazlık vardır. İbrahim'den Adem'e {cite:mubarakpuri-raheeq p.48-49} ilgili yanlış konular olduğu konusunda hiç şüphe yoktur. Bu ikinci kategoridir. Birçok soybilimci, Ma'ad ibn Adnan'da 'soybilimciler soy duraklaması hakkında yalan söyledi' hadisi için duraklar.
 
 ## Genç ziyaretçiler için
 El-Humeyse bin Addad, Peygamber'in atalarının Adnan ile İsmail arasındaki soyundan bir isimdir; alimler, bu soyun farklı rivayetleri nedeniyle bu soyun bir kısmını doğrulamamaktadır.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Banu Abdüldar'dan Kabe'nin bekçisi; Müslüman ordusuyla birlikte [[event/battle-of-hunayn|yeni bir İslam öncesi dönem ve gizli bir düşman olan Hunayn'a gitti]]. Peygamber, Uhud'da öldürülen babası ve amcası için intikam olarak öldürüldü; Allah Peygamberini korudu, ona seslendi ve göğsünü okşadı, böylece İslam'ı benimsedi ve yerine savaştı {cite:ibn-hisham-saqqa 4/88}.
+Banu Abdüldar'dan Kabe'nin bekçisi; Müslüman ordusuyla birlikte yeni bir İslam öncesi dönem ve gizli bir düşman olan Hunayn'a gitti. Peygamber, Uhud'da öldürülen babası ve amcası için intikam olarak öldürüldü; Allah Peygamberini korudu, ona seslendi ve göğsünü okşadı, böylece İslam'ı benimsedi ve yerine savaştı {cite:ibn-hisham-saqqa 4/88}.
 
 ## Haneen'de İslam'a geçiş haberi
 İbn İshak, Şeybe bin Osman tarafından rivayet edilmiştir: Halkın Allah'ın Elçi'nden ayrıldığını görünce dedim ki: Bugün Muhammed'den intikam alacağım. Arkasından yaklaşıp kılıcımla vurmak istedim. Bir kayan yıldız bana yıldırım gibi çarptı, irkildim ve götürüldüm. Peygamber bana döndü ve dedi ki: "Ey yaşlı adam, bana yaklaş." Yaklaştım, elini göğsüme koydum ve Allah bana kendisinden daha çok sevdiğim bir yaratılış yaratana kadar kaldırmadım. Sonra o: "Savaş," dedi, ben de ilerledim ve önünde savaştım {cite:ibn-hisham-saqqa 4/88}.

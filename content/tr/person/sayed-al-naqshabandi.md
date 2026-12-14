@@ -18,7 +18,7 @@ Daqahliya'daki Damira köyünün El-Şakika mahallesinde doğdu. Ailesi, on yaş
 
 ## Yolculuk
 
-1955'te Tanta'ya yerleşti ve şöhreti Mısır ve Arap dünyasına yayıldı. [[person/hafez-al-assad|Hafız Esad'ın daveti üzerine Halep, Hama ve Şam'da dini etkinliklerde sahne aldı]]. Ayrıca Abu Dabi, Ürdün, İran, Yemen, Endonezya, Fas, Körfez ülkeleri ve Afrika ile Asya'daki birçok ülkeyi ziyaret etti ve beş kez Hac ibadetini yerine getirdi. {cite:wikipedia-sayed-al-naqshabandi-ar}
+1955'te Tanta'ya yerleşti ve şöhreti Mısır ve Arap dünyasına yayıldı. Hafız Esad'ın daveti üzerine Halep, Hama ve Şam'da dini etkinliklerde sahne aldı. Ayrıca Abu Dabi, Ürdün, İran, Yemen, Endonezya, Fas, Körfez ülkeleri ve Afrika ile Asya'daki birçok ülkeyi ziyaret etti ve beş kez Hac ibadetini yerine getirdi. {cite:wikipedia-sayed-al-naqshabandi-ar}
 
 1966 yılında İmam Hüseyin Camii'nde radyo yayıncısı Ahmed Farag ile tesadüfen karşılaştı ve onunla "Allah'ın Kucağında" programı için kayıt yaptı. Daha sonra, akşam namazından sonra her gün yayınlanan "Dua" programı için birçok dua kaydetti. Ayrıca "Allah'ın En Güzel İsimlerinin Işığında" programına da katıldı. 1967'de radyoya katıldı ve geride zengin bir ilahi, dua ve bazı kıraatler mirası bıraktı. Şarkıları Mahmud El-Şerif, Seyyid Mekawy, Baligh Hamdi, Ahmed Sedky ve Helmy Amin tarafından bestelendi. {cite:wikipedia-sayed-al-naqshabandi-ar}
 

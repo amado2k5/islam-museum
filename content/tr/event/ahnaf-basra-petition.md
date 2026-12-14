@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ahnaf-basra-petition.md}
 ---
 ## Özet
-El-Ahnaf bin Kays [[person/al-ahnaf-ibn-qays|]], Basra'dan bir heyetle [[person/umar-ibn-al-khattab|birlikte Ömer bin El-Hattab'a geldi]] ve durumlarını ona sundu. Ömer daha sonra onların soyundan gelenleri verdi ve bir nehir kazılmasını emretti. {cite:futuh-buldan-maarif-1407}
+El-Ahnaf bin Kays, Basra'dan bir heyetle [[person/umar-ibn-al-khattab|birlikte Ömer bin El-Hattab'a geldi]] ve durumlarını ona sundu. Ömer daha sonra onların soyundan gelenleri verdi ve bir nehir kazılmasını emretti. {cite:futuh-buldan-maarif-1407}
 
 ## Al-Wafd
 Ömer heyetin adamlarına teker teker sordu, evin yanında oturan El-Ahnaf ise konuşmadı. Ömer ona bir şeye ihtiyacı olup olmadığını sordu. {cite:futuh-buldan-maarif-1407}

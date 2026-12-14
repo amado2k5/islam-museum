@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Ringkasan
 
-Risalah Ibn Muadh [[person/ibn-muadh-al-jayyani|]] tentang Senja adalah karya abad kesebelas yang menghubungkan cahaya pertama dengan perkiraan ketinggian atmosfer. Label Arabnya deskriptif; Smith mencatat usulan untuk merekonstruksi alamat dari gambar kata Arab dalam bahasa Latin, bukan salinan asli yang ditemukan oleh museum. Teks ini dikenal sebagai Liber de crepusculis dalam terjemahan Latin {cite:smith-muadh-twilight-1992 abstract-and-note3}.
+Risalah Ibn Muadh tentang Senja adalah karya abad kesebelas yang menghubungkan cahaya pertama dengan perkiraan ketinggian atmosfer. Label Arabnya deskriptif; Smith mencatat usulan untuk merekonstruksi alamat dari gambar kata Arab dalam bahasa Latin, bukan salinan asli yang ditemukan oleh museum. Teks ini dikenal sebagai Liber de crepusculis dalam terjemahan Latin {cite:smith-muadh-twilight-1992 abstract-and-note3}.
 
 ## Konten dan Parameter
 

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 El-Maqri'ye göre, Süleyman'ın Sofrası, Endülüs'ün fethi sırasında ganimetlerde ortaya çıkan tuhaflıklardan biridir. [[person/tariq-ibn-ziyad|Tariq bin Ziyad]], Toledo Kilisesi'nde bunu okumuştur. {cite:nafh-tib-maqqari p.171}
 
 ## Köken
-Bazı tarihçiler, [[person/musa-ibn-nusayr|Musa ibn Nusayr'ın Marda Kilisesi'nde yaptığı birkaç inciyle birlikte, bu incilerin]] el-Endülüs sahibinin Kudüs'teki ganimetlerinin bir parçası olduğunu belirtir. O kralın adı Brian'dı ve Bakhtaneser ile birlikte fetih sırasında yer aldı ve olaya dahil oldu. {cite:nafh-tib-maqqari p.171}
+Bazı tarihçiler, Musa ibn Nusayr'ın Marda Kilisesi'nde yaptığı birkaç inciyle birlikte, bu incilerin el-Endülüs sahibinin Kudüs'teki ganimetlerinin bir parçası olduğunu belirtir. O kralın adı Brian'dı ve Bakhtaneser ile birlikte fetih sırasında yer aldı ve olaya dahil oldu. {cite:nafh-tib-maqqari p.171}
 
 ## Açıklama
 Yeşil peridottan yapıldığı, kenarları ve ayakları onlardan yapıldığı söylenir, üç yüz altmış beş adamı vardı ve Toledo Kilisesi'ne yerleştirildi. {cite:nafh-tib-maqqari p.325-326}

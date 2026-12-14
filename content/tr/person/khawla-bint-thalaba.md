@@ -2,12 +2,12 @@
 id: person/khawla-bint-thalaba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/khawla-bint-thalaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/khawla-bint-thalaba.md}
 ---
 
 ## Özet
-[[person/khawla-bint-thalaba|Khawla bint Tha'labah]], Ensar'dan bir yoldaş, [[person/aws-ibn-al-samit|Aws ibn al-Samit'in]] eşi ve Mücadila [[passage/quran-58-1|{cite:nisa-hawl-alrasul ص304} ve {cite:usd-al-ghaba ص1508-1509} surelerinin ilk ayetlerinin vahyolduğu]] olayın yazarıydı.
+[[person/khawla-bint-thalaba|Khawla bint Thalabah, Ensar'dan]] yoldaş, [[person/aws-ibn-al-samit|Aws ibn al-Samit]]'in eşi ve [[passage/quran-58-1|Suresi El-Mücadil'in ilk ayetlerinin]] {cite:nisa-hawl-alrasul ص304}, {cite:usd-al-ghaba ص1508-1509} olarak inkar edildiği olayın yazarıdır.
 
 ## Evlilik ve İslam
 Kadın onun kuzenlerinden olan Aws ibn al-Samit ile evlendi ve bir süre en iyi koşullarda yaşadılar. Sonra Aws ve Khawla birlikte İslam'a geçtiler ve Khawla iyi biliniyor, Aişe'nin {cite:nisa-hawl-alrasul ص305} evine sık sık gidiyordu.
@@ -32,4 +32,4 @@ Khawla Peygamber'e gidip onun durumundan şikayet etti, sadece iyilik aradığı
 - Bazı anlatımlar Zihar hikayesini 'Khawla bint al-Samit'e atfeder ve İbn al-Athir de aynı olayı anlatmıştır; burada bunu netleştirmedik.
 
 ## Şeyh Omar Abdul Kafi'nin dersinde Khawla (Birinci Bölüm)
-Şeyh, kocasına Peygamber'e şikayet eden kadının hikayesini anlatır; böylece Kur'an Sure Mucadila Suresi'nde indirilmiştir ve Allah'ın Peygamber'in duymadığını duyduğunu ve kadının Peygamber'e kapı eşiğinden (needs_source) konuştuğu belirtilir. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:56:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:57:00} [[passage/quran-58-1|Mücadila Suresi, hükmünün vahyedildiği yerdir]].
+Şeyh, kocasına Peygamber'e şikayet eden kadının hikayesini anlatır. Kur'an, Mücedila Suresi'nde indirilmiştir; burada Allah'ın Peygamber'in duymadığını duyduğu ve kadının Peygamber'e kapı eşiğinden (needs_source) konuştuğu belirtilmiştir. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:56:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:57:00} [[passage/quran-58-1|Mücadila suresi, hüküm indirilmiştir]]

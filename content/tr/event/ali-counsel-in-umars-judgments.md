@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/umar-ibn-al-khattab|Ömer]], Ali [[person/ali-ibn-abi-talib|ile bazı konularda danışırdı, bazen kararını düzeltir, bazen de ona öğüt verirdi. El-Sallabi, Hudud ve evlilikle ilgili örnekler verir ve Ömer'in şöyle dediğini söyler: "Ebu el-Hasan'ın sahip olmadığı bir ikilemden Allah'a sığınırım" {cite:sallabi-ali-vol1 p.142}]].
+[[person/umar-ibn-al-khattab|Ömer]], Ali ile bazı konularda danışırdı, bazen kararını düzeltir, bazen de ona öğüt verirdi. El-Sallabi, Hudud ve evlilikle ilgili örnekler verir ve Ömer'in şöyle dediğini söyler: "Ebu el-Hasan'ın sahip olmadığı bir ikilemden Allah'a sığınırım" {cite:sallabi-ali-vol1 p.142}.
 
 ## deli
 Ömer zina eden bir kadını getirdi, bu yüzden taşlanmasını emretti, bana geri döndü ve dedi ki: "Kalem üç şeyden kaldırıldı: uyuyan uyanana kadar, genç büyüyene kadar, ve mağdur olan entelektüel olana kadar." Ve bu kişi şu kişinin oğullarıyla ilgili olduğuna göre, belki de o kadını taşırken yanına gelmiştir. Ömer onu taşlamadı {cite:sallabi-ali-vol1 p.142}. Kitap, bazı hadis âlimlerine göre rivayet zincirinin zayıf olduğunu belirtir {cite:sallabi-ali-vol1 p.142}.

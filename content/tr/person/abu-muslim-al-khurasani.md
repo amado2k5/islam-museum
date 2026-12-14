@@ -2,8 +2,8 @@
 id: person/abu-muslim-al-khurasani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-muslim-al-khurasani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/abu-muslim-al-khurasani.md}
 ---
 ## Özet
 Ebu Müslim el-Horasani, Horasan'daki Abbasi hareketinin lideriydi. 130 Hicri'de Cumada'l-Ahira'da Merw'e girdi, orada bağlılık yemini etti ve 137 Hicri'de öldürüldü. {cite:tabari-tarikh-abu-al-fadl j.7 p.377} {cite:tabari-tarikh-abu-al-fadl j.7 p.479}
@@ -28,4 +28,4 @@ Suikastçı halife ilan edildikten sonra Ebu Müslüm Horasan valisi olarak kald
 Anısı Doğu'da canlı kaldı ve uzun süre Muqni' hareketi gibi siyasi ve dini hareketleri harekete geçirdi. Materyalin kaynakları arasında Al-Dinori, Al-Ya'qubi, Al-Tabari, Van Fluten, Velhausen, Frei ve Moscati bulunmaktadır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
 ## Al-Dinawari'de
-El-Dinawri [[person/abu-hanifa-al-dinawari|]], 'Söylediler' şeklinde anlatır ki, Ebu Müslim İsa'nın kölesi ve İdris el-Ecliyyin'in oğullarının kalesi idi. Onların evinde büyüdü ve onlar Banu Haşim'e yöneldiler. Yusuf bin Ömer onları Wasit'te hapsettiğinde, hapis cezası vermiştir. Süleyman bin Kathir, Lahaz ibn Kureyz ve Kahtaba ibn Shabib onu orada karşıladılar ve ona hayran kaldılar. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 338} Ayrıca annesi ve doğumunun haberi de anlatılır. {cite:akhbar-tiwal-amir p. 338} Sonra İmam ile sahabeleri arasında bir elçi oldu ve İbrahim bin Muhammed onu Horasan'daki görevi üstlenmesi için seçti. {cite:akhbar-tiwal-amir p. 338} {cite:akhbar-tiwal-amir p. 342} {cite:akhbar-tiwal-amir p. 343}
+[[person/abu-hanifa-al-dinawari|el-Dinavari]] 'Qalu' şeklinde anlatır ki, Ebu Müslüm İsa'nın kölesi ve İdris el-Ecliyyin'in oğullarının kalesi idi. Onların evinde büyüdü ve onlar Banu Haşim'e yöneldiler. Yusuf bin Ömer onları Wasit'te hapsettiğinde, hapis cezası verdi. Süleyman bin Kathir, Lahaz ibn Qurayz ve Kahtaba ibn Şabib onu orada gördüler ve ona hayran kaldılar. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 338} Ayrıca annesi ve doğumunun haberini de anlar. {cite:akhbar-tiwal-amir p. 338} Sonra İmam ile sahabeleri arasında bir elçi oldu ve İbrahim bin Muhammed onu Horasan'daki misyona liderlik etmesi için seçti. {cite:akhbar-tiwal-amir p. 338} {cite:akhbar-tiwal-amir p. 342} {cite:akhbar-tiwal-amir p. 343}

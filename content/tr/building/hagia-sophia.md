@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/building/hagia-sophia.md}
 ---
 ## Özet
-Ayasofya, İstanbul'da bulunan ve Wikipedia'ya göre yapım tarihi 532 yılına dayanan bir yapıdır [[place/istanbul|]]. {cite:wikidata}
+Ayasofya, İstanbul'da bulunan ve Wikipedia'ya göre yapım tarihi 532 yılına dayanan bir yapıdır. {cite:wikidata}
 
 ## Kaynağa ihtiyaç duyulan
 532 MS tarihi yalnızca Wikidata'dan alınmıştır. Aşağıda sunulan binanın tarihi ve geçirdiği dönüşümler ise İslam Ansiklopedisi, Cilt 1'den (Ayasofya) alınmıştır.

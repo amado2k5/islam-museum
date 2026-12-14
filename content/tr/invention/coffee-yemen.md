@@ -8,7 +8,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/invention/coffee-yemen.md}
 ---
 ## Özet
-'Kahve' adı, Yemen'de [[place/yemen|8. yüzyıl Hicri / M.S. 14. yüzyıl civarında şaraptan kahve meyvesine aktarılmıştır. İçecek, geç saatlere kadar uyanık kalmayı desteklediği için Sufiler arasında yayılmıştır {cite:encyclopaedia-of-islam-2 vol. IV p. 482 KAHWA}. Kaynaklar, Aden'e tanıtımını]] fıhikçi Muhammed ibn Sa'id al-Dhibahani [[person/muhammad-ibn-said-al-dhabhani|'ye, Muka'ya ise Ali ibn Ömer el-Şatili'ye atfeder. Yemen'den Mekke'ye, ardından Kahire'ye, ardından İstanbul'a {cite:encyclopaedia-of-islam-2 vol. IV pp. 482–486 KAHWA}]].
+'Kahve' adı, Yemen'de 8. yüzyıl Hicri / M.S. 14. yüzyıl civarında şaraptan kahve meyvesine aktarılmıştır. İçecek, geç saatlere kadar uyanık kalmayı desteklediği için Sufiler arasında yayılmıştır {cite:encyclopaedia-of-islam-2 vol. IV p. 482 KAHWA}. Kaynaklar, Aden'e tanıtımını fıhikçi Muhammed ibn Sa'id al-Dhibahani 'ye, Muka'ya ise Ali ibn Ömer el-Şatili'ye atfeder. Yemen'den Mekke'ye, ardından Kahire'ye, ardından İstanbul'a {cite:encyclopaedia-of-islam-2 vol. IV pp. 482–486 KAHWA}.
 
 ## Nedir
 Kahve, Etiyopya'ya özgü kahve ağacının meyvesinden veya Yemen halkının tercih ettiği meyvenin kabuğundan (kabuğu) yapılan bir içecektir {cite:encyclopaedia-of-islam-2 vol. IV p. 486 KAHWA}. Aynı isim, şiirde şarap için kullanılan eski bir terimdir, ancak çoğu görüşe göre yeni içeceğe geçmiştir; ancak 'Kafa'nın kökeni hipotezi henüz kanıtlanmamıştır {cite:encyclopaedia-of-islam-2 vol. IV p. 482 KAHWA}.

@@ -28,4 +28,4 @@ Al-Baladhuri'nin romanında, isimleri tarihsiz iki öğretmen serisi vardır; me
 - [[place/al-hira|Al-Hirah]]: romanda hat sanatını öğrendiği kasaba.
 
 ## Bunu dene
-İslami ve Arap [[concept/islamic-calligraphy|hat sanatını]] okuyun [[concept/khatt-al-arabi|. 'Al-Sajalan' adlı iki yazı seçin ve her biri hakkında şeklini farklı kılan şeyleri anlatan bir cümle yazın]].
+İslami ve Arap [[concept/islamic-calligraphy|hat sanatını]] okuyun. 'Al-Sajalan' adlı iki yazı seçin ve her biri hakkında şeklini farklı kılan şeyleri anlatan bir cümle yazın.

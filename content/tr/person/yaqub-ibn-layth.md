@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yaqub-ibn-layth.md}
 ---
 ## Özet
-Saffari devletinin hükümdarı [[polity/saffarid-dynasty|olan el-Tabari, el-Mesudi, İbn el-Cevzi ve İbn Haldun tarafından anılan Ya'qub bin el-Leyt]]. {cite:tarikh-ibn-khaldun-ibar}
+Saffari devletinin hükümdarı olan el-Tabari, el-Mesudi, İbn el-Cevzi ve İbn Haldun tarafından anılan Ya'qub bin el-Leyt. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Tanıtım
 El-Taberi, 255 Hicri yılında Kirman'ı ele geçirip ardından İran'a girdiğini belirtir. {cite:tabari-tarikh-abu-al-fadl j.9 p.382} {cite:tabari-tarikh-abu-al-fadl j.9 p.384} İbn Haldun, Salih bin Nasr el-Mutawvi ile birlikte Sicîstan'da Haricilerle savaşmak için gittiğini, ardından el-Mu'tazz'ın ona valilik için yazdığını ve Zabulistan'ı fethettiğini anlatır. {cite:tarikh-ibn-khaldun-ibar p. 1108-1111}

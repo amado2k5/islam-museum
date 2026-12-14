@@ -30,7 +30,7 @@ Artikel tentang Orientalist menggambarkan sekelompok sarjana yang mendedikasikan
 - Dari buku Aristoteles 'The Alawiyyah Works' dalam bahasa Arab, tiga artikel pertama edisi Ibn al-Bapturg diterjemahkan ke dalam bahasa Latin oleh Gerard. {cite:encyclopaedia-of-islam-2 vol. 1 p. 785}
 - Versi Arab yang direvisi dari artikel pertama Analisis Kedua Aristoteles, yang dibaca Ibn Rushd, juga diterjemahkan ke dalam bahasa Latin oleh Gerard. {cite:encyclopaedia-of-islam-2 vol. 6 p. 872}
 - Kitab [[person/al-razi-abu-bakr|Al-Razi]] Al-Tibb Al-Mansuri diterjemahkan pada abad kedua belas. {cite:encyclopaedia-of-islam-2 vol. 8 p. 516}
-- Artikel Ibn Sina [[person/ibn-sina|]] menyebutkan tahun 1497 M sebagai tanggal penerbitan terjemahan Latin dari kanon tersebut. {cite:encyclopaedia-of-islam-2 vol. 3 p. 977}
+- Artikel Ibn Sina menyebutkan tahun 1497 M sebagai tanggal penerbitan terjemahan Latin dari kanon tersebut. {cite:encyclopaedia-of-islam-2 vol. 3 p. 977}
 - Dan sebuah risalah tentang obat individual oleh dokter Ibn Wafid, yang diringkas dan diterjemahkan oleh Gerard dengan judul 'Liber Albenguefith philosophi de virtutibus medicinarum et ciborum.' {cite:encyclopaedia-of-islam-2 vol. 3 p. 994}
 
 ## Apa yang Tidak Dia Ketahui

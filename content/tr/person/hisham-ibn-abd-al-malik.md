@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/hisham-ibn-abd-al-malik|Hisham bin Abdülmelik]], Emevi halifelerinden biriydi. Rivayete göre el-Zeytuna sırasında halifeliğe bağlılık yemini etmişti {cite:tabari-khayyat-part2 مسح 195}. Halifeliği döneminde, Medine ve diğer yerlerdeki birçok yetkilisi görevden alındı, [[person/nasr-ibn-sayyar|Nasr ibn Seyyar]] Horasan'ı ele geçirdi ve Zayd ibn Ali [[person/zayd-ibn-ali|{cite:tabari-khayyat-part2 مسح 388}, {cite:tabari-khayyat-part2 مسح 410} ile]] bağlantıları vardı.
+[[person/hisham-ibn-abd-al-malik|Hisham bin Abdülmelik]], Emevi halifelerinden biriydi. Rivayete göre el-Zeytuna sırasında halifeliğe bağlılık yemini etmişti {cite:tabari-khayyat-part2 مسح 195}. Halifeliği döneminde, Medine ve diğer yerlerdeki birçok yetkilisi görevden alındı, [[person/nasr-ibn-sayyar|Nasr ibn Seyyar]] Horasan'ı ele geçirdi ve Zayd ibn Ali {cite:tabari-khayyat-part2 مسح 388}, {cite:tabari-khayyat-part2 مسح 410} ile bağlantıları vardı.
 
 ## Bağlılık
 Posta, bir sopa ve yüzükle Hisham'a geldi ve Hişam El-Zeytuna'dayken onu halifelikle karşıladı, anlatıma göre {cite:tabari-khayyat-part2 مسح 195}.
@@ -31,7 +31,7 @@ Hisam, Medine valisine Medine heyetinden kendisine gitmelerini isteyen bir mektu
 - Sayfa numarası ile yönlendirmeler ve bozuk haberler OCR'de hariç tutuldu.
 
 ## Halife bin Khayyat için Çalışmaları
-Halife ibn Khayyat, [[person/khalifa-ibn-khayyat|bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 357–362}]]
+Halife ibn Khayyat, bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 357–362}
 
 - **Mekke:** Muhammed ibn Hişam ibn İsmail el-Makhzumi (Medine ve Taif ile birlikte 106 yılında Cumede el-Evval'de ve Hişam ölene kadar Mekke'de kaldı) {cite:tarikh-khalifa-umari-1985 p. 357}
 - **Medine:** Muhammed ibn Hisam ibn İsmail (o zaman 141 Hicri yılında görevden alındı; kenar notunda Medine'nin valisi kardeşi İbrahim ibn Hisham'dı), sonra Halid ibn Abd al-Malik ibn al-Harit ibn al-Hakam (111 H.'de görevden alındı), sonra [[person/abu-bakr-ibn-hazm|Ebu Bekir bin Muhammed ibn Amr ibn Hazm]] (halkı namaza yönlendirdi), ardından Muhammed ibn İbrahim ibn Hişam (Hisham ölene kadar on dokuz yılda) {cite:tarikh-khalifa-umari-1985 p. 357}

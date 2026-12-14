@@ -17,7 +17,7 @@ El-Süyuti, göreve başladığında şöyle dediğini belirtir: 'Ömer bin Abd�
 Şaban yılının sonunda, 105 Hicri yılında öldü. {cite:tarikh-khulafa-minhaj-1434 p. 399-400} El-Mes'udi'ye göre, otuz yedi yaşında Balka topraklarındaki İrbid'de öldü, bu yüzden görev süresi dört yıl, bir ay ve iki gündü. {cite:muruj-al-dhahab p. 185} El-Mes'udi'nin ölüm nedeniyle ilgili başka bir anlatım vardır; bu anlatımın yazarı Süleyman bin Abdülmelik olarak adlandırılır. {cite:muruj-al-dhahab p. 487-488}
 
 ## Halife bin Khayyat için Çalışmaları
-Halife ibn Khayyat, [[person/khalifa-ibn-khayyat|bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 332–335}]]
+Halife ibn Khayyat, bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 332–335}
 
 - **Medine:** Abdülrahman ibn al-Dahhak ibn Kays al-Fihri (yüz yüz yaşında ve sonra görevden alındı), sonra Abd al-Wahid ibn Abdullah al-Nasri (yüz dördüncü yılda ölene kadar) {cite:tarikh-khalifa-umari-1985 p. 332}
 - **Mekke:** Abdulaziz bin Abdullah bin Halid bin Asid (görevden alındı), sonra Abdul Rahman bin Al-Dahhak bin Kays (Taif ile birlikte 103 Hile yılında, sonra görevden alındı), ardından Abdul Wahid bin Abdullah Al-Nasri (dördüncü yılda Taif ile, Yezid ölene kadar) {cite:tarikh-khalifa-umari-1985 p. 332}

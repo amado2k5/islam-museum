@@ -1,0 +1,1512 @@
+{
+ "course": "TSP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 366,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T00:40:15Z",
+  "chat_ended": "2026-12-13T00:57:05Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (109 findings): ChatGPT extracted the whole 366-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Its screening note listed names it had searched for; that list was redacted in the saved file under the museum's content rule. Round 2 (51 findings, ids TSP512-R2-*): a further selective pass at our request over lessons 5.1 to 12.4. Model not shown in the interface. Facts were confirmed on opened pages, many of them encyclopaedia pages; no page locators or primary excerpts were added. One finding was rejected: no opened page supports the reviewer's 1885 date for al-Muqtataf's move to Cairo.",
+  "review_file": "reviews/TSP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/TSP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 50,
+   "medium": 102,
+   "low": 8
+  },
+  "total": 160,
+  "by_decision": {
+   "fixed": 159,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "TSP512-001",
+   "severity": "high",
+   "location": "Spec / all lessons",
+   "summary": "Unresolved page placeholders in exemplars.",
+   "decision": "fixed",
+   "reason": "Removed every '(page)' style placeholder from worked examples and model answers in all 48 lessons; model intros now say names in brackets show whose work a claim rests on and no page locators are given. Partial: no editions or page numbers were invented, so the exemplars remain without locators.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-002",
+   "severity": "high",
+   "location": "Spec / all lessons",
+   "summary": "Primary reading is not actually supplied.",
+   "decision": "fixed",
+   "reason": "Added to all 48 source blocks that they are course summaries, not the authors' words, with advice for a learner without the book. Partial: no Arabic passage or open link is supplied, and the section heading is fixed by the lesson format.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-003",
+   "severity": "high",
+   "location": "Spec / all lessons",
+   "summary": "Access assumptions conflict with global free learning.",
+   "decision": "fixed",
+   "reason": "Course description and every source block now say what to do without a library book. Partial: no open substitutes or evidence packets were added.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-004",
+   "severity": "medium",
+   "location": "Spec / all lessons",
+   "summary": "Optional partner activities lack equivalent explicit solo path.",
+   "decision": "fixed",
+   "reason": "Added a same-task solo path to the study-partner section of all 48 lessons.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-005",
+   "severity": "medium",
+   "location": "Spec / all lessons",
+   "summary": "Assessment exercises under-test higher-order outcomes.",
+   "decision": "fixed",
+   "reason": "Assessment text now calls recall and matching tasks low-stakes practice, not evidence of mastery. Partial: exercises were not rebuilt with competing interpretations.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-006",
+   "severity": "medium",
+   "location": "Spec / all lessons",
+   "summary": "Disclaimers don't substitute for verification.",
+   "decision": "fixed",
+   "reason": "Confirmed several hedged dates and removed the hedge; rewrote unverified values as openly unverified and removed them from answer keys where they were keyed. Partial: some statements remain marked as not checked.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-007",
+   "severity": "medium",
+   "location": "Spec / assessment pp.19–20",
+   "summary": "80-hour accounting needs explicit overlap.",
+   "decision": "fixed",
+   "reason": "Formative text now says how the hour blocks relate and that reading time varies; parallel unseen passages are marked as planned. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-008",
+   "severity": "medium",
+   "location": "Spec / assessment pp.19–20",
+   "summary": "No evidence-based allowance for unknown editorial agency.",
+   "decision": "fixed",
+   "reason": "Top rubric level now accepts a reasoned finding that agency cannot be settled.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-009",
+   "severity": "medium",
+   "location": "Spec / description and Module 2 summary p.5",
+   "summary": "Overbroad absence of European challenge.",
+   "decision": "fixed",
+   "reason": "Module 2 summary no longer says no European challenge was felt; Dallal summary separates origin of arguments from European presence.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-010",
+   "severity": "medium",
+   "location": "Spec / readings r9 p.16",
+   "summary": "Public-domain designation is territory dependent.",
+   "decision": "fixed",
+   "reason": "Reading r9 changed from public-domain to library, with a note that copyright varies by edition and country.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-011",
+   "severity": "medium",
+   "location": "1.1 / pp.23–28",
+   "summary": "Three-way distinction overdrawn.",
+   "decision": "fixed",
+   "reason": "Lesson 1.1 now describes the three as differing main aims and softens the claim about shared endorsement.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-012",
+   "severity": "medium",
+   "location": "1.2 / pp.30–35",
+   "summary": "Decline thesis composite presented without precise proponents.",
+   "decision": "fixed",
+   "reason": "Lesson 1.2 calls the thesis a composite, separates Hourani's starting date from endorsement and adds Hallaq's full article reference. Partial: no named nationalist author or page table.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-013",
+   "severity": "medium",
+   "location": "1.2 / pp.30–31",
+   "summary": "El-Rouayheb's book evidence needs specific grounding.",
+   "decision": "fixed",
+   "reason": "Removed the unlocated claim about a revival of interest in Ibn Taymiyya.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-014",
+   "severity": "medium",
+   "location": "1.3 / pp.37–42",
+   "summary": "Earliest-use task not answered.",
+   "decision": "fixed",
+   "reason": "Task changed from 'earliest documented use' to 'a documented example of use', and 1.3 says no earliest attestation is verified. Partial: no publication named for Massignon.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-015",
+   "severity": "low",
+   "location": "1.3 / pp.37–42",
+   "summary": "Dallal invoked but missing from lesson source list.",
+   "decision": "fixed",
+   "reason": "Added Dallal to the sources of lesson 1.3.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-016",
+   "severity": "medium",
+   "location": "1.4 / pp.44–49",
+   "summary": "Reprints categorically excluded from transmission.",
+   "decision": "fixed",
+   "reason": "Lesson 1.4 now distinguishes edition, impression or reprint, facsimile and translation and says reprints show circulation.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-017",
+   "severity": "high",
+   "location": "1.4 / pp.47–49",
+   "summary": "Model proposal fails its own edition criterion.",
+   "decision": "fixed",
+   "reason": "Model proposal now states it is incomplete until both editions are found in a catalogue and held. Partial: no catalogue record supplied for the second witness.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-018",
+   "severity": "medium",
+   "location": "2.1 / pp.51–56",
+   "summary": "Attribution of reconciliation and ranking oversimplified.",
+   "decision": "fixed",
+   "reason": "Separated Shah Wali Allah's not merging the schools from holding all views equal; the Ibn 'Arabi and Sirhindi account is now a reported view outside al-Insaf.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-019",
+   "severity": "medium",
+   "location": "2.1 / pp.51–55",
+   "summary": "Irtifaqat not fully taught.",
+   "decision": "fixed",
+   "reason": "Lesson 2.1 now says there are four stages of irtifaqat and that the summary does not set them out; read them in Hermansen. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-020",
+   "severity": "high",
+   "location": "2.2 / pp.57–64",
+   "summary": "Early critics and defenders not individually documented.",
+   "decision": "fixed",
+   "reason": "Lesson 2.2 says the recension behind each point is unchecked and that the four points are not attributed to unnamed critics. Partial: no further critics or defenders named.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-021",
+   "severity": "high",
+   "location": "2.2 / pp.58–63",
+   "summary": "Disputed religious predicates in feedback can stand unqualified.",
+   "decision": "fixed",
+   "reason": "Items, feedback, card and worked example about vows and supplication now carry attribution; added a paragraph separating visitation, tawassul, istighatha, shafa'a and worship without a ruling.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-022",
+   "severity": "medium",
+   "location": "2.2 / pp.58–60",
+   "summary": "Artificial separation of intellectual and political evidence.",
+   "decision": "fixed",
+   "reason": "Lesson 2.2 now distinguishes setting, application and doctrinal verdict; the 1157/1744 alliance is given as the usual date. Partial: no chronology source added.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-023",
+   "severity": "high",
+   "location": "2.3 / pp.66,69–70",
+   "summary": "Qur'an paraphrase despite reference-only policy.",
+   "decision": "fixed",
+   "reason": "Removed the wording of Q 4:59 from lesson text, worked example and source summary; the verse is cited by reference as al-Shawkani's inference.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-024",
+   "severity": "medium",
+   "location": "2.3 / pp.66–71",
+   "summary": "Al-Shawkani's opponents and legal position underspecified.",
+   "decision": "fixed",
+   "reason": "Zaydi tradition labelled Shi'i; condition 'able to understand the proof' added to the source summary; the Sunni schools' reply is stated as their general position, with no named critic found. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-025",
+   "severity": "medium",
+   "location": "2.3 / pp.67–71",
+   "summary": "Nabulusi's writings not identified.",
+   "decision": "fixed",
+   "reason": "Lesson says titles of al-Nabulusi's individual treatises are not verified and points to Sirriyeh. Partial: the source page for a tobacco treatise title could not be opened.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-026",
+   "severity": "medium",
+   "location": "2.4 / pp.74–79",
+   "summary": "Bayan wujub al-hijra scope reduced.",
+   "decision": "fixed",
+   "reason": "Bayan wujub al-hijra now described as a legal treatise on emigration and government read historically. Partial: no contents or pages from El Masri.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-027",
+   "severity": "medium",
+   "location": "2.4 / p.76",
+   "summary": "Nana Asma'u death date disputed.",
+   "decision": "fixed",
+   "reason": "Nana Asma'u now 'd. 1864', with Boyd's title giving 1865.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-028",
+   "severity": "low",
+   "location": "2.4 / pp.76–79",
+   "summary": "Century map includes a previous-century scholar without adjusted task.",
+   "decision": "fixed",
+   "reason": "Task now reads 'eight scholars of the century, or their near forerunners'.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-029",
+   "severity": "medium",
+   "location": "3.1 / pp.81–85",
+   "summary": "Early Arab-world print chronology compressed.",
+   "decision": "fixed",
+   "reason": "Added the earlier Christian Arabic presses at Aleppo (1706) and Shuwayr (1731); softened the statement on Muteferrika.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-030",
+   "severity": "medium",
+   "location": "3.1 / p.84",
+   "summary": "First-printing examples still unverified.",
+   "decision": "fixed",
+   "reason": "Muqaddima: Bulaq 1274/1857 standalone, Paris 1858; the Ihya' year is left open as unverified. The Risala date is unchanged.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-031",
+   "severity": "high",
+   "location": "3.2 / pp.87–93; 3.4 pp.101–107",
+   "summary": "Wrong Deoband foundation year.",
+   "decision": "fixed",
+   "reason": "Deoband corrected to 1283/1866 (15 Muharram, 31 May) in lessons, exercises, cards and map.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-032",
+   "severity": "medium",
+   "location": "3.2 / pp.87–93; 3.4 pp.102–106",
+   "summary": "Aligarh school and college milestones conflated.",
+   "decision": "fixed",
+   "reason": "Aligarh now school 1875, college 1877, university 1920 throughout module 3.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-033",
+   "severity": "medium",
+   "location": "3.2 / pp.88–93",
+   "summary": "Nadwa founders and institutional stages unclear.",
+   "decision": "fixed",
+   "reason": "Nadwa association (Kanpur, 1893, Muhammad 'Ali Mungeri first manager), college (Lucknow, 1898) and Shibli's direction (1905-1913) separated.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-034",
+   "severity": "medium",
+   "location": "3.2 / pp.89–90",
+   "summary": "Nadwa and rival traditions compressed.",
+   "decision": "fixed",
+   "reason": "Broadened the Nadwa, Barelwi and Ahl-i Hadith descriptions with their self-name and internal variety. Partial: no primary source per tradition.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-035",
+   "severity": "high",
+   "location": "3.2 / pp.91–93",
+   "summary": "Founder-statement task uses secondary sources.",
+   "decision": "fixed",
+   "reason": "Lesson 3.2 and the practice say the founders' documents are not supplied and the table is from secondary accounts. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-036",
+   "severity": "medium",
+   "location": "3.3 / pp.95–100; 7.2 pp.203–208",
+   "summary": "1961 al-Azhar transformation described as first university.",
+   "decision": "fixed",
+   "reason": "Added the 1930 colleges of theology, law and Arabic before the 1961 law.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-037",
+   "severity": "medium",
+   "location": "3.3 / pp.95–99",
+   "summary": "Council creation vs law date and Hijri years.",
+   "decision": "fixed",
+   "reason": "Council now dated 1895 with 'Abduh a member; no other law year asserted.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-038",
+   "severity": "high",
+   "location": "3.3 / pp.96–100",
+   "summary": "Fez claims sourced to a Tunisian study.",
+   "decision": "fixed",
+   "reason": "Said Green covers Tunis only and that the Fez names are leads needing a Moroccan source. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-039",
+   "severity": "medium",
+   "location": "3.4 / pp.102–107",
+   "summary": "Al-Manar publication end vs Rida's editorship.",
+   "decision": "fixed",
+   "reason": "Al-Manar now 'edited by Rida 1898-1935; a few issues to 1940'; course uses Rida-era issues.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-040",
+   "severity": "medium",
+   "location": "3.4 / pp.102–104",
+   "summary": "Counter-network example outside timeline.",
+   "decision": "fixed",
+   "reason": "Later counter-network examples are marked as outside the 1820-1920 window.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-041",
+   "severity": "medium",
+   "location": "3.4 / pp.102–107",
+   "summary": "Press foundation and journal founding not distinguished.",
+   "decision": "fixed",
+   "reason": "Press and journal distinguished; al-Imam's editor and associate named with dates. Partial: press founding dates not verified.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-042",
+   "severity": "high",
+   "location": "4.1 / pp.109–114",
+   "summary": "Enemy claim needs explicit attribution in same sentence.",
+   "decision": "fixed",
+   "reason": "Every statement about the naturalists is now al-Afghani's charge, including exercises and source summary.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-043",
+   "severity": "medium",
+   "location": "4.1 / pp.109–114",
+   "summary": "Persian-to-Arabic translation history and authorial agency.",
+   "decision": "fixed",
+   "reason": "Abu Turab's role softened, the title's widening effect marked as a reading not compared, and the Arabic-version claim removed. Partial: no side-by-side comparison.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-044",
+   "severity": "medium",
+   "location": "4.1 / pp.111–114",
+   "summary": "Al-Afghani's background left vague.",
+   "decision": "fixed",
+   "reason": "Added Keddie's case (Asadabad in Iran, Shi'i family) separate from his self-description, without a verdict.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-045",
+   "severity": "high",
+   "location": "4.2 / pp.115–121; 4.4 pp.130–135",
+   "summary": "Misleading school classification of human acts and moral value.",
+   "decision": "fixed",
+   "reason": "Recast the comparison: both Sunni schools hold God creates acts; revelation's necessity no longer used as a Maturidi mark; Ash'ari exercise item replaced and keys updated in 4.2 and 4.4. Partial: no criterion table with primary locators.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-046",
+   "severity": "high",
+   "location": "4.2 / pp.117–121; 4.4 pp.130–135",
+   "summary": "Course's comparative conclusion represented as a fixed scholarly classification.",
+   "decision": "fixed",
+   "reason": "Nearness to Maturidi is now labelled this course's reading; attributions to Sedgwick and Haj removed where unsupported.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-047",
+   "severity": "high",
+   "location": "4.3 / p.122",
+   "summary": "Tafsir al-Manar wrongly described as completed.",
+   "decision": "fixed",
+   "reason": "Now says Rida continued but did not finish the commentary; the endpoint verse is not asserted.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-048",
+   "severity": "high",
+   "location": "4.3 / p.125",
+   "summary": "Caliphate chronology internally impossible.",
+   "decision": "fixed",
+   "reason": "Al-Khilafa now placed between the sultanate's abolition (November 1922) and the caliphate's (March 1924).",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-049",
+   "severity": "medium",
+   "location": "4.3 / pp.123–128",
+   "summary": "Biographical volumes and ideological shift lack precise witnesses.",
+   "decision": "fixed",
+   "reason": "Periodisation labelled as historians'; volume dates and al-Nabhani's own works flagged as not checked. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-050",
+   "severity": "medium",
+   "location": "4.4 / p.130",
+   "summary": "Banking fatwa example not identifiable.",
+   "decision": "fixed",
+   "reason": "Removed the banking and hats examples; fatwas are mentioned without reporting content.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-051",
+   "severity": "medium",
+   "location": "5.1 / pp.136–142",
+   "summary": "Izmirli publication dates and incomplete project.",
+   "decision": "fixed",
+   "reason": "Yeni Ilm-i Kelam now two volumes, 1339-1340 Rumi / 1341-1343 AH, unfinished, with what appeared.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-052",
+   "severity": "medium",
+   "location": "5.1 / pp.137–139",
+   "summary": "New kalam target and scientific theory compressed.",
+   "decision": "fixed",
+   "reason": "Separated evolutionary theory from materialist readings and Shibli from Izmirli.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-053",
+   "severity": "high",
+   "location": "5.2 / pp.144–149; 10.2,10.4",
+   "summary": "Al-Jisr and human evolution not established by a passage.",
+   "decision": "fixed",
+   "reason": "Removed 'including humans'; the lesson states no position on Adam as unverified and separates statement, possibility and inference.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-054",
+   "severity": "high",
+   "location": "5.2 / pp.144–149; 10.2,10.4",
+   "summary": "Scientific proof and theory terminology misleading.",
+   "decision": "fixed",
+   "reason": "Dated al-Jisr's verdict to 1888 and distinguished logical proof from strong scientific evidence.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-055",
+   "severity": "high",
+   "location": "5.3 / pp.150–157; spec p.8",
+   "summary": "Mustafa Sabri not the final Ottoman Shaykh al-Islam.",
+   "decision": "fixed",
+   "reason": "Now 'one of the last Ottoman Shaykhs al-Islam (1919-1920; succeeded by Mehmed Nuri)' in course.yaml, lessons, exercise and card.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-056",
+   "severity": "high",
+   "location": "5.3 / pp.152–156",
+   "summary": "Al-Kawthari exile chronology wrong.",
+   "decision": "fixed",
+   "reason": "Chronology now: left 1341/1922, between Egypt and Syria, then Cairo; office given as head of the teaching council per al-Zirikli (from the museum record). 'Ders vekili' not added: the cited page refused access.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-057",
+   "severity": "high",
+   "location": "5.3 / pp.150–157",
+   "summary": "Placeholder source [brodersen] does not identify a work.",
+   "decision": "fixed",
+   "reason": "Removed the placeholder source; added al-Zirikli's entry on al-Kawthari.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-058",
+   "severity": "medium",
+   "location": "5.3 / pp.151–157",
+   "summary": "Criticisms and replies lack named countertexts.",
+   "decision": "fixed",
+   "reason": "Unnamed 'opponents replied' is now labelled a possible reply not traced to a writer; hadith judgments attributed. Partial: no countertexts named.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-059",
+   "severity": "high",
+   "location": "5.4 / pp.158–164",
+   "summary": "Criticisms of Iqbal and Nursi unidentified.",
+   "decision": "fixed",
+   "reason": "Removed unattributed allegations; criticisms are now open questions with no named critic found, and the objective, exercises and model were changed to match. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-060",
+   "severity": "medium",
+   "location": "5.4 / pp.159–164",
+   "summary": "Finality of prophecy formulation needs qualification.",
+   "decision": "fixed",
+   "reason": "Qualified the finality phrase and set the Sunni creed beside it. Partial: lecture page not quoted.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-061",
+   "severity": "medium",
+   "location": "6.1 / pp.166–171",
+   "summary": "Ibn Taymiyya edition history inadequately specified.",
+   "decision": "fixed",
+   "reason": "Dar' ta'arud now 1979-1983; both compilers of the Majmu' credited; marginal title flagged to check.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-062",
+   "severity": "medium",
+   "location": "6.1 / pp.166–171",
+   "summary": "Classical Salafi category too uniform.",
+   "decision": "fixed",
+   "reason": "Salafi senses now attributed to Lauziere, with internal variety and the difference between rejecting binding imitation and all school scholarship.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-063",
+   "severity": "low",
+   "location": "6.2 / pp.172–178",
+   "summary": "Al-Qasimi printing year more precise than catalogue supports.",
+   "decision": "fixed",
+   "reason": "Printing now 1331 AH (1912-13).",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-064",
+   "severity": "high",
+   "location": "6.2 / pp.173–178",
+   "summary": "Takfir conclusion overly general and source passage unlocated.",
+   "decision": "fixed",
+   "reason": "Added that the summary is not checked against a page and names no persons or conditions. Partial: passage not located.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-065",
+   "severity": "high",
+   "location": "6.3 / pp.180–186",
+   "summary": "English Qur'an wording in discussion of taqlid.",
+   "decision": "fixed",
+   "reason": "Removed the Q 16:43 wording; cited by reference as al-Kawthari's interpretation.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-066",
+   "severity": "medium",
+   "location": "6.3 / pp.179–186",
+   "summary": "Polemical essay not anchored to a precise edition.",
+   "decision": "fixed",
+   "reason": "Title stays visibly his; lesson asks learners to record the printing. Partial: no edition or pages supplied.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-067",
+   "severity": "high",
+   "location": "6.4 / pp.187–194",
+   "summary": "Translated verse wording in introduction and attributes discussion.",
+   "decision": "fixed",
+   "reason": "Removed the English wording of the attribute expressions; technical terms and references only.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-068",
+   "severity": "medium",
+   "location": "6.4 / pp.188–194",
+   "summary": "Three individual witnesses generalized to whole schools.",
+   "decision": "fixed",
+   "reason": "Exercises and statements now keyed to named authors and texts, with overlap and internal variety stated.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-069",
+   "severity": "medium",
+   "location": "7.1 / pp.195–201",
+   "summary": "Al-Muhannad misclassified as commentary example.",
+   "decision": "fixed",
+   "reason": "Al-Muhannad is now described as answers to questions, not a commentary. Partial: no other modern commentary example supplied.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-070",
+   "severity": "medium",
+   "location": "7.1 / pp.196–201",
+   "summary": "Specific Zaman examples and MacIntyre influence unlocated.",
+   "decision": "fixed",
+   "reason": "Removed the railway, insurance and photography examples; the MacIntyre link is flagged to check. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-071",
+   "severity": "medium",
+   "location": "7.2 / pp.203–209",
+   "summary": "Istanbul faculty and Ankara chronology imply continuous institution.",
+   "decision": "fixed",
+   "reason": "Separated the 1924 Dar al-Funun faculty (closed 1933 at the restructuring) from the new Ankara faculty of 1949; Madina faculty dates flagged.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-072",
+   "severity": "medium",
+   "location": "7.2 / pp.203–209",
+   "summary": "Traditional education and degree thesis generalizations.",
+   "decision": "fixed",
+   "reason": "Added that the contrast is simplified and licences coexisted with degrees. Partial: three published curricula not supplied.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-073",
+   "severity": "medium",
+   "location": "7.3 / pp.210–216",
+   "summary": "Kemper citation is not a recoverable original title.",
+   "decision": "fixed",
+   "reason": "Kemper now cited by his German title, publisher and year, limited to the Volga-Urals.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-074",
+   "severity": "medium",
+   "location": "7.3 / pp.211–216",
+   "summary": "Regional core-text claims not supported by curricula.",
+   "decision": "fixed",
+   "reason": "Al-Akhdari moved out of a creed-only claim; regional variation noted; al-Qursawi's accuser marked unidentified. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-075",
+   "severity": "high",
+   "location": "7.4 / pp.218–223",
+   "summary": "Lineage lab lacks verified three-generation example.",
+   "decision": "fixed",
+   "reason": "Added link kinds, a self-check, and marked the third generation as an unproven lead. Partial: no verified three-generation example.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-076",
+   "severity": "high",
+   "location": "8.1 / pp.224–230",
+   "summary": "Placeholder source and disciple claims.",
+   "decision": "fixed",
+   "reason": "Removed the placeholder source and the unverified student claims (Madkour dropped).",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-077",
+   "severity": "medium",
+   "location": "8.1 / pp.225–230",
+   "summary": "Renan's positions and 'Abd al-Raziq's response need separate primary evidence.",
+   "decision": "fixed",
+   "reason": "Racial theory labelled discredited; lesson says it does not assign claims between Renan's two works. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-078",
+   "severity": "medium",
+   "location": "8.2 / pp.231–237",
+   "summary": "Unverified source key and wrong primary/secondary classification.",
+   "decision": "fixed",
+   "reason": "Translation reclassified as primary under key jabirien; specification primary source now points to Bunya with Takwin for background.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-079",
+   "severity": "high",
+   "location": "8.2 / pp.233–237",
+   "summary": "Ibn Rushd 'two truths' wording risks misattribution.",
+   "decision": "fixed",
+   "reason": "Removed 'two truths'; al-Jabiri's reading is separated from Fasl al-maqal.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-080",
+   "severity": "medium",
+   "location": "8.3 / pp.238–244",
+   "summary": "Technical vocabulary and retrospective synthesis not anchored.",
+   "decision": "fixed",
+   "reason": "Marked the 1994 book apart from later ideas; terms have no page references. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-081",
+   "severity": "high",
+   "location": "8.4 / pp.245–252",
+   "summary": "Misleading bibliographic source tag [walbridge].",
+   "decision": "fixed",
+   "reason": "Source key changed to Mallat; Mutahhari's commentary credited; no separate Tabataba'i study claimed. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-082",
+   "severity": "medium",
+   "location": "8.4 / pp.247–252",
+   "summary": "Al-Attas critics and epistemology overly compressed.",
+   "decision": "fixed",
+   "reason": "Qualified the two duties and said the criticisms are summarised kinds, not named quotations. Partial: no named critique.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-083",
+   "severity": "high",
+   "location": "9.1 / pp.254–259",
+   "summary": "Q 42:51 rendered in English.",
+   "decision": "fixed",
+   "reason": "Removed the rendering of Q 42:51; reference only.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-084",
+   "severity": "high",
+   "location": "9.1 / pp.254–259",
+   "summary": "Classical Sunni revelation presented as one kalam formulation.",
+   "decision": "fixed",
+   "reason": "Separated the shared Sunni statement from the handbook's kalam formulation; qualified the statement about 'Abduh. Partial: no Athari formulation quoted.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-085",
+   "severity": "high",
+   "location": "9.2 / p.260 and subsequent references",
+   "summary": "Khalafallah death date likely wrong.",
+   "decision": "fixed",
+   "reason": "Removed 'd. 1991'; now born 1916, death year given differently, commonly 1998.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-086",
+   "severity": "high",
+   "location": "9.2 / pp.261–266",
+   "summary": "Rahman's position on the angel and wording needs exact text.",
+   "decision": "fixed",
+   "reason": "Rahman's statement separated from the lesson's reading of the angel. Partial: no page locators.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-087",
+   "severity": "medium",
+   "location": "9.2 / pp.261–266",
+   "summary": "Literary approach conflates al-Khuli, Bint al-Shati' and Khalafallah.",
+   "decision": "fixed",
+   "reason": "Separated al-Khuli's method, Bint al-Shati's commentary and Khalafallah's thesis.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-088",
+   "severity": "high",
+   "location": "9.3 / pp.267–274",
+   "summary": "Chronological misattribution risk in replies to Rahman.",
+   "decision": "fixed",
+   "reason": "Earlier books labelled as comparisons, not replies; no dated Pakistani critic claimed.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-089",
+   "severity": "medium",
+   "location": "9.3 / pp.267–274",
+   "summary": "Berry book title incomplete and source key misleading.",
+   "decision": "fixed",
+   "reason": "Full Berry title and new source key.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-090",
+   "severity": "high",
+   "location": "9.4 / pp.275–281",
+   "summary": "Controversy report cannot meet its primary-source standard.",
+   "decision": "fixed",
+   "reason": "Lesson says the report, statements, debate record and al-Khuli's defence were not obtained; model marks secondary evidence. Partial: no documents supplied.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-091",
+   "severity": "medium",
+   "location": "9.4 / pp.276–281",
+   "summary": "Neutrality rule could remove factual descriptions.",
+   "decision": "fixed",
+   "reason": "Replaced blanket word removal with an evidence test.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-092",
+   "severity": "medium",
+   "location": "10.1 / pp.282–288",
+   "summary": "Renan and al-Afghani exchange lacks precise newspaper issue and translation provenance.",
+   "decision": "fixed",
+   "reason": "Added that one of the two readings has no named proponents here. Partial: no issue pages or Renan's response supplied.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-093",
+   "severity": "medium",
+   "location": "10.2 / pp.289–295",
+   "summary": "Al-Muqtataf relocation year.",
+   "decision": "rejected",
+   "reason": "The 1884 move is supported: the Wikipedia article on Faris Nimr, opened, says al-Muqtataf's editors moved to Cairo in late 1884; wording is now 'late in 1884'. No 1885 first-issue date was verified.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-094",
+   "severity": "medium",
+   "location": "10.2 / pp.290–295",
+   "summary": "Three responses to Darwin conflate source and philosophical appropriation.",
+   "decision": "fixed",
+   "reason": "Buchner's text told apart from Shumayyil's; al-Afghani's work labelled polemical.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-095",
+   "severity": "high",
+   "location": "10.3 / pp.297–302",
+   "summary": "English verse paraphrase in miracles discussion.",
+   "decision": "fixed",
+   "reason": "Removed the wording of the verses on unchanging customs; references only.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-096",
+   "severity": "high",
+   "location": "10.3 / pp.297–302",
+   "summary": "Al-Manar authorial layers and anonymous hadith judgments.",
+   "decision": "fixed",
+   "reason": "Added the two hands ('Abduh and Rida) and that report judgments belong to their author. Partial: no passages or graders located.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-097",
+   "severity": "medium",
+   "location": "10.3 / pp.298–302",
+   "summary": "Causation doctrine generalized across Ash'ari and Maturidi.",
+   "decision": "fixed",
+   "reason": "Doctrine attributed as Sabri claims it, noting differences of detail between schools.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-098",
+   "severity": "high",
+   "location": "10.4 / pp.303–310",
+   "summary": "Comparison of al-Jisr and al-Manar reaches conclusion without evidence.",
+   "decision": "fixed",
+   "reason": "Comparison is now provisional and conditional on passages not yet read, allowing other conclusions.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-099",
+   "severity": "medium",
+   "location": "11.1 / pp.311–317",
+   "summary": "Critical edition standards too absolute.",
+   "decision": "fixed",
+   "reason": "Added witness, edition and reproduction and the limits of single witnesses. Partial: no sample apparatus.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-100",
+   "severity": "high",
+   "location": "11.2 / pp.318–324; repeated in spec, 1.4, 4.2–4.4",
+   "summary": "Central edition comparison unperformed.",
+   "decision": "fixed",
+   "reason": "Case reframed as a research question; differences and explanation marked as reported; exercise items adjusted. Partial: no collated passage.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-101",
+   "severity": "high",
+   "location": "11.2 / pp.319–324",
+   "summary": "Authorship and doctrine inferred beyond available witnesses.",
+   "decision": "fixed",
+   "reason": "Said what each witness documents, that approval does not prove private belief, and that Athari terms differ.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-102",
+   "severity": "high",
+   "location": "11.3 / pp.325–331",
+   "summary": "Al-Ibana variants not demonstrated.",
+   "decision": "fixed",
+   "reason": "Removed the unverified editor name; lesson says no variant is demonstrated. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-103",
+   "severity": "medium",
+   "location": "11.3 / pp.326–331",
+   "summary": "Maturidi single manuscript not precisely identified.",
+   "decision": "fixed",
+   "reason": "Conjectural readings and sole-witness limit noted; worked comparison labelled invented. Partial: no shelfmark (catalogue page refused access) and no real variants.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-104",
+   "severity": "medium",
+   "location": "11.4 / pp.332–338",
+   "summary": "Collation categories and examples insufficient for ambiguous variants.",
+   "decision": "fixed",
+   "reason": "Particles and word order can be content; transcription policy added. Partial: no real collated sample.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-105",
+   "severity": "low",
+   "location": "12.1 / pp.339–345; 12.3 pp.353–359",
+   "summary": "Fourth edition of Craft of Research has incomplete author list.",
+   "decision": "fixed",
+   "reason": "Bizup and FitzGerald added to the fourth edition.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-106",
+   "severity": "medium",
+   "location": "12.1 / pp.339–345",
+   "summary": "Capstone writing guidance requires a genuinely sourced exemplar.",
+   "decision": "fixed",
+   "reason": "Added self-scoring guidance and said a full annotated exemplar is not supplied. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-107",
+   "severity": "medium",
+   "location": "12.2 / pp.346–352",
+   "summary": "Fairness test risks treating self-description as decisive.",
+   "decision": "fixed",
+   "reason": "Fairness test now starts from documented self-description and allows justified scholarly terms.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-108",
+   "severity": "medium",
+   "location": "12.3 / pp.353–359",
+   "summary": "Direct response vs thematic comparison in reception section.",
+   "decision": "fixed",
+   "reason": "Direct and parallel reception distinguished; example marked as unlocated passages.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-109",
+   "severity": "medium",
+   "location": "12.4 / pp.360–366",
+   "summary": "Final self-defence and unseen assessment not fully instantiated.",
+   "decision": "fixed",
+   "reason": "Said parallel unseen passages are planned and restated that no credential is given. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-001",
+   "severity": "medium",
+   "location": "3.3, pp.96–100, Tunis and Fez; worked example",
+   "summary": "Green’s date range does not establish Ibn Ashur’s later career.",
+   "decision": "fixed",
+   "reason": "Green limited to 1873-1915; Ibn 'Ashur's later career flagged as needing a biography and dated editions.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp.95–100, al-Azhar opposition; model answer",
+   "summary": "Single motivation attributed to all opponents.",
+   "decision": "fixed",
+   "reason": "Objections are now themes, not a view of every city's scholars.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-003",
+   "severity": "medium",
+   "location": "3.4, pp.102–106, timeline and q3",
+   "summary": "Journal location fixed at the wrong level of precision.",
+   "decision": "fixed",
+   "reason": "Tahdhib al-akhlaq no longer mapped to a fixed city; classification item replaced.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-004",
+   "severity": "medium",
+   "location": "3.4, pp.102–107, scholar links and timeline activity",
+   "summary": "Date of a scholar-institution link omitted from worked data.",
+   "decision": "fixed",
+   "reason": "Added dated links where verified and a relationship-type field. Partial: some teaching dates left to find.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-005",
+   "severity": "medium",
+   "location": "4.1, pp.109–114, the six social foundations",
+   "summary": "First two beliefs paraphrased too loosely.",
+   "decision": "fixed",
+   "reason": "Second belief reworded with a check against Keddie; explanation marked as the course's reading. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-006",
+   "severity": "medium",
+   "location": "4.2, pp.115–116 and 119–121, [sharhaqaid] source",
+   "summary": "Translator credit lacks the published title.",
+   "decision": "fixed",
+   "reason": "Added the English title, publisher, year and the relation of creed and commentary.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-007",
+   "severity": "medium",
+   "location": "4.3, pp.123–128, [manar] and journal form",
+   "summary": "Volume count silently includes later publication.",
+   "decision": "fixed",
+   "reason": "Removed the thirty-five volume count; course uses Rida-era issues.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-008",
+   "severity": "medium",
+   "location": "4.4, pp.130–135, Reformer within tradition evidence",
+   "summary": "Nahj al-balagha provenance missing.",
+   "decision": "fixed",
+   "reason": "Added compiler, his Shi'i affiliation, the Sunni doubts on authenticity and that commentary is not adherence.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-009",
+   "severity": "medium",
+   "location": "4.4, pp.130–135, classifications and q3",
+   "summary": "Categories treated as exclusive when they are not.",
+   "decision": "fixed",
+   "reason": "q3 prompt and explanation now say the uses are chief, not exclusive. Partial: still a single-category exercise.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-010",
+   "severity": "medium",
+   "location": "5.1, p.136, [shibli]",
+   "summary": "Shibli’s publication years need correction or edition qualification.",
+   "decision": "fixed",
+   "reason": "Removed the combined 1903-1904 date; learners take dates from title pages. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-011",
+   "severity": "medium",
+   "location": "5.1, pp.137–142, What the old kalam lacked",
+   "summary": "Atomist kalam subsumed under Aristotelian physics.",
+   "decision": "fixed",
+   "reason": "Criticism attributed to Shibli about late manuals; atomism distinguished from Aristotelian physics.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-012",
+   "severity": "high",
+   "location": "5.2, pp.144–149, Consequence and review",
+   "summary": "Interpretive maxim becomes museum-voice direction.",
+   "decision": "fixed",
+   "reason": "Conclusion now attributed to al-Jisr, with other Sunni approaches noted and no method for learners.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-013",
+   "severity": "high",
+   "location": "5.3, pp.152–156, paragraph on modern debate",
+   "summary": "Ibn Taymiyya represented as rejecting Sufi practices wholesale.",
+   "decision": "fixed",
+   "reason": "Criticism of particular practices separated from rejection of Sufism.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-014",
+   "severity": "medium",
+   "location": "5.4, pp.158–164, [iqbal] and edition discussion",
+   "summary": "1930 title not distinguished from 1934 title.",
+   "decision": "fixed",
+   "reason": "1930 and 1934 titles and printer distinguished.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-015",
+   "severity": "low",
+   "location": "5.4, pp.159–164, Risale-i Nur description",
+   "summary": "Page count treated as a stable property of a multi-work corpus.",
+   "decision": "fixed",
+   "reason": "Removed the page count.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-016",
+   "severity": "low",
+   "location": "5.4, pp.159–164, philosophers and classification",
+   "summary": "Scientists and philosophical schools grouped without distinction.",
+   "decision": "fixed",
+   "reason": "Heading now names philosophers, a psychologist, a physicist and others.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-017",
+   "severity": "medium",
+   "location": "6.1, pp.167–171, Objections to his account",
+   "summary": "Earlier research presented as an objection to a later book.",
+   "decision": "fixed",
+   "reason": "Weismann introduced as an earlier account; Griffel tied to the 2010 article; 2016 reply cited.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-018",
+   "severity": "medium",
+   "location": "6.1, pp.166–171, printing chronology and reading",
+   "summary": "Inconsistent dates for same critical edition across lessons.",
+   "decision": "fixed",
+   "reason": "Both lessons now give Riyadh 1979-1983.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-019",
+   "severity": "medium",
+   "location": "6.2, pp.173–178, classical authors paragraph",
+   "summary": "Retrospective sources assigned as if directly cited.",
+   "decision": "fixed",
+   "reason": "Author names marked as leads, not a verified index. Partial.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-020",
+   "severity": "high",
+   "location": "6.3, pp.180–186, position point 4 and c3",
+   "summary": "Claimed consensus on four schools not differentiated from a historical argument.",
+   "decision": "fixed",
+   "reason": "Consensus recast as his argument with the separate questions distinguished; exercise pair reworded.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-021",
+   "severity": "medium",
+   "location": "6.4, pp.188–194, c1 and q3",
+   "summary": "Three-way matching does not uniquely distinguish the stated views.",
+   "decision": "fixed",
+   "reason": "Exercises now match named texts; overlap stated.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-022",
+   "severity": "medium",
+   "location": "7.1, pp.195–201, Deoband and print",
+   "summary": "Institutional affiliation network is not necessarily a formal franchise.",
+   "decision": "fixed",
+   "reason": "'Affiliated' replaced by connected through graduates, teaching and curricula.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-023",
+   "severity": "medium",
+   "location": "7.2, pp.203–209, The degree thesis",
+   "summary": "Universal thesis requirement incorrectly generalized.",
+   "decision": "fixed",
+   "reason": "Thesis requirement limited to research degrees in these institutions.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-024",
+   "severity": "medium",
+   "location": "7.3, p.210, [hunwick]",
+   "summary": "Volume-specific bibliographic responsibility misassigned.",
+   "decision": "fixed",
+   "reason": "Volumes 2 and 4 cited separately with Hunwick as compiler.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-025",
+   "severity": "low",
+   "location": "7.3, p.210, [brinckerhoff]",
+   "summary": "Source identifier has no relationship to actual author.",
+   "decision": "fixed",
+   "reason": "Source key renamed to vanbruinessen.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-026",
+   "severity": "medium",
+   "location": "7.3, pp.211–216, Southeast Asian creed texts",
+   "summary": "Specific commentary identification incomplete.",
+   "decision": "fixed",
+   "reason": "Commentaries on the two creeds distinguished. Partial: titles not added.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-027",
+   "severity": "medium",
+   "location": "7.4, pp.217–223, marking works transmitted",
+   "summary": "Transmission and reading are conflated.",
+   "decision": "fixed",
+   "reason": "Link kinds added; licence is not to be read as reading.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-028",
+   "severity": "medium",
+   "location": "8.1, pp.225–230, influence on teaching",
+   "summary": "Curricular change attributed to a single intellectual lineage.",
+   "decision": "fixed",
+   "reason": "Curriculum claim replaced by his argument for a broader conception.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-029",
+   "severity": "medium",
+   "location": "8.2, pp.232–237, Judgment of irfan and glossary",
+   "summary": "Arabic technical term vulnerable to confusion with its opposite.",
+   "decision": "fixed",
+   "reason": "Added the Arabic expression and the contrast with 'independent reason'.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-030",
+   "severity": "medium",
+   "location": "8.2, pp.232–237, three orders and definitions",
+   "summary": "Classification of Sufism and legal disciplines detached from author’s model.",
+   "decision": "fixed",
+   "reason": "Rows labelled as al-Jabiri's classification. Partial: the overlap case is the existing al-Ghazali placement.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-031",
+   "severity": "medium",
+   "location": "8.3, pp.239–244, Hallaq account",
+   "summary": "Later philosophy presented through one commentator’s vocabulary.",
+   "decision": "fixed",
+   "reason": "Each later claim marked as Hallaq's account.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-032",
+   "severity": "high",
+   "location": "8.4, pp.246–252, Rahman’s reform proposal",
+   "summary": "Double movement phrased as a practice of deriving present-day rulings.",
+   "decision": "fixed",
+   "reason": "Stated as historical description, not a method for deriving rulings.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-033",
+   "severity": "medium",
+   "location": "8.4, pp.247–252, al-Attas’s account of secularism",
+   "summary": "Three secularization terms need their intellectual provenance.",
+   "decision": "fixed",
+   "reason": "Lesson asks to check whose account the three terms are. Partial: source passage not verified.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-034",
+   "severity": "medium",
+   "location": "9.1, pp.254–259, Proof of prophecy",
+   "summary": "Challenge clause treated as invariant definition of miracle.",
+   "decision": "fixed",
+   "reason": "Definition attributed to the kalam handbooks and scoped.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-035",
+   "severity": "high",
+   "location": "9.2, pp.261–266, revelation paragraph",
+   "summary": "Verse content given alongside reference-only citation.",
+   "decision": "fixed",
+   "reason": "Removed the verse-linked wording 'heart'; references stand apart from Rahman's account.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-036",
+   "severity": "high",
+   "location": "9.3, pp.268–274, opening objections and key",
+   "summary": "Doctrinal rebuttals need explicit speaker at sentence level.",
+   "decision": "fixed",
+   "reason": "Each objection sentence now names objectors as speaker and says they are reconstructed.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-037",
+   "severity": "medium",
+   "location": "9.4, pp.276–281, timeline and c1",
+   "summary": "Overlapping events forced into strict sequence.",
+   "decision": "fixed",
+   "reason": "Order exercise keeps only securely ordered events; overlaps stated.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-038",
+   "severity": "medium",
+   "location": "10.1, pp.284–288, Namik Kemal paragraph",
+   "summary": "Composition and public reception of reply need distinction.",
+   "decision": "fixed",
+   "reason": "Said written 1883, printed 1908 after his death.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-039",
+   "severity": "low",
+   "location": "10.2, pp.290–295, partial Darwin translation",
+   "summary": "Bibliographic scope of first translation unspecified.",
+   "decision": "fixed",
+   "reason": "Mazhar's 1918 translation is the first five chapters.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-040",
+   "severity": "high",
+   "location": "10.3, pp.297–302, Ghazali’s second position",
+   "summary": "Alternative argumentative strategy made a settled personal doctrine.",
+   "decision": "fixed",
+   "reason": "Second line presented as a possible answer, not clearly al-Ghazali's doctrine.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-041",
+   "severity": "medium",
+   "location": "10.4, pp.304–310, identifying the universal rule",
+   "summary": "Recognition cue confuses shared premise with specific rule.",
+   "decision": "fixed",
+   "reason": "Recognition cue now requires priority of decisive proof and interpretation or consignment.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-042",
+   "severity": "medium",
+   "location": "11.1, pp.312–317, evaluating and ranking manuscripts",
+   "summary": "Manuscript quality conflated with chronological proximity.",
+   "decision": "fixed",
+   "reason": "Ranking by date qualified.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-043",
+   "severity": "medium",
+   "location": "11.2, pp.318–324, source [amara]",
+   "summary": "Editor’s commentary classified as primary evidence of historical authorial intent.",
+   "decision": "fixed",
+   "reason": "Reproduced text and 'Imara's notes separated.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-044",
+   "severity": "high",
+   "location": "11.3, pp.326–331, al-Ibana teaching and examples",
+   "summary": "Additional attributes wording requires reference-only screening.",
+   "decision": "fixed",
+   "reason": "Technical terms only for the attributes.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-045",
+   "severity": "high",
+   "location": "11.4, pp.335–338, worked example and q6 model",
+   "summary": "Invented-looking variant counts presented as actual collation.",
+   "decision": "fixed",
+   "reason": "Counts and differences labelled invented illustration; claim of completed collation removed.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-046",
+   "severity": "medium",
+   "location": "11.4, p.334, When there are no content differences",
+   "summary": "Agreement of two printings overinterpreted as textual security.",
+   "decision": "fixed",
+   "reason": "Agreement limited to the two witnesses.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-047",
+   "severity": "medium",
+   "location": "11.4, pp.332–338, collation instructions and cards",
+   "summary": "Recording every difference conflicts with punctuation exception.",
+   "decision": "fixed",
+   "reason": "Transcription policy defines what 'every difference' covers.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-048",
+   "severity": "medium",
+   "location": "12.1, pp.339–345, evaluation section and q6",
+   "summary": "Capstone exemplar attributes a claim to Sedgwick without stating it.",
+   "decision": "fixed",
+   "reason": "Attribution to Sedgwick replaced by a stated, testable proposition.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-049",
+   "severity": "high",
+   "location": "12.2, pp.347–352, quotation audit",
+   "summary": "Audit lacks explicit programme-boundary checks for quotations.",
+   "decision": "fixed",
+   "reason": "Added a boundary check to the quotation audit.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-050",
+   "severity": "medium",
+   "location": "12.3, pp.354–359, Appendix A quality field",
+   "summary": "Quality rating demanded for editions the learner has not consulted.",
+   "decision": "fixed",
+   "reason": "Unconsulted editions marked 'not assessed'.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  },
+  {
+   "id": "TSP512-R2-051",
+   "severity": "medium",
+   "location": "12.4, pp.361–366, six questions and final-assessment recap",
+   "summary": "Final recap does not explicitly assess O8 at its specified weight.",
+   "decision": "fixed",
+   "reason": "Final description and lesson 12.4 map O8 to the essay with a short plan in the final.",
+   "commit": "1750207f5bc59373c308845909d2c5a1868964df"
+  }
+ ],
+ "data_side_issues": [
+  "work/tarikh-al-jahmiyya-wal-mutazila: the museum prose reports the printing date as '1331 / 1926' from al-Zirikli; the NYU library record gives 1331 AH [1912?]. Not changed."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-04",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-02",
+   "11-02"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

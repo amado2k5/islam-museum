@@ -18,7 +18,7 @@ Miskawayh, bu yıl fiyatların aşırı arttığını ve "insanların hiç ekme�
 Erkekler, kadınlar ve erkekler yol kenarında durup "açlık, açlık!" diye bağırırlardı, ta ki düşer ve ölürlerdi. Küçük bir ekmek parçası bulan kişi onu giysilerinin altına kapatır ya da alırdı. Çok sayıda ölü ve gömmenin zorluğu nedeniyle köpekler onların etini yerdi. {cite:tajarib-al-umam-surush-v6 p.128} Miskawayh, erkekleri öldürüp yedikleri için tutuklanan kadınların hikayelerini anlatır; evlerin ve mülklerin ekmek karşılığında satıldığını ve müzayede sahibinin o ekmekten ücretini aldığını anlatır. {cite:tajarib-al-umam-surush-v6 p.128}
 
 ## Basra'ya Göç
-Zayıflar [[place/basra|hurma yemeye 'aşırı ve ardışık göç' olarak Basra'ya giderdi, ancak çoğu yolda kaybolur ve gelenler kısa süre sonra ölürdü. {cite:tajarib-al-umam-surush-v6 p.128}]]
+Zayıflar hurma yemeye 'aşırı ve ardışık göç' olarak Basra'ya giderdi, ancak çoğu yolda kaybolur ve gelenler kısa süre sonra ölürdü. {cite:tajarib-al-umam-surush-v6 p.128}
 
 ## Son
-Miskawayh şöyle diyor: "Kargaşa devam ettikçe ve yeni ürünler geldikçe, fiyat düştü." {cite:tajarib-al-umam-surush-v6 p.128} Bu yıl, anlatımında Mu'izz al-Dawla'nın sonrasında liderleri ve askerleri için siyah toprakları fief olarak verdiği ve [[event/muizz-al-dawla-iqta-334|Mu'izz al-Dawla'nın şantaj fiefliğinde olduğu gibi "kıtlık nedeniyle aşırı yüksek fiyatlarla" ilişkilendirildiği anlatımında]] yer alıyor. {cite:tajarib-al-umam-surush-v6 p.129}
+Miskawayh şöyle diyor: "Kargaşa devam ettikçe ve yeni ürünler geldikçe, fiyat düştü." {cite:tajarib-al-umam-surush-v6 p.128} Bu yıl, anlatımında Mu'izz al-Dawla'nın sonrasında liderleri ve askerleri için siyah toprakları fief olarak verdiği ve Mu'izz al-Dawla'nın şantaj fiefliğinde olduğu gibi "kıtlık nedeniyle aşırı yüksek fiyatlarla" ilişkilendirildiği anlatımında yer alıyor. {cite:tajarib-al-umam-surush-v6 p.129}

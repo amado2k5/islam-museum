@@ -14,7 +14,7 @@ Mu'tazilite okuluna göre teoloji okudu. Şerif Ebu Ca'far ve yoldaşları, yeni
 İbn el-Cavazi'ye göre, çok sayıda tanık aleyhine ifade verdi. {cite:muntazam-ibn-al-jawzi j.8 p.275-276}
 
 ## Abu Ishaq al-Huwaini'nin 'Hayat Okulu' derslerinde
-Ebu İshaq el-Huveyi [[person/abu-ishaq-al-heweny|]], zaman tutma örneği olarak İbn Akil el-Hanbali'yi gösterir ve hayatını boşa harcamadığını söyler. Öğrencisi [[person/ibn-al-jawzi|İbn el-Cavazi]] bu özelliği ondan öğrenmiş ve çiğneme farkı nedeniyle ekmek yerine suya batırılmış kekler pişirmeyi tercih ettiği rivayet edilir. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep04 00:44:30}
+Ebu İshaq el-Huveyi, zaman tutma örneği olarak İbn Akil el-Hanbali'yi gösterir ve hayatını boşa harcamadığını söyler. Öğrencisi [[person/ibn-al-jawzi|İbn el-Cavazi]] bu özelliği ondan öğrenmiş ve çiğneme farkı nedeniyle ekmek yerine suya batırılmış kekler pişirmeyi tercih ettiği rivayet edilir. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep04 00:44:30}
 
 İbn Aqil'in "Al-Funoon" adlı sekiz yüz ciltlik bir kitabı olduğu ve İbn Recep el-Hanbali'nin "Dhayl Tabaqat al-Hanabila"da dört yüz ciltten sonra numaralandırılmış bir cilt gördüğünü ve kalan iki cildin El-Huveyni'nin sahip olduğunu söylediği belirtilir. Onları okumanın zahmetli olduğunu çünkü İbn Aqil'in aklına gelen her şeyi yazardı. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep04 00:46:00} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep04 00:46:30}
 

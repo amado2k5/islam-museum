@@ -22,7 +22,7 @@ Ini adalah rekaman museum yang ditulis dari episode-episode seri ini, diurutkan 
 - [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jauziyyah]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:10:30}
 - [[person/abu-hanifa|Abu Hanifah al-Nu'man ibn Tsabit]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:12:30}
 - [[concept/ikhtilaf|Ikhtilaf (perbedaan pendapat)]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:16:30}
-- [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal; menurut Ibn al-Nadim, Abu Abdillah Ahmad ibn Hanbal, penulis kitab al-Ilal {cite:fihrist-ibn-al-nadim p. 320}]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
+- Ahmad ibn Hanbal; menurut Ibn al-Nadim, Abu Abdillah Ahmad ibn Hanbal, penulis kitab al-Ilal {cite:fihrist-ibn-al-nadim p. 320} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
 - [[person/al-shafii|Muhammad ibn Idris al-Syafi'i]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
 - [[concept/hudud-penalties|Hudud syar'i]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:24:30}
 - [[person/al-hasan-al-basri|Abu al-Hasan al-Basri]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:29:30}

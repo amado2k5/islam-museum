@@ -18,7 +18,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Suudi Arabistan'da
 
-Babasının ölümünden sonra, Kazablanka'da Kur'an okuyuşunu dinlemiş ve etkilenmiş olan [[place/jeddah|Cidde'deki en büyük özel kitapçılardan birinin sahibi Abdul Rahman Nasif'in daveti üzerine Suudi Arabistan'a gitti]] ve beş yıl boyunca onu misafir etti. 1997'de Mekke'deki İslam Enstitüsü'nde derslere katıldı, Cidde'deki El-Ma'mar Camii'nde sabah namazını kıldırdı ve tecvid, Kur'an okuma ve tefsir dersleri verdi. Ayrıca Üniversite Camii'nde akşam, yatsı ve teravih namazlarını kıldırdı. El-Ezher'den bir alim olan Mahmud İsmail ve Şeyh El-Fah El-Mauritani de dahil olmak üzere birçok alimden ders aldı. {cite:wikipedia-omar-al-qazabri-ar}
+Babasının ölümünden sonra, Kazablanka'da Kur'an okuyuşunu dinlemiş ve etkilenmiş olan Cidde'deki en büyük özel kitapçılardan birinin sahibi Abdul Rahman Nasif'in daveti üzerine Suudi Arabistan'a gitti ve beş yıl boyunca onu misafir etti. 1997'de Mekke'deki İslam Enstitüsü'nde derslere katıldı, Cidde'deki El-Ma'mar Camii'nde sabah namazını kıldırdı ve tecvid, Kur'an okuma ve tefsir dersleri verdi. Ayrıca Üniversite Camii'nde akşam, yatsı ve teravih namazlarını kıldırdı. El-Ezher'den bir alim olan Mahmud İsmail ve Şeyh El-Fah El-Mauritani de dahil olmak üzere birçok alimden ders aldı. {cite:wikipedia-omar-al-qazabri-ar}
 
 ## Fas'a geri dön
 

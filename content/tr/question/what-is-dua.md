@@ -11,4 +11,4 @@ Yalvarış, hizmetkarın Allah'a bir dilekte yalvarmasıdır; Kur'an'da emredilm
 
 ## Detaylar
 Yalvarış, başlı başına bir ibadet eylemidir ve Sünnet'te bahsedilen görgü kuralları vardır; örneğin kıbleye dönüp elleri kaldırmak {cite:tanzil-quran} {cite:sahih-al-bukhari}.
-Yalvarışın girişi, [[practice/dua|anlamını ve görgü kurallarını sunar ve]] anma [[practice/dhikr|ile]] dua ile bağlantılıdır [[practice/salah|]].
+Yalvarışın girişi, [[practice/dua|anlamını ve görgü kurallarını sunar ve]] anma [[practice/dhikr|ile]] dua ile bağlantılıdır.

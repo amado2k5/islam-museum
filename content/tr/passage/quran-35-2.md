@@ -2,18 +2,18 @@
 id: passage/quran-35-2
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation', 'Microsoft Translator (Translate Document in Word for Mac, 2026-11-24), draft translation']
-provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Document, managed by Devin)', model: microsoft-translator, run: word-docs-tr-2026-11-24, source: content/ar/passage/quran-35-2.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/passage/quran-35-2.md}
 ---
 
 ## Özet
-Fatir Suresi [[passage/quran-35|'nin 2. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}]]
+[[passage/quran-35|Fatir suresinin 2. ayeti Fatir]], ki bu bir Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 45 ayetten 2. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.
 
 ## El-Taberi'nin Tafsir'inde
 
-“Allah’ın insanlara açtığı her türlü rahmeti kimse engelleyemez; engellediği her şeyi de O’ndan sonra kimse geri veremez. O, kudretli ve hikmet sahibidir,” sözü, tüm iyiliğin anahtarlarının ve kilitlerinin O’nun elinde olduğunu açıklamaktadır. Allah’ın insanlara açtığı her türlü iyiliği kimse engelleyemez, çünkü bu O’nun emridir ve kimse bunu kontrol edemez. Aynı şekilde, onlardan engellediği her türlü iyiliği de, ne bahşetmesi ne de açması, O’ndan başka kimse açamaz; çünkü her şey O’na aittir ve O’nundur. Bu pasajda ayrıca Katade’ye atfedilen sözler de yer almaktadır.
+Sözünü şöyle açıklar: "Allah insanlara ne merhamet açarsa açsın, kimse onu tutamaz, ne verirse versin, ondan sonra bir resul yoktur, O yüce ve bilgedir": İyiliğin anahtarları ve tüm kilitleri O'nun elindedir, bu yüzden Allah insanlara ne iyi bir şey açarsa, kimse onu tutamaz, çünkü bu O'nun emridir ve kimse kontrol edemez. Aynı şekilde, onlardan ne iyiliği kapatırsa onlara ne uzatır ne de açar, böylece onlar için açacak başka kimse yoktur, çünkü her şey O'na ve O'na aittir. Bu pasajda Katada'dan sözler alıntılar.
 
 {cite:altafsir-tabari} — https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=1&tSoraNo=35&tAyahNo=2&tDisplay=yes&UserProfile=0&LanguageId=1

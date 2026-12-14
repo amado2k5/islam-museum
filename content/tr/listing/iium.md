@@ -21,7 +21,7 @@ Fikir, 1982'de Başbakan [[person/mahathir-mohamad|Mahathir Mohamad]] tarafında
 Üniversite, Başbakan tarafından 10 Şubat 2015'te başlatılan 'Malezya Şeriat Endeksi'nin hazırlanmasına katıldı. Takımı, 2012'de elektrikli arabasıyla Proton Green Mobility Challenge'ı kazandı ve yarışma takımları 2014 ile 2017 yılları arasında en üst sıralarda yer aldı. {cite:wikipedia-iium-en} Uluslararası Yeşil Elbise Sürdürülebilirlik Ödülleri'nde altı ödül kazandığını, bunların arasında 2020 ve 2024 yıllarında 'Yılın Sürdürülebilirlik Vakfı' da var. {cite:wikipedia-iium-en}
 
 ## Önemli kişiler
-Orada eğitim görenler arasında [[person/omar-suleiman|Yaqin Enstitüsü başkanı Ömer Süleyman ve]] 1993-1996 yılları arasında Ahmet Davutoğlu da vardı; ardından Türkiye Başbakanı oldu. {cite:wikipedia-iium-en} [[person/ahmet-davutoglu|]]
+Orada eğitim görenler arasında [[person/omar-suleiman|Yaqin Enstitüsü başkanı Ömer Süleyman ve]] 1993-1996 yılları arasında Ahmet Davutoğlu da vardı; ardından Türkiye Başbakanı oldu. {cite:wikipedia-iium-en} 
 
 ## Günümüz
 2019'dan beri anayasal başkanı İskenderiye'den Tunko Aziza Amina Maimouna, onuncu başkanı 1 Temmuz 2025'ten beri Abdel Rashid Hussein'dir ve 2000'den beri sloganı "Bilgi ve Erdem Bahçesi"dir. {cite:wikipedia-iium-en} 2 Eylül 2025'te burada Uluslararası ve Asya Çalışmaları Enstitüsü kurulmuştur. {cite:wikipedia-iium-en} Wikipedia'da yirmi beş dilde makaleleri bulunmaktadır. {cite:wikipedia-iium-en}

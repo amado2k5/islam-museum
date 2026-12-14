@@ -1,0 +1,156 @@
+# The tajweed quiz — the mastery check that sits beside the Tajwid and Tilawah Browser (docs/site/browsers.md).
+#
+# Eleven questions over nine of the rules the browser curates in its ahkam section: the makharij and their count, the
+# qalqala, the sifat, the madd, the ghunna, the rules of the still nun and tanwin, the rules of the still mim, the
+# waqf and the tafkhim of the divine name. Each question's `teaches` names the record that carries the answer, so a
+# wrong answer points at the page that teaches it, and every answer can be read back in the museum itself.
+#
+# Nothing here is new scholarship: every answer is stated in the record it points at, which cites its own sources
+# (Ibn al-Jazari's Jazariyya, al-Jamzuri's Tuhfat al-Atfal and the later manuals). A question whose answer cannot be
+# found in its record does not belong in this file, and site/src/lib/tajweed-quiz.ts throws at build time when a
+# `teaches` id is not in the graph.
+id: tajweed-quiz
+# pass marks the questions a learner must get right to earn the stamp (site/src/scripts/quiz.ts writes
+# `edu-quiz:tajweed-quiz`); 8 of 11 is close to the four-in-five the curriculum mastery checks ask.
+pass: 8
+title:
+  ar: امتحان التجويد
+  en: The tajweed quiz
+  ur: تجوید کا امتحان
+lede:
+  ar: أحد عشر سؤالًا على قواعد التجويد التي يعرضها متصفح التجويد والتلاوة؛ كل جواب تجده في صفحة القاعدة التي يشير إليها السؤال.
+  en: Eleven questions on the tajweed rules the Tajwid and Tilawah Browser gathers; every answer is in the record the question points at.
+  ur: تجوید و تلاوت کے براؤزر میں جمع قواعد پر گیارہ سوالات؛ ہر جواب اُس ریکارڈ میں ہے جس کی طرف سوال اشارہ کرتا ہے۔
+questions:
+  - id: makharij-count
+    teaches: concept/makharij-al-huruf
+    q:
+      ar: كم مخرجًا عدّ ابن الجزري لمخارج الحروف في الجزرية؟
+      en: How many makharij does Ibn al-Jazari set for the letters in the Jazariyya?
+      ur: ابنِ جزری نے جزرِیہ میں حروف کے کتنے مخارج مقرر کیے؟
+    options:
+      - { ar: أربعة عشر, en: Fourteen, ur: چودہ }
+      - { ar: سبعة عشر, en: Seventeen, ur: سترہ }
+      - { ar: ثمانية وعشرون, en: Twenty-eight, ur: اٹھائیس }
+      - { ar: خمسة, en: Five, ur: پانچ }
+    answer: 1
+  - id: qalqala-letters
+    teaches: concept/al-qalqala
+    q:
+      ar: ما حروف القلقلة؟
+      en: Which are the qalqala letters?
+      ur: قلقلہ کے حروف کون سے ہیں؟
+    options:
+      - { ar: «خص ضغط قظ», en: «خص ضغط قظ», ur: «خص ضغط قظ» }
+      - { ar: «يرملون», en: «يرملون», ur: «يرملون» }
+      - { ar: «قطب جد», en: «قطب جد», ur: «قطب جد» }
+      - { ar: «فحثه شخص سكت», en: «فحثه شخص سكت», ur: «فحثه شخص سكت» }
+    answer: 2
+  - id: qalqala-when
+    teaches: concept/al-qalqala
+    q:
+      ar: متى تُسمع القلقلة؟
+      en: When is the qalqala heard?
+      ur: قلقلہ کب سنائی دیتا ہے؟
+    options:
+      - { ar: إذا تحرّك حرف من حروفها, en: When one of its letters carries a vowel, ur: جب اس کا کوئی حرف متحرک ہو }
+      - { ar: في كل موضع, en: In every position, ur: ہر حالت میں }
+      - { ar: في أول الكلمة فقط, en: Only at the beginning of a word, ur: صرف لفظ کے شروع میں }
+      - { ar: إذا سكن حرف من حروفها, en: When one of its letters carries sukun, ur: جب اس کا کوئی حرف ساکن ہو }
+    answer: 3
+  - id: hams-line
+    teaches: concept/sifat-al-huruf
+    q:
+      ar: في أي بيت جُمعت حروف الهمس؟
+      en: Which line gathers the letters of hams?
+      ur: ہمس کے حروف کس جملے میں جمع ہیں؟
+    options:
+      - { ar: «فحثه شخص سكت», en: «فحثه شخص سكت», ur: «فحثه شخص سكت» }
+      - { ar: «خص ضغط قظ», en: «خص ضغط قظ», ur: «خص ضغط قظ» }
+      - { ar: «قطب جد», en: «قطب جد», ur: «قطب جد» }
+      - { ar: «لن عمر», en: «لن عمر», ur: «لن عمر» }
+    answer: 0
+  - id: madd-natural
+    teaches: concept/al-mudud
+    q:
+      ar: كم حركةً يمتد المد الطبيعي؟
+      en: How many counts does the natural madd extend?
+      ur: مدِ طبیعی کتنی حرکات تک پھیلتا ہے؟
+    options:
+      - { ar: حركة واحدة, en: One count, ur: ایک حرکت }
+      - { ar: أربع حركات, en: Four counts, ur: چار حرکتیں }
+      - { ar: حركتان, en: Two counts, ur: دو حرکتیں }
+      - { ar: ست حركات, en: Six counts, ur: چھ حرکتیں }
+    answer: 2
+  - id: ghunna-makhraj
+    teaches: concept/al-ghunna
+    q:
+      ar: من أي مخرج تخرج الغنة؟
+      en: From which makhraj does the ghunna issue?
+      ur: غنہ کس مخرج سے نکلتا ہے؟
+    options:
+      - { ar: الشفتان, en: The lips, ur: شفتیں }
+      - { ar: الحلق, en: The throat, ur: حلق }
+      - { ar: الجوف, en: The empty space of the mouth and throat, ur: جوف }
+      - { ar: الخيشوم, en: The nasal passage, ur: خیشوم }
+    answer: 3
+  - id: nun-rules
+    teaches: concept/ahkam-al-nun-al-sakina-wal-tanwin
+    q:
+      ar: كم حكمًا للنون الساكنة والتنوين؟
+      en: How many rules has the still nun and the tanwin?
+      ur: نونِ ساکن اور تنوین کے کتنے احکام ہیں؟
+    options:
+      - { ar: أربعة, en: Four, ur: چار }
+      - { ar: اثنان, en: Two, ur: دو }
+      - { ar: ثلاثة, en: Three, ur: تین }
+      - { ar: ستة, en: Six, ur: چھ }
+    answer: 0
+  - id: iqlab-letter
+    teaches: concept/ahkam-al-nun-al-sakina-wal-tanwin
+    q:
+      ar: عند أي حرف يكون الإقلاب؟
+      en: At which letter does the iqlab fall?
+      ur: اقلاب کس حرف کے پاس ہوتا ہے؟
+    options:
+      - { ar: الميم, en: The mim, ur: میم }
+      - { ar: الباء, en: The ba, ur: باء }
+      - { ar: النون, en: The nun, ur: نون }
+      - { ar: اللام, en: The lam, ur: لام }
+    answer: 1
+  - id: mim-rules
+    teaches: concept/ahkam-al-mim-al-sakina
+    q:
+      ar: كم حكمًا للميم الساكنة؟
+      en: How many rules has the still mim?
+      ur: میمِ ساکن کے کتنے احکام ہیں؟
+    options:
+      - { ar: اثنان, en: Two, ur: دو }
+      - { ar: خمسة, en: Five, ur: پانچ }
+      - { ar: ثلاثة, en: Three, ur: تین }
+      - { ar: أربعة, en: Four, ur: چار }
+    answer: 2
+  - id: waqf-qabih
+    teaches: concept/al-waqf-wal-ibtida
+    q:
+      ar: أي وقف لم يتمّ معناه ولا يُوقف عليه إلا مضطرًا؟
+      en: Which stop is not complete in meaning, and is not stopped on except under compulsion?
+      ur: کون سا وقف معنی میں مکمل نہیں اور مجبوری کے سوا اُس پر رُکا نہیں جاتا؟
+    options:
+      - { ar: التام, en: The tam, ur: تام }
+      - { ar: الكافي, en: The kafi, ur: کافی }
+      - { ar: الحسن, en: The hasan, ur: حسن }
+      - { ar: القبيح, en: The qabih, ur: قبیح }
+    answer: 3
+  - id: lam-jalala
+    teaches: concept/al-tafkhim-wal-tarqiq
+    q:
+      ar: متى تُفخّم لام لفظ الجلالة؟
+      en: When is the lam of the divine name made heavy?
+      ur: لفظِ جلالت کا لام کب تفخیم کے ساتھ پڑھا جاتا ہے؟
+    options:
+      - { ar: بعد الكسر فقط, en: After a kasra only, ur: صرف کسرہ کے بعد }
+      - { ar: بعد السكون, en: After a sukun, ur: سکون کے بعد }
+      - { ar: بعد الفتح أو الضم, en: After a fatha or a damma, ur: فتحہ یا ضمہ کے بعد }
+      - { ar: في كل موضع, en: In every position, ur: ہر حالت میں }
+    answer: 2

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Peygamber ve [[person/abu-bakr|Ebu Bekir]] üç [[place/ghar-thawr|gece boyunca Tevr Mağarası'nda saklandılar—Cuma, Cumartesi ve Pazar—ve Kureyş toprağı aradı, her birine yüz deve {cite:mubarakpuri-raheeq pp.165-166} ödül teklif etti]].
+Peygamber ve [[person/abu-bakr|Ebu Bekir]] üç gece boyunca Tevr Mağarası'nda saklandılar—Cuma, Cumartesi ve Pazar—ve Kureyş toprağı aradı, her birine yüz deve {cite:mubarakpuri-raheeq pp.165-166} ödül teklif etti.
 
 ## Defne ağacında
 Ebu Bekir, Peygamber'in önüne girmekte ısrar etti ki ona bir şey olmasın; onu ezdi ve deliğini belörtüsüyle kapattı, sonra bacağını ısırdı ama Peygamber'i {cite:mubarakpuri-raheeq p.164} uyandırmaktan korkarak hareket etmedi.

@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/alkaline-glazed-ware.md}
 ---
 ## Özet
-Dokuzuncu ve onuncu yüzyıllarda [[place/nishapur|Nişapur'un sırlı çömlekleri]], çeşitliliğine rağmen iki özelliğe sahipti: doğal kilden yapılmış bir gövde ve yüksek oranda kurşun içeren bir kaplama; sonra, Samanid döneminin sonunda, onuncu yüzyılın sonunda, Wilkinson'ın gösterdiği gibi, gövde, boya ve baskın renk açısından farklılık gösteren yeni seramikler yapılmaya başlandı [[work/nishapur-pottery-of-the-early-islamic-period|. {cite:wilkinson-nishapur-pottery p. 302}]]
+Dokuzuncu ve onuncu yüzyıllarda [[place/nishapur|Nişapur'un sırlı çömlekleri]], çeşitliliğine rağmen iki özelliğe sahipti: doğal kilden yapılmış bir gövde ve yüksek oranda kurşun içeren bir kaplama; sonra, Samanid döneminin sonunda, onuncu yüzyılın sonunda, Wilkinson'ın gösterdiği gibi, gövde, boya ve baskın renk açısından farklılık gösteren yeni seramikler yapılmaya başlandı [[work/nishapur-pottery-of-the-early-islamic-period|.]] {cite:wilkinson-nishapur-pottery p. 302}
 
 ## Yeni gövde
 Yeni gövde, çoğunlukla ince öğütülmüş kuvars formunda silika formunda olan katı taneli beyazdır; bu beyazlık çömlekçilerin nadiren beyaz astarsız doğrudan gövdeye boyamalarını sağlar. {cite:wilkinson-nishapur-pottery p. 302} İnce duvarlı kalıplı çömlekler yapmak için uygundu, bu yüzden bu tip popüler hale geldi ve kızartmanın ana eritici olduğu yeni boyalar için uygun hale geldi; alkalin kaplama doğal kil için uygun değildir, granül gövdede ise soyulmadan nüfuz eder ve yapışır. {cite:wilkinson-nishapur-pottery p. 302}

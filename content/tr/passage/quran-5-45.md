@@ -46,7 +46,7 @@ Eğer 'Yaralılarının kan parasını ceza yerine almadı mı?' derse, evet der
 
 Yaralayan kişinin kastettiği anlamına geldiğini söyleyenlerin, Urva ibn al-Zubayr'ın bahsettiği anlamı kastetmiş olmaları mümkündür. Mücahit'in 12102 rivayeti, bir adam başka bir adama vurur ve yaralı kişi kimin vurduğunu bilmezse ve yaralı kişi ona itiraf ederse, bu yaralı için kefarettir. Urva ibn al-Zubeyr bir kişinin gözünü köşede yaralamış, ona şöyle demiştir: 'Ben Urva ibn al-Zubayr'ım; gözün zararlıysa ben de onunla birlikteyim.' Eğer mesele yaralayan taraftan istemeden çıkarsa ve sonra itiraf ederse ve yaralı kişi hakkından feragat ederse, bu dünyada ya da ahirette zarar gören kişi karşısında sorumluluğu yoktur, çünkü mal varlığından sorumlu olan ceza değildir ve bundan aklanmıştır. {cite:tafsir-tabari-shakir-v10 p. 371}
 
-Ve kasıtlı olarak ona zarar vermediği için, cezalandırılmayı hak eden bir günahkar değildir; çünkü Tanrı, 5:33'te olduğu gibi hizmetkarlarının hata yaptıkları ve istemedikleri şeyler için onlara bir kanat [[passage/quran-33-5|]] koymuştur; burada kanla sadaka vermek affettir. {cite:tafsir-tabari-shakir-v10 p. 372}
+Ve kasıtlı olarak ona zarar vermediği için, cezalandırılmayı hak eden bir günahkar değildir; çünkü Tanrı, 5:33'te olduğu gibi hizmetkarlarının hata yaptıkları ve istemedikleri şeyler için onlara bir kanat koymuştur; burada kanla sadaka vermek affettir. {cite:tafsir-tabari-shakir-v10 p. 372}
 
 **45. ayetin yorumu, devam ediyor: Ve Allah'ın vahyettiklerine göre yargılamayan, s. 372-373**
 

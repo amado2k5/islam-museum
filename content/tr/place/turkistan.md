@@ -16,7 +16,7 @@ Risham bin Abd al-Malik'in Türkler kralına İslam'a davet eden bir elçi gönd
 
 Yaqut'un aktardığına göre, Doğu'da yaygın inançlardan biri, Türklerin çakıl taşları yağdırmasıdır. Gaziyye'li İbn Malik, atalarından birinin uzak topraklarda çakıl taşları bulup oradan götürdüğü, bunun bir oyun olduğunu reddeden ve Allah'ın gücüne güvenen bir hikaye anlatır {cite:mujam-al-buldan-sader-1995 2 p.25}. Ayrıca Horasan Emiri İsmayıl bin Ahmed al-Samani'nin, yaklaşık yirmi bin Müslümanla Türklere saldırdığını ve altmış bininin dışarı çıktığını anlatır. Kocaman bir bulut belirdi, bu yüzden atından indi, iki rekat namaz kılar ve kötülüğünden uzak durması için Allah'a dua etti {cite:mujam-al-buldan-sader-1995 2 p.25}.
 
-Bu sayfalar, Hisham ibn Abd al-Malik [[person/hisham-ibn-abd-al-malik|]], İsmail ibn Ahmed al-Samani, [[person/ismail-ibn-ahmad|]] Transoksiana [[place/transoxiana|ve Çin'in]] müze kayıtlarına bağlanabilir [[place/china|]].
+Bu sayfalar, Hisham ibn Abd al-Malik, İsmail ibn Ahmed al-Samani, Transoksiana [[place/transoxiana|ve Çin'in]] müze kayıtlarına bağlanabilir.
 
 ## Kapsam Notu
 Kaynak yalnızca Yaqut Sözlüğü'dür; bu sözlük yolculardan ve muhbirlerden iletilen raporları toplar, bu nedenle buradaki ifadeler yazarlarına atfedilir. Modern zamanlarda Türkistan hakkında hiçbir şey okunmamıştır.

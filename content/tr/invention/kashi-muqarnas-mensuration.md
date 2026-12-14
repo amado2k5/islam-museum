@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Yüzlerce küçük yüzü olan bir çatı nasıl hesaplama sorunu haline gelir? [[person/al-kashi|Ghiyath al-Din al-Kashi]], Hesaplama Anahtarı [[work/miftah-al-hisab-kashi|'nda tavanın parçalarını bağlayan ve süsleyen basamaklı hücresel yapı olan muqarnaların]] yüzeyinin ölçümünü [[concept/muqarnas|düzenlemiştir. Standart bir birim seçer, parçaları şekillerine göre sayar ve yüzeylerin, tavanların ve bağlantı elemanlarının alanlarını ekler. Bu, muqarnaların kendisinin icadına atfedilmez {cite:dold-samplonius-muqarnas-1992 pp193-194-and202-205} mevcut bir mimaride kullanılan bir hesaplama yöntemidir]].
+Yüzlerce küçük yüzü olan bir çatı nasıl hesaplama sorunu haline gelir? [[person/al-kashi|Ghiyath al-Din al-Kashi]], Hesaplama Anahtarı 'nda tavanın parçalarını bağlayan ve süsleyen basamaklı hücresel yapı olan muqarnaların yüzeyinin ölçümünü düzenlemiştir. Standart bir birim seçer, parçaları şekillerine göre sayar ve yüzeylerin, tavanların ve bağlantı elemanlarının alanlarını ekler. Bu, muqarnaların kendisinin icadına atfedilmez {cite:dold-samplonius-muqarnas-1992 pp193-194-and202-205} mevcut bir mimaride kullanılan bir hesaplama yöntemidir.
 
 Yvonne Gold-Samplonius, yöntemi ve ortalama katsayısını açıklar, ayrıca projeksiyon ve değerlerde türetildiği bilinmeyen bir çelişki ortaya koyar. Bu nedenle, kitabın birçok sayısı her eğri yüzey için mutlak doğruluk vaadi anlamına gelmez. Tarih: 1427/830 Hicri Kaynaklara göre kitabın tamamlanma tarihi, ne aritmetik uygulanan ilk yapı ne de tüm mukarnaların icat edildiği gün {cite:dold-samplonius-muqarnas-1992 pp196-and209-221} {cite:kashi-mactutor Key}.
 

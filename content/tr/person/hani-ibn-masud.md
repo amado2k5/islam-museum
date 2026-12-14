@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Hani bin Mas'ud Al-Shaybani, [[group/banu-shayban|Al-Shayban ailesinin efendisi]], Al-Nu'man bin Al-Mundhir'[[person/al-numan-ibn-al-mundhir|in deposunun koruyucusu]] ve Dhi Qar [[event/battle-of-dhu-qar|Günü'nde {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}]]) Perslere karşı zaferin sahibidir.
+Hani bin Mas'ud Al-Shaybani, [[group/banu-shayban|Al-Shayban ailesinin efendisi]], Al-Nu'man bin Al-Mundhir'[[person/al-numan-ibn-al-mundhir|in deposunun koruyucusu]] ve Dhi Qar [[event/battle-of-dhu-qar|Günü'nde]] {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}) Perslere karşı zaferin sahibidir.
 
 ## depozito
 Al-Nu'man gizlice onunla kaldı, ailesini ve servetini ona emanet etti ve ardından Khosrow'a {cite:mubarakpuri-raheeq p.26} gitti. Khosrow, [[person/iyas-ibn-qabisa|Iyas ibn Qubaysa]] al-Hirah'ı atayıp onu Hani'ye gönderip sahip olduklarını teslim etmesini emrettiğinde, Hani gayretle reddetti ve kralı savaşa gönderdi. {cite:mubarakpuri-raheeq p.26}.

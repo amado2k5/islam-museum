@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Bir cismin ve gözün konumunu biliyorsanız, ışık dairesel aynada nerede yansımalı ve bunları birbirine bağlamalı? Bu, [[person/ibn-al-haytham|İbn el-Heytham'ın sorunuyla bağlantılı]] sorudur; buradaki katkısı, Al-Manazir kitabının beşinci makalesindeki geometrik girişler ve uygulamalardır [[work/kitab-al-manazir|]], aynanın icadı ya da sıfırdan yansıma yasasının keşfi değil {cite:hogendijk-alhazen-lemmas-1996 pp.59,64–65}. Modern araştırmalar, problemin ve içinde kullanılan geometrinin öncüllerini sunar, ardından onun çalışmalarını Al-Mu'taman ibn Hud'un {cite:mathworld-alhazen-problem history} {cite:hogendijk-alhazen-lemmas-1996 pp.60–63} sonraki basitleştirmelerinden ayırır. İsmin ünü, her pozisyonun tek bir yansıma noktasına sahip olduğu veya tüm durumların tamamen ele alındığı anlamına gelmez.
+Bir cismin ve gözün konumunu biliyorsanız, ışık dairesel aynada nerede yansımalı ve bunları birbirine bağlamalı? Bu, [[person/ibn-al-haytham|İbn el-Heytham'ın sorunuyla bağlantılı]] sorudur; buradaki katkısı, Al-Manazir kitabının beşinci makalesindeki geometrik girişler ve uygulamalardır, aynanın icadı ya da sıfırdan yansıma yasasının keşfi değil {cite:hogendijk-alhazen-lemmas-1996 pp.59,64–65}. Modern araştırmalar, problemin ve içinde kullanılan geometrinin öncüllerini sunar, ardından onun çalışmalarını Al-Mu'taman ibn Hud'un {cite:mathworld-alhazen-problem history} {cite:hogendijk-alhazen-lemmas-1996 pp.60–63} sonraki basitleştirmelerinden ayırır. İsmin ünü, her pozisyonun tek bir yansıma noktasına sahip olduğu veya tüm durumların tamamen ele alındığı anlamına gelmez.
 
 ## Nedir
 

@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/concept/opaque-white-ware.md}
 ---
 ## Özet
-Opak beyaz seramik, kurşun içeren opak beyaz bir sırla kaplanmış toprak kaptır; opaklık derecesi içerdiği kalay miktarına bağlıdır; [[work/nishapur-pottery-of-the-early-islamic-period|Wilkinson'ın da belirttiği gibi, dokuzuncu ve onuncu yüzyıllarda Yakın Doğu'da yaygın olarak üretilmiştir]]. {cite:wilkinson-nishapur-pottery p. 221}
+Opak beyaz seramik, kurşun içeren opak beyaz bir sırla kaplanmış toprak kaptır; opaklık derecesi içerdiği kalay miktarına bağlıdır; Wilkinson'ın da belirttiği gibi, dokuzuncu ve onuncu yüzyıllarda Yakın Doğu'da yaygın olarak üretilmiştir. {cite:wilkinson-nishapur-pottery p. 221}
 
 ## Onun kadim tarihi
 Bu boya, dokuzuncu yüzyılda yeni bir icat değildi: sentetik olarak hazırlanmış kalay oksit, Tutankhamun'un mezarında bulunmuştu ve opak beyaz boya, II. Ramses'in sarayının çinilerinde, Nebukadnezar'ın Babil'inin tuğlalarında ve Susa'daki Ahameniş sarayının okçu kornişinde kullanılmıştı. {cite:wilkinson-nishapur-pottery p. 221} Sasani dönemindeki kullanımı kanıtlanmamıştır; Ktesifon'da sadece erken İslam bölgelerinde bulunmuştur. {cite:wilkinson-nishapur-pottery p. 221}
