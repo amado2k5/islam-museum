@@ -16,7 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.7.1 — 2026-12-14
 
 ### Fixed
-- Production and UAT each queue R2 cleanup with deployments and media uploads so cleanup cannot run in the middle of a release.
+- Museum, University, Games and Dive can deploy in parallel again. R2 cleanup waits for existing releases and media uploads in its environment and shares the museum’s queue while checking and deleting old files.
 - Source references on event and biography pages now open footnotes even when the citation contains the full source ID. Brief mode includes the new introductions on 248 event pages.
 - Corrections to earlier entries include the defenders of Mecca in 683, the dates of the sieges of Ceuta and Aintab, and the locations of mosques in Baku and Sarajevo.
 

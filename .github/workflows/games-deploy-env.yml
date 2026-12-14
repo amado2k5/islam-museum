@@ -2,7 +2,7 @@ name: Deploy the games (reusable, one environment)
 
 # Called by games-deploy-uat.yml and games-deploy.yml; never started on its own. It follows the website's deploy
 # (deploy-env.yml) step for step and shares none of it: its own build artifact (games-release, made by "Build the
-# games"), its own Worker (workers/games), its own folder in the bucket (games/). The caller holds the environment’s R2 queue.
+# games"), its own Worker (workers/games), its own folder in the bucket (games/), its own concurrency groups.
 #
 # The environment decides everything it touches, from the same GitHub Environment variables the website uses:
 #   R2_BUCKET      islam-museum-search (production)   islam-museum-uat (uat)
