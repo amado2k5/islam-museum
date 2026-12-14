@@ -17,17 +17,31 @@ const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
 const KEYS = ["eyebrow", "title", "lede", "go", "note"];
 
 describe("the university banner on the landing page", () => {
-  it("is named by its own component and the landing page, and by nothing else of the site", () => {
-    const named: string[] = [];
+  it("keeps the banner on Landing and limits the programme host to approved files", () => {
+    const bannerFiles: string[] = [];
+    const hostFiles: string[] = [];
     const walk = (dir: string) => {
       for (const entry of readdirSync(dir)) {
         const path = join(dir, entry);
         if (statSync(path).isDirectory()) walk(path);
-        else if (/\.(astro|ts|svelte|js|mjs)$/.test(entry) && /university\.islam\.museum|UniversityFront/.test(readFileSync(path, "utf8"))) named.push(path.slice(root.length + 1).replace(/\\/g, "/"));
+        else if (/\.(astro|ts|svelte|js|mjs)$/.test(entry)) {
+          const file = path.slice(root.length + 1).replace(/\\/g, "/");
+          const source = read(file);
+          if (/UniversityFront|university-front\.css/.test(source)) bannerFiles.push(file);
+          if (/university\.islam\.museum/.test(source)) hostFiles.push(file);
+        }
       }
     };
     walk(join(root, "site/src"));
-    expect(named.sort()).toEqual(["site/src/components/Landing.astro", "site/src/components/UniversityFront.astro"]);
+    const landing = ["site/src/components/Landing.astro", "site/src/components/UniversityFront.astro"];
+    expect(bannerFiles.sort()).toEqual(landing);
+    expect(hostFiles.sort()).toEqual([...landing, "site/src/layouts/BaseLayout.astro"]);
+  });
+
+  it("keeps one localized programme link in the shared header", () => {
+    const layout = read("site/src/layouts/BaseLayout.astro");
+    expect(layout.match(/university\.islam\.museum/g)).toHaveLength(1);
+    expect(layout).toMatch(/<a\b[^>]*href=\{`https:\/\/university\.islam\.museum\/\$\{lang\}\/`\}[^>]*>\s*\{T\.nav\.university\}\s*<\/a>/);
   });
 
   it("stands right below the arcade of doors, behind one switch", () => {

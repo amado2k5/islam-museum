@@ -22,6 +22,9 @@ open a new block on top with the new version and today's date.
 ### Added
 - Engineering notes explain how to maintain the door transitions, check navigation and keep sources visible in event and biography pages.
 
+### Tests
+- The navigation checks now verify the shared University link separately from the homepage-only banner.
+
 ## v3.7.0 — 2026-12-14
 
 ### Changed
