@@ -15,7 +15,7 @@ Bu dağda akat, çingene taşları ve oniks taşları bulunur. Orada oldukların
 Marib'den Hadramawt diyarındaki Shibam şehrine dört aşama vardır ve Hadramawt'ın iki şehri biri [[place/tarim|Tarim]], diğeri Shibam'dır. {cite:nuzhat-al-mushtaq-2002 p. 154} Hadramaut topraklarına doğudan Al-Shihr toprakları ile bağlıdır. {cite:nuzhat-al-mushtaq-2002 p. 154}
 
 ## İsim
-Şibab, Hadramawt'[[place/hadramawt|ın iki şehrindendir]] ve Aden [[place/aden|'den yükselen güzergah üzerinde yaklaşık bir aşama uzaklıkta başka bir]] şehirle birlikte gelir, al-İdrisi'ye göre. {cite:nuzhat-al-mushtaq-2002 p. 56} Al-Hamdani adını, [[place/shabwa|Himyar ve Madhhij arasındaki çatışmalarda Hadramaut'a yerleşen Şabva halkından alır. Orijinalinin 'Şabah' olduğuna inanır, ardından 'm' yerine 'ha' harfi geçmiştir. {cite:sifat-jazirat-al-arab p. 70}]]
+Şibab, Hadramawt'[[place/hadramawt|ın iki şehrindendir]] ve Aden 'den yükselen güzergah üzerinde yaklaşık bir aşama uzaklıkta başka bir şehirle birlikte gelir, al-İdrisi'ye göre. {cite:nuzhat-al-mushtaq-2002 p. 56} Al-Hamdani adını, Himyar ve Madhhij arasındaki çatışmalarda Hadramaut'a yerleşen Şabva halkından alır. Orijinalinin 'Şabah' olduğuna inanır, ardından 'm' yerine 'ha' harfi geçmiştir. {cite:sifat-jazirat-al-arab p. 70}
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
 Alman Arkeoloji Enstitüsü kataloğu, bu alanı 2751839 numarasıyla tercih edilen "S̲h̲ibām" adıyla listeler; bu da onu arkeolojik alan ve yerleşim alanı olarak sınıflandırır; hiyerarşideki kökeni "Ḥaḍramawt (muḥāfaẓāt)" olup, idari birim olarak sınıflandırılmıştır. Kayıtlı isimler arasında "Schibam," "Šibām" ve "Shibām" bulunmaktadır. {cite:idai-gazetteer 2751839}

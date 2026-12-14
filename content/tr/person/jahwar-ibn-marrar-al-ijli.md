@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/jahwar-ibn-marrar-al-ijli|Ebu Ca'far el-Mansur tarafından Sanbadh al-Majusi'ye gönderilen Abbasi komutanı Jahur ibn Marar al-Ajli, Hamadan ile Rayy arasında onunla çatıştı ve 137 Hicri {cite:tarikh-dawla-abbasiyya-taqqush ص55} yılında hareketini bastırdı]].
+Ebu Ca'far el-Mansur tarafından Sanbadh al-Majusi'ye gönderilen Abbasi komutanı Jahur ibn Marar al-Ajli, Hamadan ile Rayy arasında onunla çatıştı ve 137 Hicri {cite:tarikh-dawla-abbasiyya-taqqush ص55} yılında hareketini bastırdı.
 
 ## Muharebe
 Jahur ordusuyla Sanbadh'a doğru ilerledi, burada Hamadan ile Rayy arasında karşılaştı ve çatışma hareketin yenilgisiyle sona erdi {cite:tarikh-dawla-abbasiyya-taqqush ص55}.

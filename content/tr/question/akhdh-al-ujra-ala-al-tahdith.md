@@ -8,13 +8,13 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/al-khatib-al-baghdadi-ahmad|El-Hatib-Bağdadi]], El-Kifaya'da [[work/al-kifaya-fi-ilm-al-riwaya|hadis âliminin rivayeti için telafi olarak alınmasına dair iki zıt bölümü birleştirir: "Rivayet için ödül almaktan hoşlanmamak ve bunu söyleyenin onu yapanla ilgili duymaması" ve "Rivayet için tazminat alanlara dair bazı rivayetlerden bahsetmek" bölümünü içerir. {cite:kifaya-khatib-hyderabad-1357 p. 153} {cite:kifaya-khatib-hyderabad-1357 p. 155}]]
+[[person/al-khatib-al-baghdadi-ahmad|El-Hatib-Bağdadi]], El-Kifaya'da hadis âliminin rivayeti için telafi olarak alınmasına dair iki zıt bölümü birleştirir: "Rivayet için ödül almaktan hoşlanmamak ve bunu söyleyenin onu yapanla ilgili duymaması" ve "Rivayet için tazminat alanlara dair bazı rivayetlerden bahsetmek" bölümünü içerir. {cite:kifaya-khatib-hyderabad-1357 p. 153} {cite:kifaya-khatib-hyderabad-1357 p. 155}
 
 ## Ondan nefret eden
 - El-Hatib, [[person/al-hasan-al-basri|Al-Hasan]] oturup konuştuğunda ona hediyesini verdiğini ve böyle bir toplantıda oturan kişinin Allah'ta yaratıcısı olmadığını anlattı. {cite:kifaya-khatib-hyderabad-1357 p. 153}
 - Hammad ibn Salamah [[person/hammad-ibn-salama|'dan haberdar olan bir adam]] Çin Denizi'nde yelken açtı ve ona hediye etti. Hammad onu seçti: isterse hediyeyi kabul eder ama asla söylemez, isterse ona söyler ama kabul etmez; bu yüzden o anlatmayı seçti ve Hammad hediyeyi geri verdi. {cite:kifaya-khatib-hyderabad-1357 p. 153}
 - Ve [[person/abu-al-aliya-al-riyahi|Ebu Aliya']] dan: Ey Adem'in oğlu, bildiğiniz gibi ücretsiz öğretin, başka bir rivayette Kutsal Yazılarda yazılıdır. {cite:kifaya-khatib-hyderabad-1357 p. 153} {cite:kifaya-khatib-hyderabad-1357 p. 154}
-- İshaq bin Rahveyh'e, ücret [[person/ishaq-ibn-rahwayh|karşılığında rivayet eden bir hadis âlimi soruldu ve şöyle dedi: Onun hakkında yazılı değil. Ahmed]] bin Hanbal [[person/ahmad-ibn-hanbal|'a soruldu: Hadis satan biri hakkında mı yazılmıştır? O da şöyle dedi: Hayır, onurla değil. Ebu Hatim el-Razi'ye soruldu ve dedi ki: Onun hakkında yazılı değil. {cite:kifaya-khatib-hyderabad-1357 p. 154}]]
+- İshaq bin Rahveyh'e, ücret karşılığında rivayet eden bir hadis âlimi soruldu ve şöyle dedi: Onun hakkında yazılı değil. Ahmed bin Hanbal 'a soruldu: Hadis satan biri hakkında mı yazılmıştır? O da şöyle dedi: Hayır, onurla değil. Ebu Hatim el-Razi'ye soruldu ve dedi ki: Onun hakkında yazılı değil. {cite:kifaya-khatib-hyderabad-1357 p. 154}
 - Süleyman bin Harb [[person/sulayman-ibn-harb|şöyle dedi]]: Gök işlerinde sadece hadis ve yargı kaldı ve hepsi yozlaştı. Hakimler rüşvet verir, atanana kadar, hadis âlimleri ise Allah'ın Resulü'nün hadislerine dayanarak para alır. {cite:kifaya-khatib-hyderabad-1357 p. 154}
 
 ## Vaizin gerekçesi
@@ -25,7 +25,7 @@ El-Hatib, bahsettiklerine rağmen, ilk nesillerden biri hariç, rivayet için ö
 - Rivayete göre İkrima, [[person/tawus-ibn-kaysan|Tawus'a]] gelmiş ve Najib onu altmış dinara kadar taşımış, şöyle demiştir: Bu hizmetçi bayrağını altmış dinara almamalı mıyım? {cite:kifaya-khatib-hyderabad-1357 p. 155}
 - [[person/mujahid-ibn-jabr|Mücahit]] öğrencilerine geldiğinde, birine şöyle derdi: Git ve benim için şunu yap, sonra gel seninle konuş. {cite:kifaya-khatib-hyderabad-1357 p. 155}
 - [[person/al-fadl-ibn-dukayn|Ebu Nu'eym al-Fadl bin Dukeyn]], öğrencilerinden gerçek dirhem alırdı ve eğer dirhem bozulmuşsa, onlardan para alırdı. {cite:kifaya-khatib-hyderabad-1357 p. 156}
-- El-Nasa'i, [[person/al-nasai|Ya'qub bin İbrahim'in, idrar içme hadisini dinar dışında kalıcı suda yasaklayan hadisi anlatmadığını rivayet etmiştir. {cite:kifaya-khatib-hyderabad-1357 p. 156}]]
+- El-Nasa'i, Ya'qub bin İbrahim'in, idrar içme hadisini dinar dışında kalıcı suda yasaklayan hadisi anlatmadığını rivayet etmiştir. {cite:kifaya-khatib-hyderabad-1357 p. 156}
 - Al-Nasa'i, Ali ibn Abdülaziz el-Makki'yi anmış ve onu eleştirmiştir; bunun nedeni yalan söylediği için değil, kendisine hediye veren bir gruba okumayı reddettiği için; aralarında yabancı kasesini getirene kadar hediye vermeyen fakir bir yabancıdır. {cite:kifaya-khatib-hyderabad-1357 p. 156}
 
 :::perspectives

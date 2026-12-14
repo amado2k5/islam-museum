@@ -17,7 +17,7 @@ Al-Hassan, kitabında yazar ve geometri üzerine bir çalışma sunar, ardından
 
 Girişte 959 Hicri yılından bahsedilir, 1551 ile eşleştirilir ve ardından 960 Hicri yılına ait bir bilginden bahsedilir. Yılları yeniden çevirmiyoruz veya okuyucunun tarihini pompanın çalışması olarak göstermiyoruz. 2021 çalışması, el yazmasının sunumunda 1551 ve 1552'yi özetlemektedir. Her katman kendi yazarını taşır: metnin tarihi, okuma raporu, 1976 bülteni ve modern model tek bir olay değildir {cite:taqi-turuq-hasan-1976 p6} {cite:cabeza-pump-2021 p2}.
 
-Okunan bölüm, [[invention/taqi-six-cylinder-pump|]] valfli, ağırlıklı ve çıkıntılı göbekli ve ortak çıkışlı altı silindirli pompayı anlatır. Yazarın bir silindirin mümkün olduğu ve üç ile iki mümkün olduğu ifadesi, üçten az pompa ile pompalamayı engellemez. Makinenin tanımı, bilinen bir tarihi yerde {cite:taqi-turuq-hasan-1976 pp47–50} yaratımını kanıtlamaz.
+Okunan bölüm, valfli, ağırlıklı ve çıkıntılı göbekli ve ortak çıkışlı altı silindirli pompayı anlatır. Yazarın bir silindirin mümkün olduğu ve üç ile iki mümkün olduğu ifadesi, üçten az pompa ile pompalamayı engellemez. Makinenin tanımı, bilinen bir tarihi yerde {cite:taqi-turuq-hasan-1976 pp47–50} yaratımını kanıtlamaz.
 
 ## Metni ve formu okuyun
 

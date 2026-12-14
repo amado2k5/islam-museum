@@ -9,5 +9,5 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 El-Hüseyin bin el-Kasım bin Ubeydullah el-Barbahari, üçüncü yüzyıl H. yüzyılının sonunda Bağdat'taki Hanbalıların en önde geleniydi ve halk tarafından büyük saygı görüyordu. {cite:kamil-ibn-al-athir p.13}
 
 ## İbn el-Mu'tazz'a Bağlılık Yemini
-İbn al-Mu'tazz [[person/ibn-al-mutazz|]] 296 Hicri yılında bağlılık yemini ettiğinde, önündeki çağıran kişiye "Ey sıradan insanlar, bu sizin halifeniz Barbihari barışı içindir" diye seslendirdi; bu sözler İbn al-Athir'e göre. {cite:kamil-ibn-al-athir p.13}
+İbn al-Mu'tazz 296 Hicri yılında bağlılık yemini ettiğinde, önündeki çağıran kişiye "Ey sıradan insanlar, bu sizin halifeniz Barbihari barışı içindir" diye seslendirdi; bu sözler İbn al-Athir'e göre. {cite:kamil-ibn-al-athir p.13}
 

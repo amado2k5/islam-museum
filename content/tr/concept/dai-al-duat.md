@@ -11,7 +11,7 @@ Vaizlerin vaizi yüksek bir mevkiye sahipti ve [[polity/fatimid-caliphate|Fatimi
 ## Konum
 Hasan İbrahim Hasan, Baş Yargıç'ın rütbesini takip ettiğini ve onun kıyafetlerini giydiğini, bu iki pozisyonun genellikle tek bir adamda birleştirildiğini belirtir. {cite:tarikh-islam-hasan-ibrahim p.405-406}
 
-Öğretilerin yayılmasında on iki lider ona yardımcı oldu ve ülkede yardımcıları vardı; bu da halife ile İsmaili misyonundaki takipçileri arasında bir bağ görevi gördü [[group/ismaili-dawa|]]. {cite:tarikh-islam-hasan-ibrahim p.405-406}
+Öğretilerin yayılmasında on iki lider ona yardımcı oldu ve ülkede yardımcıları vardı; bu da halife ile İsmaili misyonundaki takipçileri arasında bir bağ görevi gördü. {cite:tarikh-islam-hasan-ibrahim p.405-406}
 
 ## Eserleri
 - Bağlılık yeminini, doğrudan ya da yardımcıları aracılığıyla öğrencilerden aldı.

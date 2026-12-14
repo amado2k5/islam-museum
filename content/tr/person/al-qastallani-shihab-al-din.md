@@ -29,4 +29,4 @@ Al-Hafız El-Suyuti'nin ondan aldığı ve kitaplarından aldığını iddia ett
 923 Hicri yılında, Muharrem ayının yedinci günü Cuma gecesi Kahire'de öldü ve evinin yanındaki okula defnedildi. El-Kavakib'in yazarı şöyle demiştir: Ölümü onu şaşırtan bir kazayla gerçekleşti. İbrahim bin Ataallah el-Makki'nin başının kesilmesiyle etkilendi, bu yüzden atından düştü ve bayıldı, ardından evine taşındı ve birkaç gün sonra öldü {cite:shadharat-dhahab p. 521}.
 
 ## Sakhawi'de parlak ışıkta
-El-Sakhavi, [[person/al-sakhawi|yazarı Ahmed bin Muhammed bin Ebi Bekir el-Kazaltani'nin hayatını anlatan bir biyografi sunar; aslen Mısırlı Şafii'dir. 851 yılında Zhu Kı'de ayının on ikinci gününde Mısır'da doğduğunu, Kur'an okumaları ve fıkıh incelediğini, hadisi bizzat el-Sakhavi'den duyduğunu belirtir. {cite:daw-lami-jil-1992 2/103}]]
+El-Sakhavi, yazarı Ahmed bin Muhammed bin Ebi Bekir el-Kazaltani'nin hayatını anlatan bir biyografi sunar; aslen Mısırlı Şafii'dir. 851 yılında Zhu Kı'de ayının on ikinci gününde Mısır'da doğduğunu, Kur'an okumaları ve fıkıh incelediğini, hadisi bizzat el-Sakhavi'den duyduğunu belirtir. {cite:daw-lami-jil-1992 2/103}

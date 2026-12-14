@@ -65,8 +65,8 @@ On altıncı yüzyılda öğretmen sayısı arttı; rütbeler ve rütbeler (avlu
 ## Çıraklık Serisi
 Öğrenci ile öğretmeni arasındaki bağlantı, müzenin veritabanında iki kişi arasındaki 'öğrenci' (student_of) ilişkisi olarak kaydedilmiştir ve bu bağlantı tek başına kanıt olarak kabul edilmez; okunabilir bir kaynağın belirttiklerine dayanır. Bu kayıt için okunan kaynaklarda bunun örnekleri şunlardır:
 
-- Ahmed Paşa el-Barsui [[person/ahmed-pasha-bursali|]], Mleihi [[person/melihi|'nin öğrencisiydi]] ve Mleihi'yi Fatih Sultan Mehmed ile tanıştırdı. Fatih tahta çıktıktan sonra Ahmed Paşa, Sultan'ın yoldaşı ve öğretmeni oldu. {cite:tdv-ahmed-pasa-bursali p.111-112}
-- İmam el-Haramayn el-Cuveyni, [[person/imam-al-haramayn-al-juwayni|babasından miras kalan bir okulda öğretmenlik yaparken, aynı zamanda başka bir okulda Ebu el-Kasım el-İsfarayini'den ders aldı. {cite:tdv-muderris p.465-467}]]
+- Ahmed Paşa el-Barsui, Mleihi [[person/melihi|'nin öğrencisiydi]] ve Mleihi'yi Fatih Sultan Mehmed ile tanıştırdı. Fatih tahta çıktıktan sonra Ahmed Paşa, Sultan'ın yoldaşı ve öğretmeni oldu. {cite:tdv-ahmed-pasa-bursali p.111-112}
+- İmam el-Haramayn el-Cuveyni, babasından miras kalan bir okulda öğretmenlik yaparken, aynı zamanda başka bir okulda Ebu el-Kasım el-İsfarayini'den ders aldı. {cite:tdv-muderris p.465-467}
 - [[person/al-shafii|El-Şafii]], ansiklopedide de belirtildiği gibi, öğrenmeye bir kitapta başladı. {cite:tdv-mektep p.5-6}
 
 Ansiklopedi, öğretmen seçiminin alınan lisans derecesinin türüne ve bu dereceyi alanların kalitesine dayandığını belirtir. {cite:tdv-muderris p.465-467}

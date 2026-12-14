@@ -21,7 +21,7 @@ translators: []
 - [[person/ibn-qayyim-al-jawziyya|ابن قيم الجوزية]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:10:30}
 - [[person/abu-hanifa|أبو حنيفة النعمان بن ثابت]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:12:30}
 - [[concept/ikhtilaf|اختلاف]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:16:30}
-- [[person/ahmad-ibn-hanbal|أحمد بن حنبل، وعند ابن النديم أبو عبد الله أحمد بن حنبل وله كتاب العلل {cite:fihrist-ibn-al-nadim p. 320}]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
+- أحمد بن حنبل، وعند ابن النديم أبو عبد الله أحمد بن حنبل وله كتاب العلل {cite:fihrist-ibn-al-nadim p. 320} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
 - [[person/al-shafii|محمد بن إدريس الشافعي]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:18:00}
 - [[concept/hudud-penalties|الحدود الشرعية]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:24:30}
 - [[person/al-hasan-al-basri|أبو الحسن البصري]] {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:29:30}

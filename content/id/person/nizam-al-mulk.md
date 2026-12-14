@@ -17,4 +17,4 @@ Ibn al-Sam'ani berkata: Ka'bah kemuliaan dan pengikut kemurahan hati. Dawud ibn 
 Ia dibunuh oleh seorang sufi muda dari Batiniyyah pada malam 10 Ramadan tahun 485 H. Ia memberinya sebuah cerita lalu menusuk dadanya dengan pisau. Dikatakan bahwa Malikshahi menyusupnya, sebuah narasi yang tidak dapat kita konfirmasi {cite:shadharat-dhahab p.381-382}.
 
 ## Karya-karyanya
-Amali dari Nizam al-Mulk [[work/amali-nizam-al-mulk|{cite:kashf-zunun-furqan}]] dikaitkan dengan dia.
+Amali dari Nizam al-Mulk {cite:kashf-zunun-furqan} dikaitkan dengan dia.

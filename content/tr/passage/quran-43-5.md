@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Ez-Zükhruf suresinin [[passage/quran-43|5. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Ez-Zükhruf suresinin [[passage/quran-43|5. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Yeri: Surede 89 ayetten 5. ayet. Metin, donmuş Tazil Mushaf'ın Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

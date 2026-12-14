@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Özet
 Emir bin Ebi Vakkas el-Zuhri, [[person/saad-ibn-abi-waqqas|Said ibn Ebi Vaqqas]]'ın kardeşiydi. {cite:futuh-buldan-maarif-1407 p.158}
 
-Al-Baladhuri, Fahl Savaşı sırasında [[event/battle-of-fihl|Ebu Ubeyde bin el-Cerrah'a Suriye'yi emreden prensler arasında anmıştır]]. {cite:futuh-buldan-maarif-1407 p.158}
+Al-Baladhuri, Fahl Savaşı sırasında Ebu Ubeyde bin el-Cerrah'a Suriye'yi emreden prensler arasında anmıştır. {cite:futuh-buldan-maarif-1407 p.158}
 
 ## Yaralanma
 İbn Hajar, onun biyografisini "El-İsaba", 4509 numaralı eserinde yazmıştır: "Emir ibn Abi Vakkas el-Zuhri: O, Emir ibn Malik'tir. Daha önce," adının Emir ibn Malik olduğunu ve biyografisinde daha önce bahsedildiğini belirtir. {cite:ibn-hajar-isaba p.763}

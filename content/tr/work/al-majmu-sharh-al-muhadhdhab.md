@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-"El-Majmu' Şerh el-Muhadhdhab", İmam [[person/al-nawawi|Yahya bin Şeref el-Nevavi]]'nin Şafii fıkıhında Ebu İshaq el-Şirazi [[work/al-muhadhdhab-fiqh-shafii|']] nin "[[group/shafii-madhhab|El-Muhadhdhab" adlı eserine yazdığı tefhittir. {cite:majmu-irshad-v8 p.5} Müzedeki kopya, Omdurman İslam Üniversitesi]] profesörü Muhammed Necib El-Mutai'i [[person/muhammad-najib-al-mutii|tarafından düzeltilmiş ve yorumlanmış "Tam Baskı"nın sekizinci bölümüdür]]; bu baskı Cidde'deki El-İrşad Kütüphanesi tarafından yayımlanmıştır. {cite:majmu-irshad-v8 p.5}
+"El-Majmu' Şerh el-Muhadhdhab", İmam [[person/al-nawawi|Yahya bin Şeref el-Nevavi]]'nin Şafii fıkıhında Ebu İshaq el-Şirazi [[work/al-muhadhdhab-fiqh-shafii|']] nin "[[group/shafii-madhhab|El-Muhadhdhab" adlı eserine yazdığı tefhittir.]] {cite:majmu-irshad-v8 p.5} Müzedeki kopya, Omdurman İslam Üniversitesi profesörü Muhammed Necib El-Mutai'i [[person/muhammad-najib-al-mutii|tarafından düzeltilmiş ve yorumlanmış "Tam Baskı"nın sekizinci bölümüdür]]; bu baskı Cidde'deki El-İrşad Kütüphanesi tarafından yayımlanmıştır. {cite:majmu-irshad-v8 p.5}
 
 ## Nükleer Yöntem
 

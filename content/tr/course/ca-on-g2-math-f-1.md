@@ -16,7 +16,7 @@ Oyun paralarını kullanarak mümkün olduğunca çok şekilde 50 cent kazanın 
 İki yönteminizi alın ve aynı değere sahip olduklarını doğrulayın. Ve her şeyi tekrar etmeden nasıl bildiğinizi söyleyin.
 
 ## derinleşmek
-Malik bin Anas [[person/malik-ibn-anas|, Medine'de "Al-Muwatta"]] {cite:muwatta-maruf-1997}) adlı bir kitap [[work/muwatta-malik|derlemiştir]]. Metinlerinden birinde [[passage/muwatta-22-2131|Malik şöyle der: Vaaz kürsüsünde çeyrek dinardan az yemin eden kimseyi görmüyorum, bu da üç dirhem {cite:muwatta-maruf-1997 p.271}. Miktarı nasıl adlandırdığına bakın. İki şekilde söylüyor: çeyrek dinar ve üç dirhem {cite:muwatta-maruf-1997 p.271}]].
+Malik bin Anas [[person/malik-ibn-anas|, Medine'de "Al-Muwatta"]] {cite:muwatta-maruf-1997}) adlı bir kitap [[work/muwatta-malik|derlemiştir]]. Metinlerinden birinde Malik şöyle der: Vaaz kürsüsünde çeyrek dinardan az yemin eden kimseyi görmüyorum, bu da üç dirhem {cite:muwatta-maruf-1997 p.271}. Miktarı nasıl adlandırdığına bakın. İki şekilde söylüyor: çeyrek dinar ve üç dirhem {cite:muwatta-maruf-1997 p.271}.
 
 ## Bunu düşünün
 Sıranızda, farklı para kombinasyonlarıyla bir miktar kazanırsınız. İki farklı para birimi kombinasyonunun aynı miktara eşit olabileceğini bilmek neden faydalı?

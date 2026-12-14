@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Ay sayıları sabit kalan ve başlangıcı yavaşça mevsimler arasında hareket eden bir takvim hayal edin. Celali reformu, [[person/malikshah|Malikşah'ın sponsorluğunda ve adı Celal al-Dawla unvanıyla ilişkilendirilen bir projede Yeni Yılı bahar ekinoksuna bağlamak için geldi]] ; ona Malikşahi ve Malekshahi de deniyordu. Ama bu, güneş yılının icadı ya da zamanı keşfeden yalnız bir bilim insanının hikayesi değildir {cite:thomann-jalali-calendar-2021 secs.1–4}.
+Ay sayıları sabit kalan ve başlangıcı yavaşça mevsimler arasında hareket eden bir takvim hayal edin. Celali reformu, Malikşah'ın sponsorluğunda ve adı Celal al-Dawla unvanıyla ilişkilendirilen bir projede Yeni Yılı bahar ekinoksuna bağlamak için geldi; ona Malikşahi ve Malekshahi de deniyordu. Ama bu, güneş yılının icadı ya da zamanı keşfeden yalnız bir bilim insanının hikayesi değildir {cite:thomann-jalali-calendar-2021 secs.1–4}.
 
 Proje genellikle [[person/umar-khayyam|Omar Khayyam ile bağlantılıdır]] ve MacCutter onun katılımından bahseder; Johannes Tohmann, gözlemcilerin isimlerinin takvimi kimin tasarladığını kanıtlamak için yeterli olup olmadığını sorar. Anlaşmazlığı sunarız, aritmetik çağın bilinmeyen bir icat gününden başladığı tarihi ve tam olarak kurtaramadığımız orijinal programdan sonraki sıkıştırma kurallarını ayırt ederiz {cite:khayyam-mactutor calendar} {cite:thomann-jalali-calendar-2021 sec.4}.
 

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Mahdia'daki Badis ailesinin son sultanı Al-Hassan bin Ali. {cite:tarikh-ibn-khaldun-ibar p.1636}
 
 ## Hayatı
-On iki yaşında bir çocuk olarak atandı, komutanı ise özgür bırakılmış kölesi Sandal tarafından, ardından özgür bırakılmış efendisi Muwaffaq tarafından atandı. Hristiyanlar Mahdizmi ele geçirdiğinde [[place/mahdiyya|]], rüzgardan Araplara yetişti ama yardım edecek kimse bulamadı. Daha sonra Bouna ve Cezayir'e izin verdi, ta ki Almohadlar 547 Hicri yılında Cezayir'i fethedene kadar. Abd al-Mu'min'e gitti, onu onur ve kabul ile karşıladı ve seferlerine eşlik etti. {cite:tarikh-ibn-khaldun-ibar p.1636}
+On iki yaşında bir çocuk olarak atandı, komutanı ise özgür bırakılmış kölesi Sandal tarafından, ardından özgür bırakılmış efendisi Muwaffaq tarafından atandı. Hristiyanlar Mahdizmi ele geçirdiğinde, rüzgardan Araplara yetişti ama yardım edecek kimse bulamadı. Daha sonra Bouna ve Cezayir'e izin verdi, ta ki Almohadlar 547 Hicri yılında Cezayir'i fethedene kadar. Abd al-Mu'min'e gitti, onu onur ve kabul ile karşıladı ve seferlerine eşlik etti. {cite:tarikh-ibn-khaldun-ibar p.1636}
 
 Abd al-Mu'min 555 Hicri'de Mahdia'yı fethettiğinde oraya yerleşti ve Rahish'e verdi; burada sekiz yıl kaldı, ardından 566 Hicri'nde Marakeş'e giderken öldü. {cite:tarikh-ibn-khaldun-ibar p.1636}
 

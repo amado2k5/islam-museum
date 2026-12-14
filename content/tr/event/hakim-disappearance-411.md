@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/hakim-disappearance-411.md}
 ---
 ## Özet
-411 Hicri yılının Şevval'[[person/al-hakim-bi-amr-allah|inde, Fatımi devletinin halifesi]] el-Hakim bi-Amr Allah, [[place/al-muqattam|Mokattam Dağı'na binerken bir gece öldürüldü. Kız kardeşi]] Sitt al-Malik [[person/sitt-al-mulk|, üç gün hapiste kaldıktan sonra oğlu Ali'ye]] El-Zahir unvanıyla bağlılık yemini etti; bu da Allah'ın dinini onurlandırmak [[person/al-zahir-fatimid|için gerçekleşti. {cite:muntazam-ibn-al-jawzi j.7 p.302-305}]]
+411 Hicri yılının Şevval'[[person/al-hakim-bi-amr-allah|inde, Fatımi devletinin halifesi]] el-Hakim bi-Amr Allah, [[place/al-muqattam|Mokattam Dağı'na binerken bir gece öldürüldü. Kız kardeşi]] Sitt al-Malik [[person/sitt-al-mulk|, üç gün hapiste kaldıktan sonra oğlu Ali'ye]] El-Zahir unvanıyla bağlılık yemini etti; bu da Allah'ın dinini onurlandırmak [[person/al-zahir-fatimid|için gerçekleşti.]] {cite:muntazam-ibn-al-jawzi j.7 p.302-305}
 
 ## Mısır Halkının Romanı
 İbn al-Jawzi, Mısır halkından anlatır ki, hükümdarın kız kardeşi Sett al-Mulk, onun yoldaşı [[person/ibn-dawwas|İbn Dawas ile evliydi]]; hükümdar ondan korktu ve 'Bu adamla ne işim var?' derdi. İbn Davas ona iki güvenilir Faslı köle verdi. Hükümdar gece onlarla birlikte dağa tırmandığında onu öldürdü ve İbn Dawas'a götürdü; İbn Davas onu Sett al-Mulk sarayına götürdü ve orada gömdü. {cite:muntazam-ibn-al-jawzi j.7 p.303-304}

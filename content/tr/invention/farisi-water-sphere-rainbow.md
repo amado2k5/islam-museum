@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Kamal al-Din al-Farsi, [[person/kamal-al-din-al-farisi|]] küçük bir damlayı, ışığın yolunu kontrol edilebilir bir modelde incelemek için su dolu cam bir küre ile değiştirdi. Russell deneyini karanlık, tek delikli bir odada sundu; birincil yayı iki kırılma ile ve ikincil yayı iki kırılma arasında iki yansıma ile açıkladı. Bu, bulutun bir ayna olduğunu söylemekten daha genişti ama geçerli bir modern renk fiziği teorisi değildi {cite:russell-faresi-iranica rainbow}.
+Kamal al-Din al-Farsi, küçük bir damlayı, ışığın yolunu kontrol edilebilir bir modelde incelemek için su dolu cam bir küre ile değiştirdi. Russell deneyini karanlık, tek delikli bir odada sundu; birincil yayı iki kırılma ile ve ikincil yayı iki kırılma arasında iki yansıma ile açıkladı. Bu, bulutun bir ayna olduğunu söylemekten daha genişti ama geçerli bir modern renk fiziği teorisi değildi {cite:russell-faresi-iranica rainbow}.
 
 Eser, [[work/tanqih-al-manazir-farisi|İbn el-Heytem]]'in eserlerinin eleştirel bir [[person/ibn-al-haytham|incelemesi olan sahnelerin revizyonunda]] yer almaktadır. Kart, başarılı yollar ile başarısız renk yorumları arasında ayrım yapar ve Profesör [[person/qutb-al-din-shirazi|Kutbeddin el-Şirazi'nin rolü üzerine tartışmayı]] korur. Tüm optiklerin önceliğini belirlemez, karanlık odanın icadı da Farsça {cite:farisi-mactutor attribution-and-optics} {cite:russell-faresi-iranica structure} tarafından atfedilmez.
 
@@ -26,7 +26,7 @@ MacCutter'ın tartıştığı yorumda, bulut göze ulaşmadan önce güneş ış
 
 ## Hikaye
 
-Rasul, el-Farsi'nin muhtemelen [[place/tabriz|1290'dan önce el-Şirazi'yi incelemek için Tebriz'e geldiğini bildirir. Kırılma ile ilgili sorular okuduklarını tatmin etmedi, bu yüzden öğretmen, İbn el-Heytem'in gördüğü ve uzak bir diyardan bir kopyasını aldığı büyük bir kitabından bahsetti. Bu, araştırmacı tarafından revizyonun girişinden sunulan bir romandır, müzede ziyaret ettiği bir sahne değil, orijinal el yazması {cite:russell-faresi-iranica biography}]].
+Rasul, el-Farsi'nin muhtemelen 1290'dan önce el-Şirazi'yi incelemek için Tebriz'e geldiğini bildirir. Kırılma ile ilgili sorular okuduklarını tatmin etmedi, bu yüzden öğretmen, İbn el-Heytem'in gördüğü ve uzak bir diyardan bir kopyasını aldığı büyük bir kitabından bahsetti. Bu, araştırmacı tarafından revizyonun girişinden sunulan bir romandır, müzede ziyaret ettiği bir sahne değil, orijinal el yazması {cite:russell-faresi-iranica biography}.
 
 Revizyonun tamamlanma tarihi tartışmalıdır: bir görüşte 1290'dan önce, başka bir görüşte ise 1302'den sonra ve öğretmenin ölümünden önce 1311'e aittir. Bu nedenle, kart 13. ve 14. yüzyıllarda korunmuş ve sadece özette yaygın olduğu için 1309 tarihini veya yılını seçmez. Daha sonraki bir versiyonun tarihi, deneyin keşif tarihi olarak kabul edilmez {cite:russell-faresi-iranica dating}.
 

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/robert-h-gardner|"İslam: İnanç İmparatorluğu", 2000 yılında Amerika Birleşik Devletleri'nde yayımlanan ve None tarafından yönetilen bir belgesel]] dizisidir. En önde gelen oyuncularından [[person/ben-kingsley|biri Ben Kingsley']] dir. PBS ve Gardner Films tarafından üretilen üç bölümlük Amerikan belgesel dizisi, misyondan Osmanlı devletine kadar İslam tarihini inceler; Batı'daki İslam uygarlığı hakkında en çok izlenen belgesellerden biridir. {cite:wikidata} {cite:imdb}
+"İslam: İnanç İmparatorluğu", 2000 yılında Amerika Birleşik Devletleri'nde yayımlanan ve None tarafından yönetilen bir belgesel dizisidir. En önde gelen oyuncularından [[person/ben-kingsley|biri Ben Kingsley']] dir. PBS ve Gardner Films tarafından üretilen üç bölümlük Amerikan belgesel dizisi, misyondan Osmanlı devletine kadar İslam tarihini inceler; Batı'daki İslam uygarlığı hakkında en çok izlenen belgesellerden biridir. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
 Eser, [[person/muhammad|Muhammed]]'i, [[period/prophetic-era|Peygamberlik dönemini]] ve [[polity/ottoman-empire|Osmanlı devletini]] kapsar.

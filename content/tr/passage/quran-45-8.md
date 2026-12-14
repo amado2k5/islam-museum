@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Jathiye suresinin [[passage/quran-45|8. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Jathiye suresinin [[passage/quran-45|8. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 37 ayetten 8. ayet. Metin Donmuş Vahiy'in Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

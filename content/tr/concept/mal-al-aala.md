@@ -13,7 +13,7 @@ En yüksek meclis, en yüksek göklere yaklaşan melekler anlamına gelir; Kur'a
 - [[passage/quran-37-8|As-Saffat 8]]: "Ey Yüce Melek" — Tanrı'nın meleklere hitap ettiği {cite:tanzil-quran}.
 - [[passage/quran-38-69|s. 69]] ve [[passage/quran-38-70|70: Adem]] yaratılırken İblis ile en yüksek meclisle yaptığı diyalogda, "Gerçekten de Senin övgüsünü yüceltiyoruz" ve "Neden Adem'e secde etmiyoruz?" der. {cite:tanzil-quran}.
 - [[passage/quran-55-72|Ar-Rahman 72]] ve [[passage/quran-55-73|Ar-Rahman 73]], göklerde yüceltmeyi tanımlar — burada şöyle der: "Yüce olsun, onların anlattıklarından üstün kudretli Rabbin" ve "Selamün elçilere olsun, dünyaların Rabbi Allah'a da şükürler olsun" {cite:tanzil-quran}.
-- [[passage/quran-37-150|Üst tam {cite:tanzil-quran} bağlamında 150]] ve [[passage/quran-37-151|151]] numaralı boşluklar.
+- [[passage/quran-37-150|Üst tam]] {cite:tanzil-quran} bağlamında 150 ve [[passage/quran-37-151|151]] numaralı boşluklar.
 
 ## Hadislerde
 - Ebu Hureyre'den Sünen Tirmidi'de "Gerçekten Allah der ki..." adlı bir hadis vardır. Burada en yüksek cemaatin insanları en yüksek göklerdeki meleklerdir {cite:jami-al-tirmidhi}.

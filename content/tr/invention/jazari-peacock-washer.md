@@ -55,7 +55,7 @@ Birikmiş kayıt şu aşamaları açıklar {cite:cleveland-jazari-peacock verso 
 5. Su arttıkça ikinci bir kapı açılır ve bir karakter mendil taşıyarak çıkar.
 6. Kullanılan su sonunda muslukla boşaltılır.
 
-Düzenleme, fil saatindeki gibi sesle bir randevu ayarlayan saate değil, suyun değişen durumuna bağlıdır [[invention/elephant-clock|]]. Müzenin açıklamasına göre {cite:cleveland-jazari-peacock verso catalogue} burada su, ardışık hizmet aşamalarını birbirine bağlar.
+Düzenleme, fil saatindeki gibi sesle bir randevu ayarlayan saate değil, suyun değişen durumuna bağlıdır. Müzenin açıklamasına göre {cite:cleveland-jazari-peacock verso catalogue} burada su, ardışık hizmet aşamalarını birbirine bağlar.
 
 İndeksleme, tam bir kopya oluşturmak için rezervuar ve yüzer metrikleri veya akış hızı sağlamaz. Metin okuduğumuz diziyi açıklar; sahadaki otomatik çizim bir dizi ilişkidir, tam bir atölye diyagramı değil.
 

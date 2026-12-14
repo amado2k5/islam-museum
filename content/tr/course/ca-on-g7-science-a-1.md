@@ -31,4 +31,4 @@ Al-Karaji'nin günlüğü, tünel hattının düz olabileceğini ama yükseldiğ
 - [[concept/muqarnas|Muqarnas]]: karoyla ölçülen hücresel yapı.
 
 ## Bunu dene
-Mimari [[job/architect|]], seviyeleme, sunak üzerindeki kanal yolunun ayarlanması [[invention/karaji-qanat-surveying|ve]] muqarnas alanı için standart karoların ölçülmesi [[invention/kashi-muqarnas-mensuration|hakkında bilgi edinin]]. Sorunu, kullanılan malzemeleri ve her biri için işi yapacak bir mesleği yazın.
+Mimari, seviyeleme, sunak üzerindeki kanal yolunun ayarlanması [[invention/karaji-qanat-surveying|ve]] muqarnas alanı için standart karoların ölçülmesi [[invention/kashi-muqarnas-mensuration|hakkında bilgi edinin]]. Sorunu, kullanılan malzemeleri ve her biri için işi yapacak bir mesleği yazın.

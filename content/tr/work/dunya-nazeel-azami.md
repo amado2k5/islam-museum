@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"Dunya", İngiliz vokalist Nazeel Azmi'nin ilk albümüdür ve aynı yıl kaydedildikten [[listing/awakening-records|sonra 1 Eylül 2006'da Awakening Recordings tarafından yayımlanmıştır. Albüm otuz altı dakika kırk dört saniye sürer. {cite:wikipedia-dunya-nazeel-azami-en} {cite:wikidata-dunya-nazeel-azami}]]
+"Dunya", İngiliz vokalist Nazeel Azmi'nin ilk albümüdür ve aynı yıl kaydedildikten sonra 1 Eylül 2006'da Awakening Recordings tarafından yayımlanmıştır. Albüm otuz altı dakika kırk dört saniye sürer. {cite:wikipedia-dunya-nazeel-azami-en} {cite:wikidata-dunya-nazeel-azami}
 
 ## Nedir
 Albüm, farklı dilleri, temaları ve kültürleri bir araya getirerek acıyı ve sevinci ifade ediyor; şarkıları ve okumaları, Azami'nin kişisel deneyimlerini ve Tanrı'nın dünyasıyla uyum içinde olmayı arzulayan 'Al-Salik'in hayatını yansıtıyor. Makale ayrıca şarkı dükkanlarından alıntılar yapıyor. {cite:wikipedia-dunya-nazeel-azami-en} Makale, albümü İngilizce, Arapça, Urduca ve Bengalce dünya ve popüler müzik olarak sınıflandırıyor. {cite:wikipedia-dunya-nazeel-azami-en}

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Suwayd ibn Qutbah al-Dhahli dari Bakr ibn Wa'il, yang berada di Basra bersama sekelompok kaumnya pada saat penaklukan Basra. {cite:futuh-buldan-maarif-1407}
 
 ## Di Al-Baladhuri
-Al-Baladhuri menyebutkan bahwa ia ingin melakukan di Basra apa yang dilakukan Al-Muthanna di Kufa. Khalid berlindung bersamanya [[person/khalid-ibn-al-walid|]] dalam pertempuran [[event/battle-of-ubulla|Al-Ablah]], lalu menggantikannya di pihaknya. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri menyebutkan bahwa ia ingin melakukan di Basra apa yang dilakukan Al-Muthanna di Kufa. Khalid berlindung bersamanya dalam pertempuran [[event/battle-of-ubulla|Al-Ablah]], lalu menggantikannya di pihaknya. {cite:futuh-buldan-maarif-1407}
 
 Diceritakan oleh seseorang selain Abu Mikhnaf bahwa Qutbah ibn Qatadah al-Dihli adalah orang yang tinggal di sana. Narasi berbeda mengenai namanya, dan diperlukan sumber tambahan. Dia berasal dari [[group/bakr-ibn-wail|Bakr ibn Wa'il]]. {cite:futuh-buldan-maarif-1407}
 

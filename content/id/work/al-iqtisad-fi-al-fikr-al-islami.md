@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Ringkasan
 
-"Ekonomi dalam Pemikiran Islam" adalah volume keempat dari "Ensiklopedia Peradaban Islam" karya Ahmed Shalaby, [[person/ahmad-shalabi-historian|]] dan edisi di museum ini adalah edisi kesepuluh, diterbitkan pada tahun 1993, dari Perpustakaan Nahda Mesir di Kairo. {cite:iqtisad-fikr-islami-shalabi-1993 p.1} Penulis menyebutkan dalam daftar bukunya bahwa sebagian besar materi dalam bukunya "Sistem Ekonomi di Dunia Sepanjang Zaman dan Dampak Pemikiran Islam terhadap Mereka" serta bukunya tentang sosialisme termasuk dalam bagian ini. {cite:iqtisad-fikr-islami-shalabi-1993 p.11}
+"Ekonomi dalam Pemikiran Islam" adalah volume keempat dari "Ensiklopedia Peradaban Islam" karya Ahmed Shalaby, dan edisi di museum ini adalah edisi kesepuluh, diterbitkan pada tahun 1993, dari Perpustakaan Nahda Mesir di Kairo. {cite:iqtisad-fikr-islami-shalabi-1993 p.1} Penulis menyebutkan dalam daftar bukunya bahwa sebagian besar materi dalam bukunya "Sistem Ekonomi di Dunia Sepanjang Zaman dan Dampak Pemikiran Islam terhadap Mereka" serta bukunya tentang sosialisme termasuk dalam bagian ini. {cite:iqtisad-fikr-islami-shalabi-1993 p.11}
 
 ## Pintu-pintunya
 

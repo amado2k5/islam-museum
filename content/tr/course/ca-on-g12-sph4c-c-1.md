@@ -34,4 +34,4 @@ Hill'in çevirisi 360 gün diyor, dişli dişlerinin yeniden kombinasyonu ise 36
 - [[person/al-biruni-muhammad-ibn-ahmad|Al-Biruni]]: Bilgin ve onun bağlılığı üzerindeki anlaşmazlık.
 
 ## Bunu dene
-Al-Biruni'nin hizalayıcıyı [[invention/biruni-simplified-calendar-gearing|]], iki pistonlu pompayı [[invention/jazari-double-piston-pump|ve]] altı silindirli pompayı [[invention/taqi-six-cylinder-pump|birbirine kilitlediğini okuyun]]. Bunlardan birini bir dizi parça olarak çizin, her halkayı etiketleyin: eksen, interlock veya bir yarık ya da bölmedeki çivi.
+Al-Biruni'nin hizalayıcıyı, iki pistonlu pompayı [[invention/jazari-double-piston-pump|ve]] altı silindirli pompayı [[invention/taqi-six-cylinder-pump|birbirine kilitlediğini okuyun]]. Bunlardan birini bir dizi parça olarak çizin, her halkayı etiketleyin: eksen, interlock veya bir yarık ya da bölmedeki çivi.

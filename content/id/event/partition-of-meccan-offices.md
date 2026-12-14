@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Pembagian posisi [[place/mecca|Mekah]] antara Banu [[person/abd-manaf-ibn-qusayy|Abd Manaf]] dan Banu Abd al-Dar setelah kematian Abd Manaf: Ia mendamaikan pertempuran Quraisy dan membagi lima posisi yang [[person/qusayy-ibn-kilab|digabungkan Qusai antara dua ayat {cite:mubarakpuri-raheeq p.31} dan {cite:ibn-hisham-sira 1/129-132}]].
+Pembagian posisi [[place/mecca|Mekah]] antara Banu [[person/abd-manaf-ibn-qusayy|Abd Manaf]] dan Banu Abd al-Dar setelah kematian Abd Manaf: Ia mendamaikan pertempuran Quraisy dan membagi lima posisi yang [[person/qusayy-ibn-kilab|digabungkan Qusai antara dua ayat]] {cite:mubarakpuri-raheeq p.31} dan {cite:ibn-hisham-sira 1/129-132}.
 
 ## Sebelumnya
 Qusay mewariskan kepada kakeknya, Abd al-Dar, segala urusan Quraysh yang mengikutinya: rumah perkumpulan, piala, panji, pasokan air, dan kesejahteraan, untuk menyatukannya dengan rakyat, meskipun Abd Manaf menghormatinya. Urusan Qusay selama hidup dan setelah kematiannya seperti agama yang diikuti. Ketika dia meninggal, anak-anaknya menjaga urusannya tanpa perselisihan di antara mereka {cite:mubarakpuri-raheeq p.31}.

@@ -11,7 +11,7 @@ Alaa al-Din Ali ibn İbrahim el-Ensari, Şam'daki Mikati mühendisi olarak bilin
 Hacı Halife, astronomik aletleri yakından incelediğini ve bunların her aşamada tüm işlevleri yerine getirmediğini fark ettiğini belirtir. Kusurların bu aletlere girdiğini, konumlandırmada zorluk nedeniyle veya bazılarının üst üste hareket edip çizgilerinin birbirine sıkışması nedeniyle olduğunu gördü. Tüm eserleri tüm ufuklarda çıkaran 'Mükemmel Çeyrek' adını verdiği bir makine yarattı. {cite:kashf-zunun-furqan p. 570-571}
 
 ## İbn Hajar'a göre Al-Durar Al-Kamina'da
-İbn Hajar, [[person/ibn-hajar-al-asqalani|Ali ibn İbrahim ibn Muhammed el-Dimashqi, Ebu el-Hasan ibn al-Shatir hakkında bir biyografi yazar ve onun 704 Hicri yılında Rabi'al-Awwal'da doğduğunu ve astronomide üstün olduğunu belirtir. Biyografi kısadır ve ölüm tarihinden bahsetmez. {cite:durar-kamina-jil-1993 3/8}]]
+İbn Hajar, Ali ibn İbrahim ibn Muhammed el-Dimashqi, Ebu el-Hasan ibn al-Shatir hakkında bir biyografi yazar ve onun 704 Hicri yılında Rabi'al-Awwal'da doğduğunu ve astronomide üstün olduğunu belirtir. Biyografi kısadır ve ölüm tarihinden bahsetmez. {cite:durar-kamina-jil-1993 3/8}
 
 ## Ay Zamanlaması ve Modeli: Belgelenmiş Ekleme
 
@@ -29,7 +29,7 @@ Son olarak, Kopernik karşılaştırması kaynağa bağlı kalır: Roberts 1957 
 
 ## Politico güneş saati
 
-Büyük yatay güneş saati, [[invention/shatir-polar-sundial|ay ve tam çeyrek modellerinden farklıdır. King, iki metreye bir metre ölçüsünde mermer, direğe işaret eden bir gösterge, eşit saatlerin eğrileri ve gün doğumu, gün batımı, öğle ve öğleden sonra referansları anlatır. Tasarım ve işçilik İbn al-Shatir'e atfedilir; bu, tüm uygulamanın icat edildiği anlamına gelmez; çünkü Cham haritası onun eski ve İslami örneklerini gösterir {cite:king-ibn-shatir-bea sundial} {cite:tdv-gunes-saati-cam historical-survey}]].
+Büyük yatay güneş saati, ay ve tam çeyrek modellerinden farklıdır. King, iki metreye bir metre ölçüsünde mermer, direğe işaret eden bir gösterge, eşit saatlerin eğrileri ve gün doğumu, gün batımı, öğle ve öğleden sonra referansları anlatır. Tasarım ve işçilik İbn al-Shatir'e atfedilir; bu, tüm uygulamanın icat edildiği anlamına gelmez; çünkü Cham haritası onun eski ve İslami örneklerini gösterir {cite:king-ibn-shatir-bea sundial} {cite:tdv-gunes-saati-cam historical-survey}.
 
 Desirer, enstrümanı 773 Hicri / 1371–1372 yıllarına tarihlendirir ve sonraki versiyonun yapımında el-Tantawi'den bahseder. King, minare ve Şam Müzesi'nin bahçesindeki orijinal parçalar üzerine 19. yüzyıl sonlarına ait bir versiyonu anlatır. Bu, kaynaklardan alınmış bir alıntıdır, güncel bir ziyaretin sonucu değildir; Halep'teki küçük terlik veya 1343 tarihli enstrümanın gizemli raporu, {cite:tdv-ibn-shatir-dizer instruments} {cite:king-ibn-shatir-bea sundial-and-contemporary-report} tarihli bu parçada yer almamaktadır.
 
@@ -37,4 +37,4 @@ Desirer, enstrümanı 773 Hicri / 1371–1372 yıllarına tarihlendirir ve sonra
 
 Mükemmel çeyrek [[invention/shatir-complete-quadrant|kartı, saat]] veya ay deseninin tekrarı değil, cep çeyreğini iyileştirmeye bağımsız bir açıklama ayırır. Deiser, mükemmel ve üst iki türü adlandırır ve örneklerinin bazı astrolabların aksine henüz gelmediğini söyler. Bu nedenle, yukarıdaki orijinal metindeki evrensellik iddiası taşınabilir bir iddia olarak kalır, müze tarafından yapılan bir doğruluk testi değil {cite:tdv-ibn-shatir-dizer instruments-and-work6}.
 
-Usame Fathi İmam'ın kamu yararına sunduğu giriş, [[work/al-naf-al-amm-shatir|küresel astronomi, zaman, kıble, gölge ve yükseklikler üzerine iki yüz bölüm ve yüz soru-cevap anlatmaktadır. Yayınlanan giriş okunmuştur, tam doğrulama veya el yazmaları değil; modern ve denetçi Ahmed Fuad Paşa makinenin yapımcısı değildir. Başka bir çeyrek cebin bağlamsal görüntüsü ve icat kartındaki geometrik örnek, orijinal bir ağ {cite:fathi-perfect-quadrant-2015 introduction} değil, modern bir kağıt türetimidir]].
+Usame Fathi İmam'ın kamu yararına sunduğu giriş, küresel astronomi, zaman, kıble, gölge ve yükseklikler üzerine iki yüz bölüm ve yüz soru-cevap anlatmaktadır. Yayınlanan giriş okunmuştur, tam doğrulama veya el yazmaları değil; modern ve denetçi Ahmed Fuad Paşa makinenin yapımcısı değildir. Başka bir çeyrek cebin bağlamsal görüntüsü ve icat kartındaki geometrik örnek, orijinal bir ağ {cite:fathi-perfect-quadrant-2015 introduction} değil, modern bir kağıt türetimidir.

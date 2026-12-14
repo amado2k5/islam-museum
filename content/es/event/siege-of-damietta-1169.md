@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 La entrada de TDV "NÛREDDİN ZENGÎ, Mahmud" registra que los cruzados sitiaron [[place/dimyat|Damietta]] durante cincuenta días en Safar-Rabi I 565 (noviembre-diciembre de 1169), después de que Egipto pasara a manos de los turcos, y que tuvieron que poner fin al asedio. {cite:tdv-nureddin-zengi web entry}
 
 ## El asedio de Damietta en 1169
-Destituido del visir del califa fatimí al-Adid li-Din Allah, Shâver ibn Mujîr llegó a Siria y pidió ayuda a [[person/nur-al-din-mahmud-ibn-zangi|Nur al-Din Mahmud ibn Zangi en 558 (1163). {cite:tdv-nureddin-zengi web entry}]]
+Destituido del visir del califa fatimí al-Adid li-Din Allah, Shâver ibn Mujîr llegó a Siria y pidió ayuda a [[person/nur-al-din-mahmud-ibn-zangi|Nur al-Din Mahmud ibn Zangi en 558 (1163).]] {cite:tdv-nureddin-zengi web entry}
 Nureddin envió un ejército a Egipto bajo [[person/asad-al-din-shirkuh|el mando de Asad al-Din Shirkuh]] y restituyó a Shâver en su cargo. {cite:tdv-nureddin-zengi web entry}
 Shâver no cumplió su palabra y pidió ayuda a los cruzados. {cite:tdv-nureddin-zengi web entry}
 En Bâbeyn, en la orilla occidental del Nilo, Shirkuh derrotó contundentemente a los ejércitos combinados de cruzados y fatimíes con una pequeña fuerza. {cite:tdv-nureddin-zengi web entry}

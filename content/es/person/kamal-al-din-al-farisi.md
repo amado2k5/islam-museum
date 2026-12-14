@@ -24,7 +24,7 @@ Su [[invention/farisi-water-sphere-rainbow|modelo arcoíris de esfera de agua]] 
 
 ## Aritmética y teoría de números
 
-MacTutor describe una nueva demostración del [[person/thabit-ibn-qurra|teorema del número amistoso de Thabit ibn Kerra en el Tadhkira al-ahbab fi bayan al-tahabb. Informa de los pares 220/284 y 17296/18416. Hogendijk sostiene que Thabit conocía este último par antes, por lo que no se trata de una afirmación de primer descubrimiento sin reservas para al-Farisi, ni una atribución exclusiva a Euler, ya que ese nombre más tarde se asoció al par {cite:farisi-mactutor amicable-numbers}]].
+MacTutor describe una nueva demostración del teorema del número amistoso de Thabit ibn Kerra en el Tadhkira al-ahbab fi bayan al-tahabb. Informa de los pares 220/284 y 17296/18416. Hogendijk sostiene que Thabit conocía este último par antes, por lo que no se trata de una afirmación de primer descubrimiento sin reservas para al-Farisi, ni una atribución exclusiva a Euler, ya que ese nombre más tarde se asoció al par {cite:farisi-mactutor amicable-numbers}.
 
 El relato incluye establecer la primalidad de 1151 con lemas que incluyen la aplicación del tamiz de Eratóstenes y un enfoque que implica factorización e ideas combinatorias. Si demostró o intentó demostrar la factorización única es una cuestión académica planteada por Rashed y otro estudio, no algo que aquí se resuelva examinando su argumento original {cite:farisi-mactutor factorisation}.
 

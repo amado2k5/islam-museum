@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Müteffin suresinin [[passage/quran-83|8. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Müteffin suresinin [[passage/quran-83|8. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suranın 36 ayetinden 8. ayeti. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

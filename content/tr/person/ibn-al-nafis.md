@@ -29,7 +29,7 @@ Seksen yaşında ve altı günlük hastalıktan sonra, "Allah adına ağzıma ş
 Ebeveyn tavsiyesiyle bitiriyor: Çocuklarınızı sevmedikleri şeyleri yapmaya zorlamayın, yoksa yaratıcı olmazlar — ana alanın %50'si, okuma ve ana alanın {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:23:00}, {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:21:30}, {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:22:00} başarısına dayanarak.
 
 ## Zaghloul Al-Najjar'ın "Peygamber Uygarlığı" serisinde
-[[person/zaghloul-el-naggar|Zaghloul Al-Najjar, ']] Peygamberlik Uygarlığı'nda, eğer [[work/el-hadara-el-nabaouia|sağlam olsa da bedenin hakkı olan 'sakız' hadisini açıklarken, Müslümanların hadisin değerini ancak İbn al-Nafis'in küçük dolaşım sistemini keşfettiğini ve bunun William Harvey ve diğer Batılı alimlere 'yanlışlıkla atfedildiğine' inandığını belirtir. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep09 00:04:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep09 00:05:00}]]
+[[person/zaghloul-el-naggar|Zaghloul Al-Najjar, ']] Peygamberlik Uygarlığı'nda, eğer sağlam olsa da bedenin hakkı olan 'sakız' hadisini açıklarken, Müslümanların hadisin değerini ancak İbn al-Nafis'in küçük dolaşım sistemini keşfettiğini ve bunun William Harvey ve diğer Batılı alimlere 'yanlışlıkla atfedildiğine' inandığını belirtir. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep09 00:04:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep09 00:05:00}
 
 ## Biblissima referans dosyasında
 Fransız referans dosyası Biblissima, bu bayrağı Q16852 tanımlayıcısı altında "ʿAlī ibn Abī al-Ḥazm al-Qaršī ʿAlāʾ al-Dīn Ibn al-Nafīs (1208?-1288)" adıyla kaydeder ve format, dosyada belirtilen doğum ve ölüm yıllarını içerir. {cite:biblissima Q16852}

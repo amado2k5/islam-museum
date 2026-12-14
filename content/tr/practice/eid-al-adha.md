@@ -11,7 +11,7 @@ Zulh-Hicce'nin onuncu günü olan Raban Bayramı, bu gün anılan kurbandan adı
 ## İsimler ve yıldaki yerleri
 İslami Ansiklopedi, ikinci baskısında Hicce'nin onuncusu için birkaç isim verir: Ramazan Bayramı, aynı zamanda Ramazan Bayramı, Ramazan Bayramı ve 'Kurban Bayramı' olarak da adlandırılır. Hindistan'da bu bayram Bakr Bayramı olarak bilinirken, Türkiye'de Büyük Bayramım veya Qurban Bayramī olarak bilinir. Hac [[place/mina|sırasında Mina Vadisi]] [[practice/hajj|'nde hacıların]] katledildiği güne denk gelir; bu gün, Taşrik'in üç gününün ilkidir. {cite:encyclopaedia-of-islam-2 vol. 3 p. 1039}
 
-'Bayram' kelimesiyle ilgili makalede, Arap dilbilimcilerinin kelimeyi kök kelimeye kadar izlediği, ancak makalenin yazarı bunun dini sözlüklerde ödünç alınan birçok Aramice kelimeden biri olduğuna inandığını ekliyor. İslami geleneklerin iki yerleşik bayramı vardır: bu bayram Zulhicc'in onuncusunda ve [[practice/eid-al-fitr|]] Şevval'ın birinci bayramında kutlanan bu bayram. {cite:encyclopaedia-of-islam-2 vol. 3 p. 1039}
+'Bayram' kelimesiyle ilgili makalede, Arap dilbilimcilerinin kelimeyi kök kelimeye kadar izlediği, ancak makalenin yazarı bunun dini sözlüklerde ödünç alınan birçok Aramice kelimeden biri olduğuna inandığını ekliyor. İslami geleneklerin iki yerleşik bayramı vardır: bu bayram Zulhicc'in onuncusunda ve Şevval'ın birinci bayramında kutlanan bu bayram. {cite:encyclopaedia-of-islam-2 vol. 3 p. 1039}
 
 ## Bayram Kararları
 Ramazan namazı Maliki ve Şafii'lere göre onaylanmış bir sünnet, fetva edenler için Hanafiye göre zorunlu ve Hanbalilere göre toplu bir yükümlülüktür; ve tekibrin kılımı sabah, namaz sırasında ve sonrasında Taşreek günlerinde zorunludur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11984} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11985}

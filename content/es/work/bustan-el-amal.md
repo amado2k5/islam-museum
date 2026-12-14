@@ -32,7 +32,7 @@ La historia de [[person/yunus|Yunus]], [[concept/hawa|el deseo]] como una ballen
 
 ## Episodio 6: No temas, no te aflijas
 
-La prenda de la aflicción se aferró a quien la vestía, [[person/umm-musa|la madre de Musa]], el miedo y [[concept/al-huzn|el dolor]], y la huida de [[person/musa|Musa a Madyan. {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:00:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:05:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:08:00}]]
+La prenda de la aflicción se aferró a quien la vestía, [[person/umm-musa|la madre de Musa]], el miedo y [[concept/al-huzn|el dolor]], y la huida de [[person/musa|Musa a Madyan.]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:00:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:05:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:08:00}
 
 ## Episodio 7: No, mi Señor está conmigo
 
@@ -48,7 +48,7 @@ Dos perspectivas en la adversidad: los mundos visibles e invisibles ([[concept/a
 
 ## Episodio 10: Yusuf entre el pozo y la prisión
 
-Las tres penurias de [[person/yusuf|Yusuf : el pozo, la esclavitud y la prisión, y su digresión sobre]] [[question/what-is-ghiba|la calumnia]]. {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:01:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:04:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:06:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:09:30}
+Las tres penurias de [[person/yusuf|Yusuf: el pozo, la esclavitud y la prisión, y su digresión sobre]] [[question/what-is-ghiba|la calumnia]]. {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:01:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:04:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:06:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep10 00:09:30}
 
 ## Episodio 11: Las dificultades del Profeta y su alivio
 

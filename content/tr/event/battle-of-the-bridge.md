@@ -19,4 +19,4 @@ General kardeşi Al-Hakam'ı aldı ve öldürüldü, ardından oğlu Jabr öldü
 Detaylar Al-Baladhuri'nin anlatımından alınmıştır ve bazıları ek kaynaklar gerektirir.
 
 ## Al-Dinawari'de
-El-Dinaweri, Ömer'in beş bin yılda [[person/abu-hanifa-al-dinawari|Ebu Ubeyd bin Mesud el-Tekafi'yi atadığını, el-Muthanna'nın ona geçiş yapmamasını tavsiye ettiğini, ölülerin ise Ebu Ubeyd, sonra kardeşi el-Hakam, ardından Ensar grubundan Sulayet bin Kays olduğunu ve el-Muthanna'nın ambarı koruduğunu anlatır. {cite:akhbar-tiwal-amir p. 113} Bunu on üçüncü yıl olan Cumartesi Ramazan tarihine atsar ve Ömer'in haberi aldığında ağladığını belirtir. {cite:akhbar-tiwal-amir p. 114}]]
+El-Dinaweri, Ömer'in beş bin yılda Ebu Ubeyd bin Mesud el-Tekafi'yi atadığını, el-Muthanna'nın ona geçiş yapmamasını tavsiye ettiğini, ölülerin ise Ebu Ubeyd, sonra kardeşi el-Hakam, ardından Ensar grubundan Sulayet bin Kays olduğunu ve el-Muthanna'nın ambarı koruduğunu anlatır. {cite:akhbar-tiwal-amir p. 113} Bunu on üçüncü yıl olan Cumartesi Ramazan tarihine atsar ve Ömer'in haberi aldığında ağladığını belirtir. {cite:akhbar-tiwal-amir p. 114}

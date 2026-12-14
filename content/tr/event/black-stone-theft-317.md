@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 317 H. yılında, [[person/abu-tahir-al-qarmati|Ebu Tahir el-Karmati]] Mekke'deki hacılara saldırdı ve Kara Taş'ı ele geçirdi. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 
 ## Al-Suyuti'nin Anlatımı
-Al-Muqtadir [[person/al-muqtadir-billah|]], Mansur al-Daylami ile birlikte yola çıktı ve haciyi sürdü, böylece Mekke'ye sağ salim ulaştılar. Terviye gününde Ebu Tahir onları karşıladı, Müscid'deki hacıları öldürdü ve ölüleri Zamzam kuyusuna attı. Kara Taş'a bir iğneyle vurdu, kırdı, sonra çıkardı, Mekke'de on bir gün kaldı ve sonra ayrıldı. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
+Al-Muqtadir, Mansur al-Daylami ile birlikte yola çıktı ve haciyi sürdü, böylece Mekke'ye sağ salim ulaştılar. Terviye gününde Ebu Tahir onları karşıladı, Müscid'deki hacıları öldürdü ve ölüleri Zamzam kuyusuna attı. Kara Taş'a bir iğneyle vurdu, kırdı, sonra çıkardı, Mekke'de on bir gün kaldı ve sonra ayrıldı. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 
 Hicr yirmi yıldan fazla onlarla kaldı ve bunun için elli bin dinar ödediler, ancak reddettiler; ta ki El-Muti' halifeliği altında yeniden göreve getirilene kadar. El-Suyuti, Karmatinin Kabe'nin kapısından çıkıp yaratılış ve yok oluş iddiasında bulunan bir açıklama yaptığını, sonrasında başarılı olamadığını ve bedeninin çiçek hastalığı nedeniyle kesildiğini bildirir. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 

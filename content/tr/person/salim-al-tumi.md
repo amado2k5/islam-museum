@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 On altıncı yüzyılın başında Cezayir hükümdarı, Al-Sallabi'nin tanımında yönetimini İspanyolları desteklemeye dayandırmıştır {cite:dawlat-uthmaniyya-salabi p. 210}.
 
 ## Son
-Aruj [[person/uruj-barbarossa|ve]] Khair al-Din [[person/khayr-al-din-barbarossa|kardeşleri Jijel'de kuşattı; ardından Osmanlı desteğiyle Cezayir'e girdi ve İspanyol kuvvetlerinden yardım isteme çabalarını doğruladıktan sonra 1516 yılında {cite:dawlat-uthmaniyya-salabi p. 210} onu öldürdü]].
+Aruj [[person/uruj-barbarossa|ve]] Khair al-Din kardeşleri Jijel'de kuşattı; ardından Osmanlı desteğiyle Cezayir'e girdi ve İspanyol kuvvetlerinden yardım isteme çabalarını doğruladıktan sonra 1516 yılında {cite:dawlat-uthmaniyya-salabi p. 210} onu öldürdü.

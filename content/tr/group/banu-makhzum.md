@@ -26,7 +26,7 @@ Bu soydan [[person/fatima-bint-amr|Fatimah bint Amr]] ibn 'A'idh ibn Imran ibn M
 
 
 ## Seçilmiş Günlerin Antlaşması Üzerine (Al-Raheeq Al-Mukhtum, s. 60)
-Bu mühürlü nektar, al-As ibn Wa'il'in haklarını reddettiğinde [[person/al-as-ibn-wail|el-Zabidi'nin baskı yaptığı 'ittifaklar' arasında kabul edilir]]. Bunlar Abd al-Dar, Makhzum, Juh, Sahm Uday idi ve ona hiç dikkat etmediler. Bu [[event/hilf-al-fudul|, Banu Haşim, Banu el-Muttalib, Asad, Zehra ve Teym'in {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}]]) erdem anlaşmasının sebebiydi.
+Bu mühürlü nektar, al-As ibn Wa'il'in haklarını reddettiğinde [[person/al-as-ibn-wail|el-Zabidi'nin baskı yaptığı 'ittifaklar' arasında kabul edilir]]. Bunlar Abd al-Dar, Makhzum, Juh, Sahm Uday idi ve ona hiç dikkat etmediler. Bu [[event/hilf-al-fudul|, Banu Haşim, Banu el-Muttalib, Asad, Zehra ve Teym'in]] {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}) erdem anlaşmasının sebebiydi.
 
 ## Tomurcuklar için
 Banu Makhzum, Kureyş'in bir kolu olup 'Makhzum bin Yaqza bin Murrah bin Ka'b' olarak bilinir; İbn İshaq ise onları Habeşli göçmenler listesinde birinci sıraya koyar.

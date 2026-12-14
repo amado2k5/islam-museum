@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-"Al-Mufassal fi San'at al-I'rab", müzeye sunulan bir araştırma özetinde Al-Zemakhshari'ye atfedilen Arapça dilbilgisi üzerine yazılmış bir kitaptır [[person/al-zamakhshari|. Bu sayfa, Arap bilimlerinde en çok atıf yapılan kitaplar arasında yerini belirler: özetinde belirtilen bilgisi, yazarı ve tarihi, Kapsamlı Kütüphane'deki varlığı ve burada kendisi hakkında bilinmeyen bilgiler]].
+"Al-Mufassal fi San'at al-I'rab", müzeye sunulan bir araştırma özetinde Al-Zemakhshari'ye atfedilen Arapça dilbilgisi üzerine yazılmış bir kitaptır. Bu sayfa, Arap bilimlerinde en çok atıf yapılan kitaplar arasında yerini belirler: özetinde belirtilen bilgisi, yazarı ve tarihi, Kapsamlı Kütüphane'deki varlığı ve burada kendisi hakkında bilinmeyen bilgiler.
 
 ## Yazar ve Tarihçe
 

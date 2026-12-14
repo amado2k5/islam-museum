@@ -45,7 +45,7 @@ Kaşan'daki Nuzhat al-Hadayiq'in ilk versiyonu 1416 ve Semerkant'taki 1426 incel
 
 ## Mimari yüzeyin hesaplanması
 
-Hesaplama tuşu [[work/miftah-al-hisab-kashi|]] [[invention/kashi-muqarnas-mensuration|standart muqarnas ölçümünü]] gösterir: parça ve katmanların sayılması, birimlerin kare dönüşümü ve eğrinin ortalama katsayısı. Old-Samblonius sistemi, projeksiyon çelişkisini ve bazı yeniden hesaplamalardaki farklılıkları açıklar; bu sınırlar ortadan kalkmaz ve muqarnaların tüm icadı yazara atfedilmez {cite:dold-samplonius-muqarnas-1992 pp209-221}.
+Hesaplama tuşu [[invention/kashi-muqarnas-mensuration|standart muqarnas ölçümünü]] gösterir: parça ve katmanların sayılması, birimlerin kare dönüşümü ve eğrinin ortalama katsayısı. Old-Samblonius sistemi, projeksiyon çelişkisini ve bazı yeniden hesaplamalardaki farklılıkları açıklar; bu sınırlar ortadan kalkmaz ve muqarnaların tüm icadı yazara atfedilmez {cite:dold-samplonius-muqarnas-1992 pp209-221}.
 
 1992 çalışmasının belirli bölümleri okunmuştur, tam Arapça kitap veya baskıları değil; 1427/830 Hicri tarihli, tamamlanmak üzere, ilk hesaplanan tavan için değil. Arap dünyasındaki alana göre kira olasılığı araştırmacı için bir öneridir, sabit bir sözleşme değildir. Modern tablo bağlamında korunmakta ve karoların Kum {cite:dold-samplonius-muqarnas-1992 pp193-196} {cite:commons-qom-muqarnas description} inşası için tasarlandığına dair kanıt oluşturmamaktadır.
 

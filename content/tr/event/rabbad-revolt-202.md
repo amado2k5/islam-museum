@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Bu, Prens El-Hakam ibn Hişam ile Kurtuba banliyösü halkı arasında yaşanan ünlü olaydır. El-Makkari bunu Nefs el-Tayyib'de anlatır ve İbn İdari'nin rivayetine dayanarak ikinci fitnenin (iç savaşın) başlangıç yılını Hicri 202 olarak belirler. {cite:nafh-tib-maqqari p. 375}
 
 ## El-Mukri'nin rivayet ettiği şey
-Kurtuba'nın âlimleri ve dindar adamları, Malik'in arkadaşı ve ondan Muwatta'nın rivayetçilerinden biri olan [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi ve hukukçu Talut da dahil olmak üzere, hükümdara karşı ayaklandılar. Onu tahttan indirdiler ve akrabalarından bazılarına biat ettiler]]; [[place/cordoba|Kurtuba'nın batı banliyösünde bulunuyorlardı]]. {cite:nafh-tib-maqqari p. 375}
+Kurtuba'nın âlimleri ve dindar adamları, Malik'in arkadaşı ve ondan Muwatta'nın rivayetçilerinden biri olan Yahya ibn Yahya al-Laythi ve hukukçu Talut da dahil olmak üzere, hükümdara karşı ayaklandılar. Onu tahttan indirdiler ve akrabalarından bazılarına biat ettiler; [[place/cordoba|Kurtuba'nın batı banliyösünde bulunuyorlardı]]. {cite:nafh-tib-maqqari p. 375}
 
 Hükümdar onlarla savaştı ve onları yenerek evlerini ve camilerini yıktı. Bunun üzerine Fez ve İskenderiye'ye kaçtılar. Daha sonra İskenderiye'de isyan ettiler, bunun üzerine Abdullah ibn Tahir onlara karşı yürüdü, onları yendi ve Girit adasına sürdü; Franklar adayı fethedene kadar orada kaldılar. {cite:nafh-tib-maqqari p. 375}
 

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 # Kur'an: İlk Amerikan Baskısı
 
 ## Özet
-"Kur'an: İlk Amerikan Baskısı"[[work/quran|, 1985 yılında Thomas Ballantyne Irving, nam-ı diğer Hajj Ta'leem Ali]] tarafından yayımlanan Kur'an'ın anlamlarının İngilizce çevirisidir. Kur'an'ın Amerikan İngilizcesine yaptığı ilk çeviridir. {cite:gloqur-irving-first-american-version}
+"Kur'an: İlk Amerikan Baskısı", 1985 yılında Thomas Ballantyne Irving, nam-ı diğer Hajj Ta'leem Ali tarafından yayımlanan Kur'an'ın anlamlarının İngilizce çevirisidir. Kur'an'ın Amerikan İngilizcesine yaptığı ilk çeviridir. {cite:gloqur-irving-first-american-version}
 
 ## Çevirici
 Irving, 1914 ile 2002 yılları arasında yaşadı, Ontario, Kanada'da doğdu, Kanada ve Amerika Birleşik Devletleri'nde eğitim gördü, 1950'lerde İslam'a geçti ve 1968'de Cedar Rapids, Iowa'daki bir yayınevinde konu bazında Kur'an'dan çeviri seçkileri yayımladı. {cite:gloqur-irving-first-american-version}

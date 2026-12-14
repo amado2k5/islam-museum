@@ -16,7 +16,7 @@ Sınıfınızdan bir ürün seçin. Adımlarını sırayla yazın ve her adımı
 Ürünü kimin ürettiğini, sattığını ve kullandığını ve geriye ne kaldığını düşünün. Hangi kanıtları kanıtlarla destekleyebilirsiniz?
 
 ## derinleşmek
-Eski bir ip hayal edin: ip olduğu sürece, ipliklerine tek bir sayfa bile yazamazsınız {cite:iranica-paper-i opening definition}. Kağıt yapımı, liflerin suda çözülüp ardından yeni bir yüzey oluşturmak için toplanıp kurutulmasıdır. Lifler bitkilerden, paçavralardan veya eski iplerden gelebilir {cite:iranica-paper-i opening definition}. Kağıt [[invention/baghdad-papermaking|fabrikası, Osman Arsawi'nin dediği gibi, Al-Fadl ibn Yahya'nın {cite:tdv-kagit Baghdad paragraph} önerisiyle Bağdat'ta kurulmuştur. Zanaat aslında Çin'e aittir ve yüzyıllar önce İslam'dan {cite:iranica-paper-i early history} önceye dayanır]].
+Eski bir ip hayal edin: ip olduğu sürece, ipliklerine tek bir sayfa bile yazamazsınız {cite:iranica-paper-i opening definition}. Kağıt yapımı, liflerin suda çözülüp ardından yeni bir yüzey oluşturmak için toplanıp kurutulmasıdır. Lifler bitkilerden, paçavralardan veya eski iplerden gelebilir {cite:iranica-paper-i opening definition}. Kağıt fabrikası, Osman Arsawi'nin dediği gibi, Al-Fadl ibn Yahya'nın {cite:tdv-kagit Baghdad paragraph} önerisiyle Bağdat'ta kurulmuştur. Zanaat aslında Çin'e aittir ve yüzyıllar önce İslam'dan {cite:iranica-paper-i early history} önceye dayanır.
 
 ## Bunu düşünün
 Kağıt eski iplerden, bezlerden ve bitkilerden yapılabilir. Eski malzemeleri kullanabilen bir ürün, sadece yeni bitkilere ihtiyaç duyan bir üründen daha iyi bir şehir için mi ve neden?

@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 [[person/ibrahim|İbrahim'in oğlu]] [[person/ismail|İsmail'i]] kurban edeceğine dair gördüğü rüya, emre itaatleri ve büyük kurbanla verilen fidye: Kur'an'da Saffat Suresi'nde bahsedilen ve Mühürlü Nektar'ın İbrahim'in Mekke'ye yaptığı korunmuş yolculukların ilki olarak kabul ettiği hikaye {cite:mubarakpuri-raheeq p.19}.
 
 ## Hikaye
-Kur'an'da Allah, İbrahim'e rüyasında İsmail'i kurban etmesini bildirdiğini ve onun da bu emre uyduğunu belirtmiştir (As [[passage/quran-37-103|-Saffat 103-107]], [[passage/quran-37-107|{cite:mubarakpuri-raheeq p.19}]]).
+Kur'an'da Allah, İbrahim'e rüyasında İsmail'i kurban etmesini bildirdiğini ve onun da bu emre uyduğunu belirtmiştir (As [[passage/quran-37-103|-Saffat 103-107]], {cite:mubarakpuri-raheeq p.19}).
 
 ## İbrahim'in yolculuklarındaki düzenlemesi
 Yazar, Tekvin Kitabı'na ilişkin olarak, İsmail'in İshak'tan on üç yaş büyük olduğunu belirtir ve hikâyenin bağlamının, İshak'ın doğumundan önce gerçekleştiğini gösterdiğine inanır; çünkü İshak'ın kehaneti, anlatının tamamından sonra zikredilir. Bu nedenle, hikâye, İsmail reşit olmadan önce İbrahim'in Mekke'ye yaptığı en az bir yolculuğu içerir {cite:mubarakpuri-raheeq p.19} {cite:sifr-al-takwin 17/25}. [[event/ibrahim-visits-ismail-in-mecca|İbrahim'in Mekke Yolculuklarına bakın]].

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-ishaq-hafsi.md}
 ---
 ## Özet
-Hafsid sultanı Ebu İshaq İbrahim ibn Ebi Zekeriye el-Hafsi, [[person/abu-zakariya-al-hafsi|Ebu Zekeriye'nin oğlu ve]] el-Mustansir'in [[person/al-mustansir-hafsi|kardeşiydi. İbn Haldun onu 'El-İbar'da anar. {cite:tarikh-ibn-khaldun-ibar p. 1723-1724}]]
+Hafsid sultanı Ebu İshaq İbrahim ibn Ebi Zekeriye el-Hafsi, [[person/abu-zakariya-al-hafsi|Ebu Zekeriye'nin oğlu ve]] el-Mustansir'in [[person/al-mustansir-hafsi|kardeşiydi. İbn Haldun onu 'El-İbar'da anar.]] {cite:tarikh-ibn-khaldun-ibar p. 1723-1724}
 
 ## Endülüs'ten dönüşü
 Kardeşinin zamanında el-Endülüs'e göç etti. El-Mustansir öldüğünde ve oğlu el-Vetik bağlılık yemini edildiğinde, el-Endülüs'ten Tlemcen'e geçti. {cite:tarikh-ibn-khaldun-ibar p. 1723-1724}

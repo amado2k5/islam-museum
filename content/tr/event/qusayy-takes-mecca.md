@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mühürlü nektar tahminine göre, savaş sonrası [[place/mecca|Khuza]][[group/khuzaa|'ah'dan Qusay ibn]] Kilab'a [[person/qusayy-ibn-kilab|ve 5. yüzyılın ortalarında, 440 yılında tahkim yoluyla Hanedanın ve Mekke'nin yönetiminin vesayetinin devredilmesi; böylece Qusay ve ardından Qureyş, Mekke üzerinde tam egemenlik kazandı {cite:mubarakpuri-raheeq p.30} {cite:qalb-jazirat-al-arab p.232}]].
+Mühürlü nektar tahminine göre, savaş sonrası [[place/mecca|Khuza]][[group/khuzaa|'ah'dan Qusay ibn]] Kilab'a ve 5. yüzyılın ortalarında, 440 yılında tahkim yoluyla Hanedanın ve Mekke'nin yönetiminin vesayetinin devredilmesi; böylece Qusay ve ardından Qureyş, Mekke üzerinde tam egemenlik kazandı {cite:mubarakpuri-raheeq p.30} {cite:qalb-jazirat-al-arab p.232}.
 
 ## Ondan önce
 Huza'ah'ın Mekke üzerindeki valiliği üç yüz yıl sürdü. Onların yönetimi sırasında Adnaniler, Necd'e, Irak'ın eteklerine ve Bahreyn'e yayıldı. Qureyş klanları Mekke'nin kenarında kaldı; yerleşimler, haremler ve dağınık evler arasında Banu Kinana arasında kaldı; Banu Kinana ise Mekke ve ev halkı üzerinde hiçbir kontrolü yoktu, ta ki Qusai {cite:mubarakpuri-raheeq p.29}, {cite:mujam-al-buldan-yaqut 5/181}, {cite:ibn-hisham-sira 1/117} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/35}'a gelene kadar. Qusay, Mekke valisi Hubba bint [[person/hulayl-ibn-hubshiyya|Hulayl ibn Habashiyya ile]] evlendi. Huleyl öldüğünde, Huza'ah ile Qureyş arasında bir savaş çıktı {cite:mubarakpuri-raheeq p.29}.

@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/said-ibn-nasr-ibn-abi-al-fath.md}
 ---
 ## Özet
-Ebu Osman Said bin Nasr, İbn Ebi el-Feth olarak bilinir, [[person/ibn-abd-al-barr|]] İbn Abdülbarr [[work/al-tamhid-ibn-abd-al-barr|el-Kurtubi'nin öğretmenlerinden biriydi ve 'Al-Muwatta'nın rivayetini aldığı önsözü de ondan]] almıştır. {cite:tamhid-furqan-2017-v1 p. 14} {cite:tamhid-furqan-2017-v1 p. 201} Al-Tamhid'in editörü, 315–395 Hicri tarihlerini kullanılan versiyonda kaydetmiştir. {cite:tamhid-furqan-2017-v1 p. 14}
+Ebu Osman Said bin Nasr, İbn Ebi el-Feth olarak bilinir, İbn Abdülbarr el-Kurtubi'nin öğretmenlerinden biriydi ve 'Al-Muwatta'nın rivayetini aldığı önsözü de ondan almıştır. {cite:tamhid-furqan-2017-v1 p. 14} {cite:tamhid-furqan-2017-v1 p. 201} Al-Tamhid'in editörü, 315–395 Hicri tarihlerini kullanılan versiyonda kaydetmiştir. {cite:tamhid-furqan-2017-v1 p. 14}
 
 ## Ailesi
 Babası, [[person/abd-al-rahman-iii-al-nasir|Abdülrahman el-Nasir'in en büyük özgür adamlarından]] biriydi ve en önde gelen takipçileri arasındaydı; el-Humadi, İbn Abdülbarr'dan bahsettiği ve övdüğü üzere. {cite:tamhid-furqan-2017-v1 p. 14}

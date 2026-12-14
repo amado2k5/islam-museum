@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 # El Majestuoso Corán (Musharraf Hussain)
 
 ## Resumen
-*El Majestuoso Corán* es una traducción al inglés de los significados del Corán [[work/quran|]] de Musharraf Hussain, publicada por Invitation Publishing en Nottingham en 2018, una de las traducciones recientes que priorizan el inglés sencillo. {cite:gloqur-majestic-quran-hussain}
+*El Majestuoso Corán* es una traducción al inglés de los significados del Corán de Musharraf Hussain, publicada por Invitation Publishing en Nottingham en 2018, una de las traducciones recientes que priorizan el inglés sencillo. {cite:gloqur-majestic-quran-hussain}
 
 ## El traductor
 Hussain es graduado de Al-Azhar y un educador con larga trayectoria en el Reino Unido; Sohaib Saeed señala que pertenece a la corriente Barelwi de los musulmanes suníes y declara su adhesión a comentaristas ortodoxos. {cite:gloqur-majestic-quran-hussain}

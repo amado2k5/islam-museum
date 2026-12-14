@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/qatada-ibn-al-numan.md}
 ---
 ## Özet
-Katade ibn el-Nu'man ibn Zeyd ibn Amir ibn Süveyd ibn Ka'b ve Ka'b, Beni Zefer kabilesinden Zefar ibn el-Hazraj ibn Amr ibn Malik ibn el-Evs, el-Zafari el-Ensari'dir [[group/banu-zafar-al-aws|]]. Ebu Amr künyesiyle bilinirdi, ayrıca Ebu Ömer ve Ebu Abdullah da denilmiştir. {cite:istiab-alam-2002 p. 616} [[person/abu-said-al-khudri|Ebu Sa'id el-Hudri'nin anne tarafından üvey kardeşidir]] ve Peygamber'in "De ki: O, Allah'tır, birdir" diye tekrar tekrar okuduğunu duyduğu kişidir ve Peygamber şöyle buyurmuştur: Bu farzdır, el-Suhayli'nin belirttiği gibi. {cite:rawd-unuf-wakil-v6 p. 32-33}
+Katade ibn el-Nu'man ibn Zeyd ibn Amir ibn Süveyd ibn Ka'b ve Ka'b, Beni Zefer kabilesinden Zefar ibn el-Hazraj ibn Amr ibn Malik ibn el-Evs, el-Zafari el-Ensari'dir. Ebu Amr künyesiyle bilinirdi, ayrıca Ebu Ömer ve Ebu Abdullah da denilmiştir. {cite:istiab-alam-2002 p. 616} [[person/abu-said-al-khudri|Ebu Sa'id el-Hudri'nin anne tarafından üvey kardeşidir]] ve Peygamber'in "De ki: O, Allah'tır, birdir" diye tekrar tekrar okuduğunu duyduğu kişidir ve Peygamber şöyle buyurmuştur: Bu farzdır, el-Suhayli'nin belirttiği gibi. {cite:rawd-unuf-wakil-v6 p. 32-33}
 
 ## izlemek için
 O, Akabi kabilesindendi, [[event/battle-of-badr|Bedir Savaşı'na ve tüm savaşlara şahit oldu]], [[event/conquest-of-mecca|fetih]] gününde Beni Zefar'ın sancağını taşıdı ve Ensar'ın erdemlilerinden biriydi. {cite:istiab-alam-2002 p. 616}

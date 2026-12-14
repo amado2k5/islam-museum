@@ -16,7 +16,7 @@ Onlara, onun ifadesine göre "orada Müslümanlar arasında hayatını kaybedenl
 İki gemide adı geçen kabileler şunlardır: [[group/banu-hashim|Banu Haşim]], [[group/banu-abd-shams|Banu Abd Shams]], [[group/banu-asad|Banu Asad]], [[group/banu-abd-dar|Banu Abd al-Dar]], [[group/banu-zuhra|Banu Zuhra]], [[group/banu-tahm|Banu]] Taym, [[group/banu-jumah|Banu Jumah]], [[group/banu-sahm|Banu Sahm]], [[group/banu-adi|Banu Adi]], [[group/banu-amir|Banu Amir]], Banu [[group/banu-al-harith|Al-Harith bin Fihr]]. {cite:ibn-hisham-saqqa 4/3-5}
 
 ## Yolculuk
-Habeşistanlı göçmenlerin Haybar'a dönüşünü [[journey/return-from-abyssinia-by-sea|görebilirsiniz. İbn İshaq limanı veya yolculuğun rotasını belirtmemiştir. {cite:ibn-hisham-saqqa 4/3}]]
+Habeşistanlı göçmenlerin Haybar'a dönüşünü görebilirsiniz. İbn İshaq limanı veya yolculuğun rotasını belirtmemiştir. {cite:ibn-hisham-saqqa 4/3}
 
 ## Sayılar
 Bölümdeki son listelerde, Badr tarafından geride bırakılan, sonradan gelen veya Negus tarafından iki gemide taşınmayan otuz dört erkek ve göçmenler arasında on altı kadın yer alıyor. {cite:ibn-hisham-saqqa 4/10}

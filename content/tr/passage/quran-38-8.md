@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Sad suresinin [[passage/quran-38|8. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Sad suresinin [[passage/quran-38|8. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 88. ayetten 8. ayet. Metin, Donmuş Vahiy'in Muşaf'ından korunmuş olup burada yeniden yazılmamıştır.

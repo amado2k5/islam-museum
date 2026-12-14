@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-İnsanlar yüz yıl önce kimin hekim olduğunu ve ne yazdığını nasıl bilir? Kordobili hekim [[person/ibn-juljul|Süleyman bin Hasan ibn Celcel, yaklaşık 377 Hicri / 987]] yılında Cordoba'da yazdığı [[place/cordoba|'Hekimler ve Bilge Hekimler Sınıfları' adlı tek bir kitapla yanıt]] vermiştir. Bu kitapta antik Yunan doktorlarını, sonra İslam Doğu doktorlarını, ardından Endülüs doktorlarını kendi nesline kadar isimleri, öğretmenlerini ve yayınlarını sıralamıştır {cite:encyclopaedia-of-islam-2}. İslam mirasında tıbbi biyografi türüne ait en eski günümüze ulaşan sözlüktür {cite:encyclopaedia-of-islam-2}.
+İnsanlar yüz yıl önce kimin hekim olduğunu ve ne yazdığını nasıl bilir? Kordobili hekim [[person/ibn-juljul|Süleyman bin Hasan ibn Celcel, yaklaşık 377 Hicri / 987]] yılında Cordoba'da yazdığı 'Hekimler ve Bilge Hekimler Sınıfları' adlı tek bir kitapla yanıt vermiştir. Bu kitapta antik Yunan doktorlarını, sonra İslam Doğu doktorlarını, ardından Endülüs doktorlarını kendi nesline kadar isimleri, öğretmenlerini ve yayınlarını sıralamıştır {cite:encyclopaedia-of-islam-2}. İslam mirasında tıbbi biyografi türüne ait en eski günümüze ulaşan sözlüktür {cite:encyclopaedia-of-islam-2}.
 
 ## Nedir
 

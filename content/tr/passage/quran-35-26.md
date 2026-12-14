@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fatir suresinin 26 [[passage/quran-35|]]. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
+Fatir suresinin 26. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 45 ayetten 26. ayet. Metin Mushaf Tazl al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

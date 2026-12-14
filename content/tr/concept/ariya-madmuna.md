@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-İslam hukukunda ödünç alınan paranın garantisiyle ilgili bir fıkıh ve hukuki kavramdır; Peygamber [[event/battle-of-hunayn|, Hunayn Savaşı]]'ndan önce Safvan bin Umeyye [[person/safwan-ibn-umayya|'den {cite:ibn-hisham-saqqa 4/84}]]) bir silah ödünç alarak bunu kurmuştur.
+İslam hukukunda ödünç alınan paranın garantisiyle ilgili bir fıkıh ve hukuki kavramdır; Peygamber [[event/battle-of-hunayn|, Hunayn Savaşı]]'ndan önce Safvan bin Umeyye [[person/safwan-ibn-umayya|'den]] {cite:ibn-hisham-saqqa 4/84}) bir silah ödünç alarak bunu kurmuştur.
 
 ## Tarihsel Köken
 Peygamber Hunayn'a gitmeyi kabul ettiğinde, Safvan bin Umeyye'nin silah ve zırhı olduğunu duydu ve onları çağırdı: "Ey Ebu Umeyye, silahını ödünç ver ki yarın düşmanımızı ona fırlatalım." Safvan dedi ki: "Gönüllü mü, Muhammed?" Dedi ki: "Aksine, bu size geri ödeyebileceğimiz garantili bir borçtur." Silahlarıyla birlikte ona yüz zırh ödünç verdi {cite:ibn-hisham-saqqa 4/84}.

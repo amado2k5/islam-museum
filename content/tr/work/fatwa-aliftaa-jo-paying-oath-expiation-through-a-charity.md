@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi, [[group/general-iftaa-department-jordan|yoksulları ve muhtaçları beslemek için bir hayır kurumu atanmanın zararı olmadığını, çünkü zekat, kefaret ve yeminlerin devredilmesinin]] caiz olduğunu belirten bir hayır kurumuna hayır kurumu verilmesiyle ilgili bir soru. {cite:aliftaa-jo fatwa 4337}
+Ürdün Genel Fetva Dairesi, yoksulları ve muhtaçları beslemek için bir hayır kurumu atanmanın zararı olmadığını, çünkü zekat, kefaret ve yeminlerin devredilmesinin caiz olduğunu belirten bir hayır kurumuna hayır kurumu verilmesiyle ilgili bir soru. {cite:aliftaa-jo fatwa 4337}
 
 ## Soru
 

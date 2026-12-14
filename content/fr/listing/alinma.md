@@ -13,7 +13,7 @@ Alinma Bank est une société anonyme saoudienne constituée par le décret roya
 Elle propose une gamme de services de banque de détail, d'entreprise et d'investissement conformes à la charia, et comptait plus de 2 658 employés. {cite:wikipedia-alinma-bank-en}
 
 ## Classements
-Elle a terminé 10e dans [[award/forbes-middle-east-lists|la liste des 30 banques les plus précieuses 2025 de Forbes pour le Moyen-Orient et 25e dans le Top 100 des entreprises cotées 2025. {cite:wikipedia-alinma-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Elle a terminé 10e dans la liste des 30 banques les plus précieuses 2025 de Forbes pour le Moyen-Orient et 25e dans le Top 100 des entreprises cotées 2025. {cite:wikipedia-alinma-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Références
 - Wikipédia en anglais, « Alinma Bank », révision 1364754639. {cite:wikipedia-alinma-bank-en}

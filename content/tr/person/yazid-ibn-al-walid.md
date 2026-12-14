@@ -20,7 +20,7 @@ el-Suyuti'ye göre, halifeliği ele geçirmiş ve kuzeni el-Velid'i öldürmüş
 El-Mes'udi, onun Mu'tazila'nın beş ilke hakkındaki görüşünü benimsediğini ve Mu'tazililerin din konusunda onu Ömer bin Abdülaziz'e tercih ettiğini belirtir. {cite:muruj-al-dhahab p. 204} El-Süyuti, el-Şafi'den İbn Abdül-Hakam'dan, göreve başladığında insanları kaderine çağırdığını, onu takip etmeye teşvik ettiğini ve Ghilan'ın sahabelerine yakınlaştığını anlatır. {cite:tarikh-khulafa-minhaj-1434 p. 408-409}
 
 ## Halife bin Khayyat için Çalışmaları
-Halife ibn Khayyat, [[person/khalifa-ibn-khayyat|bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 369–371}]]
+Halife ibn Khayyat, bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 369–371}
 
 - **Irak:** [[person/mansur-ibn-jawhur|Mansur bin Cumhur el-Kalbi]] (ve söylenir: yaklaşık kırk gün içinde bir antlaşma uydurdu; baskıda (()) editör tarafından Halife'nin sonraki sözlerinden doğrulandı), sonra [[person/abdallah-ibn-umar-ibn-abd-al-aziz|Abdullah bin Ömer bin Abdulaziz]] {cite:tarikh-khalifa-umari-1985 p. 369} {cite:tarikh-khalifa-umari-1985 p. 370}
 - **Mekke, Medine ve Taif:** Abdulaziz bin Abdullah bin Amr bin Osman bin Affan (o zaman görevden alındı), ardından Abdul Aziz bin Umar bin Abdul Aziz {cite:tarikh-khalifa-umari-1985 p. 370}

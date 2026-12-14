@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/miskina-al-tufawiyya.md}
 ---
 ## Özet
-Fakir El-Tafaviyye, [[place/basra|]] seçkinlerin tanımında [[work/sifat-al-safwa|(biyografi 611) Basra'ya ibadet edenlerden]] biriydi ve anıtın (zikr) tıraşını tutan düzenli kişilerden biriydi. {cite:sifat-al-safwa-tartusi-2012 p.716}
+Fakir El-Tafaviyye, seçkinlerin tanımında [[work/sifat-al-safwa|(biyografi 611) Basra'ya ibadet edenlerden]] biriydi ve anıtın (zikr) tıraşını tutan düzenli kişilerden biriydi. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
 ## İsa bin Zadhan Konseyi
 Ammar Al-Raheb hakkında, onun Basra'dan gelene kadar İsa bin Zadhan'ın [[place/al-ubulla|Al-Ablah]]'taki toplantısına katıldığı rivayet edilir. {cite:sifat-al-safwa-tartusi-2012 p.716}

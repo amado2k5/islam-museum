@@ -14,7 +14,7 @@ Buradaki halefiyet tanımı, bazı anlatıcıların Al-Baladhuri'ye göre anlat�
 İbn Hajar, El-İsabah 6928 numaralı eserinde biyografisini 'İyad bin Genm el-Eş'ari' olarak yazmıştır. Biyografi metninde İbn Mandah'a göre 'el-Fihri veya el-Eş'ri' adı geçer, dolayısıyla onun atfedilmesinin iki yönü vardır {cite:ibn-hajar-isaba p.1166}. Peygamber'den rivayetinden: 'Ey İyad, yaşlı ya da kısır biriyle evlenme, çünkü ben senin için çok önemli bir adamım.' İbn Hacer'e göre zinciri zayıftır {cite:ibn-hajar-isaba p.1166}. Kendisinden, cizye ödeyen genç bir adamı gördüğünü ve işçisine Peygamber'in 'Allah, bu dünyada insanları cezalandıranları cezalandırır' dediğini duyduğunu anlatmıştır {cite:ibn-hajar-isaba p.1166}.
 
 ## Fetih sırasında
-Utbah ibn Farqad [[person/utba-ibn-farqad|bi-Al-Isab'ın biyografisinde, Ömer onu fetihlere atadı ve böylece on sekiz Hicri yılında İyad bin Ghanam ile birlikte Musul'u fethetti {cite:ibn-hajar-isaba p.1000}. İyad'ın biyografisinde, Daraya fethedildiğinde hükümdarla birlikte düştüğü ve ona sert davrandığı kaydedilmiştir {cite:ibn-hajar-isaba p.1166}]].
+Utbah ibn Farqad bi-Al-Isab'ın biyografisinde, Ömer onu fetihlere atadı ve böylece on sekiz Hicri yılında İyad bin Ghanam ile birlikte Musul'u fethetti {cite:ibn-hajar-isaba p.1000}. İyad'ın biyografisinde, Daraya fethedildiğinde hükümdarla birlikte düştüğü ve ona sert davrandığı kaydedilmiştir {cite:ibn-hajar-isaba p.1166}.
 
 ## Genç ziyaretçiler için
 İyad bin Ghanam, Ömer halifeliği sırasında Levant ve Arap Yarımadası'nın fetihlerine katılan bir arkadaştı ve 18 Hicri yılında Utbah bin Farqad {cite:ibn-hajar-isaba p.1000} ile birlikte Musul'u fethedenler arasındaydı.

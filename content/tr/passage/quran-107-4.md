@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Ma'un suresinin [[passage/quran-107|4. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Ma'un suresinin [[passage/quran-107|4. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 7 ayetten 4. ayet. Metin Donmuş Vahiy'in Muşaf'ından korunmuş olup burada yeniden yazılmamıştır.

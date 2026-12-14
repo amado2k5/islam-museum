@@ -17,7 +17,7 @@ Mısır'ın hükümdarı Abdullah bin Abdülhakam ona karşı çıktı ve ilk ne
 Verilerde doğum veya ölüm tarihleri belirtilmemektedir; ek bir kaynağa ihtiyaç vardır.
 
 ## Azizlerin süslemesinde
-'Hilyat al-Awliya [[work/hilyat-al-awliya|'daki biyografisi, dokuzuncu cildin en uzun biyografilerinden biridir; 331. sayfadan başlayıp bölümün sonuna doğru uzanır]]. Ebu Nu'eym ona [[person/abu-nuaym-al-asbahani-ahmad|Ebu el-Fayd Dhu al-Nun ibn İbrahim el-Masri adını vererek, onu kesin ifadeler ve gösterge referanslarının sahibi olarak tanımlar. Buradan baştan 339. sayfaya kadar okunmaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/331-332}]]
+'Hilyat al-Awliya 'daki biyografisi, dokuzuncu cildin en uzun biyografilerinden biridir; 331. sayfadan başlayıp bölümün sonuna doğru uzanır. Ebu Nu'eym ona Ebu el-Fayd Dhu al-Nun ibn İbrahim el-Masri adını vererek, onu kesin ifadeler ve gösterge referanslarının sahibi olarak tanımlar. Buradan baştan 339. sayfaya kadar okunmaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/331-332}
 
 **Onun Yakarışları.** Biyografi, Mısırlı ve Levant öğrencileri tarafından kendisi hakkında anlatılan uzun, kafiyeli dualarla başlar. Birinde Tanrı'dan, cahillerin arkadaşlığından yalnız kalan, anlayış gemisine binmiş ve kesinlik rüzgarıyla uçanlar arasında onu yapmasını ister. Bir diğerinde, Tanrı'dan kendisine nimet dilemesini ister, yaratılışının evrelerini sıralar; topraktan rahme, çocukluğa, aklın mükemmelliğine kadar, sonra nimetleri saymaya dayanamadığını kabul eder, peki şükran kendisi Tanrı'dan bir nimettir ki. Rabbine açıkça seslendiğini, efendilerini çağırdığı gibi ve sevdiklerini yalnızlıkla çağırdığını söyler. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/332-336}
 

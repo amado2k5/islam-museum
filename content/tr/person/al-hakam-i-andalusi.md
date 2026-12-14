@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Cordoba'nın dördüncü Emevi emiri El-Hakam I bin Hişam, 180 ile 206 H yılları arasında hüküm sürdü. El-Maqri, el-Endülüs'te asker toplayan ilk kişi olduğunu ve Memlükleri beş bin kişiye ulaşana kadar ele geçirdiğini belirtir; bunların içinde üç bin süvari ve bin piyade de vardı. Hükümdarlığının gücü açısından Ebu Ca'fer el-Mansur'a benzetilirdi. {cite:nafh-tib-maqqari pp.374–377}
 
 ## El-Rabad
-Saltanatı sırasında [[event/rabbad-revolt-202|]] Cordoba'da [[place/cordoba|El-Rabad Savaşı]] gerçekleşti. El-Maqri, alimlerin onu orada tahttan indirdiğini, onlarla savaştığını ve evlerini ve camilerini yıktıklarını, böylece Fez, İskenderiye ve ardından Akritaş'a katıldıklarını belirtir. {cite:nafh-tib-maqqari p.375}
+Saltanatı sırasında Cordoba'da [[place/cordoba|El-Rabad Savaşı]] gerçekleşti. El-Maqri, alimlerin onu orada tahttan indirdiğini, onlarla savaştığını ve evlerini ve camilerini yıktıklarını, böylece Fez, İskenderiye ve ardından Akritaş'a katıldıklarını belirtir. {cite:nafh-tib-maqqari p.375}
 
 ## Diğer Eserleri
 Franklar Barselona'ya gidip 185 Hicri'de yönetti, 196 Hicri'de ise kendisi yürüyüp sınırları ve kaleleri fethetti. {cite:nafh-tib-maqqari pp.375–376}

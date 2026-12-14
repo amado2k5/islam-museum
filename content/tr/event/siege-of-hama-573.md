@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/siege-of-hama-573.md}
 ---
 ## Özet
-Hicri 573 yılının Cemâde-i Ula ayında, büyük bir Frank grubu deniz yoluyla Suriye'ye geldi. İbn el-Athir'in anlattığına göre, [[place/hama|Hama'ya doğru ilerleyip dört gün boyunca şehri kuşattılar. {cite:kamil-ibn-al-athir p. 86-87}]]
+Hicri 573 yılının Cemâde-i Ula ayında, büyük bir Frank grubu deniz yoluyla Suriye'ye geldi. İbn el-Athir'in anlattığına göre, [[place/hama|Hama'ya doğru ilerleyip dört gün boyunca şehri kuşattılar.]] {cite:kamil-ibn-al-athir p. 86-87}
 
 ## Kuşatma
 İbn el-Athir, Frankların ıssız topraklardan ve Selahaddin'in Ramla'dan yenilgiyle dönüşünden faydalanarak Suriye'deki Frankları bir araya getirip aralarında serveti dağıttıklarını anlatır. Hama'da ise, Selahaddin'in anne tarafından amcası olan hükümdar Şihab el-Din Mahmud el-Harmi ağır hastaydı. {cite:kamil-ibn-al-athir p. 86-87}

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Muhammed ibn Cabir el-Battani [[person/al-battani|]], Zijah'ının [[work/al-zij-al-sabi|üçüncü bölümünde]] çift kemerin yarım tellerinden oluşan bir tablo nasıl oluşturduğunu ve bunu her iki yönde nasıl kullandığını açıklar: yaydan uzunluğa ve uzunluktan yaya {cite:nallino-albatenii-opus-astronomicum Arabic pp. 13–17; Latin pp. 9–11}. Bugün bu niceliklere sines diyoruz; ancak bunlar eski geleneklerde matematiksel bir gelişmedir, sinüs veya tüm trigonometri icadı değil {cite:nallino-albatenii-opus-astronomicum Latin pp. 9–11}. Bölüm, sayıları kullanma yolu olmadan sunmak yerine geometri, tablolar ve yaklaşımı birleştirir {cite:nallino-albatenii-opus-astronomicum Arabic pp. 13–17}.
+Muhammed ibn Cabir el-Battani, Zijah'ının [[work/al-zij-al-sabi|üçüncü bölümünde]] çift kemerin yarım tellerinden oluşan bir tablo nasıl oluşturduğunu ve bunu her iki yönde nasıl kullandığını açıklar: yaydan uzunluğa ve uzunluktan yaya {cite:nallino-albatenii-opus-astronomicum Arabic pp. 13–17; Latin pp. 9–11}. Bugün bu niceliklere sines diyoruz; ancak bunlar eski geleneklerde matematiksel bir gelişmedir, sinüs veya tüm trigonometri icadı değil {cite:nallino-albatenii-opus-astronomicum Latin pp. 9–11}. Bölüm, sayıları kullanma yolu olmadan sunmak yerine geometri, tablolar ve yaklaşımı birleştirir {cite:nallino-albatenii-opus-astronomicum Arabic pp. 13–17}.
 
 ## Nedir
 

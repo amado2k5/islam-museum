@@ -16,7 +16,7 @@ Yıldızlar ve çokgenlerden oluşan bir desenine bakın. Geri dönen kısmı i�
 Deseni şekiller halinde çizin, sonra sayılarla veya tablo şeklinde yazın. Her yineleme yöntemi aynı mı görünüyor?
 
 ## derinleşmek
-Bu süslemenin nerede göründüğüne bakın. İslam Ansiklopedisi'nin [[concept/arabesque|arabesk üzerine makalesi]], Fustat'taki Amr Camii [[building/masjid-amr-fustat|'nden süslemeler, Granada'da yapılmış bir Kur'an, Mısır ahşap oyması, Konya'daki bir türbede seramik mozaik ve bir Fars alçı levha {cite:encyclopaedia-of-islam-2 vol. 1 p. 584} {cite:encyclopaedia-of-islam-2 vol. 1 p. 585} ile tasvir edilmiştir. Makale, bu süslemenin tek bir malzemeyle ilgili olmadığını belirtir {cite:encyclopaedia-of-islam-2 vol. 1 p. 586}]].
+Bu süslemenin nerede göründüğüne bakın. İslam Ansiklopedisi'nin [[concept/arabesque|arabesk üzerine makalesi]], Fustat'taki Amr Camii 'nden süslemeler, Granada'da yapılmış bir Kur'an, Mısır ahşap oyması, Konya'daki bir türbede seramik mozaik ve bir Fars alçı levha {cite:encyclopaedia-of-islam-2 vol. 1 p. 584} {cite:encyclopaedia-of-islam-2 vol. 1 p. 585} ile tasvir edilmiştir. Makale, bu süslemenin tek bir malzemeyle ilgili olmadığını belirtir {cite:encyclopaedia-of-islam-2 vol. 1 p. 586}.
 
 ## Bunu düşünün
 Dekorasyon ise ahşap, alçı, fayans ve bir kitapta yer alıyor. Bir malzemeden diğerine geçerken neyin sabit kaldığını bilmek istiyorsanız, ne arıyorsunuz ve neden?

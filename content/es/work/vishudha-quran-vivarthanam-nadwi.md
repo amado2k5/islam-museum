@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 # Vishudda Corán Vivarthanam (Bahauddeen Muhammed Nadwi)
 
 ## Resumen
-*Vishudda Qur'an Vivarthanam* ("Traducción del Sagrado Corán") es una traducción al malayalam de los significados del Corán [[work/quran|]] realizada por Bahauddeen Muhammed Nadwi, publicada en un solo volumen en 2015, y la primera traducción al malayalam que presenta los versículos en párrafos temáticos. {cite:gloqur-nadwi-malayalam}
+*Vishudda Qur'an Vivarthanam* ("Traducción del Sagrado Corán") es una traducción al malayalam de los significados del Corán realizada por Bahauddeen Muhammed Nadwi, publicada en un solo volumen en 2015, y la primera traducción al malayalam que presenta los versículos en párrafos temáticos. {cite:gloqur-nadwi-malayalam}
 
 ## El traductor
 Nadwi es cofundador de la Universidad Islámica Darul Huda en el sur de la India y ha sido su vicerrector desde 2009. {cite:gloqur-nadwi-malayalam}

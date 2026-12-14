@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Destek melekleri, El-Enfal 9 [[passage/quran-8-9|]], El-Enfal 12, [[passage/quran-8-12|]] İmran 123 [[passage/quran-3-123|]], İmran 124 [[passage/quran-3-124|]], Et-Tevbe 25 [[passage/quran-9-25|ve]] Et-Tevbe 26 [[passage/quran-9-26|'da belirtildiği gibi, Badr ve Hunayn'da Müslümanları desteklemek ve istikrar]] sağlamak için inen meleklerdir. Biyografide {cite:tanzil-quran} {cite:tafsir-ibn-kathir} meleklerin insanlarla karşılaşmalarına dair en açık raporlar arasındadırlar.
+Destek melekleri, El-Enfal 9, El-Enfal 12, İmran 123, İmran 124, Et-Tevbe 25 [[passage/quran-9-25|ve]] Et-Tevbe 26 [[passage/quran-9-26|'da belirtildiği gibi, Badr ve Hunayn'da Müslümanları desteklemek ve istikrar]] sağlamak için inen meleklerdir. Biyografide {cite:tanzil-quran} {cite:tafsir-ibn-kathir} meleklerin insanlarla karşılaşmalarına dair en açık raporlar arasındadırlar.
 
 ## Kur'an'da
 - [[passage/quran-8-9|El-Enfal 9]] ve [[passage/quran-8-12|El-Enfal 12]]: "Rabbinizden yardım istediğinizde, O size cevap verdi. Gerçekten de sizi bin melekle güçlendireceğim" — ve bu melekte Bedir'e bin melek {cite:tanzil-quran} verilir.

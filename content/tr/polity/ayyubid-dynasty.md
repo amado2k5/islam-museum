@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/polity/ayyubid-dynasty.md}
 ---
 ## Özet
-Eyyubi hanedanı, başkenti Kahire olan 1171 yılında kurulan bir yönetici hanedandı [[place/cairo|. {cite:khitat-maqrizi-1998 p.290} Mısır'ı 1250 yılına kadar yönetti. {cite:tarikh-islam-hasan-ibrahim p.698}]]
+Eyyubi hanedanı, başkenti Kahire olan 1171 yılında kurulan bir yönetici hanedandı [[place/cairo|.]] {cite:khitat-maqrizi-1998 p.290} Mısır'ı 1250 yılına kadar yönetti. {cite:tarikh-islam-hasan-ibrahim p.698}
 
 ## El-Maqrizi'de
 El-Maqrizi, Fatımi devletinin sona ermesinden sonra Salah al-Din Yusuf bin Eyyub'un Mısır Krallığı'nı ele geçirdiğini belirtir. {cite:khitat-maqrizi-1998 p.290}

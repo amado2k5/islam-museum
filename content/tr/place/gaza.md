@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Gazze, Filistin topraklarının bir parçasıdır; [[person/hashim-ibn-abd-manaf|burada]] Haşim bin Abd [[person/salma-bint-amr|Manaf, Peygamber'in dedesi, tüccar olarak Levant'a giderken ölmüştür ve eşi]] Salma Yathrib'de Abdul Muttalib {cite:mubarakpuri-raheeq p.49} {cite:ibn-hisham-sira 1/137} ile hamileydi.
+Gazze, Filistin topraklarının bir parçasıdır; [[person/hashim-ibn-abd-manaf|burada]] Haşim bin Abd Manaf, Peygamber'in dedesi, tüccar olarak Levant'a giderken ölmüştür ve eşi Salma Yathrib'de Abdul Muttalib {cite:mubarakpuri-raheeq p.49} {cite:ibn-hisham-sira 1/137} ile hamileydi.
 
 ## Burada bahsedilmeyenler
 Gazze'nin tanımı ve tarihi henüz kaynaklarından yazılmamıştır; bu kayıt, mühürlü nektarın girişinde belirtildiği gibi neyi hatırlattığını kaydetmektedir.

@@ -14,7 +14,7 @@ Konumu: Suredeki 165 ayetten 62. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmu�
 
 El-Taberi şöyle der: "Sonra onlar gerçek efendileri Allah'a döndüler; evet, yargı O'nundur ve O en hızlı hesapçıdır": Sonra onları geri alan ve ruhlarını ve ruhlarını gerçek efendileri Allah'a götüren melekler; "Gerçekten yargı O'nundur." Demek istemektedir: "Gerçekten de yargı ve yargı O'dadır, tüm yaratılışından farklıdır"; "Ve O, en hızlı hesapçıdır." Demek istediği budur: Ey insanlar, sayınızı, yaptıklarınızı, yaşamınızı ve diğer işlerinizi hesaplamaktan daha hızlıdır, sayılarını ve miktarlarını bilir, çünkü el ile saymaz, bilir ve hiçbir şey O'ndan gizlenmez, gökteki ya da yeryüzündeki bir atom ağırlığı bile, bundan daha küçük ya da büyük değildir, sadece açık bir Kitapta vardır. {cite:tafsir-tabari-shakir-v11 p. 413}
 
-(Editör, bunun Saba suresinden bir yer [[passage/quran-34-3|]] aldığını ve 'El-Mevla', 'Hikam' ve 'El-Hisab'daki önceki örneklere atıfta bulunduğunu belirtir).
+(Editör, bunun Saba suresinden bir yer aldığını ve 'El-Mevla', 'Hikam' ve 'El-Hisab'daki önceki örneklere atıfta bulunduğunu belirtir).
 
 Böylece, 62. ayet 413. sayfada sona erer ve Al-Tabari [[passage/quran-6-63|yorumunu 6:63]]'e sürdürür.
 

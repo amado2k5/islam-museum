@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-İbn Ebi Hudadd el-Eslami [[person/abdullah-ibn-abi-hadrad|el-Gabah]] [[place/al-ghaba|Savaşı; İbn İshaq 'ma bila'min 'min al-'alam al-at'at' tarafından bizzat İbn Ebi Hudadd'dan anlatıldı. {cite:ibn-hisham-saqqa 4/278}]]
+İbn Ebi Hudadd el-Eslami [[person/abdullah-ibn-abi-hadrad|el-Gabah]] Savaşı; İbn İshaq 'ma bila'min 'min al-'alam al-at'at' tarafından bizzat İbn Ebi Hudadd'dan anlatıldı. {cite:ibn-hisham-saqqa 4/278}
 
 ## çeyiz
 İbn Ebi Hudad, kendi halkından bir kadınla evlenip ona iki yüz dirhem verdiğini söyler. Peygamber evliliğinde yardım istemek için geldi ve dedi ki: Allah'a şükürler olsun! Vadiden dirhem alsaydınız, artmazdınız. Tanrı aşkına, size yardım edecek hiçbir şeyim yok. {cite:ibn-hisham-saqqa 4/278}

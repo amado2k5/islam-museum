@@ -13,7 +13,7 @@ Bu ders, 200'e kadar tam sayıları okumanızı, bunları derleyip analiz etmeni
 100 ile 200 arasında bir sayı seçin. Tahminler, onu aletlerle birleştirip analiz etmenizi gerektirir: onluk paketler, yüz plakalık veya ev blokları deneyin ve bulduğunuz yöntemleri karşılaştırın.
 
 ## derinleşmek
-Hindistan aritmetik [[invention/algorism|kayıtlarında]] çocuklar için bir bölüm vardır. Yaklaşık bin iki yüz yıl önce, Bağdat'ta Al-Khwarizmi adında bir bilgin [[person/al-khwarizmi|]], Hindistan'dan gelen dokuz haneli ve sıfır {cite:tdv-harizmi pp. 224–227} ve {cite:khwarizmi-jabr-cairo-1939 p. 25} ile birlikte insanlara aritmetiği öğreten bir kitap yazmıştır. Bu sayılarla, sayının konumunu değiştirmek değerinin değişmesi yeterlidir: biri bir, on ya da yüz olabilir! {cite:tdv-harizmi pp. 224–227} {cite:khwarizmi-jabr-cairo-1939 p. 25}
+Hindistan aritmetik [[invention/algorism|kayıtlarında]] çocuklar için bir bölüm vardır. Yaklaşık bin iki yüz yıl önce, Bağdat'ta Al-Khwarizmi adında bir bilgin, Hindistan'dan gelen dokuz haneli ve sıfır {cite:tdv-harizmi pp. 224–227} ve {cite:khwarizmi-jabr-cairo-1939 p. 25} ile birlikte insanlara aritmetiği öğreten bir kitap yazmıştır. Bu sayılarla, sayının konumunu değiştirmek değerinin değişmesi yeterlidir: biri bir, on ya da yüz olabilir! {cite:tdv-harizmi pp. 224–227} {cite:khwarizmi-jabr-cairo-1939 p. 25}
 
 ## Bunu düşünün
 Biri, konumuna bağlı olarak bir, on veya yüz anlamına gelebilir. Bir sayı yazarken her sayıyı doğru yere koymak neden önemlidir?

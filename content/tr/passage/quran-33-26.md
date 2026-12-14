@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Medine suresi olan Ahzab Suresi [[passage/quran-33|']] nin 26 [[event/siege-of-banu-qurayza|. ayeti. {cite:tanzil-quran}]] Bilginlere göre vahyi Banu Kureyze Savaşı ile bağlantılıdır.
+Medine suresi olan Ahzab Suresi [[passage/quran-33|']] nin 26 [[event/siege-of-banu-qurayza|. ayeti.]] {cite:tanzil-quran} Bilginlere göre vahyi Banu Kureyze Savaşı ile bağlantılıdır.
 
 ## Konumu
 Konumu: Suredeki 73 ayetten 26. ayet. Metin Mushaf Tazil al-Mujjard'dan korunmuş olup burada yeniden yazılmamıştır.

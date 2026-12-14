@@ -14,7 +14,7 @@ Kamal al-Din Ebu el-Hasan Muhammed bin el-Hasan el-Farsi, optik ve sayı teorisi
 
 Kutubeddin el-Şirazi [[person/qutb-al-din-shirazi|'nin yanında eğitim aldı]]. Rasul, Tebriz'e muhtemelen 1290'dan önce geldiğini ve kırılma meselesinin onu araştırmaya teşvik ettiğini, bu yüzden öğretmenin [[person/ibn-al-haytham|İbn al-Heytham'ın]] kitabını uzak bir diyardan aldığını belirtmiştir. Bu tam bir can simidi değildir ve el-Farsi'nin geldiği her ülkeye bir kitapla seyahat ettiğini kanıtlamaz {cite:russell-faresi-iranica biography}.
 
-Tartışmaların revizyonu [[work/tanqih-al-manazir-farisi|]], didaktik bir açıklamadan daha genişti; erken kuşakların sözlerini referansların sözlerinden ayırdı ve itirazların sonuca geçişine izin verdi. Tamamlanma tarihi tartışmalıdır: bir okumada 1290'dan önce, 1302'den sonra ve başka bir okumada 1311'den önce. Bu sınırlar, okunmaz bir özetten seçilen bir yıl sabitlenmek yerine korunur {cite:russell-faresi-iranica structure-and-dating}.
+Tartışmaların revizyonu, didaktik bir açıklamadan daha genişti; erken kuşakların sözlerini referansların sözlerinden ayırdı ve itirazların sonuca geçişine izin verdi. Tamamlanma tarihi tartışmalıdır: bir okumada 1290'dan önce, 1302'den sonra ve başka bir okumada 1311'den önce. Bu sınırlar, okunmaz bir özetten seçilen bir yıl sabitlenmek yerine korunur {cite:russell-faresi-iranica structure-and-dating}.
 
 ## Görünüşler ve başarının sınırları
 
@@ -36,6 +36,6 @@ Burada, Mactotter ve Russell'ın makalesinin gerçek biyografisini tarayıcıda 
 
 ## Faktörler ve etkiler
 
-Maktotter, sevilen sayılar [[work/farisi-tadhkirat-al-ahbab|için Tebit ibn Kurra'nın yönetimini kanıtlamada kullanılan faktörler ve seçimler yöntemini 220/284 ve 17296/18416 örnekleriyle sunar. Analizin tekilliği Raşid'e atfedilir ve ispatının tamlığı konusundaki anlaşmazlık belirtilir; öncelik argümanı aktarıldığı sürece mutlak öncelik veya büyük çiftin keşfi kabul edilmez {cite:farisi-mactutor number-theory}]]. [[invention/farisi-amicable-factorization|]]
+Maktotter, sevilen sayılar için Tebit ibn Kurra'nın yönetimini kanıtlamada kullanılan faktörler ve seçimler yöntemini 220/284 ve 17296/18416 örnekleriyle sunar. Analizin tekilliği Raşid'e atfedilir ve ispatının tamlığı konusundaki anlaşmazlık belirtilir; öncelik argümanı aktarıldığı sürece mutlak öncelik veya büyük çiftin keşfi kabul edilmez {cite:farisi-mactutor number-theory}. 
 
 TDV'deki Bouzhuyuk kaydı, önceki isim ve yaklaşık değerlerle çelişmektedir: 1267 ve 1319 yıllarında bir öğrenci kopyacının raporundan Hasan ibn Ali ibn Hasan'ı kaydetmektedir. Bu çelişkili anlatım ortaya çıkar ve önceki verilerin Mactotter ve Russell'a atfedilmesini silmez, ayrıca kopyacının orijinal raporuyla eşleştiğimizi iddia etmiyoruz. Giriş, mektubu başlık olarak kaydeder ve burada okunmayan 1982 baskısından {cite:tdv-farisi-bozhuyuk opening-and-work5} bahseder.

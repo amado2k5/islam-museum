@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Ahmed bin Hanbel [[person/ahmad-ibn-hanbal|, Abbas al-Duri'ye göre yetmiş yedi yaşına ve günlerine ulaşmış, 241 Hicri yılında Cuma günü Bağdat'ta öldü. {cite:tarikh-dimashq-amrawi-v5 p. 327} {cite:tarikh-dimashq-amrawi-v5 p. 329} İbn Asakir]], Şam Tarihi biyografisinde [[work/tarikh-dimashq|ölüm günü ve cenaze hakkında birçok anlatı toplar. {cite:tarikh-dimashq-amrawi-v5 p. 326} {cite:tarikh-dimashq-amrawi-v5 p. 335}]]
+Ahmed bin Hanbel, Abbas al-Duri'ye göre yetmiş yedi yaşına ve günlerine ulaşmış, 241 Hicri yılında Cuma günü Bağdat'ta öldü. {cite:tarikh-dimashq-amrawi-v5 p. 327} {cite:tarikh-dimashq-amrawi-v5 p. 329} İbn Asakir, Şam Tarihi biyografisinde [[work/tarikh-dimashq|ölüm günü ve cenaze hakkında birçok anlatı toplar.]] {cite:tarikh-dimashq-amrawi-v5 p. 326} {cite:tarikh-dimashq-amrawi-v5 p. 335}
 
 ## Ay farkı
 - Rabi'al-Awwal'dan önceki on iki gece boyunca: [[person/hanbal-ibn-ishaq|Hanbal ibn Ishaq]], Abbas al-Duri ve Muhammed ibn Abdullah el-Hadrami'nin rivayeti. {cite:tarikh-dimashq-amrawi-v5 p. 327}

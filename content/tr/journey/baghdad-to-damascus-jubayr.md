@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-İbn Cubeyr'in [[person/ibn-jubayr-muhammad|]] Bağdat [[place/baghdad|'tan kuzeye Musul]]'a, [[place/mosul|oradan]] Nisibin [[place/nasibin|'e, oradan]] da Ras al-Ain [[place/ras-al-ayn|]], Manbic [[place/manbij|]], Halep [[place/aleppo|]], Hama [[place/hama|ve]] Homs [[place/homs|üzerinden batıya doğru Şam]] [[place/damascus|'a {cite:rihla-ibn-jubayr-1907 pp.164–192} yolculuğunun]] bir aşaması.
+İbn Cubeyr'in Bağdat [[place/baghdad|'tan kuzeye Musul]]'a, [[place/mosul|oradan]] Nisibin [[place/nasibin|'e, oradan]] da Ras al-Ain, Manbic, Halep, Hama [[place/hama|ve]] Homs [[place/homs|üzerinden batıya doğru Şam]] [[place/damascus|'a]] {cite:rihla-ibn-jubayr-1907 pp.164–192} yolculuğunun bir aşaması.
 
 ## Yol
 Sefer 580 Hicri'nin on beşinci Pazartesi günü Asr namazından sonra Bağdat'tan ayrıldı; orada on üç gün {cite:rihla-ibn-jubayr-1907 p.192} kaldıktan sonra Salı günü, Sefer'in yirmi üçüncü günü gün doğumunda {cite:rihla-ibn-jubayr-1907 p.188} Musul'a ulaştı.

@@ -22,6 +22,7 @@ open a new block on top with the new version and today's date.
 - The Tajwid and Tilawah Browser gains a quiz at `/[lang]/tajwid/quiz/`: eleven questions over nine of the rules the browser curates, the makharij and their count, the qalqala, the sifat, the madd, the ghunna, the rules of the still nun and the still mim, the waqf and the tafkhim of the divine name. Every question points at the record that carries its answer, with the sources that record cites, so a wrong answer sends the learner to the page that teaches it. Marked on the device like the curriculum mastery checks, with the same passport stamp on a pass (the mastery-check stamp, which a learner who has already passed a trail's check holds already); nothing is sent anywhere. Questions are Arabic, English and Urdu; the other four interface languages read the English text.
 
 ### Fixed
+- Broken links on translated pages were repaired by script: empty links removed, citations moved out of link text, stretched links unlinked.
 - The tajweed quiz test file now imports `existsSync`, which it used without importing, so its record check runs instead of throwing. The quiz's wording now says it covers nine of the browser's ten ahkam records, as it does, and its pass message no longer promises a new stamp to a learner who already holds the mastery-check stamp from a trail.
 
 ### Tests

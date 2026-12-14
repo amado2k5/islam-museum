@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Akeba'nın İkinci Yemininden [[event/second-pledge-of-aqaba|sonra, Peygamber]] [[person/muhammad|Müslümanların Yasrib'e göç etmesine izin verdi; böylece onlar grup halinde yola çıktı; Peygamber]] Ebu Bekir [[person/abu-bakr|ve]] Ali [[person/ali-ibn-abi-talib|ise onun emriyle Mekke'de kaldılar, hafıçılar ise zorla hapsettiler {cite:mubarakpuri-raheeq p.157}]].
+Akeba'nın İkinci Yemininden [[event/second-pledge-of-aqaba|sonra, Peygamber]] Müslümanların Yasrib'e göç etmesine izin verdi; böylece onlar grup halinde yola çıktı; Peygamber Ebu Bekir [[person/abu-bakr|ve]] Ali ise onun emriyle Mekke'de kaldılar, hafıçılar ise zorla hapsettiler {cite:mubarakpuri-raheeq p.157}.
 
 ## Çok tanrılıların tutulması
 Yolbazlar göçmenleri ve onların ayrılışını engellerdi. Ebu [[person/abu-salama|Salama'nın kayınvalidesi]] Um Salama'yı [[person/umm-salama|ondan aldı]] ve Ebu Selama'nın oğulları çocukla kavga etti, ta ki elini çekene kadar. Ebu Selama tek başına Medine'ye gitti ve Ümmü Salama yaklaşık bir yıl kaldı, her sabah ağlayarak El-Abtah'tan ayrıldı, ta ki akrabalarından biri ona bakana kadar, oğlunu geri aldı ve yalnız Medine'ye gitti, ta ki Osman bin Talha onu karşılayıp Kuba'ya {cite:mubarakpuri-raheeq p.155} {cite:mubarakpuri-raheeq p.156} götürene kadar.

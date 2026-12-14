@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fussilat Suresi [[passage/quran-41|'nin 30. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}]]
+Fussilat Suresi [[passage/quran-41|'nin 30. ayeti, ki bu bir Mekke suresidir.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 54 ayetten 30. ayet. Metin Mushaf Tazil al-Mujaddad'dan korunmuş olup burada yeniden yazılmamıştır.

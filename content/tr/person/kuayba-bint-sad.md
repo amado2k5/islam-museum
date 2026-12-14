@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/kuayba-bint-sad|Ka'ibah bint Sa'd al-Aslamiya]], Uhud Muharebesi [[event/battle-of-uhud|'nde {cite:nisa-hawl-alrasul ص363}]] yaralıları iyileştirmekle tanınan bir yoldaştı.
+[[person/kuayba-bint-sad|Ka'ibah bint Sa'd al-Aslamiya]], Uhud Muharebesi [[event/battle-of-uhud|'nde]] {cite:nisa-hawl-alrasul ص363} yaralıları iyileştirmekle tanınan bir yoldaştı.
 
 ## Bir Bölümde
 Çadırı savaş alanına yakındı, bu yüzden birçok Müslümanın şehitliğine yas tuttu, ardından yaralılara yardım etmek ve onların konforunu korumak için yas tuttu {cite:nisa-hawl-alrasul ص363}.

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-nasab-wal-nisba.md}
 ---
 ## Özet
-Bu sayfa, [[concept/ilm-al-asma-wal-alqab|onomastik ve unvanların]] iki unsurunu [[concept/nasab|gösterir: soy soyunu, yani atasal soy ve soyun, yani mekânsal, kabile, mesleki veya mezhepsel aidiyet ile müzeye sunulan bir araştırma dosyasını gösterir. Müze, atıf yapılan sayfaları açmamış ve bu teknik isim sunumu ile soyağacı üzerine fıkrahi araştırmaları arasında ayrım]] yapmaktadır.
+Bu sayfa, [[concept/ilm-al-asma-wal-alqab|onomastik ve unvanların]] iki unsurunu gösterir: soy soyunu, yani atasal soy ve soyun, yani mekânsal, kabile, mesleki veya mezhepsel aidiyet ile müzeye sunulan bir araştırma dosyasını gösterir. Müze, atıf yapılan sayfaları açmamış ve bu teknik isim sunumu ile soyağacı üzerine fıkrahi araştırmaları arasında ayrım yapmaktadır.
 ## Soy Geçmişi
 Soy ağacı, genellikle baba aracılığıyla bir kişinin soyunu kaydeder, ancak bir kişiyi annesi olarak tanımlayan isimler de vardır. Unsurları şunlardır: oğlun oğlu veya oğlu, kızın kızı, oğulların veya çocukların oğulları ve dilbilgisel olarak bir erkek biçimi {cite:jstor-schimmel-islamic-names}. Bir örnek Muhammed'in soy hattı: Muhammed ibn Abdullah ibn Abdül-Muttəlib ibn Haşim ve içindeki her 'oğul' kişiyi babasına bağlar.
 ## Soy Örnekleri

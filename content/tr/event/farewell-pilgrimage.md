@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Veda Hac, Peygamber'in [[person/muhammad|hicrattan sonra, hicrattan sonraki onuncu yılda gerçekleştirdiği tek Hacdır; bu hacda halka ritüellerini ve ünlü vaazını açıklamıştır; bu hac "Hac el-Balag" ve "Veda Hac" olarak adlandırılmıştır çünkü hac sonrasında yapılmamıştır {cite:ibn-hisham-saqqa 4/253}. Bu sayfa, İbn Hişam'ın İbn İshak'tan (Cilt 4, s. 248-253) anlattıklarını aktarır ve]] vaazın metninde ayrı sayfasında Arafat'taki Veda Vaazı'na atıfta [[event/farewell-sermon-at-arafat|bulunur]].
+Veda Hac, Peygamber'in hicrattan sonra, hicrattan sonraki onuncu yılda gerçekleştirdiği tek Hacdır; bu hacda halka ritüellerini ve ünlü vaazını açıklamıştır; bu hac "Hac el-Balag" ve "Veda Hac" olarak adlandırılmıştır çünkü hac sonrasında yapılmamıştır {cite:ibn-hisham-saqqa 4/253}. Bu sayfa, İbn Hişam'ın İbn İshak'tan (Cilt 4, s. 248-253) anlattıklarını aktarır ve vaazın metninde ayrı sayfasında Arafat'taki Veda Vaazı'na atıfta [[event/farewell-sermon-at-arafat|bulunur]].
 
 ## Şehri terk etmek
 İbn İshak, Zhu al-Qi'dah'a girdiğinde Hac için hazırlandığını ve halka kendisi için hazırlanmalarını emrettiğini söyler {cite:ibn-hisham-saqqa 4/248}. Aişa, onun "Zhu al-Qi'dah'ta beş gece kaldığını" {cite:ibn-hisham-saqqa 4/248} anlatır. İbn Hisham [[person/abu-dujana|, Medine'nin üzerinde Ebu Ducanah al-Sa']] idi'yi atadığını ve [[person/siba-ibn-urfuta|Saba ibn 'Arfat]] al-Ghifari'nin {cite:ibn-hisham-saqqa 4/248} olduğu söylenir.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yunus Suresi'nin 94 [[passage/quran-10|]]. ayeti, Mekke suresidir. {cite:tanzil-quran}
+Yunus Suresi'nin 94. ayeti, Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 109 ayetten 94. ayet. Metin, donmuş Tazil Mushaf'ın Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

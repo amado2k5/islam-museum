@@ -26,4 +26,4 @@ Dar al-Ifta, Mısır topraklarında bulunan antik eserlerin devlete ait kamu mal
 
 ## Bu albüm hakkında
 
-Mısır Dar al-Ifta'sı bu fetvayı, 28 Nisan 2026 tarihli ve 8953 numaralı belge olarak, Cumhuriyet Büyük Müftüsü [[person/nazir-ayyad|Nazir Muhammed Ayyad'ın fetvaları kategorisinde, Ahlak ve Etik başlığı altında dar-alifta.org web sitesinde yayınlamıştır]]. {cite:dar-alifta fatwa 8953} Müze bu metni, yayıncısına atfedilen tarihi bir belge olarak kaydetmekte ve fetva yayınlamamaktadır.
+Mısır Dar al-Ifta'sı bu fetvayı, 28 Nisan 2026 tarihli ve 8953 numaralı belge olarak, Cumhuriyet Büyük Müftüsü Nazir Muhammed Ayyad'ın fetvaları kategorisinde, Ahlak ve Etik başlığı altında dar-alifta.org web sitesinde yayınlamıştır. {cite:dar-alifta fatwa 8953} Müze bu metni, yayıncısına atfedilen tarihi bir belge olarak kaydetmekte ve fetva yayınlamamaktadır.

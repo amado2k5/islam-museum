@@ -19,7 +19,7 @@ Aisha mengatakan penyakitnya dimulai ketika ia melakukan ghusl pada hari Senin, 
 Ini adalah narasi yang saling bertentangan, dan sumbernya menyampaikannya tanpa membedakan keduanya.
 
 ## Kehendak-Nya
-Ia menyuruh Aisha, saat ia sekarat, untuk melihat pupuk, jafna, dan beludru yang mereka gunakan saat memimpin Muslim, dan mengembalikannya kepada Umar [[person/umar-ibn-al-khattab|ketika ia meninggal. Ketika Umar meninggal, Umar mengirimkannya kepadanya. Narasi juga menyampaikan kata-kata Umar: "Engkau telah menguras orang-orang yang datang setelahmu." {cite:tarikh-khulafa-minhaj-1434}]]
+Ia menyuruh Aisha, saat ia sekarat, untuk melihat pupuk, jafna, dan beludru yang mereka gunakan saat memimpin Muslim, dan mengembalikannya kepada Umar ketika ia meninggal. Ketika Umar meninggal, Umar mengirimkannya kepadanya. Narasi juga menyampaikan kata-kata Umar: "Engkau telah menguras orang-orang yang datang setelahmu." {cite:tarikh-khulafa-minhaj-1434}
 
 ## Kata-kata Ali saat kematiannya
 Ketika kematian menimpa Abu Bakr, ayat terakhir Al-Qur'an disebutkan kepadanya, yang dirujuk dalam kitab ini dalam [[passage/quran-12-101|Yusuf 101]] {cite:sallabi-ali-vol1 p.140}. Dia segera mendekati [[person/ali-ibn-abi-talib|saya]], menangis dan mengenang kembali, lalu berdiri di rumah tempat Abu Bakr berada, berkata: "Semoga Allah mengasihani kamu, wahai Abu Bakr" {cite:sallabi-ali-vol1 p.140}, lalu memujinya karena menjadi sahabat, sahabat, dan tempat peristirahatan Nabi, yang pertama memeluk Islam, yang paling percaya diri, dan sahabat terbaik, dan bahwa dia adalah yang kedua dari keduanya di gua {cite:sallabi-ali-vol1 p.140-141}. Kitab ini menyebutkan bahwa umat Madinah belum pernah melihat lebih banyak tangisan sejak wafatnya Nabi {cite:sallabi-ali-vol1 p.140}.

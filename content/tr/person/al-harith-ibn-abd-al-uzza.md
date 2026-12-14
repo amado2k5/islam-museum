@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/al-harith-ibn-abd-al-uzza|Hawazin'den El-Haris bin Abduzza]] el-Sa'di, [[person/halima-al-sadiyya|Peygamber'in sütannesi Halimah'ın {cite:ibn-hajar-isaba p.261} eşi. İbn Said şöyle dedi: Onun kunya'sı Ebu Dhu'ayb'dir {cite:ibn-hajar-isaba p.261}. Çocukları arasında]] el-Şeyma [[person/al-shayma-bint-al-harith|{cite:ibn-hajar-isaba p.261} vardır]].
+[[person/al-harith-ibn-abd-al-uzza|Hawazin'den El-Haris bin Abduzza]] el-Sa'di, [[person/halima-al-sadiyya|Peygamber'in sütannesi Halimah'ın]] {cite:ibn-hajar-isaba p.261} eşi. İbn Said şöyle dedi: Onun kunya'sı Ebu Dhu'ayb'dir {cite:ibn-hajar-isaba p.261}. Çocukları arasında el-Şeyma {cite:ibn-hajar-isaba p.261} vardır.
 
 ## Dönüşümünün haberi
 İbn İshak, Banu Sa'd ibn Bakr'dan insanlara El-Haris'in Mekke'ye geldiğini ve Kureyş'in ona şöyle dediğini anlattı: "Oğlunun ne dediğini duymuyor musun?" İnsanlar ölümden sonra dirilir. Peygamber bunu sordu ve o da 'Evet' dedi. Ona, eğer o gün olsaydı, hadisini bilmesi için elini tutacağını söyledi. El-Haris sonra İslam'ı benimsedi ve İslamı iyiydi {cite:ibn-hajar-isaba p.261}.

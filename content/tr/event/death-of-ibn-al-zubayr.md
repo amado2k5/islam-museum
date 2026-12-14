@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Abdullah ibn al-Zubayr [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|, el-Haccac]]'[[person/al-hajjaj-ibn-yusuf|ın aylarca Mekke]]'de kuşatmasının ardından [[place/mecca|öldürüldü]] ve Salı günü, 73 Hicri yılının son günü olarak söylenen Cumada el-Avval'den on yedi ay önce, çarmıha gerildi. {cite:tarikh-khulafa-minhaj-1434 p. 349}
 
 ## Kuşatma
-Abdülmelik bin Mervan [[person/abd-al-malik-ibn-marwan|]] kırk bin hacı hazırladı. İbn el-Zubeyr onu kuşattı, bir mancınıkla fırlattı, yoldaşları onu terk etti ve el-Haccac'a sızdılar. {cite:tarikh-khulafa-minhaj-1434 p. 349}
+Abdülmelik bin Mervan kırk bin hacı hazırladı. İbn el-Zubeyr onu kuşattı, bir mancınıkla fırlattı, yoldaşları onu terk etti ve el-Haccac'a sızdılar. {cite:tarikh-khulafa-minhaj-1434 p. 349}
 
 El-Suyuti, Muhammed bin Zeyd bin Abdullah ibn Ömer'den bir yıldırımın mancınık yoldaşlarına çarptığını ve yaklaşık elli adamı yaktığını anlatır. İbn al-Zubayr'ın, mancınık giysisinin kenarına çarptığında ve dönmediğinde taşta namaz kıldığını anlatır. {cite:tarikh-khulafa-minhaj-1434 p. 350}
 
@@ -19,4 +19,4 @@ El-Mes'udi, Urveh bin Zubeyr'in kendisine Abdül-Malik'in güvenliğini teklif e
 Gregoryen takvimi, Hicri takviminden türetilmiştir.
 
 ## Halife ibn Khayyat ile
-Halife bin Xeyyet, [[person/khalifa-ibn-khayyat|İbn Zübeyr'in on üçüncü Salı günü, yetmiş üçüncü yılda Cumada'd-Akhirah'tan kalan olarak öldürüldüğünü belirtir. Yetmiş üç yaşındaydı ve Hicre yılında doğmuştu; el-Leyt'in rivayetine göre: Cumada-evval'de. {cite:tarikh-khalifa-umari-1985 p. 269} {cite:tarikh-khalifa-umari-1985 p. 270}]]
+Halife bin Xeyyet, İbn Zübeyr'in on üçüncü Salı günü, yetmiş üçüncü yılda Cumada'd-Akhirah'tan kalan olarak öldürüldüğünü belirtir. Yetmiş üç yaşındaydı ve Hicre yılında doğmuştu; el-Leyt'in rivayetine göre: Cumada-evval'de. {cite:tarikh-khalifa-umari-1985 p. 269} {cite:tarikh-khalifa-umari-1985 p. 270}

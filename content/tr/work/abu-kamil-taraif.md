@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 Cengiz Aydın, Abu Kamil'in "Aritmetik Anekdotları" [[person/abu-kamil-shuja-ibn-aslam|nı]] konusundaki en eski Arapça kanıtlardan biri olarak tanımlar ve katalogda kaydedilmediğini belirtir. Bu sınırlı tanımı dünyadaki tüm sayısal problemler için öncelikli hale getirmeyiz. Mactotter eseri belirsiz aritmetik üzerine yerleştirir ve Cissiano'yu yazarın pozisyonu ve yöntemleri hakkında bilinen aritmetik kitaplarda bulunmayan argümanlar olarak alıntılar yapar {cite:tdv-abu-kamil work2} {cite:abu-kamil-mactutor rare-things}.
 
-Geçerli bir örneğe dayanmak yerine birden fazla doğru cevabı [[invention/abu-kamil-integer-enumeration|araştırmak ortaya çıkar. Aydin, Diophantis'in göreceli çözümlere olan ilgisini ve tam sayıların hedefini burada ayırt eder; karşılaştırma, antik matematiğin çeşitliliğini ortadan kaldırmaz veya her Diophantine sonucu bu problemlerin bir kopyasına dönüştürmez {cite:tdv-abu-kamil work2}]].
+Geçerli bir örneğe dayanmak yerine birden fazla doğru cevabı araştırmak ortaya çıkar. Aydin, Diophantis'in göreceli çözümlere olan ilgisini ve tam sayıların hedefini burada ayırt eder; karşılaştırma, antik matematiğin çeşitliliğini ortadan kaldırmaz veya her Diophantine sonucu bu problemlerin bir kopyasına dönüştürmez {cite:tdv-abu-kamil work2}.
 
 ## Sorunların şekli
 

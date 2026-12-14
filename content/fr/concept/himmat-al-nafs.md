@@ -13,7 +13,7 @@ Il cite un hadith d'Ibn al-Jawzi sur l'élévation de l'aspiration, exhorte à u
 Le cheikh affirme que les grandes âmes épuisent leur corps à la poursuite de leurs objectifs, et soutient que celui qui a un but ne se contente pas de ce qui est vil (needs_source: garbled-passage). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:11:00}
 
 ## Paroles d'Ibn al-Jawzi sur l'aspiration
-Le cheikh rapporte un hadith d'Ibn al-Jawzi [[person/ibn-al-jawzi|]] selon lequel celui dont l'aspiration atteint le ciel ne se contente pas des étoiles ; il dit l'avoir lu dans sa jeunesse (needs_source: quote-attribution). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:11:30}
+Le cheikh rapporte un hadith d'Ibn al-Jawzi selon lequel celui dont l'aspiration atteint le ciel ne se contente pas des étoiles; il dit l'avoir lu dans sa jeunesse (needs_source: quote-attribution). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:11:30}
 
 ## Demander et donner
 Le cheikh dit que quiconque demande le Paradis à Dieu devrait en demander la plus haute partie (needs_source: hadith-unnamed). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:12:00}
@@ -23,8 +23,8 @@ Il raconte avoir demandé à un homme riche de donner une petite somme aux néce
 Le cheikh affirme que quiconque aspire au succès a besoin d'un objectif clair, et que le Prophète nous a clairement indiqué ce qu'il aimait parmi toutes les choses. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:12:30}
 
 :::perspectives
-- **Point de vue sunnite : source non encore citée** : source non encore citée.
-- **Point de vue de l'orateur (Omar Abdelkafy)** : Le cheikh soutient que les grandes âmes et les personnes déterminées sont le signe d'une haute aspiration, et que quiconque aspire au Paradis doit en rechercher la plus haute part et donner généreusement. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:11:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:12:00}
-- **Point de vue académique : source non encore citée** : source non encore citée.
-- **Autre point de vue : source non encore citée** : source non encore citée.
+- **Point de vue sunnite: source non encore citée**: source non encore citée.
+- **Point de vue de l'orateur (Omar Abdelkafy)**: Le cheikh soutient que les grandes âmes et les personnes déterminées sont le signe d'une haute aspiration, et que quiconque aspire au Paradis doit en rechercher la plus haute part et donner généreusement. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:11:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:12:00}
+- **Point de vue académique: source non encore citée**: source non encore citée.
+- **Autre point de vue: source non encore citée**: source non encore citée.
 :::

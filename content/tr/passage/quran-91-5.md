@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Eş-Şems suresinin [[passage/quran-91|5. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Eş-Şems suresinin [[passage/quran-91|5. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Yeri: Surede 15 ayetten 5. ayet. Metin Mushaf Tazil al-Mucamd'dan korunmuş olup burada yeniden yazılmamıştır.

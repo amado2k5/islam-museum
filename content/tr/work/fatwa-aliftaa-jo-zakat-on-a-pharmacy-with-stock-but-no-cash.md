@@ -16,7 +16,7 @@ Eczane sahibi, yıl içinde mallarını sordu ve ondan nakit almadı: Zekat nas�
 
 ## Cevap
 
-Mahkeme, zekatın zorunlu hale geldiği günden itibaren derhal ödenmesi gerektiğini ve uygun olsa bile ertelemenin yasak olduğunu, çünkü bunun yoksulların hakkı olduğunu yanıtladı. [[person/al-nawawi|]] Al-Majmu' [[work/al-majmu-sharh-al-muhadhdhab|(5/333) eserinde al-Nawawi'nin şafileri uyarınca zekatın]] hemen zorunlu olduğunu; eğer zorunlu hale gelirse ve ödenebilecekse, geciktirmek izin verilmez ve hak kazandıktan sonra geciktiren kişinin itaatsiz edilip sorumlu tutulduğunu belirtti. {cite:aliftaa-jo fatwa 4525} Zekat ödemek için nakit yoksa ve sadece taksitle ödeme yapılabiliyorsa, zekatın zorunlu dönemden sonra satılan malların fiyatından taksitler halinde bile ödenmesi gerektiğini, her günün gelirinden belirli bir miktar düşüleceğini belirtti. {cite:aliftaa-jo fatwa 4525}
+Mahkeme, zekatın zorunlu hale geldiği günden itibaren derhal ödenmesi gerektiğini ve uygun olsa bile ertelemenin yasak olduğunu, çünkü bunun yoksulların hakkı olduğunu yanıtladı. Al-Majmu' [[work/al-majmu-sharh-al-muhadhdhab|(5/333) eserinde al-Nawawi'nin şafileri uyarınca zekatın]] hemen zorunlu olduğunu; eğer zorunlu hale gelirse ve ödenebilecekse, geciktirmek izin verilmez ve hak kazandıktan sonra geciktiren kişinin itaatsiz edilip sorumlu tutulduğunu belirtti. {cite:aliftaa-jo fatwa 4525} Zekat ödemek için nakit yoksa ve sadece taksitle ödeme yapılabiliyorsa, zekatın zorunlu dönemden sonra satılan malların fiyatından taksitler halinde bile ödenmesi gerektiğini, her günün gelirinden belirli bir miktar düşüleceğini belirtti. {cite:aliftaa-jo fatwa 4525}
 
 ## Bu albüm hakkında
 

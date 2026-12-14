@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/don-volga-canal-977.md}
 ---
 ## Özet
-Al-Sallabi, [[person/sokollu-mehmed-pasha|976–977 Hicri / 1568–1569 yıllarında El-Suqli Paşa'nın Astrahan'ı ele geçirmek için bir sefer hazırladığını ve Volga ile Don nehirlerini bir kanalla bağlama projesi hazırladığını belirtir. Sefer doğal koşullar nedeniyle başarısız olmuştur. {cite:dawlat-uthmaniyya-salabi p.278-279}]]
+Al-Sallabi, 976–977 Hicri / 1568–1569 yıllarında El-Suqli Paşa'nın Astrahan'ı ele geçirmek için bir sefer hazırladığını ve Volga ile Don nehirlerini bir kanalla bağlama projesi hazırladığını belirtir. Sefer doğal koşullar nedeniyle başarısız olmuştur. {cite:dawlat-uthmaniyya-salabi p.278-279}
 
 ## Motivasyon
 Harezm valisi [[person/selim-ii-uthmani|, İran Şahı'nın Türkistan'dan gelen]] hacıları tutukladığını ve Moskova Astrahan'ı ele geçirdikten sonra hacıların geçişini ve ticareti engellediğini Sultan II. Selim'e şikayet etti. Harezm valisi ile Buhara ve Semerkant hükümdarları, hac yolunu yeniden açmak için Astrahan'ın açılmasını talep etti. {cite:dawlat-uthmaniyya-salabi p.278-279}

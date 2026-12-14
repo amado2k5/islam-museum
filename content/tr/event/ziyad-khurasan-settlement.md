@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Ziyad bin Ebi Sufyan, 45 Hicri'de Basra'yı ele geçirerek Horasan'ın işlerini valileri arasında paylaştırdı. {cite:futuh-buldan-maarif-1407}
 
 ## Bölüm
-[[person/umair-ibn-al-ahmar|Amir bin Ahmar]], Marw'ı, Halid [[person/khulayd-ibn-abdallah-al-hanafi|ibn Abdullah el-Hanefi]] Abrashahr'ı, [[person/qays-ibn-al-haytham|Qays ibn al-Haytham de Merw'li Rudh, Taliqan ve Faryab'ı atadı. Nafi' ibn Khalid al-Tahi Azd'dan Herat, Badghis, Boshingj ve Qadis'i atadı. Al-Baladhuri, Emir'in Arapları Marw'a ilk yerleştiren kişi olduğunu belirtir. {cite:futuh-buldan-maarif-1407}]]
+[[person/umair-ibn-al-ahmar|Amir bin Ahmar]], Marw'ı, Halid [[person/khulayd-ibn-abdallah-al-hanafi|ibn Abdullah el-Hanefi]] Abrashahr'ı, Qays ibn al-Haytham de Merw'li Rudh, Taliqan ve Faryab'ı atadı. Nafi' ibn Khalid al-Tahi Azd'dan Herat, Badghis, Boshingj ve Qadis'i atadı. Al-Baladhuri, Emir'in Arapları Marw'a ilk yerleştiren kişi olduğunu belirtir. {cite:futuh-buldan-maarif-1407}

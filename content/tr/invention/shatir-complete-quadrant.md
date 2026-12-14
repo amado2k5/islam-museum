@@ -32,7 +32,7 @@ Kullanılan okumalar, tam çeyrek için icat tarihi belgesi olarak verilmemekted
 
 ## Mucit ve yenilikçiler
 
-Kral, İbn el-Şatir'i açıkça Müslüman bir astronom ve [[building/umayyad-mosque|Şam'daki]] [[place/damascus|Emevi Camii'nin Mikatlarının başı olarak adlandırır. Bu, kişinin adından ya da şehirden çıkarılan bir çıkarım değil, kişiyle]] ilgili bir kanıttır. Buradaki Sünni çerçeve, kendi fıkıh okuluna yeni bir tanıklık değil, ilan edilen müze çerçevesidir. Adamın atfedilmesini değiştirerek aracını anlamamıza veya ona bir hükümdar doktrinine dayalı bir kimlik atfetmemize gerek yoktur {cite:king-ibn-shatir-bea opening}.
+Kral, İbn el-Şatir'i açıkça Müslüman bir astronom ve [[building/umayyad-mosque|Şam'daki]] Emevi Camii'nin Mikatlarının başı olarak adlandırır. Bu, kişinin adından ya da şehirden çıkarılan bir çıkarım değil, kişiyle ilgili bir kanıttır. Buradaki Sünni çerçeve, kendi fıkıh okuluna yeni bir tanıklık değil, ilan edilen müze çerçevesidir. Adamın atfedilmesini değiştirerek aracını anlamamıza veya ona bir hükümdar doktrinine dayalı bir kimlik atfetmemize gerek yoktur {cite:king-ibn-shatir-bea opening}.
 
 Desir'in hayat yolculuğu, el sanatları öğrenmek, Mısır'da astronomi çalışmak ve Şam'da çalışmayı bir araya getirir. Doğum tarihleri referanslarda farklılık gösterir; biyografisi atfedilen alternatifleri korur ve bu makale kanıt olmadan herhangi bir anlaşmazlığı çözmez. Osama Fathi ise modern bir editördür ve anlattığı çalışmanın süpervizörü Ahmed Fouad Paşa, ara aletin {cite:tdv-ibn-shatir-dizer biography} {cite:fathi-perfect-quadrant-2015 introduction} yapımcıları değildir.
 

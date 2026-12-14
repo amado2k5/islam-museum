@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/kitman-al-sirr.md}
 ---
 ## Özet
-Şeyh Ömer Abdulkafi, sırları ezberlemeyi en önemli güven olarak görür [[concept/amanah|]] ve bir kişinin arkadaşına emanet edip belirlenen zamanda geri verdiği paraya örnek verir. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}
+Şeyh Ömer Abdulkafi, sırları ezberlemeyi en önemli güven olarak görür ve bir kişinin arkadaşına emanet edip belirlenen zamanda geri verdiği paraya örnek verir. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}
 Şeyh, evlerde ve toplantılarda olanların açıklanmasını kınıyor ve toplantıda olanların kopturulamayacak bir güven olduğuna inanıyor. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:23:30}
 
 ## Şeyh'in görüşü: Ev sırlarını ortaya çıkarmak

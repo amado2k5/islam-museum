@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-575 yılında Habeşlilerden Yemen'in kurtarılmasının komutanı Ma'ad Yakarb ibn Saif Dhi Yazan al-Himyari [[place/yemen|, Persler ve kralın yardımıyla, Habeşli muhafızları tarafından suikasta uğradı ve ölümüyle Dhi Yazan Hanedanı'nın {cite:tafhim-al-quran 4/195-198} {cite:mubarakpuri-raheeq p.25} krallığı kesildi]].
+575 yılında Habeşlilerden Yemen'in kurtarılmasının komutanı Ma'ad Yakarb ibn Saif Dhi Yazan al-Himyari, Persler ve kralın yardımıyla, Habeşli muhafızları tarafından suikasta uğradı ve ölümüyle Dhi Yazan Hanedanı'nın {cite:tafhim-al-quran 4/195-198} {cite:mubarakpuri-raheeq p.25} krallığı kesildi.
 
 ## Kurtuluş
 Fil Savaşı'ndan sonra Yemenliler Perslerden yardım istediler ve Habeşistan'a direndiler, ancak onlar ülkeden kovdular. 575 yılında Ma'ad Yakarb ibn Saif Dhi Yazan al-Himyari liderliğinde bağımsızlıklarını kazandılar ve onu kral yaptılar {cite:mubarakpuri-raheeq p.25}.

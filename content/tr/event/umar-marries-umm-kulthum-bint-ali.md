@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/umar-ibn-al-khattab|Ömer]] [[person/umm-kulthum-bint-ali|]] Fatimah [[person/ali-ibn-abi-talib|'tan Um Kultum]] bint [[person/fatima|Ali'ye evlenme teklif]] etti ve Ali: "Yaptım." dedi. Ömer mutlu bir şekilde Muhacirün'e döndü ve "Beni rahat bırak" dedi {cite:sallabi-ali-vol1 p.150}.
+[[person/umar-ibn-al-khattab|Ömer]] Fatimah [[person/ali-ibn-abi-talib|'tan Um Kultum]] bint [[person/fatima|Ali'ye evlenme teklif]] etti ve Ali: "Yaptım." dedi. Ömer mutlu bir şekilde Muhacirün'e döndü ve "Beni rahat bırak" dedi {cite:sallabi-ali-vol1 p.150}.
 
 ## Omar'ın bahsettiği gibi sebep
 Ömer, onunla evlenme sebebinin, Peygamber'den Kıyamet Günü'nde nedenlerin ve soyların ayrılması hakkında duyduğu şey olduğunu, kendi nedeni ve soyundan başka bir şey olduğunu belirtmiştir; buradaki metin basılı versiyonda karışıktır, bu yüzden kelimesi kelimesine aktarılmamıştır {cite:sallabi-ali-vol1 p.150}.

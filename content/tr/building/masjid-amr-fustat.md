@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/masjid-amr-fustat.md}
 ---
 ## Özet
-Fustat şehrinde [[place/al-fustat|]], Amr ibn al-As tarafından [[person/amr-ibn-al-as|Fustata ve çevresinde]] inşa edilmiş büyük bir cami. {cite:umari-masalik-1924 p. 209}
+Fustat şehrinde, Amr ibn al-As tarafından [[person/amr-ibn-al-as|Fustata ve çevresinde]] inşa edilmiş büyük bir cami. {cite:umari-masalik-1924 p. 209}
 
 Fusta'nın yeri mihrabda ve kürsüde yer almaktadır. Yaklaşık seksen yoldaş orada dua etti. {cite:umari-masalik-1924 p. 209}
 
@@ -39,7 +39,7 @@ Cami makalesi, Amr'in camisinin avlusunun ağaçlarla dikildiğini belirtir. Bel
 Fatımi döneminde Fustat, Amr Camii çevresinde yüksek evler ve hareketli pazarlarla zengin bir şehir olarak kaldı; Kahire ise halifelerin şehri oldu. {cite:encyclopaedia-of-islam-2 vol. 2 p. 1000} 564 Hicri'de vezir, Frank ordularının burayı üs olarak kullanmasından korkarak tahkimsiz şehri tahliye etti ve yaktı. Yangın elli dört gün sürdü. {cite:encyclopaedia-of-islam-2 vol. 2 p. 1001} Bundan sonra, [[person/salah-al-din-yusuf-ibn-ayyub|Salaheddin]] Kahire, kaleyi ve Fustat'ı çevreledi; kalıntıları Amr Camii'nin doğu ve güneydoğusunda yer aldı. {cite:encyclopaedia-of-islam-2 vol. 2 p. 1001} Makale, caminin 749 Hicri / 1348 yılındaki Büyük Veba salgınına kadar dini eğitim için canlı bir merkez olarak kaldığını ekler; Memlük döneminde Kahire ticaret çekti, Fustat yerine Mısır adı geçti ve eski şehir ihmal edildi. {cite:encyclopaedia-of-islam-2 vol. 2 p. 1001}
 
 ## Cami artışları
-Meslem ibn Mukhlad [[person/maslama-ibn-mukhallad-al-ansari|]], Amr'ın inşasından sonra Büyük Camii'ye ekleme yaptı ve 53 H. yılında Mısır halkını camileri inşa ettiren kişi oydu; böylece minare inşa edildi ve üzerine adı kazındı. {cite:futuh-misr-amir-1999 p. 178} Sonra Abdulaziz bin Mervan yetmiş yedinci yılda camiyi yıkıp yeniden inşa etti, ardından El-Velid bin Abdül-Malik, doksan yılında Mısır valiliği olan Kurra bin Şerik'e yazdı ve onu yıkıp yeniden inşa etti. {cite:futuh-misr-amir-1999 p. 179}
+Meslem ibn Mukhlad, Amr'ın inşasından sonra Büyük Camii'ye ekleme yaptı ve 53 H. yılında Mısır halkını camileri inşa ettiren kişi oydu; böylece minare inşa edildi ve üzerine adı kazındı. {cite:futuh-misr-amir-1999 p. 178} Sonra Abdulaziz bin Mervan yetmiş yedinci yılda camiyi yıkıp yeniden inşa etti, ardından El-Velid bin Abdül-Malik, doksan yılında Mısır valiliği olan Kurra bin Şerik'e yazdı ve onu yıkıp yeniden inşa etti. {cite:futuh-misr-amir-1999 p. 179}
 
 ## Modern Araştırmacılar Arasındaki İlk Yapı
 Youmanz, caminin 641-642 kışında kurulduğunu ve Kubiak'ın burayı bayrak halkının planına göre inşa edilmiş bir mahalle camisi olarak gördüğünü, tüm cemaatin camisi olarak değil, tüm cemaatin camisi olarak gördüğünü belirtir: alanı elli arşın, maksimum otuz dokuz yüz kişi ve o dönemde ordu yaklaşık on iki bin kişiydi. {cite:yeomans-islamic-cairo-2006 p.20} Yapısı [[building/prophets-mosque|, ilk Peygamber'in Camii]] gibiydi; çamur ve palmiye gövdelerinden yapılmış, kendi başına duruyordu, üç tarafında altı kapı vardı ve kıble duvarı sağlam olup boş mihrabı yoktu. El-Kalqashandi, dört dikilmiş sütunun kıbleyi gösterdiğini belirtir; çatısı kil kaplı palmiye ağaçlarından oluşmuş, minare veya avlusu yoktu ve zemini çakıllarla kaplıydı. {cite:yeomans-islamic-cairo-2006 p.20}

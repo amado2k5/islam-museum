@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-İbn Receb [[place/damascus|]], 795 Hicri yılında Şam'da yıl konusunda herhangi bir anlaşmazlık olmadan öldü. Ay konusunda ayrılık yaptılar: el-Sakhawi ve İbn el-İmad'a göre Ramazan, İbn Hacar ve el-Süyüsü'ye göre Receb ve Ebu el-Mahasin el-Dimashqi aralarında durakladı; Bab el-Saghir mezarlığında, Şeyh Ebu el-Faraj Abdülvahid el-Şirazi el-Makdisi'nin (ö. 486 Hicri) mezarının yanında defnedildi. {cite:ibn-rajab-jami-ulum-hikam p. 9} {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:durar-kamina-jil-1993 2/322}
+İbn Receb, 795 Hicri yılında Şam'da yıl konusunda herhangi bir anlaşmazlık olmadan öldü. Ay konusunda ayrılık yaptılar: el-Sakhawi ve İbn el-İmad'a göre Ramazan, İbn Hacar ve el-Süyüsü'ye göre Receb ve Ebu el-Mahasin el-Dimashqi aralarında durakladı; Bab el-Saghir mezarlığında, Şeyh Ebu el-Faraj Abdülvahid el-Şirazi el-Makdisi'nin (ö. 486 Hicri) mezarının yanında defnedildi. {cite:ibn-rajab-jami-ulum-hikam p. 9} {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:durar-kamina-jil-1993 2/322}
 
 ## mezar kazıcı
 İbn Nasir al-Din el-Dimashqi şöyle dedi: "İbn Receb'in mezarını kazanlardan biri bana, Şeyh Zeydin İbn Receb'in ölümünden birkaç gün önce yanına gelip bana: 'Burada benim için bir mezar kaz.' dediğini söyledi. Gömüldüğü yeri işaret etti. 'Onun için kazdım.' dedi. Bitirdiğinde mezara indi ve oraya yattı, bu onu memnun etti. Sonra dışarı çıktı ve dedi ki: 'Tanrı aşkına, birkaç gün sonra tabutunda taşınırken ölü getirildiğini hissetmedim, bu yüzden onu o mezara koydum.'" {cite:ibn-rajab-jami-ulum-hikam p. 9}

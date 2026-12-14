@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Ma'mun, [[person/mazyar-ibn-qarin|Maziyar ibn Qaran'ı]] Tabaristan valisi olarak atadı ve el-Mu'tasim tarafından onaylandı. Sonra, al-Mu'tasim'in halifeliğinin altı yıldan fazla sürmesinden sonra isyan etti ve 225 Hicri yılında görenlerin sırrına götürüldü. {cite:futuh-buldan-maarif-1407}
 
 ## Savaş
-El-Mutasim, [[person/abd-allah-ibn-tahir|Abdullah ibn Tahir]]'e onunla savaşması için yazdı, bu yüzden [[person/al-hasan-ibn-al-husayn-al-tahiri|amcası Hasan ibn al-Husayn'ı]] emretti. Maziyar Qohyar'ın kardeşi [[person/quhyar-ibn-qarin|]], Hasan ve Muhammed bin İbrahim ile eşleşiyordu. Kurnaz bir pusu ile Maziar güvenilmez hale getirildi. {cite:futuh-buldan-maarif-1407}
+El-Mutasim, [[person/abd-allah-ibn-tahir|Abdullah ibn Tahir]]'e onunla savaşması için yazdı, bu yüzden [[person/al-hasan-ibn-al-husayn-al-tahiri|amcası Hasan ibn al-Husayn'ı]] emretti. Maziyar Qohyar'ın kardeşi, Hasan ve Muhammed bin İbrahim ile eşleşiyordu. Kurnaz bir pusu ile Maziar güvenilmez hale getirildi. {cite:futuh-buldan-maarif-1407}
 
 ## Son
 Gördüğü kişilerin sırrına götürüldü ve el-Mu'tasim önünde kırbaçlandı, ölene kadar Babak al-Khurmi ile birlikte çarmıha gerildi. Bazılarını, özellikle kardeşi Quhiyar'ı, Tabaristan'da öldürdü. [[place/tabaristan|Tabaristan]] fethedildi ve Abdullah ibn Tahir tarafından yönetildi. {cite:futuh-buldan-maarif-1407}

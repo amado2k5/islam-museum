@@ -11,7 +11,7 @@ Dilde özgürleşme, Memlüklükten ayrılmak anlamına gelir ve Şeriat'ta, Al-
 
 ## 'Projeksiyonlar' Arasında Özgürleşme
 
-İbn Abidin, [[person/ibn-abidin|boşanma sonrası özgürleşmenin belirtilmesinin nedenini her ikisinin de bir haktan feragat ettiğini söyleyerek açıklar: misillemeden feragat hakkına 'afuan', 'afar' (sorumluluktan özgürlük), 'limbo'dan 'özgürlük', birkaç davadan 'boşanma' ve kölelikten 'ayrılma' denir. {cite:radd-al-muhtar-scan-v3 p.21} 'Özgürleşme' ile 'özgürleşme' arasında ayrım yapar: özgürleşme, köle olan kişiye uygulanan bir niteliktir, özgürleşme ise efendinin eylemidir; bu nedenle kitap, özgürleşmeyi kurtuluş olmadan gerçekleşenleri, örneğin çocuklar ve akrabalık mülkiyetini kapsayacak şekilde adlandırır. {cite:radd-al-muhtar-scan-v3 p.21}]]
+İbn Abidin, boşanma sonrası özgürleşmenin belirtilmesinin nedenini her ikisinin de bir haktan feragat ettiğini söyleyerek açıklar: misillemeden feragat hakkına 'afuan', 'afar' (sorumluluktan özgürlük), 'limbo'dan 'özgürlük', birkaç davadan 'boşanma' ve kölelikten 'ayrılma' denir. {cite:radd-al-muhtar-scan-v3 p.21} 'Özgürleşme' ile 'özgürleşme' arasında ayrım yapar: özgürleşme, köle olan kişiye uygulanan bir niteliktir, özgürleşme ise efendinin eylemidir; bu nedenle kitap, özgürleşmeyi kurtuluş olmadan gerçekleşenleri, örneğin çocuklar ve akrabalık mülkiyetini kapsayacak şekilde adlandırır. {cite:radd-al-muhtar-scan-v3 p.21}
 
 ## Tanım ve Dil
 

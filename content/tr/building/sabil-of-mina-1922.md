@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/sabil-of-mina-1922.md}
 ---
 ## Özet
-Mimari ve tasarımındaki benzersiz kaynaklardan biri, [[place/mina|1340 Hicri / 1921-1922 yılında inşa edilen Mina Çeşmesi'dir; bu çeşme, 'Mir'at al-Haramayn' adlı eserin yazarı tarafından yayımlanan iki görüntüden bilinir. {cite:haddad-asbila-makka-madina-2004 p.46}]]
+Mimari ve tasarımındaki benzersiz kaynaklardan biri, 1340 Hicri / 1921-1922 yılında inşa edilen Mina Çeşmesi'dir; bu çeşme, 'Mir'at al-Haramayn' adlı eserin yazarı tarafından yayımlanan iki görüntüden bilinir. {cite:haddad-asbila-makka-madina-2004 p.46}
 
 ## sıfatı
 [[person/muhammad-hamza-ismail-al-haddad|Al-Haddad]] inşaatında olağanüstü özen göstermiştir: eşi benzeri görülmemiş bağımsız bir yapı, belirgin bir giriş bloğu, karmaşık taş yapıya sahip bir bina, lavabolar ve kemerli girişler, köşelere entegre edilmiş sütunlarla taçlandırılmış kemerler ve altıgen destekler, cepheleri taçlandıran balkonlar ve Al-Inson dizesi dahil [[passage/quran-76-21|yazıtlar]]. Uliya Çelebi'nin de bunları şehrin bazı sabillerinde gördüğünü belirtmek gerekir. {cite:haddad-asbila-makka-madina-2004 p.46} {cite:haddad-asbila-makka-madina-2004 p.52}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Ebu Talib, [[person/abu-talib|yeğeni Muhammed]]'i de yanında götürerek Levant'a [[person/muhammad|ticaret yolculuğu]] yaptı; [[place/busra|Bosra'ya ulaştı ve burada keşiş]] Behira ([[person/bahira|{cite:mubarakpuri-raheeq pp.58-59}]]) ile buluştu.
+Ebu Talib, [[person/abu-talib|yeğeni Muhammed]]'i de yanında götürerek Levant'a [[person/muhammad|ticaret yolculuğu]] yaptı; [[place/busra|Bosra'ya ulaştı ve burada keşiş]] Behira ({cite:mubarakpuri-raheeq pp.58-59}) ile buluştu.
 
 ## Yol
 - **Mekke'den Bosra'ya:** Ebu Talib, genç adamla birlikte tüccar olarak Levant'a seyahat etti ve o dönemde Roma yönetimi altında olan Huran başkenti Bosra'ya ulaştı {cite:mubarakpuri-raheeq p.58} {cite:ibn-hisham-sira}.

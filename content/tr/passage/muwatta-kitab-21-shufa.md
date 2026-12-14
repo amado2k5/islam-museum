@@ -19,4 +19,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Araştırmacı, el-Beyhaki ve İbn Abd el-Barr'dan, el-Zuhri'den rivayet edilen öncelik hakkı hakkındaki hadisin ravileri arasındaki görüş ayrılıklarına ilişkin olarak alıntı yapıyor ve Malik'in mursal rivayetinin kendisine daha makbul olduğunu belirtiyor. {cite:muwatta-maruf-1997 p.252}
 
 ## Müzedeki konumu
-Kitaptaki her metnin kendine ait bir kaydı vardır; bu kayıtta ana rivayetçisi ve bölümü belirtilir, hadisin yetkili dildeki özeti verilir ve gerektiğinde editörün yorumu eklenir. Kitaptaki hükümler için öncelik [[concept/shufa|bölümüne bakınız. {cite:muwatta-maruf-1997 p.251}]]
+Kitaptaki her metnin kendine ait bir kaydı vardır; bu kayıtta ana rivayetçisi ve bölümü belirtilir, hadisin yetkili dildeki özeti verilir ve gerektiğinde editörün yorumu eklenir. Kitaptaki hükümler için öncelik [[concept/shufa|bölümüne bakınız.]] {cite:muwatta-maruf-1997 p.251}

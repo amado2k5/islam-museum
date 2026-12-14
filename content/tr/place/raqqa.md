@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/raqqa.md}
 ---
 ## Özet
-Rakka, adanın bölgesinde Fırat kıyısında bir şehirdir. {cite:futuh-buldan-maarif-1407} Adanın bir parçasıdır [[place/jazira|]]. Rakka'nın fethi [[event/conquest-of-raqqa|konusuna bakınız]].
+Rakka, adanın bölgesinde Fırat kıyısında bir şehirdir. {cite:futuh-buldan-maarif-1407} Adanın bir parçasıdır. Rakka'nın fethi [[event/conquest-of-raqqa|konusuna bakınız]].
 
 ## Al-Fath
 İyad bin Ghanam, beş gün süren kuşatmanın ardından kendilerine, servetlerine ve şehirlerine karşı barışçıl bir şekilde şehri fethetti. Ellerindeki toprakları vergi karşılığında kabul etti. Onlara bir güvenlik mektubu yazdı ve şartlar koydu: kilise kurmayacaklardı, çan, haberci ya da haç göstermeyeceklerdi. {cite:futuh-buldan-maarif-1407}

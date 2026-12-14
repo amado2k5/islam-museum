@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/dhi-qar.md}
 ---
 ## Ringkasan
-[[place/dhi-qar|Dhu Qar]] adalah tempat dekat Kufa, yang diambil [[person/ali-ibn-abi-talib|Ali sebagai tempat berkumpul para tentaranya pada tahun 36 H. {cite:sallabi-ali-vol2 p. 47}]]
+[[place/dhi-qar|Dhu Qar]] adalah tempat dekat Kufa, yang diambil Ali sebagai tempat berkumpul para tentaranya pada tahun 36 H. {cite:sallabi-ali-vol2 p. 47}
 
 ## Mobilisasi dari sana
 Ali berkemah di Dhi Qar delapan malam setelah meninggalkan Madinah, dan mengirim [[person/abdullah-ibn-abbas|Ibn Abbas ke Kufa]], tetapi mereka menundanya. Kemudian ia mengirim [[person/ammar-ibn-yasir|Ammar]] dan [[person/hasan-ibn-ali|al-Hasan]], dan mengusir [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] dari Kufa. {cite:sallabi-ali-vol2 p. 47} {cite:sallabi-ali-vol2 p. 48}

@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/shaykhu-al-umari.md}
 ---
 ## Özet
-Saif al-Din Şeyhu al-Umari al-Nasiri, Şeyhun olarak da yazılır, Mısır'da Atabeg al-Asakir olan ve [[person/al-nasir-hasan|al-Nasir Hasan'ın erken dönem hükümdarlığındaki en güçlü emirlerden biri olan bir Türk Memlük'tür]]. {cite:nujum-zahira 10/324-325} İslam Ansiklopedisi, onu 748 Hicri/1347 Miladi naipliği sırasında etkili güce sahip olan al-Nasir Muhammed Hanedanı'nın üç büyüğü arasında saymaktadır. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1047}
+Saif al-Din Şeyhu al-Umari al-Nasiri, Şeyhun olarak da yazılır, Mısır'da Atabeg al-Asakir olan ve al-Nasir Hasan'ın erken dönem hükümdarlığındaki en güçlü emirlerden biri olan bir Türk Memlük'tür. {cite:nujum-zahira 10/324-325} İslam Ansiklopedisi, onu 748 Hicri/1347 Miladi naipliği sırasında etkili güce sahip olan al-Nasir Muhammed Hanedanı'nın üç büyüğü arasında saymaktadır. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1047}
 
 ## Kökeni
 İbn Taghribirdi, onun Türk kökenli olduğunu, Hâce Ömer tarafından ülkesinden getirilip Sultan [[person/al-nasir-muhammad-ibn-qalawun|el-Nasır Muhammed ibn Kalevun'a satıldığını söyler]]. {cite:nujum-zahira 10/324} Sultanın ölümünden sonra rütbesi yükseldi ve elli yaşından biraz fazla bir yaşta öldü. {cite:nujum-zahira 10/324-325}

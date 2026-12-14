@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/thawban-mawla-al-nabi|Tanrı'nın Elçisi]]'nin özgür bıraktığı [[person/muhammad|Thawban'ın, 'ünlü bir sahabe' olarak, Hakam ibn Sa'd Himyar'dan Hakami adlı Araplardan geldiği ve Sarat'tan {cite:ibn-hajar-isaba p.191} olduğu söylenir]].
+[[person/thawban-mawla-al-nabi|Tanrı'nın Elçisi]]'nin özgür bıraktığı Thawban'ın, 'ünlü bir sahabe' olarak, Hakam ibn Sa'd Himyar'dan Hakami adlı Araplardan geldiği ve Sarat'tan {cite:ibn-hajar-isaba p.191} olduğu söylenir.
 
 ## El yazması ve hizmeti
 Allah'ın Ressupeli onu satın aldı, sonra özgürleştirdi ve ölene kadar hizmet etti, sonra Ramla'ya, ardından Homs'a taşındı ve İbn Sa'd ve diğerlerinin aktardığı gibi {cite:ibn-hajar-isaba p.191} 54 Hicri yılında orada öldü.

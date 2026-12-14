@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/first-day-of-the-battle-of-athafit-285.md}
 ---
 ## Özet
-El-Hadi, [[person/al-hadi-yahya-al-rassi|kendisine cevap veren herkesi takip etti ve]] yaklaştıklarında [[place/athafit|halkı savaş için seferber etmeye çağırdı {cite:sira-hadi-ila-al-haqq p.100}. Rapor, imamın takipçilerinin sesiyle Zeydi'dir ve müze, anlatıcıların anlattıklarını yargılamadan sergiler]].
+El-Hadi, [[person/al-hadi-yahya-al-rassi|kendisine cevap veren herkesi takip etti ve]] yaklaştıklarında [[place/athafit|halkı savaş için seferber etmeye çağırdı]] {cite:sira-hadi-ila-al-haqq p.100}. Rapor, imamın takipçilerinin sesiyle Zeydi'dir ve müze, anlatıcıların anlattıklarını yargılamadan sergiler.
 
 ## Rütbe sırası
 Hamdan'dan Banu Rabi'ah ve Banu Muammer'i, Khawlan'dan Banu Sa'd'dan bir grubu kalbe, Banu Surim'i sağda, Banu Ubayd'ı Banu Rabi'ah'dan solda {cite:sira-hadi-ila-al-haqq p.100} yerleştirdi. Bkz. [[group/banu-rabia-hamdan]], [[group/banu-mamar-hamdan]], [[group/banu-sarim-hamdan]] ve [[group/khawlan-tribe]]. [[person/al-daam-ibn-ibrahim|Al-Da']] ve yoldaşları Athafat'tan ayrılıp savaşa hazırlandılar. Birbirlerine yaklaştılar ve çatışma devam etti, ta ki Asr namaz kılana kadar ve herkes ağır yaralanana kadar {cite:sira-hadi-ila-al-haqq p.100}.

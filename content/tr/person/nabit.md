@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mühürlü Nektar'da adı geçen [[person/ismail|İsmail'in]] on iki soyundan ilkiydi ve [[person/bint-mudad-al-jurhumi|Mudhad al-Jurhumi'nin {cite:mubarakpuri-raheeq p.20} {cite:qalb-jazirat-al-arab p.230} kızı aracılığıyla]] dünyaya gelmişti. Kardeşlerinin akıbeti, Nabit ve [[person/qaydar|Kedar'ın]] {cite:mubarakpuri-raheeq p.20} soyundan gelenler dışında, belirsizliğe gömülmüştür.
+Mühürlü Nektar'da adı geçen [[person/ismail|İsmail'in]] on iki soyundan ilkiydi ve [[person/bint-mudad-al-jurhumi|Mudhad al-Jurhumi'nin]] {cite:mubarakpuri-raheeq p.20} {cite:qalb-jazirat-al-arab p.230} kızı aracılığıyla dünyaya gelmişti. Kardeşlerinin akıbeti, Nabit ve [[person/qaydar|Kedar'ın]] {cite:mubarakpuri-raheeq p.20} soyundan gelenler dışında, belirsizliğe gömülmüştür.
 
 ## Nabateanlar
 Yazar, Nabit soyundan gelen Nabata uygarlığının kuzey Hicaz'da geliştiğini belirtiyor. Sınırlarında bulunanların boyun eğdiği güçlü bir hükümet kurdular ve [[place/petra|Petra'yı]] başkentleri yaptılar. Romalılar gelip onları yok edene kadar kimse onlara karşı koyamadı {cite:mubarakpuri-raheeq p.20}. [[polity/nabataean-kingdom|Nabata Krallığı'na bakınız]].

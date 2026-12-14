@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Ebu Talib'in [[person/abu-talib|hastalığı kötüleşince]], Kureyş [[group/quraysh|onun ölebileceğinden ve yeğeninin de etkileneceğinden korktu]]. Üthah bin Rabi'[[person/utba-ibn-rabia|ah]], Şeybah [[person/shayba-ibn-rabia|]], Ebu Cahl [[person/abu-jahl|]], Umeyye ibn Halef [[person/umayya-ibn-khalaf|ve]] Ebu Sufyan dahil olmak üzere yaklaşık yirmi beş kişilik soylularından oluşan bir heyet [[person/abu-sufyan-ibn-harb|gönderdiler. Ebu Talib'den Peygamber {cite:mubarakpuri-raheeq p.113} {cite:ibn-hisham-sira 1/416-419} ile kendileri için bir antlaşma istediler]].
+Ebu Talib'in [[person/abu-talib|hastalığı kötüleşince]], Kureyş [[group/quraysh|onun ölebileceğinden ve yeğeninin de etkileneceğinden korktu]]. Üthah bin Rabi'[[person/utba-ibn-rabia|ah]], Şeybah, Ebu Cahl, Umeyye ibn Halef [[person/umayya-ibn-khalaf|ve]] Ebu Sufyan dahil olmak üzere yaklaşık yirmi beş kişilik soylularından oluşan bir heyet [[person/abu-sufyan-ibn-harb|gönderdiler. Ebu Talib'den Peygamber]] {cite:mubarakpuri-raheeq p.113} {cite:ibn-hisham-sira 1/416-419} ile kendileri için bir antlaşma istediler.
 
 ## Teklif
 Ebu Talib, Peygamber'e kendi halkının soylularının ondan vermek ve almak için toplandığını söyledi. Peygamber şöyle dedi: "Sana bir söz verirsem, Araplara hükmedeceğini ve Arap olmayanları kendine getireceğini mi sanıyorsun?" {cite:mubarakpuri-raheeq p.114} {cite:ibn-hisham-sira 1/416-419}. Ebu Jahl dedi ki: Nedir? Sana vereceğiz ve on katı gibi. Peygamber dedi ki: Allah'tan başka tanrı olmadığını söylüyorsun ve O'nun dışında ibadet ettiğin şeyi çıkar. {cite:mubarakpuri-raheeq p.114}.

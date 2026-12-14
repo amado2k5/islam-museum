@@ -12,4 +12,4 @@ Namaz kılanın namazını tamamlaması bölümünde, namazında şüpheye düş
 
 ## Müzedeki yeri
 
-[[passage/muwatta-kitab-01-salat|Muvatta, Namaz Kitabı]] içinde yer alır. Kaynağı [[work/muwatta-malik|Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/zayd-ibn-aslam|zayd ibn aslam]], [[person/ata-ibn-yasar|Ata b. Yesar]], [[person/abu-said-al-khudri|Ebû Said el-Hudrî]], [[person/ahmad-ibn-hanbal|Ahmed b. Hanbel; İbnü'n-Nedîm'e göre Ebû Abdullah Ahmed b. Hanbel'dir ve el-İlel adlı bir kitabı vardır {cite:fihrist-ibn-al-nadim p. 320}]] ve [[person/al-daraqutni|al daraqutni]] anılır. [[practice/salah|Namaz]] bölümlerinde ona dayanılır.
+[[passage/muwatta-kitab-01-salat|Muvatta, Namaz Kitabı]] içinde yer alır. Kaynağı [[work/muwatta-malik|Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/zayd-ibn-aslam|zayd ibn aslam]], [[person/ata-ibn-yasar|Ata b. Yesar]], [[person/abu-said-al-khudri|Ebû Said el-Hudrî]], Ahmed b. Hanbel; İbnü'n-Nedîm'e göre Ebû Abdullah Ahmed b. Hanbel'dir ve el-İlel adlı bir kitabı vardır {cite:fihrist-ibn-al-nadim p. 320} ve [[person/al-daraqutni|al daraqutni]] anılır. [[practice/salah|Namaz]] bölümlerinde ona dayanılır.

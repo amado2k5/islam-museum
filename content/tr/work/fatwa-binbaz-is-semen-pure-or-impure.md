@@ -16,7 +16,7 @@ Soru soran kişi şunu sordu: Meni saf mı saf mı? Kuruysa ovuşturmak, ıslaks
 
 ## Cevap
 
-İbn Baz ise doğru görüşe göre meninin saf olduğunu ve insanların kökeni olduğunu söyledi. [[person/aisha|]] Peygamber'in bazen onu yıkadığını veya ovaladığını, Aişa'nın ise giysisinden speçeyi ovaladığını ve kurutarak kuruttuğunu belirtti. Bu, spermin saf olduğunu gösterir; çünkü kirli olsaydı yıkanırdı ve su olmadan ovuşturup temizlemek yeterli olmazdı. {cite:binbaz fatwa 4045} Bunu ayrıca meninin insanın kökeni olduğu, insanların saf olduğu ve kökenlerinin temiz olduğu; kökeni toz ve toprak saf, sonra meni ve sonra spermin temiz olduğu ve insanların temiz olduğunu söyleyerek açıkladı. {cite:binbaz fatwa 4045}
+İbn Baz ise doğru görüşe göre meninin saf olduğunu ve insanların kökeni olduğunu söyledi. Peygamber'in bazen onu yıkadığını veya ovaladığını, Aişa'nın ise giysisinden speçeyi ovaladığını ve kurutarak kuruttuğunu belirtti. Bu, spermin saf olduğunu gösterir; çünkü kirli olsaydı yıkanırdı ve su olmadan ovuşturup temizlemek yeterli olmazdı. {cite:binbaz fatwa 4045} Bunu ayrıca meninin insanın kökeni olduğu, insanların saf olduğu ve kökenlerinin temiz olduğu; kökeni toz ve toprak saf, sonra meni ve sonra spermin temiz olduğu ve insanların temiz olduğunu söyleyerek açıkladı. {cite:binbaz fatwa 4045}
 
 ## Bu albüm hakkında
 

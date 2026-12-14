@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/first-raid-on-ifriqiya.md}
 ---
 ## Özet
-Al-Baladhuri, [[person/uthman-ibn-affan|Osman ibn Affan'ın]] Abdullah ibn Sa'd ibn Ebi Sarh [[person/abdullah-ibn-sad-ibn-abi-sarh|'ı Mısır ve Fas'a atadığını, Müslümanlara Ifriqiya'nın dışından ele geçirilen ve bozulan atlı gazeteler gönderdiğini]] [[place/ifriqiya|anlatır. {cite:futuh-buldan-maarif-1407}]]
+Al-Baladhuri, [[person/uthman-ibn-affan|Osman ibn Affan'ın]] Abdullah ibn Sa'd ibn Ebi Sarh [[person/abdullah-ibn-sad-ibn-abi-sarh|'ı Mısır ve Fas'a atadığını, Müslümanlara Ifriqiya'nın dışından ele geçirilen ve bozulan atlı gazeteler gönderdiğini]] [[place/ifriqiya|anlatır.]] {cite:futuh-buldan-maarif-1407}
 
 ## İşgal Komutu
 Osman Ifriqiya'nın istilasını durdurmuştu, ancak onunla danıştıktan sonra Abdullah'a yazarak işgale gitmesini emretti ve büyük bir ordu sağladı. {cite:futuh-buldan-maarif-1407}

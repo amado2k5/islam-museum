@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-El-Şaarawi, [[passage/quran-3-79|insanların Kitap'ı öğretmek ve incelemek için kullandıkları şeyde ilahi olmaları gerektiğini (Al-Imran 79) açıklar ve düzeltmenin, Kitap, hikmet ve peygamberlik {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1563} verildikten sonra Allah'tan başka ibadet]] etmek isteyenlere verilen bir yanıt olduğunu belirtir.
+El-Şaarawi, insanların Kitap'ı öğretmek ve incelemek için kullandıkları şeyde ilahi olmaları gerektiğini (Al-Imran 79) açıklar ve düzeltmenin, Kitap, hikmet ve peygamberlik {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1563} verildikten sonra Allah'tan başka ibadet etmek isteyenlere verilen bir yanıt olduğunu belirtir.
 
 ## İlahi olanın anlamı
 El-Şaarawi, 'r' ve 'ba' köklerinin yetiştirilme, koruyucu ve bağlılık anlamına geldiğini, buna 'rabb' ve 'rabbani' dahil olduğunu söyler. 'rabb' kelimesine atfedilmek, eğitimcinin kitaptan aldığı şeyin Allah'a atfedildiği, başkasına değil; 'Rabani'dir {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1565} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1564}.

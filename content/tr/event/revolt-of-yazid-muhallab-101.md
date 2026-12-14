@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/revolt-of-yazid-muhallab-101.md}
 ---
 ## Özet
-Yezid bin el-Muhallab [[person/yazid-ibn-al-muhallab|]] 101 Hicri'de ayrıldı ve yardımcısı Ali bin Arta'ah halkını topladı ve üzerine bir hendek kazdı. {cite:tabari-khayyat-part2 p. 110-112,124-125}
+Yezid bin el-Muhallab 101 Hicri'de ayrıldı ve yardımcısı Ali bin Arta'ah halkını topladı ve üzerine bir hendek kazdı. {cite:tabari-khayyat-part2 p. 110-112,124-125}
 
 ## Basra
 Muhammed bin el-Muhallab hane halkından ve müttefiklerinden adam toplayıp bir tabur halinde ilerledi ve Basra halkına karşı sıkılaştırıldı. Onu karşılayanlar yolu açtı, ta ki Yezid evinde kalana kadar ve halk ona karşı çıkana kadar. İbn Arta'ah'a ateşkes teklif etti, ancak o reddetti. Yezid savaştı, Ali'nin yoldaşları yenildi ve Yazid Basra'yı yönetti. {cite:tabari-khayyat-part2 p. 110-112,124-125}

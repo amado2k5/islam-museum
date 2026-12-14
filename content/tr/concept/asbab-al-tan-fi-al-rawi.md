@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asbab-al-tan-fi-al-rawi.md}
 ---
 ## Özet
-İbn Hajar, [[person/ibn-hajar-al-asqalani|"Nuzhat al-Nazar]]"daki eksik bölümleri bitirdikten [[work/nuzhat-al-nazar|sonra, çürütmenin ikinci nedenine geçti: anlatıcıya saldırmak; bu on konuyu içeriyor, bazıları diğerlerinden daha sert, beşi adaletle ilgili, beşi ise tam olarak küçümseyici. İki parçadan birini diğerinden ayırmaya dikkat etmedi; çünkü onları en sert ve en sert olanlara göre çürütme sebebiyle]] sıralamak için dikkat etmedi. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
+İbn Hajar, [[person/ibn-hajar-al-asqalani|"Nuzhat al-Nazar]]"daki eksik bölümleri bitirdikten sonra, çürütmenin ikinci nedenine geçti: anlatıcıya saldırmak; bu on konuyu içeriyor, bazıları diğerlerinden daha sert, beşi adaletle ilgili, beşi ise tam olarak küçümseyici. İki parçadan birini diğerinden ayırmaya dikkat etmedi; çünkü onları en sert ve en sert olanlara göre çürütme sebebiyle sıralamak için dikkat etmedi. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 83}
 
 ## On Neden
 İbn Hajar onları şu sırayla sıralar: {cite:nuzhat-al-nazar-itr-bushra-2011 p. 84-85}

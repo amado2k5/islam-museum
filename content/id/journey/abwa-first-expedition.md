@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/journey/abwa-first-expedition.md}
 ---
 ## Ringkasan
-Pada [[person/muhammad|bulan Safar tahun 2 H, Nabi berangkat bersama tujuh puluh orang dari Muhajirun untuk menghalangi karavan Quraish. Ia sampai ke]] [[place/waddan|telinga dan]] tidak menemukan rencana apapun. {cite:mubarakpuri-raheeq p.198}
+Pada bulan Safar tahun 2 H, Nabi berangkat bersama tujuh puluh orang dari Muhajirun untuk menghalangi karavan Quraish. Ia sampai ke [[place/waddan|telinga dan]] tidak menemukan rencana apapun. {cite:mubarakpuri-raheeq p.198}
 
 ## Jalan
 Dia berbaris dari [[place/medina|Madinah]] ke Waddan. Dan berjarak dua puluh sembilan mil antara Madinah dan Rabigh dari sisi kota. Dia absen selama lima belas malam. {cite:mubarakpuri-raheeq p.198}

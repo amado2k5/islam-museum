@@ -27,4 +27,4 @@ Defter, tek bir yazar tarafından listelenen bölümler halinde verilmiştir. Bi
 - [[concept/idkhar-fiqh|Tasarruf]]: Hukukçular, zekatı ödenmemiş parayı nereye koyar?
 
 ## Bunu dene
-Zakat defterinin "Genel Bakış" bölümünü [[concept/zakat|okuyun; burada Ebu el-Vafa el-Maraghi suçlamaları ve miktarları listeler ve bunları aşmayın. Kendi üç probleminizi sunun, her biri bahsedilen miktarların farklı miktarları ve varsayılan bir miktar ile ve bunları yüzde olarak çözün]].
+Zakat defterinin "Genel Bakış" bölümünü okuyun; burada Ebu el-Vafa el-Maraghi suçlamaları ve miktarları listeler ve bunları aşmayın. Kendi üç probleminizi sunun, her biri bahsedilen miktarların farklı miktarları ve varsayılan bir miktar ile ve bunları yüzde olarak çözün.

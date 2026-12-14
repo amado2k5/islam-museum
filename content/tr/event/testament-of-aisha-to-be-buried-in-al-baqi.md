@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/testament-of-aisha-to-be-buried-in-al-baqi.md}
 ---
 ## Özet
-Aişe, en ünlü görüşe göre, elli [[person/aisha|sekiz hicri yılında, ayın on yedinci Salı gecesi Ramazan ayında öldü. Kitaplar yılın elli yedi ile elli sekiz yılı arasında değişir. {cite:al-bidaya-wal-nihaya scan vol. 4 p. 461} {cite:isti-ab-ibn-abd-al-barr scan vol. 3 p. 921} Okuduğum kitaplar, onun gece Al-Baqi'de gömülmesini tavsiye ettiğini kabul eder ve İbn Kathir, yeğenine Peygamber ve iki sahabesiyle birlikte odasında gömülmemesini tavsiye ettiğini bildirir. {cite:al-bidaya-wal-nihaya scan vol. 3 p. 300}]]
+Aişe, en ünlü görüşe göre, elli sekiz hicri yılında, ayın on yedinci Salı gecesi Ramazan ayında öldü. Kitaplar yılın elli yedi ile elli sekiz yılı arasında değişir. {cite:al-bidaya-wal-nihaya scan vol. 4 p. 461} {cite:isti-ab-ibn-abd-al-barr scan vol. 3 p. 921} Okuduğum kitaplar, onun gece Al-Baqi'de gömülmesini tavsiye ettiğini kabul eder ve İbn Kathir, yeğenine Peygamber ve iki sahabesiyle birlikte odasında gömülmemesini tavsiye ettiğini bildirir. {cite:al-bidaya-wal-nihaya scan vol. 3 p. 300}
 
 ## Mezarların bulunduğu oda
 Aişe, Peygamber'in gömüldüğü odada yaşadı, ardından Ebu Bekir ve Ömer de oraya gömüldü. İbn Kethir, el-Kâsim'in hikayesini anlatır; Kasım ona gelip üç mezarı kendisine göstermesini istedi. Ona, kızıl ovanın düzlüklerine yayılmış üç mezarı gösterdi; ne onurlu ne de alçak. {cite:al-bidaya-wal-nihaya scan vol. 3 p. 300}

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/hajjaj-mint-reform.md}
 ---
 ## Özet
-El-Haccac, [[person/al-hajjaj-ibn-yusuf|dirhemleri 75 yılının sonunda bastı, ardından 76 yılında her yönde basılmasını emretti. {cite:futuh-buldan-maarif-1407}]]
+El-Haccac, dirhemleri 75 yılının sonunda bastı, ardından 76 yılında her yönde basılmasını emretti. {cite:futuh-buldan-maarif-1407}
 
 ## Strike House
 Kaynak, Awana ibn al-Hakam'dan alıntı yapar; Al-Hajjaj, Perslerin dirhem basma işlerinde çalıştığını sormuş, bu yüzden bir darphane kurmuş ve matbaacıları oraya toplamıştır. Sultana gümüş, stuka ve flaş özlü altın paralar koleksiyonu vermiştir. Sonra tüccarların kağıtlarını bastırmalarına izin vererek fazla ücretleri kullanmıştır. {cite:futuh-buldan-maarif-1407}

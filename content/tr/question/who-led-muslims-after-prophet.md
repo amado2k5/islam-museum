@@ -16,7 +16,7 @@ Peygamber'in ölümünden sonra ulusun liderliğini kim devraldı ve İmamat nas
 Peygamber'in ölümünden sonra Müslümanlar [[event/saqifa|Saqife'de]] toplanıp Ebu Bekir'i halife olarak seçtiler. Sonra Ömer, sonra Osman ve ardından Ali, ki bunlar Sünnilere göre doğru rehber halifelerdi; [[concept/khilafa-rashida|bunlar Raşidun Halifeliği'nin girişinde]] sunulmuştur.
 Şiiler, Peygamber'in Ali'yi [[event/ghadir-khumm|açıkça Ghadir Khumm'da]] atadığına ve ondan sonra imamlığın Ali ve soyundan gelenler için bir hak olduğunu, bunun iki mezhebin arasındaki temel bir anlaşmazlık noktası olduğunu düşünürler.
 Tarihçiler gerçekleri sunar ve yorumlarında farklılık gösterirler: seçim danışma yoluyla mı alındı, otorite mücadelesi mi yoksa metin üzerindeki bir anlaşmazlık mı? Bu görüşler aynı girişte önyargısız şekilde ayrıntılı olarak sunulmuştur.
-Bu konu, Deve Savaşı [[event/battle-of-the-camel|ve]] Siffin Savaşı [[event/battle-of-siffin|gibi sonraki olaylarla bağlantılıdır]] ve daha fazlasını isteyen Şii yaklaşımıyla [[group/shia|]] başlamalıdır.
+Bu konu, Deve Savaşı [[event/battle-of-the-camel|ve]] Siffin Savaşı [[event/battle-of-siffin|gibi sonraki olaylarla bağlantılıdır]] ve daha fazlasını isteyen Şii yaklaşımıyla başlamalıdır.
 
 ## Perspektifler
 ### sunni

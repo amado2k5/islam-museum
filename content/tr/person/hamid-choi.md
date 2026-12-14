@@ -26,7 +26,7 @@ Makalede, 1997'de Kur'an'ın anlamlarının ilk doğrudan Korece çevirisini tam
 
 ## Onurlar
 
-Makalede, 2009 yılında Kral Abdullah bin Abdulaziz Uluslararası Çeviri Ödülü'nü aldığı belirtilmektedir. [[award/king-faisal-prize|2023 yılında İslam'a Hizmet için Kral Faysal Ödülü'nü almış ve ödülün sayfasında, dersleri ve dersleri ile Myeongji ve Hankook Üniversitelerinde Arap ve İslami bilimleri öğrettiği için kalite, doğruluk ve açıklıkta çok sayıda İslami kitap aldığı belirtilmektedir. {cite:wikipedia-hamid-choi-en} {cite:king-faisal-prize-laureates professor-choi-young-kil-hamed}]]
+Makalede, 2009 yılında Kral Abdullah bin Abdulaziz Uluslararası Çeviri Ödülü'nü aldığı belirtilmektedir. 2023 yılında İslam'a Hizmet için Kral Faysal Ödülü'nü almış ve ödülün sayfasında, dersleri ve dersleri ile Myeongji ve Hankook Üniversitelerinde Arap ve İslami bilimleri öğrettiği için kalite, doğruluk ve açıklıkta çok sayıda İslami kitap aldığı belirtilmektedir. {cite:wikipedia-hamid-choi-en} {cite:king-faisal-prize-laureates professor-choi-young-kil-hamed}
 
 ## Dijital Varlık
 

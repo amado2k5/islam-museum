@@ -21,7 +21,7 @@ Ebu Ubeyde Kur'an'ın metaforunda açıkça Kur'an'ın açık bir Arapça dilde 
 [[person/al-tabari|El-Tabari]], Cami'l-Bayan'ın girişinde ve En-Nahl Suresi'nin 103. ayretinde, Kur'an'ın tamamen Arapça olduğunu, içinde Arapların bilmediği bir kelime olmadığını ve bazı kelimelerin Farsça, Etiyopça veya diğerlerine atfedilen rivayetlerin dillerin örtüşmesini ifade ettiğine inanır {cite:research-summary-quran-arabic-classical-tafsir-2026 on section b}.
 
 ## Al-Suyuti ve Listeler
-Al-Suyuti [[person/al-suyuti|]], özetine göre Al-Mutawakli, Al-Muhadhdhab ve Al-Itqan adlı kitaplarında Arapça olmadığını iddia ettiği kelimeleri derler; bu kelimeler Habeşçe, Farsça, Süryanice, İbranice, Yunanca, Nebat, Kıpti ve diğerlerinden yüz yirmi beş arasında değişir. Araplaştırılmış kelimeyi Araplaştırıldıktan sonra kabul etme eğilimindedir {cite:research-summary-quran-arabic-classical-tafsir-2026 on section b}.
+Al-Suyuti, özetine göre Al-Mutawakli, Al-Muhadhdhab ve Al-Itqan adlı kitaplarında Arapça olmadığını iddia ettiği kelimeleri derler; bu kelimeler Habeşçe, Farsça, Süryanice, İbranice, Yunanca, Nebat, Kıpti ve diğerlerinden yüz yirmi beş arasında değişir. Araplaştırılmış kelimeyi Araplaştırıldıktan sonra kabul etme eğilimindedir {cite:research-summary-quran-arabic-classical-tafsir-2026 on section b}.
 
 ## Al-Qurtubi Özeti
 Al-Qurtubi, derlemenin girişinde, Kur'an'daki Arapça olmayan cümlelerin ve ifadelerin reddedilmesi ve özel adların yabancı olabileceği konusunda uzlaşmayı özetler, ardından Araplaşmış Arapçayı {cite:research-summary-quran-arabic-classical-tafsir-2026 on section b} yapan iki grubu ve orta görüşü sunar. Bu, [[concept/lisan-arabi-mubin-inda-al-mufassirin|yorumculara göre dilin 'Arapça dilinde açık' olarak tanımlanmasıyla ilgilidir]].

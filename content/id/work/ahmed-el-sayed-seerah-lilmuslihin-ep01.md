@@ -88,7 +88,7 @@ Catatan di museum yang berkaitan dengan bagian ini: [[person/muhammad|Muhammad]]
 
 Ini adalah pendapat pembicara, yang dinukil museum dengan menisbatkannya kepadanya dan tidak mengambilnya.
 
-Catatan di museum yang berkaitan dengan bagian ini: [[person/abu-bakr|Abu Bakar ash-Shiddiq]], [[work/sahih-al-bukhari|Sahih al-Bukhari]], [[person/al-shafii|Muhammad bin Idris asy-Syafi'i]], [[group/mutazila|Mu'tazilah, dan menurut Abu Bakar bin al-Ikhsyid sebagaimana dalam al-Fihrist nama i'tizal muncul setelah al-Hasan al-Bashri ketika 'Amr bin 'Ubaid menjauhi majelis Qatadah lalu Qatadah menamai mereka al-Mu'tazilah, maka 'Amr menampakkan penerimaannya dan berkata bahwa i'tizal adalah sifat yang dipuji Allah dalam kitab-Nya {cite:fihrist-ibn-al-nadim p. 557}]]
+Catatan di museum yang berkaitan dengan bagian ini: [[person/abu-bakr|Abu Bakar ash-Shiddiq]], [[work/sahih-al-bukhari|Sahih al-Bukhari]], [[person/al-shafii|Muhammad bin Idris asy-Syafi'i]], Mu'tazilah, dan menurut Abu Bakar bin al-Ikhsyid sebagaimana dalam al-Fihrist nama i'tizal muncul setelah al-Hasan al-Bashri ketika 'Amr bin 'Ubaid menjauhi majelis Qatadah lalu Qatadah menamai mereka al-Mu'tazilah, maka 'Amr menampakkan penerimaannya dan berkata bahwa i'tizal adalah sifat yang dipuji Allah dalam kitab-Nya {cite:fihrist-ibn-al-nadim p. 557}
 
 ### Buah ketiga: bertambahnya iman kepada risalah Nabi dan makna syahadat
 

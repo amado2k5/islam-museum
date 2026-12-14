@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"Sido", 1977'de Senegal tarafından yapımcılığını üstlenen, Ousmane Semben'in yönettiği eleştirel bir filmdir [[person/ousmane-sembene|]]. En öne çıkan oyuncularından biri [[person/tabata-ndiaye|None]]'dur. Senegal filmi "Ousmane Semben", İslam, Hristiyanlık ve sömürgeciliğe birlikte direnen bir Senegal köyünü konu alır; Afrika sinemasının bir sütunudur ve İslam'ın girişini eleştirel bir bakış açısıyla tasvir eder. {cite:wikidata} {cite:imdb}
+"Sido", 1977'de Senegal tarafından yapımcılığını üstlenen, Ousmane Semben'in yönettiği eleştirel bir filmdir. En öne çıkan oyuncularından biri [[person/tabata-ndiaye|None]]'dur. Senegal filmi "Ousmane Semben", İslam, Hristiyanlık ve sömürgeciliğe birlikte direnen bir Senegal köyünü konu alır; Afrika sinemasının bir sütunudur ve İslam'ın girişini eleştirel bir bakış açısıyla tasvir eder. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
 Eser, verileri ve dış bağlantılarıyla birlikte sergi salonu dizininde kayıtlıdır.

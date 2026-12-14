@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Mu'minun suresinin [[passage/quran-23|5. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Mu'minun suresinin [[passage/quran-23|5. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 118 ayetten 5. ayet. Metin Mushaf Tazil al-Mujaddad'dan korunmuş olup burada yeniden yazılmamıştır.

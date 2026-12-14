@@ -10,9 +10,9 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Hind bint Utba — fille de l'aîné mecquois [[person/utba-ibn-rabia|Utba]] et épouse d' [[person/abu-sufyan-ibn-harb|Abu Sufyan]] — est la figure la plus marquante de défiance meccane de la sira. Elle se convertit lors de la conquête et devint la mère du premier calife omeyyade.
 
 ## Vie
-À [[event/battle-of-uhud|Uhud]], les sources la montrent en tête de la ligne meccane, incitant les combattants en chantant. Après la bataille, la sira lui attribue la mutilation du [[person/hamza|corps de Hamza — racontée dans les sources avec des détails variables {cite:ibn-ishaq-guillaume}]].
+À [[event/battle-of-uhud|Uhud]], les sources la montrent en tête de la ligne meccane, incitant les combattants en chantant. Après la bataille, la sira lui attribue la mutilation du corps de Hamza — racontée dans les sources avec des détails variables {cite:ibn-ishaq-guillaume}.
 
-Lors de la [[event/conquest-of-mecca|conquête de La Mecque]], elle se convertit. La tradition conserve le serment des femmes comme un échange authentique : Hind répondant aux conditions du Prophète par des répliques acerbes avant de donner sa parole {cite:ibn-sad-tabaqat-bewley}.
+Lors de la [[event/conquest-of-mecca|conquête de La Mecque]], elle se convertit. La tradition conserve le serment des femmes comme un échange authentique: Hind répondant aux conditions du Prophète par des répliques acerbes avant de donner sa parole {cite:ibn-sad-tabaqat-bewley}.
 
 Son fils Mu [[person/muawiya-ibn-abi-sufyan|'awiya]] régnerait sur le premier empire islamique.
 

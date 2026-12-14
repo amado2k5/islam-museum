@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mekke'den [[place/mecca|Medine]] yolunda iki aşamalı bir yer [[place/medina|; burada Ebu]] Sufyan, Medine'den dönerken [[person/abu-sufyan-ibn-harb|Badeel bin Warqa]] [[person/budayl-ibn-warqa|ile karşılıklı bir aldatmaca {cite:ibn-hisham-saqqa 4/37-38} ile karşılaştı. Fetih ordusu Ramazan {cite:ibn-hisham-saqqa 4/42} yürüyüşünde onun yanından geçti]].
+Mekke'den [[place/mecca|Medine]] yolunda iki aşamalı bir yer [[place/medina|; burada Ebu]] Sufyan, Medine'den dönerken [[person/abu-sufyan-ibn-harb|Badeel bin Warqa]] [[person/budayl-ibn-warqa|ile karşılıklı bir aldatmaca]] {cite:ibn-hisham-saqqa 4/37-38} ile karşılaştı. Fetih ordusu Ramazan {cite:ibn-hisham-saqqa 4/42} yürüyüşünde onun yanından geçti.
 
 ## Genç ziyaretçiler için
 Mekke ile Medine arasındaki yolda bir istasyon, iki adamın buluştuğu, her biri gerçek deneyimini diğerinden gizliyordu.

@@ -31,4 +31,4 @@ Versi Kufic dan Naskh tampak sangat berbeda di halaman, namun ensiklopedia ini m
 - [[job/calligrapher|Kaligrafer]]: enam aksara utama dan para maestro yang mendefinisikannya.
 
 ## Coba ini
-Baca [[concept/islamic-calligraphy|kaligrafi Islam dan Arab]] [[concept/khatt-al-arabi|. Pilih dua aksara yang disebut 'Al-Sajalan,' dan tuliskan satu kalimat tentang masing-masing yang menjelaskan apa yang membuat bentuknya berbeda]].
+Baca [[concept/islamic-calligraphy|kaligrafi Islam dan Arab]]. Pilih dua aksara yang disebut 'Al-Sajalan,' dan tuliskan satu kalimat tentang masing-masing yang menjelaskan apa yang membuat bentuknya berbeda.

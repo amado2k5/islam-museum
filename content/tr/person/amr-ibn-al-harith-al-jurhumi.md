@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Amr ibn al-Haris ibn Mudhad al-Jurhami, [[event/expulsion-of-jurhum|Jarhum Mekke'den Kabe'nin]] Gazeli ve Kara Köşe Taşı ile ayrıldığında ayrılmış, onları zamzam kuyusuna gömmüş ve [[group/jurhum|yoldaşlarıyla birlikte Cemzam kuyusuna gitmiştir; İbn İshaq'ın mühürlü nektar {cite:mubarakpuri-raheeq p.28} {cite:ibn-hisham-sira 1/114-115} anlatımına göre]], bu rivayet Jarhum'dan Yemen'e doğru yola çıkmıştır.
+Amr ibn al-Haris ibn Mudhad al-Jurhami, [[event/expulsion-of-jurhum|Jarhum Mekke'den Kabe'nin]] Gazeli ve Kara Köşe Taşı ile ayrıldığında ayrılmış, onları zamzam kuyusuna gömmüş ve yoldaşlarıyla birlikte Cemzam kuyusuna gitmiştir; İbn İshaq'ın mühürlü nektar {cite:mubarakpuri-raheeq p.28} {cite:ibn-hisham-sira 1/114-115} anlatımına göre, bu rivayet Jarhum'dan Yemen'e doğru yola çıkmıştır.
 
 ## Mekke Yas
 Mekke'nin ve krallığının ayrılmasından derin üzüntü duydular. Amr bu konuda şiirler yazdı; Safa hac yolculuğu arasında sanki bir yoldaş olmadığını, kimsenin Mekke'de bir gece bile kalmadığını ve onların Mekke'nin halkı olduklarını, bu yüzden gecelerin onları yok ettiğini belirtti {cite:mubarakpuri-raheeq p.28} {cite:ibn-hisham-sira 1/114-115}.

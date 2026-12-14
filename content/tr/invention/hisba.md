@@ -50,7 +50,7 @@ TDV Ansiklopedisi, Godfrey-Demombin, von Grunbaum ve Foster gibi bazı Oryantali
 ## Üzerine ne inşa ediliyor
 - **Emevi pazarının sahibi.** Emevi döneminde kaldı [[person/asim-al-ahwal|ve Asim el-Ahwal]] Kufa pazarındaki terazileri inceledi {cite:tdv-hisbe §history}.
 - **Abbasi Muhtasib.** 157 Hicri yılında Bağdat'ta sabit bir unvan {cite:tdv-hisbe §history} haline geldi.
-- **Hisbah Kitapları.** Muhtasbah tarafından kullanılmak üzere yazılan hukukçular tarafından yazılmış, El-Şizari ve [[person/ibn-bassam|İbn Bassam]]'ın kitapları, [[work/maalim-al-qurba-fi-ahkam-al-hisba|İbn el-İhva'nın "]] Ma'alim al-Qurbah" ve [[work/al-hisba-fi-al-islam|İbn Teymiyye'nin {cite:tdv-hisbe §history} {cite:maalim-qurba-edition-1976 p. 6}]]) "Hisbah fi al-Islam" kitapları dahildir.
+- **Hisbah Kitapları.** Muhtasbah tarafından kullanılmak üzere yazılan hukukçular tarafından yazılmış, El-Şizari ve [[person/ibn-bassam|İbn Bassam]]'ın kitapları, [[work/maalim-al-qurba-fi-ahkam-al-hisba|İbn el-İhva'nın "]] Ma'alim al-Qurbah" ve [[work/al-hisba-fi-al-islam|İbn Teymiyye'nin]] {cite:tdv-hisbe §history} {cite:maalim-qurba-edition-1976 p. 6}) "Hisbah fi al-Islam" kitapları dahildir.
 - **Osmanlı Hesaplaması.** TDV Ansiklopedisi, 18. ciltin 143–145. sayfalarında {cite:tdv-hisbe §history} basılan Osmanlı devleti bölümünde onun konusunu ayrıntılı olarak ele almıştır.
 - **Haçlı ve İspanyol krallıklarında.** Pozisyon, Haçlı Kudüs Krallığı ve İspanyol krallıklarına devredildi; burada pazar memuruna 'pazar sahibi'nden çavaçoque veya zabazoque, 'muhasebeci'den mathesseb deniyordu. İspanyolca hâlâ almotacén kelimesini tartılar ve ölçüler müfettişi olarak kullanmaktadır {cite:tdv-hisbe §history}.
 

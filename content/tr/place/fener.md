@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/fener.md}
 ---
 ## Özet
-[[place/istanbul|İstanbul'da]] bir semtin adıdır. İslam Ansiklopedisi'ne göre, 857 Hicri/1453 Miladi yılındaki fetihten sonra [[person/mehmed-ii|II. Mehmed tarafından geleneksel olarak Bizanslılara tahsis edilmiştir]]. {cite:encyclopaedia-of-islam-2 vol. 2 p. 917} Şehrin topoğrafyası ve anıtları İstanbul hakkındaki makalede ele alınmıştır. {cite:encyclopaedia-of-islam-2 vol. 2 p. 917}
+[[place/istanbul|İstanbul'da]] bir semtin adıdır. İslam Ansiklopedisi'ne göre, 857 Hicri/1453 Miladi yılındaki fetihten sonra II. Mehmed tarafından geleneksel olarak Bizanslılara tahsis edilmiştir. {cite:encyclopaedia-of-islam-2 vol. 2 p. 917} Şehrin topoğrafyası ve anıtları İstanbul hakkındaki makalede ele alınmıştır. {cite:encyclopaedia-of-islam-2 vol. 2 p. 917}
 
 ## Patriğin Konutu
 Fetih sonrasında, Rum Ortodoks Patriği'nin makamı Ayasofya'dan Kutsal Havariler Kilisesi'ne, üç yıl sonra da yakındaki Paşaristos Kilisesi'ne taşındı. {cite:encyclopaedia-of-islam-2 vol. 2 p. 917} 994 Hicri/1586 Miladi yılında bu kilise Fethiye Camii'ne dönüştürüldü ve Patrik Fener semtine taşındı. Sonunda 1011 Hicri/1603 Miladi yılında, 1720 Miladi yılında yeniden inşa edilen Aziz Georgios Kilisesi'ne yerleşti ve makalede Ortodoks Patrikhanesi'nin merkezi olarak kaldığı belirtiliyor. {cite:encyclopaedia-of-islam-2 vol. 2 p. 917} {cite:encyclopaedia-of-islam-2 vol. 2 p. 918}

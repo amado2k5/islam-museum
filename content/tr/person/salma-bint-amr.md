@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yathrib'teki Banu Adi ibn [[group/banu-al-najjar|al-Najjar'dan Salma bint Amr]], Haşim bin Abd Manaf'[[person/hashim-ibn-abd-manaf|ın eşi ve]] Abd al-Muttalib'in [[person/abd-al-muttalib|annesidir; Haşim'in 497 yılında Gazze'de ölümünden sonra Nektarın Mühürlü Tarihi Tarihi'nde onu doğurmuş ve başı {cite:mubarakpuri-raheeq p.49}, {cite:ibn-hisham-sira 1/137} ve {cite:rahma-lil-alamin 2/24} olduğu için Şaybah adını vermiştir]].
+Yathrib'teki Banu Adi ibn [[group/banu-al-najjar|al-Najjar'dan Salma bint Amr]], Haşim bin Abd Manaf'[[person/hashim-ibn-abd-manaf|ın eşi ve]] Abd al-Muttalib'in annesidir; Haşim'in 497 yılında Gazze'de ölümünden sonra Nektarın Mühürlü Tarihi Tarihi'nde onu doğurmuş ve başı {cite:mubarakpuri-raheeq p.49}, {cite:ibn-hisham-sira 1/137} ve {cite:rahma-lil-alamin 2/24} olduğu için Şaybah adını vermiştir.
 
 ## Evlilik
 Haşim, tüccar olarak Levant'a gitti. Medine'ye vardığında Selma bint Amr ile evlendi ve onunla kaldı. Daha sonra Levant'a gitti, burada Selma Abdul Muttalib'e hamileydi. Haşim Gazze'de {cite:mubarakpuri-raheeq p.49} öldü.

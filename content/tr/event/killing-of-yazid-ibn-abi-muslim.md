@@ -15,4 +15,4 @@ El-Baladhuri, her birini eline 'muhafızım' yazdığını belirtir. Onlarla ola
 Yezid bin Abdülmelik, [[person/bishr-ibn-safwan-al-kalbi|Bişr bin Safvan el-Kalbi'yi atadı]], Abdullah [[person/abdallah-ibn-musa-ibn-nusayr|ibn Musa ibn Nusayr]] ise onu öldürmekle ve insanları ona karşı kışkırtmakla suçlanarak idam edildi. {cite:futuh-buldan-maarif-1407}
 
 ## İbn Abdül-Hakam'a göre
-İbn Abd al-Hakam, [[person/ibn-abd-al-hakam|Yezid bin Abd al-Malik'in, yüz bir yılda hacıların kâtipi Yezid ibn Ebi Müslim'i İfrikiye'ye atadığını belirtir. {cite:futuh-misr-amir-1999 p. 288} Al-Layth'in rivayetine göre, muhafızlarının onu yüz iki yüzyılda öldürdüğü rivayet edilir. {cite:futuh-misr-amir-1999 p. 289}]]
+İbn Abd al-Hakam, Yezid bin Abd al-Malik'in, yüz bir yılda hacıların kâtipi Yezid ibn Ebi Müslim'i İfrikiye'ye atadığını belirtir. {cite:futuh-misr-amir-1999 p. 288} Al-Layth'in rivayetine göre, muhafızlarının onu yüz iki yüzyılda öldürdüğü rivayet edilir. {cite:futuh-misr-amir-1999 p. 289}

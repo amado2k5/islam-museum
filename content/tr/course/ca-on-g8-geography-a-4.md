@@ -24,4 +24,4 @@ Bu raporda, Büyük Tufan'dan önce birbiri ardına gerçekleşti ve kayıtlarda
 - [[passage/quran-34-16|Saba 16]]: Bu selde kayıtta alıntılanan ayet; ve ders kartı bunu sunar.
 
 ## Bunu dene
-'Arim' [[event/flood-of-al-aram|selini ve derse bağlı ayeti okuyun. Kayıtta bile belirtildiği gibi, su tesisinden insanlara kadar kısa bir neden-sonuç zinciri yazın. Sonra bugün bildiğiniz bir yerleşim hakkında bir soru yazın]].
+'Arim' selini ve derse bağlı ayeti okuyun. Kayıtta bile belirtildiği gibi, su tesisinden insanlara kadar kısa bir neden-sonuç zinciri yazın. Sonra bugün bildiğiniz bir yerleşim hakkında bir soru yazın.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/thabit-ibn-aqram|Tha 'laba ibn 'Adi ibn al-Ajlan'ın oğlu Tebit bin Aqram el-Ensari, Badr'a tanıklık etmiş ve İbn Rawaha'dan {cite:marifat-sahaba-abu-nuaym ص509} sonra Mu'tah'ta bayrak taşıyıcısı olmuştur]].
+Tha 'laba ibn 'Adi ibn al-Ajlan'ın oğlu Tebit bin Aqram el-Ensari, Badr'a tanıklık etmiş ve İbn Rawaha'dan {cite:marifat-sahaba-abu-nuaym ص509} sonra Mu'tah'ta bayrak taşıyıcısı olmuştur.
 
 ## Badr
 İbn Lahi'ah, Urve'den Ebu el-Esvad'dan Ensar'dan Badr'a tanık olanların isimlendirilmesiyle ilgili olarak "Tebit ibn Aqram ibn Telabah ibn Adi ibn el-Ajlan" diye anmıştır; Musa ibn Uqbah ise Banu el-Aclan'dan Bedr'e tanık olanlar hakkında İbn Şihab'dan bahseder {cite:marifat-sahaba-abu-nuaym ص509}.

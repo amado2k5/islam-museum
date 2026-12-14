@@ -13,7 +13,7 @@ Bank Albilad, 2004 yılında kurulmuş, Riyad merkezli bir anonim şirket olan S
 Ana hissedarları arasında kardeşler Mohammed ve Abdullah Ibrahim Al-Subaie bulunmaktadır. {cite:wikipedia-bank-albilad-en} Şubat 2021'de Nasser Mohammed Al-Subaie Yönetim Kurulu Başkanı olarak atandı. {cite:wikipedia-bank-albilad-en} Mayıs 2022'de hissedarlar, her üç hisseye bir hisse ihraç ederek sermayeyi 10 milyar riyale çıkarmayı kabul etti. {cite:wikipedia-bank-albilad-en}
 
 ## Kategoriler
-Forbes Middle East'in [[award/forbes-middle-east-lists|2025 yılı için en değerli 30 banka listesinde on altıncı, en iyi 100 halka açık şirket listesinde ise otuz sekizinci sırada yer aldı. {cite:wikipedia-bank-albilad-en} {cite:forbes-middle-east-lists-2025}]]
+Forbes Middle East'in 2025 yılı için en değerli 30 banka listesinde on altıncı, en iyi 100 halka açık şirket listesinde ise otuz sekizinci sırada yer aldı. {cite:wikipedia-bank-albilad-en} {cite:forbes-middle-east-lists-2025}
 
 ## Kaynaklar
 - İngilizce Vikipedi, "Bank Albilad," inceleme 1381103539. {cite:wikipedia-bank-albilad-en}

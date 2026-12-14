@@ -29,7 +29,7 @@ Oryantalistler hakkındaki makale, iki yüzyıldan fazla bir süre boyunca Arap�
 - Al-Farabi'[[person/al-farabi|nin eserleri arasında]], Gérard'ın ara Latince çevirisiyle birlikte 1932'de Madrid'de Arapça metin ve İspanyolca çevirisiyle yayımlanan 'Bilim İstatistikleri' kitabı bulunmaktadır. {cite:encyclopaedia-of-islam-2 vol. 2 p. 811}
 - Aristoteles'in Arapça 'Aleviye Eserleri' adlı kitabından, İbn el-Bapturg baskısının ilk üç maddesi Gerard tarafından Latinceye çevrilmiştir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 785}
 - Aristoteles'in İkinci Analizleri'nin ilk maddesinin revize edilmiş Arapça versiyonu, İbn Rüşd'ün okuduğu ve Gerard tarafından Latinceye de çevrilmiştir. {cite:encyclopaedia-of-islam-2 vol. 6 p. 872}
-- Al-Razi [[person/al-razi-abu-bakr|Al-Tibb Al-Mansuri'nin kitabı on ikinci yüzyılda çevrilmiştir. {cite:encyclopaedia-of-islam-2 vol. 8 p. 516}]]
+- Al-Razi Al-Tibb Al-Mansuri'nin kitabı on ikinci yüzyılda çevrilmiştir. {cite:encyclopaedia-of-islam-2 vol. 8 p. 516}
 - İbn [[person/ibn-sina|Sina'nın makalesi]], kanonun Latince çevirisinin yayımlanacağı tarih olarak 1497 yılını belirtir. {cite:encyclopaedia-of-islam-2 vol. 3 p. 977}
 - Ve hekim İbn Vafid'in bireysel ilaçlar üzerine bir incelemesi, Gerard'ın kısaltıp 'Liber Albenguefith philosophi de virtutibus medicinarum et ciborum' başlığı altında çevirdiği bir inceleme. {cite:encyclopaedia-of-islam-2 vol. 3 p. 994}
 

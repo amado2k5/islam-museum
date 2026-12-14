@@ -13,7 +13,7 @@ Perbedaan mendasar antara Sunni dan Syiah mengenai isu Imamate setelah Nabi: apa
 Tentang siapa Imamate didirikan setelah Nabi, dan bagaimana dasar legitimasi dipahami dalam bangsa?
 
 ## Jawaban yang sangat rinci
-Perbedaan mendasar antara Sunni dan Syiah berkaitan dengan Imamat, yaitu siapa yang memimpin bangsa setelah Nabi dan dari jalan mana legitimasi mereka ditetapkan. Masalah ini dijelaskan secara rinci dalam [[group/shia|pengantar Syiah]] dan Khalifah Rashidun [[concept/khilafa-rashida|]].
+Perbedaan mendasar antara Sunni dan Syiah berkaitan dengan Imamat, yaitu siapa yang memimpin bangsa setelah Nabi dan dari jalan mana legitimasi mereka ditetapkan. Masalah ini dijelaskan secara rinci dalam [[group/shia|pengantar Syiah]] dan Khalifah Rashidun.
 Entri ini menyajikan tiga perspektif seperti yang disebutkan oleh para penulisnya: perspektif Sunni, perspektif Syiah Dua Belas, dan kemudian perspektif para sejarawan. Ini berkaitan dengan peristiwa paling terkenal di kalangan Syiah di [[event/ghadir-khumm|Ghadir Khumm]], dan peristiwa Sunni paling terkenal di [[event/saqifa|Saqifah]].
 Perspektif-perspektif tersebut disebutkan untuk memperkenalkannya, bukan untuk menimbangnya di antara mereka, dan rincian yurisprudensial serta teologis disajikan dalam pengantarnya.
 

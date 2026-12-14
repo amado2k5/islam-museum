@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ushrusana.md}
 ---
 ## Özet
-Aşrusana, Transoksiana'nın bir bölgesidir, bu isimde bir şehir değildir. Yaqut'a göre, Al-İstahri'den alıntı yaparak, Seyhun ile Semerkant arasında yer [[place/samarqand|]] alır ve topraklarının çoğu dağlıktır, bu isimde yer veya şehir yoktur. {cite:mujam-al-buldan-yaqut p. 261}
+Aşrusana, Transoksiana'nın bir bölgesidir, bu isimde bir şehir değildir. Yaqut'a göre, Al-İstahri'den alıntı yaparak, Seyhun ile Semerkant arasında yer alır ve topraklarının çoğu dağlıktır, bu isimde yer veya şehir yoktur. {cite:mujam-al-buldan-yaqut p. 261}
 
 Doğuda Fergana, batıda Semerkant sınırları ve kuzeyde Gazlı Bez ile çevrilidir. {cite:mujam-al-buldan-yaqut p. 261}
 

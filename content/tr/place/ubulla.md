@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ubulla.md}
 ---
 ## Özet
-Al-Abla, Basra yakınlarında bir limandır [[place/basra|]]. Utbah bin Gazvan tarafından zorla ele geçirilmiş ve Umar ibn al-Hattab'a yazdığı mektupta buranın Bahreyn, Umman, Hindistan ve Çin'in kapısı olduğunu belirtmiştir. {cite:futuh-buldan-maarif-1407 p. 477}
+Al-Abla, Basra yakınlarında bir limandır. Utbah bin Gazvan tarafından zorla ele geçirilmiş ve Umar ibn al-Hattab'a yazdığı mektupta buranın Bahreyn, Umman, Hindistan ve Çin'in kapısı olduğunu belirtmiştir. {cite:futuh-buldan-maarif-1407 p. 477}
 
 ## Halid bin el-Velid'in günleri
 Halid bin el-Velid, on ikinci yılda Kufa niyetiyle Basra'ya geldiğinde, Abla halkına karşı savaşta Suweyd ibn Qutbah al-Dhuhli'ye yardım etti ve bölgesinde Suwayd'in yerine geçti, al-Baladhuri'ye göre. Suweyd, Basra'nın Kharibah bölgesindeki Arap olmayanlara baskın düzenlemiş ve Abla halkını onun için toplamıştır. Halid gündüz Basra'dan ayrılır ve gece geri döner. {cite:futuh-buldan-maarif-1407 p. 338}

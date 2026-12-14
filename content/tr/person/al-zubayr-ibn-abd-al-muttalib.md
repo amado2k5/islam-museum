@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Peygamber'in amcası El-Zübeyr bin Abdül-Müttəlib, [[person/abd-al-muttalib|Peygamber'in ailesinin {cite:mubarakpuri-raheeq p.52}]]) mühürlü nektar olarak gördüğü Abdul Muttalib bin Haşim'in oğullarından biriydi.
+Peygamber'in amcası El-Zübeyr bin Abdül-Müttəlib, [[person/abd-al-muttalib|Peygamber'in ailesinin]] {cite:mubarakpuri-raheeq p.52}) mühürlü nektar olarak gördüğü Abdul Muttalib bin Haşim'in oğullarından biriydi.
 
 ## Abdul Muttalib'in oğullarının sayımında
-Abdul-Muttalib'in mühürlü nektarı on oğul olarak kabul edilir: El-Harit, Zübeyr, Ebu Talib, Abdullah, Hamza, Ebu Lahab, El-Haydaq, El-Mukvem, Dirar ve Abbas. Onları on bir yapan diğer görüşlerden bahseder; bu görüşler Kutsam eklendiğinde on bir yaşında, Abdülkeba ve Hac {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9} eklendiğinde ise on üç olur {cite:rahma-lil-alamin 2/56-66}. Böylece o [[person/abdullah-ibn-abd-al-muttalib|, Peygamber'in babası Abdullah'ın {cite:mubarakpuri-raheeq p.52} kardeşidir]].
+Abdul-Muttalib'in mühürlü nektarı on oğul olarak kabul edilir: El-Harit, Zübeyr, Ebu Talib, Abdullah, Hamza, Ebu Lahab, El-Haydaq, El-Mukvem, Dirar ve Abbas. Onları on bir yapan diğer görüşlerden bahseder; bu görüşler Kutsam eklendiğinde on bir yaşında, Abdülkeba ve Hac {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9} eklendiğinde ise on üç olur {cite:rahma-lil-alamin 2/56-66}. Böylece o [[person/abdullah-ibn-abd-al-muttalib|, Peygamber'in babası Abdullah'ın]] {cite:mubarakpuri-raheeq p.52} kardeşidir.
 
 ## Kitabın geri kalanında
 Mühürlü nektar, gençlik bölümünde Hilf al-Fudul [[event/hilf-al-fudul|'dan bahsettiği al-Zubayr ibn Abd al-Muttalib'e kadar uzanır]] ve biyografisi o bölüme ulaştığında tamamlanır.

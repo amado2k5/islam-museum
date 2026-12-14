@@ -15,4 +15,4 @@ El-Taberi, Abdülmelik bin Mervan'ın 86 Hicri yılında Şavval ortasında öld
 Şam'da öldü ve oğlu El-Velid onun için dua etti. En ünlü anlatıma göre öldüğünde altmış yaşındaydı. Ramazan'da ölmekten korktuğunu söylerdi, bu yüzden Şavval'da öldü. {cite:salabi-umayyad-state-2020 p.128}
 
 ## Halife ibn Khayyat ile
-Halife ibn Khayyet, [[person/khalifa-ibn-khayyat|Abd al-Malik'in seksen altıncı yılda, Şam'da Şevval'ın ortasında, altmış üç yaşında öldüğünü rivayet eder. Al-Walid onun üzerine cenaze namazını yaptı. Yirmi üçüncü yılda Medine'de doğdu ve yirmi altı denir. {cite:tarikh-khalifa-umari-1985 p. 292}]]
+Halife ibn Khayyet, Abd al-Malik'in seksen altıncı yılda, Şam'da Şevval'ın ortasında, altmış üç yaşında öldüğünü rivayet eder. Al-Walid onun üzerine cenaze namazını yaptı. Yirmi üçüncü yılda Medine'de doğdu ve yirmi altı denir. {cite:tarikh-khalifa-umari-1985 p. 292}

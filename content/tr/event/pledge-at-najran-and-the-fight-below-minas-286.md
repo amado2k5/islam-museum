@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/pledge-at-najran-and-the-fight-below-minas-286.md}
 ---
 ## Özet
-[[group/banu-abd-al-madan-najran|Banu Abd al-Madan'dan]] bir grup ve [[group/banu-qatan-najran|Banu Katn'dan]] Al-Mujahir ibn Ziyad adında bir adam, [[person/al-mujahir-ibn-ziyad-al-qatani|Banu Bişr'den Ahmed ibn al-Azid ve Muhammed ibn al-Haytem'i de içeren bir grup getirmişti; metinde belirtildiği gibi, Ebu Muhammed'i Hamdan, Thaqif ve müttefiklerinde buluşmak üzere gönderdiler; böylece destek ve bağlılık için ittifak kuracaklardı {cite:sira-hadi-ila-al-haqq p.147}]].
+[[group/banu-abd-al-madan-najran|Banu Abd al-Madan'dan]] bir grup ve [[group/banu-qatan-najran|Banu Katn'dan]] Al-Mujahir ibn Ziyad adında bir adam, Banu Bişr'den Ahmed ibn al-Azid ve Muhammed ibn al-Haytem'i de içeren bir grup getirmişti; metinde belirtildiği gibi, Ebu Muhammed'i Hamdan, Thaqif ve müttefiklerinde buluşmak üzere gönderdiler; böylece destek ve bağlılık için ittifak kuracaklardı {cite:sira-hadi-ila-al-haqq p.147}.
 
 ## İttifak
 Peşinden gelenlerle birlikte onlara doğru sürdü ve onlar buluşup ittifak kurarak onu desteklediler ve yanında durdular. Madani ve Khashimiyyun evlerine çekildi {cite:sira-hadi-ila-al-haqq p.147}.

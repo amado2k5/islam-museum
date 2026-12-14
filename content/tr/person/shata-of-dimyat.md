@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/shata-of-dimyat.md}
 ---
 ## Özet
-Damietta'nın hükümdarı [[place/dimyat|Şata ibn el-Bamerk]], Levant'ın fetihlerinde [[work/futuh-al-sham-waqidi|el-Vaqidi'ye atfedilen figürler arasında yer alır. Kitap, onun İslam'a geçişini ve 20 Hicri yılında Tinis sahibinin savaşında ölmesini anlatır ve mezarının her yıl Şaban gecesi ziyaret edildiğini belirtir. Buradaki tüm anlatımlar yalnızca kitabın anlatımına dayanmakta olup, el-Vaqidi]]'ye atfedilmesi [[question/attribution-of-futuh-al-sham-waqidi|tartışmalıdır]]. {cite:futuh-al-sham-ilmiyya-1997-v2 p.80} {cite:futuh-al-sham-ilmiyya-1997-v2 p.87}
+Damietta'nın hükümdarı [[place/dimyat|Şata ibn el-Bamerk]], Levant'ın fetihlerinde el-Vaqidi'ye atfedilen figürler arasında yer alır. Kitap, onun İslam'a geçişini ve 20 Hicri yılında Tinis sahibinin savaşında ölmesini anlatır ve mezarının her yıl Şaban gecesi ziyaret edildiğini belirtir. Buradaki tüm anlatımlar yalnızca kitabın anlatımına dayanmakta olup, el-Vaqidi'ye atfedilmesi [[question/attribution-of-futuh-al-sham-waqidi|tartışmalıdır]]. {cite:futuh-al-sham-ilmiyya-1997-v2 p.80} {cite:futuh-al-sham-ilmiyya-1997-v2 p.87}
 
 ## Kitap romanındaki kökeni
 Kitap, onu Al-Bamerk'in en bilge oğlu, Al-Muqawqis'in amcası olarak tanımlar. Gençliğinden beri alimleri takip eder, onlarla oturur ve bilgi aramıştır. Babası inşa edemediği benzersiz bir manastır inşa etmeye kararlıydı, ancak babası onu derin sevgisi nedeniyle seviyordu. Peygamber'in haberini duymayı ve aramayı severdi. {cite:futuh-al-sham-ilmiyya-1997-v2 p.80}

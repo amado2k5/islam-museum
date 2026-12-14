@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-"Bada'i'al-Sana'i' fi Tartib al-Shara'i", [[group/hanafi-madhhab|]] Ala al-Din Ebu Bekir bin Mesud el-Kasani [[person/ala-al-din-al-kasani|(ö. 587 Ah.) tarafından yazılmış Hanefi]] fıkhı üzerine bir kitaptır. {cite:badai-sanai-ilmiyya-v1 p.1} {cite:badai-sanai-ilmiyya-v1 p.76}
+"Bada'i'al-Sana'i' fi Tartib al-Shara'i", Ala al-Din Ebu Bekir bin Mesud el-Kasani [[person/ala-al-din-al-kasani|(ö. 587 Ah.) tarafından yazılmış Hanefi]] fıkhı üzerine bir kitaptır. {cite:badai-sanai-ilmiyya-v1 p.1} {cite:badai-sanai-ilmiyya-v1 p.76}
 
 ## Yazarın Tanıtımı ve İsmin Nedeni
 

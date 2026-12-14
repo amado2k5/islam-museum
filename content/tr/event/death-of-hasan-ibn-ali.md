@@ -14,7 +14,7 @@ El-Suyuti'nin raporunda, eşi [[person/jada-bint-al-ashath|Ca'da bint al-Ash'ath
 Kardeşi Hüseyinin, kendisine su vereni kendisine bildirmesini ısrarla istediği, ancak Hüseyin reddettiği ve 'Allah düşünürse en ağır cezadır; aksi takdirde masum kimseyi benim tarafımdan öldürmeyeceğim' dediği rivayet edilir. {cite:tarikh-khulafa-minhaj-1434 p. 318}
 
 ## Defin
-El-Hasan, kendisinin Allah'ın Elçisi ile birlikte gömülmesini tavsiye etti ve Aişe, evet ve onur ile, dedi. Mervan onları [[person/marwan-ibn-al-hakam|]] engelledi, Hüseyin ve yanındakiler silah taktı, ta ki Ebu Hureyre onları geri verene kadar. Annesinin yanına Al-Baqi'de defnedildi. {cite:tarikh-khulafa-minhaj-1434 p. 320}
+El-Hasan, kendisinin Allah'ın Elçisi ile birlikte gömülmesini tavsiye etti ve Aişe, evet ve onur ile, dedi. Mervan onları engelledi, Hüseyin ve yanındakiler silah taktı, ta ki Ebu Hureyre onları geri verene kadar. Annesinin yanına Al-Baqi'de defnedildi. {cite:tarikh-khulafa-minhaj-1434 p. 320}
 
 Al-Suyuti, Merwan'ın cenazesinde ağladığını söyler ve Al-Hüseyin ona: İçtiğini içerken onun için mi ağlıyorsun? O da bunu rüyadan yaptığını ve dağa işaret ettiğini söyledi. {cite:tarikh-khulafa-minhaj-1434 p. 317}
 

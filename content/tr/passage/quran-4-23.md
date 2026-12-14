@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Medine suresi olan En-Nisa suresinin [[passage/quran-4|]] 23. [[concept/jahili-marriage-forms|ayeti. {cite:tanzil-quran} Vahiyi]], İslam öncesi Araplar [[concept/social-condition-jahiliyya|arasındaki evlilik biçimi ve sosyal statüsüyle]] bağlantılıdır. {cite:mubarakpuri-raheeq}
+Medine suresi olan En-Nisa suresinin 23. [[concept/jahili-marriage-forms|ayeti.]] {cite:tanzil-quran} Vahiyi, İslam öncesi Araplar [[concept/social-condition-jahiliyya|arasındaki evlilik biçimi ve sosyal statüsüyle]] bağlantılıdır. {cite:mubarakpuri-raheeq}
 
 ## Konumu
 Konumu: Suredeki 176 ayetten 23. ayet. Metin Mushaf Tazil al-Mujaddad'dan korunmuş olup burada yeniden yazılmamıştır.

@@ -14,7 +14,7 @@ Ketika ia mengetahui tentang Muhammad dan Ibrahim, putra Abdullah ibn Hasan, ia 
 Ia membeli tanah kota dari para penguasa desa Paduria, Qartbal, Nahr Buq, dan Nahr Bain, dan keluarganya, para pemimpin, prajurit, serta pegawai membaginya. Ia mendirikan kompleks pasar di Karkh, dan membangun dua masjid serta jembatan baru di atas makam tersebut. {cite:futuh-buldan-maarif-1407 p.414}
 
 ## Rusafa
-Al-Mahdi membangun Al-Rusafa di sisi timur, yang disebut Tentara Mahdi. [[person/al-mahdi|Al-Mahdi menetap di sana pada tahun 151 AH ketika ia kembali dari Rayy. {cite:futuh-buldan-maarif-1407 p.414}]]
+Al-Mahdi membangun Al-Rusafa di sisi timur, yang disebut Tentara Mahdi. Al-Mahdi menetap di sana pada tahun 151 AH ketika ia kembali dari Rayy. {cite:futuh-buldan-maarif-1407 p.414}
 
 ## Narasi Al-Suuji
 Menurut Al-Suyuti, Al-Mansur mulai membangun Baghdad pada tahun 40 AH dan menyelesaikannya pada tahun 1949, yang bertentangan dengan pernyataan sebelumnya. {cite:tarikh-khulafa-minhaj-1434 p.424-425}
