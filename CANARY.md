@@ -16,6 +16,8 @@ open a new block on top with the new version and today's date.
 ## v3.6.0 — 2026-12-13
 
 ### Fixed
+- Search engines and other crawlers are now asked not to fetch the per-record copies of the graph explorer in Turkish and Indonesian, as they already were in the other five languages. A test keeps every language on the list.
+- Several documents now match the repository: the notes on the test copy of the site follow the 13 December crawler setting, the university decision record names its release workflows, and the cost analysis records the storage-write bill.
 - University preview builds again carry PREVIEW-NOT-FOR-RELEASE.txt, the warning file the pack checker requires, so Build Open Islamic Education passes its pack verification (run 49238016372 failed on the missing marker). Crawlers remain welcome; the marker only stops a preview being mistaken for a release.
 
 ### Added
@@ -101,10 +103,6 @@ open a new block on top with the new version and today's date.
 - Eighteen broken links on machine-translated harvest pages (empty or stretched across a sentence) were repaired by hand, with two mistranslations of the testimony of faith.
 
 ## v3.5.1 — 2026-12-13
-
-### Fixed
-- Search engines and other crawlers are now asked not to fetch the per-record copies of the graph explorer in Turkish and Indonesian, as they already were in the other five languages. A test keeps every language on the list.
-- Several documents now match the repository: the notes on the test copy of the site follow the 13 December crawler setting, the university decision record names its release workflows, and the cost analysis records the storage-write bill.
 
 ### Changed
 - A few more harvest pages gained Urdu and Turkish machine translations made with Microsoft Word, not yet read by a person.
