@@ -16,7 +16,7 @@ Katar İslami Bankası, merkezi Doha'da bulunan ve 1982 yılında kurulmuş bir 
 Katar Yatırım Otoritesi, bankanın en büyük tek hissedarıdır; geri kalan hissedar Katarlı bireyler, aileler ve kurumlar tarafından sahiplenilmiş olup, hisseleri Katar Borsası'nda işlem görmektedir. {cite:wikipedia-qatar-islamic-bank-en}
 
 ## Kategoriler
-Forbes Middle East'in [[award/forbes-middle-east-lists|2025 yılı için en değerli 30 banka listesinde on beşinci, en çok listelenen 100 şirket listesinde ise otuz ikinci sırada yer aldı. {cite:wikipedia-qatar-islamic-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Forbes Middle East'in 2025 yılı için en değerli 30 banka listesinde on beşinci, en çok listelenen 100 şirket listesinde ise otuz ikinci sırada yer aldı. {cite:wikipedia-qatar-islamic-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Kaynak hakkında not
 2014'ten beri İngilizce makale, bankanın editörlerinden biriyle yakın bağlantı, az sayıda yönlendirme ve tanıtım içeriğiyle etiketlenmiştir; sadece bir kaynaktan alınan bilgiler alınmıştır. {cite:wikipedia-qatar-islamic-bank-en}

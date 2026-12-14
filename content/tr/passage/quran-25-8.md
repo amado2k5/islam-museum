@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Furkan suresinin [[passage/quran-25|8. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Furkan suresinin [[passage/quran-25|8. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Sure'nin 77 ayetinden 8. ayeti. Metin Muşaf Tazl-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

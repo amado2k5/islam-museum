@@ -223,7 +223,7 @@ translators: []
 
 ### الحلقة 17
 - [[practice/kafalat-al-yatim|كفالة اليتيم]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:01:00}
-- [[person/ahmad-ibn-hanbal|أحمد بن حنبل، وعند ابن النديم أبو عبد الله أحمد بن حنبل وله كتاب العلل {cite:fihrist-ibn-al-nadim p. 320}]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:05:30}
+- أحمد بن حنبل، وعند ابن النديم أبو عبد الله أحمد بن حنبل وله كتاب العلل {cite:fihrist-ibn-al-nadim p. 320} {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:05:30}
 
 ### الحلقة 18
 - [[concept/al-tadkhin|التدخين]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep18 00:07:30}

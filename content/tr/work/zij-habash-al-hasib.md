@@ -21,7 +21,7 @@ Sanhindan okuluna göre erken Zij ve küçük Zij veya Şah için ise çalışma
 
 Sharett, girişten al-Ma'mun'un ölümünden sonra 'sınav görevlisi'nin gözlemlerini, ayrıca güneş, ay ve gezegenlerin gözlemlerini gözden geçiren bir program çıkarıyor. 869'dan sonra tamamlanma argümanında 849, 860 ve 868 tarihlerini ve 868/869 dönüm noktasını belirtiyor. Bu, okuduğumuz bir el yazmasının sonucu değil, yakın zamanda yapılan bir çalışma argümanıdır. Bu gözlemlerden tek bir tarih seçip her bölümün yazıldığı yıl {cite:habash-charette-bea observations and chronology} olarak kabul edilmez.
 
-Çalışma, güncellenmiş takvim tablosu yardımcı tablolarını, hesaplama prosedürlerini ve Ptolemaik çerçeve içinde parametreleri tanımlar. Gölge tablo kaydı [[invention/habash-shadow-tables|]], TDV tanımındaki bu genel bilimsel programa bağlıdır, ancak modern okul örneğini zikzak hücresi olarak yapmıyoruz veya onu içeren sayfanın adını {cite:habash-charette-bea auxiliary tables} {cite:tdv-habash-fazlioglu trigonometry} belirtmiyoruz.
+Çalışma, güncellenmiş takvim tablosu yardımcı tablolarını, hesaplama prosedürlerini ve Ptolemaik çerçeve içinde parametreleri tanımlar. Gölge tablo kaydı, TDV tanımındaki bu genel bilimsel programa bağlıdır, ancak modern okul örneğini zikzak hücresi olarak yapmıyoruz veya onu içeren sayfanın adını {cite:habash-charette-bea auxiliary tables} {cite:tdv-habash-fazlioglu trigonometry} belirtmiyoruz.
 
 ## Kanıtlar ve Kabul
 

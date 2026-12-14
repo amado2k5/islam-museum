@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/al-asbila-bi-makka-wa-al-madina.md}
 ---
 ## Özet
-"Mekke ve Medine'de İslami Mimarlıkta Yığınlar: Tarihsel ve Arkeolojik Bir Çalışma", [[person/muhammad-hamza-ismail-al-haddad|Kahire Üniversitesi Mimarlık ve İslami Arkeoloji Profesörü Muhammed Hamza İsmail Al-Haddad'ın bir kitabıdır. Bu, "Arap Yarımadası'nda İslami Mimari" serisinin dördüncü bölümüdür; ilk baskısı 2004 yılında Kahire'deki Zahraa Al-Sharq Kütüphanesi tarafından yayımlanmıştır. {cite:haddad-asbila-makka-madina-2004 title page} {cite:haddad-asbila-makka-madina-2004 imprint}]]
+"Mekke ve Medine'de İslami Mimarlıkta Yığınlar: Tarihsel ve Arkeolojik Bir Çalışma", Kahire Üniversitesi Mimarlık ve İslami Arkeoloji Profesörü Muhammed Hamza İsmail Al-Haddad'ın bir kitabıdır. Bu, "Arap Yarımadası'nda İslami Mimari" serisinin dördüncü bölümüdür; ilk baskısı 2004 yılında Kahire'deki Zahraa Al-Sharq Kütüphanesi tarafından yayımlanmıştır. {cite:haddad-asbila-makka-madina-2004 title page} {cite:haddad-asbila-makka-madina-2004 imprint}
 
 ## İnşaat
 - Giriş: 'Sabil' [[concept/sabil|kelimesinin anlamı]] ve türetilişi ile genel olarak hayır kurumları üzerine. {cite:haddad-asbila-makka-madina-2004 p.7} {cite:haddad-asbila-makka-madina-2004 p.10}

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/al-hadi-entry-into-sanaa-288.md}
 ---
 ## Özet
-El-Hadi [[person/al-hadi-yahya-al-rassi|, Ebu el-Atahiya'nın onu çağırıp ona bağlılık yemini]] [[place/sanaa|etmesinden sonra {cite:sira-hadi-ila-al-haqq p.17} {cite:sira-hadi-ila-al-haqq p.18} Cuma gecesi Muharrem'den yirmi bir gece]] önce Sana'a'ya [[person/abu-al-atahiya-ibn-bishr|girdi () ()]].
+El-Hadi [[person/al-hadi-yahya-al-rassi|, Ebu el-Atahiya'nın onu çağırıp ona bağlılık yemini]] [[place/sanaa|etmesinden sonra]] {cite:sira-hadi-ila-al-haqq p.17} {cite:sira-hadi-ila-al-haqq p.18} Cuma gecesi Muharrem'den yirmi bir gece önce Sana'a'ya [[person/abu-al-atahiya-ibn-bishr|girdi () ()]].
 
 ## İçeri girdikten sonra ne yaptı
 Kitabı ve Sünneti talep etti, vaaz kürsülerinde namazı yönetmesi için vaaz etti, adının bu üslup ve üslolla yazılmasını emretti, vergi yetkililerini atadı, ondalık, zekat ve cizye topladı, [[person/muhammad-ibn-ahmad-ibn-zurayq-al-asam|Abbasilerin özgür adamı Muhammed ibn Ahmed ibn Zurayq al-A']]'ı atadı ve onun öğretisine göre hüküm sürdü {cite:sira-hadi-ila-al-haqq p.18}.

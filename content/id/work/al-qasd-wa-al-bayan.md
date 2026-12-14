@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Ringkasan
 
-"Al-Qasd wa al-Bayan" adalah ringkasan praktis dari "Diwan al-Falahah" karya Ibn Bassal [[person/ibn-bassal|, dalam enam belas bab. Di sini kita membaca teks Arab yang direvisi yang diterbitkan tentang proyek teks pertanian, diterbitkan di Tetouan 1955, bukan salinan manuskrip atau segala sesuatu dalam diwan besar {cite:ibn-bassal-qasd-filaha contents} {cite:ibn-bassal-filaha-profile biography-and-editions}]].
+"Al-Qasd wa al-Bayan" adalah ringkasan praktis dari "Diwan al-Falahah" karya Ibn Bassal, dalam enam belas bab. Di sini kita membaca teks Arab yang direvisi yang diterbitkan tentang proyek teks pertanian, diterbitkan di Tetouan 1955, bukan salinan manuskrip atau segala sesuatu dalam diwan besar {cite:ibn-bassal-qasd-filaha contents} {cite:ibn-bassal-filaha-profile biography-and-editions}.
 
 ## Struktur dan pengetahuan praktis
 

@@ -51,7 +51,7 @@ El libro viajó en copias. TDV recoge dos abreviados de él, citas de al-Idrisi 
 
 ## Lo que se construyó sobre ello
 - Uns al-muhaj wa rawd al-faraj, la versión más corta de al-Idrisi con añadidos, que habla de una octava parte al sur del ecuador {cite:tdv-idrisi-serif pp. 493–495}.
-- Dos abreviaciones del libro y las citas de Abu al-Fida de al-Idrisi en [[person/abu-al-fida|Taqwim al-Buldan {cite:tdv-idrisi-serif pp. 493–495} de]] Abu al-Fida.
+- Dos abreviaciones del libro y las citas de Abu al-Fida de al-Idrisi en [[person/abu-al-fida|Taqwim al-Buldan]] {cite:tdv-idrisi-serif pp. 493–495} de Abu al-Fida.
 - La impresión árabe de Roma de 1592 y su traducción latina, Geographia Nubiensis (París 1619) {cite:tdv-idrisi-serif pp. 493–495}.
 - La traducción francesa de Pierre-Amédée Jaubert (París 1836–1840), el texto completo en árabe (Leiden 1970–1984) y el redibujo de los mapas por Konrad Miller en Mappae Arabicae (Stuttgart 1926–1931) {cite:tdv-idrisi-serif pp. 493–495}.
 

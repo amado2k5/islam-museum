@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/digging-of-khalij-amir-al-muminin.md}
 ---
 ## Özet
-Mısır'dan Medine'ye yiyecek kervanı [[event/umar-food-transport-egypt|]] geldikten sonra, [[person/umar-ibn-al-khattab|Ömer]] Amr ibn al-As'a bir grup [[person/amr-ibn-al-as|Mısırlıyla gelmesini isterken, Nil Nehri'nin denize akan bir körfezini kazmaktan korktuğunu, çünkü sırtında yiyecek taşımanın uzak olduğunu ve istediği yere ulaşamadığını söyledi. {cite:futuh-misr-amir-1999 p. 219}]]
+Mısır'dan Medine'ye yiyecek kervanı geldikten sonra, [[person/umar-ibn-al-khattab|Ömer]] Amr ibn al-As'a bir grup Mısırlıyla gelmesini isterken, Nil Nehri'nin denize akan bir körfezini kazmaktan korktuğunu, çünkü sırtında yiyecek taşımanın uzak olduğunu ve istediği yere ulaşamadığını söyledi. {cite:futuh-misr-amir-1999 p. 219}
 
 ## Amr'ın arkadaşları itiraz ediyor
 Bu, Mısır halkından Amr ile birlikte olanlar için ağır bir duyguydu; Mısır'a zarar gelebileceğinden korktuklarını söylüyorlardı. Amr'e, Müminler Komutanı'ndan çok kendisini onurlandırmasını tavsiye ettiler ve bunun olmayacağını söylediler. Amr döndüğünde Ömer güldü ve söylediklerini anlattı, ardından kendisini andı, bu da Amr'i şaşırttı. {cite:futuh-misr-amir-1999 p. 219} {cite:futuh-misr-amir-1999 p. 220}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Ebu Talib halkı, Mekke'de [[group/banu-hashim|Banu Haşim]] ve [[group/banu-al-muttalib|Banu El-Muttalib]]'in, hem müminler hem de kâfirler olarak, [[person/muhammad|Peygamber]] ile birlikte Kureyş ([[group/quraysh|{cite:mubarakpuri-raheeq p.109} {cite:mubarakpuri-raheeq p.110}]]) tarafından uygulanan boykot kapsamında üç yıl hapsedildiği bir yerdir.
+Ebu Talib halkı, Mekke'de [[group/banu-hashim|Banu Haşim]] ve [[group/banu-al-muttalib|Banu El-Muttalib]]'in, hem müminler hem de kâfirler olarak, [[person/muhammad|Peygamber]] ile birlikte Kureyş ({cite:mubarakpuri-raheeq p.109} {cite:mubarakpuri-raheeq p.110}) tarafından uygulanan boykot kapsamında üç yıl hapsedildiği bir yerdir.
 
 ## Mühürlü nektarda
 Kitap, misyiden yedinci yıl sonra Muharrem hilal gecesinde halkın yanında yer aldıkları ve onları hapsettiklerinden bahseder. Ayrıca Ebu Lahab'ın Banu Haşim'den ayrılıp Qureyş'te kaldığı {cite:mubarakpuri-raheeq p.109} belirtilir. Kuşatma o kadar şiddetliydi ki, yaprak ve deri yediler, kadınlarının ve çocuklarının açlıktan ağlaması halkın arkasından duyuldu {cite:mubarakpuri-raheeq p.110}.

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Baladhuri, Banu Veli'ah ve Kinda [[person/al-ash-ath-ibn-qays|dinden dönme hikayesini anlatır; bu savaş, el-Eşat bin Kays]] liderliğinde, dinden dönme [[event/ridda-wars|savaşlarından biridir]]. Bu savaş, Ebu Bekir halifeliği sırasında [[place/al-nujayr|el-Nacir]] kalesinin kuşatmasıyla sona ermiştir. {cite:futuh-buldan-maarif-1407}
 
 ## Sebep
-Ziyad bin Labid el-Bayadi [[person/ziyad-ibn-labid-al-bayadi|]], Peygamber'in Hadramaut üzerindeki valisiydi ve Kinda da ona katıldı. Bir miktar Kinda aldı ve sadaka sembolü olarak etiketledi. Geri vermesini istediler, o da başka bir tane aldı ama reddetti. Kinda ona karşılık verdi, sadece sessizlik kaldı. {cite:futuh-buldan-maarif-1407}
+Ziyad bin Labid el-Bayadi, Peygamber'in Hadramaut üzerindeki valisiydi ve Kinda da ona katıldı. Bir miktar Kinda aldı ve sadaka sembolü olarak etiketledi. Geri vermesini istediler, o da başka bir tane aldı ama reddetti. Kinda ona karşılık verdi, sadece sessizlik kaldı. {cite:futuh-buldan-maarif-1407}
 
 ## Çatışma
 Ziyad Banu Amr bin Muaviye'nin ailesi, Ma'adi Karb al-Arba'a'nın oğulları da dahil olmak üzere bazılarını öldürdü. Sonra el-Eş'at'ı yendi. Ziyad [[person/abu-bakr|, Ebu Bekir'e takviye talebini]] yazdı ve el-Mühair bin Ebi Umeyye yardımını emretti. [[person/al-muhajir-ibn-abi-umayya|El-Eş'at'ın yoldaşları el-Muhacir]] ve Ziyad yenildi, bu yüzden el-Necir'e sığındılar. {cite:futuh-buldan-maarif-1407}

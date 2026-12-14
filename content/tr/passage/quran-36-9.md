@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Yasin suresinin [[passage/quran-36|9. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Yasin suresinin [[passage/quran-36|9. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Yeri: Sure'nin 83 ayetinden 9. ayeti. Metin, donmuş Tazil Mushaf'ın Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

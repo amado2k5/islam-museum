@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[place/medina|Müslümanlar 5 Hicri yılında, Zulüd-Çi'dah siperinden döndükten sonra ordunun Medine'den Banu Kurayza'ya yürüyüşü: Cebrail yürüyüşü emretti, ardından Peygamber Kurayza kuyularındaki Ana kuyusuna yerleşti ve ordu kalelerine indiler {cite:mubarakpuri-raheeq pp.314, 318}]].
+Müslümanlar 5 Hicri yılında, Zulüd-Çi'dah siperinden döndükten sonra ordunun Medine'den Banu Kurayza'ya yürüyüşü: Cebrail yürüyüşü emretti, ardından Peygamber Kurayza kuyularındaki Ana kuyusuna yerleşti ve ordu kalelerine indiler {cite:mubarakpuri-raheeq pp.314, 318}.
 
 ## Yol
 Peygamber Konfederasyonlardan döndüğü gün, Cebrail öğle vakti yanına geldi ve Banu Qurayza'ya {cite:mubarakpuri-raheeq p.314} yürümesini emretti. Peygamber, halka Banu Kurayze dışında kimsenin Asr namaz kılmaması gerektiğini çağırdı, İbn um Mektum'u Medine'ye atadı ve bayrağı [[person/ali-ibn-abi-talib|Ali bin Ebi Talib]] 'e {cite:mubarakpuri-raheeq p.314} verdi. Peygamber, Qurayze'de Bir Ana {cite:mubarakpuri-raheeq p.314} adlı bir kuyuda kaldı.

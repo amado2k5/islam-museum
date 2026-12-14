@@ -13,7 +13,7 @@ Alinma Bank, 28 Mart 2006 tarihli M/15 sayılı Kraliyet Kararnamesi ve 27 Mart 
 Bireyler ve şirketler için Şeriat'a uygun çeşitli bankacılık ve yatırım hizmetleri sunarak 2.658'den fazla çalışanı istihdam etmektedir. {cite:wikipedia-alinma-bank-en}
 
 ## Kategoriler
-Forbes Middle East'in [[award/forbes-middle-east-lists|2025 yılı için en değerli 30 banka listesinde onuncu, en büyük 100 halka açık şirket listesinde ise yirmi beşinci sırada yer aldı. {cite:wikipedia-alinma-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Forbes Middle East'in 2025 yılı için en değerli 30 banka listesinde onuncu, en büyük 100 halka açık şirket listesinde ise yirmi beşinci sırada yer aldı. {cite:wikipedia-alinma-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Kaynaklar
 - İngilizce Vikipedi, "Alinma Bank," inceleme 1364754639. {cite:wikipedia-alinma-bank-en}

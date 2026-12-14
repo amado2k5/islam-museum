@@ -33,4 +33,4 @@ Schipel menyarankan bahwa emas pada kubus mosaik kurang murni dibandingkan emas 
 - [[invention/tiraz|Gaya]]: pita yang tertulis pada pakaian, yang merupakan babak ketiga dalam pelajaran ini.
 
 ## Coba ini
-Bacalah log [[building/dome-of-the-rock|Dome of the Rock]], log [[concept/gold-leaf-glass-tesserae|blok mosaik kaca berlapis emas]], dan log model [[invention/tiraz|. Tulis satu kalimat untuk masing-masing tentang tujuan, satu kalimat tentang material yang disebutkan dalam log, dan satu kalimat tentang masyarakat yang menciptakannya]].
+Bacalah log [[building/dome-of-the-rock|Dome of the Rock]], log [[concept/gold-leaf-glass-tesserae|blok mosaik kaca berlapis emas]], dan log model. Tulis satu kalimat untuk masing-masing tentang tujuan, satu kalimat tentang material yang disebutkan dalam log, dan satu kalimat tentang masyarakat yang menciptakannya.

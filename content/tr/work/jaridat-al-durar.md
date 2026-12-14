@@ -15,7 +15,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 Zij, sadece gökyüzü hakkında tanımlayıcı bir metin değil, hesaplama ve tablolar için bir araçtır. Fadlioğlu, trigonometrik fonksiyonlar, gölge tablolar ve derecelerin ondalık ifadesi ile hesaplamaların günlükteki ve 'ondalık zigzah'ı kolaylaştıran hesaplamalar için kullanımından bahseder. Ayrıca sabit yıldız tablosunu ondalık tabloların tanımından hariç tutar; istisna tanımın bir parçasıdır, silinmesi gereken bir detay değildir {cite:taqi-fazlioglu-bea decimal-zij discussion}.
 
-Bu, [[invention/taqi-decimal-trigonometric-tables|kartın kitaba yaptığı özel katkıdır. Her ondalık kesrin burada başladığı ya da ondalık sayının astronomik modelin doğruluğunu belirlediği iddiası değildir. Yazma, ölçüm ve yaklaşım yöntemi ilgili ancak bağımsız konulardır]].
+Bu, kartın kitaba yaptığı özel katkıdır. Her ondalık kesrin burada başladığı ya da ondalık sayının astronomik modelin doğruluğunu belirlediği iddiası değildir. Yazma, ölçüm ve yaklaşım yöntemi ilgili ancak bağımsız konulardır.
 
 ## Yazar ve Bağlam
 

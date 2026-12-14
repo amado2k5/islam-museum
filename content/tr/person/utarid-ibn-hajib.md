@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Merkür bin Hacib el-Tamimi, [[group/banu-tamim|9 Hicri yılında {cite:mubarakpuri-raheeq ص425}]]) Uyaynah bin Hisn'in seferi [[event/sariyya-of-uyayna-to-banu-tamim|sonrası Medine'ye gelen on]] Banu Tamim heyetinin vaizi.
+Merkür bin Hacib el-Tamimi, [[group/banu-tamim|9 Hicri yılında]] {cite:mubarakpuri-raheeq ص425}) Uyaynah bin Hisn'in seferi [[event/sariyya-of-uyayna-to-banu-tamim|sonrası Medine'ye gelen on]] Banu Tamim heyetinin vaizi.
 
 ## Camide övünme
 Heyet övünme ve övünme isteklerini gösterdi, bu yüzden vaizleri Atard bin Hacibi'i konuşmaya getirdiler. Peygamber [[person/thabit-ibn-qays|Tebit bin Kays ibn Şamma]], İslam vaizini emretti ve o da onlara cevap verdi {cite:mubarakpuri-raheeq ص425}. İki vaiz ve şair konuşmasını bitirdiğinde, El-Aqra' ibn Habis şöyle dedi: Onun vaizi bizim vaiizimizden daha etkili konuşur, bu yüzden heyet hepsi İslam'ı benimsedi {cite:mubarakpuri-raheeq ص426}.

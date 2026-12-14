@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/najib-mahfuz-wa-nobel-1988.md}
 ---
 ## Özet
-1988'de, [[person/naguib-mahfouz|1911 doğumlu ve 2006'da vefat eden Mısırlı romancı Naguib Mahfouz, müzeye sunulan bir araştırma özetine göre, Arapça yazan ilk yazar olarak Edebiyat Nobel Ödülü'nü kazandı. Bu sayfa, özetin ödül hakkında, Mahfouz'un Arap romanı tarihindeki konumu ve {cite:nobelprize-literature-1988-summary} {cite:nobelprize-literature-1988-press-release} olarak adlandırdığı başlıca eserleri hakkında neler söylediğini sunmaktadır]].
+1988'de, 1911 doğumlu ve 2006'da vefat eden Mısırlı romancı Naguib Mahfouz, müzeye sunulan bir araştırma özetine göre, Arapça yazan ilk yazar olarak Edebiyat Nobel Ödülü'nü kazandı. Bu sayfa, özetin ödül hakkında, Mahfouz'un Arap romanı tarihindeki konumu ve {cite:nobelprize-literature-1988-summary} {cite:nobelprize-literature-1988-press-release} olarak adlandırdığı başlıca eserleri hakkında neler söylediğini sunmaktadır.
 
 ## Nobel Ödülü kazanan ilk Arap yazar
 Özet, Mahfouz'u ödülü alan ilk Arapça yazar olarak tanımlar ve burada ifade milliyetten çok dile atıfta bulunur; onu "Arapça yazan" bir yazar, yani Arapça yazar olarak tanımlar. Özete göre, ödül İsveç Akademisi'nden alınmakta ve Nobel Ödülü web sitesi özetinde, basın bülteninde ve yazar hakkında bir makalede metin yer almaktadır {cite:nobelprize-literature-1988-summary} {cite:nobelprize-literature-1988-press-release} {cite:nobelprize-mahfouz-1988-article}.

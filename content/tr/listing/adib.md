@@ -16,7 +16,7 @@ Banka, 20 Mayıs 1997'de Amiri Kararnamesi No. 9 ile halka açık anonim şirket
 2007'de Ulusal Kalkınma Bankası'nı satın aldıktan sonra Mısır'da faaliyete başladı, 2011'de Doha'da, 2012'de ise Bağdat'ta şubeler açtı. Sudan'da Aralık 2012'de Hartum'da ilk şubesini açarak faaliyete geçti ve 2018'de Suudi Arabistan'da ilk şubesini açtı. {cite:wikipedia-abu-dhabi-islamic-bank-en} Ağustos 2025'te Visa ile birlikte sınır ötesi anında transferler için "Remit!" hizmetini başlattı. {cite:wikipedia-abu-dhabi-islamic-bank-en}
 
 ## Kategoriler
-Forbes Middle East'in [[award/forbes-middle-east-lists|2025 yılı için en değerli 30 banka listesinde on ikinci, en büyük 100 halka açık şirket listesinde ise yirmi yedinci sırada yer aldı. {cite:wikipedia-abu-dhabi-islamic-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Forbes Middle East'in 2025 yılı için en değerli 30 banka listesinde on ikinci, en büyük 100 halka açık şirket listesinde ise yirmi yedinci sırada yer aldı. {cite:wikipedia-abu-dhabi-islamic-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Kaynaklar
 - İngilizce Vikipedi, "Abu Dabi İslami Bankası," inceleme 1378850816. {cite:wikipedia-abu-dhabi-islamic-bank-en}

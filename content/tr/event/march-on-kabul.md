@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/march-on-kabul.md}
 ---
 ## Özet
-Muaviye, İbn Amir'i Basra valisi olarak atadığında, İbn Amir de [[person/abd-al-rahman-ibn-samura|Abdülrahman ibn Samurah'ı Sijistan valisi olarak atadı. Bunun üzerine Abdülrahman ibn Samurah, çevre bölgelere bir sefer düzenleyerek]] [[place/kabul|Kabil'e]] kadar ulaştı. {cite:futuh-buldan-maarif-1407}
+Muaviye, İbn Amir'i Basra valisi olarak atadığında, İbn Amir de Abdülrahman ibn Samurah'ı Sijistan valisi olarak atadı. Bunun üzerine Abdülrahman ibn Samurah, çevre bölgelere bir sefer düzenleyerek [[place/kabul|Kabil'e]] kadar ulaştı. {cite:futuh-buldan-maarif-1407}
 
 ## erkekler
 [[person/abbas-ibn-al-husayn-al-hibati|Abbad ibn al-Husayn'ı polis şefi olarak]] atadı. Yanındaki soylular arasında [[person/abdallah-ibn-khazim-al-sulami|Abdullah ibn Khazim]], [[person/al-muhallab-ibn-abi-sufra|al-Muhallab ibn Abi Sufra]] ve diğerleri vardı. {cite:futuh-buldan-maarif-1407}

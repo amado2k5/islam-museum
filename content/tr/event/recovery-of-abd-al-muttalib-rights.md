@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yeğeni [[person/nawfal-ibn-abd-manaf|Abdul Muttalib]], Nawfal ibn Abd Manaf, [[person/abd-al-muttalib|Al-Muttalib'in ölümünden sonra topraklarını gasp etti. Abdul Muttalib, annesinin kardeşleri]] Banu Al-Najjar'dan yardım [[group/banu-al-najjar|istedi, bunun üzerine]] amcası Abu Sa'd ibn Adi [[person/abu-sad-ibn-adi|, hakları geri verilene kadar seksen süvariyle geldi. Bunu iki yemin izledi: Banu Abd Shams ile Nawfal, Banu Haşim'e karşı ve Huza'ah ile Banu Haşim {cite:mubarakpuri-raheeq p.50} {cite:mukhtasar-sirat-al-rasul-al-najdi p.41-42}]].
+Yeğeni [[person/nawfal-ibn-abd-manaf|Abdul Muttalib]], Nawfal ibn Abd Manaf, Al-Muttalib'in ölümünden sonra topraklarını gasp etti. Abdul Muttalib, annesinin kardeşleri Banu Al-Najjar'dan yardım [[group/banu-al-najjar|istedi, bunun üzerine]] amcası Abu Sa'd ibn Adi, hakları geri verilene kadar seksen süvariyle geldi. Bunu iki yemin izledi: Banu Abd Shams ile Nawfal, Banu Haşim'e karşı ve Huza'ah ile Banu Haşim {cite:mubarakpuri-raheeq p.50} {cite:mukhtasar-sirat-al-rasul-al-najdi p.41-42}.
 
 ## Zorlama
 El-Muttalib [[person/al-muttalib-ibn-abd-manaf|öldüğünde]], Nawfal Abdul Muttalib'in evine atladı ve onu zorla aldı. Abdul Muttalib, amcasına karşı Kureyşli adamlardan destek istedi, onlar da şöyle dediler: Seninle amcan arasına girmeyeceğiz {cite:mubarakpuri-raheeq p.50}.

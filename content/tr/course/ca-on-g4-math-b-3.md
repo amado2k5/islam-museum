@@ -13,7 +13,7 @@ Bu ders, algoritmalar ve matrisler dahil araçlar ve stratejiler kullanarak tam 
 Her problemi okuyun ve grupları dahil edip bölmeyeceğinize, eşit mi yoksa eşit mi dağıtacağınıza karar verin. Sonra adımlarınızı sırayla yazın ki başkaları takip edebilsin.
 
 ## derinleşmek
-Aritmetikte kaç iş vardır? [[person/ibn-khaldun|İbn Haldun]] dört sayar. Damma tekil olarak toplama, zayıflatma ile çarpma, tekillik ile farklılaşma çıkarma ve eşit parçalara bölme {cite:muqaddima-ibn-khaldun p. 494} olarak yapılır. Hindistan aritmetik kaydı [[invention/algorism|]], bu dört işlemin Hint rakamlarında kare hücre tekrarlayan adımlar haline geldiğini söyler {cite:muqaddima-ibn-khaldun p. 494}. Al-Khwarizmi adından "algoritma" kelimesi gelir; bu, problemleri çözmenin düzenli yöntemi anlamına gelir {cite:khwarizmi-jabr-cairo-1939 p. 25}.
+Aritmetikte kaç iş vardır? [[person/ibn-khaldun|İbn Haldun]] dört sayar. Damma tekil olarak toplama, zayıflatma ile çarpma, tekillik ile farklılaşma çıkarma ve eşit parçalara bölme {cite:muqaddima-ibn-khaldun p. 494} olarak yapılır. Hindistan aritmetik kaydı, bu dört işlemin Hint rakamlarında kare hücre tekrarlayan adımlar haline geldiğini söyler {cite:muqaddima-ibn-khaldun p. 494}. Al-Khwarizmi adından "algoritma" kelimesi gelir; bu, problemleri çözmenin düzenli yöntemi anlamına gelir {cite:khwarizmi-jabr-cairo-1939 p. 25}.
 
 ## Bunu düşünün
 İbn Haldun, çoğaltmayı zayıflatma yoluyla dama olarak, bölünmeyi ise eşit parçalara ayrılma olarak tanımlar. Hangi sürecin gerekli olduğuna karar verirken çoğaltmayı bir tür damma ve bölünme olarak görmek size neden yardımcı olabilir?

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yunus Suresi'nin 85 [[passage/quran-10|]]. ayeti, Mekke suresidir. {cite:tanzil-quran}
+Yunus Suresi'nin 85. ayeti, Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 109 ayetten 85. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

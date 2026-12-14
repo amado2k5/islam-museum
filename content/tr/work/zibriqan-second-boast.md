@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 İbn Hişam tarafından rivayet edilen dört ayet, İbn İshaq değil, [[person/al-zibriqan-ibn-badr|El-Zeburqan ibn Bedr]]'in Banu Tamim'in [[event/delegation-of-banu-tamim|heyetinde Peygamber'e geldiğinde]] anlattığı ayet. {cite:ibn-hisham-saqqa 4/211}
 
 ## Dizelerin içeriği
-Şair, ölüm mevsiminde kutlama yaptıklarında insanlara erdemlerini öğretmek için geldiklerini, her vatanda bir halk kolu olduklarını, Hicaz diyarında Darim gibi bir şey olmadığını [[group/banu-darim|, öğretmenler kibirli olduklarında savunduklarını ve kibirli ve kibirli kişilerin kafasına vurduklarında ve her baskında Necd ya da Arap olmayanların topraklarına dönüşmelerinde belirleyici bir rol oynadıklarını söyler. {cite:ibn-hisham-saqqa 4/211}]]
+Şair, ölüm mevsiminde kutlama yaptıklarında insanlara erdemlerini öğretmek için geldiklerini, her vatanda bir halk kolu olduklarını, Hicaz diyarında Darim gibi bir şey olmadığını, öğretmenler kibirli olduklarında savunduklarını ve kibirli ve kibirli kişilerin kafasına vurduklarında ve her baskında Necd ya da Arap olmayanların topraklarına dönüşmelerinde belirleyici bir rol oynadıklarını söyler. {cite:ibn-hisham-saqqa 4/211}
 
 Aralarında: "Ve Hicaz diyarında Darim gibi kimse yoktur." {cite:ibn-hisham-saqqa 4/211}
 

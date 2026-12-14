@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-İbrahim bin El-Ahdar El-Kayyim (d. 1364 Hicri / 1944), Medine'den Suudi bir kavitçi ve imamdır [[place/medina|]]. Mescid'[[building/masjid-al-haram|de ve]] ardından Peygamber Camii [[building/prophets-mosque|'nde eğitim aldı]]. Medine'deki İslam Üniversitesi [[listing/islamic-university-madinah|'nde Kur'an okumalarını]] okudu ve birçok öğrenci hem krallık içinde hem de dışında onun yanında eğitim aldı. {cite:wikipedia-ibrahim-al-akhdar-ar} {cite:wikidata-ibrahim-al-akhdar}
+İbrahim bin El-Ahdar El-Kayyim (d. 1364 Hicri / 1944), Medine'den Suudi bir kavitçi ve imamdır. Mescid'[[building/masjid-al-haram|de ve]] ardından Peygamber Camii [[building/prophets-mosque|'nde eğitim aldı]]. Medine'deki İslam Üniversitesi [[listing/islamic-university-madinah|'nde Kur'an okumalarını]] okudu ve birçok öğrenci hem krallık içinde hem de dışında onun yanında eğitim aldı. {cite:wikipedia-ibrahim-al-akhdar-ar} {cite:wikidata-ibrahim-al-akhdar}
 
 ## Köken ve Talep
 

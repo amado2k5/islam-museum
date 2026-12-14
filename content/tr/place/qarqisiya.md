@@ -6,9 +6,9 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/qarqisiya.md}
 ---
 ## Özet
-Kızısya, Fırat'taki Khabur kavşağında, adanın ilçelerinden [[place/jazira|]] biri. {cite:futuh-buldan-maarif-1407}
+Kızısya, Fırat'taki Khabur kavşağında, adanın ilçelerinden biri. {cite:futuh-buldan-maarif-1407}
 
-Al-Baladhuri, İyad' ın [[person/habib-ibn-maslama|Habib ibn Maslama]] el-Fihri tarafından kendisine gönderildiğini, Rakka Antlaşması'na benzer bir antlaşmayla burayı fethettiğini [[place/raqqa|]] anlatır. Sonra halkı antlaşmayı bozdu ve [[person/umayr-ibn-sad|Umayr bin Sa'd]], daha önce yaptığı gibi, Fırat kalelerine giderken onlarla barış yaptı. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri, İyad' ın [[person/habib-ibn-maslama|Habib ibn Maslama]] el-Fihri tarafından kendisine gönderildiğini, Rakka Antlaşması'na benzer bir antlaşmayla burayı fethettiğini anlatır. Sonra halkı antlaşmayı bozdu ve [[person/umayr-ibn-sad|Umayr bin Sa'd]], daha önce yaptığı gibi, Fırat kalelerine giderken onlarla barış yaptı. {cite:futuh-buldan-maarif-1407}
 
 Altındaki avluda antik bir anıt olmadığını, ancak el-Memun halifeliği sırasında inşa edildiğini belirtti. {cite:futuh-buldan-maarif-1407}
 

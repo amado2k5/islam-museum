@@ -28,9 +28,9 @@ Kur'an elçisi ve uluslararası yarışmalarında jüri üyesi olarak Avrupa ve 
 
 ## Ölüm
 
-Kendisi, 12 Ramazan 1441 Hicri (5 Mayıs 2020) Salı günü, bir hastalığın ardından vefat etti. Cenaze namazı, Agouza mahallesindeki evinin önünde kılındı ve 6 Mayıs'ta Kahire'nin güneyindeki Basateen'deki aile mezarlığına defnedildi [[place/cairo|]]. COVID-19 kısıtlamaları nedeniyle cenaze törenine sadece aile üyeleri ve okuyucuların temsilcileri katılabildi. {cite:wikipedia-mohamed-mahmoud-al-tablawi-ar} {cite:wikipedia-mohamed-mahmoud-al-tablawi-en}
+Kendisi, 12 Ramazan 1441 Hicri (5 Mayıs 2020) Salı günü, bir hastalığın ardından vefat etti. Cenaze namazı, Agouza mahallesindeki evinin önünde kılındı ve 6 Mayıs'ta Kahire'nin güneyindeki Basateen'deki aile mezarlığına defnedildi. COVID-19 kısıtlamaları nedeniyle cenaze törenine sadece aile üyeleri ve okuyucuların temsilcileri katılabildi. {cite:wikipedia-mohamed-mahmoud-al-tablawi-ar} {cite:wikipedia-mohamed-mahmoud-al-tablawi-en}
 
-[[person/ahmed-el-tayeb|Ahmed el-Tayeb, onu modern tarihte Kur'an tilaveti alanında önde gelen isimlerden biri olarak]] nitelendirirken, Diyanet İşleri Bakanı Muhammed Mokhtar Gomaa da vefatından duyduğu üzüntüyü dile getirerek, katkılarını ve sendikanın liderliğini anımsadı. {cite:wikipedia-mohamed-mahmoud-al-tablawi-en}
+Ahmed el-Tayeb, onu modern tarihte Kur'an tilaveti alanında önde gelen isimlerden biri olarak nitelendirirken, Diyanet İşleri Bakanı Muhammed Mokhtar Gomaa da vefatından duyduğu üzüntüyü dile getirerek, katkılarını ve sendikanın liderliğini anımsadı. {cite:wikipedia-mohamed-mahmoud-al-tablawi-en}
 
 ## Dijital Varlık
 

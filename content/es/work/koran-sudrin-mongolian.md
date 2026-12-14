@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 # Koran Sudrïn (la traducción mongola del Corán)
 
 ## Resumen
-*Koran Sudrïn* es una traducción al mongol de los significados del Corán [[work/quran|]] publicada por la Presidencia turca de Asuntos Religiosos en 2020, probablemente la primera traducción al mongol publicada fuera de Mongolia por una institución musulmana reconocida. {cite:gloqur-koran-sudrin-mongolian}
+*Koran Sudrïn* es una traducción al mongol de los significados del Corán publicada por la Presidencia turca de Asuntos Religiosos en 2020, probablemente la primera traducción al mongol publicada fuera de Mongolia por una institución musulmana reconocida. {cite:gloqur-koran-sudrin-mongolian}
 
 ## Contexto
 Los musulmanes representan alrededor del cinco por ciento de la población de Mongolia, la mayoría de origen kazajo y residentes en la provincia de Bayan-Ölgii, y la idea de la traducción surgió de esta minoría. {cite:gloqur-koran-sudrin-mongolian} Una traducción anterior, realizada por el político y escritor Tserenpiliyn Gombosüren, apareció en 2008, pero se basó principalmente en fuentes secundarias y tuvo una tirada limitada. {cite:gloqur-koran-sudrin-mongolian}

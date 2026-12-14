@@ -19,6 +19,6 @@ Bu halde kaldı, ta ki el-Velid bin Abdülmelik ölene ve Süleyman ayağa kalka
 ## Sonrasında
 İbn el-Ahtham'ın mektubu Kuteybe'ye ulaştığında, kuzenlerine ve oğullarına saldırdı, dokuz kişiyi, Beşir'i öldürdü. Beşir ona dedi ki: Bahanemi seninle söyle. Kuteybe dedi ki: Bir adam geldin, bir diğeri gecikti, ey Allah'ın düşmanı, ve hepsini öldürdün. {cite:futuh-buldan-maarif-1407}
 
-Waki' ibn Abi Sud [[person/waki-ibn-abi-sud|]], Horasan'da Banu Tamim üzerindeydi, bu yüzden Qutaybah onu görevden aldı. Onlar öldürüldüğünde, dedi ki: Ben onu öldürmezsem Allah beni öldürsün. Öğle ve öğle namazını etmedi ve dedi ki: Hepimiz çocukları öldürüp onlara kızmamışken nasıl Rabbime dua edebilirim? {cite:futuh-buldan-maarif-1407}
+Waki' ibn Abi Sud, Horasan'da Banu Tamim üzerindeydi, bu yüzden Qutaybah onu görevden aldı. Onlar öldürüldüğünde, dedi ki: Ben onu öldürmezsem Allah beni öldürsün. Öğle ve öğle namazını etmedi ve dedi ki: Hepimiz çocukları öldürüp onlara kızmamışken nasıl Rabbime dua edebilirim? {cite:futuh-buldan-maarif-1407}
 
 Ek bir kaynak gerektirir: Veride olay tarihi yok.

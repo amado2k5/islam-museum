@@ -12,13 +12,13 @@ Ahmed ibn Ebi el-Havari, Ebu el-Hasan, adı Ebu el-Havari Maymun olan ve [[place
 Abdullah adında bir oğlu vardı; o zahiydi, ve Muhammed adında bir kardeşi vardı; kendisi takvadarlık ve münzeviyetle ona benziyordu. Babası Ebu el-Havari de dindar bir adamdı, bu yüzden evleri dindarlık ve münzeviyetin evi idi. {cite:sifat-al-safwa-tartusi-2012 p.824} Eşi [[person/rabia-bint-ismail|Rabiah bint İsmail]], Levant'ın ibadet edenlerinden biriydi. {cite:sifat-al-safwa-tartusi-2012 p.858} {cite:sifat-al-safwa-tartusi-2012 p.859}
 
 ## Bilginlerin ona övgüsünü
-El-Cuney [[person/al-junayd-ibn-muhammad|]] şöyle derdi: Ahmed ibn Ebi el-Havari Levant'ın fesleğenidir; [[person/yahya-ibn-main|ve Yahya ibn Ma'in]] şöyle derdi: Bence Levant halkı Allah tarafından yağmurla sulanır; Mahmud ibn Halid ise şöyle derdi: Yeryüzünde kalan şey ona benzerdir. {cite:sifat-al-safwa-tartusi-2012 p.824}
+El-Cuney şöyle derdi: Ahmed ibn Ebi el-Havari Levant'ın fesleğenidir; [[person/yahya-ibn-main|ve Yahya ibn Ma'in]] şöyle derdi: Bence Levant halkı Allah tarafından yağmurla sulanır; Mahmud ibn Halid ise şöyle derdi: Yeryüzünde kalan şey ona benzerdir. {cite:sifat-al-safwa-tartusi-2012 p.824}
 
 ## Sözlerinden
 O'ndan rivayet edilir ki, iyi bir şeyle tanınmak ya da onun tarafından anılmak isteyen kişi, O'na ibadet eden ortakları vardır ve sevgiyle ibadet eden, Sevgilisinden başka kimsenin hizmet etmesini istemez; Kur'an'ı ayet ayet okurken aklı şaşırır. Kur'an'ı ezberleyenler, Merhametli'nin sözlerini okururken uykunun onları nasıl rahatlattığına şaşırır. Eğer okunanı anlayıp keyif alırlarsa, uyku onlara verilenin sevincini bırakır; ve onun sözü: Kalbin statüsü ne kadar yüksekse, ceza o kadar çabuk olur. {cite:sifat-al-safwa-tartusi-2012 p.824}
 
 ## Romanı ve Ölümü
-Hafs ibn Ghayath [[person/hafs-ibn-ghiyath|, Abu Muawiyah]], Waki' [[person/waki-ibn-al-jarrah|ve onların muadillerinden ilan etti ve 230 Hicri yılında öldü. {cite:sifat-al-safwa-tartusi-2012 p.824}]]
+Hafs ibn Ghayath [[person/hafs-ibn-ghiyath|, Abu Muawiyah]], Waki' ve onların muadillerinden ilan etti ve 230 Hicri yılında öldü. {cite:sifat-al-safwa-tartusi-2012 p.824}
 
 ## Genç ziyaretçiler için
 Ahmed ibn Ebi el-Havari, Şam'dan adil bir adamdı; keşiş Ebu Süleyman'dan öğrendi ve uykuyu unutana kadar Kur'an ayetlerini düşünürdü.

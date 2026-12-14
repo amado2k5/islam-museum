@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-hadith-al-mutawatir.md}
 ---
 ## Resumen
-El mutawatir es la primera clase en [[person/ibn-hajar-al-asqalani|la división de informes de Ibn Hajar por el número de sus cadenas en]] Nuzhat al-Nazar [[work/nuzhat-al-nazar|: un informe con muchas cadenas, no limitado a un número fijo. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 37} Ibn Hajar utiliza la palabra *khabar* (informe) en lugar de *hadiz* para ser más inclusivo, señalando que para los estudiosos de la disciplina *khabar* es sinónimo de *hadiz*, aunque algunos dicen que un *hadiz* es lo que viene del Profeta y un *khabar* lo que viene de otros. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 36-37}]]
+El mutawatir es la primera clase en la división de informes de Ibn Hajar por el número de sus cadenas en Nuzhat al-Nazar: un informe con muchas cadenas, no limitado a un número fijo. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 37} Ibn Hajar utiliza la palabra *khabar* (informe) en lugar de *hadiz* para ser más inclusivo, señalando que para los estudiosos de la disciplina *khabar* es sinónimo de *hadiz*, aunque algunos dicen que un *hadiz* es lo que viene del Profeta y un *khabar* lo que viene de otros. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 36-37}
 
 ## Sus condiciones
 Ibn Hajar recoge cuatro condiciones: {cite:nuzhat-al-nazar-itr-bushra-2011 p. 39}

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/maqam-ibrahim-ayat-tafsir.md}
 ---
 ## Özet
-[[object/maqam-ibrahim|İbrahim'in İstasyonu]], Kur'an 3:97'de [[passage/quran-3-97|Kutsal Ev'deki "açık işaretler" arasında geçer ve Kabe yakınındaki kayanın üzerinde iki ayak izi içerir. Bu madde, taşın kendisinde değil, Tafsir'in okunduğu ayetin anlamındadır]]. Muhammed Reşid Ridha [[person/rashid-rida|, İstasyonun]] İbrahim'in [[person/ibrahim|ibadet ettiği yer olduğuna ve ayak izinin Araplar tarafından aktarım yoluyla bilindiğine inanır. {cite:tafsir-manar-v04 p.8} {cite:tafsir-manar-v04 p.11}]]
+[[object/maqam-ibrahim|İbrahim'in İstasyonu]], Kur'an 3:97'de [[passage/quran-3-97|Kutsal Ev'deki "açık işaretler" arasında geçer ve Kabe yakınındaki kayanın üzerinde iki ayak izi içerir. Bu madde, taşın kendisinde değil, Tafsir'in okunduğu ayetin anlamındadır]]. Muhammed Reşid Ridha [[person/rashid-rida|, İstasyonun]] İbrahim'in ibadet ettiği yer olduğuna ve ayak izinin Araplar tarafından aktarım yoluyla bilindiğine inanır. {cite:tafsir-manar-v04 p.8} {cite:tafsir-manar-v04 p.11}
 
 ## Dizeleri saymak
 Ridha, Al-Razi'den alıntı yapar: Makam'ın birçok ayet içerdiğini: sağlam kayadaki ayak izleri, ayağın ayak bileklerine kadar içine dalması, kayanın bir kısmının geri kalan olmadan yumuşaması ve yüzyıllar boyunca korunması. Ridha, bunun "Makam"ı bir dizi ayet haline getirme çabası olduğuna inanır ve "İbrahim'in Makamı"nın "açık ayetlerin" bir yorumu olduğuna inanır. {cite:tafsir-manar-v04 p.11} {cite:tafsir-manar-v04 p.12}

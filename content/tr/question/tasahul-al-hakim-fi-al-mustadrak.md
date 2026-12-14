@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Sorun
-El-Hakim, [[person/al-hakim-al-nisaburi|"El-Mustadrak ala el-Sahihayn"]] adlı kitabını [[work/al-mustadrak-ala-al-sahihayn|, iki Şeyh veya onlardan birinin desteklediği güvenilir rivayetçiler tarafından anlatılan hadisler derlemesi olarak tanımlamış ve hükmünü her hadisin ardından: şartlarına göre, birinin koşullarına göre ya da sağlam bir rivayet zincirine göre koymuştur. {cite:mustadrak-haramayn-1997-v1 p. 40}]]
+El-Hakim, [[person/al-hakim-al-nisaburi|"El-Mustadrak ala el-Sahihayn"]] adlı kitabını, iki Şeyh veya onlardan birinin desteklediği güvenilir rivayetçiler tarafından anlatılan hadisler derlemesi olarak tanımlamış ve hükmünü her hadisin ardından: şartlarına göre, birinin koşullarına göre ya da sağlam bir rivayet zincirine göre koymuştur. {cite:mustadrak-haramayn-1997-v1 p. 40}
 
 Kendisinden sonra hadis eleştirmenleri, bu hükümlerde hoşgörülü olduğunu kabul etti; öyle ki Muqbil al-Wadi'i, alimlerin sadece Mustadrak'taki hoşgörüsü nedeniyle ona itiraz ettiğini söyledi. {cite:mustadrak-haramayn-1997-v1 p. 8} Soru şu şekildedir: Eğer yalnızca el-Hakim bir hadisi doğruluyorsa, onunla ne yapılmalı?
 

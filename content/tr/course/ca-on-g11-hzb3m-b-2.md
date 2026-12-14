@@ -30,4 +30,4 @@ Al-Jahiz, Aristoteles'in sözlerini ceza meselesinde tartıyor, oysa Platon'un A
 - [[work/kitab-al-hayawan|Hayvanlar Kitabı]]: Bu alıntıların geçtiği El-Cağız kitabı.
 
 ## Bunu dene
-Aristoteles'in [[person/aristutalis|kayıtlarını ve İbn el-Nadim'in isimlerini verdiği yorumcu sayısını okuyun. Sonra]] Platon'un kaydını [[person/aflatun|okuyun ve İslam Ansiklopedisi'nin onun diyaloglarının Arapça çevirileri hakkında ne dediğini kaydedin]].
+Aristoteles'in kayıtlarını ve İbn el-Nadim'in isimlerini verdiği yorumcu sayısını okuyun. Sonra Platon'un kaydını okuyun ve İslam Ansiklopedisi'nin onun diyaloglarının Arapça çevirileri hakkında ne dediğini kaydedin.

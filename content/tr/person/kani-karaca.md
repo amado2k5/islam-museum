@@ -20,7 +20,7 @@ Kur'an ve müziği altıncı veya yedinci sınıfta öğrendi, köy imamı olan 
 
 ## İstanbul'da
 
-1950'de İstanbul'a [[place/istanbul|]] geldi, bir süre Saad al-Din Kaynak'ta üslup ve yöntem öğrendi, ardından tarzından büyük ölçüde etkilenen Yaralti Camii imamı ve vaizi Hafız Ali Üsküdarli'nin öğrencisi olarak dini müzik eğitimine devam etti. Öğretmenleri arasında ayrıca Halil Nuri Boyraz ve Saadeddin Heber de vardı. {cite:wikipedia-kani-karaca-tr}
+1950'de İstanbul'a geldi, bir süre Saad al-Din Kaynak'ta üslup ve yöntem öğrendi, ardından tarzından büyük ölçüde etkilenen Yaralti Camii imamı ve vaizi Hafız Ali Üsküdarli'nin öğrencisi olarak dini müzik eğitimine devam etti. Öğretmenleri arasında ayrıca Halil Nuri Boyraz ve Saadeddin Heber de vardı. {cite:wikipedia-kani-karaca-tr}
 
 1950'lerin sonlarından 2004'teki ölümüne kadar radyo programlarında, konserlerde, öğretim etkinliklerinde ve Mevlid'i okuyarak birçok Türk müziği tarzında eserler sundu ve Mevlana [[person/jalal-al-din-rumi|Celaluddin Rumi'nin yıldönümü kutlamalarında vazgeçilmez bir yer]] üstlendi. {cite:wikipedia-kani-karaca-tr}
 

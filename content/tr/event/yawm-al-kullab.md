@@ -12,7 +12,7 @@ Köpeklerin İlk Günü, El-Haris el-Kindi'nin oğullarının ölümünden sonra
 Al-Harith bin Amr öldüğünde, oğullarının işleri Ma'ad'ın kabileleri arasında bölündü. Her biri yanındakileri topladı ve birbirlerine karşı ilerledi. {cite:kamil-ibn-al-athir p. 410-411}
 
 ## Toplantı
-[[person/shurahbil-ibn-al-harith|Şerhabil, yanında olanlarla]], aralarında Bakr bin Vail [[group/bakr-ibn-wail|ve müttefiklerinin de]] bulunduğu kişilerle kamp kurdu [[person/salama-ibn-al-harith-al-taghlibi|. Salama]], Taglib [[group/banu-taghlib|ve zanaatkârlarla birlikte, kasap ibn Halid liderliğinde geldi. Şiddetle savaştılar ve her biri yüz devenin yoldaşının başıyla yanına gelmesini istedi. {cite:kamil-ibn-al-athir p. 410-411}]]
+[[person/shurahbil-ibn-al-harith|Şerhabil, yanında olanlarla]], aralarında Bakr bin Vail [[group/bakr-ibn-wail|ve müttefiklerinin de]] bulunduğu kişilerle kamp kurdu [[person/salama-ibn-al-harith-al-taghlibi|. Salama]], Taglib ve zanaatkârlarla birlikte, kasap ibn Halid liderliğinde geldi. Şiddetle savaştılar ve her biri yüz devenin yoldaşının başıyla yanına gelmesini istedi. {cite:kamil-ibn-al-athir p. 410-411}
 
 ## Son
 Zafer günün geç saatlerinde Taghlib ve Salama için geldi. Dhu al-Sunaynah, Sharhabil'in peşinden gitti; Şerhabil onu dizine vurdu, bacağını vurdu ve öldü. Kardeşi Ebu Hanaş ona saldırdı, bıçakladı, atından attı, başını aldı ve Salama'ya gönderdi. İbn al-Athir, Salamah için pişmanlık ve panik yaşandığını belirtir. {cite:kamil-ibn-al-athir p. 410-411}

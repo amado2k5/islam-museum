@@ -12,7 +12,7 @@ Al-Baladhuri, Yaqut Adası kralı tarafından [[person/al-hajjaj-ibn-yusuf|el-Ha
 - El-Haccac bunu duyunca, dedi ki: Ey Labbayk.
 - Daher' [[person/dahir|e]] kadınların tahliyesini istedi, ancak onları kontrol edemeyen hırsızlar tarafından alındıklarını söyledi.
 - El-Haccac, [[person/ubaydallah-ibn-nabhan|Ubeyd Allah ibn Nabhan]] al-Daybal'a saldırdı ve öldürüldü.
-- Sonra Umman'da bulunan Badiyl bin Tahfa [[person/budayl-ibn-tahfa|el-Bajali'ye Daybal'a yürümesi için yazdı. Atı uzaklaştırıldı ve düşman onu kuşatıp öldürdü. Bazıları şöyle dedi: Zat al-Badhah tarafından öldürüldü. {cite:futuh-buldan-maarif-1407}]]
+- Sonra Umman'da bulunan Badiyl bin Tahfa el-Bajali'ye Daybal'a yürümesi için yazdı. Atı uzaklaştırıldı ve düşman onu kuşatıp öldürdü. Bazıları şöyle dedi: Zat al-Badhah tarafından öldürüldü. {cite:futuh-buldan-maarif-1407}
 
 Kaynağın bildirdiğine göre, ada kadınlarının güzel yüzleri nedeniyle Yakut Adası olarak adlandırılmıştır. {cite:futuh-buldan-maarif-1407}
 

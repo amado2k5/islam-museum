@@ -14,7 +14,7 @@ Ebu Fahr Mahmud bin Muhammed Şakir (1327–1418 Hicri / 1909–1997 M.S.), Arap
 
 ## Köken ve Talep
 
-İskenderiye'de, [[place/alexandria|Tahta'daki Abi Alia ailesinden bir ailede doğdu ve babası onu El-Ezher Camii milletvekili olarak atadığında ilk yılında Kahire'ye taşındı. Babası onu El-Ezher'deki Hanbali Riwaq'a kaydettirdi, ardından yurttaşlık eğitimine kendini adadı, küçük yaşta El-Mutanabbi'nin Divanı'nı ezberledi, Khediviya Ortaokulu'nda fen bilimleri bölümüne girdi ve ardından 1926'da Edebiyat Fakültesi Arapça bölümüne katıldı. {cite:wikipedia-mahmud-muhammad-shakir-ar}]]
+İskenderiye'de, Tahta'daki Abi Alia ailesinden bir ailede doğdu ve babası onu El-Ezher Camii milletvekili olarak atadığında ilk yılında Kahire'ye taşındı. Babası onu El-Ezher'deki Hanbali Riwaq'a kaydettirdi, ardından yurttaşlık eğitimine kendini adadı, küçük yaşta El-Mutanabbi'nin Divanı'nı ezberledi, Khediviya Ortaokulu'nda fen bilimleri bölümüne girdi ve ardından 1926'da Edebiyat Fakültesi Arapça bölümüne katıldı. {cite:wikipedia-mahmud-muhammad-shakir-ar}
 
 Makalede, Taha Hüseyin'in İslam öncesi şiir üzerine verdiği derslerde oryantalist Margolith'in makalesinin tekrarını gördüğünü anlatır; bu nedenle ikinci yılında üniversiteden emekli olup 1928'de Cidde'ye giderek Kral Abdülaziz'in isteği üzerine Cidde Suudi İlkokulu'nu kurup yönetti, ardından 1929'da Kahire'ye döndü. {cite:wikipedia-mahmud-muhammad-shakir-ar}
 

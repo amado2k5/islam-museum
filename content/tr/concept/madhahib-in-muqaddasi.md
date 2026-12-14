@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/madhahib-in-muqaddasi.md}
 ---
 ## Özet
-"Mezhepler ve Ahit'in Anılması" bölümünde, [[work/ahsan-al-taqasim|en iyi sınıflandırmalardan]] biri olan El-Makdisi [[person/al-muqaddasi|]], kendi zamanında, dördüncü yüzyıl Hicri'nde "İslam'da bugün kullanılan, özel, genel vaizleri ve kolektifleri olan" düşünce okullarını sınıflandırır; yirmi sekiz okul yedi gruba ayrılmış, her biri dört okuldan oluşmaktadır. Sınıflandırma, isimler ve hükümler tamamen ona aittir; müze bunları alıntı yaparken rapor etmiştir. {cite:muqaddasi-ahsan-taqasim-bga-1877 p.47}
+"Mezhepler ve Ahit'in Anılması" bölümünde, [[work/ahsan-al-taqasim|en iyi sınıflandırmalardan]] biri olan El-Makdisi, kendi zamanında, dördüncü yüzyıl Hicri'nde "İslam'da bugün kullanılan, özel, genel vaizleri ve kolektifleri olan" düşünce okullarını sınıflandırır; yirmi sekiz okul yedi gruba ayrılmış, her biri dört okuldan oluşmaktadır. Sınıflandırma, isimler ve hükümler tamamen ona aittir; müze bunları alıntı yaparken rapor etmiştir. {cite:muqaddasi-ahsan-taqasim-bga-1877 p.47}
 
 ## Sınıflandırma
 - **Fıkıhta bakıldığında**: Hanefiyye, Maliki, Şafii ve Davudiye.

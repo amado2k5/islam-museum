@@ -12,7 +12,7 @@ Sadaqah bin Mansur bin Dubays bin Ali bin Mazid al-Asadi, [[group/banu-mazyad|Ba
 Mazayid hanedanının [[polity/mazyadid-dynasty|hükümdarlarından biriydi]]. Sultan Muhammed bin Malik Şah'ın kardeşi Barkiyarq üzerinde en büyük destekçilerinden biriydi, bu yüzden ona Arabulucu ve Basra'yı yönetme izni verdi. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Onun Cinayeti
-Sultan Muhammed, [[person/muhammad-tapar|Sarkhab bin Kaykhosrow'u kiraladıktan sonra taht için ona karşı çıktı. 501 Hicri Hicri'nde Recep'in sonunda buluştuklarında, ibadet ve aldatmacadan yoktu. Türklere saldırdı, 'Ben Arapların Kralıyım, ben Yardımseverim.' diye bağırdı. Bir ok isabeti aldı, Türk hizmetkâr Barghash tarafından öldürüldü ve başını Sultan'a kaldırdı. Bu, emirliğinin yirmi bir yılı boyunca sürdü. {cite:tarikh-ibn-khaldun-ibar}]]
+Sultan Muhammed, Sarkhab bin Kaykhosrow'u kiraladıktan sonra taht için ona karşı çıktı. 501 Hicri Hicri'nde Recep'in sonunda buluştuklarında, ibadet ve aldatmacadan yoktu. Türklere saldırdı, 'Ben Arapların Kralıyım, ben Yardımseverim.' diye bağırdı. Bir ok isabeti aldı, Türk hizmetkâr Barghash tarafından öldürüldü ve başını Sultan'a kaldırdı. Bu, emirliğinin yirmi bir yılı boyunca sürdü. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Özellikleri
 İbn Haldun onu cömert, hoşgörülü, dürüst ve adil biri olarak tanımlar; okur ama yazmazdı ve atfedilen hat sanatı üzerine kitaplardan oluşan bir kütüphanesi vardı. {cite:tarikh-ibn-khaldun-ibar}

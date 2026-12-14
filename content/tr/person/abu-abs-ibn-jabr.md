@@ -16,7 +16,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 El-Zübeyr bin Bakkar, "El-Muwaffiqiyat"ta Peygamber'in görüşü kaybolduktan sonra ona bir asa verdiğini ve onu aydınlatmak için kullanmasını söylediğini anlatmıştır {cite:ibn-hajar-isaba p.1724}.
 
 ## Ölümü ve Hadislerinin Rivayeti
-El-Medeynî şöyle dedi: O, otuz dört yılında, yetmiş yaşında öldü ve [[person/uthman-ibn-affan|Osman {cite:ibn-hajar-isaba p.1724} onun için dua]] etti. Allah yolunda yürümenin erdemiyle ilgili hadisi, el-Buhari tarafından Ubeyye bin Rifa'ah aracılığıyla ondan aktarılmıştır {cite:ibn-hajar-isaba p.1724}. Oğlu Zeyd ve torunu Ebu Abs ibn Muhammed ondan rivayet etmiş, Osman onun arkadaşıydı ve o bir Badrian'dı {cite:ibn-hajar-isaba p.1724}. İbn Sa'd, Peygamber'in kendisi ile [[person/khunays-ibn-hudhafa|Huneys bin Hudhafah arasında bir kardeşlik]] kurduğunu {cite:ibn-hajar-isaba p.1724} söyledi.
+El-Medeynî şöyle dedi: O, otuz dört yılında, yetmiş yaşında öldü ve [[person/uthman-ibn-affan|Osman]] {cite:ibn-hajar-isaba p.1724} onun için dua etti. Allah yolunda yürümenin erdemiyle ilgili hadisi, el-Buhari tarafından Ubeyye bin Rifa'ah aracılığıyla ondan aktarılmıştır {cite:ibn-hajar-isaba p.1724}. Oğlu Zeyd ve torunu Ebu Abs ibn Muhammed ondan rivayet etmiş, Osman onun arkadaşıydı ve o bir Badrian'dı {cite:ibn-hajar-isaba p.1724}. İbn Sa'd, Peygamber'in kendisi ile [[person/khunays-ibn-hudhafa|Huneys bin Hudhafah arasında bir kardeşlik]] kurduğunu {cite:ibn-hajar-isaba p.1724} söyledi.
 
 ## Onu uyaran şey
 İbn Hajar, aşağıdaki biyografisinde Ebu Abs lakaplı başka bir adamı, İbn Emir ibn Adi el-Sulami'yi ve Bedr'i İbn el-Kalbi {cite:ibn-hajar-isaba p.1725} ile gördüğünü belirtmiştir, bu yüzden ikisini karıştırmaz.

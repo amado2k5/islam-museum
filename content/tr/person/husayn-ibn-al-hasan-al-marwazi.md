@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Mekke'de yaşayan El-Hüseyin ibn el-Hasan ibn Harb el-Sulami el-Mervazi, [[work/kitab-al-zuhd-ibn-al-mubarak|Abdullah ibn Mübarek'in]] 'Asketizm ve Yumuşaklık [[person/abd-allah-ibn-al-mubarak|']] kitabının metninin en ünlü anlatımlarında aktarılmasının anlatıcısıdır. {cite:zuhd-ibn-mubarak-farid-1995-v1 p. 99} {cite:zuhd-ibn-mubarak-farid-1995-v1 p. 47}
 
 ## Öğretmenleri ve öğrencileri
-Ahmed Farid, [[person/ahmad-farid|İbn Hacer'den İbn Mübarek, Hishim, Yezid bin Zuray', İbn Ulayyah, İbn Uyaynah, Ebu Muaviye, Velid bin Müslim, el-Fadl ibn Musa el-Sinani ve diğerlerinden rivayet ettiğini anlatır. El-Tirmidi, İbn Macah, Baki ibn Muhlad, İbn Ebi Asim, Davud ibn Ali ibn Khalaf, İbn]] Said [[person/yahya-ibn-muhammad-ibn-saaid|ve diğerleri tarafından rivayet edilmiştir. {cite:zuhd-ibn-mubarak-farid-1995-v1 p. 99}]]
+Ahmed Farid, İbn Hacer'den İbn Mübarek, Hishim, Yezid bin Zuray', İbn Ulayyah, İbn Uyaynah, Ebu Muaviye, Velid bin Müslim, el-Fadl ibn Musa el-Sinani ve diğerlerinden rivayet ettiğini anlatır. El-Tirmidi, İbn Macah, Baki ibn Muhlad, İbn Ebi Asim, Davud ibn Ali ibn Khalaf, İbn Said [[person/yahya-ibn-muhammad-ibn-saaid|ve diğerleri tarafından rivayet edilmiştir.]] {cite:zuhd-ibn-mubarak-farid-1995-v1 p. 99}
 
 ## Statüsü
 İbn Ebi Hatim, babasının Mekke'de kendisinden haber aldığını ve hakkında sorulduğunu aktardı; babası da 'Güvenilir biri' dedi. İbn Hibban onu güvenilirler arasında saydı ve 246 yılında öldüğünü söyledi, Muslim ise güvenilir olduğunu söyledi. {cite:zuhd-ibn-mubarak-farid-1995-v1 p. 99}

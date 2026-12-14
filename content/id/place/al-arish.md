@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Arish adalah tempat pertama [[person/amr-ibn-al-as|Amr ibn al-As]] selama perjalanannya ke Mesir pada tahun 19 H, menurut al-Baladhuri. {cite:futuh-buldan-maarif-1407}
 
 ## Rute
-Ia turun dan kemudian pergi ke peternakan. Surat Umar ditemukan di [[person/umar-ibn-al-khattab|tempat terdekat, memerintahkannya untuk kembali ke tempatnya jika sampai ke sana tetapi tidak ke Mesir, dan ia sudah melewatinya. {cite:futuh-buldan-maarif-1407}]]
+Ia turun dan kemudian pergi ke peternakan. Surat Umar ditemukan di tempat terdekat, memerintahkannya untuk kembali ke tempatnya jika sampai ke sana tetapi tidak ke Mesir, dan ia sudah melewatinya. {cite:futuh-buldan-maarif-1407}
 
 Tempat ini terhubung dengan [[event/conquest-of-egypt|Fath Mesir]].
 

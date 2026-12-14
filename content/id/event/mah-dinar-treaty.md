@@ -16,4 +16,4 @@ Hudhayfah [[person/hudhayfa-ibn-al-yaman|berdamai dengannya]] dalam hal upeti da
 ## Apa itu Basra dan apa itu Kufa?
 Nahavand adalah salah satu penaklukan rakyat Kufa, dan Al-Dinawar termasuk di antara penaklukan rakyat Basra. Ketika jumlah Muslim di Kufa meningkat, mereka diberikan Al-Dinawar dan menggantikan penduduk Basra dengan Nahavand, sehingga Nahavand dinamai 'Mah al-Basra' dan al-Dinur 'Mah al-Kufa.' Ini terjadi pada masa kekhalifahan Muawiyah menurut narasi tersebut. {cite:futuh-buldan-maarif-1407 p.429}
 
-Halaman independen tentang [[person/dinar|dinar]], [[place/nihawand|Nahavand]], kharaj [[concept/kharaj|]], dan [[concept/jizya|jizya]].
+Halaman independen tentang [[person/dinar|dinar]], [[place/nihawand|Nahavand]], kharaj, dan [[concept/jizya|jizya]].

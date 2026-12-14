@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-[[person/abu-talib|Abu Talib]], paman dan pelindung [[person/muhammad|Nabi]], meninggal pada bulan Rajab tahun kesepuluh dakwah, enam bulan setelah Bani Hasyim meninggalkan lembah [[place/shib-abi-talib|]], menurut preferensi buku {cite:mubarakpuri-raheeq p.115} {cite:sahih-al-bukhari 1/548}.
+[[person/abu-talib|Abu Talib]], paman dan pelindung [[person/muhammad|Nabi]], meninggal pada bulan Rajab tahun kesepuluh dakwah, enam bulan setelah Bani Hasyim meninggalkan lembah, menurut preferensi buku {cite:mubarakpuri-raheeq p.115} {cite:sahih-al-bukhari 1/548}.
 
 ## Saat kematian
 Nabi Muhammad SAW menemui pamannya, dan [[person/abu-jahl|Abu Jahl]] serta [[person/abdullah-ibn-abi-umayya|Abdullah bin Abi Umayyah bersamanya]]. Beliau berkata kepadanya, “Wahai paman, ucapkanlah ‘Tidak ada Tuhan selain Allah,’ sebuah pernyataan yang dengannya aku dapat memohonkan ampunan bagimu di hadapan Allah.” Mereka terus berbicara kepadanya hingga kata terakhir yang diucapkannya kepada mereka adalah, “Aku berada di atas agama Abdul-Muttalib.” {cite:mubarakpuri-raheeq p.115} {cite:sahih-al-bukhari 1/548} Nabi Muhammad SAW bersabda, “Aku akan memohonkan ampunan untuk kalian selama aku tidak dilarang melakukannya.” Kemudian ayat taubat diturunkan mengenai memohonkan ampunan bagi kaum musyrik, dan ayat perumpamaan diturunkan mengenai bahwa kamu tidak memberi petunjuk kepada orang yang kamu cintai. {cite:mubarakpuri-raheeq p.115}

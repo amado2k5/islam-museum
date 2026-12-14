@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/itisam.md}
 ---
 ## Ringkasan
-"Al-I'tisam" adalah stasiun kesembilan di antara [[concept/al-maqamat-wal-ahwal|]] [[work/madarij-al-salikin|tahap-tahap para pencari]]. [[person/ibn-qayyim-al-jawziyya|Ibn al-Qayyim mengatakan]] hati turun setelah tahap-tahap sebelumnya, dan ada dua jenis: memegang erat Allah dan memegang erat tali Allah. Ia mengutip ayat-ayat [[passage/quran-3-103|dari Al-Imran 103]] dan [[passage/quran-22-78|Al-Hajj 78]] untuk mereka. {cite:madarij-salikin-mukhtar-v1 p. 379}
+"Al-I'tisam" adalah stasiun kesembilan di antara [[work/madarij-al-salikin|tahap-tahap para pencari]]. [[person/ibn-qayyim-al-jawziyya|Ibn al-Qayyim mengatakan]] hati turun setelah tahap-tahap sebelumnya, dan ada dua jenis: memegang erat Allah dan memegang erat tali Allah. Ia mengutip ayat-ayat [[passage/quran-3-103|dari Al-Imran 103]] dan [[passage/quran-22-78|Al-Hajj 78]] untuk mereka. {cite:madarij-salikin-mukhtar-v1 p. 379}
 
 ## Makna dalam Bahasa
 Ibn al-Qayyim menjelaskan bahwa 'I'tisam' adalah bentuk ketidaksalahan, yaitu mempertahankan apa yang melindungi dan mencegah dari yang takut dan yang takut; ketidaksalahan adalah kewaspadaan, dan 'I'tis'am' berarti perlindungan. Oleh karena itu, kastil disebut 'al-awasim' untuk mencegah dan melindungi mereka. {cite:madarij-salikin-mukhtar-v1 p. 379}

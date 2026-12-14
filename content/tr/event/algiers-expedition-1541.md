@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/algiers-expedition-1541.md}
 ---
 ## Özet
-V. Charles'ın [[person/charles-v|948 Hicri / 1541 M.S. Cezayir'e Büyük Seferi ve yenilgisi {cite:dawlat-uthmaniyya-salabi p. 224-226}]].
+V. Charles'ın [[person/charles-v|948 Hicri / 1541 M.S. Cezayir'e Büyük Seferi ve yenilgisi]] {cite:dawlat-uthmaniyya-salabi p. 224-226}.
 
 ## Hazırlık
 Charles, Fransa ile on yıl süren Nice Ateşkesi'ni (945 Hicri / 1538 MS) imzaladı; bu Avrupa'yı sakinleştirdi, ardından 28 Jumada al-Akhira 948 Hicri / 15 Ekim 1541'de Cezayir'e karşı demirledi. Bundan önce, Hayr ad-Din ile ateşkes yapmaya çalışmış ve gizlice onu Kuzey Afrika valisi olarak tanımayı küçük bir haraç karşılığında teklif etmişti — İstanbul'dan ayırmayı umuyordu — ancak umudu boşa çıktı {cite:dawlat-uthmaniyya-salabi p. 223-224}.

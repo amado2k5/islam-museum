@@ -12,7 +12,7 @@ El-Baladhuri, Salm bin Ziyad'dan sonra Horasan valiliği [[person/abdallah-ibn-k
 İbn Hazim, Horasan'dan Nişapur'da ayrılan Salm ibn Ziyad ile buluştu, onunla bir antlaşma imzaladı ve yüz bin dirhem verdi. Bakr ibn Wa'il ve diğerlerinden oluşan bir grup toplanıp ordusuna baskın düzenledi, yanındakılar ise onun adına onlarla savaştı. {cite:futuh-buldan-maarif-1407}
 
 ## Süleyman bin Marhad
-Süleyman bin Murtad, [[person/sulayman-ibn-marthad|İbn Hazim'e yaptığı antlaşmanın değersiz olduğunu bildirdi. Sonra İbn el-Zubeyr'e birini emretmek için yazmayı kabul ettiler. İbn el-Zubeyr, İbn Hazim'i vali olarak atadı ve Urva bin Kutba altı ay sonra hükümdarlığıyla geri döndü. Süleyman, İbn el-Zubeyr'in halife olmadığını söyleyerek reddetti. {cite:futuh-buldan-maarif-1407}]]
+Süleyman bin Murtad, İbn Hazim'e yaptığı antlaşmanın değersiz olduğunu bildirdi. Sonra İbn el-Zubeyr'e birini emretmek için yazmayı kabul ettiler. İbn el-Zubeyr, İbn Hazim'i vali olarak atadı ve Urva bin Kutba altı ay sonra hükümdarlığıyla geri döndü. Süleyman, İbn el-Zubeyr'in halife olmadığını söyleyerek reddetti. {cite:futuh-buldan-maarif-1407}
 
 Karşılaştılar; İbn Hazım altı bin, Süleyman ise on beş bindi. Süleyman öldürüldü, [[person/qays-ibn-asim-al-sulami|Kays bin Asim el-Sulami]] onu öldürdü. Sonra İbn Hazim [[person/umar-ibn-marthad|, Telakan'da Ömer bin Murtad]]'a gidip onu öldürdü. {cite:futuh-buldan-maarif-1407}
 

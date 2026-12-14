@@ -16,4 +16,4 @@ Peygamber'in iki bayram için yaptığı geziyi şöyle anlatır: önce Sa'd ibn
 Bilal'in tekbir ve iki şehadet sırasında kıble ile yüzleştiğini, ardından 'Hayya 'ala al-Falah'da kıblenin sağına ve 'Hayya 'ala al-Falah'da soluna döndüğünü anlatır. El-Dhahabi bu hadisi özetten çıkarmıştır. {cite:mustadrak-ilmiyya-ata-v3 p. 703}
 
 ## Kube müezzini, o zamanlar Peygamber'in Camii
-El-Zuhri [[person/muhammad-ibn-shihab-al-zuhri|]], Hafs bin Ömer bin Said el-Kurz'dan rivayet eder; babası ve amcaları ona Sa'd al-Qurz'un Quba halkının müezzini olduğunu söylemiş [[place/quba|]], bu yüzden [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]] onu alıp Allah'ın Resami'nin camisinin müezzini olarak atamıştır. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
+El-Zuhri, Hafs bin Ömer bin Said el-Kurz'dan rivayet eder; babası ve amcaları ona Sa'd al-Qurz'un Quba halkının müezzini olduğunu söylemiş, bu yüzden [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]] onu alıp Allah'ın Resami'nin camisinin müezzini olarak atamıştır. {cite:mustadrak-ilmiyya-ata-v3 p. 704}

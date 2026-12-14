@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/compilation-of-quran.md}
 ---
 ## Özet
-Ebu Bekir [[person/abu-bakr|halifeliği sırasında Kur'an'ın derlenme hikayesi]] Zeyd bin Tebit'ten [[person/zayd-ibn-thabit|anlatılır ve kökeni Sahih al-Buhari'ye dayanır. {cite:sahih-al-bukhari 4986}]]
+Ebu Bekir [[person/abu-bakr|halifeliği sırasında Kur'an'ın derlenme hikayesi]] Zeyd bin Tebit'ten [[person/zayd-ibn-thabit|anlatılır ve kökeni Sahih al-Buhari'ye dayanır.]] {cite:sahih-al-bukhari 4986}
 
 ## Roman
 Ebu Bekir, Yamama halkının öldürülmesinden sonra Zayd'a gönderdi ve [[person/umar-ibn-al-khattab|Ömer onunla]] birlikteydi. Ömer, bu katliamın kuranları utandırdığını ve Kur'an'ın büyük bir kısmının kaybolacağından korktuğunu, bu yüzden derlemeye karar verdiğini söyledi. Ebu Bekir tereddüt etti çünkü Peygamber bunu yapmadı, bu yüzden Ömer bunun iyi olduğunu söyledi ve Allah göğsünü açana kadar gözden geçirdi. {cite:sahih-al-bukhari 4986}

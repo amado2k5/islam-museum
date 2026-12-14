@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/concept/al-shamail-al-muhammadiyya.md}
 ---
 ## Ringkasan
-Surah Al-Shama'il, yang membahas tentang ciri-ciri Nabi, adalah bagian [[concept/al-hadith-al-nabawi|hadits]] yang mengumpulkan riwayat-riwayat tentang penampilan fisik dan karakter [[person/muhammad|Nabi. {cite:jami-al-tirmidhi}]]
+Surah Al-Shama'il, yang membahas tentang ciri-ciri Nabi, adalah bagian [[concept/al-hadith-al-nabawi|hadits]] yang mengumpulkan riwayat-riwayat tentang penampilan fisik dan karakter [[person/muhammad|Nabi.]] {cite:jami-al-tirmidhi}
 
 ## Apa yang dikumpulkan pintu itu
 Ini mencakup puisinya, cara jalannya, ucapannya, makanannya, pertemuannya, tawanya, dan air matanya—yaitu, citra fisik dan sastranya sebagaimana disampaikan oleh keluarga dan sahabatnya. {cite:jami-al-tirmidhi}

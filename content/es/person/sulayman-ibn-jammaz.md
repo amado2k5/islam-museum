@@ -7,8 +7,8 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 ## Resumen
 
-Abu al-Rabi' Sulayman ibn Muslim ibn Jammaz al-Zurri, su esclavo liberado al-Madani, [[person/abu-jafar-al-qari|]] Ibn Wardan [[person/isa-ibn-wardan-al-hadhdha|Uno de los narradores de la recitación de Abu Ja'far con]] Fue uno de ellos. Murió poco después del año 170 de la Hégira. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+Abu al-Rabi' Sulayman ibn Muslim ibn Jammaz al-Zurri, su esclavo liberado al-Madani, Ibn Wardan [[person/isa-ibn-wardan-al-hadhdha|Uno de los narradores de la recitación de Abu Ja'far con]] Fue uno de ellos. Murió poco después del año 170 de la Hégira. {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
 ## Estado
 
-Ibn al-Jazari lo describió como un distinguido y bien educado Shivabar, un lector noble y bienintencionado en las recitaciones de Abu Ja'far y Nafi, y accidentalmente transmitió esta aportación de ellos. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ismail ibn Ja'far al-Ansari (biografía) también le dio [[person/ismail-ibn-jafar-al-ansari|]] y Ismail también fue recitado a Nafi y Shaybah ibn Nasah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}
+Ibn al-Jazari lo describió como un distinguido y bien educado Shivabar, un lector noble y bienintencionado en las recitaciones de Abu Ja'far y Nafi, y accidentalmente transmitió esta aportación de ellos. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ismail ibn Ja'far al-Ansari (biografía) también le dio y Ismail también fue recitado a Nafi y Shaybah ibn Nasah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}

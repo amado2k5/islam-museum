@@ -12,7 +12,7 @@ Bağdat [[place/baghdad|kuşatması]], Al-Amin [[person/muhammad-al-amin|ile]] A
 Al-Suyuti, Al-Amin için durumun mahvolduğunu, hazinelerinin tükendiğini ve halkın durumunun kötüleştiğini belirtir. Çatışmalar, mancınıklar ve petrol atma nedeniyle yıkım arttı, öyle ki Bağdat'ta ağıtlar düzenlendi. {cite:tarikh-khulafa-minhaj-1434 p. 475-476}
 
 ## Giriş
-Tahir ibn al-Hüseyin [[person/tahir-ibn-al-husayn|, 198 Hicri yılının başında kılıçla Bağdat'a girdi. El-Emin daha sonra annesi ve ailesiyle birlikte saraydan ayrılarak Mansur şehrine gitti. {cite:tarikh-khulafa-minhaj-1434 p. 475-476}]]
+Tahir ibn al-Hüseyin, 198 Hicri yılının başında kılıçla Bağdat'a girdi. El-Emin daha sonra annesi ve ailesiyle birlikte saraydan ayrılarak Mansur şehrine gitti. {cite:tarikh-khulafa-minhaj-1434 p. 475-476}
 
 ## Al-Mas'udi'nin Romanları
 El-Mes'udi, Al-Amin'in kuşatma altındayken İbrahim bin el-Mehdi'ye gönderdiğini ve kendisi, oğlu ve annesi için güvenlik talebinde bulunan bir mektup yazdığını belirtir. Tahir, hükümdarlığı sona erene kadar güvenlik olmadığını belirtir. {cite:muruj-al-dhahab p. 377-378} {cite:muruj-al-dhahab p. 383-386}

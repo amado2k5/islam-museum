@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 # Salsabil: Una traducción de los significados del Gran Corán (Aslan Arkhestov et al.)
 
 ## Resumen
-*Salsabil* es una traducción rusa de los significados del Corán [[work/quran|]] cuya primera parte apareció en 2022, marcada en su portada como una "edición experimental", con una segunda edición en 2023. {cite:gloqur-salsabil-arkhestov}
+*Salsabil* es una traducción rusa de los significados del Corán cuya primera parte apareció en 2022, marcada en su portada como una "edición experimental", con una segunda edición en 2023. {cite:gloqur-salsabil-arkhestov}
 
 ## ¿Quién lo hizo?
 Su redactor jefe y director de proyecto es el predicador Aslan Arkhestov, conocido como Abu Islam al-Sharkasi, nacido en Nalchik, Kabardino-Balkaria, en 1979 y educado en Arabia Saudita, con cinco editores asistentes, cuatro de ellos mujeres; es publicado por el Instituto Rayhan, una organización virtual que opera a través de grupos de Telegram, y patrocinado por un donante saudí. {cite:gloqur-salsabil-arkhestov} Elvira Kulieva describe al grupo que lo respalda como de orientación salafista saudí "tradicional", preocupado por la da'wa y el credo correcto, sin aspiraciones políticas ni yihadistas. {cite:gloqur-salsabil-arkhestov}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Ghafir Suresi [[passage/quran-40|'nin 4. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}]]
+Ghafir Suresi [[passage/quran-40|'nin 4. ayeti, ki bu bir Mekke suresidir.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 85 ayetten 4. ayet. Metin, Donmuş Vahiy'in Muşafı'ndan korunmuş olup burada yeniden yazılmamıştır.

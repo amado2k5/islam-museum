@@ -15,7 +15,7 @@ Informa desde al-Bada'i que los derechos básicos no pueden transferirse como pr
 
 ## Costumbre y cambio en la fatwa
 
-La doctrina de la escuela no reconoce [[concept/urf|una costumbre concreta]], pero muchos emitieron fatwa reconociéndola, y sobre esa base se otorga fatwa que permite renunciar a cargos por dinero, como en al-Ashbah. {cite:radd-al-muhtar-bulaq-v4 p.21} Informa desde [[person/badr-al-din-al-ayni|las fatwas de al-Ayni que renunciar a cargos no tiene fundamento en el que apoyarse, pero académicos y jueces lo permitieron por necesidad y requirieron la aprobación del administrador para evitar disputas. {cite:radd-al-muhtar-bulaq-v4 p.21} Informa desde al-Hamawi que algunos compararon renunciar a cargos religiosos con que una esposa le diera su turno a una coesposa, ambos meros liberaciones. {cite:radd-al-muhtar-bulaq-v4 p.21}]]
+La doctrina de la escuela no reconoce [[concept/urf|una costumbre concreta]], pero muchos emitieron fatwa reconociéndola, y sobre esa base se otorga fatwa que permite renunciar a cargos por dinero, como en al-Ashbah. {cite:radd-al-muhtar-bulaq-v4 p.21} Informa desde las fatwas de al-Ayni que renunciar a cargos no tiene fundamento en el que apoyarse, pero académicos y jueces lo permitieron por necesidad y requirieron la aprobación del administrador para evitar disputas. {cite:radd-al-muhtar-bulaq-v4 p.21} Informa desde al-Hamawi que algunos compararon renunciar a cargos religiosos con que una esposa le diera su turno a una coesposa, ambos meros liberaciones. {cite:radd-al-muhtar-bulaq-v4 p.21}
 
 ## Razonamiento de Ibn Abidin
 

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Peygamber tarafından Rabi'd-Awwal'da 9 Hicri yılında Ali [[person/ali-ibn-abi-talib|ibn Ebi Talib]] komutasında, yüz deve ve elli at üzerinde elli yüz savaşçıyla birlikte, siyah ve beyaz bir bayrak eşliğinde [[group/tayy|Tayy {cite:mubarakpuri-raheeq ص426} heykelini yok etmek]] için gönderilen bir birlik.
+Peygamber tarafından Rabi'd-Awwal'da 9 Hicri yılında Ali [[person/ali-ibn-abi-talib|ibn Ebi Talib]] komutasında, yüz deve ve elli at üzerinde elli yüz savaşçıyla birlikte, siyah ve beyaz bir bayrak eşliğinde [[group/tayy|Tayy]] {cite:mubarakpuri-raheeq ص426} heykelini yok etmek için gönderilen bir birlik.
 
 ## Putun yıkımı ve esaret haberi
 Şafakta Hatim'in mahallesine baskın düzenlediler, putu yıktılar ve ellerini esirler, develer ve develerle doldurdular. Esirler arasında [[person/adi-ibn-hatim|, Levant'a kaçan Uday ibn Hatim]]'in kız kardeşi de vardı. Müslümanlar, fillerin hazinesinde üç kılıç ve üç zırhlı zırh {cite:mubarakpuri-raheeq ص426-427} buldular.

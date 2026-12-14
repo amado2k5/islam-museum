@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/fuqaha-consulta-on-cyprus.md}
 ---
 ## Özet
-El-Baladhuri, "Futuh al-Buldan" (Toprakların Fethi) adlı eserinde, Levantlı bazı âlimlerin ve Ebu Ubeyd el-Kasım ibn Sallam'ın rivayetine dayanarak, Kıbrıs halkının [[person/abd-al-malik-ibn-salih|Abdülmalik ibn Salih'in sınır bölgelerindeki valiliği sırasında bir isyan eylemi gerçekleştirdiğini anlatır. Bunun üzerine Abdülmalik ibn Salih]], barış antlaşmasını bozmaya çalışmış ve dönemin hukukçularına hukuki görüşlerini sormak için mektuplar yazmıştır. {cite:futuh-buldan-maarif-1407}
+El-Baladhuri, "Futuh al-Buldan" (Toprakların Fethi) adlı eserinde, Levantlı bazı âlimlerin ve Ebu Ubeyd el-Kasım ibn Sallam'ın rivayetine dayanarak, Kıbrıs halkının Abdülmalik ibn Salih'in sınır bölgelerindeki valiliği sırasında bir isyan eylemi gerçekleştirdiğini anlatır. Bunun üzerine Abdülmalik ibn Salih, barış antlaşmasını bozmaya çalışmış ve dönemin hukukçularına hukuki görüşlerini sormak için mektuplar yazmıştır. {cite:futuh-buldan-maarif-1407}
 
 ## Hukuk danışmanları
 Bahsedilenler: [[person/layth-ibn-sad|El-Leys ibn Sa'd]], [[person/malik-ibn-anas|Malik ibn Enes]], [[person/sufyan-ibn-uyayna|Süfyan ibn 'Uyeyne]], Musa ibn A'yan, [[person/ismail-ibn-ayyash|İsmail ibn 'Ayyash]], Yahya ibn Hamzah, [[person/abu-ishaq-al-fazari|Ebu İshak el-Fazari]] ve Muhhalled ibn el-Hüseyin. {cite:futuh-buldan-maarif-1407}

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/yazd.md}
 ---
 ## Özet
-Al-İdrisi'ye göre, Yazd, Kath [[place/kath|'ın yaklaşık otuz mil doğusunda, Horasan yoluna bağlı bir aşamanın zirvesinde]] yer alan gelişen, uygun fiyatlı bir şehirdir. {cite:nuzhat-al-mushtaq-2002 p.430}
+Al-İdrisi'ye göre, Yazd, Kath 'ın yaklaşık otuz mil doğusunda, Horasan yoluna bağlı bir aşamanın zirvesinde yer alan gelişen, uygun fiyatlı bir şehirdir. {cite:nuzhat-al-mushtaq-2002 p.430}
 
 Sayfa numarası tarama referansı; ek kaynak gerektirir.
 

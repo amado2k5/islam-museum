@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Iyas ibn Qubaysa al-Ta'i, [[place/al-hira|el-Nu'man ibn al-Mundhir]]'in [[person/al-numan-ibn-al-mundhir|hapsedilmesinden sonra]] Khosrow valisi ve Khosrow'un margazını getiren alayın lideriydi; [[group/banu-shayban|Dhi Qar {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}]] [[event/battle-of-dhu-qar|) gününde]] Banu Şeyban tarafından yenildi.
+Iyas ibn Qubaysa al-Ta'i, [[place/al-hira|el-Nu'man ibn al-Mundhir]]'in [[person/al-numan-ibn-al-mundhir|hapsedilmesinden sonra]] Khosrow valisi ve Khosrow'un margazını getiren alayın lideriydi; [[group/banu-shayban|Dhi Qar]] {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32} [[event/battle-of-dhu-qar|) gününde]] Banu Şeyban tarafından yenildi.
 
 ## Eyalet
 Hosrow, Ias bin Qubaysa al-Tai'yi el-Hirah'ın başına atadı ve onu [[person/hani-ibn-masud|Hani ibn Mas'ud'a]] gönderip el-Hirah'a göndermesini emretti. Hani reddetti ve kralı savaşa gönderdi. Khosrow'un takipçileri ve taburları, Iyas'ın alayı olan Dhi Qar Savaşı'nda {cite:mubarakpuri-raheeq p.26} geldi. Hogrow, Iyas'tan sonra {cite:mubarakpuri-raheeq p.27} Pers valiliğini el-Hirah için atadı.

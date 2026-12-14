@@ -20,7 +20,7 @@ Astronomlar Zarqali'nin hesaplama yapmasını ya da makineler yapmasını beklem
 
 ## Hikaye
 
-Al-Zarqali'nin bilimsel biyografisi, metal işçiliğini bilgi ve gözlemle bir araya getirir; Toledo çevresindeki çalışmalarını [[place/tulaytula|ve]] ardından 1081-1085 {cite:zarqali-puig-bea pp. 1258–1260} arasındaki belirsiz bir dönemde Cordoba'ya taşınmasını anlatır. Ekvatoryum'un iki mektubu Al-Mu'tamid'e adanmıştır, Abbasi Al-Ma'mun'a değil; burada önem Al-Endülüs krallıkları bağlamındadır {cite:zarqali-puig-bea pp. 1258–1260}. Bu ipuçları tasarım atölyesinin şehri için yeterli değildir, bu nedenle kayıtlarda Al-Andalus'tan bahsedilir ve haritada kesin bir inşaat noktası işaretlenmez {cite:zarqali-puig-bea pp. 1258–1260}. [[place/cordoba|]]
+Al-Zarqali'nin bilimsel biyografisi, metal işçiliğini bilgi ve gözlemle bir araya getirir; Toledo çevresindeki çalışmalarını [[place/tulaytula|ve]] ardından 1081-1085 {cite:zarqali-puig-bea pp. 1258–1260} arasındaki belirsiz bir dönemde Cordoba'ya taşınmasını anlatır. Ekvatoryum'un iki mektubu Al-Mu'tamid'e adanmıştır, Abbasi Al-Ma'mun'a değil; burada önem Al-Endülüs krallıkları bağlamındadır {cite:zarqali-puig-bea pp. 1258–1260}. Bu ipuçları tasarım atölyesinin şehri için yeterli değildir, bu nedenle kayıtlarda Al-Andalus'tan bahsedilir ve haritada kesin bir inşaat noktası işaretlenmez {cite:zarqali-puig-bea pp. 1258–1260}. 
 
 İki harf, makinenin yaratımı ile kullanımını ayırır ki bu ziyaretçi için önemli bir ayrımdır: dairelerin konumlarını tanımlamak bir şeydir, kullanıcının onlarla ne yaptığını açıklamak ise başka bir şeydir {cite:zarqali-puig-bea pp. 1258–1260}. Tarihleri yaklaşık olarak kalır, bu yüzden icat gününü belgelenmiş veya kalan bir parçanın tarihi {cite:zarqali-puig-bea pp. 1258–1260} yapmayız.
 

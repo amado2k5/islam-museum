@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mekke suresi olan Fatiha suresinin [[passage/quran-1|5. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Fatiha suresinin [[passage/quran-1|5. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 7 ayetten 5. ayet. Metin, donmuş Mushaf Tazl'ın Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

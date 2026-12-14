@@ -20,7 +20,7 @@ Kafr El-Sheikh Valiliği'nin Matoubas şehrinde doğdu. Babası, merkezde tanın
 
 ## Performans Okulu
 
-Ayrıca Mohamed Rifaat [[person/muhammad-rifat|]], Abdel Baset Abdel Samad [[person/abdul-basit-abd-us-samad|, Abu Al-Enein Shaisha]], Mahmoud Khalil Al-Hasary [[person/mahmoud-khalil-al-hussary|ve]] Mohamed Siddiq Al-Minshawi [[person/muhammad-siddiq-al-minshawi|gibi önde gelen radyo okuyucularını dinleyerek de öğrendi]]. Mostafa İsmail, onun ilk öğretmeni ve en büyük etkisi olarak tanımlanır ve onu İskenderiye'de şahsen tanımıştır. {cite:wikipedia-ahmad-nuaina-en}
+Ayrıca Mohamed Rifaat, Abdel Baset Abdel Samad [[person/abdul-basit-abd-us-samad|, Abu Al-Enein Shaisha]], Mahmoud Khalil Al-Hasary [[person/mahmoud-khalil-al-hussary|ve]] Mohamed Siddiq Al-Minshawi [[person/muhammad-siddiq-al-minshawi|gibi önde gelen radyo okuyucularını dinleyerek de öğrendi]]. Mostafa İsmail, onun ilk öğretmeni ve en büyük etkisi olarak tanımlanır ve onu İskenderiye'de şahsen tanımıştır. {cite:wikipedia-ahmad-nuaina-en}
 
 ## Yolculuk
 

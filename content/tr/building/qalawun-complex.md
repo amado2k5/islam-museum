@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/qalawun-complex.md}
 ---
 ## Özet
-Kahire'de Al-Muizz Caddesi'nde [[place/cairo|Sultan Kalavun tarafından 1285 yılında inşa edilen bir kompleks; bir okul, bir hastane ve en iyi Memlük mimarisinden altın kaplama kubbeli bir anıt mezar. {cite:wikidata}]]
+Kahire'de Al-Muizz Caddesi'nde Sultan Kalavun tarafından 1285 yılında inşa edilen bir kompleks; bir okul, bir hastane ve en iyi Memlük mimarisinden altın kaplama kubbeli bir anıt mezar. {cite:wikidata}
 
 ## Etkisi
 El-Majma Hastanesi, o dönemde İslam dünyasının en prestijli hastanesiydi; bugün ise Tarihi Kahire Caddesi'nde ziyaret edilmektedir. {cite:wikidata}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Meryem suresinin 28 [[passage/quran-19|]]. ayeti, Mekke suresidir. {cite:tanzil-quran}
+Meryem suresinin 28. ayeti, Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 98 ayetten 28. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

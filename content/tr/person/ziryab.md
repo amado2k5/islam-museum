@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Ebu el-Hasan Ali bin Nafi', Ziryab, Bağdat, Kayruan ve Kordoba ile ilişkilendirilen bir müzisyendir [[place/cordoba|]]; şarkı söyleme ve ud inceliği anlatımları ona atfedilir ve geniş imajı, eski raporları sonraki idealist biyografiden {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} {cite:reynolds-ziryab-2008 pp.155–158,166} ayırmayı gerektirir. İslam Ansiklopedisi doğum yeri ve tarihini kaydetmez; Kordoba'ya gelişini 822 yılında, ölümünü ise 238 Hicri/852 olarak belirtir; bu sayfa önceki desteklenmeyen eğitim metninin {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} tam doğum yılını belirtmez.
+Ebu el-Hasan Ali bin Nafi', Ziryab, Bağdat, Kayruan ve Kordoba ile ilişkilendirilen bir müzisyendir; şarkı söyleme ve ud inceliği anlatımları ona atfedilir ve geniş imajı, eski raporları sonraki idealist biyografiden {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} {cite:reynolds-ziryab-2008 pp.155–158,166} ayırmayı gerektirir. İslam Ansiklopedisi doğum yeri ve tarihini kaydetmez; Kordoba'ya gelişini 822 yılında, ölümünü ise 238 Hicri/852 olarak belirtir; bu sayfa önceki desteklenmeyen eğitim metninin {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} tam doğum yılını belirtmez.
 
 ## Öğrenme ve Yolculuk
 

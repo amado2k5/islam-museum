@@ -12,4 +12,4 @@ Una sesión dictada por el erudito de hadices [[person/ibn-al-salah|Abu Amr ibn 
 Contiene veintiséis hadices. {cite:ibn-rajab-jami-ulum-hikam p.26}
 
 ## Su vínculo con los Cuarenta
-Al-Nawawi tomó estos hadices y les agregó hasta llegar a cuarenta y dos, que es el Cuarenta Hadiz de al-Nawawi [[work/arbaun-nawawi|]]. {cite:ibn-rajab-jami-ulum-hikam p.26}
+Al-Nawawi tomó estos hadices y les agregó hasta llegar a cuarenta y dos, que es el Cuarenta Hadiz de al-Nawawi. {cite:ibn-rajab-jami-ulum-hikam p.26}

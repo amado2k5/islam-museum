@@ -12,7 +12,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Kelimeler bir örtüdür
 
-Yazar, “harflerin açığa çıkarmaktan ziyade gizlediğini”, “Seni seviyorum” ifadesinin “eskimiş bir ifade” haline geldiğini ve duygu dolu bir sessizliğin daha anlamlı olabileceğini belirterek başlıyor {cite:mm-ruh-wal-jasad-maarif-ed7 p. 7} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 8}. İlahi gerçeklerin “kelimelerle ifade edilmesinin daha imkansız” olduğuna inanıyor ve harflerin Tanrı'yı ifade edemeyeceğini [[person/al-niffari|savunan “dürüst Sufi Muhammed ibn Abd al-Jabbar” al-Niffari'nin yazılarından alıntı yapıyor]] {cite:mm-ruh-wal-jasad-maarif-ed7 p. 10}.
+Yazar, “harflerin açığa çıkarmaktan ziyade gizlediğini”, “Seni seviyorum” ifadesinin “eskimiş bir ifade” haline geldiğini ve duygu dolu bir sessizliğin daha anlamlı olabileceğini belirterek başlıyor {cite:mm-ruh-wal-jasad-maarif-ed7 p. 7} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 8}. İlahi gerçeklerin “kelimelerle ifade edilmesinin daha imkansız” olduğuna inanıyor ve harflerin Tanrı'yı ifade edemeyeceğini savunan “dürüst Sufi Muhammed ibn Abd al-Jabbar” al-Niffari'nin yazılarından alıntı yapıyor {cite:mm-ruh-wal-jasad-maarif-ed7 p. 10}.
 
 ## Çığlık ve Aşk Çağı
 

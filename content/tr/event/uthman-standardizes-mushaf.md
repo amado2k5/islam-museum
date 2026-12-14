@@ -6,12 +6,12 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/uthman-standardizes-mushaf.md}
 ---
 ## Özet
-[[person/hudhayfa-ibn-al-yaman|Hudayfah bin el-Yaman]], Ermenistan ve Azerbaycan'ı fethetmek için Levant ve Irak halkıyla sefer yürütüyordu; bu durum, okunan kişiler arasındaki farklılıklar nedeniyle onu endişelendirdi [[person/uthman-ibn-affan|]]. Osman onu bu konuda uyardı, bu yüzden Kur'an'ları kopyalayıp vilayetlere gönderdi. {cite:sahih-al-bukhari 4987}
+[[person/hudhayfa-ibn-al-yaman|Hudayfah bin el-Yaman]], Ermenistan ve Azerbaycan'ı fethetmek için Levant ve Irak halkıyla sefer yürütüyordu; bu durum, okunan kişiler arasındaki farklılıklar nedeniyle onu endişelendirdi. Osman onu bu konuda uyardı, bu yüzden Kur'an'ları kopyalayıp vilayetlere gönderdi. {cite:sahih-al-bukhari 4987}
 
 ## Othman'ın yaptığı
 Osman Ebu Bekir halifeliği sırasında Zayd bin Tebit tarafından toplanan gazeteleri [[person/hafsa|ödünç almak için Hafsa']] ya gönderildi. {cite:sahih-al-bukhari 4987}
 
-Zeyd bin Tebit [[person/zayd-ibn-thabit|]], Abdullah ibn el-Zubeyr [[person/abdullah-ibn-al-zubayr|]], Seyid ibn el-Es [[person/said-ibn-al-as|ve]] Abdülrahman ibn el-Haris ibn Hisham [[person/abd-al-rahman-ibn-al-harith|'ı Kur'an'a kopyalamaları için görevlendirdi. {cite:sahih-al-bukhari 4987}]]
+Zeyd bin Tebit, Abdullah ibn el-Zubeyr, Seyid ibn el-Es [[person/said-ibn-al-as|ve]] Abdülrahman ibn el-Haris ibn Hisham [[person/abd-al-rahman-ibn-al-harith|'ı Kur'an'a kopyalamaları için görevlendirdi.]] {cite:sahih-al-bukhari 4987}
 
 Üç Kureyş'e, eğer bir konuda Zeydle anlaşmazlarsa, Kur'an onların dilinde vahyedildiği için onu Qureyş dilinde yazmalarını söyledi. {cite:sahih-al-bukhari 4987}
 

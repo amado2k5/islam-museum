@@ -30,4 +30,4 @@ Madhhab kaydının özeti, dört okulun metne dayalı bağımsız akıl yürütm
 - [[concept/muezzin|Müezzin]]: camiden ezan çıkaran kişi.
 
 ## Bunu dene
-Okulu [[concept/madhhab|]], [[concept/imam-masjid|imamı ve]] müezzini [[concept/muezzin|okuyun]]. Her rol veya okul için kısa bir kart yazın: kimlerle ilgilendiği, ne yaptığı ve kaynağın hangi din koluna atıfta bulunduğu.
+Okulu, [[concept/imam-masjid|imamı ve]] müezzini [[concept/muezzin|okuyun]]. Her rol veya okul için kısa bir kart yazın: kimlerle ilgilendiği, ne yaptığı ve kaynağın hangi din koluna atıfta bulunduğu.

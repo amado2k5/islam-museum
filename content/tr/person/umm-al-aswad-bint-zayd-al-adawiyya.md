@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/umm-al-aswad-bint-zayd-al-adawiyya.md}
 ---
 ## Özet
-um al-Aswad bint Zayd al-'Adeway, Basra halkı arasında Banu Adi'den bir ibadet edendi [[place/basra|]]. İbn al-Jawzi onun [[work/sifat-al-safwa|hakkında 'Sifat al-Safwa]]' (biyografi 591) adlı eserinde yazdı ve Mu [[person/muadha-al-adawiyya|'adh al-'Adawiya]] ona baktı. {cite:sifat-al-safwa-tartusi-2012 p.710}
+um al-Aswad bint Zayd al-'Adeway, Basra halkı arasında Banu Adi'den bir ibadet edendi. İbn al-Jawzi onun [[work/sifat-al-safwa|hakkında 'Sifat al-Safwa]]' (biyografi 591) adlı eserinde yazdı ve Mu [[person/muadha-al-adawiyya|'adh al-'Adawiya]] ona baktı. {cite:sifat-al-safwa-tartusi-2012 p.710}
 
 ## Muadh'ın Vasiyeti
 Ebu Abdurrahman el-Sulami'den rivayet edilmiştir ki, Mu'adhah ona şöyle demiştir: Yasak yiyeceklerle emzirmemi bozma, çünkü seni emzirirken emzirdiğimde emzirdim, ta ki yasal yemeye kadar. O yüzden sadece yasal olanı yemeye çalış, belki efendine hizmet edip onun emriyle yetinebilirsin. Ümmü Esved derdi ki: Hiçbir şüphe yemedim, sadece bir zorunlu eylemi ya da kalbimden bir gül kaçırdım. {cite:sifat-al-safwa-tartusi-2012 p.710}

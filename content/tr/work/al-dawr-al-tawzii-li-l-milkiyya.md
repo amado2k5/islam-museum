@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-"İslami Ekonomide Mülkiyetin Dağıtım Rolü: Karşılaştırmalı Bir Çalışma", Cezayir'in Batna şehrindeki Hadj Lakhdar Üniversitesi Şeriat Bölümü'nden İslami Ekonomi alanında yüksek lisans derecesi almak için sunulan bir tezdir. 2006-2007 akademik yılında Dr. Jamal Laamara'nın danışmanlığında [[person/al-tahir-qana|Taher Qana tarafından hazırlanmış ve 27 Şubat 2008'de savunulmuştur. {cite:dawr-tawzii-milkiyya-qana-2007 p.1} {cite:dawr-tawzii-milkiyya-qana-2007 p.220}]]
+"İslami Ekonomide Mülkiyetin Dağıtım Rolü: Karşılaştırmalı Bir Çalışma", Cezayir'in Batna şehrindeki Hadj Lakhdar Üniversitesi Şeriat Bölümü'nden İslami Ekonomi alanında yüksek lisans derecesi almak için sunulan bir tezdir. 2006-2007 akademik yılında Dr. Jamal Laamara'nın danışmanlığında Taher Qana tarafından hazırlanmış ve 27 Şubat 2008'de savunulmuştur. {cite:dawr-tawzii-milkiyya-qana-2007 p.1} {cite:dawr-tawzii-milkiyya-qana-2007 p.220}
 
 ## Konusu ve metodolojisi
 

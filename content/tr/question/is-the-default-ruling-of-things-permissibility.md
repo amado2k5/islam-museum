@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Al-Shawkani [[person/al-shawkani|, "]] Irshad al-Fuhul [[work/irshad-al-fuhul|"u iki konuyu içeren bir sonuca imza atıyor: Birincisi, anlaşmazlık olduğu ve bunun ya da türünün izin verilebilirlik, yasak veya durdurulma olduğunu belirten kanıt bulunmadığında varsayılan durum mudur? {cite:irshad-al-fuhul-dar-al-fikr p.286} Bunu, aklın mükemmellik ve eksiklik özellikleri gibi bazı şeyleri algıladığı konusunda bir tartışma olmadığını ve kararlarının algıları göz önüne alındığında Şeriat hükümlerine benzer beş olduğunu belirterek başlar: borç hükmünde zorunluluk, adaletsizlik olarak yasaklama, iyilikten tavsiye, kötü ahlaktan hoşlanmamaktan ve sahibin mülküne olan tutumundan ziyade bulunur. {cite:irshad-al-fuhul-dar-al-fikr p.286}]]
+Al-Shawkani [[person/al-shawkani|, "]] Irshad al-Fuhul "u iki konuyu içeren bir sonuca imza atıyor: Birincisi, anlaşmazlık olduğu ve bunun ya da türünün izin verilebilirlik, yasak veya durdurulma olduğunu belirten kanıt bulunmadığında varsayılan durum mudur? {cite:irshad-al-fuhul-dar-al-fikr p.286} Bunu, aklın mükemmellik ve eksiklik özellikleri gibi bazı şeyleri algıladığı konusunda bir tartışma olmadığını ve kararlarının algıları göz önüne alındığında Şeriat hükümlerine benzer beş olduğunu belirterek başlar: borç hükmünde zorunluluk, adaletsizlik olarak yasaklama, iyilikten tavsiye, kötü ahlaktan hoşlanmamaktan ve sahibin mülküne olan tutumundan ziyade bulunur. {cite:irshad-al-fuhul-dar-al-fikr p.286}
 
 ## Sözler
 

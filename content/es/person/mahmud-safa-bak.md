@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 Comandante de la guarnición otomana en Tlemcen {cite:dawlat-uthmaniyya-salabi p. 244}.
 
 ## El stand
-Cuando el ejército de [[person/muhammad-al-shaykh-al-sadi|Muhammad al-Shaykh entró en Tlemcen sin ser advertido, su guarnición resistió a los Sa'dis hasta que el ataque fue contenido {cite:dawlat-uthmaniyya-salabi p. 244}]].
+Cuando el ejército de Muhammad al-Shaykh entró en Tlemcen sin ser advertido, su guarnición resistió a los Sa'dis hasta que el ataque fue contenido {cite:dawlat-uthmaniyya-salabi p. 244}.

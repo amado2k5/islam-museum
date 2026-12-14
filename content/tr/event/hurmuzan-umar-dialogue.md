@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/hurmuzan-umar-dialogue.md}
 ---
 ## Özet
-El-Hurmuzan [[person/hormuzan|]] Medine'de [[person/umar-ibn-al-khattab|Ömer]]'e esir [[place/medina|alındı ve]] onu [[person/anas-ibn-malik|getiren kişi Anas ibn Malik]]'ti. El-Baladhuri'nin anlattığı budur. {cite:futuh-buldan-maarif-1407}
+El-Hurmuzan Medine'de [[person/umar-ibn-al-khattab|Ömer]]'e esir [[place/medina|alındı ve]] onu [[person/anas-ibn-malik|getiren kişi Anas ibn Malik]]'ti. El-Baladhuri'nin anlattığı budur. {cite:futuh-buldan-maarif-1407}
 
 ## Diyalog
 Ömer El-Hurmzan'a dedi ki: Konuş. Sordu: Yaşayanların sözleri mi yoksa ölülerin sözleri mi? Ömer dedi ki: Sorun değil. El-Hurmizan, Arap olmayanların Tanrı yanlarında olmadıkça Araplara saldırdığını belirtti. Sonra Ömer Anas'tan kendisi hakkında fikrini sordu, Anas ise onun halkın başına bela olduğunu; onu öldürseydi, hayattan umutsuzluklarını kaybedeceklerini söyledi, bu yüzden kavgaları şiddetlendi, utanırlarsa ise kıskandılar. {cite:futuh-buldan-maarif-1407}

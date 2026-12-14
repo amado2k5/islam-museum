@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-"Moz", 2022'ye kadar "Mozmatch" olarak bilinen bir uygulama, 2015 yılında [[person/shahzad-younas|Shehzad Younis tarafından kurulan ve Londra'nın Aldgate bölgesinde bulunan Müslümanlara evlilik amaçlı bir flört]] uygulamasıdır. Müslüman bekarların dini ve kültürel gelenekleri içinde evlilik partneri bulmalarına yardımcı olmak için tasarlanmıştır. {cite:wikipedia-muzz-en}
+"Moz", 2022'ye kadar "Mozmatch" olarak bilinen bir uygulama, 2015 yılında Shehzad Younis tarafından kurulan ve Londra'nın Aldgate bölgesinde bulunan Müslümanlara evlilik amaçlı bir flört uygulamasıdır. Müslüman bekarların dini ve kültürel gelenekleri içinde evlilik partneri bulmalarına yardımcı olmak için tasarlanmıştır. {cite:wikipedia-muzz-en}
 
 ## Köken
 

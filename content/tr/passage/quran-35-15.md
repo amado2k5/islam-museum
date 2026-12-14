@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fatir suresinin 15 [[passage/quran-35|]]. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
+Fatir suresinin 15. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 45 ayetten 15. ayet. Metin Mushaf Tazil al-Mujjad'dan korunmuş olup burada yeniden yazılmamıştır.

@@ -14,7 +14,7 @@ Meryem'in meleği, ona insan olarak görünen ve ona iyi bir çocuk müjdesini v
 - [[passage/quran-19-17|Meryem 17]] — ve onda krallık ona mükemmel bir insan olarak göründü {cite:tanzil-quran}.
 - [[passage/quran-19-18|Meryem 18]], [[passage/quran-19-19|Meryem 19]], [[passage/quran-19-20|Meryem 20]], [[passage/quran-19-21|Meryem 21]], Meryem [[passage/quran-19-22|22]]: Meryem ve Müjde hikayesi bağlamında {cite:tanzil-quran}.
 - [[passage/quran-3-42|Al-Imran 42]] — ve içinde İsa'nın müjdesi vardır {cite:tanzil-quran}.
-- [[passage/quran-3-43|El-İmran 43]], [[passage/quran-3-44|İmran 44]], [[passage/quran-3-45|İmran 45]], [[passage/quran-3-46|İmran 46]], İmran 47 [[passage/quran-3-47|: El-İmran {cite:tanzil-quran} Meryem'in hikayesi bağlamında]].
+- [[passage/quran-3-43|El-İmran 43]], [[passage/quran-3-44|İmran 44]], [[passage/quran-3-45|İmran 45]], [[passage/quran-3-46|İmran 46]], İmran 47 [[passage/quran-3-47|: El-İmran]] {cite:tanzil-quran} Meryem'in hikayesi bağlamında.
 
 ## Hadislerde
 - [[passage/quran-19-17|Meryem 17]] 'de, "ruhumuz" ona insan olarak yeniden doğdu — ve özür yorumlarında ruh Cebrail'dir {cite:tafsir-ibn-kathir}.

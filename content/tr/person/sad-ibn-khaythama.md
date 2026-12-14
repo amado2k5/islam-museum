@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/sad-ibn-khaythama|Ebu Haýthamah olarak bilinen Sa'd ibn Khaythama]] ibn al-Harith al-Ansari al-Awsi, Uqbah'ın {cite:ibn-hajar-isaba p.554} liderlerinden biriydi. İbn İshak, [[person/kaab-ibn-malik|Ka'b bin Malik]]'ten zinciriyle Peygamber'in Akeba [[event/pledges-of-aqaba|gecesi şöyle dediğini anlattı: "Aranızdan bana on iki kaptan getirin," ve şöyle der: "Banu Amr ibn Awf'un lideri Sa'd ibn Khaythamah'tı" {cite:ibn-hajar-isaba p.554}]].
+[[person/sad-ibn-khaythama|Ebu Haýthamah olarak bilinen Sa'd ibn Khaythama]] ibn al-Harith al-Ansari al-Awsi, Uqbah'ın {cite:ibn-hajar-isaba p.554} liderlerinden biriydi. İbn İshak, [[person/kaab-ibn-malik|Ka'b bin Malik]]'ten zinciriyle Peygamber'in Akeba gecesi şöyle dediğini anlattı: "Aranızdan bana on iki kaptan getirin," ve şöyle der: "Banu Amr ibn Awf'un lideri Sa'd ibn Khaythamah'tı" {cite:ibn-hajar-isaba p.554}.
 
 ## Kuzgun Evi
 İbn İshaq şöyle dedi: Peygamber, Kultum bin Hiddam'da Kuba'ya yerleşti ve oradan ayrıldığında, 'Bayt al-Ghurab' {cite:ibn-hajar-isaba p.554} olarak adlandırılan Sa'd bin Kheythamah'ın evinde halkla birlikte otururdu.

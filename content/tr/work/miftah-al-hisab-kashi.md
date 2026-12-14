@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-[[person/al-kashi|Maktotter'in astronomi, haritacılık, mimarlık, muhasebe ve ticaret alanlarında sunduğu eğitim kitabı Hesaplamanın Anahtarı adlı kitabın yazarı Al-Kashi. 1427'de tamamlandı ve Old-Samblonius (830 Hicri) anılmaktadır. Okuyucu kitlesinin çeşitliliğini, yazarın bahsedilen tüm meslekleri uyguladığının ya da tüm bu kategorilerin aynı versiyonu kullandığının kanıtı olarak kabul etmiyoruz {cite:kashi-mactutor Key} {cite:dold-samplonius-muqarnas-1992 p196}]].
+Maktotter'in astronomi, haritacılık, mimarlık, muhasebe ve ticaret alanlarında sunduğu eğitim kitabı Hesaplamanın Anahtarı adlı kitabın yazarı Al-Kashi. 1427'de tamamlandı ve Old-Samblonius (830 Hicri) anılmaktadır. Okuyucu kitlesinin çeşitliliğini, yazarın bahsedilen tüm meslekleri uyguladığının ya da tüm bu kategorilerin aynı versiyonu kullandığının kanıtı olarak kabul etmiyoruz {cite:kashi-mactutor Key} {cite:dold-samplonius-muqarnas-1992 p196}.
 
 ## Kitap Yapımı ve Aritmetik Alanı
 
@@ -18,7 +18,7 @@ Mactotter, ondalık kesirleri ve kök çıkarımını sunar, Kashi'yi kesirlerin
 
 ## Muqarnas ölçümü
 
-Muqarnalar için standart ölçü kartı [[invention/kashi-muqarnas-mensuration|belirli bir prosedürü gösterir: birleşik bir ölçek, parça türlerini saymak, yüzeyler, tavanlar ve ara elemanların eklenmesi, ardından birimlerin tam olarak dönüştürülmesi. Prosedür basit, kil, kemerli ve shirazi arasında değişir. Eğriler, inşaatçılar için döşeme yönteminin ortalama katsayısını içerir; her şekil için mutlak hassasiyet yasası yoktur {cite:dold-samplonius-muqarnas-1992 pp209-221}]].
+Muqarnalar için standart ölçü kartı belirli bir prosedürü gösterir: birleşik bir ölçek, parça türlerini saymak, yüzeyler, tavanlar ve ara elemanların eklenmesi, ardından birimlerin tam olarak dönüştürülmesi. Prosedür basit, kil, kemerli ve shirazi arasında değişir. Eğriler, inşaatçılar için döşeme yönteminin ortalama katsayısını içerir; her şekil için mutlak hassasiyet yasası yoktur {cite:dold-samplonius-muqarnas-1992 pp209-221}.
 
 Eleştiri duyurulur: Projeksiyon ile yüzey arasında bir çatışma, bazı yeniden hesaplanan değerlerde farklılıklar vardır ve araştırmacının bazı değerlerin türetilişini bilmediğini belirtmesi vardır. Modern yeniden hesaplama, sanki karodan alınmış bir metinmiş gibi geriye dönük olarak yeniden yazılmaz. Bu, inanç veya kitabın değerinin silinmesi hakkında bir tartışma anlamına gelmez; bu, kanıtların ve sınırlarının bir tanımıdır {cite:dold-samplonius-muqarnas-1992 pp211-and217-221}.
 
@@ -30,6 +30,6 @@ Kitabın zanaatı hesaplamayla ilişkilendirme yeteneği, birim ve parça tanım
 
 ## Genel köklerin çıkarılması
 
-Genel kök kartı, [[invention/kashi-general-root-extraction|]] muqarnalardan ve derece sinüs probleminden bağımsız bir konu ekler. Mactotter, Ruffini ve Horner yöntemiyle yapılan Locke karşılaştırmasını hatırlatır, ardından Rashid'in al-Karji ve al-Samuel okulundaki kökenini korur. Iranica, genel köklerin çıkarımını, yani kuadratik durumu, belirli bir iletim zincirini kanıtlamayan bir Çin bağlantısına atfedilen olasılıkla sunar. Oran iyileştirilir ve birleştirilir, ilk kök veya tüm cebir algoritmaları değil {cite:kashi-mactutor root-extraction} {cite:iranica-kashi calculation}.
+Genel kök kartı, muqarnalardan ve derece sinüs probleminden bağımsız bir konu ekler. Mactotter, Ruffini ve Horner yöntemiyle yapılan Locke karşılaştırmasını hatırlatır, ardından Rashid'in al-Karji ve al-Samuel okulundaki kökenini korur. Iranica, genel köklerin çıkarımını, yani kuadratik durumu, belirli bir iletim zincirini kanıtlamayan bir Çin bağlantısına atfedilen olasılıkla sunar. Oran iyileştirilir ve birleştirilir, ilk kök veya tüm cebir algoritmaları değil {cite:kashi-mactutor root-extraction} {cite:iranica-kashi calculation}.
 
 Bu ikincil hesaplamalar okundu, orijinal Arapça bölüm veya Loki ve Rashid'in bağımsız olarak değil; özet, saha koruması nedeniyle engellendi ve oynatılamayan film okunamaz. Buluş kartında küp ve tam sayıların sayılması modern bir müze örneğidir, el yazması tablosunun yeniden inşası değil. Kitabın tamamlanma tarihi, her prosedürün keşif tarihiyle {cite:kashi-mactutor Key-and-roots} eşit değildir.

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ## Visión general
 Alejandría, en árabe al-Iskandariyya, fue el principal puerto marítimo de Egipto y, en tiempos ptolemaicos, la segunda ciudad del mundo. Se encuentra en el Mediterráneo, en el ángulo occidental del delta del Nilo, y es uno de los pocos puertos importantes en la costa africana de ese mar. La Enciclopedia del Islam afirma que fue fundada en el 332 a.C. por [[person/al-iskandar-al-maqduni|Alejandro Magno]], y que cuando pasó a manos árabes su gloria había disminuido, pero seguía siendo una ciudad grande y espléndida. {cite:encyclopaedia-of-islam-2 vol. 4 p. 145}
 
-Antes de [[place/al-fustat|que Fustat fuera fundado fue la sede del gobierno en Egipto, y al-Maqrizi informa que permaneció como una casa de sabiduría y un centro de sabiduría hasta que los musulmanes la tomaron. {cite:khitat-maqrizi-1998 p.422}]]
+Antes de que Fustat fuera fundado fue la sede del gobierno en Egipto, y al-Maqrizi informa que permaneció como una casa de sabiduría y un centro de sabiduría hasta que los musulmanes la tomaron. {cite:khitat-maqrizi-1998 p.422}
 
 ## La toma de control árabe
 La ciudad fue entregada a los árabes en 21/642, y un número considerable de griegos la abandonaron. Los nuevos gobernantes no molestaron a los habitantes. La enciclopedia considera que la conocida historia del incendio de la gran biblioteca por orden del califa [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], contada por un autor árabe de los siglos VII/XIII, no puede considerarse histórica. {cite:encyclopaedia-of-islam-2 vol. 4 p. 145}

@@ -8,10 +8,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mizan [[person/al-dhahabi|al-I'tidal]]'da el-Dhahabi [[work/mizan-al-itidal|tarafından bilgi kaplarından biri, kendisinde doğru ve kötü ezberlenen Qays ibn al-Rabi'al-Asadi al-Kufi]] 'dir. {cite:mizan-itidal-bijawi-v3 p. 393} Öğretmenlerinin isteği için övgüsünün farklılaştığı ve eleştirmenlerin ezberlemesine yönelik temkinli olduğu örneklerden biridir.
+Mizan [[person/al-dhahabi|al-I'tidal]]'da el-Dhahabi tarafından bilgi kaplarından biri, kendisinde doğru ve kötü ezberlenen Qays ibn al-Rabi'al-Asadi al-Kufi 'dir. {cite:mizan-itidal-bijawi-v3 p. 393} Öğretmenlerinin isteği için övgüsünün farklılaştığı ve eleştirmenlerin ezberlemesine yönelik temkinli olduğu örneklerden biridir.
 
 ## Mobil öğrenci
-Qarad dedi ki: [[person/shuba-ibn-al-hajjaj|Şube'nin]] şöyle dediğini duydum: Kufa'da yaşlı bir adama hiç rastlamadık, sadece ondan önce gelen Kays'ı bulduk; ona Kays Gezgin derdik. {cite:mizan-itidal-bijawi-v3 p. 393} Şerik dedi [[person/sharik-ibn-abdallah|]] ki: Kufe'de büyüyen herkes, hadisi Kays'tan daha çok dileşir. Defin günü ondan anlatılmıştı: Onun gibi kimse geride kalmadı. {cite:mizan-itidal-bijawi-v3 p. 394} Şube derdi ki: Size Kays, ve Yahya al-Qattan onun hakkında söylediklerini eleştirdi. {cite:mizan-itidal-bijawi-v3 p. 394} [[person/abu-dawud-al-tayalisi|Basra'da Ebu Davud el-Tayalisi toplantısında bazı]] kişiler 'Ona ihtiyacımız yok' dedi, dedi ki: Yaz, çünkü göğsümde yedi bin dolar akıyor. {cite:mizan-itidal-bijawi-v3 p. 394}
+Qarad dedi ki: [[person/shuba-ibn-al-hajjaj|Şube'nin]] şöyle dediğini duydum: Kufa'da yaşlı bir adama hiç rastlamadık, sadece ondan önce gelen Kays'ı bulduk; ona Kays Gezgin derdik. {cite:mizan-itidal-bijawi-v3 p. 393} Şerik dedi ki: Kufe'de büyüyen herkes, hadisi Kays'tan daha çok dileşir. Defin günü ondan anlatılmıştı: Onun gibi kimse geride kalmadı. {cite:mizan-itidal-bijawi-v3 p. 394} Şube derdi ki: Size Kays, ve Yahya al-Qattan onun hakkında söylediklerini eleştirdi. {cite:mizan-itidal-bijawi-v3 p. 394} [[person/abu-dawud-al-tayalisi|Basra'da Ebu Davud el-Tayalisi toplantısında bazı]] kişiler 'Ona ihtiyacımız yok' dedi, dedi ki: Yaz, çünkü göğsümde yedi bin dolar akıyor. {cite:mizan-itidal-bijawi-v3 p. 394}
 
 ## Eleştirmenlerin Anlaşmazlığı
 :::perspectives

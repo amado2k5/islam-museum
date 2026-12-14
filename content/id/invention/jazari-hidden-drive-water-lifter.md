@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Ringkasan
 
-Seekor sapi tampak seperti sedang berputar untuk memutar poros, tetapi di sini sapi itu berwarna kayu dan ringan, dan lengannya membawanya agar kakinya tidak menyentuh platform; air adalah yang menggerakkan mesin {cite:jazari-hill-1974 pp.182–183}. [[person/al-jazari-engineer|Pada bagian ketiga bagian pengangkatan air, Al-Jazari menggambarkan sebuah]] baskom di bawahnya sebuah roda dan mesin tersembunyi, dan di atasnya sebuah traktor yang naik bersama air ke saluran {cite:jazari-hill-1974 pp.182–183}. Struktur ini menggabungkan pengangkatan dan presentasi visual, bukan gaya hewan dan gerakan konstan. Untuk memahaminya, kita membutuhkan dua pertanyaan terpisah: apa yang bergerak di depan mata, dan apa yang menyediakan energi untuk bergerak? Jawaban untuk yang pertama tidak cukup bukti untuk yang kedua.
+Seekor sapi tampak seperti sedang berputar untuk memutar poros, tetapi di sini sapi itu berwarna kayu dan ringan, dan lengannya membawanya agar kakinya tidak menyentuh platform; air adalah yang menggerakkan mesin {cite:jazari-hill-1974 pp.182–183}. Pada bagian ketiga bagian pengangkatan air, Al-Jazari menggambarkan sebuah baskom di bawahnya sebuah roda dan mesin tersembunyi, dan di atasnya sebuah traktor yang naik bersama air ke saluran {cite:jazari-hill-1974 pp.182–183}. Struktur ini menggabungkan pengangkatan dan presentasi visual, bukan gaya hewan dan gerakan konstan. Untuk memahaminya, kita membutuhkan dua pertanyaan terpisah: apa yang bergerak di depan mata, dan apa yang menyediakan energi untuk bergerak? Jawaban untuk yang pertama tidak cukup bukti untuk yang kedua.
 
 ## Apa itu
 

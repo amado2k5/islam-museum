@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/al-hadi-sermon-on-intention-and-self-training-and-his-remark-on-dress-286.md}
 ---
 ## Özet
-Muhammed bin Ubeyd Allah [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|]], Yahya ibn al-Hüseyin'in insanlara [[person/al-hadi-yahya-al-rassi|vaaz verdiğini ancak hepsini ezberlemediğini {cite:sira-hadi-ila-al-haqq p.123} anlatır. Rapor, imamın takipçileri tarafından Zeydi'nin anlatımıdır ve orijinal kenar boşlukta başlık 'Onu giysiyle azarlar' {cite:sira-hadi-ila-al-haqq p.124} olarak belirtilir; İmam'a atfedilen sözler anlatıcıları tarafından aktarılır]].
+Muhammed bin Ubeyd Allah, Yahya ibn al-Hüseyin'in insanlara [[person/al-hadi-yahya-al-rassi|vaaz verdiğini ancak hepsini ezberlemediğini]] {cite:sira-hadi-ila-al-haqq p.123} anlatır. Rapor, imamın takipçileri tarafından Zeydi'nin anlatımıdır ve orijinal kenar boşlukta başlık 'Onu giysiyle azarlar' {cite:sira-hadi-ila-al-haqq p.124} olarak belirtilir; İmam'a atfedilen sözler anlatıcıları tarafından aktarılır.
 
 ## Saf niyet
 Öğütler arasında şöyle dedi: Sırlarında ve kamusal alanda Allah'tan kork, Allah'la iş birliği yap. Bir şey yaparsan, Allah için samimi ol. Bir silah takıyorsan, niyetin onun Allah'a ait olmasıdır. Hayvanı beslersen onun Allah için olduğunu düşün. Biriniz herhangi bir yöne giderse, niyetini Allah'a yapsın. Yaptığınız her işte İslam'ın {cite:sira-hadi-ila-al-haqq p.123} {cite:sira-hadi-ila-al-haqq p.124} doğruluğundan yanaysasınız.

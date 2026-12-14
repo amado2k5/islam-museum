@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/ibana-al-kubra-ibn-batta.md}
 ---
 ## Özet
-"El-İbanah 'an Şeriat el-Mezhebi el-Neciye ve Suçlu Mezheplerden Kaçınma" adlı eser, Ebu Abdullah [[person/ibn-batta-al-ukbari-ubayd-allah|bin Betta el-Ekbari el-Hanbali tarafından yazılan, hadis halkının yöntemine göre bir inanç üzerine bir]] kitaptır. Bu kitapta, hadisleri ve gelenekleri iman bölümlerinde aktarma zincirleriyle anlatır ve onlardan farklı mezhebleri çürütür. {cite:ibana-kubra-muti-iman p. 48} {cite:ibana-kubra-muti-iman p. 49}
+"El-İbanah 'an Şeriat el-Mezhebi el-Neciye ve Suçlu Mezheplerden Kaçınma" adlı eser, Ebu Abdullah bin Betta el-Ekbari el-Hanbali tarafından yazılan, hadis halkının yöntemine göre bir inanç üzerine bir kitaptır. Bu kitapta, hadisleri ve gelenekleri iman bölümlerinde aktarma zincirleriyle anlatır ve onlardan farklı mezhebleri çürütür. {cite:ibana-kubra-muti-iman p. 48} {cite:ibana-kubra-muti-iman p. 49}
 
 ## Adı
 Adı, Timuri Kütüphanesi el yazmasının her bölümünün başında ve sonunda ve Zahiriyya el yazmasının bazı bölümlerinin başında "El-İbanah 'an Şeriat el-Siraq el-Neciyye ve Suçlu Mezheplerden Kaçınma" olarak geçer. {cite:ibana-kubra-muti-iman p. 31} Çevirmenler, yazarın kısa ve özlü eseri "El-Şerh wa el-İbanah 'ala Usul al-Sunnah wa el-Diyanah" adlı eserden ayırt etmek için "Büyük İbanah" derler; ve eğer "El-İbanah" adı İbn Batta'ya verilmişse, İbn Teymiyye ve İbn el-Kayyim'in aktarımlarında yaptığı gibi bu büyük isim anlamına gelir. {cite:ibana-kubra-muti-iman p. 32}

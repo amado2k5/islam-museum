@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fussilat Suresi [[passage/quran-41|'nin 32. ayeti, Mekke suresidir. {cite:tanzil-quran}]]
+Fussilat Suresi [[passage/quran-41|'nin 32. ayeti, Mekke suresidir.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Sure'nin 54 ayetinden 32. ayeti. Metin Mushaf Tazil Al-Mujaddam'dan korunmuş olup burada yeniden yazılmamıştır.

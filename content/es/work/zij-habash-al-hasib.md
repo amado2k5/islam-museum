@@ -21,7 +21,7 @@ El primer Sindhind zij y el pequeño o Shah zij se describen en un contexto dife
 
 Charette interpreta la introducción como un programa para revisar las observaciones de mumtahan tras la muerte de Ma'mun, incluyendo observaciones del Sol, la Luna y los planetas. Las fechas 849, 860 y 868, junto con una oblicuidad entre 868 y 869, respaldan su argumento de finalización posterior a 869. Este es el razonamiento de la investigación moderna, no un colofón que hayamos examinado. Ninguna fecha de observación individual se convierte en el año de composición de cada capítulo {cite:habash-charette-bea observations and chronology}.
 
-El relato describe tablas auxiliares de jadwal al-taqwim, procedimientos de cálculo y parámetros revisados dentro de un marco ptolemaico. El registro de la tabla sombra [[invention/habash-shadow-tables|]] se conecta con este amplio programa a través de la descripción de TDV, no insertando nuestro ejemplo de escuela moderna en una celda zij ni nombrando un folio no verificado {cite:habash-charette-bea auxiliary tables} {cite:tdv-habash-fazlioglu trigonometry}.
+El relato describe tablas auxiliares de jadwal al-taqwim, procedimientos de cálculo y parámetros revisados dentro de un marco ptolemaico. El registro de la tabla sombra se conecta con este amplio programa a través de la descripción de TDV, no insertando nuestro ejemplo de escuela moderna en una celda zij ni nombrando un folio no verificado {cite:habash-charette-bea auxiliary tables} {cite:tdv-habash-fazlioglu trigonometry}.
 
 ## Testigos y recepción
 

@@ -22,7 +22,7 @@ Kapı üç tipi birleştirir:
 Müze, kapıda [[concept/ahlam|rüyalar]], [[concept/mubashshirat|kutsal haberler]], [[concept/ahlam-al-anbiya|kehanet rüyaları]] ve [[concept/ihtilam|rüyalar dahil tüm hikayeleri sergiler]].
 
 ## Anlatılan Vizyonlar
-Bu bölümün en ünlü yönleri arasında [[passage/bukhari-3681|Peygamber'in süt vizyonu]] {cite:sahih-al-bukhari}, [[passage/bukhari-3680|Ömer'in cennetteki sarayı]] {cite:sahih-al-bukhari}, [[passage/muslim-2479|İbn Ömer'in İstibraq]] {cite:sahih-muslim} vizyonu, [[passage/muwatta-1-172|İbn Zeyd'in ezan vizyonu]], Aişe [[passage/muwatta-2-623|'nin üç ay vizyonu]], [[passage/muwatta-31-2666|Kabe ve Mesih]] {cite:muwatta-maruf-1997} ve [[passage/muwatta-5-894|Leylat Kadir'in {cite:muwatta-maruf-1997 p.429} vizyonu]] yer alır.
+Bu bölümün en ünlü yönleri arasında [[passage/bukhari-3681|Peygamber'in süt vizyonu]] {cite:sahih-al-bukhari}, [[passage/bukhari-3680|Ömer'in cennetteki sarayı]] {cite:sahih-al-bukhari}, [[passage/muslim-2479|İbn Ömer'in İstibraq]] {cite:sahih-muslim} vizyonu, [[passage/muwatta-1-172|İbn Zeyd'in ezan vizyonu]], Aişe [[passage/muwatta-2-623|'nin üç ay vizyonu]], [[passage/muwatta-31-2666|Kabe ve Mesih]] {cite:muwatta-maruf-1997} ve [[passage/muwatta-5-894|Leylat Kadir'in]] {cite:muwatta-maruf-1997 p.429} vizyonu yer alır.
 
 ## Kitaptan Tefsir Kitaplarına
 Bu bölüm, rüyalarda ulaşan en büyük hadis olduğundan, bunun için bağımsız ifade kitapları derlenmiştir; bunların en ünlüsü [[work/tafsir-al-ahlam-ibn-sirin|İbn Sirin'e]] atfedilen [[person/muhammad-ibn-sirin|rüyaların yorumudur]]. Müze, [[concept/tafsir-al-ahlam-al-yawm|bugün rüya yorumu tartışmasını gözden]] geçirmektedir.

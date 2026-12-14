@@ -29,4 +29,4 @@ Defter, bir kişinin eylemdeki payı için iki sünnet formu verir; her biri ken
 - [[concept/ilm-al-kalam|Kalam (İslami Teoloji]]): Ahmad Amin'in modern bilimin ortaya çıkış nedenlerini, kader ve özgür irade konularını sunması.
 
 ## Bunu dene
-Kader defterinde [[concept/qadar|İbn Teymiyye ve İbn Kudame'ye atfedilen şeyleri okudu. Her birinin söylediklerini iki sütunlu bir tabloya koydu, yanında kitabın adı yer aldı]].
+Kader defterinde İbn Teymiyye ve İbn Kudame'ye atfedilen şeyleri okudu. Her birinin söylediklerini iki sütunlu bir tabloya koydu, yanında kitabın adı yer aldı.

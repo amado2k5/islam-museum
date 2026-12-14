@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi'nin satışa [[group/general-iftaa-department-jordan|hazırlanan dairelerin ticari tekliflerde her yıl zekat gerektirdiğini, ancak inşaat o kadar gecikirse ki sahibi bunları elden çıkaramazsa, zekatın yıllık ödenmediği ve]] Maliki mezhebine göre bir yıl boyunca satıldığında zekatın ödendiği bir sorun yaşanmış bir konut projesiyle ilgili bir soru [[group/maliki-madhhab|. {cite:aliftaa-jo fatwa 4420}]]
+Ürdün Genel Fetva Dairesi'nin satışa hazırlanan dairelerin ticari tekliflerde her yıl zekat gerektirdiğini, ancak inşaat o kadar gecikirse ki sahibi bunları elden çıkaramazsa, zekatın yıllık ödenmediği ve Maliki mezhebine göre bir yıl boyunca satıldığında zekatın ödendiği bir sorun yaşanmış bir konut projesiyle ilgili bir soru [[group/maliki-madhhab|.]] {cite:aliftaa-jo fatwa 4420}
 
 ## Soru
 

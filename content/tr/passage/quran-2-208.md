@@ -20,4 +20,4 @@ El-Taberi, seçimini açıklarken Tanrı'nın bazı durumlarda Peygamberi'nin k�
 
 'Hepsi' ifadesi: Katadah (4020), Al-Suddi (4021), Al-Rabi (4022), Mücahit (4023), İbn Abbas (4024) ve İbn Zayd (4025) gibi tüm mutabakatlar anlamına gelir. Tüm priklerle savaşırken tövbe ayetini (9:36) ve Al-Dhahhak'ı (4026) aktardı. {cite:tafsir-tabari-shakir-v04 p. 257} {cite:tafsir-tabari-shakir-v04 p. 258}
 
-2:208 [[passage/quran-2-208|'deki "El-Tabari" ifadesi şudur: İnan, İslam'ın tüm kanunlarına göre hareket et ve ona sözle ve eylemle inanmaya başla, Şeytan'ın yollarını ve etkilerini terk et; onun yolu, İslam'ın hüküm ve yasalarına, Şabat da dahil olmak üzere ve İslam dinine aykırı diğer milletlerin tüm geleneklerine aykırıdır. {cite:tafsir-tabari-shakir-v04 p. 258}]]
+2:208 'deki "El-Tabari" ifadesi şudur: İnan, İslam'ın tüm kanunlarına göre hareket et ve ona sözle ve eylemle inanmaya başla, Şeytan'ın yollarını ve etkilerini terk et; onun yolu, İslam'ın hüküm ve yasalarına, Şabat da dahil olmak üzere ve İslam dinine aykırı diğer milletlerin tüm geleneklerine aykırıdır. {cite:tafsir-tabari-shakir-v04 p. 258}

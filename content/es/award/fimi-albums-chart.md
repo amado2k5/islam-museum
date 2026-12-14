@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 La lista italiana de álbumes la elabora FIMI, la federación fundada en 1992 cuando las grandes discográficas abandonaron la asociación anterior; en septiembre de 1994 anunció una lista de álbumes para sustituir las listas que consideraba poco fiables, y publicó la primera el 7 de marzo de 1995. {cite:wikipedia-fimi-en} {cite:wikidata-fimi}
 
 ## En el museo
-El museo registra el pico de un álbum en esta lista, según lo indican las tablas de sus fuentes, y nunca clasifica las obras por gusto: An Other Cup, de Yusuf Islam [[work/an-other-cup-yusuf|]], alcanzó el número 22 allí en 2006. {cite:wikipedia-an-other-cup-en}
+El museo registra el pico de un álbum en esta lista, según lo indican las tablas de sus fuentes, y nunca clasifica las obras por gusto: An Other Cup, de Yusuf Islam, alcanzó el número 22 allí en 2006. {cite:wikipedia-an-other-cup-en}
 
 ## Referencias
 - Wikipedia en inglés, 'Federación Italiana de la Industria Musical', revisión 1383442744. {cite:wikipedia-fimi-en}

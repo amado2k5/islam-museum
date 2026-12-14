@@ -10,5 +10,5 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Kutsal Camii, Kabe'yi barındıran Mekke Camidi'dir ve Müslümanların kıblesi ile Hac ve Umre ayinlerinin yapıldığı yerdir.
 
 ## Detaylar
-Kabe, [[building/masjid-al-haram|]] Mekke [[place/mecca|'deki Kutsal Camii'nin içinde]] yer alır; burada cemaat namazı yapılır ve Tevaf [[practice/tawaf|Tevaf]] kılınır.
+Kabe, Mekke [[place/mecca|'deki Kutsal Camii'nin içinde]] yer alır; burada cemaat namazı yapılır ve Tevaf [[practice/tawaf|Tevaf]] kılınır.
 Giriş, caminin yapımını ve [[building/kaaba|Kabe]] 'nin içindeki konumunu gösterir.

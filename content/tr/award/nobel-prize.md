@@ -16,7 +16,7 @@ Nobel Ödülleri, Nobel Vakfı tarafından yönetilen ve 'insanlığa en büyük
 1901 ile 2026 yılları arasında, beş ödül ve Ekonomi Ödülü 1.180 birey ve kuruluşa 633 kez verildi. {cite:wikipedia-nobel-prize-en} En genç kazanan, 2014 yılında on yedi yaşında Barış Ödülü'nü alan Malala Yousafzai oldu. {cite:wikipedia-nobel-prize-en}
 
 ## Müzede
-Bu ödül, müzede yalnızca [[person/ahmed-zewail|1999 yılında Kimya Ödülü'nü kazanan Ahmed Zewail ile ilişkilendirilir; müze, kazananın kendi kaydına ve kaynağını kaydeder ve onurlandırılanların listesi bu sayfada gösterilir. {cite:wikipedia-nobel-prize-en}]]
+Bu ödül, müzede yalnızca 1999 yılında Kimya Ödülü'nü kazanan Ahmed Zewail ile ilişkilendirilir; müze, kazananın kendi kaydına ve kaynağını kaydeder ve onurlandırılanların listesi bu sayfada gösterilir. {cite:wikipedia-nobel-prize-en}
 
 ## Kaynaklar
 - Nobel Ödülü ile ilgili İngilizce Vikipedi makalesi, 17 Ekim 2026'da incelenmiştir; giriş kutusuna ve belgelenmiş girişe dayanmıştır. {cite:wikipedia-nobel-prize-en}

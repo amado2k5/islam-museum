@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/madinat-al-zahra.md}
 ---
 ## Özet
-Al-Zahra şehri, [[place/al-andalus|el-Endülüs'ün]] önemli yapılarından biridir. Al-Nasir Abd al-Rahman [[place/cordoba|tarafından 325 Hicri'nin başlarında, yaklaşık üçte dört iki mil]] uzaklıkta, Cordoba yakınlarında kurulmuştur. {cite:nafh-tib-maqqari p.560-561}
+Al-Zahra şehri, [[place/al-andalus|el-Endülüs'ün]] önemli yapılarından biridir. Al-Nasir Abd al-Rahman tarafından 325 Hicri'nin başlarında, yaklaşık üçte dört iki mil uzaklıkta, Cordoba yakınlarında kurulmuştur. {cite:nafh-tib-maqqari p.560-561}
 
 ## İnşaat
 El-Maqri, İbn Başkuwal'dan, İbn Khallikan'dan bunun dünyanın binalarının harikalarından biri olduğunu anlatır. Doğudan batıya uzunluğu iki bin yedi yüz arşın, genişliği ise bin beş yüz arşindir. Dört bin üç yüz sütunu vardır ve kapıları on beş bin kapıyı aşmaktadır. {cite:nafh-tib-maqqari p.560-561}

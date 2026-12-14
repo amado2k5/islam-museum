@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/umar-justice-anecdotes.md}
 ---
 ## Özet
-Ömer bin el-Hattab'ın siyaseti ve hükümleri hakkında [[person/umar-ibn-al-khattab|, el-Suyuti tarafından 'Tarikh al-Khulafa'da aktarılan haberlerin bir derlemesi. {cite:tarikh-khulafa-minhaj-1434}]]
+Ömer bin el-Hattab'ın siyaseti ve hükümleri hakkında, el-Suyuti tarafından 'Tarikh al-Khulafa'da aktarılan haberlerin bir derlemesi. {cite:tarikh-khulafa-minhaj-1434}
 
 ## İşçilerle birlikte
 Bir işçi bir işçi çalıştırırsa, parasını yazar ve parayı gözetmen işçilerle paylaşır, yarısını alır ve yarısını onlara verirdi. {cite:tarikh-khulafa-minhaj-1434}

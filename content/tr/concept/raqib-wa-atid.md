@@ -26,7 +26,7 @@ El-Rakib ve El-Atid, 17 [[passage/quran-50-17|. ve]] 18. yüzyıllarda [[passage
 - Tafsir'de, 'al-'Atid' iyi ve kötü işleri sayan kişidir — yani onları yazar {cite:tafsir-ibn-kathir}.
 
 ## Yorumculara göre
-İbn Kethir, El-Rakib ve El-Atid'in yazmakla görevli iki melek olduğunu ve Kur'an ile Hadislerde bu şekilde isimlendirildiklerini belirtir. [[passage/quran-4-1|An-Nisa 1 {cite:tafsir-ibn-kathir} bölümünde 'Rakib'in Allah'ın adlarından biri olduğunu]] belirtir. El-Kurtubi, El-Rakib'in izleyen kişi olduğuna, El-Atid'in ise sayılan — yani o sayan — yani o sayar — olduğuna inanır {cite:mufhim-qurtubi-v7}.
+İbn Kethir, El-Rakib ve El-Atid'in yazmakla görevli iki melek olduğunu ve Kur'an ile Hadislerde bu şekilde isimlendirildiklerini belirtir. [[passage/quran-4-1|An-Nisa 1]] {cite:tafsir-ibn-kathir} bölümünde 'Rakib'in Allah'ın adlarından biri olduğunu belirtir. El-Kurtubi, El-Rakib'in izleyen kişi olduğuna, El-Atid'in ise sayılan — yani o sayan — yani o sayar — olduğuna inanır {cite:mufhim-qurtubi-v7}.
 
 ## Saygın yazarlarla ilişki
 - Tafsir'de, başka yerlerdeki soylu yazıcılar ya da ezberlemekle görevli diğer meleklerdir {cite:tafsir-ibn-kathir}.

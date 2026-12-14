@@ -36,7 +36,7 @@ Hamza, Peygamberimizin amcası ve en güçlü koruyucusuydu. Savaşta öldüğü
 
 
 ## Deniz Kılıcının Sırrı (Mühürlü Nektar, s. 197)
-Peygamber, onu Muhacirlerden otuzdan fazla adamla, [[person/abu-jahl|Ebu Cehl'in de içinde bulunduğu Kureyş kervanını durdurmakla görevlendirdi]]. Karşılaştıklarında, Majdi bin Amr el-Cuhani aralarına girdi ve böylece savaşmadılar. Hamza'nın sancağı, Peygamberin görevlendirdiği ilk sancaktı ([[event/expedition-of-sif-al-bahr|Saif el-Bahr seferi]]) {cite:mubarakpuri-raheeq p.197}.
+Peygamber, onu Muhacirlerden otuzdan fazla adamla, Ebu Cehl'in de içinde bulunduğu Kureyş kervanını durdurmakla görevlendirdi. Karşılaştıklarında, Majdi bin Amr el-Cuhani aralarına girdi ve böylece savaşmadılar. Hamza'nın sancağı, Peygamberin görevlendirdiği ilk sancaktı ([[event/expedition-of-sif-al-bahr|Saif el-Bahr seferi]]) {cite:mubarakpuri-raheeq p.197}.
 
 ## Tomurcuklar için
 Hamza ibn Abdülmuttalib, Peygamberimizin amcası ve Kureyş'in en cesur şövalyelerinden biriydi. Bir gün, Ebu Cehl'in Peygamberimize hakaret ettiğini duydu ve buna karşılık vererek İslam'ı ilan etti, böylece ilk Müslümanları güçlendirdi. Bedir'de kahramanca savaştı ve 625 yılında Uhud'da şehit oldu; Müslümanlar ona Şehitlerin Efendisi derler.

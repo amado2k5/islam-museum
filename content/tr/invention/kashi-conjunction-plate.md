@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 İletişim tableti, Petra Schmidl astronomik referansı tarafından [[person/al-kashi|Ghiyath al-Din al-Kashi'ye atfedilen astronomik bir hesaplama]] makinesidir. Fonksiyonu, beklenen bağlantı süresini doğrusal enterpolasyon kullanarak tahmin etmektir; yani iki taraf arasında düzenli değişim varsayarak, bilgiyi aralarındaki bir değere taşımaktır. Gezegenleri kendisi gözlemlemez, gökyüzünün hareketini veri olmadan çıkarmaz ve yaklaşık hesaplamayı gözlemsel kesinliğe dönüştürmez {cite:schmidl-kashi-bea Nuzha}.
 
-Schmiedel, bu kartı gezegen konumları için daha geniş bir bilgisayar olan "bölge çanağı"ndan ayırmıştır. Saadeddine Octen'in makalesi iki makinenin varlığını ve iletişim kartının enterpolasyon fonksiyonunu doğrulamaktadır. Dolayısıyla, kart belirli bir makinedir, [[invention/equatorium-al-zarqali|Zarqali]] bilgisayarının başka bir versiyonu, [[invention/kashi-sine-one-degree|derece sinüs kalkülüsü]] veya karodaki [[invention/al-kashi-pi-calculation|sınır hesaplaması değildir]] ; aritmetik sorudaki fark, {cite:schmidl-kashi-bea Nuzha} {cite:tdv-kashi-okten instruments} bölümünün temelini oluşturur.
+Schmiedel, bu kartı gezegen konumları için daha geniş bir bilgisayar olan "bölge çanağı"ndan ayırmıştır. Saadeddine Octen'in makalesi iki makinenin varlığını ve iletişim kartının enterpolasyon fonksiyonunu doğrulamaktadır. Dolayısıyla, kart belirli bir makinedir, [[invention/equatorium-al-zarqali|Zarqali]] bilgisayarının başka bir versiyonu, [[invention/kashi-sine-one-degree|derece sinüs kalkülüsü]] veya karodaki [[invention/al-kashi-pi-calculation|sınır hesaplaması değildir]]; aritmetik sorudaki fark, {cite:schmidl-kashi-bea Nuzha} {cite:tdv-kashi-okten instruments} bölümünün temelini oluşturur.
 
 ## Nedir
 
@@ -28,7 +28,7 @@ Gezegen bilgisayarı, adı yüzyıllar boyunca tekrar eden tek bir niteliksel ic
 
 Shmidel, Bahçe Yürüyüşü'nün ilk versiyonunun 10 Şubat 1416'da Kaşan'da yapıldığını ve incelemesinin Haziran 1426'da Semerkant'ta yapıldığını belirtir. Oktan aynı iki yılı verir ve iki yeri ayırt eder. Bu, metinsel ve betimleyici bir tarihtir, bir metalin kesildiği veya makinenin kullanıldığı gün tarihli bir sertifika değildir. Bu nedenle, kayıtlarda icat için bir doğum tarihi veya bulamadığımız Hicri eşdeğeri uydurmak yerine açık belge sınırı 1426'ya kadar kullanılır {cite:schmidl-kashi-bea Nuzha} {cite:tdv-kashi-okten work5}.
 
-El-Kashi, Semerkand'da Ulugh Beg'in gözetiminde çalıştı [[place/samarqand|]] ve gözlemevi ile hesaplamalarına katıldı. Varışına dair tahminler Şmidel ve İranika'da değişiklik göstermektedir; tableti tanımlamak için farkı gizlemeye gerek yoktur. Burada konum alanındaki Semerkand'ın anlamı, belgelenmiş inceleme alanı olmasıdır; bu fikrin Kaşan'da var olmadığına veya tüm detaylarının gözlemevi ekibi tarafından oluşturulduğuna dair hiçbir kanıt yoktur {cite:schmidl-kashi-bea life} {cite:iranica-kashi life}.
+El-Kashi, Semerkand'da Ulugh Beg'in gözetiminde çalıştı ve gözlemevi ile hesaplamalarına katıldı. Varışına dair tahminler Şmidel ve İranika'da değişiklik göstermektedir; tableti tanımlamak için farkı gizlemeye gerek yoktur. Burada konum alanındaki Semerkand'ın anlamı, belgelenmiş inceleme alanı olmasıdır; bu fikrin Kaşan'da var olmadığına veya tüm detaylarının gözlemevi ekibi tarafından oluşturulduğuna dair hiçbir kanıt yoktur {cite:schmidl-kashi-bea life} {cite:iranica-kashi life}.
 
 ## Mucit ve yenilikçiler
 

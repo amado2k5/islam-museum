@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/umar-dismisses-al-numan-ibn-adi.md}
 ---
 ## Özet
-İbn İshaq, [[person/umar-ibn-al-khattab|Ömer bin el-Hattab']] ın el-Nu'man bin Adi'yi Basra [[person/al-numan-ibn-adi|topraklarından Masaysan]]'ın üzerine [[place/maysan|atadığını, ardından ona atfedilen ayetler nedeniyle görevden aldığını anlatır. {cite:ibn-hisham-saqqa 4/9}]]
+İbn İshaq, [[person/umar-ibn-al-khattab|Ömer bin el-Hattab']] ın el-Nu'man bin Adi'yi Basra [[person/al-numan-ibn-adi|topraklarından Masaysan]]'ın üzerine atadığını, ardından ona atfedilen ayetler nedeniyle görevden aldığını anlatır. {cite:ibn-hisham-saqqa 4/9}
 
 ## Roman
 Al-Nu'man, babası [[person/adi-ibn-nadla|Adi ibn Nadhla]] ile Habeşistan topraklarındaydı ve oradan gelen Müslümanlarla birlikte geldi; Ömer halifeliğine kadar kaldı, o da onu Maysan'ın başına atadı. {cite:ibn-hisham-saqqa 4/9}

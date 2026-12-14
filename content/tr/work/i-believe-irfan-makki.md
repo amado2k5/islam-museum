@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"Ana Moamen", Kanadalı Müslüman şarkıcı ve söz yazarı Irfan Maki'nin ikinci albümüdür. [[listing/awakening-records|28 Temmuz 2011'de Awakening Records tarafından yayımlanmıştır; ardından 2006'daki "Salam" albümüdür ve 53 dakika uzunluğundadır. {cite:wikipedia-i-believe-irfan-makki-en} {cite:wikidata-i-believe-irfan-makki}]]
+"Ana Moamen", Kanadalı Müslüman şarkıcı ve söz yazarı Irfan Maki'nin ikinci albümüdür. 28 Temmuz 2011'de Awakening Records tarafından yayımlanmıştır; ardından 2006'daki "Salam" albümüdür ve 53 dakika uzunluğundadır. {cite:wikipedia-i-believe-irfan-makki-en} {cite:wikidata-i-believe-irfan-makki}
 
 ## Şarkılar
 Orijinal versiyonu on üç parça içerir: "Waiting for the Call," "Mabrouk," [[person/maher-zain|Maher Zein ile "I Believe]]", Urduca "Lab Peh Ati", "Mamma," "Palestine," "Allah," "You & I," "Khayal," "Al-Amin" ve "I'm So Sorry"; ardından "I Believe"in sesli versiyonu ve "Mabrouk"un Urduca versiyonu gelir. {cite:wikipedia-i-believe-irfan-makki-en}

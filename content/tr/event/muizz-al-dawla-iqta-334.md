@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/muizz-al-dawla-iqta-334.md}
 ---
 ## Özet
-334 Hicri yılındaki olaylarda, [[person/ibn-miskawayh|Miskavey]], '[[work/tajarib-al-umam|Tayyarim al-Umami]]'de [[person/muizz-al-dawla|Mu'izz al-Dawla'nın]] komutanları ve askerleri için karanlık toprakların çoğunu nasıl ayırdığını anlatır; çünkü onlara destek verememiştir. Daha sonra, Irak'taki askeri feodalizm üzerine döneminin en açık yazılarından biri olan bu planın sonuçlarına uzun bir bölüm [[concept/iqta|]] ayırır. {cite:tajarib-al-umam-surush-v6 p.128} {cite:tajarib-al-umam-surush-v6 p.129}
+334 Hicri yılındaki olaylarda, [[person/ibn-miskawayh|Miskavey]], '[[work/tajarib-al-umam|Tayyarim al-Umami]]'de [[person/muizz-al-dawla|Mu'izz al-Dawla'nın]] komutanları ve askerleri için karanlık toprakların çoğunu nasıl ayırdığını anlatır; çünkü onlara destek verememiştir. Daha sonra, Irak'taki askeri feodalizm üzerine döneminin en açık yazılarından biri olan bu planın sonuçlarına uzun bir bölüm ayırır. {cite:tajarib-al-umam-surush-v6 p.128} {cite:tajarib-al-umam-surush-v6 p.129}
 
 ## Sebep
 Miskawayh, Daylamlıların o yıl Mu'izz al-Dawla'ya karşı 'alçak bir isyan' yaptıklarını, onu dinleyip aptalca bir şekilde ifşa ettiklerini söyler. Paralarının basıldığı dönemde serbest bırakılmasını garanti ederek, onu 'insanları soymaya ve parayı uygun biçimlerinden almaya zorladı.' {cite:tajarib-al-umam-surush-v6 p.128} Bundan önce, el-Hasan ibn Ali ibn Muqalla, İbn Şirzad gizledikten sonra vergi toplamak ve servet toplamakla görevlendirilmişti. {cite:tajarib-al-umam-surush-v6 p.128}

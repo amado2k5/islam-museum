@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-[[person/umayma-bint-abd-al-muttalib|Umaymah]] bint [[person/abd-al-muttalib|Abdul Muttalib]], bibi Nabi ([[person/muhammad|{cite:ibn-hajar-isaba p.1822}]]).
+[[person/umayma-bint-abd-al-muttalib|Umaymah]] bint [[person/abd-al-muttalib|Abdul Muttalib]], bibi Nabi ({cite:ibn-hajar-isaba p.1822}).
 
 ## Apa yang diketahui tentangnya
 Ibn Hajar mengatakan bahwa pertobatannya ke Islam diperdebatkan, dan Muhammad ibn Ishaq menyangkalnya, dan hanya Muhammad ibn Sa'd yang menyebutkannya. Disebutkan dari Ibn Sa'd, dalam bab tentang kesaudaraan dari pihak ayah Nabi di kalangan kelas perempuan, bahwa ibunya Fatimah bint Amr ibn A'idh al-Makhzumiyyah, dan bahwa ia menikah pada era pra-Islam dengan 'Hujayr ibn Ri'ab al-Asadi' (seperti dalam edisi ini), sekutu Harb ibn Umayyah, dan melahirkan Abdullah, Ubaydullah, Abu Ahmad, Zaynab, dan Hamnah {cite:ibn-hajar-isaba p.1822}. Nabi memberinya empat puluh waq kurma Khaybar {cite:ibn-hajar-isaba p.1822}.

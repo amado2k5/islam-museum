@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/is-unattested-inference-istidlal-a-proof.md}
 ---
 ## Özet
-İmam el-Haramayn el-Cüveyni [[person/imam-al-haramayn-al-juwayni|, 'El-Burhan'ın]] 'dördüncü kitabı'[[work/al-burhan-fi-usul-al-fiqh|nı akıl yürütme için derler; bunu, rasyonel düşüncenin gerektirdiği şeylere uygun bir yargı işareti olarak tanımlar; bir uzlaşma ilkesi olmadan ve bu akıl yürütme içinde devam eder. {cite:burhan-juwayni-mostafa p. 674} Saygın alimlerin üç düşünce okulunda farklı görüşe sahip olduğunu söyler. {cite:burhan-juwayni-mostafa p. 675}]]
+İmam el-Haramayn el-Cüveyni [[person/imam-al-haramayn-al-juwayni|, 'El-Burhan'ın]] 'dördüncü kitabı'nı akıl yürütme için derler; bunu, rasyonel düşüncenin gerektirdiği şeylere uygun bir yargı işareti olarak tanımlar; bir uzlaşma ilkesi olmadan ve bu akıl yürütme içinde devam eder. {cite:burhan-juwayni-mostafa p. 674} Saygın alimlerin üç düşünce okulunda farklı görüşe sahip olduğunu söyler. {cite:burhan-juwayni-mostafa p. 675}
 
 ## Al-Juwaini'nin anlattığı üç düşünce okulu
 - **Redd**: Kadi [[person/al-baqillani|el-Baqillani]] ve sahabeler arasındaki teolog grupları bu mantığı reddetti ve anlamı bir ilkeye dayanan şeyle sınırladı. {cite:burhan-juwayni-mostafa p. 674}

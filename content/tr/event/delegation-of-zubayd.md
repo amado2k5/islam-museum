@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 [[person/amr-ibn-madikarib|Amr bin Ma'di]], Banu Zubeyd halkı [[group/banu-zubayd|arasında Peygamber'e sıkıntılar]] getirdi ve İslam'ı benimsedi. {cite:ibn-hisham-saqqa 4/230}
 
 ## Bahsedilenler
-Amr, Peygamber'in işi onlara ulaştığında Qays bin Meşhuh el-Muradi [[person/qays-ibn-makshuh|'ye şöyle demişti: Sen kendi halkının efendisin. Bize, Kureyşli bir adam olan Muhammed'in Hicaz'a çıkıp kendisinin bir peygamber olduğunu söyledi. Biz de onun bilgisini öğrenmek için ona yola çıktık. Eğer o bir peygamber olsaydı, sizden saklanmazdı ve biz de onu takip ederdik; yoksa onun bilgisini bilirdik. Qays reddetti ve fikrini aptallaştırdı. {cite:ibn-hisham-saqqa 4/230} Amr, İslam'ı kabul eden, ona inanan ve iman eden Peygamber'e kadar bindi. {cite:ibn-hisham-saqqa 4/230}]]
+Amr, Peygamber'in işi onlara ulaştığında Qays bin Meşhuh el-Muradi 'ye şöyle demişti: Sen kendi halkının efendisin. Bize, Kureyşli bir adam olan Muhammed'in Hicaz'a çıkıp kendisinin bir peygamber olduğunu söyledi. Biz de onun bilgisini öğrenmek için ona yola çıktık. Eğer o bir peygamber olsaydı, sizden saklanmazdı ve biz de onu takip ederdik; yoksa onun bilgisini bilirdik. Qays reddetti ve fikrini aptallaştırdı. {cite:ibn-hisham-saqqa 4/230} Amr, İslam'ı kabul eden, ona inanan ve iman eden Peygamber'e kadar bindi. {cite:ibn-hisham-saqqa 4/230}
 
 ## Yazım sistemi ölçülü
 Kays bin Makshuh bunu duyunca Ömer'i tehdit etti ve sert davranarak: 'Bana katılmadı ve fikrimi terk etti.' Amr [[work/amr-ibn-madikarib-poem-to-qays-ibn-makshuh|, şiirini]] okudu ve Zhu-Sana'a gününde hakkı ile Allah korkusu arasında bir emrin verildiğini belirtti. {cite:ibn-hisham-saqqa 4/230} {cite:ibn-hisham-saqqa 4/231}

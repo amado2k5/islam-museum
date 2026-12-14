@@ -18,7 +18,7 @@ Ini adalah penemuan dalam fisiologi, bukan mesin atau instrumen. Ia memiliki tig
 Pilar ketiga ini memprediksi apa yang akan dikenal berabad-abad kemudian sebagai kapiler paru. {cite:west-2008-ibn-al-nafis pp. 1877–1880, §Pulmonary circulation}
 
 ## Dunia ada di hadapannya
-Ajaran dan ajaran Galen tetap dominan dalam dunia kedokteran selama sekitar seribu tahun sebelum Ibn al-Nafis. Ibn [[person/ibn-sina|Sina mempelajarinya dan mengembangkan lebih jauh]] kanon kedokteran [[work/al-qanun-fi-al-tibb|. {cite:west-2008-ibn-al-nafis pp. 1877–1880, §Pulmonary circulation}]]
+Ajaran dan ajaran Galen tetap dominan dalam dunia kedokteran selama sekitar seribu tahun sebelum Ibn al-Nafis. Ibn [[person/ibn-sina|Sina mempelajarinya dan mengembangkan lebih jauh]] kanon kedokteran [[work/al-qanun-fi-al-tibb|.]] {cite:west-2008-ibn-al-nafis pp. 1877–1880, §Pulmonary circulation}
 
 Aliran darah dalam sistem ini adalah sebagai berikut:
 - Makanan dicerna di usus, lalu dibawa ke hati di mana darah terbentuk.

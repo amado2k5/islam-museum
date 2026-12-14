@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mekke suresi olan Hud suresinin [[passage/quran-11|6. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Hud suresinin [[passage/quran-11|6. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 123 ayetten 6. ayet. Metin Mushaf Tazil al-Mujjad'dan korunmuş olup burada yeniden yazılmamıştır.

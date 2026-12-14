@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/death-of-arbad-ibn-qays.md}
 ---
 ## Özet
-[[person/arbad-ibn-qays|Arbad ibn Qays]], heyetten [[group/banu-amir-ibn-sasaa|Banu Amir topraklarına döndükten bir iki gün sonra yıldırım çarpması sonucu]] öldü ; yıldırım [[event/assassination-attempt-of-amir-and-arbad|hem]] onu hem de devesini yaktı. {cite:ibn-hisham-saqqa 4/215}
+[[person/arbad-ibn-qays|Arbad ibn Qays]], heyetten Banu Amir topraklarına döndükten bir iki gün sonra yıldırım çarpması sonucu öldü; yıldırım [[event/assassination-attempt-of-amir-and-arbad|hem]] onu hem de devesini yaktı. {cite:ibn-hisham-saqqa 4/215}
 
 ## Roman
 [[event/death-of-amir-ibn-al-tufayl|Amir'i]] gömdükten sonra Arbad'ın arkadaşlarının Beni 'Amir topraklarına iki koyun getirdiğini anlatır. Halkları onlara gelip Arbad'a, "Ne haber getirdiniz?" diye sordu. O da, "Hiçbir şey. Bizi, keşke şimdi yanımda olsaydı da oklarla vurup öldürebileceğim bir şeye tapmaya çağırdı." diye cevap verdi. {cite:ibn-hisham-saqqa 4/215} Bu sözden bir iki gün sonra, devesiyle birlikte dışarı çıktı. Allah ona ve devesine yıldırım gönderdi ve ikisini de yaktı. {cite:ibn-hisham-saqqa 4/215} Arbad, [[person/labid-ibn-rabia|Labid ibn Rabi'ah'ın anne tarafından üvey kardeşidir]]. {cite:ibn-hisham-saqqa 4/215}

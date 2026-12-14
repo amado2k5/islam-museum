@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/sulaymaniyya-mosque.md}
 ---
 ## Ringkasan
-Masjid Suleiman yang Megah [[person/sulayman-al-qanuni|di]] Istanbul [[place/istanbul|]] dibangun oleh [[person/mimar-sinan|Sinan]] pada tahun 1557 M di atas bukit yang menghadap ke Golden Horn; sebuah kubah setinggi 53 meter, kompleks sekolah, rumah sakit, dan dapur umum. {cite:wikidata}
+Masjid Suleiman yang Megah [[person/sulayman-al-qanuni|di]] Istanbul dibangun oleh [[person/mimar-sinan|Sinan]] pada tahun 1557 M di atas bukit yang menghadap ke Golden Horn; sebuah kubah setinggi 53 meter, kompleks sekolah, rumah sakit, dan dapur umum. {cite:wikidata}
 
 ## Apa yang Ditawarkan Ensiklopedia Islam
 Tidak ada artikel yang didedikasikan untuk masjid ini dalam edisi kedua Ensiklopedia Islam. Entri berjudul Sulaymaniyah menggambarkan kota dan wilayah Kurdi di Irak dengan nama ini, yang merupakan tempat yang berbeda. {cite:encyclopaedia-of-islam-2 vol. 9 p. 855} Sebaliknya, masjid muncul di artikel lain: artikel Istanbul yang menggambarkan seluruh kompleks dan lokasi pembangunannya, artikel Sinan yang membangunnya secara arsitektural, dan artikel menara menara yang menyebutkan menaranya. Halaman ini mengikuti tempat-tempat tersebut, dengan satu catatan disebutkan dalam artikel keramik. {cite:encyclopaedia-of-islam-2 vol. 4 p. 245} {cite:encyclopaedia-of-islam-2 vol. 9 p. 644}

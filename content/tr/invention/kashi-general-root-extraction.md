@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-[[work/miftah-al-hisab-kashi|Calculus Key'de]] Ghiyath al-Din al-Kashi, [[person/al-kashi|köklerin sadece karekök değil, genel sıralarla hesaplanmasını sunar. Mactotter, Locke'un yönteminde Ruffini ve Horner'in sonraki yöntemleri arasında özel bir durum gördüğünü, ardından Rashid'in düzeltmesini ezberlediğini bildirir: önceki yöntemler özellikle Samawwal'da al-Karji okulunda mevcuttu. Bu nedenle, kartın konusu kalıtsal aritmetiğin gelişimi ve entegrasyonudur; insan tarafından bilinen ilk kök ya da tek bir yazarın mutlak önceliği değil {cite:kashi-mactutor root-extraction}]].
+[[work/miftah-al-hisab-kashi|Calculus Key'de]] Ghiyath al-Din al-Kashi, köklerin sadece karekök değil, genel sıralarla hesaplanmasını sunar. Mactotter, Locke'un yönteminde Ruffini ve Horner'in sonraki yöntemleri arasında özel bir durum gördüğünü, ardından Rashid'in düzeltmesini ezberlediğini bildirir: önceki yöntemler özellikle Samawwal'da al-Karji okulunda mevcuttu. Bu nedenle, kartın konusu kalıtsal aritmetiğin gelişimi ve entegrasyonudur; insan tarafından bilinen ilk kök ya da tek bir yazarın mutlak önceliği değil {cite:kashi-mactutor root-extraction}.
 
 Bu konu, [[invention/kashi-sine-one-degree|belirli bir kübik problemle]] derecenin sinüsü hesaplamasından ve [[invention/al-kashi-pi-calculation|çevre hesaplamasından]] farklıdır. İşte soru şu: Bir sayı, kuvvetlerinden biri biliniyorsa nasıl çıkarılır? Aşağıdaki müze örnekleri bağımsız modern bir dilde yazılmıştır; sayılarını veya tablo düzenini görmediğimiz bir el yazmasına atfetmeyiz {cite:kashi-mactutor root-extraction-and-sine}.
 

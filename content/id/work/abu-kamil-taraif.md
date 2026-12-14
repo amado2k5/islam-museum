@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 Genghis Aydın menggambarkan "Anekdot Aritmetika" [[person/abu-kamil-shuja-ibn-aslam|Abu Kamil]] sebagai salah satu bukti Arab tertua yang masih ada tentang subjeknya dan menunjukkan bahwa hal itu tidak tercatat dalam katalog. Kami tidak menjadikan deskripsi terbatas ini sebagai prioritas bagi semua masalah numerik di dunia. Mactotter menempatkan karya ini pada aritmetika tak pasti dan mengutip Cissiano sebagai argumen tentang posisi dan metode penulisnya yang tidak ditemukan dalam buku aritmetika yang dikenal {cite:tdv-abu-kamil work2} {cite:abu-kamil-mactutor rare-things}.
 
-Menyelidiki beberapa jawaban benar [[invention/abu-kamil-integer-enumeration|daripada mengandalkan contoh yang valid muncul. Aydin membedakan minat Diophantis pada solusi relativistik dan tujuan bilangan bulat di sini; perbandingan tidak menghilangkan keragaman matematika kuno atau mengubah setiap hasil Diophantine menjadi salinan dari masalah-masalah ini {cite:tdv-abu-kamil work2}]].
+Menyelidiki beberapa jawaban benar daripada mengandalkan contoh yang valid muncul. Aydin membedakan minat Diophantis pada solusi relativistik dan tujuan bilangan bulat di sini; perbandingan tidak menghilangkan keragaman matematika kuno atau mengubah setiap hasil Diophantine menjadi salinan dari masalah-masalah ini {cite:tdv-abu-kamil work2}.
 
 ## Bentuk penerbitan
 

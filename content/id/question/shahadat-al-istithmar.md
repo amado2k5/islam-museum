@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Ringkasan
 
-Isu kontemporer: Apakah keuntungan dari riba terlarang ini atau halal (halal) yang disimpan di tabungan bank dan kantor pos, atau sertifikat investasi dibeli oleh pemiliknya [[concept/riba|, yang menghasilkan keuntungan yang telah ditentukan? Apakah keuntungan dari riba]] terlarang ini diperbolehkan? [[person/ahmad-shalabi-historian|Ahmed Shalaby]] menyajikan hal ini dalam "[[work/al-iqtisad-fi-al-fikr-al-islami|Ekonomi dalam Pemikiran Islam]]," yang mengatakan bahwa umat Muslim yang berdagang dalam hal ini mencapai ratusan juta, jadi topik ini harus dipelajari dengan cermat dan diperiksa kembali. {cite:iqtisad-fikr-islami-shalabi-1993 p.123}
+Isu kontemporer: Apakah keuntungan dari riba terlarang ini atau halal (halal) yang disimpan di tabungan bank dan kantor pos, atau sertifikat investasi dibeli oleh pemiliknya, yang menghasilkan keuntungan yang telah ditentukan? Apakah keuntungan dari riba terlarang ini diperbolehkan? [[person/ahmad-shalabi-historian|Ahmed Shalaby]] menyajikan hal ini dalam "[[work/al-iqtisad-fi-al-fikr-al-islami|Ekonomi dalam Pemikiran Islam]]," yang mengatakan bahwa umat Muslim yang berdagang dalam hal ini mencapai ratusan juta, jadi topik ini harus dipelajari dengan cermat dan diperiksa kembali. {cite:iqtisad-fikr-islami-shalabi-1993 p.123}
 
 ## Pepatah
 

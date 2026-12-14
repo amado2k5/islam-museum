@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Banu Süleymli [[group/banu-sulaym|bir şövalye]], İbn el-Daghna olarak bilinir; [[person/durayd-ibn-al-simma|Hunayn'ın yenilgisinden sonra Şeyh Duraid bin el-Sammah'ı Utas'ta yakaladı ve ünlü bir inceleme {cite:ibn-hisham-saqqa 4/93-94} sonrası onu öldürdü]].
+Banu Süleymli [[group/banu-sulaym|bir şövalye]], İbn el-Daghna olarak bilinir; Hunayn'ın yenilgisinden sonra Şeyh Duraid bin el-Sammah'ı Utas'ta yakaladı ve ünlü bir inceleme {cite:ibn-hisham-saqqa 4/93-94} sonrası onu öldürdü.
 
 ## Duraid ibn al-Sammah'ın Öldürülmesi
 Rabi'ah, yaşlı olduğu için dövüşemeyen dişi deve için kavga eden Duraid ibn al-Sammah'a yetişti. Rabi'ah kılıcıyla ona vurdu ama hiçbir şey kesmedi; Duraid alaycı bir şekilde şöyle dedi: "Annenin sana silah verdiği ne kadar acımasız! Bu kılıcı kavganın arkasından al, vur, kemiklerinden kaldır ve annene Duraid ibn al-Simmah'ı öldürdüğünü söyle, ve bir gün kadınlarının bunu yapmasını engelle." Kılıcıyla vurdu ve öldürdü {cite:ibn-hisham-saqqa 4/93-94}.

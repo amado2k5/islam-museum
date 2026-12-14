@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-İbrahim Suresi'nin 28 [[passage/quran-14|]]. ayeti, Mekke suresidir. {cite:tanzil-quran}
+İbrahim Suresi'nin 28. ayeti, Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surenin 52 ayetinden 28. ayeti. Metin Mushaf Tazil al-Mujjad'dan korunmuş olup burada yeniden yazılmamıştır.

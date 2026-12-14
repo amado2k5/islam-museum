@@ -26,7 +26,7 @@ Sergideki kilit unsur, bilinen bir bileşenin, gerçek motoru gizleyen ve hareke
 
 Yazar öncelikle izleyicinin göreceği şeyleri sunar: güzel bir havza, bir sütun, bir inek, bir tekerlek, ipek ipler ve renkli kavanozlar. Ardından havzanın altındaki odayı ve güç iletim mekanizmasını açıklar {cite:jazari-hill-1974 p.182}. Görüntüden gizlenenlere geçiş, mühendislik anlatısının bir parçasıdır. Gösterilen çizim, bir bahçenin fotoğrafı veya bir çalışma alanında bir tanığın varlığının kaydı değildir.
 
-Metinde tesis içindeki başka bir makineden bahsediliyor ve Hill bunun tanımlanmadığını belirtiyor; bu nedenle, bunu varsayım yoluyla tamamlamıyoruz veya ikinci bir buluş olarak eklemiyoruz {cite:jazari-hill-1974 pp.182,265}. Kitabın tarihi, Hill'e göre 1204 veya 1206 olarak kalıyor, TDV'deki 1205 ile karşılaştırıldığında, Amida'daki bir Artuklu hizmeti içinde [[place/amid|]], bu özel havzanın kurulum tarihi değil {cite:jazari-hill-1974 introduction-life} {cite:tdv-cezeri pp.505–506}.
+Metinde tesis içindeki başka bir makineden bahsediliyor ve Hill bunun tanımlanmadığını belirtiyor; bu nedenle, bunu varsayım yoluyla tamamlamıyoruz veya ikinci bir buluş olarak eklemiyoruz {cite:jazari-hill-1974 pp.182,265}. Kitabın tarihi, Hill'e göre 1204 veya 1206 olarak kalıyor, TDV'deki 1205 ile karşılaştırıldığında, Amida'daki bir Artuklu hizmeti içinde, bu özel havzanın kurulum tarihi değil {cite:jazari-hill-1974 introduction-life} {cite:tdv-cezeri pp.505–506}.
 
 ## Mucit ve yenilikçiler
 

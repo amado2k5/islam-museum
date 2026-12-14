@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/qullatayn.md}
 ---
 ## Özet
-"Kaltān" bir miktar sudur. Abdullah [[person/abdullah-ibn-umar|ibn Ömer'in hadisinde geçer]]; Ebu Davud bu hadisle "[[person/abu-dawud-al-sijistani|Suyu Temizler" bölümünde anlatmıştır: Peygamber'e su ve hayvanlar ile hayvanlardan ne çıkardığı sorulduğunda, "Su iki Qiltan ise, kirli olmaz." dedi. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43} Hadis, başlangıçta bol suyu sınırlayanlar için bir hadis haline gelmiştir; bu su sadece kirlilikle]] [[concept/najasa|temas ettiğinde kirli olmaz]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
+"Kaltān" bir miktar sudur. Abdullah [[person/abdullah-ibn-umar|ibn Ömer'in hadisinde geçer]]; Ebu Davud bu hadisle "Suyu Temizler" bölümünde anlatmıştır: Peygamber'e su ve hayvanlar ile hayvanlardan ne çıkardığı sorulduğunda, "Su iki Qiltan ise, kirli olmaz." dedi. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43} Hadis, başlangıçta bol suyu sınırlayanlar için bir hadis haline gelmiştir; bu su sadece kirlilikle [[concept/najasa|temas ettiğinde kirli olmaz]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
 
 ## Ebu Davud'a göre hadis ve yöntemleri
 - Ebu Usama tarafından El-Velid bin Kethir'den, Muhammed ibn Ca'fer ibn Zübeyr tarafından Abdullah ibn Abdullah ibn Ömer tarafından babasından (Hadis 63) rivayet edilmiştir. Ebu Davud, Osman ve El-Hasan ibn Ali'nin şöyle dediğini söylemiştir: "Muhammed ibn Abbad ibn Ca'fer'den, "ve bu doğru görüştür." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43-44}

@@ -20,7 +20,7 @@ MacCutter onu sadece isimde değil, bireysel olarak da destekleyen İslami bir m
 
 Kanıtlar kavuşumları, tutulmaları ve tutulmaları tanımlar ve Dolde-Samplonius'un biyografisi, üç ardışık tutulmanın başlangıcının astrolabla hesapladığından yaklaşık yarım saat sonra olduğunu belirtir. Haber, kökeni kaybolmuş bir gözleme dayanan bir değerlendirmedir; müze tarafından yeniden hesaplanan ölçümler veya mükemmel doğruluk kanıtı {cite:dold-samplonius-mahani-dsb observations} değil.
 
-[[work/mahani-sphere-cylinder-commentary|Küre ve silindiri açıklarken]], kürenin bölünmesinin kübik formülasyonu [[invention/mahani-sphere-division-cubic|, Arşimet'in gerekli hacim oranı problemiyle ilişkilidir. Denklemi çözmemiştir; kaynaklar, konik segmentli arka rezervuarın çözümünü ve Khayyam'ın bu girişimin önemini değerlendirmesini belirtir. Sonraki çözümü ona atfetmez veya tutucu ile tutucuyu karıştırmıyoruz {cite:tdv-mahani-fazlioglu algebra-and-work5} {cite:mahani-mactutor cubic}]].
+[[work/mahani-sphere-cylinder-commentary|Küre ve silindiri açıklarken]], kürenin bölünmesinin kübik formülasyonu, Arşimet'in gerekli hacim oranı problemiyle ilişkilidir. Denklemi çözmemiştir; kaynaklar, konik segmentli arka rezervuarın çözümünü ve Khayyam'ın bu girişimin önemini değerlendirmesini belirtir. Sonraki çözümü ona atfetmez veya tutucu ile tutucuyu karıştırmıyoruz {cite:tdv-mahani-fazlioglu algebra-and-work5} {cite:mahani-mactutor cubic}.
 
 ## Proportion, Öklid ve diğer eserler
 

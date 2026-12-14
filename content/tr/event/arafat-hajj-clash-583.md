@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/arafat-hajj-clash-583.md}
 ---
 ## Özet
-Hicri 583 yılında, Kudüs'ün fethi yılında, Suriye'den çok sayıda insan Hac ibadetini yerine getirdi. Arafat arifesinde, [[place/mecca|Mekke yakınlarında Suriyeli ve Iraklı hacılar arasında bir çatışma çıktı ve bu çatışma]], Suriyeli hacıların lideri [[person/ibn-al-muqaddam-shams-al-din|Şemseddin ibn Mukaddime'nin]] ölümüyle sonuçlandı. {cite:kamil-ibn-al-athir p.162-163}
+Hicri 583 yılında, Kudüs'ün fethi yılında, Suriye'den çok sayıda insan Hac ibadetini yerine getirdi. Arafat arifesinde, Mekke yakınlarında Suriyeli ve Iraklı hacılar arasında bir çatışma çıktı ve bu çatışma, Suriyeli hacıların lideri [[person/ibn-al-muqaddam-shams-al-din|Şemseddin ibn Mukaddime'nin]] ölümüyle sonuçlandı. {cite:kamil-ibn-al-athir p.162-163}
 
 ## Anlaşmazlık
 Salahiyye emirlerinin en kıdemlisi olan İbn el-Mukaddim, kadehlerin vurulmasını emretti, çünkü bu hareket emriydi. Irak Hac emiri [[person/mujir-al-din-tashtakin|Mücir el-Din Taştakin]], ona kendisinden önce gitmesini yasaklayan bir haber gönderdi. İbn el-Mukaddim, kendisinin Suriye Hac emiri, Taştakin'in ise Irak Hac emiri olduğunu belirterek, onunla hiçbir bağlantısının olmadığını söyledi ve durmadan yoluna devam etti. {cite:kamil-ibn-al-athir p.162-163}

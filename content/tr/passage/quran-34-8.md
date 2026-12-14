@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Saba suresinin [[passage/quran-34|8. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Saba suresinin [[passage/quran-34|8. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Yeri: Suranın 54 ayetinden 8. ayeti. Metin, donmuş Tazil Mushaf'ın Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ---
 
 ## Resumen
-"Osman el Fundador" es una serie dramática histórica estrenada en 2019, producida por Turquía y dirigida [[person/metin-gunay|por Metin Junay]]. Los actores más destacados aquí [[person/nurettin-sonmez|entre ellos Nureddin Sonmez]], [[person/ragip-savas|Rağp Savaş]], [[person/burak-ozcivit|Burak Özcüyçüt]], Sürkhan Hünil [[person/saruhan-hunel|, y]] Yürdier Ökür. [[person/yurdaer-okur|]] Serie turca afiliada a Ertugrul tras Osman I y el establecimiento del Estado otomano; es una de las series históricas turcas más vistas del mundo. {cite:wikidata} {cite:imdb}
+"Osman el Fundador" es una serie dramática histórica estrenada en 2019, producida por Turquía y dirigida [[person/metin-gunay|por Metin Junay]]. Los actores más destacados aquí [[person/nurettin-sonmez|entre ellos Nureddin Sonmez]], [[person/ragip-savas|Rağp Savaş]], [[person/burak-ozcivit|Burak Özcüyçüt]], Sürkhan Hünil [[person/saruhan-hunel|, y]] Yürdier Ökür. Serie turca afiliada a Ertugrul tras Osman I y el establecimiento del Estado otomano; es una de las series históricas turcas más vistas del mundo. {cite:wikidata} {cite:imdb}
 
 ## Contexto y recepción
 Este trabajo analiza [[person/uthman-i-uthmani|Osman ibn Ertugrul]], [[place/anatolia|Anatolia]], y [[polity/ottoman-empire|Imperio Otomano]].

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Suyuti, 'Tarikh al-Khulafa'da Bağdat'taki Şiilerin 351 Hicri yılında cami kapılarına [[person/muawiya-ibn-abi-sufyan|Muaviyet]] 'i, Fatimah Fadak'ı tahttan indirenleri lanetleyerek, el-Hasan'ın büyükbabasıyla birlikte gömülmesini engellediklerini ve Ebu Zerr'i sürgün ettiklerini anlatır. Bunu gece sildi. {cite:tarikh-khulafa-minhaj-1434 p.619}
 
 ## Bakanın tavsiyesi
-Mu'izz al-Dawla [[person/muizz-al-dawla|mektubu geri vermek istedi, bu yüzden]] Bakan el-Muhallabi, 'Allah, Allah' [[person/al-muhallabi-al-wazir|]] ın Elçisi ailesinin zalimlerini lanetlesin.' ifadesini silerek bir yere yazmasını önerdi. Al-Suyuti, onların yalnızca Muawiya'nın lanetini ilan ettiğini belirtir. {cite:tarikh-khulafa-minhaj-1434 p.619}
+Mu'izz al-Dawla [[person/muizz-al-dawla|mektubu geri vermek istedi, bu yüzden]] Bakan el-Muhallabi, 'Allah, Allah' ın Elçisi ailesinin zalimlerini lanetlesin.' ifadesini silerek bir yere yazmasını önerdi. Al-Suyuti, onların yalnızca Muawiya'nın lanetini ilan ettiğini belirtir. {cite:tarikh-khulafa-minhaj-1434 p.619}
 
 ## Ashura ve Ghadir Khumm
 352 Hicri yılında, Aşura gününde, Mu'izz al-Dawla halkı pazarları kapatmaya zorladı ve aşçıların yemek yapmasını yasakladı. Pazarlarda kubbeler dikildi, üzerlerine mendil asıldı ve kadınlar Hüseyin için yas tutmak için dışarı çıktı. Al-Suyuti, bunun Bağdat'ta ilk kez yas tuttuğu gün olduğunu ve bunun yıllarca süren bir yenilik olarak tanımladığını belirtiyor. {cite:tarikh-khulafa-minhaj-1434 p.619}

@@ -13,13 +13,13 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 [[person/umar-ibn-al-khattab|Ömer]] Kufa'daki valisine yazarak Labid ve El-Agleb el-Ecli'ye İslam'a hangi şiirleri getirdiklerini sorduğunda, Labid şöyle dedi: Allah beni şiir Suresi El-Bekarah ve İmranla değiştirdi, bu yüzden Ömer cömertliğini artırdı {cite:ibn-hajar-isaba p.1298}. İslam'da sadece bir ayet okuduğu, adında bir fark olduğu söylenir {cite:ibn-hajar-isaba p.1298}. Peygamber'in şairin söylediği en doğru sözün Labid'in {cite:ibn-hajar-isaba p.1298} söylediği kesinleşmiştir.
 
 ## dize oranı
-Ebu Ömer, bazıları tarafından kendisine atfedilen bir ayetin kendisine ait olmadığını, Kurrada ibn Nafatha'ya ait olduğunu ve şiirinin "Gerçekten Allah hariç her şey yalandır" diye başladığını belirtmiştir; bazı ayetler şiirin İslam'da yazdığını göstermektedir; İbn Hacer ise bunun [[person/uthman-ibn-mazun|Sirah'ta {cite:ibn-hajar-isaba p.1298} ünlü Osman ibn Maz']] un hikâyesinde Kureyş için dönmeden önce okuduğu şiir olduğunu belirtmiştir.
+Ebu Ömer, bazıları tarafından kendisine atfedilen bir ayetin kendisine ait olmadığını, Kurrada ibn Nafatha'ya ait olduğunu ve şiirinin "Gerçekten Allah hariç her şey yalandır" diye başladığını belirtmiştir; bazı ayetler şiirin İslam'da yazdığını göstermektedir; İbn Hacer ise bunun [[person/uthman-ibn-mazun|Sirah'ta]] {cite:ibn-hajar-isaba p.1298} ünlü Osman ibn Maz' un hikâyesinde Kureyş için dönmeden önce okuduğu şiir olduğunu belirtmiştir.
 
 ## Ölümü ve yaşı
 Bu konuda birçok görüş var; bunları sayfanın üstündeki görüşler bölümünde sıralanmış olarak sunuyoruz.
 
 ## Onun ağıtı kardeşi Irbid'dir
-İbn İshaq, [[person/arbad-ibn-qays|İrbid ibn Kays']] ın Labid'in anne tarafından kardeşi olduğunu belirtir ve [[event/death-of-arbad-ibn-qays|Banu Emir heyetinden dönerken yıldırımla öldükten]] sonra onun için altı ağıt kaydeder ; bkz. [[work/labid-elegies-for-arbad|Labid'in İrbid'deki ağıtları]]. {cite:ibn-hisham-saqqa 4/215} {cite:ibn-hisham-saqqa 4/219}
+İbn İshaq, [[person/arbad-ibn-qays|İrbid ibn Kays']] ın Labid'in anne tarafından kardeşi olduğunu belirtir ve [[event/death-of-arbad-ibn-qays|Banu Emir heyetinden dönerken yıldırımla öldükten]] sonra onun için altı ağıt kaydeder; bkz. [[work/labid-elegies-for-arbad|Labid'in İrbid'deki ağıtları]]. {cite:ibn-hisham-saqqa 4/215} {cite:ibn-hisham-saqqa 4/219}
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Kur'an Yorumu (Bölüm 10)
 

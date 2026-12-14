@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/waddan.md}
 ---
 ## Visión general
-Waddan es un sitio situado entre [[place/mecca|La Meca]] y [[place/medina|Medina]], cerca [[place/al-abwa|de al-Abwa']]. Se encuentra a veintinueve millas de [[place/rabigh|Rabigh, en el lado de Medina. El Profeta realizó su primera incursión allí en el año 2 de la Hégira. {cite:mubarakpuri-raheeq p.198}]]
+Waddan es un sitio situado entre [[place/mecca|La Meca]] y [[place/medina|Medina]], cerca [[place/al-abwa|de al-Abwa']]. Se encuentra a veintinueve millas de Rabigh, en el lado de Medina. El Profeta realizó su primera incursión allí en el año 2 de la Hégira. {cite:mubarakpuri-raheeq p.198}
 
 El libro no proporciona coordenadas, por lo que aún no se han establecido.
 

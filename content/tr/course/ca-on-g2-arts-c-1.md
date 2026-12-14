@@ -13,7 +13,7 @@ Bu ders, insanların günlük yaşamlarında neden müzik yaptıklarını ve bun
 Herhangi bir müzik hakkında sorduğunuz iki soruyu düşünün: ne amaçla yapılıyor ve nerede dinliyorsunuz?
 
 ## derinleşmek
-Nusrat Fateh Ali Khan, [[person/nusrat-fatih-ali-khan|günümüzde Faisalabad olan Lailpur'da, yaklaşık altı yüzyıldır kavvali miras alan bir ailede doğdu. {cite:wikipedia-nusrat-fatih-ali-khan-en} Babası grubunda davul çalmaya başladı. {cite:wikipedia-nusrat-fatih-ali-khan-en} Babası onun doktor veya mühendis olmasını istedi, ancak yeteneğini görünce kabul etti. {cite:wikipedia-nusrat-fatih-ali-khan-en} Babası 1964'te öldükten sonra, 1965'te amcasıyla birlikte solist oldu ve 1971'den itibaren grubu yönetti. {cite:wikipedia-nusrat-fatih-ali-khan-en}]]
+Nusrat Fateh Ali Khan, günümüzde Faisalabad olan Lailpur'da, yaklaşık altı yüzyıldır kavvali miras alan bir ailede doğdu. {cite:wikipedia-nusrat-fatih-ali-khan-en} Babası grubunda davul çalmaya başladı. {cite:wikipedia-nusrat-fatih-ali-khan-en} Babası onun doktor veya mühendis olmasını istedi, ancak yeteneğini görünce kabul etti. {cite:wikipedia-nusrat-fatih-ali-khan-en} Babası 1964'te öldükten sonra, 1965'te amcasıyla birlikte solist oldu ve 1971'den itibaren grubu yönetti. {cite:wikipedia-nusrat-fatih-ali-khan-en}
 
 ## Bunu düşünün
 Babası ona başka bir iş istedi, sonra fikrini değiştirdi. Bir çocuk yetişkinleri bir konuda fikrini değiştirmek için ne görebilir ve bu neden faydalı?

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/muslim-army-deployment-uhud.md}
 ---
 ## Özet
-Medine [[place/medina|dışındaki müşrikləri karşılamak için dışarı çıkma kararı alındıktan]] sonra, Peygamber Cuma [[person/muhammad|günü halkı namaza götürdü]], onları gayretli ve gayretli olmaları için uyardı, sabırlı kaldıkları sürece zafer sözü verdi {cite:mubarakpuri-raheeq p.170}. Asr namazından sonra ve El-Awali halkının huzurunda, Peygamber silahlandı, üst üste iki kalkan taktı ve kılıcını taşıyarak sahabelerine katılmak üzere ayrıldı {cite:mubarakpuri-raheeq p.170}.
+Medine dışındaki müşrikləri karşılamak için dışarı çıkma kararı alındıktan sonra, Peygamber Cuma [[person/muhammad|günü halkı namaza götürdü]], onları gayretli ve gayretli olmaları için uyardı, sabırlı kaldıkları sürece zafer sözü verdi {cite:mubarakpuri-raheeq p.170}. Asr namazından sonra ve El-Awali halkının huzurunda, Peygamber silahlandı, üst üste iki kalkan taktı ve kılıcını taşıyarak sahabelerine katılmak üzere ayrıldı {cite:mubarakpuri-raheeq p.170}.
 
 ## Detaylar
 Ayrılış, bazı sahabeler arasında bir pişmanlık anına tanık oldu; örneğin, Said ibn Mu'adh ve Asid bin Hudayr, Peygamber'i kışkırtanlara "Allah'ın Elçi'ni terk etmeye zorladınız" dediler ve görüşlerinden vazgeçmeye çalıştılar. Ancak Peygamber ilerlemeyi vurgulayarak şöyle dedi: "Bir peygamber, kendi milleti için kalkan taktığında—yani kalkan—Allah kendisiyle düşmanı arasında hüküm verene kadar onu takması uygun değildir" {cite:mubarakpuri-raheeq p.170}.

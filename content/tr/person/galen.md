@@ -14,4 +14,4 @@ Kafatası anatomisi adlı eserinde, İbn Sina, baş birbirine çökükse, eşit 
 El-Mes'udi, Jalinus'a (Galen) sevgiye dair bir söz atfeder: sevgi, akıl bakımından birbirine benzeyen iki akıllı insan arasında doğar; iki ahmak arasında doğmaz, çünkü akıl bir düzene göre işler, ahmaklık ise hiçbir düzene göre işlemez. {cite:muruj-al-dhahab p. 360}
 
 ## İsim uyarısı
-Müzede, Fırat [[person/jalinus|Nehri'nde Müslümanları öldüren lider Galen adında başka bir kayıt vardır; bu kayıt, farklı bir kişi olan Al-Mas'udi'nin anlattığı gibi. Bu kayıt, İbn Sina'nın bahsettiği doktora aittir. Burada doğum, ölüm veya ülke yer almamaktadır çünkü 'Kanon'un okunabilir sayfalarında bundan bahsedilmemiştir]].
+Müzede, Fırat Nehri'nde Müslümanları öldüren lider Galen adında başka bir kayıt vardır; bu kayıt, farklı bir kişi olan Al-Mas'udi'nin anlattığı gibi. Bu kayıt, İbn Sina'nın bahsettiği doktora aittir. Burada doğum, ölüm veya ülke yer almamaktadır çünkü 'Kanon'un okunabilir sayfalarında bundan bahsedilmemiştir.

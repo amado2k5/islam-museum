@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-kamil-shuja-ibn-aslam.md}
 ---
 ## Ringkasan
-Abu Kamil Shuja' ibn Aslam adalah seorang matematikawan dan salah satu penulis Arab abad kesepuluh Masehi. Ia disebut sebagai editor edisi Kairo dari edisi 1939 [[work/al-jabr-wal-muqabala|buku Al-Khwarizmi Al-Jabr]] wa al-Muqabala [[person/al-khwarizmi|dalam dua bagian dalam pengantarnya. {cite:khwarizmi-jabr-cairo-1939 p.17} {cite:khwarizmi-jabr-cairo-1939 p.24}]]
+Abu Kamil Shuja' ibn Aslam adalah seorang matematikawan dan salah satu penulis Arab abad kesepuluh Masehi. Ia disebut sebagai editor edisi Kairo dari edisi 1939 [[work/al-jabr-wal-muqabala|buku Al-Khwarizmi Al-Jabr]] wa al-Muqabala [[person/al-khwarizmi|dalam dua bagian dalam pengantarnya.]] {cite:khwarizmi-jabr-cairo-1939 p.17} {cite:khwarizmi-jabr-cairo-1939 p.24}
 
 ## Hubungannya dengan Al-Khwarizmi
 Para peneliti menganggap dia (sekitar tahun 925 M) sebagai salah satu penulis kemudian yang secara eksplisit mengakui Al-Khwarizmi sebagai salah satu referensi mereka, sehingga menyiratkan kepemimpinan Al-Khwarizmi dalam aljabar. {cite:khwarizmi-jabr-cairo-1939 p.24} Mereka mengutip dari pengantar Ibn Khaldun bahwa yang pertama menulis dalam aljabar adalah Abu Kamil ibn Aslam. {cite:khwarizmi-jabr-cairo-1939 p.25}

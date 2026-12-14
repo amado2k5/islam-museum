@@ -24,7 +24,7 @@ Bu bültendeki kitap iki bölümde sunulmaktadır: {cite:surat-al-ard-ibn-hawqal
 - **İkinci Bölüm**: Huzistan, Fars, Kirman, Sindh, Ermenistan, Azerbaycan, Ran, dağlar, Daylam ve Tabaristan, Hazar Denizi, Horasan ve Fars dönemi, Sijistan, Horasan ve Transoksiana, ardından kitabın sonu.
 
 ## Al-Istakhri kitabıyla bağlantısı
-Yayınevinin girişinde, İbn Havkal'ın Ebu İshaq el-İstahri'nin "El-Masalik ve el-Mamalik" ([[person/al-istakhri-ibrahim-ibn-muhammad|el-İstahri) adlı eserini gözden geçirip başlığını ve atfını kendisine koruduğu belirtilir. Kitabında, özellikle "Mu'jam al-Buldan"]] daki Yaqut'un [[person/yaqut-al-hamawi|kitabından birden fazla kişinin faydalandığı belirtilir]]. Bu, yayınevinin kararıdır. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
+Yayınevinin girişinde, İbn Havkal'ın Ebu İshaq el-İstahri'nin "El-Masalik ve el-Mamalik" (el-İstahri) adlı eserini gözden geçirip başlığını ve atfını kendisine koruduğu belirtilir. Kitabında, özellikle "Mu'jam al-Buldan" daki Yaqut'un [[person/yaqut-al-hamawi|kitabından birden fazla kişinin faydalandığı belirtilir]]. Bu, yayınevinin kararıdır. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
 
 ## Bu Bülten
 1992'de Beyrut'taki Dar Maktabat Al-Hayat tarafından iki cilt halinde yayımlanmıştır. Yayınevi kitabın Leiden'de iki kez basıldığını belirtmektedir: önce "Yollar, Krallıklar, Başarısızlıklar ve Yıkım" başlığıyla, ardından "Dünyanın İmajı" başlığı altında geliştirilmiş bir baskıyla. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 3} {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}

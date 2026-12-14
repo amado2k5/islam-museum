@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/khawla-bint-thalaba|Khawla bint Tha'labah]], Ensar'dan bir yoldaş, [[person/aws-ibn-al-samit|Aws ibn al-Samit'in]] eşi ve Mücadila [[passage/quran-58-1|{cite:nisa-hawl-alrasul ص304} ve {cite:usd-al-ghaba ص1508-1509} surelerinin ilk ayetlerinin vahyolduğu]] olayın yazarıydı.
+[[person/khawla-bint-thalaba|Khawla bint Tha'labah]], Ensar'dan bir yoldaş, [[person/aws-ibn-al-samit|Aws ibn al-Samit'in]] eşi ve Mücadila {cite:nisa-hawl-alrasul ص304} ve {cite:usd-al-ghaba ص1508-1509} surelerinin ilk ayetlerinin vahyolduğu olayın yazarıydı.
 
 ## Evlilik ve İslam
 Kadın onun kuzenlerinden olan Aws ibn al-Samit ile evlendi ve bir süre en iyi koşullarda yaşadılar. Sonra Aws ve Khawla birlikte İslam'a geçtiler ve Khawla iyi biliniyor, Aişe'nin {cite:nisa-hawl-alrasul ص305} evine sık sık gidiyordu.

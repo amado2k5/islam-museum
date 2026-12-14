@@ -31,7 +31,7 @@ Diğer yazılar ise İran ve Osmanlı İmparatorluğu'ndan gelmiştir. Ta'liq, 1
 ## Çağlar Boyunca Bayraklar
 Ansiklopedide bahsedilen en eski kişilerden biri [[person/khalid-ibn-abi-al-hayyaj|, Emevi döneminde ünlü olan Halid bin Ebi el-Hayec]]'dir ve onu bilinen en eski hattattan olarak kabul eder. {cite:tdv-hattat p.493-499} El-Varaqa olarak bilinen en eski kişilerden biri Malik ibn Dinar (ö. 131 Hicri) ve yazılı olarak 'al-Muharrar' unvanıyla bilinen ilk kişi Qutbah al-Muharrar (ö. 154 H) idi. {cite:tdv-hat p.427-437}
 
-Abbasi döneminden: [[person/ibn-muqla|İbn Muqla]] (ö. 328 H.), [[person/ibn-al-bawwab|ansiklopedide on birinci çağda bahsedilen ve 413 Hicri (1022 M.S.) yılında ölümünü bildiren İbn el-Bavvab ve İbn el-Hazin (ö. 518 H) {cite:tdv-hat p.427-437} Başlıca yazıtları tanımlayanlar]] arasında Yakut el-Musta'simi [[person/yaqut-al-mustasimi|(ö. 698 H) vardı. {cite:tdv-hat p.427-437}]]
+Abbasi döneminden: [[person/ibn-muqla|İbn Muqla]] (ö. 328 H.), ansiklopedide on birinci çağda bahsedilen ve 413 Hicri (1022 M.S.) yılında ölümünü bildiren İbn el-Bavvab ve İbn el-Hazin (ö. 518 H) {cite:tdv-hat p.427-437} Başlıca yazıtları tanımlayanlar arasında Yakut el-Musta'simi [[person/yaqut-al-mustasimi|(ö. 698 H) vardı.]] {cite:tdv-hat p.427-437}
 
 Osmanlılar arasında: [[person/shaykh-hamdullah|Şeyh Hamdallah Al-Amasi]] (ö. 926 H), [[person/ahmed-karahisari|Ahmed Qara Hisari]] (ö. 963 H), [[person/hafiz-osman|El-Hafız Osman]] (ö. 1110 H), [[person/ismail-zuhdu|İsmail Zuhdi]] (ö. 1221 H), [[person/mustafa-raqim-calligrapher|Mustafa Rakim]] (ö. 1241 H), Mahmud Celaleddin (ö. 1245 H), Mustafa Ezzat (ö. 1876), Muhammed Şevçi (ö. 1304 H), [[person/sami-efendi|Sami Efendi]] (ö. 1912) ve [[person/hasan-riza-efendi|Hasan Reda Efendi]] (ö. 1920), Hacı Kamel Akdik (ö. 1360 Hicri) ve Hamid Aytaj (ö. 1982). {cite:tdv-hattat p.493-499} {cite:tdv-hat p.427-437}
 
@@ -119,9 +119,9 @@ Bazı öğretmenler öğrenci sayısını sınırladı: Muhammed Şevçi (ö. 13
 
 Hat sanatı öğrenme genellikle çocuklukta başlar, ancak bazı hattatlar elli yaşından sonra başlamıştır; bunlar arasında yüksek bir mevkiye ulaşan Rajab Rawani Çalabi (ö. 958 Hicri) de vardır. {cite:tdv-hattat p.493-499}
 
-Sami Efendi, [[person/sami-efendi|]] çocukluk hat sanatı öğretmeni Bosna Osman Effendi'den kopya ve Tuluth öğrendi. Kıbrıs Zada İsmail Haqi'den Ta'l'il eğitimi aldı ve 1857'de izin aldı; 1864'te amcası Muhammed Şevqi ve öğretmeni Muhammed Halusi Tabaraka'dan kopyalama ve Tuluth lisansını aldı. {cite:tdv-sami-efendi p.72-74}
+Sami Efendi, çocukluk hat sanatı öğretmeni Bosna Osman Effendi'den kopya ve Tuluth öğrendi. Kıbrıs Zada İsmail Haqi'den Ta'l'il eğitimi aldı ve 1857'de izin aldı; 1864'te amcası Muhammed Şevqi ve öğretmeni Muhammed Halusi Tabaraka'dan kopyalama ve Tuluth lisansını aldı. {cite:tdv-sami-efendi p.72-74}
 
-Hasan Reda Efendi [[person/hasan-riza-efendi|]], Hümayun müziğinde tefsiri Sami Efendi'den almış ve senaryoyu Muhammed Şafik Bey'den almıştır. {cite:tdv-hasan-riza-efendi p.344-346}
+Hasan Reda Efendi, Hümayun müziğinde tefsiri Sami Efendi'den almış ve senaryoyu Muhammed Şafik Bey'den almıştır. {cite:tdv-hasan-riza-efendi p.344-346}
 
 ## Sırlar ve Gelenekler
 Hat yazarları, öğrenciden başlayıp öğretmenle sona eren, ardından zanaatın şeyhi olarak gördüğü Ali ibn Abi Talib [[person/ali-ibn-abi-talib|'e kadar uzanan "Şacerat al-Hat" veya "İjaze dizisi]]" adlı zincirler taşırlar. Altı büyük kalemin zincirleri vardır, asılı zincirin kendi zinciri vardır, diğer türlerin ise zinciri yoktur. {cite:tdv-hattat p.493-499}

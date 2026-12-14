@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-"Ali ile Abdullah ibn Mas'ud arasındaki anlaşmazlık", Dar al-Wafa'nın Ana'nın Kitabı'nın numaralandırma baskısının altmış dokuzuncu kitabıdır [[work/kitab-al-umm|ve]] el-Rabi' ibn Süleyman [[person/al-rabi-ibn-sulayman-al-muradi|tarafından]] el-Şafii'[[person/al-shafii|den anlatılır. {cite:kitab-al-umm-wafa-v8 p.391} E-Şafii]], Ali bin Ebi Talib [[person/ali-ibn-abi-talib|ve]] Abdullah ibn Mas'ud'dan gelen aktarım zincirleriyle birçoğuna atıfta bulunur [[person/abdullah-ibn-masud|ve hitap ettiği kişilerin bunu söylemediğini, böylece kitabın bu iki sahabeye karşı delil teşkil ettiğini ve ardından onlardan rivayet edilenlere karşı çıktığını belirtir. {cite:kitab-al-umm-wafa-v8 p.391} {cite:kitab-al-umm-wafa-v8 p.392}]]
+"Ali ile Abdullah ibn Mas'ud arasındaki anlaşmazlık", Dar al-Wafa'nın Ana'nın Kitabı'nın numaralandırma baskısının altmış dokuzuncu kitabıdır [[work/kitab-al-umm|ve]] el-Rabi' ibn Süleyman [[person/al-rabi-ibn-sulayman-al-muradi|tarafından]] el-Şafii'[[person/al-shafii|den anlatılır.]] {cite:kitab-al-umm-wafa-v8 p.391} E-Şafii, Ali bin Ebi Talib [[person/ali-ibn-abi-talib|ve]] Abdullah ibn Mas'ud'dan gelen aktarım zincirleriyle birçoğuna atıfta bulunur ve hitap ettiği kişilerin bunu söylemediğini, böylece kitabın bu iki sahabeye karşı delil teşkil ettiğini ve ardından onlardan rivayet edilenlere karşı çıktığını belirtir. {cite:kitab-al-umm-wafa-v8 p.391} {cite:kitab-al-umm-wafa-v8 p.392}
 
 ## Baştan örnekler
 

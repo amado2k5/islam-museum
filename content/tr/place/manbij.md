@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/manbij.md}
 ---
 ## Özet
-Manbij, Qinnasrin'in askerlerinin [[place/qinnasrin|Daluk ve Ra'ban bölgesinde yaptığı eserlerden biriydi. İyad bin Ghanam buraya geldi ve halkını Antakya Antlaşması'nda olduğu gibi barıştırdı]], Ebu Ubeyde ise bunu [[person/abu-ubayda-ibn-al-jarrah|gerçekleştirdi. Sonra İyad, Daluk ve Raban'a gönderdi ve halkı Manbic Antlaşması'nda Roma haberlerini aramalarını ve Müslümanlarla yazışmalarını şart koşarak onunla barıştı. {cite:futuh-buldan-maarif-1407 p.204-205}]]
+Manbij, Qinnasrin'in askerlerinin Daluk ve Ra'ban bölgesinde yaptığı eserlerden biriydi. İyad bin Ghanam buraya geldi ve halkını Antakya Antlaşması'nda olduğu gibi barıştırdı, Ebu Ubeyde ise bunu gerçekleştirdi. Sonra İyad, Daluk ve Raban'a gönderdi ve halkı Manbic Antlaşması'nda Roma haberlerini aramalarını ve Müslümanlarla yazışmalarını şart koşarak onunla barıştı. {cite:futuh-buldan-maarif-1407 p.204-205}
 
 Şehrin yakınında Jisr Manbij köyü bulunmaktadır. O dönemde köprü yoktu ve Uthman ibn Affan halifeliği sırasında Suwaif için kullanıldığı, hatta eski bir tasarımı olduğu söylenir. {cite:futuh-buldan-maarif-1407 p.204-205}
 

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/siege-of-al-sus.md}
 ---
 ## Özet
-Ebu Musa [[person/abu-musa-al-ashari|Sous'a]] [[place/al-sus|yürüdü, halkıyla savaştı, sonra yiyecekleri bitene kadar kuşattı, böylece güvenlik aradılar. {cite:futuh-buldan-maarif-1407}]]
+Ebu Musa [[person/abu-musa-al-ashari|Sous'a]] yürüdü, halkıyla savaştı, sonra yiyecekleri bitene kadar kuşattı, böylece güvenlik aradılar. {cite:futuh-buldan-maarif-1407}
 
 ## Güvenlik
 Medine kapılarının açılıp teslim edilmesi şartıyla kahyalarından seksen kişiyi güvence altına almasını istedi. Seksen kişiyi adlandırdı ve kendini onlardan serbest bıraktı. Ebu Musa, başının kesilmesini emretti ve seksene teslim olmadı. Diğer savaşçıları öldürdü, parayı aldı ve çocukları esir aldı. {cite:futuh-buldan-maarif-1407}

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 # Şeyh Osman tarafından İtalyanca Kur'an-ı Kerim
 
 ## Özet
-"Kutsal Kur'an"[[work/quran|, Kur'an'ın anlamlarının Şeyh Osman tarafından derlenen İtalyanca]] çevirisidir. İlk olarak 2015'te, ardından 2020'de ikinci baskısıyla yayımlanmıştır; Müslümanların İtalyancaya çevirilerinin en yeni örneklerinden biridir ve ondan fazla tam çeviriye sahiptir. {cite:gloqur-generoso-corano}
+"Kutsal Kur'an", Kur'an'ın anlamlarının Şeyh Osman tarafından derlenen İtalyanca çevirisidir. İlk olarak 2015'te, ardından 2020'de ikinci baskısıyla yayımlanmıştır; Müslümanların İtalyancaya çevirilerinin en yeni örneklerinden biridir ve ondan fazla tam çeviriye sahiptir. {cite:gloqur-generoso-corano}
 
 ## Çevirici
 Sadece Şeyh Othman, Lazio bölgesindeki Fondi şehrindeki İslami Kültür Merkezi ile bağlantılı olarak bilinir ve "Riyad el-Salihin"in tamamı olan "Doğruların Bahçeleri" dahil olmak üzere diğer Arapça metinleri çevirmiştir. {cite:gloqur-generoso-corano}

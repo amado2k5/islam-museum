@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/andrea-kalin|"Köleler Arasındaki Prens", 2007 yapımı Amerika Birleşik Devletleri'nde üretilen ve None tarafından yönetilen bir]] belgeseldir. Andrea Cullen tarafından, Mississippi'de köle olarak satılan ve özgürlüğünü geri kazanan Fulani prensi Abdulrahman İbrahima hakkında Allison'ın biyografisini konu alan Amerikan belgeselidir. {cite:wikidata} {cite:imdb}
+"Köleler Arasındaki Prens", 2007 yapımı Amerika Birleşik Devletleri'nde üretilen ve None tarafından yönetilen bir belgeseldir. Andrea Cullen tarafından, Mississippi'de köle olarak satılan ve özgürlüğünü geri kazanan Fulani prensi Abdulrahman İbrahima hakkında Allison'ın biyografisini konu alan Amerikan belgeselidir. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
 Eserde [[person/abd-al-rahman-ibrahima|Abdulrahman İbrahima yer]] alıyor.

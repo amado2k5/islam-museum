@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi'nin çorapların silinmesinin izin [[group/general-iftaa-department-jordan|verilmediğini, çünkü çorapların silme koşullarını karşılamadığını belirttiği bir soruya ve bu koşulları netleştirdi. {cite:aliftaa-jo fatwa 4060}]]
+Ürdün Genel Fetva Dairesi'nin çorapların silinmesinin izin verilmediğini, çünkü çorapların silme koşullarını karşılamadığını belirttiği bir soruya ve bu koşulları netleştirdi. {cite:aliftaa-jo fatwa 4060}
 
 ## Soru
 

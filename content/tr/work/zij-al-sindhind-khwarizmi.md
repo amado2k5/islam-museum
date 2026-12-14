@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/zij-al-sindhind-khwarizmi.md}
 ---
 ## Özet
-Al-Hwarizmi, [[person/al-khwarizmi|]] İbn el-Nadim'in 'Al-Fihrist' adlı eserinde bahsettiği astronomik haritaları, Kahire baskısından [[work/al-jabr-wal-muqabala|'Cebir ve Karşılaştırma]]' kitabının Kahire baskısını doğrulayan bir metinde alıntılamıştır. {cite:khwarizmi-jabr-cairo-1939 p.22}
+Al-Hwarizmi, İbn el-Nadim'in 'Al-Fihrist' adlı eserinde bahsettiği astronomik haritaları, Kahire baskısından [[work/al-jabr-wal-muqabala|'Cebir ve Karşılaştırma]]' kitabının Kahire baskısını doğrulayan bir metinde alıntılamıştır. {cite:khwarizmi-jabr-cairo-1939 p.22}
 
 ## İbn el-Nadim'in bahsettikleri
 İbn el-Nadim, El-Horezmi'nin astronomi âlimleri arasında olduğunu ve gözlemden önce ve sonra insanların birinci ve ikinci zij'ine güvendiklerini, aktarım zinciriyle tanındıklarını söyler. 'Zij Kitabı'nı yazdı; birinci ve ikinci iki kopya, 'El-Rikhma' kitabı, astrolab çalışmaları üzerine iki kitap ve tarih kitabı ile birlikte. {cite:khwarizmi-jabr-cairo-1939 p.22}

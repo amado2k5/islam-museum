@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/arab-byzantine-and-arab-sasanian-coinage.md}
 ---
 ## Özet
-İslam'dan önce Araplar Bizans ve Sasani paralarını tanımış ve onlarla işlem yapmışlardı, ancak İslam'dan sonra da kullanılmaya devam ettiler. Daha sonra paralar Arapça ifadelerle kendi tarzlarında basıldı, [[event/abd-al-malik-coinage|ta ki paralar Abdülmelik bin Mervan döneminde Araplaştırılana kadar. {cite:yusuf-ayat-quraniyya-maskukat-2003 p. 19}]]
+İslam'dan önce Araplar Bizans ve Sasani paralarını tanımış ve onlarla işlem yapmışlardı, ancak İslam'dan sonra da kullanılmaya devam ettiler. Daha sonra paralar Arapça ifadelerle kendi tarzlarında basıldı, ta ki paralar Abdülmelik bin Mervan döneminde Araplaştırılana kadar. {cite:yusuf-ayat-quraniyya-maskukat-2003 p. 19}
 
 ## Doğru Rehberli Halifeler döneminde
 Farajallah Ahmed Yusuf, [[person/umar-ibn-al-khattab|Umar ibn al-Hattab'ın]] Sasani tarzında para bastığını belirtir ve Arapça tek tanrıcılık ve övgü ifadeleri ekler. Saltanatı sırasında, madeni paralar kalite, kabul edilebilirlik ve uygun ağırlık için "Tayyib", "Jaiz" ve "Waf" gibi kelimelerle Bizans tarzında basılırdı. Darphane şehirlerinin isimleri Arapça ve Yunanca yazılmıştır; örneğin Şam, Homs, Tiberias, Baalbek, İlya ve Konstantin. {cite:yusuf-ayat-quraniyya-maskukat-2003 p. 19} [[person/uthman-ibn-affan|Osman bin Affan'ın]] tekibir (Takbir telaffuzu) ile para bastığı belirtilir. {cite:yusuf-ayat-quraniyya-maskukat-2003 p. 19}

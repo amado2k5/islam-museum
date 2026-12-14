@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/abu-bakr-naq-sortie.md}
 ---
 ## Özet
-Ebu Bekir [[person/abu-bakr|]] Mühaciron ve Ensar ile birlikte Necd yakınlarındaki Neka'ya ulaştı ve bedeviler soylarıyla birlikte kaçtı. Halk ona dedi ve dedi ki: Medine'ye, soyundan gelenlere ve kadınlara dön, o da orduya liderlik etmesi için bir adamı emretti. Onunla birlikte devam ettiler, ta ki o dönene kadar, [[person/khalid-ibn-al-walid|Halid bin el-Velid'e]] emretti. {cite:tarikh-khulafa-minhaj-1434}
+Ebu Bekir Mühaciron ve Ensar ile birlikte Necd yakınlarındaki Neka'ya ulaştı ve bedeviler soylarıyla birlikte kaçtı. Halk ona dedi ve dedi ki: Medine'ye, soyundan gelenlere ve kadınlara dön, o da orduya liderlik etmesi için bir adamı emretti. Onunla birlikte devam ettiler, ta ki o dönene kadar, [[person/khalid-ibn-al-walid|Halid bin el-Velid'e]] emretti. {cite:tarikh-khulafa-minhaj-1434}
 
 ## Liderlik Tavsiyesi
 Ebu Bekir Halid'e şöyle dedi: İslam'ı kabul edip sadaka verdiklerinde, aranızdan kim isterse geri dönsün. {cite:tarikh-khulafa-minhaj-1434}

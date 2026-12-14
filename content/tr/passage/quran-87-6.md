@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Al-A'la suresinin [[passage/quran-87|6. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Al-A'la suresinin [[passage/quran-87|6. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suranın 19 ayetinden 6. ayeti. Metin Mushaf Tazil al-Mujjad'dan korunmuş olup burada yeniden yazılmamıştır.

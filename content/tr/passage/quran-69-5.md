@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Haqqah suresinin [[passage/quran-69|5. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Haqqah suresinin [[passage/quran-69|5. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 52 ayetten 5. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

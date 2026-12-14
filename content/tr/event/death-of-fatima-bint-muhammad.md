@@ -7,13 +7,13 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/fatima|Peygamber'in]] kızı Fatimah [[person/muhammad|]], ölümünden yaklaşık altı ay sonra, 11 Hicri yılının Ramazanından üç gün önce, Salı gecesi öldü; bu, Kitap'ın Malik'ten Cefer bin Muhammed'den, babasından Ali ibn al-Hüseyin'den aktardığı bir rivayete göre {cite:sallabi-ali-vol1 p.138}.
+[[person/fatima|Peygamber'in]] kızı Fatimah, ölümünden yaklaşık altı ay sonra, 11 Hicri yılının Ramazanından üç gün önce, Salı gecesi öldü; bu, Kitap'ın Malik'ten Cefer bin Muhammed'den, babasından Ali ibn al-Hüseyin'den aktardığı bir rivayete göre {cite:sallabi-ali-vol1 p.138}.
 
 ## Hastalık ve Hemşirelik
 Kitapta, [[person/asma-bint-umays|Asma bint Umais']] in ona baktığı, yardım ettiğini, yıkama ve hazırlama işlerine katıldığını ve Fatimah'ın kadının giysiyi giydirmemesi için ona söylediğini belirtir. Kadın taze bir palmiye ağacı için dua etti, bu yüzden onu giydirdi ve üzerine bir giysi giydi. Fatimah şöyle dedi: "Ne kadar güzel ve güzel; bununla kadın erkekten ayrılır" {cite:sallabi-ali-vol1 p.137}. Kitapta [[person/ali-ibn-abi-talib|Ali'nin]] ona şahsen davrandığı belirtilir {cite:sallabi-ali-vol1 p.137}.
 
 ## Başsağlığı dilekleri
-Ebu Bekir [[person/abu-bakr|ve]] Ömer [[person/umar-ibn-al-khattab|Ali'ye başsağlığını dilemek için geldiler ve şöyle dediler: "Ey Ebu el-Hasan, Allah'ın Resulef'inin kızına bereket yağdırmada bizden önce gelme" {cite:sallabi-ali-vol1 p.138}]].
+Ebu Bekir [[person/abu-bakr|ve]] Ömer Ali'ye başsağlığını dilemek için geldiler ve şöyle dediler: "Ey Ebu el-Hasan, Allah'ın Resulef'inin kızına bereket yağdırmada bizden önce gelme" {cite:sallabi-ali-vol1 p.138}.
 
 ## Onun için dua
 Bir rivayette Ebu Bekir onun üzerine namaz kılıp dört tekbir söyledi, Müslüman'ın rivayetinde ise Ali onun için namaz kılmıştır. Kur'an, Müslümanların rivayetinin daha güçlü olduğunu {cite:sallabi-ali-vol1 p.138} belirtir. Namaz gece kılındı ve gece defnedildi {cite:sallabi-ali-vol1 p.138}.

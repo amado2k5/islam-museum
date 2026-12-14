@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Arapların çölde çocuklarına hemşirelik bakmaları adettendi; şehir hastalıklarından kaçınır, vücutlarını güçlendirir, sinirlerini güçlendirir ve beşiklerinde Arapçayı ustalaşırlardı {cite:mubarakpuri-raheeq p.55}. Bu geleneği takip [[person/abd-al-muttalib|ederek, Abdul Muttalib]] torunu [[person/muhammad|Muhammed']] e hemşirelik baktı; Muhammed [[person/halima-al-sadiyya|, Halima 'yı Banu]] Sa'd ibn Bakr [[group/banu-sad-ibn-bakr|{cite:mubarakpuri-raheeq p.55} {cite:ibn-hisham-sira 1/162} tarafından emzirdi]].
+Arapların çölde çocuklarına hemşirelik bakmaları adettendi; şehir hastalıklarından kaçınır, vücutlarını güçlendirir, sinirlerini güçlendirir ve beşiklerinde Arapçayı ustalaşırlardı {cite:mubarakpuri-raheeq p.55}. Bu geleneği takip [[person/abd-al-muttalib|ederek, Abdul Muttalib]] torunu [[person/muhammad|Muhammed']] e hemşirelik baktı; Muhammed [[person/halima-al-sadiyya|, Halima 'yı Banu]] Sa'd ibn Bakr {cite:mubarakpuri-raheeq p.55} {cite:ibn-hisham-sira 1/162} tarafından emzirdi.
 
 ## Nasıl çalışıyordu
 İbn İshaq'ın kitabında anlatılan Halimah'ın hadislerinden, çöl kadınlarının bilinen bir mevsimde Mekke'ye emzirici aramaya gittikleri, her kadının bir bebek seçip onu halkının evlerine geri götürdüğü, çocuğun babasından iyilik bekledikleri ve yetimin isteksiz olduğu {cite:mubarakpuri-raheeq p.55}, {cite:mubarakpuri-raheeq p.56}, {cite:ibn-hisham-sira 1/162-164} olduğu anlaşılır. Çocuk sütten kesilene kadar iki yıl çölde kalır ve süt annesi, şehirdeki salgın korkusuyla daha ağırlaşana kadar onun kalmasını isteyebilir {cite:mubarakpuri-raheeq p.56}.

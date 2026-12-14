@@ -15,7 +15,7 @@ El-Süyuti, Abbasilerin, El-Safah'ın amcası Abdullah ibn Ali liderliğinde Mer
 El-Mes'udi, Mervan'ın küçük Zab'da kamp kurduğunu ve üzerine bir köprü inşa ettiğini, Abdullah ibn Ali'nin ise 132 Hicri yılında Cumeda'l-Akhirah'tan iki gece önce Horasan askerleriyle birlikte ona geldiğini anlatır. Mervan, ondan önce on bir gece boyunca Cumartesi günü yenildi ve Banu Umeyye'den üç yüz adam, aralarında tahttan indirilen İbrahim bin el-Velid'in de bulunduğu boğuldu. {cite:muruj-al-dhahab p.231-232}
 
 ## Halife ibn Khayyat ile
-Halife ibn Khayyat, [[person/khalifa-ibn-khayyat|Marwan'ın Musul'un hemen dışındaki Zabin'de kamp kurduğunu ve ikisinin 132. yılın Cumeda el-Akhirah'tan önceki on bir sabahı karşılaştıklarını ve Mervan'ın yenildiğini anlatır. {cite:tarikh-khalifa-umari-1985 p. 403} Mervan'ın ordusu Ebu el-Deyal'in rivayetine göre yüz elli bin, başka bir rivayete göre yüz bin kişiydi. {cite:tarikh-khalifa-umari-1985 p. 403}]]
+Halife ibn Khayyat, Marwan'ın Musul'un hemen dışındaki Zabin'de kamp kurduğunu ve ikisinin 132. yılın Cumeda el-Akhirah'tan önceki on bir sabahı karşılaştıklarını ve Mervan'ın yenildiğini anlatır. {cite:tarikh-khalifa-umari-1985 p. 403} Mervan'ın ordusu Ebu el-Deyal'in rivayetine göre yüz elli bin, başka bir rivayete göre yüz bin kişiydi. {cite:tarikh-khalifa-umari-1985 p. 403}
 
 ## Al-Dinawari'de
 El-Dinawri, Mervan [[person/abu-hanifa-al-dinawari|'ın]] otuz bin kişiyle Zabin'de kamp kurduğunu ve Ebu Müslim'in Ebu Avn'u otuz bin süvariyle yanına gönderdiğini, ancak Ebu Avn ile Mervan arasındaki buluşmayı Şahrazur'da belirlediğini, böylece Levant halkının Harran'da yenildiğini ve savaşın Zab olarak adlandırılmadığını belirtir. {cite:akhbar-tiwal-amir p. 364} {cite:akhbar-tiwal-amir p. 365}

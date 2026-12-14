@@ -23,7 +23,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 İbn Kathir'e göre, El-Suddi, Yusuf'un babasını hazırladığını ve onunla birlikte Levant'a gittiğini, onu babası İshaq ve dedesi El-Halil ile birlikte mağaraya gömdüğünü söyler. {cite:al-bidaya-wal-nihaya scan vol. 2 p. 224} {cite:qisas-al-anbiya-ibn-kathir-iqra-ebook scan p. 332}
 
 ## Mezar
-Gömüldüğü mağara, İbrahim'in satın aldığı mağaradır; İbrahimi Camii'nin bulunduğu Hebron'da [[building/al-haram-al-ibrahimi|]] yer alır; ayrıntılar için bu kayda, [[event/burial-of-ibrahim-at-hebron|İbrahim'in gömülüne]] ve [[event/patriarchs-tombs-revealed-513|513 yılında mezarların ortaya çıkışına]] bakınız.
+Gömüldüğü mağara, İbrahim'in satın aldığı mağaradır; İbrahimi Camii'nin bulunduğu Hebron'da yer alır; ayrıntılar için bu kayda, [[event/burial-of-ibrahim-at-hebron|İbrahim'in gömülüne]] ve [[event/patriarchs-tombs-revealed-513|513 yılında mezarların ortaya çıkışına]] bakınız.
 
 ## Romanlar hakkında not
 Hazırlık ve yas günlerinin çoğu detayları, İbn Ketir tarafından sunulan Kitap Ahli kitaplarından alınmıştır ve bunlar hakkında peygamberlik metni yoktur. {cite:al-bidaya-wal-nihaya scan vol. 2 p. 224} İbn İshaq, Al-Suddi, Al-Tabari ve Al-Qurtubi, babalarla defin vasiyetinde anlaşırlar, ancak diğer detaylar ve yaşam süresi farklılık gösterir. {cite:al-bidaya-wal-nihaya scan vol. 2 p. 224} {cite:tarikh-al-tabari scan vol. 2 p. 419} {cite:jami-ahkam-quran-resala-v1 scan vol. 3 p. 616}

@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Cezayirli Bilarbek, 963 Hicri / 1556 M.S. {cite:dawlat-uthmaniyya-salabi p. 244} yılında Sultan'ın kararıyla atanmıştır.
 
 ## Denizde Görev
-Ataması için verilen kraliyet emirleri, Komutan Yahya, [[person/salih-rais|Saleh Reis'in planını tamamlamak için Oran'a doğru yelken açarken geldi; şehrin kuşatmasının]] komutasını üstlendi, ancak sürekli İspanyol takviyeleri nedeniyle kuşatmayı açmadı {cite:dawlat-uthmaniyya-salabi p. 244}.
+Ataması için verilen kraliyet emirleri, Komutan Yahya, Saleh Reis'in planını tamamlamak için Oran'a doğru yelken açarken geldi; şehrin kuşatmasının komutasını üstlendi, ancak sürekli İspanyol takviyeleri nedeniyle kuşatmayı açmadı {cite:dawlat-uthmaniyya-salabi p. 244}.

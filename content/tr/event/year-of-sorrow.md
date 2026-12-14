@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Görevin onuncu yılında, [[person/abu-talib|Peygamber'in amcası ve koruyucusu Ebu Talib öldü. Sonra, iki-üç ay]] sonra Khadije [[person/khadija|öldü. Peygamber o yıla "Keder Yılı" adını verdi ve bu unvanla tarih boyunca {cite:mubarakpuri-raheeq p.115}, {cite:mubarakpuri-raheeq p.116} ve {cite:mubarakpuri-raheeq p.117} olarak anılmaya başlandı]].
+Görevin onuncu yılında, Peygamber'in amcası ve koruyucusu Ebu Talib öldü. Sonra, iki-üç ay sonra Khadije öldü. Peygamber o yıla "Keder Yılı" adını verdi ve bu unvanla tarih boyunca {cite:mubarakpuri-raheeq p.115}, {cite:mubarakpuri-raheeq p.116} ve {cite:mubarakpuri-raheeq p.117} olarak anılmaya başlandı.
 
 ## Zarardan sonra ne oldu
 Ebu Talib öldüğünde, Kureyş, Peygamber'den yaşamı boyunca istemedikleri şeyleri aldı ve onu ceza ve zararla ifşala ortaya çıkardı. Cevap almak ya da yardım almak ve halkına karşı destek almak umuduyla Taif'e gitti, ancak kimseyi koruyamadı ve ona en büyük zararı verdiler {cite:mubarakpuri-raheeq p.117}. Peygamber, İbn İshaq'ın rivayetinde şöyle dedi: Kurayş, Ebu Talib ölene kadar benden hoşlanmadığım hiçbir şey almadı {cite:mubarakpuri-raheeq p.117}.

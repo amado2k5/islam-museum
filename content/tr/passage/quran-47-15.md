@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Muhammed Suresi'nin 15 [[passage/quran-47|]]. ayeti, Medine suresidir. {cite:tanzil-quran}
+Muhammed Suresi'nin 15. ayeti, Medine suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 38 ayetten 15. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/malatya.md}
 ---
 ## Özet
-Malatya, adanın sınırlarından biri ve Suwaif güzergahı olup, adanın bir parçasıdır [[place/jazira|]]. Al-Baladhuri'nin 'Ülkelerin Fetihleri' adlı eserinde anlattığı budur. {cite:futuh-buldan-maarif-1407 pp.261-265}
+Malatya, adanın sınırlarından biri ve Suwaif güzergahı olup, adanın bir parçasıdır. Al-Baladhuri'nin 'Ülkelerin Fetihleri' adlı eserinde anlattığı budur. {cite:futuh-buldan-maarif-1407 pp.261-265}
 
 ## Fetih ve Mimari
 Habib bin Maslama'nın Muaviye döneminde burayı zorla fethettiği, orada bir birlik kurduğu ve Muaviye'nin Levant ve Arap Yarımadası halkından bir grupla birlikte yönettiği belirtilir. Daha sonra Umar ibn Abd al-Aziz, Taranda halkını buraya sürdü ve onu Jumuna ibn al-Harith'in valisi olarak atadı. {cite:futuh-buldan-maarif-1407 pp.261-265}

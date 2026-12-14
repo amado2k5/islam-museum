@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/umm-hisham-bint-haritha.md}
 ---
 ## Özet
-Um Hisham bint [[person/haritha-ibn-al-numan|Haritha ibn al-Nu'man]] al-Ansariyyah, [[event/bayat-al-ridwan|Ridwan'ın yemin törenine tanık olan bir sahabeydi]]. Ghadanfar onu [[person/mahmood-ahmad-ghadanfar|sadık, dini konularda bilgili, taki (taki) ve saflık, avdesthane ve dua konusunda çok dikkatli biri olarak tanımlar. Medine'de Peygamber'in komşusuydu. {cite:great-women-of-islam-ghadanfar-darussalam p.226}]]
+Um Hisham bint [[person/haritha-ibn-al-numan|Haritha ibn al-Nu'man]] al-Ansariyyah, [[event/bayat-al-ridwan|Ridwan'ın yemin törenine tanık olan bir sahabeydi]]. Ghadanfar onu sadık, dini konularda bilgili, taki (taki) ve saflık, avdesthane ve dua konusunda çok dikkatli biri olarak tanımlar. Medine'de Peygamber'in komşusuydu. {cite:great-women-of-islam-ghadanfar-darussalam p.226}
 
 ## Evi
 Babası Haritha ibn al-Nu'man, Medine'nin seçkin ve zengin adamlarından biriydi. Peygamber evlendiğinde ona birkaç ev vermiş, öyle ki Peygamber ondan utandığını söylemiştir. Peygamber Ebu Eyyub el-Ensari ile kaldığında, Haritha yaklaşık altı ay boyunca onun komşusuydu. Um Hisam Peygamber'e yemek pişirir ve yemek gönderirdi. {cite:great-women-of-islam-ghadanfar-darussalam p.226} {cite:great-women-of-islam-ghadanfar-darussalam p.227} Annesi Banu Malik'ten Um Halid bint Halid ibn Ya'ish, kardeşleri Abdullah, Abd al-Rahman, Sawda ve Amrah idi; hepsi İslam'ı benimsemiştir. {cite:great-women-of-islam-ghadanfar-darussalam p.227}

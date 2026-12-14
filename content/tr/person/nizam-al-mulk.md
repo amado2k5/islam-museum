@@ -17,4 +17,4 @@ Al-Hasan ibn Ali ibn İshaq al-Tusi, Qawam al-Din, Nizam al-Mulk olarak bilinir,
 485 Hicri yılının 10 Ramazan gecesinde Batiniyah'dan genç bir Sufi tarafından öldürüldü. Ona bir hikaye verdi ve ardından göğsünden bıçakladı. Malikşahi'nin ona sızdığı söylenir, ki bu doğrulayamadığımız bir anlatıdır {cite:shadharat-dhahab p.381-382}.
 
 ## Eserleri
-Nizam al-Mulk [[work/amali-nizam-al-mulk|'un {cite:kashf-zunun-furqan} Amali'si]] ona atfedilir.
+Nizam al-Mulk [[work/amali-nizam-al-mulk|'un]] {cite:kashf-zunun-furqan} Amali'si ona atfedilir.

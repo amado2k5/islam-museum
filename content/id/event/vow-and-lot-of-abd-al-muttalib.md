@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Abdul Muttalib [[person/abd-al-muttalib|]] bersumpah saat penggalian di Zamzam bahwa jika Allah memberinya sepuluh putra untuk mencegahnya membantai salah satu dari mereka di Ka'bah, ketika mereka selesai, lampu akan menyala melawan [[person/abdullah-ibn-abd-al-muttalib|Abdullah, dan ia menebus]] seratus unta. Dengan ini, uang darah dibayarkan kepada Quraisy dan Arab sebesar seratus {cite:mubarakpuri-raheeq p.51}, {cite:mubarakpuri-raheeq p.52}, {cite:mubarakpuri-raheeq p.53}, {cite:ibn-hisham-sira 1/151-155}.
+Abdul Muttalib bersumpah saat penggalian di Zamzam bahwa jika Allah memberinya sepuluh putra untuk mencegahnya membantai salah satu dari mereka di Ka'bah, ketika mereka selesai, lampu akan menyala melawan [[person/abdullah-ibn-abd-al-muttalib|Abdullah, dan ia menebus]] seratus unta. Dengan ini, uang darah dibayarkan kepada Quraisy dan Arab sebesar seratus {cite:mubarakpuri-raheeq p.51}, {cite:mubarakpuri-raheeq p.52}, {cite:mubarakpuri-raheeq p.53}, {cite:ibn-hisham-sira 1/151-155}.
 
 ## sumpah
 Abdul Muttalib bersumpah ketika Quraisy memperdebatkannya tentang Zamzam, berkata, 'Jika Allah memberinya sepuluh putra dan itu cukup untuk mencegahnya membantai salah satu dari mereka di dekat Ka'bah {cite:mubarakpuri-raheeq p.51}. Ketika putranya berusia sepuluh tahun dan ia menyadari mereka mencegahnya, ia memberitahu mereka tentang sumpahnya, dan mereka mematuhinya {cite:mubarakpuri-raheeq p.52}.

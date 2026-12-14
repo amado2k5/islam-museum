@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Saleh Reyes'in ordusundan bir tümen tarafından İspanyollardan Badis kalesi — Valén Kayası'nın — geri alınması {cite:dawlat-uthmaniyya-salabi p. 239}.
 
 ## Fes'teki konaklama sırasında
-Salih Rais [[person/salih-rais|, Fez'deyken tümeni Fas kırsalına gönderdi ve büyük kalelerini {cite:dawlat-uthmaniyya-salabi p. 239} İspanyollardan geri aldılar]].
+Salih Rais, Fez'deyken tümeni Fas kırsalına gönderdi ve büyük kalelerini {cite:dawlat-uthmaniyya-salabi p. 239} İspanyollardan geri aldılar.

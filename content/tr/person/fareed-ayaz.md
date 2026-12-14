@@ -24,7 +24,7 @@ Coke Stüdyosu'ndaki çalışmaları arasında: Raag Malkuns'un 'Kingna' (2011) 
 
 ## Onurlar
 
-[[award/pride-of-performance|2006 yılında Pakistan Hükümeti tarafından tam adı Farid Ayaz Al-Husseini ile Pakistan Hükümeti tarafından Mükemmellik Madalyası aldı; bu ödül Dawn gazetesinin 24 Mart 2006'da bildirdiğine göre. {cite:wikipedia-fareed-ayaz-en}]]
+2006 yılında Pakistan Hükümeti tarafından tam adı Farid Ayaz Al-Husseini ile Pakistan Hükümeti tarafından Mükemmellik Madalyası aldı; bu ödül Dawn gazetesinin 24 Mart 2006'da bildirdiğine göre. {cite:wikipedia-fareed-ayaz-en}
 
 ## Dijital Varlık
 

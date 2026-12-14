@@ -16,7 +16,7 @@ Her bir desene bakın ve bildiğiniz tasarım terimlerini kullanarak ne gördü�
 Soru: Etki, yüzeye bir şey eklemekten mi yoksa yüzeyden bir şey çıkarmaktan mı kaynaklanıyor? Kayıtta belirtilen adımları ve her adımın geride bıraktığı sonuçları açıklayın.
 
 ## derinleşmek
-Eva Baer, İslam Ansiklopedisi'ndeki süsleme üzerine yazdığı makalesinde, bitkisel süslemenin gelişimini aşamalara ayırıyor. İlk yüzyıllarda, daha önceki uygarlıklardan çok çeşitli motiflerin ödünç alındığını belirtiyor. Akantus ve üzüm yaprakları, palmiye yelpazeleri ve yarım palmiye yaprakları, lotus çiçekleri ve salkımları iki boyutlu hale getirilerek arka plan olmadan birleştirilmiş ve çiçek kökenleri tanımlanabilir soyut desenler ortaya çıkmıştır. En iyi örnekler, sekizinci yüzyılın sonlarında Levant'tan ve dokuzuncu yüzyılda Samarra'dan gelmektedir [[place/samarra|; buradan Mısır'a ve başka yerlere yayılmıştır. İspanya daha az etkilenmiş]], [[building/dome-of-the-rock|Kubbetü's-Sahra]] mozaiklerinde ve kış sarayının doğu cephesinde görüldüğü gibi, Emevi geleneğinin derin oyulmuş, katlanmış, üç boyutlu yapraklarını korumuştur. {cite:encyclopaedia-of-islam-2 vol. 11 p. 436}
+Eva Baer, İslam Ansiklopedisi'ndeki süsleme üzerine yazdığı makalesinde, bitkisel süslemenin gelişimini aşamalara ayırıyor. İlk yüzyıllarda, daha önceki uygarlıklardan çok çeşitli motiflerin ödünç alındığını belirtiyor. Akantus ve üzüm yaprakları, palmiye yelpazeleri ve yarım palmiye yaprakları, lotus çiçekleri ve salkımları iki boyutlu hale getirilerek arka plan olmadan birleştirilmiş ve çiçek kökenleri tanımlanabilir soyut desenler ortaya çıkmıştır. En iyi örnekler, sekizinci yüzyılın sonlarında Levant'tan ve dokuzuncu yüzyılda Samarra'dan gelmektedir; buradan Mısır'a ve başka yerlere yayılmıştır. İspanya daha az etkilenmiş, [[building/dome-of-the-rock|Kubbetü's-Sahra]] mozaiklerinde ve kış sarayının doğu cephesinde görüldüğü gibi, Emevi geleneğinin derin oyulmuş, katlanmış, üç boyutlu yapraklarını korumuştur. {cite:encyclopaedia-of-islam-2 vol. 11 p. 436}
 
 ## İki görüş
 Arabesk ne zaman başladı? İslam Ansiklopedisi'ndeki arabesk hakkındaki makale, Emevi döneminde henüz tamamlanmadığını, dokuzuncu yüzyılda Abbasi döneminde ve İslam Endülüs'ünde kendine özgü biçimini kazandığını ve on birinci yüzyılda tam olarak şekillendiğini belirtmektedir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 586} Yeomans, İslam arabeskinin doğuşunu, yaprakların ve avuç içi şeklindeki yelpazelerin saplarından arındırılıp çokgenler ve çok loblu bir yüzey geometrisinde düzenlendiği [[concept/samarran-stucco-styles|Samarra tarzında kanıt olarak görmektedir]]. {cite:yeomans-islamic-cairo-2006 p.37} Bayer, aynı konuda, en erken aşamalarının on birinci yüzyıla kadar uzanabileceğini, ancak en geniş kapsamına sonraki iki yüzyılda ulaştığını yazmaktadır. {cite:encyclopaedia-of-islam-2 vol. 11 p. 436} Her tarihin kendi savunucusu vardır ve kayıtlar, kelimeyi aynı anlamda kullanıp kullanmadıklarını göstermemektedir.
@@ -28,10 +28,10 @@ Bu ifadelerin her birinin size nasıl ulaştığını düşünün. Yeomans'ın k
 Bir tavır alın ve buna yönelik en güçlü itiraza cevap verin: Bir ders kitabı arabeskin başlangıcı için hangi tarihi veriyor? Yeomans'ın doğuşunu gördüğü ve makalenin kendine özgü biçimini kazandığını söylediği dokuzuncu yüzyılı mı, yoksa tamamlanmış olarak ortaya çıktığı on birinci yüzyılı mı?
 
 ## Müzeye
-- [[concept/arabesque|Arabesk]] : İki makale ve Yomans'ın sunumu yan yana.
-- [[concept/samarran-stucco-styles|Samarra sıva stilleri]] : Üç stil ve Yumans'ın B stili hakkında söyledikleri.
-- [[building/dome-of-the-rock|Kubbetü's-Sahra]] : Bayer'in katlanmış yapraklar örneği olarak bahsettiği mozaik.
-- [[concept/girih|Yapboz]] : Birbirine kenetlenen çizgilerden yıldızlar ve çokgenler oluşturan geometrik düğümlerin kısa bir kaydı.
+- [[concept/arabesque|Arabesk]]: İki makale ve Yomans'ın sunumu yan yana.
+- [[concept/samarran-stucco-styles|Samarra sıva stilleri]]: Üç stil ve Yumans'ın B stili hakkında söyledikleri.
+- [[building/dome-of-the-rock|Kubbetü's-Sahra]]: Bayer'in katlanmış yapraklar örneği olarak bahsettiği mozaik.
+- [[concept/girih|Yapboz]]: Birbirine kenetlenen çizgilerden yıldızlar ve çokgenler oluşturan geometrik düğümlerin kısa bir kaydı.
 
 ## Bunu dene
 [[concept/girih|Cirah]] ve [[concept/arabesque|arabesk]] kayıtlarını okuyun. Bir desenin tekrar eden bir birimini çizin ve çizgilerini ve şekillerini tasarım terimleriyle etiketleyin.

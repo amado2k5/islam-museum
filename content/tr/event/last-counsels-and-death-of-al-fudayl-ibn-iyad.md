@@ -28,4 +28,4 @@ El-Dhahabi, Hişam bin Ammar'dan al-Fudayl'in 187 Hicri yılında Aşura'da öld
 Kitaplar, onun 187 Hicri yılında Mekke'de öldüğünü kabul eder ve günün ayrıntılarında farklılık gösterir: Hisham ibn Ammar'a göre Aşura, İbn Hallikan'a göre Muharrem ve 'Siyar'da el-Dhahabi'ye göre yılın başlangıcı. {cite:tarikh-islam-dhahabi vol. 15 p. 344} {cite:siyar-alam-nubala scan vol. 1 p. 3043} Bu kitaplarda para bağışı, yıkanma haberini ya da cenaze namazını bulmadım.
 
 ## Kaynaklar ve Dokümantasyon
-Siyar A'lam al-Nubala', Sifat al-Safwa, Tarikh al-Islam by al-Dhahabi, Tarikh al-Baghdad, Tarikh Dimashq, Wafayat al-A'yan. Sayfa numaraları, anket sayıları. Bkz. [[person/al-fudayl-ibn-iyad|al-Fudayl ibn]] Iyad ve [[place/mecca|]] Mekke.
+Siyar A'lam al-Nubala', Sifat al-Safwa, Tarikh al-Islam by al-Dhahabi, Tarikh al-Baghdad, Tarikh Dimashq, Wafayat al-A'yan. Sayfa numaraları, anket sayıları. Bkz. [[person/al-fudayl-ibn-iyad|al-Fudayl ibn]] Iyad ve Mekke.

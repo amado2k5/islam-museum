@@ -7,7 +7,7 @@ status: {review: draft}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/usayd-ibn-asim.md}
 ---
 ## Özet
-Ebu el-Hüseyin Asid bin Asim ibn Muhammed, bilgi, ibadet ve asil karakterde Sufyan el-Tavri'nin sahabelerinin yolunu izleyenler arasındaydı. [[person/abu-nuaym-al-asbahani-ahmad|Ebu Nu'eym, onun hakkında ']] Hilyat al-Awliya [[work/hilyat-al-awliya|'nın (basılı biyografi 675) onuncu cildinde, sayfa 394'te ve 676 numaralı diziyle yazmıştır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}]]
+Ebu el-Hüseyin Asid bin Asim ibn Muhammed, bilgi, ibadet ve asil karakterde Sufyan el-Tavri'nin sahabelerinin yolunu izleyenler arasındaydı. [[person/abu-nuaym-al-asbahani-ahmad|Ebu Nu'eym, onun hakkında ']] Hilyat al-Awliya 'nın (basılı biyografi 675) onuncu cildinde, sayfa 394'te ve 676 numaralı diziyle yazmıştır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
 
 ## Duaları ve yanıtları
 Endişe ve hastalık geldiğinde insanlar dualarına koşar, zamanında cevaplar bulurlardı. Uzak topraklardan ve bölgelerden onlara gelir, çevrelerinde dua etmelerini ve cevabı görmelerini isterlerdi. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}

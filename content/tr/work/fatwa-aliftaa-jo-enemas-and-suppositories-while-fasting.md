@@ -16,7 +16,7 @@ Soru soran kişi, fitil ve enjeksiyon kullanmanın orucun geçerliliğini etkile
 
 ## Cevap
 
-Mahkeme, lavmanların ya da fitillerin iki yolu bozanlar arasında olduğunu söyledi. {cite:aliftaa-jo fatwa 4144} [[person/abdullah-ibn-abbas|]] Al-Sunan Al-Kubra [[person/al-bayhaqi-abu-bakr-ahmad-ibn-al-husayn|'da]] Al-Bayhaqi tarafından rivayet [[work/sunan-al-kubra-bayhaqi|edilen İbn Abbas'ın rivayetine]] dayanarak, oruç kırmanın çıkarılan değil, girilen şeyden kaynaklandığını belirtti ve genel anlamı, oruç tutulsa da olmasın girilen şeyin bozulduğunu gösterdiğini belirtti. {cite:aliftaa-jo fatwa 4144} Oruçun şafak öncesi veya oruçtan sonra kullanılması gerektiğini; gerekirse kullanılıp tutulmaya devam edilmesi ve günü telafi edilmesi gerektiğini söyledi. {cite:aliftaa-jo fatwa 4144}
+Mahkeme, lavmanların ya da fitillerin iki yolu bozanlar arasında olduğunu söyledi. {cite:aliftaa-jo fatwa 4144} Al-Sunan Al-Kubra [[person/al-bayhaqi-abu-bakr-ahmad-ibn-al-husayn|'da]] Al-Bayhaqi tarafından rivayet [[work/sunan-al-kubra-bayhaqi|edilen İbn Abbas'ın rivayetine]] dayanarak, oruç kırmanın çıkarılan değil, girilen şeyden kaynaklandığını belirtti ve genel anlamı, oruç tutulsa da olmasın girilen şeyin bozulduğunu gösterdiğini belirtti. {cite:aliftaa-jo fatwa 4144} Oruçun şafak öncesi veya oruçtan sonra kullanılması gerektiğini; gerekirse kullanılıp tutulmaya devam edilmesi ve günü telafi edilmesi gerektiğini söyledi. {cite:aliftaa-jo fatwa 4144}
 
 ## Bu albüm hakkında
 

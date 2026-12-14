@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[group/kahlan|Kahlan]] ile birlikte [[group/qahtan|Kahtan'ın]] iki büyük kabilesinden biriydi. En ünlü kolları Zayd al-Jumhur, [[group/qudaa|Quda'ah ve al-Sakasik'ti {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}. MÖ 115 civarında]] [[polity/kingdom-of-saba|Sabaean krallığını]] fethettiler ve Habeşistan ve Pers işgaline kadar [[place/yemen|Yemen'in]] kralları oldular {cite:mubarakpuri-raheeq p.24}.
+[[group/kahlan|Kahlan]] ile birlikte [[group/qahtan|Kahtan'ın]] iki büyük kabilesinden biriydi. En ünlü kolları Zayd al-Jumhur, [[group/qudaa|Quda'ah ve al-Sakasik'ti]] {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}. MÖ 115 civarında [[polity/kingdom-of-saba|Sabaean krallığını]] fethettiler ve Habeşistan ve Pers işgaline kadar [[place/yemen|Yemen'in]] kralları oldular {cite:mubarakpuri-raheeq p.24}.
 
 ## Himyar'ın Saba'ya karşı zaferi
 Yazarın MÖ 115 ile MS 300 yılları arasında olduğunu tahmin ettiği dönemde, Himyar kabilesi Saba krallığını fethetti ve başkentini [[place/marib|Ma'rib'in yerine Raydan kasabasında kurdu]]. Raydan daha sonra Zafar olarak yeniden adlandırıldı ve kalıntıları Yarim yakınlarındaki Madwar Dağı'nda bulunmaktadır {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}. Bu dönemde, büyük ölçüde ticaretlerinin başarısızlığı nedeniyle gerilemeleri ve çöküşleri başladı: önce Nabateanların kuzey Hicaz'ı kontrol etmesi; ardından Romalıların Mısır, Suriye ve kuzey Hicaz üzerindeki etkilerinden sonra deniz ticaret yollarında hakimiyet kurmaları; ve son olarak kabileler arasındaki rekabetler {cite:mubarakpuri-raheeq p.24}.

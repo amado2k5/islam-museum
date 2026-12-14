@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Umayya bin Khalaf, seorang tuan dari suku Banu Jumah — tuan yang menyiksa budaknya, Bilal, di pasir panas Mekah, dan salah satu bangsawan yang terbunuh di Badr.
 
 ## Kehidupan
-Sumber-sumber sejarah terutama mencatat kisah Umayyah dalam satu adegan: budaknya, [[person/bilal-ibn-rabah|Bilal, terbaring telentang di atas pasir panas dengan batu di dadanya, hingga]] [[person/abu-bakr|Abu Bakr]] datang dan membelinya dengan harga tinggi lalu membebaskannya {cite:ibn-ishaq-guillaume}. Ini adalah salah satu konfrontasi terdokumentasi paling awal dalam sejarah—seorang raja melawan seorang mukmin, dan kekayaan melawan iman {cite:ibn-sad-tabaqat-bewley}.
+Sumber-sumber sejarah terutama mencatat kisah Umayyah dalam satu adegan: budaknya, Bilal, terbaring telentang di atas pasir panas dengan batu di dadanya, hingga [[person/abu-bakr|Abu Bakr]] datang dan membelinya dengan harga tinggi lalu membebaskannya {cite:ibn-ishaq-guillaume}. Ini adalah salah satu konfrontasi terdokumentasi paling awal dalam sejarah—seorang raja melawan seorang mukmin, dan kekayaan melawan iman {cite:ibn-sad-tabaqat-bewley}.
 
 Dan di Badr ia berbaris bersama para bangsawan Mekah dan terbunuh — dan narasi mencatat bahwa para pemuda Ansar menuntut pertanggungjawabannya pada pagi hari yang panas terik {cite:ibn-ishaq-guillaume}.
 

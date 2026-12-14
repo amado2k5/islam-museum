@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Bu yerde, Abu al-Qasim al-Zahrawi [[person/al-zahrawi|her diş yüzeyine uygun tek bir alet sunmaz. Dişler Bab Macard'ı, iç alet, dış alet ve dişler arasındaki aleti ayırır; şekil farkını amaçlanan pozisyon farkına {cite:zahrawi-spink-lewis-1973 bk.2 ch.29 pp.272–275} bağlar. Bu kanıtın değeri, kısa bir cümleyi bir kişinin tüm diş hekimliğini icat ettiğine dair bir ilana dönüştürmekte değil, tasvir edilen ve tasvir edilen uzmanlıkta yatmaktadır. Bu, aletlerin işlevleri bitişik olan ve başları farklı olan bir aile olarak okumaya bir giriştir; benzer imgeler için yeterli]] değildir.
+Bu yerde, Abu al-Qasim al-Zahrawi her diş yüzeyine uygun tek bir alet sunmaz. Dişler Bab Macard'ı, iç alet, dış alet ve dişler arasındaki aleti ayırır; şekil farkını amaçlanan pozisyon farkına {cite:zahrawi-spink-lewis-1973 bk.2 ch.29 pp.272–275} bağlar. Bu kanıtın değeri, kısa bir cümleyi bir kişinin tüm diş hekimliğini icat ettiğine dair bir ilana dönüştürmekte değil, tasvir edilen ve tasvir edilen uzmanlıkta yatmaktadır. Bu, aletlerin işlevleri bitişik olan ve başları farklı olan bir aile olarak okumaya bir giriştir; benzer imgeler için yeterli değildir.
 
 ## Nedir
 

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Abd Manaf'ın ölümünden sonra Mekke'nin [[place/mecca|pozisyonlarının Banu]] Abd Manaf [[person/abd-manaf-ibn-qusayy|ile Banu Abd al-Dar arasında paylaşılması: Kureyş savaşını uzlaştırdı ve]] Qusai'nin birleştirdiği beş pozisyonu [[person/qusayy-ibn-kilab|iki ayet {cite:mubarakpuri-raheeq p.31} ve {cite:ibn-hisham-sira 1/129-132} arasında paylaştırdı]].
+Abd Manaf'ın ölümünden sonra Mekke'nin [[place/mecca|pozisyonlarının Banu]] Abd Manaf ile Banu Abd al-Dar arasında paylaşılması: Kureyş savaşını uzlaştırdı ve Qusai'nin birleştirdiği beş pozisyonu [[person/qusayy-ibn-kilab|iki ayet]] {cite:mubarakpuri-raheeq p.31} ve {cite:ibn-hisham-sira 1/129-132} arasında paylaştırdı.
 
 ## Ondan önce
 Qusay, kendisinden sonra gelen Kureyş işlerini dedesi Abdüldar'a bıraktı: toplanma evi, kadeh, bayrak, su kaynağı ve refah, Abd Manaf onu onurlandırsa bile, halkla birleştirmek için. Qusay'ın hayatı boyunca ve ölümünden sonraki işleri, takip edilen dine benziyordu. Öldüğünde, oğulları aralarında tartışmasız işlerini yürüttüler {cite:mubarakpuri-raheeq p.31}.

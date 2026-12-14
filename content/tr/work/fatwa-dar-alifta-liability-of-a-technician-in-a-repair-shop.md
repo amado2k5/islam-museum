@@ -26,4 +26,4 @@ Mahkeme, bir müşterinin bir dükkan sahibinden cihazını tamir etmesini istem
 
 ## Bu albüm hakkında
 
-Mısır Dar al-Ifta, bu fetvayı 2 Haziran 2026 tarihli ve 8988 numaralı belge olarak, Cumhuriyet Büyük Müftüsü [[person/nazir-ayyad|Nazir Muhammed Ayyad'ın fetvaları kategorisinde, tazminatlar başlığı altında dar-alifta.org web sitesinde yayınlamıştır]]. {cite:dar-alifta fatwa 8988} Müze bu metni, yayıncısına atfedilen tarihi bir belge olarak kaydetmekte ve fetva yayınlamamaktadır.
+Mısır Dar al-Ifta, bu fetvayı 2 Haziran 2026 tarihli ve 8988 numaralı belge olarak, Cumhuriyet Büyük Müftüsü Nazir Muhammed Ayyad'ın fetvaları kategorisinde, tazminatlar başlığı altında dar-alifta.org web sitesinde yayınlamıştır. {cite:dar-alifta fatwa 8988} Müze bu metni, yayıncısına atfedilen tarihi bir belge olarak kaydetmekte ve fetva yayınlamamaktadır.

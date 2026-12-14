@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Fatimah bint Amr ibn A'idh ibn Imran ibn Makhzum ibn Yaqzah ibn Murrah, [[person/abd-al-muttalib|Abdul Muttalib']] in eşi ve Peygamber'in [[person/abdullah-ibn-abd-al-muttalib|babası Abdullah]]'ın annesi. O, Peygamber'in babaannesi, [[group/banu-makhzum|Banu Makhzum]]'dan, Kureyş ([[group/quraysh|{cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}]]) klanlarından biriydi.
+Fatimah bint Amr ibn A'idh ibn Imran ibn Makhzum ibn Yaqzah ibn Murrah, [[person/abd-al-muttalib|Abdul Muttalib']] in eşi ve Peygamber'in [[person/abdullah-ibn-abd-al-muttalib|babası Abdullah]]'ın annesi. O, Peygamber'in babaannesi, [[group/banu-makhzum|Banu Makhzum]]'dan, Kureyş ({cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}) klanlarından biriydi.
 
 ## Kapalı nektardaki oranları
 Mektup Peygamber'in babası Abdullah'a ulaştığında, annesinden tam soyundan bahseder: Fatimah bint Amr ibn A'idh ibn Imran ibn Makhzum ibn Yaqzah ibn Murrah {cite:mubarakpuri-raheeq p.52} {cite:rahma-lil-alamin 2/56-66}. Bu nedenle, Abdullah'ın anne tarafından amcaları Banu Makhzum'dandı ve Abdul Muttalib [[person/abu-talib|'in kardeşi Ebu Talib]] ile birlikte kase aleyhine çıktığında onu katletmesini engelleyenler onlardı ([[event/vow-and-lot-of-abd-al-muttalib|Abdul Muttalib'in yemin ve kurası]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.

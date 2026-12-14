@@ -10,5 +10,5 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Muhacirler, Mekke'den Medine'ye hicret eden Müslümanlardır; Ensar ise onları barındıran ve destekleyen Yathrib Müslümanlarıdır. Her iki grup da Kur'an ve Sünnette geçmektedir.
 
 ## Detaylar
-[[group/muhajirun|Göçmenler]] [[place/medina|]], [[event/hijra|hicret]] sırasında Peygamberimizle birlikte göç ettiler ve [[group/ansar|Ensar onları]] Medine'de karşıladı ve destekledi.
+[[group/muhajirun|Göçmenler]], [[event/hijra|hicret]] sırasında Peygamberimizle birlikte göç ettiler ve [[group/ansar|Ensar onları]] Medine'de karşıladı ve destekledi.
 İki takımın girişlerinde isimleri ve biyografilerindeki pozisyonları yer alıyor ve bunlar şehrin girişiyle ve şehirde yaşanan olaylarla bağlantılı.

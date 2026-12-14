@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Najran'daki [[place/najran|Hristiyanlar]], münzevi Famiyun'un elinde [[person/faymiyun|Hristiyanlığı benimseyen]] halkı ve [[event/massacre-of-najran|'Mühürlü Nektar' {cite:mubarakpuri-raheeq p.24}, {cite:mubarakpuri-raheeq p.40}, {cite:mubarakpuri-raheeq p.41} romanında]] Dhu Nuwas [[person/dhu-nuwas|tarafından yakılan]] hendek halkı da vardı.
+Najran'daki [[place/najran|Hristiyanlar]], münzevi Famiyun'un elinde [[person/faymiyun|Hristiyanlığı benimseyen]] halkı ve [[event/massacre-of-najran|'Mühürlü Nektar']] {cite:mubarakpuri-raheeq p.24}, {cite:mubarakpuri-raheeq p.40}, {cite:mubarakpuri-raheeq p.41} romanında Dhu Nuwas [[person/dhu-nuwas|tarafından yakılan]] hendek halkı da vardı.
 
 ## Hristiyanlık
 Yemen'in ilk Habeşistan işgali zamanına yakın, Famiyoun adında bir münzevi, duası kabul eden ve mucizeler yaratan bir adam Necran'a girdi ve onları Hristiyanlığa davet etti. Necran halkı, Hristiyanlığa karşılık verirken onun doğruluğunun ve dininin doğruluğunun işaretlerini gördü ve onu benimsedi {cite:mubarakpuri-raheeq p.40}, {cite:mubarakpuri-raheeq p.41}, {cite:ibn-hisham-sira 1/31-34}.

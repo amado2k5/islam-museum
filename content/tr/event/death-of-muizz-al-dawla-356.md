@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/death-of-muizz-al-dawla-356.md}
 ---
 ## Özet
-Mu'izz al-Dawla, [[person/muizz-al-dawla|İbn el-Athir'e göre, 356 Hicri yılında Rabi'al-Thani ayının on birincisinde ağır bir hastalık nedeniyle öldü. {cite:kamil-ibn-al-athir p. 424-425}]]
+Mu'izz al-Dawla, İbn el-Athir'e göre, 356 Hicri yılında Rabi'al-Thani ayının on birincisinde ağır bir hastalık nedeniyle öldü. {cite:kamil-ibn-al-athir p. 424-425}
 
 ## Hastalığı
 Wasit'te İmran bin Şahin ile savaşmak için ordular hazırlamıştı, ancak ishal geçirdi. Bağdat'a doğru yürüdü ve yoldaşlarını takip etti, ancak hastalığı kötüleşti. {cite:kamil-ibn-al-athir p. 424-425}

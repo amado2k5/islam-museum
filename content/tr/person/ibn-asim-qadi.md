@@ -8,6 +8,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Özet
 Ebu Yahya bin Asim el-Gharnati, baş yargıç, katip ve bakan, el-Maqri tarafından bir âlim olarak tanımlanır. {cite:nafh-tib-maqqari p. 511-512}
 
-Memnuniyet Bahçesi'ni, Tanrı'nın emrettiği ve emrettiği doğrultuda [[work/jannat-al-rida|oluşturdu. Kaynağa göre, bu Endülüs'ün sonunu ve çöküş nedenini tasvir ederek, yarımadanın kralları arasındaki anlaşmazlığı Hristiyanların istismar etmesine bağladı. {cite:nafh-tib-maqqari p. 511-512}]]
+Memnuniyet Bahçesi'ni, Tanrı'nın emrettiği ve emrettiği doğrultuda oluşturdu. Kaynağa göre, bu Endülüs'ün sonunu ve çöküş nedenini tasvir ederek, yarımadanın kralları arasındaki anlaşmazlığı Hristiyanların istismar etmesine bağladı. {cite:nafh-tib-maqqari p. 511-512}
 
 Doğum ve ölüm tarihleri müzenin verilerinde belgelenmemiştir ve ek kaynaklar gerektirir.

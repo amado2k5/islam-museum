@@ -12,4 +12,4 @@ al-Baladhuri'ye göre, Müslümanlar Hauran şehri Bosra'da toplandılar ve [[pe
 Müslümanlar [[place/busra|Bosra'ya]] yerleşti ve yolunda savaşarak ona sığındılar. Savaşın [[person/yazid-ibn-abi-sufyan|başında Yezid bin Ebi Sufyan']] ın bulunduğu söylenir çünkü savaşın valiliği Şam'dan idi. O, halkını kanları, servetleri ve çocukları üzerinden güvenle uzlaştırdı. Bazı anlatıcılar, cizyenin her rüya gören için bir dinar ve bir buğday tanesi olduğunu belirtti. {cite:futuh-buldan-maarif-1407}
 
 ## sevgi dolu
-Ebu Ubeyde, [[person/abu-ubayda-ibn-al-jarrah|]] Balqa topraklarından Maab'a gitti ve Bosra Antlaşması'na benzer şekilde barışla burayı fethetti. Bazıları Ma'ab'ın fethetinin Bosra'dan önce olduğunu, bazıları ise Ebu Ubeyde'nin Ömer döneminde fethettiğini söyledi. {cite:futuh-buldan-maarif-1407}
+Ebu Ubeyde, Balqa topraklarından Maab'a gitti ve Bosra Antlaşması'na benzer şekilde barışla burayı fethetti. Bazıları Ma'ab'ın fethetinin Bosra'dan önce olduğunu, bazıları ise Ebu Ubeyde'nin Ömer döneminde fethettiğini söyledi. {cite:futuh-buldan-maarif-1407}

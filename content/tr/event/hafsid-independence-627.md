@@ -8,4 +8,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Özet
 İbn Haldun, 'Al-Ibar' adlı eserinde, 627 Hicri yılında Prens [[person/abu-zakariya-al-hafsi|Ebu Zekeriye el-Hafsi]] 'nin İfrikiye'yi despotluk ettiğini ve Halife al-Ma'mun'u tahttan indirdiğini bildirir. El-Memun, el-Mehdi adını para bastırmalarından ve vaazdan silmiştir. {cite:tarikh-ibn-khaldun-ibar}
 
-Böylece, Tunus'taki Hafsid devleti [[place/tunis|]], baş Almohad şeyhliğinin soyundan gelen Hentati Hafsidler tarafından kurulmuştur. {cite:tarikh-ibn-khaldun-ibar}
+Böylece, Tunus'taki Hafsid devleti, baş Almohad şeyhliğinin soyundan gelen Hentati Hafsidler tarafından kurulmuştur. {cite:tarikh-ibn-khaldun-ibar}

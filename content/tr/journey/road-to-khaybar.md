@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Haybar Rotası: Peygamber'in ordusu, [[place/medina|7 Hicri yılında, Hudeybiyyah'tan sonra, El-Rahiq'in {cite:mubarakpuri-raheeq pp.365-367} bahsettiği yerlerde Mühremir]]'in geri kalanında Medine [[place/khaybar|'den]] Haybar'a yürüdü.
+Haybar Rotası: Peygamber'in ordusu, [[place/medina|7 Hicri yılında, Hudeybiyyah'tan sonra, El-Rahiq'in]] {cite:mubarakpuri-raheeq pp.365-367} bahsettiği yerlerde Mühremir'in geri kalanında Medine [[place/khaybar|'den]] Haybar'a yürüdü.
 
 ## Yol
 Peygamber, Muharrem'in geri kalanında Medine'den ayrıldı, ardından Cebel Esr'den ve ardından El-Sahba'dan geçti ve Vadi el-Raci'ye yerleşti. Ghatafan bir gün gece uzaklıktaydı ve arkalarındaki kargaşayı duyunca Müslümanların halklarına baskın ettiğini düşündüler, bu yüzden geri döndüler ve Peygamber ile Haybar {cite:mubarakpuri-raheeq pp.365-366} arasında ayrıldılar.

@@ -34,4 +34,4 @@ Muhammed'in doğum tarihini sınıfınız için bir zaman çizelgesine yazsaydı
 - [[event/farewell-sermon-at-arafat|Arafat'ta Veda]] Vaazı: Vaazın metni kendi sayfasında yer almaktadır.
 
 ## Bunu dene
-Muhammed [[person/muhammad|]], Hicre [[event/hijra|ve]] Veda [[event/farewell-pilgrimage|Hacını okuyun]]. Üçünü sadece kaynaklarda belirtilen tarihleri kullanarak kısa bir zaman çizelgesine yerleştirin ve her birinin oynadığı rol hakkında bir cümle yazın.
+Muhammed, Hicre [[event/hijra|ve]] Veda [[event/farewell-pilgrimage|Hacını okuyun]]. Üçünü sadece kaynaklarda belirtilen tarihleri kullanarak kısa bir zaman çizelgesine yerleştirin ve her birinin oynadığı rol hakkında bir cümle yazın.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fussilat Suresi [[passage/quran-41|'nin 10. ayeti, Mekke suresidir. {cite:tanzil-quran}]]
+Fussilat Suresi [[passage/quran-41|'nin 10. ayeti, Mekke suresidir.]] {cite:tanzil-quran}
 
 ## Konumu
 Yeri: Surede 54 ayetten 10. ayet. Metin Mushaf Tazil al-Mujaddim'den korunmuş olup burada yeniden yazılmamıştır.

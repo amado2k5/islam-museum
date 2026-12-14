@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Genel Bakış
-Banu Haşim, [[person/muhammad|Kureyş'teki]] Muhammed'in klanıydı [[group/quraysh|]] — küçük mahalleleri düşmanlığın en yoğun döneminde onları korudu ve daha sonra Haşimi, Alevi ve Fatımi devletlerinin meşruiyet iddiasında bulunduğu bir isim haline geldi.
+Banu Haşim, [[person/muhammad|Kureyş'teki]] Muhammed'in klanıydı — küçük mahalleleri düşmanlığın en yoğun döneminde onları korudu ve daha sonra Haşimi, Alevi ve Fatımi devletlerinin meşruiyet iddiasında bulunduğu bir isim haline geldi.
 
 ## Tarihçe
 Aile, büyükbabası [[person/abd-al-muttalib|Abdul Muttalib]], amcaları [[person/abu-talib|Ebu Talib]], [[person/hamza|Hamza]] ve [[person/abbas-ibn-abd-al-muttalib|Abbas]]'ı içerir; amcaları ise hem Müslüman hem de gayrimüslimdir. Kabile, [[event/boycott-of-banu-hashim|Müslüman olmayanlarla ittifakın sert olduğu Sha]]'b Abu Talib bölgesine sığındığında vasiliği, daha da arttı {cite:ibn-ishaq-guillaume}.

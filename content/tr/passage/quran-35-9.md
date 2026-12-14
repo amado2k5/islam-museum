@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fatir suresinin 9 [[passage/quran-35|]]. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
+Fatir suresinin 9. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 45 ayetten 9. ayet. Metin, Donmuş Vahiy'in Muşafı'ndan korunmuş olup burada yeniden yazılmamıştır.

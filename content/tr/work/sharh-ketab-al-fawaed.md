@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Asabil arşivi, bu diziyi Ömer Abdülkafi'nin on bölümlük sesli dersleri arasında listeler. {cite:assabile-omar-abdelkafy series-list} Konu, [[work/al-fawaid-ibn-qayyim|]] İbn Kayyim al-Jawziyyah [[person/ibn-qayyim-al-jawziyya|'ın Al-Fawa'id kitabının]] açıklamasıdır ve Şeyh kitabı tek bir konuda değil, çok konulu olarak tanımlar {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:24:00} ve ilk derste İbn al-Kayyim'den alıntı yapar. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:24:30}
+Asabil arşivi, bu diziyi Ömer Abdülkafi'nin on bölümlük sesli dersleri arasında listeler. {cite:assabile-omar-abdelkafy series-list} Konu, İbn Kayyim al-Jawziyyah [[person/ibn-qayyim-al-jawziyya|'ın Al-Fawa'id kitabının]] açıklamasıdır ve Şeyh kitabı tek bir konuda değil, çok konulu olarak tanımlar {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:24:00} ve ilk derste İbn al-Kayyim'den alıntı yapar. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 00:24:30}
 
 ## Müzedeki Bölüm Konuları
 

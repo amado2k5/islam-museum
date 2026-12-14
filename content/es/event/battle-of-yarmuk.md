@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-2026-11-23, source: content/en/event/battle-of-yarmuk.md}
 ---
 ## Visión general
-Una gran batalla entre musulmanes y bizantinos en el río [[place/yarmuk|Yarmuk]], parte de la [[event/conquest-of-syria|conquista de Siria]]. El comandante de los musulmanes fue [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]]. {cite:futuh-buldan-maarif-1407} La Enciclopedia del Islam, segunda edición, la trata como la batalla que decidió el destino de [[polity/byzantine-empire|la Siria bizantina y fecha su fin el 20 de agosto de 636. {cite:encyclopaedia-of-islam-2 vol. 11 p. 301} {cite:encyclopaedia-of-islam-2 vol. 11 p. 302}]]
+Una gran batalla entre musulmanes y bizantinos en el río [[place/yarmuk|Yarmuk]], parte de la [[event/conquest-of-syria|conquista de Siria]]. El comandante de los musulmanes fue [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]]. {cite:futuh-buldan-maarif-1407} La Enciclopedia del Islam, segunda edición, la trata como la batalla que decidió el destino de [[polity/byzantine-empire|la Siria bizantina y fecha su fin el 20 de agosto de 636.]] {cite:encyclopaedia-of-islam-2 vol. 11 p. 301} {cite:encyclopaedia-of-islam-2 vol. 11 p. 302}
 
 ## Desacuerdo sobre su fecha
 al-Waqidi dice que fue en el año 15 H, y al-Tabari da el informe de Sayf de que fue en 13 H. {cite:tabari-tarikh-abu-al-fadl j.3 p.441} al-Baladhuri dice que fue en Rajab 15 H. {cite:futuh-buldan-maarif-1407}

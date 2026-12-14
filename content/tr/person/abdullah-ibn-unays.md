@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/abdullah-ibn-unays|Abdullah ibn Uneys]] el-Juhani, Ebu Yahya el-Medani, Ensar'dan [[group/banu-salima|Banu Seleme'nin müttefiki {cite:ibn-hajar-isaba p.842}]]. İbnü'l-Kelbi ve el-Vakıdi dedi ki: O, Kuda'ah'tan el-Barak ibn Vebrah'ın torunlarındandır ve el-Barak'ın torunları Cüheyne'ye girdiler, bu yüzden ona el-Cuhani, el-Kuda'i, el-Ensari ve el-Sulami {cite:ibn-hajar-isaba p.842} denildi.
+[[person/abdullah-ibn-unays|Abdullah ibn Uneys]] el-Juhani, Ebu Yahya el-Medani, Ensar'dan [[group/banu-salima|Banu Seleme'nin müttefiki]] {cite:ibn-hajar-isaba p.842}. İbnü'l-Kelbi ve el-Vakıdi dedi ki: O, Kuda'ah'tan el-Barak ibn Vebrah'ın torunlarındandır ve el-Barak'ın torunları Cüheyne'ye girdiler, bu yüzden ona el-Cuhani, el-Kuda'i, el-Ensari ve el-Sulami {cite:ibn-hajar-isaba p.842} denildi.
 
 ## Akabe ve ötesi
 [[event/pledges-of-aqaba|Akabe Biatına ve sonrasında olanlara]] şahit oldu {cite:ibn-hajar-isaba p.842}. Beni Salama'nın putlarını kıranlardan biriydi {cite:ibn-hajar-isaba p.842}. İbn Yunus şöyle dedi: Her iki kıbleye de yönelerek namaz kıldı, Mısır'a girdi ve Afrika'ya çıktı {cite:ibn-hajar-isaba p.842}.

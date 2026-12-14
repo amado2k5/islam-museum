@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/khayf-bani-kinana.md}
 ---
 ## Visión general
-El Khayf de los Banu Kinana es el valle de al-Safi, en [[place/mecca|La Meca. Allí, el Profeta dijo a los Quraysh: «Nuestra cita es en el Khayf de los Banu Kinana]]». Según al-Azraqi, es el lugar donde los peregrinos se detienen después de [[place/mina|Mina. {cite:azraqi-akhbar-makka}]]
+El Khayf de los Banu Kinana es el valle de al-Safi, en La Meca. Allí, el Profeta dijo a los Quraysh: «Nuestra cita es en el Khayf de los Banu Kinana». Según al-Azraqi, es el lugar donde los peregrinos se detienen después de [[place/mina|Mina.]] {cite:azraqi-akhbar-makka}
 
 Su ubicación aún no se ha determinado mediante coordenadas. Se necesita una fuente adicional.
 
