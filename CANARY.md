@@ -32,6 +32,9 @@ open a new block on top with the new version and today's date.
 
 ## v3.5.1 — 2026-12-13
 
+### Fixed
+- The security policy no longer says the museum has no database: it names the read-only graph query service and its Neo4j copy of the public graph.
+
 ### Changed
 - A few more harvest pages gained Urdu and Turkish machine translations made with Microsoft Word, not yet read by a person.
 - University: the About page no longer says each course's English text is evaluated in full. It now says the whole text is submitted to the second AI model, that coverage of most lessons was selective where the model's reports say so, and that each review log records it. Not yet deployed.
