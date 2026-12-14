@@ -12,7 +12,7 @@ export function blocksCleanup(run, environment) {
     return !label || label[1] === environment;
   }
   if (name === 'r2-seed.yml') return environment === 'production';
-  if (/^deploy(?:-(?:exp|fast))?(?:-uat)?(?:-all-parts|-shared|-lang-[a-z]+)?\.yml$/.test(name)) {
+  if (/^deploy(?:-(?:exp|fast))?(?:-uat)?(?:-all-parts|-shared|-quick|-lang-[a-z]+)?\.yml$/.test(name)) {
     return (name.includes('-uat') ? 'uat' : 'production') === environment;
   }
   const app = /^(games|dive|university)-deploy(-uat)?\.yml$/.exec(name);

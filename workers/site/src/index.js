@@ -5,7 +5,7 @@
 // The two rule files are bundled at deploy time (scripts/bundle-rules.mjs writes
 // src/rules.generated.js): static assets consume _redirects and _headers themselves
 // and do not serve them, so they cannot be fetched through env.ASSETS.
-import { resolve, notFoundKey, parseRedirects, parseDynamicRedirects, matchDynamicRedirect, parseHeaders, headersFor, HTML_CACHE_CONTROL, redirectTo, redirectLocation, aliasTarget, parseHostRewrites, rewriteHost, rewriteBodyHosts, robotsDisallowed, ROBOTS_DISALLOW_TEXT, ROBOTS_NOINDEX_TAG } from "./route.js";
+import { isQuickFile, resolve, notFoundKey, parseRedirects, parseDynamicRedirects, matchDynamicRedirect, parseHeaders, headersFor, HTML_CACHE_CONTROL, redirectTo, redirectLocation, aliasTarget, parseHostRewrites, rewriteHost, rewriteBodyHosts, robotsDisallowed, ROBOTS_DISALLOW_TEXT, ROBOTS_NOINDEX_TAG } from "./route.js";
 import { redirectsText, headersText, aliasesText } from "./rules.generated.js";
 
 const rules = {
@@ -129,6 +129,9 @@ export default {
     if (alias) return respond(redirectTo(alias + url.search, 301));
 
     const object = await env.SITE_BUCKET.get(target.key);
+    if (!object && (target.key === "robots.txt" || target.key === "BingSiteAuth.xml")) {
+      return respond(await env.ASSETS.fetch(request));
+    }
     if (!object) {
       // Never cached: the page appears as soon as a publish writes it to R2. The not-found page follows the URL's
       // language (/en/… gets /en/404/); the Arabic /404.html from the assets is the fallback.
@@ -144,7 +147,11 @@ export default {
     object.writeHttpMetadata(headers);
     headers.set("content-type", r2ContentType(url.pathname));
     headers.set("etag", object.httpEtag);
-    headers.set("cache-control", r2ContentType(url.pathname).startsWith("text/html") ? HTML_CACHE_CONTROL : DATA_CACHE_CONTROL);
+    // A quick publish changes R2 without rolling the Worker cache partition.
+    const quick = isQuickFile(url.pathname);
+    const normal = r2ContentType(url.pathname).startsWith("text/html") ? HTML_CACHE_CONTROL : DATA_CACHE_CONTROL;
+    headers.set("cache-control", quick ? "no-store" : normal);
+    if (quick) headers.set("x-museum-quick-file", "r2");
     return respond(new Response(request.method === "HEAD" ? null : object.body, { status: 200, headers }));
   },
 };

@@ -13,6 +13,17 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.9.0 — 2026-12-14
+
+### Added
+- Podcast feeds, cover images, robots.txt and Bing verification can be published separately to UAT and production. A quick build can be checked on UAT and reused in production.
+
+### Fixed
+- The updated museum Worker keeps podcast feeds and discovery files out of its day-long cache so new episodes can appear as soon as their feed is published.
+
+### Tests
+- Quick release checks cover episode metadata, changed files, interrupted uploads, routing and the shared cleanup queue.
+
 ## v3.8.0 — 2026-12-14
 
 ### Added
