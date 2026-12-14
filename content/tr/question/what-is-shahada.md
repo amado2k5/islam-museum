@@ -11,7 +11,7 @@ Tanıklık, Allah'tan başka bir ilah olmadığına ve Muhammed'in Allah'ın El�
 
 ## Detaylı cevap
 İslam'da şahitlik, şu sözü vardır: Allah'tan başka bir tanrı yoktur ve Muhammed Allah'ın Elçisidir. Hadislerde bahsedilen ilk kelimedir: "İslam beş üzerine kuruludur" {cite:sahih-al-bukhari 8}.
-Sertifika, hem kalpten hem de dilden onaylama anlamına gelir. Detayları sertifika girişinde açıklanır [[concept/shahada|]].
+Şehadet, hem kalpten hem de dilden onaylama anlamına gelir. Detayları [[concept/shahada|şehadet]] girişinde açıklanır.
 Tanıklık, [[concept/tawhid|tektanrıcılığının]] girişinde belirtilen tek tanrıcılığın temel ilkesiyle ve İslam'ın [[concept/five-pillars|Sütunları]]'da açıklanan İslam'ın beş sütunuyla bağlantılıdır.
 
 ## Burada bahsedilmeyenler

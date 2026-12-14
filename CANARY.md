@@ -27,6 +27,9 @@ open a new block on top with the new version and today's date.
 ### Changed
 - The Turkish pages on the testimony of faith were refreshed with Microsoft Word machine translations, not yet read by a person.
 
+### Fixed
+- Eighteen broken links on machine-translated harvest pages (empty or stretched across a sentence) were repaired by hand, with two mistranslations of the testimony of faith.
+
 ## v3.5.1 — 2026-12-13
 
 ### Changed

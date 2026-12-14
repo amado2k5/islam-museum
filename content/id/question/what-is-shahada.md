@@ -11,8 +11,8 @@ Kesaksian adalah kesaksian bahwa tidak ada tuhan selain Allah dan bahwa Muhammad
 
 ## Jawaban rinci
 Dalam Islam, kesaksian adalah pepatah: Tidak ada tuhan selain Allah, dan Muhammad adalah Rasulullah. Ini adalah kata pertama yang disebutkan dalam hadits: "Islam dibangun di atas lima" {cite:sahih-al-bukhari 8}.
-Sertifikat berarti afirmasi baik dari hati maupun lidah. Rincian sertifikat dijelaskan dalam entri sertifikat [[concept/shahada|]].
-Kesaksian ini terkait dengan prinsip dasar monoteisme, seperti yang disebutkan dalam pengantar monoteisme [[concept/tawhid|]], dan dengan lima pilar Islam, sebagaimana dijelaskan dalam [[concept/five-pillars|Pilar Islam]].
+Syahadat berarti afirmasi baik dari hati maupun lidah. Rinciannya dijelaskan dalam entri [[concept/shahada|syahadat]].
+Kesaksian ini terkait dengan prinsip dasar monoteisme, seperti yang disebutkan dalam pengantar [[concept/tawhid|monoteisme]], dan dengan lima pilar Islam, sebagaimana dijelaskan dalam [[concept/five-pillars|Pilar Islam]].
 
 ## Apa yang tidak disebutkan di sini
 Rincian dan sengketa hukum ditambahkan dalam entri terkait.

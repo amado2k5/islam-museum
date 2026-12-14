@@ -19,7 +19,7 @@ Bir kişi, Sünnilere göre İslam'a Allah'tan başka bir ilah olmadığını ve
 Sahih Muslim'de, Amr ibn al-As'ın bağışlamayı dönüşümüne koymak istediği ve Peygamber'in ona İslam'ın öncekini yok ettiğini söylediği belirtilir {cite:sahih-muslim 121}.
 
 ## Banyo
-Thumama ibn Athal'ın ghusl yaptığı ve ardından camiye girip iki şahitliğe tanıklık ettiği {cite:sahih-al-bukhari 4372} ve Peygamber'in Kays ibn Asim İslam'a geldiğinde su ve lote lote ile yıkanmasını emrettiği rivayet edilmiştir {cite:sunan-abi-dawud 355}. Hukukçular bu ghusl [[practice/ghusl-al-janaba|]] üzerindeki kararda farklı görüştedir.
+Thumama ibn Athal'ın ghusl yaptığı ve ardından camiye girip iki şahitliğe tanıklık ettiği {cite:sahih-al-bukhari 4372} ve Peygamber'in Kays ibn Asim İslam'a geldiğinde su ve lote lote ile yıkanmasını emrettiği rivayet edilmiştir {cite:sunan-abi-dawud 355}. Hukukçular bu [[practice/ghusl-al-janaba|ghusl]] üzerindeki kararda farklı görüştedir.
 
 ## Biyografi örnekleri
 Sahih al-Bukhari'de, Peygamber'e hizmet eden bir Yahudi hizmetkarın hasta olduğu belirtilir. Peygamber geri döndü ve onu İslam'a davet etti. Babasına baktı, itaat ettiğini belirtti ve İslam'ı benimsedi {cite:sahih-al-bukhari 1356}.

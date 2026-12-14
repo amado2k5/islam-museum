@@ -27,4 +27,4 @@ Muslim menceritakan hadis Sufyan ibn Abdullah al-Thaqafi dengan kata-kata: "Kata
 ## Di seorang penulis di situs AboutIslam
 Yasser Qureshi menggambarkan kejujuran di situs AboutIslam sebagai kombinasi antara iman dan tindakan, termasuk ibadah dan karakter baik dengan keluarga, tetangga, dan komunitas, dan ia menyerukan untuk memulai dengan langkah-langkah kecil yang berkelanjutan. {cite:aboutislam-istiqama-qureshy}
 
-Lihat [[concept/iman|]] iman.
+Lihat [[concept/iman|iman]].
