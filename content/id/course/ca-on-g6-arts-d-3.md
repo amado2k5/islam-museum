@@ -2,8 +2,8 @@
 id: course/ca-on-g6-arts-d-3
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/course/ca-on-g6-arts-d-3.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/course/ca-on-g6-arts-d-3.md}
 ---
 
 ## Ringkasan
@@ -13,14 +13,14 @@ Pelajaran ini meminta Anda menggunakan berbagai bahan, alat, teknik, dan teknolo
 Renungkan ekspektasi: ini membutuhkan pemilihan bahan, alat, dan teknik untuk menyelesaikan tantangan. Tanyakan tentang setiap pilihan: apa yang membuatnya mungkin, apa yang mungkin salah, dan apakah opsi lain lebih menguntungkan.
 
 ## Memperdalam
-Catatan fotografi Persia menyebutkan bagaimana Nora Tetli menggambarkan persiapan daun emas. Kepingan emas ditempatkan di antara lapisan kulit gazelle, yang bisa mencapai hingga dua ratus, dan digiling hingga tipis {cite:titley-persian-miniature-painting-1983 p. 245}. Kemudian kertas digosok atau digiling dengan lem hingga menjadi pasta, dimasukkan ke dalam air, dicampur dengan lem dan saffron, dilapisi dengan kuas, kemudian dipoles dengan agate, dan perak ditambahkan ke emas hijau {cite:titley-persian-miniature-painting-1983 p. 245}. Tetli menambahkan bahwa biaya warna dan emas adalah salah satu alasan mengapa pertemuan seni dibatasi hanya pada raja-raja terbesar {cite:titley-persian-miniature-painting-1983 p. 245}.
+Disebutkan [[practice/persian-painting-pigments-and-gold|catatan lukisan Persia]] bagaimana Nora Titley menggambarkan persiapan daun emas. Kepingan emas ditempatkan di antara lapisan kulit gazelle, yang bisa mencapai dua ratus, dan dipukul hingga menipis {cite:titley-persian-miniature-painting-1983 p. 245}. Kemudian kertas digosok atau digiling dengan lem hingga menjadi pasta, dimasukkan ke dalam air, dicampur dengan lem dan saffron, dilapisi dengan kuas, kemudian dipoles dengan agate, dan perak ditambahkan ke emas hijau {cite:titley-persian-miniature-painting-1983 p. 245}. Titley menambahkan bahwa biaya warna dan emas adalah salah satu alasan mengapa pertemuan seni dibatasi hanya pada raja-raja terbesar {cite:titley-persian-miniature-painting-1983 p. 245}.
 
 ## Pikirkan ini
 Daun emas mulai dipotong di antara lapisan kulit suede yang bisa mencapai dua ratus {cite:titley-persian-miniature-painting-1983 p. 245}. Saat memilih bahan untuk menantang desain, seberapa banyak pekerjaan persiapan harus dihitung, dan apa lagi yang harus ditimbang sebelum memutuskan?
 
 ## Ke museum
-- [[practice/persian-painting-pigments-and-gold|Warna lukisan Persia dan emas]]: bagaimana warna metalik digiling, dicuci, dan diikat, serta bagaimana daun emas dipersiapkan.
-- [[practice/pouncing-in-persian-painting|Transmisi Tindik dalam Lukisan Persia]]: Cara menusuk garis pada kulit gazel dan menuangkan arang di atasnya untuk disalin.
+- [[practice/persian-painting-pigments-and-gold|Warna lukisan Persia dan]] emas: cara menggiling, mencuci, dan menjilid warna metalik, serta cara membuat daun emas.
+- [[practice/pouncing-in-persian-painting|Transmisi melalui perforasi dalam lukisan Persia]]: Cara menembus garis pada kulit gazelle dan menuangkan arang di atasnya untuk disalin.
 
 ## Coba ini
-Baca [[practice/persian-painting-pigments-and-gold|warna lukisan Persia, emas]], dan [[practice/pouncing-in-persian-painting|perforasi dalam fotografi Persia]]. Pilih tantangan desain dari tantangan Anda sendiri dan tuliskan dua bahan atau teknik dari kelas Anda yang dapat Anda gunakan, dengan satu keuntungan dan satu risiko untuk masing-masing.
+Baca [[practice/persian-painting-pigments-and-gold|Warna Lukisan Persia,]] Emas, dan [[practice/pouncing-in-persian-painting|Transportasi Punching dalam Fotografi Persia]]. Pilih tantangan desain dari tantangan Anda sendiri dan tuliskan dua bahan atau teknik dari kelas Anda yang bisa Anda gunakan, dengan satu keuntungan dan satu risiko untuk masing-masing.

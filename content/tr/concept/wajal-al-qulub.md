@@ -2,11 +2,11 @@
 id: concept/wajal-al-qulub
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/wajal-al-qulub.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/concept/wajal-al-qulub.md}
 ---
 ## Özet
-Ridha, Enfal Suresi 2 [[passage/quran-8-2|'nin yorumunda, Allah'ın]] müminleri tanımladığı nitelikleri tartışır; bunların en önemlisi kalplerin soyluluğudur. {cite:tafsir-manar-v09 p.492}
+[[person/rashid-rida|Rida]], [[passage/quran-8-2|Enfal Suresi 2'nin yorumunda Allah'ın müminleri tanımladığı sıfatları]] tartışır; bunların en önemlisi yüce kalplerdir. {cite:tafsir-manar-v09 p.492}
 
 ## Al-Wajl'ın Anlamı
 Ridha, korkunun korkunun bir his olduğu ve bunun korku ile panikten daha spesifik olduğu yönündeki El-Raghib'in sözünü dile getirir. Korkunun Mu'minin suresinde olduğu gibi doğru amallarla ilişkilendirilebileceğini ve El-Enfal'in ayetindeki anlamının korku olduğunu, korku duygusunun kalbe vurduğunu belirtir. {cite:tafsir-manar-v09 p.492}

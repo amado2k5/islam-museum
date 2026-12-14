@@ -2,11 +2,15 @@
 id: passage/muwatta-6-1091
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/passage/muwatta-6-1091.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/passage/muwatta-6-1091.md}
 ---
-## Résumé
-Malik transmet de Nafi qu'il a entendu Abdallah ibn Umar à al-Safa supplier : Ô Dieu, Tu as dit : appelle-Moi et je te répondrai, et Tu ne romps pas ta promesse ; et je Te demande, comme Tu m'as guidé vers l'islam, de ne pas me la prendre tant que Tu ne m'as pas prise alors que je suis musulman. L'éditeur note qu'Abu Musab (1313) et Suwayd (543) l'ont transmis depuis Malik. {cite:muwatta-maruf-1997 p.500}
 
-## Place au musée
-Appartient [[passage/muwatta-kitab-06-hajj|au Muwatta, Livre du Pèlerinage (hajj)]]. Source : [[work/muwatta-malik|le Muwatta]]. Mentionne [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client d'Ibn Umar]]. Approfondit dans les chapitres sur [[practice/dua|la supplication (dua)]] et [[practice/sai|la course entre al-Safa et al-Marwa (sai)]].
+## Résumé
+Malik raconte dans Nafi qu'il a entendu Abdallah ibn Umar alors qu'il était assis sur le plancher de Safa prier : Ô Allah, Tu as dit : 'Appelle-moi ; Je te répondrai, et Tu ne romps pas ta promesse. » Je Te demande, comme Tu m'as guidé vers l'islam, de ne pas me l'enlever jusqu'à ta mort alors que je suis musulman. Le vérificateur mentionne qu'il l'a raconté à travers Malik, Abu Mus'ab (1313 H) et Suwayd (543). {cite:muwatta-maruf-1997 p.500}
+
+## Son emplacement dans le musée
+relève [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Livre du Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. Et il est construit dessus dans [[practice/dua|dua]]، و [[practice/sai|sai]].
+
+## Introduction à la section
+Ce clip est enregistré au musée de [[work/muwatta-malik|Al-Muwatta]], et sa référence figure dans ses archives de 1091. {cite:muwatta-maruf-1997 1091} Le registre du musée le classe comme un roman dans le Muwatta. {cite:muwatta-maruf-1997 1091}

@@ -2,15 +2,15 @@
 id: concept/slip-painted-ware-colored-engobe
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/concept/slip-painted-ware-colored-engobe.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/concept/slip-painted-ware-colored-engobe.md}
 ---
 ## Özet
-Doğu İran ve Transoksanya çömlekçileri beyaz bir zemin üzerine siyah ve renklerle boyama yaptıkları için, doğal olarak bir sonraki adım, yöntemi tersine çevirmek ve renkli bir zemin üzerine beyaz veya açık bir zeminle boyamaktı; bu, Wilkinson'ın sunduğu gibi, renkli bir zemin üzerine boyanmış çömlektir. {cite:wilkinson-nishapur-pottery p. 200}
+Doğu İran ve Transoksiana'dan çömlekçiler siyah ve renkli boyamaları beyaz astar üzerine yaptıkları için, yöntemin tersine çevrilmesi doğal olarak beyaz veya açık astar ile renkli bir astar üzerine boyama yapılmıştır; bu, [[work/nishapur-pottery-of-the-early-islamic-period|Wilkinson]] tarafından sunulan renkli zemin üzerine astarlı seramiktir. {cite:wilkinson-nishapur-pottery p. 200}
 
 ## Renkleri
-Tabanları esas olarak toprak kırmızısıdır, şeffaf bir sır altında açık kahverengiye döner ve manganez içeren siyahımsı mor, neredeyse siyaha yakın koyu kahverengi olur. Az sayıda parçada astar yoktur, bu nedenle kil yüzeyinin kendisi tabandır. {cite:wilkinson-nishapur-pottery p. 200} Astardaki metal oksitler, üzerindeki sırrı etkiler; yeşil bir sır altında siyahımsı mor taban neredeyse siyah olur. [[place/nishapur|Nişapur'dan bazı parçalarda]] siyahımsı mor bir taban üzerinde açık yeşil süsleme bulunur. {cite:wilkinson-nishapur-pottery p. 200}
+Zeminleri çoğunlukla toprak kırmızısı, şeffaf boya altında açık kahverengiye dönen ve neredeyse siyah görünen manganez ile siyah mordur; küçük bir grupta astar yoktur, bu yüzden kil yüzeyin kendisi zemindir. {cite:wilkinson-nishapur-pottery p. 200} Astardaki metal oksitler kaplamayı etkiler; yeşil boya altındaki siyah mor zemin neredeyse siyaha dönüşür ve bazı parçalarda Nishapur [[place/nishapur|siyah mor zemin üzerinde açık yeşil süsleme]]. {cite:wilkinson-nishapur-pottery p. 200}
 
-## Üretimi ve dekorasyonu
-Gövdesi, kırmızıdan sarıya kadar değişen beyaz sırlı seramiklere benzer; ancak sır genellikle dış duvarın tamamını kaplamaz ve tabanı nadiren sırlanır. {cite:wilkinson-nishapur-pottery p. 200} Bu yöntem, küçük oyuncaklardan büyük tabaklara kadar çeşitli kaplar için kullanılmıştır ve en basit dekorasyonu üç veya dörtlü gruplar halinde beyaz noktalardır ve bazı tasarımları siyah üzerine beyaz ve beyaz üzerine siyah desenlere karşılık gelir. {cite:wilkinson-nishapur-pottery p. 200}
+## Zanaatkarlığı ve süslemeleri
+Gövdesi, kırmızıdan sarıya kadar değişen beyaz çizgili çömlek gövdelerine benzer; ancak boya çoğu zaman dış duvarın tamamını kaplamaz ve taban nadiren sırlanır. {cite:wilkinson-nishapur-pottery p. 200} Bu yöntem, küçükten büyük tabaklara kadar her şeyde kullanılmıştır ve en basit süslemesi üç-dörtlü beyaz noktalardır; bazı tasarımları siyah üzerine beyaz ile beyaz üzerine siyah arasında karşılık gelir. {cite:wilkinson-nishapur-pottery p. 200}

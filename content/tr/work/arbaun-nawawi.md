@@ -2,11 +2,11 @@
 id: work/arbaun-nawawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/arbaun-nawawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/work/arbaun-nawawi.md}
 ---
 ## Özet
-Bu kitapta el-Nevevi, dinin temelleri ve görgü kuralları üzerine kırk iki kapsamlı hadis derlemiştir. Orijinal kaynağı, İbn al-Salah'ın yirmi altı hadisten oluşan 'Al-Hadis al-Kulliyya' adlı Majlis'inden alınmış, ardından sayıya eklenerek tamamlanmış ve ona 'Al-Arba'in' adını vermiştir. Kitap ünlü oldu ve geniş çapta ezberlendi, yorumcular üzerine kapsamlı yorumlarda bulundular. {cite:ibn-rajab-jami-ulum-hikam p. 26}
+[[person/al-nawawi|el-Nevevi]] bu kitapta dinin temelleri ve adabetleri üzerine kırk iki kapsamlı hadis derlemiştir. Orijinali, İbn al-Salah'ın yirmi altı hadisten oluşan 'El-Hadis el-Kuliyeh' oturumundan alınmış, ardından sayı tamamlanana kadar eklenmiş ve ona 'El-Erbe'in' adını vermiştir. Kitap ünlü oldu ve geniş çapta ezberlendi, yorumcular üzerine kapsamlı yorumlarda bulundular. {cite:ibn-rajab-jami-ulum-hikam p. 26}
 
 ## Düzenleme
 El-Nevavi, hadisleri fıhhih bölümlerine göre değil, anlamlarına göre düzenler; niyetten başlar, sonra din seviyeleri ve İslam'ın temel direkleri ile Allah'ın büyük bağışlanması umuduyla sonlandırır. Her hadisin konusunu belirten kısa bir başlığı vardır ve burada kabul edilen baskıda, her hadisin başında rivayetçi sahabenin adı geçer, ardından hadisler dipnotlarda yer alır. {cite:dar-al-salam-arbaeen-bakri p.3} {cite:dar-al-salam-arbaeen-bakri p.32}

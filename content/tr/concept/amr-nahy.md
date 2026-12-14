@@ -2,11 +2,11 @@
 id: concept/amr-nahy
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/amr-nahy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/concept/amr-nahy.md}
 ---
 ## Özet
-İbn Receb, Ebu Hureyre'nin hadisi 'Cami' el-Ulum ve el-Hikam'da yasağın kaçınma ve yeteneğine göre emrederek itaat edildiğini açıklar. Bunu, yanlış olanı değiştirmekle ilgili Ebu Seyid el-Hudri'nin hadisiyle ilişkilendirir. {cite:ibn-rajab-jami-ulum-hikam p.218-222} {cite:ibn-rajab-jami-ulum-hikam p.698-699}
+[[person/ibn-rajab|İbn Receb]], Ebu Hureyre'nin hadisi 'Jami' al-Ulum wa al-Hikam'da yasağın mümkün olduğunca kaçınma ve emrederek uygulandığını açıklar. Bunu, kötülüğü değiştirmekle ilgili Ebu Seyid el-Hudri'nin hadisiyle ilişkilendirir. {cite:ibn-rajab-jami-ulum-hikam p.218-222} {cite:ibn-rajab-jami-ulum-hikam p.698-699}
 
 ## Komuta ve yasak
 Hadis metni, Peygamber'in yasakladığı şeylerden kaçınılır ve emrettiği her şeyin mümkün olduğunca yapılmasıdır. İbn Receb'e göre sebep, Hac zorunlu olduğunda bir soruya sorulmasıdır: Bir yıl yedi mi? Bunu üç kez söyledi. Peygamber şöyle cevap verdi: 'Evet deseydi, bu zorunlu olurdu, ama onlar bunu yapamazdı.' {cite:ibn-rajab-jami-ulum-hikam p.218-222}

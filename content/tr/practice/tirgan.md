@@ -2,12 +2,12 @@
 id: practice/tirgan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/practice/tirgan.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/practice/tirgan.md}
 ---
 ## Özet
-Turkan, Al-Biruni [[person/al-biruni-muhammad-ibn-ahmad|tarafından]] Mas'udi Kanonu'nda 'Perslerin Bayramları ve Magianizmlerinde Ünlü Günler' başlığı altında derlenen Fars festivallerinden biridir ve buna 'Yıkanma Festivali' adını verir. {cite:qanun-masudi-jundi-v1 p. 266} Takviminde Tir ayında, Tir adı verilen güne denir. {cite:qanun-masudi-jundi-v1 p. 266}
+Turkan, [[person/al-biruni-muhammad-ibn-ahmad|al-Biruni]] tarafından Mas'udi kanununun [[work/al-qanun-al-masudi|derlenen Fars festivallerinden biridir]] 'Perslerin Bayramları ve Büyülerindeki Ünlü Günleri' bölümünde 'Dövme Festivali' adını vermiştir. {cite:qanun-masudi-jundi-v1 p. 266} Takviminde Tir ayında, Tir adı verilen bir günde yer alır. {cite:qanun-masudi-jundi-v1 p. 266}
 
 ## Çizimleri ve nedenleri
 Editörün Al-Biruni'den bildirdiğine göre, Persler Turkan'da yıkanır ve mutfakları ile kuyuları süpürürler; Al-Biruni 'kırmak'tan bahseder—ve aktarılan metindeki zamir öncekine atıfta bulunur—ve bunu, insanların Afrasya kuşatmasından kurtulup her birinin işe koyulduğunu söyleyerek açıklar. Bu yüzden buğdayı öğütemedikleri için iri meyvelerle buğday pişirirlerdi. {cite:qanun-masudi-jundi-v1 p. 39} Yıkanma konusunda, Afrasya savaşından yola çıkarken Kaykhosrow'un ordusundan tek başına bir kaynağa geldiğini ve yorgunluktan bayıldığı söylenir. Yajan ibn Kawtharz ona ulaştığında, bilincini kazanana kadar üzerine su döktü ve o günden bereket için banyo yaptı. {cite:qanun-masudi-jundi-v1 p. 39}

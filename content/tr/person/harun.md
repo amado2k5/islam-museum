@@ -2,22 +2,22 @@
 id: person/harun
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/harun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/harun.md}
 ---
 ## Özet
-İmran'ın oğlu Harun, [[person/musa|Musa'nın kardeşi ve veziriydi]]. Kur'an'da adı geçen peygamberlerden biridir ve müze onu İncil çerçevesinde peygamberlik figürü olarak kabul etmektedir.
+Harun bin İmran, [[person/musa|Musa]]'nin kardeşi ve onun bakanıydı. Kur'an'da adı geçen peygamberlerden biridir ve müze onu kutsal kitap çerçevesinde peygamberlik figürü olarak kabul eder.
 
-Peygamberimiz, Buhari'nin Ali'den rivayet ettiği bir hadiste, Musa'ya olan konumunu şu sözlerle ifade etmiştir: "Sen de benim için Harun'un Musa için olduğu gibi olmaktan memnun değil misin?" {cite:sahih-al-bukhari 3706}
+Peygamber, bu statüsünü Musa'ya atıfta bulunarak, El-Buhari'nin [[person/ali-ibn-abi-talib|Ali]]'de anlattığı bir hadiste ona şöyle demiştir: Harun'un Musa'ya olduğu gibi olmayı kabul etmiyor musun? {cite:sahih-al-bukhari 3706}
 
-İsra (Meryem Ana) rivayetinde ise Peygamber onu göklerde görmüştür. {cite:sahih-al-bukhari 3207}
-
-## Omar Abdelkafi'nin 'Umut Bahçesi' programından
-Şeyh, Musa'nın kendisine ailesinden, kardeşi Harun'dan, kendisini güçlendirecek bir hizmetkar verilmesi için ettiği duayı aktarır ve hayatın ortasında olan bir insanın dürüst bir kardeşe ihtiyacı olduğu sonucuna varır; eğer anne ve babasından bir kardeş yoksa, Tanrı'dan bir kardeşe ihtiyacı vardır. {cite:assabile-omar-abdelkafy bustan-el-amal/ep05 00:05:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep05 00:06:00}
+El-İsra Hadislerinde Peygamber bunu göklerde gördü. {cite:sahih-al-bukhari 3207}
 
 ## Omar Abdelkafi'nin 'Umut Bahçesi' programından
-Şeyh, Harun'un İsrailoğullarının ileri gelenlerinin Firavun ile yeni doğanların öldürülmeyeceği konusunda anlaştığı "Güvenlik Yılı"nda doğduğunu ve Musa'nın ise Öldürme Yılı'nda doğduğunu anlatır ⁦(needs_source: الاتفاق كما رواه الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:03:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:04:00}
+Şeyh, Musa'nın ailesinden bir bakan ataması için yaptığı duayı aktararak, kendisiyle birlikte güçlenmesi için kardeşi Harun'u atar ve hayatın ortasında bir insanın doğru bir kardeşe ihtiyacı olduğunu; eğer kardeşi annesinden ya da babasından olmasa bile, Tanrı'nın inancında kardeşi olduğunu belirtir. {cite:assabile-omar-abdelkafy bustan-el-amal/ep05 00:05:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep05 00:06:00}
 
-## Şeyh Ömer Abdül Kafi'nin dersinden: El-Fawa'id kitabının açıklaması (10. Bölüm)
+## Omar Abdelkafi'nin 'Umut Bahçesi' programından
+Şeyh, Aaron'un 'Güvenlik Yılı'nda doğduğunu, İsrail Çocukları'nın ileri gelenlerinin Firavun'la yenidoğanları öldürmeme konusunda anlaştığı ve Musa'nın Öldürme Yılı'nda ⁦(needs_source: الاتفاق كما رواه الشيخ)⁩ doğduğunu anlatır. {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:03:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep06 00:04:00}
 
-Şeyh, sure adını vermeden, Kur'an'da Musa ve kardeşi kıssasından, Harun'un tepkisini içeren bir pasajdan bahsediyor. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:39:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+## Şeyh Ömer Abdul Kafi'nin dersinden: Faydalar Kitabı'nın Açıklaması (Bölüm 10)
+
+Şeyh, Kur'an'da Musa'nın kardeşiyle yaşadığı hikayeden bir pasajı anlatır ancak sureyi belirtmez; bu bölümde Harun'un tepkisi yer alır. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:39:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩

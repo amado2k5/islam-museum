@@ -2,12 +2,12 @@
 id: person/qadim-al-daylami
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/qadim-al-daylami.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/qadim-al-daylami.md}
 ---
 ## Özet
-El-Daylami geldi, el-Fudayl bin İyad ve akranlarına eşlik etti ve onun alçakgönüllülük ve saygı yolunu izledi. [[person/abu-nuaym-al-asbahani-ahmad|Ebu Nuaym, onun biyografisini ']] Hilyat al-Awliya 'nın (biyografi 474) onuncu cildinde 131. sayfada sunmaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+Qadim al-Daylami, el-Fudayl bin İyad'a ve akraatlarına eşlik etti ve onun alçakgönüllülük ve saygı yolunu izledi. Ebu Nuaym [[person/abu-nuaym-al-asbahani-ahmad|biyografisi]] '[[work/hilyat-al-awliya|Hilyat al-Awliya]]' (biyografi 474) kitabının onuncu cildinde, sayfa 131'de yer almaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
 
 ## Ülkedeki erdemli söz
 Kadim dedi ki: El-Fudayl bin İyad'a sordum: Allah'tan memnun olan kimdir? O dedi ki: Kendisi yerleştirildiği pozisyondan başka bir konumda olmaktan hoşlanmayan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}

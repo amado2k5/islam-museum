@@ -2,11 +2,11 @@
 id: place/al-arj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-arj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/place/al-arj.md}
 ---
 ## Özet
-Al-Arj, İbn İshaq tarafından Göç Yolu'nda bahsedilen, Kube [[place/quba|ile Mekke arasındaki göç güzergahında yer alan bir topraktır]] ; bu eserin yazarı Al-Hareeq Al-Makhutum'un yazarıdır. {cite:mubarakpuri-raheeq}
+Al-Arj, mühürlü nektarın yazarına göre, İbn İshaq tarafından Göç Yolu'nda bahsedilen, [[place/quba|Quba]] ile Mekke arasındaki göç yolu üzerinde yer alan bir yerleşimdir. {cite:mubarakpuri-raheeq}
 
 Ek bir kaynak gerekir: hassas konumlandırma.
 
