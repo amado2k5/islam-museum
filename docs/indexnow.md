@@ -51,7 +51,8 @@ lives in `docs/engineering/06-deployment.md` (§3 and §8).
 Two independent guards keep staging out of search engines:
 
 1. The workflow's IndexNow job runs only when the deploy environment is
-   `production` (UAT never pings; UAT is `noindex` throughout).
+   `production` (UAT never pings; crawlers are allowed on UAT since 13 December 2026,
+   from its next deploy, but its pages keep production canonical URLs).
 2. The helper itself hard-fails for any host other than `islam.museum`, `university.islam.museum`, `dive.islam.museum` and `games.islam.museum` (13 Dec 2026, founder-approved; each subdomain has its own distinct key — university's is written at the release root by `university/tools/build.mjs`, dive/games keys plus robots.txt/sitemap.xml/llms.txt are served by their Workers in production only):
    if `PUBLIC_SITE_URL` points at `uat.islam.museum`,
    `uat-api.islam.museum` or anywhere else, it throws and submits

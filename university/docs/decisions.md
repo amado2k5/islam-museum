@@ -65,7 +65,9 @@ Each decision states what was chosen, why, and what would make us change it. Ite
 
 **Chosen.** One Cloudflare Worker with static assets, `islam-museum-university`, on the custom domain `university.islam.museum`. It serves a holding page today (`hosting/README.md`). The built site is a folder of files and can be uploaded to the same Worker.
 
-**Not done, deliberately.** No deploy workflow exists and no agent deploys. The CI workflow builds the preview and keeps it as an artefact for seven days. **For the founder:** a release workflow that only the founder can run, and the choice between uploading the preview (labelled, not indexed) or waiting for a reviewed release.
+**Release.** No agent deploys. The CI workflow builds the preview and keeps it as an artefact for seven days. Release workflows that the founder runs now exist (`.github/workflows/university-deploy-uat.yml` and `university-deploy.yml`, with a `check`, `release` or `rollback` action).
+
+*Until they were added, this entry said that no deploy workflow existed.*
 
 **Known limit.** Lesson pages are generated once, under `/en/`, to keep the site near 5,000 lesson files instead of 35,000. Cloudflare's limit for static assets is 20,000 files on the free plan and 100,000 on the paid plan.
 

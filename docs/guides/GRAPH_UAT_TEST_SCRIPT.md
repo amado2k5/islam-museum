@@ -58,7 +58,7 @@ answer.
 
 ## B. The API, in a browser tab
 
-Open each address. Each answers with JSON. `uat-api.islam.museum` is never indexed.
+Open each address. Each answers with JSON. Crawlers are allowed on `uat-api.islam.museum` since 13 December 2026, from its next deploy.
 
 | # | Address | What to expect |
 |---|---|---|
