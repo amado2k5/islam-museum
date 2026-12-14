@@ -13,6 +13,14 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.7.0 — 2026-12-14
+
+### Changed
+- The nine viewpoint doors swing open to reveal their symbols. A page transition follows the selected arch in browsers that support it. Each reading route carries its own colour and arch, shows the total reading time and offers a shortcut to the last step opened in this tab. Visitors who prefer reduced motion see the open door immediately.
+
+### Fixed
+- The shared figures table now leads to Prophet Sulayman. The separate page for the Ottoman sultan remains available.
+
 ## v3.6.2 — 2026-12-14
 
 ### Fixed

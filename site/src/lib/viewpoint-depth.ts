@@ -24,7 +24,7 @@ export const CHECKLIST: Partial<Record<Viewpoint, string[]>> = {
 
 /** Figures the Qur'an and the Bible and Torah traditions share (question records): a table for views that ask how Islam compares. */
 export const COMPARE: Viewpoint[] = ["new", "curious", "doubt", "challenge"];
-export const COMPARE_IDS: string[] = ["who-was-adam", "who-was-nuh", "who-was-ibrahim", "who-was-musa", "who-was-dawud", "who-was-sulayman", "who-was-yunus", "who-was-yusuf", "who-was-isa"];
+export const COMPARE_IDS: string[] = ["who-was-adam", "who-was-nuh", "who-was-ibrahim", "who-was-musa", "who-was-dawud", "who-was-sulayman-prophet", "who-was-yunus", "who-was-yusuf", "who-was-isa"];
 
 /** Shelves of checked resources: listing ids (`listing/<slug>`); the shelf title is `vpdepth.shelves.<key>`. */
 export const SHELVES: Record<Viewpoint, { key: string; ids: string[] }[]> = {

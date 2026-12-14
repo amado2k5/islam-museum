@@ -1,0 +1,86 @@
+<!-- Native cross-document transition. Keep every route a normal link, including Back. -->
+<style is:inline>
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+    html[data-crossing] header.topbar { view-transition-name: museum-chrome; }
+    html[data-crossing="in"] .v-entry > :last-child { animation: museum-copy .24s .28s ease-out both; }
+    @keyframes museum-copy { from { opacity: 0; transform: translateY(8px); } }
+    html[data-crossing]::view-transition { background: var(--threshold-colour, var(--bg)); }
+    html[data-crossing]::view-transition-group(*) {
+      animation-duration: .56s; animation-timing-function: cubic-bezier(.22,.7,.26,1);
+    }
+    html[data-crossing]::view-transition-old(root),
+    html[data-crossing]::view-transition-new(root) {
+      transform-origin: var(--threshold-origin, 50% 45%);
+      mix-blend-mode: normal;
+    }
+    html[data-crossing]::view-transition-old(root) { animation: museum-leave .42s ease-in both; }
+    html[data-crossing]::view-transition-new(root) { animation: museum-enter .55s cubic-bezier(.22,.7,.26,1) both; }
+    html[data-crossing="out"]::view-transition-old(root) { animation: museum-enter .45s reverse both; }
+    html[data-crossing="out"]::view-transition-new(root) { animation: museum-leave .56s ease-in reverse both; }
+    @keyframes museum-leave {
+      from { transform: scale(1); opacity: 1; }
+      to { transform: scale(1.23); opacity: 0; }
+    }
+    @keyframes museum-enter {
+      from { transform: scale(.95); clip-path: ellipse(4% 10% at var(--threshold-origin)); opacity: 1; }
+      to { transform: scale(1); clip-path: ellipse(155% 155% at var(--threshold-origin)); opacity: 1; }
+    }
+  }
+</style>
+<script is:inline>
+  (() => {
+    // Name just one door for the snapshot. Clear temporary state even on an interrupted traversal.
+    const root = document.documentElement;
+    const route = url => url && new URL(url).pathname;
+    const home = "/" + root.lang + "/";
+    function cross(event, incoming) {
+      const transition = event.viewTransition;
+      if (!transition) return;
+      const activation = incoming ? window.navigation?.activation : event.activation;
+      const from = route(activation?.from?.url);
+      const to = route(activation?.entry?.url);
+      const entering = from === home;
+      const destination = entering ? to : from;
+      const returning = to === home;
+      if ((!entering && !returning) || !destination?.startsWith(home) ||
+          !/^(for\/[a-z-]+|browse)\/$/.test(destination.slice(home.length)) ||
+          root.dataset.motion === "reduce" || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        transition.skipTransition();
+        return;
+      }
+      const atHome = entering !== incoming;
+      const card = atHome && Array.from(document.querySelectorAll(".vp")).find(a => a.pathname === destination);
+      const door = atHome ? card?.querySelector(".door") : document.querySelector(".v-door .door");
+      const rect = door?.getBoundingClientRect();
+      const visible = rect && rect.bottom > 0 && rect.top < innerHeight;
+      const token = "museum.door.origin";
+      if (!incoming && atHome && !visible) {
+        transition.skipTransition();
+        return;
+      }
+      let origin = "50% 45%";
+      if (visible) origin = (rect.left + rect.width/2) + "px " + (rect.top + rect.height/2) + "px";
+      try {
+        if (!incoming) sessionStorage.setItem(token, origin);
+        else {
+          const previous = sessionStorage.getItem(token);
+          if (entering && previous && /^[-.0-9]+px [-.0-9]+px$/.test(previous)) origin = previous;
+          sessionStorage.removeItem(token);
+        }
+      } catch { /* Blocked storage still gets a centred transition. */ }
+      root.dataset.crossing = entering ? "in" : "out";
+      root.style.setProperty("--threshold-origin", origin);
+      root.style.setProperty("--threshold-colour", door ? getComputedStyle(door).getPropertyValue("--a") : "#a07936");
+      if (visible && !destination.endsWith("/browse/")) door.style.viewTransitionName = "museum-door";
+      transition.finished.finally(() => {
+        if (door) door.style.viewTransitionName = "";
+        delete root.dataset.crossing;
+        root.style.removeProperty("--threshold-origin");
+        root.style.removeProperty("--threshold-colour");
+      });
+    }
+    addEventListener("pageswap", e => cross(e, false));
+    addEventListener("pagereveal", e => cross(e, true));
+  })();
+</script>

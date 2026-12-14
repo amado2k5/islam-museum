@@ -1,36 +1,90 @@
 ---
-// One door of the Viewpoints arcade: an arch form from Islamic architecture with two lattice leaves. Decorative (the link
-// around it carries the name). `open` draws it standing open, with the eight-point star inside (the viewpoint page).
-import { ARCH, type Viewpoint } from "../lib/viewpoints";
-const { v, open = false } = Astro.props as { v: Viewpoint; open?: boolean };
+// Decorative only. The surrounding link owns the accessible name and navigation.
+import { ARCH, ICON, type Viewpoint } from "../lib/viewpoints";
+const { v, open = false } = Astro.props as { v: Viewpoint | "all"; open?: boolean };
+const all = v === "all";
+const arch = v === "all" ? ARCH.new : ARCH[v];
 const id = `door-${v}${open ? "-room" : ""}`;
-const rows = [40, 62, 84, 106, 128];
-const lattice = rows.map((y) => [24, 50, 76].map((x) => `M${x} ${y}l13 11-13 11-13-11z`).join("")).join("");
+const paint = (part: string) => `url(#${id}-${part})`;
 ---
-<svg class="door" viewBox="0 0 100 152" aria-hidden="true" focusable="false">
-  <clipPath id={id}><path d={ARCH[v]} /></clipPath>
-  <g clip-path={`url(#${id})`}>
-    <rect class="d-room" width="100" height="152" />
-    <path class="d-floor" d="M43 96H57L94 152H6zM0 94H100V97H0z" />
-    {open ? <path class="d-star" d="M36 44H64V72H36zM50 38.2L69.8 58L50 77.8L30.2 58z" /> : <>
-      <rect class="d-leaf d-s" width="50" height="152" /><rect class="d-leaf d-e" x="50" width="50" height="152" />
-      <path class="d-lat" d={lattice} />
+<svg class:list={["door", { room: open, grand: all }]} viewBox="0 0 100 166" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id={id+"-arch"}><path d={arch}/></clipPath>
+    <linearGradient id={id+"-brass"} x2="0.85" y2="1">
+      <stop stop-color="#ac7b39"/><stop offset=".28" stop-color="#ffebaf"/>
+      <stop offset=".51" stop-color="#b5833f"/><stop offset=".8" stop-color="#edcd87"/><stop offset="1" stop-color="#94642c"/>
+    </linearGradient>
+    <radialGradient id={id+"-sky"} cy=".59" r=".68">
+      <stop stop-color="#fff1bb"/><stop offset=".38" stop-color="#ffc86d"/>
+      <stop offset=".83" stop-color="var(--a)"/><stop offset="1" stop-color="#092634"/>
+    </radialGradient>
+    <linearGradient id={id+"-wood"}>
+      <stop stop-color="#031522" stop-opacity=".63"/><stop offset=".36" stop-color="#fff1be" stop-opacity=".09"/>
+      <stop offset=".94" stop-color="#041626" stop-opacity=".22"/><stop offset="1" stop-color="#101622" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id={id+"-beam"} x2="0" y2="1">
+      <stop stop-color="#fff9c4"/><stop offset="1" stop-color="#ffcb63" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id={id+"-tile"} width="24" height="24" patternUnits="userSpaceOnUse" x="2" y="2">
+      <path d="M7 0H17L24 7V17L17 24H7L0 17V7ZM7 7H17V17H7ZM5 12L12 5L19 12L12 19Z" fill="none" stroke="#fce2a1" stroke-width=".72"/>
+    </pattern>
+    <g id={id+"-panel"}>
+      <rect width="50" height="151" fill="var(--a)"/>
+      <rect width="50" height="151" fill={paint("wood")}/>
+      <path d="M15 0V141H45V0M15 112H45M15 116H45M49 0V150" fill="none" stroke={paint("brass")} stroke-width="1.35"/>
+      <rect x="16" width="28" height="111" fill={paint("tile")} opacity=".56"/>
+      <path d="M19 120H41V137H19ZM8 62H24L28 65L24 68H8ZM8 123H13V129H8Z" fill={paint("brass")} opacity=".76"/>
+      <path d="M20 121H40V136H20Z" fill="var(--a)"/>
+      <circle cx="40" cy="86" r="5" fill="#122531" stroke={paint("brass")} />
+      <circle cx="40" cy="88" r="3.1" fill="none" stroke="#ffe2a2" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <ellipse cx="50" cy="153" rx="49" ry="5" fill="#081a24" opacity=".22"/>
+  <path d={arch} fill="none" stroke="var(--door-line)" stroke-width="11" stroke-linejoin="round"/>
+  <path d={arch} fill="none" stroke={paint("brass")} stroke-width="8" stroke-linejoin="round"/>
+  <path d={arch} fill="none" stroke="#30251b" stroke-width="4"/>
+  <g clip-path={paint("arch")}>
+    <rect width="100" height="150" fill={paint("sky")}/>
+    <path d="M0 110H100V151H0Z" fill="#112834" opacity=".52"/>
+    <path d="M42 110H58L91 151H9Z" fill={paint("beam")}/>
+    <path d="M0 114H100M0 121H100M0 132H100" stroke="#fff3c7" opacity=".34"/>
+    <g class="seal">
+      <path d="M35 51H65V81H35ZM50 45L71 66L50 87L29 66Z" fill="var(--a)" stroke="#ffeaac" stroke-width="1.2"/>
+      {v === "all" ? <path d="M50 53L54 62L63 66L54 70L50 79L46 70L37 66L46 62Z" fill="#ffe4a0"/> :
+        <g transform="translate(39 55) scale(.917)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" set:html={ICON[v]}/>}
+    </g>
+    {!all && <>
+      <g class="leaf left"><use href={"#"+id+"-panel"}/></g>
+      <g transform="translate(100 0) scale(-1 1)"><g class="leaf right"><use href={"#"+id+"-panel"}/></g></g>
     </>}
+    <path d={arch} fill="none" stroke="#081726" stroke-width="6" opacity=".36"/>
+    <path d={arch} fill="none" stroke={paint("brass")} stroke-width="2"/>
+    {[33, 54, 43, 61, 47].map((x, i) => <circle class="dust" cx={x} cy={123 - i * 6} r={i%2 ? 1.1 : .7} fill="#fff6bc" style={`--delay:${i*72}ms`}/>)}
   </g>
-  <path class="d-frame" d={ARCH[v]} />
+  <path d="M5 150H95L99 155H1Z" fill={paint("brass")}/>
+  <path class="spill" d="M27 150H73L96 166H4Z" fill={paint("beam")}/>
 </svg>
 <style>
-  .door { display: block; width: 100%; height: auto; overflow: visible; }
-  .d-room { fill: #fff6df; }
-  .d-floor { fill: var(--a); opacity: .28; }
-  .d-star { fill: none; stroke: var(--a); stroke-width: 1.4; }
-  .d-frame { fill: none; stroke: var(--door-line, #b9a37a); stroke-width: 3; }
-  .d-leaf { fill: var(--a); transform-box: fill-box; transition: transform .55s cubic-bezier(.3, .8, .3, 1); }
-  .d-s { transform-origin: left; } .d-e { transform-origin: right; }
-  .d-lat { fill: none; stroke: #fff; stroke-opacity: .34; stroke-width: 1.1; transition: opacity .2s; }
-  :global(a:hover) > .door .d-leaf, :global(a:focus-visible) > .door .d-leaf { transform: scaleX(.34); }
-  :global(a.is-last) > .door .d-leaf { transform: scaleX(.1); }
-  :global(a:hover) > .door .d-lat, :global(a:focus-visible) > .door .d-lat, :global(a.is-last) > .door .d-lat { opacity: 0; }
-  @media (prefers-reduced-motion: reduce) { .d-leaf, .d-lat { transition: none; } }
-  @media (forced-colors: active) { .d-leaf { fill: ButtonFace; } .d-frame { stroke: ButtonText; } }
+  .door { width: 100%; height: auto; display: block; overflow: visible; pointer-events: none; }
+  .grand { --a: #81511b; }
+  .leaf { transform-box: view-box; transition: transform .65s cubic-bezier(.25,.75,.25,1); }
+  .leaf { transform-origin: 8px 85px; }
+  .spill, .dust { opacity: 0; }
+  .spill { transition: opacity .38s, transform .45s; transform: scaleX(.1); transform-origin: center; }
+  .seal { transform-origin: 50px 66px; transition: transform .55s; }
+  .room .leaf, :global(a:is(:hover,:focus-visible,.is-last)) > .door .leaf {
+    transform: perspective(190px) rotateY(69deg);
+  }
+  .room .spill, .grand .spill, :global(a:is(:hover,:focus-visible,.is-last)) > .door .spill {
+    opacity: .86; transform: scaleX(1);
+  }
+  :global(a:is(:hover,:focus-visible)) > .grand .seal { transform: scale(1.13); }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(a:is(:hover,:focus-visible)) > .door .dust, .room .dust { animation: drift 1.45s calc(.22s + var(--delay)) both; }
+    .room .seal { animation: arrive .55s ease-out; }
+    @keyframes drift { 0% { opacity: 0; } 35% { opacity: .94; } 100% { transform: translate(4px,-30px); opacity: 0; } }
+    @keyframes arrive { from { opacity: .4; transform: scale(.83); } }
+  }
+  @media (prefers-reduced-motion: reduce) { .leaf,.seal,.spill { transition: none; } }
+  @media (forced-colors: active) { .door { forced-color-adjust: none; } }
 </style>
