@@ -12,36 +12,7 @@
 @import "@fontsource/cairo/arabic-400.css";
 @import "@fontsource/cairo/arabic-700.css";
 
-/* ---- Design tokens (visual identity spec, docs/plan/04 §6): deep lapis-teal, manuscript gold, warm alabaster, parchment panels.
-   Gold is decorative only on light grounds (2.3:1); text that is gold uses --gold-text, which passes AA on ivory and sand. ---- */
-:root {
-  --ivory: #f9f8f6; --ink: #1a1a1a; --lapis: #0a2533; --teal: #113f4e; --gold: #c5a059; --sand: #e6d5b8;
-  --bg: var(--ivory); --fg: var(--ink); --panel: var(--sand); --muted: #4a4a4a; --line: rgba(10, 37, 51, 0.16);
-  --card: #ffffff; --rule: #e6d5b8;
-  --link: var(--teal); --accent: var(--gold); --gold-text: #654a15; --focus: #0a2533;
-  --hero-bg: linear-gradient(160deg, #0a2533 0%, #113f4e 100%);
-  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --ar-body: "Noto Naskh Arabic", "Amiri", "Geeza Pro", "Arabic Typesetting", serif;
-  --ar-display: "Amiri", "Reem Kufi", "Noto Naskh Arabic", serif;
-  --ar-quran: "Amiri Quran", "Amiri", "Noto Naskh Arabic", serif;
-  --measure: 68ch;
-  /* the nine wing accents (inner-pages spec §2): each wing keeps its own tone inside the lapis-and-gold palette */
-  --wing-time: #8c6d3b; --wing-place: #1b4958; --wing-people: #9e4a38; --wing-ideas: #1c4e40; --wing-objects: #b27b42;
-  --wing-words: #2d3748; --wing-living: #2a7b88; --wing-today: #335c67; --wing-made: #c5a059;
-}
-:root[data-theme="dark"] {
-  --bg: #0a2533; --fg: #f9f8f6; --panel: #113f4e; --muted: #c9d3d6; --line: rgba(249, 248, 246, 0.16);
-  --card: #113f4e; --rule: rgba(230, 213, 184, 0.3);
-  --link: #9fd3d9; --focus: #e6d5b8; --gold-text: #c5a059;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0a2533; --fg: #f9f8f6; --panel: #113f4e; --muted: #c9d3d6; --line: rgba(249, 248, 246, 0.16);
-    --card: #113f4e; --rule: rgba(230, 213, 184, 0.3);
-    --link: #9fd3d9; --focus: #e6d5b8; --gold-text: #c5a059;
-  }
-}
+@import "./museum-theme.css";
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
