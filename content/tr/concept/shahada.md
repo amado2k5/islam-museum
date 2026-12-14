@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Bu iki şahitlik, Allah'tan başka bir ilah olmadığına ve Muhammed'in Allah'ın Elçisi olduğuna dair tanıklıktır ve Peygamber'in "İslam beş üzerine kuruludur" {cite:sahih-ibn-khuzayma p.192} sözünde ilk kez bahsedilenlerdir. Bunlar, İslam'[[concept/five-pillars|]]'in beş direğinden biridir.
+Bu iki şahitlik, Allah'tan başka bir ilah olmadığına ve Muhammed'in Allah'ın Elçisi olduğuna dair tanıklıktır ve Peygamber'in "İslam beş üzerine kuruludur" {cite:sahih-ibn-khuzayma p.192} sözünde ilk kez bahsedilenlerdir. Bunlar, [[concept/five-pillars|İslam'ın beş direğinden]] biridir.
 
 ## Tanıklığın ifadesi ve anlamları
 İslami Ansiklopedi, ikinci baskı, tanıklığı 'tanık' (tanıklık) fiili olarak ele alır ve anlamları kademeli olarak şu şekilde ilerler: bir yerde varlık yokluğuna karşı; sonra bir olaya tanık olarak göz ve evrenle görmek; sonra bir kişinin gördüğünü ifade etmek; sonra bir şeyi onaylamak ve genel olarak kabul etmek {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. Bölüm daha sonra terimin kullanımını dört bölüme ayırır.
@@ -15,9 +15,9 @@ Bu iki şahitlik, Allah'tan başka bir ilah olmadığına ve Muhammed'in Allah'�
 ## Terimin dört kullanımı
 İlk bağlamda, tanıklık görülen şey, yani gözlemci anlamına gelebilir. Çember, bunu Kur'an'ın Tanrı'yı görünmeyen olanı bilen ve tanıklık {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} olarak tanımlamasıyla ilişkilendirir.
 
-İkincisi ve daha yaygın olanı ise, tanığın gördüğü veya gördüğünü iddia ettiği şeyin gerçekten gerçekleştiğini beyan ettiği ifade verme eylemidir. Daire, bu kullanımın Kur'an'da geçtiği yerleri belirtir: din, vasiyet, zina suçlamaları ve boşanma; hukuki dilin bu noktadan kaynaklandığını belirtir ve okuyucuyu tanığın girişine, yani tanık [[concept/shahid|]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} yönlendirir. Müzenin yargıdaki ifadelerle ilgili kaydı [[concept/testimony-shahada|tanıklık]].
+İkincisi ve daha yaygın olanı ise, tanığın gördüğü veya gördüğünü iddia ettiği şeyin gerçekten gerçekleştiğini beyan ettiği ifade verme eylemidir. Daire, bu kullanımın Kur'an'da geçtiği yerleri belirtir: din, vasiyet, zina suçlamaları ve boşanma; hukuki dilin bu noktadan kaynaklandığını belirtir ve okuyucuyu tanığın girişine, yani [[concept/shahid|tanık]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} yönlendirir. Müzenin yargıdaki ifadelerle ilgili kaydı [[concept/testimony-shahada|tanıklık]].
 
-Bu kaydın konusu olan üçüncü kullanım ise dini bir amaçtır. Departman, bunun doğrudan Kur'an'a ait olmadığını, birkaç ayette örtük olduğunu ve tanıklığın İslami inancın ilan edilmesi, yani Allah'tan başka bir ilah olmadığını ve Muhammed'in Allah'ın Elçisi olduğunu ilan etmek anlamına geldiğini belirtir. Bazen bu durumda "iki şahitlik" denir, bu da Taşahhud'un giriş [[concept/tashahhud-testimony-in-prayer|]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} {cite:encyclopaedia-of-islam-2 vol. 9 p. 211} anlamına gelir.
+Bu kaydın konusu olan üçüncü kullanım ise dini bir amaçtır. Departman, bunun doğrudan Kur'an'a ait olmadığını, birkaç ayette örtük olduğunu ve tanıklığın İslami inancın ilan edilmesi, yani Allah'tan başka bir ilah olmadığını ve Muhammed'in Allah'ın Elçisi olduğunu ilan etmek anlamına geldiğini belirtir. Bazen bu durumda "iki şahitlik" denir, bu da [[concept/tashahhud-testimony-in-prayer|Taşahhud'un]] giriş {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} {cite:encyclopaedia-of-islam-2 vol. 9 p. 211} anlamına gelir.
 
 Dördüncü kullanım üçüncünün bir uzantısıdır. Çember, şehitliğin İslam inancının en yüksek onay biçimlerini gösterebileceğini söyler; bu imaj, İslam için ölen kişinin imgesidir; bu imaj, türbe girişleri ve şehit, yani [[concept/martyr-shahid|şehit]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 211} anlamına gelir.
 

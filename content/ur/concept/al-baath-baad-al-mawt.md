@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-13, source: content/en/concept/al-baath-baad-al-mawt.md}
 ---
 ## خلاصہ
-موت کے بعد قیامت قیامت کے دن لوگوں کو قبروں سے اٹھانا ہے، جسے قرآن کئی جگہوں پر تصدیق کرتا ہے۔ {cite:tanzil-quran} آخرت [[concept/akhira|]] دیکھیں۔
+موت کے بعد قیامت قیامت کے دن لوگوں کو قبروں سے اٹھانا ہے، جسے قرآن کئی جگہوں پر تصدیق کرتا ہے۔ {cite:tanzil-quran} [[concept/akhira|آخرت]] دیکھیں۔
 
 ## قرآن میں
 قرآن کہتا ہے کہ قیامت بلا شبہ آ رہی ہے اور خدا قبروں میں موجود لوگوں کو زندہ کرے گا [[passage/quran-22-7|22:7]]، کہ لوگ قیامت کے دن زندہ ہوں گے [[passage/quran-23-16|23:16]]، اور ان لوگوں کا جواب دیتا ہے جو دعویٰ کرتے ہیں کہ انہیں زندہ نہیں کیا جائے گا اور پھر بتایا گیا کہ انہوں نے کیا کیا [[passage/quran-64-7|64:7]]۔ {cite:tanzil-quran} یہ پہلی تخلیق سے دوسری تک دلیل دیتا ہے: جس نے سب سے پہلے ہڈیاں پیدا کیں، وہی انہیں زندہ کرتا ہے [[passage/quran-36-78|36:78]]، [[passage/quran-36-79|36:79]]، اور لوگ بے جان تھے اور انہوں نے انہیں زندگی دی، پھر انہیں مروا دیا، پھر انہیں زندہ کیا [[passage/quran-2-28|2:28]]۔ {cite:tanzil-quran}
