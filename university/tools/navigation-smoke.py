@@ -56,6 +56,19 @@ def university(page, root, lang):
     page.goto(course)
     page.goto(course + "07-01/")
     page.locator('.lh a[href="#s-before"]').wait_for()
+    citation = page.locator("a.cite").last
+    if citation.count():
+        citation.evaluate("el => el.scrollIntoView({block: 'center', behavior: 'instant'})")
+        before = page.evaluate("scrollY")
+        citation.click()
+        page.locator(".st-right li.cited").wait_for()
+        assert page.evaluate("scrollY") == before
+        assert page.evaluate("""() => {
+            const target = document.querySelector('.st-right li.cited');
+            return target === document.activeElement && target.getBoundingClientRect().top < innerHeight;
+        }""")
+        page.keyboard.press("Escape")
+        assert citation.evaluate("a => a === document.activeElement")
     page.goto(course + "#modules")
     check_target(page, "#modules")
     for width in [1726, 390, 320]:

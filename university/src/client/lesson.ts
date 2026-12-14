@@ -22,10 +22,15 @@ export function initLesson(): void {
   const wide = matchMedia("(min-width: 1281px)");
   const apply = (): void => { studio.classList.toggle("no-left", state.prefs.left === false); studio.classList.toggle("no-right", state.prefs.right === false); };
   apply();
+  let citation: HTMLAnchorElement | null = null;
   for (const b of $$<HTMLButtonElement>("[data-toggle]")) b.addEventListener("click", () => {
     const side = b.dataset.toggle as "left" | "right";
     const overlay = side === "right" ? !wide.matches : !matchMedia("(min-width: 901px)").matches;
-    if (overlay) { studio.classList.toggle("show-" + side); return; }
+    const showing = studio.classList.contains("show-" + side);
+    studio.classList.remove("show-left", "show-right");
+    citation = null;
+    if (showing) return;
+    if (overlay) { studio.classList.add("show-" + side); return; }
     state.prefs[side] = state.prefs[side] === false; save(true); apply();
   });
   studio.addEventListener("click", e => {
@@ -33,7 +38,12 @@ export function initLesson(): void {
     if (!el.closest("[data-toggle]") && el.closest(".st-main, .lo a")) studio.classList.remove("show-left", "show-right");
   });
   document.addEventListener("keydown", e => {
-    if (e.key === "Escape") studio.classList.remove("show-left", "show-right");
+    if (e.key !== "Escape") return;
+    if (citation && (studio.classList.contains("show-right") || $(".st-right")?.contains(document.activeElement))) {
+      citation.focus({ preventScroll: true });
+    }
+    citation = null;
+    studio.classList.remove("show-left", "show-right");
   });
 
   // Focus: the lesson alone, as large as the screen allows.
@@ -54,14 +64,27 @@ export function initLesson(): void {
   if (notes) { notes.value = state.notes[L.key] || ""; notes.addEventListener("input", () => { if (notes.value.trim()) state.notes[L.key] = notes.value; else delete state.notes[L.key]; save(true); const s = $("[data-notes-saved]"); if (s) s.textContent = t("js.saved"); }); }
   const tf = $<HTMLInputElement>("[data-terms-find]");
   tf?.addEventListener("input", () => { const q = tf.value.toLowerCase(); for (const r of $$(".st-right .gl-row")) r.hidden = !!q && !r.textContent!.toLowerCase().includes(q); });
-  // A citation number opens the Sources tab and keeps the reader where they are (the link still jumps to the
-  // main Sources section without JavaScript). On narrow screens the panel is an overlay, so open it too.
-  for (const a of $$<HTMLAnchorElement>("a.cite")) a.addEventListener("click", (e) => {
-    e.preventDefault();
-    e.stopPropagation();
-    ($(".tabs [data-tab='sources']") as HTMLButtonElement | null)?.click();
-    if (!wide.matches) studio.classList.add("show-right");
-    else if (state.prefs.right === false) { state.prefs.right = true; save(true); apply(); }
+  // Both lists are rendered in the same order. Resolve by the native fragment so
+  // older saved lessons work too. Leave modified clicks and unknown targets native.
+  const panel = $(".st-right");
+  const sourcesTab = $<HTMLButtonElement>(".tabs [data-tab='sources']");
+  const sourceIds = $$("#s-sources .sources > li").map(item => item.id);
+  const entries = $$(".st-right [data-pane='sources'] .sources > li");
+  for (const link of $$<HTMLAnchorElement>("a.cite")) link.addEventListener("click", event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const entry = entries[sourceIds.indexOf(link.hash.slice(1))];
+    if (!panel || !sourcesTab || !entry) return;
+    event.preventDefault();
+    event.stopPropagation();
+    citation = link;
+    sourcesTab.click();
+    studio.classList.remove("show-left");
+    if (!wide.matches || studio.classList.contains("no-right")) studio.classList.add("show-right");
+    for (const item of entries) item.classList.toggle("cited", item === entry);
+    entry.tabIndex = -1;
+    entry.focus({ preventScroll: true });
+    // Never let an ancestor scroll into view and pull the lesson away from the citation.
+    panel.scrollTop += entry.getBoundingClientRect().top - panel.getBoundingClientRect().top - 16;
   });
 
   // Which section is on screen, and which have been read.
