@@ -27,6 +27,8 @@ Use the repository build process including prebuild data. A scoped homepage buil
 - In `university/src/client/navigation.ts`, keep active-link tracking horizontal within the strip. Calling scrollIntoView on each update can move the entire document during a wheel gesture. In `lesson.ts`, keep resume explicit and citation movement inside its panel. Check Escape and focus restoration. Exercise QUR401/07-01 with `university/tools/navigation-smoke.py`.
 - [PR #11618](https://github.com/amado2k5/islam-museum/pull/11618) keeps the standalone collection gallery on the museum palette in `site/src/styles/museum-theme.css`. Respect the same-origin stored theme before the system preference. Check entry, Back and changes in another tab in both modes.
 
+The shared header in `BaseLayout.astro` links to the university in the visitor’s language. Only `Landing.astro` mounts `UniversityFront.astro` under the arcade. Keep the component and stylesheet check separate from the hostname check in `scripts/university-front.test.ts` so a header link cannot hide accidental banner reuse.
+
 ## Preserve citations and Brief mode
 
 Use `{cite:slug}` for new prose. Existing biographies also use `{cite:source/slug}`. Resolve either to one `source/slug` record, retaining any locator. A duplicated prefix breaks lookup even when the source exists. Keep `site/src/lib/markdown.ts`, `site/src/lib/tafsir.ts`, `scripts/validate.ts` and `scripts/cite-check.ts` aligned. Run `node_modules/.bin/vitest run scripts/markdown.test.ts scripts/cite-check.test.ts`.
