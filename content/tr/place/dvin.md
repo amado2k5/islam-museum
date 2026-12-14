@@ -2,8 +2,8 @@
 id: place/dvin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/dvin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/place/dvin.md}
 ---
 ## Özet
 Ülkeler Sözlüğü'nde Dabil adlı bir kale, Ermenistan'da Aran ile sınır komşusunda bir şehirdir ve Usman bin Affan döneminde Habib ibn Maslamah tarafından açılan bir kaledir. Yaqut, halkına verdiği vakıf metnini belirtir. Makaledeki ismin başka bir anlamı vardır: Al-Yamama ile Yemen arasında kum. {cite:mujam-al-buldan-sader-1995 2 p.438} {cite:mujam-al-buldan-sader-1995 2 p.439}
@@ -18,4 +18,4 @@ Yaqut, Habib ibn Maslamah al-Fihri tarafından Dubil'deki Hristiyanlara, Magi'le
 Dabil Abdul Rahman bin Yahya Al-Dubaili ve Jadar bin Bakr Al-Dubaili'ye atfedilir. Makalede Dabil ayrıca Ramla'nın köylerinden biridir ve bu köye İbn Abi Qatran olarak bilinen hukukçu Ebu el-Kasım Şuayb bin Muhammed el-Dubayli de atfedilir. {cite:mujam-al-buldan-sader-1995 2 p.439}
 
 ## Müzenin Tanımı
-Müze kayıtları, Dafin'i Ermenistan'ın Ararat eyaletinde bir köy olarak adlandırır. Yaqut, Dabil'in bir yatak olduğunu söylemez; onu Aran'ın yanına Ermenice olarak yerleştirir ve Habib ibn Maslama tarafından açılan bir boşluk olarak tanımlar. Dabil ile Dabil arasındaki bağlantı, müzeden Ermenistan'daki antik şehrin konumuna dayanan bir okumadır ve bu yazışmaya değinen bir kaynak bunu doğrulamalıdır. Aran ve Armania'nın iki kaydı vardır: [[place/arran|Aran]] ve Ermenistan.
+Müze kayıtları, Dabil adını Ermenistan'ın Ararat eyaletinde bir köy olarak belirtir. Yaqut, Dabil'in bir yatak olduğunu söylemez; onu Aran'ın yanına Ermenice olarak yerleştirir ve Habib ibn Maslama tarafından açılan bir boşluk olarak tanımlar. Dabil ile Dabil arasındaki bağlantı, Ermenistan'daki antik şehrin konumuna dayanan müzeden alınan bir okumadır ve bu yazışmayı ele alan bir kaynak bunu doğrulamalıdır. Aran ve Arminia'nın iki kaydı vardır: [[place/arran|Aran]] ve [[place/armenia|Ermenistan]].

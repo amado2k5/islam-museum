@@ -2,12 +2,12 @@
 id: screen/al-murashsha-al-mithaliyya-2019
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/al-murashsha-al-mithaliyya-2019.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/screen/al-murashsha-al-mithaliyya-2019.md}
 ---
 
 ## Özet
-"Mükemmel Aday", Haifaa Al-Mansour'un yönettiği, çağdaş Müslüman yaşamını konu alan 2019 yapımı bir Suudi-Alman ortak yapımı filmdir. Film, muhafazakar bir şehirde belediye meclisi üyeliği için aday olmaya karar veren bir Suudi doktorun hikayesini anlatıyor; din, cinsiyet ve yerel siyaseti ölçülü bir üslupla ele alıyor. {cite:wikidata} {cite:imdb}
+"İdeal Aday", 2019 yılında Suudi Arabistan ve Almanya tarafından yapımcılığı üstlenen, [[person/haifaa-al-mansour|Haifa Al-Mansour]] tarafından yönetilen Müslümanların çağdaş yaşamını konu alan bir filmdir. Haifa Al-Mansour'un filmi, bir Suudi doktorun bir vilayet şehrinde belediye meclisine aday olmaya karar vermesini konu alır; din, cinsiyet ve yerel siyaseti sakin bir şekilde ele alır. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, sergi salonu kataloğunda verileri ve harici bağlantılarıyla birlikte kayıtlıdır.
+Eser, verileri ve dış bağlantılarıyla birlikte sergi salonu dizininde kayıtlıdır.

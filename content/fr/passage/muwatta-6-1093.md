@@ -2,11 +2,15 @@
 id: passage/muwatta-6-1093
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/passage/muwatta-6-1093.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-13, source: content/en/passage/muwatta-6-1093.md}
 ---
-## Résumé
-Malik transmet depuis Hisham ibn Urwa que Sawda bint Abdallah ibn Umar était avec Urwa ibn al-Zubayr ; elle sortit faire le tour à pied entre al-Safa et al-Marwa, lors d'un pèlerinage ou d'un pèlerinage moindre ; elle était une femme lourde, donc elle venait quand les gens étaient partis après la prière nocturne, et ne termina sa circumambulation qu'au premier appel à la prière de l'aube, et la termina entre celle-ci et celle-ci. Chaque fois qu'Urwa les voyait faire le tour des montagnes, il les interdisait fermement, et ils plaidaient la maladie par honte envers lui ; il nous disait en privé : ces gens ont perdu et échoué. L'éditeur note qu'Abu Musab (1317), Suwayd (545) et Abd al-Rahman ibn al-Qasim dans al-Nasai l'ont transmis depuis Malik. {cite:muwatta-maruf-1997 p.501}
 
-## Place au musée
-Appartient [[passage/muwatta-kitab-06-hajj|au Muwatta, Livre du Pèlerinage (hajj)]]. Source : [[work/muwatta-malik|le Muwatta]]. Mentionne [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/sawda-bint-abdallah-ibn-umar|Sawda bint Abdallah ibn Umar]]. Approfondi dans les chapitres sur [[practice/tawaf|la circumambulation (tawaf)]] et [[practice/sai|la course entre al-Safa et al-Marwa (sai)]].
+## Résumé
+Malik raconte dans Hisham ibn Urwah que Sawdah bint Abdullah ibn Umar était avec Urwah ibn al-Zubayr et sortit accomplir le Hajj ou l'Omrah sur le bétail. C'était une femme corpulente qui venait alors que les gens partaient d'Isha et ne termina son Tawaf qu'au premier appel du matin, alors elle fit son Tawaf entre elle et lui. Quand Urwah les voyait faire le tour des animaux, il les interdisait fermement, le traitant de mal, par honte de lui. Il nous disait entre nous et lui : Ces gens ont échoué et perdu. Le vérificateur mentionne qu'il l'a raconté à partir de Malik Abu Mus'ab (1317), Suwayd (545) et Abd al-Rahman ibn al-Qasim selon al-Nasa'i. {cite:muwatta-maruf-1997 p.501} {cite:muwatta-maruf-1997 p.502}
+
+## Son emplacement dans le musée
+relève [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Livre du Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/sawda-bint-abdallah-ibn-umar|sawda bint Abdallah ibn Umar]]. Et elle est construite dessus dans les portes [[practice/tawaf|tawaf]]، و [[practice/sai|sai]].
+
+## Introduction à la section
+Cet extrait est enregistré au musée de [[work/muwatta-malik|Al-Muwatta]], et sa référence figure dans ses archives 1093. {cite:muwatta-maruf-1997 1093} Le registre du musée le classe comme un roman dans le Muwatta. {cite:muwatta-maruf-1997 1093}

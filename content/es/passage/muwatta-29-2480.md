@@ -2,11 +2,15 @@
 id: passage/muwatta-29-2480
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/passage/muwatta-29-2480.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-13, source: content/en/passage/muwatta-29-2480.md}
 ---
-## Resumen
-Malik transmite de Rabia ibn Abi Abd al-Rahman que solía decir: la ghurra se valora en cincuenta dinares o seiscientos dirhams, y el dinero de sangre de una mujer musulmana libre es de quinientos dinares o seis mil dirhams. Malik dijo: el dinero de sangre para el feto de una mujer libre es una décima parte de su dinero de sangre, y una décima parte es cincuenta dinares o seiscientos dirhams. {cite:muwatta-maruf-1997 p.424}
 
-## Lugar en el museo
-Pertenece [[passage/muwatta-kitab-29-uqul|al Muwatta, Libro del Dinero Sangriento (uqul)]]. Fuente: [[work/muwatta-malik|el Muwatta]]. Menciona [[person/malik-ibn-anas|a Malik ibn]] Anas, [[person/rabiah-ibn-abi-abd-al-rahman|Rabia ibn Abi Abd al-Rahman]]. Desarrolla en los capítulos sobre [[concept/ghurra|el esclavo como moneda de sangre para un feto (ghurra)]] y [[concept/diya|la moneda de sangre (diya)]].
+## Resumen
+Malik narra de Rabi'ah ibn Abi Abd al-Rahman que solía decir: La ghura es de cincuenta dinares o seiscientos dirhams, y la diyya para una mujer musulmana libre es de quinientos dinares o seis mil dirhams. Malik dijo: El rescate por una mujer libre en Jinnin es una décima parte de su diyya, y la décima es cincuenta dinares o seiscientos dirhams. {cite:muwatta-maruf-1997 p.424} {cite:muwatta-maruf-1997 p.425}
+
+## Su ubicación en el museo
+cae en [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Libro de las Mentes]]. Fuente [[work/muwatta-malik|Al-Muwatta]]. Mención [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/rabiah-ibn-abi-abd-al-rahman|rabiah ibn abi abd al Rahman]]. Y está construida sobre ella en puertas [[concept/ghurra|ghurra]]، و [[concept/diya|diya]].
+
+## Introducción a la sección
+Este fragmento está grabado en el museo de [[work/muwatta-malik|Al-Muwatta]], y su referencia figura en sus registros 2480. {cite:muwatta-maruf-1997 2480} El registro del museo lo clasifica como una novela en la Muwatta. {cite:muwatta-maruf-1997 2480}

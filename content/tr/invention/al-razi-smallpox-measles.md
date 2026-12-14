@@ -2,13 +2,13 @@
 id: invention/al-razi-smallpox-measles
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/invention/al-razi-smallpox-measles.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/invention/al-razi-smallpox-measles.md}
 ---
 ## Özet
 
-Abu Bakr al-Razi'nin çiçek hastalığı ve kızamık üzerine eserinde, hastalık isimlerini toplamakla öteye geçen bir beceri ortaya çıkar: benzer olanla farklı olanları karşılaştırmak. Üçüncü bölüm yaygın belirtileri sunar, ardından kızamıkta bulantı ve kaygının tekrarlaması ile çiçek hastalığında sırt ağrısının ortaya çıkışını kendi dönemine dair gözlem ve yorumuna göre ayırt eder {cite:razi-greenhill-smallpox-1848 pp.34–35}. Konu bu düzenli karşılaştırmalı açıklamadır; iki hastalığın icadı ya da tüm tanı veya virüslerin keşfi değil. Bu inceleme, tıp tarihinde belgelenmiştir, bugün bir hastalığın teşhisi veya tedavisi için kanıt değildir.
+Abu Bakr al-Razi [[person/al-razi-abu-bakr|çiçek hastalığı ve kızamık]] ele alan incelemede, hastalık isimlerini toplamaktan öteye geçen bir yetenek ortaya çıkar: benzerlikle farklı olanları karşılaştırmak. Üçüncü bölüm yaygın belirtileri sunar, ardından döneminin gözlem ve yorumuna göre kızamıkta bulantı ve kaygının tekrarlaması ile çiçek hastalığında sırt ağrısının ortaya çıkışını ayırır {cite:razi-greenhill-smallpox-1848 pp.34–35}. Konumuz bu düzenli karşılaştırmalı tanımdır; iki hastalığın icadı ya da tüm tanıların icadı ya da virüslerin keşfi değildir. Bu inceleme, tıp tarihinde belgelenmiştir, bugün bir hastalığın teşhisi veya tedavisi için kanıt değildir.
 
 ## Nedir
 
@@ -26,7 +26,7 @@ Risalenin başında Al-Razi, Galen'deki referansları tartışır; Süryanice ve
 
 Yazarın girişinde, faydalı bilimlere meraklı bir adamın evinde yapılan bir tartışma, hastalık {cite:razi-greenhill-smallpox-1848 pp.23–24} hakkındaki görüşü toplayan ve organize eden bir inceleme talebine yol açtığını anlatır. Bunu, ev sahibinin adını veya toplantı gününü kaydeden bağımsız bir kayıt olarak değil, metnin sağladığı yazı çerçevesi olarak sunuyoruz. Raporun değeri, eğitim amacını göstermesidir: dağınık bilgileri bir araya getirerek referans sunumuna dönüştürmek.
 
-Yazım tarihine gelince, Greenhill açıkça bilinmediğini belirtir ve iç kaynakta 'Al-Mansuri' {cite:razi-greenhill-smallpox-1848 p.3} adlı eserin daha sonraki bir tarihi belirtilir. Bu nedenle, verilerdeki geniş dönem, yazarın dokuzuncu ve onuncu yüzyıllar arasındaki faaliyet bağlamını ifade eder, icat yılına değil. [[place/baghdad|Bağdat]] ve Rayy tıbbi biyografisinde geçmektedir, ancak bu her bölümün {cite:britannica-al-razi biography} nerede yazıldığını kanıtlamaz.
+Yazarlık tarihi konusunda ise Greenhill açıkça bilinmediğini belirtir ve iç kaynaklı bir kaynak 'Al-Mansouri' {cite:razi-greenhill-smallpox-1848 p.3} incelemesinin daha sonraki tarihini gösterir. Bu nedenle, verilerdeki geniş dönem, yazarın dokuzuncu ve onuncu yüzyıllar arasındaki faaliyet bağlamını ifade eder, icat yılını değil. [[place/baghdad|Bağdat]] ve Rayy tıbbi biyografisinde geçer, ancak bu her bölümün {cite:britannica-al-razi biography} nerede yazıldığını kanıtlamaz.
 
 ## Mucit ve yenilikçiler
 

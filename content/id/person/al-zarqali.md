@@ -2,8 +2,8 @@
 id: person/al-zarqali
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-zarqali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/person/al-zarqali.md}
 ---
 
 Abu Ishaq Ibrahim ibn Yahya al-Zarqali lahir pada tahun 1029 di sebuah desa dekat Toledo dan menjadi terkenal dengan julukan 'Al-Naqqash' karena ia memulai hidupnya sebagai pembuat dan pengukir alat logam. Dari gelar ini, nama Latinnya Arzachel berasal. Sejak tahun 1048, ia bekerja di Toledo sebagai bagian dari tim astronom Andalusia yang sedang naik daun, pertama dalam pelayanan Al-Ma'mun ibn Dhi al-Nun, Emir Toledo, kemudian dalam pelayanan Al-Mu'tamid ibn Abbad, Emir Sevilla {cite:wikipedia-al-zarqali-en}.
@@ -14,13 +14,13 @@ Al-Zarqali melakukan pengamatan matahari selama dua puluh lima tahun mulai tahun
 
 ## Lempeng Zarqali
 
-Lempeng Zarqali yang komprehensif [[invention/universal-astrolabe-al-zarqali|menggantikan]] pelat tampilan lokal dengan kisi koordinat dan penggaris horizontal; ini adalah evolusi dari astrolabe, bukan penemuan ulang {cite:zarqaliyya-bir-2020 pp. 47–53}. Puig membedakan antara Risalah Zarqali dengan seratus bab dan Surat Enam Puluh Bab Shakazia, serta antara terjemahan bahasa Kastilia pertama dan terjemahan Latin dan Ibrani dari yang kedua; oleh karena itu, bentuk-bentuk ini tidak digabungkan menjadi satu laporan terjemahan {cite:zarqali-puig-bea pp. 1258–1260}. Istilah 'universitas' merujuk pada validitas desain untuk berbagai pertunjukan dan tidak berarti mengetahui lokasi secara mekanis tanpa membaca dan menghitung {cite:zarqaliyya-bir-2020 pp. 47–53}.
+[[invention/universal-astrolabe-al-zarqali|pelat Zarqali menggantikan pelat pameran lokal]] dengan kisi koordinat dan penggaris horizontal; ini adalah evolusi dari astrolab, bukan penemuan ulang {cite:zarqaliyya-bir-2020 pp. 47–53}. Puig membedakan antara Risalah Zarqali dengan seratus bab dan Risalah Enam Puluh bab tentang Shakazia, serta antara terjemahan yang pertama dalam bahasa Kastilia dan terjemahan yang terakhir dalam bahasa Latin dan Ibrani; oleh karena itu, bentuk-bentuk ini tidak digabungkan menjadi satu laporan terjemahan {cite:zarqali-puig-bea pp. 1258–1260}. Istilah 'universitas' merujuk pada validitas desain untuk berbagai tampilan dan tidak berarti mengetahui lokasi secara mekanis tanpa membaca dan menghitung {cite:zarqaliyya-bir-2020 pp. 47–53}.
 
 Museum Antik Bibliotheca Alexandria menyebutkan Al-Zarqali dalam bagian tentang peran astronom Muslim, yang menjadi dasar esoterik untuk memperbarui klasifikasi identitasnya di sini; teks ini tidak membuktikan bahwa ia adalah sekolah yurisprudensi pribadi {cite:bibalex-astrolabe-949 The Role of Muslim Astronomers}. Sunni adalah bingkai museum virtual dalam daftar, tidak ada pernyataan yang dikaitkan dengan Al-Zarqali; dan biografi Bouygh tidak disebut milik orang lain {cite:zarqali-puig-bea pp. 1258–1260}.
 
 ## Akuarium Independen
 
-Ekuatorarium Zerqali [[invention/equatorium-al-zarqali|berbeda]] dari lempeng komposit: ia menggabungkan pembawa dan lingkaran yang terhubung di kedua sisi lempeng, dan berputar pada lempeng kedua {cite:zarqali-puig-bea pp. 1258–1260}. Bouygue menyebut ekuatorarium Ibn al-Samh sekitar tahun 1025/1026, pendahulunya, dan dua huruf tentang konstruksi serta penggunaan bertanggal 1080/1081 dan 1081/1082 dengan dedikasi mereka kepada Al-Mu'tamad; petunjuk ini saja tidak cukup untuk menentukan kota manufaktur mesin {cite:zarqali-puig-bea pp. 1258–1260}. Representasi Merkurius elips dalam geometri ini tidak membuktikan perumusan hukum Kepler untuk orbit planet, sebuah generalisasi yang secara eksplisit diperingatkan oleh MacCutter {cite:zarqali-mactutor Mercury discussion}.
+[[invention/equatorium-al-zarqali|Zarqali Equatorium berbeda]] dari lempeng komposit: ia menggabungkan pembawa dan lingkaran yang terhubung di kedua sisi pelat, dan berputar pada lempeng kedua {cite:zarqali-puig-bea pp. 1258–1260}. Bouygue dinamai Ekuatorarium Ibn al-Samh sekitar tahun 1025/1026, sebelumnya dikenal sebagai 1025/1026, dan dua huruf tentang konstruksi serta penggunaan bertanggal 1080/1081 dan 1081/1082, yang didedikasikan untuk Al-Mu'tamad; petunjuk ini saja tidak menentukan kota manufaktur mesin {cite:zarqali-puig-bea pp. 1258–1260}. Representasi Merkurius yang elips dalam geometri ini tidak membuktikan rumusan hukum orbit planet Kepler, sebuah generalisasi yang secara eksplisit diperingatkan oleh MacCutter {cite:zarqali-mactutor Mercury discussion}.
 
 ## Peta dan Koreksi Geografi
 
@@ -32,7 +32,7 @@ Ketika Alfonso VI merebut Toledo pada tahun 1085, Zarqali terpaksa melarikan dir
 
 ## Batas model surya dan berita numerik
 
-Model pergerakan aphelium matahari independen dari lempeng dan khatulistiwa: Puig mengaitkan Al-Zarqali dengan gerakan khusus aphelium dan model dengan pusat variabel, dalam sebuah karya yang hilang yang merangkum dua puluh lima tahun pengamatan, kemungkinan berasal dari sekitar 1075–1080 {cite:zarqali-puig-bea pp.1258–1260}. Isinya diketahui melalui sumber Arab dan Latin, bukan manuskrip asli yang kita baca; ini selain Pesan Gerak Tetap Bintang, yang tetap dalam bahasa Ibrani {cite:zarqali-puig-bea pp.1258–1260}.
+Model [[invention/zarqali-moving-solar-apogee|dari aphelium matahari yang bergerak]] independen dari lempeng dan ekuatorium: Bouig mengaitkan Al-Zarqali dengan gerakan khusus aphelium dan model dengan pusat variabel, dalam sebuah karya yang hilang yang merangkum dua puluh lima tahun pengamatan, kemungkinan berasal dari sekitar tahun 1075–1080 {cite:zarqali-puig-bea pp.1258–1260}. Isinya diketahui melalui sumber Arab dan Latin, bukan manuskrip asli yang kita baca; selain Pesan tentang Gerak Tetap Bintang yang masih ada dalam bahasa Ibrani {cite:zarqali-puig-bea pp.1258–1260}.
 
 Boygue dan McTotter memberikan sekitar satu derajat dalam 279 tahun; konversi aritmetika modern sebesar 3600÷279 adalah sekitar 12,9032 detik busur per tahun {cite:zarqali-puig-bea solar-work paragraph} {cite:zarqali-mactutor solar-work paragraph}. Ini tidak sama dengan 12,04 dalam laporan lama di atas: kami menyimpannya sebagai berita yang dapat diatribusikan dan tidak menggabungkan kedua angka tersebut atau menganggap perbandingan sebagai sertifikat akurasi terbaru. Halaman rinci menunjukkan perbedaan antara memindahkan isi karya yang hilang, memeriksa satuan numerik, dan membandingkannya dengan interpretasi modern yang tidak kami atribusikan kepada penulis {cite:zarqali-puig-bea pp.1258–1260}.
 

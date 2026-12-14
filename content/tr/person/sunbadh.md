@@ -2,12 +2,12 @@
 id: person/sunbadh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sunbadh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/sunbadh.md}
 ---
 
 ## Özet
-Nişapur'un dışındaki Ahrawana köyünden Sanbadh al-Majusi, 137 Hicri'de Abu Muslim al-Khurasani'nin {cite:tarikh-dawla-abbasiyya-taqqush ص53-55} öldürülmesinden sonra ortaya çıkan bir hareketi yönetti.
+Nişapur'un dışındaki Ahrawana köyünden [[person/sunbadh|Sanbadh al-Majusi]], 137 Hicri'de Abu Muslim al-Khurasani'nin {cite:tarikh-dawla-abbasiyya-taqqush ص53-55} öldürülmesinden sonra ortaya çıkan bir hareketi yönetti.
 
 ## Hareket
 Sanbadh, Ebu Müslüman'ın intikamını Abu Ca'far el-Mansur'dan almak için yola çıktı. Birçok takipçisi onu takip etti ve Nişapur, Qumis ve 'Fairuz Asbahdh' olarak bilinen Rayy'yi fethetti, Ebu Müslim'in hazinesini ele geçirdi ve intikam olarak Mekke'ye saldırıp Kabe'yi yok edeceğini ilan etti {cite:tarikh-dawla-abbasiyya-taqqush ص54}.

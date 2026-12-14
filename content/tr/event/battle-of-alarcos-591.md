@@ -2,14 +2,14 @@
 id: event/battle-of-alarcos-591
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-of-alarcos-591.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/event/battle-of-alarcos-591.md}
 ---
 ## Özet
-Al-Maqri, ateşkes sona erdiğinde bir grup Frank'ın Müslüman topraklarına gidip yağmalandığını anlatır. Almohad Sultanı [[person/yaqub-al-mansur-al-muwahhidi|Ya'qub al-Mansur]], 591 Hicri yılında Endülüs'e geçti. {cite:nafh-tib-maqqari p.381-382}
+Al-Maqri, ateşkes sona erdiğinde bir grup Frank'ın Müslüman topraklara gidip onları yağmaladığını anlatır. Almohad Sultanı [[person/yaqub-al-mansur-al-muwahhidi|Ya'qub al-Mansur, 591 Hicri'de]] geçerek Endülüs'e ulaşmıştır. {cite:nafh-tib-maqqari p.381-382}
 
 ## Muharebe
-Toplantı, 591 Hicri yılının dokuzuncu Şaban Perşembe günü Kordoba'nın kuzeyinde, Rabah kalesi yakınlarında gerçekleşti. El-Maqri, Yaqub'un Şeyh Ebu Yahya bin Ebi Hafs'ı bayrakların altına koyduğunu, Frankların sultanın onların altında olduğunu düşünerek bayraklara gittiğini ve çok sayıda kişinin şehit edildiğini belirtir. Sonra Ya'qub onlara saldırdı ve mağlup etti, Adhfounsh küçük bir grupla kaçtı. {cite:nafh-tib-maqqari p.381-382}
+Toplantı, Şa'ban'ın dokuzuncu Perşembe günü, 591 Hicri yılının 9'[[place/cordoba|u Perşembe günü Kordoba]] kuzeyde Rabah kalesi yakınlarında gerçekleşti. El-Maqri, Ya'qub'un bayraklar altında Şeyh Ebu Yahya bin Abi Hafs'ı atadığını belirtir. Franklar, sultanın kendilerinin altında olduğunu düşünerek bayraklara yaklaştı ve çok sayıda insan şehit edildi. Bunun üzerine Ya'qub onlara saldırdı ve mağlup etti, Adhfounsh küçük bir grupla kaçtı. {cite:nafh-tib-maqqari p.381-382}
 
 Beytül-Mal'e İngiliz zırhı açısından olan miktarın altmış bin olduğunu ve bazı tarihçilerin bunu Zelakah'tan daha büyük bulduğunu belirtmek gerekir. {cite:nafh-tib-maqqari p.381-382}
 

@@ -2,9 +2,9 @@
 id: person/amr-ibn-uthman-al-makki
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/amr-ibn-uthman-al-makki.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/amr-ibn-uthman-al-makki.md}
 ---
 
 ## Özet
@@ -16,10 +16,10 @@ Cidde'nin yargıcı olduğunda Al-Junayd onu terk etti ve dedi ki: Ben asketizm 
 297 Hicri yılında, bazıları 291 Hicri yılında, Bağdat'ta öldü, ancak ilki daha doğrudur {cite:muntazam-ibn-al-jawzi p. 205}.
 
 ## Qushayriyya İncelemesi'nde
-El-Kuşayriyye, Ebu Abdullah Amr bin Osman el-Makki'ye yazdığı El-Kuşayriyye mektubunda, Ebu Abdullah el-Nebeci ile karşılaştığını, 'halkın şeyhi ve mezhebin prensipleri ve düzen imamı' olan Ebu Said el-Harraz'a eşlik ettiğini ve 291 Hicri yılında Bağdat'ta öldüğünü söyler. {cite:risala-qushayriyya-minhaj-2017 p. 168} Ondan rivayet edilir ki, kalbin zihninde ne hayal ederse ya da hayal ederse — güzellik, ihtişam, ışık, kişi ya da hayal — Allah bundan çok uzaktır; ideal ve yetkinliği reddeden ayetler atıfta bulunur; onun sözü: Bilgi rehberdir, korku sürücüdür ve ruh aralarında özgürdür, dalları bilgi politikasıyla hareket eder ve korku tehdidiyle sulanır; ve şu sözü: 'Hiçbir şey özlem için bir ifade değildir, çünkü bu Allah'ın inananlar arasında sırrıdır.' {cite:risala-qushayriyya-minhaj-2017 p. 168} 
+El-Kuşayri, [[work/al-risala-al-qushayriyya|'de Ebu Abdullah Amr bin Osman el-Makki'nin Kuşayriyya risalesi]]'i çevirir; burada Ebu Abdullah el-Nabaji ile görüştüğünü ve 'halkın şeyhi ve mezhebin prensipleri ve düzen bakımından imamı' olan Ebu Seyid el-[[person/abu-said-al-kharraz|Kharraz]] ile birlikte olduğunu belirtir, ve 291 Hicri yılında Bağdat'ta öldü. {cite:risala-qushayriyya-minhaj-2017 p. 168} Ondan bildirilir ki, kalbin zihninde ne hayal ederse ya da hayal ederse — güzellik, ihtişam, ışık, kişi ya da hayal — Tanrı bundan çok uzaktır; ideali ve yetkinliği reddeden ayetleri alıntılar; ve şöyle demektedir: 'Bilgi rehberdir, korku sürücüdür ve ruh aralarında özgürdür, dalları bilgi politikasıyla yönlendirilir ve korku tehdidiyle sulanır.' Ve onun sözü: 'Tutku, 'Ecstasy' ifadesine uygulanmaz, çünkü bu Tanrı'nın inananlar için sırrıdır. {cite:risala-qushayriyya-minhaj-2017 p. 168}
 
 ## Azizlerin süslemesinde
-Ebu Nu'aym [[person/abu-nuaym-al-asbahani-ahmad|, ']] Hilyat al-Awliya ' (biyografi 573) adlı eserinde onun biyografisini sunar; onu Abu Abdullah olarak adlandırır ve topraklarda gezmiş sezgili bir bilge ve usta bir âlim olarak tanımlar. Biyografideki tüm metinler, Ebu Nu'eym tarafından hocası Ebu Muhammed Abdullah ibn Muhammed ibn Ca'fer'den aktarılmıştır; Ebu Nu'eym, Umar'ı duymuş ve diktesini yazmıştır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/291}
+Biyografisi [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] '[[work/hilyat-al-awliya|Hilyat al-Awliya]]' (biyografi 573) adlı eserde geçilmiştir; ona Abu Abdullah derler ve topraklarda gezmiş, bilgili, içgörülü bir âlim olarak tanımlar. Biyografideki tüm eserleri, öğretmeni Abu Muhammed Abdullah ibn Muhammed ibn Ja'far'dan Abu Nu'aym tarafından aktarılır; Ebu Nu'aym, Ömer hakkında duymuş ve dikte etmiş olmuştur. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/291}
 
 **Tek tanrıcılığa verilen cevap.** Soru soran kişiye, aklıyla dengede durmasını, düşünceler yakalandığında Tanrı'ya dönmesini ve inanç sahiplerinin ilk olarak Tanrı'ya egemenlik eylemlerini adamak olduğunu bilmesini söyledi: Geri tutan, genişleten, faydalı ya da zararlı olan kişi O'ndan başka değildir. Sonra kalbin hayal ettiği güzellik, ihtişam ya da bir kişinin Tanrı'da tezahür ettiğinin O'ndan farklı olduğunu, hizmetkârın kendisi hakkında Müslüman olarak Tanrı'nın raporuna sorgulamadan durması gerektiğini ve yakın meleklerin onun niteliğini nitelendirmediğini belirtir. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/291-292}
 

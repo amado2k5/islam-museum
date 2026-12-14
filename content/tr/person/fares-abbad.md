@@ -2,32 +2,32 @@
 id: person/fares-abbad
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/fares-abbad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/fares-abbad.md}
 ---
 
-# Fares Abbad
+# Faris Abad
 
 ## Özet
 
-Faris Abdul Rabbo Muhammad Abbad (11 Nisan 1980 doğumlu) Yemenli bir Kur'an okuyucusu ve imamdır. Kur'an tilavetleri Al-Majd Kur'an Kanalı'nda yayınlanmakta olup, Suudi Arabistan'ın Doğu Bölgesi'ndeki Doha semtinde bulunan Abdullah bin Badr Al-Suwaidan Camii'nde namaz kıldırmaktadır. {cite:wikipedia-fares-abbad-ar} {cite:wikidata-fares-abbad}
+Faris Abd Rabbo Muhammad Abbad (d. 11 Nisan 1980), Yemenli bir şifacı ve imamdır. Okuması Al-Majd Kur'an Kanalı'nda yayınlanmakta ve Suudi Arabistan'ın Doğu Eyaleti'nin Doha ilçesindeki El-Şeb Abdullah bin Badr El-Suveidan Camii'nde namaz kılmaktadır. {cite:wikipedia-fares-abbad-ar} {cite:wikidata-fares-abbad}
 
 ## Köken
 
-Makalede alıntılanan bir konuşmada, çocukken çeşitli camilerdeki ezber okullarında Kur'an'ı ezberlediğini, ta ki Sana'a'daki Hael Caddesi'ndeki Bilal bin Rabah Camii'nde Kur'an-ı Kerim'i Ezberleme Hayır Kurumu örnek dersler vermeye başlayana kadar devam ettiğini anlatıyor. Orada ders veren ilk kişi Fadl Abdullah Murad'dı ve Kur'an'ı orada ezberlemeyi tamamladı. {cite:wikipedia-fares-abbad-ar}
+Makalede alıntılanan bir anlatımda, çocukken birkaç caminin ezberleme okullarında Kur'an'ı ezberlediğini, ta ki Kur'an Ezberleme Hayırsever Derneği'nin [[place/sanaa|Sana'a,]]'deki Hail Caddesi'ndeki Bilal bin Rabah Camii'nde model çemberler açana kadar aktardığını. Fadl Abdullah Murad, orada ilk ders veren ve Kur'an'ı tamamlayan kişiydi. {cite:wikipedia-fares-abbad-ar}
 
 ## Yolculuk
 
-1994'ten başlayarak yedi yıl boyunca Bilal bin Rabah Camii'nde teravih namazlarını kıldırdı. Yemen'de Kur'an'ın tamamını kaydetti ve bu kayıtlar daha sonra Dammam'daki Al-Qadisiyah Kayıtları, ardından Al-Majd TV ve çeşitli radyo istasyonları tarafından yayınlandı. 2006 yılında Suudi Arabistan'a davet edilerek Dahran'daki Ali bin Abi Talib Camii'nde imam olarak görev yaptı. {cite:wikipedia-fares-abbad-ar}
+1994'ten beri, yedi yıl boyunca Bilal bin Rabah Camii'nde teravih namazlarına liderlik etti. Yemen'de tüm Kur'an'ı kaydetti ve yayını Dammam'daki Al-Qadisiyyah kayıtları, ardından Al-Majd Kanalı ve radyo istasyonları tarafından yürütüldü. 2006'da Suudi Arabistan'dan Dhahran'daki Ali bin Ebi Talib Camii'nde imam olmasını istedi. {cite:wikipedia-fares-abbad-ar}
 
-Kayıtları arasında, Kur'an'ın tam tilavetinin yanı sıra şunlar da bulunmaktadır: Rukye (İslami şifa), sabah ve akşam duaları, Al-Kahtani'nin şiiri (686 dize) ve İbn al-Qayyim'in Cenneti anlatan giriş yazısı. "Müslümanların Kalesi"ni farklı bir tarzda, bir şairle birlikte, dini ilahiler derlemesi yerine bilimsel bir eser olarak tanımlayarak, manzum bir metin olarak hazırladığını belirtiyor. {cite:wikipedia-fares-abbad-ar}
+Kur'an'ın tamamlanmasının yanı sıra kayıtları arasında: hukuki rukıya, sabah ve akşam anmaları, El-Kahtani'nin Nuniyyesi (686 ayet) ve İbn al-Kayyim'in Cennet'in betimine giriş yazısı yer alır. Farklı bir üslup ve şiirsel bir akademik metin olarak kabul edildiği, bir şairin vokal eser değil bilimsel bir metin olarak tanımlandığı belirtilir. {cite:wikipedia-fares-abbad-ar}
 
 ## Dijital Varlık
 
-Wikidata'ya göre 6 Kasım 2026 itibariyle Arapça, Rusça, Arnavutça ve Ukraynaca olmak üzere dört Wikipedia sürümünde makaleleri bulunmaktadır. {cite:wikidata-fares-abbad}
+6 Kasım 2026 tarihli Wikidata'ya göre Wikipedia'nın dört baskısında makaleleri bulunmaktadır: Arapça, Rusça, Arnavutça ve Ukraynaca. {cite:wikidata-fares-abbad}
 
 ## Kaynaklar
 
 - Arapça Vikipedi makalesi, 26 Mayıs 2026 tarihinde incelenmiştir. {cite:wikipedia-fares-abbad-ar}
 
-- Vikiveri öğesi Q12230070. {cite:wikidata-fares-abbad}
+- Wikidata öğesi Q12230070. {cite:wikidata-fares-abbad}
