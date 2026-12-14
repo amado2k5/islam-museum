@@ -40,9 +40,8 @@ permissions:
   # Read another run's artifact.
   actions: read
 
-# Share the bucket's queue with R2 cleanup for the entire run.
 concurrency:
-  group: pages
+  group: university-deploy-production
   cancel-in-progress: false
   queue: max
 

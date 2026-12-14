@@ -16,15 +16,35 @@ on:
         description: "For a real delete, type exactly: DELETE-islam-museum-search"
         type: string
         default: ""
-# Hold the bucket's deployment queue for the entire run, including the cleanup scan.
+# Waiting for independent publishers must not occupy the museum deployment queue.
 concurrency:
-  group: pages
+  group: r2-cleanup-prod
   cancel-in-progress: false
   queue: max
 permissions:
   contents: read
 jobs:
+  wait:
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Wait for this environment's publishers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/r2-wait.mjs production
   cleanup:
+    needs: wait
+    # Only the museum publisher can change the manifest or files eligible for deletion.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+      queue: max
     runs-on: ubuntu-latest
     environment: production
     timeout-minutes: 180

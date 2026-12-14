@@ -33,9 +33,8 @@ permissions:
   # Read another run's artifact.
   actions: read
 
-# Share the bucket's queue with R2 cleanup for the entire run.
 concurrency:
-  group: deploy-uat
+  group: dive-deploy-uat
   cancel-in-progress: false
   queue: max
 

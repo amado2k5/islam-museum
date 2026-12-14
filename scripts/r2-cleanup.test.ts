@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
+import { blocksCleanup, waitForPublishers } from "./r2-wait.mjs";
 import { spawnSync } from 'node:child_process';
 import { expect, test } from 'vitest';
 
@@ -60,7 +61,7 @@ test('persistent throttling stops cleanup and reports only confirmed bytes', () 
   expect(run.output).toMatch(/Unattempted: [5-7]/);
 });
 
-test("R2 publishers and cleanup hold the same queue per bucket for the entire workflow", () => {
+test("cleanup waits outside independent publisher queues and locks only the museum manifest", () => {
   const dir = join(import.meta.dirname, "..", ".github", "workflows");
   const files = readdirSync(dir).filter(f => f.endsWith(".yml"));
   const workflows = Object.fromEntries(files.map(name => [name, parse(readFileSync(join(dir, name), "utf8"))]));
@@ -69,12 +70,21 @@ test("R2 publishers and cleanup hold the same queue per bucket for the entire wo
   const check = (name: string, group: string) => {
     expect(load(name).concurrency, name).toEqual({ group, "cancel-in-progress": false, queue: "max" });
   };
-  check("r2-cleanup-prod.yml", locks.production);
-  check("r2-cleanup-uat.yml", locks.uat);
+  for (const env of ["production", "uat"] as const) {
+    const group = "r2-cleanup-" + (env === "production" ? "prod" : "uat");
+    check(group + ".yml", group);
+    const { wait, cleanup } = load(group + ".yml").jobs;
+    expect(wait.concurrency).toBeUndefined();
+    expect(wait.steps.at(-1).run).toBe("node scripts/r2-wait.mjs " + env);
+    expect(cleanup.needs).toBe("wait");
+    expect(cleanup.concurrency).toEqual({ group: locks[env], "cancel-in-progress": false, queue: "max" });
+  }
   check("r2-seed.yml", locks.production);
   for (const name of ["games-media.yml", "dive-media.yml"]) {
     expect(load(name).on.workflow_dispatch.inputs.environment.options.sort()).toEqual(["production", "uat"]);
-    check(name, "${{ inputs.environment == 'production' && 'pages' || 'deploy-uat' }}");
+    const app = name.split("-")[0];
+    check(name, app + "-media-${{ inputs.environment }}" + (app === "games" ? "-${{ inputs.kind }}" : ""));
+    expect(load(name)["run-name"]).toContain("R2 media [${{ inputs.environment }}]");
   }
   const publishers = new Set<string>();
   for (const name of files) {
@@ -83,11 +93,34 @@ test("R2 publishers and cleanup hold the same queue per bucket for the entire wo
       if (!/\/(?:deploy(?:-lang|-shared)?|(?:university|games|dive)-deploy)-env\.yml$/.test(job.uses ?? "")) continue;
       const env = job.with.environment as keyof typeof locks;
       expect(Object.keys(locks), name).toContain(env);
-      check(name, locks[env]);
+      const app = /^(university|games|dive)-/.exec(name)?.[1];
+      check(name, app ? app + "-deploy-" + env : locks[env]);
+      expect(wf.on).toHaveProperty("workflow_dispatch");
+      const run = { id: 1, path: ".github/workflows/" + name };
+      expect(blocksCleanup(run, env), name).toBe(true);
+      expect(blocksCleanup(run, env === "uat" ? "production" : "uat"), name).toBe(false);
       publishers.add(name);
       // A second lock in the reusable workflow could deadlock the caller.
       expect(load(job.uses.split("/").pop()).concurrency, job.uses).toBeUndefined();
     }
   }
   expect(publishers.size).toBeGreaterThanOrEqual(30);
+});
+
+test("cleanup waits for its publishers and ignores other environments, builds and itself", async () => {
+  const run = (path: string, display_title?: string) => ({ id: 1, path, display_title });
+  let waits = 0;
+  await waitForPublishers("uat", status => {
+    if (status === "queued" && waits === 0) return [run("games-deploy-uat.yml")];
+    if (status === "in_progress" && waits === 1) return [run("dive-media.yml", "R2 media [uat] dive")];
+    return [run("games-media.yml", "R2 media [production] games music"), run("deploy.yml"),
+      run("build-fast.yml"), run("r2-seed.yml"), run("r2-cleanup-uat.yml")];
+  }, async ms => {
+    expect(ms).toBe(60000);
+    expect(++waits).toBeLessThan(3);
+  });
+  expect(waits).toBe(2);
+  expect(blocksCleanup(run("r2-seed.yml"), "production")).toBe(true);
+  expect(blocksCleanup(run("games-media.yml"), "uat")).toBe(true);
+  await expect(waitForPublishers("production", () => { throw Error("unavailable"); })).rejects.toThrow("unavailable");
 });

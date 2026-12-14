@@ -1,4 +1,5 @@
 name: Upload DIVE's media
+run-name: "R2 media [${{ inputs.environment }}] dive"
 
 # DIVE's media pack (scanned rock and coral, photographed materials, and the picture of the museum's "Dive in"
 # banner) is never in git. This workflow carries it from a draft release of this repository (where the founder's
@@ -46,9 +47,8 @@ permissions:
   # A draft release can be read only by a token allowed to write contents; this workflow writes nothing to the repository.
   contents: write
 
-# Share the bucket's queue with R2 cleanup for the entire run.
 concurrency:
-  group: ${{ inputs.environment == 'production' && 'pages' || 'deploy-uat' }}
+  group: dive-media-${{ inputs.environment }}
   cancel-in-progress: false
   queue: max
 
