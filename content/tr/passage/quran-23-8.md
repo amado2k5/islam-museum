@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan Mu'minun suresinin [[passage/quran-23|8. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan Mu'minun suresinin [[passage/quran-23|8. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Sura'nın 118 ayetinden 8. ayeti. Metin Mushaf Tanzil al-Mujjard'dan korunmuş olup burada yeniden yazılmamıştır.

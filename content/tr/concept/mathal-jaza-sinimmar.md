@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 "Jaza'a Sinmar" atasözü, eski atasözü kitaplarında belgelenmiş Arap atasözünden biridir ve müzeye on seçilmiş atasözünde sunulan bir araştırma özetinde sunulmaktadır. Özete göre anlamı: iyiliğe sertlikle karşılık vermek. [[concept/kutub-al-amthal-al-arabiyya|Arap Atasözleri]] sayfasında yer alan başlıca Arapça atasözleri kitaplarında yer alan atasözünden biridir {cite:ketabonline-majma-al-amthal-p845}.
 
 ## Kitaplar aracılığıyla anlatılan hikaye
-Sinmar, Al-Hirah kralı Nu'man I için büyük Al-Khurnak sarayını inşa eden bir Roma mimarıydı [[place/al-khawarnaq|. Bina çökerse kendisinden daha güzel bir taş inşa edebileceğini ya da tek bir taş bildiğini övündüğünde, kral başka bir kral için aynı taşı inşa etmemek için onu çatıdan aşağı attı. {cite:ketabonline-majma-al-amthal-p845}]]
+Sinmar, Al-Hirah kralı Nu'man I için büyük Al-Khurnak sarayını inşa eden bir Roma mimarıydı. Bina çökerse kendisinden daha güzel bir taş inşa edebileceğini ya da tek bir taş bildiğini övündüğünde, kral başka bir kral için aynı taşı inşa etmemek için onu çatıdan aşağı attı. {cite:ketabonline-majma-al-amthal-p845}
 
 ## Antik Kaynaklar
 Özet, 'Majma' al-Amthal' birinci cildinin 159. sayfa, 828. sayfasında ve bahsedilen 'Kitab Online' sayfasında sunulmuştur. Bölüm, sayfa ve seri numaraları, müze tarafından doğrulanmadan özetle listelenmiştir {cite:ketabonline-majma-al-amthal-p845}. 518 Hicri (1124 M.S.) yılında ölen Abu al-Fadl al-Maydani'nin Majma' al-Amthal'ı, özete göre altı binden fazla atasözü içerir ve özet, Ebu Hilal el-Askari'nin atasözleri ve el-Mustaqsi'nin özdeyişleri tek bir tabloda sunulur {cite:arabictypinglab-arabic-proverbs}.

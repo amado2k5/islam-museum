@@ -19,7 +19,7 @@ Su descripción indica que El Cairo tiene una latitud de 30 grados y una oblicui
 
 ## Capas y otras obras
 
-Algunas adiciones datan de los siglos XIII y XIV; TDV menciona a al-Maqsi entre los colaboradores posteriores. El punto final de la vida de Ibn Yunus no permite fechar todo el corpus. El registro de contribución [[invention/ibn-yunus-solar-time-tables|]] explica esto en lugar de seleccionar cada tabla sobreviviente como propia {cite:ibn-yunus-king-bea authorship} {cite:tdv-ibn-yunus-dizer work1}.
+Algunas adiciones datan de los siglos XIII y XIV; TDV menciona a al-Maqsi entre los colaboradores posteriores. El punto final de la vida de Ibn Yunus no permite fechar todo el corpus. El registro de contribución explica esto en lugar de seleccionar cada tabla sobreviviente como propia {cite:ibn-yunus-king-bea authorship} {cite:tdv-ibn-yunus-dizer work1}.
 
 El Hakimi Zij es otro manual más extenso que abarca observaciones, calendarios y planetas. Las tablas lunares de MacTutor son independientes y cuentan con las correspondientes atribuciones. La sugerencia de interpolación no lineal no establece un algoritmo histórico específico; el estudio original de 1973 no se consultó aquí {cite:ibn-yunus-mactutor lunar and solar tables}.
 

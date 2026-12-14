@@ -12,6 +12,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Habib, [[place/qaliqala|Qaliqla'ya geldi]] ve halkıyla savaştı, sonunda onları şehre kaçmaya zorladı. Halk, tahliye ve haraç ödeme karşılığında güvenli geçiş talep etti, bu yüzden birçoğu Roma topraklarına kaçtı. Habib orada birkaç ay kaldı. {cite:futuh-buldan-maarif-1407 p.277}
 
 ## takviyeler ve savaş
-Arminakus Patriği'nin Müslümanlara karşı büyük bir ordu topladığını öğrenince Osman'a yazdı [[person/uthman-ibn-affan|]]. Bunun üzerine Muaviye, Osman'a iki bin asker gönderdi ve onları Kalikala'ya garnizon olarak yerleştirdi. Müslümanlar daha sonra geceleyin Fadhat'taki Romalılara saldırdılar ve onları bozguna uğrattılar. {cite:futuh-buldan-maarif-1407 p.278}
+Arminakus Patriği'nin Müslümanlara karşı büyük bir ordu topladığını öğrenince Osman'a yazdı. Bunun üzerine Muaviye, Osman'a iki bin asker gönderdi ve onları Kalikala'ya garnizon olarak yerleştirdi. Müslümanlar daha sonra geceleyin Fadhat'taki Romalılara saldırdılar ve onları bozguna uğrattılar. {cite:futuh-buldan-maarif-1407 p.278}
 
 El-Baladhuri, Dabil kuşatmasının bir başka anlatımında El-Vakidi'den alıntı yaparak, savaşın Bakaliqla'da gerçekleştiği yönündeki yerleşik görüşün doğru olduğunu belirtir. Tarih yaklaşık olup, sonradan türetilmiştir.

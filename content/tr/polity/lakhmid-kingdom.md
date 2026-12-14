@@ -7,10 +7,10 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-El-Hirah [[place/al-hira|Krallığı, Beit]] Lakhm [[group/banu-lakhm|Krallığı (Al-Munadhara), Irak ve çöldeki Araplar üzerindeki Pers valileri: Yemen kralları arasında mühürlü nektar ile Ghassan hanedanı ise gerçekten bağımsız olmayan taçlı krallar arasında kabul edilir {cite:mubarakpuri-raheeq p.23}]].
+El-Hirah [[place/al-hira|Krallığı, Beit]] Lakhm Krallığı (Al-Munadhara), Irak ve çöldeki Araplar üzerindeki Pers valileri: Yemen kralları arasında mühürlü nektar ile Ghassan hanedanı ise gerçekten bağımsız olmayan taçlı krallar arasında kabul edilir {cite:mubarakpuri-raheeq p.23}.
 
 ## Neden Persler kralının onlardan birini seçti?
-Ardaşir [[person/ardashir-i-ibn-babak|]], Arapları doğrudan yönetemeyeceğine ve sınırlarına baskın yapmalarını engelleyemeyeceğine, aralarından birini destekleyecek biri olmadıkça Romalılara yardım edebileceğine inanıyordu; böylece Irak Arapları, Romalıların uydurduğu Levant Araplarına karşı durabilirdi. El-Hirah kralı {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32} yanında bir tabur {cite:mubarakpuri-raheeq p.26} bulundurdu.
+Ardaşir, Arapları doğrudan yönetemeyeceğine ve sınırlarına baskın yapmalarını engelleyemeyeceğine, aralarından birini destekleyecek biri olmadıkça Romalılara yardım edebileceğine inanıyordu; böylece Irak Arapları, Romalıların uydurduğu Levant Araplarına karşı durabilirdi. El-Hirah kralı {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32} yanında bir tabur {cite:mubarakpuri-raheeq p.26} bulundurdu.
 
 ## Krallar
 - [[person/jadhima-al-abrash|Jadhima al-Waddah]], Erdeşir döneminde Irak ve Irak'ın diğer çölleri ile Rabi'ah ve Mudar'ın Cazira bölgesini yönetti ve yaklaşık MS 268 yılında {cite:mubarakpuri-raheeq p.26} öldü.

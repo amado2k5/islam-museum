@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"Mast Mist", Pakistanlı şarkıcı Nusrat Fateh Ali Khan [[person/nusrat-fatih-ali-khan|ile gitarist ve yapımcı Michael Brook arasında qawwali ile Batı müziğini birleştiren ilk albümdür]]. Kapakta yalnızca Nusrat'a atfedilse de, rock müzisyeni Peter Gabriel birlikte çalışmalarını önerdi ve [[listing/real-world-records|albüm, 12 Kasım 1990]]'da şirketi Real World tarafından yayımlandı. {cite:wikipedia-mustt-mustt-en} {cite:wikidata-mustt-mustt}
+"Mast Mist", Pakistanlı şarkıcı Nusrat Fateh Ali Khan ile gitarist ve yapımcı Michael Brook arasında qawwali ile Batı müziğini birleştiren ilk albümdür. Kapakta yalnızca Nusrat'a atfedilse de, rock müzisyeni Peter Gabriel birlikte çalışmalarını önerdi ve [[listing/real-world-records|albüm, 12 Kasım 1990]]'da şirketi Real World tarafından yayımlandı. {cite:wikipedia-mustt-mustt-en} {cite:wikidata-mustt-mustt}
 
 ## Ana Şarkı
 İngiliz trip-hop grubu Massive Attack, "Mist Mist" şarkısını remiksledi; bu şarkı Birleşik Krallık kulüplerinde hit oldu ve Birleşik Krallık listelerine giren ilk Urduca şarkı oldu; daha sonra Coca-Cola reklamında kullanıldı. {cite:wikipedia-mustt-mustt-en} Şirket, albümün Hindistan alt kıtası dışında altı yüz binden fazla kopya sattığını ve bu sayının kendilerine atfedildiğini söylüyor. {cite:wikipedia-mustt-mustt-en}

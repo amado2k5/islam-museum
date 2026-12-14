@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/great-mosque-of-basra.md}
 ---
 ## Özet
-Basra Camii [[place/basra|]], 14 Hicri yılında Kasab'tan Utbah bin Gazvan tarafından inşa edilmiştir. Yazıtı konusunda Utbah'ın kendisi, Nafi' ibn al-Adhra' al-Bahzi, Nafi' ibn al-Haris ibn Kalda ve ilk yargılayan el-Aswad ibn Saree arasında bir anlaşmazlık vardır. {cite:futuh-buldan-maarif-1407}
+Basra Camii, 14 Hicri yılında Kasab'tan Utbah bin Gazvan tarafından inşa edilmiştir. Yazıtı konusunda Utbah'ın kendisi, Nafi' ibn al-Adhra' al-Bahzi, Nafi' ibn al-Haris ibn Kalda ve ilk yargılayan el-Aswad ibn Saree arasında bir anlaşmazlık vardır. {cite:futuh-buldan-maarif-1407}
 
 ## Genişlemeler
 Sonra Ebu Musa el-Eş'ari onu çamur ve çamurdan, çatısını ise meşabla yaptırdı. Ziyad daha fazlasını ekledi, tuğla ve sıvayla yaptı, çatısını tik ağacından yaptı ve minaresini taşlardan yaptı. Çevreyi ilk o inşa etti. Ustalarını Ahwaz Dağı'ndan getirdi; bunlar el-Haccac bin Atik ve oğlu tarafından kesildi. {cite:futuh-buldan-maarif-1407}

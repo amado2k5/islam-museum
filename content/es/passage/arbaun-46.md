@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Hadiz de Abu Burda, de su padre Abu Musa al-Ash'ari: el Profeta lo envió a Yemen y preguntó por bebidas preparadas allí; nombró bita y mizr, y el Profeta dijo: «Todo intoxicante es ilegal». Ibn Rajab lo toma como la raíz de prohibir todo intoxicante que nuble la mente. {cite:ibn-rajab-jami-ulum-hikam}
 
 ## Lugar en el museo
-Fuente: [[work/jami-ulum-hikam|Jami al-Ulum wal-Hikam]]. Menciona [[person/abu-musa-al-ashari|a Abu Musa al-Ash'ari]] y [[person/abu-burda-ibn-abi-musa|Abu Burda ibn Abi Musa al-Ash'ari]]. Desarrolla en los capítulos sobre [[concept/muskir|intoxicantes y]] asuntos lícitos, ilícitos y dudosos [[concept/halal-haram|]].
+Fuente: [[work/jami-ulum-hikam|Jami al-Ulum wal-Hikam]]. Menciona [[person/abu-musa-al-ashari|a Abu Musa al-Ash'ari]] y [[person/abu-burda-ibn-abi-musa|Abu Burda ibn Abi Musa al-Ash'ari]]. Desarrolla en los capítulos sobre [[concept/muskir|intoxicantes y]] asuntos lícitos, ilícitos y dudosos.

@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 El-Mübarek el-Turki Mevla Musa el-Hadi {cite:futuh-buldan-maarif-1407}.
 
 ## Kazvin'de bir kale
-Kazvin'de [[place/qazwin|Medinetüd-Mübarek adında bir kale inşa etti ve bazı {cite:futuh-buldan-maarif-1407} takipçileri arasındaydı]].
+Kazvin'de [[place/qazwin|Medinetüd-Mübarek adında bir kale inşa etti ve bazı]] {cite:futuh-buldan-maarif-1407} takipçileri arasındaydı.
 
 ## Araştırmacılar İçin Notlar
 - Kaynak: al-Baladhuri tarafından yazılan Futuh al-Buldan eserinde verilerde sayfa yok; ve tarih de belirtilmemiş. Ek bir kaynak gerekiyor.

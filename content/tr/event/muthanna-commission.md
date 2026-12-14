@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Baladhuri, [[person/al-muthanna-ibn-haritha|Al-Muthanna ibn Haritha Al-Shaybani]]'nin bazı halkının siyah saçlarını değiştirdiğini, bu yüzden [[person/abu-bakr|Ebu Bekir'in haberi]] duyduğunu ve onun hakkında sorduğunu anlattı. {cite:futuh-buldan-maarif-1407}
 
 ## Al-Muthanna'ya Giriş
-Qays ibn Asim al-Munqari onu ne [[person/qays-ibn-asim|boş hafızaya ne de bilinmeyen bir soy hatırlamasına sahip biri olarak Ebu Bekir'e tanıttı. {cite:futuh-buldan-maarif-1407}]]
+Qays ibn Asim al-Munqari onu ne boş hafızaya ne de bilinmeyen bir soy hatırlamasına sahip biri olarak Ebu Bekir'e tanıttı. {cite:futuh-buldan-maarif-1407}
 
 ## Antlaşma
 Al-Muthanna, Ebu Bekir'e geldi ve Perslere karşı savaşmak için İslam'a geçenlerin üzerine atanmak istedi. Ebu Bekir ona bununla ilgili bir antlaşma yazdı, böylece Khafan yerleşene kadar seyahat etti ve halkını İslam'a davet etti; onlar da İslam'ı benimsediler. {cite:futuh-buldan-maarif-1407}

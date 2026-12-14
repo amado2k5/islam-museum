@@ -12,7 +12,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Ömer bir kese yiyecek, yoğurtulmuş ekmek ve yağ sipariş etti. Otuz adam öğle yemeğini ondan yedi, sonra akşam yemeğinde aynısını yaptı. Dedi ki: "Bir adam ayda iki pound yemeye yeter." Böylece adam, kadın ve memlüklere her ay iki kese verildi. {cite:futuh-buldan-maarif-1407}
 
 ## kürsüde
-Kitap, Ebu el-Derda'nın Ömer'in doğru [[person/abu-al-darda|rehber sünnetleri, mida ve iki kıstanı da dahil olmak üzere kurduğunu aktardı. Ömer kürsüden, her ay her Müslüman ruhun bir mida, bir porsiyon yağ ve sirke içmesinin zorunlu olduğunu, bunun köle için de geçerli olduğunu söyledi. {cite:futuh-buldan-maarif-1407}]]
+Kitap, Ebu el-Derda'nın Ömer'in doğru rehber sünnetleri, mida ve iki kıstanı da dahil olmak üzere kurduğunu aktardı. Ömer kürsüden, her ay her Müslüman ruhun bir mida, bir porsiyon yağ ve sirke içmesinin zorunlu olduğunu, bunun köle için de geçerli olduğunu söyledi. {cite:futuh-buldan-maarif-1407}
 
 ## Kalıtım ve Yenidoğan
 Osman ve ondan sonrakiler, çocukların zorunlu görevlerini yerine getirerek onları miras olarak kabul ettiler. [[person/umar-ibn-abd-al-aziz|Ömer bin Abdülaziz]] bunu sorduğunda ve mirası reddettiğinde, Süleyman bin Habib, insanların miras yoluyla genel yükümlülük olmadan örnek alınacağından korkarak onları terk etti. {cite:futuh-buldan-maarif-1407}

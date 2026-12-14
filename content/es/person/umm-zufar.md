@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Resumen
-[[person/umm-zufar|um Zufar]], la alta abisinia negra; su mención está establecida en Sahih al-Bukhari en el hadiz de Ibn Jurayj: Ata' me contó que vio a um Zufar, una mujer negra alta, en la [[place/mecca|escalera de la Ka'ba {cite:ibn-hajar-isaba p. 1999}]].
+[[person/umm-zufar|um Zufar]], la alta abisinia negra; su mención está establecida en Sahih al-Bukhari en el hadiz de Ibn Jurayj: Ata' me contó que vio a um Zufar, una mujer negra alta, en la [[place/mecca|escalera de la Ka'ba]] {cite:ibn-hajar-isaba p. 1999}.
 
 ## El hadiz
 Ibn Abbas le dijo a Ata': «¿Te mostraré una mujer del pueblo del Paraíso?» Le dije: sí. Él dijo: «esta mujer negra vino al Profeta y dijo: sufro convulsiones y quedo descubierto — reza a Dios por mí. Dijo: si quieres, ten paciencia y el Paraíso será tuyo; si quieres, yo rezaré a Dios para que te sane. Ella dijo: Seré paciente — pero me descubro, así que ruego a Dios que no quede descubierto» — y él oró por ella {cite:ibn-hajar-isaba p. 1999}.

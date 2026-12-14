@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 ---
 
 ## Resumen
-Un hombre de [[group/banu-kab-ibn-khuzaa|Banu Ka'b]] de [[group/khuzaa|Khuza']] a que se presentó ante el Profeta en [[place/medina|la mezquita de Medina para adyugarle por el pacto de los padres tras]] la agresión en al-Watir [[event/khuzaa-bakr-clash-al-watir|; sus versos —en palabras de Ibn Ishaq— estaban «entre los que agitaron la conquista de La Meca» {cite:ibn-hisham-saqqa 4/36}]].
+Un hombre de [[group/banu-kab-ibn-khuzaa|Banu Ka'b]] de [[group/khuzaa|Khuza']] a que se presentó ante el Profeta en la mezquita de Medina para adyugarle por el pacto de los padres tras la agresión en al-Watir; sus versos —en palabras de Ibn Ishaq— estaban «entre los que agitaron la conquista de La Meca» {cite:ibn-hisham-saqqa 4/36}.
 
 ## El atractivo
 Amr ibn Salim estaba de pie en la mezquita recitando los versículos de su famoso [[work/amr-ibn-salim-istighatha|llamamiento]], entre ellos: "Oh Señor, adjuro a Muhammad / por el antiguo pacto de nuestros padres y su padre", pidiendo ayuda para Banu Ka'b y describiendo cómo se sorprendieron con al-Watir y murieron inclinándose y postrándose {cite:ibn-hisham-saqqa 4/36}.

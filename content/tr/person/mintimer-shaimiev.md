@@ -26,7 +26,7 @@ Sovyet Özerk Tataristan Cumhuriyeti'nin Aktanish bölgesindeki Anyakovo köyün
 
 ## Onurlar
 
-2007'de İslam'a Hizmet için Kral Faysal Ödülü'nü aldı ve 2017'de UNESCO Kültürlerarası Diyalog İyi Niyet Elçisi olarak atandı. Onurları arasında dört sınıflı Vatan Liyakat Nişanı ve 1966'da Lenin Nişanı bulunmaktadır. {cite:king-faisal-prize-laureates h-e-mintimer-sharipovich-shaimev} {cite:wikipedia-mintimer-shaimiev-en} [[award/king-faisal-prize|]]
+2007'de İslam'a Hizmet için Kral Faysal Ödülü'nü aldı ve 2017'de UNESCO Kültürlerarası Diyalog İyi Niyet Elçisi olarak atandı. Onurları arasında dört sınıflı Vatan Liyakat Nişanı ve 1966'da Lenin Nişanı bulunmaktadır. {cite:king-faisal-prize-laureates h-e-mintimer-sharipovich-shaimev} {cite:wikipedia-mintimer-shaimiev-en} 
 
 ## Dijital Varlık
 

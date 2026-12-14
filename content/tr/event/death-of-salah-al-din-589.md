@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/death-of-salah-al-din-589.md}
 ---
 ## Özet
-Salah al-Din Yusuf bin Eyyub [[person/salah-al-din-yusuf-ibn-ayyub|, İbn al-Athir'e göre 589 Hicri Sefer'inde Şam'da öldü. {cite:kamil-ibn-al-athir p. 224-225}]] [[place/damascus|]]
+Salah al-Din Yusuf bin Eyyub [[person/salah-al-din-yusuf-ibn-ayyub|, İbn al-Athir'e göre 589 Hicri Sefer'inde Şam'da öldü.]] {cite:kamil-ibn-al-athir p. 224-225} 
 
 ## Hastalığı
 İbn el-Athir, hacı karşılamaya gittiğini, ancak o gün geri döndüğünü ve ağır hastalandığını, sekiz gün kaldığını belirtir. {cite:kamil-ibn-al-athir p. 224-225}

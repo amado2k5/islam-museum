@@ -11,7 +11,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Eleme ve sınıflandırma
 Birçok ülkede yargıç olarak görev yaptı ve hukuk ilkeleri ve dalları üzerine eserler yazdı. Bunlar arasında: Al-Ahkam al-Sultaniyyah, Qawanun al-Wazir, Al-Hukm wa al-Amthal ve Al-Nukat fi al-Tafsir {cite:muntazam-ibn-al-jawzi}.
 
-Sultanlık [[work/al-ahkam-al-sultaniyya-mawardi|hükümleri]], dünya edebiyatı ve din [[work/adab-al-dunya-wal-din|]], Kur'an atasözleri [[work/amthal-al-quran-mawardi|ve]] Peygamberlik Figürleri [[work/alam-al-tubwa|{cite:kashf-zunun-furqan p. 518} kendisine]] atfedilir. Hacı Halife, kısaltılmış "Peygamberlik Figürleri"nin yirmi bir bölümden {cite:kashf-zunun-furqan p. 518} oluştuğunu belirtir.
+Sultanlık [[work/al-ahkam-al-sultaniyya-mawardi|hükümleri]], dünya edebiyatı ve din, Kur'an atasözleri [[work/amthal-al-quran-mawardi|ve]] Peygamberlik Figürleri {cite:kashf-zunun-furqan p. 518} kendisine atfedilir. Hacı Halife, kısaltılmış "Peygamberlik Figürleri"nin yirmi bir bölümden {cite:kashf-zunun-furqan p. 518} oluştuğunu belirtir.
 
 ## Kitaplarında söyle
 Kendisinden bildirildiğine göre, fıkıh eğitimini dört bin sayfaya çıkarmış ve ardından kırk sayfaya indirmiştir. 'Al-Mabsut Al-Hawi' ile kısaca 'Al-Iqna' {cite:muntazam-ibn-al-jawzi} anlam edilir.

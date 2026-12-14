@@ -11,4 +11,4 @@ Sünnet, penisin sünnet derisinin çıkarılmasıdır; bu, hukukçulara göre d
 
 ## Detaylar
 Sünnet, özgün hadislerde doğal eğilimin özelliklerinden biri olarak kabul edilir ve gelenekleri ile kutlama biçimleri Müslüman bölgeler arasında değişiklik gösterir {cite:sahih-al-bukhari}.
-Sünnetin girişi [[practice/khitan|]], Şeriat ve geleneklere göre yerini gösterir.
+Sünnetin girişi, Şeriat ve geleneklere göre yerini gösterir.

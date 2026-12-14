@@ -30,7 +30,7 @@ Bağımsızlıktan sonra Merkez Ulusal Komite üyesi oldu ve 3 Nisan 1950'de End
 
 ## Onurlar ve Ölüm
 
-1980 yılında İslam'a Hizmet Kral Faysal Ödülü'nü aldı; bu ödülü [[award/king-faisal-prize|Ebu el-Hasan Ali el-Nadvi ile paylaştı]]. {cite:wikipedia-king-faisal-prize-en} {cite:wikipedia-mohammad-natsir-en} Lübnan İslam Üniversitesi'nden (1967) ve iki Malezya üniversitesinden (1991) fahri doktora aldı ve 10 Kasım 2008'de Endonezya'nın ulusal kahramanı ilan edildi. 1993'te Cakarta'daki evinde vefat etti: makalenin giriş ve Wikidata'ya göre 6 Şubat'ta, ölüm ilanı bölümüne göre ise 14 Mart'ta. {cite:wikipedia-mohammad-natsir-en} {cite:wikidata-mohammad-natsir} [[person/abu-al-hasan-ali-nadwi|]]
+1980 yılında İslam'a Hizmet Kral Faysal Ödülü'nü aldı; bu ödülü [[award/king-faisal-prize|Ebu el-Hasan Ali el-Nadvi ile paylaştı]]. {cite:wikipedia-king-faisal-prize-en} {cite:wikipedia-mohammad-natsir-en} Lübnan İslam Üniversitesi'nden (1967) ve iki Malezya üniversitesinden (1991) fahri doktora aldı ve 10 Kasım 2008'de Endonezya'nın ulusal kahramanı ilan edildi. 1993'te Cakarta'daki evinde vefat etti: makalenin giriş ve Wikidata'ya göre 6 Şubat'ta, ölüm ilanı bölümüne göre ise 14 Mart'ta. {cite:wikipedia-mohammad-natsir-en} {cite:wikidata-mohammad-natsir} 
 
 ## Dijital Varlık
 

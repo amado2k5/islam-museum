@@ -18,7 +18,7 @@ Raşidun döneminde, Taif'in Thaqafileri el-Muhira ibn Şu'ba ve Al-Hajjaj ailes
 Thaqif, tarihçiler arasında 'müzakere edilen İslam' modelidir: kuşatma altında dönüştürülmüş, bu da sonraki nesillerin katılımının her zaman sadece baskı olmadığını—aksine ortak bir çıkarla sonuçlanan bir pazarlık olduğunu kanıtlamıştır {cite:watt-1956-medina}.
 
 ## Mühürlü nektarın önünde
-Adnanlı kabilelerin dağılımında, Al-Hareq al-Makhut, Thaqif'[[place/taif|in Taif]]'te ve Hawazin'in doğu Mekke'de, Awtas yakınlarında {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16} yaşadığını belirtir. Putlarda, Araplar [[object/al-lat|Manat'tan sonra Taif'teki Al-Lat'ı almışlardır {cite:mubarakpuri-raheeq p.35}]].
+Adnanlı kabilelerin dağılımında, Al-Hareq al-Makhut, Thaqif'[[place/taif|in Taif]]'te ve Hawazin'in doğu Mekke'de, Awtas yakınlarında {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16} yaşadığını belirtir. Putlarda, Araplar [[object/al-lat|Manat'tan sonra Taif'teki Al-Lat'ı almışlardır]] {cite:mubarakpuri-raheeq p.35}.
 
 ## Tomurcuklar için
 Thaqif, Taif'in kabilesi ve Kutsal Şehir'deki Qureyş'in müttefikiydi. Taif, göçten önce Peygamber'in oradaki kötü muamelesini duymuş, ardından Müslümanlar 630 yılında burayı kuşattı ve özel koşullar altında Din değiştirdi—böylece İslam'a giren son büyük kabile oldu.

@@ -10,7 +10,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 [[person/ibrahim|İbrahim]]'in [[person/hajar|eşi]] Hacer [[person/ismail|ve bebeği]] İsmail'in kutsal [[building/kaaba|evin]] yakınındaki barıklı bir vadide [[group/jurhum|yaşaması, Zemz']] in patlaması ve onun izniyle Jarhum'[[place/mecca|un inişi: Mekke'nin]] inişinin açıkta kalan mühürlü nektarda {cite:mubarakpuri-raheeq p.18} başladığı yer.
 
 ## Sebep
-İbrahim Mısır'dan Filistin'e döndü ve Allah ona Hacer İsmail'den bahşetti. Sara o kadar kıskandı [[person/sara|ki İbrahim, küçük oğlu {cite:mubarakpuri-raheeq p.18} ile birlikte İbrahim'i zorla oradan ayrılmaya zorladı {cite:sahih-al-bukhari 1/474-475}]].
+İbrahim Mısır'dan Filistin'e döndü ve Allah ona Hacer İsmail'den bahşetti. Sara o kadar kıskandı [[person/sara|ki İbrahim, küçük oğlu]] {cite:mubarakpuri-raheeq p.18} ile birlikte İbrahim'i zorla oradan ayrılmaya zorladı {cite:sahih-al-bukhari 1/474-475}.
 
 ## Konut
 İbrahim onları Hicaz'a götürdü ve o zamanlar sadece yerden yükselen tepe gibi yükseltilmiş olan Allah'ın evi yakınlarındaki barmaklı bir vadide yerleştirdi; bu vadide sağdan soldan taşkınlar onu ele geçiriyordu. Onları Caminin tepesindeki Zemzem üzerinde, Doha yakınlarında yerleştirdi. O zamanlar Mekke'de susuz kimse yoktu {cite:mubarakpuri-raheeq p.18} {cite:sahih-al-bukhari 1/474-475}. Hurma dolu bir çuval ve su dolu bir şişe koydu ve Filistin'e döndü {cite:mubarakpuri-raheeq p.18}.

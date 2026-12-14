@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yunus Suresi'nin 76 [[passage/quran-10|]]. ayeti, ki bu Mekke suresidir. {cite:tanzil-quran}
+Yunus Suresi'nin 76. ayeti, ki bu Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 109 ayetten 76. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

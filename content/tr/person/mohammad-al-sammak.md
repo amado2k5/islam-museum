@@ -14,7 +14,7 @@ Mohammed Al-Sammak, Kasım 2021'den beri Suudi vatandaşlığına sahip, Lübnan
 
 ## Erken yaşamı ve eğitimi
 
-[[place/bayrut|Arapça makale ve Wikidata'ya göre 1936'da Beyrut'ta, ödül sayfasına göre ise 1939'da doğdu. Maqasid İslami Hayır Kurumu'nun okullarında, ardından Beyrut Amerikan Üniversitesi ve Lübnan Amerikan Üniversitesi'nde eğitim gördü ve beşeri bilimler alanında fahri doktora unvanı aldı. {cite:wikipedia-mohammad-al-sammak-ar} {cite:king-faisal-prize-laureates mr-mohammad-al-sammak}]]
+Arapça makale ve Wikidata'ya göre 1936'da Beyrut'ta, ödül sayfasına göre ise 1939'da doğdu. Maqasid İslami Hayır Kurumu'nun okullarında, ardından Beyrut Amerikan Üniversitesi ve Lübnan Amerikan Üniversitesi'nde eğitim gördü ve beşeri bilimler alanında fahri doktora unvanı aldı. {cite:wikipedia-mohammad-al-sammak-ar} {cite:king-faisal-prize-laureates mr-mohammad-al-sammak}
 
 ## Gazetecilik ve Yazarlık
 
@@ -26,7 +26,7 @@ Ulusal İslam-Hristiyan Diyaloğu Komitesi Genel Sekreteri, Lübnan İslami Ruha
 
 ## Kral Faysal Ödülü
 
-2024 yılında İslam'a Hizmet Kral Faysal Ödülü'nü [[award/king-faisal-prize|aldı ve ödülün sayfasında, İslam-Hristiyan diyaloğuna erken ve devam eden katkıları, diyalog konferanslarına katılımı, hoşgörü ve barışı savunan kuruluşlara üyeliği ve başkanlığı ile kitaplarının ve araştırmalarının derinliği nedeniyle verildiği belirtilmektedir. {cite:king-faisal-prize-laureates mr-mohammad-al-sammak} {cite:wikipedia-mohammad-al-sammak-ar}]]
+2024 yılında İslam'a Hizmet Kral Faysal Ödülü'nü aldı ve ödülün sayfasında, İslam-Hristiyan diyaloğuna erken ve devam eden katkıları, diyalog konferanslarına katılımı, hoşgörü ve barışı savunan kuruluşlara üyeliği ve başkanlığı ile kitaplarının ve araştırmalarının derinliği nedeniyle verildiği belirtilmektedir. {cite:king-faisal-prize-laureates mr-mohammad-al-sammak} {cite:wikipedia-mohammad-al-sammak-ar}
 
 ## Dijital Varlık
 

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/event/killing-of-mutanabbi-354.md}
 ---
 ## Özet
-El-Mutanabbi [[person/al-mutanabbi|]] Bağdat'tan ayrılarak İran'a gitti, 'Adud al-Dawla'yı övdü ve bir süre onunla kaldı. Sonra Şiraz'dan dönerek Bağdat'a döndü ve Ramazan ayında ya da Şaban denilen Sha'ban yılında, 354 Hicri yılında el-Nu'maniyya yakınlarında öldürüldü. {cite:muntazam-ibn-al-jawzi j.7 p.36-37}
+El-Mutanabbi Bağdat'tan ayrılarak İran'a gitti, 'Adud al-Dawla'yı övdü ve bir süre onunla kaldı. Sonra Şiraz'dan dönerek Bağdat'a döndü ve Ramazan ayında ya da Şaban denilen Sha'ban yılında, 354 Hicri yılında el-Nu'maniyya yakınlarında öldürüldü. {cite:muntazam-ibn-al-jawzi j.7 p.36-37}
 
 ## Öldürülme sebebine dair açıklamalar
 İbn al-Jawzi üç görüş sunar. Birincisi, Arapların onu sahip olduğu büyük miktarda para nedeniyle öldürdüğüdür. İkincisi ise, 'Adud al-Dawla'nın onu öldürenler tarafından, bağışlarının cömert ama gösterişli olduğunu söylediği ve Seyf-dövle'nin doğal olarak para verdiği için öldürüldüğüdür. {cite:muntazam-ibn-al-jawzi j.7 p.36-37}

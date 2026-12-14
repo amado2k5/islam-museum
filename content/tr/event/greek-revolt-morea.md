@@ -13,6 +13,6 @@ El-Salabi, din adamlarının Büyük Fikir Topluluğu ile bağlantılı olduğun
 
 Osmanlılar kalelere çekildi, kaleler birer birer düştü. Yaklaşık üç hafta içinde isyancılar, aylarca direnen Tribolica kalesi hariç tüm Mura'yı kontrol altına aldı. Kitap, Osmanlı esirlerini öldürdüklerinden ve paralarını yağmaladıklarından bahseder. {cite:dawlat-uthmaniyya-salabi p.363-365}
 
-Patrikhane'ye yapılan baskın, kitaba göre Patrik [[person/gregorios-v-patriarch|Gregory'nin olaya karıştığını kanıtlayan belgeleri ortaya]] çıkardı ve Paskalya Günü'nde idam edildi. Sonra Sultan, [[person/ibrahim-pasha-misri|1240 Hicri'nde Nafrin'i ele geçiren ve 1241 Hicri'de Atina'ya giren Muhammed Ali'nin oğlu]] İbrahim Paşa'nın ordusunu çağırdı. {cite:dawlat-uthmaniyya-salabi p.363-365}
+Patrikhane'ye yapılan baskın, kitaba göre Patrik [[person/gregorios-v-patriarch|Gregory'nin olaya karıştığını kanıtlayan belgeleri ortaya]] çıkardı ve Paskalya Günü'nde idam edildi. Sonra Sultan, 1240 Hicri'nde Nafrin'i ele geçiren ve 1241 Hicri'de Atina'ya giren Muhammed Ali'nin oğlu İbrahim Paşa'nın ordusunu çağırdı. {cite:dawlat-uthmaniyya-salabi p.363-365}
 
 Bu, tek bir yazarın romanıdır ve Yunan olaylar anlatımı da dahil olmak üzere ek bir kaynak gerektirir.

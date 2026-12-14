@@ -14,7 +14,7 @@ Abdullah bin Omar Naseef (1358–1447 Hicri / 1939–2025 MS), Cidde'deki Kral A
 
 ## Erken yaşamı ve eğitimi
 
-[[place/jeddah|18 Jumada al-Awwal 1358 Hicri / 5 Temmuz 1939 Çarşamba günü Cidde'de doğdu ve okullarında eğitim gördü. Daha sonra King Saud Üniversitesi'nden (1384 Hicri) Kimya ve Jeoloji alanında onur derecesiyle lisans derecesi aldı ve Birleşik Krallık'taki Leeds Üniversitesi'nden Jeoloji alanında doktora (1391 Hicri / 1971 M.S.) aldı. {cite:wikipedia-abdullah-omar-nasseef-ar} {cite:king-faisal-prize-laureates h-e-dr-abd-allah-umar-nasif}]]
+18 Jumada al-Awwal 1358 Hicri / 5 Temmuz 1939 Çarşamba günü Cidde'de doğdu ve okullarında eğitim gördü. Daha sonra King Saud Üniversitesi'nden (1384 Hicri) Kimya ve Jeoloji alanında onur derecesiyle lisans derecesi aldı ve Birleşik Krallık'taki Leeds Üniversitesi'nden Jeoloji alanında doktora (1391 Hicri / 1971 M.S.) aldı. {cite:wikipedia-abdullah-omar-nasseef-ar} {cite:king-faisal-prize-laureates h-e-dr-abd-allah-umar-nasif}
 
 ## Üniversitede
 
@@ -28,7 +28,7 @@ Oxford İslam Araştırmaları Merkezi, Frankfurt'taki Arap ve İslam Bilimleri 
 
 ## Onurlar ve Ölüm
 
-1411 Hicri / 1991 yılında İslam'a Hizmet Kral Faysal Ödülü'nü ve 2004 yılında Birinci Sınıf Kral Abdülaziz Madalyası'nı aldı. {cite:king-faisal-prize-laureates h-e-dr-abd-allah-umar-nasif} {cite:wikipedia-abdullah-omar-nasseef-ar} 20 Rabi'el-Thani 1447 Hicri / 12 Ekim 2025 Pazar günü vefat etti. {cite:wikipedia-abdullah-omar-nasseef-ar} {cite:king-faisal-prize-laureates h-e-dr-abd-allah-umar-nasif} [[award/king-faisal-prize|]]
+1411 Hicri / 1991 yılında İslam'a Hizmet Kral Faysal Ödülü'nü ve 2004 yılında Birinci Sınıf Kral Abdülaziz Madalyası'nı aldı. {cite:king-faisal-prize-laureates h-e-dr-abd-allah-umar-nasif} {cite:wikipedia-abdullah-omar-nasseef-ar} 20 Rabi'el-Thani 1447 Hicri / 12 Ekim 2025 Pazar günü vefat etti. {cite:wikipedia-abdullah-omar-nasseef-ar} {cite:king-faisal-prize-laureates h-e-dr-abd-allah-umar-nasif} 
 
 ## Dijital Varlık
 

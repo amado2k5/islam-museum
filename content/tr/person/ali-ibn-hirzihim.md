@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ali-ibn-hirzihim.md}
 ---
 ## Özet
-Faslı bir hukukçu olan Ebu el-Hasan Ali bin Harzhum, [[work/tarif-al-ahya-bi-fadail-al-ihya|]] Abd al-Qadir al-Aidrus [[person/abd-al-qadir-ibn-shaykh-aydarus|'un]] "Ta'rif al-Ihya' bi Fada'il al-Ihya [[person/abdullah-al-yafii|" adlı risalesinde Abdullah ibn As'ad al-Yafi]]'i'yi "büyük şeyh imam" ve "ünlü Faslı hukukçu" olarak tanımlamıştır. {cite:ihya-kitab-al-shab-pts13-16 p. 779} Ünlü anlatıcı, [[work/ihya-ulum-al-din|dini bilimleri canlandırmayı]] reddetme ve ardından bundan vazgeçme hikayesini anlatmıştır. {cite:ihya-kitab-al-shab-pts13-16 p. 779} {cite:ihya-kitab-al-shab-pts13-16 p. 780}
+Faslı bir hukukçu olan Ebu el-Hasan Ali bin Harzhum, Abd al-Qadir al-Aidrus [[person/abd-al-qadir-ibn-shaykh-aydarus|'un]] "Ta'rif al-Ihya' bi Fada'il al-Ihya [[person/abdullah-al-yafii|" adlı risalesinde Abdullah ibn As'ad al-Yafi]]'i'yi "büyük şeyh imam" ve "ünlü Faslı hukukçu" olarak tanımlamıştır. {cite:ihya-kitab-al-shab-pts13-16 p. 779} Ünlü anlatıcı, [[work/ihya-ulum-al-din|dini bilimleri canlandırmayı]] reddetme ve ardından bundan vazgeçme hikayesini anlatmıştır. {cite:ihya-kitab-al-shab-pts13-16 p. 779} {cite:ihya-kitab-al-shab-pts13-16 p. 780}
 
 ## Yeniden canlandırmanın reddi
 Al-Yafi'i, Al-Aidrus tarafından aktarıldığı üzere, İbn Harzhum'un uyanışa son derece eleştirel olduğunu ve "itaatkâr ve itaatkâr konuşma" olduğunu belirtir; bu yüzden Cuma günü camide yakılırken elde ettiği kopyaların toplanmasını emretti. {cite:ihya-kitab-al-shab-pts13-16 p. 779}

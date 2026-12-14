@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-El-Şeyma bint El-Harit El-Seydiyye, Havizin Banu Said bin Bekir [[group/hawazin|'den bir]] kadındı ve Peygamber'in Helime el-Seydiyye evindeki koruyucu ailesinden kız kardeşiydi [[person/halima-al-sadiyya|]]; 8 Hicri yılında {cite:mubarakpuri-raheeq ص417} [[event/battle-of-hunayn|) Hunayn]] esaretinde yakalandı.
+El-Şeyma bint El-Harit El-Seydiyye, Havizin Banu Said bin Bekir [[group/hawazin|'den bir]] kadındı ve Peygamber'in Helime el-Seydiyye evindeki koruyucu ailesinden kız kardeşiydi; 8 Hicri yılında {cite:mubarakpuri-raheeq ص417} [[event/battle-of-hunayn|) Hunayn]] esaretinde yakalandı.
 
 ## Peygamberin Ona Onuru
 El-Şeyma, Hunayn'ın esirleri arasındaydı; onlar [[place/al-jirana|Al-Ca'ranah'ta hapsedildiler]]. Peygamber'e getirildiğinde kendini ona tanıttı ve Peygamber ona bir işaret verdi. Peygamber ona saygı gösterdi, pelerinini serdi, üzerine oturttu, sonra ona baktı ve halkına geri verdi {cite:mubarakpuri-raheeq ص417}.

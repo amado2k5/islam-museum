@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"İslam Soru-Cevaptır" (islamqa.info), Muhammed Salih El-Munjid [[person/muhammad-salih-al-munajjid|tarafından 1996 yılında başlatılan ve hâlâ onun genel gözetiminde faaliyet gösteren fetva, soru ve cevap için bir web sitesidir]]. {cite:wikipedia-islamqa-en} {cite:wikipedia-islamqa-ar} En erken çevrimiçi fetva hizmetlerinden biri olarak kabul edilir ve bazı alimler bunun ilk olabileceğini bile belirtir. {cite:wikipedia-islamqa-en}
+"İslam Soru-Cevaptır" (islamqa.info), Muhammed Salih El-Munjid tarafından 1996 yılında başlatılan ve hâlâ onun genel gözetiminde faaliyet gösteren fetva, soru ve cevap için bir web sitesidir. {cite:wikipedia-islamqa-en} {cite:wikipedia-islamqa-ar} En erken çevrimiçi fetva hizmetlerinden biri olarak kabul edilir ve bazı alimler bunun ilk olabileceğini bile belirtir. {cite:wikipedia-islamqa-en}
 
 ## Nedir
 Site, kendisini "İslam hakkında bir ansiklopedi" vizyonuyla bilimsel, eğitimsel ve misyonerlik alanında tanımlamaktadır; Müslümanlar ve diğerlerinden dini, psikolojik ve sosyal konularda sorular almaktadır. {cite:islamqa-about-us} Cevaplar numaralandırılmış ve tarihli olarak yayımlanmıştır; müze [[work/fatwa-islamqa-salawat-on-friday|, Peygamber Cuma namazına verilen yanıt]] gibi bazılarını korumaktadır. {cite:islamqa}

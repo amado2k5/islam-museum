@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 [[person/abd-allah-ibn-amir|Abdullah ibn Amir]], H. 30 yılında Horasan'ı işgal etti. {cite:futuh-buldan-maarif-1407}
 
 ## Kampanya
-Ziyad ibn Abi Sufyan Basra valiliğine atandı ve [[person/al-ahnaf-ibn-qays|el-Ahnaf ibn Kays]] veya Abdullah ibn Khazim onun öncü birliği olarak gönderildi. Tabasin barış antlaşmasını onayladı ve el-Ahnaf Kuhistan'a ilerledi [[place/quhistan|]]. Eftalitlerle karşılaştı ve onları yenerek şehri zorla ele geçirdi. Ayrıca onları kalelerine geri püskürttüğü ve ardından İbn Amir'in onlarla altı yüz bin dirhem karşılığında barış yaptığı da söylenir. {cite:futuh-buldan-maarif-1407}
+Ziyad ibn Abi Sufyan Basra valiliğine atandı ve [[person/al-ahnaf-ibn-qays|el-Ahnaf ibn Kays]] veya Abdullah ibn Khazim onun öncü birliği olarak gönderildi. Tabasin barış antlaşmasını onayladı ve el-Ahnaf Kuhistan'a ilerledi. Eftalitlerle karşılaştı ve onları yenerek şehri zorla ele geçirdi. Ayrıca onları kalelerine geri püskürttüğü ve ardından İbn Amir'in onlarla altı yüz bin dirhem karşılığında barış yaptığı da söylenir. {cite:futuh-buldan-maarif-1407}
 
 ## Diğer konumlar
 İbn Amir, Yezid el-Cerşi'yi Nişapur'daki Rüştak Zam'a gönderdi ve Yezid el-Cerşi orayı zorla ele geçirdi; ayrıca Bakharz ve Juwayn'ı da fethetti. Ayrıca Bişt, Aşband, Rakh, Zawa, Khawaf, Asbrain ve Arghyan'ı da fethetti. {cite:futuh-buldan-maarif-1407}

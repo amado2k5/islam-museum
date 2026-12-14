@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asbab-suqut-al-uquba.md}
 ---
 ## Özet
-[[person/al-allama-al-hilli|İbn al-Mutahhar al-Hilli]]'nin Osman ve diğer sahabelere yönelik eleştirilere yanıt verirken [[person/ibn-taymiyya|İbn Teymiyye]], [[work/minhaj-al-sunnah|Minhaj al-Sunnah'ta]] kapsamlı bir ilke sunar: [[concept/dhanb|tüm müminlerin günahları cezaya yol açar, ancak ahirette cehennemde ceza yaklaşık on nedenle önlenir. {cite:minhaj-sunna-shamela p. 1786}]]
+[[person/al-allama-al-hilli|İbn al-Mutahhar al-Hilli]]'nin Osman ve diğer sahabelere yönelik eleştirilere yanıt verirken [[person/ibn-taymiyya|İbn Teymiyye]], [[work/minhaj-al-sunnah|Minhaj al-Sunnah'ta]] kapsamlı bir ilke sunar: tüm müminlerin günahları cezaya yol açar, ancak ahirette cehennemde ceza yaklaşık on nedenle önlenir. {cite:minhaj-sunna-shamela p. 1786}
 
 ## Kuralın bağlamı
 İbn Teymiyye daha önce, Osman, Ali, Talha ve el-Zubeyr gibi büyük sahabelere günah işlemediğine şahitlik etmediğini; aksine, biri günah ederse Allah'ın onu ahirette cezalandırmayacağını ve cehenneme almayacağını söz vermiştir. Bunun yerine, ahiret cezası ya tövbe ile ya da birçok iyi davranışla ya da başka yollarla kaldırılacaktır. {cite:minhaj-sunna-shamela p. 1785} Bu bağlamda, Ammar ibn Yasir'in katili Ebu el-Ghadiyya olduğu ve İbn Hazm'ın da belirttiği gibi, Ridvan halkından olduğu söylenir. {cite:minhaj-sunna-shamela p. 1785}
@@ -20,7 +20,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 **Dördüncüsü: İnananların duası.** Ve sahabeler, Müslümanlar onlar için dua etmeye devam eder. {cite:minhaj-sunna-shamela p. 1799}
 
-**Beşincisi: Peygamber'in yaşamı boyunca ve ölümünden sonra dileği ve af dilemesi** ve [[concept/shafaa|Diriliş Günü'nde aracılığı. Sahabeler bu konuda en özel olanlardır. {cite:minhaj-sunna-shamela p. 1799}]]
+**Beşincisi: Peygamber'in yaşamı boyunca ve ölümünden sonra dileği ve af dilemesi** ve Diriliş Günü'nde aracılığı. Sahabeler bu konuda en özel olanlardır. {cite:minhaj-sunna-shamela p. 1799}
 
 **Altıncı: Ölen kişinin ölümünden sonra kendisine adanmış doğru işler, örneğin sadaka, hac ve oruç gibi şeyler için yapılanlar**. Onların gelişinde gerçek hadislerin kurulduğu belirtilir ve bu, bir çocuğun duası olan merhumun yaptığı eylemden şu hadisle ayırt edilir: "Ademin oğlu öldüğünde, üç kişi hariç amalları sona erer." {cite:minhaj-sunna-shamela p. 1799}
 

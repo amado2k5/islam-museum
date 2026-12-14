@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mekke'yi gören [[place/mecca|bir dağın]] eteklerinde [[event/khandama-skirmish|El-Khandama Muharebesi]] gerçekleşti. Fetih sabahı Majnabat Halid bin el-Velid [[person/khalid-ibn-al-walid|ile Qureyş ve Banu Bekir {cite:ibn-hisham-saqqa 4/49-50}]]) grubu arasında silahlı çatışmanın yaşandığı tek çatışmaydı.
+Mekke'yi gören [[place/mecca|bir dağın]] eteklerinde [[event/khandama-skirmish|El-Khandama Muharebesi]] gerçekleşti. Fetih sabahı Majnabat Halid bin el-Velid [[person/khalid-ibn-al-walid|ile Qureyş ve Banu Bekir]] {cite:ibn-hisham-saqqa 4/49-50}) grubu arasında silahlı çatışmanın yaşandığı tek çatışmaydı.
 
 ## Muharebe
 Safvan ibn Umayyah, İkrime ibn Abi Jahl ve Suhail ibn Amr, Kureyş ve Banu Bekir {cite:ibn-hisham-saqqa 4/49} ile savaşlarda dağda toplandılar. Halid'in cimri adamlarıyla karşılaştıklarında, sadece biraz direndiler. Yaklaşık on iki müşrikləri öldürüldü ve ardından yenildi, üç Müslüman şehit edildi {cite:ibn-hisham-saqqa 4/50}.

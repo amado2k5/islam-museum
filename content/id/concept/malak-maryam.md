@@ -14,7 +14,7 @@ Malaikat Maria adalah raja yang muncul kepadanya sebagai manusia dan memberinya 
 - [[passage/quran-19-17|Maria 17]] — dan dalam dirinya, kerajaan tampak kepadanya sebagai manusia yang sempurna {cite:tanzil-quran}.
 - [[passage/quran-19-18|Maria 18]], [[passage/quran-19-19|Maria 19]], [[passage/quran-19-20|Maria 20]], [[passage/quran-19-21|Maria 21]], Maria [[passage/quran-19-22|22]]: Dalam konteks kisah Maria dan Kabar Sukacita {cite:tanzil-quran}.
 - [[passage/quran-3-42|Al-Imran 42]] — dan di dalamnya terdapat kabar baik tentang Yesus {cite:tanzil-quran}.
-- [[passage/quran-3-43|Al-Imran 43]], [[passage/quran-3-44|Al-Imran 44]], [[passage/quran-3-45|Al-Imran 45]], [[passage/quran-3-46|Al-Imran 46]], Al-Imran 47 [[passage/quran-3-47|: Dalam konteks kisah Maria dalam Al-Imran {cite:tanzil-quran}]].
+- [[passage/quran-3-43|Al-Imran 43]], [[passage/quran-3-44|Al-Imran 44]], [[passage/quran-3-45|Al-Imran 45]], [[passage/quran-3-46|Al-Imran 46]], Al-Imran 47 [[passage/quran-3-47|: Dalam konteks kisah Maria dalam Al-Imran]] {cite:tanzil-quran}.
 
 ## Dalam Hadis
 - Dalam [[passage/quran-19-17|Maria 17]], "roh" kita bereinkarnasi kepadanya sebagai manusia — dan dalam interpretasi permintaan maaf itu, roh itu adalah Gabriel {cite:tafsir-ibn-kathir}.

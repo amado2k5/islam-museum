@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Fatimah bint Muhammad ibn Ahmed ibn Abi Ahmad al-Samarqandi, Hanefi bir hukukçu, [[person/ala-al-din-al-samarqandi|'Tuhfat al-Fuqaha'nın]] yazarı [[work/tuhfat-al-fuqaha|Ala al-Din al-Samarqandi]]'nin kızı ve '[[person/ala-al-din-al-kasani|Ala al-Din al-Kasani'nin eşi']] 'Al-Bada'i'nin [[work/badai-al-sanai|yazarıdır. {cite:badai-sanai-ilmiyya-v1 p.75} Buradaki raporları, çoğunlukla İbn al-'Adim'den iletilen Al-Bada'i baskısının editörlerinin girişinden alınmıştır. {cite:badai-sanai-ilmiyya-v1 p.75}]]
+Fatimah bint Muhammad ibn Ahmed ibn Abi Ahmad al-Samarqandi, Hanefi bir hukukçu, [[person/ala-al-din-al-samarqandi|'Tuhfat al-Fuqaha'nın]] yazarı [[work/tuhfat-al-fuqaha|Ala al-Din al-Samarqandi]]'nin kızı ve '[[person/ala-al-din-al-kasani|Ala al-Din al-Kasani'nin eşi']] 'Al-Bada'i'nin [[work/badai-al-sanai|yazarıdır.]] {cite:badai-sanai-ilmiyya-v1 p.75} Buradaki raporları, çoğunlukla İbn al-'Adim'den iletilen Al-Bada'i baskısının editörlerinin girişinden alınmıştır. {cite:badai-sanai-ilmiyya-v1 p.75}
 
 ## Ona öğret
 

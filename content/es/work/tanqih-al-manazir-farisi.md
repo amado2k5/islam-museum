@@ -12,7 +12,7 @@ El Tanqih al-Manazir es la revisión crítica de [[person/kamal-al-din-al-farisi
 
 ## Estructura y preguntas
 
-Russell describe siete libros revisados, una secuela y tres apéndices, con cuestiones relacionadas con halos, arcoíris, esferas ardientes, sombras, luz y eclipses. El modelo de arcoíris [[invention/farisi-water-sphere-rainbow|]] pertenece a la secuela: la obra completa no debe reducirse a un solo experimento, ni cada apéndice debe considerarse como un nombre alternativo. También se informan investigaciones oculares, presentadas no como anatomía moderna {cite:russell-faresi-iranica structure-and-optics}.
+Russell describe siete libros revisados, una secuela y tres apéndices, con cuestiones relacionadas con halos, arcoíris, esferas ardientes, sombras, luz y eclipses. El modelo de arcoíris pertenece a la secuela: la obra completa no debe reducirse a un solo experimento, ni cada apéndice debe considerarse como un nombre alternativo. También se informan investigaciones oculares, presentadas no como anatomía moderna {cite:russell-faresi-iranica structure-and-optics}.
 
 Una esfera llena de agua y una habitación oscura con una abertura modelan la gota. El arco primario tiene dos refracciones separadas por una reflexión interna, el secundario dos reflexiones. Sin embargo, la explicación del color falló. MacTutor también describe los límites adicionales del vidrio y la aproximación del autor. Estos límites no se borran para hacer del Tanqih una teoría espectral moderna {cite:russell-faresi-iranica rainbow} {cite:farisi-mactutor sphere-and-colours}.
 

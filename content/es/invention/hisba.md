@@ -50,7 +50,7 @@ La enciclopedia TDV recoge la opinión de algunos orientalistas, entre ellos Gau
 ## Lo que se construyó sobre ello
 - **El maestro omeya del mercado.** La oficina continuó bajo los omeyas; [[person/asim-al-ahwal|Asim al-Ahwal]] inspeccionó los pesos en el mercado de Kufa {cite:tdv-hisbe §history}.
 - **El muhtasib abasí.** En Bagdad en 157 H, y posteriormente un título fijo {cite:tdv-hisbe §history}.
-- **Los manuales de hisba.** Los juristas los escribieron para que los muhtasibs pudieran trabajar, entre ellos los libros de al-Shayzari e [[person/ibn-bassam|Ibn Bassam]], Ma'alim al-Qurba [[work/maalim-al-qurba-fi-ahkam-al-hisba|de Ibn al-Ukhuwwa y]] el al-Hisba fi al-Islam ([[work/al-hisba-fi-al-islam|{cite:tdv-hisbe §history} {cite:maalim-qurba-edition-1976 p. 6}]]) de Ibn Taymiyya.
+- **Los manuales de hisba.** Los juristas los escribieron para que los muhtasibs pudieran trabajar, entre ellos los libros de al-Shayzari e [[person/ibn-bassam|Ibn Bassam]], Ma'alim al-Qurba [[work/maalim-al-qurba-fi-ahkam-al-hisba|de Ibn al-Ukhuwwa y]] el al-Hisba fi al-Islam ({cite:tdv-hisbe §history} {cite:maalim-qurba-edition-1976 p. 6}) de Ibn Taymiyya.
 - **El ihtisab-otomano.** La entrada de TDV lo trata en su sección otomana, impresa en vol. 18, pp. 143–145 {cite:tdv-hisbe §history}.
 - **En los reinos cruzado y español.** El cargo pasó al Reino cruzado de Jerusalén y a los reinos españoles. Allí el encargado del mercado era llamado *çavaçoque* o *zabazoque*, de sahib al-suq, y *mathesseb*, de muhtasib. El español sigue llamando *almotacén* {cite:tdv-hisbe §history} a un inspector de pesas y medidas.
 

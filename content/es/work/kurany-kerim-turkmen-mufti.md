@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 # Kurany Kerim. Türkmen dilinde (Dirección del Muftí de Turkmenistán)
 
 ## Resumen
-*Kurany Kerim. Türkmen dilinde* es una traducción turcomana de los significados del Corán [[work/quran|]] publicada por la Dirección del Muftí de Turkmenistán, editada por primera vez en 2006 como traducción oficial; actualmente goza de un dominio casi absoluto entre los lectores turcomanos, tanto dentro como fuera del país. {cite:gloqur-turkmen-mufti}
+*Kurany Kerim. Türkmen dilinde* es una traducción turcomana de los significados del Corán publicada por la Dirección del Muftí de Turkmenistán, editada por primera vez en 2006 como traducción oficial; actualmente goza de un dominio casi absoluto entre los lectores turcomanos, tanto dentro como fuera del país. {cite:gloqur-turkmen-mufti}
 
 ## Lo que vino antes
 Una de las primeras traducciones al turcomano apareció en Ashgabat en 1995 en escritura cirílica, realizada por Atamyrat Atabayev y Devletmyrat Kerimov, basada en otras traducciones en lugar del árabe, y nunca se popularizó. {cite:gloqur-turkmen-mufti} A finales de la década de 1990, el gobierno patrocinó una segunda, principalmente del árabe, del erudito Hojja-Ahmed Orazgilidzhev; fue prohibida después de un comentario suyo en una transmisión pública, y los informes locales dicen que sus 40.000 copias fueron quemadas en marzo de 2000. {cite:gloqur-turkmen-mufti}

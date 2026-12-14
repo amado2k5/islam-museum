@@ -16,7 +16,7 @@ Bu ders, teknikler, malzemeler ve araçlar için doğru kelime dağarcığını 
 Bir kelime seçin ve kaydı okumamış bir meslektaşınız için iki cümleyle açıklayın. Sonra cümlelerinizi kayıtta gözden geçirin.
 
 ## derinleşmek
-Hattatın ölçeği kalemle başlar. [[job/calligrapher|Kayıtta bir harf, kalemin tüm nozuluyla kağıda çizilen belirli bir şekil veya kare olan noktalarla ölçülür, çizgiler ise 'cetvel' {cite:tdv-hat p.427-437} adı verilen bir araçla ayarlanır. Ansiklopedi, kalemin başlığının yaklaşık bir boyutunu belirtir: Naskh, Rayhani ve Ruqa' için yaklaşık bir milimetre, üçüncü, yorum, doğrulayıcı ve imza için yaklaşık iki ila iki buçuk milimetre {cite:tdv-hat p.427-437}]].
+Hattatın ölçeği kalemle başlar. Kayıtta bir harf, kalemin tüm nozuluyla kağıda çizilen belirli bir şekil veya kare olan noktalarla ölçülür, çizgiler ise 'cetvel' {cite:tdv-hat p.427-437} adı verilen bir araçla ayarlanır. Ansiklopedi, kalemin başlığının yaklaşık bir boyutunu belirtir: Naskh, Rayhani ve Ruqa' için yaklaşık bir milimetre, üçüncü, yorum, doğrulayıcı ve imza için yaklaşık iki ila iki buçuk milimetre {cite:tdv-hat p.427-437}.
 
 ## Bunu nasıl biliyoruz?
 Teraziler tek bir kaynaktan gelir; TDV ansiklopedisinde yazı yazısı yazılmış bir yazı kaydı ve bu kayıt sadece kalemin nozulunun genişliği için yaklaşık bir ölçü verir {cite:tdv-hat p.427-437}. Aynı kayıtta zanaatkarlığın öğretmenler ve öğrenciler zincirinden, okullar ve mahkeme ofislerinden geçerek, ardından lisans {cite:tdv-hattat p.493-499} {cite:tdv-hat p.427-437} olarak aktarıldığı belirtilir. Kalemin terimleri bir ansiklopedide kaydedilirken, onu öğreten öğretim öğretmenden öğrenciye geçiş olarak tanımlanır.

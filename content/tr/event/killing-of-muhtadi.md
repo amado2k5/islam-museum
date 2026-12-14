@@ -18,4 +18,4 @@ Al-Mas'udi, Baykyal'ın Samarra köprüsünde el-Mühtadi ile büyük bir savaş
 255 Hicri ile 256 H arasındaki kaynaklar arasındaki fark, tercih için ek bir kaynak gerektirir.
 
 ## Yacoubi'de
-El-Ya'kubi, [[person/al-yaqubi|Al-Muhtadi'nin yaralandıktan sonra, avukat Ahmed bin Cumila adında bir adamın evine girene kadar gittiğini anlatır. Onu kovaladılar, aldılar, taşıdılar ve yaraları kanamaya başladı. Kendini kurtarmasını istediler, ama o reddetti. İki gün sonra öldü ve Salı günü, 256 Hicri yılında, Recep'ten on dört gece kala öldü. Halifeliği bir yıl on bir gün sürdü. El-Mu'tamid 'ala Allah, öldürüldüğü gün itaat yemini etti. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 619}]]
+El-Ya'kubi, Al-Muhtadi'nin yaralandıktan sonra, avukat Ahmed bin Cumila adında bir adamın evine girene kadar gittiğini anlatır. Onu kovaladılar, aldılar, taşıdılar ve yaraları kanamaya başladı. Kendini kurtarmasını istediler, ama o reddetti. İki gün sonra öldü ve Salı günü, 256 Hicri yılında, Recep'ten on dört gece kala öldü. Halifeliği bir yıl on bir gün sürdü. El-Mu'tamid 'ala Allah, öldürüldüğü gün itaat yemini etti. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 619}

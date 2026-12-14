@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Francisco de Almeida — Al-Salabi'nin metninde "Alvens de Almeida" — Hint Okyanusu'ndaki Portekiz filosunun komutanı {cite:dawlat-uthmaniyya-salabi p. 195}.
 
 ## dev
-Kitap, filosunun [[person/husayn-al-kurdi|914 Hicri / 1508 M.S. Memlük seferinin komutanı Hüseyin el-Kurdi ile karşılaştığını ve bunun Müslümanların zaferle sonuçlandığını bildirir. Portekizliler daha sonra kuvvetlerini güçlendirip kontrolü yeniden ele geçirerek]] 915 Hicri / 1509 M.S. {cite:dawlat-uthmaniyya-salabi p. 195} yılında ünlü [[event/battle-of-diu-915|Diu Muharebesi]]'nde Memlük filosunu yendikleri belirtilir.
+Kitap, filosunun 914 Hicri / 1508 M.S. Memlük seferinin komutanı Hüseyin el-Kurdi ile karşılaştığını ve bunun Müslümanların zaferle sonuçlandığını bildirir. Portekizliler daha sonra kuvvetlerini güçlendirip kontrolü yeniden ele geçirerek 915 Hicri / 1509 M.S. {cite:dawlat-uthmaniyya-salabi p. 195} yılında ünlü [[event/battle-of-diu-915|Diu Muharebesi]]'nde Memlük filosunu yendikleri belirtilir.

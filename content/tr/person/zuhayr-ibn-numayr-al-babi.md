@@ -7,7 +7,7 @@ status: {review: draft}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/zuhayr-ibn-numayr-al-babi.md}
 ---
 ## Özet
-Vaiz ve koruyucu Ebu Abd al-Rahman Zuhayr ibn Numaym al-Babi, sabır ve kesinlikle ezildi, zafer ve güçlenmeyle desteklendi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'eym, onun hakkında ']] Hilyat al-Awliya [[work/hilyat-al-awliya|'nın (basılı biyografi 513) onuncu cildine, sayfa 147-150'de yazar ve sıralaması 514'tür. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/148} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/149} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/150}]]
+Vaiz ve koruyucu Ebu Abd al-Rahman Zuhayr ibn Numaym al-Babi, sabır ve kesinlikle ezildi, zafer ve güçlenmeyle desteklendi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'eym, onun hakkında ']] Hilyat al-Awliya 'nın (basılı biyografi 513) onuncu cildine, sayfa 147-150'de yazar ve sıralaması 514'tür. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/148} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/149} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/150}
 
 ## Sabır ve kesinlik
 Ahmed bin Asim, Zuhayr bin Numaym'ın şöyle dediğini anlatır: Bu iş ancak iki şeyle gerçekleştirilebilir: sabır ve kesinlik. Eğer kesinlik varsa ve sabır yoksa, tamamlanmış değildir; sabır ve kesinlik yoksa, tamamlanmış değildir. Ebu el-Derda onlara iki dönüm araziyi kazdığı bir örnek verdi: biri oturursa, diğeri oturur. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}

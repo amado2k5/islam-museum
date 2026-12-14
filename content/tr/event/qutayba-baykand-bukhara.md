@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 [[person/qutayba-ibn-muslim|Kuteybe ibn Müslim]], Hicri 87 yılında [[person/nizak|Nizak ile birlikte Bikand'ı]] fethetti, ardından Buhara'yı ele geçirdi ve Toharistan'da Nizak'ı öldürdü. Bu, el-Baladhuri tarafından rivayet edilmiştir ve el-Sallabi, savaşın o kadar uzun sürdüğünü, el-Haccac'ın ordu için dua istemek üzere çeşitli bölgelere mektup yazdığını ekler. {cite:futuh-buldan-maarif-1407} {cite:salabi-umayyad-state-2020 p.90-91}
 
 ## Pickend
-El-Baladhuri, Kuteybe'nin Zam'dan Paykand'a [[place/baykand|]], yani Buhara'nın nehre en yakın şehrine geçtiğini belirtir. Şehrin sakinleri ona ihanet ederek Soğdlulardan yardım istediler, bu yüzden Kuteybe onlarla savaştı ve onları kuşattı. Daha sonra Soğdlular barış istediler ve Kuteybe şehri zorla ele geçirdi. {cite:futuh-buldan-maarif-1407}
+El-Baladhuri, Kuteybe'nin Zam'dan Paykand'a, yani Buhara'nın nehre en yakın şehrine geçtiğini belirtir. Şehrin sakinleri ona ihanet ederek Soğdlulardan yardım istediler, bu yüzden Kuteybe onlarla savaştı ve onları kuşattı. Daha sonra Soğdlular barış istediler ve Kuteybe şehri zorla ele geçirdi. {cite:futuh-buldan-maarif-1407}
 
 ## Tomshekt, Karminya ve Buhara
 Kuteybe, Hicri 88 yılında Tumşukt ve Kerminiye'yi fethetti ve kardeşi [[person/bashshar-ibn-muslim|Beşar ibn Müslim'i Merv'de vekili olarak atadı]]. Daha sonra Buhara'yı fethetti ve antlaşma yoluyla ele geçirdi. {cite:futuh-buldan-maarif-1407}

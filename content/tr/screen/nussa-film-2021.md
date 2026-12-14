@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"Nusa: Film", Endonezya tarafından üretilen 2021 yapımı bir çocuk filmidir. En öne çıkan oyuncuları [[person/muzakki-ramdhan|arasında None]], None [[person/fenita-arie|, None]], None, [[person/ali-fikry|None]], Hiçbiri [[person/alex-abbad|ve]] Hiçbiri yer alır. [[person/maudy-koesnaedi|Nusa serisinin Endonezya film uyarlaması, Vezenema ve The Little Giants tarafından üretilen Nusa dizisinin Endonezya film uyarlaması, Nusa'nın bilimsel bir yarışmasını takip eder ve babasının vefatından sonra ailesini keşfeder. {cite:wikidata} {cite:imdb}]]
+"Nusa: Film", Endonezya tarafından üretilen 2021 yapımı bir çocuk filmidir. En öne çıkan oyuncuları [[person/muzakki-ramdhan|arasında None]], None [[person/fenita-arie|, None]], None, [[person/ali-fikry|None]], Hiçbiri [[person/alex-abbad|ve]] Hiçbiri yer alır. Nusa serisinin Endonezya film uyarlaması, Vezenema ve The Little Giants tarafından üretilen Nusa dizisinin Endonezya film uyarlaması, Nusa'nın bilimsel bir yarışmasını takip eder ve babasının vefatından sonra ailesini keşfeder. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
 Eser, verileri ve dış bağlantılarıyla birlikte sergi salonu dizininde kayıtlıdır.

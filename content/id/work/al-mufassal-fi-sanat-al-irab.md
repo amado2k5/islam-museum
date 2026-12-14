@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Ringkasan
 
-"Al-Mufassal fi San'at al-I'rab" adalah sebuah buku tata bahasa Arab, yang dikaitkan dengan Al-Zamakhshari dalam ringkasan penelitian yang diserahkan ke museum [[person/al-zamakhshari|]]. Halaman ini menentukan posisinya di antara buku-buku yang paling banyak dikutip dalam ilmu Arab: pengetahuan, penulis, dan sejarahnya seperti yang disebutkan dalam ringkasan, kehadirannya di Perpustakaan Komprehensif, dan apa yang belum diketahui tentang dirinya di sini.
+"Al-Mufassal fi San'at al-I'rab" adalah sebuah buku tata bahasa Arab, yang dikaitkan dengan Al-Zamakhshari dalam ringkasan penelitian yang diserahkan ke museum. Halaman ini menentukan posisinya di antara buku-buku yang paling banyak dikutip dalam ilmu Arab: pengetahuan, penulis, dan sejarahnya seperti yang disebutkan dalam ringkasan, kehadirannya di Perpustakaan Komprehensif, dan apa yang belum diketahui tentang dirinya di sini.
 
 ## Penulis dan Sejarah
 

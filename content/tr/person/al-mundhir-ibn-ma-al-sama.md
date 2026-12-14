@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mazdaki okuluna Qubad ibn Fairuz [[place/al-hira|'un davet ettiği ancak gayret ve gururu kabul etmediği el-Hirah]] el-Lakhmi'nin kralı Al-Mundhir ibn Ma' al-Sama' onu görevden aldı ve yerine [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]] atadı, ardından [[person/khosrow-i-anushirvan|Khosrow onu Anuşirvan]]'a {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32} geri verdi.
+Mazdaki okuluna Qubad ibn Fairuz 'un davet ettiği ancak gayret ve gururu kabul etmediği el-Hirah el-Lakhmi'nin kralı Al-Mundhir ibn Ma' al-Sama' onu görevden aldı ve yerine [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]] atadı, ardından [[person/khosrow-i-anushirvan|Khosrow onu Anuşirvan]]'a {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32} geri verdi.
 
 ## Mazdakiya
 Qubd'un saltanatı sırasında [[person/mazdak|Mazdak]] ortaya çıktı ve ahlaksızlığa çağrıda bulundu. Kubad ve birçok tebaası onu takip etti. Sonra el-Mundhir'e bu mezhebi seçmesi ve takip etmesi için çağrıda bulundu, ancak Mazdak reddetti, bu yüzden daveti kabul ettikten sonra onu görevden aldı ve el-Harit ibn Amr ibn Hujar al-Kindi'yi atadı {cite:mubarakpuri-raheeq p.26}.

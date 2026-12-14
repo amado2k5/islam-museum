@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Ringkasan
 
-[[work/al-naf-al-amm-shatir|Manfaat umum menggunakan seperempat lengkap]]. Risalah Ibn al-Shatir [[person/ibn-al-shatir|]] tentang penggunaan [[invention/shatir-complete-quadrant|seperempat lengkap]]. Muammar Dizer menyebutnya dalam karyanya, sementara Osama Fathi Imam menjelaskan struktur ilmiah dan pendidikannya dalam pengantar suntingannya. Definisi ini didasarkan pada dua teks yang dapat dibaca ini, bukan pada pemeriksaan naskah atau verifikasi Arab lengkap {cite:tdv-ibn-shatir-dizer work6} {cite:fathi-perfect-quadrant-2015 introduction}.
+[[work/al-naf-al-amm-shatir|Manfaat umum menggunakan seperempat lengkap]]. Risalah Ibn al-Shatir tentang penggunaan [[invention/shatir-complete-quadrant|seperempat lengkap]]. Muammar Dizer menyebutnya dalam karyanya, sementara Osama Fathi Imam menjelaskan struktur ilmiah dan pendidikannya dalam pengantar suntingannya. Definisi ini didasarkan pada dua teks yang dapat dibaca ini, bukan pada pemeriksaan naskah atau verifikasi Arab lengkap {cite:tdv-ibn-shatir-dizer work6} {cite:fathi-perfect-quadrant-2015 introduction}.
 
 ## Batas Mesin dan Klaim
 

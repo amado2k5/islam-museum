@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-arabiyya-fi-algeria.md}
 ---
 ## Özet
-Bu sayfa, Cezayir'deki Arapça'nın [[language/arabic|]] durumunu [[place/algeria|ve Cezayir hakkında İngiliz Ansiklopedisi'nin diller bölümünde ve 'Facts of the World' kitabındaki Cezayir sayfasında belirtildiği şekliyle sunmaktadır. Her ifade kendi sayfasına atfedilir ve iki kaynak farklılık gösterdiğinde birlikte bahsedilir. Anayasa kararının orijinal dilindeki metni, müzenin sayfada doğrulamadığı bir araştırma özetinde yer aldığı için eklenmiştir]].
+Bu sayfa, Cezayir'deki Arapça'nın durumunu ve Cezayir hakkında İngiliz Ansiklopedisi'nin diller bölümünde ve 'Facts of the World' kitabındaki Cezayir sayfasında belirtildiği şekliyle sunmaktadır. Her ifade kendi sayfasına atfedilir ve iki kaynak farklılık gösterdiğinde birlikte bahsedilir. Anayasa kararının orijinal dilindeki metni, müzenin sayfada doğrulamadığı bir araştırma özetinde yer aldığı için eklenmiştir.
 
 ## Resmi statü
 Ansiklopedi, Arapça'nın 1990 yılında {cite:britannica-algeria-languages} Cezayir'in resmi ulusal dili olduğunu belirtir ve Amazigh'i 2016'da şu şekilde resmileştirir. 'Facts of the World' adlı kitapta şöyle denir: Arapça resmidir, Fransızca iletişim dilidir ve Amazigh resmi {cite:cia-factbook-algeria}. Ansiklopedi, Cezayir'i Arapça'nın resmi olduğu ülkeler ile Amazigh {cite:britannica-semitic-languages} arasındaki semitik diller maddesine yerleştirir. Kaynaklar resmi statüde hemfikirdir ve resmi tarihi belirtir, ancak kitap bu tarihi belirtmez.

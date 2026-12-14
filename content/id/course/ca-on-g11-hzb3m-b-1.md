@@ -33,4 +33,4 @@ Alasan Miskawayh membaca sejarah adalah karena "urusan dunia serupa." Ambil sika
 - [[concept/ilm-al-kalam|Teologi]]: Presentasi Ahmad Amin tentang isu-isu aljabar dan kehendak bebas.
 
 ## Coba ini
-Baca buku catatan Kalam [[concept/ilm-al-kalam|]]. Tulislah pertanyaan besar tentang pilihan manusia, yang Anda sebut frasa "masalah aljabar dan pilihan," dan beri label bidang filsafat tempat dia berada.
+Baca buku catatan Kalam. Tulislah pertanyaan besar tentang pilihan manusia, yang Anda sebut frasa "masalah aljabar dan pilihan," dan beri label bidang filsafat tempat dia berada.

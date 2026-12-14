@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/amr-nahy.md}
 ---
 ## Özet
-İbn Receb, [[person/ibn-rajab|Ebu Hureyre'nin hadisi 'Cami' el-Ulum ve el-Hikam'da yasağın kaçınma ve yeteneğine göre emrederek itaat edildiğini açıklar. Bunu, yanlış olanı değiştirmekle ilgili Ebu Seyid el-Hudri'nin hadisiyle ilişkilendirir. {cite:ibn-rajab-jami-ulum-hikam p.218-222} {cite:ibn-rajab-jami-ulum-hikam p.698-699}]]
+İbn Receb, Ebu Hureyre'nin hadisi 'Cami' el-Ulum ve el-Hikam'da yasağın kaçınma ve yeteneğine göre emrederek itaat edildiğini açıklar. Bunu, yanlış olanı değiştirmekle ilgili Ebu Seyid el-Hudri'nin hadisiyle ilişkilendirir. {cite:ibn-rajab-jami-ulum-hikam p.218-222} {cite:ibn-rajab-jami-ulum-hikam p.698-699}
 
 ## Komuta ve yasak
 Hadis metni, Peygamber'in yasakladığı şeylerden kaçınılır ve emrettiği her şeyin mümkün olduğunca yapılmasıdır. İbn Receb'e göre sebep, Hac zorunlu olduğunda bir soruya sorulmasıdır: Bir yıl yedi mi? Bunu üç kez söyledi. Peygamber şöyle cevap verdi: 'Evet deseydi, bu zorunlu olurdu, ama onlar bunu yapamazdı.' {cite:ibn-rajab-jami-ulum-hikam p.218-222}

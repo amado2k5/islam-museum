@@ -19,4 +19,4 @@ El-Süyuti, Yezid'in yılın Rabi'd-Awwal döneminin ortasında öldüğünü, h
 Olay tarihi türetilmiş bir dönüşüm olarak dönüştürülür. Varlık verisi, burada cümlelere atfedilmeyen iki başka kaynağı belirtir, bu yüzden haber için ek bir kaynak gerekir.
 
 ## Al-Dinawari'de
-El-Dinaweri, [[person/abu-hanifa-al-dinawari|el-Hüseyin bin Numayr'ın Ebu Kubeylere mancınıklar yerleştirip camiye attığını anlatır. Yezid, ölümünü duyunca ateşkes istedi ve kapılar çevre dolaşması için açıldı. Gizlice İbn el-Zubeyr'e onu Levant'a götürüp orada bağlılık yemini etmesini teklif etti, ancak İbn el-Zubeyr reddetti ve açıkça cevap verdi. {cite:akhbar-tiwal-amir p. 267} {cite:akhbar-tiwal-amir p. 268}]]
+El-Dinaweri, el-Hüseyin bin Numayr'ın Ebu Kubeylere mancınıklar yerleştirip camiye attığını anlatır. Yezid, ölümünü duyunca ateşkes istedi ve kapılar çevre dolaşması için açıldı. Gizlice İbn el-Zubeyr'e onu Levant'a götürüp orada bağlılık yemini etmesini teklif etti, ancak İbn el-Zubeyr reddetti ve açıkça cevap verdi. {cite:akhbar-tiwal-amir p. 267} {cite:akhbar-tiwal-amir p. 268}

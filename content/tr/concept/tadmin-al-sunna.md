@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-[[concept/ajir|bir işçinin, örneğin terzi, yüncü, boyacı, çamaşırcı, kuyumcu ve dokumacının, ücretlerinin]] garanti altına alınması meselesine zanaatkarların da dahil edilmesi : Mallar, kendi kusuru olmaksızın, onun elindeyken kaybolursa, bundan sorumlu tutulur mu? Bu [[work/kitab-al-umm|]], [[person/al-shafii|Şafiî'nin]] [[work/ikhtilaf-al-iraqiyyin|Iraklıların]] Umm'dan Farklılıkları adlı kitabında ilk olarak bahsettiği şeydir. {cite:kitab-al-umm-wafa-v8 p.217}
+bir işçinin, örneğin terzi, yüncü, boyacı, çamaşırcı, kuyumcu ve dokumacının, ücretlerinin garanti altına alınması meselesine zanaatkarların da dahil edilmesi: Mallar, kendi kusuru olmaksızın, onun elindeyken kaybolursa, bundan sorumlu tutulur mu? Bu, [[person/al-shafii|Şafiî'nin]] [[work/ikhtilaf-al-iraqiyyin|Iraklıların]] Umm'dan Farklılıkları adlı kitabında ilk olarak bahsettiği şeydir. {cite:kitab-al-umm-wafa-v8 p.217}
 
 ## Kitapta anlatılan sözler
 

@@ -12,7 +12,7 @@ Al-Baladhuri, Maymun bin Mihran'dan, Ebu Ubeyde'nin ölümünden sonra tüm adan
 Süleyman bin Ata, Ebu Ubeyde'nin Iyad'ı adaya gönderdiğini ve orada öldüğünü, bu yüzden Ömer'in onu oraya atadığını söyledi. El-Beydri'ye göre en güvenilir kaynak olan el-Vakidi ise, Ebu Ubeyde'nin 18 Hicri yılında Amwas vebası sırasında öldüğüne ve İyad'ın yerine geçtiğine inanır. [[person/umar-ibn-al-khattab|Ömer'in mektubu]] ona ulaştı ve onu Homs, Kasrin ve adanın valisi olarak atadı. {cite:futuh-buldan-maarif-1407 p.236}
 
 ## Güzergah
-İyad, [[place/jazira|18 H yılının ortasında, beş bin hicride, Şaban ortasında Perşembe]] günü El-Cezire'ye yürüdü. Önünde [[person/maysara-ibn-masruq|Maysarah ibn Masruq al-Absi]], sağında [[person/said-ibn-amir-al-jumahi|Saeed ibn Amir al-Jumahi]], solunda [[person/safwan-ibn-al-muattal|ise Safwan ibn al-Mu'tal al-Sulami]] vardı. [[person/khalid-ibn-al-walid|Halid bin el-Velid'in]] solda olduğu söylenir. Ayrıca Halid'in 21 Hicri'de orada ölene kadar Humus'ta kaldığı ve Medine'de öldüğü söylenir. {cite:futuh-buldan-maarif-1407 p.237}
+İyad, 18 H yılının ortasında, beş bin hicride, Şaban ortasında Perşembe günü El-Cezire'ye yürüdü. Önünde [[person/maysara-ibn-masruq|Maysarah ibn Masruq al-Absi]], sağında [[person/said-ibn-amir-al-jumahi|Saeed ibn Amir al-Jumahi]], solunda [[person/safwan-ibn-al-muattal|ise Safwan ibn al-Mu'tal al-Sulami]] vardı. [[person/khalid-ibn-al-walid|Halid bin el-Velid'in]] solda olduğu söylenir. Ayrıca Halid'in 21 Hicri'de orada ölene kadar Humus'ta kaldığı ve Medine'de öldüğü söylenir. {cite:futuh-buldan-maarif-1407 p.237}
 
 Fetih, Levant'ın fethinin [[event/conquest-of-syria|bir parçasıdır]]. Tarih romandan türetilmiştir.
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Özet
 El-Baladhuri, Abdullah ibn Salih'ten Berberilerin kendilerini Barr ibn Kays'ın oğlu olarak iddia ettiğini anlatır. Sonra bunu reddeder ve Tanrı'nın Kays'a Barr adında bir oğul vermediğini söyler. Aksine, Davud'un savaştığı zorbalar arasındaydılar. Evleri zamanla Filistin'de kurulmuş, sonra Mağrip'e gelip orada çoğalmışlardır. {cite:ansab-al-ashraf p.8}
 
-Bunlar arasında, Cyrenaica'daki ahit halkı Lauwata [[place/barqa|]] ve Amr ibn al-As'ın Antabolus'taki vaazında dışlananlar vardır. {cite:futuh-buldan-maarif-1407 p.315}
+Bunlar arasında, Cyrenaica'daki ahit halkı Lauwata ve Amr ibn al-As'ın Antabolus'taki vaazında dışlananlar vardır. {cite:futuh-buldan-maarif-1407 p.315}
 
 ## Kökenleri başka bir anlatıya dayanır
 Al-Baladhuri'ye göre, Berberiler Amalekliler arasındadır, bir söze göre. Taba', diğer adıyla Afriqis ibn Qays ibn Sayfi al-Himyari, İfrikiyaya saldırmış, fethetmiş ve onun adını almıştır. Bu Amaleklilerin 'Kaç Berberi var?' dediklerini duymuştur, bu yüzden onlara Barbarlar denmiştir. Onlarla birlikte Himyar'dan gelen Banu Sanhaja ve Katama yaşamıştır. {cite:ansab-al-ashraf p.8}

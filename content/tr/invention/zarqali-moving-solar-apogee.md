@@ -30,7 +30,7 @@ Bu bağlam, astronomik tabloların her parçasını yeni kılmaz, ne de öncüll
 
 ## Hikaye
 
-El-Zarqali, gazetecilik kariyerine alet yapımcısı ve gravürcü olarak başladı ve Toledo'daki bilim camiasında çalıştı [[place/tulaytula|]]. Buig, El-Marakuşi'nin 1061 yılında orada gözlem yaptığını söylediğini aktarır ve İbn El-Haytham ona yirmi beş yıllık güneş gözlemi atfeder; bu, burada gördüğümüz gözlem günlüğü değil, modern biyografide aktarılan bir tanıklıktır {cite:zarqali-puig-bea pp.1258–1260}.
+El-Zarqali, gazetecilik kariyerine alet yapımcısı ve gravürcü olarak başladı ve Toledo'daki bilim camiasında çalıştı. Buig, El-Marakuşi'nin 1061 yılında orada gözlem yaptığını söylediğini aktarır ve İbn El-Haytham ona yirmi beş yıllık güneş gözlemi atfeder; bu, burada gördüğümüz gözlem günlüğü değil, modern biyografide aktarılan bir tanıklıktır {cite:zarqali-puig-bea pp.1258–1260}.
 
 Puig, güneş üzerine kayıp eserini yaklaşık 1075-1080 yılları arasına tarihlendiriyor. Eser için iki olası başlıktan bahsediyor: "Güneş Yılı Üzerine" veya "Güneş Üzerine Kapsamlı İnceleme" ve içeriğinin Arapça ve Latince kaynaklardan bilindiğini söylüyor; bu nedenle kesin bir başlık seçmiyoruz ve okuyucuya elimizde belirli bir kopyanın olduğu izlenimini veriyoruz {cite:zarqali-puig-bea pp.1258–1260}.
 

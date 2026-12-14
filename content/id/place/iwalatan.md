@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/iwalatan.md}
 ---
 ## Ringkasan
-Iwalaten, yang dikenal sebagai Bolata, Ibn Battuta [[person/ibn-battuta-muhammad|]], mengatakan bahwa ia adalah gubernur pertama Sudan, yang dicapai pada awal Rabi' al-Awwal setelah perjalanan penuh dua bulan dari [[place/sijilmasa|Sijilmasa]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.547}
+Iwalaten, yang dikenal sebagai Bolata, Ibn Battuta, mengatakan bahwa ia adalah gubernur pertama Sudan, yang dicapai pada awal Rabi' al-Awwal setelah perjalanan penuh dua bulan dari [[place/sijilmasa|Sijilmasa]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.547}
 
 ## Kedatangan
 Wakil sultan di sana disebut 'Farba Hussein,' yang berarti 'wakil.' Ia duduk bersama para pedagang di atas karpet di atap, dan para asistennya memegang tombak dan busur di tangan, berbicara dengan sorban, dan mereka sangat dekat dengannya. Ibn Battuta mengatakan ia menyesal datang ke tanah mereka hari itu karena melihat penghinaan mereka terhadap orang kulit putih, yang merupakan penilaiannya sendiri. {cite:rihla-ibn-battuta-khayriyya-1904 p.547} Pengawas kota, 'Manshajo,' mengundang mereka ke sebuah keramahan, dan jareesh jagung dicampur dengan sedikit madu dan susu menjadi dua. {cite:rihla-ibn-battuta-khayriyya-1904 p.547}

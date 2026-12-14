@@ -11,4 +11,4 @@ Doa adalah doa hamba kepada Allah dengan permintaan, dan itu diperintahkan dalam
 
 ## Detail
 Doa adalah tindakan ibadah tersendiri, dan memiliki etiket yang disebutkan dalam Sunnah, seperti menghadap Qibla dan mengangkat tangan {cite:tanzil-quran} {cite:sahih-al-bukhari}.
-Pendahuluan permohonan [[practice/dua|memaparkan makna dan etiketnya, serta terkait dengan]] kenangan [[practice/dhikr|dan]] doa [[practice/salah|]].
+Pendahuluan permohonan [[practice/dua|memaparkan makna dan etiketnya, serta terkait dengan]] kenangan [[practice/dhikr|dan]] doa.

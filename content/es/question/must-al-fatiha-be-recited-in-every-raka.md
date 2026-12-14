@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 ## Resumen
 
-En el segundo capítulo de su comentario sobre al-Fatiha, «sobre su revelación y sus sentencias», [[person/al-qurtubi|al-Qurtubi]] plantea veinte preguntas, entre ellas si es necesario recitarlo en la oración. {cite:jami-ahkam-quran-resala-v1 p.176} Cita las opiniones de los juristas de [[person/ibn-abd-al-barr|al-Tamhid y al-Istidhkar de Ibn Abd al-Barr y otras obras, y luego da su preferencia. {cite:jami-ahkam-quran-resala-v1 p.181} {cite:jami-ahkam-quran-resala-v1 p.182}]]
+En el segundo capítulo de su comentario sobre al-Fatiha, «sobre su revelación y sus sentencias», [[person/al-qurtubi|al-Qurtubi]] plantea veinte preguntas, entre ellas si es necesario recitarlo en la oración. {cite:jami-ahkam-quran-resala-v1 p.176} Cita las opiniones de los juristas de al-Tamhid y al-Istidhkar de Ibn Abd al-Barr y otras obras, y luego da su preferencia. {cite:jami-ahkam-quran-resala-v1 p.181} {cite:jami-ahkam-quran-resala-v1 p.182}
 
 ## Lo que se ha acordado
 

@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Tez ve Konu
 
-TDV, Farsça'nın [[person/kamal-al-din-al-farisi|"Tadhkirat al-Ahbab fi Bayan al-Tihab" adlı sevilen konulara dair bir incelemesini kaydeder ve Rashid'in 1982'de Journal of the History of Arabic Sciences'ta yayımlanan baskısından ve sonraki çalışmasından bahseder. Bu, eserin okuma listesi tanımıdır, baskının veya el yazmasının burada okunduğu iddiası değildir {cite:tdv-farisi-bozhuyuk work5}]].
+TDV, Farsça'nın "Tadhkirat al-Ahbab fi Bayan al-Tihab" adlı sevilen konulara dair bir incelemesini kaydeder ve Rashid'in 1982'de Journal of the History of Arabic Sciences'ta yayımlanan baskısından ve sonraki çalışmasından bahseder. Bu, eserin okuma listesi tanımıdır, baskının veya el yazmasının burada okunduğu iddiası değildir {cite:tdv-farisi-bozhuyuk work5}.
 
 Mactotter, Tebit bin Kurra'nın önceki [[invention/farisi-amicable-factorization|kuralının faktörleri ve yapısal tercihlerine dayanan bir ispat yöntemini]] tanımlar. Kural yazarında kalır ve tez, 220 ve 284 çiftlerinin ilk bilgisi ya da tüm sayı teorisinin icadı değildir. Soru, [[work/tanqih-al-manazir-farisi|tartışmaları netleştirmekle]] bağımsızdır, her iki kitap da aynı yazarı paylaşsa da {cite:farisi-mactutor introduction-and-number-theory}.
 

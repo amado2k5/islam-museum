@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-"Malik ile El-Şafii Arasındaki Farklılıklar Kitabı", Annenin Kitabı'nın Dar Al-Wafa'sının numaralı baskısındaki yetmişinci kitaptır [[work/kitab-al-umm|. El-Şafi'i'nin yazarı müezzin]] El-Rabi' bin Süleyman El-Muradi [[person/al-rabi-ibn-sulayman-al-muradi|'nin El-Şafi'ye]] yönelttiği sorular şeklindedir [[person/al-shafii|. El-Rabi' bazen bu eserde Malik'in sahabeleri]] adına [[person/malik-ibn-anas|konuşur. Editör, "sahabemiz" ifadesinin İmam Malik anlamına geldiğini söyler. {cite:kitab-al-umm-wafa-v8 p.513} {cite:kitab-al-umm-wafa-v8 p.514} Bu, Muzede kendisine atfedilen ve öğretmeninin hadisi kabul etme yöntemine yönelik El-Şafi'nin eleştirisidir. {cite:kitab-al-umm-wafa-v8 p.514}]]
+"Malik ile El-Şafii Arasındaki Farklılıklar Kitabı", Annenin Kitabı'nın Dar Al-Wafa'sının numaralı baskısındaki yetmişinci kitaptır [[work/kitab-al-umm|. El-Şafi'i'nin yazarı müezzin]] El-Rabi' bin Süleyman El-Muradi [[person/al-rabi-ibn-sulayman-al-muradi|'nin El-Şafi'ye]] yönelttiği sorular şeklindedir [[person/al-shafii|. El-Rabi' bazen bu eserde Malik'in sahabeleri]] adına konuşur. Editör, "sahabemiz" ifadesinin İmam Malik anlamına geldiğini söyler. {cite:kitab-al-umm-wafa-v8 p.513} {cite:kitab-al-umm-wafa-v8 p.514} Bu, Muzede kendisine atfedilen ve öğretmeninin hadisi kabul etme yöntemine yönelik El-Şafi'nin eleştirisidir. {cite:kitab-al-umm-wafa-v8 p.514}
 
 ## El-Kaide başlangıçta
 

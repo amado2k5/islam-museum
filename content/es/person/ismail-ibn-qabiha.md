@@ -7,6 +7,6 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 ---
 
 ## Visión general
-Isma'il ibn Qabiha, hermano de padre y madre de [[person/al-mutazz|al-Mu'tazz. Al-Mas'udi afirma que al-Mu'tazz lo designó como sucesor en lugar de su hermano]] [[person/al-muayyad|al-Mu'ayyad]], después de que este último fuera sacado muerto de prisión. {cite:muruj-al-dhahab p.551}
+Isma'il ibn Qabiha, hermano de padre y madre de al-Mu'tazz. Al-Mas'udi afirma que al-Mu'tazz lo designó como sucesor en lugar de su hermano [[person/al-muayyad|al-Mu'ayyad]], después de que este último fuera sacado muerto de prisión. {cite:muruj-al-dhahab p.551}
 
 Los datos del museo no registran su nacimiento ni su muerte. Se necesita una fuente adicional.

@@ -12,7 +12,7 @@ Horasan, İran'ın doğusunda geniş bir bölgedir. Latince yorumcu adını Fars
 
 Ebu el-Fida ve İbn Havkal'a göre, güneyde Pers, Qumis ve Sijistan'dan ayıran bir çölle, kuzeyde ise Türklerin toprağı olan Transoksiana ile çevrilidir. Bazen isim, tüm Transoksiana'yı kapsayacak şekilde genişletilebilir. {cite:farghani-elements-astronomy p. 409}
 
-Başlıca şehirleri arasında [[place/balkh|Balkh]], [[place/herat|]] Herat, [[place/merv|Merv]], [[place/nishapur|Nişapur]] ve [[place/tus|Tus]] yer alır; bu şehirlerin isimleri yorumlarda bölgesel başkentler olarak geçer. {cite:farghani-elements-astronomy p. 419} {cite:farghani-elements-astronomy p. 427}
+Başlıca şehirleri arasında [[place/balkh|Balkh]], Herat, [[place/merv|Merv]], [[place/nishapur|Nişapur]] ve [[place/tus|Tus]] yer alır; bu şehirlerin isimleri yorumlarda bölgesel başkentler olarak geçer. {cite:farghani-elements-astronomy p. 419} {cite:farghani-elements-astronomy p. 427}
 
 ## Ülkeler sözlüğünde
 Yaqut, Horasan'ı geniş bir toprak olarak tanımlar; Irak dışındaki ilk sınırları Jawain ve Bihaq ilçelerinin Azadwar'ıdır ve Hindistan'ın ötesindeki son sınırı Tokharistan, Ghazni, Sijistan ve Kirman'dır. Nişapur, Herat ve Merv gibi büyük şehirleri içerir. Merv eskiden ana kasabasıydı; ayrıca Balkh, Talqan, Nisa, Abiward ve Sarakhs da bulunmaktadır. {cite:mujam-al-buldan-sader-1995 2 p.350}

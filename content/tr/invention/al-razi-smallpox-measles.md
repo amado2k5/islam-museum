@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Abu Bakr al-Razi'nin [[person/al-razi-abu-bakr|çiçek hastalığı ve kızamık üzerine eserinde, hastalık isimlerini toplamakla öteye geçen bir beceri ortaya çıkar: benzer olanla farklı olanları karşılaştırmak. Üçüncü bölüm yaygın belirtileri sunar, ardından kızamıkta bulantı ve kaygının tekrarlaması ile çiçek hastalığında sırt ağrısının ortaya çıkışını kendi dönemine dair gözlem ve yorumuna göre ayırt eder {cite:razi-greenhill-smallpox-1848 pp.34–35}. Konu bu düzenli karşılaştırmalı açıklamadır; iki hastalığın icadı ya da tüm tanı veya virüslerin keşfi değil. Bu inceleme, tıp tarihinde belgelenmiştir, bugün bir hastalığın teşhisi veya tedavisi için kanıt değildir]].
+Abu Bakr al-Razi'nin çiçek hastalığı ve kızamık üzerine eserinde, hastalık isimlerini toplamakla öteye geçen bir beceri ortaya çıkar: benzer olanla farklı olanları karşılaştırmak. Üçüncü bölüm yaygın belirtileri sunar, ardından kızamıkta bulantı ve kaygının tekrarlaması ile çiçek hastalığında sırt ağrısının ortaya çıkışını kendi dönemine dair gözlem ve yorumuna göre ayırt eder {cite:razi-greenhill-smallpox-1848 pp.34–35}. Konu bu düzenli karşılaştırmalı açıklamadır; iki hastalığın icadı ya da tüm tanı veya virüslerin keşfi değil. Bu inceleme, tıp tarihinde belgelenmiştir, bugün bir hastalığın teşhisi veya tedavisi için kanıt değildir.
 
 ## Nedir
 

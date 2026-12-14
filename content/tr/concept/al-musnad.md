@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Musnad, Himyar'ın kalemidir ve Arapça biçimleri Alif, Ba ve Taa'nın aksine burada yazılmıştır. {cite:fihrist-ibn-al-nadim p.14}
 
 ## İbn el-Nadim'in Romanı
-İbn el-Nadim, [[person/ibn-al-nadim|Yemen halkından şeyhlerin bunu söylediğini duyan güvenilir bir kişiden anlattı. Kendisi de el-Me'mun'un kütüphane biyografisinin bir bölümünü Himyarlı kalemde gördü ve bu yüzden el yazmasındaki örneği doğruladı. {cite:fihrist-ibn-al-nadim p.14}]]
+İbn el-Nadim, Yemen halkından şeyhlerin bunu söylediğini duyan güvenilir bir kişiden anlattı. Kendisi de el-Me'mun'un kütüphane biyografisinin bir bölümünü Himyarlı kalemde gördü ve bu yüzden el yazmasındaki örneği doğruladı. {cite:fihrist-ibn-al-nadim p.14}

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ahlaf-banu-malik-war.md}
 ---
 ## Özet
-İslam'dan kısa bir süre önce, Taif'teki Thaqif [[group/thaqif|kabileleri olan İttifaklar ile Banu Malik arasında bir savaş yaşanmıştır. İbn el-Athir tarafından 'Al-Kamil'de anlatılır. {cite:kamil-ibn-al-athir p. 512-513}]]
+İslam'dan kısa bir süre önce, Taif'teki Thaqif kabileleri olan İttifaklar ile Banu Malik arasında bir savaş yaşanmıştır. İbn el-Athir tarafından 'Al-Kamil'de anlatılır. {cite:kamil-ibn-al-athir p. 512-513}
 
 ## Savaşın nedeni
 İttifakların Taif'i ele geçirmedeki etkisi büyüktü, bu yüzden Banu Malik'e saldırdılar. Atları arttığında, Banu Nasr bin Muawiya Yarbu'i'nin topraklarından Jaldhan kalesiyle kuşattılar. Banu Nasr ve liderleri [[person/afif-ibn-awf|Afif ibn Awf]] öfkelenip onlarla savaştılar. {cite:kamil-ibn-al-athir p. 512-513}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fussilat Suresi [[passage/quran-41|'nin 12. ayeti, Mekke suresidir. {cite:tanzil-quran}]]
+Fussilat Suresi [[passage/quran-41|'nin 12. ayeti, Mekke suresidir.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 54 ayetten 12. ayet. Metin Mushaf Tazil al-Mujaddam'dan korunmuş olup burada yeniden yazılmamıştır.

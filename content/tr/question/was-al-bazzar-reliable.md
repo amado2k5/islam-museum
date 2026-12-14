@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Hadis eleştirmenleri, '[[person/al-bazzar-abu-bakr-ahmad-ibn-amr|Musnad'ın]] yazarı [[work/musnad-al-bazzar|hadis âlimi Ebu Bekir el-Bazzar hakkında farklı görüşler yaşadı]]: Çoğu kişi onu doğruladı ve ezberlenmesini övdü, bazıları ise zincirindeki ve metindeki hatalar nedeniyle eleştirildi. Anas'ın Musnadı'nın bir bölümünde yapılan bir üniversite çalışması bu ifadeleri ve yönelimlerini ele alıyor. {cite:musnad-bazzar-anas-thesis-1413 p.28} {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30}
+Hadis eleştirmenleri, '[[person/al-bazzar-abu-bakr-ahmad-ibn-amr|Musnad'ın]] yazarı hadis âlimi Ebu Bekir el-Bazzar hakkında farklı görüşler yaşadı: Çoğu kişi onu doğruladı ve ezberlenmesini övdü, bazıları ise zincirindeki ve metindeki hatalar nedeniyle eleştirildi. Anas'ın Musnadı'nın bir bölümünde yapılan bir üniversite çalışması bu ifadeleri ve yönelimlerini ele alıyor. {cite:musnad-bazzar-anas-thesis-1413 p.28} {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30}
 
 ## Buna övgü
 
@@ -16,7 +16,7 @@ Hadis eleştirmenleri, '[[person/al-bazzar-abu-bakr-ahmad-ibn-amr|Musnad'ın]] y
 
 ## Bahset
 
-El-Darakutni [[person/al-daraqutni|]], aktarım zincirinde hata yaptığı bir soruya cevap verdi; metin Mısır'daki Musned'den ezberlen olarak aktarıldı, insanların kitaplarına ve ezberlenenden gelen raporlara bakar, fakat yanında kitap olmadığı için hakkında tartışılan birçok hadiste hata yaptı. Ebu Abdülrahman [[person/al-nasai|el-Nasai onu]] eleştirdi. {cite:musnad-bazzar-anas-thesis-1413 p.29} Ebu Ahmed el-Hakim (ö. 378 H) şöyle dedi: Zincirde ve ana metinde hata yapar. {cite:musnad-bazzar-anas-thesis-1413 p.29} El-Daraqutni başka bir yerde şöyle demiştir: Güvenilirdir, birçok hata yapar ve ezberine dayanır. {cite:musnad-bazzar-anas-thesis-1413 p.30}
+El-Darakutni, aktarım zincirinde hata yaptığı bir soruya cevap verdi; metin Mısır'daki Musned'den ezberlen olarak aktarıldı, insanların kitaplarına ve ezberlenenden gelen raporlara bakar, fakat yanında kitap olmadığı için hakkında tartışılan birçok hadiste hata yaptı. Ebu Abdülrahman [[person/al-nasai|el-Nasai onu]] eleştirdi. {cite:musnad-bazzar-anas-thesis-1413 p.29} Ebu Ahmed el-Hakim (ö. 378 H) şöyle dedi: Zincirde ve ana metinde hata yapar. {cite:musnad-bazzar-anas-thesis-1413 p.29} El-Daraqutni başka bir yerde şöyle demiştir: Güvenilirdir, birçok hata yapar ve ezberine dayanır. {cite:musnad-bazzar-anas-thesis-1413 p.30}
 
 ## Çağdaş Çalışma Rehberliği
 

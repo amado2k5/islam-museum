@@ -16,7 +16,7 @@ Haberin etiketlediği bir tesisi ele alalım. Hangi kısmının çöktüğünü 
 Deprem öncesi ve sonrası bir kasabada neleri dikkate alacağınızı yazın ve hasarı adil bir şekilde karşılaştırın.
 
 ## derinleşmek
-'Şadharat al-Dhahab' adlı kitapta [[event/earthquake-tsunami-425|425 H.S. yılında bir deprem yaşandığını kaydeder]]. Ramla sarsıldı, depremin yaklaşık yarısını yıktı, Kudüs Duvarı'nın bir kısmı yıkıldı ve Aşkelon Camii'nin minaresi {cite:shadharat-dhahab p. 228} çöktü. Başka bir kayıtta ise, 1033 yılındaki deprem tüm Kudüs için yıkıcı oldu, bu yüzden Fatımi Halife el-Zahir, [[event/aqsa-fatimid-rebuild|1034 ile 1036 yılları arasında {cite:encyclopaedia-of-islam-2 vol. 6 p. 734-735} El-Aksa Camii]]'ni yeniden inşa etti. Yeni cami selefinden daha küçüktü: on beş yerine yedi kemer {cite:encyclopaedia-of-islam-2 vol. 6 p. 734-735}.
+'Şadharat al-Dhahab' adlı kitapta [[event/earthquake-tsunami-425|425 H.S. yılında bir deprem yaşandığını kaydeder]]. Ramla sarsıldı, depremin yaklaşık yarısını yıktı, Kudüs Duvarı'nın bir kısmı yıkıldı ve Aşkelon Camii'nin minaresi {cite:shadharat-dhahab p. 228} çöktü. Başka bir kayıtta ise, 1033 yılındaki deprem tüm Kudüs için yıkıcı oldu, bu yüzden Fatımi Halife el-Zahir, [[event/aqsa-fatimid-rebuild|1034 ile 1036 yılları arasında]] {cite:encyclopaedia-of-islam-2 vol. 6 p. 734-735} El-Aksa Camii'ni yeniden inşa etti. Yeni cami selefinden daha küçüktü: on beş yerine yedi kemer {cite:encyclopaedia-of-islam-2 vol. 6 p. 734-735}.
 
 ## Bunu düşünün
 Müze kayıtlarında yeni caminin neden daha küçük olduğu, on beş yerine yedi kemer olduğu belirtilmiyor. Depremden sonra daha küçük bir cami inşa etmek için ne öneriyorsunuz ve bu neden mantıklı olabilir?

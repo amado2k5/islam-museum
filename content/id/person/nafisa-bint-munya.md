@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Nafisa bint Muniyah, seorang teman [[person/khadija|Khadijah bint Khuwaylid]]; Khadijah menyampaikan apa yang ada dalam dirinya, sehingga ia mendatangi Nabi [[person/muhammad|]] dan mendesaknya untuk menikahi Khadijah, karena ia adalah [[event/marriage-to-khadija|mediator dalam pernikahan tersebut. Ia adalah mediator dalam pernikahan]] {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/189-190}.
+Nafisa bint Muniyah, seorang teman [[person/khadija|Khadijah bint Khuwaylid]]; Khadijah menyampaikan apa yang ada dalam dirinya, sehingga ia mendatangi Nabi dan mendesaknya untuk menikahi Khadijah, karena ia adalah mediator dalam pernikahan tersebut. Ia adalah mediator dalam pernikahan {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/189-190}.
 
 ## Perannya dalam Pernikahan
 Nektar yang disegel menyebutkan bahwa ketika Khadijah menemukan keinginannya dalam Nabi, dia berbicara tentang perasaannya kepada temannya Nafisa bint Muniyah, dan bahwa Nafisa mendatangi Nabi untuk mendorongnya menikah dengan Khadijah. Dia setuju dan berbicara dengan pamannya, yang kemudian menemui paman Khadijah dan melamarnya. Akibatnya, pernikahan terjadi antara {cite:mubarakpuri-raheeq p.61}, {cite:ibn-hisham-sira 1/189-190}, {cite:fiqh-al-sira-al-ghazali p.59}.

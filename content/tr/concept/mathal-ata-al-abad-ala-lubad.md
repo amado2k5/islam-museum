@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mathal-ata-al-abad-ala-lubad.md}
 ---
 ## Atasözü ve anlamı
-"Lobad'a sonsuza dek geldi" atasözü, müzeye on seçilmiş atasözünde sunulan araştırma özetinde sunulan eski atasözü kitaplarında belgelenmiş Arap atasözünden biridir. Özetindeki anlamı: Hiçbir şey zamandan önce kalmaz. Arapça atasözleri sayfasında {cite:islamport-5454-58} ele alınan başlıca Araca atasözleri kitaplarında yer alan atasözünden biridir [[concept/kutub-al-amthal-al-arabiyya|]].
+"Lobad'a sonsuza dek geldi" atasözü, müzeye on seçilmiş atasözünde sunulan araştırma özetinde sunulan eski atasözü kitaplarında belgelenmiş Arap atasözünden biridir. Özetindeki anlamı: Hiçbir şey zamandan önce kalmaz. Arapça atasözleri sayfasında {cite:islamport-5454-58} ele alınan başlıca Araca atasözleri kitaplarında yer alan atasözünden biridir.
 
 ## Kitaplar aracılığıyla anlatılan hikaye
 Atasözü, Luqman ibn 'ad tarafından yetiştirilen ve yedi kartal ömrü verilen yedinci [[person/luqman-al-akbar|ve son kartal Libad'a atıfta bulunur]]. Lubed piramitten öldüğünde, Luqman'ın onunla yaşamı sona ermiştir. {cite:islamport-5454-58}

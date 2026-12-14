@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Bedr Muharebesi'[[group/quraysh|nde Qureyş]][[event/battle-of-badr|'in ağır yenilgisinden]] sonra, Mekke yoğun bir öfke ve intikam arzusuyla doldu {cite:mubarakpuri-raheeq p.164}. Soylular ve soyluları kaybetmenin şoku, bu trajedinin etkilerini silmek ve Mekke'nin statüsünü yeniden kazandırmak amacıyla tüm kaynakları seferber etmek için güçlü bir motivasyondu.
 
 ## Detaylar
-Ebu Sufyan bin Harb, [[person/abu-sufyan-ibn-harb|Safvan ibn Umayyah, İkrime ibn Ebi Jahl ve Abdullah ibn Ebi Rabi'ah liderliğindeki Qureyş liderleri, Müslümanlara karşı kapsamlı bir savaş başlatmayı kabul ettiler {cite:mubarakpuri-raheeq p.164}. Gerekli finansmanı sağlamak için Qureyş, önceki kervandan sağ çıkan bin deve sattı ve elli bin dinar {cite:mubarakpuri-raheeq p.164} topladı]].
+Ebu Sufyan bin Harb, Safvan ibn Umayyah, İkrime ibn Ebi Jahl ve Abdullah ibn Ebi Rabi'ah liderliğindeki Qureyş liderleri, Müslümanlara karşı kapsamlı bir savaş başlatmayı kabul ettiler {cite:mubarakpuri-raheeq p.164}. Gerekli finansmanı sağlamak için Qureyş, önceki kervandan sağ çıkan bin deve sattı ve elli bin dinar {cite:mubarakpuri-raheeq p.164} topladı.
 
 Qureyş sadece iç güçlerine güvenmedi, aynı zamanda Ahabish, Kinana ve Tihama halkı gibi komşu kabilelere gönüllü olma yolunu da açtı. Safvan bin Umeyye, Badr'da fidye olmadan serbest bırakılan şair Ebu Uzzah'ı, kızlarını desteklemesi ve sağ dönerse onu zenginleştirmesi karşılığında [[place/medina|Medine]]'ye karşı kabileleri kışkırtmaya teşvik etti {cite:mubarakpuri-raheeq p.164, p.249}. Qureyş ayrıca şair Musaf' ibn Abd Manaf al-Jumahi'nin kabileler arasında intikam ruhunu ateşlemek için yardımını aldı {cite:mubarakpuri-raheeq p.166}.
 

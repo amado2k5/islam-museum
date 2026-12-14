@@ -13,13 +13,13 @@ Levant, Arap Yarımadası'nın kuzey sınırıdır ve Irak'ın bir kısmı ile b
 Adanın kuzeybatı kısmı Afrika kıtasına açılan bir kapıydı, kuzeydoğu kısmı ise Avrupa'ya açılan anahtardı. Bu nedenle, adanın kuzeyi ulusların iniş alanı ve ticaret, kültür, din ve sanat alışverişinin merkezi {cite:mubarakpuri-raheeq p.16} olarak görülüyordu.
 
 ## İbrahim ve kabilelerin haberlerinde
-İbrahim [[person/ibrahim|]], Ur'dan Harran'a, oradan da [[place/palestine|Filistin'e]] göç etti ve burayı misyonu için bir üs yaptı {cite:mubarakpuri-raheeq p.18}. [[person/jafna-ibn-amr|Cafna bin Amr]] el-Ezdi, kendisi ve oğullarının yaşadığı Şam'a seyahat etti. Gassani krallarının babasıydı {cite:mubarakpuri-raheeq p.17}. [[group/qudaa|Kâda]], Ardaşir sınırlarında yaşayan Arapların kontrolünü ele geçirdiğinde Şam'a göç etti {cite:mubarakpuri-raheeq p.25}. Peygamber Barmiah, Bahtanesar seferi sırasında Ma'ad ibn Adnan ile birlikte Levant'a gitmiştir {cite:mubarakpuri-raheeq p.28}.
+İbrahim, Ur'dan Harran'a, oradan da [[place/palestine|Filistin'e]] göç etti ve burayı misyonu için bir üs yaptı {cite:mubarakpuri-raheeq p.18}. [[person/jafna-ibn-amr|Cafna bin Amr]] el-Ezdi, kendisi ve oğullarının yaşadığı Şam'a seyahat etti. Gassani krallarının babasıydı {cite:mubarakpuri-raheeq p.17}. [[group/qudaa|Kâda]], Ardaşir sınırlarında yaşayan Arapların kontrolünü ele geçirdiğinde Şam'a göç etti {cite:mubarakpuri-raheeq p.25}. Peygamber Barmiah, Bahtanesar seferi sırasında Ma'ad ibn Adnan ile birlikte Levant'a gitmiştir {cite:mubarakpuri-raheeq p.28}.
 
 ## İçindeki Arap kralları
 Romalılar, çöldeki Arapların yaramazlık yapmasını önlemek ve Perslere karşı karşı bir karşı önlem olarak hizmet etmek için 'kudah'dan 'dja'ama'yı uydurdu. Sonra Ghassan ailesi onları yendi ve Romalılar, 13 Hicri {cite:mubarakpuri-raheeq p.27} yılındaki Yarmuk Savaşı'na kadar Levant Arapları üzerinde hüküm sürdü. Suriye çölündeki kabileler, Gasanileri takip ederek nominal olarak bağımlıydı {cite:mubarakpuri-raheeq p.32}.
 
 ## Din
-Amr ibn Lahy, [[person/amr-ibn-luhayy|]] Levant halkının putlara taptığını gördü, bu yüzden bunu sevdi ve bunun doğru olduğuna inandı çünkü Suriye elçilerin ve kitapların yeriydi. Hubal ile birlikte Mekke'ye {cite:mubarakpuri-raheeq p.35} seyahat etti. Antik çağlarda {cite:mubarakpuri-raheeq p.41} Levant'ın birçok insanı Sabialılara bağlıydı. Sanayiler Levant'ın kenarında, Yemen ve el-Hirah ile birlikte {cite:mubarakpuri-raheeq p.46} bulunuyordu.
+Amr ibn Lahy, Levant halkının putlara taptığını gördü, bu yüzden bunu sevdi ve bunun doğru olduğuna inandı çünkü Suriye elçilerin ve kitapların yeriydi. Hubal ile birlikte Mekke'ye {cite:mubarakpuri-raheeq p.35} seyahat etti. Antik çağlarda {cite:mubarakpuri-raheeq p.41} Levant'ın birçok insanı Sabialılara bağlıydı. Sanayiler Levant'ın kenarında, Yemen ve el-Hirah ile birlikte {cite:mubarakpuri-raheeq p.46} bulunuyordu.
 
 ## Genç ziyaretçiler için
 Levant, yarımadanın kuzeyinde Şam'ın bulunduğu topraktır; Roma Sezarı'na hizmet eden Arap kralları tarafından yönetilmiştir.

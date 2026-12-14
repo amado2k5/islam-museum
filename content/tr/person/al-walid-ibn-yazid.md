@@ -16,7 +16,7 @@ El-Mes'udi'ye göre, Hisham'ın 125 Hicri yılındaki ölüm günü bağlılık 
 Halifeliğinin süresi ve öldürüldüğü zamanki yaş iki kaynak arasında farklılık gösterir: al-Suyuti'ye göre altı ay ve otuz beş ya da kırk altı, el-Mas'udi'ye göre ise bir yıl, kırk iki ay ve kırk yıl. {cite:tarikh-khulafa-minhaj-1434 p.407-408} {cite:muruj-al-dhahab p.200-204}
 
 ## Halife bin Khayyat için Çalışmaları
-Halife ibn Khayyat, [[person/khalifa-ibn-khayyat|bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 366–368}]]
+Halife ibn Khayyat, bu dönemin anlatımlarını işçilerin ve görev sahiplerinin isimlerini vererek bitirir. Bunları sırasında, editörün daha sonraki kaynaklardan ekleyerek açıkladığı satırlarla birlikte burada alıntılamıştır. {cite:tarikh-khalifa-umari-1985 p. 366–368}
 
 - **Medine:** Muhammed ibn Ebi Bekir ibn Muhammed ibn Amr ibn Hazm (Muhammed ibn Hişam tarafından halefi olarak atanmış, el-Velid tarafından görevden alınmış), ardından Yusuf ibn Muhammed ibn Yusuf (Mekke ve Taif ile, el-Velid öldürülene kadar) {cite:tarikh-khalifa-umari-1985 p. 366}
 - **Yemen:** Al-Dahhak bin Zamil (El-Velid öldürülene kadar) {cite:tarikh-khalifa-umari-1985 p. 366}

@@ -14,7 +14,7 @@ Sa'd, siper günü kararmış adamını bir okla yaralamıştı ve camide onun i
 Şehir pazarında onlar için hendekler kazıldı ve bu kural savaşlarında uygulandı. Aralarında, Ka'b ile yaptığı antı yerine getiren ve onunla kaleye giren Huyay bin Akhtab da vardı. Sa'd'ın yarası iyileşince Allah, gözüne Kurayza tarafından vurulana kadar duasını kabul etti. Sonra camide yarası patladı, şehit olarak öldü ve Merhametli'nin tahtı ölümüyle sarsıldı. {cite:sahih-al-bukhari}
 
 ## Ali in Bani Qurayza (Al-Sallabi)
-Ali, [[person/ali-ibn-abi-talib|Banu Kureyze Savaşı'nda Peygamber'in ön saflarında bayrak taşıyıcısıydı. Müslümanlar kalelerini kuşattığında, Ali İnanç Taburu'nu çağırdı ve kendisi ile]] Al-Zubayr [[person/zubayr-ibn-al-awwam|ilerledi {cite:sallabi-ali-vol1 p.99}. Kitap, Banu Qurayza'nın başlangıçta]] Sa'd ibn Mu'adh'ın yönetimi altında [[person/sad-ibn-muadh|gelmediğini, ancak daha sonra ona saldırdığını belirtir {cite:sallabi-ali-vol1 p.99}]].
+Ali, Banu Kureyze Savaşı'nda Peygamber'in ön saflarında bayrak taşıyıcısıydı. Müslümanlar kalelerini kuşattığında, Ali İnanç Taburu'nu çağırdı ve kendisi ile Al-Zubayr [[person/zubayr-ibn-al-awwam|ilerledi]] {cite:sallabi-ali-vol1 p.99}. Kitap, Banu Qurayza'nın başlangıçta Sa'd ibn Mu'adh'ın yönetimi altında [[person/sad-ibn-muadh|gelmediğini, ancak daha sonra ona saldırdığını belirtir]] {cite:sallabi-ali-vol1 p.99}.
 
 Kitap, Sa'd'ın savaşçılarının öldürülmesini, kadınların ve çocukların esir alınmasını, servetin bölünmesini ve Ali ile el-Zubeyr'in katliamı başlatanlar arasında olduğunu {cite:sallabi-ali-vol1 p.99} anlatır. Bunu İbn Hişam'dan alıntılar ve burada onun tarafından yargılanmadan sunar {cite:sallabi-ali-vol1 p.99}.
 

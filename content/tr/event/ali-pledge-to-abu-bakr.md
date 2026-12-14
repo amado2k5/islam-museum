@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-El-Sallabi, [[person/ali-ibn-abi-talib|Ali bin Ebi Talib'in]] Peygamber [[person/abu-bakr|'in ölüm gününde]] Ebu Bekir'e [[person/muhammad|bağlılık yemini ettiğini]], Al-Zubeyr bin Al-Awwam'ın [[person/zubayr-ibn-al-awwam|ise Ebu Sa'id al-Khudri'den gelen sağlam bir iletişim zincirine dayanarak ona bağlılık yemini ettiğini, uzun gecikmelere dair haberlerin doğru olmadığını belirtir {cite:sallabi-ali-vol1 p.122}]].
+El-Sallabi, [[person/ali-ibn-abi-talib|Ali bin Ebi Talib'in]] Peygamber [[person/abu-bakr|'in ölüm gününde]] Ebu Bekir'e [[person/muhammad|bağlılık yemini ettiğini]], Al-Zubeyr bin Al-Awwam'ın ise Ebu Sa'id al-Khudri'den gelen sağlam bir iletişim zincirine dayanarak ona bağlılık yemini ettiğini, uzun gecikmelere dair haberlerin doğru olmadığını belirtir {cite:sallabi-ali-vol1 p.122}.
 
 ## Doğru anlatı
 Kitap, Ebu Seyid el-Hudri'nin [[event/saqifa|Seyif yemin etme]] hikayesini anlatır: Ebu Bekir kürsüye otururken halkın yüzlerine baktı ama Ali görmedi. Onu sordu, kendisi getirildi ve ona şöyle dedi: "Allah'ın Resulefinin kuzeni ve sünnetidir." Müslümanların sopasını kırmak mı istedin? O dedi ki: "Kibirli olma, ey Allah'ın Elçi'nin Halifesi." Ona itaat etti, sonra aynı şekilde el-Zubeyr {cite:sallabi-ali-vol1 p.122} ile de bağlılık etti. Kitap, bu bölümdeki en doğru haberlerden biri olarak kabul edilir; bir Müslümanın öğretmeni İbn Huzeymah'a bunun "zenginlik devesiyle eşittir" dediğini, İbn Huzeym'in ise "bir kazan para değerindedir" dediğini belirtir {cite:sallabi-ali-vol1 p.122}.

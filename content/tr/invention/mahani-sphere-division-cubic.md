@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Al-Mahaney, [[person/al-mahani|]] Arşimet'in problemini nesnelerin dilinden cebire aktarmaya çalıştı: Bir kürenin düzlemini nerede kesiştirip iki parçanın hacim oranı bilinir? Sonunda küp, kare ve sayı içeren bir denklem ortaya attı, ancak bunu çözemedi. Mactotter ve Old-Samplonius, Hayyam hakkında rapor yaptı ve tutucunun daha sonra konik segmentler {cite:mahani-mactutor cubic} {cite:dold-samplonius-mahani-dsb cubic} kullanarak denklemi çözdüğünü belirtti.
+Al-Mahaney, Arşimet'in problemini nesnelerin dilinden cebire aktarmaya çalıştı: Bir kürenin düzlemini nerede kesiştirip iki parçanın hacim oranı bilinir? Sonunda küp, kare ve sayı içeren bir denklem ortaya attı, ancak bunu çözemedi. Mactotter ve Old-Samplonius, Hayyam hakkında rapor yaptı ve tutucunun daha sonra konik segmentler {cite:mahani-mactutor cubic} {cite:dold-samplonius-mahani-dsb cubic} kullanarak denklemi çözdüğünü belirtti.
 
 Kaydedilen başarı, bulunamayan çözüm ya da kürenin bölünmesi ya da tüm kübik denklemlerin icadı değil, formülasyondur. Bu kart, [[invention/khayyam-geometric-cubics|geometrik çözümlerin çadırlarının organizasyonundan farklıdır]]. Sorunun tersine çevrilmesi, sahibi çözüm yolunu tamamlamasa bile sonraki araştırmacıların araştırabileceklerini değiştirebilir {cite:mahani-mactutor historical-assessment} {cite:tdv-mahani-fazlioglu algebra}.
 

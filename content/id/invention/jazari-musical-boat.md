@@ -32,7 +32,7 @@ Di akhir deskripsi, diceritakan bahwa ketika perahu diletakkan di air, perahu mi
 
 Browser Jazari mencatat deskripsi komposisi ini; teks memberikan urutan bagian dan catatan eksperimennya, sementara biografi umum mengidentifikasi penulis sebagai insinyur yang melayani Arteqayin {cite:jazari-hill-1974 pp.107–109} {cite:tdv-cezeri pp.505–506}. Juru tulis Farukh bin Abdul Latif terhubung ke folio 1315 sebagai kaligrafer dalam katalog, bukan penulis mesin; nama kaligrafer saja tidak membuktikan identitas setiap orang yang menggambar atau mewarnai halaman {cite:freer-jazari-musical-boat catalogue}.
 
-**Bingkai Sunni:** TDV Al-Jazari menggambarkan dirinya sebagai ulama Islam; ini adalah dasar identitas individu, bukan inferensi dari nama atau tanah air {cite:tdv-cezeri pp.505–506}. Kerangka Sunni yang dinyatakan dalam biografinya adalah dasar museum untuk konteks ini, bukan pernyataan pribadi baru dari sekte. Peran perahu independen dari [[invention/jazari-castle-clock|jam kastil]], [[invention/elephant-clock|jam gajah]], merak [[invention/jazari-peacock-washer|]], dan [[invention/jazari-double-piston-pump|pompa]], dan tidak semua bagian internal ditambahkan lagi ke angka tersebut.
+**Bingkai Sunni:** TDV Al-Jazari menggambarkan dirinya sebagai ulama Islam; ini adalah dasar identitas individu, bukan inferensi dari nama atau tanah air {cite:tdv-cezeri pp.505–506}. Kerangka Sunni yang dinyatakan dalam biografinya adalah dasar museum untuk konteks ini, bukan pernyataan pribadi baru dari sekte. Peran perahu independen dari [[invention/jazari-castle-clock|jam kastil]], [[invention/elephant-clock|jam gajah]], merak, dan [[invention/jazari-double-piston-pump|pompa]], dan tidak semua bagian internal ditambahkan lagi ke angka tersebut.
 
 ## Cara kerjanya
 

@@ -7,7 +7,7 @@ status: {review: draft}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/musa-al-khazzaz.md}
 ---
 ## Özet
-Ebu Abdül-Rahman Musa ibn Abd al-Rahman al-Khazzaz, büyük bir erdeğe sahip askerik bir insandır. [[person/abu-nuaym-al-asbahani-ahmad|Ebu Nu'aym, onun biyografisini ']] Hilyat al-Awliya'nın ([[work/hilyat-al-awliya|basılı biyografi 678) onuncu cildinde sayfa 396'da, dizisi 679'da sunmaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}]])
+Ebu Abdül-Rahman Musa ibn Abd al-Rahman al-Khazzaz, büyük bir erdeğe sahip askerik bir insandır. [[person/abu-nuaym-al-asbahani-ahmad|Ebu Nu'aym, onun biyografisini ']] Hilyat al-Awliya'nın (basılı biyografi 678) onuncu cildinde sayfa 396'da, dizisi 679'da sunmaktadır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396})
 
 ## Onun tapınması ve yalnızlığı
 Büyük erdem, tapınma ve münzeviye sahipti; evinde kendini inzivaya kapar, anılarını ve vizyonlarını yaşar, birçok geleneği desteklerdi. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}

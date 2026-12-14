@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Al-Muthanna ibn Haritha ibn Salama ibn Damdam al-Shaybani, Irak'taki fetihlerin liderlerinden biriydi ve al-Baladhuri onu el-Sawadhi'nin ilk fatihi olarak görüyordu. {cite:futuh-buldan-maarif-1407}
 
 ## Irak fetihlerinde
-El-Baladhuri, kabilesi Banu Şeyban'ın [[group/banu-shayban|siyahi adamlarına saldırdığını belirtir]]. Ebu [[person/abu-bakr|Bekir ona]] Perslere karşı savaşmak için İslam'a geçenler hakkında bir yemin yazdı. Hafan yerleşti ve halkını davet etti, onlar da İslam'a geçti. Sonra Ebu Bekir ona Halid bin el-Velid'i dinlemesini ve itaat etmesini [[person/khalid-ibn-al-walid|]] yazdı, böylece onu el-Nabaj ile buluştu ve Ceben kan nehriyle karşılaştı. {cite:futuh-buldan-maarif-1407}
+El-Baladhuri, kabilesi Banu Şeyban'ın [[group/banu-shayban|siyahi adamlarına saldırdığını belirtir]]. Ebu [[person/abu-bakr|Bekir ona]] Perslere karşı savaşmak için İslam'a geçenler hakkında bir yemin yazdı. Hafan yerleşti ve halkını davet etti, onlar da İslam'a geçti. Sonra Ebu Bekir ona Halid bin el-Velid'i dinlemesini ve itaat etmesini yazdı, böylece onu el-Nabaj ile buluştu ve Ceben kan nehriyle karşılaştı. {cite:futuh-buldan-maarif-1407}
 
 Adı, Al-Muthanna [[event/muthanna-commission|dönemi ve]] Al-Hirah'ın açılışıyla [[event/conquest-of-al-hira|ilişkilidir]]. {cite:futuh-buldan-maarif-1407}
 

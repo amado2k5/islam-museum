@@ -16,4 +16,4 @@ Akbaş tek başına ilerleyip dağa tırmandı, ancak Hasan'ın adamları onu ku
 ## Hacılar'ın güvenliği
 Askerler hacıları soymak için kuşattılar, ancak Hasan güvenlik işareti olarak sarığını gönderdi ve onlardan hiçbir şey çalınmadı. On gün boyunca Hac ibadetini yerine getirdiler ve sonra güvenli bir şekilde Irak'a döndüler. Ardından Hasan özür dilemek ve bağışlanma dilemek için elçiler gönderdi ve isteği kabul edildi. {cite:kamil-ibn-al-athir p.426}
 
-Kitapta ayrıca Hasan'ın babası [[person/qatada-ibn-idris-al-alawi|Katade ibn İdris'in de o yıl öldüğünden bahsediliyor. {cite:kamil-ibn-al-athir}]]
+Kitapta ayrıca Hasan'ın babası [[person/qatada-ibn-idris-al-alawi|Katade ibn İdris'in de o yıl öldüğünden bahsediliyor.]] {cite:kamil-ibn-al-athir}

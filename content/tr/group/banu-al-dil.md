@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[group/banu-bakr|Beni Bekr ibn Abd Manaf ibn Kinanah'ın]] bir kolu olan Huzeyye, İslam'dan önce soylularını - Beni el-Esved ibn Razan'ı - öldürmüştü; bu yüzden Hudeybiye ateşkesinden faydalanarak [[person/nawfal-ibn-muawiya|Nawfal ibn Mu'aviye'nin {cite:ibn-hisham-saqqa 4/31-32}]] önderliğinde [[place/al-watir|el-Vatir'de Huzeyye'ye saldırdılar]].
+[[group/banu-bakr|Beni Bekr ibn Abd Manaf ibn Kinanah'ın]] bir kolu olan Huzeyye, İslam'dan önce soylularını - Beni el-Esved ibn Razan'ı - öldürmüştü; bu yüzden Hudeybiye ateşkesinden faydalanarak [[person/nawfal-ibn-muawiya|Nawfal ibn Mu'aviye'nin]] {cite:ibn-hisham-saqqa 4/31-32} önderliğinde [[place/al-watir|el-Vatir'de Huzeyye'ye saldırdılar]].
 
 ## Eski intikam
 İslam öncesi dönemde Huzeyye, Arafat'ta, kutsal alanın sınır işaretlerinin yakınında Beni el-Esved ibn Razan'ı (Salma, Kulsum ve Dhuayb) öldürdü. Beni el-Esved, İslam öncesi dönemdeki şövalyelikleri nedeniyle iki kan parası ödemek zorundaydı {cite:ibn-hisham-saqqa 4/31}. Bu intikam, Hudeybiye Antlaşması'na kadar ertelendi; bunun üzerine Huzeyye Peygamber ile, Beni Bekir ise Kureyş ile bir antlaşma yaptı {cite:ibn-hisham-saqqa 4/32}.

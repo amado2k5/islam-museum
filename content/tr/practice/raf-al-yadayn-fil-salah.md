@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Elleri namazda [[practice/salah|kaldırmak, ibadet edenin tekbirle omuzlarının yanına ellerini kaldırması anlamına gelir]]. El-Şafii, [[person/al-shafii|"Malik ile Şafii]] [[work/ikhtilaf-malik-wal-shafii|Arasındaki Anne Arasındaki Fark" adlı kitabında]] "Dua sırasında elleri kaldırmak nerede?" [[work/kitab-al-umm|başlıklı bir bölüm ayırır. {cite:kitab-al-umm-wafa-v8 p.541}]]
+Elleri namazda kaldırmak, ibadet edenin tekbirle omuzlarının yanına ellerini kaldırması anlamına gelir. El-Şafii, [[person/al-shafii|"Malik ile Şafii]] [[work/ikhtilaf-malik-wal-shafii|Arasındaki Anne Arasındaki Fark" adlı kitabında]] "Dua sırasında elleri kaldırmak nerede?" [[work/kitab-al-umm|başlıklı bir bölüm ayırır.]] {cite:kitab-al-umm-wafa-v8 p.541}
 
 ## Al-Shafi'i'ye göre statüsü
 
@@ -15,7 +15,7 @@ El-Rabi' [[person/al-rabi-ibn-sulayman-al-muradi|ona sorar]]: Eller namazda nere
 
 ## Onun argümanı
 
-- İbn Şihab'dan [[person/malik-ibn-anas|babası Abdullah ibn Ömer]]'den gelen Malik'in [[person/abdullah-ibn-umar|hadisi, Peygamber namaza başladığında ellerini omuzlarına kaldırır, eğildiğinde ve başını eğilmekten kaldırır, bunu secde halindeyken yapmazdı. {cite:kitab-al-umm-wafa-v8 p.541} {cite:kitab-al-umm-wafa-v8 p.542}]]
+- İbn Şihab'dan [[person/malik-ibn-anas|babası Abdullah ibn Ömer]]'den gelen Malik'in hadisi, Peygamber namaza başladığında ellerini omuzlarına kaldırır, eğildiğinde ve başını eğilmekten kaldırır, bunu secde halindeyken yapmazdı. {cite:kitab-al-umm-wafa-v8 p.541} {cite:kitab-al-umm-wafa-v8 p.542}
 - Aynı hadis, el-Zuhri'den [[person/sufyan-ibn-uyayna|Sufyan ibn Uyaynah]] tarafından rivayet edilmiştir ve el-Şafii bunun Peygamber'den yaklaşık on adam tarafından rivayet edildiğini söyler. {cite:kitab-al-umm-wafa-v8 p.542}
 - Veyl bin Hacer'[[person/wail-ibn-hujr|in hadisi]], Peygamber'in açılışta ellerini kaldırdığını ve eğilmek istediğinde başını kaldırdığını ve kışın onlara gelip avluda ellerini kaldırdıklarını gördüğüdür. {cite:kitab-al-umm-wafa-v8 p.544}
 - Malik, İbn Ömer'in Nafi'sinden namaza başlarken ellerini omuzlarına kaldırdığını, başını eğilmekten kaldırdığında ise ellerini onun altına kaldırdığını anlatmıştır. {cite:kitab-al-umm-wafa-v8 p.544}

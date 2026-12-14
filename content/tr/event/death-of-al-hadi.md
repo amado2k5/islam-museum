@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/death-of-al-hadi.md}
 ---
 ## Özet
-El-Hadi [[person/al-hadi|]], 170 Hicri yılında Rabi'l-Thani'de vefat etti ve geride yedi oğul bıraktı. Ölüm nedeni hakkında farklı anlatımlar vardır. {cite:tarikh-khulafa-minhaj-1434 p. 451-452}
+El-Hadi, 170 Hicri yılında Rabi'l-Thani'de vefat etti ve geride yedi oğul bıraktı. Ölüm nedeni hakkında farklı anlatımlar vardır. {cite:tarikh-khulafa-minhaj-1434 p. 451-452}
 
 ## Romanlar
 Al-Suyuti birkaç görüş bildiriyor:

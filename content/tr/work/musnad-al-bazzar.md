@@ -24,7 +24,7 @@ Araştırmacı, bu kitabın özellikleri arasında altı kitaba yapılan sayıs�
 
 ## Bilginlerin Ona Gösterdiği Özen
 
-İbn Kathir [[person/ibn-kathir|]], bu kitabı, 'Cami' el-Mesanî ve Sünan'da toplanan on kitap arasında derledi.' [[person/ali-ibn-abi-bakr-al-haythami|El-Heythami]], 'Kaşf'el-Astar 'an Zeva'id el-Bazzar'daki altı kitaba eklemelerini derledi, ardından onları diğerleriyle birlikte 'Majma' el-Zeva'id ve Manba' el-Fava'id'e dahil etti. {cite:musnad-bazzar-anas-thesis-1413 p.35} {cite:musnad-bazzar-anas-thesis-1413 p.36}
+İbn Kathir, bu kitabı, 'Cami' el-Mesanî ve Sünan'da toplanan on kitap arasında derledi.' [[person/ali-ibn-abi-bakr-al-haythami|El-Heythami]], 'Kaşf'el-Astar 'an Zeva'id el-Bazzar'daki altı kitaba eklemelerini derledi, ardından onları diğerleriyle birlikte 'Majma' el-Zeva'id ve Manba' el-Fava'id'e dahil etti. {cite:musnad-bazzar-anas-thesis-1413 p.35} {cite:musnad-bazzar-anas-thesis-1413 p.36}
 
 ## Romanı ve Kopyası
 

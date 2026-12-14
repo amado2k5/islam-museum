@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fussilat Suresi [[passage/quran-41|'nin 42. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}]]
+Fussilat Suresi [[passage/quran-41|'nin 42. ayeti, ki bu bir Mekke suresidir.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 54 ayetten 42. ayet. Metin, donmuş Tazil'in Mushaf'ından korunmuş olup burada yeniden yazılmamıştır.

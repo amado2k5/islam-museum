@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Mekke'den ayrılma gecesi: Kureyş'in on bir yaşlısı gece yarısından sonra Peygamber'in evini kuşatarak onu öldürdü. Ali [[person/ali-ibn-abi-talib|yatağında uyudu ve Peygamber aralarından sağ salim çıktı {cite:mubarakpuri-raheeq pp.161-163}]].
+Mekke'den ayrılma gecesi: Kureyş'in on bir yaşlısı gece yarısından sonra Peygamber'in evini kuşatarak onu öldürdü. Ali [[person/ali-ibn-abi-talib|yatağında uyudu ve Peygamber aralarından sağ salim çıktı]] {cite:mubarakpuri-raheeq pp.161-163}.
 
 ## Ne oldu
 Qureyş, Peygamber'i öldürme kararı aldığında — Dar al-Nadwa tarafından hazırlanmış bir plan — Allah ona ayrılmasına izin verdi ve komployu bildirdi. Göç sırasında Ebu [[person/abu-bakr|Bekir'in evine giderek onunla göçün]] aşamalarını görüştü {cite:mubarakpuri-raheeq p.161}.

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/end-of-jewish-supremacy-yathrib.md}
 ---
 ## Özet
-İbn el-Athir, İslam'dan önceki Yatrib hakkında bir haber anlatır: Yahudilerin Medine'yi fethi [[place/medina|Fatilerin öldürülmesinden sonra nasıl sona erdiğini, Ews ve Hazraj'ı en saygın halkı haline getirdiğini. {cite:kamil-ibn-al-athir p. 487-491}]]
+İbn el-Athir, İslam'dan önceki Yatrib hakkında bir haber anlatır: Yahudilerin Medine'yi fethi Fatilerin öldürülmesinden sonra nasıl sona erdiğini, Ews ve Hazraj'ı en saygın halkı haline getirdiğini. {cite:kamil-ibn-al-athir p. 487-491}
 
 ## Fattunların Katliamı
 İbn al-Athir, Yahudilerin şehre hakim olduğunu, Ews ve Hazraj yerleştiğinde şehre hakim olduklarını, ta ki Yahudilerin Banu Lalaba'dan gelen Fattiyun tarafından yönetilmesine kadar olduğunu belirtir. Onu kötü ve kötü bir adam olarak tanımlar; Yahudilerin ona sadece kadın kocasından önce girdiği için evlenmemesi gerektiğini belirtir. [[person/malik-ibn-al-ajlan|Malik ibn al-Ajlan]] al-Khazraji'nin kız kardeşi evlendiğinde ona bağırdı, bu yüzden Malik tehlikede Fattiyonlara girdi ve onu öldürdü. {cite:kamil-ibn-al-athir p. 487-491}

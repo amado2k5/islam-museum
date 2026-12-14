@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-17 Ramazan 2 Hj.'de Badr [[event/battle-of-badr|Muharebesi'nin açılış düellosu]] : üç Kurayş soylusu üç Müslümana karşı; üç Kureyşin öldürülmesi ve bir Müslümanın ölümcül yaralanmasıyla {cite:mubarakpuri-raheeq pp.216-217} sona erdi.
+17 Ramazan 2 Hj.'de Badr [[event/battle-of-badr|Muharebesi'nin açılış düellosu]]: üç Kurayş soylusu üç Müslümana karşı; üç Kureyşin öldürülmesi ve bir Müslümanın ölümcül yaralanmasıyla {cite:mubarakpuri-raheeq pp.216-217} sona erdi.
 
 ## Ne oldu
 Savaşı ilk başlatan, Müslümanların havuzundan içeceğine veya yok edeceğine yemin eden el-Esvad bin Abdül-Esad el-Makhzumi oldu, ancak [[person/hamza|Hamza onu]] havuzda öldürdü {cite:mubarakpuri-raheeq p.216}. Sonra bir aileden Kureyş'in en iyi üç süvarisi — Üte, Şeybe, Rabi'ah'ın oğulları ve el-Velid ibn Utbah — düello aramak için dışarı çıktı {cite:mubarakpuri-raheeq p.216}.
@@ -17,7 +17,7 @@ Savaşı ilk başlatan, Müslümanların havuzundan içeceğine veya yok edeceğ
 ## Düellolar
 İbn İşak'ın rivayetine göre, Bariz Ubeyde — halkın en yaşlısı — Utbah, Bariz Hamza Şeybah ve Ali Bariz el-Velid; Ahmed ve Ebu Davud'un anlatımında ise Ubeyde Barz al-Walid, Ali Barz Şeybe, Hamza Barz Utbah {cite:mubarakpuri-raheeq pp.216-217} {cite:mishkat-al-masabih} olarak adlandırılır.
 
-Hamza ve Ali ise öldürülene kadar rahatlama alamadı. Ubayda'ya gelince, iki ağır darbe aldı, her biri diğerinden daha şiddetliydi, sonra yoldaşları Utbah'a saldırdı ve onu öldürdü. Ubeyda bacağının şiddetine katlandı; Ubaydah [[place/al-safra|]] dört ya da beş gün sonra sarı hummadan öldü {cite:mubarakpuri-raheeq p.217}.
+Hamza ve Ali ise öldürülene kadar rahatlama alamadı. Ubayda'ya gelince, iki ağır darbe aldı, her biri diğerinden daha şiddetliydi, sonra yoldaşları Utbah'a saldırdı ve onu öldürdü. Ubeyda bacağının şiddetine katlandı; Ubaydah dört ya da beş gün sonra sarı hummadan öldü {cite:mubarakpuri-raheeq p.217}.
 
 Ali, 'Bu ikisi Rab'leri için tartışan rakiplerdi' (El-Hac 19) ayetinin düello partileriyle ilgili olarak açıklandığını yemin etti {cite:mubarakpuri-raheeq p.217}. Düellonun sonu, çok tanrılılar için kötü bir başlangıç oldu; çünkü en iyi üç şövalye ve liderlerini aynı anda kaybettiler {cite:mubarakpuri-raheeq p.217}.
 

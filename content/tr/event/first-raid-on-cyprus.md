@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/first-raid-on-cyprus.md}
 ---
 ## Özet
-Muaviye bin Ebi Sufyan [[person/muawiya-ibn-abi-sufyan|]], [[place/qubrus|Kıbrıs'a]] denizde saldırmıştır; bu, Roma Denizi'nde Müslümanların ilk deniz seferiydi, Al-Waqidi'den Al-Baladhuri'ye göre. Tarihi 28 Hicri'dir. {cite:futuh-buldan-maarif-1407}
+Muaviye bin Ebi Sufyan, [[place/qubrus|Kıbrıs'a]] denizde saldırmıştır; bu, Roma Denizi'nde Müslümanların ilk deniz seferiydi, Al-Waqidi'den Al-Baladhuri'ye göre. Tarihi 28 Hicri'dir. {cite:futuh-buldan-maarif-1407}
 
 ## İzin
 Muaviye, Ömer'den denize açılmak için izin istedi ama izin vermedi. Osman [[person/uthman-ibn-affan|vali olduğunda]] ona aynı mektubu yazdı. İzin verdi tek bir şartla: "Eşinle denize çıkarsan, izin olarak çık; aksi takdirde olmaz." {cite:tarikh-khulafa-minhaj-1434 p.269}

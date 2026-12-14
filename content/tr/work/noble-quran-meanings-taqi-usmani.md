@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 # Kutsal Kur'an'ın Anlamları ve Açıklayıcı Dipnotlar, Muhammed Taki El-Osman tarafından
 
 ## Özet
-1943 doğumlu Muhammed Taki el-Osmani tarafından derlenen Kur'an anlamlarının İngilizce çevirisi, ilk olarak 2007'de yayımlanmıştır. 19. yüzyılda Hindistan'da ortaya çıkan ve geleneksel Hanefi fıkhatının otoritesine bağlı olan Deobandi okuluna aittir. {cite:gloqur-taqi-usmani-noble-quran} Bu, Deobandlı bir âlim tarafından yapılan ilk İngilizce Kur'an çevirisidir. {cite:gloqur-taqi-usmani-noble-quran} [[work/quran|]]
+1943 doğumlu Muhammed Taki el-Osmani tarafından derlenen Kur'an anlamlarının İngilizce çevirisi, ilk olarak 2007'de yayımlanmıştır. 19. yüzyılda Hindistan'da ortaya çıkan ve geleneksel Hanefi fıkhatının otoritesine bağlı olan Deobandi okuluna aittir. {cite:gloqur-taqi-usmani-noble-quran} Bu, Deobandlı bir âlim tarafından yapılan ilk İngilizce Kur'an çevirisidir. {cite:gloqur-taqi-usmani-noble-quran} 
 
 ## Çevirici
 Al-Usmani, Deoband'da [[person/muhammad-shafi-usmani|babası Muhammed Şafi'nin oğlu olarak doğdu]]; babası Muhammed Şafi, bölünmeden sonra Pakistan'a göç etmiş ve [[listing/darul-uloom-karachi|Darul Uloom Karaçi'yi]] kurmuştur; oğlu orada eğitim görmüş, ardından Pakistan'da Şeriat kurumlarında görev almış, bir İslami banka kurmuş, Pakistan Merkez Bankası Şeriat Kurulu'nun başkanlığını yapmış ve [[group/muslim-world-league|Müslüman Dünya Ligi dahil uluslararası kuruluşların]] üyesidir. {cite:gloqur-taqi-usmani-noble-quran}

@@ -16,7 +16,7 @@ Her kayıt için, eylemin ne için kullanıldığını tek bir cümleyle yazın,
 Malzemelerin ve becerilerin nereden geldiğine, kimlerin adının geçtiğine, kimlerin öne çıkarıldığına ve kimlerin dışarıda bırakıldığına dikkat edin. Bir örneği, kendi topluluğunuzdan bildiğiniz bir çalışmayla karşılaştırın.
 
 ## derinleşmek
-Bir giysinin üzerindeki tek bir yazı şeridini okuyun. TDV Ansiklopedisi, şeridin genellikle yaka ve kollarda veya giysinin göğsünde veya sırtında işlendiğini ve çoğunlukla Kufi yazısıyla yazıldığını belirtiyor ([[invention/tiraz|]] {cite:tdv-tiraz pp. 112–114}. Metni genellikle Besmele (Kur'an'ın açılış cümlesi), iman ikrarı (şahada), hükümdarın ve ailesinin adını ve uzun ömür ve hükümdarlık için bir duayı içeriyordu. Genellikle üretim yerini ve ate'den sorumlu vezir veya yetkiliyi belirtiyor, nadiren de dokumacının adını veriyordu {cite:tdv-tiraz pp. 112–114}. Aynı ansiklopedi, [[person/abd-al-malik-ibn-marwan|Abdülmalik ibn Mervan'ın]] Mısır tekstillerinde Yunan şeridinin bırakılmasını ve yerine iman ikrarının yazılmasını emrettiğini {cite:tdv-tiraz pp. 112–114} ve devletin bu şeridi halifenin, devlet memurlarının ve askerlerin giysileri için benimsediğini belirtiyor {cite:tdv-tiraz pp. 112–114}. İbn Haldun, giysilerin bu bantla işaretlenmesinin, giyen kişiyi, sultandan daha düşük rütbedeki kişilere veya sultanın giysileriyle onurlandırdığı ya da devleti içinde bir göreve atadığı kişilere kadar ayırt etmek için yapıldığını ekler {cite:muqaddima-ibn-khaldun p. 256}.
+Bir giysinin üzerindeki tek bir yazı şeridini okuyun. TDV Ansiklopedisi, şeridin genellikle yaka ve kollarda veya giysinin göğsünde veya sırtında işlendiğini ve çoğunlukla Kufi yazısıyla yazıldığını belirtiyor ( {cite:tdv-tiraz pp. 112–114}. Metni genellikle Besmele (Kur'an'ın açılış cümlesi), iman ikrarı (şahada), hükümdarın ve ailesinin adını ve uzun ömür ve hükümdarlık için bir duayı içeriyordu. Genellikle üretim yerini ve ate'den sorumlu vezir veya yetkiliyi belirtiyor, nadiren de dokumacının adını veriyordu {cite:tdv-tiraz pp. 112–114}. Aynı ansiklopedi, [[person/abd-al-malik-ibn-marwan|Abdülmalik ibn Mervan'ın]] Mısır tekstillerinde Yunan şeridinin bırakılmasını ve yerine iman ikrarının yazılmasını emrettiğini {cite:tdv-tiraz pp. 112–114} ve devletin bu şeridi halifenin, devlet memurlarının ve askerlerin giysileri için benimsediğini belirtiyor {cite:tdv-tiraz pp. 112–114}. İbn Haldun, giysilerin bu bantla işaretlenmesinin, giyen kişiyi, sultandan daha düşük rütbedeki kişilere veya sultanın giysileriyle onurlandırdığı ya da devleti içinde bir göreve atadığı kişilere kadar ayırt etmek için yapıldığını ekler {cite:muqaddima-ibn-khaldun p. 256}.
 
 ## yaygın hata
 Yazının İslam ile başladığını varsaymak kolaydır. Ancak kayıtlar bunun böyle olmadığını gösteriyor: Persler ve Romalılar arasında İslam'dan önceye dayanıyor ve TDV Ansiklopedisi bunu Mısır Firavunlarına kadar {cite:tdv-tiraz pp. 112–114} {cite:muqaddima-ibn-khaldun p. 256} kadar izliyor. Kaynakların Abdülmalik'e atfettiği şeye gelince, bu bir üslup değişikliğidir ve el-Baladhuri'nin ifadesi ihtiyatlıdır: Abdülmalik bunu yapan "ilklerden" biriydi {cite:futuh-buldan-maarif-1407 pp. 335–336}.
@@ -28,10 +28,10 @@ Yazının İslam ile başladığını varsaymak kolaydır. Ancak kayıtlar bunun
 Kayıtlara göre, el-Ma'mun kardeşi el-Amin'e isyan ettiğinde, giysiden adını ve halife unvanını kaldırmıştır {cite:tdv-tiraz pp. 112–114}. Kayıtlardan bir gerekçe belirtin ve bunun sadece dekoratif olduğu itirazını ele alın: Giysi üzerindeki isim bir onur hediyesi miydi yoksa otorite sembolü müydü?
 
 ## Müzeye
-- [[invention/tiraz|Stil]] : Kim sipariş etti, etiketlerinde ne yazıyordu ve kim giydi.
-- [[building/dome-of-the-rock|Kubbetü's-Sahra]] : Kubbeli kutsal mekan ve açıklaması.
-- [[concept/gold-leaf-glass-tesserae|Yaldızlı cam mozaik parçaları]] : cam küpler ve bir araştırmacının içindeki altının içeriği.
-- [[person/abd-al-malik-ibn-marwan|Abdülmalik ibn Mervan]] : Kaynaklarda değişimin arkasında olduğu belirtilen halife.
+- [[invention/tiraz|Stil]]: Kim sipariş etti, etiketlerinde ne yazıyordu ve kim giydi.
+- [[building/dome-of-the-rock|Kubbetü's-Sahra]]: Kubbeli kutsal mekan ve açıklaması.
+- [[concept/gold-leaf-glass-tesserae|Yaldızlı cam mozaik parçaları]]: cam küpler ve bir araştırmacının içindeki altının içeriği.
+- [[person/abd-al-malik-ibn-marwan|Abdülmalik ibn Mervan]]: Kaynaklarda değişimin arkasında olduğu belirtilen halife.
 
 ## Bunu dene
 [[building/dome-of-the-rock|Kubbetü's-Sahra'nın]] kaydını, [[concept/gold-leaf-glass-tesserae|yaldızlı cam mozaik panellerin]] kaydını ve [[invention/tiraz|üslubun]] kaydını okuyun. Her biri için, amacını anlatan bir cümle, kullanılan malzemeleri anlatan bir cümle ve onu yapan toplumu anlatan bir cümle yazın.

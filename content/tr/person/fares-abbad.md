@@ -14,7 +14,7 @@ Faris Abdul Rabbo Muhammad Abbad (11 Nisan 1980 doğumlu) Yemenli bir Kur'an oku
 
 ## Köken
 
-Makalede alıntılanan bir konuşmada, çocukken çeşitli camilerdeki ezber okullarında Kur'an'ı ezberlediğini, ta ki Sana'a'daki Hael Caddesi'ndeki Bilal bin Rabah Camii'nde Kur'an-ı Kerim'i Ezberleme Hayır Kurumu örnek dersler vermeye başlayana kadar devam ettiğini anlatıyor [[place/sanaa|]]. Orada ders veren ilk kişi Fadl Abdullah Murad'dı ve Kur'an'ı orada ezberlemeyi tamamladı. {cite:wikipedia-fares-abbad-ar}
+Makalede alıntılanan bir konuşmada, çocukken çeşitli camilerdeki ezber okullarında Kur'an'ı ezberlediğini, ta ki Sana'a'daki Hael Caddesi'ndeki Bilal bin Rabah Camii'nde Kur'an-ı Kerim'i Ezberleme Hayır Kurumu örnek dersler vermeye başlayana kadar devam ettiğini anlatıyor. Orada ders veren ilk kişi Fadl Abdullah Murad'dı ve Kur'an'ı orada ezberlemeyi tamamladı. {cite:wikipedia-fares-abbad-ar}
 
 ## Yolculuk
 

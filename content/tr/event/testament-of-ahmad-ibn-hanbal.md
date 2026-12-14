@@ -28,7 +28,7 @@ Salih rivayet eder ki, [[person/muhammad-ibn-abd-allah-ibn-tahir|İbn Tahir'in k
 El-Dhahabi, Ahmed Salih'in en büyük oğlunun İsfahan yargıcı olarak atandığını ve 265 Hicri yılında, altmış yaşından fazla olarak orada öldüğünü belirtir; çocukları arasında, babasının anlatıcısı Abdullah vardı, babası 290 Hicri'de 77 yaşında vefat etti; ve Saeed, Ahmad'ın ölümünden elli gün önce doğdu; Hasan, Muhammed ve Zeyneb hakkında ise durumları hakkında hiçbir bilgi ona ulaşmamıştır. {cite:siyar-alam-nubala scan vol. 1 p. 964} Yazılı kaynaklar, borçlarının ödendiği ev ve cebinde kalan birkaç dirhem dışında bir ev veya servetten bahsetmez. {cite:siyar-alam-nubala scan vol. 1 p. 950} {cite:tarikh-dimashq-ibn-asakir-fikr-1995 vol. 5 p. 326}
 
 ## Mezar
-Ölüm kaydı, [[event/death-of-ahmad-ibn-hanbal|kendisi için yapılan dualar ve Asr namazından sonra defin işlemlerini içermektedir; burada okunan kaynaklar mezarın tam yerini belirtmemektedir]].
+Ölüm kaydı, kendisi için yapılan dualar ve Asr namazından sonra defin işlemlerini içermektedir; burada okunan kaynaklar mezarın tam yerini belirtmemektedir.
 
 ## Anlatılar ve Farklılıkları
 El-Mervazi'nin rivayeti, Abdullah'ın vasiyetle ilgili rivayetinden farklıdır: ilkinde orduda hastalık öncesi açlık ve açlıktan zayıf düşmüştür {cite:siyar-alam-nubala scan vol. 1 p. 964}, ikincisinde Salih son hastalığında ona vasiyeti okuyup onaylamıştır {cite:tarikh-dimashq-ibn-asakir-fikr-1995 vol. 5 p. 326}. Ne El-Dahabi ne de İbn Asakir, her iki durumda da vasiyetin tek bir vasiyet olup olmadığını netleştirmez. El-Dahabi, İbn Kâni'nin ölümünü Rabi'l-Akhir'e yerleştirmekle hata yaptığını belirtir. {cite:siyar-alam-nubala scan vol. 1 p. 965}

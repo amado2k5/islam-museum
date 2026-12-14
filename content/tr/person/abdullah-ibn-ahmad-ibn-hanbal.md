@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abdullah-ibn-ahmad-ibn-hanbal.md}
 ---
 ## Özet
-İmam Ahmed'in oğlu ve kitaplarının rivayetçisi [[person/ahmad-ibn-hanbal|olan 'Fada'il al-Sahabah' editörü tarafından anlatılan, imam, ezberci ve delil olan Ebu Abd al-Rahman Abdullah ibn Ahmed ibn Muhammad ibn]] Hanbal {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41}. 213 Hicri doğumlu ve 290 Hicri {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41-42} yılında vefat etmiştir.
+İmam Ahmed'in oğlu ve kitaplarının rivayetçisi olan 'Fada'il al-Sahabah' editörü tarafından anlatılan, imam, ezberci ve delil olan Ebu Abd al-Rahman Abdullah ibn Ahmed ibn Muhammad ibn Hanbal {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41}. 213 Hicri doğumlu ve 290 Hicri {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41-42} yılında vefat etmiştir.
 
 ## Öğrencileri ve Şeyhleri
 Gençliğinde bilgi aradı; babası İbrahim ibn el-Haccac, Ahmed ibn Mani' al-Baghawi, [[person/yahya-ibn-main|Yahya ibn Ma'in]] ve daha birçok kişiden dört yüzü {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41} fazla rivayet etti. El-Nasa'i, Ebu Bekir el-Şafii, İbn Ebi Hatim, [[person/al-qatiqi|Ebu Bekir el-Kutai]]'i ve diğerleri ondan rivayet etti {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.41}.

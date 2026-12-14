@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/qays-tukharistan-campaign.md}
 ---
 ## Özet
-El-Baladhuri, İbn Amir'in [[person/qays-ibn-al-haytham|Kays ibn al-Haytham'ı]] Horasan'ın vali yardımcısı olarak atadığını ve bunun üzerine Tokharistan topraklarından geçtiğini belirtir. Samancan'a ulaşana kadar bir şehre sadece halkı onunla barış yaptı [[place/siminjan|]], ancak onlar reddetti, bu yüzden kuşattı ve zorla fethetti. {cite:futuh-buldan-maarif-1407}
+El-Baladhuri, İbn Amir'in [[person/qays-ibn-al-haytham|Kays ibn al-Haytham'ı]] Horasan'ın vali yardımcısı olarak atadığını ve bunun üzerine Tokharistan topraklarından geçtiğini belirtir. Samancan'a ulaşana kadar bir şehre sadece halkı onunla barış yaptı, ancak onlar reddetti, bu yüzden kuşattı ve zorla fethetti. {cite:futuh-buldan-maarif-1407}
 
 ## Kampanya
 Kaynak, geçtiği toprakların halkının ona barışçıl bir şekilde boyun eğdiğini söylüyor. Samanjan'a gelince, halkı reddetti, bu yüzden Qays onları kuşattı ve zorla ele geçirdiler. {cite:futuh-buldan-maarif-1407}

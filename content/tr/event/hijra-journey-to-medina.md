@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[person/muhammad|Peygamber]] ve [[person/abu-bakr|Ebu Bekir, rehberleri Abdullah bin Uraykit ve Amer bin Fuhayra ile birlikte]] [[place/ghar-thawr|Sevr mağarasından]] ayrıldılar ve bilinen yoldan değil, kıyı yolundan giderek Hicretin birinci yılı Rebiü'l-Evvel ayının sekizinci günü Pazartesi günü Kuba'ya ulaştılar {cite:mubarakpuri-raheeq p.167} {cite:mubarakpuri-raheeq p.170}.
+[[person/muhammad|Peygamber]] ve Ebu Bekir, rehberleri Abdullah bin Uraykit ve Amer bin Fuhayra ile birlikte [[place/ghar-thawr|Sevr mağarasından]] ayrıldılar ve bilinen yoldan değil, kıyı yolundan giderek Hicretin birinci yılı Rebiü'l-Evvel ayının sekizinci günü Pazartesi günü Kuba'ya ulaştılar {cite:mubarakpuri-raheeq p.167} {cite:mubarakpuri-raheeq p.170}.
 
 ## bu şekilde
 [[person/umm-maabad|Umm]] Ma'bad el-Khuza'iyyah'ın yanından geçtiler; o da onlara yemek verdi ve koyunlarını sağdı {cite:mubarakpuri-raheeq p.169}. [[person/suraqa-ibn-malik|Suraqah ibn Malik]], sevap umuduyla onları takip etti, ancak atının toynakları dizlerine kadar toprağa gömüldü. Korunma istedi ve Peygamber ona bir deri parçası üzerine güvenli geçiş mektubu yazdı {cite:mubarakpuri-raheeq p.168} {cite:mubarakpuri-raheeq p.169}. Peygamber yolda Ebu Burayde ile karşılaştı; o da kabilesinden yetmiş adamla birlikte İslam'ı kabul etti ve sonra onun sarığını sancak olarak kullandı {cite:mubarakpuri-raheeq p.170}. El-Zubayr, Suriye'den dönen Müslüman tüccarlardan oluşan bir kervanla karşılaştı ve ona ve Ebu Bekir'e beyaz giysiler verildi {cite:mubarakpuri-raheeq p.170} {cite:sahih-al-bukhari 1/555}.

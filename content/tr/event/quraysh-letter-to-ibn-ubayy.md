@@ -7,13 +7,13 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Kureyş [[group/quraysh|]], Abdullah ibn Ubeyy ibn Salul [[person/abdullah-ibn-ubayy|ve Medine'deki sahabeleri arasında olan kafirlere şöyle yazdı]] : Yoldaşımızı sığındınız, Allah'a yemin ederiz ki onunla savaşacağız, onu kovacağız ya da hep birlikte size yürüyeceğiz, ta ki savaşçılarınızı öldürüp kadınlarınıza saldırana kadar {cite:mubarakpuri-raheeq p.194}.
+Kureyş, Abdullah ibn Ubeyy ibn Salul [[person/abdullah-ibn-ubayy|ve Medine'deki sahabeleri arasında olan kafirlere şöyle yazdı]]: Yoldaşımızı sığındınız, Allah'a yemin ederiz ki onunla savaşacağız, onu kovacağız ya da hep birlikte size yürüyeceğiz, ta ki savaşçılarınızı öldürüp kadınlarınıza saldırana kadar {cite:mubarakpuri-raheeq p.194}.
 
 ## İbn Abi'nin yanıtı
 Mektup alınır almaz, Abdullah ibn Ubeyy Kureyş'in emirlerine uydu. Krallığının elinden alındığını görünce Peygamber'e karşı kin besledi. O ve putperestler Peygamber'e karşı savaşmak için toplandılar. Peygamber onlara geldi ve dedi ki: Kureyş'in sizden gelen uyarısı uç noktaya ulaştı. Oğullarınızla ve kardeşlerinizle savaşmak istiyorsunuz, bu yüzden bunu duyunca dağılın {cite:mubarakpuri-raheeq p.194}. İbn Ubeyy kavga etmekten kaçındı, ancak kitap onun Kureyşle işbirliği yaptığını ve Müslümanlar ile müşrikler arasında anlaşmazlık tohumu yaratmak için bir fırsat gördüğüne inanır {cite:mubarakpuri-raheeq p.194} {cite:mubarakpuri-raheeq p.195}.
 
 ## Mekke'de Saad bin Muadh
-Sa'd ibn Mu'adh [[person/sad-ibn-muadh|]] hacda kaldı ve [[person/umayya-ibn-khalaf|Umeyye bin Halef'in yanında kaldı]]. Ebu Cahl ona şöyle dedi: Gençliğini koruyarak Mekke'yi güvenle dolaşacak mısın? Sâud şöyle cevap verdi: Allah aşkına, eğer beni bundan alıkoyarsan, seni bundan daha zor olan, Medine {cite:mubarakpuri-raheeq p.195} halkına giden yolundan da alıkoyarım.
+Sa'd ibn Mu'adh hacda kaldı ve [[person/umayya-ibn-khalaf|Umeyye bin Halef'in yanında kaldı]]. Ebu Cahl ona şöyle dedi: Gençliğini koruyarak Mekke'yi güvenle dolaşacak mısın? Sâud şöyle cevap verdi: Allah aşkına, eğer beni bundan alıkoyarsan, seni bundan daha zor olan, Medine {cite:mubarakpuri-raheeq p.195} halkına giden yolundan da alıkoyarım.
 
 ## Qureyş'in tehdidi
 Kureyş Müslümanlara buyurdu: Bizi Yatrib'e bırakacağınıza aldanmayın; gelip sizi kalenizden kovacağız {cite:mubarakpuri-raheeq p.195} {cite:rahma-lil-alamin 1/116}. Peygamber geç saatlere kadar uyanık kalırdı ve Müslüman, Aişe'den rivayet etti ki, o gece Said bin Ebi Vakkas'ı korumaya gelmiş, Peygamber onun için dua etmiş ve uyumuş {cite:mubarakpuri-raheeq p.195} {cite:sahih-muslim 2/280}.

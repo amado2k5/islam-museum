@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/fadl-taallum-al-arabiyya.md}
 ---
 ## Özet
-Bu sayfa, Sahabeler ve Takipçiler'den Arapça öğrenme hakkında anlatılanları ve iki büyük âlimin desteklediklerini derler: [[person/al-shafii|El-Risalah'da El-Şafi]]'i ve [[person/ibn-taymiyya|İqtida' El-Sirat El-Mustaqim'de İbn Teymiyye. Her rivayet, onu anlatanlarla ve doğrulayıcıların kararlarıyla birlikte aktarılır; çünkü bazıları bir doğrulayıcı tarafından doğrulanır ve diğeri tarafından bağlantısız kabul edilir, bazıları ise aktarım zinciri olmadan bahsedilir. Sayfa söylenenleri anlatır ve üzerine fetva vermez]].
+Bu sayfa, Sahabeler ve Takipçiler'den Arapça öğrenme hakkında anlatılanları ve iki büyük âlimin desteklediklerini derler: [[person/al-shafii|El-Risalah'da El-Şafi]]'i ve İqtida' El-Sirat El-Mustaqim'de İbn Teymiyye. Her rivayet, onu anlatanlarla ve doğrulayıcıların kararlarıyla birlikte aktarılır; çünkü bazıları bir doğrulayıcı tarafından doğrulanır ve diğeri tarafından bağlantısız kabul edilir, bazıları ise aktarım zinciri olmadan bahsedilir. Sayfa söylenenleri anlatır ve üzerine fetva vermez.
 
 ## Sahabelerin Eserleri ve Ömer'e Atfedilenler
 İbn Abi Şeybe, El-Musannaf'ta, Kur'an'ın ayrıştırılması bölümünde, Ebu bin Ka'b'dan Arapça'yı Kur'an'ı ezberlemeyi öğrendiğiniz gibi öğrenmeyi emrettiğini anlatır. Baskının editörü, zincirinin rivayetçilerinin güvenilir olduğunu söyler {cite:musannaf-ibn-abi-shayba-shathri-2015 16 p.390}. Bu rivayet babama atfedilir, Ömer'e değil.

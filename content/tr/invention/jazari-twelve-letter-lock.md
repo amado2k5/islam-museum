@@ -26,7 +26,7 @@ Bu karşılaştırma, yazarın önceden var olan bir çalışma diline sahip bir
 
 Kapı, önce kapağın görünümüyle başlar, sonra disklere ve üst üste binen eksenlere, nihayetinde de iç panele ve kapanmaya geçer; yani, elin gördüğünden dışarıdan görünmeyene kadar {cite:jazari-hill-1974 pp.199–201}. Bu düzenleme, okuyucunun hem metne hem de çizime neden ihtiyaç duyduğunu açıklar: dört kontrole sahip güzel bir yüzey, kendi başına, iç koşulların sayısını veya bunların nasıl birleştirildiğini bize anlatmaz.
 
-Hill'in çevirisi, kaynağa bağlı olarak kitabın tarihini 1204 ile 1206 arasına yerleştirirken, TDV makalesi kitabın yazarın Amid'deki Artuklu hizmeti sırasında 1205 yılında tamamlandığını belirtmektedir ([[place/amid|]] {cite:jazari-hill-1974 introduction-life} {cite:tdv-cezeri pp.505–506}. Bunlar, ilk kutunun yapıldığı gün değil, belgeleme ve yazım tarihleridir. Bunları kesin bir kullanım tarihine dönüştürmüyoruz, ne de icat için Hicri bir karşılık uyduruyoruz.
+Hill'in çevirisi, kaynağa bağlı olarak kitabın tarihini 1204 ile 1206 arasına yerleştirirken, TDV makalesi kitabın yazarın Amid'deki Artuklu hizmeti sırasında 1205 yılında tamamlandığını belirtmektedir ( {cite:jazari-hill-1974 introduction-life} {cite:tdv-cezeri pp.505–506}. Bunlar, ilk kutunun yapıldığı gün değil, belgeleme ve yazım tarihleridir. Bunları kesin bir kullanım tarihine dönüştürmüyoruz, ne de icat için Hicri bir karşılık uyduruyoruz.
 
 ## Mucit ve yenilikçiler
 

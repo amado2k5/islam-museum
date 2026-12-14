@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Abd al-Malik'in kardeşi ve sağ yardımcısı, o dönemde Fas Sultanı olan ve Altın {cite:dawlat-uthmaniyya-salabi p. 265-270} lakabıyla anılan kişiydi.
 
 ## Savaşta
-Kardeşi Ridwan'ın [[person/ridwan-al-ilj|Vadi el-Makhazin gününde ölümünü gizledi ve ordunun ilerleyişine Portekizlilerin arkasını şok ederek yönetti. 30 Jumada al-Akhirah 986 Hicri {cite:dawlat-uthmaniyya-salabi p. 265-267} tarihinde aynı savaş alanında sultan]] olarak bağlılık yemini etti.
+Kardeşi Ridwan'ın Vadi el-Makhazin gününde ölümünü gizledi ve ordunun ilerleyişine Portekizlilerin arkasını şok ederek yönetti. 30 Jumada al-Akhirah 986 Hicri {cite:dawlat-uthmaniyya-salabi p. 265-267} tarihinde aynı savaş alanında sultan olarak bağlılık yemini etti.
 
 ## Devlet
 Kardeşinin yaklaşımını sürdürdü: bakanları çalışma saatlerinden sorumlu tutmak, gizli yazışmalar için sembolik mektuplar, yargıyı yürütmeden ve Kasbah Camii başkanlığında bir şikayet konseyinden ayırmak, her yirmi kilometrede bir nöbet istasyonları, Diwan Konseyi, Osmanlı rejimine karşı yetkin liderlere sahip bir ordu, sahra hastaneleri, bir top evi, Larache ve Salé filoları ve batı Sudan topraklarına nüfuz genişletmek {cite:dawlat-uthmaniyya-salabi p. 268-270}.

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Rute Ibn Battuta [[person/ibn-battuta-muhammad|]] dari Maroko ke [[place/cairo|Kairo]], seperti yang diceritakan di awal perjalanannya. Disebutkan bahwa ia lahir di [[place/tanja|Tangier]], kemudian memulai perjalanan di [[place/tlemcen|Tlemcen]] {cite:rihla-ibn-battuta-1958 pp.5–19}.
+Rute Ibn Battuta dari Maroko ke [[place/cairo|Kairo]], seperti yang diceritakan di awal perjalanannya. Disebutkan bahwa ia lahir di [[place/tanja|Tangier]], kemudian memulai perjalanan di [[place/tlemcen|Tlemcen]] {cite:rihla-ibn-battuta-1958 pp.5–19}.
 
 ## Jalur
 Ia tiba di Tlemcen dan ditemani oleh Rasulli, Raja Ifriqiya, yang mengikuti mereka hingga Miliana {cite:rihla-ibn-battuta-1958 p.5}. Ia kemudian melewati Aljir dan Bejaia {cite:rihla-ibn-battuta-1958 p.5}, Konstantinus dan Bourne {cite:rihla-ibn-battuta-1958 p.6}, lalu Tunis, di mana ia tinggal dan menyaksikan Idul Fitri dan pergi di akhir Dhu al-Qi'dah {cite:rihla-ibn-battuta-1958 pp.6–7}.

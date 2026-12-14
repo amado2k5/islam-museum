@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/nujum-al-ulum.md}
 ---
 ## Özet
-[[person/ali-adil-shah-i|"Bilim Yıldızları", Dublin'deki Chester Beatty Kütüphanesi'nde bulunan ve Mark Zabrowski tarafından astronomi, sihir, hayvanlar ve silahlar alanlarında bilgi koleksiyonu olarak tanımlanan bir el yazmasıdır. Kitapta 876 resim bulunur; bazıları tam sayfa, bazıları ise dipnot süslemeleriyle birlikte]]. Bijapur [[concept/bijapur-painting|'daki Ali Adil Şah I]] dönemine atfedilen en önemli eserdir. {cite:zebrowski-deccani-painting-1983 p. 60}
+"Bilim Yıldızları", Dublin'deki Chester Beatty Kütüphanesi'nde bulunan ve Mark Zabrowski tarafından astronomi, sihir, hayvanlar ve silahlar alanlarında bilgi koleksiyonu olarak tanımlanan bir el yazmasıdır. Kitapta 876 resim bulunur; bazıları tam sayfa, bazıları ise dipnot süslemeleriyle birlikte. Bijapur [[concept/bijapur-painting|'daki Ali Adil Şah I]] dönemine atfedilen en önemli eserdir. {cite:zebrowski-deccani-painting-1983 p. 60}
 
 ## Bölümleri
 Görüntüler bölümlerin konularını takip eder: gökyüzü sahneleri, melekler, burçlar, tılsımlar ve büyücüler; sonra sihirli şekiller; sonra alaylar; sonra şeytan görüntüleri, bazıları korkutucu, bazıları Hindu tanrılarına benzeyen; sonra hayvanlar; sonra silahlar. Düello, Bijapur ve Ahmednagar'daki Müslüman gençler arasında bir tutkuydu ve meleği bunu kınadı. {cite:zebrowski-deccani-painting-1983 p. 60} {cite:zebrowski-deccani-painting-1983 p. 62} Yazar içeriği tanımlar, ancak tanımı onaylamaz veya yargılamaz.

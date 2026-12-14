@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Fatir suresinin 5 [[passage/quran-35|]]. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
+Fatir suresinin 5. ayeti, ki bu bir Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 45 ayetten 5. ayet. Metin Muşaf Tazl-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

@@ -26,7 +26,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 
 ## Seçilmiş Günlerin Antlaşması Üzerine (Al-Raheeq Al-Mukhtum, s. 60)
-Bu mühürlü nektar, al-As ibn Wa'il'in haklarını reddettiğinde [[person/al-as-ibn-wail|el-Zabidi'nin baskı yaptığı 'ittifaklar' arasında kabul edilir]]. Bunlar Abd al-Dar, Makhzum, Juh, Sahm Uday idi ve ona hiç dikkat etmediler. Bu [[event/hilf-al-fudul|, Banu Haşim, Banu el-Muttalib, Asad, Zehra ve Teym'in {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}]]) erdem anlaşmasının sebebiydi.
+Bu mühürlü nektar, al-As ibn Wa'il'in haklarını reddettiğinde [[person/al-as-ibn-wail|el-Zabidi'nin baskı yaptığı 'ittifaklar' arasında kabul edilir]]. Bunlar Abd al-Dar, Makhzum, Juh, Sahm Uday idi ve ona hiç dikkat etmediler. Bu [[event/hilf-al-fudul|, Banu Haşim, Banu el-Muttalib, Asad, Zehra ve Teym'in]] {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}) erdem anlaşmasının sebebiydi.
 
 ## Tomurcuklar için
 Banu Cuma kökenli bir Kureyş'in koludur ve soyu 'Cuma ibn Amr ibn Husays ibn Ka'b'dır; Habeşistan'a göç sırasında ondan Osman ibn Rabi'ah, Muhammed ibn Hatib ve El-Harit ibn Hatib olmuştur.

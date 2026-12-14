@@ -32,7 +32,7 @@ Bu eserler arasında, dönemin biyografilerinde el-Biruni'nin yirmi sekiz yaşı
 
 ## Mucit ve yenilikçiler
 
-Kitap yalnızca geç [[person/al-biruni-muhammad-ibn-ahmad|Abbasi döneminde yaşamış ve Arapça {cite:tdv-biruni-tumer biography} yazan Harezmli Müslüman bir inanan Muhammed bin Ahmed el-Biruni tarafından yazılmıştır {cite:kashf-zunun-furqan p. 179}. Hacı Halife'nin dizini, yazarını bilgisi nedeniyle "âlimin şeyhi" olarak tanımlar, {cite:kashf-zunun-furqan p. 179} olarak değil. Müze, kişinin biyografisinde El-Biruni'nin İslami kimliğini kaynak olarak kaydeder ve belirli bir düşünce okulunda ona ait olduğunu iddia etmez, bunu açıkça]] belirten bir açıklama yapılmaz.
+Kitap yalnızca geç [[person/al-biruni-muhammad-ibn-ahmad|Abbasi döneminde yaşamış ve Arapça]] {cite:tdv-biruni-tumer biography} yazan Harezmli Müslüman bir inanan Muhammed bin Ahmed el-Biruni tarafından yazılmıştır {cite:kashf-zunun-furqan p. 179}. Hacı Halife'nin dizini, yazarını bilgisi nedeniyle "âlimin şeyhi" olarak tanımlar, {cite:kashf-zunun-furqan p. 179} olarak değil. Müze, kişinin biyografisinde El-Biruni'nin İslami kimliğini kaynak olarak kaydeder ve belirli bir düşünce okulunda ona ait olduğunu iddia etmez, bunu açıkça belirten bir açıklama yapılmaz.
 
 ## Nasıl çalışır
 

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/musaylimas-letter-and-the-prophets-reply.md}
 ---
 ## Özet
-Musaylimah bin Habib [[person/musaylima|]], onuncu yılın sonunda Peygamber'e yazarak işte ortaklık iddiasında bulundu ve toprağın yarısını talep etti. Peygamber, toprağın Allah'a ait olduğunu ve onu istediği kullarından miras alabileceğini söyledi. {cite:ibn-hisham-saqqa 4/247}
+Musaylimah bin Habib, onuncu yılın sonunda Peygamber'e yazarak işte ortaklık iddiasında bulundu ve toprağın yarısını talep etti. Peygamber, toprağın Allah'a ait olduğunu ve onu istediği kullarından miras alabileceğini söyledi. {cite:ibn-hisham-saqqa 4/247}
 
 ## Musaylimah'ın Kitabı
 İbn İshak'a göre kitabın metni şöyledir: "Allah'ın Elçisi Musaylime'den, Allah'ın Elçisi Muhammed'e, selamün üzerinize olsun. Devamındakiler için bu konuyu sizinle paylaştım, toprağın yarısı bizde, Kureyş'in yarısı toprak var, ama Kureyş günahkar bir kolumdur." Ona iki elçi getirdi. {cite:ibn-hisham-saqqa 4/247} [[work/letter-of-musaylima-to-the-prophet|Musaylime'nin kitabına]] bakınız.

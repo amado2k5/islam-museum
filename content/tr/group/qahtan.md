@@ -19,7 +19,7 @@ Kahlan kabileleri Yemen'den göç etmiş ve adaya yayılmıştır. Göçlerinin 
 İskender'den sonra Tayfa krallarının saltanatı sırasında Kahtaniler göç etti ve Irak kırsalının [[place/iraq|bir kısmını işgal]] etti. Daha sonra Adnanidlerden göç edenler onları takip etti ve onları Fırat'ın bir kısmına yerleştirdi {cite:mubarakpuri-raheeq p.25} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
 ## Soy hakkı anlaşmazlığı
-Yazar, Süleyman el-Nadvi'nin Güssan ve Ensar krallarının Ehtan ve Hazraj'dan değil, [[person/nabit|Nebit bin İsmail {cite:mubarakpuri-raheeq p.20} {cite:tarikh-ard-al-quran 2/78-86} ailesinden]] olma olasılığını atfeder; bu klanların Kahtan'a atfedilmesi tartışmalıdır.
+Yazar, Süleyman el-Nadvi'nin Güssan ve Ensar krallarının Ehtan ve Hazraj'dan değil, [[person/nabit|Nebit bin İsmail]] {cite:mubarakpuri-raheeq p.20} {cite:tarikh-ard-al-quran 2/78-86} ailesinden olma olasılığını atfeder; bu klanların Kahtan'a atfedilmesi tartışmalıdır.
 
 ## Genç ziyaretçiler için
 Qahtan, Yemen'in eski kabilelerini birleştiren bir isimdir; ünlü kabileler buradan çıkmış ve tüm adaya yayılmıştır.

@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/facing-the-qibla-when-relieving-oneself.md}
 ---
 ## Özet
-Ebu Davud [[person/abu-dawud-al-sijistani|]], [[work/sunan-abi-dawud|Sünan]]'da kendini rahatlatırken kıble [[concept/qibla|ile yüzleşmenin hoşlanmamasını anlatan bir bölüm]] kurmuş, ardından ise kıblahın verdiği tavizle ilgili bir bölüm getirmiştir; [[person/abu-sulayman-al-khattabi|el-Hattabi]] her iki bölümü tefhürlerinde birleştirir ve her iki görüşü de anlatır. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 19} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21-22}
+Ebu Davud, [[work/sunan-abi-dawud|Sünan]]'da kendini rahatlatırken kıble [[concept/qibla|ile yüzleşmenin hoşlanmamasını anlatan bir bölüm]] kurmuş, ardından ise kıblahın verdiği tavizle ilgili bir bölüm getirmiştir; [[person/abu-sulayman-al-khattabi|el-Hattabi]] her iki bölümü tefhürlerinde birleştirir ve her iki görüşü de anlatır. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 19} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21-22}
 
 ## Yasaklama Hadisleri
 - [[person/salman-al-farisi|Salman]]: Ona 'Peygamberiniz size her şeyi öğretti.' Dedi ki: 'Evet, bize Kıble'ye idrar ile bakmayı, sağ elle arınmayı ve birimizden üçten az taşla arınmayı yasakladık.' {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 19-20}

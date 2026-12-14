@@ -14,4 +14,4 @@ Yazid, vaiz olarak ayağa kalktı ve Al-Suyuti'ye göre, kötü niyet, kibir ya 
 Burada belirtilmedikçe: muharebe detayları ve olayla ilgili diğer kaynakların pozisyonu gereklidir.
 
 ## Halife ibn Khayyat ile
-Halife ibn Khayyat, [[person/khalifa-ibn-khayyat|el-Velid bin Yezid'in Perşembe günü, 126. yılın Cumada'l-Ahira'dan iki gece kala, el-Bukhara'da öldürüldüğünü belirtir. {cite:tarikh-khalifa-umari-1985 p. 363}]]
+Halife ibn Khayyat, el-Velid bin Yezid'in Perşembe günü, 126. yılın Cumada'l-Ahira'dan iki gece kala, el-Bukhara'da öldürüldüğünü belirtir. {cite:tarikh-khalifa-umari-1985 p. 363}

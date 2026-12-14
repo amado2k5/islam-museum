@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Sebuah buku tentang aritmatika
 
-Buku Ibn Munim al-Abdari [[person/ibn-munim-al-abdari|]] dibagi menjadi dua bab utama, Sahih wa al-Kasur; buku ini menyajikan pengetahuan aritmatika daripada buku fatwa, meskipun penulis mengaitkan presentasinya dengan tujuan belajar aritmetika. Presentasi ini berjudul Euclid dan beberapa penyelesaian Mu'tamin atas bacaan yang telah dipersiapkan, dan membahas analisis serta sintesis dalam bukti {cite:arrabita-fiqh-hisab book structure and introduction}.
+Buku Ibn Munim al-Abdari dibagi menjadi dua bab utama, Sahih wa al-Kasur; buku ini menyajikan pengetahuan aritmatika daripada buku fatwa, meskipun penulis mengaitkan presentasinya dengan tujuan belajar aritmetika. Presentasi ini berjudul Euclid dan beberapa penyelesaian Mu'tamin atas bacaan yang telah dipersiapkan, dan membahas analisis serta sintesis dalam bukti {cite:arrabita-fiqh-hisab book structure and introduction}.
 
 Bagian kesebelas dari bagian yang benar menggunakan [[invention/combinatorics-ibn-munim|kecocokan dan susunan]] dalam penghitungan kata. Sampel warna dimulai dari sepuluh warna sutra hingga pilihan multi-ukuran, lalu memasukkan masalah pengulangan dan penyesuaian huruf. Kondisi dua puluh delapan karakter dan panjang maksimum dalam contoh bukanlah hitungan untuk setiap kata bermakna atau untuk setiap bahasa yang digunakan {cite:arrabita-fiqh-hisab combinatorial section} {cite:djebbar-ibn-munim-combinatoire pp9–13,19–23}.
 

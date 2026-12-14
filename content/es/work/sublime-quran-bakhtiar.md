@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 # El Sublime Corán (Laleh Bakhtiar)
 
 ## Resumen
-*El Sublime Corán* es una traducción al inglés de los significados del Corán [[work/quran|]] realizada por Laleh Bakhtiar, publicada por primera vez en 2007, que obtuvo notoriedad y reconocimiento casi por igual. {cite:gloqur-bakhtiar-sublime-quran}
+*El Sublime Corán* es una traducción al inglés de los significados del Corán realizada por Laleh Bakhtiar, publicada por primera vez en 2007, que obtuvo notoriedad y reconocimiento casi por igual. {cite:gloqur-bakhtiar-sublime-quran}
 
 ## Método
 Bakhtiar presentó la traducción como libre de cualquier sesgo denominacional o doctrinal, realizada mediante un método basado en la concordancia de raíces árabes en lugar de la literatura tafsir, y, siguiendo la equivalencia formal según su comprensión, sin notas ni comentarios. {cite:gloqur-bakhtiar-sublime-quran} Utiliza «Dios» en lugar de «Alá», argumentando que el Corán le dice al Profeta que hable con la gente en su propio idioma. {cite:gloqur-bakhtiar-sublime-quran}

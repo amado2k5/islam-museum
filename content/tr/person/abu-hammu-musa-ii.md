@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Tlemcen'deki Banu Abd al-Wad'ın Sultanı ve 'Üçüncü Balo'nun yazarı Abu Hamu Musa bin Yusuf bin Abd al-Rahman'dır. İbn Haldun onu bilgili bir sultan olarak tanımlar. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Tlemcen'e Dönüş
-Ailesinin felaketinden Tunus'ta kaçtı ve Al-Hajib ibn Tafrakin'in emrinde yerleşti. Hacib, onu Sultan Abu İnan'a teslim etmeyi reddetti. Daha sonra Al-Dawada ve Zoghba'dan takviyelerle döndü ve [[polity/zayyanid-tlemcen|Rabi'al-Awwal 760 H.'den sekiz ay sonra, Çarşamba günü Tlemcen'e girdi ve bağlılık yemini etti. Fas ordularının önüne çekildi, ardından üçüncü kez oraya döndü. {cite:tarikh-ibn-khaldun-ibar}]]
+Ailesinin felaketinden Tunus'ta kaçtı ve Al-Hajib ibn Tafrakin'in emrinde yerleşti. Hacib, onu Sultan Abu İnan'a teslim etmeyi reddetti. Daha sonra Al-Dawada ve Zoghba'dan takviyelerle döndü ve Rabi'al-Awwal 760 H.'den sekiz ay sonra, Çarşamba günü Tlemcen'e girdi ve bağlılık yemini etti. Fas ordularının önüne çekildi, ardından üçüncü kez oraya döndü. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Sultan Al-Alam
 Soy ağacları ve raporlar üzerine yazdı, sarayında alimleri topladı; bunlar [[person/ibn-khaldun|arasında İbn Haldun da]] vardı ve kendisiyle birlikte 'El-İbar' adlı kitabının özetini tamamladı. {cite:tarikh-ibn-khaldun-ibar}

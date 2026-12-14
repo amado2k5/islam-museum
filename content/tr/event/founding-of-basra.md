@@ -20,4 +20,4 @@ Sonra Ömer Ebu Musa'yı Basra valisi olarak atadı, ondan tiksindikten sonra el
 Tartışmalı olanlar: Al-Mada'ini'ye göre 14 Hicri, Saif'e göre Rabi' 16 Hicri. {cite:tabari-tarikh-abu-al-fadl j.3 p.590}
 
 ## Al-Dinawari'de
-El-Dinawri, [[person/abu-hanifa-al-dinawari|Umar'ın iki bin yıl önce Utbah ibn Ghazwan'ı gönderdiğini ve Ablah'ı zorla fethettiğini anlatır. Burası Umman, Bahreyn, İran, Hindistan ve Çin'in egemenliğiydi ve Nafi' ibn al-Harith'in Basra'da haritayı ilk kuran kişi olduğunu anlatır. {cite:akhbar-tiwal-amir p. 116} {cite:akhbar-tiwal-amir p. 117}]]
+El-Dinawri, Umar'ın iki bin yıl önce Utbah ibn Ghazwan'ı gönderdiğini ve Ablah'ı zorla fethettiğini anlatır. Burası Umman, Bahreyn, İran, Hindistan ve Çin'in egemenliğiydi ve Nafi' ibn al-Harith'in Basra'da haritayı ilk kuran kişi olduğunu anlatır. {cite:akhbar-tiwal-amir p. 116} {cite:akhbar-tiwal-amir p. 117}

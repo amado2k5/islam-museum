@@ -20,7 +20,7 @@ Saad al-Din Okten, el-Cezari'nin TDV'deki çalışmalarını Helenistik dönemde
 Ancak genel bağlam, bu pompanın doğrudan kaynağı olarak belirli bir modeli adlandırmak için yeterli değildir. Bu nedenle, ilişki diyagramı, metni burada doğrulanmamış eski bir yazara özel mekanik atıf olmadan eski gelenekleri sunar; bu sayfada tam olarak izlenebilir olan, makinenin referansla açıklanan düzenidir.
 
 ## Hikaye
-TDV, el-Cezeri' nin [[place/amid|1181 ile 1206 yılları arasında Amed'deki Artuçi sarayına hizmetinden ve kitabı Prens Nasireddin Mahmud'un isteği üzerine yazdığından {cite:tdv-cezeri pp. 505–506} bahseder. Kitap, sadece saatler ve ziyafetler için değil, su toplama için de bir bölüm dahil olmak üzere altı bölümde elli aleti listeler {cite:tdv-cezeri pp. 505–506}]].
+TDV, el-Cezeri' nin 1181 ile 1206 yılları arasında Amed'deki Artuçi sarayına hizmetinden ve kitabı Prens Nasireddin Mahmud'un isteği üzerine yazdığından {cite:tdv-cezeri pp. 505–506} bahseder. Kitap, sadece saatler ve ziyafetler için değil, su toplama için de bir bölüm dahil olmak üzere altı bölümde elli aleti listeler {cite:tdv-cezeri pp. 505–506}.
 
 Ansiklopedi tamamlanmayı 1205 MS olarak tarihlendirir, Al-Hassani 1206 MS olarak anılmaktadır, Bilim Müzesi kayıtları ise yayımlanan tasarımı 'yaklaşık 1205' {cite:tdv-cezeri pp. 505–506}, {cite:fstc-jazari-mechanical-genius biography}, {cite:smg-jazari-double-pump catalogue} olarak adlandırır. Sayfa farkı korur ve düzeltmek için bir gün uydurmaz. Bunlar yazılı tanıklığın tarihleridir; belirli bir kuyudaki pompa için tarihli bir montaj belgesi yoktur.
 

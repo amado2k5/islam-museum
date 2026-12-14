@@ -19,7 +19,7 @@ Al-Tabari, askerlerin Tahir'in ölümünden beş gün sonra saldırdığını be
 Al-Mas'udi, Al-Ma'mun'un haberi duyunca ne öldürüldüğünü, ne emir verildiğini ne de tatmin olduğunu söylediğini bildiriyor. {cite:muruj-al-dhahab p.398}
 
 ## Al-Dinawari'de
-El-Dinaweri, [[person/abu-hanifa-al-dinawari|Harthama'nın gece Al-Amin'i kabul etmeyi kabul ettiğini, ancak Tahir'in suya itiraz ettiğini ve öldürülmesinin 198 Hicri yılında, Muharrem'den önceki beşinci gün Pazar gecesi gerçekleştiğini anlatır. {cite:akhbar-tiwal-amir p. 399} {cite:akhbar-tiwal-amir p. 400}]]
+El-Dinaweri, Harthama'nın gece Al-Amin'i kabul etmeyi kabul ettiğini, ancak Tahir'in suya itiraz ettiğini ve öldürülmesinin 198 Hicri yılında, Muharrem'den önceki beşinci gün Pazar gecesi gerçekleştiğini anlatır. {cite:akhbar-tiwal-amir p. 399} {cite:akhbar-tiwal-amir p. 400}
 
 ## Yacoubi'de
 [[person/al-yaqubi|El-Ya'qubi]], el-Emin'in halifeliğini el-Reşid'in öldüğü günden öldürülmesine kadar dört yıl, yedi ay ve yirmi bir gün, Harun'un ölümünden tahttan indirilmesine kadar üç yıl sayar ve ölüm günkü yılını yirmi yedi üç ay olarak kabul eder, bazıları ise yirmi sekiz der. Tahir bin el-Hüseyin'in daha sonra Horasan'dan ayrıldığı zamandan itibaren fetih üzerine bir kitap yazdığı belirtilir. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 537}

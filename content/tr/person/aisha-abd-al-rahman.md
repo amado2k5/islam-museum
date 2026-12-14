@@ -24,7 +24,7 @@ Babası Damietta Dini Enstitüsü'nde öğretmenlik yaptığı Damietta'da doğd
 
 ## Onurlar
 
-1987'de Mısır hükümetinden Devlet Ödülü'nü, [[award/king-faisal-prize|1994'te ise Widad Al-Qadi ile birlikte Antik Arap Düzyazısı alanında Arap Dili ve Edebiyatı için Kral Faysal Ödülü'nü aldı. {cite:wikipedia-aisha-abd-al-rahman-en} {cite:wikipedia-king-faisal-prize-en} 1985'te Kahire'de onun için bir heykel dikildi ve tüm kütüphanesi araştırma için bağışlandı. {cite:wikipedia-aisha-abd-al-rahman-en}]]
+1987'de Mısır hükümetinden Devlet Ödülü'nü, 1994'te ise Widad Al-Qadi ile birlikte Antik Arap Düzyazısı alanında Arap Dili ve Edebiyatı için Kral Faysal Ödülü'nü aldı. {cite:wikipedia-aisha-abd-al-rahman-en} {cite:wikipedia-king-faisal-prize-en} 1985'te Kahire'de onun için bir heykel dikildi ve tüm kütüphanesi araştırma için bağışlandı. {cite:wikipedia-aisha-abd-al-rahman-en}
 
 ## Ölüm
 

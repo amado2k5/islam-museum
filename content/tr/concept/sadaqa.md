@@ -16,7 +16,7 @@ Müslüman dilindeki Hudeyfe hadisinde, 'Her iyi iş sadakattır.' Ebu Mes'ud'un
 Ebu Hureyre'nin hadisinde, her selamın, yani Mufassal'ın, güneş doğduğu her gün için bir yardım olduğu söylenir. Üç yüz altmış Mufassal olduğu söylenir. Duha'nın iki rekâtı, Abu Dharr ve Buraidah'ın rivayetlerine göre hepsi için yeterlidir. {cite:ibn-rajab-jami-ulum-hikam p.533-547}
 
 ## Ne izin verilir ve niyet
-İbn Receb [[person/ibn-rajab|]], hadisin görünürdeki anlamının, cinsel ilişki gibi cümiz şeylerin, doğru bir çocuk veya iffet arama niyetiyle ödüllendirildiğine inanır. El-Nevavi, izin edilen eylemlerin samimi niyetle itaat eylemlerine dönüştüğünü belirtir. Bu, [[concept/niyya|niyetle]] ilgilidir. {cite:ibn-rajab-jami-ulum-hikam p.533-547}
+İbn Receb, hadisin görünürdeki anlamının, cinsel ilişki gibi cümiz şeylerin, doğru bir çocuk veya iffet arama niyetiyle ödüllendirildiğine inanır. El-Nevavi, izin edilen eylemlerin samimi niyetle itaat eylemlerine dönüştüğünü belirtir. Bu, [[concept/niyya|niyetle]] ilgilidir. {cite:ibn-rajab-jami-ulum-hikam p.533-547}
 
 ## İsteğe bağlı yeniden dağıtım yöntemleri (sayfa 340)
 Yazar, gönüllü hayır kurumlarını isteğe bağlı yeniden dağıtım yolları arasında listeler; vakıflar, vasiyetler, bağışlar, bağışlar, krediler, pandemi durumları ve mallar {cite:usul-iqtisad-islami-0660 p. 340} {cite:usul-iqtisad-islami-0660 p. 341} gibi devam eden hayır kurumları arasında.

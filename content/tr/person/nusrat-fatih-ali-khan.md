@@ -28,7 +28,7 @@ Babası grubunda davulcu olarak başladı ve babasının 1964'teki ölümünden 
 
 ## Onurlar
 
-1987'de Pakistan Cumhurbaşkanı'ndan Mükemmellik [[award/pride-of-performance|Madalyası, 1995'te UNESCO Müzik Ödülü, 1996'da Fukuoka Asya Kültürü Sanat ve Kültür Ödülü, 1997'de Hafiz Ali Khan Ödülü aldı ve 1997'de iki Grammy Ödülü'ne aday gösterildi. 2001 yılına kadar 125'ten fazla albümüyle "En Çok Qawwali Kaydı" dalında Guinness Dünya Rekoru sahibiydi. {cite:wikipedia-nusrat-fatih-ali-khan-en}]]
+1987'de Pakistan Cumhurbaşkanı'ndan Mükemmellik Madalyası, 1995'te UNESCO Müzik Ödülü, 1996'da Fukuoka Asya Kültürü Sanat ve Kültür Ödülü, 1997'de Hafiz Ali Khan Ödülü aldı ve 1997'de iki Grammy Ödülü'ne aday gösterildi. 2001 yılına kadar 125'ten fazla albümüyle "En Çok Qawwali Kaydı" dalında Guinness Dünya Rekoru sahibiydi. {cite:wikipedia-nusrat-fatih-ali-khan-en}
 
 ## Dijital Varlık
 

@@ -224,7 +224,7 @@ Ini adalah catatan-catatan museum yang ditulis dari episode-episode serial ini, 
 
 ### Episode 17
 - [[practice/kafalat-al-yatim|Mengasuh anak yatim]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:01:00}
-- [[person/ahmad-ibn-hanbal|Ahmad bin Hanbal, dan menurut Ibnu an-Nadim Abu Abdullah Ahmad bin Hanbal yang memiliki kitab al-Ilal {cite:fihrist-ibn-al-nadim p. 320}]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:05:30}
+- Ahmad bin Hanbal, dan menurut Ibnu an-Nadim Abu Abdullah Ahmad bin Hanbal yang memiliki kitab al-Ilal {cite:fihrist-ibn-al-nadim p. 320} {cite:assabile-omar-abdelkafy bustan-el-amal/ep17 00:05:30}
 
 ### Episode 18
 - [[concept/al-tadkhin|Merokok]] {cite:assabile-omar-abdelkafy bustan-el-amal/ep18 00:07:30}

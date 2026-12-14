@@ -19,7 +19,7 @@ En 2022 llevó Google Pay y Samsung Pay a Qatar; en 2024 emitió un sukuk de 800
 Se informó que era uno de dos bancos cataríes que poseían 6.000 millones de dólares estadounidenses en fondos iraníes congelados, trasladados a Qatar en 2023 bajo un acuerdo de intercambio de prisioneros y luego congelados de nuevo. {cite:wikipedia-dukhan-bank-en} En abril de 2026, fuentes iraníes dijeron que Estados Unidos había acordado liberarlos; Estados Unidos lo negó. {cite:wikipedia-dukhan-bank-en}
 
 ## Reconocimiento
-Global Finance lo nombró el Mejor Banco Privado Islámico del Mundo en 2024, 2025 y 2026, y ocupó el puesto 23 en la [[award/forbes-middle-east-lists|lista de Forbes de los 30 Bancos Más Valiosos de Oriente Medio 2025. {cite:wikipedia-dukhan-bank-en} {cite:forbes-middle-east-lists-2025}]]
+Global Finance lo nombró el Mejor Banco Privado Islámico del Mundo en 2024, 2025 y 2026, y ocupó el puesto 23 en la lista de Forbes de los 30 Bancos Más Valiosos de Oriente Medio 2025. {cite:wikipedia-dukhan-bank-en} {cite:forbes-middle-east-lists-2025}
 
 ## Referencias
 - Wikipedia en inglés, "Dukhan Bank", revisión 1383446076. {cite:wikipedia-dukhan-bank-en}

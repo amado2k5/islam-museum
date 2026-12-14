@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Peygamber, [[place/quba|8 Rabi'al-Awwal 1 Hicri Pazartesi günü Quba'da kaldı ve 23 Eylül 622 M.S. tarihine karşılık gelen Cuma gününe kadar orada {cite:mubarakpuri-raheeq pp.170-172} kaldı]].
+Peygamber, 8 Rabi'al-Awwal 1 Hicri Pazartesi günü Quba'da kaldı ve 23 Eylül 622 M.S. tarihine karşılık gelen Cuma gününe kadar orada {cite:mubarakpuri-raheeq pp.170-172} kaldı.
 
 ## Tepkiler
 Medine'deki Müslümanlar her sabah boş yere gider, öğle sıcağı geri dönene kadar onu beklerlerdi, ta ki bir Yahudi balkondan onları görüp yüksek sesle bağırana kadar: Ey Araplar, bu sizin dedeniz sizi bekliyorsunuz. Müslümanlar silahlanıp onu karşılamak için dışarı çıktılar {cite:mubarakpuri-raheeq p.171} {cite:sahih-al-bukhari}. Onu selamladılar ve peygamberlik selamıyla karşıladılar. Ebu Bekir halk için ayağa kalktı ve Peygamber sessizce oturdu, ta ki Ebu Bekir peleriniyle onu gölgeleyip tanıyana kadar {cite:mubarakpuri-raheeq p.171}.
@@ -15,7 +15,7 @@ Medine'deki Müslümanlar her sabah boş yere gider, öğle sıcağı geri döne
 ## Konut ve Cami
 Peygamber, en güvenilir olan [[person/kulthum-ibn-al-hidm|Kultum ibn al-Haddam]]'ın üzerine inmiş ve Saad ibn Khaythamah'ın rivayetine göre (yazarın seçtiği rivayete göre (el-Buhari'de yirmi dört gece, birkaç onda on dört) Kube Camii'ni kurmuş ve orada namaz kılmıştır; bu, peygamberlikten sonra {cite:mubarakpuri-raheeq p.172} takvaya dayalı ilk camidir.
 
-Ali [[person/ali-ibn-abi-talib|]], Peygamber adına halkla yaptığı emahitleri yerine getirmek için Mekke'de üç gün kaldıktan sonra Kuba'ya katıldı, ardından yürüyerek {cite:mubarakpuri-raheeq pp.171-172} {cite:zad-al-maad} göç etti.
+Ali, Peygamber adına halkla yaptığı emahitleri yerine getirmek için Mekke'de üç gün kaldıktan sonra Kuba'ya katıldı, ardından yürüyerek {cite:mubarakpuri-raheeq pp.171-172} {cite:zad-al-maad} göç etti.
 
 ## Tomurcuklar için
 Peygamber, Medine'ye vardığında kutsanmış Kube köyüne yerleşti ve İslam'da inşa edilen ilk camiyi kurdu.

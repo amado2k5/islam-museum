@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Sünni [[work/turuq-saniyya-taqi|manevi aletler yöntemlerinde]], Taqi al-Din ibn Ma'ruf [[person/taqi-al-din-ibn-maruf|]], eksen boyunca dağıtılmış çıkıntılarla hareket ettirilen pres, ağırlık ve vanalı altı kaşbayı tanımlamıştır; çıkışlar tek bir boruda toplanmıştır. Amaç, suyu tek bir piston partisiyle sınırlı kalmak yerine sıralı olarak yükseltmektir. Tasarımı Ahmed Yusuf el-Hasan'ın baskısının metninde okuduk, bulduğumuz orijinal bir enstrümanda değil {cite:taqi-turuq-hasan-1976 pp47–50}.
+Sünni [[work/turuq-saniyya-taqi|manevi aletler yöntemlerinde]], Taqi al-Din ibn Ma'ruf, eksen boyunca dağıtılmış çıkıntılarla hareket ettirilen pres, ağırlık ve vanalı altı kaşbayı tanımlamıştır; çıkışlar tek bir boruda toplanmıştır. Amaç, suyu tek bir piston partisiyle sınırlı kalmak yerine sıralı olarak yükseltmektir. Tasarımı Ahmed Yusuf el-Hasan'ın baskısının metninde okuduk, bulduğumuz orijinal bir enstrümanda değil {cite:taqi-turuq-hasan-1976 pp47–50}.
 
 Katkı, pompalama ve kam makinelerinin önceki tarihine özgü bir kurulumdur; basınçlı su veya sonraki herhangi bir motorun icadı değildir. Modern mühendislik çalışmaları, makinenin üretimine dair tarihsel kanıtı olmadığını ve modelde birçok boyutun varsayıldığını belirtir. Eski bir metni modern bir modelden ayırmak, anlatıyı daha doğru kılar ve yazılı tasarımın değerini silmez {cite:cabeza-pump-2021 sections2–4}.
 

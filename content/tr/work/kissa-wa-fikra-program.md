@@ -23,7 +23,7 @@ Asabelle'in açıklamasında yalnızca ilk üç bölümün gerçek başlıkları
 
 **Bölüm 3: Amaç Araçları Haklı Çıkarır mı?** Niccolò Machiavelli ve "Prens" adlı kitabı. Hendek Savaşı sırasında Na'im ibn Mas'ud'un stratejisiyle başlıyor ve hem amaçların hem de araçların meşru olduğunu İslami bir bakış açısı olarak sunarak sonlandırıyor. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep03 00:00:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep03 00:02:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep03 00:18:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep03 00:23:30}
 
-**Bölüm 4, Kelimelerin Gücü.** [[person/al-mutanabbi|Al-Mutanabbi]] : Seyfüddevle ve Kafur hakkındaki şiiri ve suikastı. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep04 00:01:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep04 00:07:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep04 00:19:30}
+**Bölüm 4, Kelimelerin Gücü.** [[person/al-mutanabbi|Al-Mutanabbi]]: Seyfüddevle ve Kafur hakkındaki şiiri ve suikastı. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep04 00:01:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep04 00:07:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep04 00:19:30}
 
 **5. Bölüm, Alimler ve Hükümdarlar Arasındaki İlişki.** "Alimlerin Sultanı" [[person/izz-al-din-ibn-abd-al-salam|Al-Izz ibn Abd al-Salam]], Şam ve Kahire hükümdarlarıyla birlikte. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep05 00:02:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep05 00:16:00}
 
@@ -47,7 +47,7 @@ Asabelle'in açıklamasında yalnızca ilk üç bölümün gerçek başlıkları
 
 **Bölüm 15, Devrimin Oluşumu ve Yıkılışı.** Leon Troçki ve Daimi Devrim Teorisi. İnsanların devrimleri yaptığını ve fikirleri savunanların onları yönlendirenler olduğunu belirterek sözlerini sonlandırıyor. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep15 00:01:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep15 00:05:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep15 00:27:30}
 
-**Bölüm 16, Yüksek Hırs ve Huzurlu Zihinler.** [[person/ahmad-ibn-hanbal|Ahmed ibn Hanbal'ın]] Sınavı [[event/mihna-of-the-quran|]]. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep16 00:01:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep16 00:02:00}
+**Bölüm 16, Yüksek Hırs ve Huzurlu Zihinler.** [[person/ahmad-ibn-hanbal|Ahmed ibn Hanbal'ın]] Sınavı. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep16 00:01:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep16 00:02:00}
 
 **Bölüm 17, Yolsuz İç Çember.** [[group/barmakids|Barmekiler]] ve [[person/harun-al-rashid|Harun el-Rashid]]. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep17 00:00:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep17 00:01:30}
 

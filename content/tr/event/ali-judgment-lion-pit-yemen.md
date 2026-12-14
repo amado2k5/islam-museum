@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Ali [[person/ali-ibn-abi-talib|]] Yemen [[place/yemen|'deyken]] Zabiyat el-Esad Muharebesi'nde öldü: Dört adam, bir grup tarafından aslanı avlamak için kazılan bir çukura düştü ve bazıları birbirine tutundu. Aslan onları yaraladı ve öldü, bu yüzden koruyucuları savaşmak için silahlarını çıkardı {cite:sallabi-ali-vol1 p.114-115}.
+Ali Yemen [[place/yemen|'deyken]] Zabiyat el-Esad Muharebesi'nde öldü: Dört adam, bir grup tarafından aslanı avlamak için kazılan bir çukura düştü ve bazıları birbirine tutundu. Aslan onları yaraladı ve öldü, bu yüzden koruyucuları savaşmak için silahlarını çıkardı {cite:sallabi-ali-vol1 p.114-115}.
 
 ## Karar
 Ali, kan parasının kuyuyu kazan kabilelerden toplanmasını emretti: ilki kendi halkı arasında öldüğü için kan parasının dörtte birini aldı; ikincisi üçte birini; üçüncüsünü yarısını; dördüncüsü ise tam kan parasını aldı {cite:sallabi-ali-vol1 p.115}. Onlara dedi ki: "Allah'ın Elçisi hayattayken savaşmak mı istiyorsunuz? Aranızda yargı vereceğim; eğer kabul ederseniz, bu yargı olacaktır; aksi takdirde, Peygamber'e gelene kadar birbirinizden uzak tutulacaksınız." {cite:sallabi-ali-vol1 p.115}.

@@ -13,4 +13,4 @@ Cildin dizini '31 Hicri yılında Pers Kralı Yezdegerd'in öldürülmesiyle ilg
 Burada bahsedilmeyen ise, ölümünün detayları, ki bunlar ek kaynaklar gerektirir.
 
 ## Al-Dinawari'de
-El-Dinaweri, [[person/abu-hanifa-al-dinawari|Merv'in sahibi Mahvey'in, Yezdeğerd Kağanı'nı çağırdığını ve onun Yezdegerd'den iki farsakh yürüyerek bir değirmene kaçtığını anlatır. Değirmenci dört dirhem istedi, kılıcını ve topraklarını verdi, değirmenci onu değirmen taşı kazmasıyla öldürdü ve nehre attı. {cite:akhbar-tiwal-amir p. 139} {cite:akhbar-tiwal-amir p. 140} Bu, Osman Halifeliğinin altıncı yılına, otuz yıla tarihlendirilir ve şöyle der: Pers krallığı sona erdi. {cite:akhbar-tiwal-amir p. 140}]]
+El-Dinaweri, Merv'in sahibi Mahvey'in, Yezdeğerd Kağanı'nı çağırdığını ve onun Yezdegerd'den iki farsakh yürüyerek bir değirmene kaçtığını anlatır. Değirmenci dört dirhem istedi, kılıcını ve topraklarını verdi, değirmenci onu değirmen taşı kazmasıyla öldürdü ve nehre attı. {cite:akhbar-tiwal-amir p. 139} {cite:akhbar-tiwal-amir p. 140} Bu, Osman Halifeliğinin altıncı yılına, otuz yıla tarihlendirilir ve şöyle der: Pers krallığı sona erdi. {cite:akhbar-tiwal-amir p. 140}

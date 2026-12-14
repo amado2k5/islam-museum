@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/iwalatan.md}
 ---
 ## Özet
-[[person/ibn-battuta-muhammad|İbn Battuta, İwalaten'in (Walata olarak da bilinir) Sudan'ın ilk eyaleti olduğunu ve]] [[place/sijilmasa|Sijilmasa'dan]] iki ay süren bir yolculuğun ardından Rabi' al-Awwal ayının başında oraya ulaştığını söyler. {cite:rihla-ibn-battuta-khayriyya-1904 p.547}
+İbn Battuta, İwalaten'in (Walata olarak da bilinir) Sudan'ın ilk eyaleti olduğunu ve [[place/sijilmasa|Sijilmasa'dan]] iki ay süren bir yolculuğun ardından Rabi' al-Awwal ayının başında oraya ulaştığını söyler. {cite:rihla-ibn-battuta-khayriyya-1904 p.547}
 
 ## Erişim
 Oradaki Sultan vekilinin adı Farba Hüseyin'di, yani "vekil". Kapalı bir alanda, bir hasır üzerinde tüccarlarla oturuyordu; maiyeti mızrak ve yay taşıyordu. Yakın olmalarına rağmen onlarla bir tercüman aracılığıyla konuşuyordu. İbn Battuta, o gün onların topraklarına gelmekten pişman olduğunu, çünkü beyaz insanlara karşı gördüğü küçümsemeyi kendi yargısı olarak gördüğünü söylüyor. {cite:rihla-ibn-battuta-khayriyya-1904 p.547} Şehrin yöneticisi Munshaju, onları yarım kabak içinde biraz bal ve sütle karıştırılmış yulaf lapası ziyafetine davet etti. {cite:rihla-ibn-battuta-khayriyya-1904 p.547}

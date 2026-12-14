@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 # Büyük Haber: Mahmoud Ayoub tarafından Juz' Amma Açıklamalı Çevirisi
 
 ## Özet
-"Büyük Haber", Mahmud [[work/quran|Ayoub tarafından yazılmış ve 1983 yılında Libya'nın Trablus'ta İslami Davah Derneği]] tarafından yayımlanan, Kur'an'ın genel bir bölümünün açıklamalı İngilizce çevirisidir ve Fatiha suresi eşliğindedir. {cite:gloqur-ayoub-great-tiding}
+"Büyük Haber", Mahmud Ayoub tarafından yazılmış ve 1983 yılında Libya'nın Trablus'ta İslami Davah Derneği tarafından yayımlanan, Kur'an'ın genel bir bölümünün açıklamalı İngilizce çevirisidir ve Fatiha suresi eşliğindedir. {cite:gloqur-ayoub-great-tiding}
 
 ## Çevirici
 Mahmoud Ayoub 1935 ile 2021 yılları arasında yaşadı. Güney Lübnan'da bağlı bir Şii ailede doğdu. Görme engelliydi, bu yüzden İngiliz misyonerler tarafından işletilen bir görme engelliler okulunda okudu ve gençliğinde Hristiyan misyoner oldu. Eğitimi sırasında İslam'a geri döndü, 1975'te Harvard Üniversitesi'nden doktora derecesini aldı ve Temple Üniversitesi'nde İslam çalışmaları profesörü oldu. {cite:gloqur-ayoub-great-tiding}

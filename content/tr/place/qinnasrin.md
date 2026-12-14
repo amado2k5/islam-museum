@@ -12,7 +12,7 @@ Qinsarin, Qinnasrin'in askerlerinin ve başkentlerinin başıydı. Halkı, Homs 
 Levant'a ilk yerleştiklerinden itibaren Tanukh, şiir çadırlarında bulundu, ardından evlerini inşa ettiler. Bazıları İslam'ı benimsedi; Kuda'ah'dan Banu Salih bin Halwan Hristiyanlar arasında yerleşti, diğerleri ise Mehdi döneminde İslam'ı benimsedi. {cite:futuh-buldan-maarif-1407 p.198}
 
 ## Askerler ve kolordu
-Qinnasrin ve Homs tek bir ordu haline geldi. Köyleri arasında Halep, Manbic, Harran ve çevresi bulunur. Şam'ın (Şam) askeri [[place/damascus|]] ordusudur ve [[event/conquest-of-qinnasrin|Qinnasrin'in fethedildiği]] yerdir. {cite:futuh-buldan-maarif-1407 p.197}
+Qinnasrin ve Homs tek bir ordu haline geldi. Köyleri arasında Halep, Manbic, Harran ve çevresi bulunur. Şam'ın (Şam) askeri ordusudur ve [[event/conquest-of-qinnasrin|Qinnasrin'in fethedildiği]] yerdir. {cite:futuh-buldan-maarif-1407 p.197}
 
 Julius, Qinnasrin'in Suriye'nin büyük antik şehirlerinden biri olduğunu, Halep'ten bir gün uzaklıkta olduğunu ve adıyla bilinen askeri üs olduğunu belirtir. {cite:farghani-elements-astronomy p. 520}
 

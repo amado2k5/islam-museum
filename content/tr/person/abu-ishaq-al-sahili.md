@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abu-ishaq-al-sahili.md}
 ---
 ## Özet
-Ebu İshak İbrahim el-Sahili, diğer adıyla el-Garnati, [[person/mansa-musa|Mansa Musa ile birlikte Mali'ye seyahat eden Endülüslü bir şair ve mimardı]]. {cite:encyclopaedia-of-islam-2 vol. 6 p. 443} İslam Ansiklopedisi doğum tarihinden bahsetmemektedir. Sudan hakkındaki maddede hayatına Granada'da noter olarak başladığı belirtilmektedir [[place/granada|]]. {cite:encyclopaedia-of-islam-2 vol. 9 p. 782}
+Ebu İshak İbrahim el-Sahili, diğer adıyla el-Garnati, Mansa Musa ile birlikte Mali'ye seyahat eden Endülüslü bir şair ve mimardı. {cite:encyclopaedia-of-islam-2 vol. 6 p. 443} İslam Ansiklopedisi doğum tarihinden bahsetmemektedir. Sudan hakkındaki maddede hayatına Granada'da noter olarak başladığı belirtilmektedir. {cite:encyclopaedia-of-islam-2 vol. 9 p. 782}
 
 ## Kralın Toplantısı
 Mansa Musa, 1324 yılında hac yolculuğundayken kralla tanıştı ve onunla birlikte Mali'ye döndü. {cite:encyclopaedia-of-islam-2 vol. 6 p. 443} Sudan hakkındaki makale onu kralın kişisel danışmanı ve mimarı olarak tanımlıyor. {cite:encyclopaedia-of-islam-2 vol. 9 p. 782} Kureyş kabilesinden dört soylu da kralla birlikte geri döndü. {cite:encyclopaedia-of-islam-2 vol. 6 p. 444}

@@ -12,4 +12,4 @@ Chaghri Beg ibn Seljuk, hermano de [[person/tughril-beg|Tughril Beg]] y señor d
 Al-Suyuti dice que se firmó la paz entre él y el sultán Ibrahim ibn Mas'ud ibn Mahmud ibn Sabuktakin, señor de Ghazna, en el año 451 de la Hégira, después de muchas guerras. {cite:tarikh-khulafa-minhaj-1434 p.644}
 
 ## Su muerte
-Murió ese mismo año, y en su lugar fue nombrado su hijo [[person/alp-arslan|Alp Arslan. {cite:tarikh-khulafa-minhaj-1434 p.644}]]
+Murió ese mismo año, y en su lugar fue nombrado su hijo [[person/alp-arslan|Alp Arslan.]] {cite:tarikh-khulafa-minhaj-1434 p.644}

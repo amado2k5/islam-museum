@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/expedition-of-sif-al-bahr.md}
 ---
 ## Özet
-Peygamber'in Medine'de gerçekleştirdiği ilk askeri görev [[place/medina|]], 1 Hicri yılının Ramazan ayında (Mart 623 M.S.) oldu; amcası [[person/hamza|Hamza bin Abdül-Muttalyp]], Muhacicün'den [[group/muhajirun|otuz adamı]] Şam'dan gelen bir Qureyş kervanını durdurmaya emretti. {cite:mubarakpuri-raheeq p.197}
+Peygamber'in Medine'de gerçekleştirdiği ilk askeri görev, 1 Hicri yılının Ramazan ayında (Mart 623 M.S.) oldu; amcası [[person/hamza|Hamza bin Abdül-Muttalyp]], Muhacicün'den [[group/muhajirun|otuz adamı]] Şam'dan gelen bir Qureyş kervanını durdurmaya emretti. {cite:mubarakpuri-raheeq p.197}
 
 ## Yolculuk ve Buluşma
 Peygamber, Hamza'yı İslam'daki ilk beyaz bayrak olarak atadı; [[person/kannaz-ibn-husayn|bayrak Kinaz bin Hüseyin el-Ganavi]] tarafından taşıdı. El-İs [[place/al-is|yakınlarındaki Deniz Kılıcı]]'na ulaştılar; burada Ebu Cahl Emr bin Hisham'ın [[person/abu-jahl|liderliğindeki üç yüz yolcu taşıyan Mekke kervanıyla]] karşılaştılar. {cite:mubarakpuri-raheeq p.197} {cite:zad-al-maad 2/83}

@@ -30,4 +30,4 @@ Arşimet'in kitaplarından geriye kalanların listesi ve on beşinin yakıldığ
 - [[person/batlamus|Ptolemaios]]: El-Mes'udi'nin dediği gibi iki kitabı.
 
 ## Bunu dene
-Öklid, [[person/uqlidis|]] Arşimet [[person/arshimidis|ve]] Ptolemaios [[person/batlamus|'u okuyun]]. Üç sütunlu bir tablo çizin: yazar, bahsedilen kitaplar ve alan.
+Öklid, Arşimet [[person/arshimidis|ve]] Ptolemaios [[person/batlamus|'u okuyun]]. Üç sütunlu bir tablo çizin: yazar, bahsedilen kitaplar ve alan.

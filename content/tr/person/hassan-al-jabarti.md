@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hassan-al-jabarti.md}
 ---
 ## Özet
-Hasan ibn İbrahim el-Cebarti el-Zayla'i el-Akli el-Hanafi, Hanefi hukukçusu, matematikçisi, astronomu ve Ezher'in alimidir. Tarihçi [[person/abd-al-rahman-al-jabarti|Abd al-Rahman al-Jabarti]]'nin babasıdır. Tarihçi Abd al-Rahman al-Jabarti, 1188 Hicri yılında eserlerin harikalarını uzun bir biyografi olarak yazmış [[work/ajaib-al-athar|ve başlangıçta onu Ebu Hanifa'nın fıkhatında 'İslam filozofu' ve 'insanlığın direği' olarak tanımlamıştır. {cite:ajaib-al-athar-moreh-2013-v1 p.502} Aşağıdakilerin tamamı oğlunun anlatısından alınmıştır]].
+Hasan ibn İbrahim el-Cebarti el-Zayla'i el-Akli el-Hanafi, Hanefi hukukçusu, matematikçisi, astronomu ve Ezher'in alimidir. Tarihçi [[person/abd-al-rahman-al-jabarti|Abd al-Rahman al-Jabarti]]'nin babasıdır. Tarihçi Abd al-Rahman al-Jabarti, 1188 Hicri yılında eserlerin harikalarını uzun bir biyografi olarak yazmış ve başlangıçta onu Ebu Hanifa'nın fıkhatında 'İslam filozofu' ve 'insanlığın direği' olarak tanımlamıştır. {cite:ajaib-al-athar-moreh-2013-v1 p.502} Aşağıdakilerin tamamı oğlunun anlatısından alınmıştır.
 
 ## Soy ve Jabert ülkesi
 Oğlu, El-Cebrat topraklarının Habeşistan topraklarındaki El-Zayla'nın toprakları olduğunu söyler. O bölgeden Müslümanlar orada yaşar, Hanefi ve Şafii mezhebini takip eder, soylarını Akil bin Ebi Talib'e dayandırır ve bilgi peşinde Hac ve çevreye gelirler. Medine'de bir salonları, Mekke'de bir koridorları ve Ezher Camii'nde bir koridorları vardır. {cite:ajaib-al-athar-moreh-2013-v1 p.502}

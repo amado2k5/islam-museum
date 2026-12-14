@@ -74,7 +74,7 @@ Buradaki kanıtlanmış etki, tüm cebiri icat ettiği ya da tek başına her bi
 
 ## Gerçekten kim icat etti?
 
-**Müzenin Sünni Çerçevesi:** Şeraf el-Din'in yöntemini Özil ve MacTeator'un sunumuna göre atfediyoruz, onu önceki çadır yapımlarından ve modern sembollerin icadından ayırıyoruz. Her değer çalışmasında veya her sayısal yöntemde evrensel öncelik iddiasında bulunmuyoruz. Sharaf al-Din sadece atfedilme paylaşımı nedeniyle Nasir al-Din olmaz, eserin kendisi [[invention/tusi-linear-astrolabe|de sahibi tek {cite:tdv-sharaf-tusi-ozel mathematical-analysis-and-works} olduğu için]] astronomik asasıdır {cite:sharaf-tusi-mactutor biography}.
+**Müzenin Sünni Çerçevesi:** Şeraf el-Din'in yöntemini Özil ve MacTeator'un sunumuna göre atfediyoruz, onu önceki çadır yapımlarından ve modern sembollerin icadından ayırıyoruz. Her değer çalışmasında veya her sayısal yöntemde evrensel öncelik iddiasında bulunmuyoruz. Sharaf al-Din sadece atfedilme paylaşımı nedeniyle Nasir al-Din olmaz, eserin kendisi [[invention/tusi-linear-astrolabe|de sahibi tek]] {cite:tdv-sharaf-tusi-ozel mathematical-analysis-and-works} olduğu için astronomik asasıdır {cite:sharaf-tusi-mactutor biography}.
 
 **Akademik Okuma:** MacTeatour, maksimumun kullanımının kökenine dair çeşitli açıklamalar sunar; bunlardan biri türevine benzeyen, diğerleri ise aynı yolu görmeyen bir örnektir. Anlaşmazlığı bu açıklamalar aracılığıyla sunarız, Fares ve Bergin'in orijinal çalışmalarını okuyormuşuz gibi değil. Müze, diferansiyeli ilk keşfeden müze olduğunu söyleyerek anlaşmazlığı çözmez ve yazarın çağdaş harfleri {cite:sharaf-tusi-mactutor derivative-discussion} kullanmadığı için kesin analiz varlığını reddetmez.
 

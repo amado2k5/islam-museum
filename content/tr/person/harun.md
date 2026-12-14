@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Özet
 İmran'ın oğlu Harun, [[person/musa|Musa'nın kardeşi ve veziriydi]]. Kur'an'da adı geçen peygamberlerden biridir ve müze onu İncil çerçevesinde peygamberlik figürü olarak kabul etmektedir.
 
-Peygamberimiz, Buhari'nin Ali'den rivayet ettiği bir hadiste, Musa'ya olan konumunu şu sözlerle ifade etmiştir [[person/ali-ibn-abi-talib|]]: "Sen de benim için Harun'un Musa için olduğu gibi olmaktan memnun değil misin?" {cite:sahih-al-bukhari 3706}
+Peygamberimiz, Buhari'nin Ali'den rivayet ettiği bir hadiste, Musa'ya olan konumunu şu sözlerle ifade etmiştir: "Sen de benim için Harun'un Musa için olduğu gibi olmaktan memnun değil misin?" {cite:sahih-al-bukhari 3706}
 
 İsra (Meryem Ana) rivayetinde ise Peygamber onu göklerde görmüştür. {cite:sahih-al-bukhari 3207}
 

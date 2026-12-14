@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-maslaha-al-mursala.md}
 ---
 ## Özet
-Sınırsız menfaat, 'istislah' (reform) olarak adlandırılır ve ne değerlendirme ne de iptal halinde özel bir hukuki metni bulunmayan menfaattir. {cite:mustasfa-tijariyya-1356-v1 p. 143} [[person/al-ghazali-abu-hamid|Al-Gazali, ']] Al-Mustasfa'da bunu [[work/al-mustasfa|önümüzdeki yasadan, Yoldaş beyanından ve tercihten sonra dördüncü 'hayali ilke' olarak değerlendirmiştir. {cite:mustasfa-tijariyya-1356-v1 p. 136} {cite:mustasfa-tijariyya-1356-v1 p. 143}]]
+Sınırsız menfaat, 'istislah' (reform) olarak adlandırılır ve ne değerlendirme ne de iptal halinde özel bir hukuki metni bulunmayan menfaattir. {cite:mustasfa-tijariyya-1356-v1 p. 143} [[person/al-ghazali-abu-hamid|Al-Gazali, ']] Al-Mustasfa'da bunu önümüzdeki yasadan, Yoldaş beyanından ve tercihten sonra dördüncü 'hayali ilke' olarak değerlendirmiştir. {cite:mustasfa-tijariyya-1356-v1 p. 136} {cite:mustasfa-tijariyya-1356-v1 p. 143}
 
 ## Şeriat Belgesine Göre Çıkar Paylaşımları
 El-Gazali, şeriat belgesine ek olarak menfaati üç bölüme ayırır: {cite:mustasfa-tijariyya-1356-v1 p. 143}
@@ -30,7 +30,7 @@ El-Gazali, ihtiyaç ve iyileştirme düzeyindeki gerçekliğin tek başına yön
 El-Gazali, reformun yanıltıcı ilkelerden biri olduğunu ve bunu Kur'an, Sünnet, uzlaşma ve akldan sonra beşinci ilke olarak düşünenlerin hata yaptığını belirtir; çünkü fayda Şeriat'ın amaçlarının korunmasına geri verilir ve Şeriat'ın amaçları Kur'an, Sünnet ve uzlaşma tarafından bilinir; bu yüzden bu garip çıkarlarla ilgisi olmayan şey yanlıştır. "Onlara ulaşan kişi, iyilik yapan kişinin yasa koyduğu gibi yasa koymuştur." {cite:mustasfa-tijariyya-1356-v1 p. 147} Eğer fayda Şeriatın amacını korumak olarak yorumlanırsa, onu takip etmekte anlaşmazlık için bir neden yoktur; bunun bir kanıt olduğundan emin olmak gerekir. Anlaşmazlık sadece iki çıkar çatıştığında olur ve mursalah denir çünkü bu anlamların amaçlandığı belirli bir ilkeyle değil, birçok kanıtla tanımlanır. {cite:mustasfa-tijariyya-1356-v1 p. 148}
 
 ## Al-Juwaini'de
-İmam el-Haramyn el-Cuveyni [[person/imam-al-haramayn-al-juwayni|, Şeyh el-Gazali, ']] Al-Burhan [[work/al-burhan-fi-usul-al-fiqh|'da üç 'çıkarım' okulunu anlatır ve bu durum bu anlamaya yakındır; bkz]]: Mursal akıl yürütmeye mi dayanacak? [[question/is-unattested-inference-istidlal-a-proof|{cite:burhan-juwayni-mostafa p. 674} {cite:burhan-juwayni-mostafa p. 675}]]
+İmam el-Haramyn el-Cuveyni [[person/imam-al-haramayn-al-juwayni|, Şeyh el-Gazali, ']] Al-Burhan 'da üç 'çıkarım' okulunu anlatır ve bu durum bu anlamaya yakındır; bkz: Mursal akıl yürütmeye mi dayanacak? {cite:burhan-juwayni-mostafa p. 674} {cite:burhan-juwayni-mostafa p. 675}
 
 ## Burada bahsedilmeyenler
 Maliki ve Hanbali mezhebeleri kitaplarından Ma'sil al-Masalilah'ı ya da bu kitaplardaki hadis alimlerinin çalışmalarını sunmamıştır.

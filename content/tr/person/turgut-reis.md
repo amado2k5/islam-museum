@@ -9,4 +9,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Trablus ve Djerba valisi, Osmanlı deniz prenslerinden biri {cite:dawlat-uthmaniyya-salabi p. 249-252}.
 
 ## Trablus ve Malta
-İçerideki isyancılar onu rahatsız edince, [[person/piyale-pasha|967 Hicri/1560 yılında Biali Paşa'yı Tajoura yakınlarındaki isyanı bastırmak için Trablus'a gitmeye ikna etti; Sultan Süleyman, 973 Hicri/1565 yılında Biali ve Hasan ibn Hayreddin {cite:dawlat-uthmaniyya-salabi p. 249-252} ile birlikte Malta seferine katılmasını emretti]].
+İçerideki isyancılar onu rahatsız edince, 967 Hicri/1560 yılında Biali Paşa'yı Tajoura yakınlarındaki isyanı bastırmak için Trablus'a gitmeye ikna etti; Sultan Süleyman, 973 Hicri/1565 yılında Biali ve Hasan ibn Hayreddin {cite:dawlat-uthmaniyya-salabi p. 249-252} ile birlikte Malta seferine katılmasını emretti.

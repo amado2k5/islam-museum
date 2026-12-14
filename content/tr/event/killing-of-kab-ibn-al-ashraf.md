@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/killing-of-kab-ibn-al-ashraf.md}
 ---
 ## Özet
-Ka'b bin el-Eşref [[person/kab-ibn-al-ashraf|]], Banu nadir'den zengin ve saygın bir şairdi (babası Nabhani Arap, annesi Yahudi bir Nadiriyye'ydi) ve İslam'a derin bir düşmanlıktı. Bedr'in zaferini duyunca, ölen müşrikləri anmak ve Qureyşi'yi [[place/medina|Medine'yi işgal etmeye kışkırtmak için Mekke'ye gitti]]. Daha sonra Medine'ye dönerek Müslüman kadınlarla etkileşime girdi ve onları açıkça hicvetti. {cite:mubarakpuri-raheeq p.242}
+Ka'b bin el-Eşref, Banu nadir'den zengin ve saygın bir şairdi (babası Nabhani Arap, annesi Yahudi bir Nadiriyye'ydi) ve İslam'a derin bir düşmanlıktı. Bedr'in zaferini duyunca, ölen müşrikləri anmak ve Qureyşi'yi [[place/medina|Medine'yi işgal etmeye kışkırtmak için Mekke'ye gitti]]. Daha sonra Medine'ye dönerek Müslüman kadınlarla etkileşime girdi ve onları açıkça hicvetti. {cite:mubarakpuri-raheeq p.242}
 
 ## Müfreze oluşumu
 Peygamber sahabelerine şöyle dedi: "Ka'b ibn al-Ashraf kimdir? Çünkü Allah'a ve Elçisine zarar vermiştir." Muhammed [[person/muhammad-ibn-maslama|ibn Maslamah onu atadı ve]] onunla birlikte Aws'tan dört adam seçti: [[person/silkan-ibn-salama|Silkan ibn Salama (Abu Na'ilah)]], Ka'b'ın huzurevinden kardeşi; [[person/abbad-ibn-bishr|Abbad ibn Bişr]], [[person/al-harith-ibn-aws|el-Haris ibn Aws]]; ve [[person/abu-abs-ibn-jabr|Ebu Abs ibn Jabr]]. {cite:mubarakpuri-raheeq p.243} {cite:sahih-al-bukhari 2/576}

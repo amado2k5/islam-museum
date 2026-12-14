@@ -7,7 +7,7 @@ status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/nishapur-buff-ware.md}
 ---
 ## Ringkasan
-Porselen kuning pucat (buff ware) adalah jenis tembikar berlapis glasir dengan badan kuning pucat, dihiasi hitam, kuning, dan hijau, lalu ditutupi dengan cat abu-abu. Ini adalah salah satu koleksi terbesar yang ditemukan di [[place/nishapur|Nishapur]]. {cite:wilkinson-nishapur-pottery p. 46} Menurut Wilkinson, ini tidak dikenal di tempat lain sampai ditemukan di Nishapur pada tahun 1935. [[work/nishapur-pottery-of-the-early-islamic-period|]] {cite:wilkinson-nishapur-pottery p. 46}
+Porselen kuning pucat (buff ware) adalah jenis tembikar berlapis glasir dengan badan kuning pucat, dihiasi hitam, kuning, dan hijau, lalu ditutupi dengan cat abu-abu. Ini adalah salah satu koleksi terbesar yang ditemukan di [[place/nishapur|Nishapur]]. {cite:wilkinson-nishapur-pottery p. 46} Menurut Wilkinson, ini tidak dikenal di tempat lain sampai ditemukan di Nishapur pada tahun 1935. {cite:wilkinson-nishapur-pottery p. 46}
 
 ## Publikasi
 Tiga fragmen kemudian muncul di antara fragmen Afrasiab di Museum Islam Berlin, yang diyakini diimpor dari Nishapur; fragmen ditemukan di Jurjan, sebagian besar diimpor dari Nishapur, di Qumis antara Semnan dan Shahrud, dan di [[place/merv|Merv]] pada abad kesepuluh H, di mana sebagian tampaknya dibuat di sana. {cite:wilkinson-nishapur-pottery p. 46}

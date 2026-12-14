@@ -14,7 +14,7 @@ Ain Jalut, Golyat Pınarı anlamına gelir. Ortaçağ coğrafyacıları burayı 
 Bu yerin ilk bahsi Hicri 578 Cemadi el-Ahire'de, Miladi 1183 yılının Eylül ayında, [[person/salah-al-din-yusuf-ibn-ayyub|Selahaddin]] ve Frank ordularının orada karşı karşıya kamp kurup savaşmadan ayrıldıkları zaman geçmektedir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 835}
 
 ## Savaş
-Makaleye göre, Memlük ordusunun komutanı Baybars, Moğol ordusunun komutanı ise müze kayıtlarında adı geçen Kitbuqa idi [[person/kitbugha|]]. Sayı tahminleri farklılık göstermektedir. İbn al-İbri'nin Süryanice ve Arapça metinleri Memlük kuvvetini 120.000, Moğolları ise 10.000 süvari olarak tahmin ederken, Raşid al-Din sadece birkaç bin kişiden bahsetmektedir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 835} {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
+Makaleye göre, Memlük ordusunun komutanı Baybars, Moğol ordusunun komutanı ise müze kayıtlarında adı geçen Kitbuqa idi. Sayı tahminleri farklılık göstermektedir. İbn al-İbri'nin Süryanice ve Arapça metinleri Memlük kuvvetini 120.000, Moğolları ise 10.000 süvari olarak tahmin ederken, Raşid al-Din sadece birkaç bin kişiden bahsetmektedir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 835} {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
 
 Moğol kuvvetleri ve Hristiyan müttefikleri başlangıçta Memlüklerin sol kanadını veya diğer kaynaklara göre öncü birliğini geri püskürttüler. Daha sonra Memlük ordusunun ana gövdesi onları ezdi ve yok etti. Makalede Kitbuka'nın yakalanıp öldürüldüğü belirtiliyor. Ancak, İbn el-İmad'a göre müzedeki başka bir kayıtta Kitbuka'nın savaşta öldüğü söyleniyor; ölüm şekli konusunda kaynaklar farklılık gösteriyor. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
 
@@ -26,7 +26,7 @@ Arap tarihçiler, özellikle Mısırlılar, bu savaşı Mısır devletini ve hat
 Moğollara sempati duyan kaynaklar farklı bir hikaye anlatıyor. Savaşı, çok daha büyük bir gücün küçük bir Moğol ordusunu ezdiği ve Moğolların daha fazla misillemeden kurtulmasının tek nedeninin Hulagu'nun daha acil meselelerle meşgul olması olduğu, sonuçsuz bir çatışma olarak tasvir ediyorlar. Müze her iki anlatımı da yargılamadan sunuyor. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
 
 ## Sonuçlar
-[[person/hulagu|Hulagu]] yenilgiden öfkelenmiş ve Suriye'ye cezalandırıcı bir sefer hazırlamıştı. Makaleye göre, Eylül 1259'da Möngke Han'ın ölümünün ardından [[polity/mongol-empire|Moğol İmparatorluğu içindeki çatışmalar nedeniyle bu seferin gönderilmesi engellenmiştir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}]]
+[[person/hulagu|Hulagu]] yenilgiden öfkelenmiş ve Suriye'ye cezalandırıcı bir sefer hazırlamıştı. Makaleye göre, Eylül 1259'da Möngke Han'ın ölümünün ardından Moğol İmparatorluğu içindeki çatışmalar nedeniyle bu seferin gönderilmesi engellenmiştir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
 
 Tehlike zaferle sona ermedi. Moğollar Mezopotamya ve Irak'ı işgal etmeye devam ettiler ve kuzeyden ve doğudan Levant'ı tehdit ettiler. Bununla birlikte, makale Ayn Calut'u Moğol ilerleyişinin ulaştığı en yüksek nokta olarak adlandırıyor ve geri çekilmenin, Memlük direnişi kadar doğudaki olaylardan da kaynaklandığını öne sürüyor. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
 

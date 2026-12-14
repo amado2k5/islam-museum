@@ -13,7 +13,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 
 Conocida comúnmente como Jami li-mufradat al-adwiya wa-l-aghdhiya, esta obra alfabética pertenece a la última etapa de la vida del autor: Kaya indica que fue compuesta entre 1242 y 1248. Iranica distingue alrededor de 1422 materiales vegetales, animales y minerales de 931 entradas sinónimas. Su suma, 2353, incluye las entradas, no las plantas recién descubiertas. Describe más de 150 fuentes junto con las observaciones del compilador {cite:tdv-mufradat-kaya composition and structure} {cite:iranica-ibn-baytar entry counts and sources}.
 
-Los relatos conservan la atribución de autor, incluyendo prominentemente a Dioscórides, Galeno, al-Razi e Ibn Sina. Kaya informa la política del prefacio de observación, experiencia y rechazo de información poco fiable. Este es un informe del programa del compilador, no un prefacio original leído aquí ni evidencia de un ensayo clínico moderno para cada entrada. El relato del método comparativo [[invention/ibn-baytar-comparative-materia-medica|]] explica la organización y sus límites {cite:tdv-mufradat-kaya preface} {cite:iranica-ibn-baytar quoted authors}.
+Los relatos conservan la atribución de autor, incluyendo prominentemente a Dioscórides, Galeno, al-Razi e Ibn Sina. Kaya informa la política del prefacio de observación, experiencia y rechazo de información poco fiable. Este es un informe del programa del compilador, no un prefacio original leído aquí ni evidencia de un ensayo clínico moderno para cada entrada. El relato del método comparativo explica la organización y sus límites {cite:tdv-mufradat-kaya preface} {cite:iranica-ibn-baytar quoted authors}.
 
 ## Crítica, recepción y límites de lectura
 

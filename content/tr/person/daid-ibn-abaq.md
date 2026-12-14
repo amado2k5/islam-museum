@@ -13,7 +13,7 @@ Dha'id ibn 'Abq — Peygamber'in soyunun Adnan'dan İsmail'e doğru yükselişiy
 Seride 'Abq ibn 'Ays ile 'Abq arasında yer alır: 'Adnan ibn 'Ad ibn Adad ibn Al-Humays' ibn Salman ibn 'Awf ibn Buz ibn Qamwal ibn Ubeyy ibn al-'Awwam ibn Nashid ibn Haza ibn Baldas ibn Yadlaf ibn Tabikh ibn Jahim ibn Nahash ibn 'Ays ibn 'Abq ibn Dha'id ibn Nabat ibn Mashih ibn al-Nashtan ibn Adr ibn al-Dhar' ibn Abd ibn Ahmar ibn Nabit ibn Qaydar ibn İsmail ibn İbrahim. Bu, bazı isimlerde farklılıklar bulunan İbn Sa'd ve al-Tabari'nin aktardığı rivayettir {cite:tabaqat-ibn-sad} {cite:tarikh-al-tabari}.
 
 ## Soy araştırmacılarının kuralı
-[[concept/waqf-al-nasab-inda-maadd|]] Biyografi ve soybilim alimleri Peygamber'in soyunu üç bölüme ayırır: Adnan ile kabul edilir ve 'Adnan'dan İbrahim'e' ile bunu söyleyenler arasında anlaşmazlık vardır. İbrahim'den Adem'e {cite:mubarakpuri-raheeq p.48-49} ilgili yanlış konular olduğu konusunda hiç şüphe yoktur. Bu ikinci kategoridir. Birçok soybilimci, Ma'ad ibn Adnan'da 'soybilimciler soy duraklaması hakkında yalan söyledi' hadisi için duraklar.
+ Biyografi ve soybilim alimleri Peygamber'in soyunu üç bölüme ayırır: Adnan ile kabul edilir ve 'Adnan'dan İbrahim'e' ile bunu söyleyenler arasında anlaşmazlık vardır. İbrahim'den Adem'e {cite:mubarakpuri-raheeq p.48-49} ilgili yanlış konular olduğu konusunda hiç şüphe yoktur. Bu ikinci kategoridir. Birçok soybilimci, Ma'ad ibn Adnan'da 'soybilimciler soy duraklaması hakkında yalan söyledi' hadisi için duraklar.
 
 ## Genç ziyaretçiler için
 Dha'id ibn 'Abq, Peygamber'in atalarının Adnan ile İsmail arasındaki soyundan bir isimdir; alimler, bu soyun farklı rivayetleri nedeniyle doğrulamamaktadır.

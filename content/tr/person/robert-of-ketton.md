@@ -13,7 +13,7 @@ Robert of the Ketoni, 1143 yılında Kur'an'ın anlamlarını Latince'ye aktaran
 Rudolf al-Burji, Ptolemaios'un Flattening the Sphere (1143 veya 1144 [[work/al-zij-al-sabi|) çevirisinde, yazarı Robert'in 'çok]] hoş' çevirisinin Latince dilinin hazinesini zenginleştirdiğini belirtmiştir. {cite:nallino-albatenii-opus-astronomicum p. 58} Bu çeviriden geriye hiçbir şey kalmamıştır, bu yüzden tüm kitap için mi yoksa bir kısmı için mi olduğu bilinmemektedir. {cite:nallino-albatenii-opus-astronomicum p. 59}
 
 ## Londra'da öğle vakti yasaları
-Robert, al-Battani'nin tablolarına [[person/al-battani|göre 'Londra'da öğle vakti gök cisimlerinin hareketlerine ilişkin yasalar koymuştur]] ve Nalino bundan Robert'in elinde kapıları ve masalarıyla birlikte tüm al-Battani kitabını bulundurduğunu çıkarır. {cite:nallino-albatenii-opus-astronomicum p. 43} {cite:nallino-albatenii-opus-astronomicum p. 59}
+Robert, al-Battani'nin tablolarına göre 'Londra'da öğle vakti gök cisimlerinin hareketlerine ilişkin yasalar koymuştur ve Nalino bundan Robert'in elinde kapıları ve masalarıyla birlikte tüm al-Battani kitabını bulundurduğunu çıkarır. {cite:nallino-albatenii-opus-astronomicum p. 43} {cite:nallino-albatenii-opus-astronomicum p. 59}
 
 ## Not
 Kur'an'ın çevirisi veya bu kayıtta önceki bir karttan saklanan ölüm yılı henüz sayfada doğrulanmamıştır; burada naset hakkında bahsedilenler Nalino'nun girişinden alınmıştır. {cite:nallino-albatenii-opus-astronomicum p. 59}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yunus Suresi'nin 34 [[passage/quran-10|]]. ayeti, Mekke suresi. {cite:tanzil-quran}
+Yunus Suresi'nin 34. ayeti, Mekke suresi. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 109 ayetten 34. ayet. Metin Mushaf Tazl al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

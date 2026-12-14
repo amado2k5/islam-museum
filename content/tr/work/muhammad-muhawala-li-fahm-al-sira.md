@@ -16,7 +16,7 @@ Kitap, dizine göre beş bölümden oluşur: Muhammed, büyüklük değil peygam
 
 ## Tez: Yeni Bir Cahiliyeh
 
-Yazar, yirminci yüzyılda zamanın "orijinal haline" döndüğünü ve İslam öncesi dönemin insanları sarmaya döndüğünü, bunu ilk dönemden {cite:mm-muhammad-maarif-ed5 p. 9} "daha yoğun ve sert bir cehalet" olarak görerek başlar. [[passage/quran-2-213|Bir millet olarak insanları tartışmasında {cite:mm-muhammad-maarif-ed5 p. 9}]]) Bakaraya 213. ayetin atıfta bulunur.
+Yazar, yirminci yüzyılda zamanın "orijinal haline" döndüğünü ve İslam öncesi dönemin insanları sarmaya döndüğünü, bunu ilk dönemden {cite:mm-muhammad-maarif-ed5 p. 9} "daha yoğun ve sert bir cehalet" olarak görerek başlar. [[passage/quran-2-213|Bir millet olarak insanları tartışmasında]] {cite:mm-muhammad-maarif-ed5 p. 9}) Bakaraya 213. ayetin atıfta bulunur.
 
 ## 'Yeni Bir Tarz Biyografi Kitapları' Eleştirisi
 

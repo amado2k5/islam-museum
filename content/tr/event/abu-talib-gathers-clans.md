@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Ebu Talib [[person/abu-talib|]], Kureyş'in vicdanını reddetmeye ve yeğenini öldürmeye kararlı olduğunu gördü. Banu Haşim ve Banu el-Muttalib'i topladı ve yeğenini engellemek ve ona karşı durmak için onları çağırdı. Müslüman ve inanmayanlar, kardeşi [[person/abu-lahab|Ebu Lahab hariç, Arap komşularına coşkuyla karşılık verdi]]; Ebu Lahab onları terk edip {cite:mubarakpuri-raheeq p.107}, {cite:mubarakpuri-raheeq p.108} {cite:ibn-hisham-sira 1/269} ile birlikte oldu.
+Ebu Talib, Kureyş'in vicdanını reddetmeye ve yeğenini öldürmeye kararlı olduğunu gördü. Banu Haşim ve Banu el-Muttalib'i topladı ve yeğenini engellemek ve ona karşı durmak için onları çağırdı. Müslüman ve inanmayanlar, kardeşi [[person/abu-lahab|Ebu Lahab hariç, Arap komşularına coşkuyla karşılık verdi]]; Ebu Lahab onları terk edip {cite:mubarakpuri-raheeq p.107}, {cite:mubarakpuri-raheeq p.108} {cite:ibn-hisham-sira 1/269} ile birlikte oldu.
 
 ## Abu Talib'in gördükleri
 Kitapta ardışık olaylardan bahsedilir: Kureyş'in savaşla tehdit edilmesi, İmare ibn al-Walid'in Peygamber'i öldürmek için sunması, Ebu Cahil'in taşı, Uqbah bin Ebi Mu'ayt'in boğulması ve İbn el-Hattab'ın kılıçla ortaya çıkışı. Ebu Talib, kötülüğün kokusunu aldı {cite:mubarakpuri-raheeq p.107} {cite:mubarakpuri-raheeq p.108}. Peygamberi oybirliğiyle öldürdüklerini doğruladı ve bu, {cite:mubarakpuri-raheeq p.108}. Süre'den bir ayette bahsedilir.

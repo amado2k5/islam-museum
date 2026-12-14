@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-[[event/fatrat-al-wahy|Vahiy döneminden]] sonra Cebrail [[person/muhammad|Peygamber]] ikinci kez geldi ve Allah, kalkın ve uyarın emriyle [[passage/quran-74-1|Müddestir Suresi'nin başlangıcını vahyetti, ardından vahiy yoğunlaştı ve devam etti {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}]].
+[[event/fatrat-al-wahy|Vahiy döneminden]] sonra Cebrail [[person/muhammad|Peygamber]] ikinci kez geldi ve Allah, kalkın ve uyarın emriyle Müddestir Suresi'nin başlangıcını vahyetti, ardından vahiy yoğunlaştı ve devam etti {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}.
 
 ## Jaber'in romanı
 [[person/jabir-ibn-abdullah|Cabir bin Abdullah'tan]] rivayetle, Peygamber'in vahiy dönemi hakkında şöyle dediğini işittiğini aktarmıştır: Yürürken gökten bir ses duydu, gözlerini kaldırdı ve Hira'da kendisine gelen meleği gök ile yer arasında bir sandalyede otururken gördü. Ondan o kadar korktu ki yere düştü. Ailesinin yanına gidip örtünmeyi istedi, bunun üzerine Allah, "Öyleyse git" ([[passage/quran-74-5|El-Muddastir 5]]) sözüne kadar [[passage/quran-74-1|Müddestir 1'i vahyetti]], sonra vahiy yoğunlaştı ve devam etti {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}.

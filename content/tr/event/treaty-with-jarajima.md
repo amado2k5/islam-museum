@@ -14,4 +14,4 @@ Al-Baladhuri, Antakya'dan şeyhlerden Jarajima'nın Cebel-Lakam bölgesindeki Al
 ## Sonrasında
 Al-Baladhuri, bazen valilerle ittifak kurduklarını, bazen ise Romalılarla yazıştıklarını belirtir. İbn al-Zubayr döneminde, [[person/abd-al-malik-ibn-marwan|Abd al-Malik ibn Marwan]] her Cuma bin dinar karşılığında onlarla barıştı. Sonra [[person/suhaym-ibn-al-muhajir|Suhaym bin al-Muhacir]], Roma komutanını gönderip onu öldürdü ve güvenlik çağrısında bulundu, böylece Jarajima dağıldı ve çoğu şehirlerine döndü. {cite:futuh-buldan-maarif-1407 p.217-219}
 
-Tarih yaklaşık 16 H yılı civarındadır ve transfer türetilmiştir. Zimma kavramıyla ilgili veriler [[concept/dhimma|]], cizye olmadan hizmet yerleşimiyle bağlantılıdır.
+Tarih yaklaşık 16 H yılı civarındadır ve transfer türetilmiştir. Zimma kavramıyla ilgili veriler, cizye olmadan hizmet yerleşimiyle bağlantılıdır.

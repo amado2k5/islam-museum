@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/alamat-al-nubuwwa.md}
 ---
 ## Özet
-İbn Haldun, [[person/ibn-khaldun|peygamberlerin işaretlerini 'Mukaddime'de saymıştır. El-Buhari, görünür bir işaret olan Peygamberlik Mührü olarak anılmıştır. {cite:muqaddima-ibn-khaldun p.90-92} {cite:sahih-al-bukhari 190}]]
+İbn Haldun, peygamberlerin işaretlerini 'Mukaddime'de saymıştır. El-Buhari, görünür bir işaret olan Peygamberlik Mührü olarak anılmıştır. {cite:muqaddima-ibn-khaldun p.90-92} {cite:sahih-al-bukhari 190}
 
 ## İbn Haldun'a göre işaretler
 - Vahiy sırasında bulunanların getitle yokluğu, bayılmaya benzer; bu, ruhani kralla buluşmaya dalmaktır. Sonra insan gerçekliklerine iner; ya konuşmanın yankısını duyarak ya da bir kişinin görüntüsünü temsil ederek.

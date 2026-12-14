@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Jadham adalah suku Yaman yang dianggap oleh nektar tersegel sebagai salah satu klan Kahlan yang paling terkenal [[group/kahlan|]], bersama dengan Hamdan, Anmar, Tayy, Madhhij, Kindah, Lakhm, dan Al-Azd {cite:mubarakpuri-raheeq p.16}. Penulis menganggap Lakhm dan Dhamm sebagai kelompok kedua imigran dari klan Kahlan, dengan menyebutkan bahwa di antara Lakhmi terdapat Nasr ibn Rabi'ah, ayah raja-raja Mundhira di Al-Hirah {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
+Jadham adalah suku Yaman yang dianggap oleh nektar tersegel sebagai salah satu klan Kahlan yang paling terkenal, bersama dengan Hamdan, Anmar, Tayy, Madhhij, Kindah, Lakhm, dan Al-Azd {cite:mubarakpuri-raheeq p.16}. Penulis menganggap Lakhm dan Dhamm sebagai kelompok kedua imigran dari klan Kahlan, dengan menyebutkan bahwa di antara Lakhmi terdapat Nasr ibn Rabi'ah, ayah raja-raja Mundhira di Al-Hirah {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
 ## Apa yang tidak disebutkan di sini
 Nektar tidak menyebutkan tempat-tempat kusta atau laporannya pada era pra-Islam; sumber lain menyebutkannya dalam perjanjian Heraclius pada hari Mu'tah (lihat [[event/battle-of-mutah|Mu'tah]]), termasuk [[person/farwa-ibn-amr-al-judhami|Furwah ibn Amr al-Judhami]].

@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/did-ali-found-the-science-of-kalam.md}
 ---
 ## Özet
-İbn al-Mutahhar al-Hilli [[person/al-allama-al-hilli|, Ali ibn Ebi Talib']] in [[person/ali-ibn-abi-talib|erdemlerinden birinin]] teolojinin [[concept/ilm-al-kalam|kendisinden kaynaklandığını kabul etti]]. İbn Teymiyye, [[person/ibn-taymiyya|bu teolojinin Sahabeler ve Takipçiler tarafından bilinmediğini ve ortaya çıkışını birinci yüzyıldan sonra tarihlendirdiğini belirtti. {cite:minhaj-sunna-salim-v8 p. 5}]]
+İbn al-Mutahhar al-Hilli [[person/al-allama-al-hilli|, Ali ibn Ebi Talib']] in [[person/ali-ibn-abi-talib|erdemlerinden birinin]] teolojinin [[concept/ilm-al-kalam|kendisinden kaynaklandığını kabul etti]]. İbn Teymiyye, bu teolojinin Sahabeler ve Takipçiler tarafından bilinmediğini ve ortaya çıkışını birinci yüzyıldan sonra tarihlendirdiğini belirtti. {cite:minhaj-sunna-salim-v8 p. 5}
 
 ## Takıları söyle
 İbn Teymiyye'nin aktarımında El-Hilli şöyle der: Kelam bilimi kökenidir, onu vaaz edenler ondan öğrenmiştir ve tüm insanlar onun öğrencileridir. {cite:minhaj-sunna-salim-v8 p. 5}

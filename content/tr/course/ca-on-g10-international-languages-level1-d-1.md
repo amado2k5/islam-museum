@@ -13,7 +13,7 @@ Bu ders, bahsettiğiniz gruplar ve kültürlerinin yönleri hakkında Arapça ya
 Yazmadan önce, okuyucunuza ne söylemek istediğinizi, hangi kayıtlara ihtiyacınız olduğunu ve kaynağına ne ekleyip atfedeceğinize karar verin.
 
 ## derinleşmek
-El-Hamdani [[concept/asma-al-arab-min-al-nabat|]], Arapların erkek isimlerine sertlikleri, keskinlikleri, sertlikleri ve kıt suya karşı sabrı nedeniyle dikenli, otlayan isimler olarak adlandırdıklarını belirtti. İsimleri arasında Talha, Samra ve Sabrah {cite:sifat-jazirat-al-arab p.116-117} bulunur. Kadınlar arasında 'Nawa'im' ve 'Al-Tamar' isimleri vardır; örneğin 'Bashma' ve 'Basra' {cite:sifat-jazirat-al-arab p.116-117}.
+El-Hamdani, Arapların erkek isimlerine sertlikleri, keskinlikleri, sertlikleri ve kıt suya karşı sabrı nedeniyle dikenli, otlayan isimler olarak adlandırdıklarını belirtti. İsimleri arasında Talha, Samra ve Sabrah {cite:sifat-jazirat-al-arab p.116-117} bulunur. Kadınlar arasında 'Nawa'im' ve 'Al-Tamar' isimleri vardır; örneğin 'Bashma' ve 'Basra' {cite:sifat-jazirat-al-arab p.116-117}.
 
 ## Bunu nasıl biliyoruz?
 Kayıtlar yalnızca Al-Hamdani'nin notuyla korunmuştur ve bahsedilmeyenlerin ek bir kaynağa ihtiyaç duyduğunu söyler {cite:sifat-jazirat-al-arab p.116-117}. Okullar hakkında Yumanz, okulların doğu Pers'te, öğretmenlerin ve Sufi şeyhlerin evlerine bağlı küçük, gayri resmi çevrelerden ortaya çıktığını ve Nizami devleti tarafından finanse edilen ilk okulların 1068 yılında {cite:yeomans-islamic-cairo-2006 p.56} Bağdat'ta Nizam al-Mulk tarafından kurulduğunu yazar. Fatımi devletinin ortaya çıkışının Sünnilerin bu okulları inşa etmesine yol açtığına inanır ve bu görüşü {cite:yeomans-islamic-cairo-2006 p.55} {cite:yeomans-islamic-cairo-2006 p.56} olarak belirtir.

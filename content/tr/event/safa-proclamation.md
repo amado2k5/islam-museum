@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Peygamber [[person/muhammad|]] Safa [[place/al-safa|Dağı'na]] çıktı ve "Ey sabah!" diye seslendi. Kureyş kabileleri [[group/quraysh|etrafında]] toplandı ve onları tek tanrıcılığa ve mesajına ve Ahiret Gün'e inanmaya çağırdı. Sonra bunun ağır bir cezadan önce bir uyarı olduğunu söyledi. Ebu Lahab dedi ki: Günün geri kalanında lanet olsun, bizi bir araya getiren şey bu mu? Böylece Mesad {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.80} suresi inkar edildi.
+Peygamber Safa [[place/al-safa|Dağı'na]] çıktı ve "Ey sabah!" diye seslendi. Kureyş kabileleri [[group/quraysh|etrafında]] toplandı ve onları tek tanrıcılığa ve mesajına ve Ahiret Gün'e inanmaya çağırdı. Sonra bunun ağır bir cezadan önce bir uyarı olduğunu söyledi. Ebu Lahab dedi ki: Günün geri kalanında lanet olsun, bizi bir araya getiren şey bu mu? Böylece Mesad {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.80} suresi inkar edildi.
 
 ## Safa hakkında uyarı
 El-Buhari, İbn Abbas'tan rivayet eder ki, "En yakın akrabalarını uyar" vahyedildiğinde, Peygamber Safa yükseldi ve sürekli seslendi: Ey Banu Fihr, ey Banu Adi, Kureyş aşiretleri bir araya geldi. Onlara, vadideki bir atın onlara karşı dönmek istediğini söylediyse—ona inanacaklarını sordu. Onlar şöyle dediler: Evet, sizi sadece doğru olarak sınattık; o şöyle dedi: Ben size ağır bir cezadan önce uyarıcuyum {cite:mubarakpuri-raheeq p.79}. Müslüman, Ebu Hureyre'den Peygamber'in Kureyş, Banu Ka'b ve Fatimah bint Muhammed'i ateşten kurtarmaları için çağırdığını ve Allah'a karşı hiçbir şeyinin olmadığını, sadece onların ıslak suyla ıslanacak bir merhametin olduğunu söylediğini söyledi {cite:mubarakpuri-raheeq p.80}.

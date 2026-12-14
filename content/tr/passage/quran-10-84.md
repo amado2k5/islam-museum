@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Yunus Suresi'nin 84 [[passage/quran-10|]]. ayeti, ki bu Mekke suresidir. {cite:tanzil-quran}
+Yunus Suresi'nin 84. ayeti, ki bu Mekke suresidir. {cite:tanzil-quran}
 
 ## Konumu
 Yeri: Suredeki 109 ayetten 84. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

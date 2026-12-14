@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 # Asil Kur'an, Hamid Allah tarafından Fransızcaya çevrilmiştir
 
 ## Özet
-"Asil Kur'an", [[work/quran|Kur'an'ın anlamlarının Türkçe'de çevirisi, doğrudan Arapçadan değil]], doğrudan Arapçadan değil, Muhammed Hamidullah [[person/muhammad-hamidullah|'ın Fransızca çevirisinden]] alıntılanmıştır; bu, Joanna Pink'in Hamidullah'ın ünü ve statüsü olarak yorumladığı onlarca Arapça çeviri göz önüne alındığında alışılmadık bir tercihtir. {cite:gloqur-aziz-kuran-hamidullah}
+"Asil Kur'an", Kur'an'ın anlamlarının Türkçe'de çevirisi, doğrudan Arapçadan değil, doğrudan Arapçadan değil, Muhammed Hamidullah [[person/muhammad-hamidullah|'ın Fransızca çevirisinden]] alıntılanmıştır; bu, Joanna Pink'in Hamidullah'ın ünü ve statüsü olarak yorumladığı onlarca Arapça çeviri göz önüne alındığında alışılmadık bir tercihtir. {cite:gloqur-aziz-kuran-hamidullah}
 
 ## Fransız kökeni
 Hamidullah'ın Fransızca çevirisi ilk olarak 1959'da Paris'te yayımlandı. Müslüman okuyucular arasında başarı elde eden ilk Fransızca çeviriydi. Daha sonra 1973'te Türkiye'de, Hamidullah'ın bizzat hazırladığı genişletilmiş revize baskı olarak Dar Hilal'de, 1980'de Beyrut'ta ve 1985'te Amerika Birleşik Devletleri'nde yayımlandı. 1989'da Kral Fahd Akademisi, Hamidullah'ın onaylamadığı gözden geçirilmiş bir baskı yayımladı. {cite:gloqur-aziz-kuran-hamidullah}

@@ -6,7 +6,7 @@ translators: ['Google Translate (document translation on translate.google.com, 2
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/hit.md}
 ---
 ## Visión general
-Hit es una ciudad en el bajo Éufrates, y el sitio de la conquista de Hit y las fortalezas del Éufrates [[event/conquest-of-hit|]]. {cite:futuh-buldan-maarif-1407}
+Hit es una ciudad en el bajo Éufrates, y el sitio de la conquista de Hit y las fortalezas del Éufrates. {cite:futuh-buldan-maarif-1407}
 
 El ejército de Kufa, enviado por Ammar ibn Yasir bajo el mando de Sa'd ibn Amr ibn Haram, la conquistó; también se dice que bajo el mando de Mudhlaj ibn Amr al-Sulami. A sus habitantes se les concedió salvoconducto, y la mitad de su iglesia quedó exenta de la condena. {cite:futuh-buldan-maarif-1407}
 

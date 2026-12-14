@@ -12,7 +12,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Kale sakinleri dışarı çıkıp savaştılar, sonra da kalelerine geri çekildiler. Halid onları kuşattı, ta ki güvenli geçiş izni isteyene kadar, ama reddettiler. Bunun üzerine kaleye saldırdı, öldürdüler ve esirler aldı; orada bir kilisede bir grup esir buldu. {cite:futuh-buldan-maarif-1407}
 
 ## Kilise esareti
-El-Baladhuri bu esirler arasında Osman'ın azatlı kölesi [[person/humran-ibn-aban|Humran ibn Aban'ı]]; Muhammed ibn Sirin'in babası [[person/sirin-father-of-ibn-sirin|Sirin'i ; Muhammed ibn İshak'ın dedesi]] [[person/yasar-mawla-qays|Yasar'ı ve Musa ibn Nusayr'ın babası Nusayr'ı zikretmiştir. Bu kişiler müvekkil (mawali) olmuşlardır ve bu]], [[concept/mawali|müvekkil (mawali)]] hakkındaki hadisin temelini oluşturmaktadır. {cite:futuh-buldan-maarif-1407}
+El-Baladhuri bu esirler arasında Osman'ın azatlı kölesi [[person/humran-ibn-aban|Humran ibn Aban'ı]]; Muhammed ibn Sirin'in babası [[person/sirin-father-of-ibn-sirin|Sirin'i; Muhammed ibn İshak'ın dedesi]] Yasar'ı ve Musa ibn Nusayr'ın babası Nusayr'ı zikretmiştir. Bu kişiler müvekkil (mawali) olmuşlardır ve bu, [[concept/mawali|müvekkil (mawali)]] hakkındaki hadisin temelini oluşturmaktadır. {cite:futuh-buldan-maarif-1407}
 
 ## Anlatılardaki çelişkiler
 İbn el-Kalbi'nin rivayetine göre, Ebu Farva ve Nusayr, Ebu Bekir zamanında Suriye'den esir alınan Bali kabilesinden Araplardı. Başka bir rivayette ise Halid'in Hisn halkıyla barış yaptığı ve esirlerin bir kilisede bulunduğu belirtilmektedir. Ayrıca el-Şabi'nin rivayetine göre Halid, Hira ve Ayn el-Tamr halkıyla da barış yapmıştır. {cite:futuh-buldan-maarif-1407}

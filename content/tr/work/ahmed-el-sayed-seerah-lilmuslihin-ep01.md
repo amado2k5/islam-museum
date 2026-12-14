@@ -88,7 +88,7 @@ Müzedeki bu bölümle bağlantılı kayıtlar: [[person/muhammad|Muhammed]]
 
 Bu, konuşmacının görüşüdür; müze bunu ona nispet ederek aktarır, benimsemez.
 
-Müzedeki bu bölümle bağlantılı kayıtlar: [[person/abu-bakr|Ebû Bekir es-Sıddîk]], [[work/sahih-al-bukhari|Sahîh-i Buhârî]], [[person/al-shafii|Muhammed b. İdrîs eş-Şâfiî]], [[group/mutazila|Mu'tezile; Fihrist'te Ebû Bekir b. el-İhşîd'e göre i'tizal adı Hasan el-Basrî'den sonra doğdu, Amr b. Ubeyd Katâde'nin meclisinden ayrılınca Katâde ona Mu'tezile adını verdi, Amr de bunu kabul edip i'tizalin Allah'ın kitabında övdüğü bir vasıf olduğunu söyledi {cite:fihrist-ibn-al-nadim p. 557}]]
+Müzedeki bu bölümle bağlantılı kayıtlar: [[person/abu-bakr|Ebû Bekir es-Sıddîk]], [[work/sahih-al-bukhari|Sahîh-i Buhârî]], [[person/al-shafii|Muhammed b. İdrîs eş-Şâfiî]], Mu'tezile; Fihrist'te Ebû Bekir b. el-İhşîd'e göre i'tizal adı Hasan el-Basrî'den sonra doğdu, Amr b. Ubeyd Katâde'nin meclisinden ayrılınca Katâde ona Mu'tezile adını verdi, Amr de bunu kabul edip i'tizalin Allah'ın kitabında övdüğü bir vasıf olduğunu söyledi {cite:fihrist-ibn-al-nadim p. 557}
 
 ### Üçüncü meyve: Peygamber'in risaletine imanın artması ve şehâdetin anlamı
 

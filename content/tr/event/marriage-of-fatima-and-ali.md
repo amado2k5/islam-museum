@@ -12,7 +12,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 Biyografinin olağan tarihlendirmesi Hicra'nın ikinci yılına denk gelir. Tarih yaklaşık olup, ayrıntıları ek bir kaynak gerektirir.
 
 ## Sözleşme ve Çeyiz Detayları (Al-Sallabi)
-Ali [[person/ali-ibn-abi-talib|]], Fatima'nın nişanının hizmetkârının işaretiyle ona ulaştığını rivayet eder. Peygamber'e girdi ve hayranlıkla sarsıldı. Peygamber ona ne getirdiğini sordu, Fatime Fatimah'ın nişanını istediğini söyledi. Ona yasal olmasını sağlayacak bir şey istedi ve kalkanı belirtti. Peygamber, bunun dört yüz dirhem değerinde bir 'Hatime' olduğunu söyledi ve onunla evlendi {cite:sallabi-ali-vol1 p. 80}. Yani, Ali'nin rivayetine göre kalkan çeyizdi.
+Ali, Fatima'nın nişanının hizmetkârının işaretiyle ona ulaştığını rivayet eder. Peygamber'e girdi ve hayranlıkla sarsıldı. Peygamber ona ne getirdiğini sordu, Fatime Fatimah'ın nişanını istediğini söyledi. Ona yasal olmasını sağlayacak bir şey istedi ve kalkanı belirtti. Peygamber, bunun dört yüz dirhem değerinde bir 'Hatime' olduğunu söyledi ve onunla evlendi {cite:sallabi-ali-vol1 p. 80}. Yani, Ali'nin rivayetine göre kalkan çeyizdi.
 
 ## Bayram ve Yakarış (Al-Sallabi)
 Buraidah, Peygamber'in "Düğün için bir ziyafet olmalı" dediğini rivayet eder; Sa'd şöyle der: Ali bir koçtur ve onun için tohum kadar parlak bir grup Ensar topladı {cite:sallabi-ali-vol1 p. 81}. İnşaat gecesinde Peygamber Ali'ye dedi ki: "Benimle görüşene kadar hiçbir şey söyleme," sonra abdest aldı ve onların bereketi için dua etti {cite:sallabi-ali-vol1 p. 81}.

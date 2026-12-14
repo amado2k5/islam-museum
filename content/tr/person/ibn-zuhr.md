@@ -16,7 +16,7 @@ Ebu Mervan Abd al-Malik ibn Abi al-Alaa ibn Zuhr, Avrupalılar arasında İbn Zu
 
 ## Deneyim ve rehber türü
 
-Kart, Abdel Halim tarafından çevrilen Al-Tayseer [[invention/ibn-zuhr-goat-tracheotomy-demonstration|']] deki hayvan kurtarma haberlerine [[work/ibn-zuhr-taysir|bağlanmaktadır. Alıntı, insan zinciri veya belirli bir takip süresi olmadan, iyileşen ve uzun yaşayan keçilerden bahseder; bu nedenle, daha sonraki insan uygulaması olarak anlaşılabilecek önceki günlük özeti kaydedilmiştir. Çalışma öncelik ve güvenliği övmekte, ancak yorumunu her trakeal ameliyat için tıbbi bir garanti veya icat olarak kabul etmez; kendisi Antillos, Paul ve önceki Müslüman hekimlerden {cite:abdel-halim-ibn-zuhr-surgery-2005 pp.1335–1336} bahseder. Modern görüntü, bağlam için CC0 lisanslıdır, tarihsel hayvan için değil {cite:commons-brown-goat-vorel description-and-rights}]].
+Kart, Abdel Halim tarafından çevrilen Al-Tayseer [[invention/ibn-zuhr-goat-tracheotomy-demonstration|']] deki hayvan kurtarma haberlerine bağlanmaktadır. Alıntı, insan zinciri veya belirli bir takip süresi olmadan, iyileşen ve uzun yaşayan keçilerden bahseder; bu nedenle, daha sonraki insan uygulaması olarak anlaşılabilecek önceki günlük özeti kaydedilmiştir. Çalışma öncelik ve güvenliği övmekte, ancak yorumunu her trakeal ameliyat için tıbbi bir garanti veya icat olarak kabul etmez; kendisi Antillos, Paul ve önceki Müslüman hekimlerden {cite:abdel-halim-ibn-zuhr-surgery-2005 pp.1335–1336} bahseder. Modern görüntü, bağlam için CC0 lisanslıdır, tarihsel hayvan için değil {cite:commons-brown-goat-vorel description-and-rights}.
 
 ## Yeni Kanıtlar ve Kaynak Farklılıkları
 

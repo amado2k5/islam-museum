@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Takif'in özgür kasabası Ömer bin Harun el-Balkhi, Ebu Hafs, [[person/jafar-al-sadiq|Ja'far ibn Muhammed]], [[person/ibn-jurayj|İbn Jurayj]]'dan, ondan [[person/qutayba-ibn-said|Qutaybah]], [[person/ahmad-ibn-hanbal|Ahmed]], Nasr ibn Ali ve Halq'ı anlatmıştır; [[person/al-dhahabi|bu da el-Dahabi]]'nin [[work/mizan-al-itidal|Mizan al-I'tidal'da]] belirttiği gibidir. {cite:mizan-itidal-bijawi-v3 p. 228} İbn Jureyc, kız kardeşiyle evlendi ve onunla yaşadı. {cite:mizan-itidal-bijawi-v3 p. 228} [[place/balkh|Yüz doksan dördüncü yılda Balh'ta öldü. {cite:mizan-itidal-bijawi-v3 p. 229}]]
+Takif'in özgür kasabası Ömer bin Harun el-Balkhi, Ebu Hafs, [[person/jafar-al-sadiq|Ja'far ibn Muhammed]], [[person/ibn-jurayj|İbn Jurayj]]'dan, ondan [[person/qutayba-ibn-said|Qutaybah]], [[person/ahmad-ibn-hanbal|Ahmed]], Nasr ibn Ali ve Halq'ı anlatmıştır; [[person/al-dhahabi|bu da el-Dahabi]]'nin [[work/mizan-al-itidal|Mizan al-I'tidal'da]] belirttiği gibidir. {cite:mizan-itidal-bijawi-v3 p. 228} İbn Jureyc, kız kardeşiyle evlendi ve onunla yaşadı. {cite:mizan-itidal-bijawi-v3 p. 228} [[place/balkh|Yüz doksan dördüncü yılda Balh'ta öldü.]] {cite:mizan-itidal-bijawi-v3 p. 229}
 
 ## Eleştirmenlerin Açıklamaları
 :::perspectives

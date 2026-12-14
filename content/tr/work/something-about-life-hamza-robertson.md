@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"Hayat Hakkında Bir Şey", İngiliz şarkıcı Hamza Robertson'ın ilk albümüdür, [[listing/awakening-records|3 Temmuz 2007'de Awakening Records tarafından yayımlanmıştır, dokuz İngilizce ve Arapça şarkıdan oluşur ve süresi yaklaşık otuz dört dakikadır. {cite:wikipedia-something-about-life-en} {cite:wikidata-something-about-life}]]
+"Hayat Hakkında Bir Şey", İngiliz şarkıcı Hamza Robertson'ın ilk albümüdür, 3 Temmuz 2007'de Awakening Records tarafından yayımlanmıştır, dokuz İngilizce ve Arapça şarkıdan oluşur ve süresi yaklaşık otuz dört dakikadır. {cite:wikipedia-something-about-life-en} {cite:wikidata-something-about-life}
 
 ## Nedir
 Makalede Doğu ve Batı seslerini harmanlayan biri olarak tanımlanıyor; marşlar, İslami müzik ve rock müziklerinde sınıflandırılıyor. {cite:wikipedia-something-about-life-en} Şarkıları şunlardır: "Our Creation," "Your Beauty," "Show Me," "He Is One," "Morning Prayer," "My Hero," "Everyday," "The Mountain" ve "O Allah." {cite:wikipedia-something-about-life-en} Awakening, 2007'deki albümleri arasında ondan bahsediyor. {cite:wikipedia-awakening-music-en}

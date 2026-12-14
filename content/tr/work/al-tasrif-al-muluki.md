@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/al-tasrif-al-muluki.md}
 ---
 ## Özet
-El-Tasrif el-Mevlaki, [[person/ibn-jinni|İbn Cinci tarafından yazılan morfoloji ve morfoloji üzerine bir]] kitaptır. Dosyada yazarın ölüm tarihi 392 Hicri / 1002 M.S. tarihinde belirtilir; bu tarih, kitabın yazıldığı tarih değil, yazarın ölüm tarihidir. Ayrı bir kayıt yoktur ve seksen yıllık yorum, dosyaya göre El-Şamila dizininde 124334 numaralandırılmıştır. {cite:wikipedia-ar-ibn-jinni} {cite:mr-mas-shamela-nahw-sarf-books}
+El-Tasrif el-Mevlaki, İbn Cinci tarafından yazılan morfoloji ve morfoloji üzerine bir kitaptır. Dosyada yazarın ölüm tarihi 392 Hicri / 1002 M.S. tarihinde belirtilir; bu tarih, kitabın yazıldığı tarih değil, yazarın ölüm tarihidir. Ayrı bir kayıt yoktur ve seksen yıllık yorum, dosyaya göre El-Şamila dizininde 124334 numaralandırılmıştır. {cite:wikipedia-ar-ibn-jinni} {cite:mr-mas-shamela-nahw-sarf-books}
 
 ## Kitap ve Alanı
 Kraliyet morfolojisi, müzeye sunulan ve beş bilim dalında en sık bahsedilen altmış Arapça kitabı içeren bir araştırma özetinde yer alır; her disiplin için on iki kitap içerir. Bu kitabın konusu, morfoloji ve morfoloji bölümüdür. [[concept/ilm-al-sarf|Morfoloji]], kelimelerin yapısı ve morfolojisiyle ilgilenen bir bilimdir. Özete göre, kitabın başlığı "Kraliyet Morfolojisi"dir. {cite:wikipedia-ar-ibn-jinni}

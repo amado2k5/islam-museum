@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Peygamber, 6 Hicri yılında Zulü Kı'de'de [[place/medina|Medine]]'den sadece yolcunun silahını taşıyarak Umre ayini yaparak ayrıldı ve [[place/hudaybiyya|Haram'a {cite:mubarakpuri-raheeq pp.337-339} giden ana yoldan]] sonraki en uzak noktada Hudeybiye'ye ulaştı.
+Peygamber, 6 Hicri yılında Zulü Kı'de'de [[place/medina|Medine]]'den sadece yolcunun silahını taşıyarak Umre ayini yaparak ayrıldı ve [[place/hudaybiyya|Haram'a]] {cite:mubarakpuri-raheeq pp.337-339} giden ana yoldan sonraki en uzak noktada Hudeybiye'ye ulaştı.
 
 ## Yol
 6 Hâri yılının ilk Zulü Kı'dası Pazartesi günü, yaklaşık bin dört yüz arkadaşıyla eşi Ümmü Selame {cite:mubarakpuri-raheeq p.337} eşliğinde yola çıktı. Zulevyfa'dayken, savaşından {cite:mubarakpuri-raheeq p.337} insanları korumak için Umre kılmak üzere kurban hayvanını taktı ve İhramda bunu yaptı. Huza'ah'dan bir pınar gönderdi ve [[place/asfan|Asfan]] yakınlarında ona haber getirdi; Kureyş, Ahabileri ve yanındakileri Müslümanları evden kovmak için topladığı haberini {cite:mubarakpuri-raheeq pp.337-338}.

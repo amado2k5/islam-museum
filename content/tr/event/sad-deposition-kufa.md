@@ -11,7 +11,7 @@ Al-Baladhuri'ye göre, Cabir ibn Samura'dan: Kufe halkı, [[person/saad-ibn-abi-
 ## Şikayet
 Sa'd, Peygamber'in namazında onları yönlendirdiğini söyledi. Ömer adam gönderip hakkında sorguladı, cami halkı onu övdü ve Banu Abs Camii'ne ulaştılar. Ebu [[person/abu-saada|Sa'da, onun]] hak üzerine yemin ettiğini ve davada adaletli olmadığını söyledi. Sa'd ona karşı namaz kıldı ve El-Baladhuri, Abdülmelik bin Umir'in onu sonrasında kötü halde gördüğünü rivayet eder. {cite:futuh-buldan-maarif-1407}
 
-Amr bin Ma'di, Sa'd'ın sıkıntısına [[person/amr-ibn-madikarib|iyi bölünme ve adalet yoluyla tanık oldu ve Ömer onun savaş ve silahlarla ilgili sorularını yanıtladı. {cite:futuh-buldan-maarif-1407}]]
+Amr bin Ma'di, Sa'd'ın sıkıntısına iyi bölünme ve adalet yoluyla tanık oldu ve Ömer onun savaş ve silahlarla ilgili sorularını yanıtladı. {cite:futuh-buldan-maarif-1407}
 
 ## Valilerin ardı yolu
 Ömer Sa'd'i görevden aldı ve [[person/ammar-ibn-yasir|Ammar ibn Yasir]]'i atadı; Ammar onun siyasi olarak zayıf olduğunu iddia etti, bu yüzden bir yıl dokuz ay sonra görevden aldı. Sonra [[person/al-mughira-ibn-shuba|el-Muğira ibn Şube]] 'yi Ömer ölene kadar atadı. Osman'ı Sa'd olarak atadı, sonra onu görevden aldı ve [[person/al-walid-ibn-uqba|el-Velid bin Uqbah]]'ı, ardından Seyid ibn el-As'ı atadı. {cite:futuh-buldan-maarif-1407}

@@ -7,7 +7,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-"Mekke'ye Yolculuk", 2009 yılında yayımlanan ve Amerika Birleşik Devletleri, Suudi Arabistan ve Fas tarafından üretilen, None tarafından yönetilen bir belgesel filmdir [[person/bruce-neibaur|]]. En önemli oyuncuları [[person/q12219086|arasında Şemseddin Zenun]] ve [[person/ben-kingsley|Ben Kingsley]] bulunmaktadır. İbn Battuta'nın 1325'teki ilk Hac yolculuğunu anlatan IMAX belgesel-drama filmi; Haram içindeki modern hac ritüellerinin gerçekçi tasvirleriyle yer almaktadır. {cite:wikidata} {cite:imdb}
+"Mekke'ye Yolculuk", 2009 yılında yayımlanan ve Amerika Birleşik Devletleri, Suudi Arabistan ve Fas tarafından üretilen, None tarafından yönetilen bir belgesel filmdir. En önemli oyuncuları [[person/q12219086|arasında Şemseddin Zenun]] ve [[person/ben-kingsley|Ben Kingsley]] bulunmaktadır. İbn Battuta'nın 1325'teki ilk Hac yolculuğunu anlatan IMAX belgesel-drama filmi; Haram içindeki modern hac ritüellerinin gerçekçi tasvirleriyle yer almaktadır. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
 Eser [[person/ibn-battuta-muhammad|, İbn Battuta, Muhammed bin Abdullah]], [[practice/hajj|Hac]] ve [[place/mecca|Mekke'yi]] kapsar.

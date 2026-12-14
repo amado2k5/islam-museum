@@ -7,7 +7,7 @@ provenance: {generated_by: 'altafsir section splice (Word for Mac Translate Docu
 ---
 
 ## Özet
-Mekke suresi olan A'la suresinin [[passage/quran-87|4. ayeti. {cite:tanzil-quran}]]
+Mekke suresi olan A'la suresinin [[passage/quran-87|4. ayeti.]] {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Surede 19 ayetten 4. ayet. Metin Mushaf Tazil al-Mujmad'dan korunmuş olup burada yeniden yazılmamıştır.

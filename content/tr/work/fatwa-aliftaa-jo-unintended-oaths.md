@@ -8,7 +8,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi [[group/general-iftaa-department-jordan|, Tanrı'ya yemin eden ve yemin etmeyi düşünmeden yemin etmeyi düşünmeyenin suçlama yapılmadığını, aşırı yemin yasak olduğunu yanıtladığı yanlış reddetme]] yemini hakkında bir soru olarak yanıtladı. {cite:aliftaa-jo fatwa 4346}
+Ürdün Genel Fetva Dairesi, Tanrı'ya yemin eden ve yemin etmeyi düşünmeden yemin etmeyi düşünmeyenin suçlama yapılmadığını, aşırı yemin yasak olduğunu yanıtladığı yanlış reddetme yemini hakkında bir soru olarak yanıtladı. {cite:aliftaa-jo fatwa 4346}
 
 ## Soru
 

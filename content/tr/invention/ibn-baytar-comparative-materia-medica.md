@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 
 ## Özet
 
-Bir bitkinin birçok adı olabilir ya da tek bir isim farklı şeyler içerebilir. [[work/al-mufradat-ibn-baytar|El-Cemi' küçük Mufradat]]'ta İbn el-Beytar [[person/ibn-al-baytar|]], önceki yazarların, yaygın kullanılan isimlerin ve alfabetik referans konusundaki uzmanlığının tanımlarını, ayrıca tanım veya iletim hatalarını eleştirmiştir. Bu, eski geleneklerde karşılaştırma ve doğrulamaya yapılan bir katkıdır, botanik veya eczacılığın hiçbir yere icadı değildir {cite:tdv-mufradat-kaya structure and method}.
+Bir bitkinin birçok adı olabilir ya da tek bir isim farklı şeyler içerebilir. [[work/al-mufradat-ibn-baytar|El-Cemi' küçük Mufradat]]'ta İbn el-Beytar, önceki yazarların, yaygın kullanılan isimlerin ve alfabetik referans konusundaki uzmanlığının tanımlarını, ayrıca tanım veya iletim hatalarını eleştirmiştir. Bu, eski geleneklerde karşılaştırma ve doğrulamaya yapılan bir katkıdır, botanik veya eczacılığın hiçbir yere icadı değildir {cite:tdv-mufradat-kaya structure and method}.
 
 Burada, bilginin düzenlenmesi ve eleştirilmesi yöntemini kaydediyoruz; kitaptaki her materyali keşfetmeyip günümüzde tıbbi geçerliliğini kanıtlamıyoruz. Kitapta bitki, hayvan ve mineral materyaller yer almakta ve makalelerinde eşanlamlı isimlere atıflar yer almaktadır. Bu nedenle, yazarın ünü kendi keşfettiği binlerce bitkinin listesine dönüşmez, eski ifadeleri müzenin okuyucuya sunduğu tariflere dönüşmez {cite:iranica-ibn-baytar opening and entry counts}.
 

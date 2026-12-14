@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mathal-biyadi-la-biyadi-amr.md}
 ---
 ## Atasözü ve anlamı
-"Amr'in Elleri Değil, Elimle" atasözü, eski atasözü kitaplarında belgelenmiş Arapça atasözünden biridir ve müzeye on seçilmiş atasözünde sunulan bir araştırma özetinde sunulur. Özetinde anlamı şudur: düşmanın eline düşmekten çok kendi eliyle yenmeyi tercih etmek. Arapça Atasözleri sayfasında {cite:noonpost-16943} ele alınan başlıca Arapça atasözleri kitaplarında yer alan atasözünden biridir [[concept/kutub-al-amthal-al-arabiyya|]].
+"Amr'in Elleri Değil, Elimle" atasözü, eski atasözü kitaplarında belgelenmiş Arapça atasözünden biridir ve müzeye on seçilmiş atasözünde sunulan bir araştırma özetinde sunulur. Özetinde anlamı şudur: düşmanın eline düşmekten çok kendi eliyle yenmeyi tercih etmek. Arapça Atasözleri sayfasında {cite:noonpost-16943} ele alınan başlıca Arapça atasözleri kitaplarında yer alan atasözünden biridir.
 
 ## Kitaplar aracılığıyla anlatılan hikaye
 [[person/al-zabba-bint-amr|Tüccarlar]], Palmira [[place/tadmur|kraliçesine]], Amr ibn Adi'[[person/amr-ibn-adi|nin askerleri]] sarayı kuşattığında ve Qusayr ibn Sa'd onları çuvallara sakladığında anlattılar. Kaçışın durduğunu fark edince yüzüğünden zehir içti ve Amr'ın eline düşmedi. {cite:noonpost-16943}

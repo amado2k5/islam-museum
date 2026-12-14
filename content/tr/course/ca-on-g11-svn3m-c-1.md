@@ -29,4 +29,4 @@ Makale, işçiler için risk olan bir sağlık nedenini, tersanelere dava açmak
 - [[person/mubarak-ahmad-khan|Mubarak Ahmed Khan]]: Çevreye zararlı polietilen torbalara alternatif olarak bir torba jüt selüloz sunuldu.
 
 ## Bunu dene
-Bayan Ridwana Hassan'ın [[person/rizwana-hasan|kaydını, Çevresel Hukuk Çalışmaları Departmanı'nı okuyun. 2003 davası ve mahkeme kararı için belirtilen gerekçeleri, yalnızca kayıtta belirtildiği şekilde yazın]].
+Bayan Ridwana Hassan'ın kaydını, Çevresel Hukuk Çalışmaları Departmanı'nı okuyun. 2003 davası ve mahkeme kararı için belirtilen gerekçeleri, yalnızca kayıtta belirtildiği şekilde yazın.
