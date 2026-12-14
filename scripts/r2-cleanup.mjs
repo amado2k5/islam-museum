@@ -21,8 +21,36 @@ if (!DRY_RUN && CONFIRM !== `DELETE-${BUCKET}`) { console.error(`Refusing: confi
 const headers = { Authorization: `Bearer ${TOKEN}` };
 const encKey = (k) => k.split('/').map(encodeURIComponent).join('/');
 
+// List and DELETE share Cloudflare's API quota. A throttle pauses all workers.
+let nextStart = 0;
+let stopped = false;
+async function request(url, method = 'GET', extra = {}) {
+  for (let attempt = 0; ; attempt++) {
+    while (nextStart > Date.now()) await new Promise(resolve => setTimeout(resolve, nextStart - Date.now()));
+    if (stopped) {
+      if (attempt) throw new Error('retry interrupted after another failure');
+      return null;
+    }
+    nextStart = Date.now() + 350;
+    let r;
+    try {
+      r = await fetch(url, { method, headers: { ...headers, ...extra } });
+    } catch (error) {
+      if (attempt >= 5) throw error;
+    }
+    if (r && (attempt >= 5 || ![408, 429, 500, 502, 503, 504].includes(r.status))) return r;
+    const hint = r?.headers.get('retry-after');
+    const delay = hint && (/^\d+$/.test(hint) ? Number(hint) * 1000 : Date.parse(hint) - Date.now());
+    const base = r?.status === 429 ? 60000 : 1000;
+    const pause = Math.max(1000, delay || Math.min(300000, base * 2 ** attempt)) + Math.random() * 500;
+    nextStart = Math.max(nextStart, Date.now() + pause);
+    console.warn(`${method} ${r?.status ?? 'network error'}: waiting ${Math.ceil(pause / 1000)}s before retry ${attempt + 1}/5`);
+    await r?.body?.cancel();
+  }
+}
+
 async function getObject(key) {
-  const r = await fetch(`${API}/${encKey(key)}`, { headers });
+  const r = await request(`${API}/${encKey(key)}`);
   if (!r.ok) throw new Error(`GET ${key} -> HTTP ${r.status}`);
   return r;
 }
@@ -38,7 +66,9 @@ try { manifest = await mRes.json(); } catch { console.error('ABORT: manifest is 
 
 // Manifest shapes seen in publish.mjs-style sync: {files:{key:hash}}, {key:hash},
 // [{key|path|name}], {entries:[...]}. Extract every string that looks like a key.
+if (manifest?.partial) throw new Error('ABORT: publish still in progress');
 const referenced = new Set([MANIFEST_KEY]);
+for (const key of Object.keys(manifest?.files ?? {})) referenced.add(key.replace(/^\//, ''));
 (function collect(v) {
   if (Array.isArray(v)) return v.forEach(collect);
   if (v && typeof v === 'object') {
@@ -59,39 +89,64 @@ do {
   const url = new URL(API);
   url.searchParams.set('per_page', '1000');
   if (cursor) url.searchParams.set('cursor', cursor);
-  const r = await fetch(url, { headers });
+  const r = await request(url);
   if (!r.ok) { console.error(`ABORT: list failed HTTP ${r.status}`); process.exit(1); }
   const j = await r.json();
-  const objs = j.result ?? [];
+  if (j.success === false || !Array.isArray(j.result)) throw new Error('ABORT: invalid list response');
+  const objs = j.result;
   for (const o of objs) {
     total++;
     const key = o.key;
-    if (key.startsWith('_r2-sync/') || referenced.has(key)) { keptRef++; continue; }
+    // These separate publishers do not register their assets in the museum manifest.
+    if (/^(games|dive|university|_r2-sync)\//.test(key) || referenced.has(key)) { keptRef++; continue; }
     const uploaded = Date.parse(o.last_modified ?? o.uploaded ?? o.lastModified ?? '');
     if (!Number.isFinite(uploaded) || uploaded > cutoff) { keptYoung++; continue; }
-    candidates.push(key); candBytes += Number(o.size ?? 0);
+    if (!key || key.split('/').some(part => part === '.' || part === '..')) throw new Error('ABORT: unsafe object path');
+    const size = Number(o.size ?? 0);
+    candidates.push({ key, size }); candBytes += size;
   }
+  const previous = cursor;
   cursor = j.result_info?.cursor ?? j.cursor;
   if (!j.result_info?.is_truncated && !j.is_truncated) cursor = undefined;
+  else if (!cursor || cursor === previous) throw new Error('ABORT: invalid list cursor');
 } while (cursor);
 
 const gb = (candBytes / 1e9).toFixed(2);
-console.log(`Scanned ${total} objects. Protected(referenced/_r2-sync)=${keptRef} kept(young/unknown-age)=${keptYoung} candidates=${candidates.length} (${gb} GB)`);
+console.log(`Scanned ${total} objects. Protected(manifest/reserved)=${keptRef} kept(young/unknown-age)=${keptYoung} candidates=${candidates.length} (${gb} GB)`);
 console.log('Sample candidates:', candidates.slice(0, 20));
 
-let deleted = 0, failed = 0;
-if (!DRY_RUN) {
-  // Batch deletes with bounded concurrency; DELETE is a free R2 operation.
-  const CONC = 20;
-  for (let i = 0; i < candidates.length; i += CONC) {
-    await Promise.all(candidates.slice(i, i + CONC).map(async (key) => {
-      const r = await fetch(`${API}/${encKey(key)}`, { method: 'DELETE', headers });
-      if (r.ok) deleted++; else { failed++; console.error(`DELETE ${key} -> HTTP ${r.status}`); }
-    }));
-    if (i % 10000 === 0) console.log(`...${deleted} deleted, ${failed} failed`);
+let deleted = 0, failed = 0, deletedBytes = 0, index = 0;
+if (!DRY_RUN && candidates.length) {
+  // A scan can take many minutes. Check for an intervening publish before deleting.
+  const etag = mRes.headers.get('etag');
+  const check = await request(`${API}/${encKey(MANIFEST_KEY)}`, 'GET', etag ? { 'If-None-Match': etag } : {});
+  if (!etag || check.status !== 304) {
+    if (!check.ok || (etag ? check.headers.get('etag') !== etag : (!lastMod || check.headers.get('last-modified') !== lastMod))) {
+      throw new Error('ABORT: manifest changed or unreadable during scan');
+    }
+    await check.body?.cancel();
   }
+  async function worker() {
+    while (!stopped && index < candidates.length) {
+      const { key, size } = candidates[index++];
+      try {
+        const r = await request(`${API}/${encKey(key)}`, 'DELETE');
+        if (!r) return;
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        deleted++;
+        deletedBytes += size;
+        console.log('Deleted', JSON.stringify({ key, size }));
+      } catch (error) {
+        stopped = true;
+        failed++;
+        console.error('DELETE failed', JSON.stringify(key), error.message);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 3 }, worker));
 }
-const summary = `## R2 cleanup — ${BUCKET}\n\n- Mode: ${DRY_RUN ? 'DRY RUN (nothing deleted)' : 'DELETE'}\n- Retention: ${RETENTION_DAYS} days\n- Scanned: ${total} objects (all prefixes)\n- Protected by manifest: ${keptRef}\n- Kept (younger than retention): ${keptYoung}\n- ${DRY_RUN ? 'Would delete' : 'Deleted'}: ${DRY_RUN ? candidates.length : deleted} objects (${gb} GB)${failed ? `\n- Failed: ${failed}` : ''}\n`;
+const confirmedGB = (deletedBytes / 1e9).toFixed(2);
+const summary = `## R2 cleanup — ${BUCKET}\n\n- Mode: ${DRY_RUN ? 'DRY RUN (nothing deleted)' : 'DELETE'}\n- Retention: ${RETENTION_DAYS} days\n- Scanned: ${total} objects (all prefixes)\n- Protected by manifest or reserved prefix: ${keptRef}\n- Kept (young or unknown age): ${keptYoung}\n- ${DRY_RUN ? 'Would delete' : 'Deleted'}: ${DRY_RUN ? candidates.length : deleted} objects (${DRY_RUN ? gb : confirmedGB} GB, ${DRY_RUN ? candBytes : deletedBytes} bytes)${failed ? `\n- Failed: ${failed}\n- Unattempted: ${candidates.length - deleted - failed}` : ''}\n`;
 console.log(summary);
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary);
 if (failed) process.exit(1);
