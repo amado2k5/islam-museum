@@ -4,7 +4,7 @@ Written 3 December 2026.
 
 **Status.** The graph query service is **live in production since 4 December 2026** at `https://api.islam.museum/v1/graph`
 (the founder released the Worker that day). It is not released to UAT, where its address will be
-`https://uat-api.islam.museum/v1/graph` (never indexed by search engines); `http://127.0.0.1:8799/v1/graph` is where
+`https://uat-api.islam.museum/v1/graph` (a test copy); `http://127.0.0.1:8799/v1/graph` is where
 `wrangler dev` serves it locally. The database holds the graph as loaded on 3 December 2026 until the founder runs the sync
 again; `/v1/graph/health` names the commit. Every example below uses the production address. This guide was written the
 day before the release, against a local copy: one example call for each endpoint, and `tools/list` and one `tools/call`
@@ -145,7 +145,7 @@ itself fails, the request is allowed. The museum stores no address.
 All responses: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD, POST, OPTIONS`,
 `Access-Control-Allow-Headers: content-type, accept, mcp-protocol-version, mcp-method, mcp-name`,
 `Access-Control-Max-Age: 86400`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`, and
-`Link: <https://creativecommons.org/publicdomain/zero/1.0/>; rel="license"`. UAT adds `X-Robots-Tag: noindex`. An `OPTIONS`
+`Link: <https://creativecommons.org/publicdomain/zero/1.0/>; rel="license"`. A UAT Worker deployed before 13 December 2026 also adds `X-Robots-Tag: noindex`. An `OPTIONS`
 request to any path under `/v1/graph` is answered 204 with these headers. No credentials, cookies or keys are involved.
 
 ## 3. Endpoints

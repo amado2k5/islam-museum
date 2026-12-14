@@ -2,6 +2,11 @@
 
 ## 1. Runtime cost: effectively $0/month
 
+> **Note.** The R2 rows below assume that publishing stays inside the free tier. It did not: R2 Class A writes
+> reached 6.84 million in the period from 18 November 2026, $27.00 of a $28.62 bill (founder rule of 28 November
+> 2026 in `AGENTS.md`). Serving a visitor is still cheap; publishing is not free. The graph query service
+> (ADR 0003) is also not listed here.
+
 | Component | Provider / plan | Limit that matters | Cost |
 |---|---|---|---|
 | Static hosting | **Cloudflare Pages, paid plan** | file count (the reason it was chosen over GitHub Pages on 18 Oct 2026 — a 60k+ file site) | the only recurring paid item (per-site plan) |
