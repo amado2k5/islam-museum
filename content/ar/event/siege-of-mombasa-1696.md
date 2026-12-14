@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-168, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار مومباسا سنة 1696م بين قوات مصطفى الثاني وحامية مومباسا. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار مومباسا سنة 1696م بين قوات مصطفى الثاني وحامية مومباسا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

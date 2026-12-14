@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-187, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة جبل سيدي عيش سنة 1954م بين جيش التحرير الجزائري والجيش الفرنسي. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة جبل سيدي عيش سنة 1954م بين جيش التحرير الجزائري والجيش الفرنسي. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

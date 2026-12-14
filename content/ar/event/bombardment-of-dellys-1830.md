@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-163, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-قصف دلس سنة 1830م بين استعراش آل بوربون وإيالة الجزائر. {cite:source/tarikh-islam-hasan-ibrahim}
+قصف دلس سنة 1830م بين استعراش آل بوربون وإيالة الجزائر. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-198, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ميديلي سنة 1771م بين قوات مصطفى الثالث وحامية ميديلي. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار ميديلي سنة 1771م بين قوات مصطفى الثالث وحامية ميديلي. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

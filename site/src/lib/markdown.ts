@@ -238,7 +238,7 @@ export function renderProse(md: string, lang: Lang, hon?: HonState): Rendered {
           if (!n) return custom ?? id;
           return `<a href="${href(lang, n.id)}"${n.stub ? ' class="stub-link"' : ""}>${custom ?? esc(labelOf(n, lang))}</a>`;
         })
-        .replace(/\{cite:([a-z0-9-]+)(?:\s+([^}]*))?\}/g, (_x, source: string, locator?: string) => {
+        .replace(/\{cite:(?:source\/)?([a-z0-9-]+)(?:\s+([^}]*))?\}/g, (_x, source: string, locator?: string) => {
           let c = cites.find((k) => k.source === `source/${source}` && k.locator === locator);
           if (!c) { c = { n: cites.length + 1, source: `source/${source}`, locator }; cites.push(c); }
           return `<sup class="cite"><a href="#note-${c.n}" id="cite-${c.n}-${cites.length}">${c.n}</a></sup>`;

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-210, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة قيصرية سنة 654م بين الإمبراطورية البيزنطية والخلافة الراشدة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة قيصرية سنة 654م بين الإمبراطورية البيزنطية والخلافة الراشدة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

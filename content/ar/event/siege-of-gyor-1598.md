@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-192, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار جيور سنة 1598م بين قوات محمد الثالث وحامية جيور. {cite:source/dawlat-uthmaniyya-salabi}
+حصار جيور سنة 1598م بين قوات محمد الثالث وحامية جيور. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

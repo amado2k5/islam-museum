@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-198, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بيريزان سنة 1788م بين قوات عبد الحميد الأول وحامية بيريزان. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بيريزان سنة 1788م بين قوات عبد الحميد الأول وحامية بيريزان. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

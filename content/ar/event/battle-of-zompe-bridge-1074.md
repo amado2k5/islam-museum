@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-215, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة جسر زومبي سنة 1074م بين الإمبراطورية البيزنطية ونورمان. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة جسر زومبي سنة 1074م بين الإمبراطورية البيزنطية ونورمان. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

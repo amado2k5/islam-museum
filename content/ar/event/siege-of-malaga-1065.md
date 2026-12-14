@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-164, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار مالقة سنة 1065م بين طائفة غرناطة وطائفة إشبيلية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار مالقة سنة 1065م بين طائفة غرناطة وطائفة إشبيلية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

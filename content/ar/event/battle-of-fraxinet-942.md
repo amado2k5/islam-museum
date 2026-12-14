@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-221, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة فركسينيه سنة 942م بين فرخشنيط وإمارة المجر. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة فركسينيه سنة 942م بين فرخشنيط وإمارة المجر. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

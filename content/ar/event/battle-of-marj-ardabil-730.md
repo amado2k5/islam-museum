@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-211, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة مرج أردبيل سنة 730م بين الجيش الأموي بقيادة الجراح والخزر. {cite:source/tarikh-al-tabari}
+معركة مرج أردبيل سنة 730م بين الجيش الأموي بقيادة الجراح والخزر. {cite:tarikh-al-tabari}
 
 ## ملاحظة
 

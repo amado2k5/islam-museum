@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-165, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار الجزائر سنة 1510م بين الملكية الكاثوليكية والثعالبة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار الجزائر سنة 1510م بين الملكية الكاثوليكية والثعالبة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-218, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة تل الجزر سنة 1177م بين الجيش الأيوبي بقيادة صلاح الدين والجيش الصليبي بقيادة بلدوين الرابع. {cite:source/tarikh-ibn-khaldun-ibar}
+معركة تل الجزر سنة 1177م بين الجيش الأيوبي بقيادة صلاح الدين والجيش الصليبي بقيادة بلدوين الرابع. {cite:tarikh-ibn-khaldun-ibar}
 
 ## ملاحظة
 

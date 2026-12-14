@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-167, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار حصن جوليان سنة 1801م بين قوات سليم الثالث وحامية حصن جوليان. {cite:source/dawlat-uthmaniyya-salabi}
+حصار حصن جوليان سنة 1801م بين قوات سليم الثالث وحامية حصن جوليان. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

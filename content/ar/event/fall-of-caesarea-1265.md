@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-183, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-سقوط قيسارية سنة 1265م بين الجيش المملوك بقيادة بيبرس وحامية قيسارية الصليبية. {cite:source/tarikh-islam-hasan-ibrahim}
+سقوط قيسارية سنة 1265م بين الجيش المملوك بقيادة بيبرس وحامية قيسارية الصليبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

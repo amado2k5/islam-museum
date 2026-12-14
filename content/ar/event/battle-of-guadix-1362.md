@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-168, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة وادي آش سنة 1362م بين مملكة غرناطة وتاج قشتالة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة وادي آش سنة 1362م بين مملكة غرناطة وتاج قشتالة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

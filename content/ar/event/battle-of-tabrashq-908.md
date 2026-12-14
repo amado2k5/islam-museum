@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-157, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة تبرشق سنة 908م بين الدولة الأغلبية وكتامة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة تبرشق سنة 908م بين الدولة الأغلبية وكتامة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

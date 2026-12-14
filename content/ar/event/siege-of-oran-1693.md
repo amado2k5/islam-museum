@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-196, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار وهران سنة 1693م بين قوات السلطان أحمد الثاني وحامية وهران. {cite:source/dawlat-uthmaniyya-salabi}
+حصار وهران سنة 1693م بين قوات السلطان أحمد الثاني وحامية وهران. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

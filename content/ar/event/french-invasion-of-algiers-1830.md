@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-182, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-غزو الجزائر سنة 1830م بين الحملة الفرنسية ودايلك الجزائر. {cite:source/tarikh-islam-hasan-ibrahim}
+غزو الجزائر سنة 1830م بين الحملة الفرنسية ودايلك الجزائر. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

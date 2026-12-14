@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-184, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ بجاية سنة 1555م بين قوات سليمان القانوني وحامية بجاية. {cite:source/dawlat-uthmaniyya-salabi}
+أخذ بجاية سنة 1555م بين قوات سليمان القانوني وحامية بجاية. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

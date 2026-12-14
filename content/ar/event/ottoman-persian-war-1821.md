@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-179, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحرب العثمانية القاجارية سنة 1821م بين الدولة العثمانية والدولة القاجارية. {cite:source/dawlat-uthmaniyya-salabi}
+الحرب العثمانية القاجارية سنة 1821م بين الدولة العثمانية والدولة القاجارية. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

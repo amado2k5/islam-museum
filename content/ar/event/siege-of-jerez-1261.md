@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-199, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار شريش سنة 1260م بين قوات المرتضى عمر الموحدي وحامية شريش. {cite:source/tarikh-islam-hasan-ibrahim}
+يمتدّ تاريخ حصار شريش في سجلّ المتحف من سنة 1260م إلى سنة 1261م. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

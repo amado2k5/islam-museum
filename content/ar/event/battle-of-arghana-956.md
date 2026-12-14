@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-188, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة أرغانة سنة 956م بين الإمبراطورية البيزنطية وإمارة حمدانية في حلب. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة أرغانة سنة 956م بين الإمبراطورية البيزنطية وإمارة حمدانية في حلب. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

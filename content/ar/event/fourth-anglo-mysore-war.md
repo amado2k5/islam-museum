@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-169, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحرب الأنغلو-ميسورية الرابعة سنة 1799م بين شركة الهند الشرقية البريطانية ومملكة مايسور بقيادة تيبو سلطان. {cite:source/tarikh-islam-hasan-ibrahim}
+الحرب الأنغلو-ميسورية الرابعة سنة 1799م بين شركة الهند الشرقية البريطانية ومملكة مايسور بقيادة تيبو سلطان. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

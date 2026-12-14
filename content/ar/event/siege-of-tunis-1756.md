@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-194, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار تونس سنة 1756م بين قوات عثمان الثالث وحامية تونس. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار تونس سنة 1756م بين قوات عثمان الثالث وحامية تونس. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

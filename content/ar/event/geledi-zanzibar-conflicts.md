@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-169, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الصراعات الغلدي-الزنجبارية سنة 1650م بين سلطنة غلدي وسلطنة زنجبار. {cite:source/tarikh-islam-hasan-ibrahim}
+الصراعات الغلدي-الزنجبارية سنة 1650م بين سلطنة غلدي وسلطنة زنجبار. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

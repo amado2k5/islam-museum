@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-222, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة إستركويل سنة 975م بين خلافة قرطبة ومملكة بيغيرا. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة إستركويل سنة 975م بين خلافة قرطبة ومملكة بيغيرا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

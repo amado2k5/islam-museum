@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-163, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معارك أوروزغان سنة 1893م بين الهزارة وإمارة أفغانستان. {cite:source/tarikh-islam-hasan-ibrahim}
+معارك أوروزغان سنة 1893م بين الهزارة وإمارة أفغانستان. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-201, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الصراعات البرتغالية مع سلطنة ديماك سنة 1512م بين مملكة البرتغال وسلطنة ديماك. {cite:source/tarikh-islam-hasan-ibrahim}
+يمتدّ سجلّ الصراعات بين سلطنة ديماك والبرتغاليين من سنة 1512م إلى سنة 1550م. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

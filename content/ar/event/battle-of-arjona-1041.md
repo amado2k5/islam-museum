@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-214, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة أرخونة سنة 1041م بين طائفة غرناطة وزيريون. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة أرخونة سنة 1041م بين طائفة غرناطة وزيريون. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

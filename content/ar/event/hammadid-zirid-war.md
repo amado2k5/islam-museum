@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-182, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحرب الحمادية الزيرية سنة 1014م بين الدولة الحمادية والدولة الزيرية. {cite:source/tarikh-islam-hasan-ibrahim}
+الحرب الحمادية الزيرية سنة 1014م بين الدولة الحمادية والدولة الزيرية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

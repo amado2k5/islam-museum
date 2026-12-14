@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-174, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-فتح قرطاج سنة 698م بين قوات عبد الملك بن مروان وحامية قرطاج. {cite:source/futuh-buldan-maarif-1407}
+فتح قرطاج سنة 698م بين قوات عبد الملك بن مروان وحامية قرطاج. {cite:futuh-buldan-maarif-1407}
 
 ## ملاحظة
 

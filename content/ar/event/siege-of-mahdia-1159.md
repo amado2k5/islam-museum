@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-215, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار المهدية سنة 1159م بين قوات الفائز بنصر الله عيسى بن الظافر وحامية المهدية. {cite:source/tarikh-islam-hasan-ibrahim}
+حاصر الموحدون المهدية سنة 1159م واستعادوا المدينة من النورمان سنة 1160م. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

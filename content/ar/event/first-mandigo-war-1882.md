@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-170, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب الماندينغو الأولى سنة 1882م بين الجمهورية الفرنسية الثالثة وسلطنة واسولو. {cite:source/tarikh-islam-hasan-ibrahim}
+حرب الماندينغو الأولى سنة 1882م بين الجمهورية الفرنسية الثالثة وسلطنة واسولو. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

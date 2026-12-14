@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-193, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-فتح بنزرت سنة 1557م بين قوات سليمان القانوني وحامية بنزرت. {cite:source/tarikh-islam-hasan-ibrahim}
+فتح بنزرت سنة 1557م بين قوات سليمان القانوني وحامية بنزرت. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

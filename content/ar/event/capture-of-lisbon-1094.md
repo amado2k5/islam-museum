@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-214, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ لشبونة سنة 1094م بين الدولة المرابطية ومملكة قشتالة. {cite:source/tarikh-islam-hasan-ibrahim}
+أخذ لشبونة سنة 1094م بين الدولة المرابطية ومملكة قشتالة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

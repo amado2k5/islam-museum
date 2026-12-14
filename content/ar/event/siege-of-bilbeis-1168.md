@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-219, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بلبيس سنة 1168م بين قوات العاضد لدين الله آخر خلفاء بني عبيد وحامية بلبيس. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بلبيس سنة 1168م بين قوات العاضد لدين الله آخر خلفاء بني عبيد وحامية بلبيس. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

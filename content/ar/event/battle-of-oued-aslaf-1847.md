@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-175, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة وادي الأسلف سنة 1847م بين إمارة عبد القادر والسلطنة الشريفة. {cite:source/dawlat-uthmaniyya-salabi}
+معركة وادي الأسلف سنة 1847م بين إمارة عبد القادر والسلطنة الشريفة. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

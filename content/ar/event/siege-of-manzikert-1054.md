@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-213, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ملاذكرد سنة 1054م بين الإمبراطورية البيزنطية والدولة السلجوقية. {cite:source/kamil-ibn-al-athir}
+حصار ملاذكرد سنة 1054م بين الإمبراطورية البيزنطية والدولة السلجوقية. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

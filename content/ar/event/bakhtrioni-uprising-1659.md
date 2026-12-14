@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-156, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-انتفاضة باختروني سنة 1659م بين الثوار وسلطات محمد الرابع. {cite:source/tarikh-islam-hasan-ibrahim}
+انتفاضة باختروني سنة 1659م بين الثوار وسلطات محمد الرابع. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

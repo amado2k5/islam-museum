@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-179, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة ينبع سنة 1916م بين جيش الثورة العربية وحامية ينبع العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة ينبع سنة 1916م بين جيش الثورة العربية وحامية ينبع العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

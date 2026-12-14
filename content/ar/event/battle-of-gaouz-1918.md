@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-178, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة كاوز سنة 1918م بين آيت عطا والجمهورية الفرنسية الثالثة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة كاوز سنة 1918م بين آيت عطا والجمهورية الفرنسية الثالثة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

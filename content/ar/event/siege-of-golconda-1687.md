@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-165, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار غولكوندا سنة 1687م بين الجيش المغولي بقيادة أورنكزيب والدولة القطبشاهية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار غولكوندا سنة 1687م بين الجيش المغولي بقيادة أورنكزيب والدولة القطبشاهية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

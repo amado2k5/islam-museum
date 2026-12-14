@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-221, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-وقعة الحدث سنة 954م بين الإمبراطورية البيزنطية والدولة الحمدانية. {cite:source/tarikh-islam-hasan-ibrahim}
+وقعة الحدث سنة 954م بين الإمبراطورية البيزنطية والدولة الحمدانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

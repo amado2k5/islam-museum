@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-163, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-المعركة البوسنية في كوسوفو سنة 1831م بين البوسنيين والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+المعركة البوسنية في كوسوفو سنة 1831م بين البوسنيين والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

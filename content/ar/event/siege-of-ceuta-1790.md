@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-198, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار سبتة سنة 1790م بين قوات سليم الثالث وحامية سبتة. {cite:source/tarikh-islam-hasan-ibrahim}
+حاصر مولاي يزيد مدينة سبتة في عامي 1790 و1791م. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-181, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحصار الكبير لطنجة سنة 1680م بين قوات محمد الرابع وحامية الكبير لطنجة. {cite:source/tarikh-islam-hasan-ibrahim}
+الحصار الكبير لطنجة سنة 1680م بين قوات محمد الرابع وحامية الكبير لطنجة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

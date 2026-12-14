@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-162, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معارك ديار بكر سنة 1514م بين الجيش العثماني والجيش الصفوي. {cite:source/dawlat-uthmaniyya-salabi}
+معارك ديار بكر سنة 1514م بين الجيش العثماني والجيش الصفوي. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

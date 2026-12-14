@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-197, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار قلعة القديسة إليصابات سنة 1769م بين قوات مصطفى الثالث وحامية قلعة القديسة إليصابات. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار قلعة القديسة إليصابات سنة 1769م بين قوات مصطفى الثالث وحامية قلعة القديسة إليصابات. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

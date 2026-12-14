@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-199, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار سبتة الأول سنة 1419م بين حامية سبتة البرتغالية والجيش المريني. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار سبتة الأول سنة 1419م بين حامية سبتة البرتغالية والجيش المريني. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

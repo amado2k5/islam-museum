@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-169, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب هراة الثانية سنة 1856م بين إمارة هراة والدولة القاجارية. {cite:source/tarikh-islam-hasan-ibrahim}
+حرب هراة الثانية سنة 1856م بين إمارة هراة والدولة القاجارية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

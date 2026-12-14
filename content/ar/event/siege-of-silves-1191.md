@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-170, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار شلب سنة 1191م بين قوات يعقوب المنصور الموحدي وحامية شلب. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار شلب سنة 1191م بين قوات يعقوب المنصور الموحدي وحامية شلب. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

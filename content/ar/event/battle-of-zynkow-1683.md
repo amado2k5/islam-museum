@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-162, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة زينكو سنة 1683م بين خانية القرم والكومنولث البولندي الليتواني. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة زينكو سنة 1683م بين خانية القرم والكومنولث البولندي الليتواني. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

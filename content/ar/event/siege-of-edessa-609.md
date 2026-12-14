@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-186, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار الرها سنة 609م بين الإمبراطورية البيزنطية والإمبراطورية الساسانية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار الرها سنة 609م بين الإمبراطورية البيزنطية والإمبراطورية الساسانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-178, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار العمادية سنة 1831م بين قوات محمود الثاني وحامية العمادية. {cite:source/dawlat-uthmaniyya-salabi}
+حصار العمادية سنة 1831م بين قوات محمود الثاني وحامية العمادية. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

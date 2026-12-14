@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-182, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار سلا سنة 1660م بين قوات محمد الرابع وحامية سلا. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار سلا سنة 1660م بين قوات محمد الرابع وحامية سلا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-190, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة الحفائر سنة 1911م بين إمارة عسير والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة الحفائر سنة 1911م بين إمارة عسير والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

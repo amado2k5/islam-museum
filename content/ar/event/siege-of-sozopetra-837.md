@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-202, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار سوزوپترا سنة 837م بين قوات المعتصم بالله وحامية سوزوپترا. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار سوزوپترا سنة 837م بين قوات المعتصم بالله وحامية سوزوپترا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

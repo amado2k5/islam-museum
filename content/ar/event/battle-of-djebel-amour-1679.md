@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-185, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة جبل عمور سنة 1679م بين إيالة الجزائر والسلطنة الشريفة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة جبل عمور سنة 1679م بين إيالة الجزائر والسلطنة الشريفة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

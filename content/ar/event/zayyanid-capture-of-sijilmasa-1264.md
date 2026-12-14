@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-180, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-فتح الزيانيين لسجلماسة سنة 1264م بين مملكة تلمسان والدولة المرينية. {cite:source/tarikh-islam-hasan-ibrahim}
+فتح الزيانيين لسجلماسة سنة 1264م بين مملكة تلمسان والدولة المرينية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

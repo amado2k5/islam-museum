@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-167, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب ملقا وماجاباهيت سنة 1505م بين سلطنة ملقا وماجاباهيت. {cite:source/tarikh-islam-hasan-ibrahim}
+حرب ملقا وماجاباهيت سنة 1505م بين سلطنة ملقا وماجاباهيت. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-172, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار آلموت سنة 1092م بين الدولة الإسماعيلية النزارية والدولة السلجوقية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار آلموت سنة 1092م بين الدولة الإسماعيلية النزارية والدولة السلجوقية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

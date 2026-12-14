@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-197, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ تونس سنة 1569م بين الجيش العثماني بقيادة سنان باشا والحامية الإسبانية في تونس. {cite:source/dawlat-uthmaniyya-salabi}
+أخذ تونس سنة 1569م بين الجيش العثماني بقيادة سنان باشا والحامية الإسبانية في تونس. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

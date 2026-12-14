@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-196, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار مليلية سنة 1697م بين قوات مصطفى الثاني وحامية مليلية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار مليلية سنة 1697م بين قوات مصطفى الثاني وحامية مليلية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

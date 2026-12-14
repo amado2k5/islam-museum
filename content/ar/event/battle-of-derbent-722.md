@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-211, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة باب الأبواب سنة 722م بين الجيش الأموي بقيادة الجراح والخزر. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة باب الأبواب سنة 722م بين الجيش الأموي بقيادة الجراح والخزر. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

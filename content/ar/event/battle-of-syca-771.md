@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-157, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة سيكا سنة 771م بين الدولة العباسية والإمبراطورية البيزنطية. {cite:source/tarikh-al-tabari}
+معركة سيكا سنة 771م بين الدولة العباسية والإمبراطورية البيزنطية. {cite:tarikh-al-tabari}
 
 ## ملاحظة
 

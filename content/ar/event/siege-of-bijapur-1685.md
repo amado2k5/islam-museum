@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-174, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بيجابور سنة 1685م بين الجيش المغولي بقيادة أورنكزيب والدولة العادلشاهية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بيجابور سنة 1685م بين الجيش المغولي بقيادة أورنكزيب والدولة العادلشاهية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

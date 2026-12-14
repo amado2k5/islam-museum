@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-222, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة كرج أبي دلف سنة 1073م بين سلاجقة كرمان والدولة السلجوقية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة كرج أبي دلف سنة 1073م بين سلاجقة كرمان والدولة السلجوقية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

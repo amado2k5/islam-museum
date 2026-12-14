@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-159, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة الرها سنة 1480م بين الدولة الآق قويونلو بقيادة أوزون حسن والمماليك. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة الرها سنة 1480م بين الدولة الآق قويونلو بقيادة أوزون حسن والمماليك. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

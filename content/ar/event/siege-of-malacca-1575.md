@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-196, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ملقا سنة 1575م بين قوات مراد الثالث وحامية ملقا. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار ملقا سنة 1575م بين قوات مراد الثالث وحامية ملقا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

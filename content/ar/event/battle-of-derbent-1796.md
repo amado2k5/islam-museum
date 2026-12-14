@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-177, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة دربند سنة 1796م بين الدولة القاجارية والإمبراطورية الروسية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة دربند سنة 1796م بين الدولة القاجارية والإمبراطورية الروسية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

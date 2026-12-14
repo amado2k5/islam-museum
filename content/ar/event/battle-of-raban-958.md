@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-184, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة الربان سنة 958م بين الإمبراطورية البيزنطية وإمارة حمدانية في حلب. {cite:source/kamil-ibn-al-athir}
+معركة الربان سنة 958م بين الإمبراطورية البيزنطية وإمارة حمدانية في حلب. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

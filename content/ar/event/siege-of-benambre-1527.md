@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-188, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بنمبره سنة 1527م بين قوات سليمان القانوني وحامية بنمبره. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بنمبره سنة 1527م بين قوات سليمان القانوني وحامية بنمبره. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

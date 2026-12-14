@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-174, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة مومباسا سنة 1589م بين مملكة البرتغال والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة مومباسا سنة 1589م بين مملكة البرتغال والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-190, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بلغراد سنة 1787م بين قوات عبد الحميد الأول وحامية بلغراد. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بلغراد سنة 1787م بين قوات عبد الحميد الأول وحامية بلغراد. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

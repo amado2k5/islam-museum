@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-181, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار قفصة سنة 741م بين قوات هشام بن عبد الملك وحامية قفصة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار قفصة سنة 741م بين قوات هشام بن عبد الملك وحامية قفصة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

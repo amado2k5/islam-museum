@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-206, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار طرابلس سنة 812م بين قوات محمد الأمين وحامية طرابلس. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار طرابلس سنة 812م بين قوات محمد الأمين وحامية طرابلس. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

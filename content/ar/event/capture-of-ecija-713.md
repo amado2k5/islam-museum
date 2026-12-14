@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-207, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-فتح أستجة سنة 713م بين قوات الوليد بن عبد الملك وحامية أستجة. {cite:source/tarikh-islam-hasan-ibrahim}
+فتح أستجة سنة 713م بين قوات الوليد بن عبد الملك وحامية أستجة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

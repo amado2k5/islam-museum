@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-194, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار سالونا سنة 1821م بين قوات محمود الثاني وحامية سالونا. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار سالونا سنة 1821م بين قوات محمود الثاني وحامية سالونا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

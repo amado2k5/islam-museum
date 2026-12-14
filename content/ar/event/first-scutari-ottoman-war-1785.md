@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-192, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب الإسكودار العثمانية الأولى سنة 1785م بين الدولة العثمانية وباشاليك إسكودرية بقيادة كرة محمود. {cite:source/tarikh-islam-hasan-ibrahim}
+حرب الإسكودار العثمانية الأولى سنة 1785م بين الدولة العثمانية وباشاليك إسكودرية بقيادة كرة محمود. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

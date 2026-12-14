@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-210, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة يوم العطش سنة 724م بين الدولة الأموية وتورجش. {cite:source/tarikh-al-tabari}
+معركة يوم العطش سنة 724م بين الدولة الأموية وتورجش. {cite:tarikh-al-tabari}
 
 ## ملاحظة
 

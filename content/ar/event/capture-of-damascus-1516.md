@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-210, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ دمشق سنة 1516م بين قوات سليم الأول وحامية دمشق. {cite:source/dawlat-uthmaniyya-salabi}
+أخذ دمشق سنة 1516م بين قوات سليم الأول وحامية دمشق. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-201, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار البحرين سنة 1559م بين قوات سليمان القانوني وحامية البحرين. {cite:source/dawlat-uthmaniyya-salabi}
+شهدت البحرين سنة 1559م صراعًا بين العثمانيين والبرتغاليين. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

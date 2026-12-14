@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-162, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة زفورنيك سنة 1464م بين مملكة المجر والدولة العثمانية. {cite:source/dawlat-uthmaniyya-salabi}
+معركة زفورنيك سنة 1464م بين مملكة المجر والدولة العثمانية. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

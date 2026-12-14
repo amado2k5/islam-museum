@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-177, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة زرابلق سنة 1868م بين إمارة بخارى والإمبراطورية الروسية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة زرابلق سنة 1868م بين إمارة بخارى والإمبراطورية الروسية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

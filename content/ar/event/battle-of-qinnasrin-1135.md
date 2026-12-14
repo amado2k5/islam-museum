@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-215, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة قنسرين سنة 1135م بين جيش زنكي وحامية قنسرين. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة قنسرين سنة 1135م بين جيش زنكي وحامية قنسرين. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

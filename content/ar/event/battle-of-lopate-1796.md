@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-182, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة لوباتي سنة 1796م بين باشاليك سكوتاري وإمارة-أسقفية مونتينيغرو. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة لوباتي سنة 1796م بين باشاليك سكوتاري وإمارة-أسقفية مونتينيغرو. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-187, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة سنجار سنة 1516م بين الدولة الصفوية والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة سنجار سنة 1516م بين الدولة الصفوية والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

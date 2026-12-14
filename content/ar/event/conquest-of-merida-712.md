@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-176, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-فتح ميردة سنة 712م بين قوات الوليد بن عبد الملك وحامية ميردة. {cite:source/tarikh-ibn-khaldun-ibar}
+فتح ميردة سنة 712م بين قوات الوليد بن عبد الملك وحامية ميردة. {cite:tarikh-ibn-khaldun-ibar}
 
 ## ملاحظة
 

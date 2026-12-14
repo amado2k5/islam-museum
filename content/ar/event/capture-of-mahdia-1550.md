@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-201, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ المهدية سنة 1550م بين قوات سليمان القانوني وحامية المهدية. {cite:source/dawlat-uthmaniyya-salabi}
+استولى أسطول أندريا دوريا على المهدية سنة 1550م. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

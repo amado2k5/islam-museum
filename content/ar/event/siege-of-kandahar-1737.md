@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-177, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار قندهار سنة 1737م بين جيش نادر شاه وحامية قندهار الهوتكية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار قندهار سنة 1737م بين جيش نادر شاه وحامية قندهار الهوتكية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

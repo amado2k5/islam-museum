@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-176, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-غزو برشلونة سنة 985م بين قوات هشام المؤيد بالله وحامية برشلونة. {cite:source/tarikh-islam-hasan-ibrahim}
+غزو برشلونة سنة 985م بين قوات هشام المؤيد بالله وحامية برشلونة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

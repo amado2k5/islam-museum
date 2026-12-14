@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-215, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار الرها الثاني سنة 1146م بين جيش زنكي وحامية الرها الصليبية. {cite:source/kamil-ibn-al-athir}
+حاصر نور الدين محمود بن زنكي الرها سنة 1146م. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-163, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-ثورة بوجوك تبه سنة 1446م بين الثوار وسلطات المستكفي بالله الثاني. {cite:source/tarikh-islam-hasan-ibrahim}
+ثورة بوجوك تبه سنة 1446م بين الثوار وسلطات المستكفي بالله الثاني. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

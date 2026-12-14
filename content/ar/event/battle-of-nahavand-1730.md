@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-167, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة نهاوند سنة 1730م بين الدولة الصفوية والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة نهاوند سنة 1730م بين الدولة الصفوية والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

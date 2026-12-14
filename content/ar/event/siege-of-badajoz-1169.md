@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-217, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بطليوس سنة 1169م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية بطليوس. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بطليوس سنة 1169م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية بطليوس. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

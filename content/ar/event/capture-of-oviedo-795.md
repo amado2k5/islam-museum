@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-211, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ أوفييدو سنة 795م بين إمارة قرطبة ومملكة أشتوريش. {cite:source/tarikh-islam-hasan-ibrahim}
+أخذ أوفييدو سنة 795م بين إمارة قرطبة ومملكة أشتوريش. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

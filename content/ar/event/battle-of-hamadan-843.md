@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-206, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-وقعة همذان سنة 843م بين الجيش العباسي وثوار همذان. {cite:source/tarikh-islam-hasan-ibrahim}
+وقعة همذان سنة 843م بين الجيش العباسي وثوار همذان. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

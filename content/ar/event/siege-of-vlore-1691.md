@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-188, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار أفلورة سنة 1691م بين قوات سليمان الثاني وحامية أفلورة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار أفلورة سنة 1691م بين قوات سليمان الثاني وحامية أفلورة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

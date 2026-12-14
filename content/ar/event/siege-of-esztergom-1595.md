@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-189, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار أسترغون سنة 1595م بين قوات مراد الثالث وحامية أسترغون. {cite:source/dawlat-uthmaniyya-salabi}
+حصار أسترغون سنة 1595م بين قوات مراد الثالث وحامية أسترغون. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

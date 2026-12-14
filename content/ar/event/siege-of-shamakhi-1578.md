@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-188, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار شماخي سنة 1578م بين قوات مراد الثالث وحامية شماخي. {cite:source/dawlat-uthmaniyya-salabi}
+حصار شماخي سنة 1578م بين قوات مراد الثالث وحامية شماخي. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-181, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة جديوية سنة 1694م بين إيالة الجزائر والسلطنة الشريفة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة جديوية سنة 1694م بين إيالة الجزائر والسلطنة الشريفة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-176, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار حوبات سنة 1600م بين قوات محمد الثالث وحامية حوبات. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار حوبات سنة 1600م بين قوات محمد الثالث وحامية حوبات. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

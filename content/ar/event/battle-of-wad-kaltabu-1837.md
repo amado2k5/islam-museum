@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-161, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة وادي كلتابو سنة 1837م بين إيالة مصر والإمبراطورية الإثيوبية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة وادي كلتابو سنة 1837م بين إيالة مصر والإمبراطورية الإثيوبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

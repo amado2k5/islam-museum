@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-171, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة نورونيو سنة 1917م بين الإمبراطورية الألمانية والمملكة المتحدة لبريطانيا العظمى وأيرلندا. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة نورونيو سنة 1917م بين الإمبراطورية الألمانية والمملكة المتحدة لبريطانيا العظمى وأيرلندا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

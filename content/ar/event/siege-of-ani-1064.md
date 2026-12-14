@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-214, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار آني سنة 1064م بين الإمبراطورية البيزنطية والدولة السلجوقية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار آني سنة 1064م بين الإمبراطورية البيزنطية والدولة السلجوقية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

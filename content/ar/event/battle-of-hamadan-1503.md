@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-209, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة همدان سنة 1503م بين الدولة الصفوية وآق قويونلو. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة همدان سنة 1503م بين الدولة الصفوية وآق قويونلو. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

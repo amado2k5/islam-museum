@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-178, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار خيوة سنة 1918م بين خانية خيوة والجيش الأحمر. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار خيوة سنة 1918م بين خانية خيوة والجيش الأحمر. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-170, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة أغوردات الأولى سنة 1890م بين الدولة المهدية ومملكة إيطاليا. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة أغوردات الأولى سنة 1890م بين الدولة المهدية ومملكة إيطاليا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

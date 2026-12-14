@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-197, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار جبل طارق الثاني سنة 1315م بين مملكة غرناطة وحملة قشتالة لاسترداد جبل طارق. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار جبل طارق الثاني سنة 1315م بين مملكة غرناطة وحملة قشتالة لاسترداد جبل طارق. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

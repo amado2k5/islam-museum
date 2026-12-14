@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-171, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب المئة عام الكرواتية العثمانية سنة 1493م بين الدولة العثمانية ومملكة كرواتيا. {cite:source/dawlat-uthmaniyya-salabi}
+حرب المئة عام الكرواتية العثمانية سنة 1493م بين الدولة العثمانية ومملكة كرواتيا. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

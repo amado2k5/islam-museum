@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-196, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الفتح العثماني لتونس سنة 1574م بين الجيش العثماني بقيادة سنان باشا والحامية الإسبانية في تونس. {cite:source/dawlat-uthmaniyya-salabi}
+الفتح العثماني لتونس سنة 1574م بين الجيش العثماني بقيادة سنان باشا والحامية الإسبانية في تونس. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

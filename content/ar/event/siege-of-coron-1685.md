@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-191, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار كورون سنة 1685م بين قوات محمد الرابع وحامية كورون. {cite:source/dawlat-uthmaniyya-salabi}
+حصار كورون سنة 1685م بين قوات محمد الرابع وحامية كورون. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

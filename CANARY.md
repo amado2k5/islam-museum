@@ -13,6 +13,15 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.7.1 — 2026-12-14
+
+### Fixed
+- Source references on event and biography pages now open footnotes even when the citation contains the full source ID. Brief mode includes the new introductions on 248 event pages.
+- Corrections to earlier entries include the defenders of Mecca in 683, the dates of the sieges of Ceuta and Aintab, and the locations of mosques in Baku and Sarajevo.
+
+### Added
+- Engineering notes explain how to maintain the door transitions, check navigation and keep sources visible in event and biography pages.
+
 ## v3.7.0 — 2026-12-14
 
 ### Changed

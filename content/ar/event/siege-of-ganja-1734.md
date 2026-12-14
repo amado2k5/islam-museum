@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-178, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار كنجة سنة 1734م بين قوات محمود الأول وحامية كنجة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار كنجة سنة 1734م بين قوات محمود الأول وحامية كنجة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

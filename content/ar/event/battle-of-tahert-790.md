@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-206, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة تاهرت سنة 790م بين الأدارسة ورستميون. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة تاهرت سنة 790م بين الأدارسة ورستميون. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 
