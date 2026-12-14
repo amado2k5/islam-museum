@@ -1,6 +1,6 @@
 # The tajweed quiz — the mastery check that sits beside the Tajwid and Tilawah Browser (docs/site/browsers.md).
 #
-# Eleven questions over the ten rules the browser curates in its ahkam section: the makharij and their count, the
+# Eleven questions over nine of the rules the browser curates in its ahkam section: the makharij and their count, the
 # qalqala, the sifat, the madd, the ghunna, the rules of the still nun and tanwin, the rules of the still mim, the
 # waqf and the tafkhim of the divine name. Each question's `teaches` names the record that carries the answer, so a
 # wrong answer points at the page that teaches it, and every answer can be read back in the museum itself.
@@ -11,7 +11,7 @@
 # `teaches` id is not in the graph.
 id: tajweed-quiz
 # pass marks the questions a learner must get right to earn the stamp (site/src/scripts/quiz.ts writes
-# `edu-quiz:tajweed-quiz`); 8 of 11 is the same four-in-five the curriculum mastery checks ask.
+# `edu-quiz:tajweed-quiz`); 8 of 11 is close to the four-in-five the curriculum mastery checks ask.
 pass: 8
 title:
   ar: امتحان التجويد
