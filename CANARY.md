@@ -20,6 +20,7 @@ open a new block on top with the new version and today's date.
 - The Arabic and English introductions now connect belief and practice with objects from the collection. The guide links to 29 related questions in every language.
 
 ### Changed
+- The Open Islamic Education podcast feed now carries all 37 published course episodes, up from 8, each linking to its free course page.
 - Search engines and reading tools can follow the introductory pages through the museum’s site information, breadcrumbs and multilingual directory. The sitemap lists one Arabic homepage and omits old door redirects.
 
 ### Fixed
