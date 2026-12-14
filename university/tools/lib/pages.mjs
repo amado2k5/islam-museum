@@ -61,7 +61,7 @@ ${alts}
 ${bare ? "" : `<header class="top" id="top">
   <a class="brand" href="${u(lang)}">${ICON.mark}<span class="brand-t"><b>${esc(T("site.name"))}</b><small>${esc(T("site.by"))}</small></span></a>
   <button class="icon-btn nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="${esc(T("nav.menu"))}">${ICON.menu}</button>
-  <nav class="main" id="nav" aria-label="${esc(T("nav.menu"))}">${nav.map(([k, p]) => `<a href="${u(lang, p)}"${page === k ? ' aria-current="page"' : ""}>${esc(T("nav." + k))}${k === "review" ? '<i class="due-badge" data-due hidden></i>' : ""}</a>`).join("")}</nav>
+  <nav class="main" id="nav" aria-label="${esc(T("nav.menu"))}">${nav.map(([k, p]) => `<a href="${u(lang, p)}"${page === k ? ' aria-current="page"' : ""}>${esc(T("nav." + k))}${k === "review" ? '<i class="due-badge" data-due hidden></i>' : ""}</a>`).join("")}<a href="https://islam.museum/${lang}/">${esc(T("site.museum"))}</a></nav>
   <div class="top-tools">
     <a class="icon-btn" href="${u(lang, "search")}" aria-label="${esc(T("nav.search"))}" title="${esc(T("nav.search"))}">${ICON.search}</a>
     <details class="menu lang-menu"><summary class="icon-btn" aria-label="${esc(T("nav.language"))}" title="${esc(T("nav.language"))}">${ICON.globe}<span class="lang-code">${lang.toUpperCase()}</span></summary><div class="menu-pop">${LANGS.map((l) => `<a href="/${l.code}/${langsFor && !langsFor.includes(l.code) ? altRest : rest}" lang="${l.code}" dir="${l.dir}"${l.code === lang ? ' aria-current="true"' : ""}>${l.name}</a>`).join("")}</div></details>

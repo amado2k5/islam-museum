@@ -3,7 +3,10 @@
 import { load, state, save, onChange } from "./store";
 import { loadCatalog, paint, $, $$, lang } from "./model";
 
+import { initNavigation } from "./navigation";
+
 const page = document.documentElement.dataset.page || "";
+initNavigation();
 
 function chrome(): void {
   const THEMES = ["light", "dark", "sepia"];
@@ -13,8 +16,6 @@ function chrome(): void {
     state.prefs.theme = next; document.documentElement.dataset.theme = next; save(true);
   });
   if (!state.prefs.theme && matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
-  const nav = $("#nav"), tog = $<HTMLButtonElement>(".nav-toggle");
-  tog?.addEventListener("click", () => { const on = !nav!.classList.contains("open"); nav!.classList.toggle("open", on); tog.setAttribute("aria-expanded", String(on)); });
   for (const d of $$<HTMLDetailsElement>("details.menu")) document.addEventListener("click", (e) => { if (!d.contains(e.target as Node)) d.open = false; });
   if (page !== "root" && page !== "notfound" && state.prefs.lang !== lang) { state.prefs.lang = lang; save(true); }
 }
@@ -45,9 +46,34 @@ async function boot(): Promise<void> {
         const code = btn.dataset.offline!; const c = cat.courses[code]; if (!c) return;
         btn.disabled = true; btn.textContent = t("js.saving") + "…";
         const urls = [`/${lang}/courses/${code}/`, ...c.l.filter((l) => l[2]).map((l) => `/${lang}/courses/${code}/${l[0]}/`)];
-        const cache = await caches.open("oie-pages");
-        let n = 0; for (const u of urls) { try { await cache.add(u); n++; } catch { /* skip */ } btn.textContent = `${t("js.saving")} ${n}/${urls.length}`; }
-        btn.textContent = "✓ " + t("js.offlineReady"); toast(t("js.offlineReady"));
+        let saved = 0, quota = false;
+        btn.setAttribute("aria-live", "polite");
+        try {
+          const registration = await navigator.serviceWorker.register("/sw.js");
+          if (!registration.active) await navigator.serviceWorker.ready;
+          const cache = await caches.open("oie-pages");
+          const response = await fetch("/assets/course-files.json", { cache: "no-store" });
+          if (!response.ok) throw new Error("Missing course assets");
+          const files: string[] = await response.json();
+          await cache.addAll(files.map(file => new Request(file, { cache: "no-store" })));
+          for (const url of urls) {
+            try {
+              await cache.add(new Request(url, { cache: "no-store" }));
+              if (await cache.match(url)) saved++;
+            } catch (error) {
+              if (error instanceof DOMException && error.name === "QuotaExceededError") throw error;
+            }
+            btn.textContent = `${t("js.saving")} ${saved}/${urls.length}`;
+          }
+        } catch (error) {
+          quota = error instanceof DOMException && error.name === "QuotaExceededError";
+        } finally {
+          const complete = saved === urls.length;
+          btn.disabled = complete;
+          btn.textContent = complete ? "✓ " + t("js.offlineReady") :
+            quota ? t("js.offlineSpace") : t("js.offlineRetry", { n: saved, m: urls.length });
+          toast(btn.textContent);
+        }
       });
     }
   }

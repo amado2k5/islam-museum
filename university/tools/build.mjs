@@ -247,6 +247,10 @@ write("llms.txt", `# Open Islamic Education\n\n> Free, self-paced, non-degree Is
 write("_headers", `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: interest-cohort=()\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/chunks/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/*\n  Cache-Control: public, max-age=3600\n/sw.js\n  Cache-Control: no-cache\n`);
 // Offline packs for the studio, one per interface language: the exact files and their digests, written last so the
 // digests are of the bytes served. A pack is downloaded only when the learner asks, and checked file by file.
+write("assets/course-files.json", JSON.stringify([
+  "/assets/app.css", "/assets/app.js", "/assets/data/catalog.json",
+  ...["chunks", "fonts"].flatMap(dir => fs.readdirSync(path.join(OUT, "assets", dir)).map(file => `/assets/${dir}/${file}`)),
+]));
 for (const st of studios) {
   const chunks = fs.readdirSync(path.join(OUT, "assets", "chunks")).map((f) => "/assets/chunks/" + f);
   const fonts = ["inter-latin-400-normal", "inter-latin-600-normal", "inter-latin-700-normal", "inter-latin-ext-400-normal", "inter-latin-ext-600-normal", "source-serif-4-latin-400-normal", "source-serif-4-latin-400-italic", "source-serif-4-latin-600-normal", "noto-naskh-arabic-arabic-400-normal", "noto-naskh-arabic-arabic-700-normal"].map((f) => `/assets/fonts/${f}.woff2`);

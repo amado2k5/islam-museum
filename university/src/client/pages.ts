@@ -84,13 +84,17 @@ export async function initSearch(): Promise<void> {
   const rank: Record<string, number> = { c: 0, l: 1, m: 2, t: 3 };
   const run = (): void => {
     const words = fold(q.value).split(/\s+/).filter(Boolean);
-    if (!words.length) { out.innerHTML = ""; return; }
+    const url = new URL(location.href);
+    if (words.length) url.searchParams.set("q", q.value);
+    else url.searchParams.delete("q");
+    history.replaceState(history.state, "", url);
+    if (!words.length) { out.replaceChildren(); return; }
     const hits = idx.filter((e) => words.every((w) => e.f!.includes(w))).sort((a, b) => (fold(b.h).startsWith(words[0]) ? 1 : 0) - (fold(a.h).startsWith(words[0]) ? 1 : 0) || rank[a.k] - rank[b.k]).slice(0, 60);
     out.innerHTML = hits.length ? hits.map((e) => `<li><a href="/${lang}/${e.u}"><span class="r-k">${esc(kind[e.k])}<br>${e.c}</span><span><b>${esc(e.n || e.h)}</b>${e.a ? ` <span class="ar" lang="ar" dir="rtl">${esc(e.a)}</span>` : ""}<small>${esc(e.x)}</small></span></a></li>`).join("") : `<li class="muted">${esc(t("js.noResults"))}</li>`;
-    history.replaceState(null, "", "?q=" + encodeURIComponent(q.value));
   };
   q.addEventListener("input", run);
-  const init = new URLSearchParams(location.search).get("q"); if (init) { q.value = init; run(); }
+  const init = new URLSearchParams(location.search).get("q"); if (!q.value && init) q.value = init;
+  if (q.value) run();
 }
 
 // ---- the dashboard
