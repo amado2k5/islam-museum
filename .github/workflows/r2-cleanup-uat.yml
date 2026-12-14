@@ -1,0 +1,42 @@
+name: R2 cleanup — UAT
+# Manual only. Dry-run by default. Deletes only objects NOT in the live
+# _r2-sync/manifest.json and older than retention_days. All prefixes scanned.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (report only, delete nothing)"
+        type: boolean
+        default: true
+      retention_days:
+        description: "Only delete unreferenced objects older than this many days (min 7)"
+        type: number
+        default: 30
+      confirm:
+        description: "For a real delete, type exactly: DELETE-islam-museum-uat"
+        type: string
+        default: ""
+concurrency:
+  group: r2-cleanup-uat
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    environment: uat
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Clean old unreferenced R2 objects (islam-museum-uat)
+        env:
+          R2_BUCKET: islam-museum-uat
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          RETENTION_DAYS: ${{ inputs.retention_days }}
+          CONFIRM: ${{ inputs.confirm }}
+        run: node scripts/r2-cleanup.mjs
