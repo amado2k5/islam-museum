@@ -37,6 +37,8 @@ export async function mergeSitemaps(dirs, out) {
     if (found.length === 0) throw new Error(`no page addresses found in ${dir}: refusing to write a sitemap that misses a language`);
     for (const p of found) pages.add(p);
   }
+  // Older per-language artifacts may still list the root alias alongside /ar/.
+  pages.delete(SITE);
   const urlData = generateSitemap([...pages], SITE, { i18n: I18N });
   await writeSitemap({ filenameBase: SITEMAP_CONFIG_DEFAULTS.filenameBase, hostname: SITE, destinationDir: resolve(out), publicBasePath: "/", sourceData: urlData, limit: SITEMAP_CONFIG_DEFAULTS.entryLimit });
   copyFileSync(join(out, "sitemap-index.xml"), join(out, "sitemap.xml"));

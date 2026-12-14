@@ -34,3 +34,24 @@ describe("truncateDesc", () => {
     expect(out).toBe("First sentence here with enough words to pass the minimum!");
   });
 });
+
+import { readFileSync } from "node:fs";
+import { parse } from "yaml";
+import { GATE_TOPICS, INTRO, TOPICS, linksToIntro } from "../site/src/lib/islam-guide";
+import { QUESTIONS } from "../site/src/lib/viewpoint-depth";
+import { ALL_LANGS } from "../site/src/lib/i18n";
+
+it("keeps the Curious door and its follow-up questions distinct and localized", () => {
+  const topics = TOPICS.flat();
+  expect(new Set(topics).size).toBe(topics.length);
+  expect(topics.every(linksToIntro)).toBe(true);
+  const featured = [INTRO, ...GATE_TOPICS, ...QUESTIONS.curious.map(slug => "question/" + slug)];
+  expect(new Set(featured).size).toBe(featured.length);
+  for (const id of new Set([...topics, ...featured])) {
+    const item = parse(readFileSync("data/" + id + ".yaml", "utf8"));
+    for (const lang of ALL_LANGS) {
+      expect(item.label[lang], id + " " + lang).toBeTruthy();
+      if (featured.includes(id)) expect(item.summary[lang], id + " " + lang).toBeTruthy();
+    }
+  }
+});

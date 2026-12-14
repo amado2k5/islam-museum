@@ -9,7 +9,7 @@ export const QUESTIONS: Record<Viewpoint, string[]> = {
   new: ["what-is-islam", "what-are-five-pillars", "who-was-muhammad", "what-is-the-quran", "why-no-alcohol", "what-is-birr", "what-is-hijab", "what-is-jihad", "what-is-difference-sunni-shia", "what-is-qadar", "what-is-the-afterlife", "what-is-sabr"],
   back: ["what-is-salah", "why-five-daily-prayers", "what-is-dhikr", "what-is-niyya", "what-is-sabr", "what-is-ihsan", "what-is-taqwa", "what-is-dua"],
   five: ["what-is-ijtihad", "what-is-ijma", "what-is-fiqh", "must-a-layperson-follow-one-madhhab", "what-is-sanad", "what-is-tafsir", "what-is-ihsan", "do-the-texts-of-revelation-yield-certainty"],
-  curious: ["what-is-islam", "who-was-muhammad", "what-is-the-quran", "what-are-five-pillars", "what-is-mosque", "what-is-ramadan", "what-is-hajj", "what-is-kaaba"],
+  curious: ["what-is-tawhid", "what-is-hadith", "what-is-salah", "what-is-zakat", "what-is-qibla", "what-is-ramadan", "what-is-hajj", "what-is-kaaba"],
   doubt: ["what-is-islam", "who-was-muhammad", "what-is-the-quran", "what-is-tawhid", "who-was-isa", "what-is-the-afterlife", "what-is-qadar", "what-is-jihad", "what-is-sharia", "is-human-evolution-compatible-with-islam", "why-five-daily-prayers", "why-fast-in-ramadan"],
   research: ["what-is-sanad", "what-is-hadith", "what-is-difference-quran-hadith", "what-is-tafsir", "what-is-fiqh", "what-is-ijma", "what-is-ijtihad", "are-the-seven-readings-the-seven-ahruf", "is-the-order-of-the-suras-fixed-by-revelation", "do-the-texts-of-revelation-yield-certainty"],
   learn: ["what-is-niyya", "what-is-ihsan", "what-is-taqwa", "what-is-ikhlas", "what-is-sabr", "what-is-tawakkul", "what-is-dhikr", "what-is-ilm", "what-is-adab", "must-a-layperson-follow-one-madhhab"],

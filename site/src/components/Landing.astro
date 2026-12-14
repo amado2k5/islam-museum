@@ -14,8 +14,10 @@ import GiftShop from "./GiftShop.astro";
 import ArtStrip from "./ArtStrip.astro";
 import FutureStrip from "./FutureStrip.astro";
 import WorldStrip from "./WorldStrip.astro";
-import { ui, fmt, WINGS, wingHref, NUM_LOCALE, ARABIC_SCRIPT, type Lang } from "../lib/i18n";
-import { href, graph, labelOf, summaryOf, realNodes } from "../lib/graph";
+import { viewpointPath } from "../lib/viewpoints";
+import { INTRO } from "../lib/islam-guide";
+import { ALL_LANGS, ui, fmt, WINGS, wingHref, NUM_LOCALE, ARABIC_SCRIPT, type Lang } from "../lib/i18n";
+import { SITE, byId, href, graph, labelOf, summaryOf, realNodes } from "../lib/graph";
 import { wingCountLabel, explorePages, num } from "../lib/nav";
 import { featuredPool } from "../../../scripts/wings";
 import { a11yLd } from "../lib/a11y";
@@ -41,6 +43,18 @@ const DIVE_IS_LIVE = true;
 // checked. Until the programme's first release the host still serves its holding page (university/hosting/README.md).
 const UNIVERSITY_IS_LIVE = true;
 const T = ui(lang);
+const intro = byId.get(INTRO)!;
+const publisher = {
+  "@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#organization",
+  name: "Islam Museum", alternateName: ["islam.museum", "متحف الإسلام"],
+  url: SITE + "/", logo: SITE + "/brand/mark-512.png",
+};
+const website = {
+  "@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website",
+  name: "Islam Museum", alternateName: ["islam.museum", "متحف الإسلام"],
+  url: SITE + "/", inLanguage: ALL_LANGS, publisher: { "@id": publisher["@id"] },
+  license: "https://creativecommons.org/licenses/by-sa/4.0/", ...a11yLd(lang),
+};
 const L = T.learn;
 const ORDER = ["path-islam-in-30-minutes", "path-meccan-period", "path-abyssinia-migrations", "path-women-around-the-prophet", "path-from-opposition-to-islam"];
 const rank = (id: string) => { const k = ORDER.indexOf(id.replace("exhibit/", "")); return k === -1 ? 99 : k; };
@@ -69,14 +83,16 @@ const featJson = JSON.stringify(Object.fromEntries(Object.entries(featured).map(
 // every figure on this line comes from the build's own data (site/src/lib/numbers.ts); "pages" is record pages, said in the line itself
 const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways: N.learnPaths });
 ---
-<BaseLayout lang={lang} title={T.tagline} path={path} jsonld={{ "@context": "https://schema.org", "@type": "WebSite", name: "islam.museum", url: "https://islam.museum/", inLanguage: ["en", "ar"], license: "https://creativecommons.org/licenses/by-sa/4.0/", ...a11yLd(lang) }}>
+<BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]}>
   <DoorTransition slot="head" />
   <FestivityFront lang={lang} />
   <section class="lhero" aria-labelledby="hero-title">
     <Logo size={300} class="lhero-star" variant="mono" alt={T.name} />
     <div class="wrap" style="position:relative">
       <p class="eyebrow">{T.landing.eyebrow}</p>
-      <h1 id="hero-title" class="display">{T.landing.title_pre} <span class="hl">{T.landing.title_strong}</span> {T.landing.title_post}</h1>{TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
+      <h1 id="hero-title" class="display">{T.landing.title_pre} <span class="hl">{T.landing.title_strong}</span> {T.landing.title_post}</h1>
+      <p class="ui" style="margin:1rem auto 0;font-size:1.2rem"><a style="color:inherit;text-decoration:underline;text-underline-offset:.24em" href={viewpointPath(lang, "curious")}><strong>{labelOf(intro, lang)}</strong></a></p>
+      {TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
       {DIVE_IS_LIVE && <DiveFront lang={lang} />}
       <ViewpointArcade lang={lang} />
       {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}

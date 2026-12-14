@@ -7,7 +7,8 @@ import ViewpointDepth from "../../../components/ViewpointDepth.astro";
 import DoorTransition from "../../../components/DoorTransition.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { ui, LANGS, type Lang } from "../../../lib/i18n";
-import { SITE } from "../../../lib/graph";
+import { INTRO, GATE_TOPICS } from "../../../lib/islam-guide";
+import { SITE, byId, labelOf, href, summaryOf } from "../../../lib/graph";
 import { VIEWPOINTS, OLD_ALIASES, ARCH, STEPS, BLOCK, CARD_LINK, viewpointPath, linkPath, accentStyle, quote, type Viewpoint } from "../../../lib/viewpoints";
 
 export function getStaticPaths() {
@@ -21,6 +22,18 @@ const T = ui(lang);
 const P = T.viewpoints;
 const V = P[viewpoint];
 const target = viewpointPath(lang, viewpoint);
+const curious = viewpoint === "curious";
+const intro = byId.get(INTRO)!;
+const question = labelOf(intro, lang);
+const answer = summaryOf(intro, lang);
+const collection = curious ? {
+  "@context": "https://schema.org", "@type": "CollectionPage",
+  "@id": SITE + target, url: SITE + target, name: question, description: answer, inLanguage: lang,
+  isPartOf: { "@id": SITE + "/#website" }, publisher: { "@id": SITE + "/#organization" },
+  hasPart: [INTRO, ...GATE_TOPICS].map(id => ({
+    "@type": "WebPage", name: labelOf(byId.get(id)!, lang), url: SITE + href(lang, id),
+  })),
+} : undefined;
 const steps = STEPS[viewpoint];
 if (V.steps.length !== steps.length) throw new Error(`viewpoints.${viewpoint}.steps has ${V.steps.length} entries in ${lang}, expected ${steps.length}`);
 const kind = BLOCK[viewpoint];
@@ -40,29 +53,42 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
     <body><p><a href={target}>{V.name}</a></p></body>
   </html>
 ) : (
-<BaseLayout lang={lang} title={V.name} description={V.line} path={target}>
+<BaseLayout lang={lang} title={curious ? question + " · " + V.name : V.name} description={curious ? answer : V.line} path={target} jsonld={collection}>
   <DoorTransition slot="head" />
   <div class="vpage" style={accentStyle(viewpoint)} data-viewpoint={viewpoint} data-vp-keys={VIEWPOINTS.join(",")}>
     <div class="vcrumb"><div class="wrap">
       <nav aria-label={T.entity.breadcrumb}><p class="crumbs ui"><a href={`/${lang}/`}>{P.home}</a> <span aria-hidden="true">›</span> <a href={`/${lang}/#viewpoints`}>{P.nav_label}</a> <span aria-hidden="true">›</span> <span aria-current="page">{V.name}</span></p></nav>
       <p class="vsw ui"><span hidden data-vp={viewpoint} data-name={V.name}></span><a href={`/${lang}/#viewpoints`}>{P.switch_title}</a> · <span data-vp-status data-tpl={P.your} hidden><span data-vp-text></span> · <button type="button" data-vp-reset>{P.reset}</button></span></p>
     </div></div>
-    <header class="v-hero">
+    <header class="v-hero" data-pagefind-body={curious || undefined}>
       <div class="wrap v-entry">
         <div class="v-door"><Door v={viewpoint} open /></div>
         <div>
           <p class="v-eyebrow ui">{P.eyebrow}: {V.name}</p>
-          <h1 class="v-title">{V.h}</h1>
-          <p class="v-lede">{quote(lang, V.line)}</p>
+          <h1 class="v-title">{curious ? question : V.h}</h1>
+          <p class="v-lede">{curious ? answer : quote(lang, V.line)}</p>
           <p class="v-estimate ui">{steps.length}&nbsp;{T.pathway.steps} · {steps.reduce((sum, [, minutes]) => sum + minutes, 0)}&nbsp;{P.minutes}</p>
-          <div class="v-actions"><a class="v-cta ui" href="#path">{P.start} <span class="flip" aria-hidden="true">→</span></a>
+          <div class="v-actions">
+            {curious && <a class="v-cta ui" href={href(lang, INTRO)}>{T.vpdepth.q_open} <span class="flip" aria-hidden="true">→</span></a>}
+            <a class="v-cta ui" href="#path">{P.start} <span class="flip" aria-hidden="true">→</span></a>
             <a hidden data-vp-resume class="ui">{T.pathway.resume} · <span></span></a>
           </div>
         </div>
       </div>
     </header>
 
-    <main class="wrap v-main" data-pagefind-body>
+    <div class="wrap v-main" data-pagefind-body>
+      {curious && <section class="v-blk" aria-labelledby="intro-topics">
+        <h2 id="intro-topics">{V.h}</h2>
+        <p class="v-sub ui">{quote(lang, V.line)}</p>
+        <ul class="intro-grid" role="list">
+          {GATE_TOPICS.map(id => {
+            const topic = byId.get(id)!;
+            return <li><a href={href(lang, id)}>{labelOf(topic, lang)}</a>
+              {topic.summary[lang] && <p>{summaryOf(topic, lang)}</p>}</li>;
+          })}
+        </ul>
+      </section>}
       <section class="v-blk" aria-labelledby="th-t">
         <h2 id="th-t">{P.thoughts_title}</h2>
         <p class="v-sub ui">{P.thoughts_sub}</p>
@@ -107,7 +133,7 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
         <h2 id="ab-t">{P.about_title}</h2>
         <p>{P.about}</p>
       </aside>
-    </main>
+    </div>
 
     <nav class="v-switch wrap" aria-labelledby="sw-t" data-pagefind-ignore>
       <h2 id="sw-t">{P.switch_title}</h2>
@@ -133,6 +159,10 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   .v-door { position: relative; isolation: isolate; }
   .v-door::before { content: ""; position: absolute; inset: 5% -12%; z-index: -1; background: radial-gradient(ellipse, color-mix(in srgb, var(--vp) 24%, transparent), transparent 70%); }
   .v-estimate { color: var(--muted); font-size: .92rem; margin: 0 0 .85rem; }
+  .intro-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 1rem; padding: 0; list-style: none; }
+  .intro-grid li { border-inline-start: .22rem solid var(--vp); padding-inline-start: 1rem; overflow-wrap: anywhere; }
+  .intro-grid a { font-size: 1.16rem; font-weight: bold; color: var(--vp); }
+  .intro-grid p { margin: .35em 0; }
   .v-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
   .v-actions a { overflow-wrap: anywhere; }
   .v-actions [data-vp-resume] { color: var(--link); }
@@ -159,7 +189,11 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   @media (max-width: 620px) {
     .v-entry { grid-template-columns: minmax(0, 1fr); display: block; }
     .v-door { float: inline-end; width: 24%; margin-inline-start: 14px; }
-    .v-actions { clear: both; }
+    .intro-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 1rem; padding: 0; list-style: none; }
+  .intro-grid li { border-inline-start: .22rem solid var(--vp); padding-inline-start: 1rem; overflow-wrap: anywhere; }
+  .intro-grid a { font-size: 1.16rem; font-weight: bold; color: var(--vp); }
+  .intro-grid p { margin: .35em 0; }
+  .v-actions { clear: both; }
   }
   .v-eyebrow { margin: 0 0 .5rem; font-size: .95rem; color: var(--muted); }
   .v-title { font-size: clamp(1.9rem, 4.4vw, 2.9rem); font-weight: 400; line-height: 1.2; max-width: 22ch; margin: 0 0 .8rem; }

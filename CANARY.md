@@ -13,6 +13,21 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.8.0 — 2026-12-14
+
+### Added
+- “What is Islam?” opens the Curious door from the museum header, homepage and footer in seven languages. Visitors can read six short answers, open the full article or continue along the existing path.
+- The Arabic and English introductions now connect belief and practice with objects from the collection. The guide links to 29 related questions in every language.
+
+### Changed
+- Search engines and reading tools can follow the introductory pages through the museum’s site information, breadcrumbs and multilingual directory. The sitemap lists one Arabic homepage and omits old door redirects.
+
+### Fixed
+- Records without facts for the summary panel no longer show an empty “At a glance” heading.
+
+### Tests
+- Build checks cover the entrance links, article metadata, language alternatives, sitemap entries and crawler directory.
+
 ## v3.7.1 — 2026-12-14
 
 ### Fixed

@@ -1,11 +1,11 @@
 // Build-time assertions on the rendered site (dist/), run after `npm run build` (see site/package.json).
 // Fails on: a Hijri year 0 ("0 هـ"), replacement characters, garbled era marks, footnote links that resolve to nothing,
 // placeholder dates, links to a Modern Islam Browser year page that was not built. Warns on empty meta descriptions.
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { closeSync, existsSync, openSync, readFileSync, readdirSync, readSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
 import { listFiles, p, rel } from "./lib.js";
-import { ui, type Lang } from "../site/src/lib/i18n";
+import { ALL_LANGS, ui, type Lang } from "../site/src/lib/i18n";
 
 // Accepts a lazy iterable so callers can read one page at a time; holding every page's HTML in memory
 // at once exhausted the Node heap on the full site (about 4 GB).
@@ -64,6 +64,59 @@ export function scan(files: Iterable<{ path: string; html: string }>): { errors:
   return { errors, warns };
 }
 
+// The fast and one-job builds both check the assembled multilingual site here.
+// Verify the existing canonical guide, including links that work without JavaScript.
+export function checkIslamGuide(dist: string, sitemapHas: (text: string) => boolean): string[] {
+  const errors: string[] = [];
+  const host = "https://islam.museum";
+  const directory = p(dist, "llms.txt");
+  // The full directory includes tens of megabytes of individual record links.
+  const prefix = Buffer.alloc(8192);
+  if (existsSync(directory)) {
+    const fd = openSync(directory, "r");
+    try { readSync(fd, prefix, 0, prefix.length, 0); } finally { closeSync(fd); }
+  }
+  const agents = prefix.toString("utf8");
+  const guide = (lang: string) => `/${lang}/questions/what-is-islam/`;
+  const read = (path: string) => {
+    const file = p(dist, path.slice(1), "index.html");
+    if (!existsSync(file)) { errors.push(`missing ${path}`); return ""; }
+    return readFileSync(file, "utf8");
+  };
+  if (sitemapHas(`<loc>${host}/</loc>`) || sitemapHas(`hreflang="ar" href="${host}/"`)) {
+    errors.push("sitemap: use /ar/ for the Arabic homepage instead of the root alias");
+  }
+  for (const lang of ALL_LANGS) {
+    const path = guide(lang);
+    const page = read(path);
+    const home = read(`/${lang}/`);
+    if (!sitemapHas(`<loc>${host}${path}</loc>`)) errors.push(`missing sitemap entry for ${path}`);
+    const gate = `/${lang}/for/curious/`;
+    for (const tag of ["header", "main", "footer"]) {
+      const section = home.match(new RegExp(`<${tag}\\b[\\s\\S]*?</${tag}>`))?.[0];
+      const entry = tag === "main" ? section?.split('id="viewpoints"')[0] : section;
+      if (!entry?.includes(`href="${gate}"`)) errors.push(`homepage ${tag} missing link to ${gate}`);
+    }
+    const entrance = read(gate);
+    if (!entrance.includes('id="intro-topics"') || !entrance.includes(`href="${path}"`) ||
+        !sitemapHas(`<loc>${host}${gate}</loc>`)) errors.push(`check introductory door at ${gate}`);
+    if (!home.includes('"@type":"WebSite"') || !home.includes('"@type":"Organization"')) errors.push(`missing publisher on /${lang}/`);
+    if (!entrance.includes('"@type":"CollectionPage"')) errors.push(`missing collection metadata on ${gate}`);
+    for (const [url, html] of [[gate, entrance], [path, page]]) {
+      if (!agents.includes(host + url)) errors.push(`llms.txt missing ${url}`);
+      if (!html.includes(`rel="canonical" href="${host}${url}"`) ||
+          !/<meta name="description" content="[^"]+"/.test(html) ||
+          /<meta[^>]+name="robots"[^>]+noindex/i.test(html)) errors.push(`check metadata of ${url}`);
+      for (const other of ALL_LANGS) {
+        const alternate = url.replace(`/${lang}/`, `/${other}/`);
+        if (!html.includes(`hreflang="${other}" href="${host}${alternate}"`)) errors.push(`${url} missing alternate ${other}`);
+      }
+    }
+    if (!page.includes('id="islam-guide"') || !page.includes('"@type":"BreadcrumbList"')) errors.push(`missing guide navigation at ${path}`);
+  }
+  return errors;
+}
+
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const dist = p("dist");
   if (!existsSync(dist)) { console.error("dist/ not found: run npm run build first"); process.exit(2); }
@@ -87,6 +140,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   // the teacher pathway landing pages (E2) must be in the sitemap in the three languages: outreach links to them
   const sitemapParts = listFiles(dist, ".xml").filter((f) => /sitemap/.test(f)).map((f) => readFileSync(f, "utf8"));
   const sitemapHas = (frag: string) => sitemapParts.some((s) => s.includes(frag));
+  errors.push(...checkIslamGuide("dist", sitemapHas));
   for (const f of listFiles(p("data", "exhibit"), ".yaml").filter((f) => /\/pathway-/.test(f))) {
     const slug = f.replace(/.*\/pathway-/, "").replace(/\.yaml$/, "");
     for (const lang of ["ar", "en", "ur", "fr", "es", "tr", "id"]) if (!sitemapHas(`/${lang}/learn/teachers/pathways/${slug}/`)) errors.push(`sitemap: /${lang}/learn/teachers/pathways/${slug}/ is missing`);
