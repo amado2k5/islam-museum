@@ -2,13 +2,13 @@
 id: work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance.md}
 ---
 
 ## Özet
 
-Önümüzdeki beş yıl boyunca önceden belirlenmiş fiyatla zeytinlerin satılması (dahil) hakkında bir soru, [[group/general-iftaa-department-jordan|Ürdün Genel Fetva Dairesi]], hukukçuların meyvenin sözleşme sırasında izin verilmediği için iki yıl veya daha uzun süre satışının yasak olduğunu kabul ettiklerini yanıtladı. {cite:aliftaa-jo fatwa 3950}
+[[group/general-iftaa-department-jordan|Ürdün Genel Fetva Dairesi]] cevabında olup, meyvenin sözleşme anında geçerli olmadığı için iki yıl veya daha uzun süre satılmasının yasak olduğu konusunda cevap vermiştir. {cite:aliftaa-jo fatwa 3950}
 
 ## Soru
 
@@ -16,7 +16,7 @@ Soru soran kişi, önümüzdeki beş yıl boyunca zeytinlerin veya dahil edilme 
 
 ## Cevap
 
-Panel, hukukçuların, meyvenin sözleşme sırasında mevcut olmadığı ve meyvesiz satışın metin ve uzlaşma ile geçersiz olduğu için iki yıl veya daha uzun süre satılmasının caiz olmadığını kabul ettiklerini belirtti. {cite:aliftaa-jo fatwa 3950} Müslümanların yasakçı işlemi gerçekleştirdiği Cabir bin Abdullah'ın hadisine dayandı; bu hadis yıllarca meyve satmaktır. {cite:aliftaa-jo fatwa 3950} Al-Majmu' Sharh Al-Muhadhdhab bölümünde Al-Nawawi'nin var olmayan meyvelerin satılmasının oybirliğiyle geçersiz olduğunu ve İbn Al-Mundhir ile diğerlerinin Müslümanların meyve satışının iki yıl veya benzeri süreyle satışın geçersiz olduğu konusunda uzlaştığını bildirdiğini aktardım. {cite:aliftaa-jo fatwa 3950} Meyve satışının iki yıl veya daha uzun süre satılmasının caiz olmadığını sonucuna vardım. {cite:aliftaa-jo fatwa 3950}
+Panel, hukukçuların, meyvenin sözleşme sırasında mevcut olmadığı ve meyvesiz satışın metin ve uzlaşma açısından geçersiz olduğu için iki yıl veya daha uzun süre satılmasının mümkün olmadığı konusunda hemfikir olduğunu belirtti. {cite:aliftaa-jo fatwa 3950} Müslümanların yasakçı işlemlerini gerçekleştiren Cabir bin Abdullah'ın hadisine dayandı; yani meyveyi yıllarca satmak. {cite:aliftaa-jo fatwa 3950} Al-Majmu' Sharh al-Muhadhdhab [[person/al-nawawi|al-Nawawi]]'in meyvenin satışının oybirliğiyle geçersiz olduğunu ve [[person/ibn-al-mundhir-al-naysaburi|İbn al-Mundhir]] diğerlerinin meyve satışının iki yıl veya benzeri süreyle geçersiz olduğu konusunda Müslümanların uzlaşmasını aktardığını belirtti. {cite:aliftaa-jo fatwa 3950} Meyve satışının iki yıl veya daha uzun süre satılmasının caiz olmadığını sonucuna vardı. {cite:aliftaa-jo fatwa 3950}
 
 ## Bu albüm hakkında
 

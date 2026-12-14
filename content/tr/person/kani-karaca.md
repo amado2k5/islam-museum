@@ -2,8 +2,8 @@
 id: person/kani-karaca
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/kani-karaca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/person/kani-karaca.md}
 ---
 
 # Kani Qaraja
@@ -20,9 +20,9 @@ Kur'an ve müziği altıncı veya yedinci sınıfta öğrendi, köy imamı olan 
 
 ## İstanbul'da
 
-1950'de İstanbul'a geldi, bir süre Saad al-Din Kaynak'ta üslup ve yöntem öğrendi, ardından tarzından büyük ölçüde etkilenen Yaralti Camii imamı ve vaizi Hafız Ali Üsküdarli'nin öğrencisi olarak dini müzik eğitimine devam etti. Öğretmenleri arasında ayrıca Halil Nuri Boyraz ve Saadeddin Heber de vardı. {cite:wikipedia-kani-karaca-tr}
+1950'de [[place/istanbul|İstanbul]] 'a geldi ve bir süre Saadeddin Kaynak ile çalıştı, stil ve yöntem öğrendi. Daha sonra, tarzından büyük ölçüde etkilenen Yaralti Camii'nin imamı ve vaizi Hafız Ali Üsküdarli'nin öğrencisi olarak dini müzik eğitimine devam etti. Öğretmenleri arasında ayrıca Halil Nuri Boyraz ve Saadeddin Heber de vardı. {cite:wikipedia-kani-karaca-tr}
 
-1950'lerin sonlarından 2004'teki ölümüne kadar radyo programlarında, konserlerde, öğretim etkinliklerinde ve Mevlid'i okuyarak birçok Türk müziği tarzında eserler sundu ve Mevlana [[person/jalal-al-din-rumi|Celaluddin Rumi'nin yıldönümü kutlamalarında vazgeçilmez bir yer]] üstlendi. {cite:wikipedia-kani-karaca-tr}
+1950'lerin sonlarından 2004'teki ölümüne kadar radyo programlarında, konserlerde sahne aldı, gelinleri öğretti ve birçok Türk müziği tarzında Mevlid okudu; ayrıca Mevlana [[person/jalal-al-din-rumi|Celaluddin Rumi]]'ın anısına kutlanmalarda vazgeçilmez bir yere sahipti. {cite:wikipedia-kani-karaca-tr}
 
 ## Kayıtlar
 

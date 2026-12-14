@@ -2,11 +2,11 @@
 id: concept/awzan-al-fiil-al-ashara
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/awzan-al-fiil-al-ashara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/concept/awzan-al-fiil-al-ashara.md}
 ---
 ## Bu rekor nedir?
-Arapça kelime çoğunlukla fonksiyonel anlamlar taşıyan ölçülerde oluşan üç ünsüz köküne dayanır. Bu kayıt, k-t-b (kitaplar) köküne dayanan I'den X'e kadar olan on yaygın fiil deseni hakkında müzeye sunulan bir araştırma özetini sunar. Bu kitap, miras kitaplarının çekim olarak adlandırdığı morfolojiye hizmet eder ve türetilmiş isimlerdeki bu kalıplardan türetilen isimlerle ilişkilidir. Sayfa, müzenin [[concept/al-asma-al-mushtaqqa|iki kitabı açmaması nedeniyle özete her biçim ve sayfa numarasını]] atfeder.
+Arapça kelime çoğunlukla işlevsel anlamlar taşıyan desenler üzerine oluşturulan üç ünsüz köküne dayanır. Bu kayıt, k-t-b (kitaplar) köküne dayanan on yaygın fiil deseni hakkında müzeye sunulan bir araştırma özetini sunar. Bu kitap, miras kitaplarının çekim olarak adlandırdığı [[concept/ilm-al-sarf|morfoloji]] bilimine hizmet eder ve [[concept/al-asma-al-mushtaqqa|türemiş isimlerde bu kalıplardan türetilen isimlerle]] ilişkilidir. Sayfa, müze iki kitabı açmadığı için her biçimi ve sayfa numarasını özete atfeder.
 
 ## Arka plan: Kök ve ağırlık
 Özet iki referansa dayanır: Karen Redding'in "A Reference Grammar of the Arabic Language" (Cambridge Üniversitesi, 2005), 22-31. bölümler, sayfa 455-587 {cite:ryding-2005-reference-grammar-msa} ve William Wright'ın "A Grammar of the Arabic Language" adlı kitabı, üçüncü baskı, birinci cilt (Cambridge Üniversitesi, 1896), sayfa 29 ila 45 {cite:wright-grammar-of-the-arabic-language-vol1}. Tablodaki sabit örnek, ünlüleri değişen ve öncesindeki veya arasına harfler eklenen kök K-T-B'dir; böylece on biçim oluşur. Her desen için iki biçim belirtilir: geçmiş ve şimdiki zaman; Arap kitaplarında ölçü "ağırlık" olarak adlandırılır çünkü morfolojik ölçü F-A-L kök harflere karşılık gelir.
@@ -20,7 +20,7 @@ Her ölçü için tablo, geçmiş ve bugünkü biçimini, K-T-B'den örneğini, 
 | II | faʿʿala / yufaʿʿilu (fiil / yapar) | kattaba / yukattibu (yazar / yazar) | Geçişlilik veya çarpma ("yazdır; fark yarat") | s. 491 | s. 31 |
 | III | fāʿala / yufāʿilu (özne/özne) | kātaba / yukātibu (yazar/yazarlar) | Başkalarına katılmak veya onlara yönelmek ("Elçi") | s. 503 | s. 32 |
 | IV | afʿala / yufʿilu (Yapıyorum / yapıyorum) | aktaba / yuktibu (Yazarım / yazarım) | Geçişlilik ("Umarım; onu yazdırırım") | s. 515 | s. 34 |
-| V | tafaʿʿala / yatafaʿʿalu (tafa'āl' / yatafāʿَّلُ) | takattaba / yatakattabu (تتَتَّ / yāttaktub) | İkinciye itaat veya yansıma ("fark oldu") | s. 530 | s. 36 |
+| V | tafaʿʿala / yatafaʿʿalu (yapmak / yapmak) | takattaba / yatakattabu (yazmak / yazmak için) | İkinciye itaat veya yansıma ("fark oldu") | s. 530 | s. 36 |
 | VI | tafāʿala / yatafāʿalu (etkileşimde bulunan/etkileşimli) | takātaba / yatakātabu (karşılıklı/karşılıklı) | Exchange ("birbirine yazma") | s. 543 | s. 38 |
 | VII | infaʿala / yanfaʿilu (tepkiye / tepki vermek) | inkataba / yankatibu (yazmak / yazmak üzere) | İlk'e yarı-pasif itaat ("yazdı; yazdı") | s. 555 | s. 40 |
 | VIII | iftaʿala / yaftaʿilu (icat etmek / uydurmak) | iktataba / yaktatibu (yazmak / yazmak) | Yansıma veya yarı-pasif ("kopyala; kaydet, abone ol") | s. 565 | s. 41 |

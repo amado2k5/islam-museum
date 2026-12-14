@@ -2,14 +2,14 @@
 id: work/quran-en-kreole-nahaboo
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/quran-en-kreole-nahaboo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/work/quran-en-kreole-nahaboo.md}
 ---
 
 # Mauritius Kreolcesiyle Kur'an, Hussein Nahabo tarafından
 
 ## Özet
-Kur'an'ın anlamlarının Mauritius Kreol'üne, yani Mauritius adasında günlük yaşamın diline çevirisi, Hussein Nahabu tarafından yazılan ve 1983'ten itibaren bölüm halinde yayımlanmıştır. {cite:gloqur-nahaboo-mauritius}
+[[work/quran|Kur'an'ın]] anlamlarının Mauritius adasında günlük yaşamın dili olan Mauritius Kreol'üne çevirisi, Hussein Nahabu tarafından yazılmış ve 1983'ten itibaren bölüm halinde yayımlanmıştır. {cite:gloqur-nahaboo-mauritius}
 
 ## Çevirici
 Nahabo 1920 ile 2000 yılları arasında yaşadı, Korebib'de başarılı bir diş hekimiydi ve Birleşik Krallık Kraliyet Cerrahlar Koleji'nden diş hekimliği bursu alan ilk Mauritiuslu oldu. Joanna Pink onu dindar ve vaaz vermeye hevesli biri olarak tanımladı; Arapça çalıştı ve ardından Riyad'a giderek ustalaştı; burada Mahmoud Babelli ile birlikte tamamladığı ünlü bir Fransızca çeviriyi incelemesi için görevlendirildi, ancak bu hiç yayımlanmadı. {cite:gloqur-nahaboo-mauritius}

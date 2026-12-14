@@ -2,8 +2,8 @@
 id: course/ca-on-g12-avi4e-b-1
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/course/ca-on-g12-avi4e-b-1.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-14, source: content/ar/course/ca-on-g12-avi4e-b-1.md}
 ---
 
 ## Ringkasan
@@ -16,10 +16,10 @@ Tulis satu kalimat untuk setiap catatan untuk apa pekerjaan itu digunakan, lalu 
 Lihat dari mana bahan dan keterampilan itu berasal, siapa nama yang disebutkan, siapa yang hadir dan siapa yang keluar. Bandingkan satu kasus dengan pekerjaan yang Anda kenal dari komunitas Anda.
 
 ## Memperdalam
-Lihatlah dinding kubahnya. Ensiklopedia Islam menyatakan bahwa [[building/dome-of-the-rock|Kubah Batu]] dihiasi dengan marmer, mozaik, dan panel perunggu berlapis emas. Kubah tersebut dilapisi emas di bagian luar, dan dinding luarnya sebagian besar dilapisi mozaik {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336}. Sebagian besar dekorasi eksterior telah dihilangkan, sementara bagian dalam masih menyerupai bentuk aslinya dalam amplop mosaik berkilauan, menampilkan desain botani dan geometris serta dekorasi mahkota dan perhiasan kerajaan {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336} yang tidak biasa. Sebuah prasasti panjang berupa kubus mosaik emas membentang di sepanjang sisi lengkungan segi delapan; prasasti ini mencatat konstruksi pada tahun 72 H / 691-692 M dan mencakup banyak ayat Al-Qur'an {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336}.
+Lihatlah dinding kubahnya. Ensiklopedia Islam menyatakan bahwa [[building/dome-of-the-rock|Kubah Batu]] dihiasi dengan marmer, mozaik, dan panel perunggu berlapis emas. Kubah tersebut dilapisi emas di bagian luar, dan dinding luarnya sebagian besar dilapisi mosaik {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336}. Sebagian besar dekorasi eksterior telah dihilangkan, sementara bagian dalam masih menyerupai bentuk aslinya dengan penutup mosaik berkilauan, menampilkan desain botani dan geometris serta dekorasi mahkota dan perhiasan kerajaan {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336} yang tidak biasa. Sebuah prasasti panjang berupa kubus mosaik emas membentang di sepanjang sisi lengkungan segi delapan; prasasti ini memperkirakan konstruksi pada tahun 72 H / 691-692 M dan mencakup banyak ayat Al-Qur'an {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336}.
 
 ## kesalahan umum
-Beberapa orang menyebut kubah itu masjid Omar. Penulis artikel ini menganggap narasi yang menghubungkan Khalifah [[person/umar-ibn-al-khattab|Umar]] dengan tempat itu sebagai legenda {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336} {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 362}.
+Beberapa menyebut kubah ini sebagai Masjid Umar. Penulis artikel tersebut mempertimbangkan narasi yang menghubungkan Khalifah [[person/umar-ibn-al-khattab|Umar]] dengan legenda tempat {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 336} {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 362}.
 
 ## Bagaimana kita tahu?
 Kubus mosaik emas dapat diuji. Nadine Shebell menganalisis daun emas pada 21 lobus dari Damaskus dan 9 lobus dari Khirbet al-Minya, menemukan kandungan emas antara 77% dan 97%, yang jauh lebih rendah dibandingkan koin emas Bizantium awal dan Umayyah di Levant, dan kandungan peraknya lebih tinggi {cite:schibille-islamic-glass-2022 p. 98}. Proporsi platinum dan paladium terhadap emas menunjukkan bahwa emas koin berasal dari sumber umum yang berbeda dari emas koin {cite:schibille-islamic-glass-2022 p. 99}. Penulis menyarankan bahwa para pengrajin menggunakan emas alami yang belum dimurnikan karena kertas batu tidak membutuhkan kemurnian emas koin, dan emas alami lebih murah {cite:schibille-islamic-glass-2022 p. 99}. Lobusnya berasal dari Masjid Umayyah dan Khirbet al-Minya, bukan dari kubahnya.
@@ -28,9 +28,9 @@ Kubus mosaik emas dapat diuji. Nadine Shebell menganalisis daun emas pada 21 lob
 Schipel menyarankan bahwa emas pada kubus mosaik kurang murni dibandingkan emas koin karena lobus tidak membutuhkan kemurnian emas koin. Berikan alasan, dan jawab keberatan yang tidak bisa dibedakan dengan melihat: apakah penting, dalam apa yang dilihat pengunjung dan diinginkan gembala, seberapa murni emas itu?
 
 ## Ke museum
-- [[building/dome-of-the-rock|Kubah Batu]]: mozaiknya, ukiran, dan deskripsinya.
+- [[building/dome-of-the-rock|Dome of the Rock]]: mosaiknya, ukirannya, dan deskripsinya.
 - [[concept/gold-leaf-glass-tesserae|Lobus mosaik kaca berlapis emas]]: analisis emas.
-- [[invention/tiraz|Gaya]]: pita yang tertulis pada pakaian, yang merupakan babak ketiga dalam pelajaran ini.
+- [[invention/tiraz|Gaya]]: pita yang tertulis pada pakaian, yang merupakan karya ketiga dalam pelajaran ini.
 
 ## Coba ini
-Bacalah log [[building/dome-of-the-rock|Dome of the Rock]], log [[concept/gold-leaf-glass-tesserae|blok mosaik kaca berlapis emas]], dan log model. Tulis satu kalimat untuk masing-masing tentang tujuan, satu kalimat tentang material yang disebutkan dalam log, dan satu kalimat tentang masyarakat yang menciptakannya.
+Baca log [[building/dome-of-the-rock|Kubah Batu]] catat [[concept/gold-leaf-glass-tesserae|blok mosaik kaca berlapis emas]] dan catat [[invention/tiraz|gaya]]. Tulis satu kalimat untuk masing-masing, satu kalimat tentang bahan yang disebutkan dalam log, dan satu kalimat tentang komunitas yang mereka ciptakan.

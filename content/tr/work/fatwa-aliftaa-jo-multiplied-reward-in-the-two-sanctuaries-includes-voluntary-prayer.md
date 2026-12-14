@@ -2,13 +2,13 @@
 id: work/fatwa-aliftaa-jo-multiplied-reward-in-the-two-sanctuaries-includes-voluntary-prayer
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-multiplied-reward-in-the-two-sanctuaries-includes-voluntary-prayer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/work/fatwa-aliftaa-jo-multiplied-reward-in-the-two-sanctuaries-includes-voluntary-prayer.md}
 ---
 
 ## Özet
 
-İki Müdarrik Cami'de namaz kılmanın ödülünün gönüllü namazları da içerecek şekilde iki katına çıkarılması sorusuna gelince, [[group/general-iftaa-department-jordan|Ürdün Genel Fetva Dairesi]], iki Müdarrik Cami'de namaz için verilen ödülün iki katına çıkarılmasının, hadisleri yaymak amacıyla zorunlu ve gönüllü namazlar arasında ayrım yapmadığını ve haram içindeki her yerde namaz kılmayı da kapsadığını yanıtladı. {cite:aliftaa-jo fatwa 4523}
+İki Kutsal Cami'de namaz için verilen ödülün gönüllü namazları da içerecek şekilde iki katına çıkarılması sorusuna ilişkin bir soruya ise, [[group/general-iftaa-department-jordan|Ürdün Genel Fetva Dairesi]] yanıtladı: İki Müvadim Cami'de namaz için verilen ödülün iki katına çıkarılmasının, yaygın hadisler nedeniyle zorunlu ve gönüllü namazlar arasında ayrım yapmadığını, Haram içinde her yerde namaz kılmayı da kapsadığını belirtti. {cite:aliftaa-jo fatwa 4523}
 
 ## Soru
 
@@ -16,7 +16,7 @@ Soru soran kişi, Mekke ve Medine'nin Haram'ında namaz kılmanın ödülünün 
 
 ## Cevap
 
-Panel, iki Müshim'deki çift ödül hadislerinde zorunlu ve gönüllü hadisler arasında bir fark olmadığını, bu nedenle özgün hadislerin genel ve genel olduğunu belirtmiştir; bu nedenle kanıt olmadan kısıtlamak veya belirtmek mümkün değildir. Al-Majmu' (8/476) [[work/al-majmu-sharh-al-muhadhdhab|eserinde Al-Nawawi'nin]] alıntısında, Şafii okulunun Mekke ve Medine camilerinde namaz tercihinin hem zorunlu hem de gönüllü namazlar için geçerli olduğunu savunduğunu belirtmiştir. {cite:aliftaa-jo fatwa 4523} Çift ödülün Mescid'de veya Haram içinde herhangi bir yerde namaz kılanlara uygulandığını belirtmiştir. Al-Sharwani'nin [[work/tuhfat-al-muhtaj|Tuhfat Al-Muhtac (]] 10/95) kenar notlarında en doğru görüşün, zayıflamanın tüm haram için geçerli olduğu ve sadece cami veya Mekke ile sınırlı olmadığı belirtilmiştir. {cite:aliftaa-jo fatwa 4523}
+Panel, iki Mescid'de çift ödül ile ilgili hadislerde zorunlu ve gönüllü hadisler arasında fark olmadığını, bunun nedeniyle, gerçek hadislerin genel ve genel olduğunu ve bu nedenle kanıt olmadan kısıtlanmasının veya belirtilmesinin mümkün olmadığını yanıtladı. [[person/al-nawawi|Al-Nawawi]]'[[work/al-majmu-sharh-al-muhadhdhab|Al-Majmu']] (8/476) adlı eserinde Şafii mezhebinin Mekke ve Medine camilerinde namaz tercihinin hem zorunlu hem de gönüllü namazlar için geçerli olduğunu savunduğunu aktardı. {cite:aliftaa-jo fatwa 4523} Çift namazın Mescid'de veya Haram'ın herhangi bir yerinde namaz kılanlar için geçerli olduğunu söyledi. El-Şervani'nin [[work/tuhfat-al-muhtaj|Tuhfat el-Muhtac]] (10/95) üzerine kenar notlarında alıntı yaptım; En-Nevavi'ye göre en doğru görüş, zayıflamanın tüm Haram için geçerli olduğu, sadece cami veya Mekke ile sınırlı olmadığıdır. {cite:aliftaa-jo fatwa 4523}
 
 ## Bu albüm hakkında
 

@@ -2,13 +2,13 @@
 id: work/fatwa-aliftaa-jo-a-free-wheel-of-fortune-prize-draw
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-a-free-wheel-of-fortune-prize-draw.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/work/fatwa-aliftaa-jo-a-free-wheel-of-fortune-prize-draw.md}
 ---
 
 ## Özet
 
-Ürdün Genel Fetva Dairesi, şirketin müşteriye ücretsiz girişin kabul edilebilir olduğunu ve bu durumda tüccardan bir hediye olduğunu yanıtladığı bir kader çarkı hakkında bir soru. {cite:aliftaa-jo fatwa 4307}
+[[group/general-iftaa-department-jordan|Ürdün Genel Fetva Dairesi]] cevapladığı bir kader çarkı sorusu, girişin ücretsiz olması, şirket tarafından müşteriye verilmesi, ardından tüccardan bir hediye olması gerektiği yönünde cevap vermiştir. {cite:aliftaa-jo fatwa 4307}
 
 ## Soru
 

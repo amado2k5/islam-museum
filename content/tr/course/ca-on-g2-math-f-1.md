@@ -2,8 +2,8 @@
 id: course/ca-on-g2-math-f-1
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/course/ca-on-g2-math-f-1.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/course/ca-on-g2-math-f-1.md}
 ---
 
 ## Özet
@@ -16,15 +16,15 @@ Oyun paralarını kullanarak mümkün olduğunca çok şekilde 50 cent kazanın 
 İki yönteminizi alın ve aynı değere sahip olduklarını doğrulayın. Ve her şeyi tekrar etmeden nasıl bildiğinizi söyleyin.
 
 ## derinleşmek
-Malik bin Anas [[person/malik-ibn-anas|, Medine'de "Al-Muwatta"]] {cite:muwatta-maruf-1997}) adlı bir kitap [[work/muwatta-malik|derlemiştir]]. Metinlerinden birinde Malik şöyle der: Vaaz kürsüsünde çeyrek dinardan az yemin eden kimseyi görmüyorum, bu da üç dirhem {cite:muwatta-maruf-1997 p.271}. Miktarı nasıl adlandırdığına bakın. İki şekilde söylüyor: çeyrek dinar ve üç dirhem {cite:muwatta-maruf-1997 p.271}.
+[[person/malik-ibn-anas|Malik ibn Anas]] Medine'de '[[work/muwatta-malik|Al-Muwatta]]' {cite:muwatta-maruf-1997} adlı bir kitap derlemiştir. [[passage/muwatta-22-2131|metinlerinden birinde]] Malik şöyle der: Kimsenin vaaz kürsüsünde çeyrek dinardan az bir miktara yemin ettiğini görmüyorum, bu üç dirhem {cite:muwatta-maruf-1997 p.271}. Miktarı nasıl adlandırdığına bakın. Bunu iki şekilde söyler: çeyrek dinar ve üç dirhem {cite:muwatta-maruf-1997 p.271}.
 
 ## Bunu düşünün
 Sıranızda, farklı para kombinasyonlarıyla bir miktar kazanırsınız. İki farklı para birimi kombinasyonunun aynı miktara eşit olabileceğini bilmek neden faydalı?
 
 ## Müzeye
-- [[passage/muwatta-22-2131|Al-Muwatta 2131]]: Malik'in toplamı yaklaşık çeyrek dinar ve üç dirhemdir.
-- [[work/muwatta-malik|Al-Muwatta]]: Malik'in Medine'de derlediği kitap.
-- [[person/malik-ibn-anas|Malik ibn]] Anas: kitabın yazarı.
+- [[passage/muwatta-22-2131|Al-Muwatta 2131]]: Sahibi toplamı çeyrek bir dinar ve üç dirhem için.
+- [[work/muwatta-malik|Al-Muwatta'nın]]: Malik'in Medine'de topladığı kitap.
+- [[person/malik-ibn-anas|Malik ibn Anas]]: Kitabın yazarı.
 
 ## Bunu dene
 "Al-Muwatta 2131" kaydını okuyun. Beğendiğiniz miktarı sent cinsinden girin ve oluşturmak için iki farklı madeni para kombinasyonuna bakın.
