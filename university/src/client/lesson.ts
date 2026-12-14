@@ -54,8 +54,15 @@ export function initLesson(): void {
   if (notes) { notes.value = state.notes[L.key] || ""; notes.addEventListener("input", () => { if (notes.value.trim()) state.notes[L.key] = notes.value; else delete state.notes[L.key]; save(true); const s = $("[data-notes-saved]"); if (s) s.textContent = t("js.saved"); }); }
   const tf = $<HTMLInputElement>("[data-terms-find]");
   tf?.addEventListener("input", () => { const q = tf.value.toLowerCase(); for (const r of $$(".st-right .gl-row")) r.hidden = !!q && !r.textContent!.toLowerCase().includes(q); });
-  // A citation number opens the Sources tab.
-  for (const a of $$<HTMLAnchorElement>("a.cite")) a.addEventListener("click", () => { ($(".tabs [data-tab='sources']") as HTMLButtonElement | null)?.click(); });
+  // A citation number opens the Sources tab and keeps the reader where they are (the link still jumps to the
+  // main Sources section without JavaScript). On narrow screens the panel is an overlay, so open it too.
+  for (const a of $$<HTMLAnchorElement>("a.cite")) a.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    ($(".tabs [data-tab='sources']") as HTMLButtonElement | null)?.click();
+    if (!wide.matches) studio.classList.add("show-right");
+    else if (state.prefs.right === false) { state.prefs.right = true; save(true); apply(); }
+  });
 
   // Which section is on screen, and which have been read.
   const seen = new Set<string>();

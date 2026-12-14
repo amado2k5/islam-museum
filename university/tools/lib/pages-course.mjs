@@ -203,7 +203,8 @@ function reportHref(c, m, l, lang) {
 export function lessonPage(site, lang, c, l) {
   const T = site.T(lang);
   const s = c.spec;
-  const tl = l.tr?.[lang];
+  // Empty translation files must use the existing labelled fallback, never an empty outline.
+  const tl = l.tr?.[lang]?.sections?.length ? l.tr[lang] : undefined;
   const R = renderLesson(tl ? { ...l, parsed: tl } : l, T);
   const m = s.modules.find((x) => x.n === l.module);
   const i = c.lessons.findIndex((x) => x.id === l.id);

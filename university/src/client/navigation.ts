@@ -7,16 +7,6 @@ export function revealLink(link: HTMLElement): void {
 }
 
 export function initNavigation(): void {
-  const root = document.documentElement;
-  const bars = [...document.querySelectorAll<HTMLElement>("header.top, .st-bar, .jump, .ls-bar")];
-  function measure() {
-    const height = bars.reduce((h, el) => h + (getComputedStyle(el).position === "sticky" ? el.offsetHeight : 0), 0);
-    root.style.setProperty("--anchor-offset", height + 12 + "px");
-  }
-  measure();
-  const observer = new ResizeObserver(measure);
-  bars.forEach(el => observer.observe(el));
-
   const nav = document.getElementById("nav"), toggle = document.querySelector<HTMLButtonElement>(".nav-toggle");
   if (nav && toggle) {
     const setOpen = (on: boolean) => {

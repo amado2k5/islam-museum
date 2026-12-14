@@ -1,12 +1,33 @@
 // Entry point. Pages read without this file; it adds the learner's record, the interactive exercises,
 // the explorer's highlighting and the dashboards.
 import { load, state, save, onChange } from "./store";
-import { loadCatalog, paint, $, $$, lang } from "./model";
+import { loadCatalog, paint, $, $$, lang, cat, t, toast } from "./model";
 
 import { initNavigation } from "./navigation";
 
 const page = document.documentElement.dataset.page || "";
 initNavigation();
+
+// Keep anchor jumps clear of the sticky header and, on course and lesson pages, the sticky bar under it.
+// Its height varies with the language and the viewport, so measure the real elements instead of assuming 60px.
+function setScrollOffset(): void {
+  const top = document.querySelector<HTMLElement>(".top");
+  if (!top) return;
+  const secondary = document.querySelector<HTMLElement>(".jump, .st-bar, .ls-bar");
+  const set = (): void => {
+    const subH = secondary && getComputedStyle(secondary).position === "sticky" ? secondary.getBoundingClientRect().height : 0;
+    document.documentElement.style.setProperty("--anchor-offset", `calc(${Math.round(top.getBoundingClientRect().height + subH)}px + 1rem)`);
+  };
+  set();
+  if ("ResizeObserver" in window) {
+    const ro = new ResizeObserver(set);
+    ro.observe(top);
+    if (secondary) ro.observe(secondary);
+  }
+  addEventListener("resize", set);
+  document.fonts?.ready.then(set).catch(() => {});
+}
+setScrollOffset();
 
 function chrome(): void {
   const THEMES = ["light", "dark", "sepia"];
@@ -42,7 +63,6 @@ async function boot(): Promise<void> {
     if (btn && "serviceWorker" in navigator && "caches" in window) {
       btn.hidden = false;
       btn.addEventListener("click", async () => {
-        const { cat, t, toast } = await import("./model");
         const code = btn.dataset.offline!; const c = cat.courses[code]; if (!c) return;
         btn.disabled = true; btn.textContent = t("js.saving") + "…";
         const urls = [`/${lang}/courses/${code}/`, ...c.l.filter((l) => l[2]).map((l) => `/${lang}/courses/${code}/${l[0]}/`)];

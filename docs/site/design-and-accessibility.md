@@ -43,6 +43,7 @@ Rules:
 - The search pill and the theme toggle always stay visible outside the menu.
 - The collapse needs JavaScript, so it is gated on `html.js`. The class is added by the first inline script in `BaseLayout.astro`. Without JS the nav is simply visible.
 - The decorative `·` separator inside the nav is `aria-hidden` and is hidden in the phone menu.
+- The sticky bar wraps to different heights as labels and viewports change, so in-page jumps must not assume one height: `shell.js` measures the header and any secondary sticky bar (the world index, a course lesson's steps) and sets the root's `scroll-padding-top` to their bottom plus the 2rem gap, keeping anchor targets, `scrollIntoView()` and keyboard focus below the bars (WCAG 2.2 2.4.11). It also exposes `--topbar-h` and `--subnav-h` so those page-level bars stick at the measured height instead of a hard-coded top.
 
 If you add a nav item, add it to `WINGS` or the explicit list in `BaseLayout.astro`. Keep the list short, or the phone menu gets long.
 

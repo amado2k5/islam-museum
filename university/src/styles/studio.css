@@ -55,7 +55,7 @@
 .ls-evidence { position: sticky; top: calc(var(--top) + 64px); max-height: calc(100vh - var(--top) - 80px); overflow: auto; padding: 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); font-size: .92rem; }
 .ls-ev-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
 .ls-ev-head h2 { font-size: 1.15rem; margin: 0; }
-.ls-src { padding: 12px 0; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
+.ls-src { padding: 12px 0; border-top: 1px solid var(--line); } .ls-evidence .ls-src, .ls-drawer .ls-src { scroll-margin-top: 80px; }
 .ls-src h3 { font-size: 1rem; margin: 0 0 .3em; }
 .ls-srcn { display: inline-flex; justify-content: center; min-width: 22px; padding: 0 5px; border-radius: 6px; background: var(--paper-2); font-size: .8rem; }
 .ls-src.ls-hl { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 6px; }
