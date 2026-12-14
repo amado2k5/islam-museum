@@ -5,6 +5,27 @@ import { loadCatalog, paint, $, $$, lang } from "./model";
 
 const page = document.documentElement.dataset.page || "";
 
+// Keep anchor jumps clear of the sticky header and, on course and lesson pages, the sticky bar under it.
+// Its height varies with the language and the viewport, so measure the real elements instead of assuming 60px.
+function setScrollOffset(): void {
+  const top = document.querySelector<HTMLElement>(".top");
+  if (!top) return;
+  const secondary = document.querySelector<HTMLElement>(".jump, .st-bar, .ls-bar");
+  const set = (): void => {
+    const subH = secondary && getComputedStyle(secondary).position === "sticky" ? secondary.getBoundingClientRect().height : 0;
+    document.documentElement.style.scrollPaddingTop = `calc(${Math.round(top.getBoundingClientRect().height + subH)}px + 1rem)`;
+  };
+  set();
+  if ("ResizeObserver" in window) {
+    const ro = new ResizeObserver(set);
+    ro.observe(top);
+    if (secondary) ro.observe(secondary);
+  }
+  addEventListener("resize", set);
+  document.fonts?.ready.then(set).catch(() => {});
+}
+setScrollOffset();
+
 function chrome(): void {
   const THEMES = ["light", "dark", "sepia"];
   $<HTMLButtonElement>("[data-theme-toggle]")?.addEventListener("click", () => {

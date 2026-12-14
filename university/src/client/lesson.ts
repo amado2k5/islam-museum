@@ -46,17 +46,32 @@ export function initLesson(): void {
   if (notes) { notes.value = state.notes[L.key] || ""; notes.addEventListener("input", () => { if (notes.value.trim()) state.notes[L.key] = notes.value; else delete state.notes[L.key]; save(true); const s = $("[data-notes-saved]"); if (s) s.textContent = t("js.saved"); }); }
   const tf = $<HTMLInputElement>("[data-terms-find]");
   tf?.addEventListener("input", () => { const q = tf.value.toLowerCase(); for (const r of $$(".st-right .gl-row")) r.hidden = !!q && !r.textContent!.toLowerCase().includes(q); });
-  // A citation number opens the Sources tab.
-  for (const a of $$<HTMLAnchorElement>("a.cite")) a.addEventListener("click", () => { ($(".tabs [data-tab='sources']") as HTMLButtonElement | null)?.click(); });
+  // A citation number opens the Sources tab and keeps the reader where they are (the link still jumps to the
+  // main Sources section without JavaScript). On narrow screens the panel is an overlay, so open it too.
+  for (const a of $$<HTMLAnchorElement>("a.cite")) a.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    ($(".tabs [data-tab='sources']") as HTMLButtonElement | null)?.click();
+    if (!wide.matches) studio.classList.add("show-right");
+    else if (state.prefs.right === false) { state.prefs.right = true; save(true); apply(); }
+  });
 
   // Which section is on screen, and which have been read.
   const seen = new Set<string>();
   const steps = new Map($$<HTMLAnchorElement>(".step[data-step]").map((a) => [a.dataset.step!, a]));
   const outline = new Map($$<HTMLAnchorElement>(".lo a[data-step]").map((a) => [a.dataset.step!, a]));
+  const stepBar = $<HTMLElement>(".steps");
+  // Bring the active step into the horizontal step bar only. Calling scrollIntoView() here would scroll the
+  // page too: the sticky bar sits inside the root scroll-padding area, so every section change yanks the page up.
+  const centerStep = (a: HTMLAnchorElement | undefined): void => {
+    if (!a || !stepBar) return;
+    const r = a.getBoundingClientRect(), b = stepBar.getBoundingClientRect();
+    stepBar.scrollLeft += (r.left - b.left) - (stepBar.clientWidth - r.width) / 2;
+  };
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
       const k = (e.target as HTMLElement).dataset.section!;
-      if (e.isIntersecting) { seen.add(k); for (const [key, a] of steps) { a.classList.toggle("now", key === k); a.classList.toggle("seen", seen.has(key)); } for (const [key, a] of outline) a.classList.toggle("now", key === k); steps.get(k)?.scrollIntoView({ block: "nearest", inline: "center" }); }
+      if (e.isIntersecting) { seen.add(k); for (const [key, a] of steps) { a.classList.toggle("now", key === k); a.classList.toggle("seen", seen.has(key)); } for (const [key, a] of outline) a.classList.toggle("now", key === k); centerStep(steps.get(k)); }
     }
   }, { rootMargin: "-30% 0px -60% 0px" });
   for (const s of $$(".ls[data-section]")) io.observe(s);

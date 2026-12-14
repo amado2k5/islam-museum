@@ -62,7 +62,7 @@ html[dir="rtl"] .cx-where { font-family: var(--ar-body); }
 .cx-where .cx-dots { display: inline-flex; gap: 5px; }
 .cx-where .cx-dot { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid #e6d5b8; }
 .cx-where .cx-dot.on { background: var(--gold); border-color: var(--gold); }
-.cx-steps { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-bottom: 22px; }
+.cx-steps { position: sticky; top: var(--topbar-h, 90px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-bottom: 22px; }
 .cx-steps ol { list-style: none; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 0 18px; }
 .cx-steps a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 0; white-space: nowrap; font-family: var(--sans); font-size: .88rem; color: var(--fg); text-decoration: none; border-bottom: 3px solid transparent; }
 html[dir="rtl"] .cx-steps a { font-family: var(--ar-body); font-size: .95rem; }
@@ -86,12 +86,12 @@ html[dir="rtl"] .cx-rail-t { font-size: .88rem; letter-spacing: 0; }
 .cx-rail-l a.is-done .cx-num { background: var(--gold); color: #0a2533; }
 @media (min-width: 1080px) {
   .cx-layout { grid-template-columns: minmax(0, 760px) minmax(220px, 280px); }
-  .cx-rail { position: sticky; top: 64px; }
+  .cx-rail { position: sticky; top: calc(var(--topbar-h, 90px) + var(--subnav-h, 45px) + 12px); }
 }
 
 /* ---- lesson: the thread ---- */
 .cx-loop { max-width: 760px; }
-.cx-step { scroll-margin-top: 64px; margin-bottom: 30px; }
+.cx-step { margin-bottom: 30px; }
 .cx-step > h2 { display: flex; align-items: baseline; gap: 10px; }
 .cx-step > h2 i { font-style: normal; font-family: var(--sans); font-size: .85rem; font-weight: 700; color: var(--gold-text); border: 1.5px solid var(--gold); border-radius: 50%; width: 26px; height: 26px; display: inline-grid; place-items: center; flex: none; transform: translateY(-2px); }
 .cx-brief { font-size: 1.12rem; }
