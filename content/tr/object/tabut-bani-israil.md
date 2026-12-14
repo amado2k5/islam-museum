@@ -2,12 +2,12 @@
 id: object/tabut-bani-israil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/tabut-bani-israil.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/object/tabut-bani-israil.md}
 ---
 ## Özet
-Sandık, İsrailoğulları'na ait bir sandıktır. El-Bakarah [[passage/quran-2-248|248 ayetinde]], sandık Rablerinden gelen huzuru ve [[person/musa|Musa]] ile [[person/harun|Harun'un ailesinin geride bıraktıklarının bir kalıntısını]] içerdiğini, Talut'un saltanatının işaretinin ise onu melekler tarafından onlara getireceği belirtilir. {cite:qisas-al-anbiya-ibn-kathir-iqra-ebook scan p. 585} Kur'an içinde ne olduğunu saymaz, bu yüzden yorumcuların 'huzur' ve 'diğerleri' konusundaki görüşleri çoktur. Bu kayıt, yazarına atfedilen her ifadeyi belirtir.
+Sandık, İsrailoğulları'na ait bir kutudur. Al-Baqarah ayeti [[passage/quran-2-248|Al-Baqarah 248 ayetinde]], Tanrılarından gelen huzur ve [[person/musa|ailesinin Musa]] ile [[person/harun|Aaron]] ailesinin bıraktığı bir kalıntı olduğunu ve Talut'un saltanatının işaretinin, onu melekler tarafından onlara getireceği belirtilir. {cite:qisas-al-anbiya-ibn-kathir-iqra-ebook scan p. 585} Kur'an içinde ne olduğunu saymaz, bu yüzden yorumcuların 'huzur' ve 'geri kalan' hakkında birçok görüşü vardır. Bu kayıt, yazarına atfedilen her ifadeyi belirtir.
 
 ## Ark ve Kitap Ahli arasında tanımı
 İbn Kathir, Kitap Ahli'nden Tanrı'nın Musa'ya "Zaman Kubbesi"ni yapmasını emrettiğini; bu tabut şimşaz ağacından yapılmış, iki buçuk arşin uzunluğunda, iki arşin genişliğinde ve bir buçuk arşın yüksekliğinde, içi ve dışı saf altınla kaplı, köşelerinde dört halka ve kenarlarında kanatlı iki melek şeklinde iki altın kerubi olan "Basliyal" adlı bir adam tarafından yapıldığını bildirir. Sonra bu Sandığın "Allah en iyisini bilir" diye ayarda bahsedildiğini belirtir. {cite:qisas-al-anbiya-ibn-kathir-iqra-ebook scan p. 509} Musa'nın Sandığın yanında durduğu ve Tanrı'nın ona bulut sütunundan konuştuğu belirtilir. {cite:qisas-al-anbiya-ibn-kathir-iqra-ebook scan p. 510} Bu tanım Kitap Ahlileri tarafından aktarılmıştır ve ayette bahsedilen Sandık'a atfedilen İbn Kathir'in görüşüdür.

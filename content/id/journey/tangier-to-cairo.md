@@ -2,12 +2,12 @@
 id: journey/tangier-to-cairo
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/journey/tangier-to-cairo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-13, source: content/ar/journey/tangier-to-cairo.md}
 ---
 
 ## Ringkasan
-Rute Ibn Battuta dari Maroko ke [[place/cairo|Kairo]], seperti yang diceritakan di awal perjalanannya. Disebutkan bahwa ia lahir di [[place/tanja|Tangier]], kemudian memulai perjalanan di [[place/tlemcen|Tlemcen]] {cite:rihla-ibn-battuta-1958 pp.5–19}.
+Rute [[person/ibn-battuta-muhammad|Ibn Battuta]] dari Maroko ke [[place/cairo|Kairo]] seperti yang ia ceritakan dalam perjalanan awalnya. Disebutkan bahwa ia lahir di [[place/tanja|Tangier,]], dan kemudian memulai rute [[place/tlemcen|Tlemcen]] {cite:rihla-ibn-battuta-1958 pp.5–19}.
 
 ## Jalur
 Ia tiba di Tlemcen dan ditemani oleh Rasulli, Raja Ifriqiya, yang mengikuti mereka hingga Miliana {cite:rihla-ibn-battuta-1958 p.5}. Ia kemudian melewati Aljir dan Bejaia {cite:rihla-ibn-battuta-1958 p.5}, Konstantinus dan Bourne {cite:rihla-ibn-battuta-1958 p.6}, lalu Tunis, di mana ia tinggal dan menyaksikan Idul Fitri dan pergi di akhir Dhu al-Qi'dah {cite:rihla-ibn-battuta-1958 pp.6–7}.

@@ -2,13 +2,13 @@
 id: person/ziryab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ziryab.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/ziryab.md}
 ---
 ## Özet
 
-Ebu el-Hasan Ali bin Nafi', Ziryab, Bağdat, Kayruan ve Kordoba ile ilişkilendirilen bir müzisyendir; şarkı söyleme ve ud inceliği anlatımları ona atfedilir ve geniş imajı, eski raporları sonraki idealist biyografiden {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} {cite:reynolds-ziryab-2008 pp.155–158,166} ayırmayı gerektirir. İslam Ansiklopedisi doğum yeri ve tarihini kaydetmez; Kordoba'ya gelişini 822 yılında, ölümünü ise 238 Hicri/852 olarak belirtir; bu sayfa önceki desteklenmeyen eğitim metninin {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} tam doğum yılını belirtmez.
+Ebu el-Hasan Ali ibn Nafi', Ziryab, Bağdat, Kairouan ve [[place/cordoba|Kordoba ile bağlantılı bir müzisyendir]]; şarkı söyleme ve ud inceliği anlatımları ona atfedilir ve geniş imajı, eski raporların geç idealist biyografiden {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} ayrılmasını gerektirir {cite:reynolds-ziryab-2008 pp.155–158,166}. İslam Ansiklopedisi doğum yeri ve tarihini kaydetmez, Kordoba'ya gelişini 822 yılında, ölümünü ise 238 Hicri/852 yılına yerleştirir; bu sayfa, önceki desteklenmeyen eğitim metninden {cite:tdv-ziryab-arslan-erkocoglu pp.464–465} tam doğum yılı belirtilmemiştir.
 
 ## Öğrenme ve Yolculuk
 
@@ -16,7 +16,7 @@ Biyografi, İbrahim el-Mevsili ve İshaq'tan öğrendiklerini, ardından Ziyadat
 
 ## Ud ve Eğitim
 
-[[invention/ziryab-fifth-string|Beşinci tel anlatımında]], Al-Maqri üçgen ile ikili arasında kırmızı bir ip ekler ve bunu karışımlar benzetmesi içinde ruhla bağlar; ayrıca Ziryab'a ahşap yerine kartal tüylerinden yapılmış bir raf atfeder {cite:nafh-tib-maqqari v.3 pp.126–127}. Bu ne ud icadı ne de tam boyut ve hassasiyetle yeniden inşa edilmiştir {cite:nafh-tib-maqqari v.3 p.126}. İslam Ansiklopedisi, ritim, konuşma, melodi ve ince icranın kademeli öğretisinden bahseder, bu yüzden insanı tel sayısına indirgemeyiz {cite:tdv-ziryab-arslan-erkocoglu pp.464–465}.
+Beşinci telin [[invention/ziryab-fifth-string|'inde]] El-Maqri, üçgen ile ikili arasında kırmızı bir ip ekler ve bunu karışımlar benzetmesi içinde ruha bağlar; ayrıca Ziryab'a ahşap yerine kartal tüylerinden yapılmış bir raf atfeder {cite:nafh-tib-maqqari v.3 pp.126–127}. Bu ne ud icadı ne de tam boyut ve kontrolün yeniden inşası {cite:nafh-tib-maqqari v.3 p.126}. İslam Ansiklopedisi, ritim, konuşma, melodi ve ince icranın kademeli öğretisinden bahseder, bu yüzden insanı tellerin sayısına indirgemeyiz {cite:tdv-ziryab-arslan-erkocoglu pp.464–465}.
 
 ## Yataklar ve Karolar
 

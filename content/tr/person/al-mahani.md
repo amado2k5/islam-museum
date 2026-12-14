@@ -2,8 +2,8 @@
 id: person/al-mahani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-mahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/person/al-mahani.md}
 ---
 ## Özet
 İbn al-Nadim'e göre, numeroloji ve mühendis alimlerinden biri olan Ebu Abdullah Muhammed bin İsa el-Mahani. {cite:fihrist-ibn-al-nadim p. 375,371}
@@ -20,7 +20,7 @@ MacCutter onu sadece isimde değil, bireysel olarak da destekleyen İslami bir m
 
 Kanıtlar kavuşumları, tutulmaları ve tutulmaları tanımlar ve Dolde-Samplonius'un biyografisi, üç ardışık tutulmanın başlangıcının astrolabla hesapladığından yaklaşık yarım saat sonra olduğunu belirtir. Haber, kökeni kaybolmuş bir gözleme dayanan bir değerlendirmedir; müze tarafından yeniden hesaplanan ölçümler veya mükemmel doğruluk kanıtı {cite:dold-samplonius-mahani-dsb observations} değil.
 
-[[work/mahani-sphere-cylinder-commentary|Küre ve silindiri açıklarken]], kürenin bölünmesinin kübik formülasyonu, Arşimet'in gerekli hacim oranı problemiyle ilişkilidir. Denklemi çözmemiştir; kaynaklar, konik segmentli arka rezervuarın çözümünü ve Khayyam'ın bu girişimin önemini değerlendirmesini belirtir. Sonraki çözümü ona atfetmez veya tutucu ile tutucuyu karıştırmıyoruz {cite:tdv-mahani-fazlioglu algebra-and-work5} {cite:mahani-mactutor cubic}.
+Küre ve silindiri [[work/mahani-sphere-cylinder-commentary|açıklamakta]] [[invention/mahani-sphere-division-cubic|küreyi bölme kübik formülasyonu]], Arşimet'in gerekli hacim oranı problemiyle ilişkilidir. Denklem çözülemedi; kaynaklar, konik kesitlerle sonraki depolamanın çözümünü ve Khayyam'ın denemenin önemini değerlendirmesini belirtir. Sonraki çözümü ona atfetmez veya depolamayı {cite:tdv-mahani-fazlioglu algebra-and-work5} {cite:mahani-mactutor cubic} ile karıştırmıyoruz.
 
 ## Proportion, Öklid ve diğer eserler
 
@@ -32,4 +32,4 @@ Al-Mahani Manalaus'u gözden geçirdi, ardından Al-Harawi tarafından gözden g
 
 ## Yüzde mesaj ve alım
 
-Orantı İnceleme [[work/mahani-risala-fi-nisba|kartı]] [[invention/mahani-successive-quotient-ratios|, formülasyonunu ardışık olarak Harijilerin]] orantılılık meselesiyle bölmesine bağlarken, DSB'de bahsedilen üç metin arasındaki farklılıklar sorusunu korur. Neirizi'nin biyografisi, onun kavramlarını benimsediğinden bahseder, ortak bir öğretim konseyi değil. Modern örnek 17/7 veya miras kalan Öklid sürecinin icadı ile Eski Samblonius'un daha sonra İbn al-Haytham {cite:tdv-mahani-fazlioglu work1} {cite:nayrizi-mactutor ratio} {cite:dold-samplonius-mahani-dsb ratio} ile bağlantısını kanıtladığı için kendisine atfedilmez.
+[[work/mahani-risala-fi-nisba|kartı, orantı mektubu]] [[invention/mahani-successive-quotient-ratios|biçimini ardışık bölünme Haricilere orantılılık]] meselesine bağlarken, DSB'de bahsedilen üç metin arasındaki farklılıklar sorusunu korur. El-Nirizi'nin biyografisi, onun kavramlarını benimsediğinden bahseder, ortak kurulmuş bir öğretim konseyinden değil. Modern örnek 17/7 ya da miras kalan Öklid sürecinin icadı ya da Eski Samplonius'un daha sonra İbn el-Heytham'a {cite:tdv-mahani-fazlioglu work1} {cite:nayrizi-mactutor ratio} {cite:dold-samplonius-mahani-dsb ratio} atfettiği bağlantı kanıtı ona atfedilmez.

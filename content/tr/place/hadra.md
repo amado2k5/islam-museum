@@ -2,11 +2,11 @@
 id: place/hadra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hadra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/place/hadra.md}
 ---
 ## Özet
-Al-Hadar, Musul [[place/mosul|bölgesindeki Rustaq Ayajir'de tanınmış bir kaledir]]. Süryani kralı Satirunlar ibn Asghatrun'a aitti. Al-Mas'udi, şairlerin onu büyük krallığı ve güzel yapısı için andığını, bunlar arasında Abu Dawood Jariyah ibn Hajjaj al-Ayadi de dahil olmak üzere, anmıştır. {cite:muruj-al-dhahab p.552-554}
+Al-Hadar, Musul [[place/mosul|Rustaq Ayajer'de tanınmış bir kaledir.]] Süryani kralı Satyrun ibn Asghatrun'a aitti. Al-Mas'udi, şairlerin onu büyük krallığı ve güzel yapısı için andığını, bunlar arasında Abu Dawud Jariyah ibn Hajjaj al-Ayadi de vardı. {cite:muruj-al-dhahab p.552-554}
 
 ## Al-Dhaizen ve Sabor
 Al-Mas'udi, Tanukh'tan Al-Dhuyzan ibn Jubahlah ibn Mu'awiyah'ın daha sonra kontrolü ele geçirdiğini belirtir. Askerler üzerine iner ve o bir ay boyunca orada tahkim etti, ancak fethetmenin bir yolunu bulamadı; ta ki Al-Nadira bint Al-Dhuyzen ona Tharthar Nehri'nden kaynağını gösterene kadar; Al-Dhuyzan ve yoldaşlarını öldürdükten sonra nehri yok etti. {cite:muruj-al-dhahab p.552-554}

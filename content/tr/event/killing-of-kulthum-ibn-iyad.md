@@ -2,11 +2,11 @@
 id: event/killing-of-kulthum-ibn-iyad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/killing-of-kulthum-ibn-iyad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/event/killing-of-kulthum-ibn-iyad.md}
 ---
 ## Özet
-El-Baladhuri, İbn el-Kalbi'den [[person/hisham-ibn-abd-al-malik|Hişam ibn Abdülmelik'in]] Kultum bin İyad-el-Kuşayri [[person/kulthum-ibn-iyad-al-qushayri|'yi İfrikiye valisi olarak]] atadığını, bu yüzden halkın ona karşı isyan ettiğini ve orada öldürüldüğünü anlatır. {cite:futuh-buldan-maarif-1407}
+El-Baladhuri, İbn el-Kalbi'den anlatır ki, [[person/hisham-ibn-abd-al-malik|Hisam bin Abd al-Malik]], [[person/kulthum-ibn-iyad-al-qushayri|Kultum bin İyad'al-Kuşayri']] [[place/ifriqiya|Ifriqiya]] atadı, halkı ona karşı isyan etti ve orada öldürüldü. {cite:futuh-buldan-maarif-1407}
 
 Bu, Hisham'ın yönetimi sırasında olup, Gregoryen tarih türetilmiştir. Burada bahsedilmeyenler: devrim ve katliamın detayları; ek bir kaynak gerektirir.
 

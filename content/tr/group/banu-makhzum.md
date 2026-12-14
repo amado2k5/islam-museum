@@ -2,31 +2,31 @@
 id: group/banu-makhzum
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/banu-makhzum.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/group/banu-makhzum.md}
 ---
 ## Özet
 İbn İshaq, bu kabileyi Habeşistanlı göçmenlerin soy listelerinde listeler: 'Makhzum bin Yaqza bin Murrah bin Ka'b'. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/10}
 
 ## Bu karından, Habeşli göçmen bölümü
 **Tüm Habeşistanlı göçmenlerden:**
-- [[person/habbar-ibn-sufyan|Hibar bin Sufyan]] {cite:ibn-hisham-saqqa 4/7}
+- [[person/habbar-ibn-sufyan|Habar bin Sufyan]] {cite:ibn-hisham-saqqa 4/7}
 - [[person/abdullah-ibn-sufyan-makhzumi|Abdullah bin Sufyan Al-Makhzoumi]] {cite:ibn-hisham-saqqa 4/7}
 - [[person/hisham-ibn-abi-hudhayfa|Hisham ibn Abi Hudhayfah]] {cite:ibn-hisham-saqqa 4/7}
 
 **Habeşli Göçmenler:**
-- [[person/umm-salama|um Salama bint Abi Umayyah]] {cite:ibn-hisham-saqqa 4/10}
+- [[person/umm-salama|um Salamah bint Abi Umayyah]] {cite:ibn-hisham-saqqa 4/10}
 
 **Habeşistan'da doğdu:**
-- [[person/zaynab-bint-abi-salama|Zeyneb bint Abi Salamah]] {cite:ibn-hisham-saqqa 4/10}
+- [[person/zaynab-bint-abi-salama|Zeyneb bint Ebi Selame]] {cite:ibn-hisham-saqqa 4/10}
 
 
 ## Mühürlü nektardan peygamberlik ailesi hakkındaki bölüm hakkında (s. 52)
-Bu soydan [[person/fatima-bint-amr|Fatimah bint Amr]] ibn 'A'idh ibn Imran ibn Makhzum ibn Yaqza ibn Murrah, Peygamber'in babası Um [[person/abdullah-ibn-abd-al-muttalib|Abdullah]]'tı. Makhzum'un oğulları Abdullah {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9} annesinin amcalarıydı. [[person/abd-al-muttalib|Abd al-Muttalib oğluyla birlikte Kabe'ye]] gelip onu yeminini yerine getirmek için katlettiğinde, Kureyş onu engelledi; özellikle Banu Makhzum'dan anne tarafından amcaları ve kardeşi [[person/abu-talib|Ebu]] Talib ([[event/vow-and-lot-of-abd-al-muttalib|Abdul Muttalib'in yemin ve kuralı]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
+Bu klandan [[person/fatima-bint-amr|Fatimah bint Amr]] ibn A'idh ibn Imran ibn Makhzum ibn Yaqza ibn Murrah, Um [[person/abdullah-ibn-abd-al-muttalib|Abdullah]] Peygamber'in babasıdır. Mahzum'un oğulları Abdullah {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9} annesinin amcalarıydı. [[person/abd-al-muttalib|Abdul Muttalib Kabe'yi yeminine göre katletmek için]] geldiğinde, Kureyş özellikle Banu Makhzum'dan annesinin kardeşleri ve kardeşi [[person/abu-talib|Ebu Talib]] [[event/vow-and-lot-of-abd-al-muttalib|Abdul Muttalib'in yemini ve her şeyi]] {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155} engelleydi.
 
 
 ## Seçilmiş Günlerin Antlaşması Üzerine (Al-Raheeq Al-Mukhtum, s. 60)
-Bu mühürlü nektar, al-As ibn Wa'il'in haklarını reddettiğinde [[person/al-as-ibn-wail|el-Zabidi'nin baskı yaptığı 'ittifaklar' arasında kabul edilir]]. Bunlar Abd al-Dar, Makhzum, Juh, Sahm Uday idi ve ona hiç dikkat etmediler. Bu [[event/hilf-al-fudul|, Banu Haşim, Banu el-Muttalib, Asad, Zehra ve Teym'in]] {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}) erdem anlaşmasının sebebiydi.
+Bu mühürlü nektar, ezilen Zubeydi'nin [[person/al-as-ibn-wail|Al-As ibn Wa'il'in]] hakkını reddettiğinde düşmanca hale geldiği 'ittifakların' çekirdeği olarak kabul edilir. Bunlar Abd al-Dar, Makhzum, Juhm, Sahm ve Uday'dı, ancak ona hiç dikkat etmediler. Bu nedenle Hilf al-[[event/hilf-al-fudul|Fudul]] Banu Hashim, Banu Muttalib, Asad, Zehra ve Taym {cite:mubarakpuri-raheeq p.60} tarafından sonuçlandırıldı {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
 
 ## Tomurcuklar için
 Banu Makhzum, Kureyş'in bir kolu olup 'Makhzum bin Yaqza bin Murrah bin Ka'b' olarak bilinir; İbn İshaq ise onları Habeşli göçmenler listesinde birinci sıraya koyar.

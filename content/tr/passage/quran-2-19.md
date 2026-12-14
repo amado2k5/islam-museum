@@ -2,23 +2,23 @@
 id: passage/quran-2-19
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/passage/quran-2-19.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/passage/quran-2-19.md}
 ---
 
 ## Özet
-Medine suresi olan Bakara suresinin [[passage/quran-2|19. ayeti]]. {cite:tanzil-quran}
+[[passage/quran-2|Medine suresi olan]] Bakarah suresinin 19. ayeti. {cite:tanzil-quran}
 
 ## Konumu
 Konumu: Suredeki 286 ayetten 19. ayet. Metin Mushaf Tazil al-Mujjard'dan korunmuş olup burada yeniden yazılmamıştır.
 
-## El-Taberi'nin Tefsir'inde: [[passage/quran-2-19|2:19]]
+## El-Taberi'nin Tefsirinde: [[passage/quran-2-19|2:19]]
 Al-Tabari, 'al-sib'i 'sab' (yağmur) anlamına gelir; yağmur düşer ve düşer anlamına gelir; kökeni 'sīb'dir; burada waw 'ya' olarak değişir ve asimile edilir. Alqama ve diğerlerinden ayetler aktarır, İbn Abbas ve 'Ata'dan 'al-sīb'in 'al-sīb' (yağmur) olduğunu anlatır. {cite:tafsir-tabari-shakir-v01 p. 333} {cite:tafsir-tabari-shakir-v01 p. 334}
 
 El-Taberi, İbn Abbas, El-Suddi, Katada, Mücahid, El-Rabi' ibn Anas, El-Dahhak, İbn Zeyd, Ata ve Sufyan'dan yağmurun yağmur olduğunu anlatır. {cite:tafsir-tabari-shakir-v01 p. 334} {cite:tafsir-tabari-shakir-v01 p. 335} {cite:tafsir-tabari-shakir-v01 p. 336}
 İki alegori, ikiyüzlülerin itiraflarının ışığıyla aydınlanıp gizlice inanmazlık içinde olmaları örneğiyle açıklanır; tıpkı ateş ocağı gibi ya da karanlık bir gecede gökyüzünden düşen karanlık yağmur gibi, ki bu ayette bahsedilen karanlıktır. {cite:tafsir-tabari-shakir-v01 p. 336}
 Soruya cevap verir: Allah şüphe atfetmezken, 'Aw' nasıl söylenir? 'Aw' kelimesi, ne anlama geldiğini belirten 'waw' anlamında olabilir. Tevbe ibn al-Himyar, Jarir ve Mutamim ibn Nuwayrah'ın ayetlerini aktarır, böylece iki atasözü birlikte münafıklara atıfta bulunur. 'Ya da düz bir gibi' kelimesinden 'atasözü' çıkarmanın yukarıda bahsedilenleri gösterdiğine, kısalık aradığına inanır. {cite:tafsir-tabari-shakir-v01 p. 336} {cite:tafsir-tabari-shakir-v01 p. 337} {cite:tafsir-tabari-shakir-v01 p. 338}
-Sonra [[passage/quran-2-19|2:19'da başlar]], alimlerin gök gürültüsü konusundaki farklılıklarından bahseder ve bazıları bulutları azarlayan bir kral olduğunu söyler, bunu Mücahit ve Ebu Salih'ten anlatır. {cite:tafsir-tabari-shakir-v01 p. 338}
+Sonra [[passage/quran-2-19|2:19]]'da başlar, alimlerin gök gürültüsü konusundaki farklılıklarından bahseder ve bazıları onun bulutları azarlayan bir melek olduğunu söyler; bunu Mücahit ve Ebu Salih'ten anlatır. {cite:tafsir-tabari-shakir-v01 p. 338}
 
 ## El-Taberi'nin Tafsir'inde: gök gürültüsü
 El-Taberi, gök gürültüsü hakkında iki görüş bildirir: birincisi, bulutları azarlayan ve yücelten bir melek olduğu, Mücahid, Ebu Salih ve Şehr bin Hawshab'tan (deve sürücüsü gibi sürdüğünü, öfkesi arttığında şimşek ateş olduğunu anlatır), İbn Abbas'tan ise El-Dahhak ve El-Suddi'nin aktarım zinciriyle (adının 'Ra'd' olduğunu ve sesi onun yüceliğidir), İkrime'den (çobanın develeri topladığı gibi bulut topladığı), Qatadah'dan (Allah'ın yaratılışından yaratılmış, işiten ve itaatkar bir varlık olduğu) ve Ali ibn Ebi Talib'den kral olduğu anlatılır; İkrimah'tan rivayet edilir ki, gök gürültüsü duyduğunda şöyle derdi: Yücelttiğim O'na şükürler olsun. Baskının editörü, bu zincirlerin bazılarının zayıflığını açıklar. {cite:tafsir-tabari-shakir-v01 p. 338} {cite:tafsir-tabari-shakir-v01 p. 339} {cite:tafsir-tabari-shakir-v01 p. 340} {cite:tafsir-tabari-shakir-v01 p. 341}
@@ -42,6 +42,6 @@ Ona göre ayetin yorumu şudur: Münafıkların gösterdikleri kabulle aydınlan
 Parmaklarını kulaklarına sokmanın, dilleriyle gösterdikleri şeyle El-Peygamber'den ve müminlerden korkmak gibi olduğunu, tıpkı yıldırım sesleri duyanın ölümden korkması gibi, 'ölüm uyarısı'nın da yaklaşan ceza korkusu gibi olduğunu söyler. İbn Mes'ud ve İbn Abbas'tan rivayet edilen Peygamber'in toplantısında parmaklarını kulaklarına koydukları anlatıma gelince, El-Taberi, zinciri hakkında şüpheleri olduğu için bunun gerçek olduğunu bilmediğini ve eğer gerçek değilse, ayetin yorumu için daha uygun olan görüşün olduğunu söyler. {cite:tafsir-tabari-shakir-v01 p. 353} {cite:tafsir-tabari-shakir-v01 p. 354}
 
 El-Taberi, 'Ölüm Uyarısı'nda Katadah ve İbn Jurayj'ın yorumunu zayıf bulur; bu ayeti münafıkları korkak, zayıf kalpli ve ölümden kaçınan olarak yorumlamıştır. El-Taberi, münafıklar arasında, birinin içindeki cüce gibi cesareti inkâr edilemez olanlar olduğunu ve şahitlerin nefretini korkaklıklarından değil, inanmadıkları için duyduklarını düşünür; aksine Allah, onları ikiyüzlülükleri için üzerlerine verilen cezaya acıyan kişiler olarak tanımlamıştır. {cite:tafsir-tabari-shakir-v01 p. 354} {cite:tafsir-tabari-shakir-v01 p. 355}
-2:19, onları toplayıp üzerlerine cezasını getiren kişi olarak açıklanır. Mücahid'den rivayet edilir ki, onları cehennemde topladı ve Allah'ın onlara indirdiği İbn Abbas'tan da o cezayı onlara indirdi. {cite:tafsir-tabari-shakir-v01 p. 356}
+[[passage/quran-2-19|2:19,]] aralarında bir toplayıcı olarak açıklar ve sonra onları cezalandırır. Mücahit'in toplandığı ve İbn Abbas'tan Allah'ın onlara bir ceza indirdiği rivayet edilir. {cite:tafsir-tabari-shakir-v01 p. 356}
 Sonra atasözü tamamlanır, 'yıldırım' dilleriyle gösterdikleri kabul, 'gözlerini kapmak', yani ışığın yoğunluğunu ellerinden alır ve ganimeti ellerinden alır. {cite:tafsir-tabari-shakir-v01 p. 356} {cite:tafsir-tabari-shakir-v01 p. 357}
-2:20, aydınlatıcı inancın, dünyevi hayatlarının hemen günlerinde onları memnun eden şeyleri görebilmeleri anlamına geldiğini açıklar: destek, ganimet, zenginlik ve güvenlik—böylece inananlar zorlukla sınandığında İslam'da hoşlarına neyi sevdiğini görmemek için onda ve karanlığında kararlı kalırlar. Hac [[passage/quran-22-11|22:11 ayetini]] aktarır. {cite:tafsir-tabari-shakir-v01 p. 358}
+[[passage/quran-2-20|2:20]] inancın aydınlanmasının, dünyevi hayatlarının hemen günlerinde — zafer, ganimet, zenginlik ve güvenlik—onları memnun eden şeyleri görmek olduğunu açıklar; böylece bu inançta sadık kalmalarını ve müminler zorlukla sınandığında İslam'da hoşlarına neyi sevdiğini görmezler. Hac 11:22 [[passage/quran-22-11|ayetini]]. {cite:tafsir-tabari-shakir-v01 p. 358}

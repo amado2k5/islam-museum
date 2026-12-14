@@ -2,12 +2,12 @@
 id: place/gaza
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/gaza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-13, source: content/ar/place/gaza.md}
 ---
 
 ## Özet
-Gazze, Filistin topraklarının bir parçasıdır; [[person/hashim-ibn-abd-manaf|burada]] Haşim bin Abd Manaf, Peygamber'in dedesi, tüccar olarak Levant'a giderken ölmüştür ve eşi Salma Yathrib'de Abdul Muttalib {cite:mubarakpuri-raheeq p.49} {cite:ibn-hisham-sira 1/137} ile hamileydi.
+Gazze, Filistin topraklarından gelir; burada [[person/hashim-ibn-abd-manaf|Haşim bin Abd Manaf, Peygamber'in dedesi]], tüccar olarak Levant'a giderken vefat etmiş ve eşi [[person/salma-bint-amr|Salma]] Baythrib'in Abdul Muttalib {cite:mubarakpuri-raheeq p.49} {cite:ibn-hisham-sira 1/137} tarafından doğulduğu topraktır.
 
 ## Burada bahsedilmeyenler
 Gazze'nin tanımı ve tarihi henüz kaynaklarından yazılmamıştır; bu kayıt, mühürlü nektarın girişinde belirtildiği gibi neyi hatırlattığını kaydetmektedir.
