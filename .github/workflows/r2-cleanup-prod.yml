@@ -16,9 +16,11 @@ on:
         description: "For a real delete, type exactly: DELETE-islam-museum-search"
         type: string
         default: ""
+# Hold the bucket's deployment queue for the entire run, including the cleanup scan.
 concurrency:
-  group: r2-cleanup-prod
+  group: pages
   cancel-in-progress: false
+  queue: max
 permissions:
   contents: read
 jobs:

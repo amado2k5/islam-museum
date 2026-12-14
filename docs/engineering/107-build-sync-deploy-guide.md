@@ -8,6 +8,21 @@ Every workflow name, input and default below was read from the workflow files at
 
 The detailed runbooks stay where they are: `docs/engineering/06-deployment.md` (the site) and `docs/engineering/93-neo4j-graph-api.md` (the graph service). This guide is the path through them.
 
+## R2 deployment and cleanup queues (14 December 2026)
+
+| GitHub Environment | Bucket | Workflow concurrency group |
+| --- | --- | --- |
+| production | `islam-museum-search` | `pages` |
+| uat | `islam-museum-uat` | `deploy-uat` |
+
+Production cleanup 49286035371 loaded a manifest during deployment 49277846013. Age checks protect new uploads, but an old object can be reused while a scan is running. The lock therefore covers the whole workflow from the initial read through the last write. Dry runs also wait so their results reflect a stable deployment.
+
+All website deployment entry points, University, games, Dive, their media publishers, production seeding and both cleanup workflows share the queue for their bucket. Each publisher still controls its own files. Keep the lock on the caller only. A reusable workflow taking the same lock would wait on its caller. Keep `cancel-in-progress: false` and `queue: max` to preserve running and waiting work. The production hourly guard still applies. Builds, the graph-only Worker and the isolated test bucket do not use these locks.
+
+Start a fresh workflow on current main. A re-run from an older commit can use the old groups. Let any older runs finish first. Check Actions for an active run in the same group if a workflow is queued. The other environment can proceed independently. Local scripts and external tools cannot see GitHub's repository queue, so avoid manual bucket writes during a deployment or cleanup. Review a dry run before any confirmed deletion. Retention, manifest checks and prefix exclusions remain in force.
+
+Run `npx vitest run scripts/r2-cleanup.test.ts scripts/deploy-spacing.test.ts` when adding a publisher. Include its entry point in the queue checks.
+
 ## 1. The short version
 
 A normal release, in order. Each line is one start from the Actions tab.

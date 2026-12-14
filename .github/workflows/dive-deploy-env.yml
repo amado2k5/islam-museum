@@ -2,7 +2,7 @@ name: Deploy DIVE (reusable, one environment)
 
 # Called by dive-deploy-uat.yml and dive-deploy.yml; never started on its own. It follows the games' deploy
 # (games-deploy-env.yml) step for step and shares none of it: its own build artifact (dive-release, made by "Build
-# DIVE"), its own Worker (workers/dive), its own folder in the bucket (dive/), its own concurrency groups.
+# DIVE"), its own Worker (workers/dive), its own folder in the bucket (dive/). The caller holds the environment’s R2 queue.
 #
 # The environment decides everything it touches, from the same GitHub Environment variables the website uses:
 #   R2_BUCKET      islam-museum-search (production)   islam-museum-uat (uat)
