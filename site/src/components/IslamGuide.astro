@@ -1,0 +1,39 @@
+---
+import { byId, href, labelOf } from "../lib/graph";
+import { ui, type Lang } from "../lib/i18n";
+import { TOPICS } from "../lib/islam-guide";
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const niche = byId.get("object/mihrab-isfahan")!;
+const groups = TOPICS.map(group => group.map(id => {
+  const node = byId.get(id);
+  if (!node || node.stub) throw new Error("Missing introductory record " + id);
+  return { url: href(lang, id), label: labelOf(node, lang) };
+}));
+---
+{/* Met Open Access 39.20, CC0. Same photograph as media/photo-mihrab-isfahan, web size. */}
+<figure style="margin:1.5rem auto;text-align:center">
+  <a href={href(lang, niche.id)}>
+    <img src="https://images.metmuseum.org/CRDImages/is/web-large/DP235035.jpg" width="421" height="624" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt={labelOf(niche, lang)} style="max-width:100%;height:auto" />
+  </a>
+  <figcaption class="ui"><a href={href(lang, niche.id)}>{labelOf(niche, lang)}</a> · <a href="https://www.metmuseum.org/art/collection/search/449537" rel="noopener"><bdi>The Metropolitan Museum of Art, 39.20 · CC0</bdi></a></figcaption>
+</figure>
+<nav class="panel ui" aria-labelledby="islam-guide" data-pagefind-ignore>
+  <h2 id="islam-guide" style="margin-block-start:0">{T.questions.title}</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.2rem">
+    {groups.map(([first, ...rest]) => (
+      <div>
+        <h3 style="font-size:1.08rem;margin:0"><a href={first.url}>{first.label}</a></h3>
+        <ul style="padding-inline-start:1.2rem;margin-block:.4rem">
+          {rest.map(item => <li style="padding-block:.2rem"><a href={item.url}>{item.label}</a></li>)}
+        </ul>
+      </div>
+    ))}
+    <div>
+      <h3 style="font-size:1.08rem;margin:0">{T.name}</h3>
+      <ul style="padding-inline-start:1.2rem;margin-block:.4rem">
+        {["time", "place", "art", "exhibits"].map(key => <li style="padding-block:.2rem"><a href={`/${lang}/${key}/`}>{T.nav[key]}</a></li>)}
+      </ul>
+    </div>
+  </div>
+</nav>

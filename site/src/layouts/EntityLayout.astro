@@ -28,6 +28,8 @@ import { quotesForPerson, quoteText } from "../lib/quotes";
 import { subjectIds, subjectHref } from "../lib/explorer";
 import { formatDate } from "../lib/dates";
 import { connectionsOf, externalUrl, hasKidsRead, jsonLd, levelOf, placesOf, regionLabel, sectionRole, traditionLabel } from "../lib/entity";
+import IslamGuide from "../components/IslamGuide.astro";
+import { INTRO, linksToIntro } from "../lib/islam-guide";
 import type { Node } from "../../../scripts/build-graph";
 
 interface Props { node: Node; lang: Lang }
@@ -193,17 +195,41 @@ const courseChildren = n.class === "course"
   : [];
 const connCards = (pos: string) => (d.connections ?? []).filter((c: any) => (c.position ?? "within") === pos);
 const parentNode = n.class === "course" && d.part_of ? byId.get(d.part_of) : undefined;
-const crumbs = [
+const crumbs = n.class === "question" ? [
+  { label: T.entity.breadcrumb, href: `/${lang}/` },
+  { label: T.questions.title, href: `/${lang}/questions/` },
+  { label: title },
+] : [
   { label: T.entity.breadcrumb, href: `/${lang}/` },
   ...(wingChips[0] ? [{ label: T.nav[wingChips[0]], href: wingHref(lang, wingChips[0] as any) }] : []),
   ...(n.class === "course" ? [{ label: T.nav.learn, href: `/${lang}/learn/` }] : []),
   { label: T.class[n.class] ?? n.class },
   ...(parentNode ? [{ label: labelOf(parentNode, lang), href: href(lang, parentNode.id) }] : []),
 ];
+const structured = jsonLd(n, lang, path);
+if (n.class === "question") {
+  const [subject, page] = structured;
+  subject["@id"] = SITE + path + "#question";
+  subject.isPartOf = { "@id": SITE + path };
+  page.description = subject.description;
+  page.publisher = { "@id": SITE + "/#organization" };
+  page.isPartOf = { "@id": SITE + "/#website" };
+  page.about = { "@id": subject["@id"] };
+  page.breadcrumb = {
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((c, i) => ({
+      "@type": "ListItem", position: i + 1, name: c.label, item: SITE + ("href" in c && c.href || path),
+    })),
+  };
+}
+const identifiers = Object.entries(d.external_ids ?? {}).filter(([k, v]) => externalUrl(k, String(v)));
+const hasGlance = d.roles?.length || d.traditions?.length || n.periods.length || n.regions.length ||
+  identifiers.length || d.iiif_manifest || d.sensitivity === "figurative-prophet" || d.sensitivity === "contested";
+const hasTimePlace = n.span || places.some(p => p.coordinates);
 // the constellation link only where export-api wrote a neighbourhood (a lone verse has none of its own)
 const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" && n.degree < 2);
 ---
-<BaseLayout lang={lang} title={title} description={summaryOf(n, lang) || fmt(T.entity.stub_desc, { label: labelOf(n, lang) })} path={path} jsonld={jsonLd(n, lang, path)} alternates={alternates} ogType={n.class === "person" ? "profile" : "article"}>
+<BaseLayout lang={lang} title={title} description={summaryOf(n, lang) || fmt(T.entity.stub_desc, { label: labelOf(n, lang) })} path={path} jsonld={structured} alternates={alternates} ogType={n.class === "person" ? "profile" : "article"}>
   <div class="reading-progress" aria-hidden="true"><span></span></div>
   <article id="entity-article" data-depth="standard" data-pagefind-body={n.class !== "passage" || undefined}>
     <PageHeader title={title} crumbs={crumbs} crumbsLabel={T.entity.breadcrumb} wing={wingChips[0]} titleAttrs={{ "data-pagefind-meta": "title" }}>
@@ -241,21 +267,22 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
       </section>
     ) : (
       <>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-block:1.5rem">
-          <section class="panel ui" aria-labelledby="glance">
+        {linksToIntro(n.id) && <p class="ui"><a href={href(lang, INTRO)}>{labelOf(byId.get(INTRO)!, lang)}</a></p>}
+        {(hasGlance || hasTimePlace) && <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-block:1.5rem">
+          {!!hasGlance && <section class="panel ui" aria-labelledby="glance">
             <h2 id="glance" style="font-size:1rem;margin:0 0 10px">{T.entity.at_a_glance}</h2>
             <dl style="margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.92rem">
               {d.roles?.length > 0 && <><dt class="muted">{T.entity.roles}</dt><dd style="margin:0">{d.roles.map((r: string) => T.roles[r] ?? r).join(" · ")}</dd></>}
               {d.traditions?.length > 0 && <><dt class="muted">{T.entity.tradition}</dt><dd style="margin:0">{d.traditions.map((x: string) => (x.startsWith("shia") ? `${T.entity.venerated_by} ${T.entity.venerated_label?.[x] ?? traditionLabel(x, lang)}` : traditionLabel(x, lang))).join(" · ")}</dd></>}
               {n.periods.length > 0 && <><dt class="muted">{T.entity.era}</dt><dd style="margin:0">{n.periods.map((p) => <a href={href(lang, p)}>{labelOf(byId.get(p)!, lang)}</a>).reduce((a: any[], c, i) => (i ? [...a, " · ", c] : [c]), [])}</dd></>}
               {n.regions.length > 0 && <><dt class="muted">{T.entity.region}</dt><dd style="margin:0">{n.regions.map((r) => regionLabel(r, lang)).join(" · ")}</dd></>}
-              {(Object.keys(d.external_ids ?? {}).length > 0 || d.iiif_manifest) && <><dt class="muted">{T.entity.identifiers}</dt><dd style="margin:0">{(Object.entries(d.external_ids) as [string, string][]).filter(([k, v]) => externalUrl(k, v)).map(([k, v]) => <a href={externalUrl(k, v)} rel="noopener" style="margin-inline-end:10px">{T.ids[k] ?? k}</a>)}{d.iiif_manifest && <a href={d.iiif_manifest} rel="noopener" style="margin-inline-end:10px">{T.ids.iiif}</a>}</dd></>}
+              {(identifiers.length > 0 || !!d.iiif_manifest) && <><dt class="muted">{T.entity.identifiers}</dt><dd style="margin:0">{(identifiers as [string, string][]).map(([k, v]) => <a href={externalUrl(k, v)} rel="noopener" style="margin-inline-end:10px">{T.ids[k] ?? k}</a>)}{d.iiif_manifest && <a href={d.iiif_manifest} rel="noopener" style="margin-inline-end:10px">{T.ids.iiif}</a>}</dd></>}
             </dl>
             {d.sensitivity === "figurative-prophet" && <p class="muted" style="font-size:.85rem;margin:10px 0 0">{T.entity.figurative}</p>}
             {d.sensitivity === "contested" && <p role="note" style="font-size:.9rem;margin:10px 0 0;padding-inline-start:10px;border-inline-start:4px solid #b45309"><strong>{T.entity.contested_label}:</strong> {T.entity.contested_notice}</p>}
-          </section>
+          </section>}
 
-          {(n.span || places.some((p) => p.coordinates)) && (
+          {hasTimePlace && (
             <section class="panel ui no-print" aria-label={T.entity.in_time}>
               {n.span && <>
                 <h2 style="font-size:1rem;margin:0 0 8px">{n.class === "person" ? T.entity.life_in_time : T.entity.in_time}</h2>
@@ -268,7 +295,7 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
               </>}
             </section>
           )}
-        </div>
+        </div>}
 
         {n.class === "journey" && d.waypoints && <JourneyPlayer node={n} lang={lang} />}
         {n.class === "journey" && (
@@ -337,6 +364,7 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
           ))}
           </LevelSwitcher>
         </div>
+        {n.id === INTRO && <IslamGuide lang={lang} />}
 
         {n.class === "passage" && d.unit === "other" && d.text && (
           <section data-role="main" class="sec" id="page-text" aria-labelledby="page-text-h" lang="ar" dir="rtl">

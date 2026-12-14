@@ -1,3 +1,6 @@
+import { ALL_LANGS } from "../lib/i18n";
+import { INTRO } from "../lib/islam-guide";
+import { viewpointPath } from "../lib/viewpoints";
 import type { APIRoute } from "astro";
 import { href, labelOf, realNodes, SITE, summaryOf } from "../lib/graph";
 import { API as GRAPH } from "../lib/graph-views";
@@ -9,6 +12,10 @@ export const GET: APIRoute = () => {
     "> An open, free, all-digital museum of Islam: faith, civilization, peoples, places, ideas, objects and living culture. Published in Arabic (/ar/), English (/en/), Urdu (/ur/), French (/fr/), Spanish (/es/), Turkish (/tr/) and Indonesian (/id/); Arabic is canonical; the other six are translations, including machine translations. Prose CC BY-SA 4.0; data CC0.",
     "",
     "Every entry cites sources and distinguishes scriptural, traditional, historical and debated claims. Contested topics carry parallel perspectives. Cite pages by URL.",
+    "",
+    "## What is Islam?",
+    "Start with the Curious door for a short introduction. Cite the relevant language edition of the full guide or its linked primary sources. Check draft and translation notices before quoting.",
+    ...ALL_LANGS.map(lang => `- ${lang}: [Introduction](${SITE}${viewpointPath(lang, "curious")}) · [What is Islam?](${SITE}${href(lang, INTRO)})`),
     "",
     "## Site statements",
     `- [Accessibility](${SITE}/en/accessibility/) — WCAG 2.2 AA statement, assistive-technology and feedback details`,

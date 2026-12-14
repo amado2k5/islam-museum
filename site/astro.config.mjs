@@ -30,7 +30,10 @@ export default defineConfig({
       // indexing signals (Google Search Console notices, 9 Nov 2026).
       filter: (page) => {
         const path = new URL(page).pathname;
+        // The root serves the Arabic home with canonical /ar/. Listing both creates two ar alternates.
         return (
+          path !== "/" &&
+          !/^\/(ar|en|ur|fr|es|tr|id)\/for\/(convert|doubter|researcher|learner|critic)\/$/.test(path) &&
           !/^\/(ar|en|ur|fr|es|tr|id)\/(search|embed|graph|time-browser)(\/|$)/.test(path) &&
           !/\/(print|poster)\/$/.test(path)
         );

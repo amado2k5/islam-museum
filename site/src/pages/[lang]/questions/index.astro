@@ -1,4 +1,5 @@
 ---
+import { INTRO } from "../../../lib/islam-guide";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import ExploreBar from "../../../components/ExploreBar.astro";
@@ -8,7 +9,7 @@ import { href, labelOf, realNodes, summaryOf } from "../../../lib/graph";
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
 const { lang } = Astro.props as { lang: Lang };
 const T = ui(lang);
-const items = realNodes.filter((n) => n.class === "question");
+const items = realNodes.filter((n) => n.class === "question").sort((a, b) => Number(b.id === INTRO) - Number(a.id === INTRO));
 ---
 <BaseLayout lang={lang} title={T.questions.title} description={T.questions.lede} path={`/${lang}/questions/`}>
   <PageHeader title={T.questions.title} lede={T.questions.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: T.questions.title }]} crumbsLabel={T.entity.breadcrumb} />
