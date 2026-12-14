@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-223, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-سقوط سروج سنة 1145م بين جيش زنكي وحامية سروج الصليبية. {cite:source/tarikh-islam-hasan-ibrahim}
+سقوط سروج سنة 1145م بين جيش زنكي وحامية سروج الصليبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

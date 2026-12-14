@@ -32,7 +32,7 @@ export const surahHref = (lang: Lang, sura: number) => `/${lang}/tafsir/surah/${
 // --- which source record stands for which volume (cite lines name sources, not works)
 const volumeBySource = new Map<string, N>();
 for (const v of volumes) for (const s of v.data.sources ?? []) volumeBySource.set(String(s), v);
-const CITE = /\{cite:([a-z0-9-]+)/g;
+const CITE = /\{cite:(?:source\/)?([a-z0-9-]+)/g;
 /** The volumes a piece of markdown cites, in order of first mention. */
 export const citedVolumes = (md: string): N[] => {
   const out: N[] = [];

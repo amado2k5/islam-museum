@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-193, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار دمدم سنة 1609م بين قوات أحمد الأول وحامية دمدم. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار دمدم سنة 1609م بين قوات أحمد الأول وحامية دمدم. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

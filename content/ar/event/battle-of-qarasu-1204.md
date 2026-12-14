@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-219, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة قارا سو سنة 1204م بين الدولة الخوارزمية وقرا خيتاي. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة قارا سو سنة 1204م بين الدولة الخوارزمية وقرا خيتاي. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

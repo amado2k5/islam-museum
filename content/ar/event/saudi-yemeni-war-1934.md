@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-174, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحرب السعودية اليمنية سنة 1934م بين السعودية والمملكة المتوكلية اليمنية. {cite:source/al-aalam}
+الحرب السعودية اليمنية سنة 1934م بين السعودية والمملكة المتوكلية اليمنية. {cite:al-aalam}
 
 ## ملاحظة
 

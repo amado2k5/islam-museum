@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-189, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحروب البلغارية العثمانية سنة 1345م بين الدولة العثمانية والإمبراطورية البلغارية. {cite:source/dawlat-uthmaniyya-salabi}
+الحروب البلغارية العثمانية سنة 1345م بين الدولة العثمانية والإمبراطورية البلغارية. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

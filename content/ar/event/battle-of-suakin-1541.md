@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-157, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة سواكن سنة 1541م بين القوات العثمانية والبرتغاليين. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة سواكن سنة 1541م بين القوات العثمانية والبرتغاليين. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

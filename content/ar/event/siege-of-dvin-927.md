@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-221, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار دوين سنة 927م بين الإمبراطورية البيزنطية وبنو الساج. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار دوين سنة 927م بين الإمبراطورية البيزنطية وبنو الساج. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

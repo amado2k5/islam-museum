@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-197, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار فيدين سنة 1798م بين قوات سليم الثالث وحامية فيدين. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار فيدين سنة 1798م بين قوات سليم الثالث وحامية فيدين. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

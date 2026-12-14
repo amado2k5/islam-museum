@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-192, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار كليموتسي سنة 1821م بين قوات محمود الثاني وحامية كليموتسي. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار كليموتسي سنة 1821م بين قوات محمود الثاني وحامية كليموتسي. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

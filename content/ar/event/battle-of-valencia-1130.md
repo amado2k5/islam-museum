@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-159, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة بلنسية سنة 1130م بين الدولة المرابطية ومملكة أرغون. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة بلنسية سنة 1130م بين الدولة المرابطية ومملكة أرغون. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

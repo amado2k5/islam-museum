@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-164, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة نهر نالون سنة 795م بين إمارة قرطبة ومملكة أشتوريش. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة نهر نالون سنة 795م بين إمارة قرطبة ومملكة أشتوريش. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

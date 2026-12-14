@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-217, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة مرعش سنة 1164م بين إمارة أنطاكية والدولة الزنكية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة مرعش سنة 1164م بين إمارة أنطاكية والدولة الزنكية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

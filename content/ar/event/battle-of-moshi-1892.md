@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-175, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة موشي سنة 1892م بين شرق إفريقيا الألمانية ودول الشاغا. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة موشي سنة 1892م بين شرق إفريقيا الألمانية ودول الشاغا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

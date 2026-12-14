@@ -11,7 +11,7 @@ import { p, readYaml } from "./lib.js";
 
 export function extractCiteSlugs(text: string): string[] {
   // Same citation shape the validator accepts: {cite:<slug> <free-form anchor>}.
-  const re = /\{cite:([a-z0-9-]+)(?:\s[^}]*)?\}/g;
+  const re = /\{cite:(?:source\/)?([a-z0-9-]+)(?:\s[^}]*)?\}/g;
   return [...new Set([...text.matchAll(re)].map((m) => m[1]))];
 }
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-183, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-نزاع خوارزم سنة 1378م بين خوارزم والدولة التيمورية. {cite:source/tarikh-islam-hasan-ibrahim}
+نزاع خوارزم سنة 1378م بين خوارزم والدولة التيمورية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

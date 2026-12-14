@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-172, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار يابرة سنة 1181م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية يابرة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار يابرة سنة 1181م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية يابرة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-198, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار أوجفار سنة 1685م بين قوات محمد الرابع وحامية أوجفار. {cite:source/dawlat-uthmaniyya-salabi}
+استولت القوات النمساوية على قلعة أوجفار العثمانية سنة 1685م. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

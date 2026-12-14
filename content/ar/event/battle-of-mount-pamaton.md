@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-166, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة جبل باماتون سنة 1862م بين الإمبراطورية الهولندية وسلطنة بنجر. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة جبل باماتون سنة 1862م بين الإمبراطورية الهولندية وسلطنة بنجر. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

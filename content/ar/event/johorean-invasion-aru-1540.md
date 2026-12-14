@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-171, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-غزو جوهر لآرو سنة 1540م بين سلطنة آتشيه وجوهر. {cite:source/tarikh-islam-hasan-ibrahim}
+غزو جوهر لآرو سنة 1540م بين سلطنة آتشيه وجوهر. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

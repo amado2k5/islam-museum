@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-165, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة تورنو سنة 1462م بين الدولة العثمانية والأفلاق. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة تورنو سنة 1462م بين الدولة العثمانية والأفلاق. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

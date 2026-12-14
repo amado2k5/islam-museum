@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-218, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار شلب سنة 1189م بين قوات يعقوب المنصور الموحدي وحامية شلب. {cite:source/kamil-ibn-al-athir}
+حصار شلب سنة 1189م بين قوات يعقوب المنصور الموحدي وحامية شلب. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

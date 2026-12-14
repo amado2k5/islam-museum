@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-185, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحرب العثمانية الروسية سنة 1568م بين الدولة العثمانية وروسيا القيصرية. {cite:source/dawlat-uthmaniyya-salabi}
+الحرب العثمانية الروسية سنة 1568م بين الدولة العثمانية وروسيا القيصرية. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

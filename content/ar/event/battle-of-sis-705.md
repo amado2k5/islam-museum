@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-207, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة سيس سنة 704م بين الدولة الأموية والإمبراطورية البيزنطية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة سيس سنة 704م بين الدولة الأموية والإمبراطورية البيزنطية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

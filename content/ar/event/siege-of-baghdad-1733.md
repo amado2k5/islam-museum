@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-177, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بغداد سنة 1733م بين قوات محمود الأول وحامية بغداد. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بغداد سنة 1733م بين قوات محمود الأول وحامية بغداد. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

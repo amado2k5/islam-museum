@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-209, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار عنتاب سنة 1920م بين قوات السلطان وحيد الدين ⁦(محمد السادس)⁩ وحامية عنتاب. {cite:source/dawlat-uthmaniyya-salabi}
+صمدت عنتاب في وجه القوات الفرنسية خلال حصار المدينة في عامي 1920 و1921م. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

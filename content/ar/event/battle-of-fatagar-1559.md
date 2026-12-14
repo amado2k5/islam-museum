@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-201, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة فطغر سنة 1559م بين سلطنة عدل والإمبراطورية الإثيوبية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة فطغر سنة 1559م بين سلطنة عدل والإمبراطورية الإثيوبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

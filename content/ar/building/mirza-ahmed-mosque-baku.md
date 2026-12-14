@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-216, source: "the record's own label, kind, regions, periods, located_in relation and occupations" }
 ---
 
-## التعريف
+## نبذة
 
-مسجد ميرزا أحمد في بلاد فارس وآسيا الوسطى، في عصر الحروب الصليبية والأيوبيون والمماليك. {cite:tarikh-islam-hasan-ibrahim}
+يقع مسجد ميرزا أحمد في المدينة القديمة في باكو بأذربيجان. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

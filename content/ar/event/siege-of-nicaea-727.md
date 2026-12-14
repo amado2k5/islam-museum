@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-205, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار نيقية سنة 727م بين قوات هشام بن عبد الملك وحامية نيقية. {cite:source/futuh-buldan-maarif-1407}
+حصار نيقية سنة 727م بين قوات هشام بن عبد الملك وحامية نيقية. {cite:futuh-buldan-maarif-1407}
 
 ## ملاحظة
 

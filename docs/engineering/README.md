@@ -7,6 +7,10 @@ It complements — and never restates — the product plan in
 [`docs/plan/`](../plan/00-README.md), which remains the source of truth for
 vision, content model, editorial policy and roadmap.
 
+See [viewpoint navigation and content checks](viewpoints-and-content-checks.md)
+for the door transition, scroll behaviour, gallery theme, citation formats and
+links to the related maintenance changes.
+
 Founded and owned by [Ahmed Abdel Aal](https://www.linkedin.com/in/ahmadit2017/),
 a Canadian of Egyptian origin, resident in Oakville, Ontario (`@amado2k5`).
 

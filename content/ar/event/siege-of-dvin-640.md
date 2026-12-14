@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-202, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار دبيل سنة 640م بين قوات عمر بن الخطاب وحامية دبيل. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار دبيل سنة 640م بين قوات عمر بن الخطاب وحامية دبيل. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-161, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة ڤروموبيغادا سنة 1770م بين المانيين والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة ڤروموبيغادا سنة 1770م بين المانيين والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-217, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار الإسكندرية سنة 1167م بين قوات العاضد لدين الله آخر خلفاء بني عبيد وحامية الإسكندرية. {cite:source/kamil-ibn-al-athir}
+حاصرت القوات الصليبية الإسكندرية سنة 1167م أثناء حملة أمالريك الأول على مصر. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-209, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بايبورت سنة 1514م بين قوات سليم الأول وحامية بايبورت. {cite:source/dawlat-uthmaniyya-salabi}
+حصار بايبورت سنة 1514م بين قوات سليم الأول وحامية بايبورت. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

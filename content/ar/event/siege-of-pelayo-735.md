@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-207, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بلايو سنة 735م بين قوات هشام بن عبد الملك وحامية بلايو. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بلايو سنة 735م بين قوات هشام بن عبد الملك وحامية بلايو. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-187, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار سلانيك سنة 1383م بين الإمبراطورية البيزنطية والدولة العثمانية. {cite:source/dawlat-uthmaniyya-salabi}
+حصار سلانيك سنة 1383م بين الإمبراطورية البيزنطية والدولة العثمانية. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-219, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار صفد سنة 1188م بين الجيش الأيوبي بقيادة صلاح الدين وحامية صفد الصليبية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار صفد سنة 1188م بين الجيش الأيوبي بقيادة صلاح الدين وحامية صفد الصليبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

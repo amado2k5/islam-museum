@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-186, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة بانياس سنة 1157م بين مملكة بيت المقدس والدولة الزنكية. {cite:source/kamil-ibn-al-athir}
+معركة بانياس سنة 1157م بين مملكة بيت المقدس والدولة الزنكية. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

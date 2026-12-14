@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-165, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار جند سنة 1221م بين إمبراطورية المغول والدولة الخوارزمية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار جند سنة 1221م بين إمبراطورية المغول والدولة الخوارزمية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

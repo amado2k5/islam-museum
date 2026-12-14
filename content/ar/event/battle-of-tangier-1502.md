@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-183, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة طنجة سنة 1502م بين الإمبراطورية البرتغالية والدولة الوطاسية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة طنجة سنة 1502م بين الإمبراطورية البرتغالية والدولة الوطاسية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

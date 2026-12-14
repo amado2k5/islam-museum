@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-160, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة أوست لابينسك سنة 1761م بين خانية القرم وشعب التميرغوي. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة أوست لابينسك سنة 1761م بين خانية القرم وشعب التميرغوي. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

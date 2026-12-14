@@ -489,7 +489,7 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
     // strings the repair could not match are re-translated; it becomes an error once none is left.
     if (!frozenQuranPassage) for (const [path, s] of allStrings(entity)) for (const m of s.matchAll(CITE_LIKE)) {
       if (m[1] !== "cite") warn(file, `${path}: "${m[0].slice(0, 48)}" is a translated citation token, not {cite:…} (scripts/repair/cite_tokens.py)`);
-      else { const slug = /^([a-z0-9-]+)(?=\s|$)/.exec(m[2]); if (!slug || !known.has(`source/${slug[1]}`)) warn(file, `${path}: {cite:${m[2].slice(0, 40)}} does not resolve to a source`); }
+      else { const slug = /^(?:source\/)?([a-z0-9-]+)(?=\s|$)/.exec(m[2]); if (!slug || !known.has(`source/${slug[1]}`)) warn(file, `${path}: {cite:${m[2].slice(0, 40)}} does not resolve to a source`); }
     }
 
     // dates
@@ -988,7 +988,7 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
   const prose = onlyExtra ? loadProseFor([...subjectIds!], LANGS) : loadProse();
   const proseByIdLang = new Map(prose.map((item) => [`${item.lang}:${item.id}`, item]));
   const linkRe = /\[\[([a-z]+\/[a-z0-9-]+)(?:\|[^\]]*)?\]\]/g;
-  const citeRe = /\{cite:([a-z0-9-]+)(?:\s[^}]*)?\}/g;
+  const citeRe = /\{cite:(?:source\/)?([a-z0-9-]+)(?:\s[^}]*)?\}/g;
   const seen = new Set<string>();
   for (const pr of prose) {
     if (!(LANGS as readonly string[]).includes(pr.lang)) err(pr.file, `language "${pr.lang}" has no i18n/${pr.lang}.yaml`);

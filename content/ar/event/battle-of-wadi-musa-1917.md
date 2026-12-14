@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-179, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة وادي موسى سنة 1917م بين مملكة الحجاز والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة وادي موسى سنة 1917م بين مملكة الحجاز والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

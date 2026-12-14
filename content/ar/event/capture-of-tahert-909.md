@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-203, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ تاهرت سنة 909م بين قوات عبيد الله المهدي وحامية تاهرت. {cite:source/tarikh-islam-hasan-ibrahim}
+أخذ تاهرت سنة 909م بين قوات عبيد الله المهدي وحامية تاهرت. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

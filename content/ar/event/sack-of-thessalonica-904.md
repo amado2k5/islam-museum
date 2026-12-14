@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-213, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-نهب ثيسالونيكا سنة 904م بين قوات المكتفي بالله وحامية ثيسالونيكا. {cite:source/tarikh-al-tabari}
+نهب ثيسالونيكا سنة 904م بين قوات المكتفي بالله وحامية ثيسالونيكا. {cite:tarikh-al-tabari}
 
 ## ملاحظة
 

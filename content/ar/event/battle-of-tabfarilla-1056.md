@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-157, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة تَبفَرِيلّا سنة 1056م بين الدولة المرابطية وجدالة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة تَبفَرِيلّا سنة 1056م بين الدولة المرابطية وجدالة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-189, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار أرسموساطة سنة 837م بين قوات المعتصم بالله وحامية أرسموساطة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار أرسموساطة سنة 837م بين قوات المعتصم بالله وحامية أرسموساطة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

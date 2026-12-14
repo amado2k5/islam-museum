@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-190, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار أرضروم سنة 1627م بين قوات مراد الرابع وحامية أرضروم. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار أرضروم سنة 1627م بين قوات مراد الرابع وحامية أرضروم. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

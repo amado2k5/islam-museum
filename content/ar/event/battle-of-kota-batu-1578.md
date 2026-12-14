@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-170, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة كوتا باتو سنة 1578م بين إمبراطورية بروناي والكابتنية العامة للفلبين. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة كوتا باتو سنة 1578م بين إمبراطورية بروناي والكابتنية العامة للفلبين. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

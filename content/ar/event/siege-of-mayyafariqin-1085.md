@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-222, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ميافارقين سنة 1085م بين مروانيون والدولة السلجوقية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار ميافارقين سنة 1085م بين مروانيون والدولة السلجوقية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

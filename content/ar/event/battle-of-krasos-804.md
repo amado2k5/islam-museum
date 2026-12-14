@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-203, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة كراسوس سنة 804م بين الجيش العباسي والجيش البيزنطي بقيادة نقفور الأول. {cite:source/tarikh-al-tabari}
+معركة كراسوس سنة 804م بين الجيش العباسي والجيش البيزنطي بقيادة نقفور الأول. {cite:tarikh-al-tabari}
 
 ## ملاحظة
 

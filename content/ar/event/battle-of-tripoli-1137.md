@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-185, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة طرابلس سنة 1137م بين جيش زنكي وكونتية طرابلس الصليبية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة طرابلس سنة 1137م بين جيش زنكي وكونتية طرابلس الصليبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

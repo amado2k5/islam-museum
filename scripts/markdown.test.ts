@@ -160,3 +160,10 @@ describe("renderProse: a paragraph wholly in Arabic says so", () => {
     expect(renderProse(`The report begins: ${AR}`, "en").html).not.toContain("dir=");
   });
 });
+
+it("links full source IDs and short slugs to one footnote with the same locator", () => {
+  const r = renderProse("A {cite:source/tarikh-al-tabari p. 3} B {cite:tarikh-al-tabari p. 3}", "ar");
+  expect(r.cites).toEqual([{ n: 1, source: "source/tarikh-al-tabari", locator: "p. 3" }]);
+  expect(r.html.match(/href="#note-1"/g)).toHaveLength(2);
+  expect(r.html).not.toContain("{cite:");
+});

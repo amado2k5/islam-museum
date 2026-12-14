@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-158, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة سبْلانتزا سنة 1822م بين اليونانيين والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة سبْلانتزا سنة 1822م بين اليونانيين والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

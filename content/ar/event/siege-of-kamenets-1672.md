@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-191, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار كامينيتس سنة 1672م بين قوات محمد الرابع وحامية كامينيتس. {cite:source/dawlat-uthmaniyya-salabi}
+حصار كامينيتس سنة 1672م بين قوات محمد الرابع وحامية كامينيتس. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

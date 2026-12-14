@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-199, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة الرافنية سنة 1133م بين كونتية طرابلس والدولة الزنكية. {cite:source/tarikh-islam-hasan-ibrahim}
+وقعت معركة الرافنية سنة 1133م في سياق صراع الزنكيين مع الإمارات الصليبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

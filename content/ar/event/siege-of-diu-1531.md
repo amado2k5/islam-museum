@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-169, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ديو سنة 1531م بين القوات العثمانية الغوجاراتية وحامية ديو البرتغالية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار ديو سنة 1531م بين القوات العثمانية الغوجاراتية وحامية ديو البرتغالية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

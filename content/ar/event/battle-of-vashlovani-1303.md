@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-161, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة فاشلوفاني سنة 1303م بين أتابكية صامتسيخه ودولة سلاجقة الروم. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة فاشلوفاني سنة 1303م بين أتابكية صامتسيخه ودولة سلاجقة الروم. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-209, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة بلنجر سنة 652م بين خزر والخلافة الراشدة. {cite:source/kamil-ibn-al-athir}
+معركة بلنجر سنة 652م بين خزر والخلافة الراشدة. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

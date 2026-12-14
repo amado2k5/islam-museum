@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-155, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب بختشيساراي سنة 1525م بين خانية القرم وقبارديا. {cite:source/tarikh-islam-hasan-ibrahim}
+حرب بختشيساراي سنة 1525م بين خانية القرم وقبارديا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

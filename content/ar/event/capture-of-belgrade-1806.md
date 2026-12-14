@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-192, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-أخذ بلغراد سنة 1806م بين قوات سليم الثالث وحامية بلغراد. {cite:source/dawlat-uthmaniyya-salabi}
+أخذ بلغراد سنة 1806م بين قوات سليم الثالث وحامية بلغراد. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

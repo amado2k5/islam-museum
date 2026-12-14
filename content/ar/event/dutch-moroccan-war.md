@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-180, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحرب الهولندية المغربية سنة 1618م بين جمهورية هولندا والسلطنة الشريفة. {cite:source/tarikh-islam-hasan-ibrahim}
+الحرب الهولندية المغربية سنة 1618م بين جمهورية هولندا والسلطنة الشريفة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

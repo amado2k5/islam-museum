@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-160, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة ورداناكيرت سنة 702م بين الدولة الأموية وإمارة أرمينية. {cite:source/tarikh-al-tabari}
+معركة ورداناكيرت سنة 702م بين الدولة الأموية وإمارة أرمينية. {cite:tarikh-al-tabari}
 
 ## ملاحظة
 

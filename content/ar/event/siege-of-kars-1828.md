@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-191, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار قارص سنة 1828م بين قوات محمود الثاني وحامية قارص. {cite:source/dawlat-uthmaniyya-salabi}
+حصار قارص سنة 1828م بين قوات محمود الثاني وحامية قارص. {cite:dawlat-uthmaniyya-salabi}
 
 ## ملاحظة
 

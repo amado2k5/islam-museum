@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-158, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة تبريز سنة 1757م بين الأفغان وقبيلة قاجار. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة تبريز سنة 1757م بين الأفغان وقبيلة قاجار. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-221, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار طليطلة سنة 930م بين قوات عبد الرحمن الناصر لدين الله الأموي وحامية طليطلة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار طليطلة سنة 930م بين قوات عبد الرحمن الناصر لدين الله الأموي وحامية طليطلة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

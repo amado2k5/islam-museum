@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-180, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الحرب الفرنسية الطرابلسية سنة 1681م بين البحرية الفرنسية وإيالة طرابلس. {cite:source/tarikh-islam-hasan-ibrahim}
+الحرب الفرنسية الطرابلسية سنة 1681م بين البحرية الفرنسية وإيالة طرابلس. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

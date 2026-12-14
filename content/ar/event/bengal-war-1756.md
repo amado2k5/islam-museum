@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-162, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب البنغال سنة 1756م بين شركة الهند الشرقية البريطانية ونواب البنغال بقيادة سراج الدولة. {cite:source/tarikh-islam-hasan-ibrahim}
+حرب البنغال سنة 1756م بين شركة الهند الشرقية البريطانية ونواب البنغال بقيادة سراج الدولة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

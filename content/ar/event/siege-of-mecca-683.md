@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-205, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار مكة سنة 683م بين قوات عبد الله بن الزبير وحامية مكة. {cite:source/tarikh-al-tabari}
+حاصر جيش يزيد بن معاوية عبد الله بن الزبير في مكة سنة 683م. {cite:tarikh-al-tabari}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-218, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار غواليور سنة 1196م بين السلطنة الغورية وسلالة قجقاتا. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار غواليور سنة 1196م بين السلطنة الغورية وسلالة قجقاتا. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-161, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة أوغنتانا سنة 1536م بين سلطنة جوهر والإمبراطورية البرتغالية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة أوغنتانا سنة 1536م بين سلطنة جوهر والإمبراطورية البرتغالية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-172, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة أمبا سل سنة 1531م بين سلطنة عدل بقيادة أحمد غراغ وإمبراطورية الحبشة. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة أمبا سل سنة 1531م بين سلطنة عدل بقيادة أحمد غراغ وإمبراطورية الحبشة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

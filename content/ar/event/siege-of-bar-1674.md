@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-190, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار بار سنة 1674م بين قوات محمد الرابع وحامية بار. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار بار سنة 1674م بين قوات محمد الرابع وحامية بار. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

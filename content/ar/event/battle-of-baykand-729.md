@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-211, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة بيكند سنة 729م بين جند خراسان والتركش ومن معهم. {cite:source/kamil-ibn-al-athir}
+معركة بيكند سنة 729م بين جند خراسان والتركش ومن معهم. {cite:kamil-ibn-al-athir}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-166, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار شوشتر سنة 1225م بين الدولة العباسية والدولة الخوارزمية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار شوشتر سنة 1225م بين الدولة العباسية والدولة الخوارزمية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

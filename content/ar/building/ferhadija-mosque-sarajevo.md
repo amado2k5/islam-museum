@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-212, source: "the record's own label, kind, regions, periods, located_in relation and occupations" }
 ---
 
-## التعريف
+## نبذة
 
-مسجد فرحات باشا في الأناضول والقوقاز والبلقان، في عصر إمبراطوريات البارود. {cite:goodwin-ottoman-architecture-1971}
+يقع مسجد فرحات باشا في سراييفو بالبوسنة والهرسك. {cite:goodwin-ottoman-architecture-1971}
 
 ## ملاحظة
 

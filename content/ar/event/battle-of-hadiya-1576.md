@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-199, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة هدية سنة 1576م بين سلطنة عدل والإمبراطورية الإثيوبية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة هدية سنة 1576م بين سلطنة عدل والإمبراطورية الإثيوبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

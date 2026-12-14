@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-185, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار أصيلة سنة 1690م بين قوات سليمان الثاني وحامية أصيلة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار أصيلة سنة 1690م بين قوات سليمان الثاني وحامية أصيلة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

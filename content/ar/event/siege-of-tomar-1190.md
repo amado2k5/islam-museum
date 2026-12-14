@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-219, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار طومار سنة 1190م بين قوات يعقوب المنصور الموحدي وحامية طومار. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار طومار سنة 1190م بين قوات يعقوب المنصور الموحدي وحامية طومار. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

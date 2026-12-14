@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-159, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة فوكولياس سنة 1897م بين مملكة اليونان والدولة العثمانية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة فوكولياس سنة 1897م بين مملكة اليونان والدولة العثمانية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

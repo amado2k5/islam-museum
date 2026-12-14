@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-168, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار تونس سنة 1694م بين إيالة الجزائر وإيالة تونس. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار تونس سنة 1694م بين إيالة الجزائر وإيالة تونس. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

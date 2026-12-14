@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-164, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار جيان سنة 1245م بين قوات السعيد المعتضد الموحدي وحامية جيان. {cite:source/tarikh-ibn-khaldun-ibar}
+حصار جيان سنة 1245م بين قوات السعيد المعتضد الموحدي وحامية جيان. {cite:tarikh-ibn-khaldun-ibar}
 
 ## ملاحظة
 

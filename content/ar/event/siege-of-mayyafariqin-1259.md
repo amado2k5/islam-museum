@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-193, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ميافارقين سنة 1259م بين قوات المرتضى عمر الموحدي وحامية ميافارقين. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار ميافارقين سنة 1259م بين قوات المرتضى عمر الموحدي وحامية ميافارقين. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-213, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار غرناطة سنة 1018م بين قوات عبد الرحمن الرابع المرتضى وحامية غرناطة. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار غرناطة سنة 1018م بين قوات عبد الرحمن الرابع المرتضى وحامية غرناطة. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-218, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار كتاهية سنة 1182م بين الإمبراطورية البيزنطية ودولة سلاجقة الروم. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار كتاهية سنة 1182م بين الإمبراطورية البيزنطية ودولة سلاجقة الروم. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

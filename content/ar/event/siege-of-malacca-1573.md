@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-172, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ملقا سنة 1573م بين سلطنة آتشه وحامية ملقا البرتغالية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار ملقا سنة 1573م بين سلطنة آتشه وحامية ملقا البرتغالية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

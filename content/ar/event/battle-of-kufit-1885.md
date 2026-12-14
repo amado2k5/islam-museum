@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-166, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة كوفيت سنة 1885م بين الدولة المهدية والإمبراطورية الإثيوبية. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة كوفيت سنة 1885م بين الدولة المهدية والإمبراطورية الإثيوبية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-223, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-فتح المرية سنة 1147م بين قوات عبد المؤمن بن علي القمي وحامية المرية. {cite:source/tarikh-islam-hasan-ibrahim}
+فتح المرية سنة 1147م بين قوات عبد المؤمن بن علي القمي وحامية المرية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

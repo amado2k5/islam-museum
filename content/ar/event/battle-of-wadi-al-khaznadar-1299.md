@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-159, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-معركة وادي الخزندار سنة 1299م بين الجيش المغولي بقيادة غازان والجيش المملوكي. {cite:source/tarikh-islam-hasan-ibrahim}
+معركة وادي الخزندار سنة 1299م بين الجيش المغولي بقيادة غازان والجيش المملوكي. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

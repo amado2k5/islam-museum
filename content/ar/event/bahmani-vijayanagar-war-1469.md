@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-155, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حرب البهمنية وفيجاياناجار سنة 1469م بين السلطنة البهمنية وإمبراطورية فيجاياناجار. {cite:source/tarikh-islam-hasan-ibrahim}
+حرب البهمنية وفيجاياناجار سنة 1469م بين السلطنة البهمنية وإمبراطورية فيجاياناجار. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

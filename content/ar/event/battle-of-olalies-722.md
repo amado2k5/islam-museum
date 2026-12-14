@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-203, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-وقعة أولاليس سنة 722م بين الدولة الأموية ومملكة أشتوريش. {cite:source/tarikh-islam-hasan-ibrahim}
+وقعة أولاليس سنة 722م بين الدولة الأموية ومملكة أشتوريش. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

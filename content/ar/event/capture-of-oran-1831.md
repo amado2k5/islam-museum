@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-186, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-الاستيلاء على وهران سنة 1831م بين ملكية يوليو وبايلك الغرب. {cite:source/tarikh-islam-hasan-ibrahim}
+الاستيلاء على وهران سنة 1831م بين ملكية يوليو وبايلك الغرب. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

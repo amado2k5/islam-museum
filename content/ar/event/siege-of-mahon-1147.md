@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-189, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار ماهون سنة 1147م بين قوات عبد المؤمن بن علي القمي وحامية ماهون. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار ماهون سنة 1147م بين قوات عبد المؤمن بن علي القمي وحامية ماهون. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 

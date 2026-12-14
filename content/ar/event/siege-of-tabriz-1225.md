@@ -6,9 +6,9 @@ translators: []
 provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-173, source: "the record's own data (sides and date fields)" }
 ---
 
-## التعريف
+## نبذة
 
-حصار تبريز سنة 1225م بين أتابكة أذربيجان والدولة الخوارزمية. {cite:source/tarikh-islam-hasan-ibrahim}
+حصار تبريز سنة 1225م بين أتابكة أذربيجان والدولة الخوارزمية. {cite:tarikh-islam-hasan-ibrahim}
 
 ## ملاحظة
 
