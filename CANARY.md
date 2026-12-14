@@ -13,6 +13,14 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.6.1 — 2026-12-14
+
+### Fixed
+- In-page links on both sites now stop below the sticky header and any secondary sticky bar under it. The header wraps to different heights by language and window width, so the museum script and the Open Islamic Education app measure the real bars instead of assuming one offset. The museum's Donate link, the university's Coverage and status link, and the course and lesson navigation all land with their headings visible; keyboard focus clears the bars too.
+- The Open Islamic Education course page's right-hand panel no longer runs wider than its column. Its course-path diagram stacks, the course and lab chips wrap their labels, and the whole panel is reachable by ordinary vertical scrolling instead of being cut off at the right edge.
+- The Open Islamic Education lesson page no longer jumps back while the reader scrolls. The active step in the sticky lesson bar was centring itself with scrollIntoView, which also scrolled the page; it now scrolls only its own horizontal row.
+- Clicking a citation in an Open Islamic Education lesson now opens the Sources panel in place instead of carrying the reader to the Sources section at the end of the lesson; without JavaScript, the citation link still jumps there.
+
 ## v3.6.0 — 2026-12-13
 
 ### Fixed

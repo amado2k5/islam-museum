@@ -296,7 +296,7 @@ const R = 54, CIRC = 2 * Math.PI * R, frac = D.stats.share_of_humanity / 100;
   .wl-voices li { margin-block: .45rem; }
   .wl-epilogue { border-block: 1px solid var(--line); padding: 2rem 0; margin-top: 2.4rem; text-align: center; }
   .wl-epilogue p { max-width: var(--measure); margin-inline: auto; }
-  .wl-views { position: sticky; top: 8px; z-index: 5; display: flex; flex-wrap: wrap; gap: .45rem;
+  .wl-views { position: sticky; top: calc(var(--topbar-h, 90px) + 8px); z-index: 5; display: flex; flex-wrap: wrap; gap: .45rem;
     background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: .5rem .9rem; margin-bottom: .4rem; }
   .wl-views a { font-size: .85rem; text-decoration: none; border-radius: 999px; padding: .25rem .75rem; }
   .wl-views a:hover { background: color-mix(in srgb, var(--gold) 14%, transparent); color: var(--gold-text); }
@@ -333,7 +333,7 @@ const R = 54, CIRC = 2 * Math.PI * R, frac = D.stats.share_of_humanity / 100;
   .wl-chip { font: inherit; font-size: .85rem; padding: .35rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
   .wl-chip.on { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, var(--card)); color: var(--gold-text); font-weight: 600; }
   .wl-count { font-size: .85rem; color: var(--muted); margin-inline-start: auto; }
-  .wl-card { scroll-margin-top: 90px; border-inline-start: 4px solid var(--line); transition: transform .18s ease, box-shadow .18s ease; }
+  .wl-card { border-inline-start: 4px solid var(--line); transition: transform .18s ease, box-shadow .18s ease; }
   .wl-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(10,37,51,.12); }
   .wl-card[data-region="apac"] { border-inline-start-color: var(--teal); }
   .wl-card[data-region="mena"] { border-inline-start-color: var(--gold); }
@@ -341,7 +341,6 @@ const R = 54, CIRC = 2 * Math.PI * R, frac = D.stats.share_of_humanity / 100;
   .wl-card.hl { border-color: var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 35%, transparent); }
   .wl-card[hidden] { display: none; }
   .wl-nums b[data-count] { font-variant-numeric: tabular-nums; }
-  section { scroll-margin-top: 80px; }
   @media (prefers-reduced-motion: no-preference) {
     .rv { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
     .rv.in { opacity: 1; transform: none; }

@@ -44,7 +44,7 @@
 .ls-step { padding-bottom: 12px; }
 .ls-js .ls-step + .ls-step { border-top: 0; }
 .ls-step + .ls-step { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 18px; }
-.ls-sh h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); outline: none; scroll-margin-top: calc(var(--top) + 76px); }
+.ls-sh h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); outline: none; }
 .ls-kicker { font: 600 .8rem/1.3 var(--ui); color: var(--green); text-transform: uppercase; letter-spacing: .04em; margin-bottom: .3em; }
 .ls-outcomes { padding-inline-start: 1.1em; } .ls-outcomes b { font-family: var(--ui); color: var(--green); margin-inline-end: 4px; }
 .ls-status-line { font-size: .92em; color: var(--ink-2); }
@@ -55,7 +55,7 @@
 .ls-evidence { position: sticky; top: calc(var(--top) + 64px); max-height: calc(100vh - var(--top) - 80px); overflow: auto; padding: 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); font-size: .92rem; }
 .ls-ev-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
 .ls-ev-head h2 { font-size: 1.15rem; margin: 0; }
-.ls-src { padding: 12px 0; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
+.ls-src { padding: 12px 0; border-top: 1px solid var(--line); } .ls-evidence .ls-src, .ls-drawer .ls-src { scroll-margin-top: 80px; }
 .ls-src h3 { font-size: 1rem; margin: 0 0 .3em; }
 .ls-srcn { display: inline-flex; justify-content: center; min-width: 22px; padding: 0 5px; border-radius: 6px; background: var(--paper-2); font-size: .8rem; }
 .ls-src.ls-hl { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 6px; }
@@ -159,7 +159,6 @@ label.btn:has(.sr-only:focus-visible) { outline: 3px solid var(--gold); outline-
 }
 @media (max-width: 600px) {
   .ls-bar { position: static; }
-  .ls-sh h2 { scroll-margin-top: calc(var(--top) + 12px); }
   .ls-words thead { display: none; }
   .ls-words, .ls-words tbody, .ls-words tr, .ls-words td, .ls-words caption { display: block; width: 100%; }
   .ls-words caption { text-align: start; font-weight: 700; }
