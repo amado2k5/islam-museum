@@ -19,7 +19,7 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const direction = ARABIC_SCRIPT.includes(lang) ? "rtl" : "ltr";
 const t = labels[lang];
-const collection = ui(lang).collection;
+const { collection, a11y } = ui(lang);
 const selected = new Set(studies.objects.map(o => "object/" + o.slug));
 const index = shelfItems("collection").map(({ node, section }) => ({
   slug: node.slug, href: href(lang, node.id), section,
@@ -57,7 +57,49 @@ const cataloguePath = `/${lang}/collection/`;
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="referrer" content="no-referrer" />
-<meta name="theme-color" content="#0a2533" />
+<meta name="theme-color" content="#f9f8f6" />
+<script is:inline>
+  // The gallery has its own full-screen layout. Honour the museum preference before paint.
+  (() => {
+    const root = document.documentElement;
+    const system = matchMedia("(prefers-color-scheme: dark)");
+    const chrome = document.querySelector('meta[name="theme-color"]');
+    function sync() {
+      const dark = root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
+      chrome.content = dark ? "#0a2533" : "#f9f8f6";
+      const button = document.getElementById("theme");
+      if (button) {
+        button.title = dark ? button.dataset.toLight : button.dataset.toDark;
+        button.setAttribute("aria-label", button.title);
+      }
+    }
+    function restore() {
+      try {
+        const saved = localStorage.getItem("theme");
+        if (saved === "dark" || saved === "light") root.dataset.theme = saved;
+        else delete root.dataset.theme;
+      } catch { /* Use the system setting when storage is unavailable. */ }
+      sync();
+    }
+    restore();
+    system.addEventListener("change", sync);
+    window.addEventListener("pageshow", restore);
+    window.addEventListener("storage", event => {
+      if (event.key === "theme" || event.key === null) restore();
+    });
+    document.addEventListener("DOMContentLoaded", () => {
+      const button = document.getElementById("theme");
+      sync();
+      button.hidden = false;
+      button.addEventListener("click", () => {
+        const dark = root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try { localStorage.setItem("theme", root.dataset.theme); } catch { /* Still switch for this visit. */ }
+        sync();
+      });
+    });
+  })();
+</script>
 <meta name="description" content={t.desc} />
 <title>{collection.title} · islam.museum</title>
 <link rel="icon" href={seal} />
@@ -80,6 +122,7 @@ const cataloguePath = `/${lang}/collection/`;
   <button id="catalogueMode">{t.catalog} <span></span></button>
  </nav>
  <div class="utility">
+  <button hidden id="theme" type="button" aria-label={a11y.theme} data-to-dark={a11y.theme} data-to-light={a11y.theme_light}>◐</button>
   <button id="help" aria-label={t.guide}><i data-icon="book"></i><span>{t.guide}</span></button>
   <span class="divider"></span>
   <button id="saved" aria-label={t.saved}><i data-icon="save"></i><span>{t.saved}</span><b id="save-count" hidden></b></button>
