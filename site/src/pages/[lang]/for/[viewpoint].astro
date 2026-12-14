@@ -4,10 +4,11 @@
 // /shell/viewpoint.js only remembers the choice on this device.
 import Door from "../../../components/Door.astro";
 import ViewpointDepth from "../../../components/ViewpointDepth.astro";
+import DoorTransition from "../../../components/DoorTransition.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { ui, LANGS, type Lang } from "../../../lib/i18n";
 import { SITE } from "../../../lib/graph";
-import { VIEWPOINTS, OLD_ALIASES, ICON, STEPS, BLOCK, CARD_LINK, viewpointPath, linkPath, accentStyle, quote, type Viewpoint } from "../../../lib/viewpoints";
+import { VIEWPOINTS, OLD_ALIASES, ARCH, STEPS, BLOCK, CARD_LINK, viewpointPath, linkPath, accentStyle, quote, type Viewpoint } from "../../../lib/viewpoints";
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => [
@@ -40,6 +41,7 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   </html>
 ) : (
 <BaseLayout lang={lang} title={V.name} description={V.line} path={target}>
+  <DoorTransition slot="head" />
   <div class="vpage" style={accentStyle(viewpoint)} data-viewpoint={viewpoint} data-vp-keys={VIEWPOINTS.join(",")}>
     <div class="vcrumb"><div class="wrap">
       <nav aria-label={T.entity.breadcrumb}><p class="crumbs ui"><a href={`/${lang}/`}>{P.home}</a> <span aria-hidden="true">›</span> <a href={`/${lang}/#viewpoints`}>{P.nav_label}</a> <span aria-hidden="true">›</span> <span aria-current="page">{V.name}</span></p></nav>
@@ -52,7 +54,10 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
           <p class="v-eyebrow ui">{P.eyebrow}: {V.name}</p>
           <h1 class="v-title">{V.h}</h1>
           <p class="v-lede">{quote(lang, V.line)}</p>
-          <p><a class="v-cta ui" href="#path">{P.start} <span class="flip" aria-hidden="true">→</span></a></p>
+          <p class="v-estimate ui">{steps.length}&nbsp;{T.pathway.steps} · {steps.reduce((sum, [, minutes]) => sum + minutes, 0)}&nbsp;{P.minutes}</p>
+          <div class="v-actions"><a class="v-cta ui" href="#path">{P.start} <span class="flip" aria-hidden="true">→</span></a>
+            <a hidden data-vp-resume class="ui">{T.pathway.resume} · <span></span></a>
+          </div>
         </div>
       </div>
     </header>
@@ -70,9 +75,9 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
         <ol class="v-steps">
           {steps.map(([key, min], i) => (
             <li>
-              <a href={linkPath(lang, key)}>{P.links[key]}</a>
+              <a data-vp-step={key} href={linkPath(lang, key)}>{P.links[key]}</a>
               <small class="ui">{V.steps[i]}</small>
-              <span class="v-min ui">{min} {P.minutes}</span>
+              <span class="v-min ui">{min}&nbsp;{P.minutes}</span>
             </li>
           ))}
         </ol>
@@ -108,7 +113,7 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
       <h2 id="sw-t">{P.switch_title}</h2>
       <ul>
         {VIEWPOINTS.map((k) => (
-          <li><a class="v-pill" style={accentStyle(k)} href={viewpointPath(lang, k)} aria-current={k === viewpoint ? "page" : undefined}>{P[k].name}</a></li>
+          <li><a class="v-pill" style={accentStyle(k)} href={viewpointPath(lang, k)} aria-current={k === viewpoint ? "page" : undefined}><svg aria-hidden="true" width="17" height="26" viewBox="0 0 100 152" fill="none" stroke="currentColor" stroke-width="7"><path d={ARCH[k]}/><path d="M50 58V148"/></svg>{P[k].name}</a></li>
         ))}
       </ul>
       <p class="ui"><a href={`/${lang}/`}>{P.home}</a></p>
@@ -123,9 +128,39 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   .vcrumb p { margin: 0; font-size: .88rem; }
   .vcrumb .crumbs span[aria-hidden] { margin-inline: .45em; }
   .vsw button { background: none; border: 0; padding: 0; min-height: 24px; font: inherit; color: var(--link, inherit); text-decoration: underline; cursor: pointer; }
-  .v-hero { border-bottom: 6px solid var(--vp); padding: clamp(20px, 4vh, 40px) 0 clamp(24px, 5vh, 44px); }
+  .v-hero { border-block: 1px solid var(--line); background: radial-gradient(ellipse at center, var(--bg), transparent 80%), var(--vt); padding: clamp(20px, 4vh, 40px) 0 clamp(24px, 5vh, 44px); }
   .v-entry { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: clamp(20px, 5vw, 56px); align-items: center; }
-  @media (max-width: 620px) { .v-entry { grid-template-columns: 1fr; } .v-door { max-width: 7rem; } }
+  .v-door { position: relative; isolation: isolate; }
+  .v-door::before { content: ""; position: absolute; inset: 5% -12%; z-index: -1; background: radial-gradient(ellipse, color-mix(in srgb, var(--vp) 24%, transparent), transparent 70%); }
+  .v-estimate { color: var(--muted); font-size: .92rem; margin: 0 0 .85rem; }
+  .v-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+  .v-actions a { overflow-wrap: anywhere; }
+  .v-actions [data-vp-resume] { color: var(--link); }
+  .vpage {
+    overflow-wrap: anywhere;
+    background: color-mix(in srgb, var(--vp) 3%, var(--bg));
+    --route-line: color-mix(in srgb, var(--vp) 32%, var(--bg));
+  }
+  .v-hero { position: relative; isolation: isolate; border-block-color: var(--route-line); }
+  .v-hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: repeating-linear-gradient(45deg, var(--vp) 0 1px, transparent 1px 19px),
+                repeating-linear-gradient(-45deg, var(--vp) 0 1px, transparent 1px 19px);
+    mask-image: linear-gradient(90deg, black, transparent 36%, transparent 72%, black);
+    opacity: .1;
+  }
+  .v-blk > h2::before { content: ""; display: inline-block; width: .5em; height: .5em; transform: rotate(45deg); border: 2px solid var(--vp); margin-inline: .12em .6em; vertical-align: .1em; }
+  .vpage .v-eyebrow { color: var(--vp); font-weight: 600; }
+  .vpage .v-steps li { border-inline-color: var(--route-line); border-top-color: var(--route-line); }
+  .vpage .v-switch { border-top: 1px solid var(--route-line); }
+  .vpage .v-pill:not([aria-current]) { background: var(--card); color: var(--fg); border: 1px solid var(--line); }
+  .vpage .v-pill:not([aria-current]) svg { color: var(--a); fill: var(--t); }
+  .vpage .v-pill:not([aria-current]):hover { border-color: var(--a); text-decoration: underline; }
+  @media (max-width: 620px) {
+    .v-entry { grid-template-columns: minmax(0, 1fr); display: block; }
+    .v-door { float: inline-end; width: 24%; margin-inline-start: 14px; }
+    .v-actions { clear: both; }
+  }
   .v-eyebrow { margin: 0 0 .5rem; font-size: .95rem; color: var(--muted); }
   .v-title { font-size: clamp(1.9rem, 4.4vw, 2.9rem); font-weight: 400; line-height: 1.2; max-width: 22ch; margin: 0 0 .8rem; }
   .v-lede { font-size: 1.15rem; max-width: 46ch; margin: 0 0 1.1rem; }
@@ -135,12 +170,20 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   .v-blk { margin-block: 2rem; }
   .v-blk h2, .v-about h2, .v-switch h2 { font-size: 1.45rem; margin: 0 0 .3rem; }
   .v-sub { margin: 0 0 1rem; font-size: .92rem; color: var(--muted); }
-  .v-thoughts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+  .v-thoughts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
   .v-thoughts li { border-inline-start: 3px solid var(--vp); padding-inline-start: 16px; font-size: 1.15rem; }
   .v-thoughts q { quotes: none; }
-  .v-steps { list-style: none; margin: 0; padding: 0; counter-reset: s; display: grid; gap: 4px; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); }
-  .v-steps li { counter-increment: s; display: flex; flex-direction: column; gap: 4px; background: var(--wall); border-bottom: 5px solid var(--vp); padding: 14px 16px; min-width: 0; }
-  .v-steps li::before { content: counter(s); font-size: 1.6rem; font-weight: 600; line-height: 1.2; }
+  .v-steps { list-style: none; margin: 0; padding: 0; counter-reset: s; display: flex; flex-wrap: wrap; gap: 8px; }
+  .v-steps li { counter-increment: s; flex: 1 1 10rem; position: relative; border-radius: 8px; display: flex; flex-direction: column; gap: 4px; background: var(--card); border: 1px solid var(--line); border-block-end: 3px solid var(--vp); padding: 14px 16px; min-width: 0; }
+  .v-steps li::before { content: counter(s); display: grid; place-items: center; border-radius: 50%; width: 2rem; height: 2rem; background: var(--vp); color: var(--on); font: 600 1rem var(--sans); margin-bottom: 6px; }
+  .v-steps a::after { content: ""; position: absolute; inset: 0; }
+  .v-steps li:is(:hover,:focus-within) { background: var(--vt); border-color: var(--vp); }
+  @media (max-width: 620px) {
+    .v-steps li { flex-basis: 100%; display: grid; grid-template-columns: auto 1fr auto; gap: 6px 10px; align-items: center; }
+    .v-steps li::before { grid-row: 1 / 3; }
+    .v-steps small { grid-column: 2 / 4; }
+    .v-steps li .v-min { grid-area: 1 / 3; margin: 0; padding: 0; }
+   }
   .v-steps a { font-weight: 700; color: var(--fg); text-decoration: none; min-height: 24px; }
   .v-steps a:hover { text-decoration: underline; }
   .v-steps small { color: var(--muted); font-size: .88rem; line-height: 1.45; }
@@ -149,7 +192,7 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   .v-tl li { position: relative; padding-inline-start: 18px; }
   .v-tl li::before { content: ""; position: absolute; inset-inline-start: -9px; top: .5em; width: 15px; height: 15px; border-radius: 50%; background: var(--bg); border: 3px solid var(--vp); box-sizing: border-box; }
   .v-tl b { display: block; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: var(--vp); }
-  .v-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+  .v-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
   .v-card { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; min-width: 0; }
   .v-card h3 { font-size: 1.05rem; margin: 0 0 4px; }
   .v-card p { margin: 0 0 .4rem; color: var(--muted); }
@@ -161,9 +204,17 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   .v-about { background: var(--vt); border-radius: 8px; padding: 1.1rem 1.3rem; margin-block: 2rem 1rem; line-height: 1.65; }
   .v-switch { padding-block: 1rem 3rem; }
   .v-switch ul { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
-  .v-pill { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: .5rem 1.1rem; border-radius: 999px; background: var(--a); color: #fff; font-family: var(--sans); font-weight: 600; text-decoration: none; }
+  .v-pill svg { flex: none; }
+  .v-pill { display: inline-flex; gap: .55rem; max-width: 100%; align-items: center; min-height: 44px; box-sizing: border-box; padding: .5rem 1.1rem; border-radius: 999px; background: var(--a); color: #fff; font-family: var(--sans); font-weight: 600; text-decoration: none; }
   .v-pill[aria-current="page"] { outline: 3px solid var(--fg); outline-offset: 2px; }
   .v-pill:focus-visible, .v-cta:focus-visible, .v-steps a:focus-visible { outline: 3px solid #c5a059; outline-offset: 3px; }
+  @media (min-width: 1600px) {
+    .vpage .wrap { max-width: min(92vw, 98rem); }
+    .v-entry { grid-template-columns: 17rem minmax(0, 1fr); }
+    .vpage .v-title { font-size: 3.5rem; }
+    .vpage .v-steps a, .vpage .v-cta { font-size: 1.2rem; }
+    .vpage .v-steps small, .vpage .v-sub, .vpage .v-min { font-size: 1.05rem; }
+  }
   @media (max-width: 620px) { .v-voices { grid-template-columns: 1fr; } }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme="light"])) .vpage { --vp: var(--ad); --vt: var(--td); --on: #0a2533; --wall: #113f4e; --door-line: #6b8f98; }

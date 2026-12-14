@@ -13,7 +13,28 @@
     var a = document.querySelector('[data-vp="' + k + '"]');
     return a ? a.getAttribute("data-name") : k;
   }
+  // The most recent step is a per-tab shortcut, never a claim of completion.
+  var resume = document.querySelector("[data-vp-resume]");
+  var steps = document.querySelectorAll("[data-vp-step]");
+  var stepKey = K + ".step";
+  steps.forEach(function (a) {
+    a.addEventListener("click", function (event) {
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      try { sessionStorage.setItem(stepKey, page.dataset.viewpoint + "/" + a.dataset.vpStep); } catch (e) {}
+    });
+  });
   function paint() {
+    if (resume) {
+      resume.hidden = true;
+      var saved;
+      try { saved = sessionStorage.getItem(stepKey); } catch (e) {}
+      steps.forEach(function (a) {
+        if (saved !== page.dataset.viewpoint + "/" + a.dataset.vpStep) return;
+        resume.href = a.href;
+        resume.querySelector("span").textContent = a.textContent;
+        resume.hidden = false;
+      });
+    }
     var cur = get();
     if (keys.indexOf(cur) < 0) cur = null;
     var all = document.querySelectorAll("[data-vp]");
@@ -29,7 +50,26 @@
     }
   }
   if (page) set(page.getAttribute("data-viewpoint"));
+  // A remote can move through the visual grid. Tab and Enter keep their native behaviour.
+  if (cards) cards.addEventListener("keydown", function (event) {
+    if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    var key = event.key;
+    if (!/^Arrow(Up|Down|Left|Right)$/.test(key)) return;
+    var doors = Array.from(cards.querySelectorAll(".vp"));
+    var index = doors.indexOf(event.target);
+    if (index < 0) return;
+    var cols = getComputedStyle(cards.querySelector(".vps-grid")).gridTemplateColumns.split(" ").length;
+    var horizontal = key === "ArrowLeft" || key === "ArrowRight";
+    var delta = horizontal ? (key === "ArrowRight" ? 1 : -1) : (key === "ArrowDown" ? cols : -cols);
+    if (horizontal && getComputedStyle(cards).direction === "rtl") delta *= -1;
+    var next = index + delta;
+    if (!doors[next] || (horizontal && Math.floor(index / cols) !== Math.floor(next / cols))) return;
+    event.preventDefault();
+    doors[next].focus();
+  });
   var reset = document.querySelectorAll("[data-vp-reset]");
-  for (var j = 0; j < reset.length; j++) reset[j].addEventListener("click", function () { clear(); paint(); });
+  for (var j = 0; j < reset.length; j++) reset[j].addEventListener("click", function () { clear(); try { sessionStorage.removeItem(stepKey); } catch (e) {} paint(); });
+  window.addEventListener("pageshow", paint);
+  window.addEventListener("storage", paint);
   paint();
 })();

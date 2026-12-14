@@ -4,6 +4,7 @@
 import { landingCollection } from "../lib/collection-gallery";
 import objectLabels from "./objects/labels.json";
 import { numbersFor } from "../lib/numbers";
+import DoorTransition from "./DoorTransition.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Logo from "./Logo.astro";
 import TodayCards from "./TodayCards.astro";
@@ -69,6 +70,7 @@ const featJson = JSON.stringify(Object.fromEntries(Object.entries(featured).map(
 const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways: N.learnPaths });
 ---
 <BaseLayout lang={lang} title={T.tagline} path={path} jsonld={{ "@context": "https://schema.org", "@type": "WebSite", name: "islam.museum", url: "https://islam.museum/", inLanguage: ["en", "ar"], license: "https://creativecommons.org/licenses/by-sa/4.0/", ...a11yLd(lang) }}>
+  <DoorTransition slot="head" />
   <FestivityFront lang={lang} />
   <section class="lhero" aria-labelledby="hero-title">
     <Logo size={300} class="lhero-star" variant="mono" alt={T.name} />
