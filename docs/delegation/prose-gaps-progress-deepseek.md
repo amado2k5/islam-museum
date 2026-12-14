@@ -458,3 +458,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **13 Dec 2026, packet `deepseek-work-193` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
 - **13 Dec 2026, packet `deepseek-work-194` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
 - **14 Dec 2026, packet `deepseek-work-195` (2 building + 2 person pilot pages).** Generated from the records' own label, kind, regions and periods; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-196` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
