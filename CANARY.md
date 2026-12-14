@@ -18,7 +18,10 @@ open a new block on top with the new version and today's date.
 ### Added
 - Four event pages from the records' own sides and dates: المعركة البوسنية في كوسوفو سنة 1831م بين البوسنيين والدولة العثمانية; قصف دلس سنة 1830م بين استعراش آل بوربون وإيالة الجزائر; معارك أوروزغان سنة 1893م بين الهزارة وإمارة أفغانستان; ثورة بوجوك تبه سنة 1446م بين الثوار وسلطات المستكفي بالله الثاني
 - The Qur'an reader gains the reading axis it was missing: the thirty juz'. `/[lang]/words/quran/juz/` lists them and each one is a page of its own, the verses of the juz' in mushaf order, each sura it crosses named where the juz' enters it, and every verse still a door to its museum page. Most juz' begin in the middle of a sura, so a juz' page is not a sura page: the sura reader now shows which juz' a sura begins in, and the Mushaf index links its juz' chips to the juz' pages. The starts are the printed Madinah mushaf's, typed once in `site/src/lib/quran-juz.ts` and checked against the frozen passage records at build time, so a verse cannot fall out of one juz' into another unnoticed.
-- The Tajwid and Tilawah Browser gains a quiz at `/[lang]/tajwid/quiz/`: eleven questions over the ten rules the browser curates, the makharij and their count, the qalqala, the sifat, the madd, the ghunna, the rules of the still nun and the still mim, the waqf and the tafkhim of the divine name. Every question points at the record that carries its answer, with the sources that record cites, so a wrong answer sends the learner to the page that teaches it. Marked on the device like the curriculum mastery checks, with the same passport stamp on a pass; nothing is sent anywhere. Questions are Arabic, English and Urdu; the other four interface languages read the English text.
+- The Tajwid and Tilawah Browser gains a quiz at `/[lang]/tajwid/quiz/`: eleven questions over nine of the rules the browser curates, the makharij and their count, the qalqala, the sifat, the madd, the ghunna, the rules of the still nun and the still mim, the waqf and the tafkhim of the divine name. Every question points at the record that carries its answer, with the sources that record cites, so a wrong answer sends the learner to the page that teaches it. Marked on the device like the curriculum mastery checks, with the same passport stamp on a pass (the mastery-check stamp, which a learner who has already passed a trail's check holds already); nothing is sent anywhere. Questions are Arabic, English and Urdu; the other four interface languages read the English text.
+
+### Fixed
+- The tajweed quiz test file now imports `existsSync`, which it used without importing, so its record check runs instead of throwing. The quiz's wording now says it covers nine of the browser's ten ahkam records, as it does, and its pass message no longer promises a new stamp to a learner who already holds the mastery-check stamp from a trail.
 
 ### Tests
 - Two new test files hold the two new features to their promises: the juz' spans are checked against the mushaf (thirty starts in order, every verse in exactly one juz', the last ending at 114:6, and the verses on either side of a boundary), and the quiz is checked question by question (four options and a valid answer index, a record that the browser carries behind every question, and the same interface keys in Arabic, English and Urdu).
@@ -29,6 +32,7 @@ open a new block on top with the new version and today's date.
 - The Turkish pages on the testimony of faith were refreshed with Microsoft Word machine translations, not yet read by a person.
 
 ### Fixed
+- The translation importer now rejects pages whose links come back empty, stretched or wrapped around a citation; a scan listed the pages already affected, and two Urdu pages were repaired.
 - Eighteen broken links on machine-translated harvest pages (empty or stretched across a sentence) were repaired by hand, with two mistranslations of the testimony of faith.
 
 ## v3.5.1 — 2026-12-13
