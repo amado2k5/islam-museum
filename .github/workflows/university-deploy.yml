@@ -40,9 +40,11 @@ permissions:
   # Read another run's artifact.
   actions: read
 
+# Share the bucket's queue with R2 cleanup for the entire run.
 concurrency:
-  group: university-deploy-production
+  group: pages
   cancel-in-progress: false
+  queue: max
 
 jobs:
   # At most one production release an hour (R2 cost rule, 28 November 2026). A "check" writes nothing and is not

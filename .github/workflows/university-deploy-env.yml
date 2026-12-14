@@ -2,8 +2,8 @@ name: Deploy Open Islamic Education (reusable, one environment)
 
 # Called by university-deploy-uat.yml and university-deploy.yml; never started on its own. It follows DIVE's deploy
 # (dive-deploy-env.yml) step for step and shares none of it: its own build artifact (university-release, made by
-# "Build Open Islamic Education"), its own Worker (workers/university), its own folder in the bucket (university/), its
-# own concurrency groups. The website's, the games' and DIVE's workflows never deploy the programme.
+# "Build Open Islamic Education"), its own Worker (workers/university), its own folder in the bucket (university/).
+# The caller holds the environment’s R2 queue. The website's, the games' and DIVE's workflows never deploy the programme.
 #
 # The environment decides everything it touches, from the same GitHub Environment variables the website uses:
 #   R2_BUCKET      islam-museum-search (production)   islam-museum-uat (uat)

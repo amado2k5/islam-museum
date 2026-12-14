@@ -1,3 +1,6 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+import { parse } from "yaml";
 import { spawnSync } from 'node:child_process';
 import { expect, test } from 'vitest';
 
@@ -55,4 +58,36 @@ test('persistent throttling stops cleanup and reports only confirmed bytes', () 
   expect(run.status).toBe(1);
   expect(run.output).toContain('Deleted: 0 objects (0.00 GB, 0 bytes)');
   expect(run.output).toMatch(/Unattempted: [5-7]/);
+});
+
+test("R2 publishers and cleanup hold the same queue per bucket for the entire workflow", () => {
+  const dir = join(import.meta.dirname, "..", ".github", "workflows");
+  const files = readdirSync(dir).filter(f => f.endsWith(".yml"));
+  const workflows = Object.fromEntries(files.map(name => [name, parse(readFileSync(join(dir, name), "utf8"))]));
+  const load = (name: string) => workflows[name];
+  const locks = { production: "pages", uat: "deploy-uat" };
+  const check = (name: string, group: string) => {
+    expect(load(name).concurrency, name).toEqual({ group, "cancel-in-progress": false, queue: "max" });
+  };
+  check("r2-cleanup-prod.yml", locks.production);
+  check("r2-cleanup-uat.yml", locks.uat);
+  check("r2-seed.yml", locks.production);
+  for (const name of ["games-media.yml", "dive-media.yml"]) {
+    expect(load(name).on.workflow_dispatch.inputs.environment.options.sort()).toEqual(["production", "uat"]);
+    check(name, "${{ inputs.environment == 'production' && 'pages' || 'deploy-uat' }}");
+  }
+  const publishers = new Set<string>();
+  for (const name of files) {
+    const wf = load(name);
+    for (const job of Object.values(wf.jobs ?? {}) as any[]) {
+      if (!/\/(?:deploy(?:-lang|-shared)?|(?:university|games|dive)-deploy)-env\.yml$/.test(job.uses ?? "")) continue;
+      const env = job.with.environment as keyof typeof locks;
+      expect(Object.keys(locks), name).toContain(env);
+      check(name, locks[env]);
+      publishers.add(name);
+      // A second lock in the reusable workflow could deadlock the caller.
+      expect(load(job.uses.split("/").pop()).concurrency, job.uses).toBeUndefined();
+    }
+  }
+  expect(publishers.size).toBeGreaterThanOrEqual(30);
 });

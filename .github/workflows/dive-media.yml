@@ -46,9 +46,11 @@ permissions:
   # A draft release can be read only by a token allowed to write contents; this workflow writes nothing to the repository.
   contents: write
 
+# Share the bucket's queue with R2 cleanup for the entire run.
 concurrency:
-  group: dive-media-${{ inputs.environment }}
+  group: ${{ inputs.environment == 'production' && 'pages' || 'deploy-uat' }}
   cancel-in-progress: false
+  queue: max
 
 jobs:
   media:
