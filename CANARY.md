@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.6.0 — 2026-12-13
 
 ### Added
+- Four event pages from the records' own sides and dates: حصار شوشتر سنة 1225م بين الدولة العباسية والدولة الخوارزمية; حصار فارنا سنة 1658م بين قوات محمد الرابع وحامية فارنا; معركة جبل باماتون سنة 1862م بين الإمبراطورية الهولندية وسلطنة بنجر; معركة كوفيت سنة 1885م بين الدولة المهدية والإمبراطورية الإثيوبية
 - Four event pages from the records' own sides and dates: حصار جند سنة 1221م بين إمبراطورية المغول والدولة الخوارزمية; حصار الجزائر سنة 1510م بين الملكية الكاثوليكية والثعالبة; معركة تورنو سنة 1462م بين الدولة العثمانية والأفلاق; حصار غولكوندا سنة 1687م بين الجيش المغولي بقيادة أورنكزيب والدولة القطبشاهية
 - Four event pages from the records' own sides and dates: معركة نهر نالون سنة 795م بين إمارة قرطبة ومملكة أشتوريش; حصار مالقة سنة 1065م بين طائفة غرناطة وطائفة إشبيلية; حصار جيان سنة 1245م بين قوات السعيد المعتضد الموحدي وحامية جيان; فتح بودا سنة 1541م بين قوات سليمان القانوني وحامية بودا
 - Two manual R2 cleanup workflows (UAT and production) let the founder dry-run and then delete only storage objects no longer referenced by the live sync manifest and older than a chosen retention period, so old deploy files stop accumulating cost without touching anything the site still serves.
