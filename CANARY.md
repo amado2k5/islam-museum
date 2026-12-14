@@ -22,6 +22,9 @@ open a new block on top with the new version and today's date.
 ### Added
 - Engineering notes explain how to maintain the door transitions, check navigation and keep sources visible in event and biography pages.
 
+### Changed
+- The two Arabic Hijra reading pages have more room for content. Failed or cancelled fast builds stay stopped so a fresh build can use the latest fixes.
+
 ### Tests
 - The navigation checks now verify the shared University link separately from the homepage-only banner.
 

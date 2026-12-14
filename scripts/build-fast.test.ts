@@ -91,6 +91,16 @@ describe("the fast build's pieces", () => {
     }
   });
 
+  it("leaves failed fast builds stopped for a fresh dispatch", () => {
+    const dir = join(root, ".github/workflows");
+    expect(readdirSync(dir)).not.toContain("build-fast-rerun.yml");
+    const text = readFileSync(join(dir, "build-fast.yml"), "utf8");
+    expect(text).not.toMatch(/for attempt in|gh run rerun/);
+    for (const command of ["build:lang:pages", "build:lang:search", "build:shared"]) {
+      expect(text.split("npm --prefix site run " + command)).toHaveLength(2);
+    }
+  });
+
   it("the workflow is started by hand only and deploys nothing", () => {
     const text = readFileSync(join(root, ".github/workflows/build-fast.yml"), "utf8");
     const on = (parse(text) as any).on ?? (parse(text) as any).true;
