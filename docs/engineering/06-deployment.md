@@ -11,7 +11,7 @@ _The founder's step-by-step path through the build, both deploys and the graph s
 | Environment | Where | Updated by |
 |---|---|---|
 | Production site | Cloudflare (site Worker `islam-museum-site` on R2 bucket `islam-museum-search` + Pages project `islam-museum` for code), `islam.museum` (+ `www`), API at `api.islam.museum` | `deploy.yml`, manual, founder only |
-| UAT site (since 1 Nov 2026, section 8) | Cloudflare (site Worker `islam-museum-site-uat` on R2 bucket `islam-museum-uat` + Pages project `islam-museum-uat`), `uat.islam.museum`, API at `uat-api.islam.museum`; never indexed | `deploy-uat.yml`, manual, founder only |
+| UAT site (since 1 Nov 2026, section 8) | Cloudflare (site Worker `islam-museum-site-uat` on R2 bucket `islam-museum-uat` + Pages project `islam-museum-uat`), `uat.islam.museum`, API at `uat-api.islam.museum`; crawlers allowed since the founder's setting of 13 December 2026, from the next UAT deploy | `deploy-uat.yml`, manual, founder only |
 
 **What goes where (founder rule, 28 Oct 2026).** Cloudflare Pages and the site Worker's static assets hold only code and logic (scripts, styles and a few root pages); the HTML pages, data, content, maps, images, pictures, video, search indexes and the open-data JSON are on Cloudflare R2, served through the site Worker or at api.islam.museum (founder rule, 28 October 2026).
 
@@ -217,12 +217,12 @@ Environment's variables and secrets differ. The usual flow is: start the UAT dep
 | S3 keys | repository `R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY` | the `uat` Environment's pair, scoped to the UAT bucket only |
 | Sync token | repository `R2_SYNC_TOKEN` | the `uat` Environment's `R2_SYNC_TOKEN` |
 | IndexNow ping | yes (unless `INDEXNOW=off`) | never |
-| Indexing | normal | `/robots.txt` answers `Disallow: /`, every response carries `X-Robots-Tag: noindex, nofollow` |
+| Indexing | normal | `ROBOTS = "allow"` (founder, 13 December 2026): the build's `/robots.txt`, no `X-Robots-Tag`. A UAT Worker deployed before that date still answers `Disallow: /` with `noindex, nofollow` |
 
 **How the same build works on both hosts.** Everything in `dist` is relative except a
 few production hostnames in metadata (canonical URLs, JSON-LD, sitemap, feed), which UAT
 keeps as they are (a canonical URL pointing at production is exactly right for a copy
-that must not be indexed), and one functional one: the `/api/*` rule in
+of the production site), and one functional one: the `/api/*` rule in
 `site/public/_redirects` sends API requests to `api.islam.museum`. The site Worker
 translates that at serve time from its environment's `HOST_REWRITES` var
 (`api.islam.museum=uat-api.islam.museum` in `[env.uat.vars]`; production has none, so its

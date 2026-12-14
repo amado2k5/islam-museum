@@ -86,7 +86,7 @@ Times measured on 3 December 2026: first full load 149 to 202 s into the local m
 | Synced | by hand ("Sync Neo4j from git"), after a production deploy of the site, from the same commit | by hand; and on a push to `main` that changes the graph, when the repository variable `NEO4J_AUTOSYNC_UAT` is `true` |
 | Deployed | "Deploy the graph API to production" | "Deploy the graph API to UAT" |
 | Answers cached for | a day | five minutes |
-| Indexed by search engines | yes | never (`X-Robots-Tag: noindex`) |
+| Crawlers | allowed | allowed (`ROBOTS = "allow"`, founder, 13 December 2026), from the next UAT deploy |
 
 Nothing in the UAT section of the Worker configuration names a production resource, and the deploy workflow refuses a UAT run that does.
 

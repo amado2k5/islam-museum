@@ -129,7 +129,7 @@ Each deploy takes its Worker code and configuration from the **built commit**, n
 | `build_run_id` | the build's run id (required) |
 | `source_branch` | `main` |
 
-It publishes to `https://uat.islam.museum` (bucket `islam-museum-uat`, its own Workers and Pages project). It changes nothing in production. UAT is never indexed.
+It publishes to `https://uat.islam.museum` (bucket `islam-museum-uat`, its own Workers and Pages project). It changes nothing in production. Crawlers are allowed on UAT since 13 December 2026, from its next deploy.
 
 **The next UAT deploy will be a large one.** On 6 December 2026 UAT still held the build of 20 November (section 15): 463,379 pages by its stamp, no Turkish or Indonesian pages, no workbench. Production's stamp said 728,662 pages. This workflow has never been run against UAT, so its time is not measured; expect longer than a production deploy, because nearly every file will be new or changed. Every file written is one R2 write (Class A, $4.50 a million): at least the 730,000 pages, plus the search index files, which is a few dollars by that arithmetic. That is an estimate, not a measurement.
 
