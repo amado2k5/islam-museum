@@ -74,6 +74,38 @@ def from_numbers(s):
     return re.sub(r"\s*\(?\b82(\d{8})\b\)?", lambda m: f"</x{int(m.group(1))}>", s)
 
 
+def target_titles(ident, lang):
+    """The linked record's own title in the target language (data/<class>/<slug>.yaml label.<lang>), if it has one."""
+    try: raw = open(os.path.join(ROOT, "data", ident + ".yaml"), encoding="utf-8").read()
+    except OSError: return []
+    m = (re.search(r"^label:\s*\{(.*)\}\s*$", raw, re.M) or re.search(r"^label:\s*\n((?:[ \t]+.*\n)+)", raw, re.M))
+    if not m: return []
+    v = re.search(rf'(?:^|[\s,{{]){lang}:\s*(?:"([^"]+)"|\'([^\']+)\'|([^,\n}}]+))', m.group(1), re.M)
+    return [x.strip() for x in v.groups() if x and x.strip()] if v else []
+
+
+def relink(tr, links, titles):
+    """Word moves a link's two markers out of order when the word order changes (end before start, nothing between,
+    or one gone). Where the linked record's own title stands exactly once in the paragraph, wrap it again; otherwise
+    leave the paragraph as it is, so that the record is refused. Nothing is guessed (14 December 2026)."""
+    for i, ident in enumerate(links, 1):
+        if len(re.findall(rf"<x{i}>[^<]*[^<\s][^<]*</x{i}>", tr)) == 1 and tr.count(f"<x{i}>") == 1 and tr.count(f"</x{i}>") == 1: continue
+        bare = re.sub(rf"</?x{i}>", " ", tr)
+        for title in titles(ident):
+            if len(title) < 3: continue
+            tail = r"(?:['\u2019]\w+)?" if len(title) < 5 else r"\w*(?:['\u2019]\w+)?"
+            rx = re.compile(rf"(?<![\w<]){re.escape(title)}{tail}(?!\w)", re.I)
+            spans = [m.span() for m in rx.finditer(bare)]
+            if len(spans) != 1: continue
+            a, b = spans[0]
+            before = bare[:a]
+            inside = sum(len(re.findall(rf"<x{j}>", before)) - len(re.findall(rf"</x{j}>", before)) for j in range(1, len(links) + 1) if j != i)
+            if inside > 0 or "<" in bare[a:b] or "[[" in bare[a:b]: continue
+            tr = re.sub(r"(?<=\S)  +", " ", bare[:a] + f"<x{i}>" + bare[a:b] + f"</x{i}>" + bare[b:]).strip()
+            break
+    return tr
+
+
 def repair(tr, en, kept, links):
     """Google often strips the <xN> tags and sometimes a [[N]] marker. Put back what can be put back without guessing:
     "[N]" becomes "[[N]]"; a citation marker that closed the English paragraph is appended to the translation; a link
@@ -274,6 +306,7 @@ def main():
                     if "fixed" in l: out.append(l["fixed"]); continue
                     tr, head = next(it), l["prefix"].startswith("#")
                     tr = tidy(from_numbers(tr) if rec.get("scheme") in ("num", "link", "link2") else tr)
+                    if rec.get("scheme") == "num" and l["links"]: tr = relink(tr, l["links"], lambda ident: target_titles(ident, lang))
                     if not re.search(r"…|\.\.\.", l["en"]): tr = re.sub(r"\s*(?:…|\.\.\.)", "", tr)  # the museum writes no ellipses; Google adds them
                     if lang == "ur" and not UR_HONORIFIC.search(l["en"]): tr = strip_ur_honorifics(tr)
                     elif lang != "ur" and not HONORIFIC.search(l["en"]): tr = strip_lat_honorifics(tr)

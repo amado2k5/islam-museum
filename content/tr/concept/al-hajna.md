@@ -2,11 +2,11 @@
 id: concept/al-hajna
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-hajna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/concept/al-hajna.md}
 ---
 ## Özet
-Araplar arasında melezleşme, ulusun oğluna yapıştırılan sosyal bir damgadır. Ahmed Amin, haberlerini "Duha al-Islam"da Araplar ile [[concept/mawali|Mavaliler]] arasındaki çatışma bağlamında sunar. {cite:duha-islam}
+Araplar arasında develer, ulusun oğluna verilen sosyal bir damgadır. Ahmed Amin, haberlerini 'Duha al-Islam'da Araplar ile [[concept/mawali|sadık]] arasındaki çatışma içinde sunar. {cite:duha-islam}
 
 ## Demek
 Lisan al-Arab, melez konuşmanın utanç verici olmadığını ve Arap melezinin kusurlu olduğu için ulusun oğlu olduğunu belirtiyor. {cite:duha-islam}
@@ -17,4 +17,4 @@ Lisan al-Arab, melez konuşmanın utanç verici olmadığını ve Arap melezinin
 ## Örnekler
 Rivayete göre, bir bedevi hakim Suwara'ya kendi mirası ve kardeşi Wahjin'in mirası hakkında sormuş, Suwara ise paranın eşit olduğunu söylemiştir. Bedevi, Al-Hacin'in kendisini kendisiyle eşitlemesine sinirlenmiştir. {cite:duha-islam}
 
-Halid bin Abdullah el-Kasri, annesi Roma kadını olduğu için şairlerden hicivle karşılaştı. {cite:duha-islam}
+[[person/khalid-ibn-abdallah-al-qasri|Halid bin Abdullah el-Kasri, annesi Roma kadını olduğu için şairlere yönelik]] hicivle karşılaştı. {cite:duha-islam}

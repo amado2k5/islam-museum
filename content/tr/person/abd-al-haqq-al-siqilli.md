@@ -2,14 +2,14 @@
 id: person/abd-al-haqq-al-siqilli
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abd-al-haqq-al-siqilli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/person/abd-al-haqq-al-siqilli.md}
 ---
 ## Genel Bakış
-Abdül-Haqk ibn Muhammed ibn Harun, Ebu Muhammed el-Sahmi el-Kureşi el-Siqilli, önde gelen bir Maliki hukukçusuydu. El-Zarkali onun ölüm yılını Hicri 466 (Miladi 1073) olarak belirtir ancak doğum yılını belirtmez. İskenderiye'de ( Miladi {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282} öldü.
+Abd al-Haqq ibn Muhammed bin Harun, Ebu Muhammed el-Sahmi el-Kurashi el-Siqilli, önde gelen bir Maliki hukukçusuydu. El-Zarkali, onun 466 Hicri yılında, yani 1073 M.S. yılında öldüğünü belirtir, ancak doğum yılını belirtmez. [[place/alexandria|yılında İskenderiye]] {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282} yılında öldü.
 
 ## Biyografisi
-El-Zarkali, onun Sicilya'da eğitim gördüğünü [[place/siqilliya|ve]] iki kez Hac yaptığını söyler {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}. Hicri 450 yılında Mekke'de İmam el-Haramayn el-Cüveyni, Abd el-Malik ibn Yusuf [[person/imam-al-haramayn-al-juwayni|el-Cüveyni ile tanışmış]] ve Maliki fıkıhı konusunda aralarında geçen sorular, Mısır Milli Kütüphanesi'nde bulunan "İmam Abd el-Haqq el-Siqilli'nin Soruları ve İmam el-Cüveyni'ye Cevapları" adlı el yazmasında toplanmıştır {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}. Mısır'ı defalarca ziyaret etmiş ve İskenderiye'de vefat etmiştir {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}.
+Al-Zarkali, [[place/siqilliya|Sicilya]] 'de eğitim gördüğünü ve iki kez {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282} Hac yaptığını belirtir. 450 Hicri Mekke'de İmam el-Haramayn el-Cuveyi Abdülmelik bin Yusuf [[person/imam-al-haramayn-al-juwayni|el-Cuveyni]] ile tanıştı. Mısır Ulusal Kütüphanesi'nde {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282} "İmam Abdülhak el-Siqilli'nin Sorunları ve Cevapları" başlığı altında Maliki fıkıhında derlenen eserleri vardı. Mısır'ı defalarca ziyaret etti ve İskenderiye'de {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282} hayatını kaybetti.
 
 ## Eserleri
-El-Zarkali'nin de belirttiği gibi, yazıları arasında "Al-Nukat wal-Furuq li-Masa’il al-Mudawwana" (Mudawwana Meselelerine İlişkin İnce Noktalar ve Ayrımlar) adlı eseri de bulunmaktadır; bu eserin ilk bölümü Madrid Kütüphanesi'ndedir ve yazdığına pişman olduğu söylenmektedir {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}. Ayrıca Mudawwana'yı açıklayan büyük bir eser olan "Tahdhib al-Matalib" (Taleplerin İncelenmesi) ve "Mudawwana'nın Sözcük Seçiminin Doğru Kullanımı" başlıklı bir bölüm de yazmıştır {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}. Şiir de yazmıştır {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}.
+El-Zarkali'nin bahsettiği kitapları arasında, Madrid Kütüphanesi'nde bulunan 'Al-Nukat wa al-Furuq lil-Masa'il al-Mudawwana' vardır ve yazdığı için pişman olduğu söylenir {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}. Bunlar arasında önemli bir yorum olan 'Tahdhib al-Matalib' ve 'Mudawwana'nın Sözlerinin Düzeltilmesi' {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282} bölümü vardır. Ayrıca şiirler yazdı {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 282}.

@@ -2,27 +2,27 @@
 id: concept/malak-maryam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/malak-maryam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-14), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-14, source: content/ar/concept/malak-maryam.md}
 ---
 
 ## Özet
-Meryem'in meleği, ona insan olarak görünen ve ona iyi bir çocuk müjdesini veren kraldır; [[passage/quran-3-42|İmran 42]], [[passage/quran-19-16|Meryem 16]] ve [[passage/quran-19-17|Meryem 17]] ailesindedir. Çoğunluğa göre, bu Gabriel {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
+Meryem'in kralı, onu insan olarak temsil eden ve ona doğru bir hizmetkâr müjdesini veren kraldır; bu, [[passage/quran-3-42|Al-Imran 42]], [[passage/quran-19-16|Mary 16]] ve [[passage/quran-19-17|Mary 17]]'de belirtilmiştir. Kamuoyuna göre o, Gabriel {cite:tanzil-quran} {cite:tafsir-ibn-kathir}.
 
 ## Kur'an'daki Hikaye
-- [[passage/quran-19-16|Meryem 16]] 'dan [[passage/quran-19-22|Meryem 22]]'ye: Meryem Suresindeki Meryem'in hikayesi, ailesinden reddedilmesi, Ruh'un buluşması ve doğumun gelişi {cite:tanzil-quran}.
-- [[passage/quran-19-17|Meryem 17]] — ve onda krallık ona mükemmel bir insan olarak göründü {cite:tanzil-quran}.
-- [[passage/quran-19-18|Meryem 18]], [[passage/quran-19-19|Meryem 19]], [[passage/quran-19-20|Meryem 20]], [[passage/quran-19-21|Meryem 21]], Meryem [[passage/quran-19-22|22]]: Meryem ve Müjde hikayesi bağlamında {cite:tanzil-quran}.
-- [[passage/quran-3-42|Al-Imran 42]] — ve içinde İsa'nın müjdesi vardır {cite:tanzil-quran}.
-- [[passage/quran-3-43|El-İmran 43]], [[passage/quran-3-44|İmran 44]], [[passage/quran-3-45|İmran 45]], [[passage/quran-3-46|İmran 46]], İmran 47 [[passage/quran-3-47|: El-İmran]] {cite:tanzil-quran} Meryem'in hikayesi bağlamında.
+- [[passage/quran-19-16|Meryem 16]] ila [[passage/quran-19-22|Meryem 22]]: Meryem'in Surah Maryam'daki hikayesi; ailesiyle kavuşması, Ruh'un buluşması ve emeğin gelişi {cite:tanzil-quran}.
+- [[passage/quran-19-17|Mary 17]] — burada kral ona insan olarak tasvir edilmiştir {cite:tanzil-quran}.
+- [[passage/quran-19-18|Meryem 18]] [[passage/quran-19-19|Meryem 19]] ve [[passage/quran-19-20|Meryem 20]] [[passage/quran-19-21|Meryem 21]] ve [[passage/quran-19-22|Meryem 22]]: Meryem ve Müjde hikayesi bağlamında {cite:tanzil-quran}.
+- [[passage/quran-3-42|Al Imran 42]] — burada İsa'nın müjdesi {cite:tanzil-quran} duyurulur.
+- [[passage/quran-3-43|Al Imran 43]] ve [[passage/quran-3-44|Al Imran 44]] ve [[passage/quran-3-45|Al Imran 45]] ve [[passage/quran-3-46|Al Imran 46]] ve [[passage/quran-3-47|Al Imran 47]]: İmran Ailesindeki Meryem hikayesi bağlamında {cite:tanzil-quran}.
 
 ## Hadislerde
-- [[passage/quran-19-17|Meryem 17]] 'de, "ruhumuz" ona insan olarak yeniden doğdu — ve özür yorumlarında ruh Cebrail'dir {cite:tafsir-ibn-kathir}.
+- [[passage/quran-19-17|Meryem 17'de "ruhumuzun" birlikte insan olduğu]] — ve atasözündeki yorumlarda ruh Cebrail (Gabriel {cite:tafsir-ibn-kathir}.
 - Başka bir anlatımda, Meryem adamı gördüğünde, "Tanrı korkusu varsam senden En Merhametli'ye sığınırım" dedi — tıpkı {cite:tanzil-quran} ve {cite:tafsir-ibn-kathir}. ayetlerde olduğu gibi).
 
 ## Ona iyi haberler verdiği
-- "O'nun sözüyle, adı İsa, Meryem'in oğlu İsa'dır." [[passage/quran-3-42|Al-İmran 42]] 'de — yani İsa {cite:tanzil-quran}.
-- Cebrail'in Meryem'e temiz bir erkek çocuğu müjdelemesi hakkındaki ayet diyerek Meryem [[passage/quran-19-19|19]] 'da — yani İsa {cite:tanzil-quran}.
+- "O'nun sözüyle, adı Meryem'in oğlu İsa Mesih'tir" [[passage/quran-3-42|Al-İmran 42]]'de — İsa {cite:tanzil-quran} anlamına gelir.
+- Gabriel'in saf bir çocuk olarak Meryem'e [[passage/quran-19-19|19]] — yani İsa {cite:tanzil-quran} — sevdiği müjde.
 - Yorumda, onu temsil eden kral Gabriel'dir {cite:tafsir-ibn-kathir}.
 
 ## Yorumculara göre
@@ -34,6 +34,6 @@ Meryem'in meleği, ona insan olarak görünen ve ona iyi bir çocuk müjdesini v
 - Orijinal yorum, onların Gabriel {cite:tafsir-ibn-kathir} olduğudur.
 
 ## Araştırmacılar İçin Notlar
-- İmran ailesinde "El-Malik [[passage/quran-3-42|" 42]] tekil, Maryam'taki "El-Malaika" [[passage/quran-19-16|ise 16]] çoğuldur — ve Tafsir'de tek bir kraldır {cite:tafsir-ibn-kathir}.
-- İncil'deki meslektaşları, [[concept/malaikat-ibrahim|İbrahim'in Melekleri sayfasındaki]] İbrahim'dir.
+- Al-İmran [[passage/quran-3-42|"El-Malik"]] 42 tekildir, [[passage/quran-19-16|Meryem'deki "El-Malaika" ise çoğul]] 16 — ve Tafsir'de onlar tek bir Kraldır {cite:tafsir-ibn-kathir}.
+- İncil'deki meslektaşları, [[concept/malaikat-ibrahim|İbrahim'in Melekleri]] sayfasında yer alan İbrahim'dir.
 - Onları temsil eden ayrıntılar biyografi kitaplarından ve orijinal ilke, müjdelerinin Kur'an'da {cite:tafsir-ibn-kathir} yer aldığıdır.
