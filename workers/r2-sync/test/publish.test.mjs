@@ -204,7 +204,7 @@ test("rootFiles lists the root data files, including the nested .well-known/api-
   writeFileSync(join(root, ".well-known", "api-catalog"), "{}");
   writeFileSync(join(root, ".well-known", "security.txt"), "x");
   mkdirSync(join(root, "sitemap-dir.xml"));
-  assert.deepEqual(rootFiles(root).sort(), [".well-known/api-catalog", "favicon.svg", "feed.xml", "sitemap-index.xml"]);
+  assert.deepEqual(rootFiles(root).sort(), [".well-known/api-catalog", "favicon.svg", "feed.xml", "robots.txt", "sitemap-index.xml"]);
 });
 
 // ---- churn report -------------------------------------------------------------------------------------------------

@@ -90,7 +90,7 @@ test("cleanup waits outside independent publisher queues and locks only the muse
   for (const name of files) {
     const wf = load(name);
     for (const job of Object.values(wf.jobs ?? {}) as any[]) {
-      if (!/\/(?:deploy(?:-lang|-shared)?|(?:university|games|dive)-deploy)-env\.yml$/.test(job.uses ?? "")) continue;
+      if (!/\/(?:deploy(?:-lang|-shared|-quick)?|(?:university|games|dive)-deploy)-env\.yml$/.test(job.uses ?? "")) continue;
       const env = job.with.environment as keyof typeof locks;
       expect(Object.keys(locks), name).toContain(env);
       const app = /^(university|games|dive)-/.exec(name)?.[1];

@@ -8,7 +8,7 @@ import { parse } from "yaml";
 
 const dir = join(import.meta.dirname, "..", ".github", "workflows");
 const load = (f: string) => parse(readFileSync(join(dir, f), "utf8")) as { on: any; jobs: Record<string, any> };
-const ENV_WORKFLOWS = ["./.github/workflows/deploy-env.yml", "./.github/workflows/deploy-lang-env.yml", "./.github/workflows/deploy-shared-env.yml"];
+const ENV_WORKFLOWS = ["./.github/workflows/deploy-quick-env.yml", "./.github/workflows/deploy-env.yml", "./.github/workflows/deploy-lang-env.yml", "./.github/workflows/deploy-shared-env.yml"];
 
 /** Website workflows (not the reusable ones) with a job that publishes to production. */
 const production = readdirSync(dir)

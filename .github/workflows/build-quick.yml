@@ -1,0 +1,41 @@
+name: Build quick files (podcasts and discovery)
+run-name: Quick build • ${{ inputs.files }}
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "podcasts = all feeds. Or comma-separated paths like podcast/university-feed.xml,robots.txt"
+        type: string
+        default: podcasts
+
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/quick_files.py
+            /site/public/podcast/
+            /site/public/robots.txt
+            /site/public/BingSiteAuth.xml
+      - name: Validate and package selected files
+        env:
+          FILES: ${{ inputs.files }}
+        run: python3 scripts/quick_files.py build
+      - uses: actions/upload-artifact@v7
+        with:
+          name: quick-files
+          path: quick/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Show promotion ID and file hashes
+        run: |
+          echo "Use build run ID $GITHUB_RUN_ID for UAT and production." >> "$GITHUB_STEP_SUMMARY"
+          cat quick/bundle.json >> "$GITHUB_STEP_SUMMARY"

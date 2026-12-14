@@ -51,7 +51,9 @@ test("non-language paths go to static assets", () => {
   // The RFC 9727 API catalog (/.well-known/api-catalog) is a root data file too; other .well-known paths are not.
   assert.deepEqual(resolve("/.well-known/api-catalog"), { type: "r2", key: ".well-known/api-catalog" });
   assert.deepEqual(resolve("/.well-known/security.txt"), { type: "assets" });
-  assert.deepEqual(resolve("/robots.txt"), { type: "assets" });
+  for (const key of ["robots.txt", "BingSiteAuth.xml", "podcast/feed.xml", "podcast/university-feed.xml"]) {
+    assert.deepEqual(resolve("/" + key), { type: "r2", key });
+  }
   assert.deepEqual(resolve("/_astro/app.js"), { type: "assets" });
   assert.deepEqual(resolve("/"), { type: "assets" });
   assert.deepEqual(resolve("/arabic/x/"), { type: "assets" });
@@ -189,4 +191,15 @@ test("legacy time-browser year URLs redirect to the explorer front page", () => 
   assert.deepEqual(resolve("/ar/time-browser/632"), { type: "redirect", location: "/ar/time-browser/" });
   assert.deepEqual(resolve("/en/time-browser/all/"), { type: "r2", key: "en/time-browser/all/index.html" });
   assert.deepEqual(resolve("/en/time-browser/guide/"), { type: "r2", key: "en/time-browser/guide/index.html" });
+});
+
+test("quick file caching is limited to discovery files and podcast assets", async () => {
+  const { isQuickFile } = await import("../src/route.js");
+  for (const path of ["/podcast/feed.xml", "/podcast/feed-ar.xml", "/podcast/university-feed.xml",
+    "/podcast/university-cover.jpg", "/robots.txt", "/BingSiteAuth.xml"]) {
+    assert.equal(isQuickFile(path), true);
+  }
+  for (const path of ["/feed.xml", "/podcast/big.mp3", "/en/", "/sitemap.xml", "/robots.txt/"]) {
+    assert.equal(isQuickFile(path), false);
+  }
 });

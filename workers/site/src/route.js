@@ -16,7 +16,8 @@ export const R2_DATA_DIRS = ["media", "edu", "timeline-data", "gift-shop", "bran
 // Data files at the site root (sitemaps, feed, llms.txt, search synonyms, favicons, the RFC 9727 API catalog under
 // /.well-known/) follow the same rule. Keep in step with ROOT_FILES in publish.mjs and workers/r2-sync/src/index.js,
 // run_worker_first and deploy-env.yml.
-export const R2_ROOT_FILES = [/^\/sitemap[\w-]*\.xml$/, /^\/feed\.xml$/, /^\/llms(-full)?\.txt$/, /^\/search-synonyms\.\w+\.json$/, /^\/favicon[\w-]*\.(png|svg|ico)$/, /^\/apple-touch-icon\.png$/, /^\/\.well-known\/api-catalog$/];
+export const R2_ROOT_FILES = [/^\/sitemap[\w-]*\.xml$/, /^\/feed\.xml$/, /^\/robots\.txt$/, /^\/BingSiteAuth\.xml$/, /^\/llms(-full)?\.txt$/, /^\/search-synonyms\.\w+\.json$/, /^\/favicon[\w-]*\.(png|svg|ico)$/, /^\/apple-touch-icon\.png$/, /^\/\.well-known\/api-catalog$/];
+export const isQuickFile = path => /^\/(?:robots\.txt|BingSiteAuth\.xml|podcast\/[a-z0-9-]+\.(?:xml|jpg|png))$/.test(path);
 const isDataPath = (pathname) => R2_DATA_DIRS.some((d) => pathname.startsWith(`/${d}/`)) || R2_ROOT_FILES.some((r) => r.test(pathname));
 
 // Returns { type: "r2", key } | { type: "redirect", location } | { type: "assets" }.

@@ -1,5 +1,7 @@
 # 65 · Podcast pipeline — how the museum's children's podcasts are made
 
+For new episodes, use [quick podcast releases](quick-files.md) to publish the selected feed from main. The original counts below describe the November launch.
+
 The engineering record of the museum's two children's story podcasts: where
 the stories come from, how the voices are recorded, how each episode becomes
 a picture-book video, the quality gate every episode must pass before it is

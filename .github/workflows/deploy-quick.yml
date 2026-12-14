@@ -1,0 +1,39 @@
+name: Deploy quick files to PRODUCTION
+run-name: Quick production • ${{ inputs.build_run_id || inputs.files }}
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "podcasts = all feeds. Or comma-separated paths like podcast/university-feed.xml,robots.txt"
+        type: string
+        default: podcasts
+      build_run_id:
+        description: "Optional Build quick files run ID. Uses its selection instead of files. Blank builds directly from main."
+        type: string
+      urgent:
+        description: "Founder only, for broken production within the hourly spacing window"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+  deployments: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+  queue: max
+jobs:
+  spacing:
+    name: Hourly spacing
+    uses: ./.github/workflows/deploy-spacing.yml
+    with:
+      urgent: ${{ inputs.urgent }}
+  publish:
+    needs: spacing
+    uses: ./.github/workflows/deploy-quick-env.yml
+    with:
+      environment: production
+      files: ${{ inputs.files }}
+      build_run_id: ${{ inputs.build_run_id }}
+    secrets: inherit

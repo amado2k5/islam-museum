@@ -34,7 +34,7 @@ const TARGETS = [
 ];
 // Data files at the dist root (sitemaps, feed, llms.txt, search synonyms, favicons), published under their own
 // names. Keep in step with R2_ROOT_FILES in workers/site/src/route.js and ROOT_FILES in ../src/index.js.
-const ROOT_FILES = [/^sitemap[\w-]*\.xml$/, /^feed\.xml$/, /^llms(-full)?\.txt$/, /^search-synonyms\.\w+\.json$/, /^favicon[\w-]*\.(png|svg|ico)$/, /^apple-touch-icon\.png$/, /^\.well-known\/api-catalog$/];
+const ROOT_FILES = [/^sitemap[\w-]*\.xml$/, /^feed\.xml$/, /^robots\.txt$/, /^BingSiteAuth\.xml$/, /^llms(-full)?\.txt$/, /^search-synonyms\.\w+\.json$/, /^favicon[\w-]*\.(png|svg|ico)$/, /^apple-touch-icon\.png$/, /^\.well-known\/api-catalog$/];
 const ROOT_CACHE = "public, max-age=3600, stale-while-revalidate=86400";
 // HTML pages served by workers/site. Off unless PUBLISH_HTML=1, so the default publish is unchanged.
 const HTML_TARGETS = [

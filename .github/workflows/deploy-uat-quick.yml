@@ -1,0 +1,29 @@
+name: Deploy quick files to UAT
+run-name: Quick uat • ${{ inputs.build_run_id || inputs.files }}
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "podcasts = all feeds. Or comma-separated paths like podcast/university-feed.xml,robots.txt"
+        type: string
+        default: podcasts
+      build_run_id:
+        description: "Optional Build quick files run ID. Uses its selection instead of files. Blank builds directly from main."
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+  deployments: write
+concurrency:
+  group: deploy-uat
+  cancel-in-progress: false
+  queue: max
+jobs:
+  publish:
+    uses: ./.github/workflows/deploy-quick-env.yml
+    with:
+      environment: uat
+      files: ${{ inputs.files }}
+      build_run_id: ${{ inputs.build_run_id }}
+    secrets: inherit

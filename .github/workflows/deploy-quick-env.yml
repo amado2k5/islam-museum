@@ -1,0 +1,74 @@
+name: Publish selected museum files
+on:
+  workflow_call:
+    inputs:
+      environment:
+        type: string
+        required: true
+      files:
+        type: string
+        required: true
+      build_run_id:
+        type: string
+        default: ""
+permissions:
+  actions: read
+  contents: read
+  deployments: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && (inputs.environment == 'uat' || inputs.environment == 'production')
+    environment: ${{ inputs.environment }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/quick_files.py
+            /site/public/podcast/
+            /site/public/robots.txt
+            /site/public/BingSiteAuth.xml
+          ref: main
+      - name: Prepare direct build or verify the selected build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD: ${{ inputs.build_run_id }}
+          FILES: ${{ inputs.files }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$BUILD" ]]; then
+            sha=$(git rev-parse HEAD)
+            GITHUB_SHA="$sha" python3 scripts/quick_files.py build
+          else
+            [[ "$BUILD" =~ ^[0-9]+$ ]]
+            sha=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$BUILD" --jq '
+              select(.path == ".github/workflows/build-quick.yml" and .head_branch == "main"
+                and .event == "workflow_dispatch" and .conclusion == "success"
+                and .head_repository.id == .repository.id) | .head_sha')
+            [[ "$sha" =~ ^[a-f0-9]{40}$ ]] || { echo "::error::Expected a successful main quick build"; exit 1; }
+          fi
+          echo "BUILD_SHA=$sha" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v8
+        if: inputs.build_run_id != ''
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.build_run_id }}
+          name: quick-files
+          path: quick
+      - name: Publish changed objects, update manifest and verify public files
+        env:
+          TARGET: ${{ inputs.environment }}
+          BUCKET: ${{ vars.R2_BUCKET }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: |
+          set -euo pipefail
+          python3 scripts/quick_files.py deploy | tee -a "$GITHUB_STEP_SUMMARY"
