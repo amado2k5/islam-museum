@@ -13,6 +13,16 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.9.1 — 2026-12-15
+
+### Fixed
+- University lesson comparisons, timelines, chains and passage notes now link their citations to lesson sources. ISL101 and QUR101 correct a sentence fragment, foreword references, a verse-count range and a date that rendered as a list. QUR101 also distinguishes verse-counting traditions and corrects the explanation of two readings in al-Jalalayn.
+
+- Seven shared Arabic hadith excerpts remove stray characters left by an earlier text-cleaning step, preserving the source wording used by the museum and university.
+
+### Added
+- A books production register records the Amazon publishing scope, source checks and review progress without storing manuscripts or book assets in the repository.
+
 ## v3.9.0 — 2026-12-14
 
 ### Added
