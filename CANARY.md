@@ -25,6 +25,7 @@ open a new block on top with the new version and today's date.
 - Arabic I corrects letter, joining-group and syllable counts, plural patterns and transliteration. A constructed grammar example now uses a teacher as its speaker rather than attributing invented words to the Prophet.
 
 ### Added
+- The books register now records Google submissions and the actual Apple account-access blocker, separating submitted titles from live listings without retaining private tax or bank details.
 - A books production register records the Amazon publishing scope, source checks and review progress without storing manuscripts or book assets in the repository.
 
 ## v3.9.0 — 2026-12-14
