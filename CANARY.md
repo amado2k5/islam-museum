@@ -22,6 +22,8 @@ open a new block on top with the new version and today's date.
 
 - QUR101 recitation examples now distinguish written evidence from listening observations and correct three inaccurate model answers.
 
+- Arabic I corrects letter, joining-group and syllable counts, plural patterns and transliteration. A constructed grammar example now uses a teacher as its speaker rather than attributing invented words to the Prophet.
+
 ### Added
 - A books production register records the Amazon publishing scope, source checks and review progress without storing manuscripts or book assets in the repository.
 
