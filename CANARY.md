@@ -16,7 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.1 — 2026-12-15
 
 ### Changed
-- The Open Islamic Education podcast feed now carries all 47 published course episodes, up from 37, adding the Year 4 courses through RES402 and linking each episode to its free course page.
+- The Open Islamic Education podcast feed now carries all 48 published course episodes, up from 37, adding the Year 4 courses through ASP410 and linking each episode to its free course page.
 
 ### Fixed
 - University lesson comparisons, timelines, chains and passage notes now link their citations to lesson sources. ISL101 and QUR101 correct a sentence fragment, foreword references, a verse-count range and a date that rendered as a list. QUR101 also distinguishes verse-counting traditions and corrects the explanation of two readings in al-Jalalayn.
