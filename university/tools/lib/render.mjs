@@ -111,30 +111,30 @@ function exerciseStatic(d, T) {
   return `<div class="ex-static"><div class="ex-q">${q}</div><details><summary>${T("ex.show")}</summary>${a}${d.explain ? `<p class="ex-explain">${d.explain}</p>` : ""}</details></div>`;
 }
 
-function passageHtml(p, T) {
+function passageHtml(p, T, ctx) {
   if (p.quran !== undefined) {
     const r = parseQuranRef(p.quran);
     const rows = [];
     for (let a = r.from; a <= r.to; a++) { const v = verse(r.sura, a); if (v) rows.push({ a, ...v }); }
     const ar = rows.map((v) => `${esc(v.text)} <span class="aya">${arNum(v.a)}</span>`).join(" ");
     const en = rows.map((v) => (rows.length > 1 ? `<sup>${v.a}</sup> ` : "") + esc(v.en)).join(" ");
-    return `<figure class="passage passage-quran" data-ref="${esc(p.quran)}"><figcaption><span class="p-ref">${T("p.quran")} ${esc(p.quran)}</span><span class="p-kind">${T("p.primary")}</span></figcaption><div class="q-ar" lang="ar" dir="rtl">${ar}</div><blockquote class="p-en">${en}</blockquote><p class="p-credit">${T("p.quranCredit")}</p>${p.note ? `<p class="p-note">${inline(p.note)}</p>` : ""}</figure>`;
+    return `<figure class="passage passage-quran" data-ref="${esc(p.quran)}"><figcaption><span class="p-ref">${T("p.quran")} ${esc(p.quran)}</span><span class="p-kind">${T("p.primary")}</span></figcaption><div class="q-ar" lang="ar" dir="rtl">${ar}</div><blockquote class="p-en">${en}</blockquote><p class="p-credit">${T("p.quranCredit")}</p>${p.note ? `<p class="p-note">${inline(p.note, ctx)}</p>` : ""}</figure>`;
   }
   const m = p.museum ? museumText(p.museum) : null;
   const ar = m?.text || p.ar || "";
   const who = p.paraphrase === true ? T("p.paraphrase") : `${T("p.translation")}: ${esc(p.translation === "Course translation" ? T("p.course") : p.translation)}`;
-  return `<figure class="passage"${p.museum ? ` data-museum="${esc(p.museum)}"` : ""}><figcaption><span class="p-ref">${inline(p.cite)}</span><span class="p-kind">${T("p.primary")}</span></figcaption>${ar ? `<div class="p-ar" lang="ar" dir="rtl">${esc(ar)}</div>` : ""}<blockquote class="p-en">${inline(p.en)}</blockquote><p class="p-credit">${who}${p.museum ? ` · ${T("p.museum")}` : ""}</p>${p.note ? `<p class="p-note">${inline(p.note)}</p>` : ""}</figure>`;
+  return `<figure class="passage"${p.museum ? ` data-museum="${esc(p.museum)}"` : ""}><figcaption><span class="p-ref">${inline(p.cite, ctx)}</span><span class="p-kind">${T("p.primary")}</span></figcaption>${ar ? `<div class="p-ar" lang="ar" dir="rtl">${esc(ar)}</div>` : ""}<blockquote class="p-en">${inline(p.en, ctx)}</blockquote><p class="p-credit">${who}${p.museum ? ` · ${T("p.museum")}` : ""}</p>${p.note ? `<p class="p-note">${inline(p.note, ctx)}</p>` : ""}</figure>`;
 }
 
-function timelineHtml(d) {
-  const items = d.items.map((i) => { const y = i.year !== undefined && i.ce !== undefined ? `${i.year}/${i.ce}` : i.year !== undefined ? `${i.year} AH` : `${i.ce} CE`; return `<li><span class="tl-y">${esc(y)}</span><span class="tl-dot"></span><span class="tl-l">${inline(i.label)}</span></li>`; }).join("");
-  return `<figure class="viz timeline">${d.title ? `<figcaption>${inline(d.title)}</figcaption>` : ""}<ol>${items}</ol></figure>`;
+function timelineHtml(d, ctx) {
+  const items = d.items.map((i) => { const y = i.year !== undefined && i.ce !== undefined ? `${i.year}/${i.ce}` : i.year !== undefined ? `${i.year} AH` : `${i.ce} CE`; return `<li><span class="tl-y">${esc(y)}</span><span class="tl-dot"></span><span class="tl-l">${inline(i.label, ctx)}</span></li>`; }).join("");
+  return `<figure class="viz timeline">${d.title ? `<figcaption>${inline(d.title, ctx)}</figcaption>` : ""}<ol>${items}</ol></figure>`;
 }
-function chainHtml(d) {
-  return `<figure class="viz chain">${d.title ? `<figcaption>${inline(d.title)}</figcaption>` : ""}<ol>${d.links.map((l, i) => `<li><span class="ch-n">${i + 1}</span><span class="ch-l">${inline(l)}</span></li>`).join("")}</ol></figure>`;
+function chainHtml(d, ctx) {
+  return `<figure class="viz chain">${d.title ? `<figcaption>${inline(d.title, ctx)}</figcaption>` : ""}<ol>${d.links.map((l, i) => `<li><span class="ch-n">${i + 1}</span><span class="ch-l">${inline(l, ctx)}</span></li>`).join("")}</ol></figure>`;
 }
-function compareHtml(d) {
-  return `<figure class="viz compare">${d.title ? `<figcaption>${inline(d.title)}</figcaption>` : ""}<div class="table-wrap"><table><thead><tr><th></th>${d.columns.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${d.rows.map((r) => `<tr><th scope="row">${inline(r.label ?? "")}</th>${r.cells.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></figure>`;
+function compareHtml(d, ctx) {
+  return `<figure class="viz compare">${d.title ? `<figcaption>${inline(d.title, ctx)}</figcaption>` : ""}<div class="table-wrap"><table><thead><tr><th></th>${d.columns.map((c) => `<th>${inline(c, ctx)}</th>`).join("")}</tr></thead><tbody>${d.rows.map((r) => `<tr><th scope="row">${inline(r.label ?? "", ctx)}</th>${r.cells.map((c) => `<td>${inline(c, ctx)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></figure>`;
 }
 
 /**
@@ -161,11 +161,11 @@ export function renderLesson(lesson, T) {
       } else if (p.block?.data) {
         const b = p.block;
         if (b.kind === "exercise") { const d = exerciseData(b.data, ctx); exercises.push({ id: d.id, type: d.type, section: key }); inner += `<section class="ex" id="ex-${esc(d.id)}" data-ex="${esc(d.id)}" data-type="${d.type}"><script type="application/json">${json(d)}</script><p class="ex-prompt">${d.prompt}</p>${exerciseStatic(d, T)}</section>`; }
-        else if (b.kind === "passage") inner += passageHtml(b.data, T);
+        else if (b.kind === "passage") inner += passageHtml(b.data, T, ctx);
         else if (b.kind === "cards") { cards = b.data.map((c) => ({ q: inline(c.q, ctx), a: inline(String(c.a), ctx) })); inner += `<div class="cards" data-cards><script type="application/json">${json(cards)}</script>${cards.map((c) => `<details class="card"><summary>${c.q}</summary><p>${c.a}</p></details>`).join("")}</div>`; }
-        else if (b.kind === "timeline") inner += timelineHtml(b.data);
-        else if (b.kind === "chain") inner += chainHtml(b.data);
-        else if (b.kind === "compare") inner += compareHtml(b.data);
+        else if (b.kind === "timeline") inner += timelineHtml(b.data, ctx);
+        else if (b.kind === "chain") inner += chainHtml(b.data, ctx);
+        else if (b.kind === "compare") inner += compareHtml(b.data, ctx);
       }
     }
     html += `<section class="ls ls-${key}" id="s-${key}" data-section="${key}"><h2>${esc(T("sec." + key))}</h2>${inner}</section>`;

@@ -13,10 +13,25 @@ open a new block on top with the new version and today's date.
 
 ---
 
-## v3.9.1 — 2026-12-14
+## v3.9.1 — 2026-12-15
+
+### Changed
+- The Open Islamic Education podcast feed now carries all 48 published course episodes, up from 37, adding the Year 4 courses through ASP410 and linking each episode to its free course page.
 
 ### Fixed
+- University lesson comparisons, timelines, chains and passage notes now link their citations to lesson sources. ISL101 and QUR101 correct a sentence fragment, foreword references, a verse-count range and a date that rendered as a list. QUR101 also distinguishes verse-counting traditions and corrects the explanation of two readings in al-Jalalayn.
+
+- Seven shared Arabic hadith excerpts remove stray characters left by an earlier text-cleaning step, preserving the source wording used by the museum and university.
+
+- QUR101 recitation examples now distinguish written evidence from listening observations and correct three inaccurate model answers.
+
+- Arabic I corrects letter, joining-group and syllable counts, plural patterns and transliteration. A constructed grammar example now uses a teacher as its speaker rather than attributing invented words to the Prophet.
+
 - The Licences page now explains how to credit museum text, separates bundled software from museum code and lists every media category, including AI-generated illustrations. The reuse notes are easier to read on phones in all seven languages.
+
+### Added
+- The books register now records Google submissions and the actual Apple account-access blocker, separating submitted titles from live listings without retaining private tax or bank details.
+- A books production register records the Amazon publishing scope, source checks and review progress without storing manuscripts or book assets in the repository.
 
 ## v3.9.0 — 2026-12-14
 
