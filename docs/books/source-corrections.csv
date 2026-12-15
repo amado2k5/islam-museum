@@ -1,0 +1,12 @@
+course,lesson_or_scope,issue,status,evidence
+ISL101,11.2,Incomplete Nizari-branch sentence,fixed locally,https://www.iis.ac.uk/scholarly-contributions/the-mediaeval-ismailis-of-the-iranian-lands/
+ISL101,"11.3, 11.4",Whole-verse expansion where an English sentence requires a verse reference,fixed locally,Source lesson and renderer inspection
+QUR101,"8.1, 8.2",Foreword statement incorrectly described as opening sentence,fixed locally,https://en.wikisource.org/wiki/The_Meaning_of_the_Glorious_Koran_(1930)/Translator%27s_Foreword
+QUR101,8.2,1937 date interpreted as an ordered-list item,fixed locally,Source Markdown and generated HTML comparison
+QUR101,11.1,Forward lesson reference written as past reading,fixed locally,QUR101 11.1 and 11.2
+QUR101,11.2,Verse-count range excludes seven-verse sura 107,fixed locally,QUR101 11.2 and frozen passage inventory
+All,Structured blocks,Source IDs were not linked in comparisons and other structured blocks,fixed locally; six regression tests pass,university/tools/lib/render.mjs
+"ISL101,QUR101",Shared hadith records,Stray characters remaining after formula removal,fixed locally; source verified,https://sunnah.com/bukhari:2 ; https://sunnah.com/bukhari:1943 ; https://sunnah.com/bukhari:2680 ; https://sunnah.com/bukhari:7180 ; https://sunnah.com/bukhari:1289 ; https://sunnah.com/bukhari:4969 ; https://sunnah.com/ibnmajah:224
+QUR101,3.3,Alternative verse counts for sura 112,fixed locally; source verified,https://khzanah.com/books/5542/text/ar/18
+QUR101,10.4,Jalalayn reading gloss reversed,fixed locally; source verified,https://quran.com/ar/1:4/tafsirs/ar-tafsir-jalalayn
+QUR101,"6.1, 6.4",Recitation model answers described absent vowels and an incorrect nasal sound,fixed locally; source verified,https://usul.ai/t/tuhfat-atfal ; frozen Arabic text of suras 97 and 112
