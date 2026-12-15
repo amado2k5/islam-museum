@@ -13,6 +13,11 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.9.1 — 2026-12-14
+
+### Fixed
+- The Licences page now explains how to credit museum text, separates bundled software from museum code and lists every media category, including AI-generated illustrations. The reuse notes are easier to read on phones in all seven languages.
+
 ## v3.9.0 — 2026-12-14
 
 ### Added

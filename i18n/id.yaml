@@ -7378,36 +7378,30 @@ figure:
   deepzoom_nojs: Deep zoom memerlukan JavaScript; buka file IIIF atau gambar lengkapnya.
 licenses:
   title: Lisensi
-  lede: Setiap lantai museum dan lisensi yang dimilikinya.
+  lede: "Apa yang dapat Anda gunakan kembali dan bagaimana cara mencantumkan sumbernya?"
   layers: Karya museum sendiri
   col_layer: Lapisan
   col_license: Lisensi
   col_note: Pernyataan
-  col_records: Rekor
+  col_records: Entri
   layer_code: Kode situs
-  layer_code_note: Gratis di bawah MIT; lihat LICENSE di repositori.
-  layer_data: Rekaman Grafis Kognitif
+  layer_code_note: "Sertakan pemberitahuan hak cipta dan izin dalam salinan atau bagian penting dari kode."
+  layer_data: "Data terstruktur"
   layer_data_note: Didedikasikan untuk domain publik di bawah CC0.
-  layer_prose: Halaman, artikel, dan deskripsi
-  layer_prose_note: Dibagikan serupa di bawah CC BY-SA 4.0; cocok dengan islam.museum
-    dan terikat padanya.
+  layer_prose: "Tulisan asli museum"
+  layer_prose_note: "Cantumkan kontributor islam.museum, tautan ke halaman dan lisensi, serta perubahan yang Anda buat. Bagikan adaptasi dengan lisensi yang sama. Kutipan mengikuti ketentuan sumber aslinya."
   quran_title: Teks Al-Qur'an
-  quran_body: Teks Al-Qur'an adalah sumber wahyu 1.1 sebagaimana diterima, tidak diubah
-    atau diperbaiki; rantai transmisi ke <a href="{url}">Tanzil</a> wajib dan disebutkan
-    di mana pun muncul.
+  quran_body: "Museum menyalin teks <a href=\"{url}\">Tanzil</a> (v1.1) tanpa perubahan. Saat menyalin, pertahankan teks dan pemberitahuan hak cipta, sebutkan Tanzil sebagai sumber dan sertakan tautan ke tanzil.net."
   media_title: Media dan Gambar
-  media_body: Setiap rekaman media memuat salah satu lisensi yang dapat diterima ini;
-    semua lainnya ditolak. Museum menautkan dan tidak menyalin jika memungkinkan.
-  records: '{n} Records'
+  media_status: "Lisensi atau status"
+  media_body: "Periksa ketentuan dan kredit setiap gambar. VAM-NC membatasi penggunaan komersial. AI-GENERATED menandai ilustrasi buatan AI dan tidak memberikan lisensi penggunaan ulang."
+  records: '{n} entri'
   ext_title: Katalog Museum dan IIIF
-  ext_body: Kartu potongan dihubungkan ke katalog penjaga institusi; dan memuat {n}
-    potongan data tautan IIIF. Gambar dan data ini adalah milik organisasi.
+  ext_body: "{n} entri memuat tautan ke manifes IIIF. Periksa ketentuan lembaga pemilik koleksi untuk setiap gambar dan manifes sebelum menggunakannya kembali."
   versions_title: Log Rilis
-  versions_body: 'Museum menerbitkan dari git: setiap isu komitmen, dan setiap catatan
-    membawa sumbernya. Status lisensi setiap saat adalah <a href="{url}">commit log</a>.'
-  layer_vendor: Perpustakaan yang disertakan dengan kode
-  layer_vendor_note: OpenSeadragon 5.0.1 untuk Deep Zoom IIIF, berlisensi di bawah
-    BSD-3-Clause.
+  versions_body: "Lihat <a href=\"{url}\">riwayat perubahan</a> untuk memeriksa lisensi dan kredit pada versi sebelumnya."
+  layer_vendor: Pustaka yang disertakan
+  layer_vendor_note: "Setiap pustaka memiliki lisensi tersendiri. Tautan mengarah ke versi yang digunakan di situs ini."
   data_title: Akses ke data
   data_body: Data tersebut didedikasikan untuk domain publik (CC0), dan siapa pun
     dapat menggunakannya kembali. Panduan Data Terbuka tersedia <a href="{doc}">di
