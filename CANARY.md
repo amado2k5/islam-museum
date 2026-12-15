@@ -20,6 +20,8 @@ open a new block on top with the new version and today's date.
 
 - Seven shared Arabic hadith excerpts remove stray characters left by an earlier text-cleaning step, preserving the source wording used by the museum and university.
 
+- QUR101 recitation examples now distinguish written evidence from listening observations and correct three inaccurate model answers.
+
 ### Added
 - A books production register records the Amazon publishing scope, source checks and review progress without storing manuscripts or book assets in the repository.
 
