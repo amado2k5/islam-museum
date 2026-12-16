@@ -1,0 +1,250 @@
+id: is-g10.u4
+number: 4
+slug: unit-4
+title: What the law aims to protect
+question: What do scholars mean by the purposes of the law?
+intro: |
+  A ruling says what to do. A purpose says what it is for. In this unit you keep the two apart, report the aims some verses state for themselves, study al-Ghazali's list of five things the law protects, and use al-Shatibi's three levels to ask how much depends on something.
+lessons: [is-g10.u4.l13, is-g10.u4.l14, is-g10.u4.l15, is-g10.u4.l16]
+likely_error: "Thinking that the five purposes are a list in the Qur'an."
+repair: "They are scholars' summaries drawn from many texts. Name the scholar whose list you are using, and keep it apart from what a verse says in its own words."
+summary_points:
+  - "A ruling says what a person must, may or must not do. A purpose is what that is said to serve."
+  - "Some verses name aims themselves. Report those as stated, and label anything further as an inference."
+  - "Al-Ghazali wrote that the law aims to preserve religion, life, intellect, lineage and property."
+  - "Al-Shatibi sorted aims into necessities, needs and refinements, by how much depends on them."
+  - "Matching an invented case to an aim is your own reasoning. It is not a ruling."
+key_visual: is-g10-u4-three-levels
+handout:
+  title: One rule, four questions
+  task: |
+    Choose an invented rule for an invented school, club or shop. On one page write: (1) the rule; (2) the good it might serve; (3) which of al-Ghazali's five, if any, it touches, and which of al-Shatibi's three levels you would place it in, with your reason; (4) two things you cannot tell from the rule alone. Say whose list and whose levels you used.
+  needs: Paper and a pen.
+investigation:
+  id: is-g10.u4.inv
+  title: What is this school rule for?
+  minutes: 30
+  brief: "At the invented Cedar Hill School a new rule appears. Work out what need it may serve, show your support, and say what you cannot tell."
+  steps:
+    - id: file
+      title: Read the file
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Cedar Hill School is invented. It has a new rule: Bags must not be left on the stairs. You have three pieces of paper about it.
+        - type: inspect
+          id: papers
+          prompt: Open each paper and read it slowly.
+          clues:
+            - { id: notice, label: The notice, reveal: "Bags must not be left on the stairs. By order of the head teacher." }
+            - { id: minutes, label: Staff meeting minutes, reveal: "A teacher reported that a pupil tripped over a bag on the stairs and was not hurt. The meeting agreed to ask the head for a rule." }
+            - { id: comment, label: A pupil's comment, reveal: "A pupil writes: I think it is really about making the stairs look tidy for visitors." }
+    - id: sort
+      title: Stated, or supposed?
+      minutes: 8
+      blocks:
+        - type: sort
+          id: stated
+          evidence: guided
+          prompt: What do the papers state, and what is someone's supposing?
+          categories:
+            - { id: stated, label: "A paper states this" }
+            - { id: supposed, label: "Supposed, or not shown" }
+          items:
+            - { id: s1, text: "Bags must not be left on the stairs.", category: stated, feedback: "This is the notice." }
+            - { id: s2, text: "A pupil tripped over a bag and was not hurt.", category: stated, feedback: "The minutes record this report." }
+            - { id: s3, text: "The rule is mainly to impress visitors.", category: supposed, feedback: "A pupil thinks so. No paper shows that anyone who made the rule had this in mind." }
+            - { id: s4, text: "The rule has stopped all accidents.", category: supposed, feedback: "No paper says anything about what happened after the rule." }
+            - { id: s5, text: "The meeting agreed to ask the head for a rule.", category: stated, feedback: "The minutes say this." }
+          hint: "Ask whether you can point to the words in the notice or the minutes."
+    - id: map
+      title: Map the rule
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "An invented library rule: return books on time."
+          moves:
+            - { label: Possible purpose, text: "So that other readers can borrow them, and the library keeps what it owns." }
+            - { label: Aim and level, text: "It touches property. I would call it a need here: late books make borrowing harder but ruin no one." }
+            - { label: Cannot tell, text: "I have no paper saying why the librarian made it, or how often books are late." }
+        - type: teachback
+          id: map
+          prompt: "Write or say four sentences about the stairs rule: its likely purpose with your support; which of al-Ghazali's five it touches; which level you would give it and why, or why you cannot yet sort it; and what you cannot tell."
+          model: |
+            The minutes suggest the rule is meant to stop people tripping on the stairs, because the meeting asked for it after such a report. It touches the keeping of life. I cannot sort it into a level yet: one trip with no injury is not enough evidence. A responsible adult should check a real obstruction at once, and I would not test it myself. I cannot tell from the papers what the head teacher intended or whether the rule works; this is my own analysis and not a religious ruling.
+          criteria:
+            - "It gives a purpose and points to the paper that supports it."
+            - "It names the aim, and a level or why one cannot yet be chosen, as your own reasoning, using al-Ghazali's and al-Shatibi's terms."
+            - "It says at least one thing you cannot tell."
+        - type: choice
+          id: change
+          evidence: independent
+          prompt: "A fourth paper appears: the head teacher writes that the rule is so the stairs stay clear if everyone must leave quickly in a fire. What should you revise?"
+          options:
+            - id: revise
+              text: Report this as the head's stated purpose, and reconsider how much depends on it.
+              correct: true
+              feedback: "Yes. A stated purpose from the rule's maker outranks your earlier inference about intention, and a risk to life may move the level."
+            - id: keep
+              text: Keep your first answer as it was, since a careful analysis should not change.
+              feedback: "New evidence is a reason to revise. Changing with it is part of being careful."
+            - id: prove
+              text: Report that the rule is now proved to work, since its maker has explained it.
+              feedback: "A stated intention shows what the rule is for. It does not show what the rule achieves."
+          unsure: "What did you not know before that you know now, and what do you still not know?"
+          hint: "Separate what a rule is meant to do from whether it does it."
+          retry:
+            prompt: "Instead, the head writes that the rule is to make cleaning easier. What should you revise?"
+            options:
+              - { id: revise, text: "Report cleaning as the stated purpose, and keep safety as your own further point.", correct: true, feedback: "Yes. The maker's reason and your inference are labelled separately." }
+              - { id: drop, text: "Report that bags on the stairs are safe, since safety is not the stated reason.", feedback: "Leaving a reason unstated does not show there is no risk." }
+              - { id: swap, text: "Report safety as the head's reason, since it is the weightier of the two.", feedback: "That puts your judgment in the head's mouth." }
+  product: "A four-sentence map of an invented school rule: purpose with support, aim, level, and what you cannot tell."
+  self_check:
+    - "I kept what the papers state apart from what I suppose."
+    - "I said whose list of aims and whose levels I used."
+    - "I gave a reason for the level I chose, or for not choosing one yet."
+    - "I wrote at least one thing I cannot tell."
+    - "I did not present my analysis as a ruling."
+  paper: "Copy the notice, the minutes and the pupil's comment onto three slips. Make two piles, stated and supposed, then write the four sentences. Afterwards, add the head teacher's fire note and revise in another colour."
+checks:
+  a:
+    id: is-g10.u4.ca
+    title: Check A
+    items:
+      - id: is-g10.u4.ca.1
+        goal: is-g10.u4.o3
+        kind: recall
+        rationale: "Recall of al-Ghazali's five, from lesson 15."
+        type: choice
+        prompt: "Which list is the one al-Ghazali gave of what the law aims to preserve?"
+        options:
+          - { id: five, text: "Religion, life, intellect, lineage and property.", correct: true, feedback: "Yes. These are the five he named." }
+          - { id: justice, text: "Religion, life, intellect, justice and property.", feedback: "Justice is weighty, but it is not one of the five in this list. One member of the list is missing." }
+          - { id: manners, text: "Religion, life, manners, lineage and property.", feedback: "Manners belong to al-Shatibi's refinements. One of al-Ghazali's five is missing." }
+        unsure: "Say the five aloud before reading the lists again."
+        hint: "Check each list member against what you remember, one by one."
+      - id: is-g10.u4.ca.2
+        goal: is-g10.u4.o1
+        kind: meaning
+        rationale: "Meaning of ruling and purpose, from lesson 13."
+        type: choice
+        prompt: "Someone says: I know the purpose of this ruling. What have they claimed to know?"
+        options:
+          - { id: serves, text: "What the ruling is meant to serve.", correct: true, feedback: "Yes. A purpose is what something is for." }
+          - { id: does, text: "What action the ruling requires.", feedback: "That is the content of the ruling itself." }
+          - { id: who, text: "Which people the ruling covers.", feedback: "That is about its reach, not what it is for." }
+        unsure: "Which question does the word purpose answer: what, who or what for?"
+        hint: "Ask which question each option answers."
+      - id: is-g10.u4.ca.3
+        goal: is-g10.u4.o2
+        kind: source
+        show: "q:5:6"
+        rationale: "Reporting a stated aim of a verse, from lessons 13 and 14."
+        type: choice
+        prompt: "Read 5:6. Which of these does the verse itself state as something Allah would do?"
+        options:
+          - { id: purify, text: "He would purify you and perfect His grace.", correct: true, feedback: "Yes. The verse says this near its end." }
+          - { id: strong, text: "He would strengthen you and lengthen your life.", feedback: "Neither is named in the verse. Keep to its words." }
+          - { id: rich, text: "He would reward you and increase your goods.", feedback: "The verse says nothing about goods. Look at its final lines." }
+        unsure: "Look at the closing sentences of the verse."
+        hint: "For each option, ask: can I point to these words?"
+      - id: is-g10.u4.ca.4
+        goal: is-g10.u4.o4
+        kind: apply
+        rationale: "Applying the three levels, from lesson 16."
+        type: sort
+        prompt: "In an invented mountain village, where does each belong?"
+        categories:
+          - { id: necessity, label: "Necessity" }
+          - { id: need, label: "Need" }
+          - { id: refinement, label: "Refinement" }
+        items:
+          - { id: i1, text: "The only spring; without it the villagers could not live there at all.", category: necessity, feedback: "Life depends on it." }
+          - { id: i2, text: "A bridge that saves a hard half-day detour, which is safe to walk.", category: need, feedback: "Without it there is hardship, not ruin." }
+          - { id: i3, text: "A custom of tidying the shared table after meals, out of good manners.", category: refinement, feedback: "It improves conduct; nobody is ruined or in hardship without it." }
+        hint: "Ask what would be lost, and how badly, without each."
+      - id: is-g10.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: the five as a Qur'an list."
+        type: choice
+        prompt: "A poster in an invented hall says: The Qur'an lists five purposes of the law. Which correction is best?"
+        options:
+          - { id: scholar, text: "Say that al-Ghazali listed five aims in a book of legal theory.", correct: true, feedback: "Yes. It names who drew up the list and where." }
+          - { id: none, text: "Say that no Muslim scholar ever wrote about aims of the law.", feedback: "Al-Ghazali and al-Shatibi both wrote about them. The mistake is about where the list is." }
+          - { id: verse, text: "Say that one long verse lists the five aims in a set order.", feedback: "This repeats the error. The list you studied is in a scholar's book." }
+        unsure: "Where did you actually read the list of five?"
+        hint: "Ask who drew up the list and where it can be read."
+  b:
+    id: is-g10.u4.cb
+    title: Check B
+    items:
+      - id: is-g10.u4.cb.1
+        goal: is-g10.u4.o4
+        kind: recall
+        rationale: "Recall of al-Shatibi's three kinds, from lesson 16."
+        type: choice
+        prompt: "What did al-Shatibi call aims whose absence brings hardship but not ruin?"
+        options:
+          - { id: need, text: "Needs.", correct: true, feedback: "Yes. Needs give room and remove hardship." }
+          - { id: nec, text: "Necessities.", feedback: "Without necessities the affairs of religion and this world would not stand upright, which is more than hardship." }
+          - { id: ref, text: "Refinements.", feedback: "Refinements concern fitting conduct, not the removal of hardship." }
+        unsure: "Recall the three kinds, then ask which is about removing difficulty."
+        hint: "Recall each kind's effect before choosing."
+      - id: is-g10.u4.cb.2
+        goal: is-g10.u4.o3
+        kind: meaning
+        rationale: "Meaning of lineage in the list of five, from lesson 15."
+        type: choice
+        prompt: "When al-Ghazali's list speaks of preserving lineage, what is meant?"
+        options:
+          - { id: family, text: "Keeping family descent: who comes from whom.", correct: true, feedback: "Yes. Lineage is the family line. The classical aim, keeping it and protecting it from harm, is wider than one example." }
+          - { id: goods, text: "Keeping family wealth: who owns which things.", feedback: "That belongs under property." }
+          - { id: mind, text: "Keeping family learning: who knows which skill.", feedback: "Lineage is about descent, not what people know." }
+        unsure: "Think of the word line in family line."
+        hint: "Ask what each of the other items on the list already covers."
+      - id: is-g10.u4.cb.3
+        goal: is-g10.u4.o2
+        kind: source
+        show: "q:16:90"
+        rationale: "Separating a stated aim from a command, from lesson 14."
+        type: choice
+        prompt: "Read 16:90. Which part states what the exhortation is for?"
+        options:
+          - { id: heed, text: "That you may take heed.", correct: true, feedback: "Yes. It follows the exhortation and says what it is for." }
+          - { id: kin, text: "Giving to your kinsfolk.", feedback: "This is one of the things commanded." }
+          - { id: wick, text: "Forbidding what is wicked.", feedback: "This is a prohibition, not the stated aim of the exhortation." }
+        unsure: "Which words say why He exhorts?"
+        hint: "Ask which words answer what for, not what to do."
+      - id: is-g10.u4.cb.4
+        goal: is-g10.u4.o1
+        kind: apply
+        rationale: "Separating rule, purpose and speaker in a new case, from lesson 13."
+        type: sort
+        prompt: "An invented swimming club says: Swim in pairs. The coach says this is so that help is near. Where does each line belong?"
+        categories:
+          - { id: rule, label: "The rule" }
+          - { id: purpose, label: "The stated purpose" }
+          - { id: neither, label: "Not said by the club or coach" }
+        items:
+          - { id: i1, text: "Swim in pairs.", category: rule, feedback: "This says what to do." }
+          - { id: i2, text: "So that help is near.", category: purpose, feedback: "The coach gives this as the reason." }
+          - { id: i3, text: "So that races are more exciting.", category: neither, feedback: "Nobody in the case says this." }
+        hint: "Ask what to do, what for, and whether anyone said it."
+      - id: is-g10.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: confusing a scholar's summary with a verse."
+        type: choice
+        prompt: "An invented student writes: Qur'an 21:107 gives the five protected things. Which revision is accurate?"
+        options:
+          - { id: split, text: "21:107 speaks of mercy; the list of five is al-Ghazali's.", correct: true, feedback: "Yes. Each claim now goes to its own source." }
+          - { id: swap, text: "21:107 lists five things; the word mercy is al-Ghazali's.", feedback: "The verse speaks of mercy. It does not list five things." }
+          - { id: merge, text: "21:107 and al-Ghazali give the same list in other words.", feedback: "The verse gives no list. Do not turn a scholar's summary into the verse's words." }
+        unsure: "What does 21:107 actually say? Who gave a list?"
+        hint: "Check each half of the sentence against its own source."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

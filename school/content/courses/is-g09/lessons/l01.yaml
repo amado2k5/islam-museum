@@ -1,0 +1,183 @@
+id: is-g09.u1.l1
+unit: is-g09.u1
+number: 1
+slug: source-or-opinion
+title: Source or opinion?
+question: What does "a source of guidance" mean?
+outcome:
+  id: is-g09.u1.o1
+  can: tell a source of guidance apart from an opinion about what the source means
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: source, term: source of guidance, plain: "the place a teaching is taken from, such as the Qur'an" }
+  - { id: opinion, term: opinion, plain: "what a person thinks, including what they think a source means" }
+  - { id: cite, term: cite, plain: "to say exactly where a statement comes from, so that others can check it" }
+sources: ["q:4:59", "q:2:285", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Two lines in a notebook
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Samir is preparing a talk. In his notebook he has two lines. One is a verse of the Qur'an, copied with its number. Under it he has written, "This means our study club must always vote before it decides."
+
+          Both lines sit on the same page, in the same handwriting.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which line should Samir call a source of guidance?
+        options:
+          - id: verse
+            text: The verse. The second line is his reading of it.
+            correct: true
+            feedback: "Yes. The verse is what he is reading. The second line is what Samir thinks follows from it. His thought may be good, but it still has to be checked."
+          - id: both
+            text: Both lines, because the second one explains the first.
+            feedback: "Explaining a source does not turn the explanation into the source. Someone else could read the same verse and explain it differently."
+          - id: second
+            text: The second line, because it says clearly what to do.
+            feedback: "Being clear is useful, but it does not tell you where the idea came from. Samir wrote that line himself."
+        unsure: "Ask who produced each line. Which one did Samir only copy, and which did he compose?"
+        hint: "For each line, ask: where did these words come from before they reached the notebook?"
+
+  - id: read
+    title: What believers turn to
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:59"
+        teach_heading: What this verse says
+        teach: |
+          It addresses believers. They are to obey Allah, obey the messenger, and obey those of them who are in authority. If they dispute about a matter, they are to refer it to Allah and the messenger, if they truly believe in Allah and the Last Day.
+        applies: |
+          For this course, notice the direction of a dispute. It is taken back to something beyond the people arguing.
+      - type: source
+        ref: "q:2:285"
+        teach_heading: Received, then obeyed
+        teach: |
+          This verse says the messenger believes in what was revealed to him from his Lord, and so do the believers. They believe in Allah, His angels, His scriptures and His messengers, and they say that they hear and obey.
+      - type: gloss
+        term: source
+      - type: gloss
+        term: opinion
+      - type: text
+        text: |
+          This course speaks from within mainstream Sunni Islam. It follows the four main sources of legal rulings in majority Sunni legal theory: the Qur'an, the Sunnah, consensus and analogy. You will meet each in this unit.
+
+          A scholar's opinion can be careful and valuable. It is still a reading of the sources, or reasoning from them. That is why a good writer *cites*: it lets you see which words belong to the source and which to the person.
+      - type: gloss
+        term: cite
+      - type: more
+        title: Where the list of four comes from
+        text: "The museum's record on the Sunnah quotes a large encyclopedia of Islamic law, which calls these four the agreed sources from which legal rulings are derived. That wording needs care: the museum's record on analogy reports that some scholars rejected the fourth. Lesson 4 returns to this."
+        source: "w:museum-records"
+      - type: figure
+        asset: is-g09-u1-four-sources
+      - type: example
+        title: "A worked example: splitting a sentence"
+        setup: "A speaker points out that Qur'an 4:59 speaks of referring a dispute to Allah and the messenger, and adds that their club should therefore stop arguing by message."
+        moves:
+          - { label: Belongs to the source, text: "A dispute is to be referred to Allah and the messenger. The verse says this to believers." }
+          - { label: Belongs to the speaker, text: "\"Our club should stop arguing by message.\" The verse says nothing about clubs or messages." }
+          - { label: What to do, text: "Keep both, but label them. Then ask whether the second really follows." }
+
+  - id: try
+    title: Sort the file
+    minutes: 4
+    blocks:
+      - type: sort
+        id: file
+        evidence: guided
+        prompt: Is each card quoting what a source says, or giving someone's view about it?
+        categories:
+          - { id: source, label: What the source says }
+          - { id: view, label: A view about it }
+        items:
+          - { id: i1, text: "Qur'an 4:59 tells believers to refer a dispute to Allah and the messenger.", category: source, feedback: "This stays close to the words of the verse." }
+          - { id: i2, text: "So the best way to settle any quarrel at school is a meeting.", category: view, feedback: "A meeting may be a fine idea, but the verse does not mention one." }
+          - { id: i3, text: "Qur'an 2:285 says the believers say that they hear and obey.", category: source, feedback: "The verse reports these words of the believers." }
+          - { id: i4, text: "I think people who ask for evidence are not really obedient.", category: view, feedback: "Neither verse says this. It is also a judgement about other people's hearts, which is not ours to make." }
+        after: "A view can be right or wrong. The first job is only to see that it is a view."
+        hint: "Ask of each card: could I point to this in the verses shown above?"
+
+  - id: repair
+    title: Popular is not the same as sourced
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to treat a popular opinion as a source. "Everyone in our group says so" tells you how many agree. It does not tell you which text the idea rests on, which scholars hold it, or what reasoning links them.
+
+          Ask three questions: What text? Which scholars? What reasoning?
+      - type: choice
+        id: three
+        evidence: guided
+        prompt: "A post says: \"Thousands liked this, so it is what our religion teaches.\" What is the most useful reply?"
+        options:
+          - id: ask
+            text: "\"Which text and which scholars does it rest on?\""
+            correct: true
+            feedback: "Yes. It asks for the things that could actually support the claim, and it accuses nobody."
+          - id: reject
+            text: "\"Anything that popular must be wrong.\""
+            feedback: "A popular idea can also be true. Popularity does not decide it either way."
+          - id: count
+            text: "\"Let's wait and see if even more people like it.\""
+            feedback: "A bigger number would still only count agreement. It would not add a text or a reason."
+        unsure: "What would you still not know, even if the number were exact?"
+        hint: "Ask what kind of thing could support a claim about what a religion teaches."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented revision site has a page with two sentences. The first reports that, in Qur'an 2:285, the believers say they hear and obey. The second says that therefore a good pupil never asks a teacher why.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: How should you describe this page?
+        options:
+          - id: split
+            text: It quotes a source, then adds the writer's own conclusion.
+            correct: true
+            feedback: "Yes. The first sentence points to the verse. The second is the writer's step, and the verse does not mention pupils or asking why."
+          - id: whole
+            text: Both sentences are source, because a verse number is given.
+            feedback: "A verse number covers what the verse says. It does not cover what is added after \"therefore\"."
+          - id: none
+            text: Neither sentence can be trusted, because the writer added something.
+            feedback: "One added step does not spoil the quotation. Check each sentence on its own."
+        reason:
+          prompt: What shows where the writer's step begins?
+          options:
+            - { id: therefore, text: "\"Therefore\", followed by a claim the verse does not make.", correct: true, feedback: "Right. The word signals a conclusion, and reading the verse confirms it is the writer's own." }
+            - { id: number, text: "The verse number, which is given in brackets after it.", feedback: "The number points to the source. It does not mark the writer's conclusion." }
+            - { id: short, text: "The second sentence is short.", feedback: "Length tells you nothing about where words come from." }
+        unsure: "Compare each sentence with what the verse says earlier in this lesson."
+        hint: "Take one sentence at a time and ask who is making that claim."
+        retry:
+          prompt: "Another page reports that 4:59 sends disputes back to Allah and the messenger. It then adds that therefore the writer's favourite speaker is always right. How would you describe it?"
+          options:
+            - { id: split, text: "A source point, then a conclusion the verse does not give.", correct: true, feedback: "Yes. The verse names no speaker." }
+            - { id: whole, text: "Both sentences are source, since the verse is about disputes.", feedback: "Sharing a topic with a verse does not put a claim inside it." }
+            - { id: none, text: "Both sentences are opinion, since a person wrote the page.", feedback: "A person can report a source correctly. The first sentence does." }
+
+recall:
+  - { id: is-g09.u1.l1.r1, q: "What is the difference between a source of guidance and an opinion about it?", a: "The source is what the teaching is taken from, such as the Qur'an. An opinion is what a person thinks, including what they think the source means." }
+  - { id: is-g09.u1.l1.r2, q: "Which four main sources of legal rulings does majority Sunni legal theory list?", a: "The Qur'an, the Sunnah, consensus and analogy. Some scholars rejected analogy." }
+
+explore:
+  - title: Three questions on one claim
+    text: "Write an invented claim that begins \"Everyone knows that our religion says\". Under it, write what you would need to find: a text, scholars and reasoning. Do not decide whether the claim is true."
+    answer: "A good answer leaves three clear gaps to fill and does not judge the claim from its popularity."
+
+paper:
+  title: Without a screen
+  text: |
+    Divide a page into two columns: "What the source says" and "A view about it". Copy the four cards from the sorting task into the right columns. Then underline any word, such as "so" or "therefore", that shows someone is drawing a conclusion. The answers are on the answer page for this lesson.

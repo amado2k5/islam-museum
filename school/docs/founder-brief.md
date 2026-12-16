@@ -3,12 +3,35 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Hadith 9, 16 December 2026
+
+`hd-g09` ("Read the chain, check the claim", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar has reviewed it. A person should look first
+at the gradings of Abu Dawud 4398 (one scholar's label differs between listings), the narrator-criticism and chain terms
+(taken from the museum's draft records, not the books themselves) and lesson 15 on sacred hadith. It goes live only at
+your next school deploy.
+
+## Islamic Studies 9, 16 December 2026
+
+The first Grade 9 course (`is-g09`, "Sources, schools and the things we share", 32 lessons of 20 minutes) is released in
+the repository on the same route: ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or
+worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar
+has reviewed it. A person should look first at lesson 17 (the Ibadi, Ja'fari and Zaydi traditions, described from the
+museum's draft records, not their own books), lessons 1 to 4 (the sources of law), lessons 14 and 15 (the founders'
+dates and stories), and the safety wording in unit 6. It goes live only at your next school deploy.
+
 ## Islamic History 6, 16 December 2026
 
 `ih-g06` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, 113 findings settled or
 deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
 the succession unit, the Elephant year and the treaty lessons.
+
 ## Hadith 7, 16 December 2026
+
+`ih-g07` ("Cities that connected", 32 lessons) is released in the repository on the same route. Deployment is yours.
+One thing to fix outside the school: the museum's English Baghdad page gives the Basra and Kufa gates the other way
+round from Le Strange.
 
 `hd-g07` ("How did it reach us?", 32 lessons) is released in the repository on the same route: ChatGPT and Gemini
 reviewed all of it, every medium or worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed
@@ -33,6 +56,11 @@ No teacher or scholar has reviewed it. A scholar should look first at the unit o
 claims about Arabic wording. Going live is your deploy.
 
 ## Islamic Studies 8, 16 December 2026
+
+Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
+the purposes of the law and stewardship) is also released in the repository on its AI review. No teacher or scholar
+has reviewed it; the classical Arabic passages it restates were read in digital texts, not in the printed books, and
+ChatGPT could not confirm six of the page references. It goes live at your next school deploy.
 
 The third course in the repository, Islamic Studies for Grade 8 (`is-g08`, 32 lessons on divine guidance,
 community duties and honest exchange, ending with the review of a made-up market), is released on the AI-review
@@ -134,3 +162,12 @@ Each step is yours. An agent runs none of them.
 Nothing has been deployed, to UAT or to production. No workflow has been run. No DNS record, bucket, Worker,
 token, secret or Environment has been created or changed. IndexNow has not been contacted. No audio exists, so
 none was uploaded. No message was sent to any outside service or person.
+
+## Islamic Studies 11, 16 December 2026
+
+The first Grade 11 course, Islamic Studies 11 (`is-g11`, 32 lessons on family and society, work and wealth, and
+living among people of many faiths, ending with a community charter with evidence), is released on the AI-review
+route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI.
+No teacher or scholar has reviewed it. It gives no ruling on any family, financial or legal matter. A scholar
+should look first at the lessons on parents and marriage, the debt, riba and waqf lessons, the school differences
+and the lessons on other faiths. Going live is your deploy.

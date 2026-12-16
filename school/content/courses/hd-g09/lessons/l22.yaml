@@ -1,0 +1,141 @@
+id: hd-g09.u6.l22
+unit: hd-g09.u6
+number: 22
+slug: two-numbers-one-report
+title: Two numbers, one report
+question: Why can two editions give one report different numbers?
+outcome:
+  id: hd-g09.u6.o22
+  can: use the narrator and the subject to check whether a number leads to the report meant
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: numbering, term: numbering system, plain: "the way one edition or website counts and labels its reports" }
+  - { id: subject, term: subject, plain: "what a report is about, said briefly" }
+sources: ["h:muslim-8", "h:muslim-35"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented study circle, Nadia's card says Sahih Muslim 35 b. Omar's says Sahih Muslim 35.02. Both say their report is about the branches of iman. Omar says they must be different reports.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can you say before you look further?
+        options:
+          - { id: check-c, text: "The labels differ, so compare narrator and subject, and then the wording.", correct: true, feedback: "Yes. Different labels do not by themselves show different reports." }
+          - { id: diff, text: "The labels differ, so the two cards must be about two quite different reports.", feedback: "Ask where each label came from. Two lists may count in two ways." }
+          - { id: same, text: "Both start with 35, so the two reports must be identical.", feedback: "A shared start is a clue, not a proof. Ask what else the cards agree on." }
+        unsure: "What else is on a card besides its number?"
+        hint: "Ask what stays the same when a label changes."
+
+  - id: read
+    title: Read the two reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-35"
+        teach_heading: The branches of iman
+        teach: |
+          A report in Sahih Muslim, narrated by Abu Hurayrah, says that iman has more than seventy, or more than sixty, branches. The highest is saying that there is no god but Allah. The lowest is removing something harmful from the road, and modesty is a branch.
+        applies: |
+          On 16 December 2026 the longer wording carried the label 35.02 in an open dataset, and 35 b on a website. Same report, two labels.
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: The stranger's questions
+        teach: |
+          A longer report in Sahih Muslim, narrated by Umar ibn al-Khattab, tells of a stranger who asks Prophet Muhammad about islam, iman, ihsan and the Hour. Afterwards Prophet Muhammad says it was Jibril.
+        applies: |
+          The school's note says it is number 8, also labelled 8a, and that the open dataset gives it a running number of 93.
+      - type: gloss
+        term: numbering
+      - type: gloss
+        term: subject
+      - type: text
+        text: |
+          Why do labels differ? Our reading of these examples: some lists count every report from the start, and some add letters or decimals to separate wordings. An edition's introduction may explain its own system.
+      - type: example
+        title: A worked example
+        setup: "A card says Sahih Muslim 93, narrated by Umar, about a stranger's questions."
+        moves:
+          - { label: Narrator, text: "Umar matches the report numbered 8." }
+          - { label: Subject, text: "The stranger's questions match too." }
+          - { label: Note, text: "Write: 93 on this dataset is what the school calls 8." }
+
+  - id: try
+    title: Match the card
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Each card is for Sahih Muslim. Using only narrator and subject, where does it lead?
+        categories:
+          - { id: m8, label: The report numbered 8 }
+          - { id: m35, label: The report numbered 35 }
+          - { id: open, label: Not enough to tell }
+        items:
+          - { id: umar, text: "Narrated by Umar: a stranger asks about islam and iman.", category: m8, feedback: "Narrator and subject both match the longer report of the questions." }
+          - { id: abu, text: "Narrated by Abu Hurayrah: the highest and lowest branches of iman.", category: m35, feedback: "Narrator and subject both match." }
+          - { id: faith, text: "No narrator given: a report about iman.", category: open, feedback: "Both reports concern iman, so the subject alone cannot choose." }
+          - { id: hour, text: "Narrated by Umar: the stranger is named afterwards as Jibril.", category: m8, feedback: "That detail belongs to the report of the questions." }
+        hint: "Ask whether more than one of the reports could fit the card."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: choice
+        id: wrong
+        evidence: guided
+        prompt: "An invented card says Sahih Muslim 35, narrated by Umar, about a stranger's questions. What do you write?"
+        options:
+          - { id: flag-a, text: "The number and the report do not match here; check the card.", correct: true, feedback: "Yes. Narrator and subject point to number 8, so say the card needs checking." }
+          - { id: trust, text: "Number 35 is right, because a number is more exact than a topic.", feedback: "A number can be copied wrongly. Narrator and subject are how you catch it." }
+          - { id: fake, text: "The whole report is invented, since the number is wrong.", feedback: "A wrong number is a slip in the reference, not proof about the report." }
+        unsure: "What do narrator and subject point to?"
+        hint: "Ask whether the card's parts agree with one another."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented reading app, Lanternshelf, shows a report as number 214. A friend's printed book, also invented, shows number 198. Both name the same narrator and describe the same event.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the most careful thing to write?
+        options:
+          - { id: both, text: "Note both numbers with their sources, and compare the wordings.", correct: true, feedback: "Yes. Matching narrator and event suggest one report, and wording will show more." }
+          - { id: one, text: "Keep only the printed number, because a printed book is older than an app.", feedback: "Each number is true within its own system. Dropping one loses a way back." }
+          - { id: two, text: "Treat them as two reports, because the numbers are not equal.", feedback: "Different lists may count differently. Compare before you decide." }
+        reason:
+          prompt: Why is narrator and subject a useful check?
+          options:
+            - { id: content, text: "They describe the report itself, not one list's label for it.", correct: true, feedback: "Yes. A label belongs to a list; these travel with the report." }
+            - { id: grade, text: "They are what decides whether the report is sound and safe to pass on.", feedback: "Grading is the work of trained scholars. These only help you find a report." }
+            - { id: never, text: "No two reports can share a narrator and a subject.", feedback: "They can, which is why the wording should be compared too." }
+        unsure: "Which parts of each card could you compare?"
+        hint: "Ask which details would still match if the lists were different."
+        retry:
+          prompt: "Another one. Two invented cards both say number 40 in a collection, but one is narrated by a teacher's friend about fasting and one by another narrator about trade. What now?"
+          options:
+            - { id: ask, text: "Check which edition each card used before matching them.", correct: true, feedback: "Yes. The same number can lead to different reports in different lists." }
+            - { id: merge, text: "Treat them as one report, since both cards give the number 40 exactly.", feedback: "Narrator and subject differ, so equal numbers do not settle it." }
+            - { id: drop, text: "Keep the card with more detail, as it is likelier.", feedback: "Both may be right in their own lists. Find out which list each used." }
+
+recall:
+  - { id: hd-g09.u6.l22.r1, q: "What can you use to check that a number leads to the report you meant?", a: "The narrator and the subject, and then the wording. These help you find a report; they do not grade it." }
+  - { id: hd-g09.u6.l22.r2, q: "What two labels did this lesson see for the longer wording about the branches of iman?", a: "35.02 in an open dataset and 35 b on a website, on 16 December 2026. The school's own number for the report is 35." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed Muslim 8 and Muslim 35. Under each, write the narrator and the subject in a few words. Then invent a card with a wrong number and show, in one sentence, how the narrator or subject catches it.

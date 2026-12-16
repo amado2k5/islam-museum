@@ -91,6 +91,7 @@ Five courses in the order `is-g07`, `hd-g07`, `ih-g07`, `qr-g07`, `ar-g07`, one 
 - Baseline on `4f36069fa4a` before starting: checker no errors, 0 warnings (2 courses); snapshot 99 verses; types clean; unit tests 150 of 150; release build 174 pages, 212 files; page budgets met; host tests 194 pass, 1 skipped.
 - `is-g07`: **released in the repository** on its AI review; `reviews/is-g07/`, `docs/evidence/2026-12-16/checks-is-g07.md`.
 - `hd-g07`: **released in the repository** on its AI review; `reviews/hd-g07/`, `docs/evidence/2026-12-16/checks-hd-g07.md`.
+- `ih-g07`: **released in the repository** on its AI review; `reviews/ih-g07/`, `docs/evidence/2026-12-16/checks-ih-g07.md`.
 - Next: `ih-g07`, then `qr-g07` and `ar-g07` (the Arabic and verse-word mechanism is now on `main`, D28).
 
 ## Grade 8 (session of 16 December 2026, Claude Sonnet 5.5)
@@ -113,9 +114,26 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 ## Grade 9 (session of 16 December 2026, Claude Sonnet 5.5)
 
 - 16 Dec: the teaching band 9 to 12 needs no engine or checker change beyond amado2k5/islam-museum#11666 (lesson and unit lengths from the records), which is merged. See decision D29. Grade 10 can write with `main` as it is, apart from two-digit grades.
-- 16 Dec: `is-g09` syllabus, sources and verses are on branch `school/grade9-islamic-studies`; units are being written.
+- 16 Dec: **`is-g09` released** in the repository on its AI review (`reviews/is-g09/`, `docs/evidence/2026-12-16/checks-is-g09.md`). ChatGPT 6.2 Sol High and Gemini Hydrogen read all of it; 94 log entries, none medium or worse left open. No teacher or scholar reviewed it.
+- 16 Dec: **`hd-g09` released** in the repository on its AI review (`reviews/hd-g09/`). ChatGPT and Gemini read all of it; no medium or worse finding left open.
+- Next: `ih-g09`, `qr-g09` and `ar-g09` (the Arabic and verse-word mechanisms, D28, are on `main`).
 
 
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
 
 - 16 Dec: the checker now refuses any mention of a blocked organisation in the school's written files (decision D30). The school as it stood had none, and neither had the working folders of the six course sessions when they were read. Every session gets the rule when it merges `main`; a branch whose draft names one will stop at `node tools/check.mjs`.
+
+## Grade 10 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g10`, `hd-g10`, `ih-g10`, `qr-g10`, `ar-g10`, one branch and pull request each.
+
+- Engine: courses are listed by grade number (amado2k5/islam-museum#11670). Grade 10 needed nothing else.
+- Islamic Studies 10 (`is-g10`): **released in the repository** on its AI review; `reviews/is-g10/`,
+  `docs/evidence/2026-12-16/checks-is-g10.md`. Next: Hadith (`hd-g10`).
+
+## Grade 11 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g11`, `hd-g11`, `ih-g11`, `qr-g11`, `ar-g11`, one branch and pull request each.
+
+- Islamic Studies 11 (`is-g11`): **released in the repository** on its AI review; `reviews/is-g11/`,
+  `docs/evidence/2026-12-16/checks-is-g11.md`. Next: Hadith (`hd-g11`).

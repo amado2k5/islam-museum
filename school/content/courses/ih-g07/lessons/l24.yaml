@@ -1,0 +1,149 @@
+id: ih-g07.u6.l24
+unit: ih-g07.u6
+number: 24
+slug: the-mosque-built-in-stages
+title: A mosque in stages
+question: How was the Great Mosque built over time?
+outcome:
+  id: ih-g07.u6.o4
+  can: put the stages of Córdoba's Great Mosque in order and say which belong in a picture of 800
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: minaret, term: minaret, plain: "a tower of a mosque, from which the call to prayer can be given" }
+  - { id: enlarge, term: enlarge, plain: "to make bigger by adding to it" }
+sources: [ "w:museum-cordoba-mosque", "w:museum-cordoba" ]
+
+steps:
+  - id: open
+    title: One drawing, many years
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Theo wants to draw Córdoba in the year 800. He has read about a famous mosque there that was made bigger more than once. He is about to draw it at its biggest.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the risk in Theo's plan?
+        options:
+          - id: later
+            text: He might draw parts that were added after the year he is showing.
+            correct: true
+            feedback: "Yes. A building that grew over time looks different at different dates."
+          - id: none
+            text: There is little risk, because a famous building keeps the same shape.
+            feedback: "The story says it was made bigger more than once. Its shape changed."
+          - id: all
+            text: He should draw nothing, because no one can know any part of it.
+            feedback: "The record gives some stages. He can draw what it supports and say what is uncertain."
+        unsure: "Think about your own drawing of a house before and after a new room."
+        hint: "Ask which year each part belongs to."
+
+  - id: read
+    title: The stages
+    minutes: 4
+    blocks:
+      - type: text
+        text: "Abd al-Rahman I began the Great Mosque in 787 to 788; the writer al-Maqqari says 785. His son Hisham I, who ruled from 788 to 796, completed it and built the minaret. Later rulers enlarged it: Abd al-Rahman II, al-Hakam II and al-Mansur. This al-Mansur was not a caliph: he was the chief minister who ran the government for the young Hisham II in the late 900s. He is not the al-Mansur who founded Baghdad."
+      - type: more
+        title: Begun and completed
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba-mosque
+      - type: gloss
+        term: minaret
+      - type: gloss
+        term: enlarge
+      - type: text
+        text: |
+          Notice two dates for the start: the record gives 787 to 788, and al-Maqqari's account says 785. Show both, or say which you use. Do not average them.
+
+          The record also speaks of the Alcázar, a palace west of the mosque, when describing the middle of the 9th century. That tells you it is recorded then. This course has not checked how early there was a palace there, so it does not say whether one stood in 800.
+      - type: text
+        text: Later writers describe libraries and a palace-city, Madinat al-Zahra, built in the 10th century.
+      - type: more
+        title: A much later palace-city
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba
+      - type: figure
+        asset: ih-g07-u6-mosque-stages
+      - type: example
+        title: A worked example
+        setup: "Ask: had the mosque been completed by 800?"
+        moves:
+          - { label: Observation, text: "Hisham I ruled from 788 to 796, and the record says he completed it." }
+          - { label: Inference, text: "So it was completed by 796, which is before 800." }
+          - { label: Limit, text: "This does not tell you exactly how it looked." }
+
+  - id: try
+    title: What goes in the drawing of 800?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-800
+        evidence: guided
+        prompt: "Theo is drawing Córdoba in 800. Sort each feature using only the dates on this page."
+        categories:
+          - { id: supported, label: Supported for 800 }
+          - { id: later, label: Built later }
+          - { id: unknown, label: Not shown either way }
+        items:
+          - { id: mosque, text: The mosque completed by Hisham I, category: supported, feedback: "His rule ended in 796, so this work was done before 800." }
+          - { id: minaret, text: The minaret Hisham I built, category: supported, feedback: "Hisham I built it during his rule, which ended in 796." }
+          - { id: zahra, text: The palace-city of Madinat al-Zahra, category: later, feedback: "It was built in the 10th century, after 800." }
+          - { id: alcazar, text: The Alcázar west of the mosque, category: unknown, feedback: "It is recorded in the middle of the 9th century. That does not say whether it stood in 800." }
+        hint: "Ask: was it done before 800, built after it, or only mentioned in a later time?"
+
+  - id: repair
+    title: A label that says so
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Theo can draw the mosque and label it: "Completed by Hisham I before 800. Later rulers made it bigger." Because this course's facts do not say what it looked like in 800, he should draw a simple box, not a detailed building, and say it is a sketch.
+
+          Something can be mentioned later and still be older. So write "not shown" when you do not know, not "it was not there".
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up record: a hall was built in 1990 and got a new wing in 2010. A shed beside it is first mentioned in 2005. Which drawing of the site in the year 2000 is best supported?"
+        options:
+          - id: hall
+            text: The hall without the wing, and the shed marked as not known.
+            correct: true
+            feedback: "Yes. The wing came later, and the first mention of the shed does not say when it was built."
+          - id: all
+            text: The hall with the wing and the shed, since they all stand beside each other.
+            feedback: "The wing was added in 2010, after the year being drawn."
+          - id: noshed
+            text: The hall without the wing, and a note that no shed stood there yet.
+            feedback: "A first mention in 2005 does not show that there was no shed in 2000."
+        reason:
+          prompt: Why is the shed different from the wing?
+          options:
+            - { id: date, text: "We know when the wing was added, but not when the shed was built.", correct: true, feedback: "Yes. A mention is not a building date." }
+            - { id: small, text: "A shed is small, so it matters much less than a new wing does.", feedback: "Size does not settle when something existed." }
+            - { id: first, text: "The shed was first mentioned in 2005, so it was built that year.", feedback: "Something can be mentioned years after it was built." }
+        unsure: "Which parts have a building date, and which only a mention?"
+        hint: "Check each part against the year 2000."
+        retry:
+          prompt: "Another one. A made-up bridge was built in 1950. Lamps were added in 1980. What goes in a drawing of 1960?"
+          options:
+            - { id: bridge, text: "The bridge without the lamps.", correct: true, feedback: "Yes. The lamps came later." }
+            - { id: lamps, text: "The bridge with the lamps on it.", feedback: "The lamps were added in 1980, after 1960." }
+            - { id: empty, text: "No bridge, because it changed later.", feedback: "Later changes do not remove what was there in 1960." }
+
+recall:
+  - { id: ih-g07.u6.l24.r1, q: "Who began Córdoba's Great Mosque, and who completed it?", a: "Abd al-Rahman I began it (787 to 788, or 785 in al-Maqqari's account) and his son Hisham I completed it and built the minaret." }
+  - { id: ih-g07.u6.l24.r2, q: "Why should a drawing of 800 leave out Madinat al-Zahra?", a: "It was built in the 10th century, after 800." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row: "Begun", "Completed and minaret" and "Made bigger later". Write a ruler's name and any date the lesson gives in each. Then tick the boxes that belong in a picture of 800 and explain your ticks in one sentence.

@@ -1,0 +1,243 @@
+id: hd-g09.u3
+number: 3
+slug: unit-3
+title: The words scholars grade with
+question: What do "sound", "good" and "weak" mean, and who says so?
+intro: |
+  Posts and leaflets often carry one word, such as "sound". In this unit you learn what Ibn Hajar asks of a sound report, what good and weak mean, how to keep a grader's name beside a grade, and how to describe a disagreement without choosing a winner. You never grade a report yourself.
+lessons: [hd-g09.u3.l9, hd-g09.u3.l10, hd-g09.u3.l11, hd-g09.u3.l12]
+likely_error: "A label with no name is enough."
+repair: "Ask who graded the report, and where that grading can be read. A grade is a scholar's judgement, and scholars do not all reach the same one."
+summary_points:
+  - "In Ibn Hajar's definition, a report sound in itself needs upright narrators of complete accuracy, a connected chain, and freedom from hidden defect and anomaly."
+  - "For him a good report is accepted but stands below the sound, as when accuracy is lighter."
+  - "Weak does not mean fabricated, and it does not mean established."
+  - "Quote a grading with the grader's name, where you saw it, and what you did not check."
+  - "When gradings differ, report them all and keep possible reasons labelled as possible."
+key_visual: hd-g09-u3-five-conditions
+handout:
+  title: My grading card
+  task: |
+    Rule a card into four rows: report; book and number; who graded it and where I saw that; what I did not check. Fill it for Abu Dawud 4398 from the unit, including both kinds of grading listed. Add no claim you cannot point to.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g09.u3.inv
+  title: A grading card
+  minutes: 30
+  brief: "Working alone, make a card that lets a reader see who graded a report, where you saw it, and what you did not check."
+  steps:
+    - id: report
+      title: Gather what is given
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "h:abudawud-4398"
+          teach: |
+            Aishah narrates that the pen is lifted from three: a sleeper until waking, a person without the use of reason until recovering, and a child until puberty. Sunnah.com shows al-Albani's grade, sahih (sound). The hadith-api dataset labels it sound for al-Albani, Abd al-Hamid and al-Arnaut, and weak for Zubayr Ali Zai (both seen 16 December 2026). The school has not seen their books, does not know whether a label covers the chain or the whole report, and other listings may differ.
+        - type: sort
+          id: rows
+          evidence: guided
+          prompt: Put each sentence in its row on the card.
+          categories:
+            - { id: find, label: Book and number }
+            - { id: grade, label: Who graded it }
+            - { id: limit, label: Not checked }
+          items:
+            - { id: num, text: "Sunan Abi Dawud 4398.", category: find, feedback: "This is how a reader finds the report." }
+            - { id: alb, text: "Al-Albani: sahih, on sunnah.com.", category: grade, feedback: "A name and a grade belong together." }
+            - { id: zai, text: "Zubayr Ali Zai: weak, in the hadith-api dataset.", category: grade, feedback: "A differing grading belongs on the card too." }
+            - { id: books, text: "The books where these scholars wrote their judgements.", category: limit, feedback: "Only a website and a dataset were checked." }
+          hint: "Ask whether a sentence finds the report, gives a judgement, or admits a limit."
+    - id: model
+      title: Study a finished card
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A card for a report from another lesson."
+          moves:
+            - { label: Report, text: "Good treatment of a neighbour and a guest, and good speech or silence. Narrated by Abu Hurayrah." }
+            - { label: Book and number, text: "Sahih al-Bukhari 6018." }
+            - { label: Who graded it, text: "Al-Bukhari, by including it in his Sahih: his judgement that it is sound." }
+            - { label: Not checked, text: "The chain, and a printed edition." }
+        - type: choice
+          id: limit
+          evidence: guided
+          prompt: "Why does the example card have a row for what was not checked?"
+          options:
+            - { id: reader, text: "So a reader knows how far the check went.", correct: true, feedback: "Yes. It stops the card claiming more than its maker did." }
+            - { id: doubt, text: "So a reader will doubt the report itself.", feedback: "The row describes the checker's limits, not a fault in the report." }
+            - { id: fill, text: "So a reader can see which grader is right.", feedback: "The row states limits. It does not decide between graders." }
+          unsure: "What might a reader assume if the row were missing?"
+          hint: "Whose work does the row describe?"
+    - id: make
+      title: Make your card
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: own
+          prompt: "Make your own card for Abu Dawud 4398, with four rows. Then write two sentences that report the difference in gradings without choosing a winner."
+          model: |
+            Report: the pen is lifted from a sleeper, a person without the use of reason and a child until puberty. Book: Sunan Abi Dawud 4398, narrated by Aishah. Graded: sahih by al-Albani (sunnah.com); labelled sound for al-Albani, Abd al-Hamid and al-Arnaut and weak for Zubayr Ali Zai (hadith-api dataset, seen 16 December 2026). Not checked: their publications, their reasons, and whether each label covers the chain or the report. Sentences: The listed gradings differ. I have not read why.
+          criteria:
+            - "Every grade on the card has a name beside it."
+            - "The card says where the grading was seen and what was not checked."
+            - "No sentence says who is right."
+        - type: choice
+          id: verdict
+          evidence: independent
+          prompt: "A classmate's invented card for this report says only \"Sound\". What should be added first?"
+          options:
+            - { id: names, text: "Who graded it, including the one who differs.", correct: true, feedback: "Yes. The label alone hides both the names and the disagreement." }
+            - { id: praise, text: "A sentence saying that the report is very well known.", feedback: "The unit gives nothing about how well known it is." }
+            - { id: mine, text: "The classmate's own opinion of the grade.", feedback: "Grading is work for trained scholars, not for the card's maker." }
+          unsure: "What could a reader not check from that one word?"
+          hint: "What would answer the question \"says who?\""
+          retry:
+            prompt: "Another invented card names a grader but says nothing about where the grading was seen. What should be added?"
+            options:
+              - { id: where, text: "The place the maker actually saw it.", correct: true, feedback: "Yes. Then a reader can follow the same path." }
+              - { id: more, text: "A list of books the maker has not opened.", feedback: "Listing unopened books suggests a check that did not happen." }
+              - { id: size, text: "The years in which the grader lived.", feedback: "Dates of a life do not tell a reader where to look." }
+  product: "One four-row grading card and two sentences on the difference in gradings."
+  self_check:
+    - "Every grading on my card has a grader's name."
+    - "I wrote where I saw each grading."
+    - "I listed what I did not check."
+    - "My two sentences choose no winner."
+  paper: "Rule four rows on a sheet: report; book and number; who graded it and where I saw that; what I did not check. Copy the three facts about al-Albani (sunnah.com), Zubayr Ali Zai (hadith-api dataset) and the unread books into their rows, then finish the card and write your two sentences underneath."
+checks:
+  a:
+    id: hd-g09.u3.ca
+    title: Check A
+    items:
+      - id: hd-g09.u3.ca.1
+        goal: hd-g09.u3.o9
+        kind: recall
+        rationale: "Recall of Ibn Hajar's conditions, from lesson 9."
+        type: choice
+        prompt: "Which of these is one of the conditions in Ibn Hajar's definition of a report sound in itself?"
+        options:
+          - { id: conn-b, text: "A connected chain.", correct: true, feedback: "Yes. No link in the passing on is missing." }
+          - { id: many, text: "A very large number of narrators.", feedback: "The definition speaks of a solitary report, not of a huge number." }
+          - { id: fame, text: "A wording that is widely liked.", feedback: "Popularity is not among the conditions." }
+        unsure: "Think of the five boxes. What did each concern?"
+        hint: "Ask which choice concerns how the report was carried."
+      - id: hd-g09.u3.ca.2
+        goal: hd-g09.u3.o10
+        kind: meaning
+        rationale: "Meaning of good against sound, from lesson 10."
+        type: choice
+        prompt: "In Ibn Hajar's account, what does \"good in itself\" mean?"
+        options:
+          - { id: light-a, text: "Accuracy is lighter while the other conditions hold.", correct: true, feedback: "Yes. It is accepted, below the sound." }
+          - { id: nice, text: "The report teaches something kind and pleasant.", feedback: "The term grades how it was carried, not how pleasant it is." }
+          - { id: top, text: "It is the highest rank of all, placed above the sound.", feedback: "Good stands below sound." }
+        unsure: "Which condition is weaker in a good report?"
+        hint: "Ask what the word grades: the message's appeal or its carrying."
+      - id: hd-g09.u3.ca.3
+        goal: hd-g09.u3.o11
+        kind: source
+        show: "h:bukhari-6018"
+        rationale: "Attributing a report honestly, from lesson 11."
+        type: choice
+        prompt: "Which note about the report shown says no more than was checked, if you read only this page?"
+        options:
+          - { id: ref, text: "\"Sahih al-Bukhari 6018, narrated by Abu Hurayrah; chain not checked by me.\"", correct: true, feedback: "Yes. It gives a reference and states a limit." }
+          - { id: chain, text: "\"Sahih al-Bukhari 6018; I checked its chain and found no gap.\"", feedback: "Reading the page is no examination of the chain." }
+          - { id: none, text: "\"Sahih al-Bukhari 6018, so I know what every grader said about it.\"", feedback: "A reference does not tell you what graders said." }
+        unsure: "What on this page could you point to?"
+        hint: "Ask of each note which part you actually did."
+      - id: hd-g09.u3.ca.4
+        goal: hd-g09.u3.o12
+        kind: apply
+        rationale: "Application of lesson 12 to a new pair of gradings."
+        type: choice
+        prompt: "Invented case. Dr Karim grades a report sound and Dr Lina grades it weak. You have not read their reasons. Which statement is fair?"
+        options:
+          - { id: fair-m, text: "They differ, and I do not know why.", correct: true, feedback: "Yes. It names the difference and the limit." }
+          - { id: strict, text: "Dr Lina is right, because caution is wiser.", feedback: "A lower grade is not shown to be the right one." }
+          - { id: err, text: "The fair answer is a middle grade between the two.", feedback: "Two judgements are not averaged into a third." }
+        unsure: "What is shown, and what would be a guess?"
+        hint: "Ask which statement needs no evidence you lack."
+      - id: hd-g09.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error that a label with no name is enough."
+        type: choice
+        prompt: "Invented case. A poster on a club wall says of a report, \"Scholars say it is weak.\" What should you ask first?"
+        options:
+          - { id: who, text: "Which scholar, and where is that written?", correct: true, feedback: "Yes. It turns a vague label into something that can be checked." }
+          - { id: print, text: "Do other posters on the wall say the same?", feedback: "Repeating a claim does not show who graded it." }
+          - { id: share, text: "How many people have already seen this poster?", feedback: "The number of viewers does not show who graded it." }
+        unsure: "Could anyone check the sentence as it stands?"
+        hint: "Which word in the poster's sentence hides a person?"
+  b:
+    id: hd-g09.u3.cb
+    title: Check B
+    items:
+      - id: hd-g09.u3.cb.1
+        goal: hd-g09.u3.o10
+        kind: recall
+        rationale: "Recall from lesson 10 of the worst kind among rejected reports."
+        type: choice
+        prompt: "In the account the museum's records give, which kind of report is called the worst of all?"
+        options:
+          - { id: fab-e, text: "The fabricated report.", correct: true, feedback: "Yes. It is called the worst type." }
+          - { id: good, text: "The good report.", feedback: "A good report is on the accepted side." }
+          - { id: conn, text: "The report with a connected chain.", feedback: "Connection is a strength named in the definition of sound." }
+        unsure: "Which word means made up?"
+        hint: "Ask which term describes something invented."
+      - id: hd-g09.u3.cb.2
+        goal: hd-g09.u3.o9
+        kind: meaning
+        rationale: "Meaning of anomaly in the definition, from lesson 9."
+        type: choice
+        prompt: "What does anomaly mean in Ibn Hajar's definition?"
+        options:
+          - { id: against, text: "A narrator contradicting someone weightier.", correct: true, feedback: "Yes. A version goes against a stronger one." }
+          - { id: odd, text: "A report whose subject surprises a modern reader.", feedback: "Surprise to a reader is not the technical meaning." }
+          - { id: gap, text: "A missing person between two narrators in a chain.", feedback: "That is a break in connection." }
+        unsure: "Who is being compared with whom?"
+        hint: "Ask whether the word concerns a reader, a link or other narrators."
+      - id: hd-g09.u3.cb.3
+        goal: hd-g09.u3.o12
+        kind: source
+        show: "h:abudawud-4398"
+        rationale: "Reporting a disagreement about a shown report, from lessons 11 and 12."
+        type: choice
+        prompt: "For the report shown, the listings in this unit put sound beside al-Albani's name and weak beside Zubayr Ali Zai's. Which sentence is fair?"
+        options:
+          - { id: both-a, text: "\"Listed gradings differ: al-Albani sound, Zubayr Ali Zai weak.\"", correct: true, feedback: "Yes. It names both and adds no verdict." }
+          - { id: one, text: "\"It is certainly sound, because al-Albani's grading has settled the matter for good.\"", feedback: "A second grading differs, so this hides a disagreement." }
+          - { id: why, text: "\"They differ because one of them saw a different chain.\"", feedback: "The unit has not read their reasons." }
+        unsure: "Which sentence keeps both names and invents nothing?"
+        hint: "Check each sentence for a claim the unit never made."
+      - id: hd-g09.u3.cb.4
+        goal: hd-g09.u3.o11
+        kind: apply
+        rationale: "Application of lesson 11: saying by what path a grading reached you."
+        type: sort
+        prompt: "Invented cases. Hana read a leaflet saying a named scholar graded a report sound. Sort the sentences she might write."
+        categories:
+          - { id: ok, label: Honest }
+          - { id: over, label: Claims too much }
+        items:
+          - { id: path, text: "\"A leaflet says he graded it sound.\"", category: ok, feedback: "It shows where the information came from." }
+          - { id: limit, text: "\"I have not seen his book.\"", category: ok, feedback: "This states a limit." }
+          - { id: seen, text: "\"I checked the grading in his own work.\"", category: over, feedback: "Hana read only a leaflet." }
+        hint: "For each sentence, ask what Hana really opened."
+      - id: hd-g09.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "Invented case. A voice in an audio clip says a report is \"graded\" and stops there. What is the best note?"
+        options:
+          - { id: open-r, text: "\"The clip names no grade and no grader; I need both.\"", correct: true, feedback: "Yes. It records what is missing." }
+          - { id: sound, text: "\"Graded means sound, so I can quote it that way.\"", feedback: "A report can be graded weak as well. The word alone gives no result." }
+          - { id: weak, text: "\"Being graded at all means it is doubtful, so I will call it weak.\"", feedback: "That supplies a grade the clip did not give." }
+        unsure: "What did the clip actually tell you about the result?"
+        hint: "Does the word name a result, or only that someone judged?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

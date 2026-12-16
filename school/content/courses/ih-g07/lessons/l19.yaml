@@ -1,0 +1,145 @@
+id: ih-g07.u5.l19
+unit: ih-g07.u5
+number: 19
+slug: shelves-of-the-house-of-wisdom
+title: A library in Baghdad
+question: What was the House of Wisdom?
+outcome:
+  id: ih-g07.u5.o3
+  can: say what the record tells about the House of Wisdom, its caliphs, books and copying
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: translate, term: translate, plain: "to put words from one language into another" }
+  - { id: scribe, term: scribe, plain: "a person whose work is writing and copying by hand" }
+  - { id: caliph, term: caliph, plain: "here, the title of the Abbasid ruler" }
+sources: [ "w:museum-bayt-al-hikma" ]
+
+steps:
+  - id: open
+    title: A name that sounds big
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Leena sees the words "House of Wisdom" on a card. "A house where wise people lived?" she asks. Her friend Tariq thinks it was a school with classes and exams.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best way to find out which kind of place it was?
+        options:
+          - id: record
+            text: Read what a record says it was, and do not decide from the name.
+            correct: true
+            feedback: "Yes. A name can suggest many things. A record says what is known."
+          - id: name
+            text: Break the name into its words, since a house is a place people live.
+            feedback: "Names are not full descriptions. Many places called a house are not homes."
+          - id: today
+            text: Compare it with a school today, since places of learning stay alike.
+            feedback: "That brings today's ideas into the past. Ask what was actually written about this place."
+        unsure: "Think of a place whose name does not tell you what happens inside."
+        hint: "Ask whether a name is the same thing as a description."
+
+  - id: read
+    title: What the record says
+    minutes: 4
+    blocks:
+      - type: text
+        text: Ahmad Amin, a modern historian whom the record follows, describes the House of Wisdom as a library in Baghdad. The caliph Harun al-Rashid laid its foundation, and the caliph al-Mamun, who ruled 813 to 833, developed it. Books on medicine and other subjects were translated, from Greek and Persian, and scribes copied. Its system and exact place are uncertain. Keep to these points. The record does not give the number of books or workers, or the year the library began.
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-bayt-al-hikma
+      - type: gloss
+        term: caliph
+      - type: gloss
+        term: translate
+      - type: gloss
+        term: scribe
+      - type: example
+        title: A worked example
+        setup: "Answer the question \"Who had a part in it?\" from the record."
+        moves:
+          - { label: Find names, text: "Two caliphs are named: al-Rashid and al-Mamun." }
+          - { label: Keep their parts apart, text: "Al-Rashid laid the foundation. Al-Mamun developed it." }
+          - { label: Stop, text: "No scribe or translator is named in these lines, so do not supply one." }
+      - type: text
+        text: |
+          A record is short, so each word in it matters. "Laid its foundation" is about beginning something. "Developed" is about taking something that exists further. A library holds books. A scribe copies by writing.
+
+          Notice also what kind of answer this is. It tells you what the place was and some of what happened with books. It does not describe a day there, so do not invent one.
+
+  - id: try
+    title: Build a fact card
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fact-card
+        evidence: guided
+        prompt: A pupil is making a fact card. Which lines does the record support?
+        categories:
+          - { id: yes, label: Supported by the record }
+          - { id: no, label: Not supported }
+        items:
+          - { id: lib, text: "It was a library in Baghdad.", category: yes, feedback: "The record says this." }
+          - { id: found, text: "Al-Rashid laid its foundation.", category: yes, feedback: "Yes, and al-Mamun developed it." }
+          - { id: lang, text: "Books were translated from Greek and Persian.", category: yes, feedback: "The record names these two languages." }
+          - { id: exam, text: "Students there sat exams every year.", category: no, feedback: "The record mentions no students or exams." }
+          - { id: room, text: "It stood beside the great mosque.", category: no, feedback: "The record says its exact place is uncertain." }
+        hint: "For each line, ask which sentence of the record it matches."
+
+  - id: repair
+    title: Two caliphs, two parts
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to say "al-Mamun built it" and stop. The record gives two steps: al-Rashid laid the foundation, and al-Mamun developed it. Al-Rashid was caliph from 786 to 809. So in the year 800 al-Mamun was not yet caliph. The record does not say what the library was like in that year.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A plaque reads: "Ms Noor began this reading room. Mr Salim later added more shelves. Stories were copied here by hand."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which summary matches the plaque?
+        options:
+          - id: two
+            text: Noor began the room, Salim later added shelves, and stories were copied there.
+            correct: true
+            feedback: "Yes. It keeps each person's part and adds nothing."
+          - id: one
+            text: Salim made the reading room, and Noor later helped him to add the shelves.
+            feedback: "This swaps the parts. The plaque says Noor began it."
+          - id: more
+            text: Noor began the room for pupils, and Salim filled it with many new stories.
+            feedback: "Pupils and new stories are not on the plaque. It says he added shelves."
+        reason:
+          prompt: What did you check?
+          options:
+            - { id: parts, text: "That each person keeps the action the plaque gives them.", correct: true, feedback: "Yes. The same care keeps al-Rashid's part and al-Mamun's part apart." }
+            - { id: names, text: "That both names appear somewhere inside the summary.", feedback: "All the summaries use both names. Check who did what." }
+            - { id: last, text: "That the person named last is given the biggest part.", feedback: "The order of names says nothing about the size of a part." }
+        unsure: "Make two lines, one for each person, and write what the plaque says they did."
+        hint: "Ask of each name: which action does the plaque give it?"
+        retry:
+          prompt: "Another one. A sign reads: \"Mrs Devi planted the first trees. Mr Cole later made the path.\" Which summary matches?"
+          options:
+            - { id: ok, text: "Devi planted the first trees; Cole made the path afterwards.", correct: true, feedback: "Yes. Both parts and their order are kept." }
+            - { id: swap, text: "Cole planted the first trees; Devi made the path afterwards.", feedback: "The two parts have changed hands." }
+            - { id: add, text: "Devi and Cole planted the trees and made the path together.", feedback: "The sign gives them separate parts, at different times." }
+
+recall:
+  - { id: ih-g07.u5.l19.r1, q: "What was the House of Wisdom, according to the record?", a: "A library in Baghdad, where books were translated from Greek and Persian and scribes copied." }
+  - { id: ih-g07.u5.l19.r2, q: "Which part does the record give al-Rashid, and which al-Mamun?", a: "Al-Rashid laid its foundation; al-Mamun developed it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a fact card headed "House of Wisdom" with four lines: what it was, who had a part, what happened to books, and what is uncertain. Fill it from these points: a library in Baghdad; al-Rashid laid its foundation and al-Mamun developed it; books were translated from Greek and Persian and scribes copied; its system and exact place are uncertain.
