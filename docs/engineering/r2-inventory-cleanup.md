@@ -17,7 +17,7 @@ Run the same environment's workflow with that successful `inventory_run_id`, `dr
 
 Start with `max_objects=25` for a canary, then `max_objects=0` for all reviewed candidates. The script always verifies its first 25-object batch before continuing. A second run of the same saved inventory recognizes already-absent objects without counting reclaimed bytes twice.
 
-Every batch rechecks the owner manifest/channel, checks each candidate's ETag, size, and modification time against the inventory, and verifies deletion directly through S3. Responses with per-object errors stop the run after recording successful deletions. The SDK retries transient request-level failures. `receipts.jsonl` and `deletion-summary.json` preserve confirmed results even when later work fails. Do not describe planned bytes as recovered bytes.
+Every batch rechecks the owner manifest/channel, checks each candidate's ETag, size, and modification time against the inventory, and verifies deletion directly through S3. If HEAD reports only whole seconds while the saved listing contains milliseconds, a fresh exact-key listing must match all original metadata; timestamp precision is never discarded. Responses with per-object errors stop the run after recording successful deletions. The SDK retries transient request-level failures. `receipts.jsonl` and `deletion-summary.json` preserve confirmed results even when later work fails. Do not describe planned bytes as recovered bytes.
 
 The museum scope uses the environment's museum publishing lock (`pages` or `deploy-uat`). Application scopes use the exact application's existing lock (`games-deploy-production`, `games-deploy-uat`, etc.). Do not run the deletion CLI outside those locks while a publisher could write the same scope.
 
