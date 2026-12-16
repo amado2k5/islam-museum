@@ -65,7 +65,7 @@ steps:
     - bayda
     - lakinna
   - type: text
-    text: For adding, {w:ilawa} is the formal choice and {w:aydan} the plainer one. For contrasting, {w:bayda} is formal and {w:lakinna} is the everyday word for "but", the plainer one in this course. Which word is formal and which plainer is this course's guidance, not a rule of grammar, and no Arabic teacher has checked it.
+    text: All four are good Standard Arabic, and formal writing uses {w:aydan} and {w:lakinna} too. In this course's samples, for adding, {w:ilawa} is the formal choice and {w:aydan} the plainer one. For contrasting, {w:bayda} is formal and {w:lakinna} is the everyday word for "but", the plainer one in this course. Which word is formal and which plainer is this course's guidance, not a rule of grammar, and no Arabic teacher has checked it.
   - type: example
     title: A worked example
     setup: 'Sara''s parents'' version has two claims: the library is busy, and it needs longer hours.'
@@ -77,7 +77,7 @@ steps:
     - label: For classmates
       text: She swaps in the plainer "and also" and "but".
   - type: text
-    text: Adding and contrasting are different jobs. Choose the job first, then choose the register. If you pick a connector for its sound and not for its job, the listeners may think you agree with a point you meant to answer.
+    text: 'Adding and contrasting are different jobs. Choose the job first, then choose the register. The two contrast words also need a shape: a noun in the accusative, or a joined pronoun, then what is said about it, as in {w:u6-lakinna-ex} or {w:u6-bayda-ex} They are not the same as *lakin*, which does not do this. If you pick a connector for its sound and not for its job, the listeners may think you agree with a point you meant to answer.'
   - type: text
     text: A contrast is not a sign of weakness. A speaker who names a difficulty and then answers it shows that they have thought about it. The connector warns the listener that a turn is coming.
 - id: try
@@ -122,7 +122,7 @@ steps:
   - type: choice
     id: repair-job
     evidence: guided
-    prompt: 'A talk says: "The library is quiet. ____ the hours are short." The speaker means this as a problem. Which formal word fits?'
+    prompt: 'A talk says: "The library is quiet. ____ the hours are short." The speaker means this as a problem. Which word from the course''s formal set fits?'
     options:
     - id: bayda
       text: '{w:bayda}'
@@ -133,7 +133,7 @@ steps:
       feedback: This adds support. Here the speaker turns to a problem.
     - id: lakinna
       text: '{w:lakinna}'
-      feedback: The job is right, but this is the plainer word and the speaker wants a formal one.
+      feedback: The job is right and the word is sound Arabic, but the course's formal set uses bayda anna here.
     unsure: Does the second sentence support the first or push against it?
     hint: First name the job, then the register.
 - id: new

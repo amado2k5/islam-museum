@@ -13,7 +13,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: fa, term: fa-, plain: "a short prefix that opens some answers, a little like 'then'" }
-  - { id: nominal, term: nominal sentence, plain: "a sentence that begins with a noun, not a verb" }
+  - { id: nominal, term: nominal sentence, plain: "a sentence made of a subject and what is said about it, with no verb needed to open it; the noun often comes first, but not always" }
 sources: ["w:wright-grammar-v2"]
 
 steps:
@@ -51,12 +51,12 @@ steps:
         text: |
           After words such as *in* and *idha*, the answer takes *fa-* when it is:
 
-          a nominal sentence; a command, a prohibition ("do not") or a wish; a verb after *sa-* or *sawfa*; or when it begins with *qad*, *ma*, *lan* or *laysa*. It also takes *fa-* with a frozen verb, one that has only one form, such as *laysa*.
+          a nominal sentence; a command, a prohibition ("do not") or a wish; a verb after *sa-* or *sawfa*; or when it begins with *qad*, *ma*, *lan* or *laysa*. It also takes *fa-* with a frozen verb, one without the usual range of tense and mood forms. *Laysa* is one, though it still changes for person, number and gender. The idea behind the list: these answers cannot stand where a jussive verb would. So a past-form answer can need *fa-* too, for example after *qad*.
 
           With *la* or *lam* meaning "not", *fa-* is optional. A "do not" command still needs it. The list is not for *law*, whose answers you met with *la-* or *ma*.
       - type: text
         text: |
-          Here is one way to remember the list. Think of an answer that is not just a plain past or jussive verb. It might start with a noun, ask someone to act or not to act, or open with a small word such as *sawfa* or *lan*. These are the cases where *fa-* joins the two halves.
+          Here is one way to remember the list. Think of an answer that is not just a plain past or jussive verb. It might be a nominal sentence (usually noun first, though a phrase such as in the library can come first), ask someone to act or not to act, or open with a small word such as *sawfa* or *lan*. These are the cases where *fa-* joins the two halves.
 
           A plain verb answer, such as "you will succeed" in the past form, needs nothing in front. The jussive is a shortened verb form used after words like *in*.
       - type: example
@@ -64,7 +64,7 @@ steps:
         setup: "Check {w:s5}"
         moves:
           - { label: Find the answer, text: "It begins after the condition: the library is more useful for us than the new pitch." }
-          - { label: Name its kind, text: "It starts with a noun, so it is a nominal sentence." }
+          - { label: Name its kind, text: "It says something about the library and has no verb, so it is a nominal sentence." }
           - { label: Decide, text: "A nominal sentence needs *fa-*." }
       - type: text
         text: |
@@ -87,7 +87,7 @@ steps:
           - { id: none, label: "No fa- here" }
         items:
           - { id: a1, text: "tell me (a command)", category: need, feedback: "Commands take *fa-*." }
-          - { id: a2, text: "the entry is free (starts with a noun)", category: need, feedback: "A nominal sentence takes *fa-*." }
+          - { id: a2, text: "the entry is free (a nominal sentence)", category: need, feedback: "A nominal sentence takes *fa-*." }
           - { id: a3, text: "you will succeed (a plain past verb, as after in)", category: none, feedback: "A plain past verb answer is not on the list." }
           - { id: a4, text: "we will not forget (with lan)", category: need, feedback: "*Lan* is on the list." }
           - { id: a5, text: "we will welcome you (a plain jussive verb)", category: none, feedback: "A plain jussive answer is not on the list." }
@@ -115,11 +115,11 @@ steps:
         evidence: independent
         prompt: "Why does the answer on this card begin with fa-?"
         options:
-          - { id: noun, text: "It is a nominal sentence.", correct: true, feedback: "Yes. It starts with a noun, the entry." }
+          - { id: noun, text: "It is a nominal sentence.", correct: true, feedback: "Yes. It says something about the entry, with no verb." }
           - { id: cmd, text: "It is a command to visitors.", feedback: "Nobody is told to do anything here. The answer states a fact about the entry." }
           - { id: fut, text: "It is a future verb after sawfa.", feedback: "There is no verb after *sawfa* in the answer." }
         unsure: "Look at the first word of the answer and name what sort of word it is."
-        hint: "Does the answer begin with a noun or a verb?"
+        hint: "Is the answer a statement about something, or does it open with a verb?"
         retry:
           prompt: "Another one. Why does {w:u4-mistake} have fa-?"
           options:
@@ -134,4 +134,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make five cards: a command, a noun-first sentence, a plain past verb, a verb with lan, and a verb with sawfa. Put them into two piles, "needs fa-" and "no fa-". Then check each pile against the list in this lesson.
+    Make five cards: a command, a nominal sentence, a plain past verb, a verb with lan, and a verb with sawfa. Put them into two piles, "needs fa-" and "no fa-". Then check each pile against the list in this lesson.

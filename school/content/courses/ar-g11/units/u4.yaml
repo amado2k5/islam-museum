@@ -37,11 +37,11 @@ investigation:
           evidence: guided
           prompt: "What kind of answer is each one?"
           categories:
-            - { id: noun, label: "Noun-first" }
+            - { id: noun, label: "Nominal sentence" }
             - { id: cmd, label: "Command" }
             - { id: future, label: "sa-, sawfa or lan" }
           items:
-            - { id: n1, text: "the entry is free", category: noun, feedback: "It begins with a noun." }
+            - { id: n1, text: "the entry is free", category: noun, feedback: "It is a statement about the entry with no verb." }
             - { id: n2, text: "wait for me", category: cmd, feedback: "It tells someone to act." }
             - { id: n3, text: "we will wait for you", category: future, feedback: "It says 'will'." }
             - { id: n4, text: "we will not forget it", category: future, feedback: "It says 'will not', with *lan*." }
@@ -72,13 +72,14 @@ investigation:
           setup: "Line: in zurta l-mathafa d-dukhulu majjaniyyun."
           moves:
             - { label: Split, text: "Condition: in zurta l-mathafa. Answer: ad-dukhulu majjaniyyun." }
-            - { label: Kind, text: "It starts with a noun." }
+            - { label: Kind, text: "It is a nominal sentence." }
             - { label: Fix, text: "Add fa-: {w:u4-free}" }
         - type: teachback
           id: fix
-          prompt: "Fix these two on paper, and say why: 'idha wasalta ila l-maktabati ntazirni' and 'in bada'ta l-ana laysa l-waqtu muta'akhkhiran'."
+          prompt: "Fix these two on paper, and say why: 'idha wasalta ila l-maktabati ntazirni' and 'in bada'ta l-ana laysa l-waqtu muta'akhkhiran'. Write both fixed lines in Arabic script too."
           model: |
-            Idha wasalta ila l-maktabati fa-ntazirni: the answer is a command, so it needs fa-. In bada'ta l-ana fa-laysa l-waqtu muta'akhkhiran: the answer begins with laysa, so it needs fa-.
+            Idha wasalta ila l-maktabati fa-ntazirni: the answer is a command, so it needs fa-. In bada'ta l-ana fa-laysa l-waqtu muta'akhkhiran: the answer begins with laysa, so it needs fa-. In Arabic: {w:u4-wait-me} {w:u4-late}
+
           criteria:
             - "Each fixed line has fa- in front of the answer."
             - "Each reason names the kind of answer or its first word."
@@ -120,7 +121,7 @@ checks:
           - { id: noun, text: "A nominal sentence", correct: true, feedback: "Yes. It is on the list." }
           - { id: past, text: "A plain past verb", feedback: "This one stands without it." }
           - { id: juss, text: "A plain jussive verb", feedback: "This one also stands without it." }
-        unsure: "Which of the three starts with a noun?"
+        unsure: "Which of the three is not built round an opening verb?"
         hint: "Recall which answers are on the list."
       - id: ar-g11.u4.ca.2
         goal: ar-g11.u4.o2

@@ -51,11 +51,11 @@ steps:
         entries: [in, idha, s4, s9]
       - type: text
         text: |
-          Before you choose, ask about *likelihood*. Does the speaker expect it? Then {w:idha}. Is it only possible? Then {w:in}.
+          Before you choose, ask about *likelihood*. Does the speaker expect it? Then {w:idha}. Is it only possible? Then {w:in}. This is the usual preference, not a law: a speaker may choose {w:idha} to picture a moment as arriving, without saying it is likely.
 
           {w:s4} means: if a classmate asks you, answer calmly. Nobody knows whether the question comes. {w:s9} means: when you finish the book, put it back. The writer expects you to finish.
 
-          A *remote chance* should not take idha. A lost key is not something you look for, so a note about finding one does better with in.
+          For a *remote chance*, in is usually the better choice. A lost key is not something you look for, so a note about finding one does better with in.
 
           *Context* helps. The same event can be expected by one speaker and doubtful for another.
       - type: example
@@ -94,7 +94,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A likely mistake is to write idha for something nobody looks for, because it "could happen". Could happen is not the same as expected.
+          A likely mistake is to write idha for something nobody looks for, because it "could happen". Could happen is not the same as expected. It is not ungrammatical, but it gives a different picture.
 
           Try the question on each note: would the writer be surprised if it never happened? If not, the writer does not expect it, and in suits it. If the writer is waiting for it, idha suits it. The test is a study aid, not a rule of grammar.
 
@@ -126,7 +126,7 @@ steps:
 
 recall:
   - { id: ar-g11.u2.l8.r1, q: "What one question helps you choose between in and idha?", a: "How likely does the speaker take the event to be?" }
-  - { id: ar-g11.u2.l8.r2, q: "Why does a remote chance not suit idha?", a: "Idha marks what is expected, and a remote chance is not looked for." }
+  - { id: ar-g11.u2.l8.r2, q: "Why is in usually better for a remote chance?", a: "Idha usually marks what is expected, and a remote chance is not looked for." }
 paper:
   title: Two notes
   text: "Write two English notes for an imagined room, one that begins with When and one with If. Beside each, write which Arabic word you would use and why."

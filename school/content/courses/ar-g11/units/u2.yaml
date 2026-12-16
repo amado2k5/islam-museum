@@ -7,10 +7,10 @@ intro: |
   Arabic has one word for a possible case and another for an expected one. In this unit you meet idha, build instructions with it, read it in a verse, and choose between in and idha. No Arabic teacher has checked the language.
 lessons: [ar-g11.u2.l5, ar-g11.u2.l6, ar-g11.u2.l7, ar-g11.u2.l8]
 likely_error: "Using idha for a remote chance."
-repair: "Ask how likely the speaker takes the event to be. Keep idha for what is expected, and use in for what is only possible."
+repair: "Ask how likely the speaker takes the event to be. Prefer idha for what is expected and in for what is only possible; context can change the picture."
 summary_points:
   - "In marks what is possible; idha marks what is expected."
-  - "After idha the past form is usual, though the sentence speaks of now or later."
+  - "After idha the past form is usual; in this unit's sentences it speaks of now or later, though idha can also appear in stories about the past."
   - "A command in the answer takes fa- in front, as in idha-instructions."
   - "In 4:58 wa-idha with a past form opens the moment of judging."
 key_visual: ar-g11-u2-expected
@@ -79,8 +79,8 @@ investigation:
             - { label: Command with fa-, text: "Then clean the tool (the command takes fa-)." }
         - type: teachback
           id: leaflet
-          prompt: "Write four short leaflet lines in English, two with When (idha) and two with If (in). Give each a moment and a command."
-          model: "When the lesson ends, put the chairs back. When you enter the library, lower your voice. If you find a key, give it to the teacher. If you do not have a pen, ask a classmate."
+          prompt: "Write four short leaflet lines in English, two with When (idha) and two with If (in). Give each a moment and a command. Then write the library line in Arabic script."
+          model: "When the lesson ends, put the chairs back. When you enter the library, lower your voice. If you find a key, give it to the teacher. If you do not have a pen, ask a classmate. In Arabic: {w:u2-maktaba}"
           criteria:
             - "Expected events use When; possible ones use If."
             - "Each line has a moment and an instruction."
@@ -194,10 +194,10 @@ checks:
         kind: meaning
         rationale: "Meaning of idha with a past form, from lesson 5."
         type: choice
-        prompt: "{w:u2-c2} The verb futiha looks past. What does the sentence say?"
+        prompt: "A notice about next week's open day says: {w:u2-c2} The verb futiha looks past. What does the sentence say?"
         options:
           - { id: expect, text: "When the door is opened, which the speaker expects, the visitors come in.", correct: true, feedback: "Yes. After idha the past form is usual." }
-          - { id: done, text: "The door was opened and the visitors came in.", feedback: "Idha opens a moment to come; it is not a report." }
+          - { id: done, text: "The door was opened and the visitors came in.", feedback: "The notice is about a day still to come, so this is not a report. In a story about the past, idha could mean whenever." }
           - { id: doubt, text: "The door may or may not be opened.", feedback: "That is the sense of in, not idha." }
         unsure: "Look at the first word."
         hint: "Ask what idha does to the time and to the chance."

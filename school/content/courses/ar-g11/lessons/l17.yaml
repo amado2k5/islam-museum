@@ -58,7 +58,7 @@ steps:
   - type: gloss
     term: jussive
   - type: text
-    text: Arabic can say "if not" with {w:in} followed by {w:lam}, or with {w:law} followed by {w:lam}. In both, {w:lam} is followed by a verb in the *jussive*. What changes is the first word. It tells you how the speaker sees the event.
+    text: 'Arabic can say "if not" with {w:in} followed by {w:lam}, or with {w:law} followed by {w:lam}. In both, {w:lam} is followed by a verb in the *jussive*. Before al-, a jussive borrows an i to join the words (lam nazra''i l-hadiqata): it is not a new ending. What changes is the first word. It tells you how the speaker sees the event.'
   - type: words
     title: Two sentences with "not"
     entries:
@@ -103,7 +103,7 @@ steps:
     - id: x2
       text: Yesterday the bus came on time. "If the bus had not come on time ..."
       category: over
-      feedback: The bus did come. The sentence imagines the opposite of what happened.
+      feedback: The bus did come. The sentence imagines that it had not come.
     - id: x3
       text: The form is due on Friday and today is Monday. "If you do not send it ..."
       category: open
@@ -129,14 +129,14 @@ steps:
     - id: reminded
       text: That the reminder was given, and the appointment was not forgotten.
       correct: true
-      feedback: Yes. law lam imagines the opposite of what happened.
+      feedback: Yes. law lam imagines that what did happen had not.
     - id: may
       text: That the reminder may or may not happen later.
       feedback: That would be in lam. Here the word is law, so the matter is closed.
     - id: forgot
       text: That the appointment was in fact forgotten.
       feedback: The answer says what would have happened without the reminder. It did not happen.
-    unsure: Look at the first word. Does it open a possibility or imagine the opposite of what happened?
+    unsure: Look at the first word. Does it open a possibility or imagine that something which happened had not?
     hint: Name the opening word before you translate anything.
 - id: new
   title: A new setting
@@ -188,7 +188,7 @@ steps:
 recall:
 - id: ar-g11.u5.l17.r1
   q: What follows lam, and what changes between in lam and law lam?
-  a: A jussive verb. in lam keeps the event possible; law lam imagines the opposite of what did happen.
+  a: A jussive verb. in lam keeps the event possible; law lam imagines that what did happen had not.
 - id: ar-g11.u5.l17.r2
   q: When the answer begins with lan, what goes in front of it?
   a: fa, as in the garden sentence.

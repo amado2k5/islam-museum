@@ -56,14 +56,14 @@ steps:
         text: |
           Read the sentence in two halves. First find where the condition ends. In this one the condition is *law lam tusa'idni*, "if you had not helped me". Then look at how the second half begins. Here it begins with *ma*, and the sentence says that the project was in fact finished.
 
-          Both halves are imagined. In real life, help was given, and the project was done.
+          Both halves are imagined. The speaker is thanking a helper, so in real life help was given and the project was done.
       - type: example
         title: A worked example
         setup: "Build an answer for: law sa'altani (if you had asked me) ... I answered you."
         moves:
           - { label: Keep the past form, text: "The verb of the answer is past: ajabtuka, I answered you." }
           - { label: Add the marker, text: "Put *la-* on its front: {w:u3-ask}" }
-          - { label: Check the meaning, text: "You did not ask, so I did not answer." }
+          - { label: Check the meaning, text: "You did not ask, and I am saying that I did not answer." }
       - type: text
         text: |
           One rule of this course matters most: *la-* never goes before *lam*. If an answer begins with *lam*, leave *la-* off.
@@ -71,7 +71,7 @@ steps:
         text: |
           Why check the first word of the answer? Because the choice of marker hangs on it. A past verb that says something positive often gets *la-*. A negative verb with *ma* does not need it here. A verb that starts with *lam* never gets it.
 
-          This lesson keeps to those shapes. Books of grammar discuss more, and you do not need them for this course.
+          For the exercises here, make a negative answer with *ma* and a past verb. Other shapes occur, such as *lam* with a jussive; this course does not practise them.
       - type: more
         title: Where this comes from
         text: "The course checked the answer of *law* in an old Arabic grammar. No Arabic teacher has checked these lessons."
@@ -130,7 +130,7 @@ steps:
           - { id: forgot, text: "They did not forget the chair, because they checked.", feedback: "That treats the line as a report. After *law* the list was not checked, and the chair was forgotten." }
           - { id: will, text: "They will not forget the chair next time.", feedback: "This would be a promise about the future. The line looks back at a day that has passed." }
         unsure: "Read it as two imagined halves, then ask what the real day was."
-        hint: "Turn each half round, and remember what *ma* does."
+        hint: "Remember that the team is looking back after its event, and what *ma* does."
         retry:
           prompt: "Another one. Which shows a correct answer for 'if you had read the notice, you would have known the time'?"
           options:

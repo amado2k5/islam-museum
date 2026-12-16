@@ -12,7 +12,7 @@ lessons:
 likely_error: Mixing up the verb form and the meaning, for example reading every past form as past.
 repair: Mark the opening word first, then the verb form. The opening word tells you how to take the time and the meaning of the verbs.
 summary_points:
-- in lam keeps a "not" condition open; law lam imagines the opposite of what happened.
+- in lam keeps a "not" condition open; law lam imagines that what did happen had not.
 - man means "whoever" and picks people; mahma means "whatever" or "however" and covers every case.
 - A command followed by a jussive verb can carry a condition and its result.
 - An answer that is a command, a nominal sentence, or begins with sa-, qad or lan takes fa.
@@ -79,7 +79,7 @@ investigation:
         feedback: Yes. The leader may still come, and lam says "not".
       - id: law
         text: law lam
-        feedback: law lam imagines the opposite of what happened. The meeting is ahead.
+        feedback: law lam imagines that what did happen had not. The meeting is ahead.
       - id: man
         text: man
         feedback: man is for whoever. This sentence is about one event that may not happen.
@@ -101,8 +101,8 @@ investigation:
         text: 'Let them enter quietly: a command, so fa comes first.'
     - type: teachback
       id: card
-      prompt: Write your five rules in English. Beside each, name the opener, the condition, the answer and whether the answer takes fa.
-      model: Whoever is late, let them enter quietly (man; command, fa). Whatever book you bring, you are welcome (mahma; nominal sentence, fa). If the leader does not come, we will not start (in lam; answer with lan, fa). Ask questions and you will learn (command with result, no fa).
+      prompt: Write your five rules in English. Beside each, name the opener, the condition, the answer and whether the answer takes fa. Then write one rule in Arabic script, copying a sentence shape from this unit.
+      model: 'Whoever is late, let them enter quietly (man; command, fa). Whatever book you bring, you are welcome (mahma; nominal sentence, fa). If the leader does not come, we will not start (in lam; answer with lan, fa). Ask questions and you will learn (command with result, no fa). If you bring a book, write your name in it (in; command, fa). In Arabic, for example: {w:u5-man-cmd}'
       criteria:
       - Each rule names its opener.
       - Condition and answer are marked for each.
@@ -131,7 +131,7 @@ checks:
         feedback: Yes. in keeps it possible; lam negates.
       - id: b
         text: law lam
-        feedback: law lam imagines the opposite of what did happen.
+        feedback: law lam imagines that what did happen had not.
       - id: c
         text: lan alone
         feedback: lan says "will not"; it does not open a condition.
@@ -200,7 +200,7 @@ checks:
       kind: apply
       rationale: 'Transfer: reading the opener and form together, not the form alone.'
       type: choice
-      prompt: In "{w:u5-man-visit}", both verbs are past forms. What does the sentence most likely mean?
+      prompt: A poster put up before an exhibition opens says "{w:u5-man-visit}" Both verbs are past forms. What does the sentence most likely mean?
       options:
       - id: a
         text: Anyone who visits the exhibition loves it, now or later.

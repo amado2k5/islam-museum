@@ -106,8 +106,8 @@ investigation:
         text: The day and the need are identical.
     - type: teachback
       id: two
-      prompt: Write the two openings in English and name the Arabic pieces you would use. Then give one sentence saying why each layer fits.
-      model: 'Adults: honoured audience, I am pleased to speak to you about our museum corner; we need helpers on Saturday. Classmates: my classmates, I will talk to you about our museum corner; we need helpers on Saturday. The adults are guests; the classmates are familiar.'
+      prompt: Write the two openings in English and name the Arabic pieces you would use. Then give one sentence saying why each layer fits. Then write both openings in Arabic script.
+      model: 'Adults: honoured audience, I am pleased to speak to you about our museum corner; we need helpers on Saturday. Classmates: my classmates, I will talk to you about our museum corner; we need helpers on Saturday. The adults are guests; the classmates are familiar. In Arabic: {w:ayyuha}, {w:u6-open-formal} {w:zumala}, {w:u6-open-plain}'
       criteria:
       - The facts are the same in both.
       - Each opening names the listeners and the topic.
@@ -187,18 +187,18 @@ checks:
       kind: apply
       rationale: Closing consistently, lesson 24.
       type: choice
-      prompt: For a formal meeting a pupil wants a consistent ending. Which pair belongs together?
+      prompt: For a formal meeting a pupil wants an ending from the course's formal set. Which pair is it?
       options:
       - id: a
-        text: '{w:khitam} with {w:thumma}'
+        text: '{w:khitam} with {w:thamma}'
         correct: true
         feedback: Yes. Both are formal.
       - id: b
-        text: '{w:akhiran} with {w:thumma}'
-        feedback: This mixes a plainer signal with a formal "so".
+        text: '{w:akhiran} with {w:thamma}'
+        feedback: In the course's sorting this mixes a plainer signal with a formal "so".
       - id: c
         text: '{w:khitam} with {w:lidhalika}'
-        feedback: This mixes a formal signal with a plainer "so".
+        feedback: In the course's sorting this mixes a formal signal with a plainer "so".
       unsure: Do both pieces belong to the same layer?
       hint: Sort each piece into a layer first.
     - id: ar-g11.u6.ca.5

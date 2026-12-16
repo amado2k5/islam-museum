@@ -66,14 +66,14 @@ steps:
     - ayyuha
     - yasurruni
     - ilawa
-    - thumma
+    - thamma
     - khitam
   - type: example
     title: The formal version
     setup: The library claim, spoken to adults.
     moves:
     - label: Greeting
-      text: '{w:ayyuha}, {w:yasurruni}.'
+      text: '{w:ayyuha}, {w:u6-open-formal}'
     - label: Claim
       text: '{w:s5}'
     - label: Link and reason
@@ -121,7 +121,7 @@ steps:
       category: link
       feedback: It adds another idea.
     - id: i4
-      text: '{w:thumma}'
+      text: '{w:thamma}'
       category: link
       feedback: It links a result.
     - id: i5

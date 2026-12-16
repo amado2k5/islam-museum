@@ -73,7 +73,7 @@ steps:
     setup: A speaker answers two worries.
     moves:
     - label: Noise
-      text: '{w:u7-worry} The answer is a nominal sentence, so it starts with fa.'
+      text: '{w:u7-worry} The answer is a nominal sentence, so it starts with fa. Here the place, in the library, comes before the noun.'
     - label: A classmate asks
       text: '{w:s4} The answer is a command, so it starts with fa.'
   - type: text

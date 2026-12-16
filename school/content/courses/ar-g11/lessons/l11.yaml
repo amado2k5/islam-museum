@@ -12,8 +12,8 @@ band: "9-12"
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: lawla, term: lawla, plain: "'were it not for', followed by a noun" }
-  - { id: lawanna, term: law anna, plain: "'if' followed by a whole clause that begins with a noun" }
+  - { id: lawla, term: lawla, plain: "'were it not for', followed by a noun or an attached pronoun" }
+  - { id: lawanna, term: law anna, plain: "'if' followed by a whole clause: anna, its subject (a noun or attached pronoun), then what is said about it" }
 sources: ["w:wright-grammar-v2"]
 
 steps:
@@ -49,14 +49,14 @@ steps:
         text: |
           Each pattern imagines a world that is not ours. *Lawla* plus a noun means "were it not for". The answer usually begins with *la-*.
 
-          *Law anna* puts a whole idea after *law*. It begins with a noun and then says something about it.
+          *Law anna* puts a whole idea after *law*. It names a subject, as a noun or as a pronoun joined to *anna* (*law annaka*, if you), and then says something about it. *Lawla* can also take a pronoun (*lawlaka*, were it not for you); this lesson practises it with a noun.
       - type: words
         entries: [s15]
       - type: text
         text: |
           In each pattern, look for two things. First, what is named after the opening words. Second, what the answer says would have happened.
 
-          With *lawla*, the named thing really was there. Without it, the answer would have come true. With *law anna*, the idea after it did not happen: the town did not plant more trees, so its summer is not milder.
+          With *lawla*, the named thing really was there. Without it, the answer would have come true. With *law anna*, the idea after it did not happen: the town did not plant more trees. The speaker is saying that its summer is therefore not milder.
 
           You met *la-* as the usual opener of the answer. It does the same work here.
       - type: example
@@ -89,7 +89,7 @@ steps:
           - { id: p1, text: "Were it not for the map, we would be lost.", category: noun, feedback: "One thing, the map, is named straight after." }
           - { id: p2, text: "If the team had practised more, it would have won.", category: clause, feedback: "A whole idea about the team, with what it did, follows." }
           - { id: p3, text: "Were it not for your help, the stall would have closed.", category: noun, feedback: "Your help is a single noun idea." }
-          - { id: p4, text: "If the hall had been bigger, more could have come.", category: clause, feedback: "It says something about the hall, as a clause beginning with a noun." }
+          - { id: p4, text: "If the hall had been bigger, more could have come.", category: clause, feedback: "It says something about the hall, with the hall as the subject of the clause." }
         hint: "Ask: is one thing named, or is something said about a thing?"
 
   - id: repair
@@ -98,7 +98,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The two look alike in Latin letters. *Lawla* is followed by a noun alone. *Law anna* needs a noun and then something about it. Also check the meaning: *lawla* says the thing was there and saved the day.
+          The two look alike in Latin letters. In this lesson *lawla* is followed by a noun alone. *Law anna* needs a subject and then something about it. Also check the meaning: *lawla* says the thing was there and saved the day.
 
   - id: transfer
     title: Somewhere new
@@ -127,8 +127,8 @@ steps:
             - { id: lack, text: "Were it not for practice, the team would have won.", feedback: "That says the opposite. Here more practice is the missing thing." }
 
 recall:
-  - { id: ar-g11.u3.l11.r1, q: "What follows lawla?", a: "A noun. Lawla means 'were it not for'." }
-  - { id: ar-g11.u3.l11.r2, q: "What follows law anna?", a: "A clause that begins with a noun and says something about it." }
+  - { id: ar-g11.u3.l11.r1, q: "What follows lawla?", a: "A noun or a pronoun; this lesson practises the noun. Lawla means 'were it not for'." }
+  - { id: ar-g11.u3.l11.r2, q: "What follows law anna?", a: "A subject (a noun or an attached pronoun) and then something said about it." }
 
 paper:
   title: Without a screen

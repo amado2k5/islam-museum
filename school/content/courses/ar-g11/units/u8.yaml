@@ -98,9 +98,9 @@ investigation:
     - type: teachback
       id: t
       prompt: 'Write or say two short versions of the shed argument: one for the committee and one for young volunteers.
-        Arabic greetings and connectors from the unit may be mixed with English sentences.'
+        Write greetings, connectors and closes in Arabic script, adapting the unit lines; the shed sentences may stay in English.'
       model: 'Committee: {w:ayyuha}, the garden needs a tool shed. {w:ilawa}, tools left outside rust. {w:khitam},
-        thank you. Volunteers: {w:zumala}, the garden needs a tool shed. {w:aydan}, tools left outside rust. {w:akhiran},
+        thank you. Volunteers: {w:asdiqa}, the garden needs a tool shed. {w:aydan}, tools left outside rust. {w:akhiran},
         thanks.'
       criteria:
       - Both versions give the same claim and the same reason.

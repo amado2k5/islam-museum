@@ -132,8 +132,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'Here is a short model. For adults: {w:ayyuha}, {w:s5} {w:ilawa}, {w:u7-reason} For classmates: {w:zumala},
-      {w:s5} {w:aydan}, {w:u7-reason}'
+    text: 'Here is a short model. For adults: {w:ayyuha}, {w:u6-open-formal} {w:s5} {w:ilawa}, {w:u7-reason} {w:khitam}, {w:u8-ask} For classmates: {w:zumala}, {w:u6-open-plain} {w:s5} {w:aydan}, {w:u7-reason} {w:akhiran}, {w:u8-ask}'
   - type: text
     text: When your version differs from the model, ask why. A good difference suits your listeners; a mistake changes
       the meaning or loses the reason.

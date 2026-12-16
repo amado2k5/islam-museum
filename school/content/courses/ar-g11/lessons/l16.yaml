@@ -85,8 +85,8 @@ steps:
           - { id: d1, text: "in wajadta khata'an akhbirni (tell me)", category: miss, feedback: "A command answer needs *fa-*." }
           - { id: d2, text: "in sabarta najahta (you will succeed)", category: ok, feedback: "A plain past verb answer stands without it." }
           - { id: d3, text: "in ghibta l-yawma la taqlaq (do not worry)", category: miss, feedback: "A prohibition needs *fa-*." }
-          - { id: d4, text: "in zurta l-mathafa fa-d-dukhulu majjaniyyun (entry is free)", category: ok, feedback: "A nominal answer already has *fa-*." }
-        hint: "Name the kind of answer first: command, noun-first, or a plain verb?"
+          - { id: d4, text: "in zurta l-mathafa fa-d-dukhulu majjaniyyun (entry is free)", category: ok, feedback: "The nominal answer already has its *fa-*." }
+        hint: "Name the kind of answer first: command, nominal sentence, or a plain verb?"
 
   - id: repair
     title: Repair a common mistake
@@ -106,11 +106,11 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "Which correction is right?"
+        prompt: "Which correction keeps the explicit future prefix sa- and puts the line right?"
         options:
           - { id: add, text: "Write fa- before sa-, because the answer begins with sa-.", correct: true, feedback: "Yes. *Sa-* is on the list." }
           - { id: law, text: "Change in to law, so no prefix is needed.", feedback: "That changes the meaning to something that did not happen." }
-          - { id: drop, text: "Remove sa-, so that nothing is missing.", feedback: "The meaning 'will' is wanted. Keep the word and add what it needs." }
+          - { id: drop, text: "Remove sa-, so that nothing is missing.", feedback: "The question asks you to keep sa-. Keep it and add what it needs." }
         unsure: "Which word opens the answer, and is it on the list?"
         hint: "Name the first word of the answer."
         retry:

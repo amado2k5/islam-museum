@@ -7,11 +7,11 @@ intro: |
   Some sentences look back at a choice that was not made. In this unit you read them with law, learn what their answers look like, meet lawla and law anna, and read one verse that uses law.
 lessons: [ar-g11.u3.l9, ar-g11.u3.l10, ar-g11.u3.l11, ar-g11.u3.l12]
 likely_error: "Using la- before lam, or reading the past verbs after law as things that happened."
-repair: "La- never goes before lam. After law, ask what really happened: the imagined case did not."
+repair: "La- never goes before lam. After law, ask what really happened: the imagined condition did not, and the context shows whether the result did."
 summary_points:
   - "Law marks what did not happen or is unlikely. After law, both verbs are usually past."
-  - "The answer of law often takes la-. A negative answer can begin with ma. La- never goes before lam."
-  - "Lawla is followed by a noun. Law anna is followed by a clause that begins with a noun."
+  - "The answer of law often takes la-. In this unit a negative answer begins with ma, though other shapes exist. La- never goes before lam."
+  - "This unit practises lawla with a noun. Law anna is followed by its subject (noun or pronoun) and what is said about it."
   - "Qur'an 67:10 has law for its condition and ma for its negative answer."
 key_visual: ar-g11-u3-two-worlds
 handout:
@@ -75,12 +75,12 @@ investigation:
             - { label: Check, text: "Law, then a past verb, then la- with a past verb." }
         - type: teachback
           id: rewrite
-          prompt: "On paper, rewrite the chair note and the file note in the same way, in English and in Latin letters. Then add one sentence with lawla about something that helped the library."
+          prompt: "On paper, rewrite the chair note and the file note in the same way, in English and in Latin letters. Then add one sentence with lawla about something that helped the library. Last, in Arabic script: if you had asked me, I would have answered you."
           model: |
-            Law raja'na l-qa'imata ma nasina l-kursiyya (if we had checked the list, we would not have forgotten the chair). Law hafizta l-milaffa ma da'a (if you had saved the file, it would not have been lost). Lawla l-kharitatu la-ta'akhkharna (were it not for the map, we would have been late).
+            Law raja'na l-qa'imata ma nasina l-kursiyya (if we had checked the list, we would not have forgotten the chair). Law hafizta l-milaffa ma da'a (if you had saved the file, it would not have been lost). Lawla l-kharitatu la-ta'akhkharna (were it not for the map, we would have been late). In Arabic: {w:u3-ask}
           criteria:
             - "Each sentence has a condition with law and a clear answer."
-            - "Negative answers use ma, and la- never stands before lam."
+            - "For this exercise, negative answers use ma with a past verb."
             - "The lawla sentence names one thing that helped."
         - type: choice
           id: check
@@ -128,7 +128,7 @@ checks:
         type: choice
         prompt: "Read {w:u3-call} What does it say about the past?"
         options:
-          - { id: not, text: "Nobody called, and nothing was told.", correct: true, feedback: "Yes. *Law* shows that neither part happened." }
+          - { id: not, text: "Nobody called, and nothing was told.", correct: true, feedback: "Yes. The speaker means that nobody called, so nothing was told." }
           - { id: did, text: "Someone called, and the speakers told them.", feedback: "After *law* the past verbs describe a case that did not happen." }
           - { id: may, text: "Someone may call soon, and the speakers will tell them.", feedback: "A possible future would use a different opener." }
         unsure: "What does law say about whether the event happened?"
@@ -228,9 +228,9 @@ checks:
         kind: apply
         rationale: "Transfer task on the likely error of reading past verbs as events."
         type: choice
-        prompt: "A fictional museum sign reads, in English: 'If the lights had stayed on, the hall would have been open.' What was real?"
+        prompt: "A fictional museum sign explains why visitors were turned away: 'If the lights had stayed on, the hall would have been open.' What was real?"
         options:
-          - { id: off, text: "The lights went off, and the hall was not open.", correct: true, feedback: "Yes. A law sentence imagines the opposite of what happened." }
+          - { id: off, text: "The lights went off, and the hall was not open.", correct: true, feedback: "Yes. The lights went off, and the sign explains the closed hall." }
           - { id: on, text: "The lights stayed on, and the hall was open.", feedback: "That reads an imagined past as a report." }
           - { id: future, text: "The lights may go off, so the hall may close.", feedback: "The sign looks back at a day that has passed." }
         unsure: "Turn both halves round."

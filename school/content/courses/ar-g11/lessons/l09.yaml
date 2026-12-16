@@ -56,14 +56,14 @@ steps:
         text: |
           A conditional sentence has two halves. The first half, the condition, says "if". The second, the answer, says what follows. In a *law* sentence both halves stay in the imagination.
 
-          So when you meet *law*, do not ask "what did they do?" Ask "what is being imagined, and what was real?" The real side is usually the opposite of what the sentence pictures.
+          So when you meet *law*, do not ask "what did they do?" Ask "what is being imagined, and what was real?" The condition did not happen. Here the speaker means that the result did not happen either; the grammar alone does not always prove that, since a result can come about another way.
       - type: example
         title: A worked example
         setup: "Read {w:s11} in three steps."
         moves:
           - { label: Find the opener, text: "The line begins with *law*, so think of something that did not happen." }
           - { label: Split the two parts, text: "First the condition: leaving early. Then the answer: catching the train." }
-          - { label: Say what was real, text: "They did not leave early. So they did not catch the train." }
+          - { label: Say what was real, text: "They did not leave early. Hana is saying that they missed the train." }
       - type: text
         text: |
           English often marks this with "had" and "would have": "if we had left early, we would have caught the train". Those forms also point to what did not happen, so they are a handy check when you translate. Some *law* sentences are about something unlikely now, such as "if I were head of the club".
@@ -86,7 +86,7 @@ steps:
         items:
           - { id: i1, text: "{w:s2}", category: possible, feedback: "It opens with *in*. The past verbs after *in* can point forward: you may still study the map." }
           - { id: i2, text: "{w:u3-notice}", category: unreal, feedback: "It opens with *law*. The person did not read the notice in time." }
-          - { id: i3, text: "{w:u3-ask}", category: unreal, feedback: "*Law* again. The speaker was not asked, so no answer was given." }
+          - { id: i3, text: "{w:u3-ask}", category: unreal, feedback: "*Law* again. The speaker was not asked, so the speaker means that no answer was given." }
           - { id: i4, text: "{w:s1}", category: possible, feedback: "*In* opens a condition that may well come true." }
         after: "The past form alone did not decide this. The first word did."
         hint: "Ignore the verbs for a moment and ask what each first word is for."
@@ -97,7 +97,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A common mistake is to read every past verb as news: "they left early". In a *law* sentence, turn the verbs round in your head. Ask what really happened. The sentence itself often tells you only that the wished or imagined thing did not happen.
+          A common mistake is to read every past verb as news: "they left early". In a *law* sentence, turn the verbs round in your head. Ask what really happened. The condition tells you what did not happen; for the result, use what the speaker or the story tells you.
 
   - id: transfer
     title: Somewhere new
@@ -105,7 +105,7 @@ steps:
     blocks:
       - type: story
         text: |
-          At a fictional community garden, a volunteer reads out a new sentence about yesterday's games:
+          At a fictional community garden, a volunteer, explaining why yesterday's games were not played in the yard, reads out a sentence:
       - type: words
         entries: [u3-rain]
       - type: choice
@@ -116,20 +116,20 @@ steps:
           - { id: rain, text: "Rain fell, and they did not play in the yard.", correct: true, feedback: "Yes. *Law lam* turns the negative round: the imagined day has no rain, so the real day had rain." }
           - { id: dry, text: "No rain fell, and they played in the yard.", feedback: "That reads the sentence as a report. After *law* it imagines the opposite of what happened." }
           - { id: maybe, text: "It may rain tomorrow, so they may not play.", feedback: "The opener is *law*, which looks at what did not happen. It does not plan for tomorrow." }
-        unsure: "Imagine the opposite of each half. What was the real day like?"
+        unsure: "Start with the condition, then recall why the volunteer is speaking."
         hint: "Ask what the opening word does to each half, including the word that means 'not'."
         retry:
           prompt: "Another one. Read {w:u3-ask} What is true about the past?"
           options:
-            - { id: no, text: "The speaker was not asked, and did not answer.", correct: true, feedback: "Yes. Neither part happened." }
+            - { id: no, text: "The speaker was not asked, and did not answer.", correct: true, feedback: "Yes. The speaker means that neither happened." }
             - { id: yes, text: "The speaker was asked and answered at once.", feedback: "*Law* says this did not happen. It imagines it." }
             - { id: later, text: "The speaker will answer when somebody asks.", feedback: "That would fit a possible or expected condition. *Law* looks back at one that did not come true." }
 
 recall:
   - { id: ar-g11.u3.l9.r1, q: "Which of in, idha and law marks what did not happen?", a: "Law. In marks what is possible and idha what is expected." }
-  - { id: ar-g11.u3.l9.r2, q: "What do the past verbs after law usually tell you?", a: "Not that something happened. They describe an imagined case that did not happen, or is unlikely." }
+  - { id: ar-g11.u3.l9.r2, q: "What do the past verbs after law usually tell you?", a: "Not that something happened. The condition is an imagined case that did not happen, or is unlikely; the context usually shows whether the result happened." }
 
 paper:
   title: Without a screen
   text: |
-    Draw two columns: "what the sentence imagines" and "what was real". Fill them in for this line: "If we had saved the file, it would not have been lost." Then do the same for one sentence of your own about a fictional school event. Check: the two columns should be opposites.
+    Draw two columns: "what the sentence imagines" and "what was real". Fill them in for this line: "If we had saved the file, it would not have been lost." Then do the same for one sentence of your own about a fictional school event. Check: here the two columns should be opposites, because the file was not saved and was lost.

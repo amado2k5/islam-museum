@@ -62,10 +62,10 @@ steps:
   - type: words
     title: Words for "so"
     entries:
-    - thumma
+    - thamma
     - lidhalika
   - type: text
-    text: '{w:khitam} and {w:thumma} belong to the formal layer. {w:akhiran} and {w:lidhalika} belong to the plainer layer. Which word is formal and which plainer is this course''s guidance, not a rule of grammar, and no Arabic teacher has checked it.'
+    text: '{w:khitam} and {w:thamma} belong to the formal layer. {w:akhiran} and {w:lidhalika} belong to the plainer layer. All four are sound Standard Arabic, and several suit either setting. Sorting them is this course''s guidance for its sample speeches, not a rule of grammar, and no Arabic teacher has checked it.'
   - type: example
     title: A worked example
     setup: Yusra's two closes.
@@ -110,7 +110,7 @@ steps:
       category: plain
       feedback: It is the plainer "so".
     - id: x3
-      text: '"{w:thumma}"'
+      text: '"{w:thamma}"'
       category: formal
       feedback: It is the formal "and therefore".
     - id: x4
@@ -158,7 +158,7 @@ steps:
       feedback: Yes. All three belong to the formal layer and the result follows her reasons.
     - id: mixed
       text: '{w:khitam}, then the plainer "so", then the plainer thanks.'
-      feedback: This starts formal and drops into the plainer layer.
+      feedback: Not wrong Arabic, but it leaves the course's formal set after the first word.
     - id: plain
       text: '{w:akhiran}, then {w:lidhalika}, then the plainer thanks.'
       feedback: It is consistent, but for adults at a meeting the formal layer fits.
@@ -185,15 +185,15 @@ steps:
         correct: true
         feedback: Yes.
       - id: formal
-        text: '{w:khitam}, then {w:thumma}, then the formal thanks.'
+        text: '{w:khitam}, then {w:thamma}, then the formal thanks.'
         feedback: That is the formal layer; her classmates call for the plainer one.
       - id: mix
-        text: '{w:akhiran}, then {w:thumma}, then the formal thanks.'
+        text: '{w:akhiran}, then {w:thamma}, then the formal thanks.'
         feedback: The layers are mixed.
 recall:
 - id: ar-g11.u6.l24.r1
   q: Which pair closes formally, and which plainly?
-  a: 'Formal: khitam with thumma. Plainer: akhiran with lidhalika.'
+  a: 'Formal: wa-khitaman with wa-min thamma. Plainer: wa-akhiran with li-dhalika.'
 - id: ar-g11.u6.l24.r2
   q: What must come before a "therefore"?
   a: A reason that leads to it.

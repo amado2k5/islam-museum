@@ -7,11 +7,11 @@ intro: |
   A sentence with "if" has two parts that belong together. In this unit you name the parts, meet the Arabic word in, learn why a past-looking verb can speak of later, and find conditions in two verses of the Qur'an. No Arabic teacher has checked the language.
 lessons: [ar-g11.u1.l1, ar-g11.u1.l2, ar-g11.u1.l3, ar-g11.u1.l4]
 likely_error: "Reading every past form as past."
-repair: "Check which word opens the sentence before you read the verb. After in, a past form can speak of now or later, while kana keeps a past meaning."
+repair: "Check which word opens the sentence before you read the verb. After in, a past form can speak of now or later, while kana with qad and a past form looks back."
 summary_points:
   - "A conditional sentence has a condition (shart) and an answer (jawab)."
   - "In introduces a condition that the speaker treats as possible."
-  - "After in, a past-form verb can have present or future sense; kana keeps a past meaning."
+  - "After in, a past-form verb can have present or future sense; kana with qad and a past form can put the condition in the past."
   - "In 2:280 and 31:15 the words wa-in open a condition, and the answer in each begins with fa-."
 key_visual: ar-g11-u1-two-parts
 handout:
@@ -92,8 +92,8 @@ investigation:
             - { label: Time, text: "Now or later, because in opens the sentence." }
         - type: teachback
           id: explain
-          prompt: "Explain note C in three short sentences: its condition, its answer, and what time it speaks of."
-          model: "The condition is in tas'al (if you ask). The answer is tata'allam (you learn). It speaks of now or later, because in leaves the case open."
+          prompt: "Explain note C in three short sentences: its condition, its answer, and what time it speaks of. Then, in Arabic script, turn the report {w:u1-c6} into a condition with in and give it an answer."
+          model: "The condition is in tas'al (if you ask). The answer is tata'allam (you learn). It speaks of now or later, because in leaves the case open. In Arabic: {w:u1-c1}"
           criteria:
             - "It names the condition and the answer."
             - "It says what time the sentence speaks of."
@@ -234,7 +234,7 @@ checks:
         type: choice
         prompt: "A note says: {w:u1-c5} It means: if the museum has closed, let us come back tomorrow. What does the condition look at?"
         options:
-          - { id: back, text: "Something that may already have happened.", correct: true, feedback: "Yes. Kana keeps a past meaning." }
+          - { id: back, text: "Something that may already have happened.", correct: true, feedback: "Yes. Kana with qad and a past form looks back." }
           - { id: later, text: "Something that will happen next week.", feedback: "Kana here keeps the meaning in the past." }
           - { id: none, text: "No time at all.", feedback: "The question is whether the museum has closed, which has a time." }
         unsure: "Look for kana in the sentence."

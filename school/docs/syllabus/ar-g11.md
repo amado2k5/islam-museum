@@ -18,14 +18,19 @@ labelled). No recording exists. No Arabic teacher has checked the language.
 
 **Rules of Arabic the course teaches** (checked in `w:wright-grammar-v2` and `w:harder-thatcher-grammar`; say
 nothing beyond these):
-- *in* marks what is possible, *idha* what is expected, *law* what did not or is unlikely to happen.
+- *in* marks what is possible, *idha* what is expected (also used of past occasions), *law* what did not or is unlikely to happen. The
+  in/idha choice is a preference shaped by context. A *law* sentence does not by grammar alone prove that its
+  result did not happen.
 - After *in* and words like *man*, *mahma*, a past-form verb has present or future sense. Clause pairs may be
-  perfect/perfect, jussive/jussive, jussive/perfect or perfect/jussive. *kana* keeps a past meaning.
+  perfect/perfect, jussive/jussive, jussive/perfect or perfect/jussive (the course's four; others exist, such as an
+  imperfect indicative answer). *kana* with *qad* and a perfect can put the condition in the past; *kana* with an
+  imperfect can speak of now.
 - After *idha* the past form is usual. After *law* the past form is usual in both clauses; its answer often takes
   *la-* (never before *lam*).
-- The answer takes *fa-* when it is a nominal sentence, a command, prohibition or wish, begins with *sa-*, *sawfa*,
-  *qad*, *ma*, *lan* or *laysa*, or has a frozen verb such as *laysa*. With *la* or *lam* it is optional.
-- "If not": *in lam* with the jussive, *law lam*, *lawla* + noun, *law anna* before a noun clause.
+- The answer takes *fa-* when it could not stand in a jussive's place; common cases: it is a nominal sentence
+  (predicate may come first), a command, prohibition or wish, begins with *sa-*, *sawfa*,
+  *qad*, *ma*, *lan* or *laysa*, or has a frozen verb such as *laysa* (which still changes for person, number and gender). With *la* or *lam* it is optional.
+- "If not": *in lam* with the jussive, *law lam*, *lawla* + noun (or pronoun), *law anna* + subject (noun or attached pronoun) and predicate.
 - An imperative may be followed by a jussive result.
 - Register: formal and plainer Modern Standard Arabic differ in address forms and connectors; the labels are the
   course's guidance, not a rule of grammar.
@@ -33,7 +38,7 @@ nothing beyond these):
 **Vocabulary:** `content/courses/ar-g11/vocabulary.yaml` (entry ids: example sentences `s1`, `s2`, `s3`, `s4`, `s5`,
 `s7` to `s20`; particles `in`, `idha`, `law`, `fa`, `lam`, `lan`, `qad`, `sawfa`, `lawla`, `man`, `mahma`, `shart`,
 `jawab`; register phrases `ayyuha`, `sayyidat`, `zumala`, `yasurruni`, `sauhaddith`, `ilawa`, `aydan`, `bayda`,
-`lakinna`, `thumma`, `lidhalika`, `khitam`, `akhiran`; Qur'an words `q-in-280` (2:280), `q-idha-458` (4:58),
+`lakinna`, `thamma`, `lidhalika`, `khitam`, `akhiran`; Qur'an words `q-in-280` (2:280), `q-idha-458` (4:58),
 `q-in-3115` and `q-fala-3115` (31:15), `q-law-6710` (67:10)). Cite entries as `{w:id}`.
 
 ## Unit 1. What a condition is
@@ -60,7 +65,7 @@ which word opens the sentence.
 | 8 | Which would you choose: *in* or *idha*? | Choose by likelihood | s4, s9 |
 
 **Investigation:** a class-guide leaflet. **Likely error:** using idha for a remote chance. **Repair:** ask how
-likely it is.
+likely it is. It is a preference, not a ban.
 
 ## Unit 3. Unreal: law
 **Unit question:** How do you say what did not happen?
@@ -108,7 +113,7 @@ opening word and the verb form.
 | 21 | What is register? | Compare formal and plainer address | ayyuha, zumala |
 | 22 | How do openings differ? | Choose openings | yasurruni, sauhaddith |
 | 23 | Which connectors sound formal? | Match connectors | ilawa, aydan, bayda, lakinna |
-| 24 | How do you close? | Close for two audiences | khitam, akhiran, thumma, lidhalika |
+| 24 | How do you close? | Close for two audiences | khitam, akhiran, thamma, lidhalika |
 
 **Investigation:** two openings for one message. **Likely error:** thinking formal is always better. **Repair:** match
 the listener.

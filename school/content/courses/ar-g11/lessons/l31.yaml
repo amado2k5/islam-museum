@@ -146,7 +146,7 @@ steps:
   - type: choice
     id: keep
     evidence: guided
-    prompt: Which classmate line keeps the reason?
+    prompt: Which line both keeps the reason and uses the plainer greeting taught for classmates?
     options:
     - id: reason
       text: '{w:zumala}, {w:u7-reason}'

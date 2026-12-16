@@ -91,7 +91,7 @@ steps:
       text: A command, so fa comes before it.
   - type: more
     title: The two patterns
-    text: man can have a jussive in both parts, or a past form in both parts, or one of each. When the answer is a command, a wish, a nominal sentence, or starts with sa-, sawfa, qad, ma, lan or laysa, it takes fa.
+    text: This course practises man with a jussive in both parts, a past form in both parts, or one of each. Other patterns exist. When the answer is a command, a wish, a nominal sentence, or starts with sa-, sawfa, qad, ma, lan or laysa, it takes fa.
     source: w:wright-grammar-v2
   - type: text
     text: Look for two parts after {w:man}. The first says what a person does or wants. The second says what then applies to that person. In {w:s16} the person practises regularly, and the result is that they gain confidence.
@@ -131,13 +131,13 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: A past form after {w:man} can mislead you into reading "whoever wanted". In the notice, the registering is today, so the wanting is now. Check which word opens the sentence before you fix the time.
+    text: 'A past form after {w:man} can mislead you into reading "whoever wanted". The context decides: in a story about last week the same shape could tell of the past. In the notice, the registering is today, so the wanting is now. Check which word opens the sentence before you fix the time.'
   - type: text
     text: Another check is to add the words "any person who" in English. If the sentence still makes sense as a general statement, you have read {w:man} well. "Any person who comes early finds a place" is general. "One person came early yesterday" is a report, and it needs different words.
   - type: choice
     id: repair-past
     evidence: guided
-    prompt: What does "{w:u5-man-past}" mean?
+    prompt: 'A notice for next week''s show says "{w:u5-man-past}" What does it mean?'
     options:
     - id: general
       text: Whoever comes early finds a place.

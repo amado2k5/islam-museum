@@ -93,7 +93,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The past verbs do not say that they listened. After *law* they do the opposite. "Wont to" means "used to", an old English phrase.
+          The past verbs do not say that they listened. After *law* they speak of what did not happen, and here the answer shows where that left the speakers. "Wont to" means "used to", an old English phrase.
 
   - id: transfer
     title: Somewhere new
@@ -109,7 +109,7 @@ steps:
         evidence: independent
         prompt: "This line has the same two shapes as the verse: law, then an answer with ma. What does it say?"
         options:
-          - { id: lost, text: "The file was not saved, and it was lost.", correct: true, feedback: "Yes. Both halves are turned round, just as in the verse." }
+          - { id: lost, text: "The file was not saved, and it was lost.", correct: true, feedback: "Yes. The line is a regret, like the verse: it was not saved, and it was lost." }
           - { id: kept, text: "The file was saved, and it was not lost.", feedback: "That takes the line as a report. *Law* says the imagined case did not happen." }
           - { id: will, text: "Save the file, or it will be lost.", feedback: "That is advice about the future. The line looks back." }
         unsure: "Turn each half round, then check the meaning of ma."

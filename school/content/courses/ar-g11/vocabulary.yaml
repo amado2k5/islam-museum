@@ -96,7 +96,7 @@ entries:
     ar: "إِنْ كَانَ الْمَطَرُ قَدْ تَوَقَّفَ فَلْنَخْرُجْ إِلَى الْحَدِيقَةِ."
     translit: "in kana l-mataru qad tawaqqafa fa-l-nakhruj ila l-hadiqati"
     meaning: "If the rain has stopped, let us go out to the garden."
-    verified: "Written for this course by an AI and checked against w. wright, arabic grammar, 3rd ed., vol. 2: kana keeps a past meaning after in, p. 15. No Arabic teacher has checked it."
+    verified: "Written for this course by an AI and checked against w. wright, arabic grammar, 3rd ed., vol. 2: kana with qad and a past form keeping the condition in the past after in, p. 16. No Arabic teacher has checked it."
   - id: in
     ar: "إِنْ"
     translit: "in"
@@ -130,7 +130,8 @@ entries:
   - id: qad
     ar: "قَدْ"
     translit: "qad"
-    meaning: "already, indeed"
+    meaning: "with a past verb: already, indeed; with a present verb: may, might"
+    note: "As in fa-qad tansahu, you may forget it."
     verified: "Checked against W. Wright, Arabic Grammar, 3rd ed., vol. 2: pp. 345-347. No Arabic teacher has checked it."
   - id: sawfa
     ar: "سَوْفَ"
@@ -175,7 +176,7 @@ entries:
   - id: zumala
     ar: "زُمَلَائِي وَزَمِيلَاتِي"
     translit: "zumala'i wa-zamilati"
-    meaning: "my classmates (plainer)"
+    meaning: "my colleagues, men and women; used here for classmates (plainer)"
     verified: "A set phrase of Modern Standard Arabic; the formal or plainer label is the course guidance, written by an AI. No Arabic teacher has checked it."
   - id: yasurruni
     ar: "يَسُرُّنِي أَنْ أَتَحَدَّثَ إِلَيْكُمْ"
@@ -200,14 +201,15 @@ entries:
   - id: bayda
     ar: "بَيْدَ أَنَّ"
     translit: "bayda anna"
-    meaning: "however (formal)"
+    meaning: "however (formal); followed by a noun in the accusative or a joined pronoun, then what is said about it"
     verified: "A set phrase of Modern Standard Arabic; the formal or plainer label is the course guidance, written by an AI. No Arabic teacher has checked it."
   - id: lakinna
     ar: "لٰكِنَّ"
     translit: "lakinna"
-    meaning: "but"
+    meaning: "but; followed by a noun in the accusative or a joined pronoun, then what is said about it"
+
     verified: "A set phrase of Modern Standard Arabic; the formal or plainer label is the course guidance, written by an AI. No Arabic teacher has checked it."
-  - id: thumma
+  - id: thamma
     ar: "وَمِنْ ثَمَّ"
     translit: "wa-min thamma"
     meaning: "and therefore (formal)"
@@ -301,7 +303,7 @@ entries:
     ar: "إِنْ كَانَ الدَّرْسُ قَدِ انْتَهَى فَلْنَرْجِعْ."
     translit: "in kana d-darsu qadi ntaha fa-l-narji'"
     meaning: "If the lesson has ended, let us go back."
-    verified: "Written for this course by an AI and checked against the syllabus rules for kana keeping a past meaning after in, and fa before a command (W. Wright, Arabic Grammar, 3rd ed., vol. 2). No Arabic teacher has checked it."
+    verified: "Written for this course by an AI and checked against the syllabus rules for kana with qad putting the condition in the past after in, and fa before a command (W. Wright, Arabic Grammar, 3rd ed., vol. 2). No Arabic teacher has checked it."
   - id: u1-c1
     ar: "إِنْ رَتَّبْتَ مَكْتَبَكَ وَجَدْتَ أَوْرَاقَكَ."
     translit: "in rattabta maktabaka wajadta awraqaka"
@@ -326,7 +328,7 @@ entries:
     ar: "إِنْ كَانَ الْمَتْحَفُ قَدْ أُغْلِقَ فَلْنَعُدْ غَدًا."
     translit: "in kana l-mathafu qad ughliqa fa-l-na'ud ghadan"
     meaning: "If the museum has closed, let us come back tomorrow."
-    verified: "Written for this course by an AI and checked against the syllabus rules for kana keeping a past meaning after in, and fa before a command (W. Wright, Arabic Grammar, 3rd ed., vol. 2). No Arabic teacher has checked it."
+    verified: "Written for this course by an AI and checked against the syllabus rules for kana with qad putting the condition in the past after in, and fa before a command (W. Wright, Arabic Grammar, 3rd ed., vol. 2). No Arabic teacher has checked it."
   - id: u1-c6
     ar: "رَتَّبْتَ مَكْتَبَكَ."
     translit: "rattabta maktabaka"
@@ -548,10 +550,10 @@ entries:
     meaning: "Thank you."
     verified: "Written for this course by an AI; the plainer label is course guidance. No Arabic teacher has checked it."
   - id: u7-reason
-    ar: "الْمَكْتَبَةُ مَفْتُوحَةٌ لِجَمِيعِ الطُّلَّابِ فِي الِاسْتِرَاحَةِ."
-    translit: "al-maktabatu maftuhatun li-jami'i t-tullabi fi l-istirahati"
-    meaning: "The library is open to all students at break."
-    verified: "Written for this course by an AI as a plain nominal sentence. No Arabic teacher has checked it."
+    ar: "الْمَكْتَبَةُ مَفْتُوحَةٌ لِجَمِيعِ الطُّلَّابِ فِي الِاسْتِرَاحَةِ، أَمَّا الْمَلْعَبُ فَلِفَرِيقَيْنِ فَقَطْ."
+    translit: "al-maktabatu maftuhatun li-jami'i t-tullabi fi l-istirahati, amma l-mal'abu fa-li-fariqayni faqat"
+    meaning: "The library is open to all students at break, but the pitch is only for two teams."
+    verified: "Written for this course by an AI as two nominal clauses joined by amma ... fa-, giving a reason that compares the two. No Arabic teacher has checked it."
   - id: u7-worry
     ar: "إِنْ قَلِقْتُمْ مِنَ الضَّجِيجِ فَفِي الْمَكْتَبَةِ رُكْنٌ هَادِئٌ."
     translit: "in qaliqtum mina d-dajiji fa-fi l-maktabati ruknun hadi'un"
@@ -572,3 +574,33 @@ entries:
     translit: "narju an tu'ayyidu l-maktabata"
     meaning: "We hope you will support the library."
     verified: "Written for this course by an AI as a set closing request. No Arabic teacher has checked it."
+  - id: asdiqa
+    ar: "أَيُّهَا الْأَصْدِقَاءُ"
+    translit: "ayyuha l-asdiqa'u"
+    meaning: "friends (a plainer greeting for a group who are not classmates)"
+    verified: "Written for this course by an AI as a plain form of address. No Arabic teacher has checked it."
+  - id: u8-law
+    ar: "لَوْ لَمْ تَكُنْ لَنَا مَكْتَبَةٌ لَقَلَّتْ قِرَاءَتُنَا."
+    translit: "law lam takun lana maktabatun la-qallat qira'atuna"
+    meaning: "If we did not have a library, we would read less."
+    verified: "Written for this course by an AI: law lam with the jussive and la- in the answer. No Arabic teacher has checked it."
+  - id: u8-but-formal
+    ar: "بَيْدَ أَنَّنَا لَا نَعْرِفُ التَّكْلِفَةَ بَعْدُ."
+    translit: "bayda annana la na'rifu t-taklifata ba'du"
+    meaning: "However, we do not know the cost yet."
+    verified: "Written for this course by an AI: bayda anna with a joined pronoun. No Arabic teacher has checked it."
+  - id: u8-but-plain
+    ar: "لٰكِنَّنَا لَا نَعْرِفُ التَّكْلِفَةَ بَعْدُ."
+    translit: "lakinnana la na'rifu t-taklifata ba'du"
+    meaning: "But we do not know the cost yet."
+    verified: "Written for this course by an AI: lakinna with a joined pronoun. No Arabic teacher has checked it."
+  - id: u6-lakinna-ex
+    ar: "لٰكِنَّ الْوَقْتَ قَصِيرٌ."
+    translit: "lakinna l-waqta qasirun"
+    meaning: "But the time is short."
+    verified: "Written for this course by an AI: lakinna with its noun in the accusative and its predicate. No Arabic teacher has checked it."
+  - id: u6-bayda-ex
+    ar: "بَيْدَ أَنَّ الْوَقْتَ قَصِيرٌ."
+    translit: "bayda anna l-waqta qasirun"
+    meaning: "However, the time is short."
+    verified: "Written for this course by an AI: bayda anna with its noun in the accusative and its predicate. No Arabic teacher has checked it."

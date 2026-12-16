@@ -96,8 +96,8 @@ investigation:
     - type: teachback
       id: t
       prompt: 'Write or say six sentences for a fictional project: greeting, point, reason, worry, reply, close.
-        Use Arabic lines from this unit where they fit, or write in English first.'
-      model: '{w:sayyidat}. I ask you to support the fictional reading club. {w:u7-reason} You may worry that pupils
+        Draft in English first if it helps, then write the greeting, one condition and the close in Arabic script.'
+      model: '{w:sayyidat}. I ask you to support the fictional reading club. Reading together gives us practice. You may worry that pupils
         will not come. If only a few come, we will still read together. {w:khitam}, we thank you.'
       criteria:
       - There are six sentences with a clear point and a reason.

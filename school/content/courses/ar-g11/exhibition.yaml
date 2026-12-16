@@ -11,9 +11,9 @@ steps:
   - title: Build two conditional sentences.
     text: "Choose two examples from the cards and adapt their pattern: one with in or idha, and one with law. About 10 minutes."
   - title: Write the formal version.
-    text: "Add a formal address, a connector and a close. About 10 minutes."
+    text: "Write it in Arabic, adapting the lines you have learned: a formal address, a connector and a close. About 10 minutes."
   - title: Write the plainer version.
-    text: "Keep the claim and reason. Change the address, connector and close. About 10 minutes."
+    text: "Keep the claim and reason, again in Arabic. Change the address, connector and close. About 10 minutes."
   - title: Check and revise.
     text: "Read the two models and the checklist, fix one thing and keep your page somewhere private. About 10 minutes."
 cards:
@@ -39,11 +39,11 @@ example:
   link: The claim and reason stay the same while the address and connectors change.
 models:
   - level: clear
-    label: "Formal: {w:ayyuha}. {w:s1} Plainer: {w:zumala}. {w:s1}"
-    comment: "Clear: the sentence is correct and the address changes."
+    label: "Formal: {w:ayyuha}, {w:u6-open-formal} {w:s5} {w:u7-reason} Plainer: {w:zumala}, {w:u6-open-plain} {w:s5} {w:u7-reason}"
+    comment: "Clear. Formal: I am pleased to speak about our library. If you want my view, it helps us more than the new pitch. It is open to all at break; the pitch takes only two teams. Plainer: the same, opening with I will talk to you about our library."
   - level: strong
-    label: "Formal: {w:sayyidat}. {w:s5} {w:s15} {w:khitam} ... Plainer: {w:zumala}. {w:s5} {w:s15} {w:akhiran} ..."
-    comment: "Strong: the claim and two conditionals stay; address, connector and close change."
+    label: "Formal: {w:sayyidat}, {w:u6-open-formal} {w:s5} {w:u7-reason} {w:ilawa}, {w:u8-law} {w:u8-but-formal} {w:khitam}, {w:u8-ask} Plainer: {w:zumala}, {w:u6-open-plain} {w:s5} {w:u7-reason} {w:aydan}, {w:u8-law} {w:u8-but-plain} {w:akhiran}, {w:u8-ask}"
+    comment: "Made-up school, with a library. Both: it helps more than the new pitch; open to all at break, the pitch only two teams; without it we would read less; we do not know the cost yet; please support it. Greeting, opening, links and close change."
 rubric:
   - { criterion: Claim, look: Is it the same in both?, clear: "Same idea.", strong: "Same claim and reason." }
   - { criterion: Conditionals, look: Are they formed well?, clear: "One works.", strong: "Both work and fit their meaning." }
