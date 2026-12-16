@@ -1,0 +1,226 @@
+id: hd-g08.u8
+number: 8
+slug: unit-8
+title: Explain a difference without grading
+question: How do you explain two wordings fairly?
+intro: |
+  Two reports can speak about the same good thing in different words. In this unit you read two reports narrated by Aishah, find what they share and what each says on its own, keep a story with the telling that reports it, and explain a difference without picking a winner.
+lessons: [hd-g08.u8.l29, hd-g08.u8.l30, hd-g08.u8.l31, hd-g08.u8.l32]
+likely_error: "Calling one wording better than another."
+repair: "Describe each report with its reference. Say what is shared, what each has of its own, and what you do not know."
+summary_points:
+  - "Sahih Muslim 2593 says that Allah is gentle, loves gentleness and gives for it what He does not give for harshness or anything else."
+  - "Sahih Muslim 2594 says that gentleness beautifies what it is in, and that a thing it is taken from is spoiled."
+  - "A further telling of 2594 adds that Aishah was turning a difficult camel back and forth and was told to be gentle. The story stays with that telling."
+  - "A fair explanation names the references, what is shared, what is each one's own and what is not known. It ranks neither."
+key_visual: hd-g08-u8-compare-card
+handout:
+  title: A comparison card
+  task: |
+    Fold a sheet into four parts. Label them References, Shared, Each one's own, Not known. Fill them for Sahih Muslim 2593 and 2594, both narrated by Aishah, in your own words. Underline nothing as best. Check each line against its report and cross out anything you cannot point to.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g08.u8.inv
+  title: The display card
+  minutes: 20
+  brief: "A display needs one card about two reports on gentleness. Read both, sort what you can say, and write a card that names its references and ranks neither."
+  steps:
+    - id: reports
+      title: Read the two reports
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "h:muslim-2593"
+          teach: |
+            A report in Sahih Muslim (number 2593), narrated by Aishah, says that Allah is gentle and loves gentleness, and gives for gentleness what He does not give for harshness or for anything else.
+        - type: source
+          ref: "h:muslim-2594"
+          teach: |
+            A report in Sahih Muslim (number 2594), narrated by Aishah, says that gentleness beautifies whatever it is in, and that a thing it is taken from is spoiled.
+        - type: inspect
+          id: draft
+          prompt: A first draft of the card has three lines. Open each one and test it.
+          clues:
+            - { id: one, label: "Line 1", reveal: "\"Both reports were narrated by Aishah.\" Both references name her. You can keep this." }
+            - { id: two, label: "Line 2", reveal: "\"Allah loves gentleness because it makes things beautiful.\" Each half has a source, but neither report gives that reason." }
+            - { id: three, label: "Line 3", reveal: "\"The second is the finer saying.\" This ranks. No report says so." }
+    - id: sort
+      title: What may go on the card?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: may
+          evidence: guided
+          prompt: Which lines may go on the card?
+          categories:
+            - { id: yes, label: A report shows it }
+            - { id: no, label: Leave it off }
+          items:
+            - { id: s1, text: "2593 speaks about what Allah gives.", category: yes, feedback: "Report 2593 says this." }
+            - { id: s2, text: "2594 speaks about what gentleness does to a thing.", category: yes, feedback: "Report 2594 says this." }
+            - { id: s3, text: "Both speak of gentleness as good.", category: yes, feedback: "You can point to this in each." }
+            - { id: s4, text: "The two were said on the same day.", category: no, feedback: "Neither report says when the other was said." }
+            - { id: s5, text: "2594 is the more important one.", category: no, feedback: "This ranks, and no report says it." }
+          hint: "Ask of each line: can I point to it? Does it pick a winner?"
+    - id: write
+      title: Write the card
+      minutes: 6
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Write the card in your own words: the references, what is shared, each report's own point, and one thing not known."
+          model: |
+            Sahih Muslim 2593 and 2594, both narrated by Aishah, speak of gentleness as good. 2593 says Allah loves it and gives for it what He does not give for harshness. 2594 says it beautifies what it is in. From these two we do not know whether they were said at the same time.
+          criteria:
+            - "It gives both numbers and the narrator."
+            - "It keeps each report's own point with its number."
+            - "It names something not known and ranks neither."
+        - type: choice
+          id: title
+          evidence: independent
+          prompt: Which heading is fair for the card?
+          options:
+            - { id: fair, text: "Gentleness: two reports", correct: true, feedback: "Yes. It names the topic and the number of reports, and judges nothing." }
+            - { id: best, text: "Gentleness: the best report and another", feedback: "This ranks the two before the reader has read them." }
+            - { id: one, text: "Gentleness: one saying, told in full", feedback: "They are two reports with their own numbers. This merges them." }
+          unsure: "Does the heading decide something that the reports do not?"
+          hint: "Count the reports, then look for a judging word."
+  product: "A card naming both reports, what they share, what each says and what is not known."
+  self_check:
+    - "Each point on my card sits beside the number that reports it."
+    - "No word on my card picks a winner."
+    - "My card says one thing that is not known."
+  paper: "Write the four headings References, Shared, Each one's own, Not known on paper, copy the two reports' points from the lesson in your own words, and cross out any line you cannot point to."
+checks:
+  a:
+    id: hd-g08.u8.ca
+    title: Check A
+    items:
+      - id: hd-g08.u8.ca.1
+        goal: hd-g08.u8.o1
+        kind: recall
+        rationale: "Recall of what each report says (lesson 29)."
+        type: choice
+        prompt: Which report says that gentleness makes a thing beautiful?
+        options:
+          - { id: b, text: "Sahih Muslim 2594", correct: true, feedback: "Yes. Report 2594 speaks of what gentleness does to a thing." }
+          - { id: a, text: "Sahih Muslim 2593", feedback: "Report 2593 speaks about Allah loving gentleness and what He gives." }
+          - { id: both, text: "Both 2593 and 2594", feedback: "Both praise gentleness, but only one speaks of beauty." }
+        unsure: "One report is about Allah and what He gives. What is the other about?"
+        hint: "Recall what each report is mainly about."
+      - id: hd-g08.u8.ca.2
+        goal: hd-g08.u8.o2
+        kind: meaning
+        rationale: "Meaning of a shared idea (lesson 30)."
+        type: choice
+        prompt: "What does it mean that two reports share an idea?"
+        options:
+          - { id: both, text: "You can find the idea in each of them.", correct: true, feedback: "Yes. It must be in both, even if the words differ." }
+          - { id: words, text: "Each uses the very same sentence for it.", feedback: "An idea can be shared in different words." }
+          - { id: one, text: "One of them says it and the other allows it.", feedback: "Not contradicting is not the same as saying it." }
+        unsure: "Think of the two reports on gentleness. What is in both?"
+        hint: "Test against each report separately."
+      - id: hd-g08.u8.ca.3
+        goal: hd-g08.u8.o3
+        kind: source
+        show: "h:muslim-2594"
+        rationale: "Reading a further telling without stretching it (lesson 31)."
+        type: choice
+        prompt: "Which statement can you take from the story of the camel?"
+        options:
+          - { id: told, text: "Aishah was told to be gentle while on a difficult camel.", correct: true, feedback: "Yes. The further telling reports this, and that she was turning the camel back and forth." }
+          - { id: only, text: "The saying about gentleness applies only to riding.", feedback: "The saying speaks of anything. One setting does not limit it." }
+          - { id: first, text: "The camel was why the saying was first spoken.", feedback: "No telling says it was the first time or gives that as the cause." }
+        unsure: "Which statement is in the words, without adding a limit or a first time?"
+        hint: "Look for words that claim more than the story tells."
+      - id: hd-g08.u8.ca.4
+        goal: hd-g08.u8.o4
+        kind: apply
+        rationale: "Explaining without ranking (lesson 32)."
+        type: choice
+        prompt: "A classmate asks why 2593 and 2594 are worded differently. What can you honestly say?"
+        options:
+          - { id: unknown, text: "These two do not tell us why.", correct: true, feedback: "Yes. You can still describe how they differ." }
+          - { id: occasion, text: "They were said to two different people.", feedback: "2593 addresses Aishah, but 2594's first telling names no listener." }
+          - { id: fuller, text: "One narrator remembered more than the other.", feedback: "Both are narrated by Aishah, and neither report says anything about memory." }
+        unsure: "Look for a reason stated in either report. Is there one?"
+        hint: "A difference you can see is not a reason you have been told."
+      - id: hd-g08.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: comparing two messages without calling one better."
+        type: choice
+        prompt: "Message A: Bring a hat. Message B: Bring a hat; it will be sunny. Which explanation is fair?"
+        options:
+          - { id: fair, text: "Both ask for a hat. Only B mentions sun.", correct: true, feedback: "Yes. Shared and own points, with no winner." }
+          - { id: better, text: "Both ask for a hat. B is the better one.", feedback: "Giving a reason is extra detail, not a win." }
+          - { id: guess, text: "Both ask for a hat. A forgot the sun.", feedback: "A says nothing about why it leaves the sun out." }
+        unsure: "Which option adds no judgement and no guess?"
+        hint: "Check the second sentence of each option."
+  b:
+    id: hd-g08.u8.cb
+    title: Check B
+    items:
+      - id: hd-g08.u8.cb.1
+        goal: hd-g08.u8.o1
+        kind: recall
+        rationale: "Recall of report 2593 (lesson 29)."
+        type: choice
+        prompt: "What does Sahih Muslim 2593 say Allah gives for gentleness?"
+        options:
+          - { id: more, text: "What He does not give for harshness or anything else", correct: true, feedback: "Yes. The report says this." }
+          - { id: same, text: "The same as what He gives for harshness", feedback: "The report sets gentleness apart from harshness." }
+          - { id: ease, text: "A life without any difficulty at all", feedback: "The report does not promise an easy life." }
+        unsure: "Recall how report 2593 compares gentleness with harshness."
+        hint: "The report compares gentleness with something else."
+      - id: hd-g08.u8.cb.2
+        goal: hd-g08.u8.o2
+        kind: meaning
+        rationale: "Meaning of an own point (lesson 30)."
+        type: choice
+        prompt: Which is an own point of report 2594?
+        options:
+          - { id: spoil, text: "A thing gentleness is taken from is spoiled.", correct: true, feedback: "Yes. Only 2594 says this of the two." }
+          - { id: good, text: "Gentleness is spoken of as something good.", feedback: "Both reports do this, so it is shared." }
+          - { id: love, text: "Allah loves gentleness.", feedback: "That is an own point of 2593." }
+        unsure: "An own point is in one report and not the other. Test each."
+        hint: "Rule out whatever is in both, then check which report has the rest."
+      - id: hd-g08.u8.cb.3
+        goal: hd-g08.u8.o3
+        kind: source
+        show: "h:muslim-2593"
+        rationale: "Keeping the camel story with its own telling (lesson 31)."
+        type: choice
+        prompt: "A friend says report 2593, shown here, tells of Aishah on a camel. What do you say?"
+        options:
+          - { id: other, text: "The camel is in a further telling of 2594, not here.", correct: true, feedback: "Yes. Keep each story with the telling that reports it." }
+          - { id: same, text: "It does, since both reports are about gentleness.", feedback: "A shared topic does not move a story between reports." }
+          - { id: none, text: "There is no camel in any report about gentleness.", feedback: "A further telling of 2594 does have a camel." }
+        unsure: "Read the report shown. Is there a camel in it?"
+        hint: "Check the report on screen, then think where else you have read of a camel."
+      - id: hd-g08.u8.cb.4
+        goal: hd-g08.u8.o4
+        kind: apply
+        rationale: "Choosing a fair explanation (lesson 32)."
+        type: choice
+        prompt: Which sentence ranks the reports instead of describing them?
+        options:
+          - { id: rank, text: "2593 is the more valuable of the two.", correct: true, feedback: "Yes. This places one above the other." }
+          - { id: allah, text: "2593 speaks about what Allah gives.", feedback: "This describes the report." }
+          - { id: narr, text: "Both are narrated by Aishah.", feedback: "This states a fact you can point to." }
+        unsure: "Which sentence says one is above the other?"
+        hint: "Look for a word that compares worth."
+      - id: hd-g08.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: keeping a detail with the message that has it."
+        type: choice
+        prompt: "Note 1: The hall is closed. Note 2: The hall is closed for painting. A pupil says both say it is being painted. What is fair?"
+        options:
+          - { id: two, text: "Only Note 2 mentions painting.", correct: true, feedback: "Yes. Note 1 gives no reason." }
+          - { id: one, text: "Note 1 means painting too, since it is the same hall.", feedback: "That moves a detail from one note to the other." }
+          - { id: not, text: "Note 1 shows the hall is not being painted.", feedback: "Saying nothing is not saying no." }
+        unsure: "What does Note 1 say on its own?"
+        hint: "Read Note 1 by itself before reading Note 2."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

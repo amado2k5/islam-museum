@@ -1,0 +1,262 @@
+id: hd-g08.u5
+number: 5
+slug: unit-5
+title: One message, two settings
+question: What does a setting tell you, and what not?
+intro: |
+  Two reports, one from Anas ibn Malik and one from Abu Musa, speak of ease and good news. One of them also tells when the words were said. You restate them, keep what is reported apart from what you infer, notice a changed order, and try the words in a new case that you mark as your own.
+lessons: [hd-g08.u5.l17, hd-g08.u5.l18, hd-g08.u5.l19, hd-g08.u5.l20]
+likely_error: "Taking \"make things easy\" to mean \"I may do whatever I like\"."
+repair: "Read both halves and the setting. Nothing in these reports gives permission to drop a duty; they also remove no allowance the religion gives and are not only about manners. Mark any new use as your own step, and ask a teacher about your duties."
+summary_points:
+  - "Bukhari 69 (Anas) speaks of ease before good news; Muslim 1732 (Abu Musa) speaks of good news before ease. Neither says why the order differs."
+  - "Muslim 1732 gives a setting: the words Prophet Muhammad would say when sending a Companion on a task."
+  - "A setting tells what it states. Which task, place or year is not given, and an inference should be marked as yours."
+  - "Applying the words to a new case is your own step, and it does not turn ease into permission to drop a duty."
+  - "In the course's reading, the reports remove no allowance the religion gives and are not only about manners. Ask a teacher about your own duties."
+key_visual: hd-g08-u5-two-orders
+handout:
+  title: The newcomer card
+  task: |
+    Make a card for a member who welcomes newcomers to a made-up club. Write the two references, Sahih al-Bukhari 69 and Sahih Muslim 1732, with their narrators. Restate each in your own words, in its own order, without quotation marks. Add the setting that Muslim 1732 gives. Last, under "My own steps", write three ways of helping a newcomer that keep the club's duties.
+  needs: Paper or card and a pen.
+investigation:
+  id: hd-g08.u5.inv
+  title: Directions for a new member
+  minutes: 20
+  brief: "A made-up cooking club asks you to write directions for its member who welcomes newcomers. Base them on two reports, keep the club's duties, and show which words are yours."
+  steps:
+    - id: evidence
+      title: Read the two cards
+      minutes: 5
+      blocks:
+        - type: inspect
+          id: cards
+          prompt: Open each card and read it slowly.
+          clues:
+            - { id: anas, label: "Card A · Sahih al-Bukhari 69", reveal: "Narrated by Anas ibn Malik: make things easy and do not make them hard, give good news and do not drive people away." }
+            - { id: musa, label: "Card B · Sahih Muslim 1732", reveal: "Narrated by Abu Musa: when Prophet Muhammad sent one of his Companions on a task, he would say to give good news and not drive people away, make things easy and not make them hard." }
+            - { id: club, label: "Card C · the made-up club's duties", reveal: "Everyone washes their hands before cooking. Everyone helps to clear up. This card is not a report." }
+        - type: sort
+          id: whose
+          evidence: guided
+          prompt: Which card shows each sentence, if any?
+          categories:
+            - { id: a, label: "Only Card A" }
+            - { id: b, label: "Only Card B" }
+            - { id: both, label: "Both A and B" }
+            - { id: neither, label: "Neither A nor B" }
+          items:
+            - { id: s1, text: "The words were said when a Companion was sent on a task.", category: b, feedback: "Only Card B gives this setting." }
+            - { id: s2, text: "Ease and hardship come before good news.", category: a, feedback: "Card A has this order. Card B has the other." }
+            - { id: s3, text: "People are not to be driven away.", category: both, feedback: "Both cards include it." }
+            - { id: s4, text: "Newcomers need not clear up.", category: neither, feedback: "Neither report says this, and Card C asks everyone to clear up." }
+            - { id: s5, text: "The narrator is Abu Musa.", category: b, feedback: "Card A is narrated by Anas ibn Malik." }
+          hint: "Put your finger on the words in a card before you choose."
+    - id: draft
+      title: Test a line
+      minutes: 5
+      blocks:
+        - type: choice
+          id: line
+          evidence: guided
+          prompt: Which line for the directions is fair to the reports and to the club?
+          options:
+            - id: help
+              text: "My step: clear up beside a newcomer and show where things go."
+              correct: true
+              feedback: "Yes. It is marked as your own, helps the newcomer and keeps the duty."
+            - id: excuse
+              text: "Report: newcomers may leave clearing up, so that it is easy."
+              feedback: "No card says this. It adds a permission and drops a duty."
+            - id: merge
+              text: "Report: sent on a task, make things easy, then good news (Muslim 1732)."
+              feedback: "Muslim 1732 puts good news first. The line mixes the order of one card with the setting of the other."
+          unsure: "Check each line against the cards: who says it, and in what order?"
+          hint: "A line starting \"Report\" must be found on a card."
+    - id: write
+      title: Write the directions
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "For a made-up art club, one pupil wrote these lines."
+          moves:
+            - { label: Report, text: "Sahih Muslim 1732 (Abu Musa): give good news, do not drive people away, make it easy, not hard." }
+            - { label: Setting, text: "Said when Prophet Muhammad sent a Companion on a task." }
+            - { label: My step, text: "Greet the newcomer and show one brush to wash first." }
+        - type: teachback
+          id: directions
+          prompt: "Write or say directions for the cooking club in four sentences: the report, its reference, the setting if that report gives one, and your own step."
+          model: |
+            Sahih Muslim 1732, narrated by Abu Musa, says to give good news and not drive people away, and to make things easy and not hard. Prophet Muhammad would say this when sending a Companion on a task. My own step is to show a newcomer where to wash their hands and to clear up with them. The club's duties stay as they are.
+          criteria:
+            - "It gives a reference and a narrator, and restates without quotation marks."
+            - "Any setting it gives belongs to the report it names."
+            - "It marks its own step and drops no duty."
+        - type: choice
+          id: late
+          evidence: independent
+          prompt: "A member asks you to add: \"The report was said to welcome new cooks.\" What do you do?"
+          options:
+            - id: no
+              text: Leave it out; no card says the words were about new cooks.
+              correct: true
+              feedback: "Right. Card B gives a sending on a task, not a welcome for cooks. Your welcome is your own step."
+            - id: yes
+              text: Add it, as it helps members to see why the words matter here.
+              feedback: "It may feel helpful, but it invents a setting."
+            - id: soft
+              text: "Add \"probably\" and keep it under the name of the report."
+              feedback: "\"Probably\" does not make it part of the report, and no card gives a reason to think it."
+          unsure: "What setting does a card actually give?"
+          hint: "Compare the requested sentence with the setting on the cards."
+          retry:
+            prompt: "Another one. A member says, \"Anas told us he said it when sending someone out.\" Is that right?"
+            options:
+              - { id: wrong, text: "No. On these cards the sending is in Abu Musa's report.", correct: true, feedback: "Yes. Card A, from Anas, gives no setting. Keep each setting with its own report." }
+              - { id: right, text: "Yes. The words match, so the setting must be shared.", feedback: "Matching words do not move a setting from one report to another." }
+              - { id: never, text: "No. There was never any sending in either report.", feedback: "Card B does give one. Read it again." }
+  product: "Four sentences of directions with a reference, a setting kept with its report, and one marked step of your own."
+  self_check:
+    - "I named a collection, a number and a narrator."
+    - "I kept the setting with the report that gives it."
+    - "I marked my own step."
+    - "My directions keep the club's duties."
+  paper: "Copy the three cards onto slips. Sort the five sentences in the investigation under A, B, both or neither, then write your four sentences of directions underneath."
+checks:
+  a:
+    id: hd-g08.u5.ca
+    title: Check A
+    items:
+      - id: hd-g08.u5.ca.1
+        goal: hd-g08.u5.o1
+        kind: recall
+        rationale: "Recall of both halves of Bukhari 69, taught in lesson 17."
+        type: choice
+        prompt: Which restatement of the report of Anas has all of it and nothing extra?
+        options:
+          - { id: all, text: "Ease, not hardship; good news, not driving people away.", correct: true, feedback: "Yes. All four parts are there." }
+          - { id: part, text: "Ease for people, and good news to them, at every meeting.", feedback: "Both \"do not\" sides are missing and \"at every meeting\" is added." }
+          - { id: extra, text: "Ease, not hardship; good news, and never any warnings at all.", feedback: "The report says not to drive people away. It does not say that there are never to be warnings." }
+        unsure: "Think of the two pairs: what to do and what not to do in each."
+        hint: "Count the parts, then look for words that are new."
+      - id: hd-g08.u5.ca.2
+        goal: hd-g08.u5.o4
+        kind: meaning
+        rationale: "Meaning of applying a report as one's own step, lesson 20."
+        type: choice
+        prompt: What does it mean to mark your own step when you use a report?
+        options:
+          - { id: mark, text: "To show which part is your reasoning and not the report.", correct: true, feedback: "Yes. Then a listener can check the report and question your plan." }
+          - { id: quote, text: "To put quotation marks around your plan so it looks firm.", feedback: "Quotation marks would suggest the plan is someone else's exact words." }
+          - { id: skip, text: "To leave out the report and give only what you would do.", feedback: "Then nobody can see which teaching you were using." }
+        unsure: "Think of the three things you say when applying a report."
+        hint: "Ask what a listener needs in order to tell two kinds of sentence apart."
+      - id: hd-g08.u5.ca.3
+        goal: hd-g08.u5.o2
+        kind: source
+        show: "h:muslim-1732"
+        rationale: "Reading the setting from the report shown, lesson 18."
+        type: choice
+        prompt: According to the report shown, when would Prophet Muhammad say these words?
+        options:
+          - { id: send, text: "When he sent one of his Companions on a task.", correct: true, feedback: "Yes. That is the setting the report gives." }
+          - { id: arrive, text: "When a newcomer first arrived to ask him a question.", feedback: "No newcomer or question appears in this report." }
+          - { id: quarrel, text: "When two of his Companions were having a disagreement.", feedback: "No disagreement is mentioned." }
+        unsure: "Find the part of the report before the words themselves."
+        hint: "Look for the word \"when\" in the account of the report."
+      - id: hd-g08.u5.ca.4
+        goal: hd-g08.u5.o3
+        kind: apply
+        rationale: "Applying lesson 19 to a mislabelled slide."
+        type: choice
+        prompt: "A pupil writes \"Sahih al-Bukhari 69: good news first, then ease\" and says Anas had a reason for that order. In Bukhari 69 ease comes first. What is the fair repair?"
+        options:
+          - { id: fix, text: "Put ease first and drop the claim about a reason.", correct: true, feedback: "Yes. The order now matches the reference, and no reason is invented." }
+          - { id: keep, text: "Keep the order and explain the reason more clearly.", feedback: "The order does not match Bukhari 69, and it gives no reason to explain." }
+          - { id: half, text: "Put ease first and keep the claim about a reason.", feedback: "The order is repaired, but the report still gives no reason." }
+        unsure: "There are two problems in the pupil's claim. Look at the order, then the reason."
+        hint: "Check each part of the claim separately against the report."
+      - id: hd-g08.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: ease used as permission to do as one likes."
+        type: choice
+        prompt: "A team member says, \"Make things easy, so I will not return the kit I borrowed.\" What is the fair answer?"
+        options:
+          - { id: no, text: "The report gives no permission for that. Let us find an easier way to return it.", correct: true, feedback: "Yes. It corrects the claim and helps, without judging the person." }
+          - { id: yes, text: "That is fair, because returning it would be harder for you than keeping it.", feedback: "This turns ease into doing as one likes, and others lose the kit." }
+          - { id: harsh, text: "You never cared about the team, or you would not try to twist those words.", feedback: "This judges the person's heart and may drive them away." }
+        unsure: "Who carries the cost if the kit stays away? Does the report say they should?"
+        hint: "Ask whose ease is meant in the claim, and who is left with the trouble."
+  b:
+    id: hd-g08.u5.cb
+    title: Check B
+    items:
+      - id: hd-g08.u5.cb.1
+        goal: hd-g08.u5.o2
+        kind: recall
+        rationale: "Recall of which report gives a setting, lesson 18."
+        type: choice
+        prompt: Of the two reports in this unit, which tells us when the words were said?
+        options:
+          - { id: musa, text: "The report of Abu Musa in Sahih Muslim 1732.", correct: true, feedback: "Yes. It places the words at the sending of a Companion on a task." }
+          - { id: anas, text: "The report of Anas in Sahih al-Bukhari 69.", feedback: "Bukhari 69, as read in this unit, gives the words without an occasion." }
+          - { id: both, text: "Both reports, since they speak of the same things.", feedback: "Shared words do not give both reports a setting." }
+        unsure: "Which narrator's report begins with an occasion?"
+        hint: "Recall how each report starts."
+      - id: hd-g08.u5.cb.2
+        goal: hd-g08.u5.o3
+        kind: meaning
+        rationale: "Meaning of observation as against a reason that is guessed, lesson 19."
+        type: choice
+        prompt: Which sentence about the two reports is an observation?
+        options:
+          - { id: obs, text: "The two reports give the halves in a different order.", correct: true, feedback: "Yes. Anyone can check this by reading both." }
+          - { id: why, text: "The order differs because the listeners were different.", feedback: "Neither report gives that reason." }
+          - { id: rank, text: "The first half in each report is the one that matters more.", feedback: "Neither report ranks its halves." }
+        unsure: "Which sentence can you check by reading, with no guessing?"
+        hint: "Watch for a reason or a judgement slipped into a sentence."
+      - id: hd-g08.u5.cb.3
+        goal: hd-g08.u5.o1
+        kind: source
+        show: "h:bukhari-69"
+        rationale: "Restating the report shown, lesson 17."
+        type: choice
+        prompt: "A pupil restates the report shown as: \"Make things easy and give good news to people.\" What is missing?"
+        options:
+          - { id: nots, text: "Not making things hard, and not driving people away.", correct: true, feedback: "Yes. Both \"do not\" sides are gone." }
+          - { id: task, text: "The task on which one of the Companions was being sent.", feedback: "That setting is in another report, not the one shown." }
+          - { id: reason, text: "The reason why ease is mentioned before the good news.", feedback: "The report shown gives no reason." }
+        unsure: "Compare the pupil's sentence with each part of the report."
+        hint: "Tick off each part of the report that the pupil has included."
+      - id: hd-g08.u5.cb.4
+        goal: hd-g08.u5.o4
+        kind: apply
+        rationale: "Applying the words to a new case with the own step marked, lesson 20."
+        type: choice
+        prompt: "A new pupil finds the library's borrowing steps confusing. Which answer applies the report fairly?"
+        options:
+          - { id: own, text: "My step, after the report's words on ease: show the steps one at a time.", correct: true, feedback: "Yes. It marks the step as your own and keeps the library's rules." }
+          - { id: skip, text: "My step, after the report's words on ease: let them take books without recording.", feedback: "It marks the step, but it drops a rule that others rely on." }
+          - { id: claim, text: "The report says that borrowing steps should be shown one at a time.", feedback: "The report mentions no library. That is your plan, not its words." }
+        unsure: "Which answer keeps the rule, helps the pupil and says whose idea it is?"
+        hint: "Test each answer twice: what happens to the rule, and whose words are they?"
+      - id: hd-g08.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a different duty."
+        type: sort
+        prompt: "A pupil has promised to help set out chairs and finds it dull. Which plans make the job easier and which drop it?"
+        categories:
+          - { id: easier, label: "Makes it easier and keeps the promise" }
+          - { id: drop, label: "Drops the job or passes it on unasked" }
+        items:
+          - { id: p1, text: "Ask a friend whether they would like to do it together.", category: easier, feedback: "The job is still done, with company, and the friend is free to say no." }
+          - { id: p2, text: "Stay away and say that things should be easy.", category: drop, feedback: "The chairs are left to others, who were not asked." }
+          - { id: p3, text: "Carry a few chairs at a time, at a comfortable pace.", category: easier, feedback: "The promise is kept in a manageable way." }
+          - { id: p4, text: "Slip out early and leave the rest to whoever is there.", category: drop, feedback: "The work passes to someone without their agreement." }
+        hint: "Ask of each plan: will the chairs still be set out by someone who agreed to do it?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

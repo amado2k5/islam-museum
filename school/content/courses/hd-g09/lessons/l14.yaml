@@ -1,0 +1,207 @@
+id: hd-g09.u4.l14
+unit: hd-g09.u4
+number: 14
+slug: whose-words
+title: Whose words are these?
+question: Whose words does a report give?
+outcome:
+  id: hd-g09.u4.o14
+  can: tell a report traced to Prophet Muhammad from a companion's or a later person's own saying
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+- id: marfu
+  term: marfu'
+  plain: a report traced to Prophet Muhammad, whether or not its chain is complete
+- id: mawquf
+  term: mawquf
+  plain: a report that goes back to a companion and stops there
+- id: maqtu
+  term: maqtu'
+  plain: a saying or deed traced to a Successor (someone of the generation that followed the companions)
+sources:
+- h:bukhari-1
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: |-
+      In an invented class, Sami copies a line from a book into his notes. It begins with the name of a companion, followed by the word "said". Under it he writes: "A saying of Prophet Muhammad."
+
+      His friend Hana asks: "Does the line say that the words go back to him?"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before reading, what should Sami check first?
+    options:
+    - id: end
+      text: Where the report stops, and whose words it says these are.
+      feedback: Keep this guess. The reading gives a name to each stopping place.
+      correct: true
+    - id: age
+      text: How old the book is that the line was copied from.
+      feedback: That may matter for other questions, but it does not say who spoke.
+    - id: length
+      text: How long the line is, since long lines are usually prophetic.
+      feedback: Length does not show who spoke.
+    unsure: Think about who a companion might be quoting, or not quoting.
+    hint: Ask who is presented as the speaker.
+- id: read
+  title: Read a report and three names
+  minutes: 7
+  blocks:
+  - type: source
+    ref: h:bukhari-1
+    teach: A report in Sahih al-Bukhari (number 1), narrated by Umar ibn al-Khattab, says that actions are judged by the intentions behind them, and that each person receives according to what they intended.
+    applies: Here Umar is the narrator. The saying is traced to Prophet Muhammad. So the person who passes a report on and the person whose words it gives can be different.
+  - type: gloss
+    term: marfu
+  - type: gloss
+    term: mawquf
+  - type: gloss
+    term: maqtu
+  - type: text
+    text: |-
+      The Islam Museum's records give these names from an encyclopaedia article. A *prophetic hadith* covers what is reported from Prophet Muhammad in word, deed, silent approval or description.
+
+      A companion's own saying is a different thing. So is a Successor's. None of the three names says whether the chain is sound.
+
+      This is the simple form. Scholars' fuller definitions, of a Successor and of these names, have conditions and wider uses that this lesson does not cover.
+  - type: text
+    text: As our own method, read to where the report stops. Then ask whose word, deed or approval it gives. A narrator can pass on someone else's saying, so the first name you see may not be the speaker.
+
+      We only name what a line expressly shows. Whether a line that does not mention Prophet Muhammad still traces back to him can need more knowledge than we have here.
+  - type: example
+    title: A worked example
+    setup: Our own example of reading the report above.
+    moves:
+    - label: Narrator
+      text: Umar ibn al-Khattab.
+    - label: Whose words
+      text: Prophet Muhammad's, as the report presents them.
+    - label: Name
+      text: Traced to him, so marfu'.
+  - type: more
+    title: Why scholars watched for this
+    text: The Islam Museum's records quote al-Hakim's list of kinds of discredited narrators. One kind is those who raised companions' words to Prophet Muhammad, that is, passed them on as his. The record cites for the three names the Encyclopaedia of Islam, volume 3, page 34, and for al-Hakim's list al-Suyuti's Tadrib al-Rawi, volume 5, page 552. The school has opened neither.
+    source: w:museum-records
+- id: try
+  title: Which name fits?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: names
+    evidence: guided
+    prompt: Our own invented descriptions. Where does each report stop?
+    categories:
+    - id: mf
+      label: Marfu'
+    - id: mq
+      label: Mawquf
+    - id: mt
+      label: Maqtu'
+    items:
+    - id: a
+      text: A chain ends with a companion saying what Prophet Muhammad did.
+      category: mf
+      feedback: It reports a deed of Prophet Muhammad, so it is traced to him.
+    - id: b
+      text: A chain ends with a companion giving her own view, with no mention of hearing it.
+      category: mq
+      feedback: As described, the words are the companion's own.
+    - id: c
+      text: A chain ends with a Successor's own advice to a pupil.
+      category: mt
+      feedback: It stops at a person of the generation after the companions.
+    - id: d
+      text: A chain with a gap says Prophet Muhammad said something.
+      category: mf
+      feedback: It is traced to him, even though the chain is not complete.
+    after: The name tells you where the report is traced to. The chain still has to be studied.
+    hint: Ask whose word, deed or approval is being reported.
+- id: repair
+  title: Repair a note
+  minutes: 3
+  blocks:
+  - type: text
+    text: Sami's line begins with a companion's name and the word "said". The line shown to him does not say the words come from Prophet Muhammad.
+  - type: choice
+    id: repair-it
+    evidence: guided
+    prompt: What should Sami's note say for now?
+    options:
+    - id: his
+      text: Words of Prophet Muhammad, since companions learned from him.
+      feedback: A companion can also speak in their own voice. Learning from him does not make each sentence his.
+    - id: comp
+      text: A companion's saying as shown; not traced further.
+      feedback: Yes. It says what the line shows and what Sami has not found.
+      correct: true
+    - id: fake
+      text: A false report, since it does not mention Prophet Muhammad.
+      feedback: A companion's own saying is a real kind of report, not a false one.
+    unsure: What can the line itself support?
+    hint: Ask what the words in front of you claim, and no more.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'An invented quotation website shows: "A Successor advised his students to check their notes." The heading above says "Hadith of Prophet Muhammad".'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the fairest correction of the heading?
+    options:
+    - id: keep
+      text: Keep it, since every old report counts as a saying of his.
+      feedback: Old reports can also give the words of companions or Successors.
+    - id: succ
+      text: Call it a Successor's saying, as the line shows.
+      feedback: Yes. The heading now matches where the line stops.
+      correct: true
+    - id: comp
+      text: Call it a companion's saying, since it is very early.
+      feedback: The line names a Successor, who is from the generation after the companions.
+    unsure: Who is the speaker in the line?
+    hint: Ask which person the words are given to.
+    reason:
+      prompt: What supports your answer?
+      options:
+      - id: stop
+        text: It is named by whom it is traced to.
+        feedback: Right.
+        correct: true
+      - id: good
+        text: Good advice is likely to have come from Prophet Muhammad.
+        feedback: That a sentence is good does not show who said it.
+      - id: web
+        text: Website headings are often added by someone else.
+        feedback: That may be so, but the answer comes from checking the heading against the line.
+    retry:
+      prompt: 'Another one. An invented card says a companion reported that Prophet Muhammad approved something by staying silent. Under which name does it fall?'
+      options:
+      - id: mf
+        text: Marfu', as his approval is reported.
+        feedback: Yes. Approval is part of what a prophetic hadith reports.
+        correct: true
+      - id: mq
+        text: Mawquf, because it is a companion who is speaking.
+        feedback: The companion narrates. What is reported is about Prophet Muhammad.
+      - id: mt
+        text: Maqtu', because no words of his are quoted.
+        feedback: Maqtu' is for what is traced to a Successor.
+recall:
+- id: hd-g09.u4.l14.r1
+  q: What is the difference between marfu' and mawquf?
+  a: A marfu' report is traced to Prophet Muhammad. A mawquf report goes back to a companion and stops there.
+- id: hd-g09.u4.l14.r2
+  q: Does a marfu' report have a complete chain?
+  a: Not necessarily. The name says whom it is traced to, not whether the chain is complete or sound.
+paper:
+  title: Without a screen
+  text: Make three cards labelled marfu', mawquf and maqtu'. On the back of each, write who the report is traced to. For each, add one invented description of where a chain stops, with no words put in anyone's mouth. Mark it "invented" and test yourself by shuffling them.

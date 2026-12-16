@@ -1,0 +1,147 @@
+id: hd-g09.u5.l18
+unit: hd-g09.u5
+number: 18
+slug: the-setting
+title: Said to whom, and when?
+question: Why does the setting of a report matter?
+outcome:
+  id: hd-g09.u5.o18
+  can: keep an instruction given for one occasion apart from one worded for a wider group
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: setting, term: setting, plain: "who was spoken to, when, where and about what" }
+  - { id: particular, term: particular instruction, plain: "an instruction tied to certain people, a certain time or a certain place" }
+  - { id: general, term: general statement, plain: "a statement worded for anyone who fits a description" }
+sources: ["h:bukhari-946", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: One line on a card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented card shows one line: do not pray the afternoon prayer until you reach Banu Qurayzah. A pupil, Ilyas, says, "Then there is a place you must reach before that prayer, every day."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is Ilyas missing?
+        options:
+          - id: setting-a
+            text: Who was told this, when, and for which journey.
+            correct: true
+            feedback: "Yes. The line names a place to reach, which points to one journey. The setting shows which."
+          - id: spelling
+            text: How the name of the place is spelt in other books.
+            feedback: "Spelling would not tell you who was meant to reach the place, or when."
+          - id: number
+            text: The number of lines that appear on the card itself.
+            feedback: "A longer card might still leave out who was spoken to."
+        unsure: "Ask who the word you in the line could mean."
+        hint: "Ask who is being spoken to in the line."
+
+  - id: read
+    title: The journey behind the line
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-946"
+        teach_heading: What happened
+        teach: |
+          Sahih al-Bukhari 946, narrated by Ibn Umar, says that on the return from the battle of al-Ahzab, Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. On the road some waited and others prayed, taking it that delaying was not what had been wanted of them. He did not blame any of them.
+      - type: text
+        text: |
+          The *setting* tells us that this was a *particular instruction*: certain people, one journey, one destination. It was not addressed to every reader on every day.
+
+          The report also shows that those who heard it understood it in two ways, and that none was blamed. It does not say that every reading of every text is acceptable.
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: A wider wording
+        teach: |
+          Sahih al-Bukhari 6018, narrated by Abu Hurayrah, speaks of whoever believes in Allah and the Last Day. It says such a person should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          This is worded as a *general statement*. Telling which instructions reach further than their first hearers is careful scholarly work. Here you only notice what the words name.
+      - type: gloss
+        term: setting
+      - type: gloss
+        term: particular
+      - type: gloss
+        term: general
+      - type: example
+        title: A worked example
+        setup: "Ask four questions of the line on the card."
+        moves:
+          - { label: Who, text: "The companions who were returning." }
+          - { label: When, text: "On the return from the battle of al-Ahzab." }
+          - { label: Where, text: "On the way to Banu Qurayzah." }
+          - { label: So, text: "Quote it with the journey, and do not turn it into a daily rule. A question about your own prayer goes to a teacher or a qualified scholar." }
+
+  - id: try
+    title: Particular or general?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "These invented sentences come from a sports club. Which are tied to one occasion, and which are worded widely?"
+        categories:
+          - { id: one, label: Tied to one occasion }
+          - { id: wide, label: Worded widely }
+        items:
+          - { id: s1, text: "Today, wait at the north gate until the bus arrives.", category: one, feedback: "It names today, a gate and a bus." }
+          - { id: s2, text: "Anyone who borrows a ball should return it.", category: wide, feedback: "It speaks of anyone who does a certain thing." }
+          - { id: s3, text: "You three, carry these cones to the far field after this match.", category: one, feedback: "Named people, named cones, one time." }
+          - { id: s4, text: "Whoever joins the team should look after their kit.", category: wide, feedback: "It is addressed to whoever joins." }
+          - { id: s5, text: "On Saturday's trip, do not unpack lunch until we reach the lake.", category: one, feedback: "One trip and one place." }
+        hint: "Look for a named day, place or group."
+
+  - id: fresh
+    title: The next week
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          On an invented school trip, the leader said, "Do not open your lunch until we reach the lake." A week later, on a museum visit with no lake, Noor will not open her lunch. She says, "We were told."
+      - type: choice
+        id: lunch
+        evidence: independent
+        prompt: Which reply handles the leader's words best?
+        options:
+          - id: trip
+            text: "Those words were for the lake trip. Let us ask what today's plan is."
+            correct: true
+            feedback: "Yes. It keeps the instruction with its occasion and finds out what applies now."
+          - id: forever
+            text: "A leader said it, so it holds on every trip until someone says otherwise."
+            feedback: "The words named the lake. Nothing shows that they were meant for later trips."
+          - id: nothing
+            text: "Instructions never last beyond a minute, so none of them matter today."
+            feedback: "Some instructions are worded widely and do last. Check the words and the occasion."
+          - id: side
+            text: "Anyone who opened lunch early last week must have been in the wrong."
+            feedback: "That judges people about something the words and the story do not settle."
+        reason:
+          prompt: What shows that the instruction was particular?
+          options:
+            - { id: lake, text: "It named a place that belonged to one trip.", correct: true, feedback: "Yes. The words themselves point to the occasion." }
+            - { id: short, text: "It was a short sentence that was spoken once.", feedback: "A short sentence can be worded widely. Look at what it names." }
+            - { id: lunch, text: "It was about food rather than about study.", feedback: "The subject does not decide how widely a sentence is worded." }
+        unsure: "Ask where the lake is on a museum visit."
+        hint: "Look at what the leader's words name."
+        retry:
+          prompt: "A coach said, \"For this final, keep your warm-up tops on.\" At practice, how should a player treat those words?"
+          options:
+            - { id: final, text: "As said for the final, and check what is wanted at practice.", correct: true, feedback: "Yes. The words named the final." }
+            - { id: always, text: "As a permanent rule for every practice and every match.", feedback: "The coach named one match." }
+            - { id: never, text: "As proof that nothing the coach says reaches further than a day.", feedback: "One particular sentence does not show how all the others are worded." }
+
+recall:
+  - { id: hd-g09.u5.l18.r1, q: "What is the setting of the instruction in Sahih al-Bukhari 946?", a: "Prophet Muhammad spoke to the companions on the return from the battle of al-Ahzab, about not praying the afternoon prayer until they reached Banu Qurayzah." }
+  - { id: hd-g09.u5.l18.r2, q: "What did Prophet Muhammad do when told that some had prayed on the road and others had waited?", a: "He did not blame any of them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two invented instructions from a garden club, one tied to a single day and one worded for anyone. Under each, answer: who, when, where. Where the sentence gives no answer, write "not named". Then say how someone could wrongly stretch the first one.

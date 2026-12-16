@@ -1,0 +1,143 @@
+id: is-g12.u1.l2
+unit: is-g12.u1
+number: 2
+slug: three-columns
+title: Three columns
+question: How do you read a source without adding to it?
+outcome:
+  id: is-g12.u1.o2
+  can: keep quotation, paraphrase and own comment apart in notes, each with a place reference
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: quotation, term: quotation, plain: "the exact words of a text, marked so that anyone can see they are copied" }
+  - { id: paraphrase, term: paraphrase, plain: "the meaning of a text put into your own words, with nothing added or taken away" }
+  - { id: place, term: place reference, plain: "where to find the words again, such as a sura and verse or a page" }
+sources: ["q:39:17-18"]
+
+steps:
+  - id: open
+    title: Whose words are these?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A week after reading, Nadia opens her notes. One line says, "The library matters most to people with no quiet room at home." It sounds wise. She cannot tell whether the author wrote it, whether she summed up a chapter, or whether the thought is her own.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the real trouble with that line?
+        options:
+          - id: unmarked
+            text: Nothing shows whose words or whose idea it is, or where it came from.
+            correct: true
+            feedback: "Yes. Without that, she can neither check it nor credit it."
+          - id: short
+            text: It is too short to be useful when she comes to write her essay later.
+            feedback: "A short note can be excellent. Length is not what is missing."
+          - id: opinion
+            text: It is an opinion, and notes should only ever record facts and dates.
+            feedback: "Notes may hold opinions, the author's and yours. They need to say which is which."
+        unsure: "Imagine she copies the line into her essay. What might go wrong?"
+        hint: "Ask what she would need to know to use the line honestly."
+
+  - id: read
+    title: Hear, then choose
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:39:17-18"
+        teach_heading: What the verses say
+        teach: |
+          These verses speak of good news for those who turn away from false gods and turn to God. They call them people who hear advice and follow the best of it, whom God guides, and people of understanding.
+        applies: |
+          The verses are not about note-taking. The lesson's own step is this: to follow the best of what you hear, you first have to hear it accurately, before you judge it.
+      - type: text
+        text: |
+          Read in two passes. First *preview*: title, headings, first and last lines, to see what the text is about. Then read closely and make notes in three columns.
+      - type: gloss
+        term: quotation
+      - type: gloss
+        term: paraphrase
+      - type: gloss
+        term: place
+      - type: figure
+        asset: is-g12-u1-three-columns
+      - type: text
+        text: |
+          The third column is *comment*: what you think, ask or doubt. Put a place reference on every row. Put quotation marks around copied words at the moment you copy them, not later.
+
+          A good paraphrase keeps the strength of the original. "Some" must not become "all", and "may" must not become "will".
+      - type: example
+        title: A worked example
+        setup: "A made-up leaflet says on page 2: \"Some members find short sessions easier to keep.\""
+        moves:
+          - { label: Quotation, text: "\"Some members find short sessions easier to keep.\" (page 2)" }
+          - { label: Paraphrase, text: "According to the leaflet, a number of members manage short sessions better (page 2)." }
+          - { label: Comment, text: "How many members? Is this true for me? (on page 2)" }
+
+  - id: try
+    title: Which column?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-columns
+        evidence: guided
+        prompt: "A made-up handbook says on page 7: \"Volunteers often stay longer when they choose their task.\" Sort these notes."
+        categories:
+          - { id: quote, label: Quotation }
+          - { id: para, label: Paraphrase }
+          - { id: comment, label: Own comment }
+          - { id: faulty, label: Faulty paraphrase }
+        items:
+          - { id: exact, text: "\"Volunteers often stay longer when they choose their task.\" (p. 7)", category: quote, feedback: "Exact words, marked, with the page." }
+          - { id: own, text: "The handbook links choosing a task with often staying on longer (p. 7).", category: para, feedback: "Same meaning and strength, new words, and the source is named." }
+          - { id: ask, text: "Does this hold for people my age? Check. (on p. 7)", category: comment, feedback: "This is your question, not the handbook's claim." }
+          - { id: always, text: "The handbook says choosing a task makes volunteers stay (p. 7).", category: faulty, feedback: "\"Often\" has been lost, and a link has become a cause." }
+        hint: "Check for marks, for the strength of the claim, and for whose thought it is."
+
+  - id: repair
+    title: Changing words is not enough
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Swapping two words in a copied sentence does not make it yours. Either quote it exactly, with marks, or close the book, say the idea in your own way, and check it against the page. Both ways need the place reference.
+
+  - id: transfer
+    title: A new text
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up report says on page 3: \"In our two classes, most pupils preferred morning study.\" Which note is a faithful paraphrase?"
+        options:
+          - { id: faithful, text: "In the two classes studied, more than half liked mornings best (p. 3).", correct: true, feedback: "Yes. It keeps the group (two classes) and the strength (most)." }
+          - { id: wide, text: "Most pupils prefer studying in the morning, the report shows (p. 3).", feedback: "The report spoke of its two classes. This stretches it to pupils in general." }
+          - { id: strong, text: "In the two classes studied, pupils learned more in the mornings (p. 3).", feedback: "Preferring a time is not the same as learning more at it." }
+          - { id: copy, text: "In our two classes, most pupils preferred study in the morning (p. 3).", feedback: "This is nearly the original with a small change, and it has no quotation marks." }
+        reason:
+          prompt: Why does the group matter?
+          options:
+            - { id: limit, text: "The claim is about those classes and may not hold elsewhere.", correct: true, feedback: "Yes. A paraphrase must keep the limit of what was said." }
+            - { id: longer, text: "A longer paraphrase always looks more careful to a reader.", feedback: "Length is not care. Accuracy is." }
+            - { id: count, text: "Two classes are too few, so the whole report should be ignored.", feedback: "A small study can still be reported fairly, with its limit." }
+        unsure: "Who was studied, how many of them, and what exactly is said about them?"
+        hint: "Compare who, how many and what, one at a time."
+        retry:
+          prompt: "Another one. Page 9 says: \"A new timetable may reduce lateness.\" Which paraphrase is faithful?"
+          options:
+            - { id: may, text: "The author thinks lateness could fall with a new timetable (p. 9).", correct: true, feedback: "Yes. \"Could\" keeps the uncertainty of \"may\"." }
+            - { id: will, text: "The author says a new timetable will cut down lateness (p. 9).", feedback: "\"May\" has become \"will\"." }
+            - { id: did, text: "The author found that the new timetable cut lateness (p. 9).", feedback: "Nothing was found yet; it is a possibility." }
+
+recall:
+  - { id: is-g12.u1.l2.r1, q: "What are the three columns, and what goes on every row?", a: "Quotation, paraphrase and own comment, with a place reference on every row." }
+  - { id: is-g12.u1.l2.r2, q: "How do verses 39:17-18 describe the people who receive good news, in connection with advice?", a: "They hear advice and follow the best of it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take any printed paragraph you have to hand. Preview it, then rule three columns. Copy one sentence with quotation marks, paraphrase one idea without looking, and write one question. Add the page to each row. Look back and check that your paraphrase is no stronger than the text.

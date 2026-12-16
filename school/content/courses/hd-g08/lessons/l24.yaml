@@ -1,0 +1,134 @@
+id: hd-g08.u6.l24
+unit: hd-g08.u6
+number: 24
+slug: warning-for-yourself
+title: A warning for yourself
+question: How do you use a warning on yourself and not on others?
+outcome:
+  id: hd-g08.u6.o24
+  can: choose a private and kind way to use a warning on your own behaviour
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: private, term: private, plain: "kept to yourself; nobody else is asked to see it" }
+  - { id: give-up, term: give up, plain: "to stop doing something" }
+sources: ["h:bukhari-34"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami, an invented pupil, reads a report about four traits. He thinks at once of three classmates. Then he wonders whether that is what the report is for.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might make this report useful to Sami himself?
+        options:
+          - { id: own, text: "Checking his own acts quietly and changing one.", correct: true, feedback: "That is a promising idea. The report has words about giving a trait up, which you will read next." }
+          - { id: spot, text: "Learning to spot the traits in classmates and warning others about them.", feedback: "It may feel protective, but it turns a warning into a judgement about people. Read the report and notice what it says about changing." }
+          - { id: score, text: "Giving himself a score from nought to four and telling friends.", feedback: "A score turns behaviour into a name, and telling others is not needed to change. Read on." }
+        unsure: "Think about whose behaviour Sami can actually change."
+        hint: "Ask who is able to act on what Sami learns."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Ibn Kathir's commentary on the Qur'an says that hypocrisy has types: hypocrisy in belief and hypocrisy in deeds differ, and the second is a serious sin. These reports warn about conduct. Doing one of these things does not take a Muslim outside Islam, and the warning is to change it.
+      - type: source
+        ref: "h:bukhari-34"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 34), narrated by Abdullah ibn Amr, says that four traits make someone a pure hypocrite, and that whoever has one of them has a trait of hypocrisy until giving it up. The four are betraying a trust, lying when speaking, acting treacherously after making an agreement and behaving foully in a quarrel. Failing for a reason you could not avoid is not treachery, and disagreeing is not the trait.
+        applies: |
+          Our own use: the words about giving a trait up point to something a person can do. We turn the report towards our own acts. We do not use it to say what anyone else is.
+      - type: gloss
+        term: private
+      - type: gloss
+        term: give-up
+      - type: text
+        text: |
+          Changing is not shown by announcing it. It is shown by what you do next. A private check can be short: one act, one next step. No list of your mistakes needs to be written down or handed to anyone. If something from the past still worries you, a parent or a teacher you trust can help.
+      - type: example
+        title: A worked example
+        setup: "An invented pupil notices that she often says a task is done when it is not."
+        moves:
+          - { label: The act, text: "Saying what is not true about a task." }
+          - { label: One step, text: "Next time, say: not yet, I will finish it tonight." }
+          - { label: Kindness, text: "One slip is not a reason to call herself names. She starts again." }
+
+  - id: try
+    title: Choose a use
+    minutes: 4
+    blocks:
+      - type: case
+        id: sami
+        evidence: guided
+        prompt: In a group project Sami shouted an insult during an argument. What does he do with the report?
+        note: Open any choice. Nothing is marked against you.
+        branches:
+          - { id: quiet, label: "Think about it quietly and plan one change", outcome: "He decides to take a breath before answering in an argument, and to say sorry to the classmate he insulted. The plan is about his own act, and it helps the person he hurt." }
+          - { id: post, label: "Post the report in the group so others notice their own faults", outcome: "The others read it as a message aimed at them. The argument grows, and Sami's insult is still not mended." }
+          - { id: harsh, label: "Decide he is a hypocrite and there is no point trying", outcome: "This puts a label on himself. The report speaks of a trait held until it is given up, so it leaves room to change. If such thoughts stay heavy, he should talk to a trusted adult." }
+          - { id: blame, label: "Point out that the other person started it", outcome: "Sami's own act is still there. The other person's part may need an adult, but it does not remove his." }
+
+  - id: repair
+    title: Check the tone
+    minutes: 2
+    blocks:
+      - type: choice
+        id: tone
+        evidence: guided
+        prompt: Which private note uses the report kindly and honestly?
+        options:
+          - { id: step, text: "\"I agreed to do the slides, then secretly chose not to. Today I will tell the group and do my part.\"", correct: true, feedback: "Yes. It names one act honestly and gives a next step. It does not call anyone anything." }
+          - { id: crush, text: "\"I went back on our agreement on purpose. I am just a bad person and always will be.\"", feedback: "Honest about the act, but then it adds a label that no one can check, and no next step." }
+          - { id: excuse, text: "\"I went back on our agreement on purpose, but the others did worse, so mine does not count.\"", feedback: "Comparing with others does not change what you did. Keep your eyes on your own act." }
+        unsure: "Look for a note with an act and a next step, and without a name for anyone."
+        hint: "Ask of each note: what will be different tomorrow?"
+      - type: safety
+        title: When to get help
+        text: |
+          Saying sorry is good when it is safe. If someone has hurt or frightened you, or you feel very low about yourself, you do not have to sort it out alone. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil notices that a friend often agrees to small jobs and then chooses not to do them. The pupil remembers doing that once. Which choice fits this course's use of the report?
+        options:
+          - { id: own, text: "Put right what the pupil did, and, if the friend's habit causes trouble, speak to the friend privately about that act.", correct: true, feedback: "Yes. Own act first, then, only if needed, a private word about a specific act, with no label." }
+          - { id: send, text: "Send the friend the report with no other words, so they can work it out.", feedback: "The friend will probably read it as a label. It is also not clear which act is meant." }
+          - { id: ignore, text: "Say nothing and never think about either case, since judging is not allowed.", feedback: "Not judging a person does not mean ignoring acts. What you did yourself can still be put right." }
+        reason:
+          prompt: Why start with your own act?
+          options:
+            - { id: can, text: "It is the act you can change, and you know what happened.", correct: true, feedback: "Right. You have no way to see inside someone else." }
+            - { id: never, text: "Because other people's acts never matter to anyone.", feedback: "Acts that affect you can be raised, kindly and privately, or with an adult." }
+            - { id: proud, text: "So that you can tell others you are better.", feedback: "That would be the opposite of a private use." }
+        unsure: "Which choice changes something without giving anyone a name?"
+        hint: "Look for a choice that changes an act and keeps it small and private."
+        retry:
+          prompt: "Another pupil told a small lie about having finished a drawing. What is the best private use of the warning?"
+          options:
+            - { id: fix, text: "Tell the person who was told, correct it and finish the drawing.", correct: true, feedback: "Yes. It mends the act and keeps it between those who need to know." }
+            - { id: wall, text: "Write every lie on a wall chart so that the class can see progress.", feedback: "A public chart turns a private check into a display. It is not needed." }
+            - { id: label, text: "Call yourself a liar each time, so that you remember.", feedback: "Names do not mend the act. One next step does." }
+
+recall:
+  - { id: hd-g08.u6.l24.r1, q: "Which words in Sahih al-Bukhari 34 point to the chance of change?", a: "Whoever has one of the traits has a trait of hypocrisy until giving it up." }
+  - { id: hd-g08.u6.l24.r2, q: "What makes a use of this warning private and kind?", a: "It looks at your own act, plans one next step, puts no label on anyone, and asks a trusted adult for help when needed." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a small card, write one next step you could take when someone has trusted you, spoken with you or agreed something with you. Do not write anything about what you have done before, or any name. Keep the card to yourself, or throw it away after reading it once.

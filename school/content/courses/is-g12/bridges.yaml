@@ -1,0 +1,70 @@
+intro: "Four short cards for anyone who would like a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked."
+cards:
+  - id: is-g12.bridge.voices
+    title: Whose words are these?
+    minutes: 2
+    idea: |
+      When you take notes, keep three things apart. A **quotation** is the source's own words, marked as copied. A **paraphrase** is what the source says, put in your words. A **comment** is what you think about it. A reader should always be able to tell which is which.
+    question:
+      id: kind
+      prompt: "A pupil's note reads: \"This seems to me the most important point in the chapter.\" What kind of note is it?"
+      options:
+        - { id: comment, text: A comment., correct: true, feedback: "Yes. It records the pupil's own judgement about the chapter, not what the chapter says." }
+        - { id: paraphrase, text: A paraphrase., feedback: "A paraphrase reports what the source says. This sentence reports what the pupil thinks of it." }
+        - { id: quotation, text: A quotation., feedback: "Nothing marks these as the source's words, and they speak of the pupil's own view." }
+      unsure: "Ask who is speaking in the sentence: the source or the note-taker."
+      hint: "Ask whose judgement the sentence gives."
+    example: |
+      From a made-up leaflet that says "Bring your own cup": quotation, "Bring your own cup." Paraphrase: the leaflet asks visitors to carry a cup with them. Comment: that may be hard for someone who forgot.
+    used_in: "Units 1 and 2, and the final exhibition."
+  - id: is-g12.bridge.reference
+    title: Writing a reference
+    minutes: 2
+    idea: |
+      A reference lets someone else find what you found. This course uses one style. Qur'an: sura and verse, translator and year. A report: collection, number, narrator, and the edition or website you read. A book: author, title, publisher or edition, year, page. A web page: publisher, title, address, and the date you read it.
+    question:
+      id: missing
+      prompt: "A note says only: \"Sahih al-Bukhari, about neighbours.\" What most helps a reader find the report?"
+      options:
+        - { id: number, text: "Its number in the collection, with the edition or website read.", correct: true, feedback: "Yes. A collection holds thousands of reports, and numbering can differ between editions." }
+        - { id: summary, text: "A longer summary of what the report says about neighbours.", feedback: "A summary helps a reader understand, but it does not tell them where to look." }
+        - { id: praise, text: "A sentence saying that the collection is widely trusted.", feedback: "That may be worth knowing, but it does not point to one report." }
+      unsure: "Which detail narrows thousands of reports to one?"
+      hint: "Ask what a reader would type or turn to."
+    example: |
+      "Sahih al-Bukhari 6014, narrated by Aishah, read on" followed by the website's name and the date. "Qur'an 60:8, Pickthall, 1930."
+    used_in: "Every unit, and the final exhibition."
+  - id: is-g12.bridge.words
+    title: Six words to check
+    minutes: 2
+    idea: |
+      An **ayah** is a verse of the Qur'an. A **hadith** is a report of what Prophet Muhammad said, did or approved. The **sunnah** is his way of life and practice. A **scholar** is someone trained in a field of learning. A **ruling** is a judgement on how the law of Islam applies to a case. **Sadaqah** is charity: good done freely for Allah's sake, in money or in other ways. In everyday use the word often means voluntary giving, but it can also mean zakat, as in Qur'an 9:60.
+    question:
+      id: ruling
+      prompt: "Which of these is asking for a ruling?"
+      options:
+        - { id: apply, text: "\"Does my situation change what I am required to do?\"", correct: true, feedback: "Yes. It asks how the law applies to a case, which needs someone qualified who knows the facts." }
+        - { id: where, text: "\"In which collection is the report about neighbours?\"", feedback: "That asks where a text is found. You can check it yourself." }
+        - { id: meaning, text: "\"What does the English word narrator mean?\"", feedback: "That asks for the meaning of a word, which a dictionary can answer." }
+      unsure: "Which question could only be answered by someone who knows the facts of a case?"
+      hint: "Ask which one is about what a particular person must do."
+    example: |
+      "What does verse 60:8 say?" is answered by reading it. "What should I do about my own family's situation?" goes to a qualified person.
+    used_in: "Units 1 and 6."
+  - id: is-g12.bridge.web
+    title: Who says so, and how do they know?
+    minutes: 2
+    idea: |
+      Before you rely on a page, ask: who published it, what evidence it gives, when it was written and what other careful sources say. An AI assistant and an encyclopaedia written by volunteers can help you start. Neither is the last word: follow the claim back to a source you can open and read.
+    question:
+      id: first
+      prompt: "An assistant tells you a report's number. What do you do before you cite it?"
+      options:
+        - { id: open, text: "Open the collection at that number and read the report yourself.", correct: true, feedback: "Yes. Only reading the report shows that the number and the content match." }
+        - { id: again, text: "Ask the same assistant whether the number it gave is correct.", feedback: "Asking the same source again is not a check against the text." }
+        - { id: trust, text: "Cite it, and add that an assistant supplied the number.", feedback: "Saying where it came from is honest, but an unchecked number may still be wrong." }
+      unsure: "What would show you that the number is right?"
+      hint: "Ask where the report itself can be read."
+    example: |
+      A made-up post says "a study proves it" and names no study. A careful reader writes "claim not traced" and does not pass it on as fact.
+    used_in: "Units 1, 2 and 3."

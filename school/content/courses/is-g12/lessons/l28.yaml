@@ -1,0 +1,138 @@
+id: is-g12.u7.l28
+unit: is-g12.u7
+number: 28
+slug: the-name-on-the-list
+title: The name on the list
+question: How do you help without harming or shaming?
+outcome:
+  id: is-g12.u7.o4
+  can: check a helping plan for safety and dignity and repair what fails the check
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: dignity, term: dignity, plain: "a person's worth, which help should protect and not wear down" }
+  - { id: privacy, term: privacy, plain: "a person's say over who learns about their life" }
+  - { id: risk, term: risk, plain: "a way in which something could go wrong and hurt someone" }
+sources: ["h:muslim-2699", "h:bukhari-13"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A youth club wants to give school supplies to families who need them. The first plan is to read out the families' names at a meeting and hand each a bag in front of everyone.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most serious fault in the plan?
+        options:
+          - { id: shame, text: "It shows everyone who needs help, which may shame them.", correct: true, feedback: "Yes. The gift comes with exposure the families did not choose." }
+          - { id: slow, text: "Calling out each name will make the meeting run too long.", feedback: "Time is a small matter here. Think about what the families lose." }
+          - { id: bags, text: "Bags of supplies may not all hold the same number of items.", feedback: "Fair shares matter, but something deeper happens when names are read." }
+        unsure: "Imagine being called up. What would others learn about you?"
+        hint: "Ask what the families would have to give up to get the bag."
+
+  - id: read
+    title: Read the reports
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:muslim-2699"
+        teach_heading: What this report says
+        teach: |
+          A report in Sahih Muslim (number 2699), narrated by Abu Hurayrah, says that whoever relieves a believer's distress, eases things for someone in difficulty or covers a Muslim's fault is answered in kind by Allah: relief from a distress of the Day of Resurrection for relief given here, ease for ease, and a fault covered for a fault covered. It says that Allah helps His servant as long as the servant helps his brother, and speaks also of seeking knowledge.
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: What this report says
+        teach: |
+          A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves.
+        applies: |
+          Neither report mentions lists of names. The first speaks of covering a fault, and needing help is not a fault. It is this lesson's step to carry the care for another's standing over to their need, and to ask of a plan: would I want this done to me?
+      - type: gloss
+        term: dignity
+      - type: gloss
+        term: privacy
+      - type: gloss
+        term: risk
+      - type: text
+        text: |
+          A safety and dignity check is a habit of looking twice. A good aim does not make a plan safe, and a gift can still leave someone embarrassed.
+      - type: figure
+        asset: is-g12-u7-needs-first
+      - type: example
+        title: A worked example
+        setup: "The same club checks its plan."
+        moves:
+          - { label: Dignity, text: "No names read out; bags collected privately." }
+          - { label: Privacy, text: "Only one trusted adult organiser keeps the list." }
+          - { label: Risk, text: "No pupil goes to a home; no money is collected." }
+
+  - id: try
+    title: Check a plan
+    minutes: 5
+    blocks:
+      - type: sort
+        id: safety-dignity
+        evidence: guided
+        prompt: "A plan to help with shopping has these parts. Which check does each fail, if any?"
+        categories:
+          - { id: dignity, label: Harms dignity or privacy }
+          - { id: safety, label: Puts someone at risk }
+          - { id: fine, label: Passes both checks }
+        items:
+          - { id: alone, text: "A sixteen-year-old helper goes alone into a stranger's flat.", category: safety, feedback: "Meeting a stranger alone is a risk, whatever the good aim." }
+          - { id: tell, text: "The group chats about which neighbours cannot afford food.", category: dignity, feedback: "It spreads private facts about people without their say." }
+          - { id: desk, text: "Bags are collected at a staffed desk during opening hours.", category: fine, feedback: "Staff are present and nobody is singled out." }
+          - { id: cash, text: "A pupil holds cash collected from neighbours at home.", category: safety, feedback: "Holding others' money puts the pupil and the givers at risk." }
+        hint: "Ask who could be hurt, and who would learn what."
+
+  - id: repair
+    title: When keeping quiet is wrong
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Dignity does not mean secrecy about danger. If someone is being hurt, or is in danger, the caring step is to tell a responsible adult, even if the person asks you not to. This is safety advice from the lesson, not a reading of either report.
+      - type: safety
+        title: If someone is in danger
+        text: |
+          Tell a trusted adult who is not part of the problem. If they do not help, tell another. If anyone is in immediate danger, call the local emergency number. You do not need to prove anything first. Do not try to deal with it alone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A group wants to help a classmate who has lost his books. Which plan passes both checks?"
+        options:
+          - { id: quiet, text: "Ask him privately, then lend or share what he agrees to.", correct: true, feedback: "Yes. He decides, fewer people need to know, and the risks you can see are smaller." }
+          - { id: class, text: "Tell the whole class so that many can bring him books.", feedback: "More books may come, but his trouble is made public without his say." }
+          - { id: bag, text: "Slip some books into his bag while he is away, without telling him.", feedback: "He may not want them, and handling his bag without asking can harm trust." }
+        reason:
+          prompt: "Why does it pass?"
+          options:
+            - { id: say, text: "It keeps his say and his privacy as far as the case allows.", correct: true, feedback: "Yes. Both checks are met." }
+            - { id: kind, text: "It is kind, and kind plans never need a second look.", feedback: "Good aims can still shame or endanger, which is why we check." }
+            - { id: least, text: "It helps him the least, so it cannot do any harm.", feedback: "It may help him well. Size is not what makes it safe." }
+        unsure: "Run the two checks on each plan in turn."
+        hint: "Ask who decides and who finds out."
+        retry:
+          prompt: "Another one. A club wants to thank donors and names the families helped. What should change?"
+          options:
+            - { id: drop, text: "Thank the donors without naming or describing any family.", correct: true, feedback: "Yes. Thanks can be given without exposing anyone." }
+            - { id: initial, text: "Name each family only by its first letter and the street it lives on.", feedback: "A letter and a street can be enough for neighbours to work it out." }
+            - { id: small, text: "Name them only in a small group of close supporters.", feedback: "A small group still learns private facts the families did not choose to share." }
+
+recall:
+  - { id: is-g12.u7.l28.r1, q: "What does the report in Sahih al-Bukhari (number 13) say about one's brother?", a: "That none truly has faith until they love for their brother what they love for themselves." }
+  - { id: is-g12.u7.l28.r2, q: "Which two checks does this lesson run on a helping plan?", a: "Safety (who could be hurt) and dignity with privacy (who would be shamed or exposed)." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a made-up plan to help in three steps. Beside each step, write S if anyone could be at risk and D if anyone could be shamed or exposed. Change every marked step. Then ask of the finished plan: would I want this done to me?

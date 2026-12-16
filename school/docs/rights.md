@@ -16,7 +16,9 @@ The public version of this record is the Sources page of the school (`sources/re
 | English meaning of those verses | Marmaduke Pickthall, *The Meaning of the Glorious Koran*, London: A. A. Knopf, 1930 | Public domain in the United States (published 1930) and in countries with a term of life plus 80 years or less (Pickthall died in 1936) | Under every verse; Sources page, with the link to the scan |
 | Hadith | Sahih al-Bukhari, Sahih Muslim (classical Arabic collections) | No text of a report and no translation is reproduced: each report is cited by number and narrator and described in the school's own words | Under every report; Sources page |
 | Lessons, questions, answers, podcast script | Islam Museum (written with an AI system) | CC BY-SA 4.0, "to the extent that Islam Museum holds rights" | Footer of every page; Sources page |
-| 111 drawings (`assets/art/*.svg`: 15 in Islamic Studies 6, 16 in Hadith 6, 13 in Islamic Studies 7, 16 in Hadith 7, 15 in Islamic Studies 8, 12 in Islamic Studies 9, 16 in Islamic History 6, 8 in Islamic Studies 11) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+| 179 drawings (`assets/art/*.svg`: 16 in Hadith 6, 15 in Islamic Studies 6, 16 in Hadith 7, 16 in Islamic History 7, 13 in Islamic Studies 7, 13 in Hadith 8, 15 in Islamic Studies 8, 13 in Hadith 9, 12 in Islamic Studies 9, 10 in Islamic Studies 10, 8 in Islamic Studies 11, 16 in Islamic Studies 12) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+
+
 | Line icons and the emblem | Written by hand in `src/lib/render/shell.mjs` | MIT, with the software | Sources page ("The school's software") |
 | Scripts and stylesheet | Islam Museum | MIT (`LICENSE` at the repository root) | Sources page |
 | Fonts: Atkinson Hyperlegible Next, Noto Naskh Arabic, Noto Nastaliq Urdu, Amiri Quran | Their project authors | SIL Open Font Licence 1.1 | Each family's licence text is published at `/assets/fonts/licences/<family>.txt`; Sources page |
@@ -119,6 +121,14 @@ Facts about the collections come from the museum's records, which cite reference
 those works. No translation is reproduced. 16 drawings were written as SVG code by an AI system. No recording
 exists. This is not legal advice.
 
+## Hadith 9 (`hd-g09`), 16 December 2026
+
+Same rules as above. Reports: al-Bukhari 1, 10, 54, 107, 946, 2410 (refreshers), 3461, 6018; Muslim 8, 35; Abu Dawud 4398;
+each described in the school's words with no translation reproduced. Gradings of 4398 are quoted as labels seen on
+sunnah.com and the hadith-api dataset, not from the scholars' books. Terms and definitions come from the museum's records
+(CC0 data and the museum's CC BY-SA prose, restated), which cite works the school did not open. 13 drawings were written
+as SVG code by an AI system. No recording exists. This is not legal advice.
+
 ## Islamic History 7 (`ih-g07`), 16 December 2026
 
 Text and drawings are the school's own (CC BY-SA 4.0). The facts come from the museum's records (CC0 data, CC BY-SA
@@ -137,3 +147,11 @@ are the museum's frozen Tanzil records; no recording is used and no picture of a
   wa-al-Naql, al-Muwafaqat, Tafsir Ibn Kathir): public domain works, read as OpenITI digital texts of named
   editions and restated; no editor's note, translation or verbatim passage is reproduced.
 - **Museum records:** facts on theology, pasture reserves and endowments, CC0.
+
+## Islamic Studies 12 (`is-g12`), 16 December 2026
+
+Same rules as above. Reports: al-Bukhari 13, 39, 52, 59, 100, 893, 2320, 2363, 2442, 6014, 6016, 6018, 6022, 6464,
+7352; Muslim 102, 2162, 2699. All are cited by number and described in the school's words; no translation is
+reproduced. The new verses of the Pickthall English were compared with the 1930 scan (5:2 and 29:46 are shown as
+printed). Ibn Kathir (abridged) on quran.com was read for 16:43 and 76:8 and nothing is quoted from it. 16 drawings
+were written as SVG code by an AI system. No recording exists. This is not legal advice.

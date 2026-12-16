@@ -1,0 +1,651 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "hd-g08",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). ChatGPT's five doubts carried no severity and are logged as medium.",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding and checked the sources where a finding turned on them (the open hadith dataset; Ibn Kathir's commentary on quran.com). Shared source records were changed by the signing AI; unit text was changed by four AI workers of the same model, each given its units and the decisions. The signing AI read the changed passages of the lessons it judged most sensitive and ran the checker and tests.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 330,
+    "committed": false
+  },
+  "request": "Course hd-g08 review. Sent to each reviewer with the whole course as PDF: background (the school, Hadith for Grade 8, ages 13 to 14, the Sunni frame, written by AI, reviewed by no person), and a request for every issue in Qur'an and hadith references and restatements, facts including other faiths, Sunni scholarship, suitability and safeguarding, teaching and assessment, and internal consistency, each with an id, a severity, a location, the words at fault, evidence and a fix; the reviewer was asked not to approve the course and to say how many of the 330 pages it read in full.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/hd-g08/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over one PDF: \"330 of 330 pages read in full as extracted text\".",
+      "said_it_did_not": "a character-by-character comparison of the Arabic with Tanzil's distribution, a visual check of every page, or a test of the live site; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 4,
+        "medium": 30,
+        "low": 5
+      },
+      "decisions": {
+        "fixed": 30,
+        "rejected": 4,
+        "deferred-low": 5
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/hd-g08/gemini-review-2026-12-16.md",
+      "passes": "The PDF in three parts in one chat; it said pages 321 to 330 were cut off, so pages 320 to 330 were sent again, and it then said it had read all 330 pages.",
+      "said_it_did_not": "approve the course or confirm its religious accuracy",
+      "findings": {
+        "critical": 0,
+        "high": 3,
+        "medium": 14,
+        "low": 11
+      },
+      "decisions": {
+        "fixed": 8,
+        "rejected": 9,
+        "deferred-low": 11
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "HD-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "hd-g08.u6 lessons 21-24",
+      "summary": "Hypocrisy in deeds was not told apart from hypocrisy in belief.",
+      "decision": "fixed",
+      "change": "Lessons 22 and 24, the unit and the podcast now say, from Ibn Kathir's commentary, that the two differ and these reports warn about conduct; doing one does not take a Muslim outside Islam."
+    },
+    {
+      "id": "HD-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "hd-g08.u6.l23 and check A",
+      "summary": "Keeping a secret was presented as a duty with too narrow an exception.",
+      "decision": "fixed",
+      "change": "A secret about harm, threats, abuse or anything that feels unsafe is never to be kept: tell a trusted adult, even after promising. The sort item and check question were rewritten."
+    },
+    {
+      "id": "HD-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "safety boxes across the course, unit 6 investigation",
+      "summary": "Safety advice did not say what to do if the first adult does not help, and one model waited for a repeat.",
+      "decision": "fixed",
+      "change": "Safety boxes say to tell another adult, call emergency services in immediate danger and not confront anyone; the investigation model seeks help now."
+    },
+    {
+      "id": "HD-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "hd-g08.u2 check A item 2",
+      "summary": "Two options were defensible.",
+      "decision": "fixed",
+      "change": "The distractor now reads that the point appears in only one of the two reports."
+    },
+    {
+      "id": "HD-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u1",
+      "summary": "\"Truly believe\" was not explained.",
+      "decision": "fixed",
+      "change": "Added, as the course's reading, that wanting for another concerns good things and that the report is no test of who is a Muslim. No scholarly attribution was added because none had been read."
+    },
+    {
+      "id": "HD-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08 exhibition",
+      "summary": "The strong model lost the reported doubt.",
+      "decision": "fixed",
+      "change": "The model names which wording it means, keeps brother or neighbour unsettled from the start and does not say who was unsure."
+    },
+    {
+      "id": "HD-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "several lessons and refreshers",
+      "summary": "Two narrations shared one bare number.",
+      "decision": "fixed",
+      "change": "The two narrations of Muslim 2162 are numbered 2162.01 and 2162.02 everywhere, and lessons say editions number differently."
+    },
+    {
+      "id": "HD-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u1.l3",
+      "summary": "The analogy blurred certainty and doubt.",
+      "decision": "fixed",
+      "change": "Now: A gives four as certain, B is unsure between four and five."
+    },
+    {
+      "id": "HD-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u3.l9",
+      "summary": "Rights looked like an unqualified ruling.",
+      "decision": "fixed",
+      "change": "Added that scholars discuss how each applies and that no one must accept an unsafe invitation or contact."
+    },
+    {
+      "id": "HD-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u3",
+      "summary": "The sneeze reply was vague.",
+      "decision": "fixed",
+      "change": "Explained as asking Allah's mercy after the sneezer praises Him, citing Sahih al-Bukhari 6224."
+    },
+    {
+      "id": "HD-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u3.l10 and investigation",
+      "summary": "Sorting tasks left out items.",
+      "decision": "fixed",
+      "change": "Both now include all six items. Changed in the records named under location."
+    },
+    {
+      "id": "HD-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u4",
+      "summary": "\"Greet\" lost the greeting of peace.",
+      "decision": "fixed",
+      "change": "Now \"offer the greeting of peace\", also in the report description."
+    },
+    {
+      "id": "HD-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u4.l14",
+      "summary": "Best versus good was overstated.",
+      "decision": "fixed",
+      "change": "Both questions are about excellent qualities of Islam; only wording and answers differ."
+    },
+    {
+      "id": "HD-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u4 check B",
+      "summary": "The repair left out part of the report.",
+      "decision": "fixed",
+      "change": "The keyed repair now includes people you know and people you do not know."
+    },
+    {
+      "id": "HD-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u5.l18",
+      "summary": "Sorting categories overlapped.",
+      "decision": "fixed",
+      "change": "Three categories: stated, reasonable but unconfirmed inference, unsupported guess."
+    },
+    {
+      "id": "HD-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u8.l32",
+      "summary": "The rule about reasons ruled out sourced explanations.",
+      "decision": "fixed",
+      "change": "In these exercises no reason is invented; a reason from another reliable source, named, may be added with its certainty."
+    },
+    {
+      "id": "HD-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u6",
+      "summary": "\"Breaking an agreement\" read as any failure.",
+      "decision": "fixed",
+      "change": "Now acting treacherously after making an agreement; unavoidable failure is not treachery."
+    },
+    {
+      "id": "HD-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u6",
+      "summary": "Quarrelling itself looked like the trait.",
+      "decision": "fixed",
+      "change": "Now behaving foully in a quarrel; disagreeing is not the trait."
+    },
+    {
+      "id": "HD-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u6 investigation",
+      "summary": "Messages were treated as facts.",
+      "decision": "fixed",
+      "change": "The model says what messages claim and that we do not know all that happened."
+    },
+    {
+      "id": "HD-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u6.l23",
+      "summary": "Claimed nobody in the case is like the verse's person.",
+      "decision": "fixed",
+      "change": "Now: the verse's description is not applied to anyone here."
+    },
+    {
+      "id": "HD-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u7",
+      "summary": "Finding a report looked like enough.",
+      "decision": "fixed",
+      "change": "Outside the two Sahihs, ask what qualified scholars say; a doubtful report is not presented as established."
+    },
+    {
+      "id": "HD-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u7",
+      "summary": "Permission to relate stories was unqualified.",
+      "decision": "fixed",
+      "change": "Added that being allowed to tell something does not make it true or part of the religion."
+    },
+    {
+      "id": "HD-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u7.l27",
+      "summary": "33:70 was reduced to speaking directly.",
+      "decision": "fixed",
+      "change": "Explained, from Ibn Kathir's commentary, as truthful speech without distortion."
+    },
+    {
+      "id": "HD-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "podcast",
+      "summary": "Blurred deliberate lying and honest error.",
+      "decision": "fixed",
+      "change": "The podcast says the report warns against lying about him; an honest mistake is different and checking helps avoid it."
+    },
+    {
+      "id": "HD-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "lessons 15, 25-28 and refreshers",
+      "summary": "Quotation and paraphrase were mixed.",
+      "decision": "fixed",
+      "change": "\"Retelling\" is used for one's own words and \"quotation\" only for exact words."
+    },
+    {
+      "id": "HD-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u8.l31",
+      "summary": "The camel story left out an action.",
+      "decision": "fixed",
+      "change": "Aishah turning the camel back and forth is included and kept apart from guesses."
+    },
+    {
+      "id": "HD-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u8.l30",
+      "summary": "Absence of gentleness was confused with removal.",
+      "decision": "fixed",
+      "change": "Now: taking gentleness away spoils it. Changed in the records named under location."
+    },
+    {
+      "id": "HD-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "podcast",
+      "summary": "The gentleness sentence reversed cause.",
+      "decision": "fixed",
+      "change": "Rewritten, with \"or for anything else\" restored for 2593."
+    },
+    {
+      "id": "HD-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "checks across the course",
+      "summary": "Scaffolding makes some checks too easy.",
+      "decision": "rejected",
+      "reason": "The format is the founder's plan: every question has a hint and feedback, and the course awards no mark. The named example does not give the answer, and no wrong key was found. It stays listed for a teacher."
+    },
+    {
+      "id": "HD-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "hd-g08.u2.l6",
+      "summary": "Where the shared points sit.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "HD-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "hd-g08.u4 investigation",
+      "summary": "Which card had a question.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "HD-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "hd-g08.u3 check B",
+      "summary": "Awkward option wording.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "HD-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "hd-g08.u8.l29",
+      "summary": "Narrator on the slip.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "HD-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "course and exhibition pages",
+      "summary": "Template headings speak of three things.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "HD-D01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "Doubt: numbering and variants.",
+      "decision": "fixed",
+      "change": "Variant numbers are shown (see M03); the list says numbering was checked in the open dataset and by no scholar."
+    },
+    {
+      "id": "HD-D02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "Doubt: verification is the AI's own reading.",
+      "decision": "rejected",
+      "reason": "Stated openly on the page and in every record: no person has checked them."
+    },
+    {
+      "id": "HD-D03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Qur'an passages",
+      "summary": "Doubt: Arabic extraction artefacts.",
+      "decision": "rejected",
+      "reason": "Extraction from a PDF, not a defect: the build copies the frozen Tanzil text and verifies every verse (npm run snapshot:verify)."
+    },
+    {
+      "id": "HD-D04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "hd-g08.u5",
+      "summary": "Doubt: ease might look to deny allowances.",
+      "decision": "fixed",
+      "change": "Lesson 20 says the reports remove no allowance the religion itself gives and are not only about manners."
+    },
+    {
+      "id": "HD-D05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "whole course",
+      "summary": "Doubt: privacy and behaviour not testable from a PDF.",
+      "decision": "rejected",
+      "reason": "Not a course defect; the school's own tests cover storage and requests."
+    },
+    {
+      "id": "G-001",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "hd-g08.u1",
+      "summary": "The description of Muslim 45 omitted \"a servant\".",
+      "decision": "fixed",
+      "change": "The description and lessons now include it."
+    },
+    {
+      "id": "G-002",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "hd-g08.u6",
+      "summary": "\"Pure hypocrite\" without the classical distinction.",
+      "decision": "fixed",
+      "change": "Same fix as ChatGPT H01. Changed in the records named under location."
+    },
+    {
+      "id": "G-003",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "podcast",
+      "summary": "Omitted that the warning concerns lying.",
+      "decision": "fixed",
+      "change": "Same fix as ChatGPT M20. Changed in the records named under location."
+    },
+    {
+      "id": "G-004",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g08.u1.l3",
+      "summary": "Claim about identical Arabic had no source.",
+      "decision": "fixed",
+      "change": "Now says it is the Arabic text read in the open dataset; it was checked there."
+    },
+    {
+      "id": "G-005",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g08.u6.l23",
+      "summary": "Old words in Pickthall unexplained.",
+      "decision": "fixed",
+      "change": "\"Evil-liver\" and \"smite\" are glossed; the translation is unchanged."
+    },
+    {
+      "id": "G-006",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "course page",
+      "summary": "Lessons seem numbered twice.",
+      "decision": "rejected",
+      "reason": "An artefact of the review copy printing without the site style sheet, which hides the list markers."
+    },
+    {
+      "id": "G-007",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "review copy ids",
+      "summary": "Letter l and digit 1 look alike.",
+      "decision": "rejected",
+      "reason": "Font of the review copy only; record ids and files are correct."
+    },
+    {
+      "id": "G-008",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "several pages",
+      "summary": "Honorific rendering looks broken in the copy.",
+      "decision": "rejected",
+      "reason": "PDF text extraction of the honorific the site renders, with a spoken alternative; the records name him in full."
+    },
+    {
+      "id": "G-009",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "whole course",
+      "summary": "Repetitive structure.",
+      "decision": "rejected",
+      "reason": "The plan gives every lesson the same shape for predictability; it is listed for a teacher."
+    },
+    {
+      "id": "G-010",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g08.u1 investigation",
+      "summary": "Wrong options too obviously wrong.",
+      "decision": "fixed",
+      "change": "Two more plausible wrong options were written."
+    },
+    {
+      "id": "G-011",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "2162 listed twice identically.",
+      "decision": "fixed",
+      "change": "Same fix as ChatGPT M03. Changed in the records named under location."
+    },
+    {
+      "id": "G-012",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "hd-g08.u5",
+      "summary": "\"On a task\" for the report's phrase.",
+      "decision": "rejected",
+      "reason": "The reviewer calls it an acceptable plain paraphrase; the lessons name no task, place or time."
+    },
+    {
+      "id": "G-013",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "safety boxes",
+      "summary": "Too many safety boxes.",
+      "decision": "rejected",
+      "reason": "A safety note wherever harm is touched is a rule of the school; the reviewer's concern is noted for a safeguarding lead."
+    },
+    {
+      "id": "G-014",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "end of the copy",
+      "summary": "Pages 321-330 missing from the first upload.",
+      "decision": "rejected",
+      "reason": "Settled: those pages were sent again and Gemini reported all 330 read."
+    },
+    {
+      "id": "G-015",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "all pages",
+      "summary": "AI draft notice.",
+      "decision": "rejected",
+      "reason": "Intended: the notice says truthfully how the course was made."
+    },
+    {
+      "id": "G-023",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "Missing article beside \"pure hypocrite\".",
+      "decision": "fixed",
+      "change": "The distinction is added in unit 6 (see H01); the source description keeps the report's words."
+    },
+    {
+      "id": "G-024",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "The shared source page lists other courses' items.",
+      "decision": "rejected",
+      "reason": "The school has one public source page for all courses, and each entry says which course uses it."
+    },
+    {
+      "id": "G-016",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "contents",
+      "summary": "Numbering clipped.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-017",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "unit 3 picture",
+      "summary": "Repeated letters in a description.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-018",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "unit 4",
+      "summary": "Capital in Islam.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-019",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "unit 2 summary",
+      "summary": "Repeated glossary words.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-020",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "lessons",
+      "summary": "Repeated heading.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-021",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "footers",
+      "summary": "Punctuation.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-022",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "podcast",
+      "summary": "Missing article.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-025",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "source list",
+      "summary": "Spacing around honorific.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-026",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "source list",
+      "summary": "AI read as Al in the copy.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-027",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "source list",
+      "summary": "Duplicate label.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-028",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "podcast",
+      "summary": "Missing article again.",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}
