@@ -16,7 +16,7 @@ The public version of this record is the Sources page of the school (`sources/re
 | English meaning of those verses | Marmaduke Pickthall, *The Meaning of the Glorious Koran*, London: A. A. Knopf, 1930 | Public domain in the United States (published 1930) and in countries with a term of life plus 80 years or less (Pickthall died in 1936) | Under every verse; Sources page, with the link to the scan |
 | Hadith | Sahih al-Bukhari, Sahih Muslim (classical Arabic collections) | No text of a report and no translation is reproduced: each report is cited by number and narrator and described in the school's own words | Under every report; Sources page |
 | Lessons, questions, answers, podcast script | Islam Museum (written with an AI system) | CC BY-SA 4.0, "to the extent that Islam Museum holds rights" | Footer of every page; Sources page |
-| 44 drawings (`assets/art/*.svg`: 15 in Islamic Studies 6, 16 in Hadith 6, 13 in Islamic Studies 7) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+| 56 drawings (`assets/art/*.svg`: 15 in Islamic Studies 6, 16 in Hadith 6, 13 in Islamic Studies 7, 12 in Islamic Studies 9) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
 | Line icons and the emblem | Written by hand in `src/lib/render/shell.mjs` | MIT, with the software | Sources page ("The school's software") |
 | Scripts and stylesheet | Islam Museum | MIT (`LICENSE` at the repository root) | Sources page |
 | Fonts: Atkinson Hyperlegible Next, Noto Naskh Arabic, Noto Nastaliq Urdu, Amiri Quran | Their project authors | SIL Open Font Licence 1.1 | Each family's licence text is published at `/assets/fonts/licences/<family>.txt`; Sources page |
@@ -102,3 +102,13 @@ and others, weak by Zubayr Ali Zai); al-Nawawi's opening of the chapter on repen
 cited by number or name and described in the school's words; no translation is reproduced. The new verses of the
 Pickthall English were compared with the 1930 scan; one printed spelling (5:8) is recorded as a correction.
 13 drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.
+
+## Islamic Studies 9 (`is-g09`), 16 December 2026
+
+Same rules as above. New sources: al-Bukhari 52, 71, 100, 946, 1947, 2410, 2442, 6056, 6064, 6245, 7352; Muslim 2589
+(already registered), described in the school's words with no translation reproduced; the museum's records on the sources
+of law, the legal schools and traditions (CC0 data and the museum's CC BY-SA prose, restated); and the St Andrews
+Encyclopaedia of Theology's article on Zaydi Shi'ism (in copyright; one point restated, nothing copied). The new verses
+of the Pickthall English were compared with the 1930 scan and the differences recorded as corrections. 12 drawings were
+written as SVG code by an AI system. No recording exists. This is not legal advice.
+
