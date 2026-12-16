@@ -54,12 +54,17 @@ steps:
         ref: "h:bukhari-1637"
         teach: |
           A report in Sahih al-Bukhari (number 1637), narrated by Ibn Abbas, says that Prophet Muhammad drank Zamzam water standing.
-      - type: source
-        ref: "w:al-minhaj-nawawi"
-        teach: |
+      - type: text
+        text: |
+          **What the commentary says**
+
           Al-Nawawi (al-Minhaj, volume 13, pages 195 and 196) reads the prohibition as mild dislike. He says that Prophet Muhammad's drinking while standing shows that it is permitted. He rejects the claim that one instruction replaced the other, and rejects the claim that the reports are weak.
-        applies: |
+
           This is al-Nawawi's reading. It joins both kinds of report: a discouragement, and an act showing permission. It is not a ruling given to you by this lesson.
+      - type: more
+        title: "Where this comes from"
+        source: "w:al-minhaj-nawawi"
+        text: "This is restated in the school's words from al-Nawawi, in al-Minhaj. No scholar has checked the reading."
       - type: gloss
         term: mild-dislike
       - type: gloss

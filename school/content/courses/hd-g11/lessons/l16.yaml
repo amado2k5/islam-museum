@@ -50,12 +50,17 @@ steps:
         ref: "h:bukhari-5615"
         teach: |
           A report in Sahih al-Bukhari (number 5615), from al-Nazzal about Ali ibn Abi Talib, says that Ali drank water standing, said that some people dislike this, and said he had seen Prophet Muhammad do as he had done.
-      - type: source
-        ref: "w:fath-al-bari"
-        teach: |
+      - type: text
+        text: |
+          **What the commentary says**
+
           Ibn Hajar (Fath al-Bari, volume 10, pages 82 to 84) records that Qadi Iyad questioned the reports that warn against drinking standing, and Ibn Hajar answers him. He also judges the reading of mild dislike best.
-        applies: |
+
           These points can be traced: a named scholar, a named commentary, volume and pages. Tracing shows who said something. It does not make a health claim true.
+      - type: more
+        title: "Where this comes from"
+        source: "w:fath-al-bari"
+        text: "This is restated in the school's words from Ibn Hajar, in Fath al-Bari. No scholar has checked the reading."
       - type: gloss
         term: claim
       - type: gloss

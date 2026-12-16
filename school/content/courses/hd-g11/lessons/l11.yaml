@@ -47,16 +47,22 @@ steps:
     title: What two commentators record
     minutes: 7
     blocks:
-      - type: source
-        ref: "w:fath-al-bari"
-        teach: |
+      - type: text
+        text: |
           Ibn Hajar (Fath al-Bari, volume 4, pages 183 to 185) records several views on fasting on a journey. He also connects the saying that fasting on a journey is not part of goodness with hardship.
-      - type: source
-        ref: "w:al-minhaj-nawawi"
-        teach: |
+      - type: text
+        text: |
           Al-Nawawi, in al-Minhaj, his commentary on Sahih Muslim (volume 7, pages 229 and 230), also reports a range of views. He favours the majority view that fasting is better for someone who finds it easy. He also ties the saying to hardship.
-        applies: |
+
           Both commentaries show that scholars read the same subject in more than one way. A reader who reports only one view leaves out part of what the commentators recorded.
+      - type: more
+        title: "Where Ibn Hajar says this"
+        source: "w:fath-al-bari"
+        text: "This is restated in the school's words from Ibn Hajar, in Fath al-Bari. No scholar has checked the reading."
+      - type: more
+        title: "Where this comes from"
+        source: "w:al-minhaj-nawawi"
+        text: "This is restated in the school's words from al-Nawawi, in al-Minhaj. No scholar has checked the reading."
       - type: compare
         title: The views Ibn Hajar records
         columns: [The view, Held by]

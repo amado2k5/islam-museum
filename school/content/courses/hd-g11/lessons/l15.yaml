@@ -46,12 +46,17 @@ steps:
     title: What Ibn Hajar records
     minutes: 7
     blocks:
-      - type: source
-        ref: "w:fath-al-bari"
-        teach: |
+      - type: text
+        text: |
+          **What the commentary says**
+
           Ibn Hajar (Fath al-Bari, volume 10, pages 82 to 84) records several approaches to the reports on drinking while standing. He judges the reading of mild dislike, held by al-Khattabi, Ibn Battal and others, to be the best.
-        applies: |
+
           His judgement is his own. This lesson reports it and does not add a verdict. Al-Nawawi, in his commentary on Sahih Muslim, also reads the warning as mild dislike.
+      - type: more
+        title: "Where this comes from"
+        source: "w:fath-al-bari"
+        text: "This is restated in the school's words from Ibn Hajar, in Fath al-Bari. No scholar has checked the reading."
       - type: compare
         title: Approaches Ibn Hajar records
         columns: [Approach, Names given]

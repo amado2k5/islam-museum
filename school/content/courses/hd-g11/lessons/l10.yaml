@@ -50,12 +50,17 @@ steps:
         ref: "h:bukhari-1946"
         teach: |
           A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah, says that on a journey Prophet Muhammad saw a crowd around a man who was being shaded and was told that he was fasting. Prophet Muhammad then said that it is not part of goodness to fast on a journey.
-      - type: source
-        ref: "w:fath-al-bari"
-        teach: |
+      - type: text
+        text: |
+          **What the commentary says**
+
           Ibn Hajar, in Fath al-Bari, his commentary on Sahih al-Bukhari (volume 4, pages 183 to 185), connects this saying with hardship. That is his explanation. It is not part of the report's own words.
-        applies: |
+
           Read the report's scene first, then the commentator. The scene tells us of a crowd and a shaded man. The commentary offers a way to understand the saying.
+      - type: more
+        title: "Where this comes from"
+        source: "w:fath-al-bari"
+        text: "This is restated in the school's words from Ibn Hajar, in Fath al-Bari. No scholar has checked the reading."
       - type: gloss
         term: context
       - type: gloss
