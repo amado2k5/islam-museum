@@ -1,0 +1,163 @@
+# The companion episode for Islamic Studies 9. A script only: no audio exists, and the page says so.
+id: is-g09.podcast
+episode: IS-G09-EN-01
+course_edition: "2026.12-ai.1"
+title: "Two careful answers: can you explain both?"
+language: en
+target_minutes: 12
+question: Can you explain a disagreement so that both sides would recognise themselves?
+summary: |
+  Two voices walk through the whole course in about twelve minutes: where guidance comes from, why careful readers can differ, the four Sunni schools and other traditions, privacy and claims online, and how to explain a disagreement without declaring a winner. You are asked to pause and answer out loud or in your head.
+key_ideas:
+  - A source, an explanation of a source and your own step are three different things. Say which is which.
+  - Careful people can differ. Ask what each side rests on before you ask who is right.
+  - A fair description is one that the people described would sign, even if you disagree with them.
+pause_questions:
+  - What would each of the two groups in the report say they were doing?
+  - Which word in your description of another view would its holder refuse?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+  - id: reciter
+    role: Reciter
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Recitation of Qur'an 4:59: a human reciter, under a written licence that allows free redistribution; not yet chosen. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: is-g09.podcast.c1
+    start: "0:00"
+    title: A disagreement on the road
+    action: Pause and say what each group thought it was doing.
+    lessons: [is-g09.u2.l5]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Islamic Studies 9, Sources, schools and the things we share. It lasts about twelve minutes. The course teaches from within mainstream Sunni Islam. It gives no rulings and ranks no school. Now and then I will ask you to pause. Nobody is listening to your answers.
+      - who: learner
+        text: I have a puzzle. Two people read the same instruction and did different things. One of them must have been wrong, surely?
+      - who: guide
+        text: Not necessarily. A report in Sahih al-Bukhari, number 946, narrated by Ibn Umar, tells us that after a campaign Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time came while some were still on the road. Some prayed there, saying that delaying it was not what he had wanted of them. Others waited until they arrived. When he was told, he did not blame any of them.
+      - who: learner
+        text: So both were right?
+      - who: guide
+        text: The report says neither group was blamed. It does not say that both were equally correct, or that any reading of anything will do. Keep the two claims apart. Pause, and say what each group thought it was doing.
+  - id: is-g09.podcast.c2
+    start: "1:40"
+    title: Where guidance comes from
+    action: Sort one sentence you have heard into source, explanation or your own step.
+    lessons: [is-g09.u1.l1, is-g09.u1.l3]
+    lines:
+      - who: learner
+        text: When people disagree, where is the question supposed to go?
+      - who: guide
+        text: Here is a verse the course begins with. Listen to the verse, and then to its meaning in English.
+      - who: reciter
+        text: Recitation of Surah al-Nisa, verse 59, by a human reciter.
+      - who: guide
+        quote: "q:4:59"
+      - who: guide
+        text: In plain words, believers are to obey God, obey the messenger and those of them in authority, and take a dispute back to God and the messenger. Sunni scholars speak of four agreed sources for legal rulings. These are the Qur'an, the Sunnah, consensus and analogy. Some scholars did not accept analogy, and the course says so.
+      - who: learner
+        text: If most people in my group say something, is that consensus?
+      - who: guide
+        text: No. In the language of legal theory, consensus is the agreement of all the qualified jurists on a religious matter, and it has to rest on a source. What your group thinks is what your group thinks. Say many, if you only know that many agree.
+      - who: guide
+        text: Pause. Think of one claim you heard today. Is it a source, someone's explanation of a source, or your own step?
+  - id: is-g09.podcast.c3
+    start: "3:40"
+    title: Four schools and more
+    action: Describe one school or tradition in a sentence its followers would sign.
+    lessons: [is-g09.u4.l13, is-g09.u5.l17]
+    lines:
+      - who: learner
+        text: People talk about the Hanafi, Maliki, Shafi'i and Hanbali schools. Which one is the right one?
+      - who: guide
+        text: The course will not answer that. It describes them. Each is named after an early scholar. Abu Hanifa taught in Kufa and died in 150 AH. Malik taught in Madinah and died in 179 AH. Al-Shafi'i is known above all for the study of the principles of law, and died in Egypt in 204 AH. Ahmad ibn Hanbal is known for gathering reports, and died in Baghdad in 241 AH. Being earlier does not make a school better.
+      - who: learner
+        text: And people who follow none of the four?
+      - who: guide
+        text: There are other legal traditions. The course names three, in alphabetical order. The Ibadi tradition has its own books of law and a long history in Oman and elsewhere. The Ja'fari school is the law school of Twelver Shi'a Muslims. Zaydi Muslims are Shi'a with their own school of law. These short descriptions come from the Islam Museum's draft records, and you should read what each tradition's own scholars say.
+      - who: learner
+        text: And if I have a question about what I should do?
+      - who: guide
+        text: Ask a parent, a teacher or a qualified scholar, and give them the facts that could change the answer.
+  - id: is-g09.podcast.c4
+    start: "5:40"
+    title: Speaking fairly
+    action: Find a loaded word and replace it with a plain one.
+    lessons: [is-g09.u5.l18, is-g09.u8.l30]
+    lines:
+      - who: learner
+        text: Suppose I think the other side is careless. Can I say that?
+      - who: guide
+        text: Ask first what shows carelessness. A report narrated by Amr ibn al-As, number 7352, says that a judge who strives and is right has two rewards, and one who strives and is wrong has one. It speaks of a judge, not of your classmate. But it reminds us that a mistake and carelessness are not the same thing.
+      - who: guide
+        text: The Qur'an asks believers to be witnesses in fairness, and not to let hatred of a people lead them into injustice. That is in chapter 5, verse 8. Applying it to how you summarise a view is our own step.
+      - who: learner
+        text: So I describe their view, and their reason, without my praise or blame.
+      - who: guide
+        text: And then ask whether they would sign it. Signing does not mean you agree. Pause. Which word in your last description would the other person refuse?
+  - id: is-g09.podcast.c5
+    start: "7:40"
+    title: What may I look at?
+    action: Name one thing that was private in an invented case.
+    lessons: [is-g09.u6.l21, is-g09.u6.l24]
+    lines:
+      - who: learner
+        text: A friend left a tablet open. I did not look for anything. Can I keep reading?
+      - who: guide
+        text: Coming across something is one thing. Choosing to go on is another. The course reads a verse that tells believers to avoid much suspicion and not to spy. The verse says nothing about tablets. Applying it to a screen is our own step. A report narrated by Abu Hurayrah, number 6064, warns against suspicion and searching for faults.
+      - who: learner
+        text: What if I find that someone is being hurt?
+      - who: guide
+        text: Then this is not about covering a fault. Tell a trusted adult straight away. You do not need proof first. Covering a fault protects a person's dignity. It never means leaving someone in danger.
+      - who: guide
+        text: Pause. In a case you can imagine, what was private, and who had put it there for whom?
+  - id: is-g09.podcast.c6
+    start: "9:30"
+    title: Who said it?
+    action: Say where a quotation's trail stops.
+    lessons: [is-g09.u7.l25, is-g09.u7.l26]
+    lines:
+      - who: learner
+        text: A message says, "The coach said miss one practice and you are off the team."
+      - who: guide
+        text: Trace it. Who heard it, when, and what did they write down? In the course, the written notes say something gentler. The coach asked to be told in advance. Each person who passed it on made it shorter and harsher.
+      - who: learner
+        text: So many people sharing it does not make it true.
+      - who: guide
+        text: No. Shares count interest, not accuracy. The Qur'an tells believers to check news brought by a wrongdoer before acting on it. Using that habit for any unchecked message is our own step, and it does not call your friend a wrongdoer.
+      - who: guide
+        text: Pause. If a card says a famous poet said something, with no name, book or place, what can you honestly say?
+  - id: is-g09.podcast.c7
+    start: "11:10"
+    title: Your turn
+    action: Choose a case and explain both sides aloud.
+    lessons: [is-g09.u8.l32]
+    lines:
+      - who: learner
+        text: So the last task is to explain a disagreement without picking a winner.
+      - who: guide
+        text: Yes. Try this one. A note says to lock the garden gate at dusk. One neighbour locks it at sunset, the other when it is fully dark. What do they share? What does each rest on? What does the note not settle? Who could say?
+      - who: learner
+        text: They both mean to follow the note. One reads dusk as sunset, one as darkness. The note does not say which. The person who wrote it could.
+      - who: guide
+        text: Well put. You have explained it and you have not declared a winner. In the course there are thirty-two lessons in eight units, each with a project you do on your own, and a final display. You can start anywhere. Thank you for listening.
+pronunciation:
+  - { term: "Qur'an", say: "kur-AAN" }
+  - { term: "Sunnah", say: "SOON-nah" }
+  - { term: "Sahih al-Bukhari", say: "sa-HEEH al-boo-KHAA-ree" }
+  - { term: "Banu Qurayzah", say: "ba-NOO koo-RAY-za" }
+  - { term: "Abu Hanifa", say: "a-boo ha-NEE-fa" }
+  - { term: "al-Shafi'i", say: "ash-SHAA-fi-ee" }
+  - { term: "Zaydi", say: "ZAY-dee" }
+prohibited:
+  - Do not add rulings or say which school or view is right.
+  - Do not add descriptions of any prophet's or companion's appearance.
+  - Do not use real people, platforms or current events as examples.
+sources: ["h:bukhari-946", "q:4:59", "h:bukhari-7352", "q:5:8", "q:49:12", "h:bukhari-6064", "q:49:6"]
+disclosure: This script was written by an AI (Claude) and reviewed by other AI systems. No teacher or scholar has reviewed it. Voices, when recorded, will be disclosed.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

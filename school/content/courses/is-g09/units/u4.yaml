@@ -1,0 +1,368 @@
+id: is-g09.u4
+number: 4
+slug: unit-4
+title: Four names on one timeline
+question: How did four schools of law arise, and how do they stand to one another?
+intro: Four Sunni schools of law carry the names of Abu Hanifa, Malik, al-Shafi'i and Ahmad ibn Hanbal. In this unit you find what a school is, place the four scholars in time and city, and practise describing them without choosing a winner.
+lessons:
+- is-g09.u4.l13
+- is-g09.u4.l14
+- is-g09.u4.l15
+- is-g09.u4.l16
+likely_error: Thinking that the oldest school is the best one.
+repair: Order in time is not order of merit. A date tells you when a scholar lived, not how good a method is.
+summary_points:
+- A legal school is a tradition of reasoning carried on by jurists, pupils and books. It can hold several views.
+- Abu Hanifa taught in Kufa and Malik in Madinah. Some of their dates are approximate.
+- Al-Shafi'i is known for work on the sources of law; Ahmad ibn Hanbal for the Musnad and for standing firm under pressure.
+- Describe a school by a feature and who reports it, without ranking.
+key_visual: is-g09-u4-timeline
+handout:
+  title: A layered timeline
+  task: Rule a line from 690 to 860 CE. Draw a bar for each of the four scholars. In a second layer write the city, and in a third one work, or how his views are known. Put "circa" before uncertain years. Finish with one sentence that says what the order in time does not show.
+  needs: Paper, a ruler and a pencil.
+investigation:
+  id: is-g09.u4.inv
+  title: The four-scholar timeline
+  minutes: 30
+  brief: Build a layered timeline of four scholars with their cities and one work or route to their views, mark what is uncertain, and write one fair sentence about each. Work alone, on paper.
+  steps:
+  - id: gather
+    title: Read the four cards
+    minutes: 8
+    blocks:
+    - type: story
+      text: Four cards lie on your desk, made from the Islam Museum's records.
+    - type: inspect
+      id: file
+      prompt: Open each card and note city, dates and work.
+      clues:
+      - id: ah
+        label: Abu Hanifa
+        reveal: Kufa. Born about 699, died 767 in Baghdad. Wrote no legal works himself, says an encyclopaedia article; known through pupils' books.
+      - id: mk
+        label: Malik ibn Anas
+        reveal: 'Madinah. Born about 711 (reports give other years), died 795. Book: the Muwatta.'
+      - id: sh
+        label: Al-Shafi'i
+        reveal: 'Born 767, birthplace disputed. Settled in Fustat, Egypt, and died there in 820. Book: the Risala.'
+      - id: ah2
+        label: Ahmad ibn Hanbal
+        reveal: 'Baghdad. Born 780, died 855. Collection: the Musnad.'
+  - id: draw
+    title: Draw the layers
+    minutes: 12
+    blocks:
+    - type: text
+      text: 'Draw the line, then add three layers: the lifetimes, the cities, and the works. Put circa before the years that are not exact.'
+    - type: order
+      id: births
+      evidence: guided
+      prompt: Before drawing, order the births from earliest to latest.
+      items:
+      - id: ah
+        text: Abu Hanifa
+      - id: sh
+        text: Al-Shafi'i
+      - id: ah2
+        text: Ahmad ibn Hanbal
+      - id: mk
+        text: Malik ibn Anas
+      orders:
+      - - ah
+        - mk
+        - sh
+        - ah2
+      why: About 699, about 711, 767 and 780.
+      hint: Use the birth years on the cards.
+    - type: selfcheck
+      id: layers
+      prompt: Check your drawing.
+      criteria:
+      - Each bar has a city written beside it.
+      - Uncertain years say circa.
+  - id: write
+    title: Write four fair sentences
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: Our own sentence for one card.
+      moves:
+      - label: Feature
+        text: Malik taught in Madinah and wrote the Muwatta.
+      - label: Uncertainty
+        text: His birth year is reported in more than one way.
+      - label: No verdict
+        text: The sentence does not say he is above or below anyone.
+    - type: teachback
+      id: sentences
+      prompt: Write or say one sentence about each scholar, then one sentence about what the order of births does not show.
+      model: Abu Hanifa taught in Kufa, and his views reach us through his pupils. Malik taught in Madinah and wrote the Muwatta. Al-Shafi'i settled in Fustat and is known for the Risala. Ahmad ibn Hanbal of Baghdad is known for the Musnad. Being born earlier does not make any scholar's school better.
+      criteria:
+      - Each scholar has a city or a work tied to the right name.
+      - No sentence ranks one above another.
+      - The last sentence separates time from merit.
+    - type: choice
+      id: claim
+      evidence: independent
+      prompt: 'A card from an invented visitor says: "The first bar is longest on my page, so that school matters most." What should you do with it?'
+      options:
+      - id: keep
+        text: Add it, since the length of a bar shows importance.
+        feedback: A bar shows the years of a life, not the worth of a school.
+      - id: leave
+        text: Leave the verdict out and keep the bar as a record of years only.
+        feedback: Yes. The drawing shows time, and nothing about merit.
+        correct: true
+      - id: swap
+        text: Make all the bars the same length so that no one seems greater.
+        feedback: That would falsify the dates. Fairness does not need wrong facts.
+      unsure: What does the length of a bar measure?
+      hint: Ask what each mark on your drawing stands for.
+      retry:
+        prompt: 'Another one. A note says: "The last born must have the most advanced school." What do you do?'
+        options:
+        - id: drop
+          text: 'Leave it out: a birth year does not show how advanced a method is.'
+          feedback: Yes.
+          correct: true
+        - id: accept
+          text: Add it, since later always means better.
+          feedback: Later is only later.
+        - id: erase
+          text: Erase the last bar so the question cannot come up.
+          feedback: Removing a scholar distorts the record.
+  product: A layered timeline with four bars, cities, works and five fair sentences.
+  self_check:
+  - All four names are on the line, each with a city.
+  - I wrote circa where years are uncertain.
+  - I named a work, or how views are known, for each.
+  - None of my sentences says which school is best.
+  paper: 'Copy the four cards by hand: city, years and work. Cut them out, lay them in time order on a long sheet, then draw the bars and write your sentences underneath.'
+checks:
+  a:
+    id: is-g09.u4.ca
+    title: Check A
+    items:
+    - id: is-g09.u4.ca.1
+      goal: is-g09.u4.o14
+      kind: recall
+      rationale: Recall of the two cities from lesson 14.
+      type: choice
+      prompt: Which pairing of scholar and teaching city is right?
+      options:
+      - id: a
+        text: Abu Hanifa in Madinah, Malik in Kufa
+        feedback: The names and cities are swapped.
+      - id: b
+        text: Abu Hanifa in Kufa, Malik in Madinah
+        feedback: Yes. Kufa is in Iraq; Malik was born and taught in Madinah.
+        correct: true
+      - id: c
+        text: Abu Hanifa in Fustat, Malik in Baghdad
+        feedback: Fustat is where al-Shafi'i settled, and neither pairing matches these two.
+      unsure: Think of which one came from Iraq.
+      hint: Ask which city each man's lessons were held in.
+    - id: is-g09.u4.ca.2
+      goal: is-g09.u4.o13
+      kind: meaning
+      rationale: Meaning of legal school from lesson 13.
+      type: choice
+      prompt: Which best explains what a legal school is?
+      options:
+      - id: a
+        text: A group set apart by its own teaching about belief
+        feedback: That is closer to the working meaning of a sect.
+      - id: b
+        text: One scholar's personal answer to one question
+        feedback: That is an opinion, not a school.
+      - id: c
+        text: A shared tradition of reaching rulings, carried on by many jurists
+        feedback: Yes. It holds method, pupils and books, and can hold several views.
+        correct: true
+      unsure: What lasts after one teacher?
+      hint: Ask what is shared, and by how many.
+    - id: is-g09.u4.ca.3
+      goal: is-g09.u4.o16
+      kind: source
+      rationale: Reading the report without stretching it.
+      show: h:bukhari-7352
+      type: choice
+      prompt: A pupil says the report shown means "every school is equally right". What is the best reply?
+      options:
+      - id: a
+        text: It separates a right judgement from a wrong one, so it does not call every view right.
+        feedback: Yes. The report itself distinguishes being right from being wrong.
+        correct: true
+      - id: b
+        text: The pupil is right, since both kinds of judge are rewarded.
+        feedback: Both are rewarded, yet one is described as wrong.
+      - id: c
+        text: It means only one school can ever have rewards.
+        feedback: The report is about a judge's effort and names no school.
+      unsure: Find the two cases the report sets side by side.
+      hint: Ask whether the report calls both judges correct.
+    - id: is-g09.u4.ca.4
+      goal: is-g09.u4.o15
+      kind: apply
+      rationale: Applying what the two scholars are known for.
+      type: sort
+      prompt: Sort each clue to the scholar it fits.
+      categories:
+      - id: s
+        label: Al-Shafi'i
+      - id: a
+        label: Ahmad ibn Hanbal
+      items:
+      - id: x
+        text: A book that puts the sources of law in order
+        category: s
+        feedback: The Risala is al-Shafi'i's.
+      - id: y
+        text: A large collection of hadith called the Musnad
+        category: a
+        feedback: The Musnad is linked with Ahmad.
+      - id: z
+        text: Settled in Fustat in Egypt
+        category: s
+        feedback: Al-Shafi'i died there.
+      - id: w
+        text: Imprisoned for refusing to say the Qur'an was created
+        category: a
+        feedback: This is told of Ahmad.
+      hint: Match each clue with a city or a work.
+    - id: is-g09.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Order in time is not order of merit, in a new setting.
+      type: choice
+      prompt: An invented guide says one walking club is better than another because it started earlier. Which response is sound?
+      options:
+      - id: a
+        text: Agree, since the earlier club had more time to be right.
+        feedback: Time alone does not show which is better.
+      - id: b
+        text: Say when each started, and ask what evidence there is about which is better.
+        feedback: Yes. The start date answers when, not which is better.
+        correct: true
+      - id: c
+        text: Say the newer one must be better, since it is newer.
+        feedback: This repeats the mistake the other way round.
+      unsure: What does a start date tell you?
+      hint: Separate the question "when" from the question "how good".
+  b:
+    id: is-g09.u4.cb
+    title: Check B
+    items:
+    - id: is-g09.u4.cb.1
+      goal: is-g09.u4.o15
+      kind: recall
+      rationale: Recall of the work tied to al-Shafi'i.
+      type: choice
+      prompt: Which work is al-Shafi'i's book on the sources of law?
+      options:
+      - id: a
+        text: The Muwatta
+        feedback: The Muwatta is Malik's.
+      - id: b
+        text: The Musnad
+        feedback: The Musnad is linked with Ahmad ibn Hanbal.
+      - id: c
+        text: The Risala
+        feedback: Yes. It sets out and ranks the sources.
+        correct: true
+      unsure: Say each title with its author.
+      hint: Which title belongs to the man who settled in Fustat?
+    - id: is-g09.u4.cb.2
+      goal: is-g09.u4.o14
+      kind: meaning
+      rationale: Meaning of an approximate date, from lesson 14.
+      type: choice
+      prompt: A card says Malik was born circa 711 CE. What does "circa" tell the reader?
+      options:
+      - id: a
+        text: The year was chosen at random, so it should be ignored.
+        feedback: It is a reported year, often given. It is not random.
+      - id: b
+        text: The year is approximate, and it should not be read as certain.
+        feedback: Yes. Other reports give other years.
+        correct: true
+      - id: c
+        text: The year is when he began to teach in Madinah, not when he was born.
+        feedback: The card says born. Circa is about how exact the year is.
+      unsure: Why might a writer not want to state a year flatly?
+      hint: Think about reports that do not match.
+    - id: is-g09.u4.cb.3
+      goal: is-g09.u4.o16
+      kind: source
+      rationale: Using a shown report without turning it into a ranking of schools.
+      show: h:bukhari-7352
+      type: choice
+      prompt: 'A pupil reads the report shown and says: "So the school whose jurists were right most often wins." What is the best reply?'
+      options:
+      - id: a
+        text: Yes, since the report counts two rewards, so we can total them by school.
+        feedback: The report names no school and gives no way to count.
+      - id: b
+        text: The report is about a judge who strives; it names no school and ranks none.
+        feedback: Yes. A ranking of schools is not in it.
+        correct: true
+      - id: c
+        text: No, since the report says a judge who is wrong gets no reward.
+        feedback: It says such a judge has one reward.
+      unsure: Which names or schools appear in the report?
+      hint: Ask what the report mentions and what it leaves out.
+    - id: is-g09.u4.cb.4
+      goal: is-g09.u4.o13
+      kind: apply
+      rationale: Applying the school and opinion distinction.
+      type: sort
+      prompt: Sort these invented descriptions.
+      categories:
+      - id: s
+        label: A legal school
+      - id: o
+        label: One person's opinion
+      items:
+      - id: x
+        text: A circle of jurists and their pupils builds on one method over two centuries
+        category: s
+        feedback: Method, pupils and time.
+      - id: y
+        text: A visitor says what he would do about a new loan offer
+        category: o
+        feedback: It is his view, with no shared method shown.
+      - id: z
+        text: Later jurists write commentaries on a founder's pupils' books and argue over them
+        category: s
+        feedback: A continuing tradition with internal debate.
+      - id: w
+        text: 'A writer''s column: "In my view this is fine"'
+        category: o
+        feedback: '"In my view" marks one person''s opinion.'
+      hint: Ask who carries the view and for how long.
+    - id: is-g09.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Fairness without ranking, in a new setting.
+      type: choice
+      prompt: 'Two invented schools of gardening differ: one prunes early, one late. Which sentence is fair?'
+      options:
+      - id: a
+        text: The early pruners are older, so their way is correct.
+        feedback: Age is not evidence of correctness.
+      - id: b
+        text: One school prunes early and the other late, each for reasons it can explain.
+        feedback: Yes. It states the difference and leaves room for reasons, without a winner.
+        correct: true
+      - id: c
+        text: The late pruners clearly do not understand plants.
+        feedback: This judges people and gives no description of their method.
+      unsure: Which sentence would members of both schools accept?
+      hint: Ask whether either side is put down.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

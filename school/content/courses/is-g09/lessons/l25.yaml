@@ -1,0 +1,142 @@
+id: is-g09.u7.l25
+unit: is-g09.u7
+number: 25
+slug: check-before-it-travels
+title: Before it travels
+question: What should happen before news is passed on?
+outcome:
+  id: is-g09.u7.o25
+  can: choose a check that fits a claim before passing it on
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "a statement that something is true, which may or may not have been checked" }
+  - { id: verify, term: verify, plain: "to check whether a claim is true" }
+  - { id: fit, term: fitting check, plain: "a check that can actually answer this particular claim" }
+sources: ["q:49:6", "q:17:36"]
+
+steps:
+  - id: open
+    title: A message arrives
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra reads a post on Lantern Board, an invented message board for her neighbourhood: "The reading room closes for good on Friday. Tell everyone before it is too late!" There is no name and no date. Twelve people have already shared it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the twelve shares tell Yusra?
+        options:
+          - id: interest
+            text: That twelve people thought the post worth passing on.
+            correct: true
+            feedback: "Yes. A share shows that someone passed it on. It does not show that anyone checked it."
+          - id: likely
+            text: That it is probably true, since someone would have objected if not.
+            feedback: "Readers often pass a message on without testing it, and silence is not a check. Ask what each sharer actually knew."
+          - id: urgent
+            text: That it is urgent, so she should pass it on first and check afterwards.
+            feedback: "If it is wrong, checking afterwards comes too late for the people who have already read it."
+        unsure: "Imagine all twelve copied the same post. How much new information is there?"
+        hint: "Ask what a person has to know before pressing share."
+
+  - id: read
+    title: What the verses ask
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What the verse says
+        teach: |
+          This verse speaks to believers. If a wrongdoer brings them news, they are to check it, so that they do not harm people through ignorance and then regret what they did.
+        applies: |
+          The verse names a particular kind of bringer: a wrongdoer. Using its habit of checking for any unchecked post is our own step. It does not call whoever wrote Yusra's post a wrongdoer.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A second verse
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. Hearing, sight and heart will each be asked about.
+        applies: |
+          We use it, as our own step, to ask: what do I actually know here, and how do I know it?
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: verify
+      - type: gloss
+        term: fit
+      - type: text
+        text: |
+          Different claims need different checks. An opening time can be checked with whoever runs the place. A rule can be checked in its written, dated form. A claim about someone's private life is usually not yours to investigate or to pass on.
+      - type: example
+        title: A worked example
+        setup: "A post says: \"The sports hall floor is being repaired all next week.\""
+        moves:
+          - { label: Name the claim, text: "The hall will be closed for repairs next week." }
+          - { label: Who would know, text: "The hall office, which decides about repairs." }
+          - { label: Fitting check, text: "Read the office's dated notice, or ask the office." }
+          - { label: Until then, text: "Do not pass it on as a fact." }
+
+  - id: try
+    title: Match the check
+    minutes: 5
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: "In this invented place, building closures appear on the office's dated noticeboard. Mr Farid alone sets chess club times. A classmate's private troubles are not for passing on. Sort each claim."
+        categories:
+          - { id: notice, label: "Read the office notice" }
+          - { id: farid, label: "Ask Mr Farid" }
+          - { id: leave, label: "Do not pass it on" }
+        items:
+          - { id: room, text: "\"The reading room closes on Friday.\"", category: notice, feedback: "This is a closure, and closures are on the office's dated notice." }
+          - { id: chess, text: "\"Chess club starts at five this week.\"", category: farid, feedback: "Only Mr Farid sets the club's times." }
+          - { id: private, text: "\"I hear a girl in our year is having trouble at home.\"", category: leave, feedback: "This is a private matter. Repeating it can hurt her. If you are worried about her safety, tell a trusted adult quietly." }
+          - { id: door, text: "\"The side entrance is shut for painting on Monday.\"", category: notice, feedback: "This is also a building closure, so the dated notice can answer it." }
+        hint: "For each claim, ask who is able to know the answer, and whether it is yours to spread at all."
+      - type: safety
+        title: Safety does not wait
+        text: |
+          If a message suggests someone is in danger or being hurt, tell a trusted adult straight away. You do not need to prove it first. Telling an adult is not the same as spreading it.
+
+  - id: transfer
+    title: A new claim
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Idris receives a forwarded note: "The number 7 bus will not run tomorrow." In this invented town, the bus company posts dated service notices. The note has no date.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What fits this claim best?
+        options:
+          - id: company
+            text: Read the company's dated service notice for tomorrow.
+            correct: true
+            feedback: "Yes. It comes from the people who run the bus, and its date tells Idris which day it means."
+          - id: friend
+            text: Ask the friend who forwarded it whether they are sure of it.
+            feedback: "Asking where it came from can help, but the friend being sure does not tell Idris what the company has decided."
+          - id: replies
+            text: Count how many people in the group replied that they had heard it too.
+            feedback: "They may all have heard it from the same note. A count of replies is not a check."
+        unsure: "Who decides whether the bus runs? Where do they say so?"
+        hint: "Ask who is able to know this, and what day the note means."
+        retry:
+          prompt: "Another one. A voice message says, \"The art trip now costs more.\" The trip letter and the teacher in charge are the two places costs are announced."
+          options:
+            - { id: letter, text: "Look at the latest trip letter or ask the teacher in charge.", correct: true, feedback: "Yes. Both are places where the cost is actually announced." }
+            - { id: warn, text: "Tell the others now, saying it might not be true, so they can save up.", feedback: "Adding \"might\" does not check anything, and the rumour still travels. The check takes little time." }
+            - { id: search, text: "Ask a classmate who went on a different trip last year.", feedback: "Their trip and year are different, so they cannot know this cost." }
+
+recall:
+  - { id: is-g09.u7.l25.r1, q: "What does Qur'an 49:6 ask believers to do, and when?", a: "When a wrongdoer brings them news, to check it, so that they do not harm people through ignorance and regret it. Applying the habit to other news is our own step." }
+  - { id: is-g09.u7.l25.r2, q: "What makes a check fit a claim?", a: "It can actually answer that claim: it goes to the person or dated record that is able to know. Some claims, such as private matters, are not yours to pass on." }
+
+paper:
+  title: Without a screen
+  text: |
+    On paper, copy these three claims: "The reading room closes on Friday", "Chess club starts at five", "A classmate has trouble at home." Beside each, write who could know it, then one of these: read the office notice, ask Mr Farid, or do not pass it on. Then add one line: what would change if twelve people had shared each claim?

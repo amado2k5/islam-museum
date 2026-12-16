@@ -1,0 +1,150 @@
+id: is-g09.u3.l11
+unit: is-g09.u3
+number: 11
+slug: travellers-and-fasting
+title: Travellers and fasting
+question: How did travellers who fasted and who did not treat each other?
+outcome:
+  id: is-g09.u3.o11
+  can: describe two permitted choices without judging either
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fast, term: fasting, plain: "going without food and drink for a set time as worship" }
+  - { id: permitted, term: permitted, plain: "allowed, so choosing it is not a fault" }
+  - { id: fault, term: find fault, plain: "to say or suggest that someone has done wrong" }
+sources: ["q:2:185", "h:bukhari-1947"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. During Ramadan, two adults are on a long journey. One fasts. The other eats at midday. A passenger starts to say, "Surely only one of them is doing this properly."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you want to know before agreeing with the passenger?
+        options:
+          - { id: allow, text: "Whether the sources allow a traveller more than one course.", correct: true, feedback: "Yes. If more than one course is open, difference alone is not a fault." }
+          - { id: many, text: "Which course most of the other passengers have chosen.", feedback: "What others choose does not show what the sources allow." }
+          - { id: mood, text: "Which of the two looks more content with the choice.", feedback: "Looks cannot show what is allowed, or what is in someone's heart." }
+        unsure: "Before judging a choice, what must you know about the rule it stands under?"
+        hint: "The question is about what is open to a traveller."
+
+  - id: read
+    title: Read the sources
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:2:185"
+        teach_heading: What the verse says
+        teach: |
+          The verse tells whoever is present in the month of Ramadan to fast it. Someone who is sick or on a journey is to fast the same number of other days. It says that God wishes ease for people, not hardship, and that they should complete the number.
+        applies: |
+          This part of the verse speaks to the sick and to travellers. It names other days to be made up. It does not tell us here which choice is better for a particular person.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach_heading: What the report tells
+        teach: |
+          Anas ibn Malik reports that on journeys with Prophet Muhammad, those who were fasting did not find fault with those who were not, and those who were not did not find fault with those who were.
+        applies: |
+          Both courses were followed, and neither side blamed the other. Scholars discuss details, such as when one course is preferred. We do not decide them here.
+      - type: gloss
+        term: fast
+      - type: gloss
+        term: permitted
+      - type: gloss
+        term: fault
+      - type: example
+        title: A worked example
+        setup: "Our own way to describe the travellers fairly."
+        moves:
+          - { label: Name each choice, text: "Some travellers fasted. Some did not and could fast other days." }
+          - { label: Name the source, text: "The verse gives the other days. The report shows that neither group blamed the other." }
+          - { label: Leave the verdict out, text: "Say what each did, not which was stronger in faith." }
+
+  - id: try
+    title: Choose what to say
+    minutes: 5
+    blocks:
+      - type: case
+        id: talk
+        evidence: guided
+        prompt: "In the invented journey, the passenger says to you, \"The one eating is not serious about Ramadan.\" What do you do?"
+        note: Open any choice. Nothing is marked against you.
+        branches:
+          - id: explain
+            label: Explain that travellers have an allowance
+            outcome: "The passenger pauses. You have said what the sources allow without saying anything about either person's heart."
+            follow:
+              type: choice
+              id: line
+              prompt: Which line is fair?
+              options:
+                - { id: fair, text: "A traveller may fast other days, and companions who differed did not blame each other.", correct: true, feedback: "Yes. It keeps to the verse and the report." }
+                - { id: weak, text: "Those who eat are wiser, because God wishes ease for them.", feedback: "The verse speaks of ease, but it does not rank the two travellers." }
+                - { id: all, text: "Anyone may skip the fast whenever it feels hard to keep.", feedback: "The verse names sickness and travel. This widens it." }
+              unsure: "Which line names what the sources say, and no more?"
+              hint: "Watch for a line that ranks people or widens the allowance."
+          - id: agree
+            label: Agree with the passenger
+            outcome: "Now two people are judging someone who may be following an allowance. Go back and ask what the sources show."
+          - id: ask
+            label: Ask the traveller to explain themselves
+            outcome: "The traveller does not owe you an account. A report of no blame suggests you can leave the choice alone."
+
+  - id: repair
+    title: Repair a ranking
+    minutes: 3
+    blocks:
+      - type: choice
+        id: ranking
+        evidence: guided
+        prompt: "A summary says, \"The strong fasted and the weak did not.\" What is wrong with it?"
+        options:
+          - { id: rank, text: "It ranks the two groups, which neither source here does.", correct: true, feedback: "Yes. It turns two allowed courses into a contest." }
+          - { id: none, text: "Nothing, since harder actions always show the stronger faith.", feedback: "The sources shown here do not say that. Nobody's faith is measured in them." }
+          - { id: order, text: "It puts the two groups in the wrong order.", feedback: "Swapping the order would leave the ranking in place." }
+        unsure: "Look at the words \"strong\" and \"weak\". Do the sources use them?"
+        hint: "Which words do more than describe what each did?"
+      - type: safety
+        title: Health comes first
+        text: |
+          This lesson decides nobody's fasting. If fasting or going without water makes you or someone else feel unwell, tell a trusted adult straight away. For questions about your own fast, ask a parent, teacher or qualified scholar.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented travel diary. On a trip in Ramadan, Uncle Karim fasted and Aunt Huda did not. A reader wants a sentence for the family's memory book.
+      - type: choice
+        id: diary
+        evidence: independent
+        prompt: Which sentence describes both without judging either?
+        options:
+          - { id: plain, text: "Karim fasted on the road, and Huda did not; travellers may make up days later.", correct: true, feedback: "Yes. It tells what each did and what the source allows, with no ranking." }
+          - { id: praise, text: "Karim kept his fast bravely, while Huda chose the easier way for herself.", feedback: "Words like \"bravely\" and \"easier way\" make Karim the better one." }
+          - { id: wise, text: "Huda used her good sense, though Karim made the day harder than it needed to be.", feedback: "This judges Karim. Both choices are to be described fairly." }
+        unsure: "Cover the names. Can a reader tell which person the sentence admires?"
+        hint: "Which sentence gives no one extra praise or blame?"
+        retry:
+          prompt: "An invented noticeboard reports two travellers: one fasted and one postponed. Which caption is fair?"
+          options:
+            - { id: fair, text: "\"Two travellers, two courses; the second will make up the days.\"", correct: true, feedback: "Yes. It states what happened and leaves out any winner." }
+            - { id: win, text: "\"One traveller stayed faithful and one took the shortcut.\"", feedback: "\"Faithful\" and \"shortcut\" judge the second traveller." }
+            - { id: easy, text: "\"The sensible one skipped; the other one struggled for nothing.\"", feedback: "This judges the first traveller, and \"for nothing\" goes far beyond the sources." }
+
+recall:
+  - { id: is-g09.u3.l11.r1, q: "What does Qur'an 2:185 give a person who is sick or on a journey?", a: "They are to fast the same number of other days." }
+  - { id: is-g09.u3.l11.r2, q: "How did those who fasted and those who did not treat each other on journeys with Prophet Muhammad?", a: "Neither group found fault with the other." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three sentences about an invented pair of travellers: what one did, what the other did, and what the source allows. Then underline any word that praises or blames. Replace it with a plain word until neither traveller looks like the winner.

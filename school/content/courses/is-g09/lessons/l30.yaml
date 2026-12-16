@@ -1,0 +1,133 @@
+id: is-g09.u8.l30
+unit: is-g09.u8
+number: 30
+slug: words-that-pick-a-winner
+title: Words that pick a winner
+question: Which words quietly choose a winner?
+outcome:
+  id: is-g09.u8.o30
+  can: replace words that praise or blame one side with plain descriptions
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: loaded, term: loaded word, plain: "a word that adds praise or blame while seeming only to describe" }
+  - { id: descriptive, term: descriptive word, plain: "a word that says what someone holds or does, without grading it" }
+sources: ["h:bukhari-7352"]
+
+steps:
+  - id: open
+    title: Hear the lean
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented school newsletter reports on a recycling team: "The sensible members want to rinse every jar. The others still insist on skipping it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has the writer done, besides reporting two plans?
+        options:
+          - { id: lean, text: "Praised one side and made the other sound stubborn.", correct: true, feedback: "Yes. Sensible praises one group. Still insist suggests the other is slow to give up. Neither word tells us what anyone actually said." }
+          - { id: proof, text: "Shown with evidence that rinsing every jar is the better plan.", feedback: "No evidence is given. The words only sound as if the question were already answered." }
+          - { id: balance, text: "Treated both sides equally, since both of them get a sentence.", feedback: "Two sentences of equal length can still lean. Look at the words chosen for each." }
+        unsure: "Swap the two groups' plans. Which words would now sound unfair?"
+        hint: "Ask which words you could remove without losing any fact about what each group wants."
+
+  - id: read
+    title: Effort and outcome
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-7352"
+        teach: |
+          A report in Sahih al-Bukhari (number 7352), narrated by Amr ibn al-As, says that a judge who strives to reach a ruling and is right has two rewards, and a judge who strives and is wrong has one.
+        applies: |
+          The report is about a judge who makes a real effort. It does not say which side of any present question is right, or that every opinion is equally sound. Our own step: since careful effort can end in a mistake, a mistake alone does not show carelessness. So a word like careless needs evidence.
+      - type: gloss
+        term: loaded
+      - type: gloss
+        term: descriptive
+      - type: example
+        title: A worked example
+        setup: "A sentence says: \"The strict group blindly follows the old timetable.\""
+        moves:
+          - { label: Find, text: "Strict and blindly grade the group. They do not say what it does." }
+          - { label: Ask, text: "What do its members actually hold, and what reason do they give?" }
+          - { label: Rewrite, text: "One group wants to keep the old timetable, because members already know it." }
+      - type: text
+        text: |
+          Descriptive does not mean vague. Keep the difference sharp: say who holds what and why. In the rewrite, the reason must come from the people described. Do not invent a kinder reason for them than the one they gave.
+
+  - id: try
+    title: Sort the wording
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-words
+        evidence: guided
+        prompt: An invented team disagrees about when to meet. Which sentences describe, and which grade a side?
+        categories:
+          - { id: plain, label: "Describes" }
+          - { id: grade, label: "Praises or blames" }
+        items:
+          - { id: after, text: "Rami proposes meeting after lunch.", category: plain, feedback: "It says who proposes what." }
+          - { id: lazy, text: "Rami wants the easy time, naturally.", category: grade, feedback: "Easy and naturally suggest that Rami avoids effort, with nothing to show it." }
+          - { id: reason, text: "Dana says the room is free in the morning.", category: plain, feedback: "It reports a reason and says whose it is." }
+          - { id: wise, text: "Dana, as usual, has the mature answer.", category: grade, feedback: "Mature praises Dana's answer instead of stating it." }
+        hint: "Ask of each sentence: would the person named be happy to say it about themselves, and does it give a fact or a mark out of ten?"
+
+  - id: repair
+    title: Soft words can lean too
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Gentle words can pick a winner as well. Calling one side open-minded suggests that the other is closed. Calling one view the traditional one, or the modern one, may suggest which is better. Test a word by asking what it says about the other side.
+      - type: choice
+        id: soft
+        evidence: guided
+        prompt: Which change removes the lean from this line, "Mona kindly allows phones; Zaid does not"?
+        options:
+          - { id: drop, text: "\"Mona would allow phones; Zaid would not.\"", correct: true, feedback: "Yes. Kindly suggested that Zaid is unkind. The plain line says only what each would do." }
+          - { id: add, text: "\"Mona kindly allows phones; Zaid wisely does not.\"", feedback: "Now both are praised, but the reader still gets grades instead of positions and reasons." }
+          - { id: flip, text: "\"Mona carelessly allows phones; Zaid does not.\"", feedback: "This only changes which side the sentence favours." }
+        unsure: "Which word in the first line tells you something about character, not about phones?"
+        hint: "Ask what a word applied to one person suggests about the other."
+      - type: safety
+        title: When words are used to hurt
+        text: |
+          If a disagreement turns into mocking, threats or leaving someone out again and again, tell a trusted adult. You do not have to settle it or rewrite it yourself.
+
+  - id: transfer
+    title: A new sentence
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented gardening page, two members differ. Amal says the seeds should be planted this week, before the rain. Tariq says next week, when the soil is warmer.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which report of the two is fair?
+        options:
+          - { id: plain, text: "Amal favours this week because of rain; Tariq favours next week for warmer soil.", correct: true, feedback: "Yes. Each side has its plan and its reason, with no grade." }
+          - { id: eager, text: "Amal is keen to get started; Tariq would rather put the planting off.", feedback: "Keen praises and put off blames. Both reasons have also gone missing." }
+          - { id: facts, text: "Amal has noticed the rain coming; Tariq feels the soil should be warmer.", feedback: "Noticed treats Amal's point as a fact and feels treats Tariq's as a mood." }
+        unsure: "Look at the verb and the reason given to each person."
+        hint: "Ask whether both people are reported with the same kind of words."
+        retry:
+          prompt: "Another one. Two invented members differ on a poster. Sara wants a photo to catch the eye. Adam wants large text so it can be read. Which report is fair?"
+          options:
+            - { id: both, text: "Sara suggests a photo to draw the eye; Adam suggests large text for reading.", correct: true, feedback: "Yes. Same kind of wording, and each reason is kept." }
+            - { id: flashy, text: "Sara wants something flashy; Adam wants something people can use.", feedback: "Flashy blames Sara's idea and the second half praises Adam's." }
+            - { id: claim, text: "Sara thinks a photo looks nice; Adam knows text is what matters.", feedback: "Knows treats Adam as settled and thinks treats Sara as guessing." }
+
+recall:
+  - { id: is-g09.u8.l30.r1, q: "What is a loaded word?", a: "A word that adds praise or blame while seeming only to describe." }
+  - { id: is-g09.u8.l30.r2, q: "What does the report about a judge (Sahih al-Bukhari 7352) not tell us?", a: "Which side of a present disagreement is right, or that every opinion is equally sound." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the line "The strict group blindly follows the old timetable." Circle the words that grade. Under it, write a plain version that says what the group wants. Then write one gentle word that would still lean, and explain why.

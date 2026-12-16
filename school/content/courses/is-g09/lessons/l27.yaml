@@ -1,0 +1,135 @@
+id: is-g09.u7.l27
+unit: is-g09.u7
+number: 27
+slug: when-a-retelling-shifts
+title: When a retelling shifts
+question: When does a paraphrase change what was said?
+outcome:
+  id: is-g09.u7.o27
+  can: compare a quotation with a paraphrase and name what was lost, added or made stronger
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: quotation, term: quotation, plain: "someone's words given as they said them" }
+  - { id: paraphrase, term: paraphrase, plain: "the same meaning put in other words" }
+  - { id: limit, term: limit, plain: "a word that narrows a claim, such as some, might, if or one day" }
+sources: ["h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: Two versions
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ms Dalia, an invented librarian, writes on the desk: "Please do not worry if a book is one day late." Later Sami tells a friend: "Ms Dalia said late books are fine."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Has Sami's version kept what Ms Dalia said?
+        options:
+          - id: widened
+            text: No. It stretches one day into any amount of lateness.
+            correct: true
+            feedback: "Yes. The limit of one day is gone, so the claim now covers far more."
+          - id: same
+            text: Yes. Both say that lateness is nothing to worry about.
+            feedback: "Read the limit in the desk note. Would a book three weeks late be covered by it?"
+          - id: reversed
+            text: No. It says the opposite of what she wrote.
+            feedback: "It points the same way, towards not worrying. The change is in how much it covers."
+        unsure: "Try the two sentences on a book that is a month late."
+        hint: "Ask which cases each sentence covers."
+
+  - id: read
+    title: Keeping the shape
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Paraphrase is useful: it can make hard words plain. It goes wrong when it drops a limit, adds a reason or a judgement, or makes a gentle point sound like an order. A careful paraphrase lets the first speaker say: yes, that is what I meant.
+
+          When you can, give the quotation itself. When you cannot, say that the words are yours and name who said the original, so a reader can compare.
+      - type: gloss
+        term: quotation
+      - type: gloss
+        term: paraphrase
+      - type: gloss
+        term: limit
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: A retelling to look at
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          Saying what is good includes passing on what someone meant, without making it bigger. That is our own step.
+      - type: text
+        text: |
+          That sentence is itself our retelling, so it has no quotation marks. A further retelling that says only "the report tells us to stay silent" would drop the other choice, saying what is good, and lose the neighbour and the guest.
+      - type: example
+        title: A worked example
+        setup: "A coach says: \"Some of you may need extra practice before Saturday.\""
+        moves:
+          - { label: Paraphrase, text: "\"Coach says we all need extra practice.\"" }
+          - { label: Compare who, text: "\"Some of you\" became \"we all\"." }
+          - { label: Compare certainty, text: "\"May need\" became \"need\"." }
+          - { label: Repair, text: "\"Coach says some players may need extra practice.\"" }
+
+  - id: try
+    title: Compare
+    minutes: 6
+    blocks:
+      - type: sort
+        id: compare
+        evidence: guided
+        prompt: "The original: \"If it rains heavily, we might move the fair indoors.\" Sort each retelling."
+        categories:
+          - { id: keeps, label: "Keeps the meaning" }
+          - { id: changes, label: "Changes the meaning" }
+        items:
+          - { id: a, text: "\"The fair may go indoors if there is heavy rain.\"", category: keeps, feedback: "The condition and the uncertainty are both still there." }
+          - { id: b, text: "\"The fair is moving indoors.\"", category: changes, feedback: "The condition and the \"might\" have gone, so a possibility has become a fact." }
+          - { id: c, text: "\"If it rains at all, the fair goes indoors.\"", category: changes, feedback: "\"Heavily\" became \"at all\", and \"might\" became certain." }
+          - { id: d, text: "\"Heavy rain could mean an indoor fair.\"", category: keeps, feedback: "Different words, same condition and same level of certainty." }
+        hint: "For each, ask: under what condition, and how sure?"
+
+  - id: transfer
+    title: Repair a retelling
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Noor's teacher says: "I think this draft is clearer than your last one, though the ending still needs work." Noor's friend later tells others: "The teacher says Noor's draft is excellent."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which retelling is faithful?
+        options:
+          - id: faithful
+            text: The teacher thinks the draft is clearer than the last, but the ending needs work.
+            correct: true
+            feedback: "Yes. The comparison, the teacher's \"I think\" and the unfinished ending all survive."
+          - id: praise
+            text: The teacher thinks the draft is very good now, and much better than before.
+            feedback: "\"Clearer than the last one\" does not mean very good, and the part about the ending has been dropped."
+          - id: fault
+            text: The teacher says the ending is weak and needs a lot of work before anyone reads it.
+            feedback: "This keeps only the fault and makes it harsher. The progress the teacher noticed is missing."
+        unsure: "List the parts of the teacher's sentence. Which retelling has all of them?"
+        hint: "Ask what would be missing, added or made stronger in each one."
+        retry:
+          prompt: "A shop notice says, \"We usually close at six, except on Fridays.\" Which retelling is faithful?"
+          options:
+            - { id: kept, text: "The shop normally shuts at six, but Fridays are different.", correct: true, feedback: "Yes. \"Usually\" and the Friday exception are both kept." }
+            - { id: always, text: "The shop shuts at six every day of the week.", feedback: "The exception and the word \"usually\" have gone." }
+            - { id: friday, text: "The shop shuts later than six on Fridays.", feedback: "The notice says Fridays differ. It does not say whether they are later or earlier." }
+
+recall:
+  - { id: is-g09.u7.l27.r1, q: "Name three ways a paraphrase can change what was said.", a: "It can drop a limit, add a reason or judgement, or make a claim stronger or surer than it was." }
+  - { id: is-g09.u7.l27.r2, q: "Why is a retelling of a report not put in quotation marks here?", a: "Because it is our own words, not the exact words or a translation. Marks would suggest it is exact." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write this sentence: "Some members might be late if the rain continues." Under it, write one faithful paraphrase and one that changes the meaning. Circle every limit word in the first sentence and draw a line to the matching word in your faithful version.

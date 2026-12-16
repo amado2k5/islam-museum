@@ -1,0 +1,173 @@
+id: is-g09.u1.l3
+unit: is-g09.u1
+number: 3
+slug: not-a-survey
+title: Not a survey
+question: What is consensus, and what does it need?
+outcome:
+  id: is-g09.u1.o3
+  can: state what consensus is in Sunni legal theory and why a survey of opinion is not consensus
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: consensus, term: "consensus (ijma')", plain: "agreement of all the qualified scholars of a time, after Prophet Muhammad, on a religious matter" }
+  - { id: mujtahid, term: mujtahid, plain: "a scholar qualified to work out rulings from the sources" }
+  - { id: survey, term: survey, plain: "a count of what a chosen group of people say they think" }
+sources: ["q:4:59", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A large majority
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented site asks its visitors a religious question. A banner then announces: "9 out of 10 agree. There is consensus!"
+
+          Hamza shares a room with a calculator and a doubt. The numbers are real. Is the word right?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect consensus to require in Islamic legal theory?
+        options:
+          - id: scholars
+            text: Agreement among qualified scholars, not a count of visitors.
+            correct: true
+            feedback: "That is the idea to test as you read. Notice also how many of the scholars it asks for."
+          - id: most
+            text: A very large share of all Muslims who answer.
+            feedback: "Keep your answer in mind. Check who is counted in the definition, and whether \"most\" is enough."
+          - id: one
+            text: A clear answer from one respected scholar.
+            feedback: "A respected scholar's view carries weight, but consensus is a word for agreement. Read the definition."
+        unsure: "Think about who would be asked whether a bridge is safe. Would it be everyone who passed by?"
+        hint: "The word means agreement. The question is whose."
+
+  - id: read
+    title: Whose agreement, and on what
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: consensus
+      - type: gloss
+        term: mujtahid
+      - type: text
+        text: |
+          In the language of legal theory, consensus is the agreement of *all* the mujtahids of the Muslim community, after the time of Prophet Muhammad, on a religious matter.
+
+          The museum's record says that the majority of Sunnis hold that only the agreement of mujtahids forms it. The opinion of others is not counted for this purpose.
+      - type: text
+        text: |
+          It is not a free vote among scholars either. Every consensus has to rest on a text or on analogy, even if that basis is hard to see.
+
+          Scholars also distinguish its strength. It is a definitive proof when recognised scholars agree that it really is a consensus. Where they differ about that, for example over a "silent" consensus, where some scholars spoke and others said nothing, it is not treated as definitive. Some even doubted that a consensus could be reliably passed on.
+      - type: source
+        ref: "q:4:59"
+        teach_heading: Where disputes go
+        teach: |
+          The verse tells believers that if they dispute about a matter, they are to refer it to Allah and the messenger, if they truly believe in Allah and the Last Day.
+        applies: |
+          Our own link: consensus is not a way around the sources, since it must rest on them.
+      - type: more
+        title: A further limit
+        text: "The museum's record says consensus is not used to prove the things its own authority depends on, such as the existence of God and the message of Prophet Muhammad."
+        source: "w:museum-records"
+      - type: gloss
+        term: survey
+      - type: example
+        title: "A worked example: testing a claim"
+        setup: "A speaker says, \"There is consensus, because every scholar I have read agrees.\""
+        moves:
+          - { label: Who is counted, text: "Only the scholars this speaker has read, not all the mujtahids of a time." }
+          - { label: What is missing, text: "Knowledge of whether any qualified scholar disagreed, and a recognised report that it is a consensus." }
+          - { label: A fairer sentence, text: "\"The scholars I have read agree.\"" }
+
+  - id: try
+    title: Sort the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: "Going by the definition, does each feature fit consensus?"
+        categories:
+          - { id: fits, label: Fits the definition }
+          - { id: not, label: Does not fit }
+        items:
+          - { id: i1, text: "All the qualified scholars of a time agree on the matter.", category: fits, feedback: "This is the heart of the definition." }
+          - { id: i2, text: "Most people who answered an online poll agree.", category: not, feedback: "A poll counts whoever answered, not the mujtahids, and most is not all." }
+          - { id: i3, text: "The agreement rests on a text or on analogy.", category: fits, feedback: "The record says every consensus has such a basis." }
+          - { id: i4, text: "A large crowd agrees without pointing to any basis.", category: not, feedback: "Neither the people counted nor the basis fits." }
+        hint: "Check two things: whose agreement, and what it rests on."
+
+  - id: repair
+    title: Say what you know
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "Many", "most" and "all the qualified scholars" are different claims. If you only know that many agree, say "many". The word consensus carries much more weight, and you should not borrow it.
+      - type: choice
+        id: better
+        evidence: guided
+        prompt: Which sentence should replace the banner "9 out of 10 agree. There is consensus!"?
+        options:
+          - id: honest
+            text: "\"9 in 10 visitors who answered agreed. This is not a consensus of scholars.\""
+            correct: true
+            feedback: "Yes. It states what was counted and does not claim more."
+          - id: soft
+            text: "\"9 in 10 agree, so there is nearly a consensus.\""
+            feedback: "Visitors are not the people whose agreement is in question, so their number does not bring a consensus nearer."
+          - id: deny
+            text: "\"9 in 10 agree, so scholars must disagree.\""
+            feedback: "The poll says nothing about scholars either way."
+        unsure: "What exactly was counted?"
+        hint: "Name who was counted, and ask whether they are the ones in the definition."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented school magazine, a writer says: "Three well-known scholars agree on this question, so it is settled by consensus. No need to look further."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best correction?
+        options:
+          - id: three
+            text: Three scholars agreeing is not shown to be agreement of all the mujtahids.
+            correct: true
+            feedback: "Yes. Their view may be strong and worth reading. The article has not shown a consensus."
+          - id: wrong
+            text: Three scholars agreeing shows that their answer is probably mistaken.
+            feedback: "Nothing suggests that. The problem is the word used for their agreement, not their answer."
+          - id: public
+            text: The writer should poll readers to see whether they also agree.
+            feedback: "Readers' agreement would not make it a consensus of mujtahids."
+        reason:
+          prompt: What further thing does consensus need, besides agreement of the qualified?
+          options:
+            - { id: basis, text: "A basis in a text or analogy.", correct: true, feedback: "Right. The agreement is not meant to float free of the sources." }
+            - { id: fame, text: "Fame of the scholars who agree.", feedback: "Being well known is not part of the definition." }
+            - { id: vote, text: "Approval by a public vote.", feedback: "A public vote is not part of the definition." }
+        unsure: "Compare \"three\" with the word \"all\"."
+        hint: "Ask how many mujtahids the article has accounted for."
+        retry:
+          prompt: "A flyer says: \"Everyone at our event agreed, so this is now the consensus.\" What is the best correction?"
+          options:
+            - { id: group, text: "The agreement of those present is not the agreement of all qualified scholars.", correct: true, feedback: "Yes. It tells you about one gathering only." }
+            - { id: ok, text: "It is a consensus, since not one person present disagreed.", feedback: "Unanimity in one room is not the definition." }
+            - { id: large, text: "It becomes a consensus once the event is large enough.", feedback: "Size does not turn an audience into the mujtahids of a time." }
+
+recall:
+  - { id: is-g09.u1.l3.r1, q: "What is consensus in Sunni legal theory?", a: "The agreement of all the mujtahids of the community, after the time of Prophet Muhammad, on a religious matter. It rests on a text or analogy." }
+  - { id: is-g09.u1.l3.r2, q: "Why is a survey not consensus?", a: "It counts the people who answered, not all the qualified scholars, and it shows no basis in the sources." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes labelled "Survey" and "Consensus". In each, write who is counted, how many of them must agree, and what the agreement rests on, if anything. Then rewrite the invented banner "9 out of 10 agree. There is consensus!" as an honest sentence.

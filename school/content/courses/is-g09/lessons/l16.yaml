@@ -1,0 +1,195 @@
+id: is-g09.u4.l16
+unit: is-g09.u4
+number: 16
+slug: four-schools-without-ranking
+title: Describe, do not rank
+question: How do you describe four schools without ranking them?
+outcome:
+  id: is-g09.u4.o16
+  can: rewrite a sentence that ranks schools as a description that names a feature and who says it
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: ranking
+  term: ranking
+  plain: putting things in order from better to worse
+- id: description
+  term: description
+  plain: saying what something is or does, and who says so, without a verdict
+sources:
+- h:bukhari-7352
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'In an invented study group, someone posts: "The Hanafi school came first, so it is the best one." Another replies: "No, the Hanbali school sticks closest to texts, so it wins."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do the two posts have in common?
+    options:
+    - id: facts
+      text: Both state only facts that no one could question.
+      feedback: Each post moves from a feature to a winner. Look at the word "so".
+    - id: leap
+      text: Both move from one feature of a school to a verdict that it is better.
+      feedback: Yes. A date or a method is offered, then a winner is declared.
+      correct: true
+    - id: same
+      text: Both say that the two schools are identical.
+      feedback: They disagree about which school wins.
+    unsure: Find the word in each post that turns a fact into a winner.
+    hint: Split each post into the part before "so" and the part after.
+- id: read
+  title: Read and compare
+  minutes: 7
+  blocks:
+  - type: source
+    ref: h:bukhari-7352
+    teach: A report in Sahih al-Bukhari (number 7352), narrated by Amr ibn al-As, says that a judge who strives to reach a ruling and is right has two rewards, and one who strives and is wrong has one reward.
+    applies: 'Our own use: it shows that honest effort can be valued even when a judgement misses. The report speaks of a judge. It does not say which school is right, or that every view is equally right.'
+  - type: gloss
+    term: ranking
+  - type: gloss
+    term: description
+  - type: text
+    text: Here are four features found in the Islam Museum's records. The scholar Ahmad Amin calls the Hanafi school the widest of the schools in its use of personal opinion. He names public interest among the Maliki school's tools. Al-Shafi'i is credited with defining and ranking the sources. An editor who follows the Hanbali school writes that it puts texts first and follows the Companions.
+  - type: text
+    text: 'These are features, not prizes. Coming earlier in time does not make a school better. The leading jurists also learnt from one another: al-Shafi''i studied with Malik.'
+  - type: example
+    title: A worked example
+    setup: Our own rewrite of "The Shafi'i school is the most logical."
+    moves:
+    - label: Find the verdict
+      text: '"Most logical" ranks it above the others.'
+    - label: Find a feature
+      text: Al-Shafi'i worked on defining and ordering the sources.
+    - label: Name the source
+      text: The Islam Museum's records report this.
+    - label: Rewrite
+      text: '"The Shafi''i school is known for al-Shafi''i''s work on ordering the sources of law."'
+  - type: more
+    title: Who is speaking matters
+    text: The Hanbali description comes from an editor who follows that school, so say that when you quote it. The other features also come from particular writers. Questions about your own practice go to a parent, a teacher or a qualified scholar.
+    source: w:museum-records
+- id: try
+  title: Rank or describe?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: rank
+    evidence: guided
+    prompt: Our own sentences. Which ones rank and which describe?
+    categories:
+    - id: rank
+      label: Ranks the schools
+    - id: desc
+      label: Describes a feature
+    items:
+    - id: a
+      text: The Maliki school is superior because Madinah was its home.
+      category: rank
+      feedback: '"Superior" is a verdict. The home city is a fact offered to support it.'
+    - id: b
+      text: Malik taught in Madinah, and the Maliki school carries his name.
+      category: desc
+      feedback: It says what and who, with no better or worse.
+    - id: c
+      text: The Hanafi school is the only one that really thinks.
+      category: rank
+      feedback: '"Only" and "really" put the other schools below.'
+    - id: d
+      text: An editor who follows the Hanbali school writes that it puts texts first.
+      category: desc
+      feedback: It names the feature and who says it.
+    after: A description can mention a strength. It names who sees it and does not turn it into a winner.
+    hint: 'Ask of each sentence: does it place one school above another?'
+- id: repair
+  title: Repair the first post
+  minutes: 3
+  blocks:
+  - type: text
+    text: The first post said the Hanafi school came first, so it is the best. Abu Hanifa was born before the other three scholars. That is a fact about time.
+  - type: choice
+    id: repair-post
+    evidence: guided
+    prompt: Which rewrite keeps the fact and drops the verdict?
+    options:
+    - id: first
+      text: Abu Hanifa was born first of the four, so his school is the strongest.
+      feedback: It is the same verdict with new words.
+    - id: equal
+      text: All four are exactly the same, so their dates do not matter.
+      feedback: They have different features and histories. Fairness does not mean erasing them.
+    - id: time
+      text: Abu Hanifa was born before the other three scholars; the Hanafi school carries his name.
+      feedback: Yes. Order in time is stated, and no order of merit is added.
+      correct: true
+    unsure: Which sentence tells you when, without telling you who wins?
+    hint: Check what comes after the date.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'An invented exhibition guide says: "Of two schools of painting, the older one is plainly the greater. Its artists used fewer colours."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which rewrite is a fair description?
+    options:
+    - id: desc
+      text: According to the guide, the older school used fewer colours.
+      feedback: Yes. It states the feature and who says it, and drops the verdict.
+      correct: true
+    - id: flip
+      text: The newer school is plainly the greater, since it used more colours.
+      feedback: The winner changed, but it is still a ranking.
+    - id: soft
+      text: The older school is probably a little greater.
+      feedback: A softer verdict is still a verdict.
+    unsure: Remove every word that says which is better. What is left?
+    hint: Look for words of praise that compare.
+    reason:
+      prompt: What did you keep?
+      options:
+      - id: kept
+        text: The checkable feature and the name of who states it.
+        feedback: Right.
+        correct: true
+      - id: age
+        text: The verdict, because age settles quality.
+        feedback: Age tells you when, not how good.
+      - id: none
+        text: Nothing, because any comparison is unfair.
+        feedback: Comparing features is fine. Declaring a winner is the step to notice.
+    retry:
+      prompt: Another one. "The northern library's catalogue is the best because it was made first." Which is a description?
+      options:
+      - id: made
+        text: The northern library's catalogue was made before the others.
+        feedback: Yes. It states order in time and nothing about merit.
+        correct: true
+      - id: best
+        text: The northern catalogue is the finest of them all.
+        feedback: This is pure ranking.
+      - id: worse
+        text: The later catalogues are poor copies.
+        feedback: This ranks them too, and adds a claim the sentence gave no support for.
+recall:
+- id: is-g09.u4.l16.r1
+  q: How can you describe a school without ranking it?
+  a: Name a feature, say who reports it, and add no verdict of better or worse.
+- id: is-g09.u4.l16.r2
+  q: What does the report in Bukhari 7352 not tell you?
+  a: It does not say which school is right, or that all views are equally right. It speaks of a judge who strives.
+paper:
+  title: Without a screen
+  text: Write one ranking sentence about two invented schools of cooking. Underline the words that rank. Rewrite it with one feature and the name of who says it.

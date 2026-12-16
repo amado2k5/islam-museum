@@ -1,0 +1,131 @@
+id: is-g09.u8.l31
+unit: is-g09.u8
+number: 31
+slug: what-each-side-rests-on
+title: What each side rests on
+question: What does each side rest on?
+outcome:
+  id: is-g09.u8.o31
+  can: set two positions side by side with what each rests on, marking what a source does not say
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: rests-on, term: rests on, plain: "the text, reason or fact that a side gives to support what it holds" }
+  - { id: not-given, term: not given, plain: "what you write when your source does not say something" }
+sources: ["h:bukhari-946", "h:bukhari-1947"]
+
+steps:
+  - id: open
+    title: One side has no reason yet
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented note says: "Maya wants the fair on Saturday because more families are free. Omar wants Sunday." You are asked to make a table of both reasons.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What goes in Omar's reason box?
+        options:
+          - { id: none, text: "Not given, with a note to ask Omar.", correct: true, feedback: "Yes. The note gives Omar's choice and no reason. An honest table shows the gap." }
+          - { id: guess, text: "He is probably busy with something on Saturday.", feedback: "That may be so, but it is your guess. A reader would take it as Omar's reason." }
+          - { id: empty, text: "He has no good reason, so the box stays blank.", feedback: "A note that leaves out a reason does not show that there is none." }
+        unsure: "What does the note actually say about Omar?"
+        hint: "Ask where each thing in the table came from."
+
+  - id: read
+    title: Two reports, side by side
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-946"
+        teach: |
+          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. Some prayed on the road, saying delay was not what he had wanted of them. Others waited. He did not blame any of them.
+        applies: |
+          The first group's reason is in the report. That the second group kept to the wording is our reading of what they did.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach: |
+          A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik, says that on journeys with Prophet Muhammad, those who fasted did not find fault with those who did not, and the other way round.
+        applies: |
+          It shows that neither group blamed the other. It does not give each person's reason. It is not advice about your own fasting: ask a parent, teacher or qualified scholar.
+      - type: gloss
+        term: rests-on
+      - type: gloss
+        term: not-given
+      - type: example
+        title: A worked example
+        setup: "A table for the report about the afternoon prayer."
+        moves:
+          - { label: Prayed on the road, text: "Rests on: their understanding that Prophet Muhammad had not wanted them to delay the prayer. In the report." }
+          - { label: Waited, text: "Rests on: the wording of the instruction. Our reading, so we label it." }
+
+  - id: try
+    title: Check the table
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-source
+        evidence: guided
+        prompt: A table draws on the two reports above. Which entries does a report say, and which would the writer be adding?
+        categories:
+          - { id: said, label: "A report says it" }
+          - { id: added, label: "The writer would be adding it" }
+        items:
+          - { id: meant, text: "Those who prayed on the road said delay was not what he had wanted of them.", category: said, feedback: "Report 946 says this." }
+          - { id: fear, text: "Those who waited were afraid of being blamed.", category: added, feedback: "Report 946 says they waited. It says nothing about fear." }
+          - { id: fault, text: "Travellers who fasted did not find fault with those who did not.", category: said, feedback: "Report 1947 says this." }
+          - { id: tired, text: "Those who did not fast were the more tired travellers.", category: added, feedback: "Report 1947 gives no one's condition or reason." }
+        hint: "Ask of each entry: can I point to where a report says this?"
+
+  - id: repair
+    title: Different kinds of difference
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Side by side does not mean equal in every way. One side may give a text, another a practical reason. Name what each gives, and let the reader see it. Two reports that record no blame do not show that every disagreement is like these.
+      - type: choice
+        id: kinds
+        evidence: guided
+        prompt: A writer says, "Since neither group was blamed in these reports, no view can ever be mistaken." What is wrong?
+        options:
+          - { id: over, text: "It stretches two particular cases to cover every view.", correct: true, feedback: "Yes. Each report speaks of one situation. Neither says that no view can be wrong." }
+          - { id: none, text: "Nothing, because two reports are enough to make a rule for all.", feedback: "Two accounts of particular situations do not state a general rule about every view." }
+          - { id: false, text: "The reports say that one group in each case really was wrong.", feedback: "Neither report says that. They record that no blame was given or found." }
+        unsure: "How many situations do the reports describe? How many does the sentence claim?"
+        hint: "Ask how far the source reaches and how far the sentence reaches."
+
+  - id: transfer
+    title: A new table
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented club members differ. Huda says the meeting should be online, because two members live far away. Bilal says it should be in the hall, because the models to be judged cannot be moved.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which pair of table rows is fair?
+        options:
+          - { id: both, text: "Online: two members live far away. Hall: the models cannot be moved.", correct: true, feedback: "Yes. Each side has the reason it gave, in the same kind of wording." }
+          - { id: thin, text: "Online: two members live far away. Hall: Bilal likes meeting in person.", feedback: "Bilal gave the models as his reason. This swaps it for a weaker one." }
+          - { id: rich, text: "Online: travel is costly and unfair to some. Hall: the models stay.", feedback: "Cost and unfairness were not said. One side has been strengthened and the other cut short." }
+        unsure: "Compare each row with what that person actually said."
+        hint: "Ask whether each side's own reason appears, with nothing added or removed."
+        retry:
+          prompt: "Another one. Zara wants the poster in blue because it matches the hall. Idris wants it in yellow and gives no reason. Which rows are fair?"
+          options:
+            - { id: gap, text: "Blue: matches the hall. Yellow: reason not given.", correct: true, feedback: "Yes. It shows the gap honestly, and someone can ask Idris." }
+            - { id: fill, text: "Blue: matches the hall. Yellow: easier to notice.", feedback: "Idris did not say this. It is the writer's guess." }
+            - { id: cut, text: "Blue: matches the hall. Yellow: left out, as there is no reason.", feedback: "Leaving out a side hides that the disagreement exists." }
+
+recall:
+  - { id: is-g09.u8.l31.r1, q: "What do you write when a source gives a side's choice but no reason?", a: "That the reason is not given. You can say whom to ask, but you do not invent one." }
+  - { id: is-g09.u8.l31.r2, q: "What does Sahih al-Bukhari 1947 record about travellers who fasted and those who did not?", a: "Neither group found fault with the other. It does not give each person's reason." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with two rows, one for each group in Sahih al-Bukhari 946. Columns: what they did, what it rests on, and whether the report says so or it is your reading.

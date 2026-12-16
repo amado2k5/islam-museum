@@ -1,0 +1,141 @@
+id: is-g09.u5.l20
+unit: is-g09.u5
+number: 20
+slug: stop-and-consult
+title: Stop, then ask together
+question: When is it time to stop arguing and to consult?
+outcome:
+  id: is-g09.u5.o20
+  can: notice when an argument has stopped helping and turn it into a shared question to consult about
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: consult, term: consult, plain: "to seek views or advice together before deciding" }
+  - { id: recitation, term: recitation, plain: "here, reading the Qur'an aloud" }
+sources: ["q:49:11", "q:42:38", "h:bukhari-2410"]
+
+steps:
+  - id: open
+    title: The same words again
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two members of an invented history club argue about which of two dates belongs on a display. Each has said the same thing four times. Now one says, "You are just hopeless with dates."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most useful next move?
+        options:
+          - id: pause
+            text: Pause, agree what the question is, and check it with others.
+            correct: true
+            feedback: "Yes. Repeating has added nothing, and the talk has turned to the person. A shared question gives it somewhere to go."
+          - id: fifth
+            text: Say the same point a fifth time, more slowly and much more firmly.
+            feedback: "The point has already been heard. Saying it again adds no new evidence."
+          - id: winner
+            text: Count who spoke more, and print that member's date on the display.
+            feedback: "Speaking more does not show which date is right. A date needs a source."
+        unsure: "What has changed between the first and the fourth time?"
+        hint: "Ask whether anything new has entered the talk, and whom it is now about."
+
+  - id: read
+    title: Three sources
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:49:11"
+        teach_heading: No mocking
+        teach: |
+          This verse tells believers that one group must not mock another, who may be better than they are, and it says the same of women. They must not defame one another or insult one another with nicknames. It calls those who do not repent wrongdoers.
+        applies: |
+          Once an argument turns into mockery, that part has to stop, whoever is right about the question.
+      - type: source
+        ref: "q:42:38"
+        teach_heading: Affairs by counsel
+        teach: |
+          This verse describes those who answer their Lord: they keep up worship, their affairs are a matter of counsel among them, and they spend from what God has given them.
+        applies: |
+          Using counsel to settle a club's quarrel is our own step from this description.
+      - type: source
+        ref: "h:bukhari-2410"
+        teach_heading: Two recitations
+        teach: |
+          A report in Sahih al-Bukhari (number 2410), narrated by Abd Allah ibn Masud, tells of a man who heard another *recite* a verse differently from what he had heard. Prophet Muhammad told them that both were right. A narrator adds, as what he thinks was also said, that they should not differ, since people before them differed and were ruined.
+        applies: |
+          This was about reciting the Qur'an. It does not say that both sides of every quarrel are right.
+      - type: text
+        text: |
+          Here are signs of our own that it is time to *consult*: points are only being repeated; the talk has turned to persons; or neither side has the knowledge needed. Then write one question both accept, and take it to someone who can help.
+      - type: gloss
+        term: recitation
+      - type: gloss
+        term: consult
+      - type: example
+        title: A worked example
+        setup: "Quarrel: \"Your date is wrong!\" \"No, yours is!\""
+        moves:
+          - { label: Stop, text: "\"We are repeating ourselves. Let's pause.\"" }
+          - { label: Shared question, text: "\"What year does a trustworthy source give, and why do our two differ?\"" }
+          - { label: Whom to ask, text: "The librarian, with both sources in hand." }
+
+  - id: try
+    title: Sort the signs
+    minutes: 4
+    blocks:
+      - type: sort
+        id: signs
+        evidence: guided
+        prompt: "Use the lesson's three signs. Is it time to stop and consult, or is the talk still moving?"
+        categories:
+          - { id: stop, label: Stop and consult }
+          - { id: go, label: Still moving }
+        items:
+          - { id: m1, text: "One side brings a source the other has not seen, and they read it together.", category: go, feedback: "Something new has arrived and both are looking at it." }
+          - { id: m2, text: "Both have given the same two sentences three times.", category: stop, feedback: "Points are only being repeated." }
+          - { id: m3, text: "Someone starts using a mocking nickname.", category: stop, feedback: "The talk has turned to the person, and the mocking itself must end." }
+          - { id: m4, text: "\"I had not thought of that reason. Let me answer it.\"", category: go, feedback: "A new reason is being weighed." }
+          - { id: m5, text: "Both admit that neither knows what the source's old words mean.", category: stop, feedback: "The knowledge needed is missing. Ask someone who has it." }
+        hint: "Ask of each: repeating, personal, or missing knowledge?"
+
+  - id: fresh
+    title: A new quarrel
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Two invented pupils argue over how a passage in an old poem should be read aloud. Each says a teacher read it their way. They have begun to say the other is "not listening, as usual".
+      - type: choice
+        id: question
+        evidence: independent
+        prompt: Which shared question would help them consult?
+        options:
+          - id: both
+            text: "\"Are both readings accepted for this passage, and how would we know?\""
+            correct: true
+            feedback: "Yes. It assumes no winner, and someone who knows the poem can answer it."
+          - id: whose
+            text: "\"Will you tell my partner that my teacher's reading is the right one?\""
+            feedback: "This asks an adviser to take your side. It already assumes the answer."
+          - id: person
+            text: "\"Which of the two of us is worse at listening to other people?\""
+            feedback: "This keeps the quarrel about persons and leaves the poem out."
+        unsure: "Which question could either pupil have written?"
+        hint: "Look for what each question already takes for granted."
+        retry:
+          prompt: "Two invented teammates keep repeating whether practice was moved. Which shared question helps?"
+          options:
+            - { id: notice, text: "\"What does the latest notice say about the time of practice?\"", correct: true, feedback: "Yes. It points to something both can check, without naming a winner." }
+            - { id: blame, text: "\"Why does my teammate always get the times wrong?\"", feedback: "It blames before anything is checked." }
+            - { id: vote, text: "\"Can we agree that the one who is surer is right?\"", feedback: "Being sure does not move a practice. The notice or the organiser can say." }
+
+recall:
+  - { id: is-g09.u5.l20.r1, q: "Name the three signs this lesson gives that it is time to consult.", a: "Points are only repeated, the talk has turned to persons, or neither side has the knowledge needed. They are the lesson's own signs." }
+  - { id: is-g09.u5.l20.r2, q: "In the report about two recitations, what did Prophet Muhammad say, and what was it about?", a: "He told them both were right. It was about reciting a verse of the Qur'an, not about every quarrel." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write an invented quarrel of four short lines. Circle the line where it stopped helping and name the sign: repeating, personal or missing knowledge. Below it, write one question that both people could have written, and whom they could ask. Check that the question does not already contain an answer.

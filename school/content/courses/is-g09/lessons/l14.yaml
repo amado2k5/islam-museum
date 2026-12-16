@@ -1,0 +1,202 @@
+id: is-g09.u4.l14
+unit: is-g09.u4
+number: 14
+slug: abu-hanifa-and-malik
+title: Kufa and Madinah
+question: Who were Abu Hanifa and Malik, and where did they teach?
+outcome:
+  id: is-g09.u4.o14
+  can: place Abu Hanifa and Malik ibn Anas in time and city, saying which dates are uncertain
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: eponym
+  term: eponym
+  plain: the person whose name a school or place carries
+- id: circa
+  term: circa
+  plain: 'about: used before a date that is not known exactly'
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'You are preparing two name cards for an invented class exhibition. One card says Abu Hanifa and one says Malik ibn Anas. A pupil has already written on both: "Founder. Born exactly in the year I looked up. Wrote all the school''s law books."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which part of the pupil's note would you check first, and why?
+    options:
+    - id: founder
+      text: The word "Founder", since a school cannot have a person's name.
+      feedback: Both schools do carry these names. The harder questions are about dates and books.
+    - id: dates
+      text: The exact birth year, since early dates can be reported differently.
+      feedback: A good instinct. One of these two men has several reported birth years.
+      correct: true
+    - id: nothing
+      text: Nothing, since a famous scholar's details are always certain.
+      feedback: Fame and certainty are different things. Records can disagree about well-known people.
+    unsure: How would someone in the second century of the Islamic calendar have recorded a birth?
+    hint: Which kind of detail is hardest to fix long afterwards?
+- id: read
+  title: Read about two teachers
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: eponym
+  - type: gloss
+    term: circa
+  - type: text
+    text: '*Abu Hanifa* (al-Nu''man ibn Thabit) lived in Kufa, in Iraq, and traded in a kind of silk cloth. He studied law with Hammad ibn Abi Sulayman, and after Hammad''s death became Kufa''s foremost authority on it. He taught private pupils and was never a judge. He was born about 80 AH (circa 699 CE) and died in 150 AH (767 CE), in prison in Baghdad. Accounts of why he was imprisoned differ.'
+  - type: text
+    text: An encyclopaedia article in the Islam Museum's records says he wrote no legal works himself. His views reach us through pupils' books, such as those of Abu Yusuf and al-Shaybani.
+  - type: text
+    text: '*Malik ibn Anas* was born in Madinah, studied with its scholars and taught there until he died in 179 AH (795 CE). His book is the *Muwatta*, and the Maliki school carries his name. His birth is often given as 93 AH, about 711 CE, but other reports give years from 90 to 98.'
+  - type: example
+    title: A worked example
+    setup: Our own example of writing one line for a name card about Malik.
+    moves:
+    - label: Place
+      text: Born and taught in Madinah.
+    - label: Birth
+      text: Circa 711 CE; reports differ.
+    - label: Death
+      text: 179 AH, 795 CE, in Madinah.
+    - label: Work
+      text: The Muwatta.
+  - type: more
+    title: A report about the caliph
+    text: The historian al-Dhahabi passes on an account that the caliph al-Mansur meant to have Malik's books copied and sent to the provinces for people to follow. Malik advised him to leave the people of each land with what they had chosen. It is a report passed on by later writers, so present it that way.
+    source: w:museum-records
+  - type: more
+    title: About AH and CE
+    text: AH counts years from the Hijrah. CE is the common calendar. Because the two years are different lengths, converting one year to the other can be off by one.
+    source: w:museum-records
+- id: try
+  title: Which card gets it?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: cards
+    evidence: guided
+    prompt: Put each statement on the right card, using what you read.
+    categories:
+    - id: ah
+      label: Abu Hanifa
+    - id: mk
+      label: Malik
+    - id: both
+      label: Both
+    items:
+    - id: a
+      text: Taught in Kufa.
+      category: ah
+      feedback: Kufa, in Iraq, was Abu Hanifa's city.
+    - id: m
+      text: His book is called the Muwatta.
+      category: mk
+      feedback: The Muwatta is Malik's work.
+    - id: b
+      text: A Sunni school of law carries his name.
+      category: both
+      feedback: The Hanafi and Maliki schools are each named after one of them.
+    - id: p
+      text: Taught in Madinah until his death.
+      category: mk
+      feedback: Malik taught in Madinah, where he was born.
+    - id: j
+      text: Died in prison in Baghdad.
+      category: ah
+      feedback: This is what is reported of Abu Hanifa; why he was held is told differently.
+    after: The two lived at the same time for many years, in different cities.
+    hint: 'Start with the city: one card belongs to Iraq, one to Arabia.'
+- id: repair
+  title: Repair the note
+  minutes: 3
+  blocks:
+  - type: text
+    text: The pupil wrote that each man "wrote all the school's law books". Look back at what you read about Abu Yusuf and al-Shaybani.
+  - type: choice
+    id: repair-note
+    evidence: guided
+    prompt: Which sentence repairs the note about Abu Hanifa?
+    options:
+    - id: all
+      text: He wrote every Hanafi law book himself before he died.
+      feedback: 'The article says the opposite: it says he wrote no legal works himself.'
+    - id: nothing
+      text: Nobody knows anything about his views, because he wrote no law books.
+      feedback: His views are known through pupils' books.
+    - id: pupils
+      text: His legal views reach us through books by pupils such as Abu Yusuf and al-Shaybani.
+      feedback: Yes. It says where the knowledge comes from.
+      correct: true
+    unsure: How can a teacher's views be known if he wrote no law book?
+    hint: Think about who was in the room and could write things down.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'An invented museum app shows a label about another early scholar: "Born 701. Died 760." A note underneath says: "Sources give the birth year as anywhere from 698 to 704. They agree on the death year."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which label is most accurate?
+    options:
+    - id: exact
+      text: Born 701. Died 760.
+      feedback: It states a birth year as settled, although the note says the sources range over several years.
+    - id: circa
+      text: Born circa 701 (reports range from 698 to 704). Died 760.
+      feedback: Yes. The uncertain date is marked as uncertain, and the agreed one is not.
+      correct: true
+    - id: drop
+      text: Birth and death unknown.
+      feedback: That throws away what is known. The sources agree on the death year.
+    unsure: Which of the two years do the sources agree on?
+    hint: Mark doubt where there is doubt, and nowhere else.
+    reason:
+      prompt: Why?
+      options:
+      - id: fit
+        text: A label should be only as certain as its sources.
+        feedback: Right.
+        correct: true
+      - id: middle
+        text: The middle year of a range is always the true one.
+        feedback: A middle value can be a handy choice, but nothing makes it true.
+      - id: old
+        text: All old dates are equally unknown.
+        feedback: Here one of the two dates is agreed.
+    retry:
+      prompt: 'Another one. A card for an invented scholar has this note: "The birth year is agreed. Two death years are reported, 802 and 805." Which card is best?'
+      options:
+      - id: both
+        text: Born 740. Died 802 or 805 (reports differ).
+        feedback: Yes. It keeps the agreed date firm and shows both reports.
+        correct: true
+      - id: first
+        text: Born 740. Died 802.
+        feedback: It picks one report without saying there is another.
+      - id: vague
+        text: Born circa 740. Died at some time.
+        feedback: The birth year is agreed, and both death reports are worth showing.
+recall:
+- id: is-g09.u4.l14.r1
+  q: Where did Abu Hanifa and Malik teach?
+  a: Abu Hanifa in Kufa, in Iraq; Malik in Madinah.
+- id: is-g09.u4.l14.r2
+  q: Which of their birth dates should you mark as uncertain?
+  a: 'Both are best marked circa: Abu Hanifa about 80 AH, and Malik often 93 AH with other reports from 90 to 98.'
+paper:
+  title: Without a screen
+  text: Make two cards. On each write name, city, birth, death and one work or how his views are known. Write circa where the date is not exact. Then cover the cards and say which city goes with which name.

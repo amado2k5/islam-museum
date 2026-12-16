@@ -1,0 +1,132 @@
+id: is-g09.u8.l32
+unit: is-g09.u8
+number: 32
+slug: the-second-draft
+title: The second draft
+question: How do you revise a public explanation?
+outcome:
+  id: is-g09.u8.o32
+  can: improve a draft by matching its certainty to its sources and citing them
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: revise, term: revise, plain: "to read a draft again and change it so that it is more accurate and clear" }
+  - { id: qualify, term: qualify, plain: "to add how sure you are, or where a statement stops" }
+sources: ["q:39:18", "h:bukhari-52"]
+
+steps:
+  - id: open
+    title: A draft goes on the wall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil drafts a display: "Everyone knows that the two readers of the club rule both meant well, and the first was right."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What most needs checking before this goes up?
+        options:
+          - { id: claims, text: "Whether anything supports what it states so firmly.", correct: true, feedback: "Yes. Everyone knows, both meant well and was right are three firm claims with nothing shown for them." }
+          - { id: length, text: "Whether it is long enough to look like serious work.", feedback: "A longer draft with the same unsupported claims would be no more accurate." }
+          - { id: tone, text: "Whether it sounds confident enough to persuade readers.", feedback: "It already sounds confident. The question is whether that confidence is earned." }
+        unsure: "If a reader asked how do you know, which parts could the writer answer?"
+        hint: "Ask of each claim what stands behind it."
+
+  - id: read
+    title: Listening and being clear
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:39:18"
+        teach: |
+          This verse describes people who hear advice and follow the best of it. It says Allah guides them and that they are people of understanding.
+        applies: |
+          Our own step: when a reader comments on your draft, listen, then keep what makes it truer. The verse is not about school drafts.
+      - type: source
+        ref: "h:bukhari-52"
+        teach: |
+          A report in Sahih al-Bukhari (number 52), narrated by al-Numan ibn Bashir, says that what is lawful is clear and what is unlawful is clear, that between them are doubtful matters many people do not know, and that keeping away from the doubtful protects a person's religion and honour.
+        applies: |
+          The report is about lawful and unlawful things. We borrow only a habit: do not present a doubtful point as a clear one.
+      - type: gloss
+        term: revise
+      - type: gloss
+        term: qualify
+      - type: example
+        title: A worked example
+        setup: "Draft: \"Scholars have no doubt that the second reading is correct.\""
+        moves:
+          - { label: Source, text: "No source is named, and no scholar. Remove the claim." }
+          - { label: Qualify, text: "Say what you can show: the two readings, and where each comes from." }
+          - { label: Cite, text: "Name the source so that a reader can open it." }
+
+  - id: try
+    title: Put the revision in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: order-revise
+        evidence: guided
+        prompt: A writer has a finished draft. Put these revision steps in an order that works.
+        items:
+          - { id: mark, text: "Underline each claim in the draft." }
+          - { id: check, text: "Check each underlined claim against its source." }
+          - { id: change, text: "Change or remove the claims that the sources do not support." }
+          - { id: reread, text: "Read the new version again from the start." }
+        orders:
+          - [mark, check, change, reread]
+        why: "You cannot check claims you have not found, or change them before checking. The last reading tests the version you have just changed."
+        hint: "Ask what each step needs from the one before it."
+
+  - id: repair
+    title: Too many maybes
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Qualifying does not mean adding maybe to every line. If your source plainly says something, say it plainly. Match the strength of the words to what you can show. Then say where each firm statement comes from, so that a reader can look.
+      - type: choice
+        id: maybes
+        evidence: guided
+        prompt: Sahih al-Bukhari 52 says that what is lawful is clear. Which sentence reports this best?
+        options:
+          - { id: plain, text: "The report says that what is lawful is clear.", correct: true, feedback: "Yes. The report says it plainly, so you can too, and you name whose statement it is." }
+          - { id: weak, text: "Some might perhaps feel that lawful things could be clear.", feedback: "This adds doubt that the report does not have, and hides who said it." }
+          - { id: wide, text: "The report says that every question has a clear answer.", feedback: "The same report speaks of doubtful matters. This claims far more than it says." }
+        unsure: "How sure is the report itself about this point?"
+        hint: "Compare the strength of each sentence with the strength of the report."
+
+  - id: transfer
+    title: Revise a new line
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented draft says: "The report in Sahih al-Bukhari 1947 proves that fasting on a journey is better." The report says that travellers who fasted and those who did not found no fault with each other.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which revision is best?
+        options:
+          - { id: match, text: "Sahih al-Bukhari 1947 records that neither group of travellers faulted the other.", correct: true, feedback: "Yes. It cites the report and says only what it records. It ranks neither choice." }
+          - { id: soft, text: "Sahih al-Bukhari 1947 may perhaps suggest that fasting on a journey is better.", feedback: "Softer words do not help when the report does not say which is better at all." }
+          - { id: flip, text: "Sahih al-Bukhari 1947 shows that not fasting on a journey is just as good.", feedback: "No blame between travellers is not a statement that the two are equal in merit." }
+        unsure: "Does the report compare the two choices, or how people treated each other?"
+        hint: "Ask what the report is about before asking how sure to sound."
+        retry:
+          prompt: "Another one. A draft says, \"The verse 39:18 orders every school display to be revised twice.\" Which revision is best?"
+          options:
+            - { id: verse, text: "Qur'an 39:18 speaks of hearing advice and following the best; revising is our step.", correct: true, feedback: "Yes. It separates what the verse says from what the writer does with it." }
+            - { id: once, text: "Qur'an 39:18 orders every school display to be revised at least once.", feedback: "Changing the number leaves the unsupported order in place." }
+            - { id: none, text: "Qur'an 39:18 has nothing at all to do with listening to any comments.", feedback: "The verse does speak of hearing advice. The mistake was the order about displays." }
+
+recall:
+  - { id: is-g09.u8.l32.r1, q: "What does it mean to qualify a statement?", a: "To say how sure you are, or where the statement stops." }
+  - { id: is-g09.u8.l32.r2, q: "When should you state something plainly instead of adding maybe?", a: "When your source plainly says it and you name the source." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write this draft: "Everyone knows the first reader was right." Underline each claim. Rewrite it so that it says only what you could show, and note where a source or a person would need to be named.

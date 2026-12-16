@@ -1,0 +1,247 @@
+id: is-g09.u2
+number: 2
+slug: unit-2
+title: How scholars reason
+question: How can careful scholars read the same words and act differently?
+intro: |
+  In mainstream Sunni scholarship, differences can arise when trained people reason from the same sources. In this unit you retell one early report, read closely what a second report promises a judge, ask who is in a position to work a matter out, and practise taking an unclear question to someone who can help. None of it gives a ruling for your own life.
+lessons: [is-g09.u2.l5, is-g09.u2.l6, is-g09.u2.l7, is-g09.u2.l8]
+likely_error: "If scholars differ, then anything goes."
+repair: "A difference among scholars grows from evidence and method, not from wishes. A guess or a preference does not become equal to a reasoned view."
+summary_points:
+  - "In the report about Banu Qurayzah, some prayed on the road and others waited, and Prophet Muhammad blamed neither group."
+  - "The report in Sahih al-Bukhari (7352) gives a striving judge two rewards when right and one when wrong. It does not make a wrong ruling right."
+  - "Working out rulings needs training. The museum record lists knowledge of texts, consensus, Arabic, legal principles and which texts replace earlier ones."
+  - "When your own question is unclear, gather the facts, say what you do not know and ask a parent, teacher or qualified scholar."
+key_visual: is-g09-u2-two-readings
+handout:
+  title: The question I would take
+  task: |
+    Choose an invented person with an unclear question. Write their question in one sentence. Make three lists: facts they know that could change the answer, facts they do not know, and details that do not matter. Finish with one line naming whom they would ask and one line saying why their own guess is not enough.
+  needs: Paper and a pen.
+investigation:
+  id: is-g09.u2.inv
+  title: A question that travels well
+  minutes: 30
+  brief: "A study club in an invented school has money left over from a gift that was never bought. Prepare the question you would take to a qualified scholar, with what they would need to know. You will not decide the answer."
+  steps:
+    - id: file
+      title: Read the file
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Hana runs an invented study club. Members paid into a box for a farewell gift. The gift was never bought, and two members have since moved away. Hana wants to know what should happen to the money.
+        - type: inspect
+          id: cards
+          prompt: Open each card.
+          clues:
+            - { id: list, label: "The list", reveal: "A list shows eight names and the amount each paid. The amounts are not all the same." }
+            - { id: aim, label: "The purpose", reveal: "A note at the top says the money was for a farewell gift for the club's helper." }
+            - { id: moved, label: "Two members", reveal: "Two members have moved away. Hana has a way to write to one of them and none for the other." }
+            - { id: talk, label: "A comment", reveal: "One member says, \"Just spend it on snacks. Nobody will care.\"" }
+    - id: sort
+      title: What would an adviser need?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: needed
+          evidence: guided
+          prompt: Sort each item for Hana's question.
+          categories:
+            - { id: fact, label: "A known fact to include" }
+            - { id: gap, label: "An open point to state" }
+            - { id: skip, label: "Not evidence for the question" }
+          items:
+            - { id: s1, text: "The money was collected for a gift.", category: fact, feedback: "The note says so. What the money was for may matter to the answer." }
+            - { id: s2, text: "Members paid different amounts.", category: fact, feedback: "The list shows this." }
+            - { id: s3, text: "Whether the members would agree to another use.", category: gap, feedback: "No card says what they would agree to. Say so." }
+            - { id: s4, text: "How to reach one of the members who moved.", category: gap, feedback: "Hana has no way to write to that member. An adviser needs to know." }
+            - { id: s5, text: "One member thinks nobody will care.", category: skip, feedback: "This is a guess about other people. It does not tell us what they agreed or want." }
+          hint: "Ask what is written on a card, what is missing, and what is only somebody's guess."
+    - id: write
+      title: Write the question
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Here is a question about a different invented matter, a borrowed scarf."
+          moves:
+            - { label: Question, text: "What should I do with a scarf lent to me by someone who has moved?" }
+            - { label: Facts, text: "It was lent for one week. I still have it." }
+            - { label: Gaps, text: "I do not know how to reach the owner." }
+        - type: teachback
+          id: draft
+          prompt: "Write Hana's question: the question itself, the facts, the open points and whom she would ask. Do not give an answer."
+          model: |
+            What should happen to money collected for a farewell gift that was never bought? Eight members paid different amounts, listed by name. Two members have moved, and Hana can write to only one. We do not know whether they would agree to another use. Hana would ask a qualified scholar.
+          criteria:
+            - "It asks one clear question and gives the facts from the cards."
+            - "It states at least one open point honestly."
+            - "It names whom to ask and does not decide the answer."
+        - type: choice
+          id: anything
+          evidence: independent
+          prompt: "A member says, \"Scholars disagree about many things, so just pick the answer you like.\" What fits your file best?"
+          options:
+            - id: reasons
+              text: Ask a scholar, who can explain the evidence behind a view.
+              correct: true
+              feedback: "Yes. A difference between views rests on reasons. Liking an answer is not one."
+            - id: any
+              text: Pick freely, because any view someone holds is fine for her.
+              feedback: "A view that someone holds is not the same as a reasoned view. Ask on what it rests."
+            - id: none
+              text: Drop the question, because disagreement means no answer.
+              feedback: "Disagreement does not end the matter. A scholar can explain how to proceed."
+          unsure: "What separates a scholar's view from a preference?"
+          hint: "Ask what stands behind each option."
+          retry:
+            prompt: "Another. A member says, \"Ask until someone says we can keep it all.\" What is wrong with that plan?"
+            options:
+              - { id: wish, text: "It lets the wanted answer steer the search.", correct: true, feedback: "Yes. The evidence should lead, not the wish." }
+              - { id: time, text: "It would take too many days to finish.", feedback: "Time is not the main problem." }
+              - { id: none, text: "Nothing, since each answer is equally sound.", feedback: "Answers can rest on different evidence and different care." }
+  product: "A written question with facts, open points and the person to ask, with no answer decided."
+  self_check:
+    - "My question is one clear sentence."
+    - "I kept known facts apart from open points."
+    - "I left out guesses about what other people want."
+    - "I named whom to ask and gave no ruling of my own."
+  paper: "Copy the four cards onto slips. Sort them into known, open and not needed, then write the question underneath."
+checks:
+  a:
+    id: is-g09.u2.ca
+    title: Check A
+    items:
+      - id: is-g09.u2.ca.1
+        goal: is-g09.u2.o5
+        kind: recall
+        rationale: "Recall of the two actions and the response in the report, lesson 5."
+        type: choice
+        prompt: "In the report about Banu Qurayzah, what happened after the companions acted differently?"
+        options:
+          - { id: none, text: "Prophet Muhammad was told and blamed neither group.", correct: true, feedback: "Yes. That is what the report says about his response." }
+          - { id: first, text: "Prophet Muhammad said the first group was the better one.", feedback: "The report names no better group." }
+          - { id: again, text: "Prophet Muhammad told both groups to repeat the prayer.", feedback: "The report mentions no repeating of the prayer." }
+        unsure: "Think back to the last sentence of the report."
+        hint: "Ask what was said to the two groups, and keep to the report."
+      - id: is-g09.u2.ca.2
+        goal: is-g09.u2.o6
+        kind: meaning
+        rationale: "Meaning of the judge report's two halves, lesson 6."
+        type: choice
+        prompt: "A judge strives and reaches a wrong ruling. What does the report about him mean for this case?"
+        options:
+          - { id: one, text: "His effort is rewarded, though the ruling stays wrong.", correct: true, feedback: "Yes. One reward for striving, and the ruling is not turned into a right one." }
+          - { id: right, text: "The reward shows that his ruling should be treated as right.", feedback: "The report calls this the wrong case. A reward does not change that." }
+          - { id: lost, text: "Because he was wrong, his striving earns nothing.", feedback: "The report gives him one reward." }
+        unsure: "Keep apart the effort and the result."
+        hint: "Ask what each half of the report says about the striving and about the result."
+      - id: is-g09.u2.ca.3
+        goal: is-g09.u2.o7
+        kind: source
+        show: "h:bukhari-100"
+        rationale: "Reading the report about knowledge, lesson 7."
+        type: choice
+        prompt: "According to the report shown, what follows once scholars are gone and people take ignorant leaders?"
+        options:
+          - { id: mislead, text: "Those leaders answer without knowledge and mislead.", correct: true, feedback: "Yes. That is the outcome the report gives." }
+          - { id: stop, text: "People stop asking any questions about religion.", feedback: "The report says people still go to leaders who answer." }
+          - { id: hearts, text: "Knowledge is pulled out of the hearts of the living.", feedback: "The report says knowledge is not taken that way." }
+        unsure: "Read the end of the report again."
+        hint: "Follow the report's order: what happens first, and what people do next."
+      - id: is-g09.u2.ca.4
+        goal: is-g09.u2.o8
+        kind: apply
+        rationale: "Applying lesson 8 to a new unclear case."
+        type: choice
+        prompt: "An invented pupil is unsure whether a prize voucher she found on a seat may be used. What plan fits?"
+        options:
+          - { id: ask, text: "Note the facts, hand it to staff and ask an adult if unsure.", correct: true, feedback: "Yes. The staff may find the owner, and an adult can help with what is left unclear." }
+          - { id: use, text: "Use it straight away, since nobody has come to ask for it and it was lying on a seat.", feedback: "Nobody may know yet that it is missing." }
+          - { id: vote, text: "Ask her friends to vote on whether she should use it.", feedback: "A vote cannot find the owner or settle the question." }
+        unsure: "Which plan finds the missing facts?"
+        hint: "Ask what she does not know and who could know it."
+      - id: is-g09.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: difference does not make all views equal."
+        type: choice
+        prompt: "An invented debate: \"The experts on this old text disagree, so my own reading is as good as theirs.\" What is the best answer?"
+        options:
+          - { id: basis, text: "Ask what evidence and method each reading rests on.", correct: true, feedback: "Yes. Disagreement among trained readers does not make an untested reading equal." }
+          - { id: yes, text: "Agree, because disagreement leaves every reading open.", feedback: "A dispute between reasoned readings does not admit all readings." }
+          - { id: hush, text: "Say that nobody may ever discuss the text at all.", feedback: "Discussion is fine. The claim to equal standing needs support." }
+        unsure: "What would make a reading worth weighing?"
+        hint: "Ask what stands behind each side's reading."
+  b:
+    id: is-g09.u2.cb
+    title: Check B
+    items:
+      - id: is-g09.u2.cb.1
+        goal: is-g09.u2.o6
+        kind: recall
+        rationale: "Recall of the reward numbers, lesson 6."
+        type: choice
+        prompt: "What does the report in Sahih al-Bukhari (7352) give a judge who strives and is right?"
+        options:
+          - { id: two, text: "Two rewards.", correct: true, feedback: "Yes. One who strives and is wrong has one." }
+          - { id: one, text: "One reward.", feedback: "One reward is for the striving judge who is wrong." }
+          - { id: none, text: "No reward is mentioned.", feedback: "The report does mention rewards." }
+        unsure: "The report has two cases. Recall both."
+        hint: "Recall the two cases and match each to its number."
+      - id: is-g09.u2.cb.2
+        goal: is-g09.u2.o5
+        kind: meaning
+        rationale: "Meaning of 'reading' from lesson 5."
+        type: choice
+        prompt: "A note says, \"Do not use the room until it is cleaned.\" One person waits for the cleaner. Another cleans it and then uses it. What might explain this?"
+        options:
+          - { id: read, text: "They may understand differently what the words ask.", correct: true, feedback: "Yes. One may keep to the usual cleaner; the other to the room being clean. Ask them." }
+          - { id: care, text: "The person who waited cares what the note says, and the person who cleaned does not.", feedback: "Both acted on the note. This judges intentions from one action." }
+          - { id: void, text: "The note has no meaning, so any action fits it.", feedback: "Both actions connect to the note. That is not the same as anything fitting." }
+        unsure: "Think about two people reading one set of words."
+        hint: "Ask how each person would explain the choice."
+      - id: is-g09.u2.cb.3
+        goal: is-g09.u2.o8
+        kind: source
+        show: "h:bukhari-52"
+        rationale: "Reading the report about doubtful matters, lesson 8."
+        type: choice
+        prompt: "According to the report shown, what about the doubtful matters is true?"
+        options:
+          - { id: many, text: "Many people do not know them.", correct: true, feedback: "Yes. The report says many people do not know them." }
+          - { id: all, text: "Every one of them is clearly forbidden.", feedback: "They are described as between the clear cases, not as forbidden." }
+          - { id: none, text: "There is no such thing as a doubtful matter.", feedback: "The report names doubtful matters." }
+        unsure: "Find the word 'doubtful' and read around it."
+        hint: "Ask what the report says about who knows them."
+      - id: is-g09.u2.cb.4
+        goal: is-g09.u2.o7
+        kind: apply
+        rationale: "Applying lesson 7: what a qualified answer needs."
+        type: sort
+        prompt: "An invented speaker offers reasons to trust her answer. Sort each."
+        categories:
+          - { id: rel, label: "Bears on qualification" }
+          - { id: not, label: "Does not bear on it" }
+        items:
+          - { id: p1, text: "\"I have studied the principles of jurisprudence with teachers.\"", category: rel, feedback: "This is part of what the list names." }
+          - { id: p2, text: "\"My posts are liked by thousands.\"", category: not, feedback: "Likes show interest, not training." }
+          - { id: p3, text: "\"I read Arabic and know where scholars agree.\"", category: rel, feedback: "Both are on the list." }
+          - { id: p4, text: "\"I always sound certain.\"", category: not, feedback: "Certainty of manner is not knowledge." }
+        hint: "Compare each claim with what a mujtahid needs."
+      - id: is-g09.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "Two qualified teachers give different answers on an invented matter. A pupil says, \"Then I can do whatever I want.\" What is the best reply?"
+        options:
+          - { id: reasons, text: "Each answer rests on reasons, so ask a trusted adult how to proceed.", correct: true, feedback: "Yes. The difference is between reasoned views. It does not license any wish." }
+          - { id: free, text: "Correct, because two answers cancel each other out.", feedback: "Two reasoned answers do not remove the question. Neither is turned into a free choice." }
+          - { id: third, text: "Keep asking more teachers until one of them gives the answer you had hoped to hear.", feedback: "Then the wish decides, not the evidence." }
+        unsure: "Do the two teachers' answers come from wishes?"
+        hint: "Ask where the difference between the teachers comes from."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

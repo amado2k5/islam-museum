@@ -1,0 +1,244 @@
+id: is-g09.u6
+number: 6
+slug: unit-6
+title: Privacy and speech online
+question: What may you look at, keep and pass on?
+intro: |
+  A screen can put other people's lives within easy reach. This unit asks what you may look at, keep and pass on. You will compare verses and reports, notice where we take a step of our own, and keep one rule in view: danger is taken to a trusted adult.
+lessons: [is-g09.u6.l21, is-g09.u6.l22, is-g09.u6.l23, is-g09.u6.l24]
+likely_error: "Thinking it is only forwarding, so it is not something you did."
+repair: "Passing on is an act. Before sending, ask who it was meant for, who is absent, what sending would do, and whether someone is in danger."
+summary_points:
+  - "Qur'an 49:12 tells believers to avoid much suspicion, not to spy and not to backbite. Applying it to screens is our own step."
+  - "Qur'an 24:27 and 24:28 ask for notice and permission at another's house. Using this for shared digital spaces is our own step."
+  - "Forwarding is an act. Ask what it does to the person who is absent and between people."
+  - "A report in Bukhari 2442 speaks of covering a fault. In this course's reading, that never means leaving someone in danger."
+key_visual: is-g09-u6-gates
+handout:
+  title: Before I look, keep or send
+  task: |
+    Copy the four questions from the unit diagram. Choose an invented message. Answer each question in one sentence, and write what you would do. Then change one detail so that your answer changes, and explain why.
+  needs: Paper and a pen.
+investigation:
+  id: is-g09.u6.inv
+  title: Rules for the study group
+  minutes: 30
+  brief: "An invented study group has had a hard week in its chat. Read what happened, then write rules for the chat, each with a reason and, where you can, a source."
+  steps:
+    - id: read
+      title: Read the week
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            This group and its people are invented. Monday: Sami read a message left open on Hana's tablet. Tuesday: a friend was added to the chat and nobody asked the others. These are the first two problems.
+        - type: inspect
+          id: log
+          prompt: Open each entry from the rest of the week.
+          clues:
+            - { id: screenshot, label: Wednesday, reveal: "Tariq forwarded to Sami a remark that Lina had made about him." }
+            - { id: late, label: Thursday, reveal: "A member posted that another member had handed work in late." }
+            - { id: scared, label: Friday, reveal: "A member wrote privately that someone was threatening them and asked for secrecy." }
+    - id: sort
+      title: Sort the problems
+      minutes: 6
+      blocks:
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Which question does each day raise first?
+          categories:
+            - { id: look, label: "May I look?" }
+            - { id: enter, label: "Was a yes asked for?" }
+            - { id: send, label: "What does passing it on do?" }
+            - { id: safe, label: "Is someone in danger?" }
+          items:
+            - { id: monday, text: "Monday: a message left open on a tablet was read.", category: look, feedback: "It was not opened to Sami." }
+            - { id: tuesday, text: "Tuesday: someone was added without asking the others.", category: enter, feedback: "The others had no chance to say yes or no." }
+            - { id: wednesday, text: "Wednesday: a remark was carried to the person it was about.", category: send, feedback: "It could set two people against each other." }
+            - { id: friday, text: "Friday: a member reported a threat and asked for secrecy.", category: safe, feedback: "Safety comes first. A trusted adult must be told." }
+          hint: "Ask what went wrong, or could go wrong, on each day."
+    - id: write
+      title: Write the rules
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A rule with its reason, for a problem about photos."
+          moves:
+            - { label: Rule, text: "Ask each person before sharing a picture of them outside the chat." }
+            - { label: Reason, text: "They have a say over where their picture goes." }
+            - { label: Source, text: "Qur'an 24:27 asks for permission at another's house. Applying it here is our own step." }
+        - type: teachback
+          id: rules
+          prompt: "On paper, write four rules for the group, one for looking, one for adding or sharing, one for passing on and one for danger. Give each a reason."
+          model: |
+            1. Read only what is meant for you, because Qur'an 49:12 says not to spy. 2. Ask before adding anyone or sharing anything, our own step from 24:27. 3. Do not carry remarks about absent people, since passing on is an act. 4. Take any threat to a trusted adult at once, even if asked to keep it quiet.
+          criteria:
+            - "Each rule has a reason a reader could check."
+            - "Where a rule comes from our own step, it says so."
+            - "The danger rule sends the matter to a trusted adult without delay."
+    - id: check
+      title: Test one rule
+      minutes: 5
+      blocks:
+        - type: choice
+          id: test
+          evidence: independent
+          prompt: "A member says your danger rule should read: tell an adult only if the person agrees. Should you keep that change?"
+          options:
+            - id: reject
+              text: No. Someone may be hurt before agreement comes.
+              correct: true
+              feedback: "Yes. A trusted adult is told when there is danger, whether or not the person agrees."
+            - id: accept
+              text: Yes, because consent matters in every case.
+              feedback: "Consent matters a great deal for ordinary matters. Danger is the case where a friend's wish for silence does not decide."
+            - id: group
+              text: No, the whole chat should vote on whether to tell.
+              feedback: "A vote spreads private news to more people and delays help."
+          unsure: "What could happen while you wait for the person to agree?"
+          hint: "Ask what the rule is there to protect."
+  product: "A list of four rules for the chat, each with a reason and, where one fits, a source."
+  self_check:
+    - "Each rule has a reason."
+    - "I marked where I took a step of my own from a source."
+    - "My danger rule names a trusted adult and allows no delay."
+    - "My rules use invented people only and ask nobody to share their own messages."
+  paper: "Draw a table with three columns: Rule, Reason, Source or our own step. Fill four rows. Then cover the Reason column and see whether each rule still makes sense."
+checks:
+  a:
+    id: is-g09.u6.ca
+    title: Check A
+    items:
+      - id: is-g09.u6.ca.1
+        goal: is-g09.u6.o22
+        kind: recall
+        rationale: "Recall of the verses on entering houses from lesson 22."
+        type: choice
+        prompt: "What do Qur'an 24:27 and 24:28 say to do if you are told to go away from a house?"
+        options:
+          - { id: go, text: "Go away, as it is purer for you.", correct: true, feedback: "Yes. The verses say to go back when told to." }
+          - { id: wait, text: "Wait at the door until the answer changes.", feedback: "The verses say to go away when told to, not to wait for a different answer." }
+          - { id: greet, text: "Greet them with peace and then go in.", feedback: "Greeting is part of asking to enter. It does not replace being given leave." }
+        unsure: "Think of what the verses say after a refusal."
+        hint: "Ask what a refusal is meant to settle."
+      - id: is-g09.u6.ca.2
+        goal: is-g09.u6.o23
+        kind: meaning
+        rationale: "Meaning of 'passing on is an act' from lesson 23."
+        type: choice
+        prompt: "What does it mean that forwarding is an act?"
+        options:
+          - { id: choose, text: "The sender chooses a new reader, and that choice has effects.", correct: true, feedback: "Yes. The words may be someone else's, but the sending is yours." }
+          - { id: author, text: "The sender becomes the writer of the words.", feedback: "The writer stays the writer. What is new is the choice to deliver them." }
+          - { id: false, text: "The message becomes less true each time it is sent.", feedback: "Truth and harm are different questions. A true message can still harm." }
+        unsure: "What would be different if the message were not sent?"
+        hint: "Ask what the sender adds that was not there before."
+      - id: is-g09.u6.ca.3
+        goal: is-g09.u6.o21
+        kind: source
+        show: "h:bukhari-6064"
+        rationale: "Reading the report from lesson 21 without adding to it."
+        type: choice
+        prompt: "Which of these does the report name?"
+        options:
+          - { id: spy, text: "Spying on one another.", correct: true, feedback: "Yes. The report tells believers not to spy." }
+          - { id: phones, text: "Reading messages on someone's phone.", feedback: "Applying it to phones may be sensible, but the report does not name phones." }
+          - { id: ask, text: "Entering a house without asking.", feedback: "That is in the verses on entering houses, not in this report." }
+        unsure: "Look for what the report says not to do."
+        hint: "Ask which words you could point to in the report itself."
+      - id: is-g09.u6.ca.4
+        goal: is-g09.u6.o24
+        kind: apply
+        rationale: "Applying the difference between a fault and a danger from lesson 24."
+        type: choice
+        prompt: "Which case should go to a trusted adult at once?"
+        options:
+          - { id: threat, text: "A friend says an older person is threatening them.", correct: true, feedback: "Yes. This is danger, and a wish for secrecy does not change that." }
+          - { id: mark, text: "A friend says they got a low mark in a test.", feedback: "Unless something else worries you, this is theirs to share." }
+          - { id: word, text: "A friend says they gave a wrong answer in class and felt silly.", feedback: "A small mistake harms nobody. It can be left alone." }
+        unsure: "In which case could someone be hurt if nothing is done?"
+        hint: "Ask what could happen to the friend if you stay silent."
+      - id: is-g09.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error, that forwarding is nothing."
+        type: choice
+        prompt: "In an invented choir chat, someone shares a recording of a member singing off key, for a laugh. The member is away. What do you do?"
+        options:
+          - { id: stop, text: "Do not send it on, and say you would rather it was removed.", correct: true, feedback: "Yes. This stops the spread and stands up for the absent member. A trusted adult can help if it goes on." }
+          - { id: one, text: "Send it to one friend only, since that is not really spreading.", feedback: "One more reader is still one more. Ask what the absent member would have chosen." }
+          - { id: tell, text: "Send it to the member so they know what is happening.", feedback: "It delivers the mockery to them. Help from someone who can act is kinder." }
+        unsure: "Who is absent, and what would a send do to them?"
+        hint: "Ask who gains a new reader from each choice."
+  b:
+    id: is-g09.u6.cb
+    title: Check B
+    items:
+      - id: is-g09.u6.cb.1
+        goal: is-g09.u6.o21
+        kind: recall
+        rationale: "Recall of the content of Qur'an 49:12 from lesson 21."
+        type: choice
+        prompt: "Which three things does Qur'an 49:12 tell believers about?"
+        options:
+          - { id: right, text: "Avoid much suspicion, do not spy, do not backbite.", correct: true, feedback: "Yes. These are the three." }
+          - { id: enter, text: "Announce yourself, greet the people, wait for leave.", feedback: "These are about entering houses, in Qur'an 24:27 and 24:28." }
+          - { id: news, text: "Check news, avoid mockery, avoid nicknames.", feedback: "These are related matters, but they are not what 49:12 names." }
+        unsure: "Think of the verse that compares a harm to eating a dead brother's flesh."
+        hint: "Ask what the verse warns about in the mind, in searching and in speech."
+      - id: is-g09.u6.cb.2
+        goal: is-g09.u6.o24
+        kind: meaning
+        rationale: "Meaning of covering a fault from lesson 24."
+        type: choice
+        prompt: "What does covering a fault mean in this unit?"
+        options:
+          - { id: dignity, text: "Not exposing or spreading a mistake, where no one is put in danger.", correct: true, feedback: "Yes. It guards dignity and leaves safety first." }
+          - { id: always, text: "Never telling anyone what a person has done, whatever it is.", feedback: "Hiding a danger leaves someone to be harmed, which this unit does not count as covering." }
+          - { id: deny, text: "Saying the mistake did not happen.", feedback: "Covering is not lying. It is choosing not to spread." }
+        unsure: "Think about what the silence is meant to protect."
+        hint: "Ask whether anyone would be harmed by the silence."
+      - id: is-g09.u6.cb.3
+        goal: is-g09.u6.o22
+        kind: source
+        show: "h:bukhari-6245"
+        rationale: "Source use from lesson 22: what the report about Abu Musa shows."
+        type: choice
+        prompt: "What did Abu Musa do when no answer came after three requests?"
+        options:
+          - { id: left, text: "He went back.", correct: true, feedback: "Yes. He left and gave the teaching as his reason." }
+          - { id: entered, text: "He went in, since he had asked properly.", feedback: "Asking was not enough. Without an answer he did not enter." }
+          - { id: fourth, text: "He kept asking until someone replied.", feedback: "The report gives three as the limit, after which one goes back." }
+        unsure: "Read the report's first sentence again."
+        hint: "Ask what the lack of an answer led to."
+      - id: is-g09.u6.cb.4
+        goal: is-g09.u6.o23
+        kind: apply
+        rationale: "Spotting the effect on the absent person, from lesson 23."
+        type: sort
+        prompt: "Sort each message by what it mainly does."
+        categories:
+          - { id: absent, label: "Runs down someone who is not there" }
+          - { id: need, label: "Passes on what the group needs, harming nobody shown" }
+        items:
+          - { id: room, text: "The room has changed to the library.", category: need, feedback: "It helps the group and says nothing against anyone." }
+          - { id: lazy, text: "He is so lazy, you should have seen him.", category: absent, feedback: "It judges someone who cannot reply." }
+          - { id: materials, text: "Please bring your own paper on Monday.", category: need, feedback: "It is a practical request." }
+          - { id: clothes, text: "Did you see what she was wearing? So strange.", category: absent, feedback: "It invites others to mock someone who is away." }
+        hint: "Ask whom each message is about and what it asks readers to think."
+      - id: is-g09.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error with a different setting."
+        type: choice
+        prompt: "An invented neighbourhood helpers' chat gets a photo of a volunteer who fell asleep on a break, with the words: pass it on. What do you do?"
+        options:
+          - { id: hold, text: "Do not pass it on, and ask the sender to take it down.", correct: true, feedback: "Yes. It stops the chain at you and speaks up for the one in the photo." }
+          - { id: crop, text: "Pass it on with the face cut off, so it is only a joke.", feedback: "People may still know who it is, and the aim is still to laugh at them." }
+          - { id: note, text: "Pass it on with a note that you did not take it.", feedback: "Saying you did not take it does not change that you sent it. Sending is your act." }
+        unsure: "Would sending it be something you did?"
+        hint: "Ask what your sending would add, whoever took the photo."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,147 @@
+id: is-g09.u3.l9
+unit: is-g09.u3
+number: 9
+slug: one-wording-two-readings
+title: One wording, two readings
+question: How can one wording carry two meanings?
+outcome:
+  id: is-g09.u3.o9
+  can: find the word or point that two readers take differently
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wording, term: wording, plain: "the exact words that were said or written" }
+  - { id: reading, term: reading, plain: "what a person understands the words to ask or mean" }
+  - { id: point, term: point of difference, plain: "the exact word or idea that two readers take differently" }
+sources: ["h:bukhari-946", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. A note on a workshop door says, "Finish the poster before you go home." Rana stays until it is done. Omar takes it with him, finishes it on the bus and hands it in before he reaches his house. Each says they did what the note asked.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading on, where do Rana and Omar most clearly differ?
+        options:
+          - { id: place, text: "Whether \"before you go home\" means before leaving the room or before arriving home.", correct: true, feedback: "Yes. Both want the poster finished. The same phrase marks a different moment for each." }
+          - { id: finish, text: "Whether the poster needs to be finished at all.", feedback: "Both finished it, so both took the note to ask for a finished poster. Look for the words they used differently." }
+          - { id: care, text: "Whether the note matters enough to be followed.", feedback: "Each says they did what it asked. Nothing shows that either treated it lightly." }
+        unsure: "List what both of them did. Then find the one thing they did at different times."
+        hint: "Which words in the note could mark two different moments?"
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-946"
+        teach_heading: What the report tells
+        teach: |
+          After a campaign, Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time for it came while they were on the road. Some prayed there, holding that he had not meant them to delay it. Others waited until they arrived. When he was told, he did not blame any of them.
+        applies: |
+          Both groups had the same wording. The report shows that he blamed neither. It does not tell us that every reading of every text is equally sound.
+      - type: gloss
+        term: wording
+      - type: gloss
+        term: reading
+      - type: gloss
+        term: point
+      - type: text
+        text: |
+          In our own words, the point of difference is what "until you reached" was meant to do. Was it to fix the place of the prayer, so that it had to wait until they arrived? Or was it something else, so that the prayer's usual time still counted? The report gives the second group's reason in only a few words: putting it off was not what he had wanted of them.
+      - type: example
+        title: A worked example, using our own steps
+        setup: "Use three steps on the report."
+        moves:
+          - { label: What is shared, text: "One instruction, and the fact that the time came on the road." }
+          - { label: Where they part, text: "Whether the instruction meant the prayer must wait for arrival." }
+          - { label: What each did, text: "One group prayed on the road. The other prayed after arriving." }
+      - type: figure
+        asset: is-g09-u3-difference-card
+        state: before
+      - type: more
+        title: Why wording can open two readings
+        source: "w:museum-records"
+        text: |
+          The museum's record on disagreement lists causes that come from the evidence itself. Among them are general wording that can bear more than one interpretation, and differences in how reports are narrated.
+
+  - id: try
+    title: Sort the parts
+    minutes: 5
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "Invented case. A label says, \"Keep cold after opening.\" Ali stores the opened jar in the fridge. Hana leaves it in a cool cupboard. Both say they kept it cold. Sort each sentence."
+        categories:
+          - { id: shared, label: Shared by both }
+          - { id: differ, label: Point of difference }
+        items:
+          - { id: words, text: "The words on the label.", category: shared, feedback: "Both read the same words." }
+          - { id: cold, text: "How cool a place has to be to count as \"cold\".", category: differ, feedback: "A fridge and a cool cupboard are two different answers to this." }
+          - { id: aim, text: "The wish to look after the food as the label asks.", category: shared, feedback: "Each says they kept it cold, so both mean to follow the label." }
+          - { id: fridge, text: "Whether the fridge is needed to obey the label.", category: differ, feedback: "Ali's choice and Hana's choice part here." }
+        after: "Naming the point of difference is not the same as deciding who is right."
+        hint: "Ask of each sentence: would Ali and Hana both say yes to it?"
+
+  - id: repair
+    title: Repair a quick answer
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A quick answer says, "One of the two groups must have disobeyed." The report does not say that. A better question is: what did each group think the words asked? Only then can anyone weigh the reasons.
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: Which sentence repairs the quick answer while staying close to the report?
+        options:
+          - { id: close, text: "Each group acted on a reading of the instruction, and neither was blamed.", correct: true, feedback: "Yes. This keeps to the report and adds no verdict of our own." }
+          - { id: both, text: "Each group was right, so any reading of any instruction is fine.", feedback: "The report speaks of this one case. It gives no permission to read any words any way." }
+          - { id: place, text: "Only the group that waited took the words seriously enough to follow them.", feedback: "The report shows no such judgement. Those who prayed had a view about what he meant." }
+        unsure: "What does the report say Prophet Muhammad did when he was told?"
+        hint: "Which sentence claims only what the report shows?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case. A task says, "Write about one river." Sara writes about one river and compares it with a second in two lines. Yusuf thinks no other river may be named at all.
+      - type: choice
+        id: river
+        evidence: independent
+        prompt: What is the point of difference?
+        options:
+          - { id: one, text: "Whether \"one river\" rules out naming a second.", correct: true, feedback: "Yes. Both agree the piece is about one river. They differ on what \"one\" shuts out." }
+          - { id: river, text: "Whether the piece should be about a river at all.", feedback: "Both take it that a river is the subject. Look at what each does with a second river." }
+          - { id: effort, text: "Whether Sara wished to avoid the hard part of the task.", feedback: "That guesses at what is in her mind. The case shows only what she wrote." }
+        reason:
+          prompt: What would help most to settle it?
+          options:
+            - { id: ask, text: "Asking the person who set the task what they meant.", correct: true, feedback: "Yes. The writer of the words can say what they were meant to allow." }
+            - { id: vote, text: "Counting how many classmates agree with each.", feedback: "A count shows which view is popular, not what the task meant." }
+        unsure: "What do both pupils accept? What is left after that?"
+        hint: "Which single word in the task do they treat differently?"
+        retry:
+          prompt: "An invented club sign says, \"Members may bring a guest on Fridays.\" Noor thinks this means exactly one guest. Idris thinks it means one or more. What is the point of difference?"
+          options:
+            - { id: count, text: "How many \"a guest\" allows.", correct: true, feedback: "Yes. They agree about members and Fridays, and part over the number." }
+            - { id: day, text: "Which day guests may come.", feedback: "Both take it as Fridays. Nothing in the case shows otherwise." }
+            - { id: who, text: "Whether members may bring anyone.", feedback: "Both accept that a guest may come." }
+
+recall:
+  - { id: is-g09.u3.l9.r1, q: "In the report about Banu Qurayzah, what did the two groups do, and what did Prophet Muhammad say about it?", a: "Some prayed the afternoon prayer on the road and others waited until they arrived. When he was told, he did not blame any of them." }
+  - { id: is-g09.u3.l9.r2, q: "What is a point of difference?", a: "The exact word or idea that two readers take differently, after what they share has been set aside." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns, "shared" and "differs". Copy these from the label case: the words on the label; how cool "cold" must be; the wish to look after the food; whether a fridge is needed. Place each one, then write one sentence naming the point of difference. Check it against the answer page.

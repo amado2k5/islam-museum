@@ -1,0 +1,174 @@
+id: is-g09.u6.l21
+unit: is-g09.u6
+number: 21
+slug: notice-or-private-matter
+title: The notice and the private page
+question: When does curiosity become spying?
+outcome:
+  id: is-g09.u6.o21
+  can: tell an open notice from someone's private matter, and give a reason for leaving the private one alone
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: spying, term: spying, plain: "trying to find out what is hidden from you and not meant for you" }
+  - { id: suspicion, term: suspicion, plain: "thinking badly of someone without good grounds" }
+  - { id: private, term: private matter, plain: "something a person has not opened to you" }
+sources: ["q:49:12", "h:bukhari-6064"]
+
+steps:
+  - id: open
+    title: Two screens
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami is in an invented study group. The group's noticeboard says that Thursday's meeting has moved to 5 o'clock. Every member can read it.
+
+          Later, Hana leaves her tablet on the desk. A message to her from someone else is still on the screen. Sami wonders why she has seemed quiet this week.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these may Sami read without anyone's leave?
+        options:
+          - id: notice
+            text: The notice on the group's board.
+            correct: true
+            feedback: "Yes. It was put where members are meant to read it, and Sami is a member."
+          - id: both
+            text: The notice, and Hana's message, since both are in plain view.
+            feedback: "Being visible is not the same as being meant for you. The message came into view by accident. Ask who it was written for."
+          - id: caring
+            text: The notice, and Hana's message if he reads it out of concern for her.
+            feedback: "Concern is good, but it does not make her message his. He can ask her kindly how she is."
+        unsure: "Ask of each: who was it put there for?"
+        hint: "Ask who the writer expected to read it."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:49:12"
+        teach_heading: What the verse says
+        teach: |
+          This verse speaks to believers. It tells them to avoid much suspicion, because some suspicion is a sin. It tells them not to spy, and not to backbite one another. It compares backbiting to eating the flesh of a dead brother, then tells them to keep their duty to Allah, who is relenting and merciful.
+        applies: |
+          Here we use the part about suspicion and spying. The verse does not mention tablets or noticeboards. Applying it to them is our own step.
+      - type: text
+        text: |
+          A report in Sahih al-Bukhari (number 6064), narrated by Abu Hurayrah, warns against suspicion, calling it the most false kind of talk. It also tells believers not to search for faults or to spy, and to be brothers.
+
+          Notice the chain we can see in daily life. A *suspicion* starts a search. The search turns up half a story. The half story feeds more suspicion. *Spying* is how the search is done, and it reaches into a *private matter*.
+      - type: gloss
+        term: spying
+      - type: gloss
+        term: suspicion
+      - type: gloss
+        term: private
+      - type: example
+        title: A worked example
+        setup: "A poster in the hall lists who has signed up to help. Lina's own notebook lies open beside it."
+        moves:
+          - { label: Who was it for, text: "The poster was for everyone passing. The notebook was for Lina." }
+          - { label: What may I do, text: "Read the poster. Close the notebook or leave it, and do not read on." }
+          - { label: If I am worried, text: "Ask Lina directly, or tell a trusted adult if she may be unsafe." }
+
+  - id: try
+    title: Sort the cases
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Sort each case. Use our question, who was it put there for?
+        categories:
+          - { id: open, label: Meant for you to read }
+          - { id: private, label: Not opened to you }
+        items:
+          - { id: rules, text: "The group's rules, pinned at the top of its chat, which you belong to.", category: open, feedback: "They are put there for every member." }
+          - { id: diary, text: "A classmate's notes about their own worries, left on a shared table.", category: private, feedback: "A shared table does not make the notes shared." }
+          - { id: password, text: "A friend's messages, which you could open because you once saw their passcode.", category: private, feedback: "Being able to open them is not leave to open them." }
+          - { id: sheet, text: "A sign-up sheet that the organiser asked all members to check.", category: open, feedback: "The organiser opened it to members, and you are one." }
+        hint: "Ask what the person who wrote or keeps it intended."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to say: I did not look for it, so I may keep reading. Coming across something by chance is one thing. Choosing to go on is another, and it is a choice you make.
+      - type: choice
+        id: chance
+        evidence: guided
+        prompt: A message meant for someone else pops up in front of you. What fits the lesson?
+        options:
+          - id: stop
+            text: Look away, and tell the owner it appeared if that helps them.
+            correct: true
+            feedback: "Yes. You did not search, and now you stop."
+          - id: finish
+            text: Finish it, since you have already seen the first line.
+            feedback: "Seeing one line by chance does not open the rest to you."
+          - id: save
+            text: Take a picture of it in case it matters later.
+            feedback: "Keeping a copy goes further than looking. It is our own reading that collecting private material is a form of searching."
+        unsure: "Which choice stops, and which goes further?"
+        hint: "Ask what you are choosing to do after the accident."
+      - type: safety
+        title: When it looks like danger
+        text: |
+          If what you see suggests someone may be hurt or unsafe, do not investigate it yourself. Tell a trusted adult and say only what you saw.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented club app shows a public list of events. Tariq finds that by changing the numbers in the address he can also open other members' draft stories, which they have not shared.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should Tariq do?
+        options:
+          - id: leave
+            text: Close them and tell the person who runs the club that drafts can be opened.
+            correct: true
+            feedback: "Yes. The drafts were not opened to him, and the person in charge can fix the gap."
+          - id: read
+            text: Read them, since the app allowed the pages to open.
+            feedback: "A weak lock is not an invitation. Ask what the writers chose to share."
+          - id: show
+            text: Show the drafts to two members so they learn how easy it is.
+            feedback: "That spreads the private work further. The gap can be reported without showing anyone's writing."
+        reason:
+          prompt: Why are the drafts private?
+          options:
+            - { id: notshared, text: "Their writers have not opened them to him.", correct: true, feedback: "Yes. That is what makes them private here." }
+            - { id: unfinished, text: "Unfinished work is private only because it may be poor.", feedback: "Its quality is not the point. The writer's choice is." }
+            - { id: hard, text: "They were hard to find, so they must be secret.", feedback: "Difficulty of finding something is not what decides. Ask who it was meant for." }
+        unsure: "Who decided who may read a draft?"
+        hint: "Ask whose choice it was to share."
+        retry:
+          prompt: "Another one. A shared class folder has a file named for one pupil's private feedback. You can open it. What do you do?"
+          options:
+            - { id: tell, text: "Leave it closed and tell the teacher it is in the shared folder.", correct: true, feedback: "Yes. It was not meant for you, and the teacher can move it." }
+            - { id: open, text: "Open it to check that it really is private.", feedback: "Opening it to check does the thing you wanted to avoid. The name already gives enough to report it." }
+            - { id: copy, text: "Copy it somewhere safe so that nobody else can read it.", feedback: "The copy is still a copy you were not given. Let the person in charge handle it." }
+
+recall:
+  - { id: is-g09.u6.l21.r1, q: "What question helps you tell an open notice from a private matter?", a: "Who was it put there for? A notice is meant for its readers. A private matter has not been opened to you. This question is our own tool." }
+  - { id: is-g09.u6.l21.r2, q: "What does Qur'an 49:12 tell believers about suspicion and spying?", a: "To avoid much suspicion, because some of it is a sin, and not to spy." }
+
+explore:
+  - title: Where the report goes further
+    text: |
+      The report in Sahih al-Bukhari (number 6064) also names envy, turning away from one another and hating one another. Choose one and ask yourself how spying might feed it. This link is our own thinking, not part of the report.
+    source: "h:bukhari-6064"
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: Meant for me, and Not opened to me. Write in them: pinned group rules, a friend's notebook, an organiser's sign-up sheet, a message seen by accident. Under the second column, write one sentence about what to do when you come across such a thing by chance.

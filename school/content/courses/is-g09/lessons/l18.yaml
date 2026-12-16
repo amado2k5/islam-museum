@@ -1,0 +1,137 @@
+id: is-g09.u5.l18
+unit: is-g09.u5
+number: 18
+slug: would-they-sign
+title: Would they sign it?
+question: How do you describe a view its holder would accept?
+outcome:
+  id: is-g09.u5.o18
+  can: test a summary of another person's view by asking whether its holder would sign it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: summary, term: summary, plain: "a short account of the main points of something longer" }
+  - { id: loaded, term: loaded word, plain: "a word that carries a judgement while seeming only to describe" }
+sources: ["q:5:8"]
+
+steps:
+  - id: open
+    title: A summary of Huda
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented reading circle, Huda says, "Let us read the chapter silently first, so that slower readers have time." Karim disagrees. Later he tells a friend, "Huda doesn't want us to read together."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main problem with Karim's summary?
+        options:
+          - id: changed
+            text: It drops her reason and says she wants something she did not say.
+            correct: true
+            feedback: "Yes. She spoke about reading silently first, and gave a reason. Both have gone."
+          - id: short
+            text: It is much too short to be a summary of anything she said.
+            feedback: "A summary should be short. One sentence can be accurate. Look at what this one says."
+          - id: disagree
+            text: It comes from someone who disagrees with her, so it must be false.
+            feedback: "People who disagree can still report each other accurately. Judge the words, not who said them."
+        unsure: "Put her words beside his. What is missing, and what is new?"
+        hint: "Compare the two sentences word by word."
+
+  - id: read
+    title: Justice to people you disagree with
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:5:8"
+        teach_heading: What the verse asks
+        teach: |
+          This verse tells believers to stand firm for God as witnesses in fairness. Hatred of any people must not lead them to be unjust. They are to deal justly, which is nearer to their duty, and God knows what they do.
+        applies: |
+          The verse speaks about justice, even towards people one may hate. Using it for summaries is our own step: reporting someone's view is a small act of bearing witness, so it should be fair.
+      - type: text
+        text: |
+          Here is a test of our own. Before you pass on a *summary*, ask: *would they sign this?* Imagine the holder of the view reading your words. Would they say, "Yes, that is what I hold, and that is why"?
+
+          The test has three checks. Is the *claim* theirs, not a bigger or smaller one? Is their *reason* there? Are there any *loaded words* that they would never use about themselves?
+
+          Signing does not mean you agree. You can report a view accurately and still think it is mistaken. A fair summary also need not call both sides equally right.
+      - type: gloss
+        term: summary
+      - type: gloss
+        term: loaded
+      - type: figure
+        asset: is-g09-u5-sign-test
+        state: before
+      - type: example
+        title: A worked example
+        setup: "Draft: \"Karim is against quiet reading because he likes noise.\" Karim's words: \"Read aloud, so we can stop and ask about hard words together.\""
+        moves:
+          - { label: Claim, text: "Change \"against quiet reading\" to \"wants the circle to read aloud\"." }
+          - { label: Reason, text: "Replace \"likes noise\" with his reason: to stop and ask about hard words together." }
+          - { label: Result, text: "\"Karim wants to read aloud, so that the circle can ask about hard words as they come.\"" }
+
+  - id: try
+    title: Test the drafts
+    minutes: 4
+    blocks:
+      - type: sort
+        id: drafts
+        evidence: guided
+        prompt: "A pupil, Sara, said: \"Start the club at four, because some members finish lessons late.\" Which drafts would she sign?"
+        categories:
+          - { id: sign, label: She would sign it }
+          - { id: not, label: She would not }
+        items:
+          - { id: d1, text: "Sara wants a four o'clock start so that late finishers can come.", category: sign, feedback: "The claim and the reason are both hers." }
+          - { id: d2, text: "Sara insists on a late start to suit her own friends.", category: not, feedback: "\"Insists\" is loaded, and the reason about friends is invented." }
+          - { id: d3, text: "Sara wants a four o'clock start.", category: not, feedback: "The claim is right, but her reason has been left out. She would ask for it to be added." }
+          - { id: d4, text: "Because some members finish late, Sara proposes starting at four.", category: sign, feedback: "Different word order, same claim and same reason." }
+          - { id: d5, text: "Sara thinks an earlier start is unfair and wrong.", category: not, feedback: "She gave a reason for four o'clock. She did not call anything unfair or wrong." }
+        hint: "Run the three checks on each: claim, reason, words."
+
+  - id: fresh
+    title: Somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented garden group disagrees. Yusuf says, "Plant herbs, because they need less water." Lina says, "Plant flowers, because they bring bees to the fruit trees."
+      - type: choice
+        id: sign
+        evidence: independent
+        prompt: Which summary would both Yusuf and Lina sign?
+        options:
+          - id: both
+            text: "Yusuf prefers herbs to save water. Lina prefers flowers to bring bees to the trees."
+            correct: true
+            feedback: "Yes. Each claim comes with its own reason, in words neither would reject."
+          - id: tilt
+            text: "Yusuf has a practical plan about water. Lina just wants the garden to look pretty."
+            feedback: "Lina gave a reason about bees and fruit. Looking pretty is not it, and \"just\" belittles her."
+          - id: level
+            text: "Yusuf and Lina are both equally right, so it does not matter what is planted."
+            feedback: "This reports neither reason, and adds a verdict neither of them gave."
+          - id: swap
+            text: "Yusuf prefers herbs to bring bees. Lina prefers flowers to save water."
+            feedback: "The reasons have changed places. Neither would recognise this."
+        unsure: "Take one speaker at a time. What did that person want, and why?"
+        hint: "Check that each person has their own claim and their own reason."
+        retry:
+          prompt: "Omar says, \"Meet on Saturday, because the hall is free then.\" Which report would he sign?"
+          options:
+            - { id: fair, text: "Omar suggests Saturday because the hall is free.", correct: true, feedback: "Yes. It keeps his claim and his reason." }
+            - { id: force, text: "Omar demands Saturday and ignores everyone else.", feedback: "\"Demands\" and \"ignores\" are judgements he did not express." }
+            - { id: guess, text: "Omar picks Saturday because he is busy on other days.", feedback: "His stated reason was the free hall. This one is a guess about him." }
+
+recall:
+  - { id: is-g09.u5.l18.r1, q: "What are the three checks in the \"would they sign it?\" test?", a: "Is the claim theirs? Is their reason there? Are there loaded words they would not use about themselves?" }
+  - { id: is-g09.u5.l18.r2, q: "What does Qur'an 5:8 say about hatred and justice?", a: "Believers are not to let hatred of any people lead them to deal unjustly. They are told to deal justly." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a sheet, write this invented view: "Start with the short chapter, because new members can finish it." Now write a one-sentence summary of it. Under your sentence, draw three boxes marked claim, reason and words. Tick each box only if its check passes. If one fails, rewrite the sentence and test it again.

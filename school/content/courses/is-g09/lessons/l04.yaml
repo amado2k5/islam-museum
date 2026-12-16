@@ -1,0 +1,170 @@
+id: is-g09.u1.l4
+unit: is-g09.u1
+number: 4
+slug: old-case-new-case
+title: Old case, new case
+question: What is analogy, and when is it used?
+outcome:
+  id: is-g09.u1.o4
+  can: lay out an analogy as an old case, its ruling, a shared reason and a new case
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: analogy, term: "analogy (qiyas)", plain: "giving a new case the ruling of an old one because they share the reason for it" }
+  - { id: cause, term: shared reason, plain: "what the old ruling is based on, and what the new case also has" }
+  - { id: root, term: root case, plain: "the old case whose ruling is already established" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A rule that never mentioned it
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented library has a sign: "No food beside the old maps." The reason is printed under it: crumbs draw insects that damage paper.
+
+          Yasmin arrives with a cup of sweet syrup. The sign does not mention drinks.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would a careful librarian check first?
+        options:
+          - id: reason
+            text: Whether the syrup carries the same risk that the rule is about.
+            correct: true
+            feedback: "Yes. A careful extension asks about the reason behind the rule. Now see how scholars set this out."
+          - id: word
+            text: Whether the word "syrup" is written on the sign.
+            feedback: "If only listed words counted, a new case could never be considered. Keep that view in mind, because some scholars raised a serious form of this concern."
+          - id: looks
+            text: Whether a cup looks anything like a sandwich.
+            feedback: "Looking alike is not enough. Ask what the rule is protecting against."
+        unsure: "Why was the rule made?"
+        hint: "The sign gives you more than a rule. What else does it give?"
+
+  - id: read
+    title: Four parts
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: analogy
+      - type: text
+        text: |
+          Scholars of legal theory describe an analogy with four parts: the root case, the new case (called the branch), the cause they share, and the ruling.
+
+          It is used to reach a ruling for something the revealed law has not spoken about directly. Ibn Rushd explains why it matters: the things that happen to people have no end.
+      - type: gloss
+        term: root
+      - type: gloss
+        term: cause
+      - type: text
+        text: |
+          Not every likeness will do. Al-Ghazali, a well-known scholar, set conditions. Among them, the root's ruling must be established through revelation, and the root must not itself be only the new case of another analogy.
+      - type: figure
+        asset: is-g09-u1-analogy
+      - type: example
+        title: "A worked example: our own everyday case"
+        setup: "The library sign is not a religious ruling. We use it only to practise the four parts."
+        moves:
+          - { label: Root case and ruling, text: "Food beside the old maps is not allowed." }
+          - { label: Shared reason, text: "It can draw insects that damage paper." }
+          - { label: New case, text: "Sweet syrup beside the maps." }
+          - { label: Extension, text: "If syrup really does draw those insects, the rule reaches it too. If not, the argument fails." }
+      - type: text
+        text: |
+          Most scholars accepted analogy in law. Some did not. The Zahiri school, including Dawud al-Zahiri and Ibn Hazm, rejected it. Ibn Hazm argued that God commanded religion through the Qur'an, the Sunnah and consensus, and that what was left unmentioned stays permitted.
+      - type: more
+        title: Where these statements come from
+        text: "The museum's records on analogy draw on al-Shafi'i's Risala, al-Ghazali, al-Shawkani, Ibn Hazm and Ibn Rushd. They report that the majority of Companions, later jurists and theologians took analogy as a principle of law, and record who disagreed."
+        source: "w:museum-records"
+
+  - id: try
+    title: Put the argument in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: "An invented art room bans glue near a heater because it can catch fire. Someone brings paint thinner, which also catches fire easily. Put the reasoning in order."
+        items:
+          - { id: old, text: "Find the old rule: no glue near the heater." }
+          - { id: why, text: "Find its reason: the glue can catch fire." }
+          - { id: check, text: "Check that paint thinner has that same danger." }
+          - { id: apply, text: "Apply the rule to paint thinner." }
+        orders:
+          - [old, why, check, apply]
+        why: "You cannot look for the reason before you know which rule you mean, or check the new case against a reason you have not found. The ruling is carried over last."
+        hint: "Which step needs the result of another before it can be done?"
+
+  - id: repair
+    title: Where analogies break
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The easy mistake is to copy a ruling because two things look alike. The link has to be the reason itself. A religious analogy also needs qualified judgement; learning its parts does not make anyone ready to issue rulings.
+      - type: choice
+        id: break
+        evidence: guided
+        prompt: "In the art room, someone says, \"Ban water near the heater too, because it comes in a bottle like the glue.\" What is wrong?"
+        options:
+          - id: nocause
+            text: The bottle is not the reason for the rule, so nothing carries over.
+            correct: true
+            feedback: "Yes. The glue was banned because it can catch fire. Water does not share that."
+          - id: liquid
+            text: Nothing is wrong, since both are liquids kept in bottles.
+            feedback: "A shared feature is not enough. It has to be the one the rule rests on."
+          - id: onlyglue
+            text: A rule can never reach anything except the thing it names.
+            feedback: "That rejects all extension. In our example the thinner did share the reason."
+        unsure: "Which feature of the glue made it a problem?"
+        hint: "State the reason for the old rule, then test the new thing against it."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented park has a rule: "No drums after nine, so that neighbours can sleep." A visitor wants to play a loud trumpet at ten.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer lays out the analogy correctly?
+        options:
+          - id: noise
+            text: "Old case: drums. Reason: noise disturbs sleep. New case: trumpet."
+            correct: true
+            feedback: "Yes. The reason is printed with the rule, and the loud trumpet shares it, so the ruling can be carried over."
+          - id: shape
+            text: "Old case: drums. Reason: they are round. New case: trumpet."
+            feedback: "Shape has nothing to do with why the rule exists."
+          - id: back
+            text: "Old case: trumpet. Reason: noise disturbs sleep. New case: drums."
+            feedback: "This starts from the case with no rule yet. The old case is the one whose ruling is already set."
+        reason:
+          prompt: What would make this analogy fail?
+          options:
+            - { id: quiet, text: "Finding that the instrument makes too little sound to disturb anyone.", correct: true, feedback: "Right. Without the shared reason there is nothing to carry the ruling across." }
+            - { id: new, text: "Finding that the trumpet is newer than the drums.", feedback: "Age is not the reason for the rule." }
+            - { id: name, text: "Finding that the sign does not name trumpets.", feedback: "That is why an analogy was needed. It is not what defeats it here." }
+        unsure: "Why were drums banned?"
+        hint: "Begin with the case that already has a ruling."
+        retry:
+          prompt: "An invented aquarium says: \"No flash photos, because sudden light startles the fish.\" Someone has a bright torch. Which is the shared reason?"
+          options:
+            - { id: light, text: "Sudden bright light can startle the fish.", correct: true, feedback: "Yes. That reason reaches a torch switched on suddenly." }
+            - { id: hand, text: "Both can be held in one hand.", feedback: "That is a likeness, but not why the rule was made." }
+            - { id: camera, text: "Both are things that take pictures.", feedback: "A torch takes no pictures, and taking pictures is not the stated reason." }
+
+recall:
+  - { id: is-g09.u1.l4.r1, q: "What are the four parts of an analogy?", a: "The root case, the new case, the shared reason and the ruling." }
+  - { id: is-g09.u1.l4.r2, q: "Did every scholar accept analogy in law?", a: "No. Most accepted it, but the Zahiri school, including Dawud al-Zahiri and Ibn Hazm, rejected it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a harmless rule for an imaginary place, with its reason. Draw four boxes: root case, ruling, shared reason, new case. Fill them in. Then change the new case so that the reason no longer applies, and write one sentence saying why the analogy now fails.

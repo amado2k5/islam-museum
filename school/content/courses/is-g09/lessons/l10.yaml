@@ -1,0 +1,136 @@
+id: is-g09.u3.l10
+unit: is-g09.u3
+number: 10
+slug: two-reciters
+title: Two reciters
+question: What did the two reciters learn about their difference?
+outcome:
+  id: is-g09.u3.o10
+  can: keep a difference of recitation apart from a difference of law
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: recitation, term: recitation, plain: "saying the words of the Qur'an aloud as they were taught" }
+  - { id: law, term: question of law, plain: "a question about what a person may or should do" }
+sources: ["h:bukhari-2410", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. In a study circle, Amal hears a classmate recite a verse with a wording she did not learn. She feels sure something has gone wrong. Before anyone argues, what might the difference be?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Amal find out before she decides?
+        options:
+          - { id: taught, text: "How her classmate was taught that wording.", correct: true, feedback: "Yes. Whether it is a taught reading or a slip cannot be settled by surprise alone." }
+          - { id: mine, text: "Whether most people in the circle recite it her way.", feedback: "Numbers in one room show what is common there. They do not show what was taught." }
+          - { id: meaning, text: "Which of the two wordings she finds easier to understand.", feedback: "Ease of understanding is not a test of whether a reading was taught." }
+        unsure: "What is Amal missing: a feeling about the wording, or a fact about it?"
+        hint: "Ask where each person's wording came from."
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-2410"
+        teach_heading: What the report tells
+        teach: |
+          A man heard another recite a verse differently from what he had heard. Prophet Muhammad told them both were right. A narrator adds, as what he thinks was also said, that they should not differ, because people before them differed and were ruined.
+        applies: |
+          The report answers one difference over a verse's recitation. It does not say that any wording a person likes is right. The added warning is reported with the narrator's own "I think", so we keep that doubt.
+      - type: gloss
+        term: recitation
+      - type: gloss
+        term: law
+      - type: text
+        text: |
+          Two differences can look alike. In one, people say the words in different taught ways. In the other, they ask what an act or a text requires. The second needs evidence and reasoning, and careful scholars may reach different answers.
+      - type: example
+        title: A worked example, using our own steps
+        setup: "Two people differ about a verse. Ask what exactly differs."
+        moves:
+          - { label: Words said aloud, text: "If the wording they recite differs, it is a question of recitation." }
+          - { label: What is required, text: "If they recite alike but disagree about what to do, it is a question of law." }
+          - { label: Whom to ask, text: "For either one, a qualified teacher can say what has been taught." }
+      - type: more
+        title: A note from the museum's records
+        source: "w:museum-records"
+        text: |
+          The museum's record on disagreement reports that al-Shatibi counted differences among reciters over ways of reading among those that are not real disagreement, since the ways were allowed without one being rejected for another.
+
+  - id: try
+    title: Sort the differences
+    minutes: 5
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "Each sentence is an invented case. Is it a difference of recitation or of law?"
+        categories:
+          - { id: rec, label: Recitation }
+          - { id: law, label: Law }
+        items:
+          - { id: vowel, text: "Two pupils, each taught by a qualified teacher, sound one word of a verse differently.", category: rec, feedback: "They differ in how the words are said." }
+          - { id: act, text: "Two scholars recite a verse alike but disagree about what it asks a traveller to do.", category: law, feedback: "The words are the same. The difference is about what to do." }
+          - { id: word, text: "Two learners have a different word in the same line, as each was taught it.", category: rec, feedback: "This is about the wording recited." }
+          - { id: report, text: "Two readers of one report disagree about whether a prayer may wait until arrival.", category: law, feedback: "They ask what may be done." }
+        after: "Sorting does not say who is right. It says which kind of question is on the table."
+        hint: "Ask of each case: do they say the words differently, or draw a different action from them?"
+
+  - id: repair
+    title: Repair a quick answer
+    minutes: 3
+    blocks:
+      - type: choice
+        id: stretch
+        evidence: guided
+        prompt: "Someone says, \"Both reciters were right, so in every disagreement both sides are right.\" What is the problem?"
+        options:
+          - { id: stretch, text: "The report speaks of one difference in recitation, not every disagreement.", correct: true, feedback: "Yes. The sentence stretches a report about two reciters over every argument." }
+          - { id: none, text: "The report says nothing about whether either reciter was right.", feedback: "It does: Prophet Muhammad told them both were right." }
+          - { id: ban, text: "The report forbids anyone ever to reach a different view.", feedback: "The warning concerns the two reciters' differing. It is reported with doubt, and it does not ban all careful difference." }
+        unsure: "What was the difference in the report about?"
+        hint: "Compare what the report is about with how far the sentence reaches."
+      - type: text
+        text: |
+          Name the kind of difference first. Then ask what evidence each side has. A report about reciting does not settle a question of what to do.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case. Tariq and Lina have learned one verse from different qualified teachers, and one word sounds different. A third pupil says, "One of your teachers must be careless."
+      - type: choice
+        id: reply
+        evidence: independent
+        prompt: Which reply is the most careful?
+        options:
+          - { id: ask, text: "\"It may be two taught ways. Let us ask a teacher who knows the readings.\"", correct: true, feedback: "Yes. It names a possibility without claiming it, and takes the question to someone who can tell." }
+          - { id: both, text: "\"Both must be right, because a report says two reciters were both right.\"", feedback: "That report settled those two reciters. It cannot vouch for a wording it never heard." }
+          - { id: one, text: "\"Whichever teacher has taught longer is surely the one with the right word.\"", feedback: "Years of teaching do not show which wording was taught, or whether both were." }
+        unsure: "Does anyone in the case yet know whether both wordings are taught ways?"
+        hint: "Who could check the wording, and what has nobody checked yet?"
+        retry:
+          prompt: "Another invented case. Two cousins recite a verse alike but disagree about what it asks of a sick person. What kind of question is this?"
+          options:
+            - { id: law, text: "A question of law: it is about what to do.", correct: true, feedback: "Yes. The words are not in dispute, so take the question of what to do to a scholar." }
+            - { id: rec, text: "A question of recitation: it is about a verse.", feedback: "Being about a verse is not enough. They say the words alike." }
+            - { id: none, text: "No real question, since both recite the verse well.", feedback: "Reciting well does not tell them what the verse asks. That still needs care." }
+
+recall:
+  - { id: is-g09.u3.l10.r1, q: "What did Prophet Muhammad tell the two who differed over a verse's recitation?", a: "That both were right. A narrator adds, as what he thinks was also said, that they should not differ, since people before them differed and were ruined." }
+  - { id: is-g09.u3.l10.r2, q: "How is a difference of recitation unlike a difference of law?", a: "One is about how the words are said as taught. The other is about what a person may or should do." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, "recitation" and "law". Invent two cases for each, using made-up names. Under each case, write one line: what exactly differs, and who could be asked. Check that no case under "recitation" is really about what to do.

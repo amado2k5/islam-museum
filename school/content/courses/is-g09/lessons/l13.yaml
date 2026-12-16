@@ -1,0 +1,203 @@
+id: is-g09.u4.l13
+unit: is-g09.u4
+number: 13
+slug: what-is-a-legal-school
+title: Three kinds of name
+question: What is a legal school?
+outcome:
+  id: is-g09.u4.o13
+  can: tell a legal school apart from a sect and from one person's opinion
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: madhhab
+  term: madhhab
+  plain: 'a legal school: a tradition of working out rulings, carried on by scholars, pupils and books'
+- id: jurist
+  term: jurist
+  plain: a scholar trained to study questions of religious law
+- id: sect
+  term: sect
+  plain: a group set apart mainly by what it believes (a working meaning for this lesson)
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: |-
+      In an invented study group, Noor writes: "My grandfather follows the Hanafi school and our neighbour follows the Shafi'i school. So they belong to two different religions, right?"
+
+      Her friend Idris answers: "No. I think a school is just what one teacher happened to think."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before reading, which guess about a legal school seems closest?
+    options:
+    - id: tradition
+      text: A way of working out rulings that many scholars carry on over generations.
+      feedback: Keep this guess. You will test it against the Hanafi and Shafi'i schools below.
+      correct: true
+    - id: religion
+      text: A separate religion with its own scripture and its own messenger.
+      feedback: The two names in the story are both schools within Sunni Islam. Read on and see what actually differs.
+    - id: single
+      text: The private opinions of one teacher, which nobody may question or add to.
+      feedback: A school carries a teacher's name, so this is an easy guess. Watch what that teacher's pupils did next.
+    unsure: Ask what would have to happen for one teacher's ideas to still be studied centuries later.
+    hint: Think about who carries an idea after its first teacher.
+- id: read
+  title: Read and compare
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: madhhab
+  - type: gloss
+    term: jurist
+  - type: text
+    text: |-
+      This course speaks from within mainstream Sunni Islam. A Sunni *madhhab*, or legal school, is mainly about law: how to pray, trade, marry and settle many practical questions, and how to reason towards an answer.
+
+      The four major Sunni schools are the Hanafi, Maliki, Shafi'i and Hanbali. Each is named after an early scholar. Other Muslim communities have legal traditions of their own.
+  - type: text
+    text: The Hanafi school is named after Abu Hanifa. According to an encyclopaedia article quoted in the Islam Museum's records, it grew out of an older circle of jurists in the city of Kufa. His pupils Abu Yusuf and al-Shaybani wrote its standard texts. The three often disagreed with one another. So a school can hold several views inside it.
+  - type: gloss
+    term: sect
+  - type: text
+    text: A school is not the same thing as a *sect*. The same kind of article says that scholars who followed the Shafi'i school in law did not all hold the same views in theology, the study of belief. Sharing a school did not mean agreeing on everything.
+  - type: example
+    title: A worked example
+    setup: 'Our own example. Take the sentence: "Teacher Karim thinks this contract is fine."'
+    moves:
+    - label: Whose view is it
+      text: One named person's.
+    - label: Is it a school
+      text: Not by itself. A school has a method, pupils, books and a long record of discussion.
+    - label: What to ask
+      text: Is he reporting his school, choosing among views inside it, or giving his own opinion?
+  - type: more
+    title: How a follower fits in
+    text: 'The Islam Museum''s records report that a person without legal training is expected to take a question to a recognised jurist and act on the answer. The same account says that membership was not necessarily fixed: a person could change school. For your own practice, ask a parent, a teacher or a qualified scholar.'
+    source: w:museum-records
+- id: try
+  title: Sort three kinds of name
+  minutes: 4
+  blocks:
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: Our own invented descriptions. What is each one describing?
+    categories:
+    - id: school
+      label: A legal school
+    - id: person
+      label: One person's opinion
+    - id: belief
+      label: A group set apart by belief
+    items:
+    - id: s1
+      text: Generations of jurists study one method of reaching rulings, add books to it and debate inside it.
+      category: school
+      feedback: 'Method, pupils, books and time: these are the marks of a school.'
+    - id: s2
+      text: A columnist writes what she herself would decide about a new kind of ticket.
+      category: person
+      feedback: It may be a thoughtful view, but it is hers. Nothing here shows a shared method or a line of pupils.
+    - id: s3
+      text: People are identified mainly by a teaching about belief that others reject.
+      category: belief
+      feedback: The dividing line described here is belief, not a method for practical rulings.
+    - id: s4
+      text: Two pupils of a founder disagree about a rule of sale, and later jurists keep studying both views.
+      category: school
+      feedback: Disagreement inside a shared tradition is normal for a school.
+    after: A school can contain many opinions. One opinion is not a school.
+    hint: 'Ask two things: how many people carry it, and is the dividing line about law or about belief?'
+- id: repair
+  title: Repair a sentence
+  minutes: 3
+  blocks:
+  - type: text
+    text: Idris wrote that a school is "just what one teacher thought". The name on a school can give that impression, but the Hanafi pupils show something else.
+  - type: choice
+    id: repair-it
+    evidence: guided
+    prompt: Which rewrite of his sentence fits the evidence in this lesson?
+    options:
+    - id: copy
+      text: A school repeats its founder's opinions, and its pupils never differ from him or from each other.
+      feedback: 'The Hanafi record says the opposite: the three leading authorities often disagreed.'
+    - id: grew
+      text: A school bears one scholar's name, but pupils and later jurists shaped it, and they could differ.
+      feedback: Yes. It keeps the link to the name and adds what the pupils did.
+      correct: true
+    - id: none
+      text: A school has nothing to do with the scholar it is named after.
+      feedback: That goes too far. Abu Hanifa and his pupils are exactly where the Hanafi story starts.
+    unsure: Look again at who wrote the standard Hanafi texts.
+    hint: Keep what is true about the name, then ask who did the writing.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'An invented heritage leaflet says: "Ustadha Salma belongs to the Maliki school. So everything she says at the weekend class is the Maliki school''s position."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the fairest comment on the leaflet?
+    options:
+    - id: all
+      text: It is right, because whatever a member says counts as the school's position.
+      feedback: A member can give a personal view, or repeat one view out of several. Membership alone does not turn every sentence into the school's.
+    - id: never
+      text: It is wrong, because a member of a school cannot report what the school holds.
+      feedback: She may well report it accurately. The problem is the word "everything".
+    - id: check
+      text: 'She may report her school, but each statement needs checking: school view, one view within it, or her own.'
+      feedback: Yes. A person, a view and a school are three different things.
+      correct: true
+    unsure: Could a jurist who follows a school also have a view of their own?
+    hint: Look at the word that claims the most.
+    reason:
+      prompt: What supports your answer?
+      options:
+      - id: inside
+        text: A school can hold several views, so one speaker is not the whole school.
+        feedback: Right. The disagreements between Abu Hanifa and his pupils show this.
+        correct: true
+      - id: young
+        text: Weekend classes are less serious than older books.
+        feedback: Where something is said does not decide whose view it is.
+      - id: belief
+        text: Legal schools are really groups divided by belief.
+        feedback: The lesson showed that a school is mainly about law.
+    retry:
+      prompt: 'Another one. A post by an invented writer says: "I follow the Hanbali school, and I think this new game token is allowed." What is the post?'
+      options:
+      - id: one
+        text: A view from a person who follows a school; it is not yet shown to be the school's view.
+        feedback: Yes. "I think" marks the view as the writer's, until it is traced to the school's jurists.
+        correct: true
+      - id: official
+        text: The Hanbali school's settled position, since the writer names the school.
+        feedback: Naming a school does not show what its jurists have said.
+      - id: newsect
+        text: The start of a new sect, because the question is new.
+        feedback: A new practical question is not a new teaching of belief.
+recall:
+- id: is-g09.u4.l13.r1
+  q: What is a madhhab?
+  a: 'A legal school: a tradition of working out rulings from the sources, carried on by scholars, pupils and books.'
+- id: is-g09.u4.l13.r2
+  q: Why is one scholar's opinion not the same as a school?
+  a: A school has a shared tradition with many jurists, and it can hold several views. One opinion is one person's view.
+paper:
+  title: Without a screen
+  text: 'Draw three boxes labelled School, One opinion and Group set apart by belief. Put these in the right box and say why: jurists over many generations developing one method; a columnist''s own view on a ticket; people identified mainly by a disputed teaching about belief.'

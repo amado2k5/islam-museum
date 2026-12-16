@@ -1,0 +1,210 @@
+id: is-g09.u8
+number: 8
+slug: unit-8
+title: Explain it without a winner
+question: Can you explain a disagreement so that both sides would recognise themselves?
+intro: |
+  This unit brings one skill together. You start with what two sides share, take out words that pick a winner, set out what each side rests on, and revise your explanation until it says no more than you can show.
+lessons: [is-g09.u8.l29, is-g09.u8.l30, is-g09.u8.l31, is-g09.u8.l32]
+likely_error: "Thinking that an explanation is unfinished until it says who is right."
+repair: "An explanation can be complete when it shows accurately what each side holds and rests on, and what is not settled. This does not mean that every view is equally right."
+summary_points:
+  - "Start with what both sides would accept, and do not invent agreement."
+  - "Replace words that praise or blame with words that say what each side holds and why."
+  - "Give each side its own reason. Where a source gives none, write that it is not given."
+  - "Match certainty to the sources, cite them, and label your own steps."
+key_visual: is-g09-u8-four-boxes
+handout:
+  title: The four-box explanation
+  task: |
+    Fold a sheet into four boxes: Common ground, Side one, Side two, Not settled. Case: a note says "Tidy the art table before you leave." One invented helper puts every brush away. Another leaves the wet brushes out to dry. Fill the boxes using only the case, then underline any word that praises or blames.
+  needs: Paper and a pen.
+investigation:
+  id: is-g09.u8.inv
+  title: The quiet study room
+  minutes: 30
+  brief: "On your own, write a short public explanation of an invented disagreement, then revise it once. Nobody collects it and nothing is marked."
+  steps:
+    - id: case
+      title: Read the case
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A sign in an invented library says: "Keep the study room quiet." Rana whispers to explain a sum to a friend. She says quiet means not disturbing others, and nobody at the next table looked up. Faris says quiet means no talking, because some readers lose their place at any voice.
+    - id: ground
+      title: Find the shared ground
+      minutes: 5
+      blocks:
+        - type: sort
+          id: inv-sort
+          evidence: guided
+          prompt: Sort each sentence using only the case.
+          categories:
+            - { id: shown, label: "The case shows it" }
+            - { id: not, label: "The case does not show it" }
+          items:
+            - { id: sign, text: "Both are talking about the same sign.", category: shown, feedback: "Both say what quiet on that sign means." }
+            - { id: reader, text: "Faris gives readers losing their place as a reason.", category: shown, feedback: "The case states his reason." }
+            - { id: noise, text: "Rana wants the room to be noisy.", category: not, feedback: "She speaks of whispering and of not disturbing others." }
+            - { id: annoy, text: "Faris dislikes Rana's friend.", category: not, feedback: "Nothing in the case speaks of this." }
+          hint: "Ask where in the case you could point to each sentence."
+    - id: draft
+      title: Draft four boxes
+      minutes: 12
+      blocks:
+        - type: text
+          text: |
+            On paper, head four boxes: Common ground, Rana, Faris, Not settled. In each side's box, give what that person holds and the reason given. In the last box, write what the sign does not decide and who could be asked. Keep it under 120 words.
+    - id: revise
+      title: Revise once
+      minutes: 8
+      blocks:
+        - type: teachback
+          id: inv-teach
+          prompt: Revise your draft once, then compare it with the model.
+          model: "Both Rana and Faris speak about the same sign and what quiet asks. Rana holds that a whisper is quiet if it disturbs nobody, and notes that the next table did not look up. Faris holds that quiet means no talking, because some readers lose their place at any voice. The sign does not say whether whispering counts. The person who put it up could be asked."
+          criteria:
+            - "The shared ground would be accepted by both people."
+            - "Each side has its own reason, with no word that praises or blames."
+            - "It says what is not settled and names who could be asked."
+  product: "A one-page, four-box explanation of the invented disagreement, revised once."
+  self_check:
+    - "Would Rana accept my account of her view?"
+    - "Would Faris accept my account of his view?"
+    - "Did I add any fact or reason that the case does not give?"
+    - "Did I change at least one sentence, and can I say why?"
+  paper: "All of this can be done on one sheet: copy the case's two views, fold the sheet into four boxes, write, underline any grading word and rewrite that line."
+checks:
+  a:
+    id: is-g09.u8.ca
+    title: Check A
+    items:
+      - id: is-g09.u8.ca.1
+        goal: is-g09.u8.o29
+        kind: recall
+        rationale: "Lesson 29: common ground is what both sides would accept."
+        type: choice
+        prompt: What belongs in the common ground of an explanation?
+        options:
+          - { id: both, text: "What each of the two sides would accept.", correct: true, feedback: "Yes. If either side would reject it, it is not shared." }
+          - { id: mid, text: "A halfway view that neither side holds.", feedback: "A halfway view is a new proposal, not something the two already share." }
+          - { id: most, text: "What most readers are likely to believe.", feedback: "Readers' beliefs do not tell us what the two sides share." }
+        unsure: "Think about who has to agree with a sentence for it to be shared."
+        hint: "Ask whose agreement the word common refers to."
+      - id: is-g09.u8.ca.2
+        goal: is-g09.u8.o30
+        kind: meaning
+        rationale: "Lesson 30: a loaded word grades while seeming to describe."
+        type: choice
+        prompt: Why is "Yasmin simply refuses to use the new list" a loaded sentence?
+        options:
+          - { id: grade, text: "It paints her as unreasonable without giving her view.", correct: true, feedback: "Yes. Simply refuses suggests she has no reason, and none is reported." }
+          - { id: name, text: "It names a person, and names always take a side.", feedback: "Naming who holds a view is often needed. The lean is in the other words." }
+          - { id: new, text: "It mentions a new list, and new things sound better.", feedback: "The word new only tells which list. Look at how her choice is described." }
+        unsure: "What would Yasmin say about herself instead?"
+        hint: "Ask which words tell you about her choice and which judge it."
+      - id: is-g09.u8.ca.3
+        goal: is-g09.u8.o31
+        kind: source
+        show: "h:bukhari-1947"
+        rationale: "Lesson 31: keep to what a report says about each side."
+        type: choice
+        prompt: Which table entry does this report support?
+        options:
+          - { id: fault, text: "Neither group of travellers found fault with the other.", correct: true, feedback: "Yes. That is what the report records." }
+          - { id: why, text: "Those who did not fast were following a doctor's advice.", feedback: "The report gives no reason for anyone's choice." }
+          - { id: rank, text: "Those who fasted were praised above those who did not.", feedback: "The report records no praise or ranking." }
+        unsure: "Read what the report says about how the travellers treated each other."
+        hint: "Ask whether you can point to the entry in the report."
+      - id: is-g09.u8.ca.4
+        goal: is-g09.u8.o32
+        kind: apply
+        rationale: "Lesson 32: match certainty to what was checked."
+        type: choice
+        prompt: An invented draft says "All members agree the hall is best." The writer asked two of ten members. Which revision is best?
+        options:
+          - { id: two, text: "Two of the ten members, the two I asked, prefer the hall.", correct: true, feedback: "Yes. It says exactly what was checked." }
+          - { id: most, text: "Most members would probably agree the hall is best.", feedback: "Probably does not turn two answers into most of ten." }
+          - { id: none, text: "Nobody can ever know what members think about the hall.", feedback: "The writer does know what two of them said, and can ask the others." }
+        unsure: "How many answers does the writer actually have?"
+        hint: "Ask how far the evidence reaches."
+      - id: is-g09.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: an explanation need not name a winner."
+        type: choice
+        prompt: "Two invented cooks differ on when to add salt. Each has given a reason. Nothing shown settles it. Which ending fits?"
+        options:
+          - { id: open, text: "\"These reasons differ. What is shown here does not settle it.\"", correct: true, feedback: "Yes. It is a complete and honest ending, and it leaves room to ask or test." }
+          - { id: win, text: "\"The second cook's reason is longer, so it is the better one.\"", feedback: "Length does not show which reason is better." }
+          - { id: equal, text: "\"So both cooks are certainly right and no test could matter.\"", feedback: "Nothing shown says both are right, or that a test could not help." }
+        unsure: "What has been shown, and what has not?"
+        hint: "Ask whether the ending claims more than the material in front of you."
+  b:
+    id: is-g09.u8.cb
+    title: Check B
+    items:
+      - id: is-g09.u8.cb.1
+        goal: is-g09.u8.o31
+        kind: recall
+        rationale: "Lesson 31: mark a missing reason as not given."
+        type: choice
+        prompt: A source states what one side did but not why. What goes in the reason box?
+        options:
+          - { id: gap, text: "That the source does not give the reason.", correct: true, feedback: "Yes. The gap is part of an accurate account." }
+          - { id: likely, text: "The reason that seems most likely to you.", feedback: "A likely guess would be read as the side's own reason." }
+          - { id: other, text: "The opposite of the other side's reason.", feedback: "People can differ without holding opposite reasons." }
+        unsure: "Where would a reason in the box have to come from?"
+        hint: "Ask who could be quoted or cited for what you write."
+      - id: is-g09.u8.cb.2
+        goal: is-g09.u8.o32
+        kind: meaning
+        rationale: "Lesson 32: to qualify is to show how sure you are and where a statement stops."
+        type: choice
+        prompt: What does it mean to qualify a claim?
+        options:
+          - { id: limit, text: "To say how sure you are or how far it goes.", correct: true, feedback: "Yes. The reader can then tell what is settled and what is not." }
+          - { id: maybe, text: "To add the word maybe to each sentence.", feedback: "Plain statements with a source do not need maybe." }
+          - { id: prove, text: "To repeat it firmly so readers accept it.", feedback: "Repeating a claim does not support it." }
+        unsure: "What would help a reader know how much to rely on a sentence?"
+        hint: "Ask what the reader learns about the claim after your change."
+      - id: is-g09.u8.cb.3
+        goal: is-g09.u8.o29
+        kind: source
+        show: "h:bukhari-946"
+        rationale: "Lesson 29: state shared ground from a report without inventing agreement."
+        type: choice
+        prompt: Which sentence states something both groups in this report share?
+        options:
+          - { id: same, text: "Both faced the same instruction when the time came.", correct: true, feedback: "Yes. One instruction was given, and both had to act on it." }
+          - { id: road, text: "Both decided that praying on the road was best.", feedback: "Only some prayed on the road. Others waited." }
+          - { id: agree, text: "Both later agreed that one reading was right.", feedback: "The report records no later agreement. It says neither was blamed." }
+        unsure: "What had happened to both groups before they acted differently?"
+        hint: "Ask whether the report says it of one group or of both."
+      - id: is-g09.u8.cb.4
+        goal: is-g09.u8.o30
+        kind: apply
+        rationale: "Lesson 30: rewrite a graded sentence as a description."
+        type: choice
+        prompt: "Which rewrite is fairest for \"Kareem stubbornly clings to paper maps\"?"
+        options:
+          - { id: plain, text: "\"Kareem prefers to use paper maps.\"", correct: true, feedback: "Yes. It says what he does without grading him." }
+          - { id: praise, text: "\"Kareem wisely stays with paper maps.\"", feedback: "Blame has turned into praise. It still grades." }
+          - { id: soft, text: "\"Kareem has not yet moved on from paper maps.\"", feedback: "It sounds gentle, but suggests he ought to move on." }
+        unsure: "Which version could Kareem and his critic both accept as a report?"
+        hint: "Ask whether the sentence says what he does or how good that is."
+      - id: is-g09.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: ask for a winner and you can still answer fairly."
+        type: choice
+        prompt: "A reader of your invented display asks, \"So which side won?\" Your sources do not decide it. What do you reply?"
+        options:
+          - { id: say, text: "\"My sources do not decide it. Here is what each side rests on.\"", correct: true, feedback: "Yes. It is honest about the limit and still gives the reader something to weigh or ask about." }
+          - { id: pick, text: "\"The first side, since I have to give some answer to you.\"", feedback: "A forced answer would claim what you cannot show." }
+          - { id: all, text: "\"Both won, because every view is as good as every other.\"", feedback: "Sources that do not decide one question do not show that all views are equal." }
+        unsure: "What can you truthfully tell this reader?"
+        hint: "Ask what your sources support, and stop there."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

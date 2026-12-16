@@ -1,0 +1,146 @@
+id: is-g09.u3.l12
+unit: is-g09.u3
+number: 12
+slug: where-care-is-needed
+title: Where care is needed
+question: Where does a difference need more care?
+outcome:
+  id: is-g09.u3.o12
+  can: sort what is clear, what is doubtful and what to ask about
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: clear, term: clear, plain: "known to be allowed or not, on evidence the person has good reason to trust" }
+  - { id: doubtful, term: doubtful, plain: "not yet known to the person as allowed or not" }
+sources: ["h:bukhari-52", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. Lina finds two unsigned notes about whether something is allowed. One says yes and one says no. Neither gives a reason. A friend says, "They differ, so choose the one you like."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most careful thing Lina can say now?
+        options:
+          - { id: dont, text: "\"I do not know yet, and I can ask someone qualified.\"", correct: true, feedback: "Yes. Two bare answers do not tell her which is sound." }
+          - { id: like, text: "\"Two answers exist, so either one is safe to follow.\"", feedback: "The notes show no reasons. That two answers exist does not make either one sound." }
+          - { id: no, text: "\"One note says no, so it is certainly not allowed.\"", feedback: "The note gives no reason either. It cannot make the matter certain." }
+        unsure: "What does Lina actually know, apart from what the two notes claim?"
+        hint: "Does either note show why?"
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-52"
+        teach_heading: What the report tells
+        teach: |
+          Al-Numan ibn Bashir narrates that what is lawful is clear and what is unlawful is clear, and between them are doubtful matters that many people do not know. Keeping away from the doubtful protects a person's religion and honour.
+        applies: |
+          The report speaks of matters, not of scholars. Using it to decide how much care a difference needs is our own step. It gives no list of which matters are doubtful.
+      - type: gloss
+        term: clear
+      - type: gloss
+        term: doubtful
+      - type: figure
+        asset: is-g09-u3-clear-doubtful
+        state: before
+      - type: text
+        text: |
+          "Many people do not know" leaves room for some who do. So a matter that is doubtful to you may be clear to a person with knowledge.
+
+          So, in our own words, a difference needs more care where you cannot yet tell which side of the line a matter is on. Two loud opinions do not settle it, and neither does a feeling of certainty. Look for what each answer rests on, and ask someone qualified.
+      - type: example
+        title: A worked example, using our own steps
+        setup: "Lina's two notes give no reasons."
+        moves:
+          - { label: Is it clear to me?, text: "No. I have no evidence that I can weigh or trust." }
+          - { label: What do I do meanwhile?, text: "Hold back, without calling it forbidden." }
+          - { label: What do I ask?, text: "Ask a qualified person what the matter is and what it rests on." }
+      - type: more
+        title: A wider note from the museum's records
+        source: "w:museum-records"
+        text: |
+          The museum's record says matters settled by decisive evidence, such as the duty of the five daily prayers, are not open to disagreement. In matters of scholarly reasoning, where evidence can be hidden or seem to conflict, disagreement occurs and the one who differs is excused.
+
+  - id: try
+    title: Sort what you know
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: "Each sentence is invented. Using only what it says, is the matter clear to the person or doubtful to them?"
+        categories:
+          - { id: clear, label: Clear to the person }
+          - { id: doubt, label: Doubtful to the person }
+        items:
+          - { id: prayer, text: "Zaid knows the duty of the five daily prayers is established and agreed.", category: clear, feedback: "The sentence says it is established and agreed." }
+          - { id: notes, text: "Mona has two unsigned answers that clash and nothing else.", category: doubt, feedback: "She cannot yet tell which, if either, is sound." }
+          - { id: label, text: "Sami cannot find out what an item on a food list is made from.", category: doubt, feedback: "He lacks a fact he needs before anyone can answer." }
+          - { id: shown, text: "A trusted teacher showed Hana the evidence that an act is forbidden, and that scholars agree.", category: clear, feedback: "She has evidence and agreement from someone she has good reason to trust." }
+        after: "Doubtful is not the same as forbidden. It says what the person does not yet know."
+        hint: "For each person, ask: what has been shown to them?"
+
+  - id: repair
+    title: Repair two shortcuts
+    minutes: 3
+    blocks:
+      - type: choice
+        id: shortcut
+        evidence: guided
+        prompt: "Someone says, \"If I am unsure, it must be forbidden for everyone.\" What is wrong?"
+        options:
+          - { id: mine, text: "My doubt is about my knowledge; others may know.", correct: true, feedback: "Yes. The report says many people do not know, not that nobody does." }
+          - { id: allow, text: "If I am unsure, it must be allowed for everyone.", feedback: "This swaps one shortcut for another. Doubt settles neither answer." }
+          - { id: skip, text: "Doubtful matters do not need any thought.", feedback: "The report advises keeping away from them, which takes thought." }
+        unsure: "Does your not knowing change what another person knows?"
+        hint: "Whose knowledge does the word \"unsure\" describe?"
+      - type: text
+        text: |
+          For your own practice, ask a parent, teacher or qualified scholar. Keeping back from the doubtful is not a reason to worry without end.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case. Before a club supper, Dina reads an ingredient name she does not recognise. Nobody there knows what it is made from.
+      - type: choice
+        id: supper
+        evidence: independent
+        prompt: What should Dina do?
+        options:
+          - { id: find, text: "Leave that dish for now and find out what the item is made from.", correct: true, feedback: "Yes. She keeps back from the doubtful and seeks the missing fact, then asks a scholar if the ruling is still unclear." }
+          - { id: forbid, text: "Tell everyone the dish is forbidden, since the name is strange.", feedback: "A strange name shows only that she does not know it. That is doubt, not proof." }
+          - { id: eat, text: "Eat it, since many others at the supper are eating it.", feedback: "Others' eating does not tell her what is in it." }
+        reason:
+          prompt: Why is this matter doubtful for Dina?
+          options:
+            - { id: fact, text: "She lacks a fact she needs.", correct: true, feedback: "Yes. Until she knows what it is, the question cannot be answered." }
+            - { id: split, text: "Scholars are known to differ over this item.", feedback: "The case says nothing about scholars. Do not add it." }
+        unsure: "What is the one thing nobody at the supper knows?"
+        hint: "What is missing before anyone could answer at all?"
+        retry:
+          prompt: "An invented game club asks whether a new kind of prize draw is allowed. Members have only guesses. What is the careful course?"
+          options:
+            - { id: ask, text: "Hold the draw back and take a clear description to a scholar.", correct: true, feedback: "Yes. A clear account of how it works lets someone with knowledge answer." }
+            - { id: vote, text: "Vote, and treat the winning side as the answer.", feedback: "A vote shows what members prefer. It is not evidence about the matter." }
+            - { id: rule, text: "Declare it forbidden for all clubs, so that nobody takes a risk.", feedback: "Members do not yet know. Declaring a ruling goes far beyond keeping back." }
+
+recall:
+  - { id: is-g09.u3.l12.r1, q: "What does the report narrated by al-Numan ibn Bashir say lies between the clear lawful and the clear unlawful?", a: "Doubtful matters that many people do not know. Keeping away from them protects a person's religion and honour." }
+  - { id: is-g09.u3.l12.r2, q: "Is a doubtful matter the same as a forbidden one?", a: "No. It is a matter the person does not yet know about. They can keep back and ask someone qualified." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: "clear", "doubtful" and "what I would ask". Invent three cases with made-up names. Write what each person has been shown, place the case, and for each doubtful one write one question for a qualified person.

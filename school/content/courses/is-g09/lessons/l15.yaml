@@ -1,0 +1,184 @@
+id: is-g09.u4.l15
+unit: is-g09.u4
+number: 15
+slug: al-shafii-and-ahmad-ibn-hanbal
+title: Two more on the line
+question: Who were al-Shafi'i and Ahmad ibn Hanbal?
+outcome:
+  id: is-g09.u4.o15
+  can: add al-Shafi'i and Ahmad ibn Hanbal to a timeline and say what each is known for
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: usul
+  term: usul al-fiqh
+  plain: the study of the sources of law and how rulings are drawn from them
+- id: hadith
+  term: hadith
+  plain: a report about what Prophet Muhammad said, did or approved
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Your class timeline already has Abu Hanifa (about 699 to 767) and Malik (about 711 to 795). A card arrives: "Al-Shafi''i, born 767, studied with Malik."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Using only these dates and this card, what must be true?
+    options:
+    - id: met-ah
+      text: Al-Shafi'i sat in Abu Hanifa's lessons as a young man.
+      feedback: Al-Shafi'i was born in the year Abu Hanifa died, so he could not have been his pupil.
+    - id: overlap
+      text: Al-Shafi'i's life overlapped with Malik's.
+      feedback: Yes. Born 767, while Malik lived until 795. That gives time for study.
+      correct: true
+    - id: older
+      text: Al-Shafi'i was older than Malik.
+      feedback: 'Compare the birth years: about 711 and 767.'
+    unsure: Put the three birth years in order and see who was still alive.
+    hint: Compare each date on the card with the dates on the line.
+- id: read
+  title: Read about two more scholars
+  minutes: 7
+  blocks:
+  - type: text
+    text: '*Muhammad ibn Idris al-Shafi''i* was born in 150 AH (767 CE). Reports differ on where: Gaza is most often preferred, and Ashkelon and Yemen are also named. He grew up in Makkah, studied with Malik in Madinah, spent time in Iraq and finally settled in Fustat, in Egypt. He died there in 204 AH (820 CE).'
+  - type: gloss
+    term: usul
+  - type: text
+    text: 'He is known above all for *usul al-fiqh*. His book the Risala sets out the sources of law and puts them in order: the Qur''an and the Sunnah are the foundation, and reasoning by analogy works from them.'
+  - type: gloss
+    term: hadith
+  - type: text
+    text: '*Ahmad ibn Hanbal* was born in 164 AH (780 CE) and died in Baghdad in 241 AH (855 CE). He is known for gathering *hadith*; his large collection is called the Musnad, and his son Abdullah arranged and added to it. He is also remembered for refusing, under pressure from rulers, to say that the Qur''an was created. He was beaten and held in prison. The Hanbali school carries his name.'
+  - type: text
+    text: The two probably met in Baghdad, though one encyclopaedia article doubts that they knew each other closely.
+  - type: example
+    title: A worked example
+    setup: Our own example of adding al-Shafi'i to the timeline.
+    moves:
+    - label: Line
+      text: Start the bar at 767 and end it at 820.
+    - label: City
+      text: 'Write the places in order: Makkah, Madinah, Iraq, Fustat.'
+    - label: Known for
+      text: The Risala and usul al-fiqh.
+  - type: more
+    title: How the two schools were written down
+    text: The Islam Museum's records say al-Shafi'i's pupils in Egypt passed on his later teaching. Ahmad wrote no book of law; his sons and students wrote down his answers and arranged them by legal topic. One scholar, Abu Bakr al-Khallal, later collected them.
+    source: w:museum-records
+- id: try
+  title: Build the order
+  minutes: 4
+  blocks:
+  - type: order
+    id: line
+    evidence: guided
+    prompt: Put these four events in order of date.
+    items:
+    - id: ahd
+      text: Ahmad ibn Hanbal dies.
+    - id: sb
+      text: Al-Shafi'i is born.
+    - id: md
+      text: Malik dies.
+    - id: ab
+      text: Ahmad ibn Hanbal is born.
+    orders:
+    - - sb
+      - ab
+      - md
+      - ahd
+    why: Al-Shafi'i was born in 767, Ahmad in 780, Malik died in 795 and Ahmad died in 855.
+    hint: Write a year beside each event first.
+- id: repair
+  title: Repair a claim
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A pupil writes: "Ahmad collected hadith, so he was not a scholar of law." The Islam Museum''s records say some writers made this objection, and that replies to it point to Ahmad''s legal answers and the books of Hanbali jurists.'
+  - type: choice
+    id: repair-claim
+    evidence: guided
+    prompt: Which sentence is the fairest repair?
+    options:
+    - id: only
+      text: Ahmad gathered hadith and had no views on legal questions.
+      feedback: The records say he was asked legal questions and that his answers were written down.
+    - id: both
+      text: Ahmad is known for hadith, and his legal answers were gathered into a school of law.
+      feedback: Yes. One strength does not cancel the other.
+      correct: true
+    - id: book
+      text: Ahmad wrote a large law book, so the objection fails.
+      feedback: The records say he did not write one. His answers were recorded by others.
+    unsure: What did his sons and students write down?
+    hint: A person can be known for one thing and also do another.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'An invented exhibition panel about another scholar says: "She collected reports. Her pupils wrote down her answers on inheritance and trade, and arranged them by topic. She wrote no law book."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What can you say from the panel?
+    options:
+    - id: nolaw
+      text: She had nothing to say about law, since she wrote no law book.
+      feedback: The panel says her pupils recorded her answers on inheritance and trade.
+    - id: school
+      text: She founded a school of law.
+      feedback: The panel does not say that a tradition grew up and continued after her.
+    - id: answers
+      text: Her views on some legal matters are known through what her pupils recorded.
+      feedback: Yes. This claims just what the panel supports.
+      correct: true
+    unsure: Which sentence could you defend with a line from the panel?
+    hint: Do not add what the panel does not tell you, and do not remove what it does.
+    reason:
+      prompt: What made you choose it?
+      options:
+      - id: support
+        text: The panel says pupils recorded her answers, so that route to her views is shown.
+        feedback: Right.
+        correct: true
+      - id: fame
+        text: Anyone on a panel must have founded a school.
+        feedback: A panel can show many kinds of people.
+      - id: book
+        text: Only a book written by the scholar counts as evidence of views.
+        feedback: Pupils' records are evidence too, as with Ahmad and Abu Hanifa.
+    retry:
+      prompt: 'Another one. A panel says: "He wrote a book on how to rank the sources of law." Which field is the book about?'
+      options:
+      - id: usul
+        text: Usul al-fiqh, the study of sources and method.
+        feedback: Yes. Ranking the sources is a question of method.
+        correct: true
+      - id: hadith
+        text: A hadith collection that lists reports by narrator.
+        feedback: A collection gathers reports. This book is about how sources stand to each other.
+      - id: history
+        text: A history of the cities where scholars lived.
+        feedback: The panel is about sources of law, not places.
+recall:
+- id: is-g09.u4.l15.r1
+  q: What is al-Shafi'i especially known for?
+  a: His work on usul al-fiqh, especially the Risala, which defines and ranks the sources of law.
+- id: is-g09.u4.l15.r2
+  q: What is Ahmad ibn Hanbal known for?
+  a: Gathering hadith in the Musnad, refusing under pressure to say the Qur'an was created, and the legal school that carries his name.
+paper:
+  title: Without a screen
+  text: Draw one line from 690 to 860. Draw a bar for al-Shafi'i from 767 to 820 and one for Ahmad ibn Hanbal from 780 to 855. Under each bar write one thing he is known for. Then mark the years in which both were alive.

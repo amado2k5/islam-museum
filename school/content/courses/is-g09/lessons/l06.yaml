@@ -1,0 +1,159 @@
+id: is-g09.u2.l6
+unit: is-g09.u2
+number: 6
+slug: when-careful-judgement-errs
+title: Careful, and still mistaken
+question: What happens when a careful judgement turns out wrong?
+outcome:
+  id: is-g09.u2.o6
+  can: say what the report about a judge's effort promises and what it does not promise
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ijtihad, term: ijtihad, plain: "a qualified jurist's serious effort to work out a ruling from the sources" }
+  - { id: judge, term: judge, plain: "a person with the job of deciding a case" }
+sources: ["h:bukhari-7352", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A judge at a contest
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra judges an invented poetry contest. She reads every entry twice, checks the rules and picks a winner. A week later, someone shows her that the winning poem arrived one day after the closing date. Her decision was careful. It was also mistaken.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think careful effort can guarantee?
+        options:
+          - id: process
+            text: It can show that she tried properly, but not that she got it right.
+            correct: true
+            feedback: "Keep this idea. Effort describes how you work. Being right describes the result. The two can come apart."
+          - id: result
+            text: If her effort was serious enough, then the decision she reached must also be right.
+            feedback: "Yusra's effort was serious, and a fact still slipped past her."
+          - id: worthless
+            text: Since she was wrong, the careful reading was worth nothing.
+            feedback: "The mistake matters, but it does not erase the care. Ask what each one is about."
+        unsure: "Separate how she worked from what she concluded."
+        hint: "Ask two questions: how did she decide, and was the decision correct?"
+
+  - id: read
+    title: Read the report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-7352"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 7352), narrated by Amr ibn al-As, says that when a judge strives to reach a ruling and is right, he has two rewards. When he strives and is wrong, he has one reward.
+        applies: |
+          The report speaks of a judge who strives. It does not speak of someone who simply guesses.
+      - type: gloss
+        term: judge
+      - type: gloss
+        term: ijtihad
+      - type: text
+        text: |
+          Notice what is promised: a reward for striving, both when the result is right and when it is not. Notice also what is left out. The report does not turn a wrong ruling into a right one. It does not say a mistake harms no one. It does not say that every person who gives an opinion receives this reward.
+
+          The museum's record on ijtihad describes it as the jurist's effort to draw a ruling from the evidence. It reports the view of the scholar al-Sayis that this effort aims to uncover God's ruling, not to make a new law.
+      - type: more
+        title: Correcting a view
+        text: |
+          The museum's record on disagreement says that a jurist who had not seen a clear and authentic piece of evidence, and went against it, is excused after making the effort. It adds that his followers are excused for leaving his view in favour of the correct evidence.
+        source: "w:museum-records"
+      - type: example
+        title: Reading a promise closely
+        setup: "A claim says: \"The report promises every judge is right.\" Test it."
+        moves:
+          - { label: Find the words, text: "The report names two outcomes, right and wrong." }
+          - { label: Compare, text: "If a striving judge can be wrong, striving does not guarantee being right." }
+          - { label: Repair, text: "Say it promises a reward for striving, with more for a right result." }
+
+  - id: try
+    title: Promised or not
+    minutes: 5
+    blocks:
+      - type: sort
+        id: promise
+        evidence: guided
+        prompt: Sort each sentence by what the report says.
+        categories:
+          - { id: yes, label: "The report says this" }
+          - { id: no, label: "The report does not say this" }
+        items:
+          - { id: i1, text: "A judge who strives and is right has two rewards.", category: yes, feedback: "This is the first half." }
+          - { id: i2, text: "A judge who strives and is wrong has one reward.", category: yes, feedback: "This is the second half." }
+          - { id: i3, text: "Once a judge has strived, his ruling is correct.", category: no, feedback: "The report itself includes the case where he is wrong." }
+          - { id: i4, text: "A wrong ruling can never hurt anyone.", category: no, feedback: "Nothing about harm is mentioned. A reward for effort does not remove consequences." }
+          - { id: i5, text: "Anyone who offers a quick guess has one reward.", category: no, feedback: "The report speaks of striving by a judge. A quick guess is something else." }
+        hint: "Look for the words about striving and about right or wrong."
+
+  - id: repair
+    title: Careless is not the same
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some people say, "If even a mistake earns a reward, then care hardly matters, and any view will do." The report does not support this. The reward it names goes with striving. It says nothing in favour of careless or wishful answers.
+      - type: choice
+        id: careless
+        evidence: guided
+        prompt: A pupil says, "So I can rule however I like." Which reply fits the report?
+        options:
+          - id: effort
+            text: The report ties reward to striving, and it is about a judge.
+            correct: true
+            feedback: "Yes. Both details limit the claim: who is meant, and what that person does."
+          - id: fine
+            text: Yes, because even a wrong answer still earns something, so care hardly matters.
+            feedback: "It drops the striving and the judge. The pupil has been promised nothing by this report."
+          - id: never
+            text: No, because a careful judge is never wrong.
+            feedback: "The report plainly allows that a striving judge can be wrong."
+        unsure: "Who is named in the report, and what does he do?"
+        hint: "Read the sentence about who strives."
+
+  - id: transfer
+    title: A change of view
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, a qualified scholar studies a question with care and gives an answer. Later, a colleague shows her a text she had not considered. She reads it, agrees that it changes the matter, and says so.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best description of this?
+        options:
+          - id: honest
+            text: Careful work can be mistaken, and correcting it is part of care.
+            correct: true
+            feedback: "Yes. The first effort and the later correction fit together. Neither makes the other false."
+          - id: shame
+            text: She cannot really have tried the first time, or she would never have missed such a text.
+            feedback: "Missing a text does not show a lack of effort. Do not judge what was in her mind."
+          - id: keep
+            text: Her first answer stays right, because she had strived for it.
+            feedback: "Striving does not make an answer right. The new evidence is what matters here."
+        unsure: "Does effort decide whether an answer is right?"
+        hint: "Ask what changed and why."
+        retry:
+          prompt: "Another. A judge weighs the evidence he has. Later, new evidence shows he was mistaken. Which fits the report?"
+          options:
+            - { id: s, text: "His striving is still named as rewarded, though his result was wrong.", correct: true, feedback: "Yes. That is the second case the report gives." }
+            - { id: r, text: "His result now counts as right, because at the time he could not have known any better.", feedback: "The report calls this case wrong. It does not turn it into right." }
+            - { id: n, text: "His striving counts for nothing once the mistake is found.", feedback: "The report gives one reward to the judge who strives and is wrong." }
+
+recall:
+  - { id: is-g09.u2.l6.r1, q: "What does the report in Sahih al-Bukhari (7352) say about a judge who strives?", a: "If he is right, he has two rewards; if he is wrong, he has one." }
+  - { id: is-g09.u2.l6.r2, q: "Name one thing the report does not promise.", a: "It does not promise that the ruling is correct, that a mistake harms nobody, or that any guess by anyone is rewarded." }
+
+paper:
+  title: Two boxes
+  text: |
+    Draw two boxes headed "The report says" and "The report does not say". Write two sentences in the first and three in the second. Then write one sentence on why a correction can belong to careful work.

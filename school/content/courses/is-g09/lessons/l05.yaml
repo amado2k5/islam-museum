@@ -1,0 +1,169 @@
+id: is-g09.u2.l5
+unit: is-g09.u2
+number: 5
+slug: two-readings-of-one-instruction
+title: Two readings, one instruction
+question: How could two groups of companions both be following one instruction?
+outcome:
+  id: is-g09.u2.o5
+  can: retell the report about Banu Qurayzah and state what each group did and how each read the instruction
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wording, term: wording, plain: "the exact words that were said" }
+  - { id: meaning, term: intended meaning, plain: "what the speaker wanted the words to do" }
+  - { id: reading, term: reading, plain: "one understanding of what some words ask" }
+sources: ["h:bukhari-946", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A delayed doorway
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented school concert, an organiser tells two helpers, "Do not hand out the programmes until you reach the hall." The hall doors stay locked. Visitors queue in the corridor, asking for programmes so they can read them while they wait.
+
+          One helper hands them out. The other waits.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading on, what might be true of the two helpers?
+        options:
+          - id: both
+            text: Both are trying to obey, but they understand the words differently.
+            correct: true
+            feedback: "This is possible. One may hold to the exact words, and the other to what the organiser seemed to want. You would need their reasons to know."
+          - id: one
+            text: Since they acted differently, one of them must have ignored the organiser.
+            feedback: "Different actions can come from different understandings. Nothing yet shows that either helper stopped caring what the organiser said."
+          - id: none
+            text: The instruction can no longer matter, because the doors stayed locked.
+            feedback: "Both helpers may still be thinking about the instruction. A surprise makes it harder to apply, but does not remove it."
+        unsure: "Ask what each helper might have thought the organiser wanted."
+        hint: "Ask how each helper would explain the choice if you asked them."
+
+  - id: read
+    title: Read the report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-946"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that after a campaign Prophet Muhammad told his companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time came while some were still on the road. Some prayed there, saying that delaying it was not what he had wanted of them. Others waited. When he was told, he did not blame any of them.
+        applies: |
+          This was a particular instruction to particular people. It is not a rule for when you may pray today.
+      - type: gloss
+        term: wording
+      - type: gloss
+        term: meaning
+      - type: gloss
+        term: reading
+      - type: text
+        text: |
+          We can describe two readings. The group that waited held to the wording: not until we arrive. The group that prayed on the road looked to the intended meaning, as they understood it. The report gives their reason in a few words: putting the prayer off was not what he had wanted of them.
+
+          The report records that he blamed neither group. It does not say that he called one reading better. It does not say that both were equally correct either. Sunni scholars have discussed this report when explaining how honest reasoners can differ.
+      - type: figure
+        asset: is-g09-u2-two-readings
+        state: before
+      - type: more
+        title: Where the museum's record uses it
+        text: |
+          The museum's record on disagreement gives this report as one piece of support for the view that difference over detailed matters can be allowed. It says that some companions prayed and some said they would not pray until they reached the place.
+        source: "w:museum-records"
+      - type: example
+        title: A worked retelling
+        setup: "Here is a careful retelling in three parts."
+        moves:
+          - { label: The instruction, text: "Do not pray the afternoon prayer until Banu Qurayzah." }
+          - { label: The two actions, text: "Some prayed on the road. Others waited until later." }
+          - { label: The response, text: "Prophet Muhammad was told and did not blame anyone." }
+
+  - id: try
+    title: Keep the report's edges
+    minutes: 5
+    blocks:
+      - type: sort
+        id: edges
+        evidence: guided
+        prompt: Sort each sentence. Is it in the report as summarised here, or not?
+        categories:
+          - { id: in, label: "In the report" }
+          - { id: out, label: "Not in the report" }
+        items:
+          - { id: i1, text: "The instruction was about the afternoon prayer.", category: in, feedback: "Yes. The report names the afternoon prayer and Banu Qurayzah." }
+          - { id: i2, text: "Some prayed while they were still on the road.", category: in, feedback: "This is one of the two actions the report gives." }
+          - { id: i3, text: "Prophet Muhammad praised one group as wiser.", category: out, feedback: "The report only says he did not blame any of them. No group is praised above the other." }
+          - { id: i4, text: "The two groups quarrelled about it for a long time.", category: out, feedback: "The report says nothing about a quarrel." }
+          - { id: i5, text: "Others waited before praying.", category: in, feedback: "This is the second action." }
+          - { id: i6, text: "Anyone with a good reason may delay any prayer.", category: out, feedback: "This would turn one event into a general rule. The report does not say that." }
+        after: "The last sentence shows a common slip: stretching one report into a rule."
+        hint: "Ask of each sentence whether you could point to it in the report."
+
+  - id: repair
+    title: Does anything go?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "If both groups were left without blame, then an instruction means whatever you like." That skips something. Each group was responding to the instruction and had a way of understanding it.
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: Which reply answers that claim best?
+        options:
+          - id: reason
+            text: The difference grew from how the words were understood, not from preference.
+            correct: true
+            feedback: "Yes. Both groups took the instruction seriously. A choice made only because it is convenient is a different thing."
+          - id: any
+            text: Any action at all is fine, provided the person who does it feels completely sincere about it.
+            feedback: "Feeling sincere is not a reading of the words. In the report, each action connects to the instruction itself."
+          - id: win
+            text: One group must have been wrong, so the report is only about who won.
+            feedback: "The report does not name a winner. Do not supply one."
+        unsure: "What did both groups have in common?"
+        hint: "Look at what each action was responding to."
+
+  - id: transfer
+    title: A different setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented library, a helper is told, "Do not shelve returned books until the list is updated." The computer stops working for the day. Amal leaves the books in the trolley. Bilal writes each title on paper, ticks them off and shelves them.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which description is the fairest?
+        options:
+          - id: fair
+            text: They may read the instruction differently, so ask each one why.
+            correct: true
+            feedback: "Yes. Amal may hold to the words; Bilal may think a paper list meets their purpose. Their reasons settle which it is."
+          - id: lazy
+            text: Amal plainly cares more about the library than Bilal does, because she changed nothing.
+            feedback: "Waiting can come from care, and so can acting. This judges a person's heart from one action."
+          - id: same
+            text: Both are plainly right, so nobody needs to hear their reasons.
+            feedback: "We do not know yet. The person who gave the instruction, or their reasons, may show a problem."
+        unsure: "What would you need to hear before judging either of them?"
+        hint: "Think about what one action can and cannot tell you."
+        retry:
+          prompt: "Another. A cook's note says, \"Do not serve the soup until the bell.\" The bell is broken. One pupil serves at the usual time; another waits and asks an adult. What is fair to say?"
+          options:
+            - { id: f, text: "Each may understand the note differently. Ask why before judging.", correct: true, feedback: "Yes. Ask what each took the note to want." }
+            - { id: s, text: "The one who served at the usual time plainly did not care at all what the note said.", feedback: "Serving at the usual time may be an attempt to keep what the note was for." }
+            - { id: w, text: "The one who asked is certainly right about what was meant.", feedback: "Asking is sensible, but it does not show what the note meant." }
+
+recall:
+  - { id: is-g09.u2.l5.r1, q: "In the report about Banu Qurayzah, what did each group do?", a: "Some prayed the afternoon prayer on the road; others waited. Prophet Muhammad, when told, did not blame any of them." }
+  - { id: is-g09.u2.l5.r2, q: "What does the report not tell us?", a: "It does not name a better group or say that both readings were equally correct. It does not make a general rule for delaying prayer." }
+
+paper:
+  title: Two columns
+  text: |
+    Draw a sheet with two columns headed "prayed on the road" and "waited". Above both, write the instruction. In each column, write what the group did and how you would describe its reading. Below both, write the response. Mark any sentence that is your own explanation with a star.

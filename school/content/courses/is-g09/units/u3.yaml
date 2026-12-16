@@ -1,0 +1,242 @@
+id: is-g09.u3
+number: 3
+slug: unit-3
+title: Why scholars differ
+question: Which differences are part of careful work, and how are they held?
+intro: |
+  Two careful people can meet the same words and act differently. In this unit you find exactly where they part, keep a difference of recitation apart from a difference of law, describe two permitted choices without picking a winner, and notice when a matter is doubtful enough to ask about first.
+lessons: [is-g09.u3.l9, is-g09.u3.l10, is-g09.u3.l11, is-g09.u3.l12]
+likely_error: "Thinking that when two people differ, one side must be disobeying."
+repair: "Ask what each side believes the source asks, and what it rests on. A difference in reading is not by itself disobedience, and it does not make every view sound."
+summary_points:
+  - "A point of difference is the exact word or idea two readers take differently, once you set aside what they share."
+  - "Differences in how a verse is recited and differences about what to do are different kinds of question."
+  - "On journeys with Prophet Muhammad, those who fasted and those who did not found no fault with each other."
+  - "Between the clearly lawful and clearly unlawful are doubtful matters; not knowing is a reason to ask, not to rule."
+key_visual: is-g09-u3-difference-card
+handout:
+  title: My difference card
+  task: |
+    Draw one card with four boxes: shared source, first reading, second reading, courtesy between them. Fill it for an invented difference of your own. Under the card, write one thing that the source does not settle.
+  needs: Paper and a pen.
+investigation:
+  id: is-g09.u3.inv
+  title: The difference card
+  minutes: 30
+  brief: "Make a card that shows a shared source, two readings and the courtesy between them, first from a report and then from a case you invent."
+  steps:
+    - id: report
+      title: Read the report again
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "h:bukhari-946"
+          teach: |
+            Told not to pray the afternoon prayer until reaching Banu Qurayzah, some companions prayed on the road when its time came and others waited. When Prophet Muhammad was told, he blamed none of them.
+        - type: sort
+          id: card
+          evidence: guided
+          prompt: Put each sentence in its place on the card.
+          categories:
+            - { id: shared, label: Shared source }
+            - { id: reading, label: One group's course }
+            - { id: courtesy, label: Courtesy }
+          items:
+            - { id: told, text: "An instruction about where to pray the afternoon prayer.", category: shared, feedback: "Both groups started from it." }
+            - { id: road, text: "Praying on the road when the time came.", category: reading, feedback: "This was what one group did." }
+            - { id: wait, text: "Waiting until arrival to pray.", category: reading, feedback: "This was what the other group did." }
+            - { id: blame, text: "Prophet Muhammad blamed none of them.", category: courtesy, feedback: "This is how the report ends." }
+          hint: "Ask whether a sentence is what both heard, what one group did, or how it was received."
+    - id: plan
+      title: Plan your own case
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "An invented card about a rule that says, \"Leave the room tidy.\""
+          moves:
+            - { label: Shared source, text: "The rule on the wall, which both accept." }
+            - { label: First reading, text: "Nia: put away what you used yourself." }
+            - { label: Second reading, text: "Bo: leave the whole room in order." }
+            - { label: Courtesy, text: "Each says what the other means before asking the rule's writer." }
+        - type: choice
+          id: fair
+          evidence: guided
+          prompt: "On the invented card, which line about Nia's reading is fair?"
+          options:
+            - { id: fair, text: "Nia holds that the rule asks each person to tidy what they used.", correct: true, feedback: "Yes. Nia could agree that this is her view." }
+            - { id: lazy, text: "Nia only tidies her own things because that is less work for her.", feedback: "This gives her a motive the card does not show." }
+            - { id: nocare, text: "Nia does not really mind whether the room is tidy at all.", feedback: "She accepts the rule. Her reading of it is narrower, not absent." }
+          unsure: "Would Nia agree that the line says what she thinks?"
+          hint: "Which line reports a view and adds no motive?"
+    - id: make
+      title: Make your card
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: own
+          prompt: "Invent a rule or notice and two people who read it differently. Write the four boxes and one thing the source does not settle. Use made-up names."
+          model: |
+            Source: a sign says "Quiet during study time." First reading: Ria thinks no talking at all. Second reading: Teo thinks soft talk about the work is fine. Courtesy: each says the other's view back fairly, then asks who wrote the sign. Not settled: the sign does not say how quiet.
+          criteria:
+            - "Both readings start from the same source."
+            - "Each reading could be accepted by the person who holds it."
+            - "It names what is not settled, without choosing a winner."
+        - type: choice
+          id: verdict
+          evidence: independent
+          prompt: "On an invented card, both people accept the sign and differ about one word. Which line belongs under \"courtesy\"?"
+          options:
+            - { id: listen, text: "Each restates the other's reading until the other agrees it is fair.", correct: true, feedback: "Yes. This treats the other reading as worth getting right." }
+            - { id: agree, text: "Both must agree that the two readings are equally right.", feedback: "Courtesy does not require calling them equal. It requires fair dealing." }
+            - { id: drop, text: "Both stop discussing it and never ask what the word means.", feedback: "Avoiding the question leaves the difference unexamined." }
+          unsure: "What would make each person feel fairly heard?"
+          hint: "Which line helps them understand one another without deciding the word?"
+          retry:
+            prompt: "On another card, two people read the same notice differently. Which sentence belongs under \"not settled\"?"
+            options:
+              - { id: open, text: "\"The notice does not say how long the rule lasts.\"", correct: true, feedback: "Yes. It names a gap in the source itself." }
+              - { id: fault, text: "\"One of them is surely ignoring the notice.\"", feedback: "That judges a person. Nothing shows either ignores it." }
+              - { id: fixed, text: "\"The first reader is clearly right.\"", feedback: "This settles the matter and gives no evidence for doing so." }
+  product: "One difference card with a shared source, two readings, a courtesy and one open point."
+  self_check:
+    - "Both readings start from the same source."
+    - "Neither reading is described with a motive I cannot see."
+    - "My courtesy box says what each person does."
+    - "I named at least one thing that is not settled."
+  paper: "Draw the four boxes on a sheet. Copy the three sentences about the report into the shared source, the two courses and the courtesy, then make your own card underneath."
+checks:
+  a:
+    id: is-g09.u3.ca
+    title: Check A
+    items:
+      - id: is-g09.u3.ca.1
+        goal: is-g09.u3.o9
+        kind: recall
+        rationale: "Recall of how the report about Banu Qurayzah ends, from lesson 9."
+        type: choice
+        prompt: "In the report about Banu Qurayzah, what happened when Prophet Muhammad was told?"
+        options:
+          - { id: none, text: "He did not blame any of them.", correct: true, feedback: "Yes. The report ends there." }
+          - { id: waited, text: "He said only those who waited were right.", feedback: "The report records no such ruling in favour of one group." }
+          - { id: again, text: "He told both groups to repeat the prayer.", feedback: "The report records no instruction to pray again." }
+        unsure: "Picture the end of the report. What was said about the two groups?"
+        hint: "Ask what the report tells us he did, and add nothing to it."
+      - id: is-g09.u3.ca.2
+        goal: is-g09.u3.o10
+        kind: meaning
+        rationale: "Meaning of a difference of recitation against a difference of law, from lesson 10."
+        type: choice
+        prompt: "Which is a difference of law rather than of recitation?"
+        options:
+          - { id: act, text: "Two people recite a verse alike and disagree on what it asks.", correct: true, feedback: "Yes. The words are shared; the action is in question." }
+          - { id: word, text: "Two people recite one word of a verse differently.", feedback: "That concerns how the words are said." }
+          - { id: sound, text: "Two teachers sound a letter of the verse in different ways.", feedback: "This too is about how the words are said." }
+        unsure: "Which case is about what a person should do?"
+        hint: "Ask of each case: what exactly differs?"
+      - id: is-g09.u3.ca.3
+        goal: is-g09.u3.o11
+        kind: source
+        show: "h:bukhari-1947"
+        rationale: "Source use from lesson 11: what the report about travellers supports."
+        type: choice
+        prompt: "Which sentence does the report shown here support?"
+        options:
+          - { id: nofault, text: "Travellers who fasted and those who did not did not blame one another.", correct: true, feedback: "Yes. The report says this in both directions." }
+          - { id: better, text: "Travellers who did not fast made the better choice.", feedback: "The report ranks neither choice." }
+          - { id: always, text: "Travellers were required not to fast on the road.", feedback: "Some travellers in the report were fasting." }
+        unsure: "Which words of the report show how each group treated the other?"
+        hint: "Ask of each sentence: can I point to it in the report?"
+      - id: is-g09.u3.ca.4
+        goal: is-g09.u3.o12
+        kind: apply
+        rationale: "Application of lesson 12 to a new case: doubtful, and what to ask."
+        type: choice
+        prompt: "Invented case. Rafi hears two clashing answers about a new game's rules, with no reasons given. What fits him?"
+        options:
+          - { id: ask, text: "It is doubtful to him for now, and he can ask someone qualified.", correct: true, feedback: "Yes. He has claims but nothing to weigh them with." }
+          - { id: ban, text: "It is clearly forbidden, because one answer said so.", feedback: "One bare answer does not make a matter clear." }
+          - { id: free, text: "It is clearly allowed, because the two answers cancel.", feedback: "Clashing claims leave the question open. They do not settle it as allowed." }
+        unsure: "What has Rafi been shown, besides the two claims?"
+        hint: "Ask whether he has evidence or only statements."
+      - id: is-g09.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error that one side must be disobeying."
+        type: choice
+        prompt: "Invented case. A note says, \"Lock up when the meeting ends.\" Ines locks as soon as the talk stops. Jon waits until the last person leaves. What is fair to say?"
+        options:
+          - { id: read, text: "They may read \"ends\" differently; ask what each took it to mean.", correct: true, feedback: "Yes. It looks for the point of difference before judging." }
+          - { id: ines, text: "Ines must be ignoring the note, since people were still there.", feedback: "Ines acted on the note. She may take \"ends\" to mean the end of the talk." }
+          - { id: jon, text: "Jon must be ignoring the note, since the talk had stopped.", feedback: "Jon also acted on it. He may take the meeting to end when people leave." }
+        unsure: "Could each of them say, truthfully, that they followed the note?"
+        hint: "Before blaming anyone, ask which word could be read two ways."
+  b:
+    id: is-g09.u3.cb
+    title: Check B
+    items:
+      - id: is-g09.u3.cb.1
+        goal: is-g09.u3.o11
+        kind: recall
+        rationale: "Recall of the verse's allowance for the sick and travellers, from lesson 11."
+        type: choice
+        prompt: "What does Qur'an 2:185 say for a person who is sick or on a journey?"
+        options:
+          - { id: days, text: "To fast the same number of other days.", correct: true, feedback: "Yes. The days are made up." }
+          - { id: none, text: "Nothing is to be made up later.", feedback: "The verse names other days to be fasted." }
+          - { id: half, text: "To fast half as many days later.", feedback: "The verse speaks of the same number." }
+        unsure: "What does the verse say about days?"
+        hint: "Recall the number the verse names for later."
+      - id: is-g09.u3.cb.2
+        goal: is-g09.u3.o9
+        kind: meaning
+        rationale: "Meaning of a point of difference, from lesson 9."
+        type: choice
+        prompt: "What is the \"point of difference\" between two readers?"
+        options:
+          - { id: point, text: "The exact word or idea they take differently.", correct: true, feedback: "Yes. It comes after setting aside what they share." }
+          - { id: anger, text: "The moment when they begin to feel annoyed.", feedback: "Feelings may arise, but they are not what is read differently." }
+          - { id: whole, text: "Everything that each of them believes about the matter.", feedback: "They usually share much. The point is the part that differs." }
+        unsure: "What would you still disagree about after listing all you share?"
+        hint: "Ask what a careful reader would put a finger on."
+      - id: is-g09.u3.cb.3
+        goal: is-g09.u3.o10
+        kind: source
+        show: "h:bukhari-2410"
+        rationale: "Source use from lesson 10: keeping the narrator's doubt and the report's scope."
+        type: choice
+        prompt: "Which statement about the report shown here is careful?"
+        options:
+          - { id: hedge, text: "The added warning is given as what a narrator thinks was also said.", correct: true, feedback: "Yes. The report keeps that hedge, and so should we." }
+          - { id: any, text: "It shows that any wording a person chooses to recite is right.", feedback: "It speaks of these two recitations, not of any choice." }
+          - { id: one, text: "It shows that one of the two men had heard the verse wrongly.", feedback: "Prophet Muhammad told them both were right." }
+        unsure: "Which part of the report is told with less certainty?"
+        hint: "Read for the words that show how sure the teller is."
+      - id: is-g09.u3.cb.4
+        goal: is-g09.u3.o12
+        kind: apply
+        rationale: "Application of lesson 12: sorting by what a person has been shown."
+        type: sort
+        prompt: "Invented cases. Using only what each says, sort them."
+        categories:
+          - { id: clear, label: Clear to the person }
+          - { id: ask, label: Doubtful; ask first }
+        items:
+          - { id: agreed, text: "Umar has been shown the evidence and agreement that an act is forbidden, by a teacher he has good reason to trust.", category: clear, feedback: "He has evidence he can rely on." }
+          - { id: rumour, text: "Pia has only a friend's guess that an act is allowed.", category: ask, feedback: "A guess is not evidence." }
+          - { id: recipe, text: "Ken does not know what one part of a recipe is made from.", category: ask, feedback: "He lacks a needed fact." }
+        hint: "For each, ask what has been shown and by whom."
+      - id: is-g09.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "Invented case. Two cooks read \"add a little salt\" and use different amounts. One says, \"You ignored the recipe.\" What is the better reply?"
+        options:
+          - { id: ask, text: "\"What do you take 'a little' to mean? Here is how I read it.\"", correct: true, feedback: "Yes. It opens the point of difference and judges nobody." }
+          - { id: equal, text: "\"Any amount at all counts, because every reading of it is right.\"", feedback: "A phrase can be open without allowing every amount." }
+          - { id: blame, text: "\"You are the one who ignored it, since my amount is normal.\"", feedback: "This answers blame with blame and says nothing about the words." }
+        unsure: "Which reply would help them find where they part?"
+        hint: "Ask which reply looks at the words before judging the person."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
