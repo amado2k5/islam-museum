@@ -28,7 +28,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const D = ui(lang).dive;
 const HOST = "https://dive.islam.museum";
-const pic = `background-image: url("${HOST}/media/front/banner-1600.webp"); background-image: image-set(url("${HOST}/media/front/banner-1600.webp") 1x, url("${HOST}/media/front/banner-2560.webp") 2x)`;
+const pic = `--dvf-small: url("${HOST}/media/front/banner-1600.webp"); --dvf-large: url("${HOST}/media/front/banner-2560.webp")`;
 const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}");
 // Six columns and five horseshoe arches of a palace court, standing on the sand: the wall with its openings cut out.
 const BAYS = [0, 1, 2, 3, 4].map((i) => 836 + i * 64);
