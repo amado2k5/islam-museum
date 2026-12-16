@@ -64,6 +64,13 @@ it. A person should look first at Unit 2 (becoming answerable), Unit 3 (the cond
 (fasting in illness, the ransom in 2:184, shortening the prayer), the grading of Abu Dawud 4398 and the safeguarding
 wording in lessons 24 and 27. It goes live only at your next school deploy.
 
+## Islamic History 8, 16 December 2026
+
+`ih-g08` ("Routes across sand and sea", 32 lessons) is released in the repository on the AI-review route. The
+reviewers found more here than in the other courses (ChatGPT 9 high), and part of it came from the museum's own
+records: `docs/facts-to-verify.md` names four that look wrong and were not edited. A historian should look first at
+the Mansa Musa lessons, the maps and the buildings. Going live is your deploy.
+
 ## Hadith 8, 16 December 2026
 
 `hd-g08` ("One teaching, told in more than one way", 32 lessons) is released in the repository on the AI-review
