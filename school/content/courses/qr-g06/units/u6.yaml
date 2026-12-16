@@ -1,0 +1,239 @@
+id: qr-g06.u6
+number: 6
+slug: unit-6
+title: A question and an answer
+question: What do people say when they look back?
+intro: |
+  Verses 6 to 11 of Surah al-Mulk speak of those who disbelieve in their Lord. They are asked whether a warner came to them, and they answer. You say what the verses say, calmly and without drawing anything. You learn what listening and admitting mean. If anything here worries you, talk to a safe adult you trust.
+lessons: [qr-g06.u6.l21, qr-g06.u6.l22, qr-g06.u6.l23, qr-g06.u6.l24]
+likely_error: "Using these verses to say which real people will be punished."
+repair: "Say what the verses say and add no names. A learner cannot see into anyone's heart. The same surah says Allah knows what is in the breasts (verse 13)."
+summary_points:
+  - "Verses 6 to 8 warn those who disbelieve in their Lord of punishment in hell."
+  - "The wardens ask whether no warner came. The answer is that one did, and they denied."
+  - "Verse 10 names two things they had not done: listening and having sense."
+  - "Verse 11 says they admit their sins. To admit is to say openly that something is true."
+key_visual: qr-u6-question-answers
+handout:
+  title: Question, answer, admitting
+  task: |
+    Make four boxes in a column: "The warning (verses 6 to 8)", "The question (verse 8)", "The answers (verses 9 and 10)" and "Admitting (verse 11)". Write one calm sentence in each, in your own words. Draw no pictures. Beside each box, say who is speaking or who is spoken about.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g06.u6.inv
+  title: Who says what?
+  minutes: 20
+  brief: "A reading guide for verses 6 to 11 has lost its labels. You will put each line with the right speaker and keep every line as small as its verse."
+  steps:
+    - id: warning
+      title: The warning
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:67:6-8"
+          teach: |
+            These verses speak about those who disbelieve in their Lord. The wardens are the keepers who ask them a question. If this worries you, you can stop and talk to a safe adult you trust.
+        - type: choice
+          id: who
+          evidence: guided
+          prompt: Whom do verses 6 to 8 speak about?
+          options:
+            - { id: deny, text: "Those who disbelieve in their Lord.", correct: true, feedback: "Yes. Verse 6 says so." }
+            - { id: all, text: "All people who have ever been born.", feedback: "Verse 6 is narrower than this. It says who." }
+            - { id: forget, text: "The wardens who ask them a question.", feedback: "The wardens ask. These verses are about those they ask." }
+          unsure: "Read the start of verse 6."
+          hint: "The first verse of the three says who."
+    - id: talk
+      title: Question and answer
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:67:8-9"
+          teach: |
+            The wardens ask. Those who are asked answer.
+        - type: sort
+          id: speakers
+          evidence: guided
+          prompt: Put each line with its speaker.
+          categories:
+            - { id: ask, label: "The wardens" }
+            - { id: answer, label: "Those asked" }
+          items:
+            - { id: a, text: "Did no warner come to you?", category: ask, feedback: "This is the question." }
+            - { id: b, text: "A warner came to us.", category: answer, feedback: "This is part of the reply." }
+            - { id: c, text: "We denied.", category: answer, feedback: "They say this of themselves." }
+            - { id: d, text: "We said that Allah had revealed nothing.", category: answer, feedback: "They report what they had said." }
+            - { id: e, text: "We said: you are only in great error.", category: answer, feedback: "They report this too as their own earlier words." }
+          hint: "Find the question mark in the meaning."
+        - type: teachback
+          id: retell
+          prompt: "Retell the question and the answer to someone, or write them."
+          model: |
+            The wardens ask whether no warner came. Those asked say: yes, a warner came to us, but we denied, and we said, "Allah has revealed nothing; you are only in great error." Those last words are what they say they had said.
+          criteria:
+            - "The wardens ask the question."
+            - "The answer begins with yes: a warner came."
+            - "No names of real people are added."
+    - id: end
+      title: The last two lines
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:10-11"
+          teach: |
+            They say what they had not done, and they admit their sins.
+        - type: choice
+          id: close
+          evidence: independent
+          prompt: Which line closes the guide fairly?
+          options:
+            - { id: fair, text: "They say that had they listened or had sense, they would not be among the people of the flames. So they admit their sins; those people are far from mercy.", correct: true, feedback: "Yes. It keeps to verses 10 and 11." }
+            - { id: excuse, text: "They say no one spoke to them, and they deny their sins.", feedback: "Verse 9 says a warner came, and verse 11 says they admit." }
+            - { id: names, text: "They admit their sins, and the guide lists who they are.", feedback: "The verses give no list of names." }
+          unsure: "Check each part against verses 10 and 11."
+          hint: "Look at what they say they had not done, and what they now do."
+  product: "A four-box guide: warning, question, answer, admitting."
+  self_check:
+    - "Each line has the right speaker."
+    - "No line adds a detail or a name."
+    - "I drew no picture of punishment."
+    - "I know which adult I could talk to if something worries me."
+  paper: "Cut four cards: warning, question, answer, admitting. Write one calm sentence on each from the meanings in the print pack, then lay them in order."
+checks:
+  a:
+    id: qr-g06.u6.ca
+    title: Check A
+    items:
+      - id: qr-g06.u6.ca.1
+        goal: qr-g06.u6.o22
+        kind: recall
+        show: "q:67:8"
+        rationale: "Recall of the wardens' question, from lesson 22."
+        type: choice
+        prompt: "What do the wardens ask?"
+        options:
+          - { id: warner, text: "Whether no warner came.", correct: true, feedback: "Yes. That is the question in verse 8." }
+          - { id: sent, text: "Who sent them there.", feedback: "That is not asked. Read the end of verse 8." }
+          - { id: long, text: "How long they will stay.", feedback: "That is not asked here." }
+        unsure: "The question is at the end of verse 8."
+        hint: "Read what comes after ask them."
+      - id: qr-g06.u6.ca.2
+        goal: qr-g06.u6.o24
+        kind: meaning
+        rationale: "Meaning of admit from lesson 24."
+        type: choice
+        prompt: "What does it mean to admit something?"
+        options:
+          - { id: say, text: "To say openly that it is true.", correct: true, feedback: "Yes, especially something you did wrong." }
+          - { id: feel, text: "To feel sad about it in private.", feedback: "Feeling sad may go with it, but admitting means saying so." }
+          - { id: explain, text: "To explain why it was not your fault.", feedback: "That explains it away. Admitting says it is so." }
+        unsure: "Picture someone who did something wrong. What must they do for you to say they admitted it?"
+        hint: "Is it something felt, said openly or explained away?"
+      - id: qr-g06.u6.ca.3
+        goal: qr-g06.u6.o21
+        kind: source
+        show: "q:67:6-7"
+        rationale: "Source use from lesson 21."
+        type: sort
+        prompt: "Which of these do verses 6 and 7 say?"
+        categories:
+          - { id: said, label: "Said in the verses" }
+          - { id: not-said, label: "Not said here" }
+        items:
+          - { id: a, text: "Hell is a bad end.", category: said, feedback: "Verse 6 says this." }
+          - { id: b, text: "They hear it roaring.", category: said, feedback: "Verse 7 says this." }
+          - { id: c, text: "A warner is named.", category: not-said, feedback: "No name is given in these verses." }
+        hint: "Point to words for each line in the two verses."
+      - id: qr-g06.u6.ca.4
+        goal: qr-g06.u6.o23
+        kind: apply
+        rationale: "Application of lesson 23: listening and thinking."
+        type: choice
+        prompt: "A librarian explains how to return a book. Which pupil both listens and thinks about it?"
+        options:
+          - { id: both, text: "One who attends, then works out which day to bring the book back.", correct: true, feedback: "Yes. The words are taken in and used." }
+          - { id: hear, text: "One who stands nearby and talks to a friend the whole time.", feedback: "The words may reach the ear, but not the attention." }
+          - { id: words, text: "One who repeats the last word she said, without knowing what it was about.", feedback: "Repeating a sound is not understanding it." }
+        unsure: "Look for two things: attention, then thought."
+        hint: "Which pupil does something with what was said?"
+      - id: qr-g06.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error: naming real people."
+        type: choice
+        prompt: "After reading verses 6 to 11, a pupil says a certain classmate is one of those spoken about. What is the careful reply?"
+        options:
+          - { id: no-judge, text: "\"The verses name nobody we know, and we cannot see into anyone's heart.\"", correct: true, feedback: "Yes. We say what the verses say and leave the judging to Allah. If someone is being treated unkindly, tell a safe adult you trust, and another if they do not help." }
+          - { id: check, text: "\"Let us watch that classmate for a week and then decide whether it is true.\"", feedback: "Watching cannot show a heart, and it may hurt the classmate. It is not ours to decide." }
+          - { id: agree, text: "\"You may be right, if the classmate did not listen in the lesson today.\"", feedback: "Not listening in a lesson is not what the verses are about, and we do not apply them to people we know." }
+        unsure: "Do the verses give any names? Can a pupil see what another person believes?"
+        hint: "Think about what a learner can and cannot know."
+  b:
+    id: qr-g06.u6.cb
+    title: Check B
+    items:
+      - id: qr-g06.u6.cb.1
+        goal: qr-g06.u6.o23
+        kind: recall
+        show: "q:67:10"
+        rationale: "Recall of the two things in verse 10, from lesson 23."
+        type: choice
+        prompt: "Verse 10 names two things. Which pair is it?"
+        options:
+          - { id: ls, text: "Listening and having sense.", correct: true, feedback: "Yes. These are the two." }
+          - { id: ws, text: "Listening and admitting.", feedback: "Admitting comes in verse 11. Verse 10 names another pair." }
+          - { id: sr, text: "Seeing and having sense.", feedback: "Verse 10 speaks of listening, not seeing." }
+        unsure: "Read the meaning from had we."
+        hint: "Both are things done with what one is told."
+      - id: qr-g06.u6.cb.2
+        goal: qr-g06.u6.o21
+        kind: meaning
+        rationale: "Meaning of warning from lesson 21."
+        type: choice
+        prompt: "What is a warning?"
+        options:
+          - { id: before, text: "Words about a danger, given before it comes.", correct: true, feedback: "Yes. It gives a person the chance to take care." }
+          - { id: after, text: "Words of blame, given after harm is done.", feedback: "That looks back. A warning comes first." }
+          - { id: prize, text: "Words of praise for work done well.", feedback: "That is praise. A warning speaks of a danger." }
+        unsure: "Think of a time when words about a danger would be most useful."
+        hint: "When does it come?"
+      - id: qr-g06.u6.cb.3
+        goal: qr-g06.u6.o24
+        kind: source
+        show: "q:67:11"
+        rationale: "Source use from lesson 24."
+        type: choice
+        prompt: "According to verse 11, what do they admit?"
+        options:
+          - { id: sins, text: "Their sins.", correct: true, feedback: "Yes. The verse says they acknowledge their sins." }
+          - { id: warner, text: "That no warner came to them.", feedback: "Verse 9 says a warner did come." }
+          - { id: wardens, text: "The wardens' question.", feedback: "The question was asked in verse 8. Verse 11 speaks of what they admit." }
+        unsure: "Acknowledge is another word for admit."
+        hint: "Read the first part of the verse."
+      - id: qr-g06.u6.cb.4
+        goal: qr-g06.u6.o22
+        kind: apply
+        show: "q:67:9"
+        rationale: "Application of lesson 22: keeping the speaker with the words."
+        type: choice
+        prompt: "A card says only: \"Allah has revealed nothing.\" It cites verse 9. What is the repair?"
+        options:
+          - { id: speaker, text: "Say that these are words the people asked report they had said.", correct: true, feedback: "Yes. With the speaker restored, the card no longer misleads." }
+          - { id: bigger, text: "Write the words in larger letters and add the surah's name.", feedback: "The surah's name helps a reader find it, but the speaker is still missing." }
+          - { id: warden, text: "Say that these are words the wardens teach to those they ask.", feedback: "The wardens ask the question. The answer is from those asked." }
+        unsure: "Who is speaking when these words appear?"
+        hint: "Find the words They say."
+      - id: qr-g06.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error, with a new setting."
+        type: choice
+        prompt: "In a group chat for a reading club, someone posts verse 6 and adds a neighbour's name. What should you do?"
+        options:
+          - { id: stop, text: "Ask them to remove the name, and tell a safe adult who runs the club.", correct: true, feedback: "Yes. The verse names no neighbour, and naming someone can hurt them. Telling an adult is the right help." }
+          - { id: add, text: "Add the names of other people who seem to fit the verse as well.", feedback: "This spreads the harm. A learner does not judge anyone's heart." }
+          - { id: share, text: "Pass the message to friends so that they can give their view.", feedback: "Passing it on puts the name before more people." }
+        unsure: "Who could be hurt by the name, and who can help?"
+        hint: "Think about the person whose name was added."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

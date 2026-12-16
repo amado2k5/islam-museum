@@ -1,0 +1,259 @@
+id: qr-g06.u3
+number: 3
+slug: unit-3
+title: A warning in al-Humazah
+question: What does the surah warn against?
+intro: |
+  Surah al-Humazah opens with a warning about hurting other people. Then it describes a person who gathered wealth and thought it would make them live for ever. In this unit you read verses 1 to 4 calmly, keep your restating close to the words, and learn where a small echo can be found in the text.
+lessons: [qr-g06.u3.l9, qr-g06.u3.l10, qr-g06.u3.l11, qr-g06.u3.l12]
+likely_error: "Thinking that the warning in verse 1 is only about lies that are spoken aloud."
+repair: "Ask how a person can be hurt: to their face or behind their back, by a word or a gesture. The two commentaries describe more than spoken lies."
+summary_points:
+  - "Verse 104:1 warns every slandering traducer. As the commentaries describe, it warns against putting others down and mocking them, by words or gestures. Telling a safe adult about harm is not that."
+  - "Verses 104:2 and 104:3 describe a person who gathered wealth and counted it, and thought the wealth would make them live for ever."
+  - "Verse 104:4 answers No and warns of the Consuming One. We restate it without picturing it and judge no real person."
+  - "Echo letters: qaf, ta (emphatic), ba, jim or dal said without a vowel, also by stopping, give a small bounce. We practise the written sukun, reading on; learn other cases with a qualified reciter."
+key_visual: qr-u3-warning
+handout:
+  title: Warning, thought, answer
+  task: |
+    Fold a sheet into three columns headed "Warning" (verse 1), "Thought" (verses 2 and 3) and "Answer" (verse 4). In each, write one short sentence that restates the verses and adds nothing. Under the columns, write the two tests for an echo letter and one example with its word number. Finish with one sentence that begins: "A way I will use my words kindly is..."
+  needs: Paper and a pen.
+investigation:
+  id: qr-g06.u3.inv
+  title: A three-part card
+  minutes: 20
+  brief: "A reading corner needs one card for surah al-Humazah, verses 1 to 4. It must say what the verses say and add nothing."
+  steps:
+    - id: warn
+      title: The warning
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:104:1"
+          teach: |
+            This verse warns against putting others down and mocking them, by words or gestures. Telling a safe adult about harm is not that. Write one sentence for your card about it.
+        - type: sort
+          id: warn-sort
+          evidence: guided
+          prompt: Which sentences belong on a card about verse 1?
+          categories:
+            - { id: yes, label: "Keeps to the verse" }
+            - { id: no, label: "Adds or narrows" }
+          items:
+            - { id: a, text: "The verse warns against putting others down and mocking them.", category: yes, feedback: "This keeps to the verse as the commentaries describe it." }
+            - { id: b, text: "The verse warns only people who tell lies out loud.", category: no, feedback: "It narrows the warning. The commentaries include gestures and words behind someone's back." }
+            - { id: c, text: "The verse names a pupil in our class.", category: no, feedback: "It names no one." }
+          hint: "Look for words the translation does not give."
+    - id: wealth
+      title: The thought
+      minutes: 6
+      blocks:
+        - type: source
+          ref: "q:104:2-3"
+          teach: |
+            These verses tell of a person who gathered wealth and counted it, and thought the wealth would make them live for ever. Write one sentence for each.
+        - type: order
+          id: wealth-order
+          evidence: guided
+          prompt: Put the ideas in order.
+          items:
+            - { id: think, text: "The person thinks the wealth will make them immortal." }
+            - { id: warned, text: "A warning is given against putting others down and mocking them." }
+            - { id: gather, text: "The person gathers wealth and counts it." }
+          orders:
+            - [warned, gather, think]
+          why: "Verse 1 gives the warning, verse 2 tells what was done and verse 3 what was thought."
+          hint: "Match each idea to verse 1, 2 or 3."
+    - id: answer
+      title: The answer
+      minutes: 4
+      blocks:
+        - type: source
+          ref: "q:104:4"
+          teach: |
+            The verse answers No and warns of the Consuming One. Write one calm sentence. Draw no picture.
+        - type: choice
+          id: answer-choice
+          evidence: guided
+          prompt: Which sentence answers verse 3 fairly?
+          options:
+            - { id: no, text: "No. Wealth will not make that person live for ever.", correct: true, feedback: "Yes. Verse 4 rejects the thought." }
+            - { id: bad, text: "No. Having any money is always a mistake.", feedback: "The verse rejects a thought about living for ever. It does not say that money is always wrong." }
+            - { id: maybe, text: "Perhaps wealth can do it if it is large enough.", feedback: "The verse says No firmly." }
+          unsure: "Which thought comes just before the answer?"
+          hint: "Ask what verse 3 claims, and then what verse 4 says to it."
+    - id: card
+      title: Make the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card-say
+          prompt: "Write your card: warning, thought, answer. Say each in one sentence."
+          model: |
+            Warning: the surah warns against putting others down and mocking them. Thought: a person gathered wealth and counted it, and thought the wealth would make them live for ever. Answer: No. The person will surely be flung to the Consuming One.
+          criteria:
+            - "Each sentence keeps to its verse."
+            - "No real person is named."
+            - "Nothing frightening is added."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "Someone adds to your card: \"And this will happen to our neighbour.\" What do you do?"
+          options:
+            - { id: take, text: "Remove it, because the verse names nobody.", correct: true, feedback: "Yes. We do not judge a heart or decide who a warning falls on." }
+            - { id: keep, text: "Keep it, if the neighbour is known to be unkind.", feedback: "Even unkind actions do not let us say what will happen to a person." }
+            - { id: ask, text: "Change it to \"might happen\" to be fair.", feedback: "Softening it still names a real person. The verse names none." }
+          unsure: "Does the verse name anyone?"
+          hint: "Check each word of the added sentence against the verses."
+          retry:
+            prompt: "Another card says: \"Verse 2 means he stole all of it.\" What do you do?"
+            options:
+              - { id: fix, text: "Change it to say that the person gathered wealth and counted it.", correct: true, feedback: "Yes. The verse does not say how it was got." }
+              - { id: stay, text: "Leave it, since gathering means taking from others.", feedback: "Gathering does not mean stealing. Read the verse." }
+              - { id: drop, text: "Remove all mention of wealth from the card.", feedback: "Wealth is in the verse. Keep it, but say only what the verse says." }
+  product: "A card with three short sentences: the warning, the thought and the answer."
+  self_check:
+    - "Each sentence keeps to its verse."
+    - "No one is named or judged."
+    - "I added no picture or story."
+  paper: "Fold a sheet into three and head the parts Warning, Thought, Answer. Write one sentence in each from the verses. The unit handout sets out the same task."
+checks:
+  a:
+    id: qr-g06.u3.ca
+    title: Check A
+    items:
+      - id: qr-g06.u3.ca.1
+        goal: qr-g06.u3.o10
+        kind: recall
+        rationale: "Recall of what verse 3 says the person thinks, from lesson 10."
+        type: choice
+        prompt: "What does verse 104:3 say the person thinks?"
+        options:
+          - { id: live, text: "That wealth will make them immortal.", correct: true, feedback: "Yes. That is what verse 3 says." }
+          - { id: friend, text: "That wealth has been gathered and counted.", feedback: "That is what verse 2 says the person did, not what verse 3 says he thinks." }
+          - { id: safe, text: "That wealth will keep every trouble away.", feedback: "The verse does not speak of every trouble. It speaks of living for ever." }
+        unsure: "Think of the word in the translation about living."
+        hint: "Recall what the person expected from the wealth."
+      - id: qr-g06.u3.ca.2
+        goal: qr-g06.u3.o9
+        kind: meaning
+        rationale: "Meaning of backbiting from lesson 9."
+        type: choice
+        prompt: "What does it mean to backbite someone?"
+        options:
+          - { id: away, text: "To say something true about them that they would dislike, when they are not there.", correct: true, feedback: "Yes. They cannot hear or answer." }
+          - { id: face, text: "To say something they dislike to them while they are listening.", feedback: "Then they are there. Backbiting happens when they are not." }
+          - { id: help, text: "To tell a safe adult you trust that they are being hurt.", feedback: "That is getting help, not backbiting." }
+        unsure: "Think about where the person is when the words are said."
+        hint: "Ask whether the person can hear."
+      - id: qr-g06.u3.ca.3
+        goal: qr-g06.u3.o11
+        kind: source
+        show: "q:104:4"
+        rationale: "Source use from lesson 11: verse 4 answers No."
+        type: choice
+        prompt: "Read verse 104:4. Which idea does it answer?"
+        options:
+          - { id: wealth, text: "That wealth makes a person live for ever.", correct: true, feedback: "Yes. It answers the thought of verse 3 with No." }
+          - { id: share, text: "That wealth should be shared with others.", feedback: "Verse 3, just before, tells a thought about living for ever, not about sharing." }
+          - { id: kind, text: "That kind words are better than money.", feedback: "Verse 4 does not speak about kind words. Look at what comes before it." }
+        unsure: "Think about the verse just before."
+        hint: "An answer replies to the thought before it."
+      - id: qr-g06.u3.ca.4
+        goal: qr-g06.u3.o12
+        kind: apply
+        rationale: "Application of the two echo tests from lesson 12."
+        type: sort
+        prompt: "You are reading on, not stopping. Use both tests. Which gets an echo?"
+        categories:
+          - { id: echo, label: "Echo" }
+          - { id: none, label: "No echo" }
+        items:
+          - { id: t1, text: "A jim with the no-vowel sign.", category: echo, feedback: "Jim is one of the five and has no vowel." }
+          - { id: t2, text: "A jim with a vowel.", category: none, feedback: "Read on with its vowel, it has no echo." }
+          - { id: t3, text: "A lam with the no-vowel sign.", category: none, feedback: "Lam is not one of the five." }
+        hint: "First the letter, then the sign."
+      - id: qr-g06.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: gestures count too."
+        type: choice
+        prompt: "In a drama club a pupil copies another's limp to get laughs. Which reply shows the warning is understood?"
+        options:
+          - { id: gesture, text: "\"Copying to mock can hurt, even without words.\"", correct: true, feedback: "Yes. Mockery by gesture harms dignity too." }
+          - { id: words, text: "\"Only spoken insults can ever hurt a person.\"", feedback: "A gesture can shame just as words can." }
+          - { id: stage, text: "\"Anything done for laughs can never hurt.\"", feedback: "Laughs for others do not undo the hurt to the person copied." }
+        unsure: "Imagine how the person copied would feel."
+        hint: "Ask what reaches the person who is copied."
+  b:
+    id: qr-g06.u3.cb
+    title: Check B
+    items:
+      - id: qr-g06.u3.cb.1
+        goal: qr-g06.u3.o10
+        kind: recall
+        rationale: "Recall of verse 2, from lesson 10."
+        type: choice
+        prompt: "What does verse 104:2 say the person did?"
+        options:
+          - { id: gather, text: "Gathered wealth and counted it.", correct: true, feedback: "Yes. That is what verse 2 says." }
+          - { id: give, text: "Thought wealth would make them immortal.", feedback: "That is verse 3. Verse 2 tells what the person did." }
+          - { id: lose, text: "Took wealth from other people.", feedback: "The verse does not say how the wealth was got." }
+        unsure: "Think of the two actions in verse 2."
+        hint: "Recall the two verbs in the translation."
+      - id: qr-g06.u3.cb.2
+        goal: qr-g06.u3.o9
+        kind: meaning
+        rationale: "Meaning of slander from lesson 9."
+        type: choice
+        prompt: "Which best says what slander means?"
+        options:
+          - { id: untrue, text: "Making a harmful allegation about someone that is untrue.", correct: true, feedback: "Yes. It damages how others see the person." }
+          - { id: praise, text: "Saying kind things that raise a person's good name.", feedback: "That is praise, the opposite." }
+          - { id: warn, text: "Saying honest things that keep a person safe from harm.", feedback: "Slander is a harmful allegation that is untrue. A safety warning is different." }
+        unsure: "Think about truth and about a person's name."
+        hint: "Ask whether it is true and whom it harms."
+      - id: qr-g06.u3.cb.3
+        goal: qr-g06.u3.o11
+        kind: source
+        show: "q:104:2-4"
+        rationale: "Source use from lesson 11 with a different question."
+        type: order
+        prompt: "Read verses 104:2 to 104:4. Put these in order."
+        items:
+          - { id: ans, text: "The verse answers No." }
+          - { id: thought, text: "A person thinks wealth makes them immortal." }
+          - { id: did, text: "A person gathers wealth and counts it." }
+        orders:
+          - [did, thought, ans]
+        why: "What was done is in verse 2, the thought is in verse 3 and the answer begins verse 4."
+        hint: "The reply comes after what it replies to."
+      - id: qr-g06.u3.cb.4
+        goal: qr-g06.u3.o12
+        kind: apply
+        rationale: "Echo tests with different letters, from lesson 12."
+        type: sort
+        prompt: "You are reading on, not stopping. Use both tests. Which gets an echo?"
+        categories:
+          - { id: echo, label: "Echo" }
+          - { id: none, label: "No echo" }
+        items:
+          - { id: t1, text: "A dal with the no-vowel sign.", category: echo, feedback: "Dal is one of the five and has no vowel." }
+          - { id: t2, text: "A mim with the no-vowel sign.", category: none, feedback: "Mim is not one of the five." }
+          - { id: t3, text: "A ba with a vowel.", category: none, feedback: "Read on with its vowel, it has no echo." }
+        hint: "First the letter, then the sign."
+      - id: qr-g06.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a different setting."
+        type: choice
+        prompt: "A pupil rolls their eyes behind a teammate's back so others laugh. Which statement fits best?"
+        options:
+          - { id: yes, text: "It can harm the teammate's good name, though no word is said.", correct: true, feedback: "Yes. A gesture behind someone's back can lower them in others' eyes." }
+          - { id: no, text: "It cannot harm anyone, since the teammate does not see it.", feedback: "Others see it, and they may think less of the teammate." }
+          - { id: words, text: "It only counts if the pupil also says something unkind.", feedback: "Commentary speaks of gestures as well as words." }
+        unsure: "Who sees the gesture, and what do they learn from it?"
+        hint: "Think about the people watching."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

@@ -1,0 +1,134 @@
+id: hd-g10.u6.l23
+unit: hd-g10.u6
+number: 23
+slug: related-words-by-other-routes
+title: Other routes, related words
+question: What else did Ibn Rajab report about the same advice?
+outcome:
+  id: hd-g10.u6.o3
+  can: say that Ibn Rajab cites other routes with related words, without claiming more than that
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+  - { id: route, term: route, plain: "one path by which a report reaches us, through its own chain" }
+  - { id: related, term: related words, plain: "wording close in subject or meaning, but not the same" }
+sources: ["w:ibn-rajab-jami"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil hears a similar piece of advice from two different neighbours, in slightly different words. The pupil writes: "Two people gave the very same sentence."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with the pupil's note?
+        options:
+          - id: same
+            text: Similar advice is not the same as identical wording.
+            correct: true
+            feedback: "Yes. The subject is shared, but the sentences differ. A careful note says so."
+          - id: two
+            text: Two neighbours cannot both give advice to one person.
+            feedback: "Of course they can. Look at the word \"same\"."
+          - id: hear
+            text: Advice heard from neighbours should never be written down.
+            feedback: "Writing it is fine. What the note says about it needs to be exact."
+        unsure: "Compare \"similar\" with \"very same\"."
+        hint: "Check the pupil's strongest word."
+
+  - id: read
+    title: Read what else he reports
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          After discussing the chain of the advice to be mindful of God, Ibn Rajab al-Hanbali says more. He says that Prophet Muhammad is also reported to have given this advice to Muadh and to Abu Dharr through other routes.
+
+          He cites several reports with related words. Among their themes are being mindful of God in private and in public, and doing good after a bad deed.
+
+          This tells you that the advice does not reach readers by one path only in Ibn Rajab's discussion. It does not tell you that every route has the same words, the same chain or the same grade. This lesson does not report how Ibn Rajab judged each of those routes.
+      - type: gloss
+        term: route
+      - type: gloss
+        term: related
+      - type: example
+        title: A worked example
+        setup: "Fix an overclaim: \"Many chains prove the report is sound.\""
+        moves:
+          - { label: What is supported, text: "Ibn Rajab cites other routes with related words." }
+          - { label: What is added, text: "\"Prove\" and \"sound\" go beyond that." }
+          - { label: Better, text: "Other routes carry related words; this account gives no grade for them." }
+      - type: more
+        title: Where this comes from
+        source: "w:ibn-rajab-jami"
+        text: |
+          These reports are discussed on pages 395 and 396 of the first volume of the edition used. The course describes their themes only.
+      - type: text
+        text: |
+          Why record this? A careful account of one report should say what else a scholar set beside it. It should also stop where the scholar's reported words stop. If you want to know the strength of one of those other routes, you would need to read what a qualified scholar said about that particular chain.
+
+  - id: try
+    title: Keep the claim the right size
+    minutes: 5
+    blocks:
+      - type: sort
+        id: size
+        evidence: guided
+        prompt: Sort each sentence by whether this lesson supports it.
+        categories:
+          - { id: yes, label: "Supported by the lesson" }
+          - { id: no, label: "Goes further than the lesson" }
+        items:
+          - { id: i1, text: "Ibn Rajab cites other routes with related words.", category: yes, feedback: "This is what the lesson reports." }
+          - { id: i2, text: "Every one of those routes uses the same words.", category: no, feedback: "The lesson says the words are related, not identical." }
+          - { id: i3, text: "Those routes remove the question about Maymun.", category: no, feedback: "This lesson's account does not say that. The question concerns a chain, and these are other routes." }
+          - { id: i4, text: "Some speak of being mindful of God in private and public.", category: yes, feedback: "This is one of the themes named." }
+        hint: "Ask whether the lesson said it, or whether it is a conclusion someone has drawn."
+      - type: text
+        text: |
+          A sentence can be wrong because it adds, even when each word sounds sensible. Watch for words such as *prove*, *exactly* and *every*. Check each against what you were actually told.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up newsletter editor finds that three people remember a founder's advice about sharing tools. Their sentences differ. No one has judged any of the three memories.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line should the editor print?
+        options:
+          - id: fair
+            text: "Three people recall related advice on sharing tools, in differing words."
+            correct: true
+            feedback: "Yes. It says how many, what is shared and that the words differ."
+          - id: exact
+            text: "Three people recall the founder's exact sentence about sharing the tools."
+            feedback: "Their sentences differ, so no one exact sentence is shown."
+          - id: proof
+            text: "With three memories in hand, the founder's sentence is now fully proven."
+            feedback: "Nobody has judged the memories, and three related accounts do not fix the words."
+        unsure: "What do the three share? What do they not share?"
+        hint: "Count what is shared, and name what is not."
+        retry:
+          prompt: "Another one: two cousins recall a grandparent's advice to greet guests, each in their own words. Which line is right?"
+          options:
+            - { id: ok, text: "Both recall advice about greeting guests; their wording differs.", correct: true, feedback: "Yes. It reports the shared theme and the difference." }
+            - { id: a, text: "Both recall the same words about how guests should be greeted.", feedback: "Each used their own words, so sameness is not shown." }
+            - { id: b, text: "Two recollections settle the exact words the grandparent used.", feedback: "They agree on a theme, not on exact words." }
+
+recall:
+  - { id: hd-g10.u6.l23.r1, q: "To whom does Ibn Rajab say the advice is also reported to have been given, by other routes?", a: "To Muadh and to Abu Dharr." }
+  - { id: hd-g10.u6.l23.r2, q: "What may you not conclude from related words alone?", a: "That the words are identical, or that the routes have the same chain or grade." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw one circle for the theme "advice about being mindful of God". Around it, draw three arrows labelled "another route". Beside them write "related words, not identical" and "grades not reported here".

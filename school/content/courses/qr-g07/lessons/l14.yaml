@@ -1,0 +1,148 @@
+id: qr-g07.u4.l14
+unit: qr-g07.u4
+number: 14
+slug: merging-with-a-nasal-sound
+title: Merging with a nasal sound
+question: What is merging with a nasal sound?
+outcome:
+  id: qr-g07.u4.o2
+  can: tag merging with a nasal sound when ya, nun, mim or waw follows in the next word
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: idgham, term: idgham, plain: "merging: the n sound of a nun or tanwin runs into the next letter" }
+  - { id: ghunnah, term: ghunnah, plain: "a nasal sound, one that comes through the nose" }
+sources: ["q:67:19", "q:67:22", "q:67:23", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Two words meet
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana marks every nun with no vowel and every tanwin in a verse. One of them is at the end of a word, and the next word starts with mim. She wonders what happens at the join.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The next word begins with mim and the reader carries straight on. What do you expect may happen to the n?
+        options:
+          - { id: join, text: "It runs into the mim, and something of it is still heard.", correct: true, feedback: "That is a good idea to test. Read on to see the rule's name and what stays." }
+          - { id: clear, text: "It is said fully on its own before the mim starts.", feedback: "Some letters do call for a clear n. Check whether mim is one of them." }
+          - { id: gone, text: "It disappears completely and nothing of it can be heard.", feedback: "Something may still be heard. Read about the nasal sound." }
+        unsure: "Make a guess. The rule will help you check it."
+        hint: "Ask what could happen where two sounds meet."
+
+  - id: read
+    title: Meet the rule
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A nun with no vowel, or a tanwin (the added n sound written as a doubled vowel mark), is checked against the next letter when the reader carries on without a stop.
+      - type: gloss
+        term: idgham
+      - type: text
+        text: |
+          Before ya, nun, mim or waw at the start of a next word, the n merges, and a nasal sound is heard. Listen with a teacher, or with a recitation your family uses. This course cannot check how you read.
+      - type: gloss
+        term: ghunnah
+      - type: text
+        text: |
+          Tag in three moves. Find a nun with no vowel or a tanwin. Look at the first letter of the next word. Then ask whether it is one of the four.
+
+          Do not rely on a mark alone. In this text a merging nun is usually written bare, and the next letter sometimes carries a shadda, the sign of doubling. The next letter is what decides.
+      - type: words
+        title: The four letters
+        entries: [l-ya, l-nun, l-mim, l-waw]
+      - type: more
+        title: Where the rule comes from
+        text: "The rules here follow the reading of Hafs from Asim, after a short poem on recitation by al-Jamzuri."
+        source: "w:tuhfat-al-atfal"
+      - type: verse
+        ref: "q:67:23"
+        marks:
+          - { words: [10, 11], label: "Word 10 ends in tanwin and word 11 begins with mim." }
+        teach: |
+          The verse tells the messenger to say that Allah gave people being, hearing, sight and hearts, and that they give little thanks. At words 10 and 11 the tanwin merges into the mim, with a nasal sound.
+      - type: example
+        title: A worked example
+        setup: "Look at words 10 and 11 of the verse above."
+        moves:
+          - { label: Find, text: "Word 10 ends with a tanwin." }
+          - { label: Look next, text: "Word 11 begins with mim, a new word." }
+          - { label: Tag, text: "Mim is one of the four, so: idgham with a nasal sound." }
+
+  - id: try
+    title: Tag verse 22
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:22"
+        numbered: true
+        teach: |
+          This verse asks which of two walkers is more rightly guided. Find the two words named in each card below.
+      - type: sort
+        id: tag-22
+        evidence: guided
+        prompt: In verse 22, which pairs merge with a nasal sound?
+        categories:
+          - { id: merge, label: Merges with a nasal sound }
+          - { id: other, label: Another rule }
+        items:
+          - { id: a, text: "Words 1 and 2: a nun with no vowel, then ya.", category: merge, feedback: "Ya is one of the four." }
+          - { id: b, text: "Words 3 and 4: a tanwin, then ayn.", category: other, feedback: "Ayn is not one of the four. It is a throat letter, so the n stays clear." }
+          - { id: c, text: "Words 7 and 8: a nun with no vowel, then ya.", category: merge, feedback: "Ya again, at the start of word 8." }
+          - { id: d, text: "Words 11 and 12: a tanwin, then mim.", category: merge, feedback: "Mim is one of the four." }
+        hint: "For each pair, ask: is the next letter ya, nun, mim or waw?"
+
+  - id: repair
+    title: Check the printed text
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Rayan says, \"There is no sukun mark on the nun, so there is no nun with no vowel to tag.\" What is the best reply?"
+        options:
+          - { id: bare, text: "In this text a merging nun is usually written bare, so check the next letter.", correct: true, feedback: "Yes. The sukun mark appears before throat letters. A bare nun with no vowel still needs a tag." }
+          - { id: skip, text: "That is right, since only a nun carrying a sukun mark has no vowel.", feedback: "A nun can have no vowel and be written bare. Words 1 and 2 of verse 22 are a case." }
+          - { id: shadda, text: "Only tag it when the next letter carries a shadda, the sign of doubling.", feedback: "The next letter sometimes carries a shadda, but not always. The rule goes by which letter follows." }
+        unsure: "Look again at words 1 and 2 of verse 22."
+        hint: "Ask what decides the rule: a mark on the nun, or the next letter?"
+
+  - id: transfer
+    title: A new verse
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:19"
+        numbered: true
+        teach: |
+          This verse speaks of birds held up by the Beneficent.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Verse 19: word 6 ends in a tanwin and word 7 comes next. Which tag is right?"
+        options:
+          - { id: nasal, text: "It merges with a nasal sound, since word 7 begins with waw.", correct: true, feedback: "Yes. Waw is one of the four." }
+          - { id: none, text: "It merges with no nasal sound, since word 7 begins with waw.", feedback: "Waw is one of the four that keep a nasal sound." }
+          - { id: clear, text: "It stays clear, since word 7 begins a new word of its own.", feedback: "A new word does not make the n clear. The next letter decides." }
+        unsure: "Name the first letter of word 7, then check it against the four."
+        hint: "Ask which letter word 7 begins with."
+        retry:
+          prompt: "Another one. A word ends in a tanwin, the next word begins with nun, and the reader carries on. Which tag is right?"
+          options:
+            - { id: nasal, text: "It merges with a nasal sound, since nun is one of the four.", correct: true, feedback: "Yes. Nun merges and keeps a nasal sound." }
+            - { id: none, text: "It merges with no nasal sound, since nun is one of the four.", feedback: "The four letters ya, nun, mim and waw keep a nasal sound." }
+            - { id: clear, text: "It stays clear, since nun is one of the throat letters.", feedback: "Nun is not a throat letter. It is one of the merging letters." }
+
+recall:
+  - { id: qr-g07.u4.l14.r1, q: "Before which four letters does a nun with no vowel or a tanwin merge with a nasal sound?", a: "Ya, nun, mim and waw, when they begin the next word." }
+  - { id: qr-g07.u4.l14.r2, q: "What is ghunnah?", a: "A nasal sound, one that comes through the nose." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the four names ya, nun, mim, waw at the top of a page. Using a printed Qur'an, find verse 67:22 and count its words from 1. Write the word numbers of each nun or tanwin that is followed by one of the four, then ask a teacher to check your tags.

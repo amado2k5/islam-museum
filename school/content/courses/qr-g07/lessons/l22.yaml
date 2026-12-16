@@ -1,0 +1,131 @@
+id: qr-g07.u6.l22
+unit: qr-g07.u6
+number: 22
+slug: knowledge-with-allah-only
+title: Known and not known
+question: What is Prophet Muhammad told to answer?
+outcome:
+  id: qr-g07.u6.o2
+  can: restate the answer in verse 67:26, keeping apart what is with Allah only and what the messenger does
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: knowledge, term: the knowledge, plain: "here, knowing when the promise will happen" }
+  - { id: warner, term: warner, plain: "someone who tells people of a danger ahead so that they can take care" }
+  - { id: plain, term: plain, plain: "clear and open, with nothing hidden" }
+sources: ["q:67:25", "q:67:26", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new pupil asks a classmate a question about a date. The classmate does not know it. She could make one up so as not to seem unsure, or she could say what she does know and what she does not.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Verse 25 asks when the promise will be. What kind of answer do you expect next?"
+        options:
+          - { id: limit, text: "One that says who knows the time, and what the messenger does.", correct: true, feedback: "Yes. Verse 26 does both. Now read it." }
+          - { id: date, text: "One that gives the season in which the promise will arrive.", feedback: "The question asks for a time, so this is a natural guess. The verse does not give one." }
+          - { id: signs, text: "One that lists what to watch for in order to work out the time.", feedback: "This verse gives no list. It speaks of who has the knowledge." }
+        unsure: "Make any guess you like. You will check it in a moment."
+        hint: "Think about the honest choice open to the classmate."
+
+  - id: read
+    title: Read the answer
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:26"
+        teach_heading: What this verse says
+        teach: |
+          The verse begins by telling the messenger to say this: the knowledge is with Allah only, and he is only a plain warner. Ibn Kathir explains that nobody knows the time except Allah, and that the messenger's task is to convey the message.
+        applies: |
+          The verse answers the question of when. It does not say that nothing can be known, and it gives no date to anyone.
+      - type: more
+        title: The question and the commentary
+        text: "Verse 25 asks when the promise will be. Ibn Kathir explains that nobody knows the time except Allah."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: The question in verse 25
+        text: "Read the question again before you read the answer."
+        source: "q:67:25"
+      - type: gloss
+        term: knowledge
+      - type: gloss
+        term: warner
+      - type: gloss
+        term: plain
+      - type: text
+        text: |
+          The verse opens by telling the messenger what to say, so these are words he is given to pass on. The answer has two sides. One side is what belongs to Allah only. The other side is the messenger's own part, which is to warn clearly. When you restate the verse, take care to keep both of these sides.
+      - type: figure
+        asset: qr-g07-u6-known-map
+      - type: example
+        title: A worked example
+        setup: "Restate verse 26 without adding to it."
+        moves:
+          - { label: Who knows, text: "The knowledge of the time is with Allah only." }
+          - { label: The task, text: "The messenger is a clear warner." }
+          - { label: Check, text: "No date, no name and no guess has been added." }
+
+  - id: try
+    title: Follow each reply
+    minutes: 4
+    blocks:
+      - type: case
+        id: replies
+        evidence: guided
+        prompt: A younger pupil asks you when the promise in verse 25 will happen. Choose a reply and see where it leads.
+        branches:
+          - { id: keep, label: "Say that verse 26 places that knowledge with Allah only.", outcome: "The reply matches the verse. The pupil knows where the answer stops and can still ask what the warning is for." }
+          - { id: guess, label: "Give a year, so that the pupil has something to hold on to.", outcome: "The pupil may repeat the year to others as if it were known. The verse says the knowledge is with Allah only." }
+          - { id: stop, label: "Say that the question must never be asked by anyone.", outcome: "The verse does not say this. It answers the question by saying who has the knowledge." }
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "A warner warns, so a warner must know the day." The verse keeps the two apart. The messenger is a plain warner, and the knowledge is with Allah only. You can warn that rain is coming without knowing the minute it will start. That is only a small picture from daily life.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card says: \"The messenger is a plain warner, so he tells people the date.\" Which change makes it faithful to verse 26?"
+        options:
+          - { id: fix, text: "Say he is a plain warner, and the knowledge is with Allah only.", correct: true, feedback: "Yes. Both parts of the verse are there, and nothing more." }
+          - { id: some, text: "Say he tells the date only to those who ask him with good manners.", feedback: "The verse makes no such exception." }
+          - { id: drop, text: "Say he has no task at all, since the knowledge is with Allah only.", feedback: "The verse gives him a task: he is a plain warner." }
+        reason:
+          prompt: Why is that the faithful card?
+          options:
+            - { id: two, text: "The verse names what is with Allah and what the messenger is.", correct: true, feedback: "Yes. Keep both, and keep them apart." }
+            - { id: safe, text: "A card with no date in it is less likely to worry any reader.", feedback: "It may worry less, but the test is what the verse says." }
+            - { id: new, text: "It is better for a card to say something that the verse does not.", feedback: "A restatement should not add. Compare the card with the verse." }
+        unsure: "Find the two parts of verse 26. Does the card keep both?"
+        hint: "Ask what the verse says the messenger is, and what it says about the knowledge."
+        retry:
+          prompt: "Another card says: \"Verse 26 means that nobody can know anything about the promise.\" Which change is faithful?"
+          options:
+            - { id: time, text: "Say that the knowledge of when is with Allah only.", correct: true, feedback: "Yes. The limit is about the time asked in verse 25. The warning itself is told." }
+            - { id: all, text: "Say that the warning itself is hidden from everyone.", feedback: "A plain warner tells the warning openly." }
+            - { id: none, text: "Say that the verse gives no answer to the question.", feedback: "It does answer: it says where the knowledge is." }
+
+recall:
+  - { id: qr-g07.u6.l22.r1, q: "According to verse 67:26, with whom is the knowledge?", a: "With Allah only." }
+  - { id: qr-g07.u6.l22.r2, q: "What does the messenger say he is in verse 67:26?", a: "Only a plain warner." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two boxes headed "With Allah only" and "The messenger". Write one short sentence in each from verse 26. Under them, write one question the verses do not answer, and leave it open.

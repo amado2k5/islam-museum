@@ -1,0 +1,135 @@
+id: qr-g07.u7.l27
+unit: qr-g07.u7
+number: 27
+slug: if-the-water-sank-away
+title: If the water sank away
+question: What does the question about water show?
+outcome:
+  id: qr-g07.u7.o3
+  can: restate the question in verse 30 and say what Ibn Kathir explains it shows
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: disappear, term: disappear into the earth, plain: "to sink down into the ground so that it cannot be reached" }
+  - { id: gushing, term: gushing, plain: "flowing out freely and strongly" }
+sources: ["q:67:30", "w:tafsir-ibn-kathir-abridged", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rayan fills a cup at the school tap, as he does most days. Today he is reading the last verse of Surah al-Mulk, which asks about water.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The last verse asks a question about water. What might such a question make a listener notice?
+        options:
+          - { id: depend, text: "That people depend on something they cannot take for granted.", correct: true, feedback: "Yes. Keep that idea and read what the verse asks." }
+          - { id: taste, text: "That water from some places tastes better than from others.", feedback: "That may be so, but a question ending a surah is likely to ask for more. Read it." }
+          - { id: count, text: "That people ought to count how many cups they drink daily.", feedback: "The verse is not about counting cups. Read and see what it asks about." }
+        unsure: "Think about what would happen on a day with no water at the tap."
+        hint: "Ask what a question can make us notice about everyday things."
+
+  - id: read
+    title: Read verse 30
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:67:30"
+        teach_heading: What this verse says
+        teach: |
+          Prophet Muhammad is told to ask: if all your water disappeared into the earth, who could then bring you gushing water?
+        applies: |
+          Ibn Kathir explains that if the water sank away, none but Allah could bring flowing water. This lesson does not turn the verse into a rule about taps or cups.
+      - type: gloss
+        term: disappear
+      - type: gloss
+        term: gushing
+      - type: text
+        text: |
+          The verse asks and does not print an answer after the question. Notice two things. First, what you can see: the words ask who could bring the water. Second, what an explanation adds: Ibn Kathir says none but Allah could. Keep the two apart, and say which is which.
+      - type: text
+        text: |
+          People use water every day to drink, to wash and to grow food. The question starts from something very familiar and asks you to think what it would mean if it were out of reach. It does not give a date, a place or a picture of what would follow, so your restating should not give one either. It is enough to keep the supposition and the question.
+      - type: verse
+        ref: "q:67:30"
+        marks:
+          - { words: [6, 7], label: "Tanwin before fa: ikhfa, the hidden sound." }
+          - { words: [9, 10], label: "Tanwin before mim: idgham, merging, with a nasal sound." }
+        teach: |
+          Listen with a teacher or a recitation your family uses. In each pair, the first letter of the second word decides the rule.
+      - type: example
+        title: A worked example
+        setup: "Tariq writes: \"Verse 30 says that nobody but Allah could bring the water.\""
+        moves:
+          - { label: In the verse, text: "A question: who could bring you gushing water?" }
+          - { label: In the explanation, text: "The answer that none but Allah could." }
+          - { label: Repair, text: "\"Verse 30 asks who could; Ibn Kathir explains that none but Allah could.\"" }
+
+      - type: more
+        title: Ibn Kathir on verse 30
+        text: "Ibn Kathir explains that if the water sank away, none but Allah could bring flowing water."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: Where the rule comes from
+        text: "The four rules for nun sakinah and tanwin follow the poem Tuhfat al-Atfal, for the reading of Hafs from Asim."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Verse or explanation
+    minutes: 3
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Where does each sentence come from?
+        categories:
+          - { id: verse, label: Asked in the verse }
+          - { id: tafsir, label: Explained by Ibn Kathir }
+          - { id: neither, label: Said by neither here }
+        items:
+          - { id: if, text: "Suppose your water disappeared into the earth.", category: verse, feedback: "This is how the question begins." }
+          - { id: none, text: "None but Allah could bring flowing water then.", category: tafsir, feedback: "This is the explanation of the question." }
+          - { id: year, text: "The water will sink away in a certain year.", category: neither, feedback: "No year is given. The verse begins with if." }
+          - { id: dig, text: "Deeper wells would always get the water back.", category: neither, feedback: "Neither source says this." }
+        hint: "Ask: is it in the meaning of the verse, in the explanation, or in neither?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A display says, \"Verse 30 warns that all water will certainly vanish.\" Which correction keeps to the verse?"
+        options:
+          - { id: ifq, text: "It asks who could bring water if yours disappeared.", correct: true, feedback: "Yes. It is a question beginning with if, not a forecast with a date or a certainty." }
+          - { id: soon, text: "It says that the water will vanish very soon from now.", feedback: "That keeps the certainty and adds a time. Look for the word if." }
+          - { id: safe, text: "It promises that water can never disappear from anywhere.", feedback: "The verse gives no such promise. It asks the listener to think about who could bring it." }
+        reason:
+          prompt: Why is that correction fair?
+          options:
+            - { id: word, text: "The verse puts a supposition and then asks a question about it.", correct: true, feedback: "Yes. Your restating should keep both the if and the question." }
+            - { id: kind, text: "It sounds gentler, and gentle wording is always more accurate.", feedback: "Accuracy comes from matching the words, not from sounding gentle." }
+            - { id: brief, text: "It is shorter, and a short sentence cannot add anything.", feedback: "A short sentence can add a lot. Check it against the verse." }
+        unsure: "Find the little word that comes before the water disappears."
+        hint: "Ask whether the verse states that something will happen or asks what if."
+        retry:
+          prompt: "Another one. A card says, \"Verse 30 tells people how to find water again.\" What is a fair correction?"
+          options:
+            - { id: ask, text: "It asks who could bring it, and gives no method.", correct: true, feedback: "Yes. The verse asks a question; Ibn Kathir explains that none but Allah could." }
+            - { id: method, text: "It tells people to search under the earth until they find it.", feedback: "No search or method is described in the verse." }
+            - { id: pray, text: "It gives the exact words to say so that water returns.", feedback: "The words given are a question to put to listeners. No words for bringing water back are there." }
+
+recall:
+  - { id: qr-g07.u7.l27.r1, q: "What question does verse 67:30 ask?", a: "If all your water disappeared into the earth, who could bring you gushing water?" }
+  - { id: qr-g07.u7.l27.r2, q: "What does Ibn Kathir explain about that question?", a: "If the water sank away, none but Allah could bring flowing water." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Head one half "The verse asks" and the other "An explanation says". Write one sentence in each. Then circle the word in your first sentence that shows it is a supposition.

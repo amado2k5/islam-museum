@@ -1,0 +1,209 @@
+id: hd-g10.u6
+number: 6
+slug: unit-6
+title: One assessment
+question: What did al-Tirmidhi say about one report, and what did Ibn Rajab ask?
+intro: |
+  One report, one compiler's grading and one later scholar's question. You set out the report and its links, see which join Ibn Rajab doubted and which grading he recorded without challenging it, note the other routes he cites, and then write both assessments without choosing a winner.
+lessons: [hd-g10.u6.l21, hd-g10.u6.l22, hd-g10.u6.l23, hd-g10.u6.l24]
+likely_error: "Thinking that one scholar's doubt about a report means the report is false."
+repair: "Say what was doubted, by whom, and what was not. Ibn Rajab questioned the grading of sound and one link, recorded the grading of good without challenging it there, and did not call the report false."
+summary_points:
+  - "Al-Tirmidhi 1987 advises being mindful of God, following a bad deed with a good one that wipes it out, and showing good character."
+  - "The edition read says hasan sahih; Ibn Rajab says al-Tirmidhi called it hasan, with hasan sahih in some copies."
+  - "Ibn Rajab says it is not established that Maymun heard from any companion, and finds the grading of sound far-fetched."
+  - "He cites other routes with related words, and a fair account names no winner."
+key_visual: hd-g10-u6-one-join
+handout:
+  title: The two-column assessment record
+  task: |
+    Fold a sheet into two columns headed al-Tirmidhi and Ibn Rajab. In each, write the grading in your own words with its source. Under Ibn Rajab, add which link he doubted and what he did not challenge. Under both, write one sentence on what neither settles for you.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g10.u6.inv
+  title: The two-column record
+  minutes: 30
+  brief: "Make a record of one report that keeps al-Tirmidhi's assessment and Ibn Rajab's question side by side, with no winner named."
+  steps:
+    - id: file
+      title: Read the file
+      minutes: 8
+      blocks:
+        - type: inspect
+          id: clues
+          prompt: Open each card and read it slowly.
+          clues:
+            - { id: report, label: "The report", reveal: "Al-Tirmidhi 1987, narrated by Abu Dharr: be mindful of God, follow a bad deed with a good one that wipes it out, and show good character." }
+            - { id: grade, label: "The grading", reveal: "The edition read says hasan sahih. Ibn Rajab says hasan, with hasan sahih in some copies." }
+            - { id: doubt, label: "The question", reveal: "Ibn Rajab: it is not established that Maymun heard from any companion; the chain was also narrated in a sent form, which al-Daraqutni preferred. He records good without challenging it there; sound is far-fetched." }
+            - { id: routes, label: "Other routes", reveal: "Ibn Rajab cites other routes with related words, addressed to Muadh and Abu Dharr." }
+    - id: sort
+      title: Say what each does
+      minutes: 8
+      blocks:
+        - type: sort
+          id: columns
+          evidence: guided
+          prompt: Put each statement in the column of the scholar who makes it.
+          categories:
+            - { id: tir, label: "Al-Tirmidhi" }
+            - { id: raj, label: "Ibn Rajab" }
+          items:
+            - { id: a, text: "Relates the report in his book and grades it.", category: tir, feedback: "The report and its grading are in al-Tirmidhi's book." }
+            - { id: b, text: "Says it is not established that Maymun heard from any companion.", category: raj, feedback: "This is his question about the link." }
+            - { id: c, text: "Says the grading of sound is far-fetched.", category: raj, feedback: "This is his judgement on the stronger word." }
+            - { id: d, text: "Put the report in his own book, where it is number 1987.", category: tir, feedback: "The number belongs to al-Tirmidhi's book." }
+          hint: "Ask which scholar is writing about which."
+    - id: write
+      title: Write the record
+      minutes: 14
+      blocks:
+        - type: teachback
+          id: record
+          prompt: "Write both assessments in your own words, then one sentence saying what neither settles for you."
+          model: |
+            Al-Tirmidhi grades the report; the edition read says hasan sahih. Ibn Rajab records al-Tirmidhi's grading of good and finds sound far-fetched. He says Maymun's hearing from a companion is not established, and that a sent form is also reported. He does not call the report false. Neither column lets me grade it myself, and this record gives no ruling about my own life.
+          criteria:
+            - "Each assessment names its scholar."
+            - "It says what was doubted and what was not."
+            - "It names no winner and adds no grade of its own."
+  product: "A two-column record of the two assessments, with one sentence on what neither settles."
+  self_check:
+    - "I wrote who graded and where the grading comes from."
+    - "I said which link Ibn Rajab doubted."
+    - "I did not call the report false."
+    - "I did not add my own grade."
+  paper: "Copy the four cards onto slips. Lay them out, then write the two columns and the last sentence on a folded sheet."
+checks:
+  a:
+    id: hd-g10.u6.ca
+    title: Check A
+    items:
+      - id: hd-g10.u6.ca.1
+        goal: hd-g10.u6.o2
+        kind: recall
+        rationale: "Recall from lesson 22 of the link Ibn Rajab doubted."
+        type: choice
+        prompt: "Whose hearing from a companion does Ibn Rajab say is not established?"
+        options:
+          - { id: may, text: "That of Maymun ibn Abi Shabib.", correct: true, feedback: "Yes. This is the step he questions." }
+          - { id: suf, text: "That of Sufyan al-Thawri in the chain.", feedback: "Sufyan appears later in the line. The doubt is about the step next to the companion." }
+          - { id: hab, text: "That of Habib in the chain.", feedback: "Habib takes it from another narrator, not from a companion in this chain." }
+        unsure: "Which narrator stands next to the companion in the chain?"
+        hint: "Ask which link in the chain touches the companion."
+      - id: hd-g10.u6.ca.2
+        goal: hd-g10.u6.o3
+        kind: meaning
+        rationale: "Meaning of related words from lesson 23."
+        type: choice
+        prompt: "Ibn Rajab cites other routes with related words. What does that mean?"
+        options:
+          - { id: rel, text: "Close in subject, though not necessarily the same words.", correct: true, feedback: "Yes. Themes such as doing good after a bad deed recur." }
+          - { id: same, text: "Identical in every word and passed by the same narrators.", feedback: "Related is weaker than identical, and other routes have their own chains." }
+          - { id: proof, text: "Each graded sound, so the first chain needs no question.", feedback: "The lesson reports no grades for them, and they are other chains." }
+        unsure: "Is \"related\" the same as \"identical\"?"
+        hint: "Ask what a relative shares with you, and what is different."
+      - id: hd-g10.u6.ca.3
+        goal: hd-g10.u6.o1
+        kind: source
+        show: "h:tirmidhi-1987"
+        rationale: "Source use from lesson 21: the report's content."
+        type: choice
+        prompt: "Read the report shown. Which sentence states only what it says?"
+        options:
+          - { id: ok, text: "Be mindful of God, follow a bad deed with a good one that wipes it out, show good character.", correct: true, feedback: "Yes. These are the three things, with nothing added." }
+          - { id: add, text: "It says that a good deed wipes away every wrong done to other people.", feedback: "The report speaks of following a bad deed with a good one. It does not speak of rights between people." }
+          - { id: less, text: "It advises only good character, and leaves the other matters aside.", feedback: "Two of its three pieces of advice are missing." }
+        unsure: "Count the pieces of advice in the report."
+        hint: "Check each sentence against the report, one piece at a time."
+      - id: hd-g10.u6.ca.4
+        goal: hd-g10.u6.o4
+        kind: apply
+        rationale: "Application of lesson 24: an accurate account."
+        type: choice
+        prompt: "A made-up pupil writes: \"Ibn Rajab rejected this report.\" Which revision is accurate?"
+        options:
+          - { id: ok, text: "Ibn Rajab doubted the grading of sound, but did not call the report false.", correct: true, feedback: "Yes. It says what he doubted and keeps the doubt to its size." }
+          - { id: all, text: "Ibn Rajab confirmed that the report is sound in every copy.", feedback: "He finds the grading of sound far-fetched, so this reverses him." }
+          - { id: none, text: "Ibn Rajab said nothing at all about the grading of this report.", feedback: "He discusses the gradings directly." }
+        unsure: "What does he do with each of the two words?"
+        hint: "Recall that he treats two grading words differently."
+      - id: hd-g10.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's error: a doubt is not a disproof."
+        type: choice
+        prompt: "A made-up historian writes that a diary is likely honest, but one date in it cannot be confirmed. A friend says the diary is false. Best reply?"
+        options:
+          - { id: no, text: "The historian questions one date, not the whole diary.", correct: true, feedback: "Yes. The reply says what is doubted and what is not." }
+          - { id: yes, text: "You are right, since any unconfirmed date spoils it all.", feedback: "One unconfirmed detail does not make everything false." }
+          - { id: sure, text: "The diary is certainly true in every detail it gives.", feedback: "That goes further than the historian did, the other way." }
+        unsure: "What exactly did the historian question?"
+        hint: "Ask how large the doubt is."
+  b:
+    id: hd-g10.u6.cb
+    title: Check B
+    items:
+      - id: hd-g10.u6.cb.1
+        goal: hd-g10.u6.o1
+        kind: recall
+        rationale: "Recall from lesson 21 of the grading in the edition read and Ibn Rajab's note."
+        type: choice
+        prompt: "What does Ibn Rajab say about the words al-Tirmidhi's book uses for this report?"
+        options:
+          - { id: copies, text: "Hasan, and hasan sahih in some copies.", correct: true, feedback: "Yes. The edition read has the longer form." }
+          - { id: only, text: "Hasan sahih, and hasan alone in some copies.", feedback: "This turns it round. He gives hasan, with the longer form in some copies." }
+          - { id: gha, text: "Gharib, and hasan gharib in some copies.", feedback: "That wording belongs to another report in the course, not this one." }
+        unsure: "Think about what differs between copies."
+        hint: "Ask which wording he gives first and what some copies have."
+      - id: hd-g10.u6.cb.2
+        goal: hd-g10.u6.o2
+        kind: meaning
+        rationale: "Meaning of a sent report from lesson 22."
+        type: choice
+        prompt: "Some narrate the advice from Maymun straight from Prophet Muhammad. What does calling that a sent report mean?"
+        options:
+          - { id: gap, text: "No one is named between Maymun and Prophet Muhammad.", correct: true, feedback: "Yes. A companion or other person is not named." }
+          - { id: post, text: "A companion is named, but the compiler's own teachers are left out.", feedback: "A gap at the compiler's end makes a report suspended, not sent." }
+          - { id: false, text: "Maymun names his source, but is not known to have met him.", feedback: "That is a doubt about hearing. In the sent form no source is named." }
+        unsure: "Who is missing from that form of the chain?"
+        hint: "Ask who should stand between the two names."
+      - id: hd-g10.u6.cb.3
+        goal: hd-g10.u6.o4
+        kind: source
+        show: "h:tirmidhi-1987"
+        rationale: "Source use from lesson 24: saying which parts of an account come from the report and which from a scholar."
+        type: choice
+        prompt: "Read the report shown. A made-up summary says: \"It teaches good character, and Ibn Rajab found its grading of sound far-fetched.\" What is right?"
+        options:
+          - { id: two, text: "The first part is from the report; the second is Ibn Rajab's judgement.", correct: true, feedback: "Yes. The report's content and a scholar's judgement of its chain come from different places." }
+          - { id: rep, text: "Both parts come from al-Tirmidhi, since the report is in his book.", feedback: "Ibn Rajab is a later scholar. His judgement is not al-Tirmidhi's." }
+          - { id: none, text: "The first is Ibn Rajab's wording; the second is al-Tirmidhi's own comment.", feedback: "The teaching is in the report shown; the judgement is Ibn Rajab's." }
+        unsure: "Which part could you find by reading only the report shown?"
+        hint: "Ask where each half of the summary comes from."
+      - id: hd-g10.u6.cb.4
+        goal: hd-g10.u6.o3
+        kind: apply
+        rationale: "Application of lesson 23: claim size."
+        type: choice
+        prompt: "A made-up speaker says: \"Other routes prove that Maymun heard from Abu Dharr.\" What is the problem?"
+        options:
+          - { id: over, text: "Related words elsewhere do not show that one man heard another.", correct: true, feedback: "Yes. Other routes are other chains. They do not report this hearing." }
+          - { id: none, text: "Nothing, if the other routes also name Abu Dharr as a narrator.", feedback: "Naming Abu Dharr elsewhere does not show that Maymun heard him." }
+          - { id: fine, text: "The routes show only that he heard from Muadh, not Abu Dharr.", feedback: "Related words elsewhere show neither hearing." }
+        unsure: "Do the other routes use the same chain?"
+        hint: "Ask what a different route can and cannot tell you."
+      - id: hd-g10.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's error, with a different kind of doubt."
+        type: choice
+        prompt: "A made-up reviewer says a survey's main figure is reasonable, but calls the claim that it is \"certain\" too strong. Which headline is fair?"
+        options:
+          - { id: fair, text: "Figure reasonable, says reviewer; certainty goes too far.", correct: true, feedback: "Yes. It keeps what is accepted and what is doubted." }
+          - { id: bad, text: "Reviewer says the survey figure is wrong and useless.", feedback: "The reviewer called it reasonable. Doubting certainty is not rejecting it." }
+          - { id: good, text: "Reviewer says the survey figure is now beyond all doubt.", feedback: "The reviewer said certainty goes too far." }
+        unsure: "Which word does the reviewer object to?"
+        hint: "Separate the thing judged from the strength claimed for it."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

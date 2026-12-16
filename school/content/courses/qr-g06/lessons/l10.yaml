@@ -1,0 +1,150 @@
+id: qr-g06.u3.l10
+unit: qr-g06.u3
+number: 10
+slug: what-wealth-would-do
+title: Counting and keeping
+question: What did the person think wealth would do?
+outcome:
+  id: qr-g06.u3.o10
+  can: restate verses 2 and 3 of al-Humazah without adding to them
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: wealth, term: wealth, plain: "money and other valuable things that a person has" }
+  - { id: immortal, term: immortal, plain: "living for ever and never dying" }
+  - { id: restate, term: restate, plain: "say the same meaning in your own words, adding nothing" }
+sources: ["q:104:2", "q:104:3", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil has a tin of coins. Each evening the pupil counts them and lines them up. One day the pupil says, "With enough of these, nothing bad can ever reach me."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can money truly not do for anyone?
+        options:
+          - { id: live, text: "Keep a person alive for ever.", correct: true, feedback: "Yes. Verse 3 speaks about exactly this idea. Now read it." }
+          - { id: food, text: "Pay for food.", feedback: "Money can buy food. Think of something that no amount of it can buy." }
+          - { id: gift, text: "Help a neighbour.", feedback: "Money can help a neighbour. Think of something beyond what any amount can do." }
+        unsure: "Think of the biggest thing a person might wish money could buy."
+        hint: "Ask which of these no shop could ever sell."
+
+  - id: read
+    title: Read verses 2 and 3
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:104:2"
+        numbered: true
+        marks:
+          - { words: [2], label: "Gathered." }
+          - { words: [3], label: "Wealth." }
+      - type: source
+        ref: "q:104:2"
+        teach_heading: What this verse says
+        teach: |
+          This verse goes on describing the person warned in verse 1. That person gathered wealth and counted it. Pickthall writes "arranged it", and Ibn Kathir explains it as gathering and counting. Saving money responsibly is not what is warned against.
+      - type: source
+        ref: "q:104:3"
+        teach_heading: What this verse says
+        teach: |
+          That person thinks the wealth will make them immortal. It is what the person thinks. The verse does not say it is true, and verse 4 answers it.
+      - type: text
+        text: |
+          Follow verse 2 with your finger while you listen. Verse 2 tells something the person did. Verse 3 tells something the person thinks. Keep the two apart when you restate them, because doing and thinking are not the same. The word *wealth* appears in verse 2 and again in the thought of verse 3.
+      - type: gloss
+        term: wealth
+      - type: gloss
+        term: immortal
+      - type: text
+        text: |
+          Is it wrong to have money? Ma'arif al-Qur'an explains that having wealth is not wrong in itself. The fault is in greed, in holding back what is owed, in pride and in forgetting one's duties. Ibn Kathir's commentary describes a person busy with piling wealth up, and explains that the person expects to live for ever in this world.
+      - type: more
+        title: The two commentaries
+        text: "Both commentaries named here explain these verses in more words than the translation has. Name the commentary when you add what it explains."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: About having wealth
+        text: "Ma'arif al-Qur'an says that the fault is greed, holding back what is owed, pride and forgetting duties."
+        source: "w:maarif-al-quran"
+      - type: gloss
+        term: restate
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to restate verse 3."
+        moves:
+          - { label: Too much, text: "\"He buys a big house so he will never die.\" No house is in the verse." }
+          - { label: Too little, text: "\"He has money.\" This loses what he thinks about it." }
+          - { label: Careful, text: "\"He thinks his wealth will make him live for ever.\"" }
+
+      - type: text
+        text: |
+          A careful restating keeps every part of the verse and brings in nothing new. It is a good habit to check each part against the translation before you say it.
+  - id: try
+    title: Keep it careful
+    minutes: 3
+    blocks:
+      - type: sort
+        id: careful
+        evidence: guided
+        prompt: Does each sentence keep to verses 2 and 3, or add to them?
+        categories:
+          - { id: keep, label: "Keeps to the verses" }
+          - { id: add, label: "Adds something" }
+        items:
+          - { id: a, text: "The person gathered wealth and counted it.", category: keep, feedback: "This says what verse 2 says." }
+          - { id: b, text: "The person stole all of the wealth.", category: add, feedback: "Neither verse says how the wealth was got." }
+          - { id: c, text: "The person thinks the wealth will make them live for ever.", category: keep, feedback: "This says what verse 3 says." }
+          - { id: d, text: "Everyone who saves money is this person.", category: add, feedback: "The verses describe a person who is warned in verse 1 and who trusts wealth in this way. They do not speak of everyone who saves." }
+        hint: "Put your finger on the words in the translation that carry each sentence."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A classmate says, \"So the surah says nobody should ever have money.\" What is a fair reply?"
+        options:
+          - { id: fault, text: "\"Verses 2 and 3 show someone who trusts wealth too much.\"", correct: true, feedback: "Yes. And Ma'arif al-Qur'an says that having wealth is not wrong in itself." }
+          - { id: none, text: "\"Yes, so it is best to own nothing.\"", feedback: "The verses do not say this. Read what the person in verse 3 thinks about the wealth." }
+          - { id: count, text: "\"Only counting coins is wrong, not anything else.\"", feedback: "Counting by itself is not the point. Look at what the person expects wealth to do." }
+        unsure: "Which part of the story is the problem: having, or what the person believes about it?"
+        hint: "Read verse 3 once more and ask what is mistaken in it."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil collects rare stamps and says, "Because of these, I will always be safe and nothing can end." How does this compare with verses 2 and 3?
+        options:
+          - { id: trust, text: "It is like trusting wealth to do what it cannot do.", correct: true, feedback: "Yes. The verses describe someone who thinks wealth will make them live for ever. The stamps cannot do that either." }
+          - { id: stamps, text: "It is different, because the verses only mean coins.", feedback: "The verses say wealth, which is wider than coins. Think about what the person expects." }
+          - { id: collect, text: "It shows that collecting anything is forbidden.", feedback: "The verses do not say this. Look at the belief about what the collection can do." }
+        unsure: "What does the pupil expect the collection to do?"
+        hint: "Compare the hope in the pupil's sentence with the thought in verse 3."
+        retry:
+          prompt: "A pupil saves money for a class trip and says, \"This will pay for my place.\" How does this compare with verses 2 and 3?"
+          options:
+            - { id: plain, text: "It is an ordinary plan, with no claim that money lasts for ever.", correct: true, feedback: "Yes. The pupil expects money to do an ordinary thing." }
+            - { id: same, text: "It is the same, because any saving is what the verses warn of.", feedback: "The verses speak of a person who trusts wealth to make them immortal. A trip fee is not that." }
+            - { id: hide, text: "It is wrong unless the savings are kept secret.", feedback: "The verses say nothing about secrecy. Ask what the pupil expects the money to do." }
+
+recall:
+  - { id: qr-g06.u3.l10.r1, q: "What does verse 104:2 say the person did?", a: "Gathered wealth and counted it. Pickthall writes \"arranged it\"." }
+  - { id: qr-g06.u3.l10.r2, q: "What does verse 104:3 say the person thinks?", a: "That their wealth will make them immortal." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write "Verse 2" and "Verse 3" down the side of a page. Beside each, restate the verse in one short sentence. Then check each sentence: did you add a reason, a place or an object that is not there? Cross it out if you did.
