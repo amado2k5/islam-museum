@@ -1,0 +1,235 @@
+id: hd-g09.u6
+number: 6
+slug: unit-6
+title: Editions and numbers
+question: How do you say exactly which book you mean?
+intro: |
+  Two people can quote one report and give two different numbers. This unit asks how to say which book, version and words you mean. You will practise full references, check numbers against narrator and subject, separate translation from description, and write down honestly what you did not check.
+lessons: [hd-g09.u6.l21, hd-g09.u6.l22, hd-g09.u6.l23, hd-g09.u6.l24]
+likely_error: "Thinking that a number alone is enough to say which report you mean."
+repair: "Name the collection, number, narrator and edition or website, with the date. Then say what you did not check."
+summary_points:
+  - "An edition is one prepared version of a book. Name it, or the website, with the date you looked."
+  - "Labels can differ: the longer Muslim 35 wording was seen as 35.02 and as 35 b. Check narrator and subject, then wording."
+  - "A translation gives the translator's words and a description gives your own. Do not put a description in quotation marks."
+  - "When you cannot open the book, write what you checked, what you did not, and what could close the gap."
+key_visual: hd-g09-u6-card
+handout:
+  title: A reference card
+  task: |
+    Draw a card with six fields: Collection, Number, Narrator, Edition or website, Date looked, Checked and not checked. Fill it for Sahih al-Bukhari 6018. Write not seen where you did not see something.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g09.u6.inv
+  title: Build a reference card
+  minutes: 30
+  brief: "An invented post quotes a report with only a number. Build a reference card with six fields for one anchored report, and say how far your checking went."
+  steps:
+    - id: read
+      title: Read the clues
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The post and its people are invented. It reads: Report 6018 says stay silent. Nothing else is given.
+        - type: inspect
+          id: clues
+          prompt: Open each clue.
+          clues:
+            - { id: coll, label: The school's source page, reveal: "Sahih al-Bukhari 6018, narrated by Abu Hurayrah. Number, narrator and subject were checked in an open dataset on 16 December 2026." }
+            - { id: subject, label: What the report is about, reveal: "Belief in Allah and the Last Day, linked to not harming a neighbour, being generous to a guest, and saying what is good or staying silent." }
+            - { id: pending, label: What is pending, reveal: "An edition check by a scholar is still pending." }
+    - id: match
+      title: Match the fields
+      minutes: 6
+      blocks:
+        - type: sort
+          id: fields
+          evidence: guided
+          prompt: Which details can you fill from the clues, and which must you still find out?
+          categories:
+            - { id: have, label: Given in the clues }
+            - { id: find, label: Still to be found }
+          items:
+            - { id: collection, text: "The collection.", category: have, feedback: "The source page names Sahih al-Bukhari." }
+            - { id: narrator, text: "The narrator.", category: have, feedback: "Abu Hurayrah is named." }
+            - { id: printed, text: "A printed edition and its page.", category: find, feedback: "None of the clues opens a printed book." }
+            - { id: scholar, text: "A scholar's edition check.", category: find, feedback: "The clue says it is pending." }
+          hint: "Ask whether a clue actually states the detail."
+    - id: write
+      title: Write your card
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A card line for the version field, written by a learner who used the school's page only."
+          moves:
+            - { label: Version, text: "Islam Museum School source page, not a printed edition." }
+            - { label: Date, text: "The day I looked, written in full." }
+            - { label: Limit, text: "I did not check any printed edition." }
+        - type: teachback
+          id: card
+          prompt: "On paper, fill the six fields for Sahih al-Bukhari 6018. Then add one sentence that shows how the post differs from the report."
+          model: |
+            Collection: Sahih al-Bukhari. Number: 6018. Narrator: Abu Hurayrah. Version: the school's source page, no printed edition. Date: the day I looked. Checked and not checked: I read the school's description; a scholar's edition check is pending. The post keeps only silence; the report also gives saying what is good, and speaks of neighbour and guest.
+          criteria:
+            - "All six fields are filled, or marked not seen."
+            - "The card says which version was used and on what date."
+            - "What was not checked is written plainly."
+    - id: test
+      title: Test your card
+      minutes: 5
+      blocks:
+        - type: choice
+          id: second
+          evidence: independent
+          prompt: "A second reader has only your card. Which gap would stop them from repeating your check?"
+          options:
+            - { id: version, text: "No edition or website is named.", correct: true, feedback: "Yes. They could not tell which list or page to open." }
+            - { id: colour, text: "The narrator is written after the number.", feedback: "The order of the fields does not stop a reader finding the place." }
+            - { id: opinion, text: "No grading is copied onto the card.", feedback: "A grading helps in other ways, but it is not needed to open the same place." }
+          unsure: "Which gap leaves a reader unable to find the place?"
+          hint: "Ask what a reader needs to go where you went."
+  product: "A reference card with six fields for one report, plus one sentence on how the post differs."
+  self_check:
+    - "My card names collection, number and narrator."
+    - "It names the version I used and the date."
+    - "It says what I did not check."
+    - "I did not put a description inside quotation marks."
+  paper: "Draw a card with six lines. Fill each, writing not seen where you must. Then cover one line and ask whether a friend could still find the report."
+checks:
+  a:
+    id: hd-g09.u6.ca
+    title: Check A
+    items:
+      - id: hd-g09.u6.ca.1
+        goal: hd-g09.u6.o21
+        kind: recall
+        rationale: "Recall of what an edition is, from lesson 21."
+        type: choice
+        prompt: What is an edition?
+        options:
+          - { id: version, text: "One particular prepared version of a book.", correct: true, feedback: "Yes. The same work can exist in more than one version." }
+          - { id: chain, text: "The list of people who passed a report on.", feedback: "That is the chain. An edition is a version of a book." }
+          - { id: grade, text: "A scholar's judgement of how strong a report is.", feedback: "That is a grading. An edition says which version you opened." }
+        unsure: "Think of the word you would write to say which copy of a work you opened."
+        hint: "Ask what kind of thing you would name to send someone to the same pages."
+      - id: hd-g09.u6.ca.2
+        goal: hd-g09.u6.o23
+        kind: meaning
+        rationale: "Meaning of translation and description, from lesson 23."
+        type: choice
+        prompt: "What does it mean that an English sentence is a description of a report?"
+        options:
+          - { id: own-a, text: "The writer restates the content in the writer's own words.", correct: true, feedback: "Yes. It does not claim to be exact words." }
+          - { id: exact, text: "The writer gives the exact words of the original, unchanged.", feedback: "Exact words would be a quotation of a text, not a restatement." }
+          - { id: grade, text: "The writer states how reliable the report is.", feedback: "That would be a grading, which needs a named scholar." }
+        unsure: "Think about who chose the words."
+        hint: "Ask whose words the sentence is made of."
+      - id: hd-g09.u6.ca.3
+        goal: hd-g09.u6.o22
+        kind: source
+        show: "h:muslim-35"
+        rationale: "Using a report's content to identify it, from lesson 22."
+        type: choice
+        prompt: "A card says it matches this report. Which card does?"
+        options:
+          - { id: branch-b, text: "Abu Hurayrah: iman has many branches, and modesty is one.", correct: true, feedback: "Yes. Narrator and content both appear in what is shown." }
+          - { id: stranger, text: "Umar: a stranger asks about islam, iman, ihsan and the Hour.", feedback: "That is the report of the questions, not this one." }
+          - { id: neighbour, text: "Abu Hurayrah: a believer should not harm a neighbour.", feedback: "The narrator matches, but the content shown is about branches of iman." }
+        unsure: "Compare the narrator and then the content."
+        hint: "Ask which card agrees with both the narrator and the content shown."
+      - id: hd-g09.u6.ca.4
+        goal: hd-g09.u6.o24
+        kind: apply
+        rationale: "Writing limits, from lesson 24."
+        type: choice
+        prompt: "You read only a friend's summary of a report. Which note is honest?"
+        options:
+          - { id: summary, text: "I read a friend's summary, not the report or a book.", correct: true, feedback: "Yes. It names what you saw and what you did not." }
+          - { id: verified, text: "I have verified the report by checking it in its collection.", feedback: "You did not open the collection." }
+          - { id: false, text: "The report cannot be real, as I saw only a summary.", feedback: "Seeing a summary says nothing about whether it exists." }
+        unsure: "What did you actually read?"
+        hint: "Ask which sentence you could show evidence for."
+      - id: hd-g09.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error that a number alone is enough."
+        type: choice
+        prompt: "An invented post says: see number 77. No collection is named. What do you reply?"
+        options:
+          - { id: ask-c, text: "Which collection and edition is number 77 from?", correct: true, feedback: "Yes. A number needs a work and a version before it can be followed." }
+          - { id: open, text: "I will open number 77 in the first book I find.", feedback: "The first book may not be the one meant, so the result could be wrong." }
+          - { id: wrong, text: "Who narrated it, so no collection is needed?", feedback: "A narrator helps, but the number still needs its collection and version." }
+        unsure: "Which part of the reference is missing?"
+        hint: "Ask what a number needs before it can point anywhere."
+  b:
+    id: hd-g09.u6.cb
+    title: Check B
+    items:
+      - id: hd-g09.u6.cb.1
+        goal: hd-g09.u6.o21
+        kind: recall
+        rationale: "Recall of the parts of a full reference, from lesson 21."
+        type: choice
+        prompt: "Which set of details makes a full reference in this course?"
+        options:
+          - { id: full, text: "Collection, number, narrator, version and date.", correct: true, feedback: "Yes. These let another reader follow you." }
+          - { id: partial, text: "Collection, topic, length and your opinion of it.", feedback: "Topic helps, but number, narrator and version are what let a reader find it." }
+          - { id: name, text: "Narrator, subject and the grading you found.", feedback: "These describe the report, but leave out which work, number and version you opened." }
+        unsure: "Think of what a second reader needs."
+        hint: "Ask which details lead back to one place."
+      - id: hd-g09.u6.cb.2
+        goal: hd-g09.u6.o24
+        kind: meaning
+        rationale: "Meaning of a limit, from lesson 24."
+        type: choice
+        prompt: "What does it mean to state a limit in a note?"
+        options:
+          - { id: not-a, text: "Saying plainly what you did not check.", correct: true, feedback: "Yes. It keeps the reader from assuming more than you did." }
+          - { id: stop, text: "Saying that the report should not be discussed.", feedback: "A limit is about your checking, not a ban on talk." }
+          - { id: doubt, text: "Saying the report is probably false.", feedback: "Not checking is different from judging a report false." }
+        unsure: "What is limited: the report, or what you did?"
+        hint: "Ask whose work the limit describes."
+      - id: hd-g09.u6.cb.3
+        goal: hd-g09.u6.o23
+        kind: source
+        show: "h:bukhari-10"
+        rationale: "Telling a description from a quotation, from lesson 23."
+        type: choice
+        prompt: "The school describes this report. Which sentence uses it honestly?"
+        options:
+          - { id: desc-a, text: "In the school's words, other Muslims are safe from a Muslim's tongue and hand.", correct: true, feedback: "Yes. It says whose words these are and keeps the report's scope. It gives nobody leave to harm others." }
+          - { id: quote, text: "These are the exact English words that Prophet Muhammad said.", feedback: "The school's English is a description, and the report comes in Arabic." }
+          - { id: add, text: "It says that safety from tongue and hand is the whole of being a Muslim, and nothing else is asked.", feedback: "That adds a claim the description does not make." }
+        unsure: "Whose words are shown to you?"
+        hint: "Ask what the sentence claims about the words."
+      - id: hd-g09.u6.cb.4
+        goal: hd-g09.u6.o22
+        kind: apply
+        rationale: "Checking a number, from lesson 22."
+        type: sort
+        prompt: "Each card is about Sahih Muslim. Sort it by whether its parts agree with the reports you studied."
+        categories:
+          - { id: agree, label: Parts agree }
+          - { id: check, label: Needs checking }
+        items:
+          - { id: a, text: "Number 35, narrated by Abu Hurayrah, branches of iman.", category: agree, feedback: "All three match." }
+          - { id: b, text: "Number 8, narrated by Umar, a stranger's questions.", category: agree, feedback: "All three match." }
+          - { id: c, text: "Number 8, narrated by Abu Hurayrah, branches of iman.", category: check, feedback: "Narrator and subject point to 35, not 8." }
+          - { id: d, text: "Number 35, narrated by Umar, a stranger's questions.", category: check, feedback: "Narrator and subject point to 8." }
+        hint: "Ask whether the number, narrator and subject all point the same way."
+      - id: hd-g09.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error, in a new setting."
+        type: choice
+        prompt: "An invented shop sign says: the saying on this poster is number 5. What would you need before checking it?"
+        options:
+          - { id: work, text: "The collection and version of it.", correct: true, feedback: "Yes. Without them the number points to many places." }
+          - { id: price, text: "The name of who put up the sign.", feedback: "That may help you ask, but it does not say which list the number is in." }
+          - { id: size, text: "Another poster that gives number 5.", feedback: "A repeated number still belongs to no named list." }
+        unsure: "Which list is number 5 in?"
+        hint: "Ask what the number is counting within."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

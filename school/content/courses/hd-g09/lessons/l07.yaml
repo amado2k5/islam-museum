@@ -1,0 +1,148 @@
+id: hd-g09.u2.l7
+unit: hd-g09.u2
+number: 7
+slug: the-hidden-gap
+title: A gap that does not show
+question: How can a chain hide its own gap?
+outcome:
+  id: hd-g09.u2.o7
+  can: say what concealment in a chain means and why critics watched for it
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: tadlis, term: concealment (tadlis), plain: "using words or a name that hide how a report was received, or from whom" }
+  - { id: ambiguous, term: ambiguous wording, plain: "words, such as \"from\", that do not say whether the person heard it directly" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One short word
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented music school, Rafi often has lessons with Ms. Oren. He learns a tune's history from a classmate, who says Ms. Oren told it. Rafi later writes, "From Ms. Oren: this tune was first played at a harbour."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might a reader wrongly think?
+        options:
+          - { id: direct, text: "That Rafi heard it from Ms. Oren herself.", correct: true, feedback: "Yes. They know he has lessons with her, and the classmate has vanished from the line." }
+          - { id: invent, text: "That Rafi made the tune up during a lesson.", feedback: "The note says it came from someone else, so a reader would not think that." }
+          - { id: never, text: "That Rafi and Ms. Oren have not met.", feedback: "The reader knows he has lessons with her. That is why the wording misleads." }
+        unsure: "Who is missing from Rafi's sentence?"
+        hint: "Compare what happened with what the sentence lets you picture."
+
+  - id: read
+    title: Concealment
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Some gaps are easy to see from dates. Others are harder, because the two people did meet. The Arabic term tadlis means *concealment*.
+
+          Ibn al-Salah, as the museum's record reports him, divides it in two. In the first, a narrator passes on from someone he met something he did not hear from him, giving the impression that he had. It also covers doing this with a person of the same time whom he never met.
+
+          Such a narrator avoids "he told us". He uses *ambiguous* words such as "from" or "so-and-so said".
+      - type: gloss
+        term: tadlis
+      - type: gloss
+        term: ambiguous
+      - type: text
+        text: |
+          In the second kind, the narrator did hear from his teacher, but names him in an unfamiliar way, so that others do not recognise him. Readers then find it harder to learn about that teacher.
+
+          Critics watched for both, because a hidden step or a hidden person cannot easily be studied. The word "from" alone does not prove concealment.
+      - type: more
+        title: A question and an honest answer
+        text: "The museum's record tells, from Ibn al-Salah, that the scholar Ibn Uyayna once said \"al-Zuhri\". Asked whether al-Zuhri had told him, he fell silent and repeated the name. Asked whether he had heard it from al-Zuhri, he said no, and named two people in between. For Ibn al-Salah's account the record cites his Muqaddima, pages 73 to 76, which the school has not opened."
+        source: "w:museum-records"
+      - type: example
+        title: "A worked example: open the line"
+        setup: "Our own invented line: \"From Ms. Oren.\" In fact Rafi had it from his classmate Juna, who said Ms. Oren told it."
+        moves:
+          - { label: What is hidden, text: "Juna. A reader cannot ask how well Juna remembers or whether she heard it right." }
+          - { label: A clearer line, text: "\"Juna told me that Ms. Oren said this.\"" }
+          - { label: What stays open, text: "The clearer line shows the route. It does not yet show that the story is correct." }
+
+  - id: try
+    title: Which wording?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: wording
+        evidence: guided
+        prompt: In each invented note, does the wording show the route the report actually took?
+        categories:
+          - { id: shows, label: Shows the route }
+          - { id: hides, label: Hides part of it }
+        items:
+          - { id: i1, text: "Ana had it from Ben and writes, \"Ben told me.\"", category: shows, feedback: "The words match what happened." }
+          - { id: i2, text: "Ana had it from Cy, who had it from Ben. She writes, \"From Ben.\"", category: hides, feedback: "Cy has dropped out of the line." }
+          - { id: i3, text: "Ana heard Mr. Ross Hale say it. She calls him \"a man from the north side\" so nobody knows who he is.", category: hides, feedback: "She heard it, but the teller has been disguised." }
+          - { id: i4, text: "Ana had it from Cy, who had it from Ben. She writes, \"Cy told me that Ben said.\"", category: shows, feedback: "Both steps can now be checked." }
+        after: "A route can be hidden by leaving a person out or by disguising who the person is."
+        hint: "For each note, ask: could a reader find every person the report passed through?"
+
+  - id: repair
+    title: Two things not to jump to
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Ibn al-Salah did not count tadlis as lying, but as a way of creating an impression. Scholars also differ about its effect. Ibn al-Salah holds that clear wording, such as "he told us", answers this concern, so such a report can be accepted if the other conditions are met. He treats ambiguous wording like a broken report. A group of others rejected everything from a narrator known for it.
+      - type: choice
+        id: judge
+        evidence: guided
+        prompt: "A classmate says that every chain with the word 'from' is hiding something. What is the best reply?"
+        options:
+          - { id: check, text: "The word leaves hearing unstated, so more must be known.", correct: true, feedback: "Yes. What matters includes who the narrator is and whether he is known for concealment." }
+          - { id: yes, text: "Agreed, since an honest person would write \"he told me\".", feedback: "The word is common. The museum's record says it is generally allowed from a reliable narrator, and the link is still checked." }
+          - { id: no, text: "It means the same as \"he told me\" in every chain there is.", feedback: "Then concealment of the first kind could not work. The word does not state hearing." }
+        unsure: "What does \"from\" tell you, and what does it leave unsaid?"
+        hint: "Ask whether one word can show what a person intended or did."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented school news page, a writer often interviews the gardener, Mr. Pike. This time a friend passed on his remark. The writer prints, "Mr. Pike: the pond will reopen in spring."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Why should an editor change this line?
+        options:
+          - { id: route, text: "It suggests a direct interview and leaves out the friend.", correct: true, feedback: "Yes. Readers cannot check a step they do not know about." }
+          - { id: false, text: "It names Mr. Pike, who should be hidden from readers.", feedback: "Naming the speaker helps readers check. The trouble is the missing friend." }
+          - { id: meet, text: "It is too short to show what else Mr. Pike may have said.", feedback: "More of the remark would not show who passed it to the writer." }
+        reason:
+          prompt: What makes this gap hard to notice?
+          options:
+            - { id: known, text: "The two do meet, so a direct hearing looks natural.", correct: true, feedback: "Right. Dates or meetings would not reveal it." }
+            - { id: short, text: "The line is short, and short lines tend to hide things.", feedback: "Length is not the issue. A long line can hide a step too." }
+            - { id: spring, text: "The remark is about the future and cannot be tested yet.", feedback: "That concerns the content. The question here is who heard whom." }
+        unsure: "What would a regular reader assume about how the writer got the remark?"
+        hint: "Think about what readers already know about the writer and the gardener."
+        retry:
+          prompt: "Another article quotes \"the man who looks after the green places\", when the writer means Mr. Pike and wants nobody to know. What is the problem?"
+          options:
+            - { id: name, text: "The source is disguised from readers.", correct: true, feedback: "Yes. This resembles the second kind, concealing who the teller is." }
+            - { id: route, text: "A person between the writer and Mr. Pike has been dropped.", feedback: "Nothing says there was a go-between here. The name itself is hidden." }
+            - { id: ok, text: "There is none, because every word in the phrase is true.", feedback: "True words can still stop readers from finding out who spoke." }
+
+recall:
+  - { id: hd-g09.u2.l7.r1, q: "What are the two kinds of concealment that Ibn al-Salah describes?", a: "Concealing something about the chain, by giving the impression of having heard what one did not; and concealing a teacher by naming him so that he is not recognised." }
+  - { id: hd-g09.u2.l7.r2, q: "Why did critics watch for concealment?", a: "A hidden step or a hidden person cannot easily be studied, so a weakness may go unnoticed." }
+
+explore:
+  - title: Rewrite the line
+    text: "Write an invented note that says \"From Coach Lee\" when two people stood between you and the coach. Then rewrite it so that every step shows."
+    answer: "The clear version names each person in order and says who told whom, without saying the story is certainly right."
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the four invented notes from the sorting task. Under each, draw the real route as names joined by arrows. Cross out any arrow or name that the wording hides. The answers are on the answer page.

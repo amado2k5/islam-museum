@@ -1,0 +1,131 @@
+id: hd-g09.u7.l27
+unit: hd-g09.u7
+number: 27
+slug: not-found-by-me
+title: Not found by me
+question: What does it mean when you cannot find it?
+outcome:
+  id: hd-g09.u7.o27
+  can: say what was searched and that a report was not found by you, without calling it false
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: search, term: search record, plain: "a short note of where you looked, what you looked for and when" }
+  - { id: limit, term: limit, plain: "what your check could not reach or did not cover" }
+sources: ["q:17:36"]
+
+steps:
+  - id: open
+    title: Nothing turns up
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yunus looks for a saying from an invented post. He searches one printed selection of reports on the shelf, using two English words. Nothing turns up. He is about to write "Fake!" under the post.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has Yunus shown so far?
+        options:
+          - id: notfound
+            text: That this search, in this book, did not find it.
+            correct: true
+            feedback: "Yes. That is true and useful. It says nothing yet about books he did not open."
+          - id: fake
+            text: That the saying is made up, since it is not in the book.
+            feedback: "A selection holds only some reports. Something missing from it may be elsewhere."
+          - id: nothing
+            text: Nothing at all, so his search was wasted time.
+            feedback: "It was not wasted. It tells the next searcher one place and two words already tried."
+        unsure: "Does a selection try to hold every report?"
+        hint: "Ask how far his search reached."
+
+  - id: read
+    title: Say only what you know
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and heart will each be asked about.
+        applies: |
+          Our own step is to use it in both directions. Passing a claim on as true can go beyond what we know. So can calling it false when we have only failed to find it.
+      - type: gloss
+        term: search
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          A search can miss something for plain reasons. You may have opened a book that holds only a selection. Your English words may differ from the translator's. The number may follow another edition. You may not be able to read the language of the original.
+
+          So report the search, not a verdict. Name the places you looked, the words or number you tried, and the date. Then say: not found by me. Whether something is fabricated is a judgement for trained scholars, and it should be named when they have given it.
+      - type: example
+        title: A worked example
+        setup: "A post gives an invented saying about lanterns and no source. Huda checks it."
+        moves:
+          - { label: Looked, text: "Two books in the school library, on 3 March." }
+          - { label: Tried, text: "The words lantern, lamp and light." }
+          - { label: Result, text: "Not found by me in these two books." }
+          - { label: Limit, text: "I did not search the Arabic or other collections." }
+          - { label: Next, text: "Ask a teacher before repeating it." }
+
+  - id: try
+    title: Which sentence fits?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sentences
+        evidence: guided
+        prompt: "Today Kareem searched one website for an invented saying, using the words bread and table, and did not find it. He opened no printed book. Sort each sentence he might write."
+        categories:
+          - { id: fair, label: "Stays within what he did" }
+          - { id: beyond, label: "Goes beyond what he did" }
+        items:
+          - { id: a, text: "I did not find it on the one site I searched.", category: fair, feedback: "This reports the search and its reach." }
+          - { id: b, text: "This saying does not exist.", category: beyond, feedback: "One site cannot show that." }
+          - { id: c, text: "I tried the words bread and table today.", category: fair, feedback: "This is a search record someone else can build on." }
+          - { id: d, text: "It must be true, because I found no one calling it false.", category: beyond, feedback: "Finding no objection is not finding the report." }
+          - { id: e, text: "I have not checked any printed book yet.", category: fair, feedback: "This states a limit honestly." }
+        hint: "Ask whether Kareem could point to something he did that shows the sentence."
+
+  - id: transfer
+    title: A friend's question
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A new invented case. Aisha is asked whether a saying on a club poster is real. She searched the index of one book for one word and found nothing.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply is best?
+        options:
+          - id: honest
+            text: "I looked up one word in one index and did not find it. Let us ask someone qualified."
+            correct: true
+            feedback: "Yes. It gives the reach of the search and a next step."
+          - id: fake
+            text: "It is not in the index of that book, so it is not a real saying and the poster should come down."
+            feedback: "An index of one book, searched with one word, cannot show that. Ask before judging."
+          - id: silent
+            text: "I cannot say anything at all about it until every collection has been searched."
+            feedback: "She can say something true now: what she searched and what happened."
+        unsure: "What did Aisha actually do? Start the reply there."
+        hint: "Ask which reply matches the size of her search."
+        retry:
+          prompt: "Another one. A classmate says a saying is fabricated because a search of one app of reports showed nothing. (The app is invented.) What do you suggest?"
+          options:
+            - { id: record, text: "Say what was searched and that it was not found there, then ask a teacher.", correct: true, feedback: "Yes. This keeps the finding and drops the verdict." }
+            - { id: agree, text: "Agree, since an app made for reports would surely hold every saying that there is.", feedback: "We do not know what it holds. It may be a selection or use other wording." }
+            - { id: opposite, text: "Say it is probably sound, since the app may simply have left it out.", feedback: "A possible gap is not evidence that the saying is sound. It is still unchecked." }
+
+recall:
+  - { id: hd-g09.u7.l27.r1, q: "What should a search record hold?", a: "Where you looked, the words or number you tried, the date and what you found, with the limits of the search." }
+  - { id: hd-g09.u7.l27.r2, q: "Why is not found by me different from false?", a: "It reports the reach of one search. The report may be in another book, wording or language. A judgement of fabrication belongs to trained scholars." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a saying about a garden gate and pretend it arrived without a source. Write a four-line search record for an imaginary check: looked, tried, result, limit. Then write one reply to the sender that does not call the saying true or false.

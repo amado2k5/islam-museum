@@ -1,0 +1,140 @@
+id: hd-g09.u6.l24
+unit: hd-g09.u6
+number: 24
+slug: when-you-cannot-open-the-book
+title: The closed book
+question: What can you write when you cannot open the book?
+outcome:
+  id: hd-g09.u6.o24
+  can: report what was checked, how, and what was not, without claiming more
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: check, term: check, plain: "something you actually did to test a detail, such as reading a number on a named page" }
+  - { id: limit, term: limit, plain: "a plain statement of what you did not check" }
+sources: ["h:bukhari-6018", "w:museum-records"]
+
+steps:
+  - id: open
+    title: The library is shut
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, Salma wants to check a report that a post cites. The library is shut for the week. She has the school's description of the report, but no printed edition.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What may Salma honestly write today?
+        options:
+          - { id: limit, text: "What the school's description says, and that no printed edition was opened.", correct: true, feedback: "Yes. It states what she saw and what she did not." }
+          - { id: full, text: "That the post is now verified, since the description matches a printed book.", feedback: "She did not open the printed book. Claiming it would say more than she did." }
+          - { id: nothing, text: "Nothing at all, until the library opens again.", feedback: "Waiting is allowed, but a note with clear limits is useful and honest too." }
+        unsure: "Which sentence could Salma defend if asked how she knows?"
+        hint: "Ask what she did, not what she hopes is true."
+
+  - id: read
+    title: A model of honest limits
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: The report and its note
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, links belief in Allah and the Last Day to not harming a neighbour, being generous to a guest, and saying what is good or staying silent.
+        applies: |
+          The school's own note says number, narrator and subject were checked in an open dataset on 16 December 2026, and that an edition check by a scholar is pending. It says what was done and what was not.
+      - type: gloss
+        term: check
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          Use three short lines, our own tool. Checked: what you did, and where. Not checked: what you did not do. Next: who or what could close the gap, such as a named edition, a teacher or a qualified scholar.
+
+          Do not say verified when you only read a summary. Do not say false when you simply could not look. Each word in a note should match something you really did.
+      - type: example
+        title: A worked example
+        setup: "Salma can use the school's description but not a printed edition."
+        moves:
+          - { label: Checked, text: "I read the school's description of Bukhari 6018, narrated by Abu Hurayrah, on 16 December." }
+          - { label: Not checked, text: "I did not open a printed edition or see a scholar's check." }
+          - { label: Next, text: "I will look in the library, and ask a teacher which edition to use." }
+      - type: more
+        title: Naming how you got something
+        text: |
+          The museum's record on the chain of transmission names ways of receiving reports, following Ibn al-Salah. Among them is a find: coming upon a teacher's handwriting and explaining how you got it. That was a matter for hadith scholars. Our habit of saying how we know something is a small step of our own.
+        source: "w:museum-records"
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: "Salma read only the school's description of Bukhari 6018. Does each sentence stay within what she did?"
+        categories:
+          - { id: within, label: Stays within it }
+          - { id: beyond, label: Claims more than she did }
+        items:
+          - { id: read, text: "I read the school's description of the report.", category: within, feedback: "This is what she did." }
+          - { id: printed, text: "I confirmed it in a printed edition.", category: beyond, feedback: "She did not open one." }
+          - { id: ask, text: "I have not yet asked a teacher or scholar.", category: within, feedback: "An open next step is an honest limit." }
+          - { id: wrong, text: "The post is false because I cannot open the book.", category: beyond, feedback: "A shut library tells us nothing about the post's truth." }
+        hint: "Ask whether Salma could show how she knows it."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: choice
+        id: search
+        evidence: guided
+        prompt: "An invented note says: I searched and found nothing, so it is fake. How should it be rewritten?"
+        options:
+          - { id: not-c, text: "I did not find it in the places I searched, which were these.", correct: true, feedback: "Yes. It reports your search and leaves room for places you did not look." }
+          - { id: fake, text: "It is very likely fake, although I only had time to look briefly for it.", feedback: "A brief search does not support that. Say where you looked and stop there." }
+          - { id: fine, text: "It is probably genuine, since nobody has complained.", feedback: "Silence is not a check either way." }
+        unsure: "What did the search actually show?"
+        hint: "Ask what was looked through, and what that can tell."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented app, Fernleaf, is offline on a train. A member had saved a screenshot of a report's number and narrator from it. The book it names is not to hand.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which note is honest?
+        options:
+          - { id: saved-e, text: "I saw a saved screenshot; I have not opened the book it names.", correct: true, feedback: "Yes. It names what was seen and what was not." }
+          - { id: book, text: "The book confirms the number, as the screenshot shows.", feedback: "A screenshot shows what someone displayed, not what the book says." }
+          - { id: false, text: "The number must be wrong, since I cannot open the book it names right now.", feedback: "Being unable to check leaves it open. It does not make it wrong." }
+        reason:
+          prompt: Why separate the screenshot from the book?
+          options:
+            - { id: copy, text: "A copy of a claim is a different thing from the source it names.", correct: true, feedback: "Yes. You checked the copy, not the source." }
+            - { id: banned, text: "A screenshot may be blurred, so it is better left out of the note.", feedback: "You may mention it. Say that it is what you saw, and how clear it was." }
+            - { id: old, text: "A printed book is older than an app, so it carries more weight.", feedback: "Age is not the point. The point is which thing you looked at." }
+        unsure: "What did you actually look at?"
+        hint: "Ask which thing was in front of you."
+        retry:
+          prompt: "Another one. An invented friend reads a report aloud from memory and gives a number. You cannot open any book. What do you write?"
+          options:
+            - { id: heard-a, text: "I heard this from a friend; I have not checked the number.", correct: true, feedback: "Yes. It names the route and the limit." }
+            - { id: sure, text: "This number is correct, since my friend has a very good memory for reports.", feedback: "A good memory is not your check. Say you heard it." }
+            - { id: skip, text: "Nothing yet, as a memory is too weak to put in a note.", feedback: "It may be right. Record it as heard and unchecked." }
+
+recall:
+  - { id: hd-g09.u6.l24.r1, q: "What three lines can a note use when you cannot open the book?", a: "Checked, not checked, and next step. The three lines are our own tool." }
+  - { id: hd-g09.u6.l24.r2, q: "Why is not found by me different from false?", a: "It reports your search. A search that found nothing does not show that a claim is untrue." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three: Checked, Not checked, Next. Imagine you have only the school's description of Sahih al-Bukhari 6018. Write one or two sentences in each part. Underline any word that claims more than you did, and change it.

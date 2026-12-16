@@ -1,0 +1,170 @@
+id: hd-g09.u1.l1
+unit: hd-g09.u1
+number: 1
+slug: chain-and-text
+title: Two parts of one report
+question: What do the chain and the text each tell you?
+outcome:
+  id: hd-g09.u1.o1
+  can: separate the chain of a named report from its text and say what each tells you
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: isnad, term: isnad, plain: "the chain: the list of people who passed a report on" }
+  - { id: matn, term: matn, plain: "the text: what the report says" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+sources: ["h:bukhari-1", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A note with names on it
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina copies a report into her notes for a project. First comes a line of names: one person heard it from another, who heard it from another. Then comes a saying about intentions. Her classmate says the names are just padding and only the saying matters.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might the line of names be for?
+        options:
+          - id: path
+            text: To show the path by which the saying reached the book.
+            correct: true
+            feedback: "Yes. The names record who passed it on to whom, so the path can be studied."
+          - id: meaning
+            text: To explain what the saying means, person by person.
+            feedback: "A list of who passed something on does not explain its meaning. Look at what the list records."
+          - id: rank
+            text: To show which of the people was the most important one.
+            feedback: "The order shows who received the report from whom. It is not a ranking."
+        unsure: "Ask what you could check with a list of names that you could not check without it."
+        hint: "Think about what the names are doing: who is receiving from whom?"
+
+  - id: read
+    title: The chain and the text
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Many reports about Prophet Muhammad come in two parts. The *isnad*, or chain, is the line of *narrators*. The *matn*, or text, is what they passed on.
+
+          The museum's record says a chain runs in a form like "so-and-so told us from so-and-so", until it ends at Prophet Muhammad or one of his companions.
+      - type: gloss
+        term: isnad
+      - type: gloss
+        term: matn
+      - type: gloss
+        term: narrator
+      - type: more
+        title: Why chains mattered
+        text: "The museum's record says scholars of hadith used the chain to tell a sound report from a weak one, studying the narrators and whether the chain was connected or broken."
+        source: "w:museum-records"
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: A named report
+        teach: |
+          Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab: actions are judged by the intentions behind them, and each person receives according to what they intended. It gives an example: whoever migrated for something of this world, or to marry, migrated for that.
+        applies: |
+          The school's record gives the chain: al-Bukhari received it through al-Humaydi, Sufyan, Yahya ibn Sa'id, Muhammad ibn Ibrahim and Alqamah ibn Waqqas, from Umar. Umar reports it from Prophet Muhammad.
+      - type: figure
+        asset: hd-g09-u1-chain-and-text
+      - type: example
+        title: "A worked example: splitting the report"
+        setup: "Take the report above and ask of each piece: is it about who passed it on, or about what was said?"
+        moves:
+          - { label: Chain, text: "Al-Humaydi, Sufyan, Yahya ibn Sa'id, Muhammad ibn Ibrahim, Alqamah and Umar. These tell you the route." }
+          - { label: Text, text: "Actions are judged by intentions, with the example about migration. These tell you the content." }
+          - { label: Compiler, text: "Al-Bukhari collected the report and set it in his book with its chain." }
+
+  - id: try
+    title: Sort the pieces
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Does each card belong to the chain or to the text of this report?
+        categories:
+          - { id: chain, label: Chain (isnad) }
+          - { id: text, label: Text (matn) }
+        items:
+          - { id: i1, text: "Sufyan passed it to al-Humaydi.", category: chain, feedback: "This records who received the report from whom." }
+          - { id: i2, text: "Each person receives according to what they intended.", category: text, feedback: "This is part of what the report says." }
+          - { id: i3, text: "Alqamah ibn Waqqas had it from Umar.", category: chain, feedback: "This records one step in the route." }
+          - { id: i4, text: "Someone who migrated to marry migrated for that.", category: text, feedback: "This is the report's example. It belongs to the content, even though it mentions a person." }
+        after: "A name inside an example is still content. The chain is the route by which the content was passed on."
+        hint: "For each card, ask: does it tell me who handed the report on, or what the report says?"
+
+  - id: repair
+    title: Two different questions
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to think that a long list of names proves a report. The list shows a claimed route. Scholars study each person in it and each link between them. Reading the names is only the start.
+
+          This course never asks you to grade a report. That is the work of trained scholars.
+      - type: choice
+        id: long
+        evidence: guided
+        prompt: "A friend says: \"Six names! So it must be true.\" What is a fair reply?"
+        options:
+          - id: study
+            text: "\"The names show a route. Each link still has to be studied.\""
+            correct: true
+            feedback: "Yes. The reply keeps the chain's value and does not treat its length as proof."
+          - id: none
+            text: "\"Names prove nothing, so we can ignore the chain.\""
+            feedback: "The chain is what lets the route be studied. Ignoring it throws that away."
+          - id: count
+            text: "\"Find a chain with more names in it, and it will be much surer.\""
+            feedback: "More names means more links to study, not more certainty."
+        unsure: "What would you want to know about any one name in the list?"
+        hint: "Ask what a list of names can show and what it cannot show alone."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented museum card reads: "Samira told us that Yusuf told her that the old library opened its doors every Friday." The library and both people are made up.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which split of the card is right?
+        options:
+          - id: split
+            text: "Chain: Samira and Yusuf. Text: the library opened every Friday."
+            correct: true
+            feedback: "Yes. The names are the route. The statement about the library is what was passed on."
+          - id: all
+            text: "Chain: the whole card. Text: nothing, since it quotes no book."
+            feedback: "The card passes on a statement about a library. That statement is its text, whether or not a book is quoted."
+          - id: swap
+            text: "Chain: Samira only. Text: Yusuf, and the library opening on Fridays."
+            feedback: "Yusuf passed the statement to Samira, so he belongs to the route."
+        unsure: "Find the people who passed something on, then find what they passed on."
+        hint: "Ask who handed something on, and what it was they handed on."
+        retry:
+          prompt: "Another card reads: \"Omar said that Hana said that the well was repaired in spring.\" Which split is right?"
+          options:
+            - { id: split, text: "Chain: Omar and Hana. Text: the well was repaired in spring.", correct: true, feedback: "Yes. Route first, content second." }
+            - { id: all, text: "Chain: the whole card. Text: nothing, as no book is named.", feedback: "The card passes on a statement about a well. That is its text, with or without a book." }
+            - { id: swap, text: "Chain: Omar only. Text: everything that Hana said, including her name.", feedback: "Hana is a narrator too, so her name belongs to the route." }
+
+recall:
+  - { id: hd-g09.u1.l1.r1, q: "What are the isnad and the matn of a report?", a: "The isnad is the chain of people who passed the report on. The matn is its text, what the report says." }
+  - { id: hd-g09.u1.l1.r2, q: "Does a long chain prove a report?", a: "No. It shows a claimed route. Scholars study each narrator and each link." }
+
+explore:
+  - title: Label an invented card
+    text: "Invent a short report with three made-up people and one plain statement. Underline the chain and circle the text."
+    answer: "A good answer underlines every person who passed it on and circles only the statement."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed "Chain" and "Text". Copy the four sorting cards into the boxes. Then write one sentence on what the chain can tell you and one on what the text can tell you. The answers are on the answer page for this lesson.

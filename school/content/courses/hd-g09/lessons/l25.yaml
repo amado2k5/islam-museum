@@ -1,0 +1,136 @@
+id: hd-g09.u7.l25
+unit: hd-g09.u7
+number: 25
+slug: split-the-post
+title: One post, several claims
+question: What does a post actually claim?
+outcome:
+  id: hd-g09.u7.o25
+  can: split a post that quotes a report into separate claims that can each be checked
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "a statement that something is so, which may or may not have been checked" }
+  - { id: attribution, term: attribution, plain: "saying who said or recorded something" }
+sources: ["h:bukhari-107"]
+
+steps:
+  - id: open
+    title: A confident post
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Maryam sees a post on Harbour Notes, an invented message board. It shows a sentence about kindness in quotation marks and says that Prophet Muhammad said it. Under it are three more lines: a book name with a number, the word "sahih", and "Share this today".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How many things does this post ask Maryam to accept?
+        options:
+          - id: several
+            text: Several, and each may need its own check.
+            correct: true
+            feedback: "Yes. Who said it, where it is recorded, how it is graded and what to do are different claims."
+          - id: one
+            text: One, which is that the sentence about kindness is good.
+            feedback: "A sentence can sound good and still be given to the wrong speaker or the wrong book. Look at each line."
+          - id: two
+            text: Two, the sentence itself and the request to share it.
+            feedback: "Those are there, but the post also names a speaker, a place in a book and a grading."
+        unsure: "Cover one line at a time. What would be missing from the post?"
+        hint: "Ask of each line: could this be wrong while the others are right?"
+
+  - id: read
+    title: Why the speaker matters
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-107"
+        teach_heading: A reason for care
+        teach: |
+          A report in Sahih al-Bukhari (number 107) tells how Abdullah ibn al-Zubayr asked his father, al-Zubayr ibn al-Awwam, why he did not narrate as others did. Al-Zubayr answered that he had not been apart from Prophet Muhammad, but had heard his severe warning: whoever lies about him is to take a seat in the Fire.
+        applies: |
+          The warning is about telling lies about him. It does not say that every mistaken message is a lie, and we judge nobody's heart. Our own step is this: words given in his name deserve careful checking before we pass them on.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: attribution
+      - type: text
+        text: |
+          A post can bundle claims so that one carries the others. A moving sentence can make the number beside it feel checked. A number can make the advice feel certain. To split a post, write one short line for each thing it says is so. Then ask what could answer that line. A request such as "share this" is not a claim to verify. It is a push to act, so set it apart.
+      - type: example
+        title: A worked example
+        setup: "An invented post says: \"Prophet Muhammad taught this about patience. A large collection records it. Scholars all agree. Read it before tonight.\""
+        moves:
+          - { label: Claim 1, text: "Prophet Muhammad said the words shown." }
+          - { label: Claim 2, text: "A named collection records them. Here no name or number is given." }
+          - { label: Claim 3, text: "Scholars agree about it. Which scholars, and where, is not said." }
+          - { label: Set apart, text: "The deadline is pressure to act, not evidence." }
+
+  - id: try
+    title: Sort the lines
+    minutes: 5
+    blocks:
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: An invented post has these lines. Sort each by what it is doing.
+        categories:
+          - { id: who, label: "Who said it" }
+          - { id: where, label: "Where it is recorded" }
+          - { id: grade, label: "How it is graded" }
+          - { id: push, label: "A push to act" }
+        items:
+          - { id: s1, text: "These are the words of Prophet Muhammad.", category: who, feedback: "This names a speaker." }
+          - { id: s2, text: "It is number 12 in a book called The Lamp Collection (an invented book).", category: where, feedback: "This gives a place someone could open." }
+          - { id: s3, text: "Its chain is weak.", category: grade, feedback: "This is about grading, though it names no scholar who gave one." }
+          - { id: s4, text: "Forward it before midnight.", category: push, feedback: "This asks you to act. It gives no evidence." }
+          - { id: s5, text: "A great scholar called it sound.", category: grade, feedback: "A grading is claimed. The scholar and book still need naming." }
+        hint: "For each line ask: is it about a speaker, a place, a judgement or your next action?"
+      - type: safety
+        title: If a post frightens you
+        text: |
+          Some messages threaten harm if you do not forward them, or ask you to keep them secret. Do not reply or forward. Tell a trusted adult, and another if needed. In immediate danger call your local emergency number.
+
+  - id: transfer
+    title: A new post
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: hd-g09-u7-claims
+      - type: story
+        text: |
+          A new invented case. A poster in a club room retells a report about Muslims being safe from a Muslim's tongue and hand, adds "Sahih al-Bukhari" with no number, and ends: "So our club must meet at six."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which list splits the poster's claims best?
+        options:
+          - id: split
+            text: He said it; it is in al-Bukhari; so we meet at six.
+            correct: true
+            feedback: "Yes. The last is an added conclusion, and it needs support of its own."
+          - id: two
+            text: Keeping Muslims safe is praised; al-Bukhari is a well-known book of reports.
+            feedback: "The fame of a book is not a claim the poster needs checked. The speaker and the club rule are left out."
+          - id: whole
+            text: The whole poster is one claim, so checking the book settles all of it.
+            feedback: "Finding a report would not show that it says anything about a club's meeting time."
+        unsure: "Which part of the poster is about the club rather than about a report?"
+        hint: "Ask where the report ends and the poster's own conclusion starts."
+        retry:
+          prompt: "Another one. A card says a named companion reported a saying about water, gives no book, and adds that drinking this way cures tiredness. What are the claims?"
+          options:
+            - { id: three-a, text: "Who reported it, what was said, and that it cures tiredness.", correct: true, feedback: "Yes. The health promise is a separate claim, and a report check would not test it by itself." }
+            - { id: one, text: "Only that the companion can be trusted to have said it.", feedback: "This leaves out the saying itself and the health promise." }
+            - { id: book, text: "That some book records the saying, and that the book is a sound one.", feedback: "The card names no book, so it makes no claim about one." }
+
+recall:
+  - { id: hd-g09.u7.l25.r1, q: "Name four things a post quoting a report may claim.", a: "Who said it, where it is recorded, how it is graded, and what it means you should do. A request to share is a push to act, not evidence." }
+  - { id: hd-g09.u7.l25.r2, q: "In Sahih al-Bukhari 107, why did al-Zubayr not often narrate?", a: "He had heard Prophet Muhammad's severe warning of the Fire for whoever lies about him." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy this invented post: "Prophet Muhammad said something wise about neighbours. It is in a famous book. It is sahih. Pass it to ten people." Draw a line under each separate claim and number them. Beside each, write what you would need in order to check it. Circle any line that only pushes you to act.
