@@ -1,0 +1,163 @@
+id: ih-g06.u4.l13
+unit: ih-g06.u4
+number: 13
+slug: promises-at-al-aqaba
+title: Promises at a mountain pass
+question: What did people from Yathrib promise at al-Aqaba?
+outcome:
+  id: ih-g06.u4.o13
+  can: put the meetings at al-Aqaba in order and say what was promised
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: yathrib, term: Yathrib, plain: "the town that was later called Madinah" }
+  - { id: pledge, term: pledge, plain: "a serious promise, made to someone" }
+  - { id: season, term: pilgrimage season, plain: "the time each year when people travelled to Makkah and the places near it for pilgrimage" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One meeting or more?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend says, "The people of Yathrib invited Prophet Muhammad to live with them. I suppose they met once, shook hands, and it was done."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what is your guess?
+        options:
+          - id: steps
+            text: Trust grew through meetings in more than one year.
+            correct: true
+            feedback: "That is what you will read. History books describe meetings in three pilgrimage seasons, one after another."
+          - id: once
+            text: One large meeting settled everything in a single night.
+            feedback: "One night is famous, but it was not the first meeting. Read on and count the pilgrimage seasons."
+          - id: letters
+            text: Prophet Muhammad visited Yathrib once, and they agreed there.
+            feedback: "That is a fair guess. In the accounts you will read, the meetings were near Makkah, when visitors came there."
+        unsure: "That is fine. Think about how you come to trust someone. Read on and count the meetings."
+        hint: "Think about how long it takes to make a very big promise."
+
+  - id: read
+    title: Three meetings
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: yathrib
+      - type: gloss
+        term: season
+      - type: gloss
+        term: pledge
+      - type: text
+        text: |
+          The meetings were at al-Aqaba, a mountain pass at Mina, near Makkah. People came to this area in the pilgrimage season, so visitors from Yathrib could meet Prophet Muhammad there. A different al-Aqaba, a city far to the north, is not the same place.
+
+          These accounts come from Muslim tradition, gathered in books such as Ibn Hisham's life of Prophet Muhammad and The Sealed Nectar. The museum's records use them.
+      - type: sequence
+        title: The meetings, as the traditional account tells them
+        items:
+          - { label: "About 620", text: "Six men from Yathrib meet Prophet Muhammad. They accept Islam and promise to call their people to it." }
+          - { label: "About 621", text: "Twelve men make a pledge. Some of them had been among the six." }
+          - { label: "About June 622", text: "More than seventy men and two women meet him secretly at night and make a second pledge." }
+      - type: text
+        text: |
+          The Sealed Nectar, quoting al-Bukhari, says the first pledge included these promises: to worship nothing besides Allah, not to steal, not to tell slander (harmful lies about people), and to obey Prophet Muhammad in what is right. These accounts say that he then sent Mus'ab ibn Umayr to Yathrib to teach the Qur'an and Islam.
+
+          In the same accounts, at the second pledge they promised to protect Prophet Muhammad as they protected their own families. They also promised to listen and obey in easy and hard times. Twelve leaders were chosen from among them.
+
+          Look at how the promises differ. The first is mostly about how to live. The second adds what the people of Yathrib would do for him when he came to their town.
+      - type: more
+        title: How sure are these dates?
+        source: "w:museum-records"
+        text: |
+          The Sealed Nectar gives these dates from Muslim tradition, to the month at best. Some historians have asked whether there was only one meeting. An article in the Encyclopaedia of Islam judges that such careful talks would need more than one. So we say "about", and we name where the account comes from.
+      - type: example
+        title: A worked example
+        setup: "You want to report one meeting: the one with the six men."
+        moves:
+          - { label: When, text: "About 620, in the pilgrimage season, as the tradition tells it." }
+          - { label: Who, text: "Six men from Yathrib and Prophet Muhammad." }
+          - { label: What was promised, text: "To call their own people to Islam. Protection was promised later, not at this meeting." }
+
+  - id: try
+    title: Put them in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: meetings
+        evidence: guided
+        prompt: According to the traditional account used in this lesson, put these in order.
+        items:
+          - { id: protect, text: "They promise to protect Prophet Muhammad, and twelve leaders are chosen." }
+          - { id: six, text: "Six men accept Islam and say they will call their people." }
+          - { id: musab, text: "Twelve men pledge, and Mus'ab ibn Umayr is sent to teach in Yathrib." }
+        orders:
+          - [six, musab, protect]
+        why: "According to this account: first the six men (about 620), then the twelve and the teacher (about 621), then the large pledge of protection (about June 622)."
+        hint: "A teacher is sent to people who have already begun to follow. Protection came with the largest group."
+
+  - id: repair
+    title: Keep the promises apart
+    minutes: 2
+    blocks:
+      - type: choice
+        id: apart
+        evidence: guided
+        prompt: "A pupil writes, \"The six men promised to protect Prophet Muhammad with their lives.\" What needs fixing?"
+        options:
+          - id: later
+            text: The promise of protection belongs to the larger pledge, about two years later.
+            correct: true
+            feedback: "Yes. The six promised to call their people. The promise to protect him came at the second pledge."
+          - id: nobody
+            text: Nobody from Yathrib ever promised to protect Prophet Muhammad.
+            feedback: "Some did promise that. Check which meeting it was, and how many people were there."
+          - id: number
+            text: Only the number is wrong, because twelve men promised this.
+            feedback: "Twelve men made the first pledge. Protection is not in the promises listed for that pledge. Look at the last meeting."
+        unsure: "Look at the three meetings. Beside which one do you see the word protect?"
+        hint: "Match each promise to its own meeting."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A class is making a wall display. One card says, "Yathrib and Prophet Muhammad: one meeting, one promise." The teacher asks you to improve it.
+      - type: choice
+        id: newcard
+        evidence: independent
+        prompt: Which card is the best replacement?
+        options:
+          - id: three
+            text: "\"Meetings about 620, 621 and 622. The promises grew, and the last pledge included protection.\""
+            correct: true
+            feedback: "Yes. It gives the order, says roughly when, and does not put every promise into one meeting."
+          - id: exact
+            text: "\"On 1 June 622 exactly, all the people of Yathrib promised everything at once.\""
+            feedback: "This gives an exact day the records do not give, and says all the people came. The records speak of a group, and of more than one meeting."
+          - id: none
+            text: "\"Nobody can say anything about these meetings, because the dates are not exact.\""
+            feedback: "A date with \"about\" still tells us something. We can report the account and say how sure we are."
+        unsure: "Ask two things of each card: does it keep the meetings apart, and does it claim more than the records give?"
+        hint: "Check the number of meetings, then check how exact the dates claim to be."
+        retry:
+          prompt: "Another one. A card says, \"Mus'ab ibn Umayr came to Yathrib after the Hijrah to teach.\" Which is the better card?"
+          options:
+            - { id: before, text: "\"Mus'ab ibn Umayr was sent to teach after the first pledge, before the Hijrah.\"", correct: true, feedback: "Yes. He went with the people of the first pledge, about 621. The Hijrah was in 622." }
+            - { id: second, text: "\"Mus'ab ibn Umayr was sent to teach after the second pledge was over.\"", feedback: "He was sent earlier. Look at which meeting is beside his name." }
+            - { id: chief, text: "\"Mus'ab ibn Umayr was one of the six men who came from Yathrib.\"", feedback: "He was sent to Yathrib as a teacher. He was not one of its six visitors." }
+
+recall:
+  - { id: ih-g06.u4.l13.r1, q: "According to the traditional account, name the three meetings at al-Aqaba in order.", a: "Six men accept Islam (about 620). Twelve men pledge (about 621). More than seventy men and two women make a second pledge (about June 622)." }
+  - { id: ih-g06.u4.l13.r2, q: "According to the account, what did the second pledge add?", a: "A promise to protect Prophet Muhammad as they protected their own families, to listen and obey in easy and hard times, and the choice of twelve leaders." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row. Write 620, 621 and 622 above them, each with the word "about". In each box write who came and one thing that was promised or done. Under the boxes write: "From Muslim tradition, as The Sealed Nectar gives it."

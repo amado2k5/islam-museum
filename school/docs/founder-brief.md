@@ -3,6 +3,11 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Islamic History 6, 16 December 2026
+
+`ih-g06` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, 113 findings settled or
+deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
+the succession unit, the Elephant year and the treaty lessons.
 ## Hadith 7, 16 December 2026
 
 `hd-g07` ("How did it reach us?", 32 lessons) is released in the repository on the same route: ChatGPT and Gemini

@@ -1,0 +1,127 @@
+id: ih-g06.u7.l27
+unit: ih-g06.u7
+number: 27
+slug: three-ways-of-choosing
+title: Three ways of choosing
+question: How did Umar, Uthman and Ali come to lead?
+outcome:
+  id: ih-g06.u7.o27
+  can: compare how Umar, Uthman and Ali each came to lead
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: appoint, term: appoint, plain: "to name a person for a job" }
+  - { id: council, term: council, plain: "a small group asked to discuss and decide a matter" }
+sources: ["h:bukhari-7207", "w:museum-records"]
+
+steps:
+  - id: open
+    title: One job, different paths
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Abu Bakr led the Muslims as the first caliph. After him came Umar, then Uthman, then Ali. Sunni Muslims call these four the rightly guided caliphs.
+
+          Did each one come to lead in the same way? Look for who did the choosing each time.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is your guess?
+        options:
+          - { id: differ, text: "The way of choosing was different for Umar, Uthman and Ali.", correct: true, feedback: "Yes. You will now see the three ways." }
+          - { id: same, text: "Each was chosen at a meeting like the one that chose Abu Bakr.", feedback: "That is a fair thing to check. The accounts describe other ways for these three." }
+          - { id: family, text: "Each was named in writing by the leader who came just before him.", feedback: "That is true of one of them. Read what the sources say about the other two." }
+        unsure: "Think about how many ways a group can choose someone."
+        hint: "Think about whether the same people would be there, facing the same moment, each time."
+
+  - id: read
+    title: Read the three accounts
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          **Umar.** Near the end of Abu Bakr's life, he consulted Companions about who should follow him. Then he named Umar in a written document. It was read to the people, and they accepted. The museum's records take this from the history of Ibn al-Athir.
+      - type: gloss
+        term: appoint
+      - type: source
+        ref: "h:bukhari-7207"
+        teach_heading: "Uthman: what the report says"
+        teach: |
+          A report in Sahih al-Bukhari (number 7207), narrated by al-Miswar ibn Makhramah, says that Abd al-Rahman ibn Awf, one of the group Umar had named, took himself out of the running and was asked to choose. He consulted people for several nights. Then he pledged allegiance to Uthman, and others did too.
+      - type: gloss
+        term: council
+      - type: text
+        text: |
+          The museum's records, using al-Tabari's history, say this council had six members, Ali and Uthman among them.
+
+          **Ali.** After Uthman was killed, Companions in Madinah asked Ali to lead. At first he declined. Then people pledged allegiance to him. So here the people came to the person and asked. The records take this from Tarikh al-Khulafa by al-Suyuti and a modern book by al-Sallabi.
+
+          Twelver Shi'i Muslims hold that Ali had the right to lead from the start, because Prophet Muhammad had appointed him.
+      - type: example
+        title: A worked example
+        setup: "How did Abu Bakr come to lead? Answer with the same three questions you can ask about the others."
+        moves:
+          - { label: Who acted first, text: "Ansar and Muhajirun met and discussed. Umar pledged." }
+          - { label: Who accepted, text: "The people pledged, and a wider pledge followed." }
+          - { label: In one line, text: "A meeting, then a pledge." }
+      - type: more
+        title: Years
+        text: |
+          Umar led from 13 AH (634 CE), Uthman from 644 CE after Umar's death in 23 AH, and Ali from 35 AH (656 CE) until 661 CE. These come from the museum's records. The years of rule follow the historian W. Montgomery Watt. CE years are converted and may be approximate.
+        source: "w:museum-records"
+      - type: figure
+        asset: ih-u7-four-caliphs
+
+  - id: try
+    title: Match the path
+    minutes: 3
+    blocks:
+      - type: sort
+        id: paths
+        evidence: guided
+        prompt: Whose path does each clue describe?
+        categories:
+          - { id: umar, label: Umar }
+          - { id: uthman, label: Uthman }
+          - { id: ali, label: Ali }
+        items:
+          - { id: a, text: "The leader before him named him in writing.", category: umar, feedback: "Abu Bakr named Umar in a written document, after consulting." }
+          - { id: b, text: "One member of a group left the running, consulted and pledged to him.", category: uthman, feedback: "Abd al-Rahman ibn Awf consulted and then pledged to Uthman." }
+          - { id: c, text: "Companions asked him, and at first he declined.", category: ali, feedback: "This is how the account of Ali's pledge begins." }
+          - { id: d, text: "A council of six had a part in his choice.", category: uthman, feedback: "Umar had named the group that chose Uthman." }
+        hint: "For each clue, ask who did the choosing."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A garden club has a leader who is stepping down. She asks several members what they think. Then she writes down the name of the next leader. The members hear it and agree.
+      - type: choice
+        id: club
+        evidence: independent
+        prompt: Whose way of coming to lead is this most like?
+        options:
+          - { id: umar, text: "Umar's: the leader before consulted and named him.", correct: true, feedback: "Yes. There was consulting, a written name, and then acceptance." }
+          - { id: uthman, text: "Uthman's: a named group asked one member to decide.", feedback: "Here the leader herself chose the name. No group was given the decision." }
+          - { id: ali, text: "Ali's: people asked him after the leader had died.", feedback: "Here the leader is still there and names the next one herself." }
+        unsure: "Ask who wrote the name, and when."
+        hint: "Find who made the decision in the story."
+        retry:
+          prompt: "Another one. A leader asks a small group to settle who comes next. The group asks one of its members to decide. He asks around for some days, then chooses. Whose path is this most like?"
+          options:
+            - { id: uthman, text: "Uthman's: a named group, with one member consulting.", correct: true, feedback: "Yes. This matches the report about Abd al-Rahman ibn Awf." }
+            - { id: umar, text: "Umar's: the leader before him named the person.", feedback: "In this story the leader names a group, not the next leader." }
+            - { id: ali, text: "Ali's: people came to ask him to lead them.", feedback: "Nobody comes to ask one person here. A group is given the task." }
+
+recall:
+  - { id: ih-g06.u7.l27.r1, q: "How did Umar come to lead?", a: "Abu Bakr consulted Companions and named him in a written document, which was read to the people, who accepted." }
+  - { id: ih-g06.u7.l27.r2, q: "What did Abd al-Rahman ibn Awf do before pledging to Uthman?", a: "He took himself out of the running, and consulted people for several nights." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns headed Umar, Uthman and Ali. In each, write one sentence on how he came to lead. Then circle every word that shows people were asked or accepted. Check your sentences on the answer page for this lesson.

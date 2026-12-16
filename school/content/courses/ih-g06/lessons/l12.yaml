@@ -1,0 +1,131 @@
+id: ih-g06.u3.l12
+unit: ih-g06.u3
+number: 12
+slug: fairs-and-sacred-months
+title: Fairs and sacred months
+question: Where did people meet to trade and talk?
+outcome:
+  id: ih-g06.u3.o12
+  can: describe the fairs near Makkah and what the sacred months were for
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: fair, term: fair, plain: "a large market held at a known time, where many people gather" }
+  - { id: sacred-months, term: sacred months, plain: "four months of the year in which, by custom, fighting was held back" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Meeting safely
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A trader wants to sell cloth at a big market far from home. She can only go if the road and the market are safe.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help most with holding a large market where many tribes come?
+        options:
+          - { id: peace, text: "A shared custom of not fighting at certain times.", correct: true, feedback: "A good idea. Safety lets people travel and meet. Read on to see what the records say." }
+          - { id: secret, text: "One strong tribe guarding every road for all the others.", feedback: "No one tribe watched all the roads. Think of something many tribes could share." }
+          - { id: alone, text: "Moving the market to a new, surprise date each year.", feedback: "People far away need to know when to come. Think of a known, shared time." }
+        unsure: "Think about what the trader in the story is worried about."
+        hint: "Start from what the trader needs before she can set out."
+
+  - id: read
+    title: Fairs and months
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: sacred-months
+      - type: text
+        text: |
+          Before Islam, the Arabs held back from fighting in four months of the lunar year: Dhu al-Qa'dah, Dhu al-Hijjah, Muharram and Rajab.
+      - type: gloss
+        term: fair
+      - type: text
+        text: |
+          Holding back from fighting could make travel, pilgrimage and trade safer. It was a custom, and it was not always kept. Still, a trader who travelled in these months could hope for a safer road and a calmer market. The Sealed Nectar, a modern book, says the well-known fairs were held in these months, among them Ukaz, Majanna and Dhu al-Majaz.
+      - type: text
+        text: |
+          Accounts do not all agree. One account puts Ukaz in Dhu al-Qa'dah, a sacred month. Another puts it in Shawwal, which is not a sacred month.
+
+          Ukaz was near Ta'if. People traded there, and poets came to recite the poems they had made. Dhu al-Majaz was near Makkah, and people gathered there in the season of the pilgrimage.
+
+          So a fair was more than a shop. It was a place where tribes who lived far apart could meet, trade and hear one another's words. The Oxford Dictionary of Islam says that at Ukaz even tribes who were at war met safely, for worship and trade. Yaqut's old dictionary of places says that tribes gathered there and boasted, and their poets took part.
+      - type: figure
+        asset: ih-u3-makkah-places
+        caption: "A sketch from the museum's place records. Not to scale. It shows no borders. Majanna is not marked, as the records give no sound point for it."
+      - type: more
+        title: Sources do not all agree
+        source: "w:museum-records"
+        text: |
+          For Ukaz, the Encyclopaedia of Islamic Content says it was usually held in the first twenty days of Dhu al-Qa'dah. Yaqut's book passes on a different account: people stayed at Ukaz in Shawwal, then moved to Majanna, then to Dhu al-Majaz for the days of the pilgrimage. Shawwal is not one of the four sacred months. So a careful writer says "one account places it here".
+      - type: example
+        title: A worked example
+        setup: "How do you describe Ukaz in two careful sentences?"
+        moves:
+          - { label: Place, text: "Ukaz was a fair near Ta'if." }
+          - { label: Use, text: "People came to trade and to hear poetry." }
+          - { label: Limit, text: "Accounts differ on the exact weeks it was held." }
+
+  - id: try
+    title: Match the facts
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which is each sentence about?
+        categories:
+          - { id: ukaz, label: "Ukaz" }
+          - { id: majaz, label: "Dhu al-Majaz" }
+          - { id: months, label: "The sacred months" }
+        items:
+          - { id: poets, text: "A fair near Ta'if, known for trade and poetry.", category: ukaz, feedback: "The text places Ukaz near Ta'if and mentions poets." }
+          - { id: near, text: "A fair near Makkah, visited in the pilgrimage season.", category: majaz, feedback: "This is how the text describes Dhu al-Majaz." }
+          - { id: hold, text: "A time when the Arabs held back from fighting.", category: months, feedback: "This is what made those months special." }
+          - { id: four, text: "Rajab is one of these.", category: months, feedback: "Rajab is one of the four sacred months." }
+        hint: "Ask first: is the sentence about a place or about a time?"
+        after: "Places and times worked together: safe months made it easier to meet."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up valley, villages often quarrel on the roads. They want to hold a yearly market that everyone can reach safely.
+      - type: choice
+        id: valley
+        evidence: independent
+        prompt: Which plan works most like the sacred months did?
+        options:
+          - { id: time, text: "All agree on set weeks when nobody fights, and hold the market then.", correct: true, feedback: "Yes. A known, shared time of safety lets people travel and trade." }
+          - { id: place, text: "All agree on a bigger field for the market, and leave the roads as they are.", feedback: "More room does not make the journey safer." }
+          - { id: one, text: "One village decides alone when it will not fight, and opens the market.", feedback: "Travellers also need the others to hold back. A custom helps when it is shared." }
+        reason:
+          prompt: Why does your plan help traders?
+          options:
+            - { id: travel, text: "They can travel and meet with less fear.", correct: true, feedback: "Right. Safety was what trade needed." }
+            - { id: price, text: "Their goods will always sell for a high price.", feedback: "Nothing in the lesson promises a price." }
+            - { id: talk, text: "The villages will stop quarrelling for good.", feedback: "A set time of peace does not end a quarrel. It only holds back fighting for that time." }
+        unsure: "What could the sacred months make safer for traders?"
+        hint: "Which plan changes what happens on the way there?"
+        retry:
+          prompt: "Another one. A pupil writes: \"Every account agrees that Ukaz was held only in sacred months.\" What is the careful version?"
+          options:
+            - { id: some, text: "\"The Sealed Nectar places the fairs in the sacred months, but accounts disagree about the month of Ukaz, one of them outside the sacred months.\"", correct: true, feedback: "Yes. It says who says what and shows the difference." }
+            - { id: never, text: "\"No account places Ukaz in any sacred month at all.\"", feedback: "Some accounts do, such as the one naming Dhu al-Qa'dah." }
+            - { id: always, text: "\"All accounts give the very same days for Ukaz.\"", feedback: "They do not. One account speaks of Shawwal and another of Dhu al-Qa'dah." }
+
+recall:
+  - { id: ih-g06.u3.l12.r1, q: "Name three fairs.", a: "Ukaz, Majanna and Dhu al-Majaz." }
+  - { id: ih-g06.u3.l12.r2, q: "What were the sacred months, and why did they matter for trade?", a: "Four months (Dhu al-Qa'dah, Dhu al-Hijjah, Muharram, Rajab) when, by custom, the Arabs held back from fighting. That could make travel and trade safer." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the four sacred months on four slips and the names Ukaz and Dhu al-Majaz on two cards. On each card write where the fair was and what happened there. On the back of one slip, write why safety mattered to traders.

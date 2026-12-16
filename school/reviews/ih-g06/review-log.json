@@ -1,0 +1,1062 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g06",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar, historian or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). ChatGPT's eight doubts (C-D01 to C-D08) are logged as medium findings. ChatGPT then checked two revised copies (C2 and C3 findings) and said none of the last five was still a problem of medium severity or worse; Gemini was sent the changed teaching as text and said it saw none.",
+ "how_it_was_settled": "The signing AI read both reviews, decided each finding, read for itself the further sources a fix rests on (al-Bukhari 3932, 4180 and 4240, al-Tirmidhi 3713, Qur'an 33:40 and 60:10, compared with the 1930 printing), and had AI workers of the same model apply the decided fixes; the checker and the tests were then run.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 339,
+  "committed": false
+ },
+ "request": "Course ih-g06 review. You are reviewing a draft school course before it is published. Please be strict. Background: Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic History for Grade 6 (ages 11 to 12), \"How do we know?\": 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition (a dated, sourced map), a podcast script and a guide for adults. It covers evidence, late antique Arabia, Makkah, the Hijrah and the calendar, Madinah, treaties and the early succession. It is free, self-paced, needs no account, and is in English. It teaches from within mainstream Sunni Islam and says so; on the succession it gives the Sunni account first and then states how Shi'i Muslims understand it, with no verdict. The lessons were drafted by an AI model from the sources each lesson cites, largely the museum's own records. No teacher, scholar or historian has reviewed them. The attached PDF is the whole course as a learner can read it (339 pages); hints, model answers and feedback are shown open, and the right option is marked [Correct answer]. The grey line above each page gives its address, record id and file. Read every page in full and list every issue: (1) History: wrong or doubtful dates, Hijri and CE conversions, order of events, places, names, numbers; tradition or belief presented as established fact; what a piece of evidence can and cannot show; anachronism; map and diagram errors. (2) Qur'an and hadith: wrong references, or retellings that add to, narrow or soften a verse or report. (3) The handling of the succession: fairness to Sunni and Shi'i understandings in terms their own followers would accept; anything sectarian or a verdict. (4) Suitability for ages 11 to 12: reading level, tone, stereotypes of any group (including Jews, Christians, Makkans), violence, safeguarding; no task may ask a child for private details. (5) Teaching and assessment: wrong or unsettled answer keys, two defensible answers or none, wrong feedback, hints or silly options that give the answer away, gaps, repetition. (6) Internal consistency. For each finding give an ID (C-H01, C-M01, C-L01), a severity (critical = serious harm to a child or a fundamental misrepresentation of Islam; high = a substantial error of fact, doctrine or safeguarding, or a wrong answer key; medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy; low = a local improvement), the location (page and record id), the words at fault, your evidence (say when unsure) and a proposed fix. Separate confirmed problems from doubts. Do not approve the course or certify its accuracy. Start with a table of counts by severity and state plainly \"N of 339 pages read in full\"; if you could not read all of it, say which pages remain.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g06/chatgpt-review-2026-12-16.md",
+   "passes": "One pass over the first copy (339 of 339 pages), then checks of two revised copies in the same chat (343 and 344 pages, compared with the earlier copy) and of the last five changes sent as text.",
+   "said_it_did_not": "visually inspect every page, reverify every source, test the live site, approve the course or certify its accuracy",
+   "verdict_on_the_draft_it_read": "\"REVISIONS REQUIRED\" (before the changes recorded here)",
+   "findings": {
+    "critical": 0,
+    "high": 10,
+    "medium": 64,
+    "low": 8
+   },
+   "decisions": {
+    "fixed": 73,
+    "rejected": 1,
+    "deferred-low": 8
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g06/gemini-review-2026-12-16.md",
+   "passes": "The PDF in three parts in one chat (pages 1 to 113, 114 to 226, 227 to 339); it said it had read all 339. The changed teaching was then sent as text in the same chat.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 1,
+    "medium": 18,
+    "low": 12
+   },
+   "decisions": {
+    "fixed": 16,
+    "rejected": 3,
+    "deferred-low": 12
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "C-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Pages 22–28, 46, 103–106, 118–119, 125–126 and 322; ih-g06.u1.l3, ih-g06.u1.l4, ih-g06.u3.l11 and related assessments, summaries and refreshers.",
+   "summary": "The Year of the Elephant is incorrectly equated with an inscription-documented expedition",
+   "decision": "fixed",
+   "change": "Removed every equation of the c.552 inscription with the Elephant march: l03 (text, example, recall, paper), l04 (story, options, sort, more, paper), l11 (text, sequence, example, timeline options, retry, recall, paper), unit 3 repair, summary and check A item 4, and the 'differ' bridge card. Wording: tradition about 570; an inscription records an Abraha expedition about 552 and does not show it was the same march."
+  },
+  {
+   "id": "C-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Pages 89–90; ih-g06.u3.l9.",
+   "summary": "Two correct answers where only one is supported by the story",
+   "decision": "fixed",
+   "change": "l09 opening question: only 'visiting the House' is now correct; multiple_ok removed; the roads option is a sensible guess that the story does not show."
+  },
+  {
+   "id": "C-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Page 188; ih-g06.u5.l20.",
+   "summary": "Assessment answer invents a financial obligation",
+   "decision": "fixed",
+   "change": "l20 independent item now says the farms were to repair their own gates, not pay for gates; the two distractors were also rewritten."
+  },
+  {
+   "id": "C-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Pages 206, 214–218, 231–232, 238–239 and 242–243; ih-g06.u6, ih-g06.u6.l22, Unit 6 investigation, check B and summary.",
+   "summary": "The Treaty of al-Hudaybiyyah's return condition is materially incomplete",
+   "decision": "fixed",
+   "change": "l22, u6 investigation and summary, ih-u6-two-columns svg and register: the return term covers men from Makkah; believing women were not handed back (h:bukhari-4180, Qur'an 60:10); not a rule for children today; guardian gloss removed."
+  },
+  {
+   "id": "C-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Pages 247, 252–255, 257, 266–269, 270–279 and 331; ih-g06.u7.l25, ih-g06.u7.l26, ih-g06.u7.l27, Unit 7 investigation, checks, summary and podcast.",
+   "summary": "Early succession presented as more consensual than the sources establish",
+   "decision": "fixed",
+   "change": "l26, u7 summary, investigation and check feedback, podcast, adults: discussion and disagreement, wider pledge, not everyone agreed at once, Ali's later pledge (h:bukhari-4240), Sunni recognition; reading-group analogy rewritten; 'Companions agreed' reworded as Ibn Qudama's reason."
+  },
+  {
+   "id": "C-H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Page 263; ih-g06.u7.l28. Related material on pages 262–264 and 276.",
+   "summary": "Wrong Sunni-versus-Shi'i sorting key",
+   "decision": "fixed",
+   "change": "l28 sort item now reads 'The words honoured Ali but did not appoint him as the next leader'; the same distinction applied in l28, u7 check and summary, podcast and ih-u7-two-readings svg and register."
+  },
+  {
+   "id": "C-H07",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Page 291; ih-g06.u8.l30.",
+   "summary": "Assessment confuses a claim with an attributed belief or source statement",
+   "decision": "fixed",
+   "change": "l30 and u8 investigation sort items now state the claim itself (position, event) instead of who says it; marks are said to describe the claim; podcast and exhibition follow."
+  },
+  {
+   "id": "C-H08",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Page 313; ih-g06.u8 check A.",
+   "summary": "Unit 8 assessment accepts a label that fails its compulsory requirements",
+   "decision": "fixed",
+   "change": "u8 check A oak tree label now gives name, date, source, how sure and a limit; other 'ready' or correct labels in l32 state source, how sure and what is not checked."
+  },
+  {
+   "id": "C-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 289–294, 308, 315–320 and 325–327; ih-g06.u8.l30, Unit 8 investigation, checks, summary and exhibition. This also affects the evidence teaching introduced in Unit 1.",
+   "summary": "Certainty, precision, tradition and faith are mixed into one classification",
+   "decision": "fixed",
+   "change": "l30, u8 investigation, exhibition step and podcast say once each that a claim can be both believed and approximate, and then both marks are written."
+  },
+  {
+   "id": "C-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 10; ih-g06.u1.l1.",
+   "summary": "Hadith transmission reduced to passed-on memory",
+   "decision": "fixed",
+   "change": "l01: reports are passed on by mouth and in writing, by named people, and scholars check them. podcast chapter 1: reports are passed on by mouth and in writing, with named people, and scholars check them."
+  },
+  {
+   "id": "C-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 35–36; ih-g06.u1 investigation.",
+   "summary": "Objects credited with establishing their own archaeological context",
+   "decision": "fixed",
+   "change": "Unit 1 investigation: the record of the find, not the coins, says they were found together; the changed name in the Dome writing is what historians who study it say."
+  },
+  {
+   "id": "C-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 24 and related material on pages 136–138; ih-g06.u1.l3, ih-g06.u4.l14.",
+   "summary": "Quba duration report insufficiently identified",
+   "decision": "fixed",
+   "change": "l03 and l14 name Sahih al-Bukhari 3932 (Anas ibn Malik) for the fourteen nights, show it in a Read more box, list it in sources, and keep days and nights apart."
+  },
+  {
+   "id": "C-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 21–25, 220–224, 322 and 328; ih-g06.u1.l3, ih-g06.u6.l23, refreshers and podcast.",
+   "summary": "Reports are compared without sufficiently teaching their evidential weight",
+   "decision": "fixed",
+   "change": "l03 adds once: ask which source is closer to the event and why trust it (also added to the 'differ' bridge card). l23 reading step now asks once which source is closer to the event and why we might trust it, alongside keeping both numbers."
+  },
+  {
+   "id": "C-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 56–59 and 78–79; ih-g06.u2.l6, ih-g06.u2 check A.",
+   "summary": "Qur'an 30:4 explained without its Arabic numerical range",
+   "decision": "fixed",
+   "change": "l06 verse explanation, its retry feedback and unit 2 check A item 3 feedback: the Arabic phrase means a few years, understood as three to nine."
+  },
+  {
+   "id": "C-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 62–66, 80, 83 and 85–86; ih-g06.u2.l7, checks and summary.",
+   "summary": "The emergence of Himyar is conflated with its conquest of Saba",
+   "decision": "fixed",
+   "change": "l07: Himyar arose about the end of the 2nd century BCE, grew strong over later centuries, then took Saba; card and feedback wording matched in l07 and unit 2 checks."
+  },
+  {
+   "id": "C-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 68–72 and 86; ih-g06.u2.l8, Unit 2 summary.",
+   "summary": "The termination of Lakhmid rule is described as an ordinary replacement of rulers",
+   "decision": "fixed",
+   "change": "l08 text and recall: about 602 CE a Persian king ended the rule of the Lakhmid kings; Read more notes The Sealed Nectar's brief return in 632; the made-up transfer story now matches."
+  },
+  {
+   "id": "C-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 50, 53 and 85–86; ih-g06.u2.l5, Unit 2 summary.",
+   "summary": "Historical al-Sham equated with modern Syria",
+   "decision": "fixed",
+   "change": "al-Sham is a wider region than today's Syria in l05, l06, l08, l10, unit 2 summary and investigation, the allies diagram and register, and the two-journeys diagram. podcast chapter 2 now calls al-Sham a wider region than today's Syria."
+  },
+  {
+   "id": "C-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 56–57 and 73–76; ih-g06.u2.l6, Unit 2 investigation.",
+   "summary": "Imperial control presented too statically",
+   "decision": "fixed",
+   "change": "l06 and unit 2 investigation: Byzantine rule of Egypt and al-Sham is 'for much of the time before the wars of the early 600s'. podcast chapter 2: the two great powers are dated 'for much of the time before the wars of the early 600s'."
+  },
+  {
+   "id": "C-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 68–69 and 82; ih-g06.u2.l8, Unit 2 check B.",
+   "summary": "Unnecessary negative generalisation about desert Arabs",
+   "decision": "fixed",
+   "change": "l08 and unit 2 check B: the kingdoms guarded frontiers, handled relations with tribes and answered raids; 'keep the desert Arabs in check' and 'trouble' removed; buffer redefined."
+  },
+  {
+   "id": "C-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 97–100, 113 and 126; ih-g06.u3.l10, Unit 3 investigation and summary.",
+   "summary": "Summer trade geography is insufficiently explained",
+   "decision": "fixed",
+   "change": "l10 text, retry, recall and the two-journeys diagram (new note): Abyssinia is a separate route across the sea, not a continuation of the al-Sham journey."
+  },
+  {
+   "id": "C-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 98; ih-g06.u3.l10.",
+   "summary": "Feedback reverses the direction of the frankincense trade",
+   "decision": "fixed",
+   "change": "l10 transfer: the option and feedback now say frankincense was brought from Yemen."
+  },
+  {
+   "id": "C-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 91; ih-g06.u3.l9.",
+   "summary": "Overgeneralisation about Western historians",
+   "decision": "fixed",
+   "change": "l09: 'Western scholars' replaced by historians who look for evidence outside the tradition not having found any that confirms it (Encyclopaedia of Islam named)."
+  },
+  {
+   "id": "C-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 90–92; ih-g06.u3.l9.",
+   "summary": "Qur'an 2:125–127 summary needs more precise limits",
+   "decision": "fixed",
+   "change": "l09 says the summary gives some points from 2:125-127, not all of them."
+  },
+  {
+   "id": "C-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 108–111; ih-g06.u3.l12.",
+   "summary": "Sacred months described as virtually the only opportunity for peaceful trade",
+   "decision": "fixed",
+   "change": "l12: sacred months could make travel, pilgrimage and trade safer; a custom, not always kept (also unit 3 summary, investigation and term definition)."
+  },
+  {
+   "id": "C-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 130–133; ih-g06.u4.l13.",
+   "summary": "Differences between the pledge traditions are not consistently carried into the exercises",
+   "decision": "fixed",
+   "change": "l13 ordering exercise, recall and unit 4 check A/investigation now say 'according to the traditional account'. exhibition Mina card now says 'According to the traditional account' for the pledge at al-Aqaba (lesson 13 itself is not in this share)."
+  },
+  {
+   "id": "C-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 135–138, 284, 288 and 330; ih-g06.u4.l14, ih-g06.u8.l29, podcast.",
+   "summary": "Important details in Bukhari 3905 attributed too vaguely to other historical books",
+   "decision": "fixed",
+   "change": "l14 names al-Bukhari 3905 for the cave's name, three nights and hired guide, and keeps the verse, the report and history books apart. l29 and podcast attribute the cave's name, three nights and guide to h:bukhari-3905; l29 lists and shows that source."
+  },
+  {
+   "id": "C-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 141, 152–153; ih-g06.u4.l15, Unit 4 investigation.",
+   "summary": "Calendar epoch given without identifying the Julian calendar",
+   "decision": "fixed",
+   "change": "l15 and unit 4 investigation: 16 July 622 in the Julian calendar."
+  },
+  {
+   "id": "C-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 146–150, 162 and 322–323; ih-g06.u4.l16, Unit 4 summary and refreshers.",
+   "summary": "Hijri and CE years and months treated as directly interchangeable",
+   "decision": "fixed",
+   "change": "l16, unit 4 summary and the AH/CE bridge card: a converted date fits one event; it does not make two whole years equal. l31 says that converting the date of one event does not make two whole years the same."
+  },
+  {
+   "id": "C-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 24, 136–138, 162, 283, 298 and 325–326; ih-g06.u1.l3, ih-g06.u4.l14, Unit 4 summary, Unit 8 lessons and exhibition.",
+   "summary": "Arrival at Quba and arrival in central Madinah not consistently distinguished",
+   "decision": "fixed",
+   "change": "'Reached Quba' kept apart from moving into Madinah in l14, l15, l16, unit 4 cards, repair and summary, and the journey and year-one diagrams with their register text. u8 investigation, l31, l32, exhibition and map say moved into Madinah, kept apart from reaching Quba."
+  },
+  {
+   "id": "C-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 165–172, 185–188 and 195–203; ih-g06.u5, ih-g06.u5.l17, ih-g06.u5.l20, Unit 5 assessments and summary.",
+   "summary": "The Constitution of Madinah's parties are presented too comprehensively",
+   "decision": "fixed",
+   "change": "l20, u5 summary, handout, investigation and checks, and podcast now say 'the Jewish groups named in the agreement'."
+  },
+  {
+   "id": "C-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 165, 173–178; ih-g06.u5, ih-g06.u5.l18.",
+   "summary": "Misleading title concerning the first mosque",
+   "decision": "fixed",
+   "change": "l18 question is now 'What was the mosque in Madinah for?'; docs/syllabus/ih-g06.md already carries this wording (not edited here)."
+  },
+  {
+   "id": "C-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 180–184; ih-g06.u5.l19.",
+   "summary": "Brotherhood arrangement universalised",
+   "decision": "fixed",
+   "change": "l19 and u5 summary: the brotherhood paired members of the two groups; one account gives ninety men; Abd al-Rahman blessed Sad's offer."
+  },
+  {
+   "id": "C-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 226–229 and 243; ih-g06.u6.l24, Unit 6 summary.",
+   "summary": "Jizyah definition softens its nature as a tax",
+   "decision": "fixed",
+   "change": "l24 jizyah is defined as a tax paid by certain non-Muslims under Muslim rule; agreements set out who paid and what was promised."
+  },
+  {
+   "id": "C-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 226–229; ih-g06.u6.l24.",
+   "summary": "Treaty promises confused with demonstrated outcomes",
+   "decision": "fixed",
+   "change": "l24, u6 summary and check feedback and podcast say Ayla and Najran were promised protection, as promises rather than outcomes."
+  },
+  {
+   "id": "C-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 206, 214–218, 231–232 and 242–243; ih-g06.u6, ih-g06.u6.l22, investigation and summary.",
+   "summary": "Treaty diagrams omit important asymmetry and subsequent chronology",
+   "decision": "fixed",
+   "change": "l22, u6 investigation, two-columns svg and register: columns show who gives each term, and the ten-year truce is said to have ended after about two years."
+  },
+  {
+   "id": "C-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 220–224; ih-g06.u6.l23.",
+   "summary": "Content of the pledge under the tree insufficiently specified",
+   "decision": "fixed",
+   "change": "l23 says they pledged loyalty, that reports word it differently and some say it was a promise not to flee."
+  },
+  {
+   "id": "C-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 22–23, 220–224, 239–243, 322 and 328; ih-g06.u1.l3, ih-g06.u6.l23, Unit 6 check B, summary, refreshers and podcast.",
+   "summary": "Different participant counts presented without adequate context",
+   "decision": "fixed",
+   "change": "l03 and the 'differ' bridge name al-Zuhri and Jabir and say other numbers are reported too. l23, u6 summary, podcast and exhibition case name Jabir and al-Zuhri and say other numbers are reported too."
+  },
+  {
+   "id": "C-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 215–216; ih-g06.u6.l22.",
+   "summary": "Model agreement answer overstates restrictions",
+   "decision": "fixed",
+   "change": "l22 correct answer now says neither club moves the other club's boxes, instead of 'both leave boxes alone'."
+  },
+  {
+   "id": "C-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 141, 247, 250 and 278; ih-g06.u4.l15, ih-g06.u7.l25, Unit 7 summary.",
+   "summary": "Technical definition of Companion inconsistent",
+   "decision": "fixed",
+   "change": "l15 Companion definition: met Prophet Muhammad, believed in him and died as a Muslim. l25 Companion definition is now: met Prophet Muhammad, believed in him and died a Muslim."
+  },
+  {
+   "id": "C-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 247–250 and 271–272; ih-g06.u7.l25, Unit 7 check A.",
+   "summary": "Abu Bakr's speech is presented as more completely summarised than it is",
+   "decision": "fixed",
+   "change": "l25 says two points of Abu Bakr's speech; u7 check A distractor feedback now cites Qur'an 33:40 (no prophet after him)."
+  },
+  {
+   "id": "C-M33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 262–265, 278–279 and 331; ih-g06.u7.l28, Unit 7 summary and podcast.",
+   "summary": "Twelver understanding is generalised to all Shi'i Muslims",
+   "decision": "fixed",
+   "change": "l26, l27, l28, u7, podcast, adults, both u7 register entries and the two-readings svg name the appointment reading as Twelver Shi'i; Shi'i Muslims generally hold Ali had a special claim."
+  },
+  {
+   "id": "C-M34",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 257–260; ih-g06.u7.l27.",
+   "summary": "Uthman's selection inaccurately simplifies Abd al-Rahman ibn Awf's role",
+   "decision": "fixed",
+   "change": "l27 text, sort item and recall, u7 summary and podcast: Abd al-Rahman took himself out of the running and then consulted."
+  },
+  {
+   "id": "C-M35",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 280, 285 and 298; ih-g06.u8, ih-g06.u8.l29, ih-g06.u8.l31.",
+   "summary": "Map heading miscounts the years and labels omit event descriptions",
+   "decision": "fixed",
+   "change": "ih-u8-map svg and register: heading 'Four events, three years', each label now says what happened; checked by rendering."
+  },
+  {
+   "id": "C-M36",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 292–294 and 302–305; ih-g06.u8.l30, ih-g06.u8.l32.",
+   "summary": "Unknown route misclassified as approximate route",
+   "decision": "fixed",
+   "change": "l30 removed the unknown-road item from 'approximate'; an unknown road is left out or drawn dashed and labelled order only (l30, u8 investigation, podcast)."
+  },
+  {
+   "id": "C-M37",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 325–327; ih-g06 exhibition.",
+   "summary": "Exhibition model answers fail their own rubric",
+   "decision": "fixed",
+   "change": "exhibition: both models rewritten with name, date, source per claim, marks that say what they are about, a limit each, sketch note and (strong) a before-and-after change."
+  },
+  {
+   "id": "C-M38",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Page 305; ih-g06.u8.l32.",
+   "summary": "Memory and documentary evidence said to disagree unnecessarily",
+   "decision": "fixed",
+   "change": "l32 transfer: label gives the planned time and the remembered time as not checked; feedback says the plan gives the schedule, memory what happened."
+  },
+  {
+   "id": "C-M39",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 313 and 317; ih-g06.u8 check A, ih-g06.u8 check B.",
+   "summary": "Absence of a source in the question treated as proof of absence of verification",
+   "decision": "fixed",
+   "change": "u8 check A path item now says there is no survey, map or visit; check B market hall prompt says nobody has checked the year."
+  },
+  {
+   "id": "C-M40",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Throughout the course; particularly pages 29, 107, 251, 313 and 317, and both forms of the unit checks.",
+   "summary": "Too many implausible distractors",
+   "decision": "fixed",
+   "change": "Silly distractors replaced with believable misunderstandings in units 1-4 (l01, l02, l03, l04, l09, l10, l12, l13, l14, l16, unit checks and investigations, bridges). Replaced silly wrong options with believable misunderstandings in l18, l20, l22, l24, l26, l27, l29, l32, u5-u8 checks."
+  },
+  {
+   "id": "C-M41",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 6–7, 15–20, 24, 253, 279, 325–326 and 333–339; adults' guide, relevant lessons, exhibition and source registers.",
+   "summary": "Insufficient independent source trail",
+   "decision": "fixed",
+   "change": "Sources named inline or in Read more boxes in units 2-4: The Sealed Nectar (a modern book), Ibn Hisham, Encyclopaedia of Islam, al-Razi, al-Tabari, Ibn al-Athir, al-Sallabi, Yaqut, Oxford Dictionary of Islam, Encyclopaedia of Islamic Content. l17-l22, l24-l29, l31, l32, u8 investigation and adults name the works the records cite (The Sealed Nectar, Ibn Hisham, al-Baladhuri, Encyclopaedia of Islam, Ibn al-Athir, al-Tabari and others)."
+  },
+  {
+   "id": "C-M42",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 3, 9–14, 55–60, 90–93 and other lessons containing the Pickthall translation; course overview and relevant lesson records.",
+   "summary": "Age-fit of vocabulary and reading workload needs improvement",
+   "decision": "fixed",
+   "change": "One short line explaining old English words for the verses shown in l04, l06, l09, l10, l11 and l14. Added one short line explaining old English words where l19, l23, l26, l29 and l30 show a verse."
+  },
+  {
+   "id": "C-M43",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 1, 6–7 and throughout the draft notices; ih-g06 adults' guide and course overview.",
+   "summary": "Human editorial review is not established as a publication gate",
+   "decision": "rejected",
+   "reason": "The founder decided on 16 December 2026 (decision D20) that a course is released on its AI review with no human approver. Every page says that no teacher or scholar has reviewed the lessons. A reviewer cannot change that decision; the finding is reported to the founder."
+  },
+  {
+   "id": "C-D01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 62–66 and 83; ih-g06.u2.l7, ih-g06.u2 check B.",
+   "summary": "Dates of the first Aksumite occupation of Yemen",
+   "decision": "fixed",
+   "change": "No assessment, recall or activity answer now depends on 340-378 (unit 2 check B ordering, l07 example, recall, explore and paper changed); l07 text calls those dates less sure."
+  },
+  {
+   "id": "C-D02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 89–90; ih-g06.u3.l9.",
+   "summary": "Historical geography of Makkah and Jeddah",
+   "decision": "fixed",
+   "change": "'No farming in its valley' and 'the museum's record gives about 72 km' in l05, l09 and unit 3 intro, investigation and feedback."
+  },
+  {
+   "id": "C-D03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 22–23 and 220–224; ih-g06.u1.l3, ih-g06.u6.l23.",
+   "summary": "Context of al-Zuhri's figure of 700",
+   "decision": "fixed",
+   "change": "l03 and the 'differ' bridge say the 700 comes through Ibn Hisham's book (al-Zuhri), as the museum's record reports. l23 says the figure of 700 reaches us through Ibn Hisham, as the museum's record reports it, from al-Zuhri."
+  },
+  {
+   "id": "C-D04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 225–230, 243 and 325–326; ih-g06.u6.l24, Unit 6 summary and exhibition.",
+   "summary": "Najran chronology and Ayla payment details",
+   "decision": "fixed",
+   "change": "Checked the record's Arabic for Ayla: a dinar on each person who had reached adulthood, 300 in all; l24 now says that."
+  },
+  {
+   "id": "C-D05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 174–176; ih-g06.u5.l18.",
+   "summary": "Acquisition of land for the Prophet's Mosque",
+   "decision": "fixed",
+   "change": "l18 attributes the mosque land to h:bukhari-3932 (owners offered it) and the orphans and purchase to the museum's records."
+  },
+  {
+   "id": "C-D06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 129–133, 162 and 325; ih-g06.u4.l13, Unit 4 summary and exhibition.",
+   "summary": "Exact chronology and details of the pledges at al-Aqaba",
+   "decision": "fixed",
+   "change": "l13 pledge details (terms, Mus'ab, second pledge) are attributed to the accounts and The Sealed Nectar."
+  },
+  {
+   "id": "C-D07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 252–255 and 274–279; ih-g06.u7.l26, Unit 7 check B and summary.",
+   "summary": "Abu Bakr's inaugural speech",
+   "decision": "fixed",
+   "change": "l26 and u7 check B attribute Abu Bakr's 'help me, correct me' words to Ibn Hisham, not to al-Bukhari."
+  },
+  {
+   "id": "C-D08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Pages 262–265; ih-g06.u7.l28.",
+   "summary": "Primary-source attribution of the words at Ghadir Khumm",
+   "decision": "fixed",
+   "change": "l28 cites and shows h:tirmidhi-3713 (graded sahih) for the mawla words; podcast lists it."
+  },
+  {
+   "id": "C-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Low finding, as listed in the review file",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-H01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 89–90, record ih-g06.u3.l9 (Unit 3, Lesson 9, Step 1: \"A puzzle about a place\").",
+   "summary": "Double [Correct answer] marker in a single-choice prompt",
+   "decision": "fixed",
+   "change": "l09 opening question: only 'visiting the House' is now correct; multiple_ok removed; the roads option is a sensible guess that the story does not show."
+  },
+  {
+   "id": "G-M01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 39, record ih-g06.u1 check A (Unit 1, Check A, Question 5 of 5).",
+   "summary": "Duplicated word typo and unflagged editorial issue in Check A",
+   "decision": "fixed",
+   "change": "Not changed: the unit 1 check A prompt in the YAML reads 'says,' once; no 'says says' was found in units 1-4, lessons 1-16 or bridges."
+  },
+  {
+   "id": "G-M02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 16–18, 20, 41, record ih-g06.u1.l2 and ih-g06.u1 check B.",
+   "summary": "Incomplete historical framing of the Dome of the Rock dedication change",
+   "decision": "fixed",
+   "change": "l02, unit 1 investigation and check B say al-Ma'mun ruled more than a century after 72 AH."
+  },
+  {
+   "id": "G-M03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 12 (ih-g06.u1.l1 Step 4), 29 (ih-g06.u1.l4 Step 4), 30 (ih-g06.u1.l4 Step 5), 40 (ih-g06.u1 check A Q5), and 99 (ih-g06.u3.l10 Step 4).",
+   "summary": "Give-away / trivially absurd distractors weaken diagnostic checks",
+   "decision": "fixed",
+   "change": "The listed give-away options (pages 12, 29, 30, 40, 99) were replaced with plausible misunderstandings. Distractors in this share that match the reviewers' complaint were replaced (see C-M40); unit 1 and 3 items are outside this share."
+  },
+  {
+   "id": "G-M04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 62–63 (ih-g06.u2.l7), 68–69 (ih-g06.u2.l8), 91 (ih-g06.u3.l9), 97 (ih-g06.u3.l10), 103 (ih-g06.u3.l11), 108 (ih-g06.u3.l12).",
+   "summary": "Unattributed \"modern history book\" and \"an encyclopaedia\" used repeatedly as sole sources",
+   "decision": "fixed",
+   "change": "l07 to l12 name the book or encyclopaedia instead of 'a history book'; The Sealed Nectar is described as a modern book."
+  },
+  {
+   "id": "G-M05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 91, record ih-g06.u3.l9 (Unit 3, Lesson 9, Step 2).",
+   "summary": "Slight distortion/omission in summarizing Pickthall's Qur'an 2:125–127",
+   "decision": "fixed",
+   "change": "l09: 'Western scholars' replaced by historians who look for evidence outside the tradition not having found any that confirms it (Encyclopaedia of Islam named)."
+  },
+  {
+   "id": "G-M06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 7, record ih-g06 adults' guide (\"Review status and corrections\").",
+   "summary": "Internal inconsistency in PDF review status note vs. adults' guide",
+   "decision": "rejected",
+   "reason": "The founder decided on 16 December 2026 (decision D20) that a course is released on its AI review with no human approver. Every page says that no teacher or scholar has reviewed the lessons. A reviewer cannot change that decision; the finding is reported to the founder."
+  },
+  {
+   "id": "G-M07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 97–98, record ih-g06.u3.l10 (Unit 3, Lesson 10, Step 2).",
+   "summary": "Unit 3, Lesson 10 diagram vs. text mismatch on Abyssinia",
+   "decision": "fixed",
+   "change": "Same as C-M12: l10 and the diagram now treat Abyssinia as a separate route that the diagram does not show."
+  },
+  {
+   "id": "G-M08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 45, record ih-g06.u1 summary (\"Words from this unit\").",
+   "summary": "Duplicate \"in\" / missing \"a\" and \"word\" glossary duplication in Unit 1 Summary",
+   "decision": "fixed",
+   "change": "The unit summary now lists a word once however many lessons introduce it (engine change with a test), and the repeated terms were removed from unit 1."
+  },
+  {
+   "id": "G-L01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 14, 20, 25, 32, 54, 60, 66, 72, 94, 100, 106, 111 (all lessons).",
+   "summary": "Awkward / doubled label \"Without a screen: Without a screen\"",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 1–2, Contents.",
+   "summary": "Typo in Table of Contents numbering (OCR/PDF artifact)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 4 (\"al-Aqaba\" in lesson 13 listing), versus \"al-Hudaybiyyah\" / \"Ka'bah\" / \"Majanna\" (inconsistent trailing -h transliteration).",
+   "summary": "Minor wording polish: \"al-Aqaba\" vs. \"al-Aqabah\" and \"Pickthall\" consistency",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 96 (ih-g06.u3.l10, Surah 106:1–2).",
+   "summary": "Pickthall's \"Qureysh\" vs. course's \"Quraysh\" not briefly noted",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 8, 17, 29 (\"Before you say you are sure\"), and pp. 47, 50, 62 (\"Places around Arabia before Islam\").",
+   "summary": "Repeated image duplication & caption phrasing",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-M09",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 126, record ih-g06.u3 summary (\"Questions to come back to\").",
+   "summary": "Duplicate/unfixed Unit 3 Summary error carrying over Abyssinia on the summer route",
+   "decision": "fixed",
+   "change": "Unit 3 summary and l10 recall no longer put Abyssinia 'on' from al-Sham."
+  },
+  {
+   "id": "G-M10",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 130–131 (u4.l13), 136 (u4.l14), 141 (u4.l15), 168 (u5.l17), 180 (u5.l19), 186 (u5.l20), 208–209 (u6.l21), 214–215 (u6.l22), 226 (u6.l24).",
+   "summary": "Unattributed \"history books\" / \"museum's records\" pattern continues across Units 4, 5, and 6",
+   "decision": "fixed",
+   "change": "Unit 4: l13 to l16 now name Ibn Hisham, The Sealed Nectar, al-Bukhari 3905 and 3932, Ibn al-Athir and al-Sallabi. Unnamed 'history books' and 'records' in units 4-6 lessons of this share now name the cited works (see C-M41)."
+  },
+  {
+   "id": "G-M11",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 220, record ih-g06.u6.l23 (Unit 6, Lesson 23, Step 2).",
+   "summary": "Garbled / corrupted Arabic script in PDF extraction of Qur'an 48:18",
+   "decision": "rejected",
+   "reason": "A fault of the PDF's hidden text layer, not of the page: the text on the page is the frozen snapshot's, which the build compares with the museum's records."
+  },
+  {
+   "id": "G-M12",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 134 (u4.l14 Step 1: \"A trip back to Makkah in the middle of the journey\"), 174 (u5.l18 Step 1: \"kept shut at all other times\"), 177 (u5.l18 Step 4: \"store old chairs until somebody thinks of a plan\" / \"painted and shown to visitors, and no one else goes in\"), 185 (u5.l20 Step 1: \"What each family should cook on each day of every week\"), 186 (u5.l20 Step 2: \"Every child is to go to a free school\"), and 216 (u6.l22 Step 4: \"I chose the club I like better and gave it the smaller s",
+   "summary": "Give-away / trivially absurd distractors continue in Units 4–6",
+   "decision": "fixed",
+   "change": "l14 opening 'trip back to Makkah' option replaced. l18, l20 and l22 listed silly options replaced with plausible misunderstandings."
+  },
+  {
+   "id": "G-M13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 114 (u3 investigation: \"Dhu al-Qi'dah\"), p. 126 (u3 summary: \"Dhu al-Qi'dah\"), p. 147 (u4.l16: \"Dhu al-Qa'da\"), p. 208 (u6.l21: \"Dhu al-Qa'dah\"), p. 215 (u6.l22: \"Dhu al-Qa'dah\").",
+   "summary": "Transliteration drift: Dhu al-Qa'da vs. Dhu al-Qa'dah and Dhu al-Qi'dah",
+   "decision": "fixed",
+   "change": "One spelling, Dhu al-Qa'dah, in l12, l16 and unit 3."
+  },
+  {
+   "id": "G-M14",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 226, record ih-g06.u6.l24 (\"Places of agreements\" map graphic).",
+   "summary": "Minor graphic text clipping on Unit 6 Lesson 24 map (yla instead of Ayla)",
+   "decision": "fixed",
+   "change": "Moved the 'Ayla' label in assets/art/ih-u6-places.svg slightly and rendered it: the whole word shows, with no overlap."
+  },
+  {
+   "id": "G-L06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 133, 139, 145, 150, 172, 177, 184, 189, 212, 218, 223.",
+   "summary": "Doubled label \"Without a screen: Without a screen\" persists on every lesson",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 129 (\"al-Aqaba\"), 141 (\"Sahl ibn Sad\"—missing 'ayn in Sa'd), 163 (\"Rabi' al-Awwal\").",
+   "summary": "Inconsistent Dhu al-Hijjah / al-Aqaba / Sahl ibn Sad transliteration & diacritics",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 146 (\"6 $AH/628$ CE\") and page 150 (\"Rabi' al-Awwal 1 $AH^{\\prime\\prime}$\").",
+   "summary": "Literal LaTeX math formatting artifact in plain prose",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 219 (ihg06/lessons/l23.yaml displays a replacement character `` between ih and g06).",
+   "summary": "Broken filename hyphen / invisible control character in source-path headers",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-M15",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 227 (u6.l24), 245 (u7 overview), 247 (u7.l25), 253 (u7.l26), 257 (u7.l27), 263 (u7.l28), 280 (u8 overview), 284 (u8.l29), 291 (u8.l30), 297 (u8.l31), 303 (u8.l32), 308 (u8 investigation), 325–326 (exhibition), 329–330 (podcast).",
+   "summary": "Unattributed \"museum's records\" / \"books of history\" pattern continues across Units 7 and 8, Exhibition, and Podcast",
+   "decision": "fixed",
+   "change": "Units 7 and 8 lessons now name the works behind 'the museum's records' and 'a Sunni book' (Lum'at al-I'tiqad by Ibn Qudama)."
+  },
+  {
+   "id": "G-M16",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 229 (u6.l24 Step 4: \"vegetables are nicer than a talk\"), 246 (u7.l25 Step 1: \"tell them to go home quietly and not to speak about it to anyone\"), 251 (u7.l26 Step 1: \"The oldest person in Madinah took charge, without any discussion\"), 254 (u7.l26 Step 4: \"Sara writes her own name on the door with the word leader under it\"), 256 (u7.l27 Step 1: \"Each one was the son of the leader before him\" / \"All three were chosen at one meeting\"), 274 (u7 Check B Q1: \"To move away from Madina",
+   "summary": "Give-away / trivially absurd distractors continue in Units 6–8",
+   "decision": "fixed",
+   "change": "l24, l25, l26, l27, l29 and u7 check B options listed by Gemini replaced with believable ones."
+  },
+  {
+   "id": "G-M17",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 323 (refreshers: \"Dhu al-Qa'dah\"), p. 283 (u8.l29: \"At-Tawba\"), p. 290 (u8.l30: \"Al-Baqara\"), p. 333 (sources: \"Al-Baqara\", \"At-Tawba\").",
+   "summary": "Transliteration drift: Dhu al-Qa'dah vs. Dhu al-Qa'da / Dhu al-Qi'dah and Al-Baqara vs. Al-Baqarah / At-Tawba vs. At-Tawbah",
+   "decision": "fixed",
+   "change": "Month spelling unified to Dhu al-Qa'dah. Surah names (At-Tawba, Al-Baqara) come from the Qur'an snapshot under sources/ and were not changed."
+  },
+  {
+   "id": "G-M18",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 335–337 (ih-g06 Sources page).",
+   "summary": "Cross-course artifact inside Sources used in the course page",
+   "decision": "rejected",
+   "reason": "The Sources page is one page for the whole school and lists every course's sources; entries that belong to one course name it."
+  },
+  {
+   "id": "G-L10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 229, 250, 255, 260, 265, 288, 294, 301, 306.",
+   "summary": "Doubled label \"Without a screen: Without a screen\" persists on every lesson",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 231, 238, 247, 251, 297, 301, 316, 320, 325, 326, 332, 334.",
+   "summary": "Missing 'ayn in Sahl ibn Sad and Banu Saidah / al-Aqaba / Suhayl ibn Amr",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 246 (125.yaml), 251 (126.yaml), 256 (127.yaml), 261 (128.yaml), 282 (129.yaml), 289 (130.yaml), 296 (131.yaml), 302 (132.yaml).",
+   "summary": "Typo in file-path header (l25–l32 rendered as 125–132 with numeral 1 instead of letter l)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C2-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g06.u3.l10",
+   "summary": "A caravan to Abyssinia and cargo lists attributed to a commentary that does not give them",
+   "decision": "fixed",
+   "change": "Removed the Abyssinia caravan and all cargo lists from l10, unit 3, the two-journeys diagram and its text equivalents; new questions rest on what Surah 106 can and cannot settle, and al-Razi is credited only with Yemen, al-Sham and safety."
+  },
+  {
+   "id": "C2-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "ih-g06.u2.l6",
+   "summary": "A sorting item that fitted both empires",
+   "decision": "fixed",
+   "change": "The l6 sorting item (and the matching paper clue) now says Egypt and al-Sham were ruled for much of the time before the wars of the early 600s."
+  },
+  {
+   "id": "C2-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u4.l16",
+   "summary": "Whole Hijri months given as one CE month",
+   "decision": "fixed",
+   "change": "Converted whole Hijri months now span two CE months (September to October 622, March to April 628) in l16, l21, l22, l23 and bridges; single months remain for dated events."
+  },
+  {
+   "id": "C2-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u8",
+   "summary": "Arrival in central Madinah dated too confidently",
+   "decision": "fixed",
+   "change": "The move into the middle of Madinah is now dated only 622 in unit 8, lessons 31 and 32 and the exhibition, with the stay at Quba given as the point where accounts differ."
+  },
+  {
+   "id": "C2-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u8.l30",
+   "summary": "The three marks did not allow for disputed or unknown claims",
+   "decision": "fixed",
+   "change": "Certain now means strong evidence that can be checked (l30, unit 8, exhibition, key diagram), and each of the three places says to write not known where people disagree or nobody knows."
+  },
+  {
+   "id": "C2-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u5.l19",
+   "summary": "A title and answer implied every newcomer was paired",
+   "decision": "fixed",
+   "change": "Lesson 19 is titled How newcomers were paired with hosts; its question is unchanged and the claim that each one was joined has been removed from the opening choice."
+  },
+  {
+   "id": "C2-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u6.l22",
+   "summary": "The original condition at al-Hudaybiyyah and its application",
+   "decision": "fixed",
+   "change": "The Hudaybiyyah term is now worded generally (whoever came from Makkah), applied to men, with believing women not handed back after verses were revealed, in l22 and unit 6."
+  },
+  {
+   "id": "C2-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u7.l28",
+   "summary": "al-Tirmidhi's own grading was not stated",
+   "decision": "fixed",
+   "change": "Lesson 28 now says al-Tirmidhi called report 3713 hasan gharib, good and reached by one route, and that later scholars graded it sahih."
+  },
+  {
+   "id": "C2-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u8",
+   "summary": "Labels said 'museum records' without naming one",
+   "decision": "fixed",
+   "change": "Unit 8 labels (including lessons 29 and 32) and the exhibition now name the museum record each relies on: the Hijra, the Treaty of al-Hudaybiyyah, the cave of Thawr and the delegation of Najran."
+  },
+  {
+   "id": "C2-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u3.l12",
+   "summary": "The disagreement about Ukaz's month was understated",
+   "decision": "fixed",
+   "change": "Lesson 12 core text and the unit 3 investigation say plainly that one account puts Ukaz in Dhu al-Qa'dah, a sacred month, and another in Shawwal, which is not sacred."
+  },
+  {
+   "id": "C3-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u4.l16",
+   "summary": "'A Hijri month spans two CE months' is not always true",
+   "decision": "fixed",
+   "change": "l16: often spans parts of two CE months."
+  },
+  {
+   "id": "C3-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u8.l30",
+   "summary": "Disagreement and not knowing were treated as one",
+   "decision": "fixed",
+   "change": "l30, unit 8 and the exhibition: disputed claims are written 'disputed' with the accounts; unknown ones 'not known'."
+  },
+  {
+   "id": "C3-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u7.l28",
+   "summary": "'Gharib' was glossed as a single route",
+   "decision": "fixed",
+   "change": "l28 and the source register: something uncommon about its chain."
+  },
+  {
+   "id": "C3-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06 exhibition",
+   "summary": "The strong model did not name the place record",
+   "decision": "fixed",
+   "change": "The model says the point rests on the museum's place record and is approximate."
+  },
+  {
+   "id": "C3-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "ih-g06.u3.l12",
+   "summary": "The marked answer still said accounts of the weeks differ",
+   "decision": "fixed",
+   "change": "l12: accounts disagree about the month of Ukaz, one of them outside the sacred months."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}
