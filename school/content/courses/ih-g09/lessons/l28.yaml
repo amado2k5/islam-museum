@@ -9,7 +9,7 @@ outcome:
   can: compare explanations for the spread of Islam by sea and say which the record supports
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: explanation, term: explanation, plain: "an account of how or why something happened" }
   - { id: supports, term: supports, plain: "gives a reason to think a claim is so, without always settling it" }
@@ -17,12 +17,12 @@ sources: ["w:museum-records", "q:49:13"]
 
 steps:
   - id: open
-    title: Four explanations
+    title: Three explanations
     minutes: 3
     blocks:
       - type: story
         text: |
-          An invented class hears four explanations: traders on sea routes; rulers who were Muslim; one great day of arrival; and no one can say anything at all.
+          An invented class hears three explanations: traders on sea routes; rulers who were Muslim; and one great day of arrival.
       - type: choice
         id: predict
         evidence: predict
@@ -40,7 +40,7 @@ steps:
     blocks:
       - type: text
         text: |
-          For the north coast of Aceh, the museum's record follows the Encyclopaedia of Islam. Islam followed the sea route from India to China and became firmly established there from India. This coast was the first place it reached in the East Indian islands.
+          For the north coast of Aceh, the museum's record follows the Encyclopaedia of Islam. Islam followed the sea route from India to China and became firmly established there from India. The article calls this coast the first point it reached in the islands of Southeast Asia. The record does not set out other routes or contacts. Some Muslims being present is not the same as most people becoming Muslim.
 
           Time shows in the dates. Muslim rulers were at Pase in the 13th century. A traveller visited the capital in the 14th. Malacca's sultanate, in the 15th, played a key role in Islam's expansion through the islands.
 
@@ -53,7 +53,7 @@ steps:
       - type: source
         ref: "q:49:13"
         teach_heading: A verse about peoples
-        teach: "This verse tells all people that Allah made them male and female, and made them nations and tribes so that they may know one another. It says the noblest in His sight is the best in conduct."
+        teach: "This verse tells all people that Allah made them male and female, and made them nations and tribes so that they may know one another. In Pickthall's English, the noblest in His sight is the best in conduct."
         applies: "We read it as a reminder to know other peoples with respect. It does not tell us how Islam reached any port."
       - type: example
         title: A worked example

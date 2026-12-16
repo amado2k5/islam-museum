@@ -9,7 +9,7 @@ outcome:
   can: report what a traveller is said to have seen and say what one witness cannot settle
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: witness, term: witness, plain: "someone who tells what they saw or heard" }
   - { id: rihla, term: Rihla, plain: "the name of Ibn Battuta's book about his travels" }
@@ -40,7 +40,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The museum's record says Ibn Battuta was born at Tangier in 703 AH (1304 CE). He set out for the pilgrimage in 725 AH (1325 CE) and travelled for many years, reaching India and China.
+          The museum's record says Ibn Battuta was born at Tangier in 703 AH (about 1304 CE). He set out for the pilgrimage in 1325 CE (725 AH, converted) and travelled for many years. His account takes him to India and China.
 
           Later the sultan Abu Inan ordered the journeys written down. Ibn Battuta dictated them, and Ibn Juzayy edited the book, called the *Rihla*. The writing was finished in 756 AH.
 
@@ -49,7 +49,7 @@ steps:
         term: rihla
       - type: text
         text: |
-          On Sumatra, according to the museum's record, he found Pase a flourishing coastal country. Its ruler, called the king of the port, sent out his own trading ships. Ibn Battuta saw one of those ships in the harbour of Quanzhou, in South China.
+          His account, as the museum's record reports it, calls Pase a flourishing coastal country. Its ruler, called the king of the port, sent out his own trading ships. The account says he saw one of them in the harbour of Quanzhou, in Fujian, China. That is his report; we have no second witness for it here.
 
           The record's source also says the court was modelled on the Muslim courts of India, and that the ruler took a great interest in learning.
       - type: gloss
@@ -64,7 +64,7 @@ steps:
         setup: "Report: a ship of the ruler of Pase was in the harbour of Quanzhou."
         moves:
           - { label: Who, text: "Ibn Battuta, one witness." }
-          - { label: What it supports, text: "At least one of the ruler's ships reached China." }
+          - { label: What it supports, text: "If his report is right, one of the ruler's ships reached China." }
           - { label: What it does not give, text: "How many ships there were, or how often they sailed." }
 
   - id: try
@@ -98,7 +98,7 @@ steps:
         prompt: A friend says, "Some called him a liar, so nothing in the book counts." What is the best reply?
         options:
           - { id: check, text: "Keep each report, name him and look for other evidence.", correct: true, feedback: "Yes. You weigh it instead of accepting or dropping it all." }
-          - { id: trust, text: "Accept it all, because someone defended him.", feedback: "A defence matters, but it does not check every detail." }
+          - { id: trust, text: "Accept it all, because a scholar of the time defended him.", feedback: "A defence matters, but it does not check every detail." }
           - { id: drop, text: "Agree, since one complaint spoils a whole book.", feedback: "A complaint is a reason to check, and the record also reports a defence." }
         unsure: "What did the record say besides the accusation?"
         hint: "Think of a way between believing all and believing none."
@@ -134,7 +134,7 @@ steps:
             - { id: false, text: "A guest who was fed cannot be telling the truth.", feedback: "Kind treatment may shape a view, but it does not make it false." }
 
 recall:
-  - { id: ih-g09.u7.l26.r1, q: "Name two things the record says Ibn Battuta found or saw.", a: "Any two: Pase flourishing; its ruler sending trading ships; one of those ships at Quanzhou." }
+  - { id: ih-g09.u7.l26.r1, q: "Name two things Ibn Battuta's account reports about Pase or its ruler.", a: "Any two: Pase flourishing; its ruler sending trading ships; one of those ships at Quanzhou." }
   - { id: ih-g09.u7.l26.r2, q: "Why is one witness not enough to settle everything?", a: "A witness saw only some places and days, the book was written down later, and details need other evidence beside them." }
 
 paper:

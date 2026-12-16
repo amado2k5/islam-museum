@@ -10,7 +10,7 @@ likely_error: "Reading two events that stand close on a timeline as cause and ef
 repair: "Say that they happened close in time. Claim a link only when a source states it, and say whose it is."
 summary_points:
   - "Choose events for a question, and give each a source and a region."
-  - "Show doubt by its kind: approximate, converted, or more than one point given."
+  - "Show the kind: approximate, converted, accounts that differ, different ways of counting a start, or not yet checked."
   - "Rows with shared years show what was close in time, not what caused what."
   - "Revise by checking the source, qualifying where needed and noting the change."
 key_visual: ih-g09-u8-layers
@@ -51,7 +51,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Draw three rows with the same years. Put 1258 (656 AH) on West Asia, 1206 and 1211 with a bracket on South Asia, and 1297 on Southeast Asia, labelled as the death of Malik al-Salih. Beside each entry write the museum record it comes from: the sack of Baghdad, the Delhi Sultanate, Samudra Pasai. Draw no arrows between rows.
+            Draw three rows with the same years. Put about 1258 (656 AH) on West Asia, 1206 or 1211 as two separate points on South Asia, and 1297 on Southeast Asia, labelled as the death of Malik al-Salih. Beside each entry write the museum record it comes from: the sack of Baghdad, the Delhi Sultanate, Samudra Pasai. Draw no arrows between rows.
     - id: add
       title: Add and choose
       minutes: 7
@@ -66,7 +66,7 @@ investigation:
         - type: teachback
           id: inv-teach
           prompt: Write two or three sentences saying what your chart shows and what it does not. Then compare with the model.
-          model: "My chart shows events in three regions between 1200 and 1300. The start of the Delhi Sultanate has a bracket because writers can count it from 1206 or from Iltutmish in 1211. The rows show what was close in time. They do not show that one event caused another. I named a museum record beside each entry."
+          model: "My chart shows events in three regions between 1200 and 1300. The start of the Delhi Sultanate has two points because it can be counted from 1206 or from Iltutmish in 1211. The rows show what was close in time. They do not show that one event caused another. I named a museum record beside each entry."
           criteria:
             - "It says what the rows show."
             - "It names at least one doubt and its reason."
@@ -92,7 +92,7 @@ checks:
         options:
           - { id: tests, text: "It helps your question, has a source and has a region.", correct: true, feedback: "Yes. These are the course's three tests." }
           - { id: fame, text: "It is well known, has a ruler and has a battle.", feedback: "An event can matter to your question without any of these." }
-          - { id: exact, text: "It has an exact day, two books and a map.", feedback: "Useful when found, but the lesson did not require them. Many dates are only years." }
+          - { id: exact, text: "It has an exact day, two books about it and a map.", feedback: "Useful when found, but the lesson did not require them. Many dates are only years." }
         unsure: "Think of what lets you say yes or no to an entry."
         hint: "Recall what the lesson said a reader must be able to see or check."
       - id: ih-g09.u8.ca.2
@@ -128,7 +128,7 @@ checks:
         prompt: "An entry says: \"The well was dug in 1820.\" Its source says: \"A traveller saw the well in 1820.\" Which revision is best?"
         options:
           - { id: seen, text: "Seen by a traveller in 1820; the year it was dug is not given.", correct: true, feedback: "Yes. It states what the source says and marks the gap." }
-          - { id: around, text: "Dug in about 1820, according to a traveller of that time.", feedback: "About still turns a sighting into a digging." }
+          - { id: around, text: "Dug in about the year 1820, according to a traveller of that time.", feedback: "About still turns a sighting into a digging." }
           - { id: cited, text: "Dug in 1820. Source: a traveller's report from that year.", feedback: "Naming the source does not make it say something it does not." }
         unsure: "What did the traveller actually report?"
         hint: "Compare the verb in the entry with the verb in the source."
@@ -137,14 +137,14 @@ checks:
         kind: apply
         rationale: "Transfer aimed at the unit's likely error, in a new setting."
         type: sort
-        prompt: "A club's history chart is checked. It has two rows, with no note linking them. Which sentences are safe to print?"
+        prompt: "A club's chart has two rows and no note linking them. Row one: a chess table, 2001. Row two: an art shelf, 2002. Which sentences are safe to print?"
         categories:
           - { id: safe, label: "Safe to print" }
           - { id: notsafe, label: "Not supported" }
         items:
           - { id: a, text: "The chess table arrived in 2001 and the art shelf in 2002.", category: safe, feedback: "It states only the dates on the chart." }
           - { id: b, text: "The chess table made members want an art shelf.", category: notsafe, feedback: "The chart states no link." }
-          - { id: c, text: "Both arrived within about a year of each other.", category: safe, feedback: "This is read from the two dates." }
+          - { id: c, text: "Their recorded years are one apart.", category: safe, feedback: "This is read from the two years. Months are not given." }
           - { id: d, text: "The art shelf was bought because of the chess table.", category: notsafe, feedback: "Because claims a cause that nothing gives." }
         hint: "Ask of each sentence whether the two dates alone can tell you that."
   b:
@@ -171,7 +171,7 @@ checks:
         prompt: "A label begins with meanwhile. What does that word claim?"
         options:
           - { id: time, text: "That this happened in the same period as something else.", correct: true, feedback: "Yes. It speaks of time only." }
-          - { id: result, text: "That this happened as a result of something else.", feedback: "Result is a claim of cause, which meanwhile does not make." }
+          - { id: result, text: "That this happened as a direct result of something else.", feedback: "Result is a claim of cause, which meanwhile does not make." }
           - { id: alike, text: "That this was the same kind of thing as something else.", feedback: "Two quite different events can happen meanwhile." }
         unsure: "Put the word into a sentence about your own day."
         hint: "Ask whether the word speaks of when, why or what kind."
@@ -181,10 +181,10 @@ checks:
         show: "q:30:2-4"
         rationale: "Lesson 30: show a span as a span and not as a single point."
         type: choice
-        prompt: "Look only at what these verses say about time. Which label keeps to it?"
+        prompt: "Look only at what these verses say about time. Going by Pickthall's English, which label keeps to it?"
         options:
-          - { id: within, text: "A victory spoken of as coming within ten years; no year named.", correct: true, feedback: "Yes. The words give a limit, not a single year." }
-          - { id: tenth, text: "A victory spoken of as coming in exactly the tenth year.", feedback: "Within ten years allows any time inside that span." }
+          - { id: within, text: "A victory spoken of as coming within ten years; no year named.", correct: true, feedback: "Yes. That is Pickthall's wording; commentators explain the Arabic as a few years." }
+          - { id: tenth, text: "A victory spoken of as coming exactly in the tenth year, not before.", feedback: "The English says within ten years, not in the tenth. Commentators explain the Arabic as a few years." }
           - { id: after, text: "A victory spoken of as coming at some time after ten years.", feedback: "Read the words again: they say within ten years." }
         unsure: "Find the words about years."
         hint: "Ask whether the words give a point, a span or nothing."
@@ -213,4 +213,4 @@ checks:
         unsure: "What is new here compared with two bare dates?"
         hint: "Look for anything besides the dates."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

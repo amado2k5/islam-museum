@@ -9,7 +9,7 @@ outcome:
   can: separate a title from the power to rule, using the Cairo caliphs
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: title, term: title, plain: "a name of office or honour that a person holds" }
   - { id: power, term: power to rule, plain: "being able to decide and have it carried out in government" }
@@ -41,7 +41,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The Abbasid *caliphs* had ruled from Baghdad. That line in Baghdad ended in 656 AH, 1258 CE, when the Mongol commander Hulagu took the city. The museum's record reports that the caliph was killed.
+          The Abbasid *caliphs* had ruled from Baghdad. That line in Baghdad ended in 656 AH, 1258 CE, when the Mongol commander Hulegu (also spelled Hulagu) took the city. The museum's record reports that the caliph was killed.
       - type: safety
         title: A violent event
         text: |
@@ -50,7 +50,7 @@ steps:
         term: caliph
       - type: text
         text: |
-          About three years later, in Rajab 659 AH, al-Mustansir came to Sultan Baybars in Cairo. He was given the oath of allegiance as caliph. The museum's record calls this the Abbasid line re-established under Mamluk protection, from 1261 to 1517 CE.
+          About three and a half years later, in Rajab 659 AH, al-Mustansir came to Sultan Baybars in Cairo. He was given the oath of allegiance as caliph. The museum's record calls this the Abbasid line re-established under Mamluk protection, from about 1261 to 1517 CE (converted).
 
           Why Cairo? The museum's record of Baybars says that he welcomed an Abbasid refugee as caliph and so gave his sultanate a caliph. The records used here do not tell us what Baybars was thinking.
       - type: figure
@@ -58,7 +58,7 @@ steps:
         state: before
       - type: text
         text: |
-          The record says these caliphs had no power to rule, and that the sultan installed them and removed them. They held the *title*. The sultan held the *power to rule*. The record says that Sultan Selim I ended the line after conquering Egypt.
+          The record describes these caliphs as without power to rule, installed and removed by the sultan. In general, they held the *title* and the sultan held the *power to rule*. This short description of over two centuries may not fit every caliph or moment. The record says that Sultan Selim I ended the line after conquering Egypt.
       - type: gloss
         term: title
       - type: gloss
@@ -69,12 +69,12 @@ steps:
         moves:
           - { label: Name the title, text: "Caliph, held by the Abbasid line in Cairo." }
           - { label: Ask who decided, text: "The record says the sultan installed and removed the caliph." }
-          - { label: Repair it, text: "The caliph held the title in Cairo. The sultan held the power to rule." }
+          - { label: Repair it, text: "The caliph held the title in Cairo. In general, the power to rule lay with the sultan." }
       - type: more
         title: A wider pattern, earlier
         source: "w:museum-records"
         text: |
-          The museum's record of the Abbasids, following the Encyclopaedia of Islam, says that from about 945 CE until 1258 the caliphs, with one exception, kept only a nominal (in name) authority while others held real power.
+          The museum's record of the Abbasids, following the Encyclopaedia of Islam, says that from about 945 CE (converted) until 1258 the caliphs, with one exception, kept only a nominal (in name) authority while others held real power.
 
   - id: try
     title: Title or power?
@@ -90,7 +90,7 @@ steps:
         items:
           - { id: abbasid, text: "Belongs to the Abbasid line.", category: caliph, feedback: "The caliphs in Cairo were Abbasids." }
           - { id: install, text: "Installs and removes the other office holder.", category: sultan, feedback: "The record says the sultan did this to the caliph." }
-          - { id: govern, text: "Holds the power to rule the state.", category: sultan, feedback: "The caliphs are described as having no power to rule." }
+          - { id: govern, text: "Holds the power to rule the state.", category: sultan, feedback: "The record describes the caliphs as without power to rule." }
           - { id: named, text: "Receives an oath of allegiance as successor in that line.", category: caliph, feedback: "Al-Mustansir received an oath as caliph." }
         hint: "Ask who decides for the state and who holds the Abbasid name."
 
@@ -124,10 +124,10 @@ steps:
             - { id: none, text: "There is no chair, because the founder holds all the power.", feedback: "The chair exists; the title is separate from the power." }
 
 recall:
-  - { id: ih-g09.u3.l12.r1, q: "When did the Abbasid line begin again in Cairo?", a: "In 659 AH, 1261 CE, when al-Mustansir received the oath of allegiance as caliph." }
-  - { id: ih-g09.u3.l12.r2, q: "What is the difference between the Cairo caliph and the sultan?", a: "The caliph held the title. The sultan held the power to rule and could install and remove the caliph." }
+  - { id: ih-g09.u3.l12.r1, q: "When did the Abbasid line begin again in Cairo?", a: "In 659 AH, about 1261 CE, when al-Mustansir received the oath of allegiance as caliph." }
+  - { id: ih-g09.u3.l12.r2, q: "What is the difference between the Cairo caliph and the sultan?", a: "In general the caliph held the title, while the sultan held the power to rule and could install and remove him." }
 
 paper:
   title: Without a screen
   text: |
-    Make two cards, "title" and "power to rule". Write on each who held it in Cairo between 1261 and 1517 CE. Then write one sentence that would mislead, and one that repairs it.
+    Make two cards, "title" and "power to rule". Write on each who held it in Cairo between about 1261 and 1517 CE. Then write one sentence that would mislead, and one that repairs it.

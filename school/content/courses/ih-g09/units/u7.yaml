@@ -12,7 +12,7 @@ summary_points:
   - "Samudra Pasai was a port kingdom on the north coast of Sumatra, with Muslim rulers already in the 13th century CE."
   - "Ibn Battuta is one witness. His report is evidence with limits."
   - "Malacca grew on a narrow strait between China and India, with rules for traders. Its founding date is uncertain."
-  - "The record says Islam reached north Aceh by sea from India. The dated clues spread over centuries and give no single day."
+  - "The record says Islam reached north Aceh by sea from India; it does not set out every route. The dated clues spread over centuries and give no single day."
 key_visual: ih-g09-u7-port-dates
 handout:
   title: My port card
@@ -39,8 +39,8 @@ investigation:
             - { id: place, label: Place, reveal: "The Encyclopaedia of Islam: Malacca lay on the narrow strait where ships passed between China and India, and where the monsoon wind systems met." }
             - { id: found, label: Founding, reveal: "The Encyclopaedia of Islam: origins are obscure; about 1400 CE is a plausible founding date. Another museum record says the mid-1390s." }
             - { id: first, label: First mention, reveal: "Records of the Chinese court name Malacca in October 1403. The Encyclopaedia of Islam calls this the first reference that can be checked." }
-            - { id: trade, label: Trade, reveal: "Four harbour masters each stood for a group of foreign merchants. Large ships paid a set customs charge." }
-            - { id: praise, label: A visitor, reveal: "The Portuguese traveller Tomé Pires, who visited in 1510, wrote that no trading port as large was known." }
+            - { id: trade, label: Trade, reveal: "Four harbour masters each stood for a group of foreign merchants. The record mentions a set customs charge on large ships; it does not say this was the only arrangement." }
+            - { id: praise, label: A writer, reveal: "Tomé Pires, a Portuguese writer who later lived in Malacca, wrote that no trading port as large was known." }
     - id: sort
       title: How sure?
       minutes: 9
@@ -100,7 +100,7 @@ checks:
         options:
           - { id: sumatra, text: "On the north coast of Sumatra.", correct: true, feedback: "Yes. It lay in the district of Aceh." }
           - { id: malay, text: "At a river mouth on the Malay peninsula.", feedback: "That describes Malacca. Samudra Pasai was across the water." }
-          - { id: india, text: "On the coast of India, near Cambay.", feedback: "Cambay is where one tomb stone came from." }
+          - { id: india, text: "On the west coast of India, facing the sea.", feedback: "The kingdom was not in India. The record places it on Sumatra." }
         unsure: "Which island's name comes from the town of Samudra?"
         hint: "Recall what the name Samudra gave us."
       - id: ih-g09.u7.ca.2
@@ -192,9 +192,9 @@ checks:
         prompt: "Read the verse. Which sentence stays with what it says?"
         options:
           - { id: know, text: "People were made nations and tribes to know one another.", correct: true, feedback: "Yes. This follows the verse." }
-          - { id: rank, text: "Some nations are nobler than others because of their birth.", feedback: "The verse ties nobility to conduct, not to birth." }
+          - { id: rank, text: "Some nations are nobler than others because of their birth.", feedback: "Pickthall's English ties nobility to conduct, not to birth." }
           - { id: sail, text: "Believers must cross the sea to meet other nations.", feedback: "The verse mentions no sea and gives no order to travel." }
-        unsure: "Read to the end. What makes a person noblest?"
+        unsure: "Read to the end. Who does the verse call noblest?"
         hint: "Which sentence can you find in the words shown?"
       - id: ih-g09.u7.cb.4
         goal: ih-g09.u7.o27
@@ -223,4 +223,4 @@ checks:
         unsure: "How long a stretch do the clues cover?"
         hint: "Ask whether the clues fit a moment or a period."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

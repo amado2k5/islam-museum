@@ -9,7 +9,7 @@ outcome:
   can: "put the five lines of Delhi sultans in order and explain why its start date can differ"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: sultanate, term: sultanate, plain: "a state ruled by a sultan" }
   - { id: line, term: ruling line, plain: "rulers linked as one group, such as a family, who held power in turn" }
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          The museum's record on the Delhi Sultanate has a start of 1206 CE. A note there says the Encyclopaedia of Islam instead dates the founding to Iltutmish, who reigned from 1211 to 1236.
+          The museum's record on the Delhi Sultanate has a start of 1206 CE. A note there says the Encyclopaedia of Islam instead dates the founding to Iltutmish, who reigned from about 1211 to 1236.
       - type: choice
         id: predict
         evidence: predict
@@ -52,16 +52,16 @@ steps:
 
           A start date is not simply found. A historian chooses which event counts as the beginning, and should say which one. That is our own working rule.
 
-          Five *ruling lines* held Delhi in turn: Turkish slave commanders and their heirs, then the Khaljis, the Tughluqs, the Sayyids and the Afghan Lodis. A short Afghan restoration under the Surs followed, before the Mughal empire absorbed the sultanate under Akbar.
+          Five *ruling lines* held Delhi in turn: Turkish slave commanders and their heirs, then the Khaljis, the Tughluqs, the Sayyids and the Afghan Lodis. Babur defeated the last Lodi ruler at Panipat. An encyclopaedia the record cites treats the sultanate as merging into the Mughal empire only under Akbar, after a short Afghan restoration under the Surs.
       - type: gloss
         term: sultanate
       - type: gloss
         term: line
       - type: text
         text: |
-          Iltutmish, a slave bought and later freed by Qutb al-Din Aybak, is counted by the historian P. Hardy as founder of an independent sultanate. In 1229 he received *investiture* from the Abbasid caliph al-Mustansir.
+          Iltutmish, a slave bought and later freed by Qutb al-Din Aybak, is counted by the historian P. Hardy as founder of an independent sultanate. In about 1229 he received *investiture* from the Abbasid caliph al-Mustansir.
 
-          The record says the sultanate reached its widest sway under Ala al-Din Khalji, sultan from 1296 to 1316. Timur's invasion broke it in 801 AH (1398 CE). Lodi rule ended at Panipat in 932 AH (1526 CE).
+          The record says it expanded greatly under Ala al-Din Khalji, sultan from about 1296 to 1316. Timur's invasion severely weakened it in 801 AH (about 1398); the Sayyids and Lodis ruled after. Lodi rule ended in 932 AH (about 1526).
 
           These dates let you place each name in its century, so one reign is not taken for the whole story.
       - type: gloss
@@ -71,12 +71,12 @@ steps:
         setup: "Show a disputed start without hiding it."
         moves:
           - { label: First mark, text: "1206: Aybak takes power at Lahore." }
-          - { label: Second mark, text: "1211: Iltutmish begins to reign." }
+          - { label: Second mark, text: "About 1211: Iltutmish begins to reign." }
           - { label: Note, text: "The museum's record starts in 1206; the Encyclopaedia dates the founding to Iltutmish's reign." }
       - type: more
         title: A detail about Aybak
         text: |
-          Hardy notes that no coin or inscription supports the statement that Aybak took the title of sultan. Aybak died at Lahore in 607 AH (1210 CE).
+          Hardy notes that no coin or inscription supports the statement that Aybak took the title of sultan. Aybak died at Lahore in 607 AH (about 1210 CE).
         source: "w:museum-records"
 
   - id: try
@@ -124,7 +124,7 @@ steps:
           options:
             - { id: turn, text: "A state can keep its name while ruling lines change.", correct: true, feedback: "Yes. Delhi's five lines show this." }
             - { id: date, text: "A state's start date can be disputed.", feedback: "That is true, but the poster's mistake is about who ruled." }
-            - { id: size, text: "A state is widest under its first ruler.", feedback: "The lesson does not say that. In Delhi the widest sway came under a Khalji." }
+            - { id: size, text: "A state is widest under its first ruler.", feedback: "The lesson does not say that. It reports great expansion under a later ruler, a Khalji." }
         unsure: "Count the families in the story."
         hint: "Ask what changed and what stayed the same."
         retry:

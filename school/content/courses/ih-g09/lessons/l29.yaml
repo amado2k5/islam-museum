@@ -9,7 +9,7 @@ outcome:
   can: choose events for a layered timeline and give a source and a reason for each
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: layer, term: layer, plain: "one row of a timeline, kept for one region or one theme" }
   - { id: criterion, term: criterion, plain: "a test you use to decide whether something belongs" }
@@ -51,15 +51,15 @@ steps:
         title: A worked example
         setup: "Our own question: how did the holders of power change between 1000 and 1300 CE?"
         moves:
-          - { label: West Asia, text: "447 AH, 1055 CE (converted): Tughril Beg entered Baghdad. The museum's record says this ended Buyid rule." }
-          - { label: South Asia, text: "588 AH, 1192 CE: Shihab al-Din of the Ghurids won a battle at Tarain." }
+          - { label: West Asia, text: "447 AH, about 1055 CE (converted): Tughril Beg entered Baghdad. The museum's record says this ended Buyid rule." }
+          - { label: South Asia, text: "588 AH, about 1192 CE (converted): Shihab al-Din of the Ghurids won a battle at Tarain." }
           - { label: Sea, text: "1297 CE: death of Malik al-Salih, a Muslim ruler on the coast of Sumatra." }
           - { label: Reason, text: "Each concerns a ruler or a change of rule, has a region and can be traced to a record." }
       - type: figure
         asset: ih-g09-u8-layers
       - type: text
         text: |
-          Another event fits the same question. In 656 AH, 1258 CE, a Mongol army under Hulagu took Baghdad, and the caliph al-Musta'sim was killed. Many people died. A timeline can state this plainly, without adding figures it cannot check.
+          Another event fits the same question. In 656 AH, about 1258 CE (converted), a Mongol army under Hulagu took Baghdad, and the caliph al-Musta'sim was killed. Many people died. A timeline can state this plainly, without adding figures it cannot check.
       - type: safety
         title: Hard history
         text: "Some events here involve killing. You may stop and come back later. If something you read upsets you, tell an adult you trust."
@@ -81,8 +81,8 @@ steps:
           - { id: keep, label: "Keep: all three tests pass" }
           - { id: aside, label: "Set aside: a test fails" }
         items:
-          - { id: a, text: "1055: Tughril Beg enters Baghdad and Buyid rule ends. Source: museum record.", category: keep, feedback: "It is about a change of rule, has a region and names a source." }
-          - { id: b, text: "1258: a Mongol army takes Baghdad. Source: museum record.", category: keep, feedback: "It is about a change of rule in West Asia and names a source." }
+          - { id: a, text: "About 1055: Tughril Beg enters Baghdad and Buyid rule ends. Source: museum record.", category: keep, feedback: "It is about a change of rule, has a region and names a source." }
+          - { id: b, text: "About 1258: a Mongol army takes Baghdad. Source: museum record.", category: keep, feedback: "It is about a change of rule in West Asia and names a source." }
           - { id: c, text: "A great change happened in Baghdad. No year and no source.", category: aside, feedback: "A reader cannot place it or check it." }
           - { id: d, text: "1297: Malik al-Salih dies in Sumatra. Source: museum record.", category: aside, feedback: "It is sourced, but Sumatra is not West Asia. It may belong under a different question." }
         hint: "Put each entry through the three tests: question, source, region."
@@ -97,7 +97,7 @@ steps:
       - type: choice
         id: note
         evidence: guided
-        prompt: Which note under a timeline is honest about the choice?
+        prompt: Which note best explains why these events were chosen and admits the limits of the choice?
         options:
           - { id: chosen, text: "Chosen to show changes of rule. Many other events are not shown.", correct: true, feedback: "Yes. It gives the question and admits that there is more." }
           - { id: all, text: "All the important events of these three centuries, in order.", feedback: "Six or ten entries cannot hold that. This promises more than the choice gives." }
@@ -118,7 +118,7 @@ steps:
         prompt: Which entry earns a place on Sami's row for West Asia?
         options:
           - { id: nizamiyya, text: "About 1067 (459 AH): the Nizamiyya school is finished. Source: museum record.", correct: true, feedback: "Yes. It is about a school, is in Baghdad in that century, and names its source and calendar." }
-          - { id: manzikert, text: "About 1071 (463 AH): the battle of Manzikert. Source: museum record.", feedback: "It is sourced and close in time, but it does not tell Sami about schools." }
+          - { id: manzikert, text: "About 1071 (463 AH): the battle of Manzikert is fought. Source: museum record.", feedback: "It is sourced and close in time, but it does not tell Sami about schools." }
           - { id: many, text: "Many schools were surely founded in Baghdad around that time.", feedback: "This gives no year and no source, so nobody can check it." }
         reason:
           prompt: Why is closeness in time not enough?
@@ -132,7 +132,7 @@ steps:
           prompt: "Another one. The question is: which journeys can we date? Which entry earns a place?"
           options:
             - { id: battuta, text: "1325: Ibn Battuta leaves Tangier for the pilgrimage. Source: museum record.", correct: true, feedback: "Yes. It is a journey, with a year, a starting place and a source." }
-            - { id: death, text: "1297: Malik al-Salih dies in Sumatra. Source: museum record.", feedback: "It is dated and sourced, but it is not a journey." }
+            - { id: death, text: "1297: Malik al-Salih, a ruler, dies in Sumatra. Source: museum record.", feedback: "It is dated and sourced, but it is not a journey." }
             - { id: trips, text: "Travellers often crossed the sea in those centuries.", feedback: "No journey, year or source is named." }
 
 recall:

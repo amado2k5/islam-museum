@@ -9,7 +9,7 @@ outcome:
   can: compare what the records say about Shajar al-Durr and the change of power in 648 AH
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: allegiance, term: allegiance, plain: "a public promise to accept and obey a ruler" }
   - { id: cede, term: cede, plain: "to give up a power or office to someone else" }
@@ -50,7 +50,7 @@ steps:
         term: account
       - type: text
         text: |
-          The amirs, the senior commanders, then set her up as sultana and swore *allegiance* to her. Coins were struck with her name. The people of Syria refused her. Izz al-Din Aybak, the army commander, married her, and she *ceded* the sultanate to him. Al-Maqrizi says her reign lasted eighty days.
+          The amirs, the senior commanders, then set her up as sultana and swore *allegiance* to her. Coins were struck with her name. Al-Maqrizi writes that the people of Syria refused to accept her; his words do not show that everyone there thought so. Izz al-Din Aybak, the army commander, married her, and she *ceded* the sultanate to him. Al-Maqrizi says her reign lasted eighty days.
       - type: gloss
         term: allegiance
       - type: gloss

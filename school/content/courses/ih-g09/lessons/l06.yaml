@@ -9,9 +9,9 @@ outcome:
   can: explain that caliph and sultan were two roles, and compare what named accounts say about them
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
-  - { id: caliph, term: caliph, plain: "the head of the Abbasid dynasty at Baghdad, whose name carried great standing" }
+  - { id: caliph, term: caliph, plain: "a title for the leader of a caliphate, claiming to head the Muslim community; here, the Abbasid at Baghdad" }
   - { id: sultan, term: sultan, plain: "a title for a ruler who holds power, with armies and government" }
   - { id: khutbah, term: khutbah, plain: "the sermon at the Friday prayer, where a ruler could be named" }
 sources: ["w:museum-records"]
@@ -52,7 +52,7 @@ steps:
         term: sultan
       - type: text
         text: |
-          Before Tughril Beg came, the Abbasid *caliphs* still sat in Baghdad. The museum's record, following the Encyclopaedia of Islam, says that from about 334 AH (945) they mostly kept only a nominal (in name) leadership, while real power lay with other ruling families. In Baghdad that power was held by the Buyids, a Shi'i dynasty.
+          Before Tughril Beg came, the Abbasid *caliphs* still sat in Baghdad. The museum's record, following the Encyclopaedia of Islam, says that from about 334 AH (about 945, converted) they mostly kept only a nominal (in name) leadership, while real power lay with other ruling families. In Baghdad that power was held by the Buyids, a Shi'i dynasty.
       - type: text
         text: |
           The record cites the modern historian al-Salabi. In 447 AH (about 1055, a converted year) Tughril Beg ended the Buyid influence in Baghdad. The caliph al-Qa'im received him with great honour, robed him, seated him beside himself and gave him the title *Sultan* Rukn al-Din. The caliph ordered Tughril's name to be put on the coins and mentioned in the *khutbah* of the mosques.
@@ -60,7 +60,7 @@ steps:
         term: khutbah
       - type: text
         text: |
-          The same account says the two houses then married into each other. The caliph married a daughter of Tughril's brother Chaghri in 448 AH, and Tughril married a daughter of the caliph in 454 AH.
+          The same account says the two houses then married into each other. The caliph married a daughter of Tughril's brother Chaghri in 448 AH, and Tughril married a daughter of the caliph in 454 AH. The record does not set out each step of the welcome and the titles, so we do not guess them.
       - type: compare
         title: Who does what, in al-Salabi's account
         columns: [Caliph al-Qa'im, Sultan Tughril Beg]
@@ -73,14 +73,14 @@ steps:
             cells: ["Orders the new name to be mentioned", "Has his name mentioned and struck on coins"]
       - type: text
         text: |
-          A second account does not fit neatly. Al-Suyuti, a later scholar, quotes al-Dhahabi: Tughril's successor, Alp Arslan, was the first to be mentioned as sultan on the pulpits of Baghdad. We keep both accounts with their names. These records alone do not settle it.
+          A second statement needs care. Al-Suyuti, a later scholar, quotes al-Dhahabi: Tughril's successor, Alp Arslan, was the first to be mentioned as sultan on the pulpits of Baghdad. Receiving a title and being called sultan in sermons are not the same claim. We keep both with their names; these records alone do not settle it.
       - type: example
         title: A worked example
         setup: "Claim: \"Tughril Beg was given his title by the caliph.\""
         moves:
           - { label: Find, text: "Al-Salabi's account says the caliph gave the title Sultan Rukn al-Din." }
           - { label: Name, text: "Write \"al-Salabi says\", so a reader knows whose account it is." }
-          - { label: Check, text: "Note that al-Dhahabi's words about pulpits point another way." }
+          - { label: Check, text: "Note that al-Dhahabi speaks of something else: who was first called sultan in sermons." }
       - type: more
         title: Whose words these are
         text: "Al-Salabi is a modern historian. Al-Suyuti and al-Dhahabi wrote much earlier than him, though after these events. The museum's record reports each of them. The school did not open their books."
@@ -163,12 +163,12 @@ steps:
           prompt: "An invented ruler gets a title from a court head, and then the court head signs a new list of officers. What can you say?"
           options:
             - { id: both, text: "The court head still acts, so a new title did not remove that role.", correct: true, feedback: "Yes. Acting afterwards shows the role remains." }
-            - { id: gone, text: "The new titled ruler has taken the court head's role.", feedback: "Nothing in the story shows that." }
-            - { id: nobody, text: "Neither role means anything, since both people act.", feedback: "Two people acting can still have two different roles." }
+            - { id: gone, text: "The new titled ruler has now taken over the whole of the court head's role.", feedback: "Nothing in the story shows that." }
+            - { id: nobody, text: "Neither of the roles means anything, since both of the people act.", feedback: "Two people acting can still have two different roles." }
 
 recall:
   - { id: ih-g09.u2.l6.r1, q: "What did the caliph al-Qa'im do when Tughril Beg entered Baghdad, in al-Salabi's account?", a: "He received him with honour, robed him, seated him beside himself, gave him the title Sultan Rukn al-Din, and ordered his name on the coins and in the khutbah." }
-  - { id: ih-g09.u2.l6.r2, q: "What is the difference between the two roles here?", a: "The caliph was the head of the Abbasid house and gave the title. The sultan held power after the Buyids." }
+  - { id: ih-g09.u2.l6.r2, q: "What is the difference between the two roles here?", a: "The caliph here was the Abbasid leader in Baghdad and gave the title. The sultan held power after the Buyids." }
 
 explore:
   - title: Two accounts

@@ -9,15 +9,15 @@ lessons: [ih-g09.u5.l1, ih-g09.u5.l2, ih-g09.u5.l3, ih-g09.u5.l4]
 likely_error: "Thinking that after 1258 everything ended."
 repair: "Look for what went on. Ask what was there before, whether it is there afterwards, and what evidence shows it."
 summary_points:
-  - "The Ilkhanate was a Mongol dynasty that ruled Persia and Mesopotamia; the Mamluks stopped the Mongol advance at Ayn Jalut in 1260."
+  - "The Ilkhanate was a Mongol dynasty that ruled Persia and Mesopotamia; the Mamluks halted the Mongol advance at Ayn Jalut in 1260, though the rivalry went on."
   - "Accounts name who guided or persuaded Berke and Ghazan to Islam. They do not let us see the rulers' hearts."
   - "The Golden Horde and the Mamluk sultanate were separate powers, and Berke proposed to Baybars a joint struggle against Hulagu."
-  - "After 1258 some things changed and others carried on. An Abbasid held the caliph's title again in Cairo, without worldly power."
+  - "After 1258 some things changed and others carried on. An Abbasid held the caliph's title again in Cairo, where the record describes the caliphs as without worldly power."
 key_visual: ih-g09-u5-timeline
 handout:
   title: Before and after
   task: |
-    Draw a table with two columns, Before 1258 and After 1258, and three rows: caliph; who ruled Persia; who ruled Egypt. Use these facts: the caliphate of Baghdad ran from 750 to 1258; an Abbasid line was set up in Cairo in 1261, without worldly power; the Ilkhans ruled Persia from about 1256; the Mamluks ruled Egypt from about 1250. Where you cannot say who ruled before, write "not covered". Mark one row as a continuity and write one sentence of evidence.
+    Draw a table with two columns, Before 1258 and After 1258, and three rows: caliph; who ruled Persia; who ruled Egypt. Use these facts: the Abbasid caliphate began in 750; Baghdad, founded in 762, became its capital, and the caliphate there ended in 1258; an Abbasid line was set up in Cairo in about 1261, which the record describes as without worldly power; the Ilkhans ruled Persia from about 1256; the Mamluks ruled Egypt from about 1250. Where the facts do not say who ruled earlier, write "not covered". Mark one row as a continuity and write one sentence of evidence.
   needs: Paper, a ruler and a pen.
 investigation:
   id: ih-g09.u5.inv
@@ -33,10 +33,10 @@ investigation:
           id: file
           prompt: Open each card and note what it says, and when.
           clues:
-            - { id: cal, label: Card 1, reveal: "The museum's record dates the Abbasid caliphate of Baghdad from 750 to 1258." }
+            - { id: cal, label: Card 1, reveal: "The museum's records date the Abbasid caliphate from 750 to 1258. Its capital, Baghdad, was founded in 762." }
             - { id: per, label: Card 2, reveal: "The Ilkhanate, a Mongol dynasty, ruled Persia; the museum's data gives 1256 to 1335, resting on one source." }
             - { id: egy, label: Card 3, reveal: "The Mamluk state ruled Egypt and Syria from about 1250 to 1517." }
-            - { id: cai, label: Card 4, reveal: "An Abbasid line was set up as caliphs in Cairo in 1261, without worldly power." }
+            - { id: cai, label: Card 4, reveal: "An Abbasid line was set up as caliphs in Cairo in about 1261. The record describes them as without worldly power." }
     - id: sort
       title: Test each card
       minutes: 10
@@ -50,9 +50,10 @@ investigation:
             - { id: began, label: Began after 1258 }
             - { id: went, label: Began before 1258 and ran long after }
           items:
-            - { id: a, text: "The Abbasid caliphate in Baghdad, 750 to 1258.", category: ended, feedback: "Its end falls in 1258." }
-            - { id: b, text: "The line of caliphs set up in Cairo, from 1261.", category: began, feedback: "This line in Cairo starts after 1258, though the family and title are older." }
+            - { id: a, text: "The Abbasid caliphate in Baghdad, ending in 1258.", category: ended, feedback: "Its end falls in 1258." }
+            - { id: b, text: "The line of caliphs set up in Cairo, from about 1261.", category: began, feedback: "This line in Cairo starts after 1258, though the family and title are older." }
             - { id: c, text: "The Mamluk state, about 1250 to 1517.", category: went, feedback: "It was there before 1258 and long after." }
+            - { id: d, text: "The Ilkhanate, about 1256 to 1335.", category: went, feedback: "It began a little before 1258 and ran long after, on these dates from one source." }
           after: "Notice Card 4: a new line in a new city, carrying an old title."
           hint: "Look at the start and end years on each card."
     - id: write
@@ -63,9 +64,9 @@ investigation:
           id: table
           prompt: "Make your table with columns Before, After and Evidence. Use three rows: caliph, Persia, Egypt. Name at least one continuity."
           model: |
-            Caliph: before, in Baghdad; after, a title held in Cairo from 1261 without worldly power. Evidence: the museum's record, drawing on al-Suyuti.
+            Caliph: before, in Baghdad; after, a title held in Cairo from about 1261, described as without worldly power. Evidence: the museum's record, drawing on al-Suyuti.
 
-            Persia: before, not covered here; after, the Ilkhans. Evidence: the museum's record, one source for the dates.
+            Persia: just before 1258, the Ilkhans (from about 1256); after, the Ilkhans. This is a continuity across 1258. Who ruled before 1256 is not covered. Evidence: the museum's record, one source for the dates.
 
             Egypt: before and after, Mamluk rule. This is a continuity. Evidence: the museum's record, "about 1250".
           criteria:
@@ -77,7 +78,7 @@ investigation:
     - "No box says more than the cards give."
     - "At least one continuity is marked and explained."
     - "Uncertain or approximate dates are labelled as such."
-  paper: "Copy the four cards by hand: Baghdad caliphate 750 to 1258; Ilkhanate 1256 to 1335; Mamluks about 1250 to 1517; Cairo caliphs from 1261, without worldly power. Then draw your table from them."
+  paper: "Copy the four cards by hand: Abbasid caliphate from 750, ending in Baghdad (founded 762) in 1258; Ilkhanate about 1256 to 1335; Mamluks about 1250 to 1517; Cairo caliphs from about 1261, described as without worldly power. Then draw your table from them."
 checks:
   a:
     id: ih-g09.u5.ca
@@ -135,15 +136,15 @@ checks:
       - id: ih-g09.u5.ca.5
         goal: transfer
         kind: apply
-        rationale: "Transfer aimed at the likely error that everything ended."
+        rationale: "Transfer aimed at the likely error that everything ended, weighing what each piece of evidence can show."
         type: choice
-        prompt: "An invented city lost its royal court in a war. Its craft schools stayed open for another century. Which sentence is fair?"
+        prompt: "An invented city lost its royal court in a war. A fee book shows its craft schools taking pupils for a century after. Which conclusion do the two facts support?"
         options:
-          - { id: both, text: "The court ended, while the craft schools went on.", correct: true, feedback: "Yes. It keeps the change and the continuity apart." }
-          - { id: all, text: "Everything in the city ended when the court fell.", feedback: "The schools stayed open, so not everything ended." }
-          - { id: none, text: "Nothing changed, because the schools stayed open.", feedback: "The court was lost, which is a change." }
-        unsure: "Which sentence fits both facts?"
-        hint: "Test the sentence against each fact in turn."
+          - { id: both, text: "The court was lost, while craft teaching went on for a long time.", correct: true, feedback: "Yes. Each half rests on one of the facts, and neither is stretched." }
+          - { id: all, text: "Craft teaching went on, so the war cannot have changed the schools.", feedback: "Going on does not show that nothing changed inside the schools." }
+          - { id: none, text: "The schools lasted because the new rulers chose to support them.", feedback: "Neither fact says who supported the schools or why they lasted." }
+        unsure: "What does each fact show, and what does it leave open?"
+        hint: "Ask which fact stands behind each part of a sentence."
   b:
     id: ih-g09.u5.cb
     title: Check B
@@ -178,7 +179,7 @@ checks:
         show: "q:49:13"
         rationale: "Reading what the verse says about who is noblest, from lesson 20."
         type: choice
-        prompt: "According to the verse shown, who is noblest in the sight of Allah?"
+        prompt: "In Pickthall's English shown, who is noblest in the sight of Allah?"
         options:
           - { id: conduct, text: "The one who is best in conduct.", correct: true, feedback: "Yes. The verse says this." }
           - { id: tribe, text: "The one from the strongest tribe.", feedback: "The verse names tribes, but does not rank them by strength." }
@@ -193,21 +194,21 @@ checks:
         prompt: "An invented record says: \"The queen joined the faith after a scholar spoke with her.\" What can you say?"
         options:
           - { id: after, text: "The record puts her joining after a talk with a scholar.", correct: true, feedback: "Yes. It states the order of events only." }
-          - { id: fear, text: "She joined because the scholar had frightened her.", feedback: "No fear is mentioned." }
-          - { id: gain, text: "She joined in order to please her own court.", feedback: "No court or wish to please is mentioned." }
+          - { id: fear, text: "The scholar's arguments are what led her to join.", feedback: "A talk came first, but the record does not say its arguments were the reason." }
+          - { id: gain, text: "She had not thought about the faith before the talk.", feedback: "The record says nothing about what she thought earlier." }
         unsure: "What words are really in the record?"
         hint: "Ask whether the sentence adds a reason."
       - id: ih-g09.u5.cb.5
         goal: transfer
         kind: apply
-        rationale: "Transfer aimed at the likely error, in a new setting."
+        rationale: "Transfer aimed at the likely error, weighing two notes of different reach."
         type: choice
-        prompt: "An invented company closes its head office. Its workshops in two towns keep working. A note says \"the company is finished\". What is the best reply?"
+        prompt: "An invented company's letter says its head office closed in May. A pay list shows two of its workshops paying staff in June. What can a reader say?"
         options:
-          - { id: look, text: "The office closed, but the workshops still work.", correct: true, feedback: "Yes. It names what ended and what went on." }
-          - { id: agree, text: "Agreed: once an office closes, all of it is over.", feedback: "The workshops are still working." }
-          - { id: deny, text: "Disagreed: no part of the company has changed.", feedback: "The head office closed, which is a change." }
-        unsure: "What is still going on?"
-        hint: "Sort the facts into what stopped and what did not."
+          - { id: look, text: "The office closed, and at least two workshops carried on.", correct: true, feedback: "Yes. It keeps what ended apart from what the pay list shows going on." }
+          - { id: agree, text: "The office closed, so the June pay was probably for old work.", feedback: "That may be possible, but neither note says so." }
+          - { id: deny, text: "Two workshops paid staff, so the company lost very little.", feedback: "The pay list does not measure how much was lost." }
+        unsure: "What does each note cover?"
+        hint: "Ask what each note records, and how far it reaches."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

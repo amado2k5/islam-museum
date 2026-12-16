@@ -4,20 +4,20 @@ cards:
     title: Two calendars
     minutes: 2
     idea: |
-      AH counts years from the Hijrah. CE is the common calendar. An AH year is shorter than a CE year, so turning one into the other can be off by one. A converted year is a calculation, not an extra witness.
+      AH counts years from the Hijrah. CE is the year count widely used today, in the Julian or Gregorian calendar. An AH year is shorter than a CE year, so turning one into the other can be off by one. A converted year is a calculation that depends on its method, not an extra witness.
     question:
       id: calendar
-      prompt: "A record gives the year 658 AH and a converted year 1260 CE. What does the converted year add?"
+      prompt: "A record gives the year 658 AH and a converted year, about 1260 CE. What does the converted year add?"
       options:
         - id: help
           text: "A guide to the same period in another calendar."
           correct: true
           feedback: "Yes. It helps you place it, but it is a calculation, not a second witness."
         - id: proof
-          text: "Independent proof that the event happened."
+          text: "Independent proof that the event really happened."
           feedback: "A conversion uses the same record. It does not test it."
         - id: exact
-          text: "The exact day of the event."
+          text: "The exact day on which the event took place."
           feedback: "A year does not give a day."
       unsure: "Where did the CE year come from?"
       hint: "Ask whether the second number came from a new source or from arithmetic."
@@ -38,10 +38,10 @@ cards:
           correct: true
           feedback: "Yes. A port is a meeting point."
         - id: one
-          text: "One ruler governed all of them."
+          text: "One ruler governed every one of those places."
           feedback: "Trade links did not require one ruler."
         - id: day
-          text: "Everything arrived on a single day."
+          text: "Everything arrived there on one single day."
           feedback: "Links build up over years."
       unsure: "What moves between ports?"
       hint: "Ask what a ship carries and who travels with it."

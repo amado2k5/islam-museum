@@ -9,8 +9,8 @@ lessons: [ih-g09.u6.l21, ih-g09.u6.l22, ih-g09.u6.l23, ih-g09.u6.l24]
 likely_error: "Thinking one story fits all India."
 repair: "Name the region and the century, and say which account you are using."
 summary_points:
-  - "A draft card dates the end of Sindh's Brahmin dynasty to 712 CE, by tradition and calculation. The accounts it cites name Muhammad ibn al-Qasim as leader of the conquest."
-  - "After a defeat at Tarain in 1191, the Ghurid leader won there in 1192 and Delhi was occupied, as the Encyclopaedia of Islam, cited by the record, reports."
+  - "A draft card dates the end of Sindh's Brahmin dynasty to about 712 CE, by tradition and calculation. The accounts it cites name Muhammad ibn al-Qasim as leader of the conquest."
+  - "After a defeat at Tarain in about 1191, the Ghurid leader won there and Delhi was occupied in 588 AH (about 1192), as the Encyclopaedia of Islam, cited by the record, reports."
   - "Five lines of sultans held Delhi in turn: slave commanders and heirs, Khaljis, Tughluqs, Sayyids and Lodis."
   - "The record shows some facts about communities side by side, but little about daily life. Silence proves neither peace nor conflict."
 key_visual: ih-g09-u6-timeline
@@ -31,13 +31,13 @@ investigation:
       blocks:
         - type: text
           text: |
-            From the museum's record: Delhi was occupied in 588 AH (1192 CE). Iltutmish reigned 608 to 633 AH (1211 to 1236 CE). The record's start of the sultanate is 1206 CE. Timur's invasion was in 801 AH (1398 CE). Lodi rule ended at Panipat in 932 AH (1526 CE).
+            From the museum's record: Delhi was occupied in 588 AH (about 1192 CE). Iltutmish reigned 608 to 633 AH (about 1211 to 1236 CE). The record's start of the sultanate is 1206 CE. Timur's invasion was in 801 AH (about 1398 CE). Lodi rule ended at Panipat in 932 AH (about 1526 CE).
         - type: inspect
           id: clues
           prompt: Open each note before you choose.
           clues:
             - { id: start, label: The start, reveal: "The record starts in 1206; the Encyclopaedia of Islam dates the founding to Iltutmish's reign." }
-            - { id: occupied, label: "1192", reveal: "The Encyclopaedia, cited by the record, says Delhi was occupied in 588 AH." }
+            - { id: occupied, label: "About 1192", reveal: "The Encyclopaedia, cited by the record, says Delhi was occupied in 588 AH." }
             - { id: elsewhere, label: Sindh, reveal: "The conquest of Sindh is in another region and an earlier century. It is not a Delhi date." }
     - id: check
       title: Test your choice
@@ -51,9 +51,9 @@ investigation:
             - { id: in, label: "Belongs on the Delhi strip" }
             - { id: out, label: "Belongs elsewhere" }
           items:
-            - { id: occupy, text: "Delhi is occupied, 1192 CE.", category: in, feedback: "It is about Delhi." }
-            - { id: reign, text: "Iltutmish reigns, 1211 to 1236 CE.", category: in, feedback: "He was a sultan of Delhi." }
-            - { id: sindh, text: "Sindh's Brahmin dynasty ends, 712 CE by tradition.", category: out, feedback: "It concerns Sindh, centuries before the sultanate." }
+            - { id: occupy, text: "Delhi is occupied, about 1192 CE.", category: in, feedback: "It is about Delhi." }
+            - { id: reign, text: "Iltutmish reigns, about 1211 to 1236 CE.", category: in, feedback: "He was a sultan of Delhi." }
+            - { id: sindh, text: "Sindh's Brahmin dynasty ends, about 712 CE by tradition.", category: out, feedback: "It concerns Sindh, centuries before the sultanate." }
             - { id: ghazna, text: "Ghazna is taken and burned, 547 AH.", category: out, feedback: "It concerns Ghazna, not Delhi." }
           hint: "Ask where each event happened or whom it concerns."
     - id: draw
@@ -64,15 +64,15 @@ investigation:
           title: A worked example
           setup: "One entry on an invented strip."
           moves:
-            - { label: Year, text: "1398 CE (801 AH)." }
-            - { label: Event, text: "Timur's invasion breaks the sultanate." }
+            - { label: Year, text: "About 1398 CE (801 AH)." }
+            - { label: Event, text: "Timur's invasion severely weakens the sultanate." }
             - { label: Place and century, text: "Delhi Sultanate, fourteenth century." }
             - { label: Source, text: "The museum's record." }
         - type: teachback
           id: strip
           prompt: "On paper, draw a strip for Delhi with at least two dates you can source. For each write the year, event, century and source. Add one note on a doubt."
           model: |
-            1192 CE (588 AH): Delhi occupied; twelfth century; the museum's record, citing the Encyclopaedia of Islam. 1526 CE (932 AH): Lodi rule ends at Panipat; sixteenth century; the museum's record. Note: the sultanate's start is given as 1206 or as Iltutmish's reign.
+            About 1192 CE (588 AH): Delhi occupied; twelfth century; the museum's record, citing the Encyclopaedia of Islam. About 1526 CE (932 AH): Lodi rule ends at Panipat; sixteenth century; the museum's record. Note: the sultanate's start is given as 1206 or as Iltutmish's reign.
           criteria:
             - "At least two dates, each with a named source."
             - "Each entry names a century and concerns Delhi."
@@ -119,7 +119,7 @@ checks:
         options:
           - { id: qasim, text: "Muhammad ibn al-Qasim al-Thaqafi", correct: true, feedback: "Yes. The accounts name him." }
           - { id: aybak, text: "Qutb al-Din Aybak", feedback: "Aybak belongs to the Ghurid story, centuries later." }
-          - { id: iltutmish, text: "Iltutmish", feedback: "Iltutmish was a Delhi sultan in the thirteenth century." }
+          - { id: iltutmish, text: "Shams al-Din Iltutmish", feedback: "Iltutmish was a Delhi sultan in the thirteenth century." }
         unsure: "Think of the eighth century, not the thirteenth."
         hint: "Ask which century the event belongs to."
       - id: ih-g09.u6.ca.2
@@ -129,9 +129,9 @@ checks:
         type: choice
         prompt: "What does it mean to attribute a judgement about a battle?"
         options:
-          - { id: who, text: "Say who holds the judgement.", correct: true, feedback: "Yes. The reader can then weigh it." }
-          - { id: agree, text: "Agree with the winner's account.", feedback: "Winning does not make an account your own voice." }
-          - { id: remove, text: "Delete every account that judges.", feedback: "Accounts with judgements can still be used. Name whose view it is." }
+          - { id: who-j, text: "Say who holds the judgement.", correct: true, feedback: "Yes. The reader can then weigh it." }
+          - { id: agree, text: "Say which side the account supports.", feedback: "Which side it favours is useful, but the reader still needs to know who is judging." }
+          - { id: remove, text: "Say when the battle was fought.", feedback: "A date places the event. It does not say whose judgement it is." }
         unsure: "Think about who is speaking."
         hint: "Ask who is doing the judging."
       - id: ih-g09.u6.ca.3
@@ -151,15 +151,15 @@ checks:
         goal: ih-g09.u6.o24
         kind: source
         show: "q:49:13"
-        rationale: "Reading the verse from lesson 24 without adding to it."
+        rationale: "Separating what the verse from lesson 24 says from what it does not report."
         type: choice
-        prompt: "According to the verse, why were people made into nations and tribes?"
+        prompt: "A pupil cites this verse in a study of Multan. Which use stays within its words?"
         options:
-          - { id: know, text: "So that they may know one another.", correct: true, feedback: "Yes. These are the verse's words in meaning." }
-          - { id: rank, text: "So that some nations may rank above others.", feedback: "The verse says the noblest is the best in conduct, not a nation." }
-          - { id: apart, text: "So that each may live apart from the rest.", feedback: "The verse speaks of knowing one another." }
-        unsure: "Read the verse again and find the purpose."
-        hint: "Ask what the verse gives as the aim."
+          - { id: know, text: "It gives knowing one another as a purpose of nations and tribes.", correct: true, feedback: "Yes. These are the verse's words in meaning, with nothing added about Multan." }
+          - { id: rank, text: "It shows that the people of Multan came to know one another well.", feedback: "The verse does not report what happened in Multan." }
+          - { id: apart, text: "It says which community in Multan behaved best towards the others.", feedback: "The verse names no community in Multan and judges none of them." }
+        unsure: "Read the verse and ask which places it names."
+        hint: "Ask whether a sentence reports the verse or a town."
       - id: ih-g09.u6.ca.5
         goal: transfer
         kind: apply
@@ -167,7 +167,7 @@ checks:
         type: choice
         prompt: "A label says: In the eighth century Muslims ruled all of India. What is the best fix?"
         options:
-          - { id: region, text: "Name Sindh as the region the accounts describe.", correct: true, feedback: "Yes. The accounts speak of Sindh and Multan, not all India." }
+          - { id: region-b, text: "Name Sindh as the region the accounts describe.", correct: true, feedback: "Yes. The accounts speak of Sindh and Multan, not all India." }
           - { id: later, text: "Move the date to the sixteenth century.", feedback: "That changes the date without fixing the claim about place." }
           - { id: words, text: "Replace the word ruled with the word conquered.", feedback: "The problem is all of India, whatever the verb." }
         unsure: "Which places does the lesson on Sindh name?"
@@ -181,9 +181,9 @@ checks:
         kind: recall
         rationale: "Recall of the last of the five lines, from lesson 23."
         type: choice
-        prompt: "Which line's rule ended at Panipat in 1526 CE?"
+        prompt: "Which line's rule ended at Panipat in about 1526 CE?"
         options:
-          - { id: lodi, text: "The Lodis", correct: true, feedback: "Yes. Lodi rule ended there." }
+          - { id: lodi-a, text: "The Lodis", correct: true, feedback: "Yes. Lodi rule ended there." }
           - { id: khalji, text: "The Khaljis", feedback: "The Khaljis came earlier, with Ala al-Din." }
           - { id: tughluq, text: "The Tughluqs", feedback: "The Tughluqs came before the Sayyids and Lodis." }
         unsure: "Think of the order of the five lines."
@@ -196,35 +196,35 @@ checks:
         prompt: "The record's card on the Brahmin dynasty of Sindh is marked as a draft. What does that tell a reader?"
         options:
           - { id: check, text: "Its sources are not yet checked on the page, so hold it with care.", correct: true, feedback: "Yes. The mark is a warning to check, not a verdict that it is wrong." }
-          - { id: false, text: "Its dates have been shown to be wrong, so leave the dynasty out.", feedback: "A draft mark does not show that anything is wrong. It says checking is still to be done." }
-          - { id: best, text: "It is the newest writing, so it is the most reliable account there is.", feedback: "Being recent does not show that a card has been checked." }
+          - { id: false, text: "Its dates are disputed by the other accounts it quotes.", feedback: "A draft mark does not report a dispute. It says checking is still to be done." }
+          - { id: best, text: "Its dates were worked out recently from better evidence.", feedback: "A draft mark says nothing about better evidence or how recent the work is." }
         unsure: "Think about what has and has not happened to a draft."
         hint: "Ask what a reader still needs to do with such a card."
       - id: ih-g09.u6.cb.3
         goal: ih-g09.u6.o24
         kind: source
         show: "q:49:13"
-        rationale: "Source reading of the verse from lesson 24."
+        rationale: "Source reading of the verse from lesson 24: what it measures nobility by."
         type: choice
-        prompt: "What does the verse say makes a person noblest in the sight of Allah?"
+        prompt: "Three communities each claim to be the noblest. In Pickthall's English shown, what measure does the verse give?"
         options:
-          - { id: conduct, text: "Being best in conduct.", correct: true, feedback: "Yes. The verse says so." }
-          - { id: tribe, text: "Belonging to a great tribe.", feedback: "The verse mentions tribes so that people may know one another." }
-          - { id: male, text: "Being male or female.", feedback: "The verse says people were created male and female, not that either is nobler for it." }
+          - { id: conduct-e, text: "Each person's conduct in the sight of Allah.", correct: true, feedback: "Yes. The verse, in this translation, says the noblest is the best in conduct." }
+          - { id: tribe, text: "Each community's knowledge of the others.", feedback: "Knowing one another is given as a purpose, not as the measure of nobility." }
+          - { id: male, text: "Each nation's standing among other nations.", feedback: "The verse says nations were made so that people may know one another, not to rank them." }
         unsure: "Find the sentence about the noblest."
-        hint: "Ask what the verse praises."
+        hint: "Ask which sentence speaks of a measure and which of a purpose."
       - id: ih-g09.u6.cb.4
         goal: ih-g09.u6.o22
         kind: apply
-        rationale: "Applying careful description to a new sentence, from lesson 22."
+        rationale: "Comparing two accounts of a date and keeping each attributed, from lesson 22."
         type: choice
-        prompt: "Which sentence reports Tarain with the most care?"
+        prompt: "Ibn al-Athir, as the record reports him, dates the Ghurid leader's earlier defeat to 583 AH. The Encyclopaedia of Islam dates a defeat at Tarain to 587 AH. Which note is best supported?"
         options:
-          - { id: care, text: "The record says the Ghurid leader won at Tarain in 1192, after losing there earlier.", correct: true, feedback: "Yes. It names the record and states the events." }
-          - { id: hero, text: "The brave leader rightly won at Tarain.", feedback: "Brave and rightly are judgements in your voice." }
-          - { id: villain, text: "The leader cruelly seized Tarain.", feedback: "Cruelly is a verdict, and no source is named." }
-        unsure: "Which sentence says who tells us?"
-        hint: "Ask which words are judgement and whether a source is named."
+          - { id: care-l, text: "Two accounts give 583 and 587 AH; the lesson does not settle why.", correct: true, feedback: "Yes. Both years keep their source, and the open question stays open." }
+          - { id: hero, text: "There were two defeats, one in 583 AH and another in 587 AH.", feedback: "That may be possible, but the lesson does not show that these are two separate battles." }
+          - { id: villain, text: "The year is 587 AH, because the encyclopaedia is the later work.", feedback: "Being later does not by itself settle a date. The lesson gives no ground to drop 583." }
+        unsure: "Which note adds nothing to the two accounts?"
+        hint: "Ask what each note claims beyond the two reports."
       - id: ih-g09.u6.cb.5
         goal: transfer
         kind: apply
@@ -232,10 +232,10 @@ checks:
         type: choice
         prompt: "An invented card says: One flood in the north changed the whole country. It cites a diary from one northern village. What is the best fix?"
         options:
-          - { id: village, text: "Say what the diary reports about that village, with its century.", correct: true, feedback: "Yes. The claim now fits the evidence." }
+          - { id: village-b, text: "Say what the diary reports about that village, with its century.", correct: true, feedback: "Yes. The claim now fits the evidence." }
           - { id: louder, text: "Say the flood changed the country greatly.", feedback: "Making the claim stronger does not give it more evidence." }
           - { id: drop, text: "Remove the diary, since one village is too small.", feedback: "The diary is useful for its village." }
         unsure: "What can one village diary speak about?"
         hint: "Ask how far the source reaches."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

@@ -20,7 +20,7 @@ cards:
   sources:
     - { id: src-days, label: "Days that turn", ref: "q:3:140", prompt: "What does the verse say about days of fortune?" }
     - { id: src-nations, label: "Peoples that know one another", ref: "q:49:13", prompt: "What does the verse say peoples and tribes are made for?" }
-    - { id: src-span, label: "Within ten years", ref: "q:30:4", prompt: "What span of time does the verse give, and what does it not give?" }
+    - { id: src-span, label: "Within ten years", ref: "q:30:4", prompt: "What span does Pickthall's English give, and what does it not give? Commentators explain the Arabic as a few years." }
     - { id: src-romans, label: "A defeat and a promise", ref: "q:30:2-4", prompt: "What do these verses say about the outcome later?" }
   places:
     - { id: place-baghdad, label: "Baghdad", prompt: "A city of caliphs on the Tigris.", caution: "A city layer does not show that nothing else happened elsewhere." }
@@ -40,11 +40,11 @@ example:
   link: "In the same years a Mamluk army fought in Palestine while the Delhi Sultanate ruled northern India. I do not say either caused the other."
 models:
   - level: clear
-    label: "Layer one: 1258, Baghdad. Layer two: 1260, Ayn Jalut. Layer three: 1206, Delhi Sultanate begins. Each has its source named."
-    comment: "Clear. Events, years and sources are shown. To make it strong, mark an uncertain date and say what two layers show together."
+    label: "West Asia: about 1055, Tughril Beg enters Baghdad (his entry record); about 1258, Baghdad is taken (sack record). South Asia: 1206, Delhi Sultanate begins, uncertain (Delhi record); about 1228, Iltutmish takes Multan (Multan record). Southeast Asia: 1297, Malik al-Salih dies (Pasai record); 1403, Malacca first named (Malacca record). All CE; all museum records."
+    comment: "Clear. Three regions, six events, a source for each and one doubt marked. To make it strong, give AH years, compare two layers and show a revision."
   - level: strong
-    label: "Three layers with AH and CE years, each with its record. Ayn Jalut is marked as having a disputed day. One sentence: 1258 and 1260 fall close together, but the layers do not show cause. First I wrote that the Mongols were stopped for ever; I changed it to what the record says about this battle."
-    comment: "Strong. Doubt is visible, claims are limited and one revision is shown."
+    label: "West Asia: 447 AH, about 1055, Tughril Beg enters Baghdad; 656, about 1258, Baghdad taken. South Asia: 602, 1206, or 608, 1211 (two ways to count Delhi's start); 625, about 1228, Multan taken. Southeast Asia: 1297, Malik al-Salih dies; 806, 1403, Malacca first named. Museum record beside each. Multan and Baghdad are about thirty years apart; my sources state no link. Draft: Delhi began in 1206. Revised: 1206 or 1211, as the Delhi record gives both."
+    comment: "Strong. Doubt and its reason are visible, two layers are compared without a cause, and one revision is shown."
 rubric:
   - criterion: Layers
     look: "Everything is on one line."
@@ -64,4 +64,4 @@ rubric:
     strong: "I revised one claim and can say why."
 paper: "Turn a sheet sideways, draw three lines, label each with a region, and mark years in order from left to right."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

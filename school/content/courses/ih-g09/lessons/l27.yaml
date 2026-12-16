@@ -9,7 +9,7 @@ outcome:
   can: explain how place, trade and rule connected in Malacca, keeping uncertain dates uncertain
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: strait, term: strait, plain: "a narrow stretch of sea between two lands" }
   - { id: monsoon, term: monsoon, plain: "winds that change direction with the season" }
@@ -23,14 +23,14 @@ steps:
     blocks:
       - type: story
         text: |
-          A pupil hears that a Portuguese visitor wrote in high praise of one port, Malacca. She asks, "Why there, and not somewhere else along the coast?"
+          A pupil hears that a Portuguese writer wrote in high praise of one port, Malacca. She asks, "Why there, and not somewhere else along the coast?"
       - type: choice
         id: predict
         evidence: predict
         prompt: What might help a port to grow?
         options:
           - { id: both, text: "A useful position, and rules that traders can work with.", correct: true, feedback: "Keep this idea and test it against the record." }
-          - { id: place, text: "A good position, which is enough on its own.", feedback: "A good spot helps. Ask also how traders were treated there." }
+          - { id: place, text: "A good position on the sea, which is enough on its own.", feedback: "A good spot helps. Ask also how traders were treated there." }
           - { id: ruler, text: "A strong ruler, who can make any spot a great port.", feedback: "Rule matters, but ships also need a place worth stopping at." }
         unsure: "What would make a captain choose one harbour over another?"
         hint: "Think about the sea and about the people on land."
@@ -41,7 +41,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Dates first. The Encyclopaedia of Islam, in the museum's record, calls Malacca's origins obscure. It gives about 802 to 803 AH, about 1400 CE, as a plausible founding date. The first reference that can be checked is from October 1403, in Chinese court records. Another museum record says a prince, Paramesvara, founded it in the mid-1390s.
+          Dates first. The Encyclopaedia of Islam, in the museum's record, calls Malacca's origins obscure. It gives about 802 to 803 AH, about 1400 CE, as a plausible founding date. The first reference that can be checked is from October 1403, in Chinese court records, which the school has not checked. Another museum record says a prince, Paramesvara, founded it in the mid-1390s.
 
           Malacca lay on the narrow *strait* where ships passed between China and India, and where the *monsoon* wind systems met.
       - type: gloss
@@ -52,7 +52,7 @@ steps:
         asset: ih-g09-u7-strait
       - type: text
         text: |
-          Rule mattered too. Malacca sought China's backing. Four *harbour masters* each stood for a group of foreign merchants. Large ships paid a set customs charge of 6 in every 100 parts of the cargo's value. By the middle of the 15th century there were written laws, including a sea code.
+          Rule mattered too. Malacca sought China's backing. Four *harbour masters* each stood for a group of foreign merchants. The record mentions a flat customs rate on large ships: 6 in every 100 parts of the cargo's value. It does not say this covered every merchant or all goods. By the middle of the 15th century there were written laws, including a sea code.
 
           In 1511 the Portuguese took the city.
       - type: gloss
@@ -61,7 +61,7 @@ steps:
         title: Voices about Malacca
         source: "w:museum-records"
         text: |
-          The Portuguese traveller Tomé Pires, who visited in 1510, wrote that no trading port as large was known. The record also says Malay became the shared language of ports in the islands, because its speakers acted as go-betweens and it was easy to learn.
+          Tomé Pires, a Portuguese writer who later lived in Malacca, wrote that no trading port as large was known. The record also says Malay became the shared language of ports in the islands, because its speakers acted as go-betweens and it was easy to learn.
       - type: example
         title: A worked example
         setup: "Question: how could the harbour masters help trade?"
@@ -83,7 +83,7 @@ steps:
           - { id: rule, label: "How it was run" }
         items:
           - { id: i1, text: "Ships between China and India passed through the strait.", category: place, feedback: "This is about where the city lay." }
-          - { id: i2, text: "Large ships paid a set customs charge.", category: rule, feedback: "A charge is set by those who run the port." }
+          - { id: i2, text: "The record mentions a set customs charge on large ships.", category: rule, feedback: "A charge is set by those who run the port." }
           - { id: i3, text: "Monsoon wind systems met there.", category: place, feedback: "Winds belong to the place." }
           - { id: i4, text: "A sea code set out a captain's powers.", category: rule, feedback: "A code is a set of written rules." }
         hint: "Ask whether people could have decided it."

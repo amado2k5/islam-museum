@@ -9,7 +9,7 @@ outcome:
   can: keep a disputed date visible, saying where each day comes from and which one the evidence shown supports
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: disputed, term: disputed date, plain: "a date on which sources, or parts of one record, do not agree" }
   - { id: field, term: date field, plain: "the place in a database entry where the date is stored" }
@@ -42,7 +42,7 @@ steps:
         text: |
           The battle of Ayn Jalut was fought in Ramadan 658 AH between a Mongol army and the Mamluk army of Egypt. The museum's record on it does not agree with itself.
 
-          Its *date field* says Friday, the fifteenth of Ramadan. Its own review *note* says that the Arabic phrase in the source, the historian al-Suyuti, in fact means the twenty-fifth. The Encyclopaedia of Islam also gives Friday, the twenty-fifth, which it matches with 3 September 1260 CE.
+          Its *date field* says Friday, the fifteenth of Ramadan. Its own review *note* says that the Arabic phrase in the source, the historian al-Suyuti, in fact means the twenty-fifth. The Encyclopaedia of Islam also gives Friday, the twenty-fifth, which it matches with 3 September 1260 CE, a converted day.
 
           So these are not two witnesses of equal weight. On what the record shows, the note and the encyclopaedia give 25 Ramadan, and the 15 in the field is under review.
 
@@ -57,7 +57,7 @@ steps:
         title: "A worked example: a sentence for a museum card"
         setup: "You must put one line about the day of Ayn Jalut on a museum card."
         moves:
-          - { label: Give the supported day, text: "25 Ramadan 658 AH, which is 3 September 1260 CE." }
+          - { label: Give the supported day, text: "25 Ramadan 658 AH (3 September 1260 CE, converted)." }
           - { label: Say what supports it, text: "The record's review note and the Encyclopaedia of Islam." }
           - { label: Flag the entry, text: "The record's date field still reads 15 and is under review." }
       - type: more
@@ -105,27 +105,27 @@ steps:
     blocks:
       - type: story
         text: |
-          The museum's record on Ghazan, a Mongol ruler who became Muslim, reports the year 694 AH from al-Suyuti. It also says that a book called Shadharat al-Dhahab places the report under 695 AH.
+          The museum's record on Ghazan, a Mongol ruler who became Muslim, reports the year 694 AH from al-Suyuti. It also says that Ibn al-Imad's book Shadharat al-Dhahab places the report under 695 AH.
       - type: choice
         id: ghazan
         evidence: independent
         prompt: Which timeline label handles this best?
         options:
           - { id: both, text: "694 AH (al-Suyuti); Shadharat places it under 695.", correct: true, feedback: "Yes. Both years stay, each with its source." }
-          - { id: one, text: "694 AH, with no further comment.", feedback: "The second year vanishes, so the reader cannot check it." }
-          - { id: blank, text: "Leave the event off until the books agree.", feedback: "The record still reports the event. Show it and its doubt." }
+          - { id: one, text: "694 AH only, with no further comment on it.", feedback: "The second year vanishes, so the reader cannot check it." }
+          - { id: blank, text: "Leave the event off the line until the books agree.", feedback: "The record still reports the event. Show it and its doubt." }
         unsure: "What would a later reader need in order to check both years?"
         hint: "Ask whether the label shows each year and where it comes from."
         retry:
           prompt: "An invented record says a letter arrived in spring, according to one diary, and in summer, according to another. Which label is best?"
           options:
             - { id: both, text: "Spring or summer: the two diaries differ.", correct: true, feedback: "Yes. It names the difference and its cause." }
-            - { id: mid, text: "Late spring, to settle it.", feedback: "Neither diary says late spring. This splits the difference." }
-            - { id: first, text: "Spring, as the first diary read.", feedback: "The order in which you read them is not a reason." }
+            - { id: mid, text: "Late spring, a fair middle point.", feedback: "Neither diary says late spring. This splits the difference." }
+            - { id: first, text: "Spring, since that diary was read first.", feedback: "The order in which you read them is not a reason." }
 recall:
-  - { id: ih-g09.u1.l2.r1, q: "How does the museum's record on Ayn Jalut disagree with itself?", a: "Its date field says 15 Ramadan 658. Its review note says the source's phrase means the 25th, which agrees with the Encyclopaedia of Islam (3 September 1260). The field's 15 is under review." }
+  - { id: ih-g09.u1.l2.r1, q: "How does the museum's record on Ayn Jalut disagree with itself?", a: "Its date field says 15 Ramadan 658. Its review note says the source's phrase means the 25th, which agrees with the Encyclopaedia of Islam (3 September 1260 CE, converted). The field's 15 is under review." }
   - { id: ih-g09.u1.l2.r2, q: "Why not split the difference between two dates?", a: "It invents a date that nothing gives and hides the question." }
 paper:
   title: Without a screen
   text: |
-    Write two columns headed "Where it comes from" and "Which day". Add the record's date field (15 Ramadan 658), its review note (the source's phrase means 25) and the Encyclopaedia of Islam (25, matched with 3 September 1260). Under the table, write one sentence for a museum card that gives the supported day and says what is still under review.
+    Write two columns headed "Where it comes from" and "Which day". Add the record's date field (15 Ramadan 658), its review note (the source's phrase means 25) and the Encyclopaedia of Islam (25, matched with 3 September 1260 CE, converted). Under the table, write one sentence for a museum card that gives the supported day and says what is still under review.

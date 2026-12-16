@@ -9,7 +9,7 @@ outcome:
   can: order the founding of the Ayyubid dynasty and its end in Egypt, naming the accounts used
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: dynasty, term: dynasty, plain: "a line of rulers from one family" }
   - { id: vizier, term: vizier, plain: "a chief minister who serves a ruler" }
@@ -47,7 +47,7 @@ steps:
         term: vizier
       - type: text
         text: |
-          Egypt was then ruled by the Fatimid caliphs. In 1169 CE Salah al-Din became *vizier* of Egypt. In 1171 CE he ended the Fatimid caliphate and had Egypt recognise the Abbasid caliph in Baghdad again. In 1187 CE he recovered Jerusalem.
+          Egypt was then ruled by the Fatimid caliphs. In 1169 CE Salah al-Din became *vizier* of Egypt. In 1171 CE he ended the Fatimid caliphate and had Egypt recognise the Abbasid caliph in Baghdad again. In 1187 CE he took Jerusalem, ending Frankish rule there.
 
           The museum's records give two Hijri years near this point. The Encyclopaedia of Islam gives 566 AH, 1171 CE, for the end of the Fatimid caliphate. Al-Maqrizi puts Salah al-Din's taking of the kingdom of Egypt at 567 AH. We keep both.
       - type: figure
@@ -55,13 +55,13 @@ steps:
         state: before
       - type: text
         text: |
-          Al-Maqrizi says Ayyubid rule in Egypt ended in 648 AH, after eight rulers. The record gives this as 1250 CE, a year worked out from the Hijri date.
+          Al-Maqrizi says Ayyubid rule in Egypt ended in 648 AH, after eight rulers. The record gives this as about 1250 CE, converted from the Hijri date.
       - type: example
         title: A worked example, using our own steps
         setup: "Place three events in order."
         moves:
           - { label: Name each event, text: "Vizier of Egypt; end of the Fatimid caliphate; end of Ayyubid rule in Egypt." }
-          - { label: Add the dates, text: "1169 CE; 1171 CE; 1250 CE." }
+          - { label: Add the dates, text: "1169 CE; 1171 CE; about 1250 CE (converted)." }
           - { label: Say what each date shows, text: "First an office, then a change of rule, then an ending in one country." }
       - type: more
         title: Where these accounts come from
@@ -80,10 +80,10 @@ steps:
         items:
           - { id: vizier, text: "Salah al-Din becomes vizier of Egypt." }
           - { id: fatimid, text: "Salah al-Din ends the Fatimid caliphate." }
-          - { id: jerusalem, text: "Salah al-Din recovers Jerusalem (1187 CE)." }
+          - { id: jerusalem, text: "Salah al-Din takes Jerusalem (1187 CE)." }
           - { id: end, text: "Ayyubid rule in Egypt ends (648 AH)." }
         orders: [[vizier, fatimid, jerusalem, end]]
-        why: "The dates are 1169, 1171, 1187 and 1250 CE. The last one is worked out from 648 AH."
+        why: "The dates are 1169, 1171 and 1187 CE, then about 1250 CE, converted from 648 AH."
         hint: "Find the two events about the start of his power before the later ones."
 
   - id: transfer
@@ -117,9 +117,9 @@ steps:
 
 recall:
   - { id: ih-g09.u3.l9.r1, q: "What did Salah al-Din do in 1169 and in 1171 CE?", a: "In 1169 he became vizier of Egypt. In 1171 he ended the Fatimid caliphate and had Egypt recognise the Abbasid caliph again." }
-  - { id: ih-g09.u3.l9.r2, q: "When does al-Maqrizi say Ayyubid rule in Egypt ended?", a: "In 648 AH, which the museum's record gives as 1250 CE." }
+  - { id: ih-g09.u3.l9.r2, q: "When does al-Maqrizi say Ayyubid rule in Egypt ended?", a: "In 648 AH, which the museum's record gives as about 1250 CE, converted." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a line down a page. Mark 1169, 1171, 1187 and 1250 CE from top to bottom. Beside each, write what happened. Circle the one worked out from a Hijri year, and note that the spaces between marks are not to scale.
+    Draw a line down a page. Mark 1169, 1171, 1187 and about 1250 CE from top to bottom. Beside each, write what happened. Circle the one worked out from a Hijri year, and note that the spaces between marks are not to scale.

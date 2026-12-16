@@ -9,7 +9,7 @@ outcome:
   can: mark a converted year as approximate and say which year the source itself gave
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: given, term: given date, plain: "the date as the source itself states it" }
   - { id: converted, term: converted date, plain: "a date worked out from the given one, in another calendar" }
@@ -42,7 +42,7 @@ steps:
         text: |
           The Hijri (AH) calendar follows the moon, so its year is shorter than a CE year, and the two do not start on the same day. One year of either calendar usually touches two years of the other.
 
-          The museum shows this. Its record of Iltutmish, a sultan of Delhi, gives a birth year of 1192 CE, notes that 1192 covers parts of both 588 and 589 AH, and so builds no single AH year.
+          So a year alone, with no month or day, may not settle which single year it matches in the other calendar. The method of conversion and the calendar used (Julian or Gregorian for CE) matter too.
 
           So keep two things apart. The *given date* is what the source states. The *converted date* is our calculation, or the museum's. Mark it as *approximate* with a word such as "about", unless the day and month are known well enough to convert exactly.
 
@@ -95,8 +95,8 @@ steps:
         prompt: A source gives only the year 447 AH. Which entry is honest?
         options:
           - { id: year, text: "447 AH (about 1055 CE, converted).", correct: true, feedback: "Yes. It keeps the given year and shows the calculation as approximate." }
-          - { id: day, text: "1 January 1055 CE.", feedback: "No day was given. This invents one." }
-          - { id: only, text: "1055 CE.", feedback: "The given year and the fact of conversion have both disappeared." }
+          - { id: day, text: "447 AH, on 1 January 1055 CE.", feedback: "No day was given. This invents one." }
+          - { id: only, text: "1055 CE, with no other note.", feedback: "The given year and the fact of conversion have both disappeared." }
         unsure: "Which entry says nothing more than the source and an honest calculation?"
         hint: "Check each entry for detail the source did not give."
   - id: transfer
@@ -112,18 +112,18 @@ steps:
         prompt: A pupil writes "Iltutmish took Multan in 1228, the exact year in every calendar." What is the best correction?
         options:
           - { id: mark, text: "\"625 AH (about 1228 CE, converted).\"", correct: true, feedback: "Yes. It shows the AH year and marks the CE year as worked out." }
-          - { id: drop, text: "\"Iltutmish took Multan.\"", feedback: "Dropping the date loses information the record does give." }
-          - { id: swap, text: "\"1228 AH (625 CE).\"", feedback: "This puts the two numbers in the wrong calendars." }
+          - { id: drop, text: "\"Iltutmish took Multan in his reign.\"", feedback: "Dropping the date loses information the record does give." }
+          - { id: swap, text: "\"1228 AH (about 625 CE, converted).\"", feedback: "This puts the two numbers in the wrong calendars." }
         unsure: "Which year does the record link to AH, and which to CE?"
         hint: "Keep both numbers with their labels and show which was worked out."
         retry:
           prompt: "A pupil writes: \"Al-Suyuti says the Nizamiyya was finished in 1067 CE.\" What is the best correction?"
           options:
             - { id: mark, text: "He gives 459 AH; about 1067 CE is the conversion.", correct: true, feedback: "Yes. It puts each number with the one who produced it." }
-            - { id: keep, text: "Keep it, since the two years are equal.", feedback: "The years match only approximately, and the source used AH." }
-            - { id: none, text: "Say that nothing is known about the date.", feedback: "The record gives a year. Say it with its calendar." }
+            - { id: keep, text: "Keep it, since 459 AH and 1067 CE are equal.", feedback: "The years match only approximately, and the source used AH." }
+            - { id: none, text: "Say that nothing at all is known about its date.", feedback: "The record gives a year. Say it with its calendar." }
 recall:
-  - { id: ih-g09.u1.l3.r1, q: "Why can one CE year not always be turned into one AH year?", a: "AH years are shorter and start on different days, so one CE year can touch two AH years, as 1192 touches 588 and 589." }
+  - { id: ih-g09.u1.l3.r1, q: "Why can one CE year not always be turned into one AH year?", a: "AH years are shorter and start on different days, so one CE year usually touches two AH years." }
   - { id: ih-g09.u1.l3.r2, q: "How do you write a converted year honestly?", a: "Keep the given year with its calendar and add the other as approximate and converted, for example 459 AH (about 1067 CE, converted)." }
 paper:
   title: Without a screen

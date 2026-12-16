@@ -9,7 +9,7 @@ outcome:
   can: "place the conquest of Sindh in time, name who the accounts say led it, and state how sure the date is"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: dynasty, term: dynasty, plain: "a line of rulers from one house who follow one another" }
   - { id: derived, term: derived date, plain: "a date worked out from other information, not read directly in an old account" }
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Sindh is a region of South Asia. A museum card about its rulers gives 712 CE as the year their rule ended. Beside the year are two marks: tradition and derived. A pupil wants to copy the year onto a timeline.
+          Sindh is a region of South Asia. A museum card about its rulers gives about 712 CE as the year their rule ended. Beside the year are two marks: tradition and derived. A pupil wants to copy the year onto a timeline.
       - type: choice
         id: predict
         evidence: predict
@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The museum's record says that before the Arab conquest, Sindh had Hindu rulers known as the Brahmin *dynasty*. The card about them is a *draft card*: its sources are not yet checked on the page. It gives their years as 631 to 712 CE, marked as tradition and *derived*.
+          The museum's record says that before the Arab conquest, Sindh had Hindu rulers known as the Brahmin *dynasty*. The card about them is a *draft card*: its sources are not yet checked on the page. It gives their years as about 631 to 712 CE, marked as tradition and *derived*. We have not checked either year.
 
           The record cites the historian al-Baladhuri, who names the last king Dahir and places him at al-Rur, on the river Mehran. It says his state ended with the conquests of Muhammad ibn al-Qasim al-Thaqafi, in the time of the caliph al-Walid ibn Abd al-Malik.
       - type: gloss
@@ -67,12 +67,12 @@ steps:
         setup: "Write one timeline entry that does not claim too much."
         moves:
           - { label: What, text: "The end of the Brahmin dynasty in Sindh, by Muhammad ibn al-Qasim's conquest." }
-          - { label: When, text: "712 CE, marked tradition and derived." }
+          - { label: When, text: "About 712 CE, marked tradition and derived." }
           - { label: Who says so, text: "A draft card in the museum's record. It is our own choice to write this on the line." }
       - type: more
         title: A second doubt
         text: |
-          The record's page on the city of Multan gives 712 CE in its summary for the conquest. Further down, the same page says that this date needs an additional source. Keep both statements in mind.
+          The record's page on the city of Multan gives 712 CE (a converted year) in its summary for the conquest. Further down, the same page says that this date needs an additional source. Keep both statements in mind.
         source: "w:museum-records"
       - type: safety
         title: War and death
@@ -137,9 +137,9 @@ steps:
 
 recall:
   - { id: ih-g09.u6.l21.r1, q: "What do the accounts in this lesson say ended the Brahmin dynasty's rule in Sindh?", a: "The conquests of Muhammad ibn al-Qasim al-Thaqafi, in which Dahir was killed, according to the accounts the record cites." }
-  - { id: ih-g09.u6.l21.r2, q: "How sure is the year 712 CE in the museum's record?", a: "It is marked tradition and derived on a draft card, and the Multan page says the date needs an additional source." }
+  - { id: ih-g09.u6.l21.r2, q: "How sure is the year, about 712 CE, in the museum's record?", a: "It is marked tradition and derived on a draft card, and the Multan page says the date needs an additional source." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a short line. Mark 712 CE and write the event. Under it write two words that show how sure the year is, and who says so. Then add one thing you would want to check before calling the date firm.
+    Draw a short line. Mark about 712 CE and write the event. Under it write two words that show how sure the year is, and who says so. Then add one thing you would want to check before calling the date firm.

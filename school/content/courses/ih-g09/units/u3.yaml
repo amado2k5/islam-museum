@@ -4,15 +4,15 @@ slug: unit-3
 title: "Egypt and Syria: Ayyubids and Mamluks"
 question: How did soldiers of slave origin come to rule?
 intro: |
-  Cairo saw a new dynasty, then soldiers who had been bought as slaves took power, and later an Abbasid caliph lived there without ruling. In this unit you put events in order, compare what different writers say and keep a title apart from the power to rule.
+  Cairo saw a new dynasty, then soldiers who had been bought as slaves took power, and later Abbasid caliphs lived there with a title but, in general, without the power to rule. In this unit you put events in order, compare what different writers say and keep a title apart from the power to rule.
 lessons: [ih-g09.u3.l9, ih-g09.u3.l10, ih-g09.u3.l11, ih-g09.u3.l12]
 likely_error: "Thinking that the Abbasid caliph in Cairo ruled Egypt."
 repair: "A title and the power to rule are different. Ask who decided, and who could install or remove whom."
 summary_points:
-  - "The museum's records date the Ayyubid dynasty in Egypt from 1171 CE to 1250 CE, the end year worked out from 648 AH."
+  - "The museum's records date the Ayyubid dynasty in Egypt from 1171 CE to about 1250 CE, the end year converted from 648 AH."
   - "In the records, a mamluk was a soldier bought as a slave; some rose to command or rule, which does not make slavery good."
   - "In 648 AH Turanshah was killed, Shajar al-Durr was made sultana and later ceded the sultanate to Aybak; the accounts add different details."
-  - "In Cairo the Abbasid caliphs held a title under Mamluk sultans, who held the power to rule."
+  - "In Cairo the Abbasid caliphs held a title under Mamluk sultans, who in general held the power to rule."
 key_visual: ih-g09-u3-two-roles
 handout:
   title: Role card
@@ -33,7 +33,7 @@ investigation:
           title: What the museum's records say
           source: "w:museum-records"
           text: |
-            The Mamluk Sultanate ruled Egypt, Syria and the Hijaz from about 1250 to 1517 CE, from Cairo, and was headed by a sultan. In 659 AH al-Mustansir came to Sultan Baybars and was given the oath of allegiance as caliph. The record of the Abbasid caliphs in Cairo, from 1261 to 1517 CE, calls them caliphs without power to rule, installed and removed by the sultan, under Mamluk protection.
+            The Mamluk Sultanate ruled Egypt, Syria and the Hijaz from about 1250 (converted) to 1517 CE, from Cairo, and was headed by a sultan. In 659 AH al-Mustansir came to Sultan Baybars and was given the oath of allegiance as caliph. The record of the Abbasid caliphs in Cairo, from about 1261 to 1517 CE (converted), calls them caliphs without power to rule, installed and removed by the sultan, under Mamluk protection. This is a short description; it may not fit every caliph or moment.
         - type: sort
           id: facts
           evidence: guided
@@ -77,7 +77,7 @@ investigation:
           id: cards
           prompt: "Write the two cards: title, what the record says the person could do, and one thing it does not say. End with one sentence on title and power."
           model: |
-            Sultan: headed the state ruling from Cairo; could install and remove the caliph; not said here: what each sultan thought of the caliph. Caliph: Abbasid title, given an oath of allegiance; no power to rule; not said here: how he spent his days. Sentence: the caliph held the title while the sultan held the power to rule.
+            Sultan: headed the state ruling from Cairo; could install and remove the caliph; not said here: what each sultan thought of the caliph. Caliph: Abbasid title, given an oath of allegiance; described as without power to rule; not said here: how he spent his days. Sentence: in general the caliph held the title while the sultan held the power to rule.
           criteria:
             - "Each card gives only what the text above says."
             - "Each card names one thing not said."
@@ -87,9 +87,9 @@ investigation:
           evidence: independent
           prompt: "A classmate writes, \"The Cairo caliph ruled Egypt.\" Which correction fits the records?"
           options:
-            - { id: fix, text: "He held the caliph's title, while the sultan held the power to rule.", correct: true, feedback: "Yes. It keeps title and power apart." }
-            - { id: none, text: "He was not a caliph at all, since he had no power to rule.", feedback: "The record calls him caliph. Lacking power does not remove the title." }
-            - { id: equal, text: "He shared the rule equally with the sultan, each taking half.", feedback: "The record says the caliphs had no power to rule." }
+            - { id: fix, text: "He held the caliph's title; in general the sultan held the power.", correct: true, feedback: "Yes. It keeps title and power apart." }
+            - { id: none, text: "He held no real title, since the sultan installed him.", feedback: "The record calls him caliph. Who installs a person does not remove the title." }
+            - { id: equal, text: "He ruled jointly with the sultan, as the oath shows.", feedback: "An oath of allegiance does not show shared rule, and the record describes the caliphs as without power to rule." }
           unsure: "What did the record say the sultan could do to the caliph?"
           hint: "Separate the name of office from the ability to decide."
           retry:
@@ -117,8 +117,8 @@ checks:
         prompt: "According to al-Maqrizi as reported in the unit, what happened after Aybak married Shajar al-Durr?"
         options:
           - { id: ceded, text: "She gave up the sultanate to him.", correct: true, feedback: "Yes. She ceded it." }
-          - { id: shared, text: "The two ruled together as equals for years.", feedback: "The account says she ceded the sultanate, not that they shared it." }
-          - { id: syria, text: "She moved to Syria to rule there instead.", feedback: "The account says the people of Syria refused her, and nothing of a move." }
+          - { id: shared, text: "She ruled beside him until her death.", feedback: "The account says she ceded the sultanate, not that they shared it." }
+          - { id: syria, text: "She ruled on until Syria accepted her.", feedback: "Al-Maqrizi says the people of Syria refused to accept her, and that she ceded the sultanate." }
         unsure: "Which word in the lesson means giving up an office?"
         hint: "Ask what the marriage was followed by for the office she held."
       - id: ih-g09.u3.ca.2
@@ -129,8 +129,8 @@ checks:
         prompt: "In these records, what is a mamluk?"
         options:
           - { id: bought, text: "A soldier bought as a slave who served a master.", correct: true, feedback: "Yes. This is how the lesson's records use the word." }
-          - { id: volunteer, text: "A free volunteer who joined an army for pay.", feedback: "The records speak of people who were bought." }
-          - { id: king, text: "The title of every ruler who governed Cairo.", feedback: "The word names a kind of soldier; a ruler was called sultan." }
+          - { id: volunteer, text: "A soldier hired for pay to serve a master.", feedback: "The records speak of people who were bought." }
+          - { id: king, text: "A commander who had been chosen as ruler.", feedback: "Some mamluks rose to rule, but the word names soldiers bought as slaves." }
         unsure: "How did Baybars first come into a master's service?"
         hint: "Recall how the people in lesson 10 began."
       - id: ih-g09.u3.ca.3
@@ -169,8 +169,8 @@ checks:
         prompt: "Invented case. A coin names a \"Prince of the Coast\". Another record says officials made all decisions there and could choose the prince. What can you say?"
         options:
           - { id: both, text: "A prince held that title; the officials held the deciding power.", correct: true, feedback: "Yes. A name on a coin shows a title, and the other record shows who decided." }
-          - { id: coin, text: "The prince governed, because coins carry the ruler's name.", feedback: "A name on a coin alone does not show who decided." }
-          - { id: fake, text: "There was no prince, because the officials made the decisions.", feedback: "The coin names one. Power and title are separate." }
+          - { id: coin, text: "The prince decided, and officials carried it out.", feedback: "The second record says the officials made the decisions." }
+          - { id: fake, text: "Officials chose him, so the coin's title is false.", feedback: "A title given by others is still a title." }
         unsure: "What does each of the two records tell you?"
         hint: "Before saying who ruled, ask who decided and who chose whom."
   b:
@@ -185,8 +185,8 @@ checks:
         prompt: "Which event did Salah al-Din carry out in 1171 CE?"
         options:
           - { id: fatimid, text: "He ended the Fatimid caliphate.", correct: true, feedback: "Yes. He had become vizier in 1169." }
-          - { id: vizier, text: "He first became vizier of Egypt.", feedback: "That was 1169, two years earlier." }
-          - { id: jerusalem, text: "He recovered Jerusalem.", feedback: "That was 1187." }
+          - { id: vizier, text: "He became the vizier of Egypt.", feedback: "That was 1169, two years earlier." }
+          - { id: jerusalem, text: "He took the city of Jerusalem.", feedback: "That was 1187." }
         unsure: "Which event came just after he became vizier?"
         hint: "Recall the order: office first, then a change of rule."
       - id: ih-g09.u3.cb.2
@@ -217,18 +217,18 @@ checks:
       - id: ih-g09.u3.cb.4
         goal: ih-g09.u3.o12
         kind: apply
-        rationale: "Sorting title from power, from lesson 12, in a new invented setting."
+        rationale: "Sorting title from power, from lesson 12, applied to the record of the earlier Abbasids."
         type: sort
-        prompt: "Invented case. In a club, a \"President\" opens meetings. A founder picks the president, can dismiss her and decides all rules. Sort each sentence."
+        prompt: "The museum's record, following the Encyclopaedia of Islam, says that from about 945 CE (converted) until 1258 the Abbasid caliphs in Baghdad, with one exception, kept only a nominal (in name) authority while others held real power. Sort each sentence by what it can rest on."
         categories:
-          - { id: title, label: "Shows a title" }
-          - { id: power, label: "Shows power to decide" }
+          - { id: rests, label: "Rests on that statement" }
+          - { id: beyond, label: "Goes further than it" }
         items:
-          - { id: name, text: "She is called President.", category: title, feedback: "A name of office." }
-          - { id: rules, text: "The founder decides all the rules.", category: power, feedback: "Deciding rules is power." }
-          - { id: dismiss, text: "The founder can dismiss the president.", category: power, feedback: "Being able to remove someone shows power." }
-          - { id: badge, text: "The programme prints the word President under her name.", category: title, feedback: "A printed word names the office." }
-        hint: "Ask whether each sentence names an office or shows what someone can do."
+          - { id: name, text: "In most of those years, the title and the real power were held apart.", category: rests, feedback: "The statement contrasts authority in name with real power." }
+          - { id: except, text: "The description allows for an exception among the caliphs.", category: rests, feedback: "The words are \"with one exception\"." }
+          - { id: every, text: "No caliph in those centuries ever decided anything.", category: beyond, feedback: "The statement names an exception and speaks generally." }
+          - { id: cairo, text: "The same was true, for the same reasons, of every caliph in Cairo.", category: beyond, feedback: "The statement is about Baghdad. Cairo needs its own evidence." }
+        hint: "Check the place, the years and how wide each sentence is."
       - id: ih-g09.u3.cb.5
         goal: transfer
         kind: apply
@@ -236,10 +236,10 @@ checks:
         type: choice
         prompt: "Invented case. A letter begins \"By order of the King\". Another record says a minister writes every letter and the king agrees to whatever he is told. Who most clearly held the power to decide?"
         options:
-          - { id: minister, text: "The minister, on these two records.", correct: true, feedback: "Yes. The second record shows who decided, while the letter shows the title used." }
-          - { id: king, text: "The king, since the letter says the order is his.", feedback: "The letter shows the name used, not who made the decision." }
-          - { id: neither, text: "Neither, since a title never tells us anything.", feedback: "Titles tell us the office. Here another record shows the deciding." }
+          - { id: minister, text: "The minister, going by these two records.", correct: true, feedback: "Yes. The second record shows who decided, while the letter shows the title used." }
+          - { id: king, text: "The king, because he agrees before each letter goes.", feedback: "The record says he agrees to whatever he is told, so agreeing is not deciding." }
+          - { id: neither, text: "Neither, as the two records cannot be compared.", feedback: "They can be: one shows the title used, the other who decides." }
         unsure: "Which record says who makes the choices?"
         hint: "Ask which record reports a decision being made."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: say what a figure in an old account can show and what it cannot
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: figure, term: figure, plain: "a number given for something, such as the size of an army" }
   - { id: estimate, term: estimate, plain: "a number someone works out or judges, not one counted one by one" }
@@ -44,14 +44,14 @@ steps:
     blocks:
       - type: text
         text: |
-          For Ayn Jalut, the Encyclopaedia of Islam reports that the *figures* differ. The Syriac and Arabic texts of Bar-Hebraeus give the Mamluks 120,000 men and the Mongols 10,000 horsemen. Rashid al-Din speaks of only a few thousand.
+          For Ayn Jalut, the Encyclopaedia of Islam reports that the *figures* differ. The Syriac and Arabic texts of Bar-Hebraeus give the Mamluks 120,000 men and the Mongols 10,000 horsemen. Rashid al-Din speaks of only a few thousand, and the record does not say which force he means, so we cannot set it directly against either figure.
 
           For Baghdad, al-Suyuti, as the museum's record reports him, says the Tatars were 200,000 and puts the dead at more than a million.
 
           For Hulegu's earlier campaign, the encyclopedia takes from Barthold a figure of about 129,000 men levied from the armies of the empire. That is an *estimate* about gathering troops, not a count of one battle.
       - type: text
         text: |
-          The record gives these numbers with their givers. It does not say how any of them counted.
+          The record gives these numbers with their givers. It does not say how any of them counted, and the school has not checked the original books.
 
           Our own use: we repeat each number with its giver, which is to *attribute* it, and we do not average them.
       - type: more
@@ -69,7 +69,7 @@ steps:
         setup: "You meet the figure of 120,000 Mamluks."
         moves:
           - { label: Who, text: "It is given in texts of Bar-Hebraeus." }
-          - { label: Compare, text: "Rashid al-Din speaks of only a few thousand." }
+          - { label: Compare, text: "Rashid al-Din's few thousand names no force here. Check what each number counts." }
           - { label: Say what it shows, text: "One account gave a very large number. It does not show how many were there." }
 
   - id: try
@@ -115,14 +115,14 @@ steps:
     blocks:
       - type: story
         text: |
-          An invented case: a village newsletter says 5,000 people came to a fair. A steward's note says about 800 came through the gate. A visitor says the field was packed.
+          An invented case: a village newsletter says 5,000 people came to a fair. A steward's note says about 800 came through the main gate, and does not say whether there were other ways in.
       - type: choice
         id: fair
         evidence: independent
         prompt: Which report is most careful?
         options:
-          - { id: give, text: "Give both figures with their sources, and note they differ.", correct: true, feedback: "Yes. It reports each figure and leaves the question open." }
-          - { id: big, text: "Report 5,000, because a printed figure is the safer one.", feedback: "Printing does not check a number, and it drops the steward's note." }
+          - { id: give, text: "Give both with sources, and say they may count different things.", correct: true, feedback: "Yes. One gate may not be the whole crowd, so check what each number counts first." }
+          - { id: big, text: "Report 5,000, because a printed figure is the safer one.", feedback: "Printing does not check a number, and this drops the steward's note." }
           - { id: mid, text: "Report 2,900, the middle of the two numbers.", feedback: "No one gave that number, so it has no source." }
         reason:
           prompt: What would help most to check the crowd's size?
@@ -146,4 +146,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw a table with three columns headed Figure, Who gives it, and What it cannot show. Fill rows for 120,000 Mamluks (texts of Bar-Hebraeus), a few thousand (Rashid al-Din) and more than a million dead (al-Suyuti). Then write one careful sentence about one row.
+    Draw a table with three columns headed Figure, Who gives it, and What it cannot show. Fill rows for 120,000 Mamluks (texts of Bar-Hebraeus), a few thousand (Rashid al-Din, force not stated) and more than a million dead (al-Suyuti). Then write one careful sentence about one row.

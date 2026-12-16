@@ -9,7 +9,7 @@ outcome:
   can: "describe what the record shows of different communities living side by side, and say where it stops"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: pilgrimage, term: pilgrimage, plain: "a journey made to a place for religious reasons" }
   - { id: vassal, term: vassalage, plain: "a state keeping some rule of its own while owing obedience to a stronger ruler" }
@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          At Multan, the record cites Arabic writers about a temple with an image that people of India visited. The geographer Yaqut says the ruler of Multan, whom he calls a man of Quraysh, took most of the offerings. The record gives no century for this description.
+          At Multan, the record cites Arabic writers about a temple with an image that people of India visited. The geographer Yaqut says the ruler of Multan, whom he calls a man of Quraysh, took most of the offerings. Yaqut compiled a geography and quotes an earlier writer, al-Istakhri, on the city. The record does not say when either wrote or when this was so.
 
           In Delhi, early Muslim rulers strengthened and extended old Hindu walls to form their first city, known by an earlier name, Qil'a Ray Pithora. Urdu and Punjabi spell the name Dilli, and the early Muslim spelling was Dihli.
       - type: gloss
@@ -66,7 +66,7 @@ steps:
         ref: "q:49:13"
         teach_heading: What the verse says
         teach: |
-          This verse addresses all people. It says Allah created them male and female and made them nations and tribes so that they may know one another. The noblest in Allah's sight is the best in conduct. Allah is Knower, Aware.
+          This verse addresses all people. It says Allah created them male and female and made them nations and tribes so that they may know one another. In Pickthall's English, the noblest in Allah's sight is the best in conduct. Allah is Knower, Aware.
         applies: |
           Our own step: we take it as a reason to learn about people with care. It does not report what happened in Multan or Delhi, and we do not use it to judge any ruler or community.
       - type: example
@@ -78,7 +78,7 @@ steps:
       - type: more
         title: Names across languages
         text: |
-          The record also says the earliest settlement at Delhi was Indrapat, from the Sanskrit name Indraprastha. A name can last through many changes of rule, but a name alone does not tell you how people lived.
+          An encyclopaedia the record cites names Indrapat, linked with the Sanskrit Indraprastha, as the earliest settlement in the Delhi area. We have not checked this, and it may be debated. A name can last through many changes of rule, but a name alone does not tell you how people lived.
         source: "w:museum-records"
 
   - id: try
@@ -139,7 +139,7 @@ steps:
 
 recall:
   - { id: ih-g09.u6.l24.r1, q: "Give one thing the record shows about communities side by side, and one thing it does not show.", a: "It reports that people of India visited a temple at Multan. It does not show how ordinary neighbours treated one another day by day." }
-  - { id: ih-g09.u6.l24.r2, q: "What does Qur'an 49:13 say nations and tribes are for?", a: "That people may know one another. It also says the noblest in Allah's sight is the best in conduct." }
+  - { id: ih-g09.u6.l24.r2, q: "What does Qur'an 49:13 say nations and tribes are for?", a: "That people may know one another. It also says, in Pickthall's English, that the noblest in Allah's sight is the best in conduct." }
 
 paper:
   title: Without a screen

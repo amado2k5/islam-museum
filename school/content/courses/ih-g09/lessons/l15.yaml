@@ -9,7 +9,7 @@ outcome:
   can: compare two accounts of Ayn Jalut and say where they agree and where they differ
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: vanguard, term: vanguard, plain: "the front part of an army" }
   - { id: compare, term: compare, plain: "to set two things side by side and look for what matches and what does not" }
@@ -47,6 +47,8 @@ steps:
         text: |
           The record's date field says 15 Ramadan and is under review. A note in the record says al-Suyuti's wording means the 25th, which agrees with the Encyclopaedia of Islam.
 
+          The same encyclopaedia, in its entry on Baybars, says Sultan Qutuz distinguished himself in the battle and Baybars fought in the vanguard. So "commanded" and "led the vanguard" may not clash: the record does not say how command was shared.
+
           Our own use: we give 25 Ramadan and do not count 15 as a second account. A slip in copying or reading is not a disagreement between writers.
       - type: more
         title: Where this comes from
@@ -61,8 +63,8 @@ steps:
         setup: "You compare the two accounts on the winner and on the leader."
         moves:
           - { label: Agreement, text: "Both say the Mongol or Tatar side lost." }
-          - { label: Difference, text: "The record's report of al-Suyuti puts Qutuz in command; the article says Baybars commanded." }
-          - { label: Careful line, text: "Say both, and say which account gives which." }
+          - { label: Difference, text: "Al-Suyuti, as reported, has Baybars lead the vanguard under Qutuz; the Ayn Jalut article says Baybars commanded the army." }
+          - { label: Careful line, text: "Say both wordings and their sources. Qutuz was sultan; do not invent how command was shared." }
 
   - id: try
     title: Agree or differ
@@ -89,7 +91,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Sara's idea that one card must be useless goes too far. Accounts can differ on details, such as who commanded. The article says Kitbuga was captured and put to death; another museum record, following Ibn al-Imad, says he fell in the fighting. We keep both and say the records differ.
+          Sara's idea that one card must be useless goes too far. Accounts can differ on details, such as how they describe a leader's role. The article says Kitbuga was captured and put to death; another museum record, following Ibn al-Imad, says he fell in the fighting. We keep both and say the records differ.
       - type: choice
         id: death
         evidence: guided
@@ -133,7 +135,7 @@ steps:
 
 recall:
   - { id: ih-g09.u4.l15.r1, q: "Name one thing the two accounts of Ayn Jalut agree on.", a: "The battle was at Ayn Jalut and the Mongol or Tatar side was defeated." }
-  - { id: ih-g09.u4.l15.r2, q: "Name one difference between the accounts or records.", a: "For example, who commanded the Mamluk army. Museum records also differ on how Kitbuga died." }
+  - { id: ih-g09.u4.l15.r2, q: "Name one difference between the accounts or records.", a: "For example, how Baybars's role is described. Museum records also differ on how Kitbuga died." }
 
 paper:
   title: Without a screen

@@ -9,7 +9,7 @@ outcome:
   can: put events from three regions on separate layers of one timeline without claiming that one caused another
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: timeline, term: timeline, plain: "a line that shows events in the order of their dates" }
   - { id: layer, term: layer, plain: "a separate row of a timeline, for one region or topic" }
@@ -42,7 +42,7 @@ steps:
         text: |
           A layered *timeline* has one time scale and several rows. Each *layer* holds one region. An event's position left to right shows when; its row shows where.
 
-          Look at the drawing. In West Asia, the museum's record has Tughril Beg entering Baghdad in 447 AH (about 1055 CE), and Mongol forces taking Baghdad in 656 AH (1258 CE). In South Asia, Iltutmish takes Multan in 625 AH (about 1228 CE). In Southeast Asia, Malik al-Salih, a ruler of Samudra Pasai in Sumatra, dies in 1297 CE.
+          Look at the drawing. In West Asia, the museum's record has Tughril Beg entering Baghdad in 447 AH (about 1055 CE, converted), and Mongol forces taking Baghdad in 656 AH (about 1258 CE, converted). In South Asia, Iltutmish takes Multan in 625 AH (about 1228 CE, converted). In Southeast Asia, Malik al-Salih, a ruler of Samudra Pasai in Sumatra, dies in 1297 CE.
 
           That last date comes from a different kind of record: it gives no AH year, and the museum's card on him is a draft whose book entry is unchecked. A layer can carry such a warning.
 
@@ -57,10 +57,10 @@ steps:
         asset: ih-g09-u1-timeline
       - type: example
         title: "A worked example: placing one event"
-        setup: "A new card: Alp Arslan's army defeated the Byzantines at Manzikert, 463 AH (about 1071 CE)."
+        setup: "A new card: Alp Arslan's army defeated the Byzantines at Manzikert, 463 AH (about 1071 CE, converted)."
         moves:
           - { label: Which row, text: "Manzikert is in Anatolia, so it goes on the West Asia row." }
-          - { label: Where along, text: "About 1071, just after 1055." }
+          - { label: Where along, text: "About 1071 (converted), after about 1055." }
           - { label: What to write, text: "The AH year, the converted CE year and al-Suyuti as the account." }
       - type: more
         title: Where these dates come from
@@ -95,7 +95,7 @@ steps:
       - type: choice
         id: link
         evidence: guided
-        prompt: "Multan (about 1228) and Baghdad (1258) are thirty years apart on the drawing. Which sentence can the drawing support?"
+        prompt: "Multan (about 1228) and Baghdad (about 1258) are about thirty years apart on the drawing. Which sentence can the drawing support?"
         options:
           - { id: after, text: "Multan was taken before Baghdad was.", correct: true, feedback: "Yes. The drawing shows order in time." }
           - { id: caused, text: "Taking Multan led to the fall of Baghdad.", feedback: "Order is not cause. Nothing here links the two." }

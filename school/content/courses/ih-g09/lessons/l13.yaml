@@ -9,7 +9,7 @@ outcome:
   can: trace the Mongol empire's rise in outline and say which account each step comes from
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: outline, term: outline, plain: "the main steps in order, leaving most details out" }
   - { id: approximate, term: approximate, plain: "close, but not exact" }
@@ -41,9 +41,9 @@ steps:
     blocks:
       - type: text
         text: |
-          The *outline* begins with Genghis Khan, king of the Mongols. Ibn Khaldun, whose account the museum's record follows, says the people he rose among lived beyond the Khita lands, on the borders of China. The founding date, about 1206, is *approximate* and debated.
+          The *outline* begins with Genghis Khan, king of the Mongols. Ibn Khaldun, whose account the museum's record follows, says the people he rose among lived beyond the Khita lands, on the borders of China. The founding date, about 1206, is *approximate*; the museum's record marks it as debated but gives no other date or reason.
 
-          A first advance toward the Middle East, from 1218 to 1221, touched only the north of the Iranian lands. Later, the Great Khan Mongke, who reigned from 1251 to 1259, divided the territories. He gave his brother Hulegu the task of extending control over Persia, Mesopotamia and, if possible, Syria and Egypt.
+          A first advance toward the Middle East, from 1218 to 1221, touched only the north of the Iranian lands; of these, only Khurasan came under real Mongol control. Later, the Great Khan Mongke, who reigned from 1251 to 1259, divided the territories. He gave his brother Hulegu the task of extending control over Persia, Mesopotamia and, if possible, Syria and Egypt.
 
           Hulegu took the fortress of Alamut and pressed on to Baghdad after talks with the caliph broke down.
       - type: text

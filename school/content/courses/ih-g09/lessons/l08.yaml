@@ -9,7 +9,7 @@ outcome:
   can: connect a vizier, a school and dated events, naming the other people in the account
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: vizier, term: vizier, plain: "a chief minister who helps a ruler govern" }
   - { id: madrasa, term: madrasa, plain: "a school or college for study" }
@@ -57,10 +57,10 @@ steps:
         term: jurist
       - type: text
         text: |
-          Ibn al-Jawzi says work began in the month of Dhu al-Hijja 457 AH, and that the remaining riverside houses were demolished to make way for it. The school was completed in 459 AH (about 1067, a converted year). A scholar, Abu Ishaq al-Shirazi, was appointed to teach there. At first he did not attend and went into hiding. Ibn al-Imad reports that a boy asked him how he could teach in a place that had been wrongly taken. Another scholar, Ibn al-Sabbagh, taught instead. People then persuaded al-Shirazi, and Ibn al-Jawzi says he began twenty days later.
+          Ibn al-Jawzi says work began in the month of Dhu al-Hijja 457 AH, and that the remaining riverside houses were demolished to make way for it. The school was completed in 459 AH (about 1067, a converted year). A scholar, Abu Ishaq al-Shirazi, was appointed to teach there. At first he did not attend and went into hiding. Ibn al-Imad, in his book Shadharat al-Dhahab, reports that a boy asked him how he could teach in a place that had been wrongly taken. Another scholar, Ibn al-Sabbagh, taught instead. People then persuaded al-Shirazi, and Ibn al-Jawzi says he began twenty days later.
       - type: text
         text: |
-          Later, in 1091 (484 AH), the museum's record, following Britannica, says Nizam al-Mulk appointed al-Ghazali chief professor there, and that he lectured to more than 300 students.
+          Later, in 1091 CE (about 484 AH, converted), the museum's record, following Britannica, says Nizam al-Mulk appointed al-Ghazali chief professor there, and that he lectured to more than 300 students.
       - type: figure
         asset: ih-g09-u2-timeline
       - type: example
@@ -90,7 +90,7 @@ steps:
           - { id: sabbagh, text: "Ibn al-Sabbagh teaches while al-Shirazi stays away." }
         orders:
           - [begin, sabbagh, shirazi, ghazali]
-        why: "Work began in 457 AH. Ibn al-Sabbagh taught first, al-Shirazi twenty days later in 459 AH, and al-Ghazali in 484 AH."
+        why: "Work began in 457 AH. Ibn al-Sabbagh taught first, al-Shirazi twenty days later in 459 AH, and al-Ghazali in 1091 CE (about 484 AH)."
         hint: "Which teacher came first when the school opened?"
 
   - id: repair
@@ -131,7 +131,7 @@ steps:
             correct: true
             feedback: "Yes. It gives each person their own act and adds nothing."
           - id: solo
-            text: The minister alone made the library work.
+            text: The minister alone ordered it, ran it and made it work for readers.
             feedback: "The scholars and readers also act in the story."
           - id: loved
             text: The whole town loved the library that the minister made.
@@ -157,8 +157,8 @@ recall:
 
 explore:
   - title: Three dates
-    text: "Write 457, 459 and 484 AH on a line and note one event at each. Say which CE year is a conversion."
-    answer: "457: work begins. 459 (about 1067, converted): completed. 484 (1091): al-Ghazali appointed."
+    text: "Write 457, 459 and 484 AH on a line and note one event at each. Say which year in each pair is a conversion."
+    answer: "457: work begins. 459 AH (about 1067 CE, converted): completed. 1091 CE (about 484 AH, converted): al-Ghazali appointed."
 
 paper:
   title: Without a screen

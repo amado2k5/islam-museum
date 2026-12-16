@@ -9,7 +9,7 @@ outcome:
   can: compare the Golden Horde and the Mamluk sultanate by rulers, seat and ties
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: steppe, term: steppe, plain: "a wide, open grassland" }
   - { id: golden, term: Golden Horde, plain: "the state of the house of Jochi, a son of Genghis Khan, on the western steppe" }
@@ -47,7 +47,7 @@ steps:
         text: |
           Besides the Ilkhanate stood the *Golden Horde*. Ibn Khaldun, as the museum's record reports, says it was the state of the house of Jochi in the Qipchaq steppe, with its seat at Saray. He also says that Islam appeared among them, and that they married into the family of the kings of Egypt.
 
-          Further west was the *Mamluk sultanate*, centred on Cairo. It ruled Egypt, Syria and the Hijaz from about 1250 until 1517. Its sultan Baybars, who had been a slave soldier, took the throne in 658 AH, 1260, after the sultan before him was killed.
+          Further west was the *Mamluk sultanate*, centred on Cairo. It ruled Egypt, Syria and the Hijaz from about 1250 until 1517. Its sultan Baybars, who had been a slave soldier, took the throne in 658 AH (about 1260), after the sultan before him was killed.
 
           Berke of the Golden Horde sent an envoy to Baybars proposing that they struggle together against Hulagu. Berke and Hulagu, who were cousins, also fought a great battle, and Hulagu was routed. The record dates it only roughly, around 661 to 663 AH.
       - type: gloss

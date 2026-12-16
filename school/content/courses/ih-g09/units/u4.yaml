@@ -12,7 +12,7 @@ summary_points:
   - "The advance came in steps over decades, from Genghis Khan's rise to Mongke giving Hulegu the western task."
   - "In 656 AH, 1258 CE, Baghdad was taken, the caliph al-Musta'sim was killed and many people died."
   - "Accounts of Ayn Jalut in 1260 agree on the defeat of the Mongol side and differ on some details."
-  - "A reported figure shows what an account said. It does not by itself show the true number."
+  - "A reported figure shows what an account said, not by itself the true number. Check too what each figure counts."
 key_visual: ih-g09-u4-steps
 handout:
   title: Two accounts of one event
@@ -33,9 +33,9 @@ investigation:
           text: |
             These are short summaries of what the museum's record reports. The school did not open the books themselves.
 
-            Account A, al-Suyuti: the army entered Baghdad on the day of Ashura, after the caliph's army was routed, in 656 AH, and the caliph al-Musta'sim was killed. He puts the dead at more than a million and says the world had no caliph until one was set up in Egypt in Rajab 659 AH.
+            Account A, al-Suyuti: the army entered Baghdad on the day of Ashura, after the caliph's army was routed, in 656 AH, and the caliph al-Musta'sim was killed. He puts the dead at more than a million and says the world had no caliph until one was set up in Egypt in Rajab 659 AH. He is speaking of the Abbasid line; others elsewhere, such as the Almohads, also used the title.
 
-            Account B, Ibn Khaldun: Hulagu advanced on Iraq in 652 AH and took Baghdad in 656 AH. The caliph al-Musta'sim came out to him and was killed. The city was plundered for days, and books of learning from the treasuries were thrown into the Tigris.
+            Account B, Ibn Khaldun: Hulegu (also spelled Hulagu) advanced on Iraq in 652 AH and took Baghdad in 656 AH. The caliph al-Musta'sim came out to him and was killed. The city was plundered for days, and books of learning from the treasuries were thrown into the Tigris.
         - type: safety
           title: A hard event
           text: "These accounts speak of killing and loss. If reading them upsets you, stop and tell a trusted adult."
@@ -109,9 +109,9 @@ checks:
         type: choice
         prompt: "Whom did the Great Khan Mongke give the task of extending control westward?"
         options:
-          - { id: hulegu, text: "His brother Hulegu.", correct: true, feedback: "Yes. Persia, Mesopotamia and, if possible, Syria and Egypt fell to him." }
-          - { id: genghis, text: "Genghis Khan.", feedback: "Genghis Khan is the king under whom the empire first rose, earlier in the outline." }
-          - { id: kitbuga, text: "Kitbuga.", feedback: "Kitbuga is named as the Mongol general at Ayn Jalut." }
+          - { id: hulegu-6, text: "His brother Hulegu.", correct: true, feedback: "Yes. His task was to extend control over Persia, Mesopotamia and, if possible, Syria and Egypt. A task is not the same as a conquest." }
+          - { id: genghis, text: "His kinsman Genghis.", feedback: "Genghis Khan is the king under whom the empire first rose, earlier in the outline." }
+          - { id: kitbuga, text: "His general Kitbuga.", feedback: "Kitbuga is named as the Mongol general at Ayn Jalut." }
         unsure: "Think about the brother in the outline."
         hint: "Ask who is linked to Baghdad in the outline."
       - id: ih-g09.u4.ca.2
@@ -122,8 +122,8 @@ checks:
         prompt: "What does it mean to compare two accounts of a battle?"
         options:
           - { id: side, text: "Set them side by side and note what matches and differs.", correct: true, feedback: "Yes. Then you can say which account gives which point." }
-          - { id: pick, text: "Choose the longer one and treat it as the true one.", feedback: "Length does not show truth." }
-          - { id: merge, text: "Join them into one story so that no difference shows.", feedback: "That hides what a reader needs to know." }
+          - { id: pick, text: "Judge which is more detailed and follow that one.", feedback: "Detail alone does not show which is right, and the other account is lost." }
+          - { id: merge, text: "Combine their details into one full, smooth story.", feedback: "That hides what a reader needs to know." }
         unsure: "Think about Sara's two cards."
         hint: "Think about what a reader should be able to see afterwards."
       - id: ih-g09.u4.ca.3
@@ -134,7 +134,7 @@ checks:
         type: choice
         prompt: "According to the English shown, what follows one another among people?"
         options:
-          - { id: turns, text: "The turns of fortune, such as receiving a blow.", correct: true, feedback: "Yes. The verse speaks of vicissitudes that follow one another for mankind." }
+          - { id: turns-14, text: "The turns of fortune, such as receiving a blow.", correct: true, feedback: "Yes. The verse speaks of vicissitudes that follow one another for mankind." }
           - { id: cities, text: "The rule of one city after the rule of another.", feedback: "The verse shown names no city." }
           - { id: kings, text: "The reigns of kings from one family to the next.", feedback: "The verse shown does not mention kings or families." }
         unsure: "Read the second sentence of the English again."
@@ -142,13 +142,13 @@ checks:
       - id: ih-g09.u4.ca.4
         goal: ih-g09.u4.o16
         kind: apply
-        rationale: "Applying lesson 16 to a new figure."
+        rationale: "Applying lesson 16 to a figure from the lessons."
         type: choice
-        prompt: "An invented chronicle says 40,000 ships sailed. No other account exists. Which sentence is careful?"
+        prompt: "A pupil writes, \"The Tatar army at Baghdad was 200,000.\" The figure is al-Suyuti's, as the museum's record reports him, and the record does not say how it was counted. Which rewrite is best?"
         options:
-          - { id: says, text: "The chronicle gives 40,000 ships; I have not seen it checked.", correct: true, feedback: "Yes. It attributes the figure and says what is missing." }
-          - { id: sure, text: "There were 40,000 ships, since no one disputes it.", feedback: "No other account is not the same as confirmation." }
-          - { id: none, text: "No ships sailed, since one account is not enough.", feedback: "A single account is weak support, not proof that nothing happened." }
+          - { id: says-1, text: "Al-Suyuti gives 200,000; how it was counted is not said.", correct: true, feedback: "Yes. It names the giver and says what is missing." }
+          - { id: sure, text: "About 200,000, since a historian recorded the figure.", feedback: "Being recorded, and adding about, does not check a number." }
+          - { id: none, text: "Far fewer than 200,000, since old figures run high.", feedback: "That is a new claim. A doubt about a figure gives no other figure." }
         unsure: "What can one account show?"
         hint: "Ask what you actually know from it."
       - id: ih-g09.u4.ca.5
@@ -158,9 +158,9 @@ checks:
         type: choice
         prompt: "Two invented reports give a parade 2,000 and 9,000 marchers. A friend picks 9,000 as the truest. What is the best reply?"
         options:
-          - { id: ask, text: "Ask who counted each, and how, before choosing.", correct: true, feedback: "Yes. Size alone does not decide." }
-          - { id: low, text: "Choose 2,000, because small numbers are safer.", feedback: "A small number is not safer just for being small." }
-          - { id: mid, text: "Choose 5,500, which sits between the two.", feedback: "No report gave that number." }
+          - { id: ask-16, text: "Ask who counted each, how, and what they counted.", correct: true, feedback: "Yes. Size alone does not decide." }
+          - { id: low, text: "Choose 2,000, as large crowds are often overstated.", feedback: "A general suspicion does not show which of these two was counted well." }
+          - { id: mid, text: "Report about 5,500 and say it is an estimate.", feedback: "No report gave that number, and calling it an estimate does not give it a source." }
         unsure: "What would make you trust one report more?"
         hint: "Think about the counter, not the size."
   b:
@@ -174,9 +174,9 @@ checks:
         type: choice
         prompt: "What do the figures for the forces at Ayn Jalut show?"
         options:
-          - { id: differ, text: "Accounts gave very different sizes.", correct: true, feedback: "Yes. One gives 120,000 Mamluks; another speaks of only a few thousand." }
-          - { id: agree, text: "All accounts gave one same number.", feedback: "The figures range widely." }
-          - { id: none, text: "No account gave any figure at all.", feedback: "Figures are reported from Bar-Hebraeus and Rashid al-Din." }
+          - { id: differ-2, text: "The estimates differ widely.", correct: true, feedback: "Yes. The texts of Bar-Hebraeus give 120,000 Mamluks; Rashid al-Din speaks of a few thousand, without the record saying which force." }
+          - { id: agree, text: "The estimates broadly agree.", feedback: "The figures range widely." }
+          - { id: none, text: "Only one writer gave figures.", feedback: "Figures are reported from Bar-Hebraeus and Rashid al-Din." }
         unsure: "Think about the two names in the lesson on numbers."
         hint: "Recall whether the givers matched."
       - id: ih-g09.u4.cb.2
@@ -186,7 +186,7 @@ checks:
         type: choice
         prompt: "What is an outline of an empire's rise?"
         options:
-          - { id: steps, text: "The main steps in order, with most details left out.", correct: true, feedback: "Yes. It leaves out without adding." }
+          - { id: steps-8, text: "The main steps in order, with most details left out.", correct: true, feedback: "Yes. It leaves out without adding." }
           - { id: full, text: "Every event that happened, in full detail.", feedback: "That would be far longer than an outline." }
           - { id: one, text: "One sentence saying the empire appeared suddenly.", feedback: "That hides the steps an outline should show." }
         unsure: "Think of the four steps you ordered."
@@ -207,26 +207,26 @@ checks:
       - id: ih-g09.u4.cb.4
         goal: ih-g09.u4.o15
         kind: apply
-        rationale: "Applying lesson 15 to two new accounts."
+        rationale: "Applying lesson 15 to the two reports of Kitbuga's death."
         type: choice
-        prompt: "One invented letter says a fort fell in June after a week. Another says it fell in July after a week. Which report is fair?"
+        prompt: "The Encyclopaedia of Islam says Kitbuga was captured and put to death. A museum record following Ibn al-Imad says he fell in the fighting. Which summary is fair?"
         options:
-          - { id: keep, text: "It fell after a week; the letters differ on the month.", correct: true, feedback: "Yes. The match and the difference are both kept." }
-          - { id: june, text: "It fell in June after a week of fighting.", feedback: "The July letter has been dropped without a reason." }
-          - { id: doubt, text: "It never fell, since the months do not agree.", feedback: "Both letters say it fell." }
-        unsure: "What do the letters share?"
+          - { id: keep-13, text: "Both say he died; they differ on how it happened.", correct: true, feedback: "Yes. The match and the difference are both kept, each with its source." }
+          - { id: june, text: "He was captured in the fighting and died of it.", feedback: "This blends two reports into a story neither gives." }
+          - { id: doubt, text: "His death is doubtful, as the reports disagree.", feedback: "Both report that he died. Only the manner differs." }
+        unsure: "What do the two reports share?"
         hint: "Separate the shared point from the disputed one."
       - id: ih-g09.u4.cb.5
         goal: transfer
         kind: apply
         rationale: "Transfer aimed at the unit's likely error, in a new setting."
         type: choice
-        prompt: "An invented notice says a storm broke 700 windows; a later list by a repairer says 90. How should a report put it?"
+        prompt: "An invented notice says a storm broke 700 windows in a town. A later list by one repairer has 90. How should a report put it?"
         options:
-          - { id: both, text: "Give both figures, who gave each, and when.", correct: true, feedback: "Yes. A reader can compare who was in a position to count." }
-          - { id: big, text: "Give 700, since it covers the whole damage.", feedback: "A larger number is not more complete just for being larger." }
-          - { id: skip, text: "Give no figure and say the storm was small.", feedback: "Nothing shows the storm was small. Two figures were given." }
+          - { id: both, text: "Give both, and check what each one counted.", correct: true, feedback: "Yes. One repairer may have listed only the windows that repairer saw, so the two may not count the same thing." }
+          - { id: big, text: "Give 700, as it covers the whole town.", feedback: "Saying it covers the town does not show how it was counted." }
+          - { id: skip, text: "Give 90, as a repairer saw the damage.", feedback: "A repairer may have seen only part of the damage." }
         unsure: "What should travel with each number?"
         hint: "Think about who counted and when."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

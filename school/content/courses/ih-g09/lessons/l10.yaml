@@ -9,7 +9,7 @@ outcome:
   can: explain the word Mamluk from the records' examples without making slavery sound good
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: mamluk, term: mamluk, plain: "in these records, a soldier who had been bought as a slave and served a master" }
   - { id: sultan, term: sultan, plain: "a ruler who holds the power to govern" }
@@ -36,12 +36,12 @@ steps:
         hint: "Which word in the poster gives a feeling, not a fact?"
 
   - id: read
-    title: Three lives in the records
+    title: Two lives in the records
     minutes: 7
     blocks:
       - type: text
         text: |
-          A *mamluk*, as these records use the word, was a soldier who had been bought as a slave and served a master. Some rose very high. The state called the Mamluk Sultanate ruled Egypt, Syria and the Hijaz from about 1250 to 1517 CE, from Cairo. A *sultan* headed it.
+          A *mamluk*, as these records use the word, was a soldier who had been bought as a slave and served a master. Some rose very high. The state called the Mamluk Sultanate ruled Egypt, Syria and the Hijaz from about 1250 (converted) to 1517 CE, from Cairo. A *sultan* headed it.
       - type: gloss
         term: mamluk
       - type: gloss
@@ -50,7 +50,9 @@ steps:
         text: |
           Baybars is one example. The museum's record calls him a Kipchak Turkish slave soldier. An officer bought him. Later he became one of the mamluks of the Ayyubid ruler al-Salih, and a leading man of a group called the Bahriyya. In 658 AH he took the sultanate, after the ruler before him, Qutuz, was killed.
 
-          In India, Iltutmish was bought as a slave boy, later freed, and became ruler of Delhi in 1211 CE.
+          In India, Qutb al-Din Aybak bought Iltutmish as a slave boy and later freed him. Iltutmish became ruler of Delhi in 1211 CE.
+
+          So a man who began as a mamluk was not necessarily still a slave when he ruled. The record does not say what happened to every mamluk.
       - type: example
         title: A worked example, using our own steps
         setup: "Explain Baybars in three honest sentences."
@@ -71,7 +73,7 @@ steps:
       - type: safety
         title: If this is hard to read
         text: |
-          Slavery is a painful subject. If it upsets you, or if you know of anyone being treated as owned or forced to work, tell a trusted adult.
+          Slavery is a painful subject. If it upsets you, or if you know of anyone being treated as owned or forced to work, tell a trusted adult, and tell another if the first does not help. If someone is in immediate danger, call your local emergency number. You do not need to investigate or prove anything yourself.
 
   - id: try
     title: Sort the sentences

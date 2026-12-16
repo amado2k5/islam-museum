@@ -9,7 +9,7 @@ outcome:
   can: say briefly what happened at Baghdad in 1258 and name the accounts behind each part
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: caliph, term: caliph, plain: "the title of the head of the Muslim community, held here by the Abbasid family" }
   - { id: sack, term: sack, plain: "the violent taking and plundering of a city" }
@@ -43,22 +43,20 @@ steps:
     blocks:
       - type: text
         text: |
-          In 656 AH an army led by Hulagu, also spelled Hulegu, took Baghdad. The museum's records call it a Mongol or Tatar army. The Abbasid *caliph* al-Musta'sim was killed, and many people died. The city was *sacked*.
+          In 656 AH an army led by Hulegu, also spelled Hulagu, took Baghdad. The museum's records call it a Mongol or Tatar army. The Abbasid *caliph* al-Musta'sim was killed, and many people died. The city was *sacked*.
 
           The Encyclopaedia of Islam says the caliph surrendered without conditions on 10 February 1258. Al-Suyuti says the army entered on the day of Ashura, earlier that Hijri year. Ibn Khaldun says the plunder lasted days and that books of learning kept in the treasuries were thrown into the Tigris.
       - type: text
         text: |
-          Al-Suyuti, as the record reports him, says the world then had no caliph until one was set up in Egypt in Rajab 659 AH, three and a half years later.
-
-          Our own use: this shows that one office returned in another city. It does not show what every person in Baghdad lost or kept.
+          Al-Suyuti, as the record reports him, says the world then had no caliph until one was set up in Egypt in Rajab 659 AH, three and a half years later. He is speaking of the Abbasid line: the museum's records also show Almohad caliphs in North Africa until 668 AH (about 1269 CE, converted).
       - type: more
         title: Where this comes from
         text: "These points are restated from the Islam Museum's records."
         source: "w:museum-records"
       - type: source
         ref: "q:3:140"
-        teach: "The verse tells its hearers that if a blow has struck them, a like blow has struck the disbelieving people. God causes such turns of fortune to follow one another among people, so that God may know those who believe and may choose witnesses from among them. It adds that God does not love wrongdoers."
-        applies: "Our own use: a reminder that fortunes change. The verse does not mention Baghdad, and we do not use it to judge either side."
+        teach: "The verse tells its hearers that if a blow has struck them, a like blow has struck the disbelieving people. God causes such turns of fortune to follow one another among people, so that God may know those who believe and may choose witnesses from among them. It adds that God does not love wrongdoers. The old English \"may know\" does not mean God learns something new: He already knows all things."
+        applies: "Our own use: fortunes change. The verse does not mention Baghdad or judge either side here. For its occasion and the word \"witnesses\", ask a teacher about a commentary (tafsir)."
       - type: gloss
         term: caliph
       - type: gloss
@@ -142,7 +140,7 @@ steps:
             - { id: nil, text: "The fire changed nothing, as the workers kept working.", feedback: "The workshop was closed for a year." }
 
 recall:
-  - { id: ih-g09.u4.l14.r1, q: "What happened to the caliph al-Musta'sim and to Baghdad in 656 AH?", a: "Hulagu's army took the city, the caliph was killed, many people died and the city was sacked." }
+  - { id: ih-g09.u4.l14.r1, q: "What happened to the caliph al-Musta'sim and to Baghdad in 656 AH?", a: "Hulegu's army took the city, the caliph was killed, many people died and the city was sacked." }
   - { id: ih-g09.u4.l14.r2, q: "Which date does the Encyclopaedia of Islam give for the caliph's surrender?", a: "10 February 1258. Al-Suyuti names an earlier day, Ashura, for the army's entry." }
 
 paper:

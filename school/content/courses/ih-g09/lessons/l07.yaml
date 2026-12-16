@@ -9,7 +9,7 @@ outcome:
   can: describe the battle of Manzikert and its consequences from named accounts, separating what followed from what caused it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: truce, term: truce, plain: "an agreement to stop fighting for a time" }
   - { id: ransom, term: ransom, plain: "money or other things given to free a captive" }
@@ -67,7 +67,7 @@ steps:
         term: ransom
       - type: text
         text: |
-          What about later? The museum's record of the sultanate of Rum, following the Encyclopaedia of Islam, says that soon after Manzikert the sons of a relative named Qutlumush were active in Anatolia. It reads their actions as their own enterprise, not a plan of the sultan. It says Alp Arslan's son Malikshah had no definite plan to overrun Anatolia. Descendants of one of those sons, Sulayman, went on to found the sultanate of Rum, later based at Konya.
+          What about later? The museum's record of the sultanate of Rum, following the Encyclopaedia of Islam, says that soon after Manzikert the sons of a relative named Qutlumush were active in Anatolia. It reads their actions as their own enterprise, not a plan of the sultan. It says Alp Arslan's son Malikshah had no definite plan to overrun Anatolia. One son, Sulayman, reached Nicaea in the north-west; the article takes this as the rough beginning of a Seljuk principality in Anatolia. His successors carried it on as the sultanate of Rum, later based at Konya.
       - type: gloss
         term: consequence
       - type: safety
@@ -77,12 +77,12 @@ steps:
         title: A worked example
         setup: "Claim: \"Manzikert led to the sultanate of Rum.\""
         moves:
-          - { label: What followed, text: "Sons of Qutlumush were active in Anatolia soon afterwards, and a descendant's line founded Rum." }
+          - { label: What followed, text: "Sons of Qutlumush were active in Anatolia soon afterwards, and Sulayman's principality grew into Rum." }
           - { label: Caution, text: "Following in time does not prove the battle alone caused it." }
           - { label: Better, text: "Say: after Manzikert, family members acted in Anatolia, and a state grew there later." }
       - type: more
         title: Where these accounts come from
-        text: "The museum's record of the battle reports al-Suyuti and Ibn al-Jawzi. The record of the sultanate of Rum reports the Encyclopaedia of Islam. The school did not open these books."
+        text: "The museum's record of the battle reports al-Suyuti and Ibn al-Jawzi. The record of the sultanate of Rum reports the Encyclopaedia of Islam. The school did not open these books, so the fifty-year truce is al-Suyuti's figure, unchecked by us."
         source: "w:museum-records"
 
   - id: try
@@ -121,7 +121,7 @@ steps:
             feedback: "Yes. It names who acted and leaves open how much the battle mattered."
           - id: alp
             text: Alp Arslan built the sultanate of Rum on the day of the battle.
-            feedback: "The record links Rum to later descendants of Qutlumush, not to that day."
+            feedback: "The record links Rum to Sulayman, son of Qutlumush, and his successors, not to that day."
           - id: plan
             text: Malikshah had a detailed plan to take all of Anatolia.
             feedback: "The record says the opposite: he had no definite plan to overrun it."
@@ -145,7 +145,7 @@ steps:
             correct: true
             feedback: "Yes. It gives the order in time and names who acted, without claiming the battle caused it alone."
           - id: caused
-            text: The general founded the valley council by winning the battle.
+            text: The general set up the valley council herself by winning the spring battle.
             feedback: "The story says others acted on their own, two years later."
           - id: none
             text: The battle and the council have nothing at all to do with each other.
@@ -162,12 +162,12 @@ steps:
           prompt: "A record says a treaty was signed in 900 and a market opened in 905. It gives no link. What do you write?"
           options:
             - { id: order, text: "A market opened five years after the treaty; no link is given.", correct: true, feedback: "Yes. This states the order and the gap." }
-            - { id: cause, text: "The treaty opened the market.", feedback: "No link is given in the record." }
-            - { id: skip, text: "Leave both events out.", feedback: "Both events can be listed honestly." }
+            - { id: cause, text: "The treaty was the reason the market opened five years on.", feedback: "No link is given in the record." }
+            - { id: skip, text: "Leave both out, since no link between them is given.", feedback: "Both events can be listed honestly." }
 
 recall:
   - { id: ih-g09.u2.l7.r1, q: "What two named accounts did you use for Manzikert, and one detail from each?", a: "Al-Suyuti, for example the fifty-year truce. Ibn al-Jawzi, for example the rejected truce mediated by the caliph." }
-  - { id: ih-g09.u2.l7.r2, q: "Why can you not say Manzikert alone founded the sultanate of Rum?", a: "The record links Rum to descendants of Qutlumush acting on their own in Anatolia, afterwards." }
+  - { id: ih-g09.u2.l7.r2, q: "Why can you not say Manzikert alone founded the sultanate of Rum?", a: "The record links Rum to Sulayman, a son of Qutlumush, and his successors, acting in Anatolia afterwards." }
 
 explore:
   - title: A number in an account

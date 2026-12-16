@@ -37,7 +37,7 @@ investigation:
           prompt: Read each card from the museum's records.
           clues:
             - { id: baghdad, label: Card A, reveal: "Tughril Beg enters Baghdad, 447 AH (about 1055 CE, converted), from al-Salabi. West Asia." }
-            - { id: ayn, label: Card B, reveal: "Battle of Ayn Jalut, Ramadan 658 AH. The museum's date field says 15; its review note and the Encyclopaedia of Islam give 25 (3 September 1260). The 15 is under review. West Asia." }
+            - { id: ayn, label: Card B, reveal: "Battle of Ayn Jalut, Ramadan 658 AH. The museum's date field says 15; its review note and the Encyclopaedia of Islam give 25 (3 September 1260 CE, converted). The 15 is under review. West Asia." }
             - { id: multan, label: Card C, reveal: "Iltutmish takes Multan, 625 AH (about 1228 CE, converted), from the Encyclopaedia of Islam. South Asia." }
             - { id: pasai, label: Card D, reveal: "Malik al-Salih of Samudra Pasai dies, 1297 CE. The card on him is a draft with an unchecked book entry. Southeast Asia." }
     - id: check
@@ -73,7 +73,7 @@ investigation:
           id: explain
           prompt: "Draw your three rows with cards A, C and D, and add B on the West Asia row. Then write three or four sentences: what is uncertain or under review about one date, where each number comes from, and what your drawing cannot show."
           model: |
-            On Ayn Jalut, the museum's date field says 15 Ramadan 658, but its review note and the Encyclopaedia of Islam give 25, which is 3 September 1260. I use 25 and mark the field as under review. My drawing shows order and place, not whether one event caused another.
+            On Ayn Jalut, the museum's date field says 15 Ramadan 658, but its review note and the Encyclopaedia of Islam give 25, matched with 3 September 1260 CE (converted). I use 25 and mark the field as under review. My drawing shows order and place, not whether one event caused another.
           criteria:
             - "It names the doubt and where each day comes from."
             - "It does not average or delete a date."
@@ -84,8 +84,8 @@ investigation:
           prompt: "A new card arrives with a year but no calendar and no account. What do you do with it?"
           options:
             - { id: wait, text: "Keep it off the scale and note what must be found.", correct: true, feedback: "Yes. A bare number cannot be placed safely." }
-            - { id: ce, text: "Place it as CE, since that is usual.", feedback: "Guessing the calendar could move it by centuries." }
-            - { id: bin, text: "Throw it away as false.", feedback: "A missing label does not make it false." }
+            - { id: ce, text: "Place it as CE, since that is the usual count.", feedback: "Guessing the calendar could move it by centuries." }
+            - { id: bin, text: "Leave it out for good, treating it as false.", feedback: "A missing label does not make it false." }
           unsure: "Which label would you need before placing it?"
           hint: "Think of the three labels from the first lesson."
           retry:
@@ -151,8 +151,8 @@ checks:
         prompt: "An invented card: a source gives 500 AH, and a helper calculates a CE year. Which way of writing it is honest?"
         options:
           - { id: both, text: "Give 500 AH, then the CE year as about and converted.", correct: true, feedback: "Yes. The source's number stays and the calculation is labelled." }
-          - { id: swap, text: "Write only the CE year and leave out 500.", feedback: "The reader can no longer see what the source gave." }
-          - { id: exact, text: "Add a day and month so the CE year looks firm.", feedback: "That detail was never given." }
+          - { id: swap, text: "Write the CE year on its own and leave out the 500 AH.", feedback: "The reader can no longer see what the source gave." }
+          - { id: exact, text: "Add a day and a month so the CE year looks more firm.", feedback: "That detail was never given." }
         unsure: "Which number did the source give?"
         hint: "Ask what a reader would need to check your entry."
       - id: ih-g09.u1.ca.5
@@ -163,8 +163,8 @@ checks:
         prompt: "An invented club draws one line: a new hall, then a football match in another town, joined by arrows. Nothing links them. What is the best fix?"
         options:
           - { id: rows, text: "A row per town on one scale, without the arrows.", correct: true, feedback: "Yes. Time can be compared and no link is claimed." }
-          - { id: thick, text: "Keep one line and make the arrows thicker.", feedback: "Thicker arrows claim even more." }
-          - { id: drop, text: "Delete the match so only one town remains.", feedback: "The comparison is then lost." }
+          - { id: thick, text: "Keep one line for both towns and thicken the arrows.", feedback: "Thicker arrows claim even more." }
+          - { id: drop, text: "Delete the football match so only one town remains.", feedback: "The comparison is then lost." }
         unsure: "What do the arrows tell a reader?"
         hint: "Ask what the drawing claims beyond the dates."
   b:
@@ -179,8 +179,8 @@ checks:
         prompt: "Which set names the three labels to read with a year?"
         options:
           - { id: right, text: "Calendar, precision, source.", correct: true, feedback: "Yes." }
-          - { id: place, text: "Place, ruler, army.", feedback: "These describe an event, not the date's labels." }
-          - { id: size, text: "Length, colour, size.", feedback: "These describe how a label looks." }
+          - { id: place, text: "Place, ruler, size of army.", feedback: "These describe an event, not the date's labels." }
+          - { id: size, text: "Length, colour, print size.", feedback: "These describe how a label looks." }
         unsure: "Think of the card about 459."
         hint: "Recall what Leena needed to find out."
       - id: ih-g09.u1.cb.2
@@ -204,8 +204,8 @@ checks:
         prompt: "Read the verse. Someone says, \"It says the event happens in the fifth year.\" What is the best reply?"
         options:
           - { id: span, text: "It says within ten years, and names no particular year.", correct: true, feedback: "Yes. Picking a year inside the span adds detail." }
-          - { id: agree, text: "Agreed, since five is the middle of ten.", feedback: "A middle point is not stated, just as an average of two dates is not." }
-          - { id: none, text: "It says nothing at all about time.", feedback: "It does: within ten years." }
+          - { id: agree, text: "Agreed, since five is the middle point of ten years.", feedback: "A middle point is not stated, just as an average of two dates is not." }
+          - { id: none, text: "It says nothing at all about how long it takes.", feedback: "It does: within ten years." }
         unsure: "Compare the speaker's words with the verse."
         hint: "Ask whether the speaker's number appears in what you read."
       - id: ih-g09.u1.cb.4
@@ -231,9 +231,9 @@ checks:
         prompt: "An invented museum wall shows three rows. A visitor says, \"These two marks line up, so one caused the other.\" What should the wall's maker say?"
         options:
           - { id: time, text: "Lining up shows the same time; a cause needs evidence.", correct: true, feedback: "Yes. That is what a shared scale can and cannot show." }
-          - { id: yes, text: "Correct: a shared position means a shared cause.", feedback: "Position measures time only." }
-          - { id: never, text: "Events in different regions can never be linked.", feedback: "They may be. It has to be shown, not assumed either way." }
+          - { id: yes, text: "Correct: a shared position on the scale shows a cause.", feedback: "Position measures time only." }
+          - { id: never, text: "Events in different regions can never have any link.", feedback: "They may be. It has to be shown, not assumed either way." }
         unsure: "What does a shared scale measure?"
         hint: "Ask what would be needed to support the word \"caused\"."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

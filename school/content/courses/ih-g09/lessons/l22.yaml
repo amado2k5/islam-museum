@@ -9,7 +9,7 @@ outcome:
   can: "describe the Ghurid campaign to Tarain, keeping what happened apart from praise or blame"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: campaign, term: campaign, plain: "a set of military moves made towards one aim" }
   - { id: iqta, term: "iqta'", plain: "land or its income granted by a ruler to an officer for service" }
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Two accounts in the museum's record tell of the Ghurid leader losing a battle and later winning one. One dates the defeat to 583 AH. The other dates a defeat at Tarain to 587 AH (1191 CE).
+          Two accounts in the museum's record tell of the Ghurid leader losing a battle and later winning one. Ibn al-Athir dates the earlier defeat to 583 AH. The Encyclopaedia of Islam dates a defeat at Tarain to 587 AH (about 1191 CE).
       - type: choice
         id: predict
         evidence: predict
@@ -50,14 +50,14 @@ steps:
         text: |
           The Ghurids were kings from the land of Ghur, whose rule grew strong from Firuzkuh. The historian Ibn Khaldun, as the museum's record reports him, says that in 547 AH Ala al-Din Husayn took Ghazna and burned it. His nephews, Ghiyath al-Din and Shihab al-Din, then held the state.
 
-          Their *campaign* reached India. The Encyclopaedia of Islam, as cited by the record, says that taking Lahore in 1186 ended Ghaznavid rule there. It calls the leader Mu'izz al-Din Muhammad ibn Sam, while Ibn al-Athir speaks of Shihab al-Din. The record links both names to the same battle.
+          Their *campaign* reached India. The Encyclopaedia of Islam, as cited by the record, says that taking Lahore in about 1186 ended Ghaznavid rule there. It calls the leader Mu'izz al-Din Muhammad ibn Sam, while Ibn al-Athir speaks of Shihab al-Din. The record links both names to the same battle.
       - type: gloss
         term: campaign
       - type: text
         text: |
-          In 587 AH (1191 CE) he was defeated at Tarain by the Chauhans under Prithviraj. He returned the next year and defeated them on the same ground, and Delhi was occupied in 588 AH (1192 CE).
+          The encyclopaedia says that in 587 AH (about 1191) the Chauhans under Prithviraj defeated him at Tarain. He returned the next year and won on the same ground, and Delhi was occupied in 588 AH (about 1192). The record does not say what that occupation involved, or why Ibn al-Athir's 583 differs.
 
-          Ibn al-Athir says that Prithviraj was captured and that he was killed. Ajmer was taken and granted as an *iqta'* to Qutb al-Din Aybak, one of the leader's mamluks, soldiers bought as slaves and trained for service.
+          Ibn al-Athir also says that Prithviraj was captured and that he was killed. Ajmer was taken and granted as an *iqta'* to Qutb al-Din Aybak, one of the leader's mamluks, soldiers bought as slaves and trained for service.
       - type: gloss
         term: iqta
       - type: example
@@ -70,7 +70,7 @@ steps:
       - type: more
         title: How firm was the hold
         text: |
-          The leader was assassinated in 602 AH (1206 CE). The historian P. Hardy, author of the Encyclopaedia article, judges that the Ghurid position in India was then a precarious *military occupation* of the chief towns of the Punjab, Sind and the Ganges-Jumna plain.
+          The leader was assassinated in 602 AH (about 1206 CE). The historian P. Hardy, author of the Encyclopaedia article, judges that the Ghurid position in India was then a precarious *military occupation* of the chief towns of the Punjab, Sind and the Ganges-Jumna plain.
         source: "w:museum-records"
       - type: gloss
         term: occupation
@@ -93,7 +93,7 @@ steps:
           - { id: second, text: "He returns and wins at Tarain." }
           - { id: death, text: "The leader is assassinated." }
         orders: [[lahore, first, second, death]]
-        why: "Lahore was taken in 1186, the defeat came in 1191, the return the next year, and the assassination in 1206."
+        why: "In the lesson, Lahore was taken in about 1186, the defeat came in about 1191, the return the next year, and the assassination in about 1206."
         hint: "Ask which year each line carries in the lesson."
 
   - id: transfer
@@ -134,10 +134,10 @@ steps:
             - { id: wise, text: "The ruler wisely set a tax of one coin a year.", feedback: "Wisely is one writer's verdict, not yours." }
 
 recall:
-  - { id: ih-g09.u6.l22.r1, q: "What happened at Tarain in 1191 and 1192, according to the account the record cites?", a: "The Chauhans under Prithviraj defeated the Ghurid leader in 1191. He returned and defeated them in 1192, and Delhi was occupied." }
+  - { id: ih-g09.u6.l22.r1, q: "What happened at Tarain in about 1191 and 1192, according to the encyclopaedia the record cites?", a: "The Chauhans under Prithviraj defeated the Ghurid leader in about 1191. He returned and won in about 1192, and Delhi was occupied. Ibn al-Athir dates an earlier defeat to 583 AH." }
   - { id: ih-g09.u6.l22.r2, q: "Why describe a battle without praise or blame in your own voice?", a: "So a reader can see what happened and who judged it. This is our own working rule." }
 
 paper:
   title: Without a screen
   text: |
-    Draw two columns: What happened, and Who judged it. Put one sentence about Tarain in the first. In the second, write the name of an account that the lesson mentions for that sentence. Under the table, note that two accounts give different years for a defeat.
+    Draw two columns: What happened, and Who judged it. Put one sentence about Tarain in the first. In the second, write the name of an account that the lesson mentions for that sentence. Under the table, note that Ibn al-Athir gives 583 AH and the encyclopaedia 587 AH for a defeat.

@@ -9,7 +9,7 @@ outcome:
   can: describe Samudra Pasai and say whether each detail comes from a stone, a traveller or a tradition
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: inscription, term: inscription, plain: "words cut or written on something hard, such as stone" }
   - { id: tradition, term: tradition, plain: "an account handed down among people over time" }
@@ -29,7 +29,7 @@ steps:
         prompt: Which clue would you most want for a kingdom that ended centuries ago?
         options:
           - { id: several, text: "Several kinds of clue that can be set side by side.", correct: true, feedback: "That is a strong start. Each kind can show something the others miss." }
-          - { id: newest, text: "The newest retelling, since it knows the most.", feedback: "A late retelling may repeat older claims. Ask where it got them." }
+          - { id: newest, text: "The newest retelling, since its writer has read the earlier ones.", feedback: "A late retelling may repeat older claims. Ask where it got them." }
           - { id: one, text: "One famous story, told in full detail.", feedback: "Detail is welcome, but one story cannot check itself." }
         unsure: "What can a stone show that a story cannot, and the other way round?"
         hint: "Think about how you would check one clue."
@@ -44,14 +44,14 @@ steps:
 
           In the 7th Islamic century (the 13th century CE) there were already Muslim rulers there. One was Malik al-Salih, who died in 1297. According to local *tradition*, he founded the state and made the country Muslim.
 
-          His tomb has been found beside the Pase river. Its stone was brought from Cambay in India.
+          His tomb has been found beside the Pase river. The record does not say when the tomb stone was made.
       - type: gloss
         term: tradition
       - type: text
         text: |
           The first capital is said to have been on the Pase river. A second capital, Samudra, lay further west. The traveller Ibn Battuta found the ruler living there when he visited twice, in the middle of the 14th century CE.
 
-          Another tomb, of a queen or princess, carries an Arabic *inscription* dated 791 AH, 1389 CE. Below it is writing in an old Javanese script, much worn.
+          Another tomb, of a queen or princess, carries an Arabic *inscription*. The record gives its date as 791 AH; 1389 CE is a converted year. Below it is writing in an old Javanese script, much worn. We have not checked the reading against the stone.
       - type: gloss
         term: inscription
       - type: figure
@@ -82,10 +82,10 @@ steps:
           - { id: traveller, label: "A traveller's visit" }
           - { id: tradition, label: "Local tradition" }
         items:
-          - { id: i1, text: "A tomb's stone was brought from Cambay in India.", category: stone, feedback: "This is about the stone of a tomb that was found." }
+          - { id: i1, text: "Malik al-Salih has a tomb beside the Pase river.", category: stone, feedback: "This rests on a tomb that was found." }
           - { id: i2, text: "Malik al-Salih made the country Muslim.", category: tradition, feedback: "The record gives this as what local tradition says." }
           - { id: i3, text: "The ruler lived at Samudra when the visitor came.", category: traveller, feedback: "The record ties this to Ibn Battuta's two visits." }
-          - { id: i4, text: "A queen or princess has an inscription dated 1389 CE.", category: stone, feedback: "The date is written on her tomb." }
+          - { id: i4, text: "A queen or princess has an inscription dated 791 AH.", category: stone, feedback: "The record reads this year from her tomb. About 1389 CE is a conversion." }
         hint: "Ask who or what carries the detail to us."
 
   - id: repair
@@ -132,9 +132,9 @@ steps:
 
 recall:
   - { id: ih-g09.u7.l25.r1, q: "Where was Samudra Pasai, and which sea route passed its coast?", a: "On the north coast of Sumatra, in the district of Aceh, on the route between India and China." }
-  - { id: ih-g09.u7.l25.r2, q: "Name one detail from a tomb and one from local tradition.", a: "Tomb: stone brought from Cambay, or an inscription dated 1389 CE. Tradition: Malik al-Salih made the country Muslim." }
+  - { id: ih-g09.u7.l25.r2, q: "Name one detail from a tomb and one from local tradition.", a: "Tomb: Malik al-Salih's tomb beside the Pase river, or an inscription dated 791 AH (about 1389 CE, converted). Tradition: Malik al-Salih made the country Muslim." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three columns: Seen on a tomb, A traveller's visit, Local tradition. Write in them: stone from Cambay; an inscription dated 1389 CE; the ruler living at Samudra; Malik al-Salih made the country Muslim. Under the columns, write one thing none of them tells you.
+    Draw three columns: Seen on a tomb, A traveller's visit, Local tradition. Write in them: a tomb beside the Pase river; an inscription dated 791 AH (about 1389 CE); the ruler living at Samudra; Malik al-Salih made the country Muslim. Under the columns, write one thing none of them tells you.

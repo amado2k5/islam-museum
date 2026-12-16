@@ -9,7 +9,7 @@ outcome:
   can: say what the record reports about Berke and Ghazan becoming Muslim, without guessing what was in their hearts
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: account, term: account, plain: "a telling of what happened, given by a writer or a source" }
   - { id: motive, term: motive, plain: "the reason inside a person for doing something" }
@@ -49,7 +49,7 @@ steps:
         text: |
           *Ghazan*, Hulagu's great-grandson, ruled the Ilkhanate. He had been brought up a Buddhist. The Encyclopaedia of Islam says that shortly before he took the throne, during a war with a rival, his general Nawruz persuaded him to become Muslim. The historian al-Dhahabi says it happened in the month of Sha'ban, at the hand of the scholar Sadr al-Din, through Nawruz.
 
-          Al-Suyuti dates it to 694 AH, about 1295, and says people rejoiced and Islam spread in his army. In another book, by Ibn al-Imad, the report appears under the year 695.
+          Al-Suyuti dates it to 694 AH, about 1295, and says people rejoiced and Islam spread in his army. In a book by Ibn al-Imad the report sits under the year 695; that heading alone may not be his own dating.
 
           These accounts name people and steps. They do not let us see the rulers' hearts.
       - type: gloss

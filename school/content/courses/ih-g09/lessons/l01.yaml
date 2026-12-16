@@ -9,7 +9,7 @@ outcome:
   can: read a date with its year, its calendar and its source, and say how sure it is
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: calendar, term: calendar, plain: "a system for counting days and years from a starting point" }
   - { id: precision, term: precision, plain: "how exact a date is: a day, a month or only a year" }
@@ -42,9 +42,11 @@ steps:
         text: |
           A date is more than a number. Read it with three labels.
 
-          First, the *calendar*. This course uses two. AH counts years from the Hijrah, the move of Prophet Muhammad from Makkah to Madinah. CE is the calendar widely used today. Second, the *precision*: does the date give a day, a month or only a year? Third, the source: who says so?
+          First, the *calendar*. This course uses two. AH counts years from the Hijrah, the move of Prophet Muhammad from Makkah to Madinah. CE is the year count widely used today; a CE day may be given in the Julian or the Gregorian calendar. Second, the *precision*: does the date give a day, a month or only a year? Third, the source: who says so?
 
           Here is the case. The museum's record says the Nizamiyya school in Baghdad was completed in 459 AH, and it cites the historian al-Suyuti. It also gives about 1067 CE. That second year was *converted* by calculation, and the record marks it as approximate.
+
+          Turning AH into CE depends on the method used, so even an exact-looking day is not proof.
 
           So Leena's 459 is an AH year. Read it as CE, and the school would land about six centuries too early.
       - type: gloss
@@ -66,7 +68,7 @@ steps:
         title: A date that started in the other calendar
         source: "w:museum-records"
         text: |
-          The record of Ibn Battuta's setting out for the pilgrimage takes 1325 CE from the Encyclopaedia Britannica. There the AH year, 725, is the converted one.
+          The record of Ibn Battuta's setting out for the pilgrimage takes 1325 CE from the Encyclopaedia Britannica, a modern reference work. In that record the AH year, 725, is the converted one. Another source might state a Hijri date itself, so "converted" describes this record only.
   - id: try
     title: Label the card
     minutes: 4

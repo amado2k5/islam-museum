@@ -9,7 +9,7 @@ outcome:
   can: sort changes and continuities after 1258 and give evidence from the record for each
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: change, term: change, plain: "something that is different after an event from before it" }
   - { id: continuity, term: continuity, plain: "something that carries on from before into after" }
@@ -44,9 +44,9 @@ steps:
         text: |
           Some things did change. The Abbasid caliphate in Baghdad ended in 1258. A Mongol dynasty came to rule Persia and Mesopotamia, and Baghdad later became a provincial centre under it. In time some Mongol rulers became Muslim. Under Ghazan, the Encyclopaedia of Islam says, Islam was recognised as the state religion, and mosques, schools and charitable endowments were founded around his capital, Tabriz.
 
-          Some things carried on. The Mamluks kept ruling Egypt and Syria. In 1261, in Rajab 659 AH, an Abbasid was again given the title of caliph, this time in Cairo, after a gap that al-Suyuti counts as three and a half years. Yet the record says these caliphs had no worldly power: the sultan installed and removed them.
+          Some things carried on. The Mamluks kept ruling Egypt and Syria. In Rajab 659 AH (about 1261), an Abbasid was again given the title of caliph, this time in Cairo, after a gap al-Suyuti counts as three and a half years. The record describes these caliphs as without worldly power, installed and removed by the sultan. That is its general description; historians may dispute how complete it was.
 
-          So one story can hold both. The title carried on, and the power did not.
+          So one story can hold both: the title carried on, while ruling power, on this account, did not.
       - type: gloss
         term: change
       - type: gloss
@@ -59,9 +59,9 @@ steps:
         ref: "q:49:13"
         teach_heading: What this verse says
         teach: |
-          It speaks to all mankind. It says Allah created them male and female and made them nations and tribes so that they may know one another. The noblest of them in the sight of Allah is the best in conduct, and Allah is Knower, Aware.
+          It speaks to all mankind. It says Allah created them male and female and made them nations and tribes so that they may know one another. In Pickthall's English, the noblest of them in the sight of Allah is the best in conduct, and Allah is Knower, Aware.
         applies: |
-          We cite it for one limit: the measure of nobility it gives is conduct, not nation or tribe. It does not say who was right in these wars.
+          We cite it for one limit: in Pickthall's English, the measure of nobility is conduct, not nation or tribe. It does not say who was right in these wars.
       - type: example
         title: "A worked example: one claim, checked"
         setup: "Claim: the caliphate simply carried on as before."
@@ -100,7 +100,7 @@ steps:
         evidence: guided
         prompt: A friend says, "After 1258 there were no more caliphs." What is the best reply?
         options:
-          - { id: cairo, text: "In 1261 an Abbasid was made caliph in Cairo.", correct: true, feedback: "Yes. There was a gap, then a line in Cairo, without worldly power." }
+          - { id: cairo, text: "In 1261 an Abbasid was made caliph in Cairo.", correct: true, feedback: "Yes. There was a gap, then a line in Cairo, which the record describes as without worldly power." }
           - { id: baghdad, text: "The caliph kept ruling from Baghdad as before.", feedback: "The last caliph of Baghdad was killed in 1258." }
           - { id: agree, text: "That is right, and no one claimed the title again.", feedback: "The title was given again three and a half years later, by al-Suyuti's count." }
         unsure: "What did the lesson say happened in Cairo?"
@@ -132,7 +132,7 @@ steps:
 
 recall:
   - { id: ih-g09.u5.l4.r1, q: "Give one change and one continuity after 1258.", a: "For example: the caliphate in Baghdad ended (change); Mamluk rule in Egypt and Syria went on (continuity)." }
-  - { id: ih-g09.u5.l4.r2, q: "How much power did the caliphs in Cairo have?", a: "The record says they had no worldly power; the sultan installed and removed them." }
+  - { id: ih-g09.u5.l4.r2, q: "How much power did the caliphs in Cairo have?", a: "The record describes them as without worldly power, installed and removed by the sultan." }
 
 paper:
   title: Without a screen

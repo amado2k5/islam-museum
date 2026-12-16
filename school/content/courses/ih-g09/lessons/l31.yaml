@@ -9,7 +9,7 @@ outcome:
   can: say what happened close in time without claiming a link that no source states
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: same-period, term: at the same period, plain: "close together in time, which alone says nothing about a link" }
   - { id: cause, term: cause, plain: "something that helps bring another thing about" }
@@ -42,7 +42,7 @@ steps:
         text: |
           Two layers let you say *at the same period*. To say *cause*, you need a source that states the link.
 
-          Here is a case where the museum's record does state one. Nasir al-Din Qabacha ruled Multan. In 621 AH, 1224 CE, he had an unsuccessful encounter with Jalal al-Din Khwarazm-Shah, who had reached the region fleeing the advancing Mongols. The record says this weakened Qabacha. In 625 AH, 1228 CE, Sultan Iltutmish of Delhi defeated him.
+          Here is a case where the museum's record does state one. Nasir al-Din Qabacha ruled Multan. In 621 AH, about 1224 CE, he had an unsuccessful encounter with Jalal al-Din Khwarazm-Shah, who had reached the region fleeing the advancing Mongols. The record says this weakened Qabacha. In 625 AH, about 1228 CE, Sultan Iltutmish of Delhi defeated him.
 
           Notice the limit. The record links the encounter to Qabacha's weakness. It does not say the Mongols took Multan or sent Iltutmish.
       - type: gloss
@@ -59,7 +59,7 @@ steps:
       - type: source
         ref: "q:49:13"
         teach: |
-          This verse addresses all people. It says they were created male and female and made into nations and tribes so that they may know one another, and that the noblest in the sight of Allah is the best in conduct.
+          This verse addresses all people. It says they were created male and female and made into nations and tribes so that they may know one another, and, in Pickthall's English, that the noblest in the sight of Allah is the best in conduct.
         applies: |
           The verse dates nothing and explains no event here. Our own step: looking at peoples side by side can be a way of getting to know them, and a row's place on a chart ranks nobody.
       - type: more
@@ -82,7 +82,7 @@ steps:
         items:
           - { id: a, text: "Ghazan's entry into Islam and Malik al-Salih's death came within a few years.", category: ok, feedback: "This speaks only about time." }
           - { id: b, text: "Ghazan's entry into Islam caused changes in Sumatra.", category: more, feedback: "No link between them was given." }
-          - { id: c, text: "The record says the encounter of 1224 weakened Qabacha.", category: ok, feedback: "This is the link the record states." }
+          - { id: c, text: "The record says the encounter of about 1224 weakened Qabacha.", category: ok, feedback: "This is the link the record states." }
           - { id: d, text: "The Mongols sent Iltutmish to take Multan.", category: more, feedback: "The record mentions the Mongols only as the reason Jalal al-Din was fleeing." }
         hint: "For each sentence, ask whether it speaks of time or of a link, and whether that link was stated."
 
@@ -96,7 +96,7 @@ steps:
       - type: choice
         id: words
         evidence: guided
-        prompt: A draft says, "A Mongol army took Baghdad in 1258, so Malik al-Salih ruled in Sumatra." What is the best repair?
+        prompt: A draft says, "A Mongol army took Baghdad in about 1258, so Malik al-Salih ruled in Sumatra." What is the best repair?
         options:
           - { id: meanwhile, text: "Say both belong to the thirteenth century, and drop the word so.", correct: true, feedback: "Yes. It keeps the time and removes a link nobody gave." }
           - { id: maybe, text: "Change so to perhaps because, which makes the link sound softer.", feedback: "A softer link is still a link with no source." }
@@ -117,20 +117,20 @@ steps:
         prompt: Which sentence should go under the chart?
         options:
           - { id: close, text: "The bridge and the market date from within two years of each other.", correct: true, feedback: "Yes. It states what the chart shows and stops there." }
-          - { id: inspired, text: "The bridge's success encouraged the other town to open a market.", feedback: "The chart gives no success and no encouragement." }
+          - { id: inspired, text: "The bridge's success encouraged the distant town to open its market.", feedback: "The chart gives no success and no encouragement." }
           - { id: never, text: "The bridge had no effect of any kind on the other town's market.", feedback: "The chart cannot show that either. No note speaks about effects." }
         unsure: "What would you need before writing about an effect?"
         hint: "Write only what the dates themselves can tell."
         retry:
-          prompt: "Another one. A note on the chart says: \"The mill closed after its dam broke, says the town's own book.\" Which sentence is best?"
+          prompt: "Another one. A note on the chart says: \"The mill closed because its dam broke, says the town's own book.\" Which sentence is best?"
           options:
-            - { id: says, text: "The town's book says the mill closed after its dam broke.", correct: true, feedback: "Yes. The link is stated by a named source, and you say whose it is." }
+            - { id: says, text: "The town's book says the mill closed because its dam broke.", correct: true, feedback: "Yes. You report the link and say whose it is. Whether the book is right is a further thing to check." }
             - { id: time, text: "The mill closed and the dam broke, with no link stated anywhere.", feedback: "The note does state one. Do not leave out what the source says." }
             - { id: all, text: "Broken dams closed the mills of every town in that region.", feedback: "The note speaks of one mill only." }
 
 recall:
   - { id: ih-g09.u8.l31.r1, q: "What do you need before saying one event caused another?", a: "A source that states the link. Closeness in time is not enough." }
-  - { id: ih-g09.u8.l31.r2, q: "What link does the museum's record state about Multan?", a: "An unsuccessful encounter in 1224 with Jalal al-Din Khwarazm-Shah weakened Qabacha, whom Iltutmish defeated in 1228." }
+  - { id: ih-g09.u8.l31.r2, q: "What link does the museum's record state about Multan?", a: "An unsuccessful encounter in about 1224 with Jalal al-Din Khwarazm-Shah weakened Qabacha, whom Iltutmish defeated in about 1228." }
 
 paper:
   title: Without a screen

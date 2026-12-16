@@ -9,7 +9,7 @@ outcome:
   can: improve a timeline entry by citing a source, qualifying a claim and noting the change
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: cite, term: cite, plain: "to say where a piece of information comes from" }
   - { id: qualify, term: qualify, plain: "to add the limit that keeps a claim true, such as about or according to" }
@@ -68,7 +68,7 @@ steps:
         title: Where this comes from
         source: "w:museum-records"
         text: |
-          The Islam Museum's record of Samudra Pasai is marked as published, but no historian has checked it for this school.
+          The Islam Museum's record of the kingdom, Samudra Pasai, is marked as published. That is its status on the museum's site; it does not mean a historian has checked it. The museum's separate card on Malik al-Salih, the person, is a draft whose book entry is unchecked.
 
   - id: try
     title: Order the revision
@@ -119,7 +119,7 @@ steps:
         prompt: Which revision is best?
         options:
           - { id: split, text: "Founded about 1400; first checkable mention 1403. Source named.", correct: true, feedback: "Yes. It separates the estimate from the mention and cites." }
-          - { id: cite, text: "Founded in 1403. Source: the museum's record of Malacca.", feedback: "Adding a source does not help if the source says something else." }
+          - { id: cite, text: "Founded in 1403, when it is named. Source: the museum's record of Malacca.", feedback: "Adding a source does not help if the source says something else." }
           - { id: soft, text: "Founded perhaps in 1403, though nobody can really know.", feedback: "The doubt is put in the wrong place. 1403 is a firm mention, not the founding." }
         unsure: "Which year belongs to the founding, and which to the mention?"
         hint: "Compare each revision with both halves of the source."

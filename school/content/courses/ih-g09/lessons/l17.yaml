@@ -9,7 +9,7 @@ outcome:
   can: describe the Ilkhanate as a Mongol state in Persia, with its place, rulers and dates from the record
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
 terms:
   - { id: dynasty, term: dynasty, plain: "a line of rulers from one family" }
   - { id: ilkhanate, term: Ilkhanate, plain: "the Mongol dynasty that ruled Persia and Mesopotamia in the thirteenth and fourteenth centuries" }
@@ -50,9 +50,9 @@ steps:
           Its first ruler was Hulagu. His brother Mongke, the Great Khan, gave him the task of extending Mongol control over Persia, Mesopotamia and, if possible, Syria and Egypt. Hulagu took the fortress of Alamut and then, after talks with the caliph broke down, went on to Baghdad, which fell on 10 February 1258.
       - type: text
         text: |
-          In 1260 a Mamluk army from Egypt stopped the Mongol advance at a place called Ayn Jalut. The article says this encounter gave the Mongol state of Persia its final boundaries.
+          In 1260 a Mamluk army from Egypt halted that Mongol advance at a place called Ayn Jalut. The article says this encounter gave the Mongol state of Persia its final boundaries. The rivalry between the two sides did not end there.
 
-          The museum's data gives the state's start as 1256 and its end as 1335. These rest on a single source, so hold them with care. The record also says effective rule ended with the death of the ruler Abu Said in 736 AH, 1335.
+          The museum's data gives the state's start as 1256 and its end as 1335. These rest on a single source, so hold them with care. The record also says effective rule ended with the death of the ruler Abu Said in 736 AH (about 1335).
       - type: gloss
         term: ilkhanate
       - type: gloss
@@ -89,7 +89,7 @@ steps:
         items:
           - { id: i1, text: "The first of these rulers was Hulagu.", category: who, feedback: "This names a person." }
           - { id: i2, text: "The state covered Persia and Mesopotamia.", category: where, feedback: "This names lands." }
-          - { id: i3, text: "Effective rule ended in 736 AH, 1335.", category: when, feedback: "This gives a year." }
+          - { id: i3, text: "Effective rule ended in 736 AH, about 1335.", category: when, feedback: "This gives a year." }
           - { id: i4, text: "The last effective ruler was Abu Said.", category: who, feedback: "This names a person." }
         hint: "Ask what the sentence mainly tells you: a person, a land or a time."
 
@@ -106,7 +106,7 @@ steps:
         prompt: Which sentence best repairs the note "They took Baghdad and that was that"?
         options:
           - { id: rule, text: "Then a Mongol dynasty ruled Persia into the next century.", correct: true, feedback: "Yes. It adds what the record says came after." }
-          - { id: all, text: "Then the Mongols ruled Egypt and Syria for good.", feedback: "The record says their advance was stopped at Ayn Jalut." }
+          - { id: all, text: "Then the Mongols ruled Egypt and Syria for good.", feedback: "The record says that advance was halted at Ayn Jalut." }
           - { id: none, text: "Then no one ruled Persia until the fourteenth century.", feedback: "The record names a dynasty that did rule there." }
         unsure: "Which sentence matches the dates you read?"
         hint: "Ask what the record says about the years after 1258."
@@ -131,15 +131,15 @@ steps:
         retry:
           prompt: "Another invented label reads, \"The Ilkhanate ruled from Cairo.\" What is the best correction?"
           options:
-            - { id: persia, text: "Its lands were Persia and Mesopotamia, not Egypt.", correct: true, feedback: "Yes. Egypt was under the Mamluks, who stopped the Mongol advance." }
+            - { id: persia, text: "Its lands were Persia and Mesopotamia, not Egypt.", correct: true, feedback: "Yes. Egypt was under the Mamluks, who halted the advance at Ayn Jalut." }
             - { id: hejaz, text: "Its lands were Egypt, Syria and the Hijaz.", feedback: "Those are the lands the record gives to the Mamluk state." }
             - { id: none, text: "It had no lands, being only a title given to one person.", feedback: "The record describes a dynasty that governed land." }
 
 recall:
   - { id: ih-g09.u5.l1.r1, q: "What was the Ilkhanate?", a: "The Mongol dynasty that ruled Persia and Mesopotamia in the thirteenth and fourteenth centuries, beginning with Hulagu." }
-  - { id: ih-g09.u5.l1.r2, q: "Where does the record say the Mongol advance was stopped, and by whom?", a: "At Ayn Jalut in 1260, by a Mamluk army from Egypt." }
+  - { id: ih-g09.u5.l1.r2, q: "Where does the record say the Mongol advance of 1260 was halted, and by whom?", a: "At Ayn Jalut in 1260, by a Mamluk army from Egypt." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three boxes headed Who, Where and When. Put these in the right box: the first ruler was Hulagu; Persia and Mesopotamia; 1335; the last effective ruler was Abu Said. Then draw a line with the years 1256, 1258, 1260 and 1335 and write one thing beside each year that the lesson says happened.
+    Draw three boxes headed Who, Where and When. Put these in the right box: the first ruler was Hulagu; Persia and Mesopotamia; about 1335; the last effective ruler was Abu Said. Then draw a line with the years 1256, 1258, 1260 and 1335 and write one thing beside each year that the lesson says happened.
