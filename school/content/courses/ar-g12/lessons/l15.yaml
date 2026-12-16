@@ -1,0 +1,142 @@
+id: ar-g12.u4.l15
+unit: ar-g12.u4
+number: 15
+slug: two-ways-to-say-a-saying
+title: Two ways to say a saying
+question: Should a saying be literal or natural?
+outcome:
+  id: ar-g12.u4.o3
+  can: compare a closer and a freer rendering of a sentence and say what each keeps and loses
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: literal, term: closer rendering, plain: "English that stays near the Arabic words and order" }
+  - { id: free, term: freer rendering, plain: "English that sounds natural, even if the parts change" }
+sources: ["q:96:1"]
+
+steps:
+  - id: open
+    title: A card for a friend
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Maha is making a card for a friend who is waiting for news. She wants to add a well-known Arabic saying. Her cousin Fares says, "Translate it word for word, or it is not honest." Maha says, "Then nobody will feel it." Neither has said yet what the card is for, or who will read it.
+      - type: words
+        title: The saying
+        entries: [p4s6]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before comparing, who is right?
+        options:
+          - { id: both, text: "Each has a point; the purpose and an honest note decide.", correct: true, feedback: "Yes. Both renderings can be honest if you say what you chose." }
+          - { id: fares, text: "Fares, because only a word-for-word version is faithful.", feedback: "A word-for-word version can sound odd and still miss the force." }
+          - { id: maha, text: "Maha, because a saying may be rewritten in any way you like.", feedback: "A freer version still answers to the Arabic." }
+        unsure: "What could each version lose?"
+        hint: "Ask what a reader needs from this card."
+
+  - id: read
+    title: Weigh two renderings
+    minutes: 6
+    blocks:
+      - type: words
+        title: Three sentences. Cover the meaning column first
+        entries: [p4s6, p4s7, p4s8]
+      - type: gloss
+        term: literal
+      - type: gloss
+        term: free
+      - type: compare
+        title: Two AI-written renderings of each
+        columns: ["Closer", "Freer"]
+        rows:
+          - { label: "The patience saying", cells: ["Patience is the key of relief.", "Hold on: patience opens the way out."] }
+          - { label: "The time sentence", cells: ["Truly, time is precious.", "Time matters."] }
+          - { label: "The day exclamation", cells: ["O what a day it is, a beautiful one!", "What a lovely day!"] }
+      - type: text
+        text: |
+          *Inna* at the start of the second sentence adds emphasis; "Time matters" drops it and weakens "precious". In the third, *yaa* calls out, so a plain "It is a nice day" would lose the exclamation.
+
+          Purpose matters. A poster, a study note and a talk can each call for a different version of one sentence. Whatever you choose, say what you chose and what it costs.
+
+          To be fair to the view you reject, state it at its strongest. The case for the closer version is that the reader can see the image, a key, and judge it. The freer version decides for the reader.
+
+          And the case for the freer version is that a reader who meets a saying wants to feel its force at once, which a strange phrase can block.
+      - type: source
+        ref: "q:96:1"
+        teach_heading: A translator's older English
+        teach: |
+          Pickthall's English here has "thy Lord" and "createth", old forms of "your Lord" and "creates".
+        applies: |
+          His style is one choice of 1930. This course shows it and does not rewrite it. Comparing your own sentences is safe practice; a verse is not material for your own version.
+      - type: example
+        title: A worked note
+        setup: "You choose a version of the time sentence."
+        moves:
+          - { label: Choice, text: "Time is precious." }
+          - { label: Kept, text: "Precious, the same idea." }
+          - { label: Lost, text: "The emphasis of inna, unless you add truly." }
+
+  - id: try
+    title: Keep and lose
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-loss
+        evidence: guided
+        prompt: "Which version of the patience saying is each remark about?"
+        categories:
+          - { id: close, label: "Patience is the key of relief." }
+          - { id: free, label: "Hold on: patience opens the way out." }
+        items:
+          - { id: a, text: "Keeps a noun for the key, as the Arabic has.", category: close, feedback: "miftaah is a noun, a key." }
+          - { id: b, text: "Turns the key into an action.", category: free, feedback: "\"Opens\" replaces the noun." }
+          - { id: c, text: "Adds words of encouragement the Arabic does not have.", category: free, feedback: "\"Hold on\" is added." }
+          - { id: d, text: "Sounds a little unusual in English: key of.", category: close, feedback: "Closeness can cost natural sound." }
+        hint: "Check each version against the Arabic word for word."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "A translation is the text itself." It is a choice made by someone, at a time and for a reader. The freer card may move your friend; it is still not the Arabic saying. If you quote it, say that it is a rendering, and whose.
+
+  - id: transfer
+    title: Choose for a purpose
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A learner of Arabic wants to see how {w:p4s7} is built. Which rendering and note fit that purpose?"
+        options:
+          - { id: close, text: "\"Truly, time is precious\", noting that inna gives truly.", correct: true, feedback: "Yes. It shows the parts the learner wants to see." }
+          - { id: free, text: "\"Time matters\", with no note, because it is short and clear.", feedback: "It hides inna and weakens precious, which the learner wants to see." }
+          - { id: both, text: "Both, with no word about how either differs from the Arabic.", feedback: "Without a note the learner cannot tell what each did." }
+        reason:
+          prompt: Why does that fit?
+          options:
+            - { id: purpose, text: "The reader wants the building; the note shows it.", correct: true, feedback: "Yes. Purpose guides the choice." }
+            - { id: longer, text: "A longer rendering is always more faithful than a short one.", feedback: "Length is not faithfulness." }
+            - { id: only, text: "It is the only English that a translator could ever choose.", feedback: "Other honest choices exist." }
+        unsure: "What does this reader want to see?"
+        hint: "Start from who will read it and why."
+        retry:
+          prompt: "Another one. A speaker wants {w:p4s8} on a welcome poster. Which fits?"
+          options:
+            - { id: what, text: "\"What a beautiful day!\", noted as a rendering of an exclamation.", correct: true, feedback: "Yes. It sounds natural and keeps the calling-out force." }
+            - { id: gloss, text: "\"O for-it from a-day beautiful\", as the poster's main line.", feedback: "A gloss shows building but a poster needs natural English." }
+            - { id: flat, text: "\"The day is acceptable\", as it is safer than an exclamation.", feedback: "It loses the delight and the exclamation." }
+
+recall:
+  - { id: ar-g12.u4.l15.r1, q: "What can a closer rendering keep, and what can it cost?", a: "It can keep the image and order of the Arabic; it can sound unusual in English." }
+  - { id: ar-g12.u4.l15.r2, q: "What does inna add in the time sentence?", a: "Emphasis. A rendering may carry it with a word such as truly." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose one of the three sentences. Write a closer and a freer version of your own. Under each, list one thing kept and one thing lost. Then write the best argument for the version you did not choose.

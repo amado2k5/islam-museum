@@ -1,0 +1,148 @@
+id: ar-g12.u2.l7
+unit: ar-g12.u2
+number: 7
+slug: ends-of-nouns
+title: The ends of nouns
+question: What do endings on nouns tell you?
+outcome:
+  id: ar-g12.u2.o3
+  can: notice u, a and i endings on nouns and say what they often suggest
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ending, term: ending, plain: "the last sound of a word, which can change with its job in the sentence" }
+  - { id: clue, term: clue, plain: "a sign that points towards an answer without proving it" }
+sources: ["q:96:1"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mariam meets the same word twice. Once it ends in -u and once in -a. She asks whether it is a printing mistake or whether the small mark at the end is doing a job.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which idea is worth testing first?
+        options:
+          - id: job
+            text: "The ending may show what part the word plays in the sentence."
+            correct: true
+            feedback: "Yes. Test it on sentences where you know who did what."
+          - id: mistake
+            text: "One of the two must be a printing mistake, as a word has one ending."
+            feedback: "In Arabic a noun's last vowel can change. Look before calling it a fault."
+          - id: meaning
+            text: "The two endings give the word two unrelated meanings in the dictionary."
+            feedback: "It is the same word. The ending points to its role."
+        unsure: "Compare where the word sits in each sentence."
+        hint: "Ask what changed around the word."
+
+  - id: read
+    title: Three clues
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:96:1"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse is a command to read, in the name of the Lord who creates.
+        applies: |
+          Do not use the verse to test the clues below. They come from the course's own sentences.
+      - type: gloss
+        term: ending
+      - type: gloss
+        term: clue
+      - type: words
+        title: Two sentences
+        entries: [p2s4, p2s5]
+      - type: text
+        text: |
+          In these sentences three endings give clues. **u** often marks the doer: al-murshidu, the guide. **a** often marks what the action falls on: al-kharaa'ita, the maps. It can also tell how: sharhan waadihan, clearly. **i** often follows words such as ‘an, "about": ‘an turuqi. It also marks the second noun in a pair: turuqi t-tijaarati, routes of trade.
+
+          Some words, like the name Hudaa, show no changing ending.
+
+          Use the clue after you have a first guess about the meaning, not instead of one. Ask: which word is doing, which is receiving, and does the last vowel agree? Where the clue and the meaning disagree, keep both notes and ask a teacher. A course written by an AI cannot promise that every vowel is right. Treat each note as a first draft.
+      - type: figure
+        asset: ar-g12-u2-endings
+      - type: example
+        title: A worked example
+        setup: "Zayn reads sentence 4."
+        moves:
+          - { label: al-murshidu, text: "Ends in u: a likely doer. The guide explains." }
+          - { label: al-kharaa'ita, text: "Ends in a: likely what is explained. The maps." }
+          - { label: Check, text: "The meaning agrees: the guide explained the maps." }
+
+  - id: try
+    title: Match the clue
+    minutes: 4
+    blocks:
+      - type: sort
+        id: end-sort
+        evidence: guided
+        prompt: "In sentences 4 and 5, what clue does each word give?"
+        categories:
+          - { id: u, label: "u: likely the doer" }
+          - { id: a, label: "a: likely the target of the action" }
+          - { id: i, label: "i: after a word like about, or in a pair" }
+        items:
+          - { id: guide, text: "al-murshidu", category: u, feedback: "The guide does the explaining." }
+          - { id: maps, text: "al-kharaa'ita", category: a, feedback: "The maps are explained." }
+          - { id: question, text: "su'aalan", category: a, feedback: "A question is what she asked." }
+          - { id: routes, text: "turuqi", category: i, feedback: "It follows ‘an, about." }
+          - { id: trade, text: "t-tijaarati", category: i, feedback: "Second noun in routes of trade." }
+        hint: "Look at the last vowel, ignoring the final n sound."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          These are clues, not full parsing. Arabic grammar has more cases than this lesson shows, and some endings look different. In sentence 6, al-jawaabu and tawiilun both end in u, and nobody does anything there. So u does not always mean a doer.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In {w:p3s1}, which word do the endings suggest is being written?"
+        options:
+          - id: kitab
+            text: "kitaaban"
+            correct: true
+            feedback: "Yes. Its a ending marks the likely target of writing."
+          - id: writer
+            text: "al-kaatibu"
+            feedback: "Its u suggests the doer, the writer."
+          - id: office
+            text: "maktabihi"
+            feedback: "Its i follows fii, in. It tells where."
+        reason:
+          prompt: Which clue did you use?
+          options:
+            - { id: a, text: "a often marks the target of an action.", correct: true, feedback: "Yes. It is a clue that the meaning can confirm." }
+            - { id: long, text: "The longest word in a sentence is the target.", feedback: "Length tells nothing about role." }
+            - { id: last, text: "The last word is always the thing acted on.", feedback: "Here the last word tells where." }
+        unsure: "Find the word that follows the verb and ends in a."
+        hint: "Ask what each last vowel often suggests."
+        retry:
+          prompt: "Another one. In {w:p4s2}, which word is likely the thing loved?"
+          options:
+            - { id: read, text: "l-qiraa'ata", correct: true, feedback: "Yes. It ends in a, and reading is what is loved." }
+            - { id: brother, text: "akhii", feedback: "It means my brother, the one who loves. The -ii means my." }
+            - { id: loves, text: "yuhibbu", feedback: "That is the verb, loves, not the thing loved." }
+
+recall:
+  - { id: ar-g12.u2.l7.r1, q: "What do u, a and i on nouns often suggest?", a: "u the doer or the thing talked about, a the target of the action or how, i after words like about or on the second noun of a pair." }
+  - { id: ar-g12.u2.l7.r2, q: "Why call these clues rather than rules?", a: "They often hold but not always, and full parsing has more to it. The meaning must agree." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy sentences 4 and 5. Circle each noun's last mark and write u, a or i above it. Next to each, write what you think it tells you, then check with the meaning. Put a question mark beside any you are not sure of, to ask a teacher.

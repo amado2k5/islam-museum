@@ -1,0 +1,123 @@
+id: ar-g12.u8.l32
+unit: ar-g12.u8
+number: 32
+slug: the-second-draft
+title: The second draft
+question: What did you change, and what comes next?
+outcome:
+  id: ar-g12.u8.o4
+  can: revise a talk, record what changed and plan further study
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: revise, term: revise, plain: "to go back over your work and make it better" }
+  - { id: record, term: record of changes, plain: "a short list of what you altered and why" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sara practises her talk, then changes three things. A week later she cannot say what she changed, or whether the new English still matches the Arabic.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would have saved her trouble?
+        options:
+          - { id: list, text: "A short list of each change and the reason, beside the draft.", correct: true, feedback: "Yes. She could check each one." }
+          - { id: clean, text: "A clean new copy of the talk, with the old draft thrown away.", feedback: "Then there is nothing to compare with." }
+          - { id: none, text: "Making no changes at all after the first draft.", feedback: "Revision is how work improves. The problem was losing track." }
+        unsure: "How could she compare the new version with the old?"
+        hint: "Ask what she would need to look at."
+
+  - id: read
+    title: Read and revise
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: revise
+      - type: gloss
+        term: record
+      - type: words
+        title: The closing line
+        entries: [p8s4]
+      - type: text
+        text: |
+          Cover the meaning column and read the thanks. The *-kum* at the end means your, said to more than one person. Before you finish, check four things: each English line matches its Arabic; changes are marked; anything unchecked says so; the sources are written. If an assistant helped, say how and what you checked.
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse declares Allah exalted, tells Prophet Muhammad not to hasten with the Qur'an before its revelation has been completed to him, and tells him to ask his Lord to increase him in knowledge.
+        applies: |
+          The closing words are a prayer for more knowledge. This lesson applies no rule from it to your studies; it only notes that the end of a course need not be the end of learning.
+      - type: example
+        title: A worked example
+        setup: "Sara records one change."
+        moves:
+          - { label: Before, text: "I read a text and translated it." }
+          - { label: After, text: "I read a short text and translated it." }
+          - { label: Why, text: "The Arabic has qasiiran, short, and my first English left it out." }
+      - type: text
+        text: |
+          **What comes next.** In Open Islamic Education, a free, non-degree programme of study, the first-year courses ARB101 and ARB102 take this further. Any undergraduate course will expect reading with notes, references, argument and honest work.
+
+  - id: try
+    title: Sort the checks
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-checks
+        evidence: guided
+        prompt: "Which of these can you settle yourself, and which needs a knowledgeable person?"
+        categories:
+          - { id: self, label: I can check this }
+          - { id: teacher, label: A teacher should check this }
+        items:
+          - { id: listed, text: "Whether every change is on my list.", category: self, feedback: "Compare the two drafts line by line." }
+          - { id: refs, text: "Whether each source line has all its parts.", category: self, feedback: "Compare each with the course style." }
+          - { id: new, text: "Whether an Arabic word I altered is now correct.", category: teacher, feedback: "A change to the Arabic needs someone who knows it." }
+          - { id: sounds, text: "Whether my sounds are right.", category: teacher, feedback: "This needs a listener who is qualified to judge." }
+        hint: "Ask whether comparing two pages is enough to decide."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Finishing a course can feel like proof of a level. It is not: nobody here has read your work or heard you, and the school grants no certificate. Say instead what you can do now, with an example, and what you still cannot. That gives your next step, such as reading one short passage each week with a dictionary.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which plan for the next two months is the most useful for Nur, who reads slowly and has not had her sounds checked?"
+        options:
+          - { id: vague, text: "Try to get much better at Arabic in general, by studying whenever there happens to be time.", feedback: "Nothing says what to do or when, so progress is hard to see." }
+          - { id: plan, text: "One short passage a week with a dictionary, and find a teacher for sounds.", correct: true, feedback: "Yes. It is small, clear and covers what she cannot check alone." }
+          - { id: huge, text: "Memorise a whole dictionary before reading any more passages.", feedback: "This is not realistic, and reading is how words are met in use." }
+        unsure: "Which plan says what she will do and covers the unchecked part?"
+        hint: "Look for steps she could actually carry out."
+        retry:
+          prompt: "Another one. Zaid changed a verb in his talk after an assistant suggested it. What should his record say?"
+          options:
+            - { id: all, text: "The change, the reason, the assistant's part and whether it was checked.", correct: true, feedback: "Yes. A reader can see what happened and what is open." }
+            - { id: new, text: "Only the new verb and where it goes in the talk, since the old one no longer matters.", feedback: "Without the old form nobody can compare." }
+            - { id: hide, text: "The change and the reason, leaving out the assistant.", feedback: "Saying how an assistant was used is part of honest work." }
+
+recall:
+  - { id: ar-g12.u8.l32.r1, q: "What four things do you check before finishing?", a: "English matches Arabic, changes are marked, unchecked points say so, and sources are written." }
+  - { id: ar-g12.u8.l32.r2, q: "What does finishing this course not give?", a: "No certificate and no proof that your Arabic or sounds have been checked." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: before, after, why. Record each change to your talk. Below, write one thing you can do now, one you cannot yet, and one small step for next week.

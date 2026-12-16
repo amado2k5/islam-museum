@@ -1,0 +1,133 @@
+id: ar-g12.u4.l13
+unit: ar-g12.u4
+number: 13
+slug: one-word-many-words
+title: One word, many words
+question: What has no one-word match?
+outcome:
+  id: ar-g12.u4.o1
+  can: explain how a short Arabic phrase such as ‘indii is carried into natural English
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: rendering, term: rendering, plain: "a way of carrying a meaning into another language" }
+  - { id: gloss, term: word-for-word gloss, plain: "English set under each Arabic word, to show how the sentence is built" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: Where is "have"?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim wants to say in Arabic that he has a question. He looks for one word for "have" to copy into his sentence. The course sentence he finds has only two words, and neither seems to be a verb. He wonders whether something has been left out, or whether Arabic builds the idea in another way.
+      - type: words
+        title: The sentence Karim found
+        entries: [p4s1]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If {w:sual} is a question, what might the other word be doing?
+        options:
+          - { id: place, text: "Saying \"with me\", which becomes \"I have\"", correct: true, feedback: "Yes. It joins a word for at or with to an ending for me." }
+          - { id: verb, text: "Acting as the verb \"have\", with the speaker left out", feedback: "There is no verb in this sentence. Look at what the word is built from." }
+          - { id: ask, text: "Turning the sentence into a request to be answered", feedback: "The meaning shown is a plain statement about having a question." }
+        unsure: "Compare the two words: which of them could carry the speaker?"
+        hint: "Think about what an ending on a word can add."
+
+  - id: read
+    title: Look under the surface
+    minutes: 6
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [p4s1, p4s2]
+      - type: gloss
+        term: rendering
+      - type: gloss
+        term: gloss
+      - type: text
+        text: |
+          *‘Indii* is *‘inda* (at, with) joined to *-ii* (me). A word-for-word gloss reads "with-me a-question". Natural English says "I have a question". Nothing is wrong with either: the gloss shows the building, the rendering speaks English.
+
+          So when a sentence seems to lack a word you expect, look for a small word and an ending that do the job together. Then ask what an English speaker would naturally say in that place.
+
+          In *yuhibbu akhii l-qiraa'ata*, the gloss is "loves my-brother the-reading". English moves the brother first and drops "the".
+
+          Neither sentence is wrong or strange in Arabic. Each language simply builds the same idea with different parts. Reading well means seeing the parts and then saying the whole.
+
+          The gloss is a tool for study. It is not something you would hand to a reader who only wants the meaning.
+      - type: figure
+        asset: ar-g12-u4-renderings
+      - type: source
+        ref: "q:20:114"
+        teach_heading: Two words, more English
+        teach: |
+          Pickthall's English of this verse ends with a prayer: Increase me in knowledge.
+        applies: |
+          The last two words of the Arabic verse are carried by four English words. Counting words is this lesson's observation. It does not explain the verse.
+      - type: example
+        title: A worked example
+        setup: "Render akhii."
+        moves:
+          - { label: Parts, text: "akh (brother) and -ii (my)." }
+          - { label: Gloss, text: "brother-my." }
+          - { label: Rendering, text: "my brother: one Arabic word, two English ones." }
+
+  - id: try
+    title: Gloss or rendering?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-kinds
+        evidence: guided
+        prompt: "Which of these show how the Arabic is built, and which read as natural English?"
+        categories:
+          - { id: gloss, label: Word-for-word gloss }
+          - { id: natural, label: Natural rendering }
+        items:
+          - { id: a, text: "with-me a-question", category: gloss, feedback: "It follows the parts of the Arabic." }
+          - { id: b, text: "I have a question.", category: natural, feedback: "This is how English says it." }
+          - { id: c, text: "loves my-brother the-reading", category: gloss, feedback: "It keeps the Arabic order." }
+          - { id: d, text: "My brother loves reading.", category: natural, feedback: "English order, and no 'the'." }
+        hint: "Would an English speaker say it that way?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "One Arabic word, one English word." A meaning belongs to the sentence, not to a tally of words. One word can need several English words, and a small English word such as "a" may have no separate Arabic word beside it. Read the whole sentence first, decide what it says, and only then decide how many English words you need.
+
+  - id: transfer
+    title: A new sentence
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "{w:p8s5}. The ending -kum is \"you\", said to several people. Which note on the rendering is accurate?"
+        options:
+          - { id: with, text: "‘indakum is like \"with you\", which English turns into \"you have\".", correct: true, feedback: "Yes. It is the same building as ‘indii, with a different ending." }
+          - { id: verb, text: "‘indakum is a past verb that means \"you had\" at some time.", feedback: "It is not a verb. It is at or with, plus an ending for you." }
+          - { id: word, text: "‘indakum is a single English word, \"have\", with nothing about you.", feedback: "The ending -kum carries the you." }
+        unsure: "Split the word the way ‘indii was split."
+        hint: "Separate the front part from the ending."
+        retry:
+          prompt: "Another one. A friend glosses {w:p4s2} as a sentence and writes \"Loves my brother reading\". What is the best advice?"
+          options:
+            - { id: order, text: "That follows Arabic order; in English put the brother first.", correct: true, feedback: "Yes. The building is Arabic; the rendering should be English." }
+            - { id: keep, text: "Keep it, because a rendering must never change word order.", feedback: "Changing order is often needed to say the same thing in English." }
+            - { id: cut, text: "Remove the brother, since loves already says who is doing it.", feedback: "The brother is the one who loves. Leaving him out loses that." }
+
+recall:
+  - { id: ar-g12.u4.l13.r1, q: "What is ‘indii built from?", a: "‘inda (at, with) and -ii (me). English says \"I have\"." }
+  - { id: ar-g12.u4.l13.r2, q: "How is a gloss different from a rendering?", a: "A gloss shows how the Arabic is built. A rendering says it in natural English." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the two sentences of this lesson. Under each, write a gloss with hyphens joining parts of one word, then a natural rendering. Draw lines from each Arabic word to the English that carries it.

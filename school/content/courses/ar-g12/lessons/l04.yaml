@@ -1,0 +1,146 @@
+id: ar-g12.u1.l4
+unit: ar-g12.u1
+number: 4
+slug: tell-it-back
+title: Tell it back
+question: How do you know you have understood?
+outcome:
+  id: ar-g12.u1.o4
+  can: retell a passage in English and check each claim against the text
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: retell, term: retell, plain: "say what a text says in your own words" }
+  - { id: claim, term: claim, plain: "one thing that a statement says is so" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hadia finishes a passage and says, "I understood it." Her friend asks her to tell it back. She says the man loved reading since childhood and visited the library with friends. Neither idea is in the passage.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best way to test a feeling of having understood?
+        options:
+          - id: retell
+            text: "Tell it in your own words, then check each statement against the sentences."
+            correct: true
+            feedback: "Yes. The retelling shows what you think it says, and the check shows where that differs."
+          - id: again
+            text: "Read the passage once more and see whether it now feels more familiar than before."
+            feedback: "Familiarity grows with rereading, even where understanding does not."
+          - id: words
+            text: "Make sure you can give an English meaning for each word, one word at a time."
+            feedback: "Knowing single words does not show that you have followed who did what."
+        unsure: "How did Hadia's friend discover the problem?"
+        hint: "Ask which choice could reveal an idea you added yourself."
+
+  - id: read
+    title: Retell, then check
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, the verse says Allah is exalted, the True King. It tells Prophet Muhammad not to hasten with the Qur'an before its revelation is completed to him, and to say: My Lord, increase me in knowledge.
+        applies: |
+          The sentences above restate the verse: a paraphrase, not the verse itself. The check below is this lesson's method, not the verse's.
+      - type: gloss
+        term: retell
+      - type: gloss
+        term: claim
+      - type: text
+        text: |
+          Retell in short English sentences with the passage covered. Then uncover it and check three things. Is each claim in the text? Is anything important missing, such as who, when or a "but"? Is the order right?
+
+          Mark each claim: found, not found, or different.
+
+          A good retelling is shorter than the text and keeps what matters. It may leave out a detail such as the size of a notebook, but it must not change one. If a friend heard only your retelling, would they learn what the passage teaches and nothing it does not?
+      - type: words
+        title: Passage 1
+        entries: [p1s1, p1s2, p1s3, p1s4, p1s5, p1s6, p1s7, p1s8]
+      - type: example
+        title: A worked check
+        setup: "Tariq says: Salim goes to the library every day and reads stories."
+        moves:
+          - { label: Library, text: "Found: sentences 1 and 2." }
+          - { label: Every day, text: "Different: the text says every week." }
+          - { label: Reads stories, text: "Only part: he read short stories at first, then began articles about history." }
+
+  - id: try
+    title: Check the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claim-sort
+        evidence: guided
+        prompt: Check each claim against passage 1.
+        categories:
+          - { id: found, label: Found in the text }
+          - { id: absent, label: Not said }
+          - { id: differs, label: The text says otherwise }
+        items:
+          - { id: window, text: He sits near the window., category: found, feedback: "Sentence 3 says so." }
+          - { id: aloud, text: He reads aloud to the people near him., category: differs, feedback: "Sentence 3 says he reads quietly." }
+          - { id: young, text: He has read at this library since childhood., category: absent, feedback: "No sentence mentions childhood." }
+          - { id: notebook, text: He writes new words in a small notebook., category: found, feedback: "Sentence 7 says so." }
+          - { id: teacher, text: A teacher chose the articles for him., category: absent, feedback: "No teacher appears." }
+        hint: "Find the sentence that speaks of the same thing before you decide."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Guesses feel like reading. Keep them in a separate line that begins "I think". A retelling also need not copy the English meanings word for word. It must keep who did what, when, and any contrast. If you cannot place a claim, write "not sure" and look again.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Rana retells {w:p1s7} as: \"He writes all the words he reads in a big notebook.\" What needs changing?"
+        options:
+          - id: two
+            text: "Only the new words are written, and the notebook is small."
+            correct: true
+            feedback: "Yes. Both changes follow al-jadiidata, the new ones, and saghiirin, small."
+          - id: one
+            text: "Only the size is wrong; writing all the words is fine."
+            feedback: "Look again at which words: al-jadiidata means the new ones." 
+          - id: none
+            text: "Nothing: a retelling may change details if the idea is near."
+            feedback: "Your own words are welcome, but the facts must stay the same." 
+        reason:
+          prompt: Why does this matter for the whole passage?
+          options:
+            - { id: habit, text: "It changes what we learn about how he studies.", correct: true, feedback: "Yes. Changing it changes what the passage says about how he learns." }
+            - { id: long, text: "A longer retelling is always treated as the better one.", feedback: "Length does not make a retelling accurate." }
+            - { id: copy, text: "Every retelling must copy the printed English exactly.", feedback: "Your own words are fine when the claims stay true." }
+        unsure: "Which words in the sentence describe the words and the notebook?"
+        hint: "Test each describing word against the sentence."
+        retry:
+          prompt: "Another one. Sami retells {w:p1s8} as: \"In the morning he writes more words.\" What is right?"
+          options:
+            - { id: evening, text: "It is in the evening, and he goes over them.", correct: true, feedback: "Yes. al-masaa' is the evening and yuraaji‘uhaa is goes over them." }
+            - { id: time, text: "Only the time is wrong; he does write more words.", feedback: "Writing is in sentence 7. Sentence 8 says he goes over them." }
+            - { id: fine, text: "It is right, as the morning and evening do not matter.", feedback: "The time is part of the claim." }
+
+recall:
+  - { id: ar-g12.u1.l4.r1, q: "Which three things do you check after retelling?", a: "That each claim is in the text, that nothing important is missing, and that the order is right." }
+  - { id: ar-g12.u1.l4.r2, q: "Where do your guesses go?", a: "In a separate line that begins 'I think', kept apart from what the text says." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cover passage 1 and write a retelling of at most five sentences. Uncover it. Write the sentence number beside each claim. Cross out claims with no number, then add a line that begins "I think" for any guess you want to keep.

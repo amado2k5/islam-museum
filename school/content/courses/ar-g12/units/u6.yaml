@@ -1,0 +1,210 @@
+id: ar-g12.u6
+number: 6
+slug: unit-6
+title: A short argument
+question: How do you argue in simple Arabic?
+intro: |
+  You read one short argument about a daily reading habit in six sentences. You find its claim, its reasons, the view it answers and its closing, then plan and check a short argument of your own. The Arabic was written by an AI and has not been checked by a teacher.
+lessons: [ar-g12.u6.l21, ar-g12.u6.l22, ar-g12.u6.l23, ar-g12.u6.l24]
+likely_error: "Thinking that a smooth paragraph must be correct Arabic and a good argument."
+repair: "Check each part against a list, mark what you cannot confirm, and ask a reader who knows Arabic."
+summary_points:
+  - "A claim is a view someone could disagree with, not only a topic."
+  - "awwalan and thaaniyan set reasons in order; li'anna gives a because."
+  - "State another view fairly, concede what is right, then answer it."
+  - "Close by returning to the claim or giving a next step, then check against a list."
+key_visual: ar-g12-u6-argument-path
+handout:
+  title: An argument plan
+  task: |
+    On one page, draw five boxes: claim, first reason, second reason, other view and answer, closing. Fill them in English. Beside each, write the number of a course sentence you could use.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g12.u6.inv
+  title: Build and check an argument
+  minutes: 30
+  brief: "Use the course's sentences to build a short argument, give it an English version, find its weakest point and check it against a list."
+  steps:
+    - id: parts
+      title: Read the parts
+      minutes: 8
+      blocks:
+        - type: words
+          entries: [p6s1, p6s2, p6s3, p6s4, p6s5, p6s6]
+    - id: order
+      title: Rebuild it
+      minutes: 8
+      blocks:
+        - type: order
+          id: rebuild
+          evidence: guided
+          prompt: Cover the passage above. Put these English summaries in the argument's order.
+          items:
+            - { id: claim, text: "A useful habit is daily reading." }
+            - { id: words, text: "First reason: more words." }
+            - { id: people, text: "Second reason: understanding others." }
+            - { id: time, text: "The view: no time, and the reply." }
+            - { id: end, text: "Advice: choose a book you love." }
+          orders: [[claim, words, people, time, end]]
+          why: "Claim, two reasons in order, the other view with its reply, then the closing."
+          hint: "Which comes first: support or the claim it supports?"
+    - id: draft
+      title: Write your version
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked change
+          setup: "A learner strengthens the other view in English."
+          moves:
+            - { label: Course view, text: "I have no time." }
+            - { label: Stronger view, text: "When I am tired, reading feels like more work." }
+            - { label: Answer, text: "So choose a short text you enjoy and stop when you need to." }
+        - type: teachback
+          id: argument-report
+          prompt: "Write an English version of the six sentences, then add a stronger other view and your answer to it in English."
+          model: |
+            I want to speak about daily reading, a useful habit. First, it adds to my words. Second, it helps me understand others. Someone may say: I have no time, or I am too tired. That is a fair worry, but a short text I enjoy can begin it. To finish, choose a book you love.
+          criteria:
+            - "The claim, two reasons and the closing are all there."
+            - "The other view is put so that its holder would accept it."
+            - "The answer is no bigger than the reasons."
+  product: "An English version of the argument, with a stronger other view and answer, and a list of anything not checked."
+  self_check:
+    - "My claim could be disagreed with."
+    - "My reasons differ from each other."
+    - "I marked anything in Arabic that I changed as not checked."
+  paper: "Copy each of the six sentences onto a strip, mix them, rebuild the order, then write your English on the back."
+checks:
+  a:
+    id: ar-g12.u6.ca
+    title: Check A
+    items:
+      - id: ar-g12.u6.ca.1
+        goal: ar-g12.u6.o2
+        kind: recall
+        rationale: "Recall of the order words, from lesson 22."
+        type: choice
+        prompt: "What does {w:p6s2} begin with, in meaning?"
+        options:
+          - { id: first, text: "First", correct: true, feedback: "Yes. awwalan." }
+          - { id: second, text: "Second", feedback: "That is thaaniyan." }
+          - { id: finally, text: "To finish", feedback: "That is fi l-khitaami." }
+        unsure: "Look at the first word."
+        hint: "The first word sets the order."
+      - id: ar-g12.u6.ca.2
+        goal: ar-g12.u6.o1
+        kind: meaning
+        rationale: "Meaning of claim against topic, from lesson 21."
+        type: choice
+        prompt: "What makes a sentence a claim and not only a topic?"
+        options:
+          - { id: view, text: "It gives a view that someone could disagree with.", correct: true, feedback: "Yes." }
+          - { id: subj, text: "It names the subject that the whole talk is about.", feedback: "That is the topic." }
+          - { id: long, text: "It is the longest sentence of the talk.", feedback: "Length does not decide." }
+        unsure: "Could someone say no?"
+        hint: "Think about disagreement."
+      - id: ar-g12.u6.ca.3
+        goal: ar-g12.u6.o4
+        kind: source
+        show: "q:96:4"
+        rationale: "Saying only what a shown text says, a habit for checking drafts, from lesson 24."
+        type: choice
+        prompt: "A closing line says this verse advises everyone to own a pen. What would your check find?"
+        options:
+          - { id: not, text: "The English speaks of teaching by the pen; it gives no such advice.", correct: true, feedback: "Yes. A closing must not add to a source." }
+          - { id: yes, text: "The English says plainly that each person must own and use a pen.", feedback: "No such words appear." }
+          - { id: none, text: "The English does not mention a pen at all.", feedback: "It does mention the pen." }
+        unsure: "Read the English and compare."
+        hint: "Point to the words that say it."
+      - id: ar-g12.u6.ca.4
+        goal: ar-g12.u6.o3
+        kind: apply
+        rationale: "Meeting another view fairly, from lesson 23."
+        type: choice
+        prompt: "Claim: \"Learning five new words a week is useful.\" Which is the fairest other view?"
+        options:
+          - { id: forget, text: "Words learned from a list may be forgotten if they are never used.", correct: true, feedback: "Yes. A real worry that its holder would own." }
+          - { id: lazy, text: "People who object to learning words are simply too lazy to try it.", feedback: "A judgement of persons, not a view." }
+          - { id: none, text: "Nobody can possibly have any objection to this.", feedback: "That avoids the question." }
+        unsure: "Would a thoughtful objector say it?"
+        hint: "Pick what a real holder would accept."
+      - id: ar-g12.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: smooth text taken as correct."
+        type: choice
+        prompt: "An assistant offers a smooth new Arabic ending for your talk. You cannot check it. What do you do?"
+        options:
+          - { id: keep, text: "Use the course's closing, or mark the new one not checked and ask someone who knows.", correct: true, feedback: "Yes." }
+          - { id: use, text: "Use it, since it sounds more natural and fluent than the course sentence does.", feedback: "Sounding natural is not proof." }
+          - { id: hide, text: "Use it and tell listeners it was written by a teacher.", feedback: "That is not true." }
+        unsure: "What can you vouch for?"
+        hint: "Ask what you have checked."
+  b:
+    id: ar-g12.u6.cb
+    title: Check B
+    items:
+      - id: ar-g12.u6.cb.1
+        goal: ar-g12.u6.o3
+        kind: recall
+        rationale: "Recall of the reply in p6s5, from lesson 23."
+        type: choice
+        prompt: "In the reply of {w:p6s5}, what is said to be enough to begin?"
+        options:
+          - { id: ten, text: "Ten minutes", correct: true, feedback: "Yes. ‘ashra daqaa'iqa." }
+          - { id: hour, text: "One hour", feedback: "No hour is mentioned." }
+          - { id: book, text: "One whole book", feedback: "A book comes in the closing sentence." }
+        unsure: "Look for a number word."
+        hint: "Find the amount of time."
+      - id: ar-g12.u6.cb.2
+        goal: ar-g12.u6.o4
+        kind: meaning
+        rationale: "Meaning of fluent, from lesson 24."
+        type: choice
+        prompt: "What does fluent mean here?"
+        options:
+          - { id: smooth, text: "Smooth sounding, whether or not it is correct.", correct: true, feedback: "Yes." }
+          - { id: right, text: "Correct in every ending, word and vowel.", feedback: "That is a different thing." }
+          - { id: short, text: "Written in very few words.", feedback: "Length is not fluency." }
+        unsure: "Can a mistake sound smooth?"
+        hint: "Separate sound from correctness."
+      - id: ar-g12.u6.cb.3
+        goal: ar-g12.u6.o1
+        kind: source
+        show: "q:96:4"
+        rationale: "Separating what a text says from your own claim about it, from lesson 21."
+        type: choice
+        prompt: "Which sentence is a claim of your own, not a report of this verse's English?"
+        options:
+          - { id: mine, text: "Writing by hand is the best way to learn.", correct: true, feedback: "Yes. It goes beyond the words and can be disputed." }
+          - { id: pen, text: "The English of the verse mentions the pen.", feedback: "That is a report you can check." }
+          - { id: teach, text: "The English speaks of teaching.", feedback: "That is a report you can check." }
+        unsure: "Which could someone argue with beyond the text?"
+        hint: "Compare each with the English."
+      - id: ar-g12.u6.cb.4
+        goal: ar-g12.u6.o2
+        kind: apply
+        rationale: "Two different reasons in order, from lesson 22."
+        type: order
+        prompt: "Order these parts of an argument about writing a word list."
+        items:
+          - { id: claim, text: "A word list is useful." }
+          - { id: one, text: "First, I can look words up again." }
+          - { id: two, text: "Second, I can see which I forget." }
+        orders: [[claim, one, two]]
+        why: "The claim leads; first comes before second."
+        hint: "What do the order words tell you?"
+      - id: ar-g12.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: checking a smooth argument for gaps."
+        type: choice
+        prompt: "A smooth talk says walking is useful, gives one reason twice and ignores any objection. What is the best verdict?"
+        options:
+          - { id: gaps, text: "It reads well but needs a second reason and another view.", correct: true, feedback: "Yes. Smoothness does not fill gaps." }
+          - { id: fine, text: "It is a strong argument, because it reads so smoothly and well.", feedback: "Reading well is not the test." }
+          - { id: bad, text: "Its claim is false, since it has gaps.", feedback: "Gaps make the support weak; they do not show the claim is false." }
+        unsure: "Check claim, reasons and other view one by one."
+        hint: "Go through the list."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,245 @@
+id: ar-g12.u3
+number: 3
+slug: unit-3
+title: Word families
+question: How can one root help with many words?
+intro: |
+  Writing, studying and knowing each leave a trail of related words. In this unit you find the three letters that a family shares, spot shapes that hint at places and doers, learn when a clever guess goes wrong, and start a word list you can keep.
+lessons: [ar-g12.u3.l9, ar-g12.u3.l10, ar-g12.u3.l11, ar-g12.u3.l12]
+likely_error: "Thinking that a root gives you the meaning of a word."
+repair: "A root only suggests a family of meanings. Guess, mark it as a guess, then check the word in a list or with a person and read the sentence again."
+summary_points:
+  - "Related words often share three consonants in the same order, such as k, t and b."
+  - "Shapes such as ma- for places and long a or mu- for doers are clues with exceptions."
+  - "Label a guess from a root as a guess, then look it up."
+  - "Record a word with its meaning here, its sentence, its source and a date."
+key_visual: ar-g12-u3-root
+handout:
+  title: A root page
+  task: |
+    Put k, t, b in the middle of a page. Around it write kataba, kitaab, kaatib, maktuub, maktab and maktaba with their meanings. On a second page do the same for ‘, l, m. Mark with a question mark every meaning you have not checked.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g12.u3.inv
+  title: The families in a paragraph
+  minutes: 30
+  brief: "A fictional learner, Tariq, has underlined words from a course passage. Sort them into families, test his guesses, then make a page of your own entries."
+  steps:
+    - id: families
+      title: Sort into families
+      minutes: 10
+      blocks:
+        - type: words
+          title: Passage 3. Cover the meaning column first
+          entries: [p3s1, p3s2, p3s3, p3s4]
+        - type: sort
+          id: sort-roots
+          evidence: guided
+          prompt: "Tariq underlined these words from the passage. Put each under its root."
+          categories:
+            - { id: ktb, label: k-t-b }
+            - { id: alm, label: "‘-l-m" }
+            - { id: drs, label: d-r-s }
+          items:
+            - { id: katib, text: "al-kaatibu", category: ktb, feedback: "k, t, b after al-." }
+            - { id: tuallim, text: "tu‘allimu", category: alm, feedback: "‘, l, m, with a doubled l." }
+            - { id: dars, text: "d-darsi", category: drs, feedback: "d, r, s, after the article." }
+            - { id: maktubatun, text: "maktuubatun", category: ktb, feedback: "Written: k, t, b after ma." }
+            - { id: maluma, text: "l-ma‘luumatu", category: alm, feedback: "‘, l, m after ma, a piece of information." }
+            - { id: diraasa, text: "diraasatihi", category: drs, feedback: "d, r, s: his studies." }
+          hint: "Look past al- and ma-, then read the consonants."
+    - id: guesses
+      title: Test Tariq's guesses
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            Tariq writes: "ma‘luuma starts with ma-, so it is a place of knowledge. maktuuba starts with ma-, so it is an office."
+        - type: choice
+          id: fix-guess
+          evidence: guided
+          prompt: What should Tariq do with his two guesses?
+          options:
+            - { id: test, text: "Test each against its sentence: neither names a place.", correct: true, feedback: "Yes. One is information and the other is written, on a page." }
+            - { id: keep, text: "Keep both, because ma- always marks a place or room.", feedback: "Some ma- words are places, such as maktab. These two are not." }
+            - { id: half, text: "Keep the first, since knowledge is stored in a place.", feedback: "The sentence says it is written on a page, so it is not a place." }
+          unsure: "Read the whole fourth sentence of the passage."
+          hint: "Let the sentence judge the shape."
+    - id: page
+      title: Make entries
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked entry
+          setup: "The word yata‘allamu from the second sentence."
+          moves:
+            - { label: Root, text: "‘, l, m." }
+            - { label: Meaning here, text: "learns." }
+            - { label: Source, text: "Course passage 3, sentence 2; checked against the meaning column." }
+        - type: teachback
+          id: entries
+          prompt: "Write three entries, one from each family. Give the root, the meaning here, the sentence and whether you checked it."
+          model: |
+            kitaaban: k-t-b; a book; sentence 1; checked. tu‘allimu: ‘-l-m; teaches; sentence 2; checked. diraasatihi: d-r-s; his studies; sentence 3; checked.
+          criteria:
+            - "Each entry has a meaning that fits its sentence."
+            - "Roots are given only where the three consonants are clear."
+            - "Each entry says whether it was checked."
+        - type: choice
+          id: check-entry
+          evidence: independent
+          prompt: "A friend's entry says: \"madrasa, root m-d-r, a school.\" What is wrong?"
+          options:
+            - { id: root, text: "The m at the front is a pattern letter; the root is d-r-s.", correct: true, feedback: "Yes. Compare darasa, he studied." }
+            - { id: meaning, text: "The meaning is wrong, because madrasa means a lesson.", feedback: "A lesson is darsun. Madrasa is a school." }
+            - { id: none, text: "Nothing: the first three consonants are always the root.", feedback: "Front letters like ma- belong to the pattern, not the root." }
+          unsure: "Which consonants also appear in darasa?"
+          hint: "Compare with another word of the family."
+          retry:
+            prompt: "Another one. An entry says \"mu‘allim, root m-‘-l, a teacher.\" What is wrong?"
+            options:
+              - { id: root, text: "The mu at the front is a pattern; the root is ‘-l-m.", correct: true, feedback: "Yes. Compare ‘ilm, knowledge." }
+              - { id: meaning, text: "The meaning should be a pupil, not a teacher.", feedback: "The list gives teacher for mu‘allim." }
+              - { id: none, text: "Nothing is wrong, as long as the meaning is right.", feedback: "A wrong root would put it in the wrong family in your list." }
+  product: "A page of three word entries, one from each family, each marked checked or not."
+  self_check:
+    - "I left pattern letters such as ma- out of the root."
+    - "Each meaning fits its sentence."
+    - "I marked any meaning I did not check."
+  paper: "Copy the underlined words onto slips. Make three piles by root, then write three entries on fresh slips."
+checks:
+  a:
+    id: ar-g12.u3.ca
+    title: Check A
+    items:
+      - id: ar-g12.u3.ca.1
+        goal: ar-g12.u3.o1
+        kind: recall
+        rationale: "Recall of the k-t-b root, from lesson 9."
+        type: choice
+        prompt: "Which set of letters is the root shared by kataba, kitaab and maktaba?"
+        options:
+          - { id: ktb, text: "k, t, b", correct: true, feedback: "Yes, in that order." }
+          - { id: mkt, text: "m, k, t", feedback: "The m in maktaba is part of the pattern, not the root." }
+          - { id: kta, text: "k, i, t", feedback: "i is a vowel, not a root letter here." }
+        unsure: "Which consonants appear in all three words?"
+        hint: "Compare all three words at once."
+      - id: ar-g12.u3.ca.2
+        goal: ar-g12.u3.o2
+        kind: meaning
+        rationale: "Meaning of pattern as a clue, from lesson 10."
+        type: choice
+        prompt: "What does it mean to call ma- at the start of a word a clue?"
+        options:
+          - { id: maybe, text: "It may point to a place, but the meaning must still be checked.", correct: true, feedback: "Yes. Some ma- words are places and some are not." }
+          - { id: law, text: "It always turns a root into the name of a room or building.", feedback: "maktuub begins ma- and means written." }
+          - { id: none, text: "It carries no information at all about what a word means.", feedback: "It often does help, as with maktab and madrasa." }
+        unsure: "Think of maktab and maktuub side by side."
+        hint: "Ask how sure a clue can make you."
+      - id: ar-g12.u3.ca.3
+        goal: ar-g12.u3.o3
+        kind: source
+        show: "q:96:5"
+        rationale: "Reading 96:5 in Pickthall and keeping a root clue apart from meaning, from lesson 11."
+        type: choice
+        prompt: "The words for taught and know in this verse share the root ‘-l-m. Which claim keeps to the English shown?"
+        options:
+          - { id: two, text: "It uses two words, \"teacheth\" and \"knew\".", correct: true, feedback: "Yes. A shared root does not make them one word." }
+          - { id: same, text: "A shared root shows the two words mean exactly the same here.", feedback: "The English gives different meanings: teaching and knowing." }
+          - { id: place, text: "A shared root shows that the verse is about a place of study.", feedback: "No place is mentioned in the English shown." }
+        unsure: "Read the English and find the two verbs."
+        hint: "Compare each claim with the words shown."
+      - id: ar-g12.u3.ca.4
+        goal: ar-g12.u3.o4
+        kind: apply
+        rationale: "What an entry needs, from lesson 12."
+        type: choice
+        prompt: "Lina records \"yaktubu = writes\" and the date. What is most needed so she can check the meaning later?"
+        options:
+          - { id: sentence, text: "The sentence and where she found it.", correct: true, feedback: "Yes. They show the use and let her go back." }
+          - { id: colour, text: "A drawing of a pen beside the word.", feedback: "A drawing may help memory but gives no way back to the source." }
+          - { id: longer, text: "A second word of the same family written twice.", feedback: "Extra words do not show where this one came from." }
+        unsure: "If she doubted the meaning, where would she look?"
+        hint: "Think about finding it again."
+      - id: ar-g12.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: taking a root as a meaning."
+        type: choice
+        prompt: "Sami knows only {w:ilm}. In a new text he meets {w:taallama}, which he has not studied. What is best?"
+        options:
+          - { id: guess, text: "Note a possible link and look the word up before using a meaning.", correct: true, feedback: "Yes. A guess that looks near can still be wrong, so it is checked." }
+          - { id: know, text: "Write \"knowledge\", since it has ‘, l, m just as ‘ilm does.", feedback: "A shared root does not give the meaning. This word has a different shape." }
+          - { id: scholars, text: "Write \"teacher\", since any extra letters mark a person who does it.", feedback: "A pattern is only a clue, and the word has not been checked." }
+        unsure: "Has Sami checked anything yet?"
+        hint: "Separate what he knows from what he only suspects."
+  b:
+    id: ar-g12.u3.cb
+    title: Check B
+    items:
+      - id: ar-g12.u3.cb.1
+        goal: ar-g12.u3.o2
+        kind: recall
+        rationale: "Recall of the doer shapes, from lesson 10."
+        type: choice
+        prompt: "Which word met in this unit has a doer shape with mu- in front?"
+        options:
+          - { id: muallim, text: "mu‘allim, a teacher", correct: true, feedback: "Yes. mu- with a doubled l." }
+          - { id: maktab, text: "maktab, an office", feedback: "This begins ma- and names a place or a desk." }
+          - { id: katib, text: "kaatib, a writer", feedback: "This is a doer, but its shape is the long a, not mu-." }
+        unsure: "Look for the word that begins mu-."
+        hint: "Listen to the first syllable."
+      - id: ar-g12.u3.cb.2
+        goal: ar-g12.u3.o1
+        kind: meaning
+        rationale: "Meaning of root, from lesson 9."
+        type: choice
+        prompt: "What is a root, as this unit uses the word?"
+        options:
+          - { id: letters, text: "Consonants, often three, shared by related words.", correct: true, feedback: "Yes. They link a family." }
+          - { id: first, text: "The first syllable that a word begins with when read.", feedback: "The first syllable is often part of a pattern, such as ma-." }
+          - { id: ending, text: "The final vowel that shows a word's job in a sentence.", feedback: "That is an ending, which changes with the sentence." }
+        unsure: "What stays the same across kataba and maktab?"
+        hint: "Think of what does not change."
+      - id: ar-g12.u3.cb.3
+        goal: ar-g12.u3.o4
+        kind: source
+        show: "q:20:114"
+        rationale: "Recording a word from a verse, from lesson 12."
+        type: choice
+        prompt: "Rami records the word for knowledge from this verse. Which entry keeps source and comment apart?"
+        options:
+          - { id: apart, text: "Pickthall's words, 20:114; mine marked: \"Check the form.\"", correct: true, feedback: "Yes. The reference and translator are given and his own remark is labelled." }
+          - { id: mixed, text: "\"Increase me in knowledge, which is clearly the most important idea here.\"", feedback: "A quotation and an opinion are run together, with no reference." }
+          - { id: noref, text: "\"Knowledge.\" No reference, since the verse is well known.", feedback: "A reader cannot check an entry with no reference." }
+        unsure: "Can a reader tell which words are the translator's?"
+        hint: "Look for a reference and a labelled comment."
+      - id: ar-g12.u3.cb.4
+        goal: ar-g12.u3.o3
+        kind: apply
+        rationale: "Guess and check, from lesson 11."
+        type: sort
+        prompt: "Nour meets an unfamiliar word with d, r, s. Sort her notes."
+        categories:
+          - { id: guess, label: Honest guess }
+          - { id: over, label: Overclaim }
+        items:
+          - { id: a, text: "\"Maybe linked to study. To check.\"", category: guess, feedback: "It hedges and plans a check." }
+          - { id: b, text: "\"Must mean school, as the root is the same.\"", category: over, feedback: "Words with one root differ in meaning." }
+          - { id: c, text: "\"Possibly a person who studies; not confirmed.\"", category: guess, feedback: "It gives an idea and says it is not confirmed." }
+          - { id: d, text: "\"I am certain, since the letters look right.\"", category: over, feedback: "Letters alone cannot make a meaning certain." }
+        hint: "Which notes leave room to be wrong?"
+      - id: ar-g12.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a new word, aimed at the unit's likely error."
+        type: choice
+        prompt: "A sign shows a word with m-a- in front that Omar has not met. A friend says it must be a place. What is fair?"
+        options:
+          - { id: clue, text: "It might be, but ma- also begins words that are not places.", correct: true, feedback: "Yes. maktuub and ma‘luuma show that." }
+          - { id: yes, text: "Agreed, because every Arabic sign names a building or room.", feedback: "Signs can say many things, and ma- is only a clue." }
+          - { id: no, text: "Impossible, because places are never built with letters in front.", feedback: "maktab and madrasa are places built with ma-." }
+        unsure: "Think of a ma- word that is not a place."
+        hint: "Ask how sure ma- can make you."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

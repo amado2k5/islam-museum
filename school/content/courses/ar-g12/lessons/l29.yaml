@@ -1,0 +1,125 @@
+id: ar-g12.u8.l29
+unit: ar-g12.u8
+number: 29
+slug: the-first-thirty-seconds
+title: The first thirty seconds
+question: How do you open a talk?
+outcome:
+  id: ar-g12.u8.o1
+  can: open a short talk with a greeting, a name and a subject in Arabic and English
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: opening, term: opening, plain: "the first few sentences of a talk" }
+  - { id: subject, term: subject, plain: "what the talk is about" }
+sources: ["q:96:1"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Salma stands up before a small group of adults. She begins straight away with her second example. After a minute a listener asks, politely, what the talk is about.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What did the listeners most need first?
+        options:
+          - { id: frame, text: "A greeting, who is speaking and what the talk is about.", correct: true, feedback: "Yes. It gives them a frame for everything that follows." }
+          - { id: best, text: "The most surprising example, to catch their attention.", feedback: "An example can help, but without the subject they cannot place it." }
+          - { id: all, text: "A full list of every book and page she read while preparing the talk.", feedback: "Sources matter, but they do not tell listeners where the talk is going." }
+        unsure: "What would you want to know before a stranger's talk begins?"
+        hint: "Ask what a listener cannot work out alone."
+
+  - id: read
+    title: Read the opening
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: opening
+      - type: gloss
+        term: subject
+      - type: text
+        text: |
+          Cover the meaning column and read the two sentences. A talk can start with a greeting you already use, in Arabic (as-salaamu ‘alaykum, peace be upon you) or in English, then these.
+      - type: figure
+        asset: ar-g12-u8-talk-plan
+      - type: words
+        title: The first two sentences
+        entries: [p8s1, p8s2]
+      - type: text
+        text: |
+          Three clues show what they do. In the first, *sa-* before the verb points to the future: I will talk. In the second, *-tu* at the end of *qara'tu* shows that I read, and *-hu* on the last word means it, the text. Change the name to your own when you speak, and change nothing else unless you are sure. A teacher of Arabic has not checked these sentences.
+      - type: source
+        ref: "q:96:1"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse is a command to read in the name of thy Lord who creates.
+        applies: |
+          The verse is not about giving talks. It is shown because your talk begins from reading: you read first, and then you speak about what you read. If you quote a verse in a talk, give its reference.
+      - type: example
+        title: A worked example
+        setup: "Salma plans her first thirty seconds."
+        moves:
+          - { label: Greet, text: "A short greeting in words she knows." }
+          - { label: Name and subject, text: "The first Arabic sentence, then its English." }
+          - { label: What she did, text: "The second sentence, then its English, then the plan in one line." }
+
+  - id: try
+    title: Put the opening in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-open
+        evidence: guided
+        prompt: Put these parts of an opening in a clear order.
+        items:
+          - { id: greet, text: "Greet the listeners." }
+          - { id: name, text: "Say your name and that you will talk about your project." }
+          - { id: did, text: "Say what you read and translated." }
+          - { id: first, text: "Start on your first point." }
+        orders:
+          - [greet, name, did, first]
+        why: "Listeners are welcomed, learn who is speaking and what about, hear what was done, and are then ready for detail."
+        hint: "Think about what a listener needs before details."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is a long apology: my Arabic is weak, I am nervous, this may be bad. One honest line is enough, such as: a teacher has not checked my Arabic. Then begin. Listeners learn more from a clear subject than from worry, and an honest limit stated once is not a weakness.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Imran will speak to adults who do not know Arabic about two renderings of one sentence. Which opening serves them best?"
+        options:
+          - { id: arabic, text: "Several Arabic sentences first, with English only at the end.", feedback: "Listeners who do not know Arabic would be lost for too long." }
+          - { id: clear, text: "A greeting, his name and subject, each Arabic line followed by English.", correct: true, feedback: "Yes. They can follow from the first moment." }
+          - { id: facts, text: "A careful point about the verb ending in the first Arabic sentence, to show his care.", feedback: "Detail before the subject gives them nothing to hang it on." }
+        unsure: "What can these listeners understand as he goes?"
+        hint: "Think about who is listening and what they know."
+        retry:
+          prompt: "Another one. Ruqayyah has two minutes and a subject: a habit of daily reading. What should her first lines do?"
+          options:
+            - { id: name, text: "Greet, say her name and name the habit she will speak about.", correct: true, feedback: "Yes. The subject is clear early, even in a short talk." }
+            - { id: history, text: "Tell the story of how she came to choose this habit, at some length and in detail.", feedback: "In two minutes this leaves little room for the subject itself." }
+            - { id: skip, text: "Leave out her name and subject to save the time.", feedback: "A few seconds spent here help every listener." }
+
+recall:
+  - { id: ar-g12.u8.l29.r1, q: "What three things does a good opening give?", a: "A greeting, who is speaking and what the talk is about." }
+  - { id: ar-g12.u8.l29.r2, q: "In sa-atahaddathu, what does sa- point to?", a: "The future: I will talk." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your opening on a card: a greeting, the two sentences with your own name, and their English. Read it to yourself once a day for a few days, slowly.

@@ -1,0 +1,123 @@
+id: ar-g12.u7.l26
+unit: ar-g12.u7
+number: 26
+slug: four-lines-for-one-word
+title: Four lines for one word
+question: How do you make a glossary entry?
+outcome:
+  id: ar-g12.u7.o2
+  can: write a glossary entry with the word, a root if sure, the meaning here and the source
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: glossary, term: glossary, plain: "a short list of words from a text, each with an explanation" }
+  - { id: root, term: root, plain: "the letters, often three, that a family of Arabic words shares" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yunus writes in his glossary: "yuthmiru: fruit." A week later he reads the line again. He cannot tell whether the word is a thing or an action, or where he met it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would have helped him most a week later?
+        options:
+          - { id: here, text: "The meaning in its sentence, and the place he met it.", correct: true, feedback: "Yes. Those two let him find the word again and check it." }
+          - { id: many, text: "Every meaning that the word can have in any text.", feedback: "A long list hides which meaning this sentence uses." }
+          - { id: neat, text: "A neat copy of the word alone, written several times.", feedback: "Copying may help memory, but it gives no meaning to check." }
+        unsure: "Think about what you need in order to check an entry later."
+        hint: "Ask what Yunus could not work out from his line."
+
+  - id: read
+    title: Read and build
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: glossary
+      - type: gloss
+        term: root
+      - type: figure
+        asset: ar-g12-u7-glossary-card
+      - type: text
+        text: |
+          Cover the meaning column, read, then check. An entry has four lines: the word as the sentence has it; its root, only if you are sure; its meaning **here**; and the source. A root suggests a field of meaning. It does not give the meaning, so never write a root you have only guessed. Keep each entry short enough to read at a glance, and give the word the same form it has in the sentence.
+      - type: words
+        title: Two sentences from passage 7
+        entries: [p7s4, p7s6]
+      - type: example
+        title: A worked example
+        setup: "Nadia makes an entry for yuthmiru, the word after s-sabra in the fourth sentence."
+        moves:
+          - { label: Word, text: "yuthmiru, a verb in the present." }
+          - { label: Root, text: "th-m-r, the letters of the word for fruit." }
+          - { label: Meaning here, text: "bears fruit, said of patience, as an image." }
+          - { label: Source, text: "Arabic 12, passage 7, sentence 4. Not checked in a dictionary yet." }
+      - type: source
+        ref: "q:96:4"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse speaks of the one who teaches by the pen.
+        applies: |
+          If a glossary entry uses a word of a verse, its source line gives the verse as sura and verse, here 96:4, with the translator. The meaning written is the translator's rendering in that verse, not the learner's own translation, and a scholar explains what a verse means.
+
+  - id: try
+    title: Fill the lines
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-lines
+        evidence: guided
+        prompt: "An entry for tawiilin, the last word of passage 7's sixth sentence. Where does each line belong?"
+        categories:
+          - { id: root, label: Root }
+          - { id: here, label: Meaning here }
+          - { id: source, label: Source }
+        items:
+          - { id: letters, text: "t-w-l", category: root, feedback: "These are the three letters behind the word." }
+          - { id: long, text: "long, said of the time that is needed", category: here, feedback: "This gives the sense in this sentence." }
+          - { id: place, text: "Arabic 12, passage 7, sentence 6", category: source, feedback: "This tells a reader where to look." }
+        hint: "Ask whether the line gives letters, a sense or a place."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to copy a meaning from a different sentence. {w:bada} means after. In the sixth sentence a word that sounds much the same means some. An entry copied from memory would put after into a sentence where it does not fit. Read the script, then ask what this sentence needs.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Read this sentence. {w:p3s3} Sofia is not sure of the root of yarji‘u. What should her entry say?"
+        options:
+          - { id: guess, text: "Give the three letters that seem likely, with no mark beside them.", feedback: "A reader would take the guess as a checked fact." }
+          - { id: blank, text: "Give the meaning here and the source, and mark the root as not checked.", correct: true, feedback: "Yes. It gives what she knows and shows where the gap is." }
+          - { id: drop, text: "Leave the word out of her glossary until every one of its four lines is certain.", feedback: "The entry is still useful, and the gap can be filled later." }
+        unsure: "What can a reader safely rely on in her entry?"
+        hint: "Ask how a reader would tell what is certain from what is not."
+        retry:
+          prompt: "Another one. Ali writes the meaning of yaktubu from the k-t-b family as a book, because kitaabun is a book. The sentence says he writes the new words. What should he do?"
+          options:
+            - { id: fit, text: "Write the meaning that the sentence shows: he writes.", correct: true, feedback: "Yes. The root links the words, but the sentence gives the meaning here." }
+            - { id: keep, text: "Keep a book, since words with one root share one meaning.", feedback: "Words with one root share a field, not one meaning." }
+            - { id: both, text: "Write both and let the reader pick whichever seems right.", feedback: "The sentence uses a verb about writing. A glossary should say so." }
+
+recall:
+  - { id: ar-g12.u7.l26.r1, q: "What are the four lines of a glossary entry in this course?", a: "The word, its root if you are sure, its meaning here, and the source." }
+  - { id: ar-g12.u7.l26.r2, q: "Why is a root not enough to give a meaning?", a: "It suggests a field of meaning only. The word in its sentence shows the meaning." }
+
+paper:
+  title: Without a screen
+  text: |
+    Rule a card into four lines. Make three cards from passage 7: one verb, one noun and one describing word. Leave a root blank, and write "not checked", wherever you are unsure.

@@ -1,0 +1,145 @@
+id: ar-g12.u1.l2
+unit: ar-g12.u1
+number: 2
+slug: before-every-word
+title: Before every word
+question: What can you find before you know every word?
+outcome:
+  id: ar-g12.u1.o2
+  can: find the topic and the words you know before reading a passage closely
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: preview, term: preview, plain: "a quick first look through a text, to find its topic and shape before reading closely" }
+  - { id: topic, term: topic, plain: "what a text is about, in a few words" }
+sources: ["q:96:5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia opens a passage of eight Arabic sentences. She stops at the third word she does not know, looks it up, then stops again. After twenty minutes she has two sentences and no idea what the passage is about.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you have Nadia try first?
+        options:
+          - id: skim
+            text: "Go through it all once, noting known words, before looking any up."
+            correct: true
+            feedback: "Yes. A first pass gives a picture that later words can fit into."
+          - id: each
+            text: "Look up every unknown word in order, so that nothing is left uncertain at any point."
+            feedback: "Careful, but the detail can bury the topic. She may tire before reaching the end."
+          - id: guess
+            text: "Guess the topic from the first word and then read the rest to agree with the guess."
+            feedback: "A first guess is useful only if the rest of the passage is allowed to change it."
+        unsure: "Think about how you look over a long page in your own strongest language."
+        hint: "Ask what she would know at the end of five minutes in each case."
+
+  - id: read
+    title: Preview the passage
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:96:5"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse speaks of teaching man what he did not know.
+        applies: |
+          Not knowing is where learning starts. That remark is this lesson's step, not an explanation of the verse.
+      - type: gloss
+        term: preview
+      - type: gloss
+        term: topic
+      - type: text
+        text: |
+          A preview has four moves. Count the sentences. Mark names of people and places. Circle words you already know, even partly. Then say the topic in one careful English line, with "probably".
+
+          Here is the first passage of the course. Cover the meaning column. Read the Arabic, then the Latin letters only to check yourself.
+
+          Do not stop at a word you cannot place. Put a small dot under it and go on. A name often stands out because it is not an ordinary word you have learned. A word that looks like one you know, with a few extra letters, is also worth a circle. After the preview, read again slowly, sentence by sentence, and let each new sentence confirm or correct your topic line.
+      - type: words
+        title: Passage 1
+        entries: [p1s1, p1s2, p1s3, p1s4, p1s5, p1s6, p1s7, p1s8]
+      - type: example
+        title: A worked preview
+        setup: "Karim has covered the meanings and recognises only a few words."
+        moves:
+          - { label: Name, text: "Sentence 2 has a name, Saliim." }
+          - { label: Known words, text: "He knows the word for a library in sentence 1 and the word for history in sentence 5." }
+          - { label: Topic line, text: "Probably about Salim and his reading at a library. He will test this as he reads." }
+
+  - id: try
+    title: What a preview can give
+    minutes: 4
+    blocks:
+      - type: sort
+        id: preview-sort
+        evidence: guided
+        prompt: Which of these can a quick preview reasonably give, and which needs close reading?
+        categories:
+          - { id: quick, label: A preview can give this }
+          - { id: close, label: Needs close reading }
+        items:
+          - { id: count, text: How many sentences there are, category: quick, feedback: "You can count them without understanding them." }
+          - { id: names, text: A person's name that stands out, category: quick, feedback: "A name you recognise is a useful handle." }
+          - { id: probable, text: A probable topic, category: quick, feedback: "Known words suggest a topic, to be tested." }
+          - { id: exact, text: Exactly what the person does not understand, category: close, feedback: "This depends on the small words in one sentence." }
+          - { id: order, text: Which change happened after which, category: close, feedback: "You need the connectors and verbs to be sure." }
+        hint: "Ask whether you could be right about it from a few words."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A preview is not the reading. Its topic line is a **hypothesis**, meaning an idea to test. If a later sentence does not fit, change the line. Another slip is reading only the Latin letters. Cover them while you search for words you know.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A new passage has six sentences. You know only {w:madrasa}, a school, {w:dars}, a lesson, and the name Huda. Which topic line fits what you know?"
+        options:
+          - id: probably
+            text: "Probably about school or a lesson, with Huda."
+            correct: true
+            feedback: "Yes. It uses the three clues and says how sure you are."
+          - id: likes
+            text: "Huda enjoys school very much and has a favourite lesson there."
+            feedback: "Nothing you know says she enjoys it. Liking would need a verb you have not read."
+          - id: nothing
+            text: "No line is possible until every other word is known."
+            feedback: "Three clues already point somewhere. A hedged line is allowed and can change."
+        reason:
+          prompt: Why is the word "probably" useful there?
+          options:
+            - { id: test, text: "It marks an idea that later sentences may change.", correct: true, feedback: "Yes. It keeps your mind open while you read." }
+            - { id: excuse, text: "It means the line need not be checked afterwards.", feedback: "It means the opposite: check it." }
+            - { id: polite, text: "It is a polite habit that changes nothing in meaning.", feedback: "It changes how strong the claim is." }
+        unsure: "What do the three clues show, and what do they leave open?"
+        hint: "Claim no more than your known words support."
+        retry:
+          prompt: "Another one. You know only {w:qalam}, a pen, and {w:kitab}, a book, in a new passage. Which line is fair?"
+          options:
+            - { id: maybe, text: "Perhaps about writing or study; I need more to be sure.", correct: true, feedback: "Yes. It offers a direction and admits the gap." }
+            - { id: author, text: "It tells how a famous writer finished a long book with one pen.", feedback: "Two nouns cannot tell you that." }
+            - { id: shop, text: "It is certainly a list of things for sale in a stationery shop.", feedback: "Pens and books appear in many settings. 'Certainly' is too strong." }
+
+recall:
+  - { id: ar-g12.u1.l2.r1, q: "What are the four moves of a preview?", a: "Count the sentences, mark names of people and places, circle known words, then give a topic line with 'probably'." }
+  - { id: ar-g12.u1.l2.r2, q: "What should you do if a later sentence does not fit your topic line?", a: "Change the line. It was an idea to test." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy passage 1 in Arabic, or use the print pack. Cover the meanings. Count the sentences, box the name, circle words you know, and write one topic line with "probably". Then uncover and mark what you would change.

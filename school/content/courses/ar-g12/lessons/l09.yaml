@@ -1,0 +1,138 @@
+id: ar-g12.u3.l9
+unit: ar-g12.u3
+number: 9
+slug: three-letters-that-travel
+title: Three letters that travel
+question: What do kataba, kitab and maktab share?
+outcome:
+  id: ar-g12.u3.o1
+  can: name the three root letters shared by a family of words and say what that does and does not show
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: root, term: root, plain: "a set of consonant letters, often three, that related Arabic words share" }
+  - { id: family, term: word family, plain: "words built on the same root" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: A sentence with an echo
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia is reading a sentence on a card. Four of its five words seem to echo one another. She can sound them out, but she knows only one meaning for certain: a book.
+
+          Before she reaches for a dictionary, she asks herself what the echo might be telling her.
+      - type: words
+        title: Nadia's sentence
+        entries: [p3s1]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Cover the meaning column. Which letters seem to come back again and again in this sentence?
+        options:
+          - { id: ktb, text: "k, t and b, in that order", correct: true, feedback: "Yes. You can hear them in al-kaatibu, yaktubu, kitaaban and maktabihi." }
+          - { id: ma, text: "m and a, at the start of words", feedback: "Only one word here starts with ma. Look for letters that turn up in several words." }
+          - { id: aiu, text: "the sounds a, i and u", feedback: "These short vowels are in nearly every Arabic word, so they cannot mark a family." }
+        unsure: "Say each long word slowly and listen to its consonants."
+        hint: "Set the vowels aside and compare the consonants."
+
+  - id: read
+    title: Meet the family
+    minutes: 6
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [kataba, kitab, katib, maktub, maktab, maktaba]
+      - type: gloss
+        term: root
+      - type: gloss
+        term: family
+      - type: text
+        text: |
+          Every word in this table keeps k, then t, then b. Those three letters are the **root**. Around them, vowels and extra letters change: a long a after the k in *kaatib*, *ma* in front in *maktab*. In these words the shared idea is writing.
+
+          A root is a clue about a family. It is not a meaning on its own. An office, a desk and a library all have something to do with writing, but the root alone would never tell you which word names which.
+
+          Watch the order as well as the letters. A word with t, then k, would not belong here just because it sounds close.
+      - type: figure
+        asset: ar-g12-u3-root
+      - type: source
+        ref: "q:96:4"
+        teach_heading: A verse about writing's tool
+        teach: |
+          Pickthall's English of this verse is about teaching by the pen.
+        applies: |
+          The word for the pen in the verse is not built on k-t-b. Words can be close in subject without sharing a root. Linking pen and writing here is this lesson's step, not the verse's.
+      - type: example
+        title: A worked example
+        setup: "You meet maktubun in a sentence and want to place it."
+        moves:
+          - { label: Strip, text: "Set aside ma at the front and the long u. The consonants k, t, b remain." }
+          - { label: Suggest, text: "It probably belongs with writing." }
+          - { label: Check, text: "The word list says written. The guess about the family was right; the exact meaning needed the list." }
+
+  - id: try
+    title: In or out of the family
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-family
+        evidence: guided
+        prompt: "Which words share the root k-t-b? Listen for all three consonants, in order."
+        categories:
+          - { id: in, label: In the k-t-b family }
+          - { id: out, label: Not in this family }
+        items:
+          - { id: maktaba, text: "{w:maktaba}", category: in, feedback: "k, t and b are all there, after ma." }
+          - { id: katib, text: "{w:katib}", category: in, feedback: "The long a sits between k and t." }
+          - { id: qalam, text: "{w:qalam}", category: out, feedback: "A pen is about writing, but its consonants are q, l, m." }
+          - { id: maktub, text: "{w:maktub}", category: in, feedback: "The consonants after ma are k, t, b." }
+          - { id: madrasa, text: "{w:madrasa}", category: out, feedback: "It starts with ma too, but its consonants after that are d, r, s." }
+        hint: "Check the consonants, not the topic and not the first syllable."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "The root is k-t-b, so every k-t-b word means a book." Not so. *Kataba* is an action, *kaatib* is a person, *maktab* is an office or a desk. The root narrows your guess. The sentence and a word list settle it.
+
+  - id: transfer
+    title: A new family
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Here are two words: {w:darasa} and {w:dars}. What can you fairly say about {w:diraasa} before looking it up?"
+        options:
+          - { id: likely, text: "It shares d, r, s, so probably about study; meaning still open.", correct: true, feedback: "Yes. You use the clue and say what is still open." }
+          - { id: same, text: "It has d, r, s too, so it must mean exactly the same as darsun.", feedback: "Words of one family often differ. A shared root does not make them equal." }
+          - { id: none, text: "Nothing at all can be said until every letter of the word is the same.", feedback: "The extra letters and vowels are expected to differ. The root consonants are the clue." }
+        reason:
+          prompt: Which step did your answer use?
+          options:
+            - { id: cons, text: "Comparing the consonants in order, then holding the meaning open.", correct: true, feedback: "Yes. That is the habit of this lesson." }
+            - { id: length, text: "Comparing how long the words are when written in Latin letters.", feedback: "Length tells you nothing about the family." }
+            - { id: end, text: "Comparing the final sound of each word, since endings carry the root.", feedback: "Endings such as -un change with the sentence. Look for the consonants inside." }
+        unsure: "Which consonants do all three words share?"
+        hint: "Compare first, then decide how much the comparison proves."
+        retry:
+          prompt: "Another one. You know {w:alima} and {w:ilm}. You meet {w:alim}. What is fair to say?"
+          options:
+            - { id: fam, text: "It shares ‘, l, m: likely about knowing; sense to check.", correct: true, feedback: "Yes. A clue, then a check." }
+            - { id: eq, text: "It shares ‘, l, m, so it can replace either word in any sentence.", feedback: "One is an action, one is knowledge, and this one may be something else again." }
+            - { id: un, text: "It is unrelated, because its first vowel is long and theirs are short.", feedback: "Vowels can change within a family." }
+
+recall:
+  - { id: ar-g12.u3.l9.r1, q: "What three letters do kataba, kitaab and maktab share?", a: "k, t and b, in that order. They are the root of the family." }
+  - { id: ar-g12.u3.l9.r2, q: "What does a shared root show, and what does it not show?", a: "It suggests that words are related in idea. It does not give the exact meaning of any one of them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write k, t, b far apart on a line. Under it, write kataba, kitaab, kaatib, maktuub and maktab, lining up the three consonants in columns. Beside each, write its meaning from memory, then check. Circle whatever is not a root letter.

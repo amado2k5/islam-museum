@@ -1,0 +1,128 @@
+id: ar-g12.u7.l27
+unit: ar-g12.u7
+number: 27
+slug: where-did-you-check
+title: Where did you check?
+question: How do you cite what you checked?
+outcome:
+  id: ar-g12.u7.o3
+  can: give a reference in one style and say plainly what has not been checked
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: cite, term: cite, plain: "to say where something comes from, so another person can find it" }
+  - { id: edition, term: edition, plain: "one particular printing or version of a book" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Maryam's note says: "I checked this meaning in a dictionary." Her cousin Bilal asks which one, so that he can look too. Maryam cannot remember, and she had in fact only checked half of her words.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which change would make her note most useful to Bilal?
+        options:
+          - { id: find, text: "Name the book and page, and say which words were not looked up.", correct: true, feedback: "Yes. He can find the place and knows what is still open." }
+          - { id: sure, text: "Add a line saying that she is very sure of all the meanings that she has given.", feedback: "Feeling sure gives him nothing to look up." }
+          - { id: cut, text: "Remove the note, since she cannot name the dictionary.", feedback: "Then he would not know that anything is unchecked." }
+        unsure: "What would Bilal need in order to repeat her check?"
+        hint: "Ask what he can do with each version."
+
+  - id: read
+    title: Read the style
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: cite
+      - type: gloss
+        term: edition
+      - type: text
+        text: |
+          This course uses one plain style. A college may ask for another.
+
+          A verse: sura and verse, translator, year. A report: collection, number, narrator, and the edition or website read. A book: author, title, publisher or edition, year, page. A web page: who published it, its title, its address and the date you read it.
+
+          Add one honest label where it applies: **not checked**. It tells a reader which parts to test for themselves.
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse declares Allah exalted, tells Prophet Muhammad not to hasten with the Qur'an before its revelation has been completed to him, and tells him to ask his Lord to increase him in knowledge.
+        applies: |
+          Here it is used to practise a reference. The reference line is: Qur'an 20:114, Pickthall, 1930. The English is a rendering of the meaning, so the translator is part of the line.
+      - type: example
+        title: A worked example
+        setup: "Nadia cites two things in her notes on passage 7."
+        moves:
+          - { label: A verse, text: "Qur'an 20:114, Pickthall, 1930." }
+          - { label: A course sentence, text: "Islam Museum School, Arabic 12, passage 7, sentence 4." }
+          - { label: What is open, text: "Meaning of yuthmiru: not checked in a dictionary." }
+
+  - id: try
+    title: Put a reference in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-book
+        evidence: guided
+        prompt: Put the parts of a book reference in the order this course uses.
+        items:
+          - { id: author, text: "The author" }
+          - { id: title, text: "The title" }
+          - { id: publisher, text: "The publisher or edition" }
+          - { id: year, text: "The year" }
+          - { id: page, text: "The page" }
+        orders:
+          - [author, title, publisher, year, page]
+        why: "The order goes from who wrote it, to which work and version, to the exact place."
+        hint: "Start with who, and end with the narrowest place."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting, especially near a deadline, to cite a book you have not opened because someone else mentioned it. Cite what you yourself read. If a friend told you a meaning, say that a friend told you and that you have not checked it. Never fill a page number from memory: an invented detail sends a reader to the wrong place and costs you their trust.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Daud took the meaning of a word from a page on a website. He noted the publisher and the title, but not the date. He cannot open the page now. What should his line do?"
+        options:
+          - { id: today, text: "Put today's date, since the page was surely much the same.", feedback: "That states a reading that did not happen today." }
+          - { id: state, text: "Give what he has, and say the date and address are missing.", correct: true, feedback: "Yes. It reports exactly what he can stand behind." }
+          - { id: book, text: "Name a printed dictionary instead, as it looks more reliable.", feedback: "He did not read it, so he cannot cite it." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: true, text: "A reference should tell only what was really read and known.", correct: true, feedback: "Yes. Gaps shown are better than details made up." }
+            - { id: short, text: "Short references are always preferred by careful readers over long ones.", feedback: "Length is not the point. Truth and finding the place are." }
+            - { id: web, text: "A web page can never be cited in any piece of writing.", feedback: "It can be, with its publisher, title, address and date read." }
+        unsure: "Which parts of the line can he truly fill in?"
+        hint: "Ask what he saw, and when."
+        retry:
+          prompt: "Another one. Hiba read a verse in Pickthall's English and wrote only \"the Qur'an says\". What should she add?"
+          options:
+            - { id: full, text: "The sura and verse, the translator and the year.", correct: true, feedback: "Yes. A reader can then find it and knows whose English it is." }
+            - { id: sura, text: "The name of the sura, which is enough to find it.", feedback: "A sura can be long. The verse number is needed, and the translator." }
+            - { id: mine, text: "Her own translation of the verse beside the English.", feedback: "This course does not ask learners to translate verses. It asks for the reference." }
+
+recall:
+  - { id: ar-g12.u7.l27.r1, q: "How does this course cite a verse with its English?", a: "Sura and verse, the translator and the year, for example Qur'an 20:114, Pickthall, 1930." }
+  - { id: ar-g12.u7.l27.r2, q: "What do you write when you have not looked something up?", a: "Write that it is not checked." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three reference lines on paper: the verse 20:114, one sentence of passage 7, and a blank pattern for a book with its five parts. Put "not checked" beside one meaning you have not looked up.

@@ -1,0 +1,144 @@
+id: ar-g12.u2.l5
+unit: ar-g12.u2
+number: 5
+slug: the-first-word
+title: The first word
+question: "Where does a sentence begin: with a thing or an action?"
+outcome:
+  id: ar-g12.u2.o1
+  can: tell a noun opening from a verb opening
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: noun, term: noun, plain: "a word for a person, place, thing or idea" }
+  - { id: verb, term: verb, plain: "a word for an action or a happening, such as visited or writes" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farah reads an Arabic sentence about a museum visit. The first word is "visited". She waits for a subject, finds a name, and writes "Visited Huda the museum." Her English sounds odd, but she is not sure what went wrong.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has most likely happened?
+        options:
+          - id: order
+            text: "Arabic put the action first, and English needs the doer before it."
+            correct: true
+            feedback: "Yes. The order of words can differ between the two languages."
+          - id: wrong
+            text: "The Arabic sentence is faulty, since a sentence has to begin with its doer."
+            feedback: "Arabic sentences can well begin with the action. This is not a fault."
+          - id: name
+            text: "Huda is not a person here but part of the verb that means visited."
+            feedback: "Huda is a name. The verb is the word before it."
+        unsure: "Think about which word of the English sentence you would say first."
+        hint: "Compare the order of the two languages, not their words."
+
+  - id: read
+    title: Two openings
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:96:4"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse speaks of the One who teaches by the pen.
+        applies: |
+          Here it opens a unit about who does what. The lesson gives no analysis of the verse's Arabic.
+      - type: gloss
+        term: noun
+      - type: gloss
+        term: verb
+      - type: text
+        text: |
+          Read the first word. If it is a verb, the sentence is **verbal**: the action comes first, and the doer usually follows. If it is a noun, the sentence is **nominal**, or thing-first: you name the thing, then say something about it. "The museum is open" needs no word for "is" in the Arabic of passage 2.
+
+          A sentence may also open with a word for place, such as fi, "in", and have no verb. Grammar books group it with the thing-first kind.
+
+          Why does it matter? Once you know the opening, you know what to look for next. After a verb, look for who did it. After a noun, look for what is said about it. In English, you can then put the doer first even where Arabic did not.
+      - type: words
+        title: Passage 2
+        entries: [p2s1, p2s2, p2s3, p2s4, p2s5, p2s6, p2s7, p2s8]
+      - type: example
+        title: A worked example
+        setup: "Bilal looks at sentences 1 to 3."
+        moves:
+          - { label: Sentence 1, text: "al-mathafu is the museum, a noun: thing first." }
+          - { label: Sentence 2, text: "zaarat is visited, a verb: action first. In English, Huda comes first." }
+          - { label: Sentence 3, text: "It opens with fi and has no verb. The maps come after the place." }
+
+  - id: try
+    title: Sort the openings
+    minutes: 4
+    blocks:
+      - type: sort
+        id: opening-sort
+        evidence: guided
+        prompt: Does each sentence open with a noun or a verb?
+        categories:
+          - { id: noun, label: Noun first }
+          - { id: verb, label: Verb first }
+        items:
+          - { id: s1, text: "{w:p2s1}", category: noun, feedback: "It opens with al-mathafu, the museum." }
+          - { id: s4, text: "{w:p2s4}", category: verb, feedback: "It opens with sharaha, explained." }
+          - { id: s5, text: "{w:p2s5}", category: verb, feedback: "It opens with sa'alat, asked." }
+          - { id: s6, text: "{w:p2s6}", category: noun, feedback: "It opens with al-jawaabu, the answer." }
+        hint: "Ask only whether the first word names something or tells of an action."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A verb somewhere in the sentence does not make it verb-first. Only the opening counts here. Sentence 8 begins with kaanati, "was". Grammar books treat such sentences in a special way, so leave it aside for now.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In sentences you have not sorted, which one opens with a verb?"
+        options:
+          - id: love
+            text: "{w:p4s2}"
+            correct: true
+            feedback: "Yes. It opens with yuhibbu, loves."
+          - id: writer
+            text: "{w:p3s1}"
+            feedback: "It opens with al-kaatibu, the writer. The verb yaktubu comes second."
+          - id: indi
+            text: "{w:p4s1}"
+            feedback: "It opens with ‘indii, a way of saying I have. There is no verb in it."
+        reason:
+          prompt: What makes a sentence verb-first?
+          options:
+            - { id: first, text: "Its opening word is the action.", correct: true, feedback: "Yes. Position matters." }
+            - { id: any, text: "A verb appears at some point in it.", feedback: "A thing-first sentence can also contain a verb." }
+            - { id: english, text: "Its English starts with a doing word.", feedback: "English order often differs. Look at the Arabic." }
+        unsure: "Read only the first word of each."
+        hint: "Then ask whether that word is an action."
+        retry:
+          prompt: "Another one. Which of these opens with a verb?"
+          options:
+            - { id: goes, text: "{w:p1s2}", correct: true, feedback: "Yes. It opens with yadhhabu, goes." }
+            - { id: teacher, text: "{w:p3s2}", feedback: "It opens with al-mu‘allimatu, the teacher, then the verb." }
+            - { id: long, text: "{w:p2s6}", feedback: "It opens with al-jawaabu, the answer, and has no verb." }
+
+recall:
+  - { id: ar-g12.u2.l5.r1, q: "What are the two openings in this lesson?", a: "Noun first (nominal) and verb first (verbal)." }
+  - { id: ar-g12.u2.l5.r2, q: "Why can the English order differ from the Arabic?", a: "Arabic can put the verb before the doer, while English usually puts the doer first." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy passage 2. Underline the first word of each sentence and write N for noun, V for verb, or P for a place word. Cover the meanings while you do it. Then write English for two verb-first sentences with the doer first.

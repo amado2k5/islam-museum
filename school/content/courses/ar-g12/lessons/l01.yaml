@@ -1,0 +1,146 @@
+id: ar-g12.u1.l1
+unit: ar-g12.u1
+number: 1
+slug: the-five-word-check
+title: The five-word check
+question: Are you ready to read?
+outcome:
+  id: ar-g12.u1.o1
+  can: check honestly whether you can read Arabic script with its vowel marks
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: marks, term: vowel mark, plain: "a small sign above or below a letter that shows a short vowel, no vowel, or a doubled letter" }
+  - { id: translit, term: transliteration, plain: "Arabic sounds written in Latin letters" }
+sources: ["q:96:1"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Samir, eighteen, has studied some Arabic. He reads a table of words smoothly, but his eyes keep sliding to the Latin letters beside them. He wants to know whether he can really read the Arabic before he starts a course built on long passages.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which test would tell Samir the most about his reading?
+        options:
+          - id: cover
+            text: "Cover the Latin letters and meanings, read the Arabic, then uncover and compare."
+            correct: true
+            feedback: "Yes. With the Latin letters hidden, only the script and its marks can guide him."
+          - id: both
+            text: "Read the Arabic and the Latin letters together, and see whether it feels easy."
+            feedback: "It may feel easy because the Latin letters are doing the work. That hides what the script alone tells him."
+          - id: meaning
+            text: "Say the English meaning of each word from memory, without looking at any letters."
+            feedback: "That tests his memory of words. It does not show whether he can read them on the page."
+        unsure: "Think about which column a tired reader looks at first."
+        hint: "Ask what could be helping him without his noticing."
+
+  - id: read
+    title: Read the marks
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:96:1"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, this verse is a command to read, in the name of the Lord who creates.
+        applies: |
+          The lesson borrows the word *read*. The verse is not about a reading test. Its printed Arabic carries extra signs, so practise the check on the five words below instead.
+      - type: gloss
+        term: marks
+      - type: gloss
+        term: translit
+      - type: text
+        text: |
+          A mark above a letter gives **a**, one below gives **i**, and a small loop above gives **u**. A small circle means no vowel. A small w-shaped sign doubles the letter. Doubled marks at the end of a word give -an, -in or -un. A long vowel adds a letter after the mark.
+
+          *Al-* means "the". Before some letters, called sun letters, the l is silent and the next letter doubles: ash-shamsu, an-nuuru. Before others you hear it: al-qamaru, al-baytu.
+      - type: words
+        title: Cover the two right-hand columns first
+        entries: [bayt, shams, qamar, nur, madina]
+      - type: example
+        title: A worked check
+        setup: "Lina covers the Latin letters and meanings and reads the last word."
+        moves:
+          - { label: Reads, text: "She says each letter with its mark, then joins them." }
+          - { label: Compares, text: "She uncovers the Latin letters and finds she read -in where the word ends -un." }
+          - { label: Notes, text: "She writes down the mark she misread and tries again tomorrow." }
+
+  - id: try
+    title: What counts as evidence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: evidence-sort
+        evidence: guided
+        prompt: Which of these shows that a learner read the Arabic script itself?
+        categories:
+          - { id: shows, label: Shows script reading }
+          - { id: not, label: Does not show it }
+        items:
+          - { id: covered, text: "Reading a word aloud with the Latin column hidden, then comparing.", category: shows, feedback: "Only the script could guide the reading." }
+          - { id: marks, text: "Noticing that two words differ only in one vowel mark.", category: shows, feedback: "This needs attention to the marks themselves." }
+          - { id: latin, text: "Reading the Latin letters fluently.", category: not, feedback: "This is reading Latin letters, not Arabic." }
+          - { id: recall, text: "Remembering that the third word in the table means a moon.", category: not, feedback: "Position in a table can be remembered without reading." }
+        hint: "For each one, ask what the learner had to look at."
+
+  - id: repair
+    title: If the check is hard
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The check is for you alone. If several of the five words stop you, that is useful news, not failure. Begin with the letters first, for example in BRG001, the Arabic script unit of Open Islamic Education, or with letter lessons elsewhere. The school cannot hear you, so ask a teacher to check your sounds.
+      - type: safety
+        title: Finding someone to hear you
+        text: |
+          If you look for a teacher, go through a place you and people you trust already know. Tell someone at home or a friend where and when you meet, and do not share private details with a stranger online.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Dina can name every letter, but with the Latin letters hidden she often says i where the mark shows u. What should she conclude?"
+        options:
+          - id: marks
+            text: "Her letters are secure; her marks need practice."
+            correct: true
+            feedback: "Yes. The check separates what works from what still needs work."
+          - id: ready
+            text: "She is ready, since knowing the letters matters more than the marks."
+            feedback: "A wrong mark can change the word or its job in a sentence. The course needs both."
+          - id: stop
+            text: "She cannot read Arabic at all and has no reason to continue with it."
+            feedback: "That is harsher than the evidence. One kind of slip can be practised."
+        reason:
+          prompt: Why is that a fair conclusion?
+          options:
+            - { id: exact, text: "It says only what the hidden-column test showed.", correct: true, feedback: "Yes. It names a strength and a gap, both seen in the test." }
+            - { id: feel, text: "It protects her confidence, whatever she actually read.", feedback: "Kindness matters, but the conclusion has to follow from what she read." }
+            - { id: one, text: "One slip on one mark settles her whole level.", feedback: "She has a repeated slip with one mark. That is a specific gap, not a verdict on everything." }
+        unsure: "Which part of her reading worked, and which part did not?"
+        hint: "Keep each finding as narrow as the test."
+        retry:
+          prompt: "Another one. Yusuf reads all five words correctly, but only with the Latin letters visible. What can he say?"
+          options:
+            - { id: nottested, text: "\"I have not yet tested whether I can read the script alone.\"", correct: true, feedback: "Yes. Cover the Latin letters and try again." }
+            - { id: passed, text: "\"I read all five, so I have passed the check on the script.\"", feedback: "He may have read the Latin letters. The script was never tested on its own." }
+            - { id: failed, text: "\"I have failed the check and should begin again at the alphabet.\"", feedback: "Nothing shows that he cannot. He simply has not tested it yet." }
+
+recall:
+  - { id: ar-g12.u1.l1.r1, q: "What do you hide before you test your reading of a word?", a: "The Latin letters and the meaning, so that only the Arabic script and its marks guide you." }
+  - { id: ar-g12.u1.l1.r2, q: "What happens to al- before a sun letter such as sh or n?", a: "The l is not sounded and the next letter is doubled, as in ash-shamsu and an-nuuru." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the five Arabic words onto one side of five slips, carefully with their marks, and the Latin letters on the back. Next day, shuffle, read each Arabic side, then turn it over. Keep the slips you misread and note which mark or letter caused it. Ask a teacher of Arabic to hear you if you can.

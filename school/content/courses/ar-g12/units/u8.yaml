@@ -1,0 +1,247 @@
+id: ar-g12.u8
+number: 8
+slug: unit-8
+title: Sharing what you read
+question: How do you share what you read?
+intro: |
+  You have read and annotated; now you speak. In this unit you open a talk, read Arabic in short chunks, answer honestly when you do not know, then revise and plan what to study next.
+lessons: [ar-g12.u8.l29, ar-g12.u8.l30, ar-g12.u8.l31, ar-g12.u8.l32]
+likely_error: "Thinking that a smooth, confident talk shows the Arabic and the sounds are right."
+repair: "Say what has been checked and what has not, and ask a knowledgeable person to check the rest."
+summary_points:
+  - "Open with a greeting, your name and your subject."
+  - "Read Arabic in chunks of words that belong together; only a teacher checks your sounds."
+  - "When you do not know, say not yet and say how you would find out."
+  - "Record what you changed and plan a small next step."
+key_visual: ar-g12-u8-talk-plan
+handout:
+  title: My talk card
+  task: |
+    On one card write your greeting, two Arabic sentences with English, the chunk marks, one honest "not checked" line and your closing thanks. On the back, write one question you cannot yet answer and where you would look.
+  needs: A card or paper and a pen.
+investigation:
+  id: ar-g12.u8.inv
+  title: A talk for Latifa's group
+  minutes: 30
+  brief: "Latifa, a fictional learner, will give a three-minute talk to adults who do not know Arabic. Help her plan it, practise it, answer questions and record her changes."
+  steps:
+    - id: start
+      title: Plan the opening
+      minutes: 7
+      blocks:
+        - type: words
+          title: Latifa's opening lines
+          entries: [p8s1, p8s2]
+        - type: order
+          id: plan-start
+          evidence: guided
+          prompt: Put Latifa's opening in order.
+          items:
+            - { id: greet, text: "Greet the adults." }
+            - { id: name, text: "Say her name and that she will talk about her project." }
+            - { id: did, text: "Say what she read and translated." }
+            - { id: end, text: "Read her first pair of renderings." }
+          orders:
+            - [greet, name, did, end]
+          why: "Listeners need who and what before the detail."
+          hint: "Ask what a newcomer needs to hear first."
+    - id: chunks
+      title: Practise in chunks
+      minutes: 8
+      blocks:
+        - type: words
+          title: A sentence to practise
+          entries: [p8s3]
+        - type: teachback
+          id: chunk-plan
+          prompt: "Mark the chunks of the sentence, say why you split it there, and name one thing only a teacher could check."
+          model: |
+            ikhtartu tarjamatayni | li-jumlatin waahidatin. The second chunk begins with li-, for, and tells what the two translations are for. A teacher would check my sounds, for example the long vowels.
+          criteria:
+            - "The chunks keep words together that belong together."
+            - "A reason is given for the break."
+            - "It does not claim the sounds are right."
+    - id: questions
+      title: Answer the listeners
+      minutes: 8
+      blocks:
+        - type: choice
+          id: q-known
+          evidence: guided
+          prompt: "A listener asks Latifa which of her two renderings she chose. She knows. What should she say?"
+          options:
+            - { id: tell, text: "Name it and give her reason.", correct: true, feedback: "Yes. It is her own choice." }
+            - { id: defer, text: "Say she does not know yet.", feedback: "She does know, so this is not honest." }
+            - { id: other, text: "Speak of the passage's topic instead.", feedback: "That leaves the question unanswered." }
+          unsure: "Is this something Latifa decided?"
+          hint: "Ask whether the answer is in her own notes."
+        - type: choice
+          id: q-unknown
+          evidence: guided
+          prompt: "Then someone asks how old one of the words is. She has not looked. What should she say?"
+          options:
+            - { id: notyet, text: "That she does not know yet and would check a dictionary.", correct: true, feedback: "Yes. True, and it shows a next step." }
+            - { id: guess, text: "A likely age, offered with a smile, so that the talk keeps on flowing.", feedback: "A guess may be taken as fact." }
+            - { id: skip, text: "Nothing, and move on to the next card.", feedback: "Silence leaves the listener unsure whether the question was heard." }
+          unsure: "What does she truly know here?"
+          hint: "Ask what she can stand behind."
+    - id: revise
+      title: Revise and record
+      minutes: 7
+      blocks:
+        - type: choice
+          id: record
+          evidence: independent
+          prompt: "Latifa changes an English line after practising. Which note should go beside it?"
+          options:
+            - { id: note, text: "The old line, the new line, the reason and whether it was checked.", correct: true, feedback: "Yes. She and others can follow the change." }
+            - { id: new, text: "Only the new line, as that is the one she is going to say to the adults on the day.", feedback: "Without the old line nothing can be compared." }
+            - { id: best, text: "A note saying that the new line is certainly best.", feedback: "That gives no reason and no check." }
+          unsure: "What would let someone else see the change?"
+          hint: "Ask what you would need a week later."
+          retry:
+            prompt: "Another one. She adds a sentence to her talk that she cannot judge. What should her note say?"
+            options:
+              - { id: flag, text: "That it is new and not checked, and needs a teacher.", correct: true, feedback: "Yes. It marks the risk plainly." }
+              - { id: fine, text: "That it sounded right to her each time that she practised it aloud.", feedback: "Sounding right is not a check." }
+              - { id: none, text: "Nothing, since listeners will not notice it.", feedback: "Honesty does not depend on being noticed." }
+  product: "A talk plan with opening, chunk marks, two answered questions and a record of changes."
+  self_check:
+    - "My opening gives greeting, name and subject."
+    - "Chunks keep words together that belong together."
+    - "Unknown answers say not yet and how to find out."
+    - "Changes are recorded and unchecked points are marked."
+  paper: "Write the opening lines on a strip, order them, draw chunk marks, write the two answers and a three-column record of changes."
+checks:
+  a:
+    id: ar-g12.u8.ca
+    title: Check A
+    items:
+      - id: ar-g12.u8.ca.1
+        goal: ar-g12.u8.o1
+        kind: recall
+        rationale: "Recall of what an opening gives, from lesson 29."
+        type: choice
+        prompt: "What should the first lines of a talk give?"
+        options:
+          - { id: frame, text: "A greeting, who is speaking and the subject.", correct: true, feedback: "Yes. It frames all that follows." }
+          - { id: detail, text: "The hardest point, so listeners pay attention.", feedback: "Without a frame a hard point is lost." }
+          - { id: apology, text: "A long apology for any mistakes you may make.", feedback: "One honest line is enough, and it is not the opening's job." }
+        unsure: "What does a listener not know at the start?"
+        hint: "Think of the first thirty seconds."
+      - id: ar-g12.u8.ca.2
+        goal: ar-g12.u8.o2
+        kind: meaning
+        rationale: "Meaning of a chunk, from lesson 30."
+        type: choice
+        prompt: "What is a chunk in reading aloud?"
+        options:
+          - { id: group, text: "A few words that belong together and are read in one go.", correct: true, feedback: "Yes. Breaks between chunks show the shape." }
+          - { id: single, text: "Any one word on the page, read with a clear stop before the next one.", feedback: "That tears apart words that belong together." }
+          - { id: whole, text: "A whole passage read without any stop at all.", feedback: "Listeners need breaks." }
+        unsure: "Think of how you group words in English speech."
+        hint: "Ask which words hang together."
+      - id: ar-g12.u8.ca.3
+        goal: ar-g12.u8.o3
+        kind: source
+        show: "q:20:114"
+        rationale: "Reading 20:114 for what it says, from lesson 31."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: ask, text: "It tells Prophet Muhammad to ask his Lord for more knowledge.", correct: true, feedback: "Yes. Those are the closing words." }
+          - { id: listen, text: "It tells listeners to question every speaker they hear.", feedback: "The verse says nothing about listeners or speakers." }
+          - { id: knows, text: "It says that Prophet Muhammad already has all the knowledge that there is to have.", feedback: "He is told to ask for increase, not that he lacks nothing." }
+        unsure: "Look at the last sentence of the verse."
+        hint: "Compare each statement with the words shown."
+      - id: ar-g12.u8.ca.4
+        goal: ar-g12.u8.o4
+        kind: apply
+        rationale: "Recording changes, from lesson 32."
+        type: choice
+        prompt: "Idris moves two sentences in his talk. What should he write?"
+        options:
+          - { id: move, text: "Which sentences moved, and why the new order works.", correct: true, feedback: "Yes. The reason lets him judge it later." }
+          - { id: none, text: "Nothing, since the Arabic words did not change.", feedback: "A change of order can change the argument." }
+          - { id: done, text: "Only the word done beside the talk, to show that he revised it.", feedback: "That tells nothing about the change." }
+        unsure: "What would you need to remember next week?"
+        hint: "Ask what was altered and for what reason."
+      - id: ar-g12.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: confidence is not correctness."
+        type: choice
+        prompt: "Rahma gave a talk in Arabic that everyone praised for its confidence. What can she say about its accuracy?"
+        options:
+          - { id: unknown, text: "Only what was checked; the praise does not check the Arabic.", correct: true, feedback: "Yes. Praise for delivery is not a check." }
+          - { id: right, text: "That the Arabic was correct, since nobody in the room objected to anything in it.", feedback: "Listeners may not know Arabic, or may stay polite." }
+          - { id: wrong, text: "That it had errors, since she was too confident.", feedback: "Confidence does not show errors either." }
+        unsure: "Who was in a position to judge the Arabic?"
+        hint: "Ask what praise actually tells you."
+  b:
+    id: ar-g12.u8.cb
+    title: Check B
+    items:
+      - id: ar-g12.u8.cb.1
+        goal: ar-g12.u8.o3
+        kind: recall
+        rationale: "Recall of an honest reply, from lesson 31."
+        type: choice
+        prompt: "Which reply follows the pattern in lesson 31 for a question you cannot answer?"
+        options:
+          - { id: two, text: "I do not know yet, and I would look it up or ask someone.", correct: true, feedback: "Yes. Honest and forward looking." }
+          - { id: guess, text: "I think it is probably like this, and you can rely on me.", feedback: "A guess offered as reliable misleads." }
+          - { id: move, text: "That is interesting; let us go on to the next point.", feedback: "It avoids saying that you do not know." }
+        unsure: "Which reply leaves nothing false and gives a next step?"
+        hint: "Ask what is missing from each."
+      - id: ar-g12.u8.cb.2
+        goal: ar-g12.u8.o1
+        kind: meaning
+        rationale: "Meaning of sa- and the subject of an opening, from lesson 29."
+        type: choice
+        prompt: "In {w:p8s1}, what does sa- in front of the verb point to?"
+        options:
+          - { id: future, text: "Something the speaker is going to do.", correct: true, feedback: "Yes. I will talk." }
+          - { id: past, text: "Something the speaker has already done.", feedback: "Look at the English: it says will." }
+          - { id: ask, text: "A question put to the listeners.", feedback: "The sentence states; it does not ask." }
+        unsure: "Compare the Arabic verb with the English meaning."
+        hint: "Look at the English for the time of the action."
+      - id: ar-g12.u8.cb.3
+        goal: ar-g12.u8.o2
+        kind: source
+        show: "q:96:1"
+        rationale: "Keeping reading aloud of course sentences apart from recitation, from lesson 30."
+        type: choice
+        prompt: "What does this verse say, as given here?"
+        options:
+          - { id: read, text: "A command to read in the name of the Lord who creates.", correct: true, feedback: "Yes. That is the Pickthall English." }
+          - { id: speak, text: "A command to speak aloud in short and careful chunks.", feedback: "The verse says nothing about chunks." }
+          - { id: sound, text: "A command to have your sounds checked by a good teacher.", feedback: "That is the course's advice, not the verse's." }
+        unsure: "Read the English once more."
+        hint: "Keep to the words shown."
+      - id: ar-g12.u8.cb.4
+        goal: ar-g12.u8.o4
+        kind: apply
+        rationale: "Planning further study, from lesson 32."
+        type: choice
+        prompt: "Which plan best follows a course on reading when your sounds have not been checked?"
+        options:
+          - { id: step, text: "A passage a week with a dictionary, and a teacher for sounds.", correct: true, feedback: "Yes. It is clear and covers the gap." }
+          - { id: stop, text: "Nothing, since finishing the course shows you are ready.", feedback: "Finishing does not show readiness." }
+          - { id: vague, text: "Read some more Arabic at some point, whenever you happen to feel like it.", feedback: "No action or time is set." }
+        unsure: "Which plan you could actually follow covers what you cannot check?"
+        hint: "Look for a clear action."
+      - id: ar-g12.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a written handout."
+        type: choice
+        prompt: "A tidy handout with an Arabic sentence looks professional. No one who knows Arabic has read it. What should the handout say?"
+        options:
+          - { id: mark, text: "That the Arabic has not been checked by a teacher.", correct: true, feedback: "Yes. A good design is not a check." }
+          - { id: nothing, text: "Nothing extra, as a neat page speaks for itself.", feedback: "A neat page can carry a mistake." }
+          - { id: claim, text: "That it was very carefully prepared and so is correct.", feedback: "Care is not the same as a check." }
+        unsure: "What does the design tell a reader about accuracy?"
+        hint: "Ask who has judged the Arabic."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,135 @@
+id: ar-g12.u6.l22
+unit: ar-g12.u6
+number: 22
+slug: reasons-in-order
+title: Reasons in order
+question: How do you give reasons in order?
+outcome:
+  id: ar-g12.u6.o2
+  can: give two reasons in order with awwalan, thaaniyan and li'anna
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reason, term: reason, plain: "something that supports a claim" }
+  - { id: marker, term: order word, plain: "a word such as first or second that shows the listener where you are" }
+  - { id: subject, term: subject, plain: "the one that does the action of a verb" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: A tangle
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hadi says to his listeners, "Reading helps, and words, and people, and it is good." They cannot tell how many reasons he has given.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help his listeners most?
+        options:
+          - { id: order, text: "Words such as first and second, with one reason after each.", correct: true, feedback: "Yes. The listener can count and remember the reasons." }
+          - { id: loud, text: "Saying the whole list again in a much louder voice.", feedback: "Volume does not separate one reason from another." }
+          - { id: many, text: "Adding five more reasons so that one of them will land.", feedback: "More items would make the tangle worse." }
+        unsure: "Could you count Hadi's reasons?"
+        hint: "Think about what tells a listener where one point ends."
+
+  - id: read
+    title: Read two reasons
+    minutes: 6
+    blocks:
+      - type: words
+        title: Two reasons and a joining word (cover the meanings first)
+        entries: [p6s2, p6s3, lianna]
+      - type: gloss
+        term: reason
+      - type: gloss
+        term: marker
+      - type: gloss
+        term: subject
+      - type: text
+        text: |
+          awwalan, first, and thaaniyan, second, stand at the front of each reason. In p6s2 the verb taziidu, adds to, comes before its subject l-qiraa'atu, reading. In the next sentence the subject is not repeated: the *ta-* at the front of tusaa‘idunii points back to reading, and *-nii* is me.
+
+          li'anna means because. It is followed by a noun or an attached pronoun, not straight by a verb. The noun after it often ends in *-a*.
+
+          Give each reason its own sentence. Say the order word, pause, then give the reason. The course's two reasons are about words and about understanding other people, so a listener meets two different gains.
+
+          A good test is to ask which of your reasons you could support with an example. If neither has one, think again before you speak.
+      - type: text
+        text: |
+          In English, check the order too. A listener cannot go back to reread a talk, so a clear first and second help them follow and remember what you said.
+
+          Write your two reasons down first, and only then add the Arabic order words.
+      - type: example
+        title: A worked example
+        setup: "A claim with a because, written in Latin letters and not checked by a teacher."
+        moves:
+          - { label: Claim, text: "I read every day." }
+          - { label: Because, text: "li'anna l-qiraa'ata mufiidatun: because reading is useful." }
+          - { label: Note, text: "l-qiraa'ata, after li'anna, ends in -a. Not checked by a teacher." }
+
+  - id: try
+    title: Put the argument in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: order-reasons
+        evidence: guided
+        prompt: "Order these parts."
+        items:
+          - { id: claim, text: "Claim: daily reading is a useful habit." }
+          - { id: one, text: "First, reading adds to my words." }
+          - { id: two, text: "Second, it helps me to understand others." }
+        orders: [[claim, one, two]]
+        why: "The claim comes first so the listener knows what the reasons support; first then second."
+        hint: "What must a listener know before a reason makes sense?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Two order words do not make two good reasons. Check each: does it support the claim, and is it different from the other? A reason that only repeats the claim in other words is not a reason.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Claim: \"Keeping a notebook of new words is useful.\" Which pair gives two different reasons in order?"
+        options:
+          - { id: two, text: "First, I can look words up again. Second, I see which ones I still forget.", correct: true, feedback: "Yes. Two separate reasons, each supports the claim." }
+          - { id: same, text: "First, a notebook is a useful thing. Second, it is very helpful to keep one.", feedback: "Both only repeat the claim." }
+          - { id: off, text: "First, I have a blue notebook. Second, it has many pages.", feedback: "Neither shows why keeping one is useful." }
+        reason:
+          prompt: Why is that pair better?
+          options:
+            - { id: support, text: "Each reason is new and supports the claim.", correct: true, feedback: "Yes. That is the test." }
+            - { id: start, text: "Each sentence starts with an order word.", feedback: "The other pairs start that way too." }
+            - { id: short, text: "Each sentence is as short as it can be.", feedback: "Short is nice but does not make a reason." }
+        unsure: "For each sentence, ask: how does this help the claim?"
+        hint: "Test each half against the claim."
+        retry:
+          prompt: "Another one. You want to say that reading is useful because it helps you understand. Where does li'anna go?"
+          options:
+            - { id: before, text: "Before the reason, with a noun or attached pronoun after it.", correct: true, feedback: "Yes. It opens the reason." }
+            - { id: verb, text: "Right before a verb, with no noun or pronoun.", feedback: "The lesson said it is not followed straight by a verb." }
+            - { id: end, text: "At the very end of the sentence, after the whole reason.", feedback: "Because opens the reason it gives." }
+
+recall:
+  - { id: ar-g12.u6.l22.r1, q: "What do awwalan and thaaniyan mean?", a: "First and second." }
+  - { id: ar-g12.u6.l22.r2, q: "What may follow li'anna?", a: "A noun or an attached pronoun, not straight a verb." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy p6s2 and p6s3 from memory in Latin letters, then check. Underline the order words. Write a claim in English and two reasons that do not repeat it.
+explore:
+  - title: A verse about the pen
+    text: "Optional. 96:4 is shown with Pickthall's English of 1930. Read it, then say what the English says and nothing more. What it means is for a scholar to explain."
+    source: "q:96:4"

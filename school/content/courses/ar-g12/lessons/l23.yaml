@@ -1,0 +1,139 @@
+id: ar-g12.u6.l23
+unit: ar-g12.u6
+number: 23
+slug: meeting-another-view
+title: The other view
+question: How do you meet another view fairly?
+outcome:
+  id: ar-g12.u6.o3
+  can: state another view in its strongest fair form and then answer it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: other, term: other view, plain: "what someone who disagrees with your claim would say" }
+  - { id: fair, term: fair statement, plain: "a way of putting a view that its holder would accept as theirs" }
+  - { id: concede, term: concede, plain: "to agree that part of another view is right" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: A reply too quick
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Maha tells a listener that daily reading is useful. Sami says, "I work late and help at home. I have no time." Maha replies, "People who say that are just lazy."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with Maha's reply?
+        options:
+          - { id: judge, text: "It judges Sami and does not answer the problem he named.", correct: true, feedback: "Yes. An answer meets the point, not the person." }
+          - { id: long, text: "It is too long and detailed to say in a short talk.", feedback: "It is short. Its fault is what it does." }
+          - { id: agree, text: "It agrees with Sami too much to defend the claim.", feedback: "It does not agree with him at all." }
+        unsure: "Did she answer what he said, or something about him?"
+        hint: "Compare what Sami said with what Maha answered."
+
+  - id: read
+    title: Read the other view and the answer
+    minutes: 6
+    blocks:
+      - type: words
+        title: The other view and the reply (cover the meanings first)
+        entries: [p6s4, p6s5]
+      - type: gloss
+        term: other
+      - type: gloss
+        term: fair
+      - type: gloss
+        term: concede
+      - type: text
+        text: |
+          {w:qad} before a present verb gives *may*, so qad yaquulu ahadun is *someone may say*. The words laysa ‘indii waqtun are *I have no time*.
+
+          The reply begins by calling the view understandable, then turns with {w:lakinna}. After laakinna the noun part often ends in -a, as in ‘ashra. The claim that ten minutes are enough is the writer's answer, not a fact the course has checked. You may question it.
+
+          A listener who hears their own worry stated fairly is more likely to keep listening. It also tests your claim. If you cannot answer the strongest view, you may need to shrink the claim or say what you do not know.
+
+          You need not win every point. Say honestly where the other view still holds.
+      - type: text
+        text: |
+          Try to say the other view in the words its holder would use. Then read it back and ask whether it sounds like a person or a straw figure. If it sounds silly, make it stronger.
+
+          Fairness here is also plain good manners toward a listener who disagrees with you.
+      - type: figure
+        asset: ar-g12-u6-argument-path
+      - type: example
+        title: A worked example
+        setup: "A stronger other view about notebooks."
+        moves:
+          - { label: Other view, text: "Writing every new word down slows reading and can break its flow." }
+          - { label: Concede, text: "That can be true." }
+          - { label: Answer, text: "So mark the word and write it after the page." }
+
+  - id: try
+    title: Fair or unfair
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-fair
+        evidence: guided
+        prompt: "Sort these statements of an objection to daily reading."
+        categories:
+          - { id: fair, label: Fair }
+          - { id: unfair, label: Unfair }
+        items:
+          - { id: a, text: "A busy person may find it hard to read every day.", category: fair, feedback: "Its holder would accept this." }
+          - { id: b, text: "Some people hate learning and want to stay ignorant.", category: unfair, feedback: "It gives a bad motive instead of a view." }
+          - { id: c, text: "Reading daily may crowd out rest that a tired person needs.", category: fair, feedback: "It is a serious point with a real concern." }
+          - { id: d, text: "Only someone silly would doubt that reading is good.", category: unfair, feedback: "It dismisses without stating a view." }
+        hint: "Would the person who holds it say: yes, that is what I think?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The easy move is to pick a weak objection and beat it. Ask instead: what is the strongest thing a thoughtful listener could say? Then answer that, and keep your answer as large as your evidence.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Claim: \"A weekly library visit is useful.\" Which reply meets an objection fairly?"
+        options:
+          - { id: fair, text: "Some find the journey long; that is a real cost, so a shorter, less frequent visit may suit them.", correct: true, feedback: "Yes. It states the cost, concedes it and answers within limits." }
+          - { id: dismiss, text: "Some say the journey is long, but anyone who really cares about reading will find a way to get there.", feedback: "It blames the objector instead of meeting the cost." }
+          - { id: swap, text: "Some say libraries are old, but books are lovely, so the claim stands.", feedback: "It changes the subject and does not answer the objection." }
+        reason:
+          prompt: What makes that reply fair?
+          options:
+            - { id: meet, text: "It names the real difficulty and answers that one.", correct: true, feedback: "Yes." }
+            - { id: win, text: "It wins the point completely with no doubt left.", feedback: "It does not claim that; it leaves room." }
+            - { id: polite, text: "It is polite, even if it skips the difficulty.", feedback: "Politeness without the point is not fair answering." }
+        unsure: "Which reply answers what the objector actually said?"
+        hint: "Check each reply against the difficulty it names."
+        retry:
+          prompt: "Another one. In {w:p6s4} which word tells you that this is a possibility and not something the writer has heard for certain?"
+          options:
+            - { id: qad, text: "qad, may", correct: true, feedback: "Yes. Before a present verb it gives may." }
+            - { id: laysa, text: "laysa, there is not", feedback: "It denies having time. It does not show possibility." }
+            - { id: waqt, text: "waqtun, time", feedback: "That is the thing talked about." }
+
+recall:
+  - { id: ar-g12.u6.l23.r1, q: "What does qad before a present verb give?", a: "The sense of may." }
+  - { id: ar-g12.u6.l23.r2, q: "What makes an objection stated fairly?", a: "Its holder would accept it as their view." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your claim from paper or memory. Under it write the strongest objection you can, one thing you would concede, and an answer no bigger than your reasons.
+explore:
+  - title: A verse about the pen
+    text: "Optional. 96:4 is shown with Pickthall's English of 1930. Read it, then say what the English says and nothing more. What it means is for a scholar to explain."
+    source: "q:96:4"

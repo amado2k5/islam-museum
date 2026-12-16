@@ -1,0 +1,145 @@
+id: ar-g12.u2.l8
+unit: ar-g12.u2
+number: 8
+slug: the-long-sentence
+title: The long sentence
+question: How do you read a longer sentence?
+outcome:
+  id: ar-g12.u2.o4
+  can: split a longer sentence at connectors and verbs and read each part
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: split, term: split point, plain: "a place where a long sentence can be cut into smaller parts that you read one at a time" }
+  - { id: plural, term: plural, plain: "a form that means more than one, such as notes" }
+sources: ["q:20:114"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Layla reaches a long sentence and reads it from start to end in one breath. By the last word she has lost the first. She begins again, slower, and loses it again.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help Layla most?
+        options:
+          - id: cut
+            text: "Find joining words and verbs, cut there, and read one part at a time."
+            correct: true
+            feedback: "Yes. Small parts fit in the head, and the joining words say how they relate."
+          - id: slower
+            text: "Read the whole sentence more slowly and repeat it until it stays in mind."
+            feedback: "Slowness alone does not show how the parts fit together."
+          - id: last
+            text: "Begin with the last word and work backwards to the first, then reverse."
+            feedback: "Arabic sentences are read in their order. Backwards reading hides the links."
+        unsure: "Think of how you read a long sentence in English with commas."
+        hint: "Ask where a reader could safely pause."
+
+  - id: read
+    title: Cut and read
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's English, the verse says Allah is exalted, the True King. It tells Prophet Muhammad not to hasten with the Qur'an before its revelation is completed to him, and to say: My Lord, increase me in knowledge.
+        applies: |
+          The English has several parts, joined by words such as "and" and "ere", meaning before. That is a note on the English, not an analysis of the Arabic.
+      - type: gloss
+        term: split
+      - type: gloss
+        term: plural
+      - type: words
+        title: Two longer sentences
+        entries: [p2s7, p2s8]
+      - type: text
+        text: |
+          Cut before {w:qabla} in the first sentence, and before wa-laakinna in the second. Read each part: who or what, then what is said.
+
+          Endings have exceptions here. mulaahazaatihaa, her notes, ends in i although the notes are what she wrote: plurals ending -aat do this. After kaana, "was", qasiiratan ends in a. After laakinna, faa'idatahaa takes a, and kabiiratun takes u.
+
+          Work in three passes. First find the joining words and mark them. Next find the verbs, because each verb starts or closes an action. Last, read each part aloud with its English, then the whole sentence. If a part has no verb, ask what thing it names and what it says about that thing.
+      - type: example
+        title: A worked example
+        setup: "Adam splits sentence 7."
+        moves:
+          - { label: Part 1, text: "katabat Hudaa mulaahazaatihaa: Huda wrote her notes." }
+          - { label: Cut, text: "qabla, before." }
+          - { label: Part 2, text: "an tansaa: she could forget. Join: Huda wrote her notes before she could forget." }
+
+  - id: try
+    title: Put the parts in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: parts
+        evidence: guided
+        prompt: "Put the parts of the second long sentence in the order the Arabic gives them."
+        items:
+          - { id: was, text: "The visit was" }
+          - { id: short, text: "short" }
+          - { id: but, text: "but" }
+          - { id: benefit, text: "its benefit" }
+          - { id: great, text: "is great" }
+        orders:
+          - [was, short, but, benefit, great]
+        why: "kaanati z-ziyaaratu comes first, then qasiiratan, then wa-laakinna, then faa'idatahaa and kabiiratun. Arabic puts its benefit before great."
+        hint: "Find the joining word first and put the parts on each side of it."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Do not cut every time you see a w. Some are part of a word. And a split is a reading aid, not a new sentence: put the parts back together and check that your English still makes one sense. An ending may mislead, so let the meaning decide.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Where should you cut {w:p6s5} to separate the view from the answer to it?"
+        options:
+          - id: lakin
+            text: "Before laakinna."
+            correct: true
+            feedback: "Yes. It marks the turn from one idea to the answer."
+          - id: daqaiq
+            text: "Before daqaa'iqa."
+            feedback: "That would break ‘ashra daqaa'iqa, ten minutes, in two." 
+          - id: takfi
+            text: "Before takfii."
+            feedback: "takfii, are enough, belongs with ten minutes. The turn comes earlier."
+        reason:
+          prompt: What does that word tell you?
+          options:
+            - { id: contrast, text: "A contrast is coming.", correct: true, feedback: "Yes. lakinna means but." }
+            - { id: time, text: "A later event is coming.", feedback: "That is the work of thumma." }
+            - { id: cause, text: "A reason is coming.", feedback: "A reason would use a word such as li'anna, because." }
+        unsure: "Which word in the sentence means but?"
+        hint: "Look for a joining word from lesson 3 or this one."
+        retry:
+          prompt: "Another one. Where would you cut {w:p7s2}? hiina means when."
+          options:
+            - { id: hina, text: "Before hiina.", correct: true, feedback: "Yes: first the planting, then when it happened." }
+            - { id: ummi, text: "Before ummii.", feedback: "ummii, my mother, is the doer of the first part." }
+            - { id: sagh, text: "Before saghiiratan.", feedback: "That separates was from little." }
+
+recall:
+  - { id: ar-g12.u2.l8.r1, q: "Where can you cut a long sentence?", a: "At connectors and time words such as laakinna and qabla, and by finding the verbs." }
+  - { id: ar-g12.u2.l8.r2, q: "Why does mulaahazaatihaa end in i though it is what she wrote?", a: "Plurals ending in -aat show i where you might expect a." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy sentences 7 and 8. Draw a line at each split point. Under each part write one short English line. Read the lines together and check them against the meaning column, which you should uncover only at the end.

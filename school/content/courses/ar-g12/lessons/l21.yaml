@@ -1,0 +1,135 @@
+id: ar-g12.u6.l21
+unit: ar-g12.u6
+number: 21
+slug: a-claim-to-argue
+title: A claim to argue
+question: How does a short argument begin?
+outcome:
+  id: ar-g12.u6.o1
+  can: state a claim, telling it apart from a topic, using the opening sentence of an argument
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "what you want your listener to accept, which someone could disagree with" }
+  - { id: topic, term: topic, plain: "what a piece is about" }
+  - { id: describes, term: describing word, plain: "a word that tells what a noun is like; in Arabic it usually follows the noun" }
+sources: ["q:96:4"]
+
+steps:
+  - id: open
+    title: Two openings
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rania is writing a short talk in Arabic. Her first draft says in English, "This is about reading." Her friend Tala asks, "And what do you want me to think about it?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Tala's question show is missing?
+        options:
+          - { id: claim, text: "A view of the topic that a listener could agree or disagree with.", correct: true, feedback: "Yes. A topic says what; a claim says what you hold about it." }
+          - { id: length, text: "A much longer first sentence with several detailed examples in it.", feedback: "Length does not make a claim. A short sentence can hold one." }
+          - { id: quote, text: "A quotation from a well-known person at the very start.", feedback: "A quotation is not needed, and it would not be Rania's view." }
+        unsure: "Could someone say no to Rania's first draft?"
+        hint: "Ask whether anyone could disagree."
+
+  - id: read
+    title: Read the opening
+    minutes: 6
+    blocks:
+      - type: words
+        title: The opening sentence (cover the meanings first)
+        entries: [p6s1]
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: topic
+      - type: gloss
+        term: describes
+      - type: text
+        text: |
+          The sentence starts with uriidu, I want. After *an*, the next verb ends in *-a*: atakallama, I speak. The part ‘aadatin mufiidatin is *a useful habit*; the describing word follows the noun and matches its ending. Then wa-hiya, and it is, leads to l-qiraa'atu l-yawmiyyatu, daily reading, where both words carry al- and end in u.
+
+          The topic is daily reading. The claim is carried by *useful*: daily reading is a useful habit. A grammar note from an AI-written course is not a teacher's check.
+
+          To find your claim, write the topic and ask what you want a listener to accept about it. Add a word of judging, such as useful, hard or helpful. Then ask whether a reasonable person could say no. If nobody could, the claim needs no reasons.
+
+          If your evidence is small, make the claim smaller. A claim does not have to be grand to be worth saying.
+      - type: text
+        text: |
+          Compare two openings in your head. One says only the subject. The other says what you hold about it. Your listener knows where you are going only with the second.
+      - type: example
+        title: A worked example
+        setup: "Rania turns a topic into a claim in English."
+        moves:
+          - { label: Topic, text: "Walking to school." }
+          - { label: Claim, text: "Walking to school is a useful habit." }
+          - { label: Test, text: "Could a person disagree? Yes, so it can be argued." }
+
+  - id: try
+    title: Topic or claim
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-claim
+        evidence: guided
+        prompt: "Sort these English openings."
+        categories:
+          - { id: topic, label: Topic only }
+          - { id: claim, label: Claim }
+        items:
+          - { id: a, text: "My talk is about libraries.", category: topic, feedback: "It names a subject but holds no view." }
+          - { id: b, text: "A library visit each week is a useful habit.", category: claim, feedback: "Someone could disagree with useful." }
+          - { id: c, text: "Some words about notebooks.", category: topic, feedback: "There is nothing to agree or disagree with." }
+          - { id: d, text: "A small notebook helps a learner remember words.", category: claim, feedback: "It says what the notebook does, and that can be disputed." }
+        hint: "Could a listener say: I do not think so?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A sentence that sounds grand is not yet a claim. "Reading is very important in every way" is hard to support. A smaller claim that you can give reasons for is stronger.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In {w:p6s1} which word gives the speaker's judgement, the thing a listener could question?"
+        options:
+          - { id: useful, text: "mufiidatin, useful", correct: true, feedback: "Yes. It judges the habit, and a listener could doubt it." }
+          - { id: speak, text: "atakallama, I speak", feedback: "That says what the speaker will do, not what she holds." }
+          - { id: daily, text: "l-yawmiyyatu, daily", feedback: "That says how often the reading is, not whether it is good." }
+        reason:
+          prompt: Why does that word make it a claim?
+          options:
+            - { id: judge, text: "It gives a view that can be supported or doubted.", correct: true, feedback: "Yes. Reasons can now follow." }
+            - { id: longest, text: "It is the longest word in the whole sentence.", feedback: "Length has nothing to do with it." }
+            - { id: first, text: "It comes right after the first verb.", feedback: "Position does not make a judgement." }
+        unsure: "Which word could you answer with: is it really?"
+        hint: "Look for a word of judging."
+        retry:
+          prompt: "Another one. Which is a claim?"
+          options:
+            - { id: c, text: "Writing new words down helps them stay.", correct: true, feedback: "Yes. It says what writing does, and that can be tested or doubted." }
+            - { id: t, text: "I want to talk about notebooks today.", feedback: "That names the topic only." }
+            - { id: q, text: "What is in your notebook this week?", feedback: "A question asks; it does not yet hold a view." }
+
+recall:
+  - { id: ar-g12.u6.l21.r1, q: "What is the difference between a topic and a claim?", a: "A topic is what a piece is about; a claim is a view about it that someone could disagree with." }
+  - { id: ar-g12.u6.l21.r2, q: "After an in atakallama, how does the verb end?", a: "In -a." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three topics. Under each write a claim with a judging word in it. Cross out any claim that nobody could disagree with and try again.
+explore:
+  - title: A verse about the pen
+    text: "Optional. 96:4 is shown with Pickthall's English of 1930. Read it, then say what the English says and nothing more. What it means is for a scholar to explain."
+    source: "q:96:4"

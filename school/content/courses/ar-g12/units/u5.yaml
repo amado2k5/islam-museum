@@ -1,0 +1,225 @@
+id: ar-g12.u5
+number: 5
+slug: unit-5
+title: A word inside its verse
+question: How do you read a word inside its verse?
+intro: |
+  A word you know on a card can look different, and say more or less, inside a verse. In this unit you meet words of 96:1, 96:4, 96:5 and 20:114 inside whole verses, with Pickthall's English beside them, and practise keeping apart what you can show and what needs a scholar.
+lessons: [ar-g12.u5.l17, ar-g12.u5.l18, ar-g12.u5.l19, ar-g12.u5.l20]
+likely_error: "Thinking that a word of a verse means just what it means in everyday use, and that the verse means the same."
+repair: "Read the word inside its verse, show the English as a named rendering, and ask a scholar what you cannot show."
+summary_points:
+  - "In 96:1 the opening line is shown first and not counted; word 1 of the verse is iqra'."
+  - "In 96:4, ‘allama is a verb and bi-l-qalam holds a noun with by and the."
+  - "Keep the word, the verse, the commentary and your comment apart."
+  - "Say what you can show, and send what you cannot to a qualified person."
+key_visual: ar-g12-u5-four-boxes
+handout:
+  title: A four-box card
+  task: |
+    Choose one word from 96:1 or 96:4. Draw four boxes: word, verse, commentary, my comment. Give the verse reference and the translator and year of the English. Write "not checked" where you have nothing to show.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g12.u5.inv
+  title: Ilyas writes a word card
+  minutes: 30
+  brief: "A fictional learner has made notes on words of the Qur'an with a mixture of facts, guesses and claims. Sort them, then make two honest word cards."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 8
+      blocks:
+        - type: verse
+          ref: "q:96:1"
+          marks:
+            - { words: [1], label: "iqra': read, a command." }
+            - { words: [3], label: "rabbika: your Lord." }
+        - type: story
+          text: |
+            Ilyas writes: "1. iqra' is word 1. 2. rabbika means your Lord. 3. The command is to read every book. 4. I wonder why the verse starts with a command. 5. A scholar I have not read says it is about school."
+    - id: sort
+      title: Sort the notes
+      minutes: 10
+      blocks:
+        - type: sort
+          id: note-sort
+          evidence: guided
+          prompt: Put each of Ilyas's notes where it belongs.
+          categories:
+            - { id: show, label: He can show it }
+            - { id: own, label: His own comment }
+            - { id: not, label: Not supported }
+          items:
+            - { id: one, text: "Note 1: iqra' is word 1.", category: show, feedback: "The page numbers the words." }
+            - { id: two, text: "Note 2: rabbika means your Lord.", category: show, feedback: "The word list and Pickthall's thy Lord support it." }
+            - { id: three, text: "Note 3: the command is to read every book.", category: not, feedback: "Nothing shown says what is to be read." }
+            - { id: four, text: "Note 4: he wonders why it starts with a command.", category: own, feedback: "It is his own question, said as his own." }
+            - { id: five, text: "Note 5: an unread scholar says it is about school.", category: not, feedback: "He cannot report what he has not read." }
+          hint: "Ask where each note comes from."
+    - id: cards
+      title: Make two word cards
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked card
+          setup: "A card for bi-l-qalam."
+          moves:
+            - { label: Word, text: "bi-l-qalam, by the pen." }
+            - { label: Verse, text: "Qur'an 96:4, word 3; Pickthall, 1930." }
+            - { label: Commentary, text: "None checked; a scholar explains." }
+            - { label: My comment, text: "I notice it joins by, the and pen." }
+        - type: teachback
+          id: cards-report
+          prompt: "Write two four-box cards: one for iqra' and one for another word from 96:1, 96:4 or 96:5."
+          model: |
+            Word: iqra', read, a command. Verse: 96:1, word 1, Pickthall 1930. Commentary: none checked; a scholar explains. My comment: I ask why it is a command. Second card: ‘allama, taught, 96:4, word 2, with the same four boxes.
+          criteria:
+            - "Each card gives the verse reference and word number."
+            - "Nothing in the word box claims more than the meaning."
+            - "The commentary box does not invent a scholar's view."
+  product: "Two word cards, each with word, verse, commentary and comment kept apart."
+  self_check:
+    - "Each card names the verse and the translator and year."
+    - "I did not turn a word's meaning into the verse's meaning."
+    - "Where I checked nothing, I wrote not checked."
+  paper: "Copy Ilyas's five notes on slips, sort them into three piles, then write your two cards on two more sheets."
+checks:
+  a:
+    id: ar-g12.u5.ca
+    title: Check A
+    items:
+      - id: ar-g12.u5.ca.1
+        goal: ar-g12.u5.o1
+        kind: recall
+        rationale: "Recall of the first word of 96:1, from lesson 17."
+        type: choice
+        prompt: "Which is word 1 of verse 96:1?"
+        options:
+          - { id: iqra, text: "iqra', read", correct: true, feedback: "Yes. The opening line is not counted." }
+          - { id: bismi, text: "bi-smi, in the name of", feedback: "It is word 2." }
+          - { id: khalaq, text: "khalaq, created", feedback: "It is word 5." }
+        unsure: "Think about which word comes right after the opening line."
+        hint: "Count from after the opening line."
+      - id: ar-g12.u5.ca.2
+        goal: ar-g12.u5.o3
+        kind: meaning
+        rationale: "Meaning of keeping a commentary apart, from lesson 19."
+        type: choice
+        prompt: "What does the commentary box in a four-box card hold?"
+        options:
+          - { id: sch, text: "What a named scholar explains, or a note that none has been checked.", correct: true, feedback: "Yes. It reports only what was read." }
+          - { id: me, text: "What you yourself feel the verse ought to mean for readers.", feedback: "That would be your comment, if anything." }
+          - { id: list, text: "The meaning of the word as your word list gives it.", feedback: "That goes in the word box." }
+        unsure: "Whose words does it report?"
+        hint: "Ask who is speaking in that box."
+      - id: ar-g12.u5.ca.3
+        goal: ar-g12.u5.o4
+        kind: source
+        show: "q:20:114"
+        rationale: "Reading 20:114 for what it says, from lessons 19 and 20."
+        type: choice
+        prompt: "Which statement keeps to what this verse's English says?"
+        options:
+          - { id: ask, text: "It tells the one addressed to ask the Lord for more knowledge.", correct: true, feedback: "Yes. It says to say: My Lord! Increase me in knowledge." }
+          - { id: subj, text: "It names the subjects in which knowledge is to grow.", feedback: "No subject is named." }
+          - { id: haste, text: "It tells the one addressed to hasten with the Qur'an's words.", feedback: "It says not to hasten." }
+        unsure: "Read the last part of the English again."
+        hint: "Compare each option with the words shown."
+      - id: ar-g12.u5.ca.4
+        goal: ar-g12.u5.o2
+        kind: apply
+        rationale: "Verb and noun from lesson 18, applied."
+        type: sort
+        prompt: "Sort these from 96:4 and 96:5."
+        categories:
+          - { id: v, label: Verb }
+          - { id: n, label: Noun }
+        items:
+          - { id: taught, text: "‘allama, taught", category: v, feedback: "An action." }
+          - { id: know, text: "ya‘lam, know", category: v, feedback: "Knowing is something done." }
+          - { id: pen, text: "al-qalam, the pen", category: n, feedback: "A thing." }
+          - { id: man, text: "al-insaana, the human being", category: n, feedback: "A being." }
+        hint: "Is it something done or a someone or something?"
+      - id: ar-g12.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: an everyday meaning read as the verse's meaning."
+        type: choice
+        prompt: "Ola's list gives {w:madrasa} as school. A friend says a word for studying in any text must mean a school building. What is the best reply?"
+        options:
+          - { id: there, text: "The list gives a usual meaning; what a text means must be read in that text.", correct: true, feedback: "Yes. A list is a start, not the reading." }
+          - { id: always, text: "A word list gives the single meaning that applies to every text everywhere.", feedback: "Meanings depend on the sentence." }
+          - { id: none, text: "Word lists should never be used because no word has any meaning.", feedback: "A list is useful, as a start." }
+        unsure: "What can a list not tell you?"
+        hint: "Ask what a word list is for."
+  b:
+    id: ar-g12.u5.cb
+    title: Check B
+    items:
+      - id: ar-g12.u5.cb.1
+        goal: ar-g12.u5.o2
+        kind: recall
+        rationale: "Recall of the parts of bi-l-qalam, from lesson 18."
+        type: choice
+        prompt: "Which list gives the parts of bi-l-qalam in order?"
+        options:
+          - { id: ok, text: "by, the, pen", correct: true, feedback: "Yes. bi, al, qalam." }
+          - { id: a, text: "the, by, pen", feedback: "bi comes before al." }
+          - { id: b, text: "in, name, pen", feedback: "In the name of is bi-smi in 96:1." }
+        unsure: "Think of the first two letters."
+        hint: "Take the word apart from the front."
+      - id: ar-g12.u5.cb.2
+        goal: ar-g12.u5.o1
+        kind: meaning
+        rationale: "Meaning of the ending -ka in word 3, from lesson 17."
+        type: choice
+        prompt: "In rabbika, what does the ending -ka mean?"
+        options:
+          - { id: your, text: "your", correct: true, feedback: "Yes. Said to one man." }
+          - { id: my, text: "my", feedback: "My is -ii, as in ismii." }
+          - { id: the, text: "the", feedback: "The is al- at the front." }
+        unsure: "Look at Pickthall's word before Lord."
+        hint: "Compare with thy."
+      - id: ar-g12.u5.cb.3
+        goal: ar-g12.u5.o4
+        kind: source
+        show: "q:96:5"
+        rationale: "Reading 96:5 for what it says, from lesson 18."
+        type: choice
+        prompt: "Which statement keeps to what the English of this verse says?"
+        options:
+          - { id: ok, text: "It speaks of teaching the human being what he did not know.", correct: true, feedback: "Yes." }
+          - { id: a, text: "It lists the particular things that were taught.", feedback: "No list is given." }
+          - { id: b, text: "It says the human being had already known all of it.", feedback: "It speaks of what he knew not." }
+        unsure: "Who is taught, and what?"
+        hint: "Match each option to the English words."
+      - id: ar-g12.u5.cb.4
+        goal: ar-g12.u5.o3
+        kind: apply
+        rationale: "Keeping the four things apart in a new set of lines, from lesson 19."
+        type: sort
+        prompt: "Sort these lines about {w:q-allama}."
+        categories:
+          - { id: word, label: About the word }
+          - { id: verse, label: About the verse }
+          - { id: mine, label: My comment }
+        items:
+          - { id: a, text: "‘allama is given as taught.", category: word, feedback: "The meaning of the word." }
+          - { id: b, text: "It is word 2 of 96:4.", category: verse, feedback: "It locates it in the verse." }
+          - { id: c, text: "I am surprised that the same letters appear in the word for a scholar.", category: mine, feedback: "Your own noticing." }
+          - { id: d, text: "Pickthall's English of 96:4 speaks of the pen.", category: verse, feedback: "It reports the rendering." }
+        hint: "Whose statement is it?"
+      - id: ar-g12.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a root clue."
+        type: choice
+        prompt: "A learner says {w:ilm} shows that 96:5 is about knowledge of every science. What is fair?"
+        options:
+          - { id: clue, text: "The shared letters link the words; which knowledge is meant is for a scholar.", correct: true, feedback: "Yes. A root is a clue, not an explanation." }
+          - { id: yes, text: "Right, since a root shared with ‘ilm fixes the full scope of every verse that uses it.", feedback: "A root does not fix a verse's scope." }
+          - { id: no, text: "Wrong, since the words have no letters in common.", feedback: "They share ‘-l-m." }
+        unsure: "What can a root tell you, and what can it not?"
+        hint: "Ask what the letters really show."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
