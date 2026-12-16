@@ -1,0 +1,117 @@
+# The companion episode for Islamic History 9. A script only: no audio exists, and the page says so.
+id: ih-g09.podcast
+episode: IH-G09-EN-01
+course_edition: "2026.12-ai.1"
+title: "One year, three places: what was happening?"
+language: en
+target_minutes: 5
+question: How can a timeline show what happened and also how sure we are?
+summary: |
+  Two voices walk through the course in about five minutes: two calendars and doubtful dates, the Seljuks, Mamluks and Mongols, ports in South and Southeast Asia, and a layered timeline that keeps doubt visible. You are asked to pause and answer out loud or in your head.
+key_ideas:
+  - A date has a calendar, a precision and a source. A converted year is a calculation.
+  - Layers show what happened at about the same time. They do not show that one thing caused another.
+  - Where records disagree or doubt a date, say so and say what you checked.
+pause_questions:
+  - Which part of a date did the source give, and which part did someone work out?
+  - What could two layers of a timeline show, and what could they not?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+  - id: reciter
+    role: Reciter
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Recitation of Qur'an 3:140: a human reciter, under a written licence that allows free redistribution; not yet chosen. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: ih-g09.podcast.c1
+    start: "0:00"
+    title: Two calendars
+    action: Pause and say which year was converted.
+    lessons: [ih-g09.u1.l1, ih-g09.u1.l3]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Islamic History 9, Many clocks, many places. It lasts about five minutes. The course teaches from within mainstream Sunni Islam and takes its dates from the museum's records, which are drafts that no historian has checked.
+      - who: learner
+        text: A card says 459 AH, about 1067 CE. Are those two facts?
+      - who: guide
+        text: One is what the source gave, and one is a calculation. An AH year is shorter than a CE year, so a converted year can be off by one. Say about, and say converted.
+      - who: guide
+        text: Pause. Which number would you trust as the source's own?
+  - id: ih-g09.podcast.c2
+    start: "0:45"
+    title: Sultans and caliphs
+    action: Say the difference between a title and power.
+    lessons: [ih-g09.u2.l6, ih-g09.u3.l12]
+    lines:
+      - who: learner
+        text: When the Seljuk leader Tughril Beg came to Baghdad, did he replace the caliph?
+      - who: guide
+        text: No. In the account the museum's record gives, the caliph stayed and gave him the title sultan. Two roles stood side by side. Much later, after the Baghdad caliphate ended in 1258, a caliph was set up in Cairo, and the sultan installed and removed those caliphs.
+      - who: learner
+        text: So a title can continue while power does not.
+  - id: ih-g09.podcast.c3
+    start: "1:30"
+    title: Fortunes turn
+    action: Listen to the verse, then say what it does not do.
+    lessons: [ih-g09.u4.l14]
+    lines:
+      - who: guide
+        text: In 656 AH, 1258, an army led by Hulagu took Baghdad, the caliph was killed and many people died. It is a hard event, told here without graphic detail. Some accounts say a great deal more, and the numbers differ.
+      - who: guide
+        text: Here is a verse, and then its meaning in English.
+      - who: reciter
+        text: Recitation of Surah Al Imran, verse 140, by a human reciter.
+      - who: guide
+        quote: "q:3:140"
+      - who: guide
+        text: The verse speaks of turns of fortune among people. It does not mention Baghdad, and we do not use it to judge either side. If this part of history upsets you, talk with someone you trust.
+  - id: ih-g09.podcast.c4
+    start: "2:30"
+    title: A doubtful day
+    action: Say what is certain and what is not.
+    lessons: [ih-g09.u1.l2, ih-g09.u4.l15]
+    lines:
+      - who: learner
+        text: One record gives the battle of Ayn Jalut two different days. Is the battle doubtful?
+      - who: guide
+        text: No. The record's date field says 15 Ramadan 658, but its own note says the Arabic wording means the 25th, and an encyclopaedia agrees. So say that the 15 is under review and that 25 Ramadan, 3 September 1260, is what the note and encyclopaedia give. Say which part is uncertain.
+  - id: ih-g09.podcast.c5
+    start: "3:15"
+    title: Ports across the sea
+    action: Name one thing a death date does not show.
+    lessons: [ih-g09.u7.l25]
+    lines:
+      - who: learner
+        text: Malik al-Salih of Samudra Pasai died in 1297. So is that when Islam arrived?
+      - who: guide
+        text: The record says Muslim rulers were already there in the thirteenth century. A death date marks one life, not a first arrival. Islam became established gradually, along sea routes, and the records give no single day.
+  - id: ih-g09.podcast.c6
+    start: "4:00"
+    title: Your layers
+    action: Draw three lines and put one dated event on each.
+    lessons: [ih-g09.u8.l31]
+    lines:
+      - who: guide
+        text: Now build layers. A line for West Asia, one for South Asia, one for Southeast Asia. Put 1258 for Baghdad on the first, 625 AH, about 1228, for Iltutmish taking Multan on the second, and 1297 for Malik al-Salih on the third. Being close on the page does not show cause.
+      - who: learner
+        text: Unless a source states the link.
+      - who: guide
+        text: Yes. And where you are unsure, show it. That is the whole course. Thank you for listening.
+pronunciation:
+  - { term: "Seljuk", say: "sel-JOOK" }
+  - { term: "Mamluk", say: "mam-LOOK" }
+  - { term: "Ayn Jalut", say: "ayn ja-LOOT" }
+  - { term: "Iltutmish", say: "il-TOOT-mish" }
+  - { term: "Samudra Pasai", say: "sa-MOO-dra pa-SIGH" }
+prohibited:
+  - Do not add dates, figures or motives that the museum's records do not give.
+  - Do not draw any line from these centuries to present-day politics.
+  - Do not call anyone an enemy of Islam.
+sources: ["q:3:140", "w:museum-records"]
+disclosure: This script was written by an AI (Claude) and reviewed by other AI systems. No teacher or historian has reviewed it. Voices, when recorded, will be disclosed.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

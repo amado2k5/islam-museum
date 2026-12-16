@@ -1,0 +1,38 @@
+# Islamic History 9, unit 8 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: ih-g09-u8-layers
+    kind: diagram
+    file: ih-g09-u8-layers.svg
+    status: original
+    title: Three rows, one set of years
+    concept: "Rows for three regions share the same years, so events can be compared without being joined."
+    alt_before: "A timeline with three rows from 1000 to 1500 CE. West Asia: 1055, 1258. South Asia: 1192, and a bracket from 1206 to 1211. Southeast Asia: 1297, about 1400 as an open circle, and 1403. No arrows join the rows."
+    text_equivalent:
+      - "West Asia row: 1055, Tughril Beg enters Baghdad, a converted year; 1258, a Mongol army takes Baghdad."
+      - "South Asia row: 1192, battle at Tarain; a bracket from 1206 to 1211 marks two starting points for the Delhi Sultanate."
+      - "Southeast Asia row: 1297, death of Malik al-Salih; about 1400, founding of Malacca, shown as a dashed circle; 1403, first checkable mention of Malacca."
+      - "All three rows use the same years. No arrow joins them."
+    caption: "A teaching diagram from the museum's records. It shows a few chosen events only."
+    misconception: "That events near each other on different rows are linked, or that empty stretches mean nothing happened."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026, from the museum's records. No person is depicted."
+    reviewer: "Pending: a historian to check the years; a teacher to check it at phone width."
+    needs_human: "Confirm the years against the books the museum's records cite."
+    used_in: [ih-g09.u8, ih-g09.u8.l29, ih-g09.u8.l32]
+  - id: ih-g09-u8-doubt
+    kind: diagram
+    file: ih-g09-u8-doubt.svg
+    status: original
+    title: Three kinds of doubt
+    concept: "A mark for each kind of doubt, explained in a key, shows a reader why a date is not fixed."
+    alt_before: "A key with three marks. A dashed circle means approximate, such as about 1400. A circle with the letter c means converted, such as 1055 from 447 AH. A bracket means more than one point is given, such as 1206 to 1211."
+    text_equivalent:
+      - "A dashed circle is labelled: Approximate, about 1400."
+      - "A circle holding the letter c is labelled: Converted, 1055 from 447 AH."
+      - "A bracket is labelled: More than one point, 1206 to 1211."
+    caption: "A teaching diagram. The marks are this course's choice."
+    misconception: "That every timeline uses these marks, or that a marked date is false."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher to check that the marks are clear."
+    used_in: [ih-g09.u8.l30]

@@ -1,0 +1,252 @@
+id: ih-g09.u2
+number: 2
+slug: unit-2
+title: The Seljuks
+question: How did a new dynasty change power in West Asia?
+intro: |
+  A family of Oghuz Turks rose to rule a wide area of Western Asia. In this unit you place them in time and space, tell a caliph's role from a sultan's, compare accounts of one battle and follow a vizier and his school. You keep asking who says so, and who else was there.
+lessons: [ih-g09.u2.l5, ih-g09.u2.l6, ih-g09.u2.l7, ih-g09.u2.l8]
+likely_error: "A ruler acted alone."
+repair: "Name who else is in the account: the people who received, gave, taught, advised or reported."
+summary_points:
+  - "The Seljuks were a Turkish dynasty from the Oghuz. At their height they ruled, directly or through vassals, from Transoxania and Khwarazm to Anatolia, Syria and the Hijaz."
+  - "In al-Salabi's account, the caliph al-Qa'im gave Tughril Beg the title Sultan. The caliph and the sultan were two roles."
+  - "Al-Suyuti and Ibn al-Jawzi report Manzikert. A state in Anatolia grew later, so coming after is not the same as being caused."
+  - "Nizam al-Mulk, vizier to two sultans, built the Nizamiyya, where named scholars taught."
+key_visual: ih-g09-u2-timeline
+handout:
+  title: My chain of causes
+  task: |
+    Copy these links in order. 1: from about 945 the Buyids held power in Baghdad and the caliphs mostly led in name (record). 2: Tughril Beg was named in the khutbah at Nishapur in 1038 (record). 3: about 1055 he ended the Buyid influence and the caliph gave him the title Sultan (al-Salabi). 4: the two houses married into each other (al-Salabi). Under each, write who else was there.
+
+    Add one link of your own thinking and label it "interpretation". Draw a dashed arrow for it. Under the chain, write one thing these records cannot show.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g09.u2.inv
+  title: A chain of causes
+  minutes: 30
+  brief: "An invented museum volunteer has written: \"Tughril Beg changed Baghdad all by himself.\" Build a chain of causes for who held power there, mark each link as record or interpretation, and put the other people back in."
+  steps:
+    - id: cards
+      title: Read the cards
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Six cards lie on an invented desk. Some report the museum's records and some add a thought. Work alone, on paper. Nothing is collected or marked.
+        - type: inspect
+          id: file
+          prompt: Open each card.
+          clues:
+            - { id: a, label: Card A, reveal: "The museum's record, following the Encyclopaedia of Islam: from about 945 the caliphs mostly led in name only, under the Buyids in Baghdad." }
+            - { id: b, label: Card B, reveal: "The same record: Tughril Beg was named in the khutbah at Nishapur in 429 AH, about 1038." }
+            - { id: c, label: Card C, reveal: "Al-Salabi: in 447 AH, about 1055, Tughril Beg ended the Buyid influence, and the caliph gave him the title Sultan." }
+            - { id: d, label: Card D, reveal: "Al-Salabi: the caliph married a daughter of Tughril's brother, and Tughril married a daughter of the caliph." }
+            - { id: e, label: Card E, reveal: "A volunteer's note: \"The caliph's welcome made the new ruler look rightful to people.\"" }
+            - { id: f, label: Card F, reveal: "The Encyclopaedia of Islam, as the record reports it, notes that the nature and extent of the Seljuk change are disputed." }
+    - id: sortlinks
+      title: Record or interpretation?
+      minutes: 8
+      blocks:
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: What kind of statement is each card?
+          categories:
+            - { id: rec, label: Reports a named account }
+            - { id: own, label: A volunteer's interpretation }
+            - { id: limit, label: A note about doubt }
+          items:
+            - { id: a, text: "Card A, the caliphs under the Buyids", category: rec, feedback: "It reports the Encyclopaedia of Islam through the museum's record." }
+            - { id: c, text: "Card C, Tughril Beg and the title", category: rec, feedback: "It is al-Salabi's account." }
+            - { id: d, text: "Card D, the marriages", category: rec, feedback: "It reports al-Salabi." }
+            - { id: e, text: "Card E, \"looked rightful to people\"", category: own, feedback: "No card says how people felt. It is a thought to mark as such." }
+            - { id: f, text: "Card F, the change is disputed", category: limit, feedback: "It tells you the question is still open." }
+          after: "Your chain can now show which links rest on an account."
+          hint: "Ask who said it, and whether it tells what happened or what someone thinks."
+    - id: chain
+      title: Build the chain
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example for another chain
+          setup: "Change: the Nizamiyya opens in Baghdad."
+          moves:
+            - { label: Record link, text: "Work began in 457 AH (Ibn al-Jawzi)." }
+            - { label: Record link, text: "The school was completed in 459 AH, and al-Shirazi was appointed to teach." }
+            - { label: Interpretation, text: "Appointing a known scholar may have drawn students. This is a guess, so its arrow is dashed." }
+            - { label: Who else, text: "Nizam al-Mulk, al-Shirazi, Ibn al-Sabbagh and the people who persuaded al-Shirazi." }
+        - type: teachback
+          id: explain
+          prompt: "Draw your chain from the cards. Under it, write three or four sentences: who else is in the story, which link is an interpretation and what the cards cannot show."
+          model: |
+            The caliphs mostly led in name under the Buyids. Tughril Beg was named at Nishapur in 1038, then ended the Buyid influence about 1055, and the caliph gave him the title Sultan. Marriages joined the two houses. The caliph, the Buyids and the two families all take part. "The welcome made him look rightful" is an interpretation. The cards do not show what ordinary people thought, and the size of the change is disputed.
+          criteria:
+            - "Each link is marked record or interpretation."
+            - "At least two people or groups besides Tughril Beg are named."
+            - "It says what the cards cannot show."
+        - type: choice
+          id: alone
+          evidence: independent
+          prompt: "A new card says: \"Tughril Beg needed no one.\" What do you do with it?"
+          options:
+            - id: check
+              text: Compare it with the cards that name other people in the story.
+              correct: true
+              feedback: "Yes. The caliph, the Buyids and the families appear in the accounts."
+            - id: add
+              text: Add it as a link, because it sounds strong.
+              feedback: "A confident sentence is not an account."
+            - id: none
+              text: Remove every mention of Tughril Beg from the chain.
+              feedback: "He is in the accounts. The point is to add the others."
+          unsure: "Count how many actors your cards name."
+          hint: "Ask who else appears in Cards C and D."
+          retry:
+            prompt: "A card says: \"The school in Baghdad was entirely one man's work.\" What do you do?"
+            options:
+              - { id: check, text: "Look for the teachers and others named in the account.", correct: true, feedback: "Yes. Al-Shirazi and Ibn al-Sabbagh are there." }
+              - { id: add, text: "Accept it, since he built the school.", feedback: "Building it is one act. Others taught in it." }
+              - { id: none, text: "Say the school never existed.", feedback: "The record dates its completion." }
+  product: "A one-page chain of causes with each link marked record or interpretation, the other actors named and one limit written underneath."
+  self_check:
+    - "Every link is marked record or interpretation."
+    - "I named people besides the ruler."
+    - "I did not say one thing caused another where the cards only give order."
+    - "I wrote down one thing that is disputed or unknown."
+  paper: "Copy the six cards onto slips. Put them in order, draw solid arrows for record links and dashed arrows for your own, then write your sentences."
+checks:
+  a:
+    id: ih-g09.u2.ca
+    title: Check A
+    items:
+      - id: ih-g09.u2.ca.1
+        goal: ih-g09.u2.o6
+        kind: recall
+        rationale: "Recall of the two roles from lesson 6."
+        type: choice
+        prompt: "In al-Salabi's account, who gave Tughril Beg the title Sultan?"
+        options:
+          - { id: caliph, text: "The caliph al-Qa'im.", correct: true, feedback: "Yes. He also robed him and seated him beside himself." }
+          - { id: buyid, text: "The Buyid ruler whose influence had ended.", feedback: "The account says Tughril ended the Buyid influence. They do not give the title." }
+          - { id: nizam, text: "The vizier Nizam al-Mulk.", feedback: "Nizam al-Mulk served later sultans. He is not in this scene." }
+        unsure: "Who received Tughril Beg with honour?"
+        hint: "Recall who welcomed Tughril Beg in Baghdad."
+      - id: ih-g09.u2.ca.2
+        goal: ih-g09.u2.o8
+        kind: meaning
+        rationale: "Meaning of vizier from lesson 8."
+        type: choice
+        prompt: "What does it mean that Nizam al-Mulk was a vizier?"
+        options:
+          - { id: minister, text: "He was a chief minister helping the sultan govern.", correct: true, feedback: "Yes. He served Alp Arslan and then Malikshah." }
+          - { id: ruler, text: "He was the sultan who held the throne.", feedback: "He served sultans. He was not one of them." }
+          - { id: teacher, text: "He was the chief teacher of the school.", feedback: "Teachers there included al-Shirazi and al-Ghazali. His job was in government." }
+        unsure: "Whom did he serve?"
+        hint: "Ask where a vizier stands in relation to the ruler."
+      - id: ih-g09.u2.ca.3
+        goal: ih-g09.u2.o5
+        kind: source
+        show: "q:49:13"
+        rationale: "Source use from lesson 5: keeping to what the verse about nations and tribes says."
+        type: choice
+        prompt: "Read the verse. A card about the Turks says the verse shows one people is better than others. What is the best reply?"
+        options:
+          - { id: know, text: "It gives knowing one another as the aim of nations and tribes.", correct: true, feedback: "Yes. It also says the noblest in God's sight is the best in conduct, not a particular people." }
+          - { id: turks, text: "It says one tribe is the noblest of all.", feedback: "Read again. It links nobility with conduct, not with a tribe." }
+          - { id: nothing, text: "It does not mention nations or tribes at all.", feedback: "The verse does mention them." }
+        unsure: "Read the part about nations and tribes, then the part about who is noblest."
+        hint: "Ask what the verse says the difference between peoples is for."
+      - id: ih-g09.u2.ca.4
+        goal: ih-g09.u2.o7
+        kind: apply
+        rationale: "Application of lesson 7: order in time against cause."
+        type: choice
+        prompt: "A card says: \"Because of Manzikert, the sultanate of Rum existed the next day.\" Which revision is best?"
+        options:
+          - { id: later, text: "After Manzikert, one branch of the family later founded Rum.", correct: true, feedback: "Yes. It gives order and actors, and no single cause." }
+          - { id: none, text: "Manzikert and Rum have no connection of any kind.", feedback: "The record does link later family activity to the period after the battle." }
+          - { id: alp, text: "Alp Arslan personally founded Rum at the battle.", feedback: "The record links Rum to descendants of Qutlumush, not to Alp Arslan." }
+        unsure: "Who founded the line in Anatolia, and when?"
+        hint: "Ask which words claim a cause."
+      - id: ih-g09.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: a ruler did not act alone."
+        type: choice
+        prompt: "An invented label says: \"Queen Aldis built the great market.\" The record adds that a minister planned it and traders ran it. What should the label say?"
+        options:
+          - { id: all, text: "Name the queen, the minister and the traders with what each did.", correct: true, feedback: "Yes. Each person keeps their own act." }
+          - { id: queen, text: "Keep only the queen, as she held the throne.", feedback: "Holding the throne does not mean she did every act." }
+          - { id: cut, text: "Drop the queen, since others did the planning.", feedback: "She may still have had a part. Say what the record says." }
+        unsure: "Who acts in the record?"
+        hint: "Ask who else appears besides the ruler."
+  b:
+    id: ih-g09.u2.cb
+    title: Check B
+    items:
+      - id: ih-g09.u2.cb.1
+        goal: ih-g09.u2.o7
+        kind: recall
+        rationale: "Recall of the accounts of Manzikert from lesson 7."
+        type: choice
+        prompt: "Which of these does al-Suyuti's account of Manzikert include?"
+        options:
+          - { id: truce, text: "A truce of fifty years after the king's release.", correct: true, feedback: "Yes. The released king also gestured toward the caliph." }
+          - { id: force, text: "A figure of about four thousand slave-soldiers.", feedback: "That figure comes from Ibn al-Jawzi." }
+          - { id: rum, text: "The founding of the sultanate of Rum on that day.", feedback: "Neither account says that. Rum grew later." }
+        unsure: "Think about what was said after the king was released."
+        hint: "Recall the two columns in the comparison."
+      - id: ih-g09.u2.cb.2
+        goal: ih-g09.u2.o6
+        kind: meaning
+        rationale: "Meaning of the title from lesson 6."
+        type: choice
+        prompt: "Why are caliph and sultan two roles in the account of 447 AH?"
+        options:
+          - { id: acts, text: "One gives a title while another holds power and receives it.", correct: true, feedback: "Yes. Both act, and each does something different." }
+          - { id: same, text: "They are two words for the same job.", feedback: "In the account one person gives and another receives." }
+          - { id: ended, text: "The caliph's role had ended when the sultan arrived.", feedback: "The caliph still acts after Tughril arrives." }
+        unsure: "What does each one do?"
+        hint: "Compare what the two men do in the story."
+      - id: ih-g09.u2.cb.3
+        goal: ih-g09.u2.o5
+        kind: source
+        show: "q:49:13"
+        rationale: "Source use from lesson 5: the verse does not give a way to rank a dynasty."
+        type: choice
+        prompt: "Read the verse. A pupil writes: \"This tells us which family deserved to rule.\" What do you answer?"
+        options:
+          - { id: not, text: "It speaks of nations, tribes and conduct, not of who should rule.", correct: true, feedback: "Yes. It says the noblest in God's sight is the best in conduct, and we cannot see hearts." }
+          - { id: rule, text: "It names the family that should rule.", feedback: "No family is named in the verse." }
+          - { id: none, text: "It only concerns men and has nothing about peoples.", feedback: "It speaks of male and female and of nations and tribes." }
+        unsure: "Which topics does the verse actually raise?"
+        hint: "Ask whether any ruler or family is mentioned."
+      - id: ih-g09.u2.cb.4
+        goal: ih-g09.u2.o8
+        kind: apply
+        rationale: "Application of lesson 8: ordering events about the school."
+        type: order
+        prompt: "Put these in order, earliest first."
+        items:
+          - { id: g, text: "Al-Ghazali is appointed to teach at the Nizamiyya." }
+          - { id: b, text: "Building work on the school begins." }
+          - { id: s, text: "Al-Shirazi starts to teach there." }
+        orders:
+          - [b, s, g]
+        why: "Work began in 457 AH, al-Shirazi taught from 459 AH and al-Ghazali was appointed in 484 AH."
+        hint: "Which needs the building to exist, and which needs the building to begin?"
+      - id: ih-g09.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "An invented podcast says one governor \"alone\" repaired a river bridge. A record lists a governor who paid and workers who built. What is the fair sentence?"
+        options:
+          - { id: both, text: "The governor paid and the workers built the bridge.", correct: true, feedback: "Yes. Both acts are in the record." }
+          - { id: gov, text: "The governor built it alone, as the podcast said.", feedback: "The record names workers who built." }
+          - { id: work, text: "The workers paid for it and built it themselves.", feedback: "The record says the governor paid." }
+        unsure: "Who did which act?"
+        hint: "Match each act to a person in the record."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

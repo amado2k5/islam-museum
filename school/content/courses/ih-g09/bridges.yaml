@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: ih-g09.bridge.calendars
+    title: Two calendars
+    minutes: 2
+    idea: |
+      AH counts years from the Hijrah. CE is the common calendar. An AH year is shorter than a CE year, so turning one into the other can be off by one. A converted year is a calculation, not an extra witness.
+    question:
+      id: calendar
+      prompt: "A record gives the year 658 AH and a converted year 1260 CE. What does the converted year add?"
+      options:
+        - id: help
+          text: "A guide to the same period in another calendar."
+          correct: true
+          feedback: "Yes. It helps you place it, but it is a calculation, not a second witness."
+        - id: proof
+          text: "Independent proof that the event happened."
+          feedback: "A conversion uses the same record. It does not test it."
+        - id: exact
+          text: "The exact day of the event."
+          feedback: "A year does not give a day."
+      unsure: "Where did the CE year come from?"
+      hint: "Ask whether the second number came from a new source or from arithmetic."
+    example: |
+      "About 1050 CE (converted)" tells a reader the year was calculated and may be off by one.
+    used_in: "Every unit."
+  - id: ih-g09.bridge.coast
+    title: Ports and the sea
+    minutes: 2
+    idea: |
+      Grade 8 history looked at the Swahili coast and the Indian Ocean: ports joined by ships and monsoon winds, where goods, people and ideas moved over long periods.
+    question:
+      id: ports
+      prompt: "Why can one port be linked to many distant places?"
+      options:
+        - id: ships
+          text: "Ships and traders moved between them over time."
+          correct: true
+          feedback: "Yes. A port is a meeting point."
+        - id: one
+          text: "One ruler governed all of them."
+          feedback: "Trade links did not require one ruler."
+        - id: day
+          text: "Everything arrived on a single day."
+          feedback: "Links build up over years."
+      unsure: "What moves between ports?"
+      hint: "Ask what a ship carries and who travels with it."
+    example: |
+      A traveller might see goods from several lands in one market.
+    used_in: "Unit 7."
+  - id: ih-g09.bridge.source
+    title: A source and an interpretation
+    minutes: 2
+    idea: |
+      A source is something from the past or written about it. An interpretation is what someone concludes from sources. A good sentence says which it is.
+    question:
+      id: interpretation
+      prompt: "Which sentence is an interpretation?"
+      options:
+        - id: conclude
+          text: "This battle changed the region for ever."
+          correct: true
+          feedback: "Yes. It is a conclusion that needs reasons."
+        - id: record
+          text: "A chronicle gives a year for the battle."
+          feedback: "This reports what a source says."
+        - id: coin
+          text: "A coin carries a ruler's name."
+          feedback: "This is something a source shows."
+      unsure: "Which sentence would need the most support?"
+      hint: "Look for a judgement about importance."
+    example: |
+      "The record says" introduces a source; "I think this mattered because" introduces your own view.
+    used_in: "Units 2, 4 and 8."
+  - id: ih-g09.bridge.roles
+    title: Title and power
+    minutes: 2
+    idea: |
+      A title names a role. Power is what a person can actually do. The two can be held by different people.
+    question:
+      id: roles
+      prompt: "A school has a president who signs certificates and a committee that decides the timetable. Who decides the timetable?"
+      options:
+        - id: committee
+          text: "The committee."
+          correct: true
+          feedback: "Yes. The title of president does not tell you who decides."
+        - id: president
+          text: "The president, because the title is higher."
+          feedback: "A title does not show what someone can do."
+        - id: both
+          text: "Neither, because there are two."
+          feedback: "The facts given say the committee decides."
+      unsure: "What does the story say each one does?"
+      hint: "Look at actions, not titles."
+    example: |
+      In some periods a caliph gave legitimacy while another person held the army.
+    used_in: "Units 2 and 3."

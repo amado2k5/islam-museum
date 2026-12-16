@@ -1,0 +1,125 @@
+id: ih-g09.u3.l9
+unit: ih-g09.u3
+number: 9
+slug: a-house-in-cairo
+title: A new house in Cairo
+question: Who were the Ayyubids?
+outcome:
+  id: ih-g09.u3.o9
+  can: order the founding of the Ayyubid dynasty and its end in Egypt, naming the accounts used
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: dynasty, term: dynasty, plain: "a line of rulers from one family" }
+  - { id: vizier, term: vizier, plain: "a chief minister who serves a ruler" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A question of beginnings
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. Two pupils are asked when a certain family began to rule. Lina picks the day its founder became chief minister. Omar picks the day the old ruling house ended. Both have a date. Are they answering the same question?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading on, what should the two pupils settle first?
+        options:
+          - { id: meaning, text: "What they count as the start of the family's rule.", correct: true, feedback: "Yes. A minister serves someone else. A start date depends on what we count as ruling." }
+          - { id: later, text: "Which of the two dates is the later one in the calendar.", feedback: "Order helps, but being later does not make a date the start. Ask what each date marks." }
+          - { id: famous, text: "Which of the two events is the more famous one today.", feedback: "Fame today does not tell us when a family began to rule." }
+        unsure: "What was the founder in Lina's date? Was he the ruler then?"
+        hint: "What would have to be true for someone to be called a ruler?"
+
+  - id: read
+    title: From minister to dynasty
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The Ayyubids were a *dynasty* that ruled Egypt, with Cairo as their capital. Their power also reached Syria, Yemen and the land called the Jazira. The museum's record says they were of Kurdish origin and took their name from Ayyub, father of Salah al-Din (known in Europe as Saladin).
+      - type: gloss
+        term: dynasty
+      - type: gloss
+        term: vizier
+      - type: text
+        text: |
+          Egypt was then ruled by the Fatimid caliphs. In 1169 CE Salah al-Din became *vizier* of Egypt. In 1171 CE he ended the Fatimid caliphate and had Egypt recognise the Abbasid caliph in Baghdad again. In 1187 CE he recovered Jerusalem.
+
+          The museum's records give two Hijri years near this point. The Encyclopaedia of Islam gives 566 AH, 1171 CE, for the end of the Fatimid caliphate. Al-Maqrizi puts Salah al-Din's taking of the kingdom of Egypt at 567 AH. We keep both.
+      - type: figure
+        asset: ih-g09-u3-timeline
+        state: before
+      - type: text
+        text: |
+          Al-Maqrizi says Ayyubid rule in Egypt ended in 648 AH, after eight rulers. The record gives this as 1250 CE, a year worked out from the Hijri date.
+      - type: example
+        title: A worked example, using our own steps
+        setup: "Place three events in order."
+        moves:
+          - { label: Name each event, text: "Vizier of Egypt; end of the Fatimid caliphate; end of Ayyubid rule in Egypt." }
+          - { label: Add the dates, text: "1169 CE; 1171 CE; 1250 CE." }
+          - { label: Say what each date shows, text: "First an office, then a change of rule, then an ending in one country." }
+      - type: more
+        title: Where these accounts come from
+        source: "w:museum-records"
+        text: |
+          The museum's Ayyubid record uses al-Maqrizi, a historian of Egypt, the Encyclopaedia of Islam and a modern history by Hasan Ibrahim Hasan. The school has not opened those books.
+
+  - id: try
+    title: Put the events in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: line
+        evidence: guided
+        prompt: "Put these events in order, earliest first."
+        items:
+          - { id: vizier, text: "Salah al-Din becomes vizier of Egypt." }
+          - { id: fatimid, text: "Salah al-Din ends the Fatimid caliphate." }
+          - { id: jerusalem, text: "Salah al-Din recovers Jerusalem (1187 CE)." }
+          - { id: end, text: "Ayyubid rule in Egypt ends (648 AH)." }
+        orders: [[vizier, fatimid, jerusalem, end]]
+        why: "The dates are 1169, 1171, 1187 and 1250 CE. The last one is worked out from 648 AH."
+        hint: "Find the two events about the start of his power before the later ones."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented record. "The Sarim family began to rule the town of Dara in year 20. Its rule in Dara ended in year 95. Relatives of the family ruled a different town until year 150."
+      - type: choice
+        id: sarim
+        evidence: independent
+        prompt: Which sentence is the most careful?
+        options:
+          - { id: dara, text: "Sarim rule in Dara ran from year 20 to year 95.", correct: true, feedback: "Yes. It names the place, so it does not hide the relatives elsewhere." }
+          - { id: all, text: "The Sarim family stopped ruling anywhere in year 95.", feedback: "The record says relatives ruled another town until year 150." }
+          - { id: one, text: "Sarim rule in Dara ran from year 20 to year 150.", feedback: "Year 150 belongs to another town, not Dara." }
+        reason:
+          prompt: What did the careful sentence add that helps a reader?
+          options:
+            - { id: place, text: "The place the dates belong to.", correct: true, feedback: "Yes. A date for an ending needs to say whose ending, and where." }
+            - { id: praise, text: "A judgement about how good the rulers were.", feedback: "The record gives no judgement, and the sentence needs none." }
+        unsure: "Which town does each year belong to?"
+        hint: "Match each year with its town before choosing."
+        retry:
+          prompt: "Another invented record says a family ruled a port from year 5 to year 60, and its cousins ruled a hill town until year 80. Which line is careful?"
+          options:
+            - { id: port, text: "Rule over the port lasted from year 5 to year 60.", correct: true, feedback: "Yes. It keeps the port's dates apart from the hill town's." }
+            - { id: both, text: "Rule over the port lasted from year 5 to year 80.", feedback: "Year 80 belongs to the hill town." }
+            - { id: gone, text: "The whole family's rule ended everywhere in year 60.", feedback: "Cousins still ruled a hill town after year 60." }
+
+recall:
+  - { id: ih-g09.u3.l9.r1, q: "What did Salah al-Din do in 1169 and in 1171 CE?", a: "In 1169 he became vizier of Egypt. In 1171 he ended the Fatimid caliphate and had Egypt recognise the Abbasid caliph again." }
+  - { id: ih-g09.u3.l9.r2, q: "When does al-Maqrizi say Ayyubid rule in Egypt ended?", a: "In 648 AH, which the museum's record gives as 1250 CE." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line down a page. Mark 1169, 1171, 1187 and 1250 CE from top to bottom. Beside each, write what happened. Circle the one worked out from a Hijri year, and note that the spaces between marks are not to scale.

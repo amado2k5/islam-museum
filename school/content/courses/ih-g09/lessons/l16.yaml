@@ -1,0 +1,144 @@
+id: ih-g09.u4.l16
+unit: ih-g09.u4
+number: 16
+slug: numbers-in-old-accounts
+title: What a number can show
+question: How should we judge numbers in old accounts?
+outcome:
+  id: ih-g09.u4.o16
+  can: say what a figure in an old account can show and what it cannot
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: figure, term: figure, plain: "a number given for something, such as the size of an army" }
+  - { id: estimate, term: estimate, plain: "a number someone works out or judges, not one counted one by one" }
+  - { id: attribute, term: attribute, plain: "to say who gives a claim" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: The biggest number
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Adam finds several numbers about the armies of this period. He circles the largest and says, "This is the fullest one, so it is the truest."
+      - type: safety
+        title: Numbers about people
+        text: "Some figures here count people who died. If that upsets you, pause and speak to a trusted adult."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help you judge one of Adam's numbers?
+        options:
+          - { id: who, text: "Who gives it, when, and how they could know.", correct: true, feedback: "Good. These questions test a figure. Its size does not." }
+          - { id: size, text: "Whether it is bigger than the other numbers.", feedback: "A large number can be as wrong as a small one." }
+          - { id: round, text: "Whether it ends in several zeros.", feedback: "Zeros may hint at rounding, but they do not tell who counted." }
+        unsure: "Imagine someone tells you a crowd was huge. What would you ask?"
+        hint: "Ask about the person behind the number."
+
+  - id: read
+    title: Very different figures
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          For Ayn Jalut, the Encyclopaedia of Islam reports that the *figures* differ. The Syriac and Arabic texts of Bar-Hebraeus give the Mamluks 120,000 men and the Mongols 10,000 horsemen. Rashid al-Din speaks of only a few thousand.
+
+          For Baghdad, al-Suyuti, as the museum's record reports him, says the Tatars were 200,000 and puts the dead at more than a million.
+
+          For Hulegu's earlier campaign, the encyclopedia takes from Barthold a figure of about 129,000 men levied from the armies of the empire. That is an *estimate* about gathering troops, not a count of one battle.
+      - type: source
+        ref: "w:museum-records"
+        teach: "The record gives these numbers with their givers. It does not say how any of them counted."
+        applies: "Our own use: we repeat each number with its giver, which is to *attribute* it, and we do not average them."
+      - type: gloss
+        term: figure
+      - type: gloss
+        term: estimate
+      - type: gloss
+        term: attribute
+      - type: example
+        title: A worked example
+        setup: "You meet the figure of 120,000 Mamluks."
+        moves:
+          - { label: Who, text: "It is given in texts of Bar-Hebraeus." }
+          - { label: Compare, text: "Rashid al-Din speaks of only a few thousand." }
+          - { label: Say what it shows, text: "One account gave a very large number. It does not show how many were there." }
+
+  - id: try
+    title: Show or not show
+    minutes: 5
+    blocks:
+      - type: sort
+        id: shows
+        evidence: guided
+        prompt: Can the figures you read show each of these?
+        categories:
+          - { id: yes, label: "Yes, they can show it" }
+          - { id: no, label: "No, they cannot" }
+        items:
+          - { id: i1, text: "That accounts gave very different sizes for the forces.", category: yes, feedback: "You can see the differences in the figures themselves." }
+          - { id: i2, text: "The exact number of Mamluks at Ayn Jalut.", category: no, feedback: "The figures range widely, so none settles the exact number." }
+          - { id: i3, text: "That al-Suyuti, as reported, put the dead above a million.", category: yes, feedback: "That is what the record says he puts." }
+          - { id: i4, text: "That more than a million people surely died.", category: no, feedback: "A reported figure is not proof that the figure is right." }
+        hint: "Ask whether the line is about what someone said or about what happened."
+        unsure: "Notice the difference between saying a number and checking it."
+
+  - id: repair
+    title: Ask who counted and when
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The largest number is not the truest just because it is largest. Ask who counted, when, and how. If the record does not say, write that it does not say. Averaging two figures only invents a third.
+      - type: choice
+        id: adam
+        evidence: guided
+        prompt: What should Adam write beside the number he circled?
+        options:
+          - { id: name, text: "Who gives it, and that other figures differ.", correct: true, feedback: "Yes. A reader can then weigh it for themselves." }
+          - { id: true, text: "That it is correct because it is the fullest.", feedback: "Being larger is not evidence of being correct." }
+          - { id: avg, text: "The average of all the numbers on his page.", feedback: "An average mixes figures about different things and gives no one's account." }
+        unsure: "What does a reader need to judge it?"
+        hint: "Think about what travels with a number to make it usable."
+
+  - id: transfer
+    title: A crowd at a fair
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case: a village newsletter says 5,000 people came to a fair. A steward's note says about 800 came through the gate. A visitor says the field was packed.
+      - type: choice
+        id: fair
+        evidence: independent
+        prompt: Which report is most careful?
+        options:
+          - { id: give, text: "Give both figures with their sources, and note they differ.", correct: true, feedback: "Yes. It reports each figure and leaves the question open." }
+          - { id: big, text: "Report 5,000, because a printed figure is the safer one.", feedback: "Printing does not check a number, and it drops the steward's note." }
+          - { id: mid, text: "Report 2,900, the middle of the two numbers.", feedback: "No one gave that number, so it has no source." }
+        reason:
+          prompt: What would help most to check the crowd's size?
+          options:
+            - { id: method, text: "Learning how each person arrived at their number.", correct: true, feedback: "Yes. The method tells you how far each figure can be trusted." }
+            - { id: repeat, text: "Finding more people who repeat the printed figure.", feedback: "Repeating a figure does not count the people again." }
+            - { id: feel, text: "Asking which number sounds more exciting to readers.", feedback: "Interest to readers says nothing about accuracy." }
+        unsure: "Which note tells you something about how the number was made?"
+        hint: "Look for what each number is based on."
+        retry:
+          prompt: "Another one. One person says a tower had 300 steps. A guide who says they counted gives 212. Which report is most careful?"
+          options:
+            - { id: give, text: "Give both, and say the guide reports counting them.", correct: true, feedback: "Yes. It shows each figure and what is known about how it was made." }
+            - { id: big, text: "Give 300, because a larger figure misses fewer steps.", feedback: "A larger figure can include steps that are not there." }
+            - { id: mid, text: "Give 256, which lies halfway between the two.", feedback: "Nobody reported 256." }
+
+recall:
+  - { id: ih-g09.u4.l16.r1, q: "What can a reported figure show, and what can it not show by itself?", a: "It shows what an account said. It does not by itself show that the number is correct." }
+  - { id: ih-g09.u4.l16.r2, q: "Which two questions help with any number?", a: "Who counted, and when. It also helps to ask how they could know." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with three columns headed Figure, Who gives it, and What it cannot show. Fill rows for 120,000 Mamluks (texts of Bar-Hebraeus), a few thousand (Rashid al-Din) and more than a million dead (al-Suyuti). Then write one careful sentence about one row.

@@ -1,0 +1,245 @@
+id: ih-g09.u3
+number: 3
+slug: unit-3
+title: "Egypt and Syria: Ayyubids and Mamluks"
+question: How did soldiers of slave origin come to rule?
+intro: |
+  Cairo saw a new dynasty, then soldiers who had been bought as slaves took power, and later an Abbasid caliph lived there without ruling. In this unit you put events in order, compare what different writers say and keep a title apart from the power to rule.
+lessons: [ih-g09.u3.l9, ih-g09.u3.l10, ih-g09.u3.l11, ih-g09.u3.l12]
+likely_error: "Thinking that the Abbasid caliph in Cairo ruled Egypt."
+repair: "A title and the power to rule are different. Ask who decided, and who could install or remove whom."
+summary_points:
+  - "The museum's records date the Ayyubid dynasty in Egypt from 1171 CE to 1250 CE, the end year worked out from 648 AH."
+  - "In the records, a mamluk was a soldier bought as a slave; some rose to command or rule, which does not make slavery good."
+  - "In 648 AH Turanshah was killed, Shajar al-Durr was made sultana and later ceded the sultanate to Aybak; the accounts add different details."
+  - "In Cairo the Abbasid caliphs held a title under Mamluk sultans, who held the power to rule."
+key_visual: ih-g09-u3-two-roles
+handout:
+  title: Role card
+  task: |
+    Fold a sheet in two. Head one side "Sultan in Cairo" and the other "Caliph in Cairo". On each side write one thing the records say he held or did, and one thing they do not say. Under both, write one sentence that keeps title and power apart.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g09.u3.inv
+  title: Two role cards in Cairo
+  minutes: 30
+  brief: "Make a role card for the sultan and one for the caliph in Cairo, using only what the museum's records say, and show the difference between a title and the power to rule."
+  steps:
+    - id: read
+      title: Read the facts
+      minutes: 10
+      blocks:
+        - type: more
+          title: What the museum's records say
+          source: "w:museum-records"
+          text: |
+            The Mamluk Sultanate ruled Egypt, Syria and the Hijaz from about 1250 to 1517 CE, from Cairo, and was headed by a sultan. In 659 AH al-Mustansir came to Sultan Baybars and was given the oath of allegiance as caliph. The record of the Abbasid caliphs in Cairo, from 1261 to 1517 CE, calls them caliphs without power to rule, installed and removed by the sultan, under Mamluk protection.
+        - type: sort
+          id: facts
+          evidence: guided
+          prompt: "Put each statement on the card where it fits."
+          categories:
+            - { id: sultan, label: "Sultan's card" }
+            - { id: caliph, label: "Caliph's card" }
+          items:
+            - { id: rule, text: "Headed the state that ruled from Cairo.", category: sultan, feedback: "The sultanate was the ruling state." }
+            - { id: oath, text: "Was given the oath of allegiance as caliph.", category: caliph, feedback: "That was al-Mustansir." }
+            - { id: remove, text: "Could install or remove the caliph.", category: sultan, feedback: "The record says the sultan did this." }
+            - { id: protect, text: "Lived in a line kept under Mamluk protection.", category: caliph, feedback: "This is how the record describes the caliphs." }
+          hint: "Ask whether the statement is about ruling or about the Abbasid title."
+    - id: pattern
+      title: Study a worked card
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked card
+          setup: "An invented pair: a named \"Guardian of the Garden\" and a manager who decides everything."
+          moves:
+            - { label: Title, text: "Guardian of the Garden, held by Sami." }
+            - { label: Power, text: "The manager chooses the guardian and makes the plans." }
+            - { label: Not said, text: "The record does not say what Sami thought of it." }
+            - { label: One sentence, text: "Sami holds the title; the manager holds the power to decide." }
+        - type: choice
+          id: limit
+          evidence: guided
+          prompt: "Which line belongs under \"not said\" on a card for the Cairo caliph, going by the text above?"
+          options:
+            - { id: mind, text: "What the caliph thought about his position.", correct: true, feedback: "Yes. The text gives no thoughts or feelings." }
+            - { id: title, text: "That he was given the title of caliph.", feedback: "The text does say this, with the oath." }
+            - { id: place, text: "That the sultanate ruled from Cairo.", feedback: "The text says this." }
+          unsure: "Which line can you not find in the text?"
+          hint: "Look for each line in the text above."
+    - id: make
+      title: Make your two cards
+      minutes: 12
+      blocks:
+        - type: teachback
+          id: cards
+          prompt: "Write the two cards: title, what the record says the person could do, and one thing it does not say. End with one sentence on title and power."
+          model: |
+            Sultan: headed the state ruling from Cairo; could install and remove the caliph; not said here: what each sultan thought of the caliph. Caliph: Abbasid title, given an oath of allegiance; no power to rule; not said here: how he spent his days. Sentence: the caliph held the title while the sultan held the power to rule.
+          criteria:
+            - "Each card gives only what the text above says."
+            - "Each card names one thing not said."
+            - "The last sentence keeps title and power apart."
+        - type: choice
+          id: verdict
+          evidence: independent
+          prompt: "A classmate writes, \"The Cairo caliph ruled Egypt.\" Which correction fits the records?"
+          options:
+            - { id: fix, text: "He held the caliph's title, while the sultan held the power to rule.", correct: true, feedback: "Yes. It keeps title and power apart." }
+            - { id: none, text: "He was not a caliph at all, since he had no power to rule.", feedback: "The record calls him caliph. Lacking power does not remove the title." }
+            - { id: equal, text: "He shared the rule equally with the sultan, each taking half.", feedback: "The record says the caliphs had no power to rule." }
+          unsure: "What did the record say the sultan could do to the caliph?"
+          hint: "Separate the name of office from the ability to decide."
+          retry:
+            prompt: "A classmate writes, \"Because he was caliph, he could remove the sultan.\" Which correction fits?"
+            options:
+              - { id: fix, text: "The record says it was the sultan who installed and removed the caliph.", correct: true, feedback: "Yes. It reverses the direction of power in the claim." }
+              - { id: yes, text: "That follows from the title, so the claim needs no change.", feedback: "A title does not show who could remove whom." }
+              - { id: unknown, text: "No record says anything about who could remove whom.", feedback: "The record does say the sultan installed and removed the caliph." }
+  product: "Two role cards, sultan and caliph, with one sentence keeping title and power apart."
+  self_check:
+    - "Each card uses only what the records say."
+    - "Each card names one thing they do not say."
+    - "My last sentence does not say the caliph ruled."
+  paper: "Draw two cards on a sheet. Copy the facts from the reading step onto the right card, add one thing not said on each, and write one sentence about title and power."
+checks:
+  a:
+    id: ih-g09.u3.ca
+    title: Check A
+    items:
+      - id: ih-g09.u3.ca.1
+        goal: ih-g09.u3.o11
+        kind: recall
+        rationale: "Recall from lesson 11 of how Shajar al-Durr's time as sultana ended."
+        type: choice
+        prompt: "According to al-Maqrizi as reported in the unit, what happened after Aybak married Shajar al-Durr?"
+        options:
+          - { id: ceded, text: "She gave up the sultanate to him.", correct: true, feedback: "Yes. She ceded it." }
+          - { id: shared, text: "The two ruled together as equals for years.", feedback: "The account says she ceded the sultanate, not that they shared it." }
+          - { id: syria, text: "She moved to Syria to rule there instead.", feedback: "The account says the people of Syria refused her, and nothing of a move." }
+        unsure: "Which word in the lesson means giving up an office?"
+        hint: "Ask what the marriage was followed by for the office she held."
+      - id: ih-g09.u3.ca.2
+        goal: ih-g09.u3.o10
+        kind: meaning
+        rationale: "Meaning of mamluk in the records, from lesson 10."
+        type: choice
+        prompt: "In these records, what is a mamluk?"
+        options:
+          - { id: bought, text: "A soldier bought as a slave who served a master.", correct: true, feedback: "Yes. This is how the lesson's records use the word." }
+          - { id: volunteer, text: "A free volunteer who joined an army for pay.", feedback: "The records speak of people who were bought." }
+          - { id: king, text: "The title of every ruler who governed Cairo.", feedback: "The word names a kind of soldier; a ruler was called sultan." }
+        unsure: "How did Baybars first come into a master's service?"
+        hint: "Recall how the people in lesson 10 began."
+      - id: ih-g09.u3.ca.3
+        goal: ih-g09.u3.o9
+        kind: source
+        show: "q:3:140"
+        rationale: "Source reading: what the verse shown says about changing days, and what it does not say. Used to read the verse only, not to judge any ruler or side."
+        type: sort
+        prompt: "Sort each sentence by whether the verse shown says it."
+        categories:
+          - { id: says, label: "The verse says it" }
+          - { id: not, label: "The verse does not say it" }
+        items:
+          - { id: like, text: "The other people in the verse have had a blow like it.", category: says, feedback: "The verse's opening says this." }
+          - { id: turns, text: "Allah causes such changes of fortune to follow one another for mankind.", category: says, feedback: "The verse says this." }
+          - { id: next, text: "Which ruling family will lose its rule next.", category: not, feedback: "The verse names no family and no year." }
+          - { id: better, text: "Whoever wins one day is shown to be better than the loser.", category: not, feedback: "The verse does not say this." }
+        hint: "Point to the words for each sentence before placing it."
+      - id: ih-g09.u3.ca.4
+        goal: ih-g09.u3.o12
+        kind: apply
+        rationale: "Title and power applied to a new invented case."
+        type: choice
+        prompt: "Invented case. A town gives an old woman the title \"Keeper\". A council picks her, can replace her and runs the town. Which statement is careful?"
+        options:
+          - { id: split, text: "She holds a title; the council holds the power to run the town.", correct: true, feedback: "Yes. It separates the two." }
+          - { id: runs, text: "She runs the town, since \"Keeper\" means the one in charge.", feedback: "The case says the council runs it." }
+          - { id: void, text: "Her title is false, since she does not run the town herself.", feedback: "A title can be real without carrying power." }
+        unsure: "Who can replace whom?"
+        hint: "Ask what each can actually do."
+      - id: ih-g09.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "Invented case. A coin names a \"Prince of the Coast\". Another record says officials made all decisions there and could choose the prince. What can you say?"
+        options:
+          - { id: both, text: "A prince held that title; the officials held the deciding power.", correct: true, feedback: "Yes. A name on a coin shows a title, and the other record shows who decided." }
+          - { id: coin, text: "The prince governed, because coins carry the ruler's name.", feedback: "A name on a coin alone does not show who decided." }
+          - { id: fake, text: "There was no prince, because the officials made the decisions.", feedback: "The coin names one. Power and title are separate." }
+        unsure: "What does each of the two records tell you?"
+        hint: "Before saying who ruled, ask who decided and who chose whom."
+  b:
+    id: ih-g09.u3.cb
+    title: Check B
+    items:
+      - id: ih-g09.u3.cb.1
+        goal: ih-g09.u3.o9
+        kind: recall
+        rationale: "Recall of the start of Ayyubid rule, from lesson 9."
+        type: choice
+        prompt: "Which event did Salah al-Din carry out in 1171 CE?"
+        options:
+          - { id: fatimid, text: "He ended the Fatimid caliphate.", correct: true, feedback: "Yes. He had become vizier in 1169." }
+          - { id: vizier, text: "He first became vizier of Egypt.", feedback: "That was 1169, two years earlier." }
+          - { id: jerusalem, text: "He recovered Jerusalem.", feedback: "That was 1187." }
+        unsure: "Which event came just after he became vizier?"
+        hint: "Recall the order: office first, then a change of rule."
+      - id: ih-g09.u3.cb.2
+        goal: ih-g09.u3.o11
+        kind: meaning
+        rationale: "Meaning of ceding, needed to follow the change of power in lesson 11."
+        type: choice
+        prompt: "A ruler \"ceded\" the sultanate. What does that mean?"
+        options:
+          - { id: gave, text: "The ruler gave it up to someone else.", correct: true, feedback: "Yes. To cede is to give up an office." }
+          - { id: took, text: "The ruler took it from someone by force.", feedback: "That would be seizing it. Ceding goes the other way." }
+          - { id: shared, text: "The ruler shared it with several partners.", feedback: "Ceding hands it over, rather than sharing it." }
+        unsure: "Who had the office before, and who after?"
+        hint: "Think of which direction the office moves."
+      - id: ih-g09.u3.cb.3
+        goal: ih-g09.u3.o10
+        kind: source
+        show: "q:49:13"
+        rationale: "Source reading of the verse shown, on standing and difference. Used to read the verse only, not to judge any ruler or side."
+        type: choice
+        prompt: "Which statement keeps to what the verse shown says?"
+        options:
+          - { id: verse, text: "People were made nations and tribes to know one another; the noblest with Allah are best in conduct.", correct: true, feedback: "Yes. Both parts are in the verse." }
+          - { id: birth, text: "People were made nations and tribes to know one another; the noblest with Allah are those of old families.", feedback: "The verse ties nobility to conduct, not to family." }
+          - { id: apart, text: "People were made nations and tribes so that each could stay apart; the noblest with Allah are the best in conduct.", feedback: "The verse says so that you may know one another." }
+        unsure: "Which two things does the verse say about people?"
+        hint: "Check both halves of each sentence against the verse."
+      - id: ih-g09.u3.cb.4
+        goal: ih-g09.u3.o12
+        kind: apply
+        rationale: "Sorting title from power, from lesson 12, in a new invented setting."
+        type: sort
+        prompt: "Invented case. In a club, a \"President\" opens meetings. A founder picks the president, can dismiss her and decides all rules. Sort each sentence."
+        categories:
+          - { id: title, label: "Shows a title" }
+          - { id: power, label: "Shows power to decide" }
+        items:
+          - { id: name, text: "She is called President.", category: title, feedback: "A name of office." }
+          - { id: rules, text: "The founder decides all the rules.", category: power, feedback: "Deciding rules is power." }
+          - { id: dismiss, text: "The founder can dismiss the president.", category: power, feedback: "Being able to remove someone shows power." }
+          - { id: badge, text: "The programme prints the word President under her name.", category: title, feedback: "A printed word names the office." }
+        hint: "Ask whether each sentence names an office or shows what someone can do."
+      - id: ih-g09.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error, with a document that could mislead."
+        type: choice
+        prompt: "Invented case. A letter begins \"By order of the King\". Another record says a minister writes every letter and the king agrees to whatever he is told. Who most clearly held the power to decide?"
+        options:
+          - { id: minister, text: "The minister, on these two records.", correct: true, feedback: "Yes. The second record shows who decided, while the letter shows the title used." }
+          - { id: king, text: "The king, since the letter says the order is his.", feedback: "The letter shows the name used, not who made the decision." }
+          - { id: neither, text: "Neither, since a title never tells us anything.", feedback: "Titles tell us the office. Here another record shows the deciding." }
+        unsure: "Which record says who makes the choices?"
+        hint: "Ask which record reports a decision being made."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

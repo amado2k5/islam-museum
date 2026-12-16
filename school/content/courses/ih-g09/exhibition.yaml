@@ -1,0 +1,67 @@
+id: ih-g09.exhibition
+title: Three layers of time
+minutes: 60
+intro: |
+  This is the last piece of the course. You build a timeline with at least three layers, one for each region you choose, using dates from the course. You mark one date you are unsure of, show one thing that happened at the same time in two places without saying one caused the other, and revise one claim.
+
+  You work alone, on paper or a printed sheet. Nothing is collected and no adult has to mark it. At the end you compare with two models and keep your work somewhere private.
+steps:
+  - title: Choose your layers.
+    text: "Pick three regions from the course. Draw three lines across a sheet, one for each. About 10 minutes."
+  - title: Add events.
+    text: "Choose two events for each layer from lesson pages. Write the year, the calendar and whose account it is. About 20 minutes."
+  - title: Mark doubt.
+    text: "Choose one date that is approximate or disputed and show it as a range or with a mark. About 10 minutes."
+  - title: Compare two layers.
+    text: "Write one sentence about two things that happened close in time, without claiming one caused the other. About 10 minutes."
+  - title: Revise and keep.
+    text: "Compare with the models and the checklist, rewrite one claim, and keep your sheet. About 10 minutes."
+cards:
+  sources:
+    - { id: src-days, label: "Days that turn", ref: "q:3:140", prompt: "What does the verse say about days of fortune?" }
+    - { id: src-nations, label: "Peoples that know one another", ref: "q:49:13", prompt: "What does the verse say peoples and tribes are made for?" }
+    - { id: src-records, label: "The museum's records", ref: "w:museum-records", prompt: "Which event do they date, and how sure are they?" }
+    - { id: src-romans, label: "A defeat and a promise", ref: "q:30:2-4", prompt: "What do these verses say about the outcome later?" }
+  places:
+    - { id: place-baghdad, label: "Baghdad", prompt: "A city of caliphs on the Tigris.", caution: "A city layer does not show that nothing else happened elsewhere." }
+    - { id: place-cairo, label: "Cairo", prompt: "Where Mamluk sultans ruled.", caution: "A capital is not the whole country." }
+    - { id: place-delhi, label: "Delhi", prompt: "Capital of a sultanate.", caution: "Delhi is not all of South Asia." }
+    - { id: place-malacca, label: "Malacca", prompt: "A port city.", caution: "A port's story is not every island's story." }
+  cases:
+    - { id: case-same, label: "Same decade", prompt: "Two events in different regions fall in one decade." }
+    - { id: case-unsure, label: "Uncertain year", prompt: "A founding date is approximate." }
+    - { id: case-dispute, label: "Two days", prompt: "Two records give different days for a battle." }
+    - { id: case-gap, label: "Nothing in the record", prompt: "A region has no event in your decade." }
+example:
+  theme: "What was happening around 1260?"
+  source: "The museum's records. Label: the battle of Ayn Jalut is dated 658 AH, about 1260 CE; they also note a disagreement about the day."
+  place: "Cairo and Delhi. Label: two layers for two regions."
+  case: "Two days. Label: the record marks the day as disputed."
+  link: "In the same years a Mamluk army fought in Palestine while the Delhi Sultanate ruled northern India. I do not say either caused the other."
+models:
+  - level: clear
+    label: "Layer one: 1258, Baghdad. Layer two: 1260, Ayn Jalut. Layer three: 1206, Delhi Sultanate begins. Each has its source named."
+    comment: "Clear. Events, years and sources are shown. To make it strong, mark an uncertain date and say what two layers show together."
+  - level: strong
+    label: "Three layers with AH and CE years, each with its record. Ayn Jalut is marked as having a disputed day. One sentence: 1258 and 1260 fall close together, but the layers do not show cause. First I wrote that the Mongols were stopped for ever; I changed it to what the record says about this battle."
+    comment: "Strong. Doubt is visible, claims are limited and one revision is shown."
+rubric:
+  - criterion: Layers
+    look: "Everything is on one line."
+    clear: "Each region has its own layer."
+    strong: "Layers let a reader compare times without blending them."
+  - criterion: Sources
+    look: "No source is named."
+    clear: "Each date says where it comes from."
+    strong: "I also say where a record is a draft or a calculation."
+  - criterion: Doubt
+    look: "Every date looks equally certain."
+    clear: "One uncertain date is marked."
+    strong: "I say why it is uncertain."
+  - criterion: Claims
+    look: "My notes say one event caused another without support."
+    clear: "My notes keep time and cause apart."
+    strong: "I revised one claim and can say why."
+paper: "Turn a sheet sideways, draw three lines, label each with a region, and mark years in order from left to right."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

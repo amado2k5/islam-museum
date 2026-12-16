@@ -1,0 +1,144 @@
+id: ih-g09.u6.l23
+unit: ih-g09.u6
+number: 23
+slug: the-delhi-sultanate
+title: Five lines in Delhi
+question: "What was the Delhi Sultanate?"
+outcome:
+  id: ih-g09.u6.o23
+  can: "put the five lines of Delhi sultans in order and explain why its start date can differ"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sultanate, term: sultanate, plain: "a state ruled by a sultan" }
+  - { id: line, term: ruling line, plain: "rulers linked as one group, such as a family, who held power in turn" }
+  - { id: investiture, term: investiture, plain: "a formal grant of authority, often with a document and a robe" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: When did it start?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The museum's record on the Delhi Sultanate has a start of 1206 CE. A note there says the Encyclopaedia of Islam instead dates the founding to Iltutmish, who reigned from 1211 to 1236.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How could both statements be reasonable?
+        options:
+          - id: mean
+            text: They may mark different steps as the start of the sultanate.
+            correct: true
+            feedback: "Yes. A start date depends on which event you count as the beginning."
+          - id: error
+            text: One of them must be a copying error.
+            feedback: "A difference is not always a mistake. Ask what each one counts."
+          - id: two
+            text: There were two separate Delhi sultanates, one for each year.
+            feedback: "The record describes one sultanate. It reports two ways of dating its start."
+        unsure: "Ask what has to happen before a state counts as founded."
+        hint: "Ask what each date might be measuring."
+
+  - id: read
+    title: Five lines in turn
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          The Delhi *Sultanate* was the principal Muslim kingdom of northern India from the thirteenth to the sixteenth century. It arose from the Ghurid conquests, and its capital was Delhi.
+
+          A start date is not simply found. A historian chooses which event counts as the beginning, and should say which one. That is our own working rule.
+
+          Five *ruling lines* held Delhi in turn: Turkish slave commanders and their heirs, then the Khaljis, the Tughluqs, the Sayyids and the Afghan Lodis. A short Afghan restoration under the Surs followed, before the Mughal empire absorbed the sultanate under Akbar.
+      - type: gloss
+        term: sultanate
+      - type: gloss
+        term: line
+      - type: text
+        text: |
+          Iltutmish, a slave bought and later freed by Qutb al-Din Aybak, is counted by the historian P. Hardy as founder of an independent sultanate. In 1229 he received *investiture* from the Abbasid caliph al-Mustansir.
+
+          The record says the sultanate reached its widest sway under Ala al-Din Khalji, sultan from 1296 to 1316. Timur's invasion broke it in 801 AH (1398 CE). Lodi rule ended at Panipat in 932 AH (1526 CE).
+
+          These dates let you place each name in its century, so one reign is not taken for the whole story.
+      - type: gloss
+        term: investiture
+      - type: example
+        title: A worked example
+        setup: "Show a disputed start without hiding it."
+        moves:
+          - { label: First mark, text: "1206: Aybak takes power at Lahore." }
+          - { label: Second mark, text: "1211: Iltutmish begins to reign." }
+          - { label: Note, text: "The museum's record starts in 1206; the Encyclopaedia dates the founding to Iltutmish's reign." }
+      - type: more
+        title: A detail about Aybak
+        text: |
+          Hardy notes that no coin or inscription supports the statement that Aybak took the title of sultan. Aybak died at Lahore in 607 AH (1210 CE).
+        source: "w:museum-records"
+
+  - id: try
+    title: Order the lines
+    minutes: 4
+    blocks:
+      - type: order
+        id: lines
+        evidence: guided
+        prompt: Put the five lines in the order in which they held Delhi.
+        items:
+          - { id: slaves, text: "Turkish slave commanders and their heirs" }
+          - { id: khalji, text: "Khaljis" }
+          - { id: tughluq, text: "Tughluqs" }
+          - { id: sayyid, text: "Sayyids" }
+          - { id: lodi, text: "Lodis" }
+        orders: [[slaves, khalji, tughluq, sayyid, lodi]]
+        why: "This is the order the museum's record gives, following the Encyclopaedia of Islam."
+        hint: "Ask which line grew out of the Ghurid conquests, then read the sentence naming the lines."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented town, Qasra, was led by the Reed family, then the Stone family, then the Hill family. A poster says: One family ruled Qasra for two hundred years.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the best correction?
+        options:
+          - id: turns
+            text: "Qasra had three families leading in turn: Reed, Stone, then Hill."
+            correct: true
+            feedback: "Yes. One town and one long span can hold several ruling lines."
+          - id: three
+            text: "Qasra was really three different towns, one for each family."
+            feedback: "A change of family does not make a new town."
+          - id: first
+            text: "Qasra was ruled by the Reed family, who began it all."
+            feedback: "Being first does not make it the only one."
+        reason:
+          prompt: Which idea from the lesson did you use?
+          options:
+            - { id: turn, text: "A state can keep its name while ruling lines change.", correct: true, feedback: "Yes. Delhi's five lines show this." }
+            - { id: date, text: "A state's start date can be disputed.", feedback: "That is true, but the poster's mistake is about who ruled." }
+            - { id: size, text: "A state is widest under its first ruler.", feedback: "The lesson does not say that. In Delhi the widest sway came under a Khalji." }
+        unsure: "Count the families in the story."
+        hint: "Ask what changed and what stayed the same."
+        retry:
+          prompt: "Another one. In an invented port, the card says it began in 1300; a book says 1312, when its first charter was signed. What do you write?"
+          options:
+            - { id: both, text: "Give both years and say the book counts from the charter.", correct: true, feedback: "Yes. The reader sees what each counts." }
+            - { id: card, text: "Give 1300 only, since cards are shorter.", feedback: "Length is no reason to hide a disagreement." }
+            - { id: mid, text: "Give 1306, halfway between.", feedback: "No source gives 1306." }
+
+recall:
+  - { id: ih-g09.u6.l23.r1, q: "Name the five lines of Delhi sultans in order.", a: "Turkish slave commanders and their heirs, Khaljis, Tughluqs, Sayyids, Lodis." }
+  - { id: ih-g09.u6.l23.r2, q: "Why can the sultanate's start be given as 1206 or as Iltutmish's reign?", a: "The two count different beginnings: Aybak taking power at Lahore, or Iltutmish founding an independent sultanate." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw five boxes in a row and write one ruling line in each, in order. Above the first box write two possible start points, 1206 and Iltutmish's reign, with who says each. Under the last box write the year of Panipat.

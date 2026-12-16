@@ -1,0 +1,180 @@
+id: ih-g09.u2.l7
+unit: ih-g09.u2
+number: 7
+slug: manzikert
+title: Manzikert and after
+question: What did Alp Arslan and Manzikert change?
+outcome:
+  id: ih-g09.u2.o7
+  can: describe the battle of Manzikert and its consequences from named accounts, separating what followed from what caused it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: truce, term: truce, plain: "an agreement to stop fighting for a time" }
+  - { id: ransom, term: ransom, plain: "money or other things given to free a captive" }
+  - { id: consequence, term: consequence, plain: "something that follows from an event, at once or later" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One morning, one map?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami says: "The Seljuks won at Manzikert, so the next morning all of Anatolia was theirs."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a careful historian to do with Sami's sentence?
+        options:
+          - id: split
+            text: Separate what the accounts say happened then from what grew later.
+            correct: true
+            feedback: "That is the skill of this lesson. A battle and a later state are not one event."
+          - id: accept
+            text: Keep it, because winning a battle gives the winner the land at once.
+            feedback: "Winning a battle does not by itself show who governed afterwards. An account must say so."
+          - id: drop
+            text: Remove the battle from the story, since one battle cannot matter.
+            feedback: "A battle can matter. The task is to say exactly how."
+        unsure: "Think about what would have to happen after a battle before land changes hands."
+        hint: "Ask what the sentence claims happened by the next morning."
+
+  - id: read
+    title: Two accounts and a later chain
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Alp Arslan followed his uncle Tughril Beg as sultan in 455 AH. The battle of Manzikert, against the Byzantines, is dated 463 AH (about 1071, a converted year). The museum's record names the Byzantine commander as Romanos IV.
+      - type: compare
+        title: Two medieval accounts, as the museum's record reports them
+        columns: [Al-Suyuti, Ibn al-Jawzi]
+        rows:
+          - label: Before
+            cells: ["Not given in the part used here", "About four thousand slave-soldiers stayed with the sultan, who told them to obey his son Malikshah if he died; the king rejected a truce the caliph mediated"]
+          - label: Battle
+            cells: ["A great battle; the Muslims were given victory", "The sultan led a Friday prayer and then marched on the Byzantines"]
+          - label: Captive king
+            cells: ["Captured, then released for a great sum", "Captured; a ransom of money, release of Muslim captives and return of some cities"]
+          - label: After
+            cells: ["A truce for fifty years; the freed king gestured toward the caliph", "Not given in the part used here"]
+      - type: gloss
+        term: truce
+      - type: gloss
+        term: ransom
+      - type: text
+        text: |
+          What about later? The museum's record of the sultanate of Rum, following the Encyclopaedia of Islam, says that soon after Manzikert the sons of a relative named Qutlumush were active in Anatolia. It reads their actions as their own enterprise, not a plan of the sultan. It says Alp Arslan's son Malikshah had no definite plan to overrun Anatolia. Descendants of one of those sons, Sulayman, went on to found the sultanate of Rum, later based at Konya.
+      - type: gloss
+        term: consequence
+      - type: safety
+        title: A battle in the story
+        text: "This lesson speaks of fighting and captives. If it upsets you or brings something to mind, tell a trusted adult."
+      - type: example
+        title: A worked example
+        setup: "Claim: \"Manzikert led to the sultanate of Rum.\""
+        moves:
+          - { label: What followed, text: "Sons of Qutlumush were active in Anatolia soon afterwards, and a descendant's line founded Rum." }
+          - { label: Caution, text: "Following in time does not prove the battle alone caused it." }
+          - { label: Better, text: "Say: after Manzikert, family members acted in Anatolia, and a state grew there later." }
+      - type: more
+        title: Where these accounts come from
+        text: "The museum's record of the battle reports al-Suyuti and Ibn al-Jawzi. The record of the sultanate of Rum reports the Encyclopaedia of Islam. The school did not open these books."
+        source: "w:museum-records"
+
+  - id: try
+    title: Whose account?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: accounts
+        evidence: guided
+        prompt: Which account gives each detail?
+        categories:
+          - { id: suyuti, label: Al-Suyuti }
+          - { id: jawzi, label: Ibn al-Jawzi }
+        items:
+          - { id: a, text: "A truce of fifty years.", category: suyuti, feedback: "Al-Suyuti gives the fifty-year truce." }
+          - { id: b, text: "About four thousand slave-soldiers with the sultan.", category: jawzi, feedback: "This figure is Ibn al-Jawzi's." }
+          - { id: c, text: "The king rejected a truce that the caliph had mediated.", category: jawzi, feedback: "Ibn al-Jawzi reports this." }
+          - { id: d, text: "The freed king gestured toward the caliph.", category: suyuti, feedback: "Al-Suyuti reports the gesture." }
+        hint: "Look at the two columns in the table above."
+
+  - id: repair
+    title: After is not because
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The slip is "a ruler acted alone" joined to "after means because". Here the story has a sultan, a Byzantine commander, his captives, a caliph who tried to mediate, and relatives acting on their own in Anatolia.
+      - type: choice
+        id: after
+        evidence: guided
+        prompt: Which statement is best supported?
+        options:
+          - id: several
+            text: Rum grew later, through the actions of one branch of the family.
+            correct: true
+            feedback: "Yes. It names who acted and leaves open how much the battle mattered."
+          - id: alp
+            text: Alp Arslan built the sultanate of Rum on the day of the battle.
+            feedback: "The record links Rum to later descendants of Qutlumush, not to that day."
+          - id: plan
+            text: Malikshah had a detailed plan to take all of Anatolia.
+            feedback: "The record says the opposite: he had no definite plan to overrun it."
+        unsure: "Find who the record says founded the line in Anatolia."
+        hint: "Ask who acted, and when."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented history, a general wins a battle in spring. Two years later, her cousin's followers, acting on their own, settle in the valley and start a new town council.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the careful sentence?
+        options:
+          - id: later
+            text: After the battle, the cousin's followers later began a council in the valley.
+            correct: true
+            feedback: "Yes. It gives the order in time and names who acted, without claiming the battle caused it alone."
+          - id: caused
+            text: The general founded the valley council by winning the battle.
+            feedback: "The story says others acted on their own, two years later."
+          - id: none
+            text: The battle and the council have nothing at all to do with each other.
+            feedback: "The story does not show that either. There may be a link, which would need evidence."
+        reason:
+          prompt: What is the best test?
+          options:
+            - { id: who, text: "Who acted, when, and does a record show a link?", correct: true, feedback: "Right. Each question can be checked." }
+            - { id: bigger, text: "Which event sounds bigger and more dramatic?", feedback: "How big an event sounds is not evidence of a cause." }
+            - { id: first, text: "Which event is first, since the first one is the cause?", feedback: "Coming first does not make something the cause." }
+        unsure: "Put the two events on a line. What happened between them?"
+        hint: "Order in time and cause are different questions."
+        retry:
+          prompt: "A record says a treaty was signed in 900 and a market opened in 905. It gives no link. What do you write?"
+          options:
+            - { id: order, text: "A market opened five years after the treaty; no link is given.", correct: true, feedback: "Yes. This states the order and the gap." }
+            - { id: cause, text: "The treaty opened the market.", feedback: "No link is given in the record." }
+            - { id: skip, text: "Leave both events out.", feedback: "Both events can be listed honestly." }
+
+recall:
+  - { id: ih-g09.u2.l7.r1, q: "What two named accounts did you use for Manzikert, and one detail from each?", a: "Al-Suyuti, for example the fifty-year truce. Ibn al-Jawzi, for example the rejected truce mediated by the caliph." }
+  - { id: ih-g09.u2.l7.r2, q: "Why can you not say Manzikert alone founded the sultanate of Rum?", a: "The record links Rum to descendants of Qutlumush acting on their own in Anatolia, afterwards." }
+
+explore:
+  - title: A number in an account
+    text: "Ibn al-Jawzi gives about four thousand slave-soldiers for the sultan's force. Write one thing this figure tells you and one it cannot."
+    answer: "It tells you what that account reports. By itself it cannot show that the count is exact."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes joined by arrows: "Before", "At the battle", "Later". Put two facts in each. Above any arrow where the record does not prove a cause, write "after, not proved because".

@@ -1,0 +1,133 @@
+id: ih-g09.u3.l12
+unit: ih-g09.u3
+number: 12
+slug: a-title-in-cairo
+title: A title and a throne
+question: Why did an Abbasid caliph live in Cairo?
+outcome:
+  id: ih-g09.u3.o12
+  can: separate a title from the power to rule, using the Cairo caliphs
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: title, term: title, plain: "a name of office or honour that a person holds" }
+  - { id: power, term: power to rule, plain: "being able to decide and have it carried out in government" }
+  - { id: caliph, term: caliph, plain: "the holder of the office of successor in leading the Muslim community" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A name is not a job
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. A village fair has a "Harvest King" who wears a paper crown. A committee decides where the stalls go and who may sell. Someone says, "The Harvest King runs the fair."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the mistake in that sentence?
+        options:
+          - { id: mix, text: "It takes a title to be the power to decide.", correct: true, feedback: "Yes. The committee decides; the title alone does not." }
+          - { id: crown, text: "It ignores that the crown is made of paper.", feedback: "The material of the crown does not settle who decides." }
+          - { id: fair, text: "It assumes that a village fair cannot be run.", feedback: "The fair is run. The question is by whom." }
+        unsure: "Who decides where the stalls go?"
+        hint: "Compare what someone is called with what someone can do."
+
+  - id: read
+    title: Baghdad, then Cairo
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The Abbasid *caliphs* had ruled from Baghdad. That line in Baghdad ended in 656 AH, 1258 CE, when the Mongol commander Hulagu took the city. The museum's record reports that the caliph was killed.
+      - type: safety
+        title: A violent event
+        text: |
+          This lesson mentions a killing briefly. If it upsets you, talk to a trusted adult.
+      - type: gloss
+        term: caliph
+      - type: text
+        text: |
+          About three years later, in Rajab 659 AH, al-Mustansir came to Sultan Baybars in Cairo. He was given the oath of allegiance as caliph. The museum's record calls this the Abbasid line re-established under Mamluk protection, from 1261 to 1517 CE.
+
+          Why Cairo? The museum's record of Baybars says that he welcomed an Abbasid refugee as caliph and so gave his sultanate a caliph. The records used here do not tell us what Baybars was thinking.
+      - type: figure
+        asset: ih-g09-u3-two-roles
+        state: before
+      - type: text
+        text: |
+          The record says these caliphs had no power to rule, and that the sultan installed them and removed them. They held the *title*. The sultan held the *power to rule*. The record says that Sultan Selim I ended the line after conquering Egypt.
+      - type: gloss
+        term: title
+      - type: gloss
+        term: power
+      - type: example
+        title: A worked example, using our own steps
+        setup: "Test the sentence \"The caliph ruled Egypt.\""
+        moves:
+          - { label: Name the title, text: "Caliph, held by the Abbasid line in Cairo." }
+          - { label: Ask who decided, text: "The record says the sultan installed and removed the caliph." }
+          - { label: Repair it, text: "The caliph held the title in Cairo. The sultan held the power to rule." }
+      - type: more
+        title: A wider pattern, earlier
+        source: "w:museum-records"
+        text: |
+          The museum's record of the Abbasids, following the Encyclopaedia of Islam, says that from about 945 CE until 1258 the caliphs, with one exception, kept only a nominal (in name) authority while others held real power.
+
+  - id: try
+    title: Title or power?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: "In the Cairo arrangement, which box does each sentence belong in?"
+        categories:
+          - { id: caliph, label: "The caliph" }
+          - { id: sultan, label: "The sultan" }
+        items:
+          - { id: abbasid, text: "Belongs to the Abbasid line.", category: caliph, feedback: "The caliphs in Cairo were Abbasids." }
+          - { id: install, text: "Installs and removes the other office holder.", category: sultan, feedback: "The record says the sultan did this to the caliph." }
+          - { id: govern, text: "Holds the power to rule the state.", category: sultan, feedback: "The caliphs are described as having no power to rule." }
+          - { id: named, text: "Receives an oath of allegiance as successor in that line.", category: caliph, feedback: "Al-Mustansir received an oath as caliph." }
+        hint: "Ask who decides for the state and who holds the Abbasid name."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented school play has a "Director" named in the programme. A teacher chooses the director, may replace her, and makes every decision about the play.
+      - type: choice
+        id: play
+        evidence: independent
+        prompt: Which sentence is careful?
+        options:
+          - { id: title, text: "She holds the title of director; the teacher holds the power to decide.", correct: true, feedback: "Yes. It separates the name from the deciding." }
+          - { id: rules, text: "She runs the play, because the programme names her as director.", feedback: "A name in a programme does not show who decides." }
+          - { id: nothing, text: "She has no role at all, so her title tells the audience nothing.", feedback: "The title is real; it just does not show who decides." }
+        reason:
+          prompt: What made the difference?
+          options:
+            - { id: who, text: "Looking at who chooses, replaces and decides.", correct: true, feedback: "Yes. Those are signs of power." }
+            - { id: age, text: "Looking at which person is older.", feedback: "Age is not part of the story and does not show who decides." }
+        unsure: "Who can replace whom?"
+        hint: "Ask what each person can actually do."
+        retry:
+          prompt: "Invented case. A club has a \"Chair\", but a founder can dismiss the chair and sets every rule. Which line is careful?"
+          options:
+            - { id: chair, text: "The chair holds a title; the founder holds the deciding power.", correct: true, feedback: "Yes. It names both without merging them." }
+            - { id: rule, text: "The chair sets the rules, because that is what a chair does.", feedback: "The story says the founder sets the rules." }
+            - { id: none, text: "There is no chair, because the founder holds all the power.", feedback: "The chair exists; the title is separate from the power." }
+
+recall:
+  - { id: ih-g09.u3.l12.r1, q: "When did the Abbasid line begin again in Cairo?", a: "In 659 AH, 1261 CE, when al-Mustansir received the oath of allegiance as caliph." }
+  - { id: ih-g09.u3.l12.r2, q: "What is the difference between the Cairo caliph and the sultan?", a: "The caliph held the title. The sultan held the power to rule and could install and remove the caliph." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards, "title" and "power to rule". Write on each who held it in Cairo between 1261 and 1517 CE. Then write one sentence that would mislead, and one that repairs it.

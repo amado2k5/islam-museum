@@ -1,0 +1,129 @@
+id: ih-g09.u3.l11
+unit: ih-g09.u3
+number: 11
+slug: eighty-days
+title: Eighty days
+question: How did the Mamluks take power in 1250?
+outcome:
+  id: ih-g09.u3.o11
+  can: compare what the records say about Shajar al-Durr and the change of power in 648 AH
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: allegiance, term: allegiance, plain: "a public promise to accept and obey a ruler" }
+  - { id: cede, term: cede, plain: "to give up a power or office to someone else" }
+  - { id: account, term: account, plain: "one writer's telling of what happened" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two tellings
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. Two classmates report why a club changed its captain. One says the old captain threatened a member, who asked friends for help. The other says the old captain accused her of taking money, and friends acted. Are these two reports opposites?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best first thing to do with two reports like these?
+        options:
+          - { id: compare, text: "List what both say, then what each one adds.", correct: true, feedback: "Yes. Reports can share a core and differ in detail." }
+          - { id: pick, text: "Choose the one that is told with more feeling.", feedback: "Strong feeling is not evidence. Compare the content." }
+          - { id: drop, text: "Ignore both until someone proves one of them false.", feedback: "Two accounts can still be used with care while you compare them." }
+        unsure: "Is there anything that both reports say?"
+        hint: "Look for the part that the two have in common."
+
+  - id: read
+    title: What the accounts tell
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          According to al-Maqrizi, the ruler al-Salih died in Sha'ban 647 AH. Shajar al-Durr, his wife, hid his death and summoned his son Turanshah, and managed the state. When Turanshah arrived he threatened her and asked for his father's money. She wrote to al-Salih's mamluks, and the Bahriyya mamluks killed him in Muharram 648 AH.
+      - type: safety
+        title: A violent event
+        text: |
+          This lesson reports killings briefly. If anything here upsets you, talk to a trusted adult.
+      - type: gloss
+        term: account
+      - type: text
+        text: |
+          The amirs, the senior commanders, then set her up as sultana and swore *allegiance* to her. Coins were struck with her name. The people of Syria refused her. Izz al-Din Aybak, the army commander, married her, and she *ceded* the sultanate to him. Al-Maqrizi says her reign lasted eighty days.
+      - type: gloss
+        term: allegiance
+      - type: gloss
+        term: cede
+      - type: example
+        title: A worked example, using our own steps
+        setup: "Compare two accounts in the museum's records."
+        moves:
+          - { label: Shared, text: "Al-Maqrizi and Yeomans, a modern writer, both say she hid al-Salih's death." }
+          - { label: Added by one, text: "Yeomans says Turanshah accused her of embezzlement, and that Baybars and his companions killed him." }
+          - { label: Judgement, text: "Yeomans calls her proclamation unprecedented. That is his judgement, so keep his name on it." }
+      - type: text
+        text: |
+          Al-Suyuti, another historian, says al-Salih's mamluks rose against Turanshah. He also says that after Aybak took the sultanate, an eight-year-old, al-Ashraf, was sworn in while Aybak remained his guardian (atabeg). In 652 AH Aybak dropped the boy's name and ruled on his own.
+      - type: more
+        title: Where these accounts come from
+        source: "w:museum-records"
+        text: |
+          The museum's records report al-Maqrizi, al-Suyuti and Yeomans. The school has not opened these books.
+
+  - id: try
+    title: Who says what?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Which account in the lesson gives each detail?"
+        categories:
+          - { id: maqrizi, label: "Al-Maqrizi" }
+          - { id: yeomans, label: "Yeomans" }
+          - { id: suyuti, label: "Al-Suyuti" }
+        items:
+          - { id: eighty, text: "Her reign lasted eighty days.", category: maqrizi, feedback: "The lesson gives this as al-Maqrizi's figure." }
+          - { id: unpre, text: "Her proclamation was unprecedented.", category: yeomans, feedback: "This judgement belongs to Yeomans." }
+          - { id: eight, text: "An eight-year-old was sworn in after Aybak took the sultanate.", category: suyuti, feedback: "The lesson gives this as al-Suyuti's detail." }
+          - { id: wrote, text: "She wrote to al-Salih's mamluks to rouse them.", category: maqrizi, feedback: "This is how al-Maqrizi tells it." }
+        hint: "Find each detail in the text and read the name beside it."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented case. Chronicle A says a governor left a town "after the guards turned on him". Chronicle B says he left "after he accused the treasurer, and the guards turned on him".
+      - type: choice
+        id: gov
+        evidence: independent
+        prompt: Which summary is fair to both chronicles?
+        options:
+          - { id: core, text: "He left after the guards turned on him; B adds an accusation first.", correct: true, feedback: "Yes. The shared part is stated, and the extra detail keeps its owner." }
+          - { id: merge, text: "He left after accusing the treasurer, so the guards turned on him.", feedback: "This states B's detail as if both told it, and adds \"so\" as a cause." }
+          - { id: clash, text: "The two chronicles contradict each other, so neither can be used.", feedback: "Saying less is not the same as contradicting. A does not deny the accusation." }
+        reason:
+          prompt: Does A's silence about the accusation show it did not happen?
+          options:
+            - { id: no, text: "No. A source can leave something out.", correct: true, feedback: "Yes. Silence is not denial." }
+            - { id: yes, text: "Yes. Anything a source leaves out is false.", feedback: "No writer records everything, so leaving something out proves little." }
+        unsure: "What is in both? What is in only one?"
+        hint: "Keep the name of a chronicle beside anything only it says."
+        retry:
+          prompt: "Invented case. Two diaries say a shop closed. Only the second says the roof leaked. Which line is fair?"
+          options:
+            - { id: fair, text: "Both say it closed; the second also reports a leak.", correct: true, feedback: "Yes. The extra detail stays with the diary that gives it." }
+            - { id: cause, text: "Both say it closed because the roof leaked.", feedback: "Only one mentions the leak, and neither is shown to call it the cause." }
+            - { id: none, text: "The leak cannot have happened, since one diary omits it.", feedback: "Leaving it out is not denying it." }
+
+recall:
+  - { id: ih-g09.u3.l11.r1, q: "What did Shajar al-Durr do when al-Salih died, according to al-Maqrizi?", a: "She hid his death, summoned Turanshah and managed the state." }
+  - { id: ih-g09.u3.l11.r2, q: "How did her time as sultana end?", a: "Aybak married her and she ceded the sultanate to him." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes named al-Maqrizi, al-Suyuti and Yeomans. Write one detail from each in its box. Draw a fourth box for what at least two of them share, and write one thing there.

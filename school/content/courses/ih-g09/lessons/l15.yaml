@@ -1,0 +1,136 @@
+id: ih-g09.u4.l15
+unit: ih-g09.u4
+number: 15
+slug: ayn-jalut-two-accounts
+title: One battle, two accounts
+question: What happened at Ayn Jalut in 1260?
+outcome:
+  id: ih-g09.u4.o15
+  can: compare two accounts of Ayn Jalut and say where they agree and where they differ
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: vanguard, term: vanguard, plain: "the front part of an army" }
+  - { id: compare, term: compare, plain: "to set two things side by side and look for what matches and what does not" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two cards on one desk
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sara finds two study cards about the same battle. They name the leader of the winning army in different ways. She says, "One card must be useless."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might two accounts that differ still tell us?
+        options:
+          - { id: agree, text: "Where they agree, and which points are still open.", correct: true, feedback: "Good. Differences show where to be careful. Agreement shows firmer ground." }
+          - { id: false, text: "Nothing, because a difference makes both false.", feedback: "Two accounts can differ on a detail and still agree on the main event." }
+          - { id: mean, text: "The truth is always halfway between the two.", feedback: "A middle answer would be something neither card says." }
+        unsure: "Think about two friends who remember the same day differently."
+        hint: "Ask what stays the same when details change."
+
+  - id: read
+    title: The two accounts
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Al-Suyuti, as the museum's record reports him, says the Tatars crossed the Euphrates and reached Aleppo and Damascus. The Egyptians marched out in Sha'ban under al-Muzaffar Qutuz, with Baybars leading the *vanguard*. They met at Ayn Jalut, and the Tatars were routed.
+
+          The Encyclopaedia of Islam says Baybars commanded the Mamluk army and Kitbuga led the Mongols. The Mongols at first drove back the Mamluk left wing, or in other accounts the vanguard. Then the main body of the Mamluks overcame them. The battle was on Friday 25 Ramadan 658, 3 September 1260.
+      - type: source
+        ref: "w:museum-records"
+        teach: "The record's date field says 15 Ramadan and is under review. A note in the record says al-Suyuti's wording means the 25th, which agrees with the Encyclopaedia of Islam."
+        applies: "Our own use: we give 25 Ramadan and do not count 15 as a second account. A slip in copying or reading is not a disagreement between writers."
+      - type: gloss
+        term: vanguard
+      - type: gloss
+        term: compare
+      - type: example
+        title: A worked example
+        setup: "You compare the two accounts on the winner and on the leader."
+        moves:
+          - { label: Agreement, text: "Both say the Mongol or Tatar side lost." }
+          - { label: Difference, text: "The record's report of al-Suyuti puts Qutuz in command; the article says Baybars commanded." }
+          - { label: Careful line, text: "Say both, and say which account gives which." }
+
+  - id: try
+    title: Agree or differ
+    minutes: 5
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Using only the two accounts above, where does each point belong?
+        categories:
+          - { id: both, label: "Both accounts" }
+          - { id: one, label: "Only one account says it" }
+        items:
+          - { id: i1, text: "The battle was at Ayn Jalut.", category: both, feedback: "Each account is about the battle at this place." }
+          - { id: i2, text: "The Mongol or Tatar side was defeated.", category: both, feedback: "Both report the defeat." }
+          - { id: i3, text: "The Mongol leader was Kitbuga.", category: one, feedback: "Only the article, as reported above, names him." }
+          - { id: i4, text: "The Egyptians marched out in Sha'ban.", category: one, feedback: "Only al-Suyuti's account, as reported above, gives this month." }
+        hint: "Check each point against both paragraphs, one at a time."
+        unsure: "Find the point in the first account. Then look for it in the second."
+
+  - id: repair
+    title: Difference is not failure
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sara's idea that one card must be useless goes too far. Accounts can differ on details, such as who commanded. The article says Kitbuga was captured and put to death; another museum record, following Ibn al-Imad, says he fell in the fighting. We keep both and say the records differ.
+      - type: choice
+        id: death
+        evidence: guided
+        prompt: How should a card report how Kitbuga died?
+        options:
+          - { id: both, text: "Give both reports and name where each comes from.", correct: true, feedback: "Yes. The reader sees the difference and can judge how sure to be." }
+          - { id: first, text: "Use the first report read and leave out the other.", feedback: "Reading order is not a reason. It hides a disagreement." }
+          - { id: skip, text: "Say he survived, since the reports do not match.", feedback: "Both reports say he died. Only the manner differs." }
+        unsure: "What do the two reports share?"
+        hint: "Separate what is agreed from what is not."
+
+  - id: transfer
+    title: Two notes, one match
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case: two notes describe a school race. One says it was on Monday and Team Red won. The other says it was on Tuesday, Team Red won, and it rained.
+      - type: choice
+        id: race
+        evidence: independent
+        prompt: Which report is best?
+        options:
+          - { id: care, text: "Red won; the notes differ on the day; one mentions rain.", correct: true, feedback: "Yes. It states the shared point, keeps the difference and labels the single detail." }
+          - { id: mon, text: "Red won on Monday, and it rained during the race.", feedback: "It takes the day from one note and the rain from the other, and hides the difference." }
+          - { id: none, text: "Nobody can say who won, since the days do not match.", feedback: "The notes agree on the winner even though the day differs." }
+        reason:
+          prompt: How should the rain be handled?
+          options:
+            - { id: one, text: "Say that one note mentions it.", correct: true, feedback: "Yes. A detail in one account is reported as that account's." }
+            - { id: fact, text: "State it as certain, since nobody denies it.", feedback: "Silence in one note is not agreement." }
+            - { id: drop, text: "Drop it, since only one note has it.", feedback: "A single detail can be kept if it is labelled." }
+        unsure: "Which parts are shared, different, or in one note only?"
+        hint: "Sort each detail into one of three: shared, different, or single."
+        retry:
+          prompt: "Another one. One note says a bridge opened in spring and was painted blue. Another says it opened in autumn and was painted blue. Which report is best?"
+          options:
+            - { id: care, text: "It was painted blue; the notes differ on the season.", correct: true, feedback: "Yes. The match and the difference are both clear." }
+            - { id: summer, text: "It opened in summer, between the two dates given.", feedback: "Neither note says summer." }
+            - { id: spring, text: "It opened in spring and was painted blue.", feedback: "The autumn note has been dropped without a reason." }
+
+recall:
+  - { id: ih-g09.u4.l15.r1, q: "Name one thing the two accounts of Ayn Jalut agree on.", a: "The battle was at Ayn Jalut and the Mongol or Tatar side was defeated." }
+  - { id: ih-g09.u4.l15.r2, q: "Name one difference between the accounts or records.", a: "For example, who commanded the Mamluk army. Museum records also differ on how Kitbuga died." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles that overlap. Label one Al-Suyuti and one Encyclopaedia. In the middle write what both say about Ayn Jalut. In each outer part write one thing only that account says. Under the drawing, write the day, 25 Ramadan 658, and note that the museum record's date field, 15, is under review.

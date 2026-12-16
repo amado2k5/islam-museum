@@ -1,0 +1,140 @@
+id: ih-g09.u5.l4
+unit: ih-g09.u5
+number: 20
+slug: changed-and-carried-on
+title: Changed and carried on
+question: What changed, what stayed?
+outcome:
+  id: ih-g09.u5.o20
+  can: sort changes and continuities after 1258 and give evidence from the record for each
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: change, term: change, plain: "something that is different after an event from before it" }
+  - { id: continuity, term: continuity, plain: "something that carries on from before into after" }
+sources: ["w:museum-records", "q:49:13"]
+
+steps:
+  - id: open
+    title: Did everything end?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A poster in an invented classroom says, "1258: the year everything ended."
+
+          A pupil looks at her cards. One says a sultanate in Cairo began about 1250 and lasted until 1517.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does her card do to the poster's claim?
+        options:
+          - { id: against, text: "It shows at least one thing went on after 1258.", correct: true, feedback: "Yes. A state that was there before and after is evidence that not everything ended." }
+          - { id: proves, text: "It proves that nothing at all changed in 1258.", feedback: "One thing carrying on does not show that all things did." }
+          - { id: nothing, text: "It has no bearing, since Cairo is far from Baghdad.", feedback: "The poster says everything ended, so any place counts." }
+        unsure: "What would one example do to a claim about everything?"
+        hint: "Compare the dates on the card with the year on the poster."
+
+  - id: read
+    title: Two columns
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Some things did change. The Abbasid caliphate in Baghdad ended in 1258. A Mongol dynasty came to rule Persia and Mesopotamia, and Baghdad later became a provincial centre under it. In time some Mongol rulers became Muslim. Under Ghazan, the Encyclopaedia of Islam says, Islam was recognised as the state religion, and mosques, schools and charitable endowments were founded around his capital, Tabriz.
+
+          Some things carried on. The Mamluks kept ruling Egypt and Syria. In 1261, in Rajab 659 AH, an Abbasid was again given the title of caliph, this time in Cairo, after a gap that al-Suyuti counts as three and a half years. Yet the record says these caliphs had no worldly power: the sultan installed and removed them.
+
+          So one story can hold both. The title carried on, and the power did not.
+      - type: gloss
+        term: change
+      - type: gloss
+        term: continuity
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: "The museum's records on the caliphates, the Ilkhanate, Ghazan and the Mamluks give these facts. The count of three and a half years is al-Suyuti's. The records are drafts and have not been checked by a historian."
+      - type: source
+        ref: "q:49:13"
+        teach_heading: What this verse says
+        teach: |
+          It speaks to all mankind. It says Allah created them male and female and made them nations and tribes so that they may know one another. The noblest of them in the sight of Allah is the best in conduct, and Allah is Knower, Aware.
+        applies: |
+          We cite it for one limit: the measure of nobility it gives is conduct, not nation or tribe. It does not say who was right in these wars.
+      - type: example
+        title: "A worked example: one claim, checked"
+        setup: "Claim: the caliphate simply carried on as before."
+        moves:
+          - { label: What carried on, text: "The title of caliph, held by an Abbasid line in Cairo from 1261." }
+          - { label: What changed, text: "The city, and the power: the sultan stood above the caliph." }
+          - { label: Verdict on the claim, text: "Only partly true. Say which part." }
+
+  - id: try
+    title: Sort with evidence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Change or continuity?
+        categories:
+          - { id: change, label: Change }
+          - { id: cont, label: Continuity }
+        items:
+          - { id: i1, text: "The caliphate in Baghdad ended.", category: change, feedback: "It was there before 1258 and not afterwards." }
+          - { id: i2, text: "Mamluk rule in Egypt went on.", category: cont, feedback: "It began about 1250 and lasted to 1517." }
+          - { id: i3, text: "A Mongol ruler made Islam the state religion in his realm.", category: change, feedback: "The record reports this for the reign of Ghazan, well after 1258." }
+          - { id: i4, text: "The title of caliph stayed in the Abbasid family.", category: cont, feedback: "The title and the family carried on, though the city and the power had changed." }
+        hint: "Ask whether the thing existed before and went on afterwards."
+
+  - id: repair
+    title: Look for what went on
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A dramatic year can make everything look ended. A good habit is to ask two questions of any claim: what was there before, and is it still there afterwards? Then give the evidence.
+      - type: choice
+        id: habit
+        evidence: guided
+        prompt: A friend says, "After 1258 there were no more caliphs." What is the best reply?
+        options:
+          - { id: cairo, text: "In 1261 an Abbasid was made caliph in Cairo.", correct: true, feedback: "Yes. There was a gap, then a line in Cairo, without worldly power." }
+          - { id: baghdad, text: "The caliph kept ruling from Baghdad as before.", feedback: "The last caliph of Baghdad was killed in 1258." }
+          - { id: agree, text: "That is right, and no one claimed the title again.", feedback: "The title was given again three and a half years later, by al-Suyuti's count." }
+        unsure: "What did the lesson say happened in Cairo?"
+        hint: "Think about where the title went."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented town had a flood. The old bridge was lost. The weekly market met again the next month, on higher ground.
+      - type: choice
+        id: town
+        evidence: independent
+        prompt: Which summary is fairest?
+        options:
+          - { id: both, text: "The bridge was lost, and the market carried on elsewhere.", correct: true, feedback: "Yes. It names one change and one continuity, and what changed about the market." }
+          - { id: end, text: "The flood ended the life of the town for good.", feedback: "A market met again, so this goes too far." }
+          - { id: same, text: "Nothing changed, since the market still met.", feedback: "The bridge was lost and the market moved." }
+        unsure: "Which sentence fits all three facts?"
+        hint: "Test each summary against every fact in the story."
+        retry:
+          prompt: "Another invented case: a school building burned down, and its classes now meet in a hall with the same teachers. Which summary is fairest?"
+          options:
+            - { id: both, text: "The building was lost; the classes go on elsewhere.", correct: true, feedback: "Yes. Both sides of the story are kept." }
+            - { id: end, text: "The school and all its teaching came to an end.", feedback: "Classes still meet with the same teachers." }
+            - { id: same, text: "All is as before, so nothing needs to be said.", feedback: "The building is gone and the place has changed." }
+
+recall:
+  - { id: ih-g09.u5.l4.r1, q: "Give one change and one continuity after 1258.", a: "For example: the caliphate in Baghdad ended (change); Mamluk rule in Egypt and Syria went on (continuity)." }
+  - { id: ih-g09.u5.l4.r2, q: "How much power did the caliphs in Cairo have?", a: "The record says they had no worldly power; the sultan installed and removed them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed Change and Continuity. Place these: the Baghdad caliphate ended; Mamluk rule in Egypt went on; an Abbasid held the caliph's title in Cairo; Ghazan made Islam the state religion. Under each, write one piece of evidence. Circle any item that belongs partly to both and say why.

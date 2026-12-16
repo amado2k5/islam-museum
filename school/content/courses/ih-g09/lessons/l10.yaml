@@ -1,0 +1,130 @@
+id: ih-g09.u3.l10
+unit: ih-g09.u3
+number: 10
+slug: bought-and-trained-to-serve
+title: A word with a hard past
+question: What was the Mamluk system?
+outcome:
+  id: ih-g09.u3.o10
+  can: explain the word Mamluk from the records' examples without making slavery sound good
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mamluk, term: mamluk, plain: "in these records, a soldier who had been bought as a slave and served a master" }
+  - { id: sultan, term: sultan, plain: "a ruler who holds the power to govern" }
+  - { id: romanticise, term: romanticise, plain: "to make something hard sound exciting or good" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two ways to tell it
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. A poster says, "Slave soldiers had a lucky start: they could become kings!" A classmate asks what is missing from the poster.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading on, what is most clearly missing?
+        options:
+          - { id: bought, text: "That being bought and owned by another person is a serious harm.", correct: true, feedback: "Yes. A later rise in rank does not remove what being bought meant." }
+          - { id: names, text: "The names of every soldier who later became a king.", feedback: "Names would add detail. They would not change the word \"lucky\"." }
+          - { id: dates, text: "The exact year when each soldier first arrived.", feedback: "Dates matter, but the word \"lucky\" is a bigger gap." }
+        unsure: "Look at the word \"lucky\". Lucky compared with what?"
+        hint: "Which word in the poster gives a feeling, not a fact?"
+
+  - id: read
+    title: Three lives in the records
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A *mamluk*, as these records use the word, was a soldier who had been bought as a slave and served a master. Some rose very high. The state called the Mamluk Sultanate ruled Egypt, Syria and the Hijaz from about 1250 to 1517 CE, from Cairo. A *sultan* headed it.
+      - type: gloss
+        term: mamluk
+      - type: gloss
+        term: sultan
+      - type: text
+        text: |
+          Baybars is one example. The museum's record calls him a Kipchak Turkish slave soldier. An officer bought him. Later he became one of the mamluks of the Ayyubid ruler al-Salih, and a leading man of a group called the Bahriyya. In 658 AH he took the sultanate, after the ruler before him, Qutuz, was killed.
+
+          In India, Iltutmish was bought as a slave boy, later freed, and became ruler of Delhi in 1211 CE.
+      - type: example
+        title: A worked example, using our own steps
+        setup: "Explain Baybars in three honest sentences."
+        moves:
+          - { label: Say his start, text: "He was bought as a slave and served as a soldier." }
+          - { label: Say his rise, text: "He took the sultanate in 658 AH, after Qutuz was killed." }
+          - { label: Keep the limit, text: "One rise tells us nothing about most people bought this way." }
+      - type: text
+        text: |
+          In our own words: to *romanticise* is to tell only the rise. These two famous lives do not show what life was like for most. The records used here do not describe it.
+      - type: gloss
+        term: romanticise
+      - type: more
+        title: A state with two parts
+        source: "w:museum-records"
+        text: |
+          The museum's record says the Mamluk Sultanate's rulers came first from the Bahri mamluks and then from the Burji mamluks.
+      - type: safety
+        title: If this is hard to read
+        text: |
+          Slavery is a painful subject. If it upsets you, or if you know of anyone being treated as owned or forced to work, tell a trusted adult.
+
+  - id: try
+    title: Sort the sentences
+    minutes: 5
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: "Sort each sentence about the lesson's records."
+        categories:
+          - { id: shown, label: "The lesson's records show it" }
+          - { id: beyond, label: "Goes beyond them" }
+        items:
+          - { id: bought, text: "Baybars was bought, and later became a sultan.", category: shown, feedback: "The record says both." }
+          - { id: freed, text: "Iltutmish was freed by the man who had bought him.", category: shown, feedback: "The record of Iltutmish says he was bought and freed." }
+          - { id: all, text: "Every soldier who was bought rose to be a ruler.", category: beyond, feedback: "Two famous lives cannot show what happened to everyone." }
+          - { id: happy, text: "Being bought was a welcome start for the boys concerned.", category: beyond, feedback: "Nothing in the lesson reports how they felt." }
+        hint: "Ask whether the sentence is about a named person or about everyone, and about feelings or events."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented museum label says, "These brave slave soldiers had a wonderful career ladder."
+      - type: choice
+        id: label
+        evidence: independent
+        prompt: Which rewrite fits the lesson?
+        options:
+          - { id: fair, text: "Some soldiers bought as slaves rose to command, and a few to rule.", correct: true, feedback: "Yes. It states the rise and keeps the slavery, without praise words." }
+          - { id: soft, text: "Young recruits joined an army that offered them a bright future.", feedback: "\"Recruits\" and \"offered\" hide that they were bought." }
+          - { id: none, text: "No soldier bought as a slave could ever hold any power.", feedback: "Baybars and Iltutmish show that some did hold power." }
+        reason:
+          prompt: Why does the rewrite say "some" and "a few"?
+          options:
+            - { id: scope, text: "The records name particular people, not the fate of all.", correct: true, feedback: "Yes. The words keep the claim as wide as the evidence." }
+            - { id: polite, text: "It sounds more polite than giving a clear statement.", feedback: "The words are about how many, not about manners." }
+        unsure: "Which rewrite keeps both the slavery and the rise?"
+        hint: "Check each rewrite for words that praise and words that hide."
+        retry:
+          prompt: "Another invented label says, \"A lucky boy was sold, and his adventure began.\" Which is the better rewrite?"
+          options:
+            - { id: plain, text: "A boy was sold as a slave; some such boys later served as soldiers.", correct: true, feedback: "Yes. It reports the sale and claims no luck or adventure." }
+            - { id: cheer, text: "A boy set off on a journey that would make him great.", feedback: "This drops the sale and promises a result for him." }
+            - { id: deny, text: "No boy who was sold ever went on to serve as a soldier.", feedback: "Records of mamluks show that bought people did serve as soldiers." }
+
+recall:
+  - { id: ih-g09.u3.l10.r1, q: "What does mamluk mean in this lesson?", a: "A soldier who had been bought as a slave and served a master." }
+  - { id: ih-g09.u3.l10.r2, q: "Why can one famous rise not show what most bought soldiers experienced?", a: "It is one life. The records used here do not describe what happened to most." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two columns: "what the record says" and "what it does not say". Put under them: Baybars was bought; Baybars became sultan; how he felt about being bought; what happened to other bought boys. Then write one fair sentence.

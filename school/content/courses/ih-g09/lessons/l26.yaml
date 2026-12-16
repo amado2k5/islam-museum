@@ -1,0 +1,143 @@
+id: ih-g09.u7.l26
+unit: ih-g09.u7
+number: 26
+slug: one-traveller-one-witness
+title: One traveller, one witness
+question: What did Ibn Battuta report?
+outcome:
+  id: ih-g09.u7.o26
+  can: report what a traveller is said to have seen and say what one witness cannot settle
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: witness, term: witness, plain: "someone who tells what they saw or heard" }
+  - { id: rihla, term: Rihla, plain: "the name of Ibn Battuta's book about his travels" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A man who travelled far
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two pupils argue. One says, "He was there, so his book settles it." The other says, "He is only one person."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can one visitor tell us about a place?
+        options:
+          - { id: part, text: "What he noticed during his visit, as it was later told.", correct: true, feedback: "That is a fair start. It is real evidence with limits." }
+          - { id: whole, text: "Everything about the place, since he went there himself.", feedback: "A visit covers some places, some people and some days." }
+          - { id: nothing, text: "Nothing useful, since one person can make mistakes.", feedback: "A possible mistake is a reason to check, not to throw it away." }
+        unsure: "Think of one day you saw something. What did you miss?"
+        hint: "Ask what a visitor can and cannot see."
+
+  - id: read
+    title: The traveller and his book
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The museum's record says Ibn Battuta was born at Tangier in 703 AH (1304 CE). He set out for the pilgrimage in 725 AH (1325 CE) and travelled for many years, reaching India and China.
+
+          Later the sultan Abu Inan ordered the journeys written down. Ibn Battuta dictated them, and Ibn Juzayy edited the book, called the *Rihla*. The writing was finished in 756 AH.
+
+          Some people of his time accused him of lying. The record says that Ibn Marzuq cleared him.
+      - type: gloss
+        term: rihla
+      - type: text
+        text: |
+          On Sumatra, according to the museum's record, he found Pase a flourishing coastal country. Its ruler, called the king of the port, sent out his own trading ships. Ibn Battuta saw one of those ships in the harbour of Quanzhou, in South China.
+
+          The record's source also says the court was modelled on the Muslim courts of India, and that the ruler took a great interest in learning.
+      - type: gloss
+        term: witness
+      - type: more
+        title: An old answer to doubt
+        source: "w:museum-records"
+        text: |
+          The record says that when Ibn Khaldun raised Ibn Battuta's reports with a ruler's vizier, the vizier warned him not to deny what he had not seen of the ways of states. A vizier is a chief minister.
+      - type: example
+        title: A worked example
+        setup: "Report: a ship of the ruler of Pase was in the harbour of Quanzhou."
+        moves:
+          - { label: Who, text: "Ibn Battuta, one witness." }
+          - { label: What it supports, text: "At least one of the ruler's ships reached China." }
+          - { label: What it does not give, text: "How many ships there were, or how often they sailed." }
+
+  - id: try
+    title: How far does it reach?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: reach
+        evidence: guided
+        prompt: Does the report about Pase say this, or does it go further?
+        categories:
+          - { id: said, label: "In the report" }
+          - { id: further, label: "Goes further" }
+        items:
+          - { id: i1, text: "The ruler sent out trading ships.", category: said, feedback: "The record gives this as what he found." }
+          - { id: i2, text: "Every family on the coast lived by trade.", category: further, feedback: "A ruler's ships say nothing about every family." }
+          - { id: i3, text: "He saw a ship of the ruler in China.", category: said, feedback: "This is part of the report." }
+          - { id: i4, text: "Pase was the richest port in the world.", category: further, feedback: "The report says flourishing. It makes no ranking." }
+        hint: "Look for words such as every, always or most."
+
+  - id: repair
+    title: Doubt is not rejection
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "People accused him, so ignore the book" goes too far the other way. A careful reader keeps the report, says who it comes from and looks for other evidence beside it.
+      - type: choice
+        id: accused
+        evidence: guided
+        prompt: A friend says, "Some called him a liar, so nothing in the book counts." What is the best reply?
+        options:
+          - { id: check, text: "Keep each report, name him and look for other evidence.", correct: true, feedback: "Yes. You weigh it instead of accepting or dropping it all." }
+          - { id: trust, text: "Accept it all, because someone defended him.", feedback: "A defence matters, but it does not check every detail." }
+          - { id: drop, text: "Agree, since one complaint spoils a whole book.", feedback: "A complaint is a reason to check, and the record also reports a defence." }
+        unsure: "What did the record say besides the accusation?"
+        hint: "Think of a way between believing all and believing none."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented sailor's book says, "In the port of Lamar, I saw cloth from three lands." The book was written down years after the voyage.
+      - type: choice
+        id: sailor
+        evidence: independent
+        prompt: Which sentence uses this report best?
+        options:
+          - { id: one, text: "One sailor, writing later, says he saw such cloth there.", correct: true, feedback: "Yes. It names the witness and the delay." }
+          - { id: always, text: "The port of Lamar traded cloth from three lands every year.", feedback: "He reports what he saw. Every year is more than that." }
+          - { id: false, text: "Because he wrote years later, there was no cloth there.", feedback: "A delay can blur details. It does not show the thing never happened." }
+        reason:
+          prompt: What would add the most to his report?
+          options:
+            - { id: other, text: "Evidence that does not come from his book.", correct: true, feedback: "Yes. Something separate can support or question it." }
+            - { id: copy, text: "A second copy of the same book.", feedback: "A copy repeats the same witness." }
+            - { id: vivid, text: "A more colourful telling of the same visit.", feedback: "Colour adds no new evidence." }
+        unsure: "Who is speaking, and when was it written?"
+        hint: "Say whose report it is before you say what it shows."
+        retry:
+          prompt: "Another one. An invented guest writes, \"The ruler of Sel fed me well and loved learning.\" Which is best?"
+          options:
+            - { id: one, text: "A guest reports a generous ruler who valued learning.", correct: true, feedback: "Yes. It stays a guest's report." }
+            - { id: all, text: "The ruler of Sel was generous to all his people.", feedback: "A guest saw how he was treated, not how all were." }
+            - { id: false, text: "A guest who was fed cannot be telling the truth.", feedback: "Kind treatment may shape a view, but it does not make it false." }
+
+recall:
+  - { id: ih-g09.u7.l26.r1, q: "Name two things the record says Ibn Battuta found or saw.", a: "Any two: Pase flourishing; its ruler sending trading ships; one of those ships at Quanzhou." }
+  - { id: ih-g09.u7.l26.r2, q: "Why is one witness not enough to settle everything?", a: "A witness saw only some places and days, the book was written down later, and details need other evidence beside them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write this claim: "The ruler of Pase sent out trading ships." Under it write three lines: who says so, when the book was finished (756 AH), and one question the report does not answer.

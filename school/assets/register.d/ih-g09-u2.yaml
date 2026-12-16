@@ -1,0 +1,40 @@
+# Islamic History 9, unit 2 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ih-g09-u2-timeline
+    kind: diagram
+    file: ih-g09-u2-timeline.svg
+    status: original
+    title: Five Seljuk-age dates
+    concept: "A short timeline of the unit, with Hijri years and converted or recorded CE years."
+    alt_before: "A vertical timeline of five dated points, from 429 AH to 484 AH: a sermon at Nishapur, Tughril Beg entering Baghdad, the Nizamiyya school completed, the battle of Manzikert and al-Ghazali's appointment."
+    text_equivalent:
+      - "429 AH, about 1038 CE: Tughril Beg is named in the sermon at Nishapur."
+      - "447 AH, about 1055 CE: Tughril Beg enters Baghdad."
+      - "459 AH, about 1067 CE: the Nizamiyya school in Baghdad is completed."
+      - "463 AH, about 1071 CE: the battle of Manzikert, under Alp Arslan."
+      - "484 AH, 1091 CE: al-Ghazali is appointed to teach at the Nizamiyya."
+      - "A note says the gaps between points are not to scale."
+    caption: "A teaching timeline from the museum's records. The gaps are not to scale."
+    misconception: "That these five points are the whole story, or that the gaps show how long passed between them."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026, from dates in the museum's records. No person is depicted."
+    reviewer: "Pending: a historian to check the dates; a teacher to check it at phone width."
+    used_in: [ih-g09.u2, ih-g09.u2.l8]
+  - id: ih-g09-u2-cities
+    kind: map
+    file: ih-g09-u2-cities.svg
+    status: original
+    title: Konya, Baghdad and Isfahan
+    concept: "Three cities placed from their coordinates, with no borders or routes."
+    alt_before: "A sketch map with three dots. Konya is furthest west and north. Baghdad is to its east and lower down. Isfahan is furthest east. No borders or routes are drawn."
+    text_equivalent:
+      - "Konya, marked Rum branch, is the dot furthest west and furthest north."
+      - "Baghdad, marked the caliph, is to the east and south of Konya."
+      - "Isfahan, marked a capital, is the dot furthest east, a little south of Baghdad."
+      - "An arrow shows north. A note says: not to scale, with no borders and no routes."
+    caption: "A sketch, not to scale. It shows no borders and no routes."
+    misconception: "That the three dots mark the edges of Seljuk rule. The record names a much wider area."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026, from coordinates in the museum's place records. No person is depicted."
+    reviewer: "Pending: a historian to check the points and labels; a teacher to check it at phone width."
+    used_in: [ih-g09.u2.l5]

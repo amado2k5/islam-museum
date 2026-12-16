@@ -1,0 +1,146 @@
+id: ih-g09.u4.l14
+unit: ih-g09.u4
+number: 14
+slug: baghdad-1258
+title: Baghdad, 1258
+question: What happened at Baghdad in 1258?
+outcome:
+  id: ih-g09.u4.o14
+  can: say briefly what happened at Baghdad in 1258 and name the accounts behind each part
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: caliph, term: caliph, plain: "the title of the head of the Muslim community, held here by the Abbasid family" }
+  - { id: sack, term: sack, plain: "the violent taking and plundering of a city" }
+sources: ["w:museum-records", "q:3:140"]
+
+steps:
+  - id: open
+    title: One sentence on a wall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A poster in a school corridor says, "In 1258 everything in Baghdad ended." Omar is asked to check it before it stays on the wall.
+      - type: safety
+        title: A hard event
+        text: "This lesson mentions killing and loss. It does not describe them in detail. If reading it upsets you, stop and tell a trusted adult."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you check first in the poster's sentence?
+        options:
+          - { id: what, text: "What exactly the accounts say ended, and when.", correct: true, feedback: "Good. The word everything is wide. The accounts speak of particular things." }
+          - { id: font, text: "Whether the sentence is large enough to read.", feedback: "That helps a reader, but it does not test whether it is true." }
+          - { id: agree, text: "Whether many pupils already agree with it.", feedback: "Agreement does not show what happened. Look for accounts." }
+        unsure: "Which word in the sentence claims the most?"
+        hint: "Ask which word would need the most evidence."
+
+  - id: read
+    title: What the accounts say
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          In 656 AH an army led by Hulagu, also spelled Hulegu, took Baghdad. The museum's records call it a Mongol or Tatar army. The Abbasid *caliph* al-Musta'sim was killed, and many people died. The city was *sacked*.
+
+          The Encyclopaedia of Islam says the caliph surrendered without conditions on 10 February 1258. Al-Suyuti says the army entered on the day of Ashura, earlier that Hijri year. Ibn Khaldun says the plunder lasted days and that books of learning kept in the treasuries were thrown into the Tigris.
+      - type: source
+        ref: "w:museum-records"
+        teach: "Al-Suyuti, as the record reports him, says the world then had no caliph until one was set up in Egypt in Rajab 659 AH, three and a half years later."
+        applies: "Our own use: this shows that one office returned in another city. It does not show what every person in Baghdad lost or kept."
+      - type: source
+        ref: "q:3:140"
+        teach: "The verse tells its hearers that if a blow has struck them, a like blow has struck the disbelieving people. God causes such turns of fortune to follow one another among people, so that God may know those who believe and may choose witnesses from among them. It adds that God does not love wrongdoers."
+        applies: "Our own use: a reminder that fortunes change. The verse does not mention Baghdad, and we do not use it to judge either side."
+      - type: gloss
+        term: caliph
+      - type: gloss
+        term: sack
+      - type: figure
+        asset: ih-g09-u4-places
+      - type: example
+        title: A worked example
+        setup: "You want a fair sentence about the date."
+        moves:
+          - { label: State the event, text: "Baghdad was taken in 656 AH, 1258 CE." }
+          - { label: Name the account, text: "The Encyclopaedia of Islam gives 10 February 1258 for the surrender." }
+          - { label: Keep a difference, text: "Al-Suyuti names an earlier day for the army's entry." }
+
+  - id: try
+    title: Match the statement to its account
+    minutes: 5
+    blocks:
+      - type: sort
+        id: whose
+        evidence: guided
+        prompt: Which account, as the lesson reports it, says each thing?
+        categories:
+          - { id: ei, label: "Encyclopaedia of Islam" }
+          - { id: suy, label: "Al-Suyuti" }
+          - { id: ikh, label: "Ibn Khaldun" }
+        items:
+          - { id: i1, text: "The surrender was on 10 February 1258.", category: ei, feedback: "This is the encyclopedia's date for the surrender." }
+          - { id: i2, text: "The army entered on the day of Ashura.", category: suy, feedback: "This is al-Suyuti's day." }
+          - { id: i3, text: "Books were thrown into the Tigris.", category: ikh, feedback: "This is in Ibn Khaldun's account." }
+          - { id: i4, text: "A caliph was set up in Egypt in 659 AH.", category: suy, feedback: "Al-Suyuti dates the new caliphate in Egypt to Rajab 659 AH." }
+        hint: "Look back at the reading and find the name beside each statement."
+        unsure: "Three names appear in the reading. Which sentence sits next to each?"
+
+  - id: repair
+    title: Not everything ended
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The poster says everything ended. The accounts report a terrible loss and the end of the caliphate in Baghdad. They also report that a caliph was later set up in Egypt. One wide word can hide what came after.
+      - type: choice
+        id: rewrite
+        evidence: guided
+        prompt: Which new poster sentence fits what the lesson reports?
+        options:
+          - { id: fit, text: "In 1258 the caliph in Baghdad was killed and the city sacked.", correct: true, feedback: "Yes. It states the event and claims no more than the accounts do." }
+          - { id: all, text: "In 1258 all learning everywhere came to an end.", feedback: "Books in one city's treasuries are not all learning everywhere." }
+          - { id: none, text: "In 1258 nothing important changed in Baghdad.", feedback: "The accounts report heavy loss and the end of a caliphate there." }
+        unsure: "Which sentence stays inside what was reported?"
+        hint: "Check where each sentence draws its limits."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case: a flood damaged a town's archive. One note says many records were lost. Another says copies of some were later found in a neighbouring town.
+      - type: choice
+        id: archive
+        evidence: independent
+        prompt: Which summary is fairest?
+        options:
+          - { id: both, text: "Many records were lost; copies of some were later found.", correct: true, feedback: "Yes. It keeps the loss and what survived, without enlarging either." }
+          - { id: all, text: "Every record was lost, so nothing is known about the town.", feedback: "The second note says some copies were found." }
+          - { id: little, text: "The flood did little harm, since copies were later found.", feedback: "The first note says many records were lost." }
+        reason:
+          prompt: What does the fairest summary do?
+          options:
+            - { id: keeps, text: "It keeps both notes and their limits.", correct: true, feedback: "Yes. It uses some and many as the notes do." }
+            - { id: picks, text: "It picks the note that sounds most serious.", feedback: "Choosing by how serious it sounds drops evidence." }
+            - { id: mixes, text: "It turns the two notes into one stronger claim.", feedback: "Making a claim stronger adds what no note said." }
+        unsure: "What would a reader miss if one note were left out?"
+        hint: "Check that each word such as every or little is in a note."
+        retry:
+          prompt: "Another one. A fire closed a workshop. One note says it closed for a year. Another says two of its workers opened a stall meanwhile. Which summary is fair?"
+          options:
+            - { id: both, text: "It closed for a year, while two workers ran a stall.", correct: true, feedback: "Yes. Both notes are kept as they are." }
+            - { id: end, text: "The fire ended all work by everyone at the workshop.", feedback: "Two workers opened a stall, so not all work ended." }
+            - { id: nil, text: "The fire changed nothing, as the workers kept working.", feedback: "The workshop was closed for a year." }
+
+recall:
+  - { id: ih-g09.u4.l14.r1, q: "What happened to the caliph al-Musta'sim and to Baghdad in 656 AH?", a: "Hulagu's army took the city, the caliph was killed, many people died and the city was sacked." }
+  - { id: ih-g09.u4.l14.r2, q: "Which date does the Encyclopaedia of Islam give for the caliph's surrender?", a: "10 February 1258. Al-Suyuti names an earlier day, Ashura, for the army's entry." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns headed Encyclopaedia of Islam, Al-Suyuti and Ibn Khaldun. Write under each one thing the lesson says it reports. Then write one sentence that replaces the poster "In 1258 everything in Baghdad ended" without claiming too much.

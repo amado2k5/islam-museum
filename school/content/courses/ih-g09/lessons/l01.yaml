@@ -1,0 +1,133 @@
+id: ih-g09.u1.l1
+unit: ih-g09.u1
+number: 1
+slug: reading-a-date
+title: A date with its labels
+question: What can a date tell you, and how sure is it?
+outcome:
+  id: ih-g09.u1.o1
+  can: read a date with its year, its calendar and its source, and say how sure it is
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: calendar, term: calendar, plain: "a system for counting days and years from a starting point" }
+  - { id: precision, term: precision, plain: "how exact a date is: a day, a month or only a year" }
+  - { id: converted, term: converted, plain: "worked out from a date in another calendar" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Four digits on a card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Leena finds a card in her study folder. It says only "459: a school in Baghdad was finished." She reads 459 as a year of the calendar she uses every day.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Leena find out before she places 459 on a timeline?
+        options:
+          - { id: calendar, text: Which calendar counts the number., correct: true, feedback: "Yes. The same number points to different years in different calendars, so the calendar comes first." }
+          - { id: length, text: How long the school stayed open., feedback: "That is a good later question. It does not tell you where the year 459 belongs." }
+          - { id: size, text: How many pupils studied in the school., feedback: "A count of pupils would not tell you which calendar the number comes from." }
+        unsure: "Think of two calendars that start counting from different moments."
+        hint: "Ask what a year number is counted from."
+  - id: read
+    title: Year, calendar, source
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A date is more than a number. Read it with three labels.
+
+          First, the *calendar*. This course uses two. AH counts years from the Hijrah, the move of Prophet Muhammad from Makkah to Madinah. CE is the calendar widely used today. Second, the *precision*: does the date give a day, a month or only a year? Third, the source: who says so?
+
+          Here is the case. The museum's record says the Nizamiyya school in Baghdad was completed in 459 AH, and it cites the historian al-Suyuti. It also gives about 1067 CE. That second year was *converted* by calculation, and the record marks it as approximate.
+
+          So Leena's 459 is an AH year. Read it as CE, and the school would land about six centuries too early.
+      - type: gloss
+        term: calendar
+      - type: gloss
+        term: precision
+      - type: gloss
+        term: converted
+      - type: figure
+        asset: ih-g09-u1-date-card
+      - type: example
+        title: "A worked example: reading a date in full"
+        setup: "The museum's record says Alp Arslan was killed, and gives Saturday 10 Rabi al-Awwal 465 AH."
+        moves:
+          - { label: Year and calendar, text: "465, counted in AH. The record also gives a converted CE date." }
+          - { label: Precision, text: "A day is given, so this is more exact than a year alone." }
+          - { label: How sure, text: "The record labels it as handed down by tradition. An exact-looking day still needs its source." }
+      - type: more
+        title: A date that started in the other calendar
+        source: "w:museum-records"
+        text: |
+          The record of Ibn Battuta's setting out for the pilgrimage takes 1325 CE from the Encyclopaedia Britannica. There the AH year, 725, is the converted one.
+  - id: try
+    title: Label the card
+    minutes: 4
+    blocks:
+      - type: sort
+        id: labels
+        evidence: guided
+        prompt: "A card reads: \"Nizamiyya completed, 459 AH, from al-Suyuti.\" Which label does each part give?"
+        categories:
+          - { id: cal, label: Calendar }
+          - { id: prec, label: Precision }
+          - { id: src, label: Source }
+        items:
+          - { id: i1, text: "The letters AH", category: cal, feedback: "They tell you what the number is counted from." }
+          - { id: i2, text: "Only a year is given, with no month or day.", category: prec, feedback: "This is about how exact the date is." }
+          - { id: i3, text: "\"From al-Suyuti\"", category: src, feedback: "This says who reports the date, so a reader can check it." }
+        hint: "For each part ask: does it say what is counted, how exactly, or by whom?"
+  - id: repair
+    title: Exact is not the same as sure
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A full day with a month and year can look certain. The detail shows what is claimed. It does not show how well it is supported.
+      - type: choice
+        id: exact
+        evidence: guided
+        prompt: One invented note gives a day, a month and a year but names nobody. Another gives only a year and names its source. What can you say?
+        options:
+          - { id: check, text: "The second can be traced, though it is less exact.", correct: true, feedback: "Yes. Precision and support are two separate things." }
+          - { id: first, text: "The first is surer, because it gives more detail.", feedback: "Detail is what is claimed. Nothing shows where it came from." }
+          - { id: neither, text: "Neither is any use until both give a day.", feedback: "A year with a source is already useful. Say that it is only a year." }
+        unsure: "Which note lets you go and look somewhere?"
+        hint: "Ask two separate questions: how exact, and who says so."
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented school display has a label: "The first lesson was held in 1203." It gives no calendar and no source.
+      - type: choice
+        id: display
+        evidence: independent
+        prompt: What should be added first so a visitor can read this date properly?
+        options:
+          - { id: add, text: The calendar and who reports it., correct: true, feedback: "Yes. Now the visitor knows what the number counts and where to check it." }
+          - { id: day, text: "A day and a month, to look exact.", feedback: "Invented detail would make the label worse. Add only what a source gives." }
+          - { id: bold, text: Larger print for the year., feedback: "Print size changes how it looks, not what it means." }
+        unsure: "Which questions from this lesson does the label leave open?"
+        hint: "Run the three labels over it: calendar, precision, source."
+        retry:
+          prompt: "Another label reads: \"Built about 800, says the guide.\" No calendar is named. What is the most important gap?"
+          options:
+            - { id: cal, text: "Which calendar 800 is counted in.", correct: true, feedback: "Yes. \"About\" gives the precision and the guide is named, but the calendar is missing." }
+            - { id: about, text: "The word \"about\" should be deleted.", feedback: "That word honestly shows the number is not exact." }
+            - { id: colour, text: "The colour of the label is not given.", feedback: "That tells you nothing about the date." }
+recall:
+  - { id: ih-g09.u1.l1.r1, q: "Which three labels should you read with a year number?", a: "Its calendar, its precision and its source." }
+  - { id: ih-g09.u1.l1.r2, q: "What does it mean that a year is converted?", a: "It was worked out from a date in another calendar, not given directly by the source." }
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes headed Calendar, Precision and Source. Write this card above them: "Alp Arslan killed, Saturday 10 Rabi al-Awwal 465 AH." Fill each box with what the card says. Where the card says nothing, write "not given". Then add one question you would ask next.

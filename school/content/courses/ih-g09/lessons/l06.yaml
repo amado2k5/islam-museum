@@ -1,0 +1,181 @@
+id: ih-g09.u2.l6
+unit: ih-g09.u2
+number: 6
+slug: sultan-and-caliph
+title: Sultan and caliph
+question: What changed when Tughril Beg came to Baghdad?
+outcome:
+  id: ih-g09.u2.o6
+  can: explain that caliph and sultan were two roles, and compare what named accounts say about them
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: caliph, term: caliph, plain: "the head of the Abbasid dynasty at Baghdad, whose name carried great standing" }
+  - { id: sultan, term: sultan, plain: "a title for a ruler who holds power, with armies and government" }
+  - { id: khutbah, term: khutbah, plain: "the sermon at the Friday prayer, where a ruler could be named" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A new caliph?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim reads that Tughril Beg entered Baghdad with power. He writes in his notes: "So Tughril Beg became the new caliph."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you predict the accounts will show?
+        options:
+          - id: two
+            text: The caliph stayed, and Tughril Beg took another role beside him.
+            correct: true
+            feedback: "That is what the account below says. Look for two different names doing two different things."
+          - id: gone
+            text: The caliph was removed, and Tughril Beg sat in his place.
+            feedback: "Keep this as a prediction and check it. Look for what the caliph does in the account."
+          - id: nothing
+            text: Nothing changed, because power in Baghdad stayed as before.
+            feedback: "Check this too. Look for whose influence ended."
+        unsure: "Think about who gives a title and who receives it."
+        hint: "Watch for who does the welcoming."
+
+  - id: read
+    title: Two roles
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: caliph
+      - type: gloss
+        term: sultan
+      - type: text
+        text: |
+          Before Tughril Beg came, the Abbasid *caliphs* still sat in Baghdad. The museum's record, following the Encyclopaedia of Islam, says that from about 334 AH (945) they mostly kept only a nominal (in name) leadership, while real power lay with other ruling families. In Baghdad that power was held by the Buyids, a Shi'i dynasty.
+      - type: text
+        text: |
+          The record cites the modern historian al-Salabi. In 447 AH (about 1055, a converted year) Tughril Beg ended the Buyid influence in Baghdad. The caliph al-Qa'im received him with great honour, robed him, seated him beside himself and gave him the title *Sultan* Rukn al-Din. The caliph ordered Tughril's name to be put on the coins and mentioned in the *khutbah* of the mosques.
+      - type: gloss
+        term: khutbah
+      - type: text
+        text: |
+          The same account says the two houses then married into each other. The caliph married a daughter of Tughril's brother Chaghri in 448 AH, and Tughril married a daughter of the caliph in 454 AH.
+      - type: compare
+        title: Who does what, in al-Salabi's account
+        columns: [Caliph al-Qa'im, Sultan Tughril Beg]
+        rows:
+          - label: Title
+            cells: ["Caliph of the Abbasid house", "Given the title Sultan Rukn al-Din"]
+          - label: In 447 AH
+            cells: ["Receives, honours and names the ruler", "Ends Buyid influence and enters Baghdad"]
+          - label: In the khutbah
+            cells: ["Orders the new name to be mentioned", "Has his name mentioned and struck on coins"]
+      - type: text
+        text: |
+          A second account does not fit neatly. Al-Suyuti, a later scholar, quotes al-Dhahabi: Tughril's successor, Alp Arslan, was the first to be mentioned as sultan on the pulpits of Baghdad. We keep both accounts with their names. These records alone do not settle it.
+      - type: example
+        title: A worked example
+        setup: "Claim: \"Tughril Beg was given his title by the caliph.\""
+        moves:
+          - { label: Find, text: "Al-Salabi's account says the caliph gave the title Sultan Rukn al-Din." }
+          - { label: Name, text: "Write \"al-Salabi says\", so a reader knows whose account it is." }
+          - { label: Check, text: "Note that al-Dhahabi's words about pulpits point another way." }
+      - type: more
+        title: Whose words these are
+        text: "Al-Salabi is a modern historian. Al-Suyuti and al-Dhahabi wrote much earlier than him, though after these events. The museum's record reports each of them. The school did not open their books."
+        source: "w:museum-records"
+
+  - id: try
+    title: Whose act?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: In al-Salabi's account, who does each thing?
+        categories:
+          - { id: c, label: The caliph }
+          - { id: s, label: Tughril Beg }
+        items:
+          - { id: a, text: "Gives a title.", category: c, feedback: "Al-Qa'im gives the title Sultan Rukn al-Din." }
+          - { id: b, text: "Ends the influence of the Buyids.", category: s, feedback: "The account says Tughril Beg did this in 447 AH." }
+          - { id: d, text: "Orders a name onto the coins and into the khutbah.", category: c, feedback: "The order is given by the caliph." }
+          - { id: e, text: "Receives the title and the robe.", category: s, feedback: "The caliph robes Tughril Beg and gives him the title." }
+        hint: "Ask who acts and who receives the action."
+
+  - id: repair
+    title: Two roles, one city
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The slip is to read "new power" as "new caliph". In this account the caliph stays, and a sultan with a different job stands beside him. Power also did not come from one person acting alone: the account names the caliph, the Buyids and the marriages.
+      - type: choice
+        id: which
+        evidence: guided
+        prompt: Which summary stays with the account?
+        options:
+          - id: beside
+            text: A sultan took over the Buyids' power, and the caliph gave him a title.
+            correct: true
+            feedback: "Yes. It keeps both roles and names what changed."
+          - id: replaced
+            text: The sultan replaced the caliph, and the caliphate came to an end.
+            feedback: "The account has the caliph acting after Tughril's arrival, so it did not end."
+          - id: alone
+            text: Tughril Beg made every change in Baghdad by himself.
+            feedback: "Other people act in the account too, including the caliph."
+        unsure: "List every person or group the account names."
+        hint: "Check whether the caliph still does anything after 447."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, a Council Elder gives a sash and the title "Keeper" to a captain whose soldiers hold the town. The Elder's name is read at meetings, and so is the captain's.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which description is the careful one?
+        options:
+          - id: two
+            text: Two roles are present, one giving a title and one holding force.
+            correct: true
+            feedback: "Yes. The story shows both, and does not say that one replaced the other."
+          - id: one
+            text: The captain is now the Elder, because he holds the soldiers.
+            feedback: "Holding soldiers is not the same as holding the Elder's title."
+          - id: empty
+            text: The Elder has no part, because a captain holds the town.
+            feedback: "The Elder gives the sash and is still named at meetings."
+        reason:
+          prompt: What shows that there are two roles?
+          options:
+            - { id: acts, text: "Each has a different act and each is named.", correct: true, feedback: "Right. Acts and names show the two roles." }
+            - { id: order, text: "The Elder is mentioned first in the story.", feedback: "Order of mention does not show who holds which role." }
+            - { id: sash, text: "A sash is something that only important people wear.", feedback: "The story does not say that. Look at what each one does." }
+        unsure: "Ask what each person does in the story."
+        hint: "Separate giving a title from holding force."
+        retry:
+          prompt: "An invented ruler gets a title from a court head, and then the court head signs a new list of officers. What can you say?"
+          options:
+            - { id: both, text: "The court head still acts, so a new title did not remove that role.", correct: true, feedback: "Yes. Acting afterwards shows the role remains." }
+            - { id: gone, text: "The new titled ruler has taken the court head's role.", feedback: "Nothing in the story shows that." }
+            - { id: nobody, text: "Neither role means anything, since both people act.", feedback: "Two people acting can still have two different roles." }
+
+recall:
+  - { id: ih-g09.u2.l6.r1, q: "What did the caliph al-Qa'im do when Tughril Beg entered Baghdad, in al-Salabi's account?", a: "He received him with honour, robed him, seated him beside himself, gave him the title Sultan Rukn al-Din, and ordered his name on the coins and in the khutbah." }
+  - { id: ih-g09.u2.l6.r2, q: "What is the difference between the two roles here?", a: "The caliph was the head of the Abbasid house and gave the title. The sultan held power after the Buyids." }
+
+explore:
+  - title: Two accounts
+    text: "Write one sentence that reports both al-Salabi and al-Dhahabi (as quoted by al-Suyuti) without choosing between them."
+    answer: "Al-Salabi says the caliph gave Tughril Beg the title Sultan, while al-Dhahabi, quoted by al-Suyuti, says Alp Arslan was the first to be mentioned as sultan on Baghdad's pulpits."
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Caliph" and "Sultan". Under each, write two things that person does in al-Salabi's account. Underneath, write whose account you used and what a second account says.

@@ -1,0 +1,226 @@
+id: ih-g09.u7
+number: 7
+slug: unit-7
+title: Southeast Asia and the sea
+question: How did Islam reach ports across the sea?
+intro: |
+  You follow two port kingdoms, Samudra Pasai and Malacca, and one traveller. You ask what a stone, a tradition, a report and a court record can each show, and you keep uncertain dates uncertain. The facts come from the museum's records, which no historian has checked.
+lessons: [ih-g09.u7.l25, ih-g09.u7.l26, ih-g09.u7.l27, ih-g09.u7.l28]
+likely_error: "Thinking that Islam arrived on one day."
+repair: "Look for gradual change and more than one possible route, and say which routes a source actually names."
+summary_points:
+  - "Samudra Pasai was a port kingdom on the north coast of Sumatra, with Muslim rulers already in the 13th century CE."
+  - "Ibn Battuta is one witness. His report is evidence with limits."
+  - "Malacca grew on a narrow strait between China and India, with rules for traders. Its founding date is uncertain."
+  - "The record says Islam reached north Aceh by sea from India. The dated clues spread over centuries and give no single day."
+key_visual: ih-g09-u7-port-dates
+handout:
+  title: My port card
+  task: |
+    Choose Samudra Pasai or Malacca. Draw three boxes: Known, Uncertain, Who says so. Put two facts in Known and one doubt in Uncertain. In the third box, name the source of each line, for example the museum's record, local tradition or Ibn Battuta. Under the boxes, write one sentence about change over time.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g09.u7.inv
+  title: The port card
+  minutes: 30
+  brief: "An invented museum corner wants a card about Malacca that says what is known, what is uncertain and who says so."
+  steps:
+    - id: read
+      title: Read the clue cards
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Work alone, on paper. Nothing is collected or marked. The clues come from the museum's records.
+        - type: inspect
+          id: file
+          prompt: Open each clue and note who gives it.
+          clues:
+            - { id: place, label: Place, reveal: "The Encyclopaedia of Islam: Malacca lay on the narrow strait where ships passed between China and India, and where the monsoon wind systems met." }
+            - { id: found, label: Founding, reveal: "The Encyclopaedia of Islam: origins are obscure; about 1400 CE is a plausible founding date. Another museum record says the mid-1390s." }
+            - { id: first, label: First mention, reveal: "Records of the Chinese court name Malacca in October 1403. The Encyclopaedia of Islam calls this the first reference that can be checked." }
+            - { id: trade, label: Trade, reveal: "Four harbour masters each stood for a group of foreign merchants. Large ships paid a set customs charge." }
+            - { id: praise, label: A visitor, reveal: "The Portuguese traveller Tomé Pires, who visited in 1510, wrote that no trading port as large was known." }
+    - id: sort
+      title: How sure?
+      minutes: 9
+      blocks:
+        - type: sort
+          id: sure
+          evidence: guided
+          prompt: Where does each line belong on the card?
+          categories:
+            - { id: known, label: "State it, with its source" }
+            - { id: doubt, label: "Mark as uncertain" }
+            - { id: view, label: "Give as one person's view" }
+          items:
+            - { id: a, text: "Malacca lay on the strait between China and India.", category: known, feedback: "The record states this plainly. Name the record." }
+            - { id: b, text: "The year Malacca was founded.", category: doubt, feedback: "The records differ and call the origins obscure." }
+            - { id: c, text: "No trading port as large was known.", category: view, feedback: "This is what Pires wrote." }
+            - { id: d, text: "Harbour masters stood for groups of merchants.", category: known, feedback: "The record states this. Name the record." }
+          hint: "Ask whether it is a plain statement, a disputed point or one writer's judgement."
+    - id: write
+      title: Write the card
+      minutes: 13
+      blocks:
+        - type: example
+          title: A worked line for another port
+          setup: "A line for Samudra Pasai."
+          moves:
+            - { label: Known, text: "Muslim rulers were there in the 13th century CE." }
+            - { label: Who says, text: "The museum's record, following the Encyclopaedia of Islam." }
+            - { label: Careful, text: "That Malik al-Salih made the country Muslim is local tradition." }
+        - type: teachback
+          id: card
+          prompt: "Write your Malacca card: two known facts, one uncertain date and who says each. Add one sentence on how the port grew."
+          model: |
+            Known: Malacca lay on the strait between China and India; four harbour masters stood for foreign merchants (museum record). Uncertain: the founding, mid-1390s or about 1400; first named in October 1403. One view: Pires wrote that no trading port as large was known. Its place and its rules for traders may both have helped it grow. That last sentence is my own reading.
+          criteria:
+            - "Each line says who gives it."
+            - "The founding date is marked as uncertain."
+            - "The sentence about growth is not stronger than the evidence."
+  product: "A one-page port card with what is known, what is uncertain and who says so."
+  self_check:
+    - "Every fact on my card names its source."
+    - "I kept the founding date open."
+    - "I gave Pires's praise as his view."
+    - "I did not say that anything happened on one day without evidence."
+  paper: "Copy the five clues onto slips. Sort them into three boxes, then write your card underneath."
+checks:
+  a:
+    id: ih-g09.u7.ca
+    title: Check A
+    items:
+      - id: ih-g09.u7.ca.1
+        goal: ih-g09.u7.o25
+        kind: recall
+        rationale: "Recall of Samudra Pasai's location from lesson 25."
+        type: choice
+        prompt: "Where was the kingdom of Samudra Pasai?"
+        options:
+          - { id: sumatra, text: "On the north coast of Sumatra.", correct: true, feedback: "Yes. It lay in the district of Aceh." }
+          - { id: malay, text: "At a river mouth on the Malay peninsula.", feedback: "That describes Malacca. Samudra Pasai was across the water." }
+          - { id: india, text: "On the coast of India, near Cambay.", feedback: "Cambay is where one tomb stone came from." }
+        unsure: "Which island's name comes from the town of Samudra?"
+        hint: "Recall what the name Samudra gave us."
+      - id: ih-g09.u7.ca.2
+        goal: ih-g09.u7.o26
+        kind: meaning
+        rationale: "Meaning of treating a report as one witness, from lesson 26."
+        type: choice
+        prompt: "What does it mean to treat a traveller's report as one witness?"
+        options:
+          - { id: weigh, text: "Use it, say who saw it, and seek other evidence.", correct: true, feedback: "Yes. It counts, with its limits stated." }
+          - { id: final, text: "Use it as the last word, since he was there.", feedback: "Being there does not mean seeing everything." }
+          - { id: skip, text: "Leave it out until a second traveller agrees.", feedback: "One report can be used if it is labelled as one." }
+        unsure: "What can one person see on a visit?"
+        hint: "Think about what you add beside the report."
+      - id: ih-g09.u7.ca.3
+        goal: ih-g09.u7.o28
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading a source for what it says, against an explanation it does not give (lesson 28)."
+        type: choice
+        prompt: "Read the verse. A speaker says it shows that traders brought Islam to Sumatra. What is the best reply?"
+        options:
+          - { id: no, text: "It speaks of peoples knowing one another, not of Sumatra.", correct: true, feedback: "Yes. A claim about one coast needs evidence about that coast." }
+          - { id: yes, text: "Agreed, since knowing one another must mean sea trade.", feedback: "The verse does not mention ships or trade." }
+          - { id: deny, text: "It shows that traders had no part in the story.", feedback: "The verse says nothing for or against traders." }
+        unsure: "Does the verse name any place or any job?"
+        hint: "Ask what the verse mentions and what the speaker adds."
+      - id: ih-g09.u7.ca.4
+        goal: ih-g09.u7.o27
+        kind: apply
+        rationale: "Linking place and rule, from lesson 27."
+        type: sort
+        prompt: "An invented port has these features. Which are about its place, and which about how it was run?"
+        categories:
+          - { id: place, label: "Place" }
+          - { id: rule, label: "How it was run" }
+        items:
+          - { id: p1, text: "It sits where two sea ways cross.", category: place, feedback: "This is where it lies." }
+          - { id: p2, text: "Visitors pay one fixed charge.", category: rule, feedback: "Someone set the charge." }
+          - { id: p3, text: "Its bay shelters boats from storms.", category: place, feedback: "The shape of the coast is part of the place." }
+          - { id: p4, text: "An official speaks for foreign traders.", category: rule, feedback: "Officials are part of how it is run." }
+        hint: "Ask whether people could have decided it."
+      - id: ih-g09.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: one day of arrival."
+        type: choice
+        prompt: "An invented poster says: \"In the year 1300 the whole valley changed its faith.\" The only clue given is one grave dated 1300. What is wrong?"
+        options:
+          - { id: one, text: "One grave dates one burial, not a whole valley's change.", correct: true, feedback: "Yes. A wide change needs wider evidence over time." }
+          - { id: year, text: "The year should be replaced by an exact day and month.", feedback: "More exactness would not make the claim better supported." }
+          - { id: stone, text: "A grave is stone, and stone can never be used as evidence.", feedback: "A grave is evidence. The problem is how far it is stretched." }
+        unsure: "What exactly does a dated grave show?"
+        hint: "Compare the size of the claim with the size of the clue."
+  b:
+    id: ih-g09.u7.cb
+    title: Check B
+    items:
+      - id: ih-g09.u7.cb.1
+        goal: ih-g09.u7.o26
+        kind: recall
+        rationale: "Recall of how the travel book was made, from lesson 26."
+        type: choice
+        prompt: "How was Ibn Battuta's Rihla put into writing?"
+        options:
+          - { id: dictated, text: "He dictated it later, and Ibn Juzayy edited it.", correct: true, feedback: "Yes. The writing was finished in 756 AH." }
+          - { id: daily, text: "He wrote it out himself on each day of the journey.", feedback: "The record says it was dictated after his travels." }
+          - { id: ruler, text: "The ruler of Pase wrote it while he was a guest there.", feedback: "The order to write it came from the sultan Abu Inan." }
+        unsure: "Who ordered the book, and when?"
+        hint: "Recall what happened after he returned."
+      - id: ih-g09.u7.cb.2
+        goal: ih-g09.u7.o25
+        kind: meaning
+        rationale: "Meaning of local tradition as a kind of source, from lesson 25."
+        type: choice
+        prompt: "The record says \"according to local tradition\" Malik al-Salih made the country Muslim. What does that phrase tell you?"
+        options:
+          - { id: handed, text: "This is an account handed down, named as such.", correct: true, feedback: "Yes. It tells you where the claim comes from." }
+          - { id: false, text: "This has been tested and shown to be untrue.", feedback: "The phrase does not say the claim is false." }
+          - { id: stone, text: "This was copied from writing on his tomb.", feedback: "The record gives the claim as tradition, not as tomb writing." }
+        unsure: "Why would a writer add those words?"
+        hint: "Ask what the phrase says about who carries the claim."
+      - id: ih-g09.u7.cb.3
+        goal: ih-g09.u7.o28
+        kind: source
+        show: "q:49:13"
+        rationale: "Restating a source without adding to it (lesson 28)."
+        type: choice
+        prompt: "Read the verse. Which sentence stays with what it says?"
+        options:
+          - { id: know, text: "People were made nations and tribes to know one another.", correct: true, feedback: "Yes. This follows the verse." }
+          - { id: rank, text: "Some nations are nobler than others because of their birth.", feedback: "The verse ties nobility to conduct, not to birth." }
+          - { id: sail, text: "Believers must cross the sea to meet other nations.", feedback: "The verse mentions no sea and gives no order to travel." }
+        unsure: "Read to the end. What makes a person noblest?"
+        hint: "Which sentence can you find in the words shown?"
+      - id: ih-g09.u7.cb.4
+        goal: ih-g09.u7.o27
+        kind: apply
+        rationale: "Keeping founding and first mention apart, from lesson 27."
+        type: order
+        prompt: "For an invented port, put these in time order."
+        items:
+          - { id: f, text: "A settlement is founded, about 1360." }
+          - { id: m, text: "A court record names it, 1372." }
+          - { id: c, text: "A written sea code is made for it, 1420." }
+          - { id: t, text: "A fleet from elsewhere takes it, 1490." }
+        orders: [[f, m, c, t]]
+        why: "The years run 1360, 1372, 1420, 1490. The first mention comes after the founding and is a different event."
+        hint: "Use the years, then ask what each one dates."
+      - id: ih-g09.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error in a new setting."
+        type: choice
+        prompt: "An invented family of crafts, say glass-blowing, is said to have \"reached the coast on one day\". Clues show workshops over 150 years. Which reply is best?"
+        options:
+          - { id: over, text: "The clues point to change over time, not a single day.", correct: true, feedback: "Yes. The same question fits any slow change." }
+          - { id: first, text: "Take the oldest workshop's year as the single day.", feedback: "The oldest find shows presence by then, not a day of arrival." }
+          - { id: last, text: "Take the newest workshop's year, since it is the clearest.", feedback: "A late clue cannot date the start." }
+        unsure: "How long a stretch do the clues cover?"
+        hint: "Ask whether the clues fit a moment or a period."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

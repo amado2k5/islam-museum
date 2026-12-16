@@ -1,0 +1,38 @@
+# Unit 1 pictures of Islamic History 9. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: ih-g09-u1-timeline
+    kind: diagram
+    file: ih-g09-u1-timeline.svg
+    status: original
+    title: Three layers on one time scale
+    concept: "A layered timeline with West Asia, South Asia and Southeast Asia rows sharing a CE scale."
+    alt_before: "A teaching diagram of three rows over a scale from 1050 to 1300 CE. The West Asia row marks Tughril 1055 and Baghdad 1258. The South Asia row marks Multan 1228. The Southeast Asia row marks the death of a Pasai ruler in 1297, with a hollow dot."
+    text_equivalent:
+      - "West Asia row: Tughril Beg enters Baghdad, 1055; Mongol forces take Baghdad, 1258."
+      - "South Asia row: Multan is taken, 1228."
+      - "Southeast Asia row: a ruler of Samudra Pasai dies, 1297."
+      - "All three rows share one scale from 1050 to 1300 CE."
+    caption: "A teaching diagram. Years are CE and several are converted; lining up does not show cause."
+    misconception: "That events that line up caused one another, or that a row shows everything that happened in its region."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. Dates from the museum's records."
+    reviewer: "Pending: a historian to check the dates; a teacher to confirm it can be read at phone width."
+    needs_human: "The four years are taken from museum records that no historian has checked."
+    used_in: [ih-g09.u1, ih-g09.u1.l4]
+  - id: ih-g09-u1-date-card
+    kind: diagram
+    file: ih-g09-u1-date-card.svg
+    status: original
+    title: A given year and a converted year
+    concept: "One date shown as the source's year and the museum's conversion."
+    alt_before: "A teaching diagram titled Nizamiyya, Baghdad. A solid card reads Given by al-Suyuti, 459 AH. An arrow leads down to a dashed card reading Converted by the museum, about 1067 CE. Below it reads Precision, a year only."
+    text_equivalent:
+      - "The source al-Suyuti gives the year 459 AH."
+      - "The museum converts it to about 1067 CE."
+      - "The precision is a year only."
+    caption: "A teaching diagram of one museum record."
+    misconception: "That the two numbers are equally direct statements of the source."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. Dates from the museum's records."
+    reviewer: "Pending: a historian to check the dates."
+    used_in: [ih-g09.u1.l1]

@@ -1,0 +1,143 @@
+id: ih-g09.u4.l13
+unit: ih-g09.u4
+number: 13
+slug: how-the-empire-reached-far
+title: How the empire reached far
+question: How did the Mongol empire reach far?
+outcome:
+  id: ih-g09.u4.o13
+  can: trace the Mongol empire's rise in outline and say which account each step comes from
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: outline, term: outline, plain: "the main steps in order, leaving most details out" }
+  - { id: approximate, term: approximate, plain: "close, but not exact" }
+  - { id: account, term: account, plain: "what one writer or work says happened" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One arrow or several steps?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina draws a single arrow from the far east of Asia to Baghdad. She writes one year under it and says, "The Mongols came, all at once."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect about the Mongol advance into West Asia?
+        options:
+          - { id: stages, text: "It came in stages over many years.", correct: true, feedback: "The records you are about to read give several steps, decades apart. Keep your idea and check it." }
+          - { id: once, text: "It happened in a single campaign, in one year.", feedback: "It is easy to picture it so. The records give different steps with different years. Read on." }
+          - { id: invite, text: "It began when one city asked the army to come.", feedback: "That would not explain the earlier events in other lands. Look for the order of steps." }
+        unsure: "Think about how long it takes to move from one end of a continent to the other."
+        hint: "Ask what would have to happen before an army could reach a city far from home."
+
+  - id: read
+    title: The steps in order
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          The *outline* begins with Genghis Khan, king of the Mongols. Ibn Khaldun, whose account the museum's record follows, says the people he rose among lived beyond the Khita lands, on the borders of China. The founding date, about 1206, is *approximate* and debated.
+
+          A first advance toward the Middle East, from 1218 to 1221, touched only the north of the Iranian lands. Later, the Great Khan Mongke, who reigned from 1251 to 1259, divided the territories. He gave his brother Hulegu the task of extending control over Persia, Mesopotamia and, if possible, Syria and Egypt.
+
+          Hulegu took the fortress of Alamut and pressed on to Baghdad after talks with the caliph broke down.
+      - type: source
+        ref: "w:museum-records"
+        teach: "These steps come from two places in the museum's records: one follows Ibn Khaldun, the other an article in the Encyclopaedia of Islam."
+        applies: "Our own use: we keep each step with its account. The school did not open those books."
+      - type: gloss
+        term: outline
+      - type: gloss
+        term: approximate
+      - type: gloss
+        term: account
+      - type: figure
+        asset: ih-g09-u4-steps
+      - type: example
+        title: A worked example
+        setup: "You want to write one line about how the advance reached Baghdad."
+        moves:
+          - { label: Name the start, text: "The empire grew under Genghis Khan, from about 1206, a debated date." }
+          - { label: Name a middle step, text: "Mongke sent Hulegu west; this is in the encyclopedia article." }
+          - { label: Name the arrival, text: "Baghdad fell in 1258." }
+
+  - id: try
+    title: Put the steps in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put these four steps in time order, earliest first.
+        items:
+          - { id: rise, text: "Genghis Khan rises as king of the Mongols." }
+          - { id: first, text: "A first advance touches the north of the Iranian lands." }
+          - { id: divide, text: "Mongke divides the territories and gives Hulegu the western task." }
+          - { id: baghdad, text: "Hulegu's army takes Baghdad." }
+        orders:
+          - [rise, first, divide, baghdad]
+        why: "The dates are about 1206, then 1218 to 1221, then Mongke's reign from 1251, then 1258."
+        hint: "Find the year or the reign that belongs to each step before you place it."
+        unsure: "Which step has to happen before an empire can send anyone west?"
+
+  - id: repair
+    title: Not one arrow
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A single arrow hides the years between steps. It also hides what happened after. Ibn Khaldun says the state later split into several states: rulers beyond the Oxus, the house of Jochi on the steppe and the Ilkhans of Iraq. He adds that they later embraced Islam.
+      - type: choice
+        id: arrow
+        evidence: guided
+        prompt: How could Lina improve her drawing?
+        options:
+          - { id: dated, text: "Show several dated steps and say who reports them.", correct: true, feedback: "Yes. The reader can see the order, the gaps and the source of each step." }
+          - { id: thick, text: "Make the arrow thicker to show a strong army.", feedback: "Thickness adds a claim about strength that the drawing cannot support." }
+          - { id: one, text: "Keep one arrow and add the word suddenly.", feedback: "The dates show decades between steps, so suddenly does not fit." }
+        unsure: "What does one arrow leave out?"
+        hint: "Ask what a reader cannot learn from the drawing."
+
+  - id: transfer
+    title: Try a new outline
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case: a museum card says, "A new library network spread across a region." A pupil has three notes. They say it opened in one town, later added branches, and later still split into two networks.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: Which sentence is the best outline from these notes?
+        options:
+          - { id: order, text: "It began in one town, grew by branches, and later split.", correct: true, feedback: "Yes. The steps stay in order, and nothing is added." }
+          - { id: whole, text: "It appeared across the whole region at once and stayed one.", feedback: "The notes say it began in one town and later split." }
+          - { id: cause, text: "It split because the branches argued about who led them.", feedback: "No note gives a reason for the split." }
+        reason:
+          prompt: Why is that outline fair?
+          options:
+            - { id: follows, text: "It keeps the order of the notes and adds no cause.", correct: true, feedback: "Yes. An outline leaves details out without inventing new ones." }
+            - { id: short, text: "It is short, and short sentences are always right.", feedback: "A short sentence can still be wrong. Check it against the notes." }
+            - { id: sounds, text: "It sounds like something a museum would write.", feedback: "Sound is not evidence. Check each part against a note." }
+        unsure: "Which parts does each sentence take from the notes, and which does it make up?"
+        hint: "Test each part of a sentence against a note."
+        retry:
+          prompt: "Another one. Notes say a festival began in one village, was later held in several, and then the villages chose separate days. Which outline is fair?"
+          options:
+            - { id: fair, text: "It began in one village, spread, then split into separate days.", correct: true, feedback: "Yes. Each part matches a note, in order." }
+            - { id: fight, text: "It split into separate days after a quarrel between villages.", feedback: "No note mentions a quarrel." }
+            - { id: start, text: "It was held in several villages from the very first year.", feedback: "The notes say it began in one village." }
+
+recall:
+  - { id: ih-g09.u4.l13.r1, q: "Name three steps in the outline of the Mongol advance to Baghdad.", a: "Genghis Khan's rise, Mongke giving Hulegu the western task, and the fall of Baghdad in 1258. A first advance in 1218 to 1221 is another step." }
+  - { id: ih-g09.u4.l13.r2, q: "What does Ibn Khaldun say happened to the Mongol state later?", a: "It split into several states, including the house of Jochi on the steppe and the Ilkhans of Iraq, and they later embraced Islam." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line and mark four steps: Genghis Khan's rise (about 1206, debated), a first advance (1218 to 1221), Mongke giving Hulegu the western task (in his reign, 1251 to 1259), and Baghdad (1258). Under each, write whose account gives it. The first follows Ibn Khaldun, with a date the museum's record marks as debated; the other three follow the encyclopedia article.

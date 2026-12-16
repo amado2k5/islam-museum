@@ -1,0 +1,142 @@
+id: ih-g09.u8.l30
+unit: ih-g09.u8
+number: 30
+slug: showing-unsure-dates
+title: Showing doubt
+question: How do you show a date you are unsure of?
+outcome:
+  id: ih-g09.u8.o30
+  can: mark an approximate, disputed or converted date so that a reader sees the doubt
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: approximate, term: approximate, plain: "near the right answer, but not exact" }
+  - { id: converted, term: converted date, plain: "a year worked out from another calendar by calculation" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One neat dot
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil draws Malacca's founding as a sharp dot at 1400. His source says the origins are obscure and calls about 1400 a plausible date.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the trouble with the sharp dot?
+        options:
+          - { id: firm, text: "It looks as firm as dates that are much better known.", correct: true, feedback: "Yes. A reader cannot tell that this year is a careful estimate." }
+          - { id: wrong, text: "It is false, so Malacca should be left off the line.", feedback: "The source offers about 1400 as plausible. Doubt is not the same as being false." }
+          - { id: small, text: "It is too small to be seen beside the other dots.", feedback: "A bigger dot would look even more certain. Size is not the trouble." }
+        unsure: "What would a reader believe on seeing the dot?"
+        hint: "Compare what the source says with what the drawing says."
+
+  - id: read
+    title: Kinds of doubt
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Doubt comes in kinds, so name the kind.
+
+          A date may be *approximate*: about 1400 for Malacca. The first mention that can be checked is different: 806 AH, October 1403, in records of China's Ming rulers.
+
+          A date may be *converted*. Tughril Beg's entry into Baghdad is 447 AH, worked out as 1055 CE.
+
+          Reports may differ. Al-Suyuti puts Ghazan's entry into Islam in 694 AH. Another book, Shadharat al-Dhahab, also tells of it under the year 695.
+
+          People may differ about what counts. Aybak took power at Lahore in 1206. The Encyclopaedia of Islam dates the Delhi Sultanate to Iltutmish, who reigned from 1211.
+      - type: text
+        text: |
+          On a timeline, your reader sees only what you draw and write. So the doubt must be visible there, not only in your head. Give a short label beside the mark and explain the mark once in a key. Use words as well as shapes, so the meaning is clear without colour.
+      - type: gloss
+        term: approximate
+      - type: gloss
+        term: converted
+      - type: figure
+        asset: ih-g09-u8-doubt
+      - type: example
+        title: A worked example
+        setup: "Labelling the Delhi Sultanate's beginning. The marks are our own choice."
+        moves:
+          - { label: Mark, text: "A bracket from 1206 to 1211, not one dot." }
+          - { label: Words, text: "Start of the Delhi Sultanate: 1206 or with Iltutmish from 1211, depending on what counts." }
+          - { label: Key, text: "Bracket means the sources or writers give more than one point." }
+      - type: more
+        title: Where these dates come from
+        source: "w:museum-records"
+        text: |
+          The Islam Museum's records of the Malacca and Delhi sultanates, of Tughril Beg's entry into Baghdad and of Ghazan's entry into Islam give these dates and doubts.
+
+  - id: try
+    title: Match the doubt
+    minutes: 4
+    blocks:
+      - type: sort
+        id: doubt-kind
+        evidence: guided
+        prompt: What should the label of each date say, going by the lesson?
+        categories:
+          - { id: about, label: Approximate }
+          - { id: conv, label: Converted }
+          - { id: differ, label: More than one point given }
+        items:
+          - { id: a, text: "Malacca founded around 1400, origins obscure.", category: about, feedback: "The source calls it a plausible date." }
+          - { id: b, text: "1055 CE, worked out from 447 AH.", category: conv, feedback: "The CE year comes from a calculation." }
+          - { id: c, text: "Ghazan's entry into Islam: 694 AH, also told under 695.", category: differ, feedback: "Two years appear in the accounts." }
+          - { id: d, text: "Delhi Sultanate's start: 1206, or from Iltutmish in 1211.", category: differ, feedback: "Two starting points are offered, depending on what counts." }
+        hint: "Ask where the doubt comes from: an estimate, a calculation or two different points."
+
+  - id: repair
+    title: Not all doubt is equal
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A tempting fix is to put a question mark on everything. Then a reader cannot tell which dates are shakier. Mark each doubt for its own reason, and explain the marks in a key.
+      - type: choice
+        id: key
+        evidence: guided
+        prompt: Which label helps a reader most for Malacca?
+        options:
+          - { id: full, text: "Founded about 1400; first checkable mention October 1403.", correct: true, feedback: "Yes. It keeps the estimate and the mention apart." }
+          - { id: exact, text: "Founded in October 1403, as records from China show.", feedback: "Those records give a first mention, not a founding." }
+          - { id: vague, text: "Founded at some unknown time, so no year can be given.", feedback: "This throws away what the source does offer: about 1400." }
+        unsure: "What happened in 1403, according to the lesson?"
+        hint: "Keep the founding and the first mention as two different things."
+
+  - id: transfer
+    title: A port on Sumatra
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented record card says: "Old inscription. The year is worked out from another calendar. It may be out by one."
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: Which timeline label fits the card?
+        options:
+          - { id: conv, text: "The year, marked converted, with a note that it may be out by one.", correct: true, feedback: "Yes. The reader sees the year and why it is not fixed." }
+          - { id: bare, text: "The year alone, since a calculation is always exact enough.", feedback: "The card itself says it may be out by one." }
+          - { id: drop, text: "No year at all, since calculated years cannot be used.", feedback: "A converted year is still useful when it is marked." }
+        unsure: "What does the card say about its own year?"
+        hint: "Let the label say what the card says, no more and no less."
+        retry:
+          prompt: "Another one. A card says: \"One book gives spring. Another gives autumn of the same year.\" Which label fits?"
+          options:
+            - { id: both, text: "The year, with a note that the two books give different seasons.", correct: true, feedback: "Yes. The disagreement stays visible." }
+            - { id: summer, text: "The summer of that year, halfway between the two books.", feedback: "Neither book says summer. A halfway date is invented." }
+            - { id: first, text: "Spring of that year, since it was the first book you read.", feedback: "Reading order is no reason to prefer a book." }
+
+recall:
+  - { id: ih-g09.u8.l30.r1, q: "What is the difference between Malacca's date of about 1400 and the year 1403?", a: "About 1400 is a plausible founding date. October 1403 is the first mention that can be checked." }
+  - { id: ih-g09.u8.l30.r2, q: "Why not put a question mark on every date?", a: "A reader could not tell which dates are doubtful, or why." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with years from 1000 to 1500. Invent three marks: for approximate, converted and more than one point given. Write a key. Then mark Malacca, Tughril Beg's entry into Baghdad and the start of the Delhi Sultanate, using the lesson.
