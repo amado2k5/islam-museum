@@ -1,0 +1,144 @@
+id: qr-g12.u7.l26
+unit: qr-g12.u7
+number: 26
+slug: two-kinds-of-check
+title: Two kinds of check
+question: What can you check yourself, and what not?
+outcome:
+  id: qr-g12.u7.o2
+  can: separate what you can check yourself from what a qualified teacher must check
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: self-check, term: self-check, plain: "something you can look at and confirm for yourself, such as a date or a count" }
+  - { id: teacher-check, term: teacher's check, plain: "a judgement that needs someone qualified who hears you" }
+sources: ["q:17:36", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A tick too many
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mariam has a checklist for her practice. One line says: "My recitation is correct." She has listened to herself once, liked how it sounded, and is about to tick it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Should Mariam tick that line on the strength of her own listening?
+        options:
+          - { id: no, text: "No. Liking how it sounds does not show that it is correct.", correct: true, feedback: "Yes. A learner can miss the very things that need another ear." }
+          - { id: yes, text: "Yes. She knows her own voice better than anyone else does.", feedback: "Knowing her voice is not the same as knowing whether the recitation is right." }
+          - { id: twice, text: "Yes, but only after it sounds good to her a second time.", feedback: "Hearing it again with the same ears does not add a new check." }
+        unsure: "What would she need to know in order to say 'correct'?"
+        hint: "Ask who is in a position to know what that line claims."
+
+  - id: read
+    title: Claim only what you know
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's meaning, this verse says not to follow what you have no knowledge of. It says that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          The verse does not mention checklists or recitation practice. Using it to keep a record honest is this lesson's step. Keep the three apart: what the verse says, what a commentator says, and what you add.
+      - type: text
+        text: |
+          Al-Tabari, al-Qurtubi and Ibn Kathir each report that Qatada explained it as: do not claim to have seen, heard or known what you have not. That is a good test for a checklist line.
+      - type: more
+        title: A wider reading
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Tabari and al-Qurtubi also mention a root sense of slandering. They record reports that stress accusing others or giving false testimony, and judge the readings close to each other.
+      - type: more
+        title: Al-Tabari on this verse
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari records reports that stress saying what you do not know, accusing others or giving false testimony, and judges them close to each other.
+      - type: more
+        title: Ibn Kathir on this verse
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir reports Qatada's explanation and notes that the hearing, the sight and the heart will be questioned.
+      - type: gloss
+        term: self-check
+      - type: gloss
+        term: teacher-check
+      - type: text
+        text: |
+          You can check for yourself **whether** you sat down to practise, **which** verses you worked on, **how often**, and **where** you had to look at the page. Whether the recitation is right is a teacher's check. You may also write down what you found hard, as long as you call it your impression. A teacher may agree with it or not.
+      - type: figure
+        asset: qr-g12-u7-two-checks
+      - type: example
+        title: A worked example
+        setup: "Yunus rewrites one line: \"I have fixed my mistakes.\""
+        moves:
+          - { label: What he knows, text: "He repeated verse 3 ten times on Monday." }
+          - { label: What he does not know, text: "Whether a mistake is there, or has gone." }
+          - { label: New line, text: "Repeated verse 3 ten times. To ask a teacher to hear it." }
+
+  - id: try
+    title: Sort the checks
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-checks
+        evidence: guided
+        prompt: "Who can check each line?"
+        categories:
+          - { id: me, label: I can check it }
+          - { id: teacher, label: A qualified teacher checks it }
+        items:
+          - { id: days, text: "I practised on three days this week.", category: me, feedback: "Your own dated entries show this." }
+          - { id: page, text: "I looked at the page twice during 96:4.", category: me, feedback: "You can notice and note this yourself." }
+          - { id: right, text: "My recitation of verse 1 is right.", category: teacher, feedback: "This is a judgement about correctness." }
+          - { id: fixed, text: "The problem my teacher named last month has gone.", category: teacher, feedback: "The person who can tell what the problem was needs to hear it again." }
+        hint: "Could a count or a date settle it, or does it need a skilled listener?"
+
+  - id: repair
+    title: Not useless, just limited
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "If I cannot judge it, my own checks are pointless" goes too far. Self-checks show your effort and your pattern, and they give a teacher something to start from. They simply do not replace the teacher. If you have no teacher yet, write "not yet checked" and leave it at that.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tariq compares his practice with a clear audio reading and hears no difference. Which note is honest?"
+        options:
+          - { id: heard, text: "I heard no difference by ear; no teacher has checked it.", correct: true, feedback: "Yes. It says what he did, what he heard and what is still unchecked." }
+          - { id: same, text: "My recitation now matches the audio reading in every respect.", feedback: "He did not hear a difference. That is not proof that there is none." }
+          - { id: skip, text: "Comparing by ear proves nothing, so I will record nothing about it.", feedback: "The comparison happened and is worth noting, with its limit." }
+        reason:
+          prompt: Why does the last part of the best note matter?
+          options:
+            - { id: limit, text: "It shows where his own knowledge stops.", correct: true, feedback: "Yes. That is the habit this lesson draws from 17:36." }
+            - { id: modest, text: "It makes the note sound more modest to a reader.", feedback: "The point is accuracy, not how it sounds." }
+            - { id: excuse, text: "It excuses him from practising that passage again.", feedback: "Nothing excuses or requires that. The words only report what is unchecked." }
+        unsure: "What did Tariq observe, and what is he only guessing?"
+        hint: "Look for the note that claims only what he did and heard."
+        retry:
+          prompt: "Another one. An AI assistant says of Hana's typed notes, \"Your recitation is excellent.\" The assistant never heard her. What should she write?"
+          options:
+            - { id: nothing, text: "Nothing on quality: it has heard no recitation.", correct: true, feedback: "Yes. Typed notes cannot show how anyone sounds." }
+            - { id: quote, text: "Excellent, according to an AI assistant that read her notes.", feedback: "Naming the source is honest, but the claim has no basis and does not belong in the record." }
+            - { id: half, text: "Probably good, since the assistant saw that she works hard.", feedback: "Hard work and correctness are different things, and nobody has listened." }
+
+recall:
+  - { id: qr-g12.u7.l26.r1, q: "How is Qatada's explanation of 17:36, as al-Tabari, al-Qurtubi and Ibn Kathir report it, useful for a checklist?", a: "It says not to claim to have seen, heard or known what you have not. A tick should claim only what you know." }
+  - { id: qr-g12.u7.l26.r2, q: "Name one thing you can check yourself and one a qualified teacher checks.", a: "You can check how often you practised. A qualified teacher checks whether the recitation is correct." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write six checklist lines for a made-up learner. Draw two columns, "I can check" and "A teacher checks", and place each line. Rewrite one line that claims too much so that it says only what the learner knows.

@@ -1,0 +1,344 @@
+id: qr-g12.u4
+number: 4
+slug: unit-4
+title: What justice asks
+question: What does justice ask?
+intro: A key held for others, a contest with a cousin in it, a gap filled in borrowed notes and a kitchen scale.
+  In this unit you read verses about trusts, fairness, kindness and the balance, and report what named commentators
+  make of them.
+lessons:
+- qr-g12.u4.l13
+- qr-g12.u4.l14
+- qr-g12.u4.l15
+- qr-g12.u4.l16
+likely_error: Thinking that justice is owed only to your own side.
+repair: Qur'an 4:135 and 5:8 ask for justice even against yourself and your relatives, and despite hatred of others.
+summary_points:
+- Qur'an 4:58 commands that trusts be returned. Commentators differ on how widely it speaks and to whom.
+- Qur'an 4:135 and 5:8 ask for justice against your own side and toward those you dislike.
+- On al-Sa'di's reading of 16:90, justice gives each right in full, and goodness goes beyond.
+- The balance in 55:7-9 is read as justice, and some views speak of a literal scale.
+key_visual: qr-g12-u4-justice-map
+handout:
+  title: A fairness sheet
+  task: 'Draw four boxes: something held for others, a pull toward your side, a pull against someone, and an act
+    that goes beyond what is owed. Fill each with a made-up case and the verse reference that speaks to it.'
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u4.inv
+  title: The bursary of effort
+  minutes: 30
+  brief: A fictional student society must share out thanks and tasks fairly. Test its plan against the verses of
+    this unit, keeping verse, commentator and comment apart, and hear the strongest objection.
+  steps:
+  - id: case
+    title: Read the plan
+    minutes: 7
+    blocks:
+    - type: story
+      text: 'The society''s treasurer, Hala, holds the room key and the sign-up list. The plan: her friends get
+        first choice of tasks, the list stays private, and a member who argued with her is left off the thank-you
+        notice.'
+    - type: sort
+      id: parts
+      evidence: guided
+      prompt: Which idea does each part of the plan raise?
+      categories:
+      - id: trust
+        label: A trust (4:58)
+      - id: just
+        label: Fairness to own and others (4:135, 5:8)
+      items:
+      - id: key
+        text: Holding the room key
+        category: trust
+        feedback: Al-Sa'di counts office and property among trusts.
+      - id: friends
+        text: Friends get first choice
+        category: just
+        feedback: This leans toward her own side.
+      - id: list
+        text: Holding the sign-up list
+        category: trust
+        feedback: Members placed it in her care.
+      - id: left
+        text: Leaving off the member who argued with her
+        category: just
+        feedback: Dislike is moving the decision.
+      hint: Ask whether the issue is something held, or someone favoured.
+  - id: object
+    title: Hear the other side
+    minutes: 8
+    blocks:
+    - type: choice
+      id: strong
+      evidence: guided
+      prompt: 'Hala objects: "My friends did the most work." What is the best response?'
+      options:
+      - id: test
+        text: Check the record; a true reason counts.
+        correct: true
+        feedback: Yes. A fair reason counts, whoever benefits, once it is checked.
+      - id: reject
+        text: Reject it, because friends can never come first.
+        feedback: If they did do the most work, that may be a real reason.
+      - id: believe
+        text: Accept it at once, since she is the treasurer.
+        feedback: Office is a trust. It does not replace checking.
+      unsure: What would make her reason fair, and how could you know?
+      hint: Ask what evidence the reason needs.
+  - id: write
+    title: Write your advice
+    minutes: 15
+    blocks:
+    - type: example
+      title: A worked paragraph
+      setup: How one point can be written.
+      moves:
+      - label: Verse
+        text: 'Qur''an 5:8 (Pickthall, 1930): do not let hatred lead you into injustice.'
+      - label: Commentator
+        text: Ma'arif, on 5:8, reads the danger here as hostility to others.
+      - label: Comment
+        text: I advise that the notice name everyone who worked.
+      - label: Other view
+        text: Someone may say the notice is only a courtesy. I would still use one test for all.
+    - type: teachback
+      id: advice
+      prompt: 'Write about 200 words of advice to Hala: one point on trust, one on fairness, each with a reference
+        and a named commentator, your own comment, and the strongest objection.'
+      model: Qur'an 4:58 asks that deposits go back to their owners. Al-Sa'di counts office among trusts, so I suggest
+        the key and list be handed on when your term ends. Qur'an 5:8 asks that hatred not lead to injustice. Ma'arif
+        reads the danger there as hostility to others, so name every member who worked. You may say friends did
+        more. If the record shows it, say so and use the same record for everyone.
+      criteria:
+      - Each point has a verse reference and a named commentator.
+      - The advice is marked as mine, not the verse's.
+      - The strongest objection is stated fairly and answered.
+  product: About 200 words of advice with two referenced points and one objection answered.
+  self_check:
+  - I wrote sura, verse and translator for each quotation of meaning.
+  - Each explanation carries its commentator's name.
+  - I stated the other side so its holder would accept it.
+  - I claimed no legal rule.
+  paper: Write the three parts of the plan on separate slips. Under each, note the verse, one commentator and your
+    comment, then join them into a short letter.
+checks:
+  a:
+    id: qr-g12.u4.ca
+    title: Check A
+    items:
+    - id: qr-g12.u4.ca.1
+      goal: qr-g12.u4.o1
+      kind: recall
+      rationale: Recall of who prefers rulers, from lesson 13.
+      type: choice
+      prompt: Which commentator prefers to read 4:58 as addressed to rulers?
+      options:
+      - id: tab
+        text: Al-Tabari.
+        correct: true
+        feedback: Yes. It is his stated preference.
+      - id: qur
+        text: Al-Qurtubi.
+        feedback: Al-Qurtubi says it most evidently addresses everyone.
+      - id: saa
+        text: Al-Sa'di.
+        feedback: Al-Sa'di was used for what trusts include.
+      unsure: One name went with rulers and another with everyone.
+      hint: Ask who narrowed the audience.
+    - id: qr-g12.u4.ca.2
+      goal: qr-g12.u4.o3
+      kind: meaning
+      rationale: Meaning of ihsan as al-Sa'di explains it, from lesson 15.
+      type: choice
+      prompt: Which act shows ihsan, going beyond what is due?
+      options:
+      - id: extra
+        text: Staying unasked to help a friend finish.
+        correct: true
+        feedback: Yes. Nobody could claim it as a right.
+      - id: debt
+        text: Repaying a loan on the agreed day.
+        feedback: That gives a right in full, which is adl.
+      - id: turn
+        text: Letting someone speak in their allotted turn.
+        feedback: The turn is theirs by right.
+      unsure: Which could the other person demand?
+      hint: Ask what is owed in each.
+    - id: qr-g12.u4.ca.3
+      goal: qr-g12.u4.o2
+      kind: source
+      rationale: Reading 5:8 for what it says, from lesson 14.
+      show: q:5:8
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: hate
+        text: Hatred must not lead you into injustice.
+        correct: true
+        feedback: Yes. This is in the verse.
+      - id: love
+        text: Deal justly only with people who are fair to you.
+        feedback: The verse does not set that condition.
+      - id: feel
+        text: You must feel no dislike before you can be a witness.
+        feedback: It speaks of what hatred must not lead you to do.
+      unsure: Does the statement speak of a feeling, or of what it must not cause?
+      hint: Match each statement with the verse word by word.
+    - id: qr-g12.u4.ca.4
+      goal: qr-g12.u4.o4
+      kind: apply
+      rationale: Applying the readings of the balance, from lesson 16.
+      type: choice
+      prompt: Huda rounds her own hours of club work up and others' down. On al-Sa'di's reading of the balance,
+        what is this?
+      options:
+      - id: fail
+        text: A failure of fair measure in deeds.
+        correct: true
+        feedback: Yes. His reading includes justice in words and deeds.
+      - id: not
+        text: No concern, as no weighing scale is used.
+        feedback: His reading is wider than scales.
+      - id: sky
+        text: A matter only about how the sky was raised.
+        feedback: The sky is mentioned beside the measure; it is not what she is doing.
+      unsure: What did al-Sa'di include besides scales?
+      hint: Ask whether this reading needs a physical scale.
+    - id: qr-g12.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the unit''s likely error: justice only for one''s own side.'
+      type: choice
+      prompt: A class rep argues hard for fair treatment of her friends, and says others can look after themselves.
+        What do 4:135 and 5:8 ask?
+      options:
+      - id: all
+        text: Justice even against her side and for the disliked.
+        correct: true
+        feedback: Yes. Neither verse stops at one's own.
+      - id: own
+        text: Justice to friends first, and to others if time allows.
+        feedback: Neither verse ranks justice by friendship.
+      - id: calm
+        text: Justice only after all dislike has disappeared.
+        feedback: 5:8 asks for justice despite hatred.
+      unsure: Where does each verse say justice must reach?
+      hint: Ask whom each verse names or includes.
+  b:
+    id: qr-g12.u4.cb
+    title: Check B
+    items:
+    - id: qr-g12.u4.cb.1
+      goal: qr-g12.u4.o4
+      kind: recall
+      rationale: Recall of the readings of the balance, from lesson 16.
+      type: choice
+      prompt: Who records the literal weighing scale among the views on the balance?
+      options:
+      - id: qur
+        text: Al-Qurtubi.
+        correct: true
+        feedback: Yes. He records it from earlier figures, with other views.
+      - id: saa
+        text: Al-Sa'di alone, who rejects every other view.
+        feedback: Al-Sa'di reads it as justice, including scales. No rejection was reported.
+      - id: mq
+        text: Nobody, since all read it as something else.
+        feedback: A literal scale is recorded.
+      unsure: One name collected several views.
+      hint: Ask which commentator listed other views.
+    - id: qr-g12.u4.cb.2
+      goal: qr-g12.u4.o1
+      kind: meaning
+      rationale: Meaning of a trust as widened by al-Sa'di, from lesson 13.
+      type: choice
+      prompt: On al-Sa'di's reading, which of these is a trust?
+      options:
+      - id: secret
+        text: Something a friend told you in confidence.
+        correct: true
+        feedback: Yes. He includes secrets.
+      - id: own
+        text: A jacket you bought and wear yourself.
+        feedback: Nobody entrusted it to you.
+      - id: sky
+        text: A view from your window that you enjoy.
+        feedback: Nothing was placed in your care.
+      unsure: What did someone place in your hands?
+      hint: Ask who is relying on you.
+    - id: qr-g12.u4.cb.3
+      goal: qr-g12.u4.o3
+      kind: source
+      rationale: Reading 60:8 for what it says, from lesson 15.
+      show: q:60:8
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: kind
+        text: Kindness to those who did not fight or expel you is allowed.
+        correct: true
+        feedback: Yes. It keeps the condition and the permission.
+      - id: cmd
+        text: Allah forbids all ties with anyone of another religion.
+        feedback: The verse says the opposite for those it describes.
+      - id: only
+        text: Justice is owed only to close relatives.
+        feedback: The verse does not mention relatives.
+      unsure: Whom does the verse describe, and what does it say about them?
+      hint: Check the condition and then the permission.
+    - id: qr-g12.u4.cb.4
+      goal: qr-g12.u4.o2
+      kind: apply
+      rationale: Applying 4:135 to a new scene, from lesson 14.
+      type: sort
+      prompt: Kamal must report who damaged a shared projector. Sort each choice.
+      categories:
+      - id: 'yes'
+        label: Fits 4:135
+      - id: 'no'
+        label: Goes against it
+      items:
+      - id: me
+        text: Saying that he did it himself, if he did
+        category: 'yes'
+        feedback: Witness even against yourself.
+      - id: bro
+        text: Leaving out his brother's part to protect him
+        category: 'no'
+        feedback: 'Relatives are named: justice still applies.'
+      - id: poor
+        text: Blaming the student with less money because nobody will argue
+        category: 'no'
+        feedback: Rich or poor does not change the duty.
+      - id: seen
+        text: Saying only what he saw, whoever it concerns
+        category: 'yes'
+        feedback: He does not lapse from truth.
+      hint: Ask whether the choice bends the account toward or away from someone.
+    - id: qr-g12.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the unit's likely error, with a rival.
+      type: choice
+      prompt: Ziad's rival makes a correct point in a debate. His team wants him to dismiss it. What fits al-Sa'di
+        on justice?
+      options:
+      - id: accept
+        text: Accept what is true, even from someone he opposes.
+        correct: true
+        feedback: Yes. He does not judge a view by who holds it.
+      - id: dismiss
+        text: Dismiss it, since loyalty to the team comes first.
+        feedback: This is justice only for one's own side.
+      - id: ignore
+        text: Say nothing about it and hope that the judges miss it.
+        feedback: Hiding a true point to win is not fair dealing with it.
+      unsure: Does the point become false because of who made it?
+      hint: Judge the point apart from the speaker.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,255 @@
+id: qr-g12.u6
+number: 6
+slug: unit-6
+title: Weighing readings
+question: How do you weigh two readings?
+intro: |
+  Two students, two answers, and each thinks the other made it up. In this unit you find what a reading rests on, look for what two readings share, sum them up fairly and say honestly what is still open.
+lessons: [qr-g12.u6.l21, qr-g12.u6.l22, qr-g12.u6.l23, qr-g12.u6.l24]
+likely_error: "Thinking that weighing two readings means picking a winner and dropping the other."
+repair: "Trace the support, state what is shared, report each view as its holder would and say what remains open."
+summary_points:
+  - "Ask who holds a reading and what it rests on. Mark your own observation as yours."
+  - "State a shared core no more widely than both sides would accept, then keep the difference."
+  - "A fair summary lets each holder recognise the view, with words such as prefers and records kept."
+  - "Say what you could not check and leave open what your sources have not settled."
+key_visual: qr-g12-u6-weighing-table
+handout:
+  title: A weighing sheet
+  task: |
+    Make a sheet with five rows: the verse in plain words; reading one and who holds it; reading two and who holds it; what they share; what stays open or unchecked. Fill it for one verse from this unit.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u6.inv
+  title: One page on the good tree
+  minutes: 30
+  brief: "Build a fair one-page account of two readings of the good tree in 14:24-25, ready to use in your essay."
+  steps:
+    - id: notes
+      title: Read the notes and sort them
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:14:24-25"
+          teach_heading: The verses
+          teach: |
+            A good word is compared to a good tree with a firm root, branches reaching into heaven and fruit at every season by its Lord's permission.
+        - type: story
+          text: |
+            Noor's notes: Al-Tabari and Ibn Kathir pass on from Ibn Abbas, and al-Sa'di holds, that the good word is the testimony that there is no god but God. Al-Sa'di takes the tree as the date palm, and al-Tabari prefers this because of a sound report. Al-Qurtubi and al-Tabari also record that the tree may be the believer.
+        - type: sort
+          id: note-sort
+          evidence: guided
+          prompt: Where does each point belong on the page?
+          categories:
+            - { id: shared, label: About the good word }
+            - { id: palm, label: Tree as date palm }
+            - { id: believer, label: Tree as believer }
+          items:
+            - { id: testimony, text: "The good word is the testimony of faith.", category: shared, feedback: "The notes give this about the word, before the question of the tree." }
+            - { id: saadi, text: "Al-Sa'di takes the tree to be a date palm.", category: palm, feedback: "His reading." }
+            - { id: sound, text: "Al-Tabari prefers it because of a sound report.", category: palm, feedback: "The reason given for the preference." }
+            - { id: person, text: "Reports say the tree may be the believer.", category: believer, feedback: "Al-Qurtubi and al-Tabari record these." }
+          hint: "Ask whether it is about the word or the tree."
+    - id: weigh
+      title: Weigh the support
+      minutes: 8
+      blocks:
+        - type: choice
+          id: support
+          evidence: guided
+          prompt: What can fairly be said about the support for the two readings of the tree?
+          options:
+            - { id: reason, text: "A reason is given for al-Tabari preferring the palm.", correct: true, feedback: "Yes. The notes give that reason and do not say the other view was never held." }
+            - { id: none, text: "The believer reading has no support of any kind behind it.", feedback: "It is recorded in reports. Recorded is not the same as unsupported." }
+            - { id: proof, text: "The believer reading has been proved false by every commentator.", feedback: "Nothing in the notes says so." }
+          unsure: "What reason do the notes give, and for which view?"
+          hint: "Keep to the notes."
+        - type: choice
+          id: open-point
+          evidence: guided
+          prompt: Which line honestly marks something Noor has not checked?
+          options:
+            - { id: report, text: "I have not read the report al-Tabari relies on.", correct: true, feedback: "Yes. Her notes mention it but do not show it." }
+            - { id: verse, text: "I cannot know whether the verse mentions a tree.", feedback: "She can: the meaning of the verse is in front of her." }
+            - { id: all, text: "Nothing in my notes can be trusted at all.", feedback: "She has named sources. The gap is one particular thing." }
+          unsure: "What do her notes mention without showing?"
+          hint: "Look for something she only has by name."
+    - id: page
+      title: Write the page
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A page opening on another difference, about the balance in 55:7."
+          moves:
+            - { label: Verse, text: "God set the measure (55:7, Pickthall, 1930)." }
+            - { label: Readings, text: "Justice (Ibn Kathir); other views, such as a literal scale (recorded by al-Qurtubi)." }
+            - { label: Shared, text: "Do not wrong others past the right measure." }
+        - type: teachback
+          id: page-write
+          prompt: "Write about 100 words on the good tree: the verses in plain words, both readings with names, what they share, and one thing still open or unchecked."
+          model: |
+            Verses 14:24-25 compare a good word to a firmly rooted tree that gives fruit at every season. Al-Sa'di takes the tree as the date palm, and al-Tabari prefers this, citing a sound report. Al-Qurtubi and al-Tabari also record that it may be the believer. Both readings keep the verses' picture of something rooted that bears fruit. I have not read the report al-Tabari relies on, and I would ask a teacher to show it to me.
+          criteria:
+            - "Each reading has a holder or a recorder named."
+            - "What is shared is something both readings keep."
+            - "One open or unchecked thing is stated."
+        - type: choice
+          id: check-page
+          evidence: independent
+          prompt: "A reader asks, \"So which is it?\" Which reply is best?"
+          options:
+            - { id: give, text: "Al-Tabari prefers the palm; another reading is recorded.", correct: true, feedback: "Yes. It answers with what is known and whose preference it is." }
+            - { id: mine, text: "It is whichever one you happen to like better today.", feedback: "That ignores the support you gathered." }
+            - { id: fact, text: "It is certainly the palm, and no other view was ever put forward.", feedback: "Another view is recorded, so this is untrue." }
+          unsure: "What can you say without dropping a view?"
+          hint: "Report a preference as a preference."
+          retry:
+            prompt: "Another one. A reader asks why your page does not call one side mistaken. Which reply is best?"
+            options:
+              - { id: not, text: "What I read does not show that either is mistaken.", correct: true, feedback: "Yes. A verdict would need support you do not have." }
+              - { id: rude, text: "Because no view about any verse can ever be mistaken.", feedback: "Some views can be mistaken. You have not shown it for these." }
+              - { id: fear, text: "Because taking a position is always impolite in study.", feedback: "Positions can be stated politely. The question is what supports them." }
+  product: "About 100 words on the two readings of the good tree, with names, a shared core and one open point."
+  self_check:
+    - "Someone holding either reading would accept my account of it."
+    - "Preferences are written as preferences."
+    - "I said what I have not checked."
+  paper: "Write the four notes on slips, place them in three piles, then write the page by hand."
+checks:
+  a:
+    id: qr-g12.u6.ca
+    title: Check A
+    items:
+      - id: qr-g12.u6.ca.1
+        goal: qr-g12.u6.o1
+        kind: recall
+        rationale: "Recall of the wider reading of 50:18, from lesson 21."
+        type: choice
+        prompt: "On 50:18, which view did al-Hasan and Qatada hold?"
+        options:
+          - { id: every, text: "Every word is written.", correct: true, feedback: "Yes. This is the wider view." }
+          - { id: some, text: "Only words earning reward or blame are written.", feedback: "That view is given from Ibn Abbas." }
+          - { id: none, text: "Words are heard but none are written.", feedback: "No such view was given." }
+        unsure: "Two views were given. Which names went with which?"
+        hint: "Recall who was on each side."
+      - id: qr-g12.u6.ca.2
+        goal: qr-g12.u6.o2
+        kind: meaning
+        rationale: "Meaning of a shared core, from lesson 22."
+        type: choice
+        prompt: "What is a shared core of two readings?"
+        options:
+          - { id: both, text: "What both of them would accept.", correct: true, feedback: "Yes. It is stated no more widely than that." }
+          - { id: mix, text: "A new reading made by adding them together.", feedback: "Adding them can produce something neither holder accepts." }
+          - { id: best, text: "The part of the stronger one that you keep.", feedback: "That is a choice between them, not what they share." }
+        unsure: "Think of two overlapping circles."
+        hint: "Ask who must agree to it."
+      - id: qr-g12.u6.ca.3
+        goal: qr-g12.u6.o3
+        kind: source
+        show: "q:60:8"
+        rationale: "Restating 60:8 fairly before summing up readings of it, from lesson 23."
+        type: choice
+        prompt: "Which restatement keeps to what this verse says?"
+        options:
+          - { id: kind, text: "Kindness and justice to those described are not forbidden.", correct: true, feedback: "Yes. It keeps the people the verse describes." }
+          - { id: anyone, text: "Kindness is commanded towards anyone at all, whatever they have done.", feedback: "The verse describes particular people and says it does not forbid this." }
+          - { id: justonly, text: "Only strict justice is allowed to them, and no kindness.", feedback: "Kindness is named along with just dealing." }
+        unsure: "Read the meaning and note who is described."
+        hint: "Check both who is meant and what is said about them."
+      - id: qr-g12.u6.ca.4
+        goal: qr-g12.u6.o4
+        kind: apply
+        rationale: "Writing an honest open ending in a new case, from lesson 24."
+        type: choice
+        prompt: "Maya has two recorded readings of a phrase and no reason that decides between them. Which closing line fits?"
+        options:
+          - { id: open, text: "Both are recorded; I have found nothing that settles it.", correct: true, feedback: "Yes. It states what is known and where her search stopped." }
+          - { id: first, text: "The first is correct, because I read that one first.", feedback: "Reading order is not support." }
+          - { id: never, text: "No one in all of history could ever settle such a question.", feedback: "She knows only what she has found, not what nobody could find." }
+        unsure: "What has she found, and what has she not?"
+        hint: "Look for a claim only about her own reading."
+      - id: qr-g12.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: picking a winner and dropping the other view."
+        type: choice
+        prompt: "In a history club, two accounts differ on why a custom began. Rayan's summary keeps only the one he prefers. What should he do?"
+        options:
+          - { id: both, text: "Report both with their holders, then mark his preference.", correct: true, feedback: "Yes. The reader sees both and knows which is his." }
+          - { id: blend, text: "Blend them into one story and leave the holders out.", feedback: "A blend may be a story that neither account tells." }
+          - { id: swap, text: "Keep only the other one, so that he does not seem biased.", feedback: "That still drops a view." }
+        unsure: "What would a reader need to see to weigh them too?"
+        hint: "Ask what has gone missing."
+  b:
+    id: qr-g12.u6.cb
+    title: Check B
+    items:
+      - id: qr-g12.u6.cb.1
+        goal: qr-g12.u6.o4
+        kind: recall
+        rationale: "Recall of the objection al-Qurtubi records on 41:33, from lesson 24."
+        type: choice
+        prompt: "What was Ibn al-Arabi's objection, as al-Qurtubi records it?"
+        options:
+          - { id: date, text: "The verse is earlier than the call to prayer.", correct: true, feedback: "Yes. The verse is from Makkah and the call began in Madinah." }
+          - { id: word, text: "The verse never mentions speech or calling of any kind.", feedback: "The verse asks who is better in speech." }
+          - { id: many, text: "Too many people give the call to prayer.", feedback: "Number was not the objection." }
+        unsure: "The objection was about time."
+        hint: "Ask when each thing came."
+      - id: qr-g12.u6.cb.2
+        goal: qr-g12.u6.o3
+        kind: meaning
+        rationale: "Meaning of a fair summary, from lesson 23."
+        type: choice
+        prompt: "When is a summary of two readings fair?"
+        options:
+          - { id: own, text: "Each holder would recognise their view.", correct: true, feedback: "Yes. That is the test." }
+          - { id: equal, text: "Both get exactly the same number of words.", feedback: "Equal length can still misstate a view." }
+          - { id: none, text: "It mentions no names and no preferences.", feedback: "Names and preferences help a reader check." }
+        unsure: "Think of reading it as the other side."
+        hint: "Ask who should be able to agree with the description."
+      - id: qr-g12.u6.cb.3
+        goal: qr-g12.u6.o1
+        kind: source
+        show: "q:50:18"
+        rationale: "Keeping the wording of 50:18 apart from explanations of it, from lesson 21."
+        type: choice
+        prompt: "Which statement is in the meaning shown, not in a commentary?"
+        options:
+          - { id: ready, text: "An observer is ready as a person speaks.", correct: true, feedback: "Yes. This is what the words shown say." }
+          - { id: written, text: "Each word is written down by two angels.", feedback: "Writing and two angels come from explanations, not from these words." }
+          - { id: reward, text: "Only words that earn reward are recorded.", feedback: "That is a reading of what is written, and it is not in these words." }
+        unsure: "Look only at the words in front of you."
+        hint: "Point to each part of the statement in the meaning."
+      - id: qr-g12.u6.cb.4
+        goal: qr-g12.u6.o2
+        kind: apply
+        rationale: "Finding a shared core in a new case, from lesson 22."
+        type: choice
+        prompt: "One reader says a club rule asks members to tidy their own desk. Another says it asks them to tidy the whole room, desks included. What do the readings share?"
+        options:
+          - { id: desk, text: "Members tidy their own desk.", correct: true, feedback: "Yes. Both readings include this." }
+          - { id: room, text: "Members tidy the whole room.", feedback: "Only the second reader says so." }
+          - { id: none, text: "Members need not tidy anything.", feedback: "Both readings ask for some tidying." }
+        unsure: "Which duty appears in both?"
+        hint: "Remove what only one reader adds."
+      - id: qr-g12.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Spotting a dropped or judged view in new sentences, aimed at the unit's likely error."
+        type: sort
+        prompt: "Two writers differ on the best way to store seeds. Sort these summary lines."
+        categories:
+          - { id: fair, label: Fair }
+          - { id: not, label: Not fair }
+        items:
+          - { id: two, text: "One advises jars; the other advises paper bags.", category: fair, feedback: "Both views are stated plainly." }
+          - { id: fool, text: "Only a careless writer would advise bags.", category: not, feedback: "It blames a person and states no reason." }
+          - { id: drop, text: "Writers advise jars.", category: not, feedback: "The other view has vanished." }
+          - { id: pref, text: "I prefer jars, though one writer advises bags.", category: fair, feedback: "The preference is marked and the other view stays." }
+        hint: "Ask whether both writers could accept the line as a report."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,238 @@
+id: qr-g12.u7
+number: 7
+slug: unit-7
+title: A recitation portfolio
+question: How do you keep your own honest record?
+intro: |
+  A page that says "I know it now" tells a later reader very little. In this unit you plan entries, separate what you can check yourself from what a qualified teacher checks, plan practice across weeks and prepare a good question for a safe listener.
+lessons: [qr-g12.u7.l25, qr-g12.u7.l26, qr-g12.u7.l27, qr-g12.u7.l28]
+likely_error: "Thinking that a full portfolio proves that the recitation is correct."
+repair: "A portfolio shows what you practised and what you noticed. Only a qualified listener can check whether the recitation is correct."
+summary_points:
+  - "An entry records the passage, the date, what you practised, what you noticed and who listened."
+  - "You can check your sessions and counts. A qualified teacher checks correctness."
+  - "Plan short sessions with review days, and change the plan when your entries show you should."
+  - "Choose a listener who is qualified and safe, tell a trusted adult, and ask a clear question."
+  - "Qur'an 17:36 says not to follow what you have no knowledge of; the lesson uses it to keep records honest."
+key_visual: qr-g12-u7-entry-card
+handout:
+  title: Portfolio page
+  task: |
+    Rule a page with five boxes: passage, date, what I practised, what I noticed, who listened. Fill one page for a made-up learner. Below it, write one question for a teacher and one thing that only the teacher can check.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u7.inv
+  title: Imran's notebook
+  minutes: 30
+  brief: "A made-up learner, Imran, shows three weeks of notes. Sort what he can claim, repair his record and write him a better plan with a question for a teacher."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Week 1, Monday: "Practised 96:1-5. Great, I have it." Wednesday: "Looked at the page at verse 3." Week 2: no entries. Week 3, Friday: "An app says my reading is perfect. I only typed my notes into it." Saturday: "Practised 31:19 twice. A friend liked it."
+        - type: sort
+          id: imran-sort
+          evidence: guided
+          prompt: Sort what Imran wrote.
+          categories:
+            - { id: fact, label: Something that happened }
+            - { id: claim, label: A claim nobody has checked }
+          items:
+            - { id: verse3, text: He looked at the page at verse 3., category: fact, feedback: "He could notice this himself." }
+            - { id: twice, text: He practised 31:19 twice., category: fact, feedback: "A count of his own sessions." }
+            - { id: have, text: He has 96:1-5 now., category: claim, feedback: "No review and no listener supports this." }
+            - { id: perfect, text: His reading is perfect., category: claim, feedback: "The app saw typed notes and heard nothing." }
+          hint: "Ask whether he saw or did it, or whether it is a judgement."
+    - id: gap
+      title: The missing week
+      minutes: 6
+      blocks:
+        - type: choice
+          id: gap-line
+          evidence: guided
+          prompt: What should Imran add for Week 2?
+          options:
+            - { id: none, text: "\"Week 2: no sessions.\"", correct: true, feedback: "Yes. A gap is true information, and no private reason is needed." }
+            - { id: guess, text: "\"Week 2: some practice, probably.\"", feedback: "Nothing shows that any practice happened." }
+            - { id: blank, text: "Leave no trace that there was a Week 2.", feedback: "Then his record looks as if the weeks ran on." }
+          unsure: "What does the notebook show for that week?"
+          hint: "Write only what the notes support."
+    - id: plan
+      title: Plan three weeks and a question
+      minutes: 16
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A plan for another learner, Layla."
+          moves:
+            - { label: Sessions, text: "96:1-5 on Sunday and Wednesday." }
+            - { label: Review, text: "Friday, with one spare day on Saturday." }
+            - { label: Question, text: "Would you hear verse 2 and name one thing to work on?" }
+        - type: teachback
+          id: imran-plan
+          prompt: "Rewrite one of Imran's claims as a fact, plan three weeks for him with review days, and write one question for a teacher."
+          model: |
+            "I practised 96:1-5 once on Monday; not yet checked." Week 1: Sunday and Wednesday on 96:1-5, Friday review. Week 2: add 31:19 on one day. Week 3: review both and ask a teacher. Question: "Could you hear 96:1-3 and tell me what to work on first?"
+          criteria:
+            - "The rewritten line claims only what happened."
+            - "The plan has review days and room for a lost day."
+            - "The question names a passage and asks for something a listener can do."
+        - type: choice
+          id: check-plan
+          evidence: independent
+          prompt: "Imran wants to show his notebook as proof that his recitation is correct. What is the best reply?"
+          options:
+            - { id: shows, text: "It shows practice; a teacher must hear you for more.", correct: true, feedback: "Yes. The notebook has a real use and a clear limit." }
+            - { id: yes, text: "If every page is filled in, it is good enough proof.", feedback: "Full pages still record only what he did and noticed." }
+            - { id: bin, text: "Without a teacher, the notebook is of no use to anyone.", feedback: "It is useful for planning and gives a teacher a start." }
+          unsure: "What can a page show, and what needs an ear?"
+          hint: "Keep the two kinds of check apart."
+          retry:
+            prompt: "Another one. Imran's friend offers to sign each entry to say it was correct. What should Imran do?"
+            options:
+              - { id: heard, text: "Note that the friend heard it, not that it was right.", correct: true, feedback: "Yes. It records who listened and does not claim a judgement the friend may not be able to make." }
+              - { id: sign, text: "Accept the signature as proof that every entry is correct.", feedback: "A friend's liking or signature is not a qualified check." }
+              - { id: forbid, text: "Never let anyone but a teacher hear any of his practice.", feedback: "A friend may listen; the record only has to say what that means." }
+  product: "A rewritten entry, a three-week plan with review days and one question for a teacher."
+  self_check:
+    - "My rewritten line claims only what happened."
+    - "My plan has review days and a spare day."
+    - "My question names a passage and can be answered."
+    - "I did not claim that anything was correct."
+  paper: "Copy Imran's lines onto slips and sort them into two piles. Then draw the three-week grid and write the question under it."
+checks:
+  a:
+    id: qr-g12.u7.ca
+    title: Check A
+    items:
+      - id: qr-g12.u7.ca.1
+        goal: qr-g12.u7.o1
+        kind: recall
+        rationale: "Recall of the five parts of an entry, from lesson 25."
+        type: choice
+        prompt: "Which set of parts makes a useful portfolio entry?"
+        options:
+          - { id: five, text: "Passage, date, practised, noticed, who listened.", correct: true, feedback: "Yes. These let a later reader see what happened." }
+          - { id: mark, text: "Passage, mark out of ten, praise, date, a signature.", feedback: "A mark and praise are verdicts, not a record of what happened." }
+          - { id: copy, text: "Passage copied out, its length, a title, a picture.", feedback: "These say nothing about what you did or who heard it." }
+        unsure: "What would you want to know a month later?"
+        hint: "Look for the list that records events."
+      - id: qr-g12.u7.ca.2
+        goal: qr-g12.u7.o3
+        kind: meaning
+        rationale: "Meaning of a review day, from lesson 27."
+        type: choice
+        prompt: "What is a review day in a practice plan?"
+        options:
+          - { id: back, text: "A planned day for going back over earlier work.", correct: true, feedback: "Yes. It shows what has stayed." }
+          - { id: spare, text: "A free day when nothing is planned at all, in any week.", feedback: "That is a spare day. A review day has its own work." }
+          - { id: judge, text: "A day when a friend tells you how well you have done.", feedback: "That is not a part of the plan's definition, and a friend may not judge correctness." }
+        unsure: "Think about what the word 'review' asks you to look at."
+        hint: "Ask what is done on that day."
+      - id: qr-g12.u7.ca.3
+        goal: qr-g12.u7.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, from lesson 26."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of.", correct: true, feedback: "Yes. The verse opens with this." }
+          - { id: record, text: "Keep a written record of everything you hear.", feedback: "The verse names hearing but says nothing about writing records." }
+          - { id: teacher, text: "Only teachers will be asked about what they see.", feedback: "The verse speaks to people in general and names no group." }
+        unsure: "Read the first sentence again."
+        hint: "Match each statement to words in the verse."
+      - id: qr-g12.u7.ca.4
+        goal: qr-g12.u7.o4
+        kind: apply
+        rationale: "Choosing a safe and qualified listener, from lesson 28."
+        type: choice
+        prompt: "Yusuf is offered free private lessons by someone he does not know, who asks him not to tell anyone. What should he do?"
+        options:
+          - { id: tell, text: "Decline and tell a trusted adult.", correct: true, feedback: "Yes. A request for secrecy is a clear warning sign." }
+          - { id: once, text: "Try one lesson and see if it helps him.", feedback: "One lesson is already private contact with a stranger." }
+          - { id: record, text: "Record the lessons and keep them to himself.", feedback: "Recording does not make secret contact safe." }
+        unsure: "Which part of the offer should worry him?"
+        hint: "Weigh safety before skill."
+      - id: qr-g12.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a portfolio as proof."
+        type: choice
+        prompt: "Dina has twenty entries and says her recitation is therefore correct. What is fair?"
+        options:
+          - { id: done, text: "They show practice, not correctness.", correct: true, feedback: "Yes. A qualified listener checks correctness." }
+          - { id: yes, text: "Twenty entries are enough to show it.", feedback: "A larger number of entries changes nothing about what they can show." }
+          - { id: none, text: "The entries are of no value at all now.", feedback: "They show her effort and give a teacher a start." }
+        unsure: "What does an entry record?"
+        hint: "Ask who has judged the recitation."
+  b:
+    id: qr-g12.u7.cb
+    title: Check B
+    items:
+      - id: qr-g12.u7.cb.1
+        goal: qr-g12.u7.o2
+        kind: recall
+        rationale: "Recall of what a learner can self-check, from lesson 26."
+        type: choice
+        prompt: "Which of these can you check for yourself?"
+        options:
+          - { id: count, text: "How many days you practised.", correct: true, feedback: "Yes. Your dated entries show it." }
+          - { id: right, text: "Whether a verse is recited rightly.", feedback: "That is a teacher's check." }
+          - { id: fixed, text: "Whether a named problem has gone.", feedback: "Someone qualified needs to hear it again." }
+        unsure: "Which one is settled by a count?"
+        hint: "Look for the one that needs no listener."
+      - id: qr-g12.u7.cb.2
+        goal: qr-g12.u7.o1
+        kind: meaning
+        rationale: "Meaning of an honest entry, from lesson 25."
+        type: choice
+        prompt: "What makes a portfolio entry honest?"
+        options:
+          - { id: match, text: "It records only what really happened.", correct: true, feedback: "Yes, including gaps and doubts." }
+          - { id: full, text: "It fills every box, even if by guessing.", feedback: "A guess in a box claims more than you know." }
+          - { id: nice, text: "It keeps a hopeful tone and leaves out gaps.", feedback: "Hope is welcome, but a left-out gap misleads you." }
+        unsure: "Think about the missed session."
+        hint: "Ask what a reader can rely on."
+      - id: qr-g12.u7.cb.3
+        goal: qr-g12.u7.o4
+        kind: source
+        show: "q:16:43"
+        rationale: "Reading 16:43 for what it says, apart from wider uses, from lesson 28."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: ask, text: "Ask those of the Remembrance if you do not know.", correct: true, feedback: "Yes. Using it for finding a teacher is a further step." }
+          - { id: recite, text: "Recite only before a teacher who has been trained.", feedback: "The verse does not mention reciting or training." }
+          - { id: pay, text: "Seek knowledge from anyone who offers to teach.", feedback: "The verse names particular people to ask, not anyone who offers." }
+        unsure: "Who does the verse tell hearers to ask?"
+        hint: "Keep to the words of the verse."
+      - id: qr-g12.u7.cb.4
+        goal: qr-g12.u7.o3
+        kind: apply
+        rationale: "Adjusting a plan from evidence, from lesson 27."
+        type: choice
+        prompt: "Karim's entries show one session a week, though he planned four. What is the best change?"
+        options:
+          - { id: less, text: "Plan two, with a review day.", correct: true, feedback: "Yes. It fits what he does and still goes back." }
+          - { id: more, text: "Plan six, so that he does four.", feedback: "Planning far above what happens only widens the gap." }
+          - { id: stop, text: "Stop planning until next year.", feedback: "Then there is no review and nothing to learn from." }
+        unsure: "What do the entries say?"
+        hint: "Let the record guide the plan."
+      - id: qr-g12.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at treating a tool's praise as a check."
+        type: choice
+        prompt: "A reading tool shows a green tick after Hiba types that she practised. What may her entry say?"
+        options:
+          - { id: typed, text: "That she practised; the tick checks nothing.", correct: true, feedback: "Yes. It only reacted to what she typed." }
+          - { id: tick, text: "That the tool confirmed her recitation as right.", feedback: "It heard no recitation." }
+          - { id: both, text: "That the tick proves she practised well.", feedback: "A tick after typing cannot show how she practised." }
+        unsure: "What did the tool actually receive?"
+        hint: "Ask who, if anyone, has heard her."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

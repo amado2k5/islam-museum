@@ -1,0 +1,154 @@
+id: qr-g12.u2.l8
+unit: qr-g12.u2
+number: 8
+slug: two-answers-one-page
+title: Two answers, one page
+question: "When two commentators differ, what do you write?"
+outcome:
+  id: qr-g12.u2.o4
+  can: report two differing explanations with their owners and leave the verdict open
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verdict, term: verdict, plain: "a decision that one view is right and another wrong" }
+  - { id: attribute, term: attribute, plain: "to say whose view or words something is" }
+sources: ["q:50:18", "q:2:83", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:maarif-al-quran", "w:tafsir-al-saadi"]
+
+steps:
+  - id: open
+    title: Choose one and delete the rest?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farah finds two explanations of a verse. Her essay is nearly full. She thinks of keeping the one she likes and writing, "Commentators agree."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with that plan?
+        options:
+          - { id: false, text: "It says there is agreement when she has seen a difference.", correct: true, feedback: "Yes. The sentence would be untrue, whichever view is better." }
+          - { id: space, text: "An essay must hold every explanation that was ever given.", feedback: "No essay can do that. It can be honest about what it leaves out." }
+          - { id: like, text: "A writer may never say that one view seems stronger to her.", feedback: "She may, if it is marked as hers and the other view is reported fairly." }
+        unsure: "Read her planned sentence beside what she found."
+        hint: "Ask whether the sentence matches what she read."
+
+  - id: read
+    title: A difference to report
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:50:18"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that no word is uttered without an observer ready with the person.
+        applies: |
+          The question below is about what is recorded.
+      - type: text
+        text: |
+          Al-Tabari, al-Qurtubi and Ma'arif report a difference among early readers. Al-Hasan and Qatada held that every word is written. Ibn Abbas, and also Ikrimah, held that only words that earn reward or blame are written. Ma'arif adds that Ibn Kathir prefers "every word", and reports a view that reconciles the two.
+      - type: gloss
+        term: verdict
+      - type: gloss
+        term: attribute
+      - type: source
+        ref: "q:2:83"
+        teach_heading: Another difference
+        teach: |
+          Within a covenant with the Children of Israel, the verse includes speaking kindly to people.
+        applies: |
+          Al-Tabari takes the good speech as a particular good kind. Al-Sa'di widens it to all kind talk.
+      - type: text
+        text: |
+          A fair report has four moves: name the question, give each view with its owner, say what they share, and say what you leave open.
+      - type: text
+        text: |
+          Why not simply choose? Sometimes you may have good reasons. But a reader deserves to see the difference, and to see it in words each side would accept. Watch for leaning words such as merely or surely. Also notice whose disagreement it is: on 50:18 the difference is among early readers that the commentators report, not a quarrel between the commentators' own books. Finding the shared ground does not erase the difference.
+      - type: more
+        title: "Every word, or some"
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari reports the two early views on what is written.
+      - type: more
+        title: "The same reports"
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi also reports both.
+      - type: figure
+        asset: qr-g12-u2-two-views
+      - type: example
+        title: A worked example
+        setup: "Farah rewrites her sentence."
+        moves:
+          - { label: Question, text: "On 50:18, which words are written?" }
+          - { label: Views, text: "Al-Hasan and Qatada: every word. Ibn Abbas: those that earn reward or blame. (Reported by al-Tabari and al-Qurtubi.)" }
+          - { label: Shared, text: "Words matter, and there is one ready to observe them." }
+          - { label: Open, text: "I do not decide between them here." }
+      - type: more
+        title: May I say which I find stronger?
+        text: |
+          Yes, if you have a reason, mark it as your own, and still state the other view so that its holders would recognise it. Sometimes the honest sentence is that you have not read enough to judge.
+
+  - id: try
+    title: Put the report in order
+    minutes: 4
+    blocks:
+      - type: more
+        title: "A reported preference"
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif says Ibn Kathir prefers that every word is written, and reports a view that reconciles the two.
+      - type: more
+        title: "Kind talk, widely"
+        source: "w:tafsir-al-saadi"
+        text: |
+          On 2:83 al-Sa'di takes good speech to include all kind talk, including urging right and forbidding wrong.
+      - type: order
+        id: order-report
+        evidence: guided
+        prompt: "Order the moves of a fair report on 2:83."
+        items:
+          - { id: q, text: "Name the question: how wide is the good speech asked for?" }
+          - { id: v, text: "Give al-Tabari's view and al-Sa'di's view, each with its name." }
+          - { id: s, text: "Say what they share: speech to people should be good." }
+          - { id: o, text: "Say what you leave open." }
+        orders: [[q, v, s, o]]
+        why: "A reader needs the question first, then the views with owners, then what joins them, then what remains."
+        hint: "Think what a reader needs to know before each next part."
+
+  - id: transfer
+    title: A new difference
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "On 96:3, al-Qurtubi records a view that most generous means forbearing with people's ignorance, and says generous is closer. Which report is fair?"
+        options:
+          - { id: both, text: "He records the view forbearing, and judges the meaning generous closer.", correct: true, feedback: "Yes. It gives the recorded view and says that the judgement is his." }
+          - { id: mine, text: "The word means generous, and there has never been any other view.", feedback: "He records another view, so this removes it and states a verdict as fact." }
+          - { id: flip, text: "He teaches that it means forbearing with people, and he firmly rejects the word generous.", feedback: "This reverses what he says." }
+        reason:
+          prompt: Why mention that the judgement is al-Qurtubi's?
+          options:
+            - { id: owner, text: "So a reader knows who weighed the views and can check it.", correct: true, feedback: "Yes. A judgement needs an owner as much as a view does." }
+            - { id: long, text: "So the sentence grows longer and looks more learned to others.", feedback: "Length is not the aim. Being checkable is." }
+            - { id: end, text: "So that nobody is allowed to question the judgement again.", feedback: "Naming him does not close the question." }
+        unsure: "Which view did he record, and which did he favour?"
+        hint: "Check each report for who holds what."
+        retry:
+          prompt: "Another one. On why the word read is repeated, al-Qurtubi says it is for emphasis; Ma'arif says first for Prophet Muhammad himself, then to convey to others. What do you write?"
+          options:
+            - { id: two, text: "Both explanations, each with its name, and no claim that one wins.", correct: true, feedback: "Yes. A reader sees both and who holds them." }
+            - { id: pick, text: "The longer one only, presented as what the commentators all say.", feedback: "That drops one view and claims an agreement that was not shown." }
+            - { id: blend, text: "A new mixture of the two, credited equally to both of the authors.", feedback: "Neither wrote your mixture, so neither should be credited with it." }
+
+recall:
+  - { id: qr-g12.u2.l8.r1, q: "What are the four moves of a fair report of a difference?", a: "Name the question, give each view with its owner, say what they share and say what you leave open." }
+  - { id: qr-g12.u2.l8.r2, q: "What difference is reported on 50:18?", a: "Whether every word is written, or only words that earn reward or blame." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a four-sentence report on the difference over 50:18. Then ask: would a person who holds each view agree that you stated it fairly? Change any word that leans.

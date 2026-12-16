@@ -1,0 +1,134 @@
+id: qr-g12.u2.l5
+unit: qr-g12.u2
+number: 5
+slug: three-old-shelves
+title: Three old shelves
+question: "What did the classical commentators work from?"
+outcome:
+  id: qr-g12.u2.o1
+  can: name al-Tabari, al-Qurtubi and Ibn Kathir and describe kinds of material they use
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: classical, term: classical commentary, plain: "here, the older works of al-Tabari, al-Qurtubi and Ibn Kathir" }
+  - { id: report, term: report, plain: "something handed on about what was said or done, with those who passed it on" }
+sources: ["q:96:1-5", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: An answer from nowhere
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rania asks two friends what a commentary is. Leo says, "It is one scholar's thoughts, made up as he reads." Noor says, "I think they also bring together things that earlier people said." Rania wants to see for herself.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what would you expect an old commentary to hold?
+        options:
+          - { id: mix, text: "Earlier explanations, reports and word study, and the author's own weighing.", correct: true, feedback: "Yes. You will see each of these in the passages below." }
+          - { id: alone, text: "Only the author's own private impressions of each verse, with nobody earlier ever mentioned.", feedback: "The passages below show authors naming earlier people and views." }
+          - { id: copy, text: "Only the verses copied out again, with no explanation beside them.", feedback: "A commentary explains. Copying a verse alone would not do that." }
+        unsure: "Think of what you would need in order to explain an old, short passage."
+        hint: "Think about what a scholar could draw on besides his own ideas."
+
+  - id: read
+    title: Five verses, three authors
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:96:1-5"
+        teach_heading: What these verses say
+        teach: |
+          They tell the hearer to read in the name of the Lord who creates, who created the human being from a clot. They say again: read, for the Lord is most bounteous, who teaches by the pen and teaches humans what they did not know.
+        applies: |
+          Each commentator begins from these words.
+      - type: gloss
+        term: classical
+      - type: gloss
+        term: report
+      - type: text
+        text: |
+          Al-Tabari died in the year 310 after the Hijrah, al-Qurtubi in 671 and Ibn Kathir in 774.
+
+          On 96:4 al-Tabari quotes an earlier scholar, Qatada: without the pen, neither religion nor life would be in good order. On 96:1 al-Qurtubi says that most commentators hold these to be the first words revealed, from a report of Aishah in al-Bukhari's collection. He also notes other views and judges the first one sound. On 96:2 he explains the word *alaq* as blood, and links the name to its clinging.
+
+          Ibn Kathir also draws on earlier people. On another verse, 20:114, he quotes Ibn Uyayna, who said that Prophet Muhammad kept growing in knowledge until his death.
+      - type: text
+        text: |
+          So an old commentary is partly a collection. When you read one, ask of each line: is the author passing something on, explaining a word, or deciding? The answers change what you may claim. A remark he quotes belongs first to the person quoted. A judgement belongs to him. Neither is the verse. It is also fair to ask how strong a passed-on report is, a question this course leaves to scholars of reports.
+      - type: more
+        title: "Al-Tabari on the name of your Lord"
+        source: "w:tafsir-al-tabari"
+        text: |
+          On 96:1 al-Tabari explains reading in the name of your Lord as mentioning your Lord.
+      - type: more
+        title: "Ibn Kathir passes on a saying"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          On 20:114 Ibn Kathir quotes Ibn Uyayna on Prophet Muhammad's growth in knowledge until his death.
+      - type: figure
+        asset: qr-g12-u2-commentators
+      - type: example
+        title: A worked example
+        setup: "Rania sorts what al-Qurtubi does on 96:1."
+        moves:
+          - { label: A report, text: "He rests the point on a report of Aishah." }
+          - { label: Other views, text: "He notes that some named other first passages." }
+          - { label: His judgement, text: "He says which view he finds sound." }
+
+  - id: try
+    title: What kind of material?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-material
+        evidence: guided
+        prompt: "What kind of material is each example?"
+        categories:
+          - { id: early, label: An earlier person's explanation }
+          - { id: word, label: Explaining a word }
+          - { id: weigh, label: The author weighing views }
+        items:
+          - { id: qatada, text: "Al-Tabari gives what Qatada said about the pen.", category: early, feedback: "The words are Qatada's, passed on by al-Tabari." }
+          - { id: alaq, text: "Al-Qurtubi says that alaq means blood.", category: word, feedback: "He is explaining a word of the verse." }
+          - { id: sound, text: "Al-Qurtubi judges one view of the first revelation sound.", category: weigh, feedback: "Here he decides between views." }
+          - { id: uyayna, text: "Ibn Kathir quotes Ibn Uyayna.", category: early, feedback: "He passes on an earlier scholar's words." }
+        hint: "Ask whether the author is passing something on, explaining a term or deciding."
+      - type: more
+        title: What these words are not
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          The commentators' remarks on how a human being begins belong to their own time. Do not present them as modern science.
+
+  - id: transfer
+    title: A new statement
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up study card says, \"Classical commentaries only give one opinion each, without saying where it came from.\" Which reply fits what you read?"
+        options:
+          - { id: not, text: "Here they name earlier people, give reports and note other views.", correct: true, feedback: "Yes. The examples show all three, though only from a few passages." }
+          - { id: agree, text: "That is right, as an old commentary gives only one view on each of the verses.", feedback: "Al-Qurtubi notes more than one view on the first revelation." }
+          - { id: never, text: "They never judge between views, and leave each reader to decide.", feedback: "Al-Qurtubi does judge one view sound." }
+        unsure: "Look back at what al-Qurtubi did on 96:1."
+        hint: "Test each reply against one example from the reading."
+        retry:
+          prompt: "Another one. Someone says al-Tabari said, himself, that without the pen neither religion nor life would be in good order. How should this be put?"
+          options:
+            - { id: quotes, text: "Al-Tabari quotes Qatada as saying it, on verse 96:4.", correct: true, feedback: "Yes. It names both the speaker and the book that passes the words on." }
+            - { id: own, text: "Al-Tabari says it as his own view, at the start of surah 96.", feedback: "He gives it as Qatada's words, not as his own opening view." }
+            - { id: verse, text: "Verse 96:4 says it, so no commentator needs to be named.", feedback: "The verse speaks of teaching by the pen. The wider remark is Qatada's." }
+
+recall:
+  - { id: qr-g12.u2.l5.r1, q: "Name the three classical commentators of this lesson.", a: "Al-Tabari, al-Qurtubi and Ibn Kathir." }
+  - { id: qr-g12.u2.l5.r2, q: "Give two kinds of material that appeared in the passages read.", a: "For example earlier people's explanations, a report, explanation of a word and the author's judgement." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes with the names al-Tabari, al-Qurtubi and Ibn Kathir. In each, write one thing this lesson showed him doing, with the verse number.

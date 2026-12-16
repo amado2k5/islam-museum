@@ -1,0 +1,346 @@
+id: qr-g12.u3
+number: 3
+slug: unit-3
+title: Speech that does good
+question: What does good speech look like?
+intro: A blunt report, a parable of a tree, a sharp remark and a chat about someone absent. In this unit you read
+  verses about speech, see what named commentators say, and keep their words apart from your own.
+lessons:
+- qr-g12.u3.l9
+- qr-g12.u3.l10
+- qr-g12.u3.l11
+- qr-g12.u3.l12
+likely_error: Thinking that kind speech means putting up with harm without telling anyone.
+repair: Choose what you say with care, and tell a trusted adult about harm. Asking for help is not backbiting.
+summary_points:
+- Qur'an 33:70 asks for words straight to the point. Commentators explain the key word in more than one way.
+- A parable can be read in more than one way. Name who reads it how.
+- Answering with what is better means not copying the harm. It does not mean hiding it.
+- Qur'an 49:11-12 names mockery, insulting names, suspicion, spying and backbiting.
+key_visual: qr-g12-u3-tree
+handout:
+  title: Before you speak
+  task: 'Make a card with four made-up situations: reporting a fact, answering an insult, talking about an absent
+    person, and seeing someone threatened. For each, write one question to ask before speaking and the verse reference
+    that prompted it.'
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u3.inv
+  title: A speech guide that keeps its sources visible
+  minutes: 30
+  brief: A fictional student club wants a one-page guide to good speech. Its first draft mixes verses, commentators
+    and opinion. Repair it, then write your own short version.
+  steps:
+  - id: draft
+    title: Read the draft
+    minutes: 7
+    blocks:
+    - type: story
+      text: 'The draft says: "1. Speak straight to the point. 2. Straight means an arrow. 3. A good word is a date
+        palm. 4. I think tone matters most. 5. All scholars say silence is always best."'
+    - type: sort
+      id: layers
+      evidence: guided
+      prompt: Sort the first four lines by the layer each belongs to.
+      categories:
+      - id: v
+        label: Verse meaning
+      - id: c
+        label: Commentator
+      - id: m
+        label: Writer's comment
+      items:
+      - id: one
+        text: Speak straight to the point.
+        category: v
+        feedback: This restates 33:70 in Pickthall's English.
+      - id: two
+        text: Straight means an arrow aimed at a mark.
+        category: c
+        feedback: Al-Qurtubi links the word to aim. The line needs his name.
+      - id: three
+        text: A good word is a date palm.
+        category: c
+        feedback: The palm comes from commentators, including al-Sa'di. The verse says a goodly tree.
+      - id: four
+        text: I think tone matters most.
+        category: m
+        feedback: The words I think mark it as the writer's view.
+      hint: For each line, ask whose words or thought it is.
+  - id: claim
+    title: Test the big claim
+    minutes: 8
+    blocks:
+    - type: choice
+      id: allsay
+      evidence: guided
+      prompt: Line 5 says all scholars say silence is always best. What should the editor do?
+      options:
+      - id: cut
+        text: Cut it, since nothing read here supports it.
+        correct: true
+        feedback: Yes. It claims far more than the sources you have.
+      - id: soft
+        text: Change it to say most scholars say so.
+        feedback: Changing all to most still invents a count.
+      - id: keep
+        text: Keep it, since silence avoids every harm.
+        feedback: It may avoid some harm, but the claim about scholars is still unsupported.
+      unsure: Which source in your notes says this?
+      hint: Ask what you could show if challenged.
+  - id: write
+    title: Write and check your guide
+    minutes: 15
+    blocks:
+    - type: example
+      title: A worked entry
+      setup: One entry in a finished guide.
+      moves:
+      - label: Verse
+        text: Speak what is kindlier (Qur'an 17:53, Pickthall, 1930).
+      - label: Commentator
+        text: 'Al-Tabari, on 17:53, reports from al-Hasan: do not answer in kind.'
+      - label: Comment
+        text: 'My suggestion: wait before replying.'
+      - label: Limit
+        text: Tell a trusted adult about threats or repeated insults.
+    - type: teachback
+      id: guide
+      prompt: Write two more entries for the guide, from different passages in this unit, each with verse, named
+        commentator, comment and limit. Then say it aloud as a one-minute talk.
+      model: 'Verse: speak words straight to the point (Qur''an 33:70). Commentator: al-Sa''di includes gentle speech.
+        Comment: I would correct a fact without an insult. Limit: this does not cover every hard case. Second entry:
+        do not backbite (49:12); al-Sa''di explains it as talk the person would dislike; I would leave a chat that
+        turns on someone; reporting harm is different.'
+      criteria:
+      - Each entry has a reference with verse number and translator.
+      - Each explanation carries the commentator's name.
+      - Comments are marked as yours and one limit is stated.
+  product: A one-page speech guide with two or three entries, each showing verse, commentator, your comment and
+    a limit.
+  self_check:
+  - No line claims what all scholars say.
+  - Every commentator point has a name and a verse.
+  - My own suggestions are marked as mine.
+  - My guide says reporting harm is separate.
+  paper: Draw three columns headed Verse, Commentator and My comment. Copy the draft lines into them, then write
+    your two new entries underneath.
+checks:
+  a:
+    id: qr-g12.u3.ca
+    title: Check A
+    items:
+    - id: qr-g12.u3.ca.1
+      goal: qr-g12.u3.o1
+      kind: recall
+      rationale: Recall of the image linked to sadid, from lesson 9.
+      type: choice
+      prompt: Which commentator links the word for straight speech to aiming an arrow?
+      options:
+      - id: qur
+        text: Al-Qurtubi.
+        correct: true
+        feedback: Yes. He gives the image of aim.
+      - id: tab
+        text: Al-Tabari.
+        feedback: Al-Tabari explains it as fair and true speech.
+      - id: saa
+        text: Al-Sa'di.
+        feedback: Al-Sa'di speaks of correctness, or coming near it, and of gentleness.
+      unsure: Three explanations were given. Which one used a picture?
+      hint: Ask which name went with the picture of aim.
+    - id: qr-g12.u3.ca.2
+      goal: qr-g12.u3.o2
+      kind: meaning
+      rationale: Meaning of the parable and its readings, from lesson 10.
+      type: choice
+      prompt: What does it mean to say a parable has two readings here?
+      options:
+      - id: two
+        text: Named writers explain its parts differently.
+        correct: true
+        feedback: Yes. A fair note gives each with its holder.
+      - id: both
+        text: The verse has two different Arabic texts for one picture.
+        feedback: The difference is in explanation, not in the text.
+      - id: free
+        text: Each reader may choose any meaning for the tree.
+        feedback: These readings come from named writers with reasons or reports.
+      unsure: 'Think about the tree. What differed: the words or the explanations?'
+      hint: Ask where the difference lies.
+    - id: qr-g12.u3.ca.3
+      goal: qr-g12.u3.o3
+      kind: source
+      rationale: Reading 17:53 for what it says, from lesson 11.
+      show: q:17:53
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: kind
+        text: Speak kindly; the devil sows discord.
+        correct: true
+        feedback: Yes. Both points are in the verse.
+      - id: friend
+        text: Kind speech always turns every enemy into a friend.
+        feedback: This verse does not say so.
+      - id: quiet
+        text: Stay silent whenever anyone disagrees with you.
+        feedback: The verse asks for speech that is kindlier, not for silence.
+      unsure: Which words of the verse support each statement?
+      hint: Match each statement to the verse in front of you.
+    - id: qr-g12.u3.ca.4
+      goal: qr-g12.u3.o4
+      kind: apply
+      rationale: Applying 49:11-12 to a new scene, from lesson 12.
+      type: choice
+      prompt: Rami opens a classmate's diary to find something to joke about. Which part of 49:12 does this most
+        directly go against?
+      options:
+      - id: spy
+        text: The call not to spy.
+        correct: true
+        feedback: Yes. He is searching for what is hidden.
+      - id: name
+        text: The call not to use nicknames.
+        feedback: That is in verse 11, and no name is used here.
+      - id: heard
+        text: The image of branches reaching to heaven.
+        feedback: That belongs to the parable of the tree.
+      unsure: What is Rami doing before any joke is told?
+      hint: Ask what act happens first.
+    - id: qr-g12.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Aimed at the unit''s likely error: that kind speech means accepting harm.'
+      type: choice
+      prompt: Dana is being threatened by messages. A friend says, "Good speech means you just reply kindly." What
+        is best?
+      options:
+      - id: adult
+        text: Tell a trusted adult about the threats.
+        correct: true
+        feedback: Yes. How to speak and whether to get help are separate.
+      - id: nice
+        text: Follow the advice and answer each threat warmly.
+        feedback: A threat calls for help, not only for manners.
+      - id: same
+        text: Reply with a threat so the sender learns a lesson.
+        feedback: This answers in kind and adds danger.
+      unsure: What does the advice leave out?
+      hint: Ask who can help make her safe.
+  b:
+    id: qr-g12.u3.cb
+    title: Check B
+    items:
+    - id: qr-g12.u3.cb.1
+      goal: qr-g12.u3.o4
+      kind: recall
+      rationale: Recall of backbiting as explained in lesson 12.
+      type: choice
+      prompt: In the explanation al-Sa'di gives, citing a report, what is backbiting?
+      options:
+      - id: dis
+        text: Saying of your brother what he dislikes, even if true.
+        correct: true
+        feedback: Yes. Truth does not remove it.
+      - id: lie
+        text: Saying of your brother something you know is untrue.
+        feedback: The explanation says even if true.
+      - id: face
+        text: Telling your brother a hard fact to his face.
+        feedback: Backbiting concerns talk about a person who is away.
+      unsure: Think of whether the talk has to be false.
+      hint: Ask who is absent and what they would think.
+    - id: qr-g12.u3.cb.2
+      goal: qr-g12.u3.o1
+      kind: meaning
+      rationale: Meaning of the key word sadid, from lesson 9.
+      type: choice
+      prompt: Which example shows speech that is straight in the sense al-Sa'di explains?
+      options:
+      - id: near
+        text: '"I think it was Monday, but I have not checked."'
+        correct: true
+        feedback: Yes. It comes as near to correct as the speaker can.
+      - id: bold
+        text: '"It was Monday, and only a fool would doubt it."'
+        feedback: It claims certainty and adds an insult.
+      - id: vague
+        text: '"Who can ever say on which day anything happens?"'
+        feedback: It gives up on getting near the answer.
+      unsure: Which speaker is honest about how much they know?
+      hint: Check each for honesty about certainty and for tone.
+    - id: qr-g12.u3.cb.3
+      goal: qr-g12.u3.o3
+      kind: source
+      rationale: Reading 41:34 for what it says, from lesson 11.
+      show: q:41:34
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: rep
+        text: Answer evil with better; enmity may turn to friendship.
+        correct: true
+        feedback: Yes. This keeps to the verse.
+      - id: match
+        text: Repel evil with an equal evil so that both are even.
+        feedback: The verse says with one which is better.
+      - id: same
+        text: The good deed and the evil deed are alike in the end.
+        feedback: The verse says they are not alike.
+      unsure: Read the first sentence, then the second.
+      hint: Compare each statement with both sentences.
+    - id: qr-g12.u3.cb.4
+      goal: qr-g12.u3.o2
+      kind: apply
+      rationale: Keeping verse and commentary apart in the parable, from lesson 10.
+      type: sort
+      prompt: Yara writes notes on 14:24-25. Sort each line.
+      categories:
+      - id: v
+        label: In the verse
+      - id: c
+        label: A commentator's explanation
+      items:
+      - id: root
+        text: The root is set firm.
+        category: v
+        feedback: These are the verse words in English.
+      - id: palm
+        text: The tree is the date palm.
+        category: c
+        feedback: Al-Sa'di and al-Tabari explain it so.
+      - id: season
+        text: It gives fruit at every season.
+        category: v
+        feedback: This is in verse 25.
+      - id: bel
+        text: The tree stands for the believer.
+        category: c
+        feedback: A reading that commentators record.
+      hint: Could you find the line in the English of the verse?
+    - id: qr-g12.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aimed at the unit's likely error, in a family setting.
+      type: choice
+      prompt: An older relative often insults Farah cruelly. She decides that answering with good means she may
+        never speak of it. What is fair?
+      options:
+      - id: help
+        text: She may answer politely and also tell an adult she trusts.
+        correct: true
+        feedback: Yes. Seeking help is not going against kind speech.
+      - id: right
+        text: She is right, as speaking of it would be backbiting.
+        feedback: Asking for help about harm is not backbiting.
+      - id: loud
+        text: She should insult the relative back in front of others.
+        feedback: This answers in kind and may not make her safer.
+      unsure: Is telling a trusted person the same as gossip?
+      hint: Ask what the telling is for.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

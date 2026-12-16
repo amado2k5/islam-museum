@@ -1,0 +1,251 @@
+id: qr-g12.u5
+number: 5
+slug: unit-5
+title: Knowing and saying
+question: What is knowledge for?
+intro: |
+  A command to read, a question about whom to ask, a warning about what you have not seen, and a prayer for more. In this unit you read passages on knowledge and practise keeping a verse, a commentator and your own thought apart.
+lessons: [qr-g12.u5.l17, qr-g12.u5.l18, qr-g12.u5.l19, qr-g12.u5.l20]
+likely_error: "Treating a wider use of a verse as if it were what the verse was first about."
+repair: "Keep both and label them: what the setting concerns, and what a named commentator or you draw from the words."
+summary_points:
+  - "96:1-5 opens with a command to read or recite, and speaks of teaching by the pen."
+  - "16:43 has a setting about human messengers. Al-Sa'di also draws a wider lesson about asking those who know."
+  - "Say what you saw, what you were told and what you guess. Check before you pass a claim on."
+  - "Commentators on 35:28 join knowing God with awe and with holding back from wrong."
+key_visual: qr-g12-u5-four-moves
+handout:
+  title: My knowing card
+  task: |
+    On a card, write four questions in your own words: What exactly does the verse say? Who explains it, and where? What have I seen, heard or guessed? What do I still want to learn? Try the card on one verse from this unit.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u5.inv
+  title: Repairing a talk about knowledge
+  minutes: 30
+  brief: "A fictional student has drafted a short talk with several claims that go too far. Sort what the draft rests on, repair the claims and write your own version."
+  steps:
+    - id: draft
+      title: Read the draft and sort it
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            Omar's draft says: "The Qur'an's first word proves that reading many books is our first duty. Every scholar agrees 96:1-5 came first. 16:43 was revealed so that pupils ask teachers. I have not checked al-Tabari, but he surely says the same."
+        - type: sort
+          id: draft-sort
+          evidence: guided
+          prompt: What is the trouble with each claim?
+          categories:
+            - { id: wider, label: A use shown as the first meaning }
+            - { id: size, label: More agreement or meaning than reported }
+            - { id: unseen, label: Claims what he has not read }
+          items:
+            - { id: books, text: "The first word proves that reading many books is our first duty.", category: size, feedback: "The verses say to read in the Lord's name. They do not speak of many books." }
+            - { id: all, text: "Every scholar agrees that 96:1-5 came first.", category: size, feedback: "Al-Qurtubi says most commentators, and records other views." }
+            - { id: pupils, text: "16:43 was revealed so that pupils ask teachers.", category: wider, feedback: "Its setting concerns human messengers. Asking teachers is a wider use." }
+            - { id: tabari, text: "Al-Tabari surely says the same.", category: unseen, feedback: "Omar says himself that he has not checked." }
+          hint: "For each, ask what was actually read."
+    - id: repair
+      title: Choose the repairs
+      minutes: 8
+      blocks:
+        - type: choice
+          id: first-repair
+          evidence: guided
+          prompt: Which sentence best repairs the claim about 16:43?
+          options:
+            - { id: label, text: "Al-Sa'di draws from it that those who do not know should ask.", correct: true, feedback: "Yes. It names who draws the wider lesson and does not present it as the setting." }
+            - { id: cut, text: "The verse has no lesson at all for anyone who is studying today.", feedback: "That drops al-Sa'di's reading." }
+            - { id: firm, text: "All commentators say it was revealed mainly for pupils and teachers.", feedback: "Nothing read says this. The setting given is about messengers." }
+          unsure: "Who draws the lesson about asking, and from what?"
+          hint: "Look for a named holder."
+        - type: order
+          id: check-order
+          evidence: guided
+          prompt: Put Omar's checking steps in a sensible order.
+          items:
+            - { id: claim, text: "Write down the exact claim about al-Tabari." }
+            - { id: open, text: "Open al-Tabari at that verse, or ask someone who can." }
+            - { id: compare, text: "Compare what is there with the claim." }
+            - { id: write, text: "Keep, change or remove the claim, and say what you read." }
+          orders: [[claim, open, compare, write]]
+          why: "You need to know what you are checking before you look, and you decide only after comparing."
+          hint: "Start with what is being checked."
+    - id: write
+      title: Write your version
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "One repaired sentence on the pen."
+          moves:
+            - { label: Verse, text: "96:4 speaks of teaching by the pen (Pickthall, 1930)." }
+            - { label: Commentator, text: "Al-Tabari and al-Qurtubi take this as writing." }
+            - { label: Mine, text: "I will keep dated notes as my own use of it." }
+        - type: teachback
+          id: talk
+          prompt: "Write Omar's talk again in five or six sentences. Use two verses from this unit, name a commentator for each explanation, and end with one thing he still wants to learn."
+          model: |
+            96:1-5 says to read in the name of the Lord who creates and speaks of teaching by the pen. Al-Qurtubi says most commentators take these as the first verses revealed. 16:43 answers a question about human messengers, and al-Sa'di also draws from it that those who do not know should ask. I have not read al-Tabari on the first claim I made, so I have removed it. I would like to learn what else he says about the pen.
+          criteria:
+            - "Each explanation has a commentator's name."
+            - "No claim is bigger than what was read."
+            - "It ends with a real question."
+        - type: choice
+          id: check-talk
+          evidence: independent
+          prompt: "A listener says the talk is weaker now because it sounds less certain. What is the best reply?"
+          options:
+            - { id: match, text: "It now claims what I can show, and a listener can check it.", correct: true, feedback: "Yes. Certainty that matches the support is a strength." }
+            - { id: sorry, text: "You are right, so I will put the words every scholar back in.", feedback: "That would claim agreement the source does not report." }
+            - { id: any, text: "Certainty does not matter, since any reading is as good.", feedback: "The repairs were made because some statements are better supported than others." }
+          unsure: "What changed: the support, or only the tone?"
+          hint: "Ask what a listener could verify."
+          retry:
+            prompt: "Another one. A classmate says naming commentators makes a talk dull. What is the best reply?"
+            options:
+              - { id: trace, text: "The names let you see whose point each one is.", correct: true, feedback: "Yes. They keep the verse and its explanation apart." }
+              - { id: show, text: "The names show that I have read more than other people.", feedback: "That is not what a reference is for." }
+              - { id: drop, text: "Fine, I will present each explanation as what the verse says.", feedback: "That mixes commentary with verse." }
+  product: "A repaired talk of five or six sentences with two verses, named commentators and one open question."
+  self_check:
+    - "I kept verse, commentator and my own comment apart."
+    - "I did not widen any claim about agreement."
+    - "I marked or removed what I had not read."
+  paper: "Copy Omar's four claims onto slips. Sort them by trouble, then write a repaired sentence under each."
+checks:
+  a:
+    id: qr-g12.u5.ca
+    title: Check A
+    items:
+      - id: qr-g12.u5.ca.1
+        goal: qr-g12.u5.o1
+        kind: recall
+        rationale: "Recall of al-Tabari and al-Qurtubi on the pen, from lesson 17."
+        type: choice
+        prompt: "What do al-Tabari and al-Qurtubi take the pen in 96:4 to mean?"
+        options:
+          - { id: writing, text: "Writing.", correct: true, feedback: "Yes. Both take it so." }
+          - { id: speech, text: "Speech.", feedback: "Speech is linked with reading aloud. The pen was explained differently." }
+          - { id: memory, text: "Remembering.", feedback: "Memory matters, but it was not their explanation of the pen." }
+        unsure: "What does a pen do?"
+        hint: "Ask what the lesson said the two commentators gave."
+      - id: qr-g12.u5.ca.2
+        goal: qr-g12.u5.o2
+        kind: meaning
+        rationale: "Meaning of setting against wider use, from lesson 18."
+        type: choice
+        prompt: "What is meant by the setting of a verse in this unit?"
+        options:
+          - { id: first, text: "The situation and words around it when first said.", correct: true, feedback: "Yes. It is kept apart from later uses." }
+          - { id: place, text: "The page of a printed copy on which a reader finds it.", feedback: "That helps you find it, but it is not what the lesson meant." }
+          - { id: use, text: "Any lesson that a later reader finds helpful in it.", feedback: "That is a use. The lesson asked you to keep it apart from the setting." }
+        unsure: "Think of what 16:43 was answering."
+        hint: "Ask which choice is about the time the words were first said."
+      - id: qr-g12.u5.ca.3
+        goal: qr-g12.u5.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, from lesson 19."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: follow, text: "Do not follow what you have no knowledge of.", correct: true, feedback: "Yes. The verse says this and that hearing, sight and heart will be asked about." }
+          - { id: speak, text: "Never speak unless you have seen a thing with your own eyes.", feedback: "The verse speaks of knowledge, and names hearing as well as sight." }
+          - { id: others, text: "Check what other people say but not what you say yourself.", feedback: "The verse addresses the person's own following." }
+        unsure: "Read the first sentence of the meaning."
+        hint: "Match each statement to the words shown."
+      - id: qr-g12.u5.ca.4
+        goal: qr-g12.u5.o4
+        kind: apply
+        rationale: "Two readings of 20:114 applied to a new note, from lesson 20."
+        type: choice
+        prompt: "A note says: \"The only reading of the haste in 20:114 is about reciting too early.\" What is the fair correction?"
+        options:
+          - { id: two, text: "Add al-Tabari's: passing it on before it is clear.", correct: true, feedback: "Yes. Two readings were given, each with a name." }
+          - { id: none, text: "Remove the point, since the verse does not mention haste.", feedback: "The verse does tell him not to hasten." }
+          - { id: speed, text: "Say instead that it warns against reading any book quickly.", feedback: "That is a new use that neither commentator was reported to give." }
+        unsure: "Which other reading did the lesson report?"
+        hint: "Count the readings in the lesson."
+      - id: qr-g12.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a wider use shown as the first meaning."
+        type: choice
+        prompt: "A poster says: \"58:11 was revealed about making room in school libraries.\" What is fair?"
+        options:
+          - { id: use, text: "The verse speaks of gatherings; libraries are your own use.", correct: true, feedback: "Yes. It keeps the verse's words and labels the new case." }
+          - { id: keep, text: "The poster is right, since a library is a kind of gathering.", feedback: "A library may be a fair use, but nothing shows the verse was revealed about one." }
+          - { id: never, text: "The verse can never be used about any place people meet today.", feedback: "A labelled use is possible. The error was claiming a school library as its subject." }
+        unsure: "What does the verse name, and what did the poster add?"
+        hint: "Separate the words of the verse from the new case."
+  b:
+    id: qr-g12.u5.cb
+    title: Check B
+    items:
+      - id: qr-g12.u5.cb.1
+        goal: qr-g12.u5.o3
+        kind: recall
+        rationale: "Recall of Qatada's explanation of 17:36, from lesson 19."
+        type: choice
+        prompt: "What is Qatada's explanation of 17:36, as the lesson reported it?"
+        options:
+          - { id: claim, text: "Do not claim to know what you do not.", correct: true, feedback: "Yes. It includes what you have not seen or heard." }
+          - { id: ask, text: "Do not ask questions about hard matters.", feedback: "Asking was encouraged in this unit." }
+          - { id: write, text: "Do not act until it has been written down.", feedback: "Writing was not part of his explanation." }
+        unsure: "Think about seen, heard and known."
+        hint: "Ask what the verse's warning is about."
+      - id: qr-g12.u5.cb.2
+        goal: qr-g12.u5.o4
+        kind: meaning
+        rationale: "Meaning of khashya, from lesson 20."
+        type: choice
+        prompt: "In lesson 20, what does khashya mean?"
+        options:
+          - { id: awe, text: "Awe or fear, here before God.", correct: true, feedback: "Yes. Commentators join it to knowing God." }
+          - { id: speed, text: "Eagerness to finish learning.", feedback: "Eagerness came up with 20:114, under a different word." }
+          - { id: rank, text: "A high rank given to a person.", feedback: "Rank belongs to 58:11." }
+        unsure: "Think of 35:28."
+        hint: "Ask which verse used the word and what it described."
+      - id: qr-g12.u5.cb.3
+        goal: qr-g12.u5.o1
+        kind: source
+        show: "q:96:1-5"
+        rationale: "Reading 96:1-5 for what it says, from lesson 17."
+        type: choice
+        prompt: "Which statement keeps to what these verses say?"
+        options:
+          - { id: taught, text: "Man was taught what he did not know.", correct: true, feedback: "Yes. This restates the last verse shown." }
+          - { id: first, text: "These are the first verses that were revealed.", feedback: "That comes from reports and commentators, not from the words shown." }
+          - { id: books, text: "Everyone must read many books each year.", feedback: "No books or numbers are mentioned." }
+        unsure: "Read all five verses before choosing."
+        hint: "Find each statement in the words shown."
+      - id: qr-g12.u5.cb.4
+        goal: qr-g12.u5.o2
+        kind: apply
+        rationale: "Choosing whom to ask in a new case, from lesson 18."
+        type: choice
+        prompt: "Rayan wants to know whether a report about a verse is in a certain commentary. Whom should he ask?"
+        options:
+          - { id: reader, text: "Someone who can open it and show him.", correct: true, feedback: "Yes. Their answer can be checked." }
+          - { id: quick, text: "Whoever in the group answers him first and fastest.", feedback: "Speed does not show that they have looked." }
+          - { id: stranger, text: "A stranger online who asks to teach him in private.", feedback: "Do not agree to private contact with a stranger, and tell a trusted adult." }
+        unsure: "Who could show him the place?"
+        hint: "Ask whose answer he could check."
+      - id: qr-g12.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Labelling setting and use in a new note, aimed at the unit's likely error."
+        type: sort
+        prompt: "Sort these lines from a fictional note on 16:43."
+        categories:
+          - { id: setting, label: Setting }
+          - { id: wider, label: Wider use }
+        items:
+          - { id: men, text: "Earlier messengers were men.", category: setting, feedback: "This is the point at issue in the setting." }
+          - { id: cook, text: "A learner should ask someone who knows.", category: wider, feedback: "This applies the general wording to a new case." }
+          - { id: script, text: "Readers of earlier scripture could confirm it.", category: setting, feedback: "This is al-Tabari's account of who was to be asked there." }
+        hint: "Ask whether it is about messengers or about learners."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

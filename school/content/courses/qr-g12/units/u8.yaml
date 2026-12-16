@@ -1,0 +1,238 @@
+id: qr-g12.u8
+number: 8
+slug: unit-8
+title: A reading pathway
+question: Can you guide another reader?
+intro: |
+  A list of verses is not yet a path. In this unit you choose stops on one theme, build a card for each, give a short talk and revise your work, keeping verse, commentator and your own words apart.
+lessons: [qr-g12.u8.l29, qr-g12.u8.l30, qr-g12.u8.l31, qr-g12.u8.l32]
+likely_error: "Thinking that a pathway needs no reasons: good verses will speak for themselves."
+repair: "Give one reason for each stop and for the order. The choice is yours, so say so, and say what you leave open."
+summary_points:
+  - "Choose six to eight stops and give a reason for each and for their order."
+  - "A stop card holds the verse, the translation, one commentator's point, your question and what is left open."
+  - "In a short talk, explain a few stops well and state the strongest other view fairly."
+  - "Record each revision: where, what and why."
+  - "Say only what you have read, and say how you used any AI assistant."
+key_visual: qr-g12-u8-pathway
+handout:
+  title: My pathway on one page
+  task: |
+    Draw six boxes joined by arrows. In each write a verse reference and one line that starts "This comes here because". Under the boxes write the translation used, one open question and one thing to read next.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u8.inv
+  title: Mend Daniyal's pathway
+  minutes: 30
+  brief: "A made-up learner, Daniyal, has drafted a pathway on speech. Find what is missing, mend two cards, outline an essay of about 700 to 1,000 words and revise."
+  steps:
+    - id: draft
+      title: Read the draft
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Daniyal's list reads: 33:70-71, 41:33, 17:53, 49:11, 50:18, 41:34. Beside the list he wrote: "The Qur'an's list on speech." Under 33:70 he wrote: "Speak straight means speak like aiming an arrow." There are no reasons and no commentator's name.
+        - type: sort
+          id: fault-sort
+          evidence: guided
+          prompt: What is wrong with each part?
+          categories:
+            - { id: mine, label: Hides the curator's choice }
+            - { id: blur, label: Mixes verse and commentary }
+          items:
+            - { id: title, text: "\"The Qur'an's list on speech.\"", category: mine, feedback: "He chose the verses; the list is his." }
+            - { id: arrow, text: "The arrow line written as the verse's meaning.", category: blur, feedback: "Al-Qurtubi links the key word to aiming an arrow. It needs his name." }
+            - { id: only, text: "\"These six verses are all there is on speech.\"", category: mine, feedback: "A selection is never all there is. Say what you chose." }
+          hint: "Ask whether it hides who chose, or who said."
+    - id: card
+      title: Mend a card
+      minutes: 8
+      blocks:
+        - type: choice
+          id: fix-card
+          evidence: guided
+          prompt: Which version of the 33:70 line is right?
+          options:
+            - { id: named, text: "Al-Qurtubi links the key word to aiming an arrow at its mark.", correct: true, feedback: "Yes. It names who says it and keeps it apart from the verse." }
+            - { id: verse, text: "The verse says to speak as an arrow flies to its mark.", feedback: "The arrow is not in the translation. It comes from the commentary." }
+            - { id: all, text: "All of the commentators agree that the key word means an arrow.", feedback: "Only al-Qurtubi's link is reported here." }
+          unsure: "Where did the arrow come from?"
+          hint: "Look for the line that names its source."
+    - id: essay
+      title: Outline and revise
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked outline
+          setup: "An essay of about 700 to 1,000 words has a few clear parts."
+          moves:
+            - { label: Opening, text: "Theme, translation, and that the choice is yours." }
+            - { label: Middle, text: "Stops in order, each with a reference and a named view." }
+            - { label: Other view, text: "The strongest reply to your order, answered fairly." }
+            - { label: End, text: "What is left open, and references." }
+        - type: teachback
+          id: outline-report
+          prompt: "Draw an outline for Daniyal with one reason line for two stops, the strongest other view and a change note."
+          model: |
+            Opening: speech, six verses I chose, Pickthall 1930. Stop 33:70-71: straight speech first, since it is the ground for the rest. Stop 17:53: then how to answer others. Other view: a reader might begin with harm (49:11); I begin with the positive command. Change note: card 1, moved the arrow line under al-Qurtubi's name.
+          criteria:
+            - "Each of two stops has a reason."
+            - "The other view is stated so its holder would accept it."
+            - "The change note says where, what and why."
+        - type: choice
+          id: check-essay
+          evidence: independent
+          prompt: "Daniyal asks an AI assistant to write his essay and plans to hand it over as his own reading. What is best?"
+          options:
+            - { id: own, text: "Write it himself; check any help and say how he used it.", correct: true, feedback: "Yes. The claims stay his, and the reader knows about the help." }
+            - { id: copy, text: "Use it unchanged, since it reads smoothly and sounds right.", feedback: "Smooth text may include claims he never read." }
+            - { id: hide, text: "Change some words so that nobody can tell where it came from.", feedback: "Changed words still hide the source of the work." }
+          unsure: "Whose reading is the essay meant to show?"
+          hint: "Think about honesty and checking."
+          retry:
+            prompt: "Another one. An assistant suggests a book for Daniyal to cite that he has not seen. What should he do?"
+            options:
+              - { id: find, text: "Find and read it first, or leave it out.", correct: true, feedback: "Yes. A reference must be something he has actually checked." }
+              - { id: cite, text: "Cite it, since the title sounds relevant.", feedback: "He cannot know it exists or says what is claimed." }
+              - { id: maybe, text: "Cite it with a note that it may be real.", feedback: "A doubtful reference still should not stand as support." }
+  product: "An outline with two reason lines, the strongest other view and one change note."
+  self_check:
+    - "I kept the verse, the commentator and my own words apart."
+    - "Each stop I wrote about has a reason."
+    - "I stated the other view fairly."
+    - "I recorded what I changed and why."
+  paper: "Copy the draft list onto slips, one verse each. Order them, write a reason under two, then write the outline and change note on one page."
+checks:
+  a:
+    id: qr-g12.u8.ca
+    title: Check A
+    items:
+      - id: qr-g12.u8.ca.1
+        goal: qr-g12.u8.o2
+        kind: recall
+        rationale: "Recall of the parts of a stop card, from lesson 30."
+        type: choice
+        prompt: "Which set belongs on a stop card?"
+        options:
+          - { id: card, text: "Verse, translation, commentator, question, open point.", correct: true, feedback: "Yes. A reader can check and continue from these." }
+          - { id: mark, text: "Verse, a mark, a slogan, a picture of the learner.", feedback: "None of these lets a reader check the reading." }
+          - { id: verdict, text: "Verse, the one right meaning, the winning commentator.", feedback: "The course reports differences without giving a verdict." }
+        unsure: "What would a reader need in order to check you?"
+        hint: "Think of what lets someone find and question it."
+      - id: qr-g12.u8.ca.2
+        goal: qr-g12.u8.o1
+        kind: meaning
+        rationale: "Meaning of a reading pathway, from lesson 29."
+        type: choice
+        prompt: "What is a reading pathway, as used here?"
+        options:
+          - { id: path, text: "Chosen verses in a chosen order, with reasons.", correct: true, feedback: "Yes, and the choice is the curator's." }
+          - { id: all, text: "Every verse on a theme, in the order of the surahs.", feedback: "A pathway is a selection, and order can follow other principles." }
+          - { id: list, text: "Verses a learner likes, set down as they were found.", feedback: "Without an order and reasons it is only a list." }
+        unsure: "What makes a list into a path?"
+        hint: "Look for choice, order and reason."
+      - id: qr-g12.u8.ca.3
+        goal: qr-g12.u8.o4
+        kind: source
+        show: "q:20:114"
+        rationale: "Reading 20:114 for what it says, from lesson 32."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: more, text: "It tells Prophet Muhammad to ask for more knowledge.", correct: true, feedback: "Yes. The verse ends with that prayer." }
+          - { id: stop, text: "It tells readers to stop once they know a passage.", feedback: "The verse asks for increase, not for stopping." }
+          - { id: rush, text: "It urges quick learning, so as to finish the whole Qur'an.", feedback: "It says not to hasten." }
+        unsure: "What does the last sentence ask for?"
+        hint: "Read both halves of the verse."
+      - id: qr-g12.u8.ca.4
+        goal: qr-g12.u8.o3
+        kind: apply
+        rationale: "Planning a short talk, from lesson 31."
+        type: choice
+        prompt: "Amira's talk has time for only part of her eight cards. What should she do?"
+        options:
+          - { id: two, text: "Explain two or three, and offer the rest.", correct: true, feedback: "Yes. Listeners can follow and look further." }
+          - { id: race, text: "Read all eight as fast as she can manage.", feedback: "Listeners cannot take it in." }
+          - { id: cut, text: "Drop every reference to save the time.", feedback: "Then nobody can check what she says." }
+        unsure: "What helps the listener most?"
+        hint: "Weigh clarity against coverage."
+      - id: qr-g12.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: no reasons."
+        type: choice
+        prompt: "Rami shares six verses and says, \"They are so clear that I need not explain.\" What is fair?"
+        options:
+          - { id: why, text: "A reader still needs why these, in this order.", correct: true, feedback: "Yes. The choice was his, so he can explain it." }
+          - { id: agree, text: "Clear verses need no word from the curator.", feedback: "The verses do not tell the reader why he chose them." }
+          - { id: cut, text: "He should remove any verse that seems unclear.", feedback: "Clarity is not the test; a reason for each stop is." }
+        unsure: "Who chose and ordered the six?"
+        hint: "Ask what the reader cannot see."
+  b:
+    id: qr-g12.u8.cb
+    title: Check B
+    items:
+      - id: qr-g12.u8.cb.1
+        goal: qr-g12.u8.o3
+        kind: recall
+        rationale: "Recall of the parts of the worked outline, from lesson 31."
+        type: choice
+        prompt: "Which outline was given for a short talk?"
+        options:
+          - { id: four, text: "Opening, stops, other view, close.", correct: true, feedback: "Yes. Each part has its job." }
+          - { id: story, text: "Story, joke, all eight cards, thanks.", feedback: "Listeners need the theme, a few stops and a fair reply." }
+          - { id: verdict, text: "Verdict, proof, praise, the end.", feedback: "The talk reports and questions; it gives no verdict." }
+        unsure: "What comes before the stops, and what after?"
+        hint: "Picture the listener moving through the talk."
+      - id: qr-g12.u8.cb.2
+        goal: qr-g12.u8.o4
+        kind: meaning
+        rationale: "Meaning of a change note, from lesson 32."
+        type: choice
+        prompt: "What does a change note say?"
+        options:
+          - { id: three, text: "Where, what and why something changed.", correct: true, feedback: "Yes. It makes the revision traceable." }
+          - { id: better, text: "That the newest version is the better one.", feedback: "That does not say what changed." }
+          - { id: who, text: "Who should be blamed for the earlier error.", feedback: "Revising is not about blame." }
+        unsure: "What would help you in a month?"
+        hint: "Look for the note that can be checked."
+      - id: qr-g12.u8.cb.3
+        goal: qr-g12.u8.o2
+        kind: source
+        show: "q:4:58"
+        rationale: "Keeping the verse apart from commentary on a card, from lesson 30."
+        type: choice
+        prompt: "Which line may go in the verse box of a card on this verse?"
+        options:
+          - { id: rest, text: "Deposits are to be restored to their owners.", correct: true, feedback: "Yes. This restates the translation." }
+          - { id: rulers, text: "Trusts here are the duties that fall on rulers.", feedback: "That is a commentator's view and goes in its own box." }
+          - { id: secret, text: "Trusts include secrets and public office.", feedback: "This widening comes from commentators, not the translation itself." }
+        unsure: "Which line can you find in the verse?"
+        hint: "Compare each line with the words shown."
+      - id: qr-g12.u8.cb.4
+        goal: qr-g12.u8.o1
+        kind: apply
+        rationale: "Judging a stop and its reason, from lesson 29."
+        type: choice
+        prompt: "Sofia cannot finish \"This comes here because\" for one stop. What should she do?"
+        options:
+          - { id: move, text: "Move it, or take it off the path.", correct: true, feedback: "Yes. Every stop needs a place and a reason." }
+          - { id: keep, text: "Keep it and hope no one asks.", feedback: "A reader may well ask." }
+          - { id: borrow, text: "Say a commentator placed it there.", feedback: "No commentator ordered her pathway." }
+        unsure: "What does an unfinished sentence tell her?"
+        hint: "Test the stop against its purpose."
+      - id: qr-g12.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: reasons for order in a shared pathway."
+        type: choice
+        prompt: "A study group's pathway puts 17:36 first. A member asks why. What answer helps most?"
+        options:
+          - { id: reason, text: "We start with care in claims; that is our choice.", correct: true, feedback: "Yes. It gives a reason and owns the choice." }
+          - { id: fact, text: "Because every reading of a theme must begin there.", feedback: "Nothing shows that. It is the group's decision." }
+          - { id: none, text: "No reason is needed, as the verse speaks itself.", feedback: "The order is the group's, so it can be explained." }
+        unsure: "Whose decision was the order?"
+        hint: "Look for an answer that gives a reason without overclaiming."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

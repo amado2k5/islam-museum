@@ -1,0 +1,240 @@
+id: qr-g12.u2
+number: 2
+slug: unit-2
+title: Commentary
+question: "What does a commentary add?"
+intro: |
+  A commentary explains a verse and records how others have explained it. In this unit you meet five commentators, see the kinds of material they use, compare older and newer voices, write a reference a reader can follow and report a difference fairly.
+lessons: [qr-g12.u2.l5, qr-g12.u2.l6, qr-g12.u2.l7, qr-g12.u2.l8]
+likely_error: "Taking a commentator's explanation to be the verse itself."
+repair: "Name the commentator for every explanation, say which version you read, and report a difference without settling it."
+summary_points:
+  - "In the passages read, al-Tabari, al-Qurtubi and Ibn Kathir draw on earlier people, and al-Qurtubi also weighs views."
+  - "Al-Sa'di and Ma'arif al-Qur'an are two modern works; compare their points with older ones only as far as you have read."
+  - "A reference names the author, work, version, verse, place and the date read."
+  - "When commentators differ, give each view with its owner and leave the verdict open."
+key_visual: qr-g12-u2-commentators
+handout:
+  title: One verse, two commentators
+  task: |
+    Take 2:83. Write the verse in your own words in one line. Add al-Tabari's point and al-Sa'di's point, each named. Write a full reference for each, marking any details you invented for practice. End with one line on what you leave open.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g12.u2.inv
+  title: The margin notes
+  minutes: 30
+  brief: "A fictional learner, Lina, left margin notes on 20:114 and 50:18 that mix verse, commentary and guesses. Sort them, repair the references and report a difference."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:20:114"
+          teach: "God is exalted, the true King. Prophet Muhammad is told not to hurry with the Qur'an before its revelation to him is complete, and to ask for more knowledge."
+        - type: story
+          text: |
+            Lina remembers where some of her notes came from. Al-Sa'di explained the request by a love of knowledge. Ibn Kathir quoted Ibn Uyayna about growing in knowledge. A plan to ask a teacher was her own idea.
+        - type: sort
+          id: sort-notes
+          evidence: guided
+          prompt: "Whose voice is each of Lina's notes?"
+          categories:
+            - { id: verse, label: Verse }
+            - { id: comm, label: A commentator }
+            - { id: own, label: Lina's own }
+          items:
+            - { id: inc, text: "Ask to be increased in knowledge.", category: verse, feedback: "This restates the request in the verse." }
+            - { id: saadi, text: "His eagerness showed a love of knowledge.", category: comm, feedback: "This is al-Sa'di's explanation." }
+            - { id: uyayna, text: "He kept growing in knowledge until his death.", category: comm, feedback: "Ibn Kathir quotes Ibn Uyayna for this." }
+            - { id: mine, text: "I should ask a teacher one question each week.", category: own, feedback: "A plan of her own, rightly hers." }
+          hint: "Ask who said it first."
+    - id: ref
+      title: Repair a reference
+      minutes: 8
+      blocks:
+        - type: choice
+          id: fix-ref
+          evidence: guided
+          prompt: "Lina's note reads only \"Ibn Kathir\". She read an abridged English version on a site called Verse Desk, a made-up name. What should she add?"
+          options:
+            - { id: full, text: "Title, that it is abridged English, the verse, the site and address, and the date read.", correct: true, feedback: "Yes. A reader can find the same words and knows which version." }
+            - { id: yr, text: "The year of the author's death, which shows that the work is old and trusted.", feedback: "That may be interesting, but it leads nobody to the passage." }
+            - { id: said, text: "A line saying that scholars everywhere, in every age, have agreed with this one explanation of the verse.", feedback: "That is an unsupported claim and locates nothing." }
+          unsure: "What would a stranger need in order to open the same entry?"
+          hint: "Think of finding, and of which version."
+    - id: report
+      title: Report a difference
+      minutes: 15
+      blocks:
+        - type: source
+          ref: "q:50:18"
+          teach: "No word is uttered without an observer ready with the person."
+        - type: text
+          text: |
+            Lina's last note says: "Al-Tabari, al-Qurtubi and Ma'arif report two views. Al-Hasan and Qatada: every word is written. Ibn Abbas: only what earns reward or blame."
+        - type: choice
+          id: which-report
+          evidence: independent
+          prompt: "Which sentence reports the difference fairly?"
+          options:
+            - { id: fair, text: "Early readers differed on whether every word is written or only some.", correct: true, feedback: "Yes. It states the question and leaves both views standing." }
+            - { id: verse, text: "The verse states that only words with reward or blame are written.", feedback: "That is one view, and the verse does not say it in those words." }
+            - { id: agree, text: "All three commentators teach that each word of every kind is written.", feedback: "They report a difference; this turns it into agreement." }
+          unsure: "Does the verse itself settle which words are written?"
+          hint: "Separate what the verse says from what the views say."
+          retry:
+            prompt: "Another one. Ma'arif says Ibn Kathir prefers \"every word\" and reports a view reconciling the two. How should this be written?"
+            options:
+              - { id: via, text: "According to Ma'arif, Ibn Kathir prefers the view that every word is written.", correct: true, feedback: "Yes. It shows that the preference reaches you through Ma'arif." }
+              - { id: direct, text: "Ibn Kathir himself wrote, very firmly, that the two views can never be brought together at all.", feedback: "Ma'arif reports a reconciling view; this says the opposite." }
+              - { id: fact, text: "It is settled that every word is written, as the works show.", feedback: "A preference is not a settlement." }
+        - type: teachback
+          id: four-moves
+          prompt: "Write the report on 50:18 in the four moves: question, views with owners, what they share, what you leave open."
+          model: |
+            Which words are written? Al-Hasan and Qatada say every word; Ibn Abbas says only what earns reward or blame (reported by al-Tabari, al-Qurtubi and Ma'arif). Both take words to matter and to be observed. I leave open which view is right.
+          criteria:
+            - "Each view has an owner."
+            - "What the views share is stated."
+            - "No view is declared the winner."
+  product: "A page of notes sorted by voice, one repaired reference and a four-move report."
+  self_check:
+    - "Each explanation in my notes carries a name."
+    - "My reference shows which version I read."
+    - "I did not turn a difference into agreement."
+    - "I left the verdict open."
+  paper: "Write Lina's notes on slips, sort them into three piles, then write the report on one side of paper."
+checks:
+  a:
+    id: qr-g12.u2.ca
+    title: Check A
+    items:
+      - id: qr-g12.u2.ca.1
+        goal: qr-g12.u2.o1
+        kind: recall
+        rationale: "Recall of the three classical commentators, from lesson 5."
+        type: choice
+        prompt: "Which group are the classical commentators of this course?"
+        options:
+          - { id: three, text: "Al-Tabari, al-Qurtubi and Ibn Kathir.", correct: true, feedback: "Yes. These are the three older works." }
+          - { id: mixed, text: "Al-Tabari, al-Sa'di and Muhammad Shafi.", feedback: "Al-Sa'di and Muhammad Shafi are the modern two." }
+          - { id: early, text: "Qatada, Mujahid and Ibn Abbas.", feedback: "These are early people whose views the commentators report." }
+        unsure: "Think of who died in the years 310, 671 and 774."
+        hint: "Separate the authors of the books from the people they quote."
+      - id: qr-g12.u2.ca.2
+        goal: qr-g12.u2.o3
+        kind: meaning
+        rationale: "Meaning of version in a reference, from lesson 7."
+        type: choice
+        prompt: "Why does a reference say which version of a commentary you read?"
+        options:
+          - { id: differ, text: "A shortened or translated form may differ from the full work.", correct: true, feedback: "Yes. A reader needs to know what you actually saw." }
+          - { id: long, text: "A longer reference always shows a reader that the study was done with care.", feedback: "Length is not the point." }
+          - { id: fame, text: "A version tells the reader how well known the author is.", feedback: "It says nothing about fame." }
+        unsure: "Think of the abridged English form of a long work."
+        hint: "Ask what two readers of the same author might not share."
+      - id: qr-g12.u2.ca.3
+        goal: qr-g12.u2.o4
+        kind: source
+        show: "q:50:18"
+        rationale: "Reading 50:18 for what it says before any view, from lesson 8."
+        type: choice
+        prompt: "Which statement keeps to the verse itself?"
+        options:
+          - { id: observer, text: "Whenever a word is uttered, an observer is ready.", correct: true, feedback: "Yes. This restates the verse and no more." }
+          - { id: every, text: "Each word is written down, whether it earns anything or not.", feedback: "The verse speaks of an observer. Whether every word is written is discussed by commentators." }
+          - { id: some, text: "Only words that earn blame are watched by an observer.", feedback: "The verse says no word is without one." }
+        unsure: "What does the verse mention, and what does it not mention?"
+        hint: "Set aside the two views and read the wording."
+      - id: qr-g12.u2.ca.4
+        goal: qr-g12.u2.o2
+        kind: apply
+        rationale: "Comparing modern and older points without overclaiming, from lesson 6."
+        type: choice
+        prompt: "A learner read al-Tabari and al-Sa'di on 2:83 only. What may she write?"
+        options:
+          - { id: here, text: "On this verse, al-Sa'di gives a wider scope than al-Tabari.", correct: true, feedback: "Yes. It is limited to the verse and the two she read." }
+          - { id: all, text: "Modern writers always give a much wider scope than the older writers do.", feedback: "Two passages cannot support always." }
+          - { id: first, text: "No one before al-Sa'di had ever taken the speech widely.", feedback: "She has not read enough to know that." }
+        unsure: "How much did she read, and how far does each claim reach?"
+        hint: "Look for words that reach beyond her two passages."
+      - id: qr-g12.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: taking a commentator's explanation to be the verse."
+        type: choice
+        prompt: "A speaker says, \"Verse 96:1 itself tells us that reading means mentioning your Lord.\" Al-Tabari explains the words \"in the name of your Lord\" as mentioning your Lord. What is the best correction?"
+        options:
+          - { id: name, text: "The explanation is al-Tabari's; the verse says read in the name of your Lord.", correct: true, feedback: "Yes. It gives the explanation its owner and the verse its own words." }
+          - { id: none, text: "No explanation of the verse is possible, so the speaker should say nothing.", feedback: "Explanations can be reported, with names." }
+          - { id: same, text: "No correction is needed, since a good explanation and the verse itself are one and the same.", feedback: "This is the confusion to avoid: they are two voices." }
+        unsure: "Whose sentence is \"mentioning your Lord\"?"
+        hint: "Keep two voices apart."
+  b:
+    id: qr-g12.u2.cb
+    title: Check B
+    items:
+      - id: qr-g12.u2.cb.1
+        goal: qr-g12.u2.o2
+        kind: recall
+        rationale: "Recall of the two modern works, from lesson 6."
+        type: choice
+        prompt: "Which two are the modern commentaries of this course?"
+        options:
+          - { id: two, text: "Al-Sa'di and Ma'arif al-Qur'an.", correct: true, feedback: "Yes. Both belong to the twentieth century." }
+          - { id: old, text: "Al-Qurtubi and Ibn Kathir.", feedback: "These are two of the classical works." }
+          - { id: mix, text: "Al-Tabari and Ma'arif al-Qur'an.", feedback: "Al-Tabari is classical." }
+        unsure: "Think of the authors who died in 1956 and 1976."
+        hint: "Look for dates near our own."
+      - id: qr-g12.u2.cb.2
+        goal: qr-g12.u2.o4
+        kind: meaning
+        rationale: "Meaning of a verdict, from lesson 8."
+        type: choice
+        prompt: "What would count as giving a verdict in a report of two views?"
+        options:
+          - { id: win, text: "Saying that one view is right and the other one wrong.", correct: true, feedback: "Yes. A fair report need not decide." }
+          - { id: owner, text: "Saying which commentator reports each of the two views.", feedback: "That is attribution, not a verdict." }
+          - { id: share, text: "Saying what the two views have in common with each other.", feedback: "That is finding shared ground." }
+        unsure: "Which of these decides between them?"
+        hint: "Look for the word that judges."
+      - id: qr-g12.u2.cb.3
+        goal: qr-g12.u2.o1
+        kind: source
+        show: "q:96:1-5"
+        rationale: "Reading 96:1-5 and telling a verse's words from a commentator's remark, from lesson 5."
+        type: choice
+        prompt: "Which statement comes from the verses and not from a commentator's remark?"
+        options:
+          - { id: pen, text: "The Lord teaches by the pen what humans did not know.", correct: true, feedback: "Yes. This restates verses 4 and 5." }
+          - { id: order, text: "Without the pen, religion and life would not be in order.", feedback: "That is Qatada's remark, quoted by al-Tabari." }
+          - { id: first, text: "Most commentators hold these to be the first words revealed.", feedback: "That is al-Qurtubi's report about the commentators." }
+        unsure: "Which could you point to in the five verses?"
+        hint: "Check each against the wording shown."
+      - id: qr-g12.u2.cb.4
+        goal: qr-g12.u2.o3
+        kind: apply
+        rationale: "Choosing a complete reference, from lesson 7."
+        type: choice
+        prompt: "Rui read al-Qurtubi's entry on 96:1 in Arabic on a made-up site called Study Shelf. Which reference serves a reader best?"
+        options:
+          - { id: full, text: "Al-Qurtubi, commentary, Arabic, on 96:1; Study Shelf, address, read 9 May.", correct: true, feedback: "Yes. Author, work, language, verse, place and date are there." }
+          - { id: thin, text: "Al-Qurtubi, the very well-known commentary, which anyone at all can easily find online.", feedback: "This gives no verse, place or date." }
+          - { id: verse, text: "The verse 96:1, as explained by the scholars in their commentaries.", feedback: "It names no commentary at all." }
+        unsure: "Could someone open the very entry he read?"
+        hint: "Try to follow each reference as a stranger."
+      - id: qr-g12.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with an older claim in a new setting."
+        type: choice
+        prompt: "A display says verse 17:36 reads: do not slander. In fact al-Qurtubi and al-Tabari record slander as a root sense of one word, and the English shown speaks of not following what you have no knowledge of. What is the best edit?"
+        options:
+          - { id: edit, text: "Give the verse's own meaning, then slander as a named explanation.", correct: true, feedback: "Yes. Readers then see which voice says which." }
+          - { id: keep, text: "Keep it, since a root sense of a word settles what the verse teaches.", feedback: "A root sense is one consideration, not the verse's full statement." }
+          - { id: drop, text: "Remove the verse and keep only the advice about speaking kindly.", feedback: "Removing the source does not repair the mixing." }
+        unsure: "Which part is the verse, and which is explanation?"
+        hint: "Sort the sentence into voices."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

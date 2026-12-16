@@ -1,0 +1,143 @@
+# The companion episode for Qur'an 12: one episode for the whole course. A script only: no audio exists, and the
+# page says so. A line with `quote:` takes the exact English from the frozen snapshot.
+id: qr-g12.podcast
+episode: QR-G12-EN-01
+course_edition: "2026.12-draft.1"
+title: "Themes, commentary and a reading pathway"
+language: en
+target_minutes: 8
+question: How would you guide someone through one theme?
+summary: |
+  Two voices walk through the course in about eight minutes: following a theme, speech, justice, knowledge, comparing commentaries and building a pathway.
+key_ideas:
+  - Keep the verse, a named commentator and your own comment apart.
+  - Where commentators differ, report both and leave the question open.
+  - Speaking well does not mean keeping quiet about harm.
+pause_questions:
+  - Who chose your theme?
+  - What would you leave open?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such. Verses read aloud are their English meaning (Pickthall, 1930), never recitation. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: qr-g12.podcast.c1
+    start: "0:00"
+    title: "Following a theme"
+    action: "Pause and say who chose your theme."
+    lessons: [qr-g12.u1.l1, qr-g12.u1.l3, qr-g12.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Qur'an 12, Themes, commentary and a reading pathway. It lasts about eight minutes. The course teaches from within mainstream Sunni Islam. It gives no rulings, and it plays no recitation: you hear recitation from a qualified person."
+      - who: learner
+        text: "I want to follow one idea through the Qur'an. Where do I start?"
+      - who: guide
+        text: "Choose a theme, and remember that the choice is yours. Collect verses, read each with its neighbours, and keep three layers apart: the verse in its translation, what a named commentator says, and your own comment. Then say what your collection cannot show."
+      - who: learner
+        text: "Why not just search for one word and collect every hit?"
+      - who: guide
+        text: "A search is a start. It finds a word, not always an idea, and it can pull a line away from what surrounds it. Read the verses before and after. Note where a verse sits in its surah. Then decide whether it belongs on your path, and write the reason down."
+  - id: qr-g12.podcast.c2
+    start: "1:20"
+    title: "Speech"
+    action: "Say what 'better' might mean."
+    lessons: [qr-g12.u3.l9, qr-g12.u3.l11, qr-g12.u3.l12]
+    lines:
+      - who: guide
+        text: "One verse tells the believers to speak what is kindlier."
+      - who: guide
+        quote: "q:17:53"
+      - who: guide
+        text: "Al-Tabari, at this verse, reports from al-Hasan that the better word is not to answer in kind. Al-Sa'di says that where two good words compete, choose the better."
+      - who: learner
+        text: "So if someone sends me cruel messages, I just answer nicely?"
+      - who: guide
+        text: "No. Speaking well is one thing. Keeping safe is another. Tell a trusted adult. Reporting harm is not backbiting."
+      - who: guide
+        text: "Another passage asks believers to keep their duty to God and speak words that are straight to the point. Commentators explain that word, sadid, with ideas such as true, fair and correct, and al-Sa'di includes gentle speech. Keep each explanation with its author, and do not blend them into one sentence of your own."
+  - id: qr-g12.podcast.c3
+    start: "2:50"
+    title: "Justice"
+    action: "Pause and name someone you dislike whom you should still treat fairly."
+    lessons: [qr-g12.u4.l13, qr-g12.u4.l14, qr-g12.u4.l15]
+    lines:
+      - who: guide
+        text: "Verse 4:58 speaks of returning trusts and judging justly. Commentators widen the word trusts in different ways. Verse 5:8 asks that hatred of a people should not lead anyone to be unjust."
+      - who: learner
+        text: "Even to people who wronged me?"
+      - who: guide
+        text: "The verse says justice is nearer to being mindful of God. Al-Sa'di adds that truth should be accepted even from someone you oppose."
+      - who: guide
+        text: "Verse 16:90 names justice and kindness together. Al-Sa'di explains justice as giving each right in full, and goodness as going further. Pause, and think of one case where giving exactly what is owed is fair, but giving more would be kind."
+  - id: qr-g12.podcast.c4
+    start: "4:10"
+    title: "Knowledge"
+    action: "Say what you do not know yet."
+    lessons: [qr-g12.u5.l17, qr-g12.u5.l19, qr-g12.u5.l20]
+    lines:
+      - who: guide
+        text: "The first verses of surah 96 begin with a command to read, and speak of teaching by the pen. Verse 17:36 tells a person not to follow what they have no knowledge of. And verse 20:114 gives a prayer."
+      - who: guide
+        quote: "q:20:114"
+      - who: learner
+        text: "Ask for more knowledge. That is something I can actually do."
+      - who: guide
+        text: "Verse 16:43 says to ask the followers of the Remembrance if you do not know. In its setting, commentators such as al-Tabari say it points to people of the earlier scriptures. Using it for asking any qualified person is a wider reading. Say which of the two you mean."
+  - id: qr-g12.podcast.c5
+    start: "5:30"
+    title: "Comparing and reporting"
+    action: "Pause and state the view you disagree with fairly."
+    lessons: [qr-g12.u6.l21, qr-g12.u6.l23, qr-g12.u7.l26]
+    lines:
+      - who: guide
+        text: "When two commentators differ, write what each holds, what each rests on, and where they agree. A summary is fair when its holder would accept it. You need not choose."
+      - who: learner
+        text: "And my recitation?"
+      - who: guide
+        text: "Keep your own record. You can note what you practised and who listened. Only a qualified listener can say whether it is correct."
+      - who: guide
+        text: "Try it with a friend you trust. State the reading you find less likely so well that someone who holds it would nod. Only then say where you hesitate. If you cannot state it fairly yet, you have more reading to do."
+  - id: qr-g12.podcast.c6
+    start: "6:40"
+    title: "Your pathway"
+    action: "Decide which verse comes first and why."
+    lessons: [qr-g12.u8.l29, qr-g12.u8.l30, qr-g12.u8.l32]
+    lines:
+      - who: guide
+        text: "At the end you choose six to eight verses as a path for another reader, with the translator and commentator named at each stop, your question, and what you leave open. Then test it against a careful question and change what needs changing."
+      - who: learner
+        text: "And after this course?"
+      - who: guide
+        text: "Open Islamic Education, a free programme that awards no degree, has two first-year courses on the Qur'an that take up citing, context and commentary. Any study will ask you to name your sources. This course earns no certificate and no place anywhere."
+      - who: guide
+        text: "Which verse will your path begin with?"
+      - who: guide
+        text: "Keep your stops few. Six or eight verses, each with a reason, will serve a reader better than thirty with none. Tell your reader which works you opened yourself and which points you took from this course."
+      - who: guide
+        text: "Then read your path aloud once, from the first stop to the last. Where the order surprises you, either move a stop or write why it belongs there. A reader should never have to guess why you brought them to a verse."
+pronunciation:
+  - { term: "al-Tabari", say: "at-TA-ba-ree" }
+  - { term: "al-Qurtubi", say: "al-KUR-tu-bee" }
+  - { term: "al-Sa'di", say: "as-SAA-dee" }
+  - { term: "al-Hasan", say: "al-HA-san" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a commentator. Their words are reported, never acted.
+  - No tajwid or pronunciation judgement is given.
+  - No ruling is given.
+  - No request to comment, subscribe, sign in or send anything.
+sources:
+  - "q:17:53"
+  - "q:4:58"
+  - "q:5:8"
+  - "q:96:1-5"
+  - "q:17:36"
+  - "q:20:114"
+  - "w:tafsir-al-tabari"
+  - "w:tafsir-al-saadi"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher, a scholar or a reciter. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,178 @@
+id: qr-g12.u4.l14
+unit: qr-g12.u4
+number: 14
+slug: against-your-own-side
+title: When fairness costs you
+question: Can justice go against yourself or someone you dislike?
+outcome:
+  id: qr-g12.u4.o2
+  can: compare two verses on justice toward your own side and toward people you dislike
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- q:4:135
+- q:5:8
+- w:tafsir-al-qurtubi
+- w:tafsir-ibn-kathir-abridged
+- w:tafsir-al-saadi
+- w:maarif-al-quran
+steps:
+- id: open
+  title: Open the case
+  minutes: 2
+  blocks:
+  - type: story
+    text: Nabil, 17, judges a school-club contest. One entry is his cousin's. Another is by someone who was rude
+      to him last month. Both entries are good.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where is Nabil most at risk of being unfair?
+    options:
+    - id: both
+      text: 'On both: leaning toward one, against the other.'
+      correct: true
+      feedback: Liking and disliking can each bend a judgement. You will see both.
+    - id: cousin
+      text: Only with his cousin, since family pulls hardest.
+      feedback: Family can pull. Is it the only pull?
+    - id: rude
+      text: Only with the rude one, since anger is stronger.
+      feedback: Anger can pull. So can affection.
+    unsure: Think of each entry in turn. What might move his mark?
+    hint: Ask what could move his mark up or down apart from the work.
+- id: read
+  title: Read the two verses
+  minutes: 9
+  blocks:
+  - type: source
+    ref: q:4:135
+    teach_heading: The first verse
+    teach: Be firm in justice, witnesses for Allah, even against yourselves, parents or relatives, whether the person
+      is rich or poor. Do not follow passion and so lapse from truth. Allah knows what you do.
+    applies: It names close family, so loyalty to your own people is not an exception.
+  - type: source
+    ref: q:5:8
+    teach_heading: The second verse
+    teach: 'Be steadfast witnesses for Allah in fairness. Do not let hatred of any people lead you to deal unjustly.
+      Deal justly: that is nearer to your duty.'
+    applies: It speaks of hatred of any people. Using it for one person who annoys you is this lesson's step.
+  - type: text
+    text: |-
+      Ma'arif sets the two side by side: in 4:135 the danger is bias toward yourself and family; in 5:8 it is hostility to others.
+
+      Al-Qurtubi explains witness against yourself as admitting what you owe. Ibn Kathir says not to favour the rich for wealth or the poor out of pity. He also explains that dealing justly is nearer to your duty because justice is simply what awareness of God requires. Al-Sa'di adds that you should not side with a view because of who holds it, and should accept truth even from someone you oppose.
+  - type: more
+    title: A report Ibn Kathir cites
+    text: On 5:8, Ibn Kathir cites a report that Prophet Muhammad refused to be witness to a gift made to one child
+      and not equally to the others. It shows justice asked of a parent inside a family.
+    source: w:tafsir-ibn-kathir-abridged
+  - type: more
+    title: 'Reference: al-Qurtubi'
+    text: Al-Qurtubi (died 671 AH), his commentary, in Arabic, on Qur'an 4:135, 5:8. The course read it online on
+      16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: 'Reference: al-Sa''di'
+    text: Al-Sa'di (died 1956), Taysir al-Karim al-Rahman, in Arabic, on Qur'an 4:135, 5:8. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-saadi
+  - type: more
+    title: 'Reference: Ma''arif al-Qur''an'
+    text: Muhammad Shafi (died 1976), Ma'arif al-Qur'an, in English, on Qur'an 4:135, 5:8. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:maarif-al-quran
+- id: try
+  title: Sort the pulls
+  minutes: 4
+  blocks:
+  - type: sort
+    id: pull
+    evidence: guided
+    prompt: Which danger does each made-up case show?
+    categories:
+    - id: own
+      label: Bias toward your own side
+    - id: against
+      label: Hostility to others
+    items:
+    - id: cousin
+      text: Marking a cousin higher than the work earns
+      category: own
+      feedback: The pull is affection for family, the danger Ma'arif sees in 4:135.
+    - id: rival
+      text: Ignoring a good point because a rival made it
+      category: against
+      feedback: The pull is dislike.
+    - id: self
+      text: Hiding your own late entry from the rules you enforce
+      category: own
+      feedback: This favours yourself.
+    - id: grudge
+      text: Taking marks off someone who annoyed you
+      category: against
+      feedback: Dislike moves the mark.
+    hint: Ask whether the pull is toward someone or away from someone.
+  - type: text
+    text: A pull is not yet a wrong. It becomes one when it changes what you say or decide. That is this lesson's
+      way of putting the two verses to work.
+- id: transfer
+  title: Try somewhere new
+  minutes: 5
+  blocks:
+  - type: example
+    title: A worked example
+    setup: Nabil must decide about his cousin.
+    moves:
+    - label: Say it
+      text: He tells the organiser that his cousin has entered.
+    - label: Same test
+      text: He marks every entry against the same list.
+    - label: Limit
+      text: These steps are the lesson's idea. The verses give the duty, not a contest rule.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Salim says, "I must be fair to my friends. People I dislike do not come into it." What answers him?
+    options:
+    - id: both
+      text: 5:8 says hatred of a people must not stop just dealing.
+      correct: true
+      feedback: Yes. The verse speaks directly to those one is against.
+    - id: half
+      text: 4:135 says family and friends should always come first.
+      feedback: 'The verse says the opposite: be just even against relatives.'
+    - id: pick
+      text: Justice is owed only where you feel no strong emotion.
+      feedback: Neither verse makes justice depend on feeling calm.
+    unsure: Which verse speaks about people one is against?
+    hint: Ask which verse meets the gap in his claim.
+    retry:
+      prompt: Another one. Rima sees that her own team broke a rule in a quiz. What does 4:135 point to?
+      options:
+      - id: own
+        text: Say so truthfully, even though it goes against her side.
+        correct: true
+        feedback: Yes. The verse reaches to witness against oneself.
+      - id: wait
+        text: Say nothing unless the other team complains first.
+        feedback: The duty does not wait for someone else to notice.
+      - id: twist
+        text: Describe the rule so that her team seems to have kept it.
+        feedback: This follows passion and lapses from truth.
+recall:
+- id: qr-g12.u4.l14.r1
+  q: Against whom may justice have to go, in 4:135?
+  a: Against yourself, your parents or your relatives.
+- id: qr-g12.u4.l14.r2
+  q: What must not lead you to injustice, in 5:8?
+  a: Hatred of any people.
+paper:
+  title: Without a screen
+  text: Make two columns, toward and against. Under each, write two made-up pulls on a judge. Beside each, write
+    one honest step, and mark it as your own idea.

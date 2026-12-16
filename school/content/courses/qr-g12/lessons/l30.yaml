@@ -1,0 +1,153 @@
+id: qr-g12.u8.l30
+unit: qr-g12.u8
+number: 30
+slug: the-stop-card
+title: The stop card
+question: What does each stop need?
+outcome:
+  id: qr-g12.u8.o2
+  can: write a stop card with verse, translation, one commentator, a question and references
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: stop-card, term: stop card, plain: "the short set of notes that goes with one stop on a pathway" }
+  - { id: reference, term: reference, plain: "the details that let another reader find what you used" }
+sources: ["q:4:58", "q:33:70-71", "w:tafsir-al-saadi", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi"]
+
+steps:
+  - id: open
+    title: A quotation from nowhere
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hafsa's card for 4:58 says: "This is about keeping promises. A scholar said so." Her reader wants to check it and cannot find anything to open.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which addition would help the reader check the card most?
+        options:
+          - { id: who, text: "The commentator, the work and the verse opened.", correct: true, feedback: "Yes. Then the reader can go to the same place." }
+          - { id: sure, text: "A line saying that she is certain the scholar said it.", feedback: "Her certainty gives the reader nothing to open." }
+          - { id: many, text: "A line saying that many other scholars agree with it.", feedback: "That adds a claim that also needs a source." }
+        unsure: "What would you need in order to look it up yourself?"
+        hint: "Ask what lets someone else find the same words."
+
+  - id: read
+    title: Build a card
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: The verse
+        teach: |
+          In Pickthall's meaning, God commands that deposits be restored to their owners, and that those who judge between people judge justly.
+        applies: |
+          The card starts here. What the verse says stays apart from what anyone says about it, and from what you think. Name the translation on the card, because another English version may use other words.
+      - type: text
+        text: |
+          Al-Sa'di takes trusts to cover whatever a person is entrusted with, including office, property and secrets. On who is addressed, al-Tabari prefers rulers; al-Qurtubi says it most evidently addresses everyone, rulers included.
+      - type: more
+        title: Al-Sa'di on trusts
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di takes trusts to include office, property and secrets: whatever a person is entrusted with.
+      - type: more
+        title: Al-Tabari on who is addressed
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari prefers that the verse addresses rulers.
+      - type: more
+        title: Al-Qurtubi on who is addressed
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi says it most evidently addresses everyone, rulers included.
+      - type: gloss
+        term: stop-card
+      - type: gloss
+        term: reference
+      - type: text
+        text: |
+          One reference style keeps cards alike. For the Qur'an: surah and verse, translator and year. For a commentary: author, work, the verse you opened, where you read it and the date. If you read only part of a long entry, say so.
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: A second stop
+        teach: |
+          These verses ask believers to be mindful of God and speak words straight to the point, and say that God will adjust their works and forgive their sins.
+        applies: |
+          A second card starts the same way, with its own verse, commentator and question.
+      - type: figure
+        asset: qr-g12-u8-stop-card
+      - type: example
+        title: A worked example
+        setup: "A card for 4:58."
+        moves:
+          - { label: Verse and translation, text: "Qur'an 4:58, Pickthall, 1930." }
+          - { label: Commentator, text: "Al-Sa'di, Tafsir, on 4:58: trusts are wide. Read online; date noted." }
+          - { label: My question, text: "What have I been trusted with that is not an object?" }
+          - { label: Left open, text: "Commentators differ on who is addressed first." }
+
+  - id: try
+    title: Where does each line go?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: card-sort
+        evidence: guided
+        prompt: "Sort these lines from a card on 33:70."
+        categories:
+          - { id: verse, label: The verse's meaning }
+          - { id: comm, label: A commentator's view }
+          - { id: me, label: My own words }
+        items:
+          - { id: straight, text: "Believers are asked to speak words straight to the point.", category: verse, feedback: "This restates the translation." }
+          - { id: arrow, text: "Al-Qurtubi links the key word to aiming an arrow at its mark.", category: comm, feedback: "It is named and reported." }
+          - { id: ask, text: "I wonder how to speak straight when I am not sure.", category: me, feedback: "This is the curator's question." }
+          - { id: near, text: "Al-Sa'di includes coming as near as one can when certainty is out of reach.", category: comm, feedback: "A named commentator's point." }
+        hint: "Ask who is speaking in each line."
+
+  - id: repair
+    title: Honest help from an AI
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          An AI assistant may help you tidy a card, but it can state things no commentator said. Open the work yourself and keep only what you find there. If you used an assistant, say for what. Do not let it write your question for you without saying so.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An assistant tells Yahya that Ibn Kathir wrote a certain point on 4:58. He cannot find it when he opens the commentary. What goes on his card?"
+        options:
+          - { id: leave, text: "Leave the point off, and report only what he can find.", correct: true, feedback: "Yes. A claim he cannot find cannot be put in a commentator's name." }
+          - { id: maybe, text: "Keep it under Ibn Kathir's name with the word \"perhaps\".", feedback: "\"Perhaps\" does not make it his. The name still misleads." }
+          - { id: swap, text: "Keep it, but move the name to another commentator.", feedback: "That attaches an unchecked claim to someone else." }
+        reason:
+          prompt: Why is that right?
+          options:
+            - { id: find, text: "A reference must lead a reader to what is claimed.", correct: true, feedback: "Yes. Otherwise it is not a reference." }
+            - { id: old, text: "Old commentaries should be quoted only by experts.", feedback: "A learner may report a commentary after reading it." }
+            - { id: ai, text: "An assistant is wrong about everything it says.", feedback: "It may be right at times. Each claim still has to be checked." }
+        unsure: "Could Yahya's reader find the point?"
+        hint: "Think about the reader who follows the reference."
+        retry:
+          prompt: "Another one. Asiya read only a short excerpt of a long entry. What should her card do?"
+          options:
+            - { id: say, text: "Report the point found and say she read an excerpt.", correct: true, feedback: "Yes. She shows how much she read." }
+            - { id: whole, text: "Say what the whole entry concludes, judging from the excerpt.", feedback: "She has not read the whole, so she cannot say that." }
+            - { id: none, text: "Drop the commentator, since only a full reading may be cited.", feedback: "A limited reading can be cited when its limit is stated." }
+
+recall:
+  - { id: qr-g12.u8.l30.r1, q: "What does each stop card hold?", a: "The verse reference, the translation used, one commentator's point with the work and verse, your question, and what is left open." }
+  - { id: qr-g12.u8.l30.r2, q: "What do you do with a claim about a commentary that you cannot find in it?", a: "Leave it out. Report only what you have found yourself." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a card with five boxes: verse, translation, commentator, question, open. Fill it for 4:58 using only what this lesson says. Under the card write a reference in this style: commentator, work, on surah and verse, where read, date read.

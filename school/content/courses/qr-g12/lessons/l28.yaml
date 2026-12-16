@@ -1,0 +1,140 @@
+id: qr-g12.u7.l28
+unit: qr-g12.u7
+number: 28
+slug: who-could-hear-you
+title: Who could hear you
+question: How do you ask for feedback?
+outcome:
+  id: qr-g12.u7.o4
+  can: choose a qualified and safe listener and ask a question they can answer
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: feedback, term: feedback, plain: "what a listener or reader tells you about your work so that you can improve it" }
+  - { id: qualified, term: qualified, plain: "having the training to judge the thing you are asking about, and known to people you trust" }
+sources: ["q:16:43", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-saadi"]
+
+steps:
+  - id: open
+    title: Three offers
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami wants someone to hear him recite. A friend says it sounds lovely. A stranger online offers private lessons by video that evening. A teacher at a nearby mosque, known to Sami's aunt, holds a weekly class where others are present.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Whom should Sami ask to check his recitation?
+        options:
+          - { id: teacher, text: "The class teacher, after checking with his aunt.", correct: true, feedback: "Yes. A trusted adult knows the teacher, the class is open to others, and the teacher can judge." }
+          - { id: friend, text: "The friend, who has heard him often and is honest.", feedback: "An honest friend can encourage, but may not be able to judge correctness." }
+          - { id: online, text: "The stranger, who offers the most personal attention.", feedback: "Sami does not know this person, and private contact with a stranger is not safe." }
+        unsure: "Two questions help: can this person judge, and is this a safe way to meet?"
+        hint: "Weigh both skill and safety."
+
+  - id: read
+    title: Ask those who know
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          In Pickthall's meaning, the verse says that the messengers sent before were men whom God inspired, and tells hearers to ask the followers of the Remembrance if they do not know.
+        applies: |
+          In its setting the verse is about messengers. Using it for finding a recitation teacher is a wider use, and this lesson's step.
+      - type: text
+        text: |
+          Al-Tabari and Ibn Kathir explain "followers of the Remembrance" here as people of the earlier scriptures, who could confirm that messengers were human. Al-Sa'di agrees that this is the setting, and adds that the general wording praises scholars and tells those who do not know to ask them.
+      - type: more
+        title: Al-Tabari on this verse
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari explains the followers of the Remembrance here as people of the earlier scriptures.
+      - type: more
+        title: Ibn Kathir on this verse
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir also explains them as people of the earlier scriptures.
+      - type: more
+        title: Al-Sa'di on this verse
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di reads the setting as the earlier scriptures, and the general wording as praise of scholars, above all people of the Qur'an.
+      - type: gloss
+        term: qualified
+      - type: gloss
+        term: feedback
+      - type: safety
+        title: Keep yourself safe
+        text: |
+          Tell a parent or another trusted adult before you meet or message anyone for lessons. Do not agree to secret or private contact with a stranger, and do not send recordings to people you do not know. Talk to the adult before any payment. If anything makes you uneasy, stop and tell them.
+      - type: example
+        title: A worked example
+        setup: "Amina writes her question before the class."
+        moves:
+          - { label: Passage, text: "I have practised 96:1-5 for two weeks." }
+          - { label: What I noticed, text: "I hesitate in verse 4." }
+          - { label: Question, text: "Would you hear verse 4 and tell me what to work on first?" }
+
+  - id: try
+    title: Improve the question
+    minutes: 3
+    blocks:
+      - type: choice
+        id: ask
+        evidence: guided
+        prompt: "Which request gives a teacher the most to work with in a short time?"
+        options:
+          - { id: clear, text: "Could you hear 96:1-3 and name one thing to work on first?", correct: true, feedback: "Yes. It names a passage and asks for something that can be done." }
+          - { id: vague, text: "Could you tell me whether I am any good at reciting?", feedback: "This asks for a verdict on the person and gives no passage." }
+          - { id: all, text: "Could you correct everything I have ever learned by heart?", feedback: "No listener can do that in one sitting." }
+        unsure: "Which one could be answered in five minutes?"
+        hint: "Look for a named passage and a manageable request."
+
+  - id: repair
+    title: Hearing the answer
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Feedback can sting. A correction is about the recitation, not your worth. Write down what was said in the listener's words as closely as you can, mark what you did not understand, and ask. Then add it to your portfolio with the date. If someone insults or frightens you, that is not feedback: tell a trusted adult. Reporting it is not backbiting.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Noor's teacher says, \"Work on verse 2 first.\" Noor does not know what to change. What is best?"
+        options:
+          - { id: ask, text: "Ask the teacher to show what to change, and note the answer.", correct: true, feedback: "Yes. She asks the person who knows, and keeps a record." }
+          - { id: guess, text: "Guess at a change and practise it hard until the next class.", feedback: "She may practise the wrong thing for a week." }
+          - { id: search, text: "Take the first answer from an AI assistant and stop asking.", feedback: "The assistant has not heard her and cannot tell what the teacher meant." }
+        reason:
+          prompt: Why is that the best step?
+          options:
+            - { id: heard, text: "The teacher heard her and knows what was meant.", correct: true, feedback: "Yes. That is the knowledge she lacks." }
+            - { id: polite, text: "A question shows the teacher that she is polite.", feedback: "It may, but the reason is to find out what to change." }
+            - { id: blame, text: "Any mistake will then be the teacher's to answer for.", feedback: "Asking is not about moving blame. Practice is still hers." }
+        unsure: "Who in this story knows what 'verse 2' was about?"
+        hint: "Ask who heard the recitation."
+        retry:
+          prompt: "Another one. A new online group asks Omar to send recordings privately to one member for \"free correction\". What should he do?"
+          options:
+            - { id: adult, text: "Send nothing, and talk it over with a trusted adult.", correct: true, feedback: "Yes. He does not know the person, and private contact is a warning sign." }
+            - { id: once, text: "Send one short recording to see how good the person is.", feedback: "Even one recording goes to a stranger, and contact has begun." }
+            - { id: ask, text: "Ask the member about their training, then send the recordings.", feedback: "He cannot check the answer, and the contact is still private." }
+
+recall:
+  - { id: qr-g12.u7.l28.r1, q: "How do al-Tabari and Ibn Kathir explain the people to be asked in 16:43, and what does al-Sa'di add?", a: "They explain them as people of the earlier scriptures. Al-Sa'di adds that the general wording praises scholars and tells those who do not know to ask them." }
+  - { id: qr-g12.u7.l28.r2, q: "What two things do you check before asking someone to hear you?", a: "That the person is qualified to judge, and that the way of meeting is safe and known to a trusted adult." }
+
+paper:
+  title: Without a screen
+  text: |
+    For a made-up learner, write three lines to take to a teacher: the passage, what was noticed, and one question. Under them, list two checks to make before meeting: who knows this teacher, and who else will be there.

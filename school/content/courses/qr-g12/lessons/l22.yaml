@@ -1,0 +1,155 @@
+id: qr-g12.u6.l22
+unit: qr-g12.u6
+number: 22
+slug: the-shared-core
+title: Common ground
+question: Where do they agree?
+outcome:
+  id: qr-g12.u6.o2
+  can: state what two readings share without hiding where they differ
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: core, term: shared core, plain: "what both readings would accept, stated no more widely than that" }
+  - { id: mizan, term: mizan, plain: "Arabic for balance, translated as measure in 55:7" }
+sources: ["q:55:7-9", "q:2:83", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Huda reads that the balance in a verse means justice. Adam reads that it means a real weighing scale. "Then we disagree about everything," says Adam.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is Adam likely to be right?
+        options:
+          - { id: partly, text: "No. Two readings can differ on a word and still share a demand.", correct: true, feedback: "Yes. It is worth looking for what both ask of a person before deciding how far apart they are." }
+          - { id: yes, text: "Yes. If a key word is read in two ways, nothing else can match.", feedback: "A difference about one word need not spread to everything that follows from it." }
+          - { id: same, text: "No. The two readings are really one and the same thing.", feedback: "Justice and a weighing scale are not the same. Shared ground does not erase a difference." }
+        unsure: "What might a fair judge and a fair shopkeeper both refuse to do?"
+        hint: "Ask what each reading would require someone to do."
+
+  - id: read
+    title: Read two cases
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:55:7-9"
+        teach_heading: The measure
+        teach: |
+          These verses say that God raised the sky and set the measure, so that people should not go beyond it. They are to observe the measure strictly and not fall short of it.
+      - type: gloss
+        term: mizan
+      - type: text
+        text: |
+          Al-Tabari, from Mujahid, and Ibn Kathir explain the balance as justice. Al-Qurtubi records other views, among them a literal scale. On 55:8 he says: if the balance is justice, overstepping it means oppression; if it is a scale, it means giving short weight.
+      - type: gloss
+        term: core
+      - type: text
+        text: |
+          This lesson's step is to name the shared core: on either reading, do not wrong another person by going past the right measure. The difference stays: one reading is wider than the other.
+      - type: source
+        ref: "q:2:83"
+        teach_heading: Kind speech
+        teach: |
+          This verse recalls a covenant with the Children of Israel. Among its commands is to speak kindly to people.
+      - type: text
+        text: |
+          Al-Tabari prefers a reading of the key word that means the good kind of speech in particular. Al-Sa'di takes it widely, as all kind talk, including urging what is right and warning against wrong. Shared core: speech to people should be good.
+      - type: more
+        title: "Al-Tabari on weighing"
+        source: "w:tafsir-al-tabari"
+        text: "On 55:8, al-Tabari says not to wrong or cheat in weighing. He quotes Qatada: be just, as you want justice done to you."
+      - type: more
+        title: "Al-Qurtubi's other views"
+        source: "w:tafsir-al-qurtubi"
+        text: "For the balance, al-Qurtubi records a literal scale, the Qur'an, or the scale of the hereafter. On 2:83 he reports an early gloss: answer people as you would wish to be answered."
+      - type: more
+        title: "Al-Sa'di on the balance"
+        source: "w:tafsir-al-saadi"
+        text: "Al-Sa'di says the balance was given so that limits are not left to each person's own opinion."
+      - type: figure
+        asset: qr-g12-u6-weighing-table
+      - type: example
+        title: A worked example
+        setup: "Huda writes three lines about the balance."
+        moves:
+          - { label: Both, text: "Do not wrong others past the right measure." }
+          - { label: Differs, text: "Justice as a whole, or weighing with a scale." }
+          - { label: Who, text: "Al-Qurtubi sets out what each would mean." }
+
+  - id: try
+    title: Sort the statements
+    minutes: 3
+    blocks:
+      - type: sort
+        id: core-sort
+        evidence: guided
+        prompt: "For the two readings of the balance, where does each statement belong?"
+        categories:
+          - { id: both, label: Both readings }
+          - { id: one, label: Only the justice reading }
+          - { id: neither, label: "Neither, on what we read" }
+        items:
+          - { id: cheat, text: "Cheating someone goes against it.", category: both, feedback: "Short weight and oppression are both ruled out." }
+          - { id: judge, text: "It reaches how you judge a quarrel.", category: one, feedback: "A literal scale does not by itself speak of quarrels. Justice does." }
+          - { id: shop, text: "Short weight goes against it.", category: both, feedback: "Weighing fairly is part of justice, and it is the point of a scale." }
+          - { id: size, text: "Only large dealings matter.", category: neither, feedback: "Nothing read here limits it to large dealings." }
+        hint: "Test each statement on a scale first, then on justice."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          A shared core is not a new, third reading. It also must not be stretched until it swallows the difference. State it narrowly, then state what each adds.
+
+          When you write it, let a reader see both parts: first what is shared, then, in its own sentence, what still differs and who says so.
+      - type: more
+        title: "Ibn Kathir on the balance"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir also says that the heavens and the earth were made in justice and truth."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which sentence gives the shared core of the two readings of kind speech in 2:83?"
+        options:
+          - { id: good, text: "What we say to people should be good.", correct: true, feedback: "Yes. Both al-Tabari's narrower reading and al-Sa'di's wider one include this." }
+          - { id: urge, text: "Kind speech must include urging others to do what is right.", feedback: "This belongs to al-Sa'di's wider reading. It is not shown to be shared." }
+          - { id: one, text: "Only one particular kind of saying counts as good speech.", feedback: "This narrows the matter more than the wider reading would accept." }
+          - { id: flat, text: "Whatever pleases the listener counts as good speech.", feedback: "Neither reading, as given, says that pleasing people is the test." }
+        reason:
+          prompt: How can you test a proposed shared core?
+          options:
+            - { id: accept, text: "Ask whether each side would accept it.", correct: true, feedback: "Yes. If one side would object, it is not shared." }
+            - { id: short, text: "Ask whether it is the shortest sentence.", feedback: "A short sentence can still take one side." }
+            - { id: like, text: "Ask whether you agree with it yourself.", feedback: "Your agreement does not show what the two commentators share." }
+        unsure: "Remove what only one commentator adds. What is left?"
+        hint: "Check each sentence against the narrower reading and the wider one."
+        retry:
+          prompt: "Another one. One reader says a saying about patience means patience in study. Another says it means patience in every task, study included. Which is the shared core?"
+          options:
+            - { id: study, text: "It asks for patience in study.", correct: true, feedback: "Yes. Both readings include study, so both accept this." }
+            - { id: every, text: "It asks for patience in every task.", feedback: "Only the second reader goes that far." }
+            - { id: none, text: "They share nothing, as their scopes differ.", feedback: "A wider scope contains the narrower one here, so there is something shared." }
+
+recall:
+  - { id: qr-g12.u6.l22.r1, q: "What does al-Qurtubi say overstepping the measure means on each reading?", a: "Oppression if the balance is justice; giving short weight if it is a scale." }
+  - { id: qr-g12.u6.l22.r2, q: "How do al-Tabari and al-Sa'di differ on kind speech in 2:83?", a: "Al-Tabari prefers the good kind of speech in particular; al-Sa'di takes it to cover all kind talk, including urging right and warning against wrong." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two overlapping circles for the two readings of the balance. Write the shared core in the overlap and what each adds outside it. Add one sentence naming who records the two readings.

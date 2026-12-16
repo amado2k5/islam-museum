@@ -1,0 +1,181 @@
+id: qr-g12.u4.l13
+unit: qr-g12.u4
+number: 13
+slug: what-is-a-trust
+title: More than a parcel
+question: What is a trust?
+outcome:
+  id: qr-g12.u4.o1
+  can: explain how commentators widen the word trusts, naming who says what
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- q:4:58
+- w:tafsir-al-tabari
+- w:tafsir-al-qurtubi
+- w:tafsir-ibn-kathir-abridged
+- w:tafsir-al-saadi
+- w:maarif-al-quran
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: Yusra, 18, is secretary of a student society. A friend once left a box with her to keep. Now the members
+      have also given her the key to the shared room, and one of them has told her something in confidence.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which of these might count as a trust?
+    options:
+    - id: all
+      text: The box, the key and the confidence.
+      correct: true
+      feedback: You will see that commentators read the word widely.
+    - id: box
+      text: Only the box, since it is a thing left with her.
+      feedback: A box is a clear case. Test whether the word stops there.
+    - id: money
+      text: None, unless money has changed hands.
+      feedback: Nothing so far mentions money. Read on.
+    unsure: Think about what people are relying on her for in each case.
+    hint: Ask who is relying on her, and for what.
+- id: read
+  title: Read the verse and its readers
+  minutes: 8
+  blocks:
+  - type: source
+    ref: q:4:58
+    teach_heading: What the verse says
+    teach: Allah commands you to restore deposits to their owners and, if you judge between people, to judge justly.
+      What Allah advises is excellent; He is ever Hearer and Seer.
+    applies: The English says deposits. The commentators discuss how far the Arabic word, *amanat*, trusts, reaches.
+  - type: text
+    text: |-
+      Al-Sa'di reads it as whatever a person is entrusted with, including office, property and secrets. Ma'arif al-Qur'an argues that the plural shows it is more than deposited goods, and that public office is a trust.
+
+      Who is addressed? Al-Tabari prefers to say rulers. Al-Qurtubi says the verse most evidently addresses everyone, rulers included. Ibn Kathir takes it to cover all trusts, to God and to people.
+  - type: more
+    title: A reported occasion
+    text: Ibn Kathir and al-Qurtubi report that the verse was revealed about returning the key of the Ka'bah to
+      Uthman ibn Talhah when Makkah was taken. A reported occasion tells when a verse is said to have come. It need
+      not limit whom the verse speaks to.
+    source: w:tafsir-ibn-kathir-abridged
+  - type: example
+    title: A worked example
+    setup: Yusra writes a note on the key.
+    moves:
+    - label: Verse
+      text: Restore deposits to their owners (Qur'an 4:58, Pickthall, 1930).
+    - label: Commentator
+      text: Al-Sa'di includes office, property and secrets.
+    - label: My step
+      text: The key goes with her office, so she returns it when the office ends. That is her application.
+  - type: more
+    title: 'Reference: al-Tabari'
+    text: Al-Tabari (died 310 AH), his commentary, in Arabic, on Qur'an 4:58. The course read it online on 16 December
+      2026 and restates it without quoting.
+    source: w:tafsir-al-tabari
+  - type: more
+    title: 'Reference: al-Qurtubi'
+    text: Al-Qurtubi (died 671 AH), his commentary, in Arabic, on Qur'an 4:58. The course read it online on 16 December
+      2026 and restates it without quoting.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: 'Reference: al-Sa''di'
+    text: Al-Sa'di (died 1956), Taysir al-Karim al-Rahman, in Arabic, on Qur'an 4:58. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-saadi
+  - type: more
+    title: 'Reference: Ma''arif al-Qur''an'
+    text: Muhammad Shafi (died 1976), Ma'arif al-Qur'an, in English, on Qur'an 4:58. The course read it online on
+      16 December 2026 and restates it without quoting.
+    source: w:maarif-al-quran
+- id: try
+  title: Sort who says it
+  minutes: 4
+  blocks:
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Sort each statement by who says it in this lesson.
+    categories:
+    - id: saa
+      label: Al-Sa'di
+    - id: tab
+      label: Al-Tabari
+    - id: qur
+      label: Al-Qurtubi
+    items:
+    - id: secrets
+      text: Trusts include office, property and secrets.
+      category: saa
+      feedback: This is al-Sa'di's reading.
+    - id: rulers
+      text: The verse is addressed to rulers, on the preferred view.
+      category: tab
+      feedback: This is al-Tabari's preference.
+    - id: everyone
+      text: It most evidently speaks to everyone, rulers included.
+      category: qur
+      feedback: This is al-Qurtubi.
+    hint: For each, ask whether it is about what a trust is or whom the verse addresses, and who said so.
+- id: transfer
+  title: Try somewhere new
+  minutes: 5
+  blocks:
+  - type: text
+    text: 'A wider reading needs an owner. Saying that a secret is a trust is al-Sa''di''s explanation. Saying that
+      your own club password is one is your application of it. Show the steps: the verse''s words, the commentator''s
+      widening, then your case. A reader who doubts your case can still check the first two.'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Faris writes, "Qur'an 4:58 says a friend's secret must be kept." How should he put it?
+    options:
+    - id: layer
+      text: Say al-Sa'di counts secrets among trusts.
+      correct: true
+      feedback: Yes. It shows that the point about secrets is an explanation with a holder.
+    - id: verse
+      text: Keep it, since the verse names secrets outright.
+      feedback: The English speaks of deposits and judging. It does not name secrets.
+    - id: drop
+      text: Say the verse is only about rulers and nobody else.
+      feedback: Al-Tabari prefers rulers, but others read it more widely.
+    unsure: Which words are in the verse itself?
+    hint: Ask who first made the link to secrets.
+    retry:
+      prompt: Another one. A poster says, "The verse makes every class rep's duty a public office." What is better?
+      options:
+      - id: apply
+        text: Call it an application of a point on office.
+        correct: true
+        feedback: Yes. It marks both the source of the idea and the step taken.
+      - id: claim
+        text: Say all five commentators discuss class reps.
+        feedback: None of them was read saying anything about class reps.
+      - id: none
+        text: Say commentators never speak of office at all.
+        feedback: Ma'arif and al-Sa'di do speak of office.
+  - type: safety
+    title: Secrets and safety
+    text: A confidence is not a reason to hide danger. If a secret means someone may be hurt or unsafe, tell a trusted
+      adult. This is the lesson's own point.
+recall:
+- id: qr-g12.u4.l13.r1
+  q: What does al-Sa'di include among trusts?
+  a: Whatever one is entrusted with, including office, property and secrets.
+- id: qr-g12.u4.l13.r2
+  q: Whom does al-Tabari prefer as the ones addressed, and what does al-Qurtubi say?
+  a: Al-Tabari prefers rulers; al-Qurtubi says it most evidently addresses everyone, rulers included.
+paper:
+  title: Without a screen
+  text: List five things a made-up person holds for others. Beside each, write whether the verse's English names
+    it, a commentator's explanation covers it, or it is your own application.

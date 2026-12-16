@@ -1,0 +1,130 @@
+id: qr-g12.u1.l1
+unit: qr-g12.u1
+number: 1
+slug: the-folder-labelled-speech
+title: The folder labelled speech
+question: "What is a theme, and who chose it?"
+outcome:
+  id: qr-g12.u1.o1
+  can: collect verses on one idea under a label and say plainly that the choice is yours
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: theme, term: theme, plain: "an idea that a reader follows from passage to passage" }
+  - { id: selection, term: selection, plain: "the passages a reader has picked out, leaving others aside" }
+sources: ["q:17:53", "q:33:70-71"]
+
+steps:
+  - id: open
+    title: A page with a heading
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Samira, eighteen, is preparing a study page. She writes "Speech" at the top and copies two verses under it from an English translation. Her cousin reads the page and says, "Good, so this is the Qur'an's own list of what it says about speech." Samira is not sure how to answer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most accurate thing Samira can say about her page?
+        options:
+          - { id: mine, text: "I chose the heading and these two verses, and there may be more.", correct: true, feedback: "Yes. It owns both choices and does not claim the page is complete." }
+          - { id: list, text: "Yes, the Qur'an groups these two verses together under speech.", feedback: "Nothing shows that. They stand in two different surahs, and Samira put them side by side." }
+          - { id: none, text: "The heading is not mine, because both verses mention words or speaking.", feedback: "Both do concern speaking, but noticing that and picking them was still her work." }
+        unsure: "Think about who wrote the word at the top of the page, and who decided what went under it."
+        hint: "Ask who did each step of making the page."
+
+  - id: read
+    title: Two verses she picked
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:17:53"
+        teach_heading: What this verse says
+        teach: |
+          The verse gives a command to tell God's servants to say what is kinder. It adds a reason: the devil sows discord among them and is an open enemy to people.
+        applies: |
+          The verse is about speech, so it fits under Samira's heading. Placing it there is her step.
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: What these verses say
+        teach: |
+          Believers are told to keep their duty to God and to speak words straight to the point. God will then adjust their works and forgive their sins, and whoever obeys God and His messenger has gained a great success.
+        applies: |
+          These verses speak about words and also about duty, forgiveness and obedience. A heading of one word holds only part of them.
+      - type: gloss
+        term: theme
+      - type: gloss
+        term: selection
+      - type: figure
+        asset: qr-g12-u1-theme-map
+      - type: text
+        text: |
+          A theme helps you compare passages. It also shapes what you notice. Under "Speech", Samira will look at the talking in 33:70 and may pass quickly over verse 71. Under "Forgiveness", the same verses would be read from the other end. Neither label is wrong. Each is a reader's tool, and an honest page says so.
+      - type: text
+        text: |
+          Try the label on each verse. 17:53 gives a reason to speak kindly: discord among people. 33:70 asks for speech that goes straight to the point. These are two different demands, kindness and directness. A theme page that puts them together has not yet shown how they fit. That is a question to write down, not to hide.
+      - type: more
+        title: A fair objection
+        text: |
+          Someone might say: "The verses really are about speech, so the theme is not just Samira's idea." That is partly right. The words about speaking are there in the verses, and a label should answer to them. Yet which verses she gathered, what she called the group and where she stopped were still her decisions.
+
+  - id: try
+    title: Sort the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-owner
+        evidence: guided
+        prompt: "Sort these statements about Samira's page."
+        categories:
+          - { id: text, label: Found in a verse }
+          - { id: reader, label: Samira's decision }
+        items:
+          - { id: kinder, text: "God's servants are to be told to say what is kinder.", category: text, feedback: "This restates 17:53." }
+          - { id: straight, text: "Believers are told to speak words straight to the point.", category: text, feedback: "This comes from 33:70." }
+          - { id: heading, text: "These verses belong together under Speech.", category: reader, feedback: "Neither verse announces this grouping. It is her label." }
+          - { id: stop, text: "Two verses are enough for this page.", category: reader, feedback: "Where to stop is part of a selection." }
+          - { id: first, text: "Kinder words should be read before straight words.", category: reader, feedback: "The order on her page is her own arrangement." }
+        hint: "Ask whether you could point to the words in a verse."
+      - type: example
+        title: A worked example
+        setup: "Daniel, a made-up learner, gathers verses on knowledge."
+        moves:
+          - { label: Label, text: "He writes: my theme is knowledge." }
+          - { label: Rule, text: "He includes verses where he reads of knowing, teaching or learning." }
+          - { label: Honesty line, text: "He adds: this is my selection, not a complete list." }
+      - type: safety
+        title: Kind speech and being hurt
+        text: |
+          A verse about kinder speech does not ask anyone to put up with insults or threats in silence. Tell a trusted adult. Reporting harm is not backbiting.
+
+  - id: transfer
+    title: A new folder
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Jonas puts three verses under the heading \"Patience\" in a talk for his study group. Which opening is honest?"
+        options:
+          - { id: chose, text: "I picked these three verses for my theme of patience. Others could be added.", correct: true, feedback: "Yes. The group hears that the choice and the label are his." }
+          - { id: all, text: "Here is everything the Qur'an says about patience, gathered in three verses.", feedback: "Three picked verses cannot be shown to be everything." }
+          - { id: given, text: "The Qur'an sets these three verses apart as its passage about patience.", feedback: "Nothing shows such a grouping. It hands his own choice to the text." }
+        unsure: "What did Jonas do himself before the talk began?"
+        hint: "Check each opening for what it claims about completeness and about who grouped the verses."
+        retry:
+          prompt: "Another one. A friend asks Lina why her page on gratitude has four verses and not five. What is the best answer?"
+          options:
+            - { id: rule, text: "I used my own rule to choose, and I can tell you what it was.", correct: true, feedback: "Yes. A selection is easier to judge when its rule is stated." }
+            - { id: four, text: "Four is the number of verses that this theme has in the Qur'an.", feedback: "She has no way to show that from a page she built herself." }
+            - { id: skip, text: "The number does not matter, since a theme explains itself.", feedback: "A theme does not choose verses. A reader does." }
+
+recall:
+  - { id: qr-g12.u1.l1.r1, q: "What is a theme, and who decides which verses go under it?", a: "An idea a reader follows from passage to passage. The reader decides which verses go under it and what to call it." }
+  - { id: qr-g12.u1.l1.r2, q: "What two things about speech do 17:53 and 33:70 ask for, in Pickthall's meaning?", a: "To say what is kindlier, and to speak words straight to the point." }
+
+paper:
+  title: Without a screen
+  text: |
+    Head a page with a theme of your own choosing from speech, justice or knowledge. Under it, write the reference of any verse from this lesson that fits. Add one line: how you chose, and that your list is not complete.

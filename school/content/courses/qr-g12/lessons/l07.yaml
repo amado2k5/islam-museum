@@ -1,0 +1,135 @@
+id: qr-g12.u2.l7
+unit: qr-g12.u2
+number: 7
+slug: a-line-someone-can-find
+title: A line someone can find
+question: "How do you cite a commentary honestly?"
+outcome:
+  id: qr-g12.u2.o3
+  can: write a commentary reference with the verse, the version or site and the date read
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: cite, term: cite, plain: "to say where a point comes from, so that another person can find it" }
+  - { id: version, term: version, plain: "the particular form you read, such as an edition or an abridged English one" }
+sources: ["q:20:114", "w:tafsir-al-saadi", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: "A footnote that says scholars"
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ben writes, "Scholars say this verse is about loving knowledge." His footnote reads only "tafsir". He took the point from one commentary, which he read on a website two weeks ago.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a reader do with his footnote?
+        options:
+          - { id: little, text: "Very little, because it does not say which work, where or when.", correct: true, feedback: "Yes. There is nothing to open and check." }
+          - { id: enough, text: "Check it easily, because the word tafsir is the name of one well-known book.", feedback: "Tafsir means commentary. Many works carry that description." }
+          - { id: trust, text: "Accept it, because a footnote shows that a source was read.", feedback: "A footnote helps only when it can be followed." }
+        unsure: "Imagine you wanted to read the same words Ben read. Where would you start?"
+        hint: "Try to follow the footnote as a stranger would."
+
+  - id: read
+    title: Whose explanation is it?
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          God is exalted, the true King. Prophet Muhammad is told not to hurry with the Qur'an before its revelation to him is complete, and to ask his Lord to increase him in knowledge.
+        applies: |
+          Commentators explain the hurrying in more than one way.
+      - type: text
+        text: |
+          Al-Sa'di says that Prophet Muhammad's eagerness showed love of knowledge, so he was told to ask God for more. That is the point Ben used. It has an owner.
+
+          On the hurrying, Ibn Kathir explains: do not recite along before the revelation ends. Al-Tabari, drawing on Mujahid and Qatada, reads it as: do not pass it on before its meaning has been made clear to you.
+      - type: gloss
+        term: cite
+      - type: gloss
+        term: version
+      - type: text
+        text: |
+          A reference for a commentary read online needs: author, title, which version (for example an abridged English one), sura and verse, the website's name and address, and the date you read it. For a printed book give the publisher or edition, year and page. If you only saw it mentioned elsewhere, say so.
+      - type: text
+        text: |
+          A reference does two jobs. It lets another person find your source, and it shows how close you came to it. Saying that you read a summary, or an abridged English form, weakens nothing that is true. Leaving it out lets a reader think you checked more than you did. The same rule holds for an AI assistant: it can suggest where to look, but you cite only what you have opened and read.
+      - type: more
+        title: "Love of knowledge"
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di reads the eagerness as a sign of love of knowledge.
+      - type: more
+        title: "Not before the end"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir explains the words as not reciting along before the revelation ends.
+      - type: more
+        title: "Not before the meaning"
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari, from Mujahid and Qatada, reads them as not passing it on before its meaning has been made clear.
+      - type: figure
+        asset: qr-g12-u2-commentators
+      - type: example
+        title: A worked example
+        setup: "Ben's site is called Verse Desk here, a made-up name."
+        moves:
+          - { label: Point, text: "Al-Sa'di reads the request as fitting an eagerness for knowledge." }
+          - { label: Work, text: "Al-Sa'di, commentary in Arabic, on 20:114." }
+          - { label: Where and when, text: "Verse Desk, with the page's address; read 2 December." }
+
+  - id: try
+    title: Put the parts in order
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-ref
+        evidence: guided
+        prompt: "Ben checks each part. Does it help a reader find or judge the source?"
+        categories:
+          - { id: helps, label: Helps to find or judge it }
+          - { id: not, label: Does not help }
+        items:
+          - { id: verse, text: "The sura and verse of the entry.", category: helps, feedback: "A reader can open the same place." }
+          - { id: short, text: "A note that it is an abridged English version.", category: helps, feedback: "A shortened version may differ from the full work." }
+          - { id: date, text: "The date the web page was read.", category: helps, feedback: "Web pages can change after you read them." }
+          - { id: praise, text: "A remark that the author is very famous.", category: not, feedback: "Fame does not lead anyone to the passage." }
+          - { id: long, text: "A note that reading it took an hour.", category: not, feedback: "Your effort does not locate the source." }
+        hint: "Imagine a stranger using only your reference."
+
+  - id: transfer
+    title: A harder case
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An AI assistant tells Zahra that Ibn Kathir says something about a verse. She has not opened the commentary. What should she do?"
+        options:
+          - { id: open, text: "Open the entry, check the point, and cite the version she reads.", correct: true, feedback: "Yes. The citation then records what she herself has checked." }
+          - { id: cite, text: "Cite Ibn Kathir directly, since the assistant has already named him as the author.", feedback: "That presents an unchecked claim as her own reading." }
+          - { id: hide, text: "Use the point without a source, so that nothing can be wrong.", feedback: "The claim can still be wrong, and now nobody can check it." }
+        unsure: "Which part of this has Zahra seen with her own eyes?"
+        hint: "Ask what a citation tells a reader you have done."
+        retry:
+          prompt: "Another one. Sam read al-Tabari's view only as quoted in a made-up study booklet. Which reference is honest?"
+          options:
+            - { id: via, text: "Al-Tabari's view as reported in the booklet, with its title and page.", correct: true, feedback: "Yes. It shows what he actually read and whose view it reports." }
+            - { id: direct, text: "Al-Tabari's commentary on the verse, as if Sam had opened it himself.", feedback: "He did not open it, so this claims a reading that did not happen." }
+            - { id: only, text: "The booklet alone, with al-Tabari's name taken out of the point.", feedback: "That gives the booklet a view it only passed on." }
+
+recall:
+  - { id: qr-g12.u2.l7.r1, q: "What goes into a reference for a commentary read online?", a: "Author, title, version, sura and verse, website name and address, and the date read." }
+  - { id: qr-g12.u2.l7.r2, q: "How does al-Sa'di explain the request for more knowledge in 20:114?", a: "Prophet Muhammad's eagerness showed love of knowledge, so he was told to ask God for more." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a website name. Write a full reference for al-Tabari on 20:114 as if you had read it there, using made-up details for the address and date. Mark the whole line: practice only.

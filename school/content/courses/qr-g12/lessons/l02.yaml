@@ -1,0 +1,154 @@
+id: qr-g12.u1.l2
+unit: qr-g12.u1
+number: 2
+slug: the-line-on-the-poster
+title: The line on the poster
+question: "Why read a verse with its neighbours?"
+outcome:
+  id: qr-g12.u1.o2
+  can: say what a verse's surroundings add before using it under a theme
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: surah, term: surah, plain: "one of the 114 chapters of the Qur'an" }
+  - { id: context, term: context, plain: "what surrounds a passage: the words near it, its surah and what is known about its setting" }
+sources: ["q:31:19", "q:33:70-71", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-saadi", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari"]
+
+steps:
+  - id: open
+    title: Half a line
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tomas is making a poster for a study room where people often talk loudly. He plans to print only "subdue thy voice" from 31:19, with the verse number and nothing else. His friend Amal asks who is being spoken to.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why is Amal's question worth asking?
+        options:
+          - { id: who, text: "The nearby words may show who speaks to whom, and what else is asked.", correct: true, feedback: "Yes. A short piece can lose its speaker, its hearer and its companions." }
+          - { id: banned, text: "A part of a verse may never be written down without all the rest.", feedback: "Quoting part of a verse is common. The question is whether the part still carries its sense fairly." }
+          - { id: english, text: "An English wording cannot be quoted until someone checks the grammar.", feedback: "Amal is asking about the setting of the words, not about English grammar." }
+        unsure: "Imagine hearing only three words from a longer speech. What might you miss?"
+        hint: "Think about what a few words on their own can no longer tell a reader."
+
+  - id: read
+    title: Read around the words
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:31:19"
+        teach_heading: What this verse says
+        teach: |
+          The verse tells someone to be modest in their bearing and to lower their voice, and ends by calling the donkey's voice the harshest of all.
+        applies: |
+          The poster keeps only one of the two requests.
+      - type: gloss
+        term: surah
+      - type: gloss
+        term: context
+      - type: text
+        text: |
+          Surah 31 is named after Luqman. Ibn Kathir and al-Sa'di place this verse at the end of Luqman's counsel to his son. So the words are a father's advice inside the surah, given with other advice. Al-Sa'di says these counsels gather the main points of wisdom.
+
+          Al-Qurtubi says that the verse rebukes an old Arab pride in loud voices and in shouting at people to belittle them.
+      - type: more
+        title: Two readings of the walking
+        source: "w:tafsir-al-tabari"
+        text: |
+          Al-Tabari records two readings of the words about one's bearing. One, from Mujahid and Qatada, is humility without swagger. The other is not hurrying.
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: A second case
+        teach: |
+          Believers are told to keep their duty to God and speak straight to the point. The next verse says God will adjust their works and forgive their sins.
+        applies: |
+          Read alone, verse 70 is a command. Read with verse 71, it comes with a promise.
+      - type: more
+        title: "How to walk, how to speak"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir and al-Qurtubi explain the words on bearing as walking moderately, neither sluggish nor hurried, and the words on the voice as not raising it beyond need.
+      - type: more
+        title: "Humility without a shuffle"
+        source: "w:tafsir-al-saadi"
+        text: |
+          Al-Sa'di joins humility in walking with avoiding a lifeless shuffle.
+      - type: text
+        text: |
+          Context does not decide every question for you. It tells you who speaks and what travels with the words. It may still leave open how far a counsel given to one son applies to a study room. That step is yours, and it should be argued.
+      - type: more
+        title: Why lower the voice?
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Al-Qurtubi adds that raising the voice beyond need strains the speaker and annoys others.
+      - type: figure
+        asset: qr-g12-u1-theme-map
+      - type: example
+        title: A worked example
+        setup: "Before using 33:70, Grace, a made-up learner, asks three things."
+        moves:
+          - { label: Beside it, text: "Verse 71 gives what follows: works set right and sins forgiven." }
+          - { label: A commentator, text: "Al-Qurtubi says the wording seems aimed at hurtful talk mentioned just before, while holding the meaning general." }
+          - { label: Her note, text: "She records the verse, the neighbour and who said what." }
+
+  - id: try
+    title: What each look adds
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-context
+        evidence: guided
+        prompt: "Where does each point about 31:19 come from?"
+        categories:
+          - { id: verse, label: The verse itself }
+          - { id: comm, label: A commentator }
+          - { id: tomas, label: Tomas's own use }
+        items:
+          - { id: lower, text: "Lower your voice.", category: verse, feedback: "This restates a request in the verse." }
+          - { id: father, text: "It closes a father's counsel to his son.", category: comm, feedback: "Here the lesson takes this from Ibn Kathir and al-Sa'di." }
+          - { id: room, text: "It suits a noisy study room.", category: tomas, feedback: "The verse says nothing about study rooms. That is his application." }
+          - { id: pride, text: "It rebukes shouting that belittles people.", category: comm, feedback: "This is al-Qurtubi's point." }
+        hint: "Ask who is making each statement."
+      - type: safety
+        title: If a voice frightens someone
+        text: |
+          If shouting is used to frighten or humiliate you or someone else, tell a trusted adult. A poster is not the answer to that.
+
+  - id: transfer
+    title: Another short piece
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Priya wants to cite only the words \"He will adjust your works for you\" from 33:71 to say that good results come to anyone who tries hard. What should she do first?"
+        options:
+          - { id: around, text: "Read verse 70 too, to see what the promise is joined to.", correct: true, feedback: "Yes. There it follows keeping duty to God and speaking straight, not effort in general." }
+          - { id: count, text: "Count how often the word works appears across her translation.", feedback: "A count would not show what this promise is joined to here." }
+          - { id: swap, text: "Change works to efforts so that the line fits her point better.", feedback: "That alters the translation to suit her. Quoted words stay as they are." }
+        reason:
+          prompt: Why does it matter here?
+          options:
+            - { id: cond, text: "The words before state what the believers are asked to do.", correct: true, feedback: "Yes. The promise is not free-standing." }
+            - { id: long, text: "Longer quotations are always more truthful than short ones.", feedback: "A long quotation can also be misused. What matters is the sense." }
+            - { id: eng, text: "The translation was made long ago and uses older English.", feedback: "Older English may slow a reader, but it is not the problem here." }
+        unsure: "What comes just before the words she wants?"
+        hint: "Compare her claim with everything the two verses say."
+        retry:
+          prompt: "Another one. A learner wants the line that the donkey's voice is harshest, to mock a classmate who speaks loudly. What is the best reply?"
+          options:
+            - { id: not, text: "In the verse it supports lowering one's own voice, not naming others.", correct: true, feedback: "Yes. It stands with a request made to the hearer about their own conduct." }
+            - { id: ok, text: "It is fine, since every word is quoted exactly as the translation gives it.", feedback: "Exact words can still be turned to a use the passage does not support." }
+            - { id: half, text: "It is fine if the verse number is printed underneath the words.", feedback: "A reference helps checking. It does not make mockery fair." }
+
+recall:
+  - { id: qr-g12.u1.l2.r1, q: "Where do Ibn Kathir and al-Sa'di place 31:19?", a: "At the end of Luqman's counsel to his son." }
+  - { id: qr-g12.u1.l2.r2, q: "What does 33:71 add to 33:70?", a: "A promise that God will adjust the believers' works and forgive their sins." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose 31:19 or 33:70. On paper, write three lines: what the verse itself says; one thing its surroundings add; and what you would like to use it for. Check that the third line does not claim more than the first two allow.

@@ -1,0 +1,153 @@
+id: qr-g12.u5.l18
+unit: qr-g12.u5
+number: 18
+slug: whom-to-ask
+title: Ask those who know
+question: Whom should you ask?
+outcome:
+  id: qr-g12.u5.o2
+  can: tell apart the setting of 16:43 from its wider use, and choose a suitable person to ask
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: dhikr, term: ahl al-dhikr, plain: "Arabic for the people of the Remembrance, the group named in 16:43" }
+  - { id: setting, term: setting, plain: "the situation and surrounding words in which something was first said" }
+sources: ["q:16:43", "q:58:11", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-qurtubi", "w:tafsir-al-saadi"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zayd, a fictional student, is stuck on a phrase in a verse. A friend answers at once and sounds sure. A teacher who has read commentaries says, "I know part of this. Let me check the rest."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which answer gives Zayd better reason to trust it?
+        options:
+          - { id: check, text: "The teacher, who can say where the knowledge stops.", correct: true, feedback: "Yes. Study of the matter and honesty about its limits are reasons to trust. A sure voice is not one." }
+          - { id: friend, text: "The friend, since a quick and confident reply shows real knowledge.", feedback: "Confidence is easy to hear and hard to check. Ask what the friend's answer rests on." }
+          - { id: neither, text: "Neither, because only Zayd himself can decide what a phrase means.", feedback: "Thinking for yourself matters, but it does not replace learning from someone who has studied the matter." }
+        unsure: "What would each person point to if Zayd asked how they know?"
+        hint: "Ask what could be checked."
+
+  - id: read
+    title: Read the verse in its setting
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that the messengers sent before Prophet Muhammad were men whom God inspired. It then says to ask the followers of the Remembrance if you do not know.
+      - type: gloss
+        term: dhikr
+      - type: gloss
+        term: setting
+      - type: text
+        text: |
+          Al-Qurtubi, Ibn Kathir and al-Tabari explain that the verse answers people in Makkah who denied that God would send a human messenger. For al-Tabari and Ibn Kathir, the people to ask here are those of the earlier scriptures, who could confirm that messengers were human.
+
+          Al-Qurtubi also records other readings, such as people of knowledge. Al-Sa'di says the setting points to the earlier scriptures, but the general wording praises scholars and tells anyone who does not know to ask them, above all the people of the Qur'an.
+      - type: source
+        ref: "q:58:11"
+        teach_heading: A verse on knowledge and rank
+        teach: |
+          This verse tells believers to make room in gatherings, and to go up higher, when told. It says that God will raise those who believe, and those who have knowledge, to high ranks.
+        applies: |
+          Al-Tabari reports from Qatada that knowledge gives merit and also places a duty on its holder. So the lesson asks of the person you consult: do they handle what they know with care?
+      - type: safety
+        title: Choosing safely
+        text: |
+          Ask people whom you or your family know and can rightly trust. If a stranger offers private lessons or asks you to meet or message in secret, do not agree, and tell a trusted adult. A real question about your own life goes to a qualified person.
+      - type: more
+        title: "Al-Tabari on 16:43"
+        source: "w:tafsir-al-tabari"
+        text: "Al-Tabari takes the people to be asked here to be people of the earlier scriptures."
+      - type: more
+        title: "Ibn Kathir on 16:43"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir explains them in the same way: they could confirm that earlier messengers were human."
+      - type: more
+        title: "Al-Qurtubi on 16:43"
+        source: "w:tafsir-al-qurtubi"
+        text: "Al-Qurtubi also records that some explain the phrase as people of the Qur'an, or people of knowledge."
+      - type: more
+        title: "Al-Sa'di on 16:43"
+        source: "w:tafsir-al-saadi"
+        text: "Al-Sa'di reads the general wording as praise for scholars."
+      - type: figure
+        asset: qr-g12-u5-four-moves
+      - type: example
+        title: A worked example
+        setup: "Huda wants to use 16:43 in a talk about study."
+        moves:
+          - { label: Setting, text: "A reply about whether messengers are human." }
+          - { label: Wider use, text: "Al-Sa'di: those who do not know should ask those who do." }
+          - { label: Her sentence, text: "\"Al-Sa'di draws a wider lesson from this verse.\"" }
+
+  - id: try
+    title: Setting or wider use
+    minutes: 3
+    blocks:
+      - type: sort
+        id: use-sort
+        evidence: guided
+        prompt: "Sort these sentences about 16:43."
+        categories:
+          - { id: setting, label: About its setting }
+          - { id: wider, label: A wider use }
+        items:
+          - { id: human, text: "Earlier messengers were also human beings.", category: setting, feedback: "This is the point the verse was answering." }
+          - { id: scripture, text: "People of earlier scriptures could confirm the point.", category: setting, feedback: "This is how al-Tabari and Ibn Kathir explain the people to be asked here." }
+          - { id: scholar, text: "Anyone who does not know should ask a scholar.", category: wider, feedback: "Al-Sa'di draws this from the general wording." }
+          - { id: study, text: "A student with a hard question should seek someone who has studied it.", category: wider, feedback: "This applies the general wording to a new case." }
+        hint: "Ask whether the sentence is about messengers or about anyone who lacks knowledge."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          It is tempting to say, "This verse was revealed to tell students to ask teachers." That swaps a wider use for the setting. Keep both, and say which is which.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Maya's notes say: \"16:43 is only about teachers and pupils.\" Which correction is fair?"
+        options:
+          - { id: both, text: "Its setting concerns human messengers; study is a wider use.", correct: true, feedback: "Yes. It gives the setting its place and keeps the wider use, without pretending they are the same." }
+          - { id: never, text: "It is only about messengers, so it can say nothing to a pupil today.", feedback: "Al-Sa'di reads the general wording as reaching anyone who does not know. That view has to be counted." }
+          - { id: agree, text: "It is right, since asking is what the verse tells every reader to do.", feedback: "This keeps the instruction to ask but drops what the question was about in its setting." }
+        reason:
+          prompt: Why keep the two apart?
+          options:
+            - { id: honest, text: "A reader can then see what rests on which.", correct: true, feedback: "Yes. The setting and the wider use have different support, and a reader can check each." }
+            - { id: less, text: "A wider use is always a mistake by the reader.", feedback: "Not so. A named commentator draws this one. It only needs to be labelled." }
+            - { id: one, text: "A verse can carry just one idea at a time.", feedback: "The lesson showed a setting and a wider use of the same words." }
+        unsure: "What was the verse answering, and what does al-Sa'di draw from its wording?"
+        hint: "Look for the answer that keeps two things and labels them."
+        retry:
+          prompt: "Another one. Idris wants to know what a commentator says about a verse. Who is the better person to ask?"
+          options:
+            - { id: read, text: "Someone who has read it and can show him the place.", correct: true, feedback: "Yes. The knowledge fits the question and can be checked." }
+            - { id: popular, text: "Someone whom many classmates follow and like to quote.", feedback: "Being popular does not show that the person has read the commentary." }
+            - { id: older, text: "Whoever in the group is oldest, whatever they have read.", feedback: "Age may bring much wisdom, but this question needs someone who has read the text." }
+
+recall:
+  - { id: qr-g12.u5.l18.r1, q: "What was 16:43 answering, according to al-Qurtubi, Ibn Kathir and al-Tabari?", a: "People in Makkah who denied that God would send a human messenger." }
+  - { id: qr-g12.u5.l18.r2, q: "What wider lesson does al-Sa'di draw from its general wording?", a: "That those who do not know should ask those who know, above all the people of the Qur'an." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one question a made-up student might have about a verse. List two people or books the student could turn to. Beside each, write how the student could tell what the answer rests on.

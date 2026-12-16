@@ -1,0 +1,193 @@
+id: qr-g12.u3.l9
+unit: qr-g12.u3
+number: 9
+slug: speak-straight
+title: Words that hit the mark
+question: What does "speak straight" mean?
+outcome:
+  id: qr-g12.u3.o1
+  can: compare how named commentators explain one key word, keeping each explanation with its owner
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- q:33:70-71
+- w:tafsir-al-tabari
+- w:tafsir-al-qurtubi
+- w:tafsir-al-saadi
+- w:maarif-al-quran
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: |-
+      Idris, 18, is editing a club report with a friend. One line says the trip was well planned. It was not: the bus was booked late.
+
+      His friend says, "Then write that the organiser is useless. That is speaking straight."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: 'Before reading: is the friend''s sentence what the verse means by straight speech?'
+    options:
+    - id: check
+      text: Not yet. Straight speech needs more than bluntness.
+      correct: true
+      feedback: A good guess to test. The commentators you will read tie the word to truth and accuracy, and some
+        to gentleness too.
+    - id: 'yes'
+      text: Yes. Saying the harshest thing is the straight thing.
+      feedback: Harshness is not accuracy. A late booking does not show that a person is useless. Test this against
+        the readings below.
+    - id: soft
+      text: No. Straight speech means leaving the problem out.
+      feedback: Leaving it out keeps the false line. Watch for what the commentators say about truth.
+    unsure: Ask which parts of the friend's sentence are known to be true.
+    hint: Ask what the report can actually show.
+- id: read
+  title: Read the verses and the word
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:33:70-71
+    teach_heading: What the verse says
+    teach: These verses tell believers to guard their duty to Allah and to speak words straight to the point. Allah
+      will then adjust their works and forgive their sins. Whoever obeys Allah and His messenger has gained a great
+      victory.
+    applies: The verse gives the command. It does not list what counts as straight. That is where explanation begins.
+  - type: text
+    text: |-
+      The key word is *sadid*. Al-Qurtubi links it to aiming an arrow straight at its mark. Al-Tabari explains it as speech that is fair and true, not false.
+
+      Al-Sa'di takes it as what is correct, or as near to correct as you can get when certainty is out of reach, and he includes gentle speech. Ma'arif al-Qur'an says the word joins truth, accuracy, seriousness and softness.
+  - type: more
+    title: Another early explanation
+    text: 'Al-Tabari also records an explanation from Ikrima: that the straight word here is the testimony of faith.
+      Notice that al-Tabari reporting a view is not the same as al-Tabari holding it.'
+    source: w:tafsir-al-tabari
+  - type: example
+    title: A worked example
+    setup: Rana must say why a shared task was late. She is sure of one thing and unsure of another.
+    moves:
+    - label: Sure
+      text: '"I sent my part on Friday." She can say this plainly.'
+    - label: Unsure
+      text: '"I think the other part arrived later, but I did not check." This follows al-Sa''di''s point about
+        getting as near as you can.'
+    - label: Tone
+      text: She leaves out any insult. This follows the gentleness that al-Sa'di and Ma'arif include.
+  - type: more
+    title: 'Reference: al-Qurtubi'
+    text: Al-Qurtubi (died 671 AH), his commentary, in Arabic, on Qur'an 33:70-71. The course read it online on
+      16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: 'Reference: al-Sa''di'
+    text: Al-Sa'di (died 1956), Taysir al-Karim al-Rahman, in Arabic, on Qur'an 33:70-71. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-saadi
+  - type: more
+    title: 'Reference: Ma''arif al-Qur''an'
+    text: Muhammad Shafi (died 1976), Ma'arif al-Qur'an, in English, on Qur'an 33:70-71. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:maarif-al-quran
+- id: try
+  title: Sort who says what
+  minutes: 5
+  blocks:
+  - type: sort
+    id: whose
+    evidence: guided
+    prompt: Match each explanation to the commentary that gives it in this lesson.
+    categories:
+    - id: tab
+      label: Al-Tabari
+    - id: qur
+      label: Al-Qurtubi
+    - id: saa
+      label: Al-Sa'di
+    items:
+    - id: arrow
+      text: The word is linked to an arrow aimed at its mark.
+      category: qur
+      feedback: Al-Qurtubi gives the image of aim.
+    - id: 'true'
+      text: The speech is fair and true, not false.
+      category: tab
+      feedback: This is al-Tabari's explanation.
+    - id: near
+      text: When certainty is out of reach, come as near as you can.
+      category: saa
+      feedback: This is al-Sa'di's point.
+    - id: gentle
+      text: Gentle speech belongs within the meaning.
+      category: saa
+      feedback: Al-Sa'di includes it. Ma'arif also speaks of softness.
+    hint: For each line, ask which name stood beside it in the reading.
+  - type: text
+    text: Two verses belong together. On verse 71, al-Tabari explains that Allah will enable people to do good deeds.
+      Ma'arif argues that getting speech right makes the rest of conduct easier to set right. The first is his reading
+      of the promise; the second is its argument about why speech matters.
+- id: transfer
+  title: Try somewhere new
+  minutes: 5
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Karim writes, "All the commentators say straight speech just means never lying." What is the best correction?
+    options:
+    - id: several
+      text: Name each reading; some add aim or gentleness.
+      correct: true
+      feedback: Yes. Truth is there, but the readings you saw add more, and each belongs to a named writer.
+    - id: verse
+      text: Say the verse itself defines it as gentle speech.
+      feedback: The verse does not define the word. Gentleness comes from commentators.
+    - id: one
+      text: Keep al-Tabari only, because he is the earliest of them.
+      feedback: An early date does not erase the others. A fair note reports what each says.
+    unsure: Ask who says what, and whether all of them say only that.
+    hint: Check the word just against each reading.
+    reason:
+      prompt: Why is that the better note?
+      options:
+      - id: owner
+        text: Each explanation is kept with the writer who gave it.
+        correct: true
+        feedback: Yes. A reader can then check it.
+      - id: longer
+        text: A longer note always shows that more study was done.
+        feedback: Length proves nothing. Accuracy and attribution do.
+      - id: vote
+        text: The view that most writers share becomes the verse.
+        feedback: A commentator's view stays an explanation, however many share it.
+    retry:
+      prompt: Another one. A classmate writes, "The verse says straight speech is an arrow." What is the best correction?
+      options:
+      - id: qur
+        text: The arrow image is al-Qurtubi's explanation of the word.
+        correct: true
+        feedback: Yes. It moves the image to the right layer.
+      - id: drop
+        text: Delete the image, because commentary is never useful.
+        feedback: Commentary is useful when it is named for what it is.
+      - id: tab
+        text: The arrow image is found in the English of the verse.
+        feedback: Pickthall's words are straight to the point. They mention no arrow.
+recall:
+- id: qr-g12.u3.l9.r1
+  q: What image does al-Qurtubi link to the word sadid?
+  a: Aiming an arrow straight at its mark.
+- id: qr-g12.u3.l9.r2
+  q: What does al-Sa'di say when certainty is out of reach?
+  a: Come as near to what is correct as you can.
+paper:
+  title: Without a screen
+  text: Write a made-up sentence that is blunt but unfair. Rewrite it so that it is true, aimed and calm. Under
+    it, note which commentator's point you used for each change.

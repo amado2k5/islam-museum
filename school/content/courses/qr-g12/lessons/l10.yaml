@@ -1,0 +1,180 @@
+id: qr-g12.u3.l10
+unit: qr-g12.u3
+number: 10
+slug: the-good-tree
+title: A word like a tree
+question: How can a good word be like a tree?
+outcome:
+  id: qr-g12.u3.o2
+  can: read a parable and report more than one reading of it without choosing for the reader
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms: []
+sources:
+- q:14:24-25
+- w:tafsir-al-tabari
+- w:tafsir-al-qurtubi
+- w:tafsir-ibn-kathir-abridged
+- w:tafsir-al-saadi
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: |-
+      Salma, 17, is preparing a two-minute talk. Her notes say: "The good tree means one thing only, and I will say what it is."
+
+      Her cousin asks, "Did you look at more than one commentary?"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Can careful commentators read one parable in more than one way?
+    options:
+    - id: 'yes'
+      text: Yes. They may explain its parts differently.
+      correct: true
+      feedback: You will see this here. A talk should say whose reading it gives.
+    - id: 'no'
+      text: No. A parable has one reading that all accept.
+      feedback: Test this. The reading below finds more than one explanation of the tree.
+    - id: any
+      text: Yes. So any reader may give it any meaning.
+      feedback: Differences among commentators do not make every meaning equal. Each reading here has a writer and
+        a basis.
+    unsure: Think of a picture in words. Could two careful readers stress different things?
+    hint: Ask what a picture in words leaves a reader to explain.
+- id: read
+  title: Read the parable
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:14:24-25
+    teach_heading: What the verse says
+    teach: 'These verses give a likeness: a goodly saying is like a goodly tree. Its root is set firm and its branches
+      reach into heaven. It gives its fruit at every season by permission of its Lord. Allah gives such likenesses
+      so that people may reflect.'
+    applies: 'Restate the picture first: root, branches, fruit. Then ask what each commentator takes them to mean.'
+  - type: figure
+    asset: qr-g12-u3-tree
+  - type: text
+    text: |-
+      Al-Tabari and Ibn Kathir report from Ibn Abbas that the good word is the testimony that there is no god but God, and al-Sa'di explains it so too.
+
+      On the tree, al-Sa'di says it is the date palm. Al-Tabari prefers this as well, because of a report he holds to be sound. Al-Tabari and al-Qurtubi also record that the tree may stand for the believer himself. Ibn Kathir gives a report from Ibn Abbas: the tree is the believer, and the firm root is the testimony in the heart.
+  - type: more
+    title: A reading al-Tabari rejects
+    text: Al-Tabari also records a report that the tree is one in Paradise, and he rejects it. A commentator may
+      report a view in order to disagree with it.
+    source: w:tafsir-al-tabari
+  - type: example
+    title: A worked example
+    setup: Salma wants one sentence on the root for her talk.
+    moves:
+    - label: Verse
+      text: The root of the tree is set firm (Qur'an 14:24, Pickthall, 1930).
+    - label: Commentary
+      text: Ibn Kathir gives a report that the root is the testimony in the believer's heart.
+    - label: Comment
+      text: '"This makes me ask what keeps a good word steady." That question is hers.'
+  - type: more
+    title: 'Reference: al-Qurtubi'
+    text: Al-Qurtubi (died 671 AH), his commentary, in Arabic, on Qur'an 14:24-25. The course read it online on
+      16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: 'Reference: Ibn Kathir'
+    text: Ibn Kathir (died 774 AH), the abridged English edition of his commentary, on Qur'an 14:24-25. The course
+      read it online on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-ibn-kathir-abridged
+  - type: more
+    title: 'Reference: al-Sa''di'
+    text: Al-Sa'di (died 1956), Taysir al-Karim al-Rahman, in Arabic, on Qur'an 14:24-25. The course read it online
+      on 16 December 2026 and restates it without quoting.
+    source: w:tafsir-al-saadi
+- id: try
+  title: Work on the fruit
+  minutes: 5
+  blocks:
+  - type: sort
+    id: fruit
+    evidence: guided
+    prompt: Verse 25 speaks of fruit at every season. Put each sentence with its source.
+    categories:
+    - id: verse
+      label: The verse
+    - id: com
+      label: A named commentator
+    items:
+    - id: season
+      text: The tree gives its fruit at every season by permission of its Lord.
+      category: verse
+      feedback: These are the words of the English meaning.
+    - id: hours
+      text: Al-Tabari prefers morning, evening and every hour, as the believer's good words and deeds rise daily.
+      category: com
+      feedback: This is al-Tabari's explanation of the time word.
+    - id: period
+      text: Al-Qurtubi says the Arabic word means a period, short or long.
+      category: com
+      feedback: A point about language from al-Qurtubi.
+    - id: others
+      text: Al-Sa'di says rooted faith bears good words, deeds and manners that help the believer and others.
+      category: com
+      feedback: Al-Sa'di draws this out.
+    hint: 'Ask of each line: is this in the verse, or does it explain the verse?'
+  - type: text
+    text: Al-Sa'di adds that parables make meanings you cannot see into pictures you can. A picture helps you reflect.
+      It can also invite you to add meanings of your own, so label yours.
+  - type: text
+    text: 'A fair talk can say three things: what the verse pictures, who reads it how, and which reading the speaker
+      finds clearest. The last is the speaker''s own, and a listener may disagree.'
+- id: transfer
+  title: Try somewhere new
+  minutes: 5
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Basil's poster says, "The Qur'an says the good tree is the date palm." How should he repair it?
+    options:
+    - id: who
+      text: Say which commentators explain it as the date palm.
+      correct: true
+      feedback: Yes. The verse speaks of a goodly tree. The palm is an explanation with named holders.
+    - id: cut
+      text: Remove the palm, since no commentator mentions it.
+      feedback: Al-Sa'di and al-Tabari do mention it. The problem is the label.
+    - id: sure
+      text: Add that no other reading has ever been recorded.
+      feedback: Other readings are recorded, so this would be false.
+    unsure: Read the verse again. Which tree does it name?
+    hint: Ask which words are the verse's and which are an explanation.
+    retry:
+      prompt: Another one. A slide says, "Verse 24 says the root is faith in the heart." What is the best repair?
+      options:
+      - id: report
+        text: Give it as a report that a named commentator passes on.
+        correct: true
+        feedback: Yes. Ibn Kathir gives the report. The verse speaks of a firm root.
+      - id: keep
+        text: Keep it, because the commentary and the verse are one.
+        feedback: They are two layers. Keep them visibly apart.
+      - id: own
+        text: Present it as the speaker's own discovery about trees.
+        feedback: It is not the speaker's. Credit goes to the source.
+recall:
+- id: qr-g12.u3.l10.r1
+  q: What three parts of the tree do the verses mention?
+  a: A root set firm, branches reaching into heaven, and fruit at every season.
+- id: qr-g12.u3.l10.r2
+  q: Name two readings of the tree.
+  a: The date palm (al-Sa'di, preferred by al-Tabari), and the believer himself (recorded by al-Tabari and al-Qurtubi).
+paper:
+  title: Without a screen
+  text: Draw a root, a trunk, branches and fruit. Label each part with the verse's words. In a second colour, add
+    one commentator's explanation with their name, and in a third, your own question.

@@ -1,0 +1,152 @@
+id: qr-g12.u6.l21
+unit: qr-g12.u6
+number: 21
+slug: what-each-reading-rests-on
+title: Every word?
+question: What is each reading's evidence?
+outcome:
+  id: qr-g12.u6.o1
+  can: list what each reading of 50:18 rests on and label your own observation as yours
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: evidence, term: evidence, plain: "what a view rests on, which someone else can look at" }
+  - { id: authority, term: early authority, plain: "a respected scholar of the first generations whose explanation is passed on" }
+sources: ["q:50:18", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two fictional students read one verse about speech. Layla says every word is written. Omar says only words that earn reward or blame. Each thinks the other made it up.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should they do first?
+        options:
+          - { id: trace, text: "Find who holds each view and what it rests on.", correct: true, feedback: "Yes. Before weighing, find out what there is to weigh. A view may have support you did not expect." }
+          - { id: vote, text: "Ask the rest of the class which view sounds better to them.", feedback: "A show of hands records liking. It does not show what either view rests on." }
+          - { id: middle, text: "Agree that each is half right and join the two sentences.", feedback: "Joining them before reading them can produce a view that nobody holds." }
+        unsure: "What would you need in your hand to compare them?"
+        hint: "Ask where each sentence came from."
+
+  - id: read
+    title: Read the verse and the readings
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:50:18"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that a person utters no word without an observer ready beside them.
+        applies: |
+          The explanations below discuss what happens to the words. The lesson studies them to help you speak with care, not to make you afraid.
+      - type: text
+        text: |
+          Ibn Kathir and al-Tabari set the verse within a passage about God's nearness and two recording angels. Al-Hasan and Qatada, early scholars, held that every word is written. Ibn Abbas held that what is written is what earns reward or blame. Al-Tabari, al-Qurtubi and Ma'arif al-Qur'an pass on this difference.
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: authority
+      - type: text
+        text: |
+          Ibn Kathir says that no word is left out, and Ma'arif al-Qur'an reports that he prefers this. It also reports a view that brings the two together.
+
+          Ibn Kathir and Ma'arif al-Qur'an cite a report that a person may say a word, not knowing its weight, which brings God's pleasure or anger.
+
+          This lesson's own observation: the verse's "no word" speaks of the observer's presence. The meaning shown does not itself mention writing.
+      - type: more
+        title: "Al-Tabari on two words"
+        source: "w:tafsir-al-tabari"
+        text: "Al-Tabari explains the observer as a watcher or keeper who is present and ready."
+      - type: more
+        title: "Al-Qurtubi on the difference"
+        source: "w:tafsir-al-qurtubi"
+        text: "Al-Qurtubi explains the two words in the same way and passes on both readings of what is written."
+      - type: more
+        title: "Ibn Kathir on every word"
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir says that no word is left out."
+      - type: more
+        title: "Ma'arif al-Qur'an on his preference"
+        source: "w:maarif-al-quran"
+        text: "Ma'arif al-Qur'an, by Muhammad Shafi, says Ibn Kathir prefers the wider reading and reports a way of joining the two."
+      - type: figure
+        asset: qr-g12-u6-weighing-table
+      - type: example
+        title: A worked example
+        setup: "Layla lists the support for her view."
+        moves:
+          - { label: Who holds it, text: "Al-Hasan and Qatada; Ibn Kathir." }
+          - { label: Wording I noticed, text: "The verse says no word. This is my observation." }
+          - { label: Still to ask, text: "Does the observer's presence mean each word is written?" }
+
+  - id: try
+    title: Name the kind of support
+    minutes: 4
+    blocks:
+      - type: sort
+        id: support-sort
+        evidence: guided
+        prompt: "What kind of support is each item?"
+        categories:
+          - { id: early, label: Early authority }
+          - { id: report, label: A report cited }
+          - { id: own, label: A reader's observation }
+        items:
+          - { id: hasan, text: "Al-Hasan held that every word is written.", category: early, feedback: "A named early scholar's explanation." }
+          - { id: abbas, text: "Ibn Abbas held that what earns reward or blame is written.", category: early, feedback: "The other view also has a named early scholar behind it." }
+          - { id: weight, text: "A person may say a word without knowing its weight.", category: report, feedback: "Ibn Kathir and Ma'arif al-Qur'an cite this. It shows that words matter." }
+          - { id: none, text: "I see that the meaning shown does not mention writing.", category: own, feedback: "This is something a reader notices in the wording." }
+        hint: "Ask whether it comes from a named scholar, a cited report or your own eyes."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Layla may think the report about a weighty word settles the question. It shows that a word can matter greatly. Read on its own terms, it does not say whether every small word is written.
+
+          Write that limit down. A useful list says what each piece of support can show, and also what it cannot show.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Omar writes: \"My view has Ibn Abbas behind it, and hers has nothing.\" Which reply is fair?"
+        options:
+          - { id: both, text: "Hers has al-Hasan and Qatada, so both have support.", correct: true, feedback: "Yes. It corrects the fact without claiming that either side has won." }
+          - { id: hers, text: "Hers is right, since two names always outweigh a single name.", feedback: "Counting names is not weighing them. The lesson gave no such rule." }
+          - { id: his, text: "He is right, because a narrower reading is the more careful one.", feedback: "Narrowness is not support. His claim that she has nothing is still untrue." }
+        reason:
+          prompt: Why is it fair to say both have support?
+          options:
+            - { id: named, text: "Each is traced to named early scholars.", correct: true, feedback: "Yes. A reader can see that neither view was invented by the students." }
+            - { id: equal, text: "All views on a verse are equally strong.", feedback: "That is a much larger claim. Some views may be better supported than others." }
+            - { id: kind, text: "It keeps the two students from arguing.", feedback: "Peace is welcome, but the reason here is what the commentaries record." }
+        unsure: "Look for the names given for each view."
+        hint: "Test his second half against what was read."
+        retry:
+          prompt: "Another one. A pupil writes: \"Ibn Kathir reports only the narrow view.\" You read that he says no word is left out. Which reply is fair?"
+          options:
+            - { id: wide, text: "On what we read, he takes the wider view.", correct: true, feedback: "Yes. It reports what was read and says so." }
+            - { id: agree, text: "That may be so, since all commentators report it the same way.", feedback: "They do not all take one side here, and this pupil's line goes against what was read." }
+            - { id: unknown, text: "Nobody can say what any commentator prefers about it.", feedback: "Ma'arif al-Qur'an says which view Ibn Kathir prefers." }
+
+recall:
+  - { id: qr-g12.u6.l21.r1, q: "What are the two readings of what is written, on 50:18?", a: "Every word (al-Hasan and Qatada), or what earns reward or blame (Ibn Abbas)." }
+  - { id: qr-g12.u6.l21.r2, q: "What does the report cited by Ibn Kathir and Ma'arif al-Qur'an show?", a: "That a word may carry great weight that its speaker does not realise." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns, one for each reading. Under each, list the names that hold it and any other support from this lesson. At the bottom, write one observation of your own and mark it "mine".

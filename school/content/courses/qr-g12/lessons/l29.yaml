@@ -1,0 +1,130 @@
+id: qr-g12.u8.l29
+unit: qr-g12.u8
+number: 29
+slug: the-order-of-stops
+title: The order of the stops
+question: What order would help a reader?
+outcome:
+  id: qr-g12.u8.o1
+  can: choose six to eight stops on one theme and give a reason for their order
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pathway, term: reading pathway, plain: "a chosen set of verses in a chosen order, with a reason for each" }
+  - { id: stop, term: stop, plain: "one verse or short passage on the pathway" }
+sources: ["q:96:1-5", "q:17:36"]
+
+steps:
+  - id: open
+    title: A list without a road
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kareem gives his cousin Ruqayya, 18, a list of eight verses on knowledge. They are in the order he happened to find them. She reads three and asks, "Why am I reading this one now?" He has no answer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help Ruqayya most?
+        options:
+          - { id: reason, text: "A stated order, with one line for each stop.", correct: true, feedback: "Yes. A reader can then see why each verse comes where it does." }
+          - { id: more, text: "More verses, so that nothing on knowledge is left out.", feedback: "A longer list with no order raises the same question more often." }
+          - { id: short, text: "The same list, but with the longest verses taken out.", feedback: "Length is not the problem. She does not know why each one is there." }
+        unsure: "What exactly did she ask?"
+        hint: "Listen to her question again."
+
+  - id: read
+    title: Two stops
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:96:1-5"
+        teach_heading: One possible opening
+        teach: |
+          In Pickthall's meaning, these verses say "Read" in the name of the Lord, who creates, teaches by the pen and teaches the human being what was not known.
+        applies: |
+          Opening a pathway on knowledge here is your choice as curator. The reason might be that the theme begins with God teaching. The verses do not say where your pathway must start.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A later stop
+        teach: |
+          In Pickthall's meaning, this verse says not to follow what you have no knowledge of, and that hearing, sight and heart will each be asked about.
+        applies: |
+          Placing it after the opening could show that the theme includes care in what one claims. That link is yours to explain.
+      - type: gloss
+        term: pathway
+      - type: gloss
+        term: stop
+      - type: text
+        text: |
+          Six to eight stops is enough. Common orders are by **question** (what, then how), or from **gift to duty**, or by the order of the surahs. None is the only right one. Say which you chose, and that the choice of theme and verses is yours.
+      - type: figure
+        asset: qr-g12-u8-pathway
+      - type: example
+        title: A worked example
+        setup: "Ruqayya drafts six stops on knowledge."
+        moves:
+          - { label: Order, text: "From receiving knowledge to using it." }
+          - { label: Stops, text: "96:1-5, 20:114, 16:43, 17:36, 58:11, 35:28." }
+          - { label: Reason line, text: "20:114 comes second because it is a prayer for more of what 96:1-5 speaks about." }
+
+  - id: try
+    title: Match reason to order
+    minutes: 4
+    blocks:
+      - type: choice
+        id: reason-line
+        evidence: guided
+        prompt: "Which reason line for putting 17:36 after 96:1-5 is honest?"
+        options:
+          - { id: mine, text: "I place it next to show care about claims; the link is mine.", correct: true, feedback: "Yes. It gives the reason and says whose link it is." }
+          - { id: verse, text: "The Qur'an places these two together to teach care about claims.", feedback: "They are in different surahs. The pairing here is the curator's." }
+          - { id: none, text: "It is next because a pathway needs no reasons for its order.", feedback: "Without a reason the reader is back with a list." }
+        unsure: "Who decided that these two should be neighbours?"
+        hint: "Ask whose decision the order was."
+
+  - id: repair
+    title: A reason for each
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Do not think that good verses need no reasons. A reader cannot see inside your head. For each stop write one sentence that starts "This comes here because". If you cannot finish the sentence, move the stop or take it out. Leaving a verse out is allowed, and saying what your pathway leaves out is honest.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Hamza's pathway on speech has seven stops. One verse is there only because he likes its sound. What is best?"
+        options:
+          - { id: test, text: "Give it a reason tied to the theme, or take it off the pathway.", correct: true, feedback: "Yes. Liking a verse is welcome, but each stop should serve the reader's path." }
+          - { id: keep, text: "Keep it silently, since a curator may include what they like.", feedback: "He may choose it, but the reader needs to know why it is there." }
+          - { id: claim, text: "Keep it and write that the theme cannot be understood without it.", feedback: "That claim is stronger than anything he has shown." }
+        reason:
+          prompt: What is a reason line for?
+          options:
+            - { id: see, text: "It lets the reader judge why the stop belongs.", correct: true, feedback: "Yes, and the reader may disagree, which is fine." }
+            - { id: proof, text: "It proves that the order is the only correct one.", feedback: "No order here is the only correct one." }
+            - { id: fill, text: "It makes the pathway look longer and more serious.", feedback: "Length is not the purpose." }
+        unsure: "What would a reader ask about that seventh stop?"
+        hint: "Ask what the reader gains from the stop."
+        retry:
+          prompt: "Another one. A friend says Sara's order, by surah number, is wrong because theirs goes by question. What can Sara say?"
+          options:
+            - { id: both, text: "Both can work; mine follows surah order, and I say why.", correct: true, feedback: "Yes. She states her principle without calling it the only one." }
+            - { id: only, text: "Surah order is the only order a serious pathway can use.", feedback: "That rules out sensible choices without a reason." }
+            - { id: drop, text: "Any order will do, so there is nothing to explain at all.", feedback: "Several orders can work, and each still needs its reason." }
+
+recall:
+  - { id: qr-g12.u8.l29.r1, q: "What must a pathway say about its order?", a: "Which order was chosen and why, and that the choice of theme and verses is the curator's." }
+  - { id: qr-g12.u8.l29.r2, q: "What sentence starter tests whether a stop belongs?", a: "\"This comes here because\". If it cannot be finished, move the stop or take it out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write eight verse references from your notes or from this course on eight slips. Pick one theme, keep six to eight slips and lay them in order. Under each write "This comes here because". Set aside the rest, and note one of them as left out and why.
