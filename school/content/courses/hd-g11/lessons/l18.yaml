@@ -1,0 +1,160 @@
+id: hd-g11.u5.l18
+unit: hd-g11.u5
+number: 18
+slug: al-nawawi-on-writing
+title: Al-Nawawi lays out the views
+question: How did al-Nawawi set out the views?
+outcome:
+  id: hd-g11.u5.o2
+  can: attribute each reading of the report about not writing to the source that sets it out
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: consensus, term: consensus, plain: "agreement among scholars on a question" }
+  - { id: abrogation, term: abrogation, plain: "a later instruction replacing an earlier one" }
+  - { id: reading, term: reading, plain: "one way of understanding what a text means" }
+sources: ["h:muslim-3004", "w:al-minhaj-nawawi"]
+
+steps:
+  - id: open
+    title: A commentary open on the page
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up library, Sami reads that a report tells people not to write. Then he finds a long commentary that lists several ways of understanding it. He wonders why one short instruction needs a list.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might a commentator list more than one way to understand one report?
+        options:
+          - id: fit
+            text: The report has to be read beside other reports, and scholars fit them in different ways.
+            correct: true
+            feedback: "A sensible guess. You will see how al-Nawawi lays this out."
+          - id: unsure-text
+            text: The commentator is unsure what words the report uses.
+            feedback: "Listing readings is not the same as doubting the words. The question is what the words mean beside other reports."
+          - id: pick
+            text: Every reader is free to pick whatever meaning he likes.
+            feedback: "A list of readings from scholars is not a free choice. Each reading gives a reason tied to the reports."
+        unsure: "Think about the other reports that mention writing."
+        hint: "A commentator writes for readers who know more than one report."
+
+  - id: read
+    title: What al-Nawawi reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-3004"
+        teach: |
+          This is the report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri. Prophet Muhammad told them not to write from him other than the Qur'an, to erase what had been written, and to narrate from him, with a warning to whoever lies about him.
+      - type: gloss
+        term: reading
+      - type: text
+        text: |
+          Al-Nawawi, in his commentary on Sahih Muslim, passes on from Qadi Iyad that there was early disagreement about writing, later followed by a *consensus* that writing is allowed.
+
+          He then sets out ways of understanding the ban. One reading: it was for someone with a good memory who might come to rely on writing. A second: it was lifted by *abrogation* once there was no longer a fear that other words would be mixed with the Qur'an. A third: it was only about writing both on the same sheet.
+      - type: gloss
+        term: consensus
+      - type: gloss
+        term: abrogation
+      - type: text
+        text: |
+          These are readings that al-Nawawi sets out. This lesson does not choose among them.
+      - type: text
+        text: |
+          Notice that two different questions are on the table. The first is whether writing is allowed. The second is why a report told people not to write. The agreement passed on from Qadi Iyad answers the first. The list of readings deals with the second. Mixing up the two is an easy slip, even for a careful reader.
+      - type: example
+        title: A worked example
+        setup: "A card says: \"The ban was only about writing both on one sheet.\""
+        moves:
+          - { label: "Is it the report?", text: "No. Report 3004 does not mention a sheet." }
+          - { label: "Who sets it out?", text: "It is one reading that al-Nawawi lists." }
+          - { label: Honest wording, text: "One reading that al-Nawawi sets out is that the ban concerned one sheet." }
+      - type: more
+        title: Where this comes from
+        source: "w:al-minhaj-nawawi"
+        text: |
+          The passage is in al-Nawawi's commentary on Sahih Muslim, volume 18, pages 129 to 130 of the edition the course used. An AI helper read it, and no scholar has checked that reading.
+
+  - id: try
+    title: Sort the readings
+    minutes: 4
+    blocks:
+      - type: sort
+        id: layers
+        evidence: guided
+        prompt: Is each sentence in the report itself, or in al-Nawawi's explanation?
+        categories:
+          - { id: rep, label: "In report 3004" }
+          - { id: com, label: "In al-Nawawi's explanation" }
+        items:
+          - { id: i1, text: "Narrate from me.", category: rep, feedback: "These are part of what the report says." }
+          - { id: i2, text: "The ban may have been for someone who might rely on writing.", category: com, feedback: "This is a reading al-Nawawi sets out." }
+          - { id: i3, text: "Erase what had been written.", category: rep, feedback: "The report says this." }
+          - { id: i4, text: "Writing was later agreed to be allowed.", category: com, feedback: "Al-Nawawi passes this on from Qadi Iyad." }
+          - { id: i5, text: "The ban was lifted once mixing with the Qur'an was no longer feared.", category: com, feedback: "This is one of the readings in the commentary." }
+        hint: "Ask: could I find these words in the report, or only in someone's account of what they mean?"
+
+  - id: repair
+    title: Keep the name attached
+    minutes: 3
+    blocks:
+      - type: choice
+        id: attach
+        evidence: guided
+        prompt: Which sentence reports the matter fairly?
+        options:
+          - id: named
+            text: "Al-Nawawi sets out, among other readings, that the ban was about one sheet."
+            correct: true
+            feedback: "Yes. It names who sets it out and says it is one reading."
+          - id: report
+            text: "The report says the ban was about one sheet."
+            feedback: "That puts the commentator's reading into the report. The report does not mention a sheet."
+          - id: all
+            text: "All scholars agree the ban was about one sheet."
+            feedback: "It is one reading in a list. The agreement al-Nawawi passes on is that writing is allowed, not on this reason."
+        unsure: "Which sentence says who is speaking and how sure they are?"
+        hint: "Look for a sentence that keeps a name and leaves room for other readings."
+
+  - id: transfer
+    title: A new sentence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: newone
+        evidence: independent
+        prompt: A video says, "Scholars have one agreed explanation of why writing was forbidden." What is wrong with it?
+        options:
+          - id: several
+            text: Al-Nawawi sets out several readings of the ban, not one agreed reason.
+            correct: true
+            feedback: "Yes. The agreement he passes on concerns whether writing is allowed. It is not an agreement on one reason."
+          - id: nodis
+            text: Scholars have never discussed this matter.
+            feedback: "They have. Al-Nawawi lists readings and passes on early disagreement."
+          - id: never
+            text: Writing was never forbidden in any report.
+            feedback: "Report 3004 does tell them not to write other than the Qur'an."
+        unsure: "How many readings did you meet in this lesson?"
+        hint: "Separate the question of whether writing is allowed from the question of why there was a ban."
+        retry:
+          prompt: "Another video says, \"Al-Nawawi says scholars still disagree about whether writing is allowed.\" What is wrong?"
+          options:
+            - { id: cons, text: "He passes on from Qadi Iyad that the early disagreement was followed by consensus that it is allowed.", correct: true, feedback: "Yes. The disagreement was early. It was followed by consensus." }
+            - { id: none, text: "He passes on that there was never any disagreement.", feedback: "He passes on that there was early disagreement." }
+            - { id: banned, text: "He passes on that everyone agreed it is forbidden.", feedback: "The consensus he passes on is that writing is allowed." }
+
+recall:
+  - { id: hd-g11.u5.l18.r1, q: "What does al-Nawawi pass on from Qadi Iyad about writing?", a: "That there was early disagreement, followed by consensus that writing is allowed." }
+  - { id: hd-g11.u5.l18.r2, q: "Name the three readings of the ban that al-Nawawi sets out.", a: "It was for someone with a good memory who might rely on writing; it was abrogated once mixing with the Qur'an was no longer feared; or it was only about writing both on one sheet." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with two columns, "Report 3004 says" and "Al-Nawawi sets out". Put each thing you remember into one column. Under the table, write one sentence that begins "One reading that al-Nawawi sets out is".

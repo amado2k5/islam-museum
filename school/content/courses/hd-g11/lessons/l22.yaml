@@ -1,0 +1,149 @@
+id: hd-g11.u6.l22
+unit: hd-g11.u6
+number: 22
+slug: praise-to-the-face
+title: A good word said to a face
+question: Did Prophet Muhammad ever praise someone to their face?
+outcome:
+  id: hd-g11.u6.o2
+  can: set a report of a good word said to someone beside the warning, without calling either false
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wrapper, term: wrapper, plain: "a cloth worn around the lower body" }
+  - { id: pride, term: pride, plain: "here, thinking yourself above others" }
+sources: ["h:bukhari-6062", "h:bukhari-6061"]
+
+steps:
+  - id: open
+    title: A puzzle
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up class, Tariq says, "After that warning, no one should ever say anything good to a person's face." His classmate Huda says she remembers a report that sounds different. They agree to read it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If a second report shows a good word said to someone, what might follow?
+        options:
+          - id: look
+            text: The two reports need to be read together before anyone draws a rule.
+            correct: true
+            feedback: "A careful guess. Read what each report says."
+          - id: cancel
+            text: The second report must cancel the warning.
+            feedback: "Nothing shows that yet. Two reports can speak of different moments."
+          - id: false
+            text: One of them must be false.
+            feedback: "Sounding different is not the same as one being false."
+        unsure: "Would you decide before reading the second report?"
+        hint: "What did you learn about reading one report alone?"
+
+  - id: read
+    title: Two reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-6062"
+        teach: |
+          A report in Sahih al-Bukhari (number 6062), narrated by Abdullah ibn Umar, comes from a discussion about pride in dragging garments. Abu Bakr said that one side of his wrapper slipped. Prophet Muhammad told him that he was not one of those who do that out of pride.
+      - type: gloss
+        term: wrapper
+      - type: gloss
+        term: pride
+      - type: source
+        ref: "h:bukhari-6061"
+        teach: |
+          A report in Sahih al-Bukhari (number 6061), narrated by Abu Bakrah, speaks of praising a man too much: you have cut your friend's neck. If you must praise, say you think he is so, for no one can declare anyone pure before Allah.
+      - type: text
+        text: |
+          Look at what happens in each. In 6062, Abu Bakr speaks about his own wrapper, and Prophet Muhammad answers him to his face with a good word about him: he is not one who does it out of pride. In 6061 the concern is praise that goes too far. The two reports do not describe the same act. Whether and how they fit is what commentators explain.
+      - type: text
+        text: |
+          Huda's report does not remove Tariq's warning. It shows that a kind word spoken to someone is not the same thing as praise that goes too far. A careful reader can hold both reports at once and say what each one is about. Deciding how they fit in general is a further step, and the next lesson looks at what commentators say.
+      - type: example
+        title: A worked example
+        setup: "Compare two features of each report."
+        moves:
+          - { label: Who started it, text: "In 6062, Abu Bakr spoke about his wrapper. In 6061, the report is about praising a man too much." }
+          - { label: What was said, text: "6062 answers one point about one man. 6061 warns about excess." }
+
+  - id: try
+    title: Which report?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: where
+        evidence: guided
+        prompt: Which report gives each point?
+        categories:
+          - { id: a, label: "Bukhari 6062" }
+          - { id: b, label: "Bukhari 6061" }
+        items:
+          - { id: i1, text: "One side of a man's wrapper slipping.", category: a, feedback: "This is the setting of 6062." }
+          - { id: i2, text: "No one can declare anyone pure before Allah.", category: b, feedback: "These words belong to the warning in 6061." }
+          - { id: i3, text: "A good word said straight to the man concerned.", category: a, feedback: "Prophet Muhammad answered Abu Bakr himself." }
+          - { id: i4, text: "If you must praise, say you think he is so.", category: b, feedback: "The advice comes with the warning." }
+        hint: "Ask which report is about clothing and pride, and which is about praising too much."
+
+  - id: repair
+    title: Fix the claim
+    minutes: 3
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Tariq says, \"No one should ever say anything good to a person's face.\" What does 6062 add?"
+        options:
+          - id: some
+            text: A report shows a good word said to Abu Bakr about himself, so the claim is too wide.
+            correct: true
+            feedback: "Yes. It shows at least one good word said directly, so \"never\" goes too far."
+          - id: all
+            text: It shows that all praise is now allowed.
+            feedback: "One good word about one worry does not make every kind of praise safe."
+          - id: none
+            text: It adds nothing, because it is about clothing.
+            feedback: "Its topic is clothing, but it still records a good word said to a man's face."
+        unsure: "Read 6062 again. To whom does Prophet Muhammad speak?"
+        hint: "Test the word \"ever\" against the second report."
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: choice
+        id: newcase
+        evidence: independent
+        prompt: A pupil worries that leaving a meeting early looked rude. A friend says, "I know you did not mean to be rude." Which comment is fairest?
+        options:
+          - id: fair
+            text: It answers one point with a good word, which is different from piling up praise.
+            correct: true
+            feedback: "Yes. It speaks to one concern and does not praise the person without limit."
+          - id: same
+            text: It is the same as the praise the warning speaks of, so it is certainly harmful.
+            feedback: "The warning is about excess. A short answer to a worry is not shown to be excess."
+          - id: proof
+            text: It proves the warning no longer applies.
+            feedback: "One small comment cannot cancel a report. The concern about excess stays."
+        unsure: "Is the friend adding praise without limit, or answering one point?"
+        hint: "Compare the size of the comment with what was being answered."
+        retry:
+          prompt: "Another: a pupil worries his late reply hurt a friend, who says, \"You are not the sort to ignore people.\" Which is fairest?"
+          options:
+            - { id: worry, text: "It answers a single point; it does not heap up praise.", correct: true, feedback: "Yes. It stays with the concern raised." }
+            - { id: flat, text: "It is certainly wrong because it praises.", feedback: "Not all good words are excess." }
+            - { id: rule, text: "It settles how all praise works.", feedback: "One exchange cannot settle that." }
+
+recall:
+  - { id: hd-g11.u6.l22.r1, q: "What did Prophet Muhammad say to Abu Bakr in report 6062?", a: "That he was not one of those who drag garments out of pride." }
+  - { id: hd-g11.u6.l22.r2, q: "Why is it too quick to say 6062 and 6061 clash?", a: "They speak of different acts: answering one man about his wrapper, and praising a man too much." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page in two. Head one side 6062 and the other 6061. Under each, write the setting and what was said, in your own words. At the bottom write one sentence about what neither report settles on its own.

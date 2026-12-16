@@ -1,0 +1,58 @@
+id: hd-g11.exhibition
+title: A comparison with caveats
+minutes: 45
+intro: |
+  This is the last piece of the course. You compare two reports that look as if they pull in different directions, say how named commentators read them, and state your caveats.
+
+  Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people in any example, and do not write about your own family.
+steps:
+  - title: Choose a pair.
+    text: "Choose one pair from the source cards. Note the collection, number and narrator of each. About 5 minutes."
+  - title: Retell each report.
+    text: "Write what each says in your own words, adding nothing and dropping nothing. About 10 minutes."
+  - title: Add context.
+    text: "What differs: the situation, the act or the person? Say only what the reports show. About 5 minutes."
+  - title: Attribute two readings.
+    text: "Write how al-Nawawi or Ibn Hajar explains them, naming who holds each view. About 10 minutes."
+  - title: Write your caveats.
+    text: "Say what you did not read, what stays disputed and that this is not a ruling. About 5 minutes."
+  - title: Check and revise.
+    text: "Read the two models and the checklist. Change one sentence, then keep your page somewhere private. About 10 minutes."
+cards:
+  sources:
+    - { id: src-fast, label: "Fasting: three reports", ref: "h:bukhari-1946", prompt: "What was happening when Prophet Muhammad said it is not part of goodness to fast on a journey?" }
+    - { id: src-choice, label: "Fasting: a choice", ref: "h:bukhari-1943", prompt: "What choice did Prophet Muhammad give Hamzah ibn Amr?" }
+    - { id: src-drink, label: "Drinking standing", ref: "h:muslim-2024", prompt: "What does this report discourage, and which other report shows him doing it?" }
+    - { id: src-zamzam, label: "Zamzam", ref: "h:bukhari-1637", prompt: "What did Ibn Abbas report, and what did Ikrimah swear?" }
+    - { id: src-write, label: "Writing", ref: "h:muslim-3004", prompt: "What does this report tell people not to write, and what may they do?" }
+    - { id: src-praise, label: "Praise", ref: "h:bukhari-2662", prompt: "What does this report say a person who must praise should say?" }
+  places:
+    - { id: place-note, label: "A study notebook", prompt: "A page where you keep each source apart.", caution: "A notebook only keeps notes. It does not make a claim true." }
+    - { id: place-circle, label: "A study circle", prompt: "A made-up group that reads together.", caution: "A group can help you check, but agreement is not evidence." }
+    - { id: place-library, label: "A library shelf", prompt: "Where books of reports and commentaries are kept.", caution: "A book on a shelf has not been read until you open the passage." }
+  cases:
+    - { id: case-post, label: "A confident post", prompt: "A made-up post says one report about drinking proves everyone who drinks standing is wrong." }
+    - { id: case-trip, label: "A trip question", prompt: "A made-up friend asks whether they must fast on a long journey next month." }
+    - { id: case-talk, label: "A talk on writing", prompt: "A made-up speaker says nobody ever wrote reports, citing one of them." }
+    - { id: case-compliment, label: "A compliment", prompt: "A made-up club wants to praise a member at its yearly meeting." }
+example:
+  theme: Two reports about fasting on a journey
+  source: "Sahih al-Bukhari 1946 and 1947."
+  place: A made-up study circle.
+  case: A friend asks which report to follow.
+  link: The setting of one report changes how it is read, and the friend's own case goes to a scholar.
+models:
+  - level: clear
+    label: "1946 says it is not part of goodness to fast on a journey; 1947 says neither those who fasted nor those who did not faulted the other. Ibn Hajar ties the first to hardship. Caveat: I read only these two reports."
+    comment: "Clear: both reports are retold, a reading is attributed and a limit is stated."
+  - level: strong
+    label: "1946: a crowd round a shaded man who was fasting; he said it is not part of goodness to fast on a journey. 1947: neither group faulted the other. Ibn Hajar ties 1946 to hardship and records that most scholars hold fasting better for one who finds it easy, while others, including Ahmad, hold breaking it better. Al-Nawawi favours the majority. Caveats: this compares two reports and two commentators; it is not a ruling; a real trip is a question for a qualified scholar, and health for a doctor."
+    comment: "Strong: the situation, the attributed views and the limits are all visible."
+rubric:
+  - { criterion: Words, look: Are the reports retold faithfully?, clear: "Both retold with numbers.", strong: "Conditions and setting kept." }
+  - { criterion: Context, look: Is the difference explained from the reports?, clear: "Names one difference.", strong: "Shows why it matters." }
+  - { criterion: Readings, look: Are views attributed?, clear: "Names one commentator.", strong: "Names who holds each view." }
+  - { criterion: Caveats, look: Is the reach honest?, clear: "States one limit.", strong: "Says what was not read and whom to ask." }
+paper: "Fold a sheet into four: Reports, Context, Readings, Caveats. Fill each and check the numbers against the source cards."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

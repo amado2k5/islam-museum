@@ -1,0 +1,150 @@
+id: hd-g11.u6.l21
+unit: hd-g11.u6
+number: 21
+slug: the-warning-about-praise
+title: A strong warning about praise
+question: What does the warning say?
+outcome:
+  id: hd-g11.u6.o1
+  can: retell the warning about praise together with its advice about how to speak
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: figure, term: figure of speech, plain: "words used as a picture, not meant to be taken as a physical fact" }
+  - { id: judge, term: final judgement, plain: "the last and complete verdict on what a person really is" }
+sources: ["h:bukhari-2662", "h:muslim-3000"]
+
+steps:
+  - id: open
+    title: After the debate
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up debating club, Yara wins a round. A teammate says, "You are the best speaker alive. Nothing you say is ever wrong." Yara does not know whether to smile or worry.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might make this praise unhelpful?
+        options:
+          - id: huge
+            text: It claims far more than anyone could know.
+            correct: true
+            feedback: "A good thought. You will read a report that speaks about praise."
+          - id: kind
+            text: Any kind word is unhelpful.
+            feedback: "That is a large step. Read the reports before deciding about all kind words."
+          - id: short
+            text: It is too short.
+            feedback: "Length is not the trouble here. Look at what the words claim."
+        unsure: "Could anyone know that nothing she says is ever wrong?"
+        hint: "Ask how much the speaker could really know."
+
+  - id: read
+    title: Read the warning
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-2662"
+        teach: |
+          A report in Sahih al-Bukhari (number 2662), narrated by Abu Bakrah, tells of a man who praised another before Prophet Muhammad. Prophet Muhammad said several times that he had cut his companion's neck. He said that whoever must praise should say he thinks the person is so, and leave the final judgement to Allah.
+      - type: source
+        ref: "h:muslim-3000"
+        teach: |
+          A report in Sahih Muslim (number 3000), also narrated by Abu Bakrah, tells of the same kind of moment. It speaks of the man having broken his friend's neck, and says whoever must praise should say he thinks him so, for Allah knows him well.
+      - type: gloss
+        term: figure
+      - type: gloss
+        term: judge
+      - type: text
+        text: |
+          Cutting or breaking a neck is a strong *figure of speech*. It shows how serious the harm of such praise can be. The advice is not silence. It gives a way to speak: say what you think, and do not claim to know what only Allah knows.
+      - type: text
+        text: |
+          Notice who is being warned: the one who praises. Notice also the reason given in the advice, which is about what a speaker can know. A person can see that a friend returned a lost pen. A person cannot see every hidden side of that friend, so the advice leaves that last step to Allah.
+      - type: example
+        title: A worked example
+        setup: "A speaker says: \"Omar is the most honest person in the world.\""
+        moves:
+          - { label: What it claims, text: "A final judgement about everyone and about what is inside Omar." }
+          - { label: A version with I think, text: "I think Omar was honest when he returned the extra change." }
+          - { label: Why it differs, text: "It names one act and says it is the speaker's view." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Which sentences claim final judgement, and which say what the speaker thinks?
+        categories:
+          - { id: final, label: "Claims a final judgement" }
+          - { id: think, label: "States what the speaker thinks" }
+        items:
+          - { id: i1, text: "She is certainly the most sincere person there is.", category: final, feedback: "Sincerity is inside a person. This claims to know it completely." }
+          - { id: i2, text: "I think she was patient while we waited.", category: think, feedback: "It names a moment and says it is a view." }
+          - { id: i3, text: "He is a perfect person, without any fault.", category: final, feedback: "No speaker can know this." }
+          - { id: i4, text: "As far as I saw, he shared his notes fairly.", category: think, feedback: "It stays with what the speaker saw." }
+        hint: "Ask whether the speaker claims to know what only Allah knows."
+
+  - id: repair
+    title: Retell it fully
+    minutes: 3
+    blocks:
+      - type: choice
+        id: full
+        evidence: guided
+        prompt: Which retelling keeps both parts of the report?
+        options:
+          - id: both
+            text: "Prophet Muhammad warned a man who praised another, and said that one who must praise should say he thinks so, leaving judgement to Allah."
+            correct: true
+            feedback: "Yes. It keeps the warning and the advice."
+          - id: ban
+            text: "Prophet Muhammad forbade every kind word about another person."
+            feedback: "That drops the advice. The report tells how one who must praise should speak."
+          - id: easy
+            text: "Prophet Muhammad said praise is always good if it is short."
+            feedback: "That reverses the warning and adds a rule about length that the report does not give."
+        unsure: "What comes after the warning in the report?"
+        hint: "A full retelling has two parts."
+
+  - id: transfer
+    title: A new moment
+    minutes: 3
+    blocks:
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: A pupil wants to praise a classmate for a clear presentation. Which sentence fits the report's advice best?
+        options:
+          - id: think
+            text: "I think your examples made the topic clear."
+            correct: true
+            feedback: "Yes. It names what the speaker saw and says it is a view."
+          - id: whole
+            text: "You are the finest person in this whole school."
+            feedback: "This goes far beyond one presentation and claims to judge the whole person."
+          - id: silent
+            text: "Say nothing, since any praise is dangerous."
+            feedback: "The advice tells a person how to speak, not only to stay silent."
+        unsure: "Which sentence stays with something that was seen?"
+        hint: "Look for words that leave the judgement open."
+        retry:
+          prompt: "Another pupil praises a friend for tidying the shared room. Which fits best?"
+          options:
+            - { id: saw, text: "I think you did a careful job on the shelves.", correct: true, feedback: "Yes. It names a job and keeps it as a view." }
+            - { id: saint, text: "Your heart is completely pure, I know it.", feedback: "This claims to know the inside of a person." }
+            - { id: never, text: "You never make any mistake at all.", feedback: "This claims far more than anyone could know." }
+
+recall:
+  - { id: hd-g11.u6.l21.r1, q: "What does the report say the one who must praise should say?", a: "That he thinks the person is so, leaving the final judgement to Allah." }
+  - { id: hd-g11.u6.l21.r2, q: "What kind of words is the phrase about a neck?", a: "A figure of speech showing how serious the harm of such praise can be." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one sentence that praises a fictional pupil with "I think" and one act you imagine seeing. Then write one sentence that claims too much. Underline the words that make the difference.

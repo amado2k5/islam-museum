@@ -1,0 +1,139 @@
+id: hd-g11.u3.l11
+unit: hd-g11.u3
+number: 11
+slug: what-scholars-concluded
+title: Several views on one question
+question: "What did scholars conclude, and do they agree?"
+outcome:
+  id: hd-g11.u3.o3
+  can: attribute each view on fasting while travelling to those who held it, without choosing a winner
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: view, term: view, plain: "what a person holds about a question" }
+  - { id: majority, term: majority, plain: "the larger number of those being counted" }
+  - { id: attribute, term: attribute, plain: "to say who holds or said something" }
+sources: ["w:fath-al-bari", "w:al-minhaj-nawawi"]
+
+steps:
+  - id: open
+    title: One person said
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a fictional study group, Lina says, "Scholars all agree about fasting on a journey." Omar asks, "Which scholars, and where did you read that?" Lina has no answer yet.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would a careful answer need first?
+        options:
+          - id: names
+            text: Names of who held which view, and where this was read.
+            correct: true
+            feedback: "Yes. Then others can check, and disagreement can be seen."
+          - id: loud
+            text: A strong voice, so that the group accepts it.
+            feedback: "Confidence does not show who held what. Look for names and a place to check."
+          - id: count
+            text: Only the number of people in the group who agree.
+            feedback: "The group's agreement is not what past scholars held."
+        unsure: "What would Omar need so that he could check the claim?"
+        hint: "Think about what lets someone else look for themselves."
+
+  - id: read
+    title: What two commentators record
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "w:fath-al-bari"
+        teach: |
+          Ibn Hajar (Fath al-Bari, volume 4, pages 183 to 185) records several views on fasting on a journey. He also connects the saying that fasting on a journey is not part of goodness with hardship.
+      - type: source
+        ref: "w:al-minhaj-nawawi"
+        teach: |
+          Al-Nawawi, in al-Minhaj, his commentary on Sahih Muslim (volume 7, pages 229 and 230), also reports a range of views. He favours the majority view that fasting is better for someone who finds it easy. He also ties the saying to hardship.
+        applies: |
+          Both commentaries show that scholars read the same subject in more than one way. A reader who reports only one view leaves out part of what the commentators recorded.
+      - type: compare
+        title: The views Ibn Hajar records
+        columns: [The view, Held by]
+        rows:
+          - { label: A, cells: ["Fasting is better if it is easy.", "Malik, al-Shafii, Abu Hanifah and the majority"] }
+          - { label: B, cells: ["Breaking the fast is better.", "Al-Awzai, Ahmad and Ishaq"] }
+          - { label: C, cells: ["A free choice, or whichever is easier.", "Umar ibn Abd al-Aziz and Ibn al-Mundhir"] }
+          - { label: D, cells: ["The fast on a journey does not count.", "Some scholars called Zahiris"] }
+      - type: gloss
+        term: view
+      - type: gloss
+        term: majority
+      - type: gloss
+        term: attribute
+      - type: text
+        text: |
+          So the answer to Lina is no: they did not all agree. Some views depend on how easy the fast is for the traveller, one prefers breaking it, one leaves the choice open, and one says the fast does not count. These are views of past scholars, reported by commentators. This lesson records them and does not choose one. If you want to check a name, the table shows it and the volume and pages show where Ibn Hajar discusses it. A majority view is the view of more scholars. That word describes who held it. It is not the lesson's verdict.
+      - type: example
+        title: A worked example
+        setup: "A fictional sentence says: \"Breaking the fast is better.\""
+        moves:
+          - { label: Name the holders, text: "Ibn Hajar records this from al-Awzai, Ahmad and Ishaq." }
+          - { label: Add the source, text: "Say it was read in Fath al-Bari." }
+          - { label: Show the others, text: "Add that others held different views." }
+
+  - id: try
+    title: Match the view to its holder
+    minutes: 5
+    blocks:
+      - type: sort
+        id: holders
+        evidence: guided
+        prompt: Which view does Ibn Hajar record from each of these?
+        categories:
+          - { id: fast, label: Fasting better if easy }
+          - { id: break, label: Breaking the fast better }
+          - { id: choose, label: "Choice, or whichever is easier" }
+        items:
+          - { id: a, text: "Malik", category: fast, feedback: "Ibn Hajar names Malik with the majority view." }
+          - { id: b, text: "Ahmad", category: break, feedback: "Ahmad is named with al-Awzai and Ishaq." }
+          - { id: c, text: "Ibn al-Mundhir", category: choose, feedback: "He is named with Umar ibn Abd al-Aziz." }
+          - { id: d, text: "Al-Shafii", category: fast, feedback: "Al-Shafii is in the majority group." }
+          - { id: e, text: "Ishaq", category: break, feedback: "Ishaq is named with al-Awzai and Ahmad." }
+        hint: "Go back to the table and ask which row names each person."
+
+  - id: use
+    title: Write the fair sentence
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Lina rewrites her claim. Which sentence is the most faithful?
+        options:
+          - id: fair
+            text: "Ibn Hajar records several views, including a majority that fasting is better if easy, and others who held that breaking the fast is better."
+            correct: true
+            feedback: "Yes. It names the source, shows the difference and gives no verdict."
+          - id: agree
+            text: "All scholars agree that fasting on a journey is better for everyone."
+            feedback: "There were several views, and even the majority view depends on the fast being easy."
+          - id: pick
+            text: "The majority view is correct, so the other views can be dropped."
+            feedback: "Reporting a majority is not the same as deciding. The other views were still held."
+        unsure: "Which sentence would you be able to check line by line against the table?"
+        hint: "Look for names, a source and room for disagreement."
+        retry:
+          prompt: "A new example. A fictional leaflet says, \"Al-Nawawi favours fasting for every traveller.\" What is wrong?"
+          options:
+            - { id: cond, text: "He favours it for someone who finds it easy, so the condition is missing.", correct: true, feedback: "Yes. The condition changes the sentence." }
+            - { id: none, text: "Nothing is wrong, since he favours fasting.", feedback: "He favours it under a condition, and the leaflet removed it." }
+            - { id: never, text: "He never wrote about fasting on a journey.", feedback: "You read that he did, in volume 7 of al-Minhaj." }
+
+recall:
+  - { id: hd-g11.u3.l11.r1, q: "Which view does al-Nawawi favour, and for whom?", a: "That fasting on a journey is better, for someone who finds it easy. It is the majority view." }
+  - { id: hd-g11.u3.l11.r2, q: "Name one other view that Ibn Hajar records and who held it.", a: "For example, that breaking the fast is better (al-Awzai, Ahmad, Ishaq), or a free choice or whichever is easier (Umar ibn Abd al-Aziz, Ibn al-Mundhir)." }
+paper:
+  title: Without a screen
+  text: |
+    On paper, draw four circles, one for each view. Write the view inside and the names of those who held it beside it. Write the source under the drawing. Check yourself: every view has a holder, and no circle is marked as the winner.

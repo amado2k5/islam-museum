@@ -1,0 +1,127 @@
+id: hd-g11.u8.l29
+unit: hd-g11.u8
+number: 29
+slug: choose-your-pair
+title: Choose your pair
+question: Which pair will you choose?
+outcome:
+  id: hd-g11.u8.o29
+  can: choose a pair of reports and list what each one says without adding to it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pair, term: pair, plain: "two reports that you set side by side to compare" }
+  - { id: comparison, term: comparison, plain: "a fair account of how two things are alike and different" }
+sources: ["h:bukhari-1946", "h:bukhari-1947", "h:muslim-2024", "h:bukhari-5615"]
+
+steps:
+  - id: open
+    title: Before you choose
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your last task in this course is a short comparison of two reports with honest limits. A made-up pupil, Faris, wants to start by writing his conclusion.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Faris write first?
+        options:
+          - { id: each, text: "What each report says, kept apart, with its collection, number and narrator.", correct: true, feedback: "Yes. A comparison starts from the two reports. Conclusions come after, if at all." }
+          - { id: winner, text: "Which report wins, so that the rest of the page supports it.", feedback: "Choosing a winner first makes you bend the reports to fit it." }
+          - { id: merged, text: "One sentence that blends both reports, to save space.", feedback: "Blending hides which words belong to which report." }
+        unsure: "Could a reader check your work if the two reports were mixed together?"
+        hint: "Think about what a reader needs in order to check you."
+
+  - id: read
+    title: Pair A and pair B
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          **Pair A** is about fasting on a journey. **Pair B** is about drinking while standing. Pick one. This lesson and the next use pair A to show the steps.
+      - type: source
+        ref: "h:bukhari-1946"
+        teach: |
+          A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah, says that on a journey Prophet Muhammad saw a crowd around a man who was being shaded, was told he was fasting, and said that it is not part of goodness to fast on a journey.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach: |
+          A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik, says that when they travelled with Prophet Muhammad, those who fasted did not find fault with those who did not, and the other way round.
+      - type: source
+        ref: "h:muslim-2024"
+        teach: |
+          A report in Sahih Muslim (number 2024), narrated by Anas ibn Malik, says that Prophet Muhammad discouraged drinking while standing.
+      - type: source
+        ref: "h:bukhari-5615"
+        teach: |
+          A report in Sahih al-Bukhari (number 5615), from al-Nazzal, says that Ali ibn Abi Talib drank water standing, said some people dislike this, and said he had seen Prophet Muhammad do the same.
+      - type: gloss
+        term: pair
+      - type: gloss
+        term: comparison
+      - type: example
+        title: A worked example
+        setup: "Listing what report 1947 says, and nothing extra."
+        moves:
+          - { label: Keep, text: "Travellers who fasted and travellers who did not found no fault with one another." }
+          - { label: Leave out, text: "\"So fasting and not fasting are equal.\" The report does not say this." }
+
+  - id: try
+    title: In or out?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: listed
+        evidence: guided
+        prompt: "You are listing what report 1946 says. Which lines belong?"
+        categories:
+          - { id: in, label: "In the report" }
+          - { id: out, label: "Not in the report" }
+        items:
+          - { id: s1, text: "Prophet Muhammad saw a crowd around a man being shaded.", category: in, feedback: "The report says this." }
+          - { id: s2, text: "He was told the man was fasting.", category: in, feedback: "The report says this too." }
+          - { id: s3, text: "Every traveller must break the fast.", category: out, feedback: "The report gives no such command in the words recorded here." }
+          - { id: s4, text: "He said that it is not part of goodness to fast on a journey.", category: in, feedback: "This is the saying in the report." }
+          - { id: s5, text: "The man had travelled for many days.", category: out, feedback: "Nothing in the report says how long." }
+        hint: "Ask of each line: could I find it in the account of report 1946 above?"
+
+  - id: repair
+    title: Keep the edges
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A list keeps the edges of a report. If a line needs "so" or "therefore", it is probably your own thought. Write it in a separate place.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up shop notice says: \"Visitors saw a queue and were told the bakery was full. The owner said, \"Waiting in the queue is not good for everyone.\"\" Which line lists only what the notice says?"
+        options:
+          - { id: fair, text: "Visitors saw a queue, heard the bakery was full, and the owner said waiting is not good for everyone.", correct: true, feedback: "Yes. It keeps each part and adds nothing." }
+          - { id: add, text: "The owner banned queues because the bakery was full.", feedback: "No ban and no reason appear in the notice." }
+          - { id: widen, text: "Waiting in any queue is bad.", feedback: "That drops the limit in the owner's words and widens them." }
+        unsure: "Which option adds a word such as banned or any?"
+        hint: "Compare each option with the notice, part by part."
+        retry:
+          prompt: "Another one. A made-up note says, \"Some gardeners water early and some late, and they do not complain about each other.\" Which line adds nothing?"
+          options:
+            - { id: fair, text: "Gardeners who water early and late do not complain about one another.", correct: true, feedback: "Yes. That is what the note says." }
+            - { id: equal, text: "Early and late watering work equally well.", feedback: "The note speaks of complaints, not results." }
+            - { id: rule, text: "Gardeners must not discuss watering times.", feedback: "The note does not forbid talk." }
+
+recall:
+  - { id: hd-g11.u8.l29.r1, q: "What comes first in a comparison of two reports?", a: "What each report says, kept separate, with collection, number and narrator." }
+  - { id: hd-g11.u8.l29.r2, q: "What does report 1947 say about travellers who fasted and who did not?", a: "They did not find fault with one another." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose pair A or B. On a sheet, draw two boxes. In each, write the collection, the number, the narrator and what that report says. Keep your own thoughts outside the boxes.

@@ -1,0 +1,222 @@
+id: hd-g11.u7
+number: 7
+slug: unit-7
+title: Applying responsibly
+question: Where does study end and a ruling begin?
+intro: |
+  Reading a report is one thing and telling someone what to do is another. In this unit you compare two reports about asking and accepting, hear what two commentators said, sort study from advice and from ruling, and write an honest limit.
+lessons: [hd-g11.u7.l25, hd-g11.u7.l26, hd-g11.u7.l27, hd-g11.u7.l28]
+likely_error: "Issuing a ruling from one report."
+repair: "Say what you read, say what it does not settle, and say whom to ask. Study reports; it does not decide another person's case."
+summary_points:
+  - "A report about asking and a report about accepting speak about different acts, so check the act before calling it a clash."
+  - "Al-Nawawi says most scholars recommend accepting an unasked gift, with disagreement about gifts from rulers. Ibn Hajar explains Hakim's refusing as self-discipline."
+  - "Study says what a text says, advice suggests to a person, and a ruling declares what is required or forbidden."
+  - "A good caveat names what was read, what stays open and whom to ask."
+key_visual: hd-g11-u7-three-boxes
+handout:
+  title: From a confident post to an honest one
+  task: |
+    Write this made-up post at the top of a sheet: "Everyone must accept every gift. It is proven. Bukhari 1473." Under it, rewrite it in three short sentences: what the report says, what it does not settle, and whom to ask. Name a commentator only for what he said.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g11.u7.inv
+  title: Repair the confident post
+  minutes: 30
+  brief: "A made-up post says that everyone must accept every gift. Check it against the report and the commentators, then rewrite it with honest limits."
+  steps:
+    - id: check
+      title: Check the post against the report
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            The made-up post says: "Everyone must accept every gift. Refusing is wrong. It is proven. Bukhari 1473."
+        - type: source
+          ref: "h:bukhari-1473"
+          teach: |
+            A report in Sahih al-Bukhari (number 1473), narrated by Umar ibn al-Khattab, says that when Prophet Muhammad gave Umar something and Umar suggested someone poorer, he told him to take it: what comes without asking or craving, take it; what does not, do not chase it.
+        - type: sort
+          id: support
+          evidence: guided
+          prompt: Which of the post's claims does the report itself hold?
+          categories:
+            - { id: held, label: "The report holds it" }
+            - { id: added, label: "The post added it" }
+          items:
+            - { id: a, text: "Umar was told to take what he was given.", category: held, feedback: "This is in the report." }
+            - { id: b, text: "Everyone must accept every gift.", category: added, feedback: "The report speaks to Umar about what comes without asking or craving. It does not set this duty for all." }
+            - { id: c, text: "Refusing is wrong.", category: added, feedback: "The report makes no such statement about everyone who refuses." }
+            - { id: d, text: "Do not chase what does not come.", category: held, feedback: "This is part of what Umar was told." }
+          hint: "Compare each claim with the words in the report's account."
+    - id: commentators
+      title: Add the commentators, each by name
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Al-Nawawi says that the majority recommend accepting a gift one did not ask for, and notes disagreement about gifts from rulers. Ibn Hajar explains that Hakim, who accepted nothing afterwards, refused out of self-discipline, and he gives al-Tabari's view that accepting is recommended.
+        - type: choice
+          id: strength
+          evidence: guided
+          prompt: "Which word keeps the strength that the commentators give to accepting?"
+          options:
+            - { id: rec, text: "\"Recommended\"", correct: true, feedback: "Yes. Good to do, and not a duty." }
+            - { id: must, text: "\"Required\"", feedback: "That is stronger than what either commentator says here." }
+            - { id: ban, text: "\"Forbidden to refuse\"", feedback: "Nothing shown says that refusing is forbidden." }
+          unsure: "Look at the word each commentator's view uses for accepting."
+          hint: "Think about the difference between a duty and something good to do."
+    - id: rewrite
+      title: Rewrite the post
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: rewrite
+          prompt: "Rewrite the post in three or four sentences with what was read, its limits and whom to ask."
+          model: |
+            In Bukhari 1473, Umar is told to take what comes without asking or craving, and not to chase what does not come. Al-Nawawi says most scholars recommend accepting such a gift, though there is disagreement about some gifts. This does not decide every case. Ask a qualified scholar about your own.
+          criteria:
+            - "It says what was read, with the report's number."
+            - "It keeps the strength of the commentator's word and names him."
+            - "It says what is not settled and whom to ask."
+  product: "A rewritten post with a number, a named commentator, a limit and whom to ask."
+  self_check:
+    - "My rewrite does not say must or forbidden."
+    - "Each view has a name."
+    - "I wrote what the report does not settle."
+  paper: "Copy the post and the report's account onto paper. Underline every claim that is not in the report, then write your rewrite below."
+checks:
+  a:
+    id: hd-g11.u7.ca
+    title: Check A
+    items:
+      - id: hd-g11.u7.ca.1
+        goal: hd-g11.u7.o26
+        kind: recall
+        rationale: "Recall of al-Nawawi's statement from lesson 26."
+        type: choice
+        prompt: "What does al-Nawawi say about accepting a gift one did not ask for?"
+        options:
+          - { id: maj, text: "Most scholars recommend accepting it, and there is disagreement about some gifts.", correct: true, feedback: "Yes. Majority and recommended are both part of it." }
+          - { id: all, text: "Every scholar requires accepting it.", feedback: "He speaks of the majority and of a recommendation, not of all and a duty." }
+          - { id: ref, text: "Most scholars recommend refusing it.", feedback: "That is the opposite of what he says." }
+        unsure: "Try to recall two words: how many scholars, and how strong."
+        hint: "Think about how many scholars and how strong the word is."
+      - id: hd-g11.u7.ca.2
+        goal: hd-g11.u7.o27
+        kind: meaning
+        rationale: "Meaning of ruling from lesson 27."
+        type: choice
+        prompt: "Which sentence is a ruling?"
+        options:
+          - { id: must, text: "\"You are not allowed to borrow a classmate's glue.\"", correct: true, feedback: "Yes. It declares what is not allowed." }
+          - { id: try, text: "\"You could try asking before you borrow.\"", feedback: "This is advice to one person." }
+          - { id: says, text: "\"The handbook page says members share glue.\"", feedback: "This reports what a text says, which is study." }
+        unsure: "Which sentence says what is permitted or forbidden?"
+        hint: "Look at the verb in each."
+      - id: hd-g11.u7.ca.3
+        goal: hd-g11.u7.o25
+        kind: source
+        show: "h:bukhari-1472"
+        rationale: "Source use from lesson 25: what one report says about asking, without adding a duty."
+        type: choice
+        prompt: "Which statement keeps to the report shown?"
+        options:
+          - { id: keep, text: "Hakim asked more than once and was given, and later would not accept anything from anyone.", correct: true, feedback: "Yes. Each part is in the report." }
+          - { id: rule, text: "Everyone who has asked must from then on refuse all gifts.", feedback: "The report tells what Hakim did. It gives no such rule for everyone." }
+          - { id: ban, text: "Hakim was told that asking is never allowed.", feedback: "The report does not say this." }
+        unsure: "Look at each option and find each part in the report."
+        hint: "Ask what Hakim did, and what was said to him."
+      - id: hd-g11.u7.ca.4
+        goal: hd-g11.u7.o28
+        kind: apply
+        rationale: "Adding a caveat to a new claim, lesson 28."
+        type: choice
+        prompt: "A made-up note says, \"This line about sharing settles everything.\" Which caveat is best?"
+        options:
+          - { id: limit, text: "\"I read one line. It does not settle every case, and a qualified scholar should be asked.\"", correct: true, feedback: "Yes. It names what was read, the limit and whom to ask." }
+          - { id: vague, text: "\"It settles everything, more or less.\"", feedback: "The claim is still there and nothing is limited." }
+          - { id: giveup, text: "\"Nothing can ever be known from any report.\"", feedback: "That goes far the other way. A limit is exact, not total." }
+        unsure: "Which option says how much was read?"
+        hint: "Look for the parts of a caveat."
+      - id: hd-g11.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: a ruling from one report."
+        type: choice
+        prompt: "A made-up pupil reads one report that praises saying thank you and tells a friend, \"So it is forbidden to forget.\" What is the fair reply?"
+        options:
+          - { id: back, text: "\"That goes further than the report. Say what it praises and leave duties to a scholar.\"", correct: true, feedback: "Yes. Praise for an act is not a ban on forgetting it." }
+          - { id: agree, text: "\"Right, praising something always means its opposite is forbidden.\"", feedback: "Praise does not by itself create a ban." }
+          - { id: flip, text: "\"Then it means that thanks does not matter at all.\"", feedback: "The report's praise still stands. The limit is on the leap to a ban." }
+        unsure: "Did the report say forbidden?"
+        hint: "Compare the report's strength with the friend's words."
+  b:
+    id: hd-g11.u7.cb
+    title: Check B
+    items:
+      - id: hd-g11.u7.cb.1
+        goal: hd-g11.u7.o25
+        kind: recall
+        rationale: "Recall of the two starting points, lesson 25."
+        type: choice
+        prompt: "What happened first in the report about Umar?"
+        options:
+          - { id: given, text: "He was given something he had not asked for, and suggested someone poorer.", correct: true, feedback: "Yes. It begins with a gift." }
+          - { id: asked, text: "He asked several times until he was given.", feedback: "That is the start of the report about Hakim." }
+          - { id: refused, text: "He had already refused all gifts.", feedback: "Nothing in the report says this." }
+        unsure: "Think about which report starts with asking."
+        hint: "Ask who asked and who was offered something."
+      - id: hd-g11.u7.cb.2
+        goal: hd-g11.u7.o28
+        kind: meaning
+        rationale: "Meaning of suspending judgement, lesson 28."
+        type: choice
+        prompt: "What does it mean to suspend judgement about two lines that seem to clash?"
+        options:
+          - { id: wait, text: "To say that you do not decide for now, without saying nobody could.", correct: true, feedback: "Yes. It holds back honestly." }
+          - { id: false, text: "To say that both lines are false.", feedback: "Holding back is not the same as rejecting." }
+          - { id: pick, text: "To choose the one you like better.", feedback: "That decides the matter, which is the opposite." }
+        unsure: "Does the phrase decide something or hold back?"
+        hint: "Think about what the word suspend suggests."
+      - id: hd-g11.u7.cb.3
+        goal: hd-g11.u7.o27
+        kind: source
+        show: "h:bukhari-1427"
+        rationale: "Study of a report without turning it into a ruling, lesson 27."
+        type: choice
+        prompt: "Which sentence is study of the report shown?"
+        options:
+          - { id: study, text: "The report speaks of beginning with those one supports.", correct: true, feedback: "Yes. It reports what the text says." }
+          - { id: adv, text: "You should give your coat to your neighbour today.", feedback: "This is a suggestion or command to one person, not an account of the text." }
+          - { id: ruling, text: "Nobody may receive anything from anyone.", feedback: "That is a ban the report does not give." }
+        unsure: "Which sentence only says what the report contains?"
+        hint: "Which sentence could be checked by reading the report?"
+      - id: hd-g11.u7.cb.4
+        goal: hd-g11.u7.o26
+        kind: apply
+        rationale: "Attribution of the commentators' statements in a new retelling, lesson 26."
+        type: sort
+        prompt: "A made-up retelling mixes sources. Sort each line by who said it."
+        categories:
+          - { id: nawawi, label: "Al-Nawawi" }
+          - { id: ibnhajar, label: "Ibn Hajar" }
+        items:
+          - { id: n1, text: "There is disagreement about gifts from rulers.", category: nawawi, feedback: "Al-Nawawi notes this." }
+          - { id: h1, text: "Hakim refused out of self-discipline.", category: ibnhajar, feedback: "Ibn Hajar explains it this way." }
+          - { id: h2, text: "Al-Tahawi said the gift to Umar was not charity.", category: ibnhajar, feedback: "Ibn Hajar gives al-Tahawi's point." }
+        hint: "Remember which commentator wrote on which collection and what each said about Hakim."
+      - id: hd-g11.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a friend asking about a real choice."
+        type: choice
+        prompt: "A made-up friend asks, \"Must I refuse this free ticket?\" You have read a report about accepting gifts. What is best?"
+        options:
+          - { id: refer, text: "Tell them what you read, say it does not decide their case, and suggest a qualified scholar.", correct: true, feedback: "Yes. You report and limit, and you do not rule." }
+          - { id: yes, text: "Tell them they must refuse, because one man refused everything.", feedback: "One person's choice is not a duty for your friend." }
+          - { id: take, text: "Tell them they must take it, because a report says take.", feedback: "That turns a saying to one man into a duty for your friend in a different case." }
+        unsure: "Are you being asked what a text says, or what one person must do?"
+        hint: "Ask who is able to judge a particular case."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

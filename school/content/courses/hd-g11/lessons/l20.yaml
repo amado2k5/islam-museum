@@ -1,0 +1,163 @@
+id: hd-g11.u5.l20
+unit: hd-g11.u5
+number: 20
+slug: one-report-alone
+title: One report is not the whole file
+question: What does this show about reading one report alone?
+outcome:
+  id: hd-g11.u5.o4
+  can: test a claim made from one report against other reports and named readings
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "a statement that someone says is true" }
+  - { id: support, term: support, plain: "what a source actually gives a claim, no more" }
+sources: ["h:muslim-3004", "h:bukhari-113", "h:bukhari-2434", "w:fath-al-bari"]
+
+steps:
+  - id: open
+    title: A confident post
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up study group shares a post. It quotes report 3004 and ends: "So nothing from Prophet Muhammad was ever written down." Many members agree at once, because a report is quoted.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main risk in the post?
+        options:
+          - id: alone
+            text: It draws a large claim from one report without reading others.
+            correct: true
+            feedback: "Yes. You will test that claim against what else you can read."
+          - id: quoted
+            text: Quoting a report is always a risk.
+            feedback: "Quoting is not the problem. The problem is what the post adds after the quote."
+          - id: long
+            text: The post is too short to be read.
+            feedback: "Length is not the issue. Look at the step from the report to the claim."
+        unsure: "Which part of the post is the report, and which part is the writer's conclusion?"
+        hint: "Look at the word \"So\"."
+
+  - id: read
+    title: Read the other reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-3004"
+        teach: |
+          Sahih Muslim (number 3004), narrated by Abu Said al-Khudri: Prophet Muhammad told them not to write from him other than the Qur'an, to erase what had been written, and to narrate from him.
+      - type: source
+        ref: "h:bukhari-113"
+        teach: |
+          Sahih al-Bukhari (number 113), narrated by Abu Hurayrah: Abdullah ibn Amr used to write reports down, while Abu Hurayrah did not.
+      - type: source
+        ref: "h:bukhari-2434"
+        teach: |
+          Sahih al-Bukhari (number 2434), narrated by Abu Hurayrah: at the end of a longer report, Abu Shah asked for the speech to be written, and Prophet Muhammad told them to write for him.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: support
+      - type: text
+        text: |
+          The post's claim is bigger than its support. Two other reports speak of writing. The commentators then offer readings of the ban. Ibn Hajar judges abrogation the nearest answer, and records that some held report 3004 is Abu Said's own saying.
+      - type: text
+        text: |
+          Words such as nothing, never, all and only make a claim very large. One report can carry a large claim only if it says so itself. Here report 3004 gives an instruction about writing. It does not tell us that no one ever wrote, and the other two reports speak of writing being done or asked for.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"Nothing was written.\""
+        moves:
+          - { label: Test it, text: "Does any report mention writing? Yes, 113 and 2434." }
+          - { label: Say what holds, text: "Report 3004 tells people not to write other than the Qur'an." }
+          - { label: Say what is read, text: "Readings of how it fits belong to named commentators." }
+      - type: more
+        title: Where the readings come from
+        source: "w:fath-al-bari"
+        text: |
+          Ibn Hajar discusses these reports in Fath al-Bari, volume 1, page 208 of the edition the course used. Al-Nawawi sets out similar readings in his commentary on Sahih Muslim.
+
+  - id: try
+    title: Test the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: test
+        evidence: guided
+        prompt: Do the reports you read support each claim?
+        categories:
+          - { id: yes, label: "Supported by the reports" }
+          - { id: no, label: "Goes further than the reports" }
+        items:
+          - { id: i1, text: "Someone asked for words to be written, and it was agreed.", category: "yes", feedback: "Report 2434 shows this." }
+          - { id: i2, text: "Every Companion wrote down every word.", category: "no", feedback: "Report 113 names one who wrote and one who did not." }
+          - { id: i3, text: "There is a report telling people not to write other than the Qur'an.", category: "yes", feedback: "Report 3004 says this." }
+          - { id: i4, text: "Nothing was ever written.", category: "no", feedback: "Reports 113 and 2434 speak of writing." }
+          - { id: i5, text: "The question has no possible answer.", category: "no", feedback: "Commentators offer readings. That is different from having none." }
+        hint: "For each claim, ask which report gives it, and whether it says \"all\", \"never\" or \"no\"."
+
+  - id: repair
+    title: Repair the post
+    minutes: 3
+    blocks:
+      - type: choice
+        id: rewrite
+        evidence: guided
+        prompt: Which rewrite of the post is fair?
+        options:
+          - id: fair
+            text: "One report says not to write other than the Qur'an; others mention writing; commentators give readings of how these fit."
+            correct: true
+            feedback: "Yes. It keeps every part and names no verdict of its own."
+          - id: flip
+            text: "Writing was always allowed, so the first report can be ignored."
+            feedback: "That drops a report. A fair reading keeps all of them in view."
+          - id: rank
+            text: "The longest report wins, so writing was asked for."
+            feedback: "Length does not decide which report counts. Only reading them all and their explanations helps."
+        unsure: "Which version keeps all three reports?"
+        hint: "A repair should not drop a report that is awkward for it."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up club newsletter cites one report about a single event and writes, "This shows what Muslims must always do."
+      - type: choice
+        id: newcase
+        evidence: independent
+        prompt: What should a careful reader do first?
+        options:
+          - id: more
+            text: Look for other reports and named readings before accepting the "always".
+            correct: true
+            feedback: "Yes. A claim with \"always\" needs more than one report behind it."
+          - id: trust
+            text: Accept it, because one report was quoted.
+            feedback: "A quoted report supports what it says. \"Always\" is extra."
+          - id: reject
+            text: Reject the report, because the claim is too big.
+            feedback: "The report is not the problem. The extra claim is."
+        unsure: "Which part of the sentence goes beyond one event?"
+        hint: "Look at the one word that reaches furthest."
+        retry:
+          prompt: "Another one: a flyer quotes one report and says \"nobody ever did this\". What first?"
+          options:
+            - { id: check, text: "Check whether other reports mention someone doing it.", correct: true, feedback: "Yes. \"Nobody ever\" is a large claim that one report rarely shows." }
+            - { id: share, text: "Share it, since it sounds certain.", feedback: "Sounding certain is not support." }
+            - { id: drop, text: "Say the quoted report is false.", feedback: "Nothing shows that. The extra words need checking." }
+
+recall:
+  - { id: hd-g11.u5.l20.r1, q: "Why can one report not show that nothing was written?", a: "Other reports mention writing: Abdullah ibn Amr wrote, and Abu Shah asked for words to be written." }
+  - { id: hd-g11.u5.l20.r2, q: "What three steps test a claim made from one report?", a: "Read what that report says, look for other reports, and attribute any reading of how they fit to whoever gives it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the post's claim at the top of a page. Under it, list the three reports in one line each. Cross out any words in the claim that no report gives. Rewrite it in two fair sentences.

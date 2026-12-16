@@ -1,0 +1,135 @@
+id: hd-g11.u8.l32
+unit: hd-g11.u8
+number: 32
+slug: check-and-revise
+title: Check and revise
+question: Can you check and revise your comparison?
+outcome:
+  id: hd-g11.u8.o32
+  can: check a comparison against a model and repair one weak part
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: model, term: model, plain: "an example to compare your work with, not the only right answer" }
+  - { id: revise, term: revise, plain: "to change your work after checking it" }
+sources: ["h:bukhari-1946", "h:bukhari-1947", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A finished draft?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Yusuf, says, "I wrote it, so it is done." His draft lists two reports and ends with the words "one of these is wrong".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Yusuf check first in his last line?
+        options:
+          - { id: verdict, text: "Whether it gives a verdict that his comparison cannot support.", correct: true, feedback: "Yes. A comparison reports and marks limits. It does not declare one report wrong." }
+          - { id: length, text: "Whether it is long enough to sound serious.", feedback: "Length does not make a claim supported." }
+          - { id: handwriting, text: "Whether the writing looks neat.", feedback: "Neat writing does not fix an unsupported verdict." }
+        unsure: "Who could say that one of the two is wrong, and on what grounds?"
+        hint: "Read Yusuf's last words again and ask who decides."
+
+  - id: read
+    title: A model
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1946"
+        teach: |
+          A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah: a crowd around a shaded man who was fasting on a journey, and Prophet Muhammad said it is not part of goodness to fast on a journey.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach: |
+          A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik: travellers with Prophet Muhammad who fasted and who did not found no fault with one another.
+      - type: gloss
+        term: model
+      - type: gloss
+        term: revise
+      - type: text
+        text: |
+          The museum's record on reports that seem to clash gives an order: reconcile, then abrogation (a later one replacing an earlier one), then preference, then suspension. Reconcile means to show how both can stand.
+
+          Here al-Nawawi and Ibn Hajar tie the saying of report 1946 to hardship. Our own note, not theirs: read that way, the saying speaks about a hard case, so it need not cancel what report 1947 describes. Keep a note like this apart from what the commentators say.
+
+          A model is a help for checking. Your wording may differ from it and still be good.
+      - type: more
+        title: Read more about the order
+        text: "The order is a scholars' method. A pupil can name it, but does not apply it to reach a ruling."
+        source: "w:museum-records"
+      - type: figure
+        asset: hd-g11-u8-comparison-sheet
+      - type: example
+        title: A model comparison
+        setup: "A short comparison of reports 1946 and 1947."
+        moves:
+          - { label: The reports, text: "1946: a saying made over a shaded, fasting man. 1947: travellers of both kinds found no fault." }
+          - { label: Context and readings, text: "Al-Nawawi and Ibn Hajar tie 1946 to hardship. Scholars differ on which is better when fasting is easy." }
+          - { label: Caveats, text: "Both reports are in Sahih al-Bukhari and I did not grade them. This settles no one's case. I am a learner reporting views." }
+
+  - id: try
+    title: Check a weak draft
+    minutes: 5
+    blocks:
+      - type: sort
+        id: check
+        evidence: guided
+        prompt: Which lines from a made-up draft can stay, and which need repair?
+        categories:
+          - { id: keep, label: "Can stay" }
+          - { id: fix, label: "Needs repair" }
+        items:
+          - { id: s1, text: "Report 1946 is about a saying made when a shaded man was fasting.", category: keep, feedback: "It states the report's setting." }
+          - { id: s2, text: "So travellers must never fast.", category: fix, feedback: "That is a ruling, and it goes past the report." }
+          - { id: s3, text: "Ibn Hajar lists more than one view.", category: keep, feedback: "It attributes the list to him." }
+          - { id: s4, text: "Fasting while travelling is bad for your health.", category: fix, feedback: "Nothing you read makes a medical claim. Do not add one." }
+          - { id: s5, text: "I did not grade these reports myself.", category: keep, feedback: "It is an honest limit." }
+        hint: "Ask of each line: is it in what you read, and does it give a verdict?"
+
+  - id: repair
+    title: Your turn to revise
+    minutes: 2
+    blocks:
+      - type: selfcheck
+        id: mine
+        prompt: Check your own draft.
+        criteria:
+          - "Each report has its collection, number and narrator."
+          - "Each reading has a named holder."
+          - "No line says which report or view wins."
+          - "The caveats cover strength, application and my role."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up draft compares two rules of a chess club. It states each rule and each committee member's reading, and ends, \"Maria is right.\" Which revision is best?"
+        options:
+          - { id: stop, text: "Replace the last line with who holds which reading, and say what the writer does not know.", correct: true, feedback: "Yes. It keeps the work and takes out the unsupported verdict." }
+          - { id: flip, text: "Change the last line to say the other member is right.", feedback: "Swapping the winner does not remove the verdict." }
+          - { id: delete, text: "Delete the readings so that nothing can be disputed.", feedback: "The readings are what a comparison is for." }
+        unsure: "Which option keeps the readings and removes the judgement?"
+        hint: "Find the line that claims more than the page shows."
+        retry:
+          prompt: "Another one. A made-up draft says \"Everyone agrees\" but names no one. What is the repair?"
+          options:
+            - { id: named, text: "Name the holders your source gives, or say that you do not know who agrees.", correct: true, feedback: "Yes. A claim of agreement needs support." }
+            - { id: louder, text: "Say \"absolutely everyone agrees\".", feedback: "A stronger word is still unsupported." }
+            - { id: drop, text: "Drop every mention of other people.", feedback: "Holders that your source names should stay." }
+
+recall:
+  - { id: hd-g11.u8.l32.r1, q: "What order does the museum's record give for reports that seem to clash?", a: "Reconcile, then consider abrogation, then preference, then suspend judgement." }
+  - { id: hd-g11.u8.l32.r2, q: "What is one sign that a comparison needs repair?", a: "It gives a verdict, or claims agreement or a fact that the writer's sources do not show." }
+
+paper:
+  title: Without a screen
+  text: |
+    Lay your draft beside the model. Tick the four checks: the reports are cited, the readings are named, there is no verdict and there are three caveats. Then repair one line.

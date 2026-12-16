@@ -1,0 +1,159 @@
+id: hd-g11.u6.l24
+unit: hd-g11.u6
+number: 24
+slug: fair-praise
+title: Praise that names an act
+question: How would you praise a friend fairly?
+outcome:
+  id: hd-g11.u6.o4
+  can: write specific, honest praise for a fictional friend that names an act and leaves the soul unjudged
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: specific, term: specific, plain: "naming one particular thing, not speaking in general" }
+  - { id: excess, term: excess, plain: "going further than the facts support" }
+sources: ["h:muslim-3001", "h:bukhari-2662", "w:al-minhaj-nawawi"]
+
+steps:
+  - id: open
+    title: A card for Noor
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor, a made-up pupil, spent an afternoon helping two classmates fix a broken model for the science table. Her friend Ilyas wants to write her a card. His first try says, "You are the most amazing person who ever lived."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might be better than Ilyas's first try?
+        options:
+          - id: act
+            text: A sentence that names what Noor did.
+            correct: true
+            feedback: "A good idea to test. Read on."
+          - id: bigger
+            text: An even bigger compliment.
+            feedback: "Bigger words move further from what anyone can know."
+          - id: nothing
+            text: No card at all, ever.
+            feedback: "That is one choice, but the reports also speak of how to praise. Look first."
+        unsure: "Which part of the story could Ilyas truthfully describe?"
+        hint: "Look for something Noor did."
+
+  - id: read
+    title: Read again
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-3001"
+        teach: |
+          A report in Sahih Muslim (number 3001), narrated by Abu Musa al-Ashari, says Prophet Muhammad heard a man praising another excessively and said that he had destroyed him.
+      - type: source
+        ref: "h:bukhari-2662"
+        teach: |
+          Report 2662 in Sahih al-Bukhari, narrated by Abu Bakrah, adds that whoever must praise should say he thinks the person is so, leaving the final judgement to Allah.
+      - type: gloss
+        term: excess
+      - type: text
+        text: |
+          According to al-Nawawi, the concern is *excess* and conceit. Without them, praise can even be recommended if it encourages good. So a fair card does not have to be empty. It can name one act and say what it did.
+      - type: gloss
+        term: specific
+      - type: text
+        text: |
+          Praise that names an act is easier to check than praise that names a whole person. Someone can ask whether Noor really stayed and helped. No one can ask whether she is the most amazing person who ever lived. The first stays with what was seen. The second claims far more than any friend could know, which is the kind of excess the lesson is about.
+      - type: text
+        text: |
+          Ilyas can also leave the judgement of Noor as a whole person unsaid. He does not need to decide what sort of person she is in order to thank her for one afternoon of help.
+      - type: example
+        title: A worked example
+        setup: "Ilyas rewrites his card."
+        moves:
+          - { label: Name the act, text: "You stayed after class and helped two of us fix the model." }
+          - { label: Say what it did, text: "I think that made it possible for us to show it." }
+          - { label: Leave the soul, text: "He does not claim to know what is in her heart." }
+      - type: more
+        title: Where the reading comes from
+        source: "w:al-minhaj-nawawi"
+        text: |
+          Al-Nawawi's condition is in his commentary on Sahih Muslim, volume 18, page 126 of the edition the course used.
+
+  - id: try
+    title: Pick the parts
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Which parts belong on a fair card?
+        categories:
+          - { id: keep, label: "Keep on the card" }
+          - { id: leave, label: "Leave off" }
+        items:
+          - { id: i1, text: "You read the instructions out loud so everyone could follow.", category: keep, feedback: "It names an act that someone saw." }
+          - { id: i2, text: "Your heart is purer than anyone's.", category: leave, feedback: "No one can know what is in another's heart." }
+          - { id: i3, text: "I think your calm voice helped the group.", category: keep, feedback: "It is a view about something that happened." }
+          - { id: i4, text: "You are never wrong about anything.", category: leave, feedback: "This goes far beyond any facts." }
+          - { id: i5, text: "You are the only person worth knowing.", category: leave, feedback: "It is exaggerated and it puts others down." }
+        hint: "Ask whether someone saw it happen, and whether it goes further than what they saw."
+
+  - id: repair
+    title: Not silence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: silence
+        evidence: guided
+        prompt: "A pupil decides, \"I will never praise anyone, so I can never cause conceit.\" What does the lesson add?"
+        options:
+          - id: concern
+            text: The concern is excess and conceit; al-Nawawi says praise that encourages good can even be recommended.
+            correct: true
+            feedback: "Yes. The answer to excess is care, not necessarily silence."
+          - id: rule
+            text: Silence is the only safe rule.
+            feedback: "That is stronger than the report and the commentator. The report gives a way to praise."
+          - id: more
+            text: He should praise everyone constantly to prove the point.
+            feedback: "That swings to excess. Care with words is what is at issue."
+        unsure: "What did the report say for one who must praise?"
+        hint: "Is the concern with praise itself, or with how far it goes?"
+
+  - id: transfer
+    title: A new card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: A made-up friend, Dana, taught a younger pupil to read a timetable. Which card is fairest?
+        options:
+          - id: act
+            text: "I think your patient explanation of the timetable helped him find his room."
+            correct: true
+            feedback: "Yes. It names an act and keeps it as a view."
+          - id: soul
+            text: "You are the kindest soul on earth and always will be."
+            feedback: "It judges the whole person and the future."
+          - id: vague
+            text: "You are great, great, great."
+            feedback: "Nothing is named, so Dana learns nothing about what helped."
+        unsure: "Which card could someone check against what happened?"
+        hint: "Look for the act inside the sentence."
+        retry:
+          prompt: "Another: Zaid carried chairs after an event. Which card is fairest?"
+          options:
+            - { id: chairs, text: "I think your help with the chairs let us finish early.", correct: true, feedback: "Yes. It names what he did and says it is a view." }
+            - { id: hero, text: "You are a hero no one can ever match.", feedback: "Far beyond what carrying chairs shows." }
+            - { id: inner, text: "I know you do everything for pure reasons.", feedback: "That claims to know his intentions." }
+
+recall:
+  - { id: hd-g11.u6.l24.r1, q: "What makes a fair praise card specific?", a: "It names one act someone saw, and can say what it did." }
+  - { id: hd-g11.u6.l24.r2, q: "Why is never praising not the only answer?", a: "The concern is excess and conceit; al-Nawawi says praise that encourages good can even be recommended." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a friend and one thing they did. Write a three-line card: the act, what it did, and "I think" where you give your view. Cross out any word about their heart or their whole character.

@@ -1,0 +1,192 @@
+id: hd-g11.u1.l3
+unit: hd-g11.u1
+number: 3
+slug: reading-a-short-report
+title: Reading a short report
+question: How does a commentator read a short report?
+outcome:
+  id: hd-g11.u1.o3
+  can: trace how a commentator's explanation adds context to a short report without changing its words
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: context
+  term: context
+  plain: information around a sentence that helps a reader understand it
+- id: conceit
+  term: conceit
+  plain: a too high opinion of yourself
+sources:
+- h:muslim-3001
+- w:al-minhaj-nawawi
+steps:
+- id: open
+  title: A very short report
+  minutes: 3
+  blocks:
+  - type: story
+    text: In the fictional town of Oakhollow, Idris reads one short report about a man who praised another. He tells his study partner, "The words are so strong that all praise must be wrong."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help Idris most?
+    options:
+    - id: ctx
+      text: Finding out what the warning is about, from the words and from a scholar who explains them.
+      correct: true
+      feedback: Yes. A short report can need context. Watch how it is added.
+    - id: guess
+      text: Guessing what the man must have felt while he listened.
+      feedback: The report does not say what anyone felt, and we do not judge hearts.
+    - id: count
+      text: Counting how many words the report has in it.
+      feedback: A word count tells nothing about what the warning is about.
+    unsure: Ask what a reader still does not know after the report.
+    hint: Which kind of help adds facts about the words rather than a guess?
+- id: read
+  title: The report, then the explanation
+  minutes: 7
+  blocks:
+  - type: source
+    ref: h:muslim-3001
+    teach_heading: What the report says
+    teach: A report in Sahih Muslim (number 3001), narrated by Abu Musa al-Ashari, says that Prophet Muhammad heard a man praising another excessively and said that he had destroyed him.
+    applies: 'The word excessively matters: it is praise that goes too far. The report does not list cases.'
+  - type: more
+    title: What al-Nawawi adds
+    text: In al-Minhaj, volume 18, page 126, al-Nawawi explains that the warning concerns exaggeration or a risk of conceit. Otherwise praise can even be recommended, if it encourages good. This is restated in the school's words.
+    source: w:al-minhaj-nawawi
+  - type: gloss
+    term: context
+  - type: gloss
+    term: conceit
+  - type: text
+    text: |-
+      The report's words stay exactly as they were. What al-Nawawi adds is context: the warning is about exaggeration or a risk of conceit. He also says what praise can be outside those cases.
+
+      This is one commentator's reading. A reader may say "al-Nawawi explains that..." and must not say "the report says that praise is recommended".
+
+      Try it in three moves. First, read the report's words and notice the word excessively. Next, read what the commentator says the warning is about. Last, write each part under its own name. If you cannot tell where a sentence came from, leave it out until you can find it. An honest note can say less than you hoped and still be correct.
+  - type: example
+    title: A worked example
+    setup: Reading in three steps.
+    moves:
+    - label: Words
+      text: Excessive praise drew a strong warning.
+    - label: Explanation
+      text: 'Al-Nawawi: the concern is exaggeration or a risk of conceit.'
+    - label: Still the same
+      text: The report's wording has not changed. Only our understanding is wider.
+- id: try
+  title: Trace the explanation
+  minutes: 4
+  blocks:
+  - type: order
+    id: trace
+    evidence: guided
+    prompt: Put a careful reading in order. Start from the words, then the scholar, then your own summary.
+    items:
+    - id: sum
+      text: Write your own summary and label it as yours.
+    - id: read
+      text: Read what the report itself says.
+    - id: expl
+      text: Read what the commentator says the warning concerns.
+    - id: label
+      text: Write the commentator's explanation with his name on it.
+    orders:
+    - - read
+      - expl
+      - label
+      - sum
+    why: You cannot explain what you have not read, and you cannot name a view before reading it. Your own summary comes last.
+    hint: Begin with the thing the scholar is explaining.
+- id: repair
+  title: Keep the words
+  minutes: 3
+  blocks:
+  - type: choice
+    id: words
+    evidence: guided
+    prompt: Which sentence shows that the explanation has added context but not changed the words?
+    options:
+    - id: good
+      text: The report warns about excessive praise; al-Nawawi explains the concern is exaggeration or conceit.
+      correct: true
+      feedback: Yes. The report and the explanation each keep their place.
+    - id: swap
+      text: The report says praise is recommended when it encourages good.
+      feedback: This moves al-Nawawi's point into the report and drops the warning.
+    - id: strong
+      text: The report says every kind of praise is wrong, so al-Nawawi disagrees with it.
+      feedback: The report speaks of excessive praise, and al-Nawawi explains it. He does not reject it.
+    unsure: Check which sentence keeps both the word excessive and the scholar's name.
+    hint: 'Ask: what does the report itself say, and what did the scholar say about it?'
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: A short notice in Oakhollow reads, "Do not run in the hall." The caretaker explains, "I mean while the floor is wet. On dry days the pupils may jog there."
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: How does the caretaker's explanation relate to the notice?
+    options:
+    - id: ctx
+      text: It adds context about when the notice applies, without rewriting the notice.
+      correct: true
+      feedback: Yes. The words stay. The explanation tells us about the setting.
+    - id: replace
+      text: It replaces the notice with new words that are now on the wall.
+      feedback: Nothing on the wall was rewritten. The explanation sits beside it.
+    - id: cancel
+      text: It cancels the notice, because explanations always override the words.
+      feedback: An explanation can narrow when a sentence applies without cancelling it.
+    unsure: Compare what stays written with what is told afterwards.
+    hint: Has the sentence on the wall changed?
+    reason:
+      prompt: What kind of thing did the caretaker give?
+      options:
+      - id: ctx
+        text: Context.
+        correct: true
+        feedback: Yes. It is information around the sentence.
+      - id: new
+        text: A new notice.
+        feedback: No new notice was written.
+      - id: proof
+        text: Proof that the notice is wrong.
+        feedback: He did not say it was wrong.
+    retry:
+      prompt: Another one. A recipe card says, "Stir it well." The cook says, "I mean gently, so it does not spill." What should you write in your notes?
+      options:
+      - id: both
+        text: The card says stir it well; the cook explains she means gently.
+        correct: true
+        feedback: Yes. Both are kept, each with its speaker.
+      - id: card
+        text: The card says stir it gently.
+        feedback: The card does not say gently. That came from the cook.
+      - id: cook
+        text: Only the cook's words, since they are newer than the card.
+        feedback: Dropping the card loses the words being explained.
+recall:
+- id: hd-g11.u1.l3.r1
+  q: What does al-Nawawi say the warning about praise concerns?
+  a: Exaggeration or a risk of conceit. Otherwise praise can even be recommended if it encourages good.
+- id: hd-g11.u1.l3.r2
+  q: What stays the same when a commentator adds context?
+  a: The report's words.
+explore:
+- title: Context at home base
+  text: Choose a short sign or rule in a public place, such as a library. Write its words, then one piece of context that someone could add.
+  answer: A good answer keeps the sign's words unchanged and labels the added context with its speaker.
+paper:
+  title: Without a screen
+  text: Copy the report's main point in your own words on one line. Under it write al-Nawawi's explanation with his name. Circle any word that says how much praise the report means.

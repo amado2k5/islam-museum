@@ -1,0 +1,190 @@
+id: hd-g11.u2.l8
+unit: hd-g11.u2
+number: 8
+slug: not-every-difference
+title: Not every difference is a clash
+question: What is not a conflict at all?
+outcome:
+  id: hd-g11.u2.o8
+  can: tell reports about different acts from reports that clash
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: act
+  term: act
+  plain: something a person does, such as asking, giving or accepting
+sources:
+- h:bukhari-1472
+- h:bukhari-1473
+steps:
+- id: open
+  title: Asking and receiving
+  minutes: 3
+  blocks:
+  - type: story
+    text: In the fictional town of Willowford, Rana says, "One report ends with a man who would not accept anything. Another tells a man to take what he is given. These clash."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before agreeing, what should be checked?
+    options:
+    - id: act
+      text: Whether the two reports are about the same act in the same situation.
+      correct: true
+      feedback: Yes. Different acts need not clash.
+    - id: fame
+      text: Which man was better known.
+      feedback: How well known someone was does not show a clash.
+    - id: len
+      text: Which report has more sentences.
+      feedback: Length does not show whether two reports clash.
+    unsure: Think about what each man did.
+    hint: Are the two men doing the same thing?
+- id: read
+  title: Two reports about wealth
+  minutes: 7
+  blocks:
+  - type: source
+    ref: h:bukhari-1472
+    teach_heading: The first report
+    teach: A report in Sahih al-Bukhari (number 1472), narrated by Hakim ibn Hizam, says that Hakim asked Prophet Muhammad more than once and was given. Prophet Muhammad told him that whoever takes wealth without greed is blessed in it, and that the upper hand is better than the lower. The report goes on to say that Hakim afterwards would not accept anything from anyone.
+    applies: The act at the start is asking. The report ends with what Hakim did afterwards.
+  - type: source
+    ref: h:bukhari-1473
+    teach_heading: The second report
+    teach: A report in Sahih al-Bukhari (number 1473), narrated by Umar ibn al-Khattab, says that Prophet Muhammad gave Umar something, and Umar suggested someone poorer. Prophet Muhammad told him to take what comes without asking or craving, and not to chase what does not come.
+    applies: The act here is receiving something without having asked for it.
+  - type: gloss
+    term: act
+  - type: text
+    text: The situations differ. One man asked more than once; the other was offered without asking. Hakim's later refusal is told as something he did. In this description, nobody tells him to refuse, and it does not say others should. Different acts are not automatically a clash.
+  - type: example
+    title: A worked example
+    setup: 'Checking two sentences: "Sit down" to a tired guest, and "Stand up" to a runner.'
+    moves:
+    - label: Act
+      text: Sitting and standing.
+    - label: Person
+      text: A guest and a runner.
+    - label: Result
+      text: 'Different people and needs: no clash shown.'
+- id: try
+  title: Same act or not?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: acts
+    evidence: guided
+    prompt: Do these pairs speak of the same act?
+    categories:
+    - id: same
+      label: Same act
+    - id: diff
+      label: Different acts
+    items:
+    - id: a
+      text: Asking for a gift, and accepting a gift nobody asked for.
+      category: diff
+      feedback: One begins with a request. The other does not.
+    - id: b
+      text: A rule to knock before entering, and a rule to knock before coming in.
+      category: same
+      feedback: Both speak of the same act in other words.
+    - id: c
+      text: Asking for help, and giving help.
+      category: diff
+      feedback: These are opposite roles in one event, not the same act.
+    - id: d
+      text: Refusing a gift, and refusing to take a gift.
+      category: same
+      feedback: Both are about declining the gift.
+    hint: Say each act in a short verb, then compare the verbs.
+- id: repair
+  title: Repair Rana's claim
+  minutes: 3
+  blocks:
+  - type: choice
+    id: rana
+    evidence: guided
+    prompt: Which sentence repairs Rana's claim fairly?
+    options:
+    - id: diff
+      text: One report begins with asking; the other is about an unasked gift, so they are not shown to clash.
+      correct: true
+      feedback: Yes. The claim now names the acts.
+    - id: copy
+      text: The two reports say exactly the same thing, so there is nothing to compare.
+      feedback: They do not say the same thing. Their acts differ.
+    - id: pick
+      text: Report 1473 wins, so report 1472 should be set aside.
+      feedback: No clash has been shown, so there is nothing to win.
+    unsure: Name the act in each report.
+    hint: What was each man doing when the report begins?
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: In a sports club, one rule says, "Do not ask other players for their spare kit." Another says, "If a player offers you spare kit, you may take it."
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Do these two rules clash?
+    options:
+    - id: 'no'
+      text: No. One is about asking and the other about accepting an offer.
+      correct: true
+      feedback: Yes. They concern different acts.
+    - id: 'yes'
+      text: Yes. One forbids kit and the other allows it.
+      feedback: The first rule is about asking, not about kit in every form.
+    - id: half
+      text: Yes, unless one of the rules is older than the other.
+      feedback: Age does not matter here. The acts differ.
+    unsure: Name the act in each rule.
+    hint: Does each rule speak of the same thing that a player does?
+    reason:
+      prompt: What difference settles it?
+      options:
+      - id: act
+        text: 'The act: asking is not the same as accepting.'
+        correct: true
+        feedback: Yes. Check the act first.
+      - id: kit
+        text: The colour of the kit.
+        feedback: Colour is not mentioned.
+      - id: club
+        text: The name of the club.
+        feedback: The club's name does not change the rules' meaning.
+    retry:
+      prompt: Another one. "Do not interrupt a speaker" and "Answer when a speaker asks you a question." What is true?
+      options:
+      - id: diff
+        text: They concern different acts and need not clash.
+        correct: true
+        feedback: Yes. Interrupting and answering when asked are different.
+      - id: clash
+        text: They clash, because both are about speaking.
+        feedback: Sharing a topic does not make two rules clash.
+      - id: first
+        text: The first cancels the second.
+        feedback: Nothing shows one cancels the other.
+recall:
+- id: hd-g11.u2.l8.r1
+  q: What should you check before calling two reports opposed?
+  a: Whether they are about the same act, person and situation.
+- id: hd-g11.u2.l8.r2
+  q: What is different about reports 1472 and 1473?
+  a: One begins with a man asking more than once; the other concerns a gift that came without asking.
+explore:
+- title: Three verbs
+  text: Write three pairs of rules using verbs such as ask, give and accept. Say which pairs could clash.
+  answer: A good answer says a clash can only be tested when the act and situation match.
+paper:
+  title: Without a screen
+  text: 'Write the verb for each report: what did each man do? Draw a line between them and write "same act?" above it. Answer in one sentence.'

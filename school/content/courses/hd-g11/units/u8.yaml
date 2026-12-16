@@ -1,0 +1,236 @@
+id: hd-g11.u8
+number: 8
+slug: unit-8
+title: A comparison with caveats
+question: Can you compare two reports fairly and say what you do not know?
+intro: |
+  This unit puts the course to work. You pick a pair of reports, list what each says, add context and named readings, write three limits and check your draft against a model.
+lessons: [hd-g11.u8.l29, hd-g11.u8.l30, hd-g11.u8.l31, hd-g11.u8.l32]
+likely_error: "Writing a verdict where a comparison was asked for."
+repair: "Say who holds what, say what you do not know, and stop. A comparison does not have to pick a winner."
+summary_points:
+  - "Start with what each report says, kept apart, with collection, number and narrator."
+  - "Add the setting and at least two readings, each with its holder."
+  - "Write limits on strength, application and your own role."
+  - "Check the draft against a model and remove any verdict."
+key_visual: hd-g11-u8-comparison-sheet
+handout:
+  title: My comparison sheet
+  task: |
+    Choose pair A (fasting on a journey) or pair B (drinking while standing). Write on one side: what each report says, its number and narrator. Then add context, two named readings and three caveats. Do not write which report or view wins.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g11.u8.inv
+  title: The draft comparison
+  minutes: 30
+  brief: "Draft a comparison of two reports with caveats. The steps use the fasting pair; you may repeat them on the drinking pair from lesson 29."
+  steps:
+    - id: list
+      title: List what each report says
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "h:bukhari-1946"
+          teach: |
+            A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah: on a journey Prophet Muhammad saw a crowd around a shaded man, was told he was fasting, and said it is not part of goodness to fast on a journey.
+        - type: source
+          ref: "h:bukhari-1947"
+          teach: |
+            A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik: travellers with Prophet Muhammad who fasted and those who did not found no fault with one another.
+        - type: sort
+          id: which
+          evidence: guided
+          prompt: Which report holds each detail?
+          categories:
+            - { id: a, label: "Report 1946" }
+            - { id: b, label: "Report 1947" }
+          items:
+            - { id: s1, text: "A man was being shaded.", category: a, feedback: "This is the setting in 1946." }
+            - { id: s2, text: "Travellers did not find fault with one another.", category: b, feedback: "This is what 1947 says." }
+            - { id: s3, text: "Narrated by Jabir ibn Abdullah.", category: a, feedback: "Jabir narrates 1946." }
+            - { id: s4, text: "Narrated by Anas ibn Malik.", category: b, feedback: "Anas narrates 1947." }
+          hint: "Look at the two accounts above."
+    - id: readings
+      title: Add context and named readings
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Al-Nawawi and Ibn Hajar both tie the saying of 1946 to hardship. Ibn Hajar reports that most scholars, including Malik, al-Shafii and Abu Hanifah, hold fasting is better when it is easy, while al-Awzai, Ahmad and Ishaq hold breaking the fast is better.
+        - type: choice
+          id: named
+          evidence: guided
+          prompt: Which line belongs in your comparison?
+          options:
+            - { id: fair, text: "\"Al-Awzai, Ahmad and Ishaq hold that breaking the fast is better, as Ibn Hajar reports.\"", correct: true, feedback: "Yes. A view, its holders and where you read it." }
+            - { id: win, text: "\"Breaking the fast is the right view.\"", feedback: "This drops the holders and gives a verdict." }
+            - { id: none, text: "\"People say different things.\"", feedback: "Too vague to check." }
+          unsure: "Can a reader tell who holds the view and where you found it?"
+          hint: "Look for names and for a verdict."
+    - id: caveats
+      title: Write your caveats and draft
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: draft
+          prompt: "Write your draft: the two reports, the context, two named readings and three caveats."
+          model: |
+            Report 1946 (Jabir) tells of a saying made when a shaded man was fasting. Report 1947 (Anas) says travellers of both kinds found no fault. Al-Nawawi and Ibn Hajar tie the saying to hardship. Ibn Hajar reports that most scholars prefer fasting when it is easy, and that al-Awzai, Ahmad and Ishaq prefer breaking it. I did not grade the reports, this decides no one's case, and I am a learner.
+          criteria:
+            - "Each report is listed with its number and what it says."
+            - "Two readings have named holders."
+            - "There are caveats on strength, application and role, and no verdict."
+    - id: check
+      title: Check before you keep it
+      minutes: 5
+      blocks:
+        - type: selfcheck
+          id: final
+          prompt: Check your draft.
+          criteria:
+            - "No sentence says that one report or view wins."
+            - "Every claim about a commentator is one that I read."
+            - "My caveats are short and exact."
+  product: "A one-page draft comparison with context, two named readings and three caveats."
+  self_check:
+    - "Each report is listed with its number."
+    - "Each reading has a named holder."
+    - "No verdict appears."
+    - "Three caveats are written."
+  paper: "Write the draft on one page. Keep it: it can be the start of the final demonstration of the course."
+checks:
+  a:
+    id: hd-g11.u8.ca
+    title: Check A
+    items:
+      - id: hd-g11.u8.ca.1
+        goal: hd-g11.u8.o29
+        kind: recall
+        rationale: "Recall of how a comparison starts, lesson 29."
+        type: choice
+        prompt: "Which does a comparison of two reports write first?"
+        options:
+          - { id: each, text: "What each report says, kept apart.", correct: true, feedback: "Yes. Everything else builds on this." }
+          - { id: win, text: "Which of the two is better.", feedback: "A comparison does not need a winner, and certainly not at the start." }
+          - { id: blend, text: "A blend of both in one sentence.", feedback: "Blending hides which words are whose." }
+        unsure: "What would a reader need to check you?"
+        hint: "Think about the first step before any judgement."
+      - id: hd-g11.u8.ca.2
+        goal: hd-g11.u8.o31
+        kind: meaning
+        rationale: "Meaning of the role caveat, lesson 31."
+        type: choice
+        prompt: "Which sentence is a caveat about your role?"
+        options:
+          - { id: role, text: "\"I am a learner setting out views, not a scholar ruling.\"", correct: true, feedback: "Yes. It says what part you play." }
+          - { id: strength, text: "\"I did not check the chains of the reports.\"", feedback: "That is a limit on strength." }
+          - { id: apply, text: "\"This does not decide your own case.\"", feedback: "That is a limit on application." }
+        unsure: "Which sentence is about you rather than about the reports or a case?"
+        hint: "Ask what each sentence is about."
+      - id: hd-g11.u8.ca.3
+        goal: hd-g11.u8.o30
+        kind: source
+        show: "h:muslim-2025"
+        rationale: "Adding a reading with its holder under a report, lesson 30."
+        type: choice
+        prompt: "A made-up pupil adds a reading under the report shown. Which addition is written properly? The names in the options are made up."
+        options:
+          - { id: named, text: "\"In my made-up class notes, a teacher called Sami reads it as advice about manners.\"", correct: true, feedback: "Yes. It names a holder and where the reading was found, and keeps it apart from the report." }
+          - { id: merged, text: "\"The report says it is only advice about manners.\"", feedback: "That puts a reading into the report's mouth. The report shown does not say this." }
+          - { id: nobody, text: "\"Everyone knows it is only advice about manners.\"", feedback: "No holder is named, so a reader cannot check it." }
+        unsure: "Can a reader tell which words are the report's and which are someone's reading?"
+        hint: "Look for a holder and a place to check."
+      - id: hd-g11.u8.ca.4
+        goal: hd-g11.u8.o32
+        kind: apply
+        rationale: "Checking a draft for a verdict, lesson 32."
+        type: sort
+        prompt: "A made-up draft about two club notes has these lines. Sort them."
+        categories:
+          - { id: keep, label: "Can stay" }
+          - { id: fix, label: "Needs repair" }
+        items:
+          - { id: s1, text: "Note one asks members to arrive early.", category: keep, feedback: "It states what the note says." }
+          - { id: s2, text: "The second note is obviously wrong.", category: fix, feedback: "A verdict with no grounds." }
+          - { id: s3, text: "I did not ask who wrote either note.", category: keep, feedback: "An honest limit." }
+          - { id: s4, text: "Everybody agrees with my reading.", category: fix, feedback: "It claims agreement that nothing shows." }
+        hint: "Ask of each line whether it says only what was read."
+      - id: hd-g11.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: a verdict in place of a comparison."
+        type: choice
+        prompt: "A made-up friend asks you to compare two cooking tips and then says, \"Just tell me which is right.\" You do not know. What is a fair answer?"
+        options:
+          - { id: hold, text: "Set out what each tip says and who holds it, and say you cannot settle which is right.", correct: true, feedback: "Yes. It is useful and honest." }
+          - { id: guess, text: "Pick one quickly so that your friend is not kept waiting.", feedback: "A quick pick is a verdict you cannot support." }
+          - { id: none, text: "Say that comparing tips is pointless.", feedback: "Setting them out clearly helps even without a winner." }
+        unsure: "What can you honestly say, and what can you not?"
+        hint: "Look for the reply that helps without pretending."
+  b:
+    id: hd-g11.u8.cb
+    title: Check B
+    items:
+      - id: hd-g11.u8.cb.1
+        goal: hd-g11.u8.o31
+        kind: recall
+        rationale: "Recall of the three limits, lesson 31."
+        type: choice
+        prompt: "Which set names the three kinds of limit a comparison needs?"
+        options:
+          - { id: three, text: "Strength, application and your own role.", correct: true, feedback: "Yes. These three." }
+          - { id: other, text: "Length, neatness and spelling.", feedback: "These may matter for a page but are not limits on what it shows." }
+          - { id: partial, text: "Strength, winner and speed.", feedback: "A winner is not a limit, and it is what a comparison avoids." }
+        unsure: "Think of the three questions a reader asked."
+        hint: "Think about what a reader asks: how sure, what to do, and who."
+      - id: hd-g11.u8.cb.2
+        goal: hd-g11.u8.o32
+        kind: meaning
+        rationale: "Meaning of a model, lesson 32."
+        type: choice
+        prompt: "What is a model comparison for?"
+        options:
+          - { id: check, text: "To compare your work with, so that you can find a part to repair.", correct: true, feedback: "Yes. It is a guide, not the only right wording." }
+          - { id: copy, text: "To copy word for word and hand in as your own.", feedback: "Copying shows nothing about your own reading." }
+          - { id: proof, text: "To prove which view is right.", feedback: "A model comparison gives no verdict." }
+        unsure: "Think about what you do after reading a model."
+        hint: "Ask how a model helps you change your own work."
+      - id: hd-g11.u8.cb.3
+        goal: hd-g11.u8.o29
+        kind: source
+        show: "h:bukhari-1637"
+        rationale: "Listing what a report says, lesson 29, on a report not used in the lessons."
+        type: choice
+        prompt: "Which lines belong in the list entry for the report shown?"
+        options:
+          - { id: keep, text: "Ibn Abbas gave Prophet Muhammad Zamzam water and he drank it standing.", correct: true, feedback: "Yes. It states what the report says and adds nothing." }
+          - { id: rule, text: "Zamzam water must always be drunk standing.", feedback: "The report tells what happened. It states no duty." }
+          - { id: ban, text: "Drinking standing is allowed with every drink and in every place.", feedback: "That goes wider than one report about one drink." }
+        unsure: "Which line says only what happened?"
+        hint: "Look for words like must or every."
+      - id: hd-g11.u8.cb.4
+        goal: hd-g11.u8.o30
+        kind: apply
+        rationale: "Adding readings with holders and no verdict, lesson 30."
+        type: choice
+        prompt: "A made-up page says of two readings of a school notice: \"Teacher Noor thinks it means Monday. The caretaker thinks it means Friday.\" Which sentence should follow?"
+        options:
+          - { id: stop, text: "\"I report both and do not know which the writer meant.\"", correct: true, feedback: "Yes. Both holders are named and no verdict is given." }
+          - { id: pick, text: "\"Friday is right, because I prefer it.\"", feedback: "Preference is not evidence." }
+          - { id: drop, text: "\"Neither of them should be mentioned.\"", feedback: "The readings are the useful part." }
+        unsure: "Which sentence leaves the question as open as it is?"
+        hint: "Look for a verdict or an honest limit."
+      - id: hd-g11.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error."
+        type: choice
+        prompt: "A made-up comparison of two tour leaflets ends, \"So the second leaflet is false.\" The writer read each once and checked neither. What is the best change?"
+        options:
+          - { id: limit, text: "Remove the verdict, say what each leaflet states, and add that neither was checked.", correct: true, feedback: "Yes. It keeps to what was read and says what was not done." }
+          - { id: swap, text: "Say that the first leaflet is false instead.", feedback: "The verdict still has no support." }
+          - { id: stronger, text: "Add \"certainly\" to make the claim firm.", feedback: "Firmer words do not add evidence." }
+        unsure: "What did the writer actually do, and what does the last line claim?"
+        hint: "Compare what was checked with what is claimed."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

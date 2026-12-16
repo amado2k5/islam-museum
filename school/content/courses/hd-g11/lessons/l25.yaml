@@ -1,0 +1,127 @@
+id: hd-g11.u7.l25
+unit: hd-g11.u7
+number: 25
+slug: asking-and-being-given
+title: Asking and being given
+question: How do asking and accepting differ?
+outcome:
+  id: hd-g11.u7.o25
+  can: compare a report about asking with a report about accepting and check the act before calling them a clash
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: act, term: act, plain: "something a person does, such as asking or accepting" }
+  - { id: clash, term: clash, plain: "two statements about the same thing that cannot both hold" }
+sources: ["h:bukhari-1472", "h:bukhari-1473"]
+
+steps:
+  - id: open
+    title: Two short lines
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up study group, Dalia says, "I read one report where a man ends up accepting nothing from anyone, and another where a man is told to take what he is given. So the two must disagree."
+
+          Her partner is not sure. He wants to know what each man was doing.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should be checked before anyone says that the two reports disagree?
+        options:
+          - { id: acts, text: "What each man did, and how each thing came to him.", correct: true, feedback: "Yes. Two reports can speak about different acts. You cannot call it a clash until you know the act and the situation." }
+          - { id: longer, text: "Which report is longer, because a longer report gives more detail.", feedback: "Length does not show whether two reports are about the same thing." }
+          - { id: newer, text: "Which report you read last, since it corrects the one before it.", feedback: "The order in which you read two reports tells you nothing about how they relate." }
+        unsure: "Suppose one man asked for something and the other did not. Would that matter?"
+        hint: "Think about what Dalia's partner wants to know."
+
+  - id: read
+    title: Read both reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1472"
+        teach: |
+          A report in Sahih al-Bukhari (number 1472), narrated by Hakim ibn Hizam, says that Hakim asked Prophet Muhammad more than once and was given. Prophet Muhammad then told him that whoever takes wealth without greed is blessed in it, and that the upper hand is better than the lower. The report goes on to say that Hakim afterwards would not accept anything from anyone.
+      - type: source
+        ref: "h:bukhari-1473"
+        teach: |
+          A report in Sahih al-Bukhari (number 1473), narrated by Umar ibn al-Khattab, says that Prophet Muhammad gave Umar something, and Umar suggested someone poorer. Prophet Muhammad told him to take it. What comes to you without asking or craving, take it. What does not come, do not chase it.
+      - type: gloss
+        term: act
+      - type: gloss
+        term: clash
+      - type: text
+        text: |
+          The first report starts with Hakim *asking*, more than once. The second starts with a gift that Umar did not ask for. Both speak about wanting: one of greed, the other of craving and chasing.
+      - type: example
+        title: A worked example
+        setup: "Two made-up notes at a school garden. Note A: \"Do not keep asking others for their seeds.\" Note B: \"If a neighbour hands you spare seeds, accept them.\""
+        moves:
+          - { label: Act in A, text: "Asking again and again." }
+          - { label: Act in B, text: "Accepting what someone offers." }
+          - { label: Result, text: "One person can follow both notes. They are about different acts, so they do not clash." }
+
+  - id: try
+    title: Which report says it?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Put each detail under the report that holds it.
+        categories:
+          - { id: hakim, label: "Report 1472 (Hakim)" }
+          - { id: umar, label: "Report 1473 (Umar)" }
+        items:
+          - { id: s1, text: "A man asked more than once and was given.", category: hakim, feedback: "This is the start of Hakim's report." }
+          - { id: s2, text: "A man who was given something suggested a poorer person.", category: umar, feedback: "Umar made this suggestion and was told to take it." }
+          - { id: s3, text: "The upper hand is better than the lower.", category: hakim, feedback: "These words are in the report about Hakim." }
+          - { id: s4, text: "Do not chase what does not come to you.", category: umar, feedback: "This is part of what Umar was told." }
+          - { id: s5, text: "Afterwards, the man would not accept anything from anyone.", category: hakim, feedback: "The report says this about Hakim. It is what he did, not a command to everyone." }
+        hint: "Ask of each line: did the man ask first, or was something given to him unasked?"
+
+  - id: repair
+    title: What Hakim did and what everyone must do
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Hakim's later refusal is something the report says he did. The report does not say that every person must refuse gifts. Keep what a person did apart from what the words ask of others.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up reading club has two lines on its wall: \"Take the free bookmark when it is offered\" and \"Do not keep asking for more bookmarks.\" A member says they clash. What is the best reply?"
+        options:
+          - { id: two, text: "They are about two different acts, accepting an offer and asking for more, so both can be followed.", correct: true, feedback: "Yes. You can take one that is offered and still not ask for more." }
+          - { id: drop, text: "They clash because both are about bookmarks, so one line should be removed.", feedback: "Sharing a subject is not enough for a clash. Look at what each line asks a person to do." }
+          - { id: stronger, text: "The line about asking is stronger, so members should refuse offered bookmarks too.", feedback: "That stretches one line until it cancels the other. The line about asking says nothing about offers." }
+        reason:
+          prompt: What did you check first?
+          options:
+            - { id: act, text: "The act that each line speaks about.", correct: true, feedback: "Right. The act comes before any talk of a clash." }
+            - { id: order, text: "Which line was put on the wall first.", feedback: "The order of the lines does not show what they ask." }
+        unsure: "Could one member obey both lines on the same afternoon?"
+        hint: "Name what a member does in each line."
+        retry:
+          prompt: "Another one. A made-up choir has two lines: \"Accept help that a member offers\" and \"Do not pester members to help you.\" What fits?"
+          options:
+            - { id: both, text: "One is about receiving an offer and one about pressing for help, so both can stand.", correct: true, feedback: "Yes. The acts differ." }
+            - { id: clash, text: "They contradict each other, because each one mentions help.", feedback: "The same word does not mean the same act." }
+            - { id: never, text: "Nobody in the choir may ever ask for help.", feedback: "The second line is about pestering. It does not forbid asking." }
+
+recall:
+  - { id: hd-g11.u7.l25.r1, q: "What are the two different starting points of reports 1472 and 1473?", a: "In 1472 Hakim asked and was given. In 1473 Umar was given something he had not asked for." }
+  - { id: hd-g11.u7.l25.r2, q: "What should you check before calling two reports a clash?", a: "Whether they speak about the same act, the same person and the same situation." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns, 1472 and 1473. Under each, write who received, how it came, and what was said. Then write one sentence on whether the acts are the same.

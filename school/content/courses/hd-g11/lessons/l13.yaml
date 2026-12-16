@@ -1,0 +1,134 @@
+id: hd-g11.u4.l13
+unit: hd-g11.u4
+number: 13
+slug: what-the-drinking-reports-say
+title: Standing and drinking
+question: "What do the reports say?"
+outcome:
+  id: hd-g11.u4.o1
+  can: set out the reports that discourage drinking while standing and the reports of it being done
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: discourage, term: discourage, plain: "to advise against doing something" }
+  - { id: added-remark, term: added remark, plain: "a comment from someone who passed a report on" }
+sources: ["h:muslim-2024", "h:muslim-2025", "h:bukhari-1637", "h:bukhari-5615"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a fictional youth club in Larkfield, two pupils make cards about drinking. Card one says drinking while standing was discouraged. Card two says Prophet Muhammad drank standing. Each pupil thinks the other card must be wrong.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should they do first?
+        options:
+          - id: read
+            text: Read every report named on both cards before deciding anything.
+            correct: true
+            feedback: "Yes. You cannot compare reports you have not read."
+          - id: drop
+            text: Throw away the card that was made second.
+            feedback: "The order the cards were made says nothing about the reports."
+          - id: vote
+            text: Ask the group which card they prefer.
+            feedback: "A vote does not show what the reports say."
+        unsure: "What would you need in front of you to compare two claims?"
+        hint: "Think about where the claims come from."
+
+  - id: read
+    title: Four reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-2024"
+        teach: |
+          A report in Sahih Muslim (number 2024), narrated by Anas ibn Malik, says that Prophet Muhammad discouraged drinking while standing.
+      - type: source
+        ref: "h:muslim-2025"
+        teach: |
+          A report in Sahih Muslim (number 2025), narrated by Abu Said al-Khudri, says that Prophet Muhammad warned against drinking while standing.
+      - type: source
+        ref: "h:bukhari-1637"
+        teach: |
+          A report in Sahih al-Bukhari (number 1637), narrated by Ibn Abbas, says that Ibn Abbas gave Prophet Muhammad Zamzam water and he drank it standing. A later passer-on adds that Ikrimah swore he was on a camel that day.
+      - type: source
+        ref: "h:bukhari-5615"
+        teach: |
+          A report in Sahih al-Bukhari (number 5615), from al-Nazzal about Ali ibn Abi Talib, says that Ali drank water standing, said that some people dislike this, and said he had seen Prophet Muhammad do as he had done.
+      - type: gloss
+        term: discourage
+      - type: gloss
+        term: added-remark
+      - type: text
+        text: |
+          Two reports discourage or warn. Two speak of drinking while standing. The added remark in number 1637 is not the same as Ibn Abbas's own report, so keep the two apart. None of this yet says how scholars fit them together.
+
+          Notice also the narrators. Two reports of warning come from Anas ibn Malik and Abu Said al-Khudri. The reports of drinking while standing are told through Ibn Abbas and through an account of Ali. Writing the narrator beside each number helps a reader check which report says what.
+      - type: example
+        title: A worked example
+        setup: "A fictional card says: \"Ali said that everyone dislikes drinking standing.\""
+        moves:
+          - { label: Read the report, text: "Number 5615 says some people dislike it." }
+          - { label: Fix the word, text: "Change everyone to some people." }
+          - { label: Keep the rest, text: "Ali also said he had seen Prophet Muhammad do as he had done." }
+
+  - id: try
+    title: Sort the four
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sides
+        evidence: guided
+        prompt: What does each statement report?
+        categories:
+          - { id: against, label: Discourages or warns }
+          - { id: done, label: Tells of drinking while standing }
+        items:
+          - { id: a, text: "Muslim 2024", category: against, feedback: "Anas ibn Malik reports discouragement." }
+          - { id: b, text: "Muslim 2025", category: against, feedback: "Abu Said al-Khudri reports a warning." }
+          - { id: c, text: "Bukhari 1637", category: done, feedback: "Ibn Abbas reports Prophet Muhammad drinking Zamzam standing." }
+          - { id: d, text: "Bukhari 5615", category: done, feedback: "Ali drank standing and referred to what he had seen." }
+        hint: "For each number, ask what the report says happened or was said."
+
+  - id: use
+    title: Try another card
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A new fictional card says, "The reports only discourage." Which reply is best?
+        options:
+          - id: both
+            text: There are also reports of drinking while standing, so both kinds should be shown.
+            correct: true
+            feedback: "Yes. A fair card shows both kinds before any explanation."
+          - id: only
+            text: That is right, because a warning cancels any report of doing it.
+            feedback: "That is a way of reading, and you have not yet read who holds it. First show all the reports."
+          - id: none
+            text: The reports of standing are just the club's idea.
+            feedback: "Two of the reports you read, in Sahih al-Bukhari, tell of it."
+        unsure: "Count the two kinds of report you read."
+        hint: "Which reports would a reader miss if only the warnings were shown?"
+        retry:
+          prompt: "A new example. A pupil writes, \"Ikrimah's oath proves Ibn Abbas was wrong.\" What do you say?"
+          options:
+            - { id: apart, text: "The oath is an added remark. Show it separately and do not decide from it that the report is wrong.", correct: true, feedback: "Yes. Keep the layers apart and do not grade the report yourself." }
+            - { id: accept, text: "Agree, because a later remark always replaces the report.", feedback: "Nothing you read says that. A pupil does not decide which wins." }
+            - { id: delete, text: "Remove the oath from the card, because it is confusing.", feedback: "Removing it hides part of what was read. Label it instead." }
+
+recall:
+  - { id: hd-g11.u4.l13.r1, q: "Which two reports discourage or warn against drinking while standing?", a: "Sahih Muslim 2024 (Anas ibn Malik) and 2025 (Abu Said al-Khudri)." }
+  - { id: hd-g11.u4.l13.r2, q: "What did Ali say he had seen?", a: "Prophet Muhammad doing as he had done, drinking while standing (Sahih al-Bukhari 5615)." }
+paper:
+  title: Without a screen
+  text: |
+    Make four small cards, one for each report number. On each, write the narrator and one line in your own words. Lay the warnings on the left and the reports of standing on the right. Put the added remark about the camel on its own slip next to number 1637.

@@ -1,0 +1,128 @@
+id: hd-g11.u3.l12
+unit: hd-g11.u3
+number: 12
+slug: a-question-about-a-real-trip
+title: A question about one trip
+question: "What would you tell someone asking about their own trip?"
+outcome:
+  id: hd-g11.u3.o4
+  can: say what study can offer and refer a real case to a qualified scholar and a doctor
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ruling, term: ruling, plain: "a judgement about what someone should do in their own case" }
+  - { id: refer, term: refer, plain: "to send a question to the right person" }
+sources: ["h:bukhari-1943"]
+
+steps:
+  - id: open
+    title: Nadia asks
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a fictional story, Nadia's cousin Yara will travel next week. Yara asks, "You studied reports about fasting on a journey. Should I fast on my trip?" Nadia has read three reports and some views.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most careful first answer?
+        options:
+          - id: refer
+            text: Nadia can share what she studied and point Yara to a qualified scholar and, for health, a doctor.
+            correct: true
+            feedback: "Yes. Study helps Yara ask a better question, but it does not decide her case."
+          - id: decide
+            text: Nadia should pick the majority view and tell Yara to follow it.
+            feedback: "A list of views is not a judgement about Yara's case. Nadia does not know enough to decide it."
+          - id: silent
+            text: Nadia should say nothing about what she read.
+            feedback: "Sharing what was read, with names and limits, can help. The problem is turning it into a decision."
+        unsure: "What does Nadia know about Yara's trip and health?"
+        hint: "Ask what is in Nadia's notes, and what is not."
+
+  - id: read
+    title: A question and an answer
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1943"
+        teach: |
+          A report in Sahih al-Bukhari (number 1943), narrated by Aishah, says that Hamzah ibn Amr, who fasted often, asked whether to fast while travelling. Prophet Muhammad told him to fast if he wished and not to fast if he wished.
+        applies: |
+          Hamzah asked about himself, and the answer was given to him. This lesson does not turn it into advice for a particular person today.
+      - type: gloss
+        term: ruling
+      - type: gloss
+        term: refer
+      - type: text
+        text: |
+          Study can tell Yara what the reports say and which scholars held which views. It cannot tell her what to do. Her case may include things nobody has told Nadia, such as her health or the kind of journey. A qualified scholar can ask about these. A doctor can answer health questions.
+
+          Sending a question on is a sign of care. It shows that Nadia knows what her reading covered and what it did not. She can still help Yara prepare by writing down the reports and views she read, with their sources, so that Yara can show them to the scholar.
+      - type: example
+        title: A worked example
+        setup: "Yara asks, \"Can you tell me if I should fast?\""
+        moves:
+          - { label: Share what you read, text: "I read a report where a man was given a choice. Scholars also held different views." }
+          - { label: Say the limit, text: "I cannot decide your case." }
+          - { label: Refer, text: "Please ask a qualified scholar, and a doctor about health." }
+      - type: safety
+        title: Feeling unwell
+        text: |
+          If someone feels very unwell, tell a trusted adult straight away. If they do not help, tell another. If someone is in immediate danger, contact local emergency services when it is safe to do so. You do not need proof first, and no lesson is a reason to wait.
+
+  - id: try
+    title: Study, or decide
+    minutes: 5
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Which sentences share study, and which decide someone's case?
+        categories:
+          - { id: study, label: Shares what was studied }
+          - { id: decide, label: Decides the person's case }
+        items:
+          - { id: a, text: "Ibn Hajar records more than one view on this.", category: study, feedback: "It reports what was read and leaves Yara's case open." }
+          - { id: b, text: "You must not fast on your trip.", category: decide, feedback: "This tells Yara what to do in her own case." }
+          - { id: c, text: "In one report a man was told he could fast or not as he wished.", category: study, feedback: "It retells the report about Hamzah." }
+          - { id: d, text: "Your trip is short, so go ahead and fast.", category: decide, feedback: "It decides from facts about her trip, which only a scholar should weigh." }
+        hint: "Ask whether the sentence tells Yara about sources or tells her what to do."
+
+  - id: use
+    title: Try a new request
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional older friend messages, "I am flying abroad and I feel weak. Based on your lessons, should I fast?" What is the best reply?
+        options:
+          - id: both
+            text: "I cannot decide this. Please speak to a doctor about feeling weak, and ask a qualified scholar. I can tell you what I studied if that helps."
+            correct: true
+            feedback: "Yes. It puts health first, refers the question and offers study without a verdict."
+          - id: report
+            text: "The report about Hamzah gave a choice, so you may do either."
+            feedback: "That applies a report to a real case, with a health worry, without a qualified person."
+          - id: hardship
+            text: "Commentators tie one saying to hardship, so you should break your fast."
+            feedback: "A commentary is not a judgement about this friend. Feeling weak also needs a doctor."
+        unsure: "Which part of the message is about health, and who can answer it?"
+        hint: "Ask what a lesson can and cannot know about this person."
+        retry:
+          prompt: "A new example. A fictional classmate asks you to settle whether their relative's trip allows breaking a fast. What do you do?"
+          options:
+            - { id: send, text: "Say what you studied and suggest the relative asks a qualified scholar themselves.", correct: true, feedback: "Yes. The case belongs with someone who can ask about it." }
+            - { id: decide, text: "Decide for them using the majority view.", feedback: "You would be giving a ruling from a list of views." }
+            - { id: ask, text: "Ask the classmate for private details and decide after that.", feedback: "Collecting details does not make you the person to decide." }
+
+recall:
+  - { id: hd-g11.u3.l12.r1, q: "What can study offer someone with a real question about their own trip?", a: "What the reports say and who held which views, with sources. It cannot decide the case." }
+  - { id: hd-g11.u3.l12.r2, q: "Who should a real question about fasting and health go to?", a: "A qualified scholar, and a doctor for health." }
+paper:
+  title: Without a screen
+  text: |
+    Write a three-line reply to a fictional friend who asks whether to fast on a journey. Line one shares what you studied. Line two states your limit. Line three names whom to ask. Check: no line tells the friend what to do about the fast.

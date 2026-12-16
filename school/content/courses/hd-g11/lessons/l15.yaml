@@ -1,0 +1,133 @@
+id: hd-g11.u4.l15
+unit: hd-g11.u4
+number: 15
+slug: other-ways-to-read-them
+title: Other approaches
+question: "What other readings were offered?"
+outcome:
+  id: hd-g11.u4.o3
+  can: match approaches to the two kinds of report with the scholars named for them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: approach, term: approach, plain: "a way of dealing with a question" }
+  - { id: abrogation, term: abrogation, plain: "the view that a later instruction replaced an earlier one" }
+sources: ["w:fath-al-bari"]
+
+steps:
+  - id: open
+    title: One answer or several
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional pupil, Tariq, writes: "Al-Nawawi read it as mild dislike, so that is the only way anyone read it." His study partner asks him to check another commentary.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might another commentary show?
+        options:
+          - id: many
+            text: Several approaches, with names attached to them.
+            correct: true
+            feedback: "Yes. You will now see what Ibn Hajar records."
+          - id: same
+            text: Only the same sentence as al-Nawawi's.
+            feedback: "A second commentary may list more than one approach. Read it."
+          - id: nothing
+            text: Nothing about these reports at all.
+            feedback: "Fath al-Bari does discuss them."
+        unsure: "Does one commentator speak for all scholars?"
+        hint: "Think about what a second commentary could add."
+
+  - id: read
+    title: What Ibn Hajar records
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "w:fath-al-bari"
+        teach: |
+          Ibn Hajar (Fath al-Bari, volume 10, pages 82 to 84) records several approaches to the reports on drinking while standing. He judges the reading of mild dislike, held by al-Khattabi, Ibn Battal and others, to be the best.
+        applies: |
+          His judgement is his own. This lesson reports it and does not add a verdict. Al-Nawawi, in his commentary on Sahih Muslim, also reads the warning as mild dislike.
+      - type: compare
+        title: Approaches Ibn Hajar records
+        columns: [Approach, Names given]
+        rows:
+          - { label: Prefer, cells: ["Give priority to the reports of permission.", "al-Athram"] }
+          - { label: Replace, cells: ["The warning was replaced by permission.", "al-Athram, Ibn Shahin"] }
+          - { label: Reverse, cells: ["The other way round: the warning is the later one.", "Ibn Hazm"] }
+          - { label: Reread, cells: ["Read standing differently, as walking, or link it to not saying God's name.", "al-Tahawi"] }
+          - { label: Mild dislike, cells: ["Advised against, not forbidden.", "al-Khattabi, Ibn Battal and others"] }
+      - type: gloss
+        term: approach
+      - type: gloss
+        term: abrogation
+      - type: text
+        text: |
+          The approaches work in different ways. One gives priority to one group of reports. One says that a later instruction replaced an earlier one. One asks what the word standing means. One keeps both reports and reads the warning as gentle advice. Some names appear near more than one approach, and two readers can use the idea of replacement in opposite directions. Ibn Hajar also answers Qadi Iyad, who had questioned the reports that warn. Ibn Hajar's page is therefore useful even to a reader who does not accept every approach: it shows what was argued, and it also shows who argued it. So the second commentary shows a discussion, not one voice. A reader should report it as that.
+      - type: example
+        title: A worked example
+        setup: "A fictional note says: \"Scholars think one instruction replaced the other.\""
+        moves:
+          - { label: Name who, text: "Ibn Hajar names al-Athram and Ibn Shahin for replacement of the warning." }
+          - { label: Show the reverse, text: "Ibn Hazm argues the opposite direction." }
+          - { label: Show the rest, text: "Other approaches exist, including mild dislike." }
+
+  - id: try
+    title: Match the names
+    minutes: 5
+    blocks:
+      - type: sort
+        id: names
+        evidence: guided
+        prompt: Which approach is each scholar named with?
+        categories:
+          - { id: replace, label: "One instruction replaced the other" }
+          - { id: reread, label: Read the wording differently }
+          - { id: mild, label: Mild dislike }
+        items:
+          - { id: a, text: "Ibn Shahin", category: replace, feedback: "Ibn Shahin is named for replacement of the warning." }
+          - { id: b, text: "Ibn Hazm", category: replace, feedback: "Ibn Hazm argues replacement in the reverse direction." }
+          - { id: c, text: "Al-Tahawi", category: reread, feedback: "He is named with reading the standing differently." }
+          - { id: d, text: "Al-Khattabi", category: mild, feedback: "He is named for mild dislike." }
+          - { id: e, text: "Ibn Battal", category: mild, feedback: "He is named for mild dislike." }
+        hint: "Find each name in the table and read its row."
+
+  - id: use
+    title: Report a discussion
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Tariq rewrites his sentence. Which one is most faithful?
+        options:
+          - id: fair
+            text: "Ibn Hajar records several approaches and judges mild dislike best."
+            correct: true
+            feedback: "Yes. It keeps both the range and his own judgement, in his name."
+          - id: only
+            text: "Every scholar read the reports as mild dislike."
+            feedback: "Ibn Hajar records other approaches too."
+          - id: mine
+            text: "Replacement is the right answer, because it is simplest."
+            feedback: "This is your own verdict. Report who holds what, not which you like."
+        unsure: "Does your sentence show that there was more than one approach?"
+        hint: "Look for the sentence that keeps the names and the range."
+        retry:
+          prompt: "A new example. A fictional summary says, \"Ibn Hazm agrees with Ibn Shahin.\" What is wrong?"
+          options:
+            - { id: opposite, text: "Both discuss replacement, but Ibn Hazm argues the reverse direction.", correct: true, feedback: "Yes. The same idea can point two ways." }
+            - { id: right, text: "Nothing is wrong, since both speak of replacement.", feedback: "Sharing an idea is not the same as agreeing on which instruction came later." }
+            - { id: not, text: "Ibn Hazm has nothing to do with these reports.", feedback: "Ibn Hajar mentions him in this discussion." }
+
+recall:
+  - { id: hd-g11.u4.l15.r1, q: "Name two approaches Ibn Hajar records besides mild dislike.", a: "For example, preferring the permission reports, or saying that one instruction replaced the other, or reading standing differently." }
+  - { id: hd-g11.u4.l15.r2, q: "Which approach does Ibn Hajar judge best?", a: "Mild dislike, held by al-Khattabi, Ibn Battal and others. It is his judgement." }
+paper:
+  title: Without a screen
+  text: |
+    Draw five boxes and title each with one approach from the table. Write the names that belong in each. Then add one note in the margin: "Ibn Hajar judges mild dislike best". Check: Ibn Hazm's box shows the reverse direction, and no box is ticked as the answer.

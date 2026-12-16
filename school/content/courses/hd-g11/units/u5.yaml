@@ -1,0 +1,237 @@
+id: hd-g11.u5
+number: 5
+slug: unit-5
+title: Writing the reports down
+question: Was writing forbidden or asked for?
+intro: |
+  One report tells people not to write. Others mention writing, asked for or done. You read them side by side, meet the readings that two commentators set out, and learn what one report alone cannot show.
+lessons: [hd-g11.u5.l17, hd-g11.u5.l18, hd-g11.u5.l19, hd-g11.u5.l20]
+likely_error: "Proving that nothing was written from one report."
+repair: "Read all the reports on the matter and name the readings, with whoever gives each one."
+summary_points:
+  - "Muslim 3004 tells them not to write from Prophet Muhammad other than the Qur'an, and to narrate from him."
+  - "Bukhari 113 and 2434 mention writing: Abdullah ibn Amr wrote, and Prophet Muhammad told them to write for Abu Shah."
+  - "Al-Nawawi passes on early disagreement followed by consensus that writing is allowed, and sets out readings of the ban."
+  - "Ibn Hajar judges abrogation nearest, and records that some held the report is Abu Said's own saying."
+  - "A large claim from one report needs testing against the others."
+key_visual: hd-g11-u5-two-sides
+handout:
+  title: The writing question on one page
+  task: |
+    Make two columns headed "Reports" and "Explanations". In the first, write one line for each of Muslim 3004, Bukhari 113 and Bukhari 2434. In the second, write the readings, each with a name in front. Finish with one sentence saying what this page does not settle.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g11.u5.inv
+  title: A timeline of claims
+  minutes: 30
+  brief: "You build a timeline that marks each claim as report or explanation, and says where the order is not known."
+  steps:
+    - id: mark
+      title: Report or explanation?
+      minutes: 10
+      blocks:
+        - type: sort
+          id: kind
+          evidence: guided
+          prompt: Mark each claim as part of a report or as an explanation.
+          categories:
+            - { id: rep, label: Report }
+            - { id: exp, label: Explanation }
+          items:
+            - { id: s1, text: "Abu Shah asks for the speech to be written.", category: rep, feedback: "This is told in Bukhari 2434." }
+            - { id: s2, text: "Do not write from me other than the Qur'an.", category: rep, feedback: "This is told in Muslim 3004." }
+            - { id: s3, text: "The ban concerned writing both on one sheet.", category: exp, feedback: "A reading set out by a commentator." }
+            - { id: s4, text: "Abrogation is the nearest answer.", category: exp, feedback: "Ibn Hajar's judgement." }
+            - { id: s5, text: "Abdullah ibn Amr used to write.", category: rep, feedback: "Abu Hurayrah says so in Bukhari 113." }
+          hint: "Ask: is this what a narrator tells, or what a later writer says about it?"
+    - id: order
+      title: Put them in time
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            Three cards carry dates you may use. Card one: the events in the reports belong to the time of Prophet Muhammad and his Companions. Card two: al-Nawawi, the commentator on Sahih Muslim, died in 1277 CE. Card three: Ibn Hajar, the commentator on Sahih al-Bukhari, died in 1449 CE. No card says whether Muslim 3004 came before or after Abu Shah asked.
+        - type: order
+          id: when
+          evidence: guided
+          prompt: Order the three layers from earliest to latest.
+          items:
+            - { id: hajar, text: "Ibn Hajar's explanation" }
+            - { id: events, text: "The events told in the reports" }
+            - { id: nawawi, text: "Al-Nawawi's explanation" }
+          orders:
+            - [events, nawawi, hajar]
+          why: "The events come from the time of Prophet Muhammad and his Companions. Al-Nawawi died in 1277 CE and Ibn Hajar in 1449 CE, so Ibn Hajar wrote after al-Nawawi."
+          hint: "Use the dates on the cards, and which people lived at the time of the events."
+        - type: choice
+          id: unknown
+          evidence: guided
+          prompt: Where do the two reports, Muslim 3004 and Bukhari 2434, go on your timeline?
+          options:
+            - id: side
+              text: Side by side, with a note that the cards do not give their order.
+              correct: true
+              feedback: "Yes. Ideas about abrogation are readings; the cards themselves give no order."
+            - id: first
+              text: The ban first, as a fact.
+              feedback: "A commentator may argue it, but the cards do not show it as fact."
+            - id: second
+              text: The writing first, as a fact.
+              feedback: "No card shows this."
+          unsure: "What did the last card say?"
+          hint: "Mark only what the cards give you."
+    - id: write
+      title: Write your timeline
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: line
+          prompt: "Write your timeline on paper, then add one sentence about what you cannot tell."
+          model: |
+            Reports from the time of Prophet Muhammad and his Companions: Muslim 3004 tells them not to write other than the Qur'an; Bukhari 2434 tells of Abu Shah; Bukhari 113 says Abdullah ibn Amr wrote. Later explanations: al-Nawawi sets out readings, and Ibn Hajar judges abrogation nearest. I cannot tell from my cards which report came first.
+          criteria:
+            - "Each claim is marked report or explanation."
+            - "Every explanation has a name."
+            - "It says what the cards do not show."
+  product: "A timeline of claims, each marked as report or explanation."
+  self_check:
+    - "I did not put two reports in an order the cards do not give."
+    - "Every reading on my timeline has its author."
+    - "I kept the report about not writing and the reports that mention writing."
+  paper: "Copy the five claims and three date cards onto strips, then lay them out on a sheet with two rows, one for reports and one for explanations."
+checks:
+  a:
+    id: hd-g11.u5.ca
+    title: Check A
+    items:
+      - id: hd-g11.u5.ca.1
+        goal: hd-g11.u5.o1
+        kind: recall
+        rationale: "Recall of the three reports from lesson 17."
+        type: choice
+        prompt: "Which of these is told in one of the reports about writing?"
+        options:
+          - { id: shah, text: "A man asked for words to be written for him, and Prophet Muhammad agreed.", correct: true, feedback: "Yes. That is the end of Bukhari 2434." }
+          - { id: burn, text: "Every Companion kept a full book of reports.", feedback: "No report read in this unit says this. One names a single writer." }
+          - { id: ban, text: "Passing on reports aloud was forbidden.", feedback: "Muslim 3004 tells them to narrate from him." }
+        unsure: "Think of the three reports one at a time."
+        hint: "Which option is about one man's request?"
+      - id: hd-g11.u5.ca.2
+        goal: hd-g11.u5.o2
+        kind: meaning
+        rationale: "Meaning of abrogation from lesson 18."
+        type: choice
+        prompt: "What does it mean to say that a ban was abrogated?"
+        options:
+          - { id: later, text: "A later instruction replaced it.", correct: true, feedback: "Yes. That is what abrogation means." }
+          - { id: fake, text: "The report about it was false.", feedback: "Abrogation is about which instruction applies later. It does not call a report false." }
+          - { id: sheet, text: "It was only about one sheet.", feedback: "That is a different reading." }
+        unsure: "Which idea has two instructions, one after the other?"
+        hint: "Think about what happens to an earlier instruction."
+      - id: hd-g11.u5.ca.3
+        goal: hd-g11.u5.o4
+        kind: source
+        show: "h:bukhari-113"
+        rationale: "Source use from lesson 20: what one report supports."
+        type: choice
+        prompt: "Which claim does the report shown support?"
+        options:
+          - { id: two, text: "One Companion wrote reports down, and another did not.", correct: true, feedback: "Yes. It names Abdullah ibn Amr as writing and Abu Hurayrah as not." }
+          - { id: all, text: "All Companions wrote reports down.", feedback: "Only one is said to write." }
+          - { id: never, text: "No Companion ever wrote a report.", feedback: "The report says one did." }
+        unsure: "Look at the two names in the report."
+        hint: "Count who is said to write."
+      - id: hd-g11.u5.ca.4
+        goal: hd-g11.u5.o3
+        kind: apply
+        rationale: "Applies lesson 19: a preference stays with its owner."
+        type: choice
+        prompt: "A summary says, \"It is settled that abrogation explains everything.\" What is the fair correction?"
+        options:
+          - { id: his, text: "Ibn Hajar judges abrogation the nearest answer, and records another view as well.", correct: true, feedback: "Yes. It is his judgement, with another view recorded." }
+          - { id: none, text: "No commentator mentions abrogation.", feedback: "Both commentaries discuss it." }
+          - { id: flip, text: "Ibn Hajar rejects abrogation.", feedback: "He judges it nearest." }
+        unsure: "Whose judgement is it?"
+        hint: "A judgement belongs to a person."
+      - id: hd-g11.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error."
+        type: choice
+        prompt: "An article quotes one report saying a certain act was once stopped, and concludes it never happened afterwards. What should you ask first?"
+        options:
+          - { id: others, text: "Do other reports mention it happening or being allowed?", correct: true, feedback: "Yes. One report cannot show \"never afterwards\" on its own." }
+          - { id: length, text: "Is the quoted report the longest one?", feedback: "Length does not decide this." }
+          - { id: popular, text: "How many people agree with the article?", feedback: "Agreement among readers is not support." }
+        unsure: "Which part of the conclusion goes further than the report?"
+        hint: "Look for what the article did not read."
+  b:
+    id: hd-g11.u5.cb
+    title: Check B
+    items:
+      - id: hd-g11.u5.cb.1
+        goal: hd-g11.u5.o2
+        kind: recall
+        rationale: "Recall of al-Nawawi's account from lesson 18."
+        type: choice
+        prompt: "What does al-Nawawi pass on from Qadi Iyad about writing?"
+        options:
+          - { id: cons, text: "Early disagreement, followed by consensus that it is allowed.", correct: true, feedback: "Yes." }
+          - { id: ban, text: "Agreement from the start that it is forbidden.", feedback: "He passes on that there was disagreement and then agreement that it is allowed." }
+          - { id: open, text: "A disagreement that never ended.", feedback: "He passes on that consensus followed." }
+        unsure: "Think of the order: first one thing, then another."
+        hint: "Two stages are described."
+      - id: hd-g11.u5.cb.2
+        goal: hd-g11.u5.o3
+        kind: meaning
+        rationale: "Meaning of a Companion's own saying from lesson 19."
+        type: choice
+        prompt: "Some held that a report is a Companion's own saying. What does that mean?"
+        options:
+          - { id: his, text: "The words are the Companion's, not words he reports from Prophet Muhammad.", correct: true, feedback: "Yes." }
+          - { id: false, text: "The Companion made up words and gave them to Prophet Muhammad.", feedback: "The view is about whose words they are. It makes no charge of inventing." }
+          - { id: book, text: "The words were never put in any collection.", feedback: "The report is in Sahih Muslim." }
+        unsure: "Whose words are they, on that view?"
+        hint: "Focus on who is the speaker."
+      - id: hd-g11.u5.cb.3
+        goal: hd-g11.u5.o1
+        kind: source
+        show: "h:muslim-3004"
+        rationale: "Source use from lesson 17: keeping both halves."
+        type: choice
+        prompt: "Which retelling of the report shown keeps what it says?"
+        options:
+          - { id: both, text: "Do not write other than the Qur'an, erase what was written, but narrate from him, with a warning against lying about him.", correct: true, feedback: "Yes. It keeps every part." }
+          - { id: half, text: "Do not write or pass on anything from him.", feedback: "It drops the instruction to narrate." }
+          - { id: swap, text: "Write everything from him, including the Qur'an.", feedback: "This reverses the instruction." }
+        unsure: "Read the report's parts in order."
+        hint: "Check for an instruction to narrate."
+      - id: hd-g11.u5.cb.4
+        goal: hd-g11.u5.o4
+        kind: apply
+        rationale: "Applies lesson 20: testing claims from reports."
+        type: sort
+        prompt: "A forum post makes four claims about the reports on writing. Sort them."
+        categories:
+          - { id: ok, label: "Supported by the reports" }
+          - { id: far, label: "Goes further" }
+        items:
+          - { id: p1, text: "\"One report tells people not to write other than the Qur'an.\"", category: ok, feedback: "Muslim 3004 says this." }
+          - { id: p2, text: "\"Nothing was ever written by anyone.\"", category: far, feedback: "Other reports mention writing." }
+          - { id: p3, text: "\"Someone asked for writing and it was agreed.\"", category: ok, feedback: "Bukhari 2434 says this." }
+          - { id: p4, text: "\"All scholars call one reason the only true one.\"", category: far, feedback: "Several readings are set out." }
+        hint: "Look for words like \"all\", \"nothing\" or \"only\"."
+      - id: hd-g11.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new setting."
+        type: choice
+        prompt: "A museum label says, \"One report shows that no one in that age kept notes of any kind.\" Which response is best?"
+        options:
+          - { id: read, text: "Read the other reports on writing and see whether any mention someone who wrote.", correct: true, feedback: "Yes. A broad claim needs the other reports." }
+          - { id: accept, text: "Accept it because a museum wrote it.", feedback: "Who prints a claim does not show its support." }
+          - { id: deny, text: "Say every report about writing is false.", feedback: "Nothing shows that." }
+        unsure: "How wide is the label's claim?"
+        hint: "Ask what else could be read."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

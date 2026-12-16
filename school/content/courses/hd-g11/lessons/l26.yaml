@@ -1,0 +1,134 @@
+id: hd-g11.u7.l26
+unit: hd-g11.u7
+number: 26
+slug: what-the-commentators-said
+title: What the commentators said
+question: What did the commentators say about accepting?
+outcome:
+  id: hd-g11.u7.o26
+  can: attribute each statement about accepting to the right commentator and say where scholars differ
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: attribute, term: attribute, plain: "to say who holds or said something" }
+  - { id: majority, term: majority, plain: "most of the scholars being counted, not all of them" }
+  - { id: recommended, term: recommended, plain: "thought good to do, but not required" }
+sources: ["h:bukhari-1473", "w:al-minhaj-nawawi", "w:fath-al-bari"]
+
+steps:
+  - id: open
+    title: Who said it?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up notebook, Imran has written, "You should always accept a gift." He has not written who says so. His friend asks, "Is that the report, a scholar, or you?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Imran's line need most?
+        options:
+          - { id: name, text: "A name for who says it, and exactly what they say.", correct: true, feedback: "Yes. A reader needs to know whose statement it is before weighing it." }
+          - { id: bold, text: "A firmer tone, so that the reader does not doubt it.", feedback: "A firm tone does not show where a statement comes from." }
+          - { id: more, text: "Several more gifts as examples.", feedback: "Examples do not tell the reader who holds the view." }
+        unsure: "If the line is wrong, who could you go back and ask?"
+        hint: "Listen to the friend's question."
+
+  - id: read
+    title: Two commentaries
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1473"
+        teach: |
+          A report in Sahih al-Bukhari (number 1473), narrated by Umar ibn al-Khattab, says that when Prophet Muhammad gave Umar something and Umar suggested someone poorer, he told him to take it: what comes without asking or craving, take it; what does not, do not chase it.
+      - type: gloss
+        term: attribute
+      - type: gloss
+        term: majority
+      - type: gloss
+        term: recommended
+      - type: text
+        text: |
+          **Al-Nawawi**, in his commentary on Sahih Muslim, says that the majority hold that accepting a gift one did not ask for is recommended. He notes that there is disagreement about gifts from rulers. This course does not go into that.
+
+          **Ibn Hajar**, in his commentary on Sahih al-Bukhari, explains Hakim, a man who later accepted nothing from anyone, as refusing out of self-discipline. He gives al-Tahawi's point that the gift to Umar was not charity, and al-Tabari's view that accepting is recommended.
+      - type: example
+        title: A worked example
+        setup: "Turning a bare line into an attributed one."
+        moves:
+          - { label: Bare line, text: "\"Accepting is good.\"" }
+          - { label: Attributed line, text: "\"Al-Nawawi says most scholars recommend accepting a gift one did not ask for.\"" }
+          - { label: What stays open, text: "The line does not say that every gift must be accepted, or what a particular person should do." }
+      - type: more
+        title: Read more about these two books
+        text: "A commentary explains a collection of reports. When you use one, give the commentator's name, so that a reader can tell the explanation apart from the report itself."
+        source: "w:al-minhaj-nawawi"
+      - type: more
+        title: Read more about Ibn Hajar's commentary
+        text: "Ibn Hajar explains Sahih al-Bukhari, and he often sets out what other scholars said before him."
+        source: "w:fath-al-bari"
+
+  - id: try
+    title: Match the statement
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Who says each thing?
+        categories:
+          - { id: report, label: "The report itself" }
+          - { id: nawawi, label: "Al-Nawawi" }
+          - { id: ibnhajar, label: "Ibn Hajar" }
+        items:
+          - { id: s1, text: "What comes without asking or craving, take it.", category: report, feedback: "These are the words reported in Bukhari 1473, not a commentator's explanation." }
+          - { id: s2, text: "Most scholars recommend accepting a gift that was not asked for.", category: nawawi, feedback: "Al-Nawawi gives the view of the majority." }
+          - { id: s3, text: "Hakim's refusals came from self-discipline.", category: ibnhajar, feedback: "This is how Ibn Hajar explains it. The report says what Hakim did." }
+          - { id: s4, text: "There is disagreement about gifts from rulers.", category: nawawi, feedback: "Al-Nawawi notes this difference." }
+          - { id: s5, text: "Do not chase what does not come to you.", category: report, feedback: "This is part of the report about Umar." }
+        hint: "Ask: is this something Umar was told, or something a later scholar wrote about it?"
+
+  - id: repair
+    title: Recommended is not required
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Recommended" does not mean "required". And "the majority" does not mean "everyone".
+      - type: safety
+        title: Gifts and safety
+        text: |
+          Nothing here says you must accept every gift. If a gift comes with a secret or makes you uneasy, tell a trusted adult straight away. You do not need proof. If that adult does not help, tell another. In immediate danger, contact local emergency services when it is safe.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up classmate writes: \"All scholars agree that you must accept any gift.\" Which rewrite is fair to what you read?"
+        options:
+          - { id: fair, text: "\"Al-Nawawi says the majority recommend accepting a gift one did not ask for.\"", correct: true, feedback: "Yes. It names the commentator, says majority and keeps the word recommend." }
+          - { id: allrec, text: "\"Al-Nawawi says every scholar recommends accepting any gift at all.\"", feedback: "Majority is not every scholar, and the statement is about a gift one did not ask for." }
+          - { id: report, text: "\"The report says that accepting is required, so no commentator is needed.\"", feedback: "Required is stronger than what the commentators say, and the claim hides who explains what." }
+        unsure: "Which rewrite keeps all the limits: who, how many and how strong?"
+        hint: "Compare each rewrite on three points: the name, the number of scholars and the strength of the word."
+        retry:
+          prompt: "Another one. A made-up post says, \"Ibn Hajar says Hakim refused because gifts are forbidden.\" Which rewrite is fair?"
+          options:
+            - { id: ok, text: "\"Ibn Hajar explains Hakim's refusal as self-discipline.\"", correct: true, feedback: "Yes. He speaks of self-discipline, not of a ban." }
+            - { id: ban, text: "\"Ibn Hajar explains that Hakim refused since gifts are wrong for everyone.\"", feedback: "That turns one man's self-discipline into a rule for all." }
+            - { id: none, text: "\"Nobody has explained why Hakim refused.\"", feedback: "Ibn Hajar does give an explanation." }
+
+recall:
+  - { id: hd-g11.u7.l26.r1, q: "What does al-Nawawi say about a gift one did not ask for?", a: "That the majority hold accepting it is recommended. He also notes disagreement about gifts from rulers." }
+  - { id: hd-g11.u7.l26.r2, q: "How does Ibn Hajar explain Hakim's refusing?", a: "As self-discipline." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three cards: "report", "al-Nawawi", "Ibn Hajar". Under each, write one statement about accepting in your own words. Read them aloud and check that no card borrows another's words.
