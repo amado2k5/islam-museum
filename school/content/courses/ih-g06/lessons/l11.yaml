@@ -1,0 +1,143 @@
+id: ih-g06.u3.l11
+unit: ih-g06.u3
+number: 11
+slug: the-year-of-the-elephant
+title: The year of the elephant
+question: What happened in the Year of the Elephant?
+outcome:
+  id: ih-g06.u3.o11
+  can: tell the account of the Elephant and say what is debated about its date
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: tradition, term: tradition, plain: "what a community has passed on from one generation to the next" }
+  - { id: estimate, term: estimate, plain: "a careful judgement of a number or date that is not certain" }
+sources: ["q:105:1-5", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A year with a name
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In Makkah, people remembered one year by an animal: the Year of the Elephant. Your friend says, "If a year has a name, everyone must know its exact number."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think of your friend's idea?
+        options:
+          - { id: notyet, text: "A year can be well remembered while its number is still discussed.", correct: true, feedback: "A good thought. Remembering what happened and counting when it happened are two things." }
+          - { id: yes, text: "A year with a name always has one number that nobody questions.", feedback: "A name helps people remember an event. It does not give a number by itself." }
+          - { id: never, text: "A year with a name can never be given a number of any kind.", feedback: "People can still work out a number. The question is how sure they can be." }
+        unsure: "Think of a family saying \"the year of the big snow\". Does that name tell you the number?"
+        hint: "Ask what a name tells you, and what it leaves out."
+
+  - id: read
+    title: The account and the date
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:105:1-5"
+        teach_heading: What the surah tells
+        teach: |
+          The surah speaks of how Allah dealt with the owners of the Elephant. He brought their plan ("stratagem") to nothing ("naught"). He sent flying creatures in flocks, which struck them with stones of baked clay, and he made them like eaten crops.
+        applies: |
+          The five verses do not name the leader, the town he came from or the year. Muslims believe the surah is Allah's word. Details such as names and dates come from other sources.
+      - type: text
+        text: |
+          Books such as Ibn Ishaq's life of Prophet Muhammad and The Sealed Nectar add this. Abraha, a ruler of Yemen, marched with an elephant toward Makkah, meaning to destroy the Ka'bah. His army failed. People in Makkah remembered that time so well that they used it to date later events.
+      - type: more
+        title: Why did Abraha march?
+        source: "w:museum-records"
+        text: |
+          Al-Tabari's history says that Abraha built a great church in San'a, in Yemen, and meant it to draw the Arabs' pilgrimage away from Makkah. The Encyclopaedia of Islam suggests that the growing wealth of Makkah's trade may also have prompted him. These are explanations in books. The surah itself gives no reason.
+      - type: gloss
+        term: tradition
+      - type: gloss
+        term: estimate
+      - type: text
+        text: |
+          Muslim tradition places this in the year Prophet Muhammad was born, about 570 CE. An inscription, old writing on stone, records an expedition by Abraha around 552 CE. Some historians have asked whether it is the same march. The inscription does not show that it was.
+
+          So one event can have a clear place in memory and still raise a question of date. A good history writer says who places it where, and keeps the word "about".
+      - type: sequence
+        title: Two dates you may meet
+        note: "These may or may not be about the same march. It is not settled."
+        items:
+          - { label: "About 552 CE", text: "An inscription records an expedition by Abraha. It does not show this was the march on Makkah." }
+          - { label: "About 570 CE", text: "Muslim tradition: the Year of the Elephant, the year of Prophet Muhammad's birth." }
+      - type: example
+        title: A worked example
+        setup: "A card must give the date of the march."
+        moves:
+          - { label: Name the tradition, text: "The tradition places it in the year of the Prophet Muhammad's birth, about 570 CE." }
+          - { label: Name the other evidence, text: "An inscription records an Abraha expedition about 552 CE; it may not be this march." }
+          - { label: Keep both careful, text: "Both numbers have the word \"about\"." }
+
+  - id: try
+    title: Tell it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: story-order
+        evidence: guided
+        prompt: Put the account in order.
+        items:
+          - { id: march, text: "Abraha sets out from Yemen with an elephant toward Makkah." }
+          - { id: stop, text: "His plan is brought to nothing by flying creatures and stones." }
+          - { id: after, text: "Later, people remember that time as the Year of the Elephant." }
+        orders:
+          - [march, stop, after]
+        why: "The army has to set out before its plan can fail, and people can only remember the year after it has happened."
+        hint: "Ask of each line: what must already have happened for this one to make sense?"
+      - type: choice
+        id: from-surah
+        evidence: guided
+        prompt: Which of these is told in Surah 105 itself?
+        options:
+          - { id: stones, text: "That flying creatures struck the owners of the Elephant with stones.", correct: true, feedback: "Yes. Verses 3 and 4 say this." }
+          - { id: abraha, text: "That the leader of the owners of the Elephant was called Abraha.", feedback: "The name comes from history books and commentary, not from these verses." }
+          - { id: year, text: "That these events happened about 570 years after the start of the CE count.", feedback: "The surah gives no year. That number comes from tradition and reckoning." }
+        unsure: "Read the five verses again. Look for names and numbers."
+        hint: "Check each sentence against the five verses, one at a time."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil's timeline says: "570 CE, certain: Abraha marches on Makkah."
+      - type: choice
+        id: timeline
+        evidence: independent
+        prompt: What is the best way to repair the timeline?
+        options:
+          - { id: both, text: "\"Tradition places it about 570 CE. A stone of about 552 may not be about it.\"", correct: true, feedback: "Yes. It says where each date comes from and does not claim to be certain." }
+          - { id: new, text: "\"552 CE, certain: Abraha marches on Makkah, as an inscription proves.\"", feedback: "The inscription records an expedition by Abraha. It does not show it was the march on Makkah." }
+          - { id: remove, text: "\"Abraha never marched, because people give two different dates.\"", feedback: "A question about the date is not proof that nothing happened." }
+        reason:
+          prompt: Why should the word "certain" go?
+          options:
+            - { id: two, text: "The date is not settled, so \"certain\" says too much.", correct: true, feedback: "Right. A timeline should show that." }
+            - { id: old, text: "Nothing that happened long ago can have a date.", feedback: "Many old things have good dates. Here the problem is that this date is not settled." }
+            - { id: surah, text: "The surah gives a different year from 570 CE.", feedback: "The surah gives no year at all." }
+        unsure: "What did the lesson say about each of the two dates?"
+        hint: "Say who places the event where."
+        retry:
+          prompt: "Another one. A label says: \"Prophet Muhammad was certainly born in 570 CE.\" The year of his birth is tied by tradition to the Elephant. What is the careful label?"
+          options:
+            - { id: trad, text: "\"Tradition places his birth in the Year of the Elephant, often given as about 570 CE.\"", correct: true, feedback: "Yes. It reports the tradition and keeps the word \"about\"." }
+            - { id: sure, text: "\"He was born in 552 CE, the true Year of the Elephant.\"", feedback: "552 is the date of an expedition on an inscription. It is not shown to be the Elephant march, or a birth year." }
+            - { id: blank, text: "\"He was born about 570 CE, as an inscription proves.\"", feedback: "No inscription in this lesson speaks of his birth. The date comes from tradition." }
+
+recall:
+  - { id: ih-g06.u3.l11.r1, q: "What does Surah 105 say happened to the owners of the Elephant?", a: "Allah brought their plan to nothing. Flying creatures struck them with stones of baked clay, and they became like eaten crops." }
+  - { id: ih-g06.u3.l11.r2, q: "What dates did you meet, and what does each rest on?", a: "Tradition: about 570 CE for the march, the year of Prophet Muhammad's birth. An inscription: an Abraha expedition about 552 CE, not shown to be the same." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line across a page. Mark a point "about 552" and a point further right "about 570". Under 552 write "an inscription: an expedition by Abraha. Same march? Not shown." Under 570 write "tradition: year of Prophet Muhammad's birth". Then tell the account of the surah aloud in your own words.

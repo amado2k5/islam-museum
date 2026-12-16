@@ -1,0 +1,153 @@
+id: ih-g06.u6.l23
+unit: ih-g06.u6
+number: 23
+slug: the-pledge-under-the-tree
+title: "The pledge under the tree"
+question: "What did people promise under the tree?"
+outcome:
+  id: ih-g06.u6.o23
+  can: "report the pledge under the tree and give the two different numbers fairly"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: pledge, term: pledge, plain: "a serious promise, often made to a leader" }
+  - { id: report, term: report, plain: "an account that a person passes on about what was said or done" }
+sources: ["q:48:18", "w:museum-records"]
+
+steps:
+  - id: open
+    title: How many came?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two friends tell you about a school fair. One says, "About two hundred people came." The other says, "It was nearer four hundred."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: You were not at the fair. What is the fairest thing to tell someone else?
+        options:
+          - id: both
+            text: One friend says about two hundred, and another says nearer four hundred.
+            correct: true
+            feedback: "Yes. You pass on both numbers and say who gave each one. Keep that skill for the lesson."
+          - id: middle
+            text: About three hundred people came, which is halfway between the two numbers.
+            feedback: "Nobody told you three hundred. A new number in the middle is your own, not a report."
+          - id: bigger
+            text: Four hundred people came, because the bigger number makes a better story.
+            feedback: "A better story is not a reason to choose. You do not yet know which count is right."
+        unsure: "Ask what you really know, and who told you."
+        hint: "Ask whether anyone actually gave you the number you want to say."
+
+  - id: read
+    title: Read the verse and the reports
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          During the talks at al-Hudaybiyyah, Uthman went to Makkah to speak with the Quraysh. News came that he had been killed. The news was not true. Prophet Muhammad called his Companions to make a *pledge* to him beneath a tree. They pledged loyalty. Reports word it differently, and some say it was a promise not to flee.
+      - type: gloss
+        term: pledge
+      - type: source
+        ref: "q:48:18"
+        teach: |
+          Old words: "thee" means you, here Prophet Muhammad, and "hath" means has. This verse says that Allah was well pleased with the believers when they pledged allegiance to Prophet Muhammad beneath the tree. Allah knew what was in their hearts, sent down calm on them and rewarded them with a near victory.
+        applies: |
+          The verse does not say how many people pledged, or give the words of their promise. For those questions we turn to reports in history books, which are a different kind of source. Say which kind you are using each time.
+      - type: gloss
+        term: report
+      - type: text
+        text: |
+          Two numbers reach us through Ibn Hisham's life of Prophet Muhammad, as the museum's record reports it. In a report from al-Zuhri, the people were seven hundred. In words passed on from Jabir ibn Abdullah, "we" were fourteen hundred. Other reports give other numbers too.
+
+          When reports differ, do not add them, split them in half or pick the one you like. Give each number with the name beside it. Also ask which source is closer to the event, and why we might trust it.
+      - type: example
+        title: A worked example
+        setup: "How to write two different numbers fairly."
+        moves:
+          - { label: Too sure, text: "\"Exactly 1,400 people pledged.\"" }
+          - { label: Fair, text: "\"Words passed on from Jabir say 1,400. A report from al-Zuhri says 700.\"" }
+          - { label: Why, text: "The reader can see that the reports differ, and who said what." }
+      - type: more
+        title: More from the records
+        text: |
+          The pledge is called Bay'at al-Ridwan, after Allah's good pleasure named in the verse. It is also called the Pledge of the Tree. The Islam Museum's records date it to Dhu al-Qa'dah, year 6 after the Hijrah, about March to April 628 CE (converted).
+
+          A report in Ibn Hisham's book says Prophet Muhammad put one of his hands on the other as a pledge on behalf of Uthman, who was away. Jabir is reported to have said the promise was not to run away.
+        source: "w:museum-records"
+
+  - id: sort
+    title: Verse or history book?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: where
+        evidence: guided
+        prompt: Where does each statement come from, in what you have just read?
+        categories:
+          - { id: verse, label: "Qur'an 48:18 says it" }
+          - { id: book, label: "A report in a history book gives it" }
+        items:
+          - { id: v1, text: "Allah was well pleased with the believers who pledged.", category: verse, feedback: "The verse says this." }
+          - { id: v2, text: "The people were seven hundred.", category: book, feedback: "This is the number in the report from al-Zuhri. The verse gives no number." }
+          - { id: v3, text: "Calm was sent down on them.", category: verse, feedback: "The verse says this too." }
+          - { id: v4, text: "The people were fourteen hundred.", category: book, feedback: "This comes from the words passed on from Jabir. The verse gives no number." }
+          - { id: v5, text: "Prophet Muhammad made a pledge on behalf of Uthman.", category: book, feedback: "This is a report in Ibn Hisham's book. The verse does not mention Uthman." }
+        after: "Keeping sources apart lets you say each thing with the right support."
+        hint: "Ask of each line: can I find words for this in the verse shown above?"
+        unsure: "Read the English of the verse again, one part at a time."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A class is writing about a tree-planting day long ago. The town newsletter says 60 trees were planted. A gardener's diary says 45. A photo shows people planting but does not show all the trees.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence should the class write?
+        options:
+          - id: fair
+            text: The newsletter says 60 trees were planted, and a gardener's diary says 45.
+            correct: true
+            feedback: "Yes. Both numbers, each with its source, and no choosing without a reason."
+          - id: sure
+            text: Exactly 60 trees were planted that day, as the town newsletter clearly shows.
+            feedback: "The newsletter is one source. The diary gives a different number, and the reader should know."
+          - id: photo
+            text: The photo proves that 45 trees were planted, so the newsletter is a mistake.
+            feedback: "The photo does not show all the trees, so it cannot settle the number."
+        reason:
+          prompt: Why is that sentence fair?
+          options:
+            - id: named
+              text: It tells the reader that the sources differ and which source gives which number.
+              correct: true
+              feedback: "Right. The reader can judge, and can check."
+            - id: short
+              text: It is fair because it is the sentence with the fewest words in it.
+              feedback: "Length has nothing to do with it. Ask what the reader learns about the sources."
+            - id: agree
+              text: It shows that the two sources really agree with each other.
+              feedback: "They do not agree: one says 60 and one says 45. A fair sentence says so."
+        unsure: "Which sentence tells you everything the class knows about the number, and no more?"
+        hint: "Ask what a reader would need in order to check the number."
+        retry:
+          prompt: "Another one. One poster says a kite festival began in 1990. A leaflet says 1993. You have nothing else. What do you write?"
+          options:
+            - { id: both, text: "A poster gives 1990 and a leaflet gives 1993.", correct: true, feedback: "Yes. You report the difference and name the sources." }
+            - { id: early, text: "The festival began in 1990, because older must be right.", feedback: "Being the earlier year is not evidence. Say what each source gives." }
+            - { id: none, text: "Nobody can say anything at all about when it began.", feedback: "You can say something useful: what each source gives." }
+
+recall:
+  - { id: ih-g06.u6.l23.r1, q: "According to Qur'an 48:18, who was Allah well pleased with, and when?", a: "With the believers, when they pledged allegiance to Prophet Muhammad beneath the tree." }
+  - { id: ih-g06.u6.l23.r2, q: "How can you report the number of people fairly?", a: "Say that the reports differ: in a report from al-Zuhri there were 700, and in words passed on from Jabir there were 1,400." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards. On one write "Qur'an 48:18" and, in your own words, one thing the verse says. On the other write "Reports in history books" and the two numbers, each with its name: al-Zuhri, 700; Jabir, 1,400. Under the cards write one sentence that begins "Reports differ".

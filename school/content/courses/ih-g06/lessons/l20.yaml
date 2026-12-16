@@ -1,0 +1,150 @@
+id: ih-g06.u5.l20
+unit: ih-g06.u5
+number: 20
+slug: a-page-of-promises
+title: A page of promises
+question: What did the written agreement of Madinah set out?
+outcome:
+  id: ih-g06.u5.o20
+  can: state the main points of the written agreement of Madinah and say what historians debate about it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: agreement, term: agreement, plain: "a set of promises that different sides accept" }
+  - { id: clause, term: clause, plain: "one point in a written agreement" }
+  - { id: debate, term: debate, plain: "a question on which careful people give different answers" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One town, many groups
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Different groups now live in one town. Some have just arrived. Some had quarrelled for years. They do not all follow the same religion. A written page is made about how they are to live together.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you expect such a page to deal with?
+        options:
+          - id: live
+            text: How the groups are to treat one another and what they owe each other.
+            correct: true
+            feedback: "Yes. That is what an agreement between groups is for. Now see what the records say this one set out."
+          - id: one
+            text: Which one group is to rule, while the other groups have no part in it.
+            feedback: "An agreement between several groups usually says what each one does. Read what this one says."
+          - id: food
+            text: How all the groups are to worship, so that they worship in the same way.
+            feedback: "Living together does not have to mean worshipping the same way. Read what the records say about religion."
+        unsure: "Think about what neighbours who disagree would most need to settle."
+        hint: "Ask what could go wrong between the groups, and what they would need to promise."
+
+  - id: read
+    title: What it set out
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The *agreement* is often called the Constitution of Madinah. The museum's records place it in 622 CE, year 1 after the Hijrah. A *clause* is one point in it. In short, the records say it set out these:
+
+          The believers are one community. The Jewish groups named in the agreement keep their religion and their property. They pay their own costs, and the Muslims pay theirs. The sides support one another against anyone who attacks the people of the page, and defend the town. They help a person who is wronged. Serious disputes are taken to Allah and to Prophet Muhammad.
+      - type: gloss
+        term: agreement
+      - type: gloss
+        term: clause
+      - type: text
+        text: |
+          Historians have a *debate* about it. Was it one page written at one time, or several? Lists also differ in the number and order of the clauses. The museum's records give a summary, not every word.
+      - type: gloss
+        term: debate
+      - type: more
+        title: Where this comes from
+        text: |
+          The Islam Museum's records take these points from the life of Prophet Muhammad by Ibn Hisham and from The Sealed Nectar, a modern biography. They mark the agreement as debated.
+        source: "w:museum-records"
+      - type: sort
+        id: says
+        evidence: guided
+        prompt: Which of these is in the summary above?
+        categories:
+          - { id: yes, label: "In the summary" }
+          - { id: no, label: "Not in the summary" }
+        items:
+          - { id: a, text: "The believers are one community.", category: yes, feedback: "This is the first point in the summary." }
+          - { id: b, text: "The Jewish groups named keep their religion and their property.", category: yes, feedback: "The summary says this." }
+          - { id: c, text: "Every group has an equal vote on each new rule.", category: no, feedback: "The summary says nothing about voting. It is an idea from somewhere else." }
+          - { id: d, text: "A person who is wronged is to be helped.", category: yes, feedback: "The summary names this." }
+          - { id: e, text: "All groups pay the same yearly tax to the town.", category: no, feedback: "The summary says each side pays its own costs. It names no shared tax." }
+        hint: "Put your finger on the words in the summary. If you cannot find them, it is not there."
+
+  - id: today
+    title: Old page, new ideas
+    minutes: 4
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A pupil says, \"It is called a constitution, so it worked like a country's constitution today.\""
+        moves:
+          - { label: The name, text: "Many people use that name. A name is not a list of what is inside." }
+          - { label: What we know, text: "The summary gives a few points about these groups in one town long ago." }
+          - { label: Careful sentence, text: "\"It set out how groups in Madinah were to live together. It should not be read as a modern law book.\"" }
+      - type: choice
+        id: careful
+        evidence: guided
+        prompt: Which sentence is careful about the debate?
+        options:
+          - id: debated
+            text: Its main points are reported, and historians debate whether it was one page or several.
+            correct: true
+            feedback: "Yes. It says what is reported and says where the question is."
+          - id: exact
+            text: Every word of it is agreed, and all lists put the same clauses in the same order.
+            feedback: "Lists differ in number and order. This sentence claims more than the records show."
+          - id: nothing
+            text: Because historians debate it, nothing at all can be said about what it set out.
+            feedback: "A debate about some questions does not empty the page. The main points are still reported."
+        unsure: "What exactly is the debate about? Is it about everything, or about some things?"
+        hint: "Separate the points that are reported from the questions that are open."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An old notice from a village says: "The two farms share the well. Each farm repairs its own gate. A quarrel about the well goes to the miller." A pupil wants to explain it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which explanation reads the notice carefully?
+        options:
+          - id: says
+            text: It shows how two farms were to share a well, repair their own gates and settle a well quarrel.
+            correct: true
+            feedback: "Yes. Every part of this is written in the notice."
+          - id: more
+            text: It shows that everyone in the village had an equal vote on every matter in village life.
+            feedback: "The notice speaks of two farms, a well, gates and a miller. It says nothing about votes."
+          - id: less
+            text: It shows that the two farms shared the well fairly and never broke these rules.
+            feedback: "A notice says what people were to do. It does not show what they really did."
+        unsure: "Underline the words in the notice that each explanation rests on."
+        hint: "Check each explanation against the notice, one claim at a time."
+        retry:
+          prompt: "Another one. An old club rule says: \"Members take turns to clean the boat.\" Which explanation is careful?"
+          options:
+            - { id: says, text: "It shows that members were to share the cleaning of the boat.", correct: true, feedback: "Yes. It says no more than the rule." }
+            - { id: more, text: "It shows that all members of the club were treated equally in everything.", feedback: "Sharing one job does not show how everything else was done." }
+            - { id: kept, text: "It shows that every member always cleaned the boat on time.", feedback: "A rule says what people were to do. It does not show what they really did." }
+
+recall:
+  - { id: ih-g06.u5.l20.r1, q: "Name three points the agreement of Madinah set out.", a: "Any three: the believers are one community; the Jewish groups named keep their religion and property; each side pays its own costs; they defend the town; they help the wronged; disputes go to Allah and Prophet Muhammad." }
+  - { id: ih-g06.u5.l20.r2, q: "What do historians debate about it?", a: "Whether it was one document or several put together. Lists of its clauses also differ in number and order." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. On the left, write four points the agreement set out. On the right, write "What we are not sure of", and add the debate: one document or several, and the number and order of clauses. At the bottom, write one idea from today that the summary does not mention.

@@ -1,0 +1,174 @@
+id: ih-g06.u6.l22
+unit: ih-g06.u6
+number: 22
+slug: what-each-side-agreed
+title: "What each side agreed"
+question: "What did the two sides agree?"
+outcome:
+  id: ih-g06.u6.o22
+  can: "list the main terms of the Treaty of al-Hudaybiyyah and say what each side gave"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: term, term: term, plain: "one part of an agreement: something a side must do, may do or must not do" }
+  - { id: ally, term: ally, plain: "someone who joins your side and agrees to stand with you" }
+sources: ["h:bukhari-2731", "h:bukhari-4180", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Give and get
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two cousins want the same bicycle. They agree: one rides it in the morning, the other in the afternoon, and neither hides the key.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect an agreement between two sides to ask of them?
+        options:
+          - id: both
+            text: Each side may have to give something up or promise something.
+            correct: true
+            feedback: "That is a good thing to look for. As you read, ask of every part: who is giving what?"
+          - id: one
+            text: Only the weaker side has to give anything, and the other side just receives.
+            feedback: "Sometimes one side gives more. But you cannot know that in advance. Look at each part and see."
+          - id: nothing
+            text: Nobody has to give anything, because an agreement only says that people are friends now.
+            feedback: "An agreement usually says what people will do or not do. Think of the cousins and the bicycle."
+        unsure: "Look at the cousins. What can each one no longer do?"
+        hint: "Ask what each cousin had before the agreement and has after it."
+
+  - id: read
+    title: Read the terms
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-2731"
+        teach: |
+          A report in Sahih al-Bukhari (numbers 2731 and 2732), narrated by al-Miswar ibn Makhramah and Marwan, gives the long account of the journey to al-Hudaybiyyah and the agreement made there.
+        applies: |
+          The list of terms below follows the Islam Museum's records. They draw on this report and on books of history. A short list cannot show every detail, so it keeps to the main terms.
+      - type: gloss
+        term: term
+      - type: text
+        text: |
+          To find out what a treaty asks, read it one part at a time. Ask two questions of each part: who must act, and what must they do or not do?
+
+          The agreement was made in year 6 after the Hijrah, between Prophet Muhammad and the Quraysh of Makkah. Its main terms were these.
+
+          **Peace:** no fighting between the two sides for ten years.
+
+          **The visit:** the Muslims would go home this year. Next year they could come and stay three days.
+
+          **Leaving Makkah:** the words were general: whoever came from Makkah to the Muslims was to be sent back, even if a Muslim. It was applied to men. The museum's records add "without his guardian's permission". Someone who went over to the Quraysh was not to be sent back.
+
+          **Others:** other groups could join either side.
+      - type: source
+        ref: "h:bukhari-4180"
+        teach: |
+          When believing women came, verses of the Qur'an (60:10) were revealed about them, and they were not handed back.
+        applies: |
+          This was one agreement at one time in history. It is not a rule about what children should do today.
+      - type: gloss
+        term: ally
+      - type: example
+        title: A worked example
+        setup: "Ask of the term about the visit: who gives, and what?"
+        moves:
+          - { label: The Muslims, text: "They give up the visit this year, after travelling all that way." }
+          - { label: The Quraysh, text: "They give the Muslims three days for the visit next year." }
+          - { label: What to notice, text: "One term can ask something of both sides." }
+      - type: more
+        title: Words that were removed
+        text: |
+          The Islam Museum's records say that Ali wrote the agreement. The Quraysh objected to the words "Messenger of God" after the name Muhammad. Prophet Muhammad removed the words himself. Muslims believe that he is the Messenger of God. Removing the words from this paper did not change that belief.
+
+          The records date the agreement to Dhu al-Qa'dah, year 6, about March to April 628 CE (a converted month).
+
+          The ten years did not last ten years. The museum's records say the peace broke after a quarrel between allies, and Makkah was opened about two years later, in 8 AH (630 CE).
+        source: "w:museum-records"
+
+  - id: sort
+    title: Who gives it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Who gives something in each line? Sort the lines.
+        categories:
+          - { id: muslims, label: "The Muslims give this" }
+          - { id: quraysh, label: "The Quraysh give this" }
+          - { id: both, label: "Both sides give this" }
+        items:
+          - { id: s1, text: "Going home this year without making the visit.", category: muslims, feedback: "It was the Muslims who had come to visit, so it is they who give this up." }
+          - { id: s2, text: "Letting the visitors stay for three days next year.", category: quraysh, feedback: "Makkah was led by the Quraysh. Opening it to the visitors is their part." }
+          - { id: s3, text: "Not fighting the other side for ten years.", category: both, feedback: "The peace binds the two sides together." }
+          - { id: s4, text: "Sending back whoever comes over from Makkah.", category: muslims, feedback: "This term was one-way. It was applied to men. After verses were revealed, believing women were not handed back." }
+          - { id: s5, text: "Accepting that other groups may join the other side.", category: both, feedback: "Each side had to accept that others could join either one." }
+        after: "Count the lines on each side if you like, but counting does not tell you how heavy each one is."
+        hint: "Ask of each line: who would have been free to do otherwise if there were no agreement?"
+        unsure: "Think who had travelled, who lived in Makkah, and which promises work in both directions."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          The Red Club and the Blue Club share a room. Their agreement says: Red will not use the room this week. Next week Blue will leave it free for Red on two days. Neither club will move the other's boxes.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence lists correctly what each side gives?
+        options:
+          - id: right
+            text: Red gives up this week, Blue gives up two days next week, and neither moves the other club's boxes.
+            correct: true
+            feedback: "Yes. You found what each side gives, and the promise that both make."
+          - id: red-only
+            text: Red gives up this week, and Blue gives up nothing, because Blue has the room now.
+            feedback: "Blue has the room this week, but the agreement has more than one term. What does Blue do next week?"
+          - id: boxes
+            text: Red promises not to move boxes, while Blue is free to move any box it likes.
+            feedback: "The agreement says neither club will move the other's boxes. That binds both."
+        reason:
+          prompt: How did you work it out?
+          options:
+            - id: each
+              text: I read each term and asked who has to do, or not do, something.
+              correct: true
+              feedback: "Right. Term by term is the safe way."
+            - id: first
+              text: I read the first term and supposed the rest were the same.
+              feedback: "The terms can differ. The first one is only part of the agreement."
+            - id: like
+              text: I counted the sentences that name each club and compared the totals.
+              feedback: "A count does not say who gives what. Read each term."
+        unsure: "Take the three sentences of the agreement one at a time."
+        hint: "For every term, ask who now has to act differently."
+        retry:
+          prompt: "Another one. Two neighbours agree: Hana stops practising drums after seven, Ben stops mowing before nine, and both will knock before entering the shared shed. What does Ben give?"
+          options:
+            - { id: ben, text: "Mowing before nine, and going into the shed without knocking.", correct: true, feedback: "Yes. One term is his alone, and the shed term binds both." }
+            - { id: drums, text: "Playing drums after seven in the evening.", feedback: "That term is about Hana. Read the term that names Ben." }
+            - { id: none, text: "Nothing, because Hana is the one who makes the noise.", feedback: "The agreement has a term for Ben too. Read it again." }
+
+explore:
+  - title: A hard moment and a good piece of advice
+    text: |
+      The Islam Museum's records say that Umar asked Prophet Muhammad questions about the agreement. They also say that Umm Salama advised Prophet Muhammad to be the first to offer his animal and shave his head, and that the people then followed. Who helped here, and how?
+    source: "w:museum-records"
+    answer: "Umm Salama helped with her advice: the people followed when Prophet Muhammad began."
+
+recall:
+  - { id: ih-g06.u6.l22.r1, q: "Name two terms of the Treaty of al-Hudaybiyyah.", a: "Any two of these: no fighting for ten years; the Muslims go home this year and may stay three days next year; whoever comes over from Makkah is sent back (applied to men), but not the other way round; other groups may join either side." }
+  - { id: ih-g06.u6.l22.r2, q: "Which term was one-way?", a: "The term about people leaving. Its words were general, whoever came from Makkah, and it was applied to men. One who went to the Quraysh was not sent back. After verses were revealed, believing women were not handed back." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "The Muslims give" and "The Quraysh give", with a box under both headed "Both". Write these in the right places: no visit this year; three days for visitors next year; no fighting for ten years; send back whoever comes over from Makkah (applied to men); others may join either side.
