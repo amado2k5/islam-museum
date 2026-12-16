@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Four event pages from the records' own sides and dates: معركة البورشونيس سنة 1452م بين مملكة غرناطة وتاج قشتالة; معركة دياربكر سنة 1436م بين الدولة الآق قويونلو والدولة القره قويونلو; صراعات ديماق ومجاباهيت سنة 1478م بين ماجاباهيت وسلطنة ديماق; معركة بوزاو سنة 1462م بين الدولة العثمانية والأفلاق. Record regions for geographic spread: andalus-europe, anatolia-balkans, southeast-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
 - Islam Museum School has its first Grade 9 course in the repository: Islamic Studies 9, "Sources, schools and the things we share" (32 lessons on where guidance comes from, the legal schools and other traditions, fair disagreement, privacy and claims online). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School has Islamic History for Grade 6 in the repository (32 lessons: how we know, Arabia before Islam, Makkah, the Hijrah and calendar, Madinah, treaties, the early succession, and a dated, sourced map). Written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher, scholar or historian has reviewed it. Not live until the founder deploys the school.
 - CANARY
