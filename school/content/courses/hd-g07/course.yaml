@@ -1,0 +1,26 @@
+id: hd-g07
+grade: g07
+subject: hadith
+slug: hadith
+title: "Hadith 7: How did it reach us?"
+short: How did it reach us?
+status: published
+language: en
+edition: "2026.12-draft.1"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+headline: Where did you hear that, and what does it ask of you?
+lede: Follow a report from the people who heard it into the books, then carry one of its teachings next door.
+about: |
+  Eight units, each built around one question. You learn how reports were passed on, what a hadith collection is and how collections differ, how to trace who is said to have said what, and what the reports ask of you as a neighbour.
+
+  The course is for anyone, including complete beginners. Every idea is explained the first time it appears. You do not need to read Arabic.
+perspective: |
+  This course teaches from within mainstream Sunni Islam, as the museum does, and says so. It quotes no report and describes each one from Sahih al-Bukhari or Sahih Muslim, which Sunni scholars rank among the most reliable collections. Other Muslims also have collections of their own. Deciding whether a report is sound is the work of trained scholars, and this course does not ask you to do it. It gives no personal rulings.
+time: |
+  Each unit has four 15-minute lessons, a 20-minute investigation and a 10-minute check: about 90 minutes. Eight units and a 45-minute final exhibition come to 12 hours 45 minutes. One comfortable pace is a unit every two weeks. Go faster or slower as you like.
+units: [hd-g07.u1, hd-g07.u2, hd-g07.u3, hd-g07.u4, hd-g07.u5, hd-g07.u6, hd-g07.u7, hd-g07.u8]
+connections:
+  - { kind: builds-on, course: hd-g06, lesson: hd-g06.u1.l2, skill: Reading a reference, reason: "Unit 4 uses collection, number and narrator to trace a saying." }
+  - { kind: builds-on, course: hd-g06, lesson: hd-g06.u7.l26, skill: Following a chain, reason: "Unit 2 asks what a chain can and cannot show." }
+licence: "The school's own text and pictures: Creative Commons Attribution-ShareAlike 4.0. Qur'an text: Tanzil Project, shown unchanged, under its own terms. English meaning: Pickthall, 1930. The Sources page gives the terms of each."
