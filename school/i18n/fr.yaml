@@ -42,6 +42,9 @@ draft:
 review:
   approved: "Relu."
   draft: "Brouillon rédigé avec l’aide de l’IA. Pas encore relu par un enseignant ou un savant."
+  released: "Rédigé avec l’aide de l’IA et corrigé par l’IA. Vérifié par d’autres systèmes d’IA : {by}. Pas relu par un enseignant ou un savant."
+  band: "Leçons rédigées et vérifiées par l’IA. Aucun enseignant ni aucun savant ne les a encore relues."
+  tag: "Vérifié par l’IA"
   updated: "Dernière modification : {date}."
 time:
   minutes:

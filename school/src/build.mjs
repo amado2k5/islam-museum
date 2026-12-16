@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds the school's public tree from its records.
 //   node src/build.mjs --target preview    every record that passes the checks; draft band; noindex
-//   node src/build.mjs --target release    only an edition whose records are approved (D10)
+//   node src/build.mjs --target release    the public edition: approved by named people (D10), or released on its AI review (D20)
 //   node src/build.mjs --target fixture    preview plus the fictional expansion fixtures (tests)
 // The same inputs always give the same bytes: no clock, no random values, sorted lists.
 import { rmSync, readFileSync, copyFileSync, mkdirSync } from "node:fs";
@@ -38,7 +38,9 @@ export async function buildSite(opts = {}) {
   const report = checkSite(site, { partial });
   if (report.errors.length) return { ok: false, stage: "check", errors: report.errors, warnings: report.warnings };
 
-  // 2. The release gate. A preview needs no approvals and says so on every page.
+  // 2. The release gate. A preview needs no approvals and says so on every page. A release needs either the
+  //    named approvals (D10) or, under the founder's decision D20, a signed-off AI review of every course; under
+  //    the second, every page says that no teacher or scholar has reviewed the lessons.
   const gate = checkRelease(site);
   if (target === "release" && !gate.ok) return { ok: false, stage: "release-gate", errors: gate.missing, warnings: report.warnings };
   // Records are hashed as written (above). From here on, lists are in their fixed display order.
@@ -81,6 +83,8 @@ export async function buildSite(opts = {}) {
   /** @type {Record<string, any>} */
   const ctx = {
     site, target, ...ui, course: primary, primary, edition: primary.edition,
+    // True while any course, unit or lesson of the public courses is not approved by named people: a release then carries a notice.
+    unreviewed: publicCourses.some((c) => [c, ...c.unitRecords, ...c.lessonRecords].some((r) => r.review?.status !== "approved")),
     locales: offered,
     url: (name, ...a) => routes[name](...a),
     asset: (id) => site.assets.assets.find((a) => a.id === id),
@@ -213,7 +217,10 @@ export async function buildSite(opts = {}) {
   const commit = opts.commit ?? process.env.SCHOOL_COMMIT ?? gitHead();
   emit("build.json", JSON.stringify({
     format: "im.school.build/1", product: "school", host: "school.islam.museum", target, partial, edition: primary.edition, schema: SCHEMA_VERSION, commit,
-    release_digest: gate.digest, approvals_digest: gate.approvalsDigest, approved: gate.ok,
+    // approved: every named approval is recorded (D10). releasable: the release gate is open. They differ when a
+    // course is released on its AI review (D20): ai_release then names each such course and its sign-off, and
+    // unreviewed counts what no person has reviewed.
+    release_digest: gate.digest, approvals_digest: gate.approvalsDigest, approved: gate.reviewed, releasable: gate.ok, release_basis: gate.basis, unreviewed: gate.unreviewed.length, ai_release: gate.aiReleases,
     stats: report.stats, records: Object.fromEntries(gate.records.map((r) => [r.id, r.hash])),
     pages: pages.map((p) => ({ path: p.path, updated: p.updated, index: p.index && target === "release" })),
   }, null, 1) + "\n");
@@ -222,7 +229,9 @@ export async function buildSite(opts = {}) {
   const bytes = all.reduce((n, f) => n + readFileSync(join(out, f)).length, 0);
   log(`Built ${target}: ${pages.length} pages, ${all.length} files, ${(bytes / 1024).toFixed(0)} KB in ${out.replace(SCHOOL + "/", "")}`);
   if (report.warnings.length) log(`${report.warnings.length} warning(s). Run "npm run check" to read them.`);
-  if (target !== "release") log(gate.ok ? "This edition is fully approved." : `Release gate: closed (${gate.missing.length} approvals or conditions missing). Previews are marked as drafts and closed to search engines.`);
+  const onAiReview = `on the AI review of ${gate.aiReleases.map((r) => r.course).join(", ")} (decision D20), not on review by a person: ${gate.unreviewed.length} human approvals or conditions are unmet and the pages say so`;
+  if (target === "release") { if (!gate.reviewed) log(`Released ${onAiReview}.`); }
+  else log(gate.reviewed ? "This edition is fully approved." : gate.ok ? `Release gate: open ${onAiReview}. Previews carry the draft band and are closed to search engines.` : `Release gate: closed (${gate.missing.length} approvals or conditions missing). Previews are marked as drafts and closed to search engines.`);
   return { ok: true, out, pages, files: all, bytes, warnings: report.warnings, gate, unusedKeys: ui.keys().filter((k) => !ui.used.has(k)) };
 }
 
@@ -237,7 +246,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const res = await buildSite({ target: arg("target"), out: arg("out"), commit: arg("commit"), partial: arg("target") === "release" ? false : undefined });
   if (!res.ok) {
     console.error(res.stage === "release-gate"
-      ? `Release build stopped: this edition is not approved for publication. Nothing was written.\n\n${res.errors.slice(0, 40).map((e) => `  - ${e}`).join("\n")}${res.errors.length > 40 ? `\n  ... and ${res.errors.length - 40} more` : ""}\n\nApprovals are added by the named reviewers in reviews/approvals.yaml. See docs/release-boundary.md.`
+      ? `Release build stopped: a condition of release is unmet. Nothing was written.\n\n${res.errors.slice(0, 40).map((e) => `  - ${e}`).join("\n")}${res.errors.length > 40 ? `\n  ... and ${res.errors.length - 40} more` : ""}\n\nA course is released when its AI review is signed off (docs/reviews/ai-review.md). Where the policy requires approvals, the named reviewers add them to reviews/approvals.yaml. See docs/release-boundary.md.`
       : `Build stopped: ${res.errors.length} problem(s) in the content.\n\n${res.errors.map((e) => `  - ${e}`).join("\n")}`);
     process.exit(res.stage === "release-gate" ? 2 : 1);
   }

@@ -62,7 +62,7 @@ const data = {
   },
   units, menus,
   check: { errors: report.errors.length, warnings: report.warnings.length },
-  release: { open: gate.ok, missing: gate.missing.length, approvalsRecorded: site.approvals?.approvals?.length ?? 0, recordsToApprove: gate.records.length },
+  release: { open: gate.ok, route: gate.basis, missing: gate.missing.length, unreviewed: gate.unreviewed.length, approvalsRecorded: site.approvals?.approvals?.length ?? 0, recordsToApprove: gate.records.length },
   unusedSnapshotPassages: snapshotRefs.filter((r) => !allRefs.has(r) && !(course.podcast?.sources ?? []).includes(r) && !JSON.stringify(course.exhibition ?? {}).includes(r) && !JSON.stringify(course.unitRecords).includes(r)),
 };
 

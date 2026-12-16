@@ -8,8 +8,15 @@ uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 A complete **draft** of the Grade 6 Islamic Studies pilot, the school's own build, tests, Worker and workflows,
 and the museum's banner and links, switched off. `docs/requirements.md` has every requirement with its status.
 
-**It is not ready to publish, and the software will not let it be published.** `npm run build:release` stops
+**As first written: it is not ready to publish, and the software will not let it be published.** `npm run build:release` stops
 with 145 conditions missing. That is the release gate doing its job.
+
+**Changed on 16 December 2026, by your decision (D20 in `docs/decisions.md`).** A course is now released on its AI
+review, with no human approver: ChatGPT and Gemini review the whole course, every finding rated medium or worse is
+fixed or rejected with a reason, the AI agent signs it off, and the release build then runs
+(`docs/reviews/ai-review.md`). The people in the table below are no longer a condition of release. None of them has
+reviewed anything, every released page says that no teacher or scholar has reviewed it, and each of them is still
+worth having: only their approvals make a page say "Reviewed".
 
 ## Decisions and people needed
 
@@ -20,7 +27,7 @@ with 145 conditions missing. That is the release gate doing its job.
 | **A safeguarding lead** | Approve the release as a whole, and Lesson 10's private card and every safety note in particular (Lessons 1, 2, 10, 14, 20). | `docs/reviews/ai-pre-review.md` |
 | **A health educator** | Write or decline the "fuller explanation" card in Lesson 10. Today it is a placeholder that says it is unwritten. | `content/courses/is-g06/lessons/l10.yaml` |
 | **An accessibility reviewer** | Test with screen readers, switch and voice control, 200% and 400% zoom, braille and print. Record the results. | `docs/accessibility.md` |
-| **Six native-language reviewers** (Arabic, Urdu, French, Spanish, Turkish, Indonesian) | Approve the 349 menu strings of each language, and the museum banner's strings. | `docs/reviews/menu-languages.md`, `docs/museum-integration.md` |
+| **Six native-language reviewers** (Arabic, Urdu, French, Spanish, Turkish, Indonesian) | Approve the 352 menu strings of each language (349 when this was written; three were added on 16 December 2026 for the AI-review labels), and the museum banner's strings. | `docs/reviews/menu-languages.md`, `docs/museum-integration.md` |
 | **A historian** | Confirm the dates in Unit 6 and the year of al-Bukhari's death. | `docs/facts-to-verify.md` |
 | **Performers, or a licensed voice, and a reciter's licence** | Record the podcast. No episode exists. | `docs/podcast-production.md` |
 | **An artist or a tool that makes raster images** | PNG app icons and a podcast cover. Only an SVG favicon exists. | `docs/requirements.md` R6.2 |

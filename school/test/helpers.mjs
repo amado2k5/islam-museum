@@ -47,11 +47,19 @@ export function writeYaml(root, rel, data) {
 export function editYaml(root, rel, fn) { const data = readYaml(root, rel); fn(data); writeYaml(root, rel, data); }
 
 /**
- * Turn the temporary school into one that fictional reviewers have fully approved. This is how
- * the tests reach a release build: by satisfying the gate with fixture approvals in a temporary
- * root, never by switching the gate off.
+ * Make a release wait for the named approvals (decision D10), whatever the school's own policy
+ * says today. The temporary school starts with a copy of the real reviews/policy.yaml, which since
+ * 16 December 2026 carries the founder's decision that a course is released on its AI review (D20).
+ */
+export function requireApprovals(root) { editYaml(root, "reviews/policy.yaml", (p) => { p.release = { approvals: "required" }; }); }
+
+/**
+ * Turn the temporary school into one that fictional reviewers have fully approved, under the
+ * policy that requires approvals. This is how the tests reach a release by the approvals route:
+ * by satisfying the gate with fixture approvals in a temporary root, never by switching it off.
  */
 export function approveEverything(root) {
+  requireApprovals(root);
   const lessons = ["l01", "l02", "l03", "l04"].map((n) => `${COURSE}/lessons/${n}.yaml`);
   for (const rel of [`${COURSE}/course.yaml`, `${COURSE}/units/u1.yaml`, ...lessons]) editYaml(root, rel, (r) => { r.review = { status: "approved", authored_by: r.review.authored_by, human_review: "Fixture reviewers (test only)" }; });
   if (existsSync(join(root, COURSE, "podcast.yaml"))) editYaml(root, `${COURSE}/podcast.yaml`, (p) => { p.review = { status: "approved", authored_by: p.review.authored_by, human_review: "Fixture reviewers (test only)" }; });
@@ -70,6 +78,35 @@ export function approveEverything(root) {
   }
   writeYaml(root, "reviews/approvals.yaml", { approvals });
   return { approvals, digest };
+}
+
+/**
+ * Record a complete AI review of the temporary course and its sign-off (decision D20): a log with
+ * stand-in findings, the two findings files, and every record marked as released. `change` may
+ * spoil the log before it is written, to test what the gate refuses. Nothing here is a real review.
+ */
+export function aiRelease(root, change = () => {}) {
+  const dir = "reviews/is-g06";
+  const said = "Fixture text used only by the automated tests.";
+  const log = {
+    format: "im.school.ai-review/1", course: "is-g06", scope: "en", human_review: "none",
+    pdf: { built: "2027-01-10", tool: "tools/review-pdf.mjs", pages: 60, committed: false },
+    reviews: ["ChatGPT", "Gemini"].map((by) => ({ by, model: "Fixture model (test only)", read_whole_pdf: true, review_file: `${dir}/${by.toLowerCase()}-review-2027-01-10.md` })),
+    issues: [
+      { id: "C-H01", by: "ChatGPT", severity: "high", location: "is-g06.u1.l1", summary: said, decision: "fixed", change: said },
+      { id: "G-M01", by: "Gemini", severity: "medium", location: "is-g06.u1.l2", summary: said, decision: "rejected", reason: said },
+      { id: "G-L01", by: "Gemini", severity: "low", location: "is-g06.u1.l3", summary: said, decision: "deferred-low" },
+    ],
+    sign_off: { date: "2027-01-15", signed_off_by: "Fixture model (AI)", status: "released", human_review: "none" },
+  };
+  mkdirSync(join(root, dir), { recursive: true });
+  for (const r of log.reviews) writeFileSync(join(root, r.review_file), `${said}\n`);
+  change(log);
+  writeFileSync(join(root, dir, "review-log.json"), JSON.stringify(log, null, 1));
+  const lessons = ["l01", "l02", "l03", "l04"].map((n) => `${COURSE}/lessons/${n}.yaml`);
+  const records = [`${COURSE}/course.yaml`, `${COURSE}/units/u1.yaml`, ...lessons, ...(existsSync(join(root, COURSE, "podcast.yaml")) ? [`${COURSE}/podcast.yaml`] : [])];
+  for (const rel of records) editYaml(root, rel, (r) => { r.review = { status: "released", authored_by: r.review.authored_by, ai_review: { by: ["ChatGPT", "Gemini"], date: "2027-01-10" }, revised_by: "Fixture model (AI)", released: "2027-01-15", human_review: "none", log: `${dir}/review-log.json` }; });
+  return log;
 }
 
 /** Every file under `dir` with its SHA-256, as one comparable object. */

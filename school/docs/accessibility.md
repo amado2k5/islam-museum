@@ -8,8 +8,9 @@ unless asked.
 **Status today.** Automated checks pass on every page. No person has tested the school with a
 screen reader, a switch, voice control, a braille display or magnification, and no disabled
 reader has used it. Until that is done and recorded, the school does not claim to conform to
-WCAG, and the `accessibility` approval in `reviews/policy.yaml` stays missing, which keeps the
-release gate closed.
+WCAG, and the `accessibility` approval in `reviews/policy.yaml` stays missing. Since the founder's
+decision of 16 December 2026 (`decisions.md` D20) that approval no longer holds a release back; it is
+still counted as missing in every build, and the claim above does not change.
 
 ## What the automated tests check
 

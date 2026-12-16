@@ -74,7 +74,7 @@ ${p.jsonld ? `<script type="application/ld+json">${JSON.stringify(p.jsonld).repl
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="nav.skip">${esc(ctx.text("nav.skip"))}</a>
-${preview ? `<aside class="draft-band" data-chrome aria-labelledby="draft-band-t"><p id="draft-band-t">${U(ctx.target === "fixture" ? "draft.fixture" : "draft.band")}</p></aside>` : ""}
+${preview ? `<aside class="draft-band" data-chrome aria-labelledby="draft-band-t"><p id="draft-band-t">${U(ctx.target === "fixture" ? "draft.fixture" : "draft.band")}</p></aside>` : ctx.unreviewed ? `<aside class="review-band" data-chrome aria-labelledby="review-band-t"><p id="review-band-t">${U("review.band")}</p></aside>` : ""}
 <header class="site-head" data-chrome>
 <a class="brand" href="${ctx.url("home")}">${emblem()}<span class="brand-t">${U("brand.name", null, "span", 'class="brand-name"')}<span class="brand-family" data-i18n="brand.family">${esc(ctx.text("brand.family"))}</span></span></a>
 <nav class="main-nav" ${A("aria-label", "nav.school")}><ul>${navLinks("nav-a")}</ul></nav>

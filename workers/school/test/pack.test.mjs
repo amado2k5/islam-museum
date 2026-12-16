@@ -215,9 +215,11 @@ test("refuses a release that holds a page built as a preview", () => {
   refused(makeSite({ target: "release", files: { "en/about/index.html": page("preview", "/en/about/") } }), /en\/about\/index\.html says it is a preview page, in a release build/, { target: "release" });
 });
 
-test("refuses a release whose robots.txt closes the site, one that is not approved, and one that offers no page", () => {
+test("refuses a release whose robots.txt closes the site, one whose release gate was not open, and one that offers no page", () => {
   refused(makeSite({ target: "release", files: { "robots.txt": "User-agent: *\nDisallow: /\n" } }), /robots\.txt closes the whole site \(Disallow: \/\), in a release/, { target: "release" });
-  refused(makeSite({ target: "release", build: { approved: false } }), /build\.json does not say this edition is approved/, { target: "release" });
+  refused(makeSite({ target: "release", build: { releasable: false } }), /build\.json does not say this edition may be released/, { target: "release" });
+  // A build made before "releasable" existed said only "approved": that is no longer enough.
+  refused(makeSite({ target: "release", build: { releasable: undefined, approved: true } }), /build\.json does not say this edition may be released/, { target: "release" });
   refused(makeSite({ target: "release", build: { pages: [] } }), /the release offers no page to search engines/, { target: "release" });
 });
 

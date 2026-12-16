@@ -1,8 +1,39 @@
-# Who must approve what before a release build will run (decision D10).
+# Who reviews what, and whether a release waits for them (decisions D10 and D20).
 # An approval names a role, a person, a date, the record and the exact SHA-256 of that record.
 # Print the current hashes with: node tools/review-hashes.mjs
 # Agents and scripts never add approvals. Only the named reviewers do.
 format: im.school.review-policy/1
+
+# How a course is released.
+#   approvals: required       a release stops until every role below has approved exactly the text
+#                             being built (decision D10).
+#   approvals: not-required   no human approver is needed (decision D20). With route: ai-review, a
+#                             course is released once each of the reviewers named here has reviewed
+#                             the whole course, every finding rated medium, high or critical has been
+#                             fixed or rejected with a reason, and the AI that revised the course has
+#                             signed it off in reviews/<course id>/review-log.json. The procedure is
+#                             docs/reviews/ai-review.md.
+# A course released this way was written by AI, reviewed by AI and revised by AI. No teacher,
+# scholar, safeguarding lead, accessibility lead or privacy lead has reviewed or approved it, and
+# every page of it says so.
+# The block records two instructions the founder gave in chat on 16 December 2026 to the AI agent
+# that maintains the school (Claude Fable 5.2), who wrote them down here the same day. They are
+# quoted as typed. To make releases wait for the named reviewers again, set approvals to "required".
+release:
+  approvals: not-required
+  route: ai-review
+  reviewers: [ChatGPT, Gemini]
+  authorized_by: founder
+  date: "2026-12-16"
+  scope: Every course of the school, the initial launch included
+  statements:
+    - "please remove the requirement to have an approver. i authorize all the courses to be released as part of the initial school launch."
+    - "the course reviewing and approving process will be similar to university approval and reviewing process if you can check it from latest main. we use chatgpt and gemini to review and we process their feedback and once all medium to critical are resolved or dealt with, the courses is considered signed off and released automatically by you, no human needed to sign off"
+  recorded_by: Claude Fable 5.2 (AI agent), from the founder's instructions in chat
+
+# The reviews by named people that the school still asks for. Under "not-required" they no longer
+# hold a release back. They are still the only thing that makes a page say "Reviewed", and what is
+# missing is still counted in every build.
 roles:
   - id: teacher
     title: Qualified classroom teacher
