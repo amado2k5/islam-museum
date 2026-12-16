@@ -1,0 +1,137 @@
+id: qr-g06.u2.l8
+unit: qr-g06.u2
+number: 8
+slug: the-hum-on-nun
+title: A hum on nun
+question: Where is there a hum on a nun?
+outcome:
+  id: qr-g06.u2.o8
+  can: find a doubled nun inside a word and know that it is held with a hum
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: ghunnah, term: ghunnah, plain: "the nasal sound that goes with nun and mim; this course practises holding it when either has a doubling sign (shaddah)" }
+  - { id: doubling, term: doubling sign, plain: "a small sign, shaped rather like a tiny w, that doubles a letter" }
+sources: ["q:103:2", "q:67:4", "q:67:12", "q:67:13", "q:104:3", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: A sound you can feel
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Try a long "mmm" or "nnn" with your mouth closed or your tongue up. You can feel a buzz near your nose. Some letters in recitation are held with that kind of hum.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which letter do you think might hum when it is doubled?
+        options:
+          - { id: nun, text: "Nun, the n sound.", correct: true, feedback: "Yes. Nun, and also mim, hum when doubled." }
+          - { id: ba, text: "Ba, the b sound.", feedback: "A b is made with a little burst at the lips, not a hum through the nose." }
+          - { id: sin, text: "Sin, the s sound.", feedback: "An s hisses. Ask which sounds you can hum." }
+        unsure: "Say each sound and see which one you can hum."
+        hint: "Ask which sound you can hold with your nose buzzing."
+
+  - id: read
+    title: The rule
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: ghunnah
+      - type: gloss
+        term: doubling
+      - type: text
+        text: |
+          When a nun or a mim has a doubling sign, hold it with a hum through the nose.
+
+          Here we look at a doubled letter inside one word. Nun in the middle of a word is a small tooth with one dot above. At the end it is a deeper bowl with one dot.
+      - type: text
+        text: |
+          The doubling sign looks like a tiny w over the letter. It tells the reader to say the letter doubled. For nun and mim, the reader also holds it with a hum through the nose.
+
+          This lesson looks inside a word only. A doubling sign at the very start of a word depends on the word before it, so leave that for later.
+      - type: more
+        title: Where the rule comes from
+        text: "A short poem on recitation, Tuhfat al-Atfal, says to give a hum to a doubled mim and a doubled nun."
+        source: "w:tuhfat-al-atfal"
+      - type: verse
+        ref: "q:103:2"
+        marks:
+          - { words: [1], label: "A doubled nun, inside the word. Hold it with a hum." }
+        teach: |
+          This verse says that people are in a state of loss.
+      - type: verse
+        ref: "q:67:4"
+        marks:
+          - { words: [1], label: "A doubled mim, the other letter that hums." }
+      - type: text
+        text: |
+          A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation. This page shows you where to listen for it, and it cannot check your voice.
+      - type: example
+        title: A worked example
+        setup: "You want to check word 1 of verse 103:2."
+        moves:
+          - { label: Find, text: "Start at the right-hand end of the verse itself, skipping the opening line where it is shown. Word 1 is the first word." }
+          - { label: Look, text: "There is a nun with one dot, and a doubling sign over it." }
+          - { label: Do, text: "Hold the nun with a hum. A reliable recording shows how it sounds." }
+
+  - id: try
+    title: Find the hum
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:13"
+        numbered: true
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which letter is doubled in each word, and does it hum?
+        categories:
+          - { id: hum, label: "Doubled nun or mim: hum" }
+          - { id: nohum, label: "No doubled nun or mim" }
+        items:
+          - { id: i1, text: "Word 6 of verse 67:13.", category: hum, feedback: "It has a nun with a doubling sign inside the word." }
+          - { id: i2, text: "Word 9 of verse 67:13.", category: nohum, feedback: "It has a doubling sign, but not on a nun or a mim." }
+          - { id: i3, text: "Word 1 of verse 67:4.", category: hum, feedback: "It has a doubled mim." }
+        after: "A doubling sign alone is not enough. It must sit on a nun or a mim."
+        hint: "Find the doubling sign, then ask which letter is under it."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:12"
+        numbered: true
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: In verse 67:12, which word has a doubled nun inside it?
+        options:
+          - { id: w1, text: "Word 1.", correct: true, feedback: "Yes. Word 1 has a nun with a doubling sign, so it is held with a hum." }
+          - { id: w4, text: "Word 4.", feedback: "Word 4 has a doubling sign, but on a different letter. Check which letter carries it." }
+          - { id: w3, text: "Word 3.", feedback: "Word 3 has a nun, but without a doubling sign." }
+        unsure: "Look for the tiny w shape, then check the letter beneath it."
+        hint: "Ask two things: is there a doubling sign, and is it on a nun?"
+        retry:
+          prompt: "Another one. In verse 104:3, shown below, which word has a doubled nun inside it?"
+          options:
+            - { id: a, text: "Word 2.", correct: true, feedback: "Yes. Word 2 has a nun with a doubling sign, so it is held with a hum." }
+            - { id: b, text: "Word 1.", feedback: "Look for the doubling sign on a nun. Word 1 does not have one." }
+            - { id: c, text: "Word 3.", feedback: "Check word 3 again. None of its letters is a doubled nun." }
+      - type: verse
+        ref: "q:104:3"
+        numbered: true
+        teach: |
+          This verse is about a person who thinks wealth will make him live for ever.
+
+recall:
+  - { id: qr-g06.u2.l8.r1, q: "Which two letters hum when doubled?", a: "Nun and mim." }
+  - { id: qr-g06.u2.l8.r2, q: "Where is the doubled nun in verse 103:2?", a: "In word 1." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a small tooth with one dot and a tiny w above it. Label it "doubled nun: hum". Write 103:2, word 1 beside it.

@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: ih-g08.bridge.dates
+    title: Two calendars
+    minutes: 2
+    idea: |
+      Many dates in this course come in two forms. *AH* counts lunar years from the Hijrah, the move of Prophet Muhammad from Makkah to Madinah. *CE* is the common calendar. A converted date is approximate when the sources give only a year.
+    question:
+      id: dates
+      prompt: "A card says 724 AH (about 1324 CE). What does the word about warn you?"
+      options:
+        - id: approx
+          text: The CE year is a conversion and may be a little off.
+          correct: true
+          feedback: "Yes. A lunar year does not line up exactly with a CE year."
+        - id: guess
+          text: The event did not happen.
+          feedback: "About is a word on a date, not a doubt that anything happened."
+        - id: two
+          text: There were two events in two years.
+          feedback: "It is one date written in two calendars."
+      unsure: "Why might two calendars not line up exactly?"
+      hint: "Think about how the two calendars count a year."
+    example: |
+      "753 AH (1352 CE)": the first is the source's year, the second is the matching common year.
+    used_in: "Every lesson with a date."
+  - id: ih-g08.bridge.witness
+    title: Who saw it?
+    minutes: 2
+    idea: |
+      An *eyewitness* reports what they saw or heard themselves. A later writer or a writer far away passes on what others said. Both can be useful. Each can be wrong or leave things out.
+    question:
+      id: witness
+      prompt: "A writer describes a town he never visited. What does his book give you?"
+      options:
+        - id: reports
+          text: What he learned from others, which still needs care.
+          correct: true
+          feedback: "Yes. It is a report of reports."
+        - id: eye
+          text: What he saw with his own eyes.
+          feedback: "He did not visit, so this is not an eyewitness account."
+        - id: none
+          text: Nothing that can ever be used.
+          feedback: "A distant writer can keep valuable information. Weigh it."
+      unsure: "Did the writer stand where the thing happened?"
+      hint: "Ask where the knowledge came from."
+    example: |
+      "Al-Idrisi describes a city" tells you who said it, so a reader can weigh it.
+    used_in: "Units 1, 3 and 5."
+  - id: ih-g08.bridge.lines
+    title: Solid and dashed
+    minutes: 2
+    idea: |
+      On this course's maps a *solid* line joins places that a source links by a road or a journey, and the stops between may be left out. A *dashed* line marks a possible link. Neither line shows the road or sea route taken.
+    question:
+      id: lines
+      prompt: "Two towns are joined by a dashed line. Which statement is fair?"
+      options:
+        - id: open
+          text: No direct journey between them is named here.
+          correct: true
+          feedback: "Yes. It says what the map has not shown."
+        - id: never
+          text: Nobody ever travelled between them.
+          feedback: "A missing report does not prove that."
+        - id: path
+          text: The line shows the road people took.
+          feedback: "A line joins two places. It is not the path."
+      unsure: "What would make the line solid?"
+      hint: "Look for what a source must give."
+    example: |
+      "Ibn Battuta says he went from Sijilmasa to Walata" makes that line solid.
+    used_in: "Maps in the course."
+  - id: ih-g08.bridge.earlier
+    title: Earlier in Islamic history
+    minutes: 2
+    idea: |
+      Muslim communities spread over several centuries across North Africa, al-Andalus and Asia. This course starts from that wider world and looks at West Africa, the East African coast and the Indian Ocean.
+    question:
+      id: earlier
+      prompt: "Which of these is a place this course looks at?"
+      options:
+        - id: coast
+          text: The East African coast.
+          correct: true
+          feedback: "Yes. It is the Swahili coast and its ports."
+        - id: north
+          text: The frozen north of Europe.
+          feedback: "This course does not study that."
+        - id: pacific
+          text: Islands of the Pacific.
+          feedback: "They are not part of this course."
+      unsure: "Think of the three places named in the course's title and units."
+      hint: "Look for one of the course's three regions."
+    example: |
+      A trader's ship and a desert caravan can both carry goods between places that share a faith.
+    used_in: "Any lesson, as background."

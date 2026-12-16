@@ -1,0 +1,139 @@
+id: hd-g10.u7.l26
+unit: hd-g10.u7
+number: 26
+slug: chain-wording-and-teaching
+title: Chain, wording, teaching
+question: Is a judgement of a chain a judgement of the meaning?
+outcome:
+  id: hd-g10.u7.o2
+  can: keep a comment on a chain apart from a claim about the wording or the teaching
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+  - { id: chain, term: chain, plain: "the line of named narrators through whom a report was passed on" }
+  - { id: wording, term: wording, plain: "the particular words in which a report is given" }
+  - { id: teaching, term: teaching, plain: "the advice or idea that the words carry" }
+sources: ["q:17:36", "w:ibn-rajab-jami"]
+
+steps:
+  - id: open
+    title: A quick conclusion
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Yara, reads that a scholar questioned the chain of a report that advises good character. She tells her friend, "So good character is not really advised."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has the scholar's question about the chain shown, taken by itself?
+        options:
+          - id: chainonly
+            text: Something about how this report was passed on.
+            correct: true
+            feedback: "Read on. Ask what else the scholar says before going further."
+          - id: false
+            text: That the advice in the report is mistaken.
+            feedback: "Keep this guess and test it against what the scholar actually says about related words."
+          - id: sure
+            text: That every other report with this advice is doubtful.
+            feedback: "Keep this guess, and look for whether other routes are mentioned at all."
+        unsure: "Ask which thing was questioned: the path of the words, or the advice itself?"
+        hint: "Name the thing the scholar was looking at."
+
+  - id: read
+    title: Three things to keep apart
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: wording
+      - type: gloss
+        term: teaching
+      - type: more
+        title: The case of one report
+        text: |
+          Ibn Rajab discusses a report al-Tirmidhi related, on being mindful of God. He says the chain was narrated in different ways, and that the grading of *sound* found in some copies is far-fetched. He records al-Tirmidhi's grading of it as *hasan* without challenging it there. He also says this advice is reported from Prophet Muhammad to Muadh and Abu Dharr through other routes, and cites several with related words.
+        source: "w:ibn-rajab-jami"
+      - type: text
+        text: |
+          Ibn Rajab, a later scholar, questions part of the chain of a report al-Tirmidhi related about being mindful of God. In the same discussion he reports that related words reach us by other routes. So his doubt about one chain is not a statement that the advice is false. He does not say that.
+
+          A chain is one path. Wording is the exact words on that path. Teaching is what the words advise. A finding about one is not automatically a finding about the others.
+
+          So when you meet a comment, first name what it is about. Then write only that. If you want to say something about the other two, look for what the writer actually says about them.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A caution about knowing
+        teach: |
+          This verse tells the listener not to follow what they have no knowledge of, and says that hearing, sight and heart will each be asked about.
+        applies: |
+          We use it as a reason to claim only what we know. The verse does not mention hadith, chains or grading; that use is ours.
+      - type: example
+        title: A worked example
+        setup: "An invented sentence: the chain is doubted, so the words are invented."
+        moves:
+          - { label: About the chain, text: "A named scholar questioned how it was passed on." }
+          - { label: About the wording, text: "Nothing shown says these words were made up." }
+          - { label: About the teaching, text: "Related advice is reported by other routes, says Ibn Rajab." }
+
+  - id: try
+    title: Which thing is it about?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Is each sentence about the chain, the wording or the teaching?
+        categories:
+          - { id: chain, label: "The chain" }
+          - { id: wording, label: "The wording" }
+          - { id: teaching, label: "The teaching" }
+        items:
+          - { id: i1, text: "One narrator is not known to have heard from the person named before him.", category: chain, feedback: "It is about a link between people who passed the report on." }
+          - { id: i2, text: "A second route has slightly different words.", category: wording, feedback: "It compares the words used." }
+          - { id: i3, text: "The advice is to follow a bad deed with a good one.", category: teaching, feedback: "It states what the words advise." }
+          - { id: i4, text: "Some narrate it with a link left unnamed.", category: chain, feedback: "A missing name is a matter of the chain." }
+          - { id: i5, text: "One version says in private and in public.", category: wording, feedback: "It reports particular words." }
+        hint: "Ask whether the sentence names people, exact words, or advice."
+
+  - id: transfer
+    title: A new conclusion
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented case. A scholar writes that one route of a report about returning a greeting has a break in it. A classmate says, "So there is no need to greet anyone."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply stays within what was said?
+        options:
+          - id: within
+            text: He spoke of one route; he did not say greeting is unimportant.
+            correct: true
+            feedback: "Yes. You keep the finding with the route and add nothing about the duty or the advice."
+          - id: all
+            text: He spoke of one route; so every route of this advice is broken.
+            feedback: "One route was described. Nothing was said about others."
+          - id: true
+            text: He spoke of one route; so the advice is proven by other routes.
+            feedback: "No other route was mentioned in this case. You would be adding one."
+        unsure: "Look at what was actually said. Which words did your classmate add?"
+        hint: "Ask which reply claims nothing the scholar did not say."
+        retry:
+          prompt: "Another invented case. A scholar says one wording of a report is less established than another. Someone concludes the whole report is false. Which reply is careful?"
+          options:
+            - { id: words, text: "He compared two wordings; he did not call the report false.", correct: true, feedback: "Yes. A comparison of wordings is not a verdict on everything." }
+            - { id: agree, text: "One wording is weaker; so the whole report falls with it.", feedback: "The stronger wording is still there. The conclusion goes further than the finding." }
+            - { id: none, text: "Wordings do not matter; so his comparison tells us nothing.", feedback: "It does tell us something, about which words are better established." }
+recall:
+  - { id: hd-g10.u7.l26.r1, q: "Name the three things this lesson keeps apart.", a: "The chain, the wording and the teaching." }
+  - { id: hd-g10.u7.l26.r2, q: "What does Ibn Rajab add beside his doubt about one chain?", a: "That related words of this advice are reported through other routes." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: chain, wording, teaching. Put these in them: a narrator is not known to have heard the one before; another version adds in private and in public; follow a bad deed with a good one. Then write one sentence that a finding in the first column does not decide on its own. Answers: chain, wording, teaching in that order.

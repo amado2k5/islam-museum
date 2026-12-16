@@ -1,0 +1,145 @@
+id: qr-g06.u6.l21
+unit: qr-g06.u6
+number: 21
+slug: a-plain-warning
+title: A plain warning
+question: What do verses 6 to 8 warn of?
+outcome:
+  id: qr-g06.u6.o21
+  can: state plainly and calmly what verses 6 to 8 warn of and whom they speak about
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: warning, term: warning, plain: "words that tell of a danger before it comes, so that a person can take care" }
+  - { id: disbelieve, term: disbelieve, plain: "not to believe, or to reject belief" }
+  - { id: wardens, term: wardens, plain: "keepers: the ones in charge of a place" }
+sources: ["q:67:6-8", "q:67:12"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A sign by a pond says: "Deep water." It is put there before anyone is hurt, so that people take care.
+
+          Some verses of the Qur'an warn people too. They speak about what comes after this life.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a warning for?
+        options:
+          - id: care
+            text: To tell of a danger in time, so people can take care.
+            correct: true
+            feedback: "Yes. A warning comes before, while there is still time to act."
+          - id: blame
+            text: To show who was at fault after something has happened.
+            feedback: "That looks backwards. Think about when the sign by the pond is put up."
+          - id: scare
+            text: To make people feel afraid, without anything to do about it.
+            feedback: "A warning may be serious, but it is there so that people can do something."
+        unsure: "Think about the sign by the pond. When is it useful?"
+        hint: "Does a warning come before or after?"
+
+  - id: read
+    title: Read calmly
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:6-8"
+        teach: |
+          These verses say that those who *disbelieve* in their Lord will have the punishment of hell, a bad end. When they are thrown into it they hear it roar as it boils. It is as if it would burst with rage. Each time a group is thrown in, its *wardens* ask them whether no warner came to them.
+        applies: |
+          We say what the verses say and add nothing. The verses give no list of names, and a learner does not decide which person they are about. In verses 8 to 10 the people say a warner came and they denied him.
+      - type: gloss
+        term: warning
+      - type: gloss
+        term: disbelieve
+      - type: gloss
+        term: wardens
+      - type: safety
+        title: If this worries you
+        text: |
+          These are serious verses. The same surah calls Allah the Forgiving (verse 2), and speaks of forgiveness and a great reward (verse 12). If you feel worried or frightened, tell a parent, a teacher or another safe adult you trust. You do not have to carry it alone.
+      - type: verse
+        ref: "q:67:8"
+        numbered: true
+      - type: text
+        text: |
+          Following verse 8: a small pause sign stands after word 4. You may stop there, but it is better to carry on. The wardens' question comes in the second half of the verse.
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to write one calm line about verse 6."
+        moves:
+          - { label: Who, text: "Those who disbelieve in their Lord." }
+          - { label: What, text: "The punishment of hell." }
+          - { label: One line, text: "\"Verse 6 warns those who disbelieve in their Lord of the punishment of hell, a bad end.\"" }
+
+  - id: try
+    title: Say who and what
+    minutes: 4
+    blocks:
+      - type: sort
+        id: verses
+        evidence: guided
+        prompt: Which verse says each thing?
+        categories:
+          - { id: six, label: "Verse 6" }
+          - { id: seven, label: "Verse 7" }
+          - { id: eight, label: "Verse 8" }
+        items:
+          - { id: a, text: "Those who disbelieve in their Lord have a bad end.", category: six, feedback: "Verse 6 names who and what." }
+          - { id: b, text: "Those thrown in hear it roar as it boils.", category: seven, feedback: "This is verse 7." }
+          - { id: c, text: "The wardens ask whether a warner came.", category: eight, feedback: "The question is in verse 8." }
+          - { id: d, text: "It is as if it would burst with rage.", category: eight, feedback: "Verse 8 begins with this." }
+        hint: "Read each verse's meaning once, then take one line at a time."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A younger pupil asks Hana, "What are verses 6 to 8 about?" Hana wants an answer that is true and calm.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer should Hana give?
+        options:
+          - id: plain
+            text: "They warn those who disbelieve in their Lord of punishment in hell, and tell of a question they are asked."
+            correct: true
+            feedback: "Yes. It says whom the verses speak of and what they warn of, with nothing added."
+          - id: wider
+            text: "They warn everyone who has ever made a mistake that they will surely be punished in hell."
+            feedback: "Verse 6 speaks of those who disbelieve in their Lord, not of everyone who makes a mistake."
+          - id: pointed
+            text: "They warn about particular people we know, and tell us which of them will be punished."
+            feedback: "The verses name no one we know. A learner does not judge anyone's heart."
+        unsure: "Check two things in each answer: who is spoken of, and whether anything is added."
+        hint: "Look at the words in verse 6 that say who."
+        retry:
+          prompt: "Another one. A pupil writes about verse 7: they hear a quiet, gentle sound. What is the repair?"
+          options:
+            - { id: roar, text: "The verse says they hear its roaring as it boils.", correct: true, feedback: "Yes. Keep the verse's own idea, and add nothing to it." }
+            - { id: voice, text: "The verse says the wardens shout at them as they fall.", feedback: "The wardens ask a question in verse 8. Verse 7 speaks of the roaring." }
+            - { id: cut, text: "Leave verse 7 out, because serious verses should not be said.", feedback: "A calm, short restatement is better than leaving a verse out. If it worries you, talk to a safe adult you trust." }
+
+recall:
+  - { id: qr-g06.u6.l21.r1, q: "Whom does verse 6 speak about, and what does it warn of?", a: "Those who disbelieve in their Lord. It warns of the punishment of hell, a bad end." }
+  - { id: qr-g06.u6.l21.r2, q: "What do the wardens ask in verse 8?", a: "Whether no warner came to them." }
+
+explore:
+  - title: Another verse of the same surah
+    text: |
+      Verse 12 speaks of forgiveness and a great reward. Who does it say will have them?
+    source: "q:67:12"
+    answer: "Those who fear their Lord in secret."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes numbered 6, 7 and 8. In each, write one short, calm sentence in your own words about what that verse says. Draw no picture. Check each sentence against the print pack's meaning of the verse.

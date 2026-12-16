@@ -1,0 +1,223 @@
+id: qr-g06.u1
+number: 1
+slug: unit-1
+title: How to follow a recitation
+question: How can you follow along and know where you are?
+intro: |
+  Following a recitation is a skill. In this unit you find your place by surah, verse and word, notice two small pause signs, sort what you can check from what only a qualified teacher or reciter can check, and learn a short practice routine. There is no recording here: listen with a teacher, or with a recitation your family already uses.
+lessons: [qr-g06.u1.l1, qr-g06.u1.l2, qr-g06.u1.l3, qr-g06.u1.l4]
+likely_error: "Reading an Arabic line from the left, or guessing what a small sign means."
+repair: "Start at the right. Use the surah and verse numbers to find your place. When you meet a sign you do not know, look it up or ask before acting on it."
+summary_points:
+  - "A place is written as surah and verse: 103:2 is surah 103, verse 2."
+  - "Arabic is read from right to left, so word 1 is at the right-hand end of the verse itself, after the opening line where it is shown."
+  - "The pause sign in 104:4 allows a stop but prefers carrying on. The one in 67:2 allows either."
+  - "You can check the text yourself. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation."
+  - "Practise in steps: listen, follow, pause, repeat, explain, revisit."
+key_visual: qr-u1-right-to-left
+handout:
+  title: My place-finder
+  task: |
+    Fold a sheet into four boxes. In box 1 write how 103:2 is read: surah, then verse. In box 2 draw an arrow for the reading direction. In box 3 write what the two pause signs allow. In box 4 write the six practice steps in order.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g06.u1.inv
+  title: The lost reader
+  minutes: 20
+  brief: "A new pupil keeps losing the place while following a recitation. You make a helper card that shows where to look and what two small signs allow."
+  steps:
+    - id: place
+      title: Find the place
+      minutes: 6
+      blocks:
+        - type: verse
+          ref: "q:103:3"
+          numbered: true
+        - type: choice
+          id: ref
+          evidence: guided
+          prompt: The pupil says, "We are at word 1 of 103:3." Where should the finger be?
+          options:
+            - { id: right, text: "At the right-hand end of verse 3 itself.", correct: true, feedback: "Yes. 103:3 is verse 3, and word 1 is at the right-hand end." }
+            - { id: left, text: "At the left-hand end of the first line of verse 3.", feedback: "Words are counted from the right, so word 1 is at the other end." }
+            - { id: other, text: "At the third word of verse 1 in the same surah.", feedback: "The second number names the verse, not the word." }
+          unsure: "Which number is the verse, and where does counting start?"
+          hint: "Ask what each number stands for."
+    - id: signs
+      title: Two pause signs
+      minutes: 7
+      blocks:
+        - type: verse
+          ref: "q:104:4"
+          marks:
+            - { words: [1], label: "A pause sign follows this word." }
+        - type: verse
+          ref: "q:67:2"
+          marks:
+            - { words: [8], label: "A pause sign follows this word." }
+        - type: sort
+          id: meanings
+          evidence: guided
+          prompt: Which meaning goes with which sign? Tanzil says one allows a stop but prefers carrying on, and one allows either.
+          categories:
+            - { id: better, label: "Carrying on is better" }
+            - { id: either, label: "Either is fine" }
+          items:
+            - { id: a, text: "The sign after word 1 of verse 104:4.", category: better, feedback: "This sign allows a stop but prefers carrying on." }
+            - { id: b, text: "The sign after word 8 of verse 67:2.", category: either, feedback: "This sign allows stopping or carrying on equally." }
+            - { id: c, text: "A sign with the same shape as the one after word 1 of 104:4.", category: better, feedback: "The same shape carries the same meaning." }
+          hint: "Ask what the lesson on signs said about each example."
+    - id: card
+      title: Make the card
+      minutes: 7
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Write or say a helper card: where to start, how to read 103:3, and what each pause sign allows."
+          model: |
+            Start at the right of the verse itself, skipping the opening line ('In the name of Allah...') where it is shown. In 103:3, 103 is the surah and 3 is the verse. A sign like the one in 104:4 allows a stop but prefers carrying on. A sign like the one in 67:2 allows either. If you meet another sign, ask.
+          criteria:
+            - "The card gives the reading direction."
+            - "The card reads 103:3 correctly."
+            - "The card matches each sign with its meaning."
+  product: "A small helper card for following a recitation."
+  self_check:
+    - "My card says where an Arabic line starts."
+    - "My card says which number is the surah."
+    - "My card tells what each sign allows."
+  paper: "Draw the card on paper. Write the direction, one reference and the two sign meanings. Show it to a trusted adult or teacher if you like."
+checks:
+  a:
+    id: qr-g06.u1.ca
+    title: Check A
+    items:
+      - id: qr-g06.u1.ca.1
+        goal: qr-g06.u1.o1
+        kind: recall
+        rationale: "Recall of reading direction from lesson 1."
+        type: choice
+        prompt: In which direction is a line of Arabic read?
+        options:
+          - { id: rl, text: "From right to left.", correct: true, feedback: "Yes. Start at the right-hand end." }
+          - { id: lr, text: "From left to right.", feedback: "That is how English runs, not Arabic." }
+          - { id: tb, text: "From bottom to top.", feedback: "Lines follow one another from top to bottom, and each runs sideways." }
+        unsure: "Think of where word 1 sits."
+        hint: "Ask which side word 1 is on."
+      - id: qr-g06.u1.ca.2
+        goal: qr-g06.u1.o2
+        kind: meaning
+        rationale: "Meaning of the sign in 67:2, from lesson 2."
+        type: choice
+        prompt: What is the complete rule of a pause sign like the one in verse 67:2, including which is better?
+        options:
+          - { id: either, text: "Stop or carry on; neither is better.", correct: true, feedback: "Yes. Both are fine with this sign." }
+          - { id: must, text: "Stop if you like, though carrying on is better.", feedback: "That is the rule of the other sign. This one prefers neither." }
+          - { id: never, text: "Carry on.", feedback: "This is only part of the rule. A stop is equally good." }
+        unsure: "Think about the difference between the two signs."
+        hint: "Ask whether this sign prefers one action."
+      - id: qr-g06.u1.ca.3
+        goal: qr-g06.u1.o3
+        kind: source
+        show: "q:103:2"
+        rationale: "Sorting what text shows from what needs a qualified listener, lesson 3."
+        type: choice
+        prompt: With the verse shown, which thing can you check without a teacher or reciter?
+        options:
+          - { id: ref, text: "That the number beside it is 103:2.", correct: true, feedback: "Yes. The reference is printed." }
+          - { id: sound, text: "That your reading of it sounded right.", feedback: "Sound needs someone to hear you." }
+          - { id: mem, text: "That you have it by heart without slips.", feedback: "A qualified teacher or reciter needs to hear you." }
+        unsure: "Ask what you can see on the page."
+        hint: "Ask: can it be seen, or must it be heard?"
+      - id: qr-g06.u1.ca.4
+        goal: qr-g06.u1.o4
+        kind: apply
+        rationale: "Applying the routine of lesson 4."
+        type: choice
+        prompt: A pupil has heard a verse and followed it with a finger. What comes next in the routine?
+        options:
+          - { id: pause, text: "Pause at the end of the verse.", correct: true, feedback: "Yes. Pause comes after follow." }
+          - { id: revisit, text: "Come back to it another week.", feedback: "Revisiting is the last step." }
+          - { id: explain, text: "Explain its meaning straight away.", feedback: "Pause and repeat come before explaining." }
+        unsure: "Say the six steps in order."
+        hint: "Ask which step follows 'follow'."
+      - id: qr-g06.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: reading direction and reference."
+        type: choice
+        prompt: "A friend looks for verse 67:3 and points to the left end of a line, saying it is word 1. What do you say?"
+        options:
+          - { id: right, text: "\"Start at the right end. That is where word 1 is.\"", correct: true, feedback: "Yes. Arabic runs from right to left." }
+          - { id: keep, text: "\"That is fine, either end can be word 1.\"", feedback: "Only one end begins the line. Arabic starts on the right." }
+          - { id: other, text: "\"Word 1 is in the middle of the line.\"", feedback: "Counting begins at the right-hand end, not in the middle." }
+        unsure: "Think about the direction of reading."
+        hint: "Ask where a line of Arabic begins."
+  b:
+    id: qr-g06.u1.cb
+    title: Check B
+    items:
+      - id: qr-g06.u1.cb.1
+        goal: qr-g06.u1.o1
+        kind: recall
+        rationale: "Recall of the surah:verse form from lesson 1."
+        type: choice
+        prompt: In the reference 67:5, what is 5?
+        options:
+          - { id: verse, text: "The verse number.", correct: true, feedback: "Yes. The surah comes first, then the verse." }
+          - { id: surah, text: "The surah number.", feedback: "The surah is the first number." }
+          - { id: word, text: "The word number.", feedback: "Word numbers are given separately." }
+        unsure: "Surah first, then what?"
+        hint: "Ask what the second number names."
+      - id: qr-g06.u1.cb.2
+        goal: qr-g06.u1.o2
+        kind: meaning
+        rationale: "Meaning of the sign in 104:4, from lesson 2."
+        type: choice
+        prompt: What is the complete rule of a pause sign like the one in verse 104:4, including which is better?
+        options:
+          - { id: better, text: "A stop, though carrying on is better.", correct: true, feedback: "Yes. A stop is allowed but carrying on is preferred." }
+          - { id: must, text: "Stop or carry on; neither is better.", feedback: "That is the rule of the other sign. This one prefers carrying on." }
+          - { id: none, text: "Carry on.", feedback: "This is only part of the rule. A stop is allowed too." }
+        unsure: "Remember which sign prefers carrying on."
+        hint: "Ask whether a stop is allowed, and which is better."
+      - id: qr-g06.u1.cb.3
+        goal: qr-g06.u1.o3
+        kind: source
+        show: "q:67:1"
+        rationale: "Self-check against listener check with a different verse, lesson 3."
+        type: sort
+        prompt: With verse 67:1 shown, who can check each thing?
+        categories:
+          - { id: self, label: "I can check it from the text" }
+          - { id: ear, label: "A teacher or reciter must hear me" }
+        items:
+          - { id: a, text: "Which surah and verse this is.", category: self, feedback: "The reference is printed." }
+          - { id: b, text: "How well a letter sounded.", category: ear, feedback: "Sound needs hearing." }
+          - { id: c, text: "How many words the line has.", category: self, feedback: "You can count them on the page." }
+        hint: "Ask: seen or heard?"
+      - id: qr-g06.u1.cb.4
+        goal: qr-g06.u1.o4
+        kind: apply
+        rationale: "Applying the routine to a different situation, lesson 4."
+        type: choice
+        prompt: A pupil said a verse back yesterday. Today the pupil is not sure of it. What fits the routine?
+        options:
+          - { id: again, text: "Revisit it and practise the steps again.", correct: true, feedback: "Yes. Revisiting is a step of its own." }
+          - { id: drop, text: "Leave it and never read it again.", feedback: "That drops the last step, coming back." }
+          - { id: rush, text: "Read it very fast to get past the gap.", feedback: "Rushing hides the unsure part." }
+        unsure: "Which step is about coming back?"
+        hint: "Ask what the routine does on another day."
+      - id: qr-g06.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at guessing what a sign means."
+        type: choice
+        prompt: A pupil meets a sign that is neither of the two studied. What is the careful thing to do?
+        options:
+          - { id: ask, text: "Look it up or ask a teacher.", correct: true, feedback: "Yes. A new sign may mean something different." }
+          - { id: same, text: "Treat it like the sign in 67:2.", feedback: "A different shape may mean something else." }
+          - { id: skip, text: "Make up a meaning that fits.", feedback: "A guess can become a habit." }
+        unsure: "What did lesson 2 say about unknown signs?"
+        hint: "Ask what you can do when you do not know a sign."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

@@ -1,0 +1,129 @@
+id: ih-g08.u7.l28
+unit: ih-g08.u7
+number: 28
+slug: what-a-building-can-add
+title: The ruins and the book
+question: What can a building add to a book?
+outcome:
+  id: ih-g08.u7.o4
+  can: say what a building or ruin could add to a traveller's words, and what it cannot show by itself
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: ruins, term: ruins, plain: "what is left of buildings that have broken down" }
+  - { id: local, term: local evidence, plain: "evidence that comes from the place itself, such as something built there" }
+  - { id: heritage, term: World Heritage, plain: "places on an international list of places to be protected for everyone" }
+sources: ["w:museum-records", "w:lee-ibn-battuta-1829"]
+
+steps:
+  - id: open
+    title: Something still standing
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil reads that Kilwa has old ruins. She says, "Now I do not need the traveller's book. The buildings can tell me everything."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think about her idea?
+        options:
+          - { id: add, text: "Ruins could add clues, but they cannot replace what a writer tells.", correct: true, feedback: "Yes. Ruins and a book can tell different kinds of things, so each can help with the other." }
+          - { id: replace, text: "Ruins are solid and real, so they answer all the questions a book can.", feedback: "A wall does not say the name of a king or how a guest was welcomed. Ask what a wall can show." }
+          - { id: useless, text: "Ruins are only broken stones, so they cannot add anything to a book.", feedback: "Something that was built is evidence that people built there. It can add to a written report." }
+        unsure: "What could you learn by looking at a building that a book might not tell?"
+        hint: "Ask what a building can show, and what only words can say."
+
+  - id: read
+    title: Two kinds of clue
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: ruins
+      - type: gloss
+        term: local
+      - type: text
+        text: |
+          The museum's record calls Kilwa a Swahili island city off Tanzania. It says that in medieval times it was a centre of the gold trade, and that its ruins are World Heritage. No checked archaeological detail about them is available to the school. *Ruins* there are a kind of *local evidence*.
+      - type: gloss
+        term: heritage
+      - type: text
+        text: |
+          Ibn Battuta says that Kilwa's houses were wooden. The record does not say what the ruins are made of, when each part was built, or who used it. So we cannot say that the ruins are the houses he saw.
+
+          He also says that in those lands people seldom gave gold as a gift. The record speaks of a gold *trade*. A gift and a trade are different things, so these two statements need not disagree. Neither one by itself tells how much gold passed through the city.
+      - type: example
+        title: A worked example
+        setup: "What could a ruined wall add to a report that says a town had large houses?"
+        moves:
+          - { label: It may show, text: "That something was built in that spot, and how it was made, if people study it." }
+          - { label: It may not show, text: "Whose home it was, or whether the writer ever saw it." }
+          - { label: Next step, text: "Find out when it was built before joining it to the writer's words." }
+      - type: more
+        title: The record of Kilwa
+        source: "w:museum-records"
+        text: |
+          The Kilwa record is short and is still a draft. The museum also has a draft card for a mosque at Kilwa that has not yet been checked, so this lesson does not rely on it.
+      - type: more
+        title: The traveller's words
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          The statements about wooden houses and gifts are from Lee's 1829 translation of Ibn Battuta.
+
+  - id: try
+    title: What could a building add?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: building-or-book
+        evidence: guided
+        prompt: "Could a ruin, once studied, be expected to help with this? Or would it need words or another source?"
+        categories:
+          - { id: ruin, label: A studied ruin could help }
+          - { id: words, label: Needs words or another source }
+        items:
+          - { id: material, text: "What a building was made of", category: ruin, feedback: "What is left can be looked at and tested." }
+          - { id: place, text: "Where on the island a building stood", category: ruin, feedback: "A ruin is found in a particular place." }
+          - { id: welcome, text: "How a visitor was greeted on arrival", category: words, feedback: "A greeting leaves no wall. A report can describe it." }
+          - { id: judged, text: "What a traveller thought of the people", category: words, feedback: "His thoughts are in what he said or wrote." }
+        hint: "Ask: could this still be there to look at, or did it need someone to tell it?"
+        unsure: "Picture a broken wall. What can you find out from it by looking, and what can it not say?"
+
+  - id: repair
+    title: Do not join them too fast
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "He saw wooden houses and there are ruins, so the ruins are those houses." Two facts about one place do not make one story. First we would need to know what the ruins are and when they were built. Until then, keep them side by side.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up diary says a town had a large inn. Today there is a stone floor near the old road, not yet dated. What is fair to say?"
+        options:
+          - { id: open, text: "The floor may be worth studying, but we cannot yet say it is the inn.", correct: true, feedback: "Yes. It keeps both clues and names what is missing: a date and a link between them." }
+          - { id: inn, text: "The floor is the inn, because both are in the same town.", feedback: "Many things can stand in one town. Nothing shows this floor was the inn." }
+          - { id: nothing, text: "There was no inn, since a stone floor is not an inn.", feedback: "A floor that has not been studied does not prove the diary wrong." }
+        unsure: "What would you need to know before joining the floor to the diary?"
+        hint: "Ask what connects the two clues, apart from the town."
+        retry:
+          prompt: "Another one. A made-up letter mentions a painted tower. A round base of bricks is found, with no paint and no date. What is fair?"
+          options:
+            - { id: open, text: "The base might be worth checking, but nothing yet shows it is that tower.", correct: true, feedback: "Yes. It stays open and names what needs checking." }
+            - { id: tower, text: "The letter is right, and the base proves it was painted.", feedback: "No paint was found, so the base proves nothing about paint." }
+            - { id: false, text: "The letter is false, because the base has no paint on it now.", feedback: "Paint may not last, and the base may not even be that tower. Nothing settles the letter." }
+
+recall:
+  - { id: ih-g08.u7.l28.r1, q: "Name one thing a studied ruin could help with and one it cannot say by itself.", a: "It could help show what was built and from what. It cannot say how a visitor was welcomed." }
+  - { id: ih-g08.u7.l28.r2, q: "Why should the Kilwa ruins not be called Ibn Battuta's wooden houses?", a: "The record does not say what they are made of, when they were built or who used them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes, "Book" and "Building". In "Book" write two things from Ibn Battuta about Kilwa. In "Building" write that the record says there are ruins. Draw a dashed line between the boxes and write on it what you would need to know to join them.

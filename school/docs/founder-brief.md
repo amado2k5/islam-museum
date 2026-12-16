@@ -3,6 +3,14 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Islamic History 9, 16 December 2026
+
+`ih-g09` ("Many clocks, many places", 32 lessons of 20 minutes) is released in the repository on the same route: ChatGPT
+and Gemini read all of it, every medium or worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed
+it off as an AI. No teacher, scholar or historian has reviewed it. A historian should look first at the dates, which all
+rest on the museum's draft records: the records pair "428/1029" for one event, give Iltutmish a birth year on weak pages,
+and disagree with themselves about the day of Ayn Jalut. It goes live only at your next school deploy.
+
 ## Hadith 9, 16 December 2026
 
 `hd-g09` ("Read the chain, check the claim", 32 lessons of 20 minutes) is released in the repository on the same route:
@@ -35,7 +43,18 @@ label "Final exhibition: three things I can explain" is from the Grade 6 course 
 deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
 the succession unit, the Elephant year and the treaty lessons.
 
+## Qur'an 6, 16 December 2026
+
+`qr-g06` ("Listen, follow, understand", 32 lessons: al-Asr, al-Humazah, al-Mulk 1 to 14 and three tajwid patterns)
+is released in the repository: ChatGPT read all 349 pages and Gemini all three parts; 94 findings fixed, rejected or
+deferred; signed off by the AI. **No teacher, scholar or reciter has checked the tajwid statements or anything else.**
+A qualified reciter should look first at unit 2 (lam and ghunnah), unit 3 lesson 12 (qalqalah) and the word numbers.
+No recording exists. The page layout now puts a surah's opening line on its own line in every course.
+
 ## Hadith 7, 16 December 2026
+
+`qr-g07` ("Tag and explain", 32 lessons) is released in the repository on the same route. A reciter should read it
+before anyone relies on its tajwid statements.
 
 `ih-g07` ("Cities that connected", 32 lessons) is released in the repository on the same route. Deployment is yours.
 One thing to fix outside the school: the museum's English Baghdad page gives the Basra and Kufa gates the other way
@@ -56,6 +75,13 @@ it. A person should look first at Unit 2 (becoming answerable), Unit 3 (the cond
 (fasting in illness, the ransom in 2:184, shortening the prayer), the grading of Abu Dawud 4398 and the safeguarding
 wording in lessons 24 and 27. It goes live only at your next school deploy.
 
+## Islamic History 8, 16 December 2026
+
+`ih-g08` ("Routes across sand and sea", 32 lessons) is released in the repository on the AI-review route. The
+reviewers found more here than in the other courses (ChatGPT 9 high), and part of it came from the museum's own
+records: `docs/facts-to-verify.md` names four that look wrong and were not edited. A historian should look first at
+the Mansa Musa lessons, the maps and the buildings. Going live is your deploy.
+
 ## Hadith 8, 16 December 2026
 
 `hd-g08` ("One teaching, told in more than one way", 32 lessons) is released in the repository on the AI-review
@@ -64,6 +90,8 @@ No teacher or scholar has reviewed it. A scholar should look first at the unit o
 claims about Arabic wording. Going live is your deploy.
 
 ## Islamic Studies 8, 16 December 2026
+
+Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
 
 Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
 the purposes of the law and stewardship) is also released in the repository on its AI review. No teacher or scholar
@@ -179,3 +207,7 @@ route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, r
 No teacher or scholar has reviewed it. It gives no ruling on any family, financial or legal matter. A scholar
 should look first at the lessons on parents and marriage, the debt, riba and waqf lessons, the school differences
 and the lessons on other faiths. Going live is your deploy.
+
+## Hadith 11, 16 December 2026
+
+The second Grade 11 course (32 lessons on commentaries, reports that seem to disagree and applying study with care, ending in a comparison with caveats) is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher or scholar has reviewed it. It gives no ruling and never says which report prevails. A scholar should look first at the restatements of al-Nawawi and Ibn Hajar. Going live is your deploy.

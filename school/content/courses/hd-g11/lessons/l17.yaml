@@ -1,0 +1,159 @@
+id: hd-g11.u5.l17
+unit: hd-g11.u5
+number: 17
+slug: two-sides-of-writing
+title: Told not to write, asked to write
+question: What do the two sides say?
+outcome:
+  id: hd-g11.u5.o1
+  can: retell what each of three reports says about writing, without stretching any of them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: report, term: report, plain: "an account passed on about what was said or done, here found in a hadith collection" }
+  - { id: companion, term: Companion, plain: "someone who met Prophet Muhammad while believing in him and died as a Muslim" }
+sources: ["h:muslim-3004", "h:bukhari-113", "h:bukhari-2434"]
+
+steps:
+  - id: open
+    title: Two cards on one desk
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up study club, two students each bring one card to the table. Rami's card says: writing was forbidden. Lina's card says: writing was asked for. Each is sure the other has made a mistake. The club leader asks them to read the reports before anyone argues.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, which is the best guess about these two cards?
+        options:
+          - id: both
+            text: Each card may rest on a real report, so both need to be read.
+            correct: true
+            feedback: "A good start. Two cards can each point to a report. The next step is to read what each report says."
+          - id: one
+            text: One card must be invented, because they cannot both come from reports.
+            feedback: "It is too early to say that. Two reports can sound different and still both be real reports. Read them first."
+          - id: longer
+            text: The card with the longer explanation is the right one.
+            feedback: "Length does not tell you what a report says. Go to the reports themselves."
+        unsure: "What would you need to see before you could say anything about either card?"
+        hint: "Ask where each card got its claim."
+
+  - id: read
+    title: Three reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-3004"
+        teach: |
+          A report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri, says that Prophet Muhammad told them not to write from him anything other than the Qur'an, to erase what had been written, and that there is no harm in narrating from him. It gives a grave warning against lying about him.
+      - type: source
+        ref: "h:bukhari-113"
+        teach: |
+          A report in Sahih al-Bukhari (number 113), narrated by Abu Hurayrah, says that no Companion passed on more reports than he did, except Abdullah ibn Amr, who used to write them down while Abu Hurayrah did not.
+      - type: source
+        ref: "h:bukhari-2434"
+        teach: |
+          A longer report in Sahih al-Bukhari (number 2434), narrated by Abu Hurayrah, ends with a man called Abu Shah asking to have the speech written for him. Prophet Muhammad told them to write for Abu Shah.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: companion
+      - type: text
+        text: |
+          Read together, one report says not to write, one shows a request for writing that was accepted, and one mentions a Companion who wrote. These reports alone do not tell us how to fit them together. That is the work of commentators, in the next lessons.
+      - type: text
+        text: |
+          As you read, keep three things apart for each report: who narrates it, what it says was done or asked, and what it leaves out. The narrator is the person the account is passed on from. None of these three reports explains why one instruction is given and another request is accepted.
+      - type: example
+        title: A worked example
+        setup: "A classmate says: \"Abu Hurayrah wrote everything down.\" Test it against report 113."
+        moves:
+          - { label: What it says, text: "Abu Hurayrah did not write, while Abdullah ibn Amr did." }
+          - { label: Verdict on the claim, text: "The claim is not supported. The report says the opposite about Abu Hurayrah." }
+
+  - id: try
+    title: Which report says it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Put each statement under the report that says it.
+        categories:
+          - { id: m3004, label: "Muslim 3004" }
+          - { id: b113, label: "Bukhari 113" }
+          - { id: b2434, label: "Bukhari 2434" }
+        items:
+          - { id: i1, text: "Erase what had been written from him other than the Qur'an.", category: m3004, feedback: "This instruction to erase belongs to report 3004." }
+          - { id: i2, text: "Abdullah ibn Amr used to write reports down.", category: b113, feedback: "Report 113 compares the two Companions." }
+          - { id: i3, text: "Write for Abu Shah.", category: b2434, feedback: "This comes at the end of report 2434, after a man asked." }
+          - { id: i4, text: "There is no harm in narrating from me.", category: m3004, feedback: "The same report that says not to write also says there is no harm in narrating from him." }
+        hint: "Ask of each statement: is it about a ban, a habit of a Companion, or one man's request?"
+
+  - id: repair
+    title: A careless retelling
+    minutes: 3
+    blocks:
+      - type: choice
+        id: careless
+        evidence: guided
+        prompt: "Someone says: \"Report 3004 tells people not to pass on his words at all.\" What is wrong with this?"
+        options:
+          - id: narrate
+            text: The same report says there is no harm in narrating from him.
+            correct: true
+            feedback: "Yes. The report separates writing from telling others. Leaving out the second half changes the report."
+          - id: true
+            text: Nothing. A ban on writing is a ban on passing on words.
+            feedback: "Writing and telling aloud are different acts. Read what the report permits as well as what it tells them not to do."
+          - id: quran
+            text: It should say the ban was on writing the Qur'an.
+            feedback: "Look again. The report says not to write from him anything other than the Qur'an. The Qur'an is the exception."
+        unsure: "Read report 3004 to its end. What does it ask them to do besides not writing?"
+        hint: "A report can ask for one thing and refuse another. Look for both."
+
+  - id: transfer
+    title: A new claim
+    minutes: 3
+    blocks:
+      - type: choice
+        id: newclaim
+        evidence: independent
+        prompt: A poster says, "Reports show that no one ever wrote anything from Prophet Muhammad." What is the best reply?
+        options:
+          - id: two
+            text: Two of the reports we read mention writing that was asked for or done.
+            correct: true
+            feedback: "Yes. Reports 113 and 2434 both speak of writing, so the poster says more than the reports allow."
+          - id: agree
+            text: The poster is right, because report 3004 told them not to write.
+            feedback: "An instruction not to write does not by itself show that nothing was ever written. Other reports speak of writing."
+          - id: opposite
+            text: The poster is wrong, because everyone wrote all of his words.
+            feedback: "That swings too far. Report 113 names one Companion who wrote and one who did not."
+        reason:
+          prompt: Why does that reply hold?
+          options:
+            - { id: read, text: "It uses what the reports say and claims no more.", correct: true, feedback: "Right. It stays inside what was read." }
+            - { id: newest, text: "The later reports always cancel the earlier ones.", feedback: "Nothing you read says which came first, or that one cancels another." }
+        unsure: "Which of the three reports mention writing actually happening or being asked for?"
+        hint: "Count the reports that mention writing in any way other than refusing it."
+        retry:
+          prompt: "Another claim: \"Abu Hurayrah says everyone wrote like Abdullah ibn Amr.\" What is the best reply?"
+          options:
+            - { id: one, text: "Report 113 names only Abdullah ibn Amr as writing, and says Abu Hurayrah did not.", correct: true, feedback: "Yes. It says nothing about everyone." }
+            - { id: yes, text: "The claim is right, because Abdullah ibn Amr wrote.", feedback: "One person writing does not show that everyone did." }
+            - { id: no, text: "The claim is wrong, because report 113 says nobody wrote.", feedback: "The report says Abdullah ibn Amr used to write." }
+
+recall:
+  - { id: hd-g11.u5.l17.r1, q: "What does report 3004 say about writing and about narrating?", a: "It says not to write from Prophet Muhammad anything other than the Qur'an, to erase what had been written, that there is no harm in narrating from him, and gravely warns against lying about him." }
+  - { id: hd-g11.u5.l17.r2, q: "Which two reports mention writing being asked for or done?", a: "Bukhari 2434, where Abu Shah asked and Prophet Muhammad agreed, and Bukhari 113, which mentions that Abdullah ibn Amr wrote." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards headed Muslim 3004, Bukhari 113 and Bukhari 2434. On each, write one sentence in your own words saying what that report says about writing. Do not add why. Then lay them in two rows: "speaks against writing" and "mentions writing".

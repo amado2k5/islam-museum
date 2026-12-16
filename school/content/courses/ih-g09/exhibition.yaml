@@ -1,0 +1,67 @@
+id: ih-g09.exhibition
+title: Three layers of time
+minutes: 60
+intro: |
+  This is the last piece of the course. You build a timeline with at least three layers, one for each region you choose, using dates from the course. You mark one date you are unsure of, show one thing that happened at the same time in two places without saying one caused the other, and revise one claim.
+
+  You work alone, on paper or a printed sheet. Nothing is collected and no adult has to mark it. At the end you compare with two models and keep your work somewhere private.
+steps:
+  - title: Choose your layers.
+    text: "Pick three regions from the course. Draw three lines across a sheet, one for each. About 10 minutes."
+  - title: Add events.
+    text: "Choose two events for each layer from lesson pages. Write the year, the calendar and whose account it is. About 20 minutes."
+  - title: Mark doubt.
+    text: "Choose one date that is approximate or disputed and show it as a range or with a mark. About 10 minutes."
+  - title: Compare two layers.
+    text: "Write one sentence about two things that happened close in time, without claiming one caused the other. About 10 minutes."
+  - title: Revise and keep.
+    text: "Compare with the models and the checklist, rewrite one claim, and keep your sheet. About 10 minutes."
+cards:
+  sources:
+    - { id: src-days, label: "Days that turn", ref: "q:3:140", prompt: "What does the verse say about days of fortune?" }
+    - { id: src-nations, label: "Peoples that know one another", ref: "q:49:13", prompt: "What does the verse say peoples and tribes are made for?" }
+    - { id: src-span, label: "Within ten years", ref: "q:30:4", prompt: "What span does Pickthall's English give, and what does it not give? Commentators explain the Arabic as a few years." }
+    - { id: src-romans, label: "A defeat and a promise", ref: "q:30:2-4", prompt: "What do these verses say about the outcome later?" }
+  places:
+    - { id: place-baghdad, label: "Baghdad", prompt: "A city of caliphs on the Tigris.", caution: "A city layer does not show that nothing else happened elsewhere." }
+    - { id: place-cairo, label: "Cairo", prompt: "Where Mamluk sultans ruled.", caution: "A capital is not the whole country." }
+    - { id: place-delhi, label: "Delhi", prompt: "Capital of a sultanate.", caution: "Delhi is not all of South Asia." }
+    - { id: place-malacca, label: "Malacca", prompt: "A port city.", caution: "A port's story is not every island's story." }
+  cases:
+    - { id: case-same, label: "Same decade", prompt: "Two events in different regions fall in one decade." }
+    - { id: case-unsure, label: "Uncertain year", prompt: "A founding date is approximate." }
+    - { id: case-dispute, label: "Two days", prompt: "Two records give different days for a battle." }
+    - { id: case-gap, label: "Nothing in the record", prompt: "A region has no event in your decade." }
+example:
+  theme: "What was happening around 1260?"
+  source: "The museum's records. Label: the battle of Ayn Jalut is dated 658 AH, about 1260 CE; they also note a disagreement about the day."
+  place: "Cairo and Delhi. Label: two layers for two regions."
+  case: "Two days. Label: the record marks the day as disputed."
+  link: "In the same years a Mamluk army fought in Palestine while the Delhi Sultanate ruled northern India. I do not say either caused the other."
+models:
+  - level: clear
+    label: "West Asia: about 1055, Tughril Beg enters Baghdad (his entry record); about 1258, Baghdad is taken (sack record). South Asia: 1206, Delhi Sultanate begins, uncertain (Delhi record); about 1228, Iltutmish takes Multan (Multan record). Southeast Asia: 1297, Malik al-Salih dies (Pasai record); 1403, Malacca first named (Malacca record). All CE; all museum records."
+    comment: "Clear. Three regions, six events, a source for each and one doubt marked. To make it strong, give AH years, compare two layers and show a revision."
+  - level: strong
+    label: "West Asia: 447 AH, about 1055, Tughril Beg enters Baghdad; 656, about 1258, Baghdad taken. South Asia: 602, 1206, or 608, 1211 (two ways to count Delhi's start); 625, about 1228, Multan taken. Southeast Asia: 1297, Malik al-Salih dies; 806, 1403, Malacca first named. Museum record beside each. Multan and Baghdad are about thirty years apart; my sources state no link. Draft: Delhi began in 1206. Revised: 1206 or 1211, as the Delhi record gives both."
+    comment: "Strong. Doubt and its reason are visible, two layers are compared without a cause, and one revision is shown."
+rubric:
+  - criterion: Layers
+    look: "Everything is on one line."
+    clear: "Each region has its own layer."
+    strong: "Layers let a reader compare times without blending them."
+  - criterion: Sources
+    look: "No source is named."
+    clear: "Each date says where it comes from."
+    strong: "I also say where a record is a draft or a calculation."
+  - criterion: Doubt
+    look: "Every date looks equally certain."
+    clear: "One uncertain date is marked."
+    strong: "I say why it is uncertain."
+  - criterion: Claims
+    look: "My notes say one event caused another without support."
+    clear: "My notes keep time and cause apart."
+    strong: "I revised one claim and can say why."
+paper: "Turn a sheet sideways, draw three lines, label each with a region, and mark years in order from left to right."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

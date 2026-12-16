@@ -1,0 +1,147 @@
+id: ih-g09.u6.l24
+unit: ih-g09.u6
+number: 24
+slug: many-faiths-many-names
+title: Many faiths, many names
+question: "How did many faiths and languages share a land?"
+outcome:
+  id: ih-g09.u6.o24
+  can: "describe what the record shows of different communities living side by side, and say where it stops"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: pilgrimage, term: pilgrimage, plain: "a journey made to a place for religious reasons" }
+  - { id: vassal, term: vassalage, plain: "a state keeping some rule of its own while owing obedience to a stronger ruler" }
+  - { id: silence, term: silence of a record, plain: "something a source does not mention, which is not proof either way" }
+sources: ["q:49:13", "w:museum-records"]
+
+steps:
+  - id: open
+    title: One visit, many questions
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An old description says that people from India made a religious journey to a temple in a city whose ruler a writer calls a man of Quraysh. A pupil says: So everyone got along.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can one such report show?
+        options:
+          - id: part
+            text: One piece of shared life, but not how all people treated each other.
+            correct: true
+            feedback: "Yes. It shows something real and leaves much untold."
+          - id: all
+            text: That all communities in the region lived in full agreement.
+            feedback: "One visit cannot speak for every neighbour or every year."
+          - id: none
+            text: Nothing at all, since it is only one report.
+            feedback: "One report can show one thing. The task is to say how far it goes."
+        unsure: "Ask what the report mentions and what it leaves out."
+        hint: "Ask how much one event can tell about a whole region."
+
+  - id: read
+    title: What the record keeps
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          At Multan, the record cites Arabic writers about a temple with an image that people of India visited. The geographer Yaqut says the ruler of Multan, whom he calls a man of Quraysh, took most of the offerings. Yaqut compiled a geography and quotes an earlier writer, al-Istakhri, on the city. The record does not say when either wrote or when this was so.
+
+          In Delhi, early Muslim rulers strengthened and extended old Hindu walls to form their first city, known by an earlier name, Qil'a Ray Pithora. Urdu and Punjabi spell the name Dilli, and the early Muslim spelling was Dihli.
+      - type: gloss
+        term: pilgrimage
+      - type: text
+        text: |
+          Power was not equal. The record says that Ala al-Din Khalji reduced Hindu kingdoms of southern India to *vassalage*. It also says that people came from far away: in Delhi, Sultan Muhammad ibn Tughluq made the traveller Ibn Battuta, from Tangier, a judge.
+
+          These are scattered facts. They say little about daily life between neighbours, and that *silence* proves neither peace nor conflict.
+      - type: gloss
+        term: vassal
+      - type: gloss
+        term: silence
+      - type: source
+        ref: "q:49:13"
+        teach_heading: What the verse says
+        teach: |
+          This verse addresses all people. It says Allah created them male and female and made them nations and tribes so that they may know one another. In Pickthall's English, the noblest in Allah's sight is the best in conduct. Allah is Knower, Aware.
+        applies: |
+          Our own step: we take it as a reason to learn about people with care. It does not report what happened in Multan or Delhi, and we do not use it to judge any ruler or community.
+      - type: example
+        title: A worked example
+        setup: "Write one claim with its limit."
+        moves:
+          - { label: Shows, text: "Indians visited a temple at Multan, according to writers the record cites." }
+          - { label: Limit, text: "It does not say how ordinary neighbours treated one another." }
+      - type: more
+        title: Names across languages
+        text: |
+          An encyclopaedia the record cites names Indrapat, linked with the Sanskrit Indraprastha, as the earliest settlement in the Delhi area. We have not checked this, and it may be debated. A name can last through many changes of rule, but a name alone does not tell you how people lived.
+        source: "w:museum-records"
+
+  - id: try
+    title: Shown or not shown
+    minutes: 4
+    blocks:
+      - type: sort
+        id: shown
+        evidence: guided
+        prompt: Using this lesson only, sort each line.
+        categories:
+          - { id: yes, label: "The lesson's record reports this" }
+          - { id: no, label: "The lesson's record does not say" }
+        items:
+          - { id: temple, text: "People of India visited a temple at Multan.", category: yes, feedback: "The record cites writers who say so." }
+          - { id: home, text: "Which language most families spoke at home.", category: no, feedback: "Names and spellings appear, but no count of home languages." }
+          - { id: judge, text: "A man from Tangier was made a judge in Delhi.", category: yes, feedback: "The record says this of Ibn Battuta." }
+          - { id: friends, text: "Whether neighbours of different faiths were friends.", category: no, feedback: "Nothing here tells us." }
+          - { id: walls, text: "Early rulers extended old Hindu walls at Delhi.", category: yes, feedback: "This is stated in the record." }
+        hint: "Ask of each line: which sentence says it?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented port's account book lists traders from three lands paying the same harbour fee in one year. That is all the book says about them.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which statement does the book support?
+        options:
+          - id: fee
+            text: "Traders from three lands paid the same fee that year."
+            correct: true
+            feedback: "Yes. It says what the book shows and stops there."
+          - id: peace
+            text: "Traders from three lands lived in friendship in the port."
+            feedback: "A fee list does not report friendship."
+          - id: fight
+            text: "Traders from three lands often quarrelled, but the book left it out."
+            feedback: "The book says nothing about quarrels. Silence is not proof."
+        reason:
+          prompt: Why stop there?
+          options:
+            - { id: stop, text: "The book records payments, not how people felt or behaved.", correct: true, feedback: "Yes. The claim matches the evidence." }
+            - { id: old, text: "Account books are too old to be trusted at all.", feedback: "It can be trusted for what it records." }
+            - { id: three, text: "Three lands are too few to say anything.", feedback: "Three lands paying a fee is already something to say." }
+        unsure: "What kind of thing does an account book write down?"
+        hint: "Ask what the writer was recording."
+        retry:
+          prompt: "Another one. A wall inscription names a well built by one community and used, it says, by all. Which claim fits?"
+          options:
+            - { id: well, text: "The inscription says all used the well.", correct: true, feedback: "Yes. You report the claim and name where it comes from." }
+            - { id: town, text: "The whole town agreed on everything.", feedback: "One well does not show that." }
+            - { id: false, text: "Nobody else ever used the well.", feedback: "That goes against what the inscription says, with no evidence." }
+
+recall:
+  - { id: ih-g09.u6.l24.r1, q: "Give one thing the record shows about communities side by side, and one thing it does not show.", a: "It reports that people of India visited a temple at Multan. It does not show how ordinary neighbours treated one another day by day." }
+  - { id: ih-g09.u6.l24.r2, q: "What does Qur'an 49:13 say nations and tribes are for?", a: "That people may know one another. It also says, in Pickthall's English, that the noblest in Allah's sight is the best in conduct." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns: The record shows, and The record does not say. Write two lines in each, using Multan and Delhi. Name the region beside each line. If you know no century for a line, write that too.

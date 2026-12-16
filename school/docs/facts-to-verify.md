@@ -398,6 +398,21 @@ any of it.
   Constitution of Medina are the museum's records; the books they cite were not opened.
 - **Fictional cases and safety advice** are the course's own.
 
+## Qur'an 6 (`qr-g06`), 16 December 2026: for a reciter, a scholar and an Arabic specialist
+
+No person has checked any of these.
+
+- **Tajwid:** every statement in lessons 2, 7, 8, 12, 16 and 30 (pause signs, the lam of al-, ghunnah, qalqalah and
+  what stopping changes), and the word numbers pointed at in every lesson.
+- **67:12:** al-Tabari's reading ("without having seen Him") was read through a page summariser.
+- **67:5:** how Ma'arif's words on the lamps and the missiles are restated (lesson 20).
+- **67:14:** words 3 and 4 follow Pickthall; other translators construe them differently.
+- **The maker-and-model comparison** in unit 7 lesson 27 should not suggest that Allah came to know after creating.
+- **Tajwid** as a term rests on the museum's own unreviewed record.
+- **Nothing was checked character by character** against a second, independent Arabic edition: the text is the
+  museum's frozen Tanzil record, compared by the build.
+
+
 ## Hadith 8 (`hd-g08`), 16 December 2026: for a scholar or teacher
 
 No person has checked any of these.
@@ -407,4 +422,33 @@ No person has checked any of these.
 - **Ibn Kathir** (abridged English on quran.com) for hypocrisy of belief and deeds (2:8) and "straight speech" (33:70). That hypocrisy in deeds does not take a Muslim outside Islam is the course's plain reading of that distinction.
 - **Numbering:** the variant numbers come from the open dataset.
 - **Safeguarding lines** (secrets, emergency services, unsafe invitations) are general care, not from a source.
+
+## Hadith 11 (`hd-g11`), 16 December 2026
+
+- **Commentary:** al-Nawawi and Ibn Hajar are restated from online editions read by an AI; page numbers and
+  attributions on fasting, drinking standing, writing, praise and accepting wealth want a scholar's check first.
+- **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
+  record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
+- **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.
+
+## Qur'an 7 (`qr-g07`), 16 December 2026: for a reciter or teacher
+
+1. Every tajwid statement, and the key of cases for 67:15 to 30 (lesson 31). No reciter has checked any of it.
+2. The nasal sound in ikhfa rests on standard teaching; the poem's line does not state it.
+3. The small mark after the last word of 67:30 is not explained. Someone who knows the Tanzil encoding should say
+   what it is.
+4. Pickthall's "Him who is in the heaven" (67:16 and 17) may need a note so that a child does not picture Allah as
+   inside a created place (ChatGPT's doubt).
+5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
+
+## Islamic History 8 (`ih-g08`), 16 December 2026: for a historian
+
+No person has checked any of these. Arabic works are cited only through the museum's records.
+
+- **Maps:** each solid link (Fez-Sijilmasa, Sijilmasa-Walata, Sijilmasa-Ghana, Timbuktu-Gao, Aden-Zayla-Mogadishu-Mombasa-Kilwa) and the place of the old city of Ghana.
+- **Mansa Musa:** the reading of the Arabic record's word for the women of the procession as enslaved women; the two Hajj years.
+- **Buildings:** the Djinguereber attribution and the Sankore date.
+- **Songhay:** that Umar was the city's chief; 1468 and 1469.
+- **Lee's translation:** old and made from an abridgement; the Mogadishu welcome, Mombasa, Kilwa.
+- **Museum records that look wrong** (not edited by the school): `polity/ghana-empire` gives Ghana a first Muslim king, Barmandana, whom reviewers place with Mali; `place/gao` identifies Ibn Battuta's city of Mali with Gao; the English of `event/mansa-musa-hajj-724` says "attendants" where the Arabic says concubines; the giraffe embassy's sender differs between `person/mansa-musa` and `event/mali-giraffe-embassy-762`.
 

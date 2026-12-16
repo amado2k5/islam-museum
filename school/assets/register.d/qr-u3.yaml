@@ -1,0 +1,39 @@
+# Unit 3 pictures for Qur'an 6. Same fields as assets/register.yaml. Diagrams drawn for this course.
+assets:
+  - id: qr-u3-warning
+    kind: diagram
+    file: qr-u3-warning.svg
+    status: original
+    title: The order of ideas in verses 1 to 4
+    concept: "Al-Humazah opens with a warning, tells what a person gathered and thought, and then answers the thought."
+    alt_before: "A diagram headed: Al-Humazah, verses 1 to 4. Three boxes in a row joined by arrows. Box one: Verse 1, a warning: hurting others. Box two: Verses 2 and 3, gathering wealth, a mistaken hope. Box three: Verse 4, the answer: No."
+    text_equivalent:
+      - "Box one is Verse 1: a warning about hurting others."
+      - "Box two is Verses 2 and 3: gathering wealth and a mistaken hope."
+      - "Box three is Verse 4: the answer, No."
+      - "Arrows point from box one to box two and from box two to box three."
+    caption: "A teaching diagram of the order of ideas."
+    misconception: "That the boxes are the verses themselves. They are short labels; read the verses for what is said."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher to check the labels and the picture at phone width."
+    needs_human: "Confirm that the short labels do not add to or narrow the verses."
+    used_in: [qr-g06.u3]
+  - id: qr-u3-echo
+    kind: diagram
+    file: qr-u3-echo.svg
+    status: original
+    title: The five echo letters
+    concept: "Qalqalah is a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel. In this course we practise only examples with a written no-vowel sign (sukun) while reading on; learn the other cases with a qualified reciter."
+    alt_before: "A diagram headed: The five echo letters. Five boxes: qaf, ta (emphatic), ba, jim, dal. The boxes for ba, jim and dal have solid borders. The boxes for qaf and ta have dashed borders."
+    text_equivalent:
+      - "The five letters are qaf, ta (emphatic), ba, jim and dal."
+      - "Ba, jim and dal have solid boxes: they are found with the no-vowel sign in this course's passages, reading on."
+      - "Qaf and ta have dashed boxes: they are on the list but not found that way in these passages."
+    caption: "The five echo letters, written by their names."
+    misconception: "That qaf and ta never have an echo. They do when they are said without a vowel, including when a reader stops on one; these passages just do not show a written sign for it."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a reciter or teacher of tajwid to confirm the five letters and which appear in the passages."
+    needs_human: "Confirm which of the five letters appear with no vowel in the course's passages."
+    used_in: [qr-g06.u3.l12]
