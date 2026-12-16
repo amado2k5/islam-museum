@@ -1,0 +1,155 @@
+id: ar-g06.u2.l6
+unit: ar-g06.u2
+number: 6
+slug: i-and-we
+title: I and we
+question: How does a present verb show "I" and "we"?
+outcome:
+  id: ar-g06.u2.o6
+  can: say I and we with a present verb
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: prefix, term: prefix, plain: "a part added to the front of a word" }
+  - { id: ana, term: a-, plain: "the prefix that means I" }
+  - { id: na, term: na-, plain: "the prefix that means we" }
+sources: ["w:thatcher-arabic-grammar", "w:hava-dictionary"]
+
+steps:
+  - id: open
+    title: One visitor, then a group
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          So far you may have read about one man who writes. Now the speaker is the one doing the action.
+      - type: story
+        text: |
+          A visitor walks into the museum alone and says what she is doing. Later a group of friends arrives and speaks together. The words for entering change.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The visitor says {w:enter-a}. The group says {w:enter-n}. Where does the difference show?"
+        options:
+          - id: front
+            text: At the front of the verb.
+            correct: true
+            feedback: "Yes. a- stands at the front for I, and na- for we."
+          - id: back
+            text: At the end of the verb.
+            feedback: "Look at both ends. Both forms end in u."
+          - id: middle
+            text: In the middle of the verb.
+            feedback: "The letters d, kh and l are the same in both. Look further towards the start."
+        unsure: "Put the two words one under the other and compare them sound by sound."
+        hint: "Which sounds are the same in both words, and which are not?"
+
+  - id: read
+    title: The front tells who
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: prefix
+      - type: gloss
+        term: ana
+      - type: gloss
+        term: na
+      - type: text
+        text: |
+          In the present, the prefix tells who is doing the action. a- means I. na- means we. The verb alone can be a full sentence: {w:write-a} already says I write.
+
+          Arabic also has {w:ana} and {w:nahnu}. You may add them, but the prefix already says who.
+      - type: figure
+        asset: ar-u2-prefixes
+      - type: words
+        title: I and we
+        entries: [enter-a, enter-n, look-a, look-n, write-a, write-n, read-a, read-n]
+      - type: example
+        title: A worked example
+        setup: "You want to say we draw. You know {w:draw-he}, he draws."
+        moves:
+          - { label: Who, text: "We, so the prefix is na-." }
+          - { label: Swap, text: "Take ya off yarsumu and put na in its place." }
+          - { label: Check, text: "{w:draw-n}: we draw." }
+      - type: text
+        text: |
+          Short sentences add a thing. {w:u2-arsumu-al-bab} says I draw the door. {w:u2-nadkhulu-al-mathaf} says we enter the museum.
+      - type: more
+        title: Where this comes from
+        text: "The prefixes are in Thatcher's table, page 72. The verb draw is in Hava's dictionary, page 243."
+        source: "w:hava-dictionary"
+      - type: more
+        title: The grammar book
+        text: "Thatcher's Arabic grammar of 1911 prints the present forms of the verb write on page 72."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: I or we?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Here the letters of the verb stay the same and the front changes. In anzuru and nanzuru you can see n, z and r after the prefix. Because the prefix says who, a single word can be a whole sentence.
+
+          Say I write and we write, then listen for the first sound.
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Who is speaking?"
+        categories:
+          - { id: i, label: "I" }
+          - { id: we, label: "We" }
+        items:
+          - { id: v1, text: "{w:look-a}", category: i, feedback: "a- means I: I look." }
+          - { id: v2, text: "{w:read-n}", category: we, feedback: "na- means we: we read." }
+          - { id: v3, text: "{w:go-a}", category: i, feedback: "a- means I: I go." }
+          - { id: v4, text: "{w:sit-n}", category: we, feedback: "na- means we: we sit." }
+          - { id: v5, text: "{w:exit-n}", category: we, feedback: "na- means we: we go out." }
+        hint: "Listen to the very first sound."
+      - type: text
+        text: |
+          A likely slip is to use the he form for yourself. Before you write about yourself, check the first letter.
+
+  - id: transfer
+    title: Your visitor's diary
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A diary usually speaks about the writer. So its lines begin with a-, unless the writer is in a group.
+      - type: story
+        text: |
+          Your friend is writing a diary line about himself. He wants to say I look at the book.
+      - type: choice
+        id: diary
+        evidence: independent
+        prompt: "Which line should he write?"
+        options:
+          - id: a
+            text: "{w:u2-anzuru-ila-al-kitab}"
+            correct: true
+            feedback: "Yes. anzuru begins with a-, so it means I look."
+          - id: he
+            text: "yanzuru ila al-kitabi"
+            feedback: "ya- tells about another man or boy. Who is your friend writing about?"
+          - id: we
+            text: "nanzuru ila al-kitabi"
+            feedback: "na- is for we. Count how many people the line is about."
+        unsure: "Ask who the line is about, then pick the prefix for that person."
+        hint: "Who is the sentence about, from your friend's point of view?"
+        retry:
+          prompt: "Now he writes about himself and his friends together: we enter the museum."
+          options:
+            - { id: na, text: "nadkhulu al-mathafa", correct: true, feedback: "Yes. na- means we." }
+            - { id: a, text: "adkhulu al-mathafa", feedback: "a- means I, one person. There are several people here." }
+            - { id: ya, text: "yadkhulu al-mathafa", feedback: "ya- is for he. The writer is one of the group." }
+
+recall:
+  - { id: ar-g06.u2.l6.r1, q: "Which prefix means I, and which means we?", a: "a- means I. na- means we." }
+  - { id: ar-g06.u2.l6.r2, q: "Say I write and we write.", a: "aktubu and naktubu." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two lines headed I and we. Under each, write enter, look and write using a- and na-: adkhulu, anzuru, aktubu and nadkhulu, nanzuru, naktubu. Circle the first letter. A teacher or fluent speaker can check how you say them.

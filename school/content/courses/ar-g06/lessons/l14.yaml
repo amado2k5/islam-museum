@@ -1,0 +1,149 @@
+id: ar-g06.u4.l14
+unit: ar-g06.u4
+number: 14
+slug: the-k-t-b-family
+title: The k-t-b family
+question: Which words grow from k-t-b?
+outcome:
+  id: ar-g06.u4.o14
+  can: match words built on k-t-b with their meanings
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms: []
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: One family, many meanings
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You are sorting cards for a paper museum. All the cards in one box share k-t-b. A pupil says, "Then they all mean a book, don't they?" Look at some before you answer.
+      - type: words
+        title: Three cards
+        entries: [kataba, katib, maktaba]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Read the meanings of the three cards. Do the words mean the same thing?"
+        options:
+          - { id: no, text: "No. They are linked to writing and books but mean different things.", correct: true, feedback: "Yes. One is an action, one is a person and one is a place." }
+          - { id: all, text: "Yes. Every card with k-t-b means a book.", feedback: "Read the meanings again: he wrote, a writer, a library." }
+          - { id: none, text: "No. The cards have nothing to do with each other.", feedback: "Their meanings are all near writing and books. A root often links them." }
+        unsure: "Read the three meanings one by one. Is any one of them a book?"
+        hint: "Read what each card says it means."
+
+  - id: read
+    title: The family
+    minutes: 4
+    blocks:
+      - type: words
+        title: Seven words from k-t-b
+        entries: [kataba, write-he, kitab, katib, maktub, maktab, maktaba]
+      - type: figure
+        asset: ar-u4-root-family
+      - type: text
+        text: |
+          The words are relatives, not twins. Some name an action: *he wrote*, *he writes*. One names a person, a writer. Others name things or places.
+
+          A root gives a clue, but it does not give the whole meaning. The word *maktab* means an office or a school. You could not guess that from the letters alone. Look the word up.
+      - type: text
+        text: |
+          Look at the shapes of these words. *Kataba* and *yaktubu* are verbs. *Kitab* and *kutub* are one book and many books. *Maktab* and *maktaba* begin with ma- and name places.
+
+          *Maktub* can mean *written*, and it can also mean a letter. One word can carry more than one meaning, so read the sentence around it.
+
+          Say each word slowly and match it with its card.
+
+          You will meet more shapes later. For now, match each word with its meaning.
+      - type: example
+        title: A worked example
+        setup: "You meet {w:maktaba} on a sign."
+        moves:
+          - { label: Find the root, text: "The letters k, t and b are inside it. It has something to do with writing." }
+          - { label: Check the meaning, text: "In the word list it means a library." }
+          - { label: Use it, text: "{w:u4-al-katibu} {w:write-he} {w:u4-fi-al-maktabati}. It means: the writer writes in the library." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar gives the words for an office or school and for a library among its place words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Action, person or place
+    minutes: 3
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: What kind of thing does each word name?
+        categories:
+          - { id: act, label: An action }
+          - { id: per, label: A person }
+          - { id: pla, label: A place }
+        items:
+          - { id: a, text: "{w:write-he}", category: act, feedback: "He writes is something done." }
+          - { id: b, text: "{w:katib}", category: per, feedback: "A writer is a person." }
+          - { id: c, text: "{w:maktaba}", category: pla, feedback: "A library is a place." }
+          - { id: d, text: "{w:kataba}", category: act, feedback: "He wrote is something done." }
+          - { id: e, text: "{w:maktab}", category: pla, feedback: "An office or a school is a place." }
+        after: "Same three letters, but three kinds of word."
+        hint: "Ask of each meaning: is it something done, someone, or somewhere?"
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A pupil labels a card "{w:maktab}: a book". The letters k-t-b led to a guess. The word list gives the meaning: an office or a school. Fix the card.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "What should the card say for maktab?"
+        options:
+          - { id: off, text: "An office or a school.", correct: true, feedback: "Yes. This is what the word list gives." }
+          - { id: book, text: "A book.", feedback: "A book is {w:kitab}. It is a different word of the same family." }
+          - { id: writer, text: "A writer.", feedback: "A writer is {w:katib}. Check the start and the vowels." }
+        unsure: "Find the card for maktab in the list above."
+        hint: "Do not guess from the root. Read the list."
+
+  - id: transfer
+    title: A sign on a door
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A visitor sees a door with {w:maktaba} above it. The visitor asks you what is inside.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do you tell the visitor?
+        options:
+          - { id: lib, text: "A library.", correct: true, feedback: "Yes. maktaba means a library." }
+          - { id: writer, text: "A writer.", feedback: "A writer is katib. This sign names a place." }
+          - { id: letter, text: "A letter.", feedback: "A letter is maktub. This word has a different shape." }
+        reason:
+          prompt: Why does knowing only k-t-b not settle it?
+          options:
+            - { id: many, text: "Several words share the root but mean different things.", correct: true, feedback: "Yes. The whole word matters." }
+            - { id: none, text: "Roots never tell anything about meaning.", feedback: "A root often links words to an idea, here writing. It is a clue." }
+            - { id: sign, text: "A sign can never be read.", feedback: "You can read it. You need the whole word and its meaning." }
+        unsure: "Compare the list: which word looks exactly like the sign?"
+        hint: "Match the whole word, not only its letters."
+        retry:
+          prompt: "Another one. A label on a shelf says {w:kutub}. What is on the shelf?"
+          options:
+            - { id: books, text: "Books.", correct: true, feedback: "Yes. kutubun means books." }
+            - { id: writers, text: "Writers.", feedback: "One writer is katib. This word is the plural of book." }
+            - { id: offices, text: "Offices.", feedback: "An office is maktab, and it begins with m." }
+
+recall:
+  - { id: ar-g06.u4.l14.r1, q: "Name a word of the k-t-b family that names a place.", a: "maktab (an office or a school) or maktaba (a library)." }
+  - { id: ar-g06.u4.l14.r2, q: "Does a shared root mean two words have the same meaning?", a: "No. The root is a clue. Check the whole word." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make seven cards: kataba, yaktubu, kitab, katib, maktub, maktab, maktaba. Write the meaning on the back of each, using the word list. Shuffle them and match them again. Then group them into actions, a person, things and places.

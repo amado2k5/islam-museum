@@ -1,0 +1,144 @@
+id: ar-g06.u3.l10
+unit: ar-g06.u3
+number: 10
+slug: what-they-do
+title: What they do
+question: How do you say what "they" do?
+outcome:
+  id: ar-g06.u3.o10
+  can: say what a group of other people is doing, using the they form
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms: []
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Looking across the hall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You stand with your friend at the door of a paper museum. Across the hall, some visitors are busy. You are not talking to them. You are telling your friend about them.
+      - type: words
+        title: Two forms of write
+        entries: [write-p, write-t]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "{w:write-p} speaks to a group. {w:write-t} talks about a group. Which part of the word changes?"
+        options:
+          - { id: start, text: "The start: ta- becomes ya-.", correct: true, feedback: "Yes. The ending -una stays, and the start changes." }
+          - { id: end, text: "The end: -una is taken away.", feedback: "Both words still end with -una. Look at the beginning." }
+          - { id: middle, text: "The middle letters that carry the meaning.", feedback: "The middle, ktub, is the same in both. It carries the idea of writing." }
+        unsure: "Compare the first two letters of the two Latin spellings."
+        hint: "Look at the very beginning of each word."
+
+  - id: read
+    title: The they form
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The word for *they* is {w:hum}. In the present, the verb for they begins with **ya-** and ends with **-una**.
+
+          Use it for a group of boys or men, or a mixed group. A group of only girls or women takes another form, which this course does not teach.
+      - type: words
+        title: Verbs for they
+        entries: [enter-t, look-t, sit-t, go-t]
+      - type: text
+        text: |
+          The middle of the verb stays the same as before. Only the start and the end change. So once you know *enter*, *look* and *sit*, you can talk about a group doing each of them.
+
+          You can say the word for they first and the verb after it. You will see this order in the next example.
+
+          Keep the two groups apart in your mind. You speak *to* one and *about* the other.
+      - type: example
+        title: A worked example
+        setup: "You want to tell your friend: they are looking at the map."
+        moves:
+          - { label: Who it is about, text: "A group that you are not speaking to, so use {w:hum}." }
+          - { label: Build the verb, text: "Begin with ya- and end with -una: {w:look-t}." }
+          - { label: Say it, text: "{w:hum} {w:look-t} {w:u3-ila-al-kharitati}. It means: they are looking at the map." }
+      - type: more
+        title: Where this comes from
+        text: "The ya- and -una forms follow the present table in Thatcher's grammar, printed there for the verb write."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: To them or about them?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: toabout
+        evidence: guided
+        prompt: Does each verb speak to a group, or tell about a group?
+        categories:
+          - { id: to, label: "To a group: you" }
+          - { id: about, label: "About a group: they" }
+        items:
+          - { id: a, text: "{w:go-t}", category: about, feedback: "It begins with ya- and ends with -una." }
+          - { id: b, text: "{w:go-p}", category: to, feedback: "It begins with ta-, so it speaks to them." }
+          - { id: c, text: "{w:sit-t}", category: about, feedback: "The start ya- shows they." }
+          - { id: d, text: "{w:exit-p}", category: to, feedback: "The start ta- with -una is you, a group." }
+          - { id: e, text: "{w:exit-t}", category: about, feedback: "The start ya- with -una is they." }
+        after: "Same ending, different start."
+        hint: "Read the first sound of each word."
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Your friend asks what the visitors are doing. A pupil answers {w:enter-p}. That form speaks *to* a group, but the pupil is talking about them. Change the start to ya-.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Which verb tells your friend that the visitors are entering?"
+        options:
+          - { id: t, text: "{w:enter-t}", correct: true, feedback: "Yes. ya- at the start and -una at the end: they enter." }
+          - { id: p, text: "{w:enter-p}", feedback: "This begins with ta-. It would speak to the visitors. You are speaking to your friend." }
+          - { id: he, text: "{w:enter-he}", feedback: "This begins with ya- but has no -una, so it is about one person." }
+        unsure: "Check the start for who, and the end for how many."
+        hint: "Two parts of the verb matter here: the start and the end."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a paper library, several boys and girls sit at a long table. You tell a visitor what they are doing. Each one of them is writing.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb tells the visitor: they are writing?"
+        options:
+          - { id: t, text: "{w:write-t}", correct: true, feedback: "Yes. It is about a mixed group, so it has ya- and -una." }
+          - { id: p, text: "{w:write-p}", feedback: "This speaks to the group at the table. You are speaking to the visitor." }
+          - { id: n, text: "{w:write-n}", feedback: "This means we write. You are not one of the writers." }
+        reason:
+          prompt: Why does that verb fit?
+          options:
+            - { id: about, text: "You talk about a group and you are not in it.", correct: true, feedback: "Yes. That is what the they form is for." }
+            - { id: table, text: "The group is sitting at a table.", feedback: "Where people sit does not change the verb. Who you talk about does." }
+            - { id: visitor, text: "The visitor you talk to is one person.", feedback: "The listener is one person, but the verb is about the writers." }
+        unsure: "Who is doing the action? Are you speaking to them or about them?"
+        hint: "First find who is doing it. Then ask if that person or group is your listener."
+        retry:
+          prompt: "Another one. Some boys leave the museum. You tell your friend: they are going out. Which verb?"
+          options:
+            - { id: t, text: "{w:exit-t}", correct: true, feedback: "Yes. ya- and -una: they go out." }
+            - { id: p, text: "{w:exit-p}", feedback: "This speaks to the boys. You are telling your friend about them." }
+            - { id: a, text: "{w:exit-a}", feedback: "This means I go out." }
+
+recall:
+  - { id: ar-g06.u3.l10.r1, q: "How does a present verb change from speaking to a group to talking about a group?", a: "The start changes from ta- to ya-. The ending -una stays." }
+  - { id: ar-g06.u3.l10.r2, q: "How do you say: they are looking?", a: "{w:look-t}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Head one half "to them" and the other "about them". On each half copy the two forms of "sit": {w:sit-p} on the first and {w:sit-t} on the second. Circle the first two letters of each. Say both aloud to a teacher or a fluent speaker if you can.

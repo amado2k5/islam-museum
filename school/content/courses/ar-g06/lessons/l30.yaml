@@ -1,0 +1,139 @@
+id: ar-g06.u8.l30
+unit: ar-g06.u8
+number: 30
+slug: room-to-room
+title: From room to room
+question: How do you take a visitor from room to room?
+outcome:
+  id: ar-g06.u8.o30
+  can: give a short route on a plan with two directions in the right order
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: route, term: route, plain: "the way you go from one place to another" }
+  - { id: plan, term: floor plan, plain: "a simple drawing of rooms seen from above" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The plan
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your paper museum has an entrance, a hall, a room, a library and an exit. Your visitor stands at the entrance and faces into the museum. He asks to see the library.
+      - type: gloss
+        term: plan
+      - type: figure
+        asset: ar-u8-tour-plan
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Look at the plan. What must your visitor do first?
+        options:
+          - { id: hall, text: "Go into the hall.", correct: true, feedback: "Yes. From the entrance, the only way on the plan is into the hall." }
+          - { id: left, text: "Go left to the library.", feedback: "Not yet. From the entrance, there is no door on the left. What comes between?" }
+          - { id: exit, text: "Go to the exit.", feedback: "The exit is at the far end. The visitor wants the library." }
+        unsure: "Put a finger on the entrance. Where can it move?"
+        hint: "Follow the plan with a finger from the bottom."
+
+  - id: words
+    title: Say the way
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: route
+      - type: words
+        title: Route words
+        entries: [idhhab, idhhabi, yamin, shimal, thumma]
+      - type: text
+        text: |
+          Use {w:idhhab} to a boy and {w:idhhabi} to a girl. {w:yamin} means to the right and {w:shimal} means to the left. Put {w:thumma}, then, in front of the second step.
+
+          On the plan, right and left are those of a visitor who has just come in and faces the top of the page. Use short sentences, one step at a time.
+      - type: example
+        title: A worked example
+        setup: "A boy wants to see the room. From the entrance he goes to the hall, then to the right."
+        moves:
+          - { label: First step, text: "{w:u8-go-hall-m}" }
+          - { label: Second step, text: "{w:u8-then-right}" }
+          - { label: Check, text: "Trace it on the plan. You arrive at the room." }
+      - type: text
+        text: |
+          A route is a list of short steps. Say the first step, wait, and then say the next one. Your visitor can follow each step on the plan.
+
+          Right and left can be tricky. If someone turns round, their right is now on the other side. So this lesson uses one rule: we speak as the visitor who has just come in and faces the top of the page.
+
+          Say the place you mean at the end of a step, such as the hall, or say the side, such as to the right. One idea at a time is enough.
+      - type: more
+        title: Where these words come from
+        text: |
+          The words for go, right, left and then are read in this grammar book. The forms for a girl follow its rule.
+        source: "w:thatcher-arabic-grammar"
+
+  - id: practise
+    title: Put the steps in order
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Before you speak, trace the route with a finger. Then say the steps. If your finger cannot get there on the plan, your words cannot either.
+      - type: order
+        id: route-order
+        evidence: guided
+        prompt: A boy stands at the entrance and wants the library. Put the guide's sentences in order.
+        items:
+          - { id: hall, text: "{w:u8-go-hall-m}" }
+          - { id: left, text: "{w:u8-then-left}" }
+          - { id: look, text: "When he gets there: {w:u8-this-library}" }
+        orders:
+          - [hall, left, look]
+        why: "He goes to the hall first. The word then shows that turning left comes next. You name the library when he reaches it."
+        hint: "Then cannot begin a route. A place is named when you get there."
+      - type: choice
+        id: girl
+        evidence: guided
+        prompt: A girl asks the way to the hall. Which sentence is for her?
+        options:
+          - { id: f, text: "{w:u8-go-hall-f}", correct: true, feedback: "Yes. idhhabi is the form for a girl." }
+          - { id: m, text: "{w:u8-go-hall-m}", feedback: "idhhab, without the last -i, is the form for a boy." }
+          - { id: ex, text: "{w:u8-go-exit-f}", feedback: "This is the girl form, but it sends her to the exit." }
+        unsure: "Check two things: the ending of the first word, and the place at the end."
+        hint: "Which form of go has a long -i at the end?"
+
+  - id: transfer
+    title: A different visitor
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The next visitor is different. Look again at who it is and where she wants to go, before you choose a sentence.
+      - type: story
+        text: |
+          Another visitor comes in. She is a girl. She stands in the hall, facing the top of the plan, and wants to see the room.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do you tell her?
+        options:
+          - { id: right-f, text: "{w:u8-go-right-f}", correct: true, feedback: "Yes. The room is on the right, and she is a girl." }
+          - { id: right-m, text: "{w:u8-go-right-m}", feedback: "The direction is right, but this is the form for a boy." }
+          - { id: left-f, text: "{w:u8-go-left-f}", feedback: "This is the girl form, but the left door leads to the library." }
+        unsure: "Find the room on the plan. Is it on the right or the left when you face up the page?"
+        hint: "Choose the direction first, then the form of go."
+        retry:
+          prompt: "A boy now stands in the hall, facing up, and wants the library. What do you say?"
+          options:
+            - { id: left-m, text: "{w:u8-go-left-m}", correct: true, feedback: "Yes. The library is on the left, and idhhab is for a boy." }
+            - { id: left-f, text: "{w:u8-go-left-f}", feedback: "The direction is right, but this is the form for a girl." }
+            - { id: right-m, text: "{w:u8-go-right-m}", feedback: "This is the boy form, but the right door leads to the room." }
+
+recall:
+  - { id: ar-g06.u8.l30.r1, q: "How do you say go to a boy and to a girl?", a: "To a boy: {w:idhhab}. To a girl: {w:idhhabi}." }
+  - { id: ar-g06.u8.l30.r2, q: "What word do you put in front of the second step of a route?", a: "{w:thumma}, which means then." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a plan: entrance at the bottom, hall in the middle, a room on the right, a library on the left and an exit at the top. Move a small coin along the plan while you say the route to the room for a boy: idhhab ila al-qa'ati, then thumma idhhab yaminan. Then say the route to the library for a girl, using idhhabi and shimalan.

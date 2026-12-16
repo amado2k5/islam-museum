@@ -1,0 +1,144 @@
+id: ar-g06.u3.l9
+unit: ar-g06.u3
+number: 9
+slug: speaking-to-a-group
+title: Speaking to a group
+question: How do you speak to a group?
+outcome:
+  id: ar-g06.u3.o9
+  can: choose the present verb form that speaks to a group
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms: []
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: One visitor, then many
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You are a guide in a paper museum. A boy stands by the door. To him you say {w:enter-m}. Then three more children come and stand with him. Now you speak to all of them together.
+      - type: words
+        title: A pair you can compare
+        entries: [write-m, write-p]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The table shows \"you write\" to one boy and to a group. Guess: how will \"you enter\" change for a group?"
+        options:
+          - { id: end, text: "It gets an ending, like the one on the group form of write.", correct: true, feedback: "Yes. Compare the two forms of write. The start stays ta- and the ending -una is added." }
+          - { id: start, text: "It changes its first letters, from ta- to na-.", feedback: "Look at the two forms of write again. Both begin with ta-. Find the part that is different." }
+          - { id: same, text: "It stays the same, because the word you is the same.", feedback: "English uses one word for you. The table shows two different Arabic forms of write." }
+        unsure: "Read the two Latin spellings letter by letter. Where do they differ?"
+        hint: "Put one spelling under the other and compare the two ends."
+
+  - id: read
+    title: The group form
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Arabic has different words for *you*. {w:anta} speaks to one boy or man. {w:anti} speaks to one girl or woman. {w:antum} speaks to a group.
+
+          For a group, the present verb begins with **ta-** and ends with **-una**. Use this form for a group of boys, or for boys and girls together. A group of only girls takes another form. This course does not teach it.
+      - type: words
+        title: Verbs for a group
+        entries: [enter-p, look-p, sit-p, go-p]
+      - type: text
+        text: |
+          The middle of the verb stays the same. In *look*, for example, the letters n, z and r stay in place. Only the start and the end change.
+
+          You can find the person you speak to in the verb itself, so the word for you is sometimes left out. A guide can say {w:look-p} alone. A guide can also say {w:antum} first. Both speak to the group.
+
+          If you are not sure your sound is right, ask a teacher or a fluent speaker to listen.
+      - type: example
+        title: A worked example
+        setup: "A guide wants to tell a whole class: you are writing the lesson."
+        moves:
+          - { label: Who is spoken to, text: "A group, so the word for you is {w:antum}." }
+          - { label: Build the verb, text: "Begin with ta-, keep the middle of the verb, and end with -una: {w:write-p}." }
+          - { label: Say it, text: "{w:antum} {w:write-p} {w:u3-ad-darsa}. It means: you are writing the lesson." }
+      - type: more
+        title: Where this comes from
+        text: "The verb forms follow the table of present forms in Thatcher's grammar. The book prints the table for one verb, write. The other verbs here are built the same way."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: One or many?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: onemany
+        evidence: guided
+        prompt: Is each verb said to one boy, or to a group?
+        categories:
+          - { id: one, label: To one boy }
+          - { id: many, label: To a group }
+        items:
+          - { id: a, text: "{w:look-m}", category: one, feedback: "It begins with ta- and has no -una ending." }
+          - { id: b, text: "{w:look-p}", category: many, feedback: "It begins with ta- and ends with -una." }
+          - { id: c, text: "{w:sit-p}", category: many, feedback: "The ending -una shows a group." }
+          - { id: d, text: "{w:enter-m}", category: one, feedback: "There is no -una at the end, so this speaks to one boy." }
+          - { id: e, text: "{w:go-p}", category: many, feedback: "Start ta- and end -una: a group." }
+        after: "The beginning is the same in all five. The ending tells you one or many."
+        hint: "Read each word to its last letters."
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A guide points at a map and tells five visitors {w:look-m}. The visitors may think the guide means only one of them. The fix is small: keep the start, add the ending, and say {w:look-p}.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Five visitors stand by the door. The guide wants to tell them all: you are entering. Which verb fits?"
+        options:
+          - { id: p, text: "{w:enter-p}", correct: true, feedback: "Yes. It begins with ta- and ends with -una, for a group." }
+          - { id: m, text: "{w:enter-m}", feedback: "This speaks to one boy. There are five visitors, so look for the group ending." }
+          - { id: n, text: "{w:enter-n}", feedback: "This begins with na- and means we enter. The guide is speaking to the visitors." }
+        unsure: "Ask two things: am I speaking to them, and are they more than one?"
+        hint: "Count the listeners, then look at the start and the end of each word."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Outside the museum, two boys and two girls are about to draw a picture of the building. Their friend speaks to all four of them.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb does the friend use to say: you are drawing?"
+        options:
+          - { id: p, text: "{w:draw-p}", correct: true, feedback: "Yes. A mixed group of boys and girls takes the ta- and -una form." }
+          - { id: f, text: "{w:draw-f}", feedback: "This speaks to one girl. The friend speaks to four children together." }
+          - { id: m, text: "{w:draw-m}", feedback: "This speaks to one boy. Four children need the group form." }
+        reason:
+          prompt: Why does that form fit?
+          options:
+            - { id: group, text: "The friend speaks to a group of boys and girls.", correct: true, feedback: "Yes. Who is being spoken to decides the form." }
+            - { id: picture, text: "The thing drawn is one building.", feedback: "The number of pictures or buildings does not change this verb. The listeners do." }
+            - { id: speaker, text: "The friend who speaks is one person.", feedback: "The speaker does not set the form. The people spoken to do." }
+        unsure: "Who is listening? How many of them are there?"
+        hint: "The form follows the listeners."
+        retry:
+          prompt: "Another one. Three boys are by the stairs. A guide says to all of them: you are stopping. Which verb?"
+          options:
+            - { id: p, text: "{w:stop-p}", correct: true, feedback: "Yes. It begins with ta- and ends with -una." }
+            - { id: m, text: "{w:stop-m}", feedback: "This speaks to one boy. There are three." }
+            - { id: t, text: "{w:stop-t}", feedback: "This begins with ya-. It is used to talk about them, not to them." }
+
+recall:
+  - { id: ar-g06.u3.l9.r1, q: "What start and end does a present verb take when you speak to a group?", a: "It begins with ta- and ends with -una, for a group of boys or a mixed group." }
+  - { id: ar-g06.u3.l9.r2, q: "How do you say: you (a group) are entering?", a: "{w:enter-p}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles. In the first draw one dot and write "one boy". In the second draw four dots and write "group". Under each, copy the Latin spelling of the verb "enter": {w:enter-m} and {w:enter-p}. Underline what is different. Then say the group form aloud. A teacher or a fluent speaker can check your sound.

@@ -1,0 +1,241 @@
+id: ar-g06.u4
+number: 4
+slug: unit-4
+title: "Three letters, many words"
+question: How can three letters link many words?
+intro: |
+  Look at the words for writing, a writer and a library. The same three letters sit inside them. In this unit you find roots, meet the k-t-b family and the words for in and out, and see one root in one verse of the Qur'an.
+lessons: [ar-g06.u4.l13, ar-g06.u4.l14, ar-g06.u4.l15, ar-g06.u4.l16]
+likely_error: "Thinking that every word with the same letters means the same thing."
+repair: "A root gives a clue about an idea. It does not give the whole meaning. Check the whole word in a dictionary or a word list."
+summary_points:
+  - "A root is a set of letters, usually three, that a family of words is built around, kept in one order."
+  - "k-t-b links words about writing: kataba, kitab, katib, maktub, maktab, maktaba. They do not mean the same thing."
+  - "d-kh-l links enter and entrance. kh-r-j links go out and exit."
+  - "In Qur'an 2:2 the second word holds k-t-b. A root does not explain a verse."
+key_visual: ar-u4-root-family
+handout:
+  title: A root card
+  task: |
+    Fold a sheet in half. On one side write a root, k-t-b, large. Around it write four words of its family with their meanings. On the other side write d-kh-l and two of its words with their meanings. Under each side write one sentence that begins: "The root is a clue, so I check..."
+  needs: Paper and a pen.
+investigation:
+  id: ar-g06.u4.inv
+  title: A root card
+  minutes: 20
+  brief: "A paper museum wants a card about a family of words. You find the family, check each meaning, and write the card."
+  steps:
+    - id: find
+      title: Find the family
+      minutes: 5
+      blocks:
+        - type: sort
+          id: fam
+          evidence: guided
+          prompt: Which words go on a k-t-b card?
+          categories:
+            - { id: yes, label: "On the card" }
+            - { id: no, label: "Not on the card" }
+          items:
+            - { id: a, text: "{w:kitab}", category: yes, feedback: "k, t and b are inside." }
+            - { id: b, text: "{w:maktub}", category: yes, feedback: "After ma- come k, t and b." }
+            - { id: c, text: "{w:katib}", category: yes, feedback: "The consonants are k, t and b." }
+            - { id: d, text: "{w:bayt}", category: no, feedback: "It has b and t, but no k." }
+            - { id: e, text: "{w:dars}", category: no, feedback: "Its letters are d, r and s." }
+          hint: "All three letters must be there, in order."
+    - id: check
+      title: Check the meanings
+      minutes: 5
+      blocks:
+        - type: sort
+          id: meanings
+          evidence: guided
+          prompt: Is each word a person, a thing or a place?
+          categories:
+            - { id: per, label: A person }
+            - { id: thing, label: A thing }
+            - { id: place, label: A place }
+          items:
+            - { id: a, text: "{w:katib}", category: per, feedback: "A writer is a person." }
+            - { id: b, text: "{w:kitab}", category: thing, feedback: "A book is a thing." }
+            - { id: c, text: "{w:maktaba}", category: place, feedback: "A library is a place." }
+            - { id: d, text: "{w:maktab}", category: place, feedback: "An office or a school is a place." }
+          hint: "Read the meaning of the whole word."
+    - id: write
+      title: Write the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Write or say your root card: the root, three words and their meanings, and one warning."
+          model: |
+            Root: k-t-b. {w:kitab}: a book. {w:katib}: a writer. {w:maktaba}: a library.
+
+            Warning: the root is a clue. Check the whole word.
+          criteria:
+            - "The root is written as k-t-b."
+            - "Each word has its own meaning."
+            - "The card warns that the root does not give the whole meaning."
+    - id: more
+      title: A second root
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            The root d-kh-l is about entering. {w:madkhal} is an entrance, the place for entering. {w:enter-he} is he enters.
+        - type: choice
+          id: second
+          evidence: independent
+          prompt: "Which pair belongs together on a d-kh-l card?"
+          options:
+            - { id: ok, text: "{w:enter-he} and {w:madkhal}", correct: true, feedback: "Yes. Both hold d, kh and l." }
+            - { id: mix, text: "{w:enter-he} and {w:makhraj}", feedback: "makhraj has kh, r and j. It belongs on the card for going out." }
+            - { id: book, text: "{w:madkhal} and {w:maktab}", feedback: "Both begin with ma-, but maktab is built on k-t-b." }
+          unsure: "Look past the start of each word for d, kh and l."
+          hint: "Find the root inside each word, not the letters at the start."
+          retry:
+            prompt: "Another one. Which pair belongs together on a kh-r-j card?"
+            options:
+              - { id: ok, text: "{w:exit-he} and {w:makhraj}", correct: true, feedback: "Yes. Both hold kh, r and j." }
+              - { id: mix, text: "{w:exit-he} and {w:madkhal}", feedback: "madkhal holds d, kh and l." }
+              - { id: other, text: "{w:makhraj} and {w:maktaba}", feedback: "maktaba is built on k-t-b." }
+  product: "A root card with the root k-t-b, three words with meanings, a warning, and a second root with two words."
+  self_check:
+    - "My root has three letters in order."
+    - "Each word has its own meaning."
+    - "I checked each meaning in the word list."
+    - "I did not say that one root explains a whole sentence or verse."
+  paper: "Cut a card from paper. Write k-t-b in the middle and three words around it, with meanings. Turn it over and write d-kh-l with two words."
+checks:
+  a:
+    id: ar-g06.u4.ca
+    title: Check A
+    items:
+      - id: ar-g06.u4.ca.1
+        goal: ar-g06.u4.o13
+        kind: recall
+        rationale: "Recall of what a root is, from lesson 13."
+        type: choice
+        prompt: "What is a root?"
+        options:
+          - { id: letters, text: "Letters, usually three, that a family of words is built around.", correct: true, feedback: "Yes. They stay in the same order." }
+          - { id: first, text: "The first letter of a word, which gives its meaning.", feedback: "The first letter can be an extra one, such as m-." }
+          - { id: vowels, text: "The vowels that go between the letters of a word.", feedback: "Vowels change between words. The root is made of consonants here." }
+        unsure: "Think of what kataba and kitab share."
+        hint: "Think of what stays the same in a family of words."
+      - id: ar-g06.u4.ca.2
+        goal: ar-g06.u4.o14
+        kind: meaning
+        rationale: "Meaning of a word of the k-t-b family, from lesson 14."
+        type: choice
+        prompt: "What does {w:maktaba} mean?"
+        options:
+          - { id: lib, text: "A library.", correct: true, feedback: "Yes. It names a place." }
+          - { id: writer, text: "A writer.", feedback: "A writer is katib. maktaba begins with ma-." }
+          - { id: books, text: "Books.", feedback: "Books are kutub. maktaba names a place." }
+        unsure: "Think of the family: which word names a place with many books?"
+        hint: "Look at the start and the end of the word."
+      - id: ar-g06.u4.ca.3
+        goal: ar-g06.u4.o16
+        kind: source
+        show: "q:2:2"
+        rationale: "Finds a root in one word of a verse, from lesson 16. It does not ask what the verse means."
+        type: choice
+        prompt: "The word read al-kitabu is translated \"the Scripture\" here. Which root does it hold?"
+        options:
+          - { id: ktb, text: "k-t-b", correct: true, feedback: "Yes. After the article al- come k, t and b." }
+          - { id: alk, text: "a-l-k", feedback: "al- is the article, meaning the. It is not part of the root." }
+          - { id: kta, text: "k-t-a", feedback: "a is a vowel here. Look for the third consonant." }
+        unsure: "Set aside al- at the start, then the vowels."
+        hint: "The article is not part of a root."
+      - id: ar-g06.u4.ca.4
+        goal: ar-g06.u4.o15
+        kind: apply
+        rationale: "Application of lesson 15 to a sign."
+        type: choice
+        prompt: "A visitor wants to go out. Which sign helps?"
+        options:
+          - { id: out, text: "{w:makhraj}", correct: true, feedback: "Yes. It is built on kh-r-j." }
+          - { id: in, text: "{w:madkhal}", feedback: "This is the way in." }
+          - { id: room, text: "{w:ghurfa}", feedback: "This is a room." }
+        unsure: "Which root is about going out?"
+        hint: "Link the verb of leaving with a sign."
+      - id: ar-g06.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error."
+        type: choice
+        prompt: "A pupil says, \"maktab has k-t-b, so it must mean a book.\" What do you reply?"
+        options:
+          - { id: check, text: "\"Check the whole word. maktab means an office or a school.\"", correct: true, feedback: "Yes. A root is a clue, not the whole meaning." }
+          - { id: yes, text: "\"You are right, because words with one root mean one thing.\"", feedback: "kataba and katib share the root, but one means he wrote and the other a writer." }
+          - { id: no, text: "\"No. Its letters are not k-t-b at all.\"", feedback: "They are. maktab is ma- with k, t and b." }
+        unsure: "Think about what a root can and cannot tell you."
+        hint: "Compare the meanings of words you know from this family."
+  b:
+    id: ar-g06.u4.cb
+    title: Check B
+    items:
+      - id: ar-g06.u4.cb.1
+        goal: ar-g06.u4.o15
+        kind: recall
+        rationale: "Recall of the root that links enter and entrance, from lesson 15."
+        type: choice
+        prompt: "Which root do dakhala and madkhal share?"
+        options:
+          - { id: dkl, text: "d-kh-l", correct: true, feedback: "Yes. These are the letters of entering." }
+          - { id: mdk, text: "m-d-kh", feedback: "The m is from ma-, and it is not in dakhala." }
+          - { id: khr, text: "kh-r-j", feedback: "That is the root of going out." }
+        unsure: "Which letters are in both words?"
+        hint: "Look for the letters they both have."
+      - id: ar-g06.u4.cb.2
+        goal: ar-g06.u4.o13
+        kind: meaning
+        rationale: "Meaning of a shared root, from lesson 13."
+        type: choice
+        prompt: "A friend says that sit-words such as yajlisu and majlis share the root j-l-s. What does that mean?"
+        options:
+          - { id: share, text: "These words are built around j, l and s, in that order.", correct: true, feedback: "Yes. The letters stay while other parts change." }
+          - { id: same, text: "These words always mean exactly the same thing.", feedback: "One is a verb, and one names a place or a sitting room." }
+          - { id: start, text: "These words all begin with j.", feedback: "yajlisu begins with ya-, and majlis with ma-." }
+        unsure: "Look at both words for the three letters."
+        hint: "A root is about letters that stay."
+      - id: ar-g06.u4.cb.3
+        goal: ar-g06.u4.o16
+        kind: source
+        show: "q:96:4"
+        rationale: "Checks the root of a word whose meaning is near writing, shown in a verse, from lessons 13 and 16. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning names a pen. The Arabic word for a pen is {w:qalam}. Does qalam share the root k-t-b?"
+        options:
+          - { id: no, text: "No. Its letters are q, l and m, even though pens are used to write.", correct: true, feedback: "Yes. A shared idea does not make a shared root." }
+          - { id: yes, text: "Yes. Anything to do with writing has the root k-t-b.", feedback: "Roots are about letters. qalam has none of k, t or b." }
+          - { id: all, text: "Yes. Every word in a verse about writing shares one root.", feedback: "Each word has its own letters. Check them one by one." }
+        unsure: "Look for k, t and b in qalam."
+        hint: "Compare letters, not ideas."
+      - id: ar-g06.u4.cb.4
+        goal: ar-g06.u4.o14
+        kind: apply
+        rationale: "Application of the k-t-b family to a label, from lesson 14."
+        type: choice
+        prompt: "A label must name a person who writes. Which word?"
+        options:
+          - { id: ok, text: "{w:katib}", correct: true, feedback: "Yes. A writer." }
+          - { id: letter, text: "{w:maktub}", feedback: "This means written, or a letter." }
+          - { id: place, text: "{w:maktab}", feedback: "This is an office or a school, a place." }
+        unsure: "Who does the writing, a person or a place?"
+        hint: "Ask if each word names a person, a thing or a place."
+      - id: ar-g06.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with different words."
+        type: choice
+        prompt: "A card reads \"{w:maktub} means the same as {w:kitab}, because both have k-t-b.\" What is the fix?"
+        options:
+          - { id: fix, text: "\"They share a root, but maktub means written or a letter, and kitab a book.\"", correct: true, feedback: "Yes. Related words can mean different things." }
+          - { id: keep, text: "\"Keep the card, since one root gives one meaning.\"", feedback: "One root can give many meanings. Check each word." }
+          - { id: unrel, text: "\"They have nothing in common, so take both words off.\"", feedback: "Both are built on k-t-b, so they are related." }
+        unsure: "Look up both meanings."
+        hint: "Related does not mean the same."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,236 @@
+id: ar-g06.u7
+number: 7
+slug: unit-7
+title: In the museum
+question: What can you show, and how do you name it?
+intro: |
+  A guide needs words for the things on show. In this unit you label seven objects, say where each one is, describe one with a single word, and find words for lamps and a pen in two verses of the Qur'an, shown whole. A verse word is not a museum label.
+lessons: [ar-g06.u7.l25, ar-g06.u7.l26, ar-g06.u7.l27, ar-g06.u7.l28]
+likely_error: "Treating the meaning of a word on a modern label as the meaning of the same word in a verse."
+repair: "Say which is which. The label is about the object in front of you. A verse speaks of what its own words say, so read it before you connect them."
+summary_points:
+  - "Seven object words: kitabun book, kharitatun map, misbahun lamp, dirhamun coin, khazafun pottery, bisatun large carpet, suratun picture."
+  - "To say where something is: the object with al-, then a place word such as fi, 'ala or bi-janibi, then the place."
+  - "To describe: hadha or hadhihi, the object, then one matching describing word."
+  - "Qur'an 67:5 and 96:4 use words linked to lamp and pen. A museum label does not claim its object is the one in a verse."
+key_visual: ar-u7-shelf
+handout:
+  title: Three object labels
+  task: |
+    Choose three of the seven objects. For each, draw it on a card and write four lines in Latin letters: its word; hadha or hadhihi with one describing word; one sentence saying where it is, using fi, 'ala or bi-janibi; and its English meaning. Check that hadha or hadhihi and the describing word match the object. If you use a verse word, write "In the verse" on a separate line.
+  needs: Paper, card and a pencil.
+investigation:
+  id: ar-g06.u7.inv
+  title: Labels for three objects
+  minutes: 20
+  brief: "Your paper museum opens soon. Make labels for three objects, so that a visitor knows what each one is, where it is and what it is like."
+  steps:
+    - id: name
+      title: Choose and name
+      minutes: 5
+      blocks:
+        - type: words
+          title: Object words
+          entries: [kitab, kharita, misbah, dirham, khazaf, bisat, sura]
+        - type: teachback
+          id: names
+          prompt: Draw three objects from the list on three cards. Write each word in Latin letters under its drawing.
+          model: |
+            Card 1: a drawing of a map, kharitatun. Card 2: a drawing of a coin, dirhamun. Card 3: a drawing of a lamp, misbahun.
+          criteria:
+            - "Three different objects are drawn."
+            - "Each word comes from the list."
+            - "Each word matches its drawing."
+    - id: place
+      title: Say where it is
+      minutes: 10
+      blocks:
+        - type: words
+          title: Place words
+          entries: [fi, ala, bijanibi]
+        - type: example
+          title: A worked example
+          setup: "The map hangs next to the window."
+          moves:
+            - { label: Object, text: "al-kharitatu" }
+            - { label: Place word, text: "bi-janibi" }
+            - { label: Place, text: "ash-shubbaki" }
+            - { label: Sentence, text: "{w:u7-map-beside-window}" }
+        - type: teachback
+          id: places
+          prompt: Add one sentence to each card that says where the object is. Use fi, 'ala or bi-janibi.
+          model: |
+            al-kharitatu bi-janibi ash-shubbaki. ad-dirhamu 'ala at-tawilati. as-suratu fi al-qa'ati.
+          criteria:
+            - "Each sentence begins with the object."
+            - "Each has one place word."
+            - "Each names a place after the place word."
+    - id: describe
+      title: Describe and check
+      minutes: 5
+      blocks:
+        - type: choice
+          id: match
+          evidence: independent
+          prompt: A card shows a new coin. Which sentence is matched correctly?
+          options:
+            - { id: ok, text: "hadha dirhamun jadidun", correct: true, feedback: "Yes. dirhamun does not end in -atun, so hadha and jadidun go with it." }
+            - { id: fem, text: "hadhihi dirhamun jadidatun", feedback: "These forms match a feminine word. Look at the end of dirhamun." }
+            - { id: half, text: "hadha dirhamun jadidatun", feedback: "hadha is right, but the describing word must match the coin too." }
+          unsure: "Look at the end of the coin word, then pick the two words that match it."
+          hint: "Two words in the sentence have to match the object."
+          retry:
+            prompt: "A card shows an old picture. Which sentence is matched correctly?"
+            options:
+              - { id: ok, text: "hadhihi suratun qadimatun", correct: true, feedback: "Yes. suratun ends in -atun, so both matching words are feminine." }
+              - { id: masc, text: "hadha suratun qadimun", feedback: "These forms match a masculine word. suratun ends in -atun." }
+              - { id: half, text: "hadhihi suratun qadimun", feedback: "The first word matches. Does the describing word?" }
+        - type: teachback
+          id: add
+          prompt: "Add a describing sentence to each card, with hadha or hadhihi and one describing word."
+          model: |
+            hadhihi kharitatun jadidatun. hadha dirhamun qadimun. hadha misbahun saghirun.
+          criteria:
+            - "hadha or hadhihi matches the object."
+            - "The describing word matches too."
+            - "Each sentence has one describing word only."
+  product: "Three label cards, each with a drawing, the object word, a place sentence and a describing sentence."
+  self_check:
+    - "Each card has its own object."
+    - "Each place sentence has one place word."
+    - "hadha and hadhihi match the objects."
+    - "If I mention a verse, I keep it apart from my label."
+  paper: "This whole task is on paper. Draw three objects on card, or cut three squares from a sheet. Write in Latin letters. A teacher or fluent speaker can check your sentences aloud."
+checks:
+  a:
+    id: ar-g06.u7.ca
+    title: Check A
+    items:
+      - id: ar-g06.u7.ca.1
+        goal: ar-g06.u7.o25
+        kind: recall
+        rationale: "Recall of the object words from lesson 25."
+        type: choice
+        prompt: Which word means a lamp?
+        options:
+          - { id: ok, text: "misbahun", correct: true, feedback: "Yes. misbahun is a lamp." }
+          - { id: k, text: "khazafun", feedback: "khazafun is pottery." }
+          - { id: b, text: "bisatun", feedback: "bisatun is a large carpet." }
+        unsure: "Think of the shelf of seven objects."
+        hint: "Picture each word with its drawing."
+      - id: ar-g06.u7.ca.2
+        goal: ar-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of a place word, lesson 26."
+        type: choice
+        prompt: "In al-misbahu bi-janibi al-babi, what does bi-janibi tell you?"
+        options:
+          - { id: ok, text: "The lamp is next to the door.", correct: true, feedback: "Yes. bi-janibi means beside." }
+          - { id: in, text: "The lamp is inside the door.", feedback: "That would use the word for in. bi-janibi means something else." }
+          - { id: on, text: "The lamp is on top of the door.", feedback: "That would use the word for on. bi-janibi means something else." }
+        unsure: "Think of the drawing with the door and the lamp."
+        hint: "Recall what each place word does."
+      - id: ar-g06.u7.ca.3
+        goal: ar-g06.u7.o28
+        kind: source
+        show: "q:96:4"
+        rationale: "Reading a verse for what it says, lesson 28."
+        type: choice
+        prompt: "Read the verse. Which sentence about it says no more than it says?"
+        options:
+          - { id: ok, text: "It speaks of teaching by the pen.", correct: true, feedback: "Yes. The English shown says: who teacheth by the pen." }
+          - { id: old, text: "It says that the pen is very old.", feedback: "The verse shown says nothing about the age of the pen." }
+          - { id: mus, text: "It tells visitors to look at pens.", feedback: "The verse shown gives no instruction to visitors." }
+        unsure: "Read the English and point to the words that support each answer."
+        hint: "Keep to the words in front of you."
+      - id: ar-g06.u7.ca.4
+        goal: ar-g06.u7.o27
+        kind: apply
+        rationale: "Matching this and describing word, lesson 27."
+        type: choice
+        prompt: "You see a small picture. suratun ends in -atun. Which sentence describes it?"
+        options:
+          - { id: ok, text: "hadhihi suratun saghiratun", correct: true, feedback: "Yes. Both matching words are feminine." }
+          - { id: masc, text: "hadha suratun saghirun", feedback: "These are the masculine forms." }
+          - { id: half, text: "hadha suratun saghiratun", feedback: "The describing word matches, but the first word does not." }
+        unsure: "Two words must match the end of suratun."
+        hint: "Check both the first and the last word."
+      - id: ar-g06.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error."
+        type: choice
+        prompt: "A museum card says misbahun beside a modern electric torch. A friend says, \"So this is what Qur'an 67:5 means by lamps.\" What do you say?"
+        options:
+          - { id: split, text: "\"The card names our object. The verse speaks of lamps in the world's heaven.\"", correct: true, feedback: "Yes. One word can be used for different things. Read the verse for what it speaks of." }
+          - { id: yes, text: "\"Yes, a word keeps one meaning wherever you meet it.\"", feedback: "The verse places its lamps in the world's heaven. A torch on a shelf is not one of them." }
+          - { id: no, text: "\"No, that word is never used for a thing that shines today.\"", feedback: "The word can name a lamp today. That does not make your torch the lamps of the verse." }
+        unsure: "Ask where the verse places its lamps."
+        hint: "Compare what each one is talking about."
+  b:
+    id: ar-g06.u7.cb
+    title: Check B
+    items:
+      - id: ar-g06.u7.cb.1
+        goal: ar-g06.u7.o25
+        kind: recall
+        rationale: "Recall of another object word, lesson 25."
+        type: choice
+        prompt: Which word means a map?
+        options:
+          - { id: ok, text: "kharitatun", correct: true, feedback: "Yes. kharitatun is a map." }
+          - { id: k, text: "kitabun", feedback: "kitabun is a book." }
+          - { id: s, text: "suratun", feedback: "suratun is a picture." }
+        unsure: "Think of the shelf of seven objects."
+        hint: "Picture each word with its drawing."
+      - id: ar-g06.u7.cb.2
+        goal: ar-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of another place word, lesson 26."
+        type: choice
+        prompt: "In al-khazafu fi al-ghurfati, what does fi tell you?"
+        options:
+          - { id: ok, text: "The pottery is in the room.", correct: true, feedback: "Yes. fi means in." }
+          - { id: on, text: "The pottery is on the roof of the room.", feedback: "That would use a word for on. fi means something else." }
+          - { id: by, text: "The pottery is beside the room.", feedback: "That would use the word for beside. fi means something else." }
+        unsure: "Think of the three parts of the sentence."
+        hint: "Recall what each place word does."
+      - id: ar-g06.u7.cb.3
+        goal: ar-g06.u7.o28
+        kind: source
+        show: "q:67:5"
+        rationale: "Reading a verse for what it says, lesson 28."
+        type: choice
+        prompt: "Read the verse. What does it say has been beautified with lamps?"
+        options:
+          - { id: ok, text: "The world's heaven.", correct: true, feedback: "Yes. The verse says the world's heaven was beautified with lamps." }
+          - { id: mosque, text: "The houses of the people.", feedback: "The verse shown does not speak of houses. Read the start of the English." }
+          - { id: mus, text: "The rooms of a museum.", feedback: "The verse says nothing about museums." }
+        unsure: "Read the first part of the English again."
+        hint: "Find the word beautified, then read what follows."
+      - id: ar-g06.u7.cb.4
+        goal: ar-g06.u7.o27
+        kind: apply
+        rationale: "Matching this and describing word with a masculine object."
+        type: choice
+        prompt: "You see a big book. kitabun does not end in -atun. Which sentence describes it?"
+        options:
+          - { id: ok, text: "hadha kitabun kabirun", correct: true, feedback: "Yes. Both matching words are masculine." }
+          - { id: fem, text: "hadhihi kitabun kabiratun", feedback: "These are the feminine forms." }
+          - { id: half, text: "hadha kitabun kabiratun", feedback: "The first word matches, but the describing word does not." }
+        unsure: "Two words must match the object."
+        hint: "Check both the first and the last word."
+      - id: ar-g06.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with the pen."
+        type: choice
+        prompt: "A label under a plastic pen says qalamun. A visitor says, \"So this pen is the pen of Qur'an 96:4.\" What do you say?"
+        options:
+          - { id: split, text: "\"The label names our pen. The verse speaks of teaching by the pen.\"", correct: true, feedback: "Yes. Sharing a word does not show that the verse means this object." }
+          - { id: yes, text: "\"Yes, because the same word is used for both of them.\"", feedback: "One word names many pens. Nothing in the verse points to this one." }
+          - { id: no, text: "\"No, the word cannot be used for any pen made in our time.\"", feedback: "The word can name a pen now. That does not make it the pen of the verse." }
+        unsure: "Ask what each one is talking about."
+        hint: "A shared word is not a shared object."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,152 @@
+id: ar-g06.u8.l32
+unit: ar-g06.u8
+number: 32
+slug: door-to-door
+title: Door to door
+question: Can you guide a visitor from door to door?
+outcome:
+  id: ar-g06.u8.o32
+  can: give a short tour from the entrance to the exit and check that no part is missing
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tour, term: tour, plain: "a short walk in which a guide shows someone round" }
+  - { id: check-list, term: checklist, plain: "a short list you tick, to make sure nothing is missed" }
+sources: ["w:thatcher-arabic-grammar", "w:hava-dictionary"]
+
+steps:
+  - id: open
+    title: The whole tour
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Today you give the full tour. You begin at the entrance and finish at the exit. A guide who tries to say everything at once may lose the visitor.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which plan is likely to work best?
+        options:
+          - { id: short, text: "Several short sentences, each with one idea.", correct: true, feedback: "Yes. Short sentences are easier to say and to follow, and you have learned them." }
+          - { id: long, text: "One long sentence with every place and object in it.", feedback: "A long sentence needs forms you have not learned. How could you break it up?" }
+          - { id: words, text: "Single object words with no sentence around them.", feedback: "Single words name things, but do they tell the visitor where to go or what you do?" }
+        unsure: "Think about how much a visitor can hold in mind at once."
+        hint: "Which is easiest to say and easiest to hear?"
+
+  - id: parts
+    title: Six parts
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: tour
+      - type: gloss
+        term: check-list
+      - type: sequence
+        title: The parts of a tour
+        items:
+          - { label: Greet, text: "Say hello and welcome." }
+          - { label: Places, text: "Name three places." }
+          - { label: Directions, text: "Give two directions." }
+          - { label: Actions, text: "Say two things you do, or will do." }
+          - { label: Objects, text: "Name two objects." }
+          - { label: Close, text: "End politely." }
+      - type: figure
+        asset: ar-u8-tour-plan
+      - type: text
+        text: |
+          Parts two to five mix as you walk. You greet first and close last. On the plan, right and left are those of a visitor who has just come in and faces the top of the page.
+
+          To close, you can say {w:salam} again. Muslims also use this greeting of peace when they part.
+      - type: text
+        text: |
+          A good tour does not need to be long. It needs to be clear. Each sentence has one job. Your visitor should know where to go and what you are both looking at.
+
+          You may choose your own order for the middle parts. The greeting starts the tour and the close ends it. Practise the sentences slowly, and ask a listener whether they could follow.
+
+          If you forget a word, look at your card. A guide may read from notes. Nobody expects you to speak without help.
+      - type: example
+        title: A worked example
+        setup: "The start of a tour for a boy, from the entrance to the room."
+        moves:
+          - { label: Greet, text: "{w:salam}. {w:u8-marhaban-bika}." }
+          - { label: Direction, text: "{w:u8-go-hall-m}. {w:u8-then-right}." }
+          - { label: Place, text: "{w:u8-this-room}." }
+          - { label: Action and object, text: "{w:u8-we-look-book}." }
+      - type: more
+        title: Where these forms come from
+        text: |
+          The sentences in this lesson are built from words and rules in these two books.
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: The dictionary
+        text: |
+          Words such as museum and map were read in this dictionary.
+        source: "w:hava-dictionary"
+
+  - id: practise
+    title: Order a short tour
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The next task is a small piece of a tour. Read every line before you choose. The words at the start of each line tell you where you and the visitor are.
+      - type: order
+        id: tour-order
+        evidence: guided
+        prompt: A girl arrives. Put this small tour in order.
+        items:
+          - { id: see, text: "Show the book in the hall: {w:u8-we-look-book}" }
+          - { id: hello, text: "Welcome her at the entrance: {w:u8-marhaban-biki}" }
+          - { id: bye, text: "Close at the exit: {w:salam}" }
+          - { id: exit, text: "Send her on from the hall: {w:u8-go-exit-f}" }
+          - { id: hall, text: "Send her in from the entrance: {w:u8-go-hall-f}" }
+        orders:
+          - [hello, hall, see, exit, bye]
+        why: "Welcome at the entrance, go to the hall, look at the book there, go on to the exit, and close at the exit."
+        hint: "Read the start of each line: it says where you are."
+
+  - id: finish
+    title: Fix and check
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Practising a tour is also the time to find mistakes. Read your sentences back and check the forms for a boy or a girl.
+      - type: story
+        text: |
+          Another guide plans to say one very long sentence about the whole museum, using forms from a book she has not studied. She is not sure it is correct.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best advice for her?
+        options:
+          - { id: split, text: "Use several short sentences with forms she has learned, and ask a teacher to check them.", correct: true, feedback: "Yes. Short learned forms are safer, and a teacher can catch what a page cannot." }
+          - { id: keep, text: "Keep the long sentence, but say it fast, so that any mistake is hard to notice.", feedback: "Saying it fast does not make it correct, and the visitor may not follow. What can she do with what she knows?" }
+          - { id: stop, text: "Leave out the Arabic for the whole tour, so that nothing can possibly go wrong.", feedback: "She has learned many short sentences. She does not need to give them all up." }
+        unsure: "Think about which sentences she can be fairly sure of."
+        hint: "What has she learned well enough to use?"
+        retry:
+          prompt: "A guide has greeted the visitor and named two rooms, but has given no directions. What should he do?"
+          options:
+            - { id: add, text: "Add two short directions, such as go right and go left, and check the plan.", correct: true, feedback: "Yes. Directions are one of the six parts, and the plan shows whether they are right." }
+            - { id: more, text: "Name five more objects, so that the tour is long enough to feel complete.", feedback: "More objects do not replace a missing part. Which part has he left out?" }
+            - { id: end, text: "Close the tour now, because a greeting and two rooms are already enough.", feedback: "The visitor still does not know the way. Look at the six parts again." }
+      - type: selfcheck
+        id: my-tour
+        prompt: Plan your own tour in short sentences, then tick what you have.
+        criteria:
+          - "I greet and welcome the visitor at the start."
+          - "I name three places."
+          - "I give two directions, with the right form for a boy or a girl."
+          - "I say two things we do, or will do, and name two objects."
+          - "I close politely at the exit."
+
+recall:
+  - { id: ar-g06.u8.l32.r1, q: "Name the six parts of the tour.", a: "Greet, places, directions, actions, objects and close." }
+  - { id: ar-g06.u8.l32.r2, q: "What should you do if a sentence you want is too hard?", a: "Break it into short sentences with forms you have learned, and ask a teacher to check." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw the plan with five places. Write the six parts of the tour down the side of a sheet. Next to each part, write one or two short sentences in Latin letters from this course. Walk a coin from the entrance to the exit as you say them. Tick each part. A partner or teacher can listen.

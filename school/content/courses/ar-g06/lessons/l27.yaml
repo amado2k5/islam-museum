@@ -1,0 +1,144 @@
+id: ar-g06.u7.l27
+unit: ar-g06.u7
+number: 27
+slug: one-describing-word
+title: One describing word
+question: How do you describe an object in one sentence?
+outcome:
+  id: ar-g06.u7.o27
+  can: describe an object with hadha or hadhihi and one describing word that matches it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: describing-word, term: describing word, plain: "a word that says what something is like, such as old" }
+  - { id: feminine, term: feminine, plain: "one of the two groups of Arabic naming words; many end in -atun" }
+sources: ["w:thatcher-arabic-grammar", "w:hava-dictionary"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two cards in the paper museum say: {w:u7-hadha-kitab} and {w:u7-hadhihi-kharita}. Both mean "this is", but the first words differ.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Compare the ends of kitabun and kharitatun. What might decide between hadha and hadhihi?
+        options:
+          - { id: ending, text: "Which group the naming word belongs to; -atun can be a clue.", correct: true, feedback: "Yes. A word ending in -atun is usually feminine, and feminine words take hadhihi." }
+          - { id: size, text: "How big the thing is; large things take the longer word.", feedback: "Size does not decide this. Look at the two naming words themselves." }
+          - { id: far, text: "How far away the thing is from the person who is speaking.", feedback: "Both words are used for this, a thing close by. Compare the ends of the two naming words." }
+        unsure: "Look only at the Latin letters of the two naming words. How do they differ?"
+        hint: "The clue is at the end of a word."
+
+  - id: match
+    title: Words that match
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: describing-word
+      - type: gloss
+        term: feminine
+      - type: words
+        title: Describing words in pairs
+        entries: [qadim, u7-qadima, jadid, jadida, saghir, u7-saghira]
+      - type: text
+        text: |
+          To describe an object, say *this is*, then the object, then one describing word. The describing word comes after the object.
+
+          With a feminine word, use {w:hadhihi} and the describing word that ends in *-atun*. With the other words in this unit, use {w:hadha} and the describing word without that ending.
+
+          Not every feminine word ends in -atun. For every word you meet, check it.
+      - type: example
+        title: A worked example
+        setup: "You want to say that a map is new."
+        moves:
+          - { label: Which group, text: "kharitatun ends in -atun. It is feminine." }
+          - { label: This, text: "Use hadhihi." }
+          - { label: Describing word, text: "Use jadidatun, the form for feminine words." }
+          - { label: The sentence, text: "{w:u7-new-map}" }
+      - type: text
+        text: |
+          Look at the pairs in the table. The words *qadimun* and *qadimatun* mean the same. Only the ending changes to match the thing you describe. So do *jadidun* and *jadidatun*, and *saghirun* and *saghiratun*.
+
+          One describing word is enough for a label. A label with three or four words is hard to read. If you want to say two things about an object, write two short sentences.
+      - type: more
+        title: Where these words come from
+        text: |
+          The grammar book gives words for this, old, new, big and small.
+        source: "w:thatcher-arabic-grammar"
+      - type: more
+        title: The dictionary
+        text: |
+          The words for map and carpet were read in this dictionary.
+        source: "w:hava-dictionary"
+
+  - id: practise
+    title: Choose this
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Before you write, ask two questions. What is the object? Does its word end in -atun? Then choose the word for this and the describing word. Checking in the same order each time helps you avoid mixing the two groups.
+      - type: sort
+        id: groups
+        evidence: guided
+        prompt: Which word for this goes in front?
+        categories:
+          - { id: m, label: "hadha" }
+          - { id: f, label: "hadhihi" }
+        items:
+          - { id: i1, text: "{w:misbah}", category: m, feedback: "misbahun is a masculine word, so hadha." }
+          - { id: i2, text: "{w:sura}", category: f, feedback: "suratun is feminine, so hadhihi." }
+          - { id: i3, text: "{w:bisat}", category: m, feedback: "bisatun is masculine, so hadha." }
+          - { id: i4, text: "{w:kharita}", category: f, feedback: "kharitatun is feminine, so hadhihi." }
+        hint: "Listen for -atun at the end."
+      - type: choice
+        id: lamp
+        evidence: guided
+        prompt: Which sentence says that this is a small lamp?
+        options:
+          - { id: ok, text: "hadha misbahun saghirun", correct: true, feedback: "Yes. hadha and saghirun both match misbahun." }
+          - { id: fem, text: "hadhihi misbahun saghiratun", feedback: "These match a feminine word. misbahun does not end in -atun." }
+          - { id: mix, text: "hadha misbahun kabirun", feedback: "The words match, but kabirun means big, not small." }
+        unsure: "Check two things: the group of the word, and the meaning of the describing word."
+        hint: "First choose this, then choose the describing word."
+
+  - id: transfer
+    title: Label a new object
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          In the next task the object changes. Do not copy your old sentence. Look at the new word and check its end again.
+      - type: story
+        text: |
+          A new drawing arrives for the museum. It shows a picture in a frame, with torn and yellow edges. Your visitor wants to hear that it is an old picture.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence goes on its label?
+        options:
+          - { id: ok, text: "hadhihi suratun qadimatun", correct: true, feedback: "Yes. suratun is feminine, so hadhihi and qadimatun." }
+          - { id: masc, text: "hadha suratun qadimun", feedback: "Both matching words are the masculine ones. Look at the end of suratun." }
+          - { id: half, text: "hadhihi suratun qadimun", feedback: "This is right so far as hadhihi goes. The describing word must match too." }
+        unsure: "Say the object first. Does it end in -atun? Then check both other words."
+        hint: "Two words have to match the object."
+        retry:
+          prompt: "Now the drawing shows a large carpet. The visitor wants to hear that it is big. Which sentence fits?"
+          options:
+            - { id: ok, text: "hadha bisatun kabirun", correct: true, feedback: "Yes. bisatun is masculine, so hadha and kabirun." }
+            - { id: fem, text: "hadhihi bisatun kabiratun", feedback: "These forms match a feminine word. Does bisatun end in -atun?" }
+            - { id: half, text: "hadha bisatun kabiratun", feedback: "hadha is right. The describing word must match the carpet too." }
+
+recall:
+  - { id: ar-g06.u7.l27.r1, q: "Which word for this goes with kharitatun, and which with kitabun?", a: "hadhihi goes with kharitatun. hadha goes with kitabun." }
+  - { id: ar-g06.u7.l27.r2, q: "Say in Arabic: this is an old book.", a: "{w:u7-old-book}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Write kitabun, kharitatun, misbahun and suratun on four slips. Make two piles: hadha and hadhihi. Then write one sentence for each slip with one describing word: qadimun or qadimatun (old), jadidun or jadidatun (new), saghirun or saghiratun (small). Check that the ends match. Read your sentences to a teacher or fluent speaker if you can.

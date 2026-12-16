@@ -1,0 +1,136 @@
+id: ar-g06.u5.l19
+unit: ar-g06.u5
+number: 19
+slug: ma-with-an-ending
+title: "Ma- with an ending"
+question: "How does ma-...-a make a place?"
+outcome:
+  id: ar-g06.u5.o19
+  can: "read place words with ma- and a final a, and use hadhihi with them"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ending, term: ending, plain: "letters added at the end of a word" }
+  - { id: feminine, term: feminine word, plain: "a word that takes hadhihi for \"this\"" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Office or library?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two signs look almost the same. One says {w:maktab}, "an office". The other says {w:maktaba}, "a library".
+
+          A visitor asks, "Are these the same word?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you tell the visitor?
+        options:
+          - { id: two, text: "No. The added ending makes a second word with its own meaning.", correct: true, feedback: "Yes. The root is shared, but the two words have their own meanings." }
+          - { id: same, text: "Yes. The ending is decoration, so both mean an office.", feedback: "The two meanings listed are not the same: an office and a library." }
+          - { id: root, text: "No. The two words come from two different roots.", feedback: "Both have k, t and b in the same order. They share a root." }
+        unsure: "Read the meaning beside each word. Then look at the end of each word."
+        hint: "Compare the meanings before you compare the letters."
+  - id: read
+    title: The longer mould
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Some place words have ma at the front and an **ending** with a at the back. The model is {w:u5-mould-mafala}. The "atun" at the end is made of a vowel, a special last letter and its vowel.
+
+          Words like this are usually **feminine**. To say "this is", use {w:hadhihi}, not {w:hadha}.
+      - type: gloss
+        term: ending
+      - type: gloss
+        term: feminine
+      - type: example
+        title: A worked example
+        setup: "Build the sign \"This is a library.\""
+        moves:
+          - { label: Word, text: "maktabatun is ma, k, t, a, b, and the ending atun. The root is k-t-b, about writing." }
+          - { label: This, text: "The word has the ending, so choose hadhihi." }
+          - { label: Sentence, text: "{w:u5-hadhihi-maktaba}." }
+      - type: text
+        text: |
+          Another word of this shape is {w:madrasa}, "a school". Its root is d-r-s, the same as in {w:dars}, "a lesson".
+
+          The mould does not tell you the meaning. It does not turn every root into a word, either. Learn each word and check it.
+      - type: words
+        title: Words for this lesson
+        entries: [maktab, maktaba, madrasa, dars]
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar (1911) gives the place moulds, with maktabatun as a library, on page 240, and madrasatun on page 397."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Choose this
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Before you choose a word for "this", look at the end of the noun. Then look at its meaning. A mistake here is easy to fix: change only the first word.
+
+          A shared mould makes two words look alike. A shared root links their letters. Keep those two ideas apart.
+      - type: sort
+        id: this
+        evidence: guided
+        prompt: Which word for "this" goes before each one?
+        categories:
+          - { id: m, label: "hadha" }
+          - { id: f, label: "hadhihi" }
+        items:
+          - { id: s1, text: "maktabatun (a library)", category: f, feedback: "It has the ending, so hadhihi." }
+          - { id: s2, text: "maktabun (an office)", category: m, feedback: "It has no ending of this kind, so hadha." }
+          - { id: s3, text: "madrasatun (a school)", category: f, feedback: "The ending atun is there." }
+          - { id: s4, text: "majlisun (a sitting room)", category: m, feedback: "It ends after the root letter s with un, so hadha." }
+        hint: "Look at how each word ends."
+      - type: choice
+        id: family
+        evidence: guided
+        prompt: "Which pair shares a root?"
+        options:
+          - { id: dars, text: "madrasatun and darsun", correct: true, feedback: "Yes. Both have d, r and s in order." }
+          - { id: mak, text: "madrasatun and maktabatun", feedback: "They share a mould, but their roots are d-r-s and k-t-b." }
+          - { id: jls, text: "maktabun and majlisun", feedback: "Both start with ma, but their roots are k-t-b and j-l-s." }
+        unsure: "Take away ma and the endings. Which letters are left in each word?"
+        hint: "A shared mould and a shared root are two different things."
+  - id: transfer
+    title: A new sign
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Signs in a museum are short. Each sign has a word for "this" and a noun. Get the pair right and a visitor can read it at once. You do not need a longer sentence. Choose the noun first, because the noun decides which word for "this" you use.
+      - type: choice
+        id: sign
+        evidence: independent
+        prompt: "A sign for a school in a paper town must say \"This is a school.\" Which is right?"
+        options:
+          - { id: right, text: "hadhihi madrasatun", correct: true, feedback: "Yes. madrasatun has the ending, so it takes hadhihi." }
+          - { id: hadha, text: "hadha madrasatun", feedback: "The school word has the feminine ending, so hadha does not fit." }
+          - { id: lesson, text: "hadha darsun", feedback: "This says \"this is a lesson\". It shares the root but not the meaning." }
+        reason:
+          prompt: "What told you which word for \"this\" to use?"
+          options:
+            - { id: end, text: "The ending of the place word.", correct: true, feedback: "Yes. The ending is the clue here." }
+            - { id: ma, text: "The ma at the front.", feedback: "maktabun also starts with ma, and it takes hadha." }
+            - { id: size, text: "How big the place is.", feedback: "Size has no part in the choice." }
+        unsure: "First pick the word for school. Then look at its last letters."
+        hint: "Choose the noun first, then the word for \"this\"."
+        retry:
+          prompt: "A new one. A sign must say \"This is an office.\" Which is right?"
+          options:
+            - { id: right, text: "hadha maktabun", correct: true, feedback: "Yes. maktabun has no feminine ending." }
+            - { id: f, text: "hadhihi maktabun", feedback: "hadhihi goes with a feminine word. maktabun is not one." }
+            - { id: lib, text: "hadhihi maktabatun", feedback: "This is a good sentence, but it says \"library\"." }
+recall:
+  - { id: ar-g06.u5.l19.r1, q: "Which two words from this lesson have ma at the front and a feminine ending?", a: "maktabatun, a library, and madrasatun, a school." }
+  - { id: ar-g06.u5.l19.r2, q: "Say \"This is a library\" in Arabic.", a: "hadhihi maktabatun." }
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "hadha" and "hadhihi". Put maktabun, maktabatun, majlisun and madrasatun in the right column. Then write one sign sentence from each column. Check: maktabun and majlisun go under hadha; maktabatun and madrasatun go under hadhihi.

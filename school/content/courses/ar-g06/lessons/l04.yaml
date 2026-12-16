@@ -1,0 +1,144 @@
+id: ar-g06.u1.l4
+unit: ar-g06.u1
+number: 4
+slug: this-is-a-door
+title: This is a door
+question: How do you say what something is?
+outcome:
+  id: ar-g06.u1.o4
+  can: say what a thing is with hadha or hadhihi
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: masculine, term: masculine, plain: "the word group that takes hadha for this" }
+  - { id: feminine, term: feminine, plain: "the word group that takes hadhihi for this" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two room signs
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Every sign in the paper museum names one thing. To write such a sign you need two words: a word for this, and the name of the thing.
+      - type: story
+        text: |
+          In the paper museum, a door sign says {w:u1-hadha-bab}. A sign on a room says {w:u1-hadhihi-ghurfa}. Both begin with a word for this. The two words are not the same.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Why do you think one sign starts with hadha and the other with hadhihi?"
+        options:
+          - id: group
+            text: The two nouns belong to two different word groups.
+            correct: true
+            feedback: "Yes. Arabic nouns are masculine or feminine, and the word for this matches the noun."
+          - id: size
+            text: One thing is bigger than the other.
+            feedback: "Size does not choose the word. Look at how the two nouns end."
+          - id: far
+            text: One thing is far away and one is near.
+            feedback: "Both words mean this, for something near. Look at the nouns themselves."
+        unsure: "Compare the ends of babun and ghurfatun."
+        hint: "Look at the second word on each sign."
+
+  - id: read
+    title: This is
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          To name a thing, put this first and the noun after it. Arabic needs no word for is here. {w:u1-hadha-bab} is a full sentence: this is a door.
+      - type: gloss
+        term: masculine
+      - type: gloss
+        term: feminine
+      - type: text
+        text: |
+          Use {w:hadha} before a masculine noun. Use {w:hadhihi} before a feminine noun.
+
+          Many feminine nouns end in atun, as in {w:ghurfa}. In the words of this unit, that ending is a good sign. It does not work for every Arabic word, so learn each new word with its group. For example, {w:shams} is feminine without it.
+      - type: words
+        title: Signs for the museum
+        entries: [u1-hadha-bab, u1-hadhihi-ghurfa, u1-hadha-kitab, u1-hadhihi-tawila]
+      - type: example
+        title: A worked example
+        setup: "You need a sign for a hall. The word is {w:qaa}."
+        moves:
+          - { label: Look at the end, text: "qa'atun ends in atun, and it is feminine." }
+          - { label: Choose this, text: "A feminine noun takes hadhihi." }
+          - { label: Write the sign, text: "{w:u1-hadhihi-qaa}: this is a hall." }
+      - type: more
+        title: Where this comes from
+        text: "The words hadha and hadhihi are in Thatcher's Arabic grammar of 1911, page 53."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which this?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Before you choose, ask two things about the noun. Which group does it belong to? How does it end? A noun and its word for this go together, so keep them as a pair.
+
+          Masculine does not mean a man or a boy here. A door is not a person. It is just the group the word belongs to.
+      - type: sort
+        id: this
+        evidence: guided
+        prompt: "Which word for this goes with each noun?"
+        categories:
+          - { id: m, label: "hadha" }
+          - { id: f, label: "hadhihi" }
+        items:
+          - { id: n1, text: "{w:kitab}", category: m, feedback: "A book is masculine: hadha kitabun." }
+          - { id: n2, text: "{w:sura}", category: f, feedback: "It ends in atun and is feminine: hadhihi suratun." }
+          - { id: n3, text: "{w:qalam}", category: m, feedback: "A pen is masculine: hadha qalamun." }
+          - { id: n4, text: "{w:kharita}", category: f, feedback: "It ends in atun and is feminine: hadhihi kharitatun." }
+          - { id: n5, text: "{w:misbah}", category: m, feedback: "A lamp is masculine: hadha misbahun." }
+          - { id: n6, text: "{w:maktaba}", category: f, feedback: "A library is feminine: hadhihi maktabatun." }
+        hint: "How does each noun end?"
+
+  - id: transfer
+    title: Make a new sign
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A sign has two parts, and the order matters. First comes the word for this. Then comes the noun. Make the noun choose the first word.
+      - type: story
+        text: |
+          A new card is needed. It goes beside {w:madrasa}, a school, in the paper museum.
+      - type: choice
+        id: new-sign
+        evidence: independent
+        prompt: "Which sign says this is a school?"
+        options:
+          - id: f
+            text: hadhihi madrasatun
+            correct: true
+            feedback: "Yes. The noun is feminine, so it takes hadhihi."
+          - id: m
+            text: hadha madrasatun
+            feedback: "Look at the end of the noun. Which word group does it show?"
+          - id: order
+            text: madrasatun hadhihi
+            feedback: "The word for this comes first on these signs, then the noun."
+        unsure: "Decide the group of the noun first, then the order of the two words."
+        hint: "First ask which group the noun is in. Then ask which word comes first."
+        retry:
+          prompt: "Another card goes beside {w:shubbak}, a window. Which sign says this is a window?"
+          options:
+            - { id: m, text: "hadha shubbakun", correct: true, feedback: "Yes. A window is masculine here, so it takes hadha." }
+            - { id: f, text: "hadhihi shubbakun", feedback: "This noun has no atun ending. In this unit it takes the other word." }
+            - { id: order, text: "shubbakun hadha", feedback: "Put the word for this first, then the noun." }
+
+recall:
+  - { id: ar-g06.u1.l4.r1, q: "When do you use hadha, and when hadhihi?", a: "Hadha before a masculine noun. Hadhihi before a feminine noun." }
+  - { id: ar-g06.u1.l4.r2, q: "In Latin letters, how do you say in Arabic: this is a door, this is a room?", a: "hadha babun; hadhihi ghurfatun." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut two labels headed hadha and hadhihi. Under each, write three of these: babun (a door), kitabun (a book), qalamun (a pen), ghurfatun (a room), tawilatun (a table), suratun (a picture). Then pick one thing near you and say its sentence aloud to a teacher or a fluent speaker if you can.

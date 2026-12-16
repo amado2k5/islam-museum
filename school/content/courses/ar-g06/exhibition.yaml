@@ -1,0 +1,50 @@
+id: ar-g06.exhibition
+title: A tour of your paper museum
+minutes: 45
+intro: |
+  This is the last piece of the course. You guide a pretend visitor through a museum you draw on paper: greet them, name places, give directions, say what people do and name objects.
+
+  Work on paper with the course words beside you. Nobody collects your work, and there is nothing to upload. If you speak it aloud, ask a teacher or a fluent speaker to listen; this page cannot hear you.
+steps:
+  - { title: Draw your museum., text: "Draw three rooms and a door on one sheet. Label the rooms with words you have learned. About 10 minutes." }
+  - { title: Pick your cards., text: "Pick one room card, one object card and one case card. About 5 minutes." }
+  - { title: Write the tour., text: "Greet, name three places, give two directions, say two things visitors do, name two objects and close politely. Keep sentences short. About 20 minutes." }
+  - { title: Check and revise., text: "Check the first letters of your verbs, and whether you spoke to a boy or a girl. Change one line. About 10 minutes." }
+cards:
+  sources:
+    - { id: "src-door", label: "The first room: the door", ref: "w:thatcher-arabic-grammar", prompt: "Greet your visitor at the door and say where you are." }
+    - { id: "src-books", label: "The second room: the books", ref: "w:thatcher-arabic-grammar", prompt: "Name a book and say where it is." }
+    - { id: "src-lamps", label: "The third room: the lamps", ref: "w:hava-dictionary", prompt: "Name a lamp and a map and say where they are." }
+    - { id: "src-pots", label: "The fourth room: pots and carpets", ref: "w:hava-dictionary", prompt: "Name a carpet or pottery and say what a visitor does." }
+  places:
+    - { id: "obj-book", label: "A book", prompt: "{w:kitab} on a table.", caution: "Say what you see, not what you guess about its age." }
+    - { id: "obj-lamp", label: "A lamp", prompt: "{w:misbah} by the window.", caution: "Do not say who made it unless a label tells you." }
+    - { id: "obj-map", label: "A map", prompt: "{w:kharita} on the wall.", caution: "A drawn plan is not a real map." }
+    - { id: "obj-carpet", label: "A large carpet", prompt: "{w:bisat} on the floor.", caution: "Do not touch museum objects; say you look at it." }
+    - { id: "obj-pot", label: "Pottery", prompt: "{w:khazaf} in a case.", caution: "Name it with one word you know." }
+  cases:
+    - { id: "case-lost", label: "A visitor is lost", prompt: "A pretend visitor cannot find the way out. Give two directions." }
+    - { id: "case-small", label: "A small visitor", prompt: "A pretend visitor is shorter than the table. Say where to look." }
+    - { id: "case-closed", label: "A closed door", prompt: "A pretend door is shut. Say which way to go instead." }
+    - { id: "case-ask", label: "A question", prompt: "A pretend visitor asks what you are looking at. Answer in one sentence." }
+example:
+  theme: "A tour of one room that names two objects and gives a direction."
+  source: "The first room: {w:salam}. {w:look-n} at {w:kitab}."
+  place: "The object: {w:kitab}, on the table. Say what you see and nothing more."
+  case: "A lost visitor: {w:idhhab} to {w:al-bab}."
+  link: "The greeting opens the tour; the verb says what we do; the direction moves us on."
+models:
+  - level: clear
+    label: "A clear tour: {w:salam}. {w:look-n} at the book. {w:udkhul} and go to the right. Goodbye with the same greeting."
+    comment: "Clear. It greets, names a thing, gives a direction and closes. To make it strong, name two places, use two directions and say what visitors do."
+  - level: strong
+    label: "A strong tour: {w:ahlan}. {w:sa-nadkhulu} the museum. {w:look-n} at a lamp in front of you. {w:idhhab} to the door behind the table. {w:hayya} to the next room. My page cannot hear me; a teacher or fluent speaker can."
+    comment: "Strong. It has a greeting, a future verb, a place, two directions, an object and an honest limit."
+rubric:
+  - { criterion: Words, look: "Words are missing or misspelt in Latin letters.", clear: "Each word is one you learned, with its meaning.", strong: "I can also say which words share a root or a pattern." }
+  - { criterion: Verbs, look: "The start of a verb does not match the doer.", clear: "The start of each verb matches who does it.", strong: "I also changed one verb to speak to a girl or a group." }
+  - { criterion: Directions, look: "A direction word is wrong or missing.", clear: "Two directions lead the visitor on.", strong: "A new reader could follow my directions on my drawing." }
+  - { criterion: Honesty, look: "I claim my speaking is right with nobody listening.", clear: "I say a teacher or speaker must listen.", strong: "I also changed one line after checking it." }
+paper: "Print this page, or copy one card from each list by hand. Draw a paper museum of three rooms. Write your tour in order: greeting, three places, two directions, two things visitors do, two objects and a closing. Copy the four lines of the checklist and mark where you stand."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

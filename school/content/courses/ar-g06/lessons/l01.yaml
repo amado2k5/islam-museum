@@ -1,0 +1,150 @@
+id: ar-g06.u1.l1
+unit: ar-g06.u1
+number: 1
+slug: right-to-left-and-short-vowels
+title: Start at the right
+question: Which way does an Arabic word run, and what are its short vowels?
+outcome:
+  id: ar-g06.u1.o1
+  can: read an Arabic word from right to left and name its three short vowel marks
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fatha, term: fatha, plain: "a small stroke above a letter; it adds the short sound a" }
+  - { id: kasra, term: kasra, plain: "a small stroke below a letter; it adds the short sound i" }
+  - { id: damma, term: damma, plain: "a small curl above a letter; it adds the short sound u" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The sign on the shelf
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil walks into a paper museum, made from card and pens. A sign stands on a shelf of books. It has one Arabic word on it. The pupil knows that the word sounds like ku, tu, bun. But where does the reading start?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The sign says {w:kutub}. Where do you guess the Arabic word begins, with the sound ku?"
+        options:
+          - id: right
+            text: At the right end of the word.
+            correct: true
+            feedback: "Yes. Arabic is written and read from right to left, so the first letter stands at the right."
+          - id: left
+            text: At the left end of the word.
+            feedback: "English starts at the left, so this is a natural first guess. Arabic runs the other way, from right to left."
+          - id: middle
+            text: In the middle of the word.
+            feedback: "A word has a first letter at one end and a last letter at the other. In Arabic the first one is at the right."
+        unsure: "Think about which way a line of Arabic runs across a page."
+        hint: "Which way does this kind of writing run?"
+
+  - id: read
+    title: Letters and short vowels
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Arabic runs from right to left. The first letter of a word is at the right, and you move your finger leftwards.
+
+          Most Arabic letters are consonants, like b or k. A short vowel is a small mark written above or below a letter. You read the letter first, then the mark.
+      - type: gloss
+        term: fatha
+      - type: gloss
+        term: kasra
+      - type: gloss
+        term: damma
+      - type: figure
+        asset: ar-u1-vowels
+      - type: words
+        title: One letter, three sounds
+        entries: [u1-ba, u1-bi, u1-bu]
+      - type: example
+        title: A worked example
+        setup: "Read the word {w:kataba}, which means he wrote."
+        moves:
+          - { label: Start, text: "Put your finger on the right-hand letter. It has a fatha, so read ka." }
+          - { label: Move left, text: "The middle letter has a fatha too. Read ta." }
+          - { label: Finish, text: "The left-hand letter has a fatha. Read ba. Join them: kataba." }
+      - type: text
+        text: |
+          Some words in this course end with the sound un, as in {w:bab}. It has its own mark at the end. You do not need to learn the ending now.
+      - type: more
+        title: Where this comes from
+        text: "The three short vowel marks and the direction of writing are set out in Thatcher's Arabic grammar of 1911, pages 5 and 6."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Match the mark
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Now practise the three marks. Think of each sound as two parts. First comes the consonant, the letter itself. Then comes the vowel, the small mark. In the sound ka, the letter gives k and the mark gives a.
+
+          Change the mark and the sound changes, but the letter stays.
+      - type: sort
+        id: marks
+        evidence: guided
+        prompt: Which vowel mark does each sound need?
+        categories:
+          - { id: fatha, label: "Fatha: stroke above" }
+          - { id: kasra, label: "Kasra: stroke below" }
+          - { id: damma, label: "Damma: curl above" }
+        items:
+          - { id: s1, text: "The sound ta.", category: fatha, feedback: "A short a is written with a fatha, the stroke above the letter." }
+          - { id: s2, text: "The sound ki.", category: kasra, feedback: "A short i is written with a kasra, the stroke below the letter." }
+          - { id: s3, text: "The sound mu.", category: damma, feedback: "A short u is written with a damma, the small curl above the letter." }
+          - { id: s4, text: "The sound li.", category: kasra, feedback: "The vowel is i, so the mark sits below the letter." }
+          - { id: s5, text: "The sound du.", category: damma, feedback: "The vowel is u, so the small curl sits above the letter." }
+          - { id: s6, text: "The sound na.", category: fatha, feedback: "The vowel is a, so a straight stroke sits above the letter." }
+        hint: "Say the sound slowly. Which vowel comes after the consonant?"
+      - type: text
+        text: |
+          A common slip is to start at the left, as in English. Before you read an Arabic word, put your finger on its right end.
+
+  - id: transfer
+    title: A new sign
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Use the same two steps on a new word. Find the right end. Then look at the mark on that letter. Work one letter at a time, and move leftwards until the word ends.
+      - type: story
+        text: |
+          Near the entrance stands a new card. It has the word {w:dakhala}, which means he entered.
+      - type: choice
+        id: door-card
+        evidence: independent
+        prompt: "Where is the letter for the first sound, da, and where is its mark?"
+        options:
+          - id: right-above
+            text: At the right end, with a stroke above it.
+            correct: true
+            feedback: "Yes. Reading starts at the right, and a short a is a fatha above the letter."
+          - id: left-above
+            text: At the left end, with a stroke above it.
+            feedback: "The stroke above is right for a short a. Check the end: which side does an Arabic word begin?"
+          - id: right-below
+            text: At the right end, with a stroke below it.
+            feedback: "The right end is correct. A stroke below the letter gives the sound i, and this sound is da."
+        unsure: "Answer in two parts: which end comes first, then which mark gives a."
+        hint: "Ask two questions: where does reading start, and which mark gives this vowel?"
+        retry:
+          prompt: "Another card says {w:kutub}. Where is the letter for the first sound, ku, and where is its mark?"
+          options:
+            - { id: ok, text: "At the right end, with a small curl above it.", correct: true, feedback: "Yes. The first letter is at the right, and a short u is a damma above the letter." }
+            - { id: left, text: "At the left end, with a small curl above it.", feedback: "The curl is right for u. The word starts at the other end." }
+            - { id: below, text: "At the right end, with a stroke below it.", feedback: "The end is right. A stroke below gives i, and the sound here is u." }
+
+recall:
+  - { id: ar-g06.u1.l1.r1, q: "Which way do you read an Arabic word?", a: "From right to left. The first letter is at the right." }
+  - { id: ar-g06.u1.l1.r2, q: "Where do fatha, kasra and damma sit, and what sounds do they add?", a: "Fatha is a stroke above, for a. Kasra is a stroke below, for i. Damma is a small curl above, for u." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a square to stand for one letter. Draw it three times. Add a stroke above the first, a stroke below the second and a small curl above the third. Write a, i or u under each. Then draw an arrow that shows which way you read an Arabic word.

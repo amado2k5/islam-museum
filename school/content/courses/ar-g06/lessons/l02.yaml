@@ -1,0 +1,161 @@
+id: ar-g06.u1.l2
+unit: ar-g06.u1
+number: 2
+slug: sukun-shaddah-long-vowels
+title: Closed, doubled, long
+question: How do sukun, shaddah and long vowels change a word?
+outcome:
+  id: ar-g06.u1.o2
+  can: read a closed syllable, a doubled letter and a long vowel
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sukun, term: sukun, plain: "a small circle above a letter; no vowel comes after that letter" }
+  - { id: shaddah, term: shaddah, plain: "a small sign above a letter; say that letter twice" }
+  - { id: long-vowel, term: long vowel, plain: "a vowel you hold longer, written with an extra letter" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The window card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A card beside a paper window has one Arabic word on it. Your friend reads it as shubbakun, which means a window. In Latin letters there are two b letters in the middle. Your friend looks for two b letters in the Arabic.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Look at {w:shubbak}. How do you think Arabic shows the two b sounds?"
+        options:
+          - id: one-sign
+            text: One b letter with a small sign above it.
+            correct: true
+            feedback: "Yes. The sign is called a shaddah. It tells you to say the letter twice."
+          - id: two
+            text: Two b letters written side by side.
+            feedback: "English often does this. Here Arabic writes the letter once and adds a sign above it."
+          - id: none
+            text: It does not show it; you just have to know.
+            feedback: "A word with vowel marks does show it, with a small sign above the letter."
+        unsure: "Think about the small marks that sit above letters."
+        hint: "Small marks tell you how to say a letter. Could one of them do this job?"
+
+  - id: read
+    title: Three new helps
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: sukun
+      - type: text
+        text: |
+          A letter with a sukun closes a syllable: you say it with no vowel after it. In {w:maktab}, an office or school, the k has a sukun. You read mak, then ta, then bun.
+      - type: gloss
+        term: shaddah
+      - type: text
+        text: |
+          A letter with a shaddah is said twice, as the b in shubbakun. The first one closes a syllable, and the second starts the next: shub, then ba, then kun.
+      - type: gloss
+        term: long-vowel
+      - type: text
+        text: |
+          A long vowel is a short vowel mark followed by a helper letter. Fatha and alif make a long a. Kasra and ya make a long i. Damma and waw make a long u. The helper letter has no sukun.
+
+          Our simple Latin letters do not always show a long vowel. In {w:bab} the a is long, but we write babun.
+      - type: words
+        title: One letter, three long sounds
+        entries: [u1-baa, u1-bii, u1-buu]
+      - type: example
+        title: A worked example
+        setup: "Read {w:kabir}, which means big."
+        moves:
+          - { label: First letter, text: "At the right, k has a fatha: ka." }
+          - { label: Long vowel, text: "The b has a kasra and then a ya, so hold the i: bii." }
+          - { label: End, text: "The r ends the word with run. Together: kabirun." }
+      - type: more
+        title: Where this comes from
+        text: "Sukun, long vowels and shaddah are explained in Thatcher's Arabic grammar of 1911, pages 6 to 8."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Which help is it?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Sukun and shaddah are easy to mix up, because both are small signs above a letter. Ask what you hear. If one letter is said twice, it is a shaddah. If a letter is said with no vowel after it, it is a sukun.
+      - type: sort
+        id: signs
+        evidence: guided
+        prompt: "Each word has one of these in the middle. Is it a doubled letter or a closed syllable?"
+        categories:
+          - { id: shaddah, label: "Shaddah: said twice" }
+          - { id: sukun, label: "Sukun: no vowel after it" }
+        items:
+          - { id: w1, text: "{w:sullam}", category: shaddah, feedback: "The l is said twice: sul, then la. A shaddah shows it." }
+          - { id: w2, text: "{w:madrasa}", category: sukun, feedback: "The d closes the first syllable: mad. It has a sukun." }
+          - { id: w3, text: "{w:muallim}", category: shaddah, feedback: "The l is said twice. A shaddah shows it." }
+          - { id: w4, text: "{w:masjid}", category: sukun, feedback: "The s closes the first syllable: mas. It has a sukun." }
+          - { id: w5, text: "{w:thumma}", category: shaddah, feedback: "The m is said twice. A shaddah shows it." }
+        hint: "Is one letter said two times, or is a letter said with no vowel after it?"
+      - type: choice
+        id: long
+        evidence: guided
+        prompt: "In {w:maktub}, which means written, the u is long. What follows the damma?"
+        options:
+          - id: waw
+            text: The letter waw.
+            correct: true
+            feedback: "Yes. Damma followed by waw makes a long u."
+          - id: ya
+            text: The letter ya.
+            feedback: "Ya goes with kasra and makes a long i. Check which letter goes with damma."
+          - id: alif
+            text: The letter alif.
+            feedback: "Alif goes with fatha and makes a long a."
+        unsure: "Three pairs make long vowels. Which pair starts with damma?"
+        hint: "Each short vowel has its own helper letter. Which one belongs to damma?"
+
+  - id: transfer
+    title: A guide's card
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Here is one more word to split. Say it in parts, and listen to where each part ends.
+      - type: story
+        text: |
+          The last card in the room says {w:murshid}, which means a guide.
+      - type: choice
+        id: guide-card
+        evidence: independent
+        prompt: "In murshidun, no vowel comes between r and sh. Which sign sits on the r?"
+        options:
+          - id: sukun
+            text: A sukun.
+            correct: true
+            feedback: "Yes. The r closes the syllable mur, so it carries a sukun."
+          - id: shaddah
+            text: A shaddah.
+            feedback: "A shaddah means the letter is said twice. The r here is said once."
+          - id: long
+            text: A long vowel.
+            feedback: "A long vowel adds more vowel sound. Here no vowel follows the r."
+        unsure: "Split the word: mur, shi, dun. What happens at the end of the first part?"
+        hint: "Is the r said once or twice, and does a vowel follow it?"
+        retry:
+          prompt: "Another card says {w:thumma}, which means then. The m is said twice. Which sign does it carry?"
+          options:
+            - { id: ok, text: "A shaddah.", correct: true, feedback: "Yes. One m is written, with a shaddah, and you say it twice." }
+            - { id: suk, text: "A sukun.", feedback: "A sukun alone means the letter is said with no vowel. It does not double the letter." }
+            - { id: long, text: "A long vowel.", feedback: "Long vowels change vowels. This is about a consonant said twice." }
+
+recall:
+  - { id: ar-g06.u1.l2.r1, q: "What do a sukun and a shaddah tell you?", a: "A sukun: no vowel follows the letter. A shaddah: say the letter twice." }
+  - { id: ar-g06.u1.l2.r2, q: "How are the three long vowels written?", a: "Fatha then alif, kasra then ya, damma then waw." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a three-column table headed closed, doubled and long. Put each of these in one column: maktabun (the k has no vowel), sullamun (the l is said twice), babun (the a is held). Then add one more row of your own from the cards in this lesson.

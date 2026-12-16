@@ -1,0 +1,243 @@
+id: ar-g06.u6
+number: 6
+slug: unit-6
+title: Which way?
+question: How do you show a visitor the way?
+intro: |
+  A guide must say where things are and where to go. In this unit you learn words for right, left, in front, behind, above, under, between and beside. Then you give short commands to a boy or a girl, and follow a route on a drawn plan.
+lessons: [ar-g06.u6.l21, ar-g06.u6.l22, ar-g06.u6.l23, ar-g06.u6.l24]
+likely_error: "Mixing up the forms said to a boy and to a girl."
+repair: "Ask who is listening before you choose a command. A command to a girl ends in i."
+summary_points:
+  - "yaminan means to the right and shimalan means to the left. Right and left depend on which way the walker faces."
+  - "amama, khalfa, fawqa, tahta, bayna and bi-janibi say where something is. A noun after them ends in i. Between needs two things."
+  - "Commands change for who is spoken to: idhhab, udkhul and unzur to a boy; idhhabi, udkhuli and unzuri to a girl."
+  - "A route is a list of short commands in order, joined with thumma, then."
+key_visual: ar-u6-cross
+handout:
+  title: A route on a plan
+  task: |
+    Draw a simple plan with a door, a hall and two rooms, one on each side. Put a lamp, a map and a picture in them. Write one sentence in Latin letters saying where each object is. Then write a route of three commands for a girl from the door to one room. Mark with an arrow which way she faces.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g06.u6.inv
+  title: Directions for a drawn plan
+  minutes: 20
+  brief: "Draw a small museum room. Say where its objects are, then write directions that a visitor can follow."
+  steps:
+    - id: sides
+      title: Sides and fronts
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            You stand at the bottom of a paper room and face up. Draw a door in the middle of the page. Draw a map in front of the door, on your side of it. Draw some pottery behind the door, on the far side. Draw a lamp on your left.
+        - type: words
+          title: Position words
+          entries: [amama, khalfa, yamin, shimal, fawqa, tahta, bayna, bijanibi]
+        - type: sort
+          id: where
+          evidence: guided
+          prompt: You face up the page. Where does each thing go?
+          categories:
+            - { id: left, label: "On your left" }
+            - { id: right, label: "On your right" }
+          items:
+            - { id: s1, text: "shimalan", category: left, feedback: "shimalan is to the left." }
+            - { id: s2, text: "yaminan", category: right, feedback: "yaminan is to the right." }
+            - { id: s3, text: "The side of the lamp you drew", category: left, feedback: "You drew it on your left." }
+          hint: "Face up and use your own two hands."
+    - id: things
+      title: Above and under
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Now add a table. Draw a lamp above it and a carpet under it. Write one sentence for each.
+        - type: choice
+          id: carpet
+          evidence: guided
+          prompt: "The carpet is under the table. Which sentence says it?"
+          options:
+            - { id: right, text: "{w:u6-bisat-tahta}", correct: true, feedback: "Yes. Under is tahta." }
+            - { id: lamp, text: "{w:u6-misbah-fawqa}", feedback: "This puts the lamp above the table." }
+            - { id: sura, text: "{w:u6-sura-bijanib}", feedback: "This is about a picture beside a door." }
+          unsure: "Choose the word for under, then look at the thing."
+          hint: "Which thing does the question name?"
+        - type: teachback
+          id: sentences
+          prompt: "Say where your lamp, your carpet and your map are."
+          model: |
+            al-misbahu fawqa at-tawilati. al-bisatu tahta at-tawilati. al-kharitatu amama al-babi.
+          criteria:
+            - "Each sentence starts with the thing."
+            - "Each uses a position word that matches the drawing."
+            - "The noun after the position word ends in i."
+    - id: route
+      title: Write the directions
+      minutes: 5
+      blocks:
+        - type: words
+          title: Route words
+          entries: [thumma, u6-go-door, u6-go-door-f, udkhul, udkhuli, u6-go-right, u6-go-left, u6-go-right-f, u6-go-left-f]
+        - type: choice
+          id: girl
+          evidence: independent
+          prompt: "You guide a girl to the door and then in. Which pair is right?"
+          options:
+            - { id: right, text: "{w:u6-go-door-f} {w:udkhuli}", correct: true, feedback: "Yes. Both forms speak to a girl." }
+            - { id: boy, text: "{w:u6-go-door} {w:udkhul}", feedback: "Both forms speak to a boy." }
+            - { id: mix, text: "{w:u6-go-door-f} {w:udkhul}", feedback: "The first speaks to a girl and the second to a boy." }
+          unsure: "Look at the end of each command."
+          hint: "Who is listening, and does each word fit?"
+          retry:
+            prompt: "Another one. You guide a boy to the door and then in. Which pair is right?"
+            options:
+              - { id: right, text: "{w:u6-go-door} {w:udkhul}", correct: true, feedback: "Yes. Both speak to a boy." }
+              - { id: girl, text: "{w:u6-go-door-f} {w:udkhuli}", feedback: "Both speak to a girl." }
+              - { id: mix, text: "{w:u6-go-door} {w:udkhuli}", feedback: "The second word speaks to a girl." }
+  product: "A drawn room with three sentences about where things are and a route of two or three commands."
+  self_check:
+    - "My arrow shows which way the walker faces."
+    - "Each position word matches my drawing."
+    - "Every command fits the same listener."
+  paper: "Draw the room on paper and write your sentences under it. Follow your route with your finger. A teacher or fluent speaker can listen to you read it."
+checks:
+  a:
+    id: ar-g06.u6.ca
+    title: Check A
+    items:
+      - id: ar-g06.u6.ca.1
+        goal: ar-g06.u6.o21
+        kind: recall
+        rationale: "Recall of right and left from lesson 21."
+        type: choice
+        prompt: "Which word means to the right?"
+        options:
+          - { id: right, text: "{w:yamin}", correct: true, feedback: "Yes. yaminan is to the right." }
+          - { id: left, text: "{w:shimal}", feedback: "That is to the left." }
+          - { id: front, text: "{w:amama}", feedback: "That means in front of." }
+        unsure: "Think of the four words on the direction cross."
+        hint: "Which word goes with the walker's right hand?"
+      - id: ar-g06.u6.ca.2
+        goal: ar-g06.u6.o22
+        kind: meaning
+        rationale: "Meaning of between, from lesson 22."
+        type: choice
+        prompt: "What does bayna tell you about a thing?"
+        options:
+          - { id: two, text: "It has one thing on one side and another on the other.", correct: true, feedback: "Yes. bayna is between two things." }
+          - { id: over, text: "It is higher than one other thing.", feedback: "That is fawqa, above." }
+          - { id: next, text: "It is next to one other thing.", feedback: "That is bi-janibi, beside." }
+        unsure: "Think of the sentence with the door and the window."
+        hint: "How many other things does this word need?"
+      - id: ar-g06.u6.ca.3
+        goal: ar-g06.u6.o23
+        kind: source
+        show: "h:bukhari-6245"
+        rationale: "Uses the report's situation to fix what the command enter! would give: permission to go in. It restates only what the report says."
+        type: choice
+        prompt: "A boy asks three times at a door to come in. Nobody says {w:udkhul}. From the report, what should he do?"
+        options:
+          - { id: back, text: "Go back, because no permission was given.", correct: true, feedback: "Yes. The report says that a person who has asked three times without permission should go back." }
+          - { id: wait, text: "Keep asking until somebody says it.", feedback: "The report gives a limit of three times." }
+          - { id: enter, text: "Go in, because nobody told him no.", feedback: "No answer is not permission. The report says to go back." }
+        unsure: "Read the report. What happens after the third time?"
+        hint: "Find what the report says about asking and about no answer."
+      - id: ar-g06.u6.ca.4
+        goal: ar-g06.u6.o24
+        kind: apply
+        rationale: "Building a route in order for a new destination, from lesson 24."
+        type: order
+        prompt: "A girl stands outside the door and faces it. The picture room is on the left of the hall. Put her route in order."
+        items:
+          - { id: look, text: "{w:u6-look-picture-f}" }
+          - { id: left, text: "{w:u6-go-left-f}" }
+          - { id: enter, text: "{w:udkhuli}" }
+          - { id: door, text: "{w:u6-go-door-f}" }
+        orders:
+          - [door, enter, left, look]
+        why: "She reaches the door, goes through it, turns to the picture room on her left, and then looks at the picture."
+        hint: "Where is she at the start? What must happen before she can turn?"
+      - id: ar-g06.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error: boy and girl forms."
+        type: sort
+        prompt: "Who is each command said to?"
+        categories:
+          - { id: boy, label: "One boy" }
+          - { id: girl, label: "One girl" }
+        items:
+          - { id: t1, text: "{w:unzuri}", category: girl, feedback: "It ends in i." }
+          - { id: t2, text: "{w:idhhab}", category: boy, feedback: "No added i." }
+          - { id: t3, text: "{w:udkhuli}", category: girl, feedback: "It ends in i." }
+          - { id: t4, text: "{w:unzur}", category: boy, feedback: "No added i." }
+        hint: "Look at the last letter of each."
+  b:
+    id: ar-g06.u6.cb
+    title: Check B
+    items:
+      - id: ar-g06.u6.cb.1
+        goal: ar-g06.u6.o22
+        kind: recall
+        rationale: "Recall of under, from lesson 22."
+        type: choice
+        prompt: "Which word means under?"
+        options:
+          - { id: tahta, text: "{w:tahta}", correct: true, feedback: "Yes. tahta is under." }
+          - { id: fawqa, text: "{w:fawqa}", feedback: "That means above." }
+          - { id: bayna, text: "{w:bayna}", feedback: "That means between." }
+        unsure: "Think of the carpet and the table."
+        hint: "Which word did the carpet sentence use?"
+      - id: ar-g06.u6.cb.2
+        goal: ar-g06.u6.o23
+        kind: meaning
+        rationale: "Meaning of the added i on a command, from lesson 23."
+        type: choice
+        prompt: "What does the added i on udkhuli tell you?"
+        options:
+          - { id: girl, text: "The command is said to one girl.", correct: true, feedback: "Yes. udkhul is to a boy, udkhuli to a girl." }
+          - { id: many, text: "The command is said to a group of people.", feedback: "A group has another form, not studied here." }
+          - { id: past, text: "The action already happened before now.", feedback: "A command asks for something to be done." }
+        unsure: "Compare udkhul and udkhuli."
+        hint: "What changes between the two forms: the action, or the listener?"
+      - id: ar-g06.u6.cb.3
+        goal: ar-g06.u6.o24
+        kind: source
+        show: "h:bukhari-6020"
+        rationale: "Uses the report's rule about the nearer door to choose a direction on a new plan."
+        type: choice
+        prompt: "A boy has a gift for one of two neighbours. He faces their doors. The nearer door is on his left. Following the report, which command takes him to the right door?"
+        options:
+          - { id: left, text: "{w:u6-go-left}", correct: true, feedback: "Yes. The report says to the neighbour whose door is nearer, and that door is on his left." }
+          - { id: right, text: "{w:u6-go-right}", feedback: "That leads away from the nearer door." }
+          - { id: girl, text: "{w:u6-go-left-f}", feedback: "The side is right, but this speaks to a girl." }
+        unsure: "Which door does the report choose, and where is it?"
+        hint: "First use the report to pick the door, then name its side."
+      - id: ar-g06.u6.cb.4
+        goal: ar-g06.u6.o21
+        kind: apply
+        rationale: "Right and left after a turn, from lesson 21."
+        type: choice
+        prompt: "A visitor faces down a plan. A picture is on the right side of the page. Which word tells the visitor its side?"
+        options:
+          - { id: left, text: "{w:shimal}", correct: true, feedback: "Yes. Facing down, the right of the page is on the visitor's left." }
+          - { id: right, text: "{w:yamin}", feedback: "That would be true if the visitor faced up." }
+          - { id: back, text: "{w:khalfa}", feedback: "The picture is to a side, not behind." }
+        unsure: "Turn yourself to face down the page."
+        hint: "Stand in the visitor's place before you choose."
+      - id: ar-g06.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, in a full command."
+        type: choice
+        prompt: "A girl wants to see the map. Which command do you give?"
+        options:
+          - { id: right, text: "{w:unzuri} {w:ila} al-kharitati", correct: true, feedback: "Yes. The command ends in i for a girl." }
+          - { id: boy, text: "{w:unzur} {w:ila} al-kharitati", feedback: "This speaks to a boy." }
+          - { id: go, text: "{w:idhhabi} {w:ila} al-babi", feedback: "This is for a girl, but it sends her to the door." }
+        unsure: "Check the action and the person."
+        hint: "Who is listening, and what do you want her to do?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,135 @@
+id: ar-g06.u6.l23
+unit: ar-g06.u6
+number: 23
+slug: go-enter-look
+title: "Go, enter, look"
+question: "How do you say \"go to\" and \"enter\"?"
+outcome:
+  id: ar-g06.u6.o23
+  can: "tell a boy or a girl to go to a place, enter or look, with the right form"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: command, term: command, plain: "a word that tells someone to do something" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: A guide at the door
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A guide stands at the door of a paper museum. First a boy arrives. Then a girl arrives. The guide wants each one to go in.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Arabic has one word for \"enter!\" to a boy. What do you think it does for a girl?"
+        options:
+          - { id: change, text: "It changes its ending.", correct: true, feedback: "Yes. A command to a girl has an added i at the end." }
+          - { id: same, text: "It stays exactly the same.", feedback: "In English it would stay the same. Arabic marks who is spoken to." }
+          - { id: new, text: "It becomes a completely different root.", feedback: "The action is the same, so the root stays." }
+        unsure: "You may know that \"you write\" differs for a boy and a girl."
+        hint: "Think about how the present verb for \"you\" changes."
+  - id: read
+    title: Three commands
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Each command starts with a short helping vowel. The last letters carry the message about who is spoken to. A small change at the end makes a big difference.
+      - type: text
+        text: |
+          A **command** tells someone to act. A guide can use three: go, enter and look.
+
+          To one boy: {w:idhhab}, {w:udkhul}, {w:unzur}.
+
+          To one girl, add i at the end: {w:idhhabi}, {w:udkhuli}, {w:unzuri}.
+
+          To say where to go, use {w:ila}, "to". To say what to look at, use ila again. The noun after ila ends in i.
+      - type: gloss
+        term: command
+      - type: example
+        title: A worked example
+        setup: "Tell a boy, then a girl, to go to the door."
+        moves:
+          - { label: To a boy, text: "{w:u6-go-door}." }
+          - { label: To a girl, text: "{w:u6-go-door-f}." }
+          - { label: What changed, text: "Only the command: idhhab became idhhabi." }
+      - type: text
+        text: |
+          "Enter" can stand alone as a whole sentence. Say it at the door.
+
+          A command to a group has another form. It is not part of this lesson. A teacher or fluent speaker can check how you say these words. Be polite: in a real tour, start with a greeting.
+      - type: words
+        title: Commands
+        entries: [idhhab, idhhabi, udkhul, udkhuli, unzur, unzuri]
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar (1911), pages 84 and 85, shows how commands are formed and gives a command to go to the door. Some forms here are built from those rules."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Who is it for?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Read the whole command before you choose. A form for a girl ends in i. A form for a boy does not. Then check the thing after "to".
+      - type: text
+        text: |
+          Look at the person first. Ask: am I speaking to one boy or one girl? Then pick the action. Last, add the place or the thing.
+
+          The verbs you use in commands share their letters with other verbs you may know. For example, enter comes from d-kh-l, as in the word for entrance.
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Is each command said to one boy or to one girl?
+        categories:
+          - { id: boy, label: "To a boy" }
+          - { id: girl, label: "To a girl" }
+        items:
+          - { id: s1, text: "udkhuli", category: girl, feedback: "It ends in i." }
+          - { id: s2, text: "unzur", category: boy, feedback: "No added i." }
+          - { id: s3, text: "idhhabi", category: girl, feedback: "It ends in i." }
+          - { id: s4, text: "udkhul", category: boy, feedback: "No added i." }
+        hint: "Look at the last letter of the command."
+      - type: choice
+        id: look
+        evidence: guided
+        prompt: "You want a boy to look at the map. Which do you say?"
+        options:
+          - { id: right, text: "{w:u6-look-map}", correct: true, feedback: "Yes. Look, said to a boy, then to the map." }
+          - { id: girlpic, text: "{w:u6-look-picture-f}", feedback: "This speaks to a girl and names a picture." }
+          - { id: go, text: "{w:u6-go-door}", feedback: "This tells a boy to go to the door." }
+        unsure: "Check the action, the person and the thing."
+        hint: "Three things must match the task."
+  - id: transfer
+    title: A new visitor
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A kind guide speaks clearly and gives one command at a time. Wait for the visitor to finish each step before you say the next one.
+      - type: choice
+        id: new
+        evidence: independent
+        prompt: "A girl stands in the hall. You want her to go to the door. Which do you say?"
+        options:
+          - { id: right, text: "{w:u6-go-door-f}", correct: true, feedback: "Yes. The command ends in i, for a girl." }
+          - { id: boy, text: "{w:u6-go-door}", feedback: "This is the form for a boy." }
+          - { id: look, text: "{w:u6-look-picture-f}", feedback: "This is for a girl, but it tells her to look at a picture." }
+        unsure: "First find the action. Then check who is spoken to."
+        hint: "Who is the listener, and what should the listener do?"
+        retry:
+          prompt: "A new one. A boy stands at the open door of a room. You want him to go in. Which do you say?"
+          options:
+            - { id: right, text: "{w:udkhul}", correct: true, feedback: "Yes. Enter, said to a boy." }
+            - { id: girl, text: "{w:udkhuli}", feedback: "This is the form for a girl." }
+            - { id: look, text: "{w:unzur}", feedback: "This tells him to look, not to go in." }
+recall:
+  - { id: ar-g06.u6.l23.r1, q: "Say \"enter!\" to a boy and then to a girl.", a: "udkhul and udkhuli." }
+  - { id: ar-g06.u6.l23.r2, q: "Which word means \"to\" after idhhab?", a: "ila." }
+paper:
+  title: Without a screen
+  text: |
+    Write go, enter and look down the side of a page. Make two columns, "boy" and "girl", and fill in the six commands in Latin letters. Cover one column and say it from memory. A teacher or fluent speaker can listen.

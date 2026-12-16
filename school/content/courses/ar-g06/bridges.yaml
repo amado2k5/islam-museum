@@ -1,0 +1,71 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: ar-g06.bridge.direction
+    title: Which way the word runs
+    minutes: 2
+    idea: |
+      Arabic is written from right to left. A word starts at its right-hand end.
+      The short marks above and below letters are vowels.
+    question:
+      id: direction
+      prompt: "Where does the word {w:bab} start?"
+      options:
+        - { id: right, text: "At its right-hand end.", correct: true, feedback: "Yes. Arabic runs from right to left." }
+        - { id: left, text: "At its left-hand end.", feedback: "That is how English runs. Arabic starts at the other side." }
+        - { id: middle, text: "In the middle.", feedback: "A word is read from one end to the other. Which end comes first?" }
+      unsure: "Think which side you start a line of Arabic."
+      hint: "Ask which side an Arabic line begins."
+    example: |
+      {w:bayt} is read starting from the right.
+    used_in: Units 1 to 8.
+  - id: ar-g06.bridge.present
+    title: Who is doing it
+    minutes: 2
+    idea: |
+      The start of a present verb shows who is doing it: a- means I, na- means we, ta- means you or she, and ya- means he.
+    question:
+      id: present
+      prompt: "Which word means 'we look'?"
+      options:
+        - { id: n, text: "{w:look-n}", correct: true, feedback: "Yes. It starts with na-." }
+        - { id: a, text: "{w:look-a}", feedback: "That one starts with a-, which means I." }
+        - { id: he, text: "{w:look-he}", feedback: "That one starts with ya-, which means he." }
+      unsure: "Look at the first letters."
+      hint: "The start of the word names the doer."
+    example: |
+      {w:enter-a} means I enter; {w:enter-n} means we enter.
+    used_in: Units 2, 3 and 8.
+  - id: ar-g06.bridge.root
+    title: Three letters in a family
+    minutes: 2
+    idea: |
+      Many Arabic words share three letters called a root. The letters k, t and b are in words about writing.
+    question:
+      id: root
+      prompt: "Which of these shares the root of {w:kataba}?"
+      options:
+        - { id: kitab, text: "{w:kitab}", correct: true, feedback: "Yes. It holds k, t and b and is about writing." }
+        - { id: bab, text: "{w:bab}", feedback: "It has other letters. Look for k, t and b." }
+        - { id: qamar, text: "{w:qamar}", feedback: "Its letters are different. Look for k, t and b." }
+      unsure: "Say each word and listen for k, t and b."
+      hint: "Look for the three letters of the first word."
+    example: |
+      {w:maktaba} is a library, a place with writing.
+    used_in: Units 4 and 5.
+  - id: ar-g06.bridge.way
+    title: Right, left, in front, behind
+    minutes: 2
+    idea: |
+      A guide points with direction words. 'In front of' is {w:amama} and 'behind' is {w:khalfa}.
+    question:
+      id: way
+      prompt: "Which word means 'behind'?"
+      options:
+        - { id: khalfa, text: "{w:khalfa}", correct: true, feedback: "Yes. It means behind." }
+        - { id: amama, text: "{w:amama}", feedback: "That means in front of." }
+        - { id: tahta, text: "{w:tahta}", feedback: "That means under." }
+      unsure: "Read the two words in the idea again."
+      hint: "One of the two words in the idea is the answer."
+    example: |
+      {w:al-bab} {w:khalfa} the table is a door behind it.
+    used_in: Units 6, 7 and 8.

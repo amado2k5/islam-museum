@@ -1,0 +1,139 @@
+id: ar-g06.u6.l24
+unit: ar-g06.u6
+number: 24
+slug: a-short-route
+title: "A short route"
+question: "Can you follow and give a short route?"
+outcome:
+  id: ar-g06.u6.o24
+  can: "follow a short route on a drawn plan and give one in the same short forms"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: route, term: route, plain: "the way from one place to another, step by step" }
+sources: ["w:thatcher-arabic-grammar"]
+steps:
+  - id: open
+    title: Find the map room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A boy stands at Start on the plan. He faces up the page. He wants to see the map.
+      - type: figure
+        asset: ar-u6-route-plan
+      - type: gloss
+        term: route
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "He goes through the door into the hall, still facing up. Which side is the map room on?"
+        options:
+          - { id: right, text: "His right.", correct: true, feedback: "Yes. He faces up, so his right is the right of the page." }
+          - { id: left, text: "His left.", feedback: "Look where the map room is drawn, and remember he faces up." }
+          - { id: behind, text: "Behind him.", feedback: "Behind him is the door he came through." }
+        unsure: "Turn the plan in your mind so that you are the boy."
+        hint: "Find the room, then compare it with the way he faces."
+  - id: read
+    title: Build a route
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A good route is short and clear. Each command has one job: move, enter, turn to a side or look.
+      - type: text
+        text: |
+          A route is a list of short commands in order. Join them with {w:thumma}, "then".
+
+          You need these: {w:u6-go-door}, "go to the door"; {w:udkhul}, "enter"; {w:u6-go-right}, "go to the right"; and {w:u6-look-map}, "look at the map".
+
+          For a girl, change the command: {w:u6-go-right-f}.
+      - type: example
+        title: A worked example
+        setup: "Guide the boy from Start to the map."
+        moves:
+          - { label: One, text: "idhhab ila al-babi: go to the door." }
+          - { label: Two, text: "thumma udkhul: then enter." }
+          - { label: Three, text: "thumma idhhab yaminan: then go to the right." }
+          - { label: Four, text: "unzur ila al-kharitati: look at the map." }
+      - type: text
+        text: |
+          Keep each sentence short. Check the order with a finger on the plan. Each step must be possible from the place where the last step ended.
+
+          Your route may have other correct forms. A teacher or fluent speaker can check what you write or say.
+      - type: words
+        title: Route words
+        entries: [thumma, u6-go-door, udkhul, u6-go-right, u6-go-left, u6-look-map]
+      - type: more
+        title: Where this comes from
+        text: "G. W. Thatcher's Arabic grammar (1911), pages 84 and 85, shows how commands are formed. Page 310 gives the words for to the right and to the left."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Check your route like a map reader. Stand at the start. Do the first command in your head. Where are you now? Only then choose the next command.
+
+          If you turn round, your right and left swap. So keep track of the way you face after every command. A plan is a drawing, not a real building, so you can always trace it again. Trace it once more if a step feels wrong.
+      - type: order
+        id: order
+        evidence: guided
+        prompt: "The boy starts at Start and ends by seeing the map. Put the commands in order."
+        items:
+          - { id: look, text: "unzur ila al-kharitati (look at the map)" }
+          - { id: enter, text: "udkhul (enter)" }
+          - { id: right, text: "idhhab yaminan (go to the right)" }
+          - { id: door, text: "idhhab ila al-babi (go to the door)" }
+        orders:
+          - [door, enter, right, look]
+        why: "He reaches the door, goes through it, turns to the map room on his right, and then looks at the map."
+        hint: "Start where he stands. What can he do from there?"
+      - type: choice
+        id: left
+        evidence: guided
+        prompt: "From the hall, facing up, a boy wants the picture room. What do you tell him?"
+        options:
+          - { id: left, text: "{w:u6-go-left}", correct: true, feedback: "Yes. The picture room is on his left." }
+          - { id: right, text: "{w:u6-go-right}", feedback: "That leads to the map room." }
+          - { id: girl, text: "{w:u6-go-left-f}", feedback: "The side is right, but this form is for a girl." }
+        unsure: "Find the picture room on the plan."
+        hint: "Two things matter: the side and the listener."
+  - id: transfer
+    title: Give a new route
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A route that works for one visitor may need a change for another. The place stays the same, but the command changes when the listener is a girl. The side changes when the walker faces the other way. Check both, one at a time, before you speak.
+      - type: choice
+        id: girl
+        evidence: independent
+        prompt: "A girl stands in the hall, facing up. She wants the picture room. Which command do you give?"
+        options:
+          - { id: right, text: "{w:u6-go-left-f}", correct: true, feedback: "Yes. Her left, and the form for a girl." }
+          - { id: boy, text: "{w:u6-go-left}", feedback: "The side is right, but this form speaks to a boy." }
+          - { id: side, text: "{w:u6-go-right-f}", feedback: "The form is for a girl, but this side leads to the map room." }
+        reason:
+          prompt: "Which two things did you check?"
+          options:
+            - { id: both, text: "Her side from where she faces, and the girl form.", correct: true, feedback: "Yes. Both must fit." }
+            - { id: size, text: "The size of the room and the colour of the door.", feedback: "Neither changes the command." }
+            - { id: first, text: "The first word only.", feedback: "The second word gives the side." }
+        unsure: "Check the side first. Then check the ending of the command."
+        hint: "Where does she face, and who is listening?"
+        retry:
+          prompt: "A new one. The girl has walked into the hall and then turned round to face the door. The picture room is now on which side? Choose the command."
+          options:
+            - { id: right, text: "{w:u6-go-right-f}", correct: true, feedback: "Yes. Facing down, the picture room is on her right." }
+            - { id: left, text: "{w:u6-go-left-f}", feedback: "That was true before she turned round." }
+            - { id: boy, text: "{w:u6-go-right}", feedback: "The side is right, but this form speaks to a boy." }
+recall:
+  - { id: ar-g06.u6.l24.r1, q: "Which word joins two steps of a route and means \"then\"?", a: "thumma." }
+  - { id: ar-g06.u6.l24.r2, q: "What must you know before you say right or left?", a: "Which way the walker faces." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a hall with a door at the bottom, a room on each side and a room at the top. Put your finger at the door and write three short commands in Latin letters that lead to one room. Ask a teacher or fluent speaker to check them, or follow them yourself with your finger.

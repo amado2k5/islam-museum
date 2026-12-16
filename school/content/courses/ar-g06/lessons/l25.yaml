@@ -1,0 +1,152 @@
+id: ar-g06.u7.l25
+unit: ar-g06.u7
+number: 25
+slug: things-to-show
+title: Things to show
+question: What objects might you show?
+outcome:
+  id: ar-g06.u7.o25
+  can: match seven Arabic object words, with their Latin letters, to what they name
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: label, term: label, plain: "a small card that says what a thing is" }
+  - { id: collection, term: collection, plain: "the set of things a museum keeps and shows" }
+sources: ["w:hava-dictionary", "w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A new paper museum
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your class is making a paper museum. Every object in it is a drawing on card. A visitor is coming who reads English but no Arabic yet. Each drawing needs a label.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which label would help this visitor most?
+        options:
+          - id: three
+            text: The Arabic word, its Latin letters and its English meaning.
+            correct: true
+            feedback: "Yes. The visitor can see the Arabic, try to say it from the Latin letters, and know what it names."
+          - id: arabic
+            text: The Arabic word on its own, written large and clearly.
+            feedback: "It looks good, but this visitor cannot read the script yet. What could you add?"
+          - id: door
+            text: One English list of all the objects, pinned by the door.
+            feedback: "A list by the door does not say which word belongs to which drawing. Think about where the visitor is looking."
+        unsure: "Think about what this visitor can read already, and what they are looking at."
+        hint: "Imagine you are the visitor, standing in front of one drawing."
+
+  - id: words
+    title: Seven objects
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: collection
+      - type: gloss
+        term: label
+      - type: words
+        title: Seven things in the collection
+        entries: [kitab, kharita, misbah, dirham, khazaf, bisat, sura]
+      - type: figure
+        asset: ar-u7-shelf
+      - type: text
+        text: |
+          Read the Latin letters aloud, slowly. A teacher or a fluent speaker can check how you say them.
+
+          Some words need care. {w:dirham} is a coin. {w:khazaf} means pottery as a kind of thing, so a label can use it for a clay bowl or a jar. {w:bisat} is a large carpet. {w:sura} is a picture.
+      - type: text
+        text: |
+          A label is small, so it must be right. Check three things before you write it. Does the English meaning fit the drawing? Are the Latin letters copied letter for letter? Is the Arabic copied from the table, not from memory?
+
+          A guide also needs to know what a word does not say. {w:kitab} tells a visitor that the object is a book. It does not say how old it is or who made it. If you want to say more, you need more words, and you need to be sure of them.
+      - type: more
+        title: Where these words come from
+        text: |
+          The words are checked against an old Arabic dictionary and an old grammar book. They are old books, so some words may be used differently today.
+        source: "w:hava-dictionary"
+      - type: more
+        title: The grammar book
+        text: |
+          The words for dirham and picture were read in this grammar book.
+        source: "w:thatcher-arabic-grammar"
+      - type: example
+        title: A worked example
+        setup: "You have a drawing of a folded sheet with roads and place names on it."
+        moves:
+          - { label: Name it in English, text: "It is a map." }
+          - { label: Find the word, text: "In the table, a map is {w:kharita}." }
+          - { label: Write the label, text: "Write the Arabic, then the Latin letters kharitatun, then the word map." }
+
+  - id: practise
+    title: Look at the endings
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Look at the last sounds of each word. Some of these words end in *-atun*. The others end in *-un* without the *-at* in front. This small clue helps later, when you describe an object.
+      - type: sort
+        id: endings
+        evidence: guided
+        prompt: Sort the words by how their Latin letters end.
+        categories:
+          - { id: atun, label: "Ends in -atun" }
+          - { id: other, label: "Ends in -un, with no -at" }
+        items:
+          - { id: i1, text: "{w:kharita}", category: atun, feedback: "kharitatun finishes with -atun." }
+          - { id: i2, text: "{w:misbah}", category: other, feedback: "misbahun finishes with -hun. There is no -at before the -un." }
+          - { id: i3, text: "{w:sura}", category: atun, feedback: "suratun finishes with -atun." }
+          - { id: i4, text: "{w:kitab}", category: other, feedback: "kitabun finishes with -bun. There is no -at before the -un." }
+          - { id: i5, text: "{w:dirham}", category: other, feedback: "dirhamun finishes with -mun. There is no -at before the -un." }
+        hint: "Read only the last four Latin letters of each word."
+
+  - id: transfer
+    title: A different museum
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Before you make a label, stop and look at the object. A drawing of a bowl is pottery. A drawing on paper of roads is a map. Choose the word for what is drawn.
+      - type: story
+        text: |
+          A pupil in another class is making a paper museum about a night-time street. She hands you a drawing of something that gives light, and asks for its Arabic label.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which word goes on the label?
+        options:
+          - { id: misbah, text: "{w:misbah}", correct: true, feedback: "Yes. misbahun is a lamp, a thing that gives light." }
+          - { id: bisat, text: "{w:bisat}", feedback: "bisatun is a large carpet. Look in the table for the thing that shines." }
+          - { id: khazaf, text: "{w:khazaf}", feedback: "khazafun is pottery. A lamp can be made of clay, but the word asked for is the one that names the light itself." }
+        reason:
+          prompt: How did you choose?
+          options:
+            - { id: meaning, text: "I matched the job of the thing to the meaning in the word list.", correct: true, feedback: "Yes. The meaning is what decides the label." }
+            - { id: sound, text: "I picked the word whose Latin letters sounded the brightest.", feedback: "A sound does not tell you a meaning. Check the meaning in the list." }
+        unsure: "Say what the drawing does in one English word, then find the object that does it."
+        hint: "Start from the meaning column, then move across to the Arabic."
+        retry:
+          prompt: "Now she hands you a drawing of a small round coin. Which label fits?"
+          options:
+            - { id: dirham, text: "{w:dirham}", correct: true, feedback: "Yes. dirhamun is a coin called a dirham." }
+            - { id: kitab, text: "{w:kitab}", feedback: "kitabun is a book. Find the coin in the list." }
+            - { id: sura, text: "{w:sura}", feedback: "suratun is a picture. Your drawing is a picture, but the label names the thing drawn." }
+
+recall:
+  - { id: ar-g06.u7.l25.r1, q: "Which word in this lesson means a map, and which means a lamp?", a: "{w:kharita} is a map and {w:misbah} is a lamp." }
+  - { id: ar-g06.u7.l25.r2, q: "What three things go on a museum label for a visitor who cannot read Arabic yet?", a: "The Arabic word, its Latin letters and its English meaning." }
+
+explore:
+  - title: A shelf of your own
+    text: |
+      Draw three of the seven objects on small cards. Turn them face down. Turn one over and say its Arabic word from memory, then check it in the table.
+    answer: "Check each word against the table of seven objects. A teacher or fluent speaker can listen to how you say it."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw seven small objects: a book, a map, a lamp, a coin, a clay bowl, a large carpet and a picture. Copy the seven words in Latin letters on seven slips: kitabun, kharitatun, misbahun, dirhamun, khazafun, bisatun, suratun. Match each slip to its drawing. Then put a star on the slips that end in -atun.

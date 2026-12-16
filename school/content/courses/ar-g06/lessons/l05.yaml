@@ -1,0 +1,147 @@
+id: ar-g06.u2.l5
+unit: ar-g06.u2
+number: 5
+slug: wrote-or-writes
+title: Wrote or writes?
+question: What is the difference between "he wrote" and "he writes"?
+outcome:
+  id: ar-g06.u2.o5
+  can: tell a past verb from a present verb about one man or boy
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verb, term: verb, plain: "a word for an action, like write or enter" }
+  - { id: past, term: past, plain: "an action that has already happened" }
+  - { id: present, term: present, plain: "an action that happens now or usually" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The diary pages
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A visitor to the paper museum keeps a diary. One page is about yesterday. The other is about today. Both pages are about the same boy, who writes notes.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "One page says {w:u2-kataba-amsi}. The other says {w:u2-yaktubu-al-yawm}. How do you think Arabic changes the verb for today?"
+        options:
+          - id: front
+            text: It adds a letter at the front of the verb.
+            correct: true
+            feedback: "Yes. Look at the start: the present form yaktubu begins with ya."
+          - id: endonly
+            text: It keeps the same verb and only changes the time word.
+            feedback: "The time words do differ, but look at the two verbs too. Are they the same?"
+          - id: other
+            text: It uses a completely different word with other letters.
+            feedback: "Look for letters the two verbs share. You can find k, t and b in both."
+        unsure: "Say kataba and yaktubu slowly, and listen for what is shared."
+        hint: "Compare the two verbs from the start of each."
+
+  - id: read
+    title: Two forms
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: verb
+      - type: gloss
+        term: past
+      - type: gloss
+        term: present
+      - type: text
+        text: |
+          For one man or boy, the past form ends in a: kataba, he wrote. The present form begins with ya and ends in u: yaktubu, he writes. It can also mean he is writing.
+
+          The three letters k, t and b stay in both. What changes is the front, the end and the small vowels.
+      - type: words
+        title: Past and present
+        entries: [kataba, write-he, dakhala, enter-he, nazara, look-he]
+      - type: example
+        title: A worked example
+        setup: "Is {w:u2-dakhala-amsi} about the past or the present?"
+        moves:
+          - { label: Look at the start, text: "dakhala has no ya at the front." }
+          - { label: Look at the end, text: "It ends in a, like kataba." }
+          - { label: Check the time word, text: "amsi means yesterday. So it says: he entered yesterday." }
+      - type: text
+        text: |
+          The middle vowel of the present is not the same for every verb. You learn it with each verb. In these three it is u.
+      - type: more
+        title: Where this comes from
+        text: "The past and present forms are printed in Thatcher's Arabic grammar of 1911, pages 62, 72, 73 and 79."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the verbs
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Before you sort, look at both ends of each verb. A past form about one man ends in a and has nothing extra in front. A present form about one man starts with ya and ends in u.
+
+          A time word can help too, but the shape of the verb tells you even without it.
+      - type: sort
+        id: times
+        evidence: guided
+        prompt: "Is each verb past or present?"
+        categories:
+          - { id: past, label: "Past" }
+          - { id: present, label: "Present" }
+        items:
+          - { id: v1, text: "{w:dakhala}", category: past, feedback: "No ya at the front, and it ends in a: he entered." }
+          - { id: v2, text: "{w:look-he}", category: present, feedback: "It begins with ya and ends in u: he looks." }
+          - { id: v3, text: "{w:nazara}", category: past, feedback: "It ends in a, with no ya in front: he looked." }
+          - { id: v4, text: "{w:enter-he}", category: present, feedback: "It begins with ya: he enters." }
+          - { id: v5, text: "{w:go-he}", category: present, feedback: "It begins with ya and ends in u: he goes." }
+          - { id: v6, text: "{w:kataba}", category: past, feedback: "He wrote. It ends in a." }
+        hint: "What comes at the front, and what comes at the end?"
+      - type: text
+        text: |
+          A likely slip is to add ya but keep the past ending. The present form changes both ends.
+
+  - id: transfer
+    title: A new page
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Now use the two shapes on a verb that may be new to you. Ignore the meaning at first and look at the start and end.
+      - type: story
+        text: |
+          The diary has a new line about a boy who draws every day. The verb for draw uses the letters r, s and m. He draws is {w:draw-he}. Another page was written about last week.
+      - type: choice
+        id: draw
+        evidence: independent
+        prompt: "Another line says {w:u2-rasama}. What does it most likely mean?"
+        options:
+          - id: past
+            text: He drew.
+            correct: true
+            feedback: "Yes. It has no ya in front and ends in a, like the other past forms."
+          - id: present
+            text: He draws.
+            feedback: "He draws is yarsumu. Check what stands at the front of this form."
+          - id: me
+            text: I draw.
+            feedback: "This lesson shows forms about one man or boy. Which shape ends in a?"
+        unsure: "Put rasama beside kataba and beside yaktubu. Which one does it look like?"
+        hint: "Which of the two shapes from this lesson has the same start and end?"
+        retry:
+          prompt: "Another line says yanzuru. What does it mean?"
+          options:
+            - { id: present, text: "He looks.", correct: true, feedback: "Yes. It starts with ya and ends in u: present." }
+            - { id: past, text: "He looked.", feedback: "He looked is nazara. This form has ya in front." }
+            - { id: wrote, text: "He wrote.", feedback: "Check the letters in the middle: n, z and r belong to the verb look." }
+
+recall:
+  - { id: ar-g06.u2.l5.r1, q: "How can you tell he writes from he wrote?", a: "He writes is yaktubu: ya at the front, u at the end. He wrote is kataba: no ya, a at the end." }
+  - { id: ar-g06.u2.l5.r2, q: "Give the past and present of he entered.", a: "dakhala, and yadkhulu." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed yesterday and today. Write kataba, dakhala and nazara under yesterday. Next to each, under today, write the present form with ya. Underline the ya.

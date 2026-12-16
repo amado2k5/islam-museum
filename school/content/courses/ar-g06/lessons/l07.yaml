@@ -1,0 +1,145 @@
+id: ar-g06.u2.l7
+unit: ar-g06.u2
+number: 7
+slug: you-boy-or-girl
+title: You, boy or girl
+question: How do you say "you" to a boy and to a girl?
+outcome:
+  id: ar-g06.u2.o7
+  can: say what you see a boy or a girl doing with a present verb
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ta, term: ta-, plain: "the prefix for you, spoken to one person" }
+  - { id: ina, term: "-ina", plain: "the extra ending when you speak to a girl or woman" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A guide speaks
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A guide often speaks straight to a visitor. Then she needs the words for you, not for he or she.
+      - type: story
+        text: |
+          A guide in the paper museum watches two visitors. One is a boy and one is a girl. Both are writing on a card. The guide tells each one what he or she is doing.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "To the boy she says {w:write-m}. To the girl she says {w:write-f}. What changes for the girl?"
+        options:
+          - id: end
+            text: The end of the verb gets longer.
+            correct: true
+            feedback: "Yes. Both start with ta, and the girl's form adds ina at the end."
+          - id: start
+            text: The front of the verb is different.
+            feedback: "Look at the front of both words. They begin in the same way."
+          - id: nothing
+            text: Nothing changes except the voice.
+            feedback: "Count the sounds in each word. One word is longer."
+        unsure: "Compare the two words from left to right in Latin letters."
+        hint: "Where do the two words stop being alike?"
+
+  - id: read
+    title: ta- and -ina
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: ta
+      - type: gloss
+        term: ina
+      - type: text
+        text: |
+          To one boy, the present starts with ta: taktubu, you write. To one girl, it starts with ta and ends in ina: taktubina, you write.
+
+          You can add the pronoun: {w:u2-anta-taktubu} to a boy, and {w:u2-anti-taktubina} to a girl. Do not add ina to the boy's form.
+      - type: words
+        title: You, two ways
+        entries: [enter-m, enter-f, look-m, look-f, write-m, write-f, draw-m, draw-f]
+      - type: example
+        title: A worked example
+        setup: "A girl is looking at a map. How does the guide say you look?"
+        moves:
+          - { label: Start, text: "You, so the word begins with ta." }
+          - { label: Verb, text: "The look letters are n, z and r: tanzur." }
+          - { label: End, text: "A girl, so add ina: {w:look-f}." }
+      - type: text
+        text: |
+          The verb read has a girl's form with a spelling this course has not checked, so we use it only for a boy: {w:read-m}.
+      - type: more
+        title: Where this comes from
+        text: "The forms for you are in Thatcher's Arabic grammar of 1911, page 72."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Boy or girl?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          When a guide speaks to a visitor, the front is ta for both a boy and a girl. Only the end changes. For a girl, listen for ina at the end of the word.
+
+          If there is no ina, the guide is speaking to a boy.
+      - type: sort
+        id: whom
+        evidence: guided
+        prompt: "Is the guide speaking to a boy or to a girl?"
+        categories:
+          - { id: boy, label: "To a boy" }
+          - { id: girl, label: "To a girl" }
+        items:
+          - { id: v1, text: "{w:enter-f}", category: girl, feedback: "It ends in ina: to a girl." }
+          - { id: v2, text: "{w:look-m}", category: boy, feedback: "No ina at the end: to a boy." }
+          - { id: v3, text: "{w:draw-f}", category: girl, feedback: "It ends in ina: to a girl." }
+          - { id: v4, text: "{w:go-m}", category: boy, feedback: "No ina at the end: to a boy." }
+          - { id: v5, text: "{w:sit-f}", category: girl, feedback: "It ends in ina: to a girl." }
+        hint: "Which end of the word answers the question?"
+
+  - id: transfer
+    title: A new visitor
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          First decide who is listening. Then choose the form. You cannot tell from the action whether to add ina. You need to know whether the listener is a boy or a girl.
+
+          Say the form softly, and check each end before you answer.
+      - type: story
+        text: |
+          A girl called Lina is writing in the visitors' book. Her friend wants to tell her: you write.
+      - type: choice
+        id: lina
+        evidence: independent
+        prompt: "What should the friend say?"
+        options:
+          - id: f
+            text: taktubina
+            correct: true
+            feedback: "Yes. ta- for you, and ina because she is a girl."
+          - id: m
+            text: taktubu
+            feedback: "This form is for a boy. What extra part does a girl's form need?"
+          - id: she
+            text: yaktubu
+            feedback: "ya- tells about a man or boy, not about the person you are talking to."
+        unsure: "Ask two questions: who is being spoken to, and is it a boy or a girl?"
+        hint: "First the front of the word, then the end."
+        retry:
+          prompt: "A boy called Sami is looking at a lamp. What should you say to him: you look?"
+          options:
+            - { id: m, text: "tanzuru", correct: true, feedback: "Yes. ta- for you, with no ina for a boy." }
+            - { id: f, text: "tanzurina", feedback: "The ending ina is for a girl or woman." }
+            - { id: we, text: "nanzuru", feedback: "na- means we. You are speaking to Sami only." }
+
+recall:
+  - { id: ar-g06.u2.l7.r1, q: "How do you say you write to a boy and to a girl?", a: "taktubu to a boy, taktubina to a girl." }
+  - { id: ar-g06.u2.l7.r2, q: "Which two parts mark you for a girl?", a: "The prefix ta- and the ending -ina." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two halves headed boy and girl. Write the you form of enter, look and write on each side. Put a ring round every ina. A teacher or fluent speaker can check how you say them.

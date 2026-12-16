@@ -1,0 +1,154 @@
+id: ar-g06.podcast
+episode: AR-G06-EN-01
+course_edition: "2026.12-ai.1"
+title: "Come this way: guiding a visitor in Arabic"
+language: en
+target_minutes: 9
+question: Can you show a visitor round a museum in Arabic?
+summary: |
+  A visitor is at the door of a paper museum. In about nine minutes, two voices show how to greet, say who is doing something, find words that share a root, give directions and make a short tour. You are asked to pause and answer six times.
+key_ideas:
+  - The start of a present verb shows who is doing it.
+  - Three root letters can link a family of words, and patterns often name places.
+  - Short direction words move a visitor along, and a teacher or fluent speaker can check your speaking.
+pause_questions:
+  - How would you greet a visitor at the door?
+  - How would you send someone to the right?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: ar-g06.podcast.c1
+    start: "0:00"
+    title: A visitor at the door
+    action: Say how to greet.
+    lessons: [ar-g06.u8.l29]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Arabic 6, Guide a visitor. It lasts about nine minutes. The course teaches written Arabic, and nothing you hear from us is a recitation. Six times I will ask you to pause and answer, aloud or in your head."
+      - who: learner
+        text: "A visitor is at the door of my paper museum. I want to welcome them, but I do not know how to begin."
+      - who: guide
+        text: "Begin with a greeting. Say {w:salam}. It means peace be on you. You can add {w:marhaban}, which means welcome, or the warm {w:ahlan}."
+      - who: guide
+        text: "Pause here. Say a greeting aloud."
+      - who: learner
+        text: "{w:salam}. And if I want to say let us go?"
+      - who: guide
+        text: "Say {w:hayya}. It means let us go. Then you are both on your way."
+  - id: ar-g06.podcast.c2
+    start: "1:20"
+    title: Reading from the right
+    action: Say which end a word starts.
+    lessons: [ar-g06.u1.l1, ar-g06.u1.l3]
+    lines:
+      - who: learner
+        text: "The words on my signs look strange. Which end do I start at?"
+      - who: guide
+        text: "At the right. Arabic runs from right to left. The small marks are short vowels. A little circle means there is no vowel, and a small sign like a w means the letter is doubled."
+      - who: learner
+        text: "And the word for the, al?"
+      - who: guide
+        text: "Before some letters you hear the lam, and before others you do not. The sun letters hide it, so we say {w:ash-shams}. The moon letters keep it, so we say {w:al-qamar}."
+      - who: guide
+        text: "Pause. Say the word for the sun, then the word for the moon."
+      - who: learner
+        text: "{w:ash-shams}, then {w:al-qamar}."
+  - id: ar-g06.podcast.c3
+    start: "2:40"
+    title: Who is doing it
+    action: Say who the verb speaks about.
+    lessons: [ar-g06.u2.l5, ar-g06.u2.l6, ar-g06.u2.l7]
+    lines:
+      - who: guide
+        text: "A verb that happens now shows its doer at the start. I look is {w:look-a}. We look is {w:look-n}. To a boy, you look is {w:look-m}. To a girl it is {w:look-f}."
+      - who: learner
+        text: "So the start of the word tells me who."
+      - who: guide
+        text: "Yes, and for a girl there is also an ending. He looks is {w:look-he}. She looks is {w:look-she}."
+      - who: guide
+        text: "Pause here. How would you say we enter?"
+      - who: learner
+        text: "{w:enter-n}."
+      - who: guide
+        text: "Good choice of start. The past verb is different: {w:kataba} means he wrote. The present {w:write-he} means he writes."
+  - id: ar-g06.podcast.c4
+    start: "4:10"
+    title: Three letters and a mould
+    action: Find the shared letters.
+    lessons: [ar-g06.u4.l14, ar-g06.u5.l18, ar-g06.u5.l19]
+    lines:
+      - who: guide
+        text: "Many words share three letters, called a root. The letters k, t and b are about writing."
+      - who: guide
+        text: "A book is {w:kitab}. Books are {w:kutub}. A writer is {w:katib}."
+      - who: learner
+        text: "And where do people write?"
+      - who: guide
+        text: "A pattern that starts with ma often names a place. An office is {w:maktab}, a library is {w:maktaba}, and a mosque is {w:masjid}. Patterns do not work for every word, so learn each word as you go."
+      - who: guide
+        text: "Pause. Which word means a library?"
+      - who: learner
+        text: "{w:maktaba}."
+      - who: guide
+        text: "Yes. It shares k, t and b with {w:kataba}."
+  - id: ar-g06.podcast.c5
+    start: "5:40"
+    title: Which way
+    action: Give two directions.
+    lessons: [ar-g06.u6.l21, ar-g06.u6.l23]
+    lines:
+      - who: learner
+        text: "My visitor asks where the books are."
+      - who: guide
+        text: "Say {w:ayna} to ask where. Answer with a direction word. To a boy you can say {w:idhhab}, and to a girl {w:idhhabi}."
+      - who: learner
+        text: "And where do they go?"
+      - who: guide
+        text: "To the right is {w:yamin}, to the left is {w:shimal}. In front of is {w:amama} and behind is {w:khalfa}. Beside is {w:bijanibi}."
+      - who: guide
+        text: "Pause. Send a boy to the right."
+      - who: learner
+        text: "{w:idhhab}, {w:yamin}."
+  - id: ar-g06.podcast.c6
+    start: "7:00"
+    title: Your tour
+    action: Say your tour in order.
+    lessons: [ar-g06.u7.l25, ar-g06.u8.l32]
+    lines:
+      - who: guide
+        text: "In the museum you can show a book, {w:kitab}, a map, {w:kharita}, a lamp, {w:misbah}, and a large carpet, {w:bisat}."
+      - who: guide
+        text: "Make short sentences. Greet, take your visitor from room to room, say what you look at, and close with the same greeting you began with."
+      - who: learner
+        text: "Will it be right?"
+      - who: guide
+        text: "The page cannot hear you, and there may be other correct sentences than ours. Ask a teacher or a fluent speaker to listen."
+      - who: guide
+        text: "Pause, and say your own first two lines."
+      - who: learner
+        text: "{w:salam}. {w:hayya}."
+      - who: guide
+        text: "Well begun. Enjoy your museum."
+pronunciation:
+  - { term: "as-salamu alaykum", say: "as-sa-LAA-mu a-LAY-kum" }
+  - { term: "maktaba", say: "MAK-ta-ba" }
+  - { term: "kitab", say: "ki-TAAB" }
+  - { term: "yamin", say: "ya-MEEN" }
+  - { term: "khalfa", say: "KHAL-fa" }
+prohibited:
+  - No voice recites the Qur'an, in Arabic or in imitation of recitation.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar.
+  - No sentence tells a learner that their speaking is correct.
+  - No real museum, place or person is named.
+  - No request to comment, subscribe, sign in or send anything. No music or sound taken from a service without a written licence.
+sources:
+  - "w:thatcher-arabic-grammar"
+  - "w:hava-dictionary"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a specialist of Arabic. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
