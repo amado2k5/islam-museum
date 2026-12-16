@@ -209,7 +209,7 @@ checks:
         options:
           - { id: hedge, text: "The added warning is given as what a narrator thinks was also said.", correct: true, feedback: "Yes. The report keeps that hedge, and so should we." }
           - { id: any, text: "It shows that any wording a person chooses to recite is right.", feedback: "It speaks of these two recitations, not of any choice." }
-          - { id: one, text: "It shows that one of the two men had heard the verse wrongly.", feedback: "Prophet Muhammad told them both were right." }
+          - { id: one, text: "It shows that one of the two men had heard the verse wrongly.", feedback: "Prophet Muhammad told them both had done well." }
         unsure: "Which part of the report is told with less certainty?"
         hint: "Read for the words that show how sure the teller is."
       - id: is-g09.u3.cb.4

@@ -1,0 +1,74 @@
+id: is-g07.exhibition
+title: Explaining a difference with respect
+minutes: 45
+intro: |
+  This is the last piece of the course, and it is yours. You choose a source, a place or object, and a case where people differ. You write a short label for each, as a museum does, join them with one question, and then write a reply that is honest and kind.
+
+  You can work on paper or with the cards on this page. Nobody collects your work, and there is nothing to upload. At the end you compare it with two models and improve one claim.
+steps:
+  - title: Choose three things.
+    text: "Pick one source card, one place or object card and one case card. If a case reminds you of something real that worries you, tell a trusted adult. You do not need proof. About 5 minutes."
+  - title: Write three labels.
+    text: "A label is two or three sentences. For the source: what it says, in your own words, with its reference. For the place or object: what it is for. For the case: what is seen, and what is only guessed. About 10 minutes."
+  - title: Say where people differ.
+    text: "Write one sentence that says what the two sides do or believe, without saying why they do it unless you know. If the case calls for it, write what the pupil in the story could honestly say or do. About 5 minutes."
+  - title: Write your reply.
+    text: "Write four or five sentences the pupil in the case could say: honest about their view and kind about the other person. About 10 minutes."
+  - title: Join them with one question.
+    text: "Write a single question that all three labels help to answer. About 5 minutes."
+  - title: Compare and revise.
+    text: "Read the two models and the checklist. Check your source label against the source again. Rewrite one claim that says more, or less, than you know. Keep your sheet somewhere private. About 10 minutes."
+cards:
+  sources:
+    - { id: src-small, label: "An atom's weight", ref: "q:99:7-8", prompt: "What do these verses say happens to good and to ill, however small?" }
+    - { id: src-wisdom, label: "Call with wisdom", ref: "q:16:125", prompt: "Which ways of calling and reasoning does this verse name?" }
+    - { id: src-just, label: "Kindness and justice", ref: "q:60:8", prompt: "Towards whom does this verse not forbid kindness and just dealing?" }
+    - { id: src-way, label: "Two ways of worship", ref: "q:109:1-6", prompt: "What does the passage say about what each side worships?" }
+    - { id: src-both, label: "Both of you are right", ref: "h:bukhari-2410", prompt: "What happened, and what did Prophet Muhammad say?" }
+    - { id: src-journey, label: "Fasting on a journey", ref: "h:bukhari-1947", prompt: "How did those who fasted and those who did not treat one another?" }
+    - { id: src-funeral, label: "A funeral passes", ref: "h:bukhari-1312", prompt: "What did Prophet Muhammad do, and what did he ask?" }
+    - { id: src-wish, label: "What you love for yourself", ref: "h:bukhari-13", prompt: "What does this report ask a believer to love for another?" }
+  places:
+    - { id: place-table, label: "A shared table", prompt: "A table where people with different habits eat together. What makes everyone welcome?", caution: "The table is only an object. The teaching comes from the source." }
+    - { id: place-board, label: "A class notice board", prompt: "A board where anyone can pin a card about a coming event. What would be fair to all?", caution: "A rule for a board is your own idea unless a source says it." }
+    - { id: place-mosque, label: "A mosque doorway", prompt: "A doorway where people arrive to pray and visitors are greeted. What is it for?", caution: "Do not guess how any real mosque behaves." }
+    - { id: place-bus, label: "A long-distance bus", prompt: "A journey on which some travellers rest and some read. How can each be left in peace?", caution: "Nobody has to explain why they do what they do." }
+  cases:
+    - { id: case-hands, label: "Different hands", prompt: "Two pupils hold their hands differently in prayer, and one says the other is doing it wrong." }
+    - { id: case-fast, label: "The journey lunch", prompt: "On a long journey one adult fasts and another does not. A child asks which of them is the better Muslim." }
+    - { id: case-guest, label: "A different belief", prompt: "A classmate of another belief asks why you do not join an act of worship they invite you to." }
+    - { id: case-online, label: "The argument thread", prompt: "In a class chat two people argue about a religious question and the words are getting sharp." }
+    - { id: case-food, label: "The packed lunch", prompt: "Someone says a new pupil's lunch is strange, and others begin to laugh." }
+example:
+  theme: "How can I be honest about my belief and still kind?"
+  source: "Qur'an 60:8. Label: this verse says Allah does not forbid kindness and just dealing to those who did not fight believers because of religion or drive them from their homes."
+  place: "A shared table. Label: a table where classmates eat. It is only a place, and the principle of fairness and kindness would be the same anywhere."
+  case: "A different belief. Label: a classmate invites me to join their worship. I see the invitation. I do not know what they hope or feel. I can say no kindly and still sit with them at lunch."
+  link: "The verse allows kindness and justice. The table is where it happens. The case tests whether I can keep my own worship clear and stay a good classmate."
+models:
+  - level: clear
+    label: "Qur'an 16:125 asks to call to the way of Allah with wisdom and good advice, and to reason in the better way. A notice board lets people share news. In my case two pupils argue in a chat. I would say, \"Let us ask a teacher, and be kind while we wait.\" My question: how can we disagree without hurting each other?"
+    comment: "Clear. The source is retold accurately, the case says what the writer would do, and one question joins the labels. To make it strong, separate what is seen from what is guessed, and say where the source stops."
+  - level: strong
+    label: "Source: Qur'an 16:125 tells Prophet Muhammad to call with wisdom and good advice, and to reason in the better way. Using it for a chat is my own step. Object: a class notice board, only a place to share news. Case: in a chat I see two pupils using sharp words; I do not know what either intends. Reply: \"I see this differently. I would like to understand why you think so. I may be missing something. Can we check with a teacher and stop for now?\" My question: what is the better way to reason when we are not sure? First I wrote \"they want to win\". I removed it, because I cannot see that."
+    comment: "Strong. It has all three labels and a reply, keeps to the source, marks the writer's own step, separates seen from guessed and shows a revised claim."
+rubric:
+  - criterion: The source
+    look: "My label says \"Islam says\" or gives no reference."
+    clear: "My label names the source and retells it without changing what it says."
+    strong: "My label also shows where the source stops and where my own idea begins."
+  - criterion: Seen and guessed
+    look: "My label says what someone intends or feels without knowing."
+    clear: "My label says what happened."
+    strong: "My label says what is seen, what is guessed and how to check."
+  - criterion: The reply
+    look: "My reply mocks, blames or decides who is right for good."
+    clear: "My reply is honest and kind."
+    strong: "My reply also leaves the other person room to answer, and says who could help."
+  - criterion: The linking question
+    look: "My labels sit side by side with nothing joining them."
+    clear: "One question fits all three labels."
+    strong: "My question is one that each label helps to answer, and I can say how. I also revised one claim, and can say why."
+paper: "Copy one card from each list by hand. Fold a sheet into three columns headed Source, Place or object, and Case. Write a label in each, your reply underneath, and your linking question at the bottom. Keep the sheet somewhere of your own."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

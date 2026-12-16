@@ -1,0 +1,155 @@
+id: is-g07.u2.l8
+unit: is-g07.u2
+number: 8
+slug: where-to-ask-about-yourself
+title: Who can answer this?
+question: Where do you take a question about yourself?
+outcome:
+  id: is-g07.u2.o4
+  can: choose who can answer which kind of question, and take a question about oneself to a parent or trusted adult
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: trusted, term: trusted adult, plain: "a grown person who has shown care for your good and will listen" }
+  - { id: scholar, term: scholar, plain: "a person who has studied a subject deeply" }
+  - { id: general, term: general question, plain: "a question about what a source or a teaching says, not about one person" }
+sources: ["h:bukhari-893", "q:31:17"]
+
+steps:
+  - id: open
+    title: Two kinds of question
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zayd, a new pupil in a story, has two questions. One is, "What does this report say?" The other is about his own duties, and he does not want to ask it in front of the class.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where would you send the question about Zayd's own duties?
+        options:
+          - id: adult
+            text: To a parent or an adult he trusts, in a quiet moment.
+            correct: true
+            feedback: "That is this lesson's answer. A question about yourself deserves a person who can listen and ask you back."
+          - id: class
+            text: To the whole class, so that many answers can be compared.
+            feedback: "Classmates cannot know enough, and Zayd does not want to be asked about in front of them."
+          - id: book
+            text: To a book alone, since a book cannot look surprised at him.
+            feedback: "A book can teach the general idea. It cannot hear Zayd or answer what is particular to him."
+        unsure: "Who could listen privately and ask him what he means?"
+        hint: "Ask who can hear the question and answer this particular person."
+
+  - id: read
+    title: Care and guidance
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-893"
+        teach_heading: People in one another's care
+        teach: |
+          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each of you is like a shepherd and will be asked about those in your care: the ruler about the people, a man about his household, a woman about her husband's home, and a servant about what their master trusts to them.
+        applies: |
+          The report does not tell a child where to ask. The lesson draws a modest step from it: adults who have others in their care are people to turn to.
+      - type: source
+        ref: "q:31:17"
+        teach_heading: A father guides his son
+        teach: |
+          In this verse Luqman asks his son to establish worship, to enjoin kindness, to forbid iniquity and to persevere.
+        applies: |
+          It shows a father speaking to his son about duties. The verse does not list whom to ask.
+      - type: gloss
+        term: trusted
+      - type: gloss
+        term: scholar
+      - type: gloss
+        term: general
+      - type: figure
+        asset: is-g07-u2-where-to-ask
+      - type: example
+        title: A worked example
+        setup: "A pupil asks, \"Do all schools of law agree on the details of this act of worship?\""
+        moves:
+          - { label: What kind, text: "It is a general question about teaching, not about one person." }
+          - { label: Who can answer, text: "A teacher or scholar who has studied it." }
+          - { label: If it turns personal, text: "\"What should I do?\" goes to a parent or trusted adult, who may help ask a scholar." }
+      - type: safety
+        title: If something is wrong
+        text: |
+          If anyone makes you feel unsafe, hurt or frightened, or asks you to keep a worrying secret, tell a trusted adult straight away. You do not need proof. If that adult does not listen, tell another one.
+
+  - id: try
+    title: Send each question
+    minutes: 4
+    blocks:
+      - type: sort
+        id: send
+        evidence: guided
+        prompt: These are questions from made-up pupils. Where does each one start?
+        categories:
+          - { id: home, label: "A parent or trusted adult, privately" }
+          - { id: teacher, label: "A teacher or scholar" }
+        items:
+          - { id: i1, text: "\"Has my duty to pray begun?\"", category: home, feedback: "It is about one person. A trusted adult can talk it through, and can help ask a scholar." }
+          - { id: i2, text: "\"What do scholars mean when they grade a report?\"", category: teacher, feedback: "This is a general question about study." }
+          - { id: i3, text: "\"Something about growing up is worrying me.\"", category: home, feedback: "A worry about oneself goes to a parent or trusted adult." }
+          - { id: i4, text: "\"Where do the schools of law differ about travel?\"", category: teacher, feedback: "This asks what scholars have said. It is not about the person asking." }
+          - { id: i5, text: "\"Should I, with my own health, do this act of worship?\"", category: home, feedback: "It is personal and touches health. A parent or trusted adult can help, and can bring in a doctor and a scholar." }
+        after: "The adult at home may then take a question further, to a scholar or a doctor."
+        hint: "Ask of each: is it about what is taught, or about the person who is asking?"
+
+  - id: repair
+    title: Not guessing for each other
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A friend can be kind, but a friend cannot decide whether another person has grown into a duty. People do not all grow up on the same birthday. A helpful friend says, "Ask a parent or an adult you trust," and does not press for details.
+
+  - id: transfer
+    title: A friend asks you
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a story, a friend says to Noor, "You are the same age as me, so tell me whether my duties have started."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is Noor's best reply?
+        options:
+          - id: refer
+            text: "\"I can't decide that for you. Ask your parent or an adult you trust, privately.\""
+            correct: true
+            feedback: "Yes. It is kind, it does not pretend to know, and it gives the friend somewhere to go."
+          - id: same
+            text: "\"If they have started for me, they have started for you, since we are one age.\""
+            feedback: "Sharing an age does not mean growing up at the same time."
+          - id: details
+            text: "\"Tell me everything about yourself first, and then I will work it out for you.\""
+            feedback: "Noor cannot settle this, and a friend should not collect private things about another."
+        reason:
+          prompt: Why is Noor not the person to decide?
+          options:
+            - { id: know, text: "It is about one person, and needs someone who can rightly guide them.", correct: true, feedback: "Yes. A parent or trusted adult can listen and, if needed, ask a scholar." }
+            - { id: banned, text: "Friends are never allowed to talk about worship with one another.", feedback: "Friends can talk about worship. Deciding another person's duty is a different thing." }
+            - { id: age, text: "Noor would be able to decide it if she were one year older.", feedback: "A year more does not give her the knowledge or the role to decide it." }
+        unsure: "Could Noor know enough to answer for someone else?"
+        hint: "Ask what kind of question it is, and who can answer that kind."
+        retry:
+          prompt: "Another one. A pupil reads an unsigned post that says, \"Take this quiz to find out if you must fast.\" What is best?"
+          options:
+            - { id: leave, text: "Leave the quiz, and take the question to a parent or trusted adult.", correct: true, feedback: "Yes. A quiz from an unknown writer cannot know you, and your own details should not be typed into it." }
+            - { id: take, text: "Take the quiz twice, and follow it if both results agree.", feedback: "Two results from one unknown quiz do not make it reliable." }
+            - { id: share, text: "Send it to friends, and go with the answer most of them get.", feedback: "Friends' results cannot decide a duty for anyone." }
+
+recall:
+  - { id: is-g07.u2.l8.r1, q: "Where does a question about yourself go first?", a: "To a parent or trusted adult, privately. They can help take it to a teacher, scholar or doctor." }
+  - { id: is-g07.u2.l8.r2, q: "What does Sahih al-Bukhari 893 say each person will be asked about?", a: "About those in their care. It gives the ruler, a man in his household, a woman in her husband's home and a servant with what is trusted to them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a signpost with two arms. Label one "parent or trusted adult" and the other "teacher or scholar". Make up four questions for a new pupil in a story, and write each under an arm. Use no questions about real people. At the foot of the post, write what to do if someone is unsafe.

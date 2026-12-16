@@ -1,0 +1,140 @@
+id: is-g07.u4.l14
+unit: is-g07.u4
+number: 14
+slug: two-cousins-and-one-road-trip
+title: Two cousins and one road trip
+question: What changes for a traveller's prayer?
+outcome:
+  id: is-g07.u4.o2
+  can: say that a traveller's prayer may be shortened, and that Sunni schools differ on the details
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: shorten, term: shorten a prayer, plain: "to pray two units instead of four, as a traveller may" }
+  - { id: schools, term: school of law, plain: "a long-standing Sunni way of working out the details of worship from the sources" }
+sources: ["q:4:101", "h:muslim-686", "h:muslim-687"]
+
+steps:
+  - id: open
+    title: A trip and a question
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mina and Rafi are cousins. Their families drive to a town together. Mina says, "We are travelling, so we shorten the prayer." Rafi says, "My family counts a journey differently. I need to ask."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what do you think the best next step is?
+        options:
+          - id: ask
+            text: Each family asks a scholar it trusts how the details apply to this trip.
+            correct: true
+            feedback: "Yes. The details differ between recognised schools, so a trusted scholar is the right person."
+          - id: vote
+            text: The cousins count who agrees with each view and follow the bigger group.
+            feedback: "Counting hands does not tell anyone what a school teaches. Ask someone who knows."
+          - id: one
+            text: The cousins decide that one family must be wrong and settle which.
+            feedback: "Two recognised ways can differ without either family being wrong. Nothing in the story shows a mistake."
+        unsure: "Who knows how the details work: you, or a person who has studied them?"
+        hint: "Ask: who can say what counts as a journey for this family?"
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-687"
+        teach: "A report in Sahih Muslim (number 687), narrated by Ibn Abbas, says that the prayer was set as four units at home and two on a journey. A unit is called a rak'ah. So shortening is about the prayers of four units. It is not the same as praying two prayers together, which has its own rules."
+      - type: gloss
+        term: shorten
+      - type: source
+        ref: "q:4:101"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that when you go out in the land, it is no sin for you to shorten your prayer if you fear that those who disbelieve may attack you. It adds that the disbelievers are an open enemy to you. Those words are about people who might attack the believers. They are not about peaceful people of other faiths, of whom another verse (60:8) speaks. The English meaning says "worship"; here it is about the prayer.
+        applies: |
+          The verse mentions fear of attack. That leaves a question: what about a traveller who has no such fear? A report answers it.
+      - type: source
+        ref: "h:muslim-686"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih Muslim (number 686), narrated by Umar ibn al-Khattab, tells how Umar was asked about shortening the prayer on a journey now that the danger was gone. He said he had wondered the same and asked Prophet Muhammad, who said it is a charity Allah has given you, so accept His charity.
+      - type: gloss
+        term: schools
+      - type: text
+        text: |
+          The recognised Sunni schools agree that a traveller's prayer can be shorter. They differ on some details of how this applies. This lesson does not test any of them.
+
+  - id: try
+    title: Put the reasoning in order
+    minutes: 4
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Someone says, \"The verse mentions fear, so nobody may shorten a prayer in a safe country.\""
+        moves:
+          - { label: Check the verse, text: "It does mention fear of attack." }
+          - { label: Check the report, text: "It answers about shortening when the danger is gone." }
+          - { label: Conclude, text: "Read the two together. The report keeps shortening open to a safe traveller." }
+      - type: order
+        id: chain
+        evidence: guided
+        prompt: Put these steps of the reasoning in order.
+        items:
+          - { id: verse, text: "Read what the verse says: it mentions fear of attack." }
+          - { id: question, text: "Notice the question this leaves about a safe traveller." }
+          - { id: report, text: "Read the report that answers that question." }
+          - { id: details, text: "For a particular trip, ask a trusted scholar about the details." }
+        orders:
+          - [verse, question, report, details]
+        why: "The question only appears after you have read the verse. The report answers it. Only then does it make sense to ask how the details apply to one trip."
+        hint: "Which step raises the question that another step answers?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a club, Nabil says, "My uncle shortened his prayers on a trip, but my friend's uncle did not on the same trip. One of them must have done it wrong."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best answer to Nabil?
+        options:
+          - id: differ
+            text: Not necessarily. Sunni schools differ on details, so ask a scholar rather than judge.
+            correct: true
+            feedback: "Yes. A difference does not show a mistake, and you should not judge either uncle from this."
+          - id: short
+            text: The one who did not shorten was wrong, since the report says to accept the charity.
+            feedback: "The report does say to accept it, but the schools differ on some details. You cannot settle this uncle's case from one sentence."
+          - id: full
+            text: The one who shortened was wrong, since the verse speaks of fear and they were safe.
+            feedback: "The report in Sahih Muslim 686 answers exactly that: shortening when there is no danger is called a charity to accept."
+        reason:
+          prompt: Why can the story not tell you who was wrong?
+          options:
+            - { id: notenough, text: "It does not say what either uncle follows or why.", correct: true, feedback: "Yes. You know what they did, not the details behind it." }
+            - { id: nothing, text: "No source says anything about travellers' prayer.", feedback: "A verse and a report in this lesson both speak about it." }
+            - { id: any, text: "Any way of praying is correct when someone is travelling.", feedback: "Differences between recognised schools do not mean that anything at all goes." }
+        unsure: "Think about what is known: two actions. What is not known?"
+        hint: "Ask: does a difference by itself show that someone made a mistake?"
+        retry:
+          prompt: "Another one. A pupil asks, \"Is this trip long enough to shorten my family's prayer?\" What is the best reply?"
+          options:
+            - { id: scholar, text: "Schools differ on distance, so ask your parent or a scholar you trust.", correct: true, feedback: "Yes. The lesson does not give a number, and it does not decide a real family's duty." }
+            - { id: any, text: "Any trip out of the house counts, because the verse says to go out.", feedback: "The verse's words do not give a measure of distance. The schools have worked out details and differ." }
+            - { id: never, text: "No trip counts now, because travel today is safe and quick.", feedback: "The report answers the question about safety: shortening remains a charity." }
+
+recall:
+  - { id: is-g07.u4.l14.r1, q: "What does the verse 4:101 mention, and what does the report in Sahih Muslim 686 add?", a: "The verse mentions fear of attack. The report says that shortening without danger is a charity Allah has given, to be accepted." }
+  - { id: is-g07.u4.l14.r2, q: "What should you do about the details, such as distance?", a: "Say that the Sunni schools differ, and ask a parent, a trusted adult or a scholar you trust." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three cards: "Verse: fear of attack", "Report: a charity, accept it" and "Details: schools differ, ask". Put them in order and explain the order aloud to yourself in two sentences.

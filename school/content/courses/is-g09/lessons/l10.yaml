@@ -42,9 +42,9 @@ steps:
         ref: "h:bukhari-2410"
         teach_heading: What the report tells
         teach: |
-          A man heard another recite a verse differently from what he had heard. Prophet Muhammad told them both were right. A narrator adds, as what he thinks was also said, that they should not differ, because people before them differed and were ruined.
+          Ibn Masud heard a man recite a verse differently from how he had heard it, and took him to Prophet Muhammad, who said that both of them had done well. A narrator adds, as what he thinks was also said, that they should not differ, because people before them differed and were ruined.
         applies: |
-          The narrator says he had heard Prophet Muhammad recite the verse differently from the other man, and both were told they were right. That does not make any wording a person likes right. "I think" shows the teller was not sure of those last words, so we pass them on as less certain.
+          The narrator says he had heard the verse differently from the other man, and both were told they had done well. That does not make any wording a person likes right. "I think" shows the teller was not sure of those last words, so we pass them on as less certain.
       - type: gloss
         term: recitation
       - type: gloss
@@ -91,10 +91,10 @@ steps:
       - type: choice
         id: stretch
         evidence: guided
-        prompt: "Someone says, \"Both reciters were right, so in every disagreement both sides are right.\" What is the problem?"
+        prompt: "Someone says, \"Both reciters had done well, so in every disagreement both sides are right.\" What is the problem?"
         options:
           - { id: stretch, text: "The report speaks of one difference in recitation, not every disagreement.", correct: true, feedback: "Yes. The sentence stretches a report about two reciters over every argument." }
-          - { id: none, text: "The report says nothing about whether either reciter was right.", feedback: "It does: Prophet Muhammad told them both were right." }
+          - { id: none, text: "The report says nothing about whether either reciter was right.", feedback: "It does: Prophet Muhammad said both of them had done well." }
           - { id: ban, text: "The report forbids anyone ever to reach a different view.", feedback: "The warning concerns the two reciters' differing. It is reported with doubt, and it does not ban all careful difference." }
         unsure: "What was the difference in the report about?"
         hint: "Compare what the report is about with how far the sentence reaches."
@@ -115,7 +115,7 @@ steps:
         prompt: Which reply is the most careful?
         options:
           - { id: ask, text: "\"It may be two taught ways. Let us ask a teacher who knows the readings.\"", correct: true, feedback: "Yes. It names a possibility without claiming it, and takes the question to someone who can tell." }
-          - { id: both, text: "\"Both must be right, because a report says two reciters were both right.\"", feedback: "That report settled those two reciters. It cannot vouch for a wording it never heard." }
+          - { id: both, text: "\"Both must be right, because a report says two reciters had both done well.\"", feedback: "That report settled those two reciters. It cannot vouch for a wording it never heard." }
           - { id: one, text: "\"Whichever teacher has taught longer is surely the one with the right word.\"", feedback: "Years of teaching do not show which wording was taught, or whether both were." }
         unsure: "Does anyone in the case yet know whether both wordings are taught ways?"
         hint: "Who could check the wording, and what has nobody checked yet?"
@@ -127,7 +127,7 @@ steps:
             - { id: none, text: "No real question, since both recite the verse well.", feedback: "Reciting well does not tell them what the verse asks. That still needs care." }
 
 recall:
-  - { id: is-g09.u3.l10.r1, q: "What did Prophet Muhammad tell the two who differed over a verse's recitation?", a: "That both were right. A narrator adds, as what he thinks was also said, that they should not differ, since people before them differed and were ruined." }
+  - { id: is-g09.u3.l10.r1, q: "What did Prophet Muhammad tell the two who differed over a verse's recitation?", a: "That both of them had done well. A narrator adds, as what he thinks was also said, that they should not differ, since people before them differed and were ruined." }
   - { id: is-g09.u3.l10.r2, q: "How is a difference of recitation unlike a difference of law?", a: "One is about how the words are said as taught. The other is about what a person may or should do." }
 
 paper:

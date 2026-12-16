@@ -1,0 +1,138 @@
+id: is-g07.u3.l11
+unit: is-g07.u3
+number: 11
+slug: the-borrowed-pens
+title: The borrowed pens
+question: How do you put right a wrong against a person?
+outcome:
+  id: is-g07.u3.o3
+  can: choose a repair that fits the harm done to a person
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: wrong, term: to wrong someone, plain: "to treat a person unfairly or harm them without right" }
+  - { id: honour, term: honour, plain: "a person's good name and the respect they are owed" }
+sources: ["h:bukhari-2449", "q:4:110"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Bilal borrowed Yara's pens and kept them for two weeks. When she asked for them, he told the table that Yara was mean and never shared. Now he is sorry, and he has asked Allah's pardon.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is anything still left for Bilal to do?
+        options:
+          - { id: yes, text: "Yes. Yara is still without her pens, and the unkind words still stand.", correct: true, feedback: "Yes. Two harms were done to Yara, and both are still there for her." }
+          - { id: no, text: "No. He is truly sorry and has asked Allah, so the matter is complete.", feedback: "Asking Allah's pardon matters greatly. But Yara has not got her pens back or heard anything from him." }
+          - { id: pens, text: "Only the pens. Words cannot be held, so there is nothing to return.", feedback: "The pens are one harm. What he said about her to others is another, and it can be corrected." }
+        unsure: "Look at Yara at the end of the story. What has changed for her?"
+        hint: "List everything that happened to Yara. Which of those things has been dealt with?"
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-2449"
+        teach: |
+          A report in Sahih al-Bukhari (number 2449), narrated by Abu Hurayrah, teaches that whoever has wronged another person, in their honour or in anything else, should ask that person's pardon today, before a Day when money cannot make it up.
+      - type: gloss
+        term: wrong
+      - type: gloss
+        term: honour
+      - type: text
+        text: |
+          The report speaks of asking pardon. In this lesson we add a matching repair: give back or replace what was taken, and correct what was said. The person may need time, and you cannot make them forgive. If unkind words were said where the person never heard them, telling them could hurt them again: ask a parent or a scholar you trust how to put it right.
+      - type: source
+        ref: "q:4:110"
+        teach_heading: And asking Allah
+        teach: |
+          Whoever does wrong and then asks Allah's pardon will find Allah Forgiving and Merciful.
+        applies: |
+          Bilal does well to ask Allah. The report shows that the person he wronged is to be asked too.
+      - type: figure
+        asset: is-g07-u3-two-pardons
+      - type: example
+        title: A worked example
+        setup: "Omar took a turn that was Huda's and said she had not wanted it."
+        moves:
+          - { label: Name the harm, text: "Huda lost her turn, and others heard something untrue." }
+          - { label: Fit the repair, text: "Give her the next turn, and tell those who heard that it was not true." }
+          - { label: Ask pardon, text: "Ask Huda, and ask Allah." }
+
+  - id: try
+    title: Fit the repair to the harm
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fit
+        evidence: guided
+        prompt: Match each repair to the harm it deals with.
+        categories:
+          - { id: thing, label: "Something taken or spoiled" }
+          - { id: name, label: "Someone's good name" }
+        items:
+          - { id: i1, text: "Bilal hands all the pens back to Yara.", category: thing, feedback: "This returns what was taken." }
+          - { id: i2, text: "Bilal tells the table that what he said about Yara was not true.", category: name, feedback: "This corrects the words in front of the people who heard them." }
+          - { id: i3, text: "Bilal replaces a pen that ran dry while he had it.", category: thing, feedback: "This makes good something that was used up." }
+          - { id: i4, text: "Bilal says that Yara shared her pens with him, which she did.", category: name, feedback: "A true statement that helps undo the idea that she never shares." }
+        hint: "Ask of each repair: does it give a thing back, or does it change what people think of Yara?"
+      - type: choice
+        id: ask-yara
+        evidence: guided
+        prompt: Bilal asks Yara to pardon him. She says, "I need some time." What fits?
+        options:
+          - { id: give, text: "Give back the pens now, correct his words, and let her have time.", correct: true, feedback: "Yes. The repair does not have to wait for her answer, and she is not pushed." }
+          - { id: press, text: "Keep the pens and go on asking until she says that she forgives him.", feedback: "This adds pressure and keeps what is hers. Repair comes without conditions." }
+          - { id: cross, text: "Say that he has asked, so the fault is now hers for not agreeing.", feedback: "This turns blame onto the person who was wronged, which is a new unkindness." }
+        unsure: "Which choice puts things right for Yara even if she answers later?"
+        hint: "Separate what Bilal can do himself from what only Yara can decide."
+      - type: safety
+        title: Ask for help when it is needed
+        text: |
+          If going to the person might upset them more or feels unsafe, or if anyone is being hurt or frightened, tell a trusted adult straight away. An adult can help you choose a safe way to put things right.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In a group project, Aisha did the drawings. When the teacher praised them, Rami said that he had drawn them. Aisha heard him and said nothing.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which repair fits the harm best?
+        options:
+          - { id: credit, text: "Tell the teacher that Aisha drew them, ask Aisha's pardon, and ask Allah's pardon.", correct: true, feedback: "Yes. The credit goes back to Aisha with the person who heard the claim, and pardon is asked." }
+          - { id: gift, text: "Give Aisha a small present, ask Allah's pardon, and leave the teacher believing the same.", feedback: "A present may be kind, but the thing taken was the credit, and it has not been returned." }
+          - { id: private, text: "Say sorry to Aisha when they are alone, ask Allah's pardon, and never raise the drawings again.", feedback: "Pardon is asked, which matters. The teacher still thinks Rami drew them, so the harm goes on." }
+        reason:
+          prompt: Aisha stayed silent. Does that settle it?
+          options:
+            - { id: no, text: "No. Her silence does not give back the credit or show that she pardons him.", correct: true, feedback: "Yes. People stay quiet for many reasons. The repair is still owed." }
+            - { id: yes, text: "Yes. If she had minded, she would have spoken up at the time.", feedback: "Nobody can tell that from silence. The drawings are still hers." }
+            - { id: later, text: "It settles it unless she complains about it at a later time.", feedback: "Rami knows what he said. He does not need to wait for a complaint to put it right." }
+        unsure: "What exactly did Rami take, and who now believes something untrue?"
+        hint: "Name the harm first. Then check which repair reaches it."
+        retry:
+          prompt: "Another one. Tariq laughed at a classmate's poem in front of the group and called it silly. Which repair fits best?"
+          options:
+            - { id: fitting, text: "Take the words back in front of the group, and ask his classmate's pardon and Allah's.", correct: true, feedback: "Yes. The harm was to the classmate's honour in front of others, so the repair reaches them too." }
+            - { id: paper, text: "Give his classmate a clean sheet of paper to write out the same poem on once again.", feedback: "Nothing was wrong with the paper. The harm was to the person's good name." }
+            - { id: alone, text: "Ask Allah's pardon at home, and make sure to be quiet the next time a poem is read.", feedback: "Both are good, but the classmate and the group have heard nothing that undoes the words." }
+
+recall:
+  - { id: is-g07.u3.l11.r1, q: "What does the report in Bukhari 2449 teach someone who has wronged another person?", a: "To ask that person's pardon today, before a Day when money cannot make it up." }
+  - { id: is-g07.u3.l11.r2, q: "Why should the repair fit the harm?", a: "So that it reaches what was actually damaged: a thing taken is given back, and words that hurt a good name are corrected." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed Harm and Repair. In the first, write the two harms Bilal did to Yara. Beside each, write a repair that fits it. Under both columns, write who is asked for pardon.

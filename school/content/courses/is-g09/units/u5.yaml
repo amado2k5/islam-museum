@@ -199,7 +199,7 @@ checks:
         type: choice
         prompt: "Which statement keeps to the report shown?"
         options:
-          - { id: recite, text: "Two recitations of a verse differed, and both reciters were told they were right.", correct: true, feedback: "Yes. It stays with what the report is about." }
+          - { id: recite, text: "Two recitations of a verse differed, and both reciters were told they had done well.", correct: true, feedback: "Yes. It stays with what the report is about." }
           - { id: all, text: "In any quarrel between two people, each of them should be told they are right.", feedback: "The report concerns reciting a verse. It does not speak of every quarrel." }
           - { id: stop, text: "Nobody should ask a question when they hear something that differs from what they know.", feedback: "The report shows a difference being heard and answered. It does not forbid asking." }
         unsure: "What exactly was different between the two people?"

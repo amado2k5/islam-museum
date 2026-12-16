@@ -1,0 +1,238 @@
+id: is-g07.u5
+number: 5
+slug: unit-5
+title: Ease without emptiness
+question: What does ease in religion look like?
+intro: |
+  Some people hear "ease" and think "anything goes". Others think the hardest way is always the best. In this unit you test both ideas. You read about hardship, about finding no water, about forgetting while fasting, and about the rights that a day has to make room for.
+lessons: [is-g07.u5.l17, is-g07.u5.l18, is-g07.u5.l19, is-g07.u5.l20]
+likely_error: "Thinking that the harder way is always the better one."
+repair: "Choose what is right and can be kept up. A report says the religion is ease. Another names rights of your Lord, your own self and your family. Ease does not mean dropping what is asked."
+summary_points:
+  - "Qur'an 22:78 says no hardship has been laid on believers in religion, and the same verse asks them to strive and to pray."
+  - "Qur'an 5:6 gives clean earth for when water cannot be found. This is tayammum. A teacher shows the details."
+  - "A report says that whoever eats or drinks by forgetting while fasting should complete the fast. It is about forgetting, not about being ill."
+  - "A day can give your Lord, your own self and your family each their right."
+key_visual: is-g07-u5-three-rights
+handout:
+  title: The week with room
+  task: |
+    Draw seven columns for a made-up pupil's week. Put in school, daily prayers, meals, sleep and one promise to help at home first. Then add clubs and extra worship where there is still room. Circle one thing you left out or made smaller, and write two sentences saying why the week is now easier to keep and what it still asks.
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u5.inv
+  title: The overfull week
+  minutes: 20
+  brief: "A made-up pupil, Zayd, has filled every space in his week. Find what has been squeezed out, choose what can move, and build a week that can be kept up."
+  steps:
+    - id: look
+      title: Read the week
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Zayd wrote his week on one sheet. He wants to do well. By Wednesday he is too tired to think.
+        - type: figure
+          asset: is-g07-u5-full-week
+        - type: inspect
+          id: sheet
+          prompt: Open each note from the sheet.
+          clues:
+            - { id: clubs, label: The clubs, reveal: "Art club on Monday, chess club on Tuesday, a running club on Thursday and a second art class on Saturday." }
+            - { id: night, label: The late line, reveal: "Every night: extra reading from 11 p.m. until after midnight." }
+            - { id: home, label: The crossed-out line, reveal: "\"Help Grandma with shopping, Friday\" has been crossed out to make room for more study." }
+            - { id: meals, label: The margin, reveal: "Zayd has written: \"Eat while studying. Skip the supper we agreed to share.\"" }
+    - id: sort
+      title: What can move?
+      minutes: 10
+      blocks:
+        - type: text
+          text: |
+            Ease does not mean throwing everything away. A day has things owed to your Lord, to your own self and to your family. Sort Zayd's possible changes.
+        - type: sort
+          id: moves
+          evidence: guided
+          prompt: Which changes make room fairly, and which drop something that is owed?
+          categories:
+            - { id: fair, label: "Makes room fairly" }
+            - { id: drop, label: "Drops something owed" }
+          items:
+            - { id: m1, text: "Keep one art session a week instead of two.", category: fair, feedback: "A club he chose can be made smaller." }
+            - { id: m2, text: "Move the extra reading earlier and make it short.", category: fair, feedback: "The reading can stay without taking his sleep." }
+            - { id: m3, text: "Leave out the daily prayers to gain study time.", category: drop, feedback: "Prayer is owed. It is not one of the extras to trade." }
+            - { id: m4, text: "Keep missing the supper his family agreed to share, all week.", category: drop, feedback: "His family have a right over him." }
+            - { id: m5, text: "Give Friday's shopping help its time again.", category: fair, feedback: "This gives a promise to his family its place." }
+          hint: "Ask of each change: is it an extra that can shrink, or something owed?"
+    - id: build
+      title: Build a week that lasts
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Another pupil had three clubs and no time to sleep."
+          moves:
+            - { label: Kept first, text: "School, prayers, meals, sleep and help at home." }
+            - { label: Made smaller, text: "Two clubs instead of three." }
+            - { label: Who to ask, text: "A parent, about which club to pause and how much rest is needed." }
+        - type: choice
+          id: plan
+          evidence: independent
+          prompt: Zayd says, "A week with less in it must be a weaker week." What is the best answer?
+          options:
+            - id: lasts
+              text: A week that keeps what is owed and can be kept up is better than one that wears him out.
+              correct: true
+              feedback: "Yes. It keeps effort and drops only what was crowding out other rights."
+            - id: hard
+              text: It may be weaker, so he should keep the full sheet and learn to cope with less sleep.
+              feedback: "A harder week is not better just because it is harder. His own self has a right over him."
+            - id: empty
+              text: It is stronger only if he removes every club and every extra reading from the sheet.
+              feedback: "Emptying the week is not needed. Some extras can stay at a size that fits."
+          unsure: "Which week could Zayd still be keeping in a month?"
+          hint: "Ask what is owed, and what can be kept up."
+          retry:
+            prompt: "Another one. A friend says, \"Ease means Zayd can cross out anything that takes effort.\" What is the best answer?"
+            options:
+              - { id: keep, text: "Ease keeps what is asked and takes away needless weight.", correct: true, feedback: "Yes. Effort and ease can stand together." }
+              - { id: yes, text: "That is right, because anything tiring is a hardship.", feedback: "Many good duties take effort. Qur'an 22:78 asks for striving." }
+              - { id: no, text: "Ease has no place, because good people always pick the hardest way.", feedback: "A report says the religion is ease and warns against making it too hard." }
+  product: "A one-page week for Zayd with a sentence on what moved and who he could ask."
+  self_check:
+    - "My week keeps prayers, meals, sleep and help at home."
+    - "I made at least one extra smaller, not everything."
+    - "I named a parent or trusted adult Zayd could talk to."
+  paper: "Draw seven columns on paper. Copy the clubs, the late reading, the Friday help and the supper note onto slips, and move them until the week has room. Then write your sentence underneath."
+checks:
+  a:
+    id: is-g07.u5.ca
+    title: Check A
+    items:
+      - id: is-g07.u5.ca.1
+        goal: is-g07.u5.o3
+        kind: recall
+        rationale: "Recall of the report taught in lesson 19."
+        type: choice
+        prompt: What does the report say to someone who forgets and eats while fasting?
+        options:
+          - { id: complete, text: "Complete the fast, for it was Allah who fed them.", correct: true, feedback: "Yes. This is what the report in Sahih al-Bukhari (number 1933) says." }
+          - { id: end, text: "End the fast, because food has now been eaten.", feedback: "The report tells the person to complete the fast." }
+          - { id: blame, text: "Complete the fast, but blame yourself for forgetting.", feedback: "The report says to complete it. It adds no blame." }
+        unsure: "Think of the last part of the report, about who fed the person."
+        hint: "Ask what the person is told to do next, and whether anything is added."
+      - id: is-g07.u5.ca.2
+        goal: is-g07.u5.o1
+        kind: meaning
+        rationale: "Meaning of ease from lesson 17."
+        type: choice
+        prompt: What does it mean that the religion is ease?
+        options:
+          - { id: manage, text: "Duties remain, in a way that is not meant to crush people.", correct: true, feedback: "Yes. There is effort, without needless weight." }
+          - { id: liked, text: "Duties remain only for as long as a person enjoys them.", feedback: "Liking is not the measure. The verse still asks for prayer and striving." }
+          - { id: heavy, text: "Duties are light, so adding more weight always improves them.", feedback: "The report warns against making religion too hard on oneself." }
+        unsure: "Two things belong together here. One is what is asked. What is the other?"
+        hint: "Ask whether the answer keeps both effort and what people can manage."
+      - id: is-g07.u5.ca.3
+        goal: is-g07.u5.o2
+        kind: source
+        show: "q:5:6"
+        rationale: "Reading the part of Qur'an 5:6 about having no water, from lesson 18."
+        type: choice
+        prompt: Read the part about finding no water. What does the verse say to do then?
+        options:
+          - { id: earth, text: "Go to clean ground and wipe the face and hands with some of it.", correct: true, feedback: "Yes. This is called tayammum." }
+          - { id: wait, text: "Wait until water is found before getting ready or praying.", feedback: "The verse gives a way for when water is not found." }
+          - { id: all, text: "Wipe the face, hands, head and feet with some clean earth.", feedback: "Look again. With clean ground the verse names the faces and the hands." }
+        unsure: "Find the words \"find not water\" and read what comes straight after."
+        hint: "Read what follows the words about water, and count the parts named there."
+      - id: is-g07.u5.ca.4
+        goal: is-g07.u5.o4
+        kind: apply
+        rationale: "Applying the rights from lesson 20 to a new evening."
+        type: choice
+        prompt: "Sana wants to practise a speech all evening. It is supper time, she has not prayed the evening prayer, and she needs sleep. Which plan is balanced?"
+        options:
+          - { id: room, text: "Pray, eat with her family, practise for a set time, then sleep.", correct: true, feedback: "Yes. Each thing owed has a place, and the speech does too." }
+          - { id: speech, text: "Practise until it is perfect, then fit in the rest if time is left.", feedback: "This lets one task push out things that are owed." }
+          - { id: drop, text: "Drop the speech for good, so that nothing competes with supper.", feedback: "The speech can have a fair place. It need not be given up." }
+        unsure: "Which things are owed here, and does each one have a place?"
+        hint: "Check what each plan pushes out."
+      - id: is-g07.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "New setting aimed at the likely error that harder is always better."
+        type: choice
+        prompt: "Two friends carry books to the library. One way is short and safe. The other is long and tiring, with nothing more to do along it. A friend says the long one must be better. What fits the lessons?"
+        options:
+          - { id: short, text: "The short way is a sound choice, since extra difficulty alone adds nothing needed.", correct: true, feedback: "Yes. Given two ways with nothing wrong in either, taking the easier one is sound, as the report about Prophet Muhammad's choices suggests." }
+          - { id: long, text: "The long way is better if they mean well, since more effort always counts for more.", feedback: "A good intention matters, but difficulty that does nothing does not by itself make a choice better." }
+          - { id: any, text: "It can never matter which way anyone takes, since religion is ease.", feedback: "Ease has limits: the report speaks of choosing what is not sinful, and a way that is unsafe or neglects a duty would matter." }
+        unsure: "What does the long way add, apart from being harder?"
+        hint: "Ask whether difficulty by itself is the aim."
+  b:
+    id: is-g07.u5.cb
+    title: Check B
+    items:
+      - id: is-g07.u5.cb.1
+        goal: is-g07.u5.o2
+        kind: recall
+        rationale: "Recall of the name and use of tayammum from lesson 18."
+        type: choice
+        prompt: What is tayammum?
+        options:
+          - { id: earth, text: "Using clean earth to get ready for prayer when water cannot be used.", correct: true, feedback: "Yes. A teacher shows how it is done." }
+          - { id: less, text: "Using a smaller amount of water than usual to get ready for prayer.", feedback: "Tayammum uses clean earth, not a little water." }
+          - { id: any, text: "Using clean earth to get ready whenever a person likes it better.", feedback: "It is for when water cannot be found or would harm." }
+        unsure: "What takes the place of water, and when?"
+        hint: "Ask what is used, and in what situation."
+      - id: is-g07.u5.cb.2
+        goal: is-g07.u5.o4
+        kind: meaning
+        rationale: "Meaning of balance from lesson 20."
+        type: choice
+        prompt: What does balance mean in the lesson about a day?
+        options:
+          - { id: place, text: "Giving each thing that is owed its place, without pushing others out.", correct: true, feedback: "Yes. The sizes may differ." }
+          - { id: equal, text: "Giving each thing that is owed exactly the same number of minutes.", feedback: "The report speaks of rights, not equal minutes." }
+          - { id: one, text: "Giving the most important thing all the time until it is finished.", feedback: "That can push out other things that are owed." }
+        unsure: "Think of the three who have a right. Can each have room without equal time?"
+        hint: "Ask whether balance is about clocks or about nothing owed being lost."
+      - id: is-g07.u5.cb.3
+        goal: is-g07.u5.o3
+        kind: source
+        show: "h:bukhari-1933"
+        rationale: "Keeping to what the report covers, from lesson 19."
+        type: choice
+        prompt: A speaker says the report shows that "anything you forget does not matter". Is that right?
+        options:
+          - { id: narrow, text: "No. The report speaks about eating or drinking by forgetting while fasting.", correct: true, feedback: "Yes. It should not be stretched to every forgotten thing." }
+          - { id: wide, text: "Yes. If forgetting food is covered, every other forgotten thing is too.", feedback: "The report names one situation. It does not say this about other things." }
+          - { id: never, text: "No. The report says that a person who forgets has broken the fast for good.", feedback: "Read it again: it tells the person to complete the fast." }
+        unsure: "Which activity and which actions does the report name?"
+        hint: "List what the report names, then see what the speaker added."
+      - id: is-g07.u5.cb.4
+        goal: is-g07.u5.o1
+        kind: apply
+        rationale: "Telling ease apart from doing as you like, from lesson 17."
+        type: choice
+        prompt: "A club member says, \"Religion is ease, so I will skip the tasks I promised to do.\" What is the best reply?"
+        options:
+          - { id: keep, text: "Ease is not the same as doing as you like. Ask for help if the task is too heavy.", correct: true, feedback: "Yes. The promise still matters, and a heavy load can be talked about." }
+          - { id: fine, text: "That is fine, since any task that takes effort counts as a hardship.", feedback: "Effort alone is not hardship. Good things often take effort." }
+          - { id: push, text: "Do twice as many tasks instead, since the harder road is the better one.", feedback: "Piling on weight is the opposite mistake." }
+        unsure: "Is the task too heavy, or just not wanted?"
+        hint: "Ask whether the reply keeps the duty and also cares about what can be managed."
+      - id: is-g07.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "New setting aimed at the likely error that harder is always better."
+        type: choice
+        prompt: "Ali can learn a verse by sitting with a teacher, or by struggling alone all night to prove he can. Both aim at the same learning. What is the sound choice?"
+        options:
+          - { id: teacher, text: "Learn with the teacher, at a pace he can keep up and still rest.", correct: true, feedback: "Yes. The aim is the learning, and extra strain is not needed for it." }
+          - { id: night, text: "Struggle alone all night, because the harder way must count for more.", feedback: "Harder is not always better, and his own self has a right to rest." }
+          - { id: none, text: "Leave the verse unlearned, because learning anything takes some effort.", feedback: "Ease does not mean giving up a good aim." }
+        unsure: "What is the aim? Which way reaches it and can be kept up?"
+        hint: "Separate the aim from the amount of strain."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
