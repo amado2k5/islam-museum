@@ -1,0 +1,138 @@
+id: ih-g11.u3.l11
+unit: ih-g11.u3
+number: 11
+slug: claim-or-proof
+title: Claim against promise
+question: How does his judgement test the promise?
+outcome:
+  id: ih-g11.u3.o3
+  can: set a later judgement beside a promise and say which part is claim and which would need proof
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "a statement someone says is true, which can be questioned" }
+  - { id: proof, term: proof, plain: "evidence strong enough to show that a claim holds" }
+sources: ["w:proclamation-1858", "w:naoroji-poverty-1901"]
+
+steps:
+  - id: open
+    title: One side or two
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Brookfield, Omar says, "Naoroji says the pledges were broken, so the 1858 promise meant nothing."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Omar's sentence do that needs a closer look?
+        options:
+          - { id: jump, text: "It moves from one writer's claim to a verdict on the whole promise.", correct: true, feedback: "Yes. A claim raises a question. It does not by itself settle it." }
+          - { id: quote, text: "It names a writer, and naming a writer is never allowed.", feedback: "Naming the writer is good practice. The problem is what comes after." }
+          - { id: date, text: "It does not give the month in which the promise was made.", feedback: "A date helps, but it would not fix the leap from claim to verdict." }
+        unsure: "Compare what the writer said with what Omar concluded."
+        hint: "Look at the word so. What step is it hiding?"
+
+  - id: read
+    title: Two texts side by side
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          The 1858 Proclamation (about 1275 AH, converted) says subjects "of whatever race or creed" be "freely and impartially admitted to offices in our service", so far as may be and if qualified for the duties.
+
+          In 1901 (about 1319 AH, converted), Naoroji wrote that "every solemn pledge given for equality of British citizenship" was "flagrantly broken".
+      - type: more
+        title: A limit on the link
+        text: |
+          Naoroji's words speak of pledges of equality. The words given here do not say he meant this document alone, or every clause of it.
+        source: "w:naoroji-poverty-1901"
+      - type: more
+        title: The promise
+        text: |
+          The clause on public posts is quoted from the text of the Proclamation, with its conditions in the school's words.
+        source: "w:proclamation-1858"
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: proof
+      - type: text
+        text: |
+          A later judgement can test a promise by giving a reason to look. It tells you where to look: equality, and public posts. It does not supply the *proof* by itself. A promise is not proof that it was kept, and a criticism is not proof that it was broken in every case.
+      - type: text
+        text: |
+          Look at what each text is about. The first is a statement made by a ruler's government about what should be. The second is a judgement by a writer, years later, about what had happened. They can be read together, because both speak of equal treatment. They cannot settle each other. One says what was said would be done. The other says, in his view, that pledges of this kind were not honoured.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The equality pledge was flagrantly broken.\""
+        moves:
+          - { label: Source of claim, text: "Naoroji, 1901." }
+          - { label: Promise it bears on, text: "A pledge of equal treatment, such as the clause on public posts." }
+          - { label: What would be proof, text: "Records that could show how qualified people of different races and creeds fared." }
+          - { label: So far, text: "The claim is stated. It has not been tested here." }
+      - type: text
+        text: |
+          Careful readers keep both texts in view. They neither dismiss the critic nor treat his sentence as a count.
+
+  - id: try
+    title: Sort claim from proof
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: ih-g11-u3-two-texts
+      - type: sort
+        id: claimproof
+        evidence: guided
+        prompt: What kind of statement is each?
+        categories:
+          - { id: promise, label: "What was promised" }
+          - { id: judged, label: "A later judgement" }
+          - { id: check, label: "Something still to check" }
+        items:
+          - { id: i1, text: "Subjects of any race or creed should be admitted to posts they are qualified for, so far as may be.", category: promise, feedback: "This restates the Proclamation with its limits." }
+          - { id: i2, text: "Pledges of equal British citizenship were flagrantly broken.", category: judged, feedback: "This is Naoroji's judgement, written in 1901." }
+          - { id: i3, text: "Whether people of different creeds were in fact treated alike when posts were filled.", category: check, feedback: "Neither text settles this. It needs records." }
+          - { id: i4, text: "All alike should have equal protection of the law.", category: promise, feedback: "This is from the 1858 clause on faith and law." }
+          - { id: i5, text: "How often a qualified person was refused a post because of race or creed.", category: check, feedback: "No number is given. It would have to be found." }
+        hint: "Ask of each: who said it and when, or has nobody said it yet?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up school charter promises that every pupil may borrow any book. Years later a former pupil writes, "That promise was broken again and again."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which conclusion fits the evidence?
+        options:
+          - { id: test, text: "A former pupil says the promise was often broken. Borrowing records could test this.", correct: true, feedback: "Yes. It reports the claim as a claim and says what could test it." }
+          - { id: broken, text: "The promise was broken again and again, since a former pupil says so.", feedback: "This treats one claim as a finding. It may be right, but it has not been shown." }
+          - { id: kept, text: "The charter promised it, so pupils could always borrow any book.", feedback: "A promise does not show what happened afterwards." }
+        reason:
+          prompt: Why is that conclusion careful?
+          options:
+            - { id: both, text: "It keeps the claim attached to its speaker and names evidence that could test it.", correct: true, feedback: "Yes. Both steps matter." }
+            - { id: side, text: "It takes the side of the school, which wrote the charter.", feedback: "It takes no side. It asks what would settle the matter." }
+            - { id: short, text: "It is the shortest of the sentences.", feedback: "Length is not the reason. Look at what it claims." }
+        unsure: "Which option says no more than we know, and also no less?"
+        hint: "Ask what a promise shows and what a complaint shows."
+        retry:
+          prompt: "Another one. A made-up town sign promises clean water to all streets. A later letter says one street never had it. Which conclusion fits?"
+          options:
+            - { id: one, text: "The letter claims one street went without. Water records could test it, and it says nothing of other streets.", correct: true, feedback: "Yes. It keeps the claim to its size." }
+            - { id: allstreets, text: "No street in town ever had clean water.", feedback: "The letter speaks of one street only." }
+            - { id: false, text: "The letter must be wrong because the sign made a promise.", feedback: "A promise cannot disprove a later report." }
+
+recall:
+  - { id: ih-g11.u3.l11.r1, q: "What can a later judgement do for a promise?", a: "It gives a reason to look and tells you where to look. It is not proof by itself." }
+  - { id: ih-g11.u3.l11.r2, q: "What would testing Naoroji's claim about public posts need?", a: "Evidence such as records of who was qualified and who was admitted, across races and creeds." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: Promise, Judgement, Still to check. Put one short sentence in each, using the 1858 clause on public posts and Naoroji's words from 1901. Add the limit of the link between them underneath.

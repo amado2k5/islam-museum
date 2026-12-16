@@ -1,0 +1,119 @@
+id: ih-g11.u4.l13
+unit: ih-g11.u4
+number: 13
+slug: travel-translation-newspaper
+title: Travel, translation, a paper
+question: What did al-Tahtawi do with what he saw?
+outcome:
+  id: ih-g11.u4.o1
+  can: trace al-Tahtawi's travel, translation and newspaper work with dates, and say where records differ
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mission, term: student mission, plain: "a group sent abroad to study" }
+  - { id: translation, term: translation, plain: "putting writing from one language into another" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A journey and its use
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up school, Yara is asked what a person might do after years of study abroad. She says, "Come home and tell stories."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these would let many readers use what a student had learned?
+        options:
+          - { id: books, text: "Putting useful writing into their own language.", correct: true, feedback: "Yes. A translated text can be read by people who do not know the first language." }
+          - { id: keep, text: "Keeping the notes in a private box at home.", feedback: "A private box helps the owner. Other readers cannot use what is inside." }
+          - { id: speak, text: "Speaking only the new language from then on.", feedback: "That would leave most readers at home unable to follow." }
+        unsure: "Think about who could read or hear each choice."
+        hint: "Ask which choice reaches people who did not make the journey."
+
+  - id: read
+    title: Follow the dates
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Rifa'a al-Tahtawi was born in 1801 (1216 AH) in Egypt and studied at al-Azhar. In 1826 (about 1241 AH, converted) Muhammad Ali Pasha, the ruler of Egypt, sent a *student mission* to France. Al-Tahtawi went as its imam. He learned French and wrote a book about Paris. He returned in 1831 (about 1247 AH, converted).
+      - type: gloss
+        term: mission
+      - type: gloss
+        term: translation
+      - type: text
+        text: |
+          Back in Egypt, he led work in *translation*. He directed a translation school, which he renamed the School of Languages in 1835 (about 1251 AH, converted). He also worked on the newspaper al-Waqa'i' al-Misriyya. He died in Cairo in 1873 (about 1290 AH, converted).
+
+          Records differ about that newspaper. One reference work says he founded it. Another says it was issued in 1828 (about 1243 AH, converted) under Muhammad Ali Pasha, and that al-Tahtawi later made it all Arabic. A careful reader says the records differ and does not pick by guessing.
+      - type: more
+        title: Where these facts come from
+        text: |
+          The museum's records on al-Tahtawi cite an Arabic biographical dictionary by al-Zirikli, and the Turkish TDV Encyclopaedia of Islam. No historian has checked these records for this course.
+        source: "w:museum-records"
+      - type: text
+        text: |
+          Travel alone changed nothing for readers at home. What could reach them was what he brought back and wrote down in their language. The facts above come from records, so we can follow the steps, but they do not tell us what he felt or what every reader made of his work.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"Al-Tahtawi started Egypt's official newspaper in 1828.\""
+        moves:
+          - { label: What agrees, text: "He is linked with al-Waqa'i' al-Misriyya." }
+          - { label: What differs, text: "Who started it, and what his part was." }
+          - { label: Careful sentence, text: "Al-Tahtawi worked on al-Waqa'i'; records differ on whether he founded it." }
+
+  - id: try
+    title: Put the steps in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: path
+        evidence: guided
+        prompt: Order these events using the clues in each card.
+        items:
+          - { id: home, text: "He returns to Egypt after studying French." }
+          - { id: school, text: "The school he directs takes the name School of Languages." }
+          - { id: azhar, text: "He studies at al-Azhar as a young man, before any journey." }
+          - { id: ship, text: "He leaves for France as the imam of a group of students." }
+        orders:
+          - [azhar, ship, home, school]
+        why: "Al-Azhar came before the journey. The mission left in 1826, he returned in 1831, and the school was renamed in 1835."
+        hint: "Use the years in the reading for the journey, the return and the new name."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up museum card says a traveller named Faris brought home books on farming. One source says he started a town journal. Another says he only edited it later.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which label is fair?
+        options:
+          - { id: differ, text: "Faris worked on the town journal. Sources differ on whether he started it.", correct: true, feedback: "Yes. It states what they share and names the difference." }
+          - { id: started, text: "Faris started the town journal, as the first source shows.", feedback: "This picks one source and hides the other." }
+          - { id: none, text: "Faris had nothing to do with the journal, since the sources disagree.", feedback: "Both link him to the journal. They differ about when he began." }
+        unsure: "What do both sources say, and where do they part?"
+        hint: "A fair label says both the agreement and the difference."
+        retry:
+          prompt: "Another one. One source says a woman built a school in 1840; another says it opened before her and she enlarged it. Which label is fair?"
+          options:
+            - { id: fair, text: "She is linked with the school. Sources differ on whether she founded it.", correct: true, feedback: "Yes. It keeps what is shared and what is not." }
+            - { id: built, text: "She built the school in 1840 and nobody disputes it.", feedback: "One source does dispute it." }
+            - { id: drop, text: "There was no school, because the dates clash.", feedback: "A clash about her part does not remove the school." }
+
+recall:
+  - { id: ih-g11.u4.l13.r1, q: "What did al-Tahtawi do in France and after his return?", a: "He went as imam of a student mission from 1826 to 1831, learned French, then led translation work and worked on a newspaper." }
+  - { id: ih-g11.u4.l13.r2, q: "Where do records differ about al-Waqa'i'?", a: "On whether al-Tahtawi founded it, or whether it began under Muhammad Ali Pasha in 1828 and he later made it all Arabic." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four cards: study at al-Azhar, mission to France (1826), return (1831), School of Languages (1835). Lay them in order. On a fifth card write one careful sentence about al-Waqa'i' and put it beside them.

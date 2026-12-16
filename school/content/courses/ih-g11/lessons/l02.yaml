@@ -1,0 +1,130 @@
+id: ih-g11.u1.l2
+unit: ih-g11.u1
+number: 2
+slug: time-place-purpose
+title: Time, place, maker, purpose
+question: "When and where was it made, and by whom?"
+outcome:
+  id: ih-g11.u1.o2
+  can: place a source by its date, place, maker and purpose, and say what remains unknown
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: maker, term: maker, plain: "the person or people who produced a source" }
+  - { id: purpose, term: purpose, plain: "what a source was made to do" }
+  - { id: scope, term: scope, plain: "the place, time and people that a source actually speaks about" }
+sources: ["w:capitulation-algiers-1830", "q:49:6"]
+
+steps:
+  - id: open
+    title: A line with no label
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional pupil copies one sentence onto a card: "The practice of the Muslim religion shall remain free." This is the school's translation from French. The card has no date, place or name on it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the biggest problem with the card?
+        options:
+          - { id: label, text: "A reader cannot tell who promised this, to whom, when or where.", correct: true, feedback: "Yes. Without those details the sentence could be taken to speak about any place or time." }
+          - { id: short, text: "The sentence is too short to mean anything at all to a reader.", feedback: "The sentence has a clear meaning. What is missing is where it comes from." }
+          - { id: french, text: "A sentence that has been translated cannot be used as evidence.", feedback: "Translations are used all the time. Say that it is a translation and whose it is." }
+        unsure: "If a friend handed you the card, what would you ask first?"
+        hint: "Think about what you would need in order to find the original text."
+
+  - id: read
+    title: Four labels
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Give a source four labels: date, place, *maker* and *purpose*.
+
+          Date: the agreement is dated 5 July 1830 (about 14 Muharram 1246 AH, converted). Place: it concerns the city of Algiers. Makers: the French command and the Dey of Algiers. Purpose: to set the terms of the city's surrender.
+
+          The labels give the *scope* of the text: the place, time and people it actually speaks about. These terms were about the city of Algiers. By themselves, they do not tell us what was promised in any other town.
+      - type: gloss
+        term: maker
+      - type: gloss
+        term: purpose
+      - type: gloss
+        term: scope
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: the agreement promised something to everyone in the whole country."
+        moves:
+          - { label: Check the place, text: "The agreement concerns the city of Algiers, not a whole country." }
+          - { label: Repair, text: "Write: the agreement of 1830 made a promise about inhabitants of the city of Algiers." }
+      - type: more
+        title: The words of the clause
+        source: "w:capitulation-algiers-1830"
+        text: |
+          In the school's translation: "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
+
+  - id: verse
+    title: Check the news
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach: |
+          This verse speaks to believers. If a wrongdoer brings them news, they are to check it, so that they do not harm people without knowing and afterwards regret what they did.
+        applies: |
+          The verse does not call any writer in this course a wrongdoer. It is about news brought to believers. We take one careful habit from it: check before you act on what you are told.
+
+  - id: try
+    title: Label the source
+    minutes: 4
+    blocks:
+      - type: sort
+        id: labels
+        evidence: guided
+        prompt: Which label does each statement belong to?
+        categories:
+          - { id: when, label: "Date" }
+          - { id: where, label: "Place" }
+          - { id: who, label: "Maker" }
+          - { id: why, label: "Purpose" }
+        items:
+          - { id: i1, text: "5 July 1830.", category: when, feedback: "This tells us when the terms were dated." }
+          - { id: i2, text: "The city of Algiers.", category: where, feedback: "This is the place the terms concern." }
+          - { id: i3, text: "The French command and the Dey of Algiers.", category: who, feedback: "These are the two sides that made the agreement." }
+          - { id: i4, text: "To set terms for the surrender of the city.", category: why, feedback: "This says what the text was made to do." }
+        hint: "Match each statement to the question it answers: when, where, who or why."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a fictional land, a notice says: "Harbour dues are paused for one month. Issued by the harbour master of Port Tarn, 3 May." A pupil finds it and writes about it.
+      - type: choice
+        id: harbour
+        evidence: independent
+        prompt: Which sentence stays within the notice's scope?
+        options:
+          - { id: tarn, text: "On 3 May the harbour master of Port Tarn announced a one-month pause in harbour dues.", correct: true, feedback: "Yes. Maker, place, date and content are all there, and nothing is added." }
+          - { id: all, text: "On 3 May dues were paused for a month in every harbour of that land.", feedback: "The notice comes from one harbour. Nothing in it speaks about the others." }
+          - { id: paid, text: "No trader at Port Tarn paid any dues during the month that followed.", feedback: "That is about what happened afterwards. A notice announces; it does not record what was paid." }
+        unsure: "Put the four labels on the notice, then test each sentence against them."
+        hint: "Which sentence claims only what an announcement from that place could show?"
+        retry:
+          prompt: "Another one. A fictional school list dated 1 March shows the pupils enrolled at Hill School. What can it support?"
+          options:
+            - { id: listed, text: "These names were listed as enrolled at Hill School on 1 March.", correct: true, feedback: "Yes. It keeps to the date, the place and what a list records." }
+            - { id: attend, text: "These pupils attended Hill School every day of that year.", feedback: "A list of enrolment does not record daily attendance, or the rest of the year." }
+            - { id: region, text: "These were the only pupils at any school in the region.", feedback: "The list is about one school. It says nothing about others." }
+
+recall:
+  - { id: ih-g11.u1.l2.r1, q: "Name the four labels for a source.", a: "Date, place, maker and purpose." }
+  - { id: ih-g11.u1.l2.r2, q: "Why does the 1830 agreement not tell us about every town?", a: "Its terms concern the city of Algiers. Its scope does not reach other places by itself." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a card with four lines: date, place, maker, purpose. Fill them in for the agreement of 1830. Under the card, write one sentence that stays within its scope and one that goes too far. Say which is which.

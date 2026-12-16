@@ -44,7 +44,7 @@ clause of 1830 was broken in Algiers.
 **C. `w:proclamation-1858`** (1 November 1858, about 1275). Short clauses (the English of the text): that none
 should be "molested or disquieted, by reason of their religious faith or observances, but that all alike shall enjoy
 the equal and impartial protection of the law"; and that subjects "of whatever race or creed" be "freely and
-impartially admitted to offices in our service". Keep each quotation under 40 words.
+impartially admitted to offices in our service". The offices clause is limited: "so far as may be", and to duties people are qualified for "by their education, ability, and integrity". Keep both conditions whenever it is stated. Keep each quotation under 40 words.
 
 **D. `w:naoroji-poverty-1901`**, pages 362-363: Dadabhai Naoroji, writing about India's costs, speaks of "every
 solemn pledge given for equality of British citizenship" being "flagrantly broken". It is one writer arguing a case.

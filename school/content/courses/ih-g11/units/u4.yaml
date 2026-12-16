@@ -1,0 +1,244 @@
+id: ih-g11.u4
+number: 4
+slug: unit-4
+title: Reform, translation and new schools
+question: How did some people answer a changing world with learning?
+intro: |
+  You meet people who used translation, books, colleges and newspapers to answer a changing world. You trace what each did, with dates, and ask what the records leave out. No one is ranked.
+lessons: [ih-g11.u4.l13, ih-g11.u4.l14, ih-g11.u4.l15, ih-g11.u4.l16]
+likely_error: "Telling one story of progress for all."
+repair: "Name each person, place and aim. Say what each one did and what the records do not show about the results."
+summary_points:
+  - "Al-Tahtawi went to France with a student mission, returned to lead translation work and worked on a newspaper; records differ on whether he founded it."
+  - "Khayr al-Din argued in a book for constitutional government and modern education, and founded the Sadiqi College in 1875."
+  - "Gasprinsky used a new method of teaching reading and the newspaper Terciman; subscribers do not show how many learned."
+  - "Reform covered different aims and means, so name them before comparing."
+key_visual: ih-g11-u4-three-ways
+handout:
+  title: A timeline of people and projects
+  task: |
+    Draw a line across a page. Mark 1826, 1835, 1875 and 1883. At each, write who did what, and where. Under the line, write one sentence for each person about their aim and one about something the record does not show.
+  needs: Paper, a pen and, if you like, a ruler.
+investigation:
+  id: ih-g11.u4.inv
+  title: The timeline of projects
+  minutes: 30
+  brief: "Put dated cards about people and projects on a line, keep each aim with its person, and mark what is not known."
+  steps:
+    - id: cards
+      title: Read the dated cards
+      minutes: 7
+      blocks:
+        - type: inspect
+          id: file
+          prompt: Open each card.
+          clues:
+            - { id: mission, label: "Card 1", reveal: "1826 (about 1241 AH, converted): al-Tahtawi leaves for France as imam of a student mission." }
+            - { id: school, label: "Card 2", reveal: "1835 (about 1251 AH, converted): the translation school he directs is renamed the School of Languages." }
+            - { id: college, label: "Card 3", reveal: "1875 (about 1292 AH, converted): Khayr al-Din founds the Sadiqi College in Tunisia." }
+        - type: order
+          id: line
+          evidence: guided
+          prompt: Put the cards in time order.
+          items:
+            - { id: coll, text: "A college is founded in Tunisia." }
+            - { id: depart, text: "A student mission leaves Egypt for France." }
+            - { id: name, text: "A translation school in Egypt gets a new name." }
+          orders:
+            - [depart, name, coll]
+          why: "The cards give 1826, then 1835, then 1875."
+          hint: "Match each event to the year on its card."
+    - id: aims
+      title: Keep aims with people
+      minutes: 8
+      blocks:
+        - type: sort
+          id: aims
+          evidence: guided
+          prompt: Whose work is each?
+          categories:
+            - { id: tah, label: "Al-Tahtawi" }
+            - { id: khayr, label: "Khayr al-Din" }
+            - { id: none, label: "Not on the cards" }
+          items:
+            - { id: a1, text: "Directed a school for languages and translation.", category: tah, feedback: "Cards 1 and 2 concern him and his school." }
+            - { id: a2, text: "Founded a college.", category: khayr, feedback: "Card 3 says so." }
+            - { id: a3, text: "Recorded how many students every school had.", category: none, feedback: "No card gives numbers." }
+            - { id: a4, text: "Travelled with a mission as its imam.", category: tah, feedback: "Card 1 says so." }
+          hint: "Read the cards again and check who each is about."
+    - id: write
+      title: Add a later card and write
+      minutes: 15
+      blocks:
+        - type: text
+          text: |
+            A further card: in 1883 (about 1300 AH, converted), in Crimea, Gasprinsky founded the newspaper Terciman, using a plainer common Turkic language to reach readers far apart.
+        - type: teachback
+          id: tl
+          prompt: "Write a timeline of three projects with their year, place and aim. Add one sentence about something no card shows."
+          model: |
+            1835, Egypt: al-Tahtawi's translation school takes the name School of Languages, to carry knowledge through languages. 1875, Tunisia: Khayr al-Din founds the Sadiqi College, for teaching. 1883, Crimea: Gasprinsky founds Terciman, to share ideas with distant readers. The cards do not show how many people learned from any of them.
+          criteria:
+            - "Each project has a year, a place and a person."
+            - "Each aim stays with its own person."
+            - "One sentence says what is not shown."
+        - type: choice
+          id: story
+          evidence: independent
+          prompt: "A classmate writes under the line, \"So everyone was modernising in the same way.\" What is the fair reply?"
+          options:
+            - { id: diff, text: "The cards show different places, means and aims. They do not show one shared way.", correct: true, feedback: "Yes. A line of dates does not make one story." }
+            - { id: yes, text: "Yes, because the dates run in one direction.", feedback: "Time order does not mean one aim or one path." }
+            - { id: cancel, text: "No card can be used, since they are about different people.", feedback: "Different people can still be compared carefully." }
+          unsure: "Do the cards say the people were doing the same thing?"
+          hint: "Ask what a timeline can show and what it cannot."
+          retry:
+            prompt: "Another one. A made-up label under a timeline reads, \"Progress came to all at once.\" What is the fair reply?"
+            options:
+              - { id: limit, text: "The dates show when some projects began, not who they reached.", correct: true, feedback: "Yes. A start date does not show reach." }
+              - { id: true, text: "It is right, because every project is on one line.", feedback: "A shared line is the drawing's choice, not evidence." }
+              - { id: none, text: "Nothing changed anywhere.", feedback: "The cards show that things were begun." }
+  product: "A dated timeline with names, places, aims and one stated gap."
+  self_check:
+    - "Each date has its person and place."
+    - "I marked converted Hijri years as converted."
+    - "I did not rank the people."
+    - "I named one thing no card shows."
+  paper: "Copy the four cards onto slips, lay them on a drawn line, and write your sentences underneath."
+checks:
+  a:
+    id: ih-g11.u4.ca
+    title: Check A
+    items:
+      - id: ih-g11.u4.ca.1
+        goal: ih-g11.u4.o1
+        kind: recall
+        rationale: "Recall of al-Tahtawi's travel, from lesson 13."
+        type: choice
+        prompt: "In what role did al-Tahtawi go to France in 1826?"
+        options:
+          - { id: imam, text: "As imam of a student mission.", correct: true, feedback: "Yes. He went as the imam and learned French." }
+          - { id: ruler, text: "As ruler of Egypt.", feedback: "Muhammad Ali Pasha was the ruler who sent the mission." }
+          - { id: trader, text: "As a trader in printed books.", feedback: "The lesson gives no such role." }
+        unsure: "Recall the group that travelled and his duty with it."
+        hint: "Think about a group sent to study, and his task."
+      - id: ih-g11.u4.ca.2
+        goal: ih-g11.u4.o2
+        kind: meaning
+        rationale: "Meaning of proposal from lesson 14."
+        type: choice
+        prompt: "What is a proposal?"
+        options:
+          - { id: idea, text: "An idea put forward for others to consider or adopt.", correct: true, feedback: "Yes. It states what someone thinks should be done." }
+          - { id: done, text: "A change that has already been carried out.", feedback: "A proposal is not yet the change itself." }
+          - { id: school, text: "A building used for teaching.", feedback: "That would be an institution, not a proposal." }
+        unsure: "Think about something offered before it happens."
+        hint: "It comes before any doing."
+      - id: ih-g11.u4.ca.3
+        goal: ih-g11.u4.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says; linked to weighing claims about a newspaper (lesson 15)."
+        type: choice
+        prompt: "A student writes that every subscriber of a newspaper learned from it, without evidence. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "It tells one not to follow what one has no knowledge of, and names hearing, sight and heart as asked about.", correct: true, feedback: "Yes. That is what the verse says." }
+          - { id: paper, text: "It says a printed page cannot give any knowledge.", feedback: "The verse says nothing about printing." }
+          - { id: false, text: "It says any claim without evidence is certainly untrue.", feedback: "The verse tells one not to follow what one does not know. It does not pronounce it false." }
+        unsure: "Read the first sentence, then what follows."
+        hint: "Match each part to words shown in the verse."
+      - id: ih-g11.u4.ca.4
+        goal: ih-g11.u4.o4
+        kind: apply
+        rationale: "Comparing means without ranking, from lesson 16."
+        type: choice
+        prompt: "A made-up baker teaches night classes, and a made-up clerk writes a rule book. Which comparison is fair?"
+        options:
+          - { id: means, text: "One works through teaching, the other through written rules.", correct: true, feedback: "Yes. It states means without choosing a winner." }
+          - { id: best, text: "The baker did more good than the clerk.", feedback: "No evidence of results is given." }
+          - { id: same, text: "They did the same thing.", feedback: "Teaching a class and writing rules differ." }
+        unsure: "Compare what each one does."
+        hint: "Name the ways, not a winner."
+      - id: ih-g11.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error of one story of progress."
+        type: choice
+        prompt: "A made-up poster says, \"All new schools had one aim: progress.\" Which reply is best?"
+        options:
+          - { id: name, text: "Name each school and what it set out to do, then compare.", correct: true, feedback: "Yes. Aims have to be checked one by one." }
+          - { id: agree, text: "Agree, since all new schools are called new.", feedback: "A shared label says nothing about aims." }
+          - { id: stop, text: "Say that schools never have aims.", feedback: "Schools can have aims. They just may differ." }
+        unsure: "What would test the word all?"
+        hint: "Look for the separate cases."
+  b:
+    id: ih-g11.u4.cb
+    title: Check B
+    items:
+      - id: ih-g11.u4.cb.1
+        goal: ih-g11.u4.o1
+        kind: recall
+        rationale: "Recall of the school's new name, from lesson 13."
+        type: choice
+        prompt: "What name did al-Tahtawi give the translation school in 1835?"
+        options:
+          - { id: lang, text: "The School of Languages.", correct: true, feedback: "Yes. He renamed it in 1835." }
+          - { id: sad, text: "The Sadiqi College.", feedback: "That college is linked with Khayr al-Din in Tunisia." }
+          - { id: terc, text: "Terciman.", feedback: "Terciman was a newspaper." }
+        unsure: "Think of what the school taught."
+        hint: "The name points to what was studied."
+      - id: ih-g11.u4.cb.2
+        goal: ih-g11.u4.o2
+        kind: meaning
+        rationale: "Meaning of constitutional government from lesson 14."
+        type: choice
+        prompt: "What does constitutional government mean?"
+        options:
+          - { id: laws, text: "Rule that works under set basic laws.", correct: true, feedback: "Yes. There are basic rules that government follows." }
+          - { id: one, text: "Rule where one person decides everything alone.", feedback: "That would be rule without set limits." }
+          - { id: school, text: "Rule that only concerns schools.", feedback: "It is about how government works in general." }
+        unsure: "Think about what a constitution is."
+        hint: "It is about what guides the government."
+      - id: ih-g11.u4.cb.3
+        goal: ih-g11.u4.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, linked to checking news before acting (lesson 15). It is not about newspapers."
+        type: choice
+        prompt: "The verse speaks of news brought by a wrongdoer. What does it tell believers to do?"
+        options:
+          - { id: verify, text: "Verify it, lest they harm people in ignorance and regret it.", correct: true, feedback: "Yes. It gives the step and the reason." }
+          - { id: print, text: "Write it down so that others can read it.", feedback: "The verse asks for checking, not spreading." }
+          - { id: ignore, text: "Ignore it without looking into it.", feedback: "The verse says to verify it." }
+        unsure: "Find the words that say what to do."
+        hint: "Look for the action, then its purpose."
+      - id: ih-g11.u4.cb.4
+        goal: ih-g11.u4.o4
+        kind: apply
+        rationale: "Keeping means with persons, from lesson 16."
+        type: sort
+        prompt: "Sort these made-up projects by means."
+        categories:
+          - { id: write, label: "Through writing" }
+          - { id: teach, label: "Through a place of teaching" }
+          - { id: print, label: "Through a regular paper" }
+        items:
+          - { id: q1, text: "A book arguing that town rules should change.", category: write, feedback: "A book is written work." }
+          - { id: q2, text: "An evening school in a market hall.", category: teach, feedback: "It is a place where people are taught." }
+          - { id: q3, text: "A weekly sheet sent to homes.", category: print, feedback: "It comes out again and again as a paper." }
+          - { id: q4, text: "A translated handbook on farming.", category: write, feedback: "The work here is written translation." }
+        hint: "Ask how each reaches people."
+      - id: ih-g11.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error of one story of progress, in a new setting."
+        type: choice
+        prompt: "A made-up museum timeline has four projects and the title \"One road forward\". What is the fairest fix?"
+        options:
+          - { id: retitle, text: "Retitle it to name the projects and say their aims differed or are not all known.", correct: true, feedback: "Yes. The title should not claim more than the cards show." }
+          - { id: keep, text: "Keep the title, since a timeline shows one direction.", feedback: "Time moves one way, but that does not make aims alike." }
+          - { id: remove, text: "Remove the timeline because people differ.", feedback: "A timeline can still help if the title is honest." }
+        unsure: "Does a line of dates say where each project was heading?"
+        hint: "Ask what the title adds beyond the cards."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

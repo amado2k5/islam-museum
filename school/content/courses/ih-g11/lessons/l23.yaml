@@ -1,0 +1,132 @@
+id: ih-g11.u6.l23
+unit: ih-g11.u6
+number: 23
+slug: two-ways-of-teaching
+title: Two ways of teaching
+question: How did their methods differ?
+outcome:
+  id: ih-g11.u6.o3
+  can: compare the two women's ways of teaching by place, language and organisation without ranking them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: compare, term: compare, plain: "to set two things side by side and note what is the same and what differs" }
+  - { id: organise, term: organisation of teaching, plain: "how teachers and learners are brought together" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A winner or a comparison
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two made-up teachers are described on cards. One walks to learners' homes. One runs a school that pupils travel to. A classmate asks, "Which of them was right?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which question helps you understand the two best?
+        options:
+          - id: fit
+            text: What did each way fit, in its place and time?
+            correct: true
+            feedback: "Yes. It asks about each teacher's situation before anyone judges."
+          - id: right
+            text: Which one did teaching the correct way?
+            feedback: "Two ways can each serve their learners. This assumes only one can."
+          - id: famous
+            text: Which one is better known today?
+            feedback: "Fame says little about how either one taught."
+        unsure: "Which question could you answer using facts about each teacher's learners?"
+        hint: "Ask which question looks at each teacher's circumstances."
+
+  - id: read
+    title: Side by side
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Two women taught in different places and at different times. Nana Asma'u's network began about 1830 (about 1246 AH, converted) in West Africa. Rokeya Sakhawat Hossain's school began in 1909 (about 1327 AH, converted) in British India.
+
+          In Asma'u's network, women teachers travelled to learners at home. Rokeya's school gathered pupils in one place, with carriages to bring them. Asma'u wrote poems and verses in local languages as well as Arabic. Rokeya's school taught Bangla, English, Urdu and Persian, with practical subjects and music.
+      - type: text
+        text: "Time matters too. About eighty years separate the start of the two efforts. The world a learner lived in had changed, and so had the places. Do not expect one to copy the other or to have failed because it did not. A good comparison asks what problem each one met, such as distance, language or permission, and what each one did about it. Where the records do not say what learners faced, leave that open."
+      - type: gloss
+        term: compare
+      - type: gloss
+        term: organise
+      - type: text
+        text: "Both relied on teachers whom the founder prepared. Neither fact makes one way better. The museum records do not measure how well learners did in either."
+      - type: more
+        title: What the museum records say
+        text: "These facts come from the Islam Museum records on Nana Asma'u and Rokeya Sakhawat Hossain, told in the school's words."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "Compare them on one heading: where learning happened."
+        moves:
+          - { label: Asma'u, text: "In learners' homes, reached by travelling teachers." }
+          - { label: Rokeya, text: "In a school building, reached by pupils in carriages." }
+          - { label: Careful claim, text: "Each moved something to close the distance. The records do not rank the two." }
+
+  - id: try
+    title: Whose way
+    minutes: 5
+    blocks:
+      - type: sort
+        id: whose
+        evidence: guided
+        prompt: Put each detail under the right woman, or under both.
+        categories:
+          - { id: asmau, label: Nana Asma'u }
+          - { id: rokeya, label: Rokeya Sakhawat Hossain }
+          - { id: both, label: Both }
+        items:
+          - { id: home, text: "Teachers taught women in their homes.", category: asmau, feedback: "The jajis travelled to homes." }
+          - { id: carry, text: "Carriages brought girls to the teaching.", category: rokeya, feedback: "Carriages served the school." }
+          - { id: verses, text: "Poems and memory verses carried the lessons.", category: asmau, feedback: "Her verses were tools of teaching." }
+          - { id: music, text: "Music and first aid were among the subjects.", category: rokeya, feedback: "These were taught at the school." }
+          - { id: trained, text: "The founder prepared others to teach.", category: both, feedback: "Asma'u formed the jajis, and Rokeya trained the school's teachers." }
+        hint: "Recall who travelled and who came in."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Made-up: In one town, a librarian takes books to people who cannot travel. In another, a centre sends a bus to bring people to classes.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the best comparison?
+        options:
+          - id: both
+            text: "Both deal with distance, one by taking learning out and one by bringing people in; the story gives no results."
+            correct: true
+            feedback: "Yes. A shared problem, two means and a stated limit."
+          - id: bus
+            text: "The centre is better, because a bus shows that it has more money."
+            feedback: "Nothing is said about money or results."
+          - id: nothing
+            text: "They have nothing in common, because one moves books and one moves people."
+            feedback: "Both answer the same problem of distance."
+        unsure: "What problem are both towns trying to solve?"
+        hint: "Find what is shared before what differs."
+        retry:
+          prompt: "Another one. One teacher sends recorded lessons to farms. Another holds classes at a market hall. What is fair to say?"
+          options:
+            - { id: two, text: "Both try to reach learners; they differ in where learning happens, and we do not know which works better.", correct: true, feedback: "Yes. It compares without ranking." }
+            - { id: rec, text: "Recorded lessons are the modern way, so they are the right way.", feedback: "Newness does not show that learners are helped more." }
+            - { id: same, text: "They are identical, because both are teaching.", feedback: "Where and how the teaching happens differs." }
+
+recall:
+  - { id: ih-g11.u6.l23.r1, q: "Name one difference between the two women's ways of teaching.", a: "Asma'u's teachers travelled to homes; Rokeya's school gathered pupils in one place." }
+  - { id: ih-g11.u6.l23.r2, q: "Why not say which method was better?", a: "The places and times differ, and the records do not measure results." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles that overlap. Put what was different in the outer parts and what was shared in the middle. Under the drawing write one sentence that compares without ranking.

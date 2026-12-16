@@ -1,0 +1,127 @@
+id: ih-g11.u2.l5
+unit: ih-g11.u2
+number: 5
+slug: the-promise-of-1830
+title: The promise of 1830
+question: "What did the convention promise?"
+outcome:
+  id: ih-g11.u2.o1
+  can: restate the religion and property clause of the 1830 convention without adding to it or narrowing it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: convention, term: convention, plain: "a written agreement between sides" }
+  - { id: clause, term: clause, plain: "one part of an agreement that says one thing or a group of things" }
+  - { id: restate, term: restate, plain: "to say the same content in other words, adding and dropping nothing" }
+sources: ["w:capitulation-algiers-1830"]
+
+steps:
+  - id: open
+    title: Saying it again
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional pupil writes in her notebook: "In 1830, France promised to leave everything exactly as it was." She has not yet read the words.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should she do before she keeps that sentence?
+        options:
+          - { id: read, text: "Read the words and check that her sentence says no more and no less.", correct: true, feedback: "Yes. 'Everything' is a large word. Only the text can show whether it fits." }
+          - { id: trust, text: "Keep it, since a promise made at a surrender would surely cover all things.", feedback: "That is a guess about what such promises cover. The words of this one decide." }
+          - { id: check, text: "Look first for a later writer who says whether it was kept.", feedback: "A later writer cannot tell her what the clause says. Read the clause itself first." }
+        unsure: "Where can you find out what was promised?"
+        hint: "Think about which text holds the promise."
+
+  - id: read
+    title: The words
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          The *convention* of 5 July 1830 (about 14 Muharram 1246 AH, converted) set terms for the city of Algiers. One *clause* reads, in the school's translation from French:
+
+          > "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
+
+          Read it in parts. First, the Muslim religion may still be practised freely. Second, certain things of inhabitants of all classes shall not be harmed: their liberty, religion, property, trade and industry.
+
+          To *restate* it, keep every part and add none. The clause does not name schools. It does not promise that nothing will change.
+
+      - type: text
+        text: |
+          Notice the words "inhabitants of all classes". The protection is not only for leaders or the rich. Notice also "shall not be harmed": these are words about what is to happen. They were written before anyone could know what would follow.
+
+          The translation is the school's own, made from the French. So a restatement should not lean too hard on one English word.
+      - type: gloss
+        term: convention
+      - type: gloss
+        term: clause
+      - type: gloss
+        term: restate
+      - type: example
+        title: A worked example
+        setup: "Test this restatement: Muslims may practise their religion, and their property is safe."
+        moves:
+          - { label: What is right, text: "Religious practice stays free, and property shall not be harmed." }
+          - { label: What is missing, text: "Liberty, trade and industry, and that this covers inhabitants of all classes." }
+          - { label: Repair, text: "Put the missing parts back, and keep the words 'shall not be harmed'." }
+      - type: more
+        title: The French and the translation
+        source: "w:capitulation-algiers-1830"
+        text: |
+          The agreement was written in French. A translation is a choice of words, so this course always says that the English is the school's own.
+
+  - id: try
+    title: In the clause or not
+    minutes: 5
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Is each statement in the clause, or added to it?
+        categories:
+          - { id: in, label: "In the clause" }
+          - { id: added, label: "Added" }
+        items:
+          - { id: i1, text: "The practice of the Muslim religion shall remain free.", category: in, feedback: "These words open the clause." }
+          - { id: i2, text: "Inhabitants' trade shall not be harmed.", category: in, feedback: "Trade is in the list of things not to be harmed." }
+          - { id: i3, text: "Every school will be paid for.", category: added, feedback: "The clause does not name schools or payments." }
+          - { id: i4, text: "No law in the city will ever change.", category: added, feedback: "The clause lists particular things. It does not say this." }
+          - { id: i5, text: "Inhabitants' property shall not be harmed.", category: in, feedback: "Property is in the list." }
+        hint: "Point to the words in the clause that carry each statement."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A fictional agreement for the town of Elm says: "Every household may keep its well. The market hall shall not be harmed."
+      - type: choice
+        id: elm
+        evidence: independent
+        prompt: Which restatement adds and drops nothing?
+        options:
+          - { id: exact, text: "Households can go on holding their wells, and the market hall is not to be harmed.", correct: true, feedback: "Yes. Both parts are there, and neither has grown." }
+          - { id: wider, text: "Households can keep all their belongings, and no building in the town is to be harmed.", feedback: "Wells have become all belongings, and one hall has become every building." }
+          - { id: less, text: "The market hall is not to be harmed, though nothing is said about what households keep.", feedback: "The first sentence does speak about households: each may keep its well." }
+        unsure: "Check each noun in the restatement against the original."
+        hint: "Has any thing in the original become a bigger thing, or gone missing?"
+        retry:
+          prompt: "Another one. A fictional agreement says: 'Fishers may use the north shore in summer.' Which restatement is faithful?"
+          options:
+            - { id: keep, text: "In summer, fishers are allowed to use the north shore.", correct: true, feedback: "Yes. The people, the place and the season are unchanged." }
+            - { id: year, text: "Fishers are allowed to use the north shore all year.", feedback: "The season has been dropped, which makes the permission larger." }
+            - { id: only, text: "In summer, only fishers are allowed on the north shore.", feedback: "'Only' is added. The sentence does not keep anyone else away." }
+
+recall:
+  - { id: ih-g11.u2.l5.r1, q: "What does the clause say shall not be harmed?", a: "The liberty of inhabitants of all classes, their religion, property, trade and industry." }
+  - { id: ih-g11.u2.l5.r2, q: "What does it mean to restate a clause faithfully?", a: "To say the same content in other words, without adding or dropping anything." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the school's translation of the clause. Underline each thing protected. Cover the text and restate it in your own words, then uncover it and mark anything you added or left out.

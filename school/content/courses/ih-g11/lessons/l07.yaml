@@ -1,0 +1,140 @@
+id: ih-g11.u2.l7
+unit: ih-g11.u2
+number: 7
+slug: side-by-side
+title: Promise and report side by side
+question: "Where do the two meet, and where do they not?"
+outcome:
+  id: ih-g11.u2.o3
+  can: compare the convention and the report item by item, including where one is silent
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: item, term: item, plain: "one topic that you compare across sources, such as property" }
+  - { id: silence, term: silence, plain: "something a source, or the part you have read, does not speak about" }
+sources: ["w:capitulation-algiers-1830", "w:tocqueville-rapport-1847", "q:5:8"]
+
+steps:
+  - id: open
+    title: One big verdict?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional pupil writes: "Tocqueville shows that the whole promise of 1830 was broken."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How could this sentence best be tested?
+        options:
+          - { id: items, text: "Take each promised thing in turn and look for a matching claim in the report.", correct: true, feedback: "Yes. A clause with several parts needs several checks." }
+          - { id: tone, text: "See how strong the report's judgement is; a strong one covers every part.", feedback: "Strong words about society in general do not tell you about each promised thing." }
+          - { id: once, text: "Find one claim that matches one part, and then accept the whole sentence.", feedback: "One match supports one part at most. The other parts still need checking." }
+        unsure: "The clause lists several things. What does that suggest about checking it?"
+        hint: "Count the things the clause protects."
+
+  - id: read
+    title: Item by item
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Choose an *item*, then ask what each text says. Watch for *silence*.
+
+          Property: the convention says inhabitants' property shall not be harmed. Tocqueville says the French took the revenues of pious foundations. These meet, though neither text settles whether a foundation's revenues count as inhabitants' property under the clause.
+
+          Religion: the convention says Muslim practice shall remain free. Tocqueville writes of pious foundations and seminaries. The lines used here do not say whether worship was stopped.
+
+          Schools: the clause does not name them. The report does.
+
+          Trade and industry: the clause names them. The lines used here say nothing about them.
+
+          A table helps you see that one promise has several parts and that evidence may reach only some of them.
+      - type: gloss
+        term: item
+      - type: gloss
+        term: silence
+      - type: figure
+        asset: ih-g11-u2-item-table
+      - type: example
+        title: A worked example
+        setup: "Compare the item: schools."
+        moves:
+          - { label: Convention, text: "The quoted clause does not name schools." }
+          - { label: Report, text: "Tocqueville says schools were let fall." }
+          - { label: Result, text: "The report adds something. It cannot be matched to a named promise about schools." }
+      - type: more
+        title: The two texts
+        source: "w:capitulation-algiers-1830"
+        text: |
+          Only one clause of the agreement is quoted in this course. "The lines used here" matters for the report too, since this course reports only some of its points.
+      - type: more
+        title: The report
+        source: "w:tocqueville-rapport-1847"
+        text: |
+          Tocqueville's report covers Algeria, not only the city of Algiers.
+
+  - id: verse
+    title: Fair witnessing
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          This verse tells believers to be steadfast witnesses for Allah in fairness. Hatred of any people must not lead them to act unjustly: they are to deal justly, which is nearer to their duty, and to heed their duty to Allah, who knows what they do.
+        applies: |
+          The verse is about believers' conduct, not about these two texts. We take one idea: report every side's words fairly, whatever you feel about the writer.
+
+  - id: try
+    title: Where do they meet?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: meet
+        evidence: guided
+        prompt: Using only what you have read, where does each item stand?
+        categories:
+          - { id: both, label: "Both texts touch it" }
+          - { id: conv, label: "Only the clause names it" }
+          - { id: rep, label: "Only the report names it" }
+        items:
+          - { id: i1, text: "Property and revenues.", category: both, feedback: "The clause names property; the report speaks of foundations' revenues." }
+          - { id: i2, text: "Trade and industry.", category: conv, feedback: "The clause names them. The lines used here from the report do not." }
+          - { id: i3, text: "Schools.", category: rep, feedback: "The report speaks of schools. The quoted clause does not name them." }
+          - { id: i4, text: "Religion, in the form of religious institutions and practice.", category: both, feedback: "Both touch religion, but in different ways: free practice, and foundations and seminaries." }
+        hint: "For each item, find the words in each text before you place it."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional pledge says a town's orchards and its library shall not be harmed. A later visitor writes that several orchards were cut down. The visitor writes nothing about the library.
+      - type: choice
+        id: orchard
+        evidence: independent
+        prompt: Which conclusion matches the evidence?
+        options:
+          - { id: part, text: "The visitor's claim bears on the orchards; about the library it tells us nothing.", correct: true, feedback: "Yes. One part has a claim to check, and the other is left open." }
+          - { id: whole, text: "The visitor shows that the whole pledge was broken, library and orchards alike.", feedback: "A claim about orchards cannot be carried over to the library." }
+          - { id: kept, text: "The visitor's silence shows that the library came through without any harm.", feedback: "Silence is not a report that all was well. It leaves the question open." }
+        unsure: "Take the two promised things one at a time."
+        hint: "What can a writer's silence about something tell you?"
+        retry:
+          prompt: "Another one. A fictional pledge protects boats and barns. A later letter says barns were taken and does not mention boats. What follows?"
+          options:
+            - { id: barns, text: "There is a claim about barns to check, and nothing here about boats.", correct: true, feedback: "Yes. Each item is judged on its own evidence." }
+            - { id: all, text: "Both promises were broken, as the letter shows one of them was.", feedback: "One item does not decide the other." }
+            - { id: safe, text: "The boats were left alone, since the letter would have said if not.", feedback: "A letter need not mention everything. Its silence does not show safety." }
+
+recall:
+  - { id: ih-g11.u2.l7.r1, q: "Which promised things do the lines used from the report not mention?", a: "Trade and industry. They also do not say whether worship was stopped." }
+  - { id: ih-g11.u2.l7.r2, q: "Why compare item by item?", a: "Because a claim about one promised thing does not show what happened to another." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with the rows religion, property, schools, trade and industry, and the columns "Clause 1830" and "Report 1847". Write "silent in what I read" wherever that is the case. Circle the rows where the two texts meet.

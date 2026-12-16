@@ -1,0 +1,125 @@
+id: ih-g11.u3.l12
+unit: ih-g11.u3
+number: 12
+slug: what-you-still-need
+title: What would test it
+question: What would you still need to check?
+outcome:
+  id: ih-g11.u3.o4
+  can: list evidence that could support, weaken or limit a critic's claim
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: evidence, term: evidence, plain: "material that can be checked, which counts for or against a claim" }
+  - { id: judgement, term: judgement, plain: "a view someone reaches about how good or bad, or how true, something was" }
+sources: ["w:naoroji-poverty-1901"]
+
+steps:
+  - id: open
+    title: One sentence, how many cases
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zaynab, a student in a made-up class, writes on the board: "Naoroji shows that exactly every pledge was broken. So we have counted them."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is missing from the idea that the pledges have been counted?
+        options:
+          - { id: count, text: "A list of the pledges and what happened to each one.", correct: true, feedback: "Yes. A count needs items to count and a way of checking each." }
+          - { id: louder, text: "A stronger word than flagrantly.", feedback: "A stronger word would add force, not a single counted case." }
+          - { id: older, text: "An older date for the sentence.", feedback: "Its date does not turn a judgement into a count." }
+        unsure: "If someone says something has been counted, what would you ask to see?"
+        hint: "Think about what a count is made of."
+
+  - id: read
+    title: Judgement and count
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          In 1901 (about 1319 AH, converted) Naoroji wrote, while discussing India's costs, that "every solemn pledge given for equality of British citizenship" was "flagrantly broken". The word "every" is strong. It states his judgement.
+      - type: more
+        title: The passage read
+        text: |
+          Only pages 362 and 363 of the book were read for this course. The rest may hold figures or examples that this course has not seen.
+        source: "w:naoroji-poverty-1901"
+      - type: gloss
+        term: judgement
+      - type: gloss
+        term: evidence
+      - type: text
+        text: |
+          To test a *judgement*, ask what could be counted or compared. First, say which pledge is meant. Then ask who it covered, when, and where. Then look for *evidence*: appointment lists, written rules for entering posts, court records where faith was at issue, and accounts by people on different sides.
+
+          Evidence can support a claim, weaken it or narrow it. For example, it might show that a pledge failed in some posts and years and not in others. We do not know the answer here, because these records have not been opened for this course.
+      - type: text
+        text: |
+          A strong word such as every is a sign to slow down. It can be tested only if you know which pledges are in the group. A reader who has only this passage can say that Naoroji judged the pledges broken. That reader cannot yet say how many, or which ones, or for whom.
+      - type: example
+        title: A worked example
+        setup: "Claim: \"A pledge of equal admission to posts was broken.\""
+        moves:
+          - { label: Name the pledge, text: "The 1858 clause on offices, with its conditions." }
+          - { label: Evidence to seek, text: "Rules for entry, and records of who applied, qualified and was appointed." }
+          - { label: What would weaken it, text: "Records showing qualified people of any creed admitted alike." }
+          - { label: What would narrow it, text: "Unequal treatment found only for some posts or years." }
+      - type: text
+        text: |
+          Asking these questions is not doubting the writer for the sake of it. It is how a strong sentence becomes something a reader can weigh.
+
+  - id: try
+    title: Match evidence to a question
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: How would each finding bear on the claim that equal admission to posts was broken?
+        categories:
+          - { id: support, label: "Would support it" }
+          - { id: weaken, label: "Would weaken it" }
+          - { id: nothing, label: "Would not test it" }
+        items:
+          - { id: i1, text: "A rule that barred qualified people of one creed from a post.", category: support, feedback: "A written bar would go against the promise." }
+          - { id: i2, text: "Records showing qualified people of different creeds appointed on the same terms.", category: weaken, feedback: "This would count against the claim for those posts." }
+          - { id: i3, text: "A poem praising the Queen.", category: nothing, feedback: "Praise does not show who was admitted to posts." }
+          - { id: i4, text: "Letters showing a qualified person refused on grounds of race.", category: support, feedback: "A shown refusal on those grounds would count for the claim in that case." }
+          - { id: i5, text: "A second copy of the Proclamation.", category: nothing, feedback: "It shows the promise again, not what was done." }
+        hint: "Ask: does this tell me how people were actually treated when posts were filled?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up columnist writes: "The town broke its promise that any resident could join the garden club."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which list of things to check would test this best?
+        options:
+          - { id: rules, text: "The promise's exact words, the club's joining rules, and who applied and was accepted or refused.", correct: true, feedback: "Yes. It names the promise and looks at what was done." }
+          - { id: fame, text: "How many readers agree with the columnist, and how often the column was shared.", feedback: "Popularity shows interest. It does not show who was let in." }
+          - { id: copy, text: "A second copy of the column, with the same words in another paper.", feedback: "A repeated sentence is still one claim." }
+        unsure: "What would you need to see to learn what really happened at the club?"
+        hint: "Check the promise itself, then the actions."
+        retry:
+          prompt: "Another one. A made-up speech says, \"The harbour never kept its pledge of equal fees.\" Which list tests it best?"
+          options:
+            - { id: fees, text: "The pledge's words, and the fee records for different traders over several years.", correct: true, feedback: "Yes. It tests the pledge against what traders paid." }
+            - { id: mood, text: "The speaker's tone of voice and how long the applause lasted.", feedback: "Neither shows what fees were charged." }
+            - { id: another, text: "A second speech by the same person saying the same thing.", feedback: "That repeats the claim without testing it." }
+
+recall:
+  - { id: ih-g11.u3.l12.r1, q: "Why is Naoroji's sentence not a count?", a: "It is a judgement in one strong sentence. A count needs named pledges, cases and records." }
+  - { id: ih-g11.u3.l12.r2, q: "Name two kinds of evidence that could test a claim about posts.", a: "For example, rules for entering posts, and records of who qualified and who was appointed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the claim at the top of a page. Below it, list three things you would look for, and beside each write whether it could support, weaken or narrow the claim.

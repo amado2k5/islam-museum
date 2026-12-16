@@ -1,0 +1,134 @@
+id: ih-g11.u5.l19
+unit: ih-g11.u5
+number: 19
+slug: who-was-let-in
+title: Who was let in
+question: Who could be left out of new schools?
+outcome:
+  id: ih-g11.u5.o3
+  can: ask who had access to a school and say what the record does not show
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: access, term: access, plain: "the real chance to get in and take part" }
+  - { id: enrol, term: enrolment, plain: "how many people are signed up to study" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A poster that says everyone
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up poster reads, "Our new hall of learning is open to everyone!" Underneath it says, "Lessons at noon, in the city." A girl who works in the fields all day reads it and frowns.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might "open to everyone" not mean that everyone can come?
+        options:
+          - id: barriers
+            text: Time, place or language can still keep some people away.
+            correct: true
+            feedback: "Yes. Being allowed in is one thing. Being able to come is another."
+          - id: untrue
+            text: A poster that says "everyone" is always telling a lie.
+            feedback: "The words may be sincere. The question is what else a person needs."
+          - id: fine
+            text: If nobody is turned away at the door, nobody is left out.
+            feedback: "Some people never reach the door. Think about noon and the city."
+        unsure: "What would the girl need, apart from permission?"
+        hint: "Ask what a person needs before the door matters."
+
+  - id: read
+    title: What the records show about access
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The museum's record says that entry to the college at Aligarh was never restricted to Muslims. Teaching was in English, except in religious subjects. In 1904 (about 1322 AH, converted) there were 353 boys in the school, 269 students in the college and 36 law students, and Hindus were among those counted.
+
+          The same record says women were admitted to some degrees in 1938 (about 1357 AH, converted).
+      - type: text
+        text: |
+          Gasprinsky's daughter Shefiqa studied at his new-method school. In 1906 (about 1324 AH, converted) he also began a women's magazine.
+
+          These facts tell you something about *access*. They give *enrolment* for one place in one year. They do not tell you the fees, how many poor children came, or how many girls attended the new-method schools. Write what is missing as missing.
+      - type: text
+        text: "Think of access as a set of questions. Can the learner get there? Does the learner understand the language of the lessons? Is there time, and can the family manage without the learner's work? These are questions to ask, not facts about these schools. Where the records give no answer, your best sentence says so plainly. An honest gap is more useful than a confident guess."
+      - type: gloss
+        term: access
+      - type: gloss
+        term: enrol
+      - type: more
+        title: What the museum records say
+        text: "These facts come from Islam Museum records on Aligarh, Ismail Gasprinsky and Shefiqa Gasprinskaya, told in the school's words."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "Someone says, \"The college taught everyone in India.\" Test it."
+        moves:
+          - { label: What is shown, text: "Entry was not limited to Muslims; in 1904 there were hundreds of students." }
+          - { label: What is missing, text: "How many people in India never came, and why." }
+          - { label: Better claim, text: "The college was open beyond one community; the record does not show it reached everyone." }
+
+  - id: try
+    title: Shown or not shown
+    minutes: 5
+    blocks:
+      - type: sort
+        id: shown
+        evidence: guided
+        prompt: Which statements does the reading show, and which are not shown?
+        categories:
+          - { id: yes, label: The reading shows it }
+          - { id: no, label: Not shown }
+        items:
+          - { id: entry, text: "Entry to the college was not restricted to Muslims.", category: yes, feedback: "The record says this." }
+          - { id: english, text: "Teaching was in English, except for religious subjects.", category: yes, feedback: "The record says this." }
+          - { id: poor, text: "Children from poor homes could attend without paying.", category: no, feedback: "The reading gives no information on fees." }
+          - { id: shef, text: "Shefiqa studied at a new-method school.", category: yes, feedback: "The record says so." }
+          - { id: girls, text: "Most girls in Crimea went to new-method schools.", category: no, feedback: "One daughter's schooling does not give a count." }
+        hint: "Find the sentence that states it. If none does, it is not shown."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up report says: "The new music room is open to all pupils. It opens after school on Mondays. Twelve pupils came in the first month."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A reader says, "So every pupil who wanted to could come." What is the best reply?
+        options:
+          - id: unknown
+            text: "The report does not say that; some might not be free after school, and it gives no reasons."
+            correct: true
+            feedback: "Yes. It states a rule and a count, not who was unable to come."
+          - id: twelve
+            text: "Only twelve pupils in the school wanted to come, since twelve did."
+            feedback: "A count of those who came does not show how many wished to."
+          - id: open
+            text: "That is right, because the room is open to all pupils."
+            feedback: "A rule about entry is not proof that each person could get there."
+        unsure: "Which part of the report is a rule and which is a count?"
+        hint: "Ask what the report says about those who did not come."
+        retry:
+          prompt: "Another one. A note says: \"Anyone may join the reading group. It meets in town at dawn.\" What should you ask next?"
+          options:
+            - { id: who, text: "Who cannot be in town at dawn, and do we know whether any stayed away?", correct: true, feedback: "Yes. You ask about barriers without inventing an answer." }
+            - { id: best, text: "Is this reading group better than every other group in town?", feedback: "That ranks groups. It does not ask about access." }
+            - { id: none, text: "Nothing, since anyone may join the group.", feedback: "Permission to join is not the same as being able to." }
+
+recall:
+  - { id: ih-g11.u5.l19.r1, q: "What is the difference between being allowed to enter and having access?", a: "Being allowed is a rule. Access is the real chance to get there and take part." }
+  - { id: ih-g11.u5.l19.r2, q: "Name one thing the records on these schools do not show.", a: "Any of: the fees, how many poor children came, how many girls attended the new-method schools." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a door. Outside it write three things a learner might need besides permission, as questions, not facts. Inside it write two things the records really show about who came in.

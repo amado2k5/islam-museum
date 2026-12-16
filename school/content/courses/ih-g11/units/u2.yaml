@@ -1,0 +1,227 @@
+id: ih-g11.u2
+number: 2
+slug: unit-2
+title: "Algiers: the promise and the report"
+question: "What did the capitulation promise, and what did Tocqueville write?"
+intro: |
+  In 1830 a written agreement made promises about the city of Algiers. In 1847 Alexis de Tocqueville, who supported French rule, reported serious harm in Algeria. In this unit you restate each faithfully, compare them item by item, and say what the comparison cannot prove.
+lessons: [ih-g11.u2.l5, ih-g11.u2.l6, ih-g11.u2.l7, ih-g11.u2.l8]
+likely_error: "Using one report to judge every clause of a promise."
+repair: "Match each claim to its evidence, place and date. Where the report says nothing about a promised thing, say that the question is still open."
+summary_points:
+  - "The 1830 clause says Muslim practice stays free, and that inhabitants' liberty, religion, property, trade and industry shall not be harmed."
+  - "Tocqueville, a supporter of French rule, reported in 1847 that foundations' revenues were taken, schools let fall and seminaries dispersed."
+  - "The two texts meet on some items. On others one of them is silent in what we read."
+  - "The report covers Algeria and one writer's view, so it does not settle every clause for the city."
+key_visual: ih-g11-u2-item-table
+handout:
+  title: Two columns
+  task: |
+    Draw two columns headed "Convention, 5 July 1830" and "Report, 1847". Make rows for religion, property, schools, trade and industry. Fill each box with a short restatement or the words "silent in what I read". Under the table, write one conclusion with its limits of place, time and writer.
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: ih-g11.u2.inv
+  title: The two-column comparison
+  minutes: 30
+  brief: "A fictional museum panel will compare the 1830 promise with the 1847 report. You build the comparison so that each claim stays with its text."
+  steps:
+    - id: meet
+      title: Read both sides
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Convention, 5 July 1830 (about 14 Muharram 1246 AH, converted), for the city of Algiers, in the school's translation: "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
+
+            Report, 1847 (about 1263 AH, converted), by Tocqueville, a French writer who supported French rule, about Algeria: Muslim society had pious foundations for charity and teaching; the French took their revenues, let schools fall and dispersed seminaries.
+        - type: sort
+          id: whose
+          evidence: guided
+          prompt: Which text does each statement come from?
+          categories:
+            - { id: conv, label: "Convention" }
+            - { id: rep, label: "Report" }
+          items:
+            - { id: s1, text: "Trade shall not be harmed.", category: conv, feedback: "Trade is in the clause's list." }
+            - { id: s2, text: "Seminaries were dispersed.", category: rep, feedback: "This is one of Tocqueville's claims." }
+            - { id: s3, text: "Muslim practice shall remain free.", category: conv, feedback: "These are the clause's opening words." }
+            - { id: s4, text: "Revenues of foundations were taken.", category: rep, feedback: "This is one of his claims." }
+          hint: "Notice whether a sentence promises something or reports something."
+    - id: table
+      title: Build the table
+      minutes: 12
+      blocks:
+        - type: teachback
+          id: table
+          prompt: "On paper, make two columns and the rows religion, property, schools, trade and industry. Restate each text in its own column, marking silences."
+          model: |
+            Religion: practice stays free and religion not harmed / foundations and seminaries affected; silent on whether worship was stopped. Property: not to be harmed / foundations' revenues taken. Schools: not named / let fall. Trade and industry: not to be harmed / silent in what I read.
+          criteria:
+            - "Every row has something in both columns, even if it is 'silent'."
+            - "No restatement is wider than its text."
+            - "The report's claims carry Tocqueville's name."
+        - type: figure
+          asset: ih-g11-u2-item-table
+    - id: panel
+      title: Write the panel line
+      minutes: 10
+      blocks:
+        - type: choice
+          id: panel
+          evidence: independent
+          prompt: Which sentence should go on the panel?
+          options:
+            - { id: fair, text: "Tocqueville's 1847 report on Algeria records harm that bears on some 1830 words, but not clause by clause for Algiers.", correct: true, feedback: "Yes. It links the two and says where the link stops." }
+            - { id: all, text: "Tocqueville's 1847 report on Algeria shows that the French broke every word of the 1830 promise in Algiers.", feedback: "The report covers Algeria and, in what we read, does not speak of every promised thing." }
+            - { id: none, text: "Tocqueville's 1847 report on Algeria has no bearing at all on the promise, since its writer supported French rule.", feedback: "His claims about revenues and institutions touch words in the clause, whatever his position." }
+          unsure: "Which sentence both connects the texts and marks a limit?"
+          hint: "Test each sentence against the rows of your table."
+          retry:
+            prompt: "Another one. A visitor writes, 'Trade is not mentioned in the report lines, so trade was not harmed.' What should the panel say?"
+            options:
+              - { id: open, text: "The lines read are silent on trade, so this comparison leaves it open.", correct: true, feedback: "Yes. Silence is not evidence that all was well." }
+              - { id: safe, text: "Agreed: a critic would have mentioned trade if it had been harmed.", feedback: "That guesses at what a writer would include." }
+              - { id: harm, text: "Trade was harmed too, since other promised things are said to be.", feedback: "Claims about other things do not carry over to trade." }
+  product: "A two-column comparison with silences marked, and one qualified sentence."
+  self_check:
+    - "Each column keeps to its own text."
+    - "I marked where a text is silent."
+    - "My sentence names Tocqueville and his position or the report's place."
+    - "My sentence says where the evidence stops."
+  paper: "Copy the two source summaries from the first step, then draw the table and write the sentence. The handout sets out the same task."
+checks:
+  a:
+    id: ih-g11.u2.ca
+    title: Check A
+    items:
+      - id: ih-g11.u2.ca.1
+        goal: ih-g11.u2.o2
+        kind: recall
+        rationale: "Recall of Tocqueville's position from lesson 6."
+        type: choice
+        prompt: "What was Tocqueville's position when he wrote about Algeria in 1847?"
+        options:
+          - { id: sup, text: "A French writer who supported French rule, reporting to a commission.", correct: true, feedback: "Yes. His criticism comes from someone who supported French rule." }
+          - { id: opp, text: "A French writer who wanted French rule ended, writing to the Dey.", feedback: "He supported French rule, and he reported to a parliamentary commission." }
+          - { id: off, text: "An official of the Dey who had signed the agreement of 1830.", feedback: "He was a French writer reporting in 1847, not a signer for the Dey." }
+        unsure: "Whom was he reporting to, and did he support French rule?"
+        hint: "Think about his nationality, his view and his audience."
+      - id: ih-g11.u2.ca.2
+        goal: ih-g11.u2.o4
+        kind: meaning
+        rationale: "Meaning of a qualified claim, from lesson 8."
+        type: choice
+        prompt: "What makes a claim qualified?"
+        options:
+          - { id: how, text: "It says how far it goes and on whose word it rests.", correct: true, feedback: "Yes. The reader can see the support and the limit." }
+          - { id: expert, text: "It was written by a person who holds a high post.", feedback: "A writer's post does not set the limits of a claim." }
+          - { id: strong, text: "It is stated firmly and leaves no room for doubt.", feedback: "Firm wording can hide the limits. A qualified claim shows them." }
+        unsure: "Think about the sentence about Algeria and Algiers in lesson 8."
+        hint: "What extra information does such a claim carry?"
+      - id: ih-g11.u2.ca.3
+        goal: ih-g11.u2.o3
+        kind: source
+        show: "q:5:8"
+        rationale: "Using the verse from lesson 7 when reporting two sides."
+        type: choice
+        prompt: "Qur'an 5:8 speaks of hatred of a people and dealing justly. A pupil strongly dislikes one writer while comparing two texts. Which action fits the verse's idea?"
+        options:
+          - { id: fair, text: "Report that writer's words accurately, like the other text's.", correct: true, feedback: "Yes. The verse says that hatred must not lead to unjust dealing." }
+          - { id: cut, text: "Leave out the parts where that writer may have a point.", feedback: "Dropping them lets dislike shape the report unfairly." }
+          - { id: flip, text: "Make the other text sound stronger, to balance the dislike.", feedback: "Strengthening the other side also bends the account. Fairness keeps both as they are." }
+        unsure: "What does the verse say hatred must not make you do?"
+        hint: "Read the part about hatred, then the words that follow."
+      - id: ih-g11.u2.ca.4
+        goal: ih-g11.u2.o1
+        kind: apply
+        rationale: "Restating a clause faithfully, from lesson 5."
+        type: choice
+        prompt: "A fictional clause says: 'The teachers' houses and gardens shall not be harmed.' Which restatement is faithful?"
+        options:
+          - { id: two, text: "No harm is to come to the houses or gardens of the teachers.", correct: true, feedback: "Yes. The same owners, the same two things, the same protection." }
+          - { id: house, text: "No harm is to come to the houses of the teachers.", feedback: "The gardens have been dropped." }
+          - { id: all, text: "No harm is to come to the houses or gardens of the town.", feedback: "The teachers' property has become everyone's in the town." }
+        unsure: "Check who owns the things and how many things there are."
+        hint: "Compare each noun with the original."
+      - id: ih-g11.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: one report does not judge every clause."
+        type: sort
+        prompt: "A fictional pledge protects bridges and mills. A later writer reports only that a bridge tax was misused. Sort the conclusions."
+        categories:
+          - { id: yes, label: "Follows" }
+          - { id: no, label: "Does not follow" }
+        items:
+          - { id: c1, text: "There is a claim to check that concerns the bridges.", category: yes, feedback: "The report speaks about a bridge matter." }
+          - { id: c2, text: "The mills were harmed as well.", category: no, feedback: "The writer says nothing about mills." }
+          - { id: c3, text: "The mills were certainly left alone.", category: no, feedback: "Silence does not show safety." }
+          - { id: c4, text: "The report does not settle the question of the mills.", category: yes, feedback: "Nothing in it speaks to them." }
+        hint: "Take bridges and mills separately."
+  b:
+    id: ih-g11.u2.cb
+    title: Check B
+    items:
+      - id: ih-g11.u2.cb.1
+        goal: ih-g11.u2.o1
+        kind: recall
+        rationale: "Recall of the clause's list, from lesson 5."
+        type: choice
+        prompt: "Which list matches what the 1830 clause says shall not be harmed for inhabitants?"
+        options:
+          - { id: list, text: "Liberty, religion, property, trade and industry.", correct: true, feedback: "Yes. These are the five things named." }
+          - { id: schools, text: "Schools, religion, property, farms and industry.", feedback: "Schools and farms are not named in the clause." }
+          - { id: law, text: "Liberty, law courts, property, trade and taxes.", feedback: "Law courts and taxes are not in the quoted words." }
+        unsure: "Picture the sentence in the school's translation."
+        hint: "There are five things; test each word."
+      - id: ih-g11.u2.cb.2
+        goal: ih-g11.u2.o3
+        kind: meaning
+        rationale: "Meaning of silence in a comparison, from lesson 7."
+        type: choice
+        prompt: "In a comparison, what does it mean that a text is silent on an item?"
+        options:
+          - { id: open, text: "It, or the part read, does not speak about it, so it stays open from that text.", correct: true, feedback: "Yes. Silence is neither a yes nor a no." }
+          - { id: fine, text: "Nothing went wrong with that item, or the writer would have said.", feedback: "That turns silence into a report of good news." }
+          - { id: hide, text: "The writer must be hiding something that happened to that item.", feedback: "That guesses at a motive. Silence alone does not show it." }
+        unsure: "Think about trade and industry in the comparison."
+        hint: "Is silence an answer?"
+      - id: ih-g11.u2.cb.3
+        goal: ih-g11.u2.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Using the verse from lesson 8 to hold a conclusion within what is known."
+        type: choice
+        prompt: "Qur'an 17:36 speaks of not following what one has no knowledge of. A pupil has read only a report about a whole region. Which statement keeps to that idea?"
+        options:
+          - { id: reg, text: "This writer reports this about the region; I have not seen evidence for each town.", correct: true, feedback: "Yes. It says what is known and admits what is not." }
+          - { id: town, text: "What is said of the region is surely true of my chosen town as well.", feedback: "The pupil has no knowledge of that town from this report." }
+          - { id: false, text: "Since I cannot check each town, the report about the region is false.", feedback: "Not being able to check is not knowing that it is false." }
+        unsure: "Which statement claims only what the pupil has read?"
+        hint: "Ask what the pupil actually has knowledge of."
+      - id: ih-g11.u2.cb.4
+        goal: ih-g11.u2.o2
+        kind: apply
+        rationale: "Attributing claims with position, from lesson 6."
+        type: choice
+        prompt: "A fictional minister who backs a new canal writes that it has spoiled some fields. Which summary is accurate?"
+        options:
+          - { id: ok, text: "A minister who backs the canal says it has spoiled some fields.", correct: true, feedback: "Yes. Writer, position and size of the claim are kept." }
+          - { id: against, text: "A minister who is against the canal says it has spoiled some fields.", feedback: "The position has been reversed." }
+          - { id: fact, text: "It is proven that the canal has spoiled all the fields around it.", feedback: "'Some' has become 'all', and one claim has become proof." }
+        unsure: "Keep who, what view, and how much."
+        hint: "Check position and size."
+      - id: ih-g11.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A fictional charter makes three promises to a harbour town. A later traveller reports a wrong concerning one of them, in the province as a whole. What can be said?"
+        options:
+          - { id: one, text: "There is a claim to check on one promise; the town and the other two remain open.", correct: true, feedback: "Yes. The claim is matched to one item and its wider place is noted." }
+          - { id: three, text: "All three promises were broken in the town, since the traveller found a wrong.", feedback: "One reported wrong, in a wider area, cannot settle three promises in one town." }
+          - { id: town, text: "The one promise was surely broken in the town, though the other two are open.", feedback: "The report is about the province. It does not show what happened in this town." }
+        unsure: "Check both the item and the place."
+        hint: "Two limits apply here. What are they?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,319 @@
+id: ih-g11.u8
+number: 8
+slug: unit-8
+title: A document and a later account
+question: Can you compare two sources and defend a limited conclusion?
+intro: This unit gathers the course into one piece of work. You choose a pair, fill source cards, lay claims, evidence and silences side by side, write a limited conclusion and revise it. It leads to your final demonstration.
+lessons:
+- ih-g11.u8.l29
+- ih-g11.u8.l30
+- ih-g11.u8.l31
+- ih-g11.u8.l32
+likely_error: Using one later account to judge every clause of a document.
+repair: Match each claim to its evidence, place and date, and say which clauses the account does not speak about.
+summary_points:
+- Choose a document and a later account that speak about the same matter, and record who made each, when and why.
+- Set claims, evidence and silences side by side; a silence is not proof either way.
+- A limited conclusion names its place, time and writer and says what it does not show.
+- Revise by checking conditions and quotations against the source.
+key_visual: ih-g11-u8-claim-steps
+handout:
+  title: My contrast page
+  task: 'Fold a sheet into three parts: Document, Account, Conclusion. Fill each with names, dates and purposes. Write one limited conclusion and underline the limit. Then change one sentence after checking it.'
+  needs: Paper and a pen.
+investigation:
+  id: ih-g11.u8.inv
+  title: Your contrast card
+  minutes: 30
+  brief: Choose a pair, lay it out and write one conclusion you can defend. This is practice for the final demonstration.
+  steps:
+  - id: pair
+    title: Choose a pair
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Pair one: the convention of Algiers, 1830, and Tocqueville''s report, 1847. Pair two: the 1858 Proclamation and Naoroji, 1901. The sources'' words are below.'
+    - type: text
+      text: '1830, school''s translation: "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed." Tocqueville, a supporter of French rule, reports in 1847 that the French took the revenues of charitable and teaching foundations and let schools fall in Algeria.'
+    - type: text
+      text: '1858: none should be "molested or disquieted, by reason of their religious faith or observances", all alike enjoy "the equal and impartial protection of the law", and, so far as may be, qualified subjects of any race or creed be admitted to offices. Naoroji, 1901: "every solemn pledge given for equality of British citizenship" was being "flagrantly broken".'
+    - type: more
+      title: The first pair
+      source: w:capitulation-algiers-1830
+      text: The convention concerns the city of Algiers.
+    - type: more
+      title: The report
+      source: w:tocqueville-rapport-1847
+      text: The report covers Algeria.
+    - type: more
+      title: The Proclamation
+      source: w:proclamation-1858
+      text: Read online; no printed original was seen.
+    - type: more
+      title: Naoroji
+      source: w:naoroji-poverty-1901
+      text: Pages 362 and 363 were read; one writer arguing a case.
+    - type: choice
+      id: pair-check
+      evidence: guided
+      prompt: Which note belongs on the source card for the report of 1847?
+      options:
+      - id: pos
+        text: Written by a supporter of French rule, about Algeria.
+        correct: true
+        feedback: Yes. Position and reach belong on the card.
+      - id: dey
+        text: Written by the Dey, about the city of Algiers.
+        feedback: The Dey was a party to the 1830 convention, not the writer of the report.
+      - id: india
+        text: Written about India's costs.
+        feedback: That is Naoroji.
+      unsure: Ask who made the text and about where.
+      hint: Look back at the sentence that introduces the writer.
+  - id: lay
+    title: Lay it side by side
+    minutes: 10
+    blocks:
+    - type: teachback
+      id: lay-out
+      prompt: 'On paper, make three columns for your pair: claim, evidence, silence. Fill at least two rows.'
+      model: 'Row: property. Claim in 1830: property would not be harmed. Claim in 1847: revenues of foundations were taken. Evidence shown here: the report itself. Silence: what happened to other property in the city.'
+      criteria:
+      - Each row names the matter.
+      - Claims are retold without adding.
+      - At least one silence is marked.
+  - id: write
+    title: Write and check
+    minutes: 12
+    blocks:
+    - type: teachback
+      id: conclude
+      prompt: Write one limited conclusion, then check it and change one thing.
+      model: Tocqueville, a supporter of French rule, reported in 1847 that revenues of charitable and teaching foundations in Algeria had been taken, which suggests they were not left alone; it cannot show that every clause of 1830 was broken in the city of Algiers.
+      criteria:
+      - It names writer, date and place.
+      - It says only what the sources carry.
+      - It states what it cannot show.
+  product: A three-column page with one checked conclusion.
+  self_check:
+  - My pair speaks about the same matter.
+  - Quotations have no added words.
+  - My conclusion names a place, a date and a writer.
+  - It says what the sources do not show.
+  paper: Everything can be done on one folded sheet. Keep it for the final demonstration.
+checks:
+  a:
+    id: ih-g11.u8.ca
+    title: Check A
+    items:
+    - id: ih-g11.u8.ca.1
+      goal: ih-g11.u8.o1
+      kind: recall
+      rationale: Recall of who made the two texts of lesson 29.
+      type: choice
+      prompt: Who wrote the 1847 report used in this unit?
+      options:
+      - id: toc
+        text: Alexis de Tocqueville, a French writer who supported French rule.
+        correct: true
+        feedback: Yes. His position is part of the source card.
+      - id: dey
+        text: The Dey of Algiers.
+        feedback: The Dey belongs to the 1830 convention.
+      - id: nao
+        text: Dadabhai Naoroji.
+        feedback: Naoroji wrote about India in 1901.
+      unsure: Think of the report about Algerian affairs.
+      hint: Which writer reported to a parliamentary commission?
+    - id: ih-g11.u8.ca.2
+      goal: ih-g11.u8.o2
+      kind: meaning
+      rationale: Meaning of silence, lesson 30.
+      type: choice
+      prompt: In a comparison, what is a silence?
+      options:
+      - id: not
+        text: Something a text does not speak about.
+        correct: true
+        feedback: Yes. It is a gap to mark, not an answer.
+      - id: agree
+        text: A point on which both texts agree.
+        feedback: Agreement needs both texts to say something.
+      - id: lie
+        text: A claim that is false.
+        feedback: Leaving something out is not the same as saying something false.
+      unsure: What is in a gap?
+      hint: Is anything written in it?
+    - id: ih-g11.u8.ca.3
+      goal: ih-g11.u8.o3
+      kind: source
+      rationale: Reading 49:6 for what it says, linked to not treating a report as settled.
+      type: choice
+      prompt: What does the verse tell believers to do when a wrongdoer brings them news?
+      options:
+      - id: ver
+        text: Verify it, so that they do not harm people in ignorance and then regret it.
+        correct: true
+        feedback: Yes. It gives the step and its reason.
+      - id: repeat
+        text: Pass it on quickly, then check.
+        feedback: The verse puts checking before the harm it names.
+      - id: judge
+        text: Decide the news is false without looking.
+        feedback: The verse says to verify it.
+      unsure: Read the verse shown with the question.
+      hint: Which verb follows the condition about news?
+      show: q:49:6
+    - id: ih-g11.u8.ca.4
+      goal: ih-g11.u8.o4
+      kind: apply
+      rationale: Applying the revision check of lesson 32.
+      type: choice
+      prompt: A made-up rule says, "Traders may use the hall when it is free." A pupil writes, "Traders can use the hall any time." What should be changed?
+      options:
+      - id: free
+        text: Add that they may use it only when it is free.
+        correct: true
+        feedback: Yes. The condition was dropped.
+      - id: none
+        text: Nothing, since the pupil's sentence is shorter.
+        feedback: Shorter is not faithful if it drops a condition.
+      - id: all
+        text: Say that everyone may use the hall.
+        feedback: That widens the rule further.
+      unsure: Read the rule and the summary side by side.
+      hint: Which words are missing from the pupil's version?
+    - id: ih-g11.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at using one account to judge every clause.
+      type: choice
+      prompt: 'A made-up charter of 1900 has three clauses: on schools, roads and markets. A later account speaks only of schools. What can the account support?'
+      options:
+      - id: schools
+        text: A question about the schools clause, with its place and date; not the other two.
+        correct: true
+        feedback: Yes. One account reaches only what it speaks about.
+      - id: all
+        text: That all three clauses were broken.
+        feedback: The account says nothing about roads or markets.
+      - id: kept
+        text: That the roads and markets clauses were kept.
+        feedback: Silence does not show a promise was kept.
+      unsure: Which clauses does the account speak about?
+      hint: Match each clause to a sentence in the account.
+  b:
+    id: ih-g11.u8.cb
+    title: Check B
+    items:
+    - id: ih-g11.u8.cb.1
+      goal: ih-g11.u8.o2
+      kind: recall
+      rationale: Recall of the Proclamation words from lesson 30.
+      type: choice
+      prompt: What did the 1858 Proclamation say all alike should enjoy?
+      options:
+      - id: law
+        text: The equal and impartial protection of the law.
+        correct: true
+        feedback: Yes. These are its words.
+      - id: office
+        text: An office in the service, whoever they were.
+        feedback: Offices were spoken of so far as may be and for qualified people.
+      - id: pay
+        text: The same pay for the same work.
+        feedback: The lesson gives no words about pay.
+      unsure: Think of the words after all alike.
+      hint: What does the sentence about faith end with?
+    - id: ih-g11.u8.cb.2
+      goal: ih-g11.u8.o3
+      kind: meaning
+      rationale: Meaning of qualify, lesson 31.
+      type: choice
+      prompt: What does it mean to qualify a claim?
+      options:
+      - id: far
+        text: To add words that show how far it goes.
+        correct: true
+        feedback: Yes. It keeps a claim within its evidence.
+      - id: prove
+        text: To prove it beyond any doubt.
+        feedback: Qualifying shows the reach of a claim; it does not prove it.
+      - id: remove
+        text: To delete it completely.
+        feedback: A qualified claim is still made.
+      unsure: Think of words such as "in Algeria" or "by 1847".
+      hint: Do those words widen or narrow a sentence?
+    - id: ih-g11.u8.cb.3
+      goal: ih-g11.u8.o1
+      kind: source
+      rationale: Reading 17:36 for what it says, linked to naming what you know about a source.
+      type: choice
+      prompt: What does the verse say about following what you have no knowledge of?
+      options:
+      - id: not
+        text: Do not follow it; hearing, sight and heart will be asked about.
+        correct: true
+        feedback: Yes. It keeps both parts.
+      - id: some
+        text: Follow it if a friend says so.
+        feedback: The verse says not to follow what you have no knowledge of.
+      - id: eyes
+        text: Only the eyes will be asked about.
+        feedback: The verse names hearing, sight and heart.
+      unsure: Read the whole verse.
+      hint: Which three are named?
+      show: q:17:36
+    - id: ih-g11.u8.cb.4
+      goal: ih-g11.u8.o4
+      kind: apply
+      rationale: 'Applying the checklist of lesson 32: keeping what a source says and fixing what it does not show.'
+      type: sort
+      prompt: A made-up note of 1910 says "the clinic is open on Mondays". Sort the parts of a pupil's summary.
+      categories:
+      - id: keep
+        label: 'Keep: the note says it'
+      - id: fix
+        label: 'Fix: the note does not show it'
+      items:
+      - id: s1
+        text: The note is from 1910.
+        category: keep
+        feedback: The note is dated 1910.
+      - id: s2
+        text: The clinic is open on Mondays, the note says.
+        category: keep
+        feedback: This repeats the note.
+      - id: s3
+        text: Many people came every Monday.
+        category: fix
+        feedback: The note says nothing about who came.
+      - id: s4
+        text: The clinic stayed open for years.
+        category: fix
+        feedback: A note cannot show what happened later.
+      hint: Which parts can you point to in the note?
+    - id: ih-g11.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: one account and a promise, with a limit on place and time.'
+      type: choice
+      prompt: A made-up 1920 promise covers a whole province. A 1935 account reports one town's school closed. Which conclusion fits?
+      options:
+      - id: town
+        text: The account reports a closed school in one town by 1935; it does not show what happened elsewhere.
+        correct: true
+        feedback: Yes. It holds to the place and date.
+      - id: prov
+        text: Every school in the province was closed.
+        feedback: One town is not the province.
+      - id: 'false'
+        text: The promise was never made.
+        feedback: The account does not say that.
+      unsure: How far does the account reach?
+      hint: Compare the size of the promise with the size of the report.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

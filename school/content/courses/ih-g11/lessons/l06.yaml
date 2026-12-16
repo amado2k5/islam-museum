@@ -1,0 +1,126 @@
+id: ih-g11.u2.l6
+unit: ih-g11.u2
+number: 6
+slug: the-report-of-1847
+title: What Tocqueville reported
+question: "What did Tocqueville report?"
+outcome:
+  id: ih-g11.u2.o2
+  can: restate Tocqueville's claims with his name, date and position attached
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "a statement that someone puts forward as true" }
+  - { id: position, term: position, plain: "where a writer stands, such as what they support or what job they are doing" }
+  - { id: foundation, term: pious foundation, plain: "property set aside so that its income pays for a good cause" }
+sources: ["w:tocqueville-rapport-1847"]
+
+steps:
+  - id: open
+    title: A critic from which side?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional pupil reads a harsh sentence about French rule in Algeria and says, "The writer must have been against French rule."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the pupil do with that idea?
+        options:
+          - { id: check, text: "Find out who the writer was and what he supported before deciding.", correct: true, feedback: "Yes. A writer can criticise how something is done while still supporting it." }
+          - { id: agree, text: "Accept it, since nobody criticises something that they support.", feedback: "People often criticise what they support, for example to argue that it should be done differently." }
+          - { id: drop, text: "Ignore the sentence, since a harsh sentence is probably exaggerated.", feedback: "Harsh words are not by that alone false. They need checking like any claim." }
+        unsure: "Can you criticise the way something is run and still want it to go on?"
+        hint: "Think about what you would need to know about the writer."
+
+  - id: read
+    title: His claims
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Alexis de Tocqueville was a French writer. He supported French rule. In 1847 (about 1263 AH, converted) he reported to a commission of the French parliament. That is his *position*.
+
+      - type: text
+        text: |
+          Knowing his position helps you read him. A writer who supports French rule and still reports harm is not simply attacking the side he belongs to. It is still his own account, and his claims need checking like any others.
+
+          His report makes these *claims*. Algerian Muslim society had *pious foundations* that paid for charity and teaching. The French took the revenues of these foundations. They let schools fall and dispersed seminaries, which are places of higher religious study.
+
+          Then comes a judgement. In the school's translation from French: "we have made Muslim society much more wretched, more disordered, more ignorant and more barbarous than it was before it knew us."
+
+          He also calls the earlier civilisation backward. That is his view, not this course's.
+
+          When you pass on what he says, keep his name with it. Then a reader knows whose words they are and can weigh them.
+      - type: gloss
+        term: position
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: foundation
+      - type: example
+        title: A worked example
+        setup: "Turn a bare sentence into an attributed one."
+        moves:
+          - { label: Bare, text: "Schools were allowed to fall." }
+          - { label: Attributed, text: "Tocqueville, a supporter of French rule, reported in 1847 that the French let schools fall." }
+          - { label: What changed, text: "The reader now knows who says it, when and from what position." }
+      - type: more
+        title: What was read
+        source: "w:tocqueville-rapport-1847"
+        text: |
+          The course read the first part of the report in an online copy of the collected works. The printed volume was not seen.
+
+  - id: try
+    title: Claim or addition
+    minutes: 5
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Is each sentence part of what this lesson reports from Tocqueville, or an addition?
+        categories:
+          - { id: his, label: "He reports this" }
+          - { id: not, label: "Added by someone else" }
+        items:
+          - { id: i1, text: "The French took the revenues of pious foundations.", category: his, feedback: "This is one of his claims." }
+          - { id: i2, text: "Seminaries were dispersed.", category: his, feedback: "He says this along with the fall of schools." }
+          - { id: i3, text: "Every Algerian child stopped learning to read.", category: not, feedback: "He says schools were let fall. He does not say this about every child." }
+          - { id: i4, text: "French rule should therefore end.", category: not, feedback: "He supported French rule. This conclusion is not his." }
+        hint: "Compare each sentence with the claims in the reading, word by word."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          In a fictional city, Inspector Daro helped to plan a new water system and still supports it. In her report she writes that the old neighbourhood wells have been badly neglected since the work began.
+      - type: choice
+        id: daro
+        evidence: independent
+        prompt: Which summary is most accurate?
+        options:
+          - { id: attr, text: "Daro, who supports the new system, reports that the old wells have been badly neglected.", correct: true, feedback: "Yes. The claim, the claimer and her position are all there." }
+          - { id: opp, text: "Daro, who opposes the new system, reports that the old wells have been badly neglected.", feedback: "The story says she helped to plan it and still supports it. A complaint does not reverse that." }
+          - { id: bare, text: "It is settled that the new system has destroyed all the old wells in the city.", feedback: "Her name has gone, 'neglected' has become 'destroyed', and one report has become a settled matter." }
+        unsure: "Keep three things: who, what she supports, what she says."
+        hint: "Did the summary keep the writer's position and the strength of her words?"
+        retry:
+          prompt: "Another one. A fictional supporter of a new road writes that it has made one village harder to reach. Which summary is accurate?"
+          options:
+            - { id: ok, text: "A supporter of the road reports that one village became harder to reach.", correct: true, feedback: "Yes. Position, claim and size of the claim are unchanged." }
+            - { id: big, text: "A supporter of the road reports that it cut off every village in the area.", feedback: "One village harder to reach has grown into every village cut off." }
+            - { id: foe, text: "An opponent of the road reports that one village became harder to reach.", feedback: "The writer is described as a supporter. Criticising one result does not change that." }
+
+recall:
+  - { id: ih-g11.u2.l6.r1, q: "Who was Tocqueville and what was he doing in 1847?", a: "A French writer who supported French rule, reporting to a parliamentary commission." }
+  - { id: ih-g11.u2.l6.r2, q: "What did he report about pious foundations and schools?", a: "That the French took the foundations' revenues, let schools fall and dispersed seminaries." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three of Tocqueville's claims as three sentences that each begin with his name. Then write one line about his position. Finally, underline the sentence in your list that is a judgement rather than a report of an act.

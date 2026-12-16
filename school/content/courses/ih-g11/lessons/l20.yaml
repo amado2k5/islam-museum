@@ -1,0 +1,135 @@
+id: ih-g11.u5.l20
+unit: ih-g11.u5
+number: 20
+slug: comparing-two-projects
+title: Comparing two projects
+question: How do you compare two educational projects?
+outcome:
+  id: ih-g11.u5.o4
+  can: compare two educational projects by aim, means and place without ranking them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: aim, term: aim, plain: "what someone set out to do" }
+  - { id: means, term: means, plain: "the tools and steps used to reach an aim" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Which was better
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Jonas writes, "The college was the better project, because a college is bigger than a school method." Leyla answers, "Bigger than what? Better for what?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Jonas do first?
+        options:
+          - id: headings
+            text: Choose the same questions to ask of both projects.
+            correct: true
+            feedback: "Yes. Shared headings let you see how they differ before anyone judges."
+          - id: size
+            text: Count which of the two had more students and stop there.
+            feedback: "A count may help, but not every project has one, and size is only one heading."
+          - id: fav
+            text: Say which one he likes and find facts that support it.
+            feedback: "That starts from the answer. Facts that do not fit may be left out."
+        unsure: "What would make a comparison fair to both sides?"
+        hint: "Think about what is asked of each project."
+
+  - id: read
+    title: Three headings
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Use three headings: *aim*, *means* and place.
+
+          Sir Sayyid's college at Aligarh, in northern India, was meant to bring up-to-date European schooling to a largely Muslim public. It began in the 1870s. Teaching was in English, except in religious subjects.
+
+          Gasprinsky, a Crimean Tatar in the Russian Empire, held that Muslim communities could only modernise through education. His method taught children to read in their mother tongue, and from 1883 (1300 AH, converted) his newspaper carried ideas to readers.
+      - type: text
+        text: "Also ask what counts as a result. A project might aim at exam passes, reading for daily life, or a place for people to debate. If you do not know the aim, you cannot say whether it succeeded. These records tell you what each man set out to do and what he started. They do not give a measured result for either, so your comparison should stop at differences in aim, means and place."
+      - type: gloss
+        term: aim
+      - type: gloss
+        term: means
+      - type: text
+        text: "Notice two different choices of language: English at the college, the mother tongue in the new method. A difference in means is not a score. To rank them you would need to say what you are ranking by, and have evidence for it."
+      - type: more
+        title: What the museum records say
+        text: "These facts come from Islam Museum records on Aligarh and on Ismail Gasprinsky, told in the school's words. The college's aim is as one record reports a reference work's description of it."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "Compare the two by language."
+        moves:
+          - { label: College, text: "English, except for religious subjects." }
+          - { label: New method, text: "Reading in the children's mother tongue." }
+          - { label: Careful claim, text: "They made different choices about the language of learning. This does not show which helped more." }
+
+  - id: try
+    title: Under which heading
+    minutes: 5
+    blocks:
+      - type: sort
+        id: headings
+        evidence: guided
+        prompt: Put each detail under aim, means or place.
+        categories:
+          - { id: aim, label: Aim }
+          - { id: means, label: Means }
+          - { id: place, label: Place }
+        items:
+          - { id: modern, text: "To modernise through education", category: aim, feedback: "This is what the work was for." }
+          - { id: school, text: "To bring up-to-date European schooling to a largely Muslim public", category: aim, feedback: "This states a goal." }
+          - { id: news, text: "A newspaper", category: means, feedback: "A newspaper is a tool." }
+          - { id: english, text: "Teaching in English", category: means, feedback: "It is a way of carrying out the teaching." }
+          - { id: aligarh, text: "Aligarh in northern India", category: place, feedback: "This is where the college stood." }
+          - { id: crimea, text: "Crimea, in the Russian Empire", category: place, feedback: "This is where Gasprinsky worked." }
+        hint: "Ask: what for, with what, or where?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Made-up projects. A: a boat that carries books to villages along a river, to help people read. B: a night class in a market town, to help people read.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence compares them carefully?
+        options:
+          - id: fair
+            text: "Both aim at reading; A takes books out, B brings learners in, and nothing here shows which works better."
+            correct: true
+            feedback: "Yes. It names a shared aim, a difference in means and the limit."
+          - id: rank
+            text: "A is better, because it goes to people and B makes them come."
+            feedback: "That may matter to some learners, but no result is given."
+          - id: same
+            text: "They are the same project, because both help people read."
+            feedback: "A shared aim does not make the means or places the same."
+        unsure: "Which part is shared, and which part differs?"
+        hint: "Look for a sentence that keeps aim and means apart."
+        retry:
+          prompt: "Another one. C: a radio talk about health. D: a printed leaflet about health. What is a careful sentence?"
+          options:
+            - { id: two, text: "They share a topic; one is heard and one is read, and reach is not shown.", correct: true, feedback: "Yes. Same topic, different means, and a stated limit." }
+            - { id: radio, text: "The radio talk reaches more people, since sound travels further.", feedback: "No figure is given for who heard or read." }
+            - { id: skip, text: "They cannot be compared, because one is heard and one is read.", feedback: "Different means can still be compared under shared headings." }
+
+recall:
+  - { id: ih-g11.u5.l20.r1, q: "What three headings help compare two educational projects?", a: "Aim, means and place." }
+  - { id: ih-g11.u5.l20.r2, q: "Why is a difference in means not a ranking?", a: "A ranking needs a stated measure and evidence for it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with rows for aim, means and place, and columns for Sir Sayyid and Gasprinsky. Fill the six boxes from memory and check them. Under the table write one sentence on a difference and one on what you cannot tell.

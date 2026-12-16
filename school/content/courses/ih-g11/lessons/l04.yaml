@@ -1,0 +1,126 @@
+id: ih-g11.u1.l4
+unit: ih-g11.u1
+number: 4
+slug: writing-dates-honestly
+title: Writing a date honestly
+question: "How do you write a date honestly?"
+outcome:
+  id: ih-g11.u1.o4
+  can: write a date with its Hijri conversion, mark the conversion and report a disagreement between sources
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: converted, term: converted date, plain: "a date worked out from one calendar into another" }
+  - { id: ce, term: CE, plain: "the Common Era, the year count of the widely used modern calendar" }
+  - { id: ah, term: AH, plain: "a year of the Hijri calendar, counted from the Hijrah" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two numbers for one birth
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A museum record about Abd al-Qadir al-Jaza'iri, who led resistance to French rule in Algeria, gives his birth year as 1807. It also notes that another reference work gives 6 September 1808.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should a careful writer do with the two dates?
+        options:
+          - { id: both, text: "Give both and say where each one is found.", correct: true, feedback: "Yes. The reader can then see that there is a difference and where it comes from." }
+          - { id: middle, text: "Choose a day halfway between them, to be fair to both.", feedback: "No source gives such a day. A halfway date would be made up." }
+          - { id: newest, text: "Keep only the date with a day and month, since detail proves it.", feedback: "A full day is more detailed, but detail alone does not show it is right." }
+        unsure: "Which choice adds nothing that no source says?"
+        hint: "Ask what a reader would need in order to check the dates."
+
+  - id: read
+    title: Mark what you worked out
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          This course writes the *CE* year first and the Hijri year, marked *AH*, in brackets. Hijri years count from the Hijrah, Prophet Muhammad's move to Madinah.
+
+          The two calendars have years of different lengths, so one CE year usually falls across parts of two Hijri years. When we turn a year from one calendar into the other, the result is a *converted date*. We mark it, and we write "about" when only the year is known.
+
+      - type: text
+        text: |
+          The marking is a kind of honesty. A reader can see which number was read in a source and which was worked out by calculation. A worked-out year may be one out, because the day is not known.
+
+          So we write: Abd al-Qadir surrendered in 1847 (about 1263 AH, converted). He died in Damascus in 1883 (about 1300 AH, converted).
+
+          For his birth we report both: 1807 (about 1222 AH, converted) in the museum record, and 6 September 1808 (about 1223 AH, converted) in the other reference work.
+
+          We do not choose between them here, because nothing shown to us settles which is right. We say who gives which.
+      - type: gloss
+        term: ce
+      - type: gloss
+        term: ah
+      - type: gloss
+        term: converted
+      - type: example
+        title: A worked example
+        setup: "You know only that an agreement belongs to the CE year 1830."
+        moves:
+          - { label: CE first, text: "1830" }
+          - { label: Add the conversion, text: "(about 1246 AH, converted)" }
+          - { label: Why about, text: "A year alone does not tell us which day, so it could fall in either of two Hijri years." }
+      - type: more
+        title: What the record says about its own dates
+        source: "w:museum-records"
+        text: |
+          The museum record marks Abd al-Qadir's birth and death dates as converted or derived. It keeps its first birth year and records the other work's day beside it.
+
+  - id: try
+    title: Put the dates in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: line
+        evidence: guided
+        prompt: "Order these four. Clues: the Algiers agreement is 1830; Abd al-Qadir was born before it; he surrendered in 1847; he died in 1883."
+        items:
+          - { id: died, text: "Abd al-Qadir dies in Damascus." }
+          - { id: born, text: "Abd al-Qadir is born." }
+          - { id: surrender, text: "Abd al-Qadir surrenders." }
+          - { id: agreement, text: "The Algiers agreement is made." }
+        orders:
+          - [born, agreement, surrender, died]
+        why: "Both reported birth years, 1807 and 1808, come before 1830. The surrender of 1847 follows the agreement, and the death in 1883 comes last. The disagreement about the birth year does not change the order."
+        hint: "Put a year beside each line first."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          Libya's king, Idris, was proclaimed on 24 December 1951. A fictional pupil wants to add a Hijri year. A table gives 1951 as about 1371 AH.
+      - type: choice
+        id: libya
+        evidence: independent
+        prompt: Which way of writing it is most honest?
+        options:
+          - { id: marked, text: "24 December 1951 (about 1371 AH, converted from the year)", correct: true, feedback: "Yes. The CE day is kept, and the Hijri year is shown as approximate and worked out." }
+          - { id: exact, text: "24 December 1371 AH, the day on which the king was proclaimed", feedback: "This mixes a CE day and month with a Hijri year. It names a date in neither calendar." }
+          - { id: bare, text: "1371 AH (1951), with no note about how either was found", feedback: "The reader cannot tell that the Hijri year was worked out, or that it is approximate." }
+        unsure: "Which parts were given to you, and which part did you work out?"
+        hint: "Check that day and month stay with their own calendar, and that worked-out numbers are labelled."
+        retry:
+          prompt: "Another one. Two fictional chronicles give a bridge's opening as 1875 and 1876. What do you write?"
+          options:
+            - { id: two, text: "One chronicle gives 1875 and the other 1876.", correct: true, feedback: "Yes. Each year stays with its source, and the difference is visible." }
+            - { id: mid, text: "The bridge opened halfway through 1875.", feedback: "Neither chronicle says this. It is a made-up compromise." }
+            - { id: one, text: "The bridge opened in 1875, beyond doubt.", feedback: "One chronicle says 1876, so there is doubt." }
+
+recall:
+  - { id: ih-g11.u1.l4.r1, q: "Why do we mark a Hijri year as converted?", a: "Because it was worked out from a CE year. It is not a date read from a Hijri source, and it may be approximate." }
+  - { id: ih-g11.u1.l4.r2, q: "What do you do when two works give different dates?", a: "Give both and say which work gives each. Do not invent a middle date." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line. Mark 1807 or 1808 (birth), 1830 (agreement), 1847 (surrender) and 1883 (death). Under each year write the Hijri year this lesson or its example gives, with "about" and "converted". Under the birth, write both reports.

@@ -1,0 +1,121 @@
+id: ih-g11.u1.l3
+unit: ih-g11.u1
+number: 3
+slug: what-colonial-rule-means
+title: What we mean by colonial rule
+question: "What did colonial rule mean in this course?"
+outcome:
+  id: ih-g11.u1.o3
+  can: define colonial rule neutrally and support an example with a place and a date
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: colonial, term: colonial rule, plain: "rule over a land and its people by a government from somewhere else" }
+  - { id: judgement, term: judgement, plain: "a view that something was good, bad, fair or unfair" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One phrase, many meanings
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two fictional pupils use the words "colonial rule". One means any ruler a person dislikes. The other means government of a land by a power from elsewhere. They argue and do not notice that they mean different things.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which kind of definition helps them study the past together?
+        options:
+          - { id: plain, text: "One that says who rules whom, without deciding in advance how to judge it.", correct: true, feedback: "Yes. A plain definition lets people look at evidence first and discuss judgements separately." }
+          - { id: feeling, text: "One that names the rulers as bad, so that nobody can mistake the point.", feedback: "That puts the judgement inside the definition. Then evidence has no work left to do." }
+          - { id: none, text: "None, because each person may use the words in any way they like.", feedback: "If the words mean anything at all, two readers cannot compare what they find." }
+        unsure: "Ask which definition two people who disagree could both use."
+        hint: "Think about what a definition is for, compared with an opinion."
+
+  - id: read
+    title: A definition with an example
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          In this course, *colonial rule* means rule over a land and its people by a government from somewhere else. The definition says who holds power. It does not by itself say what was good or bad. That is a *judgement*, and in this course a judgement is given with the name of the person who makes it.
+
+      - type: text
+        text: |
+          Why keep them apart? Two people may weigh the same act differently and still agree on the date and on who ruled. If the judgement is hidden inside the words, they cannot even begin to compare their evidence.
+
+          The museum also has a wider label, the Colonial Era. It means the time when European powers ruled or controlled most lands where Muslims were the majority, and when movements for reform and independence arose. The museum places it roughly from 1798 (about 1213 AH, converted) to about 1950 (about 1369 AH, converted). These edges are the museum's own way of organising. They are not exact.
+
+          An example needs a place and a date. France took Algiers in 1830 (about 1246 AH, converted).
+
+          That sentence names a power, a city and a year. It does not say how people lived under that rule, or what they thought of it. Those questions need their own evidence.
+      - type: gloss
+        term: colonial
+      - type: gloss
+        term: judgement
+      - type: example
+        title: A worked example
+        setup: "A sentence says: colonial rule reached the city."
+        moves:
+          - { label: Name the place, text: "Which city? Algiers." }
+          - { label: Name the date, text: "When? 1830 (about 1246 AH, converted)." }
+          - { label: Name the power, text: "Which government from elsewhere? France." }
+      - type: more
+        title: In the museum's records
+        source: "w:museum-records"
+        text: |
+          The museum's page for the Colonial Era says it is still thinly covered, so it is not a full survey. Its dates are a convention for arranging records, not a moment when everything changed everywhere.
+
+  - id: try
+    title: Description or judgement
+    minutes: 5
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Is each sentence a description that could be checked, or a judgement?
+        categories:
+          - { id: desc, label: "Description to check" }
+          - { id: judge, label: "Judgement" }
+        items:
+          - { id: i1, text: "France took Algiers in 1830.", category: desc, feedback: "It gives a power, a place and a year that can be checked." }
+          - { id: i2, text: "French rule was good for the city.", category: judge, feedback: "'Good' is a view. Ask who holds it and on what grounds." }
+          - { id: i3, text: "A report on Algeria was written in 1847.", category: desc, feedback: "A date and a text can be checked." }
+          - { id: i4, text: "The 1830 promise was a fair one.", category: judge, feedback: "'Fair' weighs the promise. It is not a date or an act." }
+        hint: "Look for words that weigh something, such as good or fair."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          In a fictional history, the government of the far country of Varn takes over rule of the island of Ossa in a year the records give clearly. A traveller later writes that this rule was harsh.
+      - type: choice
+        id: island
+        evidence: independent
+        prompt: Which sentence reports this carefully?
+        options:
+          - { id: careful, text: "Varn began to rule Ossa in the recorded year; one traveller later called that rule harsh.", correct: true, feedback: "Yes. The act is stated, and the judgement keeps its owner." }
+          - { id: fact, text: "Varn began its harsh rule of Ossa in the recorded year, as every record shows.", feedback: "The traveller's judgement has been turned into a fact, and nothing shows that every record says it." }
+          - { id: drop, text: "Nothing can be said about Ossa, because the traveller gave only an opinion.", feedback: "The change of government is recorded clearly. Only the word 'harsh' is the traveller's view." }
+        unsure: "Separate what happened from what someone thought of it."
+        hint: "Find the word that weighs the rule, and ask whose word it is."
+        retry:
+          prompt: "Another one. A fictional record says Varn's officials collected a tax on Ossa. A later poet calls the tax a blessing. What is careful?"
+          options:
+            - { id: named, text: "Varn's officials collected a tax; a later poet praised it as a blessing.", correct: true, feedback: "Yes. The act and the praise are kept apart, with the praise attributed." }
+            - { id: blessed, text: "Varn's officials collected a tax that was a blessing to the island.", feedback: "Praise needs an owner too. A favourable judgement is still a judgement." }
+            - { id: notax, text: "No tax can be shown, because a poet is the one who wrote about it.", feedback: "The record says a tax was collected. The poet only adds a view about it." }
+
+recall:
+  - { id: ih-g11.u1.l3.r1, q: "What does colonial rule mean in this course?", a: "Rule over a land and its people by a government from somewhere else." }
+  - { id: ih-g11.u1.l3.r2, q: "Give an example with a place and a date.", a: "France took Algiers in 1830, about 1246 AH, converted." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the course's definition of colonial rule from memory, then check it. Under it, write one checkable sentence about Algiers with a date, and one judgement that names whose it is. You may invent the person for the judgement if you say that they are fictional.

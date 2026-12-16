@@ -1,0 +1,126 @@
+id: ih-g11.u4.l15
+unit: ih-g11.u4
+number: 15
+slug: newspapers-and-learning
+title: What print can do
+question: How does a newspaper change who can learn?
+outcome:
+  id: ih-g11.u4.o3
+  can: weigh what a newspaper could do for learning against what a record does not show
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: subscriber, term: subscriber, plain: "a person who arranges to receive each issue of a paper" }
+  - { id: access, term: access, plain: "the chance to reach and use something" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Print arrives
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up village, a first newspaper arrives. A woman says, "Now everyone will learn everything."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who might still miss out, even with a newspaper in the village?
+        options:
+          - { id: cannot, text: "Someone who cannot read its language and has nobody to read it aloud.", correct: true, feedback: "Yes. A paper on a table helps only those who can get at what is written." }
+          - { id: nobody, text: "Nobody, because a paper reaches every mind once it is printed.", feedback: "Printing does not put the words into anyone's head." }
+          - { id: writers, text: "Only the people who wrote the paper.", feedback: "Writers know its contents. Think about readers who cannot use it." }
+        unsure: "What does a person need before a newspaper can teach them?"
+        hint: "Think about language, reading, money and getting a copy."
+
+  - id: read
+    title: A paper in Crimea
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Ismail Gasprinsky lived from 1851 (1267 AH) to 1914 (1332 AH). He was a Crimean Tatar teacher and publisher. In 1883 (about 1300 AH, converted) he founded the newspaper Terciman, which lasted until 1918.
+
+          He used it to share ideas about education and cultural change. He also worked out a simpler common Turkic language for it, leaving out many words borrowed from Arabic and Persian, so that readers far apart could follow. The record says Terciman had *subscribers* in the Caucasus, among Muslims in the Russian Empire, and in Egypt and Iran.
+      - type: gloss
+        term: subscriber
+      - type: gloss
+        term: access
+      - type: text
+        text: |
+          What can print do? It can carry the same words to distant places, again and again. A plainer language can help more people follow.
+
+          What can it not promise? *Access* to a paper does not show that people could read it, pay for it or agreed with it. The record names places where it had subscribers, not how many, or who they were.
+
+          A newspaper was also used in Egypt, where al-Waqa'i' al-Misriyya was an early printed paper in Arabic and Turkish.
+      - type: more
+        title: Where these facts come from
+        text: |
+          The museum's record of Gasprinsky draws on Wikipedia articles and Wikidata. No historian has checked it for this course.
+        source: "w:museum-records"
+      - type: text
+        text: |
+          So a newspaper can widen who has a chance to learn, mainly by putting words into more places. Whether a person used that chance is a different question, and it needs different evidence, such as letters from readers or records of who borrowed or read copies aloud.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"Terciman taught everyone in the Russian Empire.\""
+        moves:
+          - { label: Record says, text: "It had subscribers among Muslims in the Empire and elsewhere." }
+          - { label: Record leaves out, text: "How many read it, and who could not." }
+          - { label: Repair, text: "\"Terciman carried his ideas to subscribers in several places.\"" }
+
+  - id: try
+    title: Weigh the sentences
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: ih-g11-u4-three-ways
+      - type: sort
+        id: weigh
+        evidence: guided
+        prompt: Which sentences does the record support?
+        categories:
+          - { id: yes, label: "Supported" }
+          - { id: no, label: "Not shown" }
+        items:
+          - { id: i1, text: "Terciman began in 1883.", category: yes, feedback: "The record gives this year." }
+          - { id: i2, text: "It had subscribers in Egypt and Iran.", category: yes, feedback: "The record names these places." }
+          - { id: i3, text: "Most Muslims in the Empire could read it.", category: no, feedback: "No figure on readers is given." }
+          - { id: i4, text: "It was meant to reach readers with a plainer common language.", category: yes, feedback: "The record describes this aim." }
+          - { id: i5, text: "Every subscriber agreed with its ideas.", category: no, feedback: "Receiving a paper does not show agreement." }
+        hint: "Ask whether the reading says it, or whether you are filling a gap."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up town starts a weekly sheet in a plain style. A list shows it went to homes in three streets.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What can you fairly conclude?
+        options:
+          - { id: reach, text: "It reached homes in three streets. Who read or understood it is not shown.", correct: true, feedback: "Yes. It gives the reach and the limit." }
+          - { id: learn, text: "Everyone in the three streets learned from it.", feedback: "Delivery is not reading, and reading is not learning." }
+          - { id: fail, text: "It failed, since it did not reach the whole town.", feedback: "The list gives reach. It does not tell us the aim or whether it failed." }
+        unsure: "What does a delivery list show, and what would you need to show learning?"
+        hint: "Keep apart being sent, being read and being learned from."
+        retry:
+          prompt: "Another one. A made-up library notes that 40 copies of a pamphlet were borrowed. What can you fairly conclude?"
+          options:
+            - { id: borrowed, text: "40 copies were borrowed. That does not show how many read them.", correct: true, feedback: "Yes. It says what was counted and what was not." }
+            - { id: readers, text: "40 people understood the pamphlet.", feedback: "Borrowing is not the same as understanding." }
+            - { id: unread, text: "Nobody read any copy.", feedback: "Nothing shows that either." }
+
+recall:
+  - { id: ih-g11.u4.l15.r1, q: "What was Terciman, and where did it have subscribers?", a: "A newspaper founded by Gasprinsky in 1883, with subscribers in the Caucasus, among Muslims of the Russian Empire, and in Egypt and Iran." }
+  - { id: ih-g11.u4.l15.r2, q: "Why does a list of places not show who learned?", a: "It shows where copies went, not who could read them, did read them or understood them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a circle for a newspaper in the middle of a page. Write around it three things print can do. Below, write three things a record of places does not tell you.

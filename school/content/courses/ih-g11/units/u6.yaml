@@ -1,0 +1,298 @@
+id: ih-g11.u6
+number: 6
+slug: unit-6
+title: Women who taught
+question: How did some women make learning possible for others?
+intro: Meet Nana Asma'u, whose women teachers travelled to learners in West Africa, and Rokeya Sakhawat Hossain, who opened a girls' school in British India. You compare their ways and notice what the records leave out.
+lessons:
+- ih-g11.u6.l21
+- ih-g11.u6.l22
+- ih-g11.u6.l23
+- ih-g11.u6.l24
+likely_error: Letting one woman stand for all women of her time or faith.
+repair: Name the person, the place and the time, and say which things the record shows about her alone.
+summary_points:
+- Nana Asma'u (1793 to 1864) built a network of women teachers who taught women in their homes, using her poems and verses.
+- Rokeya Sakhawat Hossain (1880 to 1932) started a girls' school in 1909 and a women's association in 1916.
+- Their ways differed in place, language and organisation; the records do not measure which did better.
+- A silence in a record is something it does not say, not proof that something did not happen.
+key_visual: ih-g11-u6-two-ways
+handout:
+  title: A label for a place of learning
+  task: 'Choose either Asma''u''s teaching in learners'' homes or Rokeya''s school. Write a museum label of five sentences or fewer: who, where, when in CE with the AH year marked converted, what happened there, and one thing the record does not show. Check each sentence against the lessons.'
+  needs: Paper and a pen.
+investigation:
+  id: ih-g11.u6.inv
+  title: Label a place of learning
+  minutes: 30
+  brief: Write a short museum label for a place where women learned, naming the person, place and time, and one thing the record does not show.
+  steps:
+  - id: cards
+    title: Read the two cards
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Card A, from the museum''s records: Nana Asma''u, in West Africa. From about 1830 (about 1246 AH, converted) women teachers she had formed travelled and taught women in their homes, using her poems and memory verses.'
+    - type: text
+      text: 'Card B, from the museum''s records: Rokeya Sakhawat Hossain started a girls'' school at Bhagalpur in 1909 (about 1327 AH, converted) with five pupils. It opened in Calcutta in 1911 (about 1329 AH, converted) with eight.'
+  - id: parts
+    title: Choose the parts of a label
+    minutes: 8
+    blocks:
+    - type: sort
+      id: parts
+      evidence: guided
+      prompt: Which question does each phrase answer?
+      categories:
+      - id: who
+        label: Who
+      - id: where
+        label: Where
+      - id: when
+        label: When
+      items:
+      - id: asmau
+        text: Nana Asma'u
+        category: who
+        feedback: She is a person.
+      - id: rokeya
+        text: Rokeya Sakhawat Hossain
+        category: who
+        feedback: She is a person.
+      - id: homes
+        text: In learners' homes
+        category: where
+        feedback: It names where learning took place.
+      - id: bhagalpur
+        text: At Bhagalpur
+        category: where
+        feedback: It names a town.
+      - id: y1909
+        text: In 1909
+        category: when
+        feedback: It is a year.
+      hint: Ask whether the phrase names a person, a place or a time.
+  - id: write
+    title: Write your label
+    minutes: 14
+    blocks:
+    - type: teachback
+      id: label
+      prompt: Write your label in five sentences or fewer.
+      model: Girls' school begun by Rokeya Sakhawat Hossain. It opened at Bhagalpur in 1909 (about 1327 AH, converted) with five pupils and moved to Calcutta in 1911. She trained the teachers and persuaded families to send girls. This label tells one school's story, not the story of all women. The record does not give the pupils' names.
+      criteria:
+      - It names a person, a place and a year, with AH marked converted.
+      - It states one thing the record does not show.
+      - It does not speak for all women.
+  product: A museum label of five sentences or fewer with a stated gap.
+  self_check:
+  - My label names one person, place and time.
+  - I marked the AH year as converted.
+  - I stated one thing the record does not show.
+  paper: Copy the cards onto paper, then write the label under them. The unit handout sets the same task out for printing.
+checks:
+  a:
+    id: ih-g11.u6.ca
+    title: Check A
+    items:
+    - id: ih-g11.u6.ca.1
+      goal: ih-g11.u6.o1
+      kind: recall
+      rationale: Recall of lesson 21.
+      type: choice
+      prompt: Who were the jajis in Nana Asma'u's network?
+      options:
+      - id: teachers
+        text: Women teachers who travelled and taught women in their homes.
+        correct: true
+        feedback: Yes. That is their role in the record.
+      - id: officials
+        text: Officials who collected fees from families for her schools.
+        feedback: The record speaks of teaching, not of fees.
+      - id: pupils
+        text: Girls who travelled to a single school building in her town.
+        feedback: Her teaching went out to homes, not into one building.
+      unsure: Did the teaching go out or come in?
+      hint: Recall who moved, the learners or the teachers.
+    - id: ih-g11.u6.ca.2
+      goal: ih-g11.u6.o4
+      kind: meaning
+      rationale: Meaning of a silence, from lesson 24.
+      type: choice
+      prompt: What does it mean that a record is silent about how many women learned?
+      options:
+      - id: not
+        text: It does not give the number.
+        correct: true
+        feedback: Yes. A silence is something the source does not say.
+      - id: zero
+        text: No women learned from the teachers it mentions.
+        feedback: Not giving a number does not show that the number was zero.
+      - id: secret
+        text: Someone hid the number on purpose.
+        feedback: A missing fact does not show why it is missing.
+      unsure: Is a missing fact the same as a fact?
+      hint: Think about what a silence does and does not show.
+    - id: ih-g11.u6.ca.3
+      goal: ih-g11.u6.o2
+      kind: source
+      show: q:17:36
+      rationale: Keeping to what a verse says about knowledge, used as a habit for reading a record (lesson 22).
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: know
+        text: Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.
+        correct: true
+        feedback: Yes. It gives both the instruction and what is asked about.
+      - id: books
+        text: Follow only what is written in books, and never what you hear.
+        feedback: The verse names hearing, sight and heart. It does not mention books.
+      - id: guess
+        text: Guess when you lack knowledge, then ask someone afterwards.
+        feedback: The verse says not to follow what you have no knowledge of.
+      unsure: Read the first sentence, then what follows.
+      hint: Match each part of a statement to words shown in the verse.
+    - id: ih-g11.u6.ca.4
+      goal: ih-g11.u6.o3
+      kind: apply
+      rationale: Comparing without ranking, from lesson 23.
+      type: choice
+      prompt: 'A made-up pair: one tutor visits learners at home, another teaches in a hall. What is a careful sentence?'
+      options:
+      - id: fair
+        text: They differ in where teaching happens; nothing here shows which helped learners more.
+        correct: true
+        feedback: Yes. It names the difference and the limit.
+      - id: home
+        text: Home visits are better, because they are more personal.
+        feedback: That is a preference without a result.
+      - id: same
+        text: The two are the same, because both are teaching.
+        feedback: The place of teaching differs.
+      unsure: Which sentence adds no result that was not given?
+      hint: Ask what differs and what is not shown.
+    - id: ih-g11.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the unit's likely error.
+      type: choice
+      prompt: A made-up museum card about one woman poet in one town says, "This shows how all women of that century learned." What should change?
+      options:
+      - id: one
+        text: Say it shows one woman in one place, and not all women.
+        correct: true
+        feedback: Yes. One case cannot speak for all.
+      - id: fine
+        text: Nothing, since a poet's life is a good sample of the century.
+        feedback: One life is not a sample of everyone.
+      - id: more
+        text: Add praise for the poet, so that the card is more convincing.
+        feedback: Praise does not add evidence about other women.
+      unsure: How many women does the card actually describe?
+      hint: Count whose lives are shown.
+  b:
+    id: ih-g11.u6.cb
+    title: Check B
+    items:
+    - id: ih-g11.u6.cb.1
+      goal: ih-g11.u6.o2
+      kind: recall
+      rationale: Recall of lesson 22.
+      type: order
+      prompt: Put these in the order they happened.
+      items:
+      - id: assoc
+        text: Rokeya founds an association of Muslim women.
+      - id: bhagalpur
+        text: Her school starts at Bhagalpur.
+      - id: calcutta
+        text: Her school opens in Calcutta.
+      - id: high
+        text: The school becomes a high school.
+      orders:
+      - - bhagalpur
+        - calcutta
+        - assoc
+        - high
+      why: Bhagalpur came in 1909, Calcutta in 1911, the association in 1916 and the high school in 1931.
+      hint: Recall which place came first and which change came last.
+    - id: ih-g11.u6.cb.2
+      goal: ih-g11.u6.o3
+      kind: meaning
+      rationale: Meaning of comparing, from lesson 23.
+      type: choice
+      prompt: What does it mean to compare two ways of teaching without ranking them?
+      options:
+      - id: note
+        text: To set them side by side and note what is shared and what differs.
+        correct: true
+        feedback: Yes. A ranking would need a measure and evidence.
+      - id: pick
+        text: To choose the one you prefer and explain why.
+        feedback: That is a ranking by preference.
+      - id: merge
+        text: To treat them as one way, since both teach.
+        feedback: That removes the differences a comparison looks for.
+      unsure: What happens to differences in a comparison?
+      hint: Think about what a comparison keeps visible.
+    - id: ih-g11.u6.cb.3
+      goal: ih-g11.u6.o4
+      kind: source
+      show: q:49:6
+      rationale: Keeping to what a verse says before repeating a claim, a habit used in lesson 24.
+      type: choice
+      prompt: The verse speaks of news brought by an evil-liver, a wrongdoer. What does it tell the believers to do?
+      options:
+      - id: verify
+        text: Verify it, so that they do not harm people in ignorance and then regret it.
+        correct: true
+        feedback: Yes. It gives the step and the reason.
+      - id: reject
+        text: Reject it at once, since nothing from such a person can be checked.
+        feedback: The verse says to verify it, not to reject it unchecked.
+      - id: pass
+        text: Pass it on with a warning, so that others may decide for themselves.
+        feedback: The verse tells those who receive it to verify it first.
+      unsure: Find the words that say what to do with the news.
+      hint: Look for the action the verse asks for, and then its purpose.
+    - id: ih-g11.u6.cb.4
+      goal: ih-g11.u6.o1
+      kind: apply
+      rationale: Using lesson 21's idea of a network in a new setting.
+      type: choice
+      prompt: A made-up chef teaches five friends a bread recipe, and each teaches it in homes. What makes this a network like the one in lesson 21?
+      options:
+      - id: pass
+        text: Linked people carry the same learning to homes.
+        correct: true
+        feedback: Yes. The learning travels through people.
+      - id: one
+        text: Only the chef teaches, and the friends only listen.
+        feedback: The friends teach too.
+      - id: hall
+        text: Everyone comes to the chef's kitchen to learn there.
+        feedback: Here the learning goes out to homes.
+      unsure: Who does the passing on?
+      hint: Ask how the learning moves from one place to another.
+    - id: ih-g11.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the unit's likely error.
+      type: choice
+      prompt: A made-up slide says, "In 1900 women teachers everywhere worked as one." Its only evidence is a school in one town. What is fair?
+      options:
+      - id: narrow
+        text: Say that the evidence shows one school in one town.
+        correct: true
+        feedback: Yes. It matches the claim to the evidence.
+      - id: keep
+        text: Keep the slide, since one school is an example of all.
+        feedback: An example does not show what happened everywhere.
+      - id: flip
+        text: Say that women teachers elsewhere did not work together.
+        feedback: The school gives no evidence either way about other places.
+      unsure: How far does one town's evidence reach?
+      hint: Compare the size of the claim with the size of the evidence.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

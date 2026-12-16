@@ -1,0 +1,135 @@
+id: ih-g11.u4.l14
+unit: ih-g11.u4
+number: 14
+slug: a-book-and-a-college
+title: A book and a college
+question: What did Khayr al-Din propose and build?
+outcome:
+  id: ih-g11.u4.o2
+  can: connect Khayr al-Din's book on political reform with the college he founded, without overstating either
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reform, term: reform, plain: "a change that its supporters mean to improve something" }
+  - { id: constitution, term: constitutional government, plain: "rule that works under set basic laws" }
+  - { id: proposal, term: proposal, plain: "an idea put forward for others to consider or adopt" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Words and walls
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up debate, one student says, "A reformer only writes." Another says, "A reformer only builds."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might help you judge which student is right about one person?
+        options:
+          - { id: both, text: "Check whether the person left writing, an institution, or both.", correct: true, feedback: "Yes. The record of each person shows what they did." }
+          - { id: fame, text: "Ask which student sounds surer of their view.", feedback: "Being sure does not show what a person wrote or built." }
+          - { id: rule, text: "Decide now that all reformers work in the same way.", feedback: "That rules out checking. People work in different ways." }
+        unsure: "What could you look for in the person's record?"
+        hint: "Think of two kinds of things a person can leave behind."
+
+  - id: read
+    title: Read about one statesman
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Khayr al-Din al-Tunisi was born in the Circassian lands in 1822 (1238 AH). He became a statesman in Tunisia and served the Ottoman state. He died in 1890 (1308 AH). He headed the Tunisian government and was its prime minister in 1873 (about 1290 AH, converted). The records say he brought in economic and administrative changes to meet a money crisis.
+      - type: gloss
+        term: reform
+      - type: gloss
+        term: proposal
+      - type: gloss
+        term: constitution
+      - type: text
+        text: |
+          His book on the conditions of countries argued for *constitutional government*, for a parliament and for modernising education. It was a *proposal*: it set out what he thought should be done.
+
+          In 1875 (about 1292 AH, converted) he founded the Sadiqi College in Tunisia. A museum record says it trained later generations of the country's modernising elite, meaning a small group who went on to lead change.
+
+          So there are two kinds of work: ideas in a book, and a place of teaching. The record does not say how many students the college took, or how much of the book's plan was carried out.
+      - type: more
+        title: Where these facts come from
+        text: |
+          The museum's record draws on an Arabic biographical dictionary and on The Oxford Dictionary of Islam. The words about training an elite come from the second. No historian has checked them for this course.
+        source: "w:museum-records"
+      - type: text
+        text: |
+          Read the two facts together with care. The book gives us his ideas. The college shows one thing he did about teaching. It is reasonable to connect them, because both concern education, but the record does not say the book was a plan for the college, so we do not claim it.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"His book shows that Tunisia got a parliament.\""
+        moves:
+          - { label: What the book did, text: "Argued for a parliament." }
+          - { label: What it does not show, text: "That one was set up." }
+          - { label: Repair, text: "\"He proposed constitutional and parliamentary government.\"" }
+      - type: text
+        text: |
+          Keep "proposed" and "built" apart. The verb tells the reader what kind of evidence stands behind a sentence.
+
+  - id: try
+    title: Sort proposed and built
+    minutes: 4
+    blocks:
+      - type: sort
+        id: verbs
+        evidence: guided
+        prompt: Is each statement about a proposal, about something founded, or not given?
+        categories:
+          - { id: proposed, label: "Proposed" }
+          - { id: built, label: "Founded" }
+          - { id: none, label: "Not given in the lesson" }
+        items:
+          - { id: i1, text: "Constitutional government.", category: proposed, feedback: "His book argued for it." }
+          - { id: i2, text: "The Sadiqi College.", category: built, feedback: "He founded it in 1875." }
+          - { id: i3, text: "Modernised education.", category: proposed, feedback: "The book argued for it. The college is a separate fact." }
+          - { id: i4, text: "A parliament working in Tunisia.", category: none, feedback: "He argued for one. The lesson does not say it came about." }
+          - { id: i5, text: "The number of pupils at the college.", category: none, feedback: "No number is given." }
+        hint: "Look for the verb in the reading: argued, founded, or nothing at all."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up engineer, Salma Reed, wrote a pamphlet urging free night classes. Later she opened one evening school. Nobody recorded how many came.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which summary is fair to the evidence?
+        options:
+          - { id: fair, text: "She urged free night classes and opened one evening school. We do not know how many attended.", correct: true, feedback: "Yes. It separates the plan from the school and names a gap." }
+          - { id: all, text: "She gave free night classes to everyone who wanted them.", feedback: "Urging and opening one school do not show that everyone was served." }
+          - { id: words, text: "She only wrote about classes and never acted.", feedback: "The story says she opened a school." }
+        reason:
+          prompt: Which verbs keep the two kinds of work apart?
+          options:
+            - { id: urged, text: "Urged for the pamphlet and opened for the school.", correct: true, feedback: "Yes. Each verb matches its evidence." }
+            - { id: gave, text: "Gave for both the pamphlet and the school.", feedback: "Gave hides the difference between asking and doing." }
+            - { id: proved, text: "Proved for the pamphlet and knew for the school.", feedback: "Neither verb matches what the story tells." }
+        unsure: "Find the two actions in the story and keep each one in its own words."
+        hint: "Do not turn a wish into a result, and name any gap."
+        retry:
+          prompt: "Another one. A made-up mayor wrote a plan for street lamps and put up lamps on one street. Which summary is fair?"
+          options:
+            - { id: street, text: "He planned street lamps and put some up on one street.", correct: true, feedback: "Yes. It matches both actions and no more." }
+            - { id: city, text: "He lit every street in the town.", feedback: "Only one street is mentioned." }
+            - { id: nothing, text: "He planned lamps but none were ever put up.", feedback: "The story says some were put up." }
+
+recall:
+  - { id: ih-g11.u4.l14.r1, q: "What did Khayr al-Din's book argue for?", a: "Constitutional government, a parliament and modernising education." }
+  - { id: ih-g11.u4.l14.r2, q: "What did he found, and when?", a: "The Sadiqi College in Tunisia, in 1875 (about 1292 AH, converted)." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Head one side "Proposed" and the other "Founded". Place what you read under the right side, and write below one thing the record does not say.

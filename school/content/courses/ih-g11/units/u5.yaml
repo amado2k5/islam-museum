@@ -1,0 +1,305 @@
+id: ih-g11.u5
+number: 5
+slug: unit-5
+title: Colleges, journals and new methods
+question: How did schooling change in India and in Russia's Muslim lands?
+intro: Two teachers, two places. In northern India, Sir Sayyid Ahmad Khan set up a college. In the Russian Empire, Ismail Gasprinsky worked on a new way to teach reading and started a newspaper. You ask what each one did, who could take part, and how to compare them.
+lessons:
+- ih-g11.u5.l17
+- ih-g11.u5.l18
+- ih-g11.u5.l19
+- ih-g11.u5.l20
+likely_error: Assuming that a college, or a new school method, reached everyone.
+repair: Say what the record shows about who came in, and name plainly what it does not show, such as fees or numbers of learners.
+summary_points:
+- Sir Sayyid Ahmad Khan set up a college at Aligarh in the 1870s; two records give 1875 and 1878.
+- Ismail Gasprinsky devised a new method that taught children to read in their mother tongue, and began the newspaper Terciman in 1883.
+- 'Permission to enter is not the same as access: time, language or cost may matter, and the record may be silent.'
+- Compare projects by aim, means and place, and do not rank them without a measure and evidence.
+key_visual: ih-g11-u5-two-projects
+handout:
+  title: A comparison chart
+  task: 'Draw a table with columns for Sir Sayyid Ahmad Khan and Ismail Gasprinsky, and rows for aim, means, place and who could take part. Fill each box from what you remember, then check it. Where the record does not say, write "not shown". Below, write two sentences: one difference, and one limit on what you can conclude.'
+  needs: Paper and a pen.
+investigation:
+  id: ih-g11.u5.inv
+  title: A chart of two projects
+  minutes: 30
+  brief: Build a chart that compares the college at Aligarh with Gasprinsky's method and newspaper, and mark clearly what the records do not show.
+  steps:
+  - id: facts
+    title: Read the two fact cards
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Card A, from the museum''s records: Sir Sayyid Ahmad Khan set up a college at Aligarh, in India, in the 1870s. One record gives 1875 (about 1292 AH, converted) and another 1878 (about 1295 AH, converted). Entry was not limited to Muslims. Teaching was in English, except in religious subjects.'
+    - type: text
+      text: 'Card B, from the museum''s records: Ismail Gasprinsky, in Crimea in the Russian Empire, devised a new method that taught children to read in their mother tongue. In 1883 (1300 AH, converted) he began the newspaper Terciman.'
+  - id: chart
+    title: Sort into the chart
+    minutes: 10
+    blocks:
+    - type: sort
+      id: rows
+      evidence: guided
+      prompt: Under which heading does each detail belong?
+      categories:
+      - id: means
+        label: Means
+      - id: place
+        label: Place
+      - id: access
+        label: Who could take part
+      items:
+      - id: college
+        text: A college
+        category: means
+        feedback: A college is a way of carrying out an aim.
+      - id: paper
+        text: A newspaper
+        category: means
+        feedback: It is a tool for spreading ideas.
+      - id: india
+        text: Northern India
+        category: place
+        feedback: This is where the college stood.
+      - id: crimea
+        text: Crimea
+        category: place
+        feedback: This is where Gasprinsky worked.
+      - id: entry
+        text: Entry not limited to Muslims
+        category: access
+        feedback: This is about who could come in.
+      hint: 'Ask: is it a tool, a location or a rule about people?'
+  - id: write
+    title: Draw and check
+    minutes: 12
+    blocks:
+    - type: teachback
+      id: explain
+      prompt: Write one difference between the two projects and one thing the cards do not show.
+      model: 'One difference is language: teaching at the college was in English except for religious subjects, while the new method taught reading in the mother tongue. The cards do not show how many children from poor homes took part in either.'
+      criteria:
+      - It names a difference that the cards state.
+      - It names something missing and does not guess it.
+      - It does not say which project was better.
+  product: A comparison chart of two projects with one stated difference and one stated limit.
+  self_check:
+  - Each box has a fact from the cards or the words "not shown".
+  - I kept the two years for the college, or wrote the 1870s.
+  - I did not rank the two projects without a measure.
+  paper: Draw the chart on paper and copy the facts from the cards into it. The unit handout sets the same task out for printing.
+checks:
+  a:
+    id: ih-g11.u5.ca
+    title: Check A
+    items:
+    - id: ih-g11.u5.ca.1
+      goal: ih-g11.u5.o1
+      kind: recall
+      rationale: 'Recall of lesson 17: what Sir Sayyid set up and when.'
+      type: choice
+      prompt: What did Sir Sayyid Ahmad Khan set up at Aligarh, and when?
+      options:
+      - id: college
+        text: A college, in the 1870s; records give 1875 and 1878.
+        correct: true
+        feedback: Yes. It names the thing, the decade and the difference.
+      - id: press
+        text: A newspaper, in 1883, called Terciman.
+        feedback: Terciman was Gasprinsky's newspaper, in another place.
+      - id: method
+        text: A method for reading in the mother tongue, in 1906.
+        feedback: The new method was Gasprinsky's, not this project.
+      unsure: Which man worked in India?
+      hint: Ask which of these two men worked in northern India, and what kind of project it was.
+    - id: ih-g11.u5.ca.2
+      goal: ih-g11.u5.o3
+      kind: meaning
+      rationale: Meaning of access, from lesson 19.
+      type: choice
+      prompt: A rule says a school is open to any child. What does access add to this?
+      options:
+      - id: real
+        text: The real chance to get there and take part.
+        correct: true
+        feedback: Yes. Access is more than permission.
+      - id: same
+        text: Nothing, since a rule that lets a child in is the same as access.
+        feedback: A child may be allowed in and still be unable to come.
+      - id: size
+        text: The number of rooms the school has for its pupils.
+        feedback: Rooms may matter, but access is about the chance to take part.
+      unsure: What can stop a child who is allowed in?
+      hint: Think of what stands between a rule and a person.
+    - id: ih-g11.u5.ca.3
+      goal: ih-g11.u5.o2
+      kind: source
+      show: q:17:36
+      rationale: Keeping to what a verse says, used as a habit for reading school records (lesson 18).
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: know
+        text: Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.
+        correct: true
+        feedback: Yes. It gives both the instruction and what is asked about.
+      - id: seen
+        text: Follow only what you have seen yourself, and ignore whatever you hear.
+        feedback: The verse names hearing beside sight. It does not say to ignore hearing.
+      - id: many
+        text: Follow what most people say when you do not know the answer.
+        feedback: The verse says nothing about following most people.
+      unsure: Read the first sentence, then see what it names afterwards.
+      hint: Match each part of a statement to words shown in the verse.
+    - id: ih-g11.u5.ca.4
+      goal: ih-g11.u5.o4
+      kind: apply
+      rationale: Comparing with aim, means and place, from lesson 20.
+      type: choice
+      prompt: 'A made-up pair: a weekend school in a village and a library van in a district both aim to help adults read. What is a careful comparison?'
+      options:
+      - id: fair
+        text: Same aim; one meets on set days, one travels; no results are given.
+        correct: true
+        feedback: Yes. Aim, means and limit are all there.
+      - id: rank
+        text: The van is better, because a van can go anywhere it likes.
+        feedback: No result is given and a van has limits too.
+      - id: same
+        text: They are the same project, since both help adults read.
+        feedback: A shared aim does not make the means the same.
+      unsure: Which part is shared and which differs?
+      hint: Ask what the two share, how they differ, and what is not given.
+    - id: ih-g11.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the unit's likely error.
+      type: choice
+      prompt: 'A made-up notice says: "Free evening classes for all adults in the town." A reader says, "So every adult can learn." What is the fair reply?'
+      options:
+      - id: not
+        text: The notice gives the rule, but not who is free in the evening or could reach the room.
+        correct: true
+        feedback: Yes. A rule about entry is not proof of reach.
+      - id: 'yes'
+        text: Right, since classes that are free and open to all leave nobody out.
+        feedback: Cost is one barrier. There may be others.
+      - id: few
+        text: 'Wrong: only a few adults will ever want to learn in the evening.'
+        feedback: Nothing shows how many want to.
+      unsure: What could stop an adult even when the class is free?
+      hint: Ask what the notice says about time and place.
+  b:
+    id: ih-g11.u5.cb
+    title: Check B
+    items:
+    - id: ih-g11.u5.cb.1
+      goal: ih-g11.u5.o2
+      kind: recall
+      rationale: Recall of lesson 18.
+      type: choice
+      prompt: What did Gasprinsky's new method teach children to do?
+      options:
+      - id: read
+        text: Read well in their mother tongue.
+        correct: true
+        feedback: Yes. That is the heart of the method.
+      - id: english
+        text: Read every subject in English except religion.
+        feedback: English teaching was at the college in India.
+      - id: copy
+        text: Copy pages of an old language without understanding them.
+        feedback: The method was meant to improve reading with understanding.
+      unsure: Which language does a child speak at home?
+      hint: Recall which language the learners already knew.
+    - id: ih-g11.u5.cb.2
+      goal: ih-g11.u5.o1
+      kind: meaning
+      rationale: Meaning of a converted date, from lesson 17.
+      type: choice
+      prompt: A card says 1878, about 1295 AH, converted. What does "converted" tell you?
+      options:
+      - id: calc
+        text: The AH year was worked out from the CE year and could be a year out.
+        correct: true
+        feedback: Yes. It is a calculation, so it is marked.
+      - id: exact
+        text: The AH year is certain to the day, since both calendars are shown.
+        feedback: Two calendars do not make a year exact. The calculation is approximate.
+      - id: moved
+        text: The college moved to another city in that year.
+        feedback: Converted speaks of the date, not of a building.
+      unsure: Was the AH year read from a record or worked out?
+      hint: Ask how the second number came to be on the card.
+    - id: ih-g11.u5.cb.3
+      goal: ih-g11.u5.o4
+      kind: source
+      show: q:49:6
+      rationale: Keeping to what a verse says before repeating a claim, a habit used in lesson 20.
+      type: choice
+      prompt: The verse speaks of news brought by an evil-liver, a wrongdoer. What does it tell the believers to do?
+      options:
+      - id: verify
+        text: Verify it, so that they do not harm people in ignorance and then regret it.
+        correct: true
+        feedback: Yes. It gives the step and the reason.
+      - id: reject
+        text: Reject it at once, since nothing from such a person can be checked.
+        feedback: The verse says to verify it, not to reject it unchecked.
+      - id: pass
+        text: Pass it on with a warning, so that others may decide for themselves.
+        feedback: The verse tells those who receive it to verify it first.
+      unsure: Find the words that say what to do with the news.
+      hint: Look for the action the verse asks for, and then its purpose.
+    - id: ih-g11.u5.cb.4
+      goal: ih-g11.u5.o3
+      kind: apply
+      rationale: Shown or not shown, from lesson 19.
+      type: sort
+      prompt: 'A made-up note: "The town study hall opened to anyone in 1925. Forty people signed up." Sort each statement.'
+      categories:
+      - id: 'yes'
+        label: The note shows it
+      - id: 'no'
+        label: The note does not show it
+      items:
+      - id: b1
+        text: It opened to anyone.
+        category: 'yes'
+        feedback: The note states this.
+      - id: b2
+        text: Forty people signed up.
+        category: 'yes'
+        feedback: The note states this number.
+      - id: b3
+        text: All forty attended every week.
+        category: 'no'
+        feedback: Signing up is not the same as attending.
+      - id: b4
+        text: Nobody who wanted to come was left out.
+        category: 'no'
+        feedback: The note says nothing about those who did not sign up.
+      hint: Point to the words in the note for each one.
+    - id: ih-g11.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: A new setting aimed at the unit's likely error.
+      type: choice
+      prompt: A made-up poster says a new online library is "for everyone". Which question should come first?
+      options:
+      - id: who
+        text: Who lacks a way to use it, and does the poster say?
+        correct: true
+        feedback: Yes. It asks about barriers without guessing.
+      - id: best
+        text: Is it the best library anywhere?
+        feedback: That asks for a ranking, not who can use it.
+      - id: colour
+        text: What colour is the poster?
+        feedback: The colour says nothing about who can use the library.
+      unsure: What would a person need to use it?
+      hint: Think about what stands between a claim and a user.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

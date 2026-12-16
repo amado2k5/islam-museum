@@ -1,0 +1,248 @@
+id: ih-g11.u3
+number: 3
+slug: unit-3
+title: "India: the Proclamation and a critic"
+question: What does "equal protection" say, and who later judged it?
+intro: |
+  You read two clauses of a proclamation of 1858, then a sentence by a writer who judged British pledges in 1901. You separate what was promised, what one man argued, and what evidence you would still need.
+lessons: [ih-g11.u3.l9, ih-g11.u3.l10, ih-g11.u3.l11, ih-g11.u3.l12]
+likely_error: "Treating a critic's sentence as a count of what happened."
+repair: "It is a judgement by a named writer. Ask which pledge, which people, when and where, and what could be counted."
+summary_points:
+  - "The 1858 clauses speak of equal and impartial protection of the law and of admission to posts, so far as may be, for people qualified by education, ability and integrity."
+  - "Naoroji argued in 1901 that solemn pledges of equal British citizenship were flagrantly broken."
+  - "A promise does not show it was kept, and a criticism does not show it was broken in every case."
+  - "Testing a claim means naming the pledge and looking for records that could support, weaken or narrow it."
+key_visual: ih-g11-u3-two-texts
+handout:
+  title: A claim-and-evidence table
+  task: |
+    Draw four columns: Claim, Who said it and when, What would support it, What would weaken it. In the first row, write one claim about the 1858 pledges as a claim, not as a fact. Fill the other columns. Under the table, write one sentence saying what you still do not know.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g11.u3.inv
+  title: The claim-and-evidence table
+  minutes: 30
+  brief: "Set a promise of 1858 beside a judgement of 1901. Build a table that keeps the claim as a claim and shows what could test it."
+  steps:
+    - id: texts
+      title: Read the two cards
+      minutes: 7
+      blocks:
+        - type: inspect
+          id: cards
+          prompt: Open each card and read it slowly.
+          clues:
+            - { id: promise, label: "Card A · 1858", reveal: "Subjects \"of whatever race or creed\" were to be admitted to offices, so far as may be, if qualified for their duties." }
+            - { id: judge, label: "Card B · 1901", reveal: "Naoroji wrote that \"every solemn pledge given for equality of British citizenship\" was \"flagrantly broken\"." }
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Which card does each sentence come from?
+          categories:
+            - { id: a, label: "Card A" }
+            - { id: b, label: "Card B" }
+            - { id: none, label: "Neither card" }
+          items:
+            - { id: s1, text: "Posts were open to qualified people of any race or creed, so far as may be.", category: a, feedback: "This restates card A with its limits." }
+            - { id: s2, text: "Pledges of equality were flagrantly broken.", category: b, feedback: "This is the judgement on card B." }
+            - { id: s3, text: "Exactly half of all posts went to one group.", category: none, feedback: "Neither card gives a number." }
+            - { id: s4, text: "A qualified person should not be shut out of public service for their creed, so far as may be.", category: a, feedback: "This keeps to card A." }
+          hint: "Find the words that carry each sentence on a card."
+    - id: plan
+      title: Plan the evidence
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Before you look for proof, say which pledge is in question. Here take card A. Then think of records that could show what happened when posts were filled.
+        - type: choice
+          id: first
+          evidence: guided
+          prompt: Which source would test the claim about posts most directly?
+          options:
+            - { id: records, text: "Records of who was qualified and who was appointed to posts.", correct: true, feedback: "Yes. They show what was done when posts were filled." }
+            - { id: speeches, text: "A later speech that repeats that the pledge was broken.", feedback: "A repeated claim is not a new test." }
+            - { id: card, text: "A second printing of card A.", feedback: "It shows the promise again, not the action." }
+          unsure: "What would show what people actually got?"
+          hint: "Ask which source reports actions, not words."
+    - id: write
+      title: Build your table
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different claim: \"The promise of equal protection of the law was broken.\""
+          moves:
+            - { label: Claim, text: "A later judgement about the clause on faith and law." }
+            - { label: Support, text: "Cases where someone was treated worse because of faith." }
+            - { label: Weaken, text: "Cases where people of different faiths were treated alike." }
+        - type: teachback
+          id: table
+          prompt: "Write your own table for the claim about posts: the claim, who said it, what would support it, what would weaken it, and one thing you do not know."
+          model: |
+            Claim: Naoroji (1901) said pledges of equality were flagrantly broken. About posts, the pledge is the 1858 clause on posts, so far as may be, for the qualified. Support: rules or refusals that shut out qualified people for race or creed. Weaken: records of qualified people of different creeds appointed alike. Not known: what such records show.
+          criteria:
+            - "The claim is kept with its speaker and year."
+            - "Support and weakening evidence are both records, not opinions."
+            - "One honest gap is stated."
+        - type: choice
+          id: fair
+          evidence: independent
+          prompt: "A classmate adds a row: \"Proof: Naoroji said it.\" What should be done with that row?"
+          options:
+            - { id: move, text: "Move it to the claim column. A writer's saying it does not prove it.", correct: true, feedback: "Yes. It shows who made the claim, not that it holds." }
+            - { id: keep, text: "Keep it, because he was writing in 1901 and knew.", feedback: "His view matters and can be tested, but it is not the test." }
+            - { id: cut, text: "Delete every mention of him from the table.", feedback: "Keep him as the person who made the claim." }
+          unsure: "Is the row evidence that tests the claim, or the claim itself?"
+          hint: "Ask what would still be true if he had said nothing."
+          retry:
+            prompt: "Another one. A row says, \"Proof: everyone says so.\" What should be done?"
+            options:
+              - { id: replace, text: "Replace it with a record that shows what happened.", correct: true, feedback: "Yes. Agreement is not a record." }
+              - { id: stays, text: "Keep it, since many people rarely err.", feedback: "Many can repeat the same mistake." }
+              - { id: none, text: "Drop the whole claim from the table.", feedback: "The claim can stay as a claim while you look for records." }
+  product: "A claim-and-evidence table with a stated gap."
+  self_check:
+    - "Each claim is linked to a named writer and year."
+    - "I kept the conditions of the 1858 clause."
+    - "I listed evidence that could weaken the claim as well as support it."
+    - "I did not say what the records show, because I have not seen them."
+  paper: "Copy the two cards onto slips. Draw the four columns on a sheet, fill them, and write your gap at the bottom."
+checks:
+  a:
+    id: ih-g11.u3.ca
+    title: Check A
+    items:
+      - id: ih-g11.u3.ca.1
+        goal: ih-g11.u3.o1
+        kind: recall
+        rationale: "Recall of the clause on faith and law from lesson 9."
+        type: choice
+        prompt: "What did the 1858 clause on religion say all alike would enjoy?"
+        options:
+          - { id: law, text: "Equal and impartial protection of the law.", correct: true, feedback: "Yes. This is the protection the clause promised to all alike." }
+          - { id: posts, text: "A post in the public service for each family.", feedback: "Posts are spoken of separately, and with conditions." }
+          - { id: money, text: "The same income for people of every faith.", feedback: "No clause read in this unit speaks of income." }
+        unsure: "Think of the words after all alike shall enjoy."
+        hint: "It concerns how the law treats people."
+      - id: ih-g11.u3.ca.2
+        goal: ih-g11.u3.o2
+        kind: meaning
+        rationale: "Meaning of position from lesson 10."
+        type: choice
+        prompt: "What does it mean to ask about a writer's position?"
+        options:
+          - { id: stand, text: "Asking where the writer stands on the matter.", correct: true, feedback: "Yes. It helps a reader see the angle from which a claim comes." }
+          - { id: seat, text: "Asking which job title the writer holds today.", feedback: "Position here means stance, not a job title." }
+          - { id: right, text: "Asking whether the writer is certainly correct.", feedback: "Knowing where someone stands does not settle whether they are right." }
+        unsure: "Think about a stance rather than a chair or a job."
+        hint: "It is about what view the writer takes."
+      - id: ih-g11.u3.ca.3
+        goal: ih-g11.u3.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, then using it to judge how far a claim goes (lesson 11)."
+        type: choice
+        prompt: "A student wants to write that every pledge was broken, without having looked. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "It tells one not to follow what one has no knowledge of, and says hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It keeps to the instruction and to what will be asked about." }
+          - { id: deny, text: "It says that a claim nobody has checked must be called false.", feedback: "The verse speaks of not following what one does not know. It does not declare unchecked claims false." }
+          - { id: eyes, text: "It says only what one has seen with one's own eyes counts.", feedback: "The verse names hearing and heart as well as sight." }
+        unsure: "Read the first sentence, then see what it names."
+        hint: "Match each part of a statement to words shown in the verse."
+      - id: ih-g11.u3.ca.4
+        goal: ih-g11.u3.o4
+        kind: apply
+        rationale: "Choosing evidence, from lesson 12."
+        type: choice
+        prompt: "A made-up pamphlet says a port's promise of equal fees was broken. What would test it best?"
+        options:
+          - { id: fees, text: "The promise's words and fee records for different traders.", correct: true, feedback: "Yes. It checks the actions against the promise." }
+          - { id: repeat, text: "A second pamphlet saying the same thing.", feedback: "A repeated claim adds no test." }
+          - { id: title, text: "The pamphlet's title page.", feedback: "A title shows an aim, not what traders paid." }
+        unsure: "What would show what was actually charged?"
+        hint: "Look for something that records actions."
+      - id: ih-g11.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a critic's sentence treated as a count."
+        type: choice
+        prompt: "A made-up teacher writes, \"Every class was neglected.\" Which note is fair?"
+        options:
+          - { id: claim, text: "The teacher judges that classes were neglected. No count of classes is shown.", correct: true, feedback: "Yes. It keeps the judgement hers and marks the missing count." }
+          - { id: all, text: "Every class was neglected, as she counted them all.", feedback: "Nothing shows she counted." }
+          - { id: none, text: "No class was neglected, since she gives no figures.", feedback: "A missing count does not prove the opposite." }
+        unsure: "Is there a count, or a judgement?"
+        hint: "Ask what would be needed to say every."
+  b:
+    id: ih-g11.u3.cb
+    title: Check B
+    items:
+      - id: ih-g11.u3.cb.1
+        goal: ih-g11.u3.o1
+        kind: recall
+        rationale: "Recall of the limits on public posts from lesson 9."
+        type: choice
+        prompt: "Which condition did the 1858 text attach to admission to public posts?"
+        options:
+          - { id: able, text: "So far as may be, and for duties people are qualified to carry out.", correct: true, feedback: "Yes. These limit the promise." }
+          - { id: faith, text: "Only for those of the ruler's own faith.", feedback: "The clause names subjects of whatever race or creed." }
+          - { id: none, text: "No condition at all; anyone would be given a post.", feedback: "The text has limits, and it speaks of admission." }
+        unsure: "Think of the words that narrow the promise."
+        hint: "A promise can carry limits on who and how far."
+      - id: ih-g11.u3.cb.2
+        goal: ih-g11.u3.o2
+        kind: meaning
+        rationale: "Meaning of argument and purpose from lesson 10."
+        type: choice
+        prompt: "A writer's purpose is best described as:"
+        options:
+          - { id: aim, text: "What the writer wants the writing to do.", correct: true, feedback: "Yes. It tells you why the writing was made." }
+          - { id: proof, text: "The evidence that shows the writer is right.", feedback: "Evidence tests a claim. Purpose is the aim of the writing." }
+          - { id: date, text: "The year in which the writing was printed.", feedback: "A date places a source in time." }
+        unsure: "Ask why someone would write at all."
+        hint: "Think about what the writer hopes will happen."
+      - id: ih-g11.u3.cb.3
+        goal: ih-g11.u3.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, linked to checking a claim before passing it on. It is not about the writers in this unit."
+        type: choice
+        prompt: "The verse speaks of news brought by a wrongdoer. What does it tell believers to do?"
+        options:
+          - { id: verify, text: "Verify it, so that they do not harm people in ignorance and then regret it.", correct: true, feedback: "Yes. It gives the step and the reason." }
+          - { id: reject, text: "Reject it at once because nothing from such a person can be checked.", feedback: "The verse says to verify it, not to reject it unchecked." }
+          - { id: share, text: "Pass it on with a warning so others can decide.", feedback: "The verse asks those who receive it to verify it." }
+        unsure: "Find the words that say what to do with the news."
+        hint: "Look for the action the verse asks for, then its purpose."
+      - id: ih-g11.u3.cb.4
+        goal: ih-g11.u3.o4
+        kind: apply
+        rationale: "Sorting evidence, from lesson 12."
+        type: sort
+        prompt: "A made-up claim: a library broke its pledge to lend to all. How does each finding bear on it?"
+        categories:
+          - { id: yes, label: "Supports it" }
+          - { id: no, label: "Weakens it" }
+          - { id: none, label: "Does not test it" }
+        items:
+          - { id: p1, text: "A rule that refused loans to one group of residents.", category: yes, feedback: "A rule barring a group goes against lending to all." }
+          - { id: p2, text: "Loan records showing residents of all groups borrowing on the same terms.", category: no, feedback: "This counts against the claim for those loans." }
+          - { id: p3, text: "The colour of the library's front door.", category: none, feedback: "It says nothing about lending." }
+          - { id: p4, text: "A note that someone was turned away for their group.", category: yes, feedback: "A shown refusal would count for the claim in that case." }
+        hint: "Ask whether each finding tells you who could borrow."
+      - id: ih-g11.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A made-up reporter writes that a harbour broke all its promises to traders. What should a careful reader say first?"
+        options:
+          - { id: which, text: "Ask which promises are meant and what records could test each.", correct: true, feedback: "Yes. It names the claim and asks for the test." }
+          - { id: accept, text: "Accept it, since the reporter wrote it down.", feedback: "Writing a claim down does not count its cases." }
+          - { id: deny, text: "Deny it, since a broad claim is always false.", feedback: "A broad claim may or may not hold. It needs testing." }
+        unsure: "What would all need before it could be checked?"
+        hint: "Ask for the items and the evidence."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
