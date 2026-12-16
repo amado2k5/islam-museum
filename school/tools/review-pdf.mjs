@@ -24,6 +24,7 @@ import { SCHOOL, REPO } from "../src/lib/util.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { makeRoutes } from "../src/lib/routes.mjs";
 import { buildSite } from "../src/build.mjs";
+import { lessonLength } from "../src/lib/times.mjs";
 
 const args = process.argv.slice(2);
 const oi = args.indexOf("--out");
@@ -112,7 +113,7 @@ const lessons = course.lessonRecords.length, units = course.unitRecords.length;
 const cover = `<section class="cover"><h1>${esc(course.title)}</h1>
 <p><strong>Review copy, built ${today}. Not published.</strong> Islam Museum School (school.islam.museum), the free school of islam.museum.
 Grade ${grade} (ages ${grade + 5} to ${grade + 6}). Edition ${esc(course.edition)}.</p>
-<p>This is the whole course as a learner can read it: ${units} units, ${lessons} lessons of about 15 minutes, one investigation and two
+<p>This is the whole course as a learner can read it: ${units} units, ${lessons} lessons of about ${lessonLength([course])} minutes, one investigation and two
 check forms per unit, four refreshers, a final exhibition and a podcast script. Every hint, model answer and feedback panel is shown
 open. In a multiple-choice question the right option is marked "[Correct answer]" and each option is followed by the feedback a
 learner gets for choosing it. Sorting and ordering tasks show their model answer. Qur'an verses are shown from the frozen Tanzil
