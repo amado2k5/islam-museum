@@ -9,7 +9,7 @@ outcome:
   can: say who Abd al-Rahman I was and why Córdoba's rulers should not be drawn as ruled by the Abbasids
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
 terms:
   - { id: line, term: line, plain: "rulers of one family who follow one another over time" }
   - { id: independent, term: independent, plain: "ruling on its own, not under another ruler's command" }
@@ -58,7 +58,7 @@ steps:
         text: These facts are from the Islam Museum record, told in the school's words.
         source: w:museum-abbasids
       - type: text
-        text: Abd al-Rahman I, a member of the Umayyad family, came to al-Andalus and ruled from 756. His line ruled independently of the Abbasids until the early 11th century. Its rulers were first called emirs, and later Abd al-Rahman III, who ruled from 912, took the title of caliph. For the end of the line the record gives 1013 or 1031; the last ruler it names, Hisham III, ruled until 1031. This lesson uses it to check Jo's arrow. The facts used here do not tell how he travelled or what he was like, and this course does not judge either family.
+        text: Abd al-Rahman I, a member of the Umayyad family, came to al-Andalus and ruled from 756. His line ruled independently of the Abbasids until the early 11th century. Its rulers were first called emirs, and Abd al-Rahman III, who came to power as emir in 912, only later took the title of caliph. For the end of the line the record gives 1013 or 1031; the last ruler it names, Hisham III, ruled until 1031. This lesson uses it to check Jo's arrow. The facts used here do not tell how he travelled or what he was like, and this course does not judge either family.
       - type: more
         title: Abd al-Rahman I
         text: These facts are from the Islam Museum record, told in the school's words.

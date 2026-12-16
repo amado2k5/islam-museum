@@ -486,3 +486,11 @@ The most important revisions concern historical accuracy, honest attribution of 
 In particular, the course should correct the Damascus chronology, the treatment of the Prophet's Mosque, the Baghdad capital and market explanations, Córdoba's bridge and palace, and the simplified account of Abbasid political authority.
 
 The course has not been approved. Human historical, scholarly and educational review remains necessary.
+
+---
+
+## Answer to the summary of changes (same chat)
+
+IH-G07-R2-H01, High, change 8 (al-Andalus chronology). Words: "then caliph Abd al-Rahman III from 912". Problem: he
+became emir in 912 and proclaimed himself caliph in 929. Fix: say so. It named no other new problem of medium
+severity or worse.

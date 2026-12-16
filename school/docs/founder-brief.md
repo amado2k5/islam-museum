@@ -10,6 +10,10 @@ deferred, signed off by the AI. No teacher, scholar or historian has reviewed it
 the succession unit, the Elephant year and the treaty lessons.
 ## Hadith 7, 16 December 2026
 
+`ih-g07` ("Cities that connected", 32 lessons) is released in the repository on the same route. Deployment is yours.
+One thing to fix outside the school: the museum's English Baghdad page gives the Basra and Kufa gates the other way
+round from Le Strange.
+
 `hd-g07` ("How did it reach us?", 32 lessons) is released in the repository on the same route: ChatGPT and Gemini
 reviewed all of it, every medium or worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed
 it off as an AI. No teacher or scholar has reviewed it. A person should look first at lesson 24 (the report about

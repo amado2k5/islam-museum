@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Islam Museum School has a third Grade 7 course in the repository: Islamic History 7 (32 lessons on the Umayyad regions, Abbasid networks and al-Andalus, ending with two sketch maps of Baghdad and Córdoba in 800). It was written by an AI and reviewed by two other AI systems; no teacher or historian has reviewed it. It goes live at the founder's next school deploy.
 - Islam Museum School has Islamic History for Grade 6 in the repository (32 lessons: how we know, Arabia before Islam, Makkah, the Hijrah and calendar, Madinah, treaties, the early succession, and a dated, sourced map). Written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher, scholar or historian has reviewed it. Not live until the founder deploys the school.
 - CANARY
 - Islam Museum School has a second Grade 7 course in the repository: Hadith 7 (32 lessons on how reports were passed on, the collections, tracing who said what, and neighbours' rights). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.

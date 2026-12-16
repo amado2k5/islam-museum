@@ -265,3 +265,10 @@ I am ready for **Part 2** (`ih-g07-part2.pdf`) in the next message.
 * **Part 1:** Not provided in this turn. (If you want a combined final total across both parts, share the Part 1 page count or Part 1 file in this thread.)
 
 *Note: This review is a pre-publication audit only and does not constitute approval of the course.*
+
+---
+
+## Answer to the summary of changes (same chat)
+
+It said there are no new problems of medium severity or worse in the changes listed, and that the course remains
+unapproved.

@@ -1,0 +1,623 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g07",
+ "scope": "The whole course: 8 units, 32 lessons, investigations, checks, refreshers, exhibition, podcast script and adults' guide.",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction).",
+ "how_it_was_settled": "Claude Sonnet 5.5 settled every finding itself against the lesson's sources and the museum's records, several of which showed that the draft was wrong. After the changes each reviewer was sent a summary in the same chat on 16 December 2026. Gemini reported no new problem of medium severity or worse; ChatGPT reported one (IH-G07-R2-H01), which was fixed.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 338,
+  "committed": false
+ },
+ "request": "Course ih-g07. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic History for Grade 7 (ages 12 to 13), \"Cities that connected\": 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition and a podcast script. It covers the Umayyad and Abbasid caliphates, garrison towns that became cities, Baghdad, Cordoba, and comparing two sketch maps at the date 800 CE. It is free, self-paced, asks for no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so; its facts come from the museum's records, which cite reference works that the school did not open. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them.\n\nThe attached PDF is the course as a learner can read it. Every hint, model answer, feedback panel and branch is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by its feedback. The grey line above each page gives its address, record id and file. The Sources appendix is the school's one shared Sources page, so it also lists works of other courses.\n\nPlease read every page in full and list every issue you find, in particular:\n1. Historical facts: wrong or unverifiable dates, names, places, directions and claims; things stated as known that are only guessed; anything the cited record could not support. Check the Round City's gates and Cordoba's buildings especially.\n2. Maps and diagrams: anything wrong, misleading or presented as measured when it is a sketch.\n3. Sunni scholarship and balance: positions misrepresented; dynasties or groups judged in the school's own voice; anything sectarian; Qur'an verses misquoted or applied to history they do not mention.\n4. Suitability for ages 12 to 13: reading level and tone; anything frightening, shaming or intrusive; safety around neighbours, visits, gifts and food. No task should ask a child for private details.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful or wrong feedback; hints or wording that give the answer away; tasks that test something other than the stated goal; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix.\nSeverity: critical = serious harm to a child, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement.\nSeparate confirmed problems from doubts. Judge Arabic only from the page images, not the extracted text layer. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, and say plainly how many pages you read in full. If anything was cut off, say which pages.\n",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g07/chatgpt-review-2026-12-16.md",
+   "findings": {
+    "critical": 0,
+    "high": 7,
+    "medium": 28,
+    "low": 8
+   },
+   "decisions": {
+    "fixed": 34,
+    "rejected": 1,
+    "deferred-low": 8
+   },
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "passes": "One pass in one chat over all 338 pages, then one check of the summary of changes.",
+   "said_it_did_not": "inspect every text-only page as an image; it did not approve the course",
+   "verdict_on_the_draft_it_read": "It asked for the historical corrections before release."
+  },
+  {
+   "by": "Gemini",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g07/gemini-review-2026-12-16.md",
+   "findings": {
+    "critical": 0,
+    "high": 0,
+    "medium": 6,
+    "low": 13
+   },
+   "decisions": {
+    "fixed": 3,
+    "rejected": 3,
+    "deferred-low": 13
+   },
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "passes": "The PDF in two parts, one per message; it said it had read all 169 pages of each. Then one check of the summary of changes.",
+   "said_it_did_not": "approve the course or confirm religious or historical accuracy"
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G07-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u1.l1, unit 1, podcast",
+   "summary": "Damascus called the capital for the whole Umayyad period",
+   "decision": "fixed",
+   "change": "Damascus is now the capital for most of the period; Marwan II held his court at Harran, as the museum record says."
+  },
+  {
+   "id": "IH-G07-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u1.l3, unit 1",
+   "summary": "The mosque of Madinah dated to the Umayyads",
+   "decision": "fixed",
+   "change": "The text now says al-Walid I built the Damascus mosque and enlarged the older mosque of Prophet Muhammad at Madinah."
+  },
+  {
+   "id": "IH-G07-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u3.l11",
+   "summary": "Lesson said no record states why a new capital was wanted",
+   "decision": "fixed",
+   "change": "The lesson now reports the record: the Abbasids looked east for a capital to stand for their family."
+  },
+  {
+   "id": "IH-G07-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u4.l15, unit 4",
+   "summary": "Lesson said no reason is recorded for moving the markets",
+   "decision": "fixed",
+   "change": "Lesson 15 and the unit were rewritten: the record gives security as the reason, and other ideas are labelled as the learner's own."
+  },
+  {
+   "id": "IH-G07-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u7.l27, u8",
+   "summary": "The Cordoba bridge treated as undated",
+   "decision": "fixed",
+   "change": "The museum record of Hisham I, after al-Maqqari, says he renewed it; both sketches for 800 now draw the bridge."
+  },
+  {
+   "id": "IH-G07-H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "u3.l9",
+   "summary": "Abbasid power after 945 oversimplified",
+   "decision": "fixed",
+   "change": "The lesson now says later caliphs such as al-Nasir tried to win authority back, and that a later line sat in Cairo."
+  },
+  {
+   "id": "IH-G07-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u2.l5, u2.l6",
+   "summary": "Founding year of Kufa and Basra stated too confidently",
+   "decision": "fixed",
+   "change": "The wording now says the record traces both to the same year, rather than asserting they began together."
+  },
+  {
+   "id": "IH-G07-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l3",
+   "summary": "\"Properly Islamic coins\" is undefined",
+   "decision": "fixed",
+   "change": "Now \"new coins with Arabic writing replaced the older Byzantine and Sasanian kinds\" throughout unit 1."
+  },
+  {
+   "id": "IH-G07-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l4",
+   "summary": "The judgement of the Umayyads stated too broadly",
+   "decision": "fixed",
+   "change": "Now \"generally negative, though some more favourable material softens it\", as the museum record words it."
+  },
+  {
+   "id": "IH-G07-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l9",
+   "summary": "End of the Abbasid caliphate not tied to a place",
+   "decision": "fixed",
+   "change": "The lesson and unit now say the rule in Baghdad ended in 1258 and a later line sat in Cairo."
+  },
+  {
+   "id": "IH-G07-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u3.l10",
+   "summary": "Umayyad rule in al-Andalus read as unbroken",
+   "decision": "fixed",
+   "change": "The lesson now says Umayyad rule was set up again in that land in 756, not that it simply carried on."
+  },
+  {
+   "id": "IH-G07-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 4 to 8 maps",
+   "summary": "Gate directions not attributed on the maps",
+   "decision": "fixed",
+   "change": "Every picture that shows the gates now has a caption saying the directions follow Guy Le Strange (1900)."
+  },
+  {
+   "id": "IH-G07-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l14, podcast",
+   "summary": "Roads from the gates treated only as guesses",
+   "decision": "fixed",
+   "change": "The lesson no longer says nobody describes the roads; it names Le Strange, and the podcast no longer says each gate was named for its road."
+  },
+  {
+   "id": "IH-G07-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u5.l19",
+   "summary": "Translation inside the House of Wisdom stated too firmly",
+   "decision": "fixed",
+   "change": "The account is now attributed to Ahmad Amin, the historian the museum record follows."
+  },
+  {
+   "id": "IH-G07-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7.l25, unit 7",
+   "summary": "The House of Wisdom in 800 not qualified",
+   "decision": "fixed",
+   "change": "Lesson 25 and unit 7 now say no foundation year is given, so it is not shown to stand in 800."
+  },
+  {
+   "id": "IH-G07-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l21",
+   "summary": "al-Andalus defined as southern Spain",
+   "decision": "fixed",
+   "change": "The term is now the Arabic name for the lands of Spain and Portugal under Muslim rule."
+  },
+  {
+   "id": "IH-G07-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6",
+   "summary": "What happened in 711 not said",
+   "decision": "fixed",
+   "change": "Lessons now say Muslim armies of the Umayyad caliphate crossed into Iberia and began to take control of it."
+  },
+  {
+   "id": "IH-G07-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l22",
+   "summary": "The governor named in the record omitted",
+   "decision": "fixed",
+   "change": "al-Hurr ibn Abd al-Rahman al-Thaqafi is now named in the lesson, recall card and unit."
+  },
+  {
+   "id": "IH-G07-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8.l30, u8.l32",
+   "summary": "The ruler of Cordoba in 800 missing",
+   "decision": "fixed",
+   "change": "al-Hakam I (796 to 822) is now named, with the museum record of him added as a source."
+  },
+  {
+   "id": "IH-G07-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l23",
+   "summary": "1013 and 1031 not explained",
+   "decision": "fixed",
+   "change": "The lesson now explains emirs and the later title of caliph, and that the last ruler named ruled until 1031."
+  },
+  {
+   "id": "IH-G07-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 6",
+   "summary": "Mosque start date handled unevenly",
+   "decision": "fixed",
+   "change": "The timeline caption now says 787 to 788 is the record's date and that al-Maqqari gives 785."
+  },
+  {
+   "id": "IH-G07-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6.l24",
+   "summary": "al-Mansur's office not distinguished",
+   "decision": "fixed",
+   "change": "He is now described as the chief minister who ran the government for Hisham II, not a caliph."
+  },
+  {
+   "id": "IH-G07-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u6, u7",
+   "summary": "Earlier evidence for the Alcazar ignored",
+   "decision": "fixed",
+   "change": "The lesson now says the course has not checked how early a palace stood there and makes no claim either way for 800."
+  },
+  {
+   "id": "IH-G07-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u7.l27",
+   "summary": "\"Right bank\" cannot be read from the sketch",
+   "decision": "fixed",
+   "change": "Lesson 27 now defines the right bank as the one on your right when you face the way the water flows."
+  },
+  {
+   "id": "IH-G07-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit 4 pictures",
+   "summary": "Dashed lines meant different things",
+   "decision": "fixed",
+   "change": "The ditch ring and al-Rusafa, both recorded, are now drawn solid, and the descriptions match."
+  },
+  {
+   "id": "IH-G07-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8.l31",
+   "summary": "The Round City confused with all of Baghdad",
+   "decision": "fixed",
+   "change": "The statement now reads \"had a round walled centre\"."
+  },
+  {
+   "id": "IH-G07-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "The strong model did not meet its own rubric",
+   "decision": "fixed",
+   "change": "The model now names a record for each half and takes the difference from the rulers, not from a silence."
+  },
+  {
+   "id": "IH-G07-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition source card",
+   "summary": "Wrong record cited for Cordoba's independence",
+   "decision": "fixed",
+   "change": "The source card now cites the museum record of the Great Mosque of Cordoba."
+  },
+  {
+   "id": "IH-G07-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l13",
+   "summary": "What is recorded read as certain",
+   "decision": "fixed",
+   "change": "The lesson now says to draw it as recorded, with the record's name, since a record can be wrong too."
+  },
+  {
+   "id": "IH-G07-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u4.l16",
+   "summary": "Built before 800 taken as still standing",
+   "decision": "fixed",
+   "change": "Lesson 26 now adds that one must also ask whether anything says the place had gone by then."
+  },
+  {
+   "id": "IH-G07-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u1.l1",
+   "summary": "\"By 2016\" handled wrongly in a made-up example",
+   "decision": "fixed",
+   "change": "The text now says the year the members joined is not given; only that they belonged by a later year."
+  },
+  {
+   "id": "IH-G07-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "u8.l29",
+   "summary": "Same date taken as enough for comparison",
+   "decision": "fixed",
+   "change": "The lesson now also requires that both lists cover the same kind of thing and count it the same way."
+  },
+  {
+   "id": "IH-G07-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course",
+   "summary": "Not enough substantive history and geography",
+   "decision": "rejected",
+   "reason": "The scope is the founder's: regions, networks, al-Andalus and two city maps at one date. More case studies need sources this course has not read."
+  },
+  {
+   "id": "IH-G07-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit checks",
+   "summary": "Verse questions repeated in every check",
+   "decision": "fixed",
+   "change": "The verse questions in the unit checks now open with their own everyday setting; the verses stay."
+  },
+  {
+   "id": "IH-G07-R2-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "change summary, u6.l23",
+   "summary": "Abd al-Rahman III read as caliph from 912",
+   "decision": "fixed",
+   "change": "The lesson now says he came to power as emir in 912 and only later took the title of caliph; no unsourced year is added."
+  },
+  {
+   "id": "IH7-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "several pages",
+   "summary": "Honorific missing or uneven after the Prophet's name",
+   "decision": "rejected",
+   "reason": "No honorific is typed, by the museum's rule: the site draws it, and the rendered page 10 shows it."
+  },
+  {
+   "id": "IH7-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "u3.l11, u5.l18",
+   "summary": "Inference equated with a guess",
+   "decision": "fixed",
+   "change": "Lesson 11 now says an inference is labelled as the learner's own, with its clues."
+  },
+  {
+   "id": "IH7-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit checks",
+   "summary": "Identical verse items in every check",
+   "decision": "fixed",
+   "change": "Each repeated prompt now opens with its own everyday setting."
+  },
+  {
+   "id": "IH7-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "adults' guide",
+   "summary": "The guide names ChatGPT and Gemini as reviewers",
+   "decision": "rejected",
+   "reason": "It is a true statement about how the course was released, followed by the statement that no teacher or historian reviewed it."
+  },
+  {
+   "id": "IH7-P2-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "unit 7 and 8 checks",
+   "summary": "Arabic scrambled in the PDF text layer",
+   "decision": "rejected",
+   "reason": "This is how the PDF export stores Arabic; the pages themselves render correctly, and ChatGPT inspected the 17 rendered verses and found no error."
+  },
+  {
+   "id": "IH7-P2-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Sources page",
+   "summary": "Qur'an 49:6 missing from the verse list",
+   "decision": "fixed",
+   "change": "Lesson 4 now shows 49:6, so the shared Sources page lists it for this course."
+  },
+  {
+   "id": "IH-G07-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH-G07-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH-G07-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH-G07-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH-G07-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH-G07-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH-G07-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH-G07-L08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-P2-03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-P2-04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-P2-05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-P2-06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-P2-07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-P2-08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  },
+  {
+   "id": "IH7-P2-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the findings file",
+   "summary": "Low finding, kept in the findings file",
+   "decision": "deferred-low",
+   "reason": "Logged and not acted on, by the founder's instruction for low findings."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

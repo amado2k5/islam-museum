@@ -370,3 +370,15 @@ No person has checked any of these.
 - **Definitions:** Companion, weak report, the chain of al-Bukhari 1.
 - **Safeguarding:** visits, gifts, food and emergencies in Units 6 and 7.
 
+## Islamic History 7 (`ih-g07`), 16 December 2026: for a historian or teacher
+
+1. The Baghdad gates: the course puts Basra south-east and Kufa south-west, after Le Strange. The museum's English
+   Baghdad record (citing the Encyclopaedia of Islam) has them the other way round. One of the two is wrong.
+2. The bridge of Cordoba drawn for 800 rests on al-Maqqari's report that Hisham I renewed it, read in the museum's
+   record, not in the book.
+3. The course makes no claim about a palace (Alcazar) at Cordoba in 800. ChatGPT says scholarship puts one there
+   from the 780s; nobody here has checked.
+4. The reasons for Baghdad's site and for moving its markets come from the museum's summary of an Encyclopaedia of
+   Islam article the school has not opened.
+5. The House of Wisdom's part in translation is given as Ahmad Amin's account; other historians judge it differently.
+6. ChatGPT's findings file lists five further doubts for specialists.
