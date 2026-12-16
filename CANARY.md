@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- A school housekeeping fix: a wording correction for Qur'an 5:8 was also listed among the verses left unchanged; the stray copy is removed. No page changes.
 - Islam Museum School, Grade 11 Islamic Studies: all 32 lessons and 8 units are drafted on a branch, on family and society, work and wealth, and living among many faiths. A draft, written by AI, not yet reviewed and not published.
 - Islam Museum School, Grade 11 Islamic Studies has begun: a syllabus, the verses and reports it will use, and five corrections of the English meaning to match the 1930 printing. No lesson is published yet.
 - Islam Museum School has its first Grade 7 course in the repository: Islamic Studies 7 (32 lessons on growing into responsibility, concessions in worship, friendship, dignity and differing with respect). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
