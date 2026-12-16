@@ -1,0 +1,145 @@
+id: hd-g08.u7.l25
+unit: hd-g08.u7
+number: 25
+slug: care-in-quoting
+title: Care before quoting
+question: Why is care needed when quoting Prophet Muhammad?
+outcome:
+  id: hd-g08.u7.o1
+  can: say what the report from al-Zubayr warns against, and why it asks for care
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: quote, term: quote, plain: "to repeat the exact words of a named person" }
+  - { id: lie, term: lie, plain: "to say something untrue while knowing it is untrue" }
+  - { id: warning, term: warning, plain: "words that tell someone about a danger before it happens" }
+sources: ["h:bukhari-107"]
+
+steps:
+  - id: open
+    title: A line for the wall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a wall display about good manners. She remembers hearing something that Prophet Muhammad said, but only the general idea. To make the display look finished, she starts to write a sentence in her own words, with his name in front of it.
+
+          Her friend stops her and asks where the sentence comes from. She does not know.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what is the main problem with her plan?
+        options:
+          - { id: name, text: "Her own words would be shown to readers as his words.", correct: true, feedback: "That is the difficulty. A reader would think these exact words are his, although she only has a general idea of them." }
+          - { id: neat, text: "A wall display should not be written in her own words at all.", feedback: "Her own words are fine on a display. The difficulty is putting them under another person's name." }
+          - { id: short, text: "The sentence is probably too short to teach anyone anything.", feedback: "Length is not the issue. Think about whose words a reader will believe they are reading." }
+        unsure: "Imagine a reader who sees the name, then the sentence. What would they believe?"
+        hint: "Think about what a name in front of a sentence tells a reader."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-107"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 107) comes from al-Zubayr ibn al-Awwam, told by his son Abdullah. The son asks why his father does not narrate from Prophet Muhammad as some others do. Al-Zubayr answers that he did not stay away from him, but he heard him warn that whoever tells lies about him should expect a place in the Fire.
+        applies: |
+          The warning is about lies told about Prophet Muhammad. We use it to take care before putting any words under his name. That is our use of it. The report does not judge the pupil in the story.
+      - type: gloss
+        term: quote
+      - type: gloss
+        term: lie
+      - type: gloss
+        term: warning
+      - type: text
+        text: |
+          Notice how the report is built. There is a question from a son, then an answer from his father. The warning sits inside the answer, so al-Zubayr gives it as part of his reason for care.
+
+          Someone who is not sure of the words has a safe choice: say so, and do not present a guess as a quotation.
+
+          Find the report in a reliable source. Outside Sahih al-Bukhari and Sahih Muslim, also ask what qualified scholars say about it. Never present a doubtful report as established.
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to write that Prophet Muhammad said something about sharing food, but cannot find where."
+        moves:
+          - { label: Ask what you have, text: "You have an idea and no place to read the words." }
+          - { label: Decide what to claim, text: "You cannot claim these are his words." }
+          - { label: Choose the next step, text: "Leave his name off until you find the report, or ask a teacher to help you find it." }
+
+  - id: try
+    title: Sort the choices
+    minutes: 3
+    blocks:
+      - type: sort
+        id: careful
+        evidence: guided
+        prompt: Which plans keep care with his name, and which do not?
+        categories:
+          - { id: careful, label: Takes care }
+          - { id: not, label: Does not yet take care }
+        items:
+          - { id: ref, text: "Find the report, check the words, and write the collection and number next to them.", category: careful, feedback: "A reader can open the same place and check." }
+          - { id: guess, text: "Write the words as you remember them, under his name, and hope they are close.", category: not, feedback: "A reader would take a memory to be his words, and nobody has checked it." }
+          - { id: unsure, text: "Say that you are not sure of the wording and will look it up first.", category: careful, feedback: "You are honest about what you know, and you have a next step." }
+          - { id: crowd, text: "Copy a line many people have shared, without looking for where it can be read.", category: not, feedback: "Many people sharing a line does not show where it comes from." }
+        after: "Care does not mean never speaking about him. It means being able to say where the words are."
+        hint: "For each plan, ask whether a reader could check where the words are."
+
+  - id: repair
+    title: Fix a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          You may worry that you once repeated a line wrongly. The calm step is to correct it: tell the people who heard it that you are not sure of the words, and find the report.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: You told a friend a line under his name, and now you doubt it. What helps?
+        options:
+          - { id: tell, text: "Say you are not sure of the words and will check, then find the report.", correct: true, feedback: "This corrects the claim without guessing and leads to a place you can read." }
+          - { id: hide, text: "Say nothing, because correcting yourself would look careless.", feedback: "Your friend may still repeat the line. A short correction stops that." }
+          - { id: stronger, text: "Repeat it with more confidence, so that your friend does not doubt it.", feedback: "Sounding sure does not make the words checked." }
+        unsure: "Which choice stops an unchecked line from travelling further?"
+        hint: "Think about what your friend might do with the line next."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A school newsletter needs one closing line. An editor suggests ending with a saying of Prophet Muhammad that he is fairly sure he has heard.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should the editor do before printing it under that name?
+        options:
+          - { id: find, text: "Find the report, compare the words, and print it only with its reference.", correct: true, feedback: "The reader gets words that can be checked, and a place to check them." }
+          - { id: sure, text: "Print it, because being fairly sure is enough for a newsletter.", feedback: "Fairly sure is not the same as checked. A printed line can be repeated by many readers." }
+          - { id: soften, text: "Change some words so that it no longer matches anything exactly, and keep the name.", feedback: "Changed words under his name are further from what was reported, not safer." }
+        reason:
+          prompt: Why does that step matter here?
+          options:
+            - { id: claim, text: "Printing the name says these words are his.", correct: true, feedback: "The name makes a claim, and the claim needs checking." }
+            - { id: look, text: "A reference makes a newsletter look serious.", feedback: "Looking serious is not the point. A reference lets a reader check the claim." }
+        unsure: "What would a reader believe the moment they read the name?"
+        hint: "Ask what the newsletter is claiming when it prints a name with a line."
+        retry:
+          prompt: "A speaker wants to begin a talk with a saying of his that she once saw on a picture online. What should she do first?"
+          options:
+            - { id: check, text: "Look for the report in a reliable source, or leave the saying out.", correct: true, feedback: "A picture is not a place where the words can be checked. Outside al-Bukhari and Muslim, also ask what qualified scholars say about it." }
+            - { id: trust, text: "Use it, because pictures with words on them are usually made with care.", feedback: "Nothing about a picture shows that anyone checked the words." }
+            - { id: longer, text: "Add a few words so that the talk begins with more force.", feedback: "Adding words would put more of her own speech under his name." }
+
+recall:
+  - { id: hd-g08.u7.l25.r1, q: "What does the report from al-Zubayr warn against?", a: "Telling lies about Prophet Muhammad: the person who does should expect a place in the Fire." }
+  - { id: hd-g08.u7.l25.r2, q: "Why is it careful to say you are not sure of the wording?", a: "Putting a name before words claims that they are that person's words. Saying you are unsure keeps the claim honest." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns: what I remember, and what I can point to. Imagine a line you might put on a display. In the first column, describe the idea without any name. In the second column, leave a space for a collection and number. Write his name before the words only when the second column is filled and checked.

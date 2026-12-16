@@ -99,6 +99,9 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 
 **D36. Grade 12 is the leaving year, stated as a design aim and nothing more (16 December 2026).** `docs/syllabus/g12-readiness.md` records what the first year of Open Islamic Education asks for and where Grades 6 to 12 teach it, with the gaps (mathematics is not taught; safe keeping of files and account security are not taught; no school course teaches Arabic pronunciation by ear). The Grade 12 courses practise notes, one stated reference style, the strongest other view, a short talk, planning and honest use of an AI assistant. No page says that finishing Grade 12 qualifies anyone for anything. The programme is named in words and not linked: lesson text holds no address and the records have no field for one outside link.
 
+**D37. Hadith 8 compares reports from the two Sahihs and grades none (16 December 2026).** `hd-g08` sets pairs of reports side by side (brother or neighbour in Muslim 45; three sayings with different thirds; five rights and six; a question before an answer; the order of the advice on ease; three and four traits of hypocrisy; gentleness), says what differs and gives no reason a report does not give. Where a report number holds two tellings the course writes the variant (2162.01, 2162.02). The traits of hypocrisy are taught as conduct to change, with Ibn Kathir's distinction between hypocrisy of belief and of deeds, and no learner labels anyone. Where an existing entry in `sources/hadith.yaml` says less than a lesson needs, the course adds its own entry (`bukhari-3-g08`, `bukhari-6019-g08`) and does not change another course's text.
+
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.

@@ -100,7 +100,9 @@ Order: `is-g08`, `hd-g08`, `ih-g08`, `qr-g08`, `ar-g08`, one branch and pull req
 for the Grade 6 session's mechanisms on `main`.
 
 - Islamic Studies 8 (`is-g08`): **released in the repository** on its AI review; `reviews/is-g08/`,
-  `docs/evidence/2026-12-16/checks-is-g08.md`. Next: Hadith (`hd-g08`).
+  `docs/evidence/2026-12-16/checks-is-g08.md`. Merged as amado2k5/islam-museum#11674.
+- Hadith 8 (`hd-g08`): **released in the repository** on its AI review; `reviews/hd-g08/`,
+  `docs/evidence/2026-12-16/checks-hd-g08.md`. Next: Islamic History (`ih-g08`).
 
 
 ## Next action

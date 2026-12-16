@@ -1,0 +1,171 @@
+id: hd-g08.u1.l1
+unit: hd-g08.u1
+number: 1
+slug: what-is-a-parallel-report
+title: Two places, one teaching
+question: What is a parallel report?
+outcome:
+  id: hd-g08.u1.o1
+  can: say what makes two reports parallel and give the reference of each one
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: parallel, term: parallel reports, plain: "in this course, two reports that carry largely the same teaching" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on to others" }
+  - { id: reference, term: reference, plain: "the collection and number that let someone find a report" }
+sources: ["h:bukhari-13", "h:muslim-45"]
+
+steps:
+  - id: open
+    title: Two cards on a desk
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a display about caring for others. She has two cards. One is marked Sahih al-Bukhari, number 13. The other is marked Sahih Muslim, number 45. When she reads them, they seem to be about the same thing. She wonders whether to keep both.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you want to check first, before you decide whether the two cards belong together?
+        options:
+          - id: teaching
+            text: What each report actually says, side by side.
+            correct: true
+            feedback: "Yes. Whether two reports carry the same teaching can only be seen by reading what each one says."
+          - id: number
+            text: Whether the two numbers are close to each other.
+            feedback: "Each collection numbers its own reports. The numbers help you find a report, but they do not show what it is about."
+          - id: collection
+            text: Whether the two cards name the same collection.
+            feedback: "Two reports in different collections can still carry the same teaching. Think about what would show that."
+        unsure: "Imagine the references were hidden. What could still tell you that the two belong together?"
+        hint: "Ask what a card's reference tells you, and what it does not."
+
+  - id: read
+    title: Read both
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: The first card
+        teach: |
+          A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves.
+      - type: source
+        ref: "h:muslim-45"
+        teach_heading: The second card
+        teach: |
+          A report in Sahih Muslim (number 45), also narrated by Anas ibn Malik, carries the same teaching. Its first wording says brother, then adds that or he said neighbour. It gives a second wording too.
+      - type: gloss
+        term: parallel
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: reference
+      - type: text
+        text: |
+          These two are *parallel reports*. The idea at the centre is the same in both: a person's faith is linked to wanting for another what one wants for oneself.
+
+          The course reads this as wanting good things for another, not every wish. It also does not use the report as a test of who is a Muslim.
+
+          When you meet two reports like this, resist two quick moves. The first is to treat them as one and keep only the sentence you like. The second is to treat them as two unrelated sayings because a word or two differs. Reading them side by side avoids both.
+
+          Parallel does not mean identical. It also does not mean that one is a copy of the other. It is simply a reason to read them side by side. Each keeps its own reference, so a reader can find it and check.
+      - type: figure
+        asset: hd-g08-u1-two-columns
+      - type: example
+        title: A worked example
+        setup: "You want to say why you put these two cards side by side."
+        moves:
+          - { label: Name both, text: "Sahih al-Bukhari 13 and Sahih Muslim 45, both narrated by Anas ibn Malik." }
+          - { label: Say what is shared, text: "Both link faith to loving for another what you love for yourself." }
+          - { label: Keep them apart, text: "Each card keeps its own wording and its own number." }
+
+  - id: try
+    title: Parallel or not?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: "Which of these statements about the two cards is shown by the cards themselves, and which goes further?"
+        categories:
+          - { id: shown, label: "The cards show this" }
+          - { id: further, label: "The cards do not show this" }
+        items:
+          - { id: narr, text: "Both reports are narrated by Anas ibn Malik.", category: shown, feedback: "Each card names Anas ibn Malik as narrator." }
+          - { id: idea, text: "Both speak about loving for another what one loves for oneself.", category: shown, feedback: "That idea is in both." }
+          - { id: copy, text: "Muslim copied his wording from Bukhari.", category: further, feedback: "Nothing on either card says how one collection relates to the other." }
+          - { id: better, text: "The report in Bukhari is the better one of the two.", category: further, feedback: "Neither card compares them. In this course we describe each report and do not rank them." }
+          - { id: refs, text: "Each report has its own collection and number.", category: shown, feedback: "Bukhari 13 and Muslim 45 are two separate references." }
+        hint: "For each statement, ask which line of which card you could point to."
+        unsure: "Read the two source summaries again, then check each statement against them."
+
+  - id: repair
+    title: Fix the merged card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil wrote one sentence using both reports and gave only the reference Bukhari 13. What is the main problem?"
+        options:
+          - id: lost
+            text: A reader cannot tell which words come from which report.
+            correct: true
+            feedback: "Yes. When two reports are blended, the second one disappears and its wording cannot be checked."
+          - id: long
+            text: A blended sentence is too long for a display card.
+            feedback: "Length is not the problem here. Think about what a reader could check with one reference."
+          - id: both
+            text: Two reports can never appear on the same display.
+            feedback: "They can appear side by side. The question is whether each stays with its own reference."
+        unsure: "Imagine someone opens Bukhari 13 looking for every word on the card. What might they find missing?"
+        hint: "Follow the reference back and see what a reader would compare."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two reports on a school noticeboard both ask people to speak kindly, and each has its own reference. What makes it fair to call them parallel?"
+        options:
+          - id: same
+            text: When read side by side, they carry largely the same teaching.
+            correct: true
+            feedback: "Yes. Parallel is about the teaching shared, which you see by reading both."
+          - id: nearby
+            text: They are pinned next to each other under one heading.
+            feedback: "Someone chose where to pin them. That does not show what either one says."
+          - id: identical
+            text: Every word of the first is found again in the second.
+            feedback: "Parallel reports may differ in wording. Think about what stays the same even so."
+        reason:
+          prompt: What else should each card keep?
+          options:
+            - id: own
+              text: Its own reference.
+              correct: true
+              feedback: "Yes. That is how each wording can be checked."
+            - id: shared
+              text: The other card's reference.
+              feedback: "A reference must lead to the words on its own card."
+        unsure: "Ask what the word parallel is about: the place, the numbers or the teaching."
+        hint: "Think about what you would have to read to decide."
+        retry:
+          prompt: "A friend says two reports are parallel because both are in Sahih Muslim. Is that enough?"
+          options:
+            - { id: no, text: "No. You have to read whether they carry largely the same teaching.", correct: true, feedback: "Yes. One collection holds many different teachings." }
+            - { id: yes, text: "Yes. Reports from one collection always say the same thing.", feedback: "A collection holds reports on many subjects. The name of the book is not enough." }
+            - { id: numbers, text: "Only if their numbers are next to each other.", feedback: "Nearby numbers still do not show what the two say. Read them." }
+
+recall:
+  - { id: hd-g08.u1.l1.r1, q: "What makes two reports parallel, as this course uses the word?", a: "They carry largely the same teaching, even if the wording differs." }
+  - { id: hd-g08.u1.l1.r2, q: "Why keep each report's own reference?", a: "So that a reader can find each one and check its wording." }
+
+paper:
+  title: Two cards on paper
+  text: |
+    Fold a page into two columns. Head one Sahih al-Bukhari 13 and the other Sahih Muslim 45. Under each, write the narrator and, in your own words, what it says. Underline the idea the two share.
