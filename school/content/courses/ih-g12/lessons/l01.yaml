@@ -9,7 +9,7 @@ outcome:
   can: sort sources about recent times by kind and say what each can and cannot show
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
 terms:
   - { id: source, term: source, plain: "anything you learn from about the past, such as a report, a record or a person's account" }
   - { id: kind, term: kind of source, plain: "what sort of thing it is and who made it, which tells you what it is able to show" }

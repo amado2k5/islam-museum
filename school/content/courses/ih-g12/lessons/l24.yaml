@@ -9,7 +9,7 @@ outcome:
   can: read a building as evidence, separating what is recorded from what is inferred
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
 terms:
   - { id: terminal, term: terminal, plain: "the part of an airport where travellers arrive and leave" }
   - { id: infer, term: infer, plain: "to work something out from clues without being told it" }
@@ -92,7 +92,7 @@ steps:
           - { id: year, text: The terminal was completed in 1981., category: rec, feedback: "The date is in the account." }
           - { id: prize, text: It received an award in the 1981 to 1983 cycle., category: rec, feedback: "This is in the account too." }
           - { id: air, text: It was meant to serve pilgrims who came by air., category: inf, feedback: "A pilgrim terminal at an airport points to air travellers, though the facts do not say it outright." }
-          - { id: cap, text: It could hold every pilgrim of a season at once., category: none, feedback: "No capacity is given." }
+          - { id: cap, text: It could hold every pilgrim of a season at once., category: none, feedback: "The page gives an estimate for one time: 50,000 arriving or 80,000 departing. That is far below a season of nearly two million." }
         hint: "Ask: was I told it, could I work it out, or neither?"
 
   - id: repair
@@ -139,7 +139,7 @@ steps:
 
 recall:
   - { id: ih-g12.u6.l24.r1, q: "What is recorded about the pilgrim terminal at Jeddah airport?", a: "It was tented, completed in 1981 and received an Aga Khan Award for Architecture in the 1981 to 1983 cycle." }
-  - { id: ih-g12.u6.l24.r2, q: "Name one thing you cannot know about it from these facts.", a: "For example how many it could hold, how many used it or whether it eased crowding." }
+  - { id: ih-g12.u6.l24.r2, q: "Name one thing you cannot know about it from these facts.", a: "For example how many used it, or whether it eased crowding." }
 
 paper:
   title: Without a screen

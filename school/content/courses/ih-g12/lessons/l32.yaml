@@ -9,7 +9,7 @@ outcome:
   can: revise work against a checklist, record what you changed and why, and plan further study
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g12/review-log.json" }
 terms:
   - { id: revise, term: revise, plain: "to check your work against a standard and change what falls short" }
   - { id: checklist, term: checklist, plain: "a short list of things your work must do" }
@@ -47,7 +47,7 @@ steps:
       - type: more
         title: The figure Karim needs
         source: w:ih12-pew-change
-        text: According to Pew Research Center (2025), there were about 1.68 billion Muslims in 2010, 23.9% of the world's people, and about 2.02 billion in 2020, 25.6%.
+        text: According to Pew Research Center (2025), there were about 1.68 billion Muslims in 2010, 23.9% of the world's people, and about 2.02 billion in 2020, 25.6%. Its 2024 report on migrants, used earlier in this course, gives the 2020 share as about 25%.
       - type: gloss
         term: revise
       - type: gloss
