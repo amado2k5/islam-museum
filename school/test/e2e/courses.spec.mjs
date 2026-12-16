@@ -36,10 +36,18 @@ test("the continue button names the course, and quick review goes to that course
 });
 
 test("search on /en/explore/ finds lessons of every course", async ({ page }) => {
-  await open(page, "/en/explore/");
-  await page.locator("[data-search] input").fill("the missing box");
-  const results = page.locator("[data-search-results] a");
-  await expect(results.first()).toBeVisible();
-  const courses = await results.evaluateAll((as) => new Set(as.map((a) => a.getAttribute("href").split("/")[4])).size);
-  expect(courses).toBeGreaterThan(1);
+  // Each course's own first lesson is searched by its title: courses need not share any word.
+  await open(page, "/en/grades/6/");
+  const courses = await page.locator(".course-list a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+  expect(courses.length).toBeGreaterThan(1);
+  for (const course of courses) {
+    await open(page, course);
+    const title = await page.locator("[data-lesson-link]").first().getAttribute("href");
+    await open(page, title);
+    const words = (await page.locator("main h1").first().innerText()).trim();
+    await open(page, "/en/explore/");
+    await page.locator("[data-search] input").fill(words);
+    await expect(page.locator(`[data-search-results] a[href^="${course}"]`).first()).toBeVisible();
+  }
 });
+
