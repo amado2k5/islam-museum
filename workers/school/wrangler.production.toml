@@ -37,7 +37,10 @@ bucket_name = "islam-museum-search"
 # X-Robots-Tag: noindex, nofollow and /robots.txt disallows everything. Whether a released edition is opened to
 # search engines is the founder's decision, made by changing this one line to "allow" (a release build:
 # school/docs/decisions.md D10 and D20). Even then the Worker keeps a preview closed: "allow" opens a release only.
-ROBOTS = "noindex"
+# Opened on 16 December 2026 on the founder's instruction, in chat, after he deployed the first released edition
+# (school/docs/decisions.md D25). It takes effect at his next production deploy. To close the school again, set it
+# back to "noindex" and deploy.
+ROBOTS = "allow"
 # The IndexNow key, public by design. Empty: /<key>.txt is an ordinary 404 and nothing is announced. The production
 # deploy passes the key from the repository secret SCHOOL_INDEXNOW_KEY when the founder has set one.
 INDEXNOW_KEY = ""
