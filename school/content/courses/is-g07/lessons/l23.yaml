@@ -9,7 +9,7 @@ outcome:
   can: turn a wish for oneself into a matching wish and a helpful act for someone else
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: wish, term: wish, plain: "something good that you hope will happen" }
   - { id: envy, term: envy, plain: "being upset that someone else has a good thing, and wanting them not to have it" }
@@ -51,7 +51,7 @@ steps:
         teach: |
           A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves.
         applies: |
-          The lesson practises this with friends and classmates: think of a good you would love to have, then want it for the other person too. This is a standard to aim at yourself. It is not a test for judging anyone else's faith.
+          The lesson practises this with friends and classmates: think of a good you would love to have, then want it for the other person too. This is a standard to aim at yourself. It is not a test for judging anyone else's faith. This course reads it as a high aim to grow towards: feeling a pang of envy does not mean that a person has stopped being a Muslim.
       - type: gloss
         term: wish
       - type: gloss

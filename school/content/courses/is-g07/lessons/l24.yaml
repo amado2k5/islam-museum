@@ -9,7 +9,7 @@ outcome:
   can: tell a sign from a guess, choose a safe and kind response, and know when to get an adult
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: sign, term: sign, plain: "something you can see or hear that may mean something is wrong" }
   - { id: trusted-adult, term: trusted adult, plain: "a grown-up who listens and helps to keep people safe, such as a parent or a teacher" }
@@ -106,7 +106,7 @@ steps:
       - type: safety
         title: Do not carry it alone
         text: |
-          If a friend may be hurt, in danger or thinking of harming themselves, tell a trusted adult straight away. You do not need proof. Never keep a secret about someone's safety, even if you promised. If the first adult does not help, tell another.
+          If a friend may be hurt, in danger or thinking of harming themselves, tell a trusted adult straight away. If home is the unsafe place, choose an adult outside it, such as a teacher. If someone is in danger right now, call the emergency services or ask an adult to. You do not need proof. Never keep a secret about someone's safety, even if you promised. If the first adult does not help, tell another.
 
   - id: transfer
     title: Try somewhere new
@@ -140,7 +140,7 @@ steps:
         retry:
           prompt: "Another one. A friend sends a message: \"I don't feel safe at home tonight. Don't tell.\" What do you do?"
           options:
-            - { id: adult, text: "Tell a trusted adult straight away, and tell your friend that you are getting help.", correct: true, feedback: "Yes. You do not need to check whether it is true first. An adult can act." }
+            - { id: adult, text: "Tell a safe adult straight away, and tell your friend you are getting help if that is safe.", correct: true, feedback: "Yes. You do not need to check whether it is true first. An adult can act." }
             - { id: morning, text: "Reply with kind words, and ask about it again when you see them next day.", feedback: "Kind words help, but tonight cannot wait until tomorrow. Get an adult now." }
             - { id: friends, text: "Ask a group of friends what they think, so that you can decide together.", feedback: "This spreads something private, and friends of your age cannot make them safe." }
 

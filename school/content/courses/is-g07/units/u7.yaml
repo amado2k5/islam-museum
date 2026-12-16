@@ -232,7 +232,7 @@ checks:
         kind: apply
         rationale: "Application of lesson 25: observation and inference about an unfamiliar person."
         type: sort
-        prompt: "A visitor to your school takes off their shoes at the library door. Sort each sentence."
+        prompt: "You see a visitor take off their shoes at the library door and leave them there. Sort each sentence."
         categories:
           - { id: obs, label: Observation }
           - { id: inf, label: Inference }
@@ -250,9 +250,9 @@ checks:
         prompt: "A younger pupil from a different club drops a box of beads in your club's room. A friend says, \"Not one of ours. Leave it to them.\" What do you do?"
         options:
           - { id: help, text: "Offer to help pick up the beads, without remarking on the spill.", correct: true, feedback: "Yes. The pupil's club does not change what they are owed, and no remark is needed." }
-          - { id: laugh, text: "Help, and joke that their club is well known for dropping things.", feedback: "The help comes with mockery of a whole group." }
-          - { id: remind, text: "Help, and ask them to remember that your club came to the rescue.", feedback: "That follows the help with a reminder of the favour." }
+          - { id: wait, text: "Wait politely for someone from their club to arrive, so that you do not interfere.", feedback: "It sounds polite, but the pupil is left alone with the spill while you could help now." }
+          - { id: remind, text: "Help, and then suggest that their club leader teaches them to carry boxes safely.", feedback: "The help comes with a correction nobody asked for, and can make a small accident feel like a failing." }
         unsure: "Would your friend say the same if the beads belonged to someone in your own club?"
         hint: "Ask whether each reply leaves the pupil as respected as before."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

@@ -39,7 +39,7 @@ investigation:
           clues:
             - { id: verse, label: "Note A · the verse", reveal: "Qur'an 4:101 mentions shortening the prayer when travelling if you fear attack." }
             - { id: report, label: "Note B · the report", reveal: "Sahih Muslim 686: shortening when danger is gone is a charity Allah has given, so accept it." }
-            - { id: schools, label: "Note C · the lesson note", reveal: "The Sunni schools differ on details, such as distance, and on whether shortening is required or a choice." }
+            - { id: schools, label: "Note C · the lesson note", reveal: "The Sunni schools differ on some details of how this applies." }
         - type: choice
           id: answer
           evidence: guided
@@ -70,8 +70,8 @@ investigation:
             - { id: scholar, label: "Take it to a scholar" }
           items:
             - { id: q1, text: "Is shortening still a gift when there is no danger?", category: notes, feedback: "Note B answers this." }
-            - { id: q2, text: "Is this trip far enough for our family?", category: scholar, feedback: "Note C says the schools differ on distance." }
-            - { id: q3, text: "Must we shorten, or may we choose?", category: scholar, feedback: "Note C says the schools differ on this." }
+            - { id: q2, text: "Is this trip far enough for our family?", category: scholar, feedback: "Note C says the schools differ on details, so ask." }
+            - { id: q3, text: "Must we shorten, or may we choose?", category: scholar, feedback: "This is one of the details to ask about." }
             - { id: q4, text: "Does the verse mention fear of attack?", category: notes, feedback: "Note A says that it does." }
           hint: "Ask whether a note gives the answer, or only says that answers differ."
     - id: card
@@ -208,7 +208,7 @@ checks:
         kind: apply
         rationale: "Lesson 16: the verse on sickness and fasting applied to a new fictional case."
         type: choice
-        prompt: "A fictional man is ill during some fasting days. Going by the verse 2:184, what does it give a sick person?"
+        prompt: "A fictional man has a passing illness during some fasting days. Going by the verse 2:184, what does it give a sick person?"
         options:
           - { id: days, text: "The same number of days at another time.", correct: true, feedback: "Yes. The verse says other days for the sick and the traveller." }
           - { id: none, text: "A full release with nothing at all to do.", feedback: "The verse speaks of other days, not of nothing. Details about long illness go to a scholar." }
@@ -228,4 +228,4 @@ checks:
         unsure: "Is the neighbour entitled to decide what she can do?"
         hint: "Ask what the report gives to a person who cannot stand."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

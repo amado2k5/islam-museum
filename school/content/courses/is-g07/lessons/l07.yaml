@@ -9,10 +9,10 @@ outcome:
   can: retell Qur'an 31:16-17 and tell apart what Luqman asks his son to do from what he tells him about Allah
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: enjoin, term: enjoin, plain: "to urge or instruct someone to do something" }
-  - { id: iniquity, term: iniquity, plain: "serious wrong" }
+  - { id: iniquity, term: iniquity, plain: "wrong" }
   - { id: persevere, term: persevere, plain: "to keep going when something is hard" }
 sources: ["q:31:16-17"]
 
@@ -52,7 +52,7 @@ steps:
         teach: |
           These verses are in Surah Luqman, and Luqman speaks to his son. First he says that even something as small as a grain of mustard-seed, hidden in a rock, in the heavens or in the earth, Allah will bring out. Allah is Subtile and Aware.
 
-          Then he asks his son to establish worship, to enjoin kindness, to forbid iniquity, and to persevere whatever happens to him. He says this belongs to steadfastness of heart.
+          Then he asks his son to keep up the prayer (the word here is worship, and it means salah), to urge what is recognised as right, to forbid what is wrong, and to persevere whatever happens to him. He says this belongs to steadfastness of heart.
         applies: |
           The lesson uses these verses to see how a parent teaches a child about duties before adult life. It does not set a task or an age for you.
       - type: gloss

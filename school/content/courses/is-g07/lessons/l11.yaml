@@ -9,7 +9,7 @@ outcome:
   can: choose a repair that fits the harm done to a person
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: wrong, term: to wrong someone, plain: "to treat a person unfairly or harm them without right" }
   - { id: honour, term: honour, plain: "a person's good name and the respect they are owed" }
@@ -48,7 +48,7 @@ steps:
         term: honour
       - type: text
         text: |
-          The report speaks of asking pardon. In this lesson we add a matching repair: give back or replace what was taken, and correct what was said. The person may need time, and you cannot make them forgive.
+          The report speaks of asking pardon. In this lesson we add a matching repair: give back or replace what was taken, and correct what was said. The person may need time, and you cannot make them forgive. If unkind words were said where the person never heard them, telling them could hurt them again: ask a parent or a scholar you trust how to put it right.
       - type: source
         ref: "q:4:110"
         teach_heading: And asking Allah

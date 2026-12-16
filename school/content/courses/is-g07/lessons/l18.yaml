@@ -9,7 +9,7 @@ outcome:
   can: name tayammum as the Qur'an's answer when water cannot be found, and leave the details to a teacher
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: wudu, term: wudu, plain: "the washing that makes a Muslim ready for prayer" }
   - { id: tayammum, term: tayammum, plain: "wiping the face and hands with clean earth to get ready for prayer when water cannot be used" }
@@ -78,7 +78,7 @@ steps:
         branches:
           - id: ask
             label: Ask her aunt whether there is water anywhere else
-            outcome: "Her aunt says there are two full bottles of clean water in the car, kept for washing and drinking."
+            outcome: "Her aunt says there is plenty of drinking water in the car, and a separate full container kept for washing."
             follow:
               type: choice
               id: found

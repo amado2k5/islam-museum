@@ -9,10 +9,11 @@ lessons: [is-g07.u2.l5, is-g07.u2.l6, is-g07.u2.l7, is-g07.u2.l8]
 likely_error: "Thinking everyone becomes answerable on the same birthday."
 repair: "The report speaks of growing up and gives no birthday. It differs from person to person. For a question about yourself, ask a parent or trusted adult."
 summary_points:
-  - "A report in Sunan Abi Dawud says nothing is written against a child until the child grows up. Al-Albani and others graded it sound; one scholar graded it weak."
+  - "A report in Sunan Abi Dawud says nothing is written against a child until the child grows up. Al-Albani and others graded it sound; Zubayr Ali Zai graded it weak."
   - "A time of learning can use small steps, a check and a next try."
   - "In Qur'an 31:16-17, Luqman tells his son that Allah will bring out even what is tiny, and asks him to worship, urge kindness, forbid wrong and persevere."
   - "A question about yourself goes to a parent or trusted adult. A general question can go to a teacher or scholar."
+  - "Religious maturity, when a person becomes answerable, is not the same as feeling grown up or being given more jobs."
 key_visual: is-g07-u2-pen-lifted
 handout:
   title: A card for asking
@@ -51,7 +52,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            A report in Sunan Abi Dawud (number 4398) says nothing is written against a child until the child grows up. Al-Albani and others graded it sound; one scholar graded it weak. The new pupil has heard something else.
+            A report in Sunan Abi Dawud (number 4398) says nothing is written against a child until the child grows up. Al-Albani and others graded it sound; Zubayr Ali Zai graded it weak. The new pupil has heard something else.
         - type: choice
           id: claim
           evidence: independent
@@ -109,9 +110,9 @@ checks:
         type: choice
         prompt: "Which list gives the three in the report about the pen being lifted?"
         options:
-          - { id: right, text: "A sleeper, a person not in their right mind, and a child.", correct: true, feedback: "Yes. Each is named with a change that ends it." }
+          - { id: right, text: "A sleeper, a person who has lost the use of their reason, and a child.", correct: true, feedback: "Yes. Each is named with a change that ends it." }
           - { id: traveller, text: "A sleeper, a traveller on a journey, and a child.", feedback: "Travel is not one of the three in this report." }
-          - { id: forget, text: "A person who forgets, a person not in their right mind, and a child.", feedback: "Forgetting is not one of the three here. Think of the first one: they wake." }
+          - { id: forget, text: "A person who forgets, a person who has lost the use of their reason, and a child.", feedback: "Forgetting is not one of the three here. Think of the first one: they wake." }
         unsure: "Each of the three is followed by \"until\". Which changes can you remember?"
         hint: "Ask which changes end each case, then who goes with each change."
       - id: is-g07.u2.ca.2
@@ -229,4 +230,4 @@ checks:
         unsure: "Does the report mention birthdays at all?"
         hint: "Ask what the report names as the change for a child."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

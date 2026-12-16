@@ -6,15 +6,15 @@ title: The snapped bridge
 question: What can you do after doing wrong?
 outcome:
   id: is-g07.u3.o1
-  can: name the steps of turning back after a wrong, which are admitting it, stopping, asking pardon and repairing
+  can: name the steps of turning back after a wrong, which are being sorry and admitting it, stopping for good, asking pardon and repairing
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: pardon, term: pardon, plain: "forgiveness: letting a wrong be forgiven" }
   - { id: turn-back, term: turning back, plain: "leaving a wrong and returning to what is right. In Arabic this is called tawbah" }
   - { id: repair, term: repair, plain: "doing what you can to put right the harm a wrong has caused" }
-sources: ["q:4:110", "h:bukhari-2449"]
+sources: ["q:4:110", "h:bukhari-2449", "w:riyad-al-salihin"]
 
 steps:
   - id: open
@@ -45,7 +45,11 @@ steps:
         teach: |
           This verse speaks of anyone who does evil or wrongs their own soul, and then asks Allah's pardon. That person will find Allah Forgiving and Merciful.
         applies: |
-          The verse names asking Allah's pardon. This course sets out turning back in four steps: admit, stop, ask pardon and repair. The four-step list is our teaching plan, not the wording of the verse. It helps you see what is still left to do.
+          The verse names asking Allah's pardon. This course sets out turning back in four steps: admit it and be truly sorry, stop and mean not to do it again, ask pardon, and repair. The four-step list is our teaching plan, not the wording of the verse. It helps you see what is still left to do. The scholar al-Nawawi wrote that turning back asks a person to stop the wrong, to regret it and to resolve not to return to it, and, where another person's right is involved, to put that right too.
+      - type: more
+        title: Where the list of conditions comes from
+        text: "Al-Nawawi (died 676 AH) gathered reports in his book Riyad al-Salihin. At the start of its chapter on repentance he sets out what scholars said turning back asks."
+        source: "w:riyad-al-salihin"
       - type: gloss
         term: pardon
       - type: gloss
@@ -62,7 +66,7 @@ steps:
         title: A worked example
         setup: "Sumaya scribbled on a shared class poster while the others were out."
         moves:
-          - { label: Admit, text: "She says honestly: I did that." }
+          - { label: Admit and be sorry, text: "She is sorry she did it, and says honestly: I did that." }
           - { label: Stop, text: "She puts the pen down and means not to do it again." }
           - { label: Ask pardon, text: "She asks Allah's pardon, and asks the group who made the poster." }
           - { label: Repair, text: "She offers to redraw the spoiled corner." }
@@ -139,7 +143,7 @@ steps:
             - { id: sorry, text: "Tell his brother he is sorry, ask Allah's pardon, and take more paper the next week.", feedback: "Pardon is asked, but the taking has not stopped and nothing is given back." }
 
 recall:
-  - { id: is-g07.u3.l9.r1, q: "What are the four steps of turning back used in this course?", a: "Admit the wrong, stop doing it, ask pardon and repair what you can. The list is the course's teaching plan." }
+  - { id: is-g07.u3.l9.r1, q: "What are the four steps of turning back used in this course?", a: "Admit it and be truly sorry; stop and mean not to do it again; ask pardon; repair what you can. The layout in four steps is the course's teaching plan." }
   - { id: is-g07.u3.l9.r2, q: "What does Qur'an 4:110 say about someone who does wrong and then asks Allah's pardon?", a: "That person will find Allah Forgiving and Merciful." }
 
 paper:

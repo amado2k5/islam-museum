@@ -9,7 +9,7 @@ lessons: [is-g07.u3.l9, is-g07.u3.l10, is-g07.u3.l11, is-g07.u3.l12]
 likely_error: "Thinking that asking Allah's pardon settles what was taken from a person."
 repair: "Ask Allah's pardon, and also give back what was taken and ask the person's pardon."
 summary_points:
-  - "This course sets out turning back in four steps: admit, stop, ask pardon and repair."
+  - "This course sets out turning back in four steps: admit it and be truly sorry, stop and mean not to do it again, ask pardon, and repair."
   - "Qur'an 39:53 says not to despair of Allah's mercy. A wrong still matters, and there is a way back."
   - "When a person has been wronged, ask their pardon too, and make a repair that fits the harm."
   - "A report says the strong person is the one who controls themselves when angry."
@@ -121,7 +121,7 @@ checks:
         type: choice
         prompt: "Which list gives the four steps of turning back used in this unit?"
         options:
-          - { id: four, text: "Admit the wrong, stop doing it, ask pardon, repair what you can.", correct: true, feedback: "Yes. These are the four steps this course uses." }
+          - { id: four, text: "Admit it and be sorry, stop for good, ask pardon, repair what you can.", correct: true, feedback: "Yes. These are the four steps this course uses." }
           - { id: hide, text: "Regret the wrong, hide it well, ask pardon, promise to do better.", feedback: "Hiding it leaves out admitting, and no repair is made." }
           - { id: blame, text: "Admit the wrong, explain who caused it, ask pardon, then forget it.", feedback: "Passing on the blame is not a step, and forgetting it leaves the harm unrepaired." }
         unsure: "Think of the four stepping stones. What happens first, and what mends the harm?"
@@ -241,4 +241,4 @@ checks:
         unsure: "What does the neighbour still not know, and what do they still not have?"
         hint: "Ask who was harmed, and which choice puts something right for that person."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

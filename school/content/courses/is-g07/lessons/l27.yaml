@@ -9,7 +9,7 @@ outcome:
   can: spot mockery and a hurtful name, tell them apart from honest comment, and choose a repair
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: deride, term: deride, plain: "to laugh at someone in a way that looks down on them" }
   - { id: defame, term: defame, plain: "to say things that damage a person's good name" }
@@ -201,7 +201,7 @@ steps:
         retry:
           prompt: "Another one. A classmate shows you a drawing of a team-mate's lopsided kite with the words \"World's worst maker\" and asks you to hand it round. What do you do?"
           options:
-            - { id: refuse, text: "Do not pass it on, say why briefly, and tell an adult if it spreads.", correct: true, feedback: "Yes. You stop your part of it and get help if it goes further." }
+            - { id: refuse, text: "Do not pass it on, say why briefly if it is safe, and tell a trusted adult.", correct: true, feedback: "Yes. You stop your part of it, and someone who can stop the rest hears about it now." }
             - { id: pass, text: "Pass it on only to people who will not show it to the team-mate.", feedback: "The drawing still damages the team-mate's good name with each new reader." }
             - { id: fix, text: "Change the words to \"World's second worst\" so that it is gentler.", feedback: "It is still mockery of a person. A comment about the kite would be a different thing." }
 

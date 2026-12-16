@@ -9,7 +9,7 @@ outcome:
   can: retell the report about the three people from whom the pen is lifted, and say that growing up differs from person to person
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: answerable, term: answerable, plain: "having to answer for what you did or left undone" }
   - { id: report, term: report, plain: "an account of what Prophet Muhammad said or did, passed on by people" }
@@ -40,7 +40,7 @@ steps:
             text: That something changes for a child when the child says they are ready.
             feedback: "Being willing is good, but the report you are about to read does not wait for a child to announce anything. Look for what it names."
         unsure: "Make your best guess, then check it against the report. Does it point to a number, a choice or a change in the person?"
-        hint: "Ask what has to happen: a date arriving, a person deciding, or a person changing?"
+        hint: "Ask what a report would need to name in order to say when something changes for a person."
 
   - id: read
     title: The report about three
@@ -50,9 +50,9 @@ steps:
         ref: "h:abudawud-4398"
         teach_heading: What the report says
         teach: |
-          A report in Sunan Abi Dawud (number 4398), narrated by Aishah, says that the pen is lifted from three, meaning that nothing is written against them. They are a sleeper until they wake, a person who is not in their right mind until they recover, and a child until they grow up.
+          A report in Sunan Abi Dawud (number 4398), narrated by Aishah, says that the pen is lifted from three, meaning that nothing is written against them. They are a sleeper until they wake, a person who has lost the use of their reason until they recover, and a child until they grow up.
         applies: |
-          Al-Albani and others graded this report sound. One scholar graded it weak. This lesson uses it to ask when a person becomes answerable for worship. The report itself does not list duties, and it names no age.
+          Al-Albani and others graded this report sound. Zubayr Ali Zai graded it weak. This lesson uses it to ask when a person becomes answerable for worship. The report itself does not list duties, and it names no age. Scholars call the stage at which a person becomes answerable religious maturity. It is not the same as feeling grown up or being given more jobs at home, and a parent or a scholar you trust can explain it. The report speaks of reason too: it is not about every illness of body or mind.
       - type: gloss
         term: report
       - type: gloss
@@ -171,7 +171,7 @@ steps:
             - { id: teacher, text: "\"Yes, if the teacher announces that the whole class is now grown up.\"", feedback: "The report does not give this to an announcement. It names growing up." }
 
 recall:
-  - { id: is-g07.u2.l5.r1, q: "Who are the three in the report, and until when?", a: "A sleeper until they wake, a person not in their right mind until they recover, and a child until they grow up." }
+  - { id: is-g07.u2.l5.r1, q: "Who are the three in the report, and until when?", a: "A sleeper until they wake, a person who has lost the use of their reason until they recover, and a child until they grow up." }
   - { id: is-g07.u2.l5.r2, q: "Does the report give a birthday for growing up?", a: "No. It speaks of growing up. That differs from person to person, and questions about yourself go to a parent or trusted adult." }
 
 paper:

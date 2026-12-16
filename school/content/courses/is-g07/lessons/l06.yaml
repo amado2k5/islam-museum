@@ -2,19 +2,19 @@ id: is-g07.u2.l6
 unit: is-g07.u2
 number: 6
 slug: practise-before-it-is-due
-title: Practice before it counts
+title: Learning before it is a duty
 question: Why learn a duty before it is yours?
 outcome:
   id: is-g07.u2.o2
   can: plan a step-by-step way of learning something, with a small step, a check and a next try
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: duty, term: duty, plain: "something a person is required to do" }
   - { id: scope, term: scope, plain: "what someone is able to manage" }
   - { id: step, term: next step, plain: "one small thing to try now, before the larger whole" }
-sources: ["h:abudawud-4398", "q:2:286"]
+sources: ["h:abudawud-4398", "q:2:286", "q:99:7"]
 
 steps:
   - id: open
@@ -50,7 +50,7 @@ steps:
         ref: "h:abudawud-4398"
         teach_heading: About a child
         teach: |
-          A report in Sunan Abi Dawud (number 4398), narrated by Aishah, says that nothing is written against three: a sleeper until they wake, a person not in their right mind until they recover, and a child until they grow up. Al-Albani and others graded it sound, and one scholar graded it weak.
+          A report in Sunan Abi Dawud (number 4398), narrated by Aishah, says that nothing is written against three: a sleeper until they wake, a person who has lost the use of their reason until they recover, and a child until they grow up. Al-Albani and others graded it sound, and Zubayr Ali Zai graded it weak.
         applies: |
           This lesson adds its own advice: the time before growing up can be used for learning. The report does not mention practice.
       - type: source
@@ -132,9 +132,12 @@ steps:
     title: Practice is not a verdict
     minutes: 2
     blocks:
+      - type: source
+        ref: "q:99:7"
+        teach: "This verse says that whoever does even an atom's weight of good will see it."
       - type: text
         text: |
-          Practising early does not show that a duty has already begun. Nor does a slip in practice show that someone is bad. Growing up differs from person to person. For a question about your own duties, ask a parent or a trusted adult.
+          A child's good deeds are not wasted: the Qur'an says that whoever does even an atom's weight of good will see it (99:7). Practising early does not show that a duty has already begun. Nor does a slip in practice show that someone is bad. Growing up differs from person to person. For a question about your own duties, ask a parent or a trusted adult.
 
   - id: transfer
     title: A new skill

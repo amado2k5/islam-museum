@@ -11,9 +11,9 @@ steps:
   - title: Write three labels.
     text: "A label is two or three sentences. For the source: what it says, in your own words, with its reference. For the place or object: what it is for. For the case: what is seen, and what is only guessed. About 10 minutes."
   - title: Say where people differ.
-    text: "Write one sentence that says what the two sides do or believe, without saying why they do it unless you know. Say what you believe or would do, if the case calls for it. About 5 minutes."
+    text: "Write one sentence that says what the two sides do or believe, without saying why they do it unless you know. If the case calls for it, write what the pupil in the story could honestly say or do. About 5 minutes."
   - title: Write your reply.
-    text: "Write four or five sentences you could say in the case. Be honest about your own view and kind about the other person. About 10 minutes."
+    text: "Write four or five sentences the pupil in the case could say: honest about their view and kind about the other person. About 10 minutes."
   - title: Join them with one question.
     text: "Write a single question that all three labels help to answer. About 5 minutes."
   - title: Compare and revise.
@@ -50,8 +50,8 @@ models:
     label: "Qur'an 16:125 asks to call to the way of Allah with wisdom and good advice, and to reason in the better way. A notice board lets people share news. In my case two pupils argue in a chat. I would say, \"Let us ask a teacher, and be kind while we wait.\" My question: how can we disagree without hurting each other?"
     comment: "Clear. The source is retold accurately, the case says what the writer would do, and one question joins the labels. To make it strong, separate what is seen from what is guessed, and say where the source stops."
   - level: strong
-    label: "Qur'an 16:125 tells Prophet Muhammad to call with wisdom and good advice, and to reason in the better way. Using it for a class chat is my own step. A chat is only a tool. I see sharp words; I do not know what anyone intends. I would say, \"I think differently, and I would like to check with a teacher. Can we stop for now?\" My question: what is the better way to reason when we are not sure? First I wrote \"they want to win\". I removed it, because I cannot see that."
-    comment: "Strong. It keeps to the source, marks the writer's own step, separates seen from guessed, shows a revised claim and offers an honest reply."
+    label: "Source: Qur'an 16:125 tells Prophet Muhammad to call with wisdom and good advice, and to reason in the better way. Using it for a chat is my own step. Object: a class notice board, only a place to share news. Case: in a chat I see two pupils using sharp words; I do not know what either intends. Reply: \"I see this differently. I would like to understand why you think so. I may be missing something. Can we check with a teacher and stop for now?\" My question: what is the better way to reason when we are not sure? First I wrote \"they want to win\". I removed it, because I cannot see that."
+    comment: "Strong. It has all three labels and a reply, keeps to the source, marks the writer's own step, separates seen from guessed and shows a revised claim."
 rubric:
   - criterion: The source
     look: "My label says \"Islam says\" or gives no reference."
@@ -68,7 +68,7 @@ rubric:
   - criterion: The linking question
     look: "My labels sit side by side with nothing joining them."
     clear: "One question fits all three labels."
-    strong: "I revised one claim after comparing with a model, and I can say why."
+    strong: "My question is one that each label helps to answer, and I can say how. I also revised one claim, and can say why."
 paper: "Copy one card from each list by hand. Fold a sheet into three columns headed Source, Place or object, and Case. Write a label in each, your reply underneath, and your linking question at the bottom. Keep the sheet somewhere of your own."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

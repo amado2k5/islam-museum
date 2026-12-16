@@ -97,9 +97,9 @@ checks:
         type: choice
         prompt: "What did Prophet Muhammad say when Abdullah ibn Masud brought him the man who recited differently?"
         options:
-          - { id: both, text: "Both of them were right, and they should not quarrel over it.", correct: true, feedback: "Yes. That is what the report tells." }
+          - { id: both, text: "Both had done well, and there was no need to quarrel over it.", correct: true, feedback: "Yes. That is what the report tells." }
           - { id: first, text: "Abdullah was right, and the man should now learn Abdullah's way.", feedback: "The report does not put one above the other." }
-          - { id: later, text: "They should keep on debating until one of them was persuaded.", feedback: "He told them not to quarrel over it." }
+          - { id: later, text: "They should keep on debating until one of them was persuaded.", feedback: "The report says both had done well, so there was nothing to win." }
         unsure: "Think about how many of the two the report calls right."
         hint: "Ask: did the answer take a side?"
       - id: is-g07.u8.ca.2
@@ -219,4 +219,4 @@ checks:
         unsure: "Which reply keeps both the truth and the neighbour?"
         hint: "Ask: does this reply stay honest, and does it stay kind?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

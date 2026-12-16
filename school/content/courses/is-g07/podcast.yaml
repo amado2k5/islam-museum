@@ -2,7 +2,7 @@
 # exists, and the page says so. A line with `quote:` takes the exact English from the frozen snapshot.
 id: is-g07.podcast
 episode: IS-G07-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "What is yours to answer for?"
 language: en
 target_minutes: 14
@@ -59,11 +59,11 @@ chapters:
       - who: learner
         text: "When does someone start to be answerable for their worship? My friend says it is on a certain birthday."
       - who: guide
-        text: "A report in Sunan Abi Dawud, number 4398, narrated by Aishah, says that nothing is written against three people: a sleeper until they wake, a person who is not in their right mind until they recover, and a child until they grow up. Al-Albani and others graded it sound, and one scholar graded it weak."
+        text: "A report in Sunan Abi Dawud, number 4398, narrated by Aishah, says that nothing is written against three people: a sleeper until they wake, a person who has lost the use of their reason until they recover, and a child until they grow up. Al-Albani and others graded it sound, and Zubayr Ali Zai graded it weak."
       - who: learner
         text: "It says until they grow up. It does not say a birthday."
       - who: guide
-        text: "That is right. It speaks of growing up, and people do not all grow up at the same time. This is not a question to settle about your friends. If you have a question about yourself, ask a parent or a trusted adult, privately."
+        text: "That is right. It speaks of growing up, and people do not all grow up at the same time. Scholars call this religious maturity, and it is not the same as feeling grown up. This is not a question to settle about your friends. If you have a question about yourself, ask a parent or a trusted adult, privately."
       - who: learner
         text: "So nothing matters before then?"
       - who: guide
@@ -79,13 +79,13 @@ chapters:
       - who: learner
         text: "I broke a classmate's model bridge and put it back so that it looked whole. What can I still do?"
       - who: guide
-        text: "Plenty. This course teaches four steps: admit it, stop, ask pardon, and repair what you can. The list is our teaching plan. The Qur'an says, in chapter four, verse 110, that whoever does wrong and then asks Allah's pardon will find Allah Forgiving and Merciful."
+        text: "Plenty. This course teaches four steps: admit it and be truly sorry; stop, and mean not to do it again; ask pardon; and repair what you can. The list is our teaching plan. The Qur'an says, in chapter four, verse 110, that whoever does wrong and then asks Allah's pardon will find Allah Forgiving and Merciful."
       - who: guide
         text: "A report in Sahih al-Bukhari, number 2449, narrated by Abu Hurayrah, adds that someone who has wronged another person should ask that person's pardon today. So when a person has been hurt, the repair must reach them too."
       - who: guide
         text: "Pause here. Say the four steps, and which of them reaches the owner of the bridge."
       - who: learner
-        text: "Admit, stop, ask pardon, repair. The owner hears me admit it, is asked for pardon, and gets the repair."
+        text: "Admit and be sorry, stop for good, ask pardon, repair. The owner hears me admit it, is asked for pardon, and gets the repair."
       - who: guide
         text: "And if it feels frightening to own up, or someone is threatening you, tell a trusted adult."
   - id: is-g07.podcast.c4
@@ -121,7 +121,7 @@ chapters:
       - who: learner
         text: "So balance is not giving everything the same number of minutes. It is not pushing out what is owed."
       - who: guide
-        text: "Yes. And if a fasting person forgets and eats, a report says to complete the fast. It does not tell them to feel ashamed."
+        text: "Yes. And if a fasting person forgets and eats, a report says to complete the fast. Scholars differ on some details, and this is about forgetting, not about being ill. It does not tell them to feel ashamed."
   - id: is-g07.podcast.c6
     start: "8:50"
     title: Friends
@@ -161,7 +161,7 @@ chapters:
       - who: learner
         text: "Someone does a detail of prayer differently from me. Which of us is wrong?"
       - who: guide
-        text: "You may not know yet. A report tells that two people had learned a verse differently. Prophet Muhammad said both of them were right and told them not to quarrel. That is about that case, and it does not make every invention right. Notice, stay calm and ask someone who has studied it."
+        text: "You may not know yet. A report tells that two people had learned a verse differently. Prophet Muhammad said both of them had done well, and one narrator thinks he also told them not to differ. That is about that case, and it does not make every invention right. Notice, stay calm and ask someone who has studied it."
       - who: learner
         text: "And with someone who believes differently?"
       - who: guide
@@ -197,18 +197,18 @@ sources:
   - "q:2:286"
   - "h:abudawud-4398"
   - "q:31:16-17"
-  - "q:4:110"
   - "h:bukhari-2449"
   - "h:muslim-686"
   - "q:2:185"
+  - "h:bukhari-1947"
   - "h:bukhari-39"
   - "q:22:78"
   - "h:bukhari-1968"
+  - "h:bukhari-1933"
   - "h:bukhari-5534"
-  - "h:bukhari-1312"
+  - "h:bukhari-13"
   - "q:17:70"
-  - "q:49:11"
   - "q:60:8"
 disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

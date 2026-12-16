@@ -11,7 +11,7 @@ repair: "Choose what is right and can be kept up. A report says the religion is 
 summary_points:
   - "Qur'an 22:78 says no hardship has been laid on believers in religion, and the same verse asks them to strive and to pray."
   - "Qur'an 5:6 gives clean earth for when water cannot be found. This is tayammum. A teacher shows the details."
-  - "A report says that whoever eats or drinks by forgetting while fasting should complete the fast."
+  - "A report says that whoever eats or drinks by forgetting while fasting should complete the fast. It is about forgetting, not about being ill."
   - "A day can give your Lord, your own self and your family each their right."
 key_visual: is-g07-u5-three-rights
 handout:
@@ -41,7 +41,7 @@ investigation:
             - { id: clubs, label: The clubs, reveal: "Art club on Monday, chess club on Tuesday, a running club on Thursday and a second art class on Saturday." }
             - { id: night, label: The late line, reveal: "Every night: extra reading from 11 p.m. until after midnight." }
             - { id: home, label: The crossed-out line, reveal: "\"Help Grandma with shopping, Friday\" has been crossed out to make room for more study." }
-            - { id: meals, label: The margin, reveal: "Zayd has written: \"Eat while studying. No time for family supper.\"" }
+            - { id: meals, label: The margin, reveal: "Zayd has written: \"Eat while studying. Skip the supper we agreed to share.\"" }
     - id: sort
       title: What can move?
       minutes: 10
@@ -60,7 +60,7 @@ investigation:
             - { id: m1, text: "Keep one art session a week instead of two.", category: fair, feedback: "A club he chose can be made smaller." }
             - { id: m2, text: "Move the extra reading earlier and make it short.", category: fair, feedback: "The reading can stay without taking his sleep." }
             - { id: m3, text: "Leave out the daily prayers to gain study time.", category: drop, feedback: "Prayer is owed. It is not one of the extras to trade." }
-            - { id: m4, text: "Keep missing supper with his family all week.", category: drop, feedback: "His family have a right over him." }
+            - { id: m4, text: "Keep missing the supper his family agreed to share, all week.", category: drop, feedback: "His family have a right over him." }
             - { id: m5, text: "Give Friday's shopping help its time again.", category: fair, feedback: "This gives a promise to his family its place." }
           hint: "Ask of each change: is it an extra that can shrink, or something owed?"
     - id: build
@@ -162,12 +162,12 @@ checks:
         kind: apply
         rationale: "New setting aimed at the likely error that harder is always better."
         type: choice
-        prompt: "Two walkers go to the same place to pray. One path is short and safe. The other is long and tiring, with nothing more to do along it. A friend says the long one must be better. What fits the lessons?"
+        prompt: "Two friends carry books to the library. One way is short and safe. The other is long and tiring, with nothing more to do along it. A friend says the long one must be better. What fits the lessons?"
         options:
-          - { id: short, text: "The short path is a sound choice, since extra difficulty alone adds nothing needed.", correct: true, feedback: "Yes. Given two ways and no sin in either, choosing the easier is sound, as the report about Prophet Muhammad's choices shows." }
-          - { id: long, text: "The long path is the right one, since a believer should look for the harder way.", feedback: "Being harder does not by itself make something better." }
-          - { id: stay, text: "Neither path is needed, since religion is ease and walking takes some effort.", feedback: "Ease does not mean dropping what is asked because it takes effort." }
-        unsure: "What does the long path add, apart from being harder?"
+          - { id: short, text: "The short way is a sound choice, since extra difficulty alone adds nothing needed.", correct: true, feedback: "Yes. Given two ways with nothing wrong in either, taking the easier one is sound, as the report about Prophet Muhammad's choices suggests." }
+          - { id: long, text: "The long way is better if they mean well, since more effort always counts for more.", feedback: "A good intention matters, but difficulty that does nothing does not by itself make a choice better." }
+          - { id: any, text: "It can never matter which way anyone takes, since religion is ease.", feedback: "Ease has limits: the report speaks of choosing what is not sinful, and a way that is unsafe or neglects a duty would matter." }
+        unsure: "What does the long way add, apart from being harder?"
         hint: "Ask whether difficulty by itself is the aim."
   b:
     id: is-g07.u5.cb
@@ -235,4 +235,4 @@ checks:
         unsure: "What is the aim? Which way reaches it and can be kept up?"
         hint: "Separate the aim from the amount of strain."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: make a simple pause plan for a moment of anger
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: self-control, term: self-control, plain: "keeping charge of what you say and do, even when a feeling is strong" }
   - { id: pause-plan, term: pause plan, plain: "a few steps chosen ahead of time for stopping before you act" }
@@ -32,7 +32,7 @@ steps:
           - { id: loud, text: "Maryam shouts louder than Jonah, so that he will be more careful.", feedback: "It may look powerful, but the anger is now in charge, and someone gets hurt by the words." }
           - { id: never, text: "Maryam acts as if nothing happened and decides never to mention it.", feedback: "Holding back an insult is good. But she can still say, calmly, that her painting is spoiled." }
         unsure: "Ask who is in charge in each picture: Maryam, or her anger."
-        hint: "Look for the choice where she decides what happens next."
+        hint: "Think about what each choice does for Maryam, for Jonah and for the painting."
 
   - id: read
     title: Read about strength
@@ -59,7 +59,7 @@ steps:
           - { label: Speak or get help, text: "I say what is wrong, or I ask an adult to help." }
       - type: text
         text: |
-          A pause plan is chosen while you are calm, so that it is ready when you are not. It does not always work the first time. If hurtful words slip out, you can still turn back: admit it, stop, ask pardon and repair.
+          A pause plan is chosen while you are calm, so that it is ready when you are not. It does not always work the first time. If hurtful words slip out, you can still turn back: admit it and be sorry, stop and mean not to repeat it, ask pardon and repair.
       - type: safety
         title: A pause is not putting up with harm
         text: |

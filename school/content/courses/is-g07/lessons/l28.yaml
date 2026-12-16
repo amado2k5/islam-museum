@@ -9,7 +9,7 @@ outcome:
   can: redesign a way of giving help so that nobody is put on show or reminded of a favour
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: reproach, term: reproach, plain: "here, bringing up your help in a way that makes someone feel small or in debt" }
   - { id: discreet, term: discreet, plain: "done with care, so that nobody is put on show" }
@@ -174,7 +174,7 @@ steps:
           - id: open
             text: An open session anyone may join, with no names read out and no reason asked.
             correct: true
-            feedback: "Yes. The help is there, and joining says nothing about a person's marks."
+            feedback: "Yes. The help is there, and nobody has to give a mark or a reason to join."
           - id: list
             text: A printed list of the same names on the door, so that nothing is said aloud.
             feedback: "Silent or spoken, the names are still on show."
@@ -185,7 +185,7 @@ steps:
           prompt: What test does your redesign pass?
           options:
             - id: tell
-              text: Others cannot tell from it who is finding the work hard.
+              text: It does not mark anyone out as finding the work hard.
               correct: true
               feedback: "Right. A person can receive help without announcing a need."
             - id: secret

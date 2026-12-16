@@ -9,7 +9,7 @@ outcome:
   can: retell what Qur'an 17:70 says about the children of Adam and apply it to people who are unlike oneself
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: honour, term: honour, plain: "to give someone worth and treat them as having it" }
   - { id: observation, term: observation, plain: "something you can actually see or hear" }
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          It is science morning at school, and your group is serving water in the hall. Three visitors arrive together: the head teacher's guest in a smart jacket, a driver bringing a box of equipment, and a family speaking a language you do not know.
+          It is science morning at school, and your group is serving water in the hall. Three visitors arrive together: the head teacher's guest in a smart jacket, a driver bringing a box of equipment, and a family talking to one another in a language you do not know.
       - type: choice
         id: predict
         evidence: predict

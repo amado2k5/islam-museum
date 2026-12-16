@@ -9,7 +9,7 @@ outcome:
   can: say what Qur'an 11:118 and 5:48 say about difference and about good deeds
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: differ, term: differ, plain: "to not be the same in what people think or do" }
   - { id: community, term: community, plain: "a group of people who belong together" }
@@ -43,7 +43,7 @@ steps:
         ref: "q:11:118"
         teach_heading: What the verse says
         teach: |
-          This verse says that if your Lord had willed, He would have made mankind one nation. Yet people do not stop differing.
+          This verse says that if your Lord had willed, He would have made mankind one nation. Yet people do not stop differing. The sentence goes on in the next verse, about those on whom Allah has mercy and about judgement; ask a teacher about it.
       - type: source
         ref: "q:5:48"
         teach_heading: What the verse says

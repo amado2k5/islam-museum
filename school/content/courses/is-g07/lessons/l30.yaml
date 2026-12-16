@@ -9,7 +9,7 @@ outcome:
   can: respond to a recognised difference between Muslims without quarrelling
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: recite, term: recite, plain: "to say words of the Qur'an aloud" }
   - { id: recognised, term: recognised difference, plain: "a difference that trusted scholars accept as allowed" }
@@ -43,7 +43,7 @@ steps:
         ref: "h:bukhari-2410"
         teach_heading: What the report tells
         teach: |
-          Abdullah ibn Masud heard a man recite a verse differently from how Abdullah had heard it. He took the man to Prophet Muhammad. Prophet Muhammad said that both of them were right, and told them not to quarrel over it.
+          Abdullah ibn Masud heard a man recite a verse differently from how Abdullah had heard it. He took the man to Prophet Muhammad. Prophet Muhammad said that both of them had done well. One of the narrators says he thinks Prophet Muhammad also told them not to differ.
       - type: source
         ref: "h:bukhari-1947"
         teach_heading: What the report tells
@@ -125,7 +125,7 @@ steps:
             - { id: vote, text: "\"Count how many people do each, and the smaller number is wrong.\"", feedback: "A count does not decide whether a way is allowed." }
 
 recall:
-  - { id: is-g07.u8.l30.r1, q: "In the report narrated by Abdullah ibn Masud, what did Prophet Muhammad say about the two recitations?", a: "That both of them were right, and that they should not quarrel over it." }
+  - { id: is-g07.u8.l30.r1, q: "In the report narrated by Abdullah ibn Masud, what did Prophet Muhammad say about the two recitations?", a: "That both of them had done well. A narrator adds that he thinks they were also told not to differ." }
   - { id: is-g07.u8.l30.r2, q: "On journeys, how did those who fasted and those who did not treat one another?", a: "Neither group found fault with the other." }
 
 paper:

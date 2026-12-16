@@ -9,11 +9,11 @@ outcome:
   can: apply the principle of ease to a fictional patient and name who to ask about the details
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
   - { id: patient, term: patient, plain: "a person who is ill and being looked after" }
   - { id: makeup, term: make up days, plain: "to fast later the days that were missed" }
-sources: ["q:2:184", "h:bukhari-1117"]
+sources: ["q:2:184", "h:bukhari-1117", "h:bukhari-4507", "h:bukhari-4505"]
 
 steps:
   - id: open
@@ -56,7 +56,13 @@ steps:
         ref: "q:2:184"
         teach_heading: Fasting and illness
         teach: |
-          About a certain number of days of fasting, the verse says that someone sick or on a journey fasts the same number of other days. It speaks of a ransom, feeding a person in need, for those who can afford it, which scholars explain in different ways. It says doing good freely is better for the doer, and that fasting is better for you, if you only knew.
+          About a certain number of days of fasting, the verse says that someone sick or on a journey fasts the same number of other days. It also speaks of a ransom, feeding a person in need. This is not a swap that anyone may choose: the reports below say more. Here we are thinking of an illness that passes, after which the days can be fasted. It says doing good freely is better for the doer, and that fasting is better for you, if you only knew.
+      - type: source
+        ref: "h:bukhari-4507"
+        teach: "Salamah ibn al-Akwa said that at first whoever wished could leave the fast and feed a person instead, until the next verse was revealed and replaced that choice."
+      - type: source
+        ref: "h:bukhari-4505"
+        teach: "Ibn Abbas said that the words still apply to an old man or woman who cannot fast. A lasting illness is a question of its own: ask a doctor and a scholar."
       - type: gloss
         term: makeup
       - type: text

@@ -9,11 +9,11 @@ outcome:
   can: say that a traveller's prayer may be shortened, and that Sunni schools differ on the details
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
 terms:
-  - { id: shorten, term: shorten a prayer, plain: "to pray a shorter form of the prayer, as a traveller may" }
+  - { id: shorten, term: shorten a prayer, plain: "to pray two units instead of four, as a traveller may" }
   - { id: schools, term: school of law, plain: "a long-standing Sunni way of working out the details of worship from the sources" }
-sources: ["q:4:101", "h:muslim-686"]
+sources: ["q:4:101", "h:muslim-686", "h:muslim-687"]
 
 steps:
   - id: open
@@ -45,13 +45,16 @@ steps:
     title: Read the sources
     minutes: 4
     blocks:
+      - type: source
+        ref: "h:muslim-687"
+        teach: "A report in Sahih Muslim (number 687), narrated by Ibn Abbas, says that the prayer was set as four units at home and two on a journey. A unit is called a rak'ah. So shortening is about the prayers of four units. It is not the same as praying two prayers together, which has its own rules."
       - type: gloss
         term: shorten
       - type: source
         ref: "q:4:101"
         teach_heading: What the verse says
         teach: |
-          The verse says that when you go out in the land, it is no sin for you to shorten your prayer if you fear that those who disbelieve may attack you. It adds that the disbelievers are an open enemy to you. The English meaning says "worship"; here it is about the prayer.
+          The verse says that when you go out in the land, it is no sin for you to shorten your prayer if you fear that those who disbelieve may attack you. It adds that the disbelievers are an open enemy to you. Those words are about people who might attack the believers. They are not about peaceful people of other faiths, of whom another verse (60:8) speaks. The English meaning says "worship"; here it is about the prayer.
         applies: |
           The verse mentions fear of attack. That leaves a question: what about a traveller who has no such fear? A report answers it.
       - type: source
@@ -63,7 +66,7 @@ steps:
         term: schools
       - type: text
         text: |
-          The recognised Sunni schools agree that a traveller's prayer can be shorter. They differ on details, such as how far a journey must be, and on whether a traveller must shorten or may choose. This lesson does not test any one detail.
+          The recognised Sunni schools agree that a traveller's prayer can be shorter. They differ on some details of how this applies. This lesson does not test any of them.
 
   - id: try
     title: Put the reasoning in order
@@ -108,7 +111,7 @@ steps:
             feedback: "Yes. A difference does not show a mistake, and you should not judge either uncle from this."
           - id: short
             text: The one who did not shorten was wrong, since the report says to accept the charity.
-            feedback: "The report does say to accept it, but schools differ on whether a traveller must shorten or may choose. You cannot settle this uncle's case from one sentence."
+            feedback: "The report does say to accept it, but the schools differ on some details. You cannot settle this uncle's case from one sentence."
           - id: full
             text: The one who shortened was wrong, since the verse speaks of fear and they were safe.
             feedback: "The report in Sahih Muslim 686 answers exactly that: shortening when there is no danger is called a charity to accept."
