@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Four event pages from the records' own sides and dates: معركة مغنيسية سنة 1416م بين الدولة العثمانية وتورلاك كمال; معركة بوزازين سنة 1460م بين مملكة المجر (1301-1526) والدولة العثمانية; معركة جاباني سنة 1500م بين مملكة شروان والطريقة الصفوية; وقعة ديار بكر سنة 1511م بين الجيش العثماني والجيش الصفوي. Record regions for geographic spread: anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
 - CANARY
 - Islam Museum School has its Grade 9 Islamic History course in the repository: "Many clocks, many places" (32 lessons on dates and calendars, Seljuks, Mamluks, Mongols, South and Southeast Asia, and a layered timeline). It was written by an AI from the museum's records, reviewed by ChatGPT and Gemini, corrected and released; no teacher or historian has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School has Qur'an for Grade 6 in the repository: "Listen, follow, understand" (32 lessons on al-Asr, al-Humazah, al-Mulk 1 to 14 and three tajwid patterns, with no recording). Written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher, scholar or reciter has reviewed it. A surah's opening line now stands on its own line above verse 1 in every school course. Not live until the founder deploys the school.
