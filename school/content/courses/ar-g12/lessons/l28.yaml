@@ -47,14 +47,14 @@ steps:
         term: fluent
       - type: text
         text: |
-          Cover the meaning column and read first. An assistant can help you ask better questions: *what else could this word mean, which part of my note is unclear, what should I check?* It cannot certify that Arabic is correct, and it cannot hear you. It can invent a source. Check a meaning in a dictionary and, where it matters, with a person who knows Arabic. Then say how you used the assistant.
+          Cover the meaning column and read first. An assistant can help you ask better questions: *what else could this word mean, which part of my note is unclear, what should I check?* It cannot certify that Arabic is correct, and a text-only assistant cannot hear you; one that takes sound still cannot show your pronunciation is right. It can invent a source. Check a meaning in a dictionary and, where it matters, with a person who knows Arabic. Then say how you used the assistant.
       - type: example
         title: A worked example
         setup: "Nadia is unsure about lam afham in the fifth sentence."
         moves:
           - { label: Ask, text: "She asks what lam does before this verb and how she could check the answer." }
-          - { label: Compare, text: "She compares it with the course meaning, I did not understand, and looks in a grammar book." }
-          - { label: Report, text: "She writes: an assistant helped me form the question; I checked in a book." }
+          - { label: Compare, text: "She compares it with the course meaning, I did not understand, which is unchecked, and looks in a grammar book." }
+          - { label: Report, text: "In this made-up case she writes: an assistant helped me form the question; I checked lam in a grammar book, and she adds its title, section and the date." }
       - type: source
         ref: "q:96:5"
         teach_heading: What the verse says
@@ -65,7 +65,7 @@ steps:
       - type: safety
         title: Keep yourself private
         text: |
-          Do not type names, photos, addresses or private details into an assistant. If anything online asks for money, or someone asks to meet you or to keep a secret, stop and tell a trusted adult.
+          Do not type names, photos or private details into an assistant. If anything online asks for money, or someone asks to meet you or keep a secret, stop and tell a trusted adult; if they do not help, tell another. Under 18, contact a new person only through a parent, carer or trusted adult who agrees and supervises. You may refuse or leave at any time. In immediate danger, contact local emergency services when it is safe. You can finish this course without meeting anyone.
 
   - id: try
     title: Sort the jobs
@@ -103,7 +103,7 @@ steps:
         prompt: "An assistant offers Harun a longer Arabic sentence for his talk. It looks fine to him, but he cannot judge it. What is the soundest step?"
         options:
           - { id: use, text: "Use the new sentence in his talk, and tell his listeners afterwards that a program wrote it.", feedback: "Saying so is honest, but listeners may still learn an error." }
-          - { id: keep, text: "Keep a course sentence, or have a knowledgeable person check the new one.", correct: true, feedback: "Yes. He speaks only what someone has been able to judge." }
+          - { id: keep, text: "Keep a course sentence, marked unchecked, or have the new one checked.", correct: true, feedback: "Yes. It adds no new unjudged error, though the course sentences are unchecked drafts too." }
           - { id: ask, text: "Ask the assistant whether its own sentence is correct.", feedback: "This stays inside the same tool and is not an independent check." }
         unsure: "Who could tell him whether the sentence is right?"
         hint: "Ask where a real check would come from."

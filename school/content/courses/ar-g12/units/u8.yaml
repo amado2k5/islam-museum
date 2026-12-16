@@ -9,7 +9,7 @@ lessons: [ar-g12.u8.l29, ar-g12.u8.l30, ar-g12.u8.l31, ar-g12.u8.l32]
 likely_error: "Thinking that a smooth, confident talk shows the Arabic and the sounds are right."
 repair: "Say what has been checked and what has not, and ask a knowledgeable person to check the rest."
 summary_points:
-  - "Open with a greeting, your name and your subject."
+  - "Open with a greeting, a name (a practice name will do) and your subject."
   - "Read Arabic in chunks of words that belong together; only a teacher checks your sounds."
   - "When you do not know, say not yet and say how you would find out."
   - "Record what you changed and plan a small next step."
@@ -31,7 +31,7 @@ investigation:
       blocks:
         - type: words
           title: Latifa's opening lines
-          entries: [p8s1, p8s2]
+          entries: [p8s1-latifa, p8s2]
         - type: order
           id: plan-start
           evidence: guided
@@ -56,7 +56,7 @@ investigation:
           id: chunk-plan
           prompt: "Mark the chunks of the sentence, say why you split it there, and name one thing only a teacher could check."
           model: |
-            ikhtartu tarjamatayni | li-jumlatin waahidatin. The second chunk begins with li-, for, and tells what the two translations are for. A teacher would check my sounds, for example the long vowels.
+            ikhtartu tarjamatayni | li-jumlatin waaḥidatin. The second chunk begins with li-, for, and tells what the two translations are for. A teacher would check my sounds, for example the long vowels.
           criteria:
             - "The chunks keep words together that belong together."
             - "A reason is given for the break."
@@ -169,15 +169,15 @@ checks:
       - id: ar-g12.u8.ca.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the unit's likely error: confidence is not correctness."
+        rationale: "Independent reading of a sentence not taught elsewhere: time and order in a talk line."
         type: choice
-        prompt: "Rahma gave a talk in Arabic that everyone praised for its confidence. What can she say about its accuracy?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u8a} Which English matches it?"
         options:
-          - { id: unknown, text: "Only what was checked; the praise does not check the Arabic.", correct: true, feedback: "Yes. Praise for delivery is not a check." }
-          - { id: right, text: "That the Arabic was correct, since nobody in the room objected to anything in it.", feedback: "Listeners may not know Arabic, or may stay polite." }
-          - { id: wrong, text: "That it had errors, since she was too confident.", feedback: "Confidence does not show errors either." }
-        unsure: "Who was in a position to judge the Arabic?"
-        hint: "Ask what praise actually tells you."
+          - { id: one, text: "I read a short text and then translated it.", feedback: "sa- at the front points to the future." }
+          - { id: two, text: "I will translate a short text and then read it.", feedback: "thumma puts the reading first." }
+          - { id: right, text: "I will read a short text and then translate it.", correct: true, feedback: "Yes. Both the future and the order are kept." }
+        unsure: "What does the first small part of the line do?"
+        hint: "Check the front of the first word, then thumma."
   b:
     id: ar-g12.u8.cb
     title: Check B
@@ -234,14 +234,14 @@ checks:
       - id: ar-g12.u8.cb.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the unit's likely error, in a written handout."
+        rationale: "Independent reading of a sentence not taught elsewhere: the ending on the middle word."
         type: choice
-        prompt: "A tidy handout with an Arabic sentence looks professional. No one who knows Arabic has read it. What should the handout say?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u8b} Which English matches it?"
         options:
-          - { id: mark, text: "That the Arabic has not been checked by a teacher.", correct: true, feedback: "Yes. A good design is not a check." }
-          - { id: nothing, text: "Nothing extra, as a neat page speaks for itself.", feedback: "A neat page can carry a mistake." }
-          - { id: claim, text: "That it was very carefully prepared and so is correct.", feedback: "Care is not the same as a check." }
-        unsure: "What does the design tell a reader about accuracy?"
-        hint: "Ask who has judged the Arabic."
+          - { id: one, text: "Do you have an answer? (asked of a group)", feedback: "A group of men or a mixed group would be ʿindakum." }
+          - { id: right, text: "Do you have an answer? (asked of one man)", correct: true, feedback: "Yes. -ka is you, said to one man." }
+          - { id: two, text: "Do I have an answer? (asked of myself)", feedback: "My own would be ʿindii. The ending here is -ka." }
+        unsure: "Whom does the ending point to?"
+        hint: "Compare the middle word with ʿindakum."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

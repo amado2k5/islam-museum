@@ -63,14 +63,16 @@ steps:
         text: |
           Cut before {w:qabla} in the first sentence, and before wa-laakinna in the second. Read each part: who or what, then what is said.
 
-          Endings have exceptions here. mulaahazaatihaa, her notes, ends in i although the notes are what she wrote: plurals ending -aat do this. After kaana, "was", qasiiratan ends in a. After laakinna, faa'idatahaa takes a, and kabiiratun takes u.
+          mulaaḥaẓaatihaa means her notes. The noun is a sound feminine plural, made with -aat. Here it is a direct object, so it is accusative, which this kind of plural shows with i, just before -haa, her. Not every -aat word is this kind.
 
-          Work in three passes. First find the joining words and mark them. Next find the verbs, because each verb starts or closes an action. Last, read each part aloud with its English, then the whole sentence. If a part has no verb, ask what thing it names and what it says about that thing.
+          With kaana, "was", the thing described stays nominative (az-ziyaaratu) and what is said of it is accusative (qaṣiiratan). With laakinna it is the other way round: the noun is accusative (faa'idatahaa) and what is said of it is nominative (kabiiratun).
+
+          Work in three passes: mark the joining words, find the verbs, then read each part aloud with its English. If a part has no verb, ask what it names and what it says about it.
       - type: example
         title: A worked example
         setup: "Adam splits sentence 7."
         moves:
-          - { label: Part 1, text: "katabat Hudaa mulaahazaatihaa: Huda wrote her notes." }
+          - { label: Part 1, text: "katabat Hudaa mulaaḥaẓaatihaa: Huda wrote her notes." }
           - { label: Cut, text: "qabla, before." }
           - { label: Part 2, text: "an tansaa: she could forget. Join: Huda wrote her notes before she could forget." }
 
@@ -90,7 +92,7 @@ steps:
           - { id: great, text: "is great" }
         orders:
           - [was, short, but, benefit, great]
-        why: "kaanati z-ziyaaratu comes first, then qasiiratan, then wa-laakinna, then faa'idatahaa and kabiiratun. Arabic puts its benefit before great."
+        why: "kaanati z-ziyaaratu comes first, then qaṣiiratan, then wa-laakinna, then faa'idatahaa and kabiiratun. Arabic puts its benefit before great."
         hint: "Find the joining word first and put the parts on each side of it."
 
   - id: repair
@@ -116,28 +118,28 @@ steps:
             feedback: "Yes. It marks the turn from one idea to the answer."
           - id: daqaiq
             text: "Before daqaa'iqa."
-            feedback: "That would break ‘ashra daqaa'iqa, ten minutes, in two." 
+            feedback: "That would break ʿashra daqaa'iqa, ten minutes, in two." 
           - id: takfi
             text: "Before takfii."
             feedback: "takfii, are enough, belongs with ten minutes. The turn comes earlier."
         reason:
           prompt: What does that word tell you?
           options:
-            - { id: contrast, text: "A contrast is coming.", correct: true, feedback: "Yes. lakinna means but." }
+            - { id: contrast, text: "A contrast is coming.", correct: true, feedback: "Yes. laakinna means but." }
             - { id: time, text: "A later event is coming.", feedback: "That is the work of thumma." }
             - { id: cause, text: "A reason is coming.", feedback: "A reason would use a word such as li'anna, because." }
         unsure: "Which word in the sentence means but?"
         hint: "Look for a joining word from lesson 3 or this one."
         retry:
-          prompt: "Another one. Where would you cut {w:p7s2}? hiina means when."
+          prompt: "Another one. Where would you cut {w:p7s2}? ḥiina means when."
           options:
-            - { id: hina, text: "Before hiina.", correct: true, feedback: "Yes: first the planting, then when it happened." }
+            - { id: hina, text: "Before ḥiina.", correct: true, feedback: "Yes: first the planting, then when it happened." }
             - { id: ummi, text: "Before ummii.", feedback: "ummii, my mother, is the doer of the first part." }
-            - { id: sagh, text: "Before saghiiratan.", feedback: "That separates was from little." }
+            - { id: sagh, text: "Before ṣaghiiratan.", feedback: "That separates was from little." }
 
 recall:
   - { id: ar-g12.u2.l8.r1, q: "Where can you cut a long sentence?", a: "At connectors and time words such as laakinna and qabla, and by finding the verbs." }
-  - { id: ar-g12.u2.l8.r2, q: "Why does mulaahazaatihaa end in i though it is what she wrote?", a: "Plurals ending in -aat show i where you might expect a." }
+  - { id: ar-g12.u2.l8.r2, q: "Why does mulaaḥaẓaatihaa have i before -haa though it is what she wrote?", a: "It is a sound feminine plural, which shows the accusative with i. The i comes just before the suffix -haa, her." }
 
 paper:
   title: Without a screen

@@ -50,9 +50,9 @@ steps:
         term: concede
       - type: text
         text: |
-          {w:qad} before a present verb gives *may*, so qad yaquulu ahadun is *someone may say*. The words laysa ‘indii waqtun are *I have no time*.
+          Here {w:qad} with a present verb expresses possibility, *may*, so qad yaquulu aḥadun is *someone may say*. The words laysa ʿindii waqtun are *I have no time*.
 
-          The reply begins by calling the view understandable, then turns with {w:lakinna}. After laakinna the noun part often ends in -a, as in ‘ashra. The claim that ten minutes are enough is the writer's answer, not a fact the course has checked. You may question it.
+          The reply begins by calling the view understandable, then turns with {w:lakinna}. After laakinna the noun part often ends in -a, as in ʿashra. The claim that ten minutes are enough is the writer's answer, not a fact the course has checked. You may question it.
 
           A listener who hears their own worry stated fairly is more likely to keep listening. It also tests your claim. If you cannot answer the strongest view, you may need to shrink the claim or say what you do not know.
 
@@ -121,12 +121,12 @@ steps:
         retry:
           prompt: "Another one. In {w:p6s4} which word tells you that this is a possibility and not something the writer has heard for certain?"
           options:
-            - { id: qad, text: "qad, may", correct: true, feedback: "Yes. Before a present verb it gives may." }
+            - { id: qad, text: "qad, may", correct: true, feedback: "Yes. Here, with a present verb, it gives may." }
             - { id: laysa, text: "laysa, there is not", feedback: "It denies having time. It does not show possibility." }
             - { id: waqt, text: "waqtun, time", feedback: "That is the thing talked about." }
 
 recall:
-  - { id: ar-g12.u6.l23.r1, q: "What does qad before a present verb give?", a: "The sense of may." }
+  - { id: ar-g12.u6.l23.r1, q: "What does qad give in qad yaquulu aḥadun?", a: "Possibility: someone may say. In other sentences qad can do other work." }
   - { id: ar-g12.u6.l23.r2, q: "What makes an objection stated fairly?", a: "Its holder would accept it as their view." }
 
 paper:

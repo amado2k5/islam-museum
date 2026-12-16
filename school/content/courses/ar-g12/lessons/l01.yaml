@@ -58,7 +58,9 @@ steps:
         term: translit
       - type: text
         text: |
-          A mark above a letter gives **a**, one below gives **i**, and a small loop above gives **u**. A small circle means no vowel. A small w-shaped sign doubles the letter. Doubled marks at the end of a word give -an, -in or -un. A long vowel adds a letter after the mark.
+          A mark above a letter gives **a**, one below gives **i**, and a small loop above gives **u**. A small circle means no vowel. A small w-shaped sign doubles the letter. Doubled marks at the end of a word give -an, -in or -un. A long vowel is commonly written with alif, waaw or yaa'; some frequent words have special spellings.
+
+          **Latin letters:** aa, ii and uu are long vowels. ḥ, ṣ, ḍ, ṭ and ẓ are different letters from h, s, d, t and z. ʿ is ayn; ' is hamza, not written at the start of a word. Final vowels are shown as read when you carry on without stopping.
 
           *Al-* means "the". Before some letters, called sun letters, the l is silent and the next letter doubles: ash-shamsu, an-nuuru. Before others you hear it: al-qamaru, al-baytu.
       - type: words
@@ -85,7 +87,7 @@ steps:
           - { id: not, label: Does not show it }
         items:
           - { id: covered, text: "Reading a word aloud with the Latin column hidden, then comparing.", category: shows, feedback: "Only the script could guide the reading." }
-          - { id: marks, text: "Noticing that two words differ only in one vowel mark.", category: shows, feedback: "This needs attention to the marks themselves." }
+          - { id: marks, text: "Reading a word not in the table, with no Latin letters, then having it checked.", category: shows, feedback: "Neither memory of the table nor Latin letters could help." }
           - { id: latin, text: "Reading the Latin letters fluently.", category: not, feedback: "This is reading Latin letters, not Arabic." }
           - { id: recall, text: "Remembering that the third word in the table means a moon.", category: not, feedback: "Position in a table can be remembered without reading." }
         hint: "For each one, ask what the learner had to look at."
@@ -96,11 +98,11 @@ steps:
     blocks:
       - type: text
         text: |
-          The check is for you alone. If several of the five words stop you, that is useful news, not failure. Begin with the letters first, for example in BRG001, the Arabic script unit of Open Islamic Education, or with letter lessons elsewhere. The school cannot hear you, so ask a teacher to check your sounds.
+          The check is for you alone. A stumble is useful news, not failure. Begin with the letters first, for example in BRG001, the Arabic script unit of Open Islamic Education, or elsewhere. The school cannot hear you; a teacher can check your sounds.
       - type: safety
         title: Finding someone to hear you
         text: |
-          If you look for a teacher, go through a place you and people you trust already know. Tell someone at home or a friend where and when you meet, and do not share private details with a stranger online.
+          If you are under 18, meet or contact a new person only through a parent, carer or another adult you trust, who agrees and supervises. Do not privately message strangers or share personal details. You may say no or leave at any time. If something worries you, tell a trusted adult; if they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You can finish this course without meeting anyone.
 
   - id: transfer
     title: Try somewhere new

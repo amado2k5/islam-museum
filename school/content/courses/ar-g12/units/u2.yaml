@@ -10,8 +10,8 @@ likely_error: "Turning each Arabic word into one English word in the same order.
 repair: "Find the verb, the doer and the joining words first. Then write English in its own order and check the meaning."
 summary_points:
   - "A sentence may open with a noun or a verb; English often reorders."
-  - "-at marks she on the past verbs met; ya- marks he and ta- marks she on present verbs."
-  - "u, a and i on nouns are clues, not proof."
+  - "-at marks she on the past verbs met; on the present verbs met, ya- marks he and ta- marks she."
+  - "u, a and i often show the nominative, accusative and genitive cases; as clues to meaning they are not proof."
   - "Cut long sentences at joining words and verbs, then check the whole."
 key_visual: ar-g12-u2-endings
 handout:
@@ -40,7 +40,7 @@ investigation:
             - { id: thing, label: Noun first }
             - { id: action, label: Verb first }
           items:
-            - { id: s1, text: "{w:p2s1}", category: thing, feedback: "al-mathafu, the museum." }
+            - { id: s1, text: "{w:p2s1}", category: thing, feedback: "al-matḥafu, the museum." }
             - { id: s2, text: "{w:p2s2}", category: action, feedback: "zaarat, visited." }
             - { id: s6, text: "{w:p2s6}", category: thing, feedback: "al-jawaabu, the answer." }
             - { id: s7, text: "{w:p2s7}", category: action, feedback: "katabat, wrote." }
@@ -58,7 +58,7 @@ investigation:
             - { id: guide, label: The guide }
           items:
             - { id: visited, text: zaarat, category: huda, feedback: "Past she-form: she visited." }
-            - { id: explained, text: sharaha, category: guide, feedback: "al-murshidu follows it, the guide." }
+            - { id: explained, text: sharaḥa, category: guide, feedback: "al-murshidu follows it, the guide." }
             - { id: asked, text: sa'alat, category: huda, feedback: "Past she-form, with her name after it." }
             - { id: wrote, text: katabat, category: huda, feedback: "Past she-form: Huda wrote." }
           hint: "Read the word after each verb, and the ending of the verb."
@@ -70,7 +70,7 @@ investigation:
           id: visit
           prompt: "Write an account of the visit in at most five English sentences. Put the doer first in each, and write the Arabic verb beside it in Latin letters."
           model: |
-            The museum is open today (maftuuhun is a description, with no verb). Huda visited it with her family (zaarat). The guide explained the maps in the first hall (sharaha). Huda asked about the trade routes (sa'alat). She wrote her notes before she could forget (katabat). The visit was short but its benefit is great (kaanati).
+            The museum is open today (maftuuḥun is a description, with no verb). Huda visited it with her family (zaarat). The guide explained the maps clearly (sharaḥa); I infer he did so in the first hall, where the passage says there are old maps. Huda asked about the trade routes (sa'alat) and wrote her notes before she could forget (katabat). The visit was short, but its benefit is great (kaanati).
           criteria:
             - "Each sentence shows its doer or thing."
             - "Huda's actions use she."
@@ -144,25 +144,25 @@ checks:
         kind: apply
         rationale: "Applying endings as clues, from lesson 7."
         type: choice
-        prompt: "{w:p2s4} has al-murshidu and al-kharaa'ita. Which is the likely doer?"
+        prompt: "{w:p2s4} has al-murshidu and al-kharaa'iṭa. Which is the likely doer?"
         options:
           - { id: guide, text: "al-murshidu", correct: true, feedback: "Yes. It ends in u, and the meaning agrees." }
-          - { id: maps, text: "al-kharaa'ita", feedback: "It ends in a, which often marks the target." }
-          - { id: clear, text: "sharhan", feedback: "It tells how the explaining was done." }
+          - { id: maps, text: "al-kharaa'iṭa", feedback: "It ends in a, which often marks the target." }
+          - { id: clear, text: "sharḥan", feedback: "It tells how the explaining was done." }
         unsure: "Which noun ends in u?"
         hint: "Recall what u often suggests."
       - id: ar-g12.u2.ca.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at turning each word into one English word in order."
+        rationale: "Independent reading of a sentence not taught elsewhere: who is doing the asking, shown by the endings."
         type: choice
-        prompt: "In an Arabic sentence the verb comes before the doer. What is the best English?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u2a} Which English matches it?"
         options:
-          - { id: eng, text: "Use English order with the doer first, keeping the meaning.", correct: true, feedback: "Yes. Order may change; meaning stays." }
-          - { id: word, text: "Keep the Arabic order, as every word must stay in its place.", feedback: "Word order belongs to each language." }
-          - { id: guess, text: "Choose any order that sounds pleasant, even if roles swap.", feedback: "Swapping doer and target changes the meaning." }
-        unsure: "What must stay the same between the two?"
-        hint: "Ask what a rendering has to protect."
+          - { id: one, text: "The guide asked Salim.", feedback: "The guide ends in a here, so he is the one asked, although he is named first." }
+          - { id: two, text: "Salim and the guide asked.", feedback: "There is no word for and, and the two nouns have different endings." }
+          - { id: right, text: "Salim asked the guide.", correct: true, feedback: "Yes. The u ending marks the doer, even though that name comes last." }
+        unsure: "Which noun ends in u?"
+        hint: "Look at the endings before the word order."
   b:
     id: ar-g12.u2.cb
     title: Check B
@@ -172,13 +172,13 @@ checks:
         kind: recall
         rationale: "Recall of the i clue, from lesson 7."
         type: choice
-        prompt: "Which ending often follows a word like ‘an, about?"
+        prompt: "Which ending often follows a word like ʿan, about?"
         options:
-          - { id: i, text: "i", correct: true, feedback: "Yes, as in ‘an turuqi." }
+          - { id: i, text: "i", correct: true, feedback: "Yes, as in ʿan ṭuruqi." }
           - { id: u, text: "u", feedback: "u often marks the doer or the thing talked about." }
           - { id: a, text: "a", feedback: "a often marks the target of an action or how." }
         unsure: "Say the phrase about routes."
-        hint: "Recall the words after ‘an in sentence 5."
+        hint: "Recall the words after ʿan in sentence 5."
       - id: ar-g12.u2.cb.2
         goal: ar-g12.u2.o4
         kind: meaning
@@ -211,22 +211,22 @@ checks:
         type: choice
         prompt: "{w:p1s7} has yaktubu, he writes. Which form would be said of a woman?"
         options:
-          - { id: ta, text: "taktubu", correct: true, feedback: "Yes. ta- marks she on present verbs." }
+          - { id: ta, text: "taktubu", correct: true, feedback: "Yes. On this verb ta- marks she." }
           - { id: at, text: "katabat", feedback: "That is the past: she wrote." }
-          - { id: ya, text: "yaktubuna", feedback: "That is not the she-form taught here." }
+          - { id: ya, text: "yaktubuuna", feedback: "That means they write, said of a group, not of one woman." }
         unsure: "Is the tense past or present?"
         hint: "Look at the front of the present verbs you met."
       - id: ar-g12.u2.cb.5
         goal: transfer
         kind: apply
-        rationale: "Transfer aimed at word-for-word reading of a sentence with no verb."
+        rationale: "Independent reading of a sentence not taught elsewhere: the verb and what follows it."
         type: choice
-        prompt: "{w:p2s6} has no word for is. What is the best English?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u2b} Which English matches it?"
         options:
-          - { id: add, text: "Add is, giving: The answer is long and useful.", correct: true, feedback: "Yes. English needs the verb even where the Arabic sentence does not." }
-          - { id: none, text: "Leave it out, giving: The answer long and useful.", feedback: "One word for one word gives broken English." }
-          - { id: other, text: "Change it, giving: The answer became long and useful.", feedback: "Became adds a change that is not there." }
-        unsure: "What does English need here?"
-        hint: "Ask whether your English sounds whole."
+          - { id: right, text: "Huda wrote a question about the maps.", correct: true, feedback: "Yes. The verb, the thing written and the topic all fit." }
+          - { id: one, text: "Huda asked a question about the maps.", feedback: "The verb is katabat, wrote, not sa'alat, asked." }
+          - { id: two, text: "Huda wrote a question on one of the maps.", feedback: "ʿan means about here, and al-kharaa'iṭ is more than one map." }
+        unsure: "Which verb is this, and what does ʿan do?"
+        hint: "Read the first word again before you choose."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

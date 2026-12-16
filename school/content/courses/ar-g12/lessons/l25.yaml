@@ -52,7 +52,7 @@ steps:
         text: |
           Four places often earn a note: a word that looks like another word; a small word that changes the sense, such as *lam* (not, about the past); a word ending that points back to something, such as *-haa* (it, or her); and an image that may not carry into English.
 
-          In the sixth sentence, the fourth word is written *ba‘da* here and means some. The word {w:bada} has the same Latin spelling but ends in a different Arabic letter, without a dot. Read the script.
+          In the sixth sentence, the fourth word is *baʿḍa*, some. The word {w:bada} means after. The first ends in ḍaad, which has a dot, and the second in daal, which has none. They are different letters and different sounds.
       - type: example
         title: A worked example
         setup: "Nadia writes one note for the second sentence."
@@ -81,9 +81,9 @@ steps:
           - { id: skip, label: A plain meaning list is enough }
         items:
           - { id: lam, text: "lam afham in sentence five", category: note, feedback: "The verb has a present shape, yet lam makes it about the past. A reader can easily be misled." }
-          - { id: baad, text: "ba‘da in sentence six, which means some", category: note, feedback: "It is easy to take it for after, the word that sounds much the same." }
+          - { id: baad, text: "baʿḍa in sentence six, which means some", category: note, feedback: "It is easy to take it for baʿda, after, which differs by one letter." }
           - { id: fii, text: "fii, in, in sentence one", category: skip, feedback: "Passage 1 already begins with this word, so he has met it." }
-          - { id: bidaaya, text: "fi l-bidaayati, at first, in sentence five", category: skip, feedback: "He met this exact phrase in passage 1." }
+          - { id: bidaaya, text: "fii l-bidaayati, at first, in sentence five", category: skip, feedback: "He met this exact phrase in passage 1." }
         hint: "For each, ask: has he met it, and could it send him the wrong way?"
 
   - id: repair
@@ -92,7 +92,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A tempting note says only what a meaning list already says: *tahta* means under. A better note explains what the list cannot: here the word carries *-haa*, so *tahtahaa* is under it, under the tree. A note also says when it is unsure. The school's Arabic was written by an AI and no teacher has checked it, so "I have not checked this" is a proper thing to write.
+          A tempting note says only what a meaning list already says: *taḥta* means under. A better note explains what the list cannot: here the word carries *-haa*, so *taḥtahaa* is under it, under the tree. A note also says when it is unsure. The school's Arabic was written by an AI and no teacher has checked it, so "I have not checked this" is a proper thing to write.
 
   - id: transfer
     title: Try somewhere new
@@ -104,7 +104,7 @@ steps:
         prompt: "Karim adds a note for a new reader on the third sentence. {w:p7s3} Which note adds the most to the meaning list?"
         options:
           - { id: we, text: "nasqiihaa and najlisu begin with na-, which here shows that we act.", correct: true, feedback: "Yes. It shows how to see who acts, which the English sentence alone does not teach." }
-          - { id: repeat, text: "nasqiihaa fi s-sabaahi means that we water it in the morning.", feedback: "That repeats the meaning list and gives the reader nothing new to use." }
+          - { id: repeat, text: "nasqiihaa fii ṣ-ṣabaaḥi means that we water it in the morning.", feedback: "That repeats the meaning list and gives the reader nothing new to use." }
           - { id: taste, text: "This is a lovely sentence, and in my view the best one in the whole passage.", feedback: "This is your own opinion. It explains no word." }
         reason:
           prompt: What makes that note useful?

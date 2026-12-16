@@ -10,8 +10,8 @@ likely_error: "Thinking that there is one English word for each Arabic word, and
 repair: "Meaning belongs to the whole sentence, and a rendering is a choice made by someone. Say what you chose, what else would do and what you are not sure of."
 summary_points:
   - "Some Arabic words need several English words, and some English words have no separate Arabic word."
-  - "qad, sa- and ba‘du change the time or certainty your English must show."
-  - "A closer rendering keeps the building; a freer one keeps the feel. Each loses something."
+  - "qad, sa- and baʿdu change the time or certainty your English must show."
+  - "A rendering can be both close and natural. Where you must trade one for the other, say what you kept and lost."
   - "A translator's note names the choice, another option, the reason and what is unchecked."
 key_visual: ar-g12-u4-renderings
 handout:
@@ -47,7 +47,7 @@ investigation:
             - { id: b, label: "Draft B" }
           items:
             - { id: shape, text: "Shows the Arabic building but sounds odd in English.", category: a, feedback: "Closeness to the Arabic costs natural sound." }
-            - { id: keen, text: "Adds the idea of being keen on top of loving.", category: b, feedback: "A freer version may add colour that needs a note." }
+            - { id: keen, text: "Describes the brother as a reader and may suggest a regular habit.", category: b, feedback: "The Arabic states his attitude to reading; this turns it into a description of him." }
             - { id: spoken, text: "Sounds like everyday speech.", category: b, feedback: "\"I've got\" is spoken English." }
             - { id: order, text: "Keeps the Arabic word order.", category: a, feedback: "It opens with the verb as the Arabic does." }
           hint: "Read each draft aloud and listen for what is added or kept."
@@ -78,12 +78,12 @@ investigation:
           moves:
             - { label: Choice, text: "\"The train has arrived.\"" }
             - { label: Other, text: "\"The train is here.\"" }
-            - { label: Reason, text: "qad before a past verb ties the arrival to now." }
+            - { label: Reason, text: "qad confirms the arrival; the speaker means it matters now, so has fits." }
         - type: teachback
           id: note
           prompt: "Choose the reading sentence or the question sentence. Write your rendering and a note with the choice, another option, a reason and what is unchecked."
           model: |
-            "My brother loves reading." "My brother enjoys reading" is milder. I chose "loves" for yuhibbu. I have not asked a teacher whether "enjoys" is as strong.
+            "My brother loves reading." "My brother enjoys reading" is milder. I chose "loves" for yuḥibbu. I have not asked a teacher whether "enjoys" is as strong.
           criteria:
             - "The note names another honest option."
             - "The reason refers to the Arabic."
@@ -118,11 +118,11 @@ checks:
       - id: ar-g12.u4.ca.1
         goal: ar-g12.u4.o1
         kind: recall
-        rationale: "Recall of how ‘indii is built, from lesson 13."
+        rationale: "Recall of how ʿindii is built, from lesson 13."
         type: choice
-        prompt: "What is ‘indii built from?"
+        prompt: "What is ʿindii built from?"
         options:
-          - { id: at, text: "‘inda (at, with) and -ii (me)", correct: true, feedback: "Yes, so English says \"I have\"." }
+          - { id: at, text: "ʿinda (at, with) and -ii (me)", correct: true, feedback: "Yes, so English says \"I have\"." }
           - { id: have, text: "a verb for \"have\" and -ii (I)", feedback: "There is no verb for have in this word." }
           - { id: q, text: "a word for question and -ii (my)", feedback: "The question is the other word, su'aal." }
         unsure: "Which part of the word points to the speaker?"
@@ -157,7 +157,7 @@ checks:
         kind: apply
         rationale: "qad with a past verb, from lesson 14."
         type: choice
-        prompt: "A sentence reads qad wasala ‘Aliyyun. You know that wasala is a past verb, he arrived, and that ‘Aliyyun is the name Ali. Which rendering fits?"
+        prompt: "A sentence reads qad waṣala ʿAliyyun. You know that waṣala is a past verb, he arrived, and that ʿAliyyun is the name Ali. Which rendering fits?"
         options:
           - { id: has, text: "Ali has arrived.", correct: true, feedback: "Yes. qad before a past verb often gives \"has\"." }
           - { id: may, text: "Ali may arrive.", feedback: "That is the pattern with a present verb." }
@@ -167,15 +167,15 @@ checks:
       - id: ar-g12.u4.ca.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the unit's likely error: one English word per Arabic word."
+        rationale: "Independent reading of a sentence not taught elsewhere: qad with a past verb."
         type: choice
-        prompt: "A friend counts two words in ‘indii su'aalun and writes two English words: \"Me question.\" What is the best advice?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u4a} Which English matches it?"
         options:
-          - { id: whole, text: "Say the whole meaning, in as many words as needed.", correct: true, feedback: "Yes. \"I have a question\" uses four." }
-          - { id: keep, text: "Keep it, because the number of words must match the Arabic exactly.", feedback: "Languages do not match word for word." }
-          - { id: one, text: "Cut it down further to \"Question\", since that is the key word.", feedback: "That drops the idea of having." }
-        unsure: "Would an English speaker understand \"Me question\"?"
-        hint: "Judge the sentence, not the word count."
+          - { id: right, text: "Maryam has read the article.", correct: true, feedback: "Yes. qad with this past verb confirms that the reading happened." }
+          - { id: one, text: "Maryam may read the article.", feedback: "The verb after qad is past, ending in -at." }
+          - { id: two, text: "Maryam will read the article.", feedback: "A future would need sa- on a present verb." }
+        unsure: "Is the verb after qad past or present?"
+        hint: "Look at both ends of the verb."
   b:
     id: ar-g12.u4.cb
     title: Check B
@@ -197,7 +197,7 @@ checks:
         kind: meaning
         rationale: "Gloss and rendering, from lesson 13."
         type: choice
-        prompt: "Which is a word-for-word gloss of yuhibbu akhii l-qiraa'ata?"
+        prompt: "Which is a word-for-word gloss of yuḥibbu akhii l-qiraa'ata?"
         options:
           - { id: gloss, text: "loves my-brother the-reading", correct: true, feedback: "Yes. It shows how the Arabic is built." }
           - { id: natural, text: "My brother loves to read.", feedback: "That is a natural rendering." }
@@ -226,7 +226,7 @@ checks:
         items:
           - { id: choice, text: "I wrote \"I have a question\"." }
           - { id: other, text: "\"I've got a question\" would also do." }
-          - { id: reason, text: "‘indii is like \"with me\", so English uses \"have\"." }
+          - { id: reason, text: "ʿindii is like \"with me\", so English uses \"have\"." }
           - { id: open, text: "I have not asked a teacher about the tone." }
         orders: [[choice, other, reason, open]]
         why: "The note gives the choice, another option, the reason and then what is unchecked."
@@ -234,14 +234,14 @@ checks:
       - id: ar-g12.u4.cb.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the unit's likely error: a translation is the text."
+        rationale: "Independent reading of a sentence not taught elsewhere: maa with a past verb, and the last word."
         type: choice
-        prompt: "A speaker quotes a freer English of a saying and says \"These are the exact words of the saying.\" What is fair?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u4b} Which English matches it?"
         options:
-          - { id: rendering, text: "Call it a rendering, say whose, and note that the words are not the Arabic.", correct: true, feedback: "Yes. A rendering is a choice." }
-          - { id: fine, text: "It is fine, because a well-phrased English is the same as the Arabic.", feedback: "Good phrasing does not make it the original." }
-          - { id: none, text: "Never use any English, because no rendering can be honest.", feedback: "Honest renderings are possible when labelled." }
-        unsure: "Who chose the English words?"
-        hint: "Ask what a listener would think they are hearing."
+          - { id: one, text: "Salim has not written the answer again.", feedback: "baʿdu at the end of a denial gives yet, not again." }
+          - { id: right, text: "Salim has not written the answer yet.", correct: true, feedback: "Yes. maa denies it and baʿdu adds yet." }
+          - { id: two, text: "Salim wrote the answer only afterwards.", feedback: "maa denies the writing here." }
+        unsure: "What do the first and last words add?"
+        hint: "Read the first word and the last one together."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

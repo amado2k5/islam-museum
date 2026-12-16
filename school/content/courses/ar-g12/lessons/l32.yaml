@@ -47,7 +47,7 @@ steps:
         entries: [p8s4]
       - type: text
         text: |
-          Cover the meaning column and read the thanks. The *-kum* at the end means your, said to more than one person. Before you finish, check four things: each English line matches its Arabic; changes are marked; anything unchecked says so; the sources are written. If an assistant helped, say how and what you checked.
+          Cover the meaning column and read the thanks. The *-kum* at the end means your, normally said to a group of men or a mixed group. Before you finish, check four things: each English line matches its Arabic; changes are marked; anything unchecked says so; the sources are written. If an assistant helped, say how and what you checked.
       - type: source
         ref: "q:20:114"
         teach_heading: What the verse says
@@ -61,10 +61,34 @@ steps:
         moves:
           - { label: Before, text: "I read a text and translated it." }
           - { label: After, text: "I read a short text and translated it." }
-          - { label: Why, text: "The Arabic has qasiiran, short, and my first English left it out." }
+          - { label: Why, text: "The Arabic has qaṣiiran, short, and my first English left it out." }
       - type: text
         text: |
-          **What comes next.** In Open Islamic Education, a free, non-degree programme of study, the first-year courses ARB101 and ARB102 take this further. Any undergraduate course will expect reading with notes, references, argument and honest work.
+          **What comes next.** In Open Islamic Education, a free, non-degree programme of study, the first-year courses ARB101 and ARB102 take this further. Many undergraduate courses expect reading with notes, references, argument and honest work.
+
+      - type: words
+        title: "A complete exhibition model (made up): its six sentences"
+        entries: [p6s1, p6s2, p6s3, p6s4, p6s5, p6s6]
+      - type: more
+        title: English, notes and two renderings
+        text: |
+          **Theme:** a daily reading habit. **English of each:** 1. I want to speak about a useful habit: daily reading. 2. First, reading expands my vocabulary. 3. Second, it helps me to understand others. 4. Someone may say, "I have no time." 5. That is an understandable view, but ten minutes are enough to begin. 6. To finish, I advise you to choose a book you love.
+
+          **Notes:** awwalan and thaaniyan number the reasons; laakinna turns from the other view to the answer; takhtaara takes -a after an.
+
+          **Two renderings of sentence 2:** "Reading expands my vocabulary" keeps reading as the grammatical subject. "My vocabulary grows through reading" puts the growth first and gives reading as its means. I chose the first, to stay near the Arabic.
+
+          **Changed:** nothing. **Help from an assistant:** none.
+      - type: more
+        title: Glossary, sources, checks and talk
+        text: |
+          **Glossary** (word; root if sure; meaning here; sentence): uriidu; I want; 1. ʿaadatin; ʿ-w-d; habit; 1. al-qiraa'atu; q-r-'; reading; 2. awwalan; first; 2. ḥaṣiilatii; ḥ-ṣ-l; my store, here of words; 2. tusaaʿidunii; s-ʿ-d; helps me; 3. ra'yun; r-'-y; view; 5. al-khitaami; kh-t-m; the end; 6. All compared with the course only.
+
+          **Sources:** Islam Museum School, Arabic 12, passage 6. Source card: Qur'an 20:114, Pickthall, 1930, kept apart from my argument.
+
+          **For a teacher:** every vowel; the wording of sentence 2; my sounds.
+
+          **Three-minute talk:** greeting, practice name and subject (30 seconds); the claim and two reasons, Arabic then English (80 seconds); the other view and answer (40 seconds); closing, one question, thanks (30 seconds).
 
   - id: try
     title: Sort the checks

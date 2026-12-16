@@ -52,7 +52,7 @@ steps:
         entries: [p7s4, p7s6]
       - type: example
         title: A worked example
-        setup: "Nadia makes an entry for yuthmiru, the word after s-sabra in the fourth sentence."
+        setup: "Nadia makes an entry for yuthmiru, the word after ṣ-ṣabra in the fourth sentence."
         moves:
           - { label: Word, text: "yuthmiru, a verb in the present." }
           - { label: Root, text: "th-m-r, the letters of the word for fruit." }
@@ -73,13 +73,13 @@ steps:
       - type: sort
         id: sort-lines
         evidence: guided
-        prompt: "An entry for tawiilin, the last word of passage 7's sixth sentence. Where does each line belong?"
+        prompt: "An entry for ṭawiilin, the last word of passage 7's sixth sentence. Where does each line belong?"
         categories:
           - { id: root, label: Root }
           - { id: here, label: Meaning here }
           - { id: source, label: Source }
         items:
-          - { id: letters, text: "t-w-l", category: root, feedback: "These are the three letters behind the word." }
+          - { id: letters, text: "ṭ-w-l", category: root, feedback: "These are the three letters behind the word." }
           - { id: long, text: "long, said of the time that is needed", category: here, feedback: "This gives the sense in this sentence." }
           - { id: place, text: "Arabic 12, passage 7, sentence 6", category: source, feedback: "This tells a reader where to look." }
         hint: "Ask whether the line gives letters, a sense or a place."
@@ -90,7 +90,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A common slip is to copy a meaning from a different sentence. {w:bada} means after. In the sixth sentence a word that sounds much the same means some. An entry copied from memory would put after into a sentence where it does not fit. Read the script, then ask what this sentence needs.
+          A common slip is to copy a meaning from a different sentence. {w:bada} means after. In the sixth sentence baʿḍa, with ḍaad and not daal, means some. An entry copied from memory would put after into a sentence where it does not fit. Read the script, then ask what this sentence needs.
 
   - id: transfer
     title: Try somewhere new
@@ -99,7 +99,7 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "Read this sentence. {w:p3s3} Sofia is not sure of the root of yarji‘u. What should her entry say?"
+        prompt: "Read this sentence. {w:p3s3} Sofia is not sure of the root of yarjiʿu. What should her entry say?"
         options:
           - { id: guess, text: "Give the three letters that seem likely, with no mark beside them.", feedback: "A reader would take the guess as a checked fact." }
           - { id: blank, text: "Give the meaning here and the source, and mark the root as not checked.", correct: true, feedback: "Yes. It gives what she knows and shows where the gap is." }

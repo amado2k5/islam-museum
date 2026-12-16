@@ -67,7 +67,7 @@ steps:
         moves:
           - { label: Choice, text: "\"I have not read this book yet.\"" }
           - { label: Other option, text: "\"I still haven't read this book.\" Softer and more spoken." }
-          - { label: Reason, text: "\"yet\" answers ba‘du at the end of the sentence." }
+          - { label: Reason, text: "\"yet\" answers baʿdu at the end of the sentence." }
           - { label: Unchecked, text: "I have not asked a teacher whether \"still\" adds a tone of complaint." }
 
   - id: try
@@ -84,7 +84,7 @@ steps:
           - { id: open, label: Not checked }
         items:
           - { id: a, text: "\"The train has arrived.\"", category: choice, feedback: "This is the rendering chosen." }
-          - { id: b, text: "\"qad with a past verb ties the event to now.\"", category: reason, feedback: "It explains why \"has\"." }
+          - { id: b, text: "\"qad confirms the arrival, and here 'has' links it to now.\"", category: reason, feedback: "It explains why \"has\"." }
           - { id: c, text: "\"I have not confirmed this with a teacher.\"", category: open, feedback: "It states a limit honestly." }
           - { id: d, text: "\"'The train is here' would also do.\"", category: choice, feedback: "Another option." }
         hint: "Ask what each line does for the reader."
@@ -106,7 +106,7 @@ steps:
         evidence: independent
         prompt: "For {w:p4s2} which note is strongest?"
         options:
-          - { id: full, text: "\"'Loves', not 'likes': yuhibbu; 'likes' is milder. Not checked with a teacher.\"", correct: true, feedback: "Yes. Choice, other option, reason and limit in few words." }
+          - { id: full, text: "\"'Loves', not 'likes': yuḥibbu; 'likes' is milder. Not checked with a teacher.\"", correct: true, feedback: "Yes. Choice, other option, reason and limit in few words." }
           - { id: claim, text: "\"'Loves' is the only correct English, as any reader of Arabic can see at once.\"", feedback: "It gives no reason and no limit." }
           - { id: praise, text: "\"This sentence is beautiful and I enjoyed translating it very much indeed.\"", feedback: "A feeling is not a translator's note." }
         unsure: "Look for the four parts."

@@ -6,7 +6,7 @@ title: One word, many words
 question: What has no one-word match?
 outcome:
   id: ar-g12.u4.o1
-  can: explain how a short Arabic phrase such as ‘indii is carried into natural English
+  can: explain how a short Arabic phrase such as ʿindii is carried into natural English
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -50,11 +50,11 @@ steps:
         term: gloss
       - type: text
         text: |
-          *‘Indii* is *‘inda* (at, with) joined to *-ii* (me). A word-for-word gloss reads "with-me a-question". Natural English says "I have a question". Nothing is wrong with either: the gloss shows the building, the rendering speaks English.
+          *ʿIndii* is *ʿinda* (at, with) joined to *-ii* (me). A word-for-word gloss reads "with-me a-question". Natural English says "I have a question". Nothing is wrong with either: the gloss shows the building, the rendering speaks English.
 
           So when a sentence seems to lack a word you expect, look for a small word and an ending that do the job together. Then ask what an English speaker would naturally say in that place.
 
-          In *yuhibbu akhii l-qiraa'ata*, the gloss is "loves my-brother the-reading". English moves the brother first and drops "the".
+          In *yuḥibbu akhii l-qiraa'ata*, the gloss is "loves my-brother the-reading". English moves the brother first and drops "the".
 
           Neither sentence is wrong or strange in Arabic. Each language simply builds the same idea with different parts. Reading well means seeing the parts and then saying the whole.
 
@@ -109,12 +109,12 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "{w:p8s5}. The ending -kum is \"you\", said to several people. Which note on the rendering is accurate?"
+        prompt: "{w:p8s5}. The ending -kum is \"you\", normally said to a group of men or a mixed group. Which note on the rendering is accurate?"
         options:
-          - { id: with, text: "‘indakum is like \"with you\", which English turns into \"you have\".", correct: true, feedback: "Yes. It is the same building as ‘indii, with a different ending." }
-          - { id: verb, text: "‘indakum is a past verb that means \"you had\" at some time.", feedback: "It is not a verb. It is at or with, plus an ending for you." }
-          - { id: word, text: "‘indakum is a single English word, \"have\", with nothing about you.", feedback: "The ending -kum carries the you." }
-        unsure: "Split the word the way ‘indii was split."
+          - { id: with, text: "ʿindakum is like \"with you\", which English turns into \"you have\".", correct: true, feedback: "Yes. It is the same building as ʿindii, with a different ending." }
+          - { id: verb, text: "ʿindakum is a past verb that means \"you had\" at some time.", feedback: "It is not a verb. It is at or with, plus an ending for you." }
+          - { id: word, text: "ʿindakum is a single English word, \"have\", with nothing about you.", feedback: "The ending -kum carries the you." }
+        unsure: "Split the word the way ʿindii was split."
         hint: "Separate the front part from the ending."
         retry:
           prompt: "Another one. A friend glosses {w:p4s2} as a sentence and writes \"Loves my brother reading\". What is the best advice?"
@@ -124,7 +124,7 @@ steps:
             - { id: cut, text: "Remove the brother, since loves already says who is doing it.", feedback: "The brother is the one who loves. Leaving him out loses that." }
 
 recall:
-  - { id: ar-g12.u4.l13.r1, q: "What is ‘indii built from?", a: "‘inda (at, with) and -ii (me). English says \"I have\"." }
+  - { id: ar-g12.u4.l13.r1, q: "What is ʿindii built from?", a: "ʿinda (at, with) and -ii (me). English says \"I have\"." }
   - { id: ar-g12.u4.l13.r2, q: "How is a gloss different from a rendering?", a: "A gloss shows how the Arabic is built. A rendering says it in natural English." }
 
 paper:

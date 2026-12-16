@@ -10,7 +10,7 @@ likely_error: "Thinking that a word of a verse means just what it means in every
 repair: "Read the word inside its verse, show the English as a named rendering, and ask a scholar what you cannot show."
 summary_points:
   - "In 96:1 the opening line is shown first and not counted; word 1 of the verse is iqra'."
-  - "In 96:4, ‘allama is a verb and bi-l-qalam holds a noun with by and the."
+  - "In 96:4, ʿallama is a verb and bi-l-qalam holds a noun with by and the."
   - "Keep the word, the verse, the commentary and your comment apart."
   - "Say what you can show, and send what you cannot to a qualified person."
 key_visual: ar-g12-u5-four-boxes
@@ -65,14 +65,15 @@ investigation:
           setup: "A card for bi-l-qalam."
           moves:
             - { label: Word, text: "bi-l-qalam, by the pen." }
-            - { label: Verse, text: "Qur'an 96:4, word 3; Pickthall, 1930." }
-            - { label: Commentary, text: "None checked; a scholar explains." }
+            - { label: Verse, text: "Qur'an 96:4, word 3; Pickthall, 1930: by the pen." }
+            - { label: Commentary, text: "No commentary consulted for this card. Further explanation is outside the scope of this word exercise." }
             - { label: My comment, text: "I notice it joins by, the and pen." }
         - type: teachback
           id: cards-report
           prompt: "Write two four-box cards: one for iqra' and one for another word from 96:1, 96:4 or 96:5."
           model: |
-            Word: iqra', read, a command. Verse: 96:1, word 1, Pickthall 1930. Commentary: none checked; a scholar explains. My comment: I ask why it is a command. Second card: ‘allama, taught, 96:4, word 2, with the same four boxes.
+            Card 1. Word: iqra', read, a command. Verse: Qur'an 96:1, word 1; Pickthall, 1930: Read. Commentary: No commentary consulted for this card. Further explanation is outside the scope of this word exercise. My comment: I ask why it is a command.
+            Card 2. Word: ʿallama, taught. Verse: Qur'an 96:4, word 2; Pickthall, 1930: teacheth. Commentary: No commentary consulted for this card. Further explanation is outside the scope of this word exercise. My comment: I notice the doubled l.
           criteria:
             - "Each card gives the verse reference and word number."
             - "Nothing in the word box claims more than the meaning."
@@ -135,23 +136,23 @@ checks:
           - { id: v, label: Verb }
           - { id: n, label: Noun }
         items:
-          - { id: taught, text: "‘allama, taught", category: v, feedback: "An action." }
-          - { id: know, text: "ya‘lam, know", category: v, feedback: "Knowing is something done." }
+          - { id: taught, text: "ʿallama, taught", category: v, feedback: "An action." }
+          - { id: know, text: "yaʿlam, know", category: v, feedback: "Knowing is something done." }
           - { id: pen, text: "al-qalam, the pen", category: n, feedback: "A thing." }
           - { id: man, text: "al-insaana, the human being", category: n, feedback: "A being." }
         hint: "Is it something done or a someone or something?"
       - id: ar-g12.u5.ca.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the likely error: an everyday meaning read as the verse's meaning."
+        rationale: "Independent reading of a sentence not taught elsewhere: the joined parts of the last two words."
         type: choice
-        prompt: "Ola's list gives {w:madrasa} as school. A friend says a word for studying in any text must mean a school building. What is the best reply?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u5a} Which English matches it?"
         options:
-          - { id: there, text: "The list gives a usual meaning; what a text means must be read in that text.", correct: true, feedback: "Yes. A list is a start, not the reading." }
-          - { id: always, text: "A word list gives the single meaning that applies to every text everywhere.", feedback: "Meanings depend on the sentence." }
-          - { id: none, text: "Word lists should never be used because no word has any meaning.", feedback: "A list is useful, as a start." }
-        unsure: "What can a list not tell you?"
-        hint: "Ask what a word list is for."
+          - { id: one, text: "The student wrote the name of the pen.", feedback: "bi- in front of al-qalami shows what he wrote with." }
+          - { id: two, text: "The student wrote to him with the pen.", feedback: "-hu is joined to the word for name, so it means his name." }
+          - { id: right, text: "The student wrote his name with the pen.", correct: true, feedback: "Yes. You took the joined parts off both words." }
+        unsure: "What is joined to the front and to the end of these words?"
+        hint: "Take each long word apart."
   b:
     id: ar-g12.u5.cb
     title: Check B
@@ -204,7 +205,7 @@ checks:
           - { id: verse, label: About the verse }
           - { id: mine, label: My comment }
         items:
-          - { id: a, text: "‘allama is given as taught.", category: word, feedback: "The meaning of the word." }
+          - { id: a, text: "ʿallama is given as taught.", category: word, feedback: "The meaning of the word." }
           - { id: b, text: "It is word 2 of 96:4.", category: verse, feedback: "It locates it in the verse." }
           - { id: c, text: "I am surprised that the same letters appear in the word for a scholar.", category: mine, feedback: "Your own noticing." }
           - { id: d, text: "Pickthall's English of 96:4 speaks of the pen.", category: verse, feedback: "It reports the rendering." }
@@ -212,14 +213,14 @@ checks:
       - id: ar-g12.u5.cb.5
         goal: transfer
         kind: apply
-        rationale: "Transfer aimed at the likely error, with a root clue."
+        rationale: "Independent reading of a sentence not taught elsewhere: a verb and a noun of one root."
         type: choice
-        prompt: "A learner says {w:ilm} shows that 96:5 is about knowledge of every science. What is fair?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u5b} Which English matches it?"
         options:
-          - { id: clue, text: "The shared letters link the words; which knowledge is meant is for a scholar.", correct: true, feedback: "Yes. A root is a clue, not an explanation." }
-          - { id: yes, text: "Right, since a root shared with ‘ilm fixes the full scope of every verse that uses it.", feedback: "A root does not fix a verse's scope." }
-          - { id: no, text: "Wrong, since the words have no letters in common.", feedback: "They share ‘-l-m." }
-        unsure: "What can a root tell you, and what can it not?"
-        hint: "Ask what the letters really show."
+          - { id: right, text: "The teacher knows the student's name.", correct: true, feedback: "Yes. Same root letters, but the shapes and endings tell them apart." }
+          - { id: one, text: "The teacher teaches the student's name.", feedback: "Teaches is yuʿallimu. This verb is yaʿlamu, knows." }
+          - { id: two, text: "The student knows the teacher's name.", feedback: "al-muʿallimu ends in u, so the teacher is the one who knows." }
+        unsure: "Which shape is the verb?"
+        hint: "Compare the verb with yuʿallimu."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

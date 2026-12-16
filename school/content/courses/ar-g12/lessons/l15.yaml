@@ -52,12 +52,14 @@ steps:
         title: Two AI-written renderings of each
         columns: ["Closer", "Freer"]
         rows:
-          - { label: "The patience saying", cells: ["Patience is the key of relief.", "Hold on: patience opens the way out."] }
+          - { label: "The patience saying", cells: ["Patience is the key to relief.", "Hold on: patience opens the way out."] }
           - { label: "The time sentence", cells: ["Truly, time is precious.", "Time matters."] }
           - { label: "The day exclamation", cells: ["O what a day it is, a beautiful one!", "What a lovely day!"] }
       - type: text
         text: |
           *Inna* at the start of the second sentence adds emphasis; "Time matters" drops it and weakens "precious". In the third, *yaa* calls out, so a plain "It is a nice day" would lose the exclamation.
+
+          Close and natural are not opposites: "Patience is the key to relief" is both.
 
           Purpose matters. A poster, a study note and a talk can each call for a different version of one sentence. Whatever you choose, say what you chose and what it costs.
 
@@ -88,13 +90,13 @@ steps:
         evidence: guided
         prompt: "Which version of the patience saying is each remark about?"
         categories:
-          - { id: close, label: "Patience is the key of relief." }
+          - { id: close, label: "Patience is the key to relief." }
           - { id: free, label: "Hold on: patience opens the way out." }
         items:
-          - { id: a, text: "Keeps a noun for the key, as the Arabic has.", category: close, feedback: "miftaah is a noun, a key." }
+          - { id: a, text: "Keeps a noun for the key, as the Arabic has.", category: close, feedback: "miftaaḥ is a noun, a key." }
           - { id: b, text: "Turns the key into an action.", category: free, feedback: "\"Opens\" replaces the noun." }
           - { id: c, text: "Adds words of encouragement the Arabic does not have.", category: free, feedback: "\"Hold on\" is added." }
-          - { id: d, text: "Sounds a little unusual in English: key of.", category: close, feedback: "Closeness can cost natural sound." }
+          - { id: d, text: "Stays near the Arabic and still reads naturally.", category: close, feedback: "A rendering can be both close and natural." }
         hint: "Check each version against the Arabic word for word."
 
   - id: repair
@@ -133,7 +135,7 @@ steps:
             - { id: flat, text: "\"The day is acceptable\", as it is safer than an exclamation.", feedback: "It loses the delight and the exclamation." }
 
 recall:
-  - { id: ar-g12.u4.l15.r1, q: "What can a closer rendering keep, and what can it cost?", a: "It can keep the image and order of the Arabic; it can sound unusual in English." }
+  - { id: ar-g12.u4.l15.r1, q: "What can a closer rendering keep, and what can it cost?", a: "It can keep the image and order of the Arabic. Sometimes, though not always, it sounds unusual in English." }
   - { id: ar-g12.u4.l15.r2, q: "What does inna add in the time sentence?", a: "Emphasis. A rendering may carry it with a word such as truly." }
 
 paper:

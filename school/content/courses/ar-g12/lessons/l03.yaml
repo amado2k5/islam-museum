@@ -6,7 +6,7 @@ title: The small joining words
 question: How do small words hold a passage together?
 outcome:
   id: ar-g12.u1.o3
-  can: follow wa, fa, thumma and lakinna to see how sentences connect
+  can: follow wa, fa, thumma and laakinna to see how sentences connect
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -42,7 +42,7 @@ steps:
         hint: "Ask what tells a reader how two sentences relate."
 
   - id: read
-    title: Four connectors
+    title: Connectors
     minutes: 7
     blocks:
       - type: source
@@ -57,11 +57,13 @@ steps:
       - type: gloss
         term: attached
       - type: words
-        title: Four connectors
-        entries: [wa, fa, thumma, lakinna]
+        title: Connectors
+        entries: [wa, fa, thumma, lakinna, fa-ex]
       - type: text
         text: |
           {w:wa} and {w:fa} are one letter long and attached to the next word. So look at the front of each word: a w or f there may be a connector, not part of the word.
+
+          {w:fa} can link an event to what follows it, or a result to its cause: "then", "so" or another word, by context. The last row above shows it. {w:wa} is often "and", but "but" can fit where context implies contrast.
 
           {w:thumma} stands alone and often moves the story to a later step. {w:lakinna} marks a contrast, and can carry a pronoun: laakinnahu, "but he".
 
@@ -90,7 +92,7 @@ steps:
         categories:
           - { id: add, label: Adds something (wa) }
           - { id: later, label: Moves to a later step (thumma) }
-          - { id: contrast, label: Contrasts (lakinna) }
+          - { id: contrast, label: Contrasts (laakinna) }
         items:
           - { id: s3, text: "{w:p1s3}", category: add, feedback: "wa- in wa-yaqra'u adds reading to sitting." }
           - { id: s5, text: "{w:p1s5}", category: later, feedback: "It opens with thumma." }
@@ -104,7 +106,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Passage 1 has no {w:fa}; do not force one into it. {w:wa} also appears inside some words, where it is just a letter. Test it: take the w away and ask whether a word you recognise is left.
+          Passage 1 has no connecting {w:fa}; faqaṭ there is simply the word for only. {w:wa} also appears inside some words, where it is just a letter. Test it: take the w away and ask whether a word you recognise is left.
 
   - id: transfer
     title: Try somewhere new
@@ -113,7 +115,7 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "In {w:p2s6}, al-jawaabu means the answer, tawiilun means long, and mufiidun means useful. What does the whole sentence say?"
+        prompt: "In {w:p2s6}, al-jawaabu means the answer, ṭawiilun means long, and mufiidun means useful. What does the whole sentence say?"
         options:
           - id: both
             text: "The answer is long and useful."
@@ -121,7 +123,7 @@ steps:
             feedback: "Yes. wa- adds the second description to the first."
           - id: but
             text: "The answer is long, but it is useful."
-            feedback: "A contrast would need a word such as lakinna. Here the link is wa."
+            feedback: "wa links the two directly, and nothing here implies a contrast. A translator may write but where context does; laakinna would mark it openly."
           - id: then
             text: "The answer is long, then it becomes useful."
             feedback: "A later step would suit thumma, which is not here."
@@ -134,7 +136,7 @@ steps:
         unsure: "Which small word joins the two descriptions?"
         hint: "Check the front of each word."
         retry:
-          prompt: "Another one. In {w:p8s2}, qara'tu nassan qasiiran means I read a short text, and tarjamtuhu means I translated it. What does wa- do?"
+          prompt: "Another one. In {w:p8s2}, qara'tu naṣṣan qaṣiiran means I read a short text, and tarjamtuhu means I translated it. What does wa- do?"
           options:
             - { id: and, text: "It adds the translating to the reading.", correct: true, feedback: "Yes. It joins two actions." }
             - { id: not, text: "It says the text was read but not translated.", feedback: "Nothing here denies the translating." }

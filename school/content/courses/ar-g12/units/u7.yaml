@@ -40,10 +40,10 @@ investigation:
             - { id: note, label: Give a note }
             - { id: none, label: No note needed }
           items:
-            - { id: haa, text: "-haa on zara‘at-haa, pointing back to the tree", category: note, feedback: "He could think it points to the mother, who is named next." }
+            - { id: haa, text: "-haa on zaraʿat-haa, pointing back to the tree", category: note, feedback: "He could think it points to the mother, who is named next." }
             - { id: inna, text: "inna after taquulu, introducing what is said", category: note, feedback: "It is a small word that joins the saying to its speaker." }
             - { id: kul, text: "fii, in, at the start of sentence one", category: none, feedback: "Passage 1 begins with the same word." }
-            - { id: bidaaya, text: "fi l-bidaayati, at first", category: none, feedback: "He met these words in passage 1." }
+            - { id: bidaaya, text: "fii l-bidaayati, at first", category: none, feedback: "He met these words in passage 1." }
           hint: "Ask what passage 1 has already given him."
     - id: gloss
       title: Build two entries
@@ -53,7 +53,7 @@ investigation:
           id: two-entries
           prompt: "Make two glossary entries from passage 7: one for yuthmiru and one for a word of your choice. Use the four lines."
           model: |
-            yuthmiru; root th-m-r; meaning here: bears fruit, said of patience; source: Arabic 12, passage 7, sentence 4; not checked in a dictionary. tawiilin; root t-w-l; meaning here: long, of time; source: passage 7, sentence 6; not checked.
+            yuthmiru; root th-m-r; meaning here: bears fruit, said of patience; source: Arabic 12, passage 7, sentence 4; not checked in a dictionary. ṭawiilin; root ṭ-w-l; meaning here: long, of time; source: passage 7, sentence 6; not checked.
           criteria:
             - "Each entry has four lines."
             - "The meaning is the one in this sentence."
@@ -163,15 +163,15 @@ checks:
       - id: ar-g12.u7.ca.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the unit's likely error, in a new setting."
+        rationale: "Independent reading of a sentence not taught elsewhere: family words and endings."
         type: choice
-        prompt: "A museum label draft written by a program reads smoothly and names a date. What should the writer do first?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u7a} Which English matches it?"
         options:
-          - { id: verify, text: "Check the date in a source he has read, or leave it out.", correct: true, feedback: "Yes. Smooth writing does not show that a date is right." }
-          - { id: print, text: "Print it, as readers expect a confident label with a date.", feedback: "A confident wrong date misleads visitors." }
-          - { id: round, text: "Keep the date but make it vaguer so no one can object.", feedback: "A vaguer guess is still unchecked." }
-        unsure: "What does the smoothness tell you about the date?"
-        hint: "Ask where the date came from."
+          - { id: right, text: "My grandfather planted a tree in our garden.", correct: true, feedback: "Yes. Who planted and whose garden are both right." }
+          - { id: one, text: "My grandmother planted a tree in our garden.", feedback: "Grandmother is jaddatii, with -at. This is jaddii." }
+          - { id: two, text: "We planted a tree in my grandfather's garden.", feedback: "zaraʿa is he planted, and -naa on the last word means our." }
+        unsure: "What do -ii and -naa mean?"
+        hint: "Read the second word and the end of the last."
   b:
     id: ar-g12.u7.cb
     title: Check B
@@ -221,21 +221,21 @@ checks:
         prompt: "For a new reader, which place in this sentence most needs a note? {w:p7s5}"
         options:
           - { id: lam, text: "lam, which makes the verb that follows mean the past.", correct: true, feedback: "Yes. The verb shape could mislead." }
-          - { id: fii, text: "fi, meaning in, which starts the last two words.", feedback: "A meaning list handles it." }
+          - { id: fii, text: "fii, meaning in, which starts the last two words.", feedback: "A meaning list handles it." }
           - { id: word, text: "The end of the sentence, where the reader has to pause before going on.", feedback: "It carries no difficulty for a reader." }
         unsure: "Which part could make a reader get the time wrong?"
         hint: "Ask where a reader could be misled."
       - id: ar-g12.u7.cb.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the unit's likely error with a printed leaflet."
+        rationale: "Independent reading of a sentence not taught elsewhere: lam and the verb after it."
         type: choice
-        prompt: "Two confident leaflets give different meanings of one Arabic word. What is the sound next step?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u7b} Which English matches it?"
         options:
-          - { id: look, text: "Look in a dictionary or ask someone who knows, and note the difference.", correct: true, feedback: "Yes. Neither confidence settles it." }
-          - { id: louder, text: "Choose the leaflet that states its meaning more firmly.", feedback: "Firmness is not evidence." }
-          - { id: merge, text: "Join the two meanings into a single wider one and present that to readers as settled.", feedback: "That hides a real difference." }
-        unsure: "What can settle a disagreement between two sources?"
-        hint: "Ask for something outside both."
+          - { id: one, text: "Salim does not write in his notebook.", feedback: "lam makes the denial about the past, although the verb has ya-." }
+          - { id: right, text: "Salim did not write in his notebook.", correct: true, feedback: "Yes. This is the place a note would help a new reader." }
+          - { id: two, text: "Salim will not write in his notebook.", feedback: "lam looks back, not forward." }
+        unsure: "What does lam do to the time?"
+        hint: "Think about the word you met in passage 7."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

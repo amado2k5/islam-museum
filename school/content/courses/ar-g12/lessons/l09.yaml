@@ -68,7 +68,7 @@ steps:
           The word for the pen in the verse is not built on k-t-b. Words can be close in subject without sharing a root. Linking pen and writing here is this lesson's step, not the verse's.
       - type: example
         title: A worked example
-        setup: "You meet maktubun in a sentence and want to place it."
+        setup: "You meet maktuubun in a sentence and want to place it."
         moves:
           - { label: Strip, text: "Set aside ma at the front and the long u. The consonants k, t, b remain." }
           - { label: Suggest, text: "It probably belongs with writing." }
@@ -124,8 +124,8 @@ steps:
         retry:
           prompt: "Another one. You know {w:alima} and {w:ilm}. You meet {w:alim}. What is fair to say?"
           options:
-            - { id: fam, text: "It shares ‘, l, m: likely about knowing; sense to check.", correct: true, feedback: "Yes. A clue, then a check." }
-            - { id: eq, text: "It shares ‘, l, m, so it can replace either word in any sentence.", feedback: "One is an action, one is knowledge, and this one may be something else again." }
+            - { id: fam, text: "It shares ʿ, l, m: likely about knowing; sense to check.", correct: true, feedback: "Yes. A clue, then a check." }
+            - { id: eq, text: "It shares ʿ, l, m, so it can replace either word in any sentence.", feedback: "One is an action, one is knowledge, and this one may be something else again." }
             - { id: un, text: "It is unrelated, because its first vowel is long and theirs are short.", feedback: "Vowels can change within a family." }
 
 recall:

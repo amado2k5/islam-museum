@@ -11,7 +11,7 @@ repair: "Cover the Latin letters and meanings. Then retell in your own words and
 summary_points:
   - "Test your reading with the Latin letters and meanings covered."
   - "Preview first: count sentences, find names and known words, then give a probable topic."
-  - "wa and fa are attached to the next word; thumma and lakinna show a later step and a contrast."
+  - "wa and fa are attached to the next word; thumma and laakinna show a later step and a contrast."
   - "Retell, then check what is found, missing or different."
 key_visual: ar-g12-u1-reading-loop
 handout:
@@ -68,7 +68,8 @@ investigation:
           id: retell
           prompt: "Cover the passage and write five sentences or fewer telling it. Then number each claim with the sentence that supports it, and write one line that begins \"I think\" for any guess."
           model: |
-            Salim goes to a large library in his city every week and reads quietly near the window. At first he read only short stories; then he began articles about history. He does not understand every word but gets the general idea. He writes new words in a small notebook. In the evening he goes over them.
+            Salim goes to a large library in his city every week and reads quietly near the window (1, 2, 3). At first he read only short stories; then he began articles about history (4, 5). He does not understand every word but gets the general idea (6). He writes the new words in a small notebook (7). In the evening he goes over them (8).
+            I think he wants to read harder things (my guess from 4 and 5; the passage does not say so).
           criteria:
             - "Every claim has a sentence number."
             - "It keeps the change from stories to articles."
@@ -152,15 +153,15 @@ checks:
       - id: ar-g12.u1.ca.5
         goal: transfer
         kind: apply
-        rationale: "Transfer aimed at taking familiarity for understanding."
+        rationale: "Independent reading of a sentence not taught elsewhere: the order joined by thumma."
         type: choice
-        prompt: "After a third reading of a new text, Aisha says it now feels clear. What should she do next?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u1a} Which English matches it?"
         options:
-          - { id: tell, text: "Retell it and check each claim.", correct: true, feedback: "Yes. It shows where her understanding differs." }
-          - { id: read, text: "Read it a fourth time to be safe.", feedback: "More familiarity is not a check." }
-          - { id: stop, text: "Stop, since clarity means she knows it.", feedback: "Feeling clear can mislead." }
-        unsure: "How could she find out if she added something?"
-        hint: "Pick what can show a mistake."
+          - { id: right, text: "Salim read an article, then wrote a new word.", correct: true, feedback: "Yes. The order and the describing word both fit." }
+          - { id: one, text: "Salim wrote a new word, then read an article.", feedback: "thumma puts the reading first and the writing after it." }
+          - { id: two, text: "Salim read a new article, then wrote a word.", feedback: "jadiidatan follows kalimatan, so it is the word that is new." }
+        unsure: "Which action comes before thumma, and which after?"
+        hint: "Follow the small word between the two actions."
   b:
     id: ar-g12.u1.cb
     title: Check B
@@ -180,12 +181,12 @@ checks:
       - id: ar-g12.u1.cb.2
         goal: ar-g12.u1.o3
         kind: meaning
-        rationale: "Meaning of thumma and lakinna, from lesson 3."
+        rationale: "Meaning of thumma and laakinna, from lesson 3."
         type: choice
         prompt: "What does thumma often show?"
         options:
           - { id: later, text: "A later step.", correct: true, feedback: "Yes. It means then or afterwards." }
-          - { id: clash, text: "A contrast of ideas.", feedback: "That is lakinna." }
+          - { id: clash, text: "A contrast of ideas.", feedback: "That is laakinna." }
           - { id: cause, text: "A reason.", feedback: "That would be a word such as li'anna, because." }
         unsure: "Think of the articles that came after the stories."
         hint: "Recall how sentence 5 begins."
@@ -207,9 +208,9 @@ checks:
         kind: apply
         rationale: "Checking a retelling against a passage sentence, from lesson 4."
         type: choice
-        prompt: "A retelling says Salim goes to the library every month. {w:p1s2} has kulla usbuu‘in. What is right?"
+        prompt: "A retelling says Salim goes to the library every month. {w:p1s2} has kulla usbuuʿin. What is right?"
         options:
-          - { id: week, text: "Change it to every week.", correct: true, feedback: "Yes. usbuu‘ is a week." }
+          - { id: week, text: "Change it to every week.", correct: true, feedback: "Yes. usbuuʿ is a week." }
           - { id: keep, text: "Keep it, as both mean often.", feedback: "A week and a month are different claims." }
           - { id: drop, text: "Drop the sentence, since time does not matter.", feedback: "How often is part of the claim." }
         unsure: "Look up sentence 2 in the passage table."
@@ -217,14 +218,14 @@ checks:
       - id: ar-g12.u1.cb.5
         goal: transfer
         kind: apply
-        rationale: "Transfer aimed at reading the Latin letters instead of the script."
+        rationale: "Independent reading of a sentence not taught elsewhere: which action goes with which place."
         type: choice
-        prompt: "Noor wants to test herself on a new passage that has Latin letters beside each line. How?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u1b} Which English matches it?"
         options:
-          - { id: cover, text: "Hide the Latin letters and meanings first.", correct: true, feedback: "Yes. Then compare afterwards." }
-          - { id: aloud, text: "Read the Latin letters aloud slowly and carefully.", feedback: "That tests Latin reading." }
-          - { id: memory, text: "Memorise the lines before looking at the Arabic.", feedback: "Memory would do the work instead of the script." }
-        unsure: "What should guide her eyes?"
-        hint: "Ask what she must not be able to see."
+          - { id: one, text: "Salim reads in the library, but he writes at home.", feedback: "The two places have changed over. Read each half with its own place." }
+          - { id: right, text: "Salim reads at home, but he writes in the library.", correct: true, feedback: "Yes. Each action keeps its place and time." }
+          - { id: two, text: "Salim read at home, but he wrote in the library.", feedback: "Both verbs have the present shape, with ya- in front." }
+        unsure: "Which place follows which verb?"
+        hint: "Cut at the word for but and read each half."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

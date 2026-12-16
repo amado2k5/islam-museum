@@ -43,7 +43,7 @@ steps:
         ref: "q:20:114"
         marks:
           - { words: [16], label: "zidnii: increase me." }
-          - { words: [17], label: "‘ilman: in knowledge." }
+          - { words: [17], label: "ʿilman: in knowledge." }
         teach: |
           Near the end Pickthall has: My Lord! Increase me in knowledge. The word is in a request addressed to the Lord, at the end of a verse that also speaks of the Qur'an and its revelation. The verse does not list which subjects are meant.
       - type: gloss
@@ -54,7 +54,7 @@ steps:
         term: comment
       - type: text
         text: |
-          Keep four things apart. The *word*: ‘ilm, knowledge. The *verse*: the whole text, with the English shown as a rendering. The *commentary*: what a named scholar explains; this course cites none here, so say that a scholar explains. Your *comment*: what you notice or ask.
+          Keep four things apart. The *word*: ʿilm, knowledge. The *verse*: the whole text, with the English shown as a rendering. The *commentary*: what a named scholar explains; this course cites none here, so say that a scholar explains. Your *comment*: what you notice or ask.
 
           The everyday meaning is a starting point. It does not tell you how the word is understood here.
 
@@ -67,9 +67,9 @@ steps:
         asset: ar-g12-u5-four-boxes
       - type: example
         title: A worked example
-        setup: "Salma writes four lines about ‘ilman."
+        setup: "Salma writes four lines about ʿilman."
         moves:
-          - { label: Word, text: "A form of ‘ilm, knowledge." }
+          - { label: Word, text: "A form of ʿilm, knowledge." }
           - { label: Verse, text: "20:114, Pickthall 1930: a request to be increased in knowledge." }
           - { label: Commentary, text: "Not checked. A scholar explains which knowledge." }
           - { label: My comment, text: "I notice it is a request, so more is being asked for." }
@@ -87,10 +87,10 @@ steps:
           - { id: verse, label: About the verse }
           - { id: mine, label: My comment }
         items:
-          - { id: dict, text: "‘ilmun means knowledge.", category: word, feedback: "This is what the word list gives." }
+          - { id: dict, text: "ʿilmun means knowledge.", category: word, feedback: "This is what the word list gives." }
           - { id: req, text: "Pickthall's English of 20:114 holds a request to the Lord.", category: verse, feedback: "It reports what the shown rendering contains." }
           - { id: ask, text: "I wonder why the request is for more, and will ask someone.", category: mine, feedback: "It is his own question, said as his own." }
-          - { id: place, text: "‘ilman is word 17 of 20:114.", category: verse, feedback: "This locates the word in the verse." }
+          - { id: place, text: "ʿilman is word 17 of 20:114.", category: verse, feedback: "This locates the word in the verse." }
         hint: "Ask whose statement it is: the list's, the verse's or Adam's."
 
   - id: repair
@@ -124,9 +124,9 @@ steps:
 
 recall:
   - { id: ar-g12.u5.l19.r1, q: "What four things should a note keep apart?", a: "The word, the verse, the commentary and your own comment." }
-  - { id: ar-g12.u5.l19.r2, q: "Where is ‘ilman in 20:114?", a: "Word 17, after zidnii, increase me." }
+  - { id: ar-g12.u5.l19.r2, q: "Where is ʿilman in 20:114?", a: "Word 17, after zidnii, increase me." }
 
 paper:
   title: Without a screen
   text: |
-    Draw four boxes: word, verse, commentary, my comment. Fill them for ‘ilman. Where you have not checked something, write "not checked" in the box.
+    Draw four boxes: word, verse, commentary, my comment. Fill them for ʿilman. Where you have not checked something, write "not checked" in the box.

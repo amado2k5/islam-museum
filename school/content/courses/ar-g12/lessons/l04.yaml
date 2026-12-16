@@ -112,9 +112,9 @@ steps:
         prompt: "Rana retells {w:p1s7} as: \"He writes all the words he reads in a big notebook.\" What needs changing?"
         options:
           - id: two
-            text: "Only the new words are written, and the notebook is small."
+            text: "It is the new words he writes, and the notebook is small."
             correct: true
-            feedback: "Yes. Both changes follow al-jadiidata, the new ones, and saghiirin, small."
+            feedback: "Yes, from al-jadiidata, new, and ṣaghiirin, small. The passage does not say he writes every word, or never writes anything else."
           - id: one
             text: "Only the size is wrong; writing all the words is fine."
             feedback: "Look again at which words: al-jadiidata means the new ones." 
@@ -132,7 +132,7 @@ steps:
         retry:
           prompt: "Another one. Sami retells {w:p1s8} as: \"In the morning he writes more words.\" What is right?"
           options:
-            - { id: evening, text: "It is in the evening, and he goes over them.", correct: true, feedback: "Yes. al-masaa' is the evening and yuraaji‘uhaa is goes over them." }
+            - { id: evening, text: "It is in the evening, and he goes over them.", correct: true, feedback: "Yes. al-masaa' is the evening and yuraajiʿuhaa is goes over them." }
             - { id: time, text: "Only the time is wrong; he does write more words.", feedback: "Writing is in sentence 7. Sentence 8 says he goes over them." }
             - { id: fine, text: "It is right, as the morning and evening do not matter.", feedback: "The time is part of the claim." }
 

@@ -50,11 +50,12 @@ steps:
         term: describes
       - type: text
         text: |
-          The sentence starts with uriidu, I want. After *an*, the next verb ends in *-a*: atakallama, I speak. The part ‘aadatin mufiidatin is *a useful habit*; the describing word follows the noun and matches its ending. Then wa-hiya, and it is, leads to l-qiraa'atu l-yawmiyyatu, daily reading, where both words carry al- and end in u.
-
+          The sentence starts with uriidu, I want. After *an*, the next verb takes a form called the subjunctive. Many singular verbs show it with a final *-a*: atakallama, I speak. Others show it differently: tansaa in passage 2 also follows *an* and gains no -a. The part ʿaadatin mufiidatin is *a useful habit*; the describing word follows the noun and matches its ending. Then wa-hiya, and it is, leads to l-qiraa'atu l-yawmiyyatu, daily reading, where both words carry al- and end in u.
+      - type: text
+        text: |
           The topic is daily reading. The claim is carried by *useful*: daily reading is a useful habit. A grammar note from an AI-written course is not a teacher's check.
 
-          To find your claim, write the topic and ask what you want a listener to accept about it. Add a word of judging, such as useful, hard or helpful. Then ask whether a reasonable person could say no. If nobody could, the claim needs no reasons.
+          To find your claim, write the topic and ask what you want a listener to accept about it. Add a word of judging, such as useful, hard or helpful. An argument usually defends a position that a reasonable reader might question. Facts used to support it may need evidence too, even when nobody disputes them.
 
           If your evidence is small, make the claim smaller. A claim does not have to be grand to be worth saying.
       - type: text
@@ -123,7 +124,7 @@ steps:
 
 recall:
   - { id: ar-g12.u6.l21.r1, q: "What is the difference between a topic and a claim?", a: "A topic is what a piece is about; a claim is a view about it that someone could disagree with." }
-  - { id: ar-g12.u6.l21.r2, q: "After an in atakallama, how does the verb end?", a: "In -a." }
+  - { id: ar-g12.u6.l21.r2, q: "After an in atakallama, how does the verb end?", a: "In -a, showing the subjunctive. Not every kind of verb shows it this way." }
 
 paper:
   title: Without a screen

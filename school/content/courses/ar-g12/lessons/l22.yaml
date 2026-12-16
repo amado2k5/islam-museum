@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: reason, term: reason, plain: "something that supports a claim" }
   - { id: marker, term: order word, plain: "a word such as first or second that shows the listener where you are" }
-  - { id: subject, term: subject, plain: "the one that does the action of a verb" }
+  - { id: subject, term: subject, plain: "in an action sentence, often who or what does it; in other sentences, what is described, is in a state or is affected" }
 sources: ["q:96:4"]
 
 steps:
@@ -50,11 +50,11 @@ steps:
         term: subject
       - type: text
         text: |
-          awwalan, first, and thaaniyan, second, stand at the front of each reason. In p6s2 the verb taziidu, adds to, comes before its subject l-qiraa'atu, reading. In the next sentence the subject is not repeated: the *ta-* at the front of tusaa‘idunii points back to reading, and *-nii* is me.
+          awwalan, first, and thaaniyan, second, stand at the front of each reason. In p6s2 the verb tuwassiʿu, expands, comes before its subject l-qiraa'atu, reading; what is expanded is ḥaṣiilatii l-lughawiyyata, my vocabulary. In the next sentence the subject is not repeated: the *ta-* at the front of tusaaʿidunii points back to reading, and *-nii* is me.
 
           li'anna means because. It is followed by a noun or an attached pronoun, not straight by a verb. The noun after it often ends in *-a*.
 
-          Give each reason its own sentence. Say the order word, pause, then give the reason. The course's two reasons are about words and about understanding other people, so a listener meets two different gains.
+          Give each reason its own sentence. Say the order word, pause, then give the reason. The course's two reasons are about vocabulary and about understanding other people, so a listener meets two different gains.
 
           A good test is to ask which of your reasons you could support with an example. If neither has one, think again before you speak.
       - type: text
@@ -80,7 +80,7 @@ steps:
         prompt: "Order these parts."
         items:
           - { id: claim, text: "Claim: daily reading is a useful habit." }
-          - { id: one, text: "First, reading adds to my words." }
+          - { id: one, text: "First, reading expands my vocabulary." }
           - { id: two, text: "Second, it helps me to understand others." }
         orders: [[claim, one, two]]
         why: "The claim comes first so the listener knows what the reasons support; first then second."

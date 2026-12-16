@@ -53,7 +53,7 @@ steps:
         setup: "Salma marks the first of the two sentences above."
         moves:
           - { label: Chunk 1, text: "ikhtartu tarjamatayni: I chose two translations. The ending -ayni shows two." }
-          - { label: Chunk 2, text: "li-jumlatin waahidatin: for one sentence." }
+          - { label: Chunk 2, text: "li-jumlatin waaḥidatin: for one sentence." }
           - { label: Join, text: "She reads both with one short pause between them." }
       - type: source
         ref: "q:96:1"
@@ -68,7 +68,7 @@ steps:
       - type: safety
         title: Finding a listener
         text: |
-          If you look for a teacher, ask an adult you trust to help. Meet or go online with a new person only when that adult knows about it.
+          If you are under 18, meet or contact a new person only through a parent, carer or another adult you trust, who agrees and supervises. Do not privately message strangers or share personal details. You may say no or leave at any time. If something worries you, tell a trusted adult; if they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You can finish this course without meeting anyone.
 
   - id: try
     title: Choose the breaks

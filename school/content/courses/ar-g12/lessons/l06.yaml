@@ -58,9 +58,9 @@ steps:
         term: present
       - type: text
         text: |
-          In the past verbs of these sentences, *he* shows no added ending: sharaha, "he explained". *She* adds -at: sharaha would become sharahat.
+          In the past verbs of these sentences, *he* shows no added ending: sharaḥa, "he explained". *She* adds -at: sharaḥa would become sharaḥat.
 
-          Present verbs mark the doer at the front. ya- marks *he*: yaktubu, "he writes". ta- marks *she*, and can also mean *you* said to one man. In sentence 7, tansaa is about Huda: "she forgets", here "she could forget".
+          Present verbs mark the doer at the front. ya- marks *he*: yaktubu, "he writes". ta- marks *she*, and can also mean *you* said to one man. This is about the regular present verbs practised here: a ta- alone does not prove the present, as taʿallama, he learned, is a past verb. The whole stem, its vowels and the context decide. In sentence 7, tansaa is about Huda: "she forgets", here "she could forget".
 
           Read the verb before you read the name. A he-form and a she-form tell you whom to look for in the sentences around it. Then check: does the name you find fit the marker? If the passage speaks of Huda, a she-form agrees. If it speaks of Saliim, a he-form agrees. When they do not agree, look again for another doer. Do this for every verb you meet.
       - type: words
@@ -90,7 +90,7 @@ steps:
           - { id: bada, text: "bada'a", category: pasthe, feedback: "Past with no added ending: he began." }
           - { id: asked, text: "sa'alat", category: pastshe, feedback: "Past with -at: she asked." }
           - { id: writes, text: "yaktubu", category: preshe, feedback: "Present with ya-: he writes." }
-          - { id: sharaha, text: "sharaha", category: pasthe, feedback: "Past with no added ending: he explained." }
+          - { id: sharaḥa, text: "sharaḥa", category: pasthe, feedback: "Past with no added ending: he explained." }
           - { id: goes, text: "yadhhabu", category: preshe, feedback: "Present with ya-: he goes." }
         hint: "Look at the start for ya-, and at the end for -at."
 
@@ -119,8 +119,8 @@ steps:
             text: "yadrusu"
             feedback: "That has the present he-marker ya-, not the past she-form."
           - id: ta
-            text: "tadarasa"
-            feedback: "ta- marks the present. The past she-form marks the end."
+            text: "tadrusu"
+            feedback: "That is a present form, she studies. The past she-form is marked at the end."
         reason:
           prompt: Where does the past she-marker go?
           options:
@@ -130,10 +130,10 @@ steps:
         unsure: "Was it the start or the end that changed in zaarat and katabat?"
         hint: "Recall where the past verbs in the examples changed."
         retry:
-          prompt: "Another one. {w:p1s6} has yafhamu, he understands. How would \"she understands\" begin?"
+          prompt: "Another one. {w:p1s6} has yafhamu, he understands. How would \"she understands\" be said?"
           options:
             - { id: ta, text: "With ta-: tafhamu.", correct: true, feedback: "Yes. The present she-form changes the front." }
-            - { id: at, text: "By adding -at: yafhamat.", feedback: "-at marks a past verb. This is a present one." }
+            - { id: at, text: "With a past form: fahimat.", feedback: "fahimat means she understood. The question asks for the present." }
             - { id: ya, text: "It stays yafhamu.", feedback: "ya- marks he in these sentences." }
 
 recall:

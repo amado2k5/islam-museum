@@ -54,7 +54,7 @@ steps:
         text: |
           A root is fitted into a **pattern**. Three patterns show up often.
 
-          First, *ma-* in front can name a place: *maktab*, *maktaba*, *madrasa*. Second, a long a after the first root letter can name a doer: *kaatib*, *‘aalim*. Third, *mu-* in front can name a doer too: *mu‘allim*.
+          First, *ma-* in front can name a place: *maktab*, *maktaba*, *madrasa*. Second, a long a after the first root letter can name a doer: *kaatib*, *ʿaalim*. Third, *mu-* in front can name a doer too: *muʿallim*.
 
           These are clues, not promises. *Maktuub* starts with *ma-* and is no place at all: it means written. A teacher of Arabic has not checked this course, and grammar books set out many more patterns than these three.
 
@@ -65,7 +65,7 @@ steps:
         teach: |
           Pickthall's English of this verse speaks of one who teacheth by the pen.
         applies: |
-          The course's word {w:muallim} belongs to the root ‘, l, m, and so does a verb in this verse. The verse is not about the word for a human teacher. Do not carry the pattern's meaning into the verse.
+          The course's word {w:muallim} belongs to the root ʿ, l, m, and so does a verb in this verse. The verse is not about the word for a human teacher. Do not carry the pattern's meaning into the verse.
       - type: example
         title: A worked example
         setup: "You meet madrasatun on a sign."
@@ -110,11 +110,11 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "In {w:p3s4} you meet ma‘luumatu. Its root is ‘, l, m. What is the best first move?"
+        prompt: "In {w:p3s4} you meet maʿluumatu. Its root is ʿ, l, m. What is the best first move?"
         options:
           - { id: check, text: "Treat ma- as a possible clue and test it against the sentence.", correct: true, feedback: "Yes. The sentence is about something written on a page, so a place does not fit." }
           - { id: place, text: "Read it as a place of knowledge, because it begins with ma-.", feedback: "The sentence says this thing is written on the tenth page. A place does not fit." }
-          - { id: doer, text: "Read it as a teacher, because it shares a root with mu‘allim.", feedback: "Same family, different pattern. This one does not begin mu-." }
+          - { id: doer, text: "Read it as a teacher, because it shares a root with muʿallim.", feedback: "Same family, different pattern. This one does not begin mu-." }
         unsure: "What does the sentence say happens to this thing?"
         hint: "Let the rest of the sentence test your guess."
         retry:
@@ -125,8 +125,8 @@ steps:
             - { id: writer, text: "It must be the person who wrote the letter.", feedback: "A writer is kaatib, with a long a after the k." }
 
 recall:
-  - { id: ar-g12.u3.l10.r1, q: "Name three patterns met in this lesson, with a word for each.", a: "ma- for places (maktab, madrasa); a long a after the first root letter for doers (kaatib); mu- for some doers (mu‘allim)." }
-  - { id: ar-g12.u3.l10.r2, q: "Give a word that begins ma- and is not a place.", a: "maktuubun, written. So is ma‘luuma, a piece of information." }
+  - { id: ar-g12.u3.l10.r1, q: "Name three patterns met in this lesson, with a word for each.", a: "ma- for places (maktab, madrasa); a long a after the first root letter for doers (kaatib); mu- for some doers (muʿallim)." }
+  - { id: ar-g12.u3.l10.r2, q: "Give a word that begins ma- and is not a place.", a: "maktuubun, written. So is maʿluuma, a piece of information." }
 
 paper:
   title: Without a screen

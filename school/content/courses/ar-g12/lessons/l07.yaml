@@ -61,7 +61,7 @@ steps:
         entries: [p2s4, p2s5]
       - type: text
         text: |
-          In these sentences three endings give clues. **u** often marks the doer: al-murshidu, the guide. **a** often marks what the action falls on: al-kharaa'ita, the maps. It can also tell how: sharhan waadihan, clearly. **i** often follows words such as ‘an, "about": ‘an turuqi. It also marks the second noun in a pair: turuqi t-tijaarati, routes of trade.
+          Arabic nouns have three cases: nominative (often shown by u), accusative (a) and genitive (i). In these sentences the three endings give clues. **u** often marks the doer: al-murshidu, the guide. **a** often marks what the action falls on: al-kharaa'iṭa, the maps. It can also tell how: sharḥan waaḍiḥan, clearly. **i** often follows words such as ʿan, "about": ʿan ṭuruqi. It also marks the second noun in a pair: ṭuruqi t-tijaarati, routes of trade.
 
           Some words, like the name Hudaa, show no changing ending.
 
@@ -73,7 +73,7 @@ steps:
         setup: "Zayn reads sentence 4."
         moves:
           - { label: al-murshidu, text: "Ends in u: a likely doer. The guide explains." }
-          - { label: al-kharaa'ita, text: "Ends in a: likely what is explained. The maps." }
+          - { label: al-kharaa'iṭa, text: "Ends in a: likely what is explained. The maps." }
           - { label: Check, text: "The meaning agrees: the guide explained the maps." }
 
   - id: try
@@ -90,9 +90,9 @@ steps:
           - { id: i, label: "i: after a word like about, or in a pair" }
         items:
           - { id: guide, text: "al-murshidu", category: u, feedback: "The guide does the explaining." }
-          - { id: maps, text: "al-kharaa'ita", category: a, feedback: "The maps are explained." }
+          - { id: maps, text: "al-kharaa'iṭa", category: a, feedback: "The maps are explained." }
           - { id: question, text: "su'aalan", category: a, feedback: "A question is what she asked." }
-          - { id: routes, text: "turuqi", category: i, feedback: "It follows ‘an, about." }
+          - { id: routes, text: "ṭuruqi", category: i, feedback: "It follows ʿan, about." }
           - { id: trade, text: "t-tijaarati", category: i, feedback: "Second noun in routes of trade." }
         hint: "Look at the last vowel, ignoring the final n sound."
 
@@ -102,7 +102,7 @@ steps:
     blocks:
       - type: text
         text: |
-          These are clues, not full parsing. Arabic grammar has more cases than this lesson shows, and some endings look different. In sentence 6, al-jawaabu and tawiilun both end in u, and nobody does anything there. So u does not always mean a doer.
+          These are clues, not full parsing. Arabic nouns have these three cases, but different kinds of noun can show them with other endings, or with no visible change. In sentence 6, al-jawaabu and ṭawiilun both end in u, and nobody does anything there. So u does not always mean a doer.
 
   - id: transfer
     title: Try somewhere new
@@ -122,7 +122,7 @@ steps:
             feedback: "Its u suggests the doer, the writer."
           - id: office
             text: "maktabihi"
-            feedback: "Its i follows fii, in. It tells where."
+            feedback: "The i just after the b follows fii, in: genitive. The ending -hi means his."
         reason:
           prompt: Which clue did you use?
           options:
@@ -136,7 +136,7 @@ steps:
           options:
             - { id: read, text: "l-qiraa'ata", correct: true, feedback: "Yes. It ends in a, and reading is what is loved." }
             - { id: brother, text: "akhii", feedback: "It means my brother, the one who loves. The -ii means my." }
-            - { id: loves, text: "yuhibbu", feedback: "That is the verb, loves, not the thing loved." }
+            - { id: loves, text: "yuḥibbu", feedback: "That is the verb, loves, not the thing loved." }
 
 recall:
   - { id: ar-g12.u2.l7.r1, q: "What do u, a and i on nouns often suggest?", a: "u the doer or the thing talked about, a the target of the action or how, i after words like about or on the second noun of a pair." }

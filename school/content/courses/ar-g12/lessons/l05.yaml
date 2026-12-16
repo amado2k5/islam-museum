@@ -60,7 +60,7 @@ steps:
         text: |
           Read the first word. If it is a verb, the sentence is **verbal**: the action comes first, and the doer usually follows. If it is a noun, the sentence is **nominal**, or thing-first: you name the thing, then say something about it. "The museum is open" needs no word for "is" in the Arabic of passage 2.
 
-          A sentence may also open with a word for place, such as fi, "in", and have no verb. Grammar books group it with the thing-first kind.
+          A sentence may also open with a word for place, such as fii, "in", and have no verb. Grammar books group it with the thing-first kind.
 
           Why does it matter? Once you know the opening, you know what to look for next. After a verb, look for who did it. After a noun, look for what is said about it. In English, you can then put the doer first even where Arabic did not.
       - type: words
@@ -70,9 +70,9 @@ steps:
         title: A worked example
         setup: "Bilal looks at sentences 1 to 3."
         moves:
-          - { label: Sentence 1, text: "al-mathafu is the museum, a noun: thing first." }
+          - { label: Sentence 1, text: "al-matḥafu is the museum, a noun: thing first." }
           - { label: Sentence 2, text: "zaarat is visited, a verb: action first. In English, Huda comes first." }
-          - { label: Sentence 3, text: "It opens with fi and has no verb. The maps come after the place." }
+          - { label: Sentence 3, text: "It opens with fii and has no verb. The maps come after the place." }
 
   - id: try
     title: Sort the openings
@@ -86,8 +86,8 @@ steps:
           - { id: noun, label: Noun first }
           - { id: verb, label: Verb first }
         items:
-          - { id: s1, text: "{w:p2s1}", category: noun, feedback: "It opens with al-mathafu, the museum." }
-          - { id: s4, text: "{w:p2s4}", category: verb, feedback: "It opens with sharaha, explained." }
+          - { id: s1, text: "{w:p2s1}", category: noun, feedback: "It opens with al-matḥafu, the museum." }
+          - { id: s4, text: "{w:p2s4}", category: verb, feedback: "It opens with sharaḥa, explained." }
           - { id: s5, text: "{w:p2s5}", category: verb, feedback: "It opens with sa'alat, asked." }
           - { id: s6, text: "{w:p2s6}", category: noun, feedback: "It opens with al-jawaabu, the answer." }
         hint: "Ask only whether the first word names something or tells of an action."
@@ -112,13 +112,13 @@ steps:
           - id: love
             text: "{w:p4s2}"
             correct: true
-            feedback: "Yes. It opens with yuhibbu, loves."
+            feedback: "Yes. It opens with yuḥibbu, loves."
           - id: writer
             text: "{w:p3s1}"
             feedback: "It opens with al-kaatibu, the writer. The verb yaktubu comes second."
           - id: indi
             text: "{w:p4s1}"
-            feedback: "It opens with ‘indii, a way of saying I have. There is no verb in it."
+            feedback: "It opens with ʿindii, a way of saying I have. There is no verb in it."
         reason:
           prompt: What makes a sentence verb-first?
           options:
@@ -131,7 +131,7 @@ steps:
           prompt: "Another one. Which of these opens with a verb?"
           options:
             - { id: goes, text: "{w:p1s2}", correct: true, feedback: "Yes. It opens with yadhhabu, goes." }
-            - { id: teacher, text: "{w:p3s2}", feedback: "It opens with al-mu‘allimatu, the teacher, then the verb." }
+            - { id: teacher, text: "{w:p3s2}", feedback: "It opens with al-muʿallimatu, the teacher, then the verb." }
             - { id: long, text: "{w:p2s6}", feedback: "It opens with al-jawaabu, the answer, and has no verb." }
 
 recall:

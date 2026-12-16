@@ -41,7 +41,7 @@ investigation:
           prompt: Cover the passage above. Put these English summaries in the argument's order.
           items:
             - { id: claim, text: "A useful habit is daily reading." }
-            - { id: words, text: "First reason: more words." }
+            - { id: words, text: "First reason: a wider vocabulary." }
             - { id: people, text: "Second reason: understanding others." }
             - { id: time, text: "The view: no time, and the reply." }
             - { id: end, text: "Advice: choose a book you love." }
@@ -61,11 +61,12 @@ investigation:
             - { label: Answer, text: "So choose a short text you enjoy and stop when you need to." }
         - type: teachback
           id: argument-report
-          prompt: "Write an English version of the six sentences, then add a stronger other view and your answer to it in English."
+          prompt: "Write two labelled pieces: an English rendering of the six sentences that adds nothing, then your revised argument with a stronger other view and your answer."
           model: |
-            I want to speak about daily reading, a useful habit. First, it adds to my words. Second, it helps me understand others. Someone may say: I have no time, or I am too tired. That is a fair worry, but a short text I enjoy can begin it. To finish, choose a book you love.
+            English rendering: I want to speak about a useful habit: daily reading. First, reading expands my vocabulary. Second, it helps me to understand others. Someone may say, "I have no time." That is an understandable view, but ten minutes are enough to begin. To finish, I advise you to choose a book you love.
+            My revised argument (my own additions): a stronger other view is that when I am tired, reading feels like more work. My answer: choose a short text you enjoy and stop when you need to.
           criteria:
-            - "The claim, two reasons and the closing are all there."
+            - "The rendering adds nothing, and the revision is labelled as your own."
             - "The other view is put so that its holder would accept it."
             - "The answer is no bigger than the reasons."
   product: "An English version of the argument, with a stronger other view and answer, and a list of anything not checked."
@@ -88,7 +89,7 @@ checks:
         options:
           - { id: first, text: "First", correct: true, feedback: "Yes. awwalan." }
           - { id: second, text: "Second", feedback: "That is thaaniyan." }
-          - { id: finally, text: "To finish", feedback: "That is fi l-khitaami." }
+          - { id: finally, text: "To finish", feedback: "That is fii l-khitaami." }
         unsure: "Look at the first word."
         hint: "The first word sets the order."
       - id: ar-g12.u6.ca.2
@@ -131,15 +132,15 @@ checks:
       - id: ar-g12.u6.ca.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the likely error: smooth text taken as correct."
+        rationale: "Independent reading of a sentence not taught elsewhere: the claim and its reason."
         type: choice
-        prompt: "An assistant offers a smooth new Arabic ending for your talk. You cannot check it. What do you do?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u6a} Which English matches it?"
         options:
-          - { id: keep, text: "Use the course's closing, or mark the new one not checked and ask someone who knows.", correct: true, feedback: "Yes." }
-          - { id: use, text: "Use it, since it sounds more natural and fluent than the course sentence does.", feedback: "Sounding natural is not proof." }
-          - { id: hide, text: "Use it and tell listeners it was written by a teacher.", feedback: "That is not true." }
-        unsure: "What can you vouch for?"
-        hint: "Ask what you have checked."
+          - { id: one, text: "Reading is useful because I want to read.", feedback: "The reason is what follows li'anna." }
+          - { id: right, text: "I want to read because reading is useful.", correct: true, feedback: "Yes. What follows li'anna supports what comes before it." }
+          - { id: two, text: "I want to read, but reading is useful.", feedback: "li'anna means because. It gives no contrast." }
+        unsure: "Which part is the reason?"
+        hint: "Find the word that opens the reason."
   b:
     id: ar-g12.u6.cb
     title: Check B
@@ -151,7 +152,7 @@ checks:
         type: choice
         prompt: "In the reply of {w:p6s5}, what is said to be enough to begin?"
         options:
-          - { id: ten, text: "Ten minutes", correct: true, feedback: "Yes. ‘ashra daqaa'iqa." }
+          - { id: ten, text: "Ten minutes", correct: true, feedback: "Yes. ʿashra daqaa'iqa." }
           - { id: hour, text: "One hour", feedback: "No hour is mentioned." }
           - { id: book, text: "One whole book", feedback: "A book comes in the closing sentence." }
         unsure: "Look for a number word."
@@ -197,14 +198,14 @@ checks:
       - id: ar-g12.u6.cb.5
         goal: transfer
         kind: apply
-        rationale: "Transfer: checking a smooth argument for gaps."
+        rationale: "Independent reading of a sentence not taught elsewhere: qad with a present verb."
         type: choice
-        prompt: "A smooth talk says walking is useful, gives one reason twice and ignores any objection. What is the best verdict?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u6b} Which English matches it?"
         options:
-          - { id: gaps, text: "It reads well but needs a second reason and another view.", correct: true, feedback: "Yes. Smoothness does not fill gaps." }
-          - { id: fine, text: "It is a strong argument, because it reads so smoothly and well.", feedback: "Reading well is not the test." }
-          - { id: bad, text: "Its claim is false, since it has gaps.", feedback: "Gaps make the support weak; they do not show the claim is false." }
-        unsure: "Check claim, reasons and other view one by one."
-        hint: "Go through the list."
+          - { id: one, text: "Salim has said that the book is long.", feedback: "yaquulu is a present form, so has said does not fit." }
+          - { id: two, text: "Salim may say that the answer is long.", feedback: "The word after inna is al-kitaaba, the book." }
+          - { id: right, text: "Salim may say that the book is long.", correct: true, feedback: "Yes. A possibility is kept as a possibility." }
+        unsure: "What shape is the verb after qad?"
+        hint: "Check the verb, then the word after inna."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

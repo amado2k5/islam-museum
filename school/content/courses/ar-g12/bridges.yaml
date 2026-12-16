@@ -1,4 +1,4 @@
-intro: "Four short cards for a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. Skip a card or come back to it. Nothing is marked."
+intro: "Four short cards for a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. Skip a card or come back to it. Nothing is marked. In Latin letters aa, ii, uu are long; ḥ ṣ ḍ ṭ ẓ differ from h s d t z; ʿ is ayn and ' is hamza."
 cards:
   - id: ar-g12.bridge.marks
     title: The short vowel marks
@@ -44,7 +44,7 @@ cards:
       prompt: "Which sentence opens with a verb?"
       options:
         - { id: verb, text: "{w:p2s2}", correct: true, feedback: "Yes. It opens with zaarat, visited." }
-        - { id: noun, text: "{w:p2s1}", feedback: "This one opens with al-mathafu, the museum." }
+        - { id: noun, text: "{w:p2s1}", feedback: "This one opens with al-matḥafu, the museum." }
         - { id: adj, text: "{w:p2s6}", feedback: "This one opens with al-jawaabu, the answer." }
       unsure: "Which first word is an action?"
       hint: "Read only the first word of each."

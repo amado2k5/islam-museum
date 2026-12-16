@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Sami knows that *‘ilm* means knowledge. A sentence on a worksheet has a word with the same three consonants, and it starts with *ma-*.
+          Sami knows that *ʿilm* means knowledge. A sentence on a worksheet has a word with the same three consonants, and it starts with *ma-*.
 
           "A place of knowledge," he decides. "So the sentence is about a school." He writes three lines of English built on that idea. None of them makes sense.
       - type: choice
@@ -41,7 +41,7 @@ steps:
     minutes: 6
     blocks:
       - type: words
-        title: The ‘, l, m family
+        title: The ʿ, l, m family
         entries: [alima, ilm, alim, muallim, taallama]
       - type: gloss
         term: guess
@@ -49,7 +49,7 @@ steps:
         term: lookup
       - type: text
         text: |
-          All five words share ‘, l, m. They name an action, a thing, two kinds of person and another action. *‘Alima* is he knew; *ta‘allama* is he learned. Knowing and learning are close, but not the same.
+          All five words share ʿ, l, m. They name an action, a thing, two kinds of person and another action. *ʿAlima* is he knew; *taʿallama* is he learned. Knowing and learning are close, but not the same.
 
           Guess in three moves. Say the root. Say what you think the word means **and label it a guess**. Then look it up, and read the sentence again with what you found.
 
@@ -62,12 +62,12 @@ steps:
         teach: |
           Pickthall's English of this verse says that man was taught that which he knew not.
         applies: |
-          Two words of this verse, the one for taught and the one for know, share ‘, l, m. His English uses two quite different words for them. How the verse is understood is for a scholar to explain, not a root table.
+          Two words of this verse, the one for taught and the one for know, share ʿ, l, m. His English uses two quite different words for them. How the verse is understood is for a scholar to explain, not a root table.
       - type: example
         title: A worked example
-        setup: "The word is ta‘allama and you have not seen it."
+        setup: "The word is taʿallama and you have not seen it."
         moves:
-          - { label: Root, text: "‘, l, m: something to do with knowing." }
+          - { label: Root, text: "ʿ, l, m: something to do with knowing." }
           - { label: Guess, text: "Perhaps teach, or perhaps know. I write: guess." }
           - { label: Look up, text: "He learned. My first guesses were near, and both were wrong." }
 
@@ -83,7 +83,7 @@ steps:
           - { id: clue, label: An honest clue }
           - { id: claim, label: An unchecked claim }
         items:
-          - { id: a, text: "\"Shares ‘, l, m. Perhaps about knowing. Check.\"", category: clue, feedback: "It names the root, hedges and plans a check." }
+          - { id: a, text: "\"Shares ʿ, l, m. Perhaps about knowing. Check.\"", category: clue, feedback: "It names the root, hedges and plans a check." }
           - { id: b, text: "\"Starts ma-, so it is a place.\"", category: claim, feedback: "The shape is only a clue, and this note drops the doubt." }
           - { id: c, text: "\"Same root as a word I know, so same meaning.\"", category: claim, feedback: "Family members differ in meaning." }
           - { id: d, text: "\"My guess is teacher; the sentence has a person doing something.\"", category: clue, feedback: "A guess with a reason, still open to checking." }
@@ -126,7 +126,7 @@ steps:
 
 recall:
   - { id: ar-g12.u3.l11.r1, q: "What are the three moves of a careful guess?", a: "Name the root, label your meaning as a guess, then look it up and reread the sentence." }
-  - { id: ar-g12.u3.l11.r2, q: "Give a pair from the ‘, l, m family that are close but not the same.", a: "For example ‘alima, he knew, and ta‘allama, he learned." }
+  - { id: ar-g12.u3.l11.r2, q: "Give a pair from the ʿ, l, m family that are close but not the same.", a: "For example ʿalima, he knew, and taʿallama, he learned." }
 
 paper:
   title: Without a screen

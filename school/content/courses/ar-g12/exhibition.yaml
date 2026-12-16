@@ -7,7 +7,7 @@ minutes: 90
 intro: |
   This is the last piece of the course. You choose a subject close to the passages, set six to ten Arabic sentences from the course in a new order, give your English for each, add two renderings of one sentence with your reason, make a glossary of eight words, list what a teacher should check, and give a three-minute talk.
 
-  Use sentences from the course. Change one only where you are sure of the change, and mark it "not checked". Take several sittings; 90 minutes is a minimum. Nobody collects your work.
+  Use sentences from the course. They are AI drafts that no teacher has checked, so using one does not verify it. Change one only where you are sure of the change, and mark it "not checked". Take several sittings; 90 minutes is a minimum. Lesson 32 shows one complete model. Nobody collects your work.
 steps:
   - title: Choose a subject and sentences.
     text: "Pick a subject card. Choose six to ten sentences you understand and put them in an order that makes a point. About 15 minutes."
@@ -28,7 +28,7 @@ cards:
     - { id: src-pen, label: "The pen", ref: "q:96:4", prompt: "Which word is the pen?" }
     - { id: src-know, label: "Knowing", ref: "q:96:5", prompt: "What was taught, as the verse says?" }
   places:
-    - { id: place-club, label: "A library table", prompt: "Who could listen to you there, and what would they need?", caution: "Meet only with adults who know about it." }
+    - { id: place-club, label: "A library table", prompt: "Who could listen to you there, and what would they need?", caution: "Under 18, go only if a parent, carer or trusted adult agrees and supervises. You may say no or leave at any time. Tell a trusted adult about any worry; if they do not help, tell another." }
     - { id: place-home, label: "At home", prompt: "Who could hear your talk and ask one question?", caution: "Choose a trusted adult." }
     - { id: place-card, label: "A handout", prompt: "What fits on one page for a listener?", caution: "Do not print a verse where it may be thrown away carelessly; give the reference." }
   cases:
@@ -40,14 +40,14 @@ example:
   theme: "Reading a little every day."
   source: "Qur'an 20:114, shown with Pickthall's 1930 English; used only as a source card, not translated by me."
   place: "At home, with a trusted adult listening."
-  case: "A fluent answer. Seen: an assistant offers a sentence. My step: I keep the course's sentence instead."
-  link: "My sentences argue for a daily habit; the source card names why knowledge is asked for."
+  case: "A fluent answer. Seen: an assistant offers a sentence. My step: I keep the course's sentence, still marked unchecked."
+  link: "My sentences argue for a daily reading habit. Separately, my source card records the request for an increase in knowledge in Qur'an 20:114. Connecting the two is my own reflection."
 models:
   - level: clear
-    label: "Excerpt. {w:p6s2} My English: First, reading gives me more words. Glossary: kalimaat, words."
+    label: "Excerpt. {w:p6s2} My English: First, reading gives me more words. Glossary: ḥaṣiila, store; here, with al-lughawiyya, vocabulary."
     comment: "Clear. The sentence is from the course, the English is given and one word is glossed. To make it strong, add another rendering and the reason."
   - level: strong
-    label: "Excerpt. {w:p6s2} My English: First, reading adds to my words. Another: First, my vocabulary grows by reading. I chose the first because it keeps the verb. Note: awwalan means firstly. Changed: nothing."
+    label: "Excerpt; the complete model is in lesson 32. {w:p6s2} My English: First, reading expands my vocabulary. Another: First, my vocabulary grows through reading. The first keeps reading as the grammatical subject; the second puts vocabulary growth first and gives reading as its means. I chose the first. Changed: nothing."
     comment: "Strong. It states two renderings, the reason for the choice, a note and the record of changes."
 rubric:
   - criterion: Accuracy

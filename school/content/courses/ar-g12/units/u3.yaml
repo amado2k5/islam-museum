@@ -17,7 +17,7 @@ key_visual: ar-g12-u3-root
 handout:
   title: A root page
   task: |
-    Put k, t, b in the middle of a page. Around it write kataba, kitaab, kaatib, maktuub, maktab and maktaba with their meanings. On a second page do the same for ‘, l, m. Mark with a question mark every meaning you have not checked.
+    Put k, t, b in the middle of a page. Around it write kataba, kitaab, kaatib, maktuub, maktab and maktaba with their meanings. On a second page do the same for ʿ, l, m. Mark with a question mark every meaning you have not checked.
   needs: Paper and a pen.
 investigation:
   id: ar-g12.u3.inv
@@ -38,14 +38,14 @@ investigation:
           prompt: "Tariq underlined these words from the passage. Put each under its root."
           categories:
             - { id: ktb, label: k-t-b }
-            - { id: alm, label: "‘-l-m" }
+            - { id: alm, label: "ʿ-l-m" }
             - { id: drs, label: d-r-s }
           items:
             - { id: katib, text: "al-kaatibu", category: ktb, feedback: "k, t, b after al-." }
-            - { id: tuallim, text: "tu‘allimu", category: alm, feedback: "‘, l, m, with a doubled l." }
+            - { id: tuallim, text: "tuʿallimu", category: alm, feedback: "ʿ, l, m, with a doubled l." }
             - { id: dars, text: "d-darsi", category: drs, feedback: "d, r, s, after the article." }
             - { id: maktubatun, text: "maktuubatun", category: ktb, feedback: "Written: k, t, b after ma." }
-            - { id: maluma, text: "l-ma‘luumatu", category: alm, feedback: "‘, l, m after ma, a piece of information." }
+            - { id: maluma, text: "l-maʿluumatu", category: alm, feedback: "ʿ, l, m after ma, a piece of information." }
             - { id: diraasa, text: "diraasatihi", category: drs, feedback: "d, r, s: his studies." }
           hint: "Look past al- and ma-, then read the consonants."
     - id: guesses
@@ -54,7 +54,7 @@ investigation:
       blocks:
         - type: story
           text: |
-            Tariq writes: "ma‘luuma starts with ma-, so it is a place of knowledge. maktuuba starts with ma-, so it is an office."
+            Tariq writes: "maʿluuma starts with ma-, so it is a place of knowledge. maktuuba starts with ma-, so it is an office."
         - type: choice
           id: fix-guess
           evidence: guided
@@ -71,20 +71,20 @@ investigation:
       blocks:
         - type: example
           title: A worked entry
-          setup: "The word yata‘allamu from the second sentence."
+          setup: "The word yataʿallamu from the second sentence."
           moves:
-            - { label: Root, text: "‘, l, m." }
+            - { label: Root, text: "ʿ, l, m." }
             - { label: Meaning here, text: "learns." }
-            - { label: Source, text: "Course passage 3, sentence 2; checked against the meaning column." }
+            - { label: Source, text: "Course passage 3, sentence 2, {w:p3s2}; compared with the course meaning, not independently checked." }
         - type: teachback
           id: entries
-          prompt: "Write three entries, one from each family. Give the root, the meaning here, the sentence and whether you checked it."
+          prompt: "Write three entries, one from each family. Give the root, the meaning here, the sentence and its status: compared with the course, independently checked (name the reference and date) or not independently checked."
           model: |
-            kitaaban: k-t-b; a book; sentence 1; checked. tu‘allimu: ‘-l-m; teaches; sentence 2; checked. diraasatihi: d-r-s; his studies; sentence 3; checked.
+            kitaaban: k-t-b; a book; {w:p3s1}; compared with the course, not independently checked. tuʿallimu: ʿ-l-m; teaches; {w:p3s2}; the same status. diraasatihi: d-r-s; his studies; {w:p3s3}; the same status. No outside reference consulted; date each entry the day you write it.
           criteria:
             - "Each entry has a meaning that fits its sentence."
             - "Roots are given only where the three consonants are clear."
-            - "Each entry says whether it was checked."
+            - "Each entry says which of the three statuses it has."
         - type: choice
           id: check-entry
           evidence: independent
@@ -96,16 +96,16 @@ investigation:
           unsure: "Which consonants also appear in darasa?"
           hint: "Compare with another word of the family."
           retry:
-            prompt: "Another one. An entry says \"mu‘allim, root m-‘-l, a teacher.\" What is wrong?"
+            prompt: "Another one. An entry says \"muʿallim, root m-ʿ-l, a teacher.\" What is wrong?"
             options:
-              - { id: root, text: "The mu at the front is a pattern; the root is ‘-l-m.", correct: true, feedback: "Yes. Compare ‘ilm, knowledge." }
-              - { id: meaning, text: "The meaning should be a pupil, not a teacher.", feedback: "The list gives teacher for mu‘allim." }
+              - { id: root, text: "The mu at the front is a pattern; the root is ʿ-l-m.", correct: true, feedback: "Yes. Compare ʿilm, knowledge." }
+              - { id: meaning, text: "The meaning should be a pupil, not a teacher.", feedback: "The list gives teacher for muʿallim." }
               - { id: none, text: "Nothing is wrong, as long as the meaning is right.", feedback: "A wrong root would put it in the wrong family in your list." }
-  product: "A page of three word entries, one from each family, each marked checked or not."
+  product: "A page of three word entries, one from each family, each marked compared, independently checked or not independently checked."
   self_check:
     - "I left pattern letters such as ma- out of the root."
     - "Each meaning fits its sentence."
-    - "I marked any meaning I did not check."
+    - "I did not call a meaning independently checked if I only compared it with the course."
   paper: "Copy the underlined words onto slips. Make three piles by root, then write three entries on fresh slips."
 checks:
   a:
@@ -142,7 +142,7 @@ checks:
         show: "q:96:5"
         rationale: "Reading 96:5 in Pickthall and keeping a root clue apart from meaning, from lesson 11."
         type: choice
-        prompt: "The words for taught and know in this verse share the root ‘-l-m. Which claim keeps to the English shown?"
+        prompt: "The words for taught and know in this verse share the root ʿ-l-m. Which claim keeps to the English shown?"
         options:
           - { id: two, text: "It uses two words, \"teacheth\" and \"knew\".", correct: true, feedback: "Yes. A shared root does not make them one word." }
           - { id: same, text: "A shared root shows the two words mean exactly the same here.", feedback: "The English gives different meanings: teaching and knowing." }
@@ -164,15 +164,15 @@ checks:
       - id: ar-g12.u3.ca.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the unit's likely error: taking a root as a meaning."
+        rationale: "Independent reading of a sentence not taught elsewhere: two words whose roots you know."
         type: choice
-        prompt: "Sami knows only {w:ilm}. In a new text he meets {w:taallama}, which he has not studied. What is best?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u3a} Which English matches it?"
         options:
-          - { id: guess, text: "Note a possible link and look the word up before using a meaning.", correct: true, feedback: "Yes. A guess that looks near can still be wrong, so it is checked." }
-          - { id: know, text: "Write \"knowledge\", since it has ‘, l, m just as ‘ilm does.", feedback: "A shared root does not give the meaning. This word has a different shape." }
-          - { id: scholars, text: "Write \"teacher\", since any extra letters mark a person who does it.", feedback: "A pattern is only a clue, and the word has not been checked." }
-        unsure: "Has Sami checked anything yet?"
-        hint: "Separate what he knows from what he only suspects."
+          - { id: one, text: "The student studies in the library.", feedback: "A library is maktabatun. This word has no -at at the end." }
+          - { id: right, text: "The student studies in the office.", correct: true, feedback: "Yes. The root narrows each word, and its shape settles it." }
+          - { id: two, text: "The student writes in the school.", feedback: "yadrusu has d, r, s, and al-maktabi has k, t, b." }
+        unsure: "Is the last word maktab or maktaba?"
+        hint: "Check the end of the last word."
   b:
     id: ar-g12.u3.cb
     title: Check B
@@ -184,7 +184,7 @@ checks:
         type: choice
         prompt: "Which word met in this unit has a doer shape with mu- in front?"
         options:
-          - { id: muallim, text: "mu‘allim, a teacher", correct: true, feedback: "Yes. mu- with a doubled l." }
+          - { id: muallim, text: "muʿallim, a teacher", correct: true, feedback: "Yes. mu- with a doubled l." }
           - { id: maktab, text: "maktab, an office", feedback: "This begins ma- and names a place or a desk." }
           - { id: katib, text: "kaatib, a writer", feedback: "This is a doer, but its shape is the long a, not mu-." }
         unsure: "Look for the word that begins mu-."
@@ -232,14 +232,14 @@ checks:
       - id: ar-g12.u3.cb.5
         goal: transfer
         kind: apply
-        rationale: "Transfer to a new word, aimed at the unit's likely error."
+        rationale: "Independent reading of a sentence not taught elsewhere: three words of two families."
         type: choice
-        prompt: "A sign shows a word with m-a- in front that Omar has not met. A friend says it must be a place. What is fair?"
+        prompt: "A new sentence. Cover the Latin letters if you can, and read the Arabic. {w:read-u3b} Which English matches it?"
         options:
-          - { id: clue, text: "It might be, but ma- also begins words that are not places.", correct: true, feedback: "Yes. maktuub and ma‘luuma show that." }
-          - { id: yes, text: "Agreed, because every Arabic sign names a building or room.", feedback: "Signs can say many things, and ma- is only a clue." }
-          - { id: no, text: "Impossible, because places are never built with letters in front.", feedback: "maktab and madrasa are places built with ma-." }
-        unsure: "Think of a ma- word that is not a place."
-        hint: "Ask how sure ma- can make you."
+          - { id: one, text: "The teacher wrote a book about learning.", feedback: "A teacher is muʿallim; this word has the long a shape of ʿaalim." }
+          - { id: two, text: "The writer wrote a book about a scholar.", feedback: "A writer is kaatib, and the last word is ʿilm, knowledge." }
+          - { id: right, text: "The scholar wrote a book about knowledge.", correct: true, feedback: "Yes. Each shape was read, not just each root." }
+        unsure: "Which shapes of ʿ-l-m do you see?"
+        hint: "Compare each word with the list of its family."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -54,7 +54,7 @@ steps:
         term: cite
       - type: text
         text: |
-          In zidnii the ending *-nii* means *me*, as in tusaa‘idunii, it helps me. So the request is made by the speaker for the speaker. ‘ilman ends in *-an*; the course's word list gives *in knowledge*.
+          In zidnii the ending *-nii* means *me*, as in tusaaʿidunii, it helps me. So the request is made by the speaker for the speaker. ʿilman ends in *-an*; the course's word list gives *in knowledge*.
 
           To cite the verse, write: Qur'an 20:114, trans. Pickthall, 1930.
 
@@ -64,7 +64,7 @@ steps:
         setup: "Nadia rewrites her line in three parts."
         moves:
           - { label: I can say, text: "zidnii means increase me (Qur'an 20:114, word 16)." }
-          - { label: The English adds, text: "The request is for increase in knowledge (Pickthall, 1930)." }
+          - { label: The next word, text: "ʿilman identifies knowledge as what the increase concerns. Pickthall's English (1930) conveys that." }
           - { label: I cannot say, text: "Which knowledge, or when it is given. A scholar explains." }
 
   - id: try
@@ -83,7 +83,7 @@ steps:
           - { id: prayer, text: "Pickthall's English shows a prayer asking for knowledge.", category: can, feedback: "You can point to it in the English." }
           - { id: which, text: "The prayer is for one subject and no other.", category: cannot, feedback: "The verse names no subject." }
           - { id: speed, text: "The increase comes within a set time.", category: cannot, feedback: "No time is given in the text shown." }
-          - { id: ni, text: "The ending -nii means me.", category: can, feedback: "The course's sentence with tusaa‘idunii shows the same ending." }
+          - { id: ni, text: "The ending -nii means me.", category: can, feedback: "The course's sentence with tusaaʿidunii shows the same ending." }
         hint: "Could another reader check it from what is shown?"
 
   - id: repair
@@ -101,7 +101,7 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "Faris reads that ‘allama means taught, then says \"96:4 proves that every pen teaches a lesson.\" What is the honest reply?"
+        prompt: "Faris reads that ʿallama means taught, then says \"96:4 proves that every pen teaches a lesson.\" What is the honest reply?"
         options:
           - { id: sep, text: "The word means taught; what the verse says about the pen needs a scholar.", correct: true, feedback: "Yes. It keeps the word's meaning and does not add a claim." }
           - { id: yes, text: "He is right, because a word for taught and a word for pen appear together.", feedback: "Words appearing together do not give the claim about every pen." }
