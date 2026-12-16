@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: resistance, term: resistance, plain: "refusing or standing against a rule that someone else puts over you" }
   - { id: surrender, term: surrender, plain: "to stop a struggle, sometimes on agreed terms" }
@@ -93,7 +93,7 @@ steps:
         evidence: guided
         prompt: A pupil writes, "Bamba's way was better." What is the best reply?
         options:
-          - { id: keep, text: "The records show what each did. Saying which was better needs a standard that they do not give.", correct: true, feedback: "Yes. You can compare actions without ranking people." }
+          - { id: keep, text: "They acted in different settings. Which was better, in ethics or effect, is a separate question that needs stated criteria and more evidence.", correct: true, feedback: "Yes. Compare what each did first. A judgement needs its criteria stated." }
           - { id: agree, text: "That is right, since a peaceful way is always the better way in every setting.", feedback: "That is a judgement the records do not make. Their settings also differ." }
           - { id: none, text: "Nothing can be compared, because the two lived in different places.", feedback: "Comparing is possible: dates, places and actions can be set side by side." }
         unsure: "Ask what the records state, and what the pupil added."

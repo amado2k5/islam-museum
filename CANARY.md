@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Islam Museum School has another Grade 11 course in the repository: Islamic History 11 (32 lessons). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School, Grade 11 Islamic History has begun: a syllabus on colonial rule, reform and schooling, and independence, built around two historical documents and two later accounts that were read and registered. No lesson is published yet.
 - Islam Museum School has its second Grade 11 course in the repository: Hadith (32 lessons on commentaries, reports that seem to disagree, and applying study with care). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School, Grade 11 Hadith has begun: a syllabus on commentaries and reports that seem to disagree, and the reports and two commentaries it rests on. No lesson is published yet.

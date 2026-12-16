@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: independence, term: independence, plain: "a country ruling itself, no longer ruled by a colonial power" }
   - { id: proclaim, term: proclaim, plain: "to announce something formally and in public" }
@@ -48,7 +48,7 @@ steps:
         term: negotiate
       - type: text
         text: |
-          Japan occupied Indonesia from 1942 to 1945. On 17 August 1945 (in 1364 AH, converted), as Japan surrendered, Sukarno and Mohammad Hatta **proclaimed** independence. The Netherlands sought to restore its rule, and recognised independence at the end of 1949 (about 1369 AH, converted).
+          The dates here follow the museum's draft records. Japan occupied Indonesia from 1942 to 1945. On 17 August 1945 (in 1364 AH, converted), as Japan surrendered, Sukarno and Mohammad Hatta **proclaimed** independence. The Netherlands sought to restore its rule, and recognised independence at the end of 1949 (about 1369 AH, converted).
       - type: text
         text: |
           On 24 December 1951 (in 1371 AH, converted), Libya's independence was proclaimed and Idris became king. In 1956 (about 1375 AH, converted), Mohammed V negotiated Morocco's independence with France and Spain. Nigeria's record gives 1 October 1960 (in 1380 AH, converted) as its independence, and the museum's account of Algeria gives independence in 1962 (about 1382 AH, converted).

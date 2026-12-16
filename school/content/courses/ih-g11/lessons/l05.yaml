@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: convention, term: convention, plain: "a written agreement between sides" }
   - { id: clause, term: clause, plain: "one part of an agreement that says one thing or a group of things" }
@@ -74,7 +74,7 @@ steps:
         title: The French and the translation
         source: "w:capitulation-algiers-1830"
         text: |
-          The agreement was written in French. The quoted words are: « L'exercice de la religion mahométane restera libre : la liberté des habitans de toutes classes, leur religion, leurs propriétés, leur commerce et leur industrie ne recevront aucune atteinte » (the spelling is that of 1830). The English is the school's own translation.
+          The agreement was written in French. The quoted words are: « L'exercice de la religion mahométane restera libre : la liberté des habitans de toutes classes, leur religion, leurs propriétés, leur commerce et leur industrie ne recevront aucune atteinte » (the spelling is that of 1830). The English is the school's own translation. *Mahométane*, rendered here as "Muslim", is an old French word that names the religion after Prophet Muhammad. It is not used today, since Muslims do not worship him.
 
   - id: try
     title: In the clause or not

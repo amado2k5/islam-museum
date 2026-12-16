@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: argument, term: argument, plain: "a point of view supported by reasons" }
   - { id: position, term: position, plain: "where a writer stands on a matter" }
@@ -42,7 +42,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Dadabhai Naoroji (1825 to 1917) campaigned on India's costs. On 15 February 1896 (about 1313 AH, converted) he wrote a letter to Lord Welby for a commission examining Indian spending. In 1901 the letter was printed in his book Poverty and Un-British Rule in India.
+          Dadabhai Naoroji (1825 to 1917) campaigned on India's costs. On 15 February 1896 (in 1313 AH, converted) he wrote a letter to Lord Welby for a commission examining Indian spending. In 1901 the letter was printed in his book Poverty and Un-British Rule in India.
 
           He argues that Indians pay for spending on which they have no vote, and are held back from higher posts. On pages 362 and 363 he concludes that "every solemn pledge given for equality of British citizenship" is "flagrantly broken". "Solemn" means serious and formal. "Flagrantly" means openly and badly.
       - type: gloss

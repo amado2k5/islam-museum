@@ -415,3 +415,14 @@ No person has checked any of these.
 - **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
   record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
 - **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.
+
+## Islamic History 11 (`ih-g11`), 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
+any of it.
+
+- **Documents:** the Algiers, 1858 and later-account quotations were read in online copies, not the printed pages;
+  the English of the French quotations is the school's own translation.
+- **Dates:** Hijri years are mostly the course's own conversions, marked converted; several museum records rest on
+  Wikipedia and Wikidata, and the books they cite were not opened.
+- **Course framing:** the definitions of document, account and colonial rule; all fictional cases.

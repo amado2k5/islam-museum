@@ -144,7 +144,7 @@ checks:
           - { id: began, text: "Varn began to rule the coast in the year recorded.", feedback: "This states an act and its time, which can be checked." }
           - { id: seat, text: "Varn's government sits in a land away from the coast.", feedback: "This says where the government is. It does not weigh anything." }
         unsure: "Which sentence says how good or bad something was?"
-        hint: "Look for a word that weighs."
+        hint: "Recall from lesson 3 how an act differs from a judgement."
       - id: ih-g11.u1.ca.5
         goal: transfer
         kind: apply
@@ -226,4 +226,4 @@ checks:
           - { id: p4, text: "Traders were content with how they were treated.", category: cannot, feedback: "A treaty's words do not record how people felt later." }
         hint: "Ask of each: is it about the written words, or about life afterwards?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }

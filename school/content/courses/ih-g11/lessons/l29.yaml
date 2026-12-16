@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: document, term: document, plain: "a text made at the time of the matter, such as an agreement" }
   - { id: account, term: later account, plain: "what a writer says afterwards about a matter" }
@@ -48,7 +48,7 @@ steps:
         term: purpose
       - type: text
         text: |
-          **The document.** On 5 July 1830 (about 1246 AH, converted), the capitulation of Algiers set out terms between the French command and the Dey of Algiers. In the school's translation it says:
+          **The document.** On 5 July 1830 (in 1246 AH, converted), the capitulation of Algiers set out terms between the French command and the Dey of Algiers. In the school's translation it says:
 
           > "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
 

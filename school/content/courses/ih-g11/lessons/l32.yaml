@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: revise, term: revise, plain: "to change a piece of work to make it better" }
   - { id: model, term: model, plain: "a worked answer you can compare yours with" }
@@ -48,7 +48,7 @@ steps:
         term: faithful
       - type: text
         text: |
-          On 1 November 1858 (about 1275 AH, converted), the Proclamation said that, so far as may be, subjects "of whatever race or creed" be "freely and impartially admitted to offices in our service". It added that they should be qualified for the work by education, ability and integrity. It also said all alike should enjoy the equal and impartial protection of the law.
+          On 1 November 1858 (in 1275 AH, converted), the Proclamation said that, so far as may be, subjects "of whatever race or creed" be "freely and impartially admitted to offices in our service". It added that they should be qualified for the work by education, ability and integrity. It also said all alike should enjoy the equal and impartial protection of the law.
       - type: text
         text: |
           A faithful retelling keeps the words *so far as may be* and the condition about qualification. Saying it gave everyone every office drops both. It also turns a statement of what should happen into proof of what did.

@@ -142,7 +142,7 @@ checks:
         text: Morocco
         feedback: Morocco's date in the lesson is 1956.
       unsure: Think of the earliest of the five dates.
-      hint: Which of the five dates comes before all the others?
+      hint: Picture the diagram of dates in lesson 26.
     - id: ih-g11.u7.ca.2
       goal: ih-g11.u7.o3
       kind: meaning
@@ -200,7 +200,7 @@ checks:
         text: They did the same thing, since both opposed the tax.
         feedback: A shared aim is not a shared method.
       unsure: What did each person do?
-      hint: Does either record give a standard for ranking?
+      hint: Look back at how lesson 25 set two actions side by side.
     - id: ih-g11.u7.ca.5
       goal: transfer
       kind: apply
@@ -331,7 +331,4 @@ checks:
       unsure: What happened in each of the two years?
       hint: Ask what kind of step each year marks.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }

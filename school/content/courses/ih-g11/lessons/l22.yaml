@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: purdah, term: purdah, plain: "a custom of keeping women screened from men outside the family" }
   - { id: association, term: association, plain: "a group formed to work together for a purpose" }
@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Rokeya Sakhawat Hossain (1880 to 1932, about 1298 to 1351 AH, converted) was a Bengali writer and educator in British India. As a girl she was not sent to school, and she learnt Bengali and English at home. She held that women and men are equally rational beings, and that education was the first condition of women's independence. She also wrote against extreme forms of purdah.
+          According to the museum's draft record, Rokeya Sakhawat Hossain (1880 to 1932, about 1298 to 1351 AH, converted) was a Bengali writer and educator in British India. As a girl she was not sent to school, and she learnt Bengali and English at home. She held that women and men are equally rational beings, and that education was the first condition of women's independence. She also wrote against extreme forms of purdah.
 
           In 1909 (about 1327 AH, converted) she started a girls' school at Bhagalpur with five pupils. In 1911 (about 1329 AH, converted) it opened in Calcutta with eight.
       - type: text

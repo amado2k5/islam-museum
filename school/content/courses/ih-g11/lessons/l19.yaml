@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: access, term: access, plain: "the real chance to get in and take part" }
   - { id: enrol, term: enrolment, plain: "how many people are signed up to study" }
@@ -53,7 +53,7 @@ steps:
           The same record says women were admitted to some degrees in 1938 (about 1357 AH, converted). That is not the same step as the women's college, which became part of the university as an undergraduate college in 1937.
       - type: text
         text: |
-          Gasprinsky's daughter Shefiqa studied at his new-method school. In 1906 (about 1324 AH, converted) he also began a women's magazine, Alem-i Nisvan (Women's World), and Shefiqa edited it.
+          According to draft museum records, Gasprinsky's daughter Shefiqa studied at his new-method school. In 1906 (about 1324 AH, converted) he also began a women's magazine, Alem-i Nisvan (Women's World), and Shefiqa edited it.
 
           These facts tell you something about *access*. They give *enrolment* for one place in one year. They do not tell you the fees, how many poor children came, or how many girls attended the new-method schools. Write what is missing as missing.
       - type: text

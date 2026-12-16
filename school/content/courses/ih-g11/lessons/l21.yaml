@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: network, term: network, plain: "people linked to one another who carry on the same work" }
   - { id: mnemonic, term: memory verse, plain: "a short verse made to help people remember" }
@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Nana Asma'u (born 1793, died 1864 or 1865; about 1207 to 1281 or 1282 AH, converted) was a scholar, poet and teacher in West Africa, in the Sokoto Caliphate. The museum record says she wrote more than sixty works, in Arabic, Fula, Hausa and Tamacheq. The school has not checked that against a list of her surviving works, above all for Tamacheq. Writing in local languages took her learning to people who did not read Arabic, including women in the countryside.
+          According to the museum's draft record, Nana Asma'u (born 1793, died 1864 or 1865; about 1207 to 1281 or 1282 AH, converted) was a scholar, poet and teacher in West Africa, in the Sokoto Caliphate. The museum record says she wrote more than sixty works, in Arabic, Fula, Hausa and Tamacheq. The school has not checked that against a list of her surviving works, above all for Tamacheq. Writing in local languages took her learning to people who did not read Arabic, including women in the countryside.
       - type: text
         text: |
           From about 1830 (about 1246 AH, converted) she built the 'Yan Taru, a *network* of women teachers called jajis. They travelled and taught women in their homes, using her poems and *memory verses*. She gave each a special hat and a red turban as signs of the role.

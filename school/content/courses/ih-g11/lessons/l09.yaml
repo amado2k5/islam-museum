@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: proclamation, term: proclamation, plain: "a public announcement made in the name of a ruler or government" }
   - { id: clause, term: clause, plain: "one part of a document that makes its own point" }
@@ -43,7 +43,7 @@ steps:
         text: |
           Until 1858 the East India Company, a British trading company, governed large parts of India. In 1857 there was a large uprising against that rule. In 1858 the British Parliament moved the government to the Crown.
 
-          On 1 November 1858 (about 1275 AH, converted), the Crown issued a *proclamation* to the princes, chiefs and people of India to announce this change.
+          On 1 November 1858 (in 1275 AH, converted), the Crown issued a *proclamation* to the princes, chiefs and people of India to announce this change.
       - type: gloss
         term: proclamation
       - type: gloss

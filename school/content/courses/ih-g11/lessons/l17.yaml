@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: periodical, term: periodical, plain: "a journal or magazine that comes out again and again" }
   - { id: converted, term: converted date, plain: "a year worked out from one calendar into another, so it can be a year out" }
@@ -48,12 +48,12 @@ steps:
     blocks:
       - type: text
         text: |
-          Sir Sayyid Ahmad Khan was born in Delhi in 1817 (1232 AH) and died in 1898 (about 1315 AH). He was an educational reformer in India.
+          Sir Sayyid Ahmad Khan was born in Delhi in 1817 (1232 AH) and died in 1898 (about 1315 AH, converted). He was an educational reformer in India.
 
           In 1864 (about 1281 AH, converted) he founded a Scientific Society to translate Western knowledge into Urdu. He also published a *periodical* called Tahdhib al-Akhlaq.
       - type: text
         text: |
-          At Aligarh, in northern India, he set up the Muhammadan Anglo-Oriental College. A high school opened in 1875 (about 1292 AH, converted). The university's own history says he founded the college on 7 January 1877 (about 1293 AH, converted), while a museum record dates the college to 1878 (about 1295 AH, converted). So this course says: in the 1870s. The college became a university in 1920 (about 1338 AH, converted). In 1886 (about 1303 AH, converted) he also founded an educational conference.
+          At Aligarh, in northern India, he set up the Muhammadan Anglo-Oriental College. A high school opened in 1875 (about 1292 AH, converted). The university's own history says he founded the college on 7 January 1877 (in 1293 AH, converted), while a museum record dates the college to 1878 (about 1295 AH, converted). So this course says: in the 1870s. The college became a university in 1920 (about 1338 AH, converted). In 1886 (about 1303 AH, converted) he also founded an educational conference.
       - type: text
         text: "When you read two years like these, do not choose by habit. Ask what each year belongs to: an idea, a collection of money, an opening or a new rank. Then write which you mean. If you cannot tell, say that the records differ. A reader can then check for themselves, and nobody is misled by a confident single number. The same care applies to any project that grows in stages."
       - type: gloss

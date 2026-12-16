@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
 terms:
   - { id: converted, term: converted date, plain: "a date worked out from one calendar into another" }
   - { id: ce, term: CE, plain: "the Common Era, the year count of the widely used modern calendar" }
@@ -44,7 +44,7 @@ steps:
         text: |
           This course writes the *CE* year first and the Hijri year, marked *AH*, in brackets. Hijri years count from the Hijrah, Prophet Muhammad's move to Madinah.
 
-          The two calendars have years of different lengths, so one CE year usually falls across parts of two Hijri years. When we turn a year from one calendar into the other, the result is a *converted date*. We mark it, and we write "about" when only the year is known.
+          The two calendars have years of different lengths, so one CE year usually falls across parts of two Hijri years. When we turn a year from one calendar into the other, the result is a *converted date*. We mark it, and we write "about" when only the year is known. When the full day is known, we can write "in".
 
       - type: text
         text: |
@@ -52,7 +52,7 @@ steps:
 
           So we write: Abd al-Qadir surrendered in 1847 (about 1263 AH, converted). He died in Damascus in 1883 (about 1300 AH, converted).
 
-          For his birth we report both: 1807 (about 1222 AH, converted) in the museum record, and 6 September 1808 (about 1223 AH, converted) in the other reference work.
+          For his birth we report both: 1807 (about 1222 AH, converted) in the museum record, and 6 September 1808 (in 1223 AH, converted) in the other reference work.
 
           We do not choose between them here, because nothing shown to us settles which is right. We say who gives which.
       - type: gloss

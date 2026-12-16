@@ -1,7 +1,7 @@
 # The companion episode for Islamic History 11: a script only. No audio exists, and the page says so.
 id: ih-g11.podcast
 episode: IH-G11-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "A promise on paper"
 language: en
 target_minutes: 4
@@ -36,7 +36,7 @@ chapters:
       - who: learner
         text: I found a promise from 1830. It says religion and property would not be harmed. So that is what happened?
       - who: guide
-        text: It is what was set down. It was the convention of capitulation of Algiers, on the fifth of July 1830, about 1246 of the Hijri calendar, converted. A promise shows what was agreed, not how it was kept.
+        text: It is what was set down. It was the convention of capitulation of Algiers, on the fifth of July 1830, in 1246 of the Hijri calendar, converted. A promise shows what was agreed, not how it was kept.
   - id: ih-g11.podcast.c2
     start: "0:45"
     title: A later report
@@ -88,4 +88,4 @@ prohibited:
 sources: ["w:capitulation-algiers-1830", "w:tocqueville-rapport-1847", "w:proclamation-1858", "w:naoroji-poverty-1901", "w:museum-records"]
 disclosure: This episode was written by an AI system and checked by other AI systems. No teacher, historian or scholar has reviewed it, and no recording exists yet.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g11/review-log.json" }
