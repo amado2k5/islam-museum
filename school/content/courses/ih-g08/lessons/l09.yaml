@@ -9,7 +9,7 @@ outcome:
   can: list what al-Idrisi says about Ghana and separate what a visitor could see from what needs more than looking
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: claim, term: claim, plain: "a sentence that says something is so" }
   - { id: stage, term: stage, plain: "one leg of a journey, from one stopping place to the next" }
@@ -42,15 +42,15 @@ steps:
         text: |
           Al-Idrisi wrote a book of geography in Arabic. We use what the museum's records say it reports. The school did not open the book itself.
 
-          Al-Idrisi describes Ghana as two cities on the two banks of a sweet-water river. The museum's record takes the river to be the Niger. He says it was the largest of the lands of the Sudan, with the most people and the widest trade. (The Sudan here is an old name for lands south of the desert, not the modern country.) Rich traders came from the lands around and from the far west of North Africa.
+          Al-Idrisi describes Ghana as two cities on the two banks of a sweet-water river. The museum's record identifies this river with the Niger. That is the record's identification, and where Ghana stood is uncertain. He says it was the largest of the lands of the Sudan, with the most people and the widest trade. (The Sudan here is an old name for lands south of the desert, not the modern country.) Rich traders came from the lands around and from the far west of North Africa.
       - type: text
         text: |
-          He says its people were Muslims. Its king was said to descend from a man named Salih. The king had a well-built palace on the river bank, built in AH 510 (1116 or 1117 CE). Al-Idrisi relates that the king had a natural lump of gold weighing thirty ratls, an old unit of weight, and tied his horse to it. He also tells that the king walked the lanes of the city, and anyone with a complaint could bring it to him until it was settled.
+          He says its people were Muslims. Two writers' accounts cannot show how everyone in Ghana lived or worshipped; practice may have differed between people. Its king was said to descend from a man named Salih. The king had a well-built palace on the river bank, built in AH 510 (1116 or 1117 CE). Al-Idrisi relates that the king had a natural lump of gold weighing thirty ratls, an old unit of weight, and tied his horse to it. He also tells that the king walked the lanes of the city, and anyone with a complaint could bring it to him until it was settled.
 
-          From the city of Mill to Ghana, he says, was about twelve stages across sand with no water.
+          From a town the museum's record calls Mill (the spelling is uncertain) to Ghana, he says, was about twelve stages across sand with no water.
       - type: figure
         asset: ih-g08-map-desert
-        caption: "Ghana's dot comes from the museum's record. The line from Sijilmasa follows Yaqut's mention of a road towards Ghana, not a traveller's report."
+        caption: "Ghana's place is uncertain; its dot comes from the museum's record. The line from Sijilmasa follows Yaqut's mention of a road towards Ghana, not a traveller's report."
       - type: gloss
         term: claim
       - type: gloss
@@ -84,7 +84,7 @@ steps:
         items:
           - { id: banks, text: "Two cities stand on the two banks of a river.", category: eyes, feedback: "Both banks can be seen by someone there." }
           - { id: palace, text: "A palace stands on the river bank.", category: eyes, feedback: "A building can be looked at." }
-          - { id: walks, text: "The king goes through the lanes and hears complaints.", category: eyes, feedback: "Someone in the lanes on the right day could watch this." }
+          - { id: walks, text: "The king goes through the lanes and hears complaints.", category: more, feedback: "You could see the king walk by. Knowing that he hears complaints and settles them needs their words, and what happens next." }
           - { id: salih, text: "The king's family goes back to a man named Salih.", category: more, feedback: "A family line cannot be seen. It has to be told or written." }
           - { id: year, text: "The palace was built in AH 510.", category: more, feedback: "Looking at a finished palace does not show the year it was built. Someone has to say." }
           - { id: largest, text: "Ghana is the largest of the lands of the Sudan.", category: more, feedback: "To compare, you need to know about all the other lands too, not only this one." }

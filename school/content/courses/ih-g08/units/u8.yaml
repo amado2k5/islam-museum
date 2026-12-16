@@ -9,9 +9,9 @@ lessons: [ih-g08.u8.l29, ih-g08.u8.l30, ih-g08.u8.l31, ih-g08.u8.l32]
 likely_error: "Drawing a road that no source names."
 repair: "Draw it dashed and say it is possible, or leave it out. A source you can point to makes a line solid."
 summary_points:
-  - "Ibn Battuta reports sailing from Aden to Zayla, to Mogadishu, and on to Mombasa, Kilwa and Zafar."
+  - "Ibn Battuta reports sailing from Aden to Zayla, to Mogadishu, and on to Mombasa and Kilwa. The translation names Zafar next; his travels were in stages, not one voyage."
   - "A month from Zafar to India is given for a fair wind. No season and no time for a poor wind are given there."
-  - "A documented link is one a source names. A possible link is not proved and not disproved."
+  - "A documented link is one a source names; a solid line links by a road or journey, and stops between may be left out. A possible link is not proved and not disproved."
   - "Compare routes with the same questions: places, evidence for links, local evidence and unknowns."
 key_visual: ih-g08-u8-two-routes
 handout:
@@ -23,7 +23,7 @@ investigation:
   id: ih-g08.u8.inv
   title: Build a comparison map
   minutes: 20
-  brief: "A display needs one sketch of a desert route and a sea route. Only links that a report names may be solid."
+  brief: "A display needs one sketch of a desert route and a sea route. Only links that a report names may be solid. Give a source for each route and one item of local evidence."
   steps:
     - id: cards
       title: Read the evidence cards
@@ -60,16 +60,17 @@ investigation:
       blocks:
         - type: teachback
           id: explain
-          prompt: "Write three sentences for the display: what is documented, what local evidence adds, and what is not known."
+          prompt: "Write three sentences for the display: what is documented, with the source for each route; one item of local evidence and what it adds; and what is not known."
           model: |
-            Ibn Battuta reports a caravan journey from Sijilmasa to Walata and sea journeys from Aden to Zayla and on to Mogadishu. Ruins at Kilwa are evidence about that town, but not about the way ships came. The exact desert track and sea course are not given.
+            For the desert, Ibn Battuta, in the museum's records, reports a caravan journey from Sijilmasa to Walata. For the sea, Ibn Battuta, in Lee's translation, reports journeys from Aden to Zayla and on to Mogadishu. Ruins at Kilwa are evidence about that town, but not about the way ships came. The exact desert track and sea course are not given.
           criteria:
-            - "It says who reports the journeys."
-            - "It does not turn a local object into a route."
+            - "It names a source for the desert route and one for the sea route."
+            - "It gives one item of local evidence and does not turn it into a route."
             - "It names at least one thing that is not known."
   product: "A sketch with solid lines, notes for other evidence and a three-sentence explanation."
   self_check:
     - "Every solid line has a named reporter."
+    - "I gave a source for each route and one item of local evidence."
     - "No line was added because two places seem close."
     - "Gaps are written down."
   paper: "Copy the four cards onto slips. Draw dots for Sijilmasa, Taghaza, Walata, Aden, Zayla, Mogadishu and Kilwa, then add lines and notes by hand."
@@ -207,4 +208,4 @@ checks:
         unsure: "Who actually reports seeing the path?"
         hint: "Ask where each poster got its sentence."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

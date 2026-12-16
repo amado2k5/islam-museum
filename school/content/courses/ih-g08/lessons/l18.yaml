@@ -9,7 +9,7 @@ outcome:
   can: report a traveller's praise with its speaker and say how he came to know it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: praise, term: praise, plain: "words that say someone or something is good" }
   - { id: hearsay, term: second-hand report, plain: "something a person heard from others and did not see" }
@@ -58,7 +58,7 @@ steps:
         term: hearsay
       - type: text
         text: |
-          Look at *how* he knew. The museum's record says Ibn Battuta heard about the gift from people he trusted. Musa was a ruler before Mansa Sulayman, who was on the throne during the visit. So the gift story is a *second-hand report*. It may be true, but he does not report seeing it.
+          Look at *how* he knew. Musa was a ruler before Mansa Sulayman, who was on the throne during the visit. Ibn Battuta records the gift about this earlier ruler, and he did not see it. So the gift story is a *second-hand report*. It may be true.
       - type: example
         title: A worked example
         setup: "Turn this into a label sentence: the judge in Mali was a good man."
@@ -77,11 +77,11 @@ steps:
         prompt: How did Ibn Battuta come to know each thing?
         categories:
           - { id: met, label: "He met these people" }
-          - { id: told, label: "Others told him" }
+          - { id: told, label: "He did not see it" }
         items:
-          - { id: walata, text: "The townspeople of Walata treated him generously.", category: met, feedback: "This happened to him during his stay." }
-          - { id: judge, text: "The judge in the city of Mali was a good man.", category: met, feedback: "He says he met the judge." }
-          - { id: gift, text: "Mansa Musa gave al-Sahili four thousand mithqals in one day.", category: told, feedback: "He heard this from people he trusted." }
+          - { id: walata, text: "Ibn Battuta says the townspeople of Walata treated him generously.", category: met, feedback: "This happened to him during his stay." }
+          - { id: judge, text: "Ibn Battuta called the judge in the city of Mali a good man.", category: met, feedback: "He says he met the judge." }
+          - { id: gift, text: "Mansa Musa gave al-Sahili four thousand mithqals in one day.", category: told, feedback: "He records this about an earlier ruler. He did not see it." }
         hint: "Which one happened before this visit?"
 
   - id: repair
@@ -124,9 +124,9 @@ steps:
 
 recall:
   - { id: ih-g08.u5.l18.r1, q: "Name two things Ibn Battuta praises or speaks well of.", a: "For example: the generous townspeople of Walata, the prayer and study of the Massufa, the judge in the city of Mali, or Mansa Musa's generosity." }
-  - { id: ih-g08.u5.l18.r2, q: "Why is the story of Mansa Musa's gift a second-hand report?", a: "Ibn Battuta heard it from people he trusted. It happened under an earlier ruler, and he does not report seeing it." }
+  - { id: ih-g08.u5.l18.r2, q: "Why is the story of Mansa Musa's gift a second-hand report?", a: "It is about an earlier ruler. Ibn Battuta records it, but he did not see it." }
 
 paper:
   title: Without a screen
   text: |
-    On three slips write: "Walata's people treated him generously", "The judge in Mali was a good man", "Mansa Musa gave a large gift of gold in one day". On each slip add "Ibn Battuta says". Mark the slip that he only heard about. The answers are on the answer page for this lesson.
+    On three slips write: "Walata's people treated him generously", "The judge in Mali is a good man", "Mansa Musa gave a large gift of gold in one day". On each slip add "Ibn Battuta says". Mark the slip about something he did not see. The answers are on the answer page for this lesson.

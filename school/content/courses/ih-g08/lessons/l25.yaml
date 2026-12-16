@@ -9,7 +9,7 @@ outcome:
   can: locate Mogadishu, Mombasa and Kilwa and say what the sketch map can and cannot show
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: coast, term: coast, plain: "the land along the edge of a sea" }
   - { id: port, term: port, plain: "a town or city where ships stop to load and unload" }
@@ -45,7 +45,7 @@ steps:
         term: port
       - type: text
         text: |
-          The museum's record describes the *Swahili coast* as the coast of Kenya, Tanzania and northern Mozambique, in southeastern Africa. Kenya, Tanzania and Mozambique are modern countries. We name them only to show where places are.
+          The *Swahili coast* is defined in different ways. The museum's record describes it as the coast of Kenya, Tanzania and northern Mozambique, in southeastern Africa. These are modern countries, named only to locate places.
 
           The museum's records call Mombasa a Swahili port city of Kenya, and Kilwa a Swahili island city off Tanzania. They call Mogadishu a port city on the Somali coast, which Ibn Battuta visited. So Mogadishu lies to the north of the area that the Swahili coast record describes. This unit reads all three together as ports of the East African coast.
       - type: gloss
@@ -57,7 +57,7 @@ steps:
         asset: ih-g08-map-coast
       - type: text
         text: |
-          On this sketch a solid line joins places where a report names a journey between them. Ibn Battuta says he sailed to Mogadishu from Zayla, went on from there to Mombasa, and then to Kilwa. A line is not the path of his ship. The report does not draw one.
+          On this sketch a solid line links by a road or journey that a report names; stops between may be left out. Ibn Battuta says he sailed to Mogadishu from Zayla, went on from there to Mombasa, and then to Kilwa. A line is not the path of his ship. The report does not draw one.
       - type: example
         title: A worked example
         setup: "Where does Aden go, compared with Mogadishu? Aden is a port in southern Yemen."
@@ -125,7 +125,7 @@ steps:
 
 recall:
   - { id: ih-g08.u7.l25.r1, q: "Name the three cities from north to south.", a: "Mogadishu, then Mombasa, then Kilwa." }
-  - { id: ih-g08.u7.l25.r2, q: "What does a solid line on this sketch map show?", a: "That a report names a journey between two places. It does not show the path the ship took." }
+  - { id: ih-g08.u7.l25.r2, q: "What does a solid line on this sketch map show?", a: "That a report links the places by a road or journey; stops between may be left out. It does not show the path the ship took." }
 
 paper:
   title: Without a screen

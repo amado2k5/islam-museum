@@ -9,7 +9,7 @@ outcome:
   can: "mark documented and possible links differently on a map"
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: documented, term: documented link, plain: "a link between places that a named report says was travelled" }
   - { id: possible, term: possible link, plain: "a link that could have been used, without a report shown for it here" }
@@ -56,7 +56,7 @@ steps:
         text: |
           A solid line can rest on different things. One is a traveller saying "I went". Another is a geographer describing a road that others used. A careful reader asks which it is, and which source stands behind each line.
 
-          The dots come from recorded places. No coastline or border is drawn. The sketch also mixes places from different times, so it is not a picture of one year.
+          The dots come from recorded places. No coastline or border is drawn. Where the old city of Ghana stood is uncertain, so its dot shows no exact place. The sketch also mixes places from different times, so it is not a picture of one year.
       - type: more
         title: Where this comes from
         text: "The dots and lines rest on the Islam Museum records, which cite Arabic works that the school did not open."
@@ -84,7 +84,7 @@ steps:
           - { id: i1, text: "Sijilmasa to Walata", category: solid, feedback: "The sketch marks it as a journey a report names: Ibn Battuta's." }
           - { id: i2, text: "Timbuktu to Gao", category: solid, feedback: "Ibn Battuta says he went down the Niger from Timbuktu." }
           - { id: i3, text: "Walata to Timbuktu", category: dashed, feedback: "No report is shown for this pair here." }
-          - { id: i4, text: "Sijilmasa to Ghana", category: solid, feedback: "Yaqut places Sijilmasa on the road of those bound for Ghana." }
+          - { id: i4, text: "Sijilmasa to Ghana", category: solid, feedback: "Yaqut places Sijilmasa on the road of those bound for Ghana. Ghana's place on the sketch is uncertain." }
         hint: "Find each pair of dots and look at the style of the line."
 
   - id: repair

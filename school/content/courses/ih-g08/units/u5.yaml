@@ -21,9 +21,9 @@ handout:
   needs: Paper and a pen.
 investigation:
   id: ih-g08.u5.inv
-  title: A diary with two columns
+  title: An account with two columns
   minutes: 20
-  brief: "Make a two-column diary page from Ibn Battuta's report, marking what he reports and what he judges, with his name on it."
+  brief: "Make a two-column notes page from Ibn Battuta's report, marking what he reports and what he judges, with his name on it."
   steps:
     - id: date
       title: Date the page
@@ -61,9 +61,9 @@ investigation:
           items:
             - { id: meal, text: "The sultan gave a memorial meal.", category: saw, feedback: "An event he reports." }
             - { id: millet, text: "Millet with honey and milk was served.", category: saw, feedback: "It tells what was served." }
-            - { id: meagre, text: "The hospitality was meagre.", category: judged, feedback: "'Meagre' is his view." }
-            - { id: miser, text: "The sultan was a miser.", category: judged, feedback: "A view about a person." }
-            - { id: good, text: "The judge was a good man.", category: judged, feedback: "Praise is a view too." }
+            - { id: meagre, text: "Ibn Battuta judged the hospitality meagre.", category: judged, feedback: "'Meagre' is his view." }
+            - { id: miser, text: "Ibn Battuta called the sultan a miser.", category: judged, feedback: "A view about a person." }
+            - { id: good, text: "Ibn Battuta called the judge a good man.", category: judged, feedback: "Praise is a view too." }
           hint: "Praise can be a judgement just as blame can."
     - id: write
       title: Write the page
@@ -72,12 +72,12 @@ investigation:
         - type: teachback
           id: page
           prompt: "Write three sentences: one event, one judgement, and one thing the report cannot tell."
-          model: "Ibn Battuta says the sultan gave a memorial meal. He judged the sultan a miser. This report does not give us the sultan's own account of his gifts."
+          model: "Ibn Battuta says the sultan gave a memorial meal. Ibn Battuta judged the sultan a miser. This report does not give us the sultan's own account of his gifts."
           criteria:
             - "An event is given with Ibn Battuta's name."
             - "A judgement is marked as his."
             - "A gap is named without inventing what would fill it."
-  product: "A two-column diary page with a note on what is missing."
+  product: "A two-column notes page with a note on what is missing."
   self_check:
     - "My page names who is reporting."
     - "Praise and blame both sit in the Judged column."
@@ -165,9 +165,9 @@ checks:
         options:
           - { id: a, text: "753 AH", correct: true, feedback: "Yes. It is 1352 CE." }
           - { id: b, text: "703 AH", feedback: "That is the year he was born." }
-          - { id: c, text: "756 AH", feedback: "That is when the writing of his book was finished." }
-        unsure: "Think of the three years: birth, journey, book."
-        hint: "It comes after he was born and before his book was finished."
+          - { id: c, text: "756 AH", feedback: "That is about when his telling of the travels was finished." }
+        unsure: "Think of the three years: birth, journey, telling."
+        hint: "It comes after he was born and before he finished telling his travels."
       - id: ih-g08.u5.cb.2
         goal: ih-g08.u5.o4
         kind: meaning
@@ -220,4 +220,4 @@ checks:
         unsure: "Would the people of the valley call it strange?"
         hint: "Ask who the word 'strange' belongs to."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

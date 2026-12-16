@@ -9,7 +9,7 @@ outcome:
   can: compare two short descriptions, keeping what was seen apart from what was judged and what is not said
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: observe, term: observation, plain: "something a person could see or find out, such as what a house is made of" }
   - { id: judge, term: judgement, plain: "what someone thinks of a thing or a person, such as good or honest" }
@@ -43,9 +43,9 @@ steps:
         text: |
           These notes come from Samuel Lee's translation of Ibn Battuta.
 
-          **Mombasa.** He says it is a large island with bananas, lemons and citrons, and a sweet fruit with a stone, called jammoon. No grain grows there, so it is brought from other places. He says most people are religious and honest, and follow the Shafi'i school of Islamic law. He stayed one night.
+          **Mombasa.** He says it is a large island with bananas, lemons and citrons, and a sweet fruit with a stone, which Lee spells jammoon. No grain grows there, so it is brought from other places. He says most people are religious and honest, and follow the Shafi'i school of Islamic law. He stayed one night.
 
-          **Kilwa.** He calls it a large city with wooden houses. He says most of its people follow the Shafi'i school and are religious and peaceful. Its king, Abu al-Muzaffar Hasan, gave much in alms. He says that in those lands the greatest gift was ivory, and that gold was seldom given. He does not say how long he stayed.
+          **Kilwa.** He calls it a large city with wooden houses. He says most of its people follow the Shafi'i school and are religious and peaceful. Its king, Abu al-Muzaffar Hasan, gave much in alms. He also reports that this king won great victories over neighbouring peoples, whose side is not told. He says that in those lands the greatest gift was ivory, and that gold was seldom given. He does not say how long he stayed.
       - type: gloss
         term: compare
       - type: gloss

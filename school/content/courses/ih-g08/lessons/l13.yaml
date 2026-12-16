@@ -9,7 +9,7 @@ outcome:
   can: put what Ibn Khaldun reports about the beginning of Mali in order and say whose report it is
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: kingdom, term: kingdom, plain: "a land ruled by a king" }
   - { id: report, term: report, plain: "what a person says or writes happened, which may or may not be something they saw" }
@@ -43,15 +43,15 @@ steps:
     blocks:
       - type: text
         text: |
-          Ibn Khaldun was a historian who wrote about the kingdoms of West Africa. The museum's records cite his book. The school did not open it, so these are the museum's records of what he says.
+          Ibn Khaldun was a historian who wrote about West African kingdoms. The school did not open his book; this is what the museum's records say he reports.
 
-          Here is the story in his account. An older *kingdom*, Ghana, grew weak. A people called the Susu overpowered it. Then a leader named Mari Jata took power from the Susu. He took all that they held of the old Ghana lands. This was the start of Mali.
+          Here is the story in his account. An older *kingdom*, Ghana, grew weak. A people called the Susu overpowered it. Then a leader named Mari Jata took power from the Susu. He took all they had held of Ghana's lands. So Mali began.
 
-          The museum's records give the year as *about* 632 AH, about 1235 CE. That is a converted and approximate year.
+          The museum's records give *about* 632 AH for this, and about 633 AH for Ghana's end. In CE that is about 1235: a date worked out by later reckoning, not written down by a witness. The two AH years show it is approximate.
 
-          Later, in the eighth century AH (mostly the 1300s CE), Mali reached its height. Its rule stretched from the sources of the river Niger to the ocean. Ibn Khaldun calls it the greatest Muslim kingdom of that part of West Africa.
+          Later, in the eighth century AH (mostly the 1300s CE), Mali reached its height. Its rule stretched from the sources of the river Niger to the ocean. He calls it the greatest Muslim kingdom in that part of West Africa.
 
-          His account, as the records give it, does not record how the kingdom ended.
+          The records' version of his account does not say how Mali ended.
       - type: gloss
         term: kingdom
       - type: gloss
@@ -96,7 +96,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Someone might say, "Mali began in 1235. That is a fact." The year is a useful one. But it comes from one historian's account, turned into a CE year. So say, "According to Ibn Khaldun, about 1235 CE."
+          Someone might say, "Mali began in 1235. That is a fact." The year is a useful one. But the events come from one historian's account, and the year is a later reckoning. So say, "According to Ibn Khaldun, about 1235 CE."
       - type: choice
         id: say
         evidence: guided
@@ -134,7 +134,7 @@ steps:
 
 recall:
   - { id: ih-g08.u4.l13.r1, q: "In Ibn Khaldun's account, from whom did Mari Jata take power?", a: "From the Susu, who had overpowered Ghana." }
-  - { id: ih-g08.u4.l13.r2, q: "Why do we write \"about 1235 CE\" for the start of Mali?", a: "It is an approximate year, turned from an AH year, so it may be off by a little." }
+  - { id: ih-g08.u4.l13.r2, q: "Why do we write \"about 1235 CE\" for the start of Mali?", a: "It is an approximate date worked out by later reckoning, not a year a witness wrote down. The AH years 632 and 633 show this." }
 
 paper:
   title: Without a screen

@@ -9,7 +9,7 @@ lessons: [ih-g08.u3.l9, ih-g08.u3.l10, ih-g08.u3.l11, ih-g08.u3.l12]
 likely_error: "Reading a wonder story as a measurement."
 repair: "Say who tells it and how they could know. A story about a great gold lump tells what a writer related. It is not a weighing that anyone here has checked."
 summary_points:
-  - "Al-Idrisi describes Ghana as two cities on the two banks of a river, large and busy with traders, with Muslim people and a palace for the king."
+  - "Al-Idrisi describes Ghana as two cities on the two banks of a river, large and busy with traders, with Muslim people and a palace. Two accounts cannot show how everyone lived or worshipped."
   - "Ibn Khaldun, writing much later, calls Ghana the greatest kingdom of the Sudan in old times and tells how the Susu, then Mali, took over."
   - "Two books can tell different parts of a story. Report both, say who says what, and do not choose a winner just because they differ."
   - "Words like about and derived warn that a date is near or worked out. Keep the warning when you copy the date."
@@ -36,7 +36,7 @@ investigation:
           clues:
             - { id: idrisi, label: "Note A · al-Idrisi", reveal: "Ghana is two cities on the two banks of a sweet-water river. The king's palace on the bank was built in AH 510." }
             - { id: gold, label: "Note B · al-Idrisi", reveal: "He relates that the king had a natural lump of gold of thirty ratls and tied his horse to it." }
-            - { id: khaldun, label: "Note C · Ibn Khaldun", reveal: "The kingdom grew weak, and the Susu, then the people of Mali, took over. The museum's record works this out as about 1235 CE, derived." }
+            - { id: khaldun, label: "Note C · Ibn Khaldun", reveal: "The kingdom grew weak, and the Susu, then the people of Mali, took over. The museum's record gives about 1235 CE, derived: worked out by later reckoning, not written down by a witness." }
             - { id: later, label: "Note D · time of writing", reveal: "Ibn Khaldun tells of an event of AH 762 (1360 or 1361 CE), so he wrote after that year." }
     - id: judge
       title: What kind of note?
@@ -174,7 +174,7 @@ checks:
         options:
           - { id: susu, text: "The Susu, and then the people of Mali.", correct: true, feedback: "Yes. Lesson 10 gives this order." }
           - { id: fez, text: "The rulers of the city of Fez.", feedback: "Fez appears in the lesson for an embassy, not as the taker of Ghana." }
-          - { id: salih, text: "The family called the Banu Salih.", feedback: "Ibn Khaldun says this family held Ghana. That is a different report from who took over later." }
+          - { id: salih, text: "The family called the Banu Salih.", feedback: "Ibn Khaldun passes on a tradition that this family held Ghana. That is not who took over later." }
         unsure: "Which people does the lesson name after the kingdom grew weak?"
         hint: "Think of what came after the weakness."
       - id: ih-g08.u3.cb.2
@@ -227,4 +227,4 @@ checks:
         unsure: "Who says it, and did anyone measure?"
         hint: "Think about what kind of sentence this is."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

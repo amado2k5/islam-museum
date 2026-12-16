@@ -9,7 +9,7 @@ outcome:
   can: explain what Ibn Battuta says about salt, and mark which part is your own inference
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: mithqal, term: mithqal, plain: "a weight used for gold; the account counts prices in it" }
   - { id: money, term: money, plain: "something people accept in exchange for other things" }
@@ -84,17 +84,19 @@ steps:
       - type: sort
         id: said
         evidence: guided
-        prompt: Is each sentence in the account, or worked out by a reader?
+        prompt: "Does the account say it, can a reader reasonably infer it, or is it not supported?"
         categories:
           - { id: says, label: "Ibn Battuta says it" }
-          - { id: worked, label: "A reader worked it out" }
+          - { id: infer, label: "A reasonable inference" }
+          - { id: no, label: "Not supported" }
         items:
           - { id: a, text: "The mosque at Taghaza is built of blocks of salt.", category: says, feedback: "This is in his description of the village." }
           - { id: b, text: "A load of salt sells at Walata for eight to ten mithqals.", category: says, feedback: "He gives this price." }
-          - { id: c, text: "Merchants must have become rich by carrying salt south.", category: worked, feedback: "A higher price is not proof of profit. The account here gives no costs." }
+          - { id: c, text: "Merchants must have become rich by carrying salt south.", category: no, feedback: "A higher price is not proof of profit. The account here gives no costs." }
           - { id: d, text: "People used salt as money.", category: says, feedback: "He says they use it as others use gold and silver." }
-          - { id: e, text: "Salt was more precious than gold.", category: worked, feedback: "He compares how salt is used with how gold is used. He does not say it was worth more." }
-        hint: "Point to the sentence in the reading. If you cannot, someone worked it out."
+          - { id: e, text: "Salt was more precious than gold.", category: no, feedback: "He compares how salt is used with how gold is used. He does not say it was worth more." }
+          - { id: f, text: "Someone carried salt from Taghaza to Walata.", category: infer, feedback: "He does not say this in these words here. It follows from salt of Taghaza being sold at Walata." }
+        hint: "Point to the sentence in the reading. If you cannot, ask whether the clues give good reason for it."
 
   - id: repair
     title: Repair a big claim
@@ -158,4 +160,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make two columns: "He says" and "I work out". Put these in: "Houses of salt blocks." "Higher price in the city of Mali." "Carrying farther raised the price." "Salt used as money." Check: only the third is your own inference.
+    Make two columns: "He says" and "I infer". Head a third column "Not supported". Put these in: "Houses of salt blocks." "Higher price in the city of Mali." "Carrying farther may have raised the price." "Salt used as money." "Salt was worth more than gold." Check: the third is a reasonable inference and the last is not supported.

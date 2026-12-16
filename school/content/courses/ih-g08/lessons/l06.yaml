@@ -9,7 +9,7 @@ outcome:
   can: put the places of Ibn Battuta's crossing in order, using clues from his account
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: account, term: account, plain: "someone's telling of what happened or what they saw" }
   - { id: guide, term: guide, plain: "a person who knows the way and leads others along it" }
@@ -56,7 +56,7 @@ steps:
         text: |
           Ibn Battuta says he left Sijilmasa on the first day of the month of Muharram, 753 AH (about 1352 CE). His caravan included merchants of Sijilmasa. Its leader was Abu Muhammad Yandakan of the Massufa.
 
-          After twenty-five days they reached Taghaza, a village where salt was dug. Then came a desert of ten days with almost no water. He reached Walata two full months after leaving Sijilmasa. He calls it the first district of the Sudan, the lands south of the desert. The ruler's *deputy* there was called the farba.
+          After twenty-five days they reached Taghaza, a village where salt was dug. Then came ten days of desert with almost no water. Those ten days were one part of the way, not the whole crossing. He reached Walata two full months after leaving Sijilmasa. He calls it the first district of the Sudan, the lands south of the desert. The ruler's *deputy* there was called the farba.
 
           He stayed at Walata about fifty days. Then he hired a Massufa *guide* and set out for Mali with three companions. Ten days from Walata he reached a village called Zaghari, where merchants lived. Later he came to a great river, and then to the city of Mali.
       - type: text
@@ -76,7 +76,7 @@ steps:
           - { label: Decide, text: "Taghaza came first." }
       - type: figure
         asset: ih-g08-map-desert
-        caption: "The solid line from Sijilmasa to Walata joins two places on this journey. It is not the road taken."
+        caption: "The solid line from Sijilmasa to Walata joins two places on this journey. It is not the road taken. The place of Ghana's dot is uncertain."
 
   - id: try
     title: Put the stops in order
@@ -115,7 +115,7 @@ steps:
             feedback: "Read the second paragraph again. It says almost no water."
           - id: days
             text: The desert took two months to cross, not ten days.
-            feedback: "Two months is the whole time from Sijilmasa to Walata. The desert with little water was ten days."
+            feedback: "Two months is the whole time from Sijilmasa to Walata. The ten days with little water were only one part of the way."
         unsure: "Which words in the pupil's sentence can you find in the reading?"
         hint: "Check the sentence one part at a time."
 

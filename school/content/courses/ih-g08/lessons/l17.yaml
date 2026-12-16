@@ -9,7 +9,7 @@ outcome:
   can: date Ibn Battuta's visit to Mali and name his route from his report
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: caravan, term: caravan, plain: "a group that travels together, often with animals carrying goods" }
   - { id: ah, term: AH, plain: "a year counted in the Muslim calendar, which starts from the Hijrah" }
@@ -61,12 +61,12 @@ steps:
         asset: ih-g08-map-desert
       - type: text
         text: |
-          *Why* did he go? The museum's record, following a modern reference work, says he went at a sultan's command. It gives no more about his reasons.
+          *Why* did he go? The sources used here do not settle why he went to Mali.
       - type: gloss
         term: dictate
       - type: text
         text: |
-          Back in Fez, the sultan Abu Inan ordered him to *dictate* his travels. A writer, Ibn Juzayy, put them into a book, finished in 756 AH.
+          Back in Fez, the sultan Abu Inan ordered him to *dictate* his travels. His telling was finished around 756 AH. A writer, Ibn Juzayy, then set it out as a book.
       - type: example
         title: A worked example
         setup: "A claim for a label: \"Ibn Battuta was in Walata in 753 AH.\""
@@ -100,7 +100,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A likely mistake is to write, "Ibn Battuta went to Mali to study its people." The record used here does not say that. If you do not know a reason, say what the record does say and stop.
+          A likely mistake is to write, "Ibn Battuta went to Mali to study its people." The sources used here do not show that. If you do not know a reason, say that it is not settled and stop.
 
   - id: transfer
     title: Try a new traveller
@@ -134,7 +134,7 @@ steps:
 
 recall:
   - { id: ih-g08.u5.l17.r1, q: "In which year, AH, does Ibn Battuta say he set out from Sijilmasa for Mali?", a: "753 AH (1352 CE). He left the city of Mali in 754 AH." }
-  - { id: ih-g08.u5.l17.r2, q: "What does the museum's record say about why he went?", a: "It says he went at a sultan's command, following a modern reference work, and gives no more about his reasons." }
+  - { id: ih-g08.u5.l17.r2, q: "Do the sources used here tell us why he went to Mali?", a: "No. They do not settle why, so a careful label does not give a reason." }
 
 paper:
   title: Without a screen

@@ -9,7 +9,7 @@ outcome:
   can: say what is reported about Sijilmasa and its roads, and keep each claim with its writer
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: caravan, term: caravan, plain: "a group of travellers who cross together, with animals carrying goods" }
   - { id: stage, term: stage, plain: "one leg of a journey, from one stopping place to the next" }
@@ -75,7 +75,7 @@ steps:
           - { label: What is missing, text: "Neither part says how long the journey to Ghana took. Do not add a number." }
       - type: figure
         asset: ih-g08-map-desert
-        caption: "Find Sijilmasa. A line joins places. It is not the road taken."
+        caption: "Find Sijilmasa. A line joins places. It is not the road taken. The place of Ghana's dot is uncertain."
       - type: text
         text: |
           On this map, a solid line stands for a road or journey that a source names. A geographer describing a road is not the same as one traveller saying they took it. A dashed line marks a link with no direct journey named here.

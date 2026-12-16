@@ -9,7 +9,7 @@ outcome:
   can: read a date marked about or derived and say how sure it is
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: about, term: about, plain: "close to this year, not exactly" }
   - { id: derived, term: derived, plain: "worked out from something else, such as another calendar" }
@@ -46,7 +46,7 @@ steps:
           A writer may state a year. Al-Idrisi gives AH 510 for the palace of Ghana's king. Changing it to 1116 or 1117 CE is working it out.
       - type: text
         text: |
-          The museum's record puts the end of Ghana's rule about 1235 CE, about AH 633, and marks it derived. The record for Mali says Mari Jata took over about AH 632, also derived. These two records tell of the same change and give neighbouring years. That is why the word about matters.
+          The museum's record puts the end of Ghana's rule about 1235 CE, about AH 633, and marks it derived. It is an approximate date worked out by later reckoning, not a year a witness wrote down. The record for Mali says Mari Jata took over about AH 632, also derived. These two records tell of the same change and give neighbouring years. That is why the word about matters.
 
           For Ghana's start, the record gives only about 300 CE, to the century. It says more evidence is needed. That is a rough estimate.
       - type: text

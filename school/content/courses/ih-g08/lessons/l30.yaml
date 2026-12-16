@@ -9,9 +9,9 @@ outcome:
   can: say what a travel time with a condition tells and what it does not tell
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
-  - { id: condition, term: condition, plain: "something that has to be so for the rest of a sentence to hold" }
+  - { id: condition, term: condition, plain: "a circumstance under which a statement applies" }
   - { id: fair-wind, term: fair wind, plain: "a wind that helps a ship go the way it wants" }
 sources: ["w:lee-ibn-battuta-1829", "w:museum-records"]
 
@@ -28,11 +28,11 @@ steps:
         evidence: predict
         prompt: What do you think those four words change?
         options:
-          - { id: depends, text: "The month depends on having a helpful wind.", correct: true, feedback: "Yes. The time comes with a condition. Read on to see what else is left open." }
+          - { id: depends, text: "The month is given for a crossing with a helpful wind.", correct: true, feedback: "Yes. The time comes with a condition. Read on to see what else is left open." }
           - { id: nothing, text: "Nothing. They are only decoration in the sentence.", feedback: "Try reading the sentence with and without them. One version promises more than the other." }
           - { id: season, text: "They tell us the month of the year when ships left.", feedback: "The words speak of the wind. They name no month." }
         unsure: "Say the sentence aloud with the four words, then without them."
-        hint: "Ask what must happen for the number to be true."
+        hint: "Ask when the number is said to apply."
 
   - id: read
     title: Read the condition
@@ -46,7 +46,7 @@ steps:
         text: |
           In Samuel Lee's translation, Ibn Battuta says that people carry horses from Zafar to India, and that when the wind is fair they reach the Indian shores in a full month.
 
-          This tells us that the wind mattered for this crossing, and it gives a time for a good crossing. He does not say how long it took with a poor wind. He does not say which month or season ships left. He does not name the Indian port, or the line a ship followed.
+          This gives a time for a crossing with a fair wind. It says nothing about other winds. He does not say which month or season ships left. He does not name the Indian port, or the line a ship followed.
       - type: text
         text: |
           He is also speaking about what people there do. The sentence does not say that he made this crossing from Zafar himself.
@@ -107,7 +107,7 @@ steps:
           - { id: cond, text: "Yaqut gives seven days from Siraf to Basra in fine weather.", correct: true, feedback: "Yes. It names the writer, the two places, the time and the condition." }
           - { id: always, text: "Ships from Siraf reached Basra in seven days all year round.", feedback: "The condition has gone. Fine weather is part of the statement." }
           - { id: bad, text: "In bad weather the journey took fourteen days.", feedback: "No number is given for bad weather. Doubling it is a guess." }
-        unsure: "What has to be so for the seven days to hold?"
+        unsure: "When are the seven days said to apply?"
         hint: "Check each sentence for something added and something lost."
         retry:
           prompt: "Another one. A note says, 'The walk takes one hour if the path is dry.' It has rained all night. What can you say?"

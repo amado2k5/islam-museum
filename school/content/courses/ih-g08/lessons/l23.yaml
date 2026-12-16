@@ -9,7 +9,7 @@ outcome:
   can: report what the records say Askia Muhammad did for scholars and schools, without saying learning began with him
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: reign, term: reign, plain: "the years when a person rules" }
   - { id: patron, term: patron, plain: "someone who supports people such as scholars or builders" }
@@ -38,7 +38,7 @@ steps:
     blocks:
       - type: text
         text: |
-          *Before.* Records say the Djinguereber mosque was built about 1327 and the Sankore mosque was raised about 730 AH (about 1330 CE), when the city belonged to Mali. A later history calls Sankore one of the great schools of learning of the region.
+          *Before.* The museum's record dates the Djinguereber mosque to about 1327. A modern history says the Sankore mosque was raised about 730 AH (about 1330 CE), and calls it one of the great schools of learning. A building date does not show when teaching began. But the record also speaks of scholars in the city under Sonni Ali, before 1493.
 
           *During.* Askia Muhammad began to *reign* in 1493, after defeating Sonni Ali's son, and ruled until 1528. The museum's record, using encyclopaedia articles, says he allied himself with the scholars of Timbuktu, founded schools, and that his reign opened a golden age of Muslim scholarship there.
       - type: gloss
@@ -64,8 +64,8 @@ steps:
         setup: "Repair the sentence \"He built the first school in Timbuktu.\""
         moves:
           - { label: Test, text: "The record says he founded schools. It does not say his was the first." }
-          - { label: Earlier sign, text: "A later history calls Sankore, raised about 1330, a great school of learning." }
-          - { label: Repair, text: "\"He founded schools in a region where learning already had a home.\"" }
+          - { label: Earlier sign, text: "The city already had scholars under Sonni Ali." }
+          - { label: Repair, text: "\"He founded schools in a city that already had scholars.\"" }
   - id: try
     title: Before or during
     minutes: 4
@@ -78,7 +78,7 @@ steps:
           - { id: before, label: Before 1493 }
           - { id: during, label: In his reign }
         items:
-          - { id: a, text: "The Sankore mosque is raised.", category: before, feedback: "The record dates it to about 1330." }
+          - { id: a, text: "The Sankore mosque is raised.", category: before, feedback: "A modern history dates it to about 1330." }
           - { id: b, text: "He founds schools.", category: during, feedback: "The record names this as part of his reign." }
           - { id: c, text: "The Djinguereber mosque is built.", category: before, feedback: "The record dates it to about 1327." }
           - { id: d, text: "His pilgrimage to Makkah.", category: during, feedback: "Both dates given, 1496 and 1497 to 1498, fall inside 1493 to 1528." }
@@ -105,7 +105,7 @@ steps:
             - { id: replaced, text: "The mayor's new bridge ended the use of the old one.", feedback: "The record says the old one was still in use." }
 recall:
   - { id: ih-g08.u6.l23.r1, q: "What do the records say Askia Muhammad did for learning in Timbuktu?", a: "He allied himself with its scholars and founded schools. His reign is said to have opened a golden age of Muslim scholarship." }
-  - { id: ih-g08.u6.l23.r2, q: "Why is it wrong to say learning in Timbuktu began with him?", a: "The records speak of the Sankore mosque, and of its great school of learning, from the time of Mali, before 1493." }
+  - { id: ih-g08.u6.l23.r2, q: "Why is it wrong to say learning in Timbuktu began with him?", a: "The city already had scholars under Sonni Ali, before 1493. A modern history also calls Sankore, a mosque it dates to about 1330, a great school." }
 paper:
   title: Without a screen
   text: |

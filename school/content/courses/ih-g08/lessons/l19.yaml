@@ -9,7 +9,7 @@ outcome:
   can: separate a traveller's opinion from what he reports happening
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: opinion, term: opinion, plain: "what someone thinks about a thing, which others may see differently" }
   - { id: custom, term: custom, plain: "the usual way people in a place do something" }
@@ -51,17 +51,19 @@ steps:
         term: opinion
       - type: text
         text: |
-          He also did not approve of some customs of the Massufa at Walata. Women and men who were not relatives spent friendly time together. He judged this by the custom of his own land. He was surprised too that only a sister's sons inherited.
+          He also did not approve of some customs of the Massufa at Walata. Women and men who were not relatives spent friendly time together. He judged this by the custom of his own land. He was surprised too that only a sister's sons inherited. This is his report of a local custom, not a statement of the Islamic law of inheritance.
       - type: gloss
         term: custom
       - type: text
         text: |
           Why be careful? A visitor compares a new place with home. In the same report he says these people kept the prayers and studied. His dislike is one view from one journey. It does not tell us what is right for them, and it is no reason to look down on anyone.
-
-          The museum's record also says that material quoted by the historian Ibn Khaldun calls Mansa Sulayman's rule firm and says the kingdom grew wider. That is a different kind of statement from "a miser". The two do not cancel each other.
+      - type: more
+        title: Another kind of statement
+        text: "The museum's record also says that material quoted by the historian Ibn Khaldun calls Mansa Sulayman's rule firm and says the kingdom grew wider. That is a different kind of statement from calling him a miser. The two do not cancel each other."
+        source: w:museum-records
       - type: example
         title: A worked example
-        setup: "Split this: the sultan's meal was in memory of another ruler, and the sultan was a miser."
+        setup: "Split this: the sultan's meal was in memory of another ruler, and Ibn Battuta called the sultan a miser."
         moves:
           - { label: Reported event, text: "Ibn Battuta says Mansa Sulayman gave a meal in memory of the Marinid sultan Abu al-Hasan." }
           - { label: Judgement, text: "Ibn Battuta calls Mansa Sulayman a miser." }
@@ -82,9 +84,9 @@ steps:
           - { id: judged, label: "He judges it" }
         items:
           - { id: millet, text: "The reception was crushed millet with honey and milk.", category: happened, feedback: "This tells what was served." }
-          - { id: meagre, text: "The hospitality was meagre.", category: judged, feedback: "'Meagre' says what he thought of it." }
+          - { id: meagre, text: "Ibn Battuta judged the hospitality meagre.", category: judged, feedback: "'Meagre' says what he thought of it." }
           - { id: meal, text: "The sultan gave a memorial meal.", category: happened, feedback: "This is an event." }
-          - { id: miser, text: "The sultan was a miser.", category: judged, feedback: "This is his view of the man." }
+          - { id: miser, text: "Ibn Battuta called the sultan a miser.", category: judged, feedback: "This is his view of the man." }
         hint: "Could someone at the same place see it differently?"
 
   - id: transfer
@@ -119,7 +121,7 @@ steps:
       - type: safety
         title: Views about people
         text: |
-          Calling a whole group of people bad because of one report can hurt others. If someone is being picked on for where they come from or how they live, tell a trusted adult.
+          Calling a whole group of people bad because of one report can hurt others. If someone is being picked on for where they come from or how they live: Tell a trusted adult. If they do not help, or are part of the problem, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
 recall:
   - { id: ih-g08.u5.l19.r1, q: "Give one thing Ibn Battuta disliked, and mark it as his view.", a: "For example: he says the hospitality at Walata was meagre, or he calls Mansa Sulayman a miser. These are his judgements." }
@@ -128,4 +130,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Fold a page into two columns, "Saw" and "Judged". Place these: crushed millet was served; the meal was meagre; the sultan gave a memorial meal; the sultan was a miser. Write "Ibn Battuta says" at the top of the page. The answers are on the answer page for this lesson.
+    Fold a page into two columns, "Saw" and "Judged". Place these: crushed millet was served; Ibn Battuta judged the meal meagre; the sultan gave a memorial meal; Ibn Battuta called the sultan a miser. Write "Ibn Battuta says" at the top of the page. The answers are on the answer page for this lesson.

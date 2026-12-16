@@ -9,7 +9,7 @@ outcome:
   can: name ports on a sea journey and say what an account reports about each
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: port, term: port, plain: "a town where ships stop to load, unload or shelter" }
   - { id: link, term: link, plain: "a connection between two places, such as a journey or goods that moved" }
@@ -46,7 +46,7 @@ steps:
         text: |
           Ibn Battuta was a traveller from Tangier. Samuel Lee's English translation of his travels, printed in 1829, places this sea journey after 1328 CE (729 AH).
 
-          Ibn Battuta says Aden stands on the shore, with no seed, water or tree. People keep rain water in tanks. Vessels from India arrive there from time to time. He sailed from Aden to Zayla in four days, and from Zayla to Mogadishu in fifteen. Later he sailed to Mombasa and Kilwa, and then to Zafar.
+          Ibn Battuta says Aden stands on the shore, with no seed, water or tree. People keep rain water in tanks. Vessels from India arrive there from time to time. He sailed from Aden to Zayla in four days, and from Zayla to Mogadishu in fifteen. Later he sailed to Mombasa and Kilwa. The translation names Zafar next. His travels were in stages, so do not read this as one voyage.
       - type: text
         text: |
           The museum's records cite a geography dictionary by Yaqut. There Aden is a harbour for boats where merchants gather, a trading town with no water or pasture of its own.
@@ -72,7 +72,7 @@ steps:
       - type: order
         id: stops
         evidence: guided
-        prompt: Put these stops in the order Ibn Battuta reached them on this journey.
+        prompt: Put these stops in the order the translation names them.
         items:
           - { id: aden, text: "Aden" }
           - { id: zayla, text: "Zayla" }
@@ -81,7 +81,7 @@ steps:
           - { id: zafar, text: "Zafar" }
         orders:
           - [aden, zayla, mog, momb, zafar]
-        why: "He sailed from Aden to Zayla, then to Mogadishu, later to Mombasa and Kilwa, and then to Zafar."
+        why: "He sailed from Aden to Zayla, then to Mogadishu, and later to Mombasa and Kilwa. The translation names Zafar after these. His travels were in stages."
         hint: "Read the second paragraph about him again and follow the word then."
         unsure: "Start with the town that has rain tanks."
 
@@ -91,7 +91,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Ibn Battuta says Zafar stands on the shore of the Indian sea, and that people there carry horses to India. He calls it the farthest city of Yemen.
+          Ibn Battuta says Zafar stands on the shore of the Indian sea, and that people there carry horses to India. He calls it the farthest city of Yemen. It was an old city on the south coast of Arabia, which writers then counted with Yemen.
       - type: choice
         id: claim
         evidence: independent
@@ -116,10 +116,10 @@ recall:
 explore:
   - title: A later fleet
     text: |
-      A museum record, citing Britannica, says a Chinese fleet under Zheng He left China in 1413. Part of it visited Aden and a place the record calls Dhofar, and the fleet called at towns on the east coast of Africa. This is a different witness, many years after Ibn Battuta. It does not prove what he saw. It does show that these coasts were still reached from far away.
+      This is a later, separate account from 1413. The course does not use it elsewhere, and the school has not checked it. A museum record, citing Britannica, says a Chinese fleet under Zheng He left China in 1413. Part of it visited Aden and a place the record calls Dhofar, and the fleet called at towns on the east coast of Africa. It is a different witness, many years after Ibn Battuta. It does not prove what he saw. It does show that these coasts were still reached from far away.
     source: "w:museum-records"
 
 paper:
   title: Without a screen
   text: |
-    Write Aden, Zayla, Mogadishu, Mombasa and Zafar on five slips. Lay them in the order Ibn Battuta reached them. Under each slip, write one thing he or another writer reports about that port, or write "nothing given here".
+    Write Aden, Zayla, Mogadishu, Mombasa and Zafar on five slips. Lay them in the order the translation names them. Under each slip, write one thing he or another writer reports about that port, or write "nothing given here".

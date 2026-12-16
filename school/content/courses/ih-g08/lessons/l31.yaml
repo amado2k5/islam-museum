@@ -9,7 +9,7 @@ outcome:
   can: mark each link of a route as documented or only possible, and give the reason
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: documented, term: documented, plain: "named by a source you can point to" }
   - { id: possible, term: possible, plain: "could have happened, but no source you have says it did" }
@@ -54,7 +54,7 @@ steps:
         term: link
       - type: text
         text: |
-          In Lee's translation, Ibn Battuta says he sailed from Aden to Zayla and from Zayla to Mogadishu. Those two links are *documented* as his journeys. He went on to Mombasa, to Kilwa and to Zafar.
+          In Lee's translation, Ibn Battuta says he sailed from Aden to Zayla and from Zayla to Mogadishu. Those two links are *documented* as his journeys. He went on to Mombasa and Kilwa. The translation names Zafar next, but his travels were in stages, not one voyage.
 
           No passage used here reports a voyage straight from Aden to Kilwa. That link is only *possible*.
       - type: text
@@ -97,7 +97,7 @@ steps:
           - { id: i3, text: "Aden to Kilwa without a stop", category: pos, feedback: "No passage used here reports it." }
           - { id: i4, text: "Zayla to Mogadishu", category: doc, feedback: "He says he sailed it." }
           - { id: i5, text: "Walata to Zayla overland", category: pos, feedback: "Nothing above reports any journey between these two." }
-        after: "Draw a documented link as a solid line and a possible one dashed, or leave it out."
+        after: "A solid line links by a road or journey a source names; stops between may be left out. Draw a possible link dashed, or leave it out."
         hint: "For each pair, look for a sentence that names the journey."
 
   - id: transfer

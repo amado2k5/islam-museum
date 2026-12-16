@@ -191,16 +191,16 @@ checks:
       - id: ih-g08.u7.cb.3
         goal: ih-g08.u7.o2
         kind: source
-        show: "q:49:6"
-        rationale: "Reading 49:6 and linking it to checking a claim before passing it on, after lesson 26."
+        show: "q:17:36"
+        rationale: "Reading 17:36 and linking it to not adding to what Ibn Battuta reports, after lesson 26."
         type: choice
-        prompt: "A boy who likes starting trouble says a traveller insulted your town. Which statement keeps to what this verse says?"
+        prompt: "A made-up card says that Mogadishu gave every visitor a horse. Nobody can say where this comes from. Which statement keeps to what this verse says?"
         options:
-          - { id: verify, text: "If a wrongdoer brings news, check it, so you do not harm people in ignorance and then regret it.", correct: true, feedback: "Yes. It gives the case, the action and the reason." }
-          - { id: refuse, text: "If a wrongdoer brings news, reject it at once without spending time checking any of it.", feedback: "The verse says to verify it, not to reject it unchecked." }
-          - { id: pass, text: "If a wrongdoer brings news, pass it on so that other people can check it later.", feedback: "The verse asks those who receive it to verify it, to avoid harming people in ignorance." }
-        unsure: "What does the verse say to do with the news, and why?"
-        hint: "Find the action the verse asks for, and then its reason."
+          - { id: hold, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked." }
+          - { id: heard, text: "Follow whatever you have heard, since only what you have seen will be asked about.", feedback: "The verse names hearing together with sight and heart." }
+          - { id: pass, text: "Pass the card on, because whoever wrote it will be the only one asked.", feedback: "The verse speaks to the person who might follow it without knowledge." }
+        unsure: "Read the verse again. What does it say not to follow, and what will be asked about?"
+        hint: "Match each statement with both halves of the verse."
       - id: ih-g08.u7.cb.4
         goal: ih-g08.u7.o4
         kind: apply
@@ -223,10 +223,10 @@ checks:
         type: choice
         prompt: "A made-up traveller spent one night in Ash Town and a month in Pine Town, and wrote one line on each. Which comparison is careful?"
         options:
-          - { id: stay, text: "Note the different lengths of stay, and do not treat the two lines as equally well-informed.", correct: true, feedback: "Yes. A month allows more to be noticed than one night, though neither shows everything." }
+          - { id: stay, text: "Note the different chances to observe, then look at each statement and its evidence.", correct: true, feedback: "Yes. A month gives more chance to observe than one night, but each statement still needs its own check." }
           - { id: equal, text: "Treat both lines as equally full, because each is one line long.", feedback: "The length of a line does not tell you how much the writer had seen." }
           - { id: pine, text: "Accept everything about Pine Town as certain, since a month is long.", feedback: "A longer stay helps, but it still gives one person's view." }
         unsure: "How long was each visit, and what follows from the difference?"
         hint: "Ask what each line rests on."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

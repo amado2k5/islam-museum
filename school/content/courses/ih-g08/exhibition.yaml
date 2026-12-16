@@ -7,7 +7,7 @@ intro: |
   You can work on paper or with the cards on this page. Nobody collects your work. There is nothing to upload and no adult has to mark it.
 steps:
   - title: Choose.
-    text: "Pick one source card, one place card and one case card. About 5 minutes."
+    text: "Pick a source card for the desert route, another for the sea route, one place card for what local evidence shows, and one case card. About 5 minutes."
   - title: List the places.
     text: "For a desert route and a sea route, list the places in order and note who reports each one. About 10 minutes."
   - title: Mark each link.
@@ -44,10 +44,10 @@ example:
   link: "Both a desert journey and a sea journey can rest on one traveller; each link is documented only as far as his report goes."
 models:
   - level: clear
-    label: "Desert: Sijilmasa to Walata, in Ibn Battuta's report. Sea: Zayla to Mogadishu to Mombasa to Kilwa, in his account. Both are solid where he says he went. I do not know the exact roads or sea paths."
+    label: "Desert: Sijilmasa to Walata, in Ibn Battuta's report. Sea: Zayla to Mogadishu to Mombasa to Kilwa, in his account. Both are solid where he says he went. Local evidence: Kilwa has recorded ruins, which show that people built there. I do not know the exact roads or sea paths."
     comment: "Clear. Each link names a source and states a limit."
   - level: strong
-    label: "Desert: Sijilmasa to Walata is solid (Ibn Battuta); Walata to Timbuktu is not named directly here. Sea: Zayla to Kilwa is solid (his account, in an old translation). Local evidence: manuscripts and mosques at Timbuktu, recorded ruins at Kilwa; they show places were used, not who travelled a route. I changed \"he sailed the usual route\" to \"he says he went\", because I have one traveller."
+    label: "Desert: Sijilmasa to Walata is solid (Ibn Battuta); Walata to Timbuktu is not named directly here. Sea: Zayla to Mogadishu, Mogadishu to Mombasa and Mombasa to Kilwa are solid (his account, in an old translation). Local evidence: manuscripts and mosques at Timbuktu, recorded ruins at Kilwa; they show places were used, not who travelled a route. I changed \"he sailed the usual route\" to \"he says he went\", because I have one traveller. A second, separate account of either journey would help."
     comment: "Strong. It separates documented from possible, says what local evidence adds and shows a revision."
 rubric:
   - criterion: Sources
@@ -68,4 +68,4 @@ rubric:
     strong: "I say what further evidence could help."
 paper: "Draw two rows of dots, one for a desert route and one for a sea route. Join them with solid or dashed lines, write the source beside each, and add a line saying what is not known."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

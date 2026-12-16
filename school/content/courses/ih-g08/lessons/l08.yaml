@@ -9,9 +9,9 @@ outcome:
   can: say what the account tells about the people around the crossing, enslaved people included, and what it leaves out
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
-  - { id: enslaved, term: enslaved person, plain: "a person held as property and made to work, without freedom to leave" }
+  - { id: enslaved, term: enslaved person, plain: "a person deprived of freedom and treated as property, or controlled like it, who could be forced to work and otherwise exploited" }
   - { id: partial, term: partial record, plain: "a record that shows some things and leaves out others" }
 sources: ["w:museum-records"]
 
@@ -53,9 +53,9 @@ steps:
         text: |
           Ibn Battuta names people in his crossing of 753 AH (about 1352 CE). There is the caravan's leader, merchants of Sijilmasa, and later a guide and three companions.
 
-          At the salt village of Taghaza he says something else. The only people living there, he says, were *enslaved people* of the Massufa. They dug the salt. They lived on dates and meat that were brought to them.
+          At the salt village of Taghaza he says something else. The only people living there, he says, were *people enslaved* by the Massufa. They dug the salt. They lived on dates and meat that were brought to them.
 
-          This is one short passage from one visitor. It is a *partial record*. In what the museum's record gives, we do not hear their names or words. We do not learn how they came to be there or what happened to them.
+          This is one short passage from one visitor. It is a *partial record*. A short account may mention only those the writer noticed. In what the museum's record gives, we do not hear their names or words. We do not learn how they came to be there or what happened to them.
 
           Their work matters to the story of salt. A price on a distant market rested partly on hard work by people who were not free. The second sentence is this course's own reading, not Ibn Battuta's words.
       - type: more
@@ -67,13 +67,13 @@ steps:
         title: A worked example
         setup: "A sentence says: \"Enslaved people dug salt at Taghaza.\" How far can it go?"
         moves:
-          - { label: Supported, text: "Ibn Battuta says enslaved people of the Massufa dug salt there." }
+          - { label: Supported, text: "Ibn Battuta says people enslaved by the Massufa dug salt there." }
           - { label: Not supported here, text: "Their number, their homes, their names and their feelings." }
           - { label: Fair question, text: "Is there any source that lets them speak? We do not have one here." }
       - type: safety
         title: If this worries you
         text: |
-          Slavery takes away a person's freedom. It is a hard subject. If it upsets you, or if you know of someone who is being forced to work or kept from leaving today, tell a trusted adult. You do not need proof first.
+          Slavery takes away a person's freedom. It is a hard subject. If it upsets you, or if you know of someone being forced to work or kept from leaving today: Tell a trusted adult. If they do not help, or are part of the problem, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
   - id: try
     title: Sort the record
@@ -87,7 +87,7 @@ steps:
           - { id: told, label: "Told" }
           - { id: out, label: "Not told here" }
         items:
-          - { id: a, text: "Enslaved people of the Massufa dug salt at Taghaza.", category: told, feedback: "Ibn Battuta says this." }
+          - { id: a, text: "People enslaved by the Massufa dug salt at Taghaza.", category: told, feedback: "Ibn Battuta says this." }
           - { id: b, text: "What food they lived on.", category: told, feedback: "Dates and meat brought to them." }
           - { id: c, text: "Their names.", category: out, feedback: "No name is given in the reading." }
           - { id: d, text: "How they came to be at Taghaza.", category: out, feedback: "The reading does not say." }
@@ -150,7 +150,7 @@ steps:
             - { id: crew, text: "There were surely twenty sailors and two cooks aboard.", feedback: "Those numbers come from nowhere in the log." }
 
 recall:
-  - { id: ih-g08.u2.l8.r1, q: "Whom does Ibn Battuta describe digging salt at Taghaza?", a: "Enslaved people of the Massufa, who lived on dates and meat brought to them." }
+  - { id: ih-g08.u2.l8.r1, q: "Whom does Ibn Battuta describe digging salt at Taghaza?", a: "People enslaved by the Massufa, who lived on dates and meat brought to them." }
   - { id: ih-g08.u2.l8.r2, q: "What makes this record partial?", a: "It is a short report by a visitor. It gives no names, no words of the enslaved people and no story of how they came there." }
 
 paper:

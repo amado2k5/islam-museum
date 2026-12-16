@@ -9,7 +9,7 @@ outcome:
   can: compare two descriptions of one city, keep what the books say apart from guesses about why, and not pick a winner
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: compare, term: compare, plain: "to set two things side by side and notice what is alike and what differs" }
   - { id: purpose, term: purpose, plain: "what a writer is trying to do with a book" }
@@ -48,8 +48,8 @@ steps:
           - { label: "The city", cells: ["Two cities on the two banks of a sweet-water river", "Two cities on the banks of the river"] }
           - { label: "Size", cells: ["Largest of the lands of the Sudan, most people, widest trade", "Among the largest cities in the world"] }
           - { label: "Religion", cells: ["Its people are Muslims", "Muslim from early times"] }
-          - { label: "Salih", cells: ["The king is said to descend from Salih", "The Banu Salih held Ghana; Ibn Hazm did not mention it"] }
-          - { label: "Only in this one", cells: ["Traders, a palace, gold, the king hearing complaints", "The first Muslim king, and the takeover by the Susu and Mali"] }
+          - { label: "Salih", cells: ["The king is said to descend from Salih", "A tradition he passes on: the Banu Salih held Ghana; Ibn Hazm did not mention it"] }
+          - { label: "Only in this one", cells: ["Traders, a palace, gold, the king hearing complaints", "The takeover by the Susu, then Mali"] }
       - type: text
         text: |
           The two agree on much: two cities by a river, great size, Muslims, a link with Salih. They differ mainly in what they choose to tell.
@@ -85,7 +85,7 @@ steps:
           - { id: guess, label: "A guess" }
         items:
           - { id: palace, text: "Al-Idrisi describes a palace on the river bank.", category: said, feedback: "This is in the report of al-Idrisi." }
-          - { id: king, text: "Ibn Khaldun names Barmandana as the first Muslim king.", category: said, feedback: "This is in the report of Ibn Khaldun." }
+          - { id: king, text: "Ibn Khaldun tells how the Susu, then Mali, took over.", category: said, feedback: "This is in the report of Ibn Khaldun." }
           - { id: care, text: "Al-Idrisi did not care about history.", category: guess, feedback: "What a writer leaves out of one passage does not show what he cared about." }
           - { id: heard, text: "Ibn Khaldun had never heard of the gold.", category: guess, feedback: "Not telling a thing does not show a writer never heard it." }
           - { id: both, text: "Both report that the city stood on river banks.", category: said, feedback: "This is in both reports." }

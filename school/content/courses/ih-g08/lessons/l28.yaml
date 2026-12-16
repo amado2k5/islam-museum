@@ -9,7 +9,7 @@ outcome:
   can: say what a building or ruin could add to a traveller's words, and what it cannot show by itself
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: ruins, term: ruins, plain: "what is left of buildings that have broken down" }
   - { id: local, term: local evidence, plain: "evidence that comes from the place itself, such as something built there" }
@@ -45,7 +45,7 @@ steps:
         term: local
       - type: text
         text: |
-          The museum's record calls Kilwa a Swahili island city off Tanzania. It says that in medieval times it was a centre of the gold trade, and that its ruins are World Heritage. *Ruins* there are a kind of *local evidence*.
+          The museum's record calls Kilwa a Swahili island city off Tanzania. It says that in medieval times it was a centre of the gold trade, and that its ruins are World Heritage. No checked archaeological detail about them is available to the school. *Ruins* there are a kind of *local evidence*.
       - type: gloss
         term: heritage
       - type: text

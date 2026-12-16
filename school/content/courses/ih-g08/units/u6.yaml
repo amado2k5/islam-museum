@@ -10,8 +10,8 @@ likely_error: "Thinking that one old book, or one big number, proves what a whol
 repair: "Say what the thing is first. Then say what it shows. Then say what it cannot show."
 summary_points:
   - "Ibn Battuta places Timbuktu about four miles from the Niger. Why the city grew there is partly our inference."
-  - "Songhay, under Sonni Ali, took Timbuktu in 1468 or 1469: the museum's records differ by a year."
-  - "Askia Muhammad supported scholars and founded schools. The records show that learning was there before his reign."
+  - "Songhay, under Sonni Ali, took Timbuktu in 1468 or 1469. One record's year, 873 AH, covers parts of both."
+  - "Askia Muhammad supported scholars and founded schools. The city already had scholars before his reign."
   - "A catalogue count records listed items. It does not count different works or readers."
 key_visual: ih-g08-u6-dated-records
 handout:
@@ -38,7 +38,7 @@ investigation:
           clues:
             - { id: place, label: Note A, reveal: "Ibn Battuta says the city lay about four miles from the Niger." }
             - { id: rule, label: Note B, reveal: "Songhay under Sonni Ali took the city in 1468 or 1469." }
-            - { id: school, label: Note C, reveal: "The Sankore mosque was raised about 1330, when the city belonged to Mali." }
+            - { id: school, label: Note C, reveal: "A modern history says the Sankore mosque was raised about 1330, when the city belonged to Mali." }
             - { id: book, label: Note D (invented), reveal: "A handwritten book of law. A line at the end names a copyist and the year 880 AH." }
     - id: weigh
       title: Weigh the claims
@@ -109,7 +109,7 @@ checks:
         type: choice
         prompt: "Which sentence matches the museum's records about Songhay and Timbuktu?"
         options:
-          - { id: right, text: "Sonni Ali took the city in 1468 or 1469.", correct: true, feedback: "Yes. The records differ by a year and name the same ruler." }
+          - { id: right, text: "Sonni Ali took the city in 1468 or 1469.", correct: true, feedback: "Yes. The records point to 1468 or 1469 and name the same ruler." }
           - { id: askia, text: "Askia Muhammad first took the city from the Tuareg in 1493.", feedback: "In 1493 Askia Muhammad came to power over Songhay. The city had been taken earlier, by Sonni Ali." }
           - { id: mali, text: "Mali took the city from Songhay in 1469.", feedback: "The change went the other way: Songhay gained it as Mali declined." }
         unsure: "Which ruler came first, Sonni Ali or Askia Muhammad?"
@@ -129,16 +129,16 @@ checks:
       - id: ih-g08.u6.ca.3
         goal: ih-g08.u6.o4
         kind: source
-        show: "q:49:6"
-        rationale: "Using 49:6 for the habit of verifying, applied to the unit's claims about a count. The verse is not about manuscripts."
+        show: "q:17:36"
+        rationale: "Using 17:36 for care about what one knows, applied to an unsure number. The verse is not about manuscripts."
         type: choice
-        prompt: "Read the verse. A wrongdoer brings news that a library holds a million books. What does the verse tell believers to do with such news?"
+        prompt: "Read the verse. A pupil finds a note saying a library holds a million books, but the note does not say who counted. Which choice fits the verse?"
         options:
-          - { id: verify, text: "Verify it before acting on it, so that nobody is harmed through not knowing.", correct: true, feedback: "Yes. The verse says to verify, and gives the reason." }
-          - { id: refuse, text: "Refuse it at once, because nothing from such a person can be checked.", feedback: "The verse says to verify it. It does not say it cannot be checked." }
-          - { id: spread, text: "Pass it to others quickly and let them decide whether it is true.", feedback: "The verse tells those who receive the news to verify it." }
-        unsure: "Which action word does the verse use for the news?"
-        hint: "Look for what comes after the word if."
+          - { id: check, text: "Do not treat the number as known; find out who counted and how.", correct: true, feedback: "Yes. The verse says not to follow what you have no knowledge of." }
+          - { id: copy, text: "Put the number on a poster as a fact, because it is written down.", feedback: "Being written down does not tell the pupil how the number is known." }
+          - { id: guess, text: "Choose a smaller number that feels right and state that as the fact.", feedback: "A guessed number is not knowledge either." }
+        unsure: "What does the pupil know about the number, and what is still unknown?"
+        hint: "Look at what the verse says about having no knowledge."
       - id: ih-g08.u6.ca.4
         goal: ih-g08.u6.o3
         kind: apply
@@ -156,7 +156,7 @@ checks:
         kind: apply
         rationale: "Transfer of the unit's likely error to a single object."
         type: choice
-        prompt: "One old coin with a ruler's name is found in a town. What can you say from the coin alone?"
+        prompt: "One old coin with a ruler's name is found in a town. What can you say from the coin and the record of where it was found?"
         options:
           - { id: name, text: "It carries that ruler's name and was found there.", correct: true, feedback: "Yes. That is what the object and the find show." }
           - { id: ruled, text: "Everyone in the town obeyed that ruler.", feedback: "Coins travel, and one coin cannot show what people did." }
@@ -195,7 +195,7 @@ checks:
         goal: ih-g08.u6.o2
         kind: source
         show: "q:17:36"
-        rationale: "Using 17:36 for care about what one knows, applied to two differing dates. The verse is not about Timbuktu."
+        rationale: "Using 17:36 for care about what one knows, linked to reading dates with care. The verse is not about Timbuktu."
         type: choice
         prompt: "Read the verse. Which statement keeps to what it says?"
         options:
@@ -231,4 +231,4 @@ checks:
         unsure: "What was counted, and what was claimed?"
         hint: "Put the thing counted beside the thing claimed."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

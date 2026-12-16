@@ -9,7 +9,7 @@ outcome:
   can: name what one visitor's report cannot tell and whose own words are not in it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: voice, term: voice, plain: "what people say for themselves" }
   - { id: account, term: account, plain: "a person's telling of what happened" }
@@ -42,7 +42,7 @@ steps:
         text: |
           Ibn Battuta tells that Mansa Sulayman grew angry with his senior wife, called Qasa, which means queen. She had shared in the kingship. The sultan imprisoned her and put another wife in her place. Later she was accused of writing to a cousin of the sultan to remove him, and she took shelter in the preacher's house.
 
-          We have this from a visitor. The museum's record gives no account from Qasa herself.
+          This is a quarrel at a royal court as a visitor reports it. The museum's record gives no account from Qasa herself.
       - type: more
         title: Where this comes from
         text: A quarrel at court.
@@ -53,9 +53,11 @@ steps:
         term: account
       - type: text
         text: |
-          Other people are in his pages but we do not hear their own accounts. At Taghaza he says only the enslaved workers of the Massufa lived there, digging salt. We have no record here of what they would have said. He says travellers on the road bought food from village women; we do not have their words either.
+          Other people are in his pages but we do not hear their own accounts. At Taghaza he says the only people living there were people enslaved by the Massufa, digging salt. We have no record here of what they would have said. He says travellers on the road bought food from village women; we do not have their words either.
 
           Even his own words reach us through a writer. Ibn Juzayy says he put the meaning in his own wording, sometimes keeping the exact words, and did not test whether the reports were true.
+
+          Almost all these accounts come from visitors or later writers. Local people's own accounts are mostly missing from the sources used here.
       - type: example
         title: A worked example
         setup: "A claim: the queen wrote to the sultan's cousin."
@@ -93,7 +95,7 @@ steps:
       - type: safety
         title: About slavery
         text: |
-          Slavery meant that people were held and made to work as if owned. It was a serious harm. If anything you read here worries you, or if someone is being forced to work or kept somewhere, tell a trusted adult.
+          Slavery took away a person's freedom. They were treated as property, or controlled like it, and could be forced to work. It was a serious harm. If this worries you, or someone is being forced to work or kept somewhere: Tell a trusted adult. If they do not help, or are part of the problem, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
   - id: transfer
     title: Try somewhere new

@@ -9,7 +9,7 @@ outcome:
   can: retell the welcome Ibn Battuta describes, naming him as the source and not adding to it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: host, term: host, plain: "a person who receives a guest and looks after them" }
   - { id: qadi, term: qadi, plain: "a judge who decides cases by Islamic law" }
@@ -53,7 +53,7 @@ steps:
         term: qadi
       - type: text
         text: |
-          Ibn Battuta was a scholar, not a merchant. He says the *qadi* of the city came down to the beach with his students. The qadi took him to the sultan, whom people there called Shaykh. The sultan had him stay in a house for students, near the palace, with carpets and food from the palace. He also sent him a set of clothes. Ibn Battuta says he stayed some days as the king's guest.
+          Ibn Battuta was a scholar, not a merchant. He says the *qadi* of the city came down to the beach with his students. The translation says the qadi took him to the sultan, whom people there called Shaykh. At the palace a servant carried the news in, and the sultan ordered that he stay in a house for students nearby, with carpets and food from the palace. The sultan also sent clothes, and after that Ibn Battuta was presented to him. Ibn Battuta says he stayed some days as the king's guest.
       - type: example
         title: A worked example
         setup: "How can you retell one part without adding to it?"
@@ -83,12 +83,12 @@ steps:
         items:
           - { id: student, text: "He is lodged in a house for students." }
           - { id: ship, text: "His ship comes to Mogadishu." }
-          - { id: sultan, text: "The qadi takes him to the sultan." }
+          - { id: young, text: "Young men go out to meet the ship." }
           - { id: qadi, text: "The qadi comes to the beach with students." }
         orders:
-          - [ship, qadi, sultan, student]
-        why: "The ship arrives first. Then the qadi comes to the beach, takes him to the sultan, and he is given the students' house."
-        hint: "Think about who meets him before he meets the sultan."
+          - [ship, young, qadi, student]
+        why: "The ship approaches and the young men go out. Then the qadi comes to the beach, and Ibn Battuta comes to stay in the students' house."
+        hint: "Think about who comes out to the ship, and who waits for news on shore."
         unsure: "Which of the four could not happen until the others had?"
 
   - id: repair
@@ -133,4 +133,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make four cards: "ship arrives", "qadi on the beach", "to the sultan", "students' house". Mix them, then lay them in order. Under the row write "Ibn Battuta says". Add one card with a sentence his account does not prove, such as "every visitor was welcomed like this", and set it apart.
+    Make four cards: "ship arrives", "young men go out", "qadi on the beach", "students' house". Mix them, then lay them in order. Under the row write "Ibn Battuta says". Add one card with a sentence his account does not prove, such as "every visitor was welcomed like this", and set it apart.

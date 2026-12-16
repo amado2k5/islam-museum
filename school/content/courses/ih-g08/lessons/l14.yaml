@@ -9,7 +9,7 @@ outcome:
   can: say what is reported about Mansa Musa's hajj and who reports each part
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: hajj, term: Hajj, plain: "the pilgrimage to Makkah" }
   - { id: procession, term: procession, plain: "a large group of people travelling together in order" }
@@ -45,14 +45,18 @@ steps:
         text: |
           Mansa Musa was a king of Mali. *Mansa* is a title, and Ibn Battuta says it means sultan. The *Hajj* is the pilgrimage to Makkah.
 
-          Ibn Khaldun, in the museum's records, says Mansa Musa made the Hajj in 724 AH. His *procession* had more than twelve thousand attendants in brocade and Yemeni silk. News of his generosity spread afterwards. The number is Ibn Khaldun's. We cannot count it ourselves.
+          Ibn Khaldun, in the museum's records, says Mansa Musa made the Hajj in 724 AH. Many people in his *procession* were enslaved. One report, Ibn Khaldun's, counts over twelve thousand enslaved women dressed in silk. We cannot count them. News of the king's generosity spread afterwards.
 
           The Encyclopaedia of Islam, as the museum's records report it, dates the journey to 1324 CE. It says he left a deputy to rule and travelled by way of Timbuktu. It says the journey made a deep impression on the Egyptians.
       - type: text
         text: |
           It also mentions Timbuktu *chronicles* from the seventeenth century. They speak of thousands of companions. Their writers relied heavily on stories passed on by mouth, and they wrote more than two hundred years later.
 
-          Small differences remain. One article of the encyclopaedia places his return in 724 AH. Another dates the journey to 725 AH.
+          Small differences remain. One article of the encyclopaedia places his return in 724 AH. Another dates the journey to 725 AH. Setting out, the pilgrimage and the return are different moments, so these may refer to different stages, or the sources may differ.
+      - type: safety
+        title: If this worries you
+        text: |
+          Tell a trusted adult. If they do not help, or are part of the problem, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
       - type: gloss
         term: hajj
       - type: gloss
@@ -85,7 +89,7 @@ steps:
           - { id: ency, label: "Encyclopaedia of Islam, its own statement" }
           - { id: chron, label: "Timbuktu chronicles" }
         items:
-          - { id: i1, text: "More than twelve thousand attendants wore brocade and silk.", category: khaldun, feedback: "The reading gives this figure as Ibn Khaldun's." }
+          - { id: i1, text: "Over twelve thousand enslaved women were dressed in silk.", category: khaldun, feedback: "The reading gives this figure as Ibn Khaldun's." }
           - { id: i2, text: "He left a deputy to rule while he was away.", category: ency, feedback: "The reading gives this as the encyclopaedia's statement." }
           - { id: i3, text: "He travelled by way of Timbuktu.", category: ency, feedback: "The encyclopaedia says he went by way of Timbuktu." }
           - { id: i4, text: "Writers in the 1600s, using spoken stories, told of thousands of companions.", category: chron, feedback: "These are the chronicles, written long after." }
@@ -97,13 +101,13 @@ steps:
     blocks:
       - type: text
         text: |
-          Someone might say, "The years differ, so nothing can be trusted." Not so. The records give 724 AH and 725 AH for parts of the same journey. A careful reader reports the difference and says which article gives which.
+          Someone might say, "The years differ, so nothing can be trusted." Not so. One article gives 724 AH for the return and another 725 AH for the journey. These may refer to different stages, or the sources may differ. A careful reader says which article gives which.
       - type: choice
         id: years
         evidence: guided
         prompt: What is the best thing to write when two articles give different years?
         options:
-          - { id: both, text: "Give both years and say which article gives each one.", correct: true, feedback: "Yes. The reader can see the difference and where it comes from." }
+          - { id: both, text: "Give both years, with the article and the stage each one dates.", correct: true, feedback: "Yes. The reader can see the difference and where it comes from." }
           - { id: pick, text: "Choose the earlier year and leave the other one out.", feedback: "Nothing in the lesson says the earlier year is better. Leaving one out hides the difference." }
           - { id: drop, text: "Say that no one knows whether the journey ever happened.", feedback: "A small difference in years does not cancel the journey that several writers report." }
         unsure: "What would help the next reader check for themselves?"
@@ -134,10 +138,10 @@ steps:
             - { id: nothing, text: "Nothing was planted, since the story and the note do not agree.", feedback: "They agree that something was planted. They differ about how much." }
 
 recall:
-  - { id: ih-g08.u4.l14.r1, q: "What does Ibn Khaldun report about Mansa Musa's procession?", a: "More than twelve thousand attendants in brocade and Yemeni silk, on a Hajj in 724 AH." }
+  - { id: ih-g08.u4.l14.r1, q: "What does Ibn Khaldun report about Mansa Musa's procession?", a: "On a Hajj in 724 AH, many in it were enslaved; he counts over twelve thousand enslaved women dressed in silk. We cannot count them." }
   - { id: ih-g08.u4.l14.r2, q: "Why treat the Timbuktu chronicles' details with care here?", a: "They were written in the seventeenth century and relied heavily on spoken stories." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three columns: Ibn Khaldun, Encyclopaedia of Islam, Timbuktu chronicles. Put each of these in the right column: more than twelve thousand attendants; travelled by way of Timbuktu; left a deputy; thousands of companions, written in the 1600s. Then write one line about the two years, 724 and 725 AH.
+    Draw three columns: Ibn Khaldun, Encyclopaedia of Islam, Timbuktu chronicles. Put each of these in the right column: over twelve thousand enslaved women in silk; travelled by way of Timbuktu; left a deputy; thousands of companions, written in the 1600s. Then write one line about the two years, 724 and 725 AH, which may refer to different stages.

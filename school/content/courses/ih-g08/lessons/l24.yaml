@@ -9,7 +9,7 @@ outcome:
   can: say what a catalogue count of manuscripts can and cannot show
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: manuscript, term: manuscript, plain: "a text written by hand" }
   - { id: catalogue, term: catalogue, plain: "a list that records the items in a collection" }
@@ -41,7 +41,7 @@ steps:
         text: |
           The museum's records call Timbuktu's family libraries rich in *manuscripts*, on subjects such as law, astronomy and medicine.
 
-          One record uses an open *catalogue* listing by the Hill Museum and Manuscript Library, dated 9 November 2026. It records 102,304 manuscripts and parts of manuscripts from Timbuktu, in 26 libraries.
+          One museum record reports from a *catalogue* listing by the Hill Museum and Manuscript Library, dated 9 November 2026. The listing records 102,304 manuscripts and parts of manuscripts from Timbuktu, in 26 libraries.
       - type: gloss
         term: manuscript
       - type: gloss
@@ -105,7 +105,7 @@ steps:
             - { id: singers, text: "Fifty singers lived in this house, one for each of the listed sheets.", feedback: "Sheets are not singers." }
             - { id: all, text: "These are all the songs that the people of the town ever knew.", feedback: "One house's sheets cannot show all the songs of a town." }
 recall:
-  - { id: ih-g08.u6.l24.r1, q: "What does the figure of 102,304 count?", a: "Manuscripts and parts of manuscripts from Timbuktu recorded in an open catalogue listing of 9 November 2026. It does not count different works or readers." }
+  - { id: ih-g08.u6.l24.r1, q: "What does the figure of 102,304 count?", a: "Manuscripts and parts of manuscripts from Timbuktu in a catalogue listing of 9 November 2026, as the museum's record reports it. It does not count different works or readers." }
   - { id: ih-g08.u6.l24.r2, q: "Name two things a museum label should say about a manuscript.", a: "What it is, then what it shows. A careful label also says what it cannot show." }
 paper:
   title: Without a screen

@@ -9,7 +9,7 @@ outcome:
   can: compare a desert route and a sea route by places, evidence for links, local evidence and unknowns
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: local-evidence, term: local evidence, plain: "something that comes from a place itself, such as a building, a ruin or writings kept there" }
   - { id: fair-comparison, term: fair comparison, plain: "asking the same questions of both sides" }
@@ -49,7 +49,7 @@ steps:
           *Desert.* Ibn Battuta says he left Sijilmasa in 753 AH (1352 CE) with a caravan. After twenty-five days he reached Taghaza, a salt village. Later came ten days of desert with almost no water. He reached Walata two months after setting out.
       - type: text
         text: |
-          *Sea.* His account, in Lee's translation, goes from Aden to Zayla in four days, to Mogadishu in fifteen, then to Mombasa, Kilwa and Zafar. Lee places this after 1328 CE (729 AH), some years before the desert journey.
+          *Sea.* His account, in Lee's translation, goes from Aden to Zayla in four days, to Mogadishu in fifteen, then to Mombasa and Kilwa. The translation names Zafar next; his travels were in stages, not one voyage. Lee places this after 1328 CE (729 AH), some years before the desert journey.
 
           At Mombasa, he says, he stayed one night. A short stay limits what a visitor can see. On the desert side, he says a camel-load of Taghaza salt sold at Walata and, for more, in the city of Mali. That is a link by goods, stated by the same traveller.
       - type: compare

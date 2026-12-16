@@ -9,7 +9,7 @@ outcome:
   can: link a building to the report about it and say what that report does not show
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
 terms:
   - { id: mosque, term: mosque, plain: "a building where Muslims pray together" }
   - { id: architect, term: architect, plain: "a person who plans buildings" }
@@ -43,12 +43,12 @@ steps:
         text: |
           Timbuktu is a city at the edge of the desert, near the river Niger. Ibn Battuta says it lies about four miles from the river.
 
-          On the Hajj, Mansa Musa met an Andalusian poet and *architect*, Abu Ishaq al-Sahili. The museum's record, citing Ibn Khaldun, says al-Sahili came back with him and built the Djinguereber *mosque* at Timbuktu about 1327 CE.
+          On the Hajj, Mansa Musa met an Andalusian poet and *architect*, Abu Ishaq al-Sahili. The museum's record links al-Sahili with building the Djinguereber *mosque* at Timbuktu about 1327 CE, and names Ibn Khaldun.
 
-          The Encyclopaedia of Islam reports something a little different. A friend of Ibn Khaldun said that al-Sahili built an elaborately domed building for the king. The article, as reported, does not say it was Djinguereber. We should not join the two without saying so.
+          What is reported from Ibn Khaldun's account is something else: the Encyclopaedia of Islam says a friend of his told that al-Sahili built an elaborately domed building for the king. It is not said to be that mosque.
       - type: text
         text: |
-          Another record, citing a modern history of Islam, says the Sankore mosque was raised about 1330 CE and calls it a great school of learning.
+          Another record, citing a modern history by Hasan Ibrahim Hasan, says the Sankore mosque was raised about 1330 CE and calls it a great school of learning.
 
           Ibn Battuta notes the tomb of al-Sahili at Timbuktu. That shows al-Sahili was remembered there. It does not show who built which mosque.
 
@@ -67,13 +67,13 @@ steps:
         setup: "A label says: \"Djinguereber mosque, about 1327.\""
         moves:
           - { label: The building, text: "The Djinguereber mosque at Timbuktu." }
-          - { label: The report, text: "The museum's record, citing Ibn Khaldun." }
+          - { label: The report, text: "The museum's record, which names Ibn Khaldun." }
           - { label: The limit, text: "It does not show what the mosque looked like then." }
       - type: more
         title: What "raised about 1330" rests on
         source: "w:museum-records"
         text: |
-          The date of Sankore comes from a modern history by Hasan Ibrahim Hasan, as the museum's record gives it. It is an approximate year, and a later writer's statement, not an eyewitness report.
+          The date of Sankore comes from a modern history by Hasan Ibrahim Hasan, as the museum's record gives it. It is an approximate year, from a modern history, not an eyewitness report.
 
   - id: try
     title: Link building and report
@@ -87,7 +87,7 @@ steps:
           - { id: yes, label: "The reading says this" }
           - { id: no, label: "The reading does not say this" }
         items:
-          - { id: i1, text: "A record says al-Sahili built the Djinguereber mosque about 1327.", category: "yes", feedback: "The museum's record, citing Ibn Khaldun, says this." }
+          - { id: i1, text: "The museum's record links al-Sahili with building the Djinguereber mosque, about 1327.", category: "yes", feedback: "Yes. The record makes this link and names Ibn Khaldun." }
           - { id: i2, text: "A friend of Ibn Khaldun said al-Sahili built a domed building for the king.", category: "yes", feedback: "The encyclopaedia reports this." }
           - { id: i3, text: "The domed building in that story was the Djinguereber mosque.", category: "no", feedback: "That story, as reported, does not name the building." }
           - { id: i4, text: "Ibn Battuta notes al-Sahili's tomb at Timbuktu.", category: "yes", feedback: "The reading gives this as Ibn Battuta's note." }
@@ -136,10 +136,10 @@ steps:
             - { id: drop, text: "Neither text can be used, because they name different things.", feedback: "Each can be used for what it says." }
 
 recall:
-  - { id: ih-g08.u4.l16.r1, q: "Which mosque does the museum's record link to al-Sahili, and about when?", a: "The Djinguereber mosque at Timbuktu, about 1327 CE, citing Ibn Khaldun." }
+  - { id: ih-g08.u4.l16.r1, q: "Which mosque does the museum's record link to al-Sahili, and about when?", a: "The Djinguereber mosque, about 1327 CE. The record names Ibn Khaldun; what is reported from his account is a domed building." }
   - { id: ih-g08.u4.l16.r2, q: "Why not say the domed building was the Djinguereber mosque?", a: "The report of the domed building, as given, does not name it." }
 
 paper:
   title: Without a screen
   text: |
-    Make two cards. Card one: "Djinguereber, about 1327, record citing Ibn Khaldun." Card two: "A domed building for the king, told by a friend of Ibn Khaldun." Draw a dashed line between them and write "not shown". On each card add one thing the report does not tell you.
+    Make two cards. Card one: "Museum record: al-Sahili and Djinguereber, about 1327; names Ibn Khaldun." Card two: "A domed building for the king, told by a friend of Ibn Khaldun." Draw a dashed line between them and write "not shown". On each card add one thing the report does not tell you.
