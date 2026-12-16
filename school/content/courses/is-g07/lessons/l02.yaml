@@ -1,0 +1,147 @@
+id: is-g07.u1.l2
+unit: is-g07.u1
+number: 2
+slug: the-soaked-poster
+title: The soaked poster
+question: Are you answerable for what you could not control?
+outcome:
+  id: is-g07.u1.o2
+  can: tell a person's own choice apart from an accident and from another person's choice
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: answerable, term: answerable, plain: "able to be asked about what you did and why" }
+  - { id: accident, term: accident, plain: "harm that nobody meant, though sometimes more care could have prevented it" }
+sources: ["q:2:286"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina carries her group's poster to school under her coat. On the way, a gutter full of rainwater breaks above her without warning and soaks her. The poster is spoiled.
+
+          Her group mate says, "This is your fault. You were carrying it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is the spoiled poster Lina's fault?
+        options:
+          - id: no
+            text: No. She took care, and nobody could have seen the burst coming.
+            correct: true
+            feedback: "Yes. Holding something when it is damaged is not the same as choosing to damage it."
+          - id: yes
+            text: Yes. It was in her hands, so whatever happened to it is her fault.
+            feedback: "It was in her care, so she answers for how she looked after it. Ask whether anything she chose led to the damage."
+          - id: half
+            text: Partly. Anyone who carries a thing is to blame for some of what happens.
+            feedback: "Look for a choice of hers that added to the harm. The story gives none: she covered the poster, and the burst was sudden."
+        unsure: "Did Lina choose anything that led to the water reaching the poster?"
+        hint: "Ask what Lina decided, and what simply happened."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:2:286"
+        teach_heading: What this verse says
+        teach: |
+          This verse says that Allah does not ask of any soul more than it is able to do. What counts for a person, and against them, is what that person has earned. It then gives a prayer that asks our Lord not to condemn us if we forget or make a mistake, and not to lay on us more than we can bear.
+        applies: |
+          The verse does not mention posters or gutters. We use one idea from it: ask what a person themselves did, and what they were able to do.
+      - type: gloss
+        term: answerable
+      - type: gloss
+        term: accident
+      - type: text
+        text: |
+          When something goes wrong, ask where it came from. Did *I* choose it? Did *someone else* choose it? Or did *nobody* choose it? A person can also choose badly without meaning harm, for example by leaving a thing in a risky place after a warning.
+
+          After any of the three, you face a new choice: what to do next. Lina can tell her group and help to make a new poster.
+      - type: figure
+        asset: is-g07-u1-three-sources
+      - type: example
+        title: A worked example
+        setup: "A glass jar of paint water is knocked off a table."
+        moves:
+          - { label: Seen, text: "The jar is broken on the floor and Sami is standing near it." }
+          - { label: Not yet known, text: "Whether Sami knocked it, someone else did, or the table wobbled." }
+          - { label: Safe check, text: "Tell the teacher about the glass, then ask kindly what happened." }
+
+  - id: try
+    title: Sort the causes
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-causes
+        evidence: guided
+        prompt: "Three posters were spoiled. For each, where did the damage come from? Judge only from what is told."
+        categories:
+          - { id: mine, label: The owner's choice }
+          - { id: other, label: Another person's choice }
+          - { id: none, label: Nobody's choice }
+        items:
+          - { id: bench, text: "Tariq was told rain was coming. He left his poster on an open bench, and it got soaked.", category: mine, feedback: "He did not want it ruined, but he chose to leave it there after the warning." }
+          - { id: scribble, text: "A classmate took Maya's poster off her desk and drew across it on purpose.", category: other, feedback: "The drawing was the classmate's choice, not Maya's." }
+          - { id: burst, text: "A new tube of glue split on its own while Noor held it, and it spoiled her poster.", category: none, feedback: "Nothing in the story shows that anyone chose this or had a warning." }
+        hint: "Ask who decided to do something that led to the damage."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "It was an accident" does not mean "there is nothing to do." Nor does "something went wrong" mean "it was all my fault." Answer for your own choice, and then choose a good next step.
+      - type: safety
+        title: If someone is hurt
+        text: |
+          If an accident leaves anyone hurt or in danger, tell a trusted adult straight away. You do not need to work out whose fault it was first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sami saves his part of a group project. That night the school computer fails and the file is lost. No warning was given. What is fair?"
+        options:
+          - id: fair
+            text: The loss was not Sami's choice, and he can still help redo it.
+            correct: true
+            feedback: "Yes. It separates the cause of the loss from what Sami can do now."
+          - id: blame
+            text: Sami is to blame, because the lost part was the one he had written.
+            feedback: "Writing the part put it in his care. It does not make a failing computer his choice."
+          - id: free
+            text: Sami has no more part to play, because he did not cause the loss.
+            feedback: "He did not cause it. He still agreed to do a share of the work, so the next step matters."
+        reason:
+          prompt: What did you check to decide?
+          options:
+            - { id: choice, text: "Whether anything Sami chose led to the loss, and what he can do now.", correct: true, feedback: "Yes. Those are the two questions." }
+            - { id: upset, text: "How upset the group is, and who is closest to the lost piece of work.", feedback: "Feelings matter and deserve kindness, but they do not show who chose what." }
+            - { id: last, text: "Who touched the file last, because that person answers for the loss.", feedback: "Being last does not show that a person did anything that caused it." }
+        unsure: "Was there any warning? Did Sami choose anything that lost the file?"
+        hint: "Ask about the cause first, and the next step second."
+        retry:
+          prompt: "Another one. Zara was asked to close the window before leaving. She forgot, and rain wet the books on the sill. What is fair?"
+          options:
+            - { id: own, text: "Forgetting the window was her part; she can say so and help dry the books.", correct: true, feedback: "Yes. She did not choose the rain, but the window was in her care. She answers for her part and helps." }
+            - { id: rain, text: "The rain caused the damage, so it was an accident and not her concern.", feedback: "The rain was nobody's choice. Closing the window was her job, and it was not done." }
+            - { id: all, text: "Every wet book in the whole school that day is now her fault too.", feedback: "Her job was one window. She does not answer for rooms that were not in her care." }
+
+recall:
+  - { id: is-g07.u1.l2.r1, q: "What three sources of a harm can you tell apart?", a: "My own choice, another person's choice, or nobody's choice (an accident)." }
+  - { id: is-g07.u1.l2.r2, q: "What does Qur'an 2:286 say about what Allah asks of a soul?", a: "Allah does not ask of a soul more than it is able to do." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into three parts headed "My choice", "Another's choice" and "Nobody's choice". Invent one spoiled drawing for each. Under each, write one good next step for the fictional pupil.

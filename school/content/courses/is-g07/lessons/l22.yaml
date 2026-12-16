@@ -1,0 +1,143 @@
+id: is-g07.u6.l22
+unit: is-g07.u6
+number: 22
+slug: friends-for-one-another
+title: For one another
+question: What do believers do for one another?
+outcome:
+  id: is-g07.u6.o2
+  can: name the actions in Qur'an 9:71 and choose a gentle way to steer a friend away from a wrong
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: enjoin, term: enjoin, plain: "to tell or urge people to do something" }
+  - { id: forbid, term: forbid, plain: "to say that something must not be done" }
+  - { id: poor-due, term: poor-due, plain: "the word this English translation uses for zakat, a set giving that is due to others" }
+sources: ["q:9:71"]
+
+steps:
+  - id: open
+    title: The copied answers
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend whispers, "I'm going to copy the answers from the back of the book and say I worked them out. You're my friend, so you're on my side, right?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would a good friend do here?
+        options:
+          - id: help
+            text: Say kindly that it is not honest, and offer to work through one question together.
+            correct: true
+            feedback: "This is being on your friend's side: caring about what is good for them, and helping them do it."
+          - id: agree
+            text: Agree to it, because a loyal friend supports whatever the other person decides.
+            feedback: "Agreeing may feel loyal, but it helps your friend do something dishonest. Keep this idea in mind as you read."
+          - id: announce
+            text: Call out to the whole room, so that your friend learns a lesson and does not try again.
+            feedback: "It opposes the copying, but it shames your friend in front of others. There is a gentler first step."
+        unsure: "Think about what would still be good for your friend next week."
+        hint: "Ask two things: what helps your friend do right, and what way of saying it they could accept."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:9:71"
+        teach_heading: What this verse says
+        teach: |
+          This verse says that believing men and women are protecting friends of one another. They urge what is right and forbid what is wrong. They establish worship, pay the poor-due, and obey Allah and His messenger. Allah will have mercy on them. The verse ends by saying that Allah is Mighty and Wise.
+        applies: |
+          The lesson looks at one part: friends care enough to help one another towards right and away from wrong. Speaking gently and privately is the course's advice on how to do that; this verse does not spell out the manner.
+      - type: gloss
+        term: enjoin
+      - type: gloss
+        term: forbid
+      - type: gloss
+        term: poor-due
+      - type: example
+        title: A worked example
+        setup: "A pupil sees a friend about to take a ruler from another desk without asking."
+        moves:
+          - { label: What is seen, text: "The friend is reaching for someone else's ruler." }
+          - { label: What is not known, text: "Whether the owner already said yes." }
+          - { label: Check first, text: "Ask quietly, \"Did they say you could borrow it?\"" }
+          - { label: If the answer is no, text: "Say, \"Let's ask them. I have a spare one until then.\"" }
+      - type: text
+        text: |
+          Notice that the pupil asks before correcting. If you are not sure that something is wrong, find out first, or ask someone who knows.
+
+  - id: try
+    title: Sort the actions
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which of these actions does Qur'an 9:71 name? Some of the others may still be good things to do.
+        categories:
+          - { id: named, label: "Named in this verse" }
+          - { id: not, label: "Not named in this verse" }
+        items:
+          - { id: i1, text: "Urging what is right", category: named, feedback: "The verse says they enjoin the right." }
+          - { id: i2, text: "Visiting someone who is ill", category: not, feedback: "A kind act, but this verse does not mention it." }
+          - { id: i3, text: "Paying the poor-due", category: named, feedback: "The verse names it." }
+          - { id: i4, text: "Forbidding what is wrong", category: named, feedback: "The verse names it together with urging what is right." }
+          - { id: i5, text: "Giving presents to friends", category: not, feedback: "It may be a kind thing to do, but it is not in this verse." }
+          - { id: i6, text: "Establishing worship", category: named, feedback: "The verse names it." }
+          - { id: i7, text: "Obeying Allah and His messenger", category: named, feedback: "The verse names it." }
+        after: "Caring for one another in this verse includes worship and giving, not only how friends talk."
+        hint: "Read the English of the verse again. Can you point to the words for this action?"
+      - type: safety
+        title: Some things are not for you to fix
+        text: |
+          If a friend may be hurt or in danger, or is about to do something that could hurt someone badly, tell a trusted adult straight away. Do not keep it secret, even if your friend asks you to.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In a drama club, your friend plans to hide another actor's script "for fun" just before a rehearsal.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which response best helps your friend away from a wrong?
+        options:
+          - id: quiet
+            text: Say to your friend, "Please don't. They need it today. Let's run our lines while we wait."
+            correct: true
+            feedback: "Yes. It is clear about not doing it, it gives a reason, and it offers something better."
+          - id: aside
+            text: Say nothing to your friend now, and afterwards tell the actor that hiding it was not your idea.
+            feedback: "This protects you, but the script still gets hidden. It does not help your friend stop."
+          - id: insult
+            text: Say to your friend, "Only a horrible person would think of that," and then walk away from them.
+            feedback: "It objects, but it attacks your friend rather than the act. It also leaves the script at risk."
+        reason:
+          prompt: Which words of the lesson does your choice put into action?
+          options:
+            - { id: forbid, text: "Forbidding what is wrong, in a gentle way.", correct: true, feedback: "Yes. The verse names forbidding the wrong. The gentle way is the course's advice." }
+            - { id: side, text: "Being on a friend's side by going along.", feedback: "Protecting friends in the verse urge right and forbid wrong. Going along does neither." }
+        unsure: "After each response, ask: what happens to the script, and what happens to the friendship?"
+        hint: "Ask which response can stop the harm before it happens without attacking the person."
+        retry:
+          prompt: "Another one. A friend says, \"I'm not going to give back the book I borrowed. They have forgotten.\" What helps most?"
+          options:
+            - { id: remind, text: "Say, \"It's still theirs. Shall we take it back together after class?\"", correct: true, feedback: "Yes. It says what is right and makes it easier to do." }
+            - { id: smile, text: "Say, \"That's up to you. Friends shouldn't tell each other what to do.\"", feedback: "The verse describes friends who do speak up for what is right." }
+            - { id: shame, text: "Say in front of the class, \"Watch your things. This one keeps them.\"", feedback: "It puts your friend to shame and calls them a kind of person. Speak to them about the book." }
+
+recall:
+  - { id: is-g07.u6.l22.r1, q: "Name the actions in Qur'an 9:71.", a: "Urging the right, forbidding the wrong, establishing worship, paying the poor-due, and obeying Allah and His messenger." }
+  - { id: is-g07.u6.l22.r2, q: "A friend is about to do something unfair. What is a careful first step?", a: "Check what is really happening, then say kindly and clearly that it is not right and offer something better. If someone may be hurt, tell a trusted adult." }
+
+paper:
+  title: Without a screen
+  text: |
+    On slips of paper, copy these: urging what is right; visiting someone ill; paying the poor-due; forbidding what is wrong; giving presents; establishing worship; obeying Allah and His messenger. Make two piles: named in Qur'an 9:71, and not named there. Then write one gentle sentence for an invented friend who is about to be unfair.

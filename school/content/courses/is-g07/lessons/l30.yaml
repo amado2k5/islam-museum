@@ -1,0 +1,134 @@
+id: is-g07.u8.l30
+unit: is-g07.u8
+number: 30
+slug: two-ways-no-quarrel
+title: Two ways, no quarrel
+question: What if two Muslims do something differently?
+outcome:
+  id: is-g07.u8.o2
+  can: respond to a recognised difference between Muslims without quarrelling
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: recite, term: recite, plain: "to say words of the Qur'an aloud" }
+  - { id: recognised, term: recognised difference, plain: "a difference that trusted scholars accept as allowed" }
+  - { id: quarrel, term: quarrel, plain: "an angry argument" }
+sources: ["h:bukhari-2410", "h:bukhari-1947"]
+
+steps:
+  - id: open
+    title: That is not how I learned it
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two cousins are practising together. One does a small detail of worship in a way the other has never seen. Each learned from a careful teacher. The first cousin says, "That is not how I learned it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can you tell from this alone?
+        options:
+          - { id: open, text: "Only that they learned it differently. Whether both ways are allowed needs checking.", correct: true, feedback: "Yes. A new way is something you observed. Calling it wrong or right is a further step." }
+          - { id: wrong, text: "The second cousin must be wrong, because the first one learned it from a teacher.", feedback: "Both cousins had careful teachers. Having a teacher does not show that the other way is wrong." }
+          - { id: any, text: "Any way of doing it is fine, because two people are doing it in two ways.", feedback: "Two people doing something does not show it is allowed. That is for people with knowledge to say." }
+        unsure: "What did you actually see, and what would someone still need to find out?"
+        hint: "Ask: does the story tell us what scholars say about either way?"
+
+  - id: read
+    title: Read two reports
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-2410"
+        teach_heading: What the report tells
+        teach: |
+          Abdullah ibn Masud heard a man recite a verse differently from how Abdullah had heard it. He took the man to Prophet Muhammad. Prophet Muhammad said that both of them had done well. One of the narrators says he thinks Prophet Muhammad also told them not to differ.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach_heading: What the report tells
+        teach: |
+          Anas ibn Malik tells that on journeys with Prophet Muhammad, some fasted and some did not. Those who fasted did not find fault with the others, and the others did not find fault with them.
+        applies: |
+          These reports are about particular differences. They do not mean that every way anyone invents is right. The Sunni schools differ on some details of worship. This course does not pick one for you. A teacher or scholar you trust can tell you about your own practice. Until you know, you can notice the difference, stay calm and leave the judging to knowledge.
+      - type: gloss
+        term: recite
+      - type: gloss
+        term: recognised
+      - type: gloss
+        term: quarrel
+      - type: example
+        title: A worked example
+        setup: "A pupil notices that a friend ends a shared task of worship in a slightly different way."
+        moves:
+          - { label: Observe, text: "My friend did it differently." }
+          - { label: Hold back, text: "I do not yet know that either way is wrong." }
+          - { label: Ask, text: "Later I can ask a teacher, kindly, about both ways." }
+
+  - id: try
+    title: Choose a way forward
+    minutes: 4
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: The first cousin wants to do something about the difference. What happens with each choice?
+        note: You can open every choice.
+        branches:
+          - id: insist
+            label: Insist that only my way counts
+            outcome: "The other cousin feels attacked and answers sharply. The practice stops."
+            follow:
+              type: choice
+              id: mend
+              prompt: Which words could mend this?
+              options:
+                - { id: sorry, text: "\"I spoke as if I knew. I'm sorry. Let's ask someone who has studied it.\"", correct: true, feedback: "Yes. It takes back the claim, keeps the peace and looks for knowledge." }
+                - { id: half, text: "\"Fine, do it your way, but I know that you will be the one who is wrong.\"", feedback: "It stops the talk but keeps the accusation. That is still quarrelling." }
+              unsure: "Which words take back what was claimed without knowledge?"
+              hint: "Ask: after these words, is anyone still being accused?"
+          - id: ask
+            label: Ask a teacher later, and stay friendly now
+            outcome: "Practice goes on calmly. Later there is a chance to learn how the two ways came to be taught."
+            follow:
+              type: choice
+              id: question
+              prompt: Which question asks fairly?
+              options:
+                - { id: fair, text: "\"We learned this in two ways. What do scholars say about them?\"", correct: true, feedback: "Yes. It reports both ways and leaves the answer to someone who knows." }
+                - { id: loaded, text: "\"My cousin does this the strange way. Can you tell my cousin to stop?\"", feedback: "The question has already decided the answer and speaks unkindly of the cousin." }
+              unsure: "Which question could the cousin hear without feeling accused?"
+              hint: "Ask: does the question already contain a verdict?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a made-up story, a family is on a long journey in the month of fasting. One adult is fasting. Another has decided not to fast today. A child starts to say that one of them is doing it badly.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer fits the report narrated by Anas?
+        options:
+          - { id: nofault, text: "\"On journeys some fasted and some did not, and neither side blamed the other.\"", correct: true, feedback: "Yes. That is what the report describes, without adding a ruling about who must do what." }
+          - { id: fast, text: "\"The one who fasts is the better one, so the other should feel a little ashamed.\"", feedback: "The report describes no fault-finding. It does not tell the child to shame either adult." }
+          - { id: rest, text: "\"The one who is not fasting is right, so the fasting adult ought to stop at once.\"", feedback: "That finds fault from the other side. The report says neither group blamed the other." }
+        unsure: "Who found fault with whom in the report?"
+        hint: "Ask: does the report give either group a reason to blame the other?"
+        retry:
+          prompt: "Another one. At a gathering, two adults do a recognised detail of worship differently, and a guest asks you which one is bad. What fits?"
+          options:
+            - { id: calm, text: "\"I wouldn't call either bad. A scholar can explain the difference.\"", correct: true, feedback: "Yes. For a recognised difference, you do not find fault, and you point to knowledge." }
+            - { id: mine, text: "\"Whichever is different from the way my own family does it.\"", feedback: "Your family's way is what you know best. That does not make another recognised way bad." }
+            - { id: vote, text: "\"Count how many people do each, and the smaller number is wrong.\"", feedback: "A count does not decide whether a way is allowed." }
+
+recall:
+  - { id: is-g07.u8.l30.r1, q: "In the report narrated by Abdullah ibn Masud, what did Prophet Muhammad say about the two recitations?", a: "That both of them had done well. A narrator adds that he thinks they were also told not to differ." }
+  - { id: is-g07.u8.l30.r2, q: "On journeys, how did those who fasted and those who did not treat one another?", a: "Neither group found fault with the other." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, "Observed" and "Decided". Under them, put: "My cousin did it another way." "My cousin is wrong." Then write one kind question you could take to a teacher that names both ways and blames nobody.

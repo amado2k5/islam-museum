@@ -1,0 +1,119 @@
+id: is-g08.u7.l28
+unit: is-g08.u7
+number: 28
+slug: easy-to-deal-with
+title: Easy to deal with
+question: What does it mean to be easy to deal with?
+outcome:
+  id: is-g08.u7.o28
+  can: choose a generous and clear response to a disagreement about a sale
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: lenient, term: lenient, plain: "gentle and easy with people, not harsh or grasping" }
+  - { id: dispute, term: dispute, plain: "a disagreement about what happened or what is owed" }
+sources: ["h:bukhari-2076"]
+
+steps:
+  - id: open
+    title: A disagreement
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up fair, a buyer comes back with a puzzle. "You said it was complete, and one piece is missing," the buyer says. The seller believed it was complete and had not counted.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which first reply is most likely to help the two settle it?
+        options:
+          - { id: listen, text: "\"I hadn't counted. Let's look, and then agree what to do.\"", correct: true, feedback: "Yes. It admits what is true, checks the problem and leaves room to agree." }
+          - { id: deny, text: "\"It was complete when it left me. That's your problem.\"", feedback: "The seller had not counted, so cannot know this. A harsh answer closes the talk." }
+          - { id: vague, text: "\"Don't worry about it. These things happen to everyone.\"", feedback: "It sounds gentle, but the buyer still has a puzzle with a piece missing, and nothing has been agreed." }
+        unsure: "Which reply tells the truth and still leaves something to do next?"
+        hint: "After each reply, ask: what happens to the problem?"
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-2076"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2076), narrated by Jabir ibn Abdullah, is a prayer by Prophet Muhammad that Allah show mercy to a person who is lenient when selling, when buying and when asking for what is owed.
+        applies: |
+          The report names three moments. Our own examples of leniency are a calm voice, a fair amount of time and not insisting on the last small coin. The report does not give a rule for any particular dispute.
+      - type: gloss
+        term: lenient
+      - type: gloss
+        term: dispute
+      - type: text
+        text: |
+          Being easy to deal with is not the same as being unclear. A kind person can still say the price, the date and what went wrong.
+
+          It also does not mean that one side must give in to whatever is asked. Both buyer and seller can be lenient. A generous offer is stated plainly, so that nobody has to guess what was offered or feel they are in debt for something else.
+      - type: example
+        title: A worked example
+        setup: "A buyer owes a small amount for a plant and says it will be two days late."
+        moves:
+          - { label: Calm, text: "Thank you for telling me." }
+          - { label: Generous, text: "Friday is fine, and there is nothing extra to pay." }
+          - { label: Clear, text: "The amount stays the same. Let us both write it down." }
+
+  - id: try
+    title: Three moments
+    minutes: 3
+    blocks:
+      - type: sort
+        id: moments
+        evidence: guided
+        prompt: The report names three moments. At which moment does each kind act happen?
+        categories:
+          - { id: selling, label: "Selling" }
+          - { id: buying, label: "Buying" }
+          - { id: asking, label: "Asking for what is owed" }
+        items:
+          - { id: m1, text: "A stallholder gives a customer time to choose from the trays.", category: selling, feedback: "The stallholder is the one selling." }
+          - { id: m2, text: "A customer waits without grumbling while the stallholder finds change.", category: buying, feedback: "The customer is in the middle of buying." }
+          - { id: m3, text: "A lender of five coins reminds a friend privately and politely.", category: asking, feedback: "Money is owed, and it is being asked for gently." }
+          - { id: m4, text: "A seller agrees to hold a book until the buyer's lesson ends.", category: selling, feedback: "The seller makes the sale easier for the buyer." }
+        hint: "Ask who is acting: the one who sells, the one who buys, or the one who is owed?"
+
+  - id: elsewhere
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A pupil bought a drawing pad for eight coins and paid six. Two coins are still owed. The buyer says, "I can bring them on Monday, not today."
+      - type: choice
+        id: owed
+        evidence: independent
+        prompt: Which reply from the seller is both generous and clear?
+        options:
+          - { id: monday, text: "\"Monday is fine. It is still two coins, nothing extra.\"", correct: true, feedback: "Yes. It gives time and says exactly what is owed and when." }
+          - { id: whenever, text: "\"Oh, whenever. Bring me something for it some time.\"", feedback: "It sounds easy, but neither person now knows what is owed or when. That can start a new dispute." }
+          - { id: now, text: "\"No. Find the two coins now or give the pad back.\"", feedback: "It is clear, but it gives no ease to someone who has said honestly when they can pay." }
+        unsure: "Check two things in each reply: does it give some ease, and would both know what happens next?"
+        hint: "Ask what each person would say was agreed, one week later."
+        retry:
+          prompt: "Another one. A buyer asks to swap a blue notebook, unused, for a green one at the same price. The seller has green ones. Which reply is both generous and clear?"
+          options:
+            - { id: swap, text: "\"Yes. Hand me the blue one and pick a green one now.\"", correct: true, feedback: "Yes. The seller helps willingly and both know what happens next." }
+            - { id: maybe, text: "\"Maybe. Leave the blue one and we'll see what I can do.\"", feedback: "The buyer has handed something over and does not know what they will get." }
+            - { id: never, text: "\"No. You picked blue, so blue is what you keep.\"", feedback: "This is clear, but it refuses a small help that the seller could easily give." }
+      - type: safety
+        title: When a dispute turns unsafe
+        text: |
+          If someone shouts, threatens, grabs or will not let another person leave, stop bargaining. Move away if you can and tell a trusted adult straight away. Being lenient never means staying where you feel unsafe.
+
+recall:
+  - { id: is-g08.u7.l28.r1, q: "Which three moments does the report in Bukhari 2076 name?", a: "Selling, buying and asking for what is owed." }
+  - { id: is-g08.u7.l28.r2, q: "Why should a generous answer also be clear?", a: "So that both people know what was agreed, and no new dispute starts from guessing." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three columns headed Selling, Buying and Asking. In each, write one short made-up scene and a reply that is gentle and clear. Underline the words that make it clear.

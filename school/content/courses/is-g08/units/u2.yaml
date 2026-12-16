@@ -1,0 +1,245 @@
+id: is-g08.u2
+number: 2
+slug: unit-2
+title: Messengers and books
+question: What does the Qur'an say about earlier messengers and books?
+intro: |
+  Here you read what a few verses say about messengers and earlier books, and what they do not say. You also practise writing about beliefs you may not share, in words their holders would recognise.
+lessons: [is-g08.u2.l5, is-g08.u2.l6, is-g08.u2.l7, is-g08.u2.l8]
+likely_error: "Speaking for another community's belief, as if your account of it were theirs."
+repair: "Say who holds the belief and use words its followers would accept. Where the Qur'an's account differs from theirs, name the difference plainly and keep it to one sentence."
+summary_points:
+  - "16:36 says a messenger was raised in every nation, calling people to serve Allah and keep away from false gods."
+  - "4:165 says messengers brought good cheer and warning, so that people would have no argument against Allah after them."
+  - "These verses name the Torah, the Psalms, the Gospel and the Scripture revealed to Prophet Muhammad. They speak of the Torah and the Gospel as Allah revealed them, holding guidance and light, not comparing them with books read today."
+  - "Making no distinction between messengers is about believing in them. It does not say they had the same role, rank or story."
+  - "A fair sentence about a belief says who holds it and keeps judgement of people out."
+key_visual: is-g08-u2-books
+handout:
+  title: One fair museum card
+  task: |
+    Fold a sheet into three columns: Torah, Gospel, Qur'an. In each, write one sentence beginning "The Qur'an says" with its verse number. Under the Torah and Gospel columns, add one sentence beginning "Many Jews" or "Many Christians" that they could recognise. Circle anything you are not sure of, and write who could check it.
+  needs: Paper and a pen.
+investigation:
+  id: is-g08.u2.inv
+  title: The three-book card
+  minutes: 20
+  brief: "A museum wants one card about the Torah, the Gospel and the Qur'an. Check a rough draft, separate who says what, and write a fair card."
+  steps:
+    - id: draft
+      title: Read the draft
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The museum's volunteer has left three rough notes. Some keep to a source. Some do not. Open each one.
+        - type: inspect
+          id: notes
+          prompt: Open each note and ask where it could come from.
+          clues:
+            - { id: torah, label: Note on the Torah, reveal: "The Qur'an says Allah revealed the Torah, which held guidance and light (5:44). People who follow it have stopped thinking." }
+            - { id: gospel, label: Note on the Gospel, reveal: "The Qur'an says Prophet Isa was given the Gospel (5:46). Many Christians read four Gospels about his life and teaching." }
+            - { id: quran, label: "Note on the Qur'an", reveal: "The Qur'an says it was revealed to Prophet Muhammad, confirming what came before (3:3). Everyone agrees." }
+    - id: sort
+      title: Who says it?
+      minutes: 5
+      blocks:
+        - type: sort
+          id: who
+          evidence: guided
+          prompt: Sort each sentence by what it is.
+          categories:
+            - { id: quran, label: "What the Qur'an says" }
+            - { id: group, label: "What a community does" }
+            - { id: drop, label: "Judges or goes too far" }
+          items:
+            - { id: s1, text: "The Qur'an says the Torah Allah revealed held guidance and light.", category: quran, feedback: "5:44 says this." }
+            - { id: s2, text: "People who follow it have stopped thinking.", category: drop, feedback: "It judges people's minds, and no source here says it." }
+            - { id: s3, text: "Many Christians read four Gospels about Jesus.", category: group, feedback: "It says who reads what." }
+            - { id: s4, text: "The Qur'an says Prophet Isa was given the Gospel.", category: quran, feedback: "5:46 says this." }
+            - { id: s5, text: "Everyone agrees that the Qur'an was revealed to Prophet Muhammad.", category: drop, feedback: "Muslims hold this. Not everyone does, so say who holds it." }
+          hint: "Ask who is speaking, and whether every person named would accept the words."
+    - id: write
+      title: Write the card
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A card about a different book, the Psalms."
+          moves:
+            - { label: "The Qur'an's account", text: "The Qur'an says Prophet Dawud was given the Psalms (4:163)." }
+            - { label: What the card leaves open, text: "This verse does not say what the Psalms contain." }
+        - type: teachback
+          id: card
+          prompt: "Write your card about the Torah, the Gospel and the Qur'an in three or four sentences."
+          model: |
+            The Qur'an says Allah revealed the Torah and the Gospel with guidance and light in them, and gave the Gospel to Prophet Isa (3:3; 5:44; 5:46). These verses do not compare them with the books read today. Many Christians read four Gospels about the life and teaching of Jesus. Muslims believe the Qur'an was revealed to Prophet Muhammad and confirms what came before it (3:3).
+          criteria:
+            - "It says who says or holds each thing."
+            - "It keeps to what the named verses say."
+            - "It judges no person or community."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "A visitor asks you to add: \"So the other books no longer matter to anyone.\" What do you do?"
+          options:
+            - id: leave
+              text: "Leave it off: many Jews and many Christians read their books today."
+              correct: true
+              feedback: "Yes. The sentence speaks for other people and is not true of them."
+            - id: add
+              text: Add it, since the Qur'an was revealed after those books.
+              feedback: "Coming later does not show that nobody cares about the earlier books."
+            - id: soften
+              text: "Add it with \"probably\", so that nobody can object."
+              feedback: "A softer word still speaks for others without support."
+          unsure: "Is there anyone to whom those books matter?"
+          hint: "Ask whom the word anyone includes."
+          retry:
+            prompt: "The visitor now suggests: \"Jews believe exactly what Muslims believe about the Torah.\" What do you do?"
+            options:
+              - { id: no, text: "Leave it off: it speaks for Jews without asking how they see it.", correct: true, feedback: "Yes. Describe their belief in words they would accept, and name differences plainly." }
+              - { id: yes, text: "Add it: both accept that God revealed a Torah, so all else matches.", feedback: "Agreeing on one point does not show agreement on all." }
+              - { id: hide, text: "Add it: saying people agree is always the respectful choice.", feedback: "Respect includes being accurate about differences." }
+  product: "A fair museum card of three or four sentences about three books."
+  self_check:
+    - "Each sentence shows who says or believes it."
+    - "Each Qur'an line has its verse number."
+    - "I claimed nothing for a community that I could not check."
+  paper: "Copy the three notes onto paper. Mark each sentence Q for the Qur'an's account, C for what a community does, or X for judgement. Then write your card underneath."
+checks:
+  a:
+    id: is-g08.u2.ca
+    title: Check A
+    items:
+      - id: is-g08.u2.ca.1
+        goal: is-g08.u2.o2
+        kind: recall
+        rationale: "Recall from lesson 6 of who was given which book."
+        type: choice
+        prompt: "In the verses you read, which prophet is said to have been given the Psalms?"
+        options:
+          - { id: dawud, text: "Prophet Dawud", correct: true, feedback: "Yes. 4:163 says so." }
+          - { id: isa, text: "Prophet Isa", feedback: "5:46 ties Isa to the Gospel." }
+          - { id: musa, text: "Prophet Musa", feedback: "4:164 says Allah spoke directly to Musa. It does not give him the Psalms." }
+        unsure: "Which verse names the Psalms?"
+        hint: "Think of the verse that lists several prophets."
+      - id: is-g08.u2.ca.2
+        goal: is-g08.u2.o3
+        kind: meaning
+        rationale: "Meaning of no distinction from lesson 7."
+        type: choice
+        prompt: "Which sentence best explains \"no distinction between any of His messengers\", as the lesson read it?"
+        options:
+          - { id: accept, text: "Believers do not accept some and reject others.", correct: true, feedback: "Yes. The line is about belief." }
+          - { id: events, text: "Each messenger lived through the same events.", feedback: "The line is about believing, and says nothing about events being alike." }
+          - { id: names, text: "Believers know each messenger's name equally.", feedback: "4:164 says some messengers were not mentioned." }
+        unsure: "Is the line about the messengers' lives or about believers' faith?"
+        hint: "Look at the verb around the line."
+      - id: is-g08.u2.ca.3
+        goal: is-g08.u2.o1
+        kind: source
+        show: "q:4:165"
+        rationale: "Source use from lesson 5: the purpose stated, without additions."
+        type: choice
+        prompt: "Which purpose does this verse state?"
+        options:
+          - { id: argue, text: "That people have no argument against Allah after them.", correct: true, feedback: "Yes. The verse states it after good cheer and warning." }
+          - { id: agree, text: "That people no longer disagree with one another.", feedback: "The verse speaks of no argument against Allah, not of people agreeing among themselves." }
+          - { id: force, text: "That people are made to follow what they hear.", feedback: "The verse speaks of good cheer and warning, not of making anyone follow." }
+        unsure: "Find the words after \"in order that\"."
+        hint: "Which party does the verse's word for argument point to?"
+      - id: is-g08.u2.ca.4
+        goal: is-g08.u2.o4
+        kind: apply
+        rationale: "Application of lesson 8 to a new sentence."
+        type: choice
+        prompt: "A blog says: \"Sikhs wear a turban because they want to be noticed.\" Which rewrite is fair?"
+        options:
+          - { id: faith, text: "Many Sikhs wear a turban as part of their faith.", correct: true, feedback: "Yes. It says who does what, with no guess about vanity." }
+          - { id: maybe, text: "Some Sikhs probably wear a turban to be noticed.", feedback: "Probably does not turn a guess about motives into a description." }
+          - { id: odd, text: "Sikhs wear a turban, which others find unusual.", feedback: "It drops the guessed motive but still frames them as odd." }
+        unsure: "Which line could a Sikh reader accept as accurate?"
+        hint: "Look for guesses about reasons and words that rate."
+      - id: is-g08.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at speaking for another community."
+        type: choice
+        prompt: "At a youth club you are asked what a Buddhist member believes about prayer. You do not know. What is the best step?"
+        options:
+          - { id: ask, text: "Say you do not know, and suggest asking the member if they wish.", correct: true, feedback: "Yes. They can speak for themselves, and may also choose not to." }
+          - { id: guess, text: "Explain it from what you know about your own prayer.", feedback: "That speaks for them using your own belief." }
+          - { id: film, text: "Repeat what a film showed, as it was probably researched.", feedback: "A film is not the member, and you have not checked it." }
+        unsure: "Who knows best what they believe?"
+        hint: "Ask who is being spoken for."
+  b:
+    id: is-g08.u2.cb
+    title: Check B
+    items:
+      - id: is-g08.u2.cb.1
+        goal: is-g08.u2.o1
+        kind: recall
+        rationale: "Recall from lesson 5 of 16:36."
+        type: choice
+        prompt: "In 16:36, what is the message of the messengers?"
+        options:
+          - { id: serve, text: "Serve Allah and keep away from false gods.", correct: true, feedback: "Yes. These are the verse's two parts." }
+          - { id: travel, text: "Travel widely and build new towns.", feedback: "The verse tells the hearer to travel and see, but that is not the messengers' message, and no towns are mentioned." }
+          - { id: judge, text: "Find out who is guided and who is not.", feedback: "The verse says who was guided by Allah; it gives people no task of finding out." }
+        unsure: "What did the verse say after \"proclaiming\"?"
+        hint: "Think of the words the messengers are said to announce."
+      - id: is-g08.u2.cb.2
+        goal: is-g08.u2.o4
+        kind: meaning
+        rationale: "Meaning of describing from lesson 8."
+        type: choice
+        prompt: "Which sentence describes without judging?"
+        options:
+          - { id: day, text: "Many Jews keep Saturday as a day of rest.", correct: true, feedback: "Yes. It says who does what." }
+          - { id: lazy, text: "Some people use a holy day to be lazy.", feedback: "Lazy judges people and guesses their reasons." }
+          - { id: strict, text: "Those people have needlessly strict days.", feedback: "Needlessly is a rating." }
+        unsure: "Which line has no rating word?"
+        hint: "Look for a word that praises, blames or guesses."
+      - id: is-g08.u2.cb.3
+        goal: is-g08.u2.o2
+        kind: source
+        show: "q:5:46"
+        rationale: "Source use from lesson 6."
+        type: choice
+        prompt: "Which statement does this verse support?"
+        options:
+          - { id: confirm, text: "The Gospel Allah gave to Prophet Isa confirmed the Torah.", correct: true, feedback: "Yes. The verse says it." }
+          - { id: replace, text: "The Gospel tells people to set the Torah aside.", feedback: "The verse says the opposite of setting aside: it confirms." }
+          - { id: psalms, text: "The Gospel was given with the Psalms to Isa.", feedback: "The verse does not mention the Psalms." }
+        unsure: "What does the verse say the Gospel does to what came before?"
+        hint: "Find the repeated word about what was before."
+      - id: is-g08.u2.cb.4
+        goal: is-g08.u2.o3
+        kind: apply
+        rationale: "Application of lesson 7 to a new claim."
+        type: sort
+        prompt: "A study group writes four lines about messengers. Which do the lesson's verses support?"
+        categories:
+          - { id: yes, label: Supported }
+          - { id: no, label: Not supported }
+        items:
+          - { id: a, text: "Believers believe in Allah's messengers.", category: yes, feedback: "2:285 says this." }
+          - { id: b, text: "All messengers are mentioned to Prophet Muhammad.", category: no, feedback: "4:164 says some are not." }
+          - { id: c, text: "Muslims say they believe in what Musa and Isa received.", category: yes, feedback: "2:136 says this." }
+          - { id: d, text: "All messengers' lives went the same way.", category: no, feedback: "No verse here says it." }
+        hint: "For each line, find the verse that carries it."
+      - id: is-g08.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at speaking for another community, in a new setting."
+        type: choice
+        prompt: "A town guide has a paragraph about a temple. The writer is not a member. What should she do before printing it?"
+        options:
+          - { id: check, text: "Ask members whether it describes their belief fairly.", correct: true, feedback: "Yes. Followers can say whether they recognise it." }
+          - { id: praise, text: "Add kind words so that nobody could feel offended.", feedback: "Kind words do not make a description accurate." }
+          - { id: compare, text: "Explain each custom as a version of her own customs.", feedback: "That puts her own meaning into their practice." }
+        unsure: "Who can tell whether the words fit?"
+        hint: "Think of who is being described."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

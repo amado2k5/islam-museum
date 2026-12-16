@@ -1,0 +1,141 @@
+id: is-g08.u1.l2
+unit: is-g08.u1
+number: 2
+slug: in-the-cave-of-hira
+title: In the cave of Hira
+question: How did revelation begin?
+outcome:
+  id: is-g08.u1.o2
+  can: put the events of one report about the first revelation in order, and keep them apart from details added later
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: revelation, term: revelation, plain: "a message from Allah given to a prophet" }
+  - { id: report, term: report, plain: "an account passed on from the people who told it" }
+  - { id: detail, term: detail, plain: "one small piece of information" }
+sources: ["h:bukhari-3-g08", "q:96:1-5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils retell how revelation began. Yusra says: "It happened in a cave." Adam says: "It happened in a cave, late on a freezing night, and the wind was howling."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading the source, what should you do with Adam's extra words?
+        options:
+          - { id: check, text: "Check whether the source says them before repeating them.", correct: true, feedback: "Yes. A detail needs a source. Until you have checked, you cannot say it is part of the account." }
+          - { id: keep, text: "Keep them, since they make the event easier to picture.", feedback: "A clear picture can feel true without being in any source. What would you need to see first?" }
+          - { id: false, text: "Say they are certainly false, since Yusra did not mention them.", feedback: "Yusra's sentence is short. Leaving something out does not show that it is false." }
+        unsure: "Where could you look to find out which words belong to the account?"
+        hint: "Ask where each pupil could have got the words from."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: revelation
+      - type: source
+        ref: "h:bukhari-3-g08"
+        teach: |
+          A report in Sahih al-Bukhari (number 3), narrated by Aishah, says that revelation to Prophet Muhammad began with good dreams that came true. Then he came to love being alone, and worshipped in the cave of Hira for a number of nights, taking food. There the angel came and asked him to read. He went home to Khadijah with his heart beating hard.
+        applies: |
+          This is our summary of the first part of a long report. We use it to ask what happened in what order.
+      - type: text
+        text: |
+          The report says more about the meeting in the cave. Prophet Muhammad answered that he could not read. Three times the angel pressed him hard. After the third time the angel said the words that are now the first three verses of surah 96. At home, Prophet Muhammad asked to be covered. When the fear had left him, he told Khadijah what had happened, and she reassured him.
+      - type: gloss
+        term: report
+      - type: source
+        ref: "q:96:1-5"
+        teach: |
+          Here are the first five verses of surah 96. They tell the listener to read in the name of the Lord who creates. They say He created the human being from a clot and taught by the pen what people did not know.
+        applies: |
+          The words quoted in report 3 stop at the third verse. So we do not use report 3 to say when the fourth and fifth verses came.
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: sequence
+        evidence: guided
+        prompt: Put these events in the order the report gives.
+        items:
+          - { id: dreams, text: "Good dreams come true." }
+          - { id: cave, text: "Prophet Muhammad goes to the cave of Hira to worship." }
+          - { id: angel, text: "The angel asks him to read." }
+          - { id: home, text: "He returns to Khadijah." }
+          - { id: comfort, text: "Khadijah reassures him." }
+        orders:
+          - [dreams, cave, angel, home, comfort]
+        why: "The report starts with the dreams, then the time alone in Hira, where the angel came. He then went home, and after the fear left him he told Khadijah, who reassured him."
+        hint: "Start with what the report calls the beginning, then follow where he was."
+      - type: gloss
+        term: detail
+      - type: sort
+        id: inreport
+        evidence: guided
+        prompt: Which details are in the report, as described here?
+        categories:
+          - { id: in, label: "In report 3" }
+          - { id: not, label: "Not in report 3" }
+        items:
+          - { id: i1, text: "The cave was called Hira.", category: in, feedback: "The report names the cave." }
+          - { id: i2, text: "He took food for his stay.", category: in, feedback: "The report says so." }
+          - { id: i3, text: "It was a freezing night.", category: not, feedback: "The report gives no weather or season." }
+          - { id: i4, text: "He asked to be covered when he got home.", category: in, feedback: "Yes. This is in the report." }
+          - { id: i5, text: "The wind was howling outside the cave.", category: not, feedback: "Nothing about wind appears in the report." }
+        after: "Not in the report does not mean false. It means this report cannot support it."
+        hint: "For each one, ask whether the account above mentions it."
+
+  - id: repair
+    title: Repair the retelling
+    minutes: 2
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A retelling says: The angel asked him to read, and the night was long and dark."
+        moves:
+          - { label: The source says, text: "The angel came to him in the cave of Hira and asked him to read." }
+          - { label: Added later, text: "That the night was long and dark." }
+          - { label: The repair, text: "Keep the first part. Leave out the second, or say clearly that it is your own picture." }
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A museum club writes a card: "In the cave of Hira the angel asked Prophet Muhammad to read, just before sunrise."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should the club change?
+        options:
+          - { id: time, text: "Remove the time of day, which report 3 does not give.", correct: true, feedback: "Yes. The report names the cave and the request to read, but no time of day." }
+          - { id: cave, text: "Remove the name of the cave, since caves are rarely named.", feedback: "The report names the cave of Hira. How often caves are named is not the test." }
+          - { id: read, text: "Change the request to read into a request to write.", feedback: "The account says the angel asked him to read. Changing it moves away from the source." }
+        unsure: "Check each part of the card against the account of the report."
+        hint: "Take the card one phrase at a time and ask where each came from."
+        retry:
+          prompt: "Another card: Prophet Muhammad went home to Khadijah with his heart beating hard, and ran the whole way. What should be changed?"
+          options:
+            - { id: ran, text: "Remove the running, which the report does not mention.", correct: true, feedback: "Yes. The report says he returned with his heart beating hard. It does not say he ran." }
+            - { id: heart, text: "Remove the heart beating hard, since nobody could know it.", feedback: "The report itself says this. Keep it." }
+            - { id: home, text: "Say that he went to the market first, then went home.", feedback: "The report mentions no market. This adds a new detail." }
+
+recall:
+  - { id: is-g08.u1.l2.r1, q: "In report 3, what came before the angel's visit in the cave?", a: "Good dreams that came true, then a love of being alone and worshipping in the cave of Hira." }
+  - { id: is-g08.u1.l2.r2, q: "Why does a detail missing from a report not have to be false?", a: "A report does not tell everything. It only means that this report cannot support the detail." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write these on five slips: good dreams; time alone in Hira; the angel asks him to read; return to Khadijah; Khadijah reassures him. Mix them and lay them in order. Then write one extra detail of your own on a sixth slip and set it to one side, marked "not in this report".

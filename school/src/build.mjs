@@ -60,7 +60,9 @@ export async function buildSite(opts = {}) {
   // The browser is not sent the messages only a school with several courses shows.
   const shipped = (flat) => Object.fromEntries(Object.entries(flat).filter(([k]) => (many || !k.startsWith("many.")) && (hasWords || !k.startsWith("vocab."))));
   const routes = makeRoutes(site);
-  const publicCourses = site.courses.filter((c) => !c.fixture);
+  // Courses are shown by grade number (10 after 9, never after 1), and within a grade in the catalogue's order.
+  const gradeNumber = (c) => site.catalog.grades.find((g) => g.id === c.grade)?.number ?? 0;
+  const publicCourses = site.courses.filter((c) => !c.fixture).sort((a, b) => gradeNumber(a) - gradeNumber(b));
   const courses = target === "fixture" ? site.courses : publicCourses;
   const primary = publicCourses[0] ?? courses[0];
   if (!primary) return { ok: false, stage: "check", errors: ["content/catalog.yaml lists no course"], warnings: [] };

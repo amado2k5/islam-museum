@@ -1,0 +1,144 @@
+id: is-g07.u4.l16
+unit: is-g07.u4
+number: 16
+slug: grandpa-nabil-is-unwell
+title: Grandpa Nabil is unwell
+question: What changes when someone is ill?
+outcome:
+  id: is-g07.u4.o4
+  can: apply the principle of ease to a fictional patient and name who to ask about the details
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: patient, term: patient, plain: "a person who is ill and being looked after" }
+  - { id: makeup, term: make up days, plain: "to fast later the days that were missed" }
+sources: ["q:2:184", "h:bukhari-1117", "h:bukhari-4507", "h:bukhari-4505"]
+
+steps:
+  - id: open
+    title: A worried grandchild
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a story, Grandpa Nabil is ill in Ramadan. He cannot stand up to pray at the moment. His grandchild Tariq asks, "Does he stop praying until he is better?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the sources to say about prayer in illness?
+        options:
+          - id: way
+            text: The way of praying can change to fit what the person is able to do.
+            correct: true
+            feedback: "Let us check this in a report. It is a good expectation, and you will see whether it holds."
+          - id: stop
+            text: The prayer is put aside until the person is able to stand again.
+            feedback: "Keep this idea and test it against the report. Watch what it says to a person who cannot stand."
+          - id: same
+            text: The person must pray standing, as usual, however hard it is.
+            feedback: "Keep this idea and test it against the report. Watch whether it gives any other way."
+        unsure: "Think about what you learned about ease: might it apply to illness too? Check in the next step."
+        hint: "Ask: what would a report need to say to settle this?"
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-1117"
+        teach_heading: Prayer and illness
+        teach: |
+          A report in Sahih al-Bukhari (number 1117), narrated by Imran ibn Husayn, says that he was ill and asked Prophet Muhammad about prayer. He was told to pray standing; if he could not stand, sitting; and if he could not sit, lying on his side.
+      - type: gloss
+        term: patient
+      - type: source
+        ref: "q:2:184"
+        teach_heading: Fasting and illness
+        teach: |
+          About a certain number of days of fasting, the verse says that someone sick or on a journey fasts the same number of other days. It also speaks of a ransom, feeding a person in need. This is not a swap that anyone may choose: the reports below say more. Here we are thinking of an illness that passes, after which the days can be fasted. It says doing good freely is better for the doer, and that fasting is better for you, if you only knew.
+      - type: source
+        ref: "h:bukhari-4507"
+        teach: "Salamah ibn al-Akwa said that at first whoever wished could leave the fast and feed a person instead, until the next verse was revealed and replaced that choice."
+      - type: source
+        ref: "h:bukhari-4505"
+        teach: "Ibn Abbas said that the words still apply to an old man or woman who cannot fast. A lasting illness is a question of its own: ask a doctor and a scholar."
+      - type: gloss
+        term: makeup
+      - type: text
+        text: |
+          Both sources make room for a person who is ill, one for prayer and one for fasting. Neither says how ill a particular person must be. That depends on the real case, so it is a question for people who know it.
+      - type: safety
+        title: Health comes with help
+        text: |
+          If someone is very unwell or in danger, tell a trusted adult straight away and get help. Questions about health go to a doctor, and questions about a religious duty go to a scholar you trust.
+
+  - id: try
+    title: Apply it
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A fictional patient can sit but cannot stand, and asks about prayer."
+        moves:
+          - { label: What is known, text: "She can sit. She cannot stand." }
+          - { label: What the report says, text: "If you cannot stand, pray sitting." }
+          - { label: What to ask, text: "A scholar can explain the details of sitting prayer." }
+      - type: order
+        id: positions
+        evidence: guided
+        prompt: Put the three ways in the order the report gives them, starting with the first.
+        items:
+          - { id: stand, text: "Pray standing." }
+          - { id: sit, text: "Pray sitting." }
+          - { id: side, text: "Pray lying on your side." }
+        orders:
+          - [stand, sit, side]
+        why: "The report moves to the next way only when the person cannot manage the one before."
+        hint: "Which way comes before a person says, \"I cannot manage that\"?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In another story, Mrs Huda is ill in Ramadan. Her doctor is checking on her. Her son asks, "Should she fast today?"
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the most careful answer for the son?
+        options:
+          - id: ask
+            text: The verse gives the sick other days; ask her doctor about health and a scholar about duty.
+            correct: true
+            feedback: "Yes. The principle is clear, and the people who know her case decide the rest with her."
+          - id: must
+            text: The verse says fasting is better, so she ought to carry on unless she collapses.
+            feedback: "The verse does end by speaking of fasting as better, but it also gives the sick other days. It does not tell anyone to wait until they collapse."
+          - id: stop
+            text: The verse gives the sick other days, so her son can decide that she must not fast.
+            feedback: "A son cannot judge her illness or her duty. Ask the people who know, and remember that she is the one who is ill."
+        reason:
+          prompt: Why not give a yes or no from the story alone?
+          options:
+            - { id: unknown, text: "The story does not say how ill she is or what her doctor advises.", correct: true, feedback: "Yes. Facts that change the answer are missing." }
+            - { id: nosource, text: "The sources say nothing at all about people who are ill.", feedback: "A verse and a report in this lesson speak of the sick." }
+            - { id: alike, text: "Each illness is the same, so there is nothing to find out.", feedback: "Illnesses differ a great deal. That is why the facts matter." }
+        unsure: "What do you not know about Mrs Huda's illness?"
+        hint: "Ask: which facts would change the answer, and who has them?"
+        retry:
+          prompt: "Another one. A fictional pupil asks, \"My teacher in the story cannot stand. Must he miss the prayer?\" What do you say?"
+          options:
+            - { id: sit, text: "The report says to pray sitting, and a scholar can explain how.", correct: true, feedback: "Yes. It follows the report and sends the details to someone who knows." }
+            - { id: skip, text: "He may leave the prayer out and pray twice when he recovers.", feedback: "The report does not say to leave it out. It gives another way to pray." }
+            - { id: force, text: "He has to stand with help, since standing is mentioned first.", feedback: "Standing comes first, but the report says what to do if a person cannot." }
+
+recall:
+  - { id: is-g07.u4.l16.r1, q: "According to the report in Sahih al-Bukhari 1117, what are the three ways of praying for an ill person, in order?", a: "Standing; if unable, sitting; if unable to sit, lying on the side." }
+  - { id: is-g07.u4.l16.r2, q: "Who should be asked when someone is ill and a duty is in question?", a: "A doctor about health and a scholar you trust about the duty. If there is danger, tell a trusted adult straight away." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three steps going down: standing, sitting, lying on the side. Beside them, write two people you would ask about a fictional patient and what each could help with.

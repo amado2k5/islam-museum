@@ -1,0 +1,123 @@
+id: is-g08.u7.l26
+unit: is-g08.u7
+number: 26
+slug: say-it-clearly
+title: Say it clearly
+question: What should a seller and a buyer make clear?
+outcome:
+  id: is-g08.u7.o26
+  can: write a fair description that states the faults, what was checked and what is not known
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: defect, term: defect, plain: "a fault or weakness in a thing" }
+  - { id: describe, term: description, plain: "words that tell what a thing is like" }
+  - { id: blessing, term: blessing, plain: "good that Allah gives in something" }
+sources: ["h:bukhari-2079"]
+
+steps:
+  - id: open
+    title: Two notices
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up notice reads: "Desk lamp. Lovely! Works great!" The seller knows that the lamp switches itself off if the cable is moved.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most important thing missing from the notice?
+        options:
+          - { id: fault, text: "That the lamp goes off when the cable moves.", correct: true, feedback: "Yes. The seller knows it, the buyer cannot tell from the notice, and it matters for using the lamp." }
+          - { id: colour, text: "The exact shade of the lamp's colour.", feedback: "Colour can help, and a buyer can see it on meeting the seller. Which fact can the buyer not find at a glance?" }
+          - { id: praise, text: "A few more words about how good it is.", feedback: "More praise adds no facts. Look for something the seller knows and the buyer does not." }
+        unsure: "What does the seller know that the buyer would want to know?"
+        hint: "Ask what could surprise the buyer after they get home."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-2079"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2079), narrated by Hakim ibn Hizam, says that the buyer and the seller have a choice to keep or cancel while they have not parted. If they tell the truth and make things clear, their sale is blessed. If they hide things and lie, the blessing of the sale is lost.
+        applies: |
+          We use the part about truth and clarity. It is addressed to both sides, not only the seller. This lesson does not explain or test how the choice to cancel works. A teacher or scholar you trust can.
+      - type: gloss
+        term: blessing
+      - type: gloss
+        term: defect
+      - type: gloss
+        term: describe
+      - type: text
+        text: |
+          A buyer has things to make clear too. If the money is in coins that will take time to count, or can only be paid next week, the seller needs to hear it before agreeing.
+
+          A fair description can keep its good news. It adds the faults, and it is honest about what nobody has tried.
+      - type: example
+        title: A worked example
+        setup: "A seller has a used kettle. The lid is loose. Nobody has tried it since last winter."
+        moves:
+          - { label: What it is, text: "Used electric kettle." }
+          - { label: The defect, text: "The lid is loose and does not click shut. Do not use it until an adult has had it checked or repaired." }
+          - { label: What is not known, text: "Not tried since last winter, so I cannot say that it works." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: A seller drafts a notice for a tent. What job does each sentence do?
+        categories:
+          - { id: fault, label: "States a fault" }
+          - { id: unknown, label: "States what is not known" }
+          - { id: praise, label: "Praises without a fact" }
+        items:
+          - { id: s1, text: "One tent pole is cracked.", category: fault, feedback: "This names a weakness a buyer can check." }
+          - { id: s2, text: "I have not tried it in rain.", category: unknown, feedback: "It says honestly what nobody has tested." }
+          - { id: s3, text: "You will love it!", category: praise, feedback: "It gives a feeling and no fact about the tent." }
+          - { id: s4, text: "The door zip sticks halfway.", category: fault, feedback: "This tells the buyer what goes wrong and where." }
+          - { id: s5, text: "I don't know if all the pegs are there.", category: unknown, feedback: "The seller has not counted, and says so." }
+        hint: "Ask of each sentence: what could a buyer learn or check from it?"
+      - type: safety
+        title: Faults that could hurt
+        text: |
+          Some faults could cause injury, such as a damaged cable, a lamp that cuts out when its cable moves or a loose kettle lid. Telling the buyer is not enough. Do not test the item. Keep it out of use until a responsible adult has had it checked or repaired.
+
+  - id: elsewhere
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A pupil is selling a board game. Two of the playing cards are torn. The pupil has not checked whether all the other cards are in the box.
+      - type: choice
+        id: game
+        evidence: independent
+        prompt: Which description is fair?
+        options:
+          - { id: fair, text: "\"Two cards are torn. I have not counted the others.\"", correct: true, feedback: "Yes. It states the known fault and what is not known." }
+          - { id: full, text: "\"Two cards are torn. All of the other cards are there.\"", feedback: "The torn cards are stated, but nobody has counted the others. The second sentence claims more than the seller knows." }
+          - { id: soft, text: "\"Well used and well loved. A few signs of happy games.\"", feedback: "A buyer could not tell from this that two cards are torn, or that the set may not be complete." }
+        unsure: "What does the pupil know, and what has the pupil not checked?"
+        hint: "Check each sentence of a description: does the seller actually know it?"
+        retry:
+          prompt: "Another one. A torch works today. Its battery cover is missing. The seller does not know how old the batteries are. Which description is fair?"
+          options:
+            - { id: fair, text: "\"Works today. No battery cover. Battery age not known.\"", correct: true, feedback: "Yes. It gives what was seen, the fault and the unknown." }
+            - { id: new, text: "\"Works today. No battery cover. Batteries are nearly new.\"", feedback: "Nothing shows that the batteries are nearly new. The seller does not know their age." }
+            - { id: works, text: "\"Works perfectly. A bright, strong torch for any trip.\"", feedback: "It leaves out the missing cover, and it promises more than one day of working can show." }
+
+recall:
+  - { id: is-g08.u7.l26.r1, q: "What does the report in Bukhari 2079 say about truth and clarity in a sale?", a: "If buyer and seller tell the truth and make things clear, their sale is blessed. If they hide things and lie, the blessing is lost." }
+  - { id: is-g08.u7.l26.r2, q: "What three things can a fair description of a used item state?", a: "What it is, its known faults, and what has not been checked or is not known." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a used object, such as an umbrella. Give it one fault and one thing you have not tried. Write a notice of three lines: what it is, the fault, and what is not known. Then write one question a buyer might still ask.

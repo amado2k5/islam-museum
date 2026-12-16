@@ -1,0 +1,253 @@
+id: is-g07.u1
+number: 1
+slug: unit-1
+title: Answering for your choices
+question: What are you answerable for?
+intro: |
+  Seedlings left dry, a spoiled poster, a held door, a broken model. In this unit you work out what is in a person's care, what they chose and what they did not, why small acts count, and what you can fairly say when you did not see everything.
+lessons: [is-g07.u1.l1, is-g07.u1.l2, is-g07.u1.l3, is-g07.u1.l4]
+likely_error: "Thinking that being responsible means being blamed for everything that goes wrong."
+repair: "You answer for your own choices and for what is in your care, as far as you are able. After any mishap you can still choose a good next step."
+summary_points:
+  - "Something can be in your care without being yours. Ask what is in your care and what you owe it."
+  - "Tell apart your own choice, another person's choice and something nobody chose. Then choose what to do next."
+  - "Qur'an 2:286 says that Allah does not ask of a soul more than it is able to do."
+  - "Small good and small ill both count. Follow an act forward to its likely effects."
+  - "Say what you observed, label what you inferred, and check without accusing."
+key_visual: is-g07-u1-care-map
+handout:
+  title: A circle of care
+  task: |
+    Draw a small circle for a made-up pupil. Around it, write one borrowed thing, one agreed job, one living thing to look after and one thing they said. Join each to the circle and write what is owed. Then add, outside the lines, one thing nearby that is not their job.
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u1.inv
+  title: Rayan's week of care
+  minutes: 20
+  brief: "A week of notes about a fictional pupil. Work out what was in Rayan's care, what went wrong and whose choice it was, then draw a map of his circle of care."
+  steps:
+    - id: notes
+      title: Read the week's notes
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Monday: Rayan borrows a library book. Tuesday: he agrees to feed the class fish on Thursday. Wednesday: a gust nobody expected blows his worksheet out of an open window while he is holding it. Thursday: he forgets the fish until the afternoon. Friday: a classmate takes the library book from Rayan's desk without asking and bends the cover.
+        - type: sort
+          id: care-sort
+          evidence: guided
+          prompt: Which of these did the notes put in Rayan's care?
+          categories:
+            - { id: care, label: In his care }
+            - { id: out, label: Not shown to be in his care }
+          items:
+            - { id: book, text: The library book he borrowed, category: care, feedback: "He borrowed it, so he looks after it until it is returned." }
+            - { id: fish, text: Feeding the class fish on Thursday, category: care, feedback: "He agreed to the job." }
+            - { id: sheet, text: The worksheet he was holding, category: care, feedback: "He had it with him to look after, even though a gust took it." }
+            - { id: others, text: A classmate's decision to take the book without asking, category: out, feedback: "Rayan looks after the book, but the decision to take it was the classmate's." }
+          hint: "Ask: was it lent, agreed to, or held by him?"
+    - id: causes
+      title: Whose choice?
+      minutes: 5
+      blocks:
+        - type: sort
+          id: cause-sort
+          evidence: guided
+          prompt: Where did each problem come from? Use only the notes.
+          categories:
+            - { id: mine, label: Rayan's own choice or lapse }
+            - { id: other, label: Another person's choice }
+            - { id: none, label: Nobody's choice }
+          items:
+            - { id: sheet, text: The worksheet blew out of the window., category: none, feedback: "The note says nobody expected the gust." }
+            - { id: fish, text: The fish were not fed until the afternoon., category: mine, feedback: "It was his job and he forgot it. He did not mean harm, but it was his to do." }
+            - { id: cover, text: The library book's cover was bent., category: other, feedback: "A classmate took it without asking and bent it. Rayan can still tell the librarian." }
+          hint: "Ask who did something, or did not do their job."
+        - type: choice
+          id: next-step
+          evidence: guided
+          prompt: The book is still in Rayan's care. What is a fair next step about the cover?
+          options:
+            - { id: tell, text: "Tell the librarian honestly what happened to the cover.", correct: true, feedback: "Yes. He did not bend it, and he can still look after it by being honest." }
+            - { id: hide, text: "Return it quietly and hope that nobody checks the cover.", feedback: "This hides damage to something lent to him. The librarian should know." }
+            - { id: pay, text: "Say he bent it himself, so that nobody else is involved.", feedback: "It is kind in aim but untrue. He can tell what happened calmly, without attacking anyone." }
+          unsure: "What can he say that is both true and helpful?"
+          hint: "Look for honesty that does not claim more than the notes show."
+    - id: map
+      title: Draw the map
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different pupil, Maya, borrowed a ball."
+          moves:
+            - { label: In her care, text: "The ball, until it is returned." }
+            - { label: Owed, text: "Keep it safe and give it back." }
+            - { label: Next step if it goes flat, text: "Tell the owner and ask how to help." }
+        - type: teachback
+          id: map-report
+          prompt: "Draw Rayan's circle of care: the book, the fish and the worksheet. For each, write what he owes. Then say in two sentences what was not his choice."
+          model: |
+            The book: keep it safe, return it and tell the librarian about the cover. The fish: feed them as agreed, or say early that he cannot; he can feed them now and tell the teacher. The worksheet: take care of it and ask for another. The gust and the classmate's act were not Rayan's choice.
+          criteria:
+            - "Each thing in his care has something owed to it."
+            - "It says which problem came from Rayan's own lapse."
+            - "It does not blame him for what he did not choose."
+        - type: choice
+          id: check-map
+          evidence: independent
+          prompt: "A note arrives: \"Rayan is careless. All three problems are his fault.\" What is the best reply?"
+          options:
+            - { id: part, text: "Forgetting the fish was his lapse; the other two were not his choice.", correct: true, feedback: "Yes. It owns what is his and no more, and it judges the act, not the person." }
+            - { id: none, text: "None of it was his fault, since he meant no harm at any point.", feedback: "He meant no harm, but the fish were his job and he forgot them." }
+            - { id: all, text: "Agreed, since all three things were in his care when they went wrong.", feedback: "In his care does not mean that every harm was his choice. Look at how each happened." }
+          unsure: "Take each problem in turn and ask who chose."
+          hint: "Check the note against each of the three days."
+          retry:
+            prompt: "Another one. Someone says, \"Zara lost the match for us: it was raining.\" What is the best reply?"
+            options:
+              - { id: rain, text: "The rain was nobody's choice, so it is not fair to put it on Zara.", correct: true, feedback: "Yes. Nothing here shows a choice of hers that led to the result." }
+              - { id: half, text: "Zara must share the fault, because she was playing in the rain too.", feedback: "Being there is not the same as causing. Look for a choice of hers." }
+              - { id: other, text: "It is fairer to blame the captain, who must have chosen the day.", feedback: "Nothing shows that. It moves blame to someone else by a guess." }
+  product: "A circle-of-care map with three things, what is owed to each, and two sentences on what Rayan did not choose."
+  self_check:
+    - "Each thing on my map has something owed to it."
+    - "I kept Rayan's own lapse apart from the gust and the classmate's act."
+    - "I wrote a next step, not only who was at fault."
+  paper: "Copy the five days onto five slips. Sort them into lent or agreed or held, then draw the circle and the lines on paper."
+checks:
+  a:
+    id: is-g07.u1.ca
+    title: Check A
+    items:
+      - id: is-g07.u1.ca.1
+        goal: is-g07.u1.o1
+        kind: recall
+        rationale: "Recall of the two questions for seeing a responsibility, from lesson 1."
+        type: choice
+        prompt: "Which pair of questions helps you see what someone is responsible for?"
+        options:
+          - { id: care, text: "What is in their care, and what do they owe it?", correct: true, feedback: "Yes. These find both the thing and the duty." }
+          - { id: own, text: "What do they own, and how much did it cost them?", feedback: "A borrowed thing or an agreed job can be in your care without being owned." }
+          - { id: blame, text: "What went wrong near them, and who noticed it?", feedback: "Being near a problem does not show that it was their job." }
+        unsure: "Think of a borrowed thing. What would you need to know about it?"
+        hint: "Ask which questions still work for something that is only borrowed."
+      - id: is-g07.u1.ca.2
+        goal: is-g07.u1.o2
+        kind: meaning
+        rationale: "Meaning of accident against choice, from lesson 2."
+        type: choice
+        prompt: "What makes something an accident, in the sense used here?"
+        options:
+          - { id: nobody, text: "It happens without anybody choosing it or meaning it.", correct: true, feedback: "Yes. Then you still ask what to do next." }
+          - { id: unmeant, text: "The person did not want the result, whatever they chose.", feedback: "A person can choose a risky act without wanting the harm. Their choice is still part of it." }
+          - { id: small, text: "The damage that follows from it is only very small.", feedback: "Size does not decide it. An accident can be large or small." }
+        unsure: "Think of someone leaving a poster out after a rain warning. Did they choose something?"
+        hint: "Ask whether it is about wanting, choosing or size."
+      - id: is-g07.u1.ca.3
+        goal: is-g07.u1.o3
+        kind: source
+        show: "q:99:7-8"
+        rationale: "Reading 99:7-8 for what it says, from lesson 3."
+        type: choice
+        prompt: "Which statement keeps to what these two verses say?"
+        options:
+          - { id: both, text: "Even a tiny amount of good or of ill will be seen by the one who does it.", correct: true, feedback: "Yes. It covers both good and ill, however small." }
+          - { id: good, text: "A tiny amount of good will be seen, and a tiny amount of ill will not count.", feedback: "The second verse speaks of ill at the same tiny weight." }
+          - { id: others, text: "A tiny act of good or ill will always spread to many other people.", feedback: "That may happen in a story, but these verses do not say it." }
+        unsure: "Read both verses. What happens to the good, and what happens to the ill?"
+        hint: "Check each statement against both verses, one at a time."
+      - id: is-g07.u1.ca.4
+        goal: is-g07.u1.o4
+        kind: apply
+        rationale: "Observation against inference applied to a new scene, from lesson 4."
+        type: choice
+        prompt: "Sami sees a friend's bag by an open cupboard. Snacks are gone from the cupboard. What can he honestly say?"
+        options:
+          - { id: saw, text: "\"I saw the bag by the open cupboard. I didn't see anyone take anything.\"", correct: true, feedback: "Yes. It gives what was seen and where his knowledge stops." }
+          - { id: took, text: "\"My friend took them. The bag was right beside the open cupboard door.\"", feedback: "A bag nearby is a clue with many explanations." }
+          - { id: not, text: "\"My friend did not take them. A good friend would never do that.\"", feedback: "Loyal, but he did not see what happened either way." }
+        unsure: "Which part did Sami see, and which part happened out of sight?"
+        hint: "Look for the answer that claims no more than Sami saw."
+      - id: is-g07.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: blame for everything that goes wrong."
+        type: choice
+        prompt: "Noor was in charge of the drinks table. A sudden power cut turned off the lights and a guest knocked over a jug. Noor says, \"All my fault.\" What is fair?"
+        options:
+          - { id: part, text: "The cut was not her choice; she can still help to mop up safely.", correct: true, feedback: "Yes. It frees her from what she did not choose and keeps a good next step." }
+          - { id: agree, text: "She is right, since the jug stood on the table that was in her care.", feedback: "Her care covers how she ran the table, not a power cut she could not control." }
+          - { id: guest, text: "It is all the guest's fault, so Noor can walk away and leave it.", feedback: "The story gives no careless choice by the guest, and the spill still needs attention." }
+        unsure: "What did Noor choose, and what could she not control?"
+        hint: "Ask about the cause, then about the next step."
+  b:
+    id: is-g07.u1.cb
+    title: Check B
+    items:
+      - id: is-g07.u1.cb.1
+        goal: is-g07.u1.o3
+        kind: recall
+        rationale: "Recall of the report in Muslim 2626, from lesson 3."
+        type: choice
+        prompt: "The report in Sahih Muslim (number 2626) says not to think little of any good deed. Which example does it give?"
+        options:
+          - { id: face, text: "Meeting your brother with a cheerful face.", correct: true, feedback: "Yes. A very small thing is given as the example." }
+          - { id: gift, text: "Giving your brother a gift that costs a lot.", feedback: "The report's example costs nothing." }
+          - { id: speech, text: "Giving your brother a long speech of advice.", feedback: "The report names something much smaller than a speech." }
+        unsure: "The example is about how you look when you meet someone."
+        hint: "Ask which example fits the idea of something very small."
+      - id: is-g07.u1.cb.2
+        goal: is-g07.u1.o1
+        kind: meaning
+        rationale: "Meaning of 'in your care', from lesson 1."
+        type: choice
+        prompt: "Which example shows something in a person's care that they do not own?"
+        options:
+          - { id: lent, text: "A camera lent to Maya for the school day.", correct: true, feedback: "Yes. It is someone else's, and for the day she looks after it." }
+          - { id: mine, text: "A pencil case that Maya bought for herself.", feedback: "That is in her care, but she owns it." }
+          - { id: shop, text: "A camera that Maya walked past in a shop.", feedback: "Nothing lent it or trusted it to her." }
+        unsure: "Look for the thing that belongs to someone else but is trusted to Maya."
+        hint: "Ask two things about each: is it hers, and was it trusted to her?"
+      - id: is-g07.u1.cb.3
+        goal: is-g07.u1.o2
+        kind: source
+        show: "q:2:286"
+        rationale: "Reading 2:286 for what it says, from lesson 2."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: scope, text: "Allah does not ask of a soul more than it is able to do.", correct: true, feedback: "Yes. The verse opens with this." }
+          - { id: nothing, text: "Whatever a person does by mistake has no effect on anyone.", feedback: "The verse holds a prayer about forgetting and mistakes; it does not say they affect no one." }
+          - { id: all, text: "Each person answers for everything that happens around them.", feedback: "The verse speaks of what a soul has earned and deserved, not of everything around it." }
+        unsure: "Look at the first sentence of the verse."
+        hint: "Match each statement to a line of the verse."
+      - id: is-g07.u1.cb.4
+        goal: is-g07.u1.o4
+        kind: apply
+        rationale: "Sorting observation from inference in a new scene, from lesson 4."
+        type: sort
+        prompt: "Hana walks past a room and sees a window open and papers on the floor. Sort her sentences."
+        categories:
+          - { id: obs, label: Observed }
+          - { id: inf, label: Inferred }
+        items:
+          - { id: window, text: "The window is open.", category: obs, feedback: "She can see this." }
+          - { id: papers, text: "Papers are on the floor.", category: obs, feedback: "She can see this too." }
+          - { id: wind, text: "The wind blew them off.", category: inf, feedback: "A likely idea, but she did not see it happen." }
+          - { id: who, text: "Someone was careless.", category: inf, feedback: "She saw nobody and no act." }
+        hint: "Could she point at it, or did she work it out?"
+      - id: is-g07.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a shared task."
+        type: choice
+        prompt: "In a group display, Tariq made the title. Another pupil glued the pictures crookedly. Tariq says he must be blamed for the pictures. What is fair?"
+        options:
+          - { id: own, text: "He answers for the title; the gluing was another's choice, and he may offer help.", correct: true, feedback: "Yes. It keeps his part and another's apart and leaves room to help." }
+          - { id: group, text: "He is to blame for all of it, because anyone in a group chose every part of it.", feedback: "Being in a group does not mean he chose the other pupil's gluing." }
+          - { id: none, text: "He has nothing to do with the display now, since the pictures were not his job.", feedback: "His title is still his, and offering help is a good choice." }
+        unsure: "Which part was Tariq's job?"
+        hint: "Ask who did which part."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

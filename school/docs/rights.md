@@ -16,7 +16,7 @@ The public version of this record is the Sources page of the school (`sources/re
 | English meaning of those verses | Marmaduke Pickthall, *The Meaning of the Glorious Koran*, London: A. A. Knopf, 1930 | Public domain in the United States (published 1930) and in countries with a term of life plus 80 years or less (Pickthall died in 1936) | Under every verse; Sources page, with the link to the scan |
 | Hadith | Sahih al-Bukhari, Sahih Muslim (classical Arabic collections) | No text of a report and no translation is reproduced: each report is cited by number and narrator and described in the school's own words | Under every report; Sources page |
 | Lessons, questions, answers, podcast script | Islam Museum (written with an AI system) | CC BY-SA 4.0, "to the extent that Islam Museum holds rights" | Footer of every page; Sources page |
-| 31 drawings (`assets/art/*.svg`: 15 in Islamic Studies 6, 16 in Hadith 6) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+| 59 drawings (`assets/art/*.svg`: 15 in Islamic Studies 6, 16 in Hadith 6, 13 in Islamic Studies 7, 15 in Islamic Studies 8) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
 | Line icons and the emblem | Written by hand in `src/lib/render/shell.mjs` | MIT, with the software | Sources page ("The school's software") |
 | Scripts and stylesheet | Islam Museum | MIT (`LICENSE` at the repository root) | Sources page |
 | Fonts: Atkinson Hyperlegible Next, Noto Naskh Arabic, Noto Nastaliq Urdu, Amiri Quran | Their project authors | SIL Open Font Licence 1.1 | Each family's licence text is published at `/assets/fonts/licences/<family>.txt`; Sources page |
@@ -93,3 +93,24 @@ recording exists), no third-party script, analytics or embed.
   no page of the printed book, stops the build (`src/lib/schema.mjs`, `src/lib/load.mjs`).
 - A new source, picture, font or recording is added to the registers in the same change, with its
   rights line, before it is used.
+
+## Islamic Studies 7 (`is-g07`), 16 December 2026
+
+Same rules as above. New sources: al-Bukhari 13, 39, 893, 1117, 1312, 1933, 1943, 1946, 1947, 1968, 2410, 2449,
+4505, 4507, 5534, 6011, 6114, 6126, 6309; Muslim 686, 687, 2626; Sunan Abi Dawud 4398 (graded sound by al-Albani
+and others, weak by Zubayr Ali Zai); al-Nawawi's opening of the chapter on repentance in Riyad al-Salihin. All are
+cited by number or name and described in the school's words; no translation is reproduced. The new verses of the
+Pickthall English were compared with the 1930 scan; one printed spelling (5:8) is recorded as a correction.
+13 drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.
+
+## Islamic Studies 10 (`is-g10`), 16 December 2026
+
+- **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5, for this course; CC BY-SA 4.0.
+  No third-party picture, photograph or recording. No ChatGPT or Gemini picture was used.
+- **Qur'an:** whole verses from the museum's frozen Tanzil records; Pickthall 1930, compared with the scan
+  (archive.org `MN40248ucmf_9`); differences are in `sources/translation-corrections.yaml`.
+- **Reports:** cited by collection and number in the school's words; checked in the open hadith dataset.
+- **Classical Arabic works** (al-Mustasfa, al-Munqidh, Fasl al-Maqal, Kitab al-Tawhid, Dar' Ta'arud al-'Aql
+  wa-al-Naql, al-Muwafaqat, Tafsir Ibn Kathir): public domain works, read as OpenITI digital texts of named
+  editions and restated; no editor's note, translation or verbatim passage is reproduced.
+- **Museum records:** facts on theology, pasture reserves and endowments, CC0.

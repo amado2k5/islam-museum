@@ -232,3 +232,9 @@ Total read across all three parts: 340 pages (Part 1: 111 pages + Part 2: 110 pa
 Course approval: Not granted. All three parts of is-g10 remain draft and require human scholarly, pedagogical, and technical review before publication.
 
 is-g10-part3.pdf
+
+## Check of the changed text, in the same chat
+
+Gemini said it had read the whole change file in full and did not approve the course. It raised one medium
+point, logged here as G-R01: in is-g10.u6.l22 the words "No commentator is named." were left over from the earlier
+draft and contradicted the sentence naming Ibn Kathir. It proposed removing them.

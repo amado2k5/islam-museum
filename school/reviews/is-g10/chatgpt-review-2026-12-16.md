@@ -1106,3 +1106,226 @@ No religious accuracy certification given.
 No publication approval given.
 
 The exact classical editions, the complete Arabic text verification and the live site's interactive behaviour remain outside what I could conclusively verify in this review.
+
+## Check of the changed text, in the same chat
+
+IS-G10 — Revision review
+
+Read in full: 916 of 916 lines of is-g10-changes.txt, including all additions, deletions and surrounding context.
+
+Severity
+
+Findings
+
+Critical
+
+0
+
+High
+
+0
+
+Medium
+
+11
+
+Total
+
+11
+
+Both previous high-severity findings, concerning waqf and the umbrella question's answer key, have been substantively corrected. I have excluded the deferred low-severity findings and six doubts.
+
+Remaining and newly introduced findings
+C2-M01 — Kalam and rational argument remain conflated
+
+Location: l05.yaml, second recall question; l30.yaml, explanation and worked example.
+
+Severity: Medium — remaining C-M03.
+
+The revised lesson correctly places Hanbalis within Sunni Islam. However, the recall answer still says:
+
+Regarded rational argument about creed as a blameworthy innovation.
+
+Lesson 30 contrasts critics of kalam with al-Maturidi's acceptance of rational proof. These are not necessarily opposing positions: critics of particular methods of kalam could also employ rational arguments.
+
+Fix: Distinguish criticism of kalam as a theological method from criticism of reasoning generally. Carry that distinction into the worked example and recall answer.
+
+C2-M02 — Only half of the al-Ghazali mathematics finding was addressed
+
+Location: l10.yaml, explanation of al-Munqidh min al-Dalal.
+
+Severity: Medium — remaining C-M09.
+
+Changing theology to metaphysics is appropriate. However, the change file contains no revision addressing the other part of the original finding: al-Ghazali's concern about learners uncritically adopting philosophers' religious conclusions because of their confidence in mathematical demonstrations. This concern is explicit in his discussion.
+[Arabic text]
+
+Fix: Restore that historically specific religious concern, attributed to al-Ghazali.
+
+C2-M03 — Ritual purification remains incompletely described
+
+Location: l13.yaml, explanation of Qur'an 5:6.
+
+Severity: Medium — remaining C-M10.
+
+The qualification concerning an existing state of purity is helpful, but the restatement still omits the verse's separate instruction concerning major ritual impurity.
+
+Fix: Add:
+
+The verse also distinguishes major ritual impurity, which requires full purification. Scholars explain the detailed conditions.
+
+This distinction is explicitly present in Qur'an 5:6.
+Translation
+
+C2-M04 — The fasting concession still sounds unconditional
+
+Location: l18.yaml, explanation, sorting exercise and paper exercise; units/u5.yaml, assessment and model.
+
+Severity: Medium — remaining C-M11.
+
+The added qualifications improve the lesson, but statements such as these remain:
+
+For the sick or the traveller, the days move.
+
+A sick person fasts the same number of other days.
+
+The second statement is still classified as unconditionally supported by the verse. The distinction between permission to postpone fasting and an obligation to postpone it is not sufficiently clear. The hadith record establishes that postponement was not mandatory for every traveller.
+sunnah.com
++1
+
+Fix:
+
+Those who miss fasts under the concession described in the verse make them up on other days. Scholars explain its conditions and distinguish different circumstances, including lasting illness.
+
+Change the assessed statements themselves, rather than relying only on qualifications in their feedback.
+
+C2-M05 — Newly introduced family-lineage example reads as an unattributed ruling
+
+Location: l15.yaml, sort2, item i6.
+
+Severity: Medium — new.
+
+Nobody is allowed to give a child a false father on the family record.
+
+This wording unnecessarily introduces a categorical ruling in the school's voice. It may also confuse biological descent with the legitimate recording of adoptive parents or guardians.
+
+Fix: Use a descriptive fictional example:
+
+A record containing deliberately false information about a child's biological descent is corrected.
+
+Retain the distinction between biological descent and other family relationships.
+
+C2-M06 — The definition of maslaha mursala needs one further qualification
+
+Location: l17.yaml, explanation of al-Ghazali's categories.
+
+Severity: Medium — remaining C-M16.
+
+One that does return to such a purpose is not outside those sources; he calls it maslaha mursala.
+
+This could imply that every benefit connected to a recognised purpose is maslaha mursala, including benefits supported by a specific textual basis.
+
+Al-Ghazali distinguishes consideration returning to analogy based on a specific textual foundation from consideration supported by the wider purposes established through numerous sources.
+ablibrary.net
++1
+
+Fix:
+
+Where such a purpose is established through the wider evidence of the law, rather than a particular textual basis for analogy, he describes the consideration as maslaha mursala.
+
+The rest of the revised explanation is substantially improved.
+
+C2-M07 — The wider meaning of Qur'an 4:58 remains unexplained
+
+Location: l21.yaml; units/u6.yaml, summary.
+
+Severity: Medium — remaining C-M20.
+
+The addition of Ibn Kathir's explanation of Qur'an 33:72 is supported by his commentary.
+[Arabic text] 72
+
+However, the revised material still does not adequately explain the wider meaning of trusts in Qur'an 4:58 itself. Ibn Kathir explicitly discusses responsibilities owed both to Allah and to other people, beyond physical deposits.
+[Arabic text] 58
+
+Fix: Add a short attributed explanation of Ibn Kathir's interpretation of 4:58, alongside the new explanation of 33:72.
+
+C2-M08 — The final exhibition's Strong model still asks an insufficiently precise question
+
+Location: exhibition.yaml, Strong model.
+
+Severity: Medium — remaining C-M27.
+
+If something is lent for one use, what may the borrower do with it?
+
+The original scenario does not establish that the lending was restricted to one use. The question also omits the central issue of copying and the uncertainty about permission.
+
+Fix:
+
+If a pupil is lent another pupil's notes and does not know whether copying was permitted, what further information is needed to determine whether a copy may be shared?
+
+The remaining parts of the revised Strong model address the original finding much more satisfactorily.
+
+C2-M09 — The paper exhibition no longer matches the revised rubric
+
+Location: exhibition.yaml, paper exercise and revised rubric.
+
+Severity: Medium — new internal inconsistency.
+
+The paper exercise retains these four headings:
+
+Known and missing, Source, Differences and Limits.
+
+The revised rubric replaces the separate Differences criterion with Reasons and consequences, while incorporating differences into Limits.
+
+Consequently, the paper version does not explicitly require the learner to demonstrate the newly introduced central assessment criterion.
+
+Fix: Change the paper headings to:
+
+Known and missing.
+
+Source.
+
+Reasons and consequences.
+
+Differences and limits.
+
+C2-M10 — The podcast reference list remains incomplete
+
+Location: podcast.yaml, sources.
+
+Severity: Medium — remaining C-M30.
+
+The addition of Qur'an 55:7–9 and al-Munqidh min al-Dalal repairs part of the original finding. The other previously identified references remain unaddressed in the supplied diff:
+
+Qur'an 17:85.
+
+Qur'an 6:141.
+
+Qur'an 7:31.
+
+Qur'an 4:29.
+
+Qur'an 17:26–27.
+
+Fix: Include these references in the podcast source list.
+
+C2-M11 — The newly introduced Ibn Kathir source entry is insufficiently traceable
+
+Location: sources/register.yaml, tafsir-ibn-kathir-arabic.
+
+Severity: Medium — new source attribution issue.
+
+The link identifies an entire chronological OpenITI repository, rather than the specific text or edition containing the stated volume and page numbers.
+
+Additionally, the register attributes the reading to the AI, whereas your accompanying instructions describe the Arabic texts as having been read by you personally.
+
+Fix: Identify the precise OpenITI text version, its underlying edition and the actual reader or readers. Distinguish checking the Arabic passage from scholarly review of the resulting interpretation.
+
+This is a new source-register issue, not a reopening of the six deferred doubts.
+
+Conclusion
+
+The revision substantially improves the course, particularly the presentation of al-Maturidi, Ibn Rushd, al-Shatibi, waqf, the staircase investigation and the safeguarding of the exhibition cases.
+
+11 medium-severity issues remain or have been introduced. No critical or high-severity issues were identified in the supplied changes.
+
+This was a review of the complete change file, not a fresh review of the regenerated course PDF. No publication approval or certification of religious accuracy is given.
