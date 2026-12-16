@@ -1,0 +1,172 @@
+id: is-g08.u8.l31
+unit: is-g08.u8
+number: 31
+slug: about-the-act
+title: Write about the act
+question: How can a review be truthful without shaming anyone?
+outcome:
+  id: is-g08.u8.o31
+  can: write a finding that is true about an act and does not attack a person
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: finding, term: finding, plain: "a short statement of what a review saw and what is still open" }
+  - { id: suspicion, term: suspicion, plain: "thinking someone may have done wrong before you know" }
+sources: ["q:49:11-12", "h:muslim-2589"]
+
+steps:
+  - id: open
+    title: Two draft lines
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your review of Lantern Lane Market will be pinned on the market notice board. A classmate has drafted: "The book seller is a cheat." You saw a card with "2 coins" in big letters and, in small letters, "each when you buy three. One book: 3 coins." One buyer said, "I thought it was 2."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which line says what happened without judging the person?
+        options:
+          - id: card
+            text: One buyer expected 2 coins; the card's one-book price is in small letters.
+            correct: true
+            feedback: "Yes. It reports the buyer and the card, both of which were seen or heard."
+          - id: sly
+            text: The book seller hides the real price so that buyers will pay more.
+            feedback: "This says what the seller intends. You did not observe that."
+          - id: nothing
+            text: The book stall is fine, and nothing needs to be said about it.
+            feedback: "A buyer was confused. Leaving it out is not a truthful review."
+        unsure: "Which line could the seller read and agree that it happened?"
+        hint: "Ask which line stays with what was seen and heard."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:49:11-12"
+        teach_heading: What this can teach us
+        teach: |
+          These verses speak to believers. Do not let one group laugh at another, who may be better than them. Do not defame one another or use insulting nicknames. Avoid much suspicion, as some suspicion is a crime (here "crime" means a sin). Do not spy or backbite one another.
+        applies: |
+          The verses speak about how believers treat one another. We use them as a guide to how we want to speak about anyone. They do not stop a review from naming a problem. How to write a finding is our own step.
+      - type: source
+        ref: "h:muslim-2589"
+        teach_heading: True words can still hurt
+        teach: |
+          A report in Sahih Muslim (number 2589), narrated by Abu Hurayrah, says that backbiting is mentioning your brother in a way he dislikes, even if it is true.
+        applies: |
+          So tell someone who can fix the problem, and do not spread personal details.
+      - type: gloss
+        term: finding
+      - type: gloss
+        term: suspicion
+      - type: text
+        text: |
+          A fair finding names the act or thing, gives what was seen, says what is not known and offers a way to check. It does not use words such as "cheat" or "liar", which judge a whole person.
+      - type: figure
+        asset: is-g08-u8-finding
+      - type: example
+        title: A worked example
+        setup: "At another market, a queue sign was missing one morning."
+        moves:
+          - { label: Seen, text: "No queue sign was up at 9 o'clock." }
+          - { label: Not known, text: "Whether it was ever put up that day." }
+          - { label: Check, text: "Ask the stall owner where the sign is kept." }
+
+  - id: try
+    title: Sort the wording
+    minutes: 4
+    blocks:
+      - type: sort
+        id: wording
+        evidence: guided
+        prompt: Which lines are about an act or thing, and which judge a person?
+        categories:
+          - { id: act, label: About an act or thing }
+          - { id: person, label: Judges a person }
+        items:
+          - { id: bag, text: "One bag read 900 g on the stall's scale.", category: act, feedback: "It reports one reading." }
+          - { id: greedy, text: "The date seller is greedy.", category: person, feedback: "This judges what the person is like." }
+          - { id: tested, text: "I did not see a lamp switched on.", category: act, feedback: "It reports what you did not see, honestly." }
+          - { id: liar, text: "The lamp seller cannot be trusted.", category: person, feedback: "This judges the person from a sign and a box." }
+          - { id: small, text: "The one-book price is in small letters.", category: act, feedback: "It describes the card." }
+        hint: "Ask whether the line is about something that happened or about what someone is."
+      - type: safety
+        title: If something is serious
+        text: |
+          If you think someone is being hurt, threatened or robbed, do not put it on a notice board. Tell a trusted adult straight away. You do not need proof first.
+
+  - id: repair
+    title: Repair a finding
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Which line repairs \"The date seller cheats everyone\"?"
+        options:
+          - id: fair
+            text: "\"One bag read 900 g. I did not see other bags weighed.\""
+            correct: true
+            feedback: "Yes. It keeps the problem in view and says how far it reaches."
+          - id: soft
+            text: "\"The date seller might cheat some people sometimes.\""
+            feedback: "Softer words still judge the person, and nothing shows a pattern."
+          - id: hidden
+            text: "\"Everything at the date stall seems to be in order.\""
+            feedback: "The 900 g reading happened. Removing it is not truthful."
+        unsure: "Which line keeps the reading and drops the label?"
+        hint: "Ask what a reader would know that is certain."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a school cake table, the sign says "Nut free". You see one tray with a label that lists almonds. You do not know which tray the sign means.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best note to give the adult in charge?
+        options:
+          - id: note
+            text: The table sign says nut free, and one tray's label lists almonds.
+            correct: true
+            feedback: "Yes. It reports both things so the adult can act quickly."
+          - id: careless
+            text: Whoever made this table does not care about people's safety.
+            feedback: "This judges a person and leaves out the tray that needs attention."
+          - id: rumour
+            text: I think these cakes are probably not safe, so tell people not to buy them.
+            feedback: "It gives no facts, and spreading it first may not reach someone who can check."
+        reason:
+          prompt: Why tell the adult straight away?
+          options:
+            - id: harm
+              text: Someone with a nut allergy could be harmed before anyone checks.
+              correct: true
+              feedback: "Yes. A risk to someone's health goes to a trusted adult without waiting for proof."
+            - id: blame
+              text: So that the person who made the sign can be punished.
+              feedback: "The aim is safety. Punishment is not your step."
+        unsure: "Which note gives the adult what was seen?"
+        hint: "Ask what the adult needs to look at."
+        retry:
+          prompt: "A game stall's sign says \"Everyone wins\". You watch one player leave with nothing. Which finding fits?"
+          options:
+            - { id: one, text: "One player left with nothing; I do not know what the rules say.", correct: true, feedback: "Yes. It gives the fact and the open point." }
+            - { id: trick, text: "The stall holder tricks players with a false sign.", feedback: "This judges the person and claims to know the sign is false." }
+            - { id: fine, text: "The game is fair, since one player proves nothing.", feedback: "One player does not show that it is unfair. It does not show that it is fair either." }
+
+recall:
+  - { id: is-g08.u8.l31.r1, q: "What does a fair finding contain?", a: "The act or thing, what was seen, what is not known and a way to check. It gives no label for a person." }
+  - { id: is-g08.u8.l31.r2, q: "Name two things Qur'an 49:11-12 tells believers not to do.", a: "Any two of: laughing at others, defaming, insulting nicknames, spying and backbiting. It also tells them to avoid much suspicion." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write "The book seller is a cheat" on a slip and cross it out. Under it, write a finding in three lines: Seen, Not known, Check. Use the card (big "2 coins", small "each when you buy three. One book: 3 coins") and the buyer's words, "I thought it was 2". Read it aloud as if the seller were listening.

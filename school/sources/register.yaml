@@ -15,7 +15,7 @@ works:
     use: "The English translation shown beside each verse, credited on every passage."
     link: "https://archive.org/details/MN40248ucmf_9"
     rights: "First published in 1930 (London: A. A. Knopf). The author died in 1936. In the public domain in the United States since 1 January 2026, and in countries where copyright lasts for the author's life plus 80 years or less. In a country with a longer term, check before you copy it."
-    status: "In use. The words come from a digital copy made by the Tanzil Project (tanzil.net/trans, file en.pickthall), through the museum's records. On 16 December 2026 the AI that maintains the course compared every verse shown here, word by word, with a scan of the 1930 London printing (the link above). In ten verses a word of the digital copy differed from the printed page. Each was read on the page image, and the course shows the printed word: 1:4 \"Owner\" for \"Master\" (page 21); 2:285 \"(so do) the believers\" for \"(so do) believers\" (page 64); 2:125 \"at Mecca\" for \"at Makka\" and \"a sanctuary\" for \"sanctuary\" (page 39); 4:135 \"than ye are\" for \"them ye are\" (page 111); 5:6 \"wash your faces\" for \"wash you faces\" (page 119); 12:90 \"for verily\" for \"for lo!\" (page 245); 28:26 \"hire is the strong\" for \"hire in the strong\" (page 397); 49:11 \"nor let women\" for \"not let women\" (page 534); 83:3 \"weigh\" for \"weight\" (page 640); 103:2 \"is in a state of loss\" for \"is a state of loss\" (page 667). Capital letters and punctuation were not compared. No person has repeated this check."
+    status: "In use. The words come from a digital copy made by the Tanzil Project (tanzil.net/trans, file en.pickthall), through the museum's records. On 16 December 2026 the AI that maintains the course compared every verse shown here, word by word, with a scan of the 1930 London printing (the link above). In ten verses a word of the digital copy differed from the printed page. Each was read on the page image, and the course shows the printed word: 1:4 \"Owner\" for \"Master\" (page 21); 2:285 \"(so do) the believers\" for \"(so do) believers\" (page 64); 2:125 \"at Mecca\" for \"at Makka\" and \"a sanctuary\" for \"sanctuary\" (page 39); 4:135 \"than ye are\" for \"them ye are\" (page 111); 5:6 \"wash your faces\" for \"wash you faces\" (page 119); 12:90 \"for verily\" for \"for lo!\" (page 245); 28:26 \"hire is the strong\" for \"hire in the strong\" (page 397); 49:11 \"nor let women\" for \"not let women\" (page 534); 83:3 \"weigh\" for \"weight\" (page 640); 103:2 \"is in a state of loss\" for \"is a state of loss\" (page 667). Capital letters and punctuation were not compared. For Islamic Studies 8, four more verses differed and show the printed words: 5:2 \"pleasure of Allah\" for \"pleasure of their Lord\" (page 118); 5:44 \"And barter not My revelations\" for \"And My revelations\" (page 125); 5:46 \"before him, and We\" for \"before him in the Torah, and We\" (page 125); 29:46 \"our God and your God\" for \"our Allah and your Allah\" (page 408). No person has repeated this check."
   - id: sahih-al-bukhari
     title: "Sahih al-Bukhari"
     holder: "Muhammad ibn Ismail al-Bukhari (d. 256 AH / 870 CE)"
@@ -27,7 +27,7 @@ works:
     holder: "Muslim ibn al-Hajjaj (d. 261 AH / 875 CE)"
     use: "Reports cited by number and described in the school's own words."
     rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
-    status: "Numbered as in the edition of Muhammad Fuad Abd al-Baqi. The AI that maintains the courses read the reports it cites in an open hadith dataset on 16 December 2026; each says what was read. No scholar has confirmed it in a printed edition. An open question about the museum's own record of this report is listed under Sahih Muslim 8 on this page."
+    status: "Numbered as in the edition of Muhammad Fuad Abd al-Baqi. The AI that maintains the courses read the reports it cites in an open hadith dataset on 16 December 2026; each says what was read. No scholar has confirmed it in a printed edition. Where the museum's own record of a report has an open question, the source list of the course that cites it says so."
   - id: museum-records
     title: "Islam Museum knowledge graph"
     holder: "Islam Museum"
@@ -41,14 +41,14 @@ works:
     link: "https://github.com/fawazahmed0/hadith-api"
     use: "Used to check the number, the narrator and the content of each report a lesson cites. Nothing is copied from it."
     rights: "Its publisher releases the dataset into the public domain (the Unlicense). The modern English translations inside it may still be in copyright. The school reproduces none of their wording: each report is described in the school's own words."
-    status: "Each report cited in a lesson was read there in English on 16 December 2026 by the AI that revised the course, and Sahih al-Bukhari 3 in Arabic as well. No scholar has confirmed the reports in a printed edition."
+    status: "Each report cited in a lesson was read there on 16 December 2026 by the AI that wrote or revised the course, in English and, where a report's own note says so, in Arabic as well. No scholar has confirmed the reports in a printed edition."
   - id: tafsir-ibn-kathir-abridged
     title: "Tafsir Ibn Kathir, abridged, in English"
     holder: "Ibn Kathir (d. 774 AH / 1373 CE). The English abridgement is a modern publication, shown on quran.com as \"Ibn Kathir (Abridged)\""
     link: "https://quran.com"
     use: "Read, for Islamic Studies 6, to check what a lesson says that scholars explain about a verse. Nothing is quoted from it."
     rights: "The English abridgement is in copyright. The school reproduces none of it: where a lesson reports an explanation, it does so in its own words and says that scholars explain it."
-    status: "Read on quran.com on 16 December 2026 by the AI that revised the course, for Qur'an 1:1, 2:198, 2:200, 3:152, 9:40, 28:10, 48:1, 49:6, 49:12, 49:13, 59:9, 107:4-7 and 112:2. No scholar has checked these readings."
+    status: "Read on quran.com on 16 December 2026 by the AI that revised the course, for Qur'an 1:1, 2:198, 2:200, 3:152, 9:40, 28:10, 48:1, 49:6, 49:12, 49:13, 59:9, 107:4-7 and 112:2, and for Islamic Studies 8 on 16 December 2026 for 2:282 and 16:43. No scholar has checked these readings."
   - id: maarif-al-quran
     title: "Ma'arif al-Qur'an, in English"
     holder: "Muhammad Shafi (d. 1976). The English translation is a modern publication, shown on quran.com as \"Ma'arif al-Qur'an\""
