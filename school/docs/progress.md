@@ -1,6 +1,8 @@
 # School lane: progress and continuation record
 
-Branch `school/grade6-pilot-fable`, worktree `~/islam-museum-school` (sparse: no `data/`, `content/`, `gaming/`). Nothing is pushed, merged or deployed. An agent that resumes this work reads this file, `decisions.md` and `requirements.md` first.
+**Update, 16 December 2026 (later the same day).** The branch below was merged to `main` as pull request #11641. The founder's first "Deploy School to production" run stopped at its second step (the Environment `school-production` had no `R2_BUCKET`), and the deploys were then moved onto the Environments, variables and secrets of the open-learning programme's deploy (`decisions.md` D14). Nothing has been published: no release is in a bucket and neither Worker exists.
+
+As first written: branch `school/grade6-pilot-fable`, worktree `~/islam-museum-school` (sparse: no `data/`, `content/`, `gaming/`). Nothing is pushed, merged or deployed. An agent that resumes this work reads this file, `decisions.md` and `requirements.md` first.
 
 Statuses used here: **done** (built and checked, the check is named), **partial**, **pending** (needs a person or an asset), **unverified** (a check that could not be run), **not started**.
 

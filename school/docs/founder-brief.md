@@ -36,9 +36,11 @@ Each step is yours. An agent runs none of them.
    Open pull requests to `main`. The museum's own checks (`validate`, tests, build) run there; they could not be
    run in the partial checkout this was written in.
 2. **Collect the approvals** in `school/reviews/approvals.yaml`. Any later change to a record reopens its review.
-3. **Cloudflare and GitHub set-up**, once: two R2 buckets, one API token, the Environments `school-uat` and
-   `school-production` with you as required reviewer, their secrets, two Custom Domains
-   (`docs/cloudflare-runbook.md` sections 1 to 5). Confirm logging and observability are off (section 6).
+3. **Cloudflare and GitHub set-up**: nothing to create. Since 16 December 2026 the school's deploys use the
+   Environments `production` and `uat`, their variables and their secrets, as the open-learning programme's deploy
+   does, and the museum's bucket of each environment under `school/` (`docs/cloudflare-runbook.md` sections 1 to 5).
+   The first release of each environment creates its Worker and Custom Domain. Afterwards, confirm logging and
+   observability are off (section 6).
 4. **Build**: `school-build.yml` on `main` with target `release`. It refuses if any approval is missing.
 5. **UAT**: `school-deploy-uat.yml` with `check`, then `release`, naming the build's run id. Look at
    `https://uat-school.islam.museum/` yourself: first visit, a lesson, the last lesson's address, offline, the

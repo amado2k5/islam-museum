@@ -30,7 +30,7 @@ function cleanup(scenario: string, bucket = 'islam-museum-search') {
         return Response.json({files,partial:scenario === 'partial'}, {headers:{etag:headers['If-None-Match']?'new':'old'}});
       }
       if (!lists++) return new Response(null,{status:503});
-      const keys = ['games/x','university/x','dive/x','_r2-sync/x','live/0',...Array.from({length:8},(_,i)=>'old/'+i)];
+      const keys = ['games/x','university/x','dive/x','school/x','_r2-sync/x','live/0',...Array.from({length:8},(_,i)=>'old/'+i)];
       return Response.json({result:[{key:'unknown'},{key:'young',uploaded:new Date(clock).toISOString()},
         ...keys.map(key=>({key,size:125,uploaded:'2020-01-01'}))]});
     };
@@ -90,10 +90,10 @@ test("cleanup waits outside independent publisher queues and locks only the muse
   for (const name of files) {
     const wf = load(name);
     for (const job of Object.values(wf.jobs ?? {}) as any[]) {
-      if (!/\/(?:deploy(?:-lang|-shared|-quick)?|(?:university|games|dive)-deploy)-env\.yml$/.test(job.uses ?? "")) continue;
+      if (!/\/(?:deploy(?:-lang|-shared|-quick)?|(?:university|games|dive|school)-deploy)-env\.yml$/.test(job.uses ?? "")) continue;
       const env = job.with.environment as keyof typeof locks;
       expect(Object.keys(locks), name).toContain(env);
-      const app = /^(university|games|dive)-/.exec(name)?.[1];
+      const app = /^(university|games|dive|school)-/.exec(name)?.[1];
       check(name, app ? app + "-deploy-" + env : locks[env]);
       expect(wf.on).toHaveProperty("workflow_dispatch");
       const run = { id: 1, path: ".github/workflows/" + name };
@@ -113,6 +113,7 @@ test("cleanup waits for its publishers and ignores other environments, builds an
   await waitForPublishers("uat", status => {
     if (status === "queued" && waits === 0) return [run("games-deploy-uat.yml")];
     if (status === "in_progress" && waits === 1) return [run("dive-media.yml", "R2 media [uat] dive")];
+    if (status === "requested" && waits === 0) return [run("school-deploy.yml")];
     return [run("games-media.yml", "R2 media [production] games music"), run("deploy.yml"),
       run("build-fast.yml"), run("r2-seed.yml"), run("r2-cleanup-uat.yml")];
   }, async ms => {
@@ -122,6 +123,10 @@ test("cleanup waits for its publishers and ignores other environments, builds an
   expect(waits).toBe(2);
   expect(blocksCleanup(run("r2-seed.yml"), "production")).toBe(true);
   expect(blocksCleanup(run("games-media.yml"), "uat")).toBe(true);
+  expect(blocksCleanup(run("school-deploy.yml"), "production")).toBe(true);
+  expect(blocksCleanup(run("school-deploy-uat.yml"), "uat")).toBe(true);
+  expect(blocksCleanup(run("school-deploy-uat.yml"), "production")).toBe(false);
+  expect(blocksCleanup(run("school-build.yml"), "production")).toBe(false);
   await expect(waitForPublishers("production", () => { throw Error("unavailable"); }, async () => {})).rejects.toThrow("unavailable");
 });
 

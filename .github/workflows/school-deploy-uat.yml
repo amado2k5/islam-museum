@@ -2,17 +2,18 @@ name: Deploy School to UAT
 
 # UAT for the school: https://uat-school.islam.museum. Manual only, like every deploy here, and started by the
 # founder; no agent or session starts it, and no push, schedule or other workflow does. It publishes a pack already
-# built and tested by "Build School" into the GitHub Environment school-uat: bucket islam-museum-school-uat (under
-# school/), Worker islam-museum-school-uat. Nothing it does reaches school.islam.museum, the production bucket or
-# anything of another product: the shared workflow refuses a UAT run that names a production resource.
+# built and tested by "Build School" into the GitHub Environment uat, the one the open-learning programme's deploy
+# uses: bucket islam-museum-uat (under school/ and nowhere else), Worker islam-museum-school-uat. Nothing it does
+# reaches school.islam.museum, the production bucket or anything of another product: the shared workflow refuses a UAT
+# run that names a production resource.
 #
 # UAT is never offered to a search engine (the Worker answers X-Robots-Tag: noindex, nofollow and a disallow-all
 # robots.txt, whatever is published), and this workflow never notifies IndexNow or anyone else.
 #
 # The first run creates the Worker and, because its Custom Domain is declared in
-# workers/school/wrangler.production.toml, the DNS record and certificate for uat-school.islam.museum. Before it, the
-# founder creates the bucket, the Environment and its secrets (school/docs/cloudflare-runbook.md). Start with action
-# "check": it writes nothing.
+# workers/school/wrangler.production.toml, the DNS record and certificate for uat-school.islam.museum. Nothing else
+# has to be created first: the Environment, its variables and its secrets are the existing ones
+# (school/docs/cloudflare-runbook.md). Start with action "check": it writes nothing.
 #
 # Review flow: start this workflow, look at https://uat-school.islam.museum, then start "Deploy School to production"
 # with the same build_run_id.

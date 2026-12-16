@@ -60,8 +60,8 @@ test("a dry run writes nothing, and says what it would do", () => {
   const result = publish({ action: "release", store, releaseDir: packed(), allowPreview: true, dry: true, log: said.log });
   assert.deepEqual(store.writes(), []);
   assert.deepEqual(store.keys(), []);
-  assert.match(said.text(), /nothing has been released into islam-museum-school-uat yet/);
-  assert.match(said.text(), /would upload 17 files, \d+\.\d\d MB, to islam-museum-school-uat\/school\/r\/20261216-0123456789a-p\//);
+  assert.match(said.text(), /nothing has been released into islam-museum-uat yet/);
+  assert.match(said.text(), /would upload 17 files, \d+\.\d\d MB, to islam-museum-uat\/school\/r\/20261216-0123456789a-p\//);
   assert.match(said.text(), new RegExp(`would make ${A} live \\(before it: none\\)`));
   assert.equal(result.releaseId, A);
   // The same with a release already live: still nothing written, by a release or by a rollback.
@@ -228,11 +228,11 @@ test("a damaged pointer in the bucket stops the run: it is never released over b
   assert.deepEqual(store.writes(), []);
 });
 
-test("refuses any bucket but the school's own two, by exact name", () => {
-  assert.deepEqual(BUCKETS, ["islam-museum-school", "islam-museum-school-uat"]);
+test("refuses any bucket but the two environments' buckets, by exact name", () => {
+  assert.deepEqual(BUCKETS, ["islam-museum-search", "islam-museum-uat"]);
   for (const bucket of BUCKETS) assert.equal(assertBucket(bucket), bucket);
-  for (const bucket of ["islam-museum-search", "islam-museum-uat", "islam-museum", "islam-museum-school-uat2", "islam-museum-school/", "islam-museum-school ", "Islam-Museum-School", "islam-museum-school-production", "x-islam-museum-school", "", undefined, null]) {
-    assert.throws(() => assertBucket(bucket), /the school publishes only to islam-museum-school or islam-museum-school-uat/, String(bucket));
+  for (const bucket of ["islam-museum-school", "islam-museum-school-uat", "islam-museum", "islam-museum-uat2", "islam-museum-search/", "islam-museum-search ", "Islam-Museum-Search", "islam-museum-search-production", "x-islam-museum-uat", "", undefined, null]) {
+    assert.throws(() => assertBucket(bucket), /the school publishes only to islam-museum-search or islam-museum-uat/, String(bucket));
     const store = folderStore(tempDir());
     store.bucket = bucket;
     assert.throws(() => publish({ action: "release", store, releaseDir: packed(), allowPreview: true, ...quiet }), /refusing the bucket/, String(bucket));
@@ -244,8 +244,8 @@ test("refuses any bucket but the school's own two, by exact name", () => {
     made += 1;
     return folderStore(tempDir());
   };
-  assert.throws(() => main(["status", "--bucket", "islam-museum-search", "--endpoint", "https://example.invalid"], { makeStore, ...quiet }), /refusing the bucket "islam-museum-search"/);
-  assert.throws(() => main(["release", "--bucket", "islam-museum-uat", "--endpoint", "https://example.invalid", "--release", packed()], { makeStore, ...quiet }), /refusing the bucket "islam-museum-uat"/);
+  assert.throws(() => main(["status", "--bucket", "islam-museum-school", "--endpoint", "https://example.invalid"], { makeStore, ...quiet }), /refusing the bucket "islam-museum-school"/);
+  assert.throws(() => main(["release", "--bucket", "islam-museum-school-uat", "--endpoint", "https://example.invalid", "--release", packed()], { makeStore, ...quiet }), /refusing the bucket "islam-museum-school-uat"/);
   assert.equal(made, 0);
 });
 
@@ -280,13 +280,13 @@ test("status reads the pointer and writes nothing", () => {
   store.ops.length = 0;
   assert.equal(publish({ action: "status", store, log: said.log }).releaseId, A);
   assert.deepEqual(store.ops, [["read", "school/channel.json"]]);
-  assert.match(said.text(), new RegExp(`live in islam-museum-school-uat: ${A} \\(preview; before it: none\\)`));
+  assert.match(said.text(), new RegExp(`live in islam-museum-uat: ${A} \\(preview; before it: none\\)`));
   assert.throws(() => publish({ action: "delete", store, ...quiet }), /unknown action "delete"/);
 });
 
 test("the command line: usage, the workflow's outputs, and the real AWS CLI calls against a stand-in", async () => {
   assert.throws(() => main(["release"]), (e) => e.usage === true && /usage: node workers\/school\/publish\.mjs/.test(e.message));
-  assert.throws(() => main(["delete", "--bucket", "islam-museum-school-uat", "--endpoint", "https://example.invalid"]), (e) => e.usage === true);
+  assert.throws(() => main(["delete", "--bucket", "islam-museum-uat", "--endpoint", "https://example.invalid"]), (e) => e.usage === true);
 
   // The stand-in CLI: a script named "aws" that copies between folders and logs every call.
   const work = tempDir();
@@ -295,11 +295,11 @@ test("the command line: usage, the workflow's outputs, and the real AWS CLI call
   chmodSync(bin, 0o755);
   const root = join(work, "bucket");
   const saved = { ...process.env };
-  Object.assign(process.env, { FAKE_S3_ROOT: root, FAKE_S3_BUCKET: "islam-museum-school-uat", FAKE_S3_LOG: join(work, "aws.log") });
+  Object.assign(process.env, { FAKE_S3_ROOT: root, FAKE_S3_BUCKET: "islam-museum-uat", FAKE_S3_LOG: join(work, "aws.log") });
   try {
     const makeStore = (options) => awsStore({ ...options, bin });
     const output = join(work, "github-output");
-    const run = (...argv) => main([...argv, "--bucket", "islam-museum-school-uat", "--endpoint", "https://example.invalid"], { makeStore, env: { GITHUB_OUTPUT: output }, ...quiet });
+    const run = (...argv) => main([...argv, "--bucket", "islam-museum-uat", "--endpoint", "https://example.invalid"], { makeStore, env: { GITHUB_OUTPUT: output }, ...quiet });
     assert.equal(run("status").releaseId, null);
     run("release", "--release", packed(), "--allow-preview", "--dry-run");
     assert.ok(!existsSync(root), "a dry run wrote to the bucket");
@@ -316,31 +316,31 @@ test("the command line: usage, the workflow's outputs, and the real AWS CLI call
     for (const id of [A, B]) assert.equal(readdirSync(join(root, "school/r", id), { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length, 18, id);
 
     // An object that is not there reads as "nothing yet"; any other failure stops the run and is never taken for it.
-    const store = awsStore({ bucket: "islam-museum-school-uat", endpoint: "https://example.invalid", bin });
+    const store = awsStore({ bucket: "islam-museum-uat", endpoint: "https://example.invalid", bin });
     assert.equal(store.read("school/r/20261231-fffffffffff/deploy-manifest.json"), null);
     process.env.FAKE_S3_BUCKET = "another-bucket-entirely";
-    assert.throws(() => store.read("school/channel.json"), /could not read school\/channel\.json: fake aws: unexpected bucket islam-museum-school-uat/);
+    assert.throws(() => store.read("school/channel.json"), /could not read school\/channel\.json: fake aws: unexpected bucket islam-museum-uat/);
     assert.throws(() => run("status"), /could not read school\/channel\.json/);
     assert.throws(() => run("rollback", "--allow-preview"), /could not read school\/channel\.json/);
-    process.env.FAKE_S3_BUCKET = "islam-museum-school-uat";
+    process.env.FAKE_S3_BUCKET = "islam-museum-uat";
     const missingBucket = join(work, "aws-no-bucket");
     writeFileSync(missingBucket, '#!/bin/sh\necho "An error occurred (NoSuchBucket) when calling the GetObject operation: The specified bucket does not exist" >&2\nexit 1\n');
     chmodSync(missingBucket, 0o755);
-    assert.throws(() => awsStore({ bucket: "islam-museum-school-uat", endpoint: "https://example.invalid", bin: missingBucket }).read("school/channel.json"), /could not read school\/channel\.json: .*NoSuchBucket/);
+    assert.throws(() => awsStore({ bucket: "islam-museum-uat", endpoint: "https://example.invalid", bin: missingBucket }).read("school/channel.json"), /could not read school\/channel\.json: .*NoSuchBucket/);
 
     const calls = readFileSync(join(work, "aws.log"), "utf8").trim().split("\n").map((line) => JSON.parse(line));
     // Every call is "s3 cp" to or from the school's bucket, under school/, at the given endpoint.
     for (const call of calls) {
       assert.deepEqual(call.slice(0, 2), ["s3", "cp"]);
       assert.deepEqual(call.slice(-2), ["--endpoint-url", "https://example.invalid"]);
-      for (const address of call.filter((a) => a.startsWith("s3://"))) assert.ok(address.startsWith("s3://islam-museum-school-uat/school/"), address);
+      for (const address of call.filter((a) => a.startsWith("s3://"))) assert.ok(address.startsWith("s3://islam-museum-uat/school/"), address);
     }
     const joined = calls.map((call) => call.join(" "));
     // For the first release: the files (each kind with its type), then the manifest, then the read-back, then the pointer.
-    const upload = joined.findIndex((c) => c.includes("--recursive") && c.includes(`s3://islam-museum-school-uat/school/r/${A}/`) && c.includes("--exclude deploy-manifest.json") && c.includes("--include *.html") && c.includes("--content-type text/html; charset=utf-8"));
-    const manifestUp = joined.findIndex((c) => c.includes(`deploy-manifest.json s3://islam-museum-school-uat/school/r/${A}/deploy-manifest.json`));
-    const readBack = joined.findIndex((c) => c.startsWith(`s3 cp s3://islam-museum-school-uat/school/r/${A}/ `) && c.includes("--recursive"));
-    const pointerUp = joined.findIndex((c) => c.includes("s3://islam-museum-school-uat/school/channel.json --only-show-errors --content-type application/json --cache-control no-store"));
+    const upload = joined.findIndex((c) => c.includes("--recursive") && c.includes(`s3://islam-museum-uat/school/r/${A}/`) && c.includes("--exclude deploy-manifest.json") && c.includes("--include *.html") && c.includes("--content-type text/html; charset=utf-8"));
+    const manifestUp = joined.findIndex((c) => c.includes(`deploy-manifest.json s3://islam-museum-uat/school/r/${A}/deploy-manifest.json`));
+    const readBack = joined.findIndex((c) => c.startsWith(`s3 cp s3://islam-museum-uat/school/r/${A}/ `) && c.includes("--recursive"));
+    const pointerUp = joined.findIndex((c) => c.includes("s3://islam-museum-uat/school/channel.json --only-show-errors --content-type application/json --cache-control no-store"));
     assert.ok(upload >= 0 && upload < manifestUp && manifestUp < readBack && readBack < pointerUp, joined.join("\n"));
   } finally {
     for (const key of ["FAKE_S3_ROOT", "FAKE_S3_BUCKET", "FAKE_S3_LOG"]) if (key in saved) process.env[key] = saved[key]; else delete process.env[key];

@@ -6,7 +6,7 @@ import { dirname, join, relative, sep } from "node:path";
 
 const walk = (d) => (existsSync(d) ? readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)])) : []);
 
-export function folderStore(root, bucket = "islam-museum-school-uat") {
+export function folderStore(root, bucket = "islam-museum-uat") {
   const ops = [];
   const at = (key) => join(root, key);
   return {
