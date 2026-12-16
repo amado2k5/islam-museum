@@ -1,0 +1,136 @@
+id: is-g10.u5.l19
+unit: is-g10.u5
+number: 19
+slug: three-eager-men-and-a-balanced-answer
+title: Three eager plans
+question: Why did Prophet Muhammad answer three eager men by describing his own practice?
+outcome:
+  id: is-g10.u5.o3
+  can: say how a report limits excess, even in worship, and mark which part is your own reading
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: excess, term: excess, plain: "going further than is right, so that other goods are pushed out" }
+  - { id: practice, term: practice, plain: "what a person regularly does" }
+  - { id: reading, term: reading, plain: "what you understand a source to show, beyond its stated words" }
+sources: ["h:bukhari-5063"]
+
+steps:
+  - id: open
+    title: More is better?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented student, Yunus, plans to revise every hour of the night before a test. "It is for a good aim," he says, "so more can only be better."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the weak point in "more can only be better"?
+        options:
+          - id: crowd
+            text: A good thing done without limit can push out other goods.
+            correct: true
+            feedback: "That is worth holding on to. Sleep, for one, is also a good. Now see what a report shows about worship."
+          - id: aim
+            text: Revising for a test cannot be counted as a good aim.
+            feedback: "Learning is a fair aim. The trouble is with the words more can only be better."
+          - id: fine
+            text: There is no weak point as long as the aim is a good one.
+            feedback: "A good aim says what the effort is for. It does not say that any amount is right."
+        unsure: "What would Yunus lose by using every hour?"
+        hint: "Think about what else the night is for."
+
+  - id: read
+    title: The report
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: excess
+      - type: gloss
+        term: practice
+      - type: gloss
+        term: reading
+      - type: source
+        ref: "h:bukhari-5063"
+        teach: |
+          A report in Sahih al-Bukhari (number 5063), narrated by Anas ibn Malik, tells of three men who thought Prophet Muhammad's worship, as described to them, little for themselves, reasoning that he had been forgiven and they had not. Each vowed something for always: to pray all night, to fast every day, never to marry. Prophet Muhammad said that he fasts and also breaks his fast, prays and also sleeps, and marries. The report ends with him naming his own way as the measure: whoever turns away from it is not of him.
+      - type: text
+        text: |
+          Each plan took something good and left no room beside it. His answer set a partner next to each: fasting and eating, prayer and sleep, and a life of worship that includes marriage.
+
+          Why answer with his own *practice*? Here is a *reading*, which goes beyond the summary above: for Muslims his example shows how to worship, so describing it shows that devotion does not require the most extreme plan. The report limits excess even in worship, which is good in itself. It is about such vows, not about people who do not marry or cannot.
+
+          The summary does not say that worship should be small, or give a number of hours or days. It also does not tell any particular person how much is right for them.
+      - type: example
+        title: A worked example
+        setup: "Set one plan beside his answer."
+        moves:
+          - { label: The plan, text: "To pray all night." }
+          - { label: The answer, text: "He prays and also sleeps." }
+          - { label: What this shows, text: "Prayer is kept. What is turned away is the part that leaves no room for sleep." }
+
+  - id: try
+    title: What the report shows
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Sort these lines about the summary of the report.
+        categories:
+          - { id: stated, label: "Stated in the summary" }
+          - { id: reading, label: "A fair reading of it" }
+          - { id: beyond, label: "Goes beyond it" }
+        items:
+          - { id: i1, text: "Three men planned to pray all night, fast daily and never marry.", category: stated, feedback: "These are the plans as given." }
+          - { id: i2, text: "He said that he prays and also sleeps.", category: stated, feedback: "This is part of his answer." }
+          - { id: i3, text: "Devotion can go too far when it leaves no room for other goods.", category: reading, feedback: "The summary does not use these words. They are a fair way of saying what the contrast shows." }
+          - { id: i4, text: "Everyone should sleep for exactly eight hours each night.", category: beyond, feedback: "No number is given." }
+          - { id: i5, text: "Night prayer is of no value and is best left alone.", category: beyond, feedback: "He said that he prays. The answer keeps prayer." }
+        hint: "Ask whether the words are there, follow closely from the contrast, or add something new."
+      - type: safety
+        title: Food and sleep
+        text: |
+          If you or someone you know is going without food or sleep in a way that worries you, tell a parent or trusted adult straight away. You do not need to be sure.
+
+  - id: transfer
+    title: A new setting
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented volunteer, Hadiya, says she will spend every free moment helping at a food store and will stop seeing her family, because helping is good.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which comment draws on the report with care?
+        options:
+          - id: room
+            text: Helping is good, and the report suggests a good act should leave room for other goods.
+            correct: true
+            feedback: "Yes. It keeps the good act and questions the lack of limit. It says suggests, because applying a report about worship to volunteering is your own reasoning."
+          - id: stop
+            text: Helping is excess, and the report shows that she should give up her work at the store.
+            feedback: "The report's answer keeps fasting and prayer. It does not tell anyone to give up a good act."
+          - id: rule
+            text: Helping is fine, and the report fixes how many hours of it each week are permitted.
+            feedback: "No number of hours appears in the summary, and volunteering is not its subject."
+        unsure: "Did the answer to the three men remove their good acts, or limit them?"
+        hint: "Look at what his answer kept and what it set beside it."
+        retry:
+          prompt: "Another one. An invented boy decides to read scripture through every meal and never eat with others. Which comment is careful?"
+          options:
+            - { id: room, text: "Reading is good, and the report gives a reason to leave room for eating and company too.", correct: true, feedback: "Yes. It is offered as a reason drawn from the report, not as a ruling on him." }
+            - { id: stop, text: "Reading is a fault here, and the report shows he should give it up at all times.", feedback: "The report does not turn away the good act itself." }
+            - { id: rule, text: "Reading is good, so the report has nothing at all to say about how far it goes.", feedback: "The report's point is that even worship can be taken to excess." }
+
+recall:
+  - { id: is-g10.u5.l19.r1, q: "What had the three men planned, and what did Prophet Muhammad say he does?", a: "Thinking his worship, as described, little for themselves, each vowed for always: to pray all night, fast every day or never marry. He said that he fasts and breaks his fast, prays and sleeps, and marries." }
+  - { id: is-g10.u5.l19.r2, q: "What does the report not give?", a: "In the summary used here, it gives no number of hours or days and no ruling on how much is right for a particular person." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three rows. On the left write the three plans. On the right write what he said he does beside each. Under the rows write one sentence that begins "My reading is". Check yourself: each row should keep something good and add room for something else.

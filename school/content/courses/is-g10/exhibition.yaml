@@ -1,0 +1,75 @@
+id: is-g10.exhibition
+title: A bounded ethical analysis
+minutes: 45
+intro: |
+  This is the last piece of the course, and it is yours. You choose one invented case, one source and one consideration, and you write an analysis that says where it stops: what is known, what the source says, where scholars differ, what cannot be settled and what you would ask a qualified scholar.
+
+  You work on paper or out loud. Nobody collects your work and nobody has to mark it. You compare it with two models, revise one claim and keep it somewhere of your own.
+steps:
+  - title: Choose your case and your source.
+    text: "Pick one case card and one source card. You may also pick one consideration card. If a case reminds you of something real that worries you, tell a trusted adult. You do not need proof. About 5 minutes."
+  - title: State the case.
+    text: "Write what is known, what is guessed and what is missing. Keep these three apart. About 8 minutes."
+  - title: Say what the source says.
+    text: "Restate your source in your own words with its reference. Add one sentence on what it does not say about your case. About 10 minutes."
+  - title: Weigh with care.
+    text: "Name who is affected, the aim and the means, and the goods and harms. Keep a claimed purpose apart from a shown one, and say why your source is relevant. Where you know that scholars differ, say so. Do not decide what anyone must do. About 10 minutes."
+  - title: Write the limits and the question.
+    text: "Write what your analysis cannot settle, and one precise question for a qualified scholar, with the facts that scholar would need. About 7 minutes."
+  - title: Revise one claim.
+    text: "Read the models and the checklist. Find one sentence that claims more than you know or more than the source says, and rewrite it. About 5 minutes."
+cards:
+  sources:
+    - { id: src-proof, label: "Bring your proof", ref: "q:2:111", prompt: "What does this verse ask of people who make a claim?" }
+    - { id: src-follow, label: "Do not follow without knowledge", ref: "q:17:36", prompt: "What does this verse tell a person not to follow?" }
+    - { id: src-ease, label: "The religion is ease", ref: "h:bukhari-39", prompt: "What does this report say about making the religion too hard on oneself?" }
+    - { id: src-justice, label: "Justice and good conduct", ref: "q:16:90", prompt: "Which things does this verse say Allah enjoins, and which does it forbid?" }
+    - { id: src-trust, label: "Return trusts", ref: "q:4:58", prompt: "What two things does this verse command?" }
+    - { id: src-shepherd, label: "Each is a shepherd", ref: "h:bukhari-893", prompt: "What does this report say each person is responsible for?" }
+    - { id: src-waste, label: "Do not be wasteful", ref: "q:7:31", prompt: "What limit does this verse set on eating and drinking?" }
+    - { id: src-creature, label: "Reward for every living creature", ref: "h:bukhari-2363", prompt: "What did Prophet Muhammad say when asked about caring for animals?" }
+  places:
+    - { id: con-life, label: "Life and health", prompt: "Who could be harmed or protected?", caution: "A good aim does not by itself decide what must be done." }
+    - { id: con-property, label: "Property and fairness", prompt: "Who owns or is owed something?", caution: "Ownership and duty depend on facts you may not have." }
+    - { id: con-knowledge, label: "Knowledge and honesty", prompt: "Who is being told what, and is it true?", caution: "Do not judge what anyone intends." }
+    - { id: con-living, label: "Animals and the land", prompt: "What living things or resources are touched?", caution: "Measurements need data; a verse gives a value, not a figure." }
+  cases:
+    - { id: case-garden, label: "The leaking tap", prompt: "In a shared garden, one tap drips all night. Some members say it is nobody's job; one says the person who last used it must pay." }
+    - { id: case-notes, label: "The shared notes", prompt: "A pupil was lent a friend's study notes and has been asked by a third pupil for a copy." }
+    - { id: case-dog, label: "The dog by the gate", prompt: "A stray dog waits by a sports ground on a hot day. Members disagree about whether giving it water will keep it there. This is a case on paper: with a real animal, do not approach it; tell a responsible adult or an animal service." }
+    - { id: case-post, label: "The confident post", prompt: "A post says that because a thing is good for the community, it is now a religious duty. It names no source." }
+    - { id: case-food, label: "The leftover trays", prompt: "After a club supper, full trays of food are about to be thrown out. Nobody knows how long they stood. This is a case on paper: do not judge real food safety yourself; ask a responsible adult." }
+    - { id: case-plot, label: "The fenced patch", prompt: "A neighbour fences part of a shared patch of grass and says it is now kept for their own use." }
+example:
+  theme: "What does holding something for others ask of me?"
+  source: "Qur'an 4:58. Label: the verse commands returning trusts to those they belong to and judging justly between people."
+  place: "Property and fairness. Label: the notes belong to the friend who lent them. The caution is that I do not know what the friend agreed to."
+  case: "The shared notes. Label: known, a friend lent notes to one pupil; guessed, that the friend would not mind; missing, what the friend agreed to. I cannot say whether a copy is allowed without asking the owner."
+  link: "The verse names returning trusts. The case tests whether lending includes copying, which the verse does not say. I would ask the friend first, and if a question of religious duty remains, ask a qualified scholar with those facts."
+models:
+  - level: clear
+    label: "Qur'an 4:58 commands returning trusts to those they are owed to. Known: the friend's notes were lent to one pupil. Missing: whether a copy was allowed. A copy might help the third pupil; it might also go against what the friend wanted. I cannot settle whether copying is allowed."
+    comment: "Clear. The source is restated, known and missing facts are apart, a good and a harm are named and the limit is stated. To make it strong, say why the source is relevant, say where it stops, mark guesses and write the question."
+  - level: strong
+    label: "Qur'an 4:58 commands returning trusts; it does not mention copying. It matters because notes were lent. Known: one pupil has them. Guessed: the friend would not mind. Missing: whether copying was allowed. Affected: the friend and two pupils. Helping is the aim; copying is the means and could cost trust. That it helps is my claim, not shown. I found no attributed scholarly disagreement. I changed \"copying is stealing\" to \"I do not know if I may\". The friend's answer would change my view. Question: if nobody said lent notes may be copied, what must be known before sharing a copy?"
+    comment: "Strong. It marks where the source stops and why it matters, keeps guesses marked, weighs aim against means without ruling, says honestly what was not found, revises an overclaim and asks a precise question."
+rubric:
+  - criterion: The facts
+    look: "Facts and guesses are mixed together."
+    clear: "Known and missing facts are separated."
+    strong: "Guesses are marked as guesses and I say what would change my view."
+  - criterion: The source
+    look: "I say what \"Islam says\" without a reference."
+    clear: "I restate the source with its reference and add nothing."
+    strong: "I also say what the source does not say about this case."
+  - criterion: Reasons and consequences
+    look: "I give an opinion without reasons."
+    clear: "I name who is affected, the aim and the means, and a good and a harm."
+    strong: "I also keep a claimed purpose apart from a shown one and say why my source is relevant."
+  - criterion: The limits
+    look: "I end with a ruling, or give one view as the only one."
+    clear: "I say what I cannot settle, and any difference I know of or that I found none."
+    strong: "I report differences fairly, revise one claim and ask a precise question."
+paper: "Fold a sheet into four parts headed Known and missing, Source, Reasons and consequences, and Differences and limits. Fill them for one case. On the back, copy the four lines of the checklist, mark where you stand on each, rewrite one claim and keep the sheet somewhere of your own."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

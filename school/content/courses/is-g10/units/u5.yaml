@@ -1,0 +1,255 @@
+id: is-g10.u5
+number: 5
+slug: unit-5
+title: Using purposes with care
+question: What can knowing a purpose do, and what can it not do?
+intro: |
+  A purpose can help you understand what something is for. It can also be stretched until it seems to decide everything. In this unit you find the step from a good aim to a claimed ruling, read what two verses and two reports say about ease and excess, and practise asking a qualified person a fair question.
+lessons: [is-g10.u5.l17, is-g10.u5.l18, is-g10.u5.l19, is-g10.u5.l20]
+likely_error: "Thinking that if something has a good aim, it is permitted."
+repair: "Ask who derives the ruling, from what, and by what method. A good aim is one thing to weigh, not the answer."
+summary_points:
+  - "A purpose says what something serves. A ruling says what a person must, may or must not do."
+  - "Al-Ghazali gave benefit a place where it returns to a purpose known from the Qur'an, the Sunnah and consensus, and rejected benefit alone."
+  - "The verses and the report on ease speak of it beside things to be done."
+  - "In the report of the three men, Prophet Muhammad described worship that leaves room for sleep, food and marriage."
+  - "A fair question gives facts, gaps, the good, the harm and what you are asking."
+key_visual: is-g10-u5-three-asks
+handout:
+  title: From aim to question
+  task: |
+    Invent a plan with a good aim. On one page write: (1) the aim; (2) a sentence that jumps from the aim to "so it is allowed"; (3) who, from what, and by what method, with what you do not know; (4) a fair question for a qualified person, giving the good, the harm and the gaps.
+  needs: Paper and a pen.
+investigation:
+  id: is-g10.u5.inv
+  title: Rewrite the overconfident post
+  minutes: 30
+  brief: "An invented post speaks with great confidence about the purposes of the law. Rewrite it so that it claims only what your sources give."
+  steps:
+    - id: post
+      title: Read the post
+      minutes: 6
+      blocks:
+        - type: story
+          text: |
+            This post is invented. It says: "The Qur'an lists five purposes of the law, and ease is one of them. So whatever makes life easier serves a purpose, and whatever serves a purpose is allowed. Nobody needs to ask a scholar."
+        - type: text
+          text: |
+            Your notes: Al-Ghazali, a scholar, wrote that the law aims to preserve religion, life, intellect, lineage and property. He rejected making law from a benefit that does not return to a purpose known from the Qur'an, the Sunnah and consensus, and gave a place to one that does.
+        - type: source
+          ref: "q:2:185"
+          teach: |
+            The verse gives the sick and the traveller other days to fast, and says Allah desires ease, not hardship, for you. Scholars set out the conditions and distinguish cases, such as lasting illness.
+        - type: source
+          ref: "q:16:43"
+          teach: |
+            The verse says the earlier messengers were inspired men, and tells hearers to ask the followers of the Remembrance if they do not know.
+    - id: check
+      title: Check each claim
+      minutes: 8
+      blocks:
+        - type: sort
+          id: claims
+          evidence: guided
+          prompt: Hold each claim against your notes and the verses.
+          categories:
+            - { id: fits, label: "Your material gives this" }
+            - { id: clashes, label: "Your material says otherwise" }
+            - { id: absent, label: "Your material does not show this" }
+          items:
+            - { id: c1, text: "The list of five aims is al-Ghazali's.", category: fits, feedback: "Your notes say so." }
+            - { id: c2, text: "Ease is one of al-Ghazali's five.", category: clashes, feedback: "His five are religion, life, intellect, lineage and property. Ease is not among them." }
+            - { id: c3, text: "Benefit alone is enough to make something allowed.", category: clashes, feedback: "He rejected benefit alone. It must return to a purpose known from the Qur'an, the Sunnah and consensus." }
+            - { id: c4, text: "Verse 2:185 speaks of ease.", category: fits, feedback: "The verse says Allah desires ease for you." }
+            - { id: c5, text: "Every scholar today agrees about this post.", category: absent, feedback: "Nothing in your material says what scholars today think of it." }
+          hint: "Find the words in your material before you choose."
+    - id: rewrite
+      title: Rewrite it
+      minutes: 16
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Rewrite one invented sentence: \"Protecting property is a purpose, so locking a shared cupboard is required.\""
+          moves:
+            - { label: Keep what is sourced, text: "Al-Ghazali named preserving property as one of the law's aims." }
+            - { label: Mark your own step, text: "Locking the cupboard might serve that aim. That is my inference." }
+            - { label: Stop before the ruling, text: "Whether it is required needs more than this, and I have not shown it." }
+        - type: teachback
+          id: rewrite
+          prompt: "Rewrite the whole post in four to six sentences. Say whose list of five it is, what a verse says about ease, what al-Ghazali wrote about benefit alone, what you cannot tell, and whom to ask."
+          model: |
+            Al-Ghazali, not the Qur'an, lists five aims: religion, life, intellect, lineage and property. Verse 2:185 says that Allah desires ease for you, and gives the sick and the traveller other days, under conditions scholars set out. That does not make whatever is easier allowed. Al-Ghazali rejected making law from benefit alone, but gave benefit a place when it returns to a purpose known from the Qur'an, the Sunnah and consensus. I cannot tell from this material what the ruling is in any new case, so ask a qualified scholar and give the facts, the good, the harm and the gaps.
+          criteria:
+            - "It names al-Ghazali as the source of the list and does not put the list in the Qur'an."
+            - "It reports ease without stretching it to every easy choice, and says benefit alone settles no ruling."
+            - "It states something that cannot be told and points to someone qualified."
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: "A reader replies to your rewrite: \"Your version is weaker, because it does not say what is allowed.\" What is the best answer?"
+          options:
+            - id: honest
+              text: It claims as much as the sources shown can support, and says what is still open.
+              correct: true
+              feedback: "Yes. Saying where your support ends is part of the argument."
+            - id: add
+              text: A ruling should be added at the end, so that readers are not left in any doubt.
+              feedback: "A ruling you cannot support would bring back the fault you removed."
+            - id: drop
+              text: Then purposes are useless, and the post should not mention them at all.
+              feedback: "Purposes can still explain what something serves. They just do not decide alone."
+          unsure: "Which version could you defend line by line?"
+          hint: "Think about what makes a claim strong: its size, or its support."
+          retry:
+            prompt: "Instead the reader says, \"Al-Ghazali mentioned benefit, so your rewrite should allow anything beneficial.\" What do you answer?"
+            options:
+              - { id: honest, text: "He gave benefit a part with conditions, and rejected deciding from it alone.", correct: true, feedback: "Yes. Both halves of what he wrote are kept." }
+              - { id: add, text: "He mentioned benefit, so anything that helps someone may now be allowed.", feedback: "This drops the conditions and the warning." }
+              - { id: drop, text: "He rejected benefit completely, so it has no part in any question of law.", feedback: "He wrote that following benefits is allowed with conditions." }
+  product: "A rewrite of four to six sentences that claims only what the sources shown can support and says what is left open."
+  self_check:
+    - "I said whose list of five aims it is."
+    - "I did not turn ease into permission for whatever is easier."
+    - "I kept the part of al-Ghazali's view that gives benefit a place."
+    - "I wrote what I cannot tell and whom to ask."
+    - "I did not add a ruling of my own."
+  paper: "Copy the post onto the top of a page. Number its claims. Beside each write given, contradicted or not shown, using the notes and the two verses. Then write your rewrite underneath."
+checks:
+  a:
+    id: is-g10.u5.ca
+    title: Check A
+    items:
+      - id: is-g10.u5.ca.1
+        goal: is-g10.u5.o3
+        kind: recall
+        rationale: "Recall of the report of the three men, from lesson 19."
+        type: choice
+        prompt: "In the report numbered 5063, how did Prophet Muhammad answer the three men's plans?"
+        options:
+          - { id: own, text: "He said what he himself does, with room for more than one good.", correct: true, feedback: "Yes. He fasts and breaks his fast, prays and sleeps, and marries." }
+          - { id: more, text: "He said they should each add one further act of worship.", feedback: "The report gives no such addition. His answer made room for rest and food." }
+          - { id: stop, text: "He said they should leave fasting and night prayer alone.", feedback: "He said that he fasts and prays, so these are kept." }
+        unsure: "Picture the two sides of each pair in his answer."
+        hint: "Recall what he said about each of the three plans."
+      - id: is-g10.u5.ca.2
+        goal: is-g10.u5.o1
+        kind: meaning
+        rationale: "Meaning of the difference between purpose and ruling, from lesson 17."
+        type: choice
+        prompt: "Someone has shown that a plan would help people learn. What has not yet been shown by that?"
+        options:
+          - { id: allowed, text: "Whether the plan may be carried out.", correct: true, feedback: "Yes. A ruling needs its own support." }
+          - { id: aim, text: "What good the plan might serve.", feedback: "That is just what was shown: it would help people learn." }
+          - { id: who, text: "Who might gain from the plan.", feedback: "Something is already said about that: the people who would learn." }
+        unsure: "Which of these is about permission rather than results?"
+        hint: "Ask which question a good result leaves unanswered."
+      - id: is-g10.u5.ca.3
+        goal: is-g10.u5.o2
+        kind: source
+        show: "q:2:185"
+        rationale: "Reading what a verse on ease attaches to it, from lesson 18."
+        type: choice
+        prompt: "Read 2:185. What does it give to someone who is on a journey during the month?"
+        options:
+          - { id: days, text: "If days are missed, to fast the same number of other days.", correct: true, feedback: "Yes. The days move. Scholars set out the conditions and distinguish cases, such as lasting illness." }
+          - { id: none, text: "To be free of those days for good.", feedback: "The verse speaks of the same number of other days and of completing the period." }
+          - { id: choose, text: "To replace them with any easy deed.", feedback: "No other deed is named here. Look at what is said about other days." }
+        unsure: "Find the words about sickness and journeys."
+        hint: "Point to the words that follow the mention of a journey."
+      - id: is-g10.u5.ca.4
+        goal: is-g10.u5.o4
+        kind: apply
+        rationale: "Building a fair question, from lesson 20."
+        type: sort
+        prompt: "An invented group asks about lending its hall. Which part of a fair question is each line?"
+        categories:
+          - { id: gap, label: "Not known" }
+          - { id: harm, label: "Feared harm" }
+          - { id: ask, label: "The request" }
+        items:
+          - { id: i1, text: "We have not learned who paid for the hall.", category: gap, feedback: "It names missing information." }
+          - { id: i2, text: "The floor could be damaged and members would bear the cost.", category: harm, feedback: "It names damage that is feared and who would bear it." }
+          - { id: i3, text: "What should we weigh before we decide?", category: ask, feedback: "It says what the person is being asked to do." }
+        hint: "Ask: is it missing, feared or requested?"
+      - id: is-g10.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a good aim treated as permission."
+        type: choice
+        prompt: "An invented club secretary writes: Our aim is to protect members' health, so we may read their private messages. What is the soundest comment?"
+        options:
+          - { id: method, text: "The aim is one claim; who derives the permission, and how, is still missing.", correct: true, feedback: "Yes. A worthy aim does not carry the permission with it. The members' privacy is also a matter to raise with a responsible adult." }
+          - { id: aim, text: "The aim is a worthy one, so the permission follows from it without more.", feedback: "This repeats the step the secretary took. Ask what supports the permission." }
+          - { id: bad, text: "The aim must be false, since an aim can never come with a rule like this.", feedback: "The aim may be sincere. The fault is in treating it as enough." }
+        unsure: "Which two claims are joined by the word so?"
+        hint: "Separate what is wanted from what is claimed to be allowed."
+  b:
+    id: is-g10.u5.cb
+    title: Check B
+    items:
+      - id: is-g10.u5.cb.1
+        goal: is-g10.u5.o1
+        kind: recall
+        rationale: "Recall of al-Ghazali on benefit alone, from lesson 17."
+        type: choice
+        prompt: "What did al-Ghazali write about deciding from benefit alone?"
+        options:
+          - { id: notsource, text: "It is not a source of law of its own beside the others.", correct: true, feedback: "Yes. He also gave a place to benefit that returns to a purpose known from the Qur'an, the Sunnah and consensus." }
+          - { id: enough, text: "It is enough by itself whenever the benefit is large.", feedback: "He did not let the size of a benefit decide by itself." }
+          - { id: never, text: "It shows that benefit has no place in any legal thought.", feedback: "He wrote that following benefits is allowed with certain conditions." }
+        unsure: "Recall his warning and his allowance."
+        hint: "Remember that he said two things, one about conditions."
+      - id: is-g10.u5.cb.2
+        goal: is-g10.u5.o4
+        kind: meaning
+        rationale: "Meaning of referring a question, from lesson 20."
+        type: choice
+        prompt: "What does it mean to refer a question to a qualified person?"
+        options:
+          - { id: pass, text: "To put it before someone able to deal with it.", correct: true, feedback: "Yes. The person is given the matter to work on." }
+          - { id: agree, text: "To ask someone to approve what you have decided.", feedback: "That seeks agreement. Referring leaves the matter open for them to think out." }
+          - { id: spread, text: "To tell many people so that they can all react.", feedback: "Spreading news is what verse 4:83 sets against referring it." }
+        unsure: "Think of the word as passing a matter on."
+        hint: "Ask what the other person is meant to do with it."
+      - id: is-g10.u5.cb.3
+        goal: is-g10.u5.o3
+        kind: source
+        show: "h:bukhari-5063"
+        rationale: "Using a report to limit excess, from lesson 19."
+        type: choice
+        prompt: "Which conclusion can be drawn from this report with care?"
+        options:
+          - { id: room, text: "Even worship can be planned in a way that goes too far.", correct: true, feedback: "Yes. His answer keeps worship and leaves room for other goods." }
+          - { id: less, text: "The less a person worships, the closer they are to him.", feedback: "He said that he fasts and prays. Less is not praised." }
+          - { id: hours, text: "A fixed number of hours of prayer is set for each night.", feedback: "No number appears in the report as described." }
+        unsure: "What did his answer keep, and what did it add beside it?"
+        hint: "Test each conclusion against the words of his answer."
+      - id: is-g10.u5.cb.4
+        goal: is-g10.u5.o2
+        kind: apply
+        rationale: "Separating what a verse says about ease from what is added, from lesson 18."
+        type: sort
+        prompt: "An invented study card makes four claims about verse 22:78. Is each said there, or added?"
+        categories:
+          - { id: said, label: "The verse says this" }
+          - { id: added, label: "This is added" }
+        items:
+          - { id: i1, text: "No hardship has been laid upon you in religion.", category: said, feedback: "The verse says this." }
+          - { id: i2, text: "Establish worship and pay the poor-due.", category: said, feedback: "The verse tells its hearers to do these." }
+          - { id: i3, text: "So a duty that takes effort may be left out.", category: added, feedback: "The verse names duties and does not say this." }
+          - { id: i4, text: "So each person decides what counts as hardship.", category: added, feedback: "The verse does not say who decides such cases." }
+        hint: "Point to the words before you place a line."
+      - id: is-g10.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "An invented shopkeeper says: Lower prices help poorer buyers, so I may mislabel cheap goods as better ones to sell more. What is the soundest comment?"
+        options:
+          - { id: method, text: "The aim may be real, but the false label gets buyers to agree to something else.", correct: true, feedback: "Yes. The label is deliberately false, so the buyer agrees to something other than what is sold. A good aim does not change that." }
+          - { id: aim, text: "Verse 4:29 names trade by consent, and each buyer freely agrees to pay.", feedback: "The agreement was to better goods, which are not what is sold." }
+          - { id: none, text: "Al-Ghazali named property as an aim, so saving buyers money permits it.", feedback: "This turns a purpose into a ruling, and passes over what the buyer is told." }
+        unsure: "What would the buyer believe, and is it true?"
+        hint: "Look at the aim and the means one at a time."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
