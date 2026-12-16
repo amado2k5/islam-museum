@@ -94,3 +94,7 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 - 16 Dec: the teaching band 9 to 12 needs no engine or checker change beyond amado2k5/islam-museum#11666 (lesson and unit lengths from the records), which is merged. See decision D29. Grade 10 can write with `main` as it is, apart from two-digit grades.
 - 16 Dec: `is-g09` syllabus, sources and verses are on branch `school/grade9-islamic-studies`; units are being written.
 
+
+## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
+
+- 16 Dec: the checker now refuses any mention of a blocked organisation in the school's written files (decision D30). The school as it stood had none, and neither had the working folders of the six course sessions when they were read. Every session gets the rule when it merges `main`; a branch whose draft names one will stop at `node tools/check.mjs`.
