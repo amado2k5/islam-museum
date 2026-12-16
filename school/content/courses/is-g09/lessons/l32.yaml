@@ -94,7 +94,7 @@ steps:
         options:
           - { id: plain, text: "The report says that what is lawful is clear.", correct: true, feedback: "Yes. The report says it plainly, so you can too, and you name whose statement it is." }
           - { id: weak, text: "Some might perhaps feel that lawful things could be clear.", feedback: "This adds doubt that the report does not have, and hides who said it." }
-          - { id: wide, text: "The report says that every question has a clear answer.", feedback: "The same report speaks of doubtful matters. This claims far more than it says." }
+          - { id: wide, text: "The report says that each question has a clear answer.", feedback: "The same report speaks of doubtful matters. This claims far more than it says." }
         unsure: "How sure is the report itself about this point?"
         hint: "Compare the strength of each sentence with the strength of the report."
 
@@ -118,9 +118,9 @@ steps:
         retry:
           prompt: "Another one. A draft says, \"The verse 39:18 orders every school display to be revised twice.\" Which revision is best?"
           options:
-            - { id: verse, text: "Qur'an 39:18 speaks of hearing advice and following the best; revising is our step.", correct: true, feedback: "Yes. It separates what the verse says from what the writer does with it." }
-            - { id: once, text: "Qur'an 39:18 orders every school display to be revised at least once.", feedback: "Changing the number leaves the unsupported order in place." }
-            - { id: none, text: "Qur'an 39:18 has nothing at all to do with listening to any comments.", feedback: "The verse does speak of hearing advice. The mistake was the order about displays." }
+            - { id: verse, text: "39:18 speaks of hearing advice and following the best; revising is our step.", correct: true, feedback: "Yes. It separates what the verse says from what the writer does with it." }
+            - { id: once, text: "Qur'an 39:18 orders that a school display be revised at least one time.", feedback: "Changing the number leaves the unsupported order in place." }
+            - { id: none, text: "Qur'an 39:18 has nothing to do with listening to comments from others.", feedback: "The verse does speak of hearing advice. The mistake was the order about displays." }
 
 recall:
   - { id: is-g09.u8.l32.r1, q: "What does it mean to qualify a statement?", a: "To say how sure you are, or where the statement stops." }

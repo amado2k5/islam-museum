@@ -112,14 +112,14 @@ steps:
     prompt: Which sentence is the fairest repair?
     options:
     - id: only
-      text: Ahmad gathered hadith and had no views on legal questions.
+      text: Ahmad gathered hadith and held no views of his own on legal questions.
       feedback: The records say he was asked legal questions and that his answers were written down.
     - id: both
-      text: Ahmad is known for hadith, and his legal answers were gathered into a school of law.
+      text: Ahmad is known for hadith; his legal answers also formed a school.
       feedback: Yes. One strength does not cancel the other.
       correct: true
     - id: book
-      text: Ahmad wrote a large law book, so the objection fails.
+      text: Ahmad wrote a large law book of his own, so the objection clearly fails.
       feedback: The records say he did not write one. His answers were recorded by others.
     unsure: What did his sons and students write down?
     hint: A person can be known for one thing and also do another.
@@ -135,10 +135,10 @@ steps:
     prompt: What can you say from the panel?
     options:
     - id: nolaw
-      text: She had nothing to say about law, since she wrote no law book.
+      text: She had nothing to say about law, since she wrote no law book of her own.
       feedback: The panel says her pupils recorded her answers on inheritance and trade.
     - id: school
-      text: She founded a school of law.
+      text: She founded a school of law that carried her name.
       feedback: The panel does not say that a tradition grew up and continued after her.
     - id: answers
       text: Her views on some legal matters are known through what her pupils recorded.
@@ -150,14 +150,14 @@ steps:
       prompt: What made you choose it?
       options:
       - id: support
-        text: The panel says pupils recorded her answers, so that route to her views is shown.
+        text: The panel says pupils recorded her answers.
         feedback: Right.
         correct: true
       - id: fame
-        text: Anyone on a panel must have founded a school.
+        text: A scholar who appears on a panel must have founded a school of law.
         feedback: A panel can show many kinds of people.
       - id: book
-        text: Only a book written by the scholar counts as evidence of views.
+        text: A book written by the scholar is what counts as evidence of her views.
         feedback: Pupils' records are evidence too, as with Ahmad and Abu Hanifa.
     retry:
       prompt: 'Another one. A panel says: "He wrote a book on how to rank the sources of law." Which field is the book about?'

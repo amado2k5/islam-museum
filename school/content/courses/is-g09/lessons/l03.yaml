@@ -36,10 +36,10 @@ steps:
             correct: true
             feedback: "That is the idea to test as you read. Notice also how many of the scholars it asks for."
           - id: most
-            text: A very large share of all Muslims who answer.
+            text: A very large share of the Muslims who answer the question.
             feedback: "Keep your answer in mind. Check who is counted in the definition, and whether \"most\" is enough."
           - id: one
-            text: A clear answer from one respected scholar.
+            text: A clear answer given by one widely respected scholar.
             feedback: "A respected scholar's view carries weight, but consensus is a word for agreement. Read the definition."
         unsure: "Think about who would be asked whether a bridge is safe. Would it be everyone who passed by?"
         hint: "The word means agreement. The question is whose."
@@ -118,10 +118,10 @@ steps:
             correct: true
             feedback: "Yes. It states what was counted and does not claim more."
           - id: soft
-            text: "\"9 in 10 agree, so there is nearly a consensus.\""
+            text: "\"9 in 10 visitors agree, so this is very nearly a consensus of scholars.\""
             feedback: "Visitors are not the people whose agreement is in question, so their number does not bring a consensus nearer."
           - id: deny
-            text: "\"9 in 10 agree, so scholars must disagree.\""
+            text: "\"9 in 10 visitors agree, so the scholars are likely to disagree with them.\""
             feedback: "The poll says nothing about scholars either way."
         unsure: "What exactly was counted?"
         hint: "Name who was counted, and ask whether they are the ones in the definition."
@@ -159,9 +159,9 @@ steps:
         retry:
           prompt: "A flyer says: \"Everyone at our event agreed, so this is now the consensus.\" What is the best correction?"
           options:
-            - { id: group, text: "The agreement of those present is not the agreement of all qualified scholars.", correct: true, feedback: "Yes. It tells you about one gathering only." }
-            - { id: ok, text: "It is a consensus, since not one person present disagreed.", feedback: "Unanimity in one room is not the definition." }
-            - { id: large, text: "It becomes a consensus once the event is large enough.", feedback: "Size does not turn an audience into the mujtahids of a time." }
+            - { id: group, text: "Those present are not all the qualified scholars.", correct: true, feedback: "Yes. It tells you about one gathering only." }
+            - { id: ok, text: "It is a consensus, since not one person who was there disagreed.", feedback: "Unanimity in one room is not the definition." }
+            - { id: large, text: "It will become a consensus once the event is large enough.", feedback: "Size does not turn an audience into the mujtahids of a time." }
 
 recall:
   - { id: is-g09.u1.l3.r1, q: "What is consensus in Sunni legal theory?", a: "The agreement of all the mujtahids of the community, after the time of Prophet Muhammad, on a religious matter. According to the encyclopedia in the museum's record, it rests on a text or analogy." }

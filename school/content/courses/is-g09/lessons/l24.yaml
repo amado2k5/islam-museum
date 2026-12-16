@@ -30,11 +30,11 @@ steps:
         prompt: Should Sami treat both requests the same way?
         options:
           - id: differ
-            text: No. One is a small mistake, the other may put Tariq in danger.
+            text: No. One is a small slip, the other may be a danger.
             correct: true
             feedback: "Yes. Tariq needs help from a trusted adult now, even though he asked for silence."
           - id: both
-            text: Yes. A friend who asks for silence should always get it.
+            text: Yes. A friend who asks for silence should be given it.
             feedback: "Silence can protect someone's dignity, but it can also leave them in harm. Ask what the silence would protect."
           - id: tell
             text: Yes. Sami should tell others about both to be safe.
@@ -97,11 +97,11 @@ steps:
         prompt: Why is the first path different from talebearing?
         options:
           - id: protect
-            text: It goes to someone who can protect, to stop harm, and tells only what is needed.
+            text: It tells only what is needed, to someone who can stop harm.
             correct: true
             feedback: "Yes. Purpose, person and amount all matter."
           - id: true
-            text: It is different only because what you say is true.
+            text: It is different because the things that you say are true.
             feedback: "True words can still be carried to stir trouble. Ask who hears it and why."
           - id: secret
             text: It is different because you do not tell your friend you are doing it.
@@ -152,7 +152,7 @@ steps:
           prompt: "Another one. A classmate mispronounced a word in a presentation and asks you not to mention it. What fits?"
           options:
             - { id: keep, text: "Keep it to yourself.", correct: true, feedback: "Yes. It harms nobody, so covering it protects their dignity." }
-            - { id: adult, text: "Tell a teacher, because secrets are always risky.", feedback: "Not every secret is danger. Ask whether anyone could be hurt." }
+            - { id: adult, text: "Tell a teacher, because secrets are risky things.", feedback: "Not every secret is danger. Ask whether anyone could be hurt." }
             - { id: joke, text: "Mention it in the chat as a friendly joke.", feedback: "Even a joke puts their mistake before others." }
 
 recall:

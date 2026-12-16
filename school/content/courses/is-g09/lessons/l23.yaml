@@ -34,7 +34,7 @@ steps:
             correct: true
             feedback: "Yes. The words are Lina's, but the delivery is Tariq's."
           - id: yes
-            text: Yes. Only the person who wrote the words is responsible for them.
+            text: Yes. Responsibility stays with the person who wrote the words.
             feedback: "Lina chose her words, but Tariq chose to bring them to Sami. Ask what would have happened if he had not."
           - id: true
             text: Yes, so long as the screenshot is real and unchanged.
@@ -144,7 +144,7 @@ steps:
             correct: true
             feedback: "Yes. This stops the spread and tells someone who can act, without adding readers."
           - id: show
-            text: Send it to the leader so they know what is being said.
+            text: Send it on to the leader, so that they know what is being said.
             feedback: "That carries the mockery to them. If they need protecting, someone who can act is a better first stop."
           - id: react
             text: Add a laughing reaction but no words of their own.
@@ -152,17 +152,17 @@ steps:
         reason:
           prompt: Who is the absent person here?
           options:
-            - { id: leader, text: "The leader being mocked, who cannot answer on the post.", correct: true, feedback: "Yes. Think of them first." }
-            - { id: poster, text: "The person who made the post.", feedback: "The poster spoke. The one spoken about is the person to look for." }
-            - { id: owner, text: "The person who looks after the board.", feedback: "That person can help, but is not the one being talked about." }
+            - { id: leader, text: "The mocked leader, who cannot answer.", correct: true, feedback: "Yes. Think of them first." }
+            - { id: poster, text: "The person who made the post and may be seen.", feedback: "The poster spoke. The one spoken about is the person to look for." }
+            - { id: owner, text: "The person who looks after the board it is on.", feedback: "That person can help, but is not the one being talked about." }
         unsure: "Whom is the post about?"
         hint: "Ask who is being talked about and cannot reply."
         retry:
           prompt: "Another one. A message says a teammate was crying after practice, and asks you to pass it round with a joke. What do you do?"
           options:
-            - { id: nojoke, text: "Do not pass it on, and check quietly that the teammate is all right or tell a trusted adult.", correct: true, feedback: "Yes. It protects the person who is absent and notices they may need help." }
-            - { id: kind, text: "Pass it on without the joke, so that others can be kind.", feedback: "The teammate did not choose to have this known. Kindness can be shown without telling others." }
-            - { id: ignore, text: "Delete it and think no more about it.", feedback: "Not spreading it is good, but someone may be upset. A quiet check or a trusted adult can help." }
+            - { id: nojoke, text: "Do not pass it on; check on the teammate or tell a trusted adult.", correct: true, feedback: "Yes. It protects the person who is absent and notices they may need help." }
+            - { id: kind, text: "Pass it on without the joke, so that other people can be kind to them too.", feedback: "The teammate did not choose to have this known. Kindness can be shown without telling others." }
+            - { id: ignore, text: "Delete it from your phone and then think no more about the teammate.", feedback: "Not spreading it is good, but someone may be upset. A quiet check or a trusted adult can help." }
 
 recall:
   - { id: is-g09.u6.l23.r1, q: "What two questions help you with a forwarded message about someone?", a: "Who is absent and cannot answer? What would sending it on do to them or between people? These questions are our own tool." }

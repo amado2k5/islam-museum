@@ -120,10 +120,10 @@ steps:
             correct: true
             feedback: "Yes. Both groups took the instruction seriously. A choice made only because it is convenient is a different thing."
           - id: any
-            text: Any action at all is fine, provided the person who does it feels completely sincere about it.
+            text: Any action is fine, provided the person doing it feels sincere about it.
             feedback: "Feeling sincere is not a reading of the words. In the report, each action connects to the instruction itself."
           - id: win
-            text: One group must have been wrong, so the report is only about who won.
+            text: One group must have been wrong, so the report is about who won.
             feedback: "The report does not name a winner. Do not supply one."
         unsure: "What did both groups have in common?"
         hint: "Look at what each action was responding to."
@@ -145,10 +145,10 @@ steps:
             correct: true
             feedback: "Yes. Amal may hold to the words; Bilal may think a paper list meets their purpose. Their reasons settle which it is."
           - id: lazy
-            text: Amal plainly cares more about the library than Bilal does, because she changed nothing.
+            text: Amal cares more about the library than Bilal does, because she changed nothing.
             feedback: "Waiting can come from care, and so can acting. This judges a person's heart from one action."
           - id: same
-            text: Both are plainly right, so nobody needs to hear their reasons.
+            text: Both are right, so there is no need to hear their reasons.
             feedback: "We do not know yet. The person who gave the instruction, or their reasons, may show a problem."
         unsure: "What would you need to hear before judging either of them?"
         hint: "Think about what one action can and cannot tell you."
@@ -156,8 +156,8 @@ steps:
           prompt: "Another. A cook's note says, \"Do not serve the soup until the bell.\" The bell is broken. One pupil serves at the usual time; another waits and asks an adult. What is fair to say?"
           options:
             - { id: f, text: "Each may understand the note differently. Ask why before judging.", correct: true, feedback: "Yes. Ask what each took the note to want." }
-            - { id: s, text: "The one who served at the usual time plainly did not care at all what the note said.", feedback: "Serving at the usual time may be an attempt to keep what the note was for." }
-            - { id: w, text: "The one who asked is certainly right about what was meant.", feedback: "Asking is sensible, but it does not show what the note meant." }
+            - { id: s, text: "The one who served at the usual time did not care what the note said.", feedback: "Serving at the usual time may be an attempt to keep what the note was for." }
+            - { id: w, text: "The one who asked has thereby shown what was meant.", feedback: "Asking is sensible, but it does not show what the note meant." }
 
 recall:
   - { id: is-g09.u2.l5.r1, q: "In the report about Banu Qurayzah, what did each group decide?", a: "Some decided to pray the afternoon prayer on the way; others not to pray it until they arrived. Prophet Muhammad, when told, did not blame any of them." }

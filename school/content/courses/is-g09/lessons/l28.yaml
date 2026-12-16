@@ -126,9 +126,9 @@ steps:
         retry:
           prompt: "A classmate says, \"My uncle is a great cook, so his answer about this religious question is enough.\" Which reply fits?"
           options:
-            - { id: field, text: "\"He may know cooking well. Has he studied this question? If unsure, let's ask someone who has.\"", correct: true, feedback: "Yes. Skill in one field does not show knowledge in another, and this is said without insulting him." }
-            - { id: trust, text: "\"If he is skilled at one thing, he is likely right about others too.\"", feedback: "Skill in cooking tells us nothing about this question." }
-            - { id: dismiss, text: "\"Relatives never know anything about religion, so ignore him.\"", feedback: "That judges a whole group without grounds. A relative may well have studied; the thing to do is find out." }
+            - { id: field, text: "\"He may cook well. Has he studied this? If not, let's ask someone who has.\"", correct: true, feedback: "Yes. Skill in one field does not show knowledge in another, and this is said without insulting him." }
+            - { id: trust, text: "\"If he is very skilled at one thing, he is likely to be right about other things too.\"", feedback: "Skill in cooking tells us nothing about this question." }
+            - { id: dismiss, text: "\"Family members don't usually know much about religion, so just ignore what he said.\"", feedback: "That judges a whole group without grounds. A relative may well have studied; the thing to do is find out." }
 
 recall:
   - { id: is-g09.u7.l28.r1, q: "What does the report in Bukhari 100 say happens as scholars die?", a: "Knowledge is lost, until people take ignorant leaders who answer without knowledge and mislead." }

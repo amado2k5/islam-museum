@@ -33,10 +33,10 @@ steps:
             correct: true
             feedback: "Yes. It says something about Adam and nothing about the date. He has nothing to check."
           - id: disagree
-            text: It disagrees with him, and it is always better to stay silent.
+            text: It disagrees with him, and staying silent would be better.
             feedback: "Disagreeing can be useful, since a wrong date should be corrected. Look at how she does it."
           - id: length
-            text: It is too short, and a longer message would always be kinder.
+            text: It is too short, and a longer message would be kinder.
             feedback: "A long message can be unkind too. A short one can be excellent."
         unsure: "Ask what Adam learns about the date from those words."
         hint: "What is the sentence about: the claim or the man?"
@@ -110,13 +110,13 @@ steps:
             correct: true
             feedback: "Yes. It names a shared aim, states her point and offers a way to check it."
           - id: give
-            text: "\"Fine, you are probably right. Let's not talk about it, I don't want any trouble.\""
+            text: "\"Fine, you are probably right. Let's not talk about it, as I don't want any trouble at all.\""
             feedback: "It sounds gentle, but it hides what she thinks. A better way still allows an honest reason."
           - id: mock
-            text: "\"You always say light. Everyone knows you never think about anything else.\""
+            text: "\"You keep saying light. It's clear that you don't think about anything else.\""
             feedback: "This is about Sami, and it speaks for everyone. It gives no reason about plants."
           - id: force
-            text: "\"It was water. I am certain, and I am not going to discuss it any further.\""
+            text: "\"It was water. I am sure of it, so there is nothing more to discuss.\""
             feedback: "Certainty is not a reason. It closes the conversation and leaves Sami nothing to test."
         reason:
           prompt: "Which words of the verses most directly support your choice?"
@@ -130,8 +130,8 @@ steps:
           prompt: "Sami answers, \"You only disagree to annoy me.\" What is a better way for Mariam to reply?"
           options:
             - { id: calm, text: "\"I'm not trying to. I want to find out too. Which part of my idea seems weak?\"", correct: true, feedback: "Yes. She answers without attacking and returns to the question." }
-            - { id: back, text: "\"And you only argue because you can never admit you might be wrong.\"", feedback: "Returning the accusation makes two personal quarrels and no answer about the plant." }
-            - { id: proud, text: "\"I will explain it again slowly, since you clearly did not follow.\"", feedback: "The words sound patient but they look down on him." }
+            - { id: back, text: "\"And you only argue because you won't admit that you might be wrong.\"", feedback: "Returning the accusation makes two personal quarrels and no answer about the plant." }
+            - { id: proud, text: "\"I will explain it again more slowly, since you clearly did not follow it.\"", feedback: "The words sound patient but they look down on him." }
 
 recall:
   - { id: is-g09.u5.l19.r1, q: "Qur'an 16:125 gives a manner for calling to God's way. What does it name?", a: "Wisdom, good exhortation, and reasoning in the better way." }

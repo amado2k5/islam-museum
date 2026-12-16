@@ -32,14 +32,14 @@ steps:
         prompt: What would a careful librarian check first?
         options:
           - id: reason
-            text: Whether the syrup carries the same risk that the rule is about.
+            text: Whether the syrup carries the risk the rule is about.
             correct: true
             feedback: "Yes. A careful extension asks about the reason behind the rule. Now see how scholars set this out."
           - id: word
-            text: Whether the word "syrup" is written on the sign.
+            text: Whether the word "syrup" is actually written on the sign.
             feedback: "If only listed words counted, a new case could never be considered. Keep that view in mind, because some scholars raised a serious form of this concern."
           - id: looks
-            text: Whether a cup looks anything like a sandwich.
+            text: Whether a cup of syrup looks anything like a sandwich.
             feedback: "Looking alike is not enough. Ask what the rule is protecting against."
         unsure: "Why was the rule made?"
         hint: "The sign gives you more than a rule. What else does it give?"
@@ -76,7 +76,7 @@ steps:
           - { label: Extension, text: "If syrup really does draw those insects, the rule reaches it too. If not, the argument fails." }
       - type: text
         text: |
-          Most scholars accepted analogy in law. Some did not. The Zahiri school, including Dawud al-Zahiri and Ibn Hazm, rejected it. Ibn Hazm argued that God commanded religion through the Qur'an, the Sunnah and consensus, and that what was left unmentioned stays permitted.
+          Most scholars accepted analogy in law. Some did not. The Zahiri school, including Dawud al-Zahiri and Ibn Hazm, rejected it. As the museum's record reports him, Ibn Hazm argued that God gave religion through the Qur'an, the Sunnah and consensus, and that what none of them covers, even by a general statement, stays permitted.
       - type: more
         title: Where these statements come from
         text: "The museum's records on analogy draw on al-Shafi'i's Risala, al-Ghazali, al-Shawkani, Ibn Hazm and Ibn Rushd. They report that the majority of Companions, later jurists and theologians took analogy as a principle of law, and record who disagreed."
@@ -117,10 +117,10 @@ steps:
             correct: true
             feedback: "Yes. The glue was banned because it can catch fire. Water does not share that."
           - id: liquid
-            text: Nothing is wrong, since both are liquids kept in bottles.
+            text: Nothing is wrong, since both are liquids kept in bottles like that.
             feedback: "A shared feature is not enough. It has to be the one the rule rests on."
           - id: onlyglue
-            text: A rule can never reach anything except the thing it names.
+            text: A rule cannot reach anything beyond the thing that it names.
             feedback: "That rejects all extension. In our example the thinner did share the reason."
         unsure: "Which feature of the glue made it a problem?"
         hint: "State the reason for the old rule, then test the new thing against it."
@@ -151,15 +151,15 @@ steps:
           prompt: What would make this analogy fail?
           options:
             - { id: quiet, text: "Finding that the instrument makes too little sound to disturb anyone.", correct: true, feedback: "Right. Without the shared reason there is nothing to carry the ruling across." }
-            - { id: new, text: "Finding that the trumpet is newer than the drums.", feedback: "Age is not the reason for the rule." }
-            - { id: name, text: "Finding that the sign does not name trumpets.", feedback: "That is why an analogy was needed. It is not what defeats it here." }
+            - { id: new, text: "Finding that the trumpet was bought more recently than the drums.", feedback: "Age is not the reason for the rule." }
+            - { id: name, text: "Finding that the sign does not mention trumpets by name.", feedback: "That is why an analogy was needed. It is not what defeats it here." }
         unsure: "Why were drums banned?"
         hint: "Begin with the case that already has a ruling."
         retry:
           prompt: "An invented aquarium says: \"No flash photos, because sudden light startles the fish.\" Someone has a bright torch. Which is the shared reason?"
           options:
             - { id: light, text: "Sudden bright light can startle the fish.", correct: true, feedback: "Yes. That reason reaches a torch switched on suddenly." }
-            - { id: hand, text: "Both can be held in one hand.", feedback: "That is a likeness, but not why the rule was made." }
+            - { id: hand, text: "Both are small enough to be held in one hand.", feedback: "That is a likeness, but not why the rule was made." }
             - { id: camera, text: "Both are things that take pictures.", feedback: "A torch takes no pictures, and taking pictures is not the stated reason." }
 
 recall:

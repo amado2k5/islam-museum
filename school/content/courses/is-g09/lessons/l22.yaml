@@ -102,10 +102,10 @@ steps:
             correct: true
             feedback: "Yes. In the report, no answer did not open the door. Carrying that into a chat is our own step."
           - id: yes
-            text: Silence means the person does not mind, so Lina adds him.
+            text: Silence means the person does not mind the new member, so Lina goes ahead and adds him.
             feedback: "In the report, Abu Musa did not enter when no answer came. Silence did not count as leave."
           - id: three
-            text: Lina must send exactly three messages, and then may add him.
+            text: Lina must send exactly three messages asking, and after that she may add him to the group.
             feedback: "Three tries in the report end in going back, not in going in. Do not turn a limit on asking into a way of getting a yes."
         unsure: "What did Abu Musa do after the third unanswered request?"
         hint: "Ask where the asking led in the report."
@@ -148,8 +148,8 @@ steps:
           prompt: Why should you say that this is our own step?
           options:
             - { id: honest, text: "The verses speak about houses, not folders.", correct: true, feedback: "Yes. Saying so keeps the source's words apart from our use of them." }
-            - { id: weak, text: "It means the idea can be ignored.", feedback: "Our own step can still be sensible. It is labelled so that others can check it." }
-            - { id: rule, text: "It makes the idea a religious ruling.", feedback: "A label of our own step does the opposite. A ruling is for qualified scholars." }
+            - { id: weak, text: "It means that the idea can safely be ignored.", feedback: "Our own step can still be sensible. It is labelled so that others can check it." }
+            - { id: rule, text: "It turns the idea into a religious ruling.", feedback: "A label of our own step does the opposite. A ruling is for qualified scholars." }
         unsure: "What exactly do the verses talk about?"
         hint: "Ask what the verses name, and what we added."
         retry:

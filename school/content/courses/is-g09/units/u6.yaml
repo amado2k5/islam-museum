@@ -131,8 +131,8 @@ checks:
         prompt: "What does it mean that forwarding is an act?"
         options:
           - { id: choose, text: "The sender chooses a new reader, and that choice has effects.", correct: true, feedback: "Yes. The words may be someone else's, but the sending is yours." }
-          - { id: author, text: "The sender becomes the writer of the words.", feedback: "The writer stays the writer. What is new is the choice to deliver them." }
-          - { id: false, text: "The message becomes less true each time it is sent.", feedback: "Truth and harm are different questions. A true message can still harm." }
+          - { id: author, text: "The sender becomes the true writer of the words.", feedback: "The writer stays the writer. What is new is the choice to deliver them." }
+          - { id: false, text: "The message becomes less true each time that it is sent.", feedback: "Truth and harm are different questions. A true message can still harm." }
         unsure: "What would be different if the message were not sent?"
         hint: "Ask what the sender adds that was not there before."
       - id: is-g09.u6.ca.3
@@ -196,8 +196,8 @@ checks:
         prompt: "What does covering a fault mean in this unit?"
         options:
           - { id: dignity, text: "Not exposing or spreading a mistake, where no one is put in danger.", correct: true, feedback: "Yes. It guards dignity and leaves safety first." }
-          - { id: always, text: "Never telling anyone what a person has done, whatever it is.", feedback: "Hiding a danger leaves someone to be harmed, which this unit does not count as covering." }
-          - { id: deny, text: "Saying the mistake did not happen.", feedback: "Covering is not lying. It is choosing not to spread." }
+          - { id: always, text: "Keeping quiet about anything a person has done, whatever it is.", feedback: "Hiding a danger leaves someone to be harmed, which this unit does not count as covering." }
+          - { id: deny, text: "Telling others that the mistake did not really happen.", feedback: "Covering is not lying. It is choosing not to spread." }
         unsure: "Think about what the silence is meant to protect."
         hint: "Ask whether anyone would be harmed by the silence."
       - id: is-g09.u6.cb.3

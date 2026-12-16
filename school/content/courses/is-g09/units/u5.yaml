@@ -109,9 +109,9 @@ checks:
         type: choice
         prompt: "Which tradition is the law school of Twelver Shi'a Muslims?"
         options:
-          - { id: jafari, text: "Ja'fari", correct: true, feedback: "Yes. It is named for Ja'far al-Sadiq." }
-          - { id: zaydi, text: "Zaydi", feedback: "Zaydis are Shi'a too, but their name comes from Zayd ibn Ali and they have their own school." }
-          - { id: ibadi, text: "Ibadi", feedback: "The Ibadi tradition takes its usual name from Abdallah ibn Ibad and is distinct from the Shi'a schools." }
+          - { id: jafari, text: "The Ja'fari school", correct: true, feedback: "Yes. It is named for Ja'far al-Sadiq." }
+          - { id: zaydi, text: "The Zaydi school", feedback: "Zaydis are Shi'a too, but their name comes from Zayd ibn Ali and they have their own school." }
+          - { id: ibadi, text: "The Ibadi tradition", feedback: "The Ibadi tradition takes its usual name from Abdallah ibn Ibad and is distinct from the Shi'a schools." }
         unsure: "Think about whose name each tradition carries."
         hint: "Recall what the reading said about each of the three, one at a time."
       - id: is-g09.u5.ca.2
@@ -135,8 +135,8 @@ checks:
         prompt: "Which statement keeps to the verse shown?"
         options:
           - { id: keep, text: "It asks for wisdom and good exhortation, and reasoning in the better way.", correct: true, feedback: "Yes. These are named in the verse." }
-          - { id: win, text: "It asks the caller to keep arguing until the other person agrees.", feedback: "The verse names a manner. It does not ask for agreement to be forced, and it says your Lord knows best who goes aright." }
-          - { id: avoid, text: "It asks believers to avoid reasoning with anyone who differs.", feedback: "The verse tells the one addressed to reason with them, in the better way." }
+          - { id: win, text: "It asks the caller to keep arguing until the other person comes to agree.", feedback: "The verse names a manner. It does not ask for agreement to be forced, and it says your Lord knows best who goes aright." }
+          - { id: avoid, text: "It asks believers to avoid reasoning with people who differ from them.", feedback: "The verse tells the one addressed to reason with them, in the better way." }
         unsure: "Look for the verbs: what is the one addressed told to do?"
         hint: "Check each statement against the verse for an action it names and a manner it names."
       - id: is-g09.u5.ca.4
@@ -174,9 +174,9 @@ checks:
         type: choice
         prompt: "Which tradition takes its name from Zayd ibn Ali?"
         options:
-          - { id: zaydi, text: "Zaydi", correct: true, feedback: "Yes." }
-          - { id: ibadi, text: "Ibadi", feedback: "The usual name Ibadi comes from Abdallah ibn Ibad." }
-          - { id: jafari, text: "Ja'fari", feedback: "The Ja'fari school is named for Ja'far al-Sadiq." }
+          - { id: zaydi, text: "The Zaydi school", correct: true, feedback: "Yes." }
+          - { id: ibadi, text: "The Ibadi tradition", feedback: "The usual name Ibadi comes from Abdallah ibn Ibad." }
+          - { id: jafari, text: "The Ja'fari school", feedback: "The Ja'fari school is named for Ja'far al-Sadiq." }
         unsure: "Say each name aloud and think of the person it points to."
         hint: "Ask which person each of the three names comes from."
       - id: is-g09.u5.cb.2
@@ -200,8 +200,8 @@ checks:
         prompt: "Which statement keeps to the report shown?"
         options:
           - { id: recite, text: "Two recitations of a verse differed, and both reciters were told they had done well.", correct: true, feedback: "Yes. It stays with what the report is about." }
-          - { id: all, text: "In any quarrel between two people, each of them should be told they are right.", feedback: "The report concerns reciting a verse. It does not speak of every quarrel." }
-          - { id: stop, text: "Nobody should ask a question when they hear something that differs from what they know.", feedback: "The report shows a difference being heard and answered. It does not forbid asking." }
+          - { id: all, text: "In a quarrel between two people, each of them should be told they are right.", feedback: "The report concerns reciting a verse. It does not speak of every quarrel." }
+          - { id: stop, text: "People should not ask questions on hearing something that differs from what they know.", feedback: "The report shows a difference being heard and answered. It does not forbid asking." }
         unsure: "What exactly was different between the two people?"
         hint: "Compare how wide each statement is with how wide the report is."
       - id: is-g09.u5.cb.4
@@ -213,8 +213,8 @@ checks:
         prompt: "A teammate says your plan for the stall will never work. Which reply and reason best follow the verse shown?"
         options:
           - { id: ask, text: "\"Which part worries you?\", because the verse says to reason in the better way.", correct: true, feedback: "Yes. It asks for a reason to answer, and does so without attack." }
-          - { id: jab, text: "\"Yours failed last time.\", because the verse says to reason with them.", feedback: "The verse says in the better way. This turns to the person and answers nothing about this plan." }
-          - { id: drop, text: "\"Do as you like.\", because the verse says your Lord knows best.", feedback: "Those words do not tell anyone to stop reasoning. This ends the talk in anger." }
+          - { id: jab, text: "\"Yours failed last time, remember?\", because the verse says to reason with them.", feedback: "The verse says in the better way. This turns to the person and answers nothing about this plan." }
+          - { id: drop, text: "\"Fine, do as you like then.\", because the verse says your Lord knows best.", feedback: "Those words do not tell anyone to stop reasoning. This ends the talk in anger." }
         unsure: "Which reply could lead to a reason you can answer?"
         hint: "Ask what each reply invites the other person to do next."
       - id: is-g09.u5.cb.5
@@ -225,7 +225,7 @@ checks:
         prompt: "Your summary says, \"Both are right.\" The two people disagree about which bus stop is nearer. How should you revise it?"
         options:
           - { id: state, text: "State what each says and why, and that the distance is not yet checked.", correct: true, feedback: "Yes. It is accurate about both and honest about what is open." }
-          - { id: keep, text: "Keep it, because saying both are right is always the fairest thing.", feedback: "It reports neither view, and two different stops cannot both be assumed nearer." }
+          - { id: keep, text: "Keep it, because saying that both are right is the fairest thing to do.", feedback: "It reports neither view, and two different stops cannot both be assumed nearer." }
           - { id: pick, text: "Choose the stop you like and say the other person is mistaken.", feedback: "Liking a stop is not a measurement, and the summary's job is to report." }
         unsure: "Does your summary tell a reader what either person actually holds?"
         hint: "Ask what a reader would know about each view after reading it."

@@ -121,9 +121,9 @@ steps:
         retry:
           prompt: "A shop notice says, \"We usually close at six, except on Fridays.\" Which retelling is faithful?"
           options:
-            - { id: kept, text: "The shop normally shuts at six, but Fridays are different.", correct: true, feedback: "Yes. \"Usually\" and the Friday exception are both kept." }
-            - { id: always, text: "The shop shuts at six every day of the week.", feedback: "The exception and the word \"usually\" have gone." }
-            - { id: friday, text: "The shop shuts later than six on Fridays.", feedback: "The notice says Fridays differ. It does not say whether they are later or earlier." }
+            - { id: kept, text: "It usually shuts at six, but not on Fridays.", correct: true, feedback: "Yes. \"Usually\" and the Friday exception are both kept." }
+            - { id: always, text: "The shop shuts at six on each day of the week.", feedback: "The exception and the word \"usually\" have gone." }
+            - { id: friday, text: "The shop stays open later than six on a Friday.", feedback: "The notice says Fridays differ. It does not say whether they are later or earlier." }
 
 recall:
   - { id: is-g09.u7.l27.r1, q: "Name three ways a paraphrase can change what was said.", a: "It can drop a limit, add a reason or judgement, or make a claim stronger or surer than it was." }

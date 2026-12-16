@@ -94,8 +94,8 @@ steps:
         prompt: "Someone says, \"Both reciters had done well, so in every disagreement both sides are right.\" What is the problem?"
         options:
           - { id: stretch, text: "The report speaks of one difference in recitation, not every disagreement.", correct: true, feedback: "Yes. The sentence stretches a report about two reciters over every argument." }
-          - { id: none, text: "The report says nothing about whether either reciter was right.", feedback: "It does: Prophet Muhammad said both of them had done well." }
-          - { id: ban, text: "The report forbids anyone ever to reach a different view.", feedback: "The warning concerns the two reciters' differing. It is reported with doubt, and it does not ban all careful difference." }
+          - { id: none, text: "The report does not say whether either of the reciters was right.", feedback: "It does: Prophet Muhammad said both of them had done well." }
+          - { id: ban, text: "The report forbids people to reach a different view from one another.", feedback: "The warning concerns the two reciters' differing. It is reported with doubt, and it does not ban all careful difference." }
         unsure: "What was the difference in the report about?"
         hint: "Compare what the report is about with how far the sentence reaches."
       - type: text

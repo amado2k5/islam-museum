@@ -112,16 +112,16 @@ steps:
         prompt: Which report of the two is fair?
         options:
           - { id: plain, text: "Amal favours this week because of rain; Tariq favours next week for warmer soil.", correct: true, feedback: "Yes. Each side has its plan and its reason, with no grade." }
-          - { id: eager, text: "Amal is keen to get started; Tariq would rather put the planting off.", feedback: "Keen praises and put off blames. Both reasons have also gone missing." }
-          - { id: facts, text: "Amal has noticed the rain coming; Tariq feels the soil should be warmer.", feedback: "Noticed treats Amal's point as a fact and feels treats Tariq's as a mood." }
+          - { id: eager, text: "Amal is keen to get the planting started; Tariq would rather put it off for now.", feedback: "Keen praises and put off blames. Both reasons have also gone missing." }
+          - { id: facts, text: "Amal has noticed that the rain is coming; Tariq feels the soil should be warmer.", feedback: "Noticed treats Amal's point as a fact and feels treats Tariq's as a mood." }
         unsure: "Look at the verb and the reason given to each person."
         hint: "Ask whether both people are reported with the same kind of words."
         retry:
           prompt: "Another one. Two invented members differ on a poster. Sara wants a photo to catch the eye. Adam wants large text so it can be read. Which report is fair?"
           options:
             - { id: both, text: "Sara suggests a photo to draw the eye; Adam suggests large text for reading.", correct: true, feedback: "Yes. Same kind of wording, and each reason is kept." }
-            - { id: flashy, text: "Sara wants something flashy; Adam wants something people can use.", feedback: "Flashy blames Sara's idea and the second half praises Adam's." }
-            - { id: claim, text: "Sara thinks a photo looks nice; Adam knows text is what matters.", feedback: "Knows treats Adam as settled and thinks treats Sara as guessing." }
+            - { id: flashy, text: "Sara wants something flashy for show; Adam wants something people can use.", feedback: "Flashy blames Sara's idea and the second half praises Adam's." }
+            - { id: claim, text: "Sara thinks a photo would look nice; Adam knows that text is what matters.", feedback: "Knows treats Adam as settled and thinks treats Sara as guessing." }
 
 recall:
   - { id: is-g09.u8.l30.r1, q: "What is a loaded word?", a: "A word that adds praise or blame while seeming only to describe." }

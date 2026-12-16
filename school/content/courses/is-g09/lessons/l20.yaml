@@ -128,8 +128,8 @@ steps:
           prompt: "Two invented teammates keep repeating whether practice was moved. Which shared question helps?"
           options:
             - { id: notice, text: "\"What does the latest notice say about the time of practice?\"", correct: true, feedback: "Yes. It points to something both can check, without naming a winner." }
-            - { id: blame, text: "\"Why does my teammate always get the times wrong?\"", feedback: "It blames before anything is checked." }
-            - { id: vote, text: "\"Can we agree that the one who is surer is right?\"", feedback: "Being sure does not move a practice. The notice or the organiser can say." }
+            - { id: blame, text: "\"Why does my teammate keep getting the times of practice wrong?\"", feedback: "It blames before anything is checked." }
+            - { id: vote, text: "\"Can we agree that whichever of us is surer must be right?\"", feedback: "Being sure does not move a practice. The notice or the organiser can say." }
 
 recall:
   - { id: is-g09.u5.l20.r1, q: "Name the three signs this lesson gives that it is time to consult.", a: "Points are only repeated, the talk has turned to persons, or neither side has the knowledge needed. They are the lesson's own signs." }

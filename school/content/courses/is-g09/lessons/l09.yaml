@@ -30,8 +30,8 @@ steps:
         prompt: Before reading on, where do Rana and Omar most clearly differ?
         options:
           - { id: place, text: "Whether \"before you go home\" means before leaving the room or before arriving home.", correct: true, feedback: "Yes. Both want the poster finished. The same phrase marks a different moment for each." }
-          - { id: finish, text: "Whether the poster needs to be finished at all.", feedback: "Both finished it, so both took the note to ask for a finished poster. Look for the words they used differently." }
-          - { id: care, text: "Whether the note matters enough to be followed.", feedback: "Each says they did what it asked. Nothing shows that either treated it lightly." }
+          - { id: finish, text: "Whether the poster needs to be finished before they leave at all, or can stay half done.", feedback: "Both finished it, so both took the note to ask for a finished poster. Look for the words they used differently." }
+          - { id: care, text: "Whether the note matters enough for either of them to follow it carefully.", feedback: "Each says they did what it asked. Nothing shows that either treated it lightly." }
         unsure: "List what both of them did. Then find the one thing they did at different times."
         hint: "Which words in the note could mark two different moments?"
 
@@ -104,7 +104,7 @@ steps:
         options:
           - { id: close, text: "Each group took a reading of the instruction, and neither was blamed.", correct: true, feedback: "Yes. This keeps to the report and adds no verdict of our own." }
           - { id: both, text: "Each group was right, so any reading of any instruction is fine.", feedback: "The report speaks of this one case. It gives no permission to read any words any way." }
-          - { id: place, text: "Only the group that chose to wait took the words seriously enough to follow them.", feedback: "The report shows no such judgement. Those who prayed had a view about what he meant." }
+          - { id: place, text: "The group that chose to wait was the one that took the words seriously enough to follow them.", feedback: "The report shows no such judgement. Those who prayed had a view about what he meant." }
         unsure: "What does the report say Prophet Muhammad did when he was told?"
         hint: "Which sentence claims only what the report shows?"
 
@@ -127,7 +127,7 @@ steps:
           prompt: What would help most to settle it?
           options:
             - { id: ask, text: "Asking the person who set the task what they meant.", correct: true, feedback: "Yes. The writer of the words can say what they were meant to allow." }
-            - { id: vote, text: "Counting how many classmates agree with each.", feedback: "A count shows which view is popular, not what the task meant." }
+            - { id: vote, text: "Counting how many classmates agree with each one.", feedback: "A count shows which view is popular, not what the task meant." }
         unsure: "What do both pupils accept? What is left after that?"
         hint: "Which single word in the task do they treat differently?"
         retry:

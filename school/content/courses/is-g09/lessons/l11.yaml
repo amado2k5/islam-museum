@@ -85,9 +85,9 @@ steps:
               id: line
               prompt: Which line is fair?
               options:
-                - { id: fair, text: "A traveller may fast other days, and companions who differed did not blame each other.", correct: true, feedback: "Yes. It keeps to the verse and the report." }
-                - { id: weak, text: "Those who eat are wiser, because God wishes ease for them.", feedback: "The verse speaks of ease, but it does not rank the two travellers." }
-                - { id: all, text: "Anyone may skip the fast whenever it feels hard to keep.", feedback: "The verse names sickness and travel. This widens it." }
+                - { id: fair, text: "A traveller may make up the days, and companions who differed blamed no one.", correct: true, feedback: "Yes. It keeps to the verse and the report." }
+                - { id: weak, text: "Those who eat on a journey are wiser, because God wishes ease for them.", feedback: "The verse speaks of ease, but it does not rank the two travellers." }
+                - { id: all, text: "A person may skip the fast whenever keeping it happens to feel hard.", feedback: "The verse names sickness and travel. This widens it." }
               unsure: "Which line names what the sources say, and no more?"
               hint: "Watch for a line that ranks people or widens the allowance."
           - id: agree
@@ -107,7 +107,7 @@ steps:
         prompt: "A summary says, \"The strong fasted and the weak did not.\" What is wrong with it?"
         options:
           - { id: rank, text: "It ranks the two groups, which neither source here does.", correct: true, feedback: "Yes. It turns two allowed courses into a contest." }
-          - { id: none, text: "Nothing, since harder actions always show the stronger faith.", feedback: "The sources shown here do not say that. Nobody's faith is measured in them." }
+          - { id: none, text: "Nothing, since the harder action shows the stronger faith.", feedback: "The sources shown here do not say that. Nobody's faith is measured in them." }
           - { id: order, text: "It puts the two groups in the wrong order.", feedback: "Swapping the order would leave the ranking in place." }
         unsure: "Look at the words \"strong\" and \"weak\". Do the sources use them?"
         hint: "Which words do more than describe what each did?"

@@ -114,7 +114,7 @@ steps:
             correct: true
             feedback: "Yes. The choice then follows a wish, and the facts no longer guide it."
           - id: many
-            text: Asking more than one person is always forbidden.
+            text: Asking more than one person is forbidden.
             feedback: "Nothing here says that. The problem is picking by preference."
           - id: rude
             text: The first person he asked might feel upset on learning that he had asked again.
@@ -143,7 +143,7 @@ steps:
             correct: true
             feedback: "Yes. The stallholder knows what was meant. A trusted adult can help with what is left."
           - id: keep
-            text: Keep it, since the stallholder handed it over herself and nobody there objected to it.
+            text: Keep it, since the stallholder handed it over herself and no one there objected.
             feedback: "No objection may only mean the mistake was not noticed."
           - id: crowd
             text: Ask several friends which answer they prefer, then follow them.

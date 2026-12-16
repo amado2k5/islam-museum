@@ -36,14 +36,14 @@ steps:
     prompt: What do the two posts have in common?
     options:
     - id: facts
-      text: Both state only facts that no one could question.
+      text: Both state plain facts that no one could reasonably question.
       feedback: Each post moves from a feature to a winner. Look at the word "so".
     - id: leap
-      text: Both move from one feature of a school to a verdict that it is better.
+      text: Both move from one feature to calling a school better.
       feedback: Yes. A date or a method is offered, then a winner is declared.
       correct: true
     - id: same
-      text: Both say that the two schools are identical.
+      text: Both say that the two schools are the same in what they teach.
       feedback: They disagree about which school wins.
     unsure: Find the word in each post that turns a fact into a winner.
     hint: Split each post into the part before "so" and the part after.
@@ -123,13 +123,13 @@ steps:
     prompt: Which rewrite keeps the fact and drops the verdict?
     options:
     - id: first
-      text: Abu Hanifa was born first of the four, so his school is the strongest.
+      text: Abu Hanifa was born first of the four, so his school is the strongest one.
       feedback: It is the same verdict with new words.
     - id: equal
-      text: All four are exactly the same, so their dates do not matter.
+      text: The four schools are exactly the same, so their founders' dates do not matter.
       feedback: They have different features and histories. Fairness does not mean erasing them.
     - id: time
-      text: Abu Hanifa was born before the other three scholars; the Hanafi school carries his name.
+      text: Abu Hanifa was born before the other three; a school carries his name.
       feedback: Yes. Order in time is stated, and no order of merit is added.
       correct: true
     unsure: Which sentence tells you when, without telling you who wins?
@@ -165,10 +165,10 @@ steps:
         feedback: Right.
         correct: true
       - id: age
-        text: The verdict, because age settles quality.
+        text: The verdict, because age settles which is better.
         feedback: Age tells you when, not how good.
       - id: none
-        text: Nothing, because any comparison is unfair.
+        text: Nothing, because a comparison cannot be fair.
         feedback: Comparing features is fine. Declaring a winner is the step to notice.
     retry:
       prompt: Another one. "The northern library's catalogue is the best because it was made first." Which is a description?
@@ -178,10 +178,10 @@ steps:
         feedback: Yes. It states order in time and nothing about merit.
         correct: true
       - id: best
-        text: The northern catalogue is the finest of them all.
+        text: The northern library's catalogue is the finest of them.
         feedback: This is pure ranking.
       - id: worse
-        text: The later catalogues are poor copies.
+        text: The catalogues made later are poor copies of it.
         feedback: This ranks them too, and adds a claim the sentence gave no support for.
 recall:
 - id: is-g09.u4.l16.r1

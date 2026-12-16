@@ -97,8 +97,8 @@ steps:
         prompt: A pupil writes that Lina and Yazan agree the rule is about chairs only. The story shows only what each thinks about chairs. What is the fair change?
         options:
           - { id: trim, text: "Say that both accept the rule, and that the story shows each applying it to chairs.", correct: true, feedback: "Yes. It keeps to what the story shows and does not claim that either thinks nothing else matters." }
-          - { id: keep, text: "Keep it, because both of them happen to be talking about chairs.", feedback: "Talking about chairs does not show that either thinks the rule covers only chairs." }
-          - { id: drop, text: "Remove all common ground, because they end up doing different things.", feedback: "Doing different things does not remove what they share. Both accept the same rule." }
+          - { id: keep, text: "Keep it, because both of them happen to be talking about the chairs in the story.", feedback: "Talking about chairs does not show that either thinks the rule covers only chairs." }
+          - { id: drop, text: "Remove the common ground, because they end up doing quite different things.", feedback: "Doing different things does not remove what they share. Both accept the same rule." }
         unsure: "Would Lina and Yazan each agree with the pupil's sentence, on what the story shows?"
         hint: "Ask what the story shows each person thinking, and what has been added."
 

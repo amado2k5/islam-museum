@@ -147,7 +147,7 @@ checks:
         prompt: "According to the report shown, what follows once scholars are gone and people take ignorant leaders?"
         options:
           - { id: mislead, text: "Those leaders answer without knowledge and mislead.", correct: true, feedback: "Yes. That is the outcome the report gives: they go astray and lead others astray." }
-          - { id: stop, text: "People stop asking any questions about religion.", feedback: "The report says people still go to leaders who answer." }
+          - { id: stop, text: "People give up asking questions about religion.", feedback: "The report says people still go to leaders who answer." }
           - { id: hearts, text: "Knowledge is pulled out of the hearts of the living.", feedback: "The report says knowledge is not taken that way." }
         unsure: "Read the end of the report again."
         hint: "Follow the report's order: what happens first, and what people do next."
@@ -159,7 +159,7 @@ checks:
         prompt: "An invented pupil is unsure whether a prize voucher she found on a seat may be used. What plan fits?"
         options:
           - { id: ask, text: "Note the facts, hand it to staff and ask an adult if unsure.", correct: true, feedback: "Yes. The staff may find the owner, and an adult can help with what is left unclear." }
-          - { id: use, text: "Use it straight away, since nobody has come to ask for it and it was lying on a seat.", feedback: "Nobody may know yet that it is missing." }
+          - { id: use, text: "Use it straight away, since nobody has come to ask for it.", feedback: "Nobody may know yet that it is missing." }
           - { id: vote, text: "Ask her friends to vote on whether she should use it.", feedback: "A vote cannot find the owner or settle the question." }
         unsure: "Which plan finds the missing facts?"
         hint: "Ask what she does not know and who could know it."
@@ -172,7 +172,7 @@ checks:
         options:
           - { id: basis, text: "Ask what evidence and method each reading rests on.", correct: true, feedback: "Yes. Disagreement among trained readers does not make an untested reading equal." }
           - { id: yes, text: "Agree, because disagreement leaves every reading open.", feedback: "A dispute between reasoned readings does not admit all readings." }
-          - { id: hush, text: "Say that nobody may ever discuss the text at all.", feedback: "Discussion is fine. The claim to equal standing needs support." }
+          - { id: hush, text: "Say that the text is not open to discussion.", feedback: "Discussion is fine. The claim to equal standing needs support." }
         unsure: "What would make a reading worth weighing?"
         hint: "Ask what stands behind each side's reading."
   b:

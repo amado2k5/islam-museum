@@ -36,7 +36,7 @@ steps:
             text: Add one box labelled "Others" for all the remaining Muslims.
             feedback: "That leaves the gap nameless. People in one box marked Others may share very little. Each tradition has its own name."
           - id: keep
-            text: Keep it as it is, since four schools cover how all Muslims study law.
+            text: Keep it as it is, since these four schools cover how Muslims study law.
             feedback: "The four are the best known Sunni schools. They do not cover every Muslim. Read on to meet three more names."
         unsure: "Ask who is inside the four boxes, and whether the chart's title says so."
         hint: "Compare what the title promises with what the boxes hold."
@@ -123,8 +123,8 @@ steps:
           prompt: What makes a card like this fair?
           options:
             - { id: own, text: "It tries to describe people in terms they would recognise.", correct: true, feedback: "Right. That is the aim, to be checked against their own writings." }
-            - { id: agree, text: "It says that every tradition is equally right.", feedback: "Fairness here is accuracy. A card can describe well without deciding who is right." }
-            - { id: short, text: "It is short enough that nobody can object to it.", feedback: "A short card can still carry a verdict. Check what the words say." }
+            - { id: agree, text: "It says that each of these traditions is equally right.", feedback: "Fairness here is accuracy. A card can describe well without deciding who is right." }
+            - { id: short, text: "It is short enough that no reader could object to it.", feedback: "A short card can still carry a verdict. Check what the words say." }
         unsure: "Imagine a Zaydi visitor reading each card. Which words would they question?"
         hint: "Look for words that judge or compare, and for claims the lesson never made."
         retry:

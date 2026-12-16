@@ -100,7 +100,7 @@ checks:
         prompt: Why is "Yasmin simply refuses to use the new list" a loaded sentence?
         options:
           - { id: grade, text: "It paints her as unreasonable without giving her view.", correct: true, feedback: "Yes. Simply refuses suggests she has no reason, and none is reported." }
-          - { id: name, text: "It names a person, and names always take a side.", feedback: "Naming who holds a view is often needed. The lean is in the other words." }
+          - { id: name, text: "It names a person, and naming a person takes a side.", feedback: "Naming who holds a view is often needed. The lean is in the other words." }
           - { id: new, text: "It mentions a new list, and new things sound better.", feedback: "The word new only tells which list. Look at how her choice is described." }
         unsure: "What would Yasmin say about herself instead?"
         hint: "Ask which words tell you about her choice and which judge it."
@@ -126,7 +126,7 @@ checks:
         options:
           - { id: two, text: "Two of the ten members, the two I asked, prefer the hall.", correct: true, feedback: "Yes. It says exactly what was checked." }
           - { id: most, text: "Most members would probably agree the hall is best.", feedback: "Probably does not turn two answers into most of ten." }
-          - { id: none, text: "Nobody can ever know what members think about the hall.", feedback: "The writer does know what two of them said, and can ask the others." }
+          - { id: none, text: "There is no way to know what members think about the hall.", feedback: "The writer does know what two of them said, and can ask the others." }
         unsure: "How many answers does the writer actually have?"
         hint: "Ask how far the evidence reaches."
       - id: is-g09.u8.ca.5
@@ -138,7 +138,7 @@ checks:
         options:
           - { id: open, text: "\"These reasons differ. What is shown here does not settle it.\"", correct: true, feedback: "Yes. It is a complete and honest ending, and it leaves room to ask or test." }
           - { id: win, text: "\"The second cook's reason is longer, so it is the better one.\"", feedback: "Length does not show which reason is better." }
-          - { id: equal, text: "\"So both cooks are certainly right and no test could matter.\"", feedback: "Nothing shown says both are right, or that a test could not help." }
+          - { id: equal, text: "\"So both cooks are certainly right, and a test could not matter.\"", feedback: "Nothing shown says both are right, or that a test could not help." }
         unsure: "What has been shown, and what has not?"
         hint: "Ask whether the ending claims more than the material in front of you."
   b:
@@ -203,7 +203,7 @@ checks:
         options:
           - { id: say, text: "\"My sources do not decide it. Here is what each side rests on.\"", correct: true, feedback: "Yes. It is honest about the limit and still gives the reader something to weigh or ask about." }
           - { id: pick, text: "\"The first side, since I have to give some answer to you.\"", feedback: "A forced answer would claim what you cannot show." }
-          - { id: all, text: "\"Both won, because every view is as good as every other.\"", feedback: "Sources that do not decide one question do not show that all views are equal." }
+          - { id: all, text: "\"Both won, because one view is as good as another.\"", feedback: "Sources that do not decide one question do not show that all views are equal." }
         unsure: "What can you truthfully tell this reader?"
         hint: "Ask what your sources support, and stop there."
 updated: "2026-12-16"

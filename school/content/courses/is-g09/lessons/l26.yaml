@@ -136,7 +136,7 @@ steps:
           prompt: "Another one. A card says, \"A famous poet once said that silence is always best.\" It names no poet, book or place. What can you honestly say?"
           options:
             - { id: unknown, text: "That the source is not given, so I cannot tell who said it.", correct: true, feedback: "Yes. You can say where the trail stops. That is an honest result." }
-            - { id: false, text: "That nobody said it, because no poet is named on the card.", feedback: "A missing name does not prove that nobody said it. It only means you cannot check it from this card." }
+            - { id: false, text: "That it was not really said, because no poet is named on the card.", feedback: "A missing name does not prove that nobody said it. It only means you cannot check it from this card." }
             - { id: true, text: "That a poet said it, though which one does not matter much.", feedback: "Without a name or place there is nothing to check, and \"famous\" adds no evidence." }
 
 recall:

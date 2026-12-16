@@ -92,7 +92,7 @@ steps:
         prompt: A writer says, "Since neither group was blamed in these reports, no view can ever be mistaken." What is wrong?
         options:
           - { id: over, text: "It stretches two particular cases to cover every view.", correct: true, feedback: "Yes. Each report speaks of one situation. Neither says that no view can be wrong." }
-          - { id: none, text: "Nothing, because two reports are enough to make a rule for all.", feedback: "Two accounts of particular situations do not state a general rule about every view." }
+          - { id: none, text: "Nothing, because two reports are enough to make a general rule.", feedback: "Two accounts of particular situations do not state a general rule about every view." }
           - { id: false, text: "The reports say that one group in each case really was wrong.", feedback: "Neither report says that. They record that no blame was given or found." }
         unsure: "How many situations do the reports describe? How many does the sentence claim?"
         hint: "Ask how far the source reaches and how far the sentence reaches."

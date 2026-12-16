@@ -157,7 +157,7 @@ steps:
           prompt: What shows where the writer's step begins?
           options:
             - { id: therefore, text: "\"Therefore\", followed by a claim the verse does not make.", correct: true, feedback: "Right. The word signals a conclusion, and reading the verse confirms it is the writer's own." }
-            - { id: number, text: "The verse number in brackets.", feedback: "The number points to the source. It does not mark the writer's conclusion." }
+            - { id: number, text: "The verse number, which is given in brackets after it.", feedback: "The number points to the source. It does not mark the writer's conclusion." }
             - { id: short, text: "The second sentence is short.", feedback: "Length tells you nothing about where words come from." }
         unsure: "Compare each sentence with what the verse says earlier in this lesson."
         hint: "Take one sentence at a time and ask who is making that claim."
@@ -165,8 +165,8 @@ steps:
           prompt: "Another page reports that 4:59 sends disputes back to Allah and the messenger. It then adds that therefore the writer's favourite speaker is always right. How would you describe it?"
           options:
             - { id: split, text: "A source point, then a conclusion the verse does not give.", correct: true, feedback: "Yes. The verse names no speaker." }
-            - { id: whole, text: "All of it is source, since the verse is about disputes.", feedback: "Sharing a topic with a verse does not put a claim inside it." }
-            - { id: none, text: "All of it is opinion, since a person wrote the page.", feedback: "A person can report a source correctly. The first sentence does." }
+            - { id: whole, text: "Both sentences are source, since the verse is about disputes.", feedback: "Sharing a topic with a verse does not put a claim inside it." }
+            - { id: none, text: "Both sentences are opinion, since a person wrote the page.", feedback: "A person can report a source correctly. The first sentence does." }
 
 recall:
   - { id: is-g09.u1.l1.r1, q: "What is the difference between a source of guidance and an opinion about it?", a: "The source is what the teaching is taken from, such as the Qur'an. An opinion is what a person thinks, including what they think the source means." }

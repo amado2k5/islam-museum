@@ -113,7 +113,7 @@ steps:
             text: Yes, because even a wrong answer still earns something, so care hardly matters.
             feedback: "It drops the striving and the judge. The pupil has been promised nothing by this report."
           - id: never
-            text: No, because a careful judge is never wrong.
+            text: No, because a careful judge does not make mistakes.
             feedback: "The report plainly allows that a striving judge can be wrong."
         unsure: "Who is named in the report, and what does he do?"
         hint: "Read the sentence about who strives."
@@ -135,7 +135,7 @@ steps:
             correct: true
             feedback: "Yes. The first effort and the later correction fit together. Neither makes the other false."
           - id: shame
-            text: She cannot really have tried the first time, or she would never have missed such a text.
+            text: She cannot really have tried the first time, or she would not have missed such a text.
             feedback: "Missing a text does not show a lack of effort. Do not judge what was in her mind."
           - id: keep
             text: Her first answer stays right, because she had strived for it.

@@ -131,7 +131,7 @@ steps:
     prompt: Which rewrite of his sentence fits the evidence in this lesson?
     options:
     - id: copy
-      text: A school repeats its founder's opinions, and its pupils never differ from him or from each other.
+      text: A school repeats its founder's opinions, and its pupils do not differ from him or from each other.
       feedback: 'The Hanafi record says the opposite: the three leading authorities often disagreed.'
     - id: grew
       text: A school bears one scholar's name, but pupils and later jurists shaped it, and they could differ.
@@ -154,13 +154,13 @@ steps:
     prompt: What is the fairest comment on the leaflet?
     options:
     - id: all
-      text: It is right, because whatever a member says counts as the school's position.
+      text: It is right, because what a member of a school says counts as that school's position.
       feedback: A member can give a personal view, or repeat one view out of several. Membership alone does not turn every sentence into the school's.
     - id: never
-      text: It is wrong, because a member of a school cannot report what the school holds.
+      text: It is wrong, because a member of a school is not able to report what that school holds.
       feedback: She may well report it accurately. The problem is the word "everything".
     - id: check
-      text: 'She may report her school, but each statement needs checking: school view, one view within it, or her own.'
+      text: "She may report her school, but check whether each point is its view or hers."
       feedback: Yes. A person, a view and a school are three different things.
       correct: true
     unsure: Could a jurist who follows a school also have a view of their own?
@@ -186,10 +186,10 @@ steps:
         feedback: Yes. "I think" marks the view as the writer's, until it is traced to the school's jurists.
         correct: true
       - id: official
-        text: The Hanbali school's settled position, since the writer names the school.
+        text: The Hanbali school's settled position, since the writer names the school she follows.
         feedback: Naming a school does not show what its jurists have said.
       - id: newsect
-        text: The start of a new theological tradition, because the question is new.
+        text: The start of a new theological tradition, because the question itself is a new one.
         feedback: A new practical question is not a new teaching of belief.
 recall:
 - id: is-g09.u4.l13.r1

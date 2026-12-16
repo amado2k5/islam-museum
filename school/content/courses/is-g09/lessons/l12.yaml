@@ -30,7 +30,7 @@ steps:
         options:
           - { id: dont, text: "\"I do not know yet, and I can ask someone qualified.\"", correct: true, feedback: "Yes. Two bare answers do not tell her which is sound." }
           - { id: like, text: "\"Two answers exist, so either one is safe to follow.\"", feedback: "The notes show no reasons. That two answers exist does not make either one sound." }
-          - { id: no, text: "\"One note says no, so it is certainly not allowed.\"", feedback: "The note gives no reason either. It cannot make the matter certain." }
+          - { id: no, text: "\"One note says no, so that settles it: it is not allowed.\"", feedback: "The note gives no reason either. It cannot make the matter certain." }
         unsure: "What does Lina actually know, apart from what the two notes claim?"
         hint: "Does either note show why?"
 

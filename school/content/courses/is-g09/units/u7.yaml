@@ -102,10 +102,10 @@ investigation:
               correct: true
               feedback: "Yes. A share count measures interest. The hall question is exactly as open as before."
             - id: likely
-              text: The move becomes more likely, since so many readers accepted it.
+              text: The move becomes more likely, since so many readers have accepted it.
               feedback: "The readers may all be repeating one unsigned post. No new fact has entered."
             - id: urgent
-              text: It should be passed on faster, so that nobody misses Saturday.
+              text: It should be passed on faster, so that people do not miss out on Saturday.
               feedback: "If the swap has not moved, faster passing on misleads more people. Check first."
           unsure: "Did any of the 900 check the hall?"
           hint: "Ask what new fact the number brings."
@@ -113,8 +113,8 @@ investigation:
             prompt: "Another one. A post about a lost-property sale is shared by a popular pupil. What does that popularity add to the file?"
             options:
               - { id: none, text: "No evidence about the sale. Record who shared it, then check with the organiser.", correct: true, feedback: "Yes. Popularity tells you about the sharer's reach, not about the sale." }
-              - { id: proof, text: "Good evidence, since a popular person would not want to be wrong.", feedback: "Wishing to be right is not the same as having checked." }
-              - { id: discard, text: "A reason to mark the post as false straight away.", feedback: "A popular sharer does not make it false either. It needs a check." }
+              - { id: proof, text: "Good evidence about the sale, since a popular person would not want to be wrong.", feedback: "Wishing to be right is not the same as having checked." }
+              - { id: discard, text: "A good enough reason to mark the post as false straight away, without checking.", feedback: "A popular sharer does not make it false either. It needs a check." }
   product: "A one-page provenance file with the claim, the trail, what changed, what is open and how to check."
   self_check:
     - "My list has days, starts with the earliest record and claims no link that no piece shows."
@@ -136,7 +136,7 @@ checks:
         options:
           - { id: scholars, text: "By the death of scholars, until people take ignorant leaders who mislead.", correct: true, feedback: "Yes. The report links the loss with scholars dying and others answering without knowledge." }
           - { id: hearts, text: "By being pulled suddenly from the hearts of all the people who hold it.", feedback: "The report says it is not taken in this way." }
-          - { id: books, text: "By the loss of books, until nobody is able to read what was written.", feedback: "Books are not part of the report. Think about which people it mentions." }
+          - { id: books, text: "By the loss of books, until what was written can no longer be read.", feedback: "Books are not part of the report. Think about which people it mentions." }
         unsure: "Which people does the report mention?"
         hint: "Ask whom the report says is lost, and who answers after."
       - id: is-g09.u7.ca.2
@@ -147,8 +147,8 @@ checks:
         prompt: "What makes a paraphrase faithful?"
         options:
           - { id: same, text: "It keeps the meaning, its limits and how sure the speaker was.", correct: true, feedback: "Yes. Words may change while the claim stays the same size and strength." }
-          - { id: words, text: "It uses as many of the speaker's own words as possible.", feedback: "Repeating words can still drop a limit, and different words can keep the meaning." }
-          - { id: short, text: "It is shorter and simpler than what the speaker said.", feedback: "Short can be helpful, but it may cut a condition that matters." }
+          - { id: words, text: "It uses as many of the speaker's own words as it possibly can.", feedback: "Repeating words can still drop a limit, and different words can keep the meaning." }
+          - { id: short, text: "It is shorter and simpler than what the speaker actually said.", feedback: "Short can be helpful, but it may cut a condition that matters." }
         unsure: "Would the first speaker say yes, that is what I meant?"
         hint: "Ask what must survive when the words change."
       - id: is-g09.u7.ca.3
@@ -215,7 +215,7 @@ checks:
         prompt: "A card says, \"A wise teacher said this,\" and names nobody. What can you say about its attribution?"
         options:
           - { id: missing, text: "It cannot be traced from this card, because no person or place is given.", correct: true, feedback: "Yes. The honest result is to say where the trail stops." }
-          - { id: false, text: "It is false, because a real saying would always carry a name.", feedback: "A missing name does not prove falsehood. It leaves the claim unchecked." }
+          - { id: false, text: "It is false, because a real saying would carry a name.", feedback: "A missing name does not prove falsehood. It leaves the claim unchecked." }
           - { id: fine, text: "It is enough, because \"a wise teacher\" tells you the source is good.", feedback: "Praise of an unnamed person cannot be checked." }
         unsure: "What would you open or whom would you ask?"
         hint: "Ask whether the card gives you anything to follow."
@@ -227,9 +227,9 @@ checks:
         type: choice
         prompt: "A speaker says, \"Bukhari 100 shows that anyone who answers without knowledge is a bad person at heart.\" What is the problem?"
         options:
-          - { id: heart, text: "The report speaks of misleading answers, not of judging what is in a person's heart.", correct: true, feedback: "Yes. The judgement about hearts is the speaker's addition." }
-          - { id: none, text: "There is none, because the report calls the leaders ignorant.", feedback: "Ignorance is lack of knowledge. It is not a statement about someone's heart or goodness." }
-          - { id: scholars, text: "The report says nothing about answering without knowledge at all.", feedback: "It does: it speaks of leaders who answer without knowledge and mislead." }
+          - { id: heart, text: "The report is about misleading answers, not what is in a heart.", correct: true, feedback: "Yes. The judgement about hearts is the speaker's addition." }
+          - { id: none, text: "There is no problem, because the report calls the leaders ignorant.", feedback: "Ignorance is lack of knowledge. It is not a statement about someone's heart or goodness." }
+          - { id: scholars, text: "The report does not speak at all about people answering without knowledge.", feedback: "It does: it speaks of leaders who answer without knowledge and mislead." }
         unsure: "Which part of the speaker's sentence is not in the report shown?"
         hint: "Compare each part of the sentence with the report."
       - id: is-g09.u7.cb.4
@@ -239,9 +239,9 @@ checks:
         type: choice
         prompt: "A coach says, \"A few players could try a new position next term.\" Which retelling is faithful?"
         options:
-          - { id: few, text: "A small number of players might try a different position next term.", correct: true, feedback: "Yes. \"A few\" stays a small number, and \"could\" stays uncertain." }
-          - { id: all, text: "Everyone is changing position next term.", feedback: "\"A few\" and \"could\" have both gone." }
-          - { id: you, text: "A few players have to change position next term.", feedback: "\"Could try\" has become \"have to\"." }
+          - { id: few, text: "A few players might try a new position next term.", correct: true, feedback: "Yes. \"A few\" stays a small number, and \"could\" stays uncertain." }
+          - { id: all, text: "The whole team is changing position next term.", feedback: "\"A few\" and \"could\" have both gone." }
+          - { id: you, text: "A few of the players have to change position next term.", feedback: "\"Could try\" has become \"have to\"." }
         unsure: "How many, and how sure?"
         hint: "Ask which limit words the retelling must keep."
       - id: is-g09.u7.cb.5
@@ -252,8 +252,8 @@ checks:
         prompt: "A rumour that a new cafe is closing has been repeated by almost everyone in your invented class. What is a sound step?"
         options:
           - { id: ask, text: "Ask the cafe owner or look for the owner's own notice before repeating it.", correct: true, feedback: "Yes. Only someone who can know settles it." }
-          - { id: join, text: "Repeat it as fairly likely, since so many people agree.", feedback: "They may share one origin. Agreement is not a check." }
-          - { id: deny, text: "Tell people it is false, because popular rumours are usually wrong.", feedback: "Popularity does not show falsehood either. That would be a new unchecked claim." }
+          - { id: join, text: "Repeat it as fairly likely to be true, since so many people agree.", feedback: "They may share one origin. Agreement is not a check." }
+          - { id: deny, text: "Tell people that it is false, because popular rumours are usually wrong.", feedback: "Popularity does not show falsehood either. That would be a new unchecked claim." }
         unsure: "Has anyone who could know been asked?"
         hint: "Ask whether agreement adds a new fact."
 updated: "2026-12-16"

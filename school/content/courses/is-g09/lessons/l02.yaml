@@ -36,10 +36,10 @@ steps:
             correct: true
             feedback: "That is the idea this lesson tests. Read on and see how each use is defined."
           - id: huda
-            text: Only Huda is using a real meaning of the word.
+            text: Huda's use is a real meaning of the word, and Bilal's is a slip.
             feedback: "Keep that open. Jurists do use the word for something recommended. Read both definitions before you choose."
           - id: bilal
-            text: Only Bilal is using a real meaning of the word.
+            text: Bilal's use is a real meaning of the word, and Huda's is a slip.
             feedback: "Scholars who study the sources of law use the word differently. Read on."
         unsure: "Think of an English word that means one thing in daily talk and another in a science lesson."
         hint: "The teacher does not say either pupil is wrong. What else could explain the clash?"
@@ -125,10 +125,10 @@ steps:
             correct: true
             feedback: "Yes. One use of the word was about acts that are not binding. The other names a source."
           - id: quran
-            text: He should have said that only the Qur'an mentions actions.
+            text: He should have said that the Qur'an, not reports, mentions actions.
             feedback: "Reports also describe actions. 59:7 and 33:21 point towards the messenger's teaching and example."
           - id: nothing
-            text: Nothing, since the two uses always mean the same thing.
+            text: Nothing, since the two uses mean the same thing.
             feedback: "They answer different questions: where something comes from, and how strongly it is asked."
         unsure: "Which of the two uses was Bilal describing?"
         hint: "Compare what he says about one use with what he concludes about the other."
@@ -150,24 +150,24 @@ steps:
             correct: true
             feedback: "Yes. A scholar's opinion reads the sources. The Sunnah is itself counted as a source."
           - id: same
-            text: "The Sunnah is another copy of the Qur'an in different words, so it adds nothing of its own."
+            text: "The Sunnah is another copy of the Qur'an in different words, so it adds nothing to what the Qur'an says."
             feedback: "The definition speaks of his words, actions and approval. It does not call them a copy of the Qur'an."
           - id: agree
-            text: "The Sunnah is whatever most Muslims in a place happen to do, so it changes from town to town."
+            text: "The Sunnah is whatever most Muslims in a place happen to do, so it may differ from one town to the next."
             feedback: "Local custom is not the definition. It is what came from Prophet Muhammad."
         reason:
           prompt: Which point from the verses supports turning to him?
           options:
-            - { id: take, text: "Believers are told to take what the messenger gives and are shown him as a good example.", correct: true, feedback: "Yes. That is what 59:7 and 33:21 say, keeping in mind the setting of 59:7." }
-            - { id: count, text: "The verses say that any saying with many supporters is to be followed.", feedback: "Neither verse says anything about counting supporters." }
-            - { id: every, text: "The verses say that every report passed on by anyone is certain.", feedback: "Neither verse says that. Scholars sort and examine reports." }
+            - { id: take, text: "Believers are to take what the messenger gives; he is a good example.", correct: true, feedback: "Yes. That is what 59:7 and 33:21 say, keeping in mind the setting of 59:7." }
+            - { id: count, text: "The verses say that a saying which has many supporters is to be followed.", feedback: "Neither verse says anything about counting supporters." }
+            - { id: every, text: "The verses say that a report passed on by any person counts as certain.", feedback: "Neither verse says that. Scholars sort and examine reports." }
         unsure: "What is the difference between the thing being explained and someone's explanation of it?"
         hint: "Ask whose words and actions the definition is about."
         retry:
           prompt: "An invented card reads: \"Sunnah means a nice extra, so no scholar builds a ruling on it.\" Which reply fits?"
           options:
             - { id: fix, text: "That mixes two uses. As a source, scholars do derive rulings from it.", correct: true, feedback: "Yes. The grade of an act and the source of a ruling are different uses." }
-            - { id: agree, text: "Correct, since anything called sunnah is never used as evidence.", feedback: "The record counts the Sunnah among the sources of rulings." }
+            - { id: agree, text: "Correct, since a thing called sunnah is not used as evidence.", feedback: "The record counts the Sunnah among the sources of rulings." }
             - { id: drop, text: "The word has no settled meaning, so it is best to ignore the card.", feedback: "Each use has a clear definition. Say which one is meant." }
 
 recall:

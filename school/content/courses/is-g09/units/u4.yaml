@@ -128,10 +128,10 @@ investigation:
           feedback: Yes.
           correct: true
         - id: accept
-          text: Add it, since later always means better.
+          text: Add it to the note, since a later school means a better one.
           feedback: Later is only later.
         - id: erase
-          text: Erase the last bar so the question cannot come up.
+          text: Erase the last bar, so that the question does not come up.
           feedback: Removing a scholar distorts the record.
   product: A layered timeline with four bars, cities, works and five fair sentences.
   self_check:
@@ -172,10 +172,10 @@ checks:
       prompt: Which best explains what a legal school is?
       options:
       - id: a
-        text: A continuing way of explaining what Muslims believe
+        text: A continuing way of explaining what it is that Muslims believe
         feedback: That is closer to a theological tradition.
       - id: b
-        text: One scholar's personal answer to one question
+        text: One scholar's own personal answer to one particular question
         feedback: That is an opinion, not a school.
       - id: c
         text: A shared tradition of reaching rulings, carried on by many jurists
@@ -192,14 +192,14 @@ checks:
       prompt: A pupil says the report shown means "every school is equally right". What is the best reply?
       options:
       - id: a
-        text: It separates a right judgement from a wrong one, so it does not call every view right.
+        text: It tells a right judgement from a wrong one, so not every view is right.
         feedback: Yes. The report itself distinguishes being right from being wrong.
         correct: true
       - id: b
-        text: The pupil is right, since both kinds of judge are rewarded.
+        text: The pupil is right, since both kinds of judge are said to be rewarded.
         feedback: Both are rewarded, yet one is described as wrong.
       - id: c
-        text: It means only one school can ever have rewards.
+        text: It means that just one of the schools can ever have the rewards.
         feedback: The report is about a judge's effort and names no school.
       unsure: Find the two cases the report sets side by side.
       hint: Ask whether the report calls both judges correct.
@@ -240,14 +240,14 @@ checks:
       prompt: An invented guide says one walking club is better than another because it started earlier. Which response is sound?
       options:
       - id: a
-        text: Agree, since the earlier club had more time to be right.
+        text: Agree, since the club that started earlier had more time to get things right.
         feedback: Time alone does not show which is better.
       - id: b
         text: Say when each started, and ask what evidence there is about which is better.
         feedback: Yes. The start date answers when, not which is better.
         correct: true
       - id: c
-        text: Say the newer one must be better, since it is newer.
+        text: Say the newer club must be the better one, since it started more recently.
         feedback: This repeats the mistake the other way round.
       unsure: What does a start date tell you?
       hint: Separate the question "when" from the question "how good".
@@ -350,14 +350,14 @@ checks:
       prompt: 'Two invented schools of gardening differ: one prunes early, one late. Which sentence is fair?'
       options:
       - id: a
-        text: The early pruners are older, so their way is correct.
+        text: The early pruners have been doing it longer, so their way is the correct one.
         feedback: Age is not evidence of correctness.
       - id: b
         text: One school prunes early and the other late, each for reasons it can explain.
         feedback: Yes. It states the difference and leaves room for reasons, without a winner.
         correct: true
       - id: c
-        text: The late pruners clearly do not understand plants.
+        text: The late pruners clearly do not understand how the plants in a garden grow.
         feedback: This judges people and gives no description of their method.
       unsure: Which sentence would members of both schools accept?
       hint: Ask whether either side is put down.

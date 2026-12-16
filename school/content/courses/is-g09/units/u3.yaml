@@ -88,16 +88,16 @@ investigation:
           prompt: "On an invented card, both people accept the sign and differ about one word. Which line belongs under \"courtesy\"?"
           options:
             - { id: listen, text: "Each restates the other's reading until the other agrees it is fair.", correct: true, feedback: "Yes. This treats the other reading as worth getting right." }
-            - { id: agree, text: "Both must agree that the two readings are equally right.", feedback: "Courtesy does not require calling them equal. It requires fair dealing." }
-            - { id: drop, text: "Both stop discussing it and never ask what the word means.", feedback: "Avoiding the question leaves the difference unexamined." }
+            - { id: agree, text: "Both must agree in the end that the two readings are equally right.", feedback: "Courtesy does not require calling them equal. It requires fair dealing." }
+            - { id: drop, text: "Both stop discussing it and do not ask what the word really means.", feedback: "Avoiding the question leaves the difference unexamined." }
           unsure: "What would make each person feel fairly heard?"
           hint: "Which line helps them understand one another without deciding the word?"
           retry:
             prompt: "On another card, two people read the same notice differently. Which sentence belongs under \"not settled\"?"
             options:
               - { id: open, text: "\"The notice does not say how long the rule lasts.\"", correct: true, feedback: "Yes. It names a gap in the source itself." }
-              - { id: fault, text: "\"One of them is surely ignoring the notice.\"", feedback: "That judges a person. Nothing shows either ignores it." }
-              - { id: fixed, text: "\"The first reader is clearly right.\"", feedback: "This settles the matter and gives no evidence for doing so." }
+              - { id: fault, text: "\"One of them is surely ignoring what it says.\"", feedback: "That judges a person. Nothing shows either ignores it." }
+              - { id: fixed, text: "\"The first reader is clearly the right one.\"", feedback: "This settles the matter and gives no evidence for doing so." }
   product: "One difference card with a shared source, two readings, a courtesy and one open point."
   self_check:
     - "Both readings start from the same source."
@@ -118,7 +118,7 @@ checks:
         prompt: "In the report about Banu Qurayzah, what happened when Prophet Muhammad was told?"
         options:
           - { id: none, text: "He did not blame any of them.", correct: true, feedback: "Yes. The report ends there." }
-          - { id: waited, text: "He said only those who chose to wait were right.", feedback: "The report records no such ruling in favour of one group." }
+          - { id: waited, text: "He said that those who chose to wait were the ones in the right.", feedback: "The report records no such ruling in favour of one group." }
           - { id: again, text: "He told both groups to repeat the prayer.", feedback: "The report records no instruction to pray again." }
         unsure: "Picture the end of the report. What was said about the two groups?"
         hint: "Ask what the report tells us he did, and add nothing to it."
@@ -143,8 +143,8 @@ checks:
         prompt: "Which sentence does the report shown here support?"
         options:
           - { id: nofault, text: "Travellers who fasted and those who did not did not blame one another.", correct: true, feedback: "Yes. The report says this in both directions." }
-          - { id: better, text: "Travellers who did not fast made the better choice.", feedback: "The report ranks neither choice." }
-          - { id: always, text: "Travellers were required not to fast on the road.", feedback: "Some travellers in the report were fasting." }
+          - { id: better, text: "Travellers who did not fast had made the better of the two choices.", feedback: "The report ranks neither choice." }
+          - { id: always, text: "Travellers were required to give up fasting while they were on the road.", feedback: "Some travellers in the report were fasting." }
         unsure: "Which words of the report show how each group treated the other?"
         hint: "Ask of each sentence: can I point to it in the report?"
       - id: is-g09.u3.ca.4
@@ -155,8 +155,8 @@ checks:
         prompt: "Invented case. Rafi hears two clashing answers about a new game's rules, with no reasons given. What fits him?"
         options:
           - { id: ask, text: "It is doubtful to him for now, and he can ask someone qualified.", correct: true, feedback: "Yes. He has claims but nothing to weigh them with." }
-          - { id: ban, text: "It is clearly forbidden, because one answer said so.", feedback: "One bare answer does not make a matter clear." }
-          - { id: free, text: "It is clearly allowed, because the two answers cancel.", feedback: "Clashing claims leave the question open. They do not settle it as allowed." }
+          - { id: ban, text: "It is clearly forbidden to him, because one of the answers said so.", feedback: "One bare answer does not make a matter clear." }
+          - { id: free, text: "It is clearly allowed to him, because the two answers cancel out.", feedback: "Clashing claims leave the question open. They do not settle it as allowed." }
         unsure: "What has Rafi been shown, besides the two claims?"
         hint: "Ask whether he has evidence or only statements."
       - id: is-g09.u3.ca.5

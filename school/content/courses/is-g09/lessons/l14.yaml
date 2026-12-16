@@ -42,7 +42,7 @@ steps:
       feedback: A good instinct. One of these two men has several reported birth years.
       correct: true
     - id: nothing
-      text: Nothing, since a famous scholar's details are always certain.
+      text: Nothing, since a famous scholar's details are certain.
       feedback: Fame and certainty are different things. Records can disagree about well-known people.
     unsure: How would someone in the second century of the Islamic calendar have recorded a birth?
     hint: Which kind of detail is hardest to fix long afterwards?
@@ -55,7 +55,7 @@ steps:
   - type: gloss
     term: circa
   - type: text
-    text: '*Abu Hanifa* (al-Nu''man ibn Thabit) lived in Kufa, in Iraq, and traded in a kind of silk cloth. He studied law with Hammad ibn Abi Sulayman, and after Hammad''s death became Kufa''s foremost authority on it. He taught private pupils and was never a judge. He was born about 80 AH (circa 699 CE) and died in 150 AH (767 CE), in prison in Baghdad. Accounts of why he was imprisoned differ.'
+    text: '*Abu Hanifa* (al-Nu''man ibn Thabit) lived in Kufa, in Iraq, and traded in a kind of silk cloth. He studied law with Hammad ibn Abi Sulayman, and after Hammad''s death became Kufa''s foremost authority on it. He taught private pupils, and the record says he was never a judge. He was born about 80 AH (circa 699 CE) and died in 150 AH (767 CE). The record says he died in prison in Baghdad; accounts of his last years differ. Accounts of why he was imprisoned differ.'
   - type: text
     text: An encyclopaedia article in the Islam Museum's records says he wrote no legal works himself. His views reach us through pupils' books, such as those of Abu Yusuf and al-Shaybani.
   - type: text
@@ -113,7 +113,7 @@ steps:
       category: mk
       feedback: Malik taught in Madinah, where he was born.
     - id: j
-      text: Died in prison in Baghdad.
+      text: Said to have died in prison in Baghdad.
       category: ah
       feedback: This is what is reported of Abu Hanifa; why he was held is told differently.
     after: The two lived at the same time for many years, in different cities.
@@ -130,13 +130,13 @@ steps:
     prompt: Which sentence repairs the note about Abu Hanifa?
     options:
     - id: all
-      text: He wrote every Hanafi law book himself before he died.
+      text: He wrote the Hanafi law books himself, completing them before he died.
       feedback: 'The article says the opposite: it says he wrote no legal works himself.'
     - id: nothing
-      text: Nobody knows anything about his views, because he wrote no law books.
+      text: His views cannot be known now, because he wrote no law books.
       feedback: His views are known through pupils' books.
     - id: pupils
-      text: His legal views reach us through books by pupils such as Abu Yusuf and al-Shaybani.
+      text: His views reach us through books by pupils such as Abu Yusuf.
       feedback: Yes. It says where the knowledge comes from.
       correct: true
     unsure: How can a teacher's views be known if he wrote no law book?
@@ -153,14 +153,14 @@ steps:
     prompt: Which label is most accurate?
     options:
     - id: exact
-      text: Born 701. Died 760.
+      text: Born 701. Died 760. Both years are agreed.
       feedback: It states a birth year as settled, although the note says the sources range over several years.
     - id: circa
-      text: Born circa 701 (reports range from 698 to 704). Died 760.
+      text: "Born circa 701 (698 to 704). Died 760."
       feedback: Yes. The uncertain date is marked as uncertain, and the agreed one is not.
       correct: true
     - id: drop
-      text: Birth and death unknown.
+      text: Birth and death years are both unknown.
       feedback: That throws away what is known. The sources agree on the death year.
     unsure: Which of the two years do the sources agree on?
     hint: Mark doubt where there is doubt, and nowhere else.
@@ -172,23 +172,23 @@ steps:
         feedback: Right.
         correct: true
       - id: middle
-        text: The middle year of a range is always the true one.
+        text: The middle year of a range is the true one.
         feedback: A middle value can be a handy choice, but nothing makes it true.
       - id: old
-        text: All old dates are equally unknown.
+        text: Old dates are each as unknown as one another.
         feedback: Here one of the two dates is agreed.
     retry:
       prompt: 'Another one. A card for an invented scholar has this note: "Sources agree that the scholar was born in 740. Two death years are reported, 802 and 805." Which card is best?'
       options:
       - id: both
-        text: Born 740. Died 802 or 805 (reports differ).
+        text: Born 740. Died 802 or 805.
         feedback: Yes. It keeps the agreed date firm and shows both reports.
         correct: true
       - id: first
-        text: Born 740. Died 802.
+        text: Born 740. Died 802, the earlier report.
         feedback: It picks one report without saying there is another.
       - id: vague
-        text: Born circa 740. Died at some time.
+        text: Born circa 740. Death year not known.
         feedback: The birth year is agreed, and both death reports are worth showing.
 recall:
 - id: is-g09.u4.l14.r1

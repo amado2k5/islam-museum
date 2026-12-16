@@ -94,7 +94,7 @@ investigation:
               text: Add it as a source, since so many have seen it.
               feedback: "Being seen by many does not make a claim a source."
             - id: bin
-              text: Throw it out as false, since shared claims are never right.
+              text: Throw it out as false, since shared claims are not to be trusted.
               feedback: "It may be true. Its support still needs to be found."
           unsure: "What would a card have to show to earn the label \"text\"?"
           hint: "Look for what the card points to, not how far it has travelled."
@@ -102,8 +102,8 @@ investigation:
             prompt: "Another card says: \"A well-liked person said it, so it is a source.\" What do you do?"
             options:
               - { id: ask, text: "Ask what text, scholars or reasoning the person is relying on.", correct: true, feedback: "Yes. A liked person can still be passing on a bare opinion." }
-              - { id: add, text: "Put it in the source box because the person is trusted.", feedback: "Trust in a person does not show where the idea comes from." }
-              - { id: bin, text: "Refuse to read it, because liking someone is misleading.", feedback: "Read it, then check what supports it." }
+              - { id: add, text: "Put it in the source box, because that person is widely trusted.", feedback: "Trust in a person does not show where the idea comes from." }
+              - { id: bin, text: "Refuse to read it, because liking a person tends to mislead.", feedback: "Read it, then check what supports it." }
   product: "A one-page source map with a labelled arrow from each card and three or four sentences of explanation."
   self_check:
     - "Each arrow is labelled with the kind of support it gives."
@@ -124,8 +124,8 @@ checks:
         prompt: "In Sunni legal theory, which of these describes consensus?"
         options:
           - { id: all, text: "Agreement of all the qualified scholars of a time on a religious matter.", correct: true, feedback: "Yes. It is about the mujtahids, all of them, after the time of Prophet Muhammad." }
-          - { id: most, text: "Agreement of most people in the community on any question.", feedback: "The definition speaks of qualified scholars, of all of them and of a religious matter." }
-          - { id: known, text: "A view that several well-known scholars have each defended.", feedback: "Several is not all, and fame is not part of the definition." }
+          - { id: most, text: "Agreement of most people in the community on any sort of question.", feedback: "The definition speaks of qualified scholars, of all of them and of a religious matter." }
+          - { id: known, text: "A view that several well-known scholars have each defended well.", feedback: "Several is not all, and fame is not part of the definition." }
         unsure: "Who must agree, and on what kind of matter?"
         hint: "Recall who is counted in lesson 3 and how many of them."
       - id: is-g09.u1.ca.2
@@ -149,8 +149,8 @@ checks:
         prompt: "Read the verse. A speaker says it is only about wealth and says nothing about following the messenger. What is the best reply?"
         options:
           - { id: both, text: "It begins with sharing wealth, and also says to take what he gives.", correct: true, feedback: "Yes. Both belong to the verse, and the setting is kept." }
-          - { id: none, text: "Agreed, the words about taking are not part of this verse.", feedback: "Read the verse again: it includes that instruction." }
-          - { id: all, text: "It has nothing about wealth and is only about following him.", feedback: "Its opening speaks about wealth and who it is for." }
+          - { id: none, text: "Agreed, since the words about taking are not part of this verse.", feedback: "Read the verse again: it includes that instruction." }
+          - { id: all, text: "It does not speak of wealth, and concerns following him instead.", feedback: "Its opening speaks about wealth and who it is for." }
         unsure: "Read the verse in two halves. What does each half speak about?"
         hint: "Ask what the opening of the verse is about, then what comes after."
       - id: is-g09.u1.ca.4
@@ -175,8 +175,8 @@ checks:
         prompt: "An invented app shows a counter: \"50,000 people agree with this view of fasting.\" What should you do with the counter when asking what the religion teaches?"
         options:
           - { id: set, text: "Set it aside and look for the text, scholars and reasoning behind the view.", correct: true, feedback: "Yes. The counter shows agreement, not support. For a ruling on your own practice, ask a qualified scholar; a parent or teacher can help you." }
-          - { id: count, text: "Treat it as consensus because the number is very large.", feedback: "Consensus is about all the qualified scholars, not about how many users clicked." }
-          - { id: flip, text: "Assume the view is false because popular views are unreliable.", feedback: "Popularity decides neither truth nor falsehood." }
+          - { id: count, text: "Treat it as a consensus, because the number counted is very large.", feedback: "Consensus is about all the qualified scholars, not about how many users clicked." }
+          - { id: flip, text: "Assume the view is false, because popular views tend to be unreliable.", feedback: "Popularity decides neither truth nor falsehood." }
         unsure: "What could the number tell you, and what could it not?"
         hint: "Ask what kind of thing can support a teaching."
   b:
@@ -203,8 +203,8 @@ checks:
         prompt: "Why is a survey not the same as consensus?"
         options:
           - { id: who, text: "It counts whoever answered, not all the qualified scholars.", correct: true, feedback: "Yes. The question of who is counted comes first." }
-          - { id: small, text: "It only needs many more people to become one.", feedback: "Adding people who are not mujtahids does not change what is counted." }
-          - { id: digital, text: "Anything done on a screen cannot count.", feedback: "The screen is not the problem. Who is asked and what the agreement rests on are." }
+          - { id: small, text: "It simply needs many more people to answer before it becomes one.", feedback: "Adding people who are not mujtahids does not change what is counted." }
+          - { id: digital, text: "Answers that are collected on a screen cannot be counted.", feedback: "The screen is not the problem. Who is asked and what the agreement rests on are." }
         unsure: "Who does the definition count?"
         hint: "Look at who takes part in each."
       - id: is-g09.u1.cb.3
@@ -216,8 +216,8 @@ checks:
         prompt: "Read the verse. Which sentence stays with what it says?"
         options:
           - { id: refer, text: "Believers who dispute are to refer the matter to Allah and the messenger.", correct: true, feedback: "Yes. This follows the words of the verse." }
-          - { id: majority, text: "Believers who dispute are to follow whatever most of them prefer.", feedback: "The verse does not mention counting preferences." }
-          - { id: silent, text: "Believers should never dispute about anything at all.", feedback: "The verse speaks of what to do if a dispute happens." }
+          - { id: majority, text: "Believers who dispute are to follow whatever most of them would prefer.", feedback: "The verse does not mention counting preferences." }
+          - { id: silent, text: "Believers should not get into disputes about anything.", feedback: "The verse speaks of what to do if a dispute happens." }
         unsure: "Find the word \"dispute\" in the verse and read what follows."
         hint: "Which sentence could you point to line by line?"
       - id: is-g09.u1.cb.4
@@ -240,8 +240,8 @@ checks:
         prompt: "In an invented club, a member says: \"Our most popular member believes it, and everyone agrees, so it is what our religion teaches.\" What is missing?"
         options:
           - { id: support, text: "The text, scholars and reasoning the view rests on.", correct: true, feedback: "Yes. Popularity tells you about the club, not about the basis." }
-          - { id: more, text: "A few more members who also agree.", feedback: "More of the same kind of agreement adds nothing to the basis." }
-          - { id: senior, text: "A vote by the oldest members of the club.", feedback: "Age in a club does not supply a text or a qualified argument." }
+          - { id: more, text: "A few more members who agree with him.", feedback: "More of the same kind of agreement adds nothing to the basis." }
+          - { id: senior, text: "A vote taken by the oldest members of the club.", feedback: "Age in a club does not supply a text or a qualified argument." }
         unsure: "If the popular member changed their mind, what would the claim rest on?"
         hint: "Ask what would still be there without the popularity."
 updated: "2026-12-16"

@@ -109,10 +109,10 @@ steps:
             correct: true
             feedback: "Yes. You did not search, and now you stop."
           - id: finish
-            text: Finish it, since you have already seen the first line.
+            text: Finish reading it, since you have already seen the first line.
             feedback: "Seeing one line by chance does not open the rest to you."
           - id: save
-            text: Take a picture of it in case it matters later.
+            text: Take a picture of it, in case it turns out to matter later.
             feedback: "Keeping a copy goes further than looking. It is our own reading that collecting private material is a form of searching."
         unsure: "Which choice stops, and which goes further?"
         hint: "Ask what you are choosing to do after the accident."
@@ -134,28 +134,28 @@ steps:
         prompt: What should Tariq do?
         options:
           - id: leave
-            text: Close it without copying or testing anything, and report it through a trusted adult or the person who runs the app.
+            text: Close it without copying, and report it through a trusted adult or the app's owner.
             correct: true
             feedback: "Yes. The draft was not opened to him, and the person in charge can fix the fault."
           - id: read
-            text: Read it, since the app itself put it on his screen.
+            text: Read it through, since it was the app itself that put the draft on his screen, not anything he did.
             feedback: "A mistake by an app is not an invitation. Ask what the writer chose to share."
           - id: show
-            text: Show the draft to two members so they know the app has a fault.
+            text: Show the draft to two other members of the group, so that they can see the app has a fault.
             feedback: "That spreads the private work further. The fault can be reported without showing anyone's writing."
         reason:
           prompt: Why is the draft private?
           options:
             - { id: notshared, text: "Its writer has not opened it to him.", correct: true, feedback: "Yes. That is what makes them private here." }
             - { id: unfinished, text: "Unfinished work is private only because it may be poor.", feedback: "Its quality is not the point. The writer's choice is." }
-            - { id: hard, text: "It appeared by mistake, and mistakes are always secret.", feedback: "The mistake is not what decides. Ask who the writing was meant for." }
+            - { id: hard, text: "It appeared by mistake, and what appears by mistake is secret.", feedback: "The mistake is not what decides. Ask who the writing was meant for." }
         unsure: "Who decided who may read a draft?"
         hint: "Ask whose choice it was to share."
         retry:
           prompt: "Another one. A shared class folder has a file named for one pupil's private feedback. You can open it. What do you do?"
           options:
             - { id: tell, text: "Leave it closed and tell the teacher it is in the shared folder.", correct: true, feedback: "Yes. It was not meant for you, and the teacher can move it." }
-            - { id: open, text: "Open it to check that it really is private.", feedback: "Opening it to check does the thing you wanted to avoid. The name already gives enough to report it." }
+            - { id: open, text: "Open it briefly to check that it really is private feedback.", feedback: "Opening it to check does the thing you wanted to avoid. The name already gives enough to report it." }
             - { id: copy, text: "Copy it somewhere safe so that nobody else can read it.", feedback: "The copy is still a copy you were not given. Let the person in charge handle it." }
 
 recall:

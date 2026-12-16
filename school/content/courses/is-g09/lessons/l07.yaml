@@ -123,7 +123,7 @@ steps:
             correct: true
             feedback: "Yes. Difference among qualified people does not open the door to any answer."
           - id: silent
-            text: Then nobody should ever talk about religion unless they are a scholar.
+            text: Then people who are not scholars should not talk about religion.
             feedback: "Talking and learning are good. The limit is on presenting your own guess as a ruling."
           - id: agree
             text: True, because once there is a disagreement there is no wrong answer.
@@ -148,10 +148,10 @@ steps:
             correct: true
             feedback: "Yes. These are signs that the answer will rest on evidence. They still do not make it certain."
           - id: slow
-            text: It takes longer to arrive, and an answer that takes longer is always the right one.
+            text: It takes longer to arrive, and a slower answer is the sounder one.
             feedback: "Time alone proves nothing. A slow answer can also be a guess."
           - id: polite
-            text: It sounds modest, and modest people are always correct.
+            text: It sounds modest, and a modest speaker is likely to be correct.
             feedback: "A polite manner is welcome, but it is not evidence. Do not judge the person from tone."
         unsure: "If you doubted each reply, what could you do next?"
         hint: "Picture Tariq an hour later. What has each reply given him to work with?"
@@ -160,7 +160,7 @@ steps:
           options:
             - { id: ask, text: "The second, because it sends the question to someone trained.", correct: true, feedback: "Yes. Knowing the limit of your own knowledge protects others." }
             - { id: quick, text: "The first, because it gives a clear answer at once and does not send anyone elsewhere.", feedback: "An answer without a basis can mislead, however quickly it comes." }
-            - { id: none, text: "Neither, because no one can ever know a ruling.", feedback: "Trained people can work from evidence. The second voice points to them." }
+            - { id: none, text: "Neither, because a ruling is not something people can know.", feedback: "Trained people can work from evidence. The second voice points to them." }
 
 recall:
   - { id: is-g09.u2.l7.r1, q: "Name three things the museum record lists for a mujtahid.", a: "Any three of: the relevant Qur'an and Sunnah texts, where there is consensus, Arabic, the principles of jurisprudence, and which texts replace earlier ones." }
