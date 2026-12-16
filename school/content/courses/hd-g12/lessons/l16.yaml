@@ -9,7 +9,7 @@ outcome:
   can: name kinds of knowledge that judging a chain calls on, and keep to tracing and reporting
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
 terms:
   - { id: trace, term: trace, plain: "to find where a report is recorded and write down what you found" }
   - { id: judge, term: judge a chain, plain: "to decide how strong the line of narrators is, which needs training" }

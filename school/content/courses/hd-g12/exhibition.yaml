@@ -68,4 +68,4 @@ rubric:
     strong: "My essay argues from what I traced and meets the strongest other view; I answer a careful listener, say what I checked and how any AI help was used, and revise."
 paper: "Fold two sheets into five headed parts: reference table, wordings, chain names, gradings, essay. Write the talk in notes on the back and mark every change in a second colour."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }

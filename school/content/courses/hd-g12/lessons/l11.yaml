@@ -9,7 +9,7 @@ outcome:
   can: keep the reports of two Companions apart, with each narrator's own references and wordings
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
 terms:
   - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad as a believer and died as one" }
   - { id: chain, term: chain, plain: "the list of people who passed a report on, one to the next" }
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Farid merges every version of the report on good will into one rich paragraph. A friend asks which Companion reported that it was said three times, and Farid cannot say.
+          Farid merges every version of the report on good will into one rich paragraph. A friend asks which numbered reports say it was said three times, and from which Companion each comes. Farid cannot say.
       - type: choice
         id: predict
         evidence: predict

@@ -9,7 +9,7 @@ outcome:
   can: log what was opened, what was found and what was not found, without claiming more
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
 terms:
   - { id: tracing, term: tracing, plain: "following a report back to the places where it is written" }
   - { id: log, term: tracing log, plain: "a dated list of what you looked at and what you saw" }

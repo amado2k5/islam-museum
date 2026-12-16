@@ -3,10 +3,12 @@
 An AI review, not a review by a person. Gemini was asked not to approve the course, and did not.
 
 - Reviewer: Gemini (Google), in the founder's own Chrome; the model shown was "Hydrogen".
-- One chat in the founder's account, 16 December 2026 (its address is private and is not recorded here).
+- Two chats in the founder's account, 16 December 2026 (their addresses are private and are not recorded here).
 - Review copy: the whole course as one PDF of 329 pages (`school/tools/review-pdf.mjs`; never committed), in three
-  parts. Gemini first said it had read 317 pages; pages 318 to 329 were then sent. Its second answer is unclear
-  about its total and a confirmation was still to be obtained when this note was written.
+  parts. Gemini first said it had read 317 pages; pages 318 to 329 were then sent. Asked again in the same chat (pages 318-329, then 1-12) it
+  could not confirm that it had read every page, so a second, whole-course review was asked for in a new chat.
+- Second review (the one the release rests on for Gemini's reading): the course as it then stood, after the first
+  fixes, in three files of 110, 110 and 109 pages in one new chat. It said it had read each file in full.
 
 Below are its answers as read from the page of the chat. Arabic script and honorific signs, if any, are replaced by
 a marker.
@@ -254,3 +256,132 @@ Location: Sources — Pictures (–)
 Evidence: Every SVG diagram listed (The parts of a reference, What a log line holds, Where the routes meet, Five entries to fill in, Who is named in three versions, Two chains through al-Zuhri, Named labels for one report, Two chains of names, Report, reference, comment, Four parts of a correction, Teaching, case, step, and Parts of a dossier) marks teacher readability/black-and-white checks and/or scholar verification of names and labels as Pending (–).
 
 Proposed fix: Complete the pending teacher legibility checks (including phone width and black-and-white rendering) and subject-scholar verification of narrator names and labels before release.
+
+---
+
+## Second review, whole course, new chat
+
+Files Read
+
+hd-g12-part-a.pdf (110 pages): Read in full (sources 1–110).
+
+hd-g12-part-b.pdf (110 pages): Read in full (sources 111–220).
+
+hd-g12-part-c.pdf (109 pages): Read in full (sources 221–316). Note: the last page of the Sources section (source 316) cuts off mid-line at Tracing and passing on: Lesson 9, Lesson 10, Lesson 12, Lesson 22, Lesson 2—the remainder of the hadith source list is truncated in the PDF itself.
+
+Summary of Findings
+Severity Confirmed Doubts
+Critical 0 0
+High 0 0
+Medium 2 1
+Low 7 0
+Total 9 1
+
+No terrorist organisation is named or alluded to anywhere in the three files. No personal rulings are given in the school's own voice, no present-day conflicts are discussed, and the course never claims that completing it qualifies or admits a learner anywhere.
+
+Confirmed Problems
+G-01 | Medium | Qur'an and Hadith / Internal Consistency
+
+Location: Unit 3, Lesson 9: Two lists side by side (hd-g12.u3.19, school/content/courses/hd-g12/lessons/109.yaml, source 83); Unit 3, Lesson 10: The missing phrase (hd-g12.u3.110, lessons/110.yaml, source 88); Unit 3, Lesson 11: Two Companions, two reports (hd-g12.u3.111, lessons/111.yaml, source 93)
+
+What is wrong: The course's own paraphrase of Sahih Muslim 55 and Sunan al-Nasai 4197 omits the "said three times" detail, whereas Jami al-Tirmidhi 1926, Sunan al-Nasai 4199, and Sunan Abi Dawud 4944 include it. In Lesson 9, the worked example notes: "Said three times: stated for 1926; our description of 55 does not say." That is accurate about the description, but in Lesson 11 the case hinges on this exact omission: "Farid merges every version of the report on good will into one rich paragraph. A friend asks which Companion reported that it was said three times, and Farid cannot say." This risks misleading learners into thinking Tamim al-Dari's reports never mention "three times" when Abu Dawud 4944 (from Tamim al-Dari) explicitly says "said three times" in the very same lesson.
+
+Evidence: Source 93: Sunan Abi Dawud 4944 narrated by Tamim al-Dari — In our words: Religion is sincere good will, said three times.
+
+Proposed fix: In Lesson 11's opening case, specify that both Companions have versions with "said three times" (Abu Dawud 4944 from Tamim al-Dari; al-Nasai 4199 and al-Tirmidhi 1926 from Abu Hurayrah), and ask instead which numbered report mentions it.
+
+G-02 | Medium | Qur'an and Hadith / Internal Consistency (Truncation of Source Register)
+
+Location: Sources used in the course (source registers, school/sources/, source 316)
+
+What is wrong: The final page of hd-g12-part-c.pdf cuts off mid-line at Tracing and passing on: Lesson 9, Lesson 10, Lesson 12, Lesson 22, Lesson 2. Because the review copy omits the rest of the hadith register, a reviewer cannot verify the "Checked" status, Arabic/English dataset read-dates, or lesson mappings for Sahih Muslim 45, Sahih Muslim 47, Jami al-Tirmidhi 1926, Jami al-Tirmidhi 1987, Jami al-Tirmidhi 2007, Jami al-Tirmidhi 2317, Jami al-Tirmidhi 2318, Jami al-Tirmidhi 2515, Sunan Abi Dawud 4944, Sunan al-Nasai 4197, Sunan al-Nasai 4199, Sunan al-Nasai 5016, and Sunan Ibn Majah 66.
+
+Evidence: Last line of source 316 ends abruptly mid-word (Lesson 2).
+
+Proposed fix: Re-export the review copy so the complete Sources page is included before human/scholar review.
+
+G-03 | Low | Teaching and Assessment / Internal Consistency (File & Record ID Typos)
+
+Location: Multiple headers across all three files
+
+What is wrong: In the grey metadata lines, Lesson record IDs use the digit 1 instead of the letter l (hd-g12.u1.11, hd-g12.u1.12, hd-g12.u1.13, hd-g12.u1.14, hd-g12.u2.15 … hd-g12.u8.132, and filenames like 101.yaml, 103.yaml, 104.yaml, 105.yaml, 106.yaml, 107.yaml, 108.yaml, 109.yaml, 110.yaml, 111.yaml, 116.yaml, 117.yaml, 118.yaml, 119.yaml, 120.yaml, 121.yaml, 122.yaml, 123.yaml, 124.yaml, 125.yaml, 126.yaml, 127.yaml, 128.yaml, 129.yaml, 130.yaml, 131.yaml, 132.yaml), while a few use l (l02.yaml, l112.yaml, l13.yaml, l14.yaml). On the Contents pages (sources 1–2), numbers are similarly corrupted (0. Unit 1 check, form B, 1. Unit 1 summary, 10. Unit 5, Lesson 18, '0. Unit 8, Lesson 32).
+
+Evidence: PDF text extraction shows OCR/font-encoding confusion between l and 1 and broken numbering in the Contents list.
+
+Proposed fix: Check the underlying YAML files and regenerate the PDF with a clean monospace/sans-serif font embedding so l01 is distinct from 101.
+
+G-04 | Low | Suitability / Internal Consistency (Age of Fictional Learners)
+
+Location: Unit 3, Lesson 9 (hd-g12.u3.19, source 81); Unit 7 investigation (hd-g12.u7 investigation, source 252)
+
+What is wrong: The course is written for Grade 12 (ages 17–18), yet Unit 3 Lesson 9 calls Nadia "an adult learner", and Unit 7's investigation describes "Four adult students share a kitchen." Elsewhere learners are 17–18 (Nadia, 18 in Lesson 1; Farid, 17 in Lesson 3).
+
+Evidence: Source 9 (Nadia, 18), source 20 (Farid, 17), source 81 (Nadia, an adult learner), source 252 (Four adult students).
+
+Proposed fix: Align character descriptions to ages 17–18 (or final-year secondary students) for consistency across the course.
+
+G-05 | Low | Internal Consistency (Missing "For parents and teachers" / "Review status" consistency)
+
+Location: For parents and teachers (hd-g12 adults' guide, source 6) vs. Course page / lesson footers
+
+What is wrong: The adults' guide states: "It is released only after two other Al systems, ChatGPT and Gemini, have reviewed the whole of it and every problem rated medium or worse has been corrected or answered." That is fine as a transparency note, though learners/parents reading the draft may find it confusing that the course says it is "not yet reviewed by a teacher or a scholar" in every footer while referring to two named AI systems in the adults' guide.
+
+Evidence: Source 6 vs. footers on sources 5, 8, 14, etc.
+
+Proposed fix: Keep the transparency note, and consider removing the specific vendor names (ChatGPT and Gemini) or updating the sentence once human/scholar review is planned.
+
+G-06 | Low | Teaching and Assessment (Formatting Artifacts in PDF)
+
+Location: Unit 1, Lesson 2 (hd-g12.u1.12, source 17); Unit 3 overview (hd-g12.u3, source 80); Quick refreshers (hd-g12 refreshers, source 304)
+
+What is wrong: Plain numbers are wrapped in LaTeX math mode ("Muslim $45^{\prime\prime}$", "number $45^{\prime\prime}$", "$No=$ not mentioned").
+
+Evidence: Sources 17, 80, and 304.
+
+Proposed fix: Replace math-mode delimiters with plain text (Muslim 45, number 45, No = not mentioned).
+
+G-07 | Low | Teaching and Assessment (Repetition Across Lessons)
+
+Location: Across Units 1–8
+
+What is wrong: The same core hadith (al-Bukhari 13, Muslim 55, Bukhari 6018, Tirmidhi 2317/2318) and the exact same Qur'an verses (17:36, 49:6, 33:70-71) are reused across many lessons, and nearly every Step 1/Step 5 MCQ tests the same pattern ("don't overclaim / cite who graded it / mark your comment"). While intentional as spiral practice, Grade 12 learners may find the repetition heavy by Units 6–8.
+
+Evidence: al-Bukhari 13 appears in Lessons 1, 2, 3, 5, 6, 8, 25, 29; Qur'an 17:36 in Lessons 16, 19, 28; Qur'an 49:6 in Lessons 21, 23, 28; Qur'an 33:70-71 in Lessons 22, 23, 31.
+
+Proposed fix: Add a brief "why we are revisiting this report/verse" line when a source returns in later units, or introduce one additional short report in Unit 6/8 to broaden the repertoire slightly.
+
+G-08 | Low | Internal Consistency (Inconsistent Name Rendering: "God" vs. "Allah")
+
+Location: Unit 6 check, form A, Question 3 (hd-g12.u6 check A, source 218)
+
+What is wrong: The source card reads "to Allah, His Book, His Messenger...", while the [Correct answer] option reads "Good will is owed to God, His Book, His Messenger, Muslim leaders and people." Everywhere else in the course the paraphrase uses "Allah".
+
+Evidence: Source 218.
+
+Proposed fix: Change "God" to "Allah" in the answer option so it matches the source card and the rest of the course.
+
+G-09 | Low | Teaching and Assessment (Minor Typo in Podcast Script / Missing Punctuation)
+
+Location: Podcast: draft script (hd-g12 podcast, sources 312–314)
+
+What is wrong: Several speaker labels are duplicated without line breaks (Guide / Guide, Learner / Guide / Guide / Guide) in the rendered script, likely from collapsed multi-paragraph turns in the PDF layout.
+
+Evidence: Sources 312, 313, 314.
+
+Proposed fix: Check the YAML turn structure for podcast.yaml so each speaker turn renders cleanly.
+
+Doubts (Needs Human / Scholar Verification)
+D-01 | Medium | Qur'an and Hadith (Open-Dataset Gradings Not Checked Against Printed Editions)
+
+Location: Course-wide (hd-g12.u2.18, hd-g12.u4.114, hd-g12.u4.115, hd-g12.u4.116, hd-g12.u5.117, hd-g12.u5.118, hd-g12.u5.119, hd-g12.u5.120, hd-g12.u7.126, hd-g12.u7.128)
+
+What is uncertain: All hadith texts, chain names, and scholar gradings (al-Albani, Ahmad Shakir, Bashar Awwad Maruf, Zubayr Ali Zai) were pulled from the fawazahmed0/hadith-api open dataset (commit df57907), and the course transparently discloses this. However, automated dataset mappings can occasionally misassign a grading between adjacent entries (for example, Tirmidhi 2317 vs. 2318, or 2007 where Zubayr Ali Zai is listed as "chain fair" while Ahmad Shakir and al-Albani are listed as "weak").
+
+Evidence: The course itself notes "Edition check by a scholar: pending" on every entry.
+
+Proposed fix: Before publication, a qualified hadith scholar should verify each cited report's number, narrator, Arabic wording, chain names, and each named scholar's grading against the printed editions.
+
+Verdict
+
+Do not approve this course yet. It is well-structured, restrained, and faithful to the museum school's rules on not giving personal rulings, not naming terrorist organisations, not reproducing published hadith translations, and keeping learner claims modest. However, it requires scholar verification of the dataset-derived gradings and chains (D-01), a re-export to fix the truncated Sources page (G-02), and cleanup of the small pedagogy and consistency items listed above (G-01, G-03–G-09).
+
