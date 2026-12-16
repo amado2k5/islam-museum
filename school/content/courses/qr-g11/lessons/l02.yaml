@@ -1,0 +1,161 @@
+id: qr-g11.u1.l2
+unit: qr-g11.u1
+number: 2
+slug: what-a-translation-shows
+title: What a translation shows
+question: What does a translation show and hide?
+outcome:
+  id: qr-g11.u1.o2
+  can: explain that a translation is an interpretation in another language and check claims against the wording shown
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: translation, term: translation, plain: "a version of a text in another language, made by someone who chooses words" }
+  - { id: interpretation, term: interpretation, plain: "a way of saying what a text means, which involves choices" }
+  - { id: deposit, term: deposit, plain: "something handed to another person to look after and give back" }
+sources: ["q:4:58", "w:tafsir-ibn-kathir-arabic", "w:tafsir-al-kashshaf"]
+
+steps:
+  - id: open
+    title: One word, two readers
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris reads the English of 4:58 and pictures money left in a box for safekeeping. His cousin Nura says the verse speaks of trusts more widely. Both are looking at the same Arabic verse through English words.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might two readers picture different things?
+        options:
+          - { id: choice, text: "An English word carries its own associations, which may be narrower or wider than the original.", correct: true, feedback: "Yes. A translator has to pick a word, and each word brings its own picture." }
+          - { id: wrong, text: "One of them must have been careless with the verse.", feedback: "Careful readers can differ when one English word suggests a narrow picture." }
+          - { id: same, text: "They cannot differ, because a translation is exactly the verse.", feedback: "A translation is made by a person who chose the words. The Arabic is the verse." }
+        unsure: "Think of a word you know that has a wider and a narrower use."
+        hint: "Ask what a translator has to do with a word that has more than one possible English version."
+
+  - id: read
+    title: Look at the words
+    minutes: 7
+    blocks:
+      - type: verse
+        ref: "q:4:58"
+        marks:
+          - { words: [6], label: "The word this translation gives as \"deposits\"." }
+          - { words: [7, 8], label: "The words it gives as \"to their owners\"." }
+        teach: |
+          The English shown is Marmaduke Pickthall's, first printed in 1930. It gives the first request as restoring deposits to their owners. The second is to judge justly, if you judge between people.
+      - type: gloss
+        term: translation
+      - type: gloss
+        term: interpretation
+      - type: gloss
+        term: deposit
+      - type: text
+        text: |
+          Ibn Kathir and al-Zamakhshari, a scholar of the Mutazili school, read the first request as covering all trusts, for everyone. A reader who sees only "deposits" might miss how wide their reading is. The translation shows one choice. It hides the other choices that could be made. No scholar has checked this course's explanation of the words.
+      - type: more
+        title: Where this comes from
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          Restated from Ibn Kathir's commentary on 4:58, as read by an AI helper. It is a named reading, not a ruling.
+      - type: more
+        title: al-Zamakhshari
+        source: "w:tafsir-al-kashshaf"
+        text: |
+          al-Zamakhshari reads the verse as about all trusts, for everyone, and also records a view that it addresses officials.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The verse is only about money in a box.\""
+        moves:
+          - { label: Translation shows, text: "The word \"deposits\" suggests something handed over for keeping." }
+          - { label: Reading adds, text: "Ibn Kathir and al-Zamakhshari take it as all trusts." }
+          - { label: Fair answer, text: "The claim rests on one English word. It needs a reason beyond that word." }
+
+  - id: try
+    title: Weigh claims about words
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: What can this page show for each claim?
+        categories:
+          - { id: page, label: "The page shows it" }
+          - { id: named, label: "Only a named reading says it" }
+          - { id: not, label: "Neither shows it" }
+        items:
+          - { id: i1, text: "This translation uses the word \"deposits\".", category: page, feedback: "You can see the word in the English." }
+          - { id: i2, text: "The first request covers all trusts.", category: named, feedback: "That is Ibn Kathir's and al-Zamakhshari's reading." }
+          - { id: i3, text: "Every translator must use the word \"deposits\".", category: not, feedback: "Nothing shown says so. This page has only one translation." }
+          - { id: i4, text: "The English asks for just judging if you judge between people.", category: page, feedback: "Both the condition and the request are in the English." }
+        hint: "Ask where you would point to show each claim."
+
+  - id: repair
+    title: Fix an overclaim
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A translation helps you a great deal. Without it, many readers could not follow the sentence at all. Its limit is that you see one set of choices. The words around a term can help you: here the request about deposits sits beside a request about judging.
+
+          So when you argue from an English word, ask three questions. What picture does the word give me? Does a named commentator read the term more widely or more narrowly? What would I need before I could say more? A careful answer can say "this translation puts it this way" without saying "the verse can only mean this". It can also admit that you have not studied the original Arabic.
+
+          Here the English is printed beside the Arabic. You can see the words are there, but you cannot test a translator's choice by yourself. That is one of the things this course cannot check for you.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A student writes: \"The English is the Qur'an, so the word settles everything.\" Which repair is fair?"
+        options:
+          - { id: fair, text: "The English is one translator's rendering. A wider claim needs a reason beyond one English word.", correct: true, feedback: "Yes. It keeps the translation useful and states its limit." }
+          - { id: useless, text: "Translations are worthless, so English readers can learn nothing from them.", feedback: "A translation is a real help. Its limit is that it involves choices." }
+          - { id: free, text: "Because translations differ, the verse means whatever a reader likes.", feedback: "Choices in wording do not free a reader from the text. Claims still need reasons." }
+        unsure: "Look for a sentence that is neither too sure nor gives up."
+        hint: "Think about what a translator does and what a reader still has to check."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Another verse, 16:90, has the English word "kindness" in this translation. A classmate says, "So the verse only asks people to be nice."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the most careful reply?
+        options:
+          - { id: check, text: "\"Kindness\" is one English choice. Check how commentators explain the word before narrowing it to niceness.", correct: true, feedback: "Yes. One English word should not be allowed to fix the whole meaning on its own." }
+          - { id: agree, text: "Yes, since the English word is \"kindness\" and English words are exact.", feedback: "An English word can be narrower or wider than the original. That is the point of the lesson." }
+          - { id: ban, text: "No, the word is wrong, and the classmate should not use any translation.", feedback: "The word is a translator's choice, not necessarily a mistake, and translations are still useful." }
+        reason:
+          prompt: Why can one English word not settle the matter by itself?
+          options:
+            - { id: chosen, text: "The translator chose it, and other choices may be possible.", correct: true, feedback: "Yes. A choice is an interpretation." }
+            - { id: old, text: "The translation is old, so none of its words can be trusted.", feedback: "Age alone does not show that a word is wrong." }
+            - { id: short, text: "English words are too short to carry meaning.", feedback: "Length is not the issue. Choice is." }
+        unsure: "Who decided on the word \"kindness\"?"
+        hint: "Ask who picked the word, and what else you could check."
+        retry:
+          prompt: "Another one. A friend says, \"Restore means repair, so 4:58 is about fixing broken things.\" What is the best reply?"
+          options:
+            - { id: context, text: "Read the whole sentence: here \"restore\" goes with owners, so it means giving back.", correct: true, feedback: "Yes. The words around it show which use of the word is meant." }
+            - { id: yes, text: "That is right, because restore always means repair.", feedback: "English words can have more than one use. Read the words around it." }
+            - { id: no, text: "The word is meaningless in the verse.", feedback: "It has a clear sense here. The sentence around it shows it." }
+
+recall:
+  - { id: qr-g11.u1.l2.r1, q: "Why is a translation an interpretation?", a: "A translator has to choose words, and each choice says something about what the text means." }
+  - { id: qr-g11.u1.l2.r2, q: "What may the word \"deposits\" hide in 4:58?", a: "That commentators such as Ibn Kathir and al-Zamakhshari read the request as covering all trusts." }
+
+explore:
+  - title: Spot the choice
+    text: |
+      Pick any verse shown in this course and underline one English word that could have been chosen differently. Say what a different word would suggest. Do not invent Arabic.
+    answer: "A good answer names the word, the picture it gives, and says that only a fuller study could decide."
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the sentence "restore deposits to their owners". Circle "deposits". Write two lines: what picture it gives, and what a wider reading says (Ibn Kathir and al-Zamakhshari: all trusts). End with one limit of your own.

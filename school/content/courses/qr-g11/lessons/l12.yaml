@@ -1,0 +1,123 @@
+id: qr-g11.u3.l12
+unit: qr-g11.u3
+number: 12
+slug: where-jurists-differ
+title: "Relatives as witnesses"
+question: "Where do jurists differ?"
+outcome:
+  id: qr-g11.u3.o4
+  can: "say that jurists differ on relatives testifying for each other, and keep that question apart from the words of the verse"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: jurist, term: jurist, plain: "a scholar of Islamic law who works out rulings from the sources" }
+  - { id: discussed, term: discussed question, plain: "a matter on which scholars have given more than one answer" }
+sources: ["q:4:135", "w:tafsir-al-qurtubi"]
+
+steps:
+  - id: open
+    title: For or against?
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a fictional debate club, Yusra says, "The verse tells us to testify even against relatives. So it also settles whether a brother may testify for his brother." Bilal is not sure the two questions are the same.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is testifying against a relative the same question as testifying for one?
+        options:
+          - { id: no, text: "No. They are two questions, and words about one may not settle the other.", correct: true, feedback: "Keep that difference in mind as you read." }
+          - { id: yes, text: "Yes. Whatever holds against a relative holds for him in the same way.", feedback: "It sounds tidy. Think about whether a lean towards a relative pushes the same way in both cases." }
+          - { id: never, text: "Neither question can come up, since relatives are not witnesses.", feedback: "The verse speaks of witness that may be against relatives, so the case does come up." }
+        unsure: "Which way would a wish to protect a brother push in each case?"
+        hint: "Picture both cases side by side."
+
+  - id: read
+    title: The words and al-Qurtubi
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          The verse asks believers to be firm in justice as witnesses for Allah, even against themselves, parents or relatives, whether the case is of rich or poor, for Allah is nearer to both. They are told not to follow passion and lapse from truth; if they lapse or fall away, Allah knows what they do.
+        applies: |
+          The words speak of testimony that may count against those close to you.
+      - type: text
+        text: |
+          The commentator al-Qurtubi notes that jurists differ on a related question: whether relatives may testify for each other. This lesson does not say which answer is right, and does not say which school holds which view.
+      - type: gloss
+        term: jurist
+      - type: gloss
+        term: discussed
+      - type: more
+        title: al-Qurtubi's commentary
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          al-Qurtubi wrote a commentary on the Qur'an. On Qur'an 4:135 he records that jurists differ on whether relatives may testify for each other. The course reports only this, and no scholar has checked its reading.
+      - type: text
+        text: |
+          Keep three voices apart. The verse speaks. A commentator reports what jurists discuss. You, the reader, draw your own conclusions. If you move an answer from one voice to another, a discussed question can start to sound like a verse.
+
+          When scholars differ, an honest reader can still say what is shared and what is not. Here the shared ground shown to you is the verse itself. The difference concerns a further question, and this course leaves it open.
+      - type: example
+        title: A worked example
+        setup: "A fictional claim: \"Scholars all agree on relatives as witnesses.\""
+        moves:
+          - { label: Check the claim, text: "al-Qurtubi records a difference on testifying for each other." }
+          - { label: Keep apart, text: "The verse's own words speak of testimony against relatives." }
+          - { label: Say it fairly, text: "Testifying for relatives is discussed by jurists. A real case needs a qualified person." }
+      - type: safety
+        title: If home is not safe
+        text: |
+          If someone at home or close to you is hurting you or another person, tell a trusted adult straight away. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: try
+    title: Sort by where it comes from
+    minutes: 5
+    blocks:
+      - type: sort
+        id: voices
+        evidence: guided
+        prompt: Where does each sentence come from?
+        categories:
+          - { id: verse, label: The verse says this }
+          - { id: qurtubi, label: al-Qurtubi records this }
+          - { id: neither, label: Neither was shown to say this }
+        items:
+          - { id: a, text: "Justice holds even if the witness counts against parents.", category: verse, feedback: "These are the verse's own terms." }
+          - { id: b, text: "Jurists differ on relatives testifying for each other.", category: qurtubi, feedback: "This is what the lesson reports from his commentary." }
+          - { id: c, text: "A sister may never speak for her sister.", category: neither, feedback: "This picks one answer to a discussed question." }
+          - { id: d, text: "A witness is not to follow passion and lapse from truth.", category: verse, feedback: "The verse says this." }
+        hint: "Go through the verse first, then what was said about the commentator."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional student writes, "Qur'an 4:135 says that a father's word in support of his daughter must be refused." What is the best correction?
+        options:
+          - { id: fix, text: "The verse does not say that. Whether relatives may testify for each other is a question jurists differ on.", correct: true, feedback: "Yes. You keep the verse's words apart from a discussed question." }
+          - { id: accept, text: "The verse does not say that. It says a father's support must always be accepted.", feedback: "This swaps one unshown answer for another." }
+          - { id: drop, text: "The verse has nothing to say about parents, so the student should remove it.", feedback: "Parents are named, in testimony that may count against them." }
+        unsure: "Does the verse speak of testimony for a relative or against one?"
+        hint: "Check the direction of the testimony in the verse's words."
+        retry:
+          prompt: "A new example. A fictional leaflet says, \"All jurists agree that cousins may testify for one another.\" What is the best correction?"
+          options:
+            - { id: differ, text: "al-Qurtubi records that jurists differ on relatives testifying for each other, so the claim of full agreement needs support.", correct: true, feedback: "Yes. Ask the writer for a source, and do not replace it with a verdict of your own." }
+            - { id: ban, text: "All jurists agree that cousins may not.", feedback: "This is the same mistake turned round." }
+            - { id: verse, text: "The verse itself states that cousins may testify for one another.", feedback: "The verse does not say this." }
+
+recall:
+  - { id: qr-g11.u3.l12.r1, q: "What does al-Qurtubi say jurists differ on, in connection with Qur'an 4:135?", a: "Whether relatives may testify for each other." }
+  - { id: qr-g11.u3.l12.r2, q: "Which direction of testimony do the verse's words about relatives speak of?", a: "Testimony that may count against them." }
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes labelled "against a relative" and "for a relative". In each, write what this lesson showed and where it came from: the verse or al-Qurtubi. Leave a space for what you do not know, and name the kind of person you would ask.

@@ -1,0 +1,158 @@
+id: qr-g11.u7.l26
+unit: qr-g11.u7
+number: 26
+slug: two-judgements-two-views
+title: Two judgements, two views
+question: What did commentators say about the two judgements?
+outcome:
+  id: qr-g11.u7.o26
+  can: attribute the revelation and reasoning views of the two judgements to the commentators who report or prefer them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: revelation, term: revelation, plain: "guidance that Allah gives to a prophet" }
+  - { id: reasoning, term: independent reasoning, plain: "working out a judgement by careful thought" }
+  - { id: attribute, term: attribute, plain: "to say who holds or reports a view" }
+sources: ["q:21:78-79", "w:tafsir-al-tabari", "w:tafsir-al-kashshaf", "w:tafsir-al-razi", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: Who says so?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami writes, "Both of them ruled by revelation, and that is certain." His study partner Lina asks, "Who says so? Is that in the verses, or in a commentary?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Sami do with his sentence?
+        options:
+          - id: name
+            text: Say which commentator says it, and check whether others say something else.
+            correct: true
+            feedback: "Yes. Then readers can see that it is a view, and whose it is."
+          - id: louder
+            text: Keep it and add that everyone knows this.
+            feedback: "Saying that everyone knows it gives no reader a way to check."
+          - id: drop
+            text: Delete all talk of commentators and report only what Sami thinks.
+            feedback: "Sami may have a view. He still needs to say what others have said and where."
+        unsure: "The verses are short. Where else could such a statement come from?"
+        hint: "Ask what a reader would need to check the claim."
+
+  - id: read
+    title: What the commentators say
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:21:78-79"
+        teach: |
+          David and Solomon gave judgement about a field that people's sheep had browsed by night, and Allah was witness. Allah made Solomon understand the case and gave each of them judgement and knowledge. The hills and birds praised Him with David.
+      - type: text
+        text: |
+          The verses do not say how each man reached his judgement. Commentators discuss it.
+
+          *al-Zamakhshari*, a scholar of the Mutazili school, says both ruled by revelation, and Solomon's ruling replaced David's. He also records another view: that both used *independent reasoning*.
+
+          *al-Razi* prefers independent reasoning, since David heard Solomon out. *al-Qurtubi* says most hold it was reasoning, and records disagreement over whether David erred. *Ibn Kathir* says that a judge who reasons and errs is still rewarded once.
+
+          *al-Tabari* describes Solomon's arrangement: it restores the crop while the crop's owner benefits from the animals. He says it is not settled whether the crop was grain or vines, and that this does not matter.
+      - type: gloss
+        term: revelation
+      - type: gloss
+        term: reasoning
+      - type: gloss
+        term: attribute
+      - type: more
+        title: "Where al-Zamakhshari says this"
+        source: "w:tafsir-al-kashshaf"
+        text: "al-Zamakhshari, al-Kashshaf, on 21:78-79."
+      - type: more
+        title: "Where al-Razi says this"
+        source: "w:tafsir-al-razi"
+        text: "al-Razi, al-Tafsir al-Kabir, on 21:78-79."
+      - type: more
+        title: "Where al-Qurtubi says this"
+        source: "w:tafsir-al-qurtubi"
+        text: "al-Qurtubi, al-Jami li-Ahkam al-Quran, on 21:78-79."
+      - type: more
+        title: "Where Ibn Kathir says this"
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: "Ibn Kathir, Tafsir al-Quran al-Azim, on 21:78-79."
+      - type: more
+        title: "Where al-Tabari says this"
+        source: "w:tafsir-al-tabari"
+        text: "al-Tabari's commentary on 21:78-79."
+
+  - id: try
+    title: Match the voice
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A claim: \"David made a mistake.\""
+        moves:
+          - { label: Check, text: "The verses do not say this." }
+          - { label: Attribute, text: "al-Qurtubi records that there is disagreement over whether David erred." }
+          - { label: Better sentence, text: "Commentators disagree on whether David erred, as al-Qurtubi records." }
+      - type: sort
+        id: voices
+        evidence: guided
+        prompt: Put each statement with the commentator who says it.
+        categories:
+          - { id: zam, label: "al-Zamakhshari" }
+          - { id: razi, label: "al-Razi" }
+          - { id: ibn, label: "Ibn Kathir" }
+        items:
+          - { id: s1, text: "Both ruled by revelation, and the second ruling replaced the first.", category: zam, feedback: "This is al-Zamakhshari's view." }
+          - { id: s2, text: "Reasoning is more likely, because David listened to Solomon.", category: razi, feedback: "al-Razi prefers this." }
+          - { id: s3, text: "A judge who reasons and errs still receives one reward.", category: ibn, feedback: "Ibn Kathir says this." }
+        hint: "Ask who argued from David listening, and who spoke of reward."
+
+  - id: repair
+    title: No one is called foolish
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is a mistake to call either man foolish. The verses say both were given judgement and knowledge. Commentators who discuss an error speak with respect. Report what each says, and do not pick a winner for them.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up pupil writes, "The verses say both used reasoning, and al-Razi agrees." How should this be fixed?
+        options:
+          - id: fix
+            text: Say that al-Razi prefers reasoning, and that the verses themselves do not say how each judged.
+            correct: true
+            feedback: "Yes. The view keeps its owner, and the verses are not made to say it."
+          - id: flip
+            text: Say that the verses teach revelation instead, and remove al-Razi.
+            feedback: "That only swaps one claim about the verses for another. Neither is stated there."
+          - id: vague
+            text: Say that scholars agree on reasoning, so no names are needed.
+            feedback: "al-Zamakhshari gives a different account, so agreement cannot be claimed."
+        unsure: "Which part of the sentence belongs to the verses?"
+        hint: "Separate what the words state from what a reader concluded."
+        retry:
+          prompt: "Another one. A made-up note says, \"al-Tabari says the field was certainly vines.\" What is fair?"
+          options:
+            - { id: open, text: "al-Tabari says it is not settled whether it was grain or vines.", correct: true, feedback: "Yes. He also says this does not matter." }
+            - { id: grain, text: "al-Tabari says it was certainly grain.", feedback: "He does not settle it either way." }
+            - { id: verse, text: "The verses name vines, so no commentator is needed.", feedback: "The verses name a field, not a crop." }
+
+recall:
+  - { id: qr-g11.u7.l26.r1, q: "What view of the two judgements does al-Razi prefer, and why?", a: "Independent reasoning, since David heard Solomon out." }
+  - { id: qr-g11.u7.l26.r2, q: "What two things does al-Zamakhshari say or record?", a: "He says both ruled by revelation and Solomon's ruling replaced David's, and he records the view that both used independent reasoning." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make one card for each commentator. Write what each says in one sentence. Lay the cards under a slip that says "Verses", and do not move any of their words onto the slip.

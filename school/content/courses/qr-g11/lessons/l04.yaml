@@ -1,0 +1,159 @@
+id: qr-g11.u1.l4
+unit: qr-g11.u1
+number: 4
+slug: what-we-can-check
+title: What we can check
+question: What can this course check, and what can it not?
+outcome:
+  id: qr-g11.u1.o4
+  can: sort questions you can check from the page from questions that need scholarship
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: self-check, term: self-check, plain: "a test you can do yourself with what is in front of you" }
+  - { id: scholarly, term: scholarly question, plain: "a question that needs training, more sources and careful weighing" }
+  - { id: unsettled, term: unsettled, plain: "not decided by what you have been shown" }
+sources: ["q:16:90", "w:tafsir-al-qurtubi"]
+
+steps:
+  - id: open
+    title: A confident card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tamir has a card about 16:90. It says: "The word justice appears, so the verse settles every dispute over who owes what."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of the card can Tamir check right now from the verse?
+        options:
+          - { id: word, text: "Whether the word \"justice\" appears in the English shown.", correct: true, feedback: "Yes. You can look. The wider claim is another matter." }
+          - { id: all, text: "Whether the verse settles every dispute.", feedback: "Looking at the words cannot show that. It is a claim about how the verse applies." }
+          - { id: recite, text: "Whether someone's recitation of the verse is correct.", feedback: "This course has no recording and asks nobody to judge a recitation." }
+        unsure: "Ask which claim you can point at."
+        hint: "Separate the part about words from the part about what follows from them."
+
+  - id: read
+    title: Read 16:90
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:16:90"
+        teach_heading: What the verse says
+        teach: |
+          Allah commands justice and kindness, and giving to relatives. He forbids indecency, abomination and wickedness. He urges you so that you may take heed.
+        applies: |
+          The words are general. The verse does not decide a particular quarrel by itself.
+      - type: gloss
+        term: self-check
+      - type: gloss
+        term: scholarly
+      - type: gloss
+        term: unsettled
+      - type: text
+        text: |
+          You can check which words are in the English shown. You can check whether a note adds a word that is not there. You can check whether a note gives a commentator's name.
+
+          You cannot settle from this page what a particular word means in every case, or which definition of justice is best. al-Qurtubi collects rival definitions of justice and excellence for this verse and questions one attributed to Ibn Abbas. That shows the question is discussed. No scholar has checked this course.
+      - type: more
+        title: Where this comes from
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          Restated by an AI from al-Qurtubi's commentary. Unit 5 looks at his definitions more closely.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"16:90 mentions giving to relatives.\""
+        moves:
+          - { label: Kind, text: "Self-check: read the English." }
+          - { label: Result, text: "Yes, the English says \"giving to kinsfolk\"." }
+          - { label: Limit, text: "How much to give is not in these words." }
+
+  - id: try
+    title: Sort the questions
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: qr-g11-u1-four-voices
+      - type: sort
+        id: check
+        evidence: guided
+        prompt: Can you check it from this page, or does it need scholarship?
+        categories:
+          - { id: self, label: "I can check it from the page" }
+          - { id: more, label: "It needs more than this page" }
+        items:
+          - { id: i1, text: "Does the English of 16:90 use the word \"forbiddeth\"?", category: self, feedback: "Look at the English." }
+          - { id: i2, text: "Which definition of excellence is the strongest?", category: more, feedback: "Commentators differ. That needs reasons and study." }
+          - { id: i3, text: "Does a note give the commentator's name?", category: self, feedback: "You can see whether a name is there." }
+          - { id: i4, text: "Is a particular report about an event strong?", category: more, feedback: "Judging a report's strength needs training and sources this course does not give." }
+        hint: "Ask whether looking at the page is enough to answer."
+
+  - id: repair
+    title: Honest wording
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Self-checking has limits that are worth naming plainly. A page can show you words. It cannot show you that a report is strong or weak, or that one definition of a word is the best. For those, a reader needs other sources, training and careful weighing, and even then scholars may differ.
+
+          That is no reason to give up. A good reader does the checks available, says what they show, and marks the rest as open. For example, you can say that the English of 16:90 names justice, kindness and giving to kinsfolk. You can say that it names things forbidden. You cannot say from this alone how a particular disagreement between two people should be decided.
+
+          The same habit protects you from overclaiming. If a note sounds very sure, ask which part you could point to.
+      - type: choice
+        id: honest
+        evidence: guided
+        prompt: Which sentence is honest about a question you cannot settle?
+        options:
+          - { id: open, text: "\"This page does not settle it. I would need more sources and someone qualified.\"", correct: true, feedback: "Yes. It says what is open and what would help." }
+          - { id: guess, text: "\"It must mean what I first thought, since nothing says otherwise.\"", feedback: "Silence does not confirm a first guess." }
+          - { id: none, text: "\"Because I cannot settle it, the verse says nothing useful.\"", feedback: "The verse still says something clear, such as commanding justice." }
+        unsure: "Look for a sentence that keeps what is clear and admits what is open."
+        hint: "A fair sentence says what is known and what is not."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A friend in Harbourfield sends a note about 55:7-9: "These verses talk about a balance. I have proved that every scale in a shop is what is meant."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply is best?
+        options:
+          - { id: split, text: "Check first that the verses mention a balance. What it includes needs study, so say it is your reading.", correct: true, feedback: "Yes. One part is checkable and the other is a reading to be weighed." }
+          - { id: proved, text: "Good, the word balance proves the whole claim.", feedback: "A word shows the word is there. It does not show which things it covers." }
+          - { id: stop, text: "No one can say anything about these verses, so ignore them.", feedback: "Some things can be said plainly, such as that a balance is mentioned." }
+        reason:
+          prompt: What kind of claim is "every shop scale is meant"?
+          options:
+            - { id: reading, text: "A reading that goes further than the words and needs support.", correct: true, feedback: "Yes. It should be labelled and supported." }
+            - { id: word, text: "Something anyone can see by reading the word balance.", feedback: "The word is visible. The wider claim is not." }
+            - { id: verse, text: "A verse.", feedback: "It is a friend's sentence about the verses." }
+        unsure: "Which part of the note could you check yourself?"
+        hint: "Separate the word from the conclusion drawn from it."
+        retry:
+          prompt: "Another one. A blog says: \"The verse 4:135 uses the word 'witnesses', so it decides every court case.\" What is the fair reply?"
+          options:
+            - { id: split, text: "The word is there to check. Deciding every case goes beyond the words.", correct: true, feedback: "Yes. A word in a verse is not a full rule for every case." }
+            - { id: yes, text: "True, since a word in a verse settles all cases.", feedback: "A word does not settle every case by itself." }
+            - { id: drop, text: "The word cannot be checked at all.", feedback: "You can read the English and see the word." }
+
+recall:
+  - { id: qr-g11.u1.l4.r1, q: "Give one question about a verse you can check yourself.", a: "For example, whether a word or command appears in the English shown, or whether a note names its commentator." }
+  - { id: qr-g11.u1.l4.r2, q: "Why is \"Which definition of justice is best?\" not a self-check?", a: "Commentators give rival definitions, so it needs reasons, sources and study." }
+
+explore:
+  - title: A two-column list
+    text: |
+      Write three questions you have about a verse in this course. Mark each S if you can check it from the page and M if it needs more. Keep nothing personal in the list.
+    answer: "Good answers have at least one of each kind and give a reason for each mark."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: Check from the page, Needs more study. Place these: "Is the word justice in 16:90?" "Which definition is best?" "Is a report strong?" "Is a name given?" Then write one honest sentence about something you cannot settle.

@@ -1,0 +1,144 @@
+id: qr-g11.u8.l30
+unit: qr-g11.u8
+number: 30
+slug: support-and-objection
+title: Support and a second voice
+question: What supports it, and what would someone say against?
+outcome:
+  id: qr-g11.u8.o30
+  can: give reasons for a named reading and state a second reading fairly
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: support, term: support, plain: "a reason that makes a view more reasonable" }
+  - { id: objection, term: objection, plain: "what a fair person might say against a view" }
+sources: ["q:4:58", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari"]
+
+steps:
+  - id: open
+    title: A one-sided page
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kai defends a reading and writes, "Anyone who disagrees has not read the verse." His teacher for the made-up study club asks him to write the other side first.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might writing the other side help Kai?
+        options:
+          - id: test
+            text: It shows whether his reasons still stand when a fair objection is put to them.
+            correct: true
+            feedback: "Yes. A reason that has met an objection is easier to trust."
+          - id: polite
+            text: It is only good manners and does not change the argument.
+            feedback: "It can change the argument, for example by showing where a reason is weak."
+          - id: give
+            text: It means he must give up his reading.
+            feedback: "He may keep it after weighing the other view."
+        unsure: "What would Kai learn about his reasons?"
+        hint: "Think about what an objection asks of a reason."
+
+  - id: read
+    title: Two sides of one question
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach: |
+          Allah commands that trusts be returned to their owners, and that people who judge between others judge justly. The verse praises what Allah advises and says that He hears and sees.
+      - type: text
+        text: |
+          *al-Qurtubi* finds the verse most evidently general, covering officials and ordinary people. *al-Tabari* prefers that it addresses those in authority, about public funds, rights and fair judgement.
+
+          Here are reasons this course suggests; they are the course's own, not quoted from either man. For the general reading: the words name trusts and judging, and no office. For the reading about authority: judging between people, the second command, is often the work of someone trusted with power.
+
+          To weigh is not to pick the side you like. Ask: does the reason come from the words? Does it answer the objection, or only repeat the claim?
+      - type: gloss
+        term: support
+      - type: gloss
+        term: objection
+      - type: text
+        text: |
+          A reason you write yourself can be good. It only has to be labelled. If you write it under a commentator's name, a reader will think he said it, and that would be unfair to him.
+      - type: more
+        title: "Where al-Qurtubi says this"
+        source: "w:tafsir-al-qurtubi"
+        text: "al-Qurtubi, al-Jami li-Ahkam al-Quran, on 4:58."
+      - type: more
+        title: "Where al-Tabari says this"
+        source: "w:tafsir-al-tabari"
+        text: "al-Tabari's commentary on 4:58, volume 8, pages 492 to 493."
+
+  - id: try
+    title: Weigh the reasons
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Reading: al-Qurtubi finds the address general."
+        moves:
+          - { label: Support, text: "The verse names no office." }
+          - { label: Objection, text: "al-Tabari prefers those in authority, since judging between people is often their work." }
+          - { label: Reply, text: "Anyone may be handed a trust, so the first command reaches widely." }
+      - type: sort
+        id: kind
+        evidence: guided
+        prompt: "The reading is: al-Qurtubi finds the address general. Sort each line."
+        categories:
+          - { id: sup, label: "Supports it from the words" }
+          - { id: obj, label: "Objects to it" }
+          - { id: rep, label: "Only repeats it" }
+        items:
+          - { id: k1, text: "The command about trusts names no office.", category: sup, feedback: "It points to what the words contain and leave out." }
+          - { id: k2, text: "Judging between people usually falls to someone with power.", category: obj, feedback: "This favours a narrower address." }
+          - { id: k3, text: "The verse is general because it is meant for everybody.", category: rep, feedback: "It says the same thing again in other words." }
+        hint: "Ask whether a line adds something new that a reader could check."
+
+  - id: repair
+    title: State the other side fairly
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Give the second reading its best point, in words its holder could accept. Do not make it sound silly. Say who holds it. If you cannot give its reason from your sources, say that you are offering a reason of your own.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up pupil defends al-Tabari's preference. Which is the fairest second view to add?
+        options:
+          - id: qur
+            text: al-Qurtubi finds the address general, covering officials and ordinary people.
+            correct: true
+            feedback: "Yes. It is named and stated at full strength."
+          - id: straw
+            text: Some people think the verse means nothing for anyone in charge.
+            feedback: "No source shown here says that, and it is not what al-Qurtubi holds."
+          - id: same
+            text: al-Tabari also says that the matter concerns rights.
+            feedback: "That is more of the same side, not a second view."
+        unsure: "Which option gives a different named reading?"
+        hint: "A second view should differ, be real and be stated as strongly as its holder would."
+        retry:
+          prompt: "Another one. Which reply to an objection really answers it?"
+          options:
+            - { id: answer, text: "You say judges hold power, but the first command reaches anyone holding a trust.", correct: true, feedback: "Yes. It meets the objection with a point from the words." }
+            - { id: louder, text: "My reading is clearly right, whatever you say.", feedback: "It gives no reason at all." }
+            - { id: person, text: "People who object have probably not studied enough.", feedback: "It talks about the person, not the reason." }
+
+recall:
+  - { id: qr-g11.u8.l30.r1, q: "What is a fair way to state a second reading?", a: "Name who holds it and give its best point, in words they could accept." }
+  - { id: qr-g11.u8.l30.r2, q: "How do you tell a reason from a repetition?", a: "A reason adds something a reader can check; a repetition says the claim again." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into three: Support, Objection, Reply. Write two lines of support, one objection from a named commentator and one reply. Mark any reason that is your own.

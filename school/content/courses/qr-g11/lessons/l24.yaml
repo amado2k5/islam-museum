@@ -1,0 +1,198 @@
+id: qr-g11.u6.l24
+unit: qr-g11.u6
+number: 24
+slug: how-far-can-it-stretch
+title: How far can it stretch?
+question: How far can a measure stretch?
+outcome:
+  id: qr-g11.u6.o4
+  can: label an application beyond weighing as an inference and state what the verses themselves name
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: inference
+  term: inference
+  plain: a conclusion you draw from something, which the words do not state
+- id: apply
+  term: apply
+  plain: to carry a text's point to a new case
+sources:
+- q:83:1-3
+steps:
+- id: open
+  title: The group score
+  minutes: 3
+  blocks:
+  - type: story
+    text: A made-up pupil, Kareem, counts every point of his own quiz answers in full but rounds down the points
+      of others when he marks them. He says the verses on short measure are about shops, not scores.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Is Kareem's case the same as the one the verses name?
+    options:
+    - id: near
+      text: It is like it, but it is not named; linking them is an inference.
+      correct: true
+      feedback: A careful first view. See how to say it.
+    - id: same
+      text: It is exactly named, because any unfairness is short measure.
+      feedback: The verses name measure and weight. Scores are not named.
+    - id: none
+      text: It has no link at all, since no scale is used.
+      feedback: 'There is a pattern to notice: full for oneself, short for others.'
+    unsure: Which words do the verses use, and what is like them?
+    hint: Separate what is named from what is similar.
+- id: read
+  title: Name, then infer
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:83:1-3
+    teach_heading: What is named
+    teach: 'The verses name measuring and weighing: full when taking, loss when giving. They do not name scores,
+      time, praise or credit.'
+    applies: A reader may carry the pattern further. That step is the reader's own reasoning.
+  - type: gloss
+    term: inference
+  - type: gloss
+    term: apply
+  - type: text
+    text: 'Carrying this warning beyond weighing is an inference. An inference can be sensible, but it must be said
+      as one.
+
+
+      A useful form is: "The verses say..." and then "I infer...", and after that "The limit is...". The first part
+      keeps the words. The second shows your step. The third says where your comparison may break, for example because
+      a score is not a measure of goods.'
+  - type: example
+    title: A worked example
+    setup: A pupil counts her own help on a project in full and a teammate's help as small.
+    moves:
+    - label: The verses say
+      text: Full when taking, short when giving, in measure and weight.
+    - label: I infer
+      text: Counting my own work in full and another's short has a similar pattern.
+    - label: The limit
+      text: The verses do not name credit for work, and help is not easy to measure.
+- id: try
+  title: Named or inferred?
+  minutes: 4
+  blocks:
+  - type: text
+    text: An inference is stronger when the new case shares the pattern that the words name. Here the pattern is
+      wanting full for yourself while giving short to others. It is weaker when the new case only feels unfair and
+      has no taking and giving in it at all. Say which parts match and which do not.
+  - type: sort
+    id: named
+    evidence: guided
+    prompt: Sort each statement.
+    categories:
+    - id: named
+      label: Named by the verses
+    - id: infer
+      label: An inference
+    items:
+    - id: i1
+      text: Giving short when weighing for others is warned.
+      category: named
+      feedback: Weighing is named.
+    - id: i2
+      text: Rounding down a rival's score is warned too.
+      category: infer
+      feedback: Scores are not named.
+    - id: i3
+      text: Taking a full measure for yourself while giving short is warned.
+      category: named
+      feedback: Both halves are named.
+    - id: i4
+      text: Praising your friends more than others is a kind of short measure.
+      category: infer
+      feedback: Praise is not named. This may be a stretched comparison.
+    hint: Ask whether the words measure or weigh cover the case.
+- id: repair
+  title: Put the label on
+  minutes: 3
+  blocks:
+  - type: text
+    text: Writing "I infer" does not make a comparison correct. It makes it honest, because a reader can now question
+      your step without thinking they are questioning the verses. Name one thing that could make your comparison
+      fail.
+  - type: choice
+    id: label
+    evidence: guided
+    prompt: Which sentence repairs Kareem's claim "The verses are only about shops"?
+    options:
+    - id: fair
+      text: '"They name measure and weight; I infer that my marking has a similar pattern, though it is not named."'
+      correct: true
+      feedback: Yes. It says what is named, what is inferred and the gap.
+    - id: cover
+      text: '"They name marking too, since any unfairness is a short measure."'
+      feedback: Marking is not named.
+    - id: shut
+      text: '"Nothing outside a shop can be compared with them."'
+      feedback: A comparison can be made if it is labelled.
+    unsure: What does each sentence claim the verses say?
+    hint: Look for the sentence that keeps words and reasoning apart.
+- id: transfer
+  title: A new case
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A made-up club leader gives her own team long turns and short ones to the other team. A note says the
+      verses forbid this. What is the best edit?
+    options:
+    - id: infer
+      text: '"I infer a similar pattern here; the verses name measure and weight, not turns."'
+      correct: true
+      feedback: Yes. It labels the inference and states the limit.
+    - id: name
+      text: '"The verses name turns at games, so this is certain."'
+      feedback: Turns are not named.
+    - id: remove
+      text: '"The verses can never be mentioned for anything but grain."'
+      feedback: Grain is not named either, and comparisons can be labelled.
+    unsure: Does the edit say which part is the writer's own step?
+    hint: Ask what the verses say and what the writer adds.
+    reason:
+      prompt: Why?
+      options:
+      - id: honest
+        text: It tells the reader which part is reasoning and which is text.
+        correct: true
+        feedback: Right.
+      - id: safe
+        text: It refuses to say anything.
+        feedback: It does say something, and labels it.
+    retry:
+      prompt: 'A note says: "The verses condemn those who keep others waiting." What is the best edit?'
+      options:
+      - id: mine
+        text: '"I infer a likeness if someone wants prompt service but delays others; time is not named."'
+        correct: true
+        feedback: Yes.
+      - id: keep
+        text: '"Keep it, since waiting is a loss."'
+        feedback: Waiting may be a loss, but it is not named as measure or weight.
+      - id: all
+        text: '"The verses condemn every delay."'
+        feedback: That is far wider than the words.
+recall:
+- id: qr-g11.u6.l24.r1
+  q: What two things do 83:1-3 name?
+  a: 'Measuring and weighing: full when taking, short when giving.'
+- id: qr-g11.u6.l24.r2
+  q: How should an application beyond weighing be written?
+  a: As "I infer", with its limit.
+paper:
+  title: Without a screen
+  text: Write one case from an imaginary school. Under it write three lines starting "The verses say", "I infer"
+    and "The limit is".

@@ -1,0 +1,161 @@
+id: qr-g11.u2.l8
+unit: qr-g11.u2
+number: 8
+slug: does-the-occasion-limit
+title: Does the occasion set the limit
+question: Does the occasion limit the meaning?
+outcome:
+  id: qr-g11.u2.o4
+  can: defend a view about how wide 4:58 reaches and name a limit of that view
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: occasion, term: occasion, plain: "an event that reports connect with a verse" }
+  - { id: defend, term: defend, plain: "give reasons for a view" }
+  - { id: limitation, term: limitation, plain: "what your view or evidence cannot show" }
+sources: ["q:4:58", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari"]
+
+steps:
+  - id: open
+    title: One event, how far
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kareem has read the reports about the key. He says, "So the verse was about one key, and that is where it stops."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Kareem's conclusion need that he has not shown?
+        options:
+          - { id: step, text: "A reason why an occasion would set the outer limit of the words.", correct: true, feedback: "Yes. Linking a verse to an event is not the same as saying it reaches no further." }
+          - { id: longer, text: "A longer version of the story.", feedback: "More detail would not show how far the words reach." }
+          - { id: none, text: "Nothing more, because events always fix meanings.", feedback: "That is the very thing that needs showing." }
+        unsure: "Separate two claims: what happened, and how far the words reach."
+        hint: "Ask whether an event being connected with a sentence tells you everything the sentence covers."
+
+  - id: read
+    title: The words and the occasion
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: The wording
+        teach: |
+          The verse commands you to give deposits back to their owners and, if you judge between people, to judge justly. Its words are not tied to one key or one person.
+        applies: |
+          The wording is wider than any one event. How wide it reaches is a matter of reading.
+      - type: gloss
+        term: occasion
+      - type: gloss
+        term: defend
+      - type: gloss
+        term: limitation
+      - type: text
+        text: |
+          The reports about the key differ. And an occasion does not by itself settle how wide the address is. al-Qurtubi finds the verse most evidently general. al-Tabari prefers those in authority. Both readers go beyond a single event, but to different widths.
+
+          To defend a view, state it, give a reason, and name what it cannot show.
+      - type: more
+        title: The two names
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          al-Qurtubi: most evidently general. Restated by an AI; no scholar has checked it.
+      - type: more
+        title: al-Tabari
+        source: "w:tafsir-al-tabari"
+        text: |
+          al-Tabari prefers those in authority.
+      - type: example
+        title: A worked example
+        setup: "A defence of the general view:"
+        moves:
+          - { label: View, text: "The verse reaches everyone holding a trust." }
+          - { label: Reason, text: "The wording names no group, and al-Qurtubi finds it most evidently general." }
+          - { label: Limit, text: "al-Tabari reads it more narrowly, and I cannot settle that here." }
+
+  - id: try
+    title: Find the limit
+    minutes: 4
+    blocks:
+      - type: choice
+        id: limit
+        evidence: guided
+        prompt: Which limitation fits the defence in the worked example?
+        options:
+          - { id: tab, text: "al-Tabari prefers a narrower reading, and this short study cannot decide between them.", correct: true, feedback: "Yes. It names a real point against and admits it is open." }
+          - { id: none, text: "There is no limit, because the view has a commentator behind it.", feedback: "Support from one scholar does not remove the other reading." }
+          - { id: vague, text: "Some things are hard to know.", feedback: "Too vague. Name what exactly this view cannot show." }
+        unsure: "What could a fair opponent say?"
+        hint: "A good limit is specific. What would someone who disagrees point to?"
+
+  - id: repair
+    title: Keep report and rule apart
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Think of two separate claims. The first is that reports connect the verse with a key. The second is that the verse reaches no further than that key. Showing the first does not show the second. The second needs its own reason.
+
+          You can defend either a general or a narrower reading. What makes the defence fair is that it rests on a reason, such as the wording or a named commentator, and that it admits what it does not settle. A limitation might be that another commentator reads it differently, or that this short study has not weighed the reports.
+
+          A limitation is not an apology. It tells your reader how far to trust you. It also keeps the verse's own words from being replaced by your summary of them.
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: How should Kareem rewrite his sentence?
+        options:
+          - { id: fair, text: "\"Reports connect the verse with a key, but that alone does not show how wide its words reach.\"", correct: true, feedback: "Yes. It keeps the report and drops the unsupported limit." }
+          - { id: erase, text: "\"The reports are irrelevant and should never be mentioned.\"", feedback: "They can be reported as accounts. The mistake was treating them as the limit." }
+          - { id: same, text: "\"The verse was about one key, so it stops there for certain.\"", feedback: "Nothing shown proves that limit." }
+        unsure: "What does the report add, and what does it not add?"
+        hint: "Keep the event, and ask whether it can set a boundary on its own."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Elmstead, a saying on a wall was first written after a quarrel about a shared garden. A resident says, "It only ever applies to gardens."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answers fairly defend a view and name its limit?
+        multiple_ok: true
+        options:
+          - { id: wide, text: "Its wording may reach further than gardens; I cannot be sure how far from the story alone.", correct: true, feedback: "Yes. It gives a view and states what the story cannot settle." }
+          - { id: narrow, text: "It may be meant for gardens, since that was the occasion, though the story alone does not prove it stops there.", correct: true, feedback: "Yes. A narrower view can also be defended if its limit is named." }
+          - { id: sure, text: "It certainly applies to everything, so no limit is needed.", feedback: "A certain claim with no limit goes beyond the story." }
+          - { id: skip, text: "Because there was an event, no one may say anything about it.", feedback: "You can discuss it and name what stays open." }
+        reason:
+          prompt: What makes a defence honest?
+          options:
+            - { id: both, text: "It gives a reason and says what remains open.", correct: true, feedback: "Yes." }
+            - { id: loud, text: "It sounds confident.", feedback: "Confidence is not a reason." }
+            - { id: long, text: "It is very long.", feedback: "Length does not make a defence honest." }
+        unsure: "Look for a view that does not claim more than the story shows."
+        hint: "Check each answer for two things: a view and something it leaves open."
+        retry:
+          prompt: "Another one. A rule in a fictional club was written after a lost ball. Which reply is fair?"
+          options:
+            - { id: fair, text: "The words may cover more than balls, but I would check how the club reads them.", correct: true, feedback: "Yes. A view plus a limit." }
+            - { id: only, text: "Balls only, with certainty, because that started it.", feedback: "The start of a rule does not by itself fix its reach." }
+            - { id: all, text: "Everything, with certainty, because rules are always general.", feedback: "No reason shows that all rules reach everything." }
+
+recall:
+  - { id: qr-g11.u2.l8.r1, q: "Why does an occasion not settle how wide 4:58 reaches?", a: "The reports differ, and an event connected with a verse does not by itself show the limit of its words." }
+  - { id: qr-g11.u2.l8.r2, q: "What two parts does a fair defence need?", a: "A reason for the view, and a named limitation." }
+
+explore:
+  - title: Defend the other side
+    text: |
+      Write a defence of the narrower reading in three lines: view, reason, limit. Keep it respectful.
+    answer: "View: those in authority are meant. Reason: al-Tabari prefers this. Limit: al-Qurtubi finds it general, and the verse names no group."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page in three: View, Reason, Limit. Fill it for the general reading of 4:58, then once more for al-Tabari's. Circle any sentence that claims more than its reason supports.

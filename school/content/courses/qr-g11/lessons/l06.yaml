@@ -1,0 +1,177 @@
+id: qr-g11.u2.l6
+unit: qr-g11.u2
+number: 6
+slug: who-is-addressed
+title: Who is being addressed
+question: Who is being addressed?
+outcome:
+  id: qr-g11.u2.o2
+  can: compare two readings of who 4:58 addresses and say what each claims
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: address, term: address, plain: "the people a sentence is spoken to" }
+  - { id: authority, term: those in authority, plain: "people entrusted with deciding for others" }
+  - { id: general, term: general, plain: "meant for people widely, not one group" }
+sources: ["q:4:58", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-al-kashshaf", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: Two answers in one room
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two students in the fictional town of Elmstead disagree. Rami says the verse speaks to people who hold office. Lina says it speaks to anyone who has been trusted with something.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help most to weigh the two?
+        options:
+          - { id: read, text: "Read the verse's words, then ask who has read it which way and why.", correct: true, feedback: "Yes. Readings are weighed against the words and by their reasons." }
+          - { id: vote, text: "Take a vote in the class.", feedback: "A vote shows opinions. It does not weigh a reading." }
+          - { id: loud, text: "Choose the student who sounds more sure.", feedback: "Sureness is not evidence." }
+        unsure: "Where would you look first: at the words or at the speakers?"
+        hint: "Ask what each student would have to show."
+
+  - id: read
+    title: Two readings
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: The words
+        teach: |
+          The verse commands you to give deposits back to their owners and, if you judge between people, to judge justly. It says "you" without naming a group.
+      - type: gloss
+        term: address
+      - type: gloss
+        term: authority
+      - type: gloss
+        term: general
+      - type: compare
+        title: Two readings of the address
+        columns: [al-Tabari, al-Qurtubi]
+        rows:
+          - { label: "Who is addressed", cells: ["He prefers those in authority.", "He finds it most evidently general."] }
+          - { label: "What it covers", cells: ["Public money, rights and fair judgement.", "Officials and ordinary people."] }
+      - type: text
+        text: |
+          Ibn Kathir and al-Zamakhshari, a scholar of the Mutazili school, also take it as all trusts, for everyone. al-Zamakhshari records the view that officials are meant as well.
+
+          So there are named readings on both sides. This course gives no verdict between them.
+      - type: more
+        title: al-Tabari
+        source: "w:tafsir-al-tabari"
+        text: |
+          He reports several views before preferring this one (volume 8, pages 492 to 493). Restated by an AI; no scholar has checked it.
+      - type: more
+        title: al-Qurtubi
+        source: "w:tafsir-al-qurtubi"
+        text: |
+          He finds the verse most evidently general.
+      - type: more
+        title: al-Zamakhshari
+        source: "w:tafsir-al-kashshaf"
+        text: |
+          All trusts, for everyone; the officials view is also recorded.
+      - type: more
+        title: Ibn Kathir
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: |
+          All trusts, for everyone.
+      - type: example
+        title: A worked example
+        setup: "A fair sentence about the two readings:"
+        moves:
+          - { label: One reading, text: "al-Tabari prefers that those in authority are meant." }
+          - { label: Other reading, text: "al-Qurtubi finds it most evidently general." }
+          - { label: Both keep, text: "Trusts are to be returned and judging is to be just." }
+
+  - id: try
+    title: Match claim and reading
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: qr-g11-u2-two-readings
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which reading fits each sentence?
+        categories:
+          - { id: narrow, label: "al-Tabari's preference" }
+          - { id: wide, label: "al-Qurtubi's finding" }
+        items:
+          - { id: i1, text: "The verse speaks chiefly to those in authority.", category: narrow, feedback: "This is al-Tabari's preference." }
+          - { id: i2, text: "The verse is for officials and ordinary people alike.", category: wide, feedback: "This is al-Qurtubi's general reading." }
+          - { id: i3, text: "Public money and public rights are central.", category: narrow, feedback: "al-Tabari's preference names public funds and rights." }
+        hint: "Ask which reading is about office and which reaches everyone."
+
+  - id: repair
+    title: Avoid a false choice
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Comparing two readings means setting out each fairly before asking anything about them. First say what each claims. Then say what kind of support each has: here, al-Tabari reports several views and prefers one, and al-Qurtubi finds the general reading most evident. Finally, say what both keep.
+
+          A common slip is to treat the two as total opposites. A wide address takes in the narrow one: people in authority are people too. The real difference is about whom the verse chiefly speaks to, and how far its reach goes.
+
+          Notice also what the comparison does not do. It does not tell you which commentator is correct, and it does not give a ruling for any person's situation. It tells you how two scholars read the same words. If you prefer one, say so as your view, give your reason, and name the reading you set aside. Then your reader can weigh both for herself.
+      - type: choice
+        id: false
+        evidence: guided
+        prompt: "Someone says, \"A wide reading means officials are not addressed.\" What is wrong?"
+        options:
+          - { id: inc, text: "A general address still includes officials, who are among the people.", correct: true, feedback: "Yes. A wide reading includes the narrow group." }
+          - { id: right, text: "Nothing is wrong, since wide and narrow cannot overlap.", feedback: "A wide address can contain a narrower group." }
+          - { id: none, text: "A wide reading includes no one in particular, so it asks nothing.", feedback: "Including many people does not empty the request." }
+        unsure: "Think of a group inside a larger group."
+        hint: "Is a smaller group inside a larger one or outside it?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A student writes about another verse: "A commentator says it is meant for leaders. Another says it is meant for everyone."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the fairest comparison?
+        options:
+          - { id: both, text: "State both, name each commentator, and check what each includes.", correct: true, feedback: "Yes. Comparing needs both claims set out with their owners." }
+          - { id: pick, text: "State the one you like and leave the other out.", feedback: "Leaving a reading out hides a disagreement." }
+          - { id: blend, text: "Say both mean the same and stop.", feedback: "One addresses leaders and one everyone; that is a difference." }
+        reason:
+          prompt: Why name each commentator?
+          options:
+            - { id: own, text: "So a reader can see that each is a reading with an owner.", correct: true, feedback: "Yes." }
+            - { id: sum, text: "So that the number of names decides which is right.", feedback: "Counting names does not decide." }
+            - { id: style, text: "So the answer looks longer.", feedback: "Length is not the point." }
+        unsure: "What would a reader need in order to check your comparison?"
+        hint: "Think about what makes a comparison checkable."
+        retry:
+          prompt: "Another one. A summary of 4:58 reads: \"Scholars agree it is only for rulers.\" What is a fair correction?"
+          options:
+            - { id: differ, text: "al-Tabari prefers those in authority, but al-Qurtubi and others read it more widely.", correct: true, feedback: "Yes. It reports the disagreement." }
+            - { id: agree, text: "The summary is fine, as al-Tabari speaks for all.", feedback: "One writer's preference is not agreement." }
+            - { id: none, text: "No commentator has anything to say about who is addressed.", feedback: "Several do, and they differ." }
+
+recall:
+  - { id: qr-g11.u2.l6.r1, q: "Whom does al-Tabari prefer to be addressed in 4:58?", a: "Those in authority, about public funds, rights and fair judgement." }
+  - { id: qr-g11.u2.l6.r2, q: "What does al-Qurtubi find?", a: "That the verse is most evidently general, covering officials and ordinary people." }
+
+explore:
+  - title: A question for your chart
+    text: |
+      Which words in the verse would you point to for each reading? Say where the words end and your reasoning begins.
+    answer: "A good answer notes that the verse says \"you\" with no group named, and that the rest is reasoning."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed al-Tabari and al-Qurtubi. Write who each thinks is addressed and one example. Underline what both keep the same.

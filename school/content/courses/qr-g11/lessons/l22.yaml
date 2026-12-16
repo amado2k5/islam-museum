@@ -1,0 +1,207 @@
+id: qr-g11.u6.l22
+unit: qr-g11.u6
+number: 22
+slug: reports-about-the-measure
+title: Reports about the measure
+question: What do context reports add?
+outcome:
+  id: qr-g11.u6.o2
+  can: report what context accounts say about Qur'an 83:1-3, with their differences and what they do not settle
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: context
+  term: context report
+  plain: what a commentator relates about the occasion or setting of verses
+- id: makkan
+  term: Makkan or Madinan
+  plain: whether a surah was sent down before or after the move to Madinah
+sources:
+- q:83:1-3
+- w:tafsir-al-qurtubi
+- w:tafsir-ibn-kathir-arabic
+steps:
+- id: open
+  title: A report in a margin
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Salma, a made-up student, finds a note that the people of Madinah measured badly. She writes: "So the
+      verses are only about that town."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What can a report about a town add to a verse?
+    options:
+    - id: set
+      text: A setting in which the words may be pictured, without by itself limiting them.
+      correct: true
+      feedback: A reasonable guess. The lesson tests it.
+    - id: lim
+      text: It limits the verses to that town for ever.
+      feedback: A setting is not by itself a limit. Look at the words.
+    - id: replace
+      text: It replaces the words, so the verse need not be read.
+      feedback: The words stay. A report adds to them.
+    unsure: Do the verses name a place?
+    hint: Ask what the words say and what the story says.
+- id: read
+  title: Reports and a dispute
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:83:1-3
+    teach_heading: What the words name
+    teach: The verses warn those who take full measure and give short. They name no town and no person.
+  - type: gloss
+    term: context
+  - type: gloss
+    term: makkan
+  - type: text
+    text: 'A report from Ibn Abbas says that the people of Madinah measured badly.
+
+
+      **al-Qurtubi** relates a report from Abu Hurayrah about a man who had two measures.
+
+
+      Whether this surah is Makkan or Madinan is disputed. So a reader should not say that the occasion is settled.
+      This lesson does not judge the strength of either report.'
+  - type: more
+    title: al-Qurtubi
+    text: al-Qurtubi (died 671 AH) relates the report about the man with two measures. An AI helper read parts of
+      his entry; no scholar has checked them.
+    source: w:tafsir-al-qurtubi
+  - type: more
+    title: Another commentary
+    text: Ibn Kathir (died 774 AH) also wrote on these verses.
+    source: w:tafsir-ibn-kathir-arabic
+  - type: example
+    title: A worked example
+    setup: 'A note says: "It is certain: these verses came down about one man with two measures."'
+    moves:
+    - label: The report
+      text: al-Qurtubi relates a report about such a man.
+    - label: The overreach
+      text: '"Certain" and "came down about" claim more than a report here shows.'
+    - label: Better note
+      text: '"al-Qurtubi relates a report about a man with two measures; the surah''s place is disputed."'
+- id: try
+  title: Words or report?
+  minutes: 4
+  blocks:
+  - type: text
+    text: Why does it matter where a statement comes from? A verse's words and a report are different kinds of thing.
+      A reader can see the words in front of them. A report has passed through people, and its strength is a question
+      this lesson does not judge. Keeping the two apart lets another reader check your note.
+  - type: sort
+    id: source
+    evidence: guided
+    prompt: Sort each statement by where it comes from.
+    categories:
+    - id: verse
+      label: The verses' words
+    - id: report
+      label: A context report
+    items:
+    - id: i1
+      text: Some people ask for full measure when they take.
+      category: verse
+      feedback: This is in the verses.
+    - id: i2
+      text: The people of Madinah measured badly.
+      category: report
+      feedback: This is in a report from Ibn Abbas.
+    - id: i3
+      text: A man had two measures.
+      category: report
+      feedback: al-Qurtubi relates this from Abu Hurayrah.
+    - id: i4
+      text: Those who give short when measuring are warned.
+      category: verse
+      feedback: This is in the verses.
+    hint: 'Ask of each: does it name a town or a man? Do the verses name one?'
+- id: repair
+  title: Salma's note
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A report may offer a picture of a setting: a town where measuring went wrong, or a man with two measures.
+      Neither picture, as reported here, says that the warning stops with that town or that man. The words themselves
+      name no one.'
+  - type: choice
+    id: salma
+    evidence: guided
+    prompt: What is the best repair of Salma's sentence?
+    options:
+    - id: add
+      text: '"A report speaks of people in Madinah; the verses themselves name no town."'
+      correct: true
+      feedback: Yes. It reports the context and keeps the words.
+    - id: drop
+      text: '"The report must be false, because the surah''s place is disputed."'
+      feedback: A dispute about place does not show a report is false.
+    - id: only
+      text: '"The verses apply only to people of Madinah."'
+      feedback: The verses name no town.
+    unsure: Which part of her sentence comes from the report, and which did she add?
+    hint: Look for the word "only".
+- id: transfer
+  title: Two accounts
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'A made-up saying has two accounts of where it began: a harbour and a village. Which statement is fair?'
+    options:
+    - id: differ
+      text: '"Accounts differ on where it began; the saying itself names neither."'
+      correct: true
+      feedback: Yes. It reports the difference and the words.
+    - id: harbour
+      text: '"It began at the harbour, because that account is told first."'
+      feedback: Order of telling does not settle it.
+    - id: none
+      text: '"It began nowhere, since the accounts differ."'
+      feedback: A difference does not show that both are false.
+    unsure: What would be true even if you cannot choose between them?
+    hint: Say what each source does and what neither settles.
+    reason:
+      prompt: Why?
+      options:
+      - id: 'true'
+        text: It reports only what is shown and leaves the open point open.
+        correct: true
+        feedback: Right.
+      - id: nice
+        text: It avoids any names, which is always best.
+        feedback: Naming sources is good; here the point is what is settled.
+    retry:
+      prompt: 'Two made-up notes: one says a rule was made for one shop, another for a whole market. The rule names
+        no shop. What is fair?'
+      options:
+      - id: open
+        text: '"The notes differ, and the rule''s words do not settle it."'
+        correct: true
+        feedback: Yes.
+      - id: shop
+        text: '"The rule is for one shop, since that is the narrower note."'
+        feedback: Narrower does not mean correct.
+      - id: add
+        text: '"The rule names both the shop and the market."'
+        feedback: The rule names neither.
+recall:
+- id: qr-g11.u6.l22.r1
+  q: What does the report from Ibn Abbas say?
+  a: That the people of Madinah measured badly.
+- id: qr-g11.u6.l22.r2
+  q: What is disputed about the surah?
+  a: Whether it is Makkan or Madinan.
+paper:
+  title: Without a screen
+  text: 'Write two columns, "The verses say" and "Reports say". Add one line at the bottom: what is disputed.'

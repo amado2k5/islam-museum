@@ -1,0 +1,209 @@
+id: qr-g11.u5.l19
+unit: qr-g11.u5
+number: 19
+slug: many-definitions-on-one-page
+title: Many definitions on one page
+question: Why do definitions differ?
+outcome:
+  id: qr-g11.u5.o3
+  can: say what al-Qurtubi does with rival definitions, and mark what the lesson does not know about why they differ
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: rival
+  term: rival definitions
+  plain: different accounts of a word that are set side by side
+- id: attributed
+  term: attributed
+  plain: said to come from a person, which is not the same as checked
+sources:
+- q:16:90
+- w:tafsir-al-qurtubi
+steps:
+- id: open
+  title: The long page
+  minutes: 3
+  blocks:
+  - type: story
+    text: Imani, a made-up student, opens a commentary expecting one meaning for each word. Instead she finds several
+      accounts of justice and excellence, one after another. She wonders if the commentator has lost his way.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might a commentator set down several accounts?
+    options:
+    - id: show
+      text: To show readers the accounts that exist, and to weigh them.
+      correct: true
+      feedback: A reasonable guess. The lesson looks at what al-Qurtubi does.
+    - id: lost
+      text: Because he could not tell that they were different.
+      feedback: It is too quick to think so. Collecting can be a method.
+    - id: any
+      text: To show that a word can mean anything at all.
+      feedback: Listing several accounts does not show that every account would do.
+    unsure: What could a list of accounts be useful for?
+    hint: Think of what a careful reader does before deciding.
+- id: read
+  title: What al-Qurtubi does
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:16:90
+    teach_heading: The same short words
+    teach: The verse names justice and kindness in few words. Here we ask how one commentator handles the different
+      accounts of them.
+  - type: text
+    text: '**al-Qurtubi** collects rival definitions of the words in this verse. He also questions one definition
+      that is attributed to Ibn Abbas.
+
+
+      So he does two things: he gathers, and he tests. Gathering an account is not the same as accepting it. A name
+      attached to a definition does not end the discussion.'
+  - type: gloss
+    term: rival
+  - type: gloss
+    term: attributed
+  - type: text
+    text: 'What this lesson does not report: which definition he questions, or his argument. Without reading that,
+      we should not guess.
+
+
+      The course''s own suggestion, not al-Qurtubi''s: the verse''s words are short and general, so there is room
+      for readers to explain them in more than one way. Treat this as an idea to test, not as a finding.'
+  - type: more
+    title: Where this comes from
+    text: al-Qurtubi (died 671 AH), in his commentary on 16:90. An AI helper read parts of it in Arabic; no scholar
+      has checked the restatement. Ibn Abbas was a Companion who is often cited on the meaning of verses.
+    source: w:tafsir-al-qurtubi
+  - type: example
+    title: A worked example
+    setup: 'A note says: "Ibn Abbas is named, so this definition is certain."'
+    moves:
+    - label: What is true
+      text: A definition can be attributed to Ibn Abbas.
+    - label: What does not follow
+      text: al-Qurtubi questions one such definition, so a name alone does not settle it.
+    - label: Better note
+      text: '"This definition is attributed to Ibn Abbas; al-Qurtubi questions one that is." Then check which.'
+- id: try
+  title: Sort what we know
+  minutes: 4
+  blocks:
+  - type: text
+    text: A commentator who sets accounts side by side gives the reader something to examine. You can see that more
+      than one account exists, and you can ask who each comes from. That is a different job from announcing one
+      answer, and it is a different job from saying that every answer is as good as any other.
+  - type: sort
+    id: know
+    evidence: guided
+    prompt: Sort each sentence.
+    categories:
+    - id: said
+      label: The lesson reports it
+    - id: not
+      label: The lesson does not report it
+    items:
+    - id: i1
+      text: al-Qurtubi collects rival definitions.
+      category: said
+      feedback: This is reported.
+    - id: i2
+      text: al-Qurtubi's reason for doubting the definition.
+      category: not
+      feedback: The lesson gives no reason.
+    - id: i3
+      text: He questions one definition attributed to Ibn Abbas.
+      category: said
+      feedback: This is reported.
+    - id: i4
+      text: Which of the definitions he thinks is best.
+      category: not
+      feedback: Nothing in the lesson says which he prefers.
+    hint: Look back at the reading and ask of each sentence whether it is stated there.
+- id: repair
+  title: Do not fill the gap
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'When you do not know a reason, the honest words are short: "We were not told why." Adding a likely-sounding
+      reason turns a gap into a claim about a scholar, which a reader may then repeat.'
+  - type: choice
+    id: gap
+    evidence: guided
+    prompt: 'A student writes: "al-Qurtubi doubts it because Ibn Abbas was not careful." What is the best repair?'
+    options:
+    - id: cut
+      text: 'Cut the reason: we were not told why he questions it.'
+      correct: true
+      feedback: Yes. The sentence invented a reason and made a claim about a person.
+    - id: soft
+      text: Keep the reason but add "perhaps", so that it is safe.
+      feedback: '"Perhaps" does not give a guess any support.'
+    - id: all
+      text: Say instead that al-Qurtubi rejects every definition from Ibn Abbas.
+      feedback: 'That is wider than what was reported: one definition is questioned.'
+    unsure: Which part of the sentence came from the reading?
+    hint: Compare "one definition" and the word "because" with what you read.
+- id: transfer
+  title: A new page
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A made-up reference book gives four accounts of the word "courage" and doubts one of them. Which note
+      about it is fair?
+    options:
+    - id: fair
+      text: '"The book sets out four accounts and doubts one."'
+      correct: true
+      feedback: Yes. It says what the book does and no more.
+    - id: accept
+      text: '"The book agrees with the three it does not doubt."'
+      feedback: Not doubting an account aloud is not the same as accepting it.
+    - id: useless
+      text: '"Since there are four, the word has no meaning."'
+      feedback: Several accounts do not empty a word of meaning.
+    unsure: Which note would still be true if you saw only what was described?
+    hint: Listing something and agreeing with it are two different acts.
+    reason:
+      prompt: Why?
+      options:
+      - id: stay
+        text: It keeps gathering and testing apart from agreeing.
+        correct: true
+        feedback: Right.
+      - id: short
+        text: It is the shortest.
+        feedback: Short is fine, but it is not the reason.
+    retry:
+      prompt: Another made-up book lists two accounts of "patience" and says nothing about either. Which note is
+        fair?
+      options:
+      - id: two
+        text: '"It gives two accounts and, as described, does not judge them."'
+        correct: true
+        feedback: Yes.
+      - id: first
+        text: '"It prefers the first, since it comes first."'
+        feedback: Order on a page does not by itself show preference.
+      - id: same
+        text: '"Its two accounts must mean the same thing."'
+        feedback: Nothing shows that.
+recall:
+- id: qr-g11.u5.l19.r1
+  q: What two things does al-Qurtubi do with definitions of 16:90's words?
+  a: He collects rival definitions and questions one attributed to Ibn Abbas.
+- id: qr-g11.u5.l19.r2
+  q: Why is a name not the end of the matter?
+  a: A definition can be attributed to someone and still be questioned.
+paper:
+  title: Without a screen
+  text: 'Write three lines: what al-Qurtubi is reported to do; what you were not told; one idea of your own about
+    why accounts differ, starting with the words "My idea:".'

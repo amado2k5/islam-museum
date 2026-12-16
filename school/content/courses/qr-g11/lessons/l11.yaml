@@ -1,0 +1,127 @@
+id: qr-g11.u3.l11
+unit: qr-g11.u3
+number: 11
+slug: when-loyalty-pulls
+title: "When loyalty pulls"
+question: "How does loyalty test fairness?"
+outcome:
+  id: qr-g11.u3.o3
+  can: "judge a fictional case where closeness or wealth pulls a witness, and say what the verse does not settle"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: loyalty, term: loyalty, plain: "staying on the side of people you are close to" }
+  - { id: bias, term: bias, plain: "a lean towards one side before the facts are weighed" }
+sources: ["q:4:135", "w:tafsir-al-tabari"]
+
+steps:
+  - id: open
+    title: Two friends and a broken frame
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In the fictional art room at Stonebridge, a picture frame lies broken. Tariq saw his closest friend lean on it. The teacher asks what happened. His friend whispers, "You did not see anything, right?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is Tariq's hardest problem here?
+        options:
+          - { id: pull, text: "His wish to stand by his friend pulls against saying what he saw.", correct: true, feedback: "Watch how the verse deals with a pull like this one." }
+          - { id: memory, text: "He cannot remember what he saw.", feedback: "The story says he saw it. The difficulty lies elsewhere." }
+          - { id: nothing, text: "There is no problem, because friends are not named in the verse on witnesses.", feedback: "Read the verse first. See how close to the witness its cases come." }
+        unsure: "What does Tariq know, and what is he being asked to say?"
+        hint: "Compare what he saw with what his friend wants."
+
+  - id: read
+    title: The verse and al-Tabari
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          The verse asks believers to be firm in justice, witnesses for Allah, even against themselves, parents or relatives, for rich or poor, since Allah is nearer to both. They are not to follow passion and so lapse from truth. If they lapse or fall away, Allah knows what they do.
+        applies: |
+          Friends are not listed. Yet if justice holds even against parents and relatives, the course reads it as holding when a friend is concerned too.
+      - type: text
+        text: |
+          al-Tabari understands the verse as asking for truthful testimony that favours neither rich nor poor. A silent witness gives no testimony. So the course draws this point: closeness is not a reason to keep back what you saw.
+      - type: gloss
+        term: loyalty
+      - type: gloss
+        term: bias
+      - type: text
+        text: |
+          The verse does not say how to weigh loyalty against harm in practice, for example when speaking openly could put someone at risk.
+      - type: more
+        title: Reports al-Tabari connects with the verse
+        source: "w:tafsir-al-tabari"
+        text: |
+          al-Tabari links the verse to a case about a theft, involving a family called the Banu Ubayriq. He also relates an account from al-Suddi about a rich person and a poor person in a dispute (volume 9, page 303). These are reports about an occasion. The course does not judge how strong they are, and no scholar has checked its reading.
+      - type: example
+        title: A worked example
+        setup: "A fictional judge of a poster contest finds her cousin's poster among the entries."
+        moves:
+          - { label: Name the pull, text: "She wants her cousin to do well. That can become bias." }
+          - { label: Hold to truth, text: "She marks it by the same points as the others." }
+          - { label: Keep the limit, text: "The verse does not say whether she should step aside. That is for the contest to settle." }
+      - type: safety
+        title: If someone may be in danger
+        text: |
+          If someone is being hurt, or speaking up feels unsafe, tell a trusted adult straight away. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: try
+    title: Choose a path
+    minutes: 5
+    blocks:
+      - type: case
+        id: paths
+        evidence: guided
+        prompt: The teacher is waiting. What might Tariq do?
+        note: Open each path and see where it leads.
+        branches:
+          - { id: tell, label: Say what he saw and no more, outcome: "He says that he saw his friend lean on the frame and that it then broke. He adds no guess about whether his friend meant it. The teacher has a true account." }
+          - { id: deny, label: Say he saw nothing, outcome: "The teacher now holds a false account and may look at others. This is a lapse from truth." }
+          - id: soften
+            label: Speak but lean the story
+            outcome: "He is tempted to add that the frame was already loose, though he does not know that."
+            follow:
+              type: choice
+              id: loose
+              prompt: Which sentence stays truthful about the frame?
+              options:
+                - { id: unknown, text: "\"I do not know whether it was loose before.\"", correct: true, feedback: "Yes. It marks the limit of what he knows." }
+                - { id: loose, text: "\"It was probably loose anyway.\"", feedback: "This helps his friend with something he has not seen." }
+              unsure: "Did Tariq check the frame before it broke?"
+              hint: "Ask what Tariq saw with his own eyes."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional stall keeper who is poor and well liked gave a customer too little change. A shopper saw it and is asked about it. Which answer is fair?
+        options:
+          - { id: saw, text: "Say what she saw, without adding or leaving out, although she feels for the stall keeper.", correct: true, feedback: "Yes. Feeling for someone is not a reason to bend the account." }
+          - { id: pity, text: "Say she did not notice, because the stall keeper needs the money more.", feedback: "The verse names the poor as well as the rich. Pity can pull a witness too." }
+          - { id: harsh, text: "Say the stall keeper cheats everyone, so that the matter is taken seriously.", feedback: "She saw one event. A claim about everyone goes beyond her knowledge." }
+        unsure: "What exactly did the shopper see?"
+        hint: "Think about which pull is at work here, and whether the verse allows for it."
+        retry:
+          prompt: "A new example. A fictional club's richest member parked a cart across the path. A member who saw it hopes for his support next term. Which answer is fair?"
+          options:
+            - { id: plain, text: "Say what he saw, whatever support he hopes for.", correct: true, feedback: "Yes. Hope of support is a pull, and the account should not bend to it." }
+            - { id: vague, text: "Say that someone may have left a cart there, without saying who he saw.", feedback: "He knows who it was. Being vague here shields a wealthy member." }
+            - { id: big, text: "Say the member always blocks the path, to show he is not afraid.", feedback: "That claims more than he saw. Courage does not make a guess true." }
+
+recall:
+  - { id: qr-g11.u3.l11.r1, q: "What can pull a witness, among the cases Qur'an 4:135 names?", a: "Their own interest, closeness to parents or relatives, and whether a person is rich or poor." }
+  - { id: qr-g11.u3.l11.r2, q: "What does the verse not settle about loyalty?", a: "How to weigh loyalty against harm in practice." }
+paper:
+  title: Without a screen
+  text: |
+    Invent a fictional case in which a witness is close to the person concerned. Write two statements: one bent by loyalty and one truthful. Underline every word you changed. Then write one question your case raises that the verse does not answer.

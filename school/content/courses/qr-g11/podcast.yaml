@@ -1,0 +1,92 @@
+# The companion episode for Qur'an 11: a script only. No audio exists, and the page says so.
+# A line with `quote:` is not typed here: the build takes the exact English from the frozen snapshot.
+id: qr-g11.podcast
+episode: QR-G11-EN-01
+course_edition: "2026.12-draft.1"
+title: "Four voices around one verse"
+language: en
+target_minutes: 3
+question: How do you defend a reading and still say what it leaves open?
+summary: |
+  A learner meets a verse on trusts and judging. Two voices walk through a selection of the course in about three minutes: the verse, a report about its setting, two commentators, a verse on justice despite hatred, and how to name a limitation.
+key_ideas:
+  - A verse, a report about its setting, a commentator's reading and your own view are four different things.
+  - Commentators can read a verse differently; say who holds what and decide nothing for them.
+  - A good defence names its own limitation.
+pause_questions:
+  - Who might the verse on trusts be addressing?
+  - What does your reading not settle?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. No recitation: none is licensed. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: qr-g11.podcast.c1
+    start: "0:00"
+    title: One verse
+    action: Say which part is the verse.
+    lessons: [qr-g11.u1.l1]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Qur'an 11, Justice, context and reading. It lasts about three minutes and covers a selection of the course. The course teaches from within mainstream Sunni Islam. It gives no rulings, and no one qualified has checked its statements about meaning. There is no recitation here.
+      - who: learner
+        text: I want to know what a verse on trusts asks.
+      - who: guide
+        text: Here is the meaning of the verse in Pickthall's English of 1930.
+      - who: guide
+        quote: "q:4:58"
+      - who: guide
+        text: In plain words, it asks that trusts be returned to their owners, and that judgement between people be just.
+  - id: qr-g11.podcast.c2
+    start: "0:45"
+    title: A setting and two readings
+    action: Say who the verse might address, and name the reader.
+    lessons: [qr-g11.u2.l6, qr-g11.u2.l7]
+    lines:
+      - who: learner
+        text: Who is being asked?
+      - who: guide
+        text: Al-Tabari prefers that it speaks to those in authority, about public funds and fair judgement. Al-Qurtubi finds it most evidently general, covering officials and ordinary people. Commentators also relate reports about the key of the Kaaba, and these differ. An occasion does not by itself settle how wide a verse is. Pause, and say which reading you would defend and why.
+  - id: qr-g11.podcast.c3
+    start: "1:35"
+    title: Justice despite hatred
+    action: Say what hatred must not do.
+    lessons: [qr-g11.u4.l13, qr-g11.u4.l14]
+    lines:
+      - who: learner
+        text: What if I do not like the person?
+      - who: guide
+        text: Another verse, 5:8, speaks of hatred. Listen to its meaning.
+      - who: guide
+        quote: "q:5:8"
+      - who: guide
+        text: Al-Tabari and Ibn Kathir take it as fairness to friend and enemy. It does not say how to check your own bias, so any check you make is your own.
+  - id: qr-g11.podcast.c4
+    start: "2:20"
+    title: Name the limit
+    action: Write one limitation of your reading.
+    lessons: [qr-g11.u8.l30, qr-g11.u8.l31]
+    lines:
+      - who: guide
+        text: Now defend a reading. Name the commentator. Give your reasons, at least one from the words of the verse. State another view fairly. Then say what you have not settled.
+      - who: learner
+        text: Such as that I did not read the commentaries myself.
+      - who: guide
+        text: Yes, and that other commentators may add more. Then read your page once more and change one sentence where a check shows a gap. Keep your page somewhere private. Thank you for listening.
+pronunciation:
+  - { term: Tabari, say: TA-ba-ree }
+  - { term: Qurtubi, say: KOOR-too-bee }
+  - { term: Razi, say: RAA-zee }
+prohibited:
+  - Do not add, remove or change any statement about what a source or commentator says.
+  - Do not recite or imitate recitation with a machine voice.
+  - Do not apply any verse to a real dispute.
+sources: ["q:4:58", "q:5:8", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-arabic"]
+disclosure: This episode was written by an AI system and checked by other AI systems. No teacher, scholar or reciter has reviewed it, and no recording exists yet.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

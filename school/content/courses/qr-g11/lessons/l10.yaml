@@ -1,0 +1,127 @@
+id: qr-g11.u3.l10
+unit: qr-g11.u3
+number: 10
+slug: against-yourselves
+title: "A witness against oneself"
+question: "What does \"against yourselves\" mean?"
+outcome:
+  id: qr-g11.u3.o2
+  can: "apply al-Zamakhshari's and al-Razi's reading of testimony against oneself, and say where it stops"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: admit, term: admit, plain: "to say openly that something is true, when it counts against you" }
+  - { id: owe, term: owe, plain: "to have something that is due to another person" }
+  - { id: reading, term: reading, plain: "an explanation of what a passage means, given by a named person" }
+sources: ["q:4:135", "w:tafsir-al-kashshaf", "w:tafsir-al-razi"]
+
+steps:
+  - id: open
+    title: The borrowed lantern
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Sami borrowed a lantern from the fictional Elm Street hiking group. It is still under his bed. At the next meeting the leader asks, "Does anyone still have something of ours?" Nobody else knows that Sami has it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How can a person be a witness against themselves?
+        options:
+          - { id: admit, text: "By saying truthfully what they know, even when it shows that they owe something.", correct: true, feedback: "Hold this idea and compare it with what two commentators say." }
+          - { id: blame, text: "By speaking badly of themselves to show that they are humble.", feedback: "Running yourself down is a different thing. A witness says what is true." }
+          - { id: wait, text: "By waiting until someone else finds out, then agreeing.", feedback: "That leaves the telling to others. A witness is the one who says what they know." }
+        unsure: "What does a witness do? Now ask what changes when the facts are about the witness."
+        hint: "Start from the work of a witness."
+
+  - id: read
+    title: The words and two readings
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          The verse asks believers to be firm in justice as witnesses for Allah, even against themselves, their parents or their relatives, whether the case concerns rich or poor, for Allah is nearer to both. They are not to follow passion and lapse from truth; if they lapse or fall away, Allah knows what they do.
+      - type: text
+        text: |
+          Two commentators explain testimony against oneself in the same way: it means admitting what one owes. They are al-Zamakhshari, a scholar of the Mutazili school, and Fakhr al-Din al-Razi.
+      - type: gloss
+        term: admit
+      - type: gloss
+        term: owe
+      - type: gloss
+        term: reading
+      - type: more
+        title: al-Zamakhshari's commentary
+        source: "w:tafsir-al-kashshaf"
+        text: |
+          al-Zamakhshari wrote a commentary called al-Kashshaf. On Qur'an 4:135, testifying against oneself means admitting what one owes. The course reports this in its own words.
+      - type: more
+        title: al-Razi's commentary
+        source: "w:tafsir-al-razi"
+        text: |
+          al-Razi wrote a commentary on the Qur'an. On this verse he too understands testimony against oneself as admitting what one owes. No scholar has checked the course's reading of either work.
+      - type: text
+        text: |
+          Notice the limit of this reading. It speaks of what a person owes. It does not say whether every private mistake must be announced, or to whom.
+      - type: text
+        text: |
+          Why does this matter? A witness usually speaks about other people, where it costs little. Here the facts concern the speaker, and silence might keep something in the speaker's hand that belongs elsewhere. The verse names this case first among its examples, before parents and relatives. The two commentators give it a plain, practical sense that a learner can test against a case.
+
+          Keep the voices apart. The words against yourselves are in the verse. The explanation in terms of what one owes is what these two commentators say about those words. When you report it, name them.
+      - type: example
+        title: A worked example
+        setup: "A fictional case: Hana agreed to pay a share of the cost of a club picnic and has not paid. The organiser has lost the list."
+        moves:
+          - { label: What is owed, text: "Her share of the cost." }
+          - { label: Apply the reading, text: "To be a witness against herself, she says that she still owes it." }
+          - { label: Name the limit, text: "The reading does not tell her the best time or words for saying so." }
+
+  - id: try
+    title: Which cases fit?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: fits
+        evidence: guided
+        prompt: Which cases fit the reading "admitting what one owes"?
+        categories:
+          - { id: yes, label: Fits the reading }
+          - { id: no, label: Not what the reading speaks of }
+        items:
+          - { id: a, text: "Saying that a book on your shelf belongs to the class library.", category: yes, feedback: "The book is due back to someone else." }
+          - { id: b, text: "Telling a group about an embarrassing dream.", category: no, feedback: "Nothing here is due to another person." }
+          - { id: c, text: "Saying you promised to return two chairs and have returned only one.", category: yes, feedback: "One chair is still owed." }
+          - { id: d, text: "Saying your own drawing is poor, though others like it.", category: no, feedback: "This is an opinion about yourself. Nothing is owed." }
+        hint: "Ask of each case: is something due to another person?"
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional gardener agreed to water a neighbour's plants for a week in return for seeds. He took the seeds but missed three days. The neighbour asks, "Did you water them every day?" What fits the reading?
+        options:
+          - { id: say, text: "He says that he missed three days, so what he still owes can be seen.", correct: true, feedback: "Yes. He is admitting what he owes, even though it counts against him." }
+          - { id: most, text: "He says that the plants were watered, since most days were covered.", feedback: "That gives a fuller picture than is true, and hides what is still due." }
+          - { id: quiet, text: "He changes the subject, since the verse speaks of other people's cases.", feedback: "The verse names testimony against yourselves. His own case is included." }
+        unsure: "What did he agree to, and what has he not yet done?"
+        hint: "Compare what was agreed with what happened."
+        retry:
+          prompt: "A new example. A singer keeps a borrowed music folder and the choir leader is counting folders. What fits the reading?"
+          options:
+            - { id: own, text: "She says that she has one of the choir's folders.", correct: true, feedback: "Yes. The folder is due back, and she says so herself." }
+            - { id: later, text: "She says nothing now and means to leave it on a chair later.", feedback: "Returning it is good, but the leader's count is wrong meanwhile, and nothing has been admitted." }
+            - { id: other, text: "She suggests that another singer may have taken it.", feedback: "That is untrue and puts the matter on someone else." }
+
+recall:
+  - { id: qr-g11.u3.l10.r1, q: "How do al-Zamakhshari and al-Razi explain testifying against oneself?", a: "As admitting what one owes." }
+  - { id: qr-g11.u3.l10.r2, q: "What does this reading not settle?", a: "Whether every private mistake must be announced, or when and to whom. It speaks of what a person owes." }
+paper:
+  title: Without a screen
+  text: |
+    Make two columns on paper: "owed to someone" and "not owed". Invent three fictional cases for each. For one case in the first column, write the sentence the person could say. Under both columns, write one thing the reading does not settle.

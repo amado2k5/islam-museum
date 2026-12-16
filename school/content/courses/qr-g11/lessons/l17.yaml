@@ -1,0 +1,214 @@
+id: qr-g11.u5.l17
+unit: qr-g11.u5
+number: 17
+slug: three-commands-three-warnings
+title: Three commands, three warnings
+question: What does the verse command and forbid?
+outcome:
+  id: qr-g11.u5.o1
+  can: restate what Qur'an 16:90 commands and forbids without adding to it or leaving part out
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: enjoin
+  term: enjoin
+  plain: to command; an older English word used in this translation
+- id: kinsfolk
+  term: kinsfolk
+  plain: relatives, the people of your wider family
+- id: restate
+  term: restate
+  plain: to say again in plain words, adding nothing and dropping nothing
+sources:
+- q:16:90
+steps:
+- id: open
+  title: A summary on a slide
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'In a made-up study group, Noor has to sum up one verse on a single slide. Her first try reads: "The verse
+      tells us to be fair." Her friend Bilal says it is short and clear. Noor is not sure it is complete.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before you read, what is the likely risk in a very short summary of a verse?
+    options:
+    - id: drop
+      text: It may leave out parts that the verse itself names.
+      correct: true
+      feedback: A fair thing to watch for. Read the verse and count its parts.
+    - id: long
+      text: It will always be too long to remember.
+      feedback: Short summaries are not long. Think about what may go missing.
+    - id: none
+      text: There is no risk if the summary uses a good word.
+      feedback: A good word can still stand in for only one part of a verse.
+    unsure: What would you have to compare the slide with?
+    hint: Think about what happens to the parts that are not mentioned.
+- id: read
+  title: Read the verse
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:16:90
+    teach_heading: What the words say
+    teach: 'The verse says that Allah commands three things: justice, kindness, and giving to relatives. It says
+      that Allah forbids three things: lewdness, abomination and wickedness. It ends by saying that He urges you
+      so that you may take heed.'
+    applies: The task here is to restate the words. Nothing in this step says what each word covers in a particular
+      case.
+  - type: gloss
+    term: enjoin
+  - type: gloss
+    term: kinsfolk
+  - type: gloss
+    term: restate
+  - type: text
+    text: 'This translation is by Pickthall, in older English. *Enjoineth* means commands. *Forbiddeth* means forbids.
+      *Lewdness* is shameless indecency, and *abomination* is something hateful.
+
+
+      The translation says *kindness*. This unit also uses the word *excellence* (Arabic: ihsan) for that part,
+      because the commentators'' discussion turns on doing something well and going further. A translation chooses
+      one English word, and no single word carries everything.'
+  - type: example
+    title: A worked example
+    setup: 'A student''s slide says: "The verse commands justice and forbids wickedness."'
+    moves:
+    - label: Check the commands
+      text: Justice is there. Kindness and giving to kinsfolk are missing.
+    - label: Check the warnings
+      text: Wickedness is there. Lewdness and abomination are missing.
+    - label: Repair
+      text: Say all three commands and all three things forbidden.
+- id: try
+  title: Sort the parts
+  minutes: 4
+  blocks:
+  - type: text
+    text: Before sorting, notice how the sentence is built. Each half has one verb, followed by three nouns or phrases.
+      A good restatement keeps the verb with its own list. It does not move an item from one side to the other,
+      and it does not swap a word for a stronger or weaker one.
+  - type: sort
+    id: parts
+    evidence: guided
+    prompt: Put each phrase from the translation under what the verse does with it.
+    categories:
+    - id: command
+      label: Commanded
+    - id: forbid
+      label: Forbidden
+    items:
+    - id: i1
+      text: justice
+      category: command
+      feedback: The verse says Allah enjoins justice.
+    - id: i2
+      text: abomination
+      category: forbid
+      feedback: It is one of the three things forbidden.
+    - id: i3
+      text: giving to kinsfolk
+      category: command
+      feedback: Giving to relatives is one of the three commands.
+    - id: i4
+      text: lewdness
+      category: forbid
+      feedback: It is named first among the things forbidden.
+    - id: i5
+      text: kindness
+      category: command
+      feedback: It is one of the three commands.
+    - id: i6
+      text: wickedness
+      category: forbid
+      feedback: It is named among the things forbidden.
+    hint: Find the two main verbs in the translation and see which words follow each.
+- id: repair
+  title: Fix a stretched summary
+  minutes: 3
+  blocks:
+  - type: text
+    text: Restating is not explaining. When you restate, you stay with what the sentence says. When you explain,
+      you bring in what someone says a word means or how it applies. Both are useful, but a reader should be able
+      to tell which one you are doing.
+  - type: choice
+    id: stretch
+    evidence: guided
+    prompt: 'A second slide says: "The verse commands giving to every person who asks." What is wrong?'
+    options:
+    - id: kin
+      text: The verse names kinsfolk here. The slide has changed who the giving is for.
+      correct: true
+      feedback: Yes. Restating keeps the people the verse names. Other verses may speak of others, but this one
+        says kinsfolk.
+    - id: none
+      text: Nothing is wrong, because giving is always good.
+      feedback: Giving may be good, but a restatement must stay with this verse's words.
+    - id: forbid
+      text: The verse forbids giving, so the slide says the opposite.
+      feedback: Read the first half again. Giving to kinsfolk is among the commands.
+    unsure: Which people does the verse name?
+    hint: Compare the words after "giving to" on the slide and in the verse.
+- id: transfer
+  title: A new slide
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: 'Another made-up slide reads: "The verse is only a list of things not to do." What is the best reply?'
+    options:
+    - id: both
+      text: 'It has two sides: three things commanded and three forbidden.'
+      correct: true
+      feedback: Yes. Both halves are in the words.
+    - id: 'yes'
+      text: The slide is right, because the list of warnings is the main point.
+      feedback: Nothing in the words makes one half the only point.
+    - id: cmd
+      text: It is really only a list of commands, so the warnings can be dropped.
+      feedback: That makes the opposite cut. The verse names what it forbids as well.
+    unsure: Read the verse once more. What comes first, and what follows?
+    hint: Look for every verb that says what Allah does.
+    reason:
+      prompt: Why does that reply hold?
+      options:
+      - id: words
+        text: It follows the words of the verse as a whole.
+        correct: true
+        feedback: Right. That is what restating means.
+      - id: feel
+        text: It sounds more balanced, so it is probably right.
+        feedback: Balance is not the test. The words are.
+    retry:
+      prompt: 'A poster says: "16:90: be just and be kind." It is a heading, not a summary. A pupil calls it the
+        whole verse. What is the best reply?'
+      options:
+      - id: part
+        text: It names two of the three commands and none of the warnings.
+        correct: true
+        feedback: Yes. It can be a heading, but not the whole.
+      - id: all
+        text: It is complete, because justice and kindness include everything else.
+        feedback: That is an explanation someone would need to give. It is not a restatement.
+      - id: wrong
+        text: It is wrong, because the verse does not mention justice.
+        feedback: Justice is the first thing the verse names.
+recall:
+- id: qr-g11.u5.l17.r1
+  q: What three things does 16:90 command?
+  a: Justice, kindness, and giving to kinsfolk.
+- id: qr-g11.u5.l17.r2
+  q: What three things does it forbid?
+  a: Lewdness, abomination and wickedness.
+paper:
+  title: Without a screen
+  text: Fold a sheet into two columns headed "Commands" and "Forbids". From memory, write what belongs in each.
+    Then check against the verse and mark anything you added or dropped.

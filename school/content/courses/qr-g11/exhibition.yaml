@@ -1,0 +1,56 @@
+id: qr-g11.exhibition
+title: Defend a reading and name a limitation
+minutes: 45
+intro: |
+  This is the last piece of the course. You choose one passage, defend one commentator's reading of it with citations and say honestly what it leaves open.
+
+  Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people in your own examples, and apply no verse to a real dispute.
+steps:
+  - title: Choose a passage.
+    text: "Choose one source card. Read the verse and restate it in your own words. About 8 minutes."
+  - title: Choose a reading.
+    text: "Pick one commentator's reading from the lessons and write it in your own words with the name. About 10 minutes."
+  - title: Support it.
+    text: "Give two reasons, at least one from the words of the verse. About 10 minutes."
+  - title: Weigh another view.
+    text: "Write what a different commentator says, fairly. About 7 minutes."
+  - title: Name a limitation.
+    text: "Say what your reading does not settle. Then revise one sentence and keep your page somewhere private. About 10 minutes."
+cards:
+  sources:
+    - { id: src-458, label: "Trusts and judging", ref: "q:4:58", prompt: "What two things are asked, and who might be addressed?" }
+    - { id: src-4135, label: "Witness even against yourself", ref: "q:4:135", prompt: "Who is named, even when it is hard?" }
+    - { id: src-58, label: "Justice despite hatred", ref: "q:5:8", prompt: "What must hatred not lead to?" }
+    - { id: src-1690, label: "Justice and excellence", ref: "q:16:90", prompt: "What is commanded and what is forbidden?" }
+    - { id: src-83, label: "Short measure", ref: "q:83:1-3", prompt: "What two-sided pattern is warned against?" }
+    - { id: src-55, label: "The balance", ref: "q:55:7-9", prompt: "What are listeners told about the measure?" }
+  places:
+    - { id: place-table, label: "A study table", prompt: "Where you lay out verse, reports and readings.", caution: "Laying them side by side does not make them equal in weight." }
+    - { id: place-circle, label: "A study circle", prompt: "A made-up group reading together.", caution: "Agreement in a group is not proof." }
+    - { id: place-library, label: "A library", prompt: "Where commentaries are kept.", caution: "A book has not been checked until you read the passage." }
+  cases:
+    - { id: case-friend, label: "A friend's claim", prompt: "A made-up friend says one reading is the only one that exists." }
+    - { id: case-post, label: "A confident post", prompt: "A made-up post quotes a commentator as if it were the verse." }
+    - { id: case-rule, label: "A quick rule", prompt: "A made-up speaker turns a general verse into a ruling about one person." }
+    - { id: case-bias, label: "A biased judge", prompt: "A made-up club judge favours a friend." }
+example:
+  theme: Who is the verse on trusts speaking to?
+  source: "Qur'an 4:58."
+  place: A made-up study circle.
+  case: A friend says it speaks only to rulers.
+  link: The verse names trusts and judging; commentators differ on how wide the address is.
+models:
+  - level: clear
+    label: "Reading: al-Qurtubi finds 4:58 most evidently general. Reason: the verse asks that trusts be returned to their owners. Limit: it does not list every trust."
+    comment: "Clear: a named reading, one reason and a limit."
+  - level: strong
+    label: "Reading: al-Qurtubi finds the address general, covering officials and ordinary people. Reasons: the verse speaks of trusts and of judging, and nothing in its words names one office. Another view: al-Tabari prefers that it addresses those in authority. Limit: I rely on a restatement of both, and the context reports about the key differ; a reader cannot settle the width of the address from the verse alone."
+    comment: "Strong: reasons from the words, a fair second view and an honest limit."
+rubric:
+  - { criterion: Verse, look: Is it restated faithfully?, clear: "Nothing added.", strong: "Keeps every part and condition." }
+  - { criterion: Reading, look: Is it attributed?, clear: "Names the commentator.", strong: "States it fairly and precisely." }
+  - { criterion: Other view, look: Is it weighed?, clear: "Mentions one.", strong: "Gives its best point." }
+  - { criterion: Limit, look: Is it honest?, clear: "Names one.", strong: "Says why it matters." }
+paper: "Fold a sheet into four: Verse, Reading, Other view, Limit. Fill each and underline the commentator's name."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,133 @@
+id: qr-g11.u7.l25
+unit: qr-g11.u7
+number: 25
+slug: what-happened-in-the-field
+title: What happened in the field
+question: What happened in the field?
+outcome:
+  id: qr-g11.u7.o25
+  can: restate Qur'an 21:78-79 without adding anything the verses do not say
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: restate, term: restate, plain: "to say something in your own words, adding and removing nothing" }
+  - { id: judgement, term: judgement, plain: "a decision about a matter that needs one" }
+sources: ["q:21:78-79"]
+
+steps:
+  - id: open
+    title: A retelling
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor is asked to tell a study group what two verses say about a damaged field. She starts, "A farmer lost his whole vineyard, so he was very angry, and two judges argued." Rafi stops her and asks, "Which of that is in the verses?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what is the best way to answer Rafi?
+        options:
+          - id: check
+            text: Read the verses and keep only what their words say.
+            correct: true
+            feedback: "Yes. A restatement starts from the words, and anything else is labelled as coming from somewhere else."
+          - id: detail
+            text: Keep the extra details, because they make the story easier to picture.
+            feedback: "A vivid picture can feel true. It may still be something the words never say."
+          - id: skip
+            text: Say only that the verses are about judges, and leave out the field.
+            feedback: "That removes things the verses do say. A restatement keeps every part."
+        unsure: "If Noor had only the verses, what could she say?"
+        hint: "Think about where each detail might have come from."
+
+  - id: read
+    title: Read the two verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:21:78-79"
+        teach: |
+          These verses speak of David and Solomon giving judgement about a field, after people's sheep had strayed and browsed in it by night, and say that Allah was witness to their judgement. Allah made Solomon understand the case, and to each of them He gave judgement and knowledge. The hills and the birds were subdued to praise Him along with David. Allah says that He did this.
+        applies: |
+          The lesson uses the verses to practise restating. It does not add who the people were, what was lost or how the matter was settled.
+      - type: gloss
+        term: restate
+      - type: gloss
+        term: judgement
+      - type: text
+        text: |
+          Read the second verse carefully. It says Solomon was made to understand the case. It also says that *both* of them were given judgement and knowledge. Keep both parts together. If you keep only the first, David sounds like a man without knowledge, and the verse says the opposite.
+
+          The verses do not say whether the field held grain or vines, how much was damaged, or what either of them decided. Those questions belong to reports and commentators, and they are for the next lesson.
+
+  - id: try
+    title: In the verses or not
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A pupil writes, \"Solomon gave a clever ruling about the vines.\""
+        moves:
+          - { label: In the verses, text: "Solomon was made to understand the case." }
+          - { label: Not in the verses, text: "That the field held vines, and what the ruling was." }
+          - { label: Better sentence, text: "Allah made Solomon understand the case about the field." }
+      - type: sort
+        id: inout
+        evidence: guided
+        prompt: Is each sentence said in verses 21:78-79?
+        categories:
+          - { id: yes, label: "The verses say it" }
+          - { id: no, label: "The verses do not say it" }
+        items:
+          - { id: i1, text: "Sheep strayed into the field by night.", category: yes, feedback: "The first verse says so." }
+          - { id: i2, text: "The field was planted with grapes.", category: no, feedback: "The verses name a field and do not say what grew there." }
+          - { id: i3, text: "Each of the two was given judgement and knowledge.", category: yes, feedback: "The second verse says this about each of them." }
+          - { id: i4, text: "The owner of the sheep had to pay a price.", category: no, feedback: "No payment or decision is described." }
+        hint: "Find the words in the verse that would carry each sentence."
+
+  - id: repair
+    title: Do not fill the gaps
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A gap in a story invites us to fill it. When you fill it, say so: "One report says" or "I imagine". Then nobody mistakes your sentence for the verse.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up study sheet says, "The verses show that David's judgement was worthless." What is the best correction?
+        options:
+          - id: both
+            text: The verses say Solomon was made to understand, and that each was given judgement and knowledge.
+            correct: true
+            feedback: "Yes. That keeps both statements and adds no verdict on David."
+          - id: equal
+            text: The verses say that the two of them decided in exactly the same way.
+            feedback: "The verses do not say their decisions were the same. They single out Solomon for understanding this case."
+          - id: silent
+            text: The verses do not mention David's knowledge, so nothing can be said.
+            feedback: "Look again at the second verse. It speaks of what each of them was given."
+        unsure: "Which words speak of both men together?"
+        hint: "Read the second verse to its end before answering."
+        retry:
+          prompt: "Another one. A made-up caption says, \"Allah was not watching this small case.\" What do the verses say?"
+          options:
+            - { id: witness, text: "Allah says He was witness to their judgement.", correct: true, feedback: "Yes. The first verse says this." }
+            - { id: hills, text: "Only the hills and birds watched it.", feedback: "The hills and birds are mentioned as joining David in praise, not as watching the case." }
+            - { id: none, text: "The verses say nothing about who saw it.", feedback: "Read the end of the first verse again." }
+
+recall:
+  - { id: qr-g11.u7.l25.r1, q: "What do the verses say about the two men together?", a: "That each of them was given judgement and knowledge, and that Allah was witness to their judgement." }
+  - { id: qr-g11.u7.l25.r2, q: "Name one detail the verses do not give.", a: "For example, what grew in the field, or what either of them decided." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "In the verses" and "Not in the verses". Write four sentences about the field and place each one. Then write a two-sentence restatement using only the first column.

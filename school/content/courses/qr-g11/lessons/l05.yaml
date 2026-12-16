@@ -1,0 +1,153 @@
+id: qr-g11.u2.l5
+unit: qr-g11.u2
+number: 5
+slug: two-things-asked
+title: Two things asked
+question: What two things does the verse ask?
+outcome:
+  id: qr-g11.u2.o1
+  can: restate the two things 4:58 asks, with the condition on the second, without adding anything
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: restate, term: restate, plain: "say the same thing in your own words, adding and removing nothing" }
+  - { id: condition, term: condition, plain: "a part that says when something applies, often beginning with \"if\"" }
+  - { id: trust, term: trust, plain: "something put in a person's care that they are expected to give back" }
+sources: ["q:4:58"]
+
+steps:
+  - id: open
+    title: A lost condition
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Alderbrook, Hana writes a summary for her study group: "The verse asks everyone to be a judge and to keep what people give them."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the group check first?
+        options:
+          - { id: verse, text: "Whether the summary's two parts match the verse's words.", correct: true, feedback: "Yes. Compare each part of the summary with the verse before anything else." }
+          - { id: fine, text: "Whether the summary sounds kind and sensible.", feedback: "A sensible sentence can still change what the verse says." }
+          - { id: short, text: "Whether the summary is shorter than the verse.", feedback: "Shortness can drop something important." }
+        unsure: "What would you compare the summary against?"
+        hint: "Ask what a summary must stay faithful to."
+
+  - id: read
+    title: Read the verse slowly
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: What the verse says
+        teach: |
+          Allah commands you to give deposits back to their owners. And if you judge between people, He commands you to judge justly. The verse calls this advice good and says that Allah hears and sees.
+        applies: |
+          There are two requests. The second has a condition: it applies if you judge between people.
+      - type: gloss
+        term: restate
+      - type: gloss
+        term: condition
+      - type: gloss
+        term: trust
+      - type: text
+        text: |
+          Two requests, two different verbs. One is to give back. The other is to judge justly. The word "if" belongs to the second. It does not say that everyone must judge. It says how judging should be done when someone does judge.
+
+          Commentators differ about who the verse speaks to. That is the next lesson's question, so keep your restatement close to the verse.
+      - type: example
+        title: A worked example
+        setup: "A draft restatement: \"The verse tells rulers to be fair.\""
+        moves:
+          - { label: What is missing, text: "Giving back deposits has disappeared." }
+          - { label: What was added, text: "\"Rulers\" is not in the verse." }
+          - { label: Better, text: "\"Give deposits back to owners, and if you judge between people, judge justly.\"" }
+
+  - id: try
+    title: Sort the restatements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: restate
+        evidence: guided
+        prompt: Is each restatement faithful, adding, or dropping something?
+        categories:
+          - { id: ok, label: "Faithful" }
+          - { id: add, label: "Adds something" }
+          - { id: drop, label: "Drops something" }
+        items:
+          - { id: i1, text: "\"Return what was put in your care, and if you judge between people, do it justly.\"", category: ok, feedback: "Both requests are there and the condition is kept." }
+          - { id: i2, text: "\"Return deposits, and everyone must act as a judge.\"", category: add, feedback: "The verse does not say that everyone must judge." }
+          - { id: i3, text: "\"Judge justly between people.\"", category: drop, feedback: "The first request, to give deposits back, has been lost." }
+          - { id: i4, text: "\"Judge justly, and return deposits within one week.\"", category: add, feedback: "No time limit is in the verse." }
+        hint: "Check each restatement against the two requests and the word \"if\"."
+
+  - id: repair
+    title: Mend the summary
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Restating sounds easy, but small slips change the meaning. Dropping the "if" turns a rule about how to judge into a demand that everyone judge. Adding "only to rulers" or "only money" narrows the words. Saying "try to be fair" softens a command into a wish.
+
+          A good method is to take one part of the sentence at a time. First, what is to be given back, and to whom? Second, when does the other request apply? Third, how should it be done? Then read your sentence beside the verse and cross out anything you cannot point to.
+
+          The verse also describes what it asks as good advice from Allah and says that Allah hears and sees. These words are part of the sentence too, so a full restatement does not treat the requests as if they stood alone.
+      - type: choice
+        id: mend
+        evidence: guided
+        prompt: Which version best repairs Hana's sentence?
+        options:
+          - { id: best, text: "\"Give back what you were trusted with, and if you judge between people, judge justly.\"", correct: true, feedback: "Yes. Nothing is added and the condition stays." }
+          - { id: must, text: "\"Give back what you were trusted with, and judge between people whenever you can.\"", feedback: "This turns a condition into a duty to judge and leaves out \"justly\"." }
+          - { id: soft, text: "\"Try to give things back, and if you judge, try to be fairly fair.\"", feedback: "Softening a command changes it. Restate it as strongly as the verse does." }
+        unsure: "Compare each version with the verse, request by request."
+        hint: "Which words in the verse say when the second request applies, and how strong are both?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a fictional youth workshop in Elmstead, someone says: "I am not a judge, so this verse has nothing for me."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best answer?
+        options:
+          - { id: first, text: "The first request, to give deposits back, is not limited by the \"if\" about judging.", correct: true, feedback: "Yes. The condition is attached to the second request only." }
+          - { id: none, text: "Right, the whole verse applies only to people who judge.", feedback: "Read the order: the first request comes before the \"if\"." }
+          - { id: judge, text: "You are wrong, because the verse says everyone is a judge.", feedback: "It does not say that. It says how to judge if one does." }
+        reason:
+          prompt: Where does the "if" belong?
+          options:
+            - { id: second, text: "To the request about judging justly.", correct: true, feedback: "Yes." }
+            - { id: both, text: "To both requests.", feedback: "The first request is stated before the \"if\" begins." }
+            - { id: hear, text: "To the statement that Allah hears and sees.", feedback: "That statement has no condition." }
+        unsure: "Find the word \"if\" in the English and see what follows it."
+        hint: "Read the verse in order and mark what comes before the condition."
+        retry:
+          prompt: "Another one. A poster says: \"4:58 asks us to judge justly only when it suits us.\" What is wrong?"
+          options:
+            - { id: suits, text: "The condition is about whether you judge, not whether you feel like being just.", correct: true, feedback: "Yes. Once judging happens, justice is commanded." }
+            - { id: right, text: "Nothing, because \"if\" means the command is optional.", feedback: "\"If you judge\" says when; it does not make justice a matter of taste." }
+            - { id: word, text: "The verse does not mention judging at all.", feedback: "The second request is about judging." }
+
+recall:
+  - { id: qr-g11.u2.l5.r1, q: "What are the two requests in 4:58?", a: "Give deposits back to their owners, and if you judge between people, judge justly." }
+  - { id: qr-g11.u2.l5.r2, q: "Which request has the condition \"if\"?", a: "The second, about judging between people." }
+
+explore:
+  - title: Test your own restatement
+    text: |
+      Write the verse in your own words. Then check it: two requests, the "if" in the right place, nothing added, nothing softened.
+    answer: "A good restatement passes all four checks, with no names, offices or time limits that the verse does not give."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. Label them "Give back" and "If you judge". Fill each with a restatement. Then cross out anything you added that is not in the verse.

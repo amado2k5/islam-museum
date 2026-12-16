@@ -1,0 +1,224 @@
+id: qr-g11.u7
+number: 7
+slug: unit-7
+title: Judging with knowledge
+question: How can two good judges differ?
+intro: |
+  Two verses tell of David and Solomon giving judgement about a field, and one verse charges David to judge between people with truth. In this unit you restate them, hear what commentators said about how the two judged, and mark what the verses do not give.
+lessons: [qr-g11.u7.l25, qr-g11.u7.l26, qr-g11.u7.l27, qr-g11.u7.l28]
+likely_error: "Calling one of the two foolish, or treating a commentator's view of their judgements as the words of the verses."
+repair: "Keep both verses together: each was given judgement and knowledge. Report what each commentator says, with the name, and with respect."
+summary_points:
+  - "Qur'an 21:78-79 tells of a field, says Solomon was made to understand, and says each was given judgement and knowledge."
+  - "Whether they judged by revelation or by reasoning is discussed by commentators, so name who says what."
+  - "Qur'an 38:26 tells David to judge between people with truth and not to follow desire."
+  - "Neither passage gives steps for judging; steps you suggest are your own."
+key_visual: qr-g11-u7-two-judgements
+handout:
+  title: Two judges on a page
+  task: |
+    Draw three columns headed Verse, Commentator and My view. Write what 21:78-79 says in the first, two commentators' views of the judgements with their names in the second, and one sentence of your own in the third. Underline every name.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g11.u7.inv
+  title: A two-judges comparison
+  minutes: 30
+  brief: "Set the verses beside two commentators' accounts of how David and Solomon judged, then say what the verses leave open."
+  steps:
+    - id: verses
+      title: Start with the words
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:21:78-79"
+          teach: |
+            David and Solomon gave judgement about a field that people's sheep had browsed by night, with Allah as witness. Solomon was made to understand, and each was given judgement and knowledge. The hills and birds praised Allah with David.
+        - type: sort
+          id: said
+          evidence: guided
+          prompt: Which of these do the verses say?
+          categories:
+            - { id: yes, label: "Said in the verses" }
+            - { id: no, label: "Not said" }
+          items:
+            - { id: w1, text: "Sheep browsed in the field by night.", category: yes, feedback: "The first verse says so." }
+            - { id: w2, text: "Solomon was made to understand the case.", category: yes, feedback: "The second verse says so." }
+            - { id: w3, text: "The decision was about money.", category: no, feedback: "No decision is described." }
+          hint: "Look for the words that would carry each line."
+    - id: compare
+      title: Two accounts
+      minutes: 12
+      blocks:
+        - type: text
+          text: |
+            al-Zamakhshari, a scholar of the Mutazili school, says both ruled by revelation and Solomon's ruling replaced David's; he also records the view that both used independent reasoning. al-Razi prefers reasoning, since David heard Solomon out. On paper, make two columns, one for each man, and write what each says.
+        - type: selfcheck
+          id: columns
+          prompt: Check your two columns.
+          criteria:
+            - "Each column has a name at the top."
+            - "al-Zamakhshari's column keeps both what he says and what he records."
+            - "Neither column is written as the words of the verses."
+    - id: open
+      title: What stays open
+      minutes: 10
+      blocks:
+        - type: example
+          title: A finished comparison
+          setup: "A made-up pupil's note."
+          moves:
+            - { label: Verses, text: "Each was given judgement and knowledge, and Solomon was made to understand the case." }
+            - { label: Difference, text: "al-Zamakhshari says both ruled by revelation; al-Razi prefers reasoning." }
+            - { label: Open, text: "The verses do not say how either man decided, or what steps a judge should take." }
+        - type: teachback
+          id: note
+          prompt: "Write three sentences saying how two good judges can differ, then compare with the model."
+          model: |
+            The verses say each was given judgement and knowledge and that Solomon was made to understand the case. al-Razi prefers that they reasoned, and al-Qurtubi records disagreement over whether David erred. The verses give no procedure, so I label my own ideas about judging as mine.
+          criteria:
+            - "It keeps both verses' statements."
+            - "It names the commentator behind each view."
+            - "It calls no one foolish and picks no winner for the commentators."
+  product: "A two-column comparison with three sentences on what stays open."
+  self_check:
+    - "My restatement adds nothing to the verses."
+    - "Every view has a name."
+    - "I said one thing the verses do not give."
+    - "I spoke of both men with respect."
+  paper: "Draw two columns on a sheet, one for each commentator, with a line for the verses above and a line for what stays open below."
+checks:
+  a:
+    id: qr-g11.u7.ca
+    title: Check A
+    items:
+      - id: qr-g11.u7.ca.1
+        goal: qr-g11.u7.o25
+        kind: recall
+        rationale: "Recall of the content of 21:79, taught in lesson 25."
+        type: choice
+        prompt: "What do verses 21:78-79 say was given to each of David and Solomon?"
+        options:
+          - { id: jk, text: "Judgement and knowledge.", correct: true, feedback: "Yes. The second verse says this of each of them." }
+          - { id: wr, text: "Wealth and rule.", feedback: "The verses do not say this." }
+          - { id: cp, text: "A court and a set of steps.", feedback: "No court or steps are named." }
+        unsure: "Think of what the second verse says about both together."
+        hint: "It is two things that a judge needs."
+      - id: qr-g11.u7.ca.2
+        goal: qr-g11.u7.o27
+        kind: meaning
+        rationale: "Meaning of the charge in 38:26, taught in lesson 27."
+        type: choice
+        prompt: "In 38:26, what does not following desire ask of a judge?"
+        options:
+          - { id: pull, text: "Not to let what one wants pull the judgement away from truth.", correct: true, feedback: "Yes. The verse joins it to judging with truth." }
+          - { id: feel, text: "To have no feelings about anything at all.", feedback: "The verse warns about following desire, not about having feelings." }
+          - { id: slow, text: "To delay every decision until nobody wants anything.", feedback: "The verse says nothing about delay." }
+        unsure: "What is the judge told to judge with?"
+        hint: "Ask what desire would pull a judge away from."
+      - id: qr-g11.u7.ca.3
+        goal: qr-g11.u7.o28
+        kind: source
+        show: "q:38:26"
+        rationale: "Reading what a verse does not give, taught in lesson 28."
+        type: choice
+        prompt: "Which statement about this verse is correct?"
+        options:
+          - { id: nosteps, text: "It asks for judging with truth but lists no steps for how to do it.", correct: true, feedback: "Yes. The aim is stated; a procedure is not." }
+          - { id: steps, text: "It sets out how to hear each side in turn.", feedback: "No hearing of sides is described." }
+          - { id: all, text: "It names every ruler as its addressee.", feedback: "Its words speak to David." }
+        unsure: "Look for any word that sets an order of actions."
+        hint: "Compare each option with the words shown."
+      - id: qr-g11.u7.ca.4
+        goal: qr-g11.u7.o26
+        kind: apply
+        rationale: "Attribution of views, taught in lesson 26."
+        type: choice
+        prompt: "A made-up pupil writes, \"Both men used their own reasoning, and nobody says anything else.\" What is the best correction?"
+        options:
+          - { id: zam, text: "al-Zamakhshari says both ruled by revelation, so another account exists.", correct: true, feedback: "Yes. A claim of one view only is not right." }
+          - { id: verses, text: "The verses themselves say they reasoned, so remove the word nobody.", feedback: "The verses do not say how they judged." }
+          - { id: none, text: "No commentator discusses how they judged.", feedback: "Several do, and they differ." }
+        unsure: "Did every commentator you read give the same account?"
+        hint: "Look for a different account of how the judgements came."
+      - id: qr-g11.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "In a made-up play, one character says of two wise judges who disagree, \"One must be a fool.\" Which reply fits what the unit taught about two good judges?"
+        options:
+          - { id: both, text: "Two knowledgeable people can reach different views, so report each one's reasons.", correct: true, feedback: "Yes. Difference alone does not show that either is foolish." }
+          - { id: win, text: "The one who is praised proves that the other had no knowledge.", feedback: "Praise for one does not remove the other's knowledge." }
+          - { id: same, text: "They cannot really differ, so their views must be identical.", feedback: "Differences between judges can be real." }
+        unsure: "Think of what verse 21:79 says about both."
+        hint: "Ask whether one being right in a case says anything about the other's knowledge."
+  b:
+    id: qr-g11.u7.cb
+    title: Check B
+    items:
+      - id: qr-g11.u7.cb.1
+        goal: qr-g11.u7.o27
+        kind: recall
+        rationale: "Recall of the two instructions in 38:26, taught in lesson 27."
+        type: choice
+        prompt: "Which two instructions does 38:26 give David?"
+        options:
+          - { id: two, text: "Judge between people with truth, and do not follow desire.", correct: true, feedback: "Yes. These are the two instructions." }
+          - { id: fast, text: "Judge quickly, and keep every case secret.", feedback: "Neither is mentioned." }
+          - { id: ask, text: "Ask others first, and then follow their wishes.", feedback: "Following wishes is the opposite of what the verse warns." }
+        unsure: "One instruction says what to do and one what to avoid."
+        hint: "Think of the word truth."
+      - id: qr-g11.u7.cb.2
+        goal: qr-g11.u7.o28
+        kind: meaning
+        rationale: "Meaning of a limit, taught in lesson 28."
+        type: choice
+        prompt: "What does it mean to say these verses give no procedure for judging?"
+        options:
+          - { id: steps, text: "They do not set out steps to follow in a case.", correct: true, feedback: "Yes. An aim is not a set of steps." }
+          - { id: useless, text: "They have nothing to say about judging at all.", feedback: "38:26 asks for judging with truth." }
+          - { id: forbid, text: "They forbid anyone to follow any steps.", feedback: "They do not forbid steps." }
+        unsure: "Procedure means a set of steps."
+        hint: "Separate an aim from the way to reach it."
+      - id: qr-g11.u7.cb.3
+        goal: qr-g11.u7.o25
+        kind: source
+        show: "q:21:78-79"
+        rationale: "Restating the field verses, taught in lesson 25."
+        type: choice
+        prompt: "Which restatement keeps to these verses?"
+        options:
+          - { id: keep, text: "Two judged about a field that sheep had browsed by night, Solomon was made to understand, and both received judgement and knowledge.", correct: true, feedback: "Yes. Nothing is added." }
+          - { id: vine, text: "Sheep destroyed a vineyard, and Solomon ordered the owner of the sheep to pay.", feedback: "The verses name no vineyard and no order to pay." }
+          - { id: one, text: "Only Solomon received knowledge, since only he understood the case.", feedback: "The verses say each was given judgement and knowledge." }
+        unsure: "Check each detail against the words shown."
+        hint: "A restatement adds no crop, no ruling and no verdict."
+      - id: qr-g11.u7.cb.4
+        goal: qr-g11.u7.o26
+        kind: apply
+        rationale: "Sorting views by commentator, taught in lesson 26."
+        type: sort
+        prompt: "Put each statement with its commentator."
+        categories:
+          - { id: razi, label: "al-Razi" }
+          - { id: qur, label: "al-Qurtubi" }
+          - { id: tab, label: "al-Tabari" }
+        items:
+          - { id: q1, text: "Reasoning is preferable, because David heard Solomon out.", category: razi, feedback: "al-Razi prefers this." }
+          - { id: q2, text: "Most hold the judging was reasoning, and there is disagreement over whether David erred.", category: qur, feedback: "al-Qurtubi records this." }
+          - { id: q3, text: "Whether the crop was grain or vines is not settled.", category: tab, feedback: "al-Tabari says this." }
+        hint: "Match each name with what you read about him."
+      - id: qr-g11.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A made-up summary says, \"Both judged by revelation, as the Qur'an says.\" What is wrong?"
+        options:
+          - { id: comm, text: "It puts a commentator's view into the verses; al-Zamakhshari says it, the verses do not.", correct: true, feedback: "Yes. The view needs its owner." }
+          - { id: false, text: "No commentator ever says they judged by revelation.", feedback: "al-Zamakhshari does." }
+          - { id: ok, text: "Nothing: whatever a commentator says can be called the Qur'an's statement.", feedback: "A commentary is not the verse." }
+        unsure: "Who actually says this?"
+        hint: "Check whose words the sentence claims to report."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,117 @@
+id: qr-g11.u4.l13
+unit: qr-g11.u4
+number: 13
+slug: hatred-and-justice
+title: "Dislike and justice"
+question: "What does the verse forbid and ask?"
+outcome:
+  id: qr-g11.u4.o1
+  can: "restate what Qur'an 5:8 forbids and what it asks, without adding to it or softening it"
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: equity, term: equity, plain: "fair dealing" }
+  - { id: stedfast, term: stedfast, plain: "firm, not moved from what is right" }
+sources: ["q:5:8"]
+
+steps:
+  - id: open
+    title: The rival captain
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At the fictional Ashgrove school games, Lina must say whether the other team's captain crossed the line. She dislikes him: last week he laughed at her. She saw that he did not cross it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you expect a verse about justice to say to someone in Lina's place?
+        options:
+          - { id: just, text: "That dislike is not to push her into unfair dealing.", correct: true, feedback: "Compare this with the words of the verse." }
+          - { id: earned, text: "That unfair dealing is allowed towards people who have been unkind.", feedback: "It can feel like fairness to pay someone back. Read what the verse says about hatred." }
+          - { id: friend, text: "That she first has to become his friend.", feedback: "Notice whether the verse asks for friendship or for something else." }
+        unsure: "Ask whether what he did last week changes what happened at the line."
+        hint: "Keep two things apart: how she feels, and what she saw."
+
+  - id: read
+    title: The verse
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          The verse speaks to believers. It asks them to be stedfast witnesses for Allah in fairness. It tells them not to let hatred of any people lead them into dealing unjustly. They are to deal justly, which is nearer to their duty, and to observe their duty to Allah. Allah knows what they do.
+        applies: |
+          There is one clear "do not": do not let hatred lead to unjust dealing. There are clear requests too: bear witness in fairness, deal justly, and observe your duty.
+      - type: gloss
+        term: equity
+      - type: gloss
+        term: stedfast
+      - type: text
+        text: |
+          Read the words closely. What is forbidden here is to be led by hatred into unfairness. The verse does not say that the other people are in the right, or that a witness must agree with them. It asks for just dealing with them all the same.
+      - type: text
+        text: |
+          The words "any people" do not pick out one group for the hatred. And the call to be just has no exception for those you dislike.
+      - type: text
+        text: |
+          A common slip is to hear the verse as only a warning about enemies. Look again. It speaks of hatred of any people, and it also asks the believers to deal justly. So the request reaches the witness's own conduct: what they say, what they record and how they treat the other side.
+
+          Another slip is to read it as a rule about feelings. The sentence shown here concerns what dislike is allowed to do to your dealing.
+      - type: example
+        title: A worked example
+        setup: "A fictional restatement: \"Try to be fair to people you dislike when you can.\""
+        moves:
+          - { label: Find the force, text: "The verse says to deal justly. It does not say only when you can." }
+          - { label: Spot the change, text: "\"Try\" and \"when you can\" soften the request." }
+          - { label: Repair it, text: "Say: do not let hatred lead you to deal unjustly; deal justly." }
+
+  - id: try
+    title: Forbidden, asked, or added
+    minutes: 5
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Sort each sentence.
+        categories:
+          - { id: no, label: The verse forbids this }
+          - { id: yes, label: The verse asks this }
+          - { id: added, label: The verse does not say this }
+        items:
+          - { id: a, text: "Letting hatred lead you into unfair dealing.", category: no, feedback: "This is the verse's \"do not\"." }
+          - { id: b, text: "Being stedfast witnesses for Allah in fairness.", category: yes, feedback: "This opens the verse's request." }
+          - { id: c, text: "Agreeing with whatever the disliked person says.", category: added, feedback: "Just dealing is not the same as agreement." }
+          - { id: d, text: "Observing your duty to Allah.", category: yes, feedback: "The verse asks this." }
+        hint: "Put your finger on the words of the verse for each. If you cannot, it is not there."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional librarian finds that a pupil who is often rude to him returned a book on time, though the record says late. What answer keeps to the verse?
+        options:
+          - { id: correct, text: "Correct the record, since dislike is not to lead him into unfair dealing.", correct: true, feedback: "Yes. The rudeness does not change when the book came back." }
+          - { id: leave, text: "Leave the record, since the pupil has not been respectful.", feedback: "That lets dislike decide a matter of fact." }
+          - { id: praise, text: "Praise the pupil as well behaved, to prove there is no dislike.", feedback: "The verse asks for justice. Saying something untrue is not justice." }
+        unsure: "Which fact is in question: the pupil's manners or the date?"
+        hint: "Ask what would be written if a different pupil had returned the book."
+        retry:
+          prompt: "A new example. In a fictional craft fair, a stall holder you find annoying has the neatest work. You are a judge of neatness. What keeps to the verse?"
+          options:
+            - { id: mark, text: "Give the mark the work earns for neatness.", correct: true, feedback: "Yes. The mark follows the work, not your dislike." }
+            - { id: lower, text: "Give a slightly lower mark, since nobody will notice a small difference.", feedback: "A small unfairness led by dislike is still unfair dealing." }
+            - { id: skip, text: "Give every stall the top mark, to be safe.", feedback: "That avoids judging. It is not just dealing with the others." }
+
+recall:
+  - { id: qr-g11.u4.l13.r1, q: "What does Qur'an 5:8 tell believers not to let hatred do?", a: "Lead them into dealing unjustly." }
+  - { id: qr-g11.u4.l13.r2, q: "What does the verse ask believers to be and to do?", a: "To be stedfast witnesses for Allah in fairness, to deal justly and to observe their duty to Allah." }
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "do not" and "do". Put each part of the verse's request in the right column in your own words. Then write one softened version of it on purpose, and underline the words that soften it.

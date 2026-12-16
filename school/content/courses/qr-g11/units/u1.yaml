@@ -1,0 +1,246 @@
+id: qr-g11.u1
+number: 1
+slug: unit-1
+title: How to read a passage about justice
+question: What are the verse, the context report and the commentary, and how do they differ?
+intro: |
+  A page about a verse can hold several voices. In this unit you label them: the verse, a context report, a commentary and your own idea. You also see that a translation involves choices, and you sort what you can check yourself from what needs scholarship.
+
+  An AI wrote the explanations and no scholar has checked them. No recording of the verses exists here, and nobody is asked to judge a recitation.
+lessons: [qr-g11.u1.l1, qr-g11.u1.l2, qr-g11.u1.l3, qr-g11.u1.l4]
+likely_error: "Reading a commentary as if it were the verse."
+repair: "Label each voice. Say \"the verse says\" only for its words, and give a commentator's name for his reading."
+summary_points:
+  - "A verse, a context report, a commentary and your own idea are four different voices."
+  - "A translation is one person's choice of words in another language, so one English word cannot settle everything."
+  - "Commentators can be named and compared without choosing a winner."
+  - "Some questions you can check from the page. Others need training, more sources and careful weighing."
+key_visual: qr-g11-u1-four-voices
+handout:
+  title: The reading card
+  task: |
+    Fold a page into four boxes: Verse, Context report, Commentary, Me. Choose 4:58. In the first box restate the verse. In the second, note that a disagreement over a key is related and that the accounts differ. In the third, write al-Tabari's preference with his name. In the fourth, write one question of your own and mark it "check" or "needs study".
+  needs: Paper and a pen.
+investigation:
+  id: qr-g11.u1.inv
+  title: The reading card
+  minutes: 30
+  brief: "A study sheet mixes four voices. Separate them, check one translation word, and write a reading card that keeps every voice labelled."
+  steps:
+    - id: separate
+      title: Separate the voices
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            A sheet on 4:58 holds these lines. "If you judge between people, judge justly." "al-Tabari prefers that it speaks to those in authority." "A disagreement over a key is related in connection with it." "I think it matters when friends lend things."
+        - type: sort
+          id: lines
+          evidence: guided
+          prompt: Whose voice is each line?
+          categories:
+            - { id: verse, label: "The verse" }
+            - { id: report, label: "A context report" }
+            - { id: comm, label: "A commentary" }
+            - { id: me, label: "My own idea" }
+          items:
+            - { id: a, text: "If you judge between people, judge justly.", category: verse, feedback: "This restates the verse's second request." }
+            - { id: b, text: "al-Tabari prefers that it speaks to those in authority.", category: comm, feedback: "A commentator is named with his reading." }
+            - { id: c, text: "A disagreement over a key is related in connection with it.", category: report, feedback: "It is a telling about an event connected with the verse." }
+            - { id: d, text: "I think it matters when friends lend things.", category: me, feedback: "\"I think\" marks your own idea." }
+          hint: "Ask of each line who would have to be its author."
+    - id: check
+      title: Check the translation
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:4:58"
+          teach: |
+            This translation gives the first request as restoring deposits to their owners, and the second as judging justly if you judge between people.
+        - type: choice
+          id: word
+          evidence: guided
+          prompt: "Which claim about the word \"deposits\" can you support from the page alone?"
+          options:
+            - { id: there, text: "This English translation uses the word.", correct: true, feedback: "Yes. You can see it." }
+            - { id: only, text: "No other English word could ever be used.", feedback: "The page has only one translation and shows nothing about others." }
+            - { id: money, text: "The verse is only about money.", feedback: "The word alone does not fix the reach of the verse. Commentators such as Ibn Kathir read all trusts." }
+          unsure: "Which claim could you point at?"
+          hint: "Ask what you can see and what you would be adding."
+    - id: card
+      title: Write the card
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked card
+          setup: "Here is a card about an invented notice, \"Borrowers must return the lamps\"."
+          moves:
+            - { label: Notice, text: "\"Return the lamps.\"" }
+            - { label: Account, text: "Someone relates that it was written after a lamp went missing." }
+            - { label: Reading, text: "The hall keeper reads it as including torches." }
+            - { label: Me, text: "I wonder whether candles count. I would need to ask." }
+        - type: teachback
+          id: card
+          prompt: "Make your own card for 4:58 with four labelled parts: verse, context report, commentary and me."
+          model: |
+            Verse: give deposits back to their owners; if you judge between people, judge justly. Context report: commentators relate a disagreement over a key, and the accounts differ. Commentary: al-Tabari prefers that it speaks to those in authority. Me: I wonder what counts as a trust between friends; that needs study.
+          criteria:
+            - "Each line is labelled with its voice."
+            - "No commentator's reading appears as the verse's words."
+            - "My own part is marked as my own."
+        - type: choice
+          id: newcard
+          evidence: independent
+          prompt: "A classmate adds: \"al-Qurtubi says it is general, so the verse says so.\" Where does this belong?"
+          options:
+            - { id: comm, text: "In the commentary box, with al-Qurtubi's name and without \"the verse says\".", correct: true, feedback: "Yes. It is his finding, not new words in the verse." }
+            - { id: verse, text: "In the verse box, because it agrees with the verse.", feedback: "Agreement with a verse does not turn a reading into the verse." }
+            - { id: me, text: "In the Me box, since the classmate wrote it.", feedback: "The classmate passed it on. The view is al-Qurtubi's." }
+          unsure: "Whose view is it really?"
+          hint: "Ask who is the source of the view."
+          retry:
+            prompt: "Another one: a note says, \"Ibn Kathir reads all trusts, so this is what the words mean for certain.\""
+            options:
+              - { id: named, text: "Commentary box: his reading, without \"for certain\".", correct: true, feedback: "Yes. A named reading is not certainty." }
+              - { id: verse, text: "Verse box: it is now settled.", feedback: "A reading is not the verse, and one reading is not certainty." }
+              - { id: report, text: "Context report box: it tells of an event.", feedback: "It tells of no event. It explains the meaning." }
+  product: "A four-part reading card for 4:58."
+  self_check:
+    - "My card has four labelled voices."
+    - "I did not write a commentator's view as the verse."
+    - "I noted that the context accounts differ."
+    - "My own question is marked as needing a check or study."
+  paper: "Draw four boxes on a page and copy the four lines from the story into the right boxes, then write your own card in the same way."
+checks:
+  a:
+    id: qr-g11.u1.ca
+    title: Check A
+    items:
+      - id: qr-g11.u1.ca.1
+        goal: qr-g11.u1.o1
+        kind: recall
+        rationale: "Recall of the voices, from lesson 1."
+        type: choice
+        prompt: "Which of these is a context report?"
+        options:
+          - { id: event, text: "A commentator relates an occasion connected with a verse.", correct: true, feedback: "Yes. It tells of an event, as someone passes it on." }
+          - { id: words, text: "The words of the verse in the Arabic text.", feedback: "Those are the verse itself." }
+          - { id: mine, text: "A reader's note saying what she thinks it means.", feedback: "That is the reader's own idea." }
+        unsure: "Which one is about something that happened?"
+        hint: "Ask who is speaking and what kind of thing is being told."
+      - id: qr-g11.u1.ca.2
+        goal: qr-g11.u1.o2
+        kind: meaning
+        rationale: "Meaning of translation as interpretation, from lesson 2."
+        type: choice
+        prompt: "What does it mean to say a translation is an interpretation?"
+        options:
+          - { id: choose, text: "The translator chooses words, and each choice says something about the meaning.", correct: true, feedback: "Yes. Choices shape what an English reader pictures." }
+          - { id: copy, text: "The translator copies the meaning with no choices at all.", feedback: "Any rendering into another language involves choosing." }
+          - { id: false, text: "A translation is always wrong, so it should not be read.", feedback: "Choices do not make it worthless. They mean claims need care." }
+        unsure: "What does a translator have to decide?"
+        hint: "Think about what happens when a word has more than one possible English version."
+      - id: qr-g11.u1.ca.3
+        goal: qr-g11.u1.o4
+        kind: source
+        show: "q:16:90"
+        rationale: "Sorting what can be checked from the page, from lesson 4."
+        type: choice
+        prompt: "Which question can you answer from the English shown?"
+        options:
+          - { id: forbid, text: "Does the English name anything that Allah forbids?", correct: true, feedback: "Yes. Read the second part of the sentence." }
+          - { id: best, text: "Which commentator explains justice best?", feedback: "The page shows no commentator. That needs study." }
+          - { id: cases, text: "How does this decide a dispute between two neighbours?", feedback: "The words are general. Applying them needs more than the page." }
+        unsure: "Which question only asks you to look?"
+        hint: "Ask whether reading the shown words is enough to answer."
+      - id: qr-g11.u1.ca.4
+        goal: qr-g11.u1.o3
+        kind: apply
+        rationale: "Attributing without ranking, from lesson 3."
+        type: choice
+        prompt: "On the balance in 55:7-9, al-Tabari says it is justice and al-Zamakhshari says it is every instrument of measure. Which sentence reports this fairly?"
+        options:
+          - { id: fair, text: "al-Tabari reads the balance as justice; al-Zamakhshari, of the Mutazili school, as every instrument of measure.", correct: true, feedback: "Yes. Both views carry their names and neither is crowned." }
+          - { id: win, text: "al-Tabari is right and al-Zamakhshari missed the point.", feedback: "This gives a verdict with no reason." }
+          - { id: blur, text: "Commentators say the balance is justice.", feedback: "This hides the difference and drops the names." }
+        unsure: "Which sentence keeps both views and both names?"
+        hint: "Ask whether the sentence reports, judges or blurs."
+      - id: qr-g11.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a commentary read as the verse."
+        type: choice
+        prompt: "A worksheet says: \"Verse 55:7-9 tells us the balance means every measuring instrument.\" What is the best correction?"
+        options:
+          - { id: name, text: "Give it as al-Zamakhshari's reading, not as something the verse tells us.", correct: true, feedback: "Yes. The verse speaks of a measure; that wider wording is a commentator's reading." }
+          - { id: keep, text: "Keep it, because a commentator explained it so it is part of the verse.", feedback: "An explanation is about the verse. It is not the verse." }
+          - { id: none, text: "Remove it, because commentary should never appear beside a verse.", feedback: "Commentary can help when it is labelled." }
+        unsure: "Whose words are these: the verse's or a commentator's?"
+        hint: "Ask who first said it."
+  b:
+    id: qr-g11.u1.cb
+    title: Check B
+    items:
+      - id: qr-g11.u1.cb.1
+        goal: qr-g11.u1.o3
+        kind: recall
+        rationale: "Recall of the commentators met in lesson 3."
+        type: choice
+        prompt: "Which commentator does this course introduce as a scholar of the Mutazili school?"
+        options:
+          - { id: zam, text: "al-Zamakhshari", correct: true, feedback: "Yes." }
+          - { id: tab, text: "al-Tabari", feedback: "al-Tabari is the writer who reports several views and prefers one." }
+          - { id: qur, text: "al-Qurtubi", feedback: "al-Qurtubi is the writer who finds 4:58 most evidently general." }
+        unsure: "Think of the writer whose school is named before his view."
+        hint: "Ask which writer had his school named before his view was given."
+      - id: qr-g11.u1.cb.2
+        goal: qr-g11.u1.o4
+        kind: meaning
+        rationale: "Meaning of a scholarly question, from lesson 4."
+        type: choice
+        prompt: "What makes a question a scholarly question?"
+        options:
+          - { id: need, text: "Answering it needs training, more sources and careful weighing.", correct: true, feedback: "Yes. Looking at the page is not enough." }
+          - { id: hard, text: "It contains a long word.", feedback: "Long words do not make a question scholarly." }
+          - { id: none, text: "Nobody is allowed to think about it.", feedback: "Thinking is fine. Settling it needs more than a glance." }
+        unsure: "Compare it with a question you can answer by looking."
+        hint: "Ask what you would need before you could answer well."
+      - id: qr-g11.u1.cb.3
+        goal: qr-g11.u1.o1
+        kind: source
+        show: "q:5:8"
+        rationale: "Separating verse from commentary, from lesson 1."
+        type: choice
+        prompt: "Which of these is in the verse shown, and not a commentator's explanation added to it?"
+        options:
+          - { id: hate, text: "Hatred of a people must not lead you to deal unjustly.", correct: true, feedback: "Yes. It restates words in the verse." }
+          - { id: kin, text: "A father is to treat his children equally.", feedback: "That comes from a report a commentator adds. It is not in these words." }
+          - { id: plain, text: "Justice is owed even more to some people than to others.", feedback: "The verse asks for just dealing without grading who gets more of it." }
+        unsure: "Read the verse and point to each part."
+        hint: "Ask which sentence you could find in the words themselves."
+      - id: qr-g11.u1.cb.4
+        goal: qr-g11.u1.o2
+        kind: apply
+        rationale: "Applying care with translated words, from lesson 2."
+        type: choice
+        prompt: "In the English of 5:8 a phrase reads \"witnesses for Allah in equity\". A pupil says \"equity\" is a money word, so the verse is about shares. What is the best reply?"
+        options:
+          - { id: word, text: "\"Equity\" is the translator's choice. Read the sentence and see what it is about before narrowing it.", correct: true, feedback: "Yes. The sentence is about dealing justly, including when hatred pulls." }
+          - { id: money, text: "Right, English words have only one meaning.", feedback: "Many English words have more than one use." }
+          - { id: drop, text: "Ignore the English, as it can tell you nothing.", feedback: "It can tell you much when read with care." }
+        unsure: "What is the rest of the sentence about?"
+        hint: "Read beyond the one word."
+      - id: qr-g11.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a different passage."
+        type: choice
+        prompt: "A leaflet says: \"5:8 says be fair to friend and enemy.\" That wording comes from al-Tabari and Ibn Kathir. How should it be written?"
+        options:
+          - { id: attr, text: "\"al-Tabari and Ibn Kathir read 5:8 as asking fairness to friend and enemy.\"", correct: true, feedback: "Yes. The reading has its owners." }
+          - { id: keep, text: "\"5:8 says it, since the commentators are respected.\"", feedback: "Respect does not turn their wording into the verse's." }
+          - { id: hide, text: "\"Some say it, so nobody knows what 5:8 asks.\"", feedback: "The verse itself asks for just dealing." }
+        unsure: "Which voice used those words?"
+        hint: "Ask who first put it this way."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,220 @@
+id: qr-g11.u5.l18
+unit: qr-g11.u5
+number: 18
+slug: two-accounts-of-two-words
+title: Two accounts of two words
+question: What is justice, what is excellence?
+outcome:
+  id: qr-g11.u5.o2
+  can: compare two accounts of justice and excellence and say who gives each
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: definition
+  term: definition
+  plain: a statement of what a word means
+- id: obligatory
+  term: obligatory
+  plain: required, something owed
+- id: voluntary
+  term: voluntary
+  plain: chosen freely, over and above what is required
+sources:
+- q:16:90
+- w:tafsir-al-tabari
+- w:tafsir-al-kashshaf
+steps:
+- id: open
+  title: Two notebooks
+  minutes: 3
+  blocks:
+  - type: story
+    text: Two made-up students, Huda and Sam, are studying the same verse. Huda's notebook gives one meaning for
+      "justice". Sam's gives a different one. Each notebook names no source.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should the two students find out first?
+    options:
+    - id: who
+      text: Who each meaning comes from.
+      correct: true
+      feedback: Yes. Without a name, neither meaning can be checked.
+    - id: short
+      text: Which meaning is shorter to memorise.
+      feedback: Length does not show where a meaning comes from.
+    - id: vote
+      text: Which meaning more students in the group like.
+      feedback: Liking a meaning does not show who said it or why.
+    unsure: What would let a reader go and check either note?
+    hint: A meaning written without something beside it cannot be followed up.
+- id: read
+  title: Two accounts
+  minutes: 7
+  blocks:
+  - type: source
+    ref: q:16:90
+    teach_heading: Where the words are
+    teach: The verse commands justice and kindness, among other things. It does not define either word within this
+      verse's sentence. Commentators explain them.
+  - type: gloss
+    term: definition
+  - type: text
+    text: '**al-Tabari** relates an account in which *justice* is affirming that God is one, and *excellence* is
+      doing the duties God requires.
+
+
+      **al-Zamakhshari**, a scholar of the Mutazili school, explains *justice* as what is obligatory, and *excellence*
+      as the voluntary extra beyond it.'
+  - type: gloss
+    term: obligatory
+  - type: gloss
+    term: voluntary
+  - type: text
+    text: 'The two accounts do not cut the words in the same place. In the first, doing duties belongs to excellence.
+      In the second, what is owed belongs to justice. So one and the same act may be filed under different words,
+      depending on which account you are using.
+
+
+      This course reports both and gives no verdict between them.'
+  - type: more
+    title: Where this comes from
+    text: al-Tabari (died 310 AH) relates the first account in his commentary on 16:90. al-Zamakhshari (died 538
+      AH) gives the second in his. An AI helper read these; no scholar has checked the restatements.
+    source: w:tafsir-al-tabari
+  - type: more
+    title: The second commentary
+    text: al-Zamakhshari's commentary is called al-Kashshaf. It is named here with its author's school so that you
+      know whose account you are reading.
+    source: w:tafsir-al-kashshaf
+  - type: example
+    title: A worked example
+    setup: 'Someone writes: "Excellence means the voluntary extra."'
+    moves:
+    - label: Name the voice
+      text: This is al-Zamakhshari's account.
+    - label: Keep its scope
+      text: It is one account of the word, not the verse itself.
+    - label: Write it fairly
+      text: '"al-Zamakhshari explains excellence as the voluntary extra."'
+- id: try
+  title: Who says it?
+  minutes: 4
+  blocks:
+  - type: text
+    text: 'Comparing accounts means looking at where each one draws its line. Ask of each: what falls under justice,
+      what falls under excellence, and where do required things go? Then ask what neither account tells you, such
+      as how to judge a particular case you have in front of you.'
+  - type: sort
+    id: who
+    evidence: guided
+    prompt: Put each statement under the account it belongs to.
+    categories:
+    - id: tab
+      label: The account al-Tabari relates
+    - id: zam
+      label: al-Zamakhshari's account
+    items:
+    - id: i1
+      text: Justice is affirming that God is one.
+      category: tab
+      feedback: This is in the account al-Tabari relates.
+    - id: i2
+      text: Justice is what is obligatory.
+      category: zam
+      feedback: This is al-Zamakhshari's explanation.
+    - id: i3
+      text: Excellence is doing the duties.
+      category: tab
+      feedback: Here duties are placed under excellence.
+    - id: i4
+      text: Excellence is the voluntary extra.
+      category: zam
+      feedback: Here excellence goes beyond what is owed.
+    hint: Watch where each account places the things that are required.
+- id: repair
+  title: One meaning or one account?
+  minutes: 3
+  blocks:
+  - type: text
+    text: The words of the verse are general. An account of them can be careful and still leave a particular case
+      undecided. So a careful writer says whose account is used, and says separately what has not been settled.
+  - type: choice
+    id: single
+    evidence: guided
+    prompt: 'Sam writes: "Excellence in 16:90 means voluntary extras. That is simply what the word means." What
+      is the best repair?'
+    options:
+    - id: name
+      text: Say that al-Zamakhshari explains it that way, and that another account differs.
+      correct: true
+      feedback: Yes. The sentence now shows whose explanation it is and leaves room for the other.
+    - id: drop
+      text: Delete the sentence, because commentators disagree and nothing can be said.
+      feedback: A named account can be reported accurately even when others differ.
+    - id: merge
+      text: Write that both accounts say exactly the same thing in different words.
+      feedback: They place duties differently. Saying they are the same hides that.
+    unsure: What does the sentence claim, and who is missing from it?
+    hint: Look for the words "that is simply". What do they leave out?
+- id: transfer
+  title: A new case
+  minutes: 3
+  blocks:
+  - type: choice
+    id: new
+    evidence: independent
+    prompt: A made-up pupil returns a borrowed book on the agreed day and also repairs a torn page she did not tear.
+      Which statement is careful?
+    options:
+    - id: zam
+      text: On al-Zamakhshari's account, the repair looks like an extra beyond what was owed, if it was not owed.
+      correct: true
+      feedback: Yes. It names the account, keeps the "if", and does not claim the verse names this case.
+    - id: verse
+      text: The verse says that repairing a book you did not tear is excellence.
+      feedback: The verse says nothing about books. That is an application, not the words.
+    - id: both
+      text: Every commentator would call the return voluntary and the repair required.
+      feedback: No source you read says this, and it reverses what is owed and what is extra.
+    unsure: Which statement says whose account it uses, and how sure it is?
+    hint: Ask whether each sentence speaks for the verse, for one commentator, or for everyone.
+    reason:
+      prompt: Why is that one careful?
+      options:
+      - id: limit
+        text: It names whose account is used and marks the condition.
+        correct: true
+        feedback: Right.
+      - id: nice
+        text: It praises a kind act.
+        feedback: Praise is not the point. Attribution is.
+    retry:
+      prompt: 'Another card: "Justice in 16:90 is affirming God''s oneness, as al-Zamakhshari says." What is wrong?'
+      options:
+      - id: swap
+        text: 'The name is wrong: that account is the one al-Tabari relates.'
+        correct: true
+        feedback: Yes. al-Zamakhshari explains justice as what is obligatory.
+      - id: verse
+        text: 'Nothing: the verse itself says justice is affirming oneness.'
+        feedback: The verse does not define the word.
+      - id: none
+        text: No commentator gives any account of justice.
+        feedback: Two accounts were read in this lesson.
+recall:
+- id: qr-g11.u5.l18.r1
+  q: How does al-Zamakhshari tell justice from excellence?
+  a: Justice is what is obligatory; excellence is the voluntary extra.
+- id: qr-g11.u5.l18.r2
+  q: What does the account al-Tabari relates say?
+  a: Justice is affirming God's oneness and excellence is doing the duties.
+paper:
+  title: Without a screen
+  text: Draw two boxes. In each, write one account of justice and excellence and the name of the commentator who
+    relates or gives it. Under them, write one sentence saying where the two accounts differ.
