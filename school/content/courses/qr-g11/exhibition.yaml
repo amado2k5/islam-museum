@@ -44,13 +44,13 @@ models:
     label: "Reading: al-Qurtubi finds 4:58 most evidently general. Reason: the verse asks that trusts be returned to their owners. Limit: it does not list every trust."
     comment: "Clear: a named reading, one reason and a limit."
   - level: strong
-    label: "Reading: al-Qurtubi finds the address general, covering officials and ordinary people. Reasons: the verse speaks of trusts and of judging, and nothing in its words names one office. Another view: al-Tabari prefers that it addresses those in authority. Limit: I rely on a restatement of both, and the context reports about the key differ; a reader cannot settle the width of the address from the verse alone."
-    comment: "Strong: reasons from the words, a fair second view and an honest limit."
+    label: "Qur'an 4:58: give trusts back; judge justly if you judge. Reading: al-Qurtubi (on 4:58) finds it general. Reasons: the first command names trusts and no office; it says to give them to their owners, whoever they are. Other view: al-Tabari (on 4:58, vol. 8, pp. 492-493) prefers those in authority, citing the next verse. Limit: I rely on AI restatements. Revision: I changed 'everyone agrees' to 'al-Qurtubi finds', as one reader is not all."
+    comment: "Strong: restated verse, cited reading, two reasons, a fair second view, a limit and a revision with its reason."
 rubric:
-  - { criterion: Verse, look: Is it restated faithfully?, clear: "Nothing added.", strong: "Keeps every part and condition." }
-  - { criterion: Reading, look: Is it attributed?, clear: "Names the commentator.", strong: "States it fairly and precisely." }
+  - { criterion: Verse and citations, look: "Is it restated faithfully, with references?", clear: "Nothing added; verse cited.", strong: "Every part kept; verse and commentary cited accurately." }
+  - { criterion: Reading and reasons, look: "Is it attributed and supported?", clear: "Named, with two reasons.", strong: "Two different reasons, one from the words, own ones marked." }
   - { criterion: Other view, look: Is it weighed?, clear: "Mentions one.", strong: "Gives its best point." }
-  - { criterion: Limit, look: Is it honest?, clear: "Names one.", strong: "Says why it matters." }
-paper: "Fold a sheet into four: Verse, Reading, Other view, Limit. Fill each and underline the commentator's name."
+  - { criterion: Limit and revision, look: "Is it honest and checked?", clear: "Names a limit and one change.", strong: "Says why the limit matters and why the change was made." }
+paper: "Fold a sheet into five: Verse, Reading with two reasons, Other view, Limit, Revision and why. Add references and underline each commentator's name."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

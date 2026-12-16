@@ -26,36 +26,45 @@ Cite as `w:tafsir-al-tabari`, `w:tafsir-ibn-kathir-arabic`, `w:tafsir-al-qurtubi
 
 **4:58** (trusts and judging)
 - al-Tabari (vol. 8, pp. 492-493): reports several views and prefers that it addresses those in authority, about
-  public funds, rights and fair judgement.
+  public funds, rights and fair judgement. His reason is the next verse, on obeying those in authority. He allows
+  that it may have come down about Uthman and been meant for everyone holding a trust.
 - al-Qurtubi: finds it most evidently general, covering officials and ordinary people.
 - Ibn Kathir and al-Zamakhshari: all trusts, for everyone; al-Zamakhshari also records the "officials" view.
 - Context: reports about the key of the Kaaba and Uthman ibn Talha. al-Razi, al-Zamakhshari and al-Jalalayn
   relate that Ali took the key by force and that Uthman accepted Islam on hearing the verse; Ibn Kathir says Uthman
-  had already become Muslim before the conquest and his account from Ibn Ishaq has no struggle. (Say the accounts
+  had already become Muslim before the conquest; the account he takes from Ibn Ishaq mentions no struggle (it does
+  not deny one). (Say the accounts
   differ; do not narrate force in detail; say "a disagreement over the key".)
 - Limit: the reports differ, and an occasion does not by itself settle how wide the address is.
 
 **4:135** (witness even against yourself)
 - al-Tabari: truthful testimony, favouring neither rich nor poor. He links it to a theft case (the Banu Ubayriq)
   and also relates al-Suddi's account of a rich and a poor litigant (vol. 9, p. 303).
+- al-Tabari and al-Zamakhshari: Allah has a greater claim on rich and poor and knows their good; the closing words
+  include twisting testimony or holding it back (al-Tabari also reports a reading about judges).
 - al-Zamakhshari and al-Razi: testifying against oneself means admitting what one owes.
 - al-Qurtubi: jurists differ on whether relatives may testify for each other.
 - Limit: the verse does not say how to weigh loyalty against harm in practice.
 
 **5:8** (justice despite hatred)
-- al-Tabari and Ibn Kathir: be fair to friend and enemy; Ibn Kathir adds a report of a father told to treat his
-  children equally.
+- al-Tabari and Ibn Kathir: be fair to friend and enemy; Ibn Kathir adds a report about a gift to one son, whose father was told
+  to be just among his children (no general parenting rule is drawn).
 - al-Zamakhshari: if justice is owed even to hostile unbelievers, it is owed all the more to believers.
+- al-Zamakhshari reads the hatred here as hatred of those who worship others beside Allah.
 - al-Razi prefers the general reading over linking the verse to one event. (Do not teach the event reports here:
   one concerns a plot and one a blockade.)
 - Limit: "be just" does not say how to check your own bias.
 
 **16:90** (justice and excellence)
-- al-Tabari relates that justice is affirming God's oneness and excellence is doing the duties.
-- al-Zamakhshari: justice is what is obligatory and excellence the voluntary extra.
-- al-Qurtubi collects rival definitions and questions one attributed to Ibn Abbas.
-- Context: al-Qurtubi and Ibn Kathir relate stories of hearers moved by the verse (accounts of how it was received,
-  not a cause of revelation).
+- al-Tabari: justice is fairness, which includes thanking the Giver, so affirming God's oneness falls within it;
+  excellence is patient obedience, doing the duties.
+- al-Zamakhshari: justice is what is obligatory and excellence the voluntary extra. al-Qurtubi records the same
+  split, and Ibn Kathir reads justice as fairness and excellence as encouraged.
+- al-Qurtubi collects rival definitions and questions one attributed to Ibn Abbas. He explains fahsha as any ugly
+  word or deed, munkar as what the sacred law rejects, baghy as pride, wrong and going beyond the limit.
+- Context: al-Qurtubi and Ibn Kathir relate stories of hearers moved by the verse (taught as accounts of how it
+  was received; Ibn Kathir also gives one about its sending down). al-Qurtubi gives from Ikrima that al-Walid ibn
+  al-Mughira asked to hear it again.
 - Limit: the general words do not decide particular cases. (Leave out al-Zamakhshari's remark about sermons.)
 
 **21:78-79** (David, Solomon and the damaged field)
@@ -63,9 +72,10 @@ Cite as `w:tafsir-al-tabari`, `w:tafsir-ibn-kathir-arabic`, `w:tafsir-al-qurtubi
   or vines is not settled and does not matter.
 - al-Zamakhshari: both ruled by revelation and Solomon's replaced David's; he also records the view that both used
   independent reasoning.
-- al-Razi prefers independent reasoning, since David heard Solomon out. al-Qurtubi says most hold it was reasoning,
-  and records disagreement over whether David erred. Ibn Kathir says a judge who reasons and errs is still rewarded
-  once.
+- al-Razi allows both and finds reasoning weightier, one reason being reports that the ruling was not final until
+  Solomon spoke. al-Qurtubi says most hold it was reasoning,
+  and records disagreement over whether David erred. Ibn Kathir says the prophets are protected and, for other
+  judges, cites a hadith: one who strives and errs has one reward.
 - Context: none found. Limit: the details of the case come from reports, not the verse.
 
 **38:26** (judge aright between people)
@@ -74,15 +84,16 @@ Cite as `w:tafsir-al-tabari`, `w:tafsir-ibn-kathir-arabic`, `w:tafsir-al-qurtubi
 - Limit: it gives no procedure for judging.
 
 **55:7-9** (the balance)
-- al-Tabari and al-Jalalayn: the balance is justice. al-Qurtubi also records the physical scale, the Qur'an or the
+- al-Tabari and al-Jalalayn: the balance in verse 7 is justice; on verses 8-9 they speak of real weighing. al-Qurtubi also records the physical scale, the Qur'an or the
   scale of the Last Day. al-Zamakhshari: every instrument of measure.
 - Limit: literal and figurative readings are both possible.
 
 **83:1-3** (short measure)
-- Ibn Kathir: taking extra when receiving and giving less when paying. al-Zamakhshari notes the wording shows the
+- Ibn Kathir: cheating either by taking extra when receiving or by giving less when paying. al-Zamakhshari notes the wording shows the
   taking harms people.
 - Context: a report from Ibn Abbas that the people of Madinah measured badly; al-Qurtubi relates from Abu
-  Hurayrah a man with two measures. Whether the surah is Makkan or Madinan is disputed.
+  Hurayrah a man with two measures. Whether the surah is Makkan or Madinan is disputed (al-Qurtubi also records
+  "between the two cities"; Ibn Kathir calls it Madinan).
 - Limit: applying it beyond weighing is an inference.
 
 ## Unit 1. How to read a passage about justice

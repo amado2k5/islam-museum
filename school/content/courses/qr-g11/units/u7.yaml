@@ -4,7 +4,7 @@ slug: unit-7
 title: Judging with knowledge
 question: How can two good judges differ?
 intro: |
-  Two verses tell of David and Solomon giving judgement about a field, and one verse charges David to judge between people with truth. In this unit you restate them, hear what commentators said about how the two judged, and mark what the verses do not give.
+  Two verses tell of Dawud (David) and Sulayman (Solomon), prophets of Allah, giving judgement about a field, and one verse charges David to judge between people with truth. In this unit you restate them, hear what commentators said about how the two judged, and mark what the verses do not give.
 lessons: [qr-g11.u7.l25, qr-g11.u7.l26, qr-g11.u7.l27, qr-g11.u7.l28]
 likely_error: "Calling one of the two foolish, or treating a commentator's view of their judgements as the words of the verses."
 repair: "Keep both verses together: each was given judgement and knowledge. Report what each commentator says, with the name, and with respect."
@@ -51,7 +51,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            al-Zamakhshari, a scholar of the Mutazili school, says both ruled by revelation and Solomon's ruling replaced David's; he also records the view that both used independent reasoning. al-Razi prefers reasoning, since David heard Solomon out. On paper, make two columns, one for each man, and write what each says.
+            al-Zamakhshari, a scholar of the Mutazili school, says both ruled by revelation and Solomon's ruling replaced David's; he also records the view that both used independent reasoning. al-Razi finds reasoning weightier; one reason is that reports say David had not finalised his ruling until Solomon spoke. On paper, make two columns, one for each man, and write what each says.
         - type: selfcheck
           id: columns
           prompt: Check your two columns.
@@ -186,13 +186,13 @@ checks:
         show: "q:21:78-79"
         rationale: "Restating the field verses, taught in lesson 25."
         type: choice
-        prompt: "Which restatement keeps to these verses?"
+        prompt: "Which short summary of the judging in these verses adds nothing? It need not tell every part."
         options:
           - { id: keep, text: "Two judged about a field that sheep had browsed by night, Solomon was made to understand, and both received judgement and knowledge.", correct: true, feedback: "Yes. Nothing is added." }
           - { id: vine, text: "Sheep destroyed a vineyard, and Solomon ordered the owner of the sheep to pay.", feedback: "The verses name no vineyard and no order to pay." }
           - { id: one, text: "Only Solomon received knowledge, since only he understood the case.", feedback: "The verses say each was given judgement and knowledge." }
         unsure: "Check each detail against the words shown."
-        hint: "A restatement adds no crop, no ruling and no verdict."
+        hint: "The summary should add no crop, no ruling and no verdict."
       - id: qr-g11.u7.cb.4
         goal: qr-g11.u7.o26
         kind: apply
@@ -204,7 +204,7 @@ checks:
           - { id: qur, label: "al-Qurtubi" }
           - { id: tab, label: "al-Tabari" }
         items:
-          - { id: q1, text: "Reasoning is preferable, because David heard Solomon out.", category: razi, feedback: "al-Razi prefers this." }
+          - { id: q1, text: "Reasoning is weightier, since reports say the ruling was not final until Solomon spoke.", category: razi, feedback: "al-Razi prefers this." }
           - { id: q2, text: "Most hold the judging was reasoning, and there is disagreement over whether David erred.", category: qur, feedback: "al-Qurtubi records this." }
           - { id: q3, text: "Whether the crop was grain or vines is not settled.", category: tab, feedback: "al-Tabari says this." }
         hint: "Match each name with what you read about him."

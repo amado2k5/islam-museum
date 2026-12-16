@@ -13,7 +13,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: widen, term: widen, plain: "to show that a teaching reaches more cases" }
-  - { id: allthemore, term: all-the-more argument, plain: "if something is owed in a harder case, it is owed even more in an easier one" }
+  - { id: allthemore, term: all-the-more argument, plain: "if a duty holds even in the harder case, there is all the more reason it holds in the easier one" }
 sources: ["q:5:8", "w:tafsir-al-tabari", "w:tafsir-ibn-kathir-arabic", "w:tafsir-al-kashshaf", "w:tafsir-al-razi"]
 
 steps:
@@ -45,7 +45,7 @@ steps:
           The verse asks believers to be stedfast witnesses for Allah in fairness, not to let hatred of any people lead them into injustice, to deal justly as nearer to their duty, and to observe their duty to Allah, who knows what they do.
       - type: text
         text: |
-          al-Tabari and Ibn Kathir say: be fair to friend and enemy alike. Ibn Kathir adds a report in which a father is told to treat his children equally.
+          al-Tabari and Ibn Kathir say: be fair to friend and enemy alike. Ibn Kathir adds a report about a father who gave a gift to one son. Asked whether he had given his other children the same, he said no. Prophet Muhammad told him to be just among his children, and the father took the gift back.
       - type: text
         text: |
           al-Zamakhshari, a scholar of the Mutazili school, argues like this: if justice is owed even to hostile unbelievers, it is owed all the more to believers. al-Razi prefers to read the verse generally, not tying it to one event.
@@ -62,7 +62,7 @@ steps:
         title: Ibn Kathir
         source: "w:tafsir-ibn-kathir-arabic"
         text: |
-          Ibn Kathir also explains fairness to friend and enemy, and brings in a report of a father told to treat his children equally. The course does not judge the report here.
+          Ibn Kathir also explains fairness to friend and enemy, and brings in the report of the gift, which he says is in the two Sahih collections of hadith. It concerns a gift; the course draws no general rule about parenting from it.
       - type: more
         title: al-Zamakhshari
         source: "w:tafsir-al-kashshaf"
@@ -82,7 +82,7 @@ steps:
         moves:
           - { label: Harder case, text: "Returning a lost item to a rival." }
           - { label: Easier case, text: "Returning one to a member of your own club." }
-          - { label: Conclusion, text: "If it is owed in the first, it is owed all the more in the second." }
+          - { label: Conclusion, text: "If it is owed in the first, there is even less room to doubt it in the second. Nobody is owed less." }
 
   - id: try
     title: Who said it?
@@ -97,7 +97,7 @@ steps:
           - { id: zam, label: al-Zamakhshari }
           - { id: razi, label: al-Razi }
         items:
-          - { id: a, text: "Brings in a report about a father and his children.", category: kathir, feedback: "This report is mentioned with Ibn Kathir." }
+          - { id: a, text: "Brings in a report about a father's gift to one child.", category: kathir, feedback: "This report is mentioned with Ibn Kathir." }
           - { id: b, text: "Argues that what is owed to hostile unbelievers is owed all the more to believers.", category: zam, feedback: "This is al-Zamakhshari's argument." }
           - { id: c, text: "Prefers a general reading to one tied to a single event.", category: razi, feedback: "This is al-Razi's preference." }
         hint: "Recall what each name was paired with: a report, an argument, a preference."
@@ -111,7 +111,7 @@ steps:
         evidence: independent
         prompt: A fictional coach says, "I am careful to be fair to the visiting team, so a bit of unfairness among my own players hardly matters." Which answer uses an all-the-more argument correctly?
         options:
-          - { id: more, text: "If fairness is owed to the visitors, it is owed all the more among your own players.", correct: true, feedback: "Yes. It moves from the harder case to the easier one." }
+          - { id: more, text: "If fairness is owed to the visitors, it is owed all the more among your own players.", correct: true, feedback: "Yes. It makes the duty surer among your own, and takes nothing from the visitors." }
           - { id: less, text: "Since your players are your own, they can be expected to accept less fairness.", feedback: "That turns the argument round. Closeness does not reduce what is owed." }
           - { id: none, text: "The verse speaks of hatred, so it cannot bear on fairness to your own side.", feedback: "The commentators you read carry the call beyond those one hates." }
         unsure: "Which is harder: being fair to those you oppose, or to your own?"
@@ -119,9 +119,9 @@ steps:
         retry:
           prompt: "A new example. A fictional family game has house rules, and a parent says they are kept strictly with guests only. Which answer widens fairness correctly?"
           options:
-            - { id: kids, text: "Fairness is not for guests alone; the children are to be treated evenly too.", correct: true, feedback: "Yes. Equal treatment of children also appears in the report Ibn Kathir brings in." }
+            - { id: kids, text: "Fairness is not for guests alone; the children are to be treated evenly too.", correct: true, feedback: "Yes. The report Ibn Kathir brings in also speaks of fairness among children, in the matter of a gift." }
             - { id: guests, text: "Guests come first, and the children can have whatever is left.", feedback: "This narrows fairness to guests." }
-            - { id: same, text: "Every child must be given identical things on every occasion, whatever their needs.", feedback: "The lesson showed a call to equal treatment, and gave no such detailed rule." }
+            - { id: same, text: "Every child must be given identical things on every occasion, whatever their needs.", feedback: "The report in the lesson concerns a gift. It gives no such rule." }
 
 recall:
   - { id: qr-g11.u4.l14.r1, q: "What do al-Tabari and Ibn Kathir say about friend and enemy?", a: "To be fair to both." }

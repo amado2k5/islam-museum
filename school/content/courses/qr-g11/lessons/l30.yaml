@@ -73,6 +73,16 @@ steps:
         source: "w:tafsir-al-tabari"
         text: "al-Tabari's commentary on 4:58, volume 8, pages 492 to 493."
 
+      - type: teachback
+        id: evaluate
+        prompt: "al-Tabari reads 4:58 beside the next verse, about obeying those in authority. In two or three sentences, say what that reason supports and what it does not show."
+        model: |
+          It supports reading those in authority as the people chiefly addressed, since the next verse turns to those under them. It does not show that nobody else holds a trust, and al-Tabari himself allows the wider cover.
+        criteria:
+          - "It states the reason accurately."
+          - "It says what the reason supports."
+          - "It names something the reason does not show."
+
   - id: try
     title: Weigh the reasons
     minutes: 5
@@ -82,7 +92,7 @@ steps:
         setup: "Reading: al-Qurtubi finds the address general."
         moves:
           - { label: Support, text: "The verse names no office." }
-          - { label: Objection, text: "al-Tabari prefers those in authority, since judging between people is often their work." }
+          - { label: Objection, text: "al-Tabari prefers those in authority. He points to the next verse, which tells people to obey those in authority." }
           - { label: Reply, text: "Anyone may be handed a trust, so the first command reaches widely." }
       - type: sort
         id: kind

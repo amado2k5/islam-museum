@@ -64,16 +64,24 @@ steps:
   - type: gloss
     term: cause
   - type: text
-    text: '**al-Qurtubi** and **Ibn Kathir** relate stories of hearers who were moved by this verse.
+    text: '**al-Qurtubi** and **Ibn Kathir** relate stories of hearers who were moved by this verse. In one that al-Qurtubi gives from Ikrima, Prophet Muhammad recited it to al-Walid ibn al-Mughira, who asked to hear it again and praised its sweetness. Ikrima belonged to the generation after the Companions, so as given here this is not an eyewitness telling.
 
 
       These are accounts of how the verse was *received*. They are not offered here as a cause of revelation. This
-      lesson does not judge how strong each story is, and it does not retell their details.
+      lesson does not judge how strong each story is, and it does not test them.
 
 
       So there are three different things to keep apart: what the verse says, what a story says about a hearer,
       and what would count as a cause of revelation. A story of the second kind can help you imagine the verse being
       heard. It cannot by itself settle what justice or excellence requires.'
+  - type: teachback
+    id: walid
+    prompt: From the account about al-Walid, write what it says happened, and one thing it cannot show.
+    model: It says that al-Walid asked to hear the verse again and praised it, as al-Qurtubi gives it from Ikrima. It cannot show what justice or excellence requires, or why the verse came down.
+    criteria:
+    - It names who gives the account.
+    - It reports only what the account says.
+    - It states one thing the account cannot show.
   - type: more
     title: Where the stories are
     text: Both commentators include such stories in their entries on 16:90. An AI helper read these in Arabic; no

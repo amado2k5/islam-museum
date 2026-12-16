@@ -7,10 +7,11 @@ intro: |
   Qur'an 4:135 asks for firmness in justice, even when the truth counts against oneself or one's family. In this unit you restate the verse with its conditions, meet two commentators on testimony against oneself, weigh the pull of loyalty, and learn where jurists differ.
 lessons: [qr-g11.u3.l9, qr-g11.u3.l10, qr-g11.u3.l11, qr-g11.u3.l12]
 likely_error: "Thinking that loyalty to someone close is a good reason to stay silent or to bend what you know."
-repair: "Say what you know, mark what you do not know, and add no guess. If speaking could put someone at risk, tell a trusted adult."
+repair: "Say what you know, mark what you do not know, and add no guess. If speaking could put someone at risk, tell a trusted adult. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. Do not wait to collect proof."
 summary_points:
   - "Qur'an 4:135 asks for firmness in justice as witnesses for Allah, even against oneself, parents or relatives, for rich and poor alike."
   - "al-Zamakhshari and al-Razi read testimony against oneself as admitting what one owes."
+  - "al-Tabari reports that twisting testimony or holding it back is one reading of the closing warning."
   - "The verse does not say how to weigh loyalty against harm in practice."
   - "al-Qurtubi records that jurists differ on whether relatives may testify for each other."
 key_visual: qr-g11-u3-pulls
@@ -104,7 +105,7 @@ checks:
         kind: meaning
         rationale: "Restating the verse with its conditions, lesson 9."
         type: choice
-        prompt: "Which restatement of Qur'an 4:135 adds nothing and keeps its main conditions?"
+        prompt: "Which short summary of the request in Qur'an 4:135 adds nothing and keeps its main conditions?"
         options:
           - { id: full, text: "Be firm in justice as witnesses for Allah, even against yourselves or family, for rich or poor, and do not let passion turn you from truth.", correct: true, feedback: "Yes. It keeps who is named and the warning." }
           - { id: enemy, text: "Be firm in justice as witnesses for Allah, especially against people you dislike.", feedback: "Dislike is not what this verse names." }
@@ -184,7 +185,7 @@ checks:
         type: choice
         prompt: "According to the verse shown, why is the witness not to lean on account of a person's wealth or poverty?"
         options:
-          - { id: nearer, text: "Allah is nearer to both of them than the witnesses are.", correct: true, feedback: "Yes. The verse gives this before warning against passion." }
+          - { id: nearer, text: "Allah has a greater claim on both of them than the witnesses have.", correct: true, feedback: "Yes. Pickthall writes 'nearer unto both'. al-Tabari explains it as a greater claim and better knowledge of their good, not distance." }
           - { id: same, text: "Rich and poor people have the same amount of money in the end.", feedback: "The verse says nothing of the kind." }
           - { id: none, text: "Money matters are outside testimony.", feedback: "The verse names the case of a rich or poor person within testimony." }
         unsure: "Find the words about the rich and the poor and read on."

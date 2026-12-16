@@ -57,9 +57,9 @@ steps:
 
           al-Razi, al-Zamakhshari and al-Jalalayn relate a disagreement over the key between Ali and Uthman, and that Uthman accepted Islam on hearing the verse.
 
-          Ibn Kathir says Uthman had already become Muslim before the conquest of Makkah, and his account, taken from Ibn Ishaq, has no struggle.
+          Ibn Kathir says Uthman had already become Muslim before the conquest of Makkah, and the account he takes from Ibn Ishaq mentions no struggle over the key.
 
-          So the accounts differ about whether there was a disagreement and when Uthman became Muslim. This course does not judge how strong each report is.
+          So they differ on when Uthman became Muslim. On a struggle, one telling affirms it and the other says nothing. Silence is not a denial. This course does not judge how strong each report is.
       - type: more
         title: al-Razi
         source: "w:tafsir-al-razi"
@@ -85,7 +85,7 @@ steps:
         setup: "A careful report of the difference:"
         moves:
           - { label: Who, text: "al-Razi and others relate a disagreement over the key." }
-          - { label: Other view, text: "Ibn Kathir's account has no struggle." }
+          - { label: Other view, text: "The account Ibn Kathir takes from Ibn Ishaq mentions no struggle and does not deny one." }
           - { label: Verse, text: "The verse itself mentions neither." }
 
   - id: try
@@ -104,7 +104,7 @@ steps:
           - { id: i1, text: "Uthman accepted Islam on hearing the verse.", category: razi, feedback: "This belongs to al-Razi's side of the accounts." }
           - { id: i2, text: "Uthman was already Muslim before the conquest of Makkah.", category: kathir, feedback: "This is Ibn Kathir's statement." }
           - { id: i3, text: "Give deposits back to their owners.", category: verse, feedback: "This is the verse's own request." }
-          - { id: i4, text: "There was no struggle in the account from Ibn Ishaq.", category: kathir, feedback: "Ibn Kathir gives this account." }
+          - { id: i4, text: "The account from Ibn Ishaq mentions no struggle over the key.", category: kathir, feedback: "Ibn Kathir gives this account." }
         hint: "Ask whether each sentence is a telling or the verse's own words, and whose."
 
   - id: repair
@@ -161,7 +161,7 @@ steps:
 
 recall:
   - { id: qr-g11.u2.l7.r1, q: "What do al-Razi, al-Zamakhshari and al-Jalalayn relate?", a: "A disagreement over the key between Ali and Uthman ibn Talha, and that Uthman accepted Islam on hearing the verse." }
-  - { id: qr-g11.u2.l7.r2, q: "How does Ibn Kathir's account differ?", a: "He says Uthman was already Muslim before the conquest of Makkah, and his account has no struggle." }
+  - { id: qr-g11.u2.l7.r2, q: "How does Ibn Kathir's account differ?", a: "He says Uthman was already Muslim before the conquest of Makkah, and the account he takes from Ibn Ishaq mentions no struggle." }
 
 explore:
   - title: A difference card

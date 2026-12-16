@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: restate, term: restate, plain: "say the same thing in your own words, adding and removing nothing" }
   - { id: condition, term: condition, plain: "a part that says when something applies, often beginning with \"if\"" }
-  - { id: trust, term: trust, plain: "something put in a person's care that they are expected to give back" }
+  - { id: trust, term: trust, plain: "something put in a person's care to give back, or a duty or right they must faithfully carry out" }
 sources: ["q:4:58"]
 
 steps:
@@ -80,9 +80,9 @@ steps:
           - { id: drop, label: "Drops something" }
         items:
           - { id: i1, text: "\"Return what was put in your care, and if you judge between people, do it justly.\"", category: ok, feedback: "Both requests are there and the condition is kept." }
-          - { id: i2, text: "\"Return deposits, and everyone must act as a judge.\"", category: add, feedback: "The verse does not say that everyone must judge." }
+          - { id: i2, text: "\"Return deposits, everyone must take up judging, and those who judge must do it justly.\"", category: add, feedback: "Nothing is lost, but the verse does not say that everyone must judge." }
           - { id: i3, text: "\"Judge justly between people.\"", category: drop, feedback: "The first request, to give deposits back, has been lost." }
-          - { id: i4, text: "\"Judge justly, and return deposits within one week.\"", category: add, feedback: "No time limit is in the verse." }
+          - { id: i4, text: "\"Return deposits within one week, and if you judge between people, judge justly.\"", category: add, feedback: "No time limit is in the verse." }
         hint: "Check each restatement against the two requests and the word \"if\"."
 
   - id: repair
@@ -95,7 +95,7 @@ steps:
 
           A good method is to take one part of the sentence at a time. First, what is to be given back, and to whom? Second, when does the other request apply? Third, how should it be done? Then read your sentence beside the verse and cross out anything you cannot point to.
 
-          The verse also describes what it asks as good advice from Allah and says that Allah hears and sees. These words are part of the sentence too, so a full restatement does not treat the requests as if they stood alone.
+          The verse also describes what it asks as good advice from Allah and says that Allah hears and sees. These words are part of the sentence too, so a full restatement includes them. A shorter summary of the two requests can be accurate, but it should be called a summary of the requests, not a restatement of the whole verse.
       - type: choice
         id: mend
         evidence: guided

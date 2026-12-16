@@ -10,7 +10,7 @@ likely_error: "Shrinking the verse to one story."
 repair: "Say what a report adds and what it does not. A connected event does not by itself set the limit of the words."
 summary_points:
   - "4:58 asks you to give deposits back, and to judge justly if you judge between people."
-  - "al-Tabari prefers that those in authority are addressed; al-Qurtubi finds the verse most evidently general."
+  - "al-Tabari prefers that those in authority are addressed, without saying only they hold trusts; al-Qurtubi finds the verse most evidently general."
   - "The accounts about the key differ, and this course does not rank them."
   - "A fair view gives a reason and names a limitation."
 key_visual: qr-g11-u2-two-readings
@@ -81,7 +81,7 @@ investigation:
           id: note
           prompt: "Write two or three sentences on the reports about the key: what they add and what they do not add."
           model: |
-            Commentators connect the verse with a disagreement over the key of the Ka'bah, though their accounts differ about it. The reports add an occasion. They do not by themselves show how wide the address is, and the verse itself names no key.
+            Commentators connect the verse with the key of the Ka'bah. Some relate a disagreement over it; another account does not mention one. The reports add an occasion. They do not by themselves show how wide the address is, and the verse itself names no key.
           criteria:
             - "It says the accounts differ."
             - "It says what the report adds."
@@ -159,7 +159,7 @@ checks:
         prompt: "Which sentence reports the accounts about the key fairly?"
         options:
           - { id: fair, text: "Some commentators relate a disagreement and a change of faith on hearing the verse; Ibn Kathir's account differs.", correct: true, feedback: "Yes. It reports both without choosing." }
-          - { id: one, text: "All commentators relate the same disagreement.", feedback: "Ibn Kathir's account has no struggle." }
+          - { id: one, text: "All commentators relate the same disagreement.", feedback: "Ibn Kathir says Uthman was already Muslim, and the account he takes from Ibn Ishaq mentions no struggle." }
           - { id: verse, text: "The verse tells of a disagreement over the key.", feedback: "The verse names no key. The accounts are from commentators." }
         unsure: "Which sentence keeps the difference visible?"
         hint: "Check for words like all, and for who is speaking."
@@ -223,7 +223,7 @@ checks:
         type: choice
         prompt: "A student defends al-Tabari's narrower reading of 4:58. Which version is honest?"
         options:
-          - { id: limit, text: "\"al-Tabari prefers it; the verse names no group, and al-Qurtubi reads it more widely.\"", correct: true, feedback: "Yes. It gives support and names what stands against it." }
+          - { id: limit, text: "\"al-Tabari prefers it, pointing to the next verse on obeying those in authority; al-Qurtubi reads it more widely.\"", correct: true, feedback: "Yes. It gives support and names what stands against it." }
           - { id: sure, text: "\"al-Tabari prefers it, so it is certain and nothing is left open.\"", feedback: "Another commentator reads it more widely." }
           - { id: empty, text: "\"I like it best, so it is right.\"", feedback: "Liking a view is not a reason." }
         unsure: "Which version names what stands against it?"

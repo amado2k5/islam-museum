@@ -10,6 +10,7 @@ likely_error: "Thinking that fairness is owed to friends, and that dealing with 
 repair: "Use the same standard for both: the same questions, the same kind of evidence and the same words for the same act."
 summary_points:
   - "Qur'an 5:8 asks for just dealing and forbids letting hatred of any people lead to injustice."
+  - "The verse ties just dealing to taqwa: mindfulness of Allah and care not to disobey Him."
   - "al-Tabari and Ibn Kathir explain fairness to friend and enemy; al-Zamakhshari argues from the harder case to the easier one."
   - "A swap test is the course's own idea for noticing bias. The verse does not give a method."
   - "4:135 and 5:8 share an aim and name different pulls: closeness in one, hatred in the other."
@@ -156,7 +157,7 @@ checks:
         type: choice
         prompt: "What report does Ibn Kathir add when explaining Qur'an 5:8?"
         options:
-          - { id: father, text: "One in which a father is told to treat his children equally.", correct: true, feedback: "Yes." }
+          - { id: father, text: "One in which a father who gave a gift to one son is told to be just among his children.", correct: true, feedback: "Yes." }
           - { id: judge, text: "One in which a judge is told to favour the poor.", feedback: "No such report was given." }
           - { id: trade, text: "One in which a trader is told to lower his prices.", feedback: "No such report was given." }
         unsure: "The report concerns a family."
@@ -166,7 +167,7 @@ checks:
         kind: meaning
         rationale: "Restating without softening, lesson 13."
         type: choice
-        prompt: "Which restatement of Qur'an 5:8 is neither softer nor wider than the verse?"
+        prompt: "Which summary of the part of Qur'an 5:8 about hatred is neither softer nor wider than the verse?"
         options:
           - { id: exact, text: "Do not let hatred of any people lead you to deal unjustly; deal justly.", correct: true, feedback: "Yes." }
           - { id: soft, text: "Try to be fair to people you hate, where this is convenient.", feedback: "This weakens a plain request." }

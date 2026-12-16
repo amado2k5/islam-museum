@@ -14,7 +14,8 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: equity, term: equity, plain: "fair dealing" }
   - { id: stedfast, term: stedfast, plain: "firm, not moved from what is right" }
-sources: ["q:5:8"]
+  - { id: taqwa, term: taqwa, plain: "being mindful of Allah and taking care not to disobey Him" }
+sources: ["q:5:8", "w:tafsir-al-tabari"]
 
 steps:
   - id: open
@@ -49,6 +50,15 @@ steps:
         term: equity
       - type: gloss
         term: stedfast
+      - type: gloss
+        term: taqwa
+      - type: text
+        text: |
+          Pickthall writes "nearer to your duty" and "observe your duty to Allah". The Arabic word behind "duty" is *taqwa*. al-Tabari explains that dealing justly brings a believer nearer to being one of its people, who take care out of fear of Allah not to disobey Him.
+      - type: more
+        title: "Where al-Tabari says this"
+        source: "w:tafsir-al-tabari"
+        text: "al-Tabari's commentary on 5:8. Restated by an AI; no scholar has checked it."
       - type: text
         text: |
           Read the words closely. What is forbidden here is to be led by hatred into unfairness. The verse does not say that the other people are in the right, or that a witness must agree with them. It asks for just dealing with them all the same.

@@ -69,7 +69,7 @@ steps:
       or unit for counting out goods; to *weigh* is to use a scale.
 
 
-      **Ibn Kathir** describes the act as taking extra when receiving and giving less when paying. **al-Zamakhshari**,
+      The verses describe one pattern with both acts. **Ibn Kathir** explains the cheating as either taking extra when receiving or giving less when paying. **al-Zamakhshari**,
       a scholar of the Mutazili school, notes that the wording shows that the taking harms people.'
   - type: more
     title: Ibn Kathir
@@ -113,15 +113,15 @@ steps:
     - id: wide
       text: Woe to all who buy and sell anything.
       feedback: The verses warn a particular way of acting, not all trade.
-    unsure: What must happen in both directions for a person to fit the description?
+    unsure: Which sentence restates all of the description, not one part of it?
     hint: Count the actions that the verses name.
 - id: repair
   title: A careless summary
   minutes: 3
   blocks:
   - type: text
-    text: The commentators' notes help you see the pair. Ibn Kathir's description names receiving and paying. al-Zamakhshari's
-      note draws attention to harm on the taking side. These are their readings of the wording, reported here without
+    text: The commentators' notes help you see the pair. Ibn Kathir's description names receiving and paying, and counts either as cheating. al-Zamakhshari's
+      note draws attention to harm on the taking side. Restating the whole description still takes both halves. These are their readings of the wording, reported here without
       ranking them.
   - type: choice
     id: careless
@@ -147,8 +147,7 @@ steps:
   - type: choice
     id: new
     evidence: independent
-    prompt: A made-up cloth seller uses one ruler when he buys cloth and a shorter one when he sells it. Which statement
-      is careful?
+    prompt: A made-up cloth seller buys cloth measured with a true one-metre ruler. When he sells, he uses a shorter ruler and calls each length a full metre. Which statement is careful?
     options:
     - id: fit
       text: '"He takes by a full measure and gives by a short one, which is the pattern the verses describe."'
@@ -192,7 +191,7 @@ recall:
   a: They ask for full measure when taking, and cause loss when measuring or weighing for others.
 - id: qr-g11.u6.l21.r2
   q: How does Ibn Kathir describe it?
-  a: Taking extra when receiving and giving less when paying.
+  a: Cheating in measure or weight, either by taking extra when receiving or by giving less when paying.
 paper:
   title: Without a screen
   text: 'Draw two arrows: one coming to you (taking), one going out (giving). Write what the verses say under each.

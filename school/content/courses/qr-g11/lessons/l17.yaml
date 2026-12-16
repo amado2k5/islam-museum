@@ -26,6 +26,7 @@ terms:
   plain: to say again in plain words, adding nothing and dropping nothing
 sources:
 - q:16:90
+- w:tafsir-al-qurtubi
 steps:
 - id: open
   title: A summary on a slide
@@ -71,12 +72,20 @@ steps:
     term: restate
   - type: text
     text: 'This translation is by Pickthall, in older English. *Enjoineth* means commands. *Forbiddeth* means forbids.
-      *Lewdness* is shameless indecency, and *abomination* is something hateful.
+      The next note says what the three forbidden words cover.
 
 
       The translation says *kindness*. This unit also uses the word *excellence* (Arabic: ihsan) for that part,
-      because the commentators'' discussion turns on doing something well and going further. A translation chooses
+      because the commentators discuss it as doing good and doing something well. A translation chooses
       one English word, and no single word carries everything.'
+  - type: text
+    text: 'al-Qurtubi explains the Arabic behind the three warnings. *Lewdness* (fahsha) is any ugly word or deed. *Abomination*
+      (munkar) is what the sacred law rejects by forbidding it. *Wickedness* (baghy) is pride, wrong and aggression: going
+      beyond the limit.'
+  - type: more
+    title: Where this comes from
+    text: al-Qurtubi's commentary on 16:90. An AI helper read it in Arabic; no scholar has checked the restatement.
+    source: w:tafsir-al-qurtubi
   - type: example
     title: A worked example
     setup: 'A student''s slide says: "The verse commands justice and forbids wickedness."'

@@ -65,10 +65,11 @@ investigation:
           title: A finished card
           setup: "A made-up pupil's defence."
           moves:
-            - { label: Reading, text: "al-Tabari prefers that 4:58 addresses those in authority." }
-            - { label: Support, text: "My own reason: the verse speaks of judging between people, often the work of someone with power." }
-            - { label: Limit, text: "I read only a short account of him, and the verse's words alone do not settle how wide the address is." }
-            - { label: Revision, text: "I changed 'only rulers' to 'those in authority', because that is what he prefers." }
+            - { label: Verse and reading, text: "4:58: give trusts back, and judge justly if you judge. al-Tabari (on 4:58, vol. 8, pp. 492-493) prefers that those in authority are addressed." }
+            - { label: Two reasons, text: "From the words: the second command concerns judging between people. From al-Tabari: the next verse tells people to obey those in authority." }
+            - { label: Other view, text: "al-Qurtubi (on 4:58) finds it most evidently general, covering officials and ordinary people; the words name no office." }
+            - { label: Limit, text: "I read only a short account of each, and neither reason rules out others who hold trusts." }
+            - { label: Revision, text: "I changed 'only rulers' to 'those in authority', because he prefers that and allows a wider cover." }
         - type: teachback
           id: card
           prompt: "Write your own limitation and revision, then compare with the model."
@@ -163,8 +164,8 @@ checks:
         prompt: "What should a revision record?"
         options:
           - { id: why, text: "What changed and why.", correct: true, feedback: "Yes. It shows the check behind the change." }
-          - { id: count, text: "How many words were added.", feedback: "Length does not show improvement." }
-          - { id: who, text: "Who liked the new version.", feedback: "Approval is not a reason for the change." }
+          - { id: count, text: "The new sentence only, since it replaces the old one.", feedback: "A reader then cannot see what the check found or judge the change." }
+          - { id: who, text: "That a partner agreed the new version reads more smoothly.", feedback: "Smoothness does not show that a gap was closed." }
         unsure: "What would a reader want to know about the change?"
         hint: "Think of the reason for changing."
       - id: qr-g11.u8.cb.2
@@ -175,7 +176,7 @@ checks:
         prompt: "Which best describes a reason that supports a reading?"
         options:
           - { id: add, text: "It adds something a reader can check.", correct: true, feedback: "Yes. It does more than state the claim again." }
-          - { id: again, text: "It states the reading again more firmly.", feedback: "Firmness adds nothing to check." }
+          - { id: again, text: "It names a great scholar who holds the reading.", feedback: "That says who holds it, not why the words support it." }
           - { id: famous, text: "It says the reading is popular.", feedback: "Popularity does not show that the words support it." }
         unsure: "Does it add anything new?"
         hint: "Compare adding with repeating."
@@ -209,9 +210,9 @@ checks:
         kind: apply
         rationale: "Transfer of the likely error to a new setting."
         type: choice
-        prompt: "A made-up speaker says, \"The Qur'an says officials only,\" meaning al-Tabari's preference. What should be said?"
+        prompt: "A made-up speaker says, \"The Qur'an says officials only,\" pointing to al-Tabari. What should be said?"
         options:
-          - { id: his, text: "That is al-Tabari's preference; the verse speaks of trusts and judging.", correct: true, feedback: "Yes. The view keeps its owner." }
+          - { id: his, text: "al-Tabari prefers that those in authority are chiefly addressed; that does not make trusts their duty alone.", correct: true, feedback: "Yes. He also allows that the verse may cover everyone who holds a trust." }
           - { id: right, text: "It is right, since al-Tabari is a great commentator.", feedback: "A commentator's preference is still not the verse's words." }
           - { id: none, text: "No commentator ever discussed officials.", feedback: "al-Tabari did." }
         unsure: "Whose statement is it really?"

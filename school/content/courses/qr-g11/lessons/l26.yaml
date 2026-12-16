@@ -53,12 +53,15 @@ steps:
           David and Solomon gave judgement about a field that people's sheep had browsed by night, and Allah was witness. Allah made Solomon understand the case and gave each of them judgement and knowledge. The hills and birds praised Him with David.
       - type: text
         text: |
-          The verses do not say how each man reached his judgement. Commentators discuss it.
+          Dawud (David) and Sulayman (Solomon) are prophets of Allah, so their case is not that of ordinary judges. The verses do not say how each reached his judgement. Commentators discuss it.
 
           *al-Zamakhshari*, a scholar of the Mutazili school, says both ruled by revelation, and Solomon's ruling replaced David's. He also records another view: that both used *independent reasoning*.
 
-          *al-Razi* prefers independent reasoning, since David heard Solomon out. *al-Qurtubi* says most hold it was reasoning, and records disagreement over whether David erred. *Ibn Kathir* says that a judge who reasons and errs is still rewarded once.
-
+          *al-Razi* allows both and finds reasoning weightier. One reason: many reports say David had not finalised his ruling until
+          he heard Solomon, and a revealed text would have been declared, not held back. *al-Qurtubi* says most hold it was reasoning, and records disagreement over whether David erred. *Ibn Kathir* says Allah protects and supports the prophets. For other judges, he cites a hadith: one who strives to
+          reach a judgement and errs has one reward.
+      - type: text
+        text: |
           *al-Tabari* describes Solomon's arrangement: it restores the crop while the crop's owner benefits from the animals. He says it is not settled whether the crop was grain or vines, and that this does not matter.
       - type: gloss
         term: revelation
@@ -108,9 +111,9 @@ steps:
           - { id: ibn, label: "Ibn Kathir" }
         items:
           - { id: s1, text: "Both ruled by revelation, and the second ruling replaced the first.", category: zam, feedback: "This is al-Zamakhshari's view." }
-          - { id: s2, text: "Reasoning is more likely, because David listened to Solomon.", category: razi, feedback: "al-Razi prefers this." }
-          - { id: s3, text: "A judge who reasons and errs still receives one reward.", category: ibn, feedback: "Ibn Kathir says this." }
-        hint: "Ask who argued from David listening, and who spoke of reward."
+          - { id: s2, text: "Reasoning is weightier, since reports say the ruling was not final until Solomon spoke.", category: razi, feedback: "al-Razi prefers this." }
+          - { id: s3, text: "Cites a hadith of one reward for a judge who strives and errs.", category: ibn, feedback: "Ibn Kathir says this." }
+        hint: "Ask who argued from the ruling not yet being final, and who cited a hadith on reward."
 
   - id: repair
     title: No one is called foolish
@@ -118,7 +121,7 @@ steps:
     blocks:
       - type: text
         text: |
-          It is a mistake to call either man foolish. The verses say both were given judgement and knowledge. Commentators who discuss an error speak with respect. Report what each says, and do not pick a winner for them.
+          It is a mistake to call either man foolish. The verses say both were given judgement and knowledge. The hadith on reward speaks of a judge fit for the work; it gives nobody leave to judge without knowledge. Commentators who discuss an error speak with respect. Report what each says, and do not pick a winner for them.
 
   - id: transfer
     title: Try somewhere new
@@ -149,7 +152,7 @@ steps:
             - { id: verse, text: "The verses name vines, so no commentator is needed.", feedback: "The verses name a field, not a crop." }
 
 recall:
-  - { id: qr-g11.u7.l26.r1, q: "What view of the two judgements does al-Razi prefer, and why?", a: "Independent reasoning, since David heard Solomon out." }
+  - { id: qr-g11.u7.l26.r1, q: "What view of the two judgements does al-Razi prefer, and why?", a: "Independent reasoning; one reason is that reports say David had not finalised his ruling until Solomon spoke." }
   - { id: qr-g11.u7.l26.r2, q: "What two things does al-Zamakhshari say or record?", a: "He says both ruled by revelation and Solomon's ruling replaced David's, and he records the view that both used independent reasoning." }
 
 paper:

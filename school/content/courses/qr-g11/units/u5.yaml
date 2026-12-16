@@ -14,7 +14,7 @@ likely_error: Treating one definition as if it were the meaning of the verse.
 repair: Name who says it. Keep the verse, each commentator's account and your own idea in separate sentences.
 summary_points:
 - The verse commands justice, kindness and giving to kinsfolk, and forbids lewdness, abomination and wickedness.
-- al-Tabari relates one account of justice and excellence; al-Zamakhshari gives another. The course gives no verdict.
+- al-Tabari and al-Zamakhshari divide justice and excellence differently; al-Qurtubi and Ibn Kathir also speak of duty and what goes beyond it. No verdict.
 - al-Qurtubi collects rival definitions and questions one attributed to Ibn Abbas.
 - Stories of hearers moved by the verse tell how it was received, not why it came down.
 - The general words do not by themselves decide particular cases.
@@ -209,9 +209,9 @@ checks:
         words. Which note goes beyond what you were told?
       options:
       - id: a
-        text: al-Qurtubi proves that Ibn Abbas was wrong about the whole verse.
+        text: al-Qurtubi questions a definition, so he rejects every one from Ibn Abbas.
         correct: true
-        feedback: Yes. He is reported to question one definition attributed to Ibn Abbas, not to prove this.
+        feedback: Yes. Questioning one attributed definition does not show that he rejects all of them.
       - id: b
         text: al-Qurtubi collects rival definitions.
         feedback: This was reported.

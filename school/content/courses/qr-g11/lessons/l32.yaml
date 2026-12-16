@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: revise, term: revise, plain: "to change your work for a reason after checking it" }
   - { id: model, term: model, plain: "a sample answer to compare with, not to copy" }
-sources: ["q:5:8", "w:tafsir-al-razi", "w:tafsir-al-tabari"]
+sources: ["q:5:8", "w:tafsir-al-razi", "w:tafsir-al-tabari", "w:tafsir-al-kashshaf"]
 
 steps:
   - id: open
@@ -71,6 +71,10 @@ steps:
         source: "w:tafsir-al-tabari"
         text: "al-Tabari's commentary on 5:8."
       - type: more
+        title: "Where al-Zamakhshari says this"
+        source: "w:tafsir-al-kashshaf"
+        text: "al-Zamakhshari, al-Kashshaf, on 5:8."
+      - type: more
         title: "Where al-Razi says this"
         source: "w:tafsir-al-razi"
         text: "al-Razi, al-Tafsir al-Kabir, on 5:8."
@@ -85,7 +89,7 @@ steps:
         moves:
           - { label: Verse, text: "Hatred of a people must not lead to unfairness." }
           - { label: My support, text: "My own reason, not al-Razi's: the words name any people and do not point to one event." }
-          - { label: Second view, text: "al-Tabari states fairness to friend and enemy." }
+          - { label: Second view, text: "al-Zamakhshari, of the Mutazili school, explains the hatred here as hatred of those who worship others beside Allah, a narrower scope for those words." }
           - { label: Limit, text: "It does not say how to check your own bias." }
       - type: choice
         id: gap
@@ -97,13 +101,23 @@ steps:
             correct: true
             feedback: "Yes. Those parts are missing when you compare with the model."
           - id: longer
-            text: Write "I agree" three more times to make it stronger.
-            feedback: "Repeating a claim adds no support."
+            text: Add that al-Razi is a well-known commentator, so his view needs no other support.
+            feedback: "A scholar's standing is not a reason from the words, and it answers no objection."
           - id: name
             text: Remove al-Razi's name, so it sounds like your own idea.
             feedback: "That hides whose reading it is."
         unsure: "Compare the draft with the parts of the model."
         hint: "Count which parts of a full defence are present."
+
+      - type: teachback
+        id: weigh
+        prompt: "al-Razi reads 5:8 generally; al-Zamakhshari explains its hatred as hatred of idolaters. In two or three sentences, weigh the two against the words of the verse."
+        model: |
+          The words say any people and name no group, which fits al-Razi's wide reading. al-Zamakhshari reads a particular hatred, yet still argues that believers are owed justice all the more. The words alone do not show why he chose that group.
+        criteria:
+          - "It states both views with their owners."
+          - "It tests them against words of the verse."
+          - "It writes a limit of its own."
 
   - id: repair
     title: Revise with a reason

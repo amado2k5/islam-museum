@@ -14,7 +14,7 @@ likely_error: Claiming that the verses name every case of unfairness.
 repair: Say what the words name. For anything beyond them, say "I infer" and state the limit.
 summary_points:
 - 83:1-3 warns those who take full measure and give short.
-- Context reports add a setting; they differ, and the surah's place is disputed.
+- Context reports add a setting; they give different details, and whether the surah is Makkan or Madinan is disputed.
 - The balance in 55:7-9 is read as justice, as a physical scale or every measure, and in other recorded ways.
 - Applying the warning beyond weighing is an inference, to be labelled.
 key_visual: qr-g11-u6-fair-measure
@@ -105,7 +105,7 @@ investigation:
       prompt: Write or say your three-line card for a garden case where someone counts their own share more generously
         than another's.
       model: 'The verses say: woe to those who take full measure and give short when they measure or weigh for others.
-        I infer: recording my own baskets as fuller than my neighbour''s has a similar pattern. The limit is: the
+        I infer: our two baskets hold the same amount, but writing down mine as holding more has a similar pattern. The limit is: the
         verses name measure and weight, not records, and I have not checked any facts about the garden.'
       criteria:
       - The first line stays with the words.
@@ -133,7 +133,7 @@ investigation:
         prompt: 'Another card: "The verses are about Madinah only." What do you say?'
         options:
         - id: open
-          text: A report speaks of Madinah, but the words name no town and the place is disputed.
+          text: A report speaks of Madinah, but the words name no town, and the surah's dating is disputed.
           correct: true
           feedback: Yes.
         - id: 'yes'
@@ -160,7 +160,7 @@ checks:
       kind: recall
       rationale: 'Lesson 21: the two-sided act.'
       type: choice
-      prompt: Who does 83:1-3 warn?
+      prompt: Which gives the whole description of those warned in 83:1-3?
       options:
       - id: a
         text: Those who ask full measure when taking and cause loss when measuring or weighing for others.
@@ -173,7 +173,7 @@ checks:
         text: Those who refuse to trade at all.
         feedback: Refusing to trade is not named.
       unsure: Recall the two halves.
-      hint: It takes both a way of receiving and a way of giving.
+      hint: The description speaks of a way of receiving and a way of giving.
     - id: qr-g11.u6.ca.2
       goal: qr-g11.u6.o2
       kind: meaning
@@ -186,8 +186,8 @@ checks:
         correct: true
         feedback: Yes.
       - id: b
-        text: Proves the place where the surah came down.
-        feedback: The place is disputed.
+        text: Proves when and where the surah came down.
+        feedback: Commentators differ on this.
       - id: c
         text: Replaces the verses' wording.
         feedback: The wording stays.
@@ -294,7 +294,7 @@ checks:
         feedback: Yes.
       - id: b
         text: It is certainly Madinan.
-        feedback: The place is disputed.
+        feedback: Whether it is Makkan or Madinan is disputed.
       - id: c
         text: No account is related about it at all.
         feedback: Accounts are related.
@@ -306,7 +306,7 @@ checks:
       rationale: 'Lesson 23: readings of the balance.'
       show: q:55:7-9
       type: choice
-      prompt: The verses shown speak of the measure. Which reading does al-Tabari give of the balance?
+      prompt: The verses shown speak of the measure. Which reading does al-Tabari give of the balance in 55:7?
       options:
       - id: a
         text: Justice.
