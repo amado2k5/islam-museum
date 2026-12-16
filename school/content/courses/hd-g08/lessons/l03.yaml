@@ -1,0 +1,156 @@
+id: hd-g08.u1.l3
+unit: hd-g08.u1
+number: 3
+slug: same-and-different
+title: What stays and what moves
+question: What stays the same and what differs?
+outcome:
+  id: hd-g08.u1.o3
+  can: mark the shared and differing words of two tellings without merging them
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: telling, term: telling, plain: "one way a report is worded as it is passed on" }
+  - { id: shared, term: shared, plain: "found in both of the things you compare" }
+sources: ["h:bukhari-13", "h:muslim-45"]
+
+steps:
+  - id: open
+    title: Two summaries
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil reads two English summaries. One says *truly has faith*. The other says *truly believes*. She marks this as the first difference between the two reports.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should she check before she keeps that mark?
+        options:
+          - id: source
+            text: Whether the difference is in the reports or only in the English summaries.
+            correct: true
+            feedback: "Yes. Two writers can put the same words into English in two ways."
+          - id: count
+            text: Which summary has more words in it.
+            feedback: "Counting words does not show where a difference comes from."
+          - id: like
+            text: Which English phrase sounds more natural to her.
+            feedback: "Her taste in English cannot show what the reports say."
+        unsure: "Who wrote the English she is reading?"
+        hint: "Ask where each phrase came from."
+
+  - id: read
+    title: Read both again
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: Sahih al-Bukhari 13
+        teach: |
+          Anas ibn Malik narrates that none of you truly has faith until they love for their brother what they love for themselves.
+      - type: source
+        ref: "h:muslim-45"
+        teach_heading: Sahih Muslim 45
+        teach: |
+          Anas ibn Malik narrates the same teaching. The first wording has brother, or he said neighbour. The second starts with an oath, speaks of a servant, and has neighbour, or he said brother.
+      - type: gloss
+        term: telling
+      - type: gloss
+        term: shared
+      - type: text
+        text: |
+          To compare, go through one telling a piece at a time and look for each piece in the other. Write down what you find in both. Then write down what you find in only one. Do not count a gap as a fault: a telling says what it says.
+
+          First, a trap. Faith and believes are our English. In the Arabic text we read in the open dataset, Bukhari 13 and the first wording in Muslim 45 use the same words there. Apart from the added *or he said neighbour*, we read the same Arabic in both.
+
+          So the pupil should cross out the mark she made. Her two summaries differ there, but the reports do not.
+
+          The second wording in Muslim 45 differs more. It begins with an oath. It speaks of *a servant* where the others say *one of you*. It puts neighbour first.
+      - type: example
+        title: A worked example
+        setup: "Compare Bukhari 13 with the first wording in Muslim 45."
+        moves:
+          - { label: Shared, text: "No one truly believes until loving for his brother what he loves for himself." }
+          - { label: Differs, text: "Muslim adds or he said, for his neighbour." }
+          - { label: Not known, text: "Which word was used where Muslim 45 keeps the doubt." }
+
+  - id: try
+    title: Mark it
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: "Think about Bukhari 13 and the second wording in Muslim 45. Is each feature shared, or found in only one of these two?"
+        categories:
+          - { id: shared, label: "Shared by both" }
+          - { id: one, label: "Only in one of them" }
+        items:
+          - { id: love, text: "Loving for another what one loves for oneself.", category: shared, feedback: "The central idea is in both." }
+          - { id: oath, text: "An oath at the start.", category: one, feedback: "Only the second wording in Muslim 45 begins with an oath." }
+          - { id: neigh, text: "The word neighbour.", category: one, feedback: "It is in Muslim 45, not in Bukhari 13." }
+          - { id: brother, text: "The word brother.", category: shared, feedback: "Bukhari 13 has it, and the second wording keeps it after or he said." }
+          - { id: servant, text: "The words a servant.", category: one, feedback: "The text above says these are in the second wording, where the others say one of you." }
+        hint: "Check each feature against both tellings, one after the other."
+        unsure: "Reread the text block about the second wording, then test each feature."
+
+  - id: repair
+    title: Fix the merge
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil writes: by Him in whose hand is my soul, none of you believes until he loves for his brother (Bukhari 13). What went wrong?"
+        options:
+          - id: moved
+            text: The oath from another telling was placed under Bukhari's reference.
+            correct: true
+            feedback: "Yes. The oath belongs to the second wording in Muslim 45."
+          - id: short
+            text: The sentence leaves out the word neighbour, which every telling needs.
+            feedback: "Bukhari 13 does not have neighbour. A telling is not faulty for that."
+          - id: order
+            text: The words should be put in a different order for a display.
+            feedback: "Order for display is not the trouble. Look at where the opening words come from."
+        unsure: "Go through the sentence. Which part can you find in Bukhari 13?"
+        hint: "Match the first few words to a telling."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Notice A says: the library closes at four on Friday. Notice B says: on Friday the library closes at four or maybe five. Which description is fair?"
+        options:
+          - id: fair
+            text: Both mention Friday and four. A gives four as certain; B is unsure between four and five.
+            correct: true
+            feedback: "Yes. You say what is shared, then how they differ, and keep the doubt."
+          - id: merge
+            text: The library closes at five on Friday, according to both notices.
+            feedback: "A does not mention five, and B does not settle it."
+          - id: rank
+            text: Notice A is right and Notice B is careless.
+            feedback: "Nothing shows which is right. Describe what each one says."
+        unsure: "List what each notice says before you compare them."
+        hint: "Check which time each notice states."
+        retry:
+          prompt: "Card A: bring water. Card B: bring water or juice. Which description is fair?"
+          options:
+            - { id: fair, text: "Both mention water. Only B also offers juice.", correct: true, feedback: "Yes. Shared first, then what only one card has." }
+            - { id: merge, text: "Both ask for water and juice.", feedback: "A says nothing about juice, and B says or." }
+            - { id: wrong, text: "B is wrong because it differs from A.", feedback: "A difference alone does not show that either card is wrong." }
+
+recall:
+  - { id: hd-g08.u1.l3.r1, q: "What does the second wording in Muslim 45 have that Bukhari 13 does not?", a: "An oath at the start, the words a servant, and neighbour before brother, joined by or he said." }
+  - { id: hd-g08.u1.l3.r2, q: "Why check whether a difference is only in the English?", a: "Two English writers can word the same Arabic differently, so the reports themselves may not differ there." }
+
+paper:
+  title: Two colours
+  text: |
+    Copy your own summaries of Bukhari 13 and the second wording in Muslim 45, each with its reference. Underline shared ideas in one colour and ideas found in only one of them in another. Note which marks might come from your own English.

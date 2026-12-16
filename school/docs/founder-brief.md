@@ -64,6 +64,13 @@ it. A person should look first at Unit 2 (becoming answerable), Unit 3 (the cond
 (fasting in illness, the ransom in 2:184, shortening the prayer), the grading of Abu Dawud 4398 and the safeguarding
 wording in lessons 24 and 27. It goes live only at your next school deploy.
 
+## Hadith 8, 16 December 2026
+
+`hd-g08` ("One teaching, told in more than one way", 32 lessons) is released in the repository on the AI-review
+route: ChatGPT and Gemini reviewed all of it, every medium or worse finding is fixed or rejected with a reason.
+No teacher or scholar has reviewed it. A scholar should look first at the unit on traits of hypocrisy and at the
+claims about Arabic wording. Going live is your deploy.
+
 ## Islamic Studies 8, 16 December 2026
 
 Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
@@ -180,3 +187,7 @@ route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, r
 No teacher or scholar has reviewed it. It gives no ruling on any family, financial or legal matter. A scholar
 should look first at the lessons on parents and marriage, the debt, riba and waqf lessons, the school differences
 and the lessons on other faiths. Going live is your deploy.
+
+## Hadith 11, 16 December 2026
+
+The second Grade 11 course (32 lessons on commentaries, reports that seem to disagree and applying study with care, ending in a comparison with caveats) is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher or scholar has reviewed it. It gives no ruling and never says which report prevails. A scholar should look first at the restatements of al-Nawawi and Ibn Hajar. Going live is your deploy.

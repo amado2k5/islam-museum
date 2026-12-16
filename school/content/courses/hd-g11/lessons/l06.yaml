@@ -1,0 +1,195 @@
+id: hd-g11.u2.l6
+unit: hd-g11.u2
+number: 6
+slug: a-study-of-seeming-conflicts
+title: A study of seeming conflicts
+question: What is the study of seemingly conflicting reports?
+outcome:
+  id: hd-g11.u2.o6
+  can: name the study of seemingly conflicting reports and the order of steps Ibn Hajar describes
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+- id: reconcile
+  term: reconcile
+  plain: to show that two statements can both stand, without forcing them
+- id: abrogation
+  term: abrogation
+  plain: the view that a later teaching replaced an earlier one
+- id: preference
+  term: preference
+  plain: choosing the stronger of two reports for stated reasons
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A careful order
+  minutes: 3
+  blocks:
+  - type: story
+    text: In the fictional town of Pennywell, Yara finds two statements that seem to disagree. She wants to know whether scholars have a way of working through this.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think a careful scholar tries first?
+    options:
+    - id: rec
+      text: Looking for a way for both statements to stand.
+      correct: true
+      feedback: Good. The next step shows where this fits in an order.
+    - id: drop
+      text: Throwing away whichever statement is less familiar.
+      feedback: Being familiar is not a reason. There is a more careful order.
+    - id: vote
+      text: Asking the most people which one they like.
+      feedback: Liking does not settle what two reports mean.
+    unsure: Think about which step loses the least.
+    hint: Which choice keeps both statements for as long as possible?
+- id: read
+  title: The study and its steps
+  minutes: 7
+  blocks:
+  - type: text
+    text: |-
+      The Islamic sciences have a study called mukhtalif al-hadith. It looks at two acceptable reports that seem to conflict but can be reconciled without strain.
+
+      The museum's record, which cites Ibn Hajar's Nuzhat al-Nazar (pages 71-75), gives the order Ibn Hajar describes: first reconcile, then consider abrogation, then preference, and then suspend judgement. To suspend judgement means to hold back from deciding. It is his account. This course has not checked how other scholarly traditions arrange the steps.
+
+      Al-Shafii wrote a book on the subject, followed by Ibn Qutaybah and al-Tahawi.
+  - type: more
+    title: About this record
+    text: The school takes these points from the museum's record on mukhtalif al-hadith. No scholar has checked the record against the works it cites.
+    source: w:museum-records
+  - type: gloss
+    term: reconcile
+  - type: gloss
+    term: abrogation
+  - type: gloss
+    term: preference
+  - type: text
+    text: |-
+      His order matters. Reconciling comes first because it keeps both reports. Only if that fails do scholars look at the later steps. Each step needs training and evidence.
+
+      Notice what the words acceptable and without strain do. The study is about reports that scholars accept, and about explanations that do not have to twist the words. A forced explanation is not a fair reconciliation. When an explanation feels stretched, a careful reader says so and leaves the question to trained scholars.
+
+      Our course does not carry out these steps to reach a ruling, and no pupil grades a report. We learn his order so that we can understand what a commentator is doing.
+  - type: example
+    title: A worked example
+    setup: A school has two notices about lending books.
+    moves:
+    - label: Reconcile
+      text: 'One is for library books, the other for class books: both stand.'
+    - label: If that failed
+      text: A scholar would next ask whether one replaced the other.
+    - label: Our limit
+      text: With real reports, leave that work to scholars.
+- id: try
+  title: Order the steps
+  minutes: 4
+  blocks:
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Arrange the order Ibn Hajar describes. Start with the step that keeps both reports. Look at whether one replaced the other before comparing strength.
+    items:
+    - id: susp
+      text: Suspend judgement.
+    - id: abr
+      text: Consider abrogation.
+    - id: rec
+      text: Reconcile.
+    - id: pref
+      text: Consider preference.
+    orders:
+    - - rec
+      - abr
+      - pref
+      - susp
+    why: Reconcile keeps both, so it comes first. Then abrogation, then preference. Holding back comes when the others do not settle it.
+    hint: Ask which step keeps both reports, and which step is used only when nothing else works.
+- id: repair
+  title: A step too soon
+  minutes: 3
+  blocks:
+  - type: choice
+    id: soon
+    evidence: guided
+    prompt: A reader sees two sentences that seem to clash and says, "One replaced the other." What did the reader skip?
+    options:
+    - id: rec
+      text: Trying to reconcile them first.
+      correct: true
+      feedback: Yes. Abrogation is not the first step.
+    - id: susp
+      text: Suspending judgement before anything else.
+      feedback: Suspending comes last, after other steps fail.
+    - id: pref
+      text: Choosing the one they prefer by taste.
+      feedback: Preference in this study needs stated reasons, not taste, and it is not first.
+    unsure: Recall the order you arranged.
+    hint: Which step comes before abrogation?
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Two instructions on a wall seem to disagree: "Close the windows at the end of the day" and "Leave the windows open in the art room to let paint dry."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which response follows the first step of Ibn Hajar's order?
+    options:
+    - id: rec
+      text: Read them as a general rule and a special case that can both stand.
+      correct: true
+      feedback: Yes. That is an attempt to reconcile them.
+    - id: abr
+      text: Decide the second sentence must have replaced the first.
+      feedback: That skips the first step. Nothing shows that one replaced the other.
+    - id: pref
+      text: Choose the shorter sentence and ignore the longer one.
+      feedback: Shortness is not a reason, and reconciling comes first.
+    unsure: What would let both instructions be followed?
+    hint: Think about which rooms each sentence is meant for.
+    reason:
+      prompt: Why is this step first?
+      options:
+      - id: keep
+        text: It keeps both statements, if this can be done without strain.
+        correct: true
+        feedback: Yes. Nothing is thrown away.
+      - id: fast
+        text: It is the quickest step to finish.
+        feedback: Speed is not the reason.
+      - id: easy
+        text: It needs no reading of the words.
+        feedback: It needs careful reading.
+    retry:
+      prompt: Another one. "Speak quietly in the reading room" and "Read your poem aloud at the Friday reading." What is the first step?
+      options:
+      - id: rec
+        text: Ask whether they can both stand, for example the Friday reading as a special time.
+        correct: true
+        feedback: Yes. Try reconciling first.
+      - id: abr
+        text: Say the Friday sentence has replaced the quiet one for good.
+        feedback: Nothing shows a replacement.
+      - id: susp
+        text: Give up and refuse to say anything about the two sentences.
+        feedback: Holding back is the last step, not the first.
+recall:
+- id: hd-g11.u2.l6.r1
+  q: What is mukhtalif al-hadith about?
+  a: Two acceptable reports that seem to conflict but can be reconciled without strain.
+- id: hd-g11.u2.l6.r2
+  q: Give the order of steps Ibn Hajar describes.
+  a: Reconcile, then consider abrogation, then preference, then suspend judgement.
+explore:
+- title: A careful order
+  text: Write the four steps on four slips, shuffle them and put them back. Say why reconciling is first.
+  answer: Reconcile, abrogation, preference, suspend judgement. Reconciling is first because it keeps both reports.
+paper:
+  title: Without a screen
+  text: Write the four steps from memory. Next to the first, write an everyday pair of instructions that can both stand, and say how.

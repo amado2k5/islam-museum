@@ -1,0 +1,139 @@
+id: hd-g08.u6.l21
+unit: hd-g08.u6
+number: 21
+slug: three-signs
+title: Three signs
+question: What are the three?
+outcome:
+  id: hd-g08.u6.o21
+  can: name the three signs in one report and match an act to a sign without naming anyone a hypocrite
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: hypocrisy, term: hypocrisy, plain: "in everyday English, showing one thing while something different is really so" }
+  - { id: trust, term: a trust, plain: "something that someone leaves in your care, such as an object or a secret" }
+sources: ["h:bukhari-33"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class is making cards about warnings. One card will carry a report about the signs of hypocrisy. Before anyone writes it, the group wants to guess what such a report might talk about.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A report names signs of hypocrisy. What kind of thing do you expect it to name?
+        options:
+          - { id: acts, text: "Things a person does with words and with what others give them to keep.", correct: true, feedback: "That is what you will find. The report names three things that can be done: two with words and one with something left in your care." }
+          - { id: looks, text: "Things about how a person looks, dresses or speaks in public.", feedback: "Keep this guess in mind and check it against the report. See whether appearance comes up at all." }
+          - { id: thoughts, text: "Secret thoughts and feelings that other people cannot see.", feedback: "It is a fair guess, because hypocrisy is about a mismatch. Read the report and see whether it names thoughts or deeds." }
+        unsure: "Think about where a mismatch between showing and being might show up: in looks, in thoughts or in deeds?"
+        hint: "Ask what another person could actually notice."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-33"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 33), narrated by Abu Hurayrah, says that the signs of a hypocrite are three. When speaking, the person lies. When promising, the person breaks the promise. When trusted, the person betrays the trust.
+        applies: |
+          Each sign is an act. We use the report to check our own acts. This course never decides that a real person is a hypocrite, and you are not asked to.
+      - type: gloss
+        term: hypocrisy
+      - type: gloss
+        term: trust
+      - type: text
+        text: |
+          Notice the pattern. Each part starts with a moment: speaking, promising, being trusted. Then it names what goes wrong at that moment. That pattern helps you remember the three in your own words.
+
+          In everyday English, to lie is to say something you know is not true. An honest mistake is something else. This is our explanation of the word; the report itself only names lying.
+
+          To name a sign well, keep its moment with it. "Betraying" alone is not enough: the report speaks of being trusted. When you quote it, give the reference too, so that a reader can find the words and check what you said.
+      - type: example
+        title: A worked example
+        setup: "A pupil leaves a calculator with a classmate and says, \"Please look after this until tomorrow.\""
+        moves:
+          - { label: The moment, text: "Someone has trusted the classmate with an object." }
+          - { label: Keeping the trust, text: "The classmate looks after it and gives it back tomorrow." }
+          - { label: Betraying the trust, text: "The classmate keeps it or lets others use it without asking." }
+          - { label: Which sign, text: "The third act is the one the report names for being trusted." }
+
+  - id: try
+    title: Match each act
+    minutes: 4
+    blocks:
+      - type: sort
+        id: acts
+        evidence: guided
+        prompt: Each card describes one act by an invented pupil. Which part of the report does it match?
+        categories:
+          - { id: lie, label: Lying when speaking }
+          - { id: promise, label: Breaking a promise }
+          - { id: trust, label: Betraying a trust }
+          - { id: none, label: None of these three }
+        items:
+          - { id: i1, text: "A pupil says a form has been handed in, knowing that it is still in their bag.", category: lie, feedback: "The pupil says something they know is not true." }
+          - { id: i2, text: "A pupil promises to save a seat, then chooses to give it to someone else.", category: promise, feedback: "A promise was made and then broken by choice." }
+          - { id: i3, text: "Without promising anything, a pupil agrees to hold a friend's money, then spends it.", category: trust, feedback: "The money was left in the pupil's care. Spending it betrays that trust." }
+          - { id: i4, text: "A pupil gives a wrong date, truly believing it is right, then corrects it.", category: none, feedback: "This is a mistake, not a lie in the everyday sense: the pupil believed it and put it right." }
+          - { id: i5, text: "A pupil is slow at a maths question and asks for more time.", category: none, feedback: "Nothing here is about speaking falsely, a promise or a trust." }
+        hint: "Ask first what had happened before the act: did someone speak, promise or hand something over?"
+        after: "You sorted acts, not people. One card tells you one thing about one moment."
+
+  - id: repair
+    title: Repair a card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: "A card says: \"The report gives three signs: lying, breaking promises and being rude.\" What should change?"
+        options:
+          - { id: trust, text: "Replace being rude with betraying a trust.", correct: true, feedback: "Yes. The report's third sign is about being trusted. Rudeness is not one of the three in this report." }
+          - { id: add, text: "Keep all of them and add betraying a trust as a fourth.", feedback: "This report says the signs are three. Adding a fourth changes what it says. Check its third sign again." }
+          - { id: drop, text: "Remove breaking promises, because lying already covers it.", feedback: "The report names promising as its own moment. A card should not merge or drop one of the three." }
+        unsure: "Go back to the three moments: speaking, promising, being trusted."
+        hint: "Compare the card with the report one sign at a time."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A sports club wants a small card about this report for its wall. Which card is faithful to it?
+        options:
+          - { id: three, text: "Sahih al-Bukhari 33: three signs, namely lying when speaking, breaking a promise and betraying a trust.", correct: true, feedback: "Yes. It gives the reference and the three signs, and adds nothing about any person." }
+          - { id: judge, text: "Sahih al-Bukhari 33: anyone who is late has broken a promise and is a hypocrite.", feedback: "Being late is not the report's wording, and the card passes judgement on people. Keep to the three acts." }
+          - { id: quick, text: "Sahih al-Bukhari 33: three signs, namely lying, losing your temper and betraying a trust.", feedback: "Two parts fit. One has been swapped for something this report does not say. Read the middle sign again." }
+        reason:
+          prompt: Why is that card faithful?
+          options:
+            - { id: keeps, text: "It keeps the report's three acts and tells where to read them.", correct: true, feedback: "Right. A reader can check it, and no person is labelled." }
+            - { id: short, text: "It is the shortest card, so it cannot contain a mistake.", feedback: "A short card can still be wrong. What matters is whether each part matches the report." }
+            - { id: strong, text: "It sounds serious enough to make people behave.", feedback: "Sounding serious does not make a card accurate. Check it against the report." }
+        unsure: "Check each card's three acts and whether it says something about people that the report does not."
+        hint: "Read each card against the report, part by part."
+        retry:
+          prompt: "Another card says: \"One sign: saying you will do something and then breaking your word. There is nothing else in this report.\" What is wrong?"
+          options:
+            - { id: missing, text: "It gives one of the three and denies the other two.", correct: true, feedback: "Yes. Quoting one sign can be fine if the card says it is one of three. Saying there is nothing else is false." }
+            - { id: number, text: "Nothing, because a card may only hold one sign.", feedback: "A card may show one sign, but then it must not say the report contains nothing else." }
+            - { id: wrong, text: "Breaking your word is not in the report at all.", feedback: "Breaking a promise is one of the three. Look at what the card says after it." }
+
+recall:
+  - { id: hd-g08.u6.l21.r1, q: "What are the three signs in Sahih al-Bukhari number 33?", a: "When speaking, lying; when promising, breaking the promise; and when trusted, betraying the trust. The narrator is Abu Hurayrah." }
+  - { id: hd-g08.u6.l21.r2, q: "What do we use this report for in this course?", a: "To check our own acts. We do not decide that any real person is a hypocrite." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes and label them "speaking", "promising" and "being trusted". Under each, write in your own words what the report says goes wrong there. Add the reference: Sahih al-Bukhari, number 33, narrated by Abu Hurayrah. Then write one invented act for each box, using no names.

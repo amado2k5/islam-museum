@@ -412,3 +412,21 @@ No person has checked any of these.
 - **Nothing was checked character by character** against a second, independent Arabic edition: the text is the
   museum's frozen Tanzil record, compared by the build.
 
+
+## Hadith 8 (`hd-g08`), 16 December 2026: for a scholar or teacher
+
+No person has checked any of these.
+
+- **Readings the course makes itself:** "or he said" as a narrator's doubt; matching the five and six rights by subject; "do not rank" as method; ease gives no permission to drop duties; a warning used on oneself; quotation only for words in front of you.
+- **Arabic:** that al-Bukhari 13 and the first wording of Muslim 45 match apart from the added words (read in the open dataset only); "best" and "good" in al-Bukhari 11 and 12.
+- **Ibn Kathir** (abridged English on quran.com) for hypocrisy of belief and deeds (2:8) and "straight speech" (33:70). That hypocrisy in deeds does not take a Muslim outside Islam is the course's plain reading of that distinction.
+- **Numbering:** the variant numbers come from the open dataset.
+- **Safeguarding lines** (secrets, emergency services, unsafe invitations) are general care, not from a source.
+
+## Hadith 11 (`hd-g11`), 16 December 2026
+
+- **Commentary:** al-Nawawi and Ibn Hajar are restated from online editions read by an AI; page numbers and
+  attributions on fasting, drinking standing, writing, praise and accepting wealth want a scholar's check first.
+- **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
+  record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
+- **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.

@@ -1,0 +1,132 @@
+id: hd-g08.u4.l14
+unit: hd-g08.u4
+number: 14
+slug: two-answers
+title: Two answers on the table
+question: Why might the answers differ?
+outcome:
+  id: hd-g08.u4.o2
+  can: compare two answers to similar questions and say what the reports do not tell
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: compare, term: compare, plain: "to set two things side by side and say what is shared and what differs" }
+  - { id: inference, term: inference, plain: "an idea you work out from what you read, which the text does not state" }
+sources: ["h:bukhari-11", "h:bukhari-12"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two cards lie side by side. One answer speaks of safety from another person's tongue and hand. The other speaks of giving food and offering the greeting of peace. A pupil says: These cannot both be answers to the same kind of question.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read the reports, what will help you most to check the pupil's claim?
+        options:
+          - id: questions
+            text: Reading each question as well as each answer.
+            correct: true
+            feedback: "Yes. The claim is about questions, so the questions are what you need to see."
+          - id: count
+            text: Counting which answer is longer.
+            feedback: "Length does not tell you what either answer replies to."
+          - id: choose
+            text: Choosing the answer you like more.
+            feedback: "Liking one does not show what was asked. You need the questions."
+        unsure: "Which part of each card is missing?"
+        hint: "Look at what the pupil's sentence is about, not only at the two answers."
+
+  - id: read
+    title: Read both
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-11"
+        teach_heading: The first report
+        teach: |
+          Sahih al-Bukhari (number 11), narrated by Abu Musa: people asked whose islam is best. Prophet Muhammad answered that it is the one from whose tongue and hand the Muslims are safe.
+      - type: source
+        ref: "h:bukhari-12"
+        teach_heading: The second report
+        teach: |
+          Sahih al-Bukhari (number 12), narrated by Abdullah ibn Amr: a man asked which islam is good. Prophet Muhammad answered that you give food, and offer the greeting of peace to people you know and people you do not know.
+      - type: gloss
+        term: compare
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          Shared: both are questions about islam, and Prophet Muhammad answers both.
+
+          Both questions ask about excellent qualities of Islam. Different: the narrator, who asked (people in one, a man in the other), the wording of the question and the answer.
+
+          Why are the answers different? These two reports do not say. A guess about the people who asked would be an inference, and the reports do not give it to us.
+
+          Saying that you do not know is not giving up. It tells your reader where the reports stop, so nobody takes your idea for something written in them. You can still say clearly what each report asks and answers.
+      - type: example
+        title: A worked example
+        setup: "Two pupils ask a gardener about plants and get different answers."
+        moves:
+          - { label: Seen, text: "One was told to water in the evening. The other was told to use a bigger pot." }
+          - { label: Not said, text: "Nobody gave a reason for the difference." }
+          - { label: Fair sentence, text: "The answers differ, and I do not know why from what I was told." }
+
+  - id: try
+    title: Sort what you know
+    minutes: 3
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Sort each sentence about Bukhari 11 and 12.
+        categories:
+          - { id: told, label: The reports tell us }
+          - { id: unknown, label: Not known from these two }
+        items:
+          - { id: c1, text: "One question came from a man.", category: told, feedback: "Bukhari 12 says a man asked." }
+          - { id: c2, text: "The man in Bukhari 12 was stingy with food.", category: unknown, feedback: "Nothing in the report says anything about his habits." }
+          - { id: c3, text: "Both answers come from Prophet Muhammad.", category: told, feedback: "Each report gives his reply." }
+          - { id: c4, text: "The answer in Bukhari 11 was given before the one in 12.", category: unknown, feedback: "A report number is a place in the collection. These reports give no order in time." }
+        hint: "Ask of each sentence: which report number would I point to?"
+
+  - id: new
+    title: Explain the difference
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A display needs one sentence about why Bukhari 11 and 12 give different answers. Which is fairest?
+        options:
+          - id: fair
+            text: "The questions and answers differ; these two reports do not say why."
+            correct: true
+            feedback: "Yes. It says what you can see and admits what you cannot."
+          - id: needs
+            text: "The answers differ because each person who asked had a different weakness."
+            feedback: "It may sound sensible, but neither report mentions any weakness. It is a guess written as a fact."
+          - id: better
+            text: "The second answer replaces the first, because feeding people matters more."
+            feedback: "Neither report says that one answer replaces or outranks the other."
+        unsure: "Which sentence could you support by pointing at the two reports?"
+        hint: "For each sentence, ask what words in the reports would back it up."
+        retry:
+          prompt: "Another one. A teacher is asked on Monday, how can I be a good classmate? and says: listen. On Friday another pupil asks much the same, and the teacher says: share your notes. Nobody gives a reason. Which note is fair?"
+          options:
+            - { id: plain, text: "The teacher gave two answers; we were not told why.", correct: true, feedback: "Yes. It keeps to what happened." }
+            - { id: mind, text: "The teacher changed her mind between Monday and Friday.", feedback: "Nobody said that. Two answers can be given without either being taken back." }
+            - { id: only, text: "Sharing notes is the only thing that matters now.", feedback: "The Friday answer does not cancel the Monday one." }
+
+recall:
+  - { id: hd-g08.u4.l14.r1, q: "Name two differences between Bukhari 11 and Bukhari 12.", a: "Any two of: the narrator (Abu Musa, Abdullah ibn Amr); who asked (people, a man); the wording of the question; the answer." }
+  - { id: hd-g08.u4.l14.r2, q: "What can you say about why the answers differ?", a: "These two reports do not say why. A reason you work out yourself is an inference and should be marked as one, or left out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with two columns, Bukhari 11 and Bukhari 12, and four rows: narrator, who asked, question, answer. Fill it in using your own words. Under the table write one sentence beginning: These two reports do not tell me.

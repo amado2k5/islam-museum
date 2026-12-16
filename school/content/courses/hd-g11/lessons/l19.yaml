@@ -1,0 +1,157 @@
+id: hd-g11.u5.l19
+unit: hd-g11.u5
+number: 19
+slug: ibn-hajar-on-writing
+title: What Ibn Hajar adds
+question: What did Ibn Hajar add?
+outcome:
+  id: hd-g11.u5.o3
+  can: state Ibn Hajar's preference as his own, and name the other view he records
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: preference, term: preference, plain: "the answer a scholar judges strongest or nearest, stated as his judgement" }
+  - { id: own-saying, term: a Companion's own saying, plain: "words that are the Companion's, not words he reports from Prophet Muhammad" }
+sources: ["h:muslim-3004", "w:fath-al-bari"]
+
+steps:
+  - id: open
+    title: A second commentator
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami turns to a second commentary, the one by Ibn Hajar on Sahih al-Bukhari. He expects a new list. He also wants to know whether this writer tells us which answer he thinks is best.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If a commentator says which answer he thinks is nearest, what does that settle?
+        options:
+          - id: his
+            text: It shows his judgement, which other scholars may not share.
+            correct: true
+            feedback: "A careful guess. A preference belongs to the person who states it."
+          - id: end
+            text: It ends the discussion for everyone.
+            feedback: "A single scholar's judgement is weighty, but it is still his. Others may see it differently."
+          - id: nothing
+            text: It shows nothing, so it can be left out.
+            feedback: "It is worth knowing. The careful thing is to report it with his name."
+        unsure: "Whose opinion is a preference?"
+        hint: "Think about who is speaking."
+
+  - id: read
+    title: What Ibn Hajar says
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-3004"
+        teach: |
+          This is the report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri: Prophet Muhammad told them not to write from him other than the Qur'an, to erase what had been written, that there is no harm in narrating from him, and gravely warned against lying about him.
+      - type: text
+        text: |
+          Ibn Hajar discusses several readings, which overlap with al-Nawawi's. The ban may concern only the time when the Qur'an was being revealed, or only writing other words with the Qur'an on one surface. He judges *abrogation* nearest: the ban came first and permission later replaced it. He says this does not clash with those two readings. He also mentions the reading about a person who might rely on writing.
+
+          He also records another view. Some, al-Bukhari among them, held that the report in Sahih Muslim is really Abu Said's own saying, not words of Prophet Muhammad.
+      - type: gloss
+        term: preference
+      - type: gloss
+        term: own-saying
+      - type: text
+        text: |
+          Note what each sentence is. The first is Ibn Hajar's preference. The second is a view that some scholars held. Neither is a verdict of this course.
+      - type: text
+        text: |
+          A preference is not the same as a proof. When a commentator writes that one answer is nearest, he is weighing options and telling you where he comes down. A reader can report that faithfully by keeping his name on it and keeping the other views in sight. Leaving out either one gives a false picture of what was written.
+      - type: example
+        title: A worked example
+        setup: "A card says: \"Abu Said's report was only his own saying.\""
+        moves:
+          - { label: "Who says it?", text: "Some held it, and Ibn Hajar records that they did." }
+          - { label: "How strong?", text: "It is one view. It should not be stated as a fact." }
+          - { label: Honest wording, text: "Some held that it is Abu Said's own saying." }
+      - type: more
+        title: Where this comes from
+        source: "w:fath-al-bari"
+        text: |
+          The passage is in Fath al-Bari, Ibn Hajar's commentary on Sahih al-Bukhari, volume 1, page 208 of the edition the course used. An AI helper read it, and no scholar has checked that reading.
+
+  - id: try
+    title: Whose is it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: whose
+        evidence: guided
+        prompt: Put each sentence with whoever it belongs to in this lesson.
+        categories:
+          - { id: hajar, label: "Ibn Hajar's preference" }
+          - { id: some, label: "A view some held" }
+          - { id: rep, label: "In the report" }
+        items:
+          - { id: i1, text: "Abrogation is the nearest answer.", category: hajar, feedback: "This is how Ibn Hajar judges the question." }
+          - { id: i2, text: "The words are really Abu Said's own.", category: some, feedback: "Ibn Hajar records that some held this." }
+          - { id: i3, text: "Do not write from me other than the Qur'an.", category: rep, feedback: "This is the instruction the report gives." }
+          - { id: i4, text: "Abrogation can sit with the same-sheet reading.", category: hajar, feedback: "Ibn Hajar says the two can go together." }
+        hint: "Ask who is judging, who is holding a view, and what the report itself says."
+
+  - id: repair
+    title: Do not merge the two
+    minutes: 3
+    blocks:
+      - type: choice
+        id: merge
+        evidence: guided
+        prompt: "A note says: \"Ibn Hajar proved that Abu Said's report is only his own saying.\" What is wrong?"
+        options:
+          - id: swap
+            text: Ibn Hajar records that view. His own preference is abrogation.
+            correct: true
+            feedback: "Yes. Recording a view is not the same as choosing it."
+          - id: fine
+            text: Nothing, because Ibn Hajar mentions it.
+            feedback: "Mentioning a view is not proving it. Look for what he himself judges nearest."
+          - id: deny
+            text: Ibn Hajar never mentions that view.
+            feedback: "He does record that some, al-Bukhari among them, held it."
+        unsure: "Which sentence in the lesson starts with what Ibn Hajar judges?"
+        hint: "A writer can report a view without agreeing with it."
+
+  - id: transfer
+    title: A new summary
+    minutes: 3
+    blocks:
+      - type: choice
+        id: summary
+        evidence: independent
+        prompt: Which summary of the two commentators is fair?
+        options:
+          - id: fair
+            text: "Ibn Hajar discusses several readings and judges abrogation nearest. He also records that some held the report is Abu Said's own saying."
+            correct: true
+            feedback: "Yes. It names the preference as his and keeps the other view."
+          - id: verdict
+            text: "Abrogation is certainly correct, and nothing else was ever said."
+            feedback: "It drops the other view and turns a preference into a certainty."
+          - id: flat
+            text: "Ibn Hajar says all the answers are equal."
+            feedback: "He does not. He judges one answer nearest."
+        unsure: "Does the summary say whose judgement it is?"
+        hint: "Check for a name, a preference and the other view."
+        retry:
+          prompt: "A second test: which note is fair about the view that the words are Abu Said's own?"
+          options:
+            - { id: held, text: "Some, al-Bukhari among them, held that it is Abu Said's own saying.", correct: true, feedback: "Yes. It says who held it and keeps it as a view." }
+            - { id: fact, text: "It is a known fact that the words are Abu Said's own.", feedback: "The lesson gives it as a view that some held, not as a fact." }
+            - { id: hajar, text: "Ibn Hajar judges this view the nearest answer.", feedback: "The nearest answer in his judgement is abrogation." }
+
+recall:
+  - { id: hd-g11.u5.l19.r1, q: "Which answer does Ibn Hajar judge nearest?", a: "Abrogation. He says it can sit together with the readings about a particular time and about writing both on one sheet." }
+  - { id: hd-g11.u5.l19.r2, q: "What other view does he record about report 3004?", a: "Some, al-Bukhari among them, held that it is Abu Said's own saying." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two sentences. The first starts "Ibn Hajar judges". The second starts "Some held". Then underline the words that show each one is not a certainty. Keep the report's own instruction on a third line, apart from both.

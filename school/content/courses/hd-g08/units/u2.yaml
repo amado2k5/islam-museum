@@ -1,0 +1,219 @@
+id: hd-g08.u2
+number: 2
+slug: unit-2
+title: Three things, and then another three
+question: When a list changes, what has changed?
+intro: |
+  Two reports from Abu Hurayrah each list three things, and the lists are not the same. A third report, from Abu Shurayh al-Adawi, tells more. In this unit you find what is shared, name what differs, see what a longer telling adds and learn to make a combined list honestly.
+lessons: [hd-g08.u2.l5, hd-g08.u2.l6, hd-g08.u2.l7, hd-g08.u2.l8]
+likely_error: "One report left something out, so it is worse."
+repair: "A report says what it says. Being shorter or different is no mark against it. Name what each holds, keep its number beside it, and say what you do not know."
+summary_points:
+  - "Bukhari 6136 and 6138, both narrated by Abu Hurayrah, share two points: honouring a guest, and saying good or staying silent."
+  - "6136 also has not harming a neighbour. 6138 also has keeping ties with relatives. These two reports do not say why they differ."
+  - "Bukhari 6019, narrated by Abu Shurayh al-Adawi, adds a question about what a guest is due, its answer, and how the narrator received the words."
+  - "A combined list is your own gathering. Say so, and put a reference beside each point."
+key_visual: hd-g08-u2-two-lists
+handout:
+  title: Three reports, one page
+  task: |
+    Make three columns headed Bukhari 6136, 6138 and 6019. In each, list its points in your own words. Underline what all three hold. Circle what only one holds. At the bottom write one sentence about something you cannot tell from these three reports.
+  needs: Paper and two pens.
+investigation:
+  id: hd-g08.u2.inv
+  title: Claims on the wall
+  minutes: 20
+  brief: "Pupils have pinned claims about three reports to a wall. Test each against the reports and rewrite the ones that claim too much."
+  steps:
+    - id: two
+      title: Test claims about two reports
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Bukhari 6136, from Abu Hurayrah: do not harm a neighbour; honour a guest; say good or stay silent. Bukhari 6138, from Abu Hurayrah: honour a guest; keep ties with relatives; say good or stay silent. Each point is said of whoever believes in Allah and the Last Day.
+        - type: sort
+          id: first-claims
+          evidence: guided
+          prompt: Which claims can you show from these two reports?
+          categories:
+            - { id: shown, label: The reports show it }
+            - { id: not, label: The reports do not show it }
+          items:
+            - { id: c1, text: "Both mention a guest.", category: shown, feedback: "Each has a point about a guest." }
+            - { id: c2, text: "6138 mentions relatives.", category: shown, feedback: "It is one of its three points." }
+            - { id: c3, text: "6136 is worse because relatives are missing.", category: not, feedback: "A missing point is no mark against a report." }
+            - { id: c4, text: "They were said on two different days.", category: not, feedback: "Neither report gives a day or says when it was said." }
+          hint: "For each claim, ask which words of a report you would point to."
+    - id: three
+      title: Bring in the third report
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Bukhari 6019, from Abu Shurayh al-Adawi, who says he heard and saw: honour a neighbour; honour a guest with what is due, which is a day and a night; hosting is three days and more is charity; say good or stay silent.
+        - type: sort
+          id: third-claims
+          evidence: guided
+          prompt: Now sort these claims about the three reports.
+          categories:
+            - { id: shown, label: The reports show it }
+            - { id: not, label: The reports do not show it }
+          items:
+            - { id: d1, text: "All three say to speak good or stay silent.", category: shown, feedback: "Each of the three has this point." }
+            - { id: d2, text: "6019 is the only one of the three that gives a number of days.", category: shown, feedback: "The other two give no number." }
+            - { id: d3, text: "6019 is right and the shorter two are incomplete mistakes.", category: not, feedback: "Saying less is not a mistake, and nothing here ranks them." }
+            - { id: d4, text: "6019 mentions keeping ties with relatives.", category: not, feedback: "It does not. That point is in 6138." }
+          hint: "Read the third report again, point by point."
+    - id: rewrite
+      title: Rewrite one claim
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: rewrite
+          prompt: "Rewrite this claim fairly: \"6136 forgot the relatives.\" Write two or three sentences."
+          model: |
+            Bukhari 6138 has a point about keeping ties with relatives, and Bukhari 6136 does not. Bukhari 6136 has a point about not harming a neighbour, which 6138 does not. These two reports do not say why.
+          criteria:
+            - "It names each report by its number."
+            - "It says what each holds without calling either wrong."
+            - "It says what is not known."
+  product: "Sorted claims and one fair rewrite."
+  self_check:
+    - "Each point I named has a report number."
+    - "I did not call any report better or worse."
+    - "I said at least one thing that the reports do not show."
+  paper: "Copy the claims onto slips. Make two piles, shown and not shown. Then write your rewrite of one slip on the back."
+checks:
+  a:
+    id: hd-g08.u2.ca
+    title: Check A
+    items:
+      - id: hd-g08.u2.ca.1
+        goal: hd-g08.u2.o7
+        kind: recall
+        rationale: "Recall of who narrates the longer report and what it adds, from lesson 7."
+        type: choice
+        prompt: "Which of these is in Bukhari 6019 but not in 6136 or 6138?"
+        options:
+          - { id: due, text: "A question about what a guest is due.", correct: true, feedback: "Yes. Only 6019 of the three has the question and its answer." }
+          - { id: speak, text: "Saying what is good or staying silent.", feedback: "All three reports have this." }
+          - { id: kin, text: "Keeping ties with relatives.", feedback: "That point is in 6138, not in 6019." }
+        unsure: "Remember which report is the longest, and why."
+        hint: "Ask which report stops to answer something."
+      - id: hd-g08.u2.ca.2
+        goal: hd-g08.u2.o5
+        kind: meaning
+        rationale: "Meaning of 'shared' from lesson 5."
+        type: choice
+        prompt: "What does it mean to say a point is shared by two reports?"
+        options:
+          - { id: each, text: "The point can be found in each of them.", correct: true, feedback: "Yes. It stands in the first and in the second." }
+          - { id: place, text: "The point stands in the same place in each list.", feedback: "Its place may differ. The shared guest point is second in one and first in the other." }
+          - { id: any, text: "The point appears in only one of the two.", feedback: "A point found in only one of them is not shared." }
+        unsure: "Think of the guest point in 6136 and 6138."
+        hint: "Ask how many of the two must contain it."
+      - id: hd-g08.u2.ca.3
+        goal: hd-g08.u2.o8
+        kind: source
+        show: "h:bukhari-6138"
+        rationale: "Reading one source to test a combined claim, from lesson 8."
+        type: choice
+        prompt: "A card says: \"Bukhari 6138 tells us to keep ties with relatives and not to harm a neighbour.\" Using the report shown, what is right?"
+        options:
+          - { id: part, text: "Relatives are in 6138. The neighbour point has to be found elsewhere.", correct: true, feedback: "Yes. 6138 has guest, relatives and words. The neighbour point is in 6136." }
+          - { id: both, text: "Both points are in 6138, since its narrator also narrates the neighbour point.", feedback: "A shared narrator does not move a point from one report to another." }
+          - { id: none, text: "Neither point is in 6138, so the whole card must be thrown away.", feedback: "Read the report again: one of the two points is there." }
+        unsure: "Find the three points in the report shown."
+        hint: "Test the two points one at a time against the report."
+      - id: hd-g08.u2.ca.4
+        goal: hd-g08.u2.o6
+        kind: apply
+        rationale: "Naming a difference without a verdict, from lesson 6."
+        type: choice
+        prompt: "Two recipe cards from one cook differ: one adds salt and the other adds lemon. No reason is given. Which report is fair?"
+        options:
+          - { id: fair, text: "One card names salt and the other lemon, and they give no reason.", correct: true, feedback: "Yes. Each card is described and nothing is added." }
+          - { id: mistake, text: "The cook got one card wrong, as they cannot both be what was meant.", feedback: "A difference does not show a mistake." }
+          - { id: time, text: "The lemon card is the newer one, so the salt should be left out now.", feedback: "The cards do not say which is newer." }
+        unsure: "What can you point to on the cards?"
+        hint: "Check whether an option adds a reason or a date."
+      - id: hd-g08.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: a shorter account is not thereby worse."
+        type: choice
+        prompt: "A short message says the match is on Saturday. A longer one says it is on Saturday at ten by the gate. A friend says the short one is bad. What do you answer?"
+        options:
+          - { id: less, text: "It says less. The longer one adds the time and place.", correct: true, feedback: "Yes. You describe what each holds. Saying less is not saying something wrong." }
+          - { id: agree, text: "I agree. A message without the time and place cannot be right.", feedback: "Its day matches the longer one. It only tells you less." }
+          - { id: ignore, text: "Ignore the longer one, since the short one came first.", feedback: "Nothing says which came first, and the longer one gives useful details." }
+        unsure: "Does the short message say anything that the long one denies?"
+        hint: "Separate saying less from saying something false."
+  b:
+    id: hd-g08.u2.cb
+    title: Check B
+    items:
+      - id: hd-g08.u2.cb.1
+        goal: hd-g08.u2.o5
+        kind: recall
+        rationale: "Recall of the shared points from lesson 5."
+        type: choice
+        prompt: "Which pair of points is in both Bukhari 6136 and Bukhari 6138?"
+        options:
+          - { id: gw, text: "Honouring a guest, and good words or silence.", correct: true, feedback: "Yes. These two are in each report." }
+          - { id: ng, text: "Not harming a neighbour, and honouring a guest.", feedback: "The neighbour point is only in 6136." }
+          - { id: kw, text: "Keeping ties with relatives, and good words or silence.", feedback: "The point about relatives is only in 6138." }
+        unsure: "Which points does each list have?"
+        hint: "Test both points of a pair against both reports."
+      - id: hd-g08.u2.cb.2
+        goal: hd-g08.u2.o8
+        kind: meaning
+        rationale: "Meaning of a combined list from lesson 8."
+        type: choice
+        prompt: "What is a combined list?"
+        options:
+          - { id: gather, text: "Points you gather from more than one place, saying where each came from.", correct: true, feedback: "Yes. It is your own gathering, with references." }
+          - { id: longest, text: "The longest of the reports, used in place of the others.", feedback: "Choosing one report is not gathering from several." }
+          - { id: whole, text: "One report that already holds every point found in the others.", feedback: "Of the three reports here, none holds every point." }
+        unsure: "Who puts a combined list together?"
+        hint: "Think about where the points come from."
+      - id: hd-g08.u2.cb.3
+        goal: hd-g08.u2.o6
+        kind: source
+        show: "h:bukhari-6136"
+        rationale: "Reading a source to name what differs, from lesson 6."
+        type: choice
+        prompt: "Bukhari 6138 names a guest, ties with relatives, and good words or silence. Using the report shown, which point does 6136 have that 6138 does not?"
+        options:
+          - { id: neighbour, text: "Not harming a neighbour.", correct: true, feedback: "Yes. It is in the report shown and not in the list for 6138." }
+          - { id: guest, text: "Honouring a guest.", feedback: "Both reports have this." }
+          - { id: kin, text: "Keeping ties with relatives.", feedback: "That is in 6138, not in 6136." }
+        unsure: "Compare each point of the report shown with the three named in the question."
+        hint: "Find the point with no partner."
+      - id: hd-g08.u2.cb.4
+        goal: hd-g08.u2.o7
+        kind: apply
+        rationale: "Saying what a longer account adds, from lesson 7."
+        type: choice
+        prompt: "One note says: \"Water the plants.\" Another says: \"I heard the gardener say it: water the plants, one cup each.\" What does the second add?"
+        options:
+          - { id: two, text: "How the writer got the message, and the amount.", correct: true, feedback: "Yes. Both say to water the plants. The rest is new." }
+          - { id: water, text: "The instruction to water the plants.", feedback: "The first note already has that." }
+          - { id: correct, text: "A correction of the first note.", feedback: "Nothing in the second note says the first is wrong." }
+        unsure: "Remove what both notes say. What remains?"
+        hint: "Compare the two notes piece by piece."
+      - id: hd-g08.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new pair of lists."
+        type: choice
+        prompt: "Two museum signs list rules. One has two rules and the other three, one of them new. A visitor calls the first sign careless. What is fair?"
+        options:
+          - { id: unknown, text: "The signs show it has fewer rules. They do not show why.", correct: true, feedback: "Yes. You say what you can see and stop there." }
+          - { id: agree, text: "It is careless, because a good sign would list every rule.", feedback: "Nothing shows what the sign was meant to cover." }
+          - { id: old, text: "It is out of date, because signs with more rules are newer.", feedback: "The number of rules does not show the date." }
+        unsure: "What can you see on the signs, and what would you have to ask?"
+        hint: "Ask what a count of rules can and cannot show."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
