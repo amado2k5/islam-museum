@@ -1,0 +1,145 @@
+id: is-g11.u7.l28
+unit: is-g11.u7
+number: 28
+slug: good-for-everyone
+title: Good for everyone
+question: How can a citizen serve the common good without taking sides?
+outcome:
+  id: is-g11.u7.o28
+  can: plan a small service action that helps everyone in a made-up community and takes no party side
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: common, term: common good, plain: "something that helps the people who share a place, not just one group" }
+  - { id: service, term: service, plain: "work done to help others" }
+  - { id: side, term: party side, plain: "support for one group that is competing for power" }
+sources: ["h:muslim-45", "h:bukhari-13", "q:5:2"]
+
+steps:
+  - id: open
+    title: A broken bench
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up square, the only bench is broken. Old people have nowhere to rest, and children sit on the kerb. Mei wants to help, and two clubs each want to put their own flag on the repaired bench.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would make the repair serve everyone?
+        options:
+          - id: open
+            text: A bench anyone may sit on, whose use does not depend on joining or backing a club.
+            correct: true
+            feedback: "Yes. The help is for whoever needs it. A short thank-you to volunteers is fine, so long as nobody must join anything."
+          - id: flag
+            text: A bench carrying the flag of the club whose members do most of the work.
+            feedback: "Work is good, but a flag can make others feel the bench is not for them."
+          - id: members
+            text: A bench for members of the clubs who paid for it, and for nobody else.
+            feedback: "Then it helps some and leaves out the old neighbour who paid nothing."
+        unsure: "Who sits on this bench on an ordinary day? Would each plan welcome them?"
+        hint: "Think of every person who might want to rest."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:muslim-45"
+        teach: |
+          A report in Sahih Muslim (number 45), narrated by Anas ibn Malik, says that a person does not truly believe until they love for their brother, or it may be their neighbour, what they love for themselves.
+        applies: |
+          The report keeps both words, brother or neighbour. It invites a person to ask, "What would I wish for here?" Using it for everyone in a shared place is this lesson's application, not the report's wording.
+      - type: source
+        ref: "h:bukhari-13"
+        teach: |
+          A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly believes until he wishes for his brother what he wishes for himself.
+        applies: |
+          Both reports ask for the same kind of concern. They do not name a project or say who must pay.
+      - type: source
+        ref: "q:5:2"
+        teach: |
+          This verse tells believers not to treat sacred things with disrespect and not to let hatred push them to go beyond the limits. They are to help one another in goodness and piety, and not in sin and aggression.
+        applies: |
+          Helping repair a shared bench is a small example of help in goodness. The verse does not speak of clubs or benches.
+      - type: gloss
+        term: common
+      - type: gloss
+        term: service
+      - type: gloss
+        term: side
+
+  - id: try
+    title: Plan the help
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A group plans to collect litter in the made-up square."
+        moves:
+          - { label: Who is helped, text: "Everyone who walks there." }
+          - { label: How it stays fair, text: "No poster for any club, and anyone may join." }
+          - { label: One limit, text: "It does not decide what the town should spend money on." }
+      - type: sort
+        id: plans
+        evidence: guided
+        prompt: Sort these plans for the square.
+        categories:
+          - { id: good, label: "Serves everyone" }
+          - { id: side, label: "Takes a side or leaves people out" }
+        items:
+          - { id: p1, text: "Water the shared plants, open to all helpers.", category: good, feedback: "It helps anyone who enjoys the square and welcomes any helper." }
+          - { id: p2, text: "Give free drinks only to those wearing one club's badge.", category: side, feedback: "It helps one side and leaves out others." }
+          - { id: p3, text: "Make a large-print notice of opening times.", category: good, feedback: "It helps people who find small print hard, and everyone can use it." }
+          - { id: p4, text: "Hand out leaflets urging people to back one club for power.", category: side, feedback: "That is campaigning for a group, not serving the square." }
+        hint: "Ask who is helped, and who is asked to join a side."
+
+  - id: repair
+    title: Good intention, narrow help
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A kind plan can still be narrow. Ask who has trouble reaching it, such as someone who cannot walk far or cannot read the notice. Ask them before deciding what helps.
+
+          Helping everyone does not mean having no views. It means the help itself is not a way to recruit anyone, and no one has to agree with you to receive it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up village library lets in little light, and two groups argue about who should get credit for fixing it. What is the best start?
+        options:
+          - id: users
+            text: Ask the readers what makes reading hard, then fix it together, with no conditions on who may use it.
+            correct: true
+            feedback: "Yes. The need comes first. Thanking all who helped is fine; making help depend on allegiance is not."
+          - id: credit
+            text: Decide which group gets the credit before anyone touches a lamp.
+            feedback: "Credit is not the need. Readers may wait while the groups argue."
+          - id: one
+            text: Let one group do it for its own members only.
+            feedback: "A shared library serves more than one group."
+        unsure: "Whose problem is the poor light? Start with them."
+        hint: "Look for the plan that begins with the people who need help."
+        retry:
+          prompt: "Another one. A made-up school fair has a ramp that wheelchairs cannot use. Which plan serves the common good?"
+          options:
+            - { id: fix, text: "Ask users what is wrong and repair the ramp for everyone who needs it.", correct: true, feedback: "Yes. It helps whoever uses it and starts with their need." }
+            - { id: sign, text: "Put up a banner for one club, promising the ramp next year.", feedback: "A banner helps the club more than the person at the ramp." }
+            - { id: avoid, text: "Tell those who cannot use it to find another way in alone.", feedback: "That leaves them to carry the problem." }
+
+recall:
+  - { id: is-g11.u7.l28.r1, q: "What do the two reports ask a person to wish, and for whom?", a: "What they wish for themselves: for their brother, and in one report brother or neighbour. Applying it to everyone is this lesson's step." }
+  - { id: is-g11.u7.l28.r2, q: "What makes a service action fair to everyone?", a: "It helps whoever needs it, takes no party side and is open to helpers and users." }
+
+paper:
+  title: Without a screen
+  text: |
+    Plan one small service action for a made-up place. Write who is helped, who may join, what could leave someone out, and one limit of your plan.

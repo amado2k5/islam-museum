@@ -126,3 +126,10 @@ Order: `is-g10`, `hd-g10`, `ih-g10`, `qr-g10`, `ar-g10`, one branch and pull req
 - Engine: courses are listed by grade number (amado2k5/islam-museum#11670). Grade 10 needed nothing else.
 - Islamic Studies 10 (`is-g10`): **released in the repository** on its AI review; `reviews/is-g10/`,
   `docs/evidence/2026-12-16/checks-is-g10.md`. Next: Hadith (`hd-g10`).
+
+## Grade 11 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g11`, `hd-g11`, `ih-g11`, `qr-g11`, `ar-g11`, one branch and pull request each.
+
+- Islamic Studies 11 (`is-g11`): **released in the repository** on its AI review; `reviews/is-g11/`,
+  `docs/evidence/2026-12-16/checks-is-g11.md`. Next: Hadith (`hd-g11`).

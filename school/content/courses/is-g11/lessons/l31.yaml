@@ -1,0 +1,138 @@
+id: is-g11.u8.l31
+unit: is-g11.u8
+number: 31
+slug: who-is-left-out
+title: Who is left out
+question: Who might a clause leave out?
+outcome:
+  id: is-g11.u8.o31
+  can: test a clause against made-up members, including someone one disagrees with and someone of another faith, and revise it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: test, term: test, plain: "to try a clause on one person and see what happens to them" }
+  - { id: revise, term: revise, plain: "to change wording so that it works better" }
+sources: ["q:5:8", "q:60:8"]
+
+steps:
+  - id: open
+    title: One rule, one person
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up clause says, "Members who attend the Saturday meeting may choose garden plots." Yusra works every Saturday. Another neighbour keeps Saturday as a day of worship.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What happens to these two neighbours?
+        options:
+          - id: shut
+            text: They can never choose a plot, though they may care about the garden.
+            correct: true
+            feedback: "Yes. The clause ties a right to one day that they cannot use."
+          - id: fine
+            text: Nothing changes, since the clause treats everyone the same.
+            feedback: "The same words can fall very differently on different people."
+          - id: fault
+            text: It is their own fault for not changing what they do on Saturday.
+            feedback: "A charter for a shared place should look for a fair way to include them."
+        unsure: "Picture Yusra on Saturday. Can she be at the meeting?"
+        hint: "Ask who cannot meet the condition."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          This verse tells believers to be steadfast witnesses for Allah in fairness. Hatred of any people must not lead them to act unjustly. They are to deal justly, as that is nearer to being mindful of Allah.
+        applies: |
+          A clause should be fair even to a member someone dislikes. The verse does not list a court's rules.
+      - type: source
+        ref: "q:60:8"
+        teach: |
+          This verse says Allah does not forbid showing kindness and dealing justly with those who have not fought believers because of religion or driven them from their homes. Allah loves those who deal justly.
+        applies: |
+          It supports fair and kind treatment of a neighbour of another faith who has done neither of these. It takes no one else's right to justice away: 5:8 still applies. It does not set a meeting day.
+      - type: gloss
+        term: test
+      - type: gloss
+        term: revise
+
+  - id: try
+    title: Test and change
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "The Saturday clause is tested on Yusra."
+        moves:
+          - { label: Test, text: "She works on Saturdays and cannot choose." }
+          - { label: Revise, text: "Choices may be sent in writing on any day before the meeting." }
+          - { label: Keep, text: "Everyone still chooses by the same closing date." }
+      - type: sort
+        id: barriers
+        evidence: guided
+        prompt: Does each clause leave someone out?
+        categories:
+          - { id: open, label: "Leaves a way in" }
+          - { id: shut, label: "Shuts someone out" }
+        items:
+          - { id: b1, text: "Notices are read aloud and also posted in large print.", category: open, feedback: "A person who cannot read small print can still know." }
+          - { id: b2, text: "Only people who speak at meetings are counted.", category: shut, feedback: "A quiet member may be missed." }
+          - { id: b3, text: "A member who cannot pay the fee may ask in private; a set, fair process then looks at a lower fee or another way to stay.", category: open, feedback: "It gives a private request and a real process for keeping the person in. Asking alone would not promise that." }
+          - { id: b4, text: "Members of one faith only may borrow the room.", category: shut, feedback: "Others who share the court are excluded." }
+        hint: "Imagine a person who cannot do what the clause assumes."
+
+  - id: repair
+    title: Fair to those you disagree with
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to test a clause only on friends. Verse 5:8 speaks of people one hates, so test it on someone a member has quarrelled with. A safety rule may still need to apply to everyone: fairness is not the same as having no rules.
+
+          Testing does not mean that every wish must be granted. It means looking honestly at who is shut out, asking them where you can, and writing down the reason if the clause stays as it is. A reader can then question that reason and suggest a better way.
+
+          The verses do not say how your court should meet or vote. Those are choices for the members, made with care for each other.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up choir rule says, "Join by replying to the evening message." Which change helps most people?
+        options:
+          - id: ways
+            text: Offer other ways to join, such as telling a named member in person, by the same date.
+            correct: true
+            feedback: "Yes. It keeps one fair deadline and opens more doors."
+          - id: drop
+            text: Drop the deadline, so that nobody ever has to join at a set time.
+            feedback: "The choir could not plan at all, and the change does not target the barrier."
+          - id: friend
+            text: Let members add their friends without a message.
+            feedback: "That helps only people who already have friends inside."
+        unsure: "Who cannot reply to an evening message? Which change reaches them?"
+        hint: "Find the barrier first."
+        retry:
+          prompt: "Another one. A made-up reading group meets up a steep stair. Which clause is fairer?"
+          options:
+            - { id: ground, text: "\"We meet where every member can get in, and we ask before choosing.\"", correct: true, feedback: "Yes. It asks and then plans around real members." }
+            - { id: strong, text: "\"Members who cannot climb stairs may miss meetings.\"", feedback: "That accepts the barrier and leaves them out." }
+            - { id: blind, text: "\"Everyone is treated equally, so nothing need change.\"", feedback: "The same stair does not treat everyone equally." }
+
+recall:
+  - { id: is-g11.u8.l31.r1, q: "What must hatred of a people not lead a believer to do, according to 5:8?", a: "To act unjustly." }
+  - { id: is-g11.u8.l31.r2, q: "Which two conditions does 60:8 name?", a: "Those who have not fought believers because of religion, and have not driven them from their homes." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one clause. Test it on three made-up people, one who disagrees with a member. Cross out what shuts someone out and write it again.

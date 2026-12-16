@@ -1,0 +1,238 @@
+id: is-g11.u6
+number: 6
+slug: unit-6
+title: Living among many faiths
+question: How can people of different faiths and none be good neighbours and citizens?
+intro: |
+  Neighbours and classmates may believe very different things. You will read verses and a report about difference, choice, kindness and speaking well, and practise keeping your view while treating others justly.
+lessons: [is-g11.u6.l21, is-g11.u6.l22, is-g11.u6.l23, is-g11.u6.l24]
+likely_error: "Thinking that being kind to someone means agreeing with them."
+repair: "You can keep a belief and still be just and courteous. Kindness and agreement are different things."
+summary_points:
+  - "Qur'an 49:13 says nations and tribes are for knowing one another, and ties honour in Allah's sight to taqwa, mindfulness of Him lived out; 30:22 names languages and colours among the signs."
+  - "Qur'an 2:256, 5:48 and 109:1-6 speak of no compulsion, difference and clear conviction; scholars discuss how they apply."
+  - "Qur'an 60:8 does not forbid kindness and justice to those who did not fight believers over religion or drive them out; justice to others still stands (5:8)."
+  - "Qur'an 16:125 and 29:46 ask for wisdom and a better manner when people disagree."
+key_visual: is-g11-u6-belief-and-courtesy
+handout:
+  title: A welcome note
+  task: |
+    Write a short welcome note for a made-up community centre used by people of several faiths and none. Say what all can expect, what no one is made to do, and how to disagree. Beside each sentence, write the source it rests on or write my own judgement.
+  needs: Paper and a pen.
+investigation:
+  id: is-g11.u6.inv
+  title: A welcome for all who come
+  minutes: 30
+  brief: "Write a welcome note for a made-up community centre. Keep it kind and honest, give reasons from the sources, and do not claim that everyone believes the same."
+  steps:
+    - id: read
+      title: The centre and two sources
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The made-up Harbour Street Centre is used by people of several faiths and none. Its manager asks for a welcome note to hang by the door.
+        - type: text
+          text: |
+            Two ideas help. Qur'an 49:13 says nations and tribes are for knowing one another. Qur'an 2:256 says there is no compulsion in religion, and also that the right way is clear from error.
+        - type: inspect
+          id: notes
+          prompt: Open each message left for the manager.
+          clues:
+            - { id: a, label: Message one, reveal: "A visitor asks whether they must join any prayer to use the hall." }
+            - { id: b, label: Message two, reveal: "A volunteer wants the note to say that all faiths are really the same." }
+            - { id: c, label: Message three, reveal: "A member asks that arguments be handled without insults." }
+    - id: test
+      title: Test the lines
+      minutes: 8
+      blocks:
+        - type: sort
+          id: lines
+          evidence: guided
+          prompt: Which lines are fit for the note?
+          categories:
+            - { id: fit, label: "Fit for the note" }
+            - { id: change, label: "Needs changing" }
+          items:
+            - { id: n1, text: "No one here is made to take part in another's worship.", category: fit, feedback: "It respects choice." }
+            - { id: n2, text: "Everyone here believes the same thing.", category: change, feedback: "It is not true, and it erases difference." }
+            - { id: n3, text: "We are glad to get to know one another.", category: fit, feedback: "It fits the idea of knowing one another." }
+            - { id: n4, text: "Please keep your beliefs hidden while you are here.", category: change, feedback: "It asks people to hide who they are." }
+            - { id: n5, text: "When we disagree, we speak without insults.", category: fit, feedback: "It keeps a better manner and allows difference." }
+          hint: "Ask whether the line is true, fair to all and kind."
+    - id: write
+      title: Write and check
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A note for a different made-up place, a reading room."
+          moves:
+            - { label: Line, text: "All readers are welcome and may ask questions." }
+            - { label: Source, text: "My own judgement, guided by knowing one another." }
+            - { label: Check, text: "It promises nothing that the room cannot do." }
+        - type: teachback
+          id: note
+          prompt: "Now write or say your welcome note in three or four sentences, and say which sentences rest on a source."
+          model: |
+            Welcome to Harbour Street. We are people of different faiths and none, glad to get to know one another, as 49:13 speaks of. No one is made to join another's worship, which I link to 2:256. When we disagree, we speak with care, in the spirit of 16:125.
+          criteria:
+            - "It welcomes people without saying all believe the same."
+            - "It says that no one is forced."
+            - "It names a source or says where it is my own judgement."
+        - type: choice
+          id: kind
+          evidence: independent
+          prompt: "A visitor says the note is kind, so it must mean the centre agrees with every visitor. What is the best answer?"
+          options:
+            - { id: no, text: "No. Welcoming people is not the same as agreeing with every view.", correct: true, feedback: "Yes. Courtesy and agreement are different." }
+            - { id: yes, text: "Yes. A welcome only means something if all views are accepted as true.", feedback: "A welcome can be real while people disagree." }
+            - { id: hide, text: "Then the note should be removed so that no one is confused.", feedback: "The note can say plainly that welcome does not mean agreement." }
+          unsure: "Can you welcome a guest whose view you do not share?"
+          hint: "Think about the difference between a person and a claim."
+          retry:
+            prompt: "Another one. A member says kindness to visitors means never saying what one believes. What is the best answer?"
+            options:
+              - { id: say, text: "You may say what you believe, courteously, without pressing anyone.", correct: true, feedback: "Yes. A clear view and courtesy can go together." }
+              - { id: never, text: "Right. Any mention of belief would make visitors uncomfortable.", feedback: "Silence is not required. The manner of speaking matters." }
+              - { id: push, text: "Say it often and firmly until visitors come round to your view.", feedback: "Pressing people is not a better way, and no one is to be forced." }
+  product: "A short welcome note with a source or a label of own judgement beside each sentence."
+  self_check:
+    - "My note does not say everyone believes the same."
+    - "It says that no one is forced to take part."
+    - "Each sentence has a source or says it is my judgement."
+    - "Someone who disagrees with me would be treated fairly by it."
+  paper: "Write the three messages on slips, answer each in one line, then join the answers into your welcome note."
+checks:
+  a:
+    id: is-g11.u6.ca
+    title: Check A
+    items:
+      - id: is-g11.u6.ca.1
+        goal: is-g11.u6.o21
+        kind: recall
+        rationale: "Recall of the purpose given in 49:13, from lesson 21."
+        type: choice
+        prompt: "According to Qur'an 49:13, why were people made nations and tribes?"
+        options:
+          - { id: know, text: "So that they may know one another.", correct: true, feedback: "Yes. The verse gives that purpose." }
+          - { id: rank, text: "So that the noblest nation might be known.", feedback: "The verse speaks of the noblest persons in Allah's sight, not a noblest nation." }
+          - { id: apart, text: "So that each might keep to its own affairs.", feedback: "The verse speaks of knowing one another." }
+        unsure: "Try to recall the verb after so that."
+        hint: "Is the purpose about contact or separation?"
+      - id: is-g11.u6.ca.2
+        goal: is-g11.u6.o22
+        kind: meaning
+        rationale: "Meaning of 'no compulsion' from lesson 22."
+        type: choice
+        prompt: "What does it mean that there is no compulsion in religion, as 2:256 says?"
+        options:
+          - { id: force, text: "No one is to be forced to accept a religion.", correct: true, feedback: "Yes. That is what compulsion means." }
+          - { id: none, text: "No one may speak to another about religion.", feedback: "The verse itself speaks about religion. Forcing is what it rules out." }
+          - { id: easy, text: "All religions are to be treated as equally true.", feedback: "The verse goes on to say the right way is clear from error." }
+        unsure: "What is the meaning of compulsion?"
+        hint: "Think about the word force."
+      - id: is-g11.u6.ca.3
+        goal: is-g11.u6.o23
+        kind: source
+        show: "q:60:8"
+        rationale: "Source use from lesson 23: the condition in 60:8."
+        type: choice
+        prompt: "Read the verse shown. Who does it describe when it speaks of kindness and justice?"
+        options:
+          - { id: those, text: "Those who did not fight believers over religion or drive them out.", correct: true, feedback: "Yes. That is the verse's condition." }
+          - { id: only, text: "Only those who share the believers' religion.", feedback: "The verse is about others, and its condition is not about shared belief." }
+          - { id: all, text: "Everyone, with no condition of any kind.", feedback: "The verse states a condition. Read it again." }
+        unsure: "Find the two things that the people it describes did not do."
+        hint: "Look for a limit in the verse."
+      - id: is-g11.u6.ca.4
+        goal: is-g11.u6.o24
+        kind: apply
+        rationale: "Application of 16:125 and 29:46 from lesson 24."
+        type: choice
+        prompt: "Someone at a meeting says something untrue about your faith. What fits the better way?"
+        options:
+          - { id: calm, text: "Correct it calmly and offer your reasons.", correct: true, feedback: "Yes. Truthful and courteous." }
+          - { id: shout, text: "Answer with a sharp remark about their own beliefs.", feedback: "Returning a jab is not fair words." }
+          - { id: ignore, text: "Let it pass and never mention it, to keep the peace.", feedback: "Courtesy does not require leaving an error standing." }
+        unsure: "Which reply keeps truth and manners?"
+        hint: "Ask if the reply is both honest and respectful."
+      - id: is-g11.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error that kindness means agreeing."
+        type: choice
+        prompt: "A friend says, \"You helped that family of another faith carry boxes when they moved, so you must believe what they believe.\" What is the best reply?"
+        options:
+          - { id: differ, text: "\"Helping is kindness. My beliefs are my own.\"", correct: true, feedback: "Yes. It separates a kind act from agreement." }
+          - { id: yes, text: "\"Helping shows that our beliefs are nearly the same.\"", feedback: "A kind act says nothing about how close two beliefs are." }
+          - { id: stop, text: "\"Next time I will first make clear that their religion is wrong.\"", feedback: "Help does not need a statement about belief first." }
+        unsure: "Does a helping hand state what you believe?"
+        hint: "Separate the act from the belief."
+  b:
+    id: is-g11.u6.cb
+    title: Check B
+    items:
+      - id: is-g11.u6.cb.1
+        goal: is-g11.u6.o22
+        kind: recall
+        rationale: "Recall of the close of Surah 109 from lesson 22."
+        type: choice
+        prompt: "How does Surah 109 close?"
+        options:
+          - { id: own, text: "Each side's religion is its own: theirs to them, mine to me.", correct: true, feedback: "Yes. That is how it ends." }
+          - { id: join, text: "Each side should slowly move toward the other's worship.", feedback: "The surah separates what each worships." }
+          - { id: quiet, text: "Both sides must stop speaking of religion.", feedback: "The surah does not ask anyone to be silent about it." }
+        unsure: "Recall the last line."
+        hint: "Does it join the two or distinguish them?"
+      - id: is-g11.u6.cb.2
+        goal: is-g11.u6.o21
+        kind: meaning
+        rationale: "Meaning of difference as a sign from lesson 21."
+        type: choice
+        prompt: "What does it mean that the difference of languages is named among the signs?"
+        options:
+          - { id: think, text: "It is something that can lead people to think about Allah.", correct: true, feedback: "Yes. A sign points to something to think about." }
+          - { id: flaw, text: "It is a test that should end with everyone using one language.", feedback: "The verse names the difference as a sign, not as something to remove." }
+          - { id: order, text: "It is an everyday fact with no meaning for faith.", feedback: "The verse names it among the signs." }
+        unsure: "What does a sign do?"
+        hint: "Is a sign a thing that points, or a thing that judges?"
+      - id: is-g11.u6.cb.3
+        goal: is-g11.u6.o24
+        kind: source
+        show: "q:16:125"
+        rationale: "Source use from lesson 24: the manner asked for in 16:125."
+        type: choice
+        prompt: "Read the verse shown. Which describes the manner it asks for?"
+        options:
+          - { id: wise, text: "Wisdom, fair words and the better way of reasoning.", correct: true, feedback: "Yes. These are the words of the verse in plain terms." }
+          - { id: hard, text: "Pressing the point until the other person agrees.", feedback: "The verse asks for a better way, and leaves judgement to the Lord." }
+          - { id: silent, text: "Speaking only with those who already agree.", feedback: "The verse speaks of calling and reasoning with others." }
+        unsure: "List the words about manner in the verse."
+        hint: "Which option can you point to in the verse?"
+      - id: is-g11.u6.cb.4
+        goal: is-g11.u6.o23
+        kind: apply
+        rationale: "Application of the funeral report from lesson 23."
+        type: choice
+        prompt: "A shop owner of another faith on your street has lost a parent. Which response fits the respect shown in the funeral report?"
+        options:
+          - { id: respect, text: "Show respect for their loss and offer help they would welcome.", correct: true, feedback: "Yes. It honours a human life without deciding their customs for them." }
+          - { id: ignore, text: "Stay away from the subject, since mourning belongs to each faith.", feedback: "The report shows respect across a difference of faith." }
+          - { id: advise, text: "Take part in every rite without asking, to show support.", feedback: "Ask what is welcome. Some rites may not be open or suitable to a guest." }
+        unsure: "What did the two Companions do when a funeral passed?"
+        hint: "Think about respect for a person, not agreement."
+      - id: is-g11.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error in a new setting."
+        type: choice
+        prompt: "A volunteer says a kind welcome to all must include saying all beliefs are true. What is the best reply?"
+        options:
+          - { id: split, text: "A welcome can be warm while people hold different beliefs.", correct: true, feedback: "Yes. Kindness does not require agreement." }
+          - { id: agree, text: "Yes, otherwise the welcome would be dishonest and cold.", feedback: "Honest difference and real welcome can go together." }
+          - { id: none, text: "A welcome should never mention beliefs, so that no difference shows.", feedback: "A welcome need not hide that people differ." }
+        unsure: "Can a welcome be honest without agreement?"
+        hint: "Separate welcome from agreement."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }

@@ -1,0 +1,156 @@
+id: is-g11.u2.l8
+unit: is-g11.u2
+number: 8
+slug: who-might-be-left-out
+title: Who might be left out
+question: Who is at risk of being left out?
+outcome:
+  id: is-g11.u2.o8
+  can: name people the sources tell readers to care for, and plan help that keeps their dignity
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: orphan, term: orphan, plain: "a child who has lost a parent" }
+  - { id: needy, term: needy, plain: "people who lack what they need" }
+  - { id: dignity, term: dignity, plain: "the worth of a person, which help should respect" }
+sources: ["h:bukhari-6005", "q:17:23-24", "q:4:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A kind plan that shames
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional school committee wants to help pupils who cannot pay for a trip. A member suggests reading their names aloud at assembly so that others can cheer them as they receive money.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main worry about the plan?
+        options:
+          - { id: shame, text: "It may make the pupils who are helped feel exposed.", correct: true, feedback: "Yes. Help can be given in a way that keeps or harms dignity." }
+          - { id: long, text: "The assembly may run longer than the planned time.", feedback: "That is small beside how the pupils may feel." }
+          - { id: cheer, text: "Some pupils might cheer more loudly than others do.", feedback: "The volume is not the main point. Think of the pupils named." }
+        unsure: "How would a pupil feel to be named in front of everyone as needing money?"
+        hint: "Think about the person being helped."
+
+  - id: read
+    title: Who the sources name
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-6005"
+        teach_heading: Caring for an orphan
+        teach: |
+          A report in Sahih al-Bukhari (number 6005), narrated by Sahl ibn Sad, says that the one who looks after an orphan will be with Prophet Muhammad in Paradise, shown with two fingers held together.
+        applies: |
+          It gives great worth to looking after an orphan. It does not say how.
+      - type: source
+        ref: "q:17:23-24"
+        teach_heading: Parents in old age
+        teach: |
+          The passage asks kindness to parents, especially when one or both reach old age: no word of contempt, no harsh rebuff, gracious words, humble mercy and a prayer for them.
+      - type: source
+        ref: "q:4:36"
+        teach_heading: A wide list
+        teach: |
+          This verse asks kindness to parents, relatives, orphans, the needy, neighbours near and not kin, the fellow traveller, the wayfarer and those the translation calls slaves. It describes bondage as it then existed, and approves of holding no one today.
+      - type: gloss
+        term: orphan
+      - type: more
+        title: A narrower meaning in fiqh
+        source: "w:museum-records"
+        text: |
+          The museum's page on the orphan in fiqh, drawing on the Kuwaiti Encyclopaedia of Jurisprudence, says that in legal usage an orphan is a child whose father died before the child reached puberty. Everyday English also uses the word for a child who lost either parent. Every bereaved child deserves care.
+      - type: gloss
+        term: needy
+      - type: gloss
+        term: dignity
+      - type: text
+        text: |
+          "Left out" is this lesson's way of asking who may be missed. The verses name people; you still have to notice them. A good plan asks what a person wants and gives help without public show. It does not decide what anyone's family should do.
+      - type: example
+        title: A worked example
+        setup: "A fictional club wants to help an older neighbour who finds shopping hard."
+        moves:
+          - { label: Who, text: "An older neighbour." }
+          - { label: Ask first, text: "Would help be welcome, and when?" }
+          - { label: Keep dignity, text: "Help quietly, with their choice respected." }
+
+  - id: try
+    title: Improve the help
+    minutes: 4
+    blocks:
+      - type: sort
+        id: help
+        evidence: guided
+        prompt: Which ways of helping keep dignity?
+        categories:
+          - { id: keeps, label: "Keeps dignity" }
+          - { id: harms, label: "Risks dignity" }
+        items:
+          - { id: i1, text: "A private note offering help, which can be refused.", category: keeps, feedback: "The person keeps a choice and is not on show." }
+          - { id: i2, text: "A public list of families who need food.", category: harms, feedback: "Naming people can embarrass them." }
+          - { id: i3, text: "Asking a person what would help before acting.", category: keeps, feedback: "Listening respects them." }
+          - { id: i4, text: "A photo of a child taking a free meal, put on a wall.", category: harms, feedback: "This shows a child's need to everyone." }
+        hint: "Would the person choose to be seen this way?"
+
+  - id: repair
+    title: Repair the assembly plan
+    minutes: 3
+    blocks:
+      - type: choice
+        id: trip
+        evidence: guided
+        prompt: Which replacement plan is best?
+        options:
+          - { id: quiet, text: "Offer the trip help in private, with no names shown to other pupils.", correct: true, feedback: "Yes. It helps and keeps dignity." }
+          - { id: hide, text: "Cancel the help so that nobody can be embarrassed.", feedback: "That removes the help people need." }
+          - { id: proof, text: "Read the names, but only after each pupil has proved need publicly.", feedback: "Public proof adds to the exposure." }
+        unsure: "Which plan gives help without putting anyone on show?"
+        hint: "Keep the help and remove the display."
+      - type: safety
+        title: When help is about safety
+        text: |
+          If a child or an adult seems unsafe, hurt or frightened, tell a trusted adult as soon as you can. If they do not act, tell another. In immediate danger, contact local emergency services when it is safe. Do not investigate by yourself. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional library offers free printing to those who cannot afford it. A volunteer suggests a bright red card that users must show at the desk.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which change respects dignity best?
+        options:
+          - { id: same, text: "Use a card that looks like every other card, shown in the same way.", correct: true, feedback: "Yes. Help goes on without marking anyone out." }
+          - { id: bigger, text: "Make the red card larger, so staff notice users faster.", feedback: "A larger mark shows the need more clearly to everyone." }
+          - { id: ask, text: "Have users explain their need aloud at the desk each time.", feedback: "Explaining aloud puts people on show again and again." }
+        reason:
+          prompt: What is wrong with the red card?
+          options:
+            - { id: mark, text: "It marks people out to others as needing help.", correct: true, feedback: "Yes. The mark is the problem." }
+            - { id: colour, text: "Red is a colour that printers cannot use.", feedback: "The colour as such is not the point." }
+            - { id: free, text: "Free printing should not be offered at all.", feedback: "The help is good. Its display is what needs changing." }
+        unsure: "Who else at the desk could see the card?"
+        hint: "Ask what the card tells the other people in the room."
+        retry:
+          prompt: "Another one. A fictional mosque club wants to read aloud which members received winter coats. Which change respects dignity best?"
+          options:
+            - { id: count, text: "Report only how many coats went out, with no names.", correct: true, feedback: "Yes. The group learns about the work, and no one is exposed." }
+            - { id: names, text: "Read the names quickly, so each pupil is named only briefly.", feedback: "Even a short naming exposes a person." }
+            - { id: none, text: "Stop giving coats, since a report might be awkward.", feedback: "The coats are needed. Change the report, not the help." }
+
+recall:
+  - { id: is-g11.u2.l8.r1, q: "What does Bukhari 6005 say about looking after an orphan?", a: "That the one who does will be with Prophet Muhammad in Paradise, shown with two fingers together." }
+  - { id: is-g11.u2.l8.r2, q: "What is one way to keep dignity when helping?", a: "Ask what would help and give it without public show." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a group that might be missed in a fictional neighbourhood. Write what help is needed, one question to ask the person first, and one way to keep the help private.

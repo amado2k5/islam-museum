@@ -142,3 +142,12 @@ Each step is yours. An agent runs none of them.
 Nothing has been deployed, to UAT or to production. No workflow has been run. No DNS record, bucket, Worker,
 token, secret or Environment has been created or changed. IndexNow has not been contacted. No audio exists, so
 none was uploaded. No message was sent to any outside service or person.
+
+## Islamic Studies 11, 16 December 2026
+
+The first Grade 11 course, Islamic Studies 11 (`is-g11`, 32 lessons on family and society, work and wealth, and
+living among people of many faiths, ending with a community charter with evidence), is released on the AI-review
+route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI.
+No teacher or scholar has reviewed it. It gives no ruling on any family, financial or legal matter. A scholar
+should look first at the lessons on parents and marriage, the debt, riba and waqf lessons, the school differences
+and the lessons on other faiths. Going live is your deploy.

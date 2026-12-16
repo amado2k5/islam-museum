@@ -1,0 +1,177 @@
+id: is-g11.u5.l20
+unit: is-g11.u5
+number: 20
+slug: giving-that-lasts
+title: Giving that lasts
+question: How can giving keep a person's dignity and keep on helping?
+outcome:
+  id: is-g11.u5.o20
+  can: compare one-off and lasting giving, and describe a waqf as the museum's record does
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: dignity, term: dignity, plain: "being treated as a person who deserves respect" }
+  - { id: waqf, term: waqf, plain: "property set aside for good, so that what it yields keeps helping" }
+  - { id: yield, term: yield, plain: "what a property brings in, such as rent or fruit" }
+sources: ["h:bukhari-1427", "h:muslim-1631", "q:2:261", "q:9:60", "w:museum-records"]
+
+steps:
+  - id: open
+    title: One meal or many
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up town of Ashby, a group has money to help. One member wants to buy a week of meals. Another wants to set up a small bakery oven that others can use for years.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which statement do you expect to be most careful?
+        options:
+          - id: both
+            text: Both can be good. Which suits depends on the need and the people.
+            correct: true
+            feedback: "That leaves room for urgent need and for lasting help. Test it against what you read."
+          - id: long
+            text: Lasting help is always better, so meals should not be bought at all.
+            feedback: "Someone hungry today cannot wait for an oven. Keep both needs in view."
+          - id: short
+            text: Only direct gifts count, since anything lasting is just business.
+            feedback: "Some giving is designed to continue. You will meet one form of it."
+        unsure: "Imagine being hungry today, and then being hungry every month. What helps in each case?"
+        hint: "Ask when the help is needed."
+
+  - id: read
+    title: Reports, a verse and a record
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-1427"
+        teach_heading: What this report teaches
+        teach: |
+          The report prefers the hand that gives to the hand that receives, and asks the giver to start with those they support. It praises giving from what remains after one's needs.
+        applies: |
+          It also honours a person who holds back from asking. That is no reason for someone in real need to go without: 9:60 itself gives the poor and needy a share. Nobody should look down on a person who receives. *Dignity* matters on both sides.
+      - type: gloss
+        term: dignity
+      - type: more
+        title: The poor have a share
+        source: "q:9:60"
+        text: |
+          This verse names the poor and the needy first among those the alms are for. Receiving what is meant for you is nothing to be ashamed of.
+      - type: source
+        ref: "h:muslim-1631"
+        teach_heading: What this report teaches
+        teach: |
+          The report names three things that go on after death. One of them is charity that keeps on benefiting.
+      - type: source
+        ref: "q:2:261"
+        teach_heading: What this verse says
+        teach: |
+          Spending in Allah's way is likened to a grain that grows seven ears with a hundred grains in each. Allah increases for whom He will.
+        applies: |
+          The verse does not promise a giver a set amount of money back.
+      - type: text
+        text: |
+          The museum's record describes a *waqf*. In its common form, a person, intending a good deed, declares that part of their property will not be sold, given away or inherited, and names who benefits from its *yield*. Beneficiaries can be people or public services such as schools or fountains. The schools of law differ, for example on whether an endowment can be temporary and when its property may be exchanged.
+      - type: more
+        title: Where this account comes from
+        source: "w:museum-records"
+        text: |
+          The museum's page on the concept of waqf draws on the article on waqf in the Encyclopaedia of Islam, second edition, volume 11. It says that the Maliki school kept a form of temporary endowment, and that some schools allow exchanging damaged or useless property under conditions. It says the word waqf is not in the Qur'an, and that the practice rests mainly on reports.
+      - type: gloss
+        term: waqf
+      - type: gloss
+        term: yield
+      - type: example
+        title: A worked example
+        setup: "Ashby's group compares the two ideas."
+        moves:
+          - { label: Meals, text: "Helps now. It ends when the food is eaten." }
+          - { label: Oven, text: "Can keep helping while it is looked after." }
+          - { label: Dignity, text: "Let people use the oven without announcing who is in need." }
+
+  - id: try
+    title: Sort the gifts
+    minutes: 3
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Is each gift used up once, or set up to keep helping?
+        categories:
+          - { id: once, label: "Used up once" }
+          - { id: lasting, label: "Set up to keep helping" }
+        items:
+          - { id: g1, text: "A bag of groceries handed over today.", category: once, feedback: "It helps now and is then gone." }
+          - { id: g2, text: "An orchard kept, with its fruit given to a named group each year.", category: lasting, feedback: "The property stays and its yield keeps helping." }
+          - { id: g3, text: "A single bus fare paid for a stranger.", category: once, feedback: "A kind, one-off help." }
+          - { id: g4, text: "A room whose rent is set aside each month for a school.", category: lasting, feedback: "The room is kept and the rent goes on helping." }
+        hint: "Ask whether the thing itself is kept and only what it brings in is given."
+
+  - id: repair
+    title: A gift and a person
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Lasting is not always better, and a gift can embarrass as well as help. A good plan thinks about the person, the need and how long the help can continue.
+      - type: choice
+        id: public
+        evidence: guided
+        prompt: A group plans to post a list of everyone who receives its help, to show what it does. What is the best change?
+        options:
+          - id: private
+            text: Report totals without names, grouped widely enough that nobody can be picked out.
+            correct: true
+            feedback: "Yes. It keeps the report honest and protects the dignity of those helped."
+          - id: photos
+            text: Add photographs next to the names, so that donors can see who benefited.
+            feedback: "Photographs expose people even more. Ask how a person receiving help would feel."
+          - id: stop
+            text: Stop keeping any record, so that nothing about the giving can ever be shown.
+            feedback: "Without records, no one can check that the money went where it should. A record can exist without publishing names."
+        unsure: "What do donors need to know, and what belongs to the person helped?"
+        hint: "Ask which information could be shared without pointing at anyone."
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up village of Penfold, a woman wants a small well-house to keep helping the village after she is gone.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which description is closest to the museum's account of a waqf?
+        options:
+          - id: keep
+            text: She sets the property aside, so it is not sold or inherited, and names who benefits.
+            correct: true
+            feedback: "Yes. The property is held for good and the benefit goes to those named. Its legal details are for a qualified person."
+          - id: sell
+            text: She sells the property and shares all the money among the villagers that week.
+            feedback: "That is a one-off gift. In a waqf the property itself is kept."
+          - id: loan
+            text: She lends the property and takes it back whenever she wishes to use it again.
+            feedback: "A loan can be recalled. The museum's account says the property is declared unalienable."
+        unsure: "Which plan keeps the property and keeps the help going?"
+        hint: "Think about what happens to the property after the first week."
+        retry:
+          prompt: "Another one. A man wants rent from a shed to help pupils each year. Which fits the museum's account?"
+          options:
+            - { id: rent, text: "He sets the shed aside and names pupils as the beneficiaries of its rent.", correct: true, feedback: "Yes. The shed stays and its yield goes to the named people." }
+            - { id: cash, text: "He hands one year of rent to the pupils and then decides again.", feedback: "That is a gift of one year's rent. A waqf sets the property itself aside." }
+            - { id: mine, text: "He keeps the rent and gives only when someone happens to ask him.", feedback: "No property is set aside and no beneficiaries are named." }
+
+recall:
+  - { id: is-g11.u5.l20.r1, q: "What does a waqf keep, and what does it give?", a: "In its common form it keeps the property, which is not sold, given away or inherited, and gives its yield to named people or public services. Details differ between schools." }
+  - { id: is-g11.u5.l20.r2, q: "Name one way to protect dignity when giving.", a: "Share totals and not names, and let help be used without announcing who needs it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line from "today" to "years from now". Place three fictional gifts on it, from the one that ends soonest to the one that lasts longest. Next to each, write one way to protect the dignity of the person helped.
