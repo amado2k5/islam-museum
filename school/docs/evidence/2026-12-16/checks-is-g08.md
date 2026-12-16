@@ -13,7 +13,7 @@ worktree, on this machine, before the pull request. No GitHub run was waited for
 | `node src/build.mjs --target release` | 256 pages, 294 files |
 | `node tools/measure.mjs` | every page inside both budgets |
 | `node --test workers/school/test/*.test.mjs` | 195: 194 passed, 1 skipped |
-| Browser tests (Playwright, local Chrome, port 4398) | BROWSER_RESULT |
+| Browser tests (Playwright, local Chrome, port 4398) | 125 passed, 9 skipped, 0 failed (after `courses.spec` was made to count any second grade) |
 | The museum's own `validate`, tests and build | not run: no file of the museum's site or records changed except `CANARY.md` |
 
 Baseline before the course was written, at `a4dafb8fd2e`: browser tests 119 passed, 9 skipped, 2 timed out
