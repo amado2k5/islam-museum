@@ -98,7 +98,7 @@ do {
     total++;
     const key = o.key;
     // These separate publishers do not register their assets in the museum manifest.
-    if (/^(games|dive|university|_r2-sync)\//.test(key) || referenced.has(key)) { keptRef++; continue; }
+    if (/^(games|dive|university|school|_r2-sync)\//.test(key) || referenced.has(key)) { keptRef++; continue; }
     const uploaded = Date.parse(o.last_modified ?? o.uploaded ?? o.lastModified ?? '');
     if (!Number.isFinite(uploaded) || uploaded > cutoff) { keptYoung++; continue; }
     if (!key || key.split('/').some(part => part === '.' || part === '..')) throw new Error('ABORT: unsafe object path');

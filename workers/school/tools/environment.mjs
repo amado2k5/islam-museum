@@ -8,18 +8,21 @@
 // disagreement, if the GitHub Environment's variables or the Worker's configuration name anything but this
 // environment's own resources. It reads one file and contacts nothing.
 //
-// None of these resources exists yet (16 December 2026): the names are the plan's proposals, to be created by the
-// founder (school/docs/cloudflare-runbook.md).
+// The GitHub Environments, their variables (R2_BUCKET, WRANGLER_ENV) and their secrets are the ones the open-learning
+// programme's deploy already uses (founder's instruction, 16 December 2026): nothing is created for the school. So
+// the school publishes into the museum's bucket of each environment, in a folder of its own, school/, and reads and
+// writes nothing outside it (publish.mjs refuses any other key). Its two Workers and their Custom Domains are made by
+// the first release run of each environment (school/docs/cloudflare-runbook.md).
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const PRODUCTION_HOST = "school.islam.museum";
 export const ENVIRONMENTS = Object.freeze({
-  production: Object.freeze({ githubEnvironment: "school-production", wranglerEnv: "", worker: "islam-museum-school", host: PRODUCTION_HOST, bucket: "islam-museum-school" }),
-  uat: Object.freeze({ githubEnvironment: "school-uat", wranglerEnv: "uat", worker: "islam-museum-school-uat", host: "uat-school.islam.museum", bucket: "islam-museum-school-uat" }),
+  production: Object.freeze({ githubEnvironment: "production", wranglerEnv: "", worker: "islam-museum-school", host: PRODUCTION_HOST, bucket: "islam-museum-search" }),
+  uat: Object.freeze({ githubEnvironment: "uat", wranglerEnv: "uat", worker: "islam-museum-school-uat", host: "uat-school.islam.museum", bucket: "islam-museum-uat" }),
 });
-/** The only buckets the publisher will ever write to. */
+/** The only buckets the publisher will ever write to, and in them only under school/. */
 export const BUCKETS = Object.freeze(Object.values(ENVIRONMENTS).map((e) => e.bucket));
 export const CONFIG = fileURLToPath(new URL("../wrangler.production.toml", import.meta.url));
 

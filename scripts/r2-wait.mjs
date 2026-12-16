@@ -15,7 +15,7 @@ export function blocksCleanup(run, environment) {
   if (/^deploy(?:-(?:exp|fast))?(?:-uat)?(?:-all-parts|-shared|-quick|-lang-[a-z]+)?\.yml$/.test(name)) {
     return (name.includes('-uat') ? 'uat' : 'production') === environment;
   }
-  const app = /^(games|dive|university)-deploy(-uat)?\.yml$/.exec(name);
+  const app = /^(games|dive|university|school)-deploy(-uat)?\.yml$/.exec(name);
   return !!app && (app[2] ? 'uat' : 'production') === environment;
 }
 

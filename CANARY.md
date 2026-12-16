@@ -25,7 +25,11 @@ open a new block on top with the new version and today's date.
 - A change that touches only the school's files no longer starts the website's test and build workflows, as with the games.
 - In UAT, links from the museum to the school lead to the school's UAT host.
 
+### Fixed
+- The school's two deploy workflows (UAT and production) stopped at their second step because they asked for GitHub Environments, variables and buckets of the school's own, which had not been set up. They now read the same Environments (`production`, `uat`), variables (`R2_BUCKET`, `WRANGLER_ENV`) and secrets as the open-learning programme's deploy, so nothing new has to be created, and the school's files go into one folder, `school/`, of the museum's bucket in each environment. The museum's bucket clean-up now leaves that folder alone and waits for a running school deploy, as it does for the games, DIVE and the programme. Nothing has been published by this change; a deploy is still started by the founder alone.
+
 ### Tests
+- The bucket clean-up's tests now include a school object that must never be deleted and the school's deploy workflows among the publishers a clean-up waits for; the school host's tests hold the deploy to the shared Environments and buckets and to its own folder.
 - A new guard (`scripts/school-front.test.ts`) checks that the School banner and links stand behind their switches, fetch nothing, carry no tracking, say the course is in English in every language, and that the website and the school import nothing from each other. The university banner's guard now counts the university link once in the header and once in the footer.
 
 ## v3.9.1 — 2026-12-15

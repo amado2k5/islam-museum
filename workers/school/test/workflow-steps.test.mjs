@@ -82,18 +82,18 @@ test("who may start a deploy: the owner or an admin, and nobody else", { skip },
 });
 
 const GOOD = {
-  production: { ENVIRONMENT: "production", ACTION: "release", REF: "refs/heads/main", R2_BUCKET: "islam-museum-school", WRANGLER_ENV: "", HAS_R2_KEYS: "true", HAS_CLOUDFLARE: "true" },
-  uat: { ENVIRONMENT: "uat", ACTION: "release", REF: "refs/heads/main", R2_BUCKET: "islam-museum-school-uat", WRANGLER_ENV: "uat", HAS_R2_KEYS: "true", HAS_CLOUDFLARE: "true" },
+  production: { ENVIRONMENT: "production", ACTION: "release", REF: "refs/heads/main", R2_BUCKET: "islam-museum-search", WRANGLER_ENV: "", HAS_R2_KEYS: "true", HAS_CLOUDFLARE: "true" },
+  uat: { ENVIRONMENT: "uat", ACTION: "release", REF: "refs/heads/main", R2_BUCKET: "islam-museum-uat", WRANGLER_ENV: "uat", HAS_R2_KEYS: "true", HAS_CLOUDFLARE: "true" },
 };
 const resolve = (env) => runStep(ENV, "Resolve the environment", env);
 
 test("the environment: each one's own names pass", { skip }, () => {
   const production = resolve(GOOD.production);
   assert.equal(production.status, 0, production.out);
-  assert.equal(production.output, "bucket=islam-museum-school\nwrangler_env=\n");
+  assert.equal(production.output, "bucket=islam-museum-search\nwrangler_env=\n");
   const uat = resolve(GOOD.uat);
   assert.equal(uat.status, 0, uat.out);
-  assert.equal(uat.output, "bucket=islam-museum-school-uat\nwrangler_env=uat\n");
+  assert.equal(uat.output, "bucket=islam-museum-uat\nwrangler_env=uat\n");
   for (const ACTION of ["check", "rollback"]) assert.equal(resolve({ ...GOOD.uat, ACTION }).status, 0, ACTION);
   // UAT may be tried from a branch (the pack must still be a build of main); production may not.
   assert.equal(resolve({ ...GOOD.uat, REF: "refs/heads/school/try-a-workflow-change" }).status, 0);
@@ -101,10 +101,10 @@ test("the environment: each one's own names pass", { skip }, () => {
 
 test("the environment: a UAT run that names anything of production is refused", { skip }, () => {
   for (const [change, message] of [
-    [{ R2_BUCKET: "islam-museum-school" }, /a uat run publishes to islam-museum-school-uat, not "islam-museum-school"/],
+    [{ R2_BUCKET: "islam-museum-search" }, /a uat run publishes to islam-museum-uat, not "islam-museum-search"/],
     [{ WRANGLER_ENV: "" }, /WRANGLER_ENV must be "uat" for a uat run, got ""/],
-    [{ R2_BUCKET: "islam-museum-search" }, /a uat run publishes to islam-museum-school-uat, not "islam-museum-search"/],
-    [{ R2_BUCKET: "islam-museum-uat" }, /a uat run publishes to islam-museum-school-uat, not "islam-museum-uat"/],
+    [{ R2_BUCKET: "islam-museum-school" }, /a uat run publishes to islam-museum-uat, not "islam-museum-school"/],
+    [{ R2_BUCKET: "islam-museum-school-uat" }, /a uat run publishes to islam-museum-uat, not "islam-museum-school-uat"/],
   ]) {
     const result = resolve({ ...GOOD.uat, ...change });
     assert.equal(result.status, 1, JSON.stringify(change));
@@ -115,9 +115,9 @@ test("the environment: a UAT run that names anything of production is refused", 
 
 test("the environment: a production run that names anything of UAT, or another branch's workflow, is refused", { skip }, () => {
   for (const [change, message] of [
-    [{ R2_BUCKET: "islam-museum-school-uat" }, /production publishes to islam-museum-school, not "islam-museum-school-uat"/],
+    [{ R2_BUCKET: "islam-museum-uat" }, /production publishes to islam-museum-search, not "islam-museum-uat"/],
     [{ WRANGLER_ENV: "uat" }, /production deploys the top-level wrangler environment; WRANGLER_ENV must be empty, got "uat"/],
-    [{ R2_BUCKET: "islam-museum-search" }, /production publishes to islam-museum-school, not "islam-museum-search"/],
+    [{ R2_BUCKET: "islam-museum-school" }, /production publishes to islam-museum-search, not "islam-museum-school"/],
     [{ REF: "refs/heads/school/grade6-pilot" }, /production is deployed from main only; this run was started on refs\/heads\/school\/grade6-pilot/],
     [{ REF: "refs/tags/main" }, /production is deployed from main only/],
   ]) {
@@ -135,9 +135,9 @@ test("the environment: an unknown name or action, or an Environment that is not 
     [{ ENVIRONMENT: "Production" }, /unknown environment "Production"/],
     [{ ACTION: "delete" }, /unknown action "delete": check, release or rollback/],
     [{ ACTION: "" }, /unknown action ""/],
-    [{ R2_BUCKET: "" }, /Environment "school-uat" has no variable R2_BUCKET/],
-    [{ HAS_R2_KEYS: "false" }, /Environment "school-uat" has no R2_ACCESS_KEY_ID \/ R2_SECRET_ACCESS_KEY/],
-    [{ HAS_CLOUDFLARE: "false" }, /Environment "school-uat" has no CLOUDFLARE_API_TOKEN \/ CLOUDFLARE_ACCOUNT_ID/],
+    [{ R2_BUCKET: "" }, /Environment "uat" has no variable R2_BUCKET/],
+    [{ HAS_R2_KEYS: "false" }, /Environment "uat" has no R2_ACCESS_KEY_ID \/ R2_SECRET_ACCESS_KEY/],
+    [{ HAS_CLOUDFLARE: "false" }, /Environment "uat" has no CLOUDFLARE_API_TOKEN \/ CLOUDFLARE_ACCOUNT_ID/],
   ]) {
     const result = resolve({ ...GOOD.uat, ...change });
     assert.equal(result.status, 1, JSON.stringify(change));

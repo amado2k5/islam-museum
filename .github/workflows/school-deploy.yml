@@ -2,13 +2,13 @@ name: Deploy School to production
 
 # Production for the school: https://school.islam.museum. Manual only, and the founder's alone: no agent or session
 # starts it, and no push, schedule or other workflow does. It publishes a pack already built and tested by "Build
-# School", the one just reviewed on UAT (give its build_run_id), into the GitHub Environment school-production: bucket
-# islam-museum-school (under school/), Worker islam-museum-school. It touches no page, asset, Worker, bucket or
-# workflow of another product.
+# School", the one just reviewed on UAT (give its build_run_id), into the GitHub Environment production, the one the
+# open-learning programme's deploy uses: bucket islam-museum-search (under school/ and nowhere else), Worker
+# islam-museum-school. It touches no page, asset, Worker or workflow of another product.
 #
 # The Worker and its Custom Domain do not exist until the first release run creates them
-# (school/docs/cloudflare-runbook.md lists what the founder creates first). Start with action "check": it writes
-# nothing.
+# (school/docs/cloudflare-runbook.md). Nothing else has to be created first: the Environment, its variables and its
+# secrets are the existing ones. Start with action "check": it writes nothing.
 #
 # Search engines: the Worker is deployed with ROBOTS = "noindex" (workers/school/wrangler.production.toml), so every
 # page is closed to them, until the founder releases an approved edition and changes that one line to "allow". Only

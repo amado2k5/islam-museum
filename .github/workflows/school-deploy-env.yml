@@ -1,17 +1,23 @@
 name: Deploy School (reusable, one environment)
 
 # Called by school-deploy-uat.yml and school-deploy.yml; never started on its own. It follows the house pattern for
-# a product's deploy step for step and shares none of it with another product: its own build artifact
-# (school-release, made by "Build School"), its own Worker (workers/school), its own buckets, its own GitHub
-# Environments, its own queues (one per environment, held by the two workflows that call this one; this file takes no
-# lock of its own, since a second lock here could deadlock the caller). No other product's workflow deploys the
-# school, and this one deploys nothing but the school.
+# a product's deploy step for step: its own build artifact (school-release, made by "Build School"), its own Worker
+# (workers/school), its own folder in the bucket (school/), its own queues (one per environment, held by the two
+# workflows that call this one; this file takes no lock of its own, since a second lock here could deadlock the
+# caller). No other product's workflow deploys the school, and this one deploys nothing but the school.
+#
+# It creates no setting of its own. By the founder's instruction of 16 December 2026 it reads the same GitHub
+# Environments, variables and secrets as the open-learning programme's deploy: the Environments production and uat,
+# their variables R2_BUCKET and WRANGLER_ENV, and the secrets R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
+# CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID. The bucket is therefore the museum's, and the school keeps to its
+# folder in it.
 #
 # The environment decides everything it touches. The names are fixed, in workers/school/tools/environment.mjs:
 #                         production                 uat
-#   GitHub Environment    school-production          school-uat
-#   variable R2_BUCKET    islam-museum-school        islam-museum-school-uat
+#   GitHub Environment    production                 uat
+#   variable R2_BUCKET    islam-museum-search        islam-museum-uat
 #   variable WRANGLER_ENV (empty: top level)         uat
+#   folder in the bucket  school/                    school/
 #   Worker                islam-museum-school        islam-museum-school-uat
 #   host                  school.islam.museum        uat-school.islam.museum
 # The Environment's variables are checked against those names before anything is read, and again, with the Worker's
@@ -23,12 +29,12 @@ name: Deploy School (reusable, one environment)
 # tests; uploads the pack under school/r/<id>/ (never over an existing release); reads it back and verifies it again;
 # moves the pointer school/channel.json; deploys the Worker; and asks the host a handful of questions (smoke test).
 # A "rollback" run moves the pointer back and nothing else. A "check" run writes nothing. No run rebuilds anything,
-# deletes an object, or reads or writes outside school/ in the environment's own bucket.
+# deletes an object, or reads or writes outside school/ in the environment's bucket.
 on:
   workflow_call:
     inputs:
       environment:
-        description: "production or uat (the GitHub Environments school-production and school-uat)"
+        description: "production or uat (the GitHub Environments of those names)"
         required: true
         type: string
       action:
@@ -67,7 +73,7 @@ jobs:
     timeout-minutes: 40
     # Any value but "production" maps to the UAT Environment, so a mistyped name can never reach production's
     # secrets (the first steps then refuse it).
-    environment: ${{ inputs.environment == 'production' && 'school-production' || 'school-uat' }}
+    environment: ${{ inputs.environment == 'production' && 'production' || 'uat' }}
     permissions:
       contents: read
       deployments: write
@@ -106,17 +112,17 @@ jobs:
           fail() { echo "::error::$1"; exit 1; }
           case "$ENVIRONMENT" in production|uat) ;; *) fail "unknown environment \"$ENVIRONMENT\": the school has production and uat." ;; esac
           case "$ACTION" in check|release|rollback) ;; *) fail "unknown action \"$ACTION\": check, release or rollback." ;; esac
-          [ -n "$R2_BUCKET" ] || fail "Environment \"school-$ENVIRONMENT\" has no variable R2_BUCKET."
-          [ "$HAS_R2_KEYS" = "true" ] || fail "Environment \"school-$ENVIRONMENT\" has no R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY."
-          [ "$HAS_CLOUDFLARE" = "true" ] || fail "Environment \"school-$ENVIRONMENT\" has no CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID."
+          [ -n "$R2_BUCKET" ] || fail "Environment \"$ENVIRONMENT\" has no variable R2_BUCKET."
+          [ "$HAS_R2_KEYS" = "true" ] || fail "Environment \"$ENVIRONMENT\" has no R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY."
+          [ "$HAS_CLOUDFLARE" = "true" ] || fail "Environment \"$ENVIRONMENT\" has no CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID."
           if [ "$ENVIRONMENT" = "production" ]; then
             # Production is deployed by the workflow as it stands on main, never by a copy on another branch.
             [ "$REF" = "refs/heads/main" ] || fail "production is deployed from main only; this run was started on $REF."
             [ -z "$WRANGLER_ENV" ] || fail "production deploys the top-level wrangler environment; WRANGLER_ENV must be empty, got \"$WRANGLER_ENV\"."
-            [ "$R2_BUCKET" = "islam-museum-school" ] || fail "production publishes to islam-museum-school, not \"$R2_BUCKET\"."
+            [ "$R2_BUCKET" = "islam-museum-search" ] || fail "production publishes to islam-museum-search, not \"$R2_BUCKET\"."
           else
             [ "$WRANGLER_ENV" = "uat" ] || fail "WRANGLER_ENV must be \"uat\" for a uat run, got \"$WRANGLER_ENV\" (the Worker is named after it)."
-            [ "$R2_BUCKET" = "islam-museum-school-uat" ] || fail "a uat run publishes to islam-museum-school-uat, not \"$R2_BUCKET\"."
+            [ "$R2_BUCKET" = "islam-museum-uat" ] || fail "a uat run publishes to islam-museum-uat, not \"$R2_BUCKET\"."
           fi
           {
             echo "bucket=$R2_BUCKET"

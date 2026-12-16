@@ -1,8 +1,8 @@
 # School: Cloudflare and GitHub runbook for the founder
 
-What the founder creates, in which order, so that the school's deploy workflows have somewhere to publish; how to check that the host keeps no logs; how a first release and a rollback go; and what Cloudflare may still hold about a visitor. Written on 16 December 2026.
+What the school's deploy workflows use, and the little that is left for the founder to do; how to check that the host keeps no logs; how a first release and a rollback go; and what Cloudflare may still hold about a visitor. Written on 16 December 2026.
 
-**Status.** Nothing in this runbook has been done. No bucket, Worker, domain, Environment, secret or key of the school exists. No agent or session does any of it: creating resources and starting deploys are the founder's steps (AGENTS.md, "no agent deploys anything, anywhere").
+**Status (16 December 2026).** No Worker or domain of the school exists yet: the first `release` run of each deploy workflow creates them. Nothing else has to be created. By the founder's instruction of 16 December 2026 the school's deploys use the GitHub Environments, variables and secrets that the open-learning programme's deploy already uses, and the museum's bucket of each environment (`decisions.md` D14). No release of the school has been published. No agent or session starts a deploy: that is the founder's step (AGENTS.md, "no agent deploys anything, anywhere").
 
 **How far to trust it.** The names below are exact: the workflows and the tools refuse any others. The places in the Cloudflare and GitHub dashboards are described by what they do, not by menu path, because the dashboards were not opened while this was written and their labels change. Every statement about how Cloudflare behaves is marked where it was not verified.
 
@@ -13,74 +13,54 @@ Values of secrets are never written in the repository, in an issue, in a chat or
 | | UAT | Production |
 |---|---|---|
 | Host | `uat-school.islam.museum` | `school.islam.museum` |
-| R2 bucket | `islam-museum-school-uat` | `islam-museum-school` |
+| R2 bucket (the museum's, shared) | `islam-museum-uat` | `islam-museum-search` |
 | Worker | `islam-museum-school-uat` | `islam-museum-school` |
-| GitHub Environment | `school-uat` | `school-production` |
+| GitHub Environment (existing, shared) | `uat` | `production` |
 | Folder in the bucket | `school/` | `school/` |
 
-They are fixed in `workers/school/tools/environment.mjs` and `workers/school/wrangler.production.toml`. To use other names, change those two files together (a test holds them in step) before creating anything.
+They are fixed in `workers/school/tools/environment.mjs` and `workers/school/wrangler.production.toml`. To use other names, change those two files together (a test holds them in step).
 
-Order: buckets, then keys, then GitHub Environments, then the first UAT run. The Workers and the domains are created by the first `release` run of each deploy workflow, not by hand.
+Nothing is created by hand. The buckets, the Environments, their variables and their secrets exist already. The Workers and the domains are created by the first `release` run of each deploy workflow.
 
-## 2. Two R2 buckets
+## 2. The buckets: the museum's, one folder each
 
-Create `islam-museum-school-uat` and `islam-museum-school` in the account that holds the `islam.museum` zone.
+The school has no bucket of its own. It publishes into the bucket that each Environment's `R2_BUCKET` variable names, the same variable the open-learning programme's deploy reads: `islam-museum-uat` for UAT and `islam-museum-search` for production. In each it uses one folder, `school/`, and nothing else.
 
-- **Private.** No public bucket address and no custom domain on the bucket. Only the Worker reads it, through its binding.
-- **No lifecycle rule that deletes or expires objects under `school/`.** A rollback needs the release before the live one to be there. The publisher never deletes; old releases stay until the founder removes them by hand.
-- Nothing else is stored in these buckets. The museum's clean-up tools work on the museum's buckets and never see these.
+- **What keeps the school inside its folder.** The R2 keys can write anywhere in the bucket, so the limit is in the school's own code: the publisher refuses any object name that is not plainly inside `school/`, never deletes, and never writes over a release (`workers/school/publish.mjs`; `publish.test.mjs` checks every address it sends). The Worker reads only under `school/`.
+- **What keeps the museum's tools out of it.** The museum's clean-up tool treats `school/` as another publisher's folder and leaves it alone, as it does `games/`, `dive/` and `university/` (`scripts/r2-cleanup.mjs`; `scripts/r2-cleanup.test.ts` fails if it would delete a school object). The inventory-based clean-up classes anything under `school/` as an unknown path, which it protects. A clean-up run also waits while a school deploy is running (`scripts/r2-wait.mjs`).
+- **Old releases stay.** A rollback needs the release before the live one to be there. Nothing deletes old school releases today: the clean-up workflows have no `school` scope yet, so they accumulate until someone removes them by hand. Each preview release is about 5 MB.
+- **No lifecycle rule that deletes or expires objects under `school/`** should be added to either bucket. Not verified: whether either bucket has a lifecycle rule today (the dashboard was not opened).
 
-**Keys for the publisher.** Create two R2 API tokens, one per bucket, each allowed to read and write objects in that one bucket and nothing else. Each gives an access key id and a secret access key: they become the secrets `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY` of the matching GitHub Environment (section 4). A key that can write only to the UAT bucket cannot touch production whatever a workflow is told.
+## 3. The Cloudflare API token: the existing one
 
-Not verified: the exact name of the permission in the R2 token form ("Object Read & Write", scoped to a named bucket, is what is meant).
+The deploy step runs `wrangler deploy` with the repository's pinned wrangler, using the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` that the other deploys use. The first release of each environment asks the token to create a new Worker and to attach a Custom Domain in the `islam.museum` zone.
 
-## 3. One Cloudflare API token for wrangler
-
-The deploy step runs `wrangler deploy` with the repository's pinned wrangler. It needs an API token that may create and update Workers in the account and attach a Custom Domain in the `islam.museum` zone. It becomes the secret `CLOUDFLARE_API_TOKEN`; the account's id becomes `CLOUDFLARE_ACCOUNT_ID`.
-
-- Restrict the token to the one account and the one zone.
-- Cloudflare's token template for editing Workers is the usual starting point. Not verified: which of its permissions a deploy with a Custom Domain and an R2 binding needs, and which can be removed. Check Cloudflare's current documentation for `wrangler deploy` before creating it.
-- A Cloudflare API token cannot be limited to one Worker by name (not verified). A token that can deploy the school's Worker can therefore deploy other Workers in the account. The protection against that is in GitHub: the token lives only in the school's two Environments, and only the school's deploy workflow, started by the founder, reads them.
+- Not verified: that the existing token may create a new Worker and a new Custom Domain. The open-learning programme's deploy asks the same of it; whether that has succeeded was not checked. If the first release stops at the wrangler step with a permission error, the release is already in the bucket and nothing is live; widen the token and run `release` again with the same `build_run_id`.
 - The account id is also used to form the R2 endpoint the publisher writes to.
 
-## 4. GitHub: two Environments, one repository secret, one repository variable
+## 4. GitHub: the existing Environments, variables and secrets
 
-Create two Environments in the repository's settings.
+Nothing is created. The two deploy workflows read exactly what the open-learning programme's deploy reads.
 
-**`school-uat`**
+| Kind | Name | UAT (`uat`) | Production (`production`) |
+|---|---|---|---|
+| Variable | `R2_BUCKET` | `islam-museum-uat` | `islam-museum-search` |
+| Variable | `WRANGLER_ENV` | `uat` | **Not set.** Production deploys the top level of the Worker's configuration, and the workflow refuses a production run in which this variable has any value |
+| Secret | `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | The Environment's own | The repository's |
+| Secret | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | The repository's | The repository's |
 
-| Kind | Name | What it is |
-|---|---|---|
-| Variable | `R2_BUCKET` | The UAT bucket's name, exactly as in section 1 |
-| Variable | `WRANGLER_ENV` | `uat` |
-| Secret | `R2_ACCESS_KEY_ID` | The UAT bucket's key (section 2) |
-| Secret | `R2_SECRET_ACCESS_KEY` | Its secret |
-| Secret | `CLOUDFLARE_API_TOKEN` | The token of section 3 |
-| Secret | `CLOUDFLARE_ACCOUNT_ID` | The account's id |
+Those values were read from the repository's settings on 16 December 2026 (variable values and secret names only; a secret's value cannot be read). The workflow itself refuses a production run started from any branch but `main`, and any run started by someone who is not the repository owner or an admin.
 
-**`school-production`**
-
-| Kind | Name | What it is |
-|---|---|---|
-| Variable | `R2_BUCKET` | The production bucket's name, exactly as in section 1 |
-| Variable | `WRANGLER_ENV` | **Not created.** Production deploys the top level of the Worker's configuration, and the workflow refuses a production run in which this variable has any value |
-| Secret | `R2_ACCESS_KEY_ID` | The production bucket's key |
-| Secret | `R2_SECRET_ACCESS_KEY` | Its secret |
-| Secret | `CLOUDFLARE_API_TOKEN` | The token of section 3 |
-| Secret | `CLOUDFLARE_ACCOUNT_ID` | The account's id |
-
-Recommended for `school-production`: allow deployments from the branch `main` only, and name the founder as required reviewer, so a production run waits for the founder's approval even after it was started. The workflow itself already refuses a production run started from any branch but `main`, and any run started by someone who is not the repository owner or an admin.
-
-The museum's Environments (`production`, `uat`) are not used and need no change. The school's workflows read no secret of theirs.
+An Environment named `school-production` exists in the repository with no variables and no secrets. No workflow reads it any more; it can be deleted.
 
 **Repository level** (not in an Environment):
 
 | Kind | Name | What it is |
 |---|---|---|
-| Secret | `SCHOOL_INDEXNOW_KEY` | The school's IndexNow key (section 7). Optional. Without it nothing is ever announced |
+| Secret | `SCHOOL_INDEXNOW_KEY` | The school's IndexNow key (section 7). Optional, and the one name that is the school's own. Without it nothing is ever announced, and it is not looked at while the school is closed to search engines |
 | Variable | `INDEXNOW` | Already exists for the museum's jobs. The value `off` switches off the school's announcement as well as the others' |
 
-If the workflow reports "Environment school-uat has no variable R2_BUCKET" or "has no R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY", the name is missing or misspelt in that Environment. If it reports that a UAT run "publishes to islam-museum-school-uat, not ...", the variable holds another bucket's name: the run stopped before anything was read or written.
+If the workflow reports "Environment uat has no variable R2_BUCKET" or "has no R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY", the name is missing in that Environment. If it reports that a UAT run "publishes to islam-museum-uat, not ...", the variable holds another bucket's name: the run stopped before anything was read or written.
 
 ## 5. Two Workers and two Custom Domains
 
@@ -97,13 +77,13 @@ After the first deploy of each Worker, look at its settings once and confirm:
 | Setting | Must be |
 |---|---|
 | Domains | Only the one Custom Domain. No `workers.dev` address and no preview addresses (the configuration sets `workers_dev = false` and `preview_urls = false`) |
-| Bindings | One R2 bucket, bound as `SCHOOL_BUCKET`, to this environment's bucket. Nothing else: no KV, D1, Durable Object, queue, analytics dataset, service or secret |
+| Bindings | One R2 bucket, bound as `SCHOOL_BUCKET`, to this environment's bucket (the museum's; the Worker reads only under `school/`). Nothing else: no KV, D1, Durable Object, queue, analytics dataset, service or secret |
 | Variables | `ROBOTS` = `noindex`; `INDEXNOW_KEY` empty (UAT always; production until a key is set, section 7) |
 | Logs | Off (section 6) |
 
 Do not edit these in the dashboard. The next deploy overwrites them from the configuration file, and a dashboard change is a change nobody reviewed. To change one, change `workers/school/wrangler.production.toml` in a pull request.
 
-**To undo.** Remove the Custom Domain from the Worker (Cloudflare removes the DNS record with it), then delete the Worker. The name falls back to the wildcard. The buckets and their objects stay until deleted by hand.
+**To undo.** Remove the Custom Domain from the Worker (Cloudflare removes the DNS record with it), then delete the Worker. The name falls back to the wildcard. The objects under `school/` stay in the bucket until deleted by hand.
 
 ## 6. Logging and observability: off, and how to check
 
@@ -169,12 +149,12 @@ What to read and decide: how long Cloudflare keeps request metadata and security
 
 ## 9. First release: checklist
 
-Before starting: sections 2 to 4 are done; the school's workflows are on `main`.
+Before starting: the school's workflows are on `main`, and "Build School" has built the commit that carries the names of section 1 (a build made before 16 December 2026's change names the old buckets, and the deploy refuses it).
 
 UAT:
 
 1. "Build School" has a successful run on `main`. Note its run id from the run's summary. A push to `main` that changes the school builds a preview by itself.
-2. "Deploy School to UAT", `action: check`, that `build_run_id`, `allow_preview` ticked for a preview. It needs the bucket and all four secrets, and writes nothing. Read its summary: the build, the environment, what a release would upload.
+2. "Deploy School to UAT", `action: check`, that `build_run_id`, `allow_preview` ticked for a preview. It reads the bucket with the Environment's keys and writes nothing. Read its summary: the build, the environment, what a release would upload.
 3. The same with `action: release`. This is the first real run of the publisher against R2 and of wrangler against the account, so read the whole log. It creates the Worker, the DNS record and the certificate.
 4. The smoke test passes. Then look yourself at `https://uat-school.islam.museum/`: it redirects to `/en/`; the pages carry the draft band; `/robots.txt` says `Disallow: /`; the response headers include `x-robots-tag: noindex, nofollow` and the content security policy; an invented address shows the school's own 404 page.
 5. Check the Worker's settings (section 5) and that logging is off (section 6).
