@@ -118,3 +118,11 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
 
 - 16 Dec: the checker now refuses any mention of a blocked organisation in the school's written files (decision D30). The school as it stood had none, and neither had the working folders of the six course sessions when they were read. Every session gets the rule when it merges `main`; a branch whose draft names one will stop at `node tools/check.mjs`.
+
+## Grade 10 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g10`, `hd-g10`, `ih-g10`, `qr-g10`, `ar-g10`, one branch and pull request each.
+
+- Engine: courses are listed by grade number (amado2k5/islam-museum#11670). Grade 10 needed nothing else.
+- Islamic Studies 10 (`is-g10`): **released in the repository** on its AI review; `reviews/is-g10/`,
+  `docs/evidence/2026-12-16/checks-is-g10.md`. Next: Hadith (`hd-g10`).
