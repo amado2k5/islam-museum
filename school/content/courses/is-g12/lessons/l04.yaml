@@ -1,0 +1,140 @@
+id: is-g12.u1.l4
+unit: is-g12.u1
+number: 4
+slug: four-weeks-alone
+title: Four weeks on your own
+question: How do you study for several weeks on your own?
+outcome:
+  id: is-g12.u1.o4
+  can: make a four-week study plan with review days and a way to restart after a missed week
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: review, term: review day, plain: "a day set aside to go back over earlier work instead of adding new work" }
+  - { id: recall, term: recall, plain: "trying to say or write something from memory before looking" }
+  - { id: restart, term: restart rule, plain: "a decision made in advance about what to do after a missed week" }
+sources: ["q:20:114", "h:bukhari-6464"]
+
+steps:
+  - id: open
+    title: A plan that broke
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra planned two hours of study every evening for four weeks. Days one to three went well. Then work ran late, and she missed a week. Now she thinks the plan has failed and she may as well stop.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What was the weakest part of her plan?
+        options:
+          - id: nostart
+            text: It was large and had no way back after a missed day or week.
+            correct: true
+            feedback: "Yes. A plan for real weeks expects interruptions and says how to return."
+          - id: lazy
+            text: It was fine, but Yusra did not care enough to keep to it.
+            feedback: "Work ran late. A plan that only works when nothing happens is the problem."
+          - id: short
+            text: It was too small, so it was easy to think it did not count.
+            feedback: "Two hours every evening is not small. Size pulls the other way here."
+        unsure: "What would have had to stay the same for this plan to work?"
+        hint: "Ask what the plan said about a bad week."
+
+  - id: read
+    title: Small, steady, growing
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What the verse says
+        teach: |
+          This verse declares God exalted, tells Prophet Muhammad not to hurry with the Qur'an before its revelation to him is completed, and tells him to say: My Lord, increase me in knowledge.
+        applies: |
+          The command not to hurry is about the revelation. The lesson only borrows the wish to grow in knowledge, which suits study taken step by step.
+      - type: source
+        ref: "h:bukhari-6464"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6464), narrated by Aishah, says to aim for what is right and keep to moderation, that no one's deeds alone bring them into Paradise, and that the deed God loves most is the one kept up, even if it is small.
+        applies: |
+          The report speaks of deeds in general and sets no timetable. Choosing small study sessions that you can keep up is the lesson's step.
+      - type: gloss
+        term: review
+      - type: gloss
+        term: recall
+      - type: gloss
+        term: restart
+      - type: figure
+        asset: is-g12-u1-four-weeks
+      - type: example
+        title: A worked example
+        setup: "Daniyar has a four-week project and three free evenings most weeks."
+        moves:
+          - { label: Each week, text: "Two evenings of new work, one review evening with recall first and checking after." }
+          - { label: Week four, text: "No new topics: draft, check references, revise." }
+          - { label: Restart rule, text: "After a missed week, do one review evening, drop the least needed task, and carry on from there." }
+
+  - id: try
+    title: Put the plan in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-plan
+        evidence: guided
+        prompt: "Order the steps of building a four-week plan."
+        items:
+          - { id: goal, text: "Write what you want to be able to produce at the end." }
+          - { id: time, text: "Count the free sessions you can honestly expect." }
+          - { id: fill, text: "Share the work out, leaving review days and spare room." }
+          - { id: rule, text: "Write the restart rule, then begin week one." }
+        orders:
+          - [goal, time, fill, rule]
+          - [time, goal, fill, rule]
+        why: "You need both the aim and the honest amount of time before sharing out work. The restart rule comes before you need it."
+        hint: "What must you know before you can put tasks on days?"
+
+  - id: repair
+    title: Behind is not finished
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Cramming two weeks into one weekend usually tempts people to skip review. A better restart keeps the review and cuts something less needed. Missing a week is information: perhaps the plan was too full. Change it and say what you changed. If study is being stopped by worry, health or trouble at home, tell an adult you trust.
+
+  - id: transfer
+    title: A new plan to repair
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Pedro's four-week plan has new reading every free evening and no other days. He has just lost week two. What is the best repair?"
+        options:
+          - { id: trim, text: "Cut one reading, add review days, and begin with recall.", correct: true, feedback: "Yes. It restores review, fits the real time and gives an easy way back in." }
+          - { id: double, text: "Read twice as much in week three, so that no reading is lost from the plan.", feedback: "This keeps every task but leaves even less room, and still no review." }
+          - { id: fresh, text: "Start a new four weeks from the beginning, rereading all of week one first.", feedback: "The deadline has not moved, and rereading everything costs time he has lost." }
+        reason:
+          prompt: Why add review days when time is already short?
+          options:
+            - { id: keep, text: "Recall shows him what he still holds and what has gone.", correct: true, feedback: "Yes. Reading on without checking can leave gaps unnoticed." }
+            - { id: rest, text: "Review days are rest days, so he can recover from the lost week.", feedback: "Rest matters, but a review day is work: recall, then check." }
+            - { id: more, text: "Review days let him add extra new reading on quiet evenings.", feedback: "That turns them back into new work." }
+        unsure: "Which two things did his plan lack?"
+        hint: "Check his plan for review and for a way back."
+        retry:
+          prompt: "Another one. Mei's plan says, \"Study more this month.\" What does it need most?"
+          options:
+            - { id: days, text: "Set sessions on real days, a review day and a restart rule.", correct: true, feedback: "Yes. Now she can see whether it is being kept and how to return." }
+            - { id: will, text: "A stronger promise to herself that she will not give up.", feedback: "Resolve helps, but it does not say what happens on Tuesday." }
+            - { id: books, text: "A longer list of books that she would like to get through.", feedback: "More material does not tell her when she will study." }
+
+recall:
+  - { id: is-g12.u1.l4.r1, q: "What is a restart rule?", a: "A decision made in advance about what to do after a missed week." }
+  - { id: is-g12.u1.l4.r2, q: "What does the report in Sahih al-Bukhari (number 6464) say about which deed God loves most?", a: "The one that is kept up, even if it is small." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four rows, one for each week. Mark only the sessions you could honestly expect. Label each "new" or "review", leave one free, and write your restart rule underneath. Use a made-up project if you prefer.

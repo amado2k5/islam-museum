@@ -21,6 +21,14 @@ has reviewed it. A person should look first at lesson 17 (the Ibadi, Ja'fari and
 museum's draft records, not their own books), lessons 1 to 4 (the sources of law), lessons 14 and 15 (the founders'
 dates and stories), and the safety wording in unit 6. It goes live only at your next school deploy.
 
+## Islamic Studies 12, 16 December 2026
+
+`is-g12` (32 lessons, "Asking well and serving well") is released in the repository: reviewed by ChatGPT and Gemini,
+settled and signed off by the AI. No teacher or scholar has reviewed it. A scholar should look first at lesson 13
+(the neighbour report), lesson 14 (other faiths' celebrations) and lesson 26 (76:8). Open item for you: the pages
+name Open Islamic Education in words only; a link to it would need a place in the school's records. Also: the menu
+label "Final exhibition: three things I can explain" is from the Grade 6 course and is shown on every course.
+
 ## Islamic History 6, 16 December 2026
 
 `ih-g06` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, 113 findings settled or

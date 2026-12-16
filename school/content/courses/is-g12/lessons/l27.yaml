@@ -1,0 +1,135 @@
+id: is-g12.u7.l27
+unit: is-g12.u7
+number: 27
+slug: the-unasked-neighbours
+title: The unasked neighbours
+question: How do you find out what is actually needed?
+outcome:
+  id: is-g12.u7.o3
+  can: ask before acting and change a plan in the light of what is said
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: consult, term: consult, plain: "ask people for their views before you decide" }
+  - { id: assume, term: assume, plain: "take something to be true without having checked it" }
+  - { id: open, term: open question, plain: "a question that leaves the other person free to answer in their own way" }
+sources: ["q:3:159", "q:42:38"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris and two friends want to help the people in their block of flats. They decide the neighbours need a Saturday clean-up of the stairs, buy bags and pin up a date. On Saturday almost nobody comes. One resident says she works on Saturdays and that the broken light on the stairs worries her more.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What went wrong first?
+        options:
+          - { id: unasked, text: "They chose the need and the day without asking residents.", correct: true, feedback: "Yes. The plan rested on what they assumed." }
+          - { id: bags, text: "They bought the bags before they were sure how many came.", feedback: "That is a detail. The plan itself may not be what people needed." }
+          - { id: lazy, text: "The neighbours did not care enough about their own block.", feedback: "Nothing shows that. One resident had a work clash and a different worry." }
+        unsure: "Which decisions did the friends take alone?"
+        hint: "Ask who was consulted before the date went up."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:3:159"
+        teach_heading: What this verse says
+        teach: |
+          This verse speaks to Prophet Muhammad. It says that through the mercy of Allah he was gentle with those around him, and that had he been harsh and hard-hearted they would have scattered. It tells him to pardon them, ask forgiveness for them, consult them about affairs, and, once resolved, to trust in Allah.
+      - type: source
+        ref: "q:42:38"
+        teach_heading: What this verse says
+        teach: |
+          This verse lists qualities of a group of people: they answer their Lord's call, keep up worship, settle their affairs by counsel, and spend from what Allah has given them.
+        applies: |
+          Neither verse is about stairwells. It is this lesson's step to borrow from them the habit of asking people about what affects them, gently, before deciding.
+      - type: gloss
+        term: consult
+      - type: gloss
+        term: assume
+      - type: gloss
+        term: open
+      - type: text
+        text: |
+          Asking well means an open question ("What is difficult about the stairs?"), then listening without arguing. Listening does not mean doing everything said: 3:159 moves from consulting to resolving. A fair plan says what was heard, what will change and what is left out, and why.
+      - type: example
+        title: A worked example
+        setup: "Rayyan wants to help new students at a study centre."
+        moves:
+          - { label: Assumed, text: "They need extra lessons." }
+          - { label: Asked, text: "Several say they cannot find the rooms." }
+          - { label: Revised, text: "A printed plan of the rooms, checked by the staff." }
+
+  - id: try
+    title: Asked or assumed
+    minutes: 5
+    blocks:
+      - type: sort
+        id: asked-assumed
+        evidence: guided
+        prompt: "Sort these lines from Idris's notes."
+        categories:
+          - { id: said, label: Someone said it }
+          - { id: guess, label: The friends assumed it }
+        items:
+          - { id: light, text: "The broken light on the stairs worries a resident.", category: said, feedback: "A resident told them this." }
+          - { id: days, text: "Saturday is a good day for everyone.", category: guess, feedback: "Nobody was asked, and one person works then." }
+          - { id: dirty, text: "Dirt on the stairs is what bothers people most.", category: guess, feedback: "This was their own picture of the block." }
+          - { id: work, text: "A resident works on Saturdays.", category: said, feedback: "She said so herself." }
+        hint: "Could you name who told them?"
+
+  - id: repair
+    title: Revise, and stay within limits
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A tempting mistake is to ask only the people who already agree. Ask different residents, including someone who may object. And some needs are not yours to meet: a broken light is a job for whoever looks after the building. The kind step may be to report it, not to repair it.
+      - type: safety
+        title: Ask safely
+        text: |
+          Do not knock on a stranger's door or go alone into anyone's home. Ask through a notice, a known adult or an organised meeting, and leave electrical or other repairs to qualified people.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Zaynab wants to start a homework help hour at a community room. Which first step would find out what is needed?"
+        options:
+          - { id: ask, text: "Ask staff and possible users what is hard, and when.", correct: true, feedback: "Yes. An open question before a plan, to the people it concerns." }
+          - { id: plan, text: "Write the full timetable first, then ask if people like it.", feedback: "The main choices are already made, so answers can only adjust the edges." }
+          - { id: own, text: "Think what helped her at that age and offer exactly that.", feedback: "Her memory is a clue, not evidence of what these people need now." }
+        reason:
+          prompt: "Why this step?"
+          options:
+            - { id: before, text: "The answers can still change what the plan is.", correct: true, feedback: "Yes. Consulting matters when the decision is still open." }
+            - { id: agree, text: "Then everyone must agree before she may start.", feedback: "Consulting is not the same as needing everyone's agreement." }
+            - { id: polite, text: "Asking is good manners, whatever she then does.", feedback: "Manners count, but if answers change nothing she has not really consulted." }
+        unsure: "Which option leaves room for an answer she did not expect?"
+        hint: "Ask whether the plan can still change."
+        retry:
+          prompt: "Another one. After asking, Zaynab hears that evenings suit nobody but lunch time suits some. What should she do?"
+          options:
+            - { id: move, text: "Move to lunch time if a responsible adult can be there, and say why.", correct: true, feedback: "Yes. The plan changes in the light of what was said and stays supervised." }
+            - { id: keep, text: "Keep the evening she planned, since she has already asked people about it.", feedback: "Asking and then ignoring the answer defeats the point." }
+            - { id: all, text: "Offer every time anyone named, so that nobody is disappointed.", feedback: "A plan too large to keep will soon stop. Choose what can be kept." }
+
+recall:
+  - { id: is-g12.u7.l27.r1, q: "What does 3:159 tell Prophet Muhammad to do about affairs?", a: "To consult those around him about them, and when he is resolved, to put his trust in Allah." }
+  - { id: is-g12.u7.l27.r2, q: "Name two things that make asking real consultation.", a: "An open question to those affected, and a plan that can still change in the light of the answers." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a small need in a made-up street. Write what you assume. Then write three open questions, and name two different people who should be asked, one of whom might object. After imagining their answers, rewrite your plan and mark what changed.

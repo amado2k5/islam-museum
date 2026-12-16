@@ -1,0 +1,135 @@
+id: is-g12.u7.l26
+unit: is-g12.u7
+number: 26
+slug: the-posted-photograph
+title: The posted photograph
+question: What are good reasons to help?
+outcome:
+  id: is-g12.u7.o2
+  can: tell help that serves a person apart from help that mainly shows off the helper
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: motive, term: motive, plain: "the reason a person has for doing something" }
+  - { id: display, term: display, plain: "making sure that others see your good act and think well of you" }
+  - { id: paraphrase, term: paraphrase, plain: "saying a source's meaning in your own words, marked as yours" }
+sources: ["q:76:8-9", "q:5:2"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Farid helps at a meal table once a week. A friend offers to film him handing a plate to a man there, so that Farid can post it with the words "Doing my part". The man has not been asked.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main thing to think about before the filming?
+        options:
+          - { id: man, text: "Whether the man wants this, and whom the film would serve.", correct: true, feedback: "Yes. It asks about the person helped and about the purpose." }
+          - { id: light, text: "Whether the light is good enough to show what Farid did.", feedback: "That is about the picture, not about the man or the reason for helping." }
+          - { id: count, text: "Whether enough friends will see it to make it worth doing.", feedback: "This measures the act by who notices. Think about what the help is for." }
+        unsure: "Ask who gains from the film, and who might mind it."
+        hint: "Ask who the meal is for."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:76:8-9"
+        teach_heading: What these verses say
+        teach: |
+          These verses tell of people who feed a needy person, an orphan and a prisoner. Pickthall reads the first verse as "for love of Him"; other commentators, Ibn Kathir among them, read it as giving food although they love it themselves. They say that they feed for the sake of Allah only, and that they wish for no reward and no thanks from those they feed.
+      - type: source
+        ref: "q:5:2"
+        teach_heading: One part of this verse
+        teach: |
+          The verse deals with several matters. Near its end it tells believers to help one another in righteousness and pious duty, and not to help one another in sin and transgression.
+        applies: |
+          Neither passage mentions phones or photographs. It is this lesson's step to ask two questions of a helping plan: Is it for the person, or for being seen? Is what we are helping with good?
+      - type: gloss
+        term: motive
+      - type: gloss
+        term: display
+      - type: gloss
+        term: paraphrase
+      - type: text
+        text: |
+          Keep the source and your comment apart. The words about wishing for no thanks are the verse's. "So a filmed handout is wrong" is *not* in it: that would be a comment, and it goes further than the text. No one can see into another person's heart, so this check is for your own motive.
+      - type: example
+        title: A worked example
+        setup: "Lina plans to tidy a shared garden and wants praise for it."
+        moves:
+          - { label: Honest note, text: "I would like to be thanked. That is one motive." }
+          - { label: Test, text: "Would I still do it if nobody knew?" }
+          - { label: Adjust, text: "Do the job well and leave the announcement out." }
+
+  - id: try
+    title: Sort what serves
+    minutes: 5
+    blocks:
+      - type: sort
+        id: serve-or-show
+        evidence: guided
+        prompt: "Judge what each action does, not what the helper feels inside: does it mainly serve the person, or mainly draw attention to the helper?"
+        categories:
+          - { id: serve, label: Serves the person }
+          - { id: show, label: Draws attention to the helper }
+        items:
+          - { id: quiet, text: "Amir leaves notes from a lesson for a classmate who missed it, without mentioning it to others.", category: serve, feedback: "It meets a need and draws no notice to Amir." }
+          - { id: post, text: "Samira posts a picture of herself beside the person she helped, without asking them.", category: show, feedback: "The picture makes the helper seen and ignores the other person's wishes." }
+          - { id: ask, text: "Karim asks which day suits an older neighbour before offering to sweep the shared step.", category: serve, feedback: "He shapes the help around the person." }
+          - { id: speech, text: "Tariq tells the whole group, more than once, how much he has given.", category: show, feedback: "The repeated telling points attention to Tariq." }
+        hint: "Ask who is looked at, and whose wishes shape the act."
+
+  - id: repair
+    title: A fair second look
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A strong other view: being seen can encourage others, and an organiser may need photographs for a report. That deserves an answer. Permission, hiding faces and saying plainly why the picture is taken can deal with part of it. It does not settle whether *this* helper's reason is mostly praise. Judge your own motive and be slow to judge anyone else's.
+      - type: safety
+        title: Before any picture
+        text: |
+          Do not photograph or share anyone without their permission, and never photograph a child unless the child is willing, the adult responsible has agreed and the organiser allows it. For school-age projects, the simple rule is no picture that shows who someone is.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A club wants to announce that it mended many books for a library. Yusra, a member, wants the best plan. Which keeps help and display apart?"
+        options:
+          - { id: need, text: "Report the need and the work to the library, with no names.", correct: true, feedback: "Yes. The people who need to know learn what helps them, and no one is put forward for praise." }
+          - { id: faces, text: "Post members' faces beside the books with the club name large.", feedback: "That centres the members rather than the library's need." }
+          - { id: cheat, text: "Claim more books than were mended so others are inspired.", feedback: "That is untrue, and helping one another in wrong is what the verse forbids." }
+        reason:
+          prompt: "Why is that the sounder plan?"
+          options:
+            - { id: use, text: "It serves the library's need and tells only the truth.", correct: true, feedback: "Yes. Good help that is true and aimed at the need." }
+            - { id: never, text: "The verses say a good act must never be mentioned.", feedback: "The verses speak of wanting no reward or thanks. They do not forbid every mention." }
+            - { id: pride, text: "It lets members feel more proud than a photograph would.", feedback: "Pride is not the aim of the plan, and nothing shows that it would grow." }
+        unsure: "What does the library need to know, and what only flatters the club?"
+        hint: "Ask who the announcement is for."
+        retry:
+          prompt: "Another one. A friend asks Nadia to do his homework for him, calling it help. What fits 5:2?"
+          options:
+            - { id: explain, text: "Offer to explain a hard part, and let him write it himself.", correct: true, feedback: "Yes. It helps in something good and does not join in a dishonest act." }
+            - { id: write, text: "Write it for him, since helping a friend is always a good act.", feedback: "Help with a wrong is not good help. The verse separates the two." }
+            - { id: refuse, text: "Refuse to talk to him again, since he asked for something wrong.", feedback: "She can decline the wrong part and still offer honest help." }
+
+recall:
+  - { id: is-g12.u7.l26.r1, q: "What do the people in 76:8-9 say they do not wish for?", a: "No reward and no thanks from those they feed; they say they feed for the sake of Allah only." }
+  - { id: is-g12.u7.l26.r2, q: "What two kinds of helping one another does 5:2 separate?", a: "Help in righteousness and pious duty, which it tells believers to give, and help in sin and transgression, which it tells them not to give." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "Words of the source (my paraphrase)" and "My comment". Put one point from 76:8-9 and one from 5:2 in the first, with the reference. In the second, write how you would apply them to a made-up helping plan, and one thing the verses do not decide.

@@ -1,0 +1,137 @@
+id: is-g12.u5.l19
+unit: is-g12.u5
+number: 19
+slug: the-doubtful-download
+title: The doubtful download
+question: What should you do with something doubtful?
+outcome:
+  id: is-g12.u5.o3
+  can: sort what is clear from what is doubtful and name who to ask
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: doubtful, term: doubtful, plain: "not clearly allowed and not clearly forbidden, as far as one can tell" }
+  - { id: clear, term: clear, plain: "plain enough that there is no real question about it" }
+sources: ["h:bukhari-52", "q:16:43"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A message in Salma's study group offers "the whole textbook, free" as a file. No sender is named for the file. Salma does not know whether whoever made it was allowed to share it. Her test is on Monday.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Salma cannot tell whether the file may be shared. What is a sound first step?
+        options:
+          - { id: hold, text: "Leave it unopened for now and ask someone who would know.", correct: true, feedback: "Yes. Her own words are that she cannot tell. Asking turns the doubt into knowledge." }
+          - { id: many, text: "Use it, because so many in the group have already saved it.", feedback: "Numbers show that it is popular, not that it is allowed or safe." }
+          - { id: decide, text: "Declare it forbidden and tell the group that they did wrong.", feedback: "She does not know that either. Doubt is not the same as a verdict." }
+        unsure: "What exactly does she not know, and who might know it?"
+        hint: "Notice what Salma actually knows, and go no further."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-52"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 52), narrated by al-Nu'man ibn Bashir, says that what is lawful is clear and what is forbidden is clear, and between them are doubtful matters that many people do not know about. Whoever keeps away from the doubtful keeps their religion and honour safe. It ends by speaking of the heart: when it is sound, the whole body is sound.
+        applies: |
+          The report names no file or screen. Using it for a doubtful download is our step. It does not tell you which things are doubtful in a given case.
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that the messengers Allah sent before were men whom He inspired, and it says to ask the followers of the Remembrance if you do not know.
+        applies: |
+          Those words were said about a question on messengers. This lesson draws a wider habit from them: when you do not know, ask someone who does.
+      - type: gloss
+        term: clear
+      - type: gloss
+        term: doubtful
+      - type: figure
+        asset: is-g12-u5-three-piles
+      - type: example
+        title: A worked example
+        setup: "Bilal is offered an answer sheet for tomorrow's test."
+        moves:
+          - { label: What is known, text: "The test is meant to show what he can do." }
+          - { label: Sort, text: "Clear: using it would pass off others' answers as his." }
+          - { label: Act, text: "He refuses it. There is nothing here to wait for." }
+
+  - id: try
+    title: Clear or doubtful
+    minutes: 4
+    blocks:
+      - type: sort
+        id: clear-doubt
+        evidence: guided
+        prompt: "Sort these made-up cases by what a student can tell from the description."
+        categories:
+          - { id: ok, label: Clearly fine }
+          - { id: no, label: Clearly wrong }
+          - { id: ask, label: "Doubtful, so ask" }
+        items:
+          - { id: notes, text: Reading notes the teacher posted for the class, category: ok, feedback: "They were given to the class for this use." }
+          - { id: forge, text: Writing a message that pretends to come from a teacher, category: no, feedback: "It is a deception. No one needs to be asked first." }
+          - { id: scan, text: "A scanned book chapter from an unknown source", category: ask, feedback: "You cannot tell who made it or whether sharing was allowed. A librarian or teacher may know." }
+          - { id: record, text: "Saving a recording of a lesson when no rule about it was given", category: ask, feedback: "No one has said either way. Ask the teacher before recording or keeping it." }
+          - { id: own, text: Using your own photo of your own revision plan, category: ok, feedback: "It is yours and it affects nobody else." }
+        hint: "Ask whether the description already answers the question."
+
+  - id: repair
+    title: Meet two mistakes
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          One mistake: "Nobody said no, so it is fine." Not knowing is a reason to find out. The opposite mistake: treating every small thing as doubtful and accusing others. Name the doubtful point, then ask the right person: a librarian about copies, a teacher about class rules, a scholar about a religious question.
+      - type: safety
+        title: Unknown files and links
+        text: |
+          A file or link from an unknown sender can be unsafe. Do not open it to find out. Ask a trusted adult or a person who looks after computers where you study.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Yusuf's art club finds a drawing online with no artist's name. He wants it on the club's poster. What should he do?"
+        options:
+          - { id: find, text: "Ask the club's teacher how to check who owns it, and wait.", correct: true, feedback: "Yes. He names the doubt, asks someone placed to know, and does not use it meanwhile." }
+          - { id: nameless, text: "Use it, since a picture with no name has no owner to mind.", feedback: "A missing name does not show that there is no owner." }
+          - { id: change, text: "Change the colours, and then treat the drawing as the club's.", feedback: "Changing the colours does not settle whose drawing it is." }
+          - { id: friends, text: "Ask two friends, and use it if neither of them objects to it.", feedback: "Friends who know no more than he does cannot clear the doubt." }
+        reason:
+          prompt: What makes someone a good person to ask here?
+          options:
+            - { id: know, text: "They are in a position to know the point in doubt.", correct: true, feedback: "Yes. Choose by knowledge of the matter, not by the answer you hope for." }
+            - { id: agree, text: "They are likely to say that the plan is acceptable.", feedback: "That seeks permission, not knowledge." }
+            - { id: near, text: "They happen to be online and can reply at once.", feedback: "Speed is handy, but it does not give them the knowledge." }
+        unsure: "What would he need to learn before he could be sure?"
+        hint: "Name the missing fact first, then think who holds it."
+        retry:
+          prompt: "Another one. Zara is unsure whether an AI assistant may be used for a set piece of homework. No rule was mentioned. What should she do?"
+          options:
+            - { id: ask, text: "Ask the teacher who set it before she uses one for it.", correct: true, feedback: "Yes. The teacher sets the task and can say what help it allows." }
+            - { id: silent, text: "Use it and say nothing, as no rule forbids it in words.", feedback: "Silence about a rule is not permission, and hiding the help adds a second problem." }
+            - { id: asst, text: "Ask the assistant itself whether her teacher would mind.", feedback: "The assistant cannot speak for her teacher." }
+
+recall:
+  - { id: is-g12.u5.l19.r1, q: "What does the report in Sahih al-Bukhari (number 52) say lies between the clear lawful and the clear forbidden?", a: "Doubtful matters that many people do not know about. Keeping away from them keeps one's religion and honour safe." }
+  - { id: is-g12.u5.l19.r2, q: "What two steps turn a doubt into action?", a: "Name the exact point you do not know, and ask a person who is in a position to know it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write six made-up online situations on slips. Make three piles: clearly fine, clearly wrong, doubtful. For each doubtful slip, write on the back the exact thing you do not know and the person who could tell you.

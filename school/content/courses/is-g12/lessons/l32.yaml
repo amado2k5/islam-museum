@@ -1,0 +1,138 @@
+id: is-g12.u8.l32
+unit: is-g12.u8
+number: 32
+slug: the-second-draft
+title: The second draft
+question: What did you change, and what comes next?
+outcome:
+  id: is-g12.u8.o4
+  can: revise a proposal against a checklist, record the changes and plan further study
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: revise, term: revise, plain: "change what a draft claims, plans or admits, not only its spelling" }
+  - { id: changelog, term: change log, plain: "a short record of what you changed and why" }
+  - { id: checklist, term: checklist, plain: "a list of points you test a draft against" }
+sources: ["q:20:114", "q:3:159"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia has a critic's note: her walking group plan has no adult and promises "better health". She fixes two spellings, changes a title and says, "Revised."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Has she revised the proposal?
+        options:
+          - { id: no, text: "No. The claim, the plan and the admitted limits are unchanged.", correct: true, feedback: "Yes. The two problems the critic raised are still there." }
+          - { id: yes, text: "Yes. Every change made to a draft counts as a real revision of it.", feedback: "Spelling matters, but it leaves what is claimed and planned as it was." }
+          - { id: title, text: "Yes. A new title tells readers that the plan has moved on.", feedback: "A title can promise change that the text does not contain." }
+        unsure: "Compare the critic's two points with what she did."
+        hint: "Ask what a reader would now judge differently."
+
+  - id: read
+    title: Read two passages
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:20:114"
+        teach_heading: What this verse says
+        teach: |
+          This verse exalts Allah, tells Prophet Muhammad not to hasten with the Qur'an before its revelation to him is completed, and tells him to say: My Lord, increase me in knowledge.
+      - type: source
+        ref: "q:3:159"
+        teach_heading: What this verse says
+        teach: |
+          This verse tells Prophet Muhammad to consult those around him about affairs and, when resolved, to put his trust in Allah.
+        applies: |
+          Neither passage is about drafts. It is this lesson's step to borrow from them a learner's posture: keep asking for more knowledge, hear counsel, then decide and act without endless delay.
+      - type: gloss
+        term: revise
+      - type: gloss
+        term: changelog
+      - type: gloss
+        term: checklist
+      - type: text
+        text: |
+          Check five things. Is the need based on asking? Can the plan be kept, safely? Is the strongest objection answered or admitted? Does the measure show only what it can? Is every source named, and any AI help stated?
+
+          For each change, log *what* you changed and *why*. A reader can then see that the draft moved, and which point moved it. An honest log may also record a point you chose not to act on, with your reason.
+      - type: example
+        title: A worked example
+        setup: "Nadia's log."
+        moves:
+          - { label: Claim, text: "Removed \"better health\": the count cannot show it." }
+          - { label: Plan, text: "Added an adult leader and a public route: safety." }
+          - { label: Admitted, text: "Said she does not yet know who can lead in winter." }
+      - type: more
+        title: What comes next
+        text: |
+          In Open Islamic Education (a free, non-degree programme of study), the first-year courses ISL101, THE101, ETH101, FIQ101 and SKL101 take these habits further. Many undergraduate courses expect reading with notes, references, argument and honest work. Nothing in this course or Grade 12 earns a certificate or a place anywhere.
+
+  - id: try
+    title: Sort the changes
+    minutes: 5
+    blocks:
+      - type: sort
+        id: change-kind
+        evidence: guided
+        prompt: "Which changes are real revision, and which are only surface edits?"
+        categories:
+          - { id: rev, label: Revision }
+          - { id: surf, label: Surface edit }
+        items:
+          - { id: narrow, text: "\"Will improve health\" becomes \"will record how many walk\".", category: rev, feedback: "The claim is narrowed to what can be seen." }
+          - { id: adult, text: "An adult leader is added to the plan.", category: rev, feedback: "What will happen has changed." }
+          - { id: unsure, text: "A sentence admits that winter cover is not yet found.", category: rev, feedback: "What is admitted has changed." }
+          - { id: comma, text: "A missing comma is put in.", category: surf, feedback: "Worth doing, but it changes nothing the reader judges." }
+          - { id: font, text: "The headings are set in a larger size.", category: surf, feedback: "It changes the look only." }
+        hint: "Ask whether a claim, a plan or an admission moved."
+
+  - id: repair
+    title: Stop revising well
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Waiting until a proposal is perfect is also a mistake. Set a date: revise once against the checklist, record it, and ask a trusted adult to read it. Their questions may show what you cannot see yourself. Note what you will study next, such as one question you could not answer, and when.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tariq's talk drew the point that his food-sharing shelf may hold spoiled food. Which entry belongs in a change log?"
+        options:
+          - { id: entry, text: "Only what kitchen staff approve and check, because of spoilage and allergies.", correct: true, feedback: "Yes. It says what changed and why." }
+          - { id: fine, text: "The talk went well and several of the listeners seemed interested in the shelf.", feedback: "This records a feeling about the talk, not a change." }
+          - { id: word, text: "Replaced the word \"nice\" with \"good\" in the second paragraph.", feedback: "A surface edit does not answer the safety point." }
+        reason:
+          prompt: "Why does it belong?"
+          options:
+            - { id: what, text: "It records a change to the plan and its reason.", correct: true, feedback: "Yes. A later reader can see what moved." }
+            - { id: proof, text: "It proves that no food on the shelf can ever spoil.", feedback: "A check lowers a risk. It does not remove every risk." }
+            - { id: close, text: "It closes the matter so no one need raise it again.", feedback: "A plan can be questioned again after it is tried." }
+        unsure: "Which entry would help someone see how the plan moved?"
+        hint: "Look for a change and a reason."
+        retry:
+          prompt: "Another one. Lina finds no answer yet to \"Who will water the plants in summer?\" What should her draft do?"
+          options:
+            - { id: admit, text: "Say it is open, and name who she will ask and by when.", correct: true, feedback: "Yes. It admits the gap and plans the next step." }
+            - { id: hide, text: "Leave the question out so the plan looks complete.", feedback: "Hiding a gap misleads those who must rely on the plan." }
+            - { id: guess, text: "Write that some volunteers will surely appear in the summer.", feedback: "That is a hope stated as if it were a fact." }
+
+recall:
+  - { id: is-g12.u8.l32.r1, q: "Name three things that real revision can change.", a: "What is claimed, what is planned and what is admitted." }
+  - { id: is-g12.u8.l32.r2, q: "What two things should each entry in a change log record?", a: "What was changed, and why." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take a made-up draft of a project. Run the five checks. Write a change log with three lines of what and why, one admission, and one date to stop revising. Under it, write one question you want to study next and how you will look for an answer.

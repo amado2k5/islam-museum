@@ -1,0 +1,244 @@
+id: is-g12.u7
+number: 7
+slug: unit-7
+title: Service
+question: What does helping look like when it is done well?
+intro: |
+  A student with no spare money, a filmed handout, a clean-up nobody asked for and a list of names read aloud. In this unit you match help to real means, look at reasons for helping, ask before you act, and check a plan for safety and dignity.
+lessons: [is-g12.u7.l25, is-g12.u7.l26, is-g12.u7.l27, is-g12.u7.l28]
+likely_error: "Deciding what other people need without asking them."
+repair: "Ask the people concerned, listen to what they say, and keep the plan small enough to keep. Say what you assumed and what you were told."
+summary_points:
+  - "Help has many forms. Start from what you really have; holding back from harm counts too."
+  - "Qur'an 76:8-9 speaks of feeding for the sake of Allah only; 5:2 tells believers to help one another in good, not in sin."
+  - "Ask open questions before you decide, and let the answers change the plan."
+  - "Check every plan twice: who could be hurt, and who could be shamed or exposed."
+key_visual: is-g12-u7-needs-first
+handout:
+  title: A needs note
+  task: |
+    For a made-up neighbourhood reading hour, draw three columns: "Asked and answered", "I assumed" and "Safety and dignity". Fill each with at least two lines. Under them write one change you would make and one thing you would not do.
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u7.inv
+  title: The reading hour
+  minutes: 30
+  brief: "A fictional pupil, Lina, plans a neighbourhood reading hour. Read her notes, separate what was asked from what was assumed, check safety and dignity, and write a needs note."
+  steps:
+    - id: notes
+      title: Read Lina's notes
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Lina, seventeen, wants a Sunday reading hour in a staffed community hall. Her notes: "Children here need books. Sunday is best. I will visit families to fetch them. The hall manager says the hall is free on Wednesdays. One parent told me she wants an adult present. Another said books in two languages would help. I will read with the children alone in the back room."
+        - type: sort
+          id: asked-or-assumed
+          evidence: guided
+          prompt: "Sort each statement from Lina's notes."
+          categories:
+            - { id: said, label: Someone told her }
+            - { id: guess, label: She assumed it }
+          items:
+            - { id: books, text: Children here need books, category: guess, feedback: "No one is recorded as saying so." }
+            - { id: sunday, text: Sunday is the best day, category: guess, feedback: "The only day someone reported is Wednesday, about the hall." }
+            - { id: hall, text: The hall is free on Wednesdays, category: said, feedback: "The hall manager told her." }
+            - { id: adult, text: A parent wants an adult present, category: said, feedback: "A parent told her." }
+            - { id: two, text: Books in two languages would help, category: said, feedback: "Another parent told her." }
+          hint: "Can you name who said it?"
+    - id: check
+      title: Check the plan
+      minutes: 7
+      blocks:
+        - type: sort
+          id: check-parts
+          evidence: guided
+          prompt: "Which parts of the plan need to change for safety?"
+          categories:
+            - { id: change, label: Must change for safety }
+            - { id: keep, label: Can stay }
+          items:
+            - { id: visit, text: Visiting families' homes to fetch the children, category: change, feedback: "A young helper should not visit strangers' homes or take charge of children." }
+            - { id: alone, text: Reading with children alone in the back room, category: change, feedback: "No work alone with a child. A responsible adult must be present." }
+            - { id: venue, text: Holding it in a staffed community hall, category: keep, feedback: "A staffed, open place is a good start." }
+            - { id: lang, text: Offering books in two languages, category: keep, feedback: "It answers what a parent asked for, with no safety problem." }
+          hint: "Ask who is alone with whom, and where."
+    - id: note
+      title: Write the needs note
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Another pupil planned a plant swap."
+          moves:
+            - { label: Asked, text: "The hall manager offers Wednesday afternoons." }
+            - { label: Assumed, text: "People want to swap plants." }
+            - { label: Safe, text: "Staffed hall; no home visits; no money." }
+            - { label: Next, text: "Put up a notice asking what residents want." }
+        - type: teachback
+          id: needs-note
+          prompt: "Write Lina's needs note: what was asked, what was assumed, what is safe and what to ask next. Include one change to the plan."
+          model: |
+            Asked: the hall is free on Wednesdays; a parent wants an adult present; another wants books in two languages. Assumed: children need books; Sunday is best. Safe: a staffed hall with a responsible adult in the room, no home visits, no one alone with a child. Next: ask parents, through the hall staff, whether a Wednesday hour would help and what the children find hard. Change: move to Wednesday if parents agree.
+          criteria:
+            - "It separates what was asked from what was assumed."
+            - "It removes home visits and being alone with a child."
+            - "It names a question still to be asked."
+        - type: choice
+          id: check-note
+          evidence: independent
+          prompt: "A friend says, \"Just start it. You know what children need.\" What is the best reply?"
+          options:
+            - { id: ask, text: "I have some answers, but not enough. I will ask before fixing the day.", correct: true, feedback: "Yes. It keeps what was said and admits what was not." }
+            - { id: start, text: "You are right, since I was a child not long ago and still remember well what I wanted.", feedback: "Memory is a clue, not the views of these families." }
+            - { id: wait, text: "I will not start until every family in the area has agreed to come.", feedback: "Consulting does not require everyone's agreement." }
+          unsure: "What do you know from others, and what only from yourself?"
+          hint: "Look for the reply that asks and still moves forward."
+          retry:
+            prompt: "Another one. A friend says, \"Name the families you are helping on the poster, to show it is real.\" Best reply?"
+            options:
+              - { id: none, text: "No names: the poster can give the time, place and who runs it.", correct: true, feedback: "Yes. It informs without exposing anyone." }
+              - { id: first, text: "Only first names, which protect people quite well enough.", feedback: "First names can identify families in a small area." }
+              - { id: photo, text: "A photograph of the children instead, which shows that it is real.", feedback: "Photographing children needs the responsible adult's agreement, and it exposes them." }
+  product: "A needs note with asked, assumed, safe and next, and one change to the plan."
+  self_check:
+    - "Every item marked as asked names who said it."
+    - "My plan has a responsible adult present and no home visits."
+    - "I wrote at least one question still to be asked."
+  paper: "Copy Lina's notes onto slips, sort them into asked and assumed, and write the needs note on one page."
+checks:
+  a:
+    id: is-g12.u7.ca
+    title: Check A
+    items:
+      - id: is-g12.u7.ca.1
+        goal: is-g12.u7.o1
+        kind: recall
+        rationale: "Recall of the last step in the report of Bukhari 6022, from lesson 25."
+        type: choice
+        prompt: "In the report of Sahih al-Bukhari 6022, what counts as charity for someone who can do none of the other things?"
+        options:
+          - { id: harm, text: "Holding back from harm.", correct: true, feedback: "Yes. The report ends there." }
+          - { id: fast, text: "Fasting on behalf of others.", feedback: "The report does not speak of fasting here." }
+          - { id: thank, text: "Thanking those who give.", feedback: "Thanks are not named in the report." }
+        unsure: "Think of the order: work, help, urge, and then what?"
+        hint: "Ask what a person can always do, even with no time or money."
+      - id: is-g12.u7.ca.2
+        goal: is-g12.u7.o3
+        kind: meaning
+        rationale: "Meaning of consulting, from lesson 27."
+        type: choice
+        prompt: "Which of these is consulting, in the sense used here?"
+        options:
+          - { id: open, text: "Asking what is difficult before choosing a plan.", correct: true, feedback: "Yes. The answers can still shape the plan." }
+          - { id: tell, text: "Announcing a plan and then asking who will join it.", feedback: "The choice is already made, so this recruits rather than consults." }
+          - { id: vote, text: "Doing whatever most people happen to shout for.", feedback: "Consulting includes listening, but not simply counting the loudest." }
+        unsure: "Ask when the decision is made: before the answers or after?"
+        hint: "Ask whether the answers could still change anything."
+      - id: is-g12.u7.ca.3
+        goal: is-g12.u7.o2
+        kind: source
+        show: "q:76:8-9"
+        rationale: "Keeping to what 76:8-9 says, from lesson 26."
+        type: choice
+        prompt: "Which statement keeps to what these verses say?"
+        options:
+          - { id: sake, text: "The people feed others for Allah's sake and ask no thanks.", correct: true, feedback: "Yes. The verses say both." }
+          - { id: hide, text: "A good act only counts if no one else ever finds out about it.", feedback: "The verses speak of wanting no reward or thanks, not of secrecy." }
+          - { id: once, text: "Feeding others is good only when the helper has food to spare.", feedback: "No such condition is stated in these two verses." }
+        unsure: "Read what the speakers wish for and do not wish for."
+        hint: "Match each statement to the words of the verses."
+      - id: is-g12.u7.ca.4
+        goal: is-g12.u7.o4
+        kind: apply
+        rationale: "Safety and dignity check on a new plan, from lesson 28."
+        type: choice
+        prompt: "A club offers free haircuts in a hall and posts a list of who booked. What is the clearest fault?"
+        options:
+          - { id: list, text: "The posted list exposes who sought help.", correct: true, feedback: "Yes. It costs people their privacy." }
+          - { id: hall, text: "Using a hall rather than a home is risky.", feedback: "A staffed hall is usually a safer setting than a home." }
+          - { id: free, text: "A service given free can never be dignified.", feedback: "Free help can fully protect a person's dignity." }
+        unsure: "Who learns something about whom?"
+        hint: "Run the two checks: hurt, and shame or exposure."
+      - id: is-g12.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: deciding without asking."
+        type: choice
+        prompt: "A pupil wants to help an elderly neighbour with a garden and arrives with tools on Saturday. What should have come first?"
+        options:
+          - { id: ask, text: "Asking, through a known adult, whether help is wanted and what.", correct: true, feedback: "Yes. It consults and keeps the contact safe." }
+          - { id: buy, text: "Buying much better tools, so that the work can be finished far more quickly.", feedback: "Speed is not the problem. Nobody has asked for the work." }
+          - { id: film, text: "Planning a video to show how much was done for them.", feedback: "That centres the helper and takes no account of the neighbour." }
+        unsure: "Did the neighbour ask for anything?"
+        hint: "Ask who decided what was needed."
+  b:
+    id: is-g12.u7.cb
+    title: Check B
+    items:
+      - id: is-g12.u7.cb.1
+        goal: is-g12.u7.o2
+        kind: recall
+        rationale: "Recall of 5:2, from lesson 26."
+        type: choice
+        prompt: "What does 5:2 tell believers about helping one another?"
+        options:
+          - { id: good, text: "Help in what is good, not in sin and transgression.", correct: true, feedback: "Yes. The verse separates the two." }
+          - { id: kin, text: "Help relatives first, and others only when asked.", feedback: "The verse does not set out an order of family and others." }
+          - { id: paid, text: "Help only when something is offered to you in return.", feedback: "The verse says nothing about return." }
+        unsure: "Think of the two things the verse separates."
+        hint: "Ask what kind of thing the help is for."
+      - id: is-g12.u7.cb.2
+        goal: is-g12.u7.o1
+        kind: meaning
+        rationale: "Meaning of 'means', from lesson 25."
+        type: choice
+        prompt: "Which best describes a person's means?"
+        options:
+          - { id: have, text: "What they actually have to help with, such as time or skill.", correct: true, feedback: "Yes. Means include more than money." }
+          - { id: cash, text: "The money left over after all their bills are fully paid each month.", feedback: "Money is only one part of what a person can bring." }
+          - { id: wish, text: "What they would like to give if they had everything they wanted.", feedback: "Means are what is real now, not what is wished for." }
+        unsure: "Think of a helper with no money but free mornings."
+        hint: "Ask what could be counted as theirs to offer."
+      - id: is-g12.u7.cb.3
+        goal: is-g12.u7.o4
+        kind: source
+        show: "h:bukhari-13"
+        rationale: "Keeping to what the report of Bukhari 13 says, from lesson 28."
+        type: choice
+        prompt: "Which statement keeps to this report?"
+        options:
+          - { id: love, text: "Faith includes wanting for your brother what you want for yourself.", correct: true, feedback: "Yes. That is the report's point." }
+          - { id: same, text: "Your brother must always be given exactly the same things as you.", feedback: "It speaks of what you love for him, not of identical goods." }
+          - { id: list, text: "A written list of people who are in need must never be made by anyone at all.", feedback: "The report says nothing about lists." }
+        unsure: "Find the two loves the report compares."
+        hint: "Check each statement against the report's own words."
+      - id: is-g12.u7.cb.4
+        goal: is-g12.u7.o3
+        kind: apply
+        rationale: "Revising after listening, from lesson 27."
+        type: sort
+        prompt: "A pupil asked about a homework hour. Sort her notes."
+        categories:
+          - { id: said, label: Someone said it }
+          - { id: guess, label: She assumed it }
+        items:
+          - { id: maths, text: "Two students say they struggle with fractions.", category: said, feedback: "They told her." }
+          - { id: all, text: "Everyone wants help with maths.", category: guess, feedback: "Two students are not everyone." }
+          - { id: time, text: "The room manager says it is free after school.", category: said, feedback: "The manager told her." }
+          - { id: like, text: "Students will enjoy snacks there.", category: guess, feedback: "Nobody said this." }
+        hint: "Could you name who said it?"
+      - id: is-g12.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a different setting."
+        type: choice
+        prompt: "A group decides that a family on their street needs winter coats. They have not spoken to anyone. What is the best next step?"
+        options:
+          - { id: route, text: "Offer help through a trusted organisation that asks what families need.", correct: true, feedback: "Yes. The need is checked, and a stranger is not approached directly." }
+          - { id: drop, text: "Leave coats on the family's doorstep with a short, kind, friendly note.", feedback: "It decides for them and may embarrass them, and approaching a home is not safe or needed." }
+          - { id: post, text: "Ask neighbours online whether they think the family is in real need.", feedback: "This spreads guesses about people and harms their privacy." }
+        unsure: "Who knows what the family needs, and who should ask?"
+        hint: "Look for a safe way to ask."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

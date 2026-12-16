@@ -1,0 +1,129 @@
+id: is-g12.u6.l23
+unit: is-g12.u6
+number: 23
+slug: borrowed-advice
+title: Borrowed advice
+question: Why is an answer to one person not a rule for everyone?
+outcome:
+  id: is-g12.u6.o3
+  can: explain how a change in the facts can change an answer
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: circumstance, term: circumstances, plain: "the facts of a person's situation" }
+  - { id: sincere, term: sincere advice, plain: "advice meant honestly for the good of the one who asks" }
+sources: ["h:bukhari-39", "h:muslim-2162"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Salma asked a study adviser how to revise. She has six weeks, free evenings and a quiet room. The adviser said, "Do two hours each evening." Salma passed this on to Rayan, who has nine days and looks after a younger brother most evenings.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Should Rayan follow the answer Salma was given?
+        options:
+          - { id: ask, text: "Not as it stands. It was fitted to facts that are not his.", correct: true, feedback: "Yes. He can learn from it, and then ask about his own situation." }
+          - { id: same, text: "Yes. A good adviser's answer holds for any student at all.", feedback: "A good adviser answers the question and facts put to them." }
+          - { id: false, text: "No. If it does not fit him, the adviser must have been wrong.", feedback: "It may have been very good for Salma. Not fitting Rayan does not make it false." }
+        unsure: "Compare the two students. What did the adviser know about?"
+        hint: "Ask which facts the adviser had in front of them."
+
+  - id: read
+    title: Read the reports
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:muslim-2162"
+        teach_heading: A report about advice
+        teach: |
+          A report in Sahih Muslim (number 2162), narrated by Abu Hurayrah, names six things a Muslim owes a Muslim: greeting him with peace when you meet, accepting his invitation, giving sincere advice when asked for it, asking mercy for him when he sneezes and praises Allah, visiting him when ill, and following his funeral.
+        applies: |
+          The six are not all the same in weight, and scholars discuss when each is required; this course does not decide that. One of them is sincere advice when asked. Our step from it: advice given to a person who asks should be for that person, so the adviser needs to hear their facts.
+      - type: gloss
+        term: sincere
+      - type: source
+        ref: "h:bukhari-39"
+        teach_heading: A report about ease
+        teach: |
+          A report in Sahih al-Bukhari (number 39), narrated by Abu Hurayrah, says that the religion is ease, and whoever tries to make it too hard on themselves is overcome by it. So aim for what is right, come as close as you can, take good heart, and seek help in the morning, the afternoon and part of the night.
+        applies: |
+          The times of day are times for seeking help through worship, and the report gives good news as well as advice. It is about religion, not revision. Taking from it that copying a heavier load than you can carry is unwise is this lesson's step. It does not let a person drop what they are asked to do.
+      - type: gloss
+        term: circumstance
+      - type: example
+        title: A worked example
+        setup: "Rayan takes Salma's answer and asks again."
+        moves:
+          - { label: Same, text: "Both want to remember what they study." }
+          - { label: Different, text: "Time left, free evenings, a quiet place." }
+          - { label: New question, text: "\"I have nine days and short gaps. What should come first?\"" }
+
+  - id: try
+    title: Change one fact
+    minutes: 4
+    blocks:
+      - type: sort
+        id: facts-change
+        evidence: guided
+        prompt: "An adviser told Maya to study in the library after school. Which facts about another student could change that advice?"
+        categories:
+          - { id: yes, label: Could change it }
+          - { id: no, label: Unlikely to change it }
+        items:
+          - { id: bus, text: His only bus leaves ten minutes after school, category: yes, feedback: "He cannot stay, so the advice does not fit." }
+          - { id: shut, text: His school has no library open after lessons, category: yes, feedback: "The advice depends on a place he does not have." }
+          - { id: colour, text: His folder is a different colour, category: "no", feedback: "Nothing about studying depends on it." }
+          - { id: noise, text: He studies well at home and finds libraries distracting, category: yes, feedback: "The aim is good study; another place may serve it better." }
+        hint: "Ask what the advice quietly takes for granted."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "So every answer is just personal, and anyone can ignore it." No. Some things hold for many people, and the person asked can tell you which parts are general and which were for you. In a religious question this matters greatly: do not carry an answer given to someone else into your own case. Ask a qualified scholar about yours.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A coach told Tariq, who is recovering from a cold, to skip running this week. Idris, who is well, reads the message and plans to skip too. What is wrong with that?"
+        options:
+          - { id: fact, text: "The reason for the advice does not apply to Idris.", correct: true, feedback: "Yes. It rested on Tariq's cold. Idris can ask about himself." }
+          - { id: coach, text: "A coach should not be giving any advice by message.", feedback: "Nothing here makes a message wrong. The trouble is who it was for." }
+          - { id: run, text: "Running every week is a duty whatever the advice.", feedback: "No such duty is given. The question is whose facts the advice used." }
+          - { id: ill, text: "Idris should assume that he is catching a cold too.", feedback: "That invents a fact to make the advice fit." }
+        reason:
+          prompt: What should Idris do if he does want to rest?
+          options:
+            - { id: own, text: "Tell the coach his own reason and ask about himself.", correct: true, feedback: "Yes. A new situation calls for its own question." }
+            - { id: quote, text: "Forward Tariq's message to show that rest is allowed.", feedback: "That uses another person's answer as if it were his." }
+            - { id: vote, text: "Ask the team whether most of them would like a rest.", feedback: "A wish shared by many is not advice about him." }
+        unsure: "Why was Tariq told to rest?"
+        hint: "Find the fact the advice stands on, then look for it in the second person."
+        retry:
+          prompt: "Another one. A teacher let Hana hand work in late because she had been away. Zara, who was present all week, says the same now applies to her. Is she right?"
+          options:
+            - { id: ask, text: "Not on that ground; she can ask and give her own reason.", correct: true, feedback: "Yes. The leave answered Hana's facts." }
+            - { id: fair, text: "Yes; once one pupil is given time, all pupils are given it.", feedback: "Treating people fairly can still mean answering different facts differently." }
+            - { id: never, text: "No; no one in her class may now ask for more time at all.", feedback: "Nothing closes the door on her asking." }
+
+recall:
+  - { id: is-g12.u6.l23.r1, q: "Why can a change in the facts change an answer?", a: "An answer is fitted to the facts it was given. If those facts differ, its reason may no longer apply." }
+  - { id: is-g12.u6.l23.r2, q: "Which of the six things in Sahih Muslim 2162 concerns advice?", a: "Giving a Muslim sincere advice when he asks for it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one piece of advice for a made-up student and list the facts it assumes. Invent a second student and change one of those facts. Rewrite the advice for them, and say in one sentence which part stayed the same.
