@@ -78,7 +78,7 @@ After the first deploy of each Worker, look at its settings once and confirm:
 |---|---|
 | Domains | Only the one Custom Domain. No `workers.dev` address and no preview addresses (the configuration sets `workers_dev = false` and `preview_urls = false`) |
 | Bindings | One R2 bucket, bound as `SCHOOL_BUCKET`, to this environment's bucket (the museum's; the Worker reads only under `school/`). Nothing else: no KV, D1, Durable Object, queue, analytics dataset, service or secret |
-| Variables | `ROBOTS` = `noindex`; `INDEXNOW_KEY` empty (UAT always; production until a key is set, section 7) |
+| Variables | `ROBOTS` = `noindex` for UAT, always; `allow` for production since 16 December 2026 (decision D25); `INDEXNOW_KEY` empty (UAT always; production until a key is set, section 7) |
 | Logs | Off (section 6) |
 
 Do not edit these in the dashboard. The next deploy overwrites them from the configuration file, and a dashboard change is a change nobody reviewed. To change one, change `workers/school/wrangler.production.toml` in a pull request.
@@ -109,8 +109,8 @@ None of this can be checked from outside Cloudflare. The repository can prove wh
 **What the school's own code does.**
 
 - UAT: always closed. Every response carries `X-Robots-Tag: noindex, nofollow`, and `/robots.txt` is the Worker's own `Disallow: /`, whatever was published.
-- Production: closed in the same way while `ROBOTS = "noindex"`, which is how it is first deployed, and whenever a preview is live, whatever the setting says.
-- Production, opened: when the founder releases an approved edition and changes `ROBOTS` to `"allow"` in `workers/school/wrangler.production.toml`, the release's own `robots.txt` and `llms.txt` are served. The build writes them (`school/src/lib/discovery.mjs`): open to search engines and to the named AI crawlers, with a content signal that allows search, AI input and AI training, following the family's public policy. Changing that policy is a change to the build, reviewed like any other.
+- Production: closed in the same way while `ROBOTS = "noindex"`, which is how it was first deployed on 16 December 2026, and whenever a preview is live, whatever the setting says.
+- Production, opened: the founder had `ROBOTS` changed to `"allow"` in `workers/school/wrangler.production.toml` on 16 December 2026, after the first released edition was live (decision D25). From the next production deploy of a release, the release's own `robots.txt` and `llms.txt` are served. The build writes them (`school/src/lib/discovery.mjs`): open to search engines and to the named AI crawlers, with a content signal that allows search, AI input and AI training, following the family's public policy. Changing that policy is a change to the build, reviewed like any other.
 
 **What Cloudflare can do on top, for the whole zone.** These are zone settings, shared with the museum's hosts. Look at each and decide; none was inspected while writing this.
 
@@ -167,7 +167,7 @@ Production, only after UAT looks right:
 9. Repeat steps 4 and 5 for `https://school.islam.museum/`. With a preview, or while `ROBOTS` is `noindex`, production is as closed to search engines as UAT, and the IndexNow job is skipped.
 10. Do not switch on the museum's links to the school until this has passed (`decisions.md` D18).
 
-Opening production to search engines is a separate, later decision: an approved edition, a `release` build, `ROBOTS = "allow"` in a reviewed pull request, a key (section 7), then registration with the search engines.
+Opening production to search engines was a separate decision, taken by the founder on 16 December 2026 (decision D25): a `release` build, `ROBOTS = "allow"` in a pull request, then a production deploy. Still his to do if he wants them: a key for IndexNow (section 7) and registration with the search engines. Without a key nothing is announced; search engines find the pages by crawling.
 
 ## 10. Rollback: checklist
 

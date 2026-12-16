@@ -87,9 +87,11 @@ img, svg { max-inline-size: 100%; block-size: auto; }
 html.js .lang-keep { display: flex; }
 
 .crumbs { max-inline-size: var(--page); margin-inline: auto; padding: 0 1rem; font-size: 0.9rem; }
-.crumbs ol { display: flex; flex-wrap: wrap; gap: 0.15rem 0.4rem; }
+/* The parts of the trail sit on one baseline. A link is padded to make it easier to touch, so the last part,
+   which is the page you are on and not a link, takes the same padding: without it that part sat higher. */
+.crumbs ol { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.4rem; }
 .crumbs li + li::before { content: "/"; color: var(--line-2); margin-inline-end: 0.4rem; }
-.crumbs a { display: inline-block; padding-block: 0.55rem; }
+.crumbs a, .crumbs span[aria-current] { display: inline-block; padding-block: 0.55rem; }
 .crumbs span[aria-current] { color: var(--ink-2); }
 
 .tabbar { display: none; }

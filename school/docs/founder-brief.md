@@ -64,13 +64,16 @@ Each step is yours. An agent runs none of them.
 5. **UAT**: `school-deploy-uat.yml` with `check`, then `release`, naming the build's run id. Look at
    `https://uat-school.islam.museum/` yourself: first visit, a lesson, the last lesson's address, offline, the
    seven menu languages, the museum link and Back.
-6. **Production**: `school-deploy.yml` with `check`, then `release`. The smoke test must pass. The Worker ships
-   with `ROBOTS = "noindex"`, so nothing is indexed yet.
+6. **Production**: `school-deploy.yml` with `check`, then `release`. The smoke test must pass. **Done by you on
+   16 December 2026**: release `20261216-55e2f435c56` is live at `https://school.islam.museum/`, deployed while
+   the Worker still said `ROBOTS = "noindex"`, so nothing was indexed.
 7. **Post-deployment check**: the same walk on `https://school.islam.museum/`; confirm the build's commit and
    edition in `/build.json`; confirm no cookie is set and no request leaves the host.
-8. **Open to search engines** when you choose: change `ROBOTS` to `"allow"` in
-   `workers/school/wrangler.production.toml` in a reviewed pull request, set the IndexNow key (runbook section 7),
-   and release again. Only then does the IndexNow step run, for the school's own addresses only.
+8. **Open to search engines**: you asked for this on 16 December 2026 ("Open it now"), and `ROBOTS` now says
+   `"allow"` in `workers/school/wrangler.production.toml` (decision D25). It takes effect when you run "Build School"
+   with the target `release` and deploy production once more. The IndexNow key is still yours to set if you want
+   pages announced (runbook section 7); without it nothing is announced and search engines find the pages by
+   crawling.
 9. **Turn on the museum's banner**, then later its header and footer links (`docs/museum-integration.md`,
    "Turning it on"). The links rewrite every museum page; batch them with a planned full publish.
 10. **Podcast**, when a recording is approved: a new release adds the player and the feed. Submitting the feed

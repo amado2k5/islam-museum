@@ -127,6 +127,24 @@ workflow makes its checkout (one commit, sparse): the old tool failed there with
 tests (194 pass, 1 skipped) all passed in that clone. Packing was not repeated there (the clone had uncommitted
 copies of the fix, which the packer rightly refuses).
 
+## The live school, checked from outside, and the two changes that followed
+
+After the founder deployed release `20261216-55e2f435c56` to production, seven addresses of
+`https://school.islam.museum` were fetched without a browser (`/build.json`, `/robots.txt`, the course page, lesson
+"The nickname", `/en/sources/`, `/_channel`, `/llms.txt`): all answered 200, none set a cookie, every one carried a
+content security policy and `X-Robots-Tag: noindex, nofollow`. `/build.json` named commit `55e2f435c56`, edition
+`2026.12-ai.1`, `release_basis: "ai-review"`, `approved: false`; `/_channel` named the same release; the two pages
+carried the AI notice and the "AI-reviewed" tag. Nobody walked the live site in a browser for this record.
+
+The change that opens production to search engines (decision D25) and levels the breadcrumb was checked locally,
+on the working tree before the commit: `node tools/check.mjs` (no errors, no warnings); the unit tests, 133 of 133;
+`npm run typecheck`; the host's tests, 195 with 194 passing and 1 skipped; a release build (90 pages, 128 files);
+`node tools/measure.mjs` (every page inside both budgets); the browser tests, 124 with 115 passing, 9 skipped and
+none failing. The new breadcrumb test was first run against the old stylesheet, where it failed with the fault the
+founder reported, and then against the new one, where it passed on desktop and phone. Not run: the pack and its
+check (they need the commit), and the museum's own checks. That the open setting reaches the live host is not
+tested by anything here: it shows only after the founder's next production deploy, whose smoke test checks it.
+
 ## Not tested by anyone
 
 A real screen reader, switch or voice control, braille, 200% and 400% zoom, print on paper, a cold load on a

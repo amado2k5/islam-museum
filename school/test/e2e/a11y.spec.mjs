@@ -182,3 +182,23 @@ test("Arabic is marked as Arabic, right to left, inside an English page", async 
   expect(await ar.evaluate((el) => getComputedStyle(el).direction)).toBe("rtl");
   expect(await ar.evaluate((el) => /[؀-ۿ]/.test(el.textContent))).toBe(true);
 });
+
+test("the breadcrumb's parts sit on one line: the page you are on is level with the links before it", async ({ page }) => {
+  // Found on the live school on 16 December 2026: the last part, which is not a link, sat a little above
+  // "Home" and "Grade 6", because only links carried the padding that makes them easier to touch.
+  for (const path of [COURSE, `${COURSE}unit-1/`, LESSON1, "/en/grades/6/"]) {
+    await open(page, path);
+    const parts = await page.locator("nav.crumbs li").evaluateAll((items) => items.map((li) => {
+      const el = li.querySelector("a, span[aria-current]"), range = document.createRange();
+      range.selectNodeContents(el);
+      const text = range.getBoundingClientRect(), row = li.getBoundingClientRect();
+      return { label: el.textContent.trim(), textTop: Math.round(text.top), rowTop: Math.round(row.top) };
+    }));
+    expect(parts.length, `${path}: a trail has at least two parts`).toBeGreaterThan(1);
+    // Parts that share a row (a narrow screen may wrap the trail) have their words at the same height.
+    for (const part of parts) {
+      const first = parts.find((x) => x.rowTop === part.rowTop);
+      expect(Math.abs(part.textTop - first.textTop), `${path}: "${part.label}" is not level with "${first.label}"`).toBeLessThanOrEqual(1);
+    }
+  }
+});
