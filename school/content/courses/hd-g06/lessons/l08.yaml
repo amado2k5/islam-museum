@@ -1,0 +1,122 @@
+id: hd-g06.u2.l8
+unit: hd-g06.u2
+number: 8
+slug: two-tellings
+title: Two tellings
+question: How can two narrators tell the same event differently?
+outcome:
+  id: hd-g06.u2.o8
+  can: compare the two accounts of Jibril's questions and say what each one contains
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: account, term: account, plain: "one telling of what happened" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+sources: ["h:muslim-8", "h:bukhari-50"]
+
+steps:
+  - id: open
+    title: Two pupils, one visit
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils describe the same museum visit. One speaks about the old maps and the garden. The other speaks about the old maps only.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can you say about the garden?
+        options:
+          - { id: one, text: "One telling mentions it. The other one says nothing about it.", correct: true, feedback: "Yes. Saying nothing about a thing is not the same as saying it did not happen." }
+          - { id: none, text: "It was not part of the visit, because one pupil left it out.", feedback: "The second pupil did not say there was no garden. They simply did not mention it." }
+          - { id: wrong, text: "One of the pupils must be saying something untrue.", feedback: "The two tellings do not clash. One just holds more than the other." }
+        unsure: "Did either pupil say there was no garden?"
+        hint: "Notice the difference between leaving something out and denying it."
+
+  - id: read
+    title: Two accounts
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: account
+      - type: gloss
+        term: narrator
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: Umar's account
+        teach: |
+          The narrator is Umar. The first question is about islam, then iman, ihsan and the Hour. The answer on islam includes testimony, salah, zakat, fasting in Ramadan and Hajj for the one able. Afterwards Prophet Muhammad asks Umar who the visitor was, and tells him.
+      - type: source
+        ref: "h:bukhari-50"
+        teach_heading: Abu Hurayrah's account
+        teach: |
+          The first question is about iman, then islam, ihsan and the Hour. The answer on islam is to worship Allah and join nothing with Him, to pray, to give the required zakat and to fast in Ramadan. Hajj is not named here. After the man leaves, Prophet Muhammad asks for him to be called back, but he cannot be seen.
+      - type: text
+        text: |
+          Some things are the same in both accounts. Jibril asks, and Prophet Muhammad answers. Both include the four topics. In both, Prophet Muhammad says that Jibril came to teach people their religion.
+
+          Some things differ: the order, some words in the answers, and what happens after the man leaves. When you compare, say what each account contains. Do not mix them into one, and do not decide that one is wrong because it is shorter.
+      - type: example
+        title: A worked example
+        setup: "Compare one point: the first question."
+        moves:
+          - { label: Muslim 8, text: "Islam is asked about first." }
+          - { label: Al-Bukhari 50, text: "Iman is asked about first." }
+          - { label: Careful sentence, text: "The two accounts give the first two questions in a different order." }
+      - type: figure
+        asset: hd-u2-orders
+
+  - id: practise
+    title: Which account?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Where is each thing found, as the accounts are retold above?
+        categories:
+          - { id: both, label: "In both" }
+          - { id: m, label: "Only in Muslim 8" }
+          - { id: b, label: "Only in al-Bukhari 50" }
+        items:
+          - { id: i1, text: "Hajj is named in the answer about islam.", category: m, feedback: "Umar's account names Hajj for the one able. Abu Hurayrah's account does not name it." }
+          - { id: i2, text: "Fasting in Ramadan is named.", category: both, feedback: "Both answers about islam include it." }
+          - { id: i3, text: "The man is looked for after he leaves, and not seen.", category: b, feedback: "This is in Abu Hurayrah's account." }
+          - { id: i4, text: "The visitor was Jibril.", category: both, feedback: "Both accounts say so." }
+          - { id: i5, text: "Umar is asked whether he knows the visitor.", category: m, feedback: "This is in Umar's own account." }
+          - { id: i6, text: "The Hour is asked about.", category: both, feedback: "Both accounts include this question." }
+        hint: "For each line, check the first retelling, then the second. Only then choose."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A pupil reads only Abu Hurayrah's account and says, "Hajj is not one of the five, because this report does not name it."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best reply?
+        options:
+          - { id: other, text: "This account does not name it, but Umar's account does, among the five.", correct: true, feedback: "Yes. One account can hold what another leaves out. To describe the report fully, look at both." }
+          - { id: deny, text: "This account does not name it, so Umar's account must have added it by mistake.", feedback: "Leaving something out is not saying it is wrong. Judging a report as mistaken is not our job here." }
+          - { id: same, text: "This account must name it somewhere, because two accounts always match.", feedback: "They do not always match word for word. These two differ in order and in some details." }
+        unsure: "Does Abu Hurayrah's account say that Hajj is not part of islam, or does it say nothing about it?"
+        hint: "Think about what silence in one telling can and cannot show."
+        retry:
+          prompt: "Another one. A pupil says, \"Umar's account has islam first, so al-Bukhari 50 cannot be about Jibril's questions.\" What is the best reply?"
+          options:
+            - { id: order, text: "The order differs, and al-Bukhari 50 still says the visitor was Jibril.", correct: true, feedback: "Yes. A difference in order is something to notice and state, not to hide." }
+            - { id: swap, text: "Change the order in one of them so that they match exactly.", feedback: "A retelling keeps what each account says. We do not change a report to make it match." }
+            - { id: drop, text: "Keep the account you read first and set the other one aside.", feedback: "Reading one first does not make the other worth less. Say what each contains." }
+
+recall:
+  - { id: hd-g06.u2.l8.r1, q: "What does the visitor ask about first in Muslim 8, and what in al-Bukhari 50?", a: "Islam in Muslim 8. Iman in al-Bukhari 50." }
+  - { id: hd-g06.u2.l8.r2, q: "One account leaves something out. Does that show the thing did not happen?", a: "No. It shows only that this telling does not mention it. Say what each account contains." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Muslim 8, from Umar" and "Al-Bukhari 50, from Abu Hurayrah". In each, list the four questions in that account's order. Circle where the order differs. Then write one thing that only the first account has, one thing that only the second has, and one thing both say.

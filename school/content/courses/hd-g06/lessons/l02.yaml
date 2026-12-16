@@ -1,0 +1,150 @@
+id: hd-g06.u1.l2
+unit: hd-g06.u1
+number: 2
+slug: the-address-of-a-report
+title: The address of a report
+question: What do a collection and a number tell you?
+outcome:
+  id: hd-g06.u1.o2
+  can: read a reference and find the collection, the number and the book
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: collection, term: collection, plain: "a work in which a scholar gathered many reports" }
+  - { id: reference, term: reference, plain: "the details that tell a reader where to find something" }
+  - { id: book, term: book, plain: "in a collection, a named part that holds reports, such as the Book of Faith" }
+sources: ["h:bukhari-6018", "h:muslim-8"]
+
+steps:
+  - id: open
+    title: Go and find it
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend has heard a report and wants you to read it. "It is number 6018," your friend says. "Go and find it!"
+
+          You go to a shelf. It holds more than one collection of reports.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you most need to ask your friend?
+        options:
+          - { id: which, text: "Which collection is the number from?", correct: true, feedback: "Yes. A number is a place inside one collection. You need to know which one." }
+          - { id: who, text: "Who first told you about the report?", feedback: "That may be interesting, but it does not tell you which work on the shelf to open." }
+          - { id: none, text: "Nothing, since the number is enough on its own.", feedback: "Try to picture opening the shelf. More than one collection may have a report with that number." }
+        unsure: "Think about the shelf. What would you open first?"
+        hint: "A number counts places inside something. Inside what?"
+
+  - id: read
+    title: Read a reference
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A *reference* works like an address. It helps another person reach the same report. They do not have to take your word for it. They can look for themselves.
+
+          A *collection* is a work in which a scholar gathered reports. Sahih al-Bukhari and Sahih Muslim are two collections. Sunni scholars rank them among the most reliable.
+
+          Each collection is divided into named *books*. These are parts of one larger work. A book has a title that tells you its topic. Reports also have numbers. So you go from the whole collection, to a book inside it, to one report.
+      - type: gloss
+        term: reference
+      - type: gloss
+        term: collection
+      - type: gloss
+        term: book
+      - type: figure
+        asset: hd-u1-reference-card
+        state: before
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          The heading gives the collection, Sahih al-Bukhari, and the number, 6018. It also says who narrated it. The book is Book 78, about good manners. The source list gives the book too.
+      - type: example
+        title: A worked example
+        setup: "Find the parts of this reference: \"Sahih Muslim, Book of Faith, number 8.\""
+        moves:
+          - { label: Collection, text: "Sahih Muslim." }
+          - { label: Book, text: "The Book of Faith, a part inside that collection." }
+          - { label: Number, text: "8. It is the first report of that book." }
+      - type: source
+        ref: "h:muslim-8"
+        teach: |
+          This report is in another collection: Sahih Muslim. It is in the Book of Faith, and its number is 8. A number belongs to its own collection, so always say both together. Editions can number reports differently. If a number does not match, check again.
+
+  - id: try
+    title: Sort the parts
+    minutes: 3
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "These come from the references to Sahih al-Bukhari 6018 and Sahih Muslim 8. Which part is each one?"
+        categories:
+          - { id: coll, label: Collection }
+          - { id: book, label: Book }
+          - { id: num, label: Number }
+        items:
+          - { id: bu, text: "Sahih al-Bukhari", category: coll, feedback: "This is the name of a whole work of reports." }
+          - { id: mu, text: "Sahih Muslim", category: coll, feedback: "This is another whole work of reports." }
+          - { id: manners, text: "Good Manners", category: book, feedback: "It is a named part inside a collection." }
+          - { id: faith, text: "Faith", category: book, feedback: "It is a named part inside a collection." }
+          - { id: n1, text: "6018", category: num, feedback: "It marks one report's place." }
+          - { id: n2, text: "8", category: num, feedback: "It marks one report's place." }
+        after: "Collection, book, number: three different jobs."
+        hint: "Ask of each: is it a whole work, a part of a work, or one report's place?"
+
+  - id: repair
+    title: Complete the address
+    minutes: 2
+    blocks:
+      - type: choice
+        id: mend
+        evidence: guided
+        prompt: "A note says: \"Bukhari, the Book of Good Manners.\" Why is this not yet enough to find one report?"
+        options:
+          - { id: many, text: "That book holds many reports, so the number is still needed.", correct: true, feedback: "Yes. The note leads you to the right part, but not yet to one report." }
+          - { id: name, text: "A book inside a collection can never be part of a reference.", feedback: "The book is a helpful part of a reference. It just does not point to a single report." }
+          - { id: narr, text: "Only the narrator's name can ever point to a single report.", feedback: "One narrator can narrate many reports. Think about what marks one report's place." }
+        unsure: "Think about how many reports one book might hold."
+        hint: "What has the note narrowed down, and what has it left open?"
+
+  - id: transfer
+    title: A note for someone else
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil wants a classmate to find a report tomorrow. The pupil has room for one short line on a slip of paper.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line helps the classmate reach the report?
+        options:
+          - { id: full, text: "Sahih al-Bukhari, number 50.", correct: true, feedback: "Yes. It names the collection and the place inside it." }
+          - { id: booknum, text: "The Book of Faith, number 50.", feedback: "Sahih al-Bukhari and Sahih Muslim can both have a part about faith. The line does not say which work to open." }
+          - { id: narr, text: "Sahih al-Bukhari, from Abu Hurayrah.", feedback: "This names the work and a narrator, but Abu Hurayrah narrated many reports. Which one is meant?" }
+        reason:
+          prompt: What would adding the book, "Faith", do?
+          options:
+            - { id: help, text: "It would help the classmate check they are in the right part.", correct: true, feedback: "Yes. The book is a useful extra clue next to the collection and number." }
+            - { id: replace, text: "It would mean the collection's name could be left out.", feedback: "A book's name does not say which work it is inside." }
+            - { id: proof, text: "It would prove that the report's words are being retold fairly.", feedback: "A reference shows where to look. It does not check how someone retells the words." }
+        unsure: "Picture your classmate at the shelf. What would they open first, and where would they turn?"
+        hint: "Test each line: which work, and which place in it?"
+        retry:
+          prompt: "Another slip says: \"Sahih Muslim, Book of Good Manners and Family Ties.\" What should be added?"
+          options:
+            - { id: num, text: "The report's number.", correct: true, feedback: "Yes. The collection and book are there. The number points to one report." }
+            - { id: day, text: "The day the classmate should read it.", feedback: "That may help plan the reading, but it does not help find the report." }
+            - { id: coll, text: "A second collection's name.", feedback: "One report's reference names the collection you mean. What is still missing is its place." }
+
+recall:
+  - { id: hd-g06.u1.l2.r1, q: "In \"Sahih al-Bukhari, number 6018\", what do the two parts tell you?", a: "The first names the collection. The second gives the report's place in that collection." }
+  - { id: hd-g06.u1.l2.r2, q: "What is a book inside a collection?", a: "A named part that holds reports, such as the part about good manners. It is not a separate collection." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a card with three lines headed "Collection", "Book" and "Number". Fill it in for two reports: Sahih al-Bukhari, Book 78 (Good Manners), number 6018; and Sahih Muslim, Book of Faith, number 8. Then cover one line at a time and say what a searcher would be missing.

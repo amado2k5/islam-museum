@@ -1,0 +1,146 @@
+id: hd-g06.u8.l29
+unit: hd-g06.u8
+number: 29
+slug: marking-up-a-report
+title: Six marks on a report
+question: How do you annotate a report?
+outcome:
+  id: hd-g06.u8.o29
+  can: annotate a report with its collection, number, narrator, speaker, main points and one open question
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: annotate, term: annotate, plain: "to add short notes to a text that show what each part is" }
+  - { id: speaker, term: speaker, plain: "the person whose words are in the report" }
+  - { id: open-question, term: open question, plain: "something you still want to find out, written down honestly" }
+sources: ["h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: A page with no notes
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil copies a report onto a page. A week later, the pupil reads the page again. The words are there, but the pupil cannot say which book they came from, or who passed them on. A friend asks, "Where did you find that?" The page does not help.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which note would help a friend find this report again?
+        options:
+          - id: where
+            text: The name of the collection and the report's number.
+            correct: true
+            feedback: "Yes. These two together tell a reader where to look."
+          - id: liked
+            text: A star to show that the pupil liked the report very much.
+            feedback: "A star records what one reader liked. It does not tell a friend where to look."
+          - id: day
+            text: The day when the pupil copied the report onto the page.
+            feedback: "The date helps the pupil remember that afternoon. A friend still would not know which book to open."
+        unsure: "Imagine you are the friend. You have never seen this page. What would you need in your hand to go and look?"
+        hint: "Which note says something about where the report is, not about the pupil?"
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          The top of the box gives the collection, the number and the narrator. The narrator is a person who passed the report on. The words in this report are Prophet Muhammad's. It speaks to whoever believes in Allah and the Last Day, and names three things that person should do.
+        applies: |
+          We use this report to practise making notes. Our "In our words" line is the school's retelling. It is not a translation.
+      - type: gloss
+        term: annotate
+      - type: gloss
+        term: speaker
+      - type: gloss
+        term: open-question
+
+  - id: model
+    title: Watch the six marks
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Here are the six marks on the report you have just read."
+        moves:
+          - { label: Collection and number, text: "Sahih al-Bukhari, number 6018." }
+          - { label: Narrator, text: "Abu Hurayrah. He passed the report on." }
+          - { label: Speaker, text: "Prophet Muhammad. The words are his." }
+          - { label: Main points, text: "For whoever believes in Allah and the Last Day: do not harm a neighbour, be generous to a guest, say what is good or stay silent." }
+          - { label: Open question, text: "What are some ways to be generous to a guest?" }
+      - type: figure
+        asset: hd-u8-six-marks
+      - type: text
+        text: |
+          An open question does not say the report is wrong. It says what you would like to understand better. A teacher or a book of explanation may help you with it. It is fine to leave it open for now. Write it down so that you can ask later.
+
+  - id: try
+    title: Put each note in its place
+    minutes: 3
+    blocks:
+      - type: sort
+        id: place
+        evidence: guided
+        prompt: These notes are about Sahih al-Bukhari, number 6018. What kind of mark is each one?
+        categories:
+          - { id: person, label: A person's role }
+          - { id: point, label: A main point }
+          - { id: openq, label: An open question }
+        items:
+          - { id: n1, text: "Abu Hurayrah passed it on.", category: person, feedback: "This names the narrator's job." }
+          - { id: n2, text: "A guest should be treated generously.", category: point, feedback: "The report itself says this." }
+          - { id: n3, text: "How can a pupil be a good neighbour in a block of flats?", category: openq, feedback: "The report does not answer this in detail. It is something to find out." }
+          - { id: n4, text: "The words in the report are Prophet Muhammad's.", category: person, feedback: "This names the speaker." }
+          - { id: n5, text: "A neighbour should not be harmed.", category: point, feedback: "The report itself says this." }
+        hint: "Ask of each note: does it name someone's job, repeat what the report says, or ask for something not yet known?"
+        unsure: "Start with the note that ends in a question mark. Then look for names."
+
+  - id: transfer
+    title: Mark a new page
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Your friend shows you a page of notes on the same report. It says: "Sahih al-Bukhari, 6018. Speaker: Abu Hurayrah. Main points, for whoever believes in Allah and the Last Day: be generous to a guest; say what is good or stay silent."
+      - type: choice
+        id: fix
+        evidence: independent
+        prompt: Which change does the page need most?
+        options:
+          - id: both
+            text: "Change Abu Hurayrah to narrator, and add the point about not harming a neighbour."
+            correct: true
+            feedback: "Yes. Abu Hurayrah passed the report on, so the speaker line should name Prophet Muhammad. One of the three points was also missing."
+          - id: drop
+            text: "Remove Abu Hurayrah's name, because only the speaker of a report matters."
+            feedback: "The narrator is worth recording. It is his job on the page that is wrong, not his name."
+          - id: more
+            text: "Add a fourth main point about helping at home, because it is also a kind thing."
+            feedback: "Helping at home is good, but this report does not mention it. Notes on a report keep to what it says."
+        reason:
+          prompt: How did you find the missing point?
+          options:
+            - { id: count, text: "I compared the notes with each part in the source box.", correct: true, feedback: "Yes. Going part by part shows what is missing." }
+            - { id: feel, text: "I asked which point sounded the most important to me.", feedback: "What feels important can leave parts out. Compare the notes with the source box." }
+            - { id: long, text: "I checked that the page had enough writing on it.", feedback: "A long page can still miss a part. Compare it with the source box." }
+        unsure: "Put the three parts in the source box beside the page. Then look at the job given to each name."
+        hint: "Which job did each person have? Has every part of the report been kept?"
+        retry:
+          prompt: "Another page says: \"Sahih al-Bukhari. Narrator: Abu Hurayrah. Speaker: Prophet Muhammad.\" Which mark would let a friend go to this exact report?"
+          options:
+            - { id: number, text: "The number of the report, which is 6018.", correct: true, feedback: "Yes. The collection holds many reports. The number picks out this one." }
+            - { id: name, text: "The name of the pupil who wrote the page.", feedback: "That tells a friend who made the notes, not where the report is." }
+            - { id: liked, text: "A line saying why the report is a good one.", feedback: "That may be worth writing, but it does not point to a place in the book." }
+
+recall:
+  - { id: hd-g06.u8.l29.r1, q: "What are the six marks you can put on a report?", a: "Collection, number, narrator, speaker, main points and open questions." }
+  - { id: hd-g06.u8.l29.r2, q: "What is the difference between the narrator and the speaker in Sahih al-Bukhari, number 6018?", a: "Abu Hurayrah is the narrator: he passed the report on. Prophet Muhammad is the speaker: the words are his." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a page with six boxes: collection, number, narrator, speaker, main points, open question. Fill them in for this report: Sahih al-Bukhari, number 6018, narrated by Abu Hurayrah. In it, Prophet Muhammad says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.

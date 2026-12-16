@@ -1,0 +1,253 @@
+id: hd-g06.u6
+number: 6
+slug: unit-6
+title: Weigh your words
+question: What should you weigh before you speak?
+intro: |
+  Words take a moment to say or type, and they can stay with someone much longer. In this unit you read reports and verses about speech. You ask whether your words are good, whether anyone is harmed by them, what makes talk about a person backbiting or slander, and what a habit of truth leads to. You also learn when you must speak up: when someone is being hurt or is in danger. Muslim scholars explain that telling someone who can help, to stop a wrong or protect a person, is allowed.
+lessons: [hd-g06.u6.l21, hd-g06.u6.l22, hd-g06.u6.l23, hd-g06.u6.l24]
+likely_error: "Thinking: it is true, so I may say it."
+repair: "Muslim 2589: mentioning your brother in a way he dislikes is backbiting even when true. Scholars explain that it is allowed to tell someone who can help, to protect a person."
+summary_points:
+  - "Bukhari 6018: whoever believes in Allah and the Last Day should say what is good or stay silent. Silence is not the choice when someone is being hurt or is in danger: then tell a trusted adult."
+  - "Bukhari 10 describes a Muslim as one from whose tongue and hand other Muslims are safe. We apply this to typed messages too."
+  - "Muslim 2589: speaking of someone in a way they dislike is backbiting if true and slander if not."
+  - "Scholars explain that it is allowed to tell someone who can help, to stop a wrong or protect a person."
+  - "Bukhari 6094: truthfulness leads to goodness and Paradise, lying to wrongdoing and the Fire. It warns about what a person keeps doing, and people can change."
+key_visual: hd-u6-weigh-words
+handout:
+  title: My pause card
+  task: |
+    Fold a sheet in half. On the front, write these questions in your own handwriting: "Is someone being hurt or in danger?" "Is it true?" "Would the person dislike it?" "Are these good words?" Under the first question write: "If yes, tell a trusted adult now." On the inside, write one invented sentence a pupil might be about to say. Answer the questions for it. Then write either a good sentence to say instead, or the word "Silence". Finish with the collection and number of one report that helped you.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g06.u6.inv
+  title: Repair the group chat
+  minutes: 20
+  brief: "An invented class chat about poster day has gone wrong. You will sort the messages, decide which need more than a reply, and rewrite the chat on paper so that nobody is harmed and nobody who needs help is left alone."
+  steps:
+    - id: read
+      title: Read the chat
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Message 1: "Rami's poster is the ugliest one in the room."
+            Message 2: "When do we hand the posters in?"
+            Message 3: "Rami looked upset at break. So funny. Send this on."
+            Message 4: "Rami, do you want help finishing yours?"
+            Message 5: "Someone keeps grabbing Rami's bag and he looks scared."
+        - type: source
+          ref: "h:bukhari-6018"
+          teach: |
+            Whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+          applies: |
+            Use the part about speaking to test each message. Remember that silence is not the choice when someone may be in danger.
+    - id: sort
+      title: Sort the messages
+      minutes: 5
+      blocks:
+        - type: sort
+          id: messages
+          evidence: guided
+          prompt: What should happen to each message?
+          categories:
+            - { id: keep, label: "Good to send" }
+            - { id: drop, label: "Should not be sent" }
+            - { id: adult, label: "Take to a trusted adult" }
+          items:
+            - { id: m1, text: "Message 1, about the ugliest poster.", category: drop, feedback: "It only hurts Rami. It is neither a good word nor a needed one." }
+            - { id: m2, text: "Message 2, about the hand-in day.", category: keep, feedback: "A plain question that harms nobody." }
+            - { id: m3, text: "Message 3, asking others to send it on.", category: drop, feedback: "It makes fun of Rami's upset and spreads it." }
+            - { id: m4, text: "Message 4, offering help.", category: keep, feedback: "Good words that give real help." }
+            - { id: m5, text: "Message 5, about the bag.", category: adult, feedback: "Rami may be unsafe. An adult needs to know now. A chat cannot protect him." }
+          hint: "For each message ask who is helped, who is harmed, and whether anyone may be unsafe."
+        - type: safety
+          title: A scared classmate
+          text: |
+            When someone is being hurt or looks scared, tell a trusted adult straight away. You do not need proof. Telling to protect someone is allowed, and it is not tale-telling.
+    - id: rewrite
+      title: Rewrite the chat
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: newchat
+          prompt: "Write the repaired chat on paper. Keep the good messages, replace or remove the others, and add a note saying what you would do about message 5."
+          model: |
+            "When do we hand the posters in?"
+
+            "Rami, do you want help finishing yours?"
+
+            Message 1 is left out. Message 3 is replaced by a private, kind message: "Are you all right, Rami?" About message 5: I tell a teacher straight away what was seen.
+          criteria:
+            - "No message mocks Rami or spreads his upset."
+            - "Every message kept or added says something good or useful."
+            - "The note takes message 5 to a trusted adult."
+    - id: check
+      title: The true message
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:muslim-2589"
+          teach: |
+            Prophet Muhammad says backbiting is mentioning your brother in a way he dislikes. If what is said is true, it is backbiting. If it is not true, it is slander.
+          applies: |
+            Here we apply it to anyone in the class. Backbiting is usually about someone who is not there. Mocking someone to their face is wrong too, but it is not the same word.
+        - type: choice
+          id: true-one
+          evidence: independent
+          prompt: "In a chat Rami is not in, someone writes: \"Rami's poster really has a spelling mistake. I am only saying what is true.\" What do you answer?"
+          options:
+            - { id: private, text: "\"Tell Rami privately and kindly, not the whole chat.\"", correct: true, feedback: "Yes. Rami can use the help, and the others have no need to discuss his mistake." }
+            - { id: fine, text: "\"If you have checked it, it is fine to post it to the class.\"", feedback: "Checking shows it is true. If Rami would dislike it, it can still be backbiting." }
+            - { id: laugh, text: "\"Post it with a friendly face, so it reads as a joke.\"", feedback: "A friendly face does not change what the class is told. Ask who needs to know." }
+          unsure: "Who can use this information? Who only gets to talk about it?"
+          hint: "Think about who reads the chat and who can fix the mistake."
+          retry:
+            prompt: "Another one, in a chat Rami is not in: \"It is true that Rami was told off today. Shall I post it?\" What do you answer?"
+            options:
+              - { id: no, text: "\"No. He would dislike it, and it helps nobody.\"", correct: true, feedback: "Yes. Being true does not make it good to share." }
+              - { id: yes, text: "\"Yes, since several of us saw it happen.\"", feedback: "Seeing it shows it is true. It does not give a reason to tell the others." }
+              - { id: some, text: "\"Only post it to the people he does not know.\"", feedback: "It would still mention him in a way he would dislike." }
+  product: "A repaired chat on paper, with a short note saying what happens about the message that needs an adult."
+  self_check:
+    - "No message in my chat mocks or lowers anyone."
+    - "I took the message about the scared classmate to a trusted adult."
+    - "I can say why a true message may still be better not sent."
+    - "I used only invented names."
+  paper: "Copy the five messages onto five slips. Sort them into three piles: send, do not send, tell a trusted adult. Write the repaired chat on a clean sheet, with your note about message 5 at the bottom."
+checks:
+  a:
+    id: hd-g06.u6.ca
+    title: Check A
+    items:
+      - id: hd-g06.u6.ca.1
+        goal: hd-g06.u6.o21
+        kind: recall
+        rationale: "Recall of the two choices for a speaker in Bukhari 6018, taught in lesson 21."
+        type: choice
+        prompt: "In Bukhari 6018, what should a person who believes in Allah and the Last Day do about speaking?"
+        options:
+          - { id: good, text: "Say what is good, or stay silent.", correct: true, feedback: "Yes. Those are the two choices in the report." }
+          - { id: true, text: "Say whatever is true, or stay silent.", feedback: "The report asks for something more than truth. Some true words are not good to say." }
+          - { id: ask, text: "Say little, and only when somebody asks.", feedback: "The report does not limit speaking to answering. It is about what kind of words are said." }
+        unsure: "Recall the two choices. One is about speaking and one is about not speaking."
+        hint: "Think about what kind of words the report allows."
+      - id: hd-g06.u6.ca.2
+        goal: hd-g06.u6.o23
+        kind: meaning
+        rationale: "Meaning of slander as against backbiting, from lesson 23."
+        type: choice
+        prompt: "What makes something slander and not backbiting, as Muslim 2589 explains them?"
+        options:
+          - { id: false, text: "What is said about the person is not true.", correct: true, feedback: "Yes. True and disliked is backbiting. Not true is slander." }
+          - { id: loud, text: "It is said in front of a large number of people.", feedback: "The report does not sort the two by how many hear. Think about the question Prophet Muhammad was asked." }
+          - { id: face, text: "It is said while the person is there to hear it.", feedback: "Backbiting is usually about someone who is not there, so that does not make it slander. Slander is about words that are not true." }
+        unsure: "The report was asked one follow-up question. Which question was it?"
+        hint: "Remember the question that came after the meaning of backbiting."
+      - id: hd-g06.u6.ca.3
+        goal: hd-g06.u6.o24
+        kind: source
+        show: "h:bukhari-6094"
+        rationale: "Reading what Bukhari 6094 says about a person who keeps lying, from lesson 24."
+        type: choice
+        prompt: "Read the report. What does it say about a person who keeps lying?"
+        options:
+          - { id: written, text: "That person is written down as a liar.", correct: true, feedback: "Yes. The report also says that lying leads to wrongdoing, and wrongdoing to the Fire." }
+          - { id: once, text: "Their first lie already made them a liar.", feedback: "The report speaks of someone who keeps on. It does not say this about a first lie." }
+          - { id: nobody, text: "Nobody will believe them again.", feedback: "That may happen in life, but the report does not say it. Look for its own words about this person." }
+        unsure: "Find the part of the report about lying, and read to the end."
+        hint: "Keep to what the report itself says."
+      - id: hd-g06.u6.ca.4
+        goal: hd-g06.u6.o22
+        kind: apply
+        rationale: "Applying Bukhari 10 to harm done by the hand, from lesson 22."
+        type: choice
+        prompt: "In a shared class document, a pupil can change anyone's page. Which action keeps the others safe from that pupil's hand?"
+        options:
+          - { id: own, text: "Working on their own page and leaving the others as they are.", correct: true, feedback: "Yes. Nobody's work or good name is harmed." }
+          - { id: funny, text: "Adding a funny drawing to a classmate's page as a surprise.", feedback: "It changes their work without their say. They may be upset, or be thought to have drawn it." }
+          - { id: tidy, text: "Removing a page they think is poor, to make it all look neat.", feedback: "A neat document is not worth a classmate's lost work. Removing it harms them." }
+        unsure: "Ask what each action does to someone else's work."
+        hint: "Follow what happens to other people's pages."
+      - id: hd-g06.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error that a true thing may always be said."
+        type: choice
+        prompt: "At a neighbour's house, a child sees that a cake fell flat. Later, when the neighbour is not there, the child wants to tell friends about it for a laugh, saying, \"It really happened.\" The neighbour would dislike that. What fits the reports?"
+        options:
+          - { id: keep, text: "Keep it back, because being true does not make it good to share.", correct: true, feedback: "Yes. It mentions the neighbour in a way they dislike, and the report on speech asks for good words or silence." }
+          - { id: share, text: "Tell it, because nobody can be harmed by something that happened.", feedback: "The neighbour can be shamed by it. Muslim 2589 names true talk that a person dislikes." }
+          - { id: name, text: "Tell it, but begin by saying that every word of it is true.", feedback: "Saying it is true does not change what it is. The person would still dislike it." }
+        unsure: "Ask two things: would the neighbour dislike it, and does telling it do any good?"
+        hint: "Truth answers one question. There is another one to ask."
+  b:
+    id: hd-g06.u6.cb
+    title: Check B
+    items:
+      - id: hd-g06.u6.cb.1
+        goal: hd-g06.u6.o21
+        kind: recall
+        rationale: "Recall that silence is not the choice when someone is in danger, from lesson 21."
+        type: choice
+        prompt: "When is staying silent the wrong choice, as lesson 21 teaches?"
+        options:
+          - { id: danger, text: "When someone is being hurt or is in danger.", correct: true, feedback: "Yes. Then you tell a trusted adult straight away." }
+          - { id: asked, text: "When a friend asks what you think of a drawing.", feedback: "You would look for good words here. But nobody is being hurt, so this is not the case the safety note is about." }
+          - { id: know, text: "When you know a true thing that others do not.", feedback: "Knowing something true is not by itself a reason to say it. Think about when another person needs help." }
+        unsure: "Remember the safety note about speaking up."
+        hint: "Think about who needs your voice."
+      - id: hd-g06.u6.cb.2
+        goal: hd-g06.u6.o23
+        kind: meaning
+        rationale: "Meaning of backbiting, from lesson 23."
+        type: choice
+        prompt: "What does Muslim 2589 say backbiting is?"
+        options:
+          - { id: dislike, text: "Mentioning your brother in a way he dislikes.", correct: true, feedback: "Yes. And the report adds that this is so when what is said is true." }
+          - { id: lie, text: "Making up something bad about your brother.", feedback: "If it is not true, the report gives it a different name." }
+          - { id: any, text: "Saying anything at all about your brother.", feedback: "The report does not forbid every mention. Look for the kind of mention it names." }
+        unsure: "Think about how the person spoken about would feel."
+        hint: "The meaning turns on the person who is mentioned."
+      - id: hd-g06.u6.cb.3
+        goal: hd-g06.u6.o24
+        kind: source
+        show: "h:bukhari-6094"
+        rationale: "Reading what Bukhari 6094 says truthfulness leads to, from lesson 24."
+        type: choice
+        prompt: "Read the report. What does it say truthfulness leads to first?"
+        options:
+          - { id: good, text: "To goodness, which leads to Paradise.", correct: true, feedback: "Yes. The report gives truth a path: goodness, then Paradise." }
+          - { id: friends, text: "To having many friends who trust you.", feedback: "Trust is a good thing, but this report does not mention friends." }
+          - { id: easy, text: "To an easy life with no more trouble.", feedback: "The report does not promise an easy life. Look for where the path goes." }
+        unsure: "Read the first sentence about truthfulness again."
+        hint: "Follow the words that come after truthfulness."
+      - id: hd-g06.u6.cb.4
+        goal: hd-g06.u6.o22
+        kind: apply
+        rationale: "Applying Bukhari 10 to harm done by words on a screen, from lesson 22."
+        type: choice
+        prompt: "In an online drawing game, a pupil is cross that a teammate made a slow move. Which action keeps the teammate safe from the pupil's tongue and hand?"
+        options:
+          - { id: wait, text: "Waiting, or typing a calm request to move a bit faster.", correct: true, feedback: "Yes. The pupil can say what is needed without insulting anyone." }
+          - { id: mock, text: "Typing a rude name, which will vanish when the game ends.", feedback: "The teammate reads it now. Vanishing later does not undo that." }
+          - { id: scrawl, text: "Scribbling all over the teammate's drawing to hurry them.", feedback: "That spoils their work by hand, with no words at all." }
+        unsure: "Think about what the teammate reads and what happens to their drawing."
+        hint: "Check both the words and the actions."
+      - id: hd-g06.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error, with a case where a true thing must be told to protect someone."
+        type: sort
+        prompt: "All three things below are true, and the cousin is not there. The cousin would dislike each being told. Where does each belong?"
+        categories:
+          - { id: keep, label: "Keep it back" }
+          - { id: adult, label: "Tell a trusted adult" }
+        items:
+          - { id: t1, text: "The cousin sang out of tune, and someone wants to retell it for fun.", category: keep, feedback: "It is true, but telling it only lowers the cousin." }
+          - { id: t2, text: "The cousin said an older child keeps hurting them, and asked for it not to be told.", category: adult, feedback: "The cousin needs protection. Tell a trusted adult now, even though they asked you not to." }
+          - { id: t3, text: "The cousin still sleeps with a small night light, and someone wants to tell the team.", category: keep, feedback: "Nobody is helped by knowing this." }
+        hint: "Ask of each: does telling it protect someone?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

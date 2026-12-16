@@ -1,0 +1,145 @@
+id: hd-g06.u3.l9
+unit: hd-g06.u3
+number: 9
+slug: six-things-on-a-list
+title: Six things on a list
+question: What is iman, and what does the report say it includes?
+outcome:
+  id: hd-g06.u3.o9
+  can: name the six beliefs that the report in Sahih Muslim number 8 lists as iman
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: iman, term: iman, plain: "belief or faith. In this report, what a Muslim believes in" }
+  - { id: angel, term: angel, plain: "a being created by Allah. Belief in angels is part of iman" }
+  - { id: decree, term: the decree, plain: "what Allah has decided. The report names both its good and its bad" }
+sources: ["h:muslim-8", "q:76:3"]
+
+steps:
+  - id: open
+    title: A question to begin
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a poster called "What does a Muslim believe in?" Her friend says, "Easy. Just write: Allah." The pupil wonders, "Is there more to put on it?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think a fuller list might also hold?
+        options:
+          - id: more
+            text: Other things a Muslim believes in, such as messengers Allah sent.
+            correct: true
+            feedback: "Yes. The report you are about to read names belief in Allah first, and then more."
+          - id: deeds
+            text: Only good actions, such as sharing and helping at home.
+            feedback: "Good actions matter a great deal. The poster asks a different thing: what a person believes in. Read on and see what the report names."
+          - id: nothing
+            text: Nothing else, because one word says all that is needed.
+            feedback: "Belief in Allah comes first. Yet the report you are about to read goes on and names more."
+        unsure: "Think of things you have heard Muslims say they believe in. You can check your ideas against the report next."
+        hint: "The poster asks about believing, not doing. What else might someone believe in?"
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: The answer about iman
+        teach: |
+          A visitor asks Prophet Muhammad several questions. One is about iman. In the answer, iman is to believe in Allah, His angels, His books, His messengers and the Last Day, and to believe in the decree, its good and its bad.
+        applies: |
+          This lesson looks only at that one answer. The visitor asks about other things too.
+      - type: gloss
+        term: iman
+      - type: gloss
+        term: angel
+      - type: gloss
+        term: decree
+      - type: text
+        text: |
+          Count them: **Allah**, **His angels**, **His books**, **His messengers**, **the Last Day**, and **the decree, its good and its bad**. That makes six.
+
+          *His books* means books from Allah. *His messengers* are people Allah sent with His message. *The Last Day* is the day this world's life ends and people answer to Allah.
+
+          These are things a person believes. The same report also asks other questions, and their answers are not part of this list.
+
+          The report names the decree, good and bad. People are still responsible for what they choose. Believing in the decree does not mean that Allah approves of harm. Scholars explain more, so ask a teacher or scholar you trust.
+      - type: source
+        ref: "q:76:3"
+        teach: |
+          This verse says that Allah has shown the human being the way, whether that person is grateful or ungrateful. The English shown says disbelieving.
+      - type: example
+        title: A worked example
+        setup: "A pupil's card says: \"Iman is believing in Allah, angels and books.\" Check it against the source box."
+        moves:
+          - { label: Tick what is there, text: "Allah, His angels and His books are on the card." }
+          - { label: Find what is missing, text: "His messengers, the Last Day, and the decree with its good and its bad." }
+          - { label: Repair, text: "Add the three missing ones. Now the card has all six." }
+
+  - id: try
+    title: Sort the list
+    minutes: 3
+    blocks:
+      - type: sort
+        id: inlist
+        evidence: guided
+        prompt: Is it one of the six named in the answer about iman?
+        categories:
+          - { id: in, label: "One of the six" }
+          - { id: out, label: "Not one of the six" }
+        items:
+          - { id: s1, text: "Believing in the Last Day.", category: in, feedback: "The answer about iman names the Last Day." }
+          - { id: s2, text: "Believing in Allah's messengers.", category: in, feedback: "His messengers are named in the answer." }
+          - { id: s3, text: "Giving a neighbour some food.", category: out, feedback: "This is a kind action. The six in this answer are things a person believes in." }
+          - { id: s4, text: "Believing in the decree, its good and its bad.", category: in, feedback: "The report names this, with both words: good and bad." }
+          - { id: s5, text: "Keeping your room tidy.", category: out, feedback: "A helpful habit, but it is not named in this answer." }
+          - { id: s6, text: "Believing in Allah's angels.", category: in, feedback: "His angels are named in the answer." }
+        after: "Say the six once more without looking."
+        hint: "Ask of each line: is it something a person believes in, and did the answer name it?"
+
+  - id: new
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: hd-u3-two-answers
+        caption: "Look at the right-hand column. The left one belongs to a later lesson."
+      - type: story
+        text: |
+          Your cousin wants to learn the six. He writes: "Allah, angels, books, messengers, the Last Day, and only the good part of the decree."
+      - type: choice
+        id: cousin
+        evidence: independent
+        prompt: Which repair matches the report?
+        options:
+          - id: both
+            text: "Write the sixth as the decree, its good and its bad."
+            correct: true
+            feedback: "Yes. The report names both. Leaving one out changes what it says."
+          - id: drop
+            text: "Leave the decree off the card, so that only five are listed."
+            feedback: "The report includes the decree. A shorter card would miss one of the six."
+          - id: keep
+            text: "Keep the card as it is, because good is the nicer word to remember."
+            feedback: "A retelling keeps every part, even a part that is harder to understand. Look at the report's two words."
+        unsure: "Read the sixth item in the report again. How many words describe the decree?"
+        hint: "Compare his sixth item with the report's sixth, word by word."
+        retry:
+          prompt: "Another card says: \"Iman is believing in Allah, His angels, His books, the Last Day, and the decree, its good and its bad.\" What is missing?"
+          options:
+            - { id: mess, text: "Belief in His messengers.", correct: true, feedback: "Yes. With the messengers added, the card has all six." }
+            - { id: none, text: "Nothing is missing from this card.", feedback: "Count the items on the card. There are five, and the report has six." }
+            - { id: kind, text: "Being kind to other people.", feedback: "Kindness matters, but it is not one of the six in this answer. Check the list of beliefs." }
+
+recall:
+  - { id: hd-g06.u3.l9.r1, q: "What are the six things named in the answer about iman?", a: "Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad." }
+  - { id: hd-g06.u3.l9.r2, q: "Where is this list of six found?", a: "In Sahih Muslim, number 8, in the report about the visitor who asked Prophet Muhammad questions." }
+
+paper:
+  title: Six cards
+  text: |
+    Make six small cards. Write one belief on each: Allah; His angels; His books; His messengers; the Last Day; the decree, its good and its bad. On a seventh card write "Sahih Muslim 8". Mix the six, lay them out again and say them aloud. Then turn them over and try to name all six from memory.

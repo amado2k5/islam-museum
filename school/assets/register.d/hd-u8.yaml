@@ -1,0 +1,43 @@
+# Unit 8 pictures for hd-g06. Same fields as assets/register.yaml. Both are diagrams drawn for this course.
+assets:
+  - id: hd-u8-source-desk
+    kind: diagram
+    file: hd-u8-source-desk.svg
+    status: original
+    title: A saying with no source
+    concept: "A saying with no source can be checked, asked about and held back. The learner does not judge it."
+    alt_before: "A diagram headed: A saying with no source. Three boxes stand one under another, joined by downward arrows. Box 1 says Check: collection and number? Box 2 says Ask someone who knows. Box 3 says Until then: do not pass it on as a hadith. A line at the bottom says: You do not judge it true or false."
+    text_equivalent:
+      - "The heading says: A saying with no source."
+      - "Box 1: Check. Which collection and number?"
+      - "Box 2: Ask someone who knows."
+      - "Box 3: Until then, do not pass it on as a hadith."
+      - "Arrows point from box 1 to box 2 and from box 2 to box 3."
+      - "A line at the bottom says: You do not judge it true or false."
+    caption: "Check, ask, and hold back until you know."
+    misconception: "That the three boxes decide whether a saying is sound. They do not. Judging reports is the work of trained scholars."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar and a teacher."
+    used_in: [hd-g06.u8, hd-g06.u8.l31]
+  - id: hd-u8-six-marks
+    kind: diagram
+    file: hd-u8-six-marks.svg
+    status: original
+    title: Six marks on a report
+    concept: "A report can be annotated with its collection, number, narrator, speaker, main points and an open question."
+    alt_before: "A diagram headed: Six marks on a report. A sheet of paper has six numbered rows: 1 Collection, 2 Number, 3 Narrator, 4 Speaker, 5 Main points, 6 Open question."
+    text_equivalent:
+      - "The heading says: Six marks on a report."
+      - "Row 1: Collection."
+      - "Row 2: Number."
+      - "Row 3: Narrator."
+      - "Row 4: Speaker."
+      - "Row 5: Main points."
+      - "Row 6: Open question."
+    caption: "A teaching diagram of notes. It is not a page from any collection."
+    misconception: "That these notes are printed in the collections themselves. They are a learner's own notes."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher to check it at phone width."
+    used_in: [hd-g06.u8.l29]

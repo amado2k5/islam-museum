@@ -1,0 +1,39 @@
+# Unit 1 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: hd-u1-reference-card
+    kind: diagram
+    file: hd-u1-reference-card.svg
+    status: original
+    title: The parts of a reference
+    concept: "A reference to a report names the collection and the number, and can name the book, a part of the collection."
+    alt_before: "A diagram headed: A report's reference. Three boxes are stacked. Box 1, Collection: Sahih al-Bukhari. Box 2, Book, a part of the collection: 78, Good Manners. Box 3, Number, one report: 6018."
+    text_equivalent:
+      - "The heading says: A report's reference."
+      - "The first box is labelled Collection and reads: Sahih al-Bukhari."
+      - "The second box is labelled Book, a part of the collection, and reads: 78, Good Manners."
+      - "The third box is labelled Number, one report, and reads: 6018."
+    caption: "A teaching diagram of one reference, from the largest thing to the smallest."
+    misconception: "That every reference must be written in exactly this order, or that a book here means a separate printed volume."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the book and number; a teacher to check it at phone width."
+    used_in: [hd-g06.u1, hd-g06.u1.l2]
+  - id: hd-u1-three-roles
+    kind: diagram
+    file: hd-u1-three-roles.svg
+    status: original
+    title: Speaker, narrator, compiler
+    concept: "Three different jobs: the speaker's words, the narrator who passes them on, and the compiler who gathers reports."
+    alt_before: "A diagram headed: Three jobs. Three boxes are stacked with arrows pointing down. 1, Speaker: whose words. 2, Narrator: passes it on. A dashed arrow marked more narrators leads to 3, Compiler: gathers reports."
+    text_equivalent:
+      - "The heading says: Three jobs."
+      - "The first box says: Speaker, whose words."
+      - "The second box says: Narrator, passes it on."
+      - "A dashed arrow marked more narrators leads from the second box to the third."
+      - "The third box says: Compiler, gathers reports."
+    caption: "A teaching diagram of three jobs. It is not a real chain of narrators."
+    misconception: "That every report has exactly one narrator, or that the first narrator always heard the speaker directly."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the roles; a teacher to check it at phone width."
+    used_in: [hd-g06.u1.l3]

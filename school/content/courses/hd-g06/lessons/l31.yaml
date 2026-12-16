@@ -1,0 +1,156 @@
+id: hd-g06.u8.l31
+unit: hd-g06.u8
+number: 31
+slug: a-saying-with-no-source
+title: The saying with no address
+question: What can you do with a saying that has no source?
+outcome:
+  id: hd-g06.u8.o31
+  can: choose to check, ask or hold back a saying with no source, without calling it true or false
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: source, term: source, plain: "where a saying can be found, such as a collection and number" }
+  - { id: hold-back, term: hold back, plain: "to wait and not pass something on yet" }
+sources: ["h:bukhari-3461", "q:17:36", "q:49:6"]
+
+steps:
+  - id: open
+    title: A lovely line arrives
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A message shows a picture of a garden with a beautiful sentence about patience. Under the sentence are two words: "A hadith". There is no collection and no number. The sender writes, "So lovely! Send it to everyone."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you know about the sentence so far?
+        options:
+          - id: unknown
+            text: Someone calls it a hadith, but I cannot yet see where it is from.
+            correct: true
+            feedback: "Yes. That is exactly what the message shows, and no more."
+          - id: beauty
+            text: It is a hadith, because it is beautiful and teaches something good.
+            feedback: "A sentence can be beautiful and good without being a report about Prophet Muhammad. Beauty does not give a source."
+          - id: nonumber
+            text: It is not a hadith, because the sender did not give any number.
+            feedback: "A missing number means the sender has not shown where it is. It does not show that the sentence is nowhere."
+        unsure: "Look at what is on the screen, and at what is missing. What can you honestly say?"
+        hint: "Does the message show where the sentence comes from?"
+
+  - id: read
+    title: Why take care
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-3461"
+        teach: |
+          Prophet Muhammad asks people to pass on from him, even one verse. He permits relating from the Children of Israel. The Children of Israel were the descendants of Prophet Yaqub, who is also called Israel. Being allowed to relate from them does not mean every story is true. He warns that whoever deliberately lies about him should expect a place in the Fire.
+        applies: |
+          Passing on is good, and lying about him on purpose is very serious. An honest mistake that is put right is not a deliberate lie. We take care, so that we do not say he said something when we do not know it.
+      - type: source
+        ref: "q:17:36"
+        teach: |
+          This verse says not to follow what you have no knowledge of. Hearing, sight and heart will each be asked about.
+      - type: source
+        ref: "q:49:6"
+        teach: |
+          This verse tells believers that if a wrongdoer brings them news, they should check it, so that they do not harm people without knowing and then regret it.
+        applies: |
+          Your sender may be a kind and honest person. We borrow one idea from the verse: check before you act.
+      - type: gloss
+        term: source
+      - type: gloss
+        term: hold-back
+
+  - id: model
+    title: Check, ask, hold back
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: hd-u8-source-desk
+      - type: example
+        title: A worked example
+        setup: "A card says \"Prophet Muhammad said this\" and gives no source."
+        moves:
+          - { label: Find, text: "Ask the writer for the collection and number. If there is one, look there." }
+          - { label: Compare, text: "If you find it, compare its words with the saying." }
+          - { label: Ask, text: "Ask a teacher or someone else who knows. Keep any explanation apart from the report." }
+          - { label: Hold back, text: "Until you know, do not pass it on as a hadith." }
+      - type: text
+        text: |
+          Finding a report shows where it is. Deciding whether it is sound is work for trained scholars; the reports in this course are from the two Sahihs, ranked among the most reliable. You do not need to call the saying true or false. You can say, "I do not know where this is from yet."
+
+          There are many collections. If you do not find a saying in one book, that does not settle it.
+
+  - id: try
+    title: Answer the sender
+    minutes: 3
+    blocks:
+      - type: case
+        id: sender
+        evidence: guided
+        prompt: The garden message is still waiting. What do you do?
+        branches:
+          - id: send
+            label: Send it on, because it is kind
+            outcome: "Now more people read \"A hadith\" under the sentence. Some may tell others that Prophet Muhammad said it, though nobody in the chat knows that."
+          - id: ask
+            label: Ask the sender where it is found
+            outcome: "The sender says, \"I don't know. Someone sent it to me.\" You still have no source."
+            follow:
+              type: choice
+              id: next
+              prompt: The sender does not know. What now?
+              options:
+                - { id: adult, text: "Ask a teacher who can look, and wait before passing it on.", correct: true, feedback: "Yes. You ask someone who knows, and you hold back while you wait." }
+                - { id: call-false, text: "Tell the chat that the saying is false and the sender was wrong.", feedback: "Not knowing the source does not show that it is false. It also blames a sender who only passed it along." }
+                - { id: many, text: "Send it on if two other friends say they have seen it before.", feedback: "Seeing it before does not show where it is from. Many people can pass on the same unchecked line." }
+              unsure: "The sender could not say. Who else might be able to look?"
+              hint: "What do you still not know, and who could help you find it?"
+          - id: quiet
+            label: Keep it and do nothing yet
+            outcome: "You have not spread it. If you would still like to know, you can ask a teacher later."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a family meal, a cousin says a wise sentence about sharing and adds, "That is a hadith." You would like to put it on a card for the school wall.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: What is the careful next step?
+        options:
+          - id: check
+            text: Ask which collection and number, check, and leave the card until then.
+            correct: true
+            feedback: "Yes. A card on a wall passes a saying on to many readers, so it waits for its source."
+          - id: trust
+            text: Write it as a hadith, since a cousin would not mean to mislead you.
+            feedback: "Your cousin may mean well and still be unsure. Good intentions do not give the collection and number."
+          - id: deny
+            text: Tell your cousin it cannot be a hadith, as no number was mentioned.
+            feedback: "People often remember words without the number. That does not show the saying is not a report."
+        unsure: "Think about what the card will tell a stranger who reads it. What would you need to know first?"
+        hint: "What would a reader of the card believe, and do you know it yet?"
+        retry:
+          prompt: "Another one. A bookmark has a sentence about learning, marked \"hadith\" with no collection. A friend asks you to copy it into the class newsletter."
+          options:
+            - { id: wait, text: "Say you will look for its source with a teacher before copying it.", correct: true, feedback: "Yes. You help your friend and hold the saying back until you know where it is from." }
+            - { id: copy, text: "Copy it, because something printed on a bookmark must be checked.", feedback: "Printing does not show that anyone checked it. The bookmark gives no collection." }
+            - { id: bin, text: "Tell your friend the bookmark is wrong and should be thrown away.", feedback: "You do not know that it is wrong. You only know that the source is missing." }
+
+recall:
+  - { id: hd-g06.u8.l31.r1, q: "A saying is called a hadith but has no source. What three things can you do?", a: "Check by asking for the collection and number, ask someone who knows, and until then do not pass it on as a hadith." }
+  - { id: hd-g06.u8.l31.r2, q: "Why should you not call such a saying false?", a: "A missing source does not show that it is false. It shows that you do not yet know where it is from. Judging reports is scholars' work." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row and label them "Check", "Ask" and "Hold back". In each, write one sentence you could say when a saying arrives with no source. Say your three sentences aloud. Make sure none of them calls the saying true or false.

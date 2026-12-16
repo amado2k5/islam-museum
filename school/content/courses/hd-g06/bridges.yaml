@@ -1,0 +1,78 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: hd-g06.bridge.verse-report
+    title: A verse and a report
+    minutes: 2
+    idea: |
+      Muslims hold that the *Qur'an* is the word of Allah. A *hadith* is a report about something Prophet Muhammad said, did or accepted, and sometimes about what he was like. The two are kept apart.
+
+      A verse has a surah number and an ayah number. A report is found in a collection, with a number. When you read either one, first say which of the two it is.
+    question:
+      id: kind
+      prompt: A card says "Qur'an 33:21". What is it pointing to?
+      options:
+        - { id: verse, text: "A verse of the Qur'an: surah 33, ayah 21.", correct: true, feedback: "Yes. The word Qur'an and the two numbers with a colon point to a surah and an ayah." }
+        - { id: report, text: "A report number 33 in a collection called 21.", feedback: "Collections of reports have names, such as Sahih al-Bukhari. The word here is Qur'an, so the numbers are a surah and an ayah." }
+        - { id: page, text: "Page 33 and line 21 of a book.", feedback: "Pages change from one printed copy to another. A Qur'an reference uses the surah and the ayah." }
+      unsure: "Look at the first word of the card. Which book does it name?"
+      hint: "Read the name first, then the numbers."
+    example: |
+      "Qur'an 33:21" is a verse. "Sahih al-Bukhari, number 6018" is a report. The first tells you a surah and an ayah. The second tells you a collection and a number inside it.
+    used_in: Every unit, and most of all unit 1.
+  - id: hd-g06.bridge.who
+    title: Collection and narrator
+    minutes: 2
+    idea: |
+      A *collection* is a book of reports. The scholar who gathered it is its *compiler*. A *narrator* is a person who passed a report on. Editions can number reports differently, so say the collection too.
+
+      In Sahih al-Bukhari, number 6018, al-Bukhari is the compiler and Abu Hurayrah is the narrator. Al-Bukhari lived long after Prophet Muhammad, and received the report through other people.
+    question:
+      id: who
+      prompt: A report is in Sahih al-Bukhari and narrated by Abu Hurayrah. Who put it into the book?
+      options:
+        - { id: compiler, text: "Al-Bukhari, the compiler.", correct: true, feedback: "Yes. The collection carries the name of the scholar who gathered it." }
+        - { id: narrator, text: "Abu Hurayrah, the narrator.", feedback: "Abu Hurayrah passed the report on. Gathering reports into this book was al-Bukhari's work, much later." }
+        - { id: reader, text: "Whoever reads it today.", feedback: "A reader today finds the report already in the book. Someone gathered it long before." }
+      unsure: "One person passed it on. Another gathered many reports into a book. Which job does the question ask about?"
+      hint: "The question is about the book, not about who spoke or passed it on."
+    example: |
+      Think of a school recipe book. A grandmother says a recipe, a neighbour passes it on, and the school gathers many recipes into one book. Three different jobs.
+    used_in: Units 1 and 7.
+  - id: hd-g06.bridge.paraphrase
+    title: Retelling without adding
+    minutes: 2
+    idea: |
+      To *paraphrase* is to say something again in your own words. A careful paraphrase keeps every main part and adds nothing.
+
+      Watch for small words that stretch a meaning, such as "always", "never", "only" and "all". Check whether the source says them.
+    question:
+      id: retell
+      prompt: "A sign says, \"The library is closed on Friday for cleaning.\" Which retelling is careful?"
+      options:
+        - { id: same, text: "The library will be cleaned on Friday, so it is closed that day.", correct: true, feedback: "Yes. It keeps the day, the closing and the reason, and adds nothing." }
+        - { id: always, text: "The library is always closed on Fridays.", feedback: "The sign speaks of one Friday and gives a reason. \"Always\" is new." }
+        - { id: less, text: "The library is closed for a while.", feedback: "The day and the reason have gone. A careful retelling keeps the main parts." }
+      unsure: "Underline the parts of the sign: what, when and why. Which sentence keeps all three?"
+      hint: "Check each sentence for something added and for something lost."
+    example: |
+      The sign has three parts: the library is closed, on Friday, for cleaning. A careful retelling has the same three parts in other words.
+    used_in: Unit 1, lesson 4, and unit 8.
+  - id: hd-g06.bridge.question
+    title: Learning by asking
+    minutes: 2
+    idea: |
+      Many reports begin with a question. Somebody asks, and Prophet Muhammad answers. The listeners learn from both.
+
+      When you read such a report, mark what was asked, what was answered, and who was listening.
+    question:
+      id: ask
+      prompt: A friend asks a teacher, "What should I bring tomorrow?" and you hear the answer. What have you learned from the question?
+      options:
+        - { id: topic, text: "What the answer is about: things to bring tomorrow.", correct: true, feedback: "Yes. The question tells you what the answer is answering." }
+        - { id: nothing, text: "Nothing, because it was not your question.", feedback: "You heard both. The question tells you what the answer means." }
+        - { id: rule, text: "A rule for every day of the year.", feedback: "The question was about tomorrow. Do not stretch the answer further than the question." }
+      unsure: "Imagine hearing only the answer, such as \"A ruler.\" What would you not know?"
+      hint: "An answer is easier to understand when you know what was asked."
+    example: |
+      "Two pencils" means little alone. After the question "What should I bring tomorrow?" it is clear.
+    used_in: Units 2, 3 and 4.

@@ -1,0 +1,165 @@
+id: hd-g06.u7.l27
+unit: hd-g06.u7
+number: 27
+slug: two-chains-one-report
+title: Two paths that meet
+question: What happens when one report has two chains?
+outcome:
+  id: hd-g06.u7.o27
+  can: compare two chains and two texts of one report and say what is the same and what differs
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: compare, term: compare, plain: "to look at two things and find what is the same and what differs" }
+sources: ["h:bukhari-1", "h:bukhari-54"]
+
+steps:
+  - id: open
+    title: Two paths
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils bring the same piece of school news. One says it came through an older cousin. The other says it came through a club leader. Both say it started with the same teacher.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: One report is written down with two chains. What might you find when you lay them side by side?
+        options:
+          - id: some
+            text: Some names are the same, and some are different.
+            correct: true
+            feedback: "Yes, this can happen. You are about to see an example."
+          - id: all
+            text: Every name has to be the same, because the report is one.
+            feedback: "News can reach two people from one start and still take two routes. Think about the two pupils."
+          - id: none
+            text: No name can be the same, because there are two chains.
+            feedback: "Two routes can share part of the way. In the story, both start with the same teacher."
+        unsure: "Picture two roads from one town. Must they be alike all the way, or different all the way?"
+        hint: "Think about how the two pupils in the story heard their news."
+
+  - id: read
+    title: Numbers 1 and 54
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach: |
+          This report says that actions are judged by their intentions and that each person receives according to what they intended. It goes on to an example about what a person migrated for, which means moved away for.
+      - type: source
+        ref: "h:bukhari-54"
+        teach: |
+          This one says that deeds are by intention, and each person has what they intended. It speaks of a person who migrated for Allah and His Messenger, and of a person who migrated for something of this world, or to marry. The sentence about Allah and His Messenger is not in number 1.
+      - type: compare
+        title: The two chains, from al-Bukhari back to Umar
+        columns: [Number 1, Number 54]
+        rows:
+          - { label: "Step 1: al-Bukhari heard", cells: [Al-Humaydi, Abdullah ibn Maslamah] }
+          - { label: "Step 2: he had it from", cells: [Sufyan, Malik] }
+          - { label: "Step 3: he had it from", cells: [Yahya ibn Sa'id, Yahya ibn Sa'id] }
+          - { label: "Step 4: he had it from", cells: [Muhammad ibn Ibrahim, Muhammad ibn Ibrahim] }
+          - { label: "Step 5: he had it from", cells: [Alqamah ibn Waqqas, Alqamah ibn Waqqas] }
+          - { label: "Step 6: he had it from", cells: [Umar, Umar] }
+      - type: figure
+        asset: hd-u7-two-paths
+      - type: gloss
+        term: compare
+      - type: text
+        text: |
+          Umar reports it from Prophet Muhammad. Read the table from the bottom up. The two chains are one until Yahya ibn Sa'id. Then they part: one goes through Sufyan and the other through Malik.
+      - type: example
+        title: A worked example
+        setup: "Look at one row: al-Bukhari heard al-Humaydi for number 1, and Abdullah ibn Maslamah for number 54."
+        moves:
+          - { label: Same or not, text: "The two names differ, so the chains are apart here." }
+          - { label: Keep going, text: "Check each row before you decide where they join." }
+
+  - id: try
+    title: Sort the names
+    minutes: 3
+    blocks:
+      - type: sort
+        id: names
+        evidence: guided
+        prompt: In which chain does each name appear?
+        categories:
+          - { id: one, label: "Only number 1" }
+          - { id: other, label: "Only number 54" }
+          - { id: both, label: "Both" }
+        items:
+          - { id: sufyan, text: "Sufyan", category: one, feedback: "Sufyan is between al-Humaydi and Yahya in number 1." }
+          - { id: malik, text: "Malik", category: other, feedback: "Malik is between Abdullah ibn Maslamah and Yahya in number 54." }
+          - { id: yahya, text: "Yahya ibn Sa'id", category: both, feedback: "This is where the two chains meet." }
+          - { id: alqamah, text: "Alqamah ibn Waqqas", category: both, feedback: "Alqamah had it from Umar in both chains." }
+          - { id: humaydi, text: "Al-Humaydi", category: one, feedback: "Al-Bukhari heard him for number 1." }
+          - { id: maslamah, text: "Abdullah ibn Maslamah", category: other, feedback: "Al-Bukhari heard him for number 54." }
+        hint: "Look for each name in both columns of the table."
+
+  - id: repair
+    title: A difference in the text
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The texts are not word for word the same in what they include. Number 54 has the sentence about migrating for Allah and His Messenger. Number 1 does not. A careful reader says which number they are using. Judging why reports differ is work for scholars.
+      - type: choice
+        id: differ
+        evidence: guided
+        prompt: "A pupil cites number 1 and adds the sentence about migrating for Allah and His Messenger. What would you suggest?"
+        options:
+          - id: cite54
+            text: Cite number 54 for that sentence, since number 54 includes it.
+            correct: true
+            feedback: "Yes. The words and the number then match."
+          - id: keep
+            text: Keep number 1, since two numbers of one report hold the same words.
+            feedback: "These two do not hold all the same words. Look at what each source box describes."
+          - id: drop
+            text: Leave the sentence out of both, since only one number has it.
+            feedback: "Number 54 does include it. A sentence in one number can be quoted from that number."
+        unsure: "Which source box describes the sentence? Which number sits above it?"
+        hint: "A reference should lead a reader to the words you used."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Note one: "The coach told Mr Rao, who told Ali: practice moves to the hall."
+
+          Note two: "The coach told Mr Rao, who told Mina: practice moves to the hall. Bring indoor shoes."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which statement compares the two notes correctly?
+        options:
+          - id: right
+            text: "They share the path to Mr Rao. Only note two mentions shoes."
+            correct: true
+            feedback: "Yes. You have said what is the same and what differs, in the path and in the message."
+          - id: twice
+            text: "They came from two different coaches, so they are two pieces of news."
+            feedback: "Both notes name the coach and then Mr Rao. The paths part only after him."
+          - id: same
+            text: "The two notes have the same path and the same message all the way."
+            feedback: "Look at the last name in each path, and at the last sentence of each note."
+        unsure: "Go through the two notes one name at a time. Then go through the messages one sentence at a time."
+        hint: "Compare the paths first, then the messages."
+        retry:
+          prompt: "Another one. Card one: \"Grandad told Aunt Sara, who told me: the bridge is old.\" Card two: \"Grandad told Uncle Omar, who told me: the bridge is old.\" Where are the paths the same?"
+          options:
+            - { id: start, text: "At Grandad. They part after him.", correct: true, feedback: "Yes. Both begin with Grandad, then go through different people, and both end with the writer." }
+            - { id: aunt, text: "At Aunt Sara. Both cards go through her.", feedback: "Only card one names Aunt Sara. Card two goes through Uncle Omar." }
+            - { id: nowhere, text: "Nowhere. The middle names differ, so nothing is shared.", feedback: "The middle names differ, but look at who is at the start of each card." }
+
+recall:
+  - { id: hd-g06.u7.l27.r1, q: "Where do the chains of Sahih al-Bukhari numbers 1 and 54 meet?", a: "At Yahya ibn Sa'id. From him back to Umar the two chains name the same people." }
+  - { id: hd-g06.u7.l27.r2, q: "Name one difference in the texts of numbers 1 and 54.", a: "Number 54 includes the sentence about migrating for Allah and His Messenger. Number 1 does not." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Number 1" and "Number 54". In the first, write from top to bottom: al-Humaydi, Sufyan, Yahya, Muhammad ibn Ibrahim, Alqamah, Umar. In the second: Abdullah ibn Maslamah, Malik, Yahya, Muhammad ibn Ibrahim, Alqamah, Umar. Circle the names in both. Under the columns, write one difference in the texts. The answers are on the answer page for this lesson.

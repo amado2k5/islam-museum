@@ -1,0 +1,142 @@
+id: hd-g06.u1.l4
+unit: hd-g06.u1
+number: 4
+slug: say-it-again-fairly
+title: Say it again, fairly
+question: How can you retell a report without adding to it?
+outcome:
+  id: hd-g06.u1.o4
+  can: retell a report in my own words, keeping every part and adding none
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: paraphrase, term: paraphrase, plain: "to say what something means in your own words, without changing it" }
+  - { id: condition, term: condition, plain: "the part that says who or when something applies to" }
+sources: ["h:bukhari-6018", "h:bukhari-10"]
+
+steps:
+  - id: open
+    title: A shorter sign
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A sign says: "Visitors may use the garden on Fridays if an adult is with them."
+
+          A pupil tells a friend: "The sign says visitors may use the garden."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What happened to the sign's message?
+        options:
+          - { id: lost, text: "Two limits were lost, so the message became wider than the sign.", correct: true, feedback: "Yes. The day and the adult are gone. Now it sounds as if anyone may go at any time." }
+          - { id: same, text: "Nothing changed, because every word the pupil used is on the sign.", feedback: "The words used are on the sign, but other words were left out. Compare what each version allows." }
+          - { id: added, text: "A new rule was added, so the message became stricter than the sign.", feedback: "Look for anything new in the pupil's version. Then look for anything missing." }
+        unsure: "Think of a visitor who comes on Monday alone. What would each version tell them?"
+        hint: "Compare who may do what, and when, in the two versions."
+
+  - id: read
+    title: Find every part
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          To *paraphrase* is to say something in your own words. You may change the words. You must not change what it says. The source box here is a short description, not the report's own words.
+
+          First, find who the words are about. Next, count the parts. Then say each part again, as strongly as before. Last, look for anything you added.
+      - type: gloss
+        term: paraphrase
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          The words are Prophet Muhammad's. There is a condition: it speaks of whoever believes in Allah and the Last Day. Then come three parts: not harming a neighbour, being generous to a guest, and saying what is good or staying silent.
+      - type: gloss
+        term: condition
+      - type: example
+        title: "A worked example: Sahih al-Bukhari, number 10"
+        setup: "First find the parts. Then say each one in plain words."
+        moves:
+          - { label: Part one, text: "A Muslim is someone whose words and hands leave other Muslims safe." }
+          - { label: Part two, text: "Someone who migrates is someone who leaves what Allah has forbidden." }
+          - { label: Check, text: "Both parts are there. I added no reward, rule or story." }
+      - type: source
+        ref: "h:bukhari-10"
+        teach: |
+          Here "tongue" points to what a person says, and "hand" to what a person does. The report speaks here of other Muslims. Nothing in it allows harming anyone else. This report describes good conduct. It is not a test for saying someone is not a Muslim. Here, migrating means leaving what Allah forbade, not moving house.
+
+  - id: try
+    title: Fair or not?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: fair
+        evidence: guided
+        prompt: These lines retell parts of report 6018. Is each one fair to it?
+        categories:
+          - { id: fair, label: Says what the report says }
+          - { id: not, label: Adds or changes something }
+        items:
+          - { id: who, text: "It speaks of a person who believes in Allah and the Last Day.", category: fair, feedback: "This is the condition, kept." }
+          - { id: near, text: "Such a person should not do harm to a neighbour.", category: fair, feedback: "Same meaning, plain words." }
+          - { id: meal, text: "Such a person should cook a large meal for every guest.", category: not, feedback: "The report speaks of being generous. A large meal is an addition." }
+          - { id: quiet, text: "Such a person should always stay silent.", category: not, feedback: "The report gives two choices: say what is good, or stay silent. One has been dropped." }
+          - { id: maybe, text: "Such a person may be generous to a guest only when it is easy.", category: not, feedback: "\"Only when it is easy\" is new, and it makes the part weaker." }
+        after: "Fair retellings keep the meaning and its strength."
+        hint: "Hold each line against the source box. Can you point to all of it there?"
+      - type: teachback
+        id: mine
+        prompt: "Write or say your own retelling of report 6018."
+        model: "Prophet Muhammad's words are for whoever believes in Allah and the Last Day. That person should not hurt a neighbour, should treat a guest generously, and should either say something good or keep quiet."
+        criteria:
+          - "I kept the condition about belief in Allah and the Last Day."
+          - "All three parts are there."
+          - "I added no reward, rule or example of my own as if it were in the report."
+
+  - id: repair
+    title: When silence is wrong
+    minutes: 2
+    blocks:
+      - type: safety
+        title: Speak up to get help
+        text: |
+          "Stay silent" is never a reason to hide that someone is being hurt, is unsafe or is frightened. This includes you. Tell a trusted adult straight away. You do not need proof first.
+
+  - id: transfer
+    title: Retell something new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A notice in a games cupboard says: "Whoever borrows a ball should return it before the bell, and should tell a helper if it is damaged."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which retelling is fair to the notice?
+        options:
+          - { id: fair, text: "If you borrow a ball, bring it back before the bell and report any damage to a helper.", correct: true, feedback: "Yes. The condition and both parts are there, in new words." }
+          - { id: drop, text: "If you borrow a ball, bring it back before the bell and leave it where you found it.", feedback: "One part has gone: telling a helper about damage. Something new has arrived in its place." }
+          - { id: wide, text: "Everyone should bring balls back before the bell and report any damage to a helper.", feedback: "Look at whom the notice speaks to. This version is about everyone." }
+        reason:
+          prompt: What did you check?
+          options:
+            - { id: parts, text: "That the condition and each part are kept, with nothing extra.", correct: true, feedback: "Yes. That is the test for a paraphrase." }
+            - { id: words, text: "That it uses as many of the notice's own words as it can.", feedback: "A paraphrase may use new words. What matters is the meaning." }
+            - { id: short, text: "That it is shorter than the notice, so it is easy to remember.", feedback: "Short can be handy, but a short version may drop a part." }
+        unsure: "Underline in your head whom the notice speaks to, then count what they are asked to do."
+        hint: "Count the parts in the notice, and ask who they are for."
+        retry:
+          prompt: "A second notice says: \"Whoever uses the paints should wash the brushes and close the lids.\" Which retelling is fair?"
+          options:
+            - { id: ok, text: "Anyone using the paints should clean the brushes and shut the lids.", correct: true, feedback: "Yes. The same people, the same two jobs." }
+            - { id: one, text: "Anyone using the paints should clean the brushes until they look new.", feedback: "The lids are missing, and \"until they look new\" was not on the notice." }
+            - { id: all, text: "The whole class should clean the brushes and shut the lids each day.", feedback: "The notice speaks of those who use the paints, and says nothing about each day." }
+
+recall:
+  - { id: hd-g06.u1.l4.r1, q: "What must a paraphrase keep, and what must it not do?", a: "It keeps every part, including who it applies to, and it keeps the strength of each part. It must not add anything." }
+  - { id: hd-g06.u1.l4.r2, q: "Name the three parts of Sahih al-Bukhari number 6018 after its condition.", a: "Not harming a neighbour, being generous to a guest, and saying what is good or staying silent." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy this and draw a box round the condition: "Whoever borrows a ball should return it before the bell, and should tell a helper if it is damaged." Number the two things asked for. Now write it again in your own words. Check: is your condition there, are both parts there, and is anything new?

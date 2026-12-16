@@ -1,0 +1,126 @@
+id: hd-g06.u4.l14
+unit: hd-g06.u4
+number: 14
+slug: the-empty-room
+title: The empty room
+question: What does doing something well look like when nobody is watching?
+outcome:
+  id: hd-g06.u4.o14
+  can: use the idea that Allah sees to choose how to do an ordinary task
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms: []
+sources: ["h:muslim-8"]
+
+steps:
+  - id: open
+    title: The last shelf
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil is asked to put the books back on the class shelves. Two shelves are at eye level. The third is low, behind a table, where hardly anyone looks. The room is empty now, and the pupil still has a pile of books.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The pupil remembers that Allah sees. What do you think changes?
+        options:
+          - { id: hidden, text: "The hidden shelf gets the same care as the others.", correct: true, feedback: "This is the idea the lesson explores. The care no longer depends on who can look." }
+          - { id: fast, text: "The job must now be finished much faster.", feedback: "Remembering that Allah sees says nothing about speed. Think about what hiding a shelf changes." }
+          - { id: tell, text: "The pupil should tell people how well it was done.", feedback: "Telling people brings their eyes back into it. Think about who already sees." }
+        unsure: "Ask yourself: what is different about the third shelf, and should that matter?"
+        hint: "Think about what the pupil knows about the third shelf that might tempt a shortcut."
+
+  - id: read
+    title: Read and think
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: What the report says
+        teach: |
+          Asked about ihsan, Prophet Muhammad answers, in our words: it is to worship Allah as though you see Him, and if you do not see Him, He sees you.
+        applies: |
+          The answer is about worship. In this lesson we take one idea from it, that Allah sees, and think about an everyday job. That step is the lesson's use of the report. The report itself does not talk about shelves or homework.
+      - type: text
+        text: |
+          Doing a job well does not mean doing it perfectly. It means giving it honest care: doing what you agreed to do, and saying so truthfully if part of it is not done.
+
+          An empty room takes away other people's eyes. It does not take away the fact that Allah sees. This is not a reason to feel scared. It can also be a calm thought: your honest effort is not unseen, even when nobody thanks you for it.
+
+          You can rest, ask for help, or stop when time is up. Honest care is not the same as never stopping.
+      - type: example
+        title: A worked example
+        setup: "A pupil is washing paint brushes alone after art. The last brush still has some paint in it."
+        moves:
+          - { label: Shortcut, text: "Hide the brush at the back of the jar, where nobody will notice today." }
+          - { label: Remember, text: "Allah sees, whether or not anyone else does." }
+          - { label: Honest choice, text: "Wash it. If there is no time, tell the teacher that one brush still needs washing." }
+
+  - id: try
+    title: Choose for the pupil
+    minutes: 5
+    blocks:
+      - type: case
+        id: shelf
+        evidence: guided
+        prompt: The bell is about to ring and the low shelf is not sorted. What could the pupil do?
+        note: You can open every choice.
+        branches:
+          - id: push
+            label: Push the books in any way and leave
+            outcome: "The shelf looks full. Later, the next reader cannot find a book there."
+            follow:
+              type: choice
+              id: mend
+              prompt: The pupil comes back to it. What is an honest next step?
+              options:
+                - { id: say, text: "Tell the teacher the low shelf still needs sorting.", correct: true, feedback: "Yes. It says truthfully what is not done, so it can be finished." }
+                - { id: quiet, text: "Say nothing, because nobody saw who did it.", feedback: "Nobody else saw, but the shelf is still unsorted, and Allah sees." }
+                - { id: blame, text: "Say that the shelf was already like that.", feedback: "That is not true. An honest step says what really happened." }
+              unsure: "Which step tells the truth about the shelf?"
+              hint: "Ask what the teacher would know after each one."
+          - id: finish
+            label: Sort what there is time for, then say what is left
+            outcome: "Half of the low shelf is neat. The teacher knows the rest is waiting."
+            follow:
+              type: choice
+              id: enough
+              prompt: The job is not finished. Was the pupil's work still honest?
+              options:
+                - { id: yes, text: "Yes. It was done with care and reported truthfully.", correct: true, feedback: "Yes. Honest care does not mean that every job gets finished." }
+                - { id: no, text: "No. Unfinished work can never be done well.", feedback: "Time can run out. What matters here is the care given and the truth told." }
+                - { id: hide, text: "Only if nobody finds out that it is unfinished.", feedback: "Hiding it would leave others with a wrong idea. The pupil said what was left, and that helps." }
+              unsure: "Think about the two things the pupil did: the sorting, and the telling."
+              hint: "Separate how much was done from how it was done."
+
+  - id: somewhere
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "You are checking your own answers with an answer sheet, alone. You got one wrong. Which choice fits remembering that Allah sees?"
+        options:
+          - { id: mark, text: "Mark it wrong, then look at why it happened.", correct: true, feedback: "Yes. The mark is truthful even though nobody is checking, and you learn from it." }
+          - { id: change, text: "Change the answer and mark it right, since it is only practice.", feedback: "The mark would not be true. Practice with no one watching is still seen by Allah." }
+          - { id: skip, text: "Leave it unmarked, so that nothing false gets written down.", feedback: "Nothing false is written, but the job was to check. This leaves it half done without saying so." }
+        unsure: "Ask two things of each choice: is it truthful, and is the job done?"
+        hint: "Picture the same choice with someone beside you. Would you do anything differently?"
+        retry:
+          prompt: "Another one. You agreed to water the classroom plants. One is high on a corner shelf and easy to forget. Nobody will check today. What do you do?"
+          options:
+            - { id: ask, text: "Water the others, and ask an adult to help with the high one.", correct: true, feedback: "Yes. You keep your word and stay safe. Asking for help is part of doing it well." }
+            - { id: leave, text: "Water the ones people look at and say the job is done.", feedback: "Saying it is done would not be true, and Allah sees the one left out." }
+            - { id: climb, text: "Pile up chairs alone and climb up to reach it.", feedback: "Doing a job well never means putting yourself in danger. Ask an adult to help." }
+
+recall:
+  - { id: hd-g06.u4.l14.r1, q: "What does remembering that Allah sees change when nobody else is watching?", a: "The care you give no longer depends on who can look. You do the job honestly, and say truthfully if part of it is not done." }
+  - { id: hd-g06.u4.l14.r2, q: "Is the report's answer about ihsan about everyday jobs?", a: "The answer speaks about worshipping Allah. Using the idea for an everyday job is this lesson's application." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. Label one "Someone is watching" and the other "Nobody is watching". Pick a made-up job, such as putting away art things. In each box write how a pupil who remembers that Allah sees would do it. Compare the boxes. Then add one line under them: what will the pupil say truthfully if there is no time to finish?
