@@ -1,0 +1,134 @@
+id: ar-g07.u2.l6
+unit: ar-g07.u2
+number: 6
+slug: what-the-boys-did-at-the-library
+title: News about a group of boys
+question: How do a group of boys or men appear in a verb?
+outcome:
+  id: ar-g07.u2.o2
+  can: choose the present or past verb form that tells about a group with males
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: about, term: talking about, plain: "telling someone else what a person or group does" }
+  - { id: ending, term: ending, plain: "the letters added at the back of a verb" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A message about some boys
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusuf works at the desk of a made-up library. His colleague Huda asks about some boys at a table. Yusuf answers about them. The boys do not hear him.
+      - type: words
+        title: One boy, at this moment
+        entries: [write-he, go-he]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Yusuf says of one boy {w:write-he}. Guess: what would he say for several boys writing?"
+        options:
+          - { id: they, text: "{w:they-write}", correct: true, feedback: "Yes. It keeps ya- and adds -una at the end." }
+          - { id: you, text: "{w:you-p-write}", feedback: "This begins with ta-, which speaks to a group. Yusuf is telling Huda about them." }
+          - { id: females, text: "{w:theyf-write}", feedback: "This ends in -na without the u. That is the form for females only." }
+        unsure: "Think about who hears the sentence. Is it the boys, or Huda?"
+        hint: "Keep the beginning of the one-boy form and look for a longer ending."
+
+  - id: read
+    title: Now and before
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: about
+      - type: gloss
+        term: ending
+      - type: text
+        text: |
+          {w:hum} means *they*. For a group with males, a present verb about them begins with **ya-** and ends with **-una**. A group of boys and girls together also has males in it.
+
+          For the past, look only at the ending. A past verb for him has no added ending. The same verb for them ends in **-u**.
+      - type: text
+        text: |
+          Yusuf talks about the boys, not to them. That is why he chooses ya-. If he turned and spoke to the boys, he would need the form that begins with ta- instead.
+
+          Read the Latin spelling from both ends. At the front, find ya-. At the back, find -una. If a word has both, it tells about a group with males, and it is about the present.
+      - type: words
+        title: Before now
+        entries: [dhahaba, dhahabu, kataba, katabu]
+      - type: text
+        text: |
+          So a present form has two signs: the beginning and the ending. A past form for this group has one sign, the ending. Both point to the same group.
+      - type: text
+        text: |
+          Past verbs do not take the beginning ya-. To find who did it, look at the last letters only. Compare the word for he with the word for they, one after the other. Only the ending changes.
+      - type: example
+        title: A worked example
+        setup: "Huda asks what the boys did yesterday, and what they are doing now."
+        moves:
+          - { label: Yesterday, text: "A past verb, ending in -u: {w:dakhalu}" }
+          - { label: Now, text: "A present verb, ya- and -una: {w:they-sit}" }
+          - { label: Check, text: "Yusuf tells Huda about the boys, so the beginning is ya-, not ta-." }
+      - type: more
+        title: Where this comes from
+        text: "The past and present forms follow Thatcher's tables. It is restated here, not quoted."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Now or before?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: time
+        evidence: guided
+        prompt: "Each verb tells about a group with males. Is it now or before?"
+        categories:
+          - { id: now, label: Now (present) }
+          - { id: then, label: Before (past) }
+        items:
+          - { id: a, text: "{w:they-enter}", category: now, feedback: "It begins with ya- and ends with -una." }
+          - { id: b, text: "{w:dhahabu}", category: then, feedback: "It ends in -u and has no ya- at the front." }
+          - { id: c, text: "{w:they-go}", category: now, feedback: "ya- and -una mark the present for them." }
+          - { id: d, text: "{w:katabu}", category: then, feedback: "It ends in -u and has no ya-." }
+        hint: "Check both ends of each word."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a market stall, a seller tells a friend about two men and a woman who came yesterday: they entered.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb does the seller use?"
+        options:
+          - { id: ok, text: "{w:dakhalu}", correct: true, feedback: "Yes. It is past, and the group has males, so it ends in -u." }
+          - { id: she, text: "{w:dakhalat}", feedback: "This is she entered. It tells about one female, not the whole group." }
+          - { id: now, text: "{w:they-enter}", feedback: "This tells what they are doing now. The seller speaks of yesterday." }
+        reason:
+          prompt: Why is that the form?
+          options:
+            - { id: ok, text: "The visit is over, and the group has men in it.", correct: true, feedback: "Yes. Time and group both decide it." }
+            - { id: woman, text: "There is one woman in the group of three visitors.", feedback: "One woman does not make it a group of females. The men are in it." }
+            - { id: seller, text: "The seller is telling a friend, who is one person.", feedback: "The listener does not set this verb. The people told about do." }
+        unsure: "When did it happen, and who was in the group?"
+        hint: "Ask about time first, then about the people."
+        retry:
+          prompt: "Another one. A man tells his friend about some boys who are sitting now."
+          options:
+            - { id: ok, text: "{w:they-sit}", correct: true, feedback: "Yes. Present, about a group with males: ya- and -una." }
+            - { id: past, text: "{w:jalasa}", feedback: "This is he sat: one person, in the past." }
+            - { id: f, text: "{w:theyf-sit}", feedback: "This ends in -na and is for females only." }
+
+recall:
+  - { id: ar-g07.u2.l6.r1, q: "What beginning and ending does a present verb take to tell about a group with males?", a: "It begins with ya- and ends with -una." }
+  - { id: ar-g07.u2.l6.r2, q: "What ending does a past verb take for a group with males?", a: "It ends in -u, as in {w:katabu}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line down a page. Head the left "Now" and the right "Before". Under Now copy {w:they-go}. Under Before copy {w:dhahabu}. Underline the sign or signs in each that show a group.

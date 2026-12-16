@@ -1,0 +1,132 @@
+id: ar-g07.u2.l8
+unit: ar-g07.u2
+number: 8
+slug: museum-notes-for-three-groups
+title: Three groups, three verbs
+question: Can you match group and verb?
+outcome:
+  id: ar-g07.u2.o4
+  can: match a group to its verb form by asking who is spoken to and who is in the group
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: match, term: match, plain: "to choose the form that fits the people" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A guide's notes
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A museum guide has three notes. One is for a mixed group standing in front of her. One tells a colleague about some boys. One tells the colleague about some girls. The guide is not sure which verb goes with which note.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before you read on: what is the first thing the guide should find out about each note?"
+        options:
+          - { id: listener, text: "Whether she is speaking to the group or about it.", correct: true, feedback: "Yes. That settles the beginning of the verb." }
+          - { id: size, text: "Whether the group is larger than five people or smaller.", feedback: "The forms here do not change with the size of a group of several." }
+          - { id: room, text: "Which room of the museum the group has been in today.", feedback: "The place does not change who is acting." }
+        unsure: "Think about ta- and ya-. What does each tell you?"
+        hint: "Ask what the beginning of a verb is for."
+
+  - id: read
+    title: Two questions
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: match
+      - type: figure
+        asset: ar-g07-u2-two-questions
+      - type: text
+        text: |
+          Ask two questions. **First:** am I speaking to the group, or about it? Speaking to it, the present verb starts with **ta-**. Talking about it, it starts with **ya-**.
+
+          **Second:** who is in the group? With males in it, the ending is **-una**. Females only, talked about, the ending is **-na**. In this course the female form is only for talking about them.
+
+          In the past, a group with males takes the ending **-u**.
+      - type: text
+        text: |
+          Work in this order and you will not need to guess. Look at the listener and the people described. Write *to* or *about* beside your note. Then write *males* or *females only*. Your beginning and ending follow from those two words.
+
+          If a note is unclear, for example it does not say who is in the group, do not choose a form by chance. Ask the person who wrote it.
+      - type: words
+        title: Sentences with the group first
+        entries: [s-tullab-writes, s-talibat-enter, s-tullab-went]
+      - type: text
+        text: |
+          In these three sentences the people come first and the verb agrees with them. Verb-first order behaves differently, and another unit teaches it.
+      - type: example
+        title: A worked example
+        setup: "The guide's note says: the boys are sitting. She will read it to a colleague."
+        moves:
+          - { label: To or about, text: "About them, so the verb begins with ya-." }
+          - { label: Who, text: "Boys, so a group with males: it ends in -una." }
+          - { label: Verb, text: "{w:they-sit}" }
+      - type: more
+        title: Where this comes from
+        text: "The agreement of a subject with its verb follows Thatcher's grammar, restated."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the notes
+    minutes: 3
+    blocks:
+      - type: sort
+        id: notes
+        evidence: guided
+        prompt: "Put each verb with the group it is for."
+        categories:
+          - { id: to, label: "To a group, spoken to" }
+          - { id: males, label: About a group with males }
+          - { id: females, label: About females only }
+        items:
+          - { id: a, text: "{w:you-p-go}", category: to, feedback: "ta- and -una: spoken to a group." }
+          - { id: b, text: "{w:theyf-sit}", category: females, feedback: "ya- and -na." }
+          - { id: c, text: "{w:dakhalu}", category: males, feedback: "Past with -u: they entered, a group with males." }
+          - { id: d, text: "{w:they-go}", category: males, feedback: "ya- and -una." }
+          - { id: e, text: "{w:you-p-write}", category: to, feedback: "ta- and -una." }
+          - { id: f, text: "{w:theyf-enter}", category: females, feedback: "ya- and -na." }
+        hint: "Check the beginning first, then the ending."
+
+  - id: transfer
+    title: A new scene
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a library, three girls sit at a table with pens. A librarian tells a visitor about them: they are writing. There are no boys at the table.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb fits the librarian's words?"
+        options:
+          - { id: ok, text: "{w:theyf-write}", correct: true, feedback: "Yes. About them, females only: ya- and -na." }
+          - { id: males, text: "{w:they-write}", feedback: "This ending says males are in the group. There are none here." }
+          - { id: to, text: "{w:you-p-write}", feedback: "This begins with ta- and speaks to a group. The librarian speaks to the visitor about them." }
+        reason:
+          prompt: What led you to it?
+          options:
+            - { id: ok, text: "The verb talks about the girls, and the group has no males.", correct: true, feedback: "Yes. These are the two questions." }
+            - { id: visitor, text: "The visitor is new to the library and is asking a question.", feedback: "The listener does not decide this form. The people described do." }
+            - { id: count, text: "There are only a few girls, so the form for one girl will do.", feedback: "Several girls need a form for more than one." }
+        unsure: "Run the two questions: to or about, then who is in the group."
+        hint: "Answer the two questions in order."
+        retry:
+          prompt: "Another one. The librarian turns to a group of boys and says to them: you are going."
+          options:
+            - { id: ok, text: "{w:you-p-go}", correct: true, feedback: "Yes. Speaking to a group: ta- and -una." }
+            - { id: t, text: "{w:they-go}", feedback: "ya- talks about them. Here the librarian speaks to them." }
+            - { id: f, text: "{w:theyf-go}", feedback: "This is about females only." }
+
+recall:
+  - { id: ar-g07.u2.l8.r1, q: "What two questions choose the group form?", a: "Am I speaking to the group or about it, and who is in the group?" }
+  - { id: ar-g07.u2.l8.r2, q: "Which present verb ending is for females who are talked about?", a: "-na, with ya- at the start." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three boxes: "To a group", "About males or mixed", "About females". In each, copy one verb: {w:you-p-go}, {w:they-go} and {w:theyf-go}. Say the two questions aloud as you sort.

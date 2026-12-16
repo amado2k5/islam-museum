@@ -1,0 +1,240 @@
+id: ar-g07.u8
+number: 8
+slug: unit-8
+title: A directions dialogue
+question: Can you write a dialogue that someone can follow?
+intro: |
+  A visitor asks the way and a guide answers. In this unit you open and close the talk politely, give steps a walker can follow, check your own lines, and write a dialogue of your own with one listener form from the first command to the last.
+lessons: [ar-g07.u8.l29, ar-g07.u8.l30, ar-g07.u8.l31, ar-g07.u8.l32]
+likely_error: "Mixing forms for one person and a group in the same dialogue."
+repair: "Note who is spoken to before the first command. Keep that form in every command to that listener: no ending for a boy or man, -i for a girl or woman, -u for a group."
+summary_points:
+  - "A dialogue opens with a greeting and its answer and closes with thanks and an answer to the thanks."
+  - "Give one step in each line, in walking order, and finish with a landmark."
+  - "Every command to the same listener takes the same form: no ending, -i or -u."
+  - "Check the listener form, the please word, the -i after a preposition, and right or left."
+key_visual: ar-g07-u8-dialogue-shape
+handout:
+  title: My directions dialogue
+  task: |
+    Write a plan: listener, start, place and route. Then write six or more lines: greeting, answer, question, steps with a landmark, thanks and the answer. Check the listener form, the please word, the -i after a preposition, and right or left. Ask a teacher or a fluent speaker to read it if you can.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g07.u8.inv
+  title: Guide a visitor on the map
+  minutes: 20
+  brief: "Use the made-up map. A man at the museum door asks a woman guide the way to the mosque. Plan, write and check a short dialogue for them."
+  steps:
+    - id: look
+      title: Read the map
+      minutes: 5
+      blocks:
+        - type: figure
+          asset: ar-g07-u8-street-map
+        - type: choice
+          id: route
+          evidence: predict
+          prompt: "Starting at the museum door and facing up the page, how does the man reach the mosque?"
+          options:
+            - { id: left, text: "Straight up to the corner, then left.", correct: true, feedback: "Yes. On this map the mosque is to the left of the corner." }
+            - { id: right, text: "Straight up to the corner, then right.", feedback: "That way leads to the market." }
+            - { id: first, text: "Left at the door, then straight up.", feedback: "The street from the door goes straight up to the corner before any turn." }
+          unsure: "Trace the street with your finger, facing up the page."
+          hint: "Find the corner first, then look to each side."
+    - id: order
+      title: Order the steps
+      minutes: 5
+      blocks:
+        - type: order
+          id: path
+          evidence: guided
+          prompt: "Put these lines in order for the guide's answer to the man."
+          items:
+            - { id: go, text: "{w:go-forward}" }
+            - { id: turn, text: "{w:thumma} {w:turn-left}" }
+            - { id: stop, text: "He reaches the mosque." }
+          orders:
+            - [go, turn, stop]
+          why: "He walks up first, turns at the corner, and then sees the mosque."
+          hint: "Which action happens first on the map?"
+    - id: write
+      title: Draft the dialogue
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: draft
+          prompt: "Write six or more lines: greeting, answer, his question to her, her steps, thanks and the answer."
+          model: |
+            {w:salam}. {w:u8-wa-alaykum}.
+
+            {w:law-samahti}, {w:ayna-masjid}
+
+            {w:go-forward}. {w:thumma} {w:turn-left}.
+
+            {w:shukran}. {w:afwan}.
+          criteria:
+            - "The dialogue has a greeting with its answer and thanks with their answer."
+            - "His words to her use the woman form; her commands to him have no ending."
+            - "The steps follow the map in order."
+    - id: check
+      title: Check with four questions
+      minutes: 5
+      blocks:
+        - type: choice
+          id: slip
+          evidence: independent
+          prompt: "A second draft has the guide say to the man: {w:turn-left-f}. What should change?"
+          options:
+            - { id: form, text: "Use {w:turn-left}, because the listener is a man.", correct: true, feedback: "Yes. Only the form needs to change; the side is already right." }
+            - { id: keep, text: "Keep it, because the guide who says it is a woman.", feedback: "The listener decides the form, not the speaker." }
+            - { id: side, text: "Use {w:turn-right}, because the mosque is that way.", feedback: "The mosque is to the left on the map. This changes the side as well as the form." }
+          unsure: "Who is being told to turn?"
+          hint: "Check the listener, then the side."
+          retry:
+            prompt: "Another one. The man says {w:shukran} and the draft stops. What could complete it?"
+            options:
+              - { id: ans, text: "Her answer, {w:afwan}.", correct: true, feedback: "Yes. It answers the thanks." }
+              - { id: again, text: "A new greeting, {w:salam}.", feedback: "A greeting opens a talk. This talk is ending." }
+              - { id: step, text: "Another turn, {w:turn-left}.", feedback: "He has already arrived, so no more steps are needed." }
+  product: "A directions dialogue of six or more lines for the man and the guide, checked with the four questions."
+  self_check:
+    - "My dialogue opens with a greeting and ends with thanks and an answer."
+    - "Each command fits the person who is told to do it."
+    - "My steps follow the map in order."
+  paper: "Copy the map on paper with the door, the corner, the mosque and the market. Write your lines beside it and trace the walk with your finger as you read them."
+checks:
+  a:
+    id: ar-g07.u8.ca
+    title: Check A
+    items:
+      - id: ar-g07.u8.ca.1
+        goal: ar-g07.u8.o1
+        kind: recall
+        rationale: "Recall of how a dialogue opens, from lesson 29."
+        type: choice
+        prompt: "What follows the greeting {w:salam}?"
+        options:
+          - { id: ans, text: "{w:u8-wa-alaykum}", correct: true, feedback: "Yes. This is the answer to the greeting." }
+          - { id: welc, text: "{w:afwan}", feedback: "This can answer thanks. It is not the answer to this greeting." }
+          - { id: thank, text: "{w:shukran}", feedback: "This gives thanks, which fits after help." }
+        unsure: "Think about which line turns the greeting round."
+        hint: "Ask which line answers peace be on you."
+      - id: ar-g07.u8.ca.2
+        goal: ar-g07.u8.o3
+        kind: meaning
+        rationale: "Meaning of the endings in commands, from lesson 31."
+        type: choice
+        prompt: "A command ends in -u, such as {w:idhhabu}. What does this ending show?"
+        options:
+          - { id: group, text: "The command is said to a group.", correct: true, feedback: "Yes. The -u ending marks a group." }
+          - { id: girl, text: "The command is said to one girl.", feedback: "The girl form ends in -i." }
+          - { id: speaker, text: "The command is said by a group.", feedback: "The ending shows who is told, not who speaks." }
+        unsure: "Compare it with the boy and girl forms."
+        hint: "Ask who is being told to go."
+      - id: ar-g07.u8.ca.3
+        goal: ar-g07.u8.o2
+        kind: source
+        show: "q:1:6"
+        rationale: "Reading 1:6 for what it says, from lesson 30."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: show, text: "It asks to be shown the straight path.", correct: true, feedback: "Yes. This is what the words ask for." }
+          - { id: tell, text: "It tells a walker which corner to turn at.", feedback: "The verse speaks of being shown the straight path, not of a corner." }
+          - { id: done, text: "It says the walker has reached the path.", feedback: "The words ask to be shown the path. They do not report an arrival." }
+        unsure: "Read the English and ask what is wanted."
+        hint: "Match each statement to the words shown."
+      - id: ar-g07.u8.ca.4
+        goal: ar-g07.u8.o4
+        kind: apply
+        rationale: "Writing a consistent line for a dialogue, from lesson 32."
+        type: choice
+        prompt: "A dialogue's guide speaks to one girl and has said {w:go-forward-f}. Which line can come next?"
+        options:
+          - { id: ok, text: "{w:thumma} {w:turn-right-f}", correct: true, feedback: "Yes. It keeps the girl form and adds the next step." }
+          - { id: boy, text: "{w:thumma} {w:turn-right}", feedback: "This speaks to a boy or man." }
+          - { id: group, text: "{w:thumma} {w:idhhabu}", feedback: "This speaks to a group." }
+        unsure: "Who is listening, and how do her commands end?"
+        hint: "Look at the end of the command."
+      - id: ar-g07.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A librarian tells several pupils: {w:udkhulu}, then {w:ijlis}. What is the fix?"
+        options:
+          - { id: sit, text: "Change the second to {w:ijlisu}.", correct: true, feedback: "Yes. Both commands go to the group." }
+          - { id: enter, text: "Change the first to {w:udkhul}.", feedback: "That would turn both lines to one boy, but several pupils are listening." }
+          - { id: girl, text: "Change the second to {w:ijlisi}.", feedback: "The -i form speaks to one girl." }
+        unsure: "Count the listeners."
+        hint: "Both lines must fit the same listeners."
+  b:
+    id: ar-g07.u8.cb
+    title: Check B
+    items:
+      - id: ar-g07.u8.cb.1
+        goal: ar-g07.u8.o3
+        kind: recall
+        rationale: "Recall of the side words, from lesson 31."
+        type: choice
+        prompt: "Which word in this course means to the left?"
+        options:
+          - { id: left, text: "{w:shimal}", correct: true, feedback: "Yes. shimalan is to the left." }
+          - { id: right, text: "{w:yamin}", feedback: "This is to the right." }
+          - { id: then, text: "{w:thumma}", feedback: "This means then." }
+        unsure: "Think of the two side words together."
+        hint: "Recall which side each word names."
+      - id: ar-g07.u8.cb.2
+        goal: ar-g07.u8.o1
+        kind: meaning
+        rationale: "Meaning of the closing word, from lesson 29."
+        type: choice
+        prompt: "A visitor says {w:shukran} and the guide answers {w:afwan}. What is the guide doing?"
+        options:
+          - { id: reply, text: "Answering the thanks.", correct: true, feedback: "Yes. Here it means you are welcome." }
+          - { id: greet, text: "Opening the talk.", feedback: "The talk is ending; the visitor has already given thanks." }
+          - { id: ask, text: "Asking for the way.", feedback: "The guide gave the help. The word answers thanks." }
+        unsure: "What came just before it?"
+        hint: "Look at the line it follows."
+      - id: ar-g07.u8.cb.3
+        goal: ar-g07.u8.o4
+        kind: source
+        show: "q:67:15"
+        rationale: "Reading a verse for what it says before writing about directions; a source skill used with lesson 32 planning."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: ok, text: "It tells people to walk in the paths of the earth.", correct: true, feedback: "Yes. The English meaning says to walk in its paths." }
+          - { id: turn, text: "It tells one walker to take the right-hand path.", feedback: "No side is named, and the verse speaks of paths in the earth." }
+          - { id: stay, text: "It tells people to stay where they are and wait.", feedback: "The words speak of walking, not of waiting." }
+        unsure: "Read the English and find what is to be done."
+        hint: "Match each statement to the words shown."
+      - id: ar-g07.u8.cb.4
+        goal: ar-g07.u8.o2
+        kind: apply
+        rationale: "Walking order applied to a new route, from lesson 30."
+        type: choice
+        prompt: "A boy must turn right at once from the door, and then walk straight. Which directions fit?"
+        options:
+          - { id: ok, text: "{w:turn-right}, {w:thumma}, {w:go-forward}", correct: true, feedback: "Yes. The turn comes first because the walk needs it first." }
+          - { id: order, text: "{w:go-forward}, {w:thumma}, {w:turn-right}", feedback: "This walks first and turns later, the opposite of the route." }
+          - { id: side, text: "{w:turn-left}, {w:thumma}, {w:go-forward}", feedback: "The order fits, but this turns left." }
+        unsure: "What happens first on this walk?"
+        hint: "Follow the sentence about the walk, one action at a time."
+      - id: ar-g07.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a mixed draft."
+        type: sort
+        prompt: "A draft speaks to one woman. Sort its lines."
+        categories:
+          - { id: fit, label: Fits one woman }
+          - { id: not, label: Does not fit her }
+        items:
+          - { id: a, text: "{w:go-forward-f}", category: fit, feedback: "It ends in -i." }
+          - { id: b, text: "{w:udkhulu}", category: not, feedback: "It speaks to a group." }
+          - { id: c, text: "{w:turn-left}", category: not, feedback: "It speaks to a boy or man." }
+          - { id: d, text: "{w:min-fadliki}", category: fit, feedback: "This please is for a girl or woman." }
+        hint: "Check the end of each command or the please word."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

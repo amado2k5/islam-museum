@@ -1,0 +1,238 @@
+id: ar-g07.u1
+number: 1
+slug: unit-1
+title: Who is doing it?
+question: "How does a present verb show who is acting?"
+intro: |
+  Torn notes, a visitors' card, two new helpers and a heap of verb cards. In this unit you find how one Arabic present verb changes with the person: he, she, I, we, and you said to a boy or to a girl.
+lessons: [ar-g07.u1.l1, ar-g07.u1.l2, ar-g07.u1.l3, ar-g07.u1.l4]
+likely_error: "Using one form of the verb for everyone."
+repair: "Ask who is acting before you choose. Check whether the speaker is in it, whether the listener is the one doing it, or whether it is about someone else. Then change the front, and the ending if needed."
+summary_points:
+  - "In a present verb, the beginning (and sometimes the ending) shows the person."
+  - "a- is I and na- is we. For one person talked about, ya- is he."
+  - "ta- can be she, or you said to a boy or man. ta- with -ina is you said to a girl or woman."
+  - "A word alone may not say whether ta- means she or you. Ask who is speaking and who is listening."
+key_visual: ar-g07-u1-person-chart
+handout:
+  title: A six-person chart
+  task: |
+    Draw a chart with six rows: I, we, you (boy), you (girl), he, she. Fill in the writing verbs: {w:i-write}, {w:we-write}, {w:you-m-write}, {w:you-f-write}, {w:write-he}, {w:she-writes}. Circle each front, underline the ending -ina. Mark the two rows that look alike and note how to tell them apart.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g07.u1.inv
+  title: The duty board
+  minutes: 20
+  brief: "A made-up library club needs a duty board that says who is doing what. Sort the notes, then write five lines for the board."
+  steps:
+    - id: about
+      title: Notes about others
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The club has a boy, Adam, and a girl, Layla. These notes talk about one of them. Nobody is being spoken to.
+        - type: sort
+          id: he-she
+          evidence: guided
+          prompt: Which notes are about Adam, and which about Layla?
+          categories:
+            - { id: adam, label: About Adam }
+            - { id: layla, label: About Layla }
+          items:
+            - { id: a, text: "{w:write-he}", category: adam, feedback: "ya- tells about a he." }
+            - { id: b, text: "{w:she-sits}", category: layla, feedback: "ta-, and it talks about someone, so she." }
+            - { id: c, text: "{w:go-he}", category: adam, feedback: "ya- tells about a he." }
+            - { id: d, text: "{w:she-enters}", category: layla, feedback: "ta- about someone: she." }
+          hint: "Look at the front of each word."
+    - id: self
+      title: Notes a member says
+      minutes: 5
+      blocks:
+        - type: sort
+          id: i-we
+          evidence: guided
+          prompt: A member says these about the club. Who is in the action?
+          categories:
+            - { id: one, label: The speaker alone }
+            - { id: more, label: The speaker with others }
+          items:
+            - { id: a, text: "{w:i-write}", category: one, feedback: "a- is I." }
+            - { id: b, text: "{w:we-go}", category: more, feedback: "na- is we." }
+            - { id: c, text: "{w:i-go}", category: one, feedback: "a- is I." }
+            - { id: d, text: "{w:we-write}", category: more, feedback: "na- is we." }
+          hint: "Compare the fronts a- and na-."
+    - id: board
+      title: Pick the board lines
+      minutes: 5
+      blocks:
+        - type: choice
+          id: line
+          evidence: guided
+          prompt: "Layla says for herself and Adam that they are writing. Which line goes on the board?"
+          options:
+            - { id: we, text: "{w:we-write}", correct: true, feedback: "Yes. Layla is in it, with Adam." }
+            - { id: i, text: "{w:i-write}", feedback: "This leaves Adam out." }
+            - { id: she, text: "{w:she-writes}", feedback: "This talks about a she. Layla speaks of herself and Adam." }
+          unsure: "Is Layla speaking, and is she one of the writers?"
+          hint: "Ask who is in the action."
+    - id: write
+      title: Write the board
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A leader can also speak straight to a member: ta- for a boy, ta- with -ina for a girl.
+        - type: teachback
+          id: board-lines
+          prompt: "Write five board lines: one about a he, one about a she, one a member says as I, one as we, and one said straight to a girl."
+          model: |
+            {w:huwa} {w:write-he}. {w:hiya} {w:she-sits}. {w:ana} {w:i-go}. {w:nahnu} {w:we-write}. {w:anti} {w:you-f-go}.
+          criteria:
+            - "Each of the five lines has a verb with the right beginning."
+            - "The line said to a girl ends in -ina."
+            - "Beside each line, the English says who is meant."
+  product: "A duty board of five short lines, each with its English meaning and the person meant."
+  self_check:
+    - "My he line begins with ya-."
+    - "My I line begins with a- and my we line with na-."
+    - "My line to a girl has -ina."
+    - "I wrote who is meant beside each line."
+  paper: "Write each of the five lines on its own strip with the English meaning. Arrange the strips as a board and mark the fronts."
+checks:
+  a:
+    id: ar-g07.u1.ca
+    title: Check A
+    items:
+      - id: ar-g07.u1.ca.1
+        goal: ar-g07.u1.o1
+        kind: recall
+        rationale: "Recall of the fronts for he and she, from lesson 1."
+        type: choice
+        prompt: "A present verb talks about someone who is not being spoken to. Which pair of fronts fits a he and a she?"
+        options:
+          - { id: yata, text: "ya- for he, and ta- for she.", correct: true, feedback: "Yes. Those are the two fronts for talking about one person." }
+          - { id: taya, text: "ta- for he, and ya- for she.", feedback: "The pair is right but swapped." }
+          - { id: ana, text: "a- for he, and na- for she.", feedback: "These two fronts are for I and we, so they speak of the speaker." }
+        unsure: "Think of the two forms of write that talk about others."
+        hint: "Ask which front you met with a boy who is talked about."
+      - id: ar-g07.u1.ca.2
+        goal: ar-g07.u1.o3
+        kind: meaning
+        rationale: "Meaning of the -ina ending, from lesson 3."
+        type: choice
+        prompt: "A librarian says {w:you-f-go} to a listener. What does it mean?"
+        options:
+          - { id: girl, text: "You are going, said to one girl.", correct: true, feedback: "Yes. ta- with -ina speaks to one girl or woman." }
+          - { id: boy, text: "You are going, said to one boy.", feedback: "A form for a boy has no -ina ending." }
+          - { id: she, text: "She is going, said to someone else.", feedback: "The form for she has no -ina." }
+        unsure: "Which ending does the word carry?"
+        hint: "Read the last letters."
+      - id: ar-g07.u1.ca.3
+        goal: ar-g07.u1.o2
+        kind: source
+        show: "q:1:5"
+        rationale: "Uses the word we in the English meaning shown to choose a front, from lesson 2. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning uses the word we. Which front does this course use for we in a present verb?"
+        options:
+          - { id: na, text: "na-", correct: true, feedback: "Yes. na- takes in the speaker with others." }
+          - { id: a, text: "a-", feedback: "a- is for I, the speaker alone." }
+          - { id: ya, text: "ya-", feedback: "ya- tells about a he who is not speaking." }
+        unsure: "Think of the verb for we write."
+        hint: "Ask which front includes the speaker and others."
+      - id: ar-g07.u1.ca.4
+        goal: ar-g07.u1.o4
+        kind: apply
+        rationale: "Choosing a form from the situation, from lesson 4."
+        type: choice
+        prompt: "A guide tells a visitor that Huda, a girl across the hall, is writing. Which verb?"
+        options:
+          - { id: she, text: "{w:she-writes}", correct: true, feedback: "Yes. Huda is talked about, so it means she writes." }
+          - { id: you, text: "{w:you-f-write}", feedback: "This is said to Huda, but the guide is speaking to the visitor." }
+          - { id: he, text: "{w:write-he}", feedback: "This tells about a he." }
+        unsure: "Who hears the sentence, and who is it about?"
+        hint: "Separate the listener from the person doing it."
+      - id: ar-g07.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: one form for everyone."
+        type: sort
+        prompt: "A pupil uses the same word for all these. Sort each line into the form it needs."
+        categories:
+          - { id: a, label: A front of a- }
+          - { id: na, label: A front of na- }
+          - { id: ya, label: A front of ya- }
+        items:
+          - { id: me, text: "I, speaking of myself only, am writing.", category: a, feedback: "The speaker alone takes a-." }
+          - { id: us, text: "My friend and I are writing.", category: na, feedback: "The speaker with another takes na-." }
+          - { id: him, text: "Telling a friend: Karim, a boy, is writing.", category: ya, feedback: "Talking about a he takes ya-." }
+          - { id: team, text: "Our two helpers and I are going.", category: na, feedback: "The speaker is one of the group: na-." }
+        hint: "Ask whether the speaker is in it, and alone or not."
+  b:
+    id: ar-g07.u1.cb
+    title: Check B
+    items:
+      - id: ar-g07.u1.cb.1
+        goal: ar-g07.u1.o3
+        kind: recall
+        rationale: "Recall of how to speak to one boy and one girl, from lesson 3."
+        type: choice
+        prompt: "You speak straight to one person. How does the present verb change for a girl compared with a boy?"
+        options:
+          - { id: ina, text: "Both start with ta-; the girl form ends in -ina.", correct: true, feedback: "Yes. The ending marks the girl or woman." }
+          - { id: front, text: "The boy form starts ta-; the girl form starts na-.", feedback: "na- means we. Both forms for you start the same way." }
+          - { id: same, text: "Both use exactly one and the same form of the verb.", feedback: "The girl form has an ending that the boy form lacks." }
+        unsure: "Think of the two ways of saying you write."
+        hint: "Ask what stays and what changes."
+      - id: ar-g07.u1.cb.2
+        goal: ar-g07.u1.o1
+        kind: meaning
+        rationale: "Meaning of ya- about a boy, from lesson 1."
+        type: choice
+        prompt: "A friend says {w:sit-he} about someone. Who is meant, and what is happening?"
+        options:
+          - { id: he, text: "A he, and he is sitting.", correct: true, feedback: "Yes. ya- shows a he." }
+          - { id: she, text: "A she, and she is sitting.", feedback: "For a she the front is ta-." }
+          - { id: we, text: "We, and we are sitting.", feedback: "For we the front is na-." }
+        unsure: "Look at the first two letters."
+        hint: "The front gives the person."
+      - id: ar-g07.u1.cb.3
+        goal: ar-g07.u1.o2
+        kind: source
+        show: "q:2:285"
+        rationale: "Uses the words we hear in the English meaning to pick a word for we, from lesson 2. It does not ask what the verse means."
+        type: choice
+        prompt: "In the English meaning, people speak of themselves with we. Which Arabic word of this course names the speakers like that?"
+        options:
+          - { id: nahnu, text: "{w:nahnu}", correct: true, feedback: "Yes. It means we, the speaker with others." }
+          - { id: ana, text: "{w:ana}", feedback: "This means I, the speaker alone." }
+          - { id: anta, text: "{w:anta}", feedback: "This speaks to one boy or man." }
+        unsure: "How many speak, and are they speaking about themselves?"
+        hint: "Ask who is speaking."
+      - id: ar-g07.u1.cb.4
+        goal: ar-g07.u1.o4
+        kind: apply
+        rationale: "Choosing a form from a situation, from lesson 4."
+        type: choice
+        prompt: "At a library desk, Adam tells a helper that he and his sister are going home. Which verb?"
+        options:
+          - { id: we, text: "{w:we-go}", correct: true, feedback: "Yes. Adam is in it, with another." }
+          - { id: i, text: "{w:i-go}", feedback: "This leaves out his sister." }
+          - { id: he, text: "{w:go-he}", feedback: "This would be said by someone else about Adam." }
+        unsure: "Is Adam one of those going?"
+        hint: "Ask who is in the action."
+      - id: ar-g07.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a word that fits two situations."
+        type: choice
+        prompt: "You find {w:you-m-write} alone on a card, with nothing else to go on. What can you fairly say?"
+        options:
+          - { id: both, text: "It could be said to a boy or about a girl; more is needed.", correct: true, feedback: "Yes. The form is the same for both, so find out the situation." }
+          - { id: boy, text: "It must be said to a boy, as that is how it is used.", feedback: "The same spelling can also tell about a she." }
+          - { id: she, text: "It must be about a girl, as the front is the one for she.", feedback: "The same front also speaks to one boy." }
+        unsure: "Which two meanings share a ta- front with no -ina?"
+        hint: "Think about what a word alone can and cannot show."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,138 @@
+id: ar-g07.u3.l9
+unit: ar-g07.u3
+number: 9
+slug: which-word-leads
+title: Which word leads?
+question: Which comes first in this sentence?
+outcome:
+  id: ar-g07.u3.o1
+  can: tell whether a short sentence starts with the verb or with the subject
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verb, term: verb, plain: "a word for an action, such as went or sat" }
+  - { id: subject, term: subject, plain: "the word for who does the action" }
+  - { id: order, term: word order, plain: "which word stands first, which second, and so on" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two caption cards
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up museum, a helper is making caption cards for a school visit. Each card has one short sentence in Arabic. The helper puts the cards in two trays. One tray is for sentences that begin with the action. The other is for sentences that begin with the person.
+      - type: words
+        title: Two cards to compare
+        entries: [v-went-talib, s-talib-sat]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Look at {w:v-went-talib} and {w:s-talib-sat}. Make a guess: in which one does the word for the person come first?"
+        options:
+          - { id: sat, text: "In {w:s-talib-sat}, the second card.", correct: true, feedback: "Yes. It starts with at-talibu, the student. The action word comes after." }
+          - { id: went, text: "In {w:v-went-talib}, the first card.", feedback: "Read its first word. It is the word for went, and the student comes second." }
+          - { id: both, text: "In both of them, the first card and the second.", feedback: "Compare the first word of each card. They are not the same kind of word." }
+        unsure: "Find the word that means the student in each card. Is it the first word or the second?"
+        hint: "Ask where the word for the student stands."
+
+  - id: read
+    title: Action first or person first
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A sentence like these has two parts. One word tells the action. One word tells who does it.
+
+          The action word is the **verb**. The word for who does it is the **subject**. In {w:v-went-talib}, the verb is the first word and the subject is the second. We call this **verb first**.
+
+          In {w:s-talib-sat}, the subject is the first word and the verb is the second. We call this **subject first**.
+      - type: gloss
+        term: verb
+      - type: gloss
+        term: subject
+      - type: gloss
+        term: order
+      - type: text
+        text: |
+          Arabic writing runs from right to left. In the Latin spelling, you read from left to right. So the first word of the Latin spelling is the first word of the sentence.
+
+          To find the subject, ask: which word names a person or people? In this unit those words are {w:at-talib}, {w:at-taliba}, {w:at-tullab} and {w:at-talibat}. The other word is the verb.
+      - type: figure
+        asset: ar-g07-u3-two-orders
+      - type: example
+        title: A worked example
+        setup: "The helper picks up a card that reads {w:s-tullab-went}."
+        moves:
+          - { label: Find the person, text: "at-tullabu means the students. That is the subject." }
+          - { label: Find the action, text: "The other word tells that they went. That is the verb." }
+          - { label: Check the order, text: "The subject stands first, so the card goes in the subject-first tray." }
+      - type: more
+        title: Where this comes from
+        text: "The two orders and the way the verb behaves in each are set out in Thatcher's grammar. The sentences here were built for this course."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Fill the two trays
+    minutes: 4
+    blocks:
+      - type: sort
+        id: trays
+        evidence: guided
+        prompt: "Put each card in its tray. Read the Latin spelling and look at the first word."
+        categories:
+          - { id: verb, label: Verb first }
+          - { id: subject, label: Subject first }
+        items:
+          - { id: a, text: "{w:v-went-tullab}", category: verb, feedback: "The first word is the action, dhahaba. The students come second." }
+          - { id: b, text: "{w:s-tullab-writes}", category: subject, feedback: "at-tullabu comes first. The action follows it." }
+          - { id: c, text: "{w:v-enters-talibat}", category: verb, feedback: "tadkhulu is the action and it stands first." }
+          - { id: d, text: "{w:s-talibat-enter}", category: subject, feedback: "at-talibatu, the female students, comes first." }
+          - { id: e, text: "{w:v-went-taliba}", category: verb, feedback: "The action comes first, then the female student." }
+        hint: "Ask: is the first word a person or an action?"
+
+  - id: repair
+    title: Meet a mix-up
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          English nearly always says who first: the student went. So it is easy to think Arabic does the same. It does not have to. Arabic can put the verb first too. Do not sort a card by its English meaning. Look at the Arabic words in their own order, or at their Latin spelling.
+
+  - id: transfer
+    title: A new card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card at the library door reads {w:v-enters-taliba}. Which tray does it go in?"
+        options:
+          - { id: verb, text: "Verb first, because the action word stands before the person.", correct: true, feedback: "Yes. tadkhulu, enters, comes before at-talibatu." }
+          - { id: subject, text: "Subject first, because English names the person before the action.", feedback: "The tray follows the Arabic order, not the English one. Read the first Arabic word." }
+          - { id: neither, text: "Neither tray, because this sentence is about a girl and not a boy.", feedback: "Whether it is a boy or a girl does not change the order. Look at which word is first." }
+        reason:
+          prompt: What did you look at to decide?
+          options:
+            - { id: first, text: "Whether the first word names an action or a person.", correct: true, feedback: "Yes. That is the whole test of word order here." }
+            - { id: long, text: "Which of the two words has more letters in it.", feedback: "Length does not tell you the order." }
+            - { id: eng, text: "Which word the English meaning puts first in it.", feedback: "English order can differ from the Arabic order." }
+        unsure: "Which word means enters, and which means the student? Which comes first?"
+        hint: "Ask what kind of word stands first."
+        retry:
+          prompt: "Another one. A card reads {w:s-tullab-went}. Which tray?"
+          options:
+            - { id: subject, text: "Subject first, because the students are named before the action.", correct: true, feedback: "Yes. at-tullabu leads and dhahabu follows." }
+            - { id: verb, text: "Verb first, because the sentence is about going somewhere.", feedback: "The meaning is about going, but the first word is the students." }
+            - { id: plural, text: "Verb first, because more than one person is doing the action.", feedback: "The number of people does not set the order. Look at the first word." }
+
+recall:
+  - { id: ar-g07.u3.l9.r1, q: "What are the verb and the subject in a sentence?", a: "The verb is the word for the action. The subject is the word for who does it." }
+  - { id: ar-g07.u3.l9.r2, q: "Is {w:v-went-talib} verb first or subject first?", a: "Verb first: dhahaba, went, stands before at-talibu, the student." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two trays on paper, "Verb first" and "Subject first". Copy the Latin spelling of these onto slips: {w:v-went-talib}, {w:s-talib-sat}, {w:v-went-tullab} and {w:s-tullab-went}. Circle the word for the person on each slip. Then place each slip in a tray by where the circle is.

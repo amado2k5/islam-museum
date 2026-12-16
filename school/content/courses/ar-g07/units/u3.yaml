@@ -1,0 +1,240 @@
+id: ar-g07.u3
+number: 3
+slug: unit-3
+title: "Verb first, subject first"
+question: Why does the verb sometimes stay singular?
+intro: |
+  A museum guide writes two kinds of short line: one starts with the action, one with the people. In this unit you tell the two apart, see why a verb in front stays singular, see when it becomes plural, and turn one order into the other.
+lessons: [ar-g07.u3.l9, ar-g07.u3.l10, ar-g07.u3.l11, ar-g07.u3.l12]
+likely_error: "Making a verb-first verb plural because the subject is plural."
+repair: "Look at where the verb stands before you count. A verb in front of its subject stays singular. A verb after its subject agrees with it in number."
+summary_points:
+  - "Verb first: the action word leads. Subject first: the word for who does it leads."
+  - "A verb before its subject stays singular: the he form before a group with males, the she form before female students."
+  - "When the subject comes first, the verb agrees with it in number too."
+  - "To turn a sentence round, move the subject or the verb, then check the verb's form."
+key_visual: ar-g07-u3-two-orders
+handout:
+  title: Two trays of captions
+  task: |
+    Fold a sheet into two columns, "Verb first" and "Subject first". Copy in Latin letters {w:v-went-tullab} and {w:s-tullab-went}, then {w:v-writes-tullab} and {w:s-tullab-writes}, one under each heading. Underline each verb. Circle the ending that shows a group. Write one line saying why one column has no circle.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g07.u3.inv
+  title: Sort the guide's captions
+  minutes: 20
+  brief: "A made-up museum guide has a stack of captions about a school visit. Sort them by word order, choose verbs for new ones, and then turn a caption round."
+  steps:
+    - id: trays
+      title: Sort by first word
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The captions are about students visiting the museum. Some start with what they did. Some start with who did it. Sort them before you write any new ones.
+        - type: sort
+          id: inv-trays
+          evidence: guided
+          prompt: "Verb first or subject first? Look at the first word."
+          categories:
+            - { id: verb, label: Verb first }
+            - { id: subject, label: Subject first }
+          items:
+            - { id: a, text: "{w:v-went-talib}", category: verb, feedback: "The first word is the action." }
+            - { id: b, text: "{w:s-talib-sat}", category: subject, feedback: "The student is named first." }
+            - { id: c, text: "{w:v-writes-tullab}", category: verb, feedback: "yaktubu, the action, stands first." }
+            - { id: d, text: "{w:s-talibat-enter}", category: subject, feedback: "The female students are named first." }
+          hint: "Ask whether the first word names people or an action."
+    - id: front
+      title: Verbs that lead
+      minutes: 5
+      blocks:
+        - type: sort
+          id: inv-front
+          evidence: guided
+          prompt: "These subjects come after the verb. Which form of the verb goes in front of each?"
+          categories:
+            - { id: he, label: He form }
+            - { id: she, label: She form }
+          items:
+            - { id: a, text: "{w:at-tullab}", category: he, feedback: "A group with males: the verb before it uses the he form." }
+            - { id: b, text: "{w:at-talibat}", category: she, feedback: "Female students right after the verb take the she form." }
+            - { id: c, text: "{w:at-talib}", category: he, feedback: "One male student takes the he form." }
+            - { id: d, text: "{w:at-taliba}", category: she, feedback: "One female student takes the she form." }
+          hint: "Ask: male or a group with males, or female?"
+    - id: log
+      title: Write the log
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: inv-log
+          prompt: "Copy two verb-first captions for the log in Latin letters: one about {w:at-tullab} going, one about {w:at-talibat} going. Underline each verb and say why it is singular."
+          model: |
+            {w:v-went-tullab}. {w:v-went-talibat}. The verb comes first, so it is singular, even though many students went. The first is the he form, the second the she form, which shows as -at inside dhahabati.
+          criteria:
+            - "Both lines begin with a verb."
+            - "Neither verb is plural."
+            - "The reason says that the verb comes first."
+    - id: turn
+      title: Turn one round
+      minutes: 5
+      blocks:
+        - type: choice
+          id: inv-turn
+          evidence: independent
+          prompt: "The guide wants {w:v-went-tullab} to start with the students. Which verb follows {w:at-tullab}?"
+          options:
+            - { id: they, text: "{w:dhahabu}", correct: true, feedback: "Yes. The subject leads, so the verb is plural." }
+            - { id: he, text: "{w:dhahaba}", feedback: "This keeps the verb from the old order. The subject now leads." }
+            - { id: she, text: "{w:dhahabat}", feedback: "This is the she form. These students are a group with males." }
+          unsure: "What does a leading subject do to the verb?"
+          hint: "Ask who stands first now."
+          retry:
+            prompt: "Another one. {w:v-enters-talibat} must start with the female students. Which verb follows {w:at-talibat}?"
+            options:
+              - { id: theyf, text: "{w:theyf-enter}", correct: true, feedback: "Yes. ya- and -na: a plural verb for female students." }
+              - { id: she, text: "{w:she-enters}", feedback: "This keeps the singular from the old order." }
+              - { id: males, text: "{w:they-enter}", feedback: "This is the form for a group with males." }
+  product: "Two trays of sorted captions, two verb-first log lines with a reason, and one caption turned round."
+  self_check:
+    - "I sorted by the first Arabic word, not the English."
+    - "My verb-first lines use a singular verb."
+    - "In my turned caption the verb shows the group."
+  paper: "Copy the captions onto slips, make two trays, then write the log lines and the turned caption underneath."
+checks:
+  a:
+    id: ar-g07.u3.ca
+    title: Check A
+    items:
+      - id: ar-g07.u3.ca.1
+        goal: ar-g07.u3.o1
+        kind: recall
+        rationale: "Recall of what verb first means, from lesson 9."
+        type: choice
+        prompt: "What does it mean to say that a sentence is verb first?"
+        options:
+          - { id: ok, text: "The action word stands before the word for who does it.", correct: true, feedback: "Yes. The verb leads the sentence." }
+          - { id: many, text: "The action word shows how many people take part in it.", feedback: "Number is a different question. Verb first is about place." }
+          - { id: past, text: "The action word tells of something that happened before.", feedback: "Verb first can be past or present. It is about the order of the words." }
+        unsure: "Think of the word first. First of what?"
+        hint: "Ask whether it is about time, number or place."
+      - id: ar-g07.u3.ca.2
+        goal: ar-g07.u3.o3
+        kind: meaning
+        rationale: "Meaning of agreement in number, from lesson 11."
+        type: choice
+        prompt: "A verb agrees with its subject in number. What does this mean?"
+        options:
+          - { id: ok, text: "The verb's form shows one or many to match the subject.", correct: true, feedback: "Yes. That is agreement in number." }
+          - { id: same, text: "The verb and the subject are spelled with the same letters.", feedback: "They are different words. What matches is the number they show." }
+          - { id: turn, text: "The verb comes first and the subject always comes second.", feedback: "That is word order, not agreement." }
+        unsure: "Think of one student and then many students."
+        hint: "Ask what the verb and the subject share."
+      - id: ar-g07.u3.ca.3
+        goal: ar-g07.u3.o2
+        kind: source
+        show: "q:96:4"
+        rationale: "Uses the pen named in the English meaning of a verse as a setting for a verb-first choice, from lesson 10. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning names a pen. In your own sentence, the students take up pens: the students write, verb first. Which verb goes before {w:at-tullab}?"
+        options:
+          - { id: he, text: "{w:write-he}", correct: true, feedback: "Yes. The verb leads, so it is singular, in the he form." }
+          - { id: they, text: "{w:they-write}", feedback: "This plural form belongs where the subject comes first." }
+          - { id: she, text: "{w:she-writes}", feedback: "This is the she form. at-tullab is a group with males." }
+        unsure: "Where does your verb stand?"
+        hint: "Ask where the verb stands before you count."
+      - id: ar-g07.u3.ca.4
+        goal: ar-g07.u3.o4
+        kind: apply
+        rationale: "Turning verb first into subject first, from lesson 12."
+        type: choice
+        prompt: "Turn {w:v-writes-tullab} so that the students lead. Which verb follows {w:at-tullab}?"
+        options:
+          - { id: they, text: "{w:they-write}", correct: true, feedback: "Yes. The subject leads, so the verb is plural." }
+          - { id: he, text: "{w:write-he}", feedback: "This is the verb as it stood when it led." }
+          - { id: theyf, text: "{w:theyf-write}", feedback: "This is the form for female students. at-tullab is a group with males." }
+        unsure: "Which order do you have now, and how many students are there?"
+        hint: "Ask who leads in the new sentence."
+      - id: ar-g07.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting with female students."
+        type: choice
+        prompt: "A garden sign starts with the verb: the female students sat. Which verb goes before {w:at-talibat}?"
+        options:
+          - { id: she, text: "{w:jalasat}", correct: true, feedback: "Yes. Verb first stays singular, and the she form fits female students." }
+          - { id: plural, text: "{w:theyf-sit}", feedback: "This is a plural present form. A verb that leads stays singular, and the sign is about the past." }
+          - { id: he, text: "{w:jalasa}", feedback: "This is singular, but it is the he form." }
+        unsure: "Ask where the verb stands, and who the students are."
+        hint: "Ask two things: does the verb lead, and are the students female?"
+  b:
+    id: ar-g07.u3.cb
+    title: Check B
+    items:
+      - id: ar-g07.u3.cb.1
+        goal: ar-g07.u3.o2
+        kind: recall
+        rationale: "Recall of the singular rule, from lesson 10."
+        type: choice
+        prompt: "A verb stands before a plural subject. What form does it take?"
+        options:
+          - { id: ok, text: "A singular form, while the subject shows the number.", correct: true, feedback: "Yes. The verb stays singular and the subject says there are many." }
+          - { id: plural, text: "A plural form, so that both words show the number.", feedback: "Both show the number only when the subject comes first." }
+          - { id: none, text: "A form with no person at all, so it fits any subject.", feedback: "The verb still shows he or she. It does not drop the person." }
+        unsure: "Think of dhahaba before the students."
+        hint: "Ask where the verb stands."
+      - id: ar-g07.u3.cb.2
+        goal: ar-g07.u3.o1
+        kind: meaning
+        rationale: "Meaning of subject, from lesson 9."
+        type: choice
+        prompt: "In {w:v-went-taliba}, what does the subject tell you?"
+        options:
+          - { id: who, text: "Who did the action, here the female student.", correct: true, feedback: "Yes. The subject names who acts." }
+          - { id: what, text: "What action was done, here the act of going.", feedback: "That is the job of the verb." }
+          - { id: where, text: "Where the action was done, here a named place.", feedback: "The sentence names no place." }
+        unsure: "Which word names a person?"
+        hint: "Ask which question the subject answers."
+      - id: ar-g07.u3.cb.3
+        goal: ar-g07.u3.o3
+        kind: source
+        show: "q:24:28"
+        rationale: "Uses the entering named in the English meaning of a verse as a setting for a subject-first choice, from lesson 11. It does not ask what the verse means."
+        type: choice
+        prompt: "The English meaning speaks of entering. In your own sentence, female students enter a hall and you name them first. Which verb follows {w:at-talibat}?"
+        options:
+          - { id: theyf, text: "{w:theyf-enter}", correct: true, feedback: "Yes. The subject leads, so the verb is plural, for female students." }
+          - { id: she, text: "{w:she-enters}", feedback: "This singular form fits where the verb leads." }
+          - { id: males, text: "{w:they-enter}", feedback: "This is the form for a group with males." }
+        unsure: "Who leads in your sentence, and who are they?"
+        hint: "Ask who leads, then whether they are all female."
+      - id: ar-g07.u3.cb.4
+        goal: ar-g07.u3.o4
+        kind: apply
+        rationale: "Turning subject first into verb first, from lesson 12."
+        type: choice
+        prompt: "Turn {w:s-talibat-enter} so that the verb leads. Which verb goes before {w:at-talibat}?"
+        options:
+          - { id: she, text: "{w:she-enters}", correct: true, feedback: "Yes. The verb leads, so it goes back to the singular she form." }
+          - { id: theyf, text: "{w:theyf-enter}", feedback: "This keeps the plural of the old order." }
+          - { id: he, text: "{w:dakhala}", feedback: "This is he entered: a male form, and in the past." }
+        unsure: "What happens to a verb that moves to the front?"
+        hint: "Ask where the verb stands now."
+      - id: ar-g07.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, sorting both orders together."
+        type: sort
+        prompt: "Sort each sentence by the form its verb has."
+        categories:
+          - { id: one, label: Singular verb }
+          - { id: many, label: Plural verb }
+        items:
+          - { id: a, text: "{w:v-went-tullab}", category: one, feedback: "The verb leads, so it is singular." }
+          - { id: b, text: "{w:s-tullab-went}", category: many, feedback: "The subject leads, so the verb shows the group." }
+          - { id: c, text: "{w:v-enters-talibat}", category: one, feedback: "The she form leads the female students." }
+          - { id: d, text: "{w:s-talibat-enter}", category: many, feedback: "The verb follows the subject and is plural." }
+          - { id: e, text: "{w:s-talib-sat}", category: one, feedback: "Subject first, but there is one student." }
+        hint: "Ask: where is the verb, and how many are named?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

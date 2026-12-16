@@ -1,0 +1,134 @@
+id: ar-g07.u2.l5
+unit: ar-g07.u2
+number: 5
+slug: calling-the-tour-group
+title: Calling the tour group
+question: How do I speak to a group?
+outcome:
+  id: ar-g07.u2.o1
+  can: choose the present verb form that speaks to a group
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: group-form, term: group form, plain: "the shape of a verb used when you speak to several people at once" }
+  - { id: prefix, term: beginning, plain: "the letters at the front of a verb, which help show who is acting" }
+sources: ["w:thatcher-arabic-grammar", "q:67:15"]
+
+steps:
+  - id: open
+    title: From one visitor to many
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, a guide named Salma helps a boy copy a label. Then three more children join him. Salma now talks to all four together.
+      - type: words
+        title: One boy, then a group
+        entries: [you-m-write, you-p-write]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Salma used one form of write for the boy and another for the four. Guess: which form says you go to the whole group?"
+        options:
+          - { id: group, text: "{w:you-p-go}", correct: true, feedback: "Yes. It has the same beginning as the boy form and the same extra ending as the group form of write." }
+          - { id: boy, text: "{w:you-m-go}", feedback: "Compare the two forms of write. The group form has something added at the end that this one does not have." }
+          - { id: we, text: "{w:we-go}", feedback: "This begins with na-. Look at which beginning the two forms of write share." }
+        unsure: "Say the two forms of write slowly. Which part is new in the second one?"
+        hint: "Ask what was added to the end of write, then look for the same ending."
+
+  - id: read
+    title: The group form
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: group-form
+      - type: gloss
+        term: prefix
+      - type: text
+        text: |
+          {w:antum} is the word for *you* when you speak to a group. A present verb for that group begins with **ta-** and ends with **-una**.
+
+          The beginning alone is not enough, because a verb to one boy also begins with ta-. Check the ending too. In this course, the group form speaks to a group with boys or men in it. A group made only of women or girls has another form, which this course does not teach.
+
+          The middle of the verb stays. The verb often shows who is meant on its own, so {w:antum} can be left out.
+      - type: text
+        text: |
+          Before you choose a form, ask one thing: who is listening? If you speak straight to several people, you need the group form. If you tell one person about some other people, you need a different form, which begins with ya-. So the same word in English, *you*, can ask for more than one verb in Arabic.
+
+          Say the two ends aloud: *ta* at the front, *una* at the back. When you hear both, you know a group is being addressed. A teacher or a fluent speaker can check your sound.
+      - type: example
+        title: A worked example
+        setup: "Salma wants to tell the four children: you are writing."
+        moves:
+          - { label: Who hears it, text: "A group, and Salma speaks to them, not about them." }
+          - { label: Build the verb, text: "Begin with ta-, keep the middle, end with -una." }
+          - { label: Say it, text: "{w:you-p-write}" }
+      - type: verse
+        ref: "q:67:15"
+        marks:
+          - { words: [7], label: "famshu: so walk! A command to a group." }
+          - { words: [10], label: "wa-kulu: and eat! A command to a group." }
+        teach: "In the Qur'an: the marked words speak to more than one. Both are commands, and a command to a group ends in -u. This is a different kind of verb from the present one above."
+      - type: more
+        title: Where this comes from
+        text: "The present forms and the command forms follow the tables of Thatcher's grammar. It is restated here, not quoted."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: One or many?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: one-many
+        evidence: guided
+        prompt: "Salma says these to people in front of her. Is each one said to one person, or to a group?"
+        categories:
+          - { id: one, label: To one person }
+          - { id: many, label: To a group }
+        items:
+          - { id: a, text: "{w:you-m-write}", category: one, feedback: "It begins with ta- and has no -una ending." }
+          - { id: b, text: "{w:you-p-go}", category: many, feedback: "It begins with ta- and ends with -una." }
+          - { id: c, text: "{w:you-f-write}", category: one, feedback: "It ends with -ina, which speaks to one girl or woman." }
+          - { id: d, text: "{w:you-p-write}", category: many, feedback: "The ending -una shows a group." }
+        after: "All four begin with ta-. The ending tells you who is meant."
+        hint: "Read each word to its last letters and compare endings."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a library, two boys and two girls are about to leave for the museum. A librarian looks at all four and wants to say: you are going.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which verb does the librarian use?"
+        options:
+          - { id: p, text: "{w:you-p-go}", correct: true, feedback: "Yes. The librarian speaks to a mixed group, so it takes ta- and -una." }
+          - { id: t, text: "{w:they-go}", feedback: "This begins with ya-, which talks about a group. The librarian is speaking to them." }
+          - { id: f, text: "{w:you-f-go}", feedback: "This speaks to one girl. The librarian speaks to four children." }
+        reason:
+          prompt: Why does that form fit?
+          options:
+            - { id: heard, text: "The librarian speaks to a group that has boys and girls.", correct: true, feedback: "Yes. Who is being spoken to decides the form." }
+            - { id: speaker, text: "The librarian is one person, speaking about a trip.", feedback: "The speaker does not set this form. The listeners do." }
+            - { id: place, text: "The group is going to one place, which is the museum.", feedback: "The number of places does not change the verb. The listeners do." }
+        unsure: "Is the librarian talking to the children or about them? How many are there?"
+        hint: "First decide who is listening, then check beginning and ending."
+        retry:
+          prompt: "Another one. A teacher stands before a whole class, boys among them, and says: you are writing."
+          options:
+            - { id: p, text: "{w:you-p-write}", correct: true, feedback: "Yes. It begins with ta- and ends with -una." }
+            - { id: m, text: "{w:you-m-write}", feedback: "This speaks to one boy. There is a whole class." }
+            - { id: we, text: "{w:we-write}", feedback: "This begins with na- and includes the speaker as one of the writers." }
+
+recall:
+  - { id: ar-g07.u2.l5.r1, q: "How does a present verb begin and end when you speak to a group?", a: "It begins with ta- and ends with -una." }
+  - { id: ar-g07.u2.l5.r2, q: "Say: you (a group) are going.", a: "{w:you-p-go}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw one stick on the left of a page and a row of four on the right. Under the single stick copy {w:you-m-write}. Under the row copy {w:you-p-write}. Circle what is different. Then write the group form of go: {w:you-p-go}.

@@ -1,0 +1,134 @@
+id: ar-g07.u3.l11
+unit: ar-g07.u3
+number: 11
+slug: the-verb-joins-the-count
+title: The verb joins the count
+question: When does the verb become plural?
+outcome:
+  id: ar-g07.u3.o3
+  can: choose a verb that matches the number of the subject when the subject comes first
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: agree, term: agree, plain: "to take a matching form; a verb agrees with its subject when both show the same number" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: The list is turned round
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up museum keeps a visit log. Yesterday's line began with the action. Today the writer wants to start with the students, to say who the line is about. She keeps the same students and the same action.
+      - type: words
+        title: Two lines
+        entries: [v-went-tullab, s-tullab-went]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Compare the two lines. What changes on the word for went when the students are named first?"
+        options:
+          - { id: end, text: "It gains the ending -u that shows a group.", correct: true, feedback: "Yes. dhahaba becomes dhahabu. The subject now comes first, so the verb shows the number too." }
+          - { id: none, text: "Nothing changes, because the students are the same people.", feedback: "Read the two spellings of the verb letter by letter. One of them is longer." }
+          - { id: start, text: "It gains a new beginning, ta-, at the front.", feedback: "Both lines keep the same start on the verb. Look at its end." }
+        unsure: "Put the two Latin spellings of went under each other. Where do they differ?"
+        hint: "Ask which end of the verb is different."
+
+  - id: read
+    title: When the subject leads
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          When the **subject comes first**, the verb agrees with it in number too. A plural subject gets a plural verb. A single subject keeps a singular verb.
+
+          Compare {w:v-went-tullab} with {w:s-tullab-went}. Both mean the students went. In the first, the verb is singular because it comes first. In the second, the verb follows its subject, so it is plural.
+      - type: gloss
+        term: agree
+      - type: text
+        text: |
+          **In the past**, the ending shows the person. For they, a group with males, it is **-u**. For he, there is no ending. For she, it is **-at**.
+
+          **In the present**, the beginning and the ending show the person. For they, a group with males, the verb begins **ya-** and ends **-una**. For female students it begins **ya-** and ends **-na**.
+      - type: words
+        title: Subject first
+        entries: [s-tullab-went, s-tullab-writes, s-talibat-enter, s-talib-sat]
+      - type: text
+        text: |
+          Look at the last line. There is one student, so {w:jalasa} stays singular even though the subject leads. The order lets the verb show number. It does not make one into many.
+      - type: example
+        title: A worked example
+        setup: "The writer wants: the students, they write, with the students first."
+        moves:
+          - { label: Who leads, text: "{w:at-tullab} comes first, so the verb must agree in number." }
+          - { label: Count, text: "Students are a group with males, so the they form." }
+          - { label: Build, text: "Present for they: {w:they-write}. It begins ya- and ends -una." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar gives the rules of agreement between verb and subject. This course teaches only the patterns shown here."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: One or many after the subject
+    minutes: 4
+    blocks:
+      - type: sort
+        id: count
+        evidence: guided
+        prompt: "Each subject comes first. Does the verb after it need the singular or the plural?"
+        categories:
+          - { id: one, label: Singular verb }
+          - { id: many, label: Plural verb }
+        items:
+          - { id: a, text: "{w:at-talib}", category: one, feedback: "One male student takes a singular verb, such as jalasa." }
+          - { id: b, text: "{w:at-tullab}", category: many, feedback: "A group with males takes a plural verb, such as dhahabu." }
+          - { id: c, text: "{w:at-taliba}", category: one, feedback: "One female student takes a singular verb, the she form." }
+          - { id: d, text: "{w:at-talibat}", category: many, feedback: "Female students take a plural verb, the form ending -na in the present." }
+        after: "Once the subject leads, its number decides the verb's number."
+        hint: "Ask: how many people does this word name?"
+
+  - id: repair
+    title: Keep the two orders apart
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Do not carry the plural back to the other order. After the subject, the students take {w:dhahabu}. Before the subject, the same students take {w:dhahaba}. The place of the verb tells you which rule to use.
+
+  - id: transfer
+    title: A garden visit
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A caption begins with {w:at-talibat}: the female students go. Which verb comes after it?"
+        options:
+          - { id: ok, text: "{w:theyf-go}", correct: true, feedback: "Yes. The subject leads, so the verb is plural, with ya- and -na for female students." }
+          - { id: she, text: "{w:she-goes}", feedback: "This is the singular she form. It fits before the subject, but here the subject leads." }
+          - { id: males, text: "{w:they-go}", feedback: "This is the they form for a group with males. These students are all female." }
+        reason:
+          prompt: Why is that verb right?
+          options:
+            - { id: lead, text: "The subject leads, so the verb shows that there are many females.", correct: true, feedback: "Yes. Both the number and the kind of group show on the verb." }
+            - { id: end, text: "Every verb that means go must take an ending for a group.", feedback: "The ending depends on the order and on who is named. Before its subject, the verb stays singular." }
+            - { id: long, text: "A longer verb is the polite form to use for female students.", feedback: "Length and politeness do not choose the form. Number and order do." }
+        unsure: "Ask: does the subject lead, and how many, and are they all female?"
+        hint: "Ask who leads, then who they are."
+        retry:
+          prompt: "Another one. A caption begins with {w:at-tullab}: the students wrote. Which verb follows?"
+          options:
+            - { id: ok, text: "{w:katabu}", correct: true, feedback: "Yes. The subject leads, so the past verb takes -u for a group with males." }
+            - { id: he, text: "{w:kataba}", feedback: "This is the form for he. It would stand before the students, not after them." }
+            - { id: she, text: "{w:katabat}", feedback: "This is the she form. at-tullab is a group with males." }
+
+recall:
+  - { id: ar-g07.u3.l11.r1, q: "When does a verb show that its subject is plural?", a: "When the subject comes first. Then the verb agrees with it in number too." }
+  - { id: ar-g07.u3.l11.r2, q: "What ending does a past verb take for they, a group with males?", a: "-u, as in {w:dhahabu}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the Latin spelling of {w:at-talib}, {w:at-tullab} and {w:at-talibat} at the start of three lines. After each, write a verb for go in the present that matches: {w:go-he}, {w:they-go} or {w:theyf-go}. Underline the ending that shows a group.

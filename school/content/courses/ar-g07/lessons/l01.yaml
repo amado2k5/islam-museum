@@ -1,0 +1,155 @@
+id: ar-g07.u1.l1
+unit: ar-g07.u1
+number: 1
+slug: the-notes-at-the-library-desk
+title: "The notes at the library desk"
+question: "How does a verb show he or she?"
+outcome:
+  id: ar-g07.u1.o1
+  can: tell from the start of a present verb whether it is about a he or a she
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: present, term: present verb, plain: "a verb for what someone does, or is doing now" }
+  - { id: beginning, term: beginning, plain: "the sounds at the front of a word" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two notes
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Karim and Huda are two made-up helpers at a library. Two short notes lie on the desk. Each note says that one of them is writing, but the names have been torn off. You can see both Arabic words. You did not see who wrote them or who they were meant for, so you have to work from the letters.
+      - type: words
+        title: The two notes
+        entries: [write-he, she-writes]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "One note is about Karim and one is about Huda. Guess: where does the difference show?"
+        options:
+          - { id: front, text: "At the front of the word, in its first sound.", correct: true, feedback: "Yes. The two words start differently, and the rest of the two spellings matches." }
+          - { id: end, text: "At the end of the word, in its last sound.", feedback: "Read both Latin spellings to the end. The last sound is the same in both." }
+          - { id: middle, text: "In the middle of the word, in its inner sounds.", feedback: "Compare the inner sounds letter by letter. They match in both words." }
+        unsure: "Put one Latin spelling under the other. Which letter differs?"
+        hint: "Compare the two spellings one letter at a time."
+
+  - id: read
+    title: He and she
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A **present verb** tells what someone does or is doing. In Arabic the verb itself points to the person, mostly by its **beginning**.
+
+          In the present, when one person is talked about, **ya-** at the front means *he*. **ta-** at the front can mean *she*. The inner sounds stay, so you still know which action it is: writing, going or sitting.
+
+          This means one word can carry two pieces of news at once: who, and what. When you read a verb, look at the front first for the person, then at the middle for the action.
+      - type: gloss
+        term: present
+      - type: gloss
+        term: beginning
+      - type: figure
+        asset: ar-g07-u1-person-chart
+      - type: words
+        title: Another pair
+        entries: [go-he, she-goes]
+      - type: text
+        text: |
+          Be careful with one thing. **ta-** has a second use: it can also speak to one boy or man, as *you*. So the word alone does not always settle it. First ask: is someone being talked about, or spoken to? In this lesson every verb talks about someone.
+
+          Keep what you can see apart from what you work out. You can see the letters. That a note is about a girl is something you work out, and it needs a clue.
+      - type: example
+        title: A worked example
+        setup: "A note about a boy says that he sits. You want the same note about a girl."
+        moves:
+          - { label: Start with the word, text: "{w:sit-he} means he sits." }
+          - { label: Find the beginning, text: "It begins with ya-, which fits a he." }
+          - { label: Change only the front, text: "Put ta- in place of ya-: {w:she-sits}. It means she sits." }
+      - type: more
+        title: Where this comes from
+        text: "The pattern follows the printed present forms in Thatcher's grammar, a book from 1911. The course restates it and builds other verbs the same way."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the notes
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-he-she
+        evidence: guided
+        prompt: "Every note talks about someone and nobody is being spoken to. Which notes are about a he, and which about a she?"
+        categories:
+          - { id: he, label: About a he }
+          - { id: she, label: About a she }
+        items:
+          - { id: a, text: "{w:sit-he}", category: he, feedback: "It begins with ya-, so it is about a he." }
+          - { id: b, text: "{w:she-goes}", category: she, feedback: "It begins with ta-. Nobody is being spoken to, so it is about a she." }
+          - { id: c, text: "{w:write-he}", category: he, feedback: "The front is ya-: he writes." }
+          - { id: d, text: "{w:she-enters}", category: she, feedback: "It begins with ta- and talks about someone: she enters." }
+          - { id: e, text: "{w:go-he}", category: he, feedback: "The front is ya-: he goes." }
+          - { id: f, text: "{w:she-writes}", category: she, feedback: "The front is ta-: she writes." }
+        after: "In these notes the action can change while the front keeps doing the same job."
+        hint: "Read only the first two letters of each Latin spelling."
+
+  - id: repair
+    title: One form for everyone
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Adam learned {w:write-he} first and uses it for everyone. He says it about Huda. A listener would think of a he. The fix is to change the front and leave the rest.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Adam means: Huda is writing. Which word should he say?"
+        options:
+          - { id: she, text: "{w:she-writes}", correct: true, feedback: "Yes. It begins with ta-, which fits Huda, and it still means writing." }
+          - { id: same, text: "{w:write-he}", feedback: "This begins with ya-, so it points to a he. Look for the form for a she." }
+          - { id: goes, text: "{w:she-goes}", feedback: "The front fits, but this verb is about going. Keep the action of writing." }
+        unsure: "Check two things: the front for the person, and the inner sounds for the action."
+        hint: "Ask which word keeps the action and changes the person."
+
+  - id: transfer
+    title: In the museum
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A visitor asks a museum guide what Noor, a girl across the hall, is doing. Noor is sitting on a bench. Which word does the guide say about her?"
+        options:
+          - { id: she, text: "{w:she-sits}", correct: true, feedback: "Yes. It talks about a she, and it means sitting." }
+          - { id: he, text: "{w:sit-he}", feedback: "This means he sits. Noor is a girl." }
+          - { id: go, text: "{w:she-goes}", feedback: "This starts in the right way, but it means she goes. Noor is sitting." }
+        reason:
+          prompt: Why does that word fit?
+          options:
+            - { id: front, text: "It has ta- for a she and the sounds of sitting.", correct: true, feedback: "Yes. The front gives the person and the rest gives the action." }
+            - { id: end, text: "Its last sound shows that the person is a girl.", feedback: "The last sound is the same for he and she here." }
+            - { id: hall, text: "Its form changes because she is across the hall.", feedback: "Distance does not change this verb. The person talked about does." }
+        unsure: "Who is being talked about, and what is that person doing?"
+        hint: "Choose the action first, then check the front."
+        retry:
+          prompt: "Another one. Samir, a boy, is walking to the library. You tell a friend what Samir is doing. Which word?"
+          options:
+            - { id: he, text: "{w:go-he}", correct: true, feedback: "Yes. ya- for a he, with the sounds of going." }
+            - { id: she, text: "{w:she-goes}", feedback: "This begins with ta-. About Samir it would point to the wrong person." }
+            - { id: write, text: "{w:write-he}", feedback: "This fits a he, but it means he writes." }
+
+recall:
+  - { id: ar-g07.u1.l1.r1, q: "In a present verb about someone, what can ya- and ta- at the front tell you?", a: "ya- points to a he. ta- can point to a she. ta- can also speak to a boy, so check who is meant." }
+  - { id: ar-g07.u1.l1.r2, q: "How do you say: she goes?", a: "{w:she-goes}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "he" and "she". Copy the Latin spellings: {w:write-he}, {w:she-writes}, {w:go-he}, {w:she-goes}. Put each in its column, circle the front of each word and underline the inner sounds that stay.
+
+explore:
+  - title: Hunt for the steady part
+    text: "Compare {w:sit-he} with {w:she-sits}. Write down every letter they share. Then explain in one sentence what the changed letters tell you."
+    answer: "Only the first letter changes, from y to t. It tells who is talked about. The shared letters carry the action of sitting."

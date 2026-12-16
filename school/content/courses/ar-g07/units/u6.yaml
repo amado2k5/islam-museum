@@ -1,0 +1,244 @@
+id: ar-g07.u6
+number: 6
+slug: unit-6
+title: Asking politely
+question: How do I ask someone to do something?
+intro: |
+  A guide, a helper or a friend often needs to ask someone to do something. In this unit you match the request to the person asked: one boy or man, one girl or woman, or a group. Then you add please and learn to say do not.
+lessons: [ar-g07.u6.l21, ar-g07.u6.l22, ar-g07.u6.l23, ar-g07.u6.l24]
+likely_error: "Using the boy form to a girl or a group."
+repair: "Before you speak, ask who is being asked. One boy or man: no added ending. One girl or woman: -i. A group of boys or men, or a mixed group: -u."
+summary_points:
+  - "A command asks someone to do something. To one boy or man it has no added ending: udkhul."
+  - "To one girl or woman it adds -i: udkhuli. To a group of boys or a mixed group it adds -u: udkhulu."
+  - "Please changes with the person asked: min fadlika to a boy or man, min fadliki to a girl or woman."
+  - "Do not uses la with the verb: la tadkhul to a boy, la tadkhuli to a girl."
+key_visual: ar-g07-u6-three-cards
+handout:
+  title: A request card
+  task: |
+    Fold a sheet into three columns: one boy or man, one girl or woman, a group of boys or mixed. Write the word for enter, sit and go in each. Underline the ending that was added. Below, write one polite request to a boy and one to a girl, and one do-not request. Read them to a teacher or a fluent speaker if you can.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g07.u6.inv
+  title: Signs for a museum visit
+  minutes: 20
+  brief: "A made-up museum needs short spoken requests for its volunteers. Work out who each request fits, put a visit in order, and write a card of your own."
+  steps:
+    - id: who
+      title: Who is asked?
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A volunteer speaks to one boy at the door, and later to one woman at the desk.
+        - type: sort
+          id: who-sort
+          evidence: guided
+          prompt: "Put each request with the person it fits."
+          categories:
+            - { id: m, label: One boy or man }
+            - { id: f, label: One girl or woman }
+          items:
+            - { id: a, text: "{w:iftah}", category: m, feedback: "No added ending." }
+            - { id: b, text: "{w:iftahi}", category: f, feedback: "It ends in -i." }
+            - { id: c, text: "{w:unzuri}", category: f, feedback: "It ends in -i." }
+            - { id: d, text: "{w:iqra}", category: m, feedback: "No added ending." }
+          hint: "Look for -i at the end."
+    - id: order
+      title: Put the visit in order
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A woman visits. First she comes into the museum. Next she looks at a picture. After that she sits down. Last she writes a note.
+        - type: order
+          id: visit
+          evidence: guided
+          prompt: "Put the four requests to the woman in the order of the visit."
+          items:
+            - { id: write, text: "{w:uktubi}" }
+            - { id: sit, text: "{w:ijlisi}" }
+            - { id: enter, text: "{w:udkhuli}" }
+            - { id: look, text: "{w:unzuri}" }
+          orders:
+            - [enter, look, sit, write]
+          why: "The story gives the order: enter, look, sit, then write."
+          hint: "Use first, next, after that and last."
+    - id: card
+      title: Write your card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card-three
+          prompt: "Write or say three requests for a volunteer: one to a boy, one to a woman, and one to a boy again, asking him not to do something."
+          model: |
+            To a boy: {w:ijlis}, then {w:min-fadlika}.
+
+            To a woman: {w:udkhuli}, then {w:min-fadliki}.
+
+            To a boy: {w:la-tadkhul}.
+          criteria:
+            - "The request to the woman ends in -i."
+            - "Any please matches the person asked."
+            - "The do-not request starts with la."
+    - id: group
+      title: Call the whole group
+      minutes: 5
+      blocks:
+        - type: choice
+          id: all
+          evidence: independent
+          prompt: "A mixed group is ready to leave the hall. Which word asks all of them to go?"
+          options:
+            - { id: g, text: "{w:idhhabu}", correct: true, feedback: "Yes. The group form ends in -u." }
+            - { id: m, text: "{w:idhhab}", feedback: "This asks one boy or man." }
+            - { id: f, text: "{w:idhhabi}", feedback: "This asks one girl or woman." }
+          unsure: "How many people are asked?"
+          hint: "Think of the ending that goes with many listeners."
+          retry:
+            prompt: "Another one. The same group must now enter the next room. Which word?"
+            options:
+              - { id: g, text: "{w:udkhulu}", correct: true, feedback: "Yes. udkhul with -u added." }
+              - { id: m, text: "{w:udkhul}", feedback: "This asks one boy or man." }
+              - { id: f, text: "{w:udkhuli}", feedback: "This asks one girl or woman." }
+  product: "A request card with three spoken requests, matched to who is asked, and one request to a group."
+  self_check:
+    - "My request to a girl or woman ends in -i."
+    - "My request to a group ends in -u."
+    - "My please forms match the person asked."
+    - "My do-not request uses la."
+  paper: "Write each request on a slip with the person it is for on the back. Turn the slips over and check the person matches the ending."
+checks:
+  a:
+    id: ar-g07.u6.ca
+    title: Check A
+    items:
+      - id: ar-g07.u6.ca.1
+        goal: ar-g07.u6.o1
+        kind: recall
+        rationale: "Recall of the boy form from lesson 21."
+        type: choice
+        prompt: "What ending does a command to one boy or man have in this course?"
+        options:
+          - { id: none, text: "It has no added ending.", correct: true, feedback: "Yes. For example, udkhul." }
+          - { id: i, text: "It takes the ending -i.", feedback: "-i is for one girl or woman." }
+          - { id: u, text: "It takes the ending -u.", feedback: "-u is for a group." }
+        unsure: "Think of the word that asks one boy to enter."
+        hint: "Compare it with the forms for a girl and a group."
+      - id: ar-g07.u6.ca.2
+        goal: ar-g07.u6.o4
+        kind: meaning
+        rationale: "Meaning of la with the verb, from lesson 24."
+        type: choice
+        prompt: "What does {w:la-tadkhuli} mean?"
+        options:
+          - { id: ok, text: "A request to a girl or woman not to enter.", correct: true, feedback: "Yes. La says do not, and -i fits a girl or woman." }
+          - { id: m, text: "A request to a boy or man not to enter.", feedback: "The form for a boy has no -i at the end." }
+          - { id: in, text: "A request to a girl or woman to come in.", feedback: "That is udkhuli. The word la makes it a do not." }
+        unsure: "Read the first word and then the end of the second."
+        hint: "Two parts matter: la and the ending."
+      - id: ar-g07.u6.ca.3
+        goal: ar-g07.u6.o3
+        kind: source
+        show: "q:67:15"
+        rationale: "Uses the English shown with a verse and the group ending, from lesson 23."
+        type: choice
+        prompt: "The English shown has the commands Walk and eat. The Arabic words for them are famshu and wa-kulu. What does their shared ending show?"
+        options:
+          - { id: many, text: "That each command is given to a group.", correct: true, feedback: "Yes. A command to a group ends in -u." }
+          - { id: one, text: "That each command is given to one man.", feedback: "A command to one man has no added ending." }
+          - { id: woman, text: "That each command is given to one woman.", feedback: "A command to one woman ends in -i." }
+        unsure: "What sound do both words end with?"
+        hint: "Match the last sound with the three forms."
+      - id: ar-g07.u6.ca.4
+        goal: ar-g07.u6.o2
+        kind: apply
+        rationale: "Choosing the girl form, from lesson 22."
+        type: choice
+        prompt: "A boy wants to ask a girl to open a box. Which word does he use?"
+        options:
+          - { id: f, text: "{w:iftahi}", correct: true, feedback: "Yes. The girl is asked, so it ends in -i." }
+          - { id: m, text: "{w:iftah}", feedback: "This is the form for a boy or man. The speaker is a boy, but the listener is a girl." }
+          - { id: other, text: "{w:idhhabi}", feedback: "This fits a girl but means go, not open." }
+        unsure: "Who is asked, and what is she asked to do?"
+        hint: "Decide the listener first, then the action."
+      - id: ar-g07.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: the boy form to a group."
+        type: choice
+        prompt: "A coach at a made-up sports hall calls {w:ijlis} to a mixed team. What is the fix?"
+        options:
+          - { id: u, text: "Say {w:ijlisu}, the form that fits a group.", correct: true, feedback: "Yes. The team is a mixed group, so the command ends in -u." }
+          - { id: i, text: "Say {w:ijlisi}, the form that fits the girls.", feedback: "That asks one girl or woman, not a whole team." }
+          - { id: keep, text: "Keep {w:ijlis}, since it names the action clearly.", feedback: "The action is clear, but the form is for one boy, and others may think it is not for them." }
+        unsure: "How many people is the coach speaking to?"
+        hint: "Count the listeners before choosing the ending."
+  b:
+    id: ar-g07.u6.cb
+    title: Check B
+    items:
+      - id: ar-g07.u6.cb.1
+        goal: ar-g07.u6.o3
+        kind: recall
+        rationale: "Recall of the group ending, from lesson 23."
+        type: choice
+        prompt: "What ending does a command to a mixed group take?"
+        options:
+          - { id: u, text: "It takes the ending -u.", correct: true, feedback: "Yes. For example, idhhabu." }
+          - { id: i, text: "It takes the ending -i.", feedback: "-i is for one girl or woman." }
+          - { id: none, text: "It takes no added ending.", feedback: "That is the form for one boy or man." }
+        unsure: "Think of the word that asks many people to go."
+        hint: "Compare the three forms of one verb."
+      - id: ar-g07.u6.cb.2
+        goal: ar-g07.u6.o4
+        kind: meaning
+        rationale: "Meaning of a polite phrase and who it is for, from lesson 24."
+        type: choice
+        prompt: "When would you say {w:law-samahta}?"
+        options:
+          - { id: m, text: "When asking a boy or man politely.", correct: true, feedback: "Yes. It means if you would, to a boy or man." }
+          - { id: f, text: "When asking a girl or woman politely.", feedback: "That is law samahti, ending in -i." }
+          - { id: thanks, text: "When thanking someone who helped.", feedback: "Thank you is shukran. This phrase softens a request." }
+        unsure: "Look at the very end of the second word."
+        hint: "The ending points to the listener."
+      - id: ar-g07.u6.cb.3
+        goal: ar-g07.u6.o2
+        kind: source
+        show: "q:96:1"
+        rationale: "Uses the command named in the English of a verse to choose the form for a girl, from lesson 22."
+        type: choice
+        prompt: "The English shown begins with a command, Read. You want to ask a girl to read a sign. Which word do you use?"
+        options:
+          - { id: f, text: "{w:iqrai}", correct: true, feedback: "Yes. The command to a girl ends in -i." }
+          - { id: m, text: "{w:iqra}", feedback: "This is the command to one boy or man." }
+          - { id: other, text: "{w:uktubi}", feedback: "This fits a girl but means write." }
+        unsure: "The action is reading. Who is asked?"
+        hint: "Find the word for read, then check its ending."
+      - id: ar-g07.u6.cb.4
+        goal: ar-g07.u6.o1
+        kind: apply
+        rationale: "Choosing the boy command, from lesson 21."
+        type: choice
+        prompt: "A librarian wants to ask one boy to look at a shelf. Which word?"
+        options:
+          - { id: m, text: "{w:unzur}", correct: true, feedback: "Yes. It is the command to one boy, with no added ending." }
+          - { id: f, text: "{w:unzuri}", feedback: "This ends in -i, so it asks a girl or woman." }
+          - { id: s, text: "{w:sit-he}", feedback: "This says that he sits. It tells and does not ask, and it is about sitting." }
+        unsure: "Is the word asking or telling, and for whom?"
+        hint: "Find the word that asks and fits one boy."
+      - id: ar-g07.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: the boy form to a girl, in a do-not request."
+        type: choice
+        prompt: "A card for a woman says: {w:la-tadkhul}. What should change?"
+        options:
+          - { id: i, text: "Add -i to the verb, giving {w:la-tadkhuli}.", correct: true, feedback: "Yes. The listener is a woman, so the verb ends in -i." }
+          - { id: drop, text: "Remove la, giving {w:udkhuli}.", feedback: "Without la it asks her to enter, the opposite of the card." }
+          - { id: keep, text: "Keep it, and add {w:min-fadliki}.", feedback: "The please fits her, but the verb still has the form for a boy or man." }
+        unsure: "Which part of the phrase shows who is asked?"
+        hint: "Look at the end of the verb."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

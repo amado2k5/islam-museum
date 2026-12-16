@@ -1,0 +1,140 @@
+id: ar-g07.u8.l30
+unit: ar-g07.u8
+number: 30
+slug: directions-a-walker-can-follow
+title: Directions a walker can follow
+question: What makes directions easy to follow?
+outcome:
+  id: ar-g07.u8.o2
+  can: give directions as short steps in walking order, ending with where the place is
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: step, term: step, plain: "one action in a list of directions, such as turn right" }
+  - { id: order, term: walking order, plain: "the same order in which the walker will do the actions" }
+  - { id: landmark, term: landmark, plain: "a place that is easy to see and helps you know where you are" }
+sources: ["w:thatcher-arabic-grammar", "q:1:6"]
+
+steps:
+  - id: open
+    title: Two sets of directions
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two guides in a made-up town tell a visitor the way to the mosque. The first says to turn left somewhere, and that there is a mosque. The second says: go straight ahead, then turn left, and it is beside the library.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which guide's directions would be easier to follow?"
+        options:
+          - { id: second, text: "The second, since the actions come in order and the end is named.", correct: true, feedback: "Yes. The walker knows what to do first, what to do next and when to stop." }
+          - { id: first, text: "The first, since a shorter answer is quicker to remember.", feedback: "It is short, but it does not say where to turn or how to know you have arrived." }
+          - { id: same, text: "Both, since each of them mentions the mosque and a left turn.", feedback: "Look at what the second one adds: what to do before turning, and what is beside the mosque." }
+        unsure: "Imagine walking. What would you need to know at each moment?"
+        hint: "Ask when to turn, and how to know you have arrived."
+
+  - id: read
+    title: Three habits
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: step
+      - type: gloss
+        term: order
+      - type: gloss
+        term: landmark
+      - type: text
+        text: |
+          Give one step in each line, so the walker can do one thing at a time. Put the lines in walking order, and use {w:thumma} between steps. A walker reads from top to bottom, so the first line is the first thing to do.
+
+          Finish with a landmark. Use a place word, such as beside or behind, and put the noun after it. In this course that noun ends in -i, as in al-maktabati.
+      - type: words
+        title: Steps and places
+        entries: [go-forward, turn-right, turn-left, thumma, it-is-beside]
+      - type: text
+        text: |
+          These commands speak to one boy or man. For a girl or woman, use {w:go-forward-f} and {w:turn-left-f}.
+      - type: more
+        title: Where this comes from
+        text: "Command forms and the -i ending after place words follow Thatcher's Arabic grammar, as this course uses it."
+        source: "w:thatcher-arabic-grammar"
+      - type: example
+        title: A worked example
+        setup: "A boy asks for the mosque. A woman guide answers him in three lines."
+        moves:
+          - { label: First step, text: "{w:go-forward}" }
+          - { label: Next step, text: "{w:thumma}, then the turn: {w:turn-left}." }
+          - { label: Landmark, text: "{w:it-is-beside}" }
+      - type: verse
+        ref: "q:1:6"
+        marks:
+          - words: [1]
+            label: "In the Qur'an: ihdina, show us, guide us. It is a request."
+        teach: "In the Qur'an. The marked word asks for something: show us. The verse says what is to be shown: the straight path. It is not about street directions."
+
+  - id: try
+    title: Sort the habits
+    minutes: 3
+    blocks:
+      - type: sort
+        id: habits
+        evidence: guided
+        prompt: "Does each draft help the walker or leave a gap?"
+        categories:
+          - { id: help, label: Helps the walker }
+          - { id: gap, label: Leaves a gap }
+        items:
+          - { id: order, text: "Lines given in the order the walker will do them.", category: help, feedback: "The walker can act on each line in turn." }
+          - { id: many, text: "Three actions packed into one long line with no break.", category: gap, feedback: "The walker may lose track of which comes first." }
+          - { id: mark, text: "A last line that says the place is beside the library.", category: help, feedback: "The library tells the walker when to stop." }
+          - { id: end, text: "A turn, with no word about where the walk ends.", category: gap, feedback: "The walker cannot tell when to stop looking." }
+        hint: "Imagine walking each one."
+
+  - id: repair
+    title: Mend the order
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A draft says {w:turn-right} first, then {w:go-forward}, although the walker needs to go straight before turning. The words are fine, but the order sends the walker the wrong way. Move the line to match the walk.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On a made-up map, a girl stands at the museum door facing up the street. The market is up the street and then on the right. Beside the market is the library.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which directions guide her to the market step by step?"
+        options:
+          - { id: ok, text: "{w:go-forward-f}, {w:thumma}, {w:turn-right-f}", correct: true, feedback: "Yes. It goes straight first, then turns, and speaks to a girl." }
+          - { id: order, text: "{w:turn-right-f}, {w:thumma}, {w:go-forward-f}", feedback: "Both steps are there, but she would turn before going up the street." }
+          - { id: side, text: "{w:go-forward-f}, {w:thumma}, {w:turn-left-f}", feedback: "The order is right, but yamin is right and shimal is left. Check the side." }
+        reason:
+          prompt: Why is that the best set?
+          options:
+            - { id: walk, text: "The steps follow the walk and the turn matches the map.", correct: true, feedback: "Yes. Both order and side are correct." }
+            - { id: end, text: "It ends with the turn, and a turn should come last.", feedback: "A turn can come anywhere. It comes where the walk needs it." }
+            - { id: short, text: "It has two commands, and two is always enough.", feedback: "Some walks need more steps. The route decides." }
+        unsure: "Walk it with your finger: what comes first?"
+        hint: "Check the order, then check the side."
+        retry:
+          prompt: "Another one. A boy faces up the street. The garden is on the left at the first corner, which is straight ahead. Which directions fit?"
+          options:
+            - { id: ok, text: "{w:go-forward}, {w:thumma}, {w:turn-left}", correct: true, feedback: "Yes. Straight first, then left, to a boy." }
+            - { id: f, text: "{w:go-forward-f}, {w:thumma}, {w:turn-left-f}", feedback: "The route fits, but these forms speak to a girl." }
+            - { id: r, text: "{w:go-forward}, {w:thumma}, {w:turn-right}", feedback: "This turns right. The garden is on the left." }
+
+recall:
+  - { id: ar-g07.u8.l30.r1, q: "Name three habits that make directions easy to follow.", a: "One step in each line, lines in walking order, and a landmark that shows where to stop." }
+  - { id: ar-g07.u8.l30.r2, q: "What does {w:thumma} do between two steps?", a: "It means then, so the walker knows which step comes next." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a made-up street with a door at the bottom, one corner and two places. Write three steps on three slips, one action on each. Shuffle them, then put them back in walking order. Add a fourth slip naming a landmark.

@@ -1,0 +1,145 @@
+id: ar-g07.u1.l4
+unit: ar-g07.u1
+number: 4
+slug: the-mixed-up-name-cards
+title: "The mixed-up name cards"
+question: "Which form fits which person?"
+outcome:
+  id: ar-g07.u1.o4
+  can: choose a present form by asking who is in the action and who hears it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: clue, term: clue, plain: "something you can see or hear that helps you decide" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Cards in a heap
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, verb cards for a game have fallen off their pegs. Karim is sure one card will do for every person. Huda says each person needs the right front, and sometimes an ending. They have a few minutes to decide who is right before the game starts again.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Huda asks: what should you find out first before choosing a card?"
+        options:
+          - { id: who, text: "Who is doing it, and whether that person is speaking or listening.", correct: true, feedback: "Yes. The person decides the form." }
+          - { id: act, text: "Which action it is, and then use one form for every person.", feedback: "The action picks the inner sounds, but the person changes the front and sometimes the ending." }
+          - { id: place, text: "Which place it happens in, since places choose the form.", feedback: "A place does not change these present forms." }
+        unsure: "Think of one action done by two different people. What stays and what changes?"
+        hint: "Ask what differs between I write and he writes."
+
+  - id: read
+    title: Ask three questions
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Ask three questions, in this order. These **clue** questions work for the forms in this unit. A clue is what helps you decide: who speaks, who hears, and who is doing it.
+
+          One: is the speaker in the action? Alone, use **a-**; with others, **na-**. Two: if not, is the listener the one doing it? Then **ta-** for a boy, or **ta-** with **-ina** for a girl. Three: otherwise it is about someone: **ya-** for he, **ta-** for she.
+      - type: gloss
+        term: clue
+      - type: figure
+        asset: ar-g07-u1-person-chart
+      - type: words
+        title: All six for writing
+        entries: [i-write, we-write, you-m-write, you-f-write, write-he, she-writes]
+      - type: text
+        text: |
+          Notice that one spelling serves twice. To one boy, ta- means you. About a girl, ta- means she. The second and third questions keep the two apart.
+
+          Groups of listeners or of people talked about have their own forms, which this unit does not cover.
+
+          When you choose a form, check it by saying who is meant in English. If your English does not match the person you started with, go back to the first question.
+      - type: example
+        title: A worked example
+        setup: "A guide tells a visitor about Samir, who is across the room and writing."
+        moves:
+          - { label: Is the guide in it?, text: "No, the guide is only talking." }
+          - { label: Is Samir the listener?, text: "No, the guide is speaking to the visitor." }
+          - { label: He or she?, text: "Samir is a boy, so ya-: {w:write-he}." }
+      - type: more
+        title: Where this comes from
+        text: "The forms restate the printed table of present verbs in Thatcher's grammar (1911)."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Speaker, listener or neither?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: "Sort each line by the role of the person doing the action. The words before the colon tell you the situation."
+        categories:
+          - { id: speaker, label: The speaker is in it }
+          - { id: listener, label: Said to the one doing it }
+          - { id: about, label: Told about someone else }
+        items:
+          - { id: a, text: "Noor says of herself and Adam: {w:we-go}", category: speaker, feedback: "na- includes the speaker." }
+          - { id: b, text: "A guide says to Huda: {w:you-f-go}", category: listener, feedback: "It is said to her, and ta- with -ina fits a girl." }
+          - { id: c, text: "Omar tells a guide about Karim: {w:write-he}", category: about, feedback: "ya- tells about a he." }
+          - { id: d, text: "A guide says to Adam: {w:you-m-go}", category: listener, feedback: "It is said to him. The same spelling could mean she in another situation." }
+          - { id: e, text: "Layla says of herself only: {w:i-write}", category: speaker, feedback: "a- is the speaker alone." }
+          - { id: f, text: "Karim tells a guide about Noor: {w:she-goes}", category: about, feedback: "Noor is not the listener, so this is she goes." }
+        after: "Lines d and f show why the situation matters as much as the spelling."
+        hint: "Find out who is speaking and who is listening in each line."
+
+  - id: repair
+    title: Fix Karim's card
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Karim holds up {w:write-he} for every person. Show him which question he skipped. He knows the action and the card is well spelled, but the person on it does not match the person he means. A listener would picture someone else.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "Karim means: I am writing. Which card should he hold up?"
+        options:
+          - { id: i, text: "{w:i-write}", correct: true, feedback: "Yes. The speaker is alone in the action: a-." }
+          - { id: we, text: "{w:we-write}", feedback: "This adds other writers. Karim spoke only of himself." }
+          - { id: he, text: "{w:write-he}", feedback: "This tells about a he who is not the speaker." }
+        unsure: "Is Karim talking about himself?"
+        hint: "Start with the first question."
+
+  - id: transfer
+    title: A new hall
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a museum hall, a teacher turns to Layla, a girl, and says: you are sitting. Layla answers about herself only: I am going. Which verb does Layla use?"
+        options:
+          - { id: i, text: "{w:i-go}", correct: true, feedback: "Yes. Layla is now the speaker and is alone in the action." }
+          - { id: you, text: "{w:you-f-go}", feedback: "This is what someone would say to Layla. She is the one speaking." }
+          - { id: she, text: "{w:she-goes}", feedback: "This is what someone would say about her to another person." }
+        reason:
+          prompt: Why does that verb fit?
+          options:
+            - { id: me, text: "She speaks of herself, so the front is a-.", correct: true, feedback: "Yes. The roles change when the reply comes." }
+            - { id: girl, text: "She is a girl, so the word needs -ina.", feedback: "-ina belongs to a girl being spoken to, not to a girl speaking of herself." }
+            - { id: copy, text: "She copies the person and form the teacher used.", feedback: "A reply often changes the person. Ask who is speaking now." }
+        unsure: "Who is speaking in the reply?"
+        hint: "Look at who says the second sentence."
+        retry:
+          prompt: "Another one. The teacher then tells a second teacher about Layla: she is going. Which verb?"
+          options:
+            - { id: she, text: "{w:she-goes}", correct: true, feedback: "Yes. Layla is now talked about, so the word means she goes." }
+            - { id: you, text: "{w:you-f-go}", feedback: "This would be said to Layla. The teacher is talking to a second teacher." }
+            - { id: we, text: "{w:we-go}", feedback: "This includes the speaker. The teacher is not going." }
+
+recall:
+  - { id: ar-g07.u1.l4.r1, q: "What three questions help you choose a present form?", a: "Is the speaker in the action? If not, is the listener the one doing it? If not, is it about a he or a she?" }
+  - { id: ar-g07.u1.l4.r2, q: "How do you tell a girl: you are writing?", a: "{w:you-f-write}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Write six slips: I, we, you (boy), you (girl), he, she. Copy the matching writing verb on the back of each: {w:i-write}, {w:we-write}, {w:you-m-write}, {w:you-f-write}, {w:write-he}, {w:she-writes}. Turn a slip over, say the form, then check.

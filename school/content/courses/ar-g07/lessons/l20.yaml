@@ -1,0 +1,156 @@
+id: ar-g07.u5.l20
+unit: ar-g07.u5
+number: 20
+slug: six-spots-on-the-town-plan
+title: Six spots on the town plan
+question: Can you place things from a description?
+outcome:
+  id: ar-g07.u5.o4
+  can: place things on a plan from short Arabic phrases and say what the words leave open
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: clue, term: clue, plain: "a fact you are given that helps you decide" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A plan with numbers
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: ar-g07-u5-town-spots
+      - type: words
+        title: Words you will use
+        entries: [amama, khalfa, bayna, bijanibi]
+      - type: story
+        text: |
+          A made-up town plan has six numbered spots. The mosque and school doors face the bottom of the page. A note says a bench is {w:amama-masjid}.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which spot do you guess the bench goes on?
+        options:
+          - { id: s3, text: "Spot 3, below the mosque.", correct: true, feedback: "Yes. amama is in front, and the mosque door faces the bottom." }
+          - { id: s2, text: "Spot 2, above the mosque.", feedback: "Spot 2 is opposite the door, so it is behind the mosque." }
+          - { id: s5, text: "Spot 5, below the school.", feedback: "Spot 5 is in front of a building, but it is the school, not the mosque." }
+        unsure: "Find the named building first, then its door."
+        hint: "Two things matter: which building, and which side."
+
+  - id: read
+    title: Three checks
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Read a phrase in three checks. First, the place word: where compared with what? Second, the name after it: which building or place? Third, the side or spot on the plan.
+
+          Keep apart what you were told and what you worked out. The note tells you the place word and the name. The plan shows where the doors are. You work out the spot from both.
+
+          For example, a note may say beside the library. That does not say which side of the library. On this plan there is only one numbered spot next to it, so you can choose it. On another plan there might be two, and then the words alone would not settle it.
+
+          A clue can also leave something open. If a plan does not show a door, you cannot tell its front. Say so, and ask someone who can show you, such as a helper at a desk. That is better than guessing.
+      - type: gloss
+        term: clue
+      - type: example
+        title: A worked example
+        setup: "A note says a lamp is {w:khalfa-madrasa}."
+        moves:
+          - { label: Place word, text: "{w:khalfa}: behind." }
+          - { label: Name, text: "The school." }
+          - { label: Spot, text: "The school door faces the bottom, so behind is above. That is spot 4." }
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar of written Arabic explains that a noun after a place word takes the -i ending. In these phrases you can see it on each name."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Place two more
+    minutes: 3
+    blocks:
+      - type: case
+        id: stall
+        evidence: guided
+        prompt: "A note says a flower stall is {w:bayna-mathaf-suq}. Choose what you do."
+        branches:
+          - id: one
+            label: Put it on spot 1.
+            outcome: "Spot 1 has the museum on one side and the market on the other. This fits bayna, between, with both places named."
+          - id: museum
+            label: Put it right next to the museum, off the numbered spots.
+            outcome: "That uses only one of the two names. It would answer beside the museum. Read the phrase again and look for the second place."
+          - id: two
+            label: Put it on spot 2, above the mosque.
+            outcome: "Spot 2 is behind the mosque. The note names the museum and the market, so look for the space between those two."
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: "Match each phrase to its spot."
+        categories:
+          - { id: s2, label: Spot 2 }
+          - { id: s6, label: Spot 6 }
+        items:
+          - { id: her, text: "{w:it-f-behind}", category: s2, feedback: "It says behind the mosque. The door faces down, so behind is above." }
+          - { id: lib, text: "{w:bijanib-maktaba}", category: s6, feedback: "Beside the library." }
+          - { id: him, text: "{w:it-is-beside}", category: s6, feedback: "It says beside the library." }
+        hint: "Read the place word, then the name."
+
+  - id: repair
+    title: Swapped front and back
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The most common slip in this unit is swapping amama and khalfa. A spot can look right because it is near the building. Check the door before you settle it.
+
+          Then say the sentence back in English: it is behind the mosque. If the spot you chose does not match those words, move it.
+      - type: choice
+        id: slip
+        evidence: guided
+        prompt: "A pupil put a lamp on spot 3 for {w:khalfa}, behind the mosque. How can the pupil check it?"
+        options:
+          - { id: door, text: "Find the mosque door and go to the other side: spot 2.", correct: true, feedback: "Yes. The door faces down, so behind is up, at spot 2." }
+          - { id: near, text: "Keep spot 3, since it is the closest spot to the mosque.", feedback: "Both spot 2 and spot 3 are near. Nearness does not tell front from back." }
+          - { id: front, text: "Keep spot 3, since behind is where the door faces.", feedback: "The door faces the front. Behind is the opposite side." }
+        unsure: "Which way does the door face? What is opposite?"
+        hint: "Start from the door."
+
+  - id: transfer
+    title: A new plan
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On another made-up plan, a school has its door on the right. A gate is to the left of the school. A tree is to the right of it. A bench is below it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A note says an object is {w:khalfa-madrasa}. Which is it?"
+        options:
+          - { id: gate, text: "The gate", correct: true, feedback: "Yes. The door is on the right, so behind is the left side." }
+          - { id: tree, text: "The tree", feedback: "The tree is on the door side, so it is in front of the school." }
+          - { id: bench, text: "The bench", feedback: "The bench is at a side of the school, since the door faces right." }
+        reason:
+          prompt: What settles it?
+          options:
+            - { id: door, text: "The door faces right, so behind is the left side.", correct: true, feedback: "Yes. The door sets front and back." }
+            - { id: page, text: "Behind is always the top of a page, so look above.", feedback: "The top counts only when the door faces down." }
+            - { id: name, text: "The school is named first, so its left is the front.", feedback: "Naming a place does not say which side is its front." }
+        unsure: "Where is the door on this plan?"
+        hint: "Find the door, then the opposite side."
+        retry:
+          prompt: "Another one. A mosque has its door at the top. A well is above it, a gate is below it and a cart is to the left. Which is {w:amama-masjid}?"
+          options:
+            - { id: well, text: "The well", correct: true, feedback: "Yes. The door faces up, so in front is above." }
+            - { id: gate, text: "The gate", feedback: "Below is opposite the door, so it is behind the mosque." }
+            - { id: cart, text: "The cart", feedback: "The cart is at a side of the mosque." }
+
+recall:
+  - { id: ar-g07.u5.l20.r1, q: "What are the three checks for a place phrase?", a: "The place word, the name after it, and the side or spot on the plan." }
+  - { id: ar-g07.u5.l20.r2, q: "What should you do if a plan does not show a door?", a: "Say that front and back are open, and ask someone who can show you instead of guessing." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a plan with a mosque, a school, a library, a museum and a market. Give the mosque and school a door. Draw six numbered spots. Write {w:amama-masjid}, {w:khalfa-madrasa}, {w:bijanib-maktaba} and {w:bayna-mathaf-suq} on slips, then lay each slip on its spot.

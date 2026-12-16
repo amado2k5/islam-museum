@@ -1,0 +1,135 @@
+id: ar-g07.u6.l21
+unit: ar-g07.u6
+number: 21
+slug: asking-one-boy-in-the-reading-room
+title: A quiet word in the reading room
+question: How do I ask one person to do something?
+outcome:
+  id: ar-g07.u6.o1
+  can: choose the command form that asks one boy or man to do something
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: command, term: command, plain: "a word that asks or tells someone to do something" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up library, Sami is helping a new boy find his way around the reading room. He wants to ask the boy to do things: to come in, to sit, to look. In English he would just say "enter", "sit" or "look". In Arabic the word also shows who is being asked.
+      - type: words
+        title: Telling and asking
+        entries: [you-m-write, uktub]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Both words are about writing and about one boy. One says what he does, the other asks him to do it. What do you notice about the asking word?"
+        options:
+          - { id: short, text: "It has no ta- at the front and no -u at the end.", correct: true, feedback: "Yes. Compare taktubu with uktub: the front is different and the last -u is gone." }
+          - { id: same, text: "It is the same word, said in a stronger voice.", feedback: "The two spellings differ. Read them letter by letter, at the start and at the end." }
+          - { id: longer, text: "It keeps the whole word and adds an ending.", feedback: "Count the letters of each. The asking word is the shorter one." }
+        unsure: "Write the two words one under the other. What is at the start and end of each?"
+        hint: "Compare the first letters, then the last letters."
+
+  - id: read
+    title: Asking one boy or man
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: command
+      - type: text
+        text: |
+          A **command** is the form you use to ask someone to do something. It can be polite or sharp; your voice and your words make the difference.
+
+          To one boy or man, the command in this course has no added ending. It stops at the last sound of the verb itself: {w:udkhul}, {w:ijlis}, {w:unzur}.
+
+          If you are asking a girl, a woman or a group, the form is different. Other lessons in this unit show those.
+
+          Before you choose a word, ask two quick questions. First, am I asking or only telling? Second, who am I asking? A command answers both: it asks, and here it is for one boy or man.
+      - type: words
+        title: Commands to one boy
+        entries: [udkhul, ijlis, unzur, iftah, iqra]
+      - type: example
+        title: A worked example
+        setup: "Sami wants to ask the new boy to read."
+        moves:
+          - { label: Who is asked, text: "One boy, so choose the boy form." }
+          - { label: Find the verb, text: "The action is reading." }
+          - { label: Say it, text: "{w:iqra}. It is a command, with no added ending." }
+      - type: more
+        title: Where this comes from
+        text: "The command pattern is described in Thatcher's grammar. The forms here are built from that pattern. No Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Telling or asking?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: telling-asking
+        evidence: guided
+        prompt: "Which words ask one boy to do something, and which say what someone does?"
+        categories:
+          - { id: ask, label: A command to one boy }
+          - { id: tell, label: Says what someone does }
+        items:
+          - { id: a, text: "{w:unzur}", category: ask, feedback: "It is a command: look. It has no ta- or ya- in front." }
+          - { id: b, text: "{w:sit-he}", category: tell, feedback: "It begins with ya-: he sits. It tells about him." }
+          - { id: c, text: "{w:ijlis}", category: ask, feedback: "It asks a boy to sit." }
+          - { id: d, text: "{w:you-m-go}", category: tell, feedback: "It begins with ta- and ends with -u: you go. It states, it does not ask." }
+          - { id: e, text: "{w:idhhab}", category: ask, feedback: "It asks a boy to go." }
+        hint: "Look at the front. A ya- or ta- in front with -u at the end tells what someone does."
+
+  - id: repair
+    title: Fix a slip
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sami could say {w:you-m-go} when he means "go!". The boy would hear a statement about going, not a request. The fix is to use the command: {w:idhhab}.
+
+          A command is not rude by itself. Adding polite words helps, and a later lesson shows how.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up museum, a guide hands a boy a paper and a pencil. She wants to ask him to write his answer on the sheet.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which word asks the boy to write?"
+        options:
+          - { id: cmd, text: "{w:uktub}", correct: true, feedback: "Yes. It is the command to one boy, with no added ending." }
+          - { id: now, text: "{w:you-m-write}", feedback: "This says that you write. It states what happens and does not ask." }
+          - { id: girl, text: "{w:uktubi}", feedback: "This is a command, but it has the ending -i, which is for a girl or woman." }
+        reason:
+          prompt: Why does that word fit?
+          options:
+            - { id: boy, text: "It is a command and it has no ending for a girl or a group.", correct: true, feedback: "Yes. It asks, and it fits the person asked." }
+            - { id: guide, text: "The guide is a woman, so the word follows the person who speaks.", feedback: "The form follows the person who is asked, not the speaker." }
+            - { id: short, text: "It is the shortest of the three, and Arabic requests are short.", feedback: "Length alone proves nothing. Check what the word does and whom it is for." }
+        unsure: "Ask two things: is it asking or telling, and who is asked?"
+        hint: "Look at the front and the end of each word."
+        retry:
+          prompt: "Another one. A librarian wants to ask a man to open a box. Which word?"
+          options:
+            - { id: cmd, text: "{w:iftah}", correct: true, feedback: "Yes. It is the command to one boy or man." }
+            - { id: girl, text: "{w:iftahi}", feedback: "The ending -i is the form for a girl or woman." }
+            - { id: other, text: "{w:udkhul}", feedback: "This is a command to a man, but it means enter, not open." }
+
+recall:
+  - { id: ar-g07.u6.l21.r1, q: "What ending does a command to one boy or man have in this course?", a: "No added ending. For example, udkhul, enter." }
+  - { id: ar-g07.u6.l21.r2, q: "Which word asks a boy to sit?", a: "{w:ijlis}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a paper in two. Head one side "Telling" and the other "Asking". Under Telling write taktubu, you write. Under Asking write uktub, write! Draw a box round the first letters of each, and cross the place where the -u has gone. Then add idhhab under Asking.

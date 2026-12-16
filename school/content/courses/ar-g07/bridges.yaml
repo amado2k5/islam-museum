@@ -1,0 +1,90 @@
+intro: "Four short cards for anyone who would like a quick reminder. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked."
+cards:
+  - id: ar-g07.bridge.right
+    title: "Right to left"
+    minutes: 2
+    idea: "Arabic is written from **right to left**. The Latin letters under a word are only a guide to its sound."
+    question:
+      id: right
+      prompt: "Where does a line of Arabic start?"
+      options:
+        - id: right
+          text: "On the right side."
+          correct: true
+          feedback: "Yes. Arabic is read from right to left."
+        - id: left
+          text: "On the left side."
+          feedback: "That is how English is read."
+        - id: middle
+          text: "In the middle of the line."
+          feedback: "A line starts at one end, the right."
+      unsure: "Which side does Arabic begin on?"
+      hint: "Think about the direction of reading."
+    example: "{w:al-mathaf}"
+    used_in: "Every unit."
+  - id: ar-g07.bridge.article
+    title: "The word for the"
+    minutes: 2
+    idea: "**al-** at the start means **the**. Before some letters its l is not said, and the next letter is doubled."
+    question:
+      id: article
+      prompt: "What does al- add to a word?"
+      options:
+        - id: the
+          text: "The meaning the."
+          correct: true
+          feedback: "Yes. It makes the noun definite."
+        - id: plural
+          text: "The meaning many."
+          feedback: "Plurals are made another way."
+        - id: verb
+          text: "It makes a verb."
+          feedback: "al- goes on nouns, not on verbs."
+      unsure: "Compare a word with and without it."
+      hint: "Ask what changes in the meaning."
+    example: "{w:mathaf} is a museum; {w:al-mathaf} is the museum."
+    used_in: "Units 4 to 8."
+  - id: ar-g07.bridge.gender
+    title: "Words for he and she"
+    minutes: 2
+    idea: "Arabic nouns and verbs have a **masculine** or a **feminine** form. Many feminine words end in **-atun**."
+    question:
+      id: gender
+      prompt: "Which word is most likely feminine?"
+      options:
+        - id: f
+          text: "A word ending in -atun."
+          correct: true
+          feedback: "Yes. That ending often marks a feminine word."
+        - id: m
+          text: "A word ending in -un with no t."
+          feedback: "That is often masculine."
+        - id: long
+          text: "Any long word."
+          feedback: "Length does not tell."
+      unsure: "Look at the end of the word."
+      hint: "Which ending is added for a girl?"
+    example: "{w:talib} and {w:taliba}."
+    used_in: "Units 1 to 3 and 6."
+  - id: ar-g07.bridge.verb
+    title: "A verb has its doer"
+    minutes: 2
+    idea: "An Arabic verb often shows **who** acts inside the word, at its beginning or its end."
+    question:
+      id: verb
+      prompt: "Where can an Arabic verb show who acts?"
+      options:
+        - id: inside
+          text: "At its beginning or its end."
+          correct: true
+          feedback: "Yes. You will learn which parts."
+        - id: never
+          text: "Nowhere; a separate word is always needed."
+          feedback: "Often the verb alone tells."
+        - id: order
+          text: "Only by the order of the words."
+          feedback: "The word itself carries it."
+      unsure: "Look at the word parts."
+      hint: "Compare two forms of one verb."
+    example: "{w:i-write} and {w:we-write}."
+    used_in: "Units 1 to 3."

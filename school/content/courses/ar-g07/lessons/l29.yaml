@@ -1,0 +1,143 @@
+id: ar-g07.u8.l29
+unit: ar-g07.u8
+number: 29
+slug: hello-and-thanks-at-the-desk
+title: Hello and thanks at the desk
+question: How does a dialogue begin and end?
+outcome:
+  id: ar-g07.u8.o1
+  can: open and close a short dialogue with a greeting, its answer, thanks and a reply
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: dialogue, term: dialogue, plain: "a talk written out, with a new line each time the speaker changes" }
+  - { id: greeting, term: greeting, plain: "the words that start a talk kindly, such as hello" }
+  - { id: reply, term: reply, plain: "what the other person says back" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: A visitor comes in
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up museum, a visitor walks up to the front desk. A guide, a grown man, sits there. The visitor wants to know where something is.
+
+          The visitor could start with the question at once. Or the visitor could first say something else.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What would you expect in the first line of a polite talk at a desk?"
+        options:
+          - { id: greet, text: "A greeting, so the guide knows a talk is starting.", correct: true, feedback: "Yes. A greeting opens the talk, and the question can come after it." }
+          - { id: thanks, text: "A thank you, so the guide knows the visitor is polite.", feedback: "Thanks answers help that has been given. Nothing has been given yet." }
+          - { id: route, text: "A direction, so the guide knows which way to look.", feedback: "Directions are what the guide gives. The visitor is the one asking." }
+        unsure: "Think about how a talk at a desk usually starts, before any question."
+        hint: "Ask what has happened between them so far."
+
+  - id: read
+    title: Two ends of a talk
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: dialogue
+      - type: gloss
+        term: greeting
+      - type: text
+        text: |
+          A dialogue has a start, a middle and an end. At the start one speaker greets and the other answers. In the middle there is a question and help. At the end come thanks and an answer to the thanks.
+      - type: words
+        title: Lines for the start and the end
+        entries: [salam, u8-wa-alaykum, marhaban, shukran, afwan]
+      - type: gloss
+        term: reply
+      - type: text
+        text: |
+          The first greeting is a fixed phrase: keep it as it is written. Its reply turns it round. The guide may also add {w:marhaban}.
+
+          A question can open politely too. To a boy or man, say {w:law-samahta}. To a girl or woman, say {w:law-samahti}.
+      - type: more
+        title: Where this comes from
+        text: "The greeting and its answer are checked against Thatcher's Arabic grammar."
+        source: "w:thatcher-arabic-grammar"
+      - type: figure
+        asset: ar-g07-u8-dialogue-shape
+      - type: example
+        title: A worked example
+        setup: "A girl asks a man at the desk where the market is."
+        moves:
+          - { label: Start, text: "{w:salam} is answered by {w:u8-wa-alaykum}." }
+          - { label: Ask, text: "She speaks to a man, so she opens with {w:law-samahta}, then asks {w:ayna-suq}" }
+          - { label: End, text: "After the directions she says {w:shukran}, and he answers {w:afwan}." }
+      - type: safety
+        title: Asking the way in real life
+        text: "If you are lost, ask a member of staff or stay with a trusted adult. Do not go anywhere with a stranger. If anyone makes you feel unsafe, tell a trusted adult straight away."
+
+  - id: try
+    title: Put the lines in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: lines
+        evidence: guided
+        prompt: "Put these lines of a talk in order, from start to end."
+        items:
+          - { id: hello, text: "{w:salam}" }
+          - { id: back, text: "{w:u8-wa-alaykum}" }
+          - { id: ask, text: "{w:ayna-mathaf}" }
+          - { id: help, text: "{w:go-forward}" }
+          - { id: thanks, text: "{w:shukran}" }
+          - { id: welcome, text: "{w:afwan}" }
+        orders:
+          - [hello, back, ask, help, thanks, welcome]
+        why: "The greeting is answered, then the question gets help, then the help gets thanks and the thanks get an answer."
+        hint: "For each line, ask which other line it answers."
+
+  - id: repair
+    title: A talk that stops short
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          One draft ends with the guide saying {w:go-forward}. The visitor says nothing. A reader cannot tell if the talk is over. Add two short lines: the visitor thanks the guide with {w:shukran}, and the guide answers {w:afwan}.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up library, a boy has just been told the way by the woman at the desk. He is ready to leave.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which pair of lines closes this talk: the boy first, then the woman?"
+        options:
+          - { id: close, text: "{w:shukran}, then {w:afwan}", correct: true, feedback: "Yes. He thanks her for the help, and she answers the thanks." }
+          - { id: open, text: "{w:salam}, then {w:u8-wa-alaykum}", feedback: "This pair is a greeting and its answer. It suits the start of this talk." }
+          - { id: swap, text: "{w:afwan}, then {w:shukran}", feedback: "Both words belong near the end, but the boy received the help, so he thanks first." }
+        reason:
+          prompt: Why does that pair fit here?
+          options:
+            - { id: help, text: "Help has been given, so the thanks come first and are answered.", correct: true, feedback: "Yes. The place in the talk decides the lines." }
+            - { id: long, text: "A talk ought to finish with the longest pair of phrases.", feedback: "Length does not decide it. What just happened does." }
+            - { id: woman, text: "The speaker at the desk is a woman, so these words are needed.", feedback: "These words do not change for her. The moment in the talk decides them." }
+        unsure: "What has just happened to the boy?"
+        hint: "Ask where in the talk they are: start, middle or end."
+        retry:
+          prompt: "Another one. A woman guide is asked by a man for the way. He wants to open his question politely. Which words does he use to her?"
+          options:
+            - { id: f, text: "{w:law-samahti}", correct: true, feedback: "Yes. He speaks to a woman, so he uses the form that ends in -ti." }
+            - { id: m, text: "{w:law-samahta}", feedback: "This form speaks to a boy or man. He is speaking to a woman." }
+            - { id: end, text: "{w:afwan}", feedback: "This word can answer thanks or excuse, but it is not the if-you-would phrase asked about here." }
+
+recall:
+  - { id: ar-g07.u8.l29.r1, q: "What comes at the start and at the end of a polite dialogue?", a: "A greeting and its answer at the start; thanks and an answer to the thanks at the end." }
+  - { id: ar-g07.u8.l29.r2, q: "How do you say if you would to a man, and to a woman?", a: "{w:law-samahta} to a man and {w:law-samahti} to a woman." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three strips. Label them Start, Middle and End. In the top strip write a greeting and its answer in Latin letters. In the bottom strip write thanks and the answer to them. Leave the middle for a question about a made-up place. Read your top and bottom strips aloud.

@@ -1,0 +1,244 @@
+id: ar-g07.u2
+number: 2
+slug: unit-2
+title: Groups
+question: How does a verb change for a group?
+intro: |
+  A museum guide speaks to groups and talks about them. In this unit you learn how a present verb shows a group you are speaking to, a group with boys or men, and a group of only women or girls. You also meet the past ending for a group with males.
+lessons: [ar-g07.u2.l5, ar-g07.u2.l6, ar-g07.u2.l7, ar-g07.u2.l8]
+likely_error: "Using the men's plural for a group of women."
+repair: "Ask who is in the group. If you talk about females only, use ya- and -na. A group with males takes -una."
+summary_points:
+  - "Speaking to a group, a present verb begins with ta- and ends with -una."
+  - "Talking about a group with males, it begins with ya- and ends with -una. In the past it ends in -u."
+  - "Talking about a group of females, a present verb begins with ya- and ends with -na."
+  - "Ask two questions: am I speaking to them or about them, and who is in the group?"
+key_visual: ar-g07-u2-three-group-forms
+handout:
+  title: A group card
+  task: |
+    Fold a sheet into three. Head the parts "To a group", "About males or mixed" and "About females". In each, write one verb from this unit in Latin letters and circle its beginning and ending. Add the past verb {w:dhahabu} under the middle part.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g07.u2.inv
+  title: The visit log
+  minutes: 20
+  brief: "Three groups visit a made-up museum. Read a short log, work out which verb fits each line, and write your own log card."
+  steps:
+    - id: log
+      title: Read the log
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The log has two kinds of line. In some, a guide speaks to the visitors in front of her. In others, she tells a colleague about a group that has boys or men in it.
+        - type: sort
+          id: to-about
+          evidence: guided
+          prompt: "Which verbs speak to a group, and which talk about one?"
+          categories:
+            - { id: to, label: Speaking to them }
+            - { id: about, label: Talking about them }
+          items:
+            - { id: a, text: "{w:you-p-write}", category: to, feedback: "ta- and -una." }
+            - { id: b, text: "{w:they-go}", category: about, feedback: "ya- and -una." }
+            - { id: c, text: "{w:you-p-go}", category: to, feedback: "ta- and -una." }
+            - { id: d, text: "{w:they-enter}", category: about, feedback: "ya- and -una." }
+          hint: "Look at the first two letters of each spelling."
+    - id: past
+      title: Then and now
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A log also records what already happened. For a group with males, a past verb ends in -u.
+        - type: choice
+          id: yesterday
+          evidence: guided
+          prompt: "A line says that some boys and men wrote yesterday. Which verb fits?"
+          options:
+            - { id: ok, text: "{w:katabu}", correct: true, feedback: "Yes. It is past and ends in -u." }
+            - { id: now, text: "{w:they-write}", feedback: "This is about now." }
+            - { id: she, text: "{w:katabat}", feedback: "This is she wrote, one female." }
+          unsure: "Think about when it happened and how many."
+          hint: "Check the time, then the group."
+    - id: draft
+      title: Write two log lines
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: lines
+          prompt: "Write one line that speaks to a mixed group with go, and one that talks about a group of boys going."
+          model: |
+            {w:you-p-go}
+
+            {w:they-go}
+          criteria:
+            - "The line that speaks to them begins with ta- and ends with -una."
+            - "The line about them begins with ya- and ends with -una."
+            - "Each line says who is meant."
+    - id: women
+      title: Add the women
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A group of only women arrives. Talking about them, a present verb begins with ya- and ends with -na.
+        - type: choice
+          id: log-women
+          evidence: independent
+          prompt: "Your new line: the women are entering. Which verb do you write?"
+          options:
+            - { id: ok, text: "{w:theyf-enter}", correct: true, feedback: "Yes. ya- and -na." }
+            - { id: males, text: "{w:they-enter}", feedback: "This says the group has males." }
+            - { id: past, text: "{w:dakhalu}", feedback: "This is past, for a group with males." }
+          unsure: "Who is in this group, and is it now?"
+          hint: "Check the ending first."
+          retry:
+            prompt: "Another one. The line says: the girls are sitting."
+            options:
+              - { id: ok, text: "{w:theyf-sit}", correct: true, feedback: "Yes. ya- and -na." }
+              - { id: males, text: "{w:they-sit}", feedback: "This ends in -una, for a group with males." }
+              - { id: one, text: "{w:she-sits}", feedback: "This is one female." }
+  product: "A log card of three lines in Latin letters: one to a group, one about boys or men, one about women or girls, each with its meaning."
+  self_check:
+    - "My line to the group begins with ta- and ends with -una."
+    - "My line about males begins with ya- and ends with -una."
+    - "My line about females begins with ya- and ends with -na."
+  paper: "Copy the three lines onto a card with the meaning beside each, and underline each ending."
+checks:
+  a:
+    id: ar-g07.u2.ca
+    title: Check A
+    items:
+      - id: ar-g07.u2.ca.1
+        goal: ar-g07.u2.o2
+        kind: recall
+        rationale: "Recall of the past ending for a group with males, from lesson 6."
+        type: choice
+        prompt: "What ending does a past verb take for a group of boys or men?"
+        options:
+          - { id: u, text: "It ends in -u.", correct: true, feedback: "Yes. For example, they wrote." }
+          - { id: at, text: "It ends in -at.", feedback: "This is the ending for she." }
+          - { id: none, text: "It has no added ending.", feedback: "That is the past form for he." }
+        unsure: "Think of the past form of write for one man, then for several."
+        hint: "Ask which ending is added for more than one male."
+      - id: ar-g07.u2.ca.2
+        goal: ar-g07.u2.o3
+        kind: meaning
+        rationale: "Meaning of the -na ending, from lesson 7."
+        type: choice
+        prompt: "What does {w:theyf-write} tell you about the writers?"
+        options:
+          - { id: f, text: "They are a group of females, talked about.", correct: true, feedback: "Yes. ya- with -na." }
+          - { id: m, text: "They are a group with males, talked about.", feedback: "That form ends in -una." }
+          - { id: one, text: "It is one female, spoken to directly.", feedback: "The beginning is ya-, and this is a form for several." }
+        unsure: "Check the beginning, then the letters just before the end."
+        hint: "Ask what the ending says about who is in the group."
+      - id: ar-g07.u2.ca.3
+        goal: ar-g07.u2.o1
+        kind: source
+        show: "q:67:15"
+        rationale: "Reading the ending of a command in the verse, from lesson 5. It does not ask what the verse teaches."
+        type: choice
+        prompt: "In this verse, the word for so walk is said famshu. What does its ending -u show?"
+        options:
+          - { id: many, text: "The command is said to more than one person.", correct: true, feedback: "Yes. A command to a group ends in -u." }
+          - { id: one, text: "The command is said to one boy or man.", feedback: "A command to one boy has no added ending." }
+          - { id: girl, text: "The command is said to one girl or woman.", feedback: "A command to one girl ends in -i." }
+        unsure: "Compare the three command endings: none, -i and -u."
+        hint: "Ask which ending goes with many listeners."
+      - id: ar-g07.u2.ca.4
+        goal: ar-g07.u2.o4
+        kind: apply
+        rationale: "Applying the two questions from lesson 8."
+        type: sort
+        prompt: "Match each verb to the group it fits."
+        categories:
+          - { id: to, label: Spoken to a group }
+          - { id: males, label: About a group with males }
+          - { id: females, label: About females only }
+        items:
+          - { id: a, text: "{w:you-p-write}", category: to, feedback: "ta- and -una." }
+          - { id: b, text: "{w:they-sit}", category: males, feedback: "ya- and -una." }
+          - { id: c, text: "{w:theyf-go}", category: females, feedback: "ya- and -na." }
+        hint: "Check the beginning first, then the ending."
+      - id: ar-g07.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: the men's plural used for women."
+        type: choice
+        prompt: "A pupil describes a club of women who are going to the market and writes {w:they-go}. What should change?"
+        options:
+          - { id: ok, text: "Use {w:theyf-go}, as the group is all women.", correct: true, feedback: "Yes. Females only take -na." }
+          - { id: you, text: "Use {w:you-p-go}, as there are several women.", feedback: "That speaks to a group. The pupil is talking about the women." }
+          - { id: keep, text: "Keep it, since the women are more than one.", feedback: "Number is not the only thing. That ending says males are in the group." }
+        unsure: "Who is in the club, and is the pupil talking to them or about them?"
+        hint: "Ask who is in the group."
+  b:
+    id: ar-g07.u2.cb
+    title: Check B
+    items:
+      - id: ar-g07.u2.cb.1
+        goal: ar-g07.u2.o3
+        kind: recall
+        rationale: "Recall of the female group form, from lesson 7."
+        type: choice
+        prompt: "A present verb tells about a group of only girls. How does it begin and end?"
+        options:
+          - { id: na, text: "It begins with ya- and ends with -na.", correct: true, feedback: "Yes." }
+          - { id: una, text: "It begins with ya- and ends with -una.", feedback: "This is for a group with males." }
+          - { id: ta, text: "It begins with ta- and ends with -una.", feedback: "This speaks to a group." }
+        unsure: "Think about whether girls are spoken to or about."
+        hint: "Ask two things: how it starts and whether there is a u before the n."
+      - id: ar-g07.u2.cb.2
+        goal: ar-g07.u2.o2
+        kind: meaning
+        rationale: "Meaning of the past plural, from lesson 6."
+        type: choice
+        prompt: "What does {w:dakhalu} mean?"
+        options:
+          - { id: past, text: "They entered, a group with males.", correct: true, feedback: "Yes. Past, with -u." }
+          - { id: now, text: "They are entering, a group with males.", feedback: "The present form has ya- and -una." }
+          - { id: one, text: "He entered, one person by himself.", feedback: "The form for he has no added -u." }
+        unsure: "Look at the ending and ask how many."
+        hint: "Is there a ya- at the front?"
+      - id: ar-g07.u2.cb.3
+        goal: ar-g07.u2.o1
+        kind: source
+        show: "q:67:15"
+        rationale: "Reading a second command in the verse, from lesson 5."
+        type: choice
+        prompt: "The English says and eat of His providence. In the Arabic this command is said wa-kulu. To whom is it said?"
+        options:
+          - { id: many, text: "To more than one, as its ending -u shows.", correct: true, feedback: "Yes." }
+          - { id: one, text: "To one man, as it has no added ending.", feedback: "It does end in -u, the group ending." }
+          - { id: speaker, text: "To the speaker alone, as it says and eat.", feedback: "A command is said to a listener. The -u shows several." }
+        unsure: "Look at the last vowel of the word."
+        hint: "Ask which command ending means several listeners."
+      - id: ar-g07.u2.cb.4
+        goal: ar-g07.u2.o4
+        kind: apply
+        rationale: "Applying the two questions to a new scene, from lesson 8."
+        type: choice
+        prompt: "A guide speaks to some boys and girls standing together, and says: you are writing. Which verb?"
+        options:
+          - { id: ok, text: "{w:you-p-write}", correct: true, feedback: "Yes. Spoken to, so ta- and -una." }
+          - { id: they, text: "{w:they-write}", feedback: "This talks about them." }
+          - { id: f, text: "{w:theyf-write}", feedback: "This talks about females only." }
+        unsure: "Are they listening, or being talked about?"
+        hint: "Decide who is listening."
+      - id: ar-g07.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new setting."
+        type: choice
+        prompt: "A note says about a team of girls: {w:they-sit}. A friend asks what is wrong. What is the best answer?"
+        options:
+          - { id: ok, text: "That ending is for a group with males; use {w:theyf-sit}.", correct: true, feedback: "Yes. Girls only take -na." }
+          - { id: one, text: "A team of girls counts as one, so use {w:she-sits}.", feedback: "Several girls need a group form." }
+          - { id: fine, text: "Nothing, as any group of people takes the -una ending.", feedback: "A group of females takes a different ending." }
+        unsure: "Who is in the team?"
+        hint: "Check which group each ending names."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

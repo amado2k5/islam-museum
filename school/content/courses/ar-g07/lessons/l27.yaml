@@ -1,0 +1,139 @@
+id: ar-g07.u7.l27
+unit: ar-g07.u7
+number: 27
+slug: straight-ahead-to-a-named-place
+title: Straight ahead to a named place
+question: How do I say go straight and stop at a place?
+outcome:
+  id: ar-g07.u7.o3
+  can: tell someone to go straight on and name the place where the walk ends
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: straight, term: straight ahead, plain: "onwards in the way you are already facing, without turning" }
+  - { id: endpoint, term: end point, plain: "the named place where the walk finishes" }
+sources: ["w:thatcher-arabic-grammar", "q:67:15"]
+
+steps:
+  - id: open
+    title: A long path
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a made-up garden fair, a helper wants a boy to walk down the long path and finish at the library. She does not want him to turn.
+
+          A helper who only says to keep going gives half a direction. A good one also says where the walk ends.
+      - type: choice
+        id: predict-ahead
+        evidence: predict
+        prompt: "The helper will say two things. Which two things must the boy learn from her words?"
+        options:
+          - { id: two, text: "That he should keep going the way he faces, and where the walk ends.", correct: true, feedback: "Yes. A direction without an end point can go on for ever." }
+          - { id: turn, text: "That he should turn to one side, and which side that will be.", feedback: "She does not want him to turn. Think about going on as he faces." }
+          - { id: stop, text: "That he should stop where he stands, and wait for her to come.", feedback: "She wants him to walk along the path, not to stay still." }
+        unsure: "Imagine you got only the first thing. What would you still not know?"
+        hint: "Think of the walk's beginning and its finish."
+
+  - id: read
+    title: Straight on, then the place
+    minutes: 5
+    blocks:
+      - type: words
+        title: Going and ending
+        entries: [go-forward, go-forward-f, ila-maktaba, ila-suq, idhhabu]
+      - type: gloss
+        term: straight
+      - type: text
+        text: |
+          {w:ila-al-amam} means forward. Say it to one boy as {w:go-forward} and to one girl as {w:go-forward-f}. To tell a whole group to go, use {w:idhhabu}: the group command ends in -u.
+
+          Straight ahead means the way you already face. You do not change sides.
+      - type: gloss
+        term: endpoint
+      - type: text
+        text: |
+          Name the end with {w:ila}, to. The noun after it ends in -i: {w:ila-maktaba}. This course has no separate word for stop, so the place you name with ila is where the walk ends. Between two lines of directions you can say {w:thumma}, then.
+
+          Two places you may want are {w:ila-maktaba} and {w:ila-suq}. Each begins with ila, and each noun ends in -i.
+
+          Check your end point before you say the lines. If it is not named, the walker cannot know when to finish.
+      - type: example
+        title: A worked example
+        setup: "A helper wants a girl to go straight on to the market."
+        moves:
+          - { label: Who, text: "One girl, so the command ends in -i." }
+          - { label: Straight, text: "Say {w:go-forward-f}." }
+          - { label: End point, text: "Then name the place: {w:ila-suq}." }
+      - type: more
+        title: Where this comes from
+        text: "The command endings and the ending after a preposition follow Thatcher's grammar, restated in simple words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: quran
+    title: "In the Qur'an"
+    minutes: 3
+    blocks:
+      - type: words
+        title: One word in its verse
+        entries: [q-famshu]
+      - type: text
+        text: |
+          In this verse, {w:q-famshu} means so walk, said to a group. Like other group commands you have met, it ends in -u. Read the English shown beside the verse.
+
+          The verse shows a command to many listeners. In your directions, choose the form by who you are speaking to: one boy, one girl or a group. Check the ending before you speak.
+
+  - id: try
+    title: Who is being told?
+    minutes: 2
+    blocks:
+      - type: sort
+        id: who-walks
+        evidence: guided
+        prompt: "Sort each command by who is told. Look at the end of the first word."
+        categories:
+          - { id: boy, label: One boy }
+          - { id: girl, label: One girl }
+          - { id: group, label: A group }
+        items:
+          - { id: m, text: "{w:go-forward}", category: boy, feedback: "idhhab has no ending, so it speaks to one boy." }
+          - { id: f, text: "{w:go-forward-f}", category: girl, feedback: "idhhabi ends in -i, the girl form." }
+          - { id: g, text: "{w:idhhabu}", category: group, feedback: "idhhabu ends in -u, the group form." }
+        hint: "No ending, -i or -u."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: to-library
+        evidence: independent
+        prompt: "At a made-up museum, you tell one girl to walk straight on and end at the library. Which pair of lines do you give her?"
+        options:
+          - { id: ok, text: "First {w:go-forward-f}, then {w:ila-maktaba}.", correct: true, feedback: "Yes. The girl form for going on, then the end point." }
+          - { id: boy, text: "First {w:go-forward}, then {w:ila-maktaba}.", feedback: "The end point is right, but this command speaks to a boy." }
+          - { id: suq, text: "First {w:go-forward-f}, then {w:ila-suq}.", feedback: "The form fits a girl, but this ends at the market, not the library." }
+        reason:
+          prompt: What does ila do here?
+          options:
+            - { id: end, text: "It names the place where the walk ends.", correct: true, feedback: "Yes. ila means to, and the noun after it ends in -i." }
+            - { id: stop, text: "It is the word that tells her to stop walking.", feedback: "ila means to. This course has no separate word for stop." }
+            - { id: side, text: "It tells her which side of the path to take.", feedback: "The side comes from yaminan or shimalan. ila names a place." }
+        unsure: "Check two things: who is told, and which place ends the walk."
+        hint: "Look at the command's ending and then at the last word."
+        retry:
+          prompt: "Another one. Tell one boy to walk straight on to the market."
+          options:
+            - { id: ok, text: "First {w:go-forward}, then {w:ila-suq}.", correct: true, feedback: "Yes. No ending for a boy, and the market is the end point." }
+            - { id: girl, text: "First {w:go-forward-f}, then {w:ila-suq}.", feedback: "The -i speaks to a girl." }
+            - { id: lib, text: "First {w:go-forward}, then {w:ila-maktaba}.", feedback: "This ends at the library. He should end at the market." }
+
+recall:
+  - { id: ar-g07.u7.l27.r1, q: "How do you tell one boy to go straight on?", a: "{w:go-forward}" }
+  - { id: ar-g07.u7.l27.r2, q: "How do you name the place where the walk ends?", a: "With ila, to, and the noun ending in -i, as in {w:ila-maktaba}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a straight path with a library at the far end and a market at the far end of a second path. Under each, write the two lines: {w:go-forward} then {w:ila-maktaba}, and {w:go-forward-f} then {w:ila-suq}. Underline the ending that shows who is told.

@@ -1,0 +1,138 @@
+id: ar-g07.u4.l13
+unit: ar-g07.u4
+number: 13
+slug: the-pen-on-the-table
+title: The pen on the table
+question: What do fi and ala tell us?
+outcome:
+  id: ar-g07.u4.o1
+  can: choose between fi and 'ala to say that something is in or on something
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: preposition, term: preposition, plain: "a small word put before a noun to show how it is connected, such as in, on, to or from" }
+sources: ["w:thatcher-arabic-grammar", "q:67:15"]
+
+steps:
+  - id: open
+    title: Where is the pen?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up museum, a guide sets out a paper display. A pen lies on top of a table. The table stands inside a room. A visitor asks where each thing is, and the guide needs one small Arabic word for each answer.
+      - type: words
+        title: Two small words
+        entries: [fi, ala]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The pen rests on top of the table. Guess: which small word says where it is?"
+        options:
+          - { id: ala, text: "{w:ala}, because the pen rests on the top surface of the table.", correct: true, feedback: "Yes. {w:ala} means on. The pen is resting on a surface." }
+          - { id: fi, text: "{w:fi}, because the pen and the table are both inside the room.", feedback: "Both are in the room, but the question asks where the pen is compared with the table. Read the meaning of each word again." }
+          - { id: either, text: "Either word, because both of them only say that the pen is near.", feedback: "The two words say different things: one is in and the other is on. Check the meanings in the table." }
+        unsure: "Picture the table from the side. Is the pen inside something, or resting on top of something?"
+        hint: "Ask: inside something, or on top of something?"
+
+  - id: read
+    title: In and on
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: preposition
+      - type: text
+        text: |
+          {w:fi} means **in**. {w:ala} means **on**. Each one is a preposition: it comes before a noun and tells you how one thing is placed.
+
+          Say the preposition first, then the noun. In the phrases below, the noun ends in **-i** because it follows a preposition. A later lesson looks closely at that ending.
+      - type: text
+        text: |
+          Picture two different things. A coin inside a closed purse is surrounded by the purse. The same coin lying on top of the purse only rests on it. English uses *in* for the first and *on* for the second, and here Arabic makes the same choice.
+
+          Before you pick a word, look at what you can see. Is the thing surrounded on its sides, or is it resting on a surface? What you can see is your clue. Do not decide from where you guess something might be later.
+      - type: words
+        title: Two phrases
+        entries: [fi-ghurfa, ala-tawila]
+      - type: example
+        title: A worked example
+        setup: "A guide wants to say that a map lies on a table."
+        moves:
+          - { label: Ask where, text: "The map rests on top of the table. The idea is on." }
+          - { label: Choose the word, text: "For on, use {w:ala}." }
+          - { label: Read the phrase, text: "{w:ala-tawila}. It means: on the table." }
+      - type: words
+        title: In the Qur'an
+        entries: [q-fi]
+      - type: source
+        ref: "q:67:15"
+        teach_heading: "In the Qur'an: the word for in"
+        teach: |
+          The English meaning says that God made the earth subservient to you, so walk in its paths and eat of His providence, and that to Him is the resurrection of the dead.
+        applies: |
+          Here we look at one word only. The marked word means in, the same small word you are learning.
+      - type: more
+        title: Where this comes from
+        text: "The prepositions are taken from Thatcher's grammar, restated in our own words. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: In or on?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Check each case in two steps. First, say in English where the thing is. Second, pick the word that matches. If two things are inside the same room, that does not show that one is on the other.
+      - type: sort
+        id: inon
+        evidence: guided
+        prompt: "Sort each picture in your head by the word you would use."
+        categories:
+          - { id: in, label: "In: {w:fi}" }
+          - { id: on, label: "On: {w:ala}" }
+        items:
+          - { id: guide, text: "A guide is standing inside a room.", category: in, feedback: "Inside a room is in." }
+          - { id: map, text: "A map is spread flat over a tabletop.", category: on, feedback: "It rests on a surface, so it is on." }
+          - { id: books, text: "Some books sit inside a library.", category: in, feedback: "Inside a building is in." }
+          - { id: lamp, text: "A lamp stands on top of a table.", category: on, feedback: "On top of the table is on." }
+        hint: "Ask whether the thing is surrounded by the place or resting on a surface."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Now you are at a market. A basket rests on top of a box. The box sits inside a shop.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which word says where the basket is, compared with the box?"
+        options:
+          - { id: ala, text: "{w:ala}", correct: true, feedback: "Yes. The basket rests on top of the box." }
+          - { id: fi, text: "{w:fi}", feedback: "This means in. The basket is on top of the box, not inside it." }
+          - { id: ila, text: "{w:ila}", feedback: "This means to, and shows where something is going. The basket is resting." }
+        reason:
+          prompt: "Why does that word fit?"
+          options:
+            - { id: top, text: "The basket rests on the upper surface of the box.", correct: true, feedback: "Yes. A thing resting on a surface is on it." }
+            - { id: shop, text: "The basket and the box are both inside the same shop.", feedback: "That is true, but the question compares the basket with the box." }
+            - { id: size, text: "The basket is a smaller object than the box under it.", feedback: "Size does not choose the word. Where the thing rests chooses it." }
+        unsure: "Compare only the two things named in the question."
+        hint: "Ask: inside, or resting on top?"
+        retry:
+          prompt: "Another one. A visitor is standing inside the museum. Which word says where?"
+          options:
+            - { id: fi, text: "{w:fi}", correct: true, feedback: "Yes. The visitor is inside the building." }
+            - { id: ala, text: "{w:ala}", feedback: "This means on. The visitor is inside, not on top." }
+            - { id: min, text: "{w:min}", feedback: "This means from. It shows where someone comes from." }
+
+recall:
+  - { id: ar-g07.u4.l13.r1, q: "What do fi and 'ala mean?", a: "fi means in, and 'ala means on." }
+  - { id: ar-g07.u4.l13.r2, q: "How do you say: on the table?", a: "{w:ala-tawila}" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a box and a table. Put a dot inside the box and a second dot on top of the table. Write {w:fi} beside the box and {w:ala} beside the table. Then point to each dot and say the word for it. A teacher or a fluent speaker can check your sound.

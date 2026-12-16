@@ -1,0 +1,149 @@
+id: ar-g07.u5.l18
+unit: ar-g07.u5
+number: 18
+slug: the-lamp-table-and-window
+title: The lamp, the table and the window
+question: What is above, below and beside?
+outcome:
+  id: ar-g07.u5.o2
+  can: choose the word for above, under or beside from a described picture
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: side-view, term: side view, plain: "a drawing that shows things from the front, so up and down are on the page" }
+sources: ["w:thatcher-arabic-grammar", "q:67:19"]
+
+steps:
+  - id: open
+    title: A room to set up
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A paper reading room is waiting for its furniture. A card says: the lamp goes above the table, the box goes under it, and the chair goes beside it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Some of these words say whether a thing is higher or lower: above, under, beside. Which ones?"
+        options:
+          - { id: updown, text: "Above and under, since they speak of higher and lower.", correct: true, feedback: "Yes. Beside keeps you to one side, not higher or lower." }
+          - { id: beside, text: "Beside, since a chair is taller than a box.", feedback: "Beside tells you the side, not how tall a thing is." }
+          - { id: none, text: "None of them, since all three words mean near.", feedback: "All are near the table, but each says a different direction." }
+        unsure: "Point up, down and to the side as you say the English words."
+        hint: "Ask which words are about up and down."
+
+  - id: read
+    title: Three place words
+    minutes: 4
+    blocks:
+      - type: words
+        title: Words for this lesson
+        entries: [fawqa, tahta, bijanibi, tahta-shubbak, bijanib-maktaba]
+      - type: gloss
+        term: side-view
+      - type: text
+        text: |
+          {w:fawqa} means above, {w:tahta} means under and {w:bijanibi} means beside.
+
+          Like amama and khalfa, these take a name ending in **-i**: {w:tahta-shubbak}, {w:bijanib-maktaba}.
+
+          In a side view you look at things from the front, the way you would see a shelf or a wall. Higher things are higher on the page, and lower things are lower.
+
+          So ask one question about the thing you are placing. Is it higher than the other thing? Then use fawqa. Is it lower? Then use tahta. Is it at the side, on about the same level? Then use bi-janibi.
+
+          The thing you are placing comes first in your mind, and the thing you compare it with is named after the place word. In {w:tahta-shubbak}, the window is what you compare with. Whatever sits there is lower than the window.
+      - type: figure
+        asset: ar-g07-u5-where-words
+      - type: example
+        title: A worked example
+        setup: "Read the sentence {w:it-is-beside}. It can be said of a masculine thing."
+        moves:
+          - { label: Who, text: "{w:huwa} means he, and here it stands for a masculine thing." }
+          - { label: Where, text: "{w:bijanibi} means beside." }
+          - { label: Which place, text: "The library. Its name ends in -i after the place word." }
+      - type: verse
+        ref: "q:67:19"
+        marks:
+          - { words: [5], label: "fawqahum: above them" }
+        teach: |
+          In the Qur'an. The marked word, {w:q-fawqahum}, begins with fawqa. In the English shown it is "above them", said of the birds. This lesson looks only at this word.
+      - type: more
+        title: Where this comes from
+        text: "Thatcher's grammar of written Arabic explains that a noun after a place word takes the -i ending."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort by direction
+    minutes: 3
+    blocks:
+      - type: sort
+        id: directions
+        evidence: guided
+        prompt: "Picture each thing from the front, as in a side view. Which word fits?"
+        categories:
+          - { id: up, label: "{w:fawqa}" }
+          - { id: down, label: "{w:tahta}" }
+          - { id: side, label: "{w:bijanibi}" }
+        items:
+          - { id: lamp, text: "A lamp hanging higher than a table", category: up, feedback: "Higher than the table is above it." }
+          - { id: box, text: "A box on the floor, with the table top over it", category: down, feedback: "The table top is over the box, so the box is under the table." }
+          - { id: chair, text: "A chair on the floor, to the right of a table", category: side, feedback: "Same floor, to one side: beside." }
+          - { id: bag, text: "A bag on the floor, under a window sill", category: down, feedback: "Lower than the window is under it." }
+        hint: "Ask: higher, lower, or at the side?"
+
+  - id: repair
+    title: Not every near thing is beside
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Near is not the same as beside. A box under a table is very near it, yet the word is still {w:tahta}. Name the direction first, then pick the word.
+
+          A second slip is to swap the two things. The lamp is above the table, but that does not make the table above the lamp. Say which thing you are placing, then compare it with the other.
+      - type: choice
+        id: near
+        evidence: guided
+        prompt: "A shoe sits on the floor under a chair. Someone calls it {w:bijanibi} the chair because it is close. What fits better?"
+        options:
+          - { id: under, text: "{w:tahta}, because the chair seat is over the shoe.", correct: true, feedback: "Yes. The direction decides, not how close it is." }
+          - { id: over, text: "{w:fawqa}, because the chair is higher than the shoe.", feedback: "That describes the chair compared with the shoe. The question places the shoe." }
+          - { id: keep, text: "{w:bijanibi}, because the two things are touching.", feedback: "Close is not a direction. Look at where the shoe is." }
+        unsure: "Which thing are you placing? Is it higher, lower or at the side?"
+        hint: "Place the first thing named compared with the second."
+
+  - id: transfer
+    title: A shop shelf
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a paper shop, a clock hangs on the wall higher than a shelf. Which word places the clock?"
+        options:
+          - { id: f, text: "{w:fawqa}", correct: true, feedback: "Yes. The clock is higher than the shelf." }
+          - { id: t, text: "{w:tahta}", feedback: "This would put the clock lower than the shelf." }
+          - { id: b, text: "{w:bijanibi}", feedback: "This would put them side by side at a similar height." }
+        reason:
+          prompt: Why that word?
+          options:
+            - { id: higher, text: "The clock is higher than the shelf.", correct: true, feedback: "Yes. Above is about height." }
+            - { id: wall, text: "The clock and shelf share one wall.", feedback: "Sharing a wall does not say which is higher." }
+            - { id: size, text: "The clock is smaller than the shelf.", feedback: "Size does not choose the place word." }
+        unsure: "Compare the heights of the two things."
+        hint: "Which of the two is higher?"
+        retry:
+          prompt: "Another one. A basket stands on the floor to the left of a desk. Which word places the basket?"
+          options:
+            - { id: b, text: "{w:bijanibi}", correct: true, feedback: "Yes. Same floor, to one side." }
+            - { id: t, text: "{w:tahta}", feedback: "This would put the basket lower than the desk, with the desk over it." }
+            - { id: f, text: "{w:fawqa}", feedback: "This would put the basket higher than the desk." }
+
+recall:
+  - { id: ar-g07.u5.l18.r1, q: "What do fawqa, tahta and bi-janibi mean?", a: "fawqa is above, tahta is under and bi-janibi is beside." }
+  - { id: ar-g07.u5.l18.r2, q: "What ending does a name take after these place words?", a: "It ends in -i, as in tahta ash-shubbaki." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table in the middle of a page. Draw a small thing above it, one under it and one beside it. Label each with {w:fawqa}, {w:tahta} or {w:bijanibi}. Cover the labels and say each one again from your drawing.

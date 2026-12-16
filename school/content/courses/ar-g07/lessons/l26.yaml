@@ -1,0 +1,134 @@
+id: ar-g07.u7.l26
+unit: ar-g07.u7
+number: 26
+slug: turning-right-or-left-on-a-map
+title: Right and left belong to the walker
+question: How do I say turn right or left?
+outcome:
+  id: ar-g07.u7.o2
+  can: tell one boy or one girl to turn right or left, from the walker's point of view
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: command, term: command, plain: "a form of a verb that asks or tells someone to do something" }
+  - { id: facing, term: facing, plain: "the direction the walker's front points" }
+sources: ["w:thatcher-arabic-grammar"]
+
+steps:
+  - id: open
+    title: Two walkers, one corner
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two made-up pupils look at a floor plan of a museum. One walker is marked going up the page. Another is marked coming down the page. Each is told to turn right.
+
+          The page does not turn, but the two walkers face different ways. Keep that difference in mind as you read the commands.
+      - type: choice
+        id: predict-turn
+        evidence: predict
+        prompt: "Both are told to turn right. Will they both move to the same side of the page?"
+        options:
+          - { id: no, text: "No. They face opposite ways, so their right sides point to opposite sides of the page.", correct: true, feedback: "Yes. Right and left belong to the walker, not to the page." }
+          - { id: same, text: "Yes. Right means the right side of the page, wherever the walker is going.", feedback: "Try it: turn around in place and see which side your right hand points to." }
+          - { id: stay, text: "No. The one coming down cannot turn, because right is only for going up.", feedback: "Anyone can turn right. Only the side of the page that it points to changes." }
+        unsure: "Stand up and face one wall, then the opposite wall. Watch your right hand."
+        hint: "Ask whose right is meant."
+
+  - id: read
+    title: The turning commands
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: command
+      - type: words
+        title: Turn right and turn left
+        entries: [turn-right, turn-left, turn-right-f, turn-left-f]
+      - type: text
+        text: |
+          The command to a boy has no ending: in'atif. The command to a girl ends in -i: in'atifi. This course gives no group form of this verb.
+
+          A command is heard by one person, so first find who is being told. The ending on the first word answers that question.
+
+          The last word gives the side: {w:yamin} or {w:shimal}. Listen for yamin (right) and shimal (left) at the end.
+
+          The words name the walker's own side. A map does not have a right or left until you know which way the walker is looking.
+      - type: gloss
+        term: facing
+      - type: figure
+        asset: ar-g07-u7-facing
+      - type: example
+        title: A worked example
+        setup: "A walker comes down the page and hears {w:turn-right}."
+        moves:
+          - { label: Observe, text: "The walker comes down the page. You can see this." }
+          - { label: Work out, text: "Facing down, the walker's right hand points to the left of the page." }
+          - { label: Move, text: "Turn the walker to the left side of the page. Or turn your paper until the walker heads up." }
+      - type: more
+        title: Where this comes from
+        text: "The command endings follow Thatcher's grammar, restated in simple words."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort by side
+    minutes: 4
+    blocks:
+      - type: sort
+        id: side-sort
+        evidence: guided
+        prompt: "Sort each command by the side it names. Read the last word."
+        categories:
+          - { id: right, label: To the right }
+          - { id: left, label: To the left }
+        items:
+          - { id: a, text: "{w:turn-right}", category: right, feedback: "It ends in yaminan, to the right." }
+          - { id: b, text: "{w:turn-left}", category: left, feedback: "It ends in shimalan, to the left." }
+          - { id: c, text: "{w:turn-right-f}", category: right, feedback: "yaminan again. The -i on the first word only shows a girl." }
+          - { id: d, text: "{w:turn-left-f}", category: left, feedback: "shimalan, to the left." }
+        after: "The ending on the first word shows who is told. The last word shows the side."
+        hint: "Compare the last words: yaminan or shimalan."
+
+  - id: repair
+    title: Fix a mix-up
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A guide tells a girl {w:turn-left}. That is the boy form, so keep the side and change the ending: {w:turn-left-f}. The other mix-up is the side itself. Before you move, ask two questions: which way does the walker face, and where is that walker's right? If the walker comes down the page, it can help to turn the paper round until the arrow points up.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: tell-girl
+        evidence: independent
+        prompt: "A girl walks down the page on a map. She must go to the side of the page on the right. Which command do you give her?"
+        options:
+          - { id: left-f, text: "{w:turn-left-f}", correct: true, feedback: "Yes. Facing down, her left points to the right of the page, and the -i is for a girl." }
+          - { id: right-f, text: "{w:turn-right-f}", feedback: "This is the right form for a girl but the wrong side: facing down, her right points to the left of the page." }
+          - { id: left-m, text: "{w:turn-left}", feedback: "The side is right, but this form speaks to a boy. She needs the -i form." }
+        reason:
+          prompt: How do you choose the side?
+          options:
+            - { id: walker, text: "Work out the walker's own left and right from the way she faces.", correct: true, feedback: "Yes. The page can trick you, the walker's body does not." }
+            - { id: page, text: "Use the right side of the page, since the map is in your hands.", feedback: "The command is for the walker. The page's sides can differ from hers." }
+            - { id: word, text: "Use the same side word as the side of the page you want.", feedback: "That works only when the walker faces up the page." }
+        unsure: "Turn your paper so the girl walks up it. Which side is the place now on?"
+        hint: "Turn the map, then decide, then check the form."
+        retry:
+          prompt: "Another one. A boy walks up the page. He must go to the left of the page. Which command?"
+          options:
+            - { id: ok, text: "{w:turn-left}", correct: true, feedback: "Yes. Facing up, his left matches the page's left, and there is no ending for a boy." }
+            - { id: right, text: "{w:turn-right}", feedback: "This points to the right of the page when he walks up." }
+            - { id: girl, text: "{w:turn-left-f}", feedback: "The side is right, but the -i form speaks to a girl." }
+
+recall:
+  - { id: ar-g07.u7.l26.r1, q: "Which word means to the right, and which to the left?", a: "{w:yamin} to the right, {w:shimal} to the left." }
+  - { id: ar-g07.u7.l26.r2, q: "Whose right do you use when you give a turn command?", a: "The walker's own right, which depends on the way the walker faces." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a cross of two paths on a sheet. Put an arrow walker at the bottom going up and write {w:turn-right} beside the arrow. Mark the side it goes. Turn the sheet upside down and do it again with a walker from the top. Then write the two girl forms: {w:turn-right-f} and {w:turn-left-f}.
