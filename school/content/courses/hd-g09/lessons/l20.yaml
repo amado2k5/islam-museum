@@ -1,0 +1,146 @@
+id: hd-g09.u5.l20
+unit: hd-g09.u5
+number: 20
+slug: where-it-ends
+title: Where the report stops
+question: Where does the report end and the explanation begin?
+outcome:
+  id: hd-g09.u5.o20
+  can: mark a passage into what the report says, an explanation of it and your own step
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: explanation, term: explanation, plain: "words that help you understand a text and are not part of it" }
+  - { id: step, term: your own step, plain: "a use or conclusion that you add yourself" }
+sources: ["h:bukhari-10", "q:49:6"]
+
+steps:
+  - id: open
+    title: One long paragraph
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented platform called Lantern, a post says: A Muslim is one from whose tongue and hand other Muslims are safe, so anyone who argues in a group chat should leave it. It ends with Sahih al-Bukhari 10.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the trouble with this post?
+        options:
+          - id: blur
+            text: It blends the writer's advice into the report.
+            correct: true
+            feedback: "Yes. A reader could think the report tells people to leave chats."
+          - id: number
+            text: It gives a number at the end when it should give none at all.
+            feedback: "A number helps a reader check. The problem is what the number seems to cover."
+          - id: topic
+            text: It mentions a group chat, so no report can be used with it.
+            feedback: "A person may apply a report to something new. The new part should be marked as theirs."
+        unsure: "Ask which words the number at the end is meant to support."
+        hint: "Find where the writer's own opinion starts."
+
+  - id: read
+    title: Three layers
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-10"
+        teach_heading: The report
+        teach: |
+          Sahih al-Bukhari 10, narrated by Abdullah ibn Amr, says that a Muslim is one from whose tongue and hand other Muslims are safe, and one who migrates is one who leaves what Allah has forbidden.
+      - type: text
+        text: |
+          Even the lines above are the school's words, describing the report. They are not the report's own wording.
+
+          Next comes *explanation*: the school may say that tongue points to harm by speech. Last comes *your own step*, such as deciding to reread a message before sending it. A reader should be able to see each layer.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: Checking news
+        teach: |
+          This verse tells believers that if an evil-liver brings them tidings, they should verify it, so that they do not harm people in ignorance and then regret what they did.
+        applies: |
+          The verse speaks of news from an evil-liver. Checking which words belong to whom, in any post, is our own step. It is not a judgement about the writer.
+      - type: figure
+        asset: hd-g09-u5-three-layers
+      - type: gloss
+        term: explanation
+      - type: gloss
+        term: step
+      - type: example
+        title: A worked example
+        setup: "Repair the Lantern post in three marked parts."
+        moves:
+          - { label: Report, text: "Sahih al-Bukhari 10, narrated by Abdullah ibn Amr, describes a Muslim as one from whose tongue and hand other Muslims are safe." }
+          - { label: Explanation, text: "Put simply, harm can come from words as well as actions." }
+          - { label: My step, text: "I will pause before I send a sharp reply. This is my own idea." }
+
+  - id: try
+    title: Sort the layers
+    minutes: 4
+    blocks:
+      - type: sort
+        id: layers
+        evidence: guided
+        prompt: "Which layer is each sentence?"
+        categories:
+          - { id: report, label: What the report says }
+          - { id: explain, label: Explanation }
+          - { id: mine, label: Own step }
+        items:
+          - { id: s1, text: "Sahih al-Bukhari 10 says that one who migrates is one who leaves what Allah has forbidden.", category: report, feedback: "It gives what the report says, with its number." }
+          - { id: s2, text: "Here the word tongue can be read as standing for speech.", category: explain, feedback: "It helps the reader understand a word in the report." }
+          - { id: s3, text: "So I will not post a joke that mocks a classmate.", category: mine, feedback: "This is a decision the writer adds." }
+          - { id: s4, text: "The report says that other Muslims are safe from the tongue and hand of a Muslim.", category: report, feedback: "Both words are in the report as described." }
+          - { id: s5, text: "I think our class rules could begin with this idea.", category: mine, feedback: "The words I think mark the writer's own step." }
+        hint: "Ask whose words or decision each sentence carries."
+
+  - id: fresh
+    title: A card for a corner
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          For an invented school corner, a pupil writes a card using Sahih al-Bukhari 10. She wants to add that the class should speak gently to new pupils.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: Which card keeps the layers clear?
+        options:
+          - id: marked
+            text: "Al-Bukhari 10: other Muslims are safe from a Muslim's tongue and hand. My idea: greet gently."
+            correct: true
+            feedback: "Yes. The report comes first with its number, and her idea is labelled as hers."
+          - id: merged
+            text: "Al-Bukhari 10 says other Muslims are safe from a Muslim's tongue and hand, and to greet new pupils gently here."
+            feedback: "The number now seems to cover greeting new pupils. The report does not say that."
+          - id: bare
+            text: "Other Muslims are safe from a Muslim's tongue and hand, so greet new pupils gently."
+            feedback: "No source is named, and the step is joined to the report as if it followed by itself."
+          - id: only
+            text: "Greet new pupils gently, as the report on this subject clearly commands."
+            feedback: "It names no report and says the report commands something it does not mention."
+        reason:
+          prompt: Why does the label matter?
+          options:
+            - { id: check, text: "A reader can check each part separately.", correct: true, feedback: "Yes. Each part can be tested in its own way." }
+            - { id: forbid, text: "A reader learns that personal ideas may not be written down.", feedback: "Your own step is welcome. It should be marked." }
+            - { id: proof, text: "A label shows that the added idea has now been proved.", feedback: "A label shows whose it is, not that it is right." }
+        unsure: "Cover the number. Which words could you find in it?"
+        hint: "Ask whether a reader could tell where the report stops."
+        retry:
+          prompt: "A pupil wants to use Qur'an 49:6 for a card about checking a rumour. Which card is honest?"
+          options:
+            - { id: fair, text: "49:6: verify an evil-liver's tidings. My step: check other rumours too.", correct: true, feedback: "Yes. The verse keeps its own case, and the wider use is marked." }
+            - { id: wide, text: "Qur'an 49:6 asks believers to verify each rumour they hear, from anyone at all.", feedback: "The verse speaks of an evil-liver's tidings. Widening it should be marked as your step." }
+            - { id: blame, text: "Qur'an 49:6 shows that whoever passes on a rumour is an evil-liver.", feedback: "The verse does not say that, and it is not our place to judge a person." }
+
+recall:
+  - { id: hd-g09.u5.l20.r1, q: "Name the three layers in this lesson.", a: "What the report says, an explanation of it, and your own step." }
+  - { id: hd-g09.u5.l20.r2, q: "Why is even a short description of a report not its own wording?", a: "It is written in the describer's words, so it describes the report and does not quote it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short club saying. Write it, then one sentence explaining a word in it, then one thing you would do because of it. Put a box around each and label the boxes. Swap the order of two boxes and check that the labels still show which is which.

@@ -1,0 +1,234 @@
+id: hd-g09.u5
+number: 5
+slug: unit-5
+title: The text itself
+question: What changes when a text is retold?
+intro: |
+  A short line can travel a long way. In this unit you compare two numbers of one report, find the setting of an instruction, put back a dropped condition, and mark where a report stops and someone's own words begin.
+lessons: [hd-g09.u5.l17, hd-g09.u5.l18, hd-g09.u5.l19, hd-g09.u5.l20]
+likely_error: "Thinking that close enough is the same."
+repair: "A dropped condition changes the claim. Compare what was kept, what was lost and what was added before you pass a text on."
+summary_points:
+  - "Sahih al-Bukhari 1 and 54 give the report on intentions at different lengths; a description in our words does not show the Arabic wording."
+  - "Ask who was spoken to, when and where before stretching an instruction, as with the journey in Sahih al-Bukhari 946."
+  - "A short quotation can drop a condition, such as the opening of Sahih al-Bukhari 6018. Say when you give only a part."
+  - "Keep the report, an explanation of it and your own step visibly apart."
+key_visual: hd-g09-u5-two-numbers
+handout:
+  title: The change finder
+  task: |
+    Invent a notice of two sentences with one condition. Write two retellings of it. Beside each, list what was kept, lost and added. Circle any change that alters who is asked to do what, then repair that retelling.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g09.u5.inv
+  title: Two retellings, every change named
+  minutes: 30
+  brief: "An invented library notice has been retold twice. You compare the retellings with the original in two columns and name every change."
+  steps:
+    - id: read
+      title: Meet the texts
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The notice: "Pupils who have a reading card may borrow two books on Mondays. Return them within two weeks."
+
+            Retelling A: "Pupils may borrow two books. Return them within two weeks."
+
+            Retelling B: "Pupils who have a reading card may borrow two books on Mondays. Please return them soon, and be quiet in the library."
+        - type: sort
+          id: spot
+          evidence: guided
+          prompt: In which retelling is each change found?
+          categories:
+            - { id: a, label: Retelling A }
+            - { id: b, label: Retelling B }
+          items:
+            - { id: c1, text: "The reading card has gone.", category: a, feedback: "A drops the card. B keeps it." }
+            - { id: c2, text: "A quiet rule has been added.", category: b, feedback: "B adds something the notice never said." }
+            - { id: c3, text: "Mondays have gone.", category: a, feedback: "A no longer names a day." }
+            - { id: c4, text: "A two-week limit has become \"soon\".", category: b, feedback: "B replaces a definite time with a loose one." }
+          hint: "Read each retelling against the notice one phrase at a time."
+    - id: table
+      title: Build your two columns
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Another notice: \"Members over ten may use the kiln with a leader.\" A retelling: \"Members may use the kiln.\""
+          moves:
+            - { label: Lost, text: "The age condition and the leader." }
+            - { label: Effect, text: "Younger members, and members alone, now seem to be allowed." }
+        - type: teachback
+          id: columns
+          prompt: "Make a column for A and one for B. In each, write what was lost, what was added and the effect of each change."
+          model: |
+            A loses the reading card and the day, so any pupil seems able to borrow on any day. B keeps those, loses the two-week limit by saying soon, and adds a quiet rule.
+          criteria:
+            - "Each column names every change."
+            - "Each change has its effect."
+            - "Words that stayed the same are not listed as changes."
+    - id: judge
+      title: Judge and check
+      minutes: 8
+      blocks:
+        - type: choice
+          id: which
+          evidence: independent
+          prompt: "Which sentence reports the comparison fairly?"
+          options:
+            - { id: both, text: "A widens borrowing; B loosens the deadline and adds a rule.", correct: true, feedback: "Yes. It names the changes and their effects, and makes no claim about motives." }
+            - { id: near, text: "Both retellings are close enough, so the changes do not matter to readers.", feedback: "A pupil without a card could now expect to borrow. That matters." }
+            - { id: liar, text: "Both retellers wanted to mislead, so neither retelling can be trusted.", feedback: "The texts show changes. They do not show what anyone intended." }
+          unsure: "Which sentence says only what you can see in the texts?"
+          hint: "Ask whether the sentence reports changes or guesses at people."
+        - type: selfcheck
+          id: done
+          prompt: "Check your page before you finish."
+          criteria:
+            - "Every change in A and in B is named."
+            - "Each change has an effect."
+            - "I did not guess why anyone changed the text."
+  product: "A two-column page comparing two retellings with the notice, every change named with its effect."
+  self_check:
+    - "Each column lists what was lost and what was added."
+    - "Each change says what a reader would now wrongly think."
+    - "I left out motives."
+    - "I marked any change that drops a condition."
+  paper: "Copy the notice at the top of a sheet. Fold the rest in half. Head the halves A and B, and under each write lost, added and effect. Draw a star beside every dropped condition."
+checks:
+  a:
+    id: hd-g09.u5.ca
+    title: Check A
+    items:
+      - id: hd-g09.u5.ca.1
+        goal: hd-g09.u5.o17
+        kind: recall
+        rationale: "Recall from lesson 17 of the case that only number 54 gives."
+        type: choice
+        prompt: "Which number of Sahih al-Bukhari, as described in the lesson, includes migrating for Allah and His Messenger?"
+        options:
+          - { id: n54, text: "Number 54", correct: true, feedback: "Yes. Number 54 gives that case before the worldly one." }
+          - { id: n1, text: "Number 1", feedback: "Number 1, as the school read it, goes straight to the worldly example." }
+          - { id: none, text: "Neither number", feedback: "One of the two does give this case. Think of the three rows of notes." }
+        unsure: "Recall which of the two had one more case."
+        hint: "Recall the row headed with what only one number gives."
+      - id: hd-g09.u5.ca.2
+        goal: hd-g09.u5.o18
+        kind: meaning
+        rationale: "Meaning of a particular instruction, from lesson 18."
+        type: choice
+        prompt: "What makes an instruction a particular one?"
+        options:
+          - { id: tied, text: "It is tied to certain people, a time or a place.", correct: true, feedback: "Yes. Its words or setting point to one occasion." }
+          - { id: less, text: "It matters less than other instructions that are longer.", feedback: "Particular is about how far it reaches, not how much it matters." }
+          - { id: false, text: "It comes from a source that nobody is able to check.", feedback: "Whether something can be checked is a separate question." }
+        unsure: "Think of the journey and its destination."
+        hint: "Ask what the lesson's four questions were about."
+      - id: hd-g09.u5.ca.3
+        goal: hd-g09.u5.o19
+        kind: source
+        show: "h:bukhari-6018"
+        rationale: "Keeping the opening condition of Sahih al-Bukhari 6018, from lesson 19."
+        type: choice
+        prompt: "Which short version keeps the report's opening condition?"
+        options:
+          - { id: keep, text: "Part of it: a believer in Allah and the Last Day speaks well or is silent.", correct: true, feedback: "Yes. It keeps whom the report speaks about and says it is only a part." }
+          - { id: drop, text: "Part of it: everyone, whatever they believe, should speak well or else be silent.", feedback: "The report opens by naming a believer. This removes it and adds its own widening." }
+          - { id: whole, text: "The whole report: speak well or be silent, and nothing else is asked.", feedback: "The report also speaks of a neighbour and a guest." }
+        unsure: "Find the words at the start of the report that say whom it is about."
+        hint: "Compare each version with the report's first words."
+      - id: hd-g09.u5.ca.4
+        goal: hd-g09.u5.o20
+        kind: apply
+        rationale: "Application of the three layers, from lesson 20."
+        type: choice
+        prompt: "A card gives a report with its number, then says, \"So our club should meet quietly.\" What should the writer do with the last sentence?"
+        options:
+          - { id: mark, text: "Label it as the club's own step.", correct: true, feedback: "Yes. It is a use the writer adds, so readers can see that." }
+          - { id: fold, text: "Move the number to the end so that it covers the sentence.", feedback: "That makes the addition look like part of the report." }
+          - { id: ban, text: "Delete it, since nothing may follow a report.", feedback: "A writer may apply a report, as long as the step is marked." }
+        unsure: "Ask who decided that the club should meet quietly."
+        hint: "Ask which layer the sentence belongs to."
+      - id: hd-g09.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error that close enough is the same."
+        type: choice
+        prompt: "A rule says, \"Visitors with a ticket may enter after two.\" A friend says, \"Visitors may enter after two is close enough.\" What is the best answer?"
+        options:
+          - { id: ticket, text: "It now seems to let in people without a ticket.", correct: true, feedback: "Yes. The dropped condition changes who is allowed." }
+          - { id: fine, text: "It is close enough, because the time of entry is unchanged.", feedback: "The time stayed, but the people allowed changed." }
+          - { id: long, text: "Only a shorter sentence can be a problem for a rule.", feedback: "Length is not the issue. The missing words are." }
+        unsure: "Who could enter under the short line but not under the rule?"
+        hint: "Look for a condition that one version has and the other lacks."
+  b:
+    id: hd-g09.u5.cb
+    title: Check B
+    items:
+      - id: hd-g09.u5.cb.1
+        goal: hd-g09.u5.o17
+        kind: recall
+        rationale: "Recall of what the two numbers share, from lesson 17."
+        type: choice
+        prompt: "Which point do Sahih al-Bukhari 1 and 54 both give?"
+        options:
+          - { id: intend, text: "Each person has what they intended.", correct: true, feedback: "Yes. It is shared by both numbers." }
+          - { id: neigh, text: "A person should not harm a neighbour.", feedback: "That belongs to number 6018." }
+          - { id: tongue, text: "Others should be safe from a Muslim's tongue.", feedback: "That belongs to number 10." }
+        unsure: "Which report was the lesson comparing?"
+        hint: "Recall the subject of the report compared."
+      - id: hd-g09.u5.cb.2
+        goal: hd-g09.u5.o19
+        kind: meaning
+        rationale: "Meaning of a condition, from lesson 19."
+        type: choice
+        prompt: "In a sentence, what does a condition do?"
+        options:
+          - { id: who, text: "It says whom it covers, or when it applies.", correct: true, feedback: "Yes. Drop it and the claim may reach further." }
+          - { id: deco, text: "It makes a sentence sound more formal to its readers.", feedback: "A condition changes what is claimed, not only how it sounds." }
+          - { id: src, text: "It names the book where the sentence can be found.", feedback: "That is a reference, not a condition." }
+        unsure: "Think of the words that opened the report on neighbours."
+        hint: "Ask what would change if those words were removed."
+      - id: hd-g09.u5.cb.3
+        goal: hd-g09.u5.o18
+        kind: source
+        show: "h:bukhari-946"
+        rationale: "Reading the setting of Sahih al-Bukhari 946 without stretching it, from lesson 18."
+        type: choice
+        prompt: "Which statement keeps to the report shown?"
+        options:
+          - { id: keep, text: "On that return, some prayed and some waited; none was blamed.", correct: true, feedback: "Yes. It stays with that journey and what followed." }
+          - { id: rule, text: "Anyone travelling anywhere should wait for a destination before praying.", feedback: "The instruction was given for one journey. A question about your own prayer goes to a teacher or a qualified scholar." }
+          - { id: any, text: "Whatever any person understands from any text, nobody may be told otherwise.", feedback: "The report is about one instruction and how its hearers took it. It does not say this." }
+        unsure: "Who was spoken to, and on which journey?"
+        hint: "Compare how far each statement reaches with how far the report does."
+      - id: hd-g09.u5.cb.4
+        goal: hd-g09.u5.o20
+        kind: apply
+        rationale: "Application of the three layers to sorting, from lesson 20."
+        type: sort
+        prompt: "Sort these sentences about an invented saying, \"Keep the hall clean.\""
+        categories:
+          - { id: saying, label: The saying }
+          - { id: explain, label: Explanation }
+          - { id: mine, label: Own step }
+        items:
+          - { id: s1, text: "The saying is: Keep the hall clean.", category: saying, feedback: "This gives the saying itself." }
+          - { id: s2, text: "Here, hall means the large meeting room.", category: explain, feedback: "It explains a word in the saying." }
+          - { id: s3, text: "So I will sweep after our next meeting.", category: mine, feedback: "This is a decision added by the speaker." }
+        hint: "Ask whose words or decision each sentence carries."
+      - id: hd-g09.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, using an added claim."
+        type: choice
+        prompt: "A notice says, \"The pool opens at ten.\" A retelling says, \"The pool opens at ten for members only.\" What has changed?"
+        options:
+          - { id: added, text: "A limit was added, so fewer people seem to be allowed.", correct: true, feedback: "Yes. Adding words can change a claim as much as dropping them." }
+          - { id: none, text: "Nothing, because the opening time is exactly the same.", feedback: "The time is unchanged, but who may enter seems different." }
+          - { id: better, text: "The retelling is more accurate because it says more.", feedback: "More words are not more accurate if the source never said them." }
+        unsure: "Put the two sentences side by side. Which words are new?"
+        hint: "Look for words that one version has and the other does not."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,158 @@
+id: hd-g09.u2.l8
+unit: hd-g09.u2
+number: 8
+slug: care-before-passing-on
+title: Care before passing on
+question: Why did the warning against false attribution matter?
+outcome:
+  id: hd-g09.u2.o8
+  can: connect care in reporting with the warning against lying about Prophet Muhammad
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: attribute, term: attribute, plain: "to say that words or an act came from a particular person" }
+  - { id: deliberately, term: deliberately, plain: "on purpose, knowing what one is doing" }
+sources: ["h:bukhari-107", "h:bukhari-3461", "q:17:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A caption in a hurry
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hana is making a poster. She has a sentence she likes, seen on an invented page with no book or number. Under it she is about to write, "Said by Prophet Muhammad." The printer closes in an hour.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should matter most before Hana adds that line?
+        options:
+          - { id: know, text: "Whether she knows that he said it.", correct: true, feedback: "Yes. The line makes a claim about what a real person said." }
+          - { id: good, text: "Whether the sentence gives good advice.", feedback: "Good advice can come from many people. That does not show who said it." }
+          - { id: like, text: "Whether readers will like and remember it.", feedback: "A memorable line can still be given to the wrong speaker." }
+        unsure: "What exactly would her extra line claim?"
+        hint: "Separate what the sentence says from who it is said to come from."
+
+  - id: read
+    title: A warning, and its weight
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-107"
+        teach_heading: A careful companion
+        teach: |
+          Al-Zubayr explains why he does not often narrate, although he was close to Prophet Muhammad. He had heard him warn that whoever tells lies about him should expect a place in the Fire.
+      - type: source
+        ref: "h:bukhari-3461"
+        teach_heading: Pass on, and do not lie
+        teach: |
+          This report tells hearers to pass on from Prophet Muhammad even one verse, and permits relating from the Children of Israel. It warns that whoever deliberately lies about him should expect a place in the Fire.
+      - type: gloss
+        term: attribute
+      - type: gloss
+        term: deliberately
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What you do not know
+        teach: |
+          This verse says not to follow what you have no knowledge of. Hearing, sight and heart will each be asked about.
+        applies: |
+          Our own step: before we attribute words to someone, we should know what our claim rests on.
+      - type: text
+        text: |
+          Passing on and taking care belong together. The second report asks for passing on and warns against lying.
+
+          The warning speaks of lies. An honest mistake is not the same as a deliberate lie, and we do not judge what anyone intended. Still, care helps to stop a mistake from travelling.
+      - type: more
+        title: A critic's answer
+        text: "The museum's record tells that Yahya ibn Sa'id al-Qattan was asked whether he feared that people whose reports he had left aside would stand against him before God. He answered that he preferred that to having Prophet Muhammad against him for not defending his reports from lies."
+        source: "w:museum-records"
+      - type: example
+        title: "A worked example: join source and step"
+        setup: "An invented student writes, \"Care matters, because lying about Prophet Muhammad is warned against.\""
+        moves:
+          - { label: The report, text: "Bukhari 3461 warns whoever deliberately lies about him." }
+          - { label: Our step, text: "So a careful person checks before saying he said something." }
+          - { label: Not claimed, text: "That everyone who makes a mistake is a liar." }
+
+  - id: try
+    title: Source or our step?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Does each card restate something shown above, or add a step of our own?
+        categories:
+          - { id: shown, label: Restates a source above }
+          - { id: ours, label: A step we add }
+        items:
+          - { id: i1, text: "Pass on from Prophet Muhammad, even one verse.", category: shown, feedback: "This is in the report numbered 3461." }
+          - { id: i2, text: "Do not follow what you have no knowledge of.", category: shown, feedback: "This restates the verse, 17:36." }
+          - { id: i3, text: "So check the book and number before printing a poster.", category: ours, feedback: "A sensible step for today, but neither report nor verse mentions posters or numbers." }
+          - { id: i4, text: "So ask a knowledgeable person if you cannot check.", category: ours, feedback: "Good practice that we add. These three texts do not say it." }
+        after: "Our steps can be wise. They still carry our name, not the source's."
+        hint: "Ask whether you can point to the words in one of the three sources."
+
+  - id: repair
+    title: Good meaning is not proof
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A tempting idea is "The words are good, so it does no harm to say he said them." The warning is about lying about him. A kind sentence does not turn a false attribution into a true one.
+      - type: choice
+        id: kind
+        evidence: guided
+        prompt: "A club member says, \"I know he did not say it, but it encourages people, so I will say he did.\" What is the best reply?"
+        options:
+          - { id: not, text: "Share the idea as your own, and leave his name off it.", correct: true, feedback: "Yes. The encouragement can stay. The false claim about who said it should go." }
+          - { id: ok, text: "Say it, as long as the advice will lead people to do good.", feedback: "The member knows the claim is untrue. The warning is about lying about him." }
+          - { id: soft, text: "Say it once, and do not put it in writing for others.", feedback: "Saying it aloud is still attributing it to him." }
+        unsure: "Which part is encouraging, and which part is untrue?"
+        hint: "Ask whether the good aim changes who said the words."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented app, a post gives a sentence and says Prophet Muhammad said it. It names no collection or number. Idris likes it and wants to send it to his study group. He does not know whether it is genuine.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is a careful thing for Idris to do?
+        options:
+          - { id: wait, text: "Hold it back as his saying until he has checked it.", correct: true, feedback: "Yes. He does not yet know what the claim rests on. He can ask someone qualified." }
+          - { id: fake, text: "Tell the group that the saying has been made up.", feedback: "He does not know that either. Not being checked is not the same as false." }
+          - { id: send, text: "Send it as it is, because he did not write the post.", feedback: "Passing it on repeats the claim to new readers." }
+        reason:
+          prompt: Which point from this lesson supports your choice?
+          options:
+            - { id: know, text: "We should not follow what we have no knowledge of.", correct: true, feedback: "Right. That is the point of 17:36, applied here by our own step." }
+            - { id: none, text: "Nothing about Prophet Muhammad should be passed on.", feedback: "Bukhari 3461 asks for passing on. The care is about truth." }
+            - { id: short, text: "A saying with no number is shown to be a lie.", feedback: "A missing number leaves the claim unchecked. It does not settle it." }
+        unsure: "What does Idris know, and what does he not know?"
+        hint: "Think about what he would be claiming if he sent it."
+        retry:
+          prompt: "Another post gives a sentence, names an invented speaker and adds, \"Surely Prophet Muhammad said this too.\" It gives nothing else. What should Idris do with that last line?"
+          options:
+            - { id: hold, text: "Treat it as unchecked and not repeat it as fact.", correct: true, feedback: "Yes. \"Surely\" gives confidence but no support." }
+            - { id: keep, text: "Keep it, since it sounds confident and fits the saying.", feedback: "Confidence and fit do not show that he said it." }
+            - { id: false, text: "Report that he is known to have said the opposite.", feedback: "That is a new claim about him, also with no support." }
+
+recall:
+  - { id: hd-g09.u2.l8.r1, q: "What does the report in Bukhari 3461 ask and what does it warn against?", a: "It asks hearers to pass on from Prophet Muhammad even one verse, permits relating from the Children of Israel, and warns whoever deliberately lies about him." }
+  - { id: hd-g09.u2.l8.r2, q: "Why, according to Bukhari 107, did al-Zubayr not often narrate?", a: "He had heard Prophet Muhammad warn that whoever tells lies about him should expect a place in the Fire." }
+
+explore:
+  - title: A label of honesty
+    text: "Write an invented caption for a saying you have not checked, so that it claims no more than you know."
+    answer: "For example: \"Seen on a page and attributed to Prophet Muhammad. I have not found it in a book.\" Leaving it unshared is also a good choice."
+
+paper:
+  title: Without a screen
+  text: |
+    Divide a page into "What a source says" and "Our own step". Write the four cards from the sorting task in the right columns, with the source beside each card in the first column. The answers are on the answer page.

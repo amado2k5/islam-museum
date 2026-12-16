@@ -1,0 +1,228 @@
+id: hd-g09.u7
+number: 7
+slug: unit-7
+title: Online claims
+question: What should you do with a confident post that quotes a report?
+intro: |
+  A post can look finished: quotation marks, a book, a number, a grading and a request to share. In this unit you split a post into claims, treat labels as claims to check, report a failed search honestly and decide when to stop and ask. All posts and people here are invented.
+lessons: [hd-g09.u7.l25, hd-g09.u7.l26, hd-g09.u7.l27, hd-g09.u7.l28]
+likely_error: "If I cannot find it, it is fake."
+repair: "A failed search shows only where you did not find it. Say what you searched, state the limits and ask someone qualified."
+summary_points:
+  - "Split a post into its claims: speaker, place, grading and conclusion. A push to share is not evidence."
+  - "Marks and labels are claims. A grading needs a named grader, a place and the same words."
+  - "Report a failed search as not found by me, with where and how you looked."
+  - "Stop and ask when you reach the limit of what you can check. Harm goes to a trusted adult at once."
+key_visual: hd-g09-u7-claims
+handout:
+  title: Fact file
+  task: |
+    Invent a post that quotes a report, or use the one about visitors in the project. Write five headed lines: the claims, what I checked, what I found, what I did not check, and whom I would ask. End with one sentence that is fair to say now. Do not call anything true or false that your check did not show.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g09.u7.inv
+  title: A fact file on one invented post
+  minutes: 30
+  brief: "An invented post quotes a report about guests and adds a promise of its own. Split it, compare it with the report, record the limits of your check and draft a question."
+  steps:
+    - id: split
+      title: Split the post
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            On Harbour Notes, an invented board, a post says that Prophet Muhammad told hosts to serve guests a feast, gives "al-Bukhari 6018", calls it sahih, and adds: "Share it, and your week will go well."
+        - type: sort
+          id: parts
+          evidence: guided
+          prompt: Sort each part of the post by what you would do with it.
+          categories:
+            - { id: compare, label: "Compare with the report" }
+            - { id: trace, label: "Ask who and where" }
+            - { id: apart, label: "Set apart as pressure" }
+          items:
+            - { id: p1, text: "The statement that hosts must serve a feast.", category: compare, feedback: "Compare it with what the report at that number says." }
+            - { id: p2, text: "The label sahih, as applied to these words.", category: trace, also: [compare], feedback: "A grading needs a grader and place, for the same words." }
+            - { id: p3, text: "The request to share so that the week goes well.", category: apart, feedback: "It pushes you to act and promises something the post does not show." }
+          hint: "Ask which part a book could answer and which only urges you."
+    - id: compare
+      title: Compare with the report
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "h:bukhari-6018"
+          teach_heading: The report
+          teach: |
+            A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        - type: teachback
+          id: differences
+          prompt: Write two lines, one for what the post shares with the report and one for what it adds.
+          model: |
+            Shared: both speak about guests, and the post points to number 6018. Added: the report speaks of generosity to a guest, not of a feast, and it says nothing about a good week for sharing.
+          criteria:
+            - "It names what the post and the report share."
+            - "It names the feast and the promise as additions."
+            - "It does not call the post's writer a liar or judge the writer's heart."
+    - id: file
+      title: Build the fact file
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A file for another invented post about a number that nobody can trace."
+          moves:
+            - { label: Checked, text: "One book, two search words, on one date." }
+            - { label: Found, text: "Not found by me." }
+            - { label: Ask, text: "A teacher, with the post's words and my search record." }
+        - type: teachback
+          id: factfile
+          prompt: "Write the fact file for the feast post: claims, checked, found, not checked, whom to ask and what to say now."
+          model: |
+            Claims: Prophet Muhammad said it; it is at 6018; it is sahih; hosts must serve a feast; sharing brings a good week. Checked: the school's description of 6018. Found: generosity to a guest; no feast, no promise. Not checked: the printed book or other wordings. Ask: a teacher. Say now: the report at that number, as described, does not say this.
+          criteria:
+            - "It separates the claims and sets the pressure apart."
+            - "It says what was not checked."
+            - "Its final sentence claims no more than the comparison shows."
+  product: "A one-page fact file with the claims, the comparison, the limits and a question for someone qualified."
+  self_check:
+    - "I listed each claim on its own line."
+    - "I compared the words with the report before looking at the label."
+    - "I wrote what I did not check."
+    - "I did not call anything false only because I could not find it."
+  paper: "Copy the invented post onto a sheet. Underline each claim, then write the five headed lines of the fact file below it."
+checks:
+  a:
+    id: hd-g09.u7.ca
+    title: Check A
+    items:
+      - id: hd-g09.u7.ca.1
+        goal: hd-g09.u7.o25
+        kind: recall
+        rationale: "Recall from lesson 25 of the separate claims in a post."
+        type: choice
+        prompt: "Which of these in a post is a push to act rather than a claim to verify?"
+        options:
+          - { id: share, text: "\"Forward this before tonight.\"", correct: true, feedback: "Yes. It urges an action and offers no evidence." }
+          - { id: book, text: "\"It is recorded in a named collection.\"", feedback: "This says where it is recorded, which can be checked." }
+          - { id: grade, text: "\"A scholar graded it sound.\"", feedback: "This is a grading claim. Ask which scholar and where." }
+        unsure: "Which line could be neither right nor wrong about a book?"
+        hint: "Ask which line tells you what to do."
+      - id: hd-g09.u7.ca.2
+        goal: hd-g09.u7.o27
+        kind: meaning
+        rationale: "Meaning of not found by me, from lesson 27."
+        type: choice
+        prompt: "What does \"not found by me\" mean?"
+        options:
+          - { id: reach, text: "My own search did not turn it up.", correct: true, feedback: "Yes. It reports one search and leaves other places open." }
+          - { id: none, text: "No book anywhere records these words.", feedback: "That would need far more than one person's search." }
+          - { id: weak, text: "Scholars have graded the report as weak.", feedback: "A grading is made by a named scholar. A failed search gives none." }
+        unsure: "Who did the looking, and how far?"
+        hint: "Ask whose search the words describe."
+      - id: hd-g09.u7.ca.3
+        goal: hd-g09.u7.o26
+        kind: source
+        show: "h:bukhari-6018"
+        rationale: "Source use from lesson 26: a number does not carry added words."
+        type: choice
+        prompt: "An invented card cites this report for the claim that guests may stay as long as they like. What can you say?"
+        options:
+          - { id: not, text: "The report shown does not say how long a guest may stay.", correct: true, feedback: "Yes. It speaks of generosity, and the length of a stay is not in it as described." }
+          - { id: yes, text: "The report supports it, since generous hosts set no limit.", feedback: "That is an added reasoning step. The report shown sets out no length either way." }
+          - { id: short, text: "The report shows that guests should leave after one night.", feedback: "Nothing shown gives a number of nights." }
+        unsure: "Which words about time can you point to?"
+        hint: "Compare each part of the claim with the report shown."
+      - id: hd-g09.u7.ca.4
+        goal: hd-g09.u7.o28
+        kind: apply
+        rationale: "Application of lesson 28: choosing what to send."
+        type: choice
+        prompt: "Rania finds two different gradings of a report on two invented pages. What should she send her teacher?"
+        options:
+          - { id: both, text: "The report, both gradings with who gave them, and her question.", correct: true, feedback: "Yes. The teacher can see the disagreement and where each came from." }
+          - { id: one, text: "The grading she prefers, so that the question stays simple.", feedback: "Leaving one out hides the problem she needs help with." }
+          - { id: none, text: "A request for the right answer, without the pages or names.", feedback: "Without the report and gradings the teacher cannot start." }
+        unsure: "What is it that Rania cannot settle?"
+        hint: "Ask what the reader needs in order to see the difficulty."
+      - id: hd-g09.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error that an unfound claim is fake."
+        type: choice
+        prompt: "A museum label (invented) quotes an old proverb. You cannot find it in the one dictionary you have. What is fair to say?"
+        options:
+          - { id: mine, text: "I did not find it in the dictionary I used.", correct: true, feedback: "Yes. It matches what you did." }
+          - { id: fake, text: "The museum made the proverb up.", feedback: "One dictionary cannot show that, and it accuses someone." }
+          - { id: true, text: "It is genuine, because a museum printed it.", feedback: "The label is the claim. Your search did not confirm it." }
+        unsure: "What did you do, and what did you see?"
+        hint: "Ask how far your search reached."
+  b:
+    id: hd-g09.u7.cb
+    title: Check B
+    items:
+      - id: hd-g09.u7.cb.1
+        goal: hd-g09.u7.o28
+        kind: recall
+        rationale: "Recall from lesson 28 of where safety concerns go."
+        type: choice
+        prompt: "A message asks a child to keep a dangerous dare secret. What comes first?"
+        options:
+          - { id: adult, text: "Telling a trusted adult.", correct: true, feedback: "Yes. Safety does not wait for any check. Tell another adult if needed." }
+          - { id: check, text: "Finding out whether the report it quotes is real.", feedback: "The danger is there whatever the report says. Tell an adult first." }
+          - { id: reply, text: "Replying to ask the sender to explain.", feedback: "Replying can draw the child further in. Tell an adult." }
+        unsure: "Is anyone at risk while the checking happens?"
+        hint: "Ask what cannot wait."
+      - id: hd-g09.u7.cb.2
+        goal: hd-g09.u7.o26
+        kind: meaning
+        rationale: "Meaning of a grading label, from lesson 26."
+        type: choice
+        prompt: "What is a grading of a report?"
+        options:
+          - { id: judge, text: "A named scholar's or collection's judgement of its strength.", correct: true, feedback: "Yes. It comes from someone and can be traced to a place." }
+          - { id: count, text: "A count of how many people have shared the report online.", feedback: "Sharing measures spread, not strength." }
+          - { id: mark, text: "The quotation marks that are placed around the wording.", feedback: "Marks only present words as a quotation." }
+        unsure: "Who gives a grading?"
+        hint: "Ask where a grading comes from."
+      - id: hd-g09.u7.cb.3
+        goal: hd-g09.u7.o27
+        kind: source
+        show: "q:17:36"
+        rationale: "Source use from lesson 27: what 17:36 says and where our step begins."
+        type: sort
+        prompt: "Sort each sentence about the verse shown."
+        categories:
+          - { id: verse, label: "In the verse" }
+          - { id: ours, label: "Our own step or addition" }
+        items:
+          - { id: follow, text: "Do not follow what you have no knowledge of.", category: verse, feedback: "This is the verse's instruction." }
+          - { id: asked, text: "Hearing, sight and heart will each be asked about.", category: verse, feedback: "The verse states this." }
+          - { id: posts, text: "So write a search record for each post.", category: ours, feedback: "A useful habit of ours. The verse mentions no posts or records." }
+          - { id: fake, text: "Whatever one search misses is false.", category: ours, feedback: "The verse says nothing of the kind, and it goes beyond what a search shows." }
+        hint: "Ask which words you could point to in the passage."
+      - id: hd-g09.u7.cb.4
+        goal: hd-g09.u7.o25
+        kind: apply
+        rationale: "Application of lesson 25 to a new post."
+        type: choice
+        prompt: "An invented leaflet says a companion reported a saying about trees, and that our street must plant ten. Which is the added conclusion?"
+        options:
+          - { id: street, text: "That the street must plant ten trees.", correct: true, feedback: "Yes. It needs support of its own, apart from the report." }
+          - { id: comp, text: "That a companion reported the saying.", feedback: "This is the attribution, a claim about who passed it on." }
+          - { id: saying, text: "That there is a saying about trees.", feedback: "This is the claim about the words themselves." }
+        unsure: "Which part is about the leaflet's own plan?"
+        hint: "Ask which part goes past the report."
+      - id: hd-g09.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error that an unfound claim is fake."
+        type: choice
+        prompt: "A timetable rumour (invented) is not on the one noticeboard you checked. What should you do next?"
+        options:
+          - { id: ask, text: "Say it was not on that board and ask whoever sets the timetable.", correct: true, feedback: "Yes. It records the limit and goes to someone who can know." }
+          - { id: deny, text: "Tell people the rumour is false, since the board does not show it.", feedback: "The board may not be up to date or may not list this." }
+          - { id: spread, text: "Pass it on as likely, since the board does not say it is wrong.", feedback: "Silence on a board does not support the rumour." }
+        unsure: "Who would know for sure?"
+        hint: "Ask what your one check could and could not show."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

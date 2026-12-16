@@ -1,0 +1,149 @@
+# The companion episode for Hadith 9. A script only: no audio exists, and the page says so.
+id: hd-g09.podcast
+episode: HD-G09-EN-01
+course_edition: "2026.12-ai.1"
+title: "A post quotes a hadith: how would you check it?"
+language: en
+target_minutes: 12
+question: How do you check a quotation and say only what you found?
+summary: |
+  Two voices walk through the course in about twelve minutes: chain and text, how scholars studied narrators, the words they grade with, editions and numbers, and how to verify a quotation against a named edition without claiming more than you checked. You are asked to pause and answer out loud or in your head.
+key_ideas:
+  - A report has a chain and a text, and each can show only some things.
+  - A grading belongs to a named scholar or collection. You quote it; you do not make it.
+  - Say what you checked, what you found and what you did not check.
+pause_questions:
+  - What does this post claim, one claim at a time?
+  - What did you actually check, and what did you not check?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+  - id: reciter
+    role: Reciter
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Recitation of Qur'an 17:36: a human reciter, under a written licence that allows free redistribution; not yet chosen. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: hd-g09.podcast.c1
+    start: "0:00"
+    title: A post arrives
+    action: Pause and list every claim the post makes.
+    lessons: [hd-g09.u7.l25]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Hadith 9, Read the chain, check the claim. It lasts about twelve minutes. The course teaches from within mainstream Sunni Islam. It never asks you to grade a report, and it gives no rulings. Nobody is listening to your answers.
+      - who: learner
+        text: I saw a post. It shows a sentence, says it is from Sahih al-Bukhari, gives a number and adds, share it and your week will go well.
+      - who: guide
+        text: Before judging it, split it. It says someone spoke these words. It gives a book and a number. It may say the report is sound. And it promises a good week. Those are four claims, and they need four different checks. The request to share is not a claim. It is a push to act.
+      - who: guide
+        text: Pause. Say the claims out loud, one at a time.
+  - id: hd-g09.podcast.c2
+    start: "1:35"
+    title: Chain and text
+    action: Say what a chain shows and what it does not.
+    lessons: [hd-g09.u1.l1, hd-g09.u1.l4]
+    lines:
+      - who: learner
+        text: What makes a report a report?
+      - who: guide
+        text: It has two parts. The chain, called the isnad, is the list of people who passed it on. The text, called the matn, is what they passed on. Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab, says that actions are judged by their intentions.
+      - who: learner
+        text: So a long chain of good names proves it?
+      - who: guide
+        text: No. A chain is a claim about a route. Scholars study each person in it and each link between them, and this takes wide knowledge. You can say what they ask. Judging the answers is not your task.
+      - who: guide
+        text: Pause. Name one question scholars ask about a narrator.
+  - id: hd-g09.podcast.c3
+    start: "3:20"
+    title: Words for grading
+    action: Say who gave a grading before you repeat it.
+    lessons: [hd-g09.u3.l9, hd-g09.u3.l11]
+    lines:
+      - who: learner
+        text: People write sahih under a post. What does sahih mean?
+      - who: guide
+        text: In one well-known definition, Ibn Hajar, quoted in the museum's record, requires an upright narrator of complete accuracy, a connected chain, and freedom from hidden defect and anomaly. That is a lot to check. It is why a grading belongs to a scholar who has checked it.
+      - who: guide
+        text: Sunan Abi Dawud 4398 shows why the name matters. A website shows al-Albani grading it sound, and a dataset lists Zubayr Ali Zai grading it weak. We have not read their reasons, so we say that they differ, and we do not choose.
+      - who: learner
+        text: So if I cannot find a grading, I should not write one.
+  - id: hd-g09.podcast.c4
+    start: "5:10"
+    title: Do not follow what you do not know
+    action: Say what you would write when your search finds nothing.
+    lessons: [hd-g09.u7.l27]
+    lines:
+      - who: learner
+        text: What if I search and find nothing? Then it is fake.
+      - who: guide
+        text: Listen to a verse, and then its meaning in English.
+      - who: reciter
+        text: Recitation of Surah al-Isra, verse 36, by a human reciter.
+      - who: guide
+        quote: "q:17:36"
+      - who: guide
+        text: The verse says not to follow what you have no knowledge of. Our own step is to use it in both directions. Passing a claim on as true can go beyond what you know, and so can calling it false when you have only failed to find it. Say not found by me, and say where you looked and when.
+      - who: guide
+        text: Pause. Write the one sentence you would send.
+  - id: hd-g09.podcast.c5
+    start: "7:00"
+    title: Which book do you mean?
+    action: Give a reference with all of its parts.
+    lessons: [hd-g09.u6.l21, hd-g09.u6.l22]
+    lines:
+      - who: learner
+        text: Is a number enough?
+      - who: guide
+        text: Not on its own. Give the collection, the number, the narrator, the edition or website you opened, and the date. Editions and websites can number reports differently. One report in Sahih Muslim carried the label 35.02 in one dataset and 35 b on a website.
+      - who: learner
+        text: And if I cannot open an edition?
+      - who: guide
+        text: Then say so. Say that you used the school's description, which is not a translation and not the Arabic report.
+  - id: hd-g09.podcast.c6
+    start: "8:40"
+    title: Verify a quotation
+    action: Name what was added, lost or changed.
+    lessons: [hd-g09.u8.l30, hd-g09.u8.l31]
+    lines:
+      - who: learner
+        text: A poster says, a hadith tells us to stay silent. Is that right?
+      - who: guide
+        text: Compare it with the report. Sahih al-Bukhari 6018, narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent. These are our words.
+      - who: learner
+        text: The poster dropped say what is good, and dropped the neighbour and the guest.
+      - who: guide
+        text: Yes. Write that as lost. Do not say the writer lied. Say the poster is shorter than the report.
+      - who: guide
+        text: Pause. Write your own note with one line for what you did not check.
+  - id: hd-g09.podcast.c7
+    start: "10:20"
+    title: Correct kindly
+    action: Draft a reply that attacks nobody.
+    lessons: [hd-g09.u8.l32]
+    lines:
+      - who: learner
+        text: How do I tell my friend without embarrassing them?
+      - who: guide
+        text: The Qur'an asks those who call to God's way to do it with wisdom and fair speech. Taking that manner into a small correction is our own step. State the difference plainly and kindly, and consider a private message. Then stop. You have done what you can.
+      - who: learner
+        text: And the final exhibition?
+      - who: guide
+        text: You verify one invented post against an edition you name, and present your note with its limits. The course has thirty-two lessons in eight units. Start wherever you like. Thank you for listening.
+pronunciation:
+  - { term: "isnad", say: "iss-NAAD" }
+  - { term: "matn", say: "MAT-n" }
+  - { term: "Sahih al-Bukhari", say: "sa-HEEH al-boo-KHAA-ree" }
+  - { term: "Ibn Hajar", say: "IB-n HA-jar" }
+  - { term: "Sunan Abi Dawud", say: "SOO-nan a-bee daa-WOOD" }
+prohibited:
+  - Do not grade any report or call a real saying fabricated.
+  - Do not add rulings.
+  - Do not use real people, platforms or current events as examples.
+sources: ["h:bukhari-1", "h:abudawud-4398", "q:17:36", "h:bukhari-6018"]
+disclosure: This script was written by an AI (Claude) and reviewed by other AI systems. No teacher or scholar has reviewed it. Voices, when recorded, will be disclosed.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

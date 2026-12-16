@@ -1,0 +1,153 @@
+id: hd-g09.u2.l6
+unit: hd-g09.u2
+number: 6
+slug: the-missing-link
+title: The missing link
+question: How can a link be missing?
+outcome:
+  id: hd-g09.u2.o6
+  can: spot a gap in a dated chain and say what the dates do and do not show
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: link, term: link, plain: "the step in a chain where one person receives a report from another" }
+  - { id: broken, term: broken chain, plain: "a chain that is not connected, because someone is missing between two names" }
+  - { id: mursal, term: mursal, plain: "as Ibn Hajar uses it, a report where a Successor cites Prophet Muhammad without naming who told him" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A story from long before
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented town archive holds a note by Cato, born in 1955. It says, "Aren said the old bridge was painted green." The archive also shows that Aren died in 1950. The handwriting is neat and both names are clear.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can you tell from the two dates?
+        options:
+          - { id: gap, text: "Cato did not hear this from Aren in person.", correct: true, feedback: "Yes. Aren died before Cato was born. Something or someone stands between them." }
+          - { id: false, text: "The bridge was not painted green at any time.", feedback: "A gap in the chain does not show what colour the bridge was." }
+          - { id: lie, text: "Cato made the story up and then used Aren's name.", feedback: "Cato may have had it from someone else. The dates do not show intent." }
+        unsure: "Put the two lives on one line. Do they meet?"
+        hint: "Ask whether the two people were ever alive at the same time."
+
+  - id: read
+    title: Broken chains
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          A chain names who received a report from whom. Each step is a *link*. When someone is missing between two names, the chain is *broken*. One Arabic term for this is munqati'.
+
+          Scholars have defined this term in more than one way. The museum's record quotes Ibn al-Salah, who found closest the view that it covers any chain that is not connected.
+      - type: gloss
+        term: link
+      - type: gloss
+        term: broken
+      - type: figure
+        asset: hd-g09-u2-lifetimes
+      - type: text
+        text: |
+          Dates help. The museum's record, citing the Encyclopaedia of Islam, says that birth and death years mattered because they show whether people could have met.
+
+          Notice the word "could". Lives that overlap leave a meeting possible. They do not show that it happened, or that this report passed between the two.
+
+          One special kind of gap is called *mursal*. In Ibn Hajar's account, a Successor reports what Prophet Muhammad said or did without naming who told him. A Successor belongs to a generation after the companions.
+      - type: gloss
+        term: mursal
+      - type: more
+        title: Why a mursal report raises a question
+        text: "The museum's record, quoting Ibn Hajar, says the missing person is unknown: it could be a companion or another Successor, and a Successor could be weak or trustworthy. Sunni scholars differ on whether, and when, such a report may be used as proof. This course does not choose between them."
+        source: "w:museum-records"
+      - type: example
+        title: "A worked example: read the dates"
+        setup: "An invented chain: Dina has it from Belu, and Belu from Aren. Aren lived from 1900 to 1950, Belu from 1925 to 2000, and Dina from 2005."
+        moves:
+          - { label: Aren to Belu, text: "Their lives overlap. A meeting is possible but not yet shown." }
+          - { label: Belu to Dina, text: "Belu died before Dina was born. There is a gap here." }
+          - { label: Report it, text: "\"This chain is broken between Belu and Dina.\" Do not add that the story is false." }
+
+  - id: try
+    title: Check the pairs
+    minutes: 4
+    blocks:
+      - type: sort
+        id: pairs
+        evidence: guided
+        prompt: In this invented archive, could the second person have heard the first one directly?
+        categories:
+          - { id: possible, label: Possible from the dates }
+          - { id: no, label: Not possible from the dates }
+        items:
+          - { id: p1, text: "Ivo (1910 to 1980), then Mara (born 1940)", category: possible, feedback: "Mara was 40 when Ivo died. The dates allow it, but do not show it." }
+          - { id: p2, text: "Selim (1890 to 1930), then Oda (born 1945)", category: no, feedback: "Selim died fifteen years before Oda was born." }
+          - { id: p3, text: "Runa (1950 to 2015), then Pavo (born 1975)", category: possible, feedback: "Pavo was 40 when Runa died. A meeting still needs other evidence." }
+          - { id: p4, text: "Nilo (1920 to 1960), then Kesi (born 1990)", category: no, feedback: "Nilo died thirty years before Kesi was born." }
+        after: "Dates can rule a direct hearing out. On their own they cannot show that one took place."
+        hint: "Compare the first person's last year with the second person's first."
+
+  - id: repair
+    title: Famous names do not close a gap
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is "Both names are famous, so the link is sound." Fame tells you that people know the names. It does not put two people in the same place, or even the same century.
+      - type: choice
+        id: famous
+        evidence: guided
+        prompt: An invented chain joins two well-known poets, one of whom died before the other was born. What should you say?
+        options:
+          - { id: gap, text: "There is a gap between them, famous or not.", correct: true, feedback: "Yes. The dates rule out a direct hearing." }
+          - { id: sound, text: "The link holds, since careful poets would not misquote.", feedback: "Care cannot make two people meet. Who passed it on in between?" }
+          - { id: forged, text: "The later poet invented the words and lied about them.", feedback: "A gap does not show intent. The words may have come through others." }
+        unsure: "What would have to be true for one to hear the other?"
+        hint: "Set the names aside and look at the years."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented science club finds a recipe for a plant dye. It reads, "From Teacher Yara, who had it from Mr. Sol." Club lists show that Yara and Mr. Sol were both members from 2001 to 2008. Nothing else mentions the recipe.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the fairest description of the link between Mr. Sol and Yara?
+        options:
+          - { id: could, text: "They could have met; the lists do not show more.", correct: true, feedback: "Yes. The shared years allow it. The passing on of the recipe rests on the note." }
+          - { id: proved, text: "It is proved, because their years in the club are the same.", feedback: "Sharing a club and years does not show what passed between them." }
+          - { id: broken, text: "It is broken, because nothing else mentions the recipe.", feedback: "Silence elsewhere does not show that someone is missing between them." }
+        reason:
+          prompt: What do the club lists add?
+          options:
+            - { id: chance, text: "They show there was an opportunity for the two to meet.", correct: true, feedback: "Right. Opportunity is one piece of evidence." }
+            - { id: words, text: "They show the recipe's wording was kept without a change.", feedback: "Membership lists say nothing about wording." }
+            - { id: truth, text: "They show the dye will work as the recipe says it will.", feedback: "Whether a recipe works is a different question from who passed it on." }
+        unsure: "Ask what a list of members records, and what it does not."
+        hint: "Separate what was possible from what is shown to have happened."
+        retry:
+          prompt: "A second note says, \"From Mr. Sol, who had it from Dr. Quill.\" Dr. Quill died in 1960 and Mr. Sol was born in 1970. How do you describe this link?"
+          options:
+            - { id: gap, text: "No direct hearing, so a step is missing.", correct: true, feedback: "Yes. The dates show a gap." }
+            - { id: could, text: "A meeting is possible, though the note does not prove it.", feedback: "Check the years: Dr. Quill had died ten years before Mr. Sol was born." }
+            - { id: false, text: "The recipe is wrong, so the club should not record the note.", feedback: "A gap does not test the recipe. The note can be recorded with the gap marked." }
+
+recall:
+  - { id: hd-g09.u2.l6.r1, q: "What is a broken chain?", a: "A chain that is not connected, because someone is missing between two names. Scholars have defined the Arabic term munqati' in more than one way." }
+  - { id: hd-g09.u2.l6.r2, q: "What can birth and death years show about a link, and what can they not show?", a: "They can show whether two people could have met. Overlapping lives do not show that they did, or that this report passed between them." }
+
+explore:
+  - title: Draw your own gap
+    text: "Invent a chain of three people with birth and death years, so that one link is possible and one is not. Swap the pages of your work and your answer a day later, and check it again."
+    answer: "In the impossible link, one person's death year comes before the other's birth year."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a time line from 1880 to 2020. Add a bar for each person in the four pairs of the sorting task, using a short arrow for someone still alive. Circle the pairs whose bars do not touch. The answers are on the answer page.

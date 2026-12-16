@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: hd-g09.bridge.reference
+    title: The parts of a reference
+    minutes: 2
+    idea: |
+      A reference to a report names the collection, the number and the narrator, for example Sahih al-Bukhari 6018, narrated by Abu Hurayrah. The narrator is the person who reported it. The collector gathered it into a book. They are not the same.
+    question:
+      id: reference
+      prompt: "In Sahih al-Bukhari 6018, narrated by Abu Hurayrah, who is Abu Hurayrah?"
+      options:
+        - id: narrator
+          text: "The person who reported it."
+          correct: true
+          feedback: "Yes. Al-Bukhari is the collector; Abu Hurayrah is the narrator."
+        - id: collector
+          text: "The person who compiled the book."
+          feedback: "The compiler is named in the title of the collection, al-Bukhari."
+        - id: speaker
+          text: "The person whose words the report gives."
+          feedback: "A report gives words or acts that the narrator reports, often of Prophet Muhammad. The narrator is the one who reports."
+      unsure: "Whose name is in the book's title, and whose name follows the word narrated?"
+      hint: "Ask who wrote the book and who told the report."
+    example: |
+      "Sahih al-Bukhari 1, narrated by Umar ibn al-Khattab": collection, number, narrator.
+    used_in: "Every unit."
+  - id: hd-g09.bridge.context
+    title: Parallel reports and context
+    minutes: 2
+    idea: |
+      The same teaching can be reported more than once, sometimes in different words. A report also has a setting: who was asked to do what, and when. Reading a report without its setting can change what it seems to say.
+    question:
+      id: context
+      prompt: "A friend quotes one half of a sentence from a report. What should you check first?"
+      options:
+        - id: rest
+          text: "What the rest of the report says."
+          correct: true
+          feedback: "Yes. The other half may hold a condition that changes the meaning."
+        - id: popular
+          text: "How many people shared it."
+          feedback: "Sharing shows interest, not what the report says."
+        - id: length
+          text: "Whether it is long enough to be a hadith."
+          feedback: "Length does not tell you anything about what is in a report."
+      unsure: "What might a missing half of a sentence contain?"
+      hint: "Ask what could have been cut off."
+    example: |
+      "Say what is good or stay silent" is only part of a longer report about what a believer does.
+    used_in: "Units 5, 7 and 8."
+  - id: hd-g09.bridge.restraint
+    title: Restraint in quoting
+    minutes: 2
+    idea: |
+      Quoting with care means not adding words, not putting your own view in the mouth of Prophet Muhammad, and saying when you are unsure. It is better to say I have not checked this than to pass on a sentence as fact.
+    question:
+      id: restraint
+      prompt: "You remember a saying but not where it comes from. What is the careful way to share it?"
+      options:
+        - id: honest
+          text: "Say you have not checked it and name no source."
+          correct: true
+          feedback: "Yes. It does not claim more than you know."
+        - id: collection
+          text: "Say it is in Bukhari, since it sounds like it."
+          feedback: "Naming a collection you have not checked makes a claim that may be false."
+        - id: certain
+          text: "State it as a hadith so people take it seriously."
+          feedback: "The wish to be taken seriously is not a source."
+      unsure: "What do you actually know about where it comes from?"
+      hint: "Ask what you would be claiming by naming a book."
+    example: |
+      "I have heard this, but I have not found a source yet" is an honest sentence.
+    used_in: "Units 6, 7 and 8."
+  - id: hd-g09.bridge.chain
+    title: Chain and text in one minute
+    minutes: 2
+    idea: |
+      A report has two parts: the chain of people who passed it on, called the isnad, and the text they passed on, called the matn.
+    question:
+      id: parts
+      prompt: "In a report, which part is the list of people who passed it on?"
+      options:
+        - id: isnad
+          text: "The isnad."
+          correct: true
+          feedback: "Yes. The isnad is the chain; the matn is the text."
+        - id: matn
+          text: "The matn."
+          feedback: "The matn is the text that was passed on."
+        - id: title
+          text: "The collection's title."
+          feedback: "A title names the book, not the people who passed one report on."
+      unsure: "One word means the chain and one means the text. Which is which?"
+      hint: "Recall which word goes with the people."
+    example: |
+      In Sahih al-Bukhari 1, the names from al-Humaydi back to Umar are the isnad. The words about intentions are the matn.
+    used_in: "Unit 1."

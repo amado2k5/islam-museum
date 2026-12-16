@@ -1,0 +1,149 @@
+id: hd-g09.u3.l9
+unit: hd-g09.u3
+number: 9
+slug: five-conditions-of-a-sound-report
+title: Five conditions
+question: What does Ibn Hajar require of a sound report?
+outcome:
+  id: hd-g09.u3.o9
+  can: match the conditions in Ibn Hajar's definition to what each one guards against
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: upright, term: upright, plain: "for Ibn Hajar, settled in a character that holds a narrator to piety and decent conduct" }
+  - { id: hidden, term: hidden defect, plain: "a concealed flaw that damages a report" }
+  - { id: anomaly, term: anomaly, plain: "a narrator contradicting someone who carries more weight" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. A pupil checks a message about a school trip. It came from a friend who is very honest. The friend heard it from someone else, long ago, and often mixes up dates. The pupil says, "My friend is honest, so the date must be right."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading on, what is the biggest gap in the pupil's reasoning?
+        options:
+          - { id: memory, text: "Honesty alone does not show the date was kept correctly.", correct: true, feedback: "Yes. An honest person can still remember a date wrongly." }
+          - { id: liar, text: "An honest friend is probably hiding the real date.", feedback: "Nothing in the case suggests hiding. The trouble named is mixing up dates." }
+          - { id: enough, text: "There is no gap, since honest people pass things on correctly.", feedback: "The story says the friend often mixes up dates, so honesty has not protected the date." }
+        unsure: "List what the story says about the friend. Which fact bears on the date?"
+        hint: "What can go wrong even when nobody means to mislead?"
+
+  - id: read
+    title: Read the definition
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Ibn Hajar al-Asqalani was a Sunni hadith scholar. The museum's record quotes his book Nuzhat al-Nazar. There he describes the report that is *sahih*, sound, in itself. It is a solitary report carried by an upright narrator of complete accuracy, with a connected chain, free of hidden defect and anomaly.
+
+          A solitary report here means one not passed on so widely that scholars count it as mass-transmitted. It does not have to mean that only one person told it.
+      - type: gloss
+        term: upright
+      - type: gloss
+        term: hidden
+      - type: gloss
+        term: anomaly
+      - type: text
+        text: |
+          The record explains two more words. Accuracy covers memory, so that a narrator can recall what was heard. It also covers a written copy kept safe until it is passed on. A connected chain has no gap: each narrator heard the report from his teacher.
+      - type: figure
+        asset: hd-g09-u3-five-conditions
+        state: before
+      - type: example
+        title: A worked example, using our own matching
+        setup: "For each condition, ask what trouble it keeps out."
+        moves:
+          - { label: Upright, text: "A carrier whose conduct gives reason not to rely on him." }
+          - { label: Complete accuracy, text: "Slips of memory, or a written copy that was not kept safe." }
+          - { label: Connected chain, text: "A gap between one narrator and the next." }
+          - { label: No hidden defect, text: "A damaging flaw that does not show at first." }
+          - { label: No anomaly, text: "A version that goes against someone weightier." }
+      - type: more
+        title: Sound reports have ranks
+        source: "w:museum-records"
+        text: |
+          The same record says that sound reports differ in rank, because the qualities behind them differ in strength. It also separates a report sound in itself from one declared sound through another route. The next lesson meets that second idea.
+
+  - id: try
+    title: Match the trouble
+    minutes: 5
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: "Each problem is invented. Which of these conditions does it most directly concern?"
+        categories:
+          - { id: upright, label: Upright }
+          - { id: accuracy, label: Accuracy }
+          - { id: chain, label: Connected chain }
+          - { id: anomaly, label: No anomaly }
+        items:
+          - { id: copy, text: "A narrator's notebook was changed by others before he read from it.", category: accuracy, feedback: "Keeping the written copy safe is part of accuracy." }
+          - { id: gap, text: "The second person in a list was born after the first person died.", category: chain, feedback: "They cannot have met, so there is a gap." }
+          - { id: clash, text: "One narrator's version goes against that of a much weightier one.", category: anomaly, feedback: "This is what anomaly means in the definition." }
+          - { id: conduct, text: "A narrator is known to cheat people openly.", category: upright, feedback: "Open wrongdoing bears on whether he is upright." }
+        after: "Meeting one condition does not make up for failing another in this definition of a report sound in itself."
+        hint: "Ask what broke: the person's conduct, the keeping of the words, the link, or the agreement with others."
+
+  - id: repair
+    title: Repair a quick answer
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A quick answer says, "A chain of respected names is enough." In Ibn Hajar's definition it is not. The same definition also asks about accuracy, links, hidden defects and anomaly. Checking these is the work of trained scholars, not a test for you to run.
+      - type: choice
+        id: names
+        evidence: guided
+        prompt: Which reply fixes the quick answer?
+        options:
+          - { id: more, text: "Good names matter, and the definition asks for more than that.", correct: true, feedback: "Yes. It keeps what is true and adds what is missing." }
+          - { id: none, text: "Who the narrators are makes no difference to whether a report is sound.", feedback: "The definition asks for upright, accurate narrators, so who they are matters." }
+          - { id: self, text: "Any reader can settle it by counting the names in the chain.", feedback: "A count shows none of the five conditions on its own." }
+        unsure: "Which part of the quick answer is true, and which part goes too far?"
+        hint: "Look for the reply that neither throws the names away nor stops at them."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case. A club keeps a record of who told whom about a rule. Every person in the line is known to be honest and careful, and each heard it from the one before. A much more reliable keeper of the rule gives a different version.
+      - type: choice
+        id: club
+        evidence: independent
+        prompt: Which of Ibn Hajar's conditions does this invented case raise a question about?
+        options:
+          - { id: anomaly, text: "Freedom from anomaly.", correct: true, feedback: "Yes. The version goes against someone who carries more weight." }
+          - { id: chain, text: "A chain with no gap in it.", feedback: "The case says each heard it from the one before, so no gap is shown." }
+          - { id: upright, text: "Upright narrators.", feedback: "The case says they are honest. Nothing given counts against their conduct." }
+        reason:
+          prompt: What in the case points to that condition?
+          options:
+            - { id: clash, text: "A weightier keeper gives another version.", correct: true, feedback: "Yes. That disagreement is the sign." }
+            - { id: club, text: "The rule belongs to a club and not to a book.", feedback: "Where the rule is kept is not one of the conditions." }
+        unsure: "Which fact in the story is different from what you would hope for?"
+        hint: "Set aside everything that goes well in the story. What is left?"
+        retry:
+          prompt: "Invented case. A line of honest people pass on a notice. One of them often forgets numbers, and the notice is mainly a number. Which condition is in question?"
+          options:
+            - { id: acc, text: "Accuracy.", correct: true, feedback: "Yes. The doubt is about keeping the number correctly." }
+            - { id: upr, text: "Uprightness.", feedback: "Forgetting is not wrongdoing, and the people are said to be honest." }
+            - { id: chn, text: "Connection.", feedback: "The case shows no missing link between them." }
+
+recall:
+  - { id: hd-g09.u3.l9.r1, q: "What five things does Ibn Hajar's definition of a report sound in itself ask for?", a: "An upright narrator, complete accuracy, a connected chain, no hidden defect and no anomaly." }
+  - { id: hd-g09.u3.l9.r2, q: "Why is honesty not the same as accuracy?", a: "An honest person can still forget or mix up what was heard, or keep a written copy badly." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the five conditions down the left side of a sheet: upright, complete accuracy, connected chain, no hidden defect, no anomaly. Beside each, write in your own words one trouble it keeps out. Cover the right side and say each trouble from memory.

@@ -1,0 +1,138 @@
+id: hd-g09.u6.l23
+unit: hd-g09.u6
+number: 23
+slug: whose-words-in-translation
+title: Whose words are these
+question: How is a translation different from the report?
+outcome:
+  id: hd-g09.u6.o23
+  can: say whose words a translation, a description and an explanation each give
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: translation, term: translation, plain: "someone's putting of words from one language into another" }
+  - { id: description, term: description, plain: "a telling in your own words of what a report says" }
+sources: ["h:bukhari-10"]
+
+steps:
+  - id: open
+    title: Three sentences
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented class, Kamal reads an English sentence and says: these are the exact words of Prophet Muhammad. Layla asks who wrote the English.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which answer to Layla is the most careful?
+        options:
+          - { id: translator, text: "A translator wrote the English, to give the report's meaning.", correct: true, feedback: "Yes. The report comes in Arabic, and the English is a person's rendering of it." }
+          - { id: speaker, text: "Prophet Muhammad wrote the English sentence himself.", feedback: "The report comes to us in Arabic. Ask who turned it into English." }
+          - { id: nobody, text: "Nobody wrote it, since the report's meaning speaks for itself.", feedback: "Every English sentence was chosen by someone. Ask who made the choices." }
+        unsure: "In which language does the report come to us, and who changed it?"
+        hint: "Ask who picked each English word."
+
+  - id: read
+    title: Layers of words
+    minutes: 7
+    blocks:
+      - type: figure
+        asset: hd-g09-u6-layers
+      - type: source
+        ref: "h:bukhari-10"
+        teach_heading: The school describes it
+        teach: |
+          A report in Sahih al-Bukhari (number 10), narrated by Abdullah ibn Amr, says that a Muslim is one from whose tongue and hand other Muslims are safe, and that one who migrates leaves what Allah has forbidden.
+        applies: |
+          That sentence is the school's own telling in English. It is not a translation to quote, and it is not the Arabic report. The school checked the report in Arabic and English in an open dataset on 16 December 2026.
+      - type: gloss
+        term: translation
+      - type: gloss
+        term: description
+      - type: text
+        text: |
+          Keep four layers apart, as our own tool. First, the report's Arabic text, handed down through a chain. Second, a translation, which is a named or unnamed person's choice of words. Third, a description, which shortens in your own words. Fourth, your explanation of what it means for you.
+
+          A translation can be careful and still differ from another, because languages do not match word for word. So say which translation you used, and do not place a description inside quotation marks.
+      - type: example
+        title: A worked example
+        setup: "An invented story sentence, not a report, is put into English twice."
+        moves:
+          - { label: Version one, text: "Tariq writes: keep the door shut. He is the translator, so the English is his." }
+          - { label: Version two, text: "Lina writes: close the door and leave it closed. The same source, other words." }
+          - { label: What to say, text: "Name who translated. If you only summarise, say: in my own words." }
+
+  - id: try
+    title: Sort the layers
+    minutes: 4
+    blocks:
+      - type: sort
+        id: layers
+        evidence: guided
+        prompt: These notes are all about an invented study card. Whose words is each?
+        categories:
+          - { id: tr, label: A translator's words }
+          - { id: desc, label: A summary in our own words }
+          - { id: own, label: An explanation or step of ours }
+        items:
+          - { id: named, text: "English printed with the line: translated by an invented translator, Ines Vale.", category: tr, feedback: "The card names the person who chose the English." }
+          - { id: short, text: "In my own words, the report ties being a Muslim to not harming others.", category: desc, feedback: "It announces that the writer is restating." }
+          - { id: apply, text: "I think this also applies to messages typed in anger.", category: own, feedback: "The writer is taking a step beyond what the report names." }
+          - { id: gist, text: "In brief, the report mentions both speech and action, told in the card's own words.", category: desc, feedback: "It is a short restatement by the card's writer." }
+        hint: "Ask who chose the words, and what that person was trying to do."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: choice
+        id: quotes
+        evidence: guided
+        prompt: "An invented post puts a sentence from the school's description in quotation marks and calls it the words of Prophet Muhammad. What fits best?"
+        options:
+          - { id: unquote, text: "Remove the marks and say it is a description, with the reference.", correct: true, feedback: "Yes. The marks promised exact words, and a description does not give them." }
+          - { id: keep, text: "Keep the marks, since the meaning is close enough to what the report says.", feedback: "Close meaning is not exact words. Ask what quotation marks promise." }
+          - { id: delete, text: "Say the report does not exist, since the marks were wrong.", feedback: "The report is still there in the collection. Only the presentation was wrong." }
+        unsure: "What does a reader expect when words stand inside quotation marks?"
+        hint: "Ask what promise the marks make to a reader."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented app called Quillboard, two posts give different English for the same numbered report. One says it uses a translation by Rowan Abbey, an invented translator. The other names nobody.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the fair thing to say?
+        options:
+          - { id: choices, text: "They may render one text differently; find who translated each and compare.", correct: true, feedback: "Yes. Different English need not mean different reports. The translator and the source help you check." }
+          - { id: fake, text: "One post must be false, because one numbered report can only have one English form.", feedback: "Two honest translations can differ. Look at the reference and the source text first." }
+          - { id: named, text: "The named one must be right, because it gives a translator.", feedback: "A name lets you check it, but does not by itself show that it is accurate." }
+        reason:
+          prompt: Why can two translations differ?
+          options:
+            - { id: choice, text: "A translator must choose words, and languages do not match exactly.", correct: true, feedback: "Yes. Choice is part of translating." }
+            - { id: lie, text: "A translator who differs from another translator must be adding ideas of their own.", feedback: "Difference is normal. Judge the words against the source, not the person's heart." }
+            - { id: number, text: "The report's number has changed in one of them.", feedback: "A number is a label for finding it. It does not choose English words." }
+        unsure: "Who chose the English in each post?"
+        hint: "Ask what happens between one language and another."
+        retry:
+          prompt: "Another one. An invented teacher says: here is what the report says, in my own words. A pupil writes it down in quotation marks as Prophet Muhammad's words. What went wrong?"
+          options:
+            - { id: desc, text: "A description was presented as a quotation.", correct: true, feedback: "Yes. The teacher gave a restatement, and the marks claim exact words." }
+            - { id: chain, text: "The pupil should have graded the report first.", feedback: "Pupils do not grade reports. The problem is whose words are shown." }
+            - { id: short, text: "The pupil wrote it down too briefly to be useful.", feedback: "Length is not the problem. The claim that these are exact words is." }
+
+recall:
+  - { id: hd-g09.u6.l23.r1, q: "Whose words does a translation give?", a: "The translator's choice of words for a text in another language. It is not the same as the text it renders." }
+  - { id: hd-g09.u6.l23.r2, q: "Why should a description not be placed in quotation marks?", a: "Quotation marks promise exact words, and a description is a restatement in your own words." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four stacked boxes: Arabic report, translation, description, my explanation. Write one line in each about who chose the words. Use Sahih al-Bukhari 10 for the description box, without quotation marks, and write not opened in any box you did not see.

@@ -1,0 +1,171 @@
+id: hd-g09.u1.l4
+unit: hd-g09.u1
+number: 4
+slug: what-a-chain-cannot-settle
+title: Names are not enough
+question: What can a chain alone not settle?
+outcome:
+  id: hd-g09.u1.o4
+  can: state what else scholars must ask about each narrator and link in a chain
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: probity, term: probity, plain: "honesty and good character, as far as it can be judged from conduct" }
+  - { id: precision, term: precision, plain: "care and accuracy in remembering and passing something on" }
+  - { id: connected, term: connected chain, plain: "a chain with no missing link between one narrator and the next" }
+sources: ["h:bukhari-1", "w:museum-records"]
+
+steps:
+  - id: open
+    title: An impressive list
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rania sees an invented post. It shows a saying followed by eight impressive names. The post says, "Look at this chain. What more could you want?" Rania thinks there may be several more things to ask.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which question goes beyond just reading the names?
+        options:
+          - id: meet
+            text: Could each person have met the one they quote?
+            correct: true
+            feedback: "Yes. A list can name people who never met. This asks about the link."
+          - id: count
+            text: Are there eight names, or perhaps nine?
+            feedback: "Counting names says nothing about who they were or whether they met."
+          - id: sound
+            text: Do all of the names sound important and well known?
+            feedback: "Fame does not show that someone heard this report or remembered it well."
+        unsure: "Imagine two people in a list who lived far apart in time."
+        hint: "Ask what has to be true for one name to pass something to the next."
+
+  - id: read
+    title: What scholars ask
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: A chain to look at
+        teach: |
+          Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab, says actions are judged by intentions and gives an example about migration. Its chain runs from al-Bukhari through al-Humaydi, Sufyan, Yahya ibn Sa'id, Muhammad ibn Ibrahim and Alqamah ibn Waqqas to Umar.
+        applies: |
+          We use this chain to practise the questions. We are not grading it, and reading it yourself does not test anyone in it.
+      - type: text
+        text: |
+          The museum's record on the isnad says scholars studied narrators for their *probity* and *precision*, and looked into whether a chain was *connected* or broken.
+
+          Dates matter too. The record says birth and death years show whether narrators could have met those they are said to quote.
+      - type: more
+        title: Where this comes from
+        text: "This lesson draws on the museum's record on the isnad. It reports what scholars studied and what al-Hakim held about some chains; it does not grade any report."
+        source: "w:museum-records"
+      - type: gloss
+        term: probity
+      - type: gloss
+        term: precision
+      - type: gloss
+        term: connected
+      - type: text
+        text: |
+          Even this is not the whole story. The record reports that the scholar al-Hakim knew of some reports with very reliable people in the chain that he still held to be faulty. Finding such a fault takes wide knowledge and discussion with specialists.
+      - type: example
+        title: "A worked example: questions for one link"
+        setup: "Take the link from Sufyan to al-Humaydi. Here are the questions a scholar would ask. We do not answer them."
+        moves:
+          - { label: Person, text: "Is each of the two honest, and accurate in what he passes on?" }
+          - { label: Link, text: "Did al-Humaydi receive it from Sufyan, or is a step missing?" }
+          - { label: Whole, text: "Is there a hidden fault that only specialists would notice?" }
+
+  - id: try
+    title: Which kind of question?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Is each question about a person or about a link?
+        categories:
+          - { id: person, label: About a narrator }
+          - { id: link, label: About a link between two }
+        items:
+          - { id: i1, text: "Did this narrator remember and repeat things accurately?", category: person, feedback: "This is about one narrator's precision." }
+          - { id: i2, text: "Were the two alive at the same time?", category: link, feedback: "This asks whether a handover between the two was possible." }
+          - { id: i3, text: "Was this narrator known for honesty?", category: person, feedback: "This is about one narrator's probity." }
+          - { id: i4, text: "Is there a person missing between these two names?", category: link, feedback: "This asks whether the chain is connected there." }
+        after: "Each name and each join needs its own questions. A longer list means more of them."
+        hint: "Ask whether the question needs one name or two."
+
+  - id: repair
+    title: Repair the slogan
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "A long list of names proves it" is a slip. The repair: each person and each link is studied. Scholars do this work, using many books and much training. You can say what they ask. Judging the answers is not your task here.
+
+          Never judge what is in anyone's heart. Honesty here is judged from conduct by qualified critics.
+      - type: choice
+        id: repair-one
+        evidence: guided
+        prompt: "Someone says: \"All these names are famous, so it is sound.\" What is the best reply?"
+        options:
+          - id: ask
+            text: "\"Fame does not show they met or remembered. Who graded it?\""
+            correct: true
+            feedback: "Yes. It points to the link and the memory, and asks for a named judgement."
+          - id: distrust
+            text: "\"Such famous names are usually a sign that it was all made up.\""
+            feedback: "Fame does not show that either. It settles nothing in either direction."
+          - id: accept
+            text: "\"Fine, if they are famous we can stop there.\""
+            feedback: "A famous name still needs a link to the next one and an accurate memory."
+        unsure: "What does fame tell you about one particular handover?"
+        hint: "Ask what a well-known name would not tell you."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented school newsletter prints: "The founding speech was passed from Mr Noor to Ms Aziz to Mr Sami." A date card shows that Mr Sami joined the school years after Ms Aziz left.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should you ask first about this chain?
+        options:
+          - id: gap
+            text: How did it get from Ms Aziz to Mr Sami?
+            correct: true
+            feedback: "Yes. The dates raise the question of a missing step, though they might have met elsewhere."
+          - id: fame
+            text: Which of the three is best known at school?
+            feedback: "Being known does not show how the speech travelled."
+          - id: reject
+            text: Why did the newsletter make up the whole speech?
+            feedback: "A gap in a chain does not show anything was made up."
+        unsure: "Which two people may not have had a chance to meet?"
+        hint: "Check each handover against the date card."
+        retry:
+          prompt: "An invented recipe note says it passed from Grandpa Idris to Maya to Leo. Nothing shows whether Maya remembered it well. What do you ask?"
+          options:
+            - { id: gap, text: "Was Maya careful and accurate in passing it on?", correct: true, feedback: "Yes. A link can exist and the memory still need checking." }
+            - { id: fame, text: "Is Idris the most senior person in the family?", feedback: "Age or rank does not show what was remembered." }
+            - { id: reject, text: "Should it be thrown out, since one thing is unknown?", feedback: "An open question is something to check, not a verdict." }
+
+recall:
+  - { id: hd-g09.u1.l4.r1, q: "What did scholars study about narrators and chains?", a: "Narrators' probity and precision, and whether the chain was connected or broken." }
+  - { id: hd-g09.u1.l4.r2, q: "Why do birth and death years matter?", a: "They help show whether one narrator could have met the person he is said to quote." }
+
+explore:
+  - title: A question card
+    text: "Choose two names in the chain of Sahih al-Bukhari 1. Write one question about each person and one about the link between them. Do not answer them."
+    answer: "A good card asks about honesty or accuracy and about meeting, and gives no verdict."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a chain of three boxes joined by two arrows. Write one question inside each box and one on each arrow. Then finish this sentence: "A long list of names does not prove a report, because..." The answers are on the answer page for this lesson.

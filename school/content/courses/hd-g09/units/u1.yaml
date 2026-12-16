@@ -1,0 +1,234 @@
+id: hd-g09.u1
+number: 1
+slug: unit-1
+title: Chain and text
+question: What are the two parts of a report, and what can each show?
+intro: |
+  A report about Prophet Muhammad often comes with a chain of narrators and a text. You learn to tell them apart, compare two chains of one report, read words such as "told us" and "from", and say what a chain alone cannot settle.
+lessons: [hd-g09.u1.l1, hd-g09.u1.l2, hd-g09.u1.l3, hd-g09.u1.l4]
+likely_error: "A long list of names proves it."
+repair: "Each person and each link is studied. A list of names shows a claimed route, and scholars still ask about honesty, accuracy, meeting and hidden faults."
+summary_points:
+  - "The chain (isnad) is who passed a report on. The text (matn) is what it says."
+  - "One report may have more than one chain. Say where the chains differ and where they meet."
+  - "Words such as \"told us\" and \"from\" record how a narrator says it arrived. Scholars did not all use them alike."
+  - "A chain alone does not settle a report. Scholars study each narrator and each link, and leave grading to trained people."
+key_visual: hd-g09-u1-chain-and-text
+handout:
+  title: Read a chain
+  task: |
+    Copy this invented report: "Huda told me that Tariq told her that the garden gate was painted green." Underline the chain and circle the text. Then write three questions a careful reader could ask: one about a person, one about a link between two people, and one about how the words "told me" say it arrived. Write no verdict.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g09.u1.inv
+  title: Two chains, one report
+  minutes: 30
+  brief: "Draw the two chains of one report from the school's description, then mark what each shows and what neither settles. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: cards
+      title: Read the two records
+      minutes: 8
+      blocks:
+        - type: inspect
+          id: records
+          prompt: Open each card and copy the names in order.
+          clues:
+            - { id: one, label: "Sahih al-Bukhari 1", reveal: "Al-Bukhari, al-Humaydi, Sufyan, Yahya ibn Sa'id, Muhammad ibn Ibrahim, Alqamah ibn Waqqas, Umar." }
+            - { id: two, label: "Sahih al-Bukhari 54", reveal: "Al-Bukhari, Abdullah ibn Maslamah, Malik, Yahya ibn Sa'id, Muhammad ibn Ibrahim, Alqamah ibn Waqqas, Umar." }
+            - { id: texts, label: The two texts, reveal: "Both speak of intentions and of migrating for worldly gain or marriage. Number 54 also includes migrating for Allah and His Messenger." }
+    - id: order
+      title: Build one route
+      minutes: 7
+      blocks:
+        - type: order
+          id: build
+          evidence: guided
+          prompt: "Put the route of number 1 in order, starting with the person nearest to Prophet Muhammad."
+          items:
+            - { id: umar, text: Umar ibn al-Khattab }
+            - { id: alqamah, text: Alqamah ibn Waqqas }
+            - { id: muhammad, text: Muhammad ibn Ibrahim }
+            - { id: yahya, text: Yahya ibn Sa'id }
+            - { id: sufyan, text: Sufyan }
+            - { id: humaydi, text: al-Humaydi }
+          orders: [[umar, alqamah, muhammad, yahya, sufyan, humaydi]]
+          why: "The card lists the names from al-Bukhari back to Umar, so reverse that list to start nearest to Prophet Muhammad."
+          hint: "Read the card for number 1 from its last name backwards."
+    - id: draw
+      title: Draw and mark
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: diagram
+          prompt: "Draw both chains in one diagram. Circle where they differ, box where they are shared, and write the text beside them. Then write three or four sentences: what each chain adds, and what neither settles."
+          model: |
+            The two routes share Umar, Alqamah, Muhammad ibn Ibrahim and Yahya. Number 1 goes on through Sufyan and al-Humaydi, number 54 through Malik and Abdullah ibn Maslamah, and both reach al-Bukhari. Number 54's text also speaks of migrating for Allah and His Messenger. The drawing does not itself show how honest or accurate each person was, or whether there is a hidden fault. Those are studied by qualified scholars.
+          criteria:
+            - "The shared names appear once, with a split below Yahya."
+            - "It says what differs in the two texts."
+            - "It names something the drawing alone cannot settle."
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate says your diagram proves the report is sound because it has two chains. What do you say?"
+          options:
+            - id: limit
+              text: "It shows two routes that meet; it does not grade them."
+              correct: true
+              feedback: "Yes. It reports what you drew and leaves grading to scholars."
+            - id: yes
+              text: "Yes, two routes are always enough to prove a report."
+              feedback: "Your two routes share much of their length, and each link still has to be studied."
+            - id: no
+              text: "No, two routes that meet at one person show the report is weak."
+              feedback: "Meeting at a narrator does not show weakness. It only shows where the routes join."
+          unsure: "What did your drawing actually record?"
+          hint: "Ask what a drawing of names can tell, and what needs other study."
+          retry:
+            prompt: "Another classmate says the longer text must be the correct one. What do you say?"
+            options:
+              - { id: limit, text: "I can say it adds a case; that alone settles nothing.", correct: true, feedback: "Yes. Report the difference without ruling on it." }
+              - { id: yes, text: "Yes, the longer text is the accurate one.", feedback: "Length alone does not show accuracy." }
+              - { id: no, text: "No, the shorter text shows the longer one was made up.", feedback: "A difference in length does not show that anything was made up." }
+  product: "One diagram of both chains with the shared and differing names marked, and three or four sentences."
+  self_check:
+    - "I drew the shared names once and the differing names separately."
+    - "I kept the chain apart from the text."
+    - "I said what the diagram cannot settle."
+    - "I did not grade the report."
+  paper: "Write the two lists of names on two strips of paper. Lay them side by side, then redraw them as one diagram with a split."
+checks:
+  a:
+    id: hd-g09.u1.ca
+    title: Check A
+    items:
+      - id: hd-g09.u1.ca.1
+        goal: hd-g09.u1.o1
+        kind: recall
+        rationale: "Recall of matn from lesson 1."
+        type: choice
+        prompt: "What is the matn of a report?"
+        options:
+          - { id: text, text: "What the report says.", correct: true, feedback: "Yes. The matn is the text." }
+          - { id: chain, text: "The list of people who passed it on.", feedback: "That list is the isnad." }
+          - { id: book, text: "The book in which it is collected.", feedback: "A book holds reports. The matn is one report's content." }
+        unsure: "Which part would you read aloud to say what was said?"
+        hint: "Recall the two parts and which one carries the content."
+      - id: hd-g09.u1.ca.2
+        goal: hd-g09.u1.o3
+        kind: meaning
+        rationale: "Meaning of transmission words, lesson 3."
+        type: choice
+        prompt: "In al-Hakim's use, what does \"akhbarana\" record?"
+        options:
+          - { id: read, text: "Hearing someone else read to the teacher.", correct: true, feedback: "Yes. The reading is done by another, with the narrator listening." }
+          - { id: alone, text: "Hearing the teacher speak with nobody else there.", feedback: "That is how al-Hakim used haddathani." }
+          - { id: letter, text: "Receiving the teacher's report in a letter.", feedback: "Correspondence is another way of receiving, not this word in al-Hakim's use." }
+        unsure: "Who is speaking when this word is used?"
+        hint: "Recall the four words and who reads in each."
+      - id: hd-g09.u1.ca.3
+        goal: hd-g09.u1.o2
+        kind: source
+        show: "h:bukhari-54"
+        rationale: "Comparing numbers, lesson 2."
+        type: choice
+        prompt: "Read number 54. Compared with a description of number 1 that gives only the worldly example, what does it add?"
+        options:
+          - { id: case, text: "The case of migrating for Allah and His Messenger.", correct: true, feedback: "Yes. The text of number 54 includes it." }
+          - { id: intent, text: "The idea that each person has what they intended.", feedback: "That point is in both." }
+          - { id: marry, text: "The example of migrating in order to marry someone.", feedback: "That example is in both." }
+        unsure: "Cross out what both descriptions say."
+        hint: "Which sentence would you not find in the first description?"
+      - id: hd-g09.u1.ca.4
+        goal: hd-g09.u1.o4
+        kind: apply
+        rationale: "Applying the person and link questions of lesson 4."
+        type: sort
+        prompt: "An invented chain: Rami told Leila, who told Sara. Sort each question."
+        categories:
+          - { id: person, label: About one person }
+          - { id: link, label: About a handover }
+        items:
+          - { id: p1, text: "Is Leila careful about details?", category: person, feedback: "It asks about one narrator's accuracy." }
+          - { id: p2, text: "Did Sara really hear it from Leila?", category: link, feedback: "It asks about the step between two people." }
+          - { id: p3, text: "Is Rami known to be truthful?", category: person, feedback: "It asks about one narrator's honesty." }
+        hint: "Count how many people each question needs."
+      - id: hd-g09.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a long list is not proof."
+        type: choice
+        prompt: "An invented post lists ten people who passed on a saying about a town clock and says, \"Ten names, so it is certain.\" What is the best reply?"
+        options:
+          - { id: each, text: "Each person and each link would need checking.", correct: true, feedback: "Yes. A long list adds things to check." }
+          - { id: false, text: "A long list is a sign that it was invented.", feedback: "Length shows neither truth nor invention." }
+          - { id: enough, text: "Ten is enough, as long as all ten are well known.", feedback: "Being known does not show that they met or remembered." }
+        unsure: "What would you need to know about the fourth name?"
+        hint: "Ask what a number of names can and cannot show."
+  b:
+    id: hd-g09.u1.cb
+    title: Check B
+    items:
+      - id: hd-g09.u1.cb.1
+        goal: hd-g09.u1.o4
+        kind: recall
+        rationale: "Recall of what scholars studied, lesson 4."
+        type: choice
+        prompt: "Which did scholars study, according to the museum's record on the isnad?"
+        options:
+          - { id: both, text: "Narrators' honesty and accuracy, and breaks in chains.", correct: true, feedback: "Yes. They asked about people and about links." }
+          - { id: size, text: "The number of pages in the book that holds the report.", feedback: "A page count says nothing about people or links." }
+          - { id: fame, text: "Which narrators' names were most often repeated by the public.", feedback: "Popularity was not the test named in the record." }
+        unsure: "Think of the person and link questions."
+        hint: "Recall the two things studied: people, and the joins between them."
+      - id: hd-g09.u1.cb.2
+        goal: hd-g09.u1.o1
+        kind: meaning
+        rationale: "Meaning of isnad, lesson 1."
+        type: choice
+        prompt: "What does the isnad of a report tell you?"
+        options:
+          - { id: route, text: "The route by which it is said to have been passed on.", correct: true, feedback: "Yes. It records who received it from whom." }
+          - { id: sense, text: "What the words of the report mean and how to apply them.", feedback: "Meaning is about the text, and often needs explanation from scholars." }
+          - { id: grade, text: "Whether scholars have graded it sound.", feedback: "A chain is studied to grade a report. It does not announce a grade." }
+        unsure: "What do the names record?"
+        hint: "Recall what the names in front of a report are for."
+      - id: hd-g09.u1.cb.3
+        goal: hd-g09.u1.o2
+        kind: source
+        show: "h:bukhari-1"
+        rationale: "Using a description of a report, lesson 2."
+        type: choice
+        prompt: "Read number 1. Its route and number 54's route both pass through Yahya ibn Sa'id. What can you say?"
+        options:
+          - { id: meet, text: "They meet at Yahya, so they are not wholly separate.", correct: true, feedback: "Yes. From him upward the names match." }
+          - { id: two, text: "They are two entirely independent routes back to Umar.", feedback: "A shared narrator means they are not independent from that point up." }
+          - { id: one, text: "There is only one entry, printed with two numbers.", feedback: "The lower names differ and the texts differ." }
+        unsure: "What happens above the shared name?"
+        hint: "Ask whether a shared name leaves the two paths apart."
+      - id: hd-g09.u1.cb.4
+        goal: hd-g09.u1.o3
+        kind: apply
+        rationale: "Reading a transmission word as a claim, lesson 3."
+        type: choice
+        prompt: "An invented note says, \"From Ms Karimi: the trip is on Monday.\" What may you write?"
+        options:
+          - { id: name, text: "Ms Karimi is named; how it came is not stated.", correct: true, feedback: "Yes. You report no more than the words say." }
+          - { id: heard, text: "The writer heard Ms Karimi announce it aloud.", feedback: "The note does not say the writer heard her." }
+          - { id: false, text: "The note cannot be trusted, since it uses \"from\".", feedback: "\"From\" is not a sign of falsehood by itself." }
+        unsure: "Which word in the note says anything about hearing?"
+        hint: "Check what you would be adding beyond the note."
+      - id: hd-g09.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "An invented sports club shows a list of past captains who \"all passed on\" a club rule. What would you check before relying on the list?"
+        options:
+          - { id: check, text: "Whether each could have met the next and recalled it well.", correct: true, feedback: "Yes. It looks at both the links and the memory." }
+          - { id: count, text: "Whether the list is long enough to convince most of the members.", feedback: "Length is not a check of anything." }
+          - { id: stars, text: "Whether the captains are popular with today's members.", feedback: "Popularity now says nothing about the handovers then." }
+        unsure: "If one captain left before the next joined, what would that mean?"
+        hint: "Ask what each step in the list would need in order to work."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

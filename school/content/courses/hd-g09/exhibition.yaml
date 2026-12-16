@@ -1,0 +1,68 @@
+id: hd-g09.exhibition
+title: A verification note
+minutes: 60
+intro: |
+  This is the last piece of the course. You check one invented post that quotes a registered report, against an edition you name, and you present a short verification note: what the post claims, what the report says, what differs, what you did not check and how you would correct the post kindly.
+
+  You work alone, on paper or a printed sheet. Nothing is collected, there is nothing to upload and no adult has to mark it. At the end you compare your note with two models, revise one claim and keep it somewhere private.
+steps:
+  - title: Choose a post and a report.
+    text: "Pick one case card and the source card it names. Read the report on the lesson page or the Sources page. About 10 minutes."
+  - title: Name your edition.
+    text: "Write the collection, the number, the narrator and the edition or website you will use, with the date you looked. If you cannot open one, say so and use the school's description, and say that too. About 10 minutes."
+  - title: Compare.
+    text: "List what the post added, dropped or changed. Keep your own explanation apart from the report. About 15 minutes."
+  - title: State the limits.
+    text: "Write what you did not check, such as a printed edition or a scholar's grading, and whom you could ask. About 5 minutes."
+  - title: Correct kindly.
+    text: "Draft a short reply that corrects the post without blaming anyone. About 10 minutes."
+  - title: Revise and keep.
+    text: "Compare with the models and the checklist, rewrite one claim, and keep your note somewhere of your own. About 10 minutes."
+cards:
+  sources:
+    - { id: src-speech, label: "Good words or silence", ref: "h:bukhari-6018", prompt: "Which three behaviours does the report tie to belief?" }
+    - { id: src-hands, label: "Safety from tongue and hand", ref: "h:bukhari-10", prompt: "Who does the report describe, and what does it say about leaving?" }
+    - { id: src-lying, label: "The warning about lying", ref: "h:bukhari-107", prompt: "What warning does the report give, and about whom?" }
+    - { id: src-intent, label: "Actions and intentions", ref: "h:bukhari-54", prompt: "What does this number say each person has?" }
+  places:
+    - { id: place-library, label: "A library catalogue", prompt: "A list that says which edition a library holds.", caution: "A catalogue shows what is held, not whether a claim is true." }
+    - { id: place-shelf, label: "A shelf of editions", prompt: "Two printed editions of one book side by side.", caution: "Editions may number reports differently." }
+    - { id: place-board, label: "A notice board", prompt: "Where messages are pinned for everyone.", caution: "A pinned note is only as good as its source." }
+  cases:
+    - { id: case-short, label: "The cut sentence", prompt: "An invented post says: A hadith says stay silent. It gives no number." }
+    - { id: case-added, label: "The added reward", prompt: "An invented post quotes a report and adds that sharing it brings a special reward. It gives no source for the addition." }
+    - { id: case-number, label: "The wrong number", prompt: "An invented post gives a collection and number for a report that belongs to another number." }
+    - { id: case-narrator, label: "The swapped narrator", prompt: "An invented post names the wrong narrator for a report." }
+example:
+  theme: "How do you correct a quotation without claiming more than you found?"
+  source: "Sahih al-Bukhari 6018, narrated by Abu Hurayrah. Label: belief is tied to not harming a neighbour, being generous to a guest, and saying what is good or staying silent."
+  place: "A library catalogue. Label: it tells which edition is held. It does not test a claim."
+  case: "The cut sentence. Label: the post keeps only stay silent and drops say what is good and the neighbour and guest."
+  link: "The post is shorter than the report and drops conditions. I checked it against the school's description of the report, not a printed edition, and I say so."
+models:
+  - level: clear
+    label: "Post: A hadith says stay silent. Report: Sahih al-Bukhari 6018, narrated by Abu Hurayrah, includes saying what is good or staying silent. The post dropped the first choice. I did not check a printed edition."
+    comment: "Clear. Claim, report, difference and one limit are there. To make it strong, name the edition and date and say what else is missing."
+  - level: strong
+    label: "Claim: a report says to stay silent. Reference: Sahih al-Bukhari 6018, narrated by Abu Hurayrah, as described by Islam Museum School, read today; no printed edition opened. Difference: the post drops say what is good, and the neighbour and guest. Kind correction: the report gives two choices, speak good or keep silent. First I wrote that the writer twisted it; I changed that to: the post is shorter than the report."
+    comment: "Strong. It names the reference and the limit, lists the differences, corrects kindly and shows one revised claim."
+rubric:
+  - criterion: Reference
+    look: "My note names no collection or number."
+    clear: "My note names collection, number and narrator."
+    strong: "My note also names the edition or website and the date."
+  - criterion: Comparison
+    look: "My note says the post is wrong without saying how."
+    clear: "My note lists what differs."
+    strong: "My note separates the report from my explanation."
+  - criterion: Limits
+    look: "My note sounds certain about things I did not check."
+    clear: "My note says one thing I did not check."
+    strong: "My note says what would be needed to check it and whom to ask."
+  - criterion: Tone
+    look: "My note blames the writer."
+    clear: "My note corrects the claim."
+    strong: "My note corrects the claim and leaves room for an honest mistake."
+paper: "Print this page or copy one card from each list by hand. Fold a sheet into four parts: claim, report, differences, limits. Write your note and a two-line correction on the back."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,142 @@
+id: hd-g09.u5.l19
+unit: hd-g09.u5
+number: 19
+slug: cut-short
+title: The missing opening
+question: What is lost when a report is cut short?
+outcome:
+  id: hd-g09.u5.o19
+  can: restore the opening condition that a short quotation of a report dropped
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: condition, term: condition, plain: "the words that say whom a statement is about, or when it applies" }
+  - { id: excerpt, term: excerpt, plain: "a part taken from a longer text" }
+sources: ["h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: A short poster
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented wall, a poster reads: Say something good or stay silent. Under it is written Sahih al-Bukhari 6018. A pupil, Sana, opens the school's record of that number and finds that it says more.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might Sana find that the poster dropped?
+        options:
+          - id: opening
+            text: An opening that says whom the report speaks about.
+            correct: true
+            feedback: "Yes. Read on. The report opens by naming a kind of person, and the poster leaves that out."
+          - id: number
+            text: A second number that would replace the first one.
+            feedback: "The number is given. What is shortened is the text under it."
+          - id: nothing
+            text: Nothing, because a number beside it means it is complete.
+            feedback: "A number says where to look. It does not promise that the whole text was copied."
+        unsure: "Ask what a number can tell you, and what it cannot."
+        hint: "Think about what a short quotation may leave at the start or the end."
+
+  - id: read
+    title: The whole point
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: Number 6018
+        teach: |
+          Sahih al-Bukhari 6018, narrated by Abu Hurayrah, speaks of whoever believes in Allah and the Last Day. Such a person should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+      - type: text
+        text: |
+          The poster keeps the third act and drops two things. The first is the opening *condition*: whoever believes in Allah and the Last Day. Without it, the reader cannot see that the report ties these acts to belief. The second is the other two acts, about a neighbour and a guest.
+
+          Taking an *excerpt* is not always wrong. Our own advice is this: say that it is part of a report, and keep any words that change whom it is about or what it asks. Then give the reference so that a reader can check.
+      - type: compare
+        columns: [The poster, The report as the school describes it]
+        rows:
+          - { label: Who, cells: ["Nobody is named", "Whoever believes in Allah and the Last Day"] }
+          - { label: What, cells: ["Speak well or be silent", "Do not harm a neighbour; honour a guest generously; speak well or be silent"] }
+          - { label: Where, cells: ["Sahih al-Bukhari 6018", "Sahih al-Bukhari 6018, narrated by Abu Hurayrah"] }
+      - type: gloss
+        term: condition
+      - type: gloss
+        term: excerpt
+      - type: example
+        title: A worked example
+        setup: "Sana rewrites the poster so that it is honest about being short."
+        moves:
+          - { label: Restore, text: "Put back the opening: whoever believes in Allah and the Last Day." }
+          - { label: Mark, text: "Write that this is one part of a report that also speaks of neighbours and guests." }
+          - { label: Point, text: "Give collection, number and narrator, and say the wording is a description, not a translation." }
+
+  - id: try
+    title: Which lines keep the condition?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: "Each line retells part of number 6018 in our own words. Does it keep the opening condition?"
+        categories:
+          - { id: keeps, label: Keeps the condition }
+          - { id: drops, label: Drops it }
+        items:
+          - { id: s1, text: "Part of a report: one who believes in Allah and the Last Day should be generous to a guest.", category: keeps, feedback: "The opening is there, and it says it is a part." }
+          - { id: s2, text: "Be generous to your guest.", category: drops, feedback: "Nothing shows whom the report speaks about." }
+          - { id: s3, text: "Whoever believes in Allah and the Last Day should not harm a neighbour.", category: keeps, feedback: "The opening is kept." }
+          - { id: s4, text: "Neighbours must never be harmed, the report says.", category: drops, feedback: "The opening is gone, and the wording has changed too." }
+          - { id: s5, text: "Good words or silence: that is the report.", category: drops, feedback: "The opening is gone, and the line presents one part as the whole." }
+        hint: "Look for the words that say what kind of person is meant."
+
+  - id: fresh
+    title: A workshop sign
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented workshop rule says: Members who have passed the safety course may use the saw with an adult present. A sign by the door reads: Members may use the saw.
+      - type: choice
+        id: sign
+        evidence: independent
+        prompt: Which repair keeps the rule's claim?
+        options:
+          - id: full
+            text: "Members who have passed the safety course may use the saw, with an adult present."
+            correct: true
+            feedback: "Yes. Both conditions are back, so the sign claims no more than the rule."
+          - id: one
+            text: "Members who have passed the safety course may use the saw."
+            feedback: "One condition is back and the adult is still missing."
+          - id: safe
+            text: "Members may use the saw, but they should all take great care while they are doing it."
+            feedback: "Care is good advice, but it is not what the rule requires. Both conditions are still gone."
+          - id: close
+            text: "Members may use the saw, which is close enough to the meaning of the rule."
+            feedback: "It lets in members who have not passed the course. That changes the claim."
+        reason:
+          prompt: Why does the short sign matter?
+          options:
+            - { id: wider, text: "It allows people the rule did not allow.", correct: true, feedback: "Yes. Dropping a condition widened the claim." }
+            - { id: length, text: "It is shorter, and every shortening is dishonest.", feedback: "Some shortenings change nothing. Check what the dropped words did." }
+            - { id: style, text: "It sounds less formal than the rule does.", feedback: "Tone is not the problem here. Look at who is allowed." }
+        unsure: "Ask who could use the saw under the sign but not under the rule."
+        hint: "List every condition in the rule, then check the sign for each."
+        retry:
+          prompt: "The rule says, \"Pupils may take a library book home if a parent has signed the form.\" A note reads, \"Pupils may take library books home.\" What is the best repair?"
+          options:
+            - { id: form, text: "Add back that a parent must have signed the form.", correct: true, feedback: "Yes. That was the condition the note dropped." }
+            - { id: kind, text: "Add that pupils should be careful with the books.", feedback: "This adds a new point and leaves the condition out." }
+            - { id: keep, text: "Keep it, since most pupils will guess that a form exists.", feedback: "A reader cannot be expected to guess words that were removed." }
+
+recall:
+  - { id: hd-g09.u5.l19.r1, q: "How does Sahih al-Bukhari 6018 open?", a: "By speaking of whoever believes in Allah and the Last Day." }
+  - { id: hd-g09.u5.l19.r2, q: "What two things does this lesson advise when you quote only part of a report?", a: "Say that it is a part, and keep any words that change whom it is about or what it asks. Giving the reference lets a reader check." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write an invented rule that has one condition, starting "Anyone who" or ending "if". Copy it without the condition. Beside the two, list who is allowed or asked under each. Then rewrite the short one so that it matches the long one.

@@ -1,0 +1,136 @@
+id: hd-g09.u8.l29
+unit: hd-g09.u8
+number: 29
+slug: choose-your-edition
+title: Choose what you check against
+question: Which edition will you check against, and why?
+outcome:
+  id: hd-g09.u8.o29
+  can: choose a named edition, give a reason for the choice and record it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: edition, term: edition, plain: "one particular published version of a book or website collection" }
+  - { id: record, term: check record, plain: "a short line saying what you opened, where and when" }
+sources: ["h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: A number with no book
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented post says: "A hadith says stay silent. Bukhari 6018." A pupil called Hana wants to check it. She has a short description on a lesson page, and an older cousin says, "I know that report well."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before she compares any words, what should Hana settle?
+        options:
+          - { id: which, text: "Which version of the book or page she will check, and how to name it.", correct: true, feedback: "Yes. A reader can only repeat her check if she says what she checked against." }
+          - { id: cousin, text: "Whether her cousin is confident enough about the report to be relied on.", feedback: "Her cousin may remember well, but a memory is not something a reader can open and read." }
+          - { id: number, text: "Whether the number in the post is enough, since it already names Bukhari.", feedback: "A name and a number help, but editions may number reports differently, so the version matters." }
+        unsure: "What would another person need in order to look in the same place?"
+        hint: "Ask what a second checker would have to open."
+
+  - id: read
+    title: Name the version
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Books are published more than once. Numbering, layout and translation can differ between versions. So a careful check names one version and keeps to it.
+      - type: gloss
+        term: edition
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          This is the school's description in its own words, not a translation. The Sources page says its number, narrator and subject were checked in an open dataset, and that a scholar's edition check is still pending.
+      - type: gloss
+        term: record
+      - type: text
+        text: |
+          Choose by asking: Can I open it? Can I name it, with its publisher or website? Can another person find it? If you can open only a description, that is allowed, as long as you say so.
+      - type: example
+        title: A worked example
+        setup: "Hana has no printed copy. She records her choice. The wording of the record is our own example."
+        moves:
+          - { label: Opened, text: "The school's Sources page entry for Sahih al-Bukhari 6018, narrated by Abu Hurayrah." }
+          - { label: Why, text: "It is what I can open today, and a reader can find it." }
+          - { label: Limit, text: "It is a description, read today's date. I opened no printed edition." }
+      - type: figure
+        asset: hd-g09-u8-note-parts
+        caption: A teaching diagram. The parts of a verification note.
+
+  - id: try
+    title: Which record can be repeated?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-records
+        evidence: guided
+        prompt: These are invented lines from check records. Could another reader find what was opened?
+        categories:
+          - { id: can, label: "A reader can look there" }
+          - { id: cannot, label: "A reader cannot look there" }
+        items:
+          - { id: full, text: "Sahih al-Bukhari 6018, printed edition from the invented Palm Press, read 3 March.", category: can, feedback: "It names the collection, number, version and date." }
+          - { id: site, text: "Entry 6018 of Sahih al-Bukhari on the invented site Open Shelf, read 3 March.", category: can, feedback: "It names the site, the entry and the date." }
+          - { id: memory, text: "I checked it in the book, as I remember it.", category: cannot, feedback: "No version is named, and memory is not something a reader can open." }
+          - { id: friend, text: "Someone who knows told me it is right.", category: cannot, feedback: "No person, book or page is named." }
+        after: "A record that can be repeated does not prove the post right. It lets someone else test your work."
+        hint: "Ask where a stranger would go to look."
+
+  - id: repair
+    title: Saying more than you did
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to name an edition you did not open, because it sounds stronger. Name only what you really read. A description, a translation and a printed book are different things to have checked.
+      - type: choice
+        id: overclaim
+        evidence: guided
+        prompt: A pupil read only the school's description of 6018 and writes "Checked in a printed edition." What is the fair change?
+        options:
+          - { id: true, text: "\"Checked the school's description of 6018; no printed edition opened.\"", correct: true, feedback: "Yes. It says what was read and what was not." }
+          - { id: vague, text: "\"Checked in an edition of Sahih al-Bukhari, which edition is not important.\"", feedback: "No printed edition was opened, and the version does matter to a reader." }
+          - { id: drop, text: "\"Checked. The report is in the collection, so no more detail is needed.\"", feedback: "This hides what was read. A reader cannot tell how far the check went." }
+        unsure: "What did the pupil actually have in front of them?"
+        hint: "Ask which of these the pupil could show you."
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Omar, has two choices for checking a quotation: a page with no publisher or date that he cannot find again, and a named library copy that he can open this week.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which choice and reason fit best?
+        options:
+          - { id: library, text: "The library copy, because he can name it and others can find it.", correct: true, feedback: "Yes. The reason is about naming and repeating the check." }
+          - { id: quick, text: "The nameless page, because it is faster to open than going to a library.", feedback: "Speed helps, but he could not tell a reader what it was or find it again." }
+          - { id: both, text: "Either one, because a report has the same number in every version of a book.", feedback: "Numbers can differ between versions, so the version needs naming." }
+        unsure: "Which one could Omar write down so that you could open it too?"
+        hint: "Ask what a reader would do with his record."
+        retry:
+          prompt: "Another one. Lina can open a named website collection, or repeat what a group chat on the invented app Lantern said the book says. Which is better to check against?"
+          options:
+            - { id: web, text: "The named website collection, with the date she reads it.", correct: true, feedback: "Yes. It can be named and opened again, with its date." }
+            - { id: chat, text: "The chat message, since several members of the group agreed on it.", feedback: "Agreement in a chat does not show what any edition says." }
+            - { id: wait, text: "Neither, since only a printed book may ever be recorded in a note.", feedback: "A named website can be recorded honestly, as long as she says it was a website." }
+
+recall:
+  - { id: hd-g09.u8.l29.r1, q: "Why name the edition or website you checked against?", a: "Versions can differ in numbering and wording, and a reader needs to be able to repeat the check." }
+  - { id: hd-g09.u8.l29.r2, q: "What do you write if you opened only a description of a report?", a: "That you read the description, where and when, and that you opened no printed edition." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three lines: Opened, Why this one, Limit. Fill them for Sahih al-Bukhari 6018, narrated by Abu Hurayrah, using only what you can really open. Then ask: could a stranger follow your line to the same place?

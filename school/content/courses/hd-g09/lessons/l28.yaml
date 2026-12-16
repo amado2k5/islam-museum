@@ -1,0 +1,134 @@
+id: hd-g09.u7.l28
+unit: hd-g09.u7
+number: 28
+slug: stop-and-ask
+title: Stop and ask
+question: When should you stop and ask?
+outcome:
+  id: hd-g09.u7.o28
+  can: choose whom to ask about a report and write a clear message of what to send them
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: qualified, term: qualified scholar, plain: "a person who has studied the subject under recognised teaching and can explain the basis of an answer" }
+  - { id: question, term: clear question, plain: "one question that says what you want to know and what you already checked" }
+sources: ["q:16:43"]
+
+steps:
+  - id: open
+    title: A search that stalls
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hamza has spent an hour on an invented post. He found the collection but cannot match the number. Two pages he opened give different gradings. His cousin wants an answer tonight.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a sound move now?
+        options:
+          - id: ask
+            text: Say what he found so far and ask someone qualified.
+            correct: true
+            feedback: "Yes. Stopping here is part of checking. His notes make the question easy to answer."
+          - id: pick
+            text: Choose the grading that appears more often and answer tonight.
+            feedback: "Counting pages does not weigh them. They may copy each other."
+          - id: more
+            text: Keep searching alone until he can settle the gradings himself.
+            feedback: "Deciding between gradings needs training. More hours alone may not supply it."
+        unsure: "Which part of the problem needs knowledge Hamza does not have?"
+        hint: "Ask what he can report and what someone else must judge."
+
+  - id: read
+    title: Ask those who know
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that the messengers sent before were men whom Allah inspired. It then says to ask the followers of the Remembrance if you do not know.
+        applies: |
+          The verse speaks in the setting of earlier messengers. Taking from it the habit of asking people who know, such as a teacher or qualified scholar, about a report is our own step.
+      - type: gloss
+        term: qualified
+      - type: gloss
+        term: question
+      - type: text
+        text: |
+          Stop and ask when gradings differ, when you cannot reach the source, when the meaning is unclear, or when someone may act on it. A question about your own religious practice goes to a parent, a teacher or a qualified scholar.
+
+          Send the exact claim, where you saw it, what you checked, what you found and one question. Leave out other people's names and private messages.
+      - type: example
+        title: A worked example
+        setup: "Noor writes to a teacher about an invented post that gives a number in a collection."
+        moves:
+          - { label: Claim, text: "The post says report 41 in an invented book is about greeting guests." }
+          - { label: Checked, text: "I opened one edition. Number 41 there is about another subject." }
+          - { label: Not checked, text: "I did not check other editions." }
+          - { label: Question, text: "Could another edition number it differently, and how would I find out?" }
+      - type: safety
+        title: When it is about harm
+        text: |
+          If a message threatens someone, pushes a dangerous act or asks for secrecy, do not research it first. Tell a trusted adult, and another if needed. In immediate danger call your local emergency number.
+
+  - id: try
+    title: Whom and what
+    minutes: 5
+    blocks:
+      - type: sort
+        id: route
+        evidence: guided
+        prompt: In this invented school, the librarian knows which editions the library holds, and the teacher of religion takes questions about meaning and grading. Sort each need.
+        categories:
+          - { id: library, label: "Ask the librarian" }
+          - { id: teacher, label: "Ask the teacher" }
+          - { id: adult, label: "Tell a trusted adult now" }
+        items:
+          - { id: a, text: "Which edition of a collection is on the shelf?", category: library, feedback: "This is about the holdings of the library." }
+          - { id: b, text: "What does a term in a grading mean here?", category: teacher, feedback: "This is about meaning and grading." }
+          - { id: c, text: "A message dares a pupil to do something unsafe to prove faith.", category: adult, feedback: "Safety comes before any checking." }
+          - { id: d, text: "Two named scholars grade one report differently. Why might that be?", category: teacher, feedback: "This needs someone who can explain gradings." }
+        hint: "Ask first whether anyone could be hurt, then what kind of knowledge is needed."
+
+  - id: transfer
+    title: Write the message
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A new invented case. Dina cannot trace a saying on an event flyer. She searched one book and found no match.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which message to her teacher is most useful?
+        options:
+          - id: full
+            text: "A flyer gives this saying. I tried two words in one book and found none. Where next?"
+            correct: true
+            feedback: "Yes. It gives the claim, the check, the result and one question."
+          - id: vague
+            text: "Is that thing on the flyer true? I have been looking at it for a while and I am very confused."
+            feedback: "The teacher cannot tell which words, which flyer or what was tried."
+          - id: verdict
+            text: "I have proved the flyer is false because my book lacks it. Please tell the organisers today."
+            feedback: "One book with no match does not prove that, and the request skips the question."
+        unsure: "What would the teacher need in order to start?"
+        hint: "Ask which message lets the reader repeat the check."
+        retry:
+          prompt: "Another one. A card gives a report number that does not match in Imran's edition. What should he send?"
+          options:
+            - { id: detail, text: "The card's words, the number, the edition he opened and what is there.", correct: true, feedback: "Yes. Editions can number differently, so naming his edition matters." }
+            - { id: short, text: "Only the number, so that the teacher is not influenced by the card.", feedback: "Without the words the teacher cannot find the intended report." }
+            - { id: photo, text: "A list of the friends who sent him the card and what each one said.", feedback: "Other people's names and messages are not needed to check a number." }
+
+recall:
+  - { id: hd-g09.u7.l28.r1, q: "Name three signs that it is time to stop and ask.", a: "Gradings differ, the source cannot be reached, the meaning is unclear, or someone may act on it. Possible harm goes to a trusted adult at once." }
+  - { id: hd-g09.u7.l28.r2, q: "What goes into a useful message to a teacher or scholar?", a: "The exact claim, where it was seen, what you checked, what you found and one clear question, without other people's private details." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a post with a saying and a number. Write a short message to a teacher with five parts: claim, where seen, checked, found, question. Read it as the teacher would: could you begin the same check from it?

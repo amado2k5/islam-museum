@@ -1,0 +1,134 @@
+id: hd-g09.u8.l30
+unit: hd-g09.u8
+number: 30
+slug: added-lost-changed
+title: Added, lost, changed
+question: How do you compare a quotation with the report?
+outcome:
+  id: hd-g09.u8.o30
+  can: list what a quotation added, lost or changed when set beside a report
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: quotation, term: quotation, plain: "words that someone presents as taken from a source" }
+  - { id: condition, term: condition, plain: "a part that says when or to whom a statement applies" }
+sources: ["h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: Close enough?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented post says: "A hadith tells everyone to stay silent. Bukhari 6018." A pupil called Sami says, "The words about silence are in the report, so the post is fine."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you check before agreeing with Sami?
+        options:
+          - { id: rest, text: "What else the report says around the words about silence.", correct: true, feedback: "Yes. A few matching words can sit inside a sentence that says something more." }
+          - { id: match, text: "Whether the word silent appears in the report at all.", feedback: "Finding one word shows a link, not that the post says what the report says." }
+          - { id: length, text: "Whether the post is short enough to be a likely quotation.", feedback: "Length says nothing about whether the meaning was kept." }
+        unsure: "Could a sentence keep one word and still say something different?"
+        hint: "Ask what might stand before and after the matching words."
+
+  - id: read
+    title: Set them side by side
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          We compare meaning against this description. Because it is our own wording and not the report's text, this comparison cannot judge small differences of wording.
+      - type: gloss
+        term: quotation
+      - type: gloss
+        term: condition
+      - type: text
+        text: |
+          Sort each difference. **Added**: in the post but not in what you checked. **Lost**: in what you checked but not in the post. **Changed**: both speak of it, but differently.
+      - type: example
+        title: A worked example
+        setup: "Comparing the invented post with the description. This method is our own step."
+        moves:
+          - { label: Lost, text: "The condition about believing in Allah and the Last Day, the neighbour and the guest." }
+          - { label: Changed, text: "A choice between saying good and keeping silent has become silence only." }
+          - { label: Added, text: "The word everyone, in place of whoever believes. It widens who is spoken about." }
+      - type: figure
+        asset: hd-g09-u8-three-columns
+        caption: A teaching diagram. A way to list differences, not a grading of any report.
+
+  - id: try
+    title: Sort the differences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-diff
+        evidence: guided
+        prompt: "An invented post says: Whoever believes in Allah and the Last Day should be kind to a guest, and sharing this brings a reward. Compare with the description of 6018."
+        categories:
+          - { id: added, label: "Added" }
+          - { id: lost, label: "Lost" }
+          - { id: kept, label: "Kept in meaning" }
+        items:
+          - { id: share, text: "A reward for sharing the post.", category: added, feedback: "Nothing in the description speaks of sharing." }
+          - { id: neighbour, text: "Not harming a neighbour.", category: lost, feedback: "The description has it and the post does not." }
+          - { id: speech, text: "Saying what is good or staying silent.", category: lost, feedback: "This part is missing from the post." }
+          - { id: belief, text: "Addressing whoever believes in Allah and the Last Day.", category: kept, feedback: "The post keeps this condition." }
+          - { id: guest, text: "Treating a guest well.", category: kept, feedback: "Kind to a guest and generous to a guest are close in meaning, though not the same words." }
+        hint: "Ask of each item: is it in the post, in the description, or in both?"
+
+  - id: repair
+    title: Silence is not proof
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to say an added line is false. What you can show is narrower: it is not in the report you compared. It may or may not be found somewhere else, and you have not checked everywhere.
+      - type: choice
+        id: added-line
+        evidence: guided
+        prompt: The line about a reward for sharing is not in 6018. What can you write?
+        options:
+          - { id: not-in, text: "\"This line is not in the report of 6018 that I compared.\"", correct: true, feedback: "Yes. It says where you looked and stops there." }
+          - { id: false, text: "\"This line was invented and no collection anywhere contains it.\"", feedback: "You compared one report. You did not search every collection." }
+          - { id: fine, text: "\"This line may stay, since the rest of the post matches the report.\"", feedback: "A matching part does not carry an added part with it." }
+        unsure: "How far did your search go?"
+        hint: "Ask which sentence you could defend if someone asked where you looked."
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented school notice says: "Members may borrow one game if they sign the list, and must return it on Friday." A retelling says: "Members may borrow games and return them on Friday."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which list of differences is accurate?
+        options:
+          - { id: both, text: "The signing condition was lost and one game became games.", correct: true, feedback: "Yes. It names a lost condition and a changed number." }
+          - { id: day, text: "The day of return was changed, and nothing else differs in it.", feedback: "Friday is in both. Look at the other parts." }
+          - { id: same, text: "The meaning is the same, as both speak of borrowing and Friday.", feedback: "Shared words do not restore a dropped condition or the limit of one." }
+        unsure: "Check each part of the notice against the retelling, one at a time."
+        hint: "Ask who may do what, how many, and on what condition."
+        retry:
+          prompt: "Another one. A note says, \"If it rains, water the indoor plants only.\" A retelling says, \"Water the plants.\" What differs?"
+          options:
+            - { id: lost, text: "The rain condition and the limit to indoor plants were lost.", correct: true, feedback: "Yes. Both limits are gone, so the retelling asks for more." }
+            - { id: added, text: "A new task of watering was added that the note never asked.", feedback: "The note does ask for watering. What changed is its limits." }
+            - { id: none, text: "Nothing important differs, since both sentences ask for watering.", feedback: "Without its limits the sentence tells someone to do something different." }
+
+recall:
+  - { id: hd-g09.u8.l30.r1, q: "Name the three kinds of difference to look for.", a: "Added, lost and changed." }
+  - { id: hd-g09.u8.l30.r2, q: "A line in a post is not in the report you compared. What can you say?", a: "That it is not in that report as you checked it, without claiming it exists nowhere." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: Added, Lost, Changed. Write an invented short post that quotes Sahih al-Bukhari 6018 carelessly. Fill the columns by comparing it with the description on the lesson page. Mark your post clearly as invented.

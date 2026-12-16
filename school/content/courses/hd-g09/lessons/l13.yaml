@@ -1,0 +1,201 @@
+id: hd-g09.u4.l13
+unit: hd-g09.u4
+number: 13
+slug: many-routes-or-one
+title: Many routes or one
+question: What is the difference between a widely reported text and a single report?
+outcome:
+  id: hd-g09.u4.o13
+  can: say where invented routes narrow to one person, and why a high count alone does not make a report widely transmitted
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: mutawatir
+  term: mutawatir
+  plain: a widely transmitted report, carried by so many at every stage that agreeing on a lie is ruled out
+- id: solitary
+  term: solitary report
+  plain: a report that does not reach the level of mutawatir, even if a few people carry it
+- id: gharib
+  term: gharib
+  plain: a report that one person alone relates at some point in its chain
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: |-
+      In an invented history club, Rania finds that a report has five chains written down. "Five!" says her classmate Bilal. "That settles it. This must be one of the widely transmitted ones."
+
+      Rania draws the chains and notices that all five pass through the same single person near the start.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before reading, which guess seems closest?
+    options:
+    - id: five
+      text: Five chains are enough, since five is surely a large number.
+      feedback: Keep this guess and test it. Ask what happens at the point where the five chains meet.
+    - id: narrow
+      text: The one person matters, since all five chains depend on them.
+      feedback: Keep this guess. The reading shows how scholars named this shape.
+      correct: true
+    - id: none
+      text: Chains cannot be counted, so the drawing tells Rania nothing at all.
+      feedback: Scholars did count routes. The question is where to count.
+    unsure: Think about what every one of the five chains has in common.
+    hint: Ask how many people carry the report at its narrowest point.
+- id: read
+  title: Read about routes
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: mutawatir
+  - type: text
+    text: |-
+      Scholars sorted reports partly by how many routes carried them. This course speaks from within mainstream Sunni Islam. In the Islam Museum's record, Ibn Hajar puts the *mutawatir* first: a report with many chains, with no fixed number.
+
+      He gathers four conditions. The number is so large that custom rules out their agreeing, or coinciding, on a lie. The number never falls at any stage. What they pass on rests on something seen or heard. And the report gives the hearer knowledge.
+  - type: gloss
+    term: solitary
+  - type: gloss
+    term: gharib
+  - type: text
+    text: |-
+      Everything short of that level is a *solitary report*. The word can mislead: a solitary report may have two, three or more people at a stage.
+
+      The narrowest kind is *gharib*: one person alone relates it at some point. For Ibn Hajar, this does not rule out soundness. Solitary reports include accepted and rejected ones.
+  - type: figure
+    asset: hd-g09-u4-routes
+  - type: example
+    title: A worked example
+    setup: Our own example. Read Rania's drawing, where five chains pass through one person.
+    moves:
+    - label: Count
+      text: Five chains at the far end, but one person near the start.
+    - label: Name it
+      text: One person alone at a point, so it is gharib.
+    - label: Stop
+      text: The shape does not say whether the report is sound or weak.
+  - type: more
+    title: An example the record gives
+    text: The Islam Museum's record says Ibn Hajar rejected the idea that several narrators are a condition of soundness. He pointed out that the report "actions are by intentions", the first in al-Bukhari's collection, has a single narrator at several levels.
+    source: w:museum-records
+- id: try
+  title: Sort the shapes
+  minutes: 4
+  blocks:
+  - type: sort
+    id: shapes
+    evidence: guided
+    prompt: Our own invented routes. Does each one narrow to one person somewhere?
+    categories:
+    - id: one
+      label: One person alone at some stage
+    - id: more
+      label: More than one at every stage shown
+    items:
+    - id: a
+      text: Two people hear it at the start. Each passes it to two others.
+      category: more
+      feedback: At each stage shown there are at least two people.
+    - id: b
+      text: Six collectors wrote it down, and all six trace it to one teacher's one pupil.
+      category: one
+      feedback: The six meet in one pupil, so there is a stage with one person.
+    - id: c
+      text: One person heard it at the start, and dozens passed it on later.
+      category: one
+      feedback: A wide spread later does not widen the start.
+    - id: d
+      text: Three at the first stage, four at the second, three at the third.
+      category: more
+      feedback: No stage shown has one person alone.
+    after: A shape with several people everywhere is not yet mutawatir. The number and the other conditions still matter.
+    hint: Ask what the smallest number is at any stage.
+- id: repair
+  title: Repair a sentence
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Bilal now writes: "A report with many collectors is widely transmitted." Check it against the conditions above.'
+  - type: choice
+    id: repair-it
+    evidence: guided
+    prompt: Which rewrite fits the lesson?
+    options:
+    - id: stages
+      text: The number must be large at each stage, not just at the end.
+      feedback: Yes. It looks along the whole chain, which is one of the conditions.
+      correct: true
+    - id: ten
+      text: A report with ten or more collectors at the end counts as widely transmitted.
+      feedback: Ibn Hajar fixes no number, and a count at the end skips the earlier stages.
+    - id: weak
+      text: A report with few narrators at one stage has been shown to be false.
+      feedback: A small number is not a verdict. Solitary reports include accepted ones.
+    unsure: Read the condition about the number never falling.
+    hint: Ask at which stages the counting has to be done.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'An invented museum screen shows a report: one person at the start, one pupil after that, then forty people. The label says "Forty narrators: mutawatir".'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the fairest comment on the label?
+    options:
+    - id: agree
+      text: The label is right, since forty people is a very large number.
+      feedback: Forty at a later stage does not undo the single person earlier.
+    - id: single
+      text: The label is wrong, since early stages have one person.
+      feedback: Yes. The number must not fall at any stage, and here it is one at the start.
+      correct: true
+    - id: false
+      text: The label is wrong, and so the report itself must have been invented.
+      feedback: Being a solitary report does not show that it is invented.
+    unsure: Which condition is about every stage of the chain?
+    hint: Ask how many carried the report at each stage.
+    reason:
+      prompt: What supports your answer?
+      options:
+      - id: all
+        text: The count must hold from start to end.
+        feedback: Right.
+        correct: true
+      - id: late
+        text: Later narrators are less careful than earlier ones.
+        feedback: The lesson says nothing of the kind.
+      - id: book
+        text: A museum screen cannot report a number of narrators.
+        feedback: It can report a number. The trouble is what it concludes.
+    retry:
+      prompt: 'Another one. An invented chart shows three people at the start, then five, then one person, then twenty. What can you say?'
+      options:
+      - id: gh
+        text: One stage has one person, so it is gharib there.
+        feedback: Yes. One person alone at any point is enough for the name.
+        correct: true
+      - id: mu
+        text: It is mutawatir, since the chart starts with three and ends with twenty.
+        feedback: The middle stage matters as much as the ends.
+      - id: bad
+        text: It is weak, since the chart shows the number going up and down.
+        feedback: A change in number is not a grading.
+recall:
+- id: hd-g09.u4.l13.r1
+  q: What is a gharib report?
+  a: A report that one person alone relates at some point in the chain. The name does not by itself say the report is unsound.
+- id: hd-g09.u4.l13.r2
+  q: Why is a large number of later collectors not enough for mutawatir?
+  a: The number must be large at every stage, and Ibn Hajar's other conditions must hold too.
+paper:
+  title: Without a screen
+  text: Draw two invented chains with circles for people. In one, keep at least two circles at every stage. In the other, let one stage have a single circle. Write under each what the shape shows, and one thing it does not show.

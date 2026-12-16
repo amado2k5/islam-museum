@@ -1,0 +1,196 @@
+id: hd-g09.u4.l16
+unit: hd-g09.u4
+number: 16
+slug: half-known-terms
+title: Half-known words
+question: How do you use a term you only half know?
+outcome:
+  id: hd-g09.u4.o16
+  can: say what a hadith term does and does not tell you, and name whose use of it you are following
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+- id: term
+  term: technical term
+  plain: a word that a field of study uses in a set meaning
+- id: mashhur
+  term: mashhur
+  plain: a name for some reports carried by several routes; scholars use it in more than one way
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: |-
+      In an invented online forum, a writer called Daud posts: "This report is gharib. So it is rejected. Case closed."
+
+      Another writer, Mina, replies: "I have seen that word, but I am not sure it means that."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Before reading, what should Mina do with the word?
+    options:
+    - id: find
+      text: Find its meaning and user, then see if it says "rejected".
+      feedback: Keep this guess. You will test it on the word gharib.
+      correct: true
+    - id: trust
+      text: Accept Daud's meaning, since he wrote it with confidence.
+      feedback: Confidence does not show what a term means.
+    - id: skip
+      text: Treat technical words as far too hard for anyone but scholars to read about at all.
+      feedback: You can read what a term means. Grading reports is a different, trained task.
+    unsure: What would tell you whether a word is a verdict?
+    hint: Ask what question the word answers.
+- id: read
+  title: Read what terms say
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: term
+  - type: text
+    text: |-
+      This course speaks from within mainstream Sunni Islam. Scholars built many terms. Ibn al-Salah's book, described in the Islam Museum's records, has sixty-five types of them.
+
+      A term usually answers one question. *Gharib* says that one person alone relates a report at some point. For Ibn Hajar, that does not rule out soundness. *Marfu'* says a report is traced to Prophet Muhammad, even if the chain has a gap.
+  - type: gloss
+    term: mashhur
+  - type: text
+    text: |-
+      Some words are used in more than one way. For Ibn Hajar, if a report with many chains does not give that level of knowledge, it is only *mashhur*. An editor of his book notes that the Hanafis use it for a report that was solitary at first and later became widely transmitted.
+
+      An encyclopaedia article says most terms gained a settled meaning, though authorities differed on some.
+  - type: text
+    text: As our own method, ask three things before you use a term. Which question does it answer? Whose use am I following? What does it leave open? If you cannot answer, say that you are not sure.
+  - type: example
+    title: A worked example
+    setup: Our own example of handling the word gharib.
+    moves:
+    - label: It tells
+      text: One person alone at some point in the chain.
+    - label: It does not tell
+      text: Whether the report is sound or weak.
+    - label: Say it
+      text: As Ibn Hajar uses it, gharib describes the routes.
+  - type: more
+    title: A term with several uses
+    text: For the word munqati', a broken chain, Ibn al-Salah reports several views among scholars on what it covers. He finds one closest and adds that in practice the word mostly describes one particular kind of break. So a reader may need to ask which scholar is writing.
+    source: w:museum-records
+- id: try
+  title: Tells or does not tell
+  minutes: 4
+  blocks:
+  - type: sort
+    id: tells
+    evidence: guided
+    prompt: Does the term itself tell you this? Use what you read.
+    categories:
+    - id: yes
+      label: The term tells this
+    - id: no
+      label: The term does not tell this
+    items:
+    - id: a
+      text: Gharib, about one person alone at a stage
+      category: yes
+      feedback: That is what the word describes.
+    - id: b
+      text: Gharib, about whether the report is sound
+      category: no
+      feedback: Ibn Hajar says singularity does not exclude soundness.
+    - id: c
+      text: Marfu', about the report being traced to Prophet Muhammad
+      category: yes
+      feedback: This is the meaning of the word.
+    - id: d
+      text: Marfu', about the chain having no gap
+      category: no
+      feedback: A report can be marfu' with an incomplete chain.
+    after: Read a term as an answer to one question. Another question needs another check.
+    hint: Ask which single question the word answers.
+- id: repair
+  title: Repair the post
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'Look again at Daud''s post: "gharib, so it is rejected."'
+  - type: choice
+    id: repair-it
+    evidence: guided
+    prompt: Which reply keeps to what is known?
+    options:
+    - id: sound
+      text: It is gharib, which means it is sound, so there is no problem with it.
+      feedback: This repeats the mistake the other way. The word does not give a grade.
+    - id: scope
+      text: Gharib tells about the routes. Ask who graded the report, and where.
+      feedback: Yes. It says what the word tells and points to what is still needed.
+      correct: true
+    - id: ban
+      text: Please do not use technical words here unless you are a scholar.
+      feedback: That does not correct the claim or help anyone understand it.
+    unsure: What question does gharib answer?
+    hint: Ask what else a reader needs to learn about this report.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'An invented quiz app says: "A mashhur report is one you can trust, because mashhur means well known."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the fairest comment?
+    options:
+    - id: ok
+      text: It is correct, as a well-known report has surely been checked by many.
+      feedback: Being widely known and being checked are different claims.
+    - id: use
+      text: Everyday sense may differ; ask whose use is meant.
+      feedback: Yes. Technical words have set uses, and this one has more than one.
+      correct: true
+    - id: no
+      text: The word has no meaning, since scholars do not agree on it.
+      feedback: Scholars define it. They define it in more than one way, which is different.
+    unsure: Does knowing a report widely show how it reached people?
+    hint: Ask whether the word is used here in its technical sense.
+    reason:
+      prompt: What supports your answer?
+      options:
+      - id: two
+        text: It has several uses, so name the user.
+        feedback: Right. Ibn Hajar's use and the Hanafi use differ.
+        correct: true
+      - id: easy
+        text: A word that is easy to translate needs no checking at all.
+        feedback: An easy translation can hide a technical meaning.
+      - id: app
+        text: Quiz apps cannot use technical words.
+        feedback: They can, if they say what the words mean.
+    retry:
+      prompt: 'Another one. A note says: "The report is mawquf, so it is weak." What is the best reply?'
+      options:
+      - id: who
+        text: Mawquf says it stops at a companion; it is not a grade.
+        feedback: Yes. The word tells where it stops, not how sound it is.
+        correct: true
+      - id: yes
+        text: Agreed, since a report that stops early has lost its strength.
+        feedback: The word does not measure strength.
+      - id: pro
+        text: It is a saying of Prophet Muhammad, so it cannot be weak.
+        feedback: A mawquf report is traced to a companion.
+recall:
+- id: hd-g09.u4.l16.r1
+  q: What does the word gharib tell you, and what does it not tell you?
+  a: It says one person alone relates the report at some point. It does not by itself say whether the report is sound.
+- id: hd-g09.u4.l16.r2
+  q: Why name whose use of a term you follow?
+  a: Some terms, such as mashhur, are used in more than one way, so the same word can mean different things.
+paper:
+  title: Without a screen
+  text: 'Pick two terms from this unit. For each, write two lines headed "Tells me" and "Does not tell me". Add the name of the scholar or source whose use you followed.'

@@ -1,0 +1,165 @@
+id: hd-g09.u1.l3
+unit: hd-g09.u1
+number: 3
+slug: told-us-and-from
+title: Words that record a handover
+question: What do the words "told us" and "from" record?
+outcome:
+  id: hd-g09.u1.o3
+  can: read transmission words as claims about how a report was received
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: transmission, term: transmission word, plain: "a word in a chain that says something about how a report was passed on, such as \"told us\"" }
+  - { id: shaykh, term: shaykh, plain: "here, the teacher from whom a narrator received a report" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two ways to write it
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented notes pass on the same news. One says, "Ms Darwish told us the exhibition moved." The other says, "The exhibition moved, from Ms Darwish." Adam says both notes say exactly the same thing about how the writer got the news.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think of Adam's claim?
+        options:
+          - id: differ
+            text: The first says she told them; the second does not say how it arrived.
+            correct: true
+            feedback: "Yes. \"Told us\" states a way of receiving. \"From\" names a person but leaves the way open."
+          - id: same
+            text: He is right, since both notes name Ms Darwish as the person behind the news.
+            feedback: "Naming the same person is not the same as saying how the news arrived."
+          - id: false
+            text: The second note must be untrue, because it is vague.
+            feedback: "A short wording can be perfectly true. It just says less."
+        unsure: "Could the second writer have read a message from Ms Darwish instead of hearing her?"
+        hint: "Ask what each note says about how the news reached the writer."
+
+  - id: read
+    title: Words in a chain
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Chains use words for the handover. The museum's record on the isnad lists several. Among them: *haddathana*, he told us; *akhbarana*, he informed us; *sami'tu*, I heard; and *'an*, on the authority of, often put simply as "from".
+
+          Each is a claim about how the narrator received the report. That claim can be studied.
+      - type: gloss
+        term: transmission
+      - type: text
+        text: |
+          Scholars did not all use the words alike. The record says views from the second and third Islamic centuries suggest no general agreement on how the words ranked. It then gives the more exact use of one scholar, al-Hakim.
+      - type: gloss
+        term: shaykh
+      - type: example
+        title: "A worked example: al-Hakim's use of four words"
+        setup: "According to the museum's record, al-Hakim drew these lines. Each word points to a different situation."
+        moves:
+          - { label: "Told me", text: "Haddathani: the narrator hears a shaykh with no one else present." }
+          - { label: "Told us", text: "Haddathana: the narrator hears a shaykh with others present." }
+          - { label: "Informed me", text: "Akhbarani: the narrator reads to a shaykh, alone." }
+          - { label: "Informed us", text: "Akhbarana: the narrator hears someone else read to the shaykh." }
+      - type: text
+        text: |
+          What about "from"? The record says it is generally agreed to be allowable when the transmitter is reliable. A scholar named al-Khatib al-Baghdadi defended it, especially for long chains, because it saves tedious detail.
+
+          So "from" is not a warning sign by itself. Our own reading: it just does not tell you the manner as clearly as "I heard".
+      - type: more
+        title: More than hearing
+        text: "Following the scholar Ibn al-Salah, the record lists seven recognised ways of receiving: hearing from the shaykh, reciting to the shaykh, a licence, handing over, correspondence, bequest and finding a shaykh's handwriting."
+        source: "w:museum-records"
+
+  - id: try
+    title: Match the word
+    minutes: 4
+    blocks:
+      - type: sort
+        id: words
+        evidence: guided
+        prompt: In al-Hakim's use, what did the narrator do?
+        categories:
+          - { id: hear, label: Heard the shaykh }
+          - { id: read, label: Reading to the shaykh }
+        items:
+          - { id: i1, text: "Haddathana: others were there while the shaykh spoke.", category: hear, feedback: "The narrator hears the shaykh, with others present." }
+          - { id: i2, text: "Akhbarani: the narrator, alone, reads to the shaykh.", category: read, feedback: "The words are read to the shaykh by the narrator." }
+          - { id: i3, text: "Haddathani: the narrator is the only one with the shaykh.", category: hear, feedback: "The narrator hears the shaykh, alone." }
+          - { id: i4, text: "Akhbarana: the narrator listens as another reads to the shaykh.", category: read, feedback: "Here the reading is done by someone else, to the shaykh." }
+        after: "These are al-Hakim's distinctions. Do not assume every chain uses the words this way."
+        hint: "For each card, ask who is speaking the words: the shaykh, or someone reading to him?"
+
+  - id: repair
+    title: A claim, not a proof
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A word like "told us" records what a narrator says happened. It does not by itself show that he remembered well, or that the meeting took place. Those are questions scholars ask separately.
+      - type: choice
+        id: claim
+        evidence: guided
+        prompt: "A chain has \"he told us\" at every link. What follows?"
+        options:
+          - id: ask
+            text: Each link claims a hearing, and can still be checked.
+            correct: true
+            feedback: "Yes. The words state how, and the people and meetings are studied too."
+          - id: sound
+            text: The report is sound, since every link claims a hearing.
+            feedback: "A claimed hearing is one thing to check. Honesty and memory are others."
+          - id: none
+            text: The words carry no information, as anyone can write them.
+            feedback: "They record how the narrator says he received it, and that can be tested."
+        unsure: "What would you still want to know after reading \"told us\"?"
+        hint: "Ask what a statement about how something arrived can show, and what it cannot."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented club records its news. One entry reads, "From Bilal: the meeting is on Tuesday." The writer does not say whether Bilal spoke, wrote or left a note.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: How should you describe what this entry records?
+        options:
+          - id: name
+            text: It names Bilal as the source, not how it reached the writer.
+            correct: true
+            feedback: "Yes. You report the name and leave the manner open."
+          - id: heard
+            text: It shows that the writer heard Bilal say it in person.
+            feedback: "Nothing in the entry says the writer heard him."
+          - id: doubt
+            text: It shows that the writer never once spoke with Bilal at all.
+            feedback: "The entry does not say that either. It leaves the manner open."
+        unsure: "Which words in the entry tell you about speaking or hearing?"
+        hint: "Ask what the words state, and what you would be adding."
+        retry:
+          prompt: "Another entry reads, \"Lina told me the room has changed.\" What does it record?"
+          options:
+            - { id: name, text: "A claim that Lina said it to the writer.", correct: true, feedback: "Yes. The words state a telling. Whether it was remembered correctly is a further question." }
+            - { id: heard, text: "Proof that the room really has changed.", feedback: "Being told something does not show that it is so." }
+            - { id: doubt, text: "Only Lina's name, with no way of receiving.", feedback: "\"Told me\" does state a way: she said it to the writer." }
+
+recall:
+  - { id: hd-g09.u1.l3.r1, q: "In al-Hakim's use, what is the difference between haddathani and haddathana?", a: "Haddathani, he told me: the narrator hears a shaykh with no one else there. Haddathana, he told us: others are present." }
+  - { id: hd-g09.u1.l3.r2, q: "What does the record say about using \"from\" ('an) in a chain?", a: "It is generally agreed to be allowable when the transmitter is reliable. Al-Khatib al-Baghdadi defended it, especially for long chains." }
+
+explore:
+  - title: Write it two ways
+    text: "Invent one piece of news and write it twice: once with words that say how you received it, once with only \"from\". Note what a reader can tell from each."
+    answer: "The first version states a manner, such as hearing or reading. The second names a source and leaves the manner open."
+
+paper:
+  title: Without a screen
+  text: |
+    Make a small table with four rows: haddathani, haddathana, akhbarani, akhbarana. Next to each, write in your own words the situation al-Hakim had in mind. Add one line about "from". The answers are on the answer page for this lesson.
