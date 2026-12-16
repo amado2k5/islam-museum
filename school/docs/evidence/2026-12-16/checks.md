@@ -145,6 +145,31 @@ founder reported, and then against the new one, where it passed on desktop and p
 check (they need the commit), and the museum's own checks. That the open setting reaches the live host is not
 tested by anything here: it shows only after the founder's next production deploy, whose smoke test checks it.
 
+## The blocked-names rule (16 December 2026, evening; decision D30)
+
+Run on the branch `school/blocked-names-check`, on `main` at `0ed9bfaa295` plus this change, on the founder's Mac
+while six other sessions were using it:
+
+| Check | Result |
+| --- | --- |
+| `npm run check` | 2 courses, 16 units, 64 lessons. No errors, 0 warnings. |
+| `npm run snapshot:verify` | 99 verses match the records. |
+| `npm run blocked:verify` | The school's copy matches the museum's `scripts/lib/extremism.ts`. |
+| `npm run typecheck` | Clean. |
+| `npm test` | 200 tests, 200 passed, none skipped (7 of them new, in `test/blocked.stest.mjs`). |
+| `npm run build:release` | 174 pages, 212 files, 8556 KB. |
+| `node tools/measure.mjs` | 175 pages weighed. Every page is inside both budgets. |
+| `node --test workers/school/test/*.test.mjs` | 195 tests: 194 passed, 1 skipped, 0 failed. |
+
+The scan read 185 files (about 2.4 MB) of the school as it stood and found no mention. The same scan, read
+only, over the working folders of the six course sessions and the engine helper found none either. It added
+between a quarter and half a second to a run of the checker that took about two seconds.
+
+Not run for this change: the browser tests (no page, style or script changed) and the museum's own
+`npm run validate`, `npm test` and `npm run build` (no museum file changed). On GitHub the new test that
+compares the school's copy with the museum's file is skipped, because the build's checkout does not hold the
+museum's file; nothing on GitHub was waited for before the merge (decision D27).
+
 ## Not tested by anyone
 
 A real screen reader, switch or voice control, braille, 200% and 400% zoom, print on paper, a cold load on a

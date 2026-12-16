@@ -2,6 +2,7 @@
 // `schema.mjs` checks the model and `render/` turns it into pages.
 import { join } from "node:path";
 import { SCHOOL, readYaml, readText, walk, exists, sha256, stableJson } from "./util.mjs";
+import { scanBlocked } from "./blocked.mjs";
 
 export const LOCALES = ["en", "ar", "ur", "fr", "es", "tr", "id"];
 export const RTL = new Set(["ar", "ur"]);
@@ -79,6 +80,10 @@ export function loadSite(opts = {}) {
     if (!exists(file)) continue;
     try { reviews[c.id] = JSON.parse(readText(file)); } catch (e) { reviews[c.id] = { unreadable: e instanceof Error ? e.message : String(e) }; }
   }
+
+  // The hard block of AGENTS.md: no file of the school names a blocked organisation. Every written file is
+  // read, a course the catalogue does not list yet included, so a draft is stopped while it is written.
+  problems.push(...scanBlocked(root));
 
   return { root, catalog, courses, quran, hadith, register, assets, i18n, policy, approvals, reviews, pages, problems };
 }
