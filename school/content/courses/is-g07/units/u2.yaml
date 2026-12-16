@@ -1,0 +1,232 @@
+id: is-g07.u2
+number: 2
+slug: unit-2
+title: Growing into duties
+question: How does responsibility arrive?
+intro: |
+  Duties do not all arrive at once, or on the same day for everyone. In this unit you read a report about a child growing up, plan how to learn something step by step, hear what Luqman asked of his son, and work out who can answer which kind of question.
+lessons: [is-g07.u2.l5, is-g07.u2.l6, is-g07.u2.l7, is-g07.u2.l8]
+likely_error: "Thinking everyone becomes answerable on the same birthday."
+repair: "The report speaks of growing up and gives no birthday. It differs from person to person. For a question about yourself, ask a parent or trusted adult."
+summary_points:
+  - "A report in Sunan Abi Dawud says nothing is written against a child until the child grows up. Al-Albani and others graded it sound; one scholar graded it weak."
+  - "A time of learning can use small steps, a check and a next try."
+  - "In Qur'an 31:16-17, Luqman tells his son that Allah will bring out even what is tiny, and asks him to worship, urge kindness, forbid wrong and persevere."
+  - "A question about yourself goes to a parent or trusted adult. A general question can go to a teacher or scholar."
+key_visual: is-g07-u2-pen-lifted
+handout:
+  title: A card for asking
+  task: |
+    Make a folding card for a pupil in a story who is new. On the front write "Where to ask". Inside, give one place for a question about yourself, one for a question about what is taught, and what to do when someone is unsafe or hurt. Add one made-up example for each. On the back, write one sentence saying that growing up does not happen on the same birthday for everyone.
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u2.inv
+  title: A "Where to ask" card
+  minutes: 20
+  brief: "A new pupil in a story has a pocketful of questions and does not know where to take them. Sort them, check one tricky claim, and design a card the pupil can keep."
+  steps:
+    - id: sort
+      title: Sort the questions
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Some questions are about what is taught. Others are about the person asking, and those go privately to a parent or trusted adult. If anyone is unsafe or hurt, that comes first.
+        - type: sort
+          id: questions
+          evidence: guided
+          prompt: Where does each made-up question go first?
+          categories:
+            - { id: adult, label: "Parent or trusted adult" }
+            - { id: teacher, label: "Teacher or scholar" }
+          items:
+            - { id: q1, text: "\"Is it time for me to start this duty?\"", category: adult, feedback: "It is about one person. A trusted adult can help, and can ask a scholar with them." }
+            - { id: q2, text: "\"Who narrated the report about the three?\"", category: teacher, feedback: "This is about a source. A teacher can show where to look." }
+            - { id: q3, text: "\"Someone keeps frightening me on the way home.\"", category: adult, feedback: "This is about safety. Tell a trusted adult straight away." }
+            - { id: q4, text: "\"What do scholars say about the age of growing up?\"", category: teacher, feedback: "This asks what is taught in general." }
+          hint: "Ask: is this about a teaching, or about the person who is asking?"
+    - id: claim
+      title: Check a claim
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            A report in Sunan Abi Dawud (number 4398) says nothing is written against a child until the child grows up. Al-Albani and others graded it sound; one scholar graded it weak. The new pupil has heard something else.
+        - type: choice
+          id: claim
+          evidence: independent
+          prompt: "\"Everyone becomes answerable on one birthday, so the card can print the number.\" What should the card do?"
+          options:
+            - id: nonumber
+              text: Print no number. Say that growing up differs, and whom to ask about oneself.
+              correct: true
+              feedback: "Yes. The report names growing up and no birthday, and the card sends a personal question to someone who can help."
+            - id: guess
+              text: Print the age most classmates guess, so that the pupil has something clear to use.
+              feedback: "A clear guess is still a guess, and it could mislead the pupil about a duty."
+            - id: silent
+              text: Leave growing up off the card, since there is nothing that can honestly be said.
+              feedback: "Something honest can be said: the report speaks of growing up, and there are people to ask."
+          unsure: "What does the report name, and what does it leave out?"
+          hint: "Ask whether the number comes from the report or from somewhere else."
+          retry:
+            prompt: "Another one. \"The pupil's older cousin started at a certain age, so that age is printed for everyone.\" What should the card do?"
+            options:
+              - { id: own, text: "Leave the age off, since one person's growing up does not set another's.", correct: true, feedback: "Yes. It differs from person to person." }
+              - { id: cousin, text: "Print the cousin's age, since a relative is a reliable guide for all.", feedback: "A cousin's experience is about the cousin." }
+              - { id: later, text: "Print one year later than the cousin's age, to be careful.", feedback: "Changing the number still invents a number for everyone." }
+    - id: design
+      title: Design the card
+      minutes: 6
+      blocks:
+        - type: figure
+          asset: is-g07-u2-where-to-ask
+        - type: teachback
+          id: card
+          prompt: Write or say the words for your card in a few short lines. Use made-up examples only.
+          model: |
+            Where to ask. A question about yourself: a parent or an adult you trust, privately. A question about what is taught: a teacher or scholar. Unsafe or hurt: tell a trusted adult straight away, and tell another if the first does not listen. Growing up does not happen on the same birthday for everyone.
+          criteria:
+            - "It sends personal questions to a parent or trusted adult."
+            - "It says what to do about danger or hurt."
+            - "It gives no birthday or age as the start of duties."
+  product: "A folding card for a new pupil, with three places to turn and one honest sentence about growing up."
+  self_check:
+    - "My card separates a question about oneself from a question about what is taught."
+    - "My card says to tell a trusted adult straight away about danger or hurt."
+    - "My card names no birthday for becoming answerable."
+    - "My examples are made up, with nothing about a real person."
+  paper: "Write the four questions and the claim on slips. Put each question under a heading for who to ask, answer the claim in one line, and copy your card onto a folded sheet."
+checks:
+  a:
+    id: is-g07.u2.ca
+    title: Check A
+    items:
+      - id: is-g07.u2.ca.1
+        goal: is-g07.u2.o1
+        kind: recall
+        rationale: "Recall of the three named in Sunan Abi Dawud 4398, lesson 5."
+        type: choice
+        prompt: "Which list gives the three in the report about the pen being lifted?"
+        options:
+          - { id: right, text: "A sleeper, a person not in their right mind, and a child.", correct: true, feedback: "Yes. Each is named with a change that ends it." }
+          - { id: traveller, text: "A sleeper, a traveller on a journey, and a child.", feedback: "Travel is not one of the three in this report." }
+          - { id: forget, text: "A person who forgets, a person not in their right mind, and a child.", feedback: "Forgetting is not one of the three here. Think of the first one: they wake." }
+        unsure: "Each of the three is followed by \"until\". Which changes can you remember?"
+        hint: "Ask which changes end each case, then who goes with each change."
+      - id: is-g07.u2.ca.2
+        goal: is-g07.u2.o2
+        kind: meaning
+        rationale: "Meaning of a step-by-step plan, lesson 6."
+        type: choice
+        prompt: "What does \"a check\" mean in a learning plan?"
+        options:
+          - { id: help, text: "Someone who knows looks at the try and helps with any slip.", correct: true, feedback: "Yes. It is there so that the next try can be better." }
+          - { id: score, text: "Someone who knows gives a mark that decides if you may go on.", feedback: "This plan's check is for help, not for a pass or fail." }
+          - { id: repeat, text: "You do the same try again at once, without showing anyone.", feedback: "Trying again matters, but without anyone looking, a slip may be repeated." }
+        unsure: "What is the check meant to do for the learner?"
+        hint: "Ask who looks, and what the looking is for."
+      - id: is-g07.u2.ca.3
+        goal: is-g07.u2.o3
+        kind: source
+        show: "q:31:16-17"
+        rationale: "Source use from lesson 7: telling a request apart from a statement about Allah."
+        type: choice
+        prompt: "Which of these is a request made to the son in the verses shown?"
+        options:
+          - { id: persevere, text: "To persevere whatever may happen to him.", correct: true, feedback: "Yes. This is asked of him in the second verse." }
+          - { id: find, text: "To go and find the grain of mustard seed in the rock.", feedback: "The seed is part of what he is told about Allah. He is not asked to find it." }
+          - { id: aware, text: "To be Subtile and Aware in all that he does.", feedback: "In the verse these words describe Allah." }
+        unsure: "Find the words addressed to the son that tell him to act."
+        hint: "Ask of each: is the son the one who does it, in the words shown?"
+      - id: is-g07.u2.ca.4
+        goal: is-g07.u2.o4
+        kind: apply
+        rationale: "Applying lesson 8 to a new question about oneself."
+        type: choice
+        prompt: "A pupil in a story wonders whether a duty has begun for her. Where should she take this first?"
+        options:
+          - { id: parent, text: "To her parent or another adult she trusts, privately.", correct: true, feedback: "Yes. They can listen, and can help her ask a scholar." }
+          - { id: group, text: "To a group of friends her own age, to compare what they think.", feedback: "Friends cannot decide this for her, and it is private." }
+          - { id: search, text: "To a list of ages found online by a writer she does not know.", feedback: "A list cannot know her, and growing up differs." }
+        unsure: "Is this about a teaching in general, or about one person?"
+        hint: "Ask who can listen to this one person and help."
+      - id: is-g07.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: the error that one birthday applies to everyone, in a new setting."
+        type: choice
+        prompt: "A club in a story wants a rule: \"On your birthday at a set age, you are answerable.\" What is the fair comment?"
+        options:
+          - { id: differs, text: "The report names growing up, not a birthday, and it differs from person to person.", correct: true, feedback: "Yes. A club cannot fix one day for everyone from this report." }
+          - { id: agree, text: "The rule is fair, because treating members alike means giving them one date.", feedback: "Treating people fairly does not make them grow up on one date." }
+          - { id: vote, text: "The rule is fair if most members vote for the age written in it.", feedback: "A vote does not change what the report says." }
+        unsure: "Look back at the word that ends the description of a child."
+        hint: "Ask: does the report give what the rule claims?"
+  b:
+    id: is-g07.u2.cb
+    title: Check B
+    items:
+      - id: is-g07.u2.cb.1
+        goal: is-g07.u2.o3
+        kind: recall
+        rationale: "Recall of the four requests in Qur'an 31:17, lesson 7."
+        type: choice
+        prompt: "Which set matches what Luqman asks his son to do in Qur'an 31:17?"
+        options:
+          - { id: right, text: "Worship, urge kindness, forbid wrong, and persevere.", correct: true, feedback: "Yes. These are the four." }
+          - { id: fast, text: "Worship, urge kindness, make long journeys, and persevere.", feedback: "Journeys are not in the verse. Think about what he should do about wrong." }
+          - { id: quiet, text: "Worship, urge kindness, keep silent about wrong, and persevere.", feedback: "The verse asks him to forbid wrong, not to keep silent about it." }
+        unsure: "Say the requests one by one. Which one is about wrong?"
+        hint: "Ask which four actions the son is to take."
+      - id: is-g07.u2.cb.2
+        goal: is-g07.u2.o4
+        kind: meaning
+        rationale: "Meaning of a general question as against a personal one, lesson 8."
+        type: choice
+        prompt: "Which of these is a general question, about what is taught?"
+        options:
+          - { id: general, text: "\"What do scholars mean when they grade a report?\"", correct: true, feedback: "Yes. It asks what scholars do with reports, not about one person." }
+          - { id: mine, text: "\"Have I reached the age where this is my duty?\"", feedback: "This is about the person asking. It goes to a parent or trusted adult." }
+          - { id: hers, text: "\"Has my classmate reached the age where this is her duty?\"", feedback: "This is about a particular person, and it is not for classmates to decide." }
+        unsure: "Which question would have the same answer whoever asked it?"
+        hint: "Ask whether the question is about a particular person."
+      - id: is-g07.u2.cb.3
+        goal: is-g07.u2.o1
+        kind: source
+        show: "h:abudawud-4398"
+        rationale: "Source use from lesson 5: keeping to what the report says."
+        type: choice
+        prompt: "Which sentence keeps to the report shown?"
+        options:
+          - { id: keep, text: "Nothing is written against a child until the child grows up.", correct: true, feedback: "Yes. This says what the report says about a child." }
+          - { id: age, text: "Nothing is written against a child until a set birthday arrives.", feedback: "The report speaks of growing up and names no birthday." }
+          - { id: deeds, text: "Nothing a child does, good or bad, has any meaning until adulthood.", feedback: "The report speaks of what is written against someone. It does not say that a child's good has no meaning." }
+        unsure: "Compare each sentence with the report, word by word."
+        hint: "Ask what has been added or widened in each sentence."
+      - id: is-g07.u2.cb.4
+        goal: is-g07.u2.o2
+        kind: apply
+        rationale: "Applying lesson 6 to a new skill."
+        type: choice
+        prompt: "A pupil in a story wants to learn to tidy the shoe rack outside a prayer room. Which plan is step by step?"
+        options:
+          - { id: plan, text: "Arrange one shelf, have a helper look, then add a shelf next time.", correct: true, feedback: "Yes. A small step, a check and a next try." }
+          - { id: whole, text: "Arrange every shelf today, alone, and do the same again next time.", feedback: "The step is the whole task and nobody checks it." }
+          - { id: watch, text: "Watch a helper arrange it today, and watch again next time.", feedback: "The pupil never tries, so there is nothing to check." }
+        unsure: "Look for something tried, someone who checks and something next."
+        hint: "Ask of each plan which of the three parts is missing."
+      - id: is-g07.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: the same-birthday error between two relatives."
+        type: choice
+        prompt: "In a story, twins argue. One says, \"If my duties have begun, yours must have begun the same day.\" What is the best answer?"
+        options:
+          - { id: each, text: "Not necessarily. Each person grows up; ask a parent or trusted adult about yourself.", correct: true, feedback: "Yes. A shared birthday does not show that both grow up on one day." }
+          - { id: twins, text: "It must be so, because twins share a birthday and so share the start of duties.", feedback: "The report names growing up, not the day of birth." }
+          - { id: older, text: "Only the twin born first can have duties until the other has caught up fully.", feedback: "Which twin was born first does not settle who grows up first." }
+        unsure: "Does the report mention birthdays at all?"
+        hint: "Ask what the report names as the change for a child."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

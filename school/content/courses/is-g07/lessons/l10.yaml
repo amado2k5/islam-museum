@@ -1,0 +1,130 @@
+id: is-g07.u3.l10
+unit: is-g07.u3
+number: 10
+slug: too-late-for-sana
+title: Too late for Sana?
+question: Why should nobody give up hope?
+outcome:
+  id: is-g07.u3.o2
+  can: answer someone who says it is too late, using what a verse and a report say about hope
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mercy, term: mercy, plain: "kindness and forgiveness shown to someone who needs it" }
+  - { id: despair, term: despair, plain: "to give up all hope" }
+  - { id: repentance, term: repentance, plain: "turning back to Allah after doing wrong" }
+sources: ["q:39:53", "h:bukhari-6309", "q:4:110"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sana decided to stop copying her friend's homework. This week she copied it again. She pushes the book away and says, "There is no point. It is too late for me."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think is the best first answer to Sana?
+        options:
+          - { id: hope, text: "It is not too late. You can turn back from this one too.", correct: true, feedback: "Yes. It is hopeful and honest: the copying still matters, and there is still a way back." }
+          - { id: small, text: "Do not worry at all. Copying once more really does not matter.", feedback: "It is meant kindly, but it is not honest. Sana can have hope without pretending the copying was fine." }
+          - { id: wait, text: "Wait until you are sure you will never slip, then start again.", feedback: "Nobody can promise that. Waiting to be certain would delay the way back that is open now." }
+        unsure: "Look for an answer that is both kind and true."
+        hint: "Ask two things of each answer. Is it true about what Sana did? Does it leave her a next step?"
+
+  - id: read
+    title: Read about hope
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:39:53"
+        teach_heading: What the verse says
+        teach: |
+          This verse gives a message for Allah's servants who have gone very far in harming themselves by wrong. They are told not to despair of Allah's mercy. It says that Allah forgives all sins, and that He is the Forgiving, the Merciful.
+        applies: |
+          We use it to answer Sana: a repeated slip is no reason to give up. The verse does not call wrong unimportant. Another verse you can read, 4:110, speaks of asking Allah's pardon.
+      - type: source
+        ref: "q:4:110"
+        teach: |
+          Whoever does wrong and then asks Allah's pardon will find Allah Forgiving and Merciful.
+      - type: gloss
+        term: mercy
+      - type: gloss
+        term: despair
+      - type: gloss
+        term: repentance
+      - type: source
+        ref: "h:bukhari-6309"
+        teach: |
+          A report in Sahih al-Bukhari (number 6309), narrated by Anas ibn Malik, gives a picture. A person loses a camel in an empty land and then finds it again. Allah is more pleased with the repentance of His servant than that person is at finding the camel.
+      - type: example
+        title: A worked example
+        setup: "A pupil says: \"I was rude again, so why bother trying?\""
+        moves:
+          - { label: Be honest, text: "Yes, being rude was wrong." }
+          - { label: Give hope, text: "The Qur'an says not to despair of Allah's mercy." }
+          - { label: Name a next step, text: "Ask Allah's pardon, then say sorry to the person." }
+
+  - id: try
+    title: Answer Sana
+    minutes: 4
+    blocks:
+      - type: sort
+        id: replies
+        evidence: guided
+        prompt: Friends suggest replies to Sana. Which give honest hope, and which miss something?
+        categories:
+          - { id: honest, label: "Honest hope" }
+          - { id: miss, label: "Misses something" }
+        items:
+          - { id: i1, text: "\"You did wrong, and you can still ask Allah's pardon today.\"", category: honest, feedback: "It names the wrong and points to the way back." }
+          - { id: i2, text: "\"Copying is nothing, so there is nothing to turn back from.\"", category: miss, feedback: "This takes away the worry by denying the wrong. Hope does not need that." }
+          - { id: i3, text: "\"Two slips is too many. Mercy is for people who slip once.\"", category: miss, feedback: "The verse speaks to people who have gone very far, and tells them not to despair." }
+          - { id: i4, text: "\"Do not give up. Tell the truth about it and try the next task yourself.\"", category: honest, feedback: "It keeps hope and gives Sana something real to do." }
+        hint: "Ask of each reply: does it tell the truth about the copying, and does it leave a way back?"
+      - type: safety
+        title: When the sadness is heavy
+        text: |
+          Feeling sorry can be a good start. If someone feels hopeless for a long time, or talks about being hurt or hurting themselves, tell a trusted adult straight away. You do not need to be certain first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Karim has ignored a job he agreed to do for the class garden for a whole month. Some plants have died. He says, "I have left it so long that there is no use turning up now."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply uses the lesson's sources well?
+        options:
+          - { id: turn, text: "Do not despair. Ask Allah's pardon, tell the group, and look after the plants that are left.", correct: true, feedback: "Yes. It is hopeful, it is honest about the neglect and it gives a real next step." }
+          - { id: fine, text: "Do not despair. Allah is merciful, so there is no need to mention the month to anyone.", feedback: "The hope is right, but the group was counting on Karim and does not have the truth." }
+          - { id: late, text: "Be sorry about it, but a month is too long, so leave the garden to people who kept coming.", feedback: "The verse tells people who have gone far in wrong not to despair. A long delay does not close the way back." }
+        reason:
+          prompt: What does the report of the camel add?
+          options:
+            - { id: welcome, text: "Allah is very pleased when His servant turns back to Him.", correct: true, feedback: "Yes. It compares that with the joy of finding what was lost, and says Allah is more pleased still." }
+            - { id: replace, text: "Whatever was lost through the wrong will always come back.", feedback: "The camel is a comparison about being pleased. It does not promise that the dead plants return." }
+            - { id: easy, text: "Turning back means nothing has to be done for other people.", feedback: "The report speaks of how pleased Allah is. It does not remove what is owed to people." }
+        unsure: "Which reply is hopeful without hiding anything?"
+        hint: "Ask whether each reply leaves a way back, and whether it is honest with the group."
+        retry:
+          prompt: "Another one. Lina broke the same promise to tidy the craft shelf many times and says, \"I am hopeless.\" What helps most?"
+          options:
+            - { id: again, text: "Do not give up hope. Ask Allah's pardon and tidy one part of the shelf today.", correct: true, feedback: "Yes. It holds on to hope and gives her a step she can take now." }
+            - { id: drop, text: "Stop promising anything, so that you can never break your word again.", feedback: "This gives up on doing better. The verse tells people not to despair." }
+            - { id: deny, text: "Say the shelf was never really your job, so no promise was broken.", feedback: "That is not true, and hope does not need an untrue story." }
+
+recall:
+  - { id: is-g07.u3.l10.r1, q: "What does Qur'an 39:53 tell people who have gone far in wrong?", a: "Not to despair of Allah's mercy. It says Allah forgives all sins and is the Forgiving, the Merciful." }
+  - { id: is-g07.u3.l10.r2, q: "In the report (Bukhari 6309), what is compared with finding a lost camel?", a: "How pleased Allah is with a servant's repentance. He is more pleased than the person who finds the camel again." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write Karim's words at the top of a page: "There is no use turning up now." Under them write a reply in three lines: one honest line, one hopeful line from today's verse or report said in your own words, and one next step.

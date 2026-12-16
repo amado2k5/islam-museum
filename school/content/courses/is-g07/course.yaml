@@ -20,5 +20,9 @@ perspective: |
 time: |
   Each unit has four 15-minute lessons, a 20-minute investigation and a 10-minute check: about 90 minutes. Eight units and a 45-minute final exhibition come to 12 hours 45 minutes. One comfortable pace is a unit every two weeks. Go faster or slower as you like.
 units: [is-g07.u1, is-g07.u2, is-g07.u3, is-g07.u4, is-g07.u5, is-g07.u6, is-g07.u7, is-g07.u8]
-connections: []
+connections:
+  - { kind: builds-on, course: is-g06, lesson: is-g06.u1.l1, skill: Keeping what is seen apart from what is guessed, reason: Unit 1 uses the same habit when you speak about another person. }
+  - { kind: builds-on, course: is-g06, lesson: is-g06.u3.l12, skill: Ease in worship when someone needs support, reason: Unit 4 looks more widely at concessions for travel and illness. }
+  - { kind: builds-on, course: is-g06, lesson: is-g06.u5.l20, skill: What forgiveness can look like, reason: Unit 3 turns to the person who did the wrong and how to repair it. }
+  - { kind: builds-on, course: is-g06, lesson: is-g06.u1.l2, skill: Helpful and hurtful words, reason: Units 7 and 8 use kind words when dignity and difference are at stake. }
 licence: "The school's own text and pictures: Creative Commons Attribution-ShareAlike 4.0. Qur'an text: Tanzil Project, shown unchanged, under its own terms. English meaning: Pickthall, 1930. The Sources page gives the terms of each."

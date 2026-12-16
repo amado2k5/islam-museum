@@ -1,0 +1,145 @@
+id: is-g07.u1.l1
+unit: is-g07.u1
+number: 1
+slug: the-dry-seedlings
+title: The dry seedlings
+question: What does it mean to be responsible for something?
+outcome:
+  id: is-g07.u1.o1
+  can: name what is in someone's care and say what they owe it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: responsible, term: responsible, plain: "having something or someone that you must look after and answer for" }
+  - { id: care, term: in your care, plain: "given or trusted to you to look after, even for a short time" }
+  - { id: owe, term: owe, plain: "what you have a duty to do or give" }
+sources: ["h:bukhari-893"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana agreed to water the class seedlings this week. The tray sits by the window. It belongs to the class, not to her.
+
+          On Wednesday she notices that the soil is dry and the small leaves are drooping. She has not watered them since last week.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The tray is not Hana's. Is it still something she must answer for?
+        options:
+          - id: agreed
+            text: Yes. She agreed to water it, so this week it is in her care.
+            correct: true
+            feedback: "Yes. Something can be in your care without being yours. Her agreement gave her a job to do."
+          - id: owner
+            text: No. Only the owner of a thing has to answer for what happens to it.
+            feedback: "Owning is one way to have a duty, but not the only way. Think about what changed when Hana agreed to water the tray."
+          - id: teacher
+            text: No. The teacher is in charge of the room, so the duty stays with the teacher.
+            feedback: "The teacher may have duties too. That does not remove the job Hana agreed to do. Two people can each answer for their own part."
+        unsure: "Ask yourself: who was expecting the water to arrive, and why?"
+        hint: "Ask what Hana said she would do."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-893"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each of you is like a shepherd and will be asked about those in your care. It gives examples: a ruler about the people, a man about his household, a woman about her husband's home, and a servant about what their master trusts to them.
+        applies: |
+          The report does not mention pupils or seedlings. This lesson borrows its idea: a person is asked about what is in their care. Which real duties are yours is a question for a parent or trusted adult.
+      - type: gloss
+        term: responsible
+      - type: gloss
+        term: care
+      - type: gloss
+        term: owe
+      - type: text
+        text: |
+          A shepherd does not only stand near the sheep. A shepherd looks after them. So ask two questions: *What is in this person's care?* and *What do they owe it?*
+
+          The answers differ. A borrowed book is owed careful handling and a return. An agreed job is owed the work, or an early, honest word that you cannot do it.
+      - type: figure
+        asset: is-g07-u1-care-map
+      - type: example
+        title: A worked example
+        setup: "Sami borrows a friend's ruler for one lesson."
+        moves:
+          - { label: In his care, text: "The ruler, until he gives it back." }
+          - { label: What he owes it, text: "Not to damage it, and to return it at the end of the lesson." }
+          - { label: If something goes wrong, text: "Tell his friend honestly and offer to put it right." }
+
+  - id: try
+    title: Sort what is owed
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-care
+        evidence: guided
+        prompt: "Maya's week: she borrowed a library book, she agreed to bring paper for the art group, and her neighbour's bicycle is outside the neighbour's own door. What is in Maya's care?"
+        categories:
+          - { id: hers, label: In Maya's care }
+          - { id: not, label: Not in her care here }
+        items:
+          - { id: book, text: The library book she borrowed, category: hers, feedback: "She borrowed it, so until it is returned she looks after it." }
+          - { id: paper, text: Bringing paper for the art group, category: hers, feedback: "She agreed to this job, so others are counting on her." }
+          - { id: bike, text: The neighbour's bicycle by the neighbour's door, category: not, feedback: "Nothing says it was lent or trusted to Maya. She should not harm it, but looking after it is not her job here." }
+        hint: "For each one, ask: was it lent, trusted or agreed to?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Hana could think, "I am useless. Everything that goes wrong is my fault." That is not what being responsible means. She answers for her own job. She can water the tray now, tell the teacher what happened, and set a reminder. A wind that knocks over a different tray is another matter.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Rayan agreed to lock the club cupboard after the meeting. Halfway home he remembers that he did not. What does responsibility ask of him?"
+        options:
+          - id: tell
+            text: Tell the club leader quickly, so the cupboard can be locked.
+            correct: true
+            feedback: "Yes. The job was in his care. A quick, honest message lets someone finish it."
+          - id: hide
+            text: Say nothing now, and take special care to lock it properly next week.
+            feedback: "Doing better next week is good, but the cupboard is open today. His job includes letting someone know."
+          - id: all
+            text: Decide that he must also answer for anything anyone else leaves open there.
+            feedback: "That is more than he agreed to. He answers for the job he took on, not for every other person's choices."
+        reason:
+          prompt: Why is that the responsible step?
+          options:
+            - { id: job, text: "He agreed to the job, so he owes it action while something can still be done.", correct: true, feedback: "Yes. Being in your care includes what you do after you notice a gap." }
+            - { id: praise, text: "He will look far more trustworthy to the rest of the club if he reports it quickly.", feedback: "Others may trust him more, but the reason is the job itself, not how he looks." }
+            - { id: owner, text: "He is the owner of the cupboard for as long as the meeting lasts.", feedback: "He does not own it. He agreed to lock it, and that is enough to give him a duty." }
+        unsure: "What did Rayan agree to do, and is there still time to act?"
+        hint: "Ask what is still open, and who could close it."
+        retry:
+          prompt: "Another one. Zara borrowed a game from a friend and finds that one piece is missing. What does she owe?"
+          options:
+            - { id: say, text: "Look for the piece and tell her friend what has happened.", correct: true, feedback: "Yes. The game is in her care, so she tries to put it right and is honest about it." }
+            - { id: quiet, text: "Return the box closed and hope the friend does not count the pieces.", feedback: "This hides a gap in something trusted to her. The friend should know." }
+            - { id: blame, text: "Say the friend must have lost it, since friends lose things often.", feedback: "Nothing shows that. It moves the duty onto someone without a reason." }
+
+recall:
+  - { id: is-g07.u1.l1.r1, q: "What two questions help you see a responsibility?", a: "What is in this person's care, and what do they owe it?" }
+  - { id: is-g07.u1.l1.r2, q: "What does the report in Sahih al-Bukhari (number 893) say people will be asked about?", a: "About those in their care. Each is likened to a shepherd, with examples such as a ruler and a servant." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns: "In my story's care" and "What is owed". Choose a made-up pupil. Give them one borrowed thing, one agreed job and one living thing to look after. Write what is owed to each. Then circle anything that would not be their job.

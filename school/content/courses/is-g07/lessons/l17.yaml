@@ -1,0 +1,143 @@
+id: is-g07.u5.l17
+unit: is-g07.u5
+number: 17
+slug: the-two-study-plans
+title: The two study plans
+question: What does it mean that religion holds no hardship?
+outcome:
+  id: is-g07.u5.o1
+  can: tell ease apart from doing whatever you like, using Qur'an 22:78 and a report about ease
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: hardship, term: hardship, plain: "something that is very hard to bear" }
+  - { id: ease, term: ease, plain: "a way that a person can manage, without needless weight" }
+sources: ["q:22:78", "h:bukhari-39"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils hear the words "religion is ease". Lina says, "So I can do the parts I like and leave the rest." Omar says, "No. I will make my plan as hard as I can, because harder must be better."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you think "ease" in religion means?
+        options:
+          - id: manage
+            text: There are still things to do, and they are not meant to crush the person doing them.
+            correct: true
+            feedback: "Keep that idea and test it against the verse. Look for what the verse asks people to do, as well as what it says about hardship."
+          - id: choose
+            text: Each person may keep the duties they enjoy and set aside the ones they find tiring.
+            feedback: "This is a natural guess from the word \"ease\". Read the verse and see whether it goes on to ask for anything."
+          - id: harder
+            text: The easy way is for weak people, and a strong believer should always look for more weight.
+            feedback: "Many people think effort is measured by weight. Read the report and see what it says about making religion too hard."
+        unsure: "Think of a good teacher. Does fair teaching mean no work at all, or work that pupils can manage?"
+        hint: "Ask two things about each idea: is there still something to do, and can a person keep doing it?"
+
+  - id: read
+    title: Read the verse and the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:22:78"
+        teach: |
+          This verse tells believers to strive for Allah as is His right. It says He has chosen them and has not laid any hardship on them in religion. It then tells them to keep up prayer, pay the poor-due and hold fast to Allah.
+        applies: |
+          Read the whole verse. The words about hardship sit beside words about striving and prayer. So this lesson does not read ease as "nothing to do".
+      - type: gloss
+        term: hardship
+      - type: gloss
+        term: ease
+      - type: source
+        ref: "h:bukhari-39"
+        teach: |
+          A report in Sahih al-Bukhari (number 39), narrated by Abu Hurayrah, says that the religion is ease, and that whoever tries to make it too hard on themselves is overcome by it. So people should aim for what is right, come as close as they can and take good heart. It also tells them to seek help in the morning, the afternoon and part of the night.
+      - type: example
+        title: A worked example
+        setup: "Someone says: \"Religion is ease, so effort does not matter.\""
+        moves:
+          - { label: What the source says, text: "The religion is ease, and hardship has not been laid on the believers." }
+          - { label: What was added, text: "\"So effort does not matter.\" Neither source says this." }
+          - { label: How to check, text: "Read on. The verse asks for striving and prayer. The report asks people to aim for what is right." }
+
+  - id: try
+    title: Test the plans
+    minutes: 4
+    blocks:
+      - type: sort
+        id: ideas
+        evidence: guided
+        prompt: Which ideas fit what you read, and which go wrong in one of two ways?
+        categories:
+          - { id: fits, label: "Fits the sources" }
+          - { id: drops, label: "Drops what is asked" }
+          - { id: piles, label: "Piles on too much" }
+        items:
+          - { id: i1, text: "\"I will keep up my prayers and aim to do them as well as I can.\"", category: fits, feedback: "There is something to do, and the aim is one a person can work towards." }
+          - { id: i2, text: "\"Prayer feels like effort today, so ease means I can simply leave it out.\"", category: drops, feedback: "The verse that speaks of no hardship also tells believers to keep up prayer." }
+          - { id: i3, text: "\"I will give up sleep every night so that my religion counts for more.\"", category: piles, feedback: "This makes things too hard on oneself. The report warns that such a person is overcome." }
+          - { id: i4, text: "\"I could not do all I hoped, so I will take heart and do what I can next.\"", category: fits, feedback: "The report speaks of coming as close as one can and taking good heart." }
+        hint: "For each one ask: is something asked being thrown away, or is extra weight being added?"
+      - type: text
+        text: |
+          Lina and Omar each took one idea and left the other. The sources hold both together: effort, and a way that can be managed. What counts as too hard for one person may not be for another. For a question about your own duties, ask a parent or a teacher you trust.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A group is tidying a prayer room every week. Hamza wants to stop because it takes some effort. Noor wants each person to clean for hours until they are worn out. The room needs about twenty minutes of work.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan shows the idea of ease best?
+        options:
+          - id: share
+            text: Share the work so the room is cleaned each week and each person can keep on helping.
+            correct: true
+            feedback: "Yes. The job still gets done, and nobody is loaded with more than they can carry on doing."
+          - id: skip
+            text: Clean the room only in weeks when everyone feels like it, so that nobody is pushed.
+            feedback: "Nobody is pushed, but the job that is needed may not get done. Ease is not the same as doing only what you feel like."
+          - id: long
+            text: Have everyone stay for hours each week, so that the group shows how much it cares.
+            feedback: "Caring matters. But the room needs twenty minutes, and a plan that wears people out is hard to keep."
+        reason:
+          prompt: Why is that plan better?
+          options:
+            - id: both
+              text: It keeps the duty and also keeps it at a size people can manage.
+              correct: true
+              feedback: "Right. Both halves are there."
+            - id: least
+              text: It is the plan that asks the smallest possible amount from everyone.
+              feedback: "The smallest amount would be to stop. The better plan still gets the room cleaned."
+            - id: liked
+              text: It is the plan that the largest number of people would enjoy most.
+              feedback: "People may like it, but liking is not the test. Ask whether the job is done and can be kept up."
+        unsure: "What does the room need? What can people go on doing week after week?"
+        hint: "Ask whether the job is still done, and whether people can keep doing it."
+        retry:
+          prompt: "Another one. A pupil wants to learn a short surah. Which plan shows ease without dropping the aim?"
+          options:
+            - { id: steady, text: "Learn a few lines on most days and ask someone to listen and help.", correct: true, feedback: "Yes. The aim stays, and the steps are ones a person can manage." }
+            - { id: wait, text: "Wait for a day when learning feels completely effortless before starting.", feedback: "That day may not come. Ease does not mean that no effort is needed." }
+            - { id: night, text: "Stay awake all night and refuse to stop until every line is perfect.", feedback: "The aim is good, but this makes it needlessly hard and costs the rest a person needs." }
+
+recall:
+  - { id: is-g07.u5.l17.r1, q: "What does Qur'an 22:78 say about hardship, and what does it also ask of believers?", a: "That Allah has not laid any hardship on them in religion. It also asks them to strive, keep up prayer, pay the poor-due and hold fast to Allah." }
+  - { id: is-g07.u5.l17.r2, q: "A report in Sahih al-Bukhari says the religion is ease. What does it say about making it too hard?", a: "Whoever tries to make it too hard on themselves is overcome by it. People should aim for what is right and come as close as they can." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: "Fits the sources", "Drops what is asked", "Piles on too much". Sort these: keeping up prayers and doing them as well as you can; leaving prayer out because it takes effort; giving up sleep every night to do more; taking heart and doing what you can after falling short. Then write one sentence that answers Lina and one that answers Omar. The answers are on the answer page for this lesson.

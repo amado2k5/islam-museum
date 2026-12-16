@@ -1,0 +1,160 @@
+id: is-g07.u1.l3
+unit: is-g07.u1
+number: 3
+slug: the-held-door
+title: The held door
+question: Does a small act matter?
+outcome:
+  id: is-g07.u1.o3
+  can: follow a small good act and a small harmful one to their likely effects and choose what to do
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: deed, term: deed, plain: "something a person does" }
+  - { id: effect, term: effect, plain: "what happens because of something" }
+sources: ["q:99:7-8", "h:muslim-2626"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor is rushing to class. Behind her, a pupil is carrying a tall stack of boxes toward the same door. Holding it would take a few seconds. Letting it swing shut would take none.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think about an act this small?
+        options:
+          - id: counts
+            text: It still counts, because it can change something for another person.
+            correct: true
+            feedback: "Yes. Think of the boxes. A few seconds could spare a fall or a dropped load."
+          - id: big
+            text: Only large acts count, such as giving away something that is costly.
+            feedback: "Large acts matter. But ask what a closing door could do to someone with full arms."
+          - id: seen
+            text: It counts only if the other pupil notices it and says thank you.
+            feedback: "The door stays open whether or not anyone says thanks. Think about what the act does."
+        unsure: "Picture what happens to the boxes in each case."
+        hint: "Follow the act one step forward."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:99:7-8"
+        teach_heading: What these verses say
+        teach: |
+          These two verses say that whoever does even an atom's weight of good will see it, and whoever does an atom's weight of ill will see it. An atom's weight means a very tiny amount.
+        applies: |
+          The verses speak of each person's good and ill. They do not list which acts are which, or say what happens to other people. Following effects on others is this lesson's own step.
+      - type: source
+        ref: "h:muslim-2626"
+        teach: |
+          A report in Sahih Muslim (number 2626), narrated by Abu Dharr, says not to think little of any good deed, even meeting your brother with a cheerful face.
+      - type: gloss
+        term: deed
+      - type: gloss
+        term: effect
+      - type: text
+        text: |
+          Small acts can spread. A greeting may help a new pupil join in. A dropped wrapper may be picked up by no one, and then a second wrapper joins it.
+
+          We cannot be sure what will follow. We can ask what is *likely*, and choose with that in mind. Because a small wrong is still an act of ours, it is worth mending. It is often easy to mend early.
+      - type: example
+        title: A worked example
+        setup: "Rayan leaves a chair pulled out into a narrow walkway."
+        moves:
+          - { label: Small act, text: "The chair stays where it is." }
+          - { label: Likely effect, text: "Someone carrying books may trip on it." }
+          - { label: Better step, text: "Push the chair in. It takes a moment." }
+
+  - id: try
+    title: Follow each choice
+    minutes: 4
+    blocks:
+      - type: case
+        id: tap-case
+        evidence: guided
+        prompt: Maya sees a tap left dripping in the washroom. What should she do?
+        note: You can open every choice. Nothing is marked against you.
+        branches:
+          - id: close
+            label: Turn it off
+            outcome: "The drip stops. Less water is lost, and the floor stays drier."
+            follow:
+              type: choice
+              id: close-next
+              prompt: The tap will not close fully. What now?
+              options:
+                - { id: report, text: "Tell a member of staff which tap is dripping.", correct: true, feedback: "Yes. A repair is someone's job. Passing on a clear note is a small, useful act." }
+                - { id: force, text: "Twist it as hard as she can until something gives.", feedback: "Forcing it may break it and make things worse." }
+              unsure: "Who is able to repair a tap?"
+              hint: "Ask whose job repairs are."
+          - id: leave
+            label: Leave it, since it is only drops
+            outcome: "Water keeps falling for the rest of the day, and a puddle may form."
+            follow:
+              type: choice
+              id: leave-next
+              prompt: She walks past again later and sees the puddle. What helps now?
+              options:
+                - { id: act, text: "Turn off the tap and tell an adult about the wet floor.", correct: true, feedback: "Yes. It is not too late to act, and the wet floor matters too." }
+                - { id: guilt, text: "Feel bad about it for the day but leave things as they are.", feedback: "Regret alone does not stop the water. Choose a step that changes something." }
+              unsure: "Which step stops the water?"
+              hint: "Look for the step that changes the washroom."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "If small things count, I must fix every problem I see." That is not so. Do the good you are able to do, safely. Some problems are for adults, and you can tell them.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A new member of the chess club sits alone, and the meeting is about to start. Which small act is most likely to help?"
+        options:
+          - id: greet
+            text: Greet them warmly and show them where the spare boards are.
+            correct: true
+            feedback: "Yes. It costs little and gives the newcomer a way to join in."
+          - id: wait
+            text: Leave them alone until they ask, so that nobody makes them feel watched.
+            feedback: "Giving space can be kind, but a simple greeting does not force anyone to talk. Waiting may leave them outside."
+          - id: announce
+            text: Ask the whole room to look up and notice that someone is sitting alone.
+            feedback: "It means well, but it puts the newcomer on show. A quiet act can help without that."
+        reason:
+          prompt: Why does this small act make sense?
+          options:
+            - { id: likely, text: "It is easy to do and is likely to help them take part.", correct: true, feedback: "Yes. You cannot be certain, but this is a good likely effect to aim for." }
+            - { id: certain, text: "It is certain to make them happy and keep them in the club.", feedback: "Nobody can be certain of that. Aim for a likely good effect." }
+            - { id: noticed, text: "It is the act other members are most likely to praise you for.", feedback: "The point is the newcomer, not praise." }
+        unsure: "Which act helps the newcomer without putting them on show?"
+        hint: "Follow each act forward from the newcomer's side."
+        retry:
+          prompt: "Another one. A small ball has rolled onto the stairs where people are walking. What small act is wise?"
+          options:
+            - { id: lift, text: "Pick it up if it is safe to, or warn those nearby and tell an adult.", correct: true, feedback: "Yes. It removes a likely cause of a fall without putting you at risk." }
+            - { id: kick, text: "Kick it down the stairs quickly, so that it is out of your own way.", feedback: "The ball could hit someone or land somewhere worse." }
+            - { id: skip, text: "Step over it carefully and carry on, since it is not yours anyway.", feedback: "You are safe, but the next person may not see it." }
+
+recall:
+  - { id: is-g07.u1.l3.r1, q: "What do Qur'an 99:7-8 say about an atom's weight of good or ill?", a: "Whoever does that much good will see it, and whoever does that much ill will see it." }
+  - { id: is-g07.u1.l3.r2, q: "What does the report in Sahih Muslim (number 2626) say not to think little of?", a: "Any good deed, even meeting your brother with a cheerful face." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two short chains of three boxes. In the first box of one, write a small helpful act; in the other, a small harmful one. Fill the next boxes with likely effects. Under the harmful chain, add one way to mend it early.

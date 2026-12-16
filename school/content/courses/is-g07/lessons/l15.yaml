@@ -1,0 +1,139 @@
+id: is-g07.u4.l15
+unit: is-g07.u4
+number: 15
+slug: three-reports-on-the-road
+title: Three reports on the road
+question: May a traveller fast?
+outcome:
+  id: is-g07.u4.o3
+  can: compare three reports about fasting on a journey, keeping each report's own setting
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: setting, term: setting, plain: "the situation in which something was said or done" }
+  - { id: infer, term: inference, plain: "a conclusion you work out from what you read, which the text itself may not state" }
+sources: ["h:bukhari-1943", "h:bukhari-1946", "h:bukhari-1947"]
+
+steps:
+  - id: open
+    title: One sentence on a poster
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A club poster says, "Travellers must never fast." It shows no source. Lina wants to check before she believes it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Lina look for first?
+        options:
+          - id: several
+            text: More than one report on the subject, and the situation each one describes.
+            correct: true
+            feedback: "Yes. One sentence can sound different once you know its setting and what else was reported."
+          - id: short
+            text: The shortest report on the subject, because short words are the clearest.
+            feedback: "A short report can still depend on a situation. Length does not show how far a sentence reaches."
+          - id: popular
+            text: The version of the sentence that most people in the club already repeat.
+            feedback: "Repeating a sentence does not show where it came from or what it was said about."
+        unsure: "Think about how you would check a message that says \"never\". What would you want to see?"
+        hint: "Ask: where did this come from, and is there anything else on the same subject?"
+
+  - id: read
+    title: Read the three reports
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: setting
+      - type: source
+        ref: "h:bukhari-1943"
+        teach_heading: A question
+        teach: |
+          A report in Sahih al-Bukhari (number 1943), narrated by Aishah, says that Hamzah ibn Amr, who fasted often, asked whether to fast while travelling. Prophet Muhammad told him to fast if he wished and not to fast if he wished.
+      - type: source
+        ref: "h:bukhari-1946"
+        teach_heading: A scene
+        teach: |
+          A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah, says that on a journey Prophet Muhammad saw a crowd around a man who was being shaded, and was told the man was fasting. He said that it is not part of goodness to fast on a journey.
+        applies: |
+          Notice the setting: a man being shaded and a crowd around him. How far the sentence reaches beyond such a scene is something scholars discuss, and the schools differ.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach_heading: A shared journey
+        teach: |
+          A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik, says that when they travelled with Prophet Muhammad, those who fasted did not find fault with those who did not, and those who did not fast did not find fault with those who did.
+
+  - id: try
+    title: Read and infer
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: infer
+      - type: example
+        title: A worked example
+        setup: "Lina reads that Hamzah was told to fast if he wished and not to if he wished."
+        moves:
+          - { label: What the report says, text: "A traveller who asked was given both options." }
+          - { label: An inference, text: "So the poster's word never does not fit this report." }
+          - { label: Not said, text: "Which choice is better for every person on every trip." }
+      - type: sort
+        id: stated
+        evidence: guided
+        prompt: Is each sentence stated in one of the three reports, or is it something added?
+        categories:
+          - { id: stated, label: "A report states this" }
+          - { id: added, label: "No report states this" }
+        items:
+          - { id: a, text: "A man who asked was told to fast if he wished.", category: stated, feedback: "This is in the report narrated by Aishah." }
+          - { id: b, text: "Travellers who fasted and those who did not found no fault with each other.", category: stated, feedback: "This is in the report narrated by Anas ibn Malik." }
+          - { id: c, text: "Those who did not fast had weaker faith than those who did.", category: added, feedback: "None of the three says anything like this." }
+          - { id: d, text: "It is a sin to fast on any journey.", category: added, feedback: "One report says fasting on a journey is not part of goodness, after a particular scene. Calling it a sin on every journey adds to those words." }
+        hint: "For each sentence, ask which of the three reports you could point to."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two travellers in a fictional story are on a long journey in Ramadan. One fasts and one does not. A third person starts to criticise the one who is not fasting.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which report most directly speaks to the third person's behaviour?
+        options:
+          - id: fault
+            text: The one saying that fasting and non-fasting travellers did not find fault with each other.
+            correct: true
+            feedback: "Yes. It speaks of exactly this: two choices on a journey, and no fault-finding."
+          - id: wish
+            text: The one in which Hamzah was told to fast if he wished and not to fast if he wished.
+            feedback: "It shows that both were open to Hamzah, which is useful. But the question is about criticising others, and another report speaks of that."
+          - id: shade
+            text: The one saying that it is not part of goodness to fast on a journey, said of a man shaded.
+            feedback: "That report gives a scene of one man. It says nothing about criticising a traveller who is not fasting."
+        reason:
+          prompt: What is a careful thing to add?
+          options:
+            - { id: differ, text: "The schools differ on details, so nobody should judge another traveller.", correct: true, feedback: "Yes. It keeps the report's point and adds no ruling." }
+            - { id: best, text: "Fasting is better for every traveller, so the critic has a point.", feedback: "The reports do not say that. One of them shows fasting and not fasting side by side." }
+            - { id: ban, text: "Not fasting is compulsory, so the fasting one is the mistaken one.", feedback: "Two of the reports show that travellers were left to choose or fasted without blame." }
+        unsure: "Which report mentions people finding fault?"
+        hint: "Ask: what is the third person doing, and which report talks about that act?"
+        retry:
+          prompt: "Another one. A boy says, \"Prophet Muhammad always told travellers not to fast.\" Which report shows that this goes too far?"
+          options:
+            - { id: hamzah, text: "Hamzah asked, and was told he could fast if he wished.", correct: true, feedback: "Yes. One clear case of being allowed to fast is enough to show that always is too strong." }
+            - { id: shaded, text: "A shaded man was fasting, and words were said about it.", feedback: "Those words speak against fasting in that scene. They do not show that travellers were allowed to fast." }
+            - { id: none, text: "No report shows it, because all three say the same thing.", feedback: "The three do not say the same thing. Read the first one again." }
+
+recall:
+  - { id: is-g07.u4.l15.r1, q: "What did Prophet Muhammad tell Hamzah ibn Amr about fasting on a journey?", a: "To fast if he wished and not to fast if he wished." }
+  - { id: is-g07.u4.l15.r2, q: "Why does the setting of a report matter?", a: "It shows what the words were said about, so you do not stretch or shrink them without noticing." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards, one for each report: who is in it, what happens, what is said. Lay them side by side and write one thing all three are about and one thing only one of them mentions.

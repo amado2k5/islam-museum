@@ -1,0 +1,231 @@
+id: is-g07.u4
+number: 4
+slug: unit-4
+title: Room on the road and in illness
+question: Why does worship make room for travel and illness?
+intro: |
+  Journeys and illness change what a day looks like. In this unit you read what a verse and several reports say about ease for travellers and for people who are ill, keep what they say apart from what people add, and practise knowing which questions to take to a scholar or a doctor.
+lessons: [is-g07.u4.l13, is-g07.u4.l14, is-g07.u4.l15, is-g07.u4.l16]
+likely_error: "Thinking that taking a concession shows weak faith."
+repair: "A report calls shortening a journey's prayer a charity from Allah to accept. Which choice is better for someone depends on the person and the hardship, so ask rather than judge."
+summary_points:
+  - "A concession is an easing Allah gives in a duty, for a situation such as a journey or illness."
+  - "A traveller may shorten the prayer. The recognised Sunni schools differ on details, so ask a scholar you trust."
+  - "Reports about fasting on a journey have different settings. One says travellers who fasted and who did not found no fault with each other."
+  - "A report gives an ill person ways of praying: standing, then sitting, then lying on the side. A verse gives the sick other days to fast."
+  - "Ask a doctor about health and a scholar about duties. Tell a trusted adult straight away if someone is in danger."
+key_visual: is-g07-u4-eased-road
+handout:
+  title: The travel day sheet
+  task: |
+    Fold a sheet into three columns: "What a source says", "What we do not know" and "Who to ask". Fill it in for a made-up family: a father who is travelling and a grandmother who is ill. Write one question for a scholar and one for a doctor. Do not write a ruling for either person.
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u4.inv
+  title: A travel day for a made-up family
+  minutes: 20
+  brief: "The Haddad family in this story is travelling for a day. Sort what the sources say from what is still open, and write the questions to take to a scholar or a doctor."
+  steps:
+    - id: road
+      title: On the road
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The Haddads set out in the morning by bus. The mother says they will pray the shortened prayer. The daughter, Lina, asks, "Is that allowed when nobody is in danger?"
+        - type: inspect
+          id: notes
+          prompt: Open each note from the family's bag.
+          clues:
+            - { id: verse, label: "Note A · the verse", reveal: "Qur'an 4:101 mentions shortening the prayer when travelling if you fear attack." }
+            - { id: report, label: "Note B · the report", reveal: "Sahih Muslim 686: shortening when danger is gone is a charity Allah has given, so accept it." }
+            - { id: schools, label: "Note C · the lesson note", reveal: "The Sunni schools differ on details, such as distance, and on whether shortening is required or a choice." }
+        - type: choice
+          id: answer
+          evidence: guided
+          prompt: Which note best answers Lina's question?
+          options:
+            - id: b
+              text: "Note B, because it speaks of a traveller who is no longer in danger."
+              correct: true
+              feedback: "Yes. It is the one that answers the question about safety."
+            - id: a
+              text: "Note A, because it is from the Qur'an and mentions travelling."
+              feedback: "It does mention travelling, but its words include fear of attack. By itself it leaves Lina's question open."
+            - id: c
+              text: "Note C, because it says the schools differ about the details."
+              feedback: "Differences about details do not answer whether shortening applies to a safe traveller. Another note does."
+          unsure: "Which note mentions that the danger is gone?"
+          hint: "Ask what Lina's question is about: distance, or safety?"
+    - id: questions
+      title: What is still open
+      minutes: 7
+      blocks:
+        - type: sort
+          id: open
+          evidence: guided
+          prompt: Which questions do the notes answer, and which need a scholar?
+          categories:
+            - { id: notes, label: "A note answers it" }
+            - { id: scholar, label: "Take it to a scholar" }
+          items:
+            - { id: q1, text: "Is shortening still a gift when there is no danger?", category: notes, feedback: "Note B answers this." }
+            - { id: q2, text: "Is this trip far enough for our family?", category: scholar, feedback: "Note C says the schools differ on distance." }
+            - { id: q3, text: "Must we shorten, or may we choose?", category: scholar, feedback: "Note C says the schools differ on this." }
+            - { id: q4, text: "Does the verse mention fear of attack?", category: notes, feedback: "Note A says that it does." }
+          hint: "Ask whether a note gives the answer, or only says that answers differ."
+    - id: card
+      title: Write the question card
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Later, the grandmother feels ill on the bus. Her family gets help for her straight away. Then they write questions for later. If someone is in danger, getting help comes before any question.
+        - type: teachback
+          id: card
+          prompt: "Write one question for a doctor and one for a scholar about the grandmother, and add one sentence on what the sources say about illness."
+          model: |
+            For a doctor: Is it safe for her to carry on, and what does she need? For a scholar: How does her illness affect her fasting and her way of praying? Sources: a verse gives the sick other days to fast, and a report gives ways to pray if a person cannot stand.
+          criteria:
+            - "It asks the doctor about health, not about a religious ruling."
+            - "It asks the scholar about the duty."
+            - "It states what a source says without adding a verdict for her."
+  product: "A travel day sheet with sorted questions and a two-question card."
+  self_check:
+    - "I kept what a source says apart from what is still open."
+    - "I sent health questions to a doctor and duty questions to a scholar."
+    - "I did not decide what any person must do."
+  paper: "Copy notes A, B and C onto three slips. Sort the four questions into two piles, then write the two-question card."
+checks:
+  a:
+    id: is-g07.u4.ca
+    title: Check A
+    items:
+      - id: is-g07.u4.ca.1
+        goal: is-g07.u4.o1
+        kind: recall
+        rationale: "Recall of the meaning of a concession from lesson 13."
+        type: choice
+        prompt: "What is a concession in worship?"
+        options:
+          - { id: ease, text: "An easing Allah gives in a duty for a situation such as travel or illness.", correct: true, feedback: "Yes. It is part of what Allah gives, not a way round it." }
+          - { id: drop, text: "A break from all duties that begins whenever a person finds something hard.", feedback: "Concessions change particular duties in particular situations; they do not drop everything." }
+          - { id: less, text: "A lower kind of worship that people use when their faith is not very strong.", feedback: "A report calls the traveller's shortening a charity to accept. Nothing calls it a lesser worship." }
+        unsure: "Think about where the easing comes from."
+        hint: "Ask two things: who gives the easing, and when?"
+      - id: is-g07.u4.ca.2
+        goal: is-g07.u4.o2
+        kind: meaning
+        rationale: "Lesson 14: the verse mentions fear and the report extends to safe travel."
+        type: choice
+        prompt: "A traveller has no fear of attack. How do the verse 4:101 and the report in Sahih Muslim 686 fit together?"
+        options:
+          - { id: both, text: "The verse mentions fear; the report calls shortening without danger a charity to accept.", correct: true, feedback: "Yes. Each source keeps its own words, and they are read together." }
+          - { id: only, text: "The verse mentions fear; so the report shows that shortening is only for dangerous trips.", feedback: "The report speaks of the time when the danger is gone, and still calls shortening a charity." }
+          - { id: erase, text: "The report mentions charity; so the verse no longer says anything about being afraid.", feedback: "The verse still says what it says. The report answers a question about it, without removing its words." }
+        unsure: "What does the report answer?"
+        hint: "Ask what question a safe traveller would have after reading the verse."
+      - id: is-g07.u4.ca.3
+        goal: is-g07.u4.o3
+        kind: source
+        show: "h:bukhari-1943"
+        rationale: "Lesson 15: what one report states, without adding to it."
+        type: choice
+        prompt: "Which sentence says only what this report says?"
+        options:
+          - { id: wish, text: "A man who asked about fasting on a journey was left to choose.", correct: true, feedback: "Yes. He was told to fast if he wished and not if he wished." }
+          - { id: better, text: "A man who asked about fasting on a journey was told fasting is best.", feedback: "The report gives him a choice and does not say which is best." }
+          - { id: forbid, text: "A man who asked about fasting on a journey was told to stop fasting.", feedback: "It does not tell him to stop. It says he may or may not." }
+        unsure: "Find the words about what he wished."
+        hint: "Does the report name one choice as right, or leave the choice to him?"
+      - id: is-g07.u4.ca.4
+        goal: is-g07.u4.o4
+        kind: apply
+        rationale: "Applying the report on illness and prayer from lesson 16 to a new fictional patient."
+        type: choice
+        prompt: "In a story, a man who is ill can sit but cannot stand. Going by the report in Sahih al-Bukhari 1117, how would he pray?"
+        options:
+          - { id: sit, text: "Sitting, because the report gives this when a person cannot stand.", correct: true, feedback: "Yes. It follows the order the report gives." }
+          - { id: side, text: "Lying on his side, because the report gives this to a sick person.", feedback: "The report gives that only when a person cannot sit. He can sit." }
+          - { id: wait, text: "Not yet, because the report asks him to wait until he can stand.", feedback: "The report gives other ways to pray; it does not tell him to wait." }
+        unsure: "What can he do, and what can he not do?"
+        hint: "Go through the report's ways in order and ask which he can manage."
+      - id: is-g07.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error: thinking a concession shows weak faith."
+        type: choice
+        prompt: "A classmate says of a traveller who did not fast, \"She must not care much about Ramadan.\" What is the fairest reply?"
+        options:
+          - { id: not, text: "We cannot tell that; the sources give travellers this ease and we do not judge hearts.", correct: true, feedback: "Yes. It answers the guess about her and keeps to what is known." }
+          - { id: agree, text: "Perhaps; a person who cares would fast anyway and put up with the difficulty.", feedback: "Reports show travellers not fasting without blame. Caring cannot be judged from this." }
+          - { id: ask, text: "We should question her about it until we are sure her reason was good enough.", feedback: "It is not our task to examine another person's reason. The report about shared travel shows no fault-finding." }
+        unsure: "Did your classmate see her heart, or her action?"
+        hint: "Ask what was actually seen, and what was added about her."
+  b:
+    id: is-g07.u4.cb
+    title: Check B
+    items:
+      - id: is-g07.u4.cb.1
+        goal: is-g07.u4.o1
+        kind: recall
+        rationale: "Recall from lesson 13 of what the report calls shortening on a journey."
+        type: choice
+        prompt: "What does the report in Sahih Muslim 686 call shortening the prayer on a journey?"
+        options:
+          - { id: charity, text: "A charity Allah has given, which is to be accepted.", correct: true, feedback: "Yes. A charity here means a gift." }
+          - { id: loan, text: "A loan from Allah, which is to be repaid later on.", feedback: "Nothing in the report asks for anything to be paid back for shortening." }
+          - { id: test, text: "A test from Allah, which is better to refuse.", feedback: "The report says to accept it, not to refuse it." }
+        unsure: "Remember the word the report uses for a gift."
+        hint: "Ask what you are told to do with it."
+      - id: is-g07.u4.cb.2
+        goal: is-g07.u4.o2
+        kind: meaning
+        rationale: "Lesson 14: recognised schools differ on details."
+        type: choice
+        prompt: "What does it mean to say the Sunni schools differ about a traveller's prayer?"
+        options:
+          - { id: details, text: "They agree it can be shortened but not on every detail, such as distance.", correct: true, feedback: "Yes. The general ease is shared, and details vary." }
+          - { id: none, text: "They disagree on whether travellers may ever shorten any prayer at all.", feedback: "The lesson says they agree the prayer can be shorter. The differences are in details." }
+          - { id: any, text: "They agree that every traveller may make up any rules that feel right.", feedback: "Differing details come from careful study of sources, not from each person inventing rules." }
+        unsure: "Which part did the lesson say is shared, and which part varies?"
+        hint: "Ask what they agree about first."
+      - id: is-g07.u4.cb.3
+        goal: is-g07.u4.o3
+        kind: source
+        show: "h:bukhari-1946"
+        rationale: "Lesson 15: reading a report with its setting."
+        type: choice
+        prompt: "Which part of this report is the setting in which the words were said?"
+        options:
+          - { id: scene, text: "A crowd around a man being shaded, who was fasting on a journey.", correct: true, feedback: "Yes. That is the situation the words answer." }
+          - { id: words, text: "That it is not part of goodness to fast while on a journey.", feedback: "These are the words that were said. The question asks what was going on when they were said." }
+          - { id: later, text: "That fasting on a journey was afterwards forbidden to every traveller.", feedback: "The report says nothing about what happened afterwards." }
+        unsure: "Separate what happened from what was said."
+        hint: "Ask what Prophet Muhammad saw before he spoke."
+      - id: is-g07.u4.cb.4
+        goal: is-g07.u4.o4
+        kind: apply
+        rationale: "Lesson 16: the verse on sickness and fasting applied to a new fictional case."
+        type: choice
+        prompt: "A fictional man is ill during some fasting days. Going by the verse 2:184, what does it give a sick person?"
+        options:
+          - { id: days, text: "The same number of days at another time.", correct: true, feedback: "Yes. The verse says other days for the sick and the traveller." }
+          - { id: none, text: "A full release with nothing at all to do.", feedback: "The verse speaks of other days, not of nothing. Details about long illness go to a scholar." }
+          - { id: double, text: "Twice the number of days at another time.", feedback: "The verse says the same number of other days, not double." }
+        unsure: "Recall what the verse says for the sick and the traveller."
+        hint: "Ask how many other days the verse mentions."
+      - id: is-g07.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error in a new setting: accepting ease in illness."
+        type: choice
+        prompt: "A fictional woman who is ill prays sitting. Her neighbour says, \"Trying harder would show more faith.\" What is the best answer?"
+        options:
+          - { id: way, text: "The report gives sitting as a way for one who cannot stand; do not judge her.", correct: true, feedback: "Yes. It answers from the report and leaves her heart to Allah." }
+          - { id: agree, text: "Yes, standing in pain shows more faith, so she should force herself to.", feedback: "The report gives sitting when a person cannot stand. It does not ask anyone to force themselves." }
+          - { id: decide, text: "The neighbour should examine her and decide whether she is able to stand.", feedback: "A neighbour is not the one to judge her health. She can ask a doctor and a scholar herself." }
+        unsure: "Is the neighbour entitled to decide what she can do?"
+        hint: "Ask what the report gives to a person who cannot stand."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

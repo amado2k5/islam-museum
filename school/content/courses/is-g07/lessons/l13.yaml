@@ -1,0 +1,140 @@
+id: is-g07.u4.l13
+unit: is-g07.u4
+number: 13
+slug: karim-and-the-long-bus-ride
+title: Karim and the long bus ride
+question: What is a concession in worship?
+outcome:
+  id: is-g07.u4.o1
+  can: explain a concession in worship as ease that Allah gives, and tell that apart from weak faith
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: concession, term: concession, plain: "an easing that Allah gives in a duty for a situation such as a journey or an illness" }
+  - { id: hardship, term: hardship, plain: "something that makes a task much harder or heavier than usual" }
+sources: ["q:2:185", "h:muslim-686"]
+
+steps:
+  - id: open
+    title: A question on the bus
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim is on a long bus ride with his aunt. At a stop, she says her prayer in a shortened form. Karim says nothing, but he thinks, "Maybe her faith is not very strong."
+
+          He has seen one thing. He has added another thing himself.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these did Karim actually see or hear about?
+        options:
+          - id: short
+            text: His aunt prayed in a shortened form during the journey.
+            correct: true
+            feedback: "Yes. That is what happened in front of him. What it says about her faith is something he added."
+          - id: weak
+            text: His aunt prayed that way because her faith is not strong.
+            feedback: "Karim cannot see anyone's faith. This is his guess about a reason, not something that happened in front of him."
+          - id: tired
+            text: His aunt prayed that way because the journey had worn her out.
+            feedback: "Nothing in the story says she was tired. It may sound kinder than the other guess, but it is still a guess."
+        unsure: "Ask yourself: if a camera had recorded the stop, what would be on the recording?"
+        hint: "Which sentence gives an action, and which ones give a reason for it?"
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: concession
+      - type: gloss
+        term: hardship
+      - type: figure
+        asset: is-g07-u4-eased-road
+      - type: source
+        ref: "q:2:185"
+        teach_heading: What the verse says
+        teach: |
+          The verse speaks about Ramadan, the month in which the Qur'an was revealed as guidance. Whoever is present in the month is to fast it. Whoever is sick or on a journey fasts the same number of other days. It then says that Allah wants ease for you and does not want hardship, and wants you to complete the number of days, to magnify Him for guiding you and perhaps to be thankful.
+        applies: |
+          This verse is about fasting. The lesson uses it to see one idea: an easing can be part of the duty Allah gave.
+      - type: source
+        ref: "h:muslim-686"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih Muslim (number 686), narrated by Umar ibn al-Khattab, is about shortening the prayer on a journey when there is no longer danger. Umar said he had wondered about that too, and asked Prophet Muhammad. The answer was that it is a charity Allah has given you, so accept His charity.
+        applies: |
+          Here "charity" means a gift. Someone who accepts it is taking what Allah gave.
+
+  - id: try
+    title: Sort what you know
+    minutes: 4
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A pupil sees her father, who is ill, make up fasting days after Ramadan. She hears someone say, \"He just did not try hard enough.\""
+        moves:
+          - { label: What is seen, text: "He is ill, and he fasts other days later." }
+          - { label: What is added, text: "That he did not try. Nobody has shown that." }
+          - { label: What the verse says, text: "Someone who is sick fasts the same number of other days." }
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Put each sentence about Karim's bus ride where it belongs.
+        categories:
+          - { id: seen, label: "Seen or said in a source" }
+          - { id: added, label: "Added by someone" }
+        items:
+          - { id: a, text: "His aunt prayed in a shortened form on the journey.", category: seen, feedback: "The story tells us this happened." }
+          - { id: b, text: "A report calls shortening on a journey a charity Allah has given.", category: seen, feedback: "This is what the report in Sahih Muslim 686 says." }
+          - { id: c, text: "She wanted to finish quickly so that she could rest.", category: added, feedback: "Nothing in the story or the sources says why she did it in that way." }
+          - { id: d, text: "A person who shortens a prayer cares less about it.", category: added, feedback: "No source in this lesson says this. The report speaks of accepting a charity." }
+        hint: "Ask of each sentence: can I point to where the story or a source says it?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Salma's uncle is on a journey during Ramadan. He decides not to fast that day and will make it up later. A cousin says, "Real believers always take the harder way."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best reply to the cousin?
+        options:
+          - id: gift
+            text: The verse gives travellers other days, and taking that ease does not show weak faith.
+            correct: true
+            feedback: "Yes. The verse itself gives sick people and travellers other days. It does not call the traveller who uses them weak."
+          - id: must
+            text: The verse says every traveller must stop fasting, so fasting that day would be wrong.
+            feedback: "Look at the verse again: it gives travellers other days, but it does not say that someone who fasts on the journey has done wrong."
+          - id: harder
+            text: The harder way is normally better, but a traveller is let off if he really cannot manage.
+            feedback: "That adds a test the sources here do not set. The verse speaks of being on a journey, and says Allah wants ease."
+        reason:
+          prompt: Which words from a source support your reply?
+          options:
+            - { id: ease, text: "Allah wants ease for you and does not want hardship.", correct: true, feedback: "Yes. This is how the verse explains the easing." }
+            - { id: every, text: "Every traveller is told not to fast.", feedback: "Neither source in this lesson says that." }
+            - { id: easy, text: "The easiest choice is always the right one.", feedback: "The verse wants ease, but it does not say that whatever is easiest is always right. It also asks people to complete the number of days." }
+        unsure: "Look at the sentence in the verse that begins with what Allah wants."
+        hint: "Ask: what do the sources say about the traveller, and what has the cousin added?"
+        retry:
+          prompt: "Another one. A traveller shortens her prayer. A friend says, \"She is skipping part of her duty.\" What is the best reply?"
+          options:
+            - { id: charity, text: "A report calls this a charity from Allah and says to accept it.", correct: true, feedback: "Yes. The report in Sahih Muslim 686 says just that about shortening on a journey." }
+            - { id: lazy, text: "She may be doing that, but her other prayers will make up for it.", feedback: "That agrees that something is missing. The report speaks of a gift that is accepted." }
+            - { id: all, text: "The report says any hard duty may be shortened by anyone.", feedback: "The report is about shortening the prayer on a journey. It does not say this about every duty." }
+
+recall:
+  - { id: is-g07.u4.l13.r1, q: "What is a concession in worship?", a: "An easing that Allah gives in a duty for a situation such as a journey or an illness." }
+  - { id: is-g07.u4.l13.r2, q: "What does the report in Sahih Muslim 686 call shortening the prayer on a journey?", a: "A charity Allah has given you, so accept His charity." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes labelled "What was seen" and "What was added". Write Karim's thoughts about his aunt into the right boxes. Under them, write one sentence saying what a concession is.

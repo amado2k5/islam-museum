@@ -1,0 +1,244 @@
+id: is-g07.u3
+number: 3
+slug: unit-3
+title: Putting it right
+question: What can you do after you have done wrong?
+intro: |
+  Everyone does wrong sometimes, and there is a way back. In this unit you meet the steps of turning back, hear why nobody should give up hope, choose repairs that fit the harm, and make a plan for stopping before anger hurts someone.
+lessons: [is-g07.u3.l9, is-g07.u3.l10, is-g07.u3.l11, is-g07.u3.l12]
+likely_error: "Thinking that asking Allah's pardon settles what was taken from a person."
+repair: "Ask Allah's pardon, and also give back what was taken and ask the person's pardon."
+summary_points:
+  - "This course sets out turning back in four steps: admit, stop, ask pardon and repair."
+  - "Qur'an 39:53 says not to despair of Allah's mercy. A wrong still matters, and there is a way back."
+  - "When a person has been wronged, ask their pardon too, and make a repair that fits the harm."
+  - "A report says the strong person is the one who controls themselves when angry."
+key_visual: is-g07-u3-way-back
+handout:
+  title: My repair planner for a story
+  task: |
+    Choose the case of Bilal and the pens, or Maryam and the painting. Draw four boxes: Admit, Stop, Ask pardon, Repair. Fill each box for one person in the story. In the Ask pardon box, say who is asked. Under the boxes, write one hopeful sentence for someone who thinks it is too late. Write about the story only.
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u3.inv
+  title: A way back from a quarrel
+  minutes: 20
+  brief: "Two pupils have quarrelled over a class display. Sort out who did what, choose honest hope, and write a repair plan for one of them."
+  steps:
+    - id: facts
+      title: Find out who did what
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Samir and Dina were making a display. Each of them has something to put right. Open the notes to find out what.
+        - type: inspect
+          id: notes
+          prompt: Open each note and read it slowly.
+          clues:
+            - { id: card, label: "Note A · the card", reveal: "Samir took Dina's coloured card without asking and used all of it." }
+            - { id: words, label: "Note B · the words", reveal: "Dina told the others that Samir is useless at everything." }
+            - { id: after, label: "Note C · afterwards", reveal: "Samir says, \"It is too late. We will never fix this.\" Dina says, \"He started it, so I owe nothing.\"" }
+        - type: sort
+          id: who
+          evidence: guided
+          prompt: Whose is each thing to put right?
+          categories:
+            - { id: samir, label: "Samir's to put right" }
+            - { id: dina, label: "Dina's to put right" }
+          items:
+            - { id: s1, text: "Using up card that was not his.", category: samir, feedback: "Note A: Samir took it and used it." }
+            - { id: s2, text: "Saying that Samir is useless at everything.", category: dina, feedback: "Note B: the words were Dina's, whatever happened before them." }
+            - { id: s3, text: "Replacing the coloured card.", category: samir, feedback: "The repair fits his part: what was taken." }
+            - { id: s4, text: "Telling the others that the words were unfair.", category: dina, feedback: "The repair fits her part: a good name in front of others." }
+          hint: "Look at who did the action in the notes, not who was upset first."
+    - id: hope
+      title: Answer "It is too late"
+      minutes: 8
+      blocks:
+        - type: choice
+          id: late
+          evidence: guided
+          prompt: Which answer to Samir is both honest and hopeful?
+          options:
+            - { id: yes, text: "Taking it was wrong, and you can still turn back. Start by telling Dina.", correct: true, feedback: "Yes. It tells the truth, keeps hope and gives a first step." }
+            - { id: blur, text: "Nobody did anything wrong here, so there is nothing for you to fix.", feedback: "Note A shows that the card was taken. Hope does not need to hide that." }
+            - { id: stuck, text: "You may be right, because the card has been used and cannot return.", feedback: "That card is used up, but it can be replaced, and pardon can still be asked." }
+          unsure: "Which answer admits the wrong and still leaves something to do?"
+          hint: "Test each answer twice: is it true, and does it leave a next step?"
+        - type: teachback
+          id: hope-note
+          prompt: "Write two or three sentences to Samir. Say why he need not give up, and what he can do today."
+          model: |
+            Taking the card was wrong, but do not give up. The Qur'an says not to despair of Allah's mercy. Ask Allah's pardon, tell Dina what you did, ask her pardon and bring new card.
+          criteria:
+            - "It is honest about what Samir did."
+            - "It gives a reason for hope without saying the wrong does not matter."
+            - "It names something he can do today, including something for Dina."
+    - id: plan
+      title: Write a repair plan
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A plan for a different quarrel: Noor tore Ali's drawing."
+          moves:
+            - { label: Admit and stop, text: "Noor says she tore it, and leaves his other drawings alone." }
+            - { label: Ask pardon, text: "She asks Ali, and she asks Allah." }
+            - { label: Repair, text: "She offers to help mend it, and lets Ali decide." }
+        - type: choice
+          id: dina
+          evidence: independent
+          prompt: "Dina says, \"I have asked Allah's pardon for what I said.\" What does her plan still need?"
+          options:
+            - { id: both, text: "To ask Samir's pardon and tell those who heard that her words were unfair.", correct: true, feedback: "Yes. Samir was wronged in his honour, so the repair reaches him and the people who heard." }
+            - { id: none, text: "Nothing more, since asking Allah covers what happened with Samir as well.", feedback: "Asking Allah matters. The report also teaches asking pardon of the person who was wronged." }
+            - { id: wait, text: "Only to wait until Samir has replaced the card, and then to stay quiet.", feedback: "Samir has his own part. Dina's words are still hers to put right." }
+          unsure: "Who heard the words, and who were they about?"
+          hint: "Ask who was harmed, and whether that person has had anything from Dina yet."
+          retry:
+            prompt: "Another one. A pupil took a teammate's snack, ate it, and then asked Allah's pardon. What is still needed?"
+            options:
+              - { id: back, text: "To tell the teammate, ask their pardon and replace the snack.", correct: true, feedback: "Yes. Something was taken from a person, so that person is asked and repaid." }
+              - { id: again, text: "To ask Allah's pardon a second time, and keep the matter private.", feedback: "Turning to Allah is good, but the teammate is still without the snack and the truth." }
+              - { id: kind, text: "To be friendly to everyone else in the team for the whole week.", feedback: "Friendliness is good, but it does not return anything to the person who lost it." }
+  product: "A sorted list of who owes what, a short hopeful note and a repair plan."
+  self_check:
+    - "I matched each thing to the person who did it."
+    - "My note is honest and hopeful."
+    - "Every repair fits the harm."
+    - "Where a person was wronged, my plan asks their pardon as well as Allah's."
+  paper: "Copy the three notes onto cards. Make two piles, Samir and Dina. Write the hopeful note, then a four-step plan for one of them."
+checks:
+  a:
+    id: is-g07.u3.ca
+    title: Check A
+    items:
+      - id: is-g07.u3.ca.1
+        goal: is-g07.u3.o1
+        kind: recall
+        rationale: "Recall of the four steps of turning back taught in lesson 9."
+        type: choice
+        prompt: "Which list gives the four steps of turning back used in this unit?"
+        options:
+          - { id: four, text: "Admit the wrong, stop doing it, ask pardon, repair what you can.", correct: true, feedback: "Yes. These are the four steps this course uses." }
+          - { id: hide, text: "Regret the wrong, hide it well, ask pardon, promise to do better.", feedback: "Hiding it leaves out admitting, and no repair is made." }
+          - { id: blame, text: "Admit the wrong, explain who caused it, ask pardon, then forget it.", feedback: "Passing on the blame is not a step, and forgetting it leaves the harm unrepaired." }
+        unsure: "Think of the four stepping stones. What happens first, and what mends the harm?"
+        hint: "Ask which list deals both with the person doing wrong and with the harm done."
+      - id: is-g07.u3.ca.2
+        goal: is-g07.u3.o2
+        kind: meaning
+        rationale: "Meaning of 'despair', from lesson 10."
+        type: choice
+        prompt: "Which pupil shows what it means to despair?"
+        options:
+          - { id: gives-up, text: "One who says, \"I have done too much wrong, so there is no hope for me.\"", correct: true, feedback: "Yes. To despair is to give up all hope." }
+          - { id: sorry, text: "One who says, \"I feel very sorry about this, and I want to put it right.\"", feedback: "Being sorry and wanting to repair still holds hope. It is not despair." }
+          - { id: unsure, text: "One who says, \"I do not know how to fix this, so I will ask for help.\"", feedback: "Asking for help shows that they still hope something can be done." }
+        unsure: "Which speaker sees no way forward at all?"
+        hint: "Ask of each pupil whether they still expect that something good can happen."
+      - id: is-g07.u3.ca.3
+        goal: is-g07.u3.o3
+        kind: source
+        show: "h:bukhari-2449"
+        rationale: "Reading the report used in lesson 11 and keeping to what it says."
+        type: choice
+        prompt: "Which statement keeps to what this report teaches?"
+        options:
+          - { id: ask, text: "Someone who has wronged a person should ask that person's pardon now.", correct: true, feedback: "Yes. It speaks of wrongs in honour or anything else, and says not to leave it." }
+          - { id: money, text: "Someone who has wronged a person can settle it later by paying money.", feedback: "The report speaks of a Day when money cannot make it up, and urges asking pardon today." }
+          - { id: things, text: "Only someone who has taken another's things needs to ask their pardon.", feedback: "The report includes wrongs to a person's honour, and anything else." }
+        unsure: "Read the report's summary again. When should pardon be asked, and for which wrongs?"
+        hint: "Check each statement for who is asked, when, and about what."
+      - id: is-g07.u3.ca.4
+        goal: is-g07.u3.o4
+        kind: apply
+        rationale: "Using the pause plan from lesson 12 in a new setting."
+        type: choice
+        prompt: "Someone takes Rayan's place in a queue and he is about to shove them. Which follows a pause plan?"
+        options:
+          - { id: pause, text: "He stops his hands, steps back, then says calmly that it was his place.", correct: true, feedback: "Yes. Nobody is hurt, and he still says what is wrong." }
+          - { id: after, text: "He shoves them first, then steps back and calmly explains why he did.", feedback: "The pause has to come before the harm, not after it." }
+          - { id: mutter, text: "He keeps his hands still and whispers an insult so that only they hear.", feedback: "No shove, but a whispered insult still hurts. The pause covers words too." }
+        unsure: "At which point in each answer is someone hurt?"
+        hint: "Look for the choice where the stop comes early enough to protect the other person."
+      - id: is-g07.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error: asking Allah's pardon does not by itself return what was taken from a person."
+        type: choice
+        prompt: "A shopper in a story notices she was given too much change, kept it, and later asked Allah's pardon. What else fits?"
+        options:
+          - { id: return, text: "Return the extra money to the seller, and ask the seller's pardon.", correct: true, feedback: "Yes. The money belongs to the seller, so it goes back, with a request for pardon." }
+          - { id: enough, text: "Nothing else, because she is sorry and has already asked Allah.", feedback: "Asking Allah is right, but the seller is still without the money." }
+          - { id: spend, text: "Spend the extra money on something helpful for other people.", feedback: "Helping others is good, but this money was taken from the seller and is owed back." }
+        unsure: "Whose money is it, and does that person have it now?"
+        hint: "Ask who lost something, and which choice reaches that person."
+  b:
+    id: is-g07.u3.cb
+    title: Check B
+    items:
+      - id: is-g07.u3.cb.1
+        goal: is-g07.u3.o4
+        kind: recall
+        rationale: "Recall of what the report in lesson 12 says about a strong person."
+        type: choice
+        prompt: "A report in Sahih al-Bukhari (number 6114) speaks about strength. Whom does it call strong?"
+        options:
+          - { id: control, text: "The one who controls themselves when they are angry.", correct: true, feedback: "Yes. The report puts strength in self-control at the moment of anger." }
+          - { id: win, text: "The one who can throw another person down in a struggle.", feedback: "The report says that this is not what makes a person strong." }
+          - { id: never, text: "The one who has never at any time felt angry.", feedback: "The report speaks of what a person does when angry. It does not say a strong person never feels it." }
+        unsure: "Think of the moment in the lesson when anger rises. What does the report praise?"
+        hint: "Ask whether the report speaks of feeling something, or of what a person does with it."
+      - id: is-g07.u3.cb.2
+        goal: is-g07.u3.o1
+        kind: meaning
+        rationale: "Meaning of 'repair' among the steps of turning back."
+        type: choice
+        prompt: "Hana has spilled ink on a shared book. Which action is the repair step?"
+        options:
+          - { id: mend, text: "She helps to clean the pages or offers to replace the book.", correct: true, feedback: "Yes. Repair deals with the harm itself." }
+          - { id: admit, text: "She says clearly that she was the one who spilled the ink.", feedback: "That is admitting. It matters, but the book is still marked." }
+          - { id: stop, text: "She moves the ink bottle well away from the shared books.", feedback: "This helps to stop it happening again. The pages already marked are not yet put right." }
+        unsure: "Which action changes something about the damaged book?"
+        hint: "Ask what each action does for the harm that has already happened."
+      - id: is-g07.u3.cb.3
+        goal: is-g07.u3.o2
+        kind: source
+        show: "q:39:53"
+        rationale: "Reading the verse from lesson 10 without adding to it."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: hope, text: "Those who have gone far in wrong are told not to despair of Allah's mercy.", correct: true, feedback: "Yes. That is what the verse tells them." }
+          - { id: little, text: "Those who have gone far in wrong are told that their wrongs do not matter.", feedback: "The verse speaks of mercy and forgiveness. It does not say the wrongs are unimportant." }
+          - { id: once, text: "Those who have done only small wrongs are told to hope for Allah's mercy.", feedback: "The verse speaks to people who have gone very far, so it is not limited to small wrongs." }
+        unsure: "Who is the verse speaking to, and what are they told not to do?"
+        hint: "Compare each statement with the verse, one part at a time."
+      - id: is-g07.u3.cb.4
+        goal: is-g07.u3.o3
+        kind: apply
+        rationale: "Choosing a repair that fits the harm, as in lesson 11."
+        type: choice
+        prompt: "A pupil spread an untrue story that a classmate cheats. Which repair fits?"
+        options:
+          - { id: correct, text: "Tell those who heard it that it was untrue, and ask the classmate's pardon.", correct: true, feedback: "Yes. It reaches the harm to the classmate's good name and the person wronged." }
+          - { id: gift, text: "Buy the classmate something nice, and say nothing to those who heard it.", feedback: "The listeners may still believe the story, so the harm to their good name goes on." }
+          - { id: quiet, text: "Stop telling the story, and hope that those who heard it will soon forget.", feedback: "Stopping is one step. It does not correct what people already believe." }
+        unsure: "What was damaged, and who now believes something untrue?"
+        hint: "Name the harm first, then look for the action that reaches it."
+      - id: is-g07.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error, with a borrowed object that was damaged."
+        type: choice
+        prompt: "In a story, a boy tore a neighbour's borrowed tent and put it back folded. He has asked Allah's pardon. What is right to add?"
+        options:
+          - { id: tell, text: "Tell the neighbour, ask their pardon, and offer to mend or replace it.", correct: true, feedback: "Yes. The neighbour was wronged, so the neighbour is told, asked and repaid." }
+          - { id: pray, text: "Ask Allah's pardon again, with more care, and leave the tent as it is.", feedback: "Turning to Allah is good, but the neighbour still has a torn tent and does not know." }
+          - { id: lend, text: "Offer to lend the neighbour his own things whenever they are needed.", feedback: "It is a kind offer, but it does not tell the truth about the tent or make it good." }
+        unsure: "What does the neighbour still not know, and what do they still not have?"
+        hint: "Ask who was harmed, and which choice puts something right for that person."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

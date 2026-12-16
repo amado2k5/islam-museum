@@ -1,0 +1,148 @@
+id: is-g07.u3.l9
+unit: is-g07.u3
+number: 9
+slug: the-snapped-bridge
+title: The snapped bridge
+question: What can you do after doing wrong?
+outcome:
+  id: is-g07.u3.o1
+  can: name the steps of turning back after a wrong, which are admitting it, stopping, asking pardon and repairing
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pardon, term: pardon, plain: "forgiveness: letting a wrong be forgiven" }
+  - { id: turn-back, term: turning back, plain: "leaving a wrong and returning to what is right. In Arabic this is called tawbah" }
+  - { id: repair, term: repair, plain: "doing what you can to put right the harm a wrong has caused" }
+sources: ["q:4:110", "h:bukhari-2449"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris picks up a classmate's model bridge without asking. One side snaps off. The room is empty, and nobody has seen. Idris puts the pieces back so that the bridge looks whole.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The bridge is broken and Idris knows it. What do you think is still open to Idris?
+        options:
+          - { id: much, text: "Plenty: Idris can still own up, ask pardon and help to mend it.", correct: true, feedback: "Yes. The wrong has happened, but it is not the end of the story. This lesson looks at what comes next." }
+          - { id: nothing, text: "Very little: the bridge is already broken, and that cannot be undone.", feedback: "The snap cannot be undone. But the classmate can still be told the truth, and the bridge may still be mended." }
+          - { id: later, text: "Nothing is needed yet: it only matters if the classmate finds out.", feedback: "The bridge is broken whether or not anyone finds out. Waiting leaves the classmate to meet the damage alone." }
+        unsure: "Think about what has already happened and what has not happened yet. Which of those can Idris still change?"
+        hint: "Ask what the classmate still does not know, and what could still be mended."
+
+  - id: read
+    title: Read about turning back
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:4:110"
+        teach_heading: What the verse says
+        teach: |
+          This verse speaks of anyone who does evil or wrongs their own soul, and then asks Allah's pardon. That person will find Allah Forgiving and Merciful.
+        applies: |
+          The verse names asking Allah's pardon. This course sets out turning back in four steps: admit, stop, ask pardon and repair. The four-step list is our teaching plan, not the wording of the verse. It helps you see what is still left to do.
+      - type: gloss
+        term: pardon
+      - type: gloss
+        term: turn-back
+      - type: gloss
+        term: repair
+      - type: source
+        ref: "h:bukhari-2449"
+        teach: |
+          A report in Sahih al-Bukhari (number 2449), narrated by Abu Hurayrah, teaches that someone who has wronged another person should ask that person's pardon now, before a Day when money cannot make it up. So when a person has been wronged, pardon is asked from Allah and from that person.
+      - type: figure
+        asset: is-g07-u3-way-back
+      - type: example
+        title: A worked example
+        setup: "Sumaya scribbled on a shared class poster while the others were out."
+        moves:
+          - { label: Admit, text: "She says honestly: I did that." }
+          - { label: Stop, text: "She puts the pen down and means not to do it again." }
+          - { label: Ask pardon, text: "She asks Allah's pardon, and asks the group who made the poster." }
+          - { label: Repair, text: "She offers to redraw the spoiled corner." }
+
+  - id: try
+    title: Help Idris choose
+    minutes: 3
+    blocks:
+      - type: case
+        id: bridge
+        evidence: guided
+        prompt: The owner of the bridge is about to come back. What does Idris do?
+        note: You can open every choice and change your mind.
+        branches:
+          - id: tell
+            label: Tell the owner what happened and say sorry
+            outcome: "The owner is upset, and says so. Now both of them know the truth, and the pieces are still there."
+            follow:
+              type: choice
+              id: after-sorry
+              prompt: Idris has admitted it and said sorry. What fits best next?
+              options:
+                - { id: mend, text: "Ask how to help mend it, and do that work carefully.", correct: true, feedback: "Yes. Saying sorry matters, and repair goes further: it deals with the broken side." }
+                - { id: done, text: "Treat the matter as closed, because sorry has been said.", feedback: "The words are a real step, but the bridge is still in two pieces. Repair is still open." }
+                - { id: push, text: "Keep asking the owner to say at once that it is fine.", feedback: "The owner may need time. Idris can ask pardon, but cannot make someone give it." }
+              unsure: "Which choice does something about the bridge itself?"
+              hint: "Count the four steps. Which one has not happened yet?"
+          - id: hide
+            label: Say nothing and leave it looking whole
+            outcome: "The owner lifts the bridge and it falls apart. The owner thinks it was their own mistake."
+            follow:
+              type: choice
+              id: late
+              prompt: It is now the next day. Which is true?
+              options:
+                - { id: still, text: "Idris can still tell the truth, ask pardon and help.", correct: true, feedback: "Yes. A late start is still a start, and the owner needs to know it was not their mistake." }
+                - { id: gone, text: "The chance has passed, so Idris should stay silent.", feedback: "The owner is still blaming themselves and the bridge is still broken. Both can still be helped." }
+                - { id: hint, text: "Idris should help to mend it but never say why.", feedback: "Helping is kind, but the owner would still think they broke it. Admitting is a step of its own." }
+              unsure: "What does the owner believe now, and who knows it is not so?"
+              hint: "Ask what is still wrong today, and which choice deals with all of it."
+      - type: safety
+        title: If telling feels frightening
+        text: |
+          If you are afraid of what might happen when you own up, or someone is threatening you, tell a trusted adult straight away. You do not have to manage it alone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Nadia has been taking the best seat by saying a teacher gave it to her. No teacher did. A younger pupil has had to move every day.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan includes admitting, stopping, asking pardon and repairing?
+        options:
+          - { id: all, text: "Say it was untrue, give up the seat, ask pardon of Allah and the pupil, and let the pupil have it.", correct: true, feedback: "Yes. All four steps are there, and the pardon reaches the person who was wronged." }
+          - { id: quiet, text: "Stop using the story, ask Allah's pardon quietly, and keep sitting there as if nothing happened.", feedback: "Asking Allah's pardon matters. But the pupil still does not have the seat or the truth, so admitting and repair are missing." }
+          - { id: words, text: "Admit it was untrue, say sorry to the pupil warmly, and carry on using the seat until someone objects.", feedback: "Admitting and saying sorry are there, but the wrong has not stopped." }
+        reason:
+          prompt: Why is leaving out the younger pupil a problem?
+          options:
+            - { id: wronged, text: "That pupil was wronged, so pardon and repair concern them too.", correct: true, feedback: "Yes. The report speaks of asking pardon from the person who was wronged." }
+            - { id: loud, text: "A wrong is only forgiven if many people hear about it.", feedback: "Nothing here asks for an audience. The person wronged needs to hear it, not a crowd." }
+            - { id: age, text: "Only wrongs against younger people need any repair.", feedback: "The report speaks of wronging another person. It gives no age." }
+        unsure: "Check each plan against the four steps, one at a time."
+        hint: "For each plan, ask what the younger pupil has at the end that they did not have before."
+        retry:
+          prompt: "Another one. Zayd has been using his brother's art paper and saying he had not. Which plan has all four steps?"
+          options:
+            - { id: full, text: "Own up, stop taking it, ask pardon of Allah and his brother, and replace what he used.", correct: true, feedback: "Yes. It is honest, the taking ends, pardon is asked and the loss is made good." }
+            - { id: replace, text: "Put new paper back secretly, and go on saying that he never touched any of it.", feedback: "The paper is replaced, but the untrue answer still stands. Admitting is missing." }
+            - { id: sorry, text: "Tell his brother he is sorry, ask Allah's pardon, and take more paper the next week.", feedback: "Pardon is asked, but the taking has not stopped and nothing is given back." }
+
+recall:
+  - { id: is-g07.u3.l9.r1, q: "What are the four steps of turning back used in this course?", a: "Admit the wrong, stop doing it, ask pardon and repair what you can. The list is the course's teaching plan." }
+  - { id: is-g07.u3.l9.r2, q: "What does Qur'an 4:110 say about someone who does wrong and then asks Allah's pardon?", a: "That person will find Allah Forgiving and Merciful." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four stepping stones and label them Admit, Stop, Ask pardon, Repair. Under each one, write what Idris could do about the snapped bridge. Then circle the steps that reach the owner of the bridge. Keep it about the story, not about yourself.

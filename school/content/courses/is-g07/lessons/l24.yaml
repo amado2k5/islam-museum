@@ -1,0 +1,154 @@
+id: is-g07.u6.l24
+unit: is-g07.u6
+number: 24
+slug: noticing-a-quiet-friend
+title: Something is different
+question: How do you notice when someone is hurting?
+outcome:
+  id: is-g07.u6.o4
+  can: tell a sign from a guess, choose a safe and kind response, and know when to get an adult
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sign, term: sign, plain: "something you can see or hear that may mean something is wrong" }
+  - { id: trusted-adult, term: trusted adult, plain: "a grown-up who listens and helps to keep people safe, such as a parent or a teacher" }
+sources: ["h:bukhari-6011", "h:muslim-2626"]
+
+steps:
+  - id: open
+    title: The empty seat
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend usually joins the lunch game. This week they sit alone and hardly speak. Someone says, "They're just annoyed with us."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you actually know?
+        options:
+          - id: seen
+            text: Your friend has been sitting alone and speaking little. The reason is not known yet.
+            correct: true
+            feedback: "Yes. This keeps to what can be seen and heard. The reason still has to be learned, gently."
+          - id: annoyed
+            text: Your friend is annoyed with the group, because they have stopped joining the game.
+            feedback: "That is one possible reason. People also sit alone when they are worried, tired or sad, or for other reasons."
+          - id: fine
+            text: Your friend is fine, because they have not told anyone that something is wrong.
+            feedback: "Not saying does not mean nothing is wrong. Some people find it hard to start."
+        unsure: "Cover up what \"someone says\". What is left that you saw yourself?"
+        hint: "Ask which words describe something seen, and which give a reason nobody has checked."
+
+  - id: read
+    title: Read two reports
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6011"
+        teach_heading: Like one body
+        teach: |
+          A report in Sahih al-Bukhari (number 6011), narrated by al-Numan ibn Bashir, says that believers in their mercy, love and care for one another are like one body: when one part hurts, the whole body shares its sleeplessness and fever.
+        applies: |
+          The picture suggests that another person's pain is not to be ignored. The report speaks of believers. The course also teaches looking out for any classmate. Noticing is not the same as knowing why, so start by looking and listening.
+      - type: source
+        ref: "h:muslim-2626"
+        teach_heading: A cheerful face
+        teach: |
+          A report in Sahih Muslim (number 2626), narrated by Abu Dharr, says not to think little of any good deed, even meeting your brother with a cheerful face.
+      - type: gloss
+        term: sign
+      - type: gloss
+        term: trusted-adult
+      - type: example
+        title: A worked example
+        setup: "A classmate who usually chats has been silent in group work for three days."
+        moves:
+          - { label: Sign, text: "Silent for three days, which is unusual for them." }
+          - { label: Kind start, text: "A friendly face and, quietly, \"I've noticed you're quiet. Are you all right?\"" }
+          - { label: Listen, text: "Let them answer or not. Do not push for the story." }
+          - { label: Get help, text: "If they say or show that someone is hurt or unsafe, tell a trusted adult straight away. If you are still worried, tell one too." }
+
+  - id: try
+    title: Choose a response
+    minutes: 4
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: You go over to your friend at lunch. What do you do?
+        note: Open any choice. You can try the others too.
+        branches:
+          - id: ask
+            label: Smile, sit down, and ask quietly if they are all right
+            outcome: "Your friend says, \"Not really. I don't want to talk about it.\""
+            follow:
+              type: choice
+              id: next
+              prompt: Which reply is kind and careful?
+              options:
+                - id: stay
+                  text: "\"That's all right. I can sit with you. I may ask an adult to check on you, because I care.\""
+                  correct: true
+                  feedback: "Yes. It does not push, it stays near, and it is honest that you may get help."
+                - id: promise
+                  text: "\"Tell me, and I promise that I will never tell anyone, whatever it turns out to be.\""
+                  feedback: "Do not promise this. If someone is unsafe, a trusted adult has to know."
+              unsure: "Which reply leaves you free to get help if it is needed?"
+              hint: "Ask what you could not do after making each reply."
+          - id: group
+            label: Ask in front of everyone, "Why are you so quiet?"
+            outcome: "Everyone looks. Your friend says, \"I'm fine,\" and turns away. A quiet moment would have made it easier to answer."
+          - id: leave
+            label: Leave them alone and wait for them to come back
+            outcome: "Days pass. Some people do want space, but your friend may think nobody has noticed. A small hello is still possible."
+      - type: safety
+        title: Do not carry it alone
+        text: |
+          If a friend may be hurt, in danger or thinking of harming themselves, tell a trusted adult straight away. You do not need proof. Never keep a secret about someone's safety, even if you promised. If the first adult does not help, tell another.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          After a club, a pupil tells you, "Someone has been hurting me. Don't tell anyone. Promise?"
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the safe and kind response?
+        options:
+          - id: tell
+            text: Say you are glad they told you, that you cannot keep this secret, and get a trusted adult now.
+            correct: true
+            feedback: "Yes. It is kind, it is honest, and it gets help from someone who can protect them."
+          - id: secret
+            text: Promise to keep it, stay close to them every day, and watch to see whether it happens again.
+            feedback: "Staying close is kind, but you cannot keep them safe alone, and waiting lets the harm go on."
+          - id: confront
+            text: Ask who did it, then go and tell that person firmly that they must stop doing it at once.
+            feedback: "This could put both of you in danger. Finding out and stopping it is work for adults."
+        reason:
+          prompt: Why is this secret different from a secret about a surprise present?
+          options:
+            - { id: safety, text: "Someone's safety depends on an adult knowing.", correct: true, feedback: "Yes. A secret that keeps someone in danger is not one to keep." }
+            - { id: long, text: "It is a bigger secret that would be hard to remember.", feedback: "The difficulty of remembering is not the point. Ask what might happen to the person while it stays hidden." }
+        unsure: "Who is able to make this pupil safe?"
+        hint: "Ask who can actually stop the harm, and what a promise would prevent."
+        retry:
+          prompt: "Another one. A friend sends a message: \"I don't feel safe at home tonight. Don't tell.\" What do you do?"
+          options:
+            - { id: adult, text: "Tell a trusted adult straight away, and tell your friend that you are getting help.", correct: true, feedback: "Yes. You do not need to check whether it is true first. An adult can act." }
+            - { id: morning, text: "Reply with kind words, and ask about it again when you see them next day.", feedback: "Kind words help, but tonight cannot wait until tomorrow. Get an adult now." }
+            - { id: friends, text: "Ask a group of friends what they think, so that you can decide together.", feedback: "This spreads something private, and friends of your age cannot make them safe." }
+
+recall:
+  - { id: is-g07.u6.l24.r1, q: "What picture does Bukhari 6011 use for believers who care for one another?", a: "One body: when one part hurts, the whole body shares its sleeplessness and fever." }
+  - { id: is-g07.u6.l24.r2, q: "When must you tell a trusted adult, even if asked not to?", a: "When someone may be hurt or in danger, including from themselves. Tell straight away. You do not need proof." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: "I saw or heard", "I am guessing", "What I will do". Fill them in for an invented friend who has started sitting alone. Underneath, write two sentences: a quiet question you could ask, and what would make you tell a trusted adult straight away.

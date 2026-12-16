@@ -1,0 +1,150 @@
+id: is-g07.u5.l20
+unit: is-g07.u5
+number: 20
+slug: a-day-with-room-for-all
+title: A day with room for all
+question: Why is balance part of worship?
+outcome:
+  id: is-g07.u5.o4
+  can: plan a day that gives worship, yourself and your family each their right
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: right, term: right, plain: "here, something that is owed to someone" }
+  - { id: balance, term: balance, plain: "giving each duty its place, so that one does not push out the others" }
+sources: ["h:bukhari-1968", "h:bukhari-6126"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maryam writes a new plan. After school she will read and pray extra until late at night. She crosses out supper with her family and moves bedtime past midnight. "Now it is all worship," she says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think about Maryam's plan?
+        options:
+          - id: owed
+            text: Her wish is good, but the plan leaves out other things that are owed.
+            correct: true
+            feedback: "Keep that in mind as you read. Look for who is said to have a right."
+          - id: best
+            text: It is the best plan, since more time on worship is better whatever it pushes out.
+            feedback: "It is easy to think so. Read the first report and see what else has a right."
+          - id: less
+            text: It is mistaken because people should not try to do any extra worship.
+            feedback: "Wanting to do more is not the problem in the story. Look at what the plan removes."
+        unsure: "What has been crossed out? Does anyone depend on it?"
+        hint: "Look at what was added, and also at what was taken away."
+
+  - id: read
+    title: Read two reports
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-1968"
+        teach: |
+          A report in Sahih al-Bukhari (number 1968), narrated by Abu Juhayfah, tells of Salman and Abu al-Darda, whom Prophet Muhammad had paired as brothers. Salman visited him and reminded him that his Lord, his own self and his family each have a right over him. Prophet Muhammad said that Salman had spoken the truth.
+      - type: gloss
+        term: right
+      - type: figure
+        asset: is-g07-u5-three-rights
+      - type: gloss
+        term: balance
+      - type: text
+        text: |
+          Another report in Sahih al-Bukhari (number 6126), narrated by Aishah, says that when Prophet Muhammad was given a choice between two things, he chose the easier one as long as it was not sinful.
+
+          This lesson uses the first report to plan a day. The plan counts sleep and food as part of what you owe your own self. How much each needs differs between people.
+      - type: example
+        title: A worked example
+        setup: "Karim has one free evening. He wants to read Qur'an, finish homework, eat with his family and sleep."
+        moves:
+          - { label: Name what is owed, text: "His Lord, his own self and his family." }
+          - { label: Give each a place, text: "Prayer on time, supper with the family, homework, a short reading, then bed." }
+          - { label: Check what was pushed out, text: "Nothing owed has been crossed out. The reading is short enough to keep up." }
+
+  - id: try
+    title: Mend the plan
+    minutes: 4
+    blocks:
+      - type: sort
+        id: changes
+        evidence: guided
+        prompt: Which changes help Maryam's day, and which push something out?
+        categories:
+          - { id: helps, label: "Gives a right its place" }
+          - { id: pushes, label: "Pushes a right out" }
+        items:
+          - { id: c1, text: "Sit down to supper with her family again.", category: helps, feedback: "Her family have a right over her." }
+          - { id: c2, text: "Keep a short extra reading and go to bed in good time.", category: helps, feedback: "Worship keeps its place, and so does her own need for rest." }
+          - { id: c3, text: "Drop her daily prayers so she has more time to relax.", category: pushes, feedback: "Balance does not remove what is owed to her Lord." }
+          - { id: c4, text: "Skip breakfast and sleep to fit in one more task.", category: pushes, feedback: "This takes from what is owed to her own self." }
+        hint: "Ask whose right each change keeps or takes away."
+      - type: text
+        text: |
+          Balance does not mean that each part gets the same number of minutes. It means that nothing owed is pushed out. If a plan feels too heavy, or you are worried or very tired, talk to a parent or trusted adult.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Uncle Idris helps at a community kitchen. He says yes to every shift. Now he misses time with his children and sleeps very little. The kitchen's work is good.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which change gives each duty its right?
+        options:
+          - id: some
+            text: Keep some shifts, and set aside time for prayer, his children and sleep.
+            correct: true
+            feedback: "Yes. The good work goes on, and the other rights have room again."
+          - id: all
+            text: Keep every shift, since helping others matters more than his own rest or home.
+            feedback: "Helping others is good. But the report names his own self and his family as having rights too."
+          - id: none
+            text: Give up all the shifts, since any work outside the home takes from his family.
+            feedback: "This removes a good thing altogether. Balance can make room for it in a smaller size."
+        reason:
+          prompt: Why does the report support this?
+          options:
+            - id: each
+              text: It names more than one right, so one good thing should not push out the others.
+              correct: true
+              feedback: "Right. That is the idea the lesson takes from it."
+            - id: equal
+              text: It says that each duty must get exactly the same number of hours every day.
+              feedback: "The report speaks of rights. It gives no number of hours."
+            - id: home
+              text: It says that family is the only right, so other work should always stop.
+              feedback: "It names his Lord and his own self as well as his family."
+        unsure: "Which rights did the report name? Which of them has no room in his week now?"
+        hint: "Go through the three rights one at a time."
+        retry:
+          prompt: "Another one. A pupil revises so long that she misses meals and family time and feels worn out. What is the better plan?"
+          options:
+            - { id: plan, text: "Revise in set parts, with time for prayer, meals, family and sleep.", correct: true, feedback: "Yes. The work has its place without taking every other place." }
+            - { id: more, text: "Revise even later, because hard work is worth any amount of rest.", feedback: "Her own self has a right over her, and so does her family." }
+            - { id: stop, text: "Stop revising for good, so that nothing can ever feel like effort.", feedback: "Balance does not remove a duty. It gives it a fair place." }
+
+recall:
+  - { id: is-g07.u5.l20.r1, q: "In the report about Salman and Abu al-Darda, who has a right over a person?", a: "Their Lord, their own self and their family. Prophet Muhammad said Salman had spoken the truth." }
+  - { id: is-g07.u5.l20.r2, q: "Does balance mean that every duty gets the same amount of time?", a: "No. It means giving each its place, so that one does not push out what is owed to another." }
+
+explore:
+  - title: The easier of two
+    text: |
+      Sahih al-Bukhari (number 6126), narrated by Aishah, has a condition about the easier choice. Find it, and say why it matters.
+    source: "h:bukhari-6126"
+    answer: "Prophet Muhammad chose the easier of two things as long as it was not sinful. So ease is not a reason to choose something wrong."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes: "My Lord", "My own self", "My family". On another part of the page, plan an evening for a made-up pupil with prayer, supper, homework, a short reading and sleep. Put a letter beside each item to show which box it serves. An item may serve more than one. Then check that no box is empty. The answer page for this lesson has an example.

@@ -1,0 +1,156 @@
+id: is-g07.u5.l19
+unit: is-g07.u5
+number: 19
+slug: a-sip-by-forgetting
+title: A sip by forgetting
+question: What if you forget?
+outcome:
+  id: is-g07.u5.o3
+  can: retell the report about eating or drinking by forgetting while fasting, and say what it does and does not cover
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fast, term: fast, plain: "to go without food and drink for a set time as an act of worship" }
+  - { id: forget, term: forget, plain: "for something to slip from your mind, so that you do not do it on purpose" }
+sources: ["h:bukhari-1933", "q:2:286"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rayan is fasting. On a warm afternoon he fills a glass and drinks half of it. Then he stops. "I forgot!" he says. "My whole day is spoiled."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think Rayan should do?
+        options:
+          - id: carry
+            text: Put the glass down and carry on with the fast for the rest of the day.
+            correct: true
+            feedback: "Keep that in mind and compare it with the report."
+          - id: lost
+            text: Stop fasting and have lunch, because the day cannot count for anything now.
+            feedback: "Many people would guess this. Read the report to see what it tells the person to do."
+          - id: finish
+            text: Finish the glass, because the fast has already been touched by the water.
+            feedback: "Look at what changed when Rayan said \"I forgot\". He now remembers. Read the report."
+        unsure: "Did Rayan choose to break his fast? What does he know now that he did not know a moment ago?"
+        hint: "Think about the difference between forgetting and choosing."
+
+  - id: read
+    title: Read the report and the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-1933"
+        teach: |
+          A report in Sahih al-Bukhari (number 1933), narrated by Abu Hurayrah, says that whoever forgets and eats or drinks while fasting should complete the fast, because it was Allah who fed them and gave them drink.
+        applies: |
+          Notice the order of events. The person is fasting, forgets, and eats or drinks. The report then says what to do next: keep going to the end of the fast. It does not tell the person to feel ashamed.
+      - type: gloss
+        term: fast
+      - type: gloss
+        term: forget
+      - type: source
+        ref: "q:2:286"
+        teach: |
+          This verse says that Allah does not ask of a soul more than it can manage. It also teaches a prayer, asking Him not to condemn us if we forget or make a mistake.
+        applies: |
+          The report speaks about one thing: eating or drinking by forgetting while fasting. It does not say that anything forgotten can simply be left. A forgotten promise, for example, may still need putting right.
+      - type: text
+        text: |
+          The report says to complete the fast. Schools of law differ on whether some fasts must also be made up later. So this lesson does not decide that. A teacher you trust can tell you what your family follows and why. It is a good question to ask.
+      - type: example
+        title: A worked example
+        setup: "Huda ate a date by forgetting while fasting. She asks three questions."
+        moves:
+          - { label: Does the report fit?, text: "Yes. She was fasting, she forgot, and she ate." }
+          - { label: What does it say to do?, text: "Complete the fast." }
+          - { label: What does she still ask?, text: "Whether anything more is needed. She takes that to a teacher." }
+
+  - id: try
+    title: Does the report speak to it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: covers
+        evidence: guided
+        prompt: Which cases does the report speak about?
+        categories:
+          - { id: yes, label: "The report speaks to this" }
+          - { id: no, label: "The report does not speak to this" }
+        items:
+          - { id: i1, text: "A fasting man forgets and eats a biscuit.", category: "yes", feedback: "He is fasting, he forgets and he eats." }
+          - { id: i2, text: "A fasting woman forgets and drinks some juice.", category: "yes", feedback: "The report names drinking as well as eating." }
+          - { id: i3, text: "Someone remembers the fast and chooses to eat anyway.", category: "no", feedback: "This person did not forget. The report's words are about forgetting." }
+          - { id: i4, text: "A pupil forgets to give back a borrowed pen.", category: "no", feedback: "This is about a borrowed thing, not food or drink while fasting. The pen still needs returning." }
+        hint: "Check three things: fasting, forgetting, and eating or drinking."
+      - type: order
+        id: retell
+        evidence: guided
+        prompt: Build a retelling of Rayan's moment.
+        items:
+          - { id: remember, text: "Then he remembers that he is fasting." }
+          - { id: drink, text: "Rayan, who is fasting, drinks because he has forgotten." }
+          - { id: complete, text: "He goes on to complete the fast." }
+        orders:
+          - [drink, remember, complete]
+        why: "He drinks while he has forgotten, then remembers, and then completes the fast."
+        hint: "He cannot remember before he has forgotten."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Aunt Salma is fasting and is cooking for guests. Without thinking, she tastes a spoonful and swallows it. A moment later she remembers. She looks upset.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply to her keeps to the report?
+        options:
+          - id: complete
+            text: "\"A report says that someone who eats by forgetting should complete the fast.\""
+            correct: true
+            feedback: "Yes. It passes on what the report says, without adding a judgement."
+          - id: careless
+            text: "\"Forgetting shows you were not taking the fast seriously, so start again another day.\""
+            feedback: "The report does not blame the person who forgets, and it tells them to complete this fast."
+          - id: free
+            text: "\"Since you have tasted it already, you may as well eat for the rest of the day.\""
+            feedback: "The report says to complete the fast. Once she remembers, she is not forgetting any more."
+        reason:
+          prompt: What in her case matches the report?
+          options:
+            - id: forgot
+              text: She was fasting and she swallowed food because she had forgotten.
+              correct: true
+              feedback: "Right. Those are the facts the report speaks about."
+            - id: guests
+              text: She was busy helping guests, and helping others excuses whatever is eaten.
+              feedback: "The report does not mention guests or helping. What matters in it is that the person forgot."
+            - id: small
+              text: She took only one spoonful, and very small amounts do not count at all.
+              feedback: "The report says nothing about amounts. It speaks about forgetting."
+        unsure: "What did the report say? Which reply adds nothing to it?"
+        hint: "Look for the reply that says no more than the report."
+        retry:
+          prompt: "Another one. Bilal is fasting. He forgets and drinks from a fountain, then remembers. What fits the report?"
+          options:
+            - { id: on, text: "He stops drinking and completes his fast.", correct: true, feedback: "Yes. He drank by forgetting, and the report says to complete the fast." }
+            - { id: end, text: "He treats the day as over and stops fasting.", feedback: "The report tells the person who forgot to complete the fast." }
+            - { id: hide, text: "He carries on drinking, since nobody saw him forget.", feedback: "Being seen has nothing to do with it. Once he remembers, further drinking would not be forgetting." }
+
+recall:
+  - { id: is-g07.u5.l19.r1, q: "What does the report in Sahih al-Bukhari (number 1933) say to someone who forgets and eats while fasting?", a: "To complete the fast, because it was Allah who fed them and gave them drink." }
+  - { id: is-g07.u5.l19.r2, q: "Does that report cover every kind of forgetting?", a: "No. It speaks about eating or drinking by forgetting while fasting. For other cases, ask someone who knows." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes: "The report speaks to this" and "It does not". Sort these: forgetting and eating a biscuit while fasting; forgetting and drinking juice while fasting; remembering the fast and choosing to eat; forgetting to give back a pen. Then retell the report to yourself in two sentences. The answers are on the answer page for this lesson.

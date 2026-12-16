@@ -1,0 +1,145 @@
+id: is-g07.u1.l4
+unit: is-g07.u1
+number: 4
+slug: the-broken-model
+title: The broken model
+question: What are you answerable for when you speak or judge?
+outcome:
+  id: is-g07.u1.o4
+  can: separate what was observed from what was inferred, say only what is known and choose a safe way to check
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: observe, term: observe, plain: "to notice something yourself by seeing or hearing it" }
+  - { id: infer, term: infer, plain: "to work out an idea from clues, which may turn out wrong" }
+sources: ["q:17:36"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Tariq walks into the art room. A clay model lies in pieces on the floor. Maya is standing beside it, holding one of the pieces. Nobody else is there.
+
+          A classmate at the door asks Tariq, "Did Maya break it?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Tariq honestly say?
+        options:
+          - id: seen
+            text: "\"I saw it in pieces and Maya holding one. I did not see it break.\""
+            correct: true
+            feedback: "Yes. This gives what he observed and says where his knowledge stops."
+          - id: did
+            text: "\"Yes, she did. She was the only one there with a piece in her hand.\""
+            feedback: "Those are clues, but they allow other stories. She may have found it broken and picked a piece up."
+          - id: never
+            text: "\"No, she didn't. She looks careful, so it must have been someone else.\""
+            feedback: "Kindly meant, but this is also a guess. Tariq did not see who broke it."
+        unsure: "What did Tariq see with his own eyes, and what happened before he came in?"
+        hint: "Ask which moment Tariq missed."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What this verse says
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and heart will each be asked about.
+        applies: |
+          The verse does not mention clay models or classrooms. We apply it to speaking and judging: what you hear, see and decide about someone is something to take care over.
+      - type: gloss
+        term: observe
+      - type: gloss
+        term: infer
+      - type: text
+        text: |
+          Inferring is useful. We do it all day. The care is in the label: say "I saw" for what you observed and "I think" for what you inferred. Then decide whether you need to say the "I think" part at all. A guess about who did wrong can stick to a person.
+
+          To check, ask in a calm way. Ask the person concerned, without accusing, or ask the adult in charge.
+      - type: example
+        title: A worked example
+        setup: "A pupil's chair is empty on the day of a group talk."
+        moves:
+          - { label: Observed, text: "The chair is empty." }
+          - { label: Inferred, text: "They stayed away to avoid the talk." }
+          - { label: Fair words, text: "\"They are not here. I don't know why.\"" }
+
+  - id: try
+    title: Observed or inferred?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-seen
+        evidence: guided
+        prompt: "Tariq did not see the model fall. Sort his sentences."
+        categories:
+          - { id: obs, label: Observed }
+          - { id: inf, label: Inferred }
+        items:
+          - { id: pieces, text: "The model is in pieces on the floor.", category: obs, feedback: "He can see this now." }
+          - { id: holding, text: "Maya has a piece of it in her hand.", category: obs, feedback: "He can see this too." }
+          - { id: dropped, text: "Maya dropped it.", category: inf, feedback: "He did not see it fall. This is worked out from clues." }
+          - { id: sorry, text: "Maya feels bad about breaking it.", category: inf, feedback: "This guesses both her act and what she feels. Neither was observed." }
+        hint: "Could he point to it in the room right now?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Say only what you know" does not mean "stay silent about everything." You may report what you observed to someone who can help, and say what you do not know.
+      - type: safety
+        title: Do not wait to be sure about danger
+        text: |
+          If what you see or hear suggests that someone may be hurt or unsafe, tell a trusted adult straight away. Say what you noticed. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sami hears two pupils say the trip is cancelled. He has seen no notice. A friend asks him, \"Is it on?\" What should he answer?"
+        options:
+          - id: honest
+            text: "\"I heard it might be cancelled. I don't know. Let's ask the teacher.\""
+            correct: true
+            feedback: "Yes. It labels what was heard, admits the gap and offers a safe check."
+          - id: cancel
+            text: "\"It's cancelled. Two people said so, so it is very likely to be true.\""
+            feedback: "Two people can repeat the same mistake. Sami has not checked it."
+          - id: fine
+            text: "\"It's still on. I have seen no notice, so nothing can have changed.\""
+            feedback: "Not seeing a notice does not show that there is none, or that plans are unchanged."
+        reason:
+          prompt: What makes that answer careful?
+          options:
+            - { id: label, text: "It keeps what was heard apart from what is known, and checks.", correct: true, feedback: "Yes. Both parts matter." }
+            - { id: safe, text: "It avoids giving any information, so Sami can never be wrong.", feedback: "The answer does give information: what he heard. It simply labels it." }
+            - { id: trust, text: "It shows that Sami does not trust the two pupils who spoke.", feedback: "No judgement of them is needed. They may be right. The claim is just unchecked." }
+        unsure: "What did Sami hear, and what does he actually know?"
+        hint: "Look for the answer that claims no more than Sami has."
+        retry:
+          prompt: "Another one. Lina sees a classmate put a blue calculator into a bag. Later, someone says a blue calculator is missing. What is wise?"
+          options:
+            - { id: tell, text: "Tell the teacher quietly what she saw, and that she does not know whose it was.", correct: true, feedback: "Yes. She reports an observation to someone who can check, without accusing anyone." }
+            - { id: chat, text: "Tell friends the classmate took it, since the colour matches the missing one.", feedback: "Many calculators can be blue. This turns a clue into an accusation and spreads it." }
+            - { id: none, text: "Decide it was certainly the classmate's own and forget what she noticed.", feedback: "That is also a guess. She can pass on what she saw and let an adult check." }
+
+recall:
+  - { id: is-g07.u1.l4.r1, q: "What is the difference between observing and inferring?", a: "Observing is noticing something yourself. Inferring is working out an idea from clues, and it may be wrong." }
+  - { id: is-g07.u1.l4.r2, q: "According to Qur'an 17:36, what will be asked about?", a: "Hearing, sight and heart. The verse also says not to follow what you have no knowledge of." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a simple scene with a spilled box of pencils. Write two sentences under "I saw" and two under "I think". Then write what you would say to someone who asks who did it, and who could check.

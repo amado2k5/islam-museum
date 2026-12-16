@@ -1,0 +1,217 @@
+id: is-g07.u7.l26
+unit: is-g07.u7
+number: 26
+slug: a-funeral-goes-by
+title: A funeral goes by
+question: Why did Prophet Muhammad stand for a funeral?
+outcome:
+  id: is-g07.u7.o2
+  can: retell the report about standing for a funeral, with the question in it, and separate what it says from what is inferred
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: funeral, term: funeral, plain: "the gathering and the journey when people take leave of someone who has died" }
+  - { id: report, term: report, plain: "an account, passed on by narrators, of what was said or done" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+sources: ["h:bukhari-1312"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your class is waiting on the pavement to cross the road. A funeral procession comes slowly by. The customs are unfamiliar to you. A classmate carries on with a loud joke and says, "It's nobody we know."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you expect a thoughtful pupil to do as the procession passes?
+        options:
+          - id: quiet
+            text: Pause the joke and wait quietly while the people pass, known or not.
+            correct: true
+            feedback: "Keep that answer in mind. The report you are about to read speaks of a funeral of someone from another religion."
+          - id: carry
+            text: Carry on as before, since respect at a funeral is owed by family and friends.
+            feedback: "Family and friends have a special part. But does that leave nothing for anyone else to give? Read the report."
+          - id: ask
+            text: Find out which religion the family follows before deciding how to behave.
+            feedback: "That makes quiet depend on the answer. The report shows what was asked when someone raised the dead person's religion."
+        unsure: "Think of the people walking in the procession. What would they hear as they pass?"
+        hint: "Ask whether you need to know someone's name to avoid disturbing their mourning."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-1312"
+        teach: |
+          A report in Sahih al-Bukhari (number 1312), narrated by Sahl ibn Hunayf and Qays ibn Sad, says that Prophet Muhammad stood as a funeral passed. He was told that the person who had died was a Jew. He asked whether it was not a soul.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: funeral
+      - type: text
+        text: |
+          His question is the reason the report gives. The person belonged to another religion, and was still a soul, a human being who had lived. From this we infer that difference of religion does not remove a person's dignity.
+
+          This lesson does not decide whether people should stand when a funeral passes today. It asks what the report shows about respect. For what to do yourself, ask a parent or a teacher you trust.
+      - type: example
+        title: A worked example
+        setup: "Test three sentences against the report."
+        moves:
+          - { label: The report says, text: "He stood, and he asked whether it was not a soul." }
+          - { label: We infer, text: "A person of another religion is still owed dignity." }
+          - { label: The report does not say, text: "That he knew the person who had died." }
+
+  - id: try
+    title: Beside the road
+    minutes: 4
+    blocks:
+      - type: case
+        id: pavement
+        evidence: guided
+        prompt: The procession is still passing and your classmate is still joking. What do you do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: whisper
+            label: Say something quietly to your classmate
+            outcome: "Your classmate looks up and asks, \"Why should I? We don't even share their religion.\""
+            follow:
+              type: choice
+              id: why
+              prompt: Which reply stays true to the report?
+              options:
+                - id: soul
+                  text: "\"Prophet Muhammad stood for a Jew's funeral and asked whether it was not a soul.\""
+                  correct: true
+                  feedback: "Yes. It tells what the report says and adds nothing to it."
+                - id: friend
+                  text: "\"Prophet Muhammad stood because the man who had died was a good friend to him.\""
+                  feedback: "The report says nothing about friendship. The reason it gives is in his question."
+                - id: same
+                  text: "\"Prophet Muhammad stood to show that all religions teach exactly the same things.\""
+                  feedback: "The report is about respect for a person who had died. It does not compare what religions teach."
+              unsure: "Which reply could you find in the report itself?"
+              hint: "Ask what each reply adds that the report does not contain."
+          - id: shout
+            label: Tell your classmate off loudly
+            outcome: "Several mourners turn to look. The noise is now greater than before."
+            follow:
+              type: choice
+              id: better
+              prompt: What would have served the same aim better?
+              options:
+                - id: calm
+                  text: Stand quietly yourself, and speak softly to your classmate or wait until later.
+                  correct: true
+                  feedback: "Yes. It protects the mourners' quiet and your classmate's dignity too."
+                - id: louder
+                  text: Explain the whole report at once, clearly enough for your classmate to hear it.
+                  feedback: "The report matters, but a lesson given over a procession adds noise to it."
+                - id: ignore
+                  text: Look away, because correcting anyone near a funeral is always disrespectful.
+                  feedback: "A soft word is not disrespectful. The trouble was how loud the telling-off was."
+              unsure: "What were you trying to protect? Did the shout protect it?"
+              hint: "Think about who hears each choice."
+          - id: unsure
+            label: I am unsure
+            outcome: "Start with the report, and sort what it tells you."
+            follow:
+              type: sort
+              id: claims
+              prompt: Does the report say it, or not?
+              categories:
+                - { id: says, label: The report says it }
+                - { id: not, label: The report does not say it }
+              items:
+                - { id: i1, text: "Prophet Muhammad stood as a funeral passed.", category: says, feedback: "This opens the report." }
+                - { id: i2, text: "He was told the dead person was a Jew.", category: says, feedback: "The report states this." }
+                - { id: i3, text: "He asked whether it was not a soul.", category: says, feedback: "This is the question in the report." }
+                - { id: i4, text: "He followed the funeral all the way to the grave.", category: not, feedback: "The report speaks of standing. It says nothing about following." }
+              after: "Now go back and open the other choices."
+              hint: "Ask of each sentence: is it in the account above?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: choice
+        id: limit
+        evidence: guided
+        prompt: "A pupil says, \"Respect is for our own people. Others have their own to look after them.\" What does the report show?"
+        options:
+          - id: beyond
+            text: Respect was shown to someone of another religion, so it reaches beyond our own.
+            correct: true
+            feedback: "Yes. The person's religion was mentioned, and the answer was a question about their being a soul."
+          - id: within
+            text: Respect was shown by mistake, before Prophet Muhammad learned who it was.
+            feedback: "The report does not call it a mistake. When told who it was, he asked whether it was not a soul."
+          - id: belief
+            text: Respect for a person means that you share what that person believed in life.
+            feedback: "Standing for a funeral and sharing a belief are different things. The report speaks of the first only."
+        unsure: "What was he told, and what did he ask in return?"
+        hint: "Look at how the question answers what he was told."
+      - type: safety
+        title: If news of a death is hard
+        text: |
+          Talking about death can bring up sadness or worry. If it does, you do not have to manage it alone. Tell a parent or another trusted adult.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an after-school club, the leader says that the caretaker of the building has lost a relative, and that the family's customs are different from those of most club members. The leader asks for ideas. One member says, "It isn't really our business."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which idea best shows respect?
+        options:
+          - id: card
+            text: Sign a short card of sympathy, and let the leader pass it to the caretaker.
+            correct: true
+            feedback: "Yes. It offers kindness without prying, and it leaves the caretaker free to say as much or as little as they like."
+          - id: nothing
+            text: Do nothing at all, because a family with other customs may not want sympathy.
+            feedback: "You do not know that. It is an inference from a difference. A simple card asks nothing of the family."
+          - id: questions
+            text: Go and ask the caretaker to explain each custom, so that the club can learn.
+            feedback: "Learning can be good, but a time of loss is not the time to make someone explain themselves."
+        reason:
+          prompt: What supports your choice?
+          options:
+            - id: person
+              text: The caretaker is a person in grief, and different customs do not take that away.
+              correct: true
+              feedback: "Right. This follows the direction of the report: it looks at the person first."
+            - id: rule
+              text: The report about the funeral gives a rule that every club has to send a card.
+              feedback: "The report speaks of standing for a funeral. The card is this case's own way of showing respect, not a rule from it."
+            - id: seen
+              text: A card lets other people see that the club treats everyone in a friendly way.
+              feedback: "The aim is the caretaker's comfort, not how the club looks."
+        unsure: "Which idea helps without asking the grieving person to do anything?"
+        hint: "Ask who carries the effort in each idea."
+        retry:
+          prompt: "Another one. A sports club holds a quiet minute for a helper who has died. The helper followed a different religion from a new member. The new member asks whether to talk through it. What do you advise?"
+          options:
+            - { id: still, text: "Stand or sit quietly with the others, without having to say or pray anything.", correct: true, feedback: "Yes. Quiet shows respect for the person and for those who miss them, and claims no shared belief. A member with a concern can ask a parent or trusted adult." }
+            - { id: talk, text: "Talk softly through it, since the helper was not from the member's religion.", feedback: "That ties respect to sharing a religion. The report you read points the other way." }
+            - { id: lead, text: "Speak up and lead the others in the prayers of the new member's own religion.", feedback: "That turns a shared quiet into the new member's own occasion, and others did not ask for it." }
+
+recall:
+  - { id: is-g07.u7.l26.r1, q: "What did Prophet Muhammad ask when he was told that the funeral was of a Jew?", a: "He asked whether it was not a soul. He had stood as the funeral passed." }
+  - { id: is-g07.u7.l26.r2, q: "Name one thing we infer from this report.", a: "That a person of another religion is still owed dignity. The report gives the standing and the question, and we draw that idea from them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Divide a page into three parts: "The report says", "I infer", "The report does not say". Place these: "Prophet Muhammad stood." "Difference of religion does not remove dignity." "He knew the person's name." "He asked whether it was not a soul." The answers are on the answer page for this lesson.

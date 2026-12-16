@@ -1,0 +1,222 @@
+id: is-g07.u8
+number: 8
+slug: unit-8
+title: When we differ
+question: How do you differ with respect?
+intro: |
+  People differ about small plans, about details of worship and about belief. In this unit you read what two verses say about difference, respond calmly to a recognised difference, stay clear and kind with someone who believes differently, and explain what a respectful answer looks like.
+lessons: [is-g07.u8.l29, is-g07.u8.l30, is-g07.u8.l31, is-g07.u8.l32]
+likely_error: "Thinking that being respectful means agreeing, or that disagreeing means being rude."
+repair: "Be honest about what you believe and kind about how you say it."
+summary_points:
+  - "Qur'an 11:118 says that had Allah willed, people would have been one nation, yet they keep differing."
+  - "Qur'an 5:48 calls people to compete in good works, and says Allah will inform them about what they differed over."
+  - "For a recognised difference between Muslims, do not quarrel or find fault. Ask someone with knowledge."
+  - "Keep your own belief clear, and be kind and just to peaceful people who believe differently."
+  - "A respectful answer is honest and kind. It does not have to agree."
+key_visual: is-g07-u8-honest-and-kind
+handout:
+  title: My calm answer
+  task: |
+    Choose a made-up difference. On a sheet, write: what was actually said or done; what I honestly think or believe; one reason in kind words; and what happens next, such as a test, a shared job or a question for someone who knows. Check your answer with the two questions on the diagram: is it honest, and is it kind?
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u8.inv
+  title: Three differences
+  minutes: 20
+  brief: "Three made-up differences are waiting: one about a plan, one about worship and one about belief. Prepare a calm answer for each."
+  steps:
+    - id: plan
+      title: A difference about a plan
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Card one. Two pupils disagree about a poster. One wants large words. The other wants a large drawing of the building. The poster is due this week.
+        - type: sort
+          id: seen
+          evidence: guided
+          prompt: What does the card show, and what would be a guess?
+          categories:
+            - { id: shown, label: "The card shows this" }
+            - { id: guess, label: "This is a guess" }
+          items:
+            - { id: s1, text: "The two pupils want different things on the poster.", category: shown, feedback: "The card says so." }
+            - { id: s2, text: "One of them wants the other to fail.", category: guess, feedback: "Nothing on the card shows what either wishes for the other." }
+            - { id: s3, text: "The poster is due this week.", category: shown, feedback: "This is stated on the card." }
+            - { id: s4, text: "Large words would be read by more people.", category: guess, feedback: "It might be so. It has not been tried yet." }
+          hint: "Ask of each sentence: is it written on the card?"
+    - id: worship
+      title: A difference about worship
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Card two. On a journey in a made-up story, one adult fasts and another does not. A report narrated by Anas ibn Malik says that on journeys with Prophet Muhammad, neither those who fasted nor those who did not found fault with the other.
+        - type: choice
+          id: card-two
+          evidence: guided
+          prompt: A younger child asks which adult to blame. Which answer is fair?
+          options:
+            - { id: none, text: "Neither. In the report, travellers did not blame one another over this.", correct: true, feedback: "Yes. It keeps to the report and gives no ruling about a real person." }
+            - { id: quiet, text: "The one who is not fasting, but say it quietly so that nobody is upset.", feedback: "Saying it quietly is still finding fault." }
+            - { id: both, text: "Both, because two adults on one journey ought to have done the same.", feedback: "The report shows travellers doing differently without blaming each other." }
+          unsure: "What did the travellers in the report not do?"
+          hint: "Ask: who found fault in the report?"
+    - id: belief
+      title: A difference about belief, then write
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Card three. A classmate says, "I don't believe what you believe." A Muslim can be clear about their own belief and still be kind and fair.
+        - type: teachback
+          id: answers
+          prompt: "Write or say a short calm answer for each of the three cards."
+          model: |
+            Card one: "We both want a good poster. Let's sketch both and ask a few people which they can read." Card two: "Neither needs blaming; travellers in the report did not blame each other over this." Card three: "Yes, we differ. I believe in one God, Allah, and I'm still happy to work with you."
+          criteria:
+            - "Each answer says something honest."
+            - "No answer insults or guesses at what is in someone's heart."
+            - "No answer pretends to agree."
+  product: "Three short written answers, one for each card."
+  self_check:
+    - "My answers keep to what each card shows."
+    - "My answer to card three says my belief honestly."
+    - "None of my answers insults anyone."
+  paper: "Copy the three cards onto three slips. On the back of each, write your answer. Lay them side by side and check each for honesty and kindness."
+checks:
+  a:
+    id: is-g07.u8.ca
+    title: Check A
+    items:
+      - id: is-g07.u8.ca.1
+        goal: is-g07.u8.o2
+        kind: recall
+        rationale: "Recall of the report about two recitations, lesson 30."
+        type: choice
+        prompt: "What did Prophet Muhammad say when Abdullah ibn Masud brought him the man who recited differently?"
+        options:
+          - { id: both, text: "Both of them were right, and they should not quarrel over it.", correct: true, feedback: "Yes. That is what the report tells." }
+          - { id: first, text: "Abdullah was right, and the man should now learn Abdullah's way.", feedback: "The report does not put one above the other." }
+          - { id: later, text: "They should keep on debating until one of them was persuaded.", feedback: "He told them not to quarrel over it." }
+        unsure: "Think about how many of the two the report calls right."
+        hint: "Ask: did the answer take a side?"
+      - id: is-g07.u8.ca.2
+        goal: is-g07.u8.o3
+        kind: meaning
+        rationale: "Meaning of being just to a person who believes differently, lesson 31."
+        type: choice
+        prompt: "What does it mean to deal justly with a peaceful neighbour who believes differently?"
+        options:
+          - { id: fair, text: "To give the neighbour what is rightly theirs, by a fair rule.", correct: true, feedback: "Yes. Fair treatment does not wait for agreement." }
+          - { id: agree, text: "To accept the neighbour's belief as your own while you are with them.", feedback: "Justice is about treatment. It does not ask you to take on a belief." }
+          - { id: distance, text: "To treat the neighbour fairly only after they ask about your belief.", feedback: "Fairness is owed without that condition." }
+        unsure: "Is justice about what you believe or about how you treat someone?"
+        hint: "Ask: what would change in how a fair person treats them?"
+      - id: is-g07.u8.ca.3
+        goal: is-g07.u8.o1
+        kind: source
+        show: "q:5:48"
+        rationale: "Reading 5:48 for what it says about difference and good works, lesson 29."
+        type: choice
+        prompt: "Which of these does the verse shown say?"
+        options:
+          - { id: works, text: "Compete in good works; you will all return to Allah, who will tell you about your differences.", correct: true, feedback: "Yes. Both parts are in the verse." }
+          - { id: none, text: "Since Allah did not make one community, the differences between people will never be explained.", feedback: "The verse says Allah will inform people about that wherein they differ." }
+          - { id: same, text: "Since there is a law and a way for each, what anyone believes makes no difference at all.", feedback: "The verse speaks of truth revealed. It does not say belief makes no difference." }
+        unsure: "Read the end of the verse again."
+        hint: "Ask which words you can point to in the verse."
+      - id: is-g07.u8.ca.4
+        goal: is-g07.u8.o4
+        kind: apply
+        rationale: "Choosing an honest and respectful reply, lesson 32."
+        type: choice
+        prompt: "A teammate says your favourite way to practise is a waste of time. You still think it helps. What fits?"
+        options:
+          - { id: reason, text: "\"I find it helps me. What makes you think it doesn't?\"", correct: true, feedback: "Yes. It is honest, calm and asks for a reason." }
+          - { id: yield, text: "\"You're right, it's useless,\" while still thinking it helps.", feedback: "That ends the talk by saying something you do not believe." }
+          - { id: hit, text: "\"Your way is the real waste of time, and everyone knows it.\"", feedback: "That answers an insult with an insult." }
+        unsure: "Which reply is both true and kind?"
+        hint: "Ask two questions: is it honest, and is it kind?"
+      - id: is-g07.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error in a new setting."
+        type: choice
+        prompt: "Two pupils discuss a book. One says, \"If you respect me, you must agree the ending was good.\" The other did not like it. What fits?"
+        options:
+          - { id: say, text: "\"I do respect you. I didn't like the ending, and I'd like to hear why you did.\"", correct: true, feedback: "Yes. Respect and disagreement can stand together." }
+          - { id: fake, text: "\"Then I liked it too, because I respect you and don't want to be rude.\"", feedback: "Respect does not require you to say what is not true." }
+          - { id: scorn, text: "\"I don't agree, so I needn't be polite about your opinion of the ending.\"", feedback: "Disagreeing does not remove the need to be kind." }
+        unsure: "Can you respect a person and dislike an ending?"
+        hint: "Ask whether respect is about the opinion or about how the person is treated."
+  b:
+    id: is-g07.u8.cb
+    title: Check B
+    items:
+      - id: is-g07.u8.cb.1
+        goal: is-g07.u8.o1
+        kind: recall
+        rationale: "Recall of 11:118, lesson 29."
+        type: choice
+        prompt: "What does Qur'an 11:118 say?"
+        options:
+          - { id: yet, text: "Had Allah willed, people would be one nation, yet they keep differing.", correct: true, feedback: "Yes. That is the verse." }
+          - { id: end, text: "Allah made people one nation, and their differing has now come to an end.", feedback: "The verse says they do not stop differing." }
+          - { id: blame, text: "People differ only when they have not listened carefully to one another.", feedback: "The verse gives no such reason." }
+        unsure: "Think of the two halves: what could have been, and what people do."
+        hint: "Ask: does the verse say the differing has stopped?"
+      - id: is-g07.u8.cb.2
+        goal: is-g07.u8.o2
+        kind: meaning
+        rationale: "Meaning of a recognised difference, lesson 30."
+        type: choice
+        prompt: "Which is the best meaning of a recognised difference?"
+        options:
+          - { id: allowed, text: "A difference that trusted scholars accept as allowed.", correct: true, feedback: "Yes. It is not simply any difference." }
+          - { id: any, text: "A difference that any two people happen to have noticed.", feedback: "Noticing a difference does not show that it is allowed." }
+          - { id: family, text: "A difference that your own family has not yet seen before.", feedback: "Whether your family has seen it does not decide whether it is allowed." }
+        unsure: "Who is able to say whether a way of worship is allowed?"
+        hint: "Ask who recognises it."
+      - id: is-g07.u8.cb.3
+        goal: is-g07.u8.o3
+        kind: source
+        show: "q:109:1-6"
+        rationale: "Keeping one's own belief clear, lesson 31."
+        type: choice
+        prompt: "What does the surah shown say about worship?"
+        options:
+          - { id: distinct, text: "The speaker does not worship what they worship, and each has their own religion.", correct: true, feedback: "Yes. The difference is stated plainly." }
+          - { id: share, text: "The speaker will share in their worship sometimes, if they share in his.", feedback: "The surah says the opposite: neither worships what the other worships." }
+          - { id: fight, text: "The speaker must quarrel with them until they worship what he worships.", feedback: "The surah shown gives no such instruction. It ends with each having their religion." }
+        unsure: "Read the last line of the surah."
+        hint: "Ask which words are on the page, and which would be added."
+      - id: is-g07.u8.cb.4
+        goal: is-g07.u8.o4
+        kind: apply
+        rationale: "Putting the moves of a respectful reply in order, lesson 32."
+        type: order
+        prompt: "A group member says your idea for the class display will not work. Put the moves in order."
+        items:
+          - { id: ask, text: "Ask what part they think will not work." }
+          - { id: hear, text: "Hear their answer." }
+          - { id: answer, text: "Answer that point honestly and kindly." }
+        orders:
+          - [ask, hear, answer]
+        why: "The question comes before the answer to it, and you can only reply to the point after hearing it."
+        hint: "Ask what has to happen before each move."
+      - id: is-g07.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error with a belief difference."
+        type: choice
+        prompt: "A friendly neighbour of another belief says, \"If you are really my friend, say our beliefs are the same.\" What fits?"
+        options:
+          - { id: friend, text: "\"I am your friend. We believe differently, and I'd still like to help you.\"", correct: true, feedback: "Yes. It is truthful and warm." }
+          - { id: same, text: "\"Yes, they are exactly the same, because friends should not ever differ.\"", feedback: "That says something that is not so. Friendship does not require it." }
+          - { id: end, text: "\"They are not the same, so I don't think we can be friendly any more.\"", feedback: "Being clear about belief does not require ending kindness." }
+        unsure: "Which reply keeps both the truth and the neighbour?"
+        hint: "Ask: does this reply stay honest, and does it stay kind?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,186 @@
+id: is-g07.u5.l18
+unit: is-g07.u5
+number: 18
+slug: the-dry-tap-at-the-cabin
+title: The dry tap at the cabin
+question: What if there is no water, or water would harm?
+outcome:
+  id: is-g07.u5.o2
+  can: name tayammum as the Qur'an's answer when water cannot be found, and leave the details to a teacher
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wudu, term: wudu, plain: "the washing that makes a Muslim ready for prayer" }
+  - { id: tayammum, term: tayammum, plain: "wiping the face and hands with clean earth to get ready for prayer when water cannot be used" }
+sources: ["q:5:6"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A family is staying at a cabin. It is time to pray. Yusra turns the tap and nothing comes out. Her cousin says, "No water, so no prayer today."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think should happen now?
+        options:
+          - id: look
+            text: Find out whether water can be had, and learn what to do if it really cannot.
+            correct: true
+            feedback: "Keep that in mind. A dry tap shows that this tap has no water. It does not yet show that there is none to be found."
+          - id: drop
+            text: Leave the prayer out, because washing comes first and washing is not possible.
+            feedback: "Washing does come before prayer. But read the verse to see whether it leaves people with no way forward."
+          - id: skip
+            text: Pray at once without any getting ready, because a dry tap settles the matter.
+            feedback: "This moves on too fast. One dry tap is not the same as no water, and the verse may have more to say."
+        unsure: "What has Yusra actually seen? What has she not checked yet?"
+        hint: "Separate what one dry tap shows from what it does not show."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:5:6"
+        teach: |
+          This verse speaks to believers getting up to pray and tells them how to wash. It also speaks of people who are ill or travelling. When water cannot be found, they are to go to clean earth and wipe their faces and hands with some of it. Near its end it says Allah does not want to place a burden on them.
+        applies: |
+          This lesson uses only the parts about washing, illness, travel, no water and clean earth. A parent or teacher explains the rest of the verse when it is time.
+      - type: gloss
+        term: wudu
+      - type: gloss
+        term: tayammum
+      - type: text
+        text: |
+          Scholars explain that a person whom water would harm, for example because of some illnesses or wounds, may also use tayammum. A teacher shows how it is done. Schools of law differ on details, such as what counts as clean earth. A doctor can say whether water would do harm.
+      - type: example
+        title: A worked example
+        setup: "A message says: \"The washroom pipe is broken, so there is no water here.\""
+        moves:
+          - { label: What is known, text: "The washroom pipe is broken." }
+          - { label: What is guessed, text: "That there is no water anywhere nearby." }
+          - { label: Safe check, text: "Ask the adult in charge whether there is another tap or stored water." }
+
+  - id: try
+    title: Choose a next step
+    minutes: 4
+    blocks:
+      - type: case
+        id: cabin
+        evidence: guided
+        prompt: The cabin tap is dry. What should Yusra do first?
+        note: You can open every choice and change your mind.
+        branches:
+          - id: ask
+            label: Ask her aunt whether there is water anywhere else
+            outcome: "Her aunt says there are two full bottles of clean water in the car, kept for washing and drinking."
+            follow:
+              type: choice
+              id: found
+              prompt: What does this news change?
+              options:
+                - id: water
+                  text: Water has been found and can be used, so the family can wash for prayer.
+                  correct: true
+                  feedback: "Yes. The verse's words about clean earth are for when water is not found. How much water to keep for drinking is for the adults to judge."
+                - id: still
+                  text: The tap is still dry, so tayammum is still the right step for everyone.
+                  feedback: "The verse speaks of not finding water, not of one tap. Water has now been found."
+              unsure: "Is the problem a dry tap, or no water at all?"
+              hint: "Look at what the aunt has in the car."
+          - id: none
+            label: Imagine the adults have looked and found no water at all
+            outcome: "Nobody can find water at the cabin or near it."
+            follow:
+              type: choice
+              id: earth
+              prompt: What answer does the verse give for this?
+              options:
+                - id: tayammum
+                  text: Use clean earth to wipe the face and hands, as a teacher has shown.
+                  correct: true
+                  feedback: "Yes. This is tayammum, and the prayer can go ahead."
+                - id: wait
+                  text: Put the prayer aside until the family gets home to running water.
+                  feedback: "The verse gives a way to get ready now: clean earth. It does not tell people to wait for home."
+              unsure: "What does the verse say to go to when water is not found?"
+              hint: "Look for the words about ground in the English of the verse."
+          - id: alone
+            label: Go out alone to search for a stream
+            outcome: "Going off alone in an unfamiliar place is not safe."
+            follow:
+              type: choice
+              id: safer
+              prompt: What is the safer way to find out?
+              options:
+                - id: adult
+                  text: Stay, tell an adult that the tap is dry, and let the adults decide where to look.
+                  correct: true
+                  feedback: "Yes. Checking should never put anyone in danger."
+                - id: friend
+                  text: Take a cousin of the same age along and search quietly for the stream.
+                  feedback: "Two children alone are still without an adult. Tell an adult first."
+              unsure: "Who knows this place and can keep people safe?"
+              hint: "Think about who should know before anyone leaves."
+      - type: safety
+        title: Safety comes first
+        text: |
+          Never go off alone to find water. Do not take off a bandage or wet a wound to get ready for prayer without asking. If you or someone else is hurt, tell a trusted adult straight away.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          At a clinic, a man has a dressing on his arm. There is plenty of water. The nurse has told him that water could harm the wound. It is time to pray.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best next step for him?
+        options:
+          - id: ask
+            text: Keep water off as told, and ask a teacher how to get ready, including about tayammum.
+            correct: true
+            feedback: "Yes. The nurse speaks to the harm, and a teacher speaks to how to get ready for prayer."
+          - id: wet
+            text: Wash as usual over the dressing, since the tap is working and water is easy to get.
+            feedback: "Water being there does not make it safe for him. He has been told it could harm the wound."
+          - id: leave
+            text: Leave out prayer until the dressing comes off, since a full wash is not possible.
+            feedback: "Not being able to wash in the usual way does not leave him with nothing to do. There is another way to ask about."
+        reason:
+          prompt: Why is this a good step?
+          options:
+            - id: two
+              text: It avoids the harm and still looks for the right way to get ready.
+              correct: true
+              feedback: "Right. Neither his health nor his prayer is pushed aside."
+            - id: shorter
+              text: It saves time, which is the main reason that tayammum is allowed.
+              feedback: "The lesson's reason is that water cannot be found or would harm, not that someone is in a hurry."
+            - id: choice
+              text: It shows that anyone may choose earth whenever they like it better.
+              feedback: "Tayammum is for when water cannot be found or would harm. It is not a free swap."
+        unsure: "Who can speak about the wound, and who can speak about getting ready for prayer?"
+        hint: "Two things matter here: the harm and the prayer."
+        retry:
+          prompt: "Another one. On a long trip, the washroom at one stop is locked. A shop next to it is open. What comes first?"
+          options:
+            - { id: check, text: "An adult asks whether water can be had at the shop or nearby.", correct: true, feedback: "Yes. A locked washroom does not show that no water can be found." }
+            - { id: earth, text: "Everyone uses tayammum at once, because the washroom door is locked.", feedback: "One locked door is not the same as finding no water. Check what is close and safe first." }
+            - { id: skip, text: "Everyone leaves out the prayer, because travel makes washing hard.", feedback: "The verse speaks of travel and still gives a way to get ready." }
+
+recall:
+  - { id: is-g07.u5.l18.r1, q: "What does Qur'an 5:6 tell an ill or travelling person to do when water cannot be found?", a: "To go to clean earth and wipe the face and hands with some of it. This is called tayammum." }
+  - { id: is-g07.u5.l18.r2, q: "Who do you ask about tayammum when you are not sure?", a: "A teacher for how it is done, and a doctor about whether water would harm. A parent or trusted adult can help you ask." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards: "one tap is dry", "adults looked and found no water", "a nurse says water could harm the wound". Under each, write the next step and who to ask. Put a star on the card where you first need to check whether water can be found. The answers are on the answer page for this lesson.
