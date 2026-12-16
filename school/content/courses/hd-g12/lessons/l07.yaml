@@ -1,0 +1,132 @@
+id: hd-g12.u2.l7
+unit: hd-g12.u2
+number: 7
+slug: brother-or-neighbour
+title: Brother or neighbour
+question: What does it mean when a narrator is unsure of a word?
+outcome:
+  id: hd-g12.u2.o7
+  can: report both wordings honestly when a narrator is unsure, without picking one
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: unsure, term: narrator's doubt, plain: "a place where the report itself shows that someone passing it on was not sure of a word" }
+  - { id: variant, term: variant, plain: "a different wording of the same teaching" }
+sources: ["h:muslim-45", "h:ibnmajah-66"]
+
+steps:
+  - id: open
+    title: One word, two choices
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Leila is writing a poster. One entry she reads gives two words: brother, or neighbour. Her poster has room for one. "I will pick the nicer one," she says, "and nobody will know."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is lost if she picks one and says nothing?
+        options:
+          - { id: doubt, text: "The fact that the entry itself is unsure.", correct: true, feedback: "Yes. A reader would think the entry is certain when it is not." }
+          - { id: beauty, text: "A chance to make the poster look much finer.", feedback: "Design is not the issue. What would a reader now believe?" }
+          - { id: length, text: "Only a few letters of space on the page.", feedback: "Space is a real limit, but the missing information is more than letters." }
+        unsure: "What would a reader think the source says?"
+        hint: "Compare the source with what the poster would claim."
+
+  - id: read
+    title: Read the doubt
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:muslim-45"
+        teach_heading: Muslim 45
+        teach: |
+          Sahih Muslim 45, narrated by Anas ibn Malik, says, in the first of the two versions under this number, that true belief is tied to wanting for one's brother (or, a narrator says, neighbour) the good one wants for oneself.
+        applies: |
+          The words "or said" mark that a narrator was not sure which word came. The second version under the same number puts neighbour first, "or he said brother", and begins with an oath. The report does not tell us which word to prefer.
+      - type: source
+        ref: "h:ibnmajah-66"
+        teach_heading: Ibn Majah 66
+        teach: |
+          Sunan Ibn Majah 66, also from Anas, gives the teaching with the same doubt: his brother, or he said his neighbour.
+      - type: gloss
+        term: unsure
+      - type: gloss
+        term: variant
+      - type: text
+        text: |
+          A doubt that is left visible is a kind of honesty: it was passed on with the report instead of being smoothed away. Your job is to keep it visible. Write both words, say which entries show the doubt, and do not choose.
+
+          Other entries give only brother, among them al-Bukhari 13. Say that too, and keep the two facts apart.
+
+          Leila's poster has room for one word, but it can still be honest. She can write both, separated by or, and add a short note saying where the doubt comes from. If space is truly tight, she can point the reader to her dossier, where the table shows each entry. What she should not do is present a choice as if the entry had made it. A reader who later opens Muslim 45 should find nothing that surprises them.
+      - type: example
+        title: A worked example
+        setup: "A sentence for a dossier."
+        moves:
+          - { label: Both words, text: "Muslim 45 reads brother, or neighbour." }
+          - { label: Who else, text: "Ibn Majah 66 shows the same doubt." }
+          - { label: The rest, text: "Al-Bukhari 13 reads brother." }
+
+  - id: try
+    title: Which sentences keep the doubt
+    minutes: 4
+    blocks:
+      - type: sort
+        id: keepdoubt
+        evidence: guided
+        prompt: "Sort each sentence about Muslim 45."
+        categories:
+          - { id: keeps, label: Keeps to the entry }
+          - { id: goes, label: Goes beyond it }
+        items:
+          - { id: both, text: "The entry gives brother or neighbour.", category: keeps, feedback: "It reports the doubt as it stands." }
+          - { id: right, text: "The correct word is surely brother.", category: goes, feedback: "The entry does not decide this." }
+          - { id: both2, text: "Both words were said one after the other.", category: goes, feedback: "The entry shows a choice between words, not two words said together." }
+          - { id: notsure, text: "A narrator was not sure of the word.", category: keeps, feedback: "That is what the words \"or said\" show." }
+        hint: "Does the sentence add a decision the entry does not make?"
+
+  - id: repair
+    title: Doubt about one word
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some readers jump from one unsure word to "the whole report is unreliable". The doubt shown here is about which of two words came. It does not by itself say anything about the rest. Report exactly where the doubt sits, and how big it is.
+
+  - id: transfer
+    title: A talk in three minutes
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a talk, Tomas has Ibn Majah 66 on his slide. A listener asks, \"So is it brother or neighbour?\" What should he answer?"
+        options:
+          - { id: honest, text: "\"This entry shows doubt between them. I cannot settle it.\"", correct: true, feedback: "Yes. It tells the listener where the matter stands and where his knowledge ends." }
+          - { id: pick, text: "\"Neighbour, because it is a wider, kinder and warmer word.\"", feedback: "Kindness of a word is not evidence of which was said." }
+          - { id: drop, text: "\"It does not matter at all, so let us move on quickly.\"", feedback: "It may matter to the listener. Dismissing the question hides the doubt." }
+        reason:
+          prompt: Why answer that way?
+          options:
+            - { id: show, text: "The entry shows the doubt and does not resolve it.", correct: true, feedback: "Yes. You pass on exactly that much." }
+            - { id: safe, text: "Avoiding an answer is always the safest path for any speaker.", feedback: "He does answer: he says what the entry shows." }
+            - { id: minor, text: "Words never matter much in a report.", feedback: "Words matter, which is why the doubt is kept." }
+        unsure: "What can you truthfully say you read?"
+        hint: "Look for the answer that adds nothing to what the entry shows."
+        retry:
+          prompt: "Another one. A classmate writes: \"All five collections say brother or neighbour.\" What is the fix?"
+          options:
+            - { id: fix, text: "Name the two that show the doubt, apart from the rest.", correct: true, feedback: "Yes. Muslim 45 and Ibn Majah 66 show it. Al-Bukhari 13, al-Tirmidhi 2515 and al-Nasai 5016 give brother." }
+            - { id: all, text: "Keep the sentence, since all of them share the same narrator.", feedback: "Sharing a narrator does not give every entry the same wording." }
+            - { id: none, text: "Say none of them has the word neighbour.", feedback: "Two of them do, as one of two options." }
+
+recall:
+  - { id: hd-g12.u2.l7.r1, q: "What does Muslim 45 show about one word?", a: "A narrator's doubt between brother and neighbour." }
+  - { id: hd-g12.u2.l7.r2, q: "How do you report such a doubt?", a: "Give both words, say which entries show it, and do not pick one." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two sentences about the word at issue, one for the entries with doubt and one for those with brother only. Read them to yourself and cross out any word that decides the matter.
