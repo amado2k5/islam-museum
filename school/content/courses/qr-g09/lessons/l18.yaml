@@ -1,0 +1,126 @@
+id: qr-g09.u5.l18
+unit: qr-g09.u5
+number: 18
+slug: the-one-who-remembered
+title: The one who remembered
+question: Who remembers, and what does he ask?
+outcome:
+  id: qr-g09.u5.o18
+  can: follow how the forgotten request returns and say what the man who remembers asks for
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: at-length, term: at length, plain: "after a long time" }
+  - { id: expound, term: expound, plain: "to explain something fully" }
+  - { id: translator-brackets, term: translator's brackets, plain: "words the translator puts in round brackets to help the reader" }
+sources: ["q:12:42", "q:12:45", "q:12:46", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A forgotten request
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Earlier in the surah, two men in the prison told the Prophet Yusuf their dreams. Yusuf asked the one he knew would be released to mention him to his lord. Then, for a long time, nothing happened. Later the king's dream could not be explained.
+
+          This lesson follows one thread: a request that seemed to be lost, and the moment it comes back. Watch the verse numbers, because they show the order.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who might now be able to help the king find someone to explain it?
+        options:
+          - { id: released, text: "The man who had been in prison with Yusuf.", correct: true, feedback: "Yes. Read how verses 45 and 46 bring him back." }
+          - { id: chiefs, text: "The notables who have just answered.", feedback: "They have said that they do not know the interpretation of dreams." }
+          - { id: brothers, text: "Yusuf's brothers.", feedback: "They are not in Egypt at this point in the surah." }
+        unsure: "Think who has seen Yusuf explain a dream before."
+        hint: "Ask who knows what Yusuf was able to say about dreams."
+
+  - id: read
+    title: Follow the thread
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:42"
+        teach: |
+          This verse says that Yusuf asked to be mentioned, but Satan caused the man to forget to mention it to his lord. So Yusuf stayed in prison for some years.
+      - type: source
+        ref: "q:12:45"
+        teach: |
+          Now the man who was released remembers, after a long time. He says that he will announce the interpretation, and asks to be sent out.
+      - type: gloss
+        term: at-length
+      - type: source
+        ref: "q:12:46"
+        teach: |
+          He addresses Joseph, the form of the name Yusuf in Pickthall's English, as "thou truthful one". He asks him to explain the seven fat and seven lean cows and the green and dry ears. He gives a purpose: that he may return to the people, so that they may know. In the verse, the people who are to learn are those he goes back to.
+        applies: |
+          Pickthall adds a sentence in brackets at the start to say that the man came to the prison. In the Arabic of this verse the first word is the name Yusuf. Brackets like these help the reading, so notice which words they hold. When you retell the verse, you may use the bracketed words to explain the scene, but say that they are the translator's help.
+      - type: gloss
+        term: expound
+      - type: gloss
+        term: translator-brackets
+      - type: example
+        title: A worked example
+        setup: "A pupil asks, \"Who says 'O thou truthful one', and to whom?\""
+        moves:
+          - { label: Look back, text: "Verse 45 has the released man ask to be sent." }
+          - { label: Read the address, text: "Verse 46 calls Joseph by name." }
+          - { label: Answer, text: "The released man says it to Yusuf." }
+      - type: text
+        text: |
+          Notice what changes between verse 42 and verse 45. First a man is asked to speak and does not. Then, after a long time, the same man says that he will announce the interpretation. The surah does not tell us what he thought during the years between, so we do not fill that gap.
+      - type: more
+        title: What a commentary adds
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          The abridged English Ibn Kathir explains that the man remembered years later, told the king and those around him that he would tell them the interpretation, and was sent to Yusuf in the prison.
+
+  - id: try
+    title: Put the thread in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: thread
+        evidence: guided
+        prompt: Put these events in the order the surah tells them.
+        items:
+          - { id: ask, text: "Yusuf asks to be mentioned to the man's lord." }
+          - { id: forget, text: "The man forgets to mention it." }
+          - { id: dream, text: "The king asks for his dream to be explained." }
+          - { id: remember, text: "The released man remembers and asks to be sent." }
+          - { id: put, text: "The man asks Yusuf to explain the dream." }
+        orders: [[ask, forget, dream, remember, put]]
+        why: "Verse 42 comes first, then the king's dream in verse 43, then the remembering in verse 45 and the question to Yusuf in verse 46."
+        hint: "Let the verse numbers guide you: 42, 43, 45, 46."
+
+  - id: transfer
+    title: What does he ask for
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A classmate says, "The man asks to be sent so that he can free Yusuf." Which reply follows verses 45 and 46?
+        options:
+          - { id: explain, text: "He asks to be sent for an interpretation, and tells Yusuf he wants the people to know it.", correct: true, feedback: "Yes. That is what the two verses state as his errand." }
+          - { id: free, text: "He asks to be sent to open the prison and bring Yusuf out, because he had once promised Yusuf that he would free him.", feedback: "Neither verse speaks of opening the prison or of a promise." }
+          - { id: reward, text: "He asks to be sent so that he can claim a reward.", feedback: "No reward is mentioned. Look at the words at the end of verse 46." }
+        unsure: "Find the words that begin \"that I may\" in verse 46."
+        hint: "Ask what the verses give as the reason for going."
+        retry:
+          prompt: "Another classmate says, \"Verse 46 has the man complain to Yusuf that he himself was forgotten.\" What do you say?"
+          options:
+            - { id: nocomplaint, text: "No. He calls him truthful and asks him to explain the dream.", correct: true, feedback: "Yes. There is no complaint in the verse." }
+            - { id: yes, text: "Yes, he says that others forgot him for years.", feedback: "Verse 42 speaks of forgetting, but verse 46 contains no complaint." }
+            - { id: sorry, text: "No, he first apologises at length for forgetting and then asks.", feedback: "Verse 46 reports no apology either." }
+
+recall:
+  - { id: qr-g09.u5.l18.r1, q: "Why was Yusuf still in prison, according to verse 42?", a: "The man was caused by Satan to forget to mention him to his lord, so he stayed for some years." }
+  - { id: qr-g09.u5.l18.r2, q: "What does the man ask for in verses 45 and 46?", a: "He asks to be sent, and then asks Yusuf to explain the dream, so that he may return to the people and they may know." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with four points labelled 42, 43, 45 and 46. Under each write one short sentence in your own words. Draw a loop from 42 to 45 to show the request coming back to mind.

@@ -1,0 +1,137 @@
+id: qr-g09.u4.l16
+unit: qr-g09.u4
+number: 16
+slug: two-answers-and-a-request
+title: Two answers and a request
+question: What does he answer, and what is forgotten?
+outcome:
+  id: qr-g09.u4.o16
+  can: order the two answers and the request to be mentioned, and say what is forgotten
+minutes: 20
+terms:
+  - { id: released, term: released, plain: "let go free" }
+  - { id: lord-master, term: "lord (in verse 42)", plain: "here, the man's master" }
+sources: ["q:12:41", "q:12:42", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Now the answer
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The Prophet Yusuf has spoken about his faith and asked about worship. The two young men still have their request: what do the dreams mean?
+
+          Verses 41 and 42 give the answer and something that happens next.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: After the answer, what might the Prophet Yusuf ask of the man he knows will be freed?
+        options:
+          - { id: mention, text: "To mention him to the man's master.", correct: true, feedback: "Read verse 42 to check." }
+          - { id: pay, text: "To pay him for the answer.", feedback: "Nothing before this suggests payment. Read verse 42." }
+          - { id: stay, text: "To stay in prison with him.", feedback: "A man who is to be freed would leave. Read verse 42 for the request." }
+        unsure: "Think of what someone in prison could ask of someone about to leave."
+        hint: "Ask what a freed person could do for someone still inside."
+
+  - id: read
+    title: Verses 41 and 42
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: released
+      - type: gloss
+        term: lord-master
+      - type: source
+        ref: "q:12:41"
+        teach_heading: The two answers
+        teach: |
+          In our words: one of you will pour wine for his master. The other will be put to death on a cross (Pickthall says "crucified"), and birds will eat from his head. The matter you asked about is decided. The verse says "one of you" and "the other". It does not name which man is which, and it says nothing about how either of them took the news.
+      - type: source
+        ref: "q:12:42"
+        teach_heading: The request
+        teach: |
+          In our words: to the one he knew would be released he said, mention me to your master. But Satan caused him to forget to mention it, and Yusuf stayed in prison for some years. The verse does not give the exact number of years.
+      - type: text
+        text: |
+          Ibn Kathir explains that Yusuf did not point to either man, to lessen the other's grief. He also reads verse 42 as saying that the released man was the one who forgot to mention Yusuf to the king.
+      - type: safety
+        title: Hard words
+        text: |
+          Verse 41 speaks of a death. If this upsets you, or reminds you of something you or someone near you is going through, tell a trusted adult.
+
+  - id: try
+    title: Order the events
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: qr-g09-u4-question-path
+      - type: order
+        id: events
+        evidence: guided
+        prompt: Put these in the order of verses 41 and 42.
+        items:
+          - { id: one, text: "The answer about the one who will pour wine." }
+          - { id: other, text: "The answer about the other man." }
+          - { id: ask, text: "The request to be mentioned." }
+          - { id: forgot, text: "The request is forgotten." }
+          - { id: stayed, text: "Yusuf stays in prison for some years." }
+        orders: [[one, other, ask, forgot, stayed]]
+        why: "Verse 41 gives the two answers. Verse 42 gives the request, the forgetting and the stay."
+        hint: "Finish verse 41 before moving to verse 42."
+
+  - id: repair
+    title: Order and dreams
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"He explained the dreams at once.\" Check the order."
+        moves:
+          - { label: Verse 36, text: "The two men ask." }
+          - { label: Verses 37 to 40, text: "He speaks of his knowledge and faith, and asks about worship." }
+          - { label: Verse 41, text: "Only here does he answer. \"At once\" is not right." }
+      - type: text
+        text: |
+          Keep the request and the answer apart. The two men asked about their dreams. The request to be mentioned is the Prophet Yusuf's own, made to one of them after the answer.
+
+          These answers belong to a prophet's knowledge. An ordinary dream is not the same, so do not offer to read anyone's.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented summary says: \"Yusuf asked to be remembered, and the man told his master the next day.\" What is the correction?"
+        options:
+          - { id: forgot, text: "The man forgot to mention it, and Yusuf stayed some years.", correct: true, feedback: "Yes. That is what verse 42 reports." }
+          - { id: refuse, text: "The man refused to mention it, and Yusuf stayed some years.", feedback: "Verse 42 speaks of forgetting, not refusing." }
+          - { id: ask, text: "Yusuf never asked the man to mention him to anyone.", feedback: "Verse 42 does report the request." }
+        unsure: "Look at what follows the request in verse 42."
+        hint: "Ask which verb the verse uses for what happened to the request."
+        retry:
+          prompt: "Another summary says: \"He named the man who would pour wine.\" What do you say?"
+          options:
+            - { id: notname, text: "Verse 41 says \"one of you\"; it does not name him.", correct: true, feedback: "Yes. Keep the verse's wording." }
+            - { id: named, text: "Yes, verse 41 gives his name.", feedback: "No name appears in the verse." }
+            - { id: both, text: "Verse 41 says that both of the men will go free and pour wine for their lord.", feedback: "It gives a different outcome for the other man." }
+
+explore:
+  - title: A commentary note
+    text: |
+      Ibn Kathir links the first answer to the man who saw himself pressing wine, and the second to the man who saw bread on his head. The verse itself says "one of you" and "the other". Say which part is the commentary when you repeat it.
+    source: "w:tafsir-ibn-kathir-abridged"
+
+recall:
+  - { id: qr-g09.u4.l16.r1, q: "What did the Prophet Yusuf ask the man he knew would be released?", a: "To mention him to his master." }
+  - { id: qr-g09.u4.l16.r2, q: "What is forgotten, and what follows?", a: "The released man forgets to mention it, and Yusuf stays in prison for some years." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with five marks: two answers, the request, the forgetting and the stay. Write the verse number under each mark. Circle the one that interrupts what was asked.
+
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

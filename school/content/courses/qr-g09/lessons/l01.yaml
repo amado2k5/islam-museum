@@ -1,0 +1,125 @@
+id: qr-g09.u1.l1
+unit: qr-g09.u1
+number: 1
+slug: how-the-surah-opens
+title: How the surah opens
+question: How does the surah introduce its story?
+outcome:
+  id: qr-g09.u1.o1
+  can: say what the opening verses of surah Yusuf say about the Book and about the story, with verse numbers
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: surah, term: surah, plain: "a chapter of the Qur'an" }
+  - { id: restatement, term: restatement, plain: "saying in your own words what a passage says" }
+  - { id: commentary, term: commentary, plain: "a scholar's explanation of a passage, also called tafsir" }
+sources: ["q:12:1-3", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before the story begins
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rami, an invented pupil, is asked to read a long story about the Prophet Yusuf. He wants to jump to the first event. His teacher asks him to read the opening verses first. "They tell you how to meet what comes next," she says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might the first verses of a surah that tells a story do?
+        options:
+          - { id: frame, text: "Say something about the Book and the telling.", correct: true, feedback: "That is what you will find here. Check each part against the verses." }
+          - { id: end, text: "Give the ending of the story first.", feedback: "A reasonable guess, but these three verses do not tell how the story ends. Read and see." }
+          - { id: names, text: "List every person who will appear.", feedback: "No list of people is given here. Read the verses to see what is there." }
+        unsure: "Think about how a speaker might prepare listeners before telling something long."
+        hint: "Ask what a listener might need to know before a story starts."
+
+  - id: read
+    title: Read the three verses
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: surah
+      - type: source
+        ref: "q:12:1-3"
+        teach: |
+          Verse 1 begins with three letters, then speaks of the verses of a Scripture that makes things plain. Verse 2 says it was revealed in Arabic so that people may understand. Verse 3 is addressed to Prophet Muhammad: the best of narratives is told to him through the revelation of this Qur'an, though before it he was among those who did not know of it.
+      - type: gloss
+        term: restatement
+      - type: text
+        text: |
+          The paragraph above is a restatement. It is the school's own wording, so it is not the Qur'an and not a translation. The English beside the Arabic is by Marmaduke Pickthall, published in 1930. His wording is old: *thou* means you, and *aforetime* means before. In verse 2, the words "a Lecture in Arabic" refer to the Qur'an.
+      - type: gloss
+        term: commentary
+      - type: text
+        text: |
+          The abridged English Ibn Kathir explains that the Book in verse 1 is the Qur'an. It is clear, and it explains and makes known matters that were unclear. About verse 2, it connects the Arabic language with understanding. This is a commentary point: it helps you read, and it has a named source.
+      - type: more
+        title: Where this comes from
+        text: "The commentary points in this lesson were read in the abridged English Ibn Kathir and are told here in the school's own words. No scholar has checked them."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "Lina, an invented pupil, writes: The opening says the story will be long and sad."
+        moves:
+          - { label: Look, text: "Which verse says long, or sad? Verses 1 to 3 use neither word." }
+          - { label: Repair, text: "Verse 3 calls what is told the best of narratives." }
+          - { label: Record, text: "Write 12:3 beside the sentence." }
+
+  - id: try
+    title: Match the point to the verse
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which-verse
+        evidence: guided
+        prompt: Which verse gives each point?
+        categories:
+          - { id: v1, label: "12:1" }
+          - { id: v2, label: "12:2" }
+          - { id: v3, label: "12:3" }
+        items:
+          - { id: plain, text: "The verses belong to a Scripture that makes things plain.", category: v1, feedback: "Verse 1 speaks of the Scripture that makes plain." }
+          - { id: arabic, text: "It was revealed in Arabic.", category: v2, feedback: "Verse 2 names Arabic." }
+          - { id: understand, text: "The aim named is that people may understand.", category: v2, feedback: "Verse 2 ends with understanding." }
+          - { id: best, text: "What is told is called the best of narratives.", category: v3, feedback: "Verse 3 uses these words." }
+        hint: "Read each verse again and look for the matching idea."
+
+  - id: repair
+    title: Say no more than it says
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to add what you expect. The three verses do not name Yusuf's father or brothers, and they do not tell any event of his life. You may know parts of the story already. Keep them aside until you reach the verses that tell them. When you are unsure, point to the words. If you cannot, write *the verses do not say*.
+
+  - id: transfer
+    title: A new sentence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sami, an invented pupil, gives a talk on 12:1-3. Which sentence keeps to the verses?"
+        options:
+          - { id: keep, text: "Verse 3 says the narrative is told through this revelation.", correct: true, feedback: "Yes. It stays close to verse 3 and gives the number." }
+          - { id: add, text: "Verse 3 says the Prophet Muhammad had already heard the story.", feedback: "Verse 3 says the opposite: before this he was among those who did not know." }
+          - { id: narrow, text: "Verse 2 says the Book is only for people who speak Arabic.", feedback: "Verse 2 names Arabic and understanding. It does not say only." }
+        unsure: "Test each sentence against its verse, word by word."
+        hint: "Ask whether any word in the sentence is missing from the verse."
+        retry:
+          prompt: "A second talk. Which sentence keeps to the verses?"
+          options:
+            - { id: keep, text: "Verse 2 links the Arabic revelation with understanding.", correct: true, feedback: "Yes. Both Arabic and understanding are in verse 2." }
+            - { id: add, text: "Verse 1 names the Prophet Yusuf as the subject of the whole surah.", feedback: "Verse 1 does not name him." }
+            - { id: more, text: "Verse 3 says every listener will understand.", feedback: "Verse 3 says nothing of the kind." }
+
+recall:
+  - { id: qr-g09.u1.l1.r1, q: "What does verse 12:3 call what is told?", a: "The best of narratives." }
+  - { id: qr-g09.u1.l1.r2, q: "Why does verse 12:2 say the revelation is in Arabic?", a: "So that you may understand." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write 12:1, 12:2 and 12:3 down the side of a page. Beside each, write one sentence of restatement from memory. Then check each sentence against the verse and cross out any word you added.

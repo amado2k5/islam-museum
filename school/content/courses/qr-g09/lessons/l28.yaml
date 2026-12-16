@@ -1,0 +1,128 @@
+id: qr-g09.u7.l28
+unit: qr-g09.u7
+number: 28
+slug: no-blame-today
+title: No blame this day
+question: What does Yusuf answer when they admit fault?
+outcome:
+  id: qr-g09.u7.o28
+  can: "restate Yusuf's answer to his brothers without adding conditions or dropping words"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reproach, term: reproach, plain: "blame spoken to someone" }
+  - { id: restatement, term: restatement, plain: "the meaning of a verse put in your own words, and called your own" }
+sources: ["q:12:91-93", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: An admission
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Surah Yusuf tells of the Prophet Yusuf and his father, the Prophet Yaqub. Pickthall's English calls them Joseph and Jacob. The brothers, who once put Yusuf in a pit, have just learnt that the ruler in front of them is Joseph. Now they admit they were wrong.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect Yusuf to answer?
+        options:
+          - { id: mercy, text: "No blame today, and a prayer for their forgiveness.", correct: true, feedback: "A good guess. Now check the exact words." }
+          - { id: price, text: "Forgiveness only after they pay him back.", feedback: "Read verse 92 and see whether any price is named." }
+          - { id: anger, text: "That they must now leave Egypt at once.", feedback: "Read verse 93: he asks them to come back with their family." }
+        unsure: "Look back at what he said about Allah's favour."
+        hint: "He has just spoken of Allah's favour. What tone might follow?"
+
+  - id: read
+    title: His answer
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:91-93"
+        teach: |
+          The brothers swear that Allah has preferred him above them and that they were sinful. He tells them to have no fear this day, asks Allah to forgive them, and says that Allah is the Most Merciful of those who show mercy. Then he sends them with his shirt to lay on their father's face, so that he will see again, and asks them to come with all their family.
+      - type: gloss
+        term: reproach
+      - type: words
+        title: Words for this lesson
+        entries: [tathrib, idhhabu]
+      - type: text
+        text: |
+          Pickthall writes "Have no fear this day". The school's word list gives "blame, reproach" for one word here. The abridged English Ibn Kathir explains it as no blame on them that day, and says he would not remind them of their wrong afterwards. It also says their father had lost his sight from much weeping.
+      - type: more
+        title: A prayer for them
+        text: "Ibn Kathir explains that Yusuf went further by asking Allah's mercy for his brothers."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          A restatement is careful when it keeps who speaks, to whom, and each part of the sentence. Here he speaks to his brothers, names no price and no condition, and turns to Allah for their forgiveness. Then comes a task: the shirt and the family.
+      - type: gloss
+        term: restatement
+      - type: example
+        title: A worked example
+        setup: "A learner restates verse 92: \"If you are truly sorry, I forgive you.\""
+        moves:
+          - { label: Added, text: "The words \"if you are truly sorry\" are not in the verse." }
+          - { label: Changed, text: "He asks Allah to forgive them; the learner turned it into his own act only." }
+          - { label: My restatement, text: "Have no fear this day. May Allah forgive you; He is the Most Merciful of those who show mercy." }
+
+  - id: try
+    title: Check the restatements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fit
+        evidence: guided
+        prompt: "Does each sentence keep to verses 91 to 93?"
+        categories:
+          - { id: keeps, label: Keeps to the verses }
+          - { id: adds, label: Adds or changes }
+        items:
+          - { id: i1, text: "The brothers say that they were sinful.", category: keeps, feedback: "Verse 91 says this." }
+          - { id: i2, text: "He forgives them once they promise to behave.", category: adds, feedback: "No promise is asked for in verse 92." }
+          - { id: i3, text: "He asks Allah to forgive them.", category: keeps, feedback: "Verse 92 gives this prayer." }
+          - { id: i4, text: "He sends his shirt to their father.", category: keeps, feedback: "Verse 93 says this." }
+          - { id: i5, text: "He asks only his brother to come to him.", category: adds, feedback: "Verse 93 asks them to come with all their family." }
+        hint: "Point to the words in the verse that carry each sentence."
+
+  - id: repair
+    title: Not a command to you
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          This answer is what Yusuf said to his brothers. A lesson cannot decide what you must forgive, or when.
+      - type: safety
+        title: If someone is harming you
+        text: "Being kind never means staying silent about harm. If someone is hurting you, or a brother, sister or friend, tell a trusted adult."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented wall display needs one line that restates verse 92. Which line adds no condition?"
+        options:
+          - { id: keep, text: "No fear today; may Allah forgive you, the Most Merciful.", correct: true, feedback: "Yes. It adds no demand and keeps the prayer." }
+          - { id: after, text: "No fear today, once you have made up for what you did.", feedback: "The verse names nothing they must do first." }
+          - { id: self, text: "No fear today, because I have decided your wrong was small.", feedback: "The verse does not call the wrong small." }
+        unsure: "Which line has a word such as \"once\" or \"because\" that the verse lacks?"
+        hint: "Look for any \"if\", \"once\" or \"because\"."
+        retry:
+          prompt: "A second line must restate verse 91. Which one keeps to it?"
+          options:
+            - { id: both, text: "They say Allah preferred him above them, and they were sinful.", correct: true, feedback: "Yes. Both parts of the verse are there." }
+            - { id: blame, text: "They say that someone else led them into the wrong, so the fault was not really theirs.", feedback: "They name no one else in verse 91." }
+            - { id: half, text: "They say he was lucky and they were not.", feedback: "They speak of Allah preferring him, and of their sin." }
+
+recall:
+  - { id: qr-g09.u7.l28.r1, q: "What does Yusuf say in verse 92?", a: "Have no fear this day; may Allah forgive you; He is the Most Merciful of those who show mercy." }
+  - { id: qr-g09.u7.l28.r2, q: "What does verse 93 ask the brothers to do?", a: "Take his shirt and lay it on their father's face, and come to him with all their family." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your own one-sentence restatement of verse 92. Circle any word the verse does not give you. Label it "my restatement" and add the verse number.

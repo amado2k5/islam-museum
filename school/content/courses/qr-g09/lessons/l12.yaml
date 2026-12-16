@@ -1,0 +1,125 @@
+id: qr-g09.u3.l12
+unit: qr-g09.u3
+number: 12
+slug: not-told-here
+title: Not told here
+question: What can a story leave out?
+outcome:
+  id: qr-g09.u3.o12
+  can: mark a jump in time or place in 12:19-22 as not told here, without filling it with invention
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: jump, term: time jump, plain: "a move in a story from one time to a later one, without telling what came between" }
+  - { id: invention, term: invention, plain: "a detail that a reader makes up and the passage does not give" }
+sources: ["q:12:19-22"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Four verses of surah Yusuf go from a pail at a pit to a grown man with wisdom and knowledge. A great deal of life must lie in between.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: When a story moves from a sale to a grown man, what do you expect about the years between?
+        options:
+          - { id: skip, text: "The story may pass over them.", correct: true, feedback: "That is a sensible expectation. Now look for exactly where it happens." }
+          - { id: all, text: "Each year will be told in turn.", feedback: "Some stories do that. Count how few verses there are here." }
+          - { id: end, text: "The story stops until he is old.", feedback: "Read on: the next point in time is named in verse 22." }
+        unsure: "Think of a film that moves from a child to an adult."
+        hint: "Compare how much happens with how many verses there are."
+
+  - id: read
+    title: Where does it jump?
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:19-22"
+        teach: |
+          In short, in the school's words: a caravan finds him and he is sold. The man from Egypt who bought him asks his wife to receive him well. Then, when he reaches his prime, Allah gives him wisdom and knowledge. Pickthall calls the Prophet Yusuf "Joseph".
+      - type: gloss
+        term: jump
+      - type: gloss
+        term: invention
+      - type: words
+        title: Two words that move the story
+        entries: [wakadhalika, walamma-22]
+      - type: text
+        text: |
+          Look between verse 20 and verse 21. A sale is told, and then the man who bought him is at home speaking. These verses do not describe the journey to Egypt.
+      - type: text
+        text: |
+          Now look between verse 21 and verse 22. The order to receive him is followed by "when he reached his prime". This is a time jump. No year, age or event is given to fill it.
+      - type: text
+        text: |
+          A gap is part of how this passage is told. You may wonder about it. You may not report your guess as if a verse said it. The safe words are "not told here". That means these verses do not say it. It does not mean that nothing happened.
+      - type: example
+        title: A worked example
+        setup: "A pupil's timeline reads: \"Sold. Walked for ten days. Arrived in Egypt.\""
+        moves:
+          - { label: Keep, text: "\"Sold\" comes from 12:20, and Egypt is named in 12:21." }
+          - { label: Remove, text: "The walking and the ten days are invention." }
+          - { label: Repair, text: "\"Sold (12:20). The journey: not told here. In Egypt (12:21).\"" }
+
+  - id: try
+    title: Told or not told?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: gaps
+        evidence: guided
+        prompt: In 12:19-22, is each thing told or not told?
+        categories:
+          - { id: told, label: "Told here" }
+          - { id: not, label: "Not told here" }
+        items:
+          - { id: a, text: "That he was sold for a low price.", category: told, feedback: "Verse 20 says so." }
+          - { id: b, text: "How old he was at the sale.", category: not, feedback: "Verse 19 calls him a youth and gives no number." }
+          - { id: c, text: "That the man who bought him was from Egypt.", category: told, feedback: "Verse 21 says so." }
+          - { id: d, text: "What happened on the road to Egypt.", category: not, feedback: "None of the four verses describes it." }
+        hint: "For each one, try to put your finger on the words that say it."
+
+  - id: repair
+    title: When you want to fill the gap
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A commentary may report more than the verses do. If you use it, name it and keep it in its own place. A made-up detail has no source at all. Label an imagined scene as imagined, or better, leave the gap on your timeline empty with a note.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: qr-g09-u3-road
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented museum label reads: \"A letter was posted. Years later, its reader became a teacher.\" Which note fits a timeline?"
+        options:
+          - { id: a, text: "Between the two events: not told here.", correct: true, feedback: "Yes. It marks the gap and claims nothing about what filled it." }
+          - { id: b, text: "Between the two events: the reader studied to become a teacher.", feedback: "Likely or not, the label does not say it." }
+          - { id: c, text: "Between the two events: nothing happened.", feedback: "Not being told is different from nothing happening." }
+        unsure: "What does the label actually say about the years between?"
+        hint: "Ask which note says no more and no less than the label."
+        retry:
+          prompt: "Another label reads: \"A boat left the harbour. It was next seen off the island.\" What may you write between?"
+          options:
+            - { id: a, text: "The route: not told here.", correct: true, feedback: "Yes. You know two points and not the way between them." }
+            - { id: b, text: "The route: straight across the open sea.", feedback: "A straight route is a guess. The label gives none." }
+            - { id: c, text: "The route: there was no journey.", feedback: "The boat moved from one place to another; only the way is missing." }
+
+recall:
+  - { id: qr-g09.u3.l12.r1, q: "Where is there a clear time jump in 12:19-22?", a: "Between verse 21, where the man orders that he be received honourably, and verse 22, when he has reached his prime." }
+  - { id: qr-g09.u3.l12.r2, q: "What do you write where the passage gives no detail?", a: "\"Not told here\", or \"the passage does not say\"." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line for 12:19-22. Mark the events that the verses give, with verse numbers. Where time or place jumps, break the line and write "not told here".

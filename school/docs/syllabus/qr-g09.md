@@ -40,7 +40,7 @@ says". **Repair:** keep the three layers apart and give the reference.
 | --- | --- | --- | --- |
 | 5 | What do the brothers say to one another? | Follow who says what in the plan | 12:7-10 |
 | 6 | How do the brothers ask their father? | Compare the request with the plan | 12:11-14 |
-| 7 | What does the father answer when he sees the shirt? | Explain beautiful patience from the verse, with a labelled commentary point | 12:15-18 |
+| 7 | What does the father answer when they bring the shirt? | Explain beautiful patience from the verse, with a labelled commentary point | 12:15-18 |
 | 8 | Which small words move the story on? | Follow "so when" and "and they came" from scene to scene | 12:15-18 |
 
 **Project:** a scene chart: speaker, words, what happens next, what is not said. **Likely error:** "I know what

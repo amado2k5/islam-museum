@@ -1,0 +1,240 @@
+id: qr-g09.u8
+number: 8
+slug: unit-8
+title: Reunion and the theme map
+question: How does the end of the story answer its beginning?
+intro: |
+  The last part of surah Yusuf brings the shirt, the sons' request, the family meeting and a closing verse about the story itself. You read these verses, compare the end with the dream at the start, and build one theme map in which every link has a verse number.
+lessons: [qr-g09.u8.l29, qr-g09.u8.l30, qr-g09.u8.l31, qr-g09.u8.l32]
+likely_error: "One verse is the whole story."
+repair: "A theme needs several verses, and each link needs its own reference. The last verse says what the history is for; it does not replace the verses that tell it."
+summary_points:
+  - "Yusuf's shirt, the good news and the sons' request for forgiveness come before the family meets in Egypt."
+  - "Verse 100 has Yusuf say that his old dream has come true. Verse 101 is his closing prayer."
+  - "A theme map entry has a verse number, a true line about the verse and your own link, kept apart."
+  - "Verse 111 names a lesson, confirmation, detailed explanation, guidance and mercy. Claims beyond it are not the verse's."
+key_visual: qr-g09-u8-two-ends
+handout:
+  title: My theme map
+  task: |
+    Choose patience, trust, hope or forgiveness. Write it in the middle of a page. Add at least three branches, each with a verse number from surah Yusuf, one line saying what that verse says, and your link beginning "To me". Finish with one line saying what your map leaves out. Do not copy Qur'an words from memory.
+  needs: Paper, a pen and a printed copy of the surah.
+investigation:
+  id: qr-g09.u8.inv
+  title: One finished theme map
+  minutes: 30
+  brief: "Make one theme map on paper. Work alone. Nothing is collected or marked."
+  steps:
+    - id: choose
+      title: Choose and collect
+      minutes: 15
+      blocks:
+        - type: source
+          ref: "q:12:92"
+          teach: |
+            Yusuf tells his brothers to have no fear that day and prays that Allah forgive them.
+        - type: source
+          ref: "q:12:97-98"
+          teach: |
+            The sons ask their father to seek forgiveness for them. He says he will ask his Lord.
+        - type: source
+          ref: "q:12:100"
+          teach: |
+            At the meeting Yusuf speaks of the strife between him and his brothers, and of his Lord's kindness.
+        - type: order
+          id: steps
+          evidence: guided
+          prompt: "Put the steps of making an entry in a sensible order."
+          items:
+            - { id: find, text: "Find a verse and note its number." }
+            - { id: say, text: "Write what the verse says, without adding." }
+            - { id: link, text: "Write your link, beginning \"To me\"." }
+            - { id: check, text: "Read the verse again and check your two lines." }
+          orders:
+            - [find, say, link, check]
+          why: "You need the verse before you can restate it, and both lines before you check them."
+          hint: "What must you have before you can restate anything?"
+    - id: build
+      title: Build and check
+      minutes: 15
+      blocks:
+        - type: teachback
+          id: map
+          prompt: "Draw your map with at least three entries for one theme. For forgiveness you may use 12:92, 12:97-98 and 12:100. End with what your map leaves out."
+          model: |
+            Theme: forgiveness.
+
+            12:92: Yusuf prays that Allah forgive his brothers. To me, this shows forgiveness offered.
+
+            12:97: the sons ask their father to seek forgiveness for them. To me, this shows that they admit a wrong.
+
+            12:98: he says he will ask his Lord. To me, this shows forgiveness sought from Allah.
+
+            Left out: other verses, and what each person felt.
+          criteria:
+            - "Every entry has a verse number and a true line."
+            - "Every link is marked as my own."
+            - "A line says what the map leaves out."
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate says one verse, 12:92, shows everything the surah says about forgiveness. What do you say?"
+          options:
+            - { id: more, text: "It is one entry; other verses, such as 12:97 and 98, add to it.", correct: true, feedback: "Yes. A theme is built from several references." }
+            - { id: yes, text: "Yes, one strong verse about forgiveness is enough to stand for a whole theme map of the surah.", feedback: "Other verses speak of it too, so one verse is not all." }
+            - { id: drop, text: "No, 12:92 should be left off a map about forgiveness.", feedback: "12:92 prays for forgiveness, so it belongs." }
+          unsure: "Which other verses did you read in the first part?"
+          hint: "Ask whether other verses also speak of forgiveness."
+          retry:
+            prompt: "Another says their map of hope needs only 12:87. What do you say?"
+            options:
+              - { id: add, text: "It fits, and 12:83 also belongs; give each its own number.", correct: true, feedback: "Yes. Each link has its own reference." }
+              - { id: only, text: "Yes, a single verse number settles a whole theme for good, so no other is needed.", feedback: "One verse can start a map but is not the whole of it." }
+              - { id: none, text: "No verse in the surah speaks about hope at all.", feedback: "12:87 tells the sons not to despair." }
+  product: "A one-page theme map with at least three referenced entries, labelled links and a note of what is left out."
+  self_check:
+    - "Each entry has a verse number."
+    - "My restatement adds nothing to the verse."
+    - "My links are marked as my own."
+    - "I wrote what the map leaves out."
+    - "I did not write Qur'an words from memory."
+  paper: "Use one page. Put the theme in a circle in the middle and draw one branch for each verse."
+checks:
+  a:
+    id: qr-g09.u8.ca
+    title: Check A
+    items:
+      - id: qr-g09.u8.ca.1
+        goal: qr-g09.u8.o29
+        kind: recall
+        rationale: "Recall of the sons' request, lesson 29."
+        type: choice
+        prompt: "After the father sees again, what do his sons ask him?"
+        options:
+          - { id: ask, text: "To ask forgiveness for their sins.", correct: true, feedback: "Yes. They also admit that they were sinful." }
+          - { id: gift, text: "To give them more grain for the journey.", feedback: "Verse 97 is about their sins, not food." }
+          - { id: stay, text: "To stay behind while they return to Egypt.", feedback: "No such request is in these verses." }
+        unsure: "Think about what they admit."
+        hint: "What had they done long ago?"
+      - id: qr-g09.u8.ca.2
+        goal: qr-g09.u8.o30
+        kind: meaning
+        rationale: "Meaning of the link between the dream and the meeting, lesson 30."
+        type: choice
+        prompt: "What does it mean that the meeting answers the dream?"
+        options:
+          - { id: true, text: "Yusuf says the meeting is his old dream made true.", correct: true, feedback: "Yes. Verse 100 has him say so." }
+          - { id: new, text: "Yusuf has a new dream that replaces the first one.", feedback: "No new dream is reported at the meeting." }
+          - { id: forgot, text: "Yusuf says he has forgotten what the dream was.", feedback: "He speaks of the dream plainly." }
+        unsure: "Recall what Yusuf says when he speaks to his father."
+        hint: "Does the later verse point back to the earlier one?"
+      - id: qr-g09.u8.ca.3
+        goal: qr-g09.u8.o31
+        kind: source
+        show: "q:12:87"
+        rationale: "Source use for a map entry, lesson 31."
+        type: choice
+        prompt: "Read the verse. Which entry for a map about hope is fair?"
+        options:
+          - { id: fair, text: "12:87: he tells his sons not to despair of the Spirit of Allah. To me, this is hope.", correct: true, feedback: "Yes. The verse is restated and the link is labelled." }
+          - { id: found, text: "12:87: he says Yusuf has been found. To me, this is hope.", feedback: "The verse sends them to find out; it does not say Yusuf is found." }
+          - { id: wait, text: "12:87: he tells his sons to stay home and wait. To me, this is hope.", feedback: "The verse tells them to go." }
+        unsure: "Compare each line with the English of the verse."
+        hint: "Which entry says nothing the verse does not say?"
+      - id: qr-g09.u8.ca.4
+        goal: qr-g09.u8.o32
+        kind: apply
+        rationale: "Application of lesson 32 to claims about verse 111."
+        type: sort
+        prompt: "A display has four lines about verse 111. Which does the verse support?"
+        categories:
+          - { id: yes, label: "Supported" }
+          - { id: no, label: "Not supported" }
+        items:
+          - { id: a, text: "Their history holds a lesson for people of understanding.", category: yes, feedback: "The verse says this." }
+          - { id: b, text: "It is a guidance and a mercy for believers.", category: yes, feedback: "The verse says this." }
+          - { id: c, text: "Every reader will meet the same troubles as Yusuf.", category: no, feedback: "The verse says nothing of the kind." }
+          - { id: d, text: "The story is made up to pass the time.", category: no, feedback: "The verse says it is no invented story." }
+        hint: "Point to the words of the verse that would carry each line."
+      - id: qr-g09.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A pupil reads one line of a long invented story: \"Lina was kind to the new girl.\" They say the whole story is about kindness. What is the fairest reply?"
+        options:
+          - { id: more, text: "One line supports one entry; check other parts before naming the theme.", correct: true, feedback: "Yes. A theme needs several places." }
+          - { id: agree, text: "One clear line is enough to decide what a whole story is about.", feedback: "The rest of the story could be about something else." }
+          - { id: deny, text: "The line cannot be about kindness in any way, because one line never shows anything at all.", feedback: "The line does show kindness; it is only one line." }
+        unsure: "How much of the story has the pupil used?"
+        hint: "Ask how many places the claim rests on."
+  b:
+    id: qr-g09.u8.cb
+    title: Check B
+    items:
+      - id: qr-g09.u8.cb.1
+        goal: qr-g09.u8.o30
+        kind: recall
+        rationale: "Recall of the closing prayer, lesson 30."
+        type: choice
+        prompt: "What does Yusuf ask in the prayer of verse 101?"
+        options:
+          - { id: die, text: "To die submissive to Allah and to be joined with the righteous.", correct: true, feedback: "Yes. Both requests close the prayer." }
+          - { id: rule, text: "To rule Egypt for a longer time than any king.", feedback: "He mentions power already given; he does not ask for more." }
+          - { id: punish, text: "To have his brothers punished for what they did.", feedback: "He has prayed for their forgiveness, not punishment." }
+        unsure: "The prayer looks toward the end of life."
+        hint: "What does he ask about how his life ends?"
+      - id: qr-g09.u8.cb.2
+        goal: qr-g09.u8.o32
+        kind: meaning
+        rationale: "Meaning of the last verse, lesson 32."
+        type: choice
+        prompt: "What does it mean that the history is \"no invented story\"?"
+        options:
+          - { id: real, text: "The verse says it is not a made-up tale.", correct: true, feedback: "Yes. The verse says so plainly." }
+          - { id: short, text: "The verse says it is too short to have details.", feedback: "The verse speaks of detailed explanation, not of shortness." }
+          - { id: fun, text: "The verse says it was told only to entertain.", feedback: "The verse names a lesson, guidance and mercy." }
+        unsure: "What is the opposite of invented?"
+        hint: "Think about what invented means."
+      - id: qr-g09.u8.cb.3
+        goal: qr-g09.u8.o29
+        kind: source
+        show: "q:12:98"
+        rationale: "Source use for the father's answer, lesson 29."
+        type: choice
+        prompt: "Read the verse. Which restatement keeps to it?"
+        options:
+          - { id: will, text: "He says he will ask his Lord to forgive them; He is the Forgiving, the Merciful.", correct: true, feedback: "Yes. It keeps \"will ask\" and both names." }
+          - { id: done, text: "He says that Allah has already forgiven all of them that same day, so no more asking is needed.", feedback: "The verse says he shall ask; it does not say it is done." }
+          - { id: cond, text: "He says he will ask only if they promise never to travel again.", feedback: "No condition like this is in the verse." }
+        unsure: "Look at the tense of the father's words."
+        hint: "Has the asking happened yet in this verse?"
+      - id: qr-g09.u8.cb.4
+        goal: qr-g09.u8.o31
+        kind: apply
+        rationale: "Application of lesson 31 to a draft map."
+        type: sort
+        prompt: "A draft map on patience has these entries. Which are ready and which need mending?"
+        categories:
+          - { id: ready, label: "Ready" }
+          - { id: mend, label: "Needs mending" }
+        items:
+          - { id: a, text: "12:18: his course is comely patience. To me, this is patience.", category: ready, feedback: "Place, true line and labelled link." }
+          - { id: b, text: "12:83: comely patience again. To me, it links with verse 18.", category: ready, feedback: "Place, true line and labelled link." }
+          - { id: c, text: "Patience is shown often in this surah.", category: mend, feedback: "Give the verse numbers and what each says." }
+          - { id: d, text: "12:18: he is patient and never feels sad.", category: mend, feedback: "Verse 18 says nothing about never being sad." }
+        hint: "Ask for each: place, true line, labelled link."
+      - id: qr-g09.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error, with a different source."
+        type: choice
+        prompt: "An invented club report has ten lines. One says, \"We planted a tree.\" A pupil's summary says, \"The club only plants trees.\" What would you do?"
+        options:
+          - { id: read, text: "Read the other lines and give a reference for each claim.", correct: true, feedback: "Yes. One line is one piece of evidence." }
+          - { id: keep, text: "Keep the summary, since the one line about planting a tree is true and was written by the club.", feedback: "A true line does not show that nothing else happened." }
+          - { id: drop, text: "Delete the line about the tree as unreliable.", feedback: "The line is fine; the word only goes too far." }
+        unsure: "Which word in the summary claims more than one line can show?"
+        hint: "Look at the word \"only\"."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,131 @@
+id: qr-g09.u8.l32
+unit: qr-g09.u8
+number: 32
+slug: what-the-story-is-for
+title: What the story is for
+question: What does the last verse say the story is for?
+outcome:
+  id: qr-g09.u8.o32
+  can: state what verse 111 says about the story and name a claim that goes beyond it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: invented, term: invented, plain: "made up" }
+  - { id: confirmation, term: confirmation, plain: "something that says an earlier thing is true" }
+sources: ["q:12:3", "q:12:111", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A claim on a poster
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A poster for a class display says, "The last verse of surah Yusuf tells us that our own lives will end exactly like his."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What should you do before you accept the poster's line?"
+        options:
+          - { id: read, text: "Read the verse and see whether it says that.", correct: true, feedback: "Yes. The verse itself settles what it says." }
+          - { id: trust, text: "Accept it, because it sounds hopeful and kind.", feedback: "A kind idea still needs to be in the verse before it is called the verse's." }
+          - { id: vote, text: "Ask classmates how many of them like the line.", feedback: "Liking a line does not show what a verse says." }
+        unsure: "Where would you find out what the verse says?"
+        hint: "Ask where the claim says it comes from."
+
+  - id: read
+    title: The opening and the close
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:3"
+        teach: |
+          Near the start, Allah tells Prophet Muhammad that He narrates to him the best of narratives in this Qur'an.
+      - type: source
+        ref: "q:12:111"
+        teach: |
+          The last verse says their history holds a lesson for people of understanding. It is no made-up story. It confirms what came before it, explains everything in detail, and is a guidance and a mercy for people who believe.
+      - type: gloss
+        term: invented
+      - type: gloss
+        term: confirmation
+      - type: text
+        text: |
+          Pickthall's English says "men of understanding". The school reads this as people who think with care. The verse does not list which lesson each person will draw.
+
+          Set verse 3 beside verse 111. Near the start the story is called the best of narratives, given in the Qur'an. At the end, the verse names what the history holds and does. The ending does not repeat the dream or the family meeting. It speaks about the telling itself.
+
+          Three habits help you stay with the verse. Use its own list: lesson, no invented story, confirmation, detailed explanation, guidance and mercy. Name who it says these are for. Do not add a promise about your own future.
+      - type: example
+        title: A worked example
+        setup: "Say what the verse says, then name the commentary."
+        moves:
+          - { label: Verse, text: "The history holds a lesson for people of understanding." }
+          - { label: Commentary, text: "Ibn Kathir explains that these are people with sound minds, and that \"confirmation\" means of books revealed earlier." }
+      - type: more
+        title: Everything, as the commentary reads it
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir explains \"a detailed explanation of everything\" as reaching matters such as what is allowed and forbidden, and acts of worship."
+      - type: more
+        title: A word in the verse
+        text: "The word {w:ibrah} means something to think about and learn from."
+
+  - id: try
+    title: Said or not said
+    minutes: 4
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: "Does verse 111 say this?"
+        categories:
+          - { id: yes, label: "The verse says it" }
+          - { id: no, label: "The verse does not say it" }
+        items:
+          - { id: a, text: "Their history holds a lesson for people of understanding.", category: yes, feedback: "These are the verse's own ideas." }
+          - { id: b, text: "It is not a made-up story.", category: yes, feedback: "The verse says so." }
+          - { id: c, text: "It is a guidance and a mercy for people who believe.", category: yes, feedback: "These words are near the end of the verse." }
+          - { id: d, text: "Every reader's life will follow the same events.", category: no, feedback: "Nothing in the verse promises that." }
+          - { id: e, text: "Each event in the story has just one lesson.", category: no, feedback: "The verse speaks of a lesson in their history and gives no count for each event." }
+        hint: "Point to the words in the verse that would carry each line."
+
+  - id: repair
+    title: Not one verse alone
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Verse 111 tells what the history is for. It does not replace the story. To speak of patience or forgiveness, go back to the verses that report them, and give their numbers.
+
+          When you present a claim, say which kind it is. It may be the verse's own words, your restatement, or a commentary that you name. Anything else is your own idea, and it should be called that.
+
+  - id: transfer
+    title: A new poster
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card says, \"Verse 111 says this story was told to amuse listeners.\" Which correction is best?"
+        options:
+          - { id: fair, text: "It says there is a lesson in their history, and guidance and mercy for believers.", correct: true, feedback: "Yes. It states what the verse names as its purpose." }
+          - { id: law, text: "It says the story was told only to give listeners a list of rules that they must copy exactly in their own lives.", feedback: "The verse speaks of lesson, confirmation, explanation, guidance and mercy, not only rules." }
+          - { id: none, text: "It gives no hint of what the story is for.", feedback: "The verse does give reasons." }
+        unsure: "Read verse 111 again and find its own words about purpose."
+        hint: "Which words in the verse tell you why it matters?"
+        retry:
+          prompt: "A new one. A card says, \"Verse 111 says the story was invented to teach.\" Which answer fits?"
+          options:
+            - { id: fair, text: "The verse says it is no invented story, and it holds a lesson.", correct: true, feedback: "Yes. Both parts match the verse." }
+            - { id: partly, text: "The verse says it was made up but still useful.", feedback: "The verse says the opposite about its being made up." }
+            - { id: skip, text: "The verse says nothing either way about whether the story is made up or not.", feedback: "It says plainly that it is no invented story." }
+
+recall:
+  - { id: qr-g09.u8.l32.r1, q: "What does verse 111 say about their history?", a: "It holds a lesson for people of understanding." }
+  - { id: qr-g09.u8.l32.r2, q: "Name one claim the verse does not make.", a: "For example, that every reader's life will follow the same events." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the reference 12:111. In your own words, write three short lines of what the verse says. Then write one claim someone might add that the verse does not make, and cross it out.

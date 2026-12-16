@@ -1,0 +1,130 @@
+id: qr-g09.u3.l11
+unit: qr-g09.u3
+number: 11
+slug: wisdom-and-knowledge
+title: Wisdom and knowledge
+question: What is given to Yusuf as he grows up?
+outcome:
+  id: qr-g09.u3.o11
+  can: name the two gifts in 12:22 and restate the line about those who do good without adding to it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: prime, term: prime, plain: "the time when a person has reached full strength and maturity" }
+  - { id: restatement, term: restatement, plain: "saying a meaning again in your own words" }
+sources: ["q:12:22", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Surah Yusuf has told how the Prophet Yusuf was sold and came to a house in Egypt. The next verse is short. It looks ahead to the time when he has grown up.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the verse to say was given to him when he grew up?
+        options:
+          - { id: mind, text: "Something for understanding.", correct: true, feedback: "Yes. The verse names wisdom and knowledge. Read it closely." }
+          - { id: wealth, text: "Money and land.", feedback: "A common idea of growing up well. See which gifts the verse names." }
+          - { id: family, text: "A way back to his family.", feedback: "A hope a reader may have. Check what this verse itself mentions." }
+        unsure: "Think about what a grown person might need to judge well."
+        hint: "Think about what an earlier verse said Allah would teach him."
+
+  - id: read
+    title: One short verse
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:22"
+        teach: |
+          Restated in the school's words: when he reached his prime, Allah gave him wisdom and knowledge, and in this way Allah rewards those who do good. "He" is the Prophet Yusuf, whom Pickthall calls Joseph in this surah.
+        applies: |
+          The verse gives no age in years. It does not say how long it was since he arrived, or what he did each day in between.
+      - type: gloss
+        term: prime
+      - type: gloss
+        term: restatement
+      - type: words
+        title: A word that opens the verse
+        entries: [walamma-22]
+      - type: text
+        text: |
+          The verse has three parts. First comes a time: when he reached his prime. Then come two gifts: wisdom and knowledge. Last comes a general line about those who do good. "We" in the verse is Allah speaking.
+      - type: text
+        text: |
+          The abridged English Ibn Kathir explains that the wisdom and knowledge here mean the prophethood that Allah sent him with for the people he lived among. It says that Yusuf used to do good in obedience to Allah. Say "Ibn Kathir explains" when you give these points, because the verse's own words are wisdom and knowledge.
+      - type: text
+        text: |
+          The last line reaches beyond one person: it speaks of the good. It does not say what reward each person gets, or when. A careful reader leaves those questions open.
+      - type: more
+        title: His prime
+        text: "The abridged English Ibn Kathir explains \"his prime\" as full manhood. It still gives no number of years."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"At eighteen, Yusuf was given knowledge.\""
+        moves:
+          - { label: Check the time, text: "The verse says \"his prime\". It gives no number." }
+          - { label: Check the gifts, text: "Two gifts are named, and wisdom is missing here." }
+          - { label: Repair, text: "\"When he reached his prime, he was given wisdom and knowledge (12:22).\"" }
+
+  - id: try
+    title: Verse or commentary?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: layers
+        evidence: guided
+        prompt: Is each statement in verse 12:22, explained by Ibn Kathir, or in neither?
+        categories:
+          - { id: verse, label: "In the verse" }
+          - { id: scholar, label: "Ibn Kathir explains it" }
+          - { id: neither, label: "Neither says it here" }
+        items:
+          - { id: a, text: "He was given wisdom and knowledge.", category: verse, feedback: "The verse names both." }
+          - { id: b, text: "These gifts mean prophethood.", category: scholar, feedback: "This is Ibn Kathir's explanation of the two words." }
+          - { id: c, text: "He was the cleverest child in the house.", category: neither, feedback: "Nothing shown here compares him with any child." }
+          - { id: d, text: "Allah rewards those who do good.", category: verse, feedback: "The verse closes with this, with Allah saying \"We\"." }
+        hint: "Look for the words themselves in the verse first, and only then ask what was explained."
+
+  - id: repair
+    title: Keep the line its own size
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "If I do good, I will be given the same gifts as Yusuf, and soon." The verse does not promise that. It tells what Allah gave the Prophet Yusuf and says that Allah rewards the good. Ibn Kathir reads the gifts as prophethood. Do not add a time or a particular prize.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A school booklet wants one sentence for 12:22. Which restatement neither adds nor drops anything?
+        options:
+          - { id: a, text: "When he reached his prime he received wisdom and knowledge; so Allah rewards the good.", correct: true, feedback: "Yes. The time, both gifts and the closing line are all there, with nothing extra." }
+          - { id: b, text: "When he reached his prime he received knowledge from Allah, and in this way Allah rewards those who do good.", feedback: "One of the two gifts has gone missing." }
+          - { id: c, text: "When he grew up he received wisdom and knowledge because he had studied hard.", feedback: "The verse does not mention studying, and the closing line has been lost." }
+        unsure: "Count the parts of the verse, then look for each one in the sentence."
+        hint: "Check the time, the gifts and the last line one by one."
+        retry:
+          prompt: "A second sentence is offered: \"Everyone who does one good deed is given wisdom at once.\" What is wrong with it?"
+          options:
+            - { id: a, text: "It adds \"everyone\", \"one deed\" and \"at once\", which the verse does not say.", correct: true, feedback: "Yes. The verse speaks of the good and fixes no such rule or time." }
+            - { id: b, text: "Nothing, since the verse mentions both wisdom and doing good, so the sentence only joins the two ideas together.", feedback: "Using the same words is not enough. Look at what the sentence now claims." }
+            - { id: c, text: "It is wrong to connect this verse with doing good at all.", feedback: "The verse itself ends with those who do good." }
+
+recall:
+  - { id: qr-g09.u3.l11.r1, q: "Which two gifts does 12:22 name, and when were they given?", a: "Wisdom and knowledge, when he reached his prime." }
+  - { id: qr-g09.u3.l11.r2, q: "How does Ibn Kathir explain the two gifts?", a: "As the prophethood that Allah sent him with for the people he lived among." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three short lines headed "When", "What was given" and "What the verse says about the good". Then add a fourth line in a box headed "Ibn Kathir explains". Keep it separate from the first three.

@@ -1,0 +1,127 @@
+id: qr-g09.u2.l7
+unit: qr-g09.u2
+number: 7
+slug: the-shirt-and-patience
+title: The shirt and the answer
+question: What does the father answer when they bring the shirt?
+outcome:
+  id: qr-g09.u2.o7
+  can: explain what the father means by beautiful patience from the verse, and label a commentary point
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: comely, term: comely, plain: "an old English word for fine or beautiful" }
+  - { id: beguiled, term: beguiled, plain: "tricked or led into something" }
+sources: ["q:12:15-18", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Evidence on a shirt
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil comes home with a torn bag and a long story. A parent listens, looks, and does not simply accept it. A thing that is shown can be real and still not prove the story told with it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The brothers bring Yusuf's shirt with blood on it. What might their father's answer do?
+        options:
+          - { id: doubt, text: "Question their story and speak of patience and Allah's help.", correct: true, feedback: "That is worth testing. Read verse 18." }
+          - { id: accept, text: "Accept their story as they tell it, comfort them and ask them nothing more.", feedback: "Look for the word \"Nay\" in verse 18." }
+          - { id: punish, text: "Announce at once a punishment for all of them.", feedback: "Verse 18 reports no punishment. Read what he does say." }
+        unsure: "Read verse 18 and listen for his first word."
+        hint: "Ask how a person answers a story he does not trust."
+
+  - id: read
+    title: Verses 15 to 18
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:12:15-18"
+        teach: |
+          The brothers lead Yusuf off and agree to put him in the depth of the pit, and Allah inspires him that he will one day tell them of this deed when they do not know him. In the evening they come weeping and say that a wolf ate him. They bring his shirt with false blood. Their father, the Prophet Yaqub, answers.
+      - type: gloss
+        term: comely
+      - type: gloss
+        term: beguiled
+      - type: text
+        text: |
+          Read his answer in three parts. First: their own minds have led them into something. Second: his course is "comely patience". Third: Allah is the one whose help is sought about what they describe. Pickthall's words "(My course is)" are in brackets, so he added them.
+
+          The school's word list gives "so patience" and "beautiful, fair, becoming" for two Arabic words here: {w:fasabrun} and {w:jamil}.
+
+          The verse does not spell out what makes patience beautiful. It sets patience beside seeking Allah's help. The abridged English Ibn Kathir explains that Yaqub meant he would hold firmly to patience over this plot until Allah relieved the distress with His help and compassion.
+      - type: more
+        title: A commentary on the inspiration
+        text: "For verse 15, the abridged English Ibn Kathir explains that Allah's message was to comfort Yusuf at a hard time: he would have a way out and would later remind his brothers of what they did."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil explains beautiful patience in one go. Split it."
+        moves:
+          - { label: In verse 18, text: "He speaks of comely patience and of seeking Allah's help." }
+          - { label: Ibn Kathir, text: "He explains it as holding firmly to patience until Allah relieves the distress." }
+          - { label: Not shown, text: "The verse does not say he felt no sadness." }
+
+  - id: try
+    title: Label the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: label
+        evidence: guided
+        prompt: Is each sentence a restatement of verse 18, a commentary point, or neither?
+        categories:
+          - { id: verse, label: "My restatement of verse 18" }
+          - { id: comm, label: "From Ibn Kathir" }
+          - { id: neither, label: "Neither shown here" }
+        items:
+          - { id: i1, text: "The blood on the shirt was false.", category: verse, feedback: "Verse 18 says they came with false blood on his shirt." }
+          - { id: i2, text: "He would hold to patience until Allah relieved the distress.", category: comm, feedback: "This is the abridged Ibn Kathir's explanation. The words \"until Allah relieved\" are not in the verse." }
+          - { id: i3, text: "Patience means he did not care what had happened.", category: neither, feedback: "Nothing shown here says this." }
+          - { id: i4, text: "Allah's help is sought about what they describe.", category: verse, feedback: "This restates the last part of verse 18." }
+        after: "Keep the label with the sentence, so a listener knows whose words they are."
+        hint: "Point to the words of verse 18 that carry the idea."
+
+  - id: repair
+    title: Patience is not silence about harm
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A careful reader does not turn "patience" into "say nothing". In verse 18 the father speaks, and he says what he thinks of their account.
+      - type: safety
+        title: If something is hurting you
+        text: "A verse about patience is never a reason to stay silent when someone is being hurt, is unsafe or is frightened. Tell a trusted adult. If grief or worry feels heavy, asking for help is a good step."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A card says, "Beautiful patience means he believed the story and did nothing." Which reply fits verse 18?
+        options:
+          - { id: a, text: "He did not accept the story; he spoke of patience and Allah's help.", correct: true, feedback: "Yes. His answer begins with \"Nay\" and then speaks of patience and help." }
+          - { id: b, text: "He believed their story, and speaking of patience was his way of accepting it as true.", feedback: "He says their minds have led them into something, so he does not accept their account." }
+          - { id: c, text: "He did not speak of Allah at all.", feedback: "Verse 18 says Allah is the one whose help is to be sought." }
+        unsure: "Read his first words and his last words in verse 18."
+        hint: "Ask what \"Nay\" does to what was just said."
+        retry:
+          prompt: "Another one. A pupil writes, \"Verse 18 says patience lasts until Allah relieves the distress.\" What is careful?"
+          options:
+            - { id: a, text: "Name Ibn Kathir: this wording comes from his explanation.", correct: true, feedback: "Yes. It is a commentary point, so it needs the name." }
+            - { id: b, text: "Keep it: every commentary sentence is part of the verse.", feedback: "A commentary explains the verse. It is not the verse." }
+            - { id: c, text: "Delete patience: verse 18 does not mention it.", feedback: "Verse 18 does mention comely patience." }
+
+recall:
+  - { id: qr-g09.u2.l7.r1, q: "What are the three parts of the father's answer in verse 18?", a: "Their minds have led them into something; his course is comely patience; Allah is the one whose help is sought about what they describe." }
+  - { id: qr-g09.u2.l7.r2, q: "What does the abridged English Ibn Kathir add about his patience?", a: "That he meant he would hold firmly to patience until Allah relieved the distress with His help and compassion." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, "Verse 18" and "Ibn Kathir". Under each, write one sentence about beautiful patience. Keep them apart.

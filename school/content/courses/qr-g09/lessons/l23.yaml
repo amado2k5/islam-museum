@@ -1,0 +1,124 @@
+id: qr-g09.u6.l23
+unit: qr-g09.u6
+number: 23
+slug: gates-and-trust
+title: Gates and trust
+question: How do advice about gates and trust in God go together?
+outcome:
+  id: qr-g09.u6.o23
+  can: keep both halves of verse 67 together, the advice about the gates and the trust in Allah
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: trust, term: trust in Allah, plain: "relying on Allah, knowing that the decision is His" }
+  - { id: precaution, term: precaution, plain: "a step taken in advance to guard against harm" }
+sources: ["q:12:67-68", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Plan or trust?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case: before a long walk, Bilal's aunt packs water and a map, and then says, "The rest is not in our hands." Bilal wonders: if it is not in our hands, why pack?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: As the brothers leave, their father speaks of the gates. What do you expect him to say?
+        options:
+          - { id: both, text: "A practical step, and words of trust in Allah.", correct: true, feedback: "Verse 67 holds both. Look for each half." }
+          - { id: plan, text: "Careful instructions about how to travel and enter, and nothing at all about Allah.", feedback: "Plans matter to him. Read how the verse goes on after the gates." }
+          - { id: none, text: "No instructions, only that Allah decides.", feedback: "He does say Allah decides. Look at how the verse begins." }
+        unsure: "Guess, then look for two things in one verse."
+        hint: "Ask whether someone can do both."
+
+  - id: read
+    title: Verse 67 in two halves
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: precaution
+      - type: gloss
+        term: trust
+      - type: text
+        text: |
+          The brothers are about to travel again. Their father speaks to them about how they are to go in when they arrive. Read verse 67 slowly. It is one speech, and it moves from what they should do to what is beyond anyone's doing.
+      - type: source
+        ref: "q:12:67-68"
+        teach_heading: What the verses report
+        teach: |
+          The father tells his sons not to enter by one gate but by different gates. In the same speech he says that he cannot help them at all against Allah, that the decision is Allah's alone, that he puts his trust in Him, and that all who trust should do the same. They enter as he told them. Verse 68 says this would not have helped them against Allah; it met a need in Jacob's soul. It also says he had knowledge because Allah had taught him, and that most people do not know.
+      - type: text
+        text: |
+          Verse 68 looks at what happened when they entered. It gives two facts side by side. The step met a need in the father's soul. It would not have helped against Allah. Neither fact cancels the other, and the verse does not call the step a mistake.
+      - type: words
+        title: Words for this lesson
+        entries: [tawakkaltu]
+      - type: text
+        text: |
+          The word for trust, *tawakkaltu*, is in the father's own mouth: he says what he himself does, then invites others to do the same.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"Trust means making no plan.\" Test it against verse 67."
+        moves:
+          - { label: Half one, text: "He gives a plan: enter by different gates." }
+          - { label: Half two, text: "He states trust: the decision rests with Allah, and in Him he trusts." }
+          - { label: Result, text: "Both are in one speech, so the claim does not fit this verse." }
+      - type: more
+        title: A commentary point
+        source: w:tafsir-ibn-kathir-abridged
+        text: |
+          The abridged English Ibn Kathir reports that several early commentators said the father feared the evil eye for his sons, and that he calls the step a precaution that cannot push back what Allah decides. The verse itself does not say why he chose different gates.
+
+  - id: try
+    title: Hold both
+    minutes: 4
+    blocks:
+      - type: sort
+        id: halves
+        evidence: guided
+        prompt: Sort each part of verse 67 into its half.
+        categories:
+          - { id: step, label: The practical step }
+          - { id: trust, label: Words of trust }
+        items:
+          - { id: a, text: "Not to go in by one gate.", category: step, feedback: "This is what they are to do." }
+          - { id: b, text: "The decision rests with Allah only.", category: trust, feedback: "This says who decides." }
+          - { id: c, text: "Go in by different gates.", category: step, feedback: "This is the second part of the instruction." }
+          - { id: d, text: "In Him do I put my trust.", category: trust, feedback: "This is his own trust, stated openly." }
+        hint: "Ask: is this something to do, or something about Allah?"
+      - type: text
+        text: |
+          Be careful with what you borrow from this verse. It shows one father's words to his sons in one situation. It does not tell you which plan to choose in your own life; for that, talk with people you trust.
+
+  - id: apply
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented pupil says, \"If I trust Allah, I need not study for a test.\" Which reply follows the pattern of verse 67?"
+        options:
+          - { id: a, text: "Verse 67 joins a step with trust; neither replaces the other.", correct: true, feedback: "Yes. The verse shows both. It says nothing about tests, and you have only borrowed the pattern." }
+          - { id: b, text: "Study hard, because a good enough plan is what decides the result of anything you do.", feedback: "That drops the second half: the decision rests with Allah." }
+          - { id: c, text: "Do not study, because nothing helps against Allah.", feedback: "The father said those words and still told his sons what to do." }
+        unsure: "Look at what the father does as well as what he says."
+        hint: "Ask whether one half cancels the other."
+        retry:
+          prompt: "Another pupil says, \"My careful plan cannot fail.\" Which reply follows verse 67?"
+          options:
+            - { id: a, text: "Plan, and remember the decision rests with Allah.", correct: true, feedback: "Yes. You keep the step and the trust together." }
+            - { id: b, text: "Stop planning, since plans can fail.", feedback: "The father still planned." }
+            - { id: c, text: "If a plan is careful enough and every step is followed, it cannot fail.", feedback: "He says he cannot avail his sons at all against Allah." }
+
+recall:
+  - { id: qr-g09.u6.l23.r1, q: "What two things does the father say or do in verse 67?", a: "He tells them to enter by different gates, and he says the decision rests with Allah, in whom he trusts." }
+  - { id: qr-g09.u6.l23.r2, q: "What does verse 68 say about the father's knowledge?", a: "He had knowledge because Allah had taught him, though most people do not know." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. On one side write the step the father gives. On the other write what he says about Allah. Across the fold, write one sentence joining them, and the reference 12:67.

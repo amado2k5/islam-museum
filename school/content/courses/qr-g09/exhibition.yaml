@@ -1,0 +1,68 @@
+id: qr-g09.exhibition
+title: One theme, mapped with references
+minutes: 60
+intro: |
+  This is the last piece of the course. You make a theme map of one theme in surah Yusuf: patience, trust, hope or forgiveness. It has at least five verse references, a translation and your restatement kept apart, one labelled commentary point and a note of what the map leaves out.
+
+  You work alone, on paper. Nothing is collected or uploaded. This page cannot check a recitation, and nobody qualified has checked what the course says about tafsir.
+steps:
+  - title: Choose your cards.
+    text: "Pick one theme card, one tool card and one case card. Open the verses on their lesson pages or in the print pack. About 5 minutes."
+  - title: Collect references.
+    text: "Write at least five verse numbers that belong to your theme. Beside each, note who speaks or acts, and one line on why it belongs. Do not write Qur'an words from memory. About 20 minutes."
+  - title: Keep the layers apart.
+    text: "For one verse, copy a few words of Pickthall's English exactly and label them translation. Under them write your own restatement and label it restatement. About 10 minutes."
+  - title: Add one commentary point.
+    text: "Take one point from a lesson that reports the abridged English Ibn Kathir. Name it and keep it in its own box. About 5 minutes."
+  - title: Say what is left out.
+    text: "Write what your map does not show, such as verses not studied or things the passage does not say. Then try your case card. About 10 minutes."
+  - title: Compare and revise.
+    text: "Read the two models and the checklist, check each reference again, rewrite one line and keep the map somewhere of your own. About 10 minutes."
+cards:
+  sources:
+    - { id: src-patience, label: "Patience", ref: "q:12:83-84", prompt: "Start here. Then look at 12:18, 12:86 and 12:90. Which name patience, and which show sorrow?" }
+    - { id: src-trust, label: "Trust in God", ref: "q:12:67", prompt: "Start here. Then look at 12:18, 12:64, 12:66 and 12:86. What is planned, and what is left to Allah?" }
+    - { id: src-hope, label: "Hope", ref: "q:12:87", prompt: "Start here. Then look at 12:18, 12:83, 12:86 and 12:96. Which words look ahead?" }
+    - { id: src-forgive, label: "Forgiveness", ref: "q:12:92", prompt: "Start here. Then look at 12:91, 12:97, 12:98 and 12:100. Who admits, who asks and who answers?" }
+  places:
+    - { id: tool-strips, label: "Paper strips", prompt: "One strip for each reference, which you can move into order.", caution: "Order on your table shows your thinking. It does not prove a link." }
+    - { id: tool-columns, label: "Two columns", prompt: "A sheet with translation on one side and restatement on the other.", caution: "Columns keep layers apart. They do not show that a restatement is faithful." }
+    - { id: tool-arrows, label: "Lines between boxes", prompt: "Boxes joined by lines, each line with a short reason.", caution: "A line is your claim. Give its reference and its reason." }
+  cases:
+    - { id: case-felt, label: "The added feeling", prompt: "An invented classmate's map says that each brother felt afraid in verse 12:15. Read the verse. What would you change?" }
+    - { id: case-noref, label: "No reference", prompt: "An invented map says the father never lost hope, and gives no verse. What does it need?" }
+    - { id: case-mixed, label: "Mixed layers", prompt: "An invented poster puts a commentary point inside quotation marks as if it were verse 12:92. How would you repair it?" }
+    - { id: case-one, label: "One verse for everything", prompt: "An invented note says verse 12:18 alone shows the whole surah's teaching. What can one verse show?" }
+example:
+  theme: "How does the surah speak of forgiveness after a wrong?"
+  source: "12:92. Label: Yusuf answers that there is no fear this day, asks that Allah may forgive them and calls Him the Most Merciful."
+  place: "Two columns. Label: Pickthall's words on one side, my restatement on the other."
+  case: "Mixed layers. Label: I take the commentary out of the quotation marks, name it and put it in its own box."
+  link: "12:91 has the admission, 12:92 the answer, 12:97 the request to their father and 12:98 his promise. 12:100 speaks of Satan making strife between the brothers."
+models:
+  - level: clear
+    label: "Theme: forgiveness. 12:91 the brothers admit they were sinful. 12:92 Yusuf answers without blame and asks Allah to forgive them. 12:97 they ask their father to seek forgiveness. 12:98 he says he will. 12:100 Yusuf speaks of the strife. Translation: 'Have no fear this day!' Restatement: you need not be afraid today. Commentary (abridged English Ibn Kathir): Yusuf will not blame them or remind them of their error after today. Left out: verses 12:23-35 and 50-53."
+    comment: "Clear. Five references, layers kept apart and the commentary named. To make it strong, give a reason for each link."
+  - level: strong
+    label: "Forgiveness. 12:91: admission, so there is something to forgive. 12:92: answer and prayer. 12:97: the same brothers ask their father, so asking follows admitting. 12:98: a promise to ask his Lord. 12:100: the strife is named at the reunion. Translation: 'Have no fear this day!' Restatement: today you have nothing to fear. Ibn Kathir (abridged English): no blame or reminder after today. Left out: what each brother felt, and verses not studied. I changed 'all forgot' to 'the passage does not say'."
+    comment: "Strong. Each link has its reason, the limits are stated and one line was corrected."
+rubric:
+  - criterion: References
+    look: "My map has fewer than five, or some entries have none."
+    clear: "My map has five or more references that I checked."
+    strong: "My map also gives a reason for each link."
+  - criterion: Layers
+    look: "My translation, restatement and commentary are mixed."
+    clear: "My translation and restatement are labelled and apart."
+    strong: "My commentary point is also named and boxed."
+  - criterion: Faithfulness
+    look: "My lines add feelings or events the verses do not give."
+    clear: "My lines keep to what the verses say."
+    strong: "I also write where the passage does not say."
+  - criterion: Limits
+    look: "My map sounds complete."
+    clear: "My map says one thing it leaves out."
+    strong: "My map says what is left out and what I could not check."
+paper: "Print this page, or copy one card from each list by hand. Put the theme in the middle of a sheet, the references around it and three boxes below: translation, restatement, commentary. On the back, write what is left out and how your case card should be repaired."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

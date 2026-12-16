@@ -1,0 +1,130 @@
+id: qr-g09.u5.l19
+unit: qr-g09.u5
+number: 19
+slug: seven-years-and-seven
+title: Seven years and seven
+question: What plan does Yusuf give?
+outcome:
+  id: qr-g09.u5.o19
+  can: order the three stages of Yusuf's answer and say what each stage asks or foretells
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: in-the-ear, term: in the ear, plain: "with the grains still on the head of the stalk, not separated" }
+  - { id: devour, term: devour, plain: "to eat up greedily or completely" }
+  - { id: plenteous, term: plenteous, plain: "more than enough" }
+sources: ["q:12:47", "q:12:48", "q:12:49", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: More than a meaning
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The man sent from the king asks Yusuf to explain the dream of cows and ears of grain. Yusuf answers him. Think first about what a useful answer might hold when the matter concerns a whole land.
+
+          Verses 47 to 49 are short, but they cover many years. Each verse opens a new stage. If you keep the three stages apart, you will not mix what people are asked to do with what is going to happen.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect Yusuf's answer to contain?
+        options:
+          - { id: plan, text: "What is coming and also what to do.", correct: true, feedback: "Yes. Watch for both as you read." }
+          - { id: meaning, text: "Only the meaning of each picture in turn.", feedback: "Read on: his words include instructions." }
+          - { id: request, text: "A request to be freed before he says anything.", feedback: "Verse 47 begins with the answer itself." }
+        unsure: "Read verse 47 and see how he begins."
+        hint: "Ask what people would need to know if hard times were coming."
+
+  - id: read
+    title: Read the three stages
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:47"
+        teach: |
+          First stage. Yusuf says that they will sow seven years as usual. What they reap they are to leave in the ear, all except a little that they eat.
+      - type: source
+        ref: "q:12:48"
+        teach: |
+          Second stage. Then seven hard years will come. They will devour what has been prepared for them, except a little of what has been stored.
+      - type: source
+        ref: "q:12:49"
+        teach: |
+          Third stage. After that will come a year when the people have plentiful crops and when they will press. Pickthall adds "(wine and oil)" in brackets to say what is pressed. The verse speaks of one year here, not seven.
+      - type: text
+        text: |
+          Two of the stages have an exception that is easy to lose. In verse 47 a little of the harvest is eaten straight away. In verse 48 a little of the stored food is left at the end. When you retell the plan, keep both of these, because without them the plan sounds stricter than the verses are.
+      - type: gloss
+        term: in-the-ear
+      - type: gloss
+        term: devour
+      - type: gloss
+        term: plenteous
+      - type: words
+        title: A small word that moves time on
+        entries: [thumma-48]
+      - type: example
+        title: A worked example
+        setup: "A pupil asks, \"Which verse tells the people what to do with the grain?\""
+        moves:
+          - { label: Find the instruction, text: "Verse 47 says to leave it in the ear, except a little to eat." }
+          - { label: Compare, text: "Verse 48 tells what will happen in the hard years." }
+          - { label: Answer, text: "Verse 47 gives the instruction." }
+      - type: more
+        title: What a commentary adds
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          The abridged English Ibn Kathir explains that the cows stand for years, since cattle work the land that produces the crops. It says that leaving the grain in the ear helps keep it in good condition. It also points out that Yusuf explained the dream without blaming the man for forgetting and without asking to be released first.
+      - type: safety
+        title: If food is a worry
+        text: |
+          Stories of hard years can feel close if food is short at home or a friend goes hungry. You do not have to manage that alone. Tell a trusted adult.
+
+  - id: try
+    title: Put the years in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: years
+        evidence: guided
+        prompt: Put the parts of Yusuf's answer in order.
+        items:
+          - { id: sow, text: "Sow for seven years, as usual." }
+          - { id: keep, text: "Leave the harvest in the ear, except a little to eat." }
+          - { id: hard, text: "Seven hard years use up what was prepared, except a little." }
+          - { id: rain, text: "A year of plentiful crops and pressing." }
+        orders: [[sow, keep, hard, rain]]
+        why: "Verse 47 gives the sowing and storing, verse 48 the hard years, and verse 49 the year that follows."
+        hint: "Each new stage begins with its own verse."
+
+  - id: transfer
+    title: Check a retelling
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A poster retells the plan. Which line matches verses 47 and 48?
+        options:
+          - { id: match, text: "Keep most of the harvest in the ear while eating a little, then live through seven hard years on what was set aside.", correct: true, feedback: "Yes. It keeps both the small eating now and the stored food later." }
+          - { id: none, text: "Eat nothing at all from the harvest for seven years, so that every single grain is stored and ready for the seven hard years to come.", feedback: "Verse 47 allows a little to be eaten." }
+          - { id: allgone, text: "Store the harvest, and by the end of the hard years every last grain that was stored will be gone.", feedback: "Verse 48 says that a little of what was stored is left." }
+        unsure: "Find the words \"save a little\" in each of verses 47 and 48."
+        hint: "Both verses have an exception. Check that the line keeps it."
+        retry:
+          prompt: "Another poster says, \"After the hard years comes a second set of seven good years.\" What does verse 49 say?"
+          options:
+            - { id: one, text: "It speaks of a year of plentiful crops and pressing, not of seven.", correct: true, feedback: "Yes. The verse says a year." }
+            - { id: seven, text: "The poster is right: seven more years follow, like the first seven.", feedback: "Count again: verse 49 says \"a year\"." }
+            - { id: none, text: "It says nothing about anything good after the hard years.", feedback: "Verse 49 speaks of plentiful crops." }
+
+recall:
+  - { id: qr-g09.u5.l19.r1, q: "What are the people to do with what they reap in the first seven years?", a: "Leave it in the ear, except a little that they eat." }
+  - { id: qr-g09.u5.l19.r2, q: "What comes after the seven hard years?", a: "A year when the people have plentiful crops and when they press." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes joined by arrows. Label them with verses 47, 48 and 49. In each, write what the people do or what will happen, and copy the small exception where the verse gives one.

@@ -1,0 +1,142 @@
+id: qr-g09.u2.l8
+unit: qr-g09.u2
+number: 8
+slug: small-words-that-move
+title: Words that move the story
+question: Which small words move the story on?
+outcome:
+  id: qr-g09.u2.o8
+  can: use "so when" and "and they came" to follow the story from scene to scene, and say what is skipped
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: transition, term: transition, plain: "a move from one scene or moment to the next" }
+  - { id: inspire, term: inspired, plain: "Pickthall's word here for Allah giving a message to Yusuf" }
+sources: ["q:12:15-18"]
+
+steps:
+  - id: open
+    title: Joining the moments
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil writes a diary: "When the bus came, we got on. And then we arrived." The small words join moments. They also jump over things, such as the whole journey.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A story verse begins "Then, when". What is it likely to do?
+        options:
+          - { id: link, text: "Set a moment, then tell what happened at it.", correct: true, feedback: "That is worth testing on verse 15." }
+          - { id: end, text: "Close the whole story.", feedback: "Think of how you use \"when\": something usually follows." }
+          - { id: list, text: "Give a list of people's names.", feedback: "\"When\" is about time. Look at verse 15 to see what it joins." }
+        unsure: "Say a sentence of your own that begins with \"when\". What comes next?"
+        hint: "Ask what a sentence with \"when\" still needs to be complete."
+
+  - id: read
+    title: Verses 15 and 16
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:12:15-18"
+        teach: |
+          Verse 15 opens with a moment: when they led him off and agreed to put him in the depth of the pit. Then comes what happens at that moment: Allah inspires him that he will tell them of this deed when they do not know him. Verse 16 moves on: they come weeping to their father in the evening. Verse 17 gives their words, and verse 18 their shirt and his answer.
+      - type: gloss
+        term: transition
+      - type: gloss
+        term: inspire
+      - type: words
+        title: Two words to watch
+        entries: [falamma-15, wajau-16]
+      - type: text
+        text: |
+          The first word of verse 15 is {w:falamma-15}, which Pickthall turns into "Then, when". The first word of verse 16 is {w:wajau-16}, "And they came". In Pickthall's English, verse 18 also opens with "And they came".
+
+          Look at the shape of verse 15. The first part sets the moment. The second part says what happened then. The verse reports that they agreed about the pit. It does not go on to describe the act itself.
+
+          Each new opening is a place to ask what changed: who is there, and when. From verse 15 to verse 16 the story reaches the evening and their father. The verses do not tell what happened in the hours between.
+      - type: verse
+        ref: "q:12:18"
+        marks:
+          - { words: [1], label: "The opening that brings them back into the scene with the shirt." }
+      - type: example
+        title: A worked example
+        setup: "Follow the move into verse 16."
+        moves:
+          - { label: Opening words, text: "And they came." }
+          - { label: New scene, text: "Their father, in the evening." }
+          - { label: Skipped, text: "The way home. The verse does not say what was said on it." }
+      - type: figure
+        asset: qr-g09-u2-scenes
+
+  - id: try
+    title: Put the moments in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: moments
+        evidence: guided
+        prompt: Put these moments from verses 15 to 18 in order.
+        items:
+          - { id: m1, text: "They lead him off and agree about the pit." }
+          - { id: m2, text: "They come weeping in the evening." }
+          - { id: m3, text: "They say a wolf ate him." }
+          - { id: m4, text: "Their father answers that their minds have led them into something." }
+        orders: [[m1, m2, m3, m4]]
+        why: "Verse 15 comes first, then the coming in verse 16, their words in verse 17 and the answer in verse 18."
+        hint: "Use the opening words of each verse as signposts."
+
+  - id: repair
+    title: A gap is not a guess
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A reader may want to fill a gap with a guess about whispers or plans on the road. The verses say they came weeping. They do not say why they wept, or what each one felt. Mark the gap as "not told here".
+      - type: text
+        text: |
+          Words such as "so when" help you follow the order. They do not tell you how long anything took. To retell a passage, keep its order, name each new scene and leave the gaps open.
+      - type: selfcheck
+        id: gaps
+        prompt: Check your reading of the move from verse 15 to verse 16.
+        criteria:
+          - "I named the new time: evening."
+          - "I named who they came to: their father."
+          - "I added nothing about the journey."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A retelling says, "They argued all the way home, then came weeping." What should a careful reader change?
+        options:
+          - { id: a, text: "Remove the argument on the way, as verses 15 and 16 do not tell it.", correct: true, feedback: "Yes. The verses move from the agreement and the inspiration to their coming in the evening." }
+          - { id: b, text: "Remove the weeping, as neither verse 15 nor verse 16 says anything about tears or weeping.", feedback: "Verse 16 says they came weeping." }
+          - { id: c, text: "Change \"came\" to \"stayed away\".", feedback: "Verse 16 says they came to their father." }
+        reason:
+          prompt: Which opening takes the story to the father?
+          options:
+            - { id: came, text: "\"And they came\" in verse 16.", correct: true, feedback: "Yes. It starts the scene with their father." }
+            - { id: when, text: "\"Then, when\" in verse 15.", feedback: "That opens the scene where they led him off." }
+            - { id: said, text: "\"He said\" in verse 18.", feedback: "By then they are already with their father." }
+        unsure: "Compare the retelling with verses 15 and 16, line by line."
+        hint: "Ask which part of the sentence you cannot point to in a verse."
+        retry:
+          prompt: "Another one. An invented report says, \"When the bell rang, we left. And we came to the library.\" Which is right?"
+          options:
+            - { id: a, text: "The walk to the library is not described.", correct: true, feedback: "Yes. The sentences jump from leaving to arriving." }
+            - { id: b, text: "The walk was short, because the words are few.", feedback: "Few words do not tell how long something took." }
+            - { id: c, text: "Nobody walked, because walking is not named.", feedback: "Not naming something is not the same as saying it did not happen." }
+
+recall:
+  - { id: qr-g09.u2.l8.r1, q: "What happens at the moment set up by \"Then, when\" in verse 15?", a: "Allah inspires Yusuf that he will tell the brothers of this deed when they do not know him." }
+  - { id: qr-g09.u2.l8.r2, q: "What do the words \"And they came\" in verse 16 move the story to?", a: "Their father, in the evening, with the brothers weeping." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with four points for verses 15, 16, 17 and 18. Under each point write the opening words. Between points write "not told here" where a gap is.

@@ -1,0 +1,212 @@
+id: qr-g09.u6
+number: 6
+slug: unit-6
+title: The brothers return
+question: Where do trust and planning stand side by side?
+intro: |
+  The brothers come to Egypt for food and do not know the man they meet. You follow who knows what, a promise asked by their father, his advice about the gates beside his trust in Allah, and the episode of the cup. You keep what the verses say apart from what a commentary adds.
+lessons: [qr-g09.u6.l21, qr-g09.u6.l22, qr-g09.u6.l23, qr-g09.u6.l24]
+likely_error: "Trust means no planning."
+repair: "In verse 67 the father gives advice and states his trust in Allah in one speech. Keep both halves, and add nothing the verse does not say."
+summary_points:
+  - "At the first visit, Yusuf knows his brothers and they do not know him."
+  - "The father asks for a solemn undertaking in the name of Allah before the brother may go, with an exception if they are surrounded."
+  - "Verse 67 holds a practical step and trust in Allah together."
+  - "The cup in the saddlebag leads to the younger brother being kept, and the eldest brother stays behind."
+key_visual: qr-g09-u6-four-scenes
+handout:
+  title: Who knows what
+  task: |
+    Make a table with four rows: the first visit (12:58-61), the goods and the pledge (12:62-66), the gates (12:67-68) and the cup (12:69-82). Make two columns: what someone knows, and what someone is not told. Fill each cell with your own restatement and a verse number. Write "the passage does not say" where it is silent.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g09.u6.inv
+  title: The who-knows-what table
+  minutes: 30
+  brief: "Make a table of four scenes that shows who knows what and what stays hidden, each cell with a verse number. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: first
+      title: The first two scenes
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:12:58-66"
+          teach: |
+            Scene 1 is the first visit (12:58-61). Scene 2 is the goods and the pledge (12:62-66). As you read, mark who speaks and who is not told.
+        - type: choice
+          id: hidden
+          evidence: guided
+          prompt: In scene 2, when do the brothers find that the goods are back?
+          options:
+            - { id: open, text: "When they open their belongings.", correct: true, feedback: "Yes. Verse 65 says so. Before that the verses report that they spoke to their father." }
+            - { id: place, text: "When the young men put them in the saddlebags.", feedback: "Verse 62 reports the placing, not that the brothers saw it." }
+            - { id: promise, text: "After they give their undertaking.", feedback: "Verse 65 comes before the undertaking in verse 66." }
+          unsure: "Look for the verb about opening."
+          hint: "Ask which verse reports them discovering something."
+    - id: last
+      title: The other two scenes
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:12:67-69"
+          teach: |
+            Scene 3 is the gates (12:67-68). Verse 69 opens scene 4: note what the younger brother is told here.
+        - type: source
+          ref: "q:12:70-82"
+          teach: |
+            Scene 4 goes on to the cup and the eldest brother (12:70-82). Note what the brothers are not told.
+    - id: table
+      title: Fill the table
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: table
+          prompt: "Fill your table: four rows, the columns 'knows' and 'is not told', a verse number in each cell. Then write two sentences about trust and planning from verse 67."
+          model: |
+            First visit: Yusuf knows them; they do not know him (58). Goods: Yusuf knows they are returned (62); the brothers find out on opening (65). Gates: the father states advice and trust (67); the verses give no reason for different gates. Cup: the younger brother is told who Yusuf is (69); the other brothers are not told here. Trust and planning: he gives a step and says the decision is Allah's (67).
+          criteria:
+            - "Four rows, each with a verse number."
+            - "Nothing is claimed that the verses do not report."
+            - "The sentences keep both halves of verse 67."
+  product: "A table of four scenes showing who knows what, with references, and two sentences on verse 67."
+  self_check:
+    - "Each cell has a verse number."
+    - "I wrote 'the passage does not say' where it is silent."
+    - "I did not say what anyone felt unless the verse says it."
+    - "I kept advice and trust together."
+  paper: "Rule a sheet into four rows and two columns. Fill it by hand and write your two sentences underneath."
+checks:
+  a:
+    id: qr-g09.u6.ca
+    title: Check A
+    items:
+      - id: qr-g09.u6.ca.1
+        goal: qr-g09.u6.o21
+        kind: recall
+        rationale: "Recall of who knew whom, lesson 21."
+        type: choice
+        prompt: At the first visit, what do the verses say?
+        options:
+          - { id: yusuf, text: "Yusuf knew them; they did not know him.", correct: true, feedback: "Yes. This is verse 58." }
+          - { id: they, text: "The brothers knew him; he did not know them.", feedback: "The two sides are the other way round in verse 58." }
+          - { id: both, text: "They knew each other when they came in.", feedback: "Verse 58 says the brothers did not know him." }
+        unsure: "Think of the two statements in verse 58."
+        hint: "Ask which side is said to know."
+      - id: qr-g09.u6.ca.2
+        goal: qr-g09.u6.o23
+        kind: meaning
+        rationale: "Meaning of the two halves, lesson 23."
+        type: choice
+        prompt: What does the father mean when he says he cannot avail them against Allah?
+        options:
+          - { id: limit, text: "His help cannot override what Allah decides.", correct: true, feedback: "Yes. He goes on to say the decision rests with Allah." }
+          - { id: useless, text: "Giving his sons any advice about the journey has no point at all.", feedback: "He has just given advice, so he does not treat it as pointless." }
+          - { id: stay, text: "His sons should not travel to Egypt at all.", feedback: "He is sending them on the journey." }
+        unsure: "Read the words that follow."
+        hint: "Ask who decides, according to his next words."
+      - id: qr-g09.u6.ca.3
+        goal: qr-g09.u6.o22
+        kind: source
+        show: "q:12:66"
+        rationale: "Reading the condition, lesson 22."
+        type: choice
+        prompt: With verse 66 shown, what excuses the brothers from bringing him back?
+        options:
+          - { id: surr, text: "Being surrounded.", correct: true, feedback: "Yes. The verse names this exception." }
+          - { id: food, text: "Finding no food on the way.", feedback: "The verse names no exception about food." }
+          - { id: mind, text: "Changing their minds in Egypt.", feedback: "That would break the undertaking; the verse gives no such exception." }
+        unsure: "Look for the word that begins the exception."
+        hint: "Find the words after 'unless'."
+      - id: qr-g09.u6.ca.4
+        goal: qr-g09.u6.o24
+        kind: apply
+        rationale: "Applying the order of the cup episode, lesson 24."
+        type: order
+        prompt: A pupil retells the episode. Put the parts in the order the verses give them.
+        items:
+          - { id: a, text: The cup is placed in the saddlebag. }
+          - { id: b, text: The crier calls out to the riders. }
+          - { id: c, text: The cup is found in the bag. }
+          - { id: d, text: The brothers ask for one of them to be taken instead. }
+        orders: [[a, b, c, d]]
+        why: "It is placed, then called for, then found, and only then do the brothers plead."
+        hint: "Which part cannot happen before the cup is found?"
+      - id: qr-g09.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: trust and planning."
+        type: choice
+        prompt: "An invented family says, \"We will lock the door and trust Allah.\" A classmate says these two cannot go together. What fits verse 67?"
+        options:
+          - { id: both, text: "A step and trust can be in one speech, as in verse 67.", correct: true, feedback: "Yes. You use the pattern without adding a ruling." }
+          - { id: lock, text: "Locking the door shows that they do not really trust Allah at all.", feedback: "The father planned and stated trust together." }
+          - { id: trust, text: "Trust means they should leave the door open.", feedback: "He did not stop his advice because he trusted Allah." }
+        unsure: "What did the father do as well as say?"
+        hint: "Ask whether verse 67 has one half or two."
+  b:
+    id: qr-g09.u6.cb
+    title: Check B
+    items:
+      - id: qr-g09.u6.cb.1
+        goal: qr-g09.u6.o22
+        kind: recall
+        rationale: "Recall of the returned goods, lesson 22."
+        type: choice
+        prompt: What did the brothers find in their belongings?
+        options:
+          - { id: goods, text: "Their own merchandise, returned.", correct: true, feedback: "Yes. Verse 65 reports it." }
+          - { id: cup, text: "The king's drinking cup.", feedback: "The cup belongs to a later scene." }
+          - { id: extra, text: "An extra camel load of food.", feedback: "They speak of getting that next time; it is not what they find." }
+        unsure: "Which scene comes before the second journey?"
+        hint: "Think of what Yusuf told his young men to put back."
+      - id: qr-g09.u6.cb.2
+        goal: qr-g09.u6.o24
+        kind: meaning
+        rationale: "Meaning of the eldest brother's words, lesson 24."
+        type: choice
+        prompt: When the eldest says he will not go forth until his father gives leave or Allah judges for him, what is he saying?
+        options:
+          - { id: stay, text: "He will stay until leave or a judgement comes.", correct: true, feedback: "Yes. Either of the two would let him go." }
+          - { id: never, text: "He will never go home, whatever happens.", feedback: "He names two things that would change it." }
+          - { id: fight, text: "He will fight to take the boy away.", feedback: "Nothing about fighting is said." }
+        unsure: "Count the things he names after 'until'."
+        hint: "Ask what could end his waiting."
+      - id: qr-g09.u6.cb.3
+        goal: qr-g09.u6.o23
+        kind: source
+        show: "q:12:68"
+        rationale: "Reading verse 68 carefully, lesson 23."
+        type: choice
+        prompt: With verse 68 shown, which statement does it support?
+        options:
+          - { id: need, text: "The step met a need in his soul, without overriding Allah.", correct: true, feedback: "Yes. The verse says both." }
+          - { id: saved, text: "The different gates saved them from what Allah decided.", feedback: "The verse says it would not have availed them against Allah." }
+          - { id: waste, text: "The father's advice showed that he knew nothing.", feedback: "The verse says he had knowledge because Allah had taught him." }
+        unsure: "Read what the verse says about his knowledge and about Allah."
+        hint: "Check each option against a line of the verse."
+      - id: qr-g09.u6.cb.4
+        goal: qr-g09.u6.o21
+        kind: apply
+        rationale: "Applying 'who knows what' to a new note, lesson 21."
+        type: choice
+        prompt: "An invented note: \"Lina waved to the new neighbour by name. The neighbour asked who she was.\" Which summary fits?"
+        options:
+          - { id: one, text: "Lina knows the neighbour; the neighbour asks who she is.", correct: true, feedback: "Yes. You keep the two sides apart." }
+          - { id: same, text: "Each of the two already knows exactly who the other one is and where the other lives.", feedback: "The neighbour asks who Lina is." }
+          - { id: cross, text: "Lina has no idea who the neighbour might be.", feedback: "She used the neighbour's name." }
+        unsure: "Who used a name, and who asked a question?"
+        hint: "Ask what each person shows."
+      - id: qr-g09.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error in a new setting."
+        type: choice
+        prompt: "An invented gardener waters the seedlings and says, \"Growth is not in my power.\" Which comment follows the pattern of verse 67?"
+        options:
+          - { id: both, text: "Doing a task and leaving the result to Allah can go together.", correct: true, feedback: "Yes. The father did both." }
+          - { id: stop, text: "If growth is not in his power, then watering is pointless and he should stop doing it.", feedback: "The father said a similar limit and still gave advice." }
+          - { id: sure, text: "Careful watering guarantees that the seedlings will grow.", feedback: "The pattern does not promise a result." }
+        unsure: "Keep the act and the outcome apart."
+        hint: "Ask what the person does and what the person leaves."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

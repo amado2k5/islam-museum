@@ -1,0 +1,127 @@
+id: qr-g09.u6.l21
+unit: qr-g09.u6
+number: 21
+slug: who-knows-whom
+title: Known and not known
+question: Who recognises whom?
+outcome:
+  id: qr-g09.u6.o21
+  can: say who knows what at the brothers' first visit, using only what the verses report
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: recognise, term: recognise, plain: "to know who someone is when you see them" }
+  - { id: provision, term: provision, plain: "food and supplies for a journey or a household" }
+sources: ["q:12:58-61", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Two sides of one meeting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Imagine that Samira meets a man at a fair. He knows her name and asks after her garden. She cannot place him at all. One meeting, but two very different views of it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The brothers of the Prophet Yusuf come before him after many events. What do you expect the verses to say?
+        options:
+          - { id: one, text: "He knows them, but they do not know him.", correct: true, feedback: "Verse 58 says so. Keep your guess, then read the words." }
+          - { id: both, text: "Each side knows the other at once.", feedback: "That is a fair guess about family. Read verse 58 and see what it says about each side." }
+          - { id: none, text: "Neither side knows the other yet.", feedback: "A reasonable guess, since time has passed. Read verse 58 to check each side." }
+        unsure: "Guess, then watch for two separate statements: one about him and one about them."
+        hint: "Ask what each side might still remember."
+
+  - id: read
+    title: The first visit
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: recognise
+      - type: gloss
+        term: provision
+      - type: text
+        text: |
+          Pickthall's English writes *Joseph* for the Prophet Yusuf, and *Jacob* for his father, the Prophet Yaqub. They are the same people.
+
+          Read verses 58 to 61 and ask two questions at each line: who is speaking, and what does that person know?
+      - type: text
+        text: |
+          Some words will help. *Recognise* means to know who someone is when you see them. A *brother from your father* means a brother the visitors share with their father, whom Yusuf asks them to bring.
+      - type: figure
+        asset: qr-g09-u6-four-scenes
+      - type: source
+        ref: "q:12:58-61"
+        teach_heading: What the verses report
+        teach: |
+          The brothers come in. He knows them and they do not know him. When he has supplied them, he asks them to bring a brother of theirs from their father. He points out that he gives full measure and is a good host. Without that brother, he says, there will be no measure for them and they shall not come near. They say they will try to win him from his father.
+      - type: text
+        text: |
+          Notice the two halves of verse 58. One half is about Yusuf: he knew them. The other half is about the brothers: they did not know him. A reader who keeps only one half loses the point of the scene.
+
+          Then comes a request with a reason and a warning. The reason is what he has shown them: full measure and good hosting. The warning is what happens if they return without that brother. Their answer is short. They say they will try to win him from their father, and that they will surely do it.
+      - type: example
+        title: A worked example
+        setup: "Question: does the passage say how Yusuf knows about the other brother?"
+        moves:
+          - { label: Look, text: "Verse 59 shows him asking for a brother from their father." }
+          - { label: Limit, text: "These four verses do not report how he came to speak of that brother." }
+          - { label: Say it, text: "I can write: he asks for him; these verses do not tell how." }
+      - type: more
+        title: A commentary point
+        source: w:tafsir-ibn-kathir-abridged
+        text: |
+          The abridged English Ibn Kathir explains that Yusuf knew his brothers as soon as he saw them, while they did not know him because he was young when they got rid of him, and they could not have imagined finding him in such a position. That explanation comes from the commentary. Verse 58 itself states only who knew whom.
+
+  - id: try
+    title: Who knows what
+    minutes: 5
+    blocks:
+      - type: sort
+        id: knows
+        evidence: guided
+        prompt: After verses 58 to 61, sort each statement.
+        categories:
+          - { id: told, label: "The verses say it" }
+          - { id: not, label: "Not said in these verses" }
+        items:
+          - { id: a, text: "Yusuf knows who the visitors are.", category: told, feedback: "Verse 58 says he knew them." }
+          - { id: b, text: "The brothers know who he is.", category: not, feedback: "Verse 58 says the opposite: they knew him not. So this is not stated." }
+          - { id: c, text: "They say they will try to bring the other brother.", category: told, feedback: "Verse 61 has them say they will try." }
+          - { id: d, text: "They feel afraid of him.", category: not, feedback: "No feeling of theirs is named in these verses." }
+        hint: "Point to a line for each statement. No line, no claim."
+      - type: text
+        text: |
+          Keep this habit for the rest of the story: for each fact, ask who has it. A thing known to one person may still be hidden from another in the same room.
+
+  - id: apply
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented account: \"Ms Haddad greeted her old pupil by name. The pupil looked puzzled.\" Which note says no more than this?"
+        options:
+          - { id: a, text: "She knows the pupil; the pupil's knowing is not stated.", correct: true, feedback: "Yes. A puzzled look is reported, but the account does not say what the pupil knows." }
+          - { id: b, text: "She knows the pupil well, but the pupil has completely forgotten who she is.", feedback: "Forgetting is added. The account reports only a puzzled look." }
+          - { id: c, text: "The two of them are strangers to each other.", feedback: "She greets the pupil by name, so this goes against the account." }
+        unsure: "Keep each side apart: what is shown about her, and what about the pupil?"
+        hint: "Ask which words report knowledge and which report only a look."
+        retry:
+          prompt: "Another one: \"Omar asked the baker for his brother.\" The account says nothing else. Which note fits?"
+          options:
+            - { id: a, text: "Omar asked; we are not told how the baker knows him.", correct: true, feedback: "Yes. You report the request and name the gap." }
+            - { id: b, text: "The baker has known Omar's brother for years and sees him often.", feedback: "Nothing about the past is reported." }
+            - { id: c, text: "Omar is angry that his brother is not there.", feedback: "No feeling is reported." }
+
+recall:
+  - { id: qr-g09.u6.l21.r1, q: "What does verse 58 say about who knew whom?", a: "Yusuf knew his brothers, but they did not know him." }
+  - { id: qr-g09.u6.l21.r2, q: "What does Yusuf ask for before they may have more provision?", a: "That they bring a brother of theirs from their father; without him there will be no measure for them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Yusuf knows" and "The brothers know". Write what verses 58 to 61 report in each. Under the columns, write one thing the verses do not tell.

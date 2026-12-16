@@ -1,0 +1,106 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: qr-g09.bridge.layers
+    title: Three layers
+    minutes: 2
+    idea: |
+      A *translation* gives the verse in another language. Here it is Pickthall's English. A *restatement* says the meaning again in your own words. A *commentary* is a scholar's explanation, which may add things the verse does not say.
+
+      Keep them apart and say which one you are giving.
+    question:
+      id: layers
+      prompt: "A note says: The abridged English Ibn Kathir explains that the father meant to hold to patience until Allah relieved the distress. Which layer is this?"
+      options:
+        - id: commentary
+          text: "A commentary point."
+          correct: true
+          feedback: "Yes. It names the commentary and reports its explanation."
+        - id: translation
+          text: "A translation of the verse."
+          feedback: "A translation gives the verse itself in English. This line tells you who is explaining."
+        - id: restatement
+          text: "The note writer's restatement of the verse."
+          feedback: "The writer is not putting the verse in new words. The line reports what a named commentary says."
+      unsure: "Whose explanation does the line say it is?"
+      hint: "Look for a name at the start of the line."
+    example: |
+      Verse 12:18 in Pickthall's English is the translation. "The father answers that he will be patient and that help is to be sought from Allah" is a restatement of part of it.
+    used_in: "Every unit, and most of all unit 1."
+  - id: qr-g09.bridge.reference
+    title: Give the reference
+    minutes: 2
+    idea: |
+      A place in the Qur'an is written with two numbers: first the surah, then the verse. 12:18 is verse 18 of surah 12, Yusuf. 12:83-84 means verses 83 to 84.
+
+      A theme map needs a reference for every entry, so that a reader can check it.
+    question:
+      id: reference
+      prompt: "Your map says that the father spoke of patience twice. What lets a reader check this?"
+      options:
+        - id: both
+          text: "The references 12:18 and 12:83."
+          correct: true
+          feedback: "Yes. A reader can open both verses and see the words."
+        - id: surah
+          text: "The name of the surah, Yusuf."
+          feedback: "The surah is long. A reader would still not know which verses you mean."
+        - id: sure
+          text: "A line saying that you remember it well."
+          feedback: "Memory can be right, but a reader cannot check it from that."
+      unsure: "What would you need in order to find the two places yourself?"
+      hint: "Think of the two numbers."
+    example: |
+      "Patience: 12:18, 12:83." Each number leads to a verse you can read.
+    used_in: "Units 1, 3, 5 and 8."
+  - id: qr-g09.bridge.turns
+    title: Small words that move the story
+    minutes: 2
+    idea: |
+      Stories move with small words. In the Arabic of this surah, {w:falamma-15} opens some new moments, and {w:wajau-16} brings people onto the scene.
+
+      In English, look for words such as "when", "then" and "and they came". They show order. They do not always say how much time has passed.
+    question:
+      id: turns
+      prompt: "A verse begins with a word for so when. What can you safely say?"
+      options:
+        - id: order
+          text: "The story moves on to a next moment."
+          correct: true
+          feedback: "Yes. The word links what follows to what went before."
+        - id: day
+          text: "Exactly one day has passed."
+          feedback: "The word gives an order of events. It does not count days."
+        - id: end
+          text: "The story has reached its last scene."
+          feedback: "The same word can open many scenes, not only the last."
+      unsure: "Does the word count time, or join one moment to the next?"
+      hint: "Ask what the word tells you, and what it does not."
+    example: |
+      Verse 12:15 begins with the word for so when, as the brothers lead Yusuf away.
+    used_in: "Units 2 and 3, and wherever a new scene begins."
+  - id: qr-g09.bridge.unsaid
+    title: What is not said
+    minutes: 2
+    idea: |
+      A passage may tell what people said and did and leave out their ages, the days between events or what each one felt. You may write "the passage does not say".
+
+      That is a finding, not a gap in your work. Do not fill it with a guess.
+    question:
+      id: unsaid
+      prompt: "Verse 12:19 says a caravan came and its water drawer let down his pail. You are asked how long Yusuf had been in the well. What do you write?"
+      options:
+        - id: unsaid
+          text: "This verse does not say."
+          correct: true
+          feedback: "Yes. It tells of the caravan and the pail, and gives no length of time."
+        - id: short
+          text: "Only an hour or so."
+          feedback: "That is a guess. No part of the verse gives an hour."
+        - id: long
+          text: "Many days, since caravans are slow."
+          feedback: "This brings in an idea from outside. The verse gives no number of days."
+      unsure: "Is there any word in the description that counts time?"
+      hint: "Ask what the verse gives, not what seems likely."
+    example: |
+      "A caravan came. The passage, as described here, does not say from where."
+    used_in: "Units 2, 3 and 5."

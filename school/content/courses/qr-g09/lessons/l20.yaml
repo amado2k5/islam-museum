@@ -1,0 +1,133 @@
+id: qr-g09.u5.l20
+unit: qr-g09.u5
+number: 20
+slug: set-over-the-storehouses
+title: Set over the storehouses
+question: What does Yusuf ask for, and why does he say he can do it?
+outcome:
+  id: qr-g09.u5.o20
+  can: state Yusuf's request to the king and the two qualities he names, keeping his words apart from the verses that follow
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: storehouses, term: storehouses, plain: "buildings where food and goods are kept" }
+  - { id: custodian, term: custodian, plain: "a person who keeps something safe and looks after it" }
+  - { id: established, term: established, plain: "given a secure place or position" }
+sources: ["q:12:54", "q:12:55", "q:12:56-57", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Called to the king
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          This course does not study the verses between 49 and 54. In verse 54 the king asks for Yusuf to be brought to him. After they have talked, the king speaks of the standing Yusuf now has.
+
+          Notice the order. First there is an offer of a place close to the king. Then Yusuf names a particular task. After that the Qur'an adds its own comment on what had happened.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: After hearing of seven hard years ahead, what might Yusuf ask the king for?
+        options:
+          - { id: stores, text: "A charge over the food stores.", correct: true, feedback: "Yes. Read verse 55 and notice the reason he gives." }
+          - { id: gold, text: "Gold and a large house.", feedback: "Verse 55 names something else. Read it." }
+          - { id: home, text: "A safe journey back to his family.", feedback: "Read verse 55: he asks about a task in the land." }
+        unsure: "Think about what needs care when hard years are expected."
+        hint: "Connect the request with the plan of verses 47 to 49."
+
+  - id: read
+    title: Read the request
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:12:54"
+        teach: |
+          The king asks for Yusuf to be brought so that he may attach him to himself. After talking with him he says that Yusuf is today, with them, established and trusted.
+      - type: words
+        title: The one who speaks first
+        entries: [al-malik]
+      - type: verse
+        ref: "q:12:55"
+        marks:
+          - { words: [7], label: "hafizun: one who guards well" }
+          - { words: [8], label: "'alimun: one who has knowledge" }
+        teach: |
+          Yusuf asks to be set over the storehouses of the land, and says he is a skilled custodian. The two marked words name two qualities: guarding and knowing. One is about keeping what is in his care safe. The other is about understanding the work.
+      - type: source
+        ref: "q:12:56-57"
+        teach: |
+          Verse 56 says that in this way Allah gave Yusuf power in the land, where he pleased. Allah's mercy reaches whom He wills, and He does not let the reward of those who do good be lost. Verse 57 adds that the reward of the Hereafter is better for those who believe and keep from evil.
+        applies: |
+          Verses 56 and 57 are not Yusuf speaking. They are the Qur'an's own comment, in which "We" refers to Allah. This matters when you answer a question about what Yusuf said: stop at the end of his words.
+      - type: text
+        text: |
+          The request fits the plan in verses 47 to 49. Food kept for hard years has to be looked after, and someone has to know how. This link is our reading of the two passages together. The verse itself states only the request and the two qualities.
+      - type: gloss
+        term: storehouses
+      - type: gloss
+        term: custodian
+      - type: gloss
+        term: established
+      - type: example
+        title: A worked example
+        setup: "A pupil writes, \"Yusuf asked for a job because he wanted power.\""
+        moves:
+          - { label: Read the request, text: "Verse 55 asks to be set over the storehouses." }
+          - { label: Read the reason, text: "He says he guards well and knows." }
+          - { label: Repair, text: "Write the request and those two qualities. Leave out a motive the verse does not state." }
+      - type: more
+        title: What a commentary adds
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          The abridged English Ibn Kathir explains that Yusuf described his abilities because they were not known and there was a need. It says that he wished to share out the harvest in the wisest and most helpful way, and that the king accepted his offer.
+
+  - id: try
+    title: Who says what
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Who is speaking in each line?
+        categories:
+          - { id: king, label: The king }
+          - { id: yusuf, label: Yusuf }
+          - { id: comment, label: "The Qur'an's comment" }
+        items:
+          - { id: bring, text: "Bring him to me.", category: king, feedback: "Verse 54 gives this to the king." }
+          - { id: trusted, text: "You are today established and trusted with us.", category: king, feedback: "The king says this after talking with Yusuf. This is a restatement." }
+          - { id: stores, text: "Put me in charge of the storehouses.", category: yusuf, feedback: "Verse 55. This is a restatement of his request." }
+          - { id: reward, text: "The reward of the good is not lost.", category: comment, feedback: "Verse 56, where \"We\" speaks." }
+        hint: "Check who begins each verse, and watch for \"We\"."
+
+  - id: transfer
+    title: Check a retelling
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil retells verse 55. Which retelling keeps what Yusuf asks and why?
+        options:
+          - { id: keep, text: "Put me over the land's stores, for I can guard them and I have knowledge.", correct: true, feedback: "Yes. It gives the request and both qualities." }
+          - { id: half, text: "Put me over the land's stores, for I am very clever.", feedback: "One quality is lost: he also speaks of guarding." }
+          - { id: crown, text: "Make me ruler over all the people of the land, for I can guard it well and I have knowledge.", feedback: "The request is about the storehouses, not about being ruler." }
+        unsure: "Name the thing he asks to be set over, then the two qualities."
+        hint: "Check the place and count the qualities."
+        retry:
+          prompt: "Another pupil says, \"Verse 56 has Yusuf say that he has earned his power.\" What do you say?"
+          options:
+            - { id: allah, text: "Verse 56 speaks of Allah giving him power; it is not Yusuf speaking.", correct: true, feedback: "Yes. \"We\" in the verse refers to Allah." }
+            - { id: agree, text: "Yes, verse 56 is Yusuf's answer to the king, continuing from verse 55.", feedback: "Read the start of verse 56. The voice says \"We\" gave power to Yusuf." }
+            - { id: king, text: "No, the king says in verse 56 that he has earned it.", feedback: "The king does not speak in verse 56." }
+
+recall:
+  - { id: qr-g09.u5.l20.r1, q: "What does Yusuf ask the king for?", a: "To be set over the storehouses of the land." }
+  - { id: qr-g09.u5.l20.r2, q: "Which two qualities does he name?", a: "That he guards well and that he knows, which Pickthall gives together as a skilled custodian." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three rows: "Request", "Quality one", "Quality two". Fill them from verse 55 in your own words. Under them write one line from verse 56 and label it as the Qur'an's comment, not Yusuf's words.

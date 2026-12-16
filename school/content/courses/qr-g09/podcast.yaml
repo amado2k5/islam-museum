@@ -1,0 +1,154 @@
+# The companion episode for Qur'an 9. A script only: no audio exists, and the page says so.
+id: qr-g09.podcast
+episode: QR-G09-EN-01
+course_edition: "2026.12-ai.1"
+title: "Follow the story of Yusuf: what is said, and what is not"
+language: en
+target_minutes: 9
+question: What does the story say, and what does it leave unsaid?
+summary: |
+  In about nine minutes, two voices walk through selected passages of surah Yusuf: how to keep translation, restatement and commentary apart, how the story moves, and how to trace patience, trust, hope and forgiveness with references. You are asked to pause and answer. Nothing here is a recitation.
+key_ideas:
+  - Keep the verse, your restatement and a named commentary apart.
+  - Where the passage does not say, say so.
+  - A theme map needs a reference for every link.
+pause_questions:
+  - Which layer is this, the translation, a restatement or a commentary?
+  - What does the passage not say here?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Qur'an meaning: Pickthall, 1930. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. No recitation. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: qr-g09.podcast.c1
+    start: "0:00"
+    title: Three layers
+    action: Say which layer a line belongs to.
+    lessons: [qr-g09.u1.l1, qr-g09.u1.l3]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Qur'an 9, Follow the story of Yusuf. It lasts about nine minutes. The course teaches from within mainstream Sunni Islam. It gives no rulings, it has no recitation, and it cannot check yours. Nobody qualified has checked what it says about commentary.
+      - who: guide
+        quote: "q:12:3"
+      - who: guide
+        text: That was Pickthall's English, a translation. If I say that the verse speaks of the best of stories, told through this Qur'an, that is my restatement. If I report what a scholar explains, that is a commentary, and I name it.
+      - who: learner
+        text: Why does it matter? They all sound like explaining.
+      - who: guide
+        text: Because a reader needs to know whose words they are. Pause. When I said the verse speaks of the best of stories, which layer was that?
+      - who: learner
+        text: Your restatement.
+      - who: guide
+        text: Yes. Keep that habit for the whole journey, and give the verse number every time, so that a reader can check you.
+  - id: qr-g09.podcast.c2
+    start: "1:20"
+    title: The dream, the well and the shirt
+    action: Say what the father answers, adding nothing.
+    lessons: [qr-g09.u2.l5, qr-g09.u2.l7]
+    lines:
+      - who: guide
+        text: The story opens with the Prophet Yusuf telling his father, the Prophet Yaqub, a dream of eleven planets, the sun and the moon bowing to him. Pickthall writes Joseph and Jacob for the two. The father tells him not to tell his brothers, in case they plot against him. Later the brothers plan, take him out and place him in a pit. Then they come back to their father.
+      - who: guide
+        quote: "q:12:18"
+      - who: learner
+        text: Comely patience. What is that?
+      - who: guide
+        text: Comely means fine or beautiful. The abridged English Ibn Kathir explains that the father meant he would firmly keep patience until Allah relieved the distress. That is the commentary. The verse itself also says that Allah is the one whose help is to be sought.
+      - who: learner
+        text: And what did each brother feel?
+      - who: guide
+        text: Pause. What would you write? The verses give their words and deeds. Where a feeling is not told, write that the passage does not say. And if someone hurts you or leaves you out, tell a trusted adult.
+  - id: qr-g09.podcast.c3
+    start: "2:50"
+    title: Egypt and the prison
+    action: Order the events and name one gap.
+    lessons: [qr-g09.u3.l9, qr-g09.u4.l15]
+    lines:
+      - who: guide
+        text: A caravan comes, its water drawer lets down his pail and finds a youth. Pickthall says they sold him for a low price. A man of Egypt takes him in, and when he reaches his prime, he is given wisdom and knowledge.
+      - who: learner
+        text: How old was he then?
+      - who: guide
+        text: The verse says his prime and gives no number. Next, the surah tells of a false charge against Yusuf in the household and of his being put in prison. The course does not study those verses. In prison two young men ask him about their dreams. Before he answers, he speaks of the faith of his forefathers, and asks them a question.
+      - who: guide
+        quote: "q:12:39"
+      - who: guide
+        text: Pause. Say in your own words what he asks, and keep it apart from his answer about the dreams, which comes later.
+  - id: qr-g09.podcast.c4
+    start: "4:10"
+    title: A dream and a store
+    action: Order the years.
+    lessons: [qr-g09.u5.l19, qr-g09.u5.l20]
+    lines:
+      - who: guide
+        text: The king dreams of seven fat cows eaten by seven lean ones, and of green and dry ears of corn. His chiefs call them jumbled dreams. The man who was freed remembers, and goes to Yusuf.
+      - who: learner
+        text: And Yusuf explains?
+      - who: guide
+        text: He gives a plan. Sow seven years and leave most of the harvest in the ear. Then come seven hard years that eat what was stored, except a little. After that comes a year of plenty. Later he asks to be set over the storehouses.
+      - who: guide
+        quote: "q:12:55"
+      - who: guide
+        text: Pause. Name the two things he says about himself. Then ask what numbers the verses do not give.
+  - id: qr-g09.podcast.c5
+    start: "5:30"
+    title: Advice and trust
+    action: Hold both halves of verse 67.
+    lessons: [qr-g09.u6.l23]
+    lines:
+      - who: guide
+        text: The brothers come to Egypt. Yusuf knows them and they do not know him. When their father lets the youngest go, he gives advice.
+      - who: guide
+        quote: "q:12:67"
+      - who: learner
+        text: If the decision is with Allah, why give any advice?
+      - who: guide
+        text: The verse has both. He tells them to go in by different gates, and he says that he puts his trust in Allah. So the passage does not set planning against trust. Pause. Write one line for each half, with the reference.
+  - id: qr-g09.podcast.c6
+    start: "6:40"
+    title: Grief, hope and forgiveness
+    action: Trace one theme through three verses.
+    lessons: [qr-g09.u7.l26, qr-g09.u7.l28]
+    lines:
+      - who: guide
+        text: When a second loss comes, the father speaks of comely patience again. He also grieves deeply, and his eyes turn white with sorrow. So patience here does not mean feeling nothing. Then he sends his sons to search.
+      - who: guide
+        quote: "q:12:87"
+      - who: learner
+        text: And when the brothers learn who Yusuf is?
+      - who: guide
+        text: They admit that they were sinful. Listen to his answer.
+      - who: guide
+        quote: "q:12:92"
+      - who: guide
+        text: The abridged English Ibn Kathir explains that he would not blame them or remind them of their error after that day. If you are carrying a heavy sorrow, do not carry it alone. Tell a trusted adult.
+  - id: qr-g09.podcast.c7
+    start: "7:55"
+    title: The reunion and your map
+    action: Name five references for one theme.
+    lessons: [qr-g09.u8.l30, qr-g09.u8.l31]
+    lines:
+      - who: guide
+        text: The father and family come to Egypt, and Yusuf says that this is the meaning of his dream of long ago. Read verse 4 beside verse 100. Then he prays, asking to die submitting to Allah and to be joined with the righteous.
+      - who: learner
+        text: So the end answers the beginning.
+      - who: guide
+        text: Yes, and you can show how with references. For your final map, choose patience, trust, hope or forgiveness. Give at least five verses, keep translation and restatement apart, add one named commentary point and say what you left out.
+      - who: guide
+        text: Pause. Which theme will you choose, and which verse comes first? Thank you for listening.
+pronunciation:
+  - { term: "Yusuf", say: "YOO-suf" }
+  - { term: "Yaqub", say: "yaa-KOOB" }
+  - { term: "surah", say: "SOO-rah" }
+  - { term: "Ibn Kathir", say: "IB-n ka-THEER" }
+prohibited:
+  - No voice recites the Qur'an or imitates recitation; the English meaning is read as a reading.
+  - No voice plays any prophet or any other person of the story.
+  - No rulings, no verdict between commentators and no dream interpretation for the listener.
+sources: ["q:12:3", "q:12:18", "q:12:39", "q:12:55", "q:12:67", "q:12:87", "q:12:92", "w:tafsir-ibn-kathir-abridged"]
+disclosure: This script was written by an AI (Claude) and has not been reviewed by a teacher, a scholar or a reciter. No recording exists. Any voices, when recorded, will be disclosed.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
