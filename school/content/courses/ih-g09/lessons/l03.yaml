@@ -1,0 +1,131 @@
+id: ih-g09.u1.l3
+unit: ih-g09.u1
+number: 3
+slug: converting-a-year
+title: About 1067
+question: How do you turn one year into another without pretending?
+outcome:
+  id: ih-g09.u1.o3
+  can: mark a converted year as approximate and say which year the source itself gave
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: given, term: given date, plain: "the date as the source itself states it" }
+  - { id: converted, term: converted date, plain: "a date worked out from the given one, in another calendar" }
+  - { id: approx, term: approximate, plain: "close, but not claimed to be exact" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A neat swap
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented study group has a list of AH years. Omar offers to "just change them all" into CE years and write them as plain facts.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might be lost if he does this?
+        options:
+          - { id: lost, text: Which number the source really gave., correct: true, feedback: "Yes. After a silent swap, a reader cannot tell the given year from the worked-out one." }
+          - { id: order, text: The order of the events., feedback: "Converted years usually keep events in order. The bigger loss is about where each number came from." }
+          - { id: names, text: The names of the people involved., feedback: "Changing a number does not remove names. Think about the date itself." }
+        unsure: "Which number would a reader find if they opened the source?"
+        hint: "Ask what a reader could no longer check."
+  - id: read
+    title: Why a swap is not exact
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The Hijri (AH) calendar follows the moon, so its year is shorter than a CE year, and the two do not start on the same day. One year of either calendar usually touches two years of the other.
+
+          So a year alone, with no month or day, may not settle which single year it matches in the other calendar. The method of conversion and the calendar used (Julian or Gregorian for CE) matter too.
+
+          So keep two things apart. The *given date* is what the source states. The *converted date* is our calculation, or the museum's. Mark it as *approximate* with a word such as "about", unless the day and month are known well enough to convert exactly.
+
+          For the Nizamiyya, al-Suyuti's year is 459 AH; the record gives about 1067 CE, marked converted. Write: "459 AH (about 1067 CE, converted)".
+      - type: gloss
+        term: given
+      - type: gloss
+        term: converted
+      - type: gloss
+        term: approx
+      - type: example
+        title: "A worked example: Manzikert"
+        setup: "The museum's record takes 463 AH for the battle of Manzikert from al-Suyuti."
+        moves:
+          - { label: Given, text: "463 AH, a year only." }
+          - { label: Converted, text: "About 1071 CE; the record marks it as converted and approximate." }
+          - { label: Written out, text: "\"463 AH (about 1071 CE, converted).\"" }
+      - type: more
+        title: The swap can go the other way
+        source: "w:museum-records"
+        text: |
+          For Ibn Battuta's setting out on pilgrimage, the record's given year is 1325 CE, from the Encyclopaedia Britannica. Its 725 AH is the converted year. So "converted" does not always mean CE.
+  - id: try
+    title: Given or converted?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: "In each museum record below, is the year in the card given by the source or converted?"
+        categories:
+          - { id: given, label: Given by the source }
+          - { id: conv, label: Converted }
+        items:
+          - { id: i1, text: "Tughril Beg enters Baghdad: 447 AH, from al-Salabi's account.", category: given, feedback: "This is the year the account states." }
+          - { id: i2, text: "Tughril Beg enters Baghdad: 1055 CE, which the record marks as derived from 447.", category: conv, feedback: "Derived means worked out." }
+          - { id: i3, text: "Ibn Battuta sets out: 1325 CE, from Britannica.", category: given, feedback: "Here the source states the CE year." }
+          - { id: i4, text: "Ibn Battuta sets out: 725 AH, converted from the CE year.", category: conv, feedback: "The record says this AH year is derived." }
+        hint: "Ask which calendar the named source used, not which calendar you know best."
+  - id: repair
+    title: A precise-looking fake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Converting only a year can never give a safe day. If a source says "463 AH", writing a day in 1071 adds detail the source never had.
+      - type: choice
+        id: fake
+        evidence: guided
+        prompt: A source gives only the year 447 AH. Which entry is honest?
+        options:
+          - { id: year, text: "447 AH (about 1055 CE, converted).", correct: true, feedback: "Yes. It keeps the given year and shows the calculation as approximate." }
+          - { id: day, text: "447 AH, on 1 January 1055 CE.", feedback: "No day was given. This invents one." }
+          - { id: only, text: "1055 CE, with no other note.", feedback: "The given year and the fact of conversion have both disappeared." }
+        unsure: "Which entry says nothing more than the source and an honest calculation?"
+        hint: "Check each entry for detail the source did not give."
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The museum's record on Iltutmish says he took Multan in 625 AH and gives 1228 CE, citing the Encyclopaedia of Islam. The museum marks the conversion as derived.
+      - type: choice
+        id: multan
+        evidence: independent
+        prompt: A pupil writes "Iltutmish took Multan in 1228, the exact year in every calendar." What is the best correction?
+        options:
+          - { id: mark, text: "\"625 AH (about 1228 CE, converted).\"", correct: true, feedback: "Yes. It shows the AH year and marks the CE year as worked out." }
+          - { id: drop, text: "\"Iltutmish took Multan in his reign.\"", feedback: "Dropping the date loses information the record does give." }
+          - { id: swap, text: "\"1228 AH (about 625 CE, converted).\"", feedback: "This puts the two numbers in the wrong calendars." }
+        unsure: "Which year does the record link to AH, and which to CE?"
+        hint: "Keep both numbers with their labels and show which was worked out."
+        retry:
+          prompt: "A pupil writes: \"Al-Suyuti says the Nizamiyya was finished in 1067 CE.\" What is the best correction?"
+          options:
+            - { id: mark, text: "He gives 459 AH; about 1067 CE is the conversion.", correct: true, feedback: "Yes. It puts each number with the one who produced it." }
+            - { id: keep, text: "Keep it, since 459 AH and 1067 CE are equal.", feedback: "The years match only approximately, and the source used AH." }
+            - { id: none, text: "Say that nothing at all is known about its date.", feedback: "The record gives a year. Say it with its calendar." }
+recall:
+  - { id: ih-g09.u1.l3.r1, q: "Why can one CE year not always be turned into one AH year?", a: "AH years are shorter and start on different days, so one CE year usually touches two AH years." }
+  - { id: ih-g09.u1.l3.r2, q: "How do you write a converted year honestly?", a: "Keep the given year with its calendar and add the other as approximate and converted, for example 459 AH (about 1067 CE, converted)." }
+paper:
+  title: Without a screen
+  text: |
+    Copy these and rewrite each honestly: "Manzikert, 1071." (the source gave 463 AH) and "Ibn Battuta set out in 725." (the given year was 1325 CE). Show which year was given and which converted.

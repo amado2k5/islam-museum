@@ -1,0 +1,145 @@
+id: ih-g09.u5.l1
+unit: ih-g09.u5
+number: 17
+slug: the-ilkhanate
+title: A Mongol state in Persia
+question: What was the Ilkhanate?
+outcome:
+  id: ih-g09.u5.o17
+  can: describe the Ilkhanate as a Mongol state in Persia, with its place, rulers and dates from the record
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: dynasty, term: dynasty, plain: "a line of rulers from one family" }
+  - { id: ilkhanate, term: Ilkhanate, plain: "the Mongol dynasty that ruled Persia and Mesopotamia in the thirteenth and fourteenth centuries" }
+  - { id: converted, term: converted date, plain: "a date worked out from one calendar into another" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: After a city falls
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil writes in her notes, "The Mongols took Baghdad in 1258. Then they left, and that was the end of it."
+
+          Her study partner is not sure. An army can arrive quickly, but who stays to rule afterwards?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think happened to Persia after the conquest?
+        options:
+          - { id: state, text: "A Mongol dynasty went on ruling it for decades.", correct: true, feedback: "Yes. The record describes a dynasty that ruled into the next century." }
+          - { id: left, text: "The Mongols took what they wanted and all went home.", feedback: "Some leaders did move on, but the record describes rule that lasted in Persia." }
+          - { id: caliph, text: "The caliph in Baghdad carried on ruling Persia for them.", feedback: "The last caliph of Baghdad was killed in 1258, so he could not." }
+        unsure: "Think about the difference between winning a battle and governing a land."
+        hint: "Ask what a conqueror needs in order to stay."
+
+  - id: read
+    title: Who, where and when
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: dynasty
+      - type: text
+        text: |
+          The *Ilkhanate* was a Mongol dynasty that ruled Persia and Mesopotamia, which is roughly the land of Iraq. An article in the Encyclopaedia of Islam, which the museum's record follows, calls it essentially a Persian state.
+
+          Its first ruler was Hulagu. His brother Mongke, the Great Khan, gave him the task of extending Mongol control over Persia, Mesopotamia and, if possible, Syria and Egypt. Hulagu took the fortress of Alamut and then, after talks with the caliph broke down, went on to Baghdad, which fell on 10 February 1258.
+      - type: text
+        text: |
+          In 1260 a Mamluk army from Egypt halted that Mongol advance at a place called Ayn Jalut. The article says this encounter gave the Mongol state of Persia its final boundaries. The rivalry between the two sides did not end there.
+
+          The museum's data gives the state's start as 1256 and its end as 1335. These rest on a single source, so hold them with care. The record also says effective rule ended with the death of the ruler Abu Said in 736 AH (about 1335).
+      - type: gloss
+        term: ilkhanate
+      - type: gloss
+        term: converted
+      - type: figure
+        asset: ih-g09-u5-timeline
+      - type: safety
+        title: A hard part of the story
+        text: "The taking of Baghdad cost many lives. We say this briefly and without detail. If reading about violence upsets you, stop and talk with a parent, teacher or other trusted adult."
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: "The museum's record on the Ilkhanate follows an article in the Encyclopaedia of Islam. Its start and end years in the museum's data rest on a single source. The museum's records are drafts and have not been checked by a historian."
+      - type: example
+        title: "A worked example: reading one date line"
+        setup: "A card says: Ilkhanate, 1256 to 1335."
+        moves:
+          - { label: Where from, text: "The museum's data gives these two years, resting on one source." }
+          - { label: What they mark, text: "The founding of the state and the end of its effective rule." }
+          - { label: What to add, text: "Historians also call the whole Mongol period in Persia, down to 1355, the Ilkhanid period. That is a wider label." }
+
+  - id: try
+    title: Sort the facts
+    minutes: 4
+    blocks:
+      - type: sort
+        id: facts
+        evidence: guided
+        prompt: Which question does each fact mainly answer?
+        categories:
+          - { id: who, label: Who ruled }
+          - { id: where, label: Where }
+          - { id: when, label: When }
+        items:
+          - { id: i1, text: "The first of these rulers was Hulagu.", category: who, feedback: "This names a person." }
+          - { id: i2, text: "The state covered Persia and Mesopotamia.", category: where, feedback: "This names lands." }
+          - { id: i3, text: "Effective rule ended in 736 AH, about 1335.", category: when, feedback: "This gives a year." }
+          - { id: i4, text: "The last effective ruler was Abu Said.", category: who, feedback: "This names a person." }
+        hint: "Ask what the sentence mainly tells you: a person, a land or a time."
+
+  - id: repair
+    title: An army is not a state
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to picture only the army. A dynasty is something else: rulers who follow one another and govern a land for years. To describe it, say who, where and when, and say whose account you use.
+      - type: choice
+        id: better
+        evidence: guided
+        prompt: Which sentence best repairs the note "They took Baghdad and that was that"?
+        options:
+          - { id: rule, text: "Then a Mongol dynasty ruled Persia into the next century.", correct: true, feedback: "Yes. It adds what the record says came after." }
+          - { id: all, text: "Then the Mongols ruled Egypt and Syria for good.", feedback: "The record says that advance was halted at Ayn Jalut." }
+          - { id: none, text: "Then no one ruled Persia until the fourteenth century.", feedback: "The record names a dynasty that did rule there." }
+        unsure: "Which sentence matches the dates you read?"
+        hint: "Ask what the record says about the years after 1258."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented museum label reads, "The Ilkhanate: a few weeks of raids on one city."
+      - type: choice
+        id: label
+        evidence: independent
+        prompt: Which correction is best?
+        options:
+          - { id: dyn, text: "It was a dynasty that governed Persia for generations.", correct: true, feedback: "Yes. It was a state with rulers over many years, not a short raid." }
+          - { id: city, text: "It was a single city that the Mongols founded in Egypt.", feedback: "The record places it in Persia and Mesopotamia, and it was a dynasty." }
+          - { id: cal, text: "It was the new name taken by the caliphs of Baghdad.", feedback: "The caliphs of Baghdad were Abbasids. The Ilkhans were a Mongol dynasty." }
+        unsure: "What kind of thing is a dynasty?"
+        hint: "Check the label's length of time and its kind of thing."
+        retry:
+          prompt: "Another invented label reads, \"The Ilkhanate ruled from Cairo.\" What is the best correction?"
+          options:
+            - { id: persia, text: "Its lands were Persia and Mesopotamia, not Egypt.", correct: true, feedback: "Yes. Egypt was under the Mamluks, who halted the advance at Ayn Jalut." }
+            - { id: hejaz, text: "Its lands were Egypt, Syria and the Hijaz.", feedback: "Those are the lands the record gives to the Mamluk state." }
+            - { id: none, text: "It had no lands, being only a title given to one person.", feedback: "The record describes a dynasty that governed land." }
+
+recall:
+  - { id: ih-g09.u5.l1.r1, q: "What was the Ilkhanate?", a: "The Mongol dynasty that ruled Persia and Mesopotamia in the thirteenth and fourteenth centuries, beginning with Hulagu." }
+  - { id: ih-g09.u5.l1.r2, q: "Where does the record say the Mongol advance of 1260 was halted, and by whom?", a: "At Ayn Jalut in 1260, by a Mamluk army from Egypt." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes headed Who, Where and When. Put these in the right box: the first ruler was Hulagu; Persia and Mesopotamia; about 1335; the last effective ruler was Abu Said. Then draw a line with the years 1256, 1258, 1260 and 1335 and write one thing beside each year that the lesson says happened.

@@ -1,0 +1,181 @@
+id: hd-g10.u3.l12
+unit: hd-g10.u3
+number: 12
+slug: which-book-to-open
+title: Which book do you open?
+question: How does the arrangement of a book change how you find a report?
+outcome:
+  id: hd-g10.u3.o12
+  can: choose where to look for a question, using how a collection is arranged
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: topics
+  term: arranged by topics
+  plain: grouped by subject, so that reports on one matter sit together
+- id: narrator
+  term: arranged by first narrator
+  plain: grouped by the name of the first narrator, the companion who reports them
+sources:
+- w:museum-records
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Kamal has two invented questions on cards. Card one: "What reports did the collectors gather about fasting?" Card two: "What reports are recorded from one particular companion?" He has time to open only one book for each card.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: For card one, which kind of arrangement would help Kamal most?
+    options:
+    - id: topic
+      text: A book that groups reports by their subject.
+      correct: true
+      feedback: Yes. A subject question fits a book laid out by subject.
+    - id: name
+      text: A book that groups reports by the name of the first narrator.
+      feedback: That would scatter reports about fasting under many names.
+    - id: any
+      text: Any book, since arrangement does not affect searching.
+      feedback: The layout decides where on the shelf, and on the page, you must look.
+    unsure: Where in a cookery book would you look for soups, and where in an address book for a person?
+    hint: Match the kind of question to the kind of heading.
+- id: read
+  title: Read how books are laid out
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: topics
+  - type: gloss
+    term: narrator
+  - type: text
+    text: You may have met the idea that some collections are *arranged by topics* and others by narrator. Here you use it to choose. The museum's records say that the Sahih of al-Bukhari is arranged by topics, and the Sahih of Muslim by chapters. The Musnad of Ahmad ibn Hanbal is *arranged by first narrator* name, not by topic.
+  - type: text
+    text: The collections of Abu Dawud, al-Tirmidhi, al-Nasai and Ibn Majah, with those of al-Bukhari and Muslim, are the ones most often called the Six Books, though scholars did not always name the same sixth. The records describe the Muwatta of Malik as an early book of reports and law.
+  - type: text
+    text: A compiler's purpose also tells you what not to expect. Abu Dawud wrote that he put into his Sunan only reports on legal rulings, not books on self-restraint or the merits of deeds. So it is a poor first place for those.
+  - type: text
+    text: So before you search, ask what you already know. If you know the subject, look for headings about subjects. If you know the name of the companion who reports, look for headings with names. If you know neither, you may need another tool first, such as an index made by a later editor. Finding the report is only the first job. Reading what was said about it is a second job.
+  - type: example
+    title: A worked example
+    setup: 'The question: "I want what was gathered from one named companion, whatever the subject."'
+    moves:
+    - label: Name the kind of question
+      text: It is about a person, not a subject.
+    - label: Choose the layout
+      text: A book arranged by first narrator name.
+    - label: Choose the book
+      text: The Musnad of Ahmad ibn Hanbal, and then search under that name.
+  - type: more
+    title: Where this comes from
+    text: The facts about how collections are arranged come from the museum's records. No scholar or teacher has checked this course.
+    source: w:museum-records
+  - type: more
+    title: Abu Dawud on his subject
+    text: Abu Dawud says what he left out in the letter he wrote to the people of Makkah about his Sunan. The course restates it.
+    source: w:abu-dawud-risala
+- id: try
+  title: Choose a shelf
+  minutes: 5
+  blocks:
+  - type: sort
+    id: shelf
+    evidence: guided
+    prompt: These are invented searches. Which is the better first place for each?
+    categories:
+    - id: topic
+      label: A book arranged by topics or chapters
+    - id: name
+      label: A book arranged by first narrator
+    items:
+    - id: i1
+      text: Reports gathered about buying and selling.
+      category: topic
+      feedback: It asks for a subject, so subject headings help.
+    - id: i2
+      text: Everything recorded from one companion you can name.
+      category: name
+      feedback: It asks by person, so headings by narrator name help.
+    - id: i3
+      text: Reports about how to wash before prayer.
+      category: topic
+      feedback: It asks for a subject.
+    - id: i4
+      text: Whether a certain companion is the narrator of many reports in the book.
+      category: name
+      feedback: Grouping by first narrator puts a person's reports together.
+    - id: i5
+      text: Reports concerning travel.
+      category: topic
+      feedback: It asks for a subject.
+    hint: 'Ask of each search: is it about a matter, or about a person?'
+    after: Arrangement helps you find. It does not tell you how any report was graded.
+- id: repair
+  title: Meet the mistake
+  minutes: 3
+  blocks:
+  - type: choice
+    id: repair-grade
+    evidence: guided
+    prompt: Kamal finds a report under a heading in a topic book and says, "It is filed under fasting, so it is certainly sound." What is wrong?
+    options:
+    - id: find
+      text: The heading helps you find it; it does not state how strong the report is.
+      correct: true
+      feedback: Yes. Where a report is placed and how it was judged are different questions.
+    - id: head
+      text: Nothing, if the book is one of the Six, since those share one standard of grading.
+      feedback: Being one of the Six gives no grade by heading. Each compiler had his own method.
+    - id: name
+      text: He should check a second book; if both file it under fasting, that settles its grade.
+      feedback: Two headings show where two compilers placed it. Neither heading is a grading.
+    unsure: What job does a heading do on a page?
+    hint: Separate finding a report from judging it.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'An invented question: "Where can I find reports on a legal ruling about trade?" You may choose one starting place. Which is best?'
+    options:
+    - id: sunan
+      text: Abu Dawud's Sunan, which he says holds reports on legal rulings.
+      correct: true
+      feedback: Yes. It fits both the subject and the compiler's stated purpose.
+    - id: musnad
+      text: Ahmad's Musnad, reading it from the first name to the last.
+      feedback: It could contain such reports, but its headings are names, so the search is slow.
+    - id: virtues
+      text: Any book about the merits of deeds, since trade is a deed.
+      feedback: The question is about a ruling. Start from a book whose stated subject matches.
+    unsure: Which compiler told you that rulings were his subject?
+    hint: Match the question's subject with what a book is said to contain.
+    retry:
+      prompt: 'A second invented question: "Which reports are recorded from a particular companion?" Which is the best first place?'
+      options:
+      - id: musnad
+        text: Ahmad's Musnad, under that companion's name.
+        correct: true
+        feedback: Yes. Its arrangement follows the first narrator's name.
+      - id: bukhari
+        text: The Sahih of al-Bukhari, reading only the chapter headings.
+        feedback: Its headings are topics, so they do not lead to a name.
+      - id: sunan
+        text: Abu Dawud's Sunan, under the heading for that companion.
+        feedback: It is a book on rulings, and this lesson gives no sign that it is grouped by companion.
+recall:
+- id: hd-g10.u3.l12.r1
+  q: Which of the books named here is arranged by first narrator name?
+  a: The Musnad of Ahmad ibn Hanbal.
+- id: hd-g10.u3.l12.r2
+  q: Does the place of a report in a book tell you its grade?
+  a: No. Arrangement helps you find a report. A grading is a separate statement by a named scholar.
+paper:
+  title: Without a screen
+  text: Write four invented questions on slips of paper, two about subjects and two about people. Make two boxes, one for topic books and one for a book arranged by first narrator. Sort the slips, then write on the back of each why you placed it there.

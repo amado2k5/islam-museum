@@ -1,0 +1,21 @@
+# Unit 4 pictures for qr-g07. Same fields as assets/register.yaml. Drawn for this course.
+assets:
+  - id: qr-g07-u4-merge-checks
+    kind: diagram
+    file: qr-g07-u4-merge-checks.svg
+    status: original
+    title: Does it merge?
+    concept: "Merging needs one of six letters, a new word and no stop; the letter then decides whether a nasal sound is heard."
+    alt_before: "A flow chart. It starts with a nun with no vowel or a tanwin. Three checks follow in turn: is the next letter ya, ra, mim, lam, waw or nun; is it in the next word; does the reader carry on. A no at any check leads to: no merging. Three yes answers lead to two boxes: ya, nun, mim, waw with a nasal sound; lam, ra without a nasal sound."
+    text_equivalent:
+      - "Start with a nun with no vowel or a tanwin."
+      - "Check 1: is the next letter ya, ra, mim, lam, waw or nun? If not, there is no merging."
+      - "Check 2: is that letter in the next word? If not, there is no merging."
+      - "Check 3: does the reader carry on? If the reader stops, there is no merging."
+      - "If all three answers are yes, ya, nun, mim and waw merge with a nasal sound, and lam and ra merge without one."
+    caption: "A teaching sketch of the merging checks. It does not teach the sounds; listen with a teacher."
+    misconception: "That no merging means no rule at all. Another of the four rules may apply when the reader carries on."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a qualified teacher of recitation to confirm the checks and letters; a teacher to confirm the labels can be read at phone width."
+    used_in: [qr-g07.u4, qr-g07.u4.l15]

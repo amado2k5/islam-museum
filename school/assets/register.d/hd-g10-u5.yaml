@@ -1,0 +1,40 @@
+# Hadith Grade 10, unit 5 pictures. Same fields as assets/register.yaml. Both are diagrams drawn for this course.
+assets:
+  - id: hd-g10-u5-three-names
+    kind: diagram
+    file: hd-g10-u5-three-names.svg
+    status: original
+    title: Three names on one reference
+    concept: "A reference keeps apart the speaker, the narrator and the compiler."
+    alt_before: "A diagram headed: Three names on one reference. Three boxes joined by downward arrows read: Speaker, whose words; Narrator, passed them on; Compiler, gathered them. Below: then add the book and number, and a later grading is a fourth thing with its own name."
+    text_equivalent:
+      - "The first box says: Speaker, whose words."
+      - "An arrow leads to: Narrator, passed them on."
+      - "An arrow leads to: Compiler, gathered them."
+      - "A note says to add the book and number."
+      - "A note says a later grading is a separate thing with its own name."
+    caption: "A teaching diagram. A real chain usually has more than one narrator."
+    misconception: "That every chain has exactly one narrator."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material."
+    reviewer: "Pending: no scholar or teacher has checked it."
+    needs_human: "A scholar and a teacher to check the labels and reading at phone width."
+    used_in: [hd-g10.u5]
+  - id: hd-g10-u5-two-voices
+    kind: diagram
+    file: hd-g10-u5-two-voices.svg
+    status: original
+    title: Two voices in one report
+    concept: "One report can hold a companion's own words and words reported from Prophet Muhammad."
+    alt_before: "A diagram headed: Two voices in one report. A solid box reads: Abu Hurayrah's own words, wash fully. A dashed box reads: Reported from Prophet Muhammad, a warning about the heels. Below: Sahih al-Bukhari 165, in our own words."
+    text_equivalent:
+      - "The first box holds Abu Hurayrah's own words: wash fully."
+      - "The second, dashed box holds what is reported from Prophet Muhammad: a warning about the heels."
+      - "The source is Sahih al-Bukhari 165, described in the school's words."
+    caption: "A teaching diagram. The words are a short description, not a translation."
+    misconception: "That the box texts are the report's own wording."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material."
+    reviewer: "Pending: no scholar or teacher has checked it."
+    needs_human: "A scholar to check the split of voices against a printed edition."
+    used_in: [hd-g10.u5, hd-g10.u5.l17]

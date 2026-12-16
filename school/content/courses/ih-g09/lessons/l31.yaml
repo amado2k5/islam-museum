@@ -1,0 +1,138 @@
+id: ih-g09.u8.l31
+unit: ih-g09.u8
+number: 31
+slug: two-layers-together
+title: Same time, not same cause
+question: What can two layers show together?
+outcome:
+  id: ih-g09.u8.o31
+  can: say what happened close in time without claiming a link that no source states
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: same-period, term: at the same period, plain: "close together in time, which alone says nothing about a link" }
+  - { id: cause, term: cause, plain: "something that helps bring another thing about" }
+sources: ["w:museum-records", "q:49:13"]
+
+steps:
+  - id: open
+    title: Two dots, one above the other
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On a pupil's timeline, the Persian row shows Ghazan entering Islam about 1295. The Sumatran row shows Malik al-Salih dying in 1297. She writes, "The first led to the second."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the two dots show by themselves?
+        options:
+          - { id: near, text: "That the two events were close together in time.", correct: true, feedback: "Yes. Their places on the line show years, and nothing more." }
+          - { id: led, text: "That the first helped to bring about the second.", feedback: "A link needs something that says how one touched the other. Position on a line does not." }
+          - { id: nolink, text: "That the two places had no contact of any kind.", feedback: "The dots cannot show that either. They do not speak about contact." }
+        unsure: "What information did the pupil use to place the dots?"
+        hint: "Ask what a position on a timeline is made from."
+
+  - id: read
+    title: When a source states a link
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Two layers let you say *at the same period*. To say *cause*, you need a source that states the link.
+
+          Here is a case where the museum's record does state one. Nasir al-Din Qabacha ruled Multan. In 621 AH, about 1224 CE, he had an unsuccessful encounter with Jalal al-Din Khwarazm-Shah, who had reached the region fleeing the advancing Mongols. The record says this weakened Qabacha. In 625 AH, about 1228 CE, Sultan Iltutmish of Delhi defeated him.
+
+          Notice the limit. The record links the encounter to Qabacha's weakness. It does not say the Mongols took Multan or sent Iltutmish.
+      - type: gloss
+        term: same-period
+      - type: gloss
+        term: cause
+      - type: example
+        title: A worked example
+        setup: "Writing one sentence for Ghazan and Malik al-Salih."
+        moves:
+          - { label: Times, text: "About 1295 and 1297 are close together." }
+          - { label: Check, text: "The museum's records used here state no link between them." }
+          - { label: Sentence, text: "Ghazan's entry into Islam and Malik al-Salih's death came within a few years. I have no source that links them." }
+      - type: source
+        ref: "q:49:13"
+        teach: |
+          This verse addresses all people. It says they were created male and female and made into nations and tribes so that they may know one another, and, in Pickthall's English, that the noblest in the sight of Allah is the best in conduct.
+        applies: |
+          The verse dates nothing and explains no event here. Our own step: looking at peoples side by side can be a way of getting to know them, and a row's place on a chart ranks nobody.
+      - type: more
+        title: Where these records are
+        source: "w:museum-records"
+        text: |
+          See the Islam Museum's records of Iltutmish's taking of Multan, of Ghazan's entry into Islam and of Samudra Pasai.
+
+  - id: try
+    title: Time or link
+    minutes: 4
+    blocks:
+      - type: sort
+        id: time-link
+        evidence: guided
+        prompt: Going by the lesson, which sentences are supported, and which claim more than was given?
+        categories:
+          - { id: ok, label: "Supported by the lesson" }
+          - { id: more, label: "Claims more than was given" }
+        items:
+          - { id: a, text: "Ghazan's entry into Islam and Malik al-Salih's death came within a few years.", category: ok, feedback: "This speaks only about time." }
+          - { id: b, text: "Ghazan's entry into Islam caused changes in Sumatra.", category: more, feedback: "No link between them was given." }
+          - { id: c, text: "The record says the encounter of about 1224 weakened Qabacha.", category: ok, feedback: "This is the link the record states." }
+          - { id: d, text: "The Mongols sent Iltutmish to take Multan.", category: more, feedback: "The record mentions the Mongols only as the reason Jalal al-Din was fleeing." }
+        hint: "For each sentence, ask whether it speaks of time or of a link, and whether that link was stated."
+
+  - id: repair
+    title: Words that smuggle a cause
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some words quietly claim a cause: *so*, *therefore*, *which led to*. Words such as *meanwhile* and *in the same years* claim only time.
+      - type: choice
+        id: words
+        evidence: guided
+        prompt: A draft says, "A Mongol army took Baghdad in about 1258, so Malik al-Salih ruled in Sumatra." What is the best repair?
+        options:
+          - { id: meanwhile, text: "Say both belong to the thirteenth century, and drop the word so.", correct: true, feedback: "Yes. It keeps the time and removes a link nobody gave." }
+          - { id: maybe, text: "Change so to perhaps because, which makes the link sound softer.", feedback: "A softer link is still a link with no source." }
+          - { id: delete, text: "Delete the Sumatran entry, since the two places are far apart.", feedback: "Both entries can stay. Only the claimed link has to go." }
+        unsure: "Which single word makes the claim of cause?"
+        hint: "Find the word that joins the two halves, and ask what supports it."
+
+  - id: transfer
+    title: A new pair
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented chart has two rows. Row one: a town builds a bridge in 1900. Row two: a distant town opens a market in 1902. No note links them.
+      - type: choice
+        id: bridge
+        evidence: independent
+        prompt: Which sentence should go under the chart?
+        options:
+          - { id: close, text: "The bridge and the market date from within two years of each other.", correct: true, feedback: "Yes. It states what the chart shows and stops there." }
+          - { id: inspired, text: "The bridge's success encouraged the distant town to open its market.", feedback: "The chart gives no success and no encouragement." }
+          - { id: never, text: "The bridge had no effect of any kind on the other town's market.", feedback: "The chart cannot show that either. No note speaks about effects." }
+        unsure: "What would you need before writing about an effect?"
+        hint: "Write only what the dates themselves can tell."
+        retry:
+          prompt: "Another one. A note on the chart says: \"The mill closed because its dam broke, says the town's own book.\" Which sentence is best?"
+          options:
+            - { id: says, text: "The town's book says the mill closed because its dam broke.", correct: true, feedback: "Yes. You report the link and say whose it is. Whether the book is right is a further thing to check." }
+            - { id: time, text: "The mill closed and the dam broke, with no link stated anywhere.", feedback: "The note does state one. Do not leave out what the source says." }
+            - { id: all, text: "Broken dams closed the mills of every town in that region.", feedback: "The note speaks of one mill only." }
+
+recall:
+  - { id: ih-g09.u8.l31.r1, q: "What do you need before saying one event caused another?", a: "A source that states the link. Closeness in time is not enough." }
+  - { id: ih-g09.u8.l31.r2, q: "What link does the museum's record state about Multan?", a: "An unsuccessful encounter in about 1224 with Jalal al-Din Khwarazm-Shah weakened Qabacha, whom Iltutmish defeated in about 1228." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two rows with the same years. Put one dated event from this course in each, close together. Write one sentence with the word meanwhile. Then write one with the word because, and cross it out unless you can name the source that states the link.

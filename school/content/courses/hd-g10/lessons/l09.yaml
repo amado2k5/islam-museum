@@ -1,0 +1,200 @@
+id: hd-g10.u3.l9
+unit: hd-g10.u3
+number: 9
+slug: what-tirmidhi-calls-hasan
+title: A word with a definition
+question: What did al-Tirmidhi mean by hasan?
+outcome:
+  id: hd-g10.u3.o9
+  can: state the three conditions al-Tirmidhi gives for calling a report hasan in his book
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: compiler
+  term: compiler
+  plain: a scholar who gathered reports and put them into a book
+- id: chain
+  term: chain
+  plain: the names of the people who passed a report on, one from another
+- id: hasan
+  term: hasan
+  plain: a grading word, often put into English as good
+sources:
+- w:tirmidhi-ilal
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: |-
+      Yusra is reading about a report in al-Tirmidhi's book. Beside it she sees the word hasan. Her dictionary says it means good or beautiful. She writes in her notes: "al-Tirmidhi says this report is good, so he liked it."
+
+      Her cousin asks one question: "Good in what way? Did he say?"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Where is the safest place to learn what al-Tirmidhi meant by hasan in his book?
+    options:
+    - id: own
+      text: In what al-Tirmidhi himself wrote about how he used the word.
+      correct: true
+      feedback: Yes. A writer's own explanation is the first place to ask what his word means in his book.
+    - id: dict
+      text: In a general dictionary, because the word has one meaning everywhere.
+      feedback: A dictionary gives everyday senses. A scholar can give a word a particular job in his own book.
+    - id: late
+      text: In the definition of any later book, since later writers are clearer.
+      feedback: A later definition may be careful and still differ from what this writer meant. Ask him first.
+    unsure: Think of a teacher who says she marks work "complete". How would you find out what she counts as complete?
+    hint: Ask who chose the word, and whether that person explained it.
+- id: read
+  title: Read what he said
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: compiler
+  - type: gloss
+    term: chain
+  - type: gloss
+    term: hasan
+  - type: text
+    text: Al-Tirmidhi was a *compiler*. At the end of his book there is a short piece in which he explains some of his words. About *hasan* he says, in effect, that when he uses it in this book he means that he judges the report's *chain* to be good. Then he gives three things such a report must have.
+  - type: text
+    text: 'First, no narrator in the chain is accused of lying. Second, the report is not irregular: it does not go against what others report. Third, it comes by more than one route, with a like sense. A route is one path of narrators by which a report has travelled.'
+  - type: text
+    text: Notice the limits of what you have read. This is al-Tirmidhi explaining his own use. Scholars have explained his combined terms, such as *hasan gharib*, in different ways. His explanation does not tell you how every scholar uses the word, and it does not turn you into someone who can test a chain.
+  - type: example
+    title: A worked example
+    setup: 'A pupil writes: "Al-Tirmidhi''s hasan means a report that sounds beautiful."'
+    moves:
+    - label: Find the claim
+      text: The pupil says what the word means in al-Tirmidhi's book.
+    - label: Ask the writer
+      text: His own explanation speaks of the chain and of routes, not of how the words sound.
+    - label: Rewrite it
+      text: '"In his book, al-Tirmidhi uses hasan for a report whose chain he judges good, on three conditions he names."'
+  - type: more
+    title: Where this comes from
+    text: The explanation is in the short work called al-Ilal al-Saghir, printed at the end of al-Tirmidhi's book. The course restates it in plain words and quotes nothing from it.
+    source: w:tirmidhi-ilal
+- id: try
+  title: Test the three conditions
+  minutes: 5
+  blocks:
+  - type: sort
+    id: conditions
+    evidence: guided
+    prompt: These are invented notes about reports. Which of al-Tirmidhi's three conditions does each one touch, or is it none of them?
+    categories:
+    - id: liar
+      label: A narrator accused of lying
+    - id: irregular
+      label: Against what others report
+    - id: routes
+      label: Only one route
+    - id: none
+      label: None of the three
+    items:
+    - id: i1
+      text: One person in the chain is known to have been accused of lying.
+      category: liar
+      feedback: The first condition asks that no narrator is accused of lying.
+    - id: i2
+      text: The report says something that goes against what others report.
+      category: irregular
+      feedback: The second condition asks that it is not irregular.
+    - id: i3
+      text: Nobody has found the report by any other path of narrators.
+      category: routes
+      feedback: The third condition asks for more than one route.
+    - id: i4
+      text: The report is short and easy to remember.
+      category: none
+      feedback: Length and ease of memory are not among the three conditions.
+    - id: i5
+      text: The report is about a subject the reader finds pleasant.
+      category: none
+      feedback: The subject being pleasant is not one of the three conditions.
+    hint: 'For each note, ask: is it about a narrator''s honesty, about agreement with others, about the number of routes, or about something else?'
+- id: repair
+  title: Repair the note
+  minutes: 3
+  blocks:
+  - type: text
+    text: Yusra's note said that al-Tirmidhi liked the report. His explanation is about what the chain is like and how the report travelled, not about what he enjoyed.
+  - type: choice
+    id: repair-note
+    evidence: guided
+    prompt: Which note should replace Yusra's?
+    options:
+    - id: def
+      text: '"He calls it hasan; in his book that means a chain he judges good, on three conditions."'
+      correct: true
+      feedback: Yes. It reports the word, says whose meaning it is and points to the conditions.
+    - id: liked
+      text: '"He calls it hasan; that means what hasan means in later books of hadith terms."'
+      feedback: A later definition may differ from his. Ask what he says about his own book.
+    - id: all
+      text: '"He calls it hasan; in his book that means he found it by one route and judged it good."'
+      feedback: His third condition asks for more than one route, so this turns it round.
+    unsure: Which note says only what his explanation can support?
+    hint: Look for a note that names whose meaning is being used.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A recipe writer says at the front of her book: "When I call a dish quick, I mean under half an hour from start to table." A reader says a dish marked quick must be easy. What is the best reply?'
+    options:
+    - id: stated
+      text: Her own definition is about time, so "quick" in her book does not promise "easy".
+      correct: true
+      feedback: Yes. You used the writer's stated meaning and added nothing to it.
+    - id: common
+      text: Most people find quick dishes easy, so her word must include easy as well.
+      feedback: What most people expect is not what she said she meant.
+    - id: none
+      text: A writer's words mean whatever each reader feels they mean in the moment.
+      feedback: She told readers what she meant. That is exactly what a reader should use.
+    unsure: What did she say the word means? Did she say anything about difficulty?
+    hint: Compare the reader's claim with the writer's own sentence.
+    reason:
+      prompt: Why does this match reading al-Tirmidhi?
+      options:
+      - id: same
+        text: In both, the writer's explanation comes before a reader's guess.
+        correct: true
+        feedback: Right. Ask what this writer says he means.
+      - id: food
+        text: In both, the subject matter is food and cooking.
+        feedback: His book is a collection of reports. The link is in how to read a word.
+      - id: short
+        text: In both, a short word always has a short meaning.
+        feedback: The length of a word tells nothing about its meaning.
+    retry:
+      prompt: 'A club''s notice says: "When we write that a meeting is open, we mean that visitors may attend without asking first." A pupil says open means visitors may also vote. What is the best reply?'
+      options:
+      - id: limit
+        text: The notice speaks of attending without asking; it says nothing about voting.
+        correct: true
+        feedback: Yes. Keep to the meaning the writers gave.
+      - id: vote
+        text: Open is a generous word, so voting must be included with attending.
+        feedback: A warm word does not add a right that the notice does not mention.
+      - id: void
+        text: The notice cannot define a word that people already use every day.
+        feedback: Writers often give an everyday word a particular meaning in their own text.
+recall:
+- id: hd-g10.u3.l9.r1
+  q: What three conditions does al-Tirmidhi give for hasan in his book?
+  a: No narrator in the chain is accused of lying, the report is not irregular (against what others report), and it comes by more than one route with a like sense.
+- id: hd-g10.u3.l9.r2
+  q: Why ask what al-Tirmidhi says the word means?
+  a: A writer can use a grading word in a particular way. His own explanation tells you how he used it in this book, which a dictionary or a later definition may not.
+paper:
+  title: Without a screen
+  text: Write the word hasan in the middle of a page. Draw three lines from it and write one of al-Tirmidhi's conditions at the end of each, from memory. Under the page write one sentence that begins "This is al-Tirmidhi's meaning in his book, and it does not tell me...". Check your three conditions against the recall answer.

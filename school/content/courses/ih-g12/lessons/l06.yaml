@@ -14,7 +14,7 @@ terms:
   - { id: stop, term: recruitment stop, plain: "the end of new hiring under the arrangement" }
   - { id: joining, term: family joining, plain: "relatives coming to live with someone who has already moved" }
   - { id: inference, term: inference, plain: "something worked out from clues and not stated by the source" }
-sources: ["w:ih12-bpb-recruitment"]
+sources: ["w:ih12-bpb-recruitment", "w:ih12-aa-1964"]
 
 steps:
   - id: open
@@ -50,11 +50,15 @@ steps:
         text: |
           According to bpb, a German federal agency, about 870,000 workers came from Turkey to West Germany before recruitment stopped in 1973. In the same period about half a million people went back.
 
-          bpb says that contracts were at first limited to two years, but that many firms soon set that rule aside. Some family members may have come earlier; after the stop, many, mainly women and children, joined workers between 1974 and 1980.
+          bpb says that contracts were at first limited to two years, but that many firms soon set that rule aside. The German Foreign Office says that the two-year limit first planned was set aside in 1964. Some family members may have come earlier; after the stop, many, mainly women and children, joined workers between 1974 and 1980.
       - type: more
         title: Where this comes from
         source: "w:ih12-bpb-recruitment"
         text: "A bpb page on the 1961 agreement and what followed, restated in the school's words."
+      - type: more
+        title: A second official account
+        source: "w:ih12-aa-1964"
+        text: "A German Foreign Office page on the agreement, restated in the school's words."
       - type: gloss
         term: stop
       - type: gloss

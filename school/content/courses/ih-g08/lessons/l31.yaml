@@ -1,0 +1,134 @@
+id: ih-g08.u8.l31
+unit: ih-g08.u8
+number: 31
+slug: documented-or-possible
+title: Documented or possible?
+question: Which parts of a route are documented?
+outcome:
+  id: ih-g08.u8.o31
+  can: mark each link of a route as documented or only possible, and give the reason
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: documented, term: documented, plain: "named by a source you can point to" }
+  - { id: possible, term: possible, plain: "could have happened, but no source you have says it did" }
+  - { id: link, term: link, plain: "a connection between two places on a route" }
+sources: ["q:17:36", "w:lee-ibn-battuta-1829", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A tempting line
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil draws a line straight from Aden to Kilwa. "Both are ports on this coast story," he says, "so ships went between them." His partner asks, "Who says so?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How should the line be treated for now?
+        options:
+          - { id: possible, text: "As possible only, until a source names that journey.", correct: true, feedback: "Yes. It may have happened. Nothing shown here says that it did." }
+          - { id: fact, text: "As fact, because both places are ports.", feedback: "Two ports can each have ships without a journey between them being reported." }
+          - { id: false, text: "As false, because the pupil has no source.", feedback: "Having no source does not show that no ship ever sailed that way." }
+        unsure: "Think about the difference between 'not shown' and 'did not happen'."
+        hint: "Ask what the partner's question is looking for."
+
+  - id: read
+    title: Grade the links
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What this verse tells us
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+        applies: |
+          The verse is not about maps. We use one idea from it here: take care not to say more than you know.
+      - type: gloss
+        term: documented
+      - type: gloss
+        term: possible
+      - type: gloss
+        term: link
+      - type: text
+        text: |
+          In Lee's translation, Ibn Battuta says he sailed from Aden to Zayla and from Zayla to Mogadishu. Those two links are *documented* as his journeys. He went on to Mombasa and Kilwa. The translation names Zafar next, but his travels were in stages, not one voyage.
+
+          No passage used here reports a voyage straight from Aden to Kilwa. That link is only *possible*.
+      - type: text
+        text: |
+          Across the desert, the museum's records give his report that he left Sijilmasa in 753 AH (1352 CE) with a caravan, came to Taghaza, and reached Walata.
+
+          Documented does not mean certain in every detail. It means you can say who reports it. A second, separate witness would make you surer.
+      - type: more
+        title: Two versions, one voice
+        source: "w:museum-records"
+        text: |
+          Lee's translation and the Arabic editions that the museum's records cite both give Ibn Battuta's account. Agreement between them helps to check the wording. It does not add a second person who saw the journey.
+      - type: more
+        title: The sea passage
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          Lee's translation names Aden, Zayla, Mogadishu, Mombasa, Kilwa and Zafar in that order. It was made from shortened Arabic copies, so something may have been left out.
+      - type: example
+        title: A worked example
+        setup: "Link to grade: Zayla to Mogadishu."
+        moves:
+          - { label: Who reports it, text: "Ibn Battuta, in Lee's translation and in the museum's records." }
+          - { label: Grade, text: "Documented: his journey, fifteen days by sea." }
+          - { label: Limit, text: "Both are versions of his own account, so they are one witness, not two." }
+
+  - id: practise
+    title: Sort the links
+    minutes: 4
+    blocks:
+      - type: sort
+        id: grade
+        evidence: guided
+        prompt: Using the two paragraphs above, sort these links.
+        categories:
+          - { id: doc, label: "Documented" }
+          - { id: pos, label: "Only possible here" }
+        items:
+          - { id: i1, text: "Aden to Zayla", category: doc, feedback: "He says he sailed it." }
+          - { id: i2, text: "Sijilmasa to Walata by way of Taghaza", category: doc, feedback: "He reports this caravan journey." }
+          - { id: i3, text: "Aden to Kilwa without a stop", category: pos, feedback: "No passage used here reports it." }
+          - { id: i4, text: "Zayla to Mogadishu", category: doc, feedback: "He says he sailed it." }
+          - { id: i5, text: "Walata to Zayla overland", category: pos, feedback: "Nothing above reports any journey between these two." }
+        after: "A solid line links by a road or journey a source names; stops between may be left out. Draw a possible link dashed, or leave it out."
+        hint: "For each pair, look for a sentence that names the journey."
+
+  - id: transfer
+    title: A new pair
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A club map shows a solid line from Town A to Town C. The only letter in the club's box says, "I walked from A to B, and later I saw C."
+      - type: choice
+        id: towns
+        evidence: independent
+        prompt: How should the map be corrected?
+        options:
+          - { id: ab, text: "Keep A to B solid. Do not show A to C as documented.", correct: true, feedback: "Yes. The letter names a walk from A to B. It does not say how the writer got to C, or from where." }
+          - { id: ac, text: "Keep A to C solid, because the writer reached C in the end.", feedback: "Reaching C does not tell us the writer came straight from A." }
+          - { id: bc, text: "Draw B to C solid, because C came after B.", feedback: "Later does not mean next. The writer may have gone elsewhere in between." }
+        unsure: "Which journey does the letter actually name from start to end?"
+        hint: "Look for a sentence with both a starting place and an end place."
+        retry:
+          prompt: "Another one. A list says, 'Goods from D are sold in E.' Which statement fits?"
+          options:
+            - { id: goods, text: "Goods are linked from D to E, but the way they travelled is not given.", correct: true, feedback: "Yes. It is a link by goods, with no road named." }
+            - { id: direct, text: "A trader went directly from D to E with them.", feedback: "Goods can pass through many hands and places." }
+            - { id: none, text: "There is no link at all, because no road is named.", feedback: "The list does join the two places. It just does not give the way." }
+
+recall:
+  - { id: ih-g08.u8.l31.r1, q: "What makes a link documented?", a: "A source you can point to names it." }
+  - { id: ih-g08.u8.l31.r2, q: "Does a dashed or missing line prove that nobody travelled there?", a: "No. It only means that the sources used do not show it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Put dots on paper for Sijilmasa, Walata, Aden, Zayla, Mogadishu and Kilwa. Draw solid lines only for Sijilmasa to Walata, Aden to Zayla and Zayla to Mogadishu. Choose one other pair, draw it dashed, and write "possible" beside it.

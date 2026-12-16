@@ -1,0 +1,239 @@
+id: ih-g09.u1
+number: 1
+slug: unit-1
+title: Many clocks
+question: How do historians know when something happened?
+intro: |
+  Before meeting dynasties and travellers, you learn to read their dates: which calendar, how exact, who says so, and how to show events from several places at once.
+lessons: [ih-g09.u1.l1, ih-g09.u1.l2, ih-g09.u1.l3, ih-g09.u1.l4]
+likely_error: "Thinking that one line holds everything."
+repair: "Give each region its own layer on one time scale, and keep each date's source and doubt beside it. Layers let you compare without blending."
+summary_points:
+  - "Read a year with its calendar, its precision and its source."
+  - "When dates differ, check where each comes from and say what you found, without averaging."
+  - "A converted year is a calculation: keep the given year and mark the other as approximate."
+  - "A layered timeline shows when and where; nearness in time does not show cause."
+key_visual: ih-g09-u1-timeline
+handout:
+  title: My layered timeline card
+  task: |
+    Rule three rows: West Asia, South Asia, Southeast Asia, with one scale from 1050 to 1300 CE. Place: Tughril Beg enters Baghdad, 447 AH (about 1055 CE, converted); Iltutmish takes Multan, 625 AH (about 1228 CE, converted); Malik al-Salih of Samudra Pasai dies, 1297 CE. These come from the museum's records. Under the drawing, write one sentence on what is uncertain about one date and one sentence on what closeness in time cannot show.
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: ih-g09.u1.inv
+  title: Three rows and one honest doubt
+  minutes: 30
+  brief: "Build a one-page layered timeline of three regions, using museum-record cards, and write a note on one uncertain date."
+  steps:
+    - id: cards
+      title: Open the cards
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Work alone, on paper. Nothing is collected or marked. Open each card and note its region, year, calendar and account.
+        - type: inspect
+          id: cards
+          prompt: Read each card from the museum's records.
+          clues:
+            - { id: baghdad, label: Card A, reveal: "Tughril Beg enters Baghdad, 447 AH (about 1055 CE, converted), from al-Salabi. West Asia." }
+            - { id: ayn, label: Card B, reveal: "Battle of Ayn Jalut, Ramadan 658 AH. The museum's date field says 15; its review note and the Encyclopaedia of Islam give 25 (3 September 1260 CE, converted). The 15 is under review. West Asia." }
+            - { id: multan, label: Card C, reveal: "Iltutmish takes Multan, 625 AH (about 1228 CE, converted), from the Encyclopaedia of Islam. South Asia." }
+            - { id: pasai, label: Card D, reveal: "Malik al-Salih of Samudra Pasai dies, 1297 CE. The card on him is a draft with an unchecked book entry. Southeast Asia." }
+    - id: check
+      title: Sort what is certain
+      minutes: 8
+      blocks:
+        - type: sort
+          id: doubt
+          evidence: guided
+          prompt: What is the main caution each card needs?
+          categories:
+            - { id: conv, label: A year was converted }
+            - { id: differ, label: An entry disagrees with its note }
+            - { id: unchecked, label: The record is not yet checked }
+          items:
+            - { id: a, text: Card A, category: conv, feedback: "The source year is 447 AH; 1055 CE is worked out." }
+            - { id: b, text: Card B, category: differ, feedback: "The date field says 15, while the note and the encyclopaedia give 25." }
+            - { id: c, text: Card C, category: conv, feedback: "625 AH is matched with about 1228 CE by conversion." }
+            - { id: d, text: Card D, category: unchecked, feedback: "The card itself says its book entry has not been checked." }
+          hint: "Ask of each card: what would a careful reader want to be warned about?"
+    - id: draw
+      title: Draw, then explain
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example for another event
+          setup: "Card: the Nizamiyya in Baghdad, completed 459 AH (about 1067 CE, converted), from al-Suyuti."
+          moves:
+            - { label: Row, text: "West Asia." }
+            - { label: Mark, text: "At about 1067, with \"459 AH\" written beside it." }
+            - { label: Note, text: "The CE year is a conversion." }
+        - type: teachback
+          id: explain
+          prompt: "Draw your three rows with cards A, C and D, and add B on the West Asia row. Then write three or four sentences: what is uncertain or under review about one date, where each number comes from, and what your drawing cannot show."
+          model: |
+            On Ayn Jalut, the museum's date field says 15 Ramadan 658, but its review note and the Encyclopaedia of Islam give 25, matched with 3 September 1260 CE (converted). I use 25 and mark the field as under review. My drawing shows order and place, not whether one event caused another.
+          criteria:
+            - "It names the doubt and where each day comes from."
+            - "It does not average or delete a date."
+            - "It does not claim that closeness in time shows cause."
+        - type: choice
+          id: add
+          evidence: independent
+          prompt: "A new card arrives with a year but no calendar and no account. What do you do with it?"
+          options:
+            - { id: wait, text: "Keep it off the scale and note what must be found.", correct: true, feedback: "Yes. A bare number cannot be placed safely." }
+            - { id: ce, text: "Place it as CE, since that is the usual count.", feedback: "Guessing the calendar could move it by centuries." }
+            - { id: bin, text: "Leave it out for good, treating it as false.", feedback: "A missing label does not make it false." }
+          unsure: "Which label would you need before placing it?"
+          hint: "Think of the three labels from the first lesson."
+          retry:
+            prompt: "A card gives a calendar but no account. What do you do?"
+            options:
+              - { id: flag, text: "Place it, marked as unsourced, and look for the account.", correct: true, feedback: "Yes. The mark tells the reader what is missing." }
+              - { id: sure, text: "Place it as certain, because the calendar is named.", feedback: "A calendar says what is counted, not who reports it." }
+              - { id: invent, text: "Add a well-known historian's name to it.", feedback: "That would invent a source." }
+  product: "A one-page layered timeline with three regions and a note on one uncertain date."
+  self_check:
+    - "Each event is on the row of its region."
+    - "Converted years are marked, with the given year beside them."
+    - "One doubt is written down with where each number comes from."
+    - "No arrow or sentence claims a cause I have not shown."
+  paper: "Copy the four cards onto slips, sort them on a ruled page and write your note underneath."
+checks:
+  a:
+    id: ih-g09.u1.ca
+    title: Check A
+    items:
+      - id: ih-g09.u1.ca.1
+        goal: ih-g09.u1.o2
+        kind: recall
+        rationale: "Recall of the Ayn Jalut check from lesson 2."
+        type: choice
+        prompt: "In lesson 2, what did the review note and the Encyclopaedia of Islam give as the day of Ayn Jalut?"
+        options:
+          - { id: right, text: "25 Ramadan 658 AH.", correct: true, feedback: "Yes. The record's date field still reads 15 and is under review." }
+          - { id: field, text: "15 Ramadan 658 AH.", feedback: "That is what the date field says. The note questions it." }
+          - { id: mid, text: "20 Ramadan 658 AH.", feedback: "Nothing in the lesson gave this day." }
+        unsure: "Think of the three places a day came from."
+        hint: "Recall which part of the entry was checked against which."
+      - id: ih-g09.u1.ca.2
+        goal: ih-g09.u1.o4
+        kind: meaning
+        rationale: "Meaning of a layer, from lesson 4."
+        type: choice
+        prompt: "What does a layer in a layered timeline show?"
+        options:
+          - { id: region, text: "A separate row for one region or topic.", correct: true, feedback: "Yes. All rows share one time scale." }
+          - { id: cause, text: "A chain in which each event causes the next.", feedback: "Rows separate things. They claim no causes." }
+          - { id: older, text: "The older of two records about one event.", feedback: "A layer is a row on the drawing, not a record." }
+        unsure: "Look at how the drawing was built."
+        hint: "Ask what differs between one row and the next."
+      - id: ih-g09.u1.ca.3
+        goal: ih-g09.u1.o1
+        kind: source
+        show: "q:30:2-4"
+        rationale: "Reading what a passage says about time (our own use of the verses), applying the precision idea of lesson 1."
+        type: choice
+        prompt: "Read the verses. What do they state about time?"
+        options:
+          - { id: span, text: "A span: within ten years.", correct: true, feedback: "Yes. The words give a span of time and name no calendar year." }
+          - { id: year, text: "The exact year in the AH calendar.", feedback: "No year number is in these verses." }
+          - { id: day, text: "The day of the month.", feedback: "No day of a month is in these verses." }
+        unsure: "Find every word in the verses that speaks of time."
+        hint: "Ask which time words you can actually point to."
+      - id: ih-g09.u1.ca.4
+        goal: ih-g09.u1.o3
+        kind: apply
+        rationale: "Application of lesson 3 to a new card."
+        type: choice
+        prompt: "An invented card: a source gives 500 AH, and a helper calculates a CE year. Which way of writing it is honest?"
+        options:
+          - { id: both, text: "Give 500 AH, then the CE year as about and converted.", correct: true, feedback: "Yes. The source's number stays and the calculation is labelled." }
+          - { id: swap, text: "Write the CE year on its own and leave out the 500 AH.", feedback: "The reader can no longer see what the source gave." }
+          - { id: exact, text: "Add a day and a month so the CE year looks more firm.", feedback: "That detail was never given." }
+        unsure: "Which number did the source give?"
+        hint: "Ask what a reader would need to check your entry."
+      - id: ih-g09.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error."
+        type: choice
+        prompt: "An invented club draws one line: a new hall, then a football match in another town, joined by arrows. Nothing links them. What is the best fix?"
+        options:
+          - { id: rows, text: "A row per town on one scale, without the arrows.", correct: true, feedback: "Yes. Time can be compared and no link is claimed." }
+          - { id: thick, text: "Keep one line for both towns and thicken the arrows.", feedback: "Thicker arrows claim even more." }
+          - { id: drop, text: "Delete the football match so only one town remains.", feedback: "The comparison is then lost." }
+        unsure: "What do the arrows tell a reader?"
+        hint: "Ask what the drawing claims beyond the dates."
+  b:
+    id: ih-g09.u1.cb
+    title: Check B
+    items:
+      - id: ih-g09.u1.cb.1
+        goal: ih-g09.u1.o1
+        kind: recall
+        rationale: "Recall of the three labels from lesson 1."
+        type: choice
+        prompt: "Which set names the three labels to read with a year?"
+        options:
+          - { id: right, text: "Calendar, precision, source.", correct: true, feedback: "Yes." }
+          - { id: place, text: "Place, ruler, size of army.", feedback: "These describe an event, not the date's labels." }
+          - { id: size, text: "Length, colour, print size.", feedback: "These describe how a label looks." }
+        unsure: "Think of the card about 459."
+        hint: "Recall what Leena needed to find out."
+      - id: ih-g09.u1.cb.2
+        goal: ih-g09.u1.o3
+        kind: meaning
+        rationale: "Meaning of a converted date, from lesson 3."
+        type: choice
+        prompt: "What is a converted date?"
+        options:
+          - { id: calc, text: "One worked out from a date in another calendar.", correct: true, feedback: "Yes. It should be labelled as such." }
+          - { id: wrong, text: "One that has been proved to be a mistake.", feedback: "Converting is not correcting an error." }
+          - { id: given, text: "One stated directly by the original source.", feedback: "That is the given date." }
+        unsure: "Who produces a converted date?"
+        hint: "Ask how the number was obtained."
+      - id: ih-g09.u1.cb.3
+        goal: ih-g09.u1.o2
+        kind: source
+        show: "q:30:4"
+        rationale: "Reading a time statement without adding to it (our own use of the verse), applying lesson 2's care with differences."
+        type: choice
+        prompt: "Read the verse. Someone says, \"It says the event happens in the fifth year.\" What is the best reply?"
+        options:
+          - { id: span, text: "It says within ten years, and names no particular year.", correct: true, feedback: "Yes. Picking a year inside the span adds detail." }
+          - { id: agree, text: "Agreed, since five is the middle point of ten years.", feedback: "A middle point is not stated, just as an average of two dates is not." }
+          - { id: none, text: "It says nothing at all about how long it takes.", feedback: "It does: within ten years." }
+        unsure: "Compare the speaker's words with the verse."
+        hint: "Ask whether the speaker's number appears in what you read."
+      - id: ih-g09.u1.cb.4
+        goal: ih-g09.u1.o4
+        kind: apply
+        rationale: "Application of lesson 4 to a layered sort."
+        type: sort
+        prompt: "Sort each event onto its layer."
+        categories:
+          - { id: west, label: West Asia }
+          - { id: south, label: South Asia }
+          - { id: southeast, label: Southeast Asia }
+        items:
+          - { id: p1, text: "Tughril Beg enters Baghdad.", category: west, feedback: "Baghdad is in West Asia." }
+          - { id: p2, text: "Iltutmish takes Multan.", category: south, feedback: "Multan is in South Asia." }
+          - { id: p3, text: "Malik al-Salih of Samudra Pasai dies.", category: southeast, feedback: "Samudra Pasai was on Sumatra." }
+        hint: "Ask where each place is."
+      - id: ih-g09.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "An invented museum wall shows three rows. A visitor says, \"These two marks line up, so one caused the other.\" What should the wall's maker say?"
+        options:
+          - { id: time, text: "Lining up shows the same time; a cause needs evidence.", correct: true, feedback: "Yes. That is what a shared scale can and cannot show." }
+          - { id: yes, text: "Correct: a shared position on the scale shows a cause.", feedback: "Position measures time only." }
+          - { id: never, text: "Events in different regions can never have any link.", feedback: "They may be. It has to be shown, not assumed either way." }
+        unsure: "What does a shared scale measure?"
+        hint: "Ask what would be needed to support the word \"caused\"."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

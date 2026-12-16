@@ -1,0 +1,143 @@
+id: ih-g09.u5.l2
+unit: ih-g09.u5
+number: 18
+slug: two-rulers-two-accounts
+title: Two rulers, what is reported
+question: Why did Mongol rulers embrace Islam?
+outcome:
+  id: ih-g09.u5.o18
+  can: say what the record reports about Berke and Ghazan becoming Muslim, without guessing what was in their hearts
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: account, term: account, plain: "a telling of what happened, given by a writer or a source" }
+  - { id: motive, term: motive, plain: "the reason inside a person for doing something" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A confident explanation
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil says, "Ghazan became a Muslim only to win over his people. Everyone can see that."
+
+          His friend asks, "Which source says that was his reason?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a history source most safely tell us about such a change?
+        options:
+          - { id: outward, text: "What people did and said, and who was with them.", correct: true, feedback: "Yes. Acts, words and people can be recorded. The inner reason is much harder." }
+          - { id: heart, text: "Exactly what the ruler felt when he decided.", feedback: "A writer cannot see into another person. Look for what was done and said." }
+          - { id: nothing, text: "Nothing at all, since it happened so long ago.", feedback: "Writers did record events and people. Age alone does not empty them." }
+        unsure: "What could a witness see, and what could they not?"
+        hint: "Separate what happens in public from what happens inside a person."
+
+  - id: read
+    title: What the record reports
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: account
+      - type: text
+        text: |
+          *Berke* was a grandson of Genghis Khan and ruled the Golden Horde, a Mongol state on the western steppe, from the end of 1256. The museum's record gives two accounts of how he became Muslim. Ibn Khaldun says that in Bukhara he met a shaykh from the circle of Najm al-Din Kubra and became Muslim at his hand. The Turkish Islamic Encyclopedia says the shaykh Sayf al-Din al-Bakharzi played a large part.
+      - type: text
+        text: |
+          *Ghazan*, Hulagu's great-grandson, ruled the Ilkhanate. He had been brought up a Buddhist. The Encyclopaedia of Islam says that shortly before he took the throne, during a war with a rival, his general Nawruz persuaded him to become Muslim. The historian al-Dhahabi says it happened in the month of Sha'ban, at the hand of the scholar Sadr al-Din, through Nawruz.
+
+          Al-Suyuti dates it to 694 AH, about 1295, and says people rejoiced and Islam spread in his army. In a book by Ibn al-Imad the report sits under the year 695; that heading alone may not be his own dating.
+
+          These accounts name people and steps. They do not let us see the rulers' hearts.
+      - type: gloss
+        term: motive
+      - type: more
+        title: Where these accounts come from
+        source: "w:museum-records"
+        text: "The museum's records on Berke and Ghazan quote the writers named above. The records are drafts and have not been checked by a historian. This lesson did not open the writers' own books."
+      - type: example
+        title: "A worked example: splitting a sentence"
+        setup: "Someone writes: Nawruz persuaded Ghazan, so Ghazan wanted only power."
+        moves:
+          - { label: Reported, text: "Nawruz persuaded him. The Encyclopaedia of Islam says so, according to the museum's record." }
+          - { label: Guessed, text: "He wanted only power. No source quoted here says that." }
+          - { label: Better, text: "Keep the reported part, name its source, and leave the motive open." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Is each sentence something this lesson reports, or a guess about what someone felt or wanted?
+        categories:
+          - { id: rep, label: Reported in the accounts }
+          - { id: guess, label: A guess about inner reasons }
+        items:
+          - { id: i1, text: "Berke became Muslim at the hand of a shaykh in Bukhara.", category: rep, feedback: "Ibn Khaldun reports this." }
+          - { id: i2, text: "Ghazan secretly cared nothing for any religion.", category: guess, feedback: "No source here says this, and it claims to know his heart." }
+          - { id: i3, text: "Al-Suyuti says Islam spread in Ghazan's army.", category: rep, feedback: "This is what al-Suyuti is reported to say." }
+          - { id: i4, text: "Berke was tired of his old life and longed for peace.", category: guess, feedback: "No account here describes such a longing." }
+        after: "We weigh sources and claims. We do not judge what was in anyone's heart."
+        hint: "Ask of each: which account in the lesson says this?"
+
+  - id: repair
+    title: Why is a hard question
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The lesson's question asks why. An honest answer can say who is reported to have guided or persuaded a ruler, and what followed. It should also say that the accounts given here do not settle the ruler's inner reasons.
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: A classmate asks why Ghazan became Muslim. Which answer is the most careful?
+        options:
+          - { id: care, text: "An account says Nawruz persuaded him; his inner reasons stay open.", correct: true, feedback: "Yes. It names the report and admits the limit." }
+          - { id: power, text: "He did it so that his army would obey him better.", feedback: "That states a motive that no account here gives." }
+          - { id: none, text: "No source mentions anyone helping him to decide.", feedback: "Two accounts do mention Nawruz." }
+        unsure: "Which answer could you support line by line?"
+        hint: "Look for the answer that stays inside what was reported."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented chronicle says, "In the spring, Prince Arvan accepted a new faith after talking with a teacher."
+      - type: choice
+        id: arvan
+        evidence: independent
+        prompt: Which statement does the line support?
+        options:
+          - { id: talk, text: "He accepted it after talking with a teacher.", correct: true, feedback: "Yes. It reports an order of events and nothing more about his motive." }
+          - { id: fear, text: "He accepted it because he was afraid of the teacher.", feedback: "The line says nothing about fear." }
+          - { id: gain, text: "He accepted it to gain a stronger ally.", feedback: "No ally or gain is mentioned." }
+        reason:
+          prompt: What is wrong with adding a reason to the line?
+          options:
+            - { id: inner, text: "It adds an inner reason that the line never gives.", correct: true, feedback: "Right. A report of events is not a report of motives." }
+            - { id: short, text: "A chronicle that is short cannot be true.", feedback: "Length does not make it false. The problem is adding to it." }
+            - { id: old, text: "Events about faith can never be written down.", feedback: "They can be, and here one is. Motives are the harder part." }
+        unsure: "Which words are actually in the line?"
+        hint: "Compare each statement with the line, word for word."
+        retry:
+          prompt: "Another invented line: \"Lady Selin gave money to a school in her town.\" Which statement does it support?"
+          options:
+            - { id: gave, text: "She gave money to a school in her town.", correct: true, feedback: "Yes. It stays with what the line says." }
+            - { id: fame, text: "She gave it so that people would praise her.", feedback: "The line gives no reason at all." }
+            - { id: kind, text: "She gave it only out of a pure wish to help.", feedback: "A kind guess is still a guess about her heart." }
+
+recall:
+  - { id: ih-g09.u5.l2.r1, q: "According to the Encyclopaedia of Islam, who persuaded Ghazan to become Muslim?", a: "His general Nawruz, shortly before Ghazan took the throne." }
+  - { id: ih-g09.u5.l2.r2, q: "What do these accounts leave open?", a: "What was in the rulers' hearts, that is, their inner reasons." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Reported" and "Guessed". In the first, write two things this lesson reports about Berke or Ghazan, with the source of each. In the second, write two guesses someone might make about their motives. Keep the guesses clearly labelled as guesses.

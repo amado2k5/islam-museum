@@ -1,0 +1,141 @@
+id: qr-g07.u5.l20
+unit: qr-g07.u5
+number: 20
+slug: clear-tags-twenty-to-twenty-two
+title: Finding the clear ones
+question: Where is izhar in verses 20 to 22?
+outcome:
+  id: qr-g07.u5.o4
+  can: find and tag the izhar cases in verses 20 to 22 and give the next letter as the reason
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: tag, term: tag, plain: "to label a place in the text with the name of its rule" }
+  - { id: reason, term: reason, plain: "what shows that your tag is right" }
+sources: ["q:67:20", "q:67:21", "q:67:22"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil has a list of six letters and three verses. "I could underline every nun," says the pupil. A friend replies, "Then how would you know which ones are clear?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is every nun sakinah in verses 20 to 22 likely to be tagged izhar?
+        options:
+          - { id: no, text: "No. It depends on the letter that follows each one.", correct: true, feedback: "Yes. Some are followed by throat letters and some are not." }
+          - { id: yes, text: "Yes. A nun with no vowel is always said clearly.", feedback: "A nun sakinah can take any of four rules. The next letter decides." }
+          - { id: none, text: "No. Izhar is only for tanwin, not for a nun sakinah.", feedback: "Izhar can apply to both." }
+        unsure: "Think about what the six letters are for."
+        hint: "Ask what the list of six is used to test."
+
+  - id: read
+    title: Three verses
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Izhar applies when a nun sakinah or tanwin is followed, without a stop, by hamza, soft h, ayn, strong h, ghayn or kha. A nun sakinah is a nun with no vowel. Tanwin is an added n sound written as a doubled vowel mark. Check verses 20, 21 and 22 one pair at a time. The words in each verse are numbered from 1, so you can find a pair by its numbers.
+      - type: verse
+        ref: "q:67:20"
+        numbered: true
+        marks:
+          - { words: [1, 2], label: "Nun sakinah, then the soft h: izhar." }
+        teach: |
+          Verse 20 asks who could be an army to help people instead of the Beneficent, and says that those who disbelieve are only deluded. It has one izhar case.
+      - type: example
+        title: A worked example
+        setup: "Tag the pair marked in verse 20."
+        moves:
+          - { label: Find, text: "Word 1 ends in a nun with no vowel." }
+          - { label: Look ahead, text: "Word 2 begins with the soft h." }
+          - { label: Tag and give the reason, text: "Izhar, because the soft h is a throat letter." }
+      - type: verse
+        ref: "q:67:21"
+        numbered: true
+        marks:
+          - { words: [1, 2], label: "A pair to test." }
+          - { words: [5, 6], label: "A second pair to test." }
+        teach: |
+          Verse 21 asks who could provide for people if He held back His provision, yet they are set in pride and stubbornness.
+      - type: verse
+        ref: "q:67:22"
+        numbered: true
+        marks:
+          - { words: [3, 4], label: "A tanwin and the next word." }
+          - { words: [9, 10], label: "Another tanwin and the next word." }
+        teach: |
+          Verse 22 compares one who goes groping on his face with one who walks upright on a beaten road, and asks who is better guided. Listen with a teacher or a recitation your family uses.
+      - type: gloss
+        term: tag
+      - type: gloss
+        term: reason
+
+  - id: try
+    title: Match the next letter
+    minutes: 3
+    blocks:
+      - type: sort
+        id: pairs
+        evidence: guided
+        prompt: Which letter follows the n sound in each pair?
+        categories:
+          - { id: hamza, label: "Hamza" }
+          - { id: haa, label: "Soft h" }
+          - { id: ayn, label: "Ayn" }
+        items:
+          - { id: a, text: "Verse 21, words 1 and 2", category: haa, feedback: "Word 2 begins with the soft h, so this pair is izhar." }
+          - { id: b, text: "Verse 21, words 5 and 6", category: hamza, feedback: "Word 6 begins with hamza, so this pair is izhar." }
+          - { id: c, text: "Verse 22, words 3 and 4", category: ayn, feedback: "Word 4 begins with ayn, so this tanwin is izhar." }
+          - { id: d, text: "Verse 22, words 9 and 10", category: ayn, feedback: "Word 10 begins with ayn, so this tanwin is izhar." }
+        after: "That makes five izhar cases in verses 20 to 22, counting the one in the worked example."
+        hint: "Look at the first letter of the second word in each pair."
+
+  - id: repair
+    title: Leave the others out
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Not every case here is clear. In verse 22, words 1 and 2 put a nun sakinah before ya, so that pair merges. In verse 20, words 8 and 9 put one before dal, so it is hidden. Do not tag them izhar because they sit near izhar cases.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In verse 29, a nun sakinah ends word 9, and word 10 begins with the soft h. A reader carries straight on. Which tag and reason are right?"
+        options:
+          - { id: izhar, text: "Izhar, because the soft h is one of the six throat letters.", correct: true, feedback: "Yes. The same test works outside verses 20 to 22." }
+          - { id: verses, text: "No izhar, because izhar is found only in verses 20 to 22.", feedback: "Those were this lesson's practice verses. The rule follows the letters, wherever they are." }
+          - { id: hidden, text: "Hidden, because the soft h is a quiet sound next to the nun.", feedback: "Do not decide by how a letter seems. The soft h is in the throat group." }
+        reason:
+          prompt: Which clue did the work?
+          options:
+            - { id: next, text: "The letter that begins word 10.", correct: true, feedback: "Yes. It is the next letter that decides." }
+            - { id: number, text: "The number of the verse.", feedback: "Verse numbers help you find a place. They do not choose a rule." }
+            - { id: size, text: "The length of word 9.", feedback: "Length does not choose a rule. Look ahead." }
+        unsure: "Which list is the soft h in?"
+        hint: "Ask what follows the nun."
+        retry:
+          prompt: "Another one. In verse 30, a nun sakinah ends word 3, and word 4 begins with hamza. A reader carries straight on. What is the tag?"
+          options:
+            - { id: izhar, text: "Izhar, since hamza is a throat letter.", correct: true, feedback: "Yes. Hamza is one of the six." }
+            - { id: merge, text: "Merging, since the two words are read on.", feedback: "Reading on lets a rule apply, but which rule depends on the next letter." }
+            - { id: none, text: "No rule, since hamza begins a new word.", feedback: "A rule can apply across two words when there is no stop." }
+
+recall:
+  - { id: qr-g07.u5.l20.r1, q: "How many izhar cases does this lesson find in verses 20 to 22?", a: "Five: one in verse 20, two in verse 21 and two in verse 22." }
+  - { id: qr-g07.u5.l20.r2, q: "Why are words 3 and 4 of verse 22 tagged izhar?", a: "A tanwin is followed by ayn, which is one of the six throat letters." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with four columns: verse, words, next letter, tag. Fill in one row for each of the five izhar cases inside verses 20 to 22, stopping at the end of each verse. Then add one row from verse 22 that is not izhar, and say why.

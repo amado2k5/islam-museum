@@ -1,0 +1,24 @@
+# Unit 3 pictures for hd-g10. Same fields as assets/register.yaml.
+assets:
+- id: hd-g10-u3-narrow-point
+  kind: diagram
+  file: hd-g10-u3-narrow-point.svg
+  status: original
+  title: One narrator early, many later
+  concept: A report can be widely passed on later and still rest on one narrator at an early point, as in al-Tirmidhi's example.
+  alt_before: A diagram read from left to right. A box reads Father, joined to a box reading Abu al-Ushara, joined to a box reading Hammad ibn Salama. From the last box five lines spread out to five boxes, under a label reading Many others.
+  text_equivalent:
+  - The first box is the father of Abu al-Ushara.
+  - Abu al-Ushara takes the report from him.
+  - Hammad ibn Salama takes it from Abu al-Ushara, and it is known only through Hammad.
+  - From Hammad, lines spread to many people.
+  - The path is single before Hammad passes it on and wide afterwards.
+  caption: A teaching diagram of al-Tirmidhi's example. The number of boxes on the right is not a count.
+  misconception: That many people at the far end mean many separate routes back to the start.
+  rights: 'Drawn for this course by an AI system, to the school''s brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0.'
+  provenance: Drawn as SVG code by Claude Sonnet 5.5, 16 December 2026. No third-party material.
+  reviewer: 'None yet: no scholar or teacher has checked it.'
+  needs_human: A scholar should confirm the shape of the example against the Arabic text.
+  used_in:
+  - hd-g10.u3
+  - hd-g10.u3.l11

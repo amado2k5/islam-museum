@@ -1,0 +1,132 @@
+id: ih-g08.u5.l18
+unit: ih-g08.u5
+number: 18
+slug: what-he-praised
+title: Praise with a name on it
+question: What did he praise?
+outcome:
+  id: ih-g08.u5.o2
+  can: report a traveller's praise with its speaker and say how he came to know it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: praise, term: praise, plain: "words that say someone or something is good" }
+  - { id: hearsay, term: second-hand report, plain: "something a person heard from others and did not see" }
+sources: [ "w:museum-records" ]
+
+steps:
+  - id: open
+    title: Who says so?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class poster says: "The people of Walata were generous." A pupil asks, "Says who?" The poster does not answer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is missing from the poster's sentence?
+        options:
+          - { id: speaker, text: "The person who is giving the praise.", correct: true, feedback: "Yes. Praise is someone's view, so the label should name that person." }
+          - { id: map, text: "A drawing of the town.", feedback: "A drawing would not tell us whose view this is." }
+          - { id: longer, text: "More words about how generous they were.", feedback: "More praise would still have no speaker." }
+        unsure: "Ask: could two visitors see the same town and say different things?"
+        hint: "Think about the pupil's question."
+
+  - id: read
+    title: Read what he praised
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Ibn Battuta says that the people of Walata treated him generously. He names the judge, Muhammad ibn Abd Allah ibn Yanumar, and the judge's brother Yahya, a teacher. He describes the Massufa people of Walata as Muslims who keep the prayers, study religious law and learn the Qur'an by heart.
+
+          These are his reports of what he met in one town. We pass them on with his name.
+      - type: more
+        title: Where this comes from
+        text: Praise in the report.
+        source: w:museum-records
+      - type: gloss
+        term: praise
+      - type: text
+        text: |
+          In the city of Mali he met the judge, Ali ibn Abd al-Rahman al-Jami'i. He calls him a good man of noble character.
+
+          He also praises an earlier ruler, Mansa Musa. He calls him generous and virtuous, and says Musa gave a man named Abu Ishaq al-Sahili four thousand mithqals of gold in one day.
+      - type: gloss
+        term: hearsay
+      - type: text
+        text: |
+          Look at *how* he knew. Musa was a ruler before Mansa Sulayman, who was on the throne during the visit. Ibn Battuta records the gift about this earlier ruler, and he did not see it. So the gift story is a *second-hand report*. It may be true.
+      - type: example
+        title: A worked example
+        setup: "Turn this into a label sentence: the judge in Mali was a good man."
+        moves:
+          - { label: Name the speaker, text: "Ibn Battuta says..." }
+          - { label: Name who is praised, text: "...the judge Ali ibn Abd al-Rahman..." }
+          - { label: Keep it as his view, text: "...was a good man of noble character." }
+
+  - id: sort
+    title: Seen or heard?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: how
+        evidence: guided
+        prompt: How did Ibn Battuta come to know each thing?
+        categories:
+          - { id: met, label: "He met these people" }
+          - { id: told, label: "He did not see it" }
+        items:
+          - { id: walata, text: "Ibn Battuta says the townspeople of Walata treated him generously.", category: met, feedback: "This happened to him during his stay." }
+          - { id: judge, text: "Ibn Battuta called the judge in the city of Mali a good man.", category: met, feedback: "He says he met the judge." }
+          - { id: gift, text: "Mansa Musa gave al-Sahili four thousand mithqals in one day.", category: told, feedback: "He records this about an earlier ruler. He did not see it." }
+        hint: "Which one happened before this visit?"
+
+  - id: repair
+    title: Keep it his
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to drop the speaker and write "Mali's people were all generous." He met some people in some places. Praise of them is not a measurement of everyone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up visitor writes: "The baker gave me bread. My host says the old mayor once paid for a whole bridge."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence reports the bridge fairly?
+        options:
+          - { id: heard, text: "The visitor says a host told them the old mayor once paid for a bridge.", correct: true, feedback: "Yes. It keeps both speakers: the host and the visitor." }
+          - { id: saw, text: "The visitor saw the old mayor pay for a bridge.", feedback: "The visitor heard it from a host. Nothing says they saw it." }
+          - { id: fact, text: "The old mayor paid for a bridge.", feedback: "That drops who said it and states it as settled." }
+        reason:
+          prompt: Why does the chain of speakers matter?
+          options:
+            - { id: check, text: "It shows who to ask and how far the writer is from the event.", correct: true, feedback: "Right." }
+            - { id: false, text: "It shows that the story must be false.", feedback: "A second-hand report can still be true." }
+            - { id: longer, text: "It makes the label sound more serious.", feedback: "The point is how we know, not how it sounds." }
+        unsure: "Mark which words the visitor saw and which were told to them."
+        hint: "Who was there when the bridge was paid for?"
+        retry:
+          prompt: "Another one. A made-up note says: \"My guide was kind to me. He says his grandfather built the well.\" How should the well be reported?"
+          options:
+            - { id: heard, text: "The writer says the guide told them his grandfather built the well.", correct: true, feedback: "Yes." }
+            - { id: saw, text: "The writer watched the guide's grandfather build the well.", feedback: "The note says the guide told this. It does not say the writer saw it." }
+            - { id: kind, text: "The well was built by a kind family.", feedback: "Kindness is said of the guide, not of the builder." }
+
+recall:
+  - { id: ih-g08.u5.l18.r1, q: "Name two things Ibn Battuta praises or speaks well of.", a: "For example: the generous townspeople of Walata, the prayer and study of the Massufa, the judge in the city of Mali, or Mansa Musa's generosity." }
+  - { id: ih-g08.u5.l18.r2, q: "Why is the story of Mansa Musa's gift a second-hand report?", a: "It is about an earlier ruler. Ibn Battuta records it, but he did not see it." }
+
+paper:
+  title: Without a screen
+  text: |
+    On three slips write: "Walata's people treated him generously", "The judge in Mali is a good man", "Mansa Musa gave a large gift of gold in one day". On each slip add "Ibn Battuta says". Mark the slip about something he did not see. The answers are on the answer page for this lesson.

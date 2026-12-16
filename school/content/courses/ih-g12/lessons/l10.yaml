@@ -14,7 +14,7 @@ terms:
   - { id: recruitment, term: recruitment agreement, plain: "an agreement between states about taking people on for work" }
   - { id: community, term: community, plain: "people who share a place, a tie or a practice" }
   - { id: limit, term: limit of a source, plain: "something the source does not tell you, even if you would like to know it" }
-sources: ["w:ih12-bpb-recruitment"]
+sources: ["w:ih12-bpb-recruitment", "w:ih12-aa-1964"]
 
 steps:
   - id: open
@@ -52,11 +52,15 @@ steps:
         text: |
           The Bundeszentrale fuer politische Bildung (bpb), in Germany, reports the following. West Germany and Turkey signed a recruitment agreement on 30 October 1961, for work limited in time. About 870,000 workers came from Turkey before recruitment stopped in 1973. In the same period about half a million people went back.
 
-          bpb says that contracts were at first limited to two years, but that many firms soon set that rule aside. Some family members may have come earlier; after the stop, many, mainly women and children, joined workers between 1974 and 1980.
+          bpb says that contracts were at first limited to two years, but that many firms soon set that rule aside. The German Foreign Office says that the two-year limit first planned was set aside in 1964. Some family members may have come earlier; after the stop, many, mainly women and children, joined workers between 1974 and 1980.
       - type: more
         title: Where these facts come from
         text: "Bundeszentrale fuer politische Bildung, a page in German about the 1961 recruitment agreement, read by the AI that wrote this course on 16 December 2026. The school states the facts in its own words."
         source: w:ih12-bpb-recruitment
+      - type: more
+        title: A second official account
+        source: "w:ih12-aa-1964"
+        text: "A German Foreign Office page on the agreement, restated in the school's words."
       - type: gloss
         term: recruitment
       - type: gloss

@@ -1,0 +1,138 @@
+id: hd-g10.u7.l28
+unit: hd-g10.u7
+number: 28
+slug: a-confident-grading-in-a-message
+title: A confident message
+question: What do you do with a confident grading in a message?
+outcome:
+  id: hd-g10.u7.o4
+  can: check a forwarded grading by asking who graded, where, and about which wording
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+  - { id: forwarded, term: forwarded message, plain: "a message passed on by someone who did not write it" }
+  - { id: confident, term: confident, plain: "said as if it were certain" }
+sources: ["q:49:6"]
+
+steps:
+  - id: open
+    title: It arrives in capital letters
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented message reaches Adam: "THIS REPORT IS 100% SOUND. All scholars agree. Send it to ten people." A report is pasted below. No book or name is given.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the sure tone of the message tell Adam about the grading?
+        options:
+          - id: tone
+            text: How it is said, not what supports it or where it is from.
+            correct: true
+            feedback: "Read on and test it with three questions."
+          - id: more
+            text: That the writer has checked more books than usual.
+            feedback: "Keep this guess, and look for any sign of a book in the message."
+          - id: agree
+            text: That the scholars really do all agree about it.
+            feedback: "Keep this guess, and ask who those scholars are and where they wrote it."
+        unsure: "Ask what a reader could check after reading only this message."
+        hint: "Separate how something is said from what supports it."
+
+  - id: read
+    title: Check before acting
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What the verse says
+        teach: |
+          This verse speaks to believers. If a wrongdoer brings them news, they are to check it, so that they do not harm people without knowing and then regret what they did.
+        applies: |
+          We do not say the sender of this message is a wrongdoer. We borrow one habit: check news before you act on it. The verse does not mention gradings.
+      - type: gloss
+        term: forwarded
+      - type: gloss
+        term: confident
+      - type: text
+        text: |
+          Three questions turn a confident line into something you can check.
+
+          **Who** graded it? A named person, not "scholars".
+
+          **Where**? A book, with an edition or number.
+
+          **Which wording**? A scholar may grade one chain, one wording, or a report in the light of several routes. A message may paste other words beneath the grade.
+
+          Until you can answer, do not pass it on as graded. Saying "I could not trace this" is a complete and honest result.
+      - type: example
+        title: A worked example
+        setup: "An invented line: graded sound by a great imam."
+        moves:
+          - { label: Who, text: "Not answered: no name is given." }
+          - { label: Where, text: "Not answered: no book or number is given." }
+          - { label: Which wording, text: "Not answered: you cannot match the pasted words to a source." }
+      - type: safety
+        title: If a message pushes you
+        text: |
+          If a message threatens or frightens you, do not forward it, follow its links or give personal details. Tell a trusted adult; if that one does not help, tell another. In immediate danger, contact emergency services when it is safe. You need not prove a threat is real before asking for help.
+
+  - id: try
+    title: Put the checks in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: Order these steps for one forwarded grading. Each step uses what the one before found.
+        items:
+          - { id: name, text: "Find the name of the person said to have graded it." }
+          - { id: book, text: "Find the book by that person, and the place in it." }
+          - { id: words, text: "Compare the words there with the words in the message." }
+          - { id: say, text: "Report what matched, what did not and what you could not find." }
+        orders:
+          - [name, book, words, say]
+        why: "You need the name to find that person's book, the place to compare words, and the comparison before you can report it."
+        hint: "Ask which step needs the result of another."
+
+  - id: transfer
+    title: A new message
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented case. A message says, "al-Tirmidhi called this hasan sahih," and pastes a report about giving in charity. No number is given. Nour looks and cannot find these words with that grading.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should Nour report?
+        options:
+          - id: untraced
+            text: A name is given, but I have not traced these words with that grading.
+            correct: true
+            feedback: "Yes. You say what you found and do not fill the gap."
+          - id: forged
+            text: A name is given, but I could not find it, so the report is made up.
+            feedback: "Not finding something is not proof that it is made up. You may have searched the wrong place."
+          - id: fine
+            text: A name is given and he is well known, so the grading can be shared.
+            feedback: "A name is one answer of three. The place and the wording are still open."
+        unsure: "Which of the three questions has an answer here, and which do not?"
+        hint: "Ask what was found and what was not."
+        retry:
+          prompt: "Another invented case. A message gives a book and number. At that number, the words are different from the pasted ones. What do you report?"
+          options:
+            - { id: differ, text: "The place exists, but its words differ from those in the message.", correct: true, feedback: "Yes. The grading at that place may belong to other words than the ones pasted." }
+            - { id: match, text: "The book and number are real, so the pasted words are confirmed.", feedback: "The number is real, but the words did not match." }
+            - { id: whole, text: "The words differ, so the whole book must be unreliable to use.", feedback: "One mismatch in a message says nothing about the book." }
+
+recall:
+  - { id: hd-g10.u7.l28.r1, q: "What three questions check a grading in a message?", a: "Who graded it, where, and about which wording." }
+  - { id: hd-g10.u7.l28.r2, q: "Is it a finished result to say you could not trace a grading?", a: "Yes. It is honest. It does not show the report is false." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short message with a sure grading and no source. Under it write Who, Where and Which wording, and answer each with found or not found. Finish with one sentence you could honestly send back. Check: does your sentence avoid calling the report sound or false?
