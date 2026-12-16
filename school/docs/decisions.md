@@ -80,6 +80,8 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 
 **D27. Merges do not wait for the long checks (the founder, 16 December 2026, in chat: "do not wait for ci/build/test").** A course's pull request is merged without waiting for CI, the "Build School" run or the longer local test runs, including the browser tests. The build is still started after the merge and looked at once. Whatever had not finished at merge time is recorded as not run.
 
+**D28. Every grade gets all five courses, Islamic Studies included (the founder, 16 December 2026).** For Grade 7 and every grade after it, the school writes Islamic Studies, Hadith, Islamic History, Qur'an and Arabic. A second session writes Grade 7 while the first finishes Grade 6; engine mechanisms for typed Arabic vocabulary and for pointing at words in a verse come from the Grade 6 session.
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.
