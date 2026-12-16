@@ -217,9 +217,11 @@ test("a surah's first verse says that its Arabic begins with the surah's opening
   // 103:1 is the first verse of its surah: Tanzil's Arabic carries the opening line, the English does not.
   assert.ok(verses["103:1"].text.startsWith(verses["1:1"].text), "the snapshot's 103:1 begins with the opening line");
   const lesson4 = readFileSync(join(out, LESSON4), "utf8");
-  const shown = (html, ref) => html.split(`>${esc(verses[ref].text)}</p>`);
+  // The opening line stands on its own line (a break element); the Arabic itself is unchanged.
+  const shown = (html, ref) => html.replaceAll('<br class="q-open">', "").split(`>${esc(verses[ref].text)}</p>`);
   const first = shown(lesson4, "103:1");
   assert.ok(first.length > 1, "lesson 4 shows 103:1");
+  assert.match(lesson4, /<br class="q-open">/, "word 1 starts its own line, after the opening");
   for (const after of first.slice(1)) assert.ok(after.startsWith('<p class="note opening-note">'), "the note follows the Arabic of 103:1 each time");
   assert.match(text(lesson4), /The Arabic begins with the line that opens the surah/);
   // The verses after the first carry no note, and neither does a verse from the middle of a surah.

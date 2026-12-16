@@ -1,0 +1,151 @@
+id: qr-g06.u6.l23
+unit: qr-g06.u6
+number: 23
+slug: if-we-had-listened
+title: If we had listened
+question: What do they wish they had done?
+outcome:
+  id: qr-g06.u6.o23
+  can: explain the two things named in verse 10, listening and thinking, with an everyday example
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: listen, term: listen, plain: "to pay attention to what is said, not just hear the sound" }
+  - { id: sense, term: have sense, plain: "to think and understand" }
+sources: ["q:67:10", "w:tafsir-ibn-kathir-abridged", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The teacher explains how to do a task. Sami hears her voice while he draws. Later he says, "I wish I had listened."
+
+          Verse 10 also looks back with a wish.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A warner came and they denied. What might they now wish?
+        options:
+          - id: heed
+            text: That they had paid attention and thought about it.
+            correct: true
+            feedback: "Yes. Read the verse and find the two things it names."
+          - id: louder
+            text: That the warner had never spoken to them.
+            feedback: "The verse looks at what they did themselves. Read it and see."
+          - id: richer
+            text: That the warner had given them more time.
+            feedback: "The verse does not speak of time. See what it names."
+        unsure: "Think of Sami. What would he change about himself?"
+        hint: "A wish that looks back is often about what we did ourselves."
+
+  - id: read
+    title: Read and explain
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:67:10"
+        teach: |
+          Verse 10 gives more of their words. If they had been used to *listening*, or had *sense*, they would not be among the people of the flames.
+        applies: |
+          The verse speaks of those who denied the warning, looking back. We can learn what the two words mean. We do not use the verse to judge a classmate who was not paying attention.
+      - type: gloss
+        term: listen
+      - type: gloss
+        term: sense
+      - type: more
+        title: What one commentary explains
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir explains that they mean: if we had listened or used our minds, we would not be here.
+      - type: verse
+        ref: "q:67:10"
+        numbered: true
+      - type: text
+        text: |
+          Following verse 10: in word 3 and again in word 8 there is a nun with a doubling sign (shaddah). It is held with a hum. In word 11 the word begins with al- before a sun letter, sin, so the lam (l) is not heard.
+      - type: more
+        title: Where these rules come from
+        source: "w:tuhfat-al-atfal"
+        text: |
+          Tuhfat al-Atfal, a short poem on recitation, gives the rule for the hum on a doubled nun and the rule for the lam before sun letters.
+      - type: text
+        text: |
+          Listening is more than hearing. It means letting the words in. Having sense means thinking about them: what do they say, and what should I do?
+
+          You can try both today with something small, such as an instruction at home. First take it in without doing something else. Then think about what it asks of you.
+      - type: example
+        title: A worked example
+        setup: "A guide at a museum says, \"Please do not touch the glass.\" A visitor wants to do both things well."
+        moves:
+          - { label: Listen, text: "Stop talking and take in the whole sentence." }
+          - { label: Think, text: "Ask what it means here: my hands stay off the cases." }
+
+  - id: try
+    title: Listen, think or neither
+    minutes: 3
+    blocks:
+      - type: sort
+        id: acts
+        evidence: guided
+        prompt: Which is each pupil doing?
+        categories:
+          - { id: listening, label: "Listening" }
+          - { id: thinking, label: "Thinking about it" }
+          - { id: neither, label: "Neither" }
+        items:
+          - { id: a, text: "Noor puts down her pencil and takes in every word.", category: listening, feedback: "She is giving her attention to what is said." }
+          - { id: b, text: "Idris asks himself why the rule was given.", category: thinking, feedback: "He is using his mind on what he heard." }
+          - { id: c, text: "Hana covers her ears and hums a tune.", category: neither, feedback: "The words cannot reach her." }
+          - { id: d, text: "Sami works out what he should now do differently.", category: thinking, feedback: "He is thinking the message through." }
+        hint: "Is the pupil taking the words in, working on them, or keeping them out?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Lina's coach says, "Drink water before we start." Lina wants to show both of the things verse 10 names, listening and sense.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which shows both?
+        options:
+          - id: both
+            text: She takes in what the coach says, thinks why it matters, and drinks some water.
+            correct: true
+            feedback: "Yes. She attends to the words and uses her mind on them."
+          - id: hear
+            text: She hears the coach's voice while chatting, and nods without knowing what was said.
+            feedback: "Hearing a voice is not yet listening. She does not know what was said."
+          - id: repeat
+            text: She can repeat the words exactly, but never wonders what they ask of her.
+            feedback: "The words reached her, but she has not thought about them."
+        reason:
+          prompt: What does having sense add to listening?
+          options:
+            - { id: think, text: "Thinking about what was heard.", correct: true, feedback: "Right. The words are understood and weighed." }
+            - { id: loud, text: "Hearing it a second time.", feedback: "A second hearing can help, but it is still hearing." }
+            - { id: agree, text: "Saying yes straight away.", feedback: "A quick yes may come without any thought." }
+        unsure: "Check each answer twice: did she take the words in, and did she think?"
+        hint: "Two things are asked for. Look for both."
+        retry:
+          prompt: "Another one. A pupil says verse 10 is a wish to have spoken more. What is the repair?"
+          options:
+            - { id: two, text: "It is about having listened or had sense.", correct: true, feedback: "Yes. These are the two things the verse names." }
+            - { id: speak, text: "It is about having argued with the warner for longer.", feedback: "Arguing is not named. Read the verse's two words." }
+            - { id: hide, text: "It is about having hidden from the warner more carefully.", feedback: "Hiding would keep the warning out. The verse wishes for the opposite." }
+
+recall:
+  - { id: qr-g06.u6.l23.r1, q: "Which two things does verse 10 name?", a: "Listening and having sense, which means thinking and understanding." }
+  - { id: qr-g06.u6.l23.r2, q: "How is listening different from just hearing?", a: "Listening is paying attention to what is said, not only catching the sound." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles labelled "listening" and "thinking". In each, write one thing you could do when someone gives an instruction. Then write under them, in your own words, what verse 10 says.
