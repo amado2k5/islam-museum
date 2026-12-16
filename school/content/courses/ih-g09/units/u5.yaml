@@ -1,0 +1,214 @@
+id: ih-g09.u5
+number: 5
+slug: unit-5
+title: After the conquests
+question: What changed after the Mongols arrived?
+intro: |
+  The story does not stop when a city is taken. Here you follow a Mongol state in Persia, two rulers who became Muslim, the Golden Horde and the Mamluks, and then sort what changed from what carried on.
+lessons: [ih-g09.u5.l1, ih-g09.u5.l2, ih-g09.u5.l3, ih-g09.u5.l4]
+likely_error: "Thinking that after 1258 everything ended."
+repair: "Look for what went on. Ask what was there before, whether it is there afterwards, and what evidence shows it."
+summary_points:
+  - "The Ilkhanate was a Mongol dynasty that ruled Persia and Mesopotamia; the Mamluks halted the Mongol advance at Ayn Jalut in 1260, though the rivalry went on."
+  - "Accounts name who guided or persuaded Berke and Ghazan to Islam. They do not let us see the rulers' hearts."
+  - "The Golden Horde and the Mamluk sultanate were separate powers, and Berke proposed to Baybars a joint struggle against Hulagu."
+  - "After 1258 some things changed and others carried on. An Abbasid held the caliph's title again in Cairo, where the record describes the caliphs as without worldly power."
+key_visual: ih-g09-u5-timeline
+handout:
+  title: Before and after
+  task: |
+    Draw a table with two columns, Before 1258 and After 1258, and three rows: caliph; who ruled Persia; who ruled Egypt. Use these facts: the Abbasid caliphate began in 750; Baghdad, founded in 762, became its capital, and the caliphate there ended in 1258; an Abbasid line was set up in Cairo in about 1261, which the record describes as without worldly power; the Ilkhans ruled Persia from about 1256; the Mamluks ruled Egypt from about 1250. Where the facts do not say who ruled earlier, write "not covered". Mark one row as a continuity and write one sentence of evidence.
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: ih-g09.u5.inv
+  title: A before-and-after table
+  minutes: 30
+  brief: "An invented exhibition wants a small table that shows what changed and what carried on around 1258. You work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: cards
+      title: Open the cards
+      minutes: 8
+      blocks:
+        - type: inspect
+          id: file
+          prompt: Open each card and note what it says, and when.
+          clues:
+            - { id: cal, label: Card 1, reveal: "The museum's records date the Abbasid caliphate from 750 to 1258. Its capital, Baghdad, was founded in 762." }
+            - { id: per, label: Card 2, reveal: "The Ilkhanate, a Mongol dynasty, ruled Persia; the museum's data gives 1256 to 1335, resting on one source." }
+            - { id: egy, label: Card 3, reveal: "The Mamluk state ruled Egypt and Syria from about 1250 to 1517." }
+            - { id: cai, label: Card 4, reveal: "An Abbasid line was set up as caliphs in Cairo in about 1261. The record describes them as without worldly power." }
+    - id: sort
+      title: Test each card
+      minutes: 10
+      blocks:
+        - type: sort
+          id: cards-sort
+          evidence: guided
+          prompt: "Measured against the year 1258, what does each card's dates show?"
+          categories:
+            - { id: ended, label: Ended in 1258 }
+            - { id: began, label: Began after 1258 }
+            - { id: went, label: Began before 1258 and ran long after }
+          items:
+            - { id: a, text: "The Abbasid caliphate in Baghdad, ending in 1258.", category: ended, feedback: "Its end falls in 1258." }
+            - { id: b, text: "The line of caliphs set up in Cairo, from about 1261.", category: began, feedback: "This line in Cairo starts after 1258, though the family and title are older." }
+            - { id: c, text: "The Mamluk state, about 1250 to 1517.", category: went, feedback: "It was there before 1258 and long after." }
+            - { id: d, text: "The Ilkhanate, about 1256 to 1335.", category: went, feedback: "It began a little before 1258 and ran long after, on these dates from one source." }
+          after: "Notice Card 4: a new line in a new city, carrying an old title."
+          hint: "Look at the start and end years on each card."
+    - id: write
+      title: Build the table
+      minutes: 12
+      blocks:
+        - type: teachback
+          id: table
+          prompt: "Make your table with columns Before, After and Evidence. Use three rows: caliph, Persia, Egypt. Name at least one continuity."
+          model: |
+            Caliph: before, in Baghdad; after, a title held in Cairo from about 1261, described as without worldly power. Evidence: the museum's record, drawing on al-Suyuti.
+
+            Persia: just before 1258, the Ilkhans (from about 1256); after, the Ilkhans. This is a continuity across 1258. Who ruled before 1256 is not covered. Evidence: the museum's record, one source for the dates.
+
+            Egypt: before and after, Mamluk rule. This is a continuity. Evidence: the museum's record, "about 1250".
+          criteria:
+            - "Each row has a before and an after, or says it is not covered."
+            - "At least one row is marked as a continuity."
+            - "Each row names where the information comes from."
+  product: "A three-row before-and-after table with at least one continuity and a source note on each row."
+  self_check:
+    - "No box says more than the cards give."
+    - "At least one continuity is marked and explained."
+    - "Uncertain or approximate dates are labelled as such."
+  paper: "Copy the four cards by hand: Abbasid caliphate from 750, ending in Baghdad (founded 762) in 1258; Ilkhanate about 1256 to 1335; Mamluks about 1250 to 1517; Cairo caliphs from about 1261, described as without worldly power. Then draw your table from them."
+checks:
+  a:
+    id: ih-g09.u5.ca
+    title: Check A
+    items:
+      - id: ih-g09.u5.ca.1
+        goal: ih-g09.u5.o17
+        kind: recall
+        rationale: "Recall of what the Ilkhanate was, from lesson 17."
+        type: choice
+        prompt: "Which lands did the Ilkhanate mainly rule?"
+        options:
+          - { id: persia, text: "Persia and Mesopotamia.", correct: true, feedback: "Yes. The record calls it essentially a Persian state that also took in Mesopotamia." }
+          - { id: egypt, text: "Egypt and the Hijaz.", feedback: "Those were Mamluk lands." }
+          - { id: steppe, text: "The Qipchaq steppe.", feedback: "That was the land of the Golden Horde." }
+        unsure: "Think about where Hulagu's dynasty was based."
+        hint: "Recall which state the lesson called essentially Persian."
+      - id: ih-g09.u5.ca.2
+        goal: ih-g09.u5.o18
+        kind: meaning
+        rationale: "Difference between a report and a motive, from lesson 18."
+        type: choice
+        prompt: "What is a motive?"
+        options:
+          - { id: reason, text: "The reason inside a person for doing something.", correct: true, feedback: "Yes. That is why a writer's report of an act does not by itself give a motive." }
+          - { id: event, text: "Something a person did that others could watch.", feedback: "That is an act, which can be reported. A motive is inside." }
+          - { id: date, text: "The year in which a writer set down an event.", feedback: "That is about when something was written, not why it was done." }
+        unsure: "Think about the question why."
+        hint: "Ask which of these could not be seen by a bystander."
+      - id: ih-g09.u5.ca.3
+        goal: ih-g09.u5.o20
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading the verse cited in lesson 20 closely."
+        type: choice
+        prompt: "According to the verse shown, for what are people made into nations and tribes?"
+        options:
+          - { id: know, text: "So that they may know one another.", correct: true, feedback: "Yes. The verse gives this purpose." }
+          - { id: rule, text: "So that some may rule over others.", feedback: "The verse shown says nothing about ruling." }
+          - { id: apart, text: "So that each may live apart from the rest.", feedback: "The verse speaks of knowing one another, not of living apart." }
+        unsure: "Read the second sentence of the English."
+        hint: "Find the words after the mention of nations and tribes."
+      - id: ih-g09.u5.ca.4
+        goal: ih-g09.u5.o19
+        kind: apply
+        rationale: "Comparing the two states, from lesson 19."
+        type: choice
+        prompt: "A card says: \"A ruler of this state sent an envoy to Baybars about fighting Hulagu.\" Which state?"
+        options:
+          - { id: horde, text: "The Golden Horde.", correct: true, feedback: "Yes. It was Berke's envoy." }
+          - { id: ilk, text: "The Ilkhanate.", feedback: "Hulagu led that side; the envoy was about fighting him." }
+          - { id: mam, text: "The Mamluk sultanate.", feedback: "Baybars was its sultan, so the envoy came to it." }
+        unsure: "Who was the envoy sent to, and against whom?"
+        hint: "Work out who was writing, and who the plan was against."
+      - id: ih-g09.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error that everything ended, weighing what each piece of evidence can show."
+        type: choice
+        prompt: "An invented city lost its royal court in a war. A fee book shows its craft schools taking pupils for a century after. Which conclusion do the two facts support?"
+        options:
+          - { id: both, text: "The court was lost, while craft teaching went on for a long time.", correct: true, feedback: "Yes. Each half rests on one of the facts, and neither is stretched." }
+          - { id: all, text: "Craft teaching went on, so the war cannot have changed the schools.", feedback: "Going on does not show that nothing changed inside the schools." }
+          - { id: none, text: "The schools lasted because the new rulers chose to support them.", feedback: "Neither fact says who supported the schools or why they lasted." }
+        unsure: "What does each fact show, and what does it leave open?"
+        hint: "Ask which fact stands behind each part of a sentence."
+  b:
+    id: ih-g09.u5.cb
+    title: Check B
+    items:
+      - id: ih-g09.u5.cb.1
+        goal: ih-g09.u5.o19
+        kind: recall
+        rationale: "Recall of the Mamluk centre, from lesson 19."
+        type: choice
+        prompt: "Where was the Mamluk sultanate centred?"
+        options:
+          - { id: cairo, text: "Cairo.", correct: true, feedback: "Yes. It ruled Egypt, Syria and the Hijaz from there." }
+          - { id: saray, text: "Saray.", feedback: "Saray was the seat of the Golden Horde." }
+          - { id: tabriz, text: "Tabriz.", feedback: "Tabriz was Ghazan's capital, in the Ilkhanate." }
+        unsure: "Think of where the caliphs were set up again in 1261."
+        hint: "Recall which city the lesson linked with Egypt."
+      - id: ih-g09.u5.cb.2
+        goal: ih-g09.u5.o17
+        kind: meaning
+        rationale: "Meaning of dynasty, from lesson 17."
+        type: choice
+        prompt: "What does it mean to call the Ilkhanate a dynasty?"
+        options:
+          - { id: line, text: "Its rulers came one after another from one family.", correct: true, feedback: "Yes. A dynasty is a line of rulers from one family." }
+          - { id: raid, text: "It was one army that made a single short raid.", feedback: "A raid is an event, not a line of rulers." }
+          - { id: city, text: "It was a single city with a famous market.", feedback: "A dynasty is made of rulers, not of one city." }
+        unsure: "Think of rulers following one another."
+        hint: "Think about what links one ruler to the next."
+      - id: ih-g09.u5.cb.3
+        goal: ih-g09.u5.o20
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading what the verse says about who is noblest, from lesson 20."
+        type: choice
+        prompt: "In Pickthall's English shown, who is noblest in the sight of Allah?"
+        options:
+          - { id: conduct, text: "The one who is best in conduct.", correct: true, feedback: "Yes. The verse says this." }
+          - { id: tribe, text: "The one from the strongest tribe.", feedback: "The verse names tribes, but does not rank them by strength." }
+          - { id: nation, text: "The one from the oldest nation.", feedback: "The verse says nothing about the age of nations." }
+        unsure: "Read the sentence that begins with the word noblest."
+        hint: "Find what the verse uses to measure nobility."
+      - id: ih-g09.u5.cb.4
+        goal: ih-g09.u5.o18
+        kind: apply
+        rationale: "Keeping reports and motives apart, from lesson 18, with a new case."
+        type: choice
+        prompt: "An invented record says: \"The queen joined the faith after a scholar spoke with her.\" What can you say?"
+        options:
+          - { id: after, text: "The record puts her joining after a talk with a scholar.", correct: true, feedback: "Yes. It states the order of events only." }
+          - { id: fear, text: "The scholar's arguments are what led her to join.", feedback: "A talk came first, but the record does not say its arguments were the reason." }
+          - { id: gain, text: "She had not thought about the faith before the talk.", feedback: "The record says nothing about what she thought earlier." }
+        unsure: "What words are really in the record?"
+        hint: "Ask whether the sentence adds a reason."
+      - id: ih-g09.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, weighing two notes of different reach."
+        type: choice
+        prompt: "An invented company's letter says its head office closed in May. A pay list shows two of its workshops paying staff in June. What can a reader say?"
+        options:
+          - { id: look, text: "The office closed, and at least two workshops carried on.", correct: true, feedback: "Yes. It keeps what ended apart from what the pay list shows going on." }
+          - { id: agree, text: "The office closed, so the June pay was probably for old work.", feedback: "That may be possible, but neither note says so." }
+          - { id: deny, text: "Two workshops paid staff, so the company lost very little.", feedback: "The pay list does not measure how much was lost." }
+        unsure: "What does each note cover?"
+        hint: "Ask what each note records, and how far it reaches."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

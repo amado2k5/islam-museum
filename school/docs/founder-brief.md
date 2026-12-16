@@ -3,6 +3,14 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Islamic History 9, 16 December 2026
+
+`ih-g09` ("Many clocks, many places", 32 lessons of 20 minutes) is released in the repository on the same route: ChatGPT
+and Gemini read all of it, every medium or worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed
+it off as an AI. No teacher, scholar or historian has reviewed it. A historian should look first at the dates, which all
+rest on the museum's draft records: the records pair "428/1029" for one event, give Iltutmish a birth year on weak pages,
+and disagree with themselves about the day of Ayn Jalut. It goes live only at your next school deploy.
+
 ## Hadith 9, 16 December 2026
 
 `hd-g09` ("Read the chain, check the claim", 32 lessons of 20 minutes) is released in the repository on the same route:

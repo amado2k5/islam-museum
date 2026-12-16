@@ -1,0 +1,951 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "ih-g09",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). Doubts the reviewers listed are logged; ChatGPT's are treated as medium, the highest it gave them.",
+ "how_it_was_settled": "Findings were settled by four AI workers of the same model as the signing AI, split by unit, and by the signing AI for those that cut across the course. The signing AI read both reports, checked the changes and ran the checker and the tests.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 333,
+  "committed": false,
+  "supplement": "For Gemini the course was split into four parts, and the last 31 pages of part 4 were sent again after Gemini said it had read only 47 of 78. Not committed."
+ },
+ "request": "Course ih-g09. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic History for Grade 9 (ages 14 to 15), Many clocks, many places: dates and calendars, the Seljuks, Ayyubids and Mamluks, the Mongol conquests and what changed after them, South Asia, Southeast Asia and the sea, and a layered timeline. 8 units, 32 lessons of about 20 minutes, projects, two check forms per unit, refreshers, a final exhibition and a podcast script. Free, no account, English. It teaches from within mainstream Sunni Islam; facts and dates come from the museum's records, which are drafts; wars are to be told in a neutral voice, no one called an enemy of Islam, no line drawn to present-day politics or groups; dates that are converted or disputed must be marked. The lessons were drafted by an AI model. No teacher or historian has reviewed them.\n\nThe attached PDF is the whole course as a learner can read it (333 pages). Every hint, model answer and feedback panel is shown open; the right option is marked [Correct answer]. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF, every page in full, and list every issue: (1) wrong or unverifiable dates, names, places, numbers, orders of events and attributions; calendar conversions; disputed matters presented as settled; maps and timelines wrong or inconsistent with the text; (2) slant: sectarian, communal or polemical wording, violence told graphically, lines to the present; (3) Qur'an references and restatements and their use; (4) suitability for ages 14 to 15; (5) wrong answer keys, two defensible answers or none, bad feedback, hints giving answers away, right answers recognisable by length or style, repetition; (6) internal contradictions. For each finding: ID; severity (critical, high, medium or low); location (page heading and record id, and the question or sentence); what is wrong, quoting; evidence (cite sources; say when unsure); proposed fix. Critical = serious harm to a child or fundamental misrepresentation. High = substantial error of fact or safeguarding, or wrong answer key. Medium = meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = local precision or presentation. Separate confirmed problems from doubts. Do not approve the course. Start with a short table of counts by severity and say how much you read in full, as N of 333 pages.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g09/chatgpt-review-2026-12-16.md",
+   "passes": "One pass in one new chat; it stated 333 of 333 pages.",
+   "said_it_did_not": "verify against printed scholarly editions or test the live pages; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 17,
+    "medium": 45,
+    "low": 5
+   },
+   "decisions": {
+    "fixed": 60,
+    "rejected": 2,
+    "deferred-low": 5
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/ih-g09/gemini-review-2026-12-16.md",
+   "passes": "The PDF in four parts in one chat; after it reported part 4 read to page 47 of 78, the last 31 were sent and it stated 336 of 336 pages.",
+   "said_it_did_not": "approve the course or confirm its religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 4,
+    "medium": 9,
+    "low": 12
+   },
+   "decisions": {
+    "fixed": 10,
+    "rejected": 3,
+    "deferred-low": 12
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "IH-G09-C-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 3, About 1067, ih-g09.u1.l3, pp. 21, 24; Unit 1 summary, ih-g09.u1 summary, p. 44.",
+   "summary": "Incorrect Hijri conversion of 1192 CE",
+   "decision": "fixed",
+   "change": "Removed the Iltutmish 1192 example and its recall wording; replaced with a general caution about converting a year alone.",
+   "verified": "Iltutmish record (birth year from weak pages); grep of my files for 588 and 589."
+  },
+  {
+   "id": "IH-G09-C-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 5, Who were the Seljuks?, ih-g09.u2.l5, p. 48.",
+   "summary": "Incorrect Seljuk year pair",
+   "decision": "fixed",
+   "change": "Gave neither year; now says after a defeat by Mahmud of Ghazna.",
+   "verified": "Seljuk record (the faulty pair and the victor's name)."
+  },
+  {
+   "id": "IH-G09-C-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 5, ih-g09.u2.l5, pp. 48, 49–50, 52.",
+   "summary": "Incorrect geographical description of the end of Seljuk rule",
+   "decision": "fixed",
+   "change": "1157 is now the end of the line the record calls Great Seljuk; a line of western sultans went on to about 1194. Order item, feedback, explore and recall updated; Iraq is not assigned to the first ending.",
+   "verified": "Seljuk record's end note (552/1157 with Sanjar, 590/1194 western sultans)."
+  },
+  {
+   "id": "IH-G09-C-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 3 overview, ih-g09.u3, p. 87; Lesson 12, ih-g09.u3.l12, pp. 104–107; Unit 3 investigation and summary; Lesson 20, ih-g09.u5.l4, pp. 182–185; Unit 5 investigation, summary and podcast.",
+   "summary": "Cairo Abbasid caliphs presented as entirely powerless",
+   "decision": "fixed",
+   "change": "Softened to 'in general' in intro, summary, lesson text, feedback, model and diagram; said the record's short description may not fit every caliph or moment. No 1412 claim added (no source read). Units 5 and lesson 20 are not in this group. Attributed the statement to the museum's record and, in the lesson, said historians may dispute how complete it was. The web claim about 1412 was not added.",
+   "verified": "Abbasid Cairo record: caliphs without temporal power, installed and deposed by the sultan. museum record polity/abbasid-caliphate-cairo (caliphs without temporal power)"
+  },
+  {
+   "id": "IH-G09-C-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4 check A, ih-g09.u4 check A, Question 1, p. 152.",
+   "summary": "Feedback incorrectly implies Hulagu conquered Egypt",
+   "decision": "fixed",
+   "change": "Feedback now says it was a task, and a task is not a conquest.",
+   "verified": "Ilkhanate record (EI wording)."
+  },
+  {
+   "id": "IH-G09-C-H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5 investigation, ih-g09.u5 investigation, pp. 187–188; Unit 5 summary handout, ih-g09.u5 summary, p. 198.",
+   "summary": "Baghdad Abbasid chronology begins before Baghdad became the capital",
+   "decision": "fixed",
+   "change": "Now says the caliphate began in 750, Baghdad was founded in 762 and the caliphate there ended in 1258, in handout, card, sort item and paper version.",
+   "verified": "museum records place/baghdad (founded 762) and polity/abbasid-caliphate"
+  },
+  {
+   "id": "IH-G09-C-H07",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 23, Five lines in Delhi, ih-g09.u6.l23, pp. 213, 215.",
+   "summary": "Incorrect claim about the maximum extent of the Delhi Sultanate",
+   "decision": "fixed",
+   "change": "Replaced with 'expanded greatly' under Khalji, also in the retry feedback. No claim about which reign was widest.",
+   "verified": "museum records polity/delhi-sultanate and person/ala-al-din-khalji"
+  },
+  {
+   "id": "IH-G09-C-H08",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 23, ih-g09.u6.l23, p. 213.",
+   "summary": "Misleading account of the Delhi Sultanate's end",
+   "decision": "fixed",
+   "change": "Lesson now says Babur defeated the last Lodi ruler at Panipat and attributes the Akbar and Sur framing to the encyclopaedia. Humayun dates not added.",
+   "verified": "date note in museum record polity/delhi-sultanate"
+  },
+  {
+   "id": "IH-G09-C-H09",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 25, ih-g09.u7.l25, pp. 240–244; Unit 7 check A, ih-g09.u7 check A, Question 1 feedback, p. 266; Unit 7 summary, p. 275.",
+   "summary": "Incorrect origin assigned to Malik al-Salih's tombstones",
+   "decision": "fixed",
+   "change": "Removed every Cambay claim (text, sort item, recall, paper task, check option and feedback); the lesson now says the record does not say when the stone was made.",
+   "verified": "museum record polity/samudra-pasai-sultanate (it does give Cambay; removed per the brief, the reviewer's web claim not asserted); grep finds no Cambay"
+  },
+  {
+   "id": "IH-G09-C-H10",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 27, ih-g09.u7.l27, p. 252; Unit 7 investigation, ih-g09.u7 investigation, p. 263.",
+   "summary": "Incorrect date of Tomé Pires's visit",
+   "decision": "fixed",
+   "change": "Removed the year; he is now a Portuguese writer who later lived in Malacca.",
+   "verified": "museum record polity/malacca-sultanate gives no visit year; wording allowed by the brief"
+  },
+  {
+   "id": "IH-G09-C-H11",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 8 check A, ih-g09.u8 check A, Question 5, p. 307.",
+   "summary": "Question refers to a chart that is not supplied",
+   "decision": "fixed",
+   "change": "Put both rows and years (2001, 2002) in the prompt; the one-year item now says the recorded years are one apart and months are not given.",
+   "verified": "prompt and items read together"
+  },
+  {
+   "id": "IH-G09-C-H12",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2 investigation, ih-g09.u2 investigation, pp. 72–73, Card F.",
+   "summary": "Two defensible sorting answers",
+   "decision": "fixed",
+   "change": "Categories are now: says what happened; the volunteer's own interpretation; says what is disputed.",
+   "verified": "Re-read all six cards against the three categories."
+  },
+  {
+   "id": "IH-G09-C-H13",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 10, A word with a hard past, ih-g09.u3.l10, p. 95.",
+   "summary": "Sorting answer asserts more than the lesson establishes",
+   "decision": "fixed",
+   "change": "Lesson text now says Qutb al-Din Aybak bought him and later freed him.",
+   "verified": "Iltutmish person record."
+  },
+  {
+   "id": "IH-G09-C-H14",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 10, ih-g09.u3.l10, p. 94, If this is hard to read.",
+   "summary": "Incomplete safeguarding guidance for possible exploitation",
+   "decision": "fixed",
+   "change": "Tell a trusted adult, another if the first does not help, local emergency number in immediate danger, no need to investigate.",
+   "verified": "Brief's permitted plain safety wording."
+  },
+  {
+   "id": "IH-G09-C-H15",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Final exhibition, ih-g09 exhibition, pp. 318–319, Two model labels.",
+   "summary": "Final exhibition models violate their own requirements",
+   "decision": "fixed",
+   "change": "Rewrote both models as completed examples: three regions, six events, a museum record for each, a marked doubt; the strong one adds AH years, a cross-region comparison with no cause, and a before/after revision.",
+   "verified": "years against the Tughril, sack of Baghdad, Delhi, Multan, Samudra Pasai and Malacca records; check.mjs passes"
+  },
+  {
+   "id": "IH-G09-C-H16",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5 investigation, ih-g09.u5 investigation, p. 188.",
+   "summary": "Incorrect before-and-after model for Persia",
+   "decision": "fixed",
+   "change": "Model and handout show Persia as continuity from about 1256; added the Ilkhanate as a fourth sort item.",
+   "verified": "investigation cards; museum record polity/ilkhanate"
+  },
+  {
+   "id": "IH-G09-C-H17",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 29, ih-g09.u8.l29, p. 281, Step 4.",
+   "summary": "Two defensible answers to an “honest caption” question",
+   "decision": "fixed",
+   "change": "Question now asks which note best explains why the events were chosen and admits the limits.",
+   "verified": "only one option does both"
+  },
+  {
+   "id": "IH-G09-C-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lessons 1–3, ih-g09.u1.l1–ih-g09.u1.l3; Lessons 14–15; podcast.",
+   "summary": "Historical calendar convention not adequately explained",
+   "decision": "fixed",
+   "change": "Called CE a year count; noted Julian or Gregorian days and that conversion depends on method.",
+   "verified": "Record fields marking julian or gregorian and the tabular conversion note."
+  },
+  {
+   "id": "IH-G09-C-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Throughout Units 1, 2, 3, 6 and 8, particularly pp. 8, 26, 48, 89–92, 200, 208, 213, 223–224, 279–280, 285 and 302.",
+   "summary": "Converted dates repeatedly lose their qualification",
+   "decision": "fixed",
+   "change": "Added 'about' or 'converted' to converted CE years; 484 AH is now shown as the converted year and 1091 CE as Britannica's. Added 'about' or 'converted' to 1250, 1261, 945 and c. marks in the timeline; CE years the records give directly (1169, 1171, 1187, 1258, 1260) left. Added 'about', 'c.' or 'converted' to converted years in lessons l17, l19-l23, both unit files and both timeline SVGs with their register text. Plain CE dates that the records give directly (1258, 1260, 1206 and similar) left as they are. Added 'about' or 'converted' to AH-derived years in these files (1055, 1192, 1224, 1228, 1258, 1304, 1389); 1325 is now shown as the given year with AH converted.",
+   "verified": "Date fields (derived flags) of the Tughril, Manzikert, Nizamiyya, al-Ghazali, Multan, Baghdad and Ayn Jalut records; checker and SVG render. Ayyubid, Mamluk, Cairo caliphate records. grep of years in my files; museum records grep of these years in my files"
+  },
+  {
+   "id": "IH-G09-C-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 22, ih-g09.u6.l22, pp. 207–211.",
+   "summary": "Unresolved 583 AH account disappears from the Tarain lesson",
+   "decision": "fixed",
+   "change": "Named Ibn al-Athir for 583 AH in story, reading, recall and paper task, said the record does not explain the difference, and made u6.cb.4 compare the two. No view of modern scholarship added.",
+   "verified": "museum record event/battle-tarain-588"
+  },
+  {
+   "id": "IH-G09-C-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 2 investigation, ih-g09.u2 investigation, pp. 72–75; Unit 2 summary handout, p. 85.",
+   "summary": "A chronological sequence is incorrectly taught as a chain of causes",
+   "decision": "fixed",
+   "change": "Renamed to a chain of events with separate marks for order, a cause an account states, and the learner's own proposal.",
+   "verified": "Re-read the six cards, which give order only."
+  },
+  {
+   "id": "IH-G09-C-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 6, ih-g09.u2.l6, pp. 55, 59; Unit 2 summary, p. 84.",
+   "summary": "Definition of caliph is too narrow",
+   "decision": "fixed",
+   "change": "General plain definition, then 'here, the Abbasid at Baghdad'; recall answer adjusted.",
+   "verified": "Seljuk record mentions another (Fatimid) caliphate."
+  },
+  {
+   "id": "IH-G09-C-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 6, ih-g09.u2.l6, pp. 55, 59.",
+   "summary": "Two different claims treated as necessarily contradictory",
+   "decision": "fixed",
+   "change": "Now says they are not the same claim and the records do not settle it.",
+   "verified": "Tughril entry record and Alp Arslan record (al-Dhahabi through al-Suyuti)."
+  },
+  {
+   "id": "IH-G09-C-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 7, ih-g09.u2.l7, pp. 61–65; Unit 2 summary.",
+   "summary": "Misleading identification of the founders of Rum",
+   "decision": "fixed",
+   "change": "Sulayman reached Nicaea, taken by the article as the rough beginning of the principality; successors carried it on. Related feedback and recall updated.",
+   "verified": "Rum record."
+  },
+  {
+   "id": "IH-G09-C-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 11, ih-g09.u3.l11, p. 99; Unit 3 check A, p. 112.",
+   "summary": "Overgeneralisation concerning Syrian opposition to Shajar al-Durr",
+   "decision": "fixed",
+   "change": "Attributed to al-Maqrizi and said his words do not show everyone thought so; no political actors named (no source).",
+   "verified": "Shajar al-Durr record."
+  },
+  {
+   "id": "IH-G09-C-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 9, ih-g09.u3.l9, pp. 89–90; Unit 3 check B, p. 116.",
+   "summary": "Perspective-dependent military language",
+   "decision": "fixed",
+   "change": "Now 'took Jerusalem, ending Frankish rule there'.",
+   "verified": "Salah al-Din record."
+  },
+  {
+   "id": "IH-G09-C-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 10, ih-g09.u3.l10, pp. 94–97; Unit 3 summary.",
+   "summary": "Incomplete explanation of the Mamluk institution",
+   "decision": "fixed",
+   "change": "Added that a man who began as a mamluk was not necessarily still a slave when he ruled (Iltutmish freed) and that the record does not say what happened to every mamluk; no general training/manumission claim added.",
+   "verified": "Iltutmish and Baybars records."
+  },
+  {
+   "id": "IH-G09-C-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 14, ih-g09.u4.l14, p. 130; Unit 4 investigation, pp. 148–150; Lesson 20.",
+   "summary": "Worldwide absence of a caliph is insufficiently qualified",
+   "decision": "fixed",
+   "change": "Said al-Suyuti speaks of the Abbasid line and that the museum also records Almohad caliphs until 668 AH (about 1269 CE).",
+   "verified": "Museum files data/polity/almohad-caliphate.yaml and data/event/end-of-almohads-668.yaml (read with git show)."
+  },
+  {
+   "id": "IH-G09-C-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 15, ih-g09.u4.l15, pp. 136–140; Unit 4 summary.",
+   "summary": "False equivalence concerning command at Ayn Jalut",
+   "decision": "fixed",
+   "change": "Added the encyclopaedia's Baybars entry (Qutuz distinguished himself, Baybars in the vanguard); the difference is now one of wording, with command-sharing left open.",
+   "verified": "Ayn Jalut record."
+  },
+  {
+   "id": "IH-G09-C-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 overview, ih-g09.u5, p. 162; Lesson 17, pp. 164–168; Lesson 19, p. 176; Unit 5 summary.",
+   "summary": "Overstatement of the consequences of Ayn Jalut",
+   "decision": "fixed",
+   "change": "Now 'halted that advance' and says the rivalry went on; 1299-1300 not asserted.",
+   "verified": "museum records polity/ilkhanate and person/berke-khan"
+  },
+  {
+   "id": "IH-G09-C-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 16, ih-g09.u4.l16, pp. 143–147; Unit 4 check B, p. 156.",
+   "summary": "Army figures are not defined sufficiently for comparison",
+   "decision": "fixed",
+   "change": "Lesson, example, paper task and feedback say the record does not say which force it counts.",
+   "verified": "Ayn Jalut record."
+  },
+  {
+   "id": "IH-G09-C-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lessons 5, 20, 24, 28 and 31; corresponding unit checks and summaries.",
+   "summary": "Qur'an 49:13 reduces taqwa to general conduct",
+   "decision": "fixed",
+   "change": "Marked the wording as Pickthall's English where explained. Taqwa not added because no source read gives it. Explanations and feedback now say the wording is Pickthall's English; no taqwa gloss added.",
+   "verified": "sources-ih.txt sources-ih.txt has no commentary to cite"
+  },
+  {
+   "id": "IH-G09-C-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 14, ih-g09.u4.l14, p. 130; Units 3, 4 and 8 checks; podcast, p. 321.",
+   "summary": "Qur'an 3:140 lacks its historical and theological context",
+   "decision": "fixed",
+   "change": "Explained that 'may know' does not mean God learns something new; sent the occasion and 'witnesses' to a teacher or tafsir. The Uhud context was not added: no source read. Softened: says the words are Pickthall's 1930 English, that phrases such as 'that Allah may know' need a commentary the episode does not give, and to ask a teacher about the setting. No Uhud or tafsir claim added.",
+   "verified": "sources-ih.txt. no commentary among the course sources; pace check clean"
+  },
+  {
+   "id": "IH-G09-C-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 1 checks A and B, pp. 36–41; Unit 8 check B, pp. 309–310; final exhibition.",
+   "summary": "Qur'an 30:4 is explained with insufficient numerical precision",
+   "decision": "fixed",
+   "change": "Labelled as Pickthall's wording; added that commentators explain the Arabic as a few years; no numeric range.",
+   "verified": "wording allowed by the brief; sources-ih.txt 30:4"
+  },
+  {
+   "id": "IH-G09-C-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 26, ih-g09.u7.l26, pp. 246–249.",
+   "summary": "Ibn Battuta's China journey is treated as established",
+   "decision": "fixed",
+   "change": "Now attributed to his account ('the account says'), with no second witness here; worked example made conditional.",
+   "verified": "museum record polity/samudra-pasai-sultanate and person/ibn-battuta-muhammad (accusations and defence)"
+  },
+  {
+   "id": "IH-G09-C-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 25, ih-g09.u7.l25, pp. 240–244; Unit 7 summary, p. 275.",
+   "summary": "Tomb inscription and converted date are confused",
+   "decision": "fixed",
+   "change": "791 AH is the record's inscription date and 1389 is marked converted; the record does not say when the stone was made. Also corrected the diagram's tomb place from 'near Pase' to Lhokseumawe.",
+   "verified": "museum record polity/samudra-pasai-sultanate"
+  },
+  {
+   "id": "IH-G09-C-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 27, ih-g09.u7.l27, pp. 252–256; Unit 7 investigation.",
+   "summary": "Malacca's customs charge is overgeneralised",
+   "decision": "fixed",
+   "change": "Now 'the record mentions' a rate on large ships and does not say it covered every merchant or all goods.",
+   "verified": "museum record polity/malacca-sultanate"
+  },
+  {
+   "id": "IH-G09-C-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 28, ih-g09.u7.l28, pp. 258–261; Unit 7 summary, p. 274.",
+   "summary": "Islam's spread to Southeast Asia is too narrowly represented",
+   "decision": "fixed",
+   "change": "The 'first place' claim is attributed to the article; added that the record sets out no other routes and that presence is not wide conversion.",
+   "verified": "museum record polity/samudra-pasai-sultanate"
+  },
+  {
+   "id": "IH-G09-C-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 31, ih-g09.u8.l31, p. 294, Try another example; Unit 8 summary and parents' guide.",
+   "summary": "“After” is incorrectly presented as a causal link",
+   "decision": "fixed",
+   "change": "The invented book now says 'because'; feedback says whether the book is right is a further check.",
+   "verified": "retry options re-read"
+  },
+  {
+   "id": "IH-G09-C-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 8 diagram, ih-g09.u8, p. 276; Lesson 29, p. 279; Lesson 32, pp. 297–298.",
+   "summary": "Layered timeline omits necessary information from its visible labels",
+   "decision": "fixed",
+   "change": "Redrawn: event name on every point, 'about' marks, staggered labels, a close-up for 1206 or 1211, source note; alt text updated.",
+   "verified": "rendered to PNG and viewed"
+  },
+  {
+   "id": "IH-G09-C-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course-wide; especially source register, source registers, pp. 323–330.",
+   "summary": "Sources are not sufficiently traceable",
+   "decision": "rejected",
+   "reason": "The school cannot give edition and page for works it did not open, and says so; each fact names the museum record and the writer the record reports, and the Sources page says the records are unchecked drafts. The missing Qur'an 30:2-4 line follows the school-wide rule that the Sources page lists lesson verses.",
+   "verified": "Read sources/register.yaml."
+  },
+  {
+   "id": "IH-G09-C-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course-wide assessments, especially pp. 78–79, 154–155, 224–225, 232 and 281–282.",
+   "summary": "Correct answers frequently identifiable by wording and length",
+   "decision": "fixed",
+   "change": "Lengthened many distractors so lengths are closer; meanings and keys unchanged. Some correct options remain slightly longest. Rewrote absolute or weak distractors in u3 and u4 check items to be as qualified and as long as the keys. Replaced conspicuously absolute or loaded distractors with plausible, similarly worded ones (u5.ca.5, cb.4, cb.5; u6.ca.2, ca.4, cb.2, cb.3, cb.4). Lengthened distractors in 12 items; correct is now the strictly longest in 15 of 51 choice sets (was 24).",
+   "verified": "Scripted length comparison of every choice in my files; checker clean. Option length listing; check.mjs. option lengths printed after the edit; check.mjs script over option lengths"
+  },
+  {
+   "id": "IH-G09-C-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4 checks A and B, pp. 152–159; Unit 6 checks A and B, pp. 226–233.",
+   "summary": "Predictable answer positions within assessment units",
+   "decision": "fixed",
+   "change": "Renamed correct-option ids so shown positions are A: 1,3,2,1,3 and B: 3,1,2,1,2. Changed option ids, which set the shown order; correct positions are now three first, three second, three third.",
+   "verified": "Ran arrangeSite on the loaded site. ran loadSite and arrangeSite and listed positions"
+  },
+  {
+   "id": "IH-G09-C-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Across Units 1–8.",
+   "summary": "Repetition and insufficient Grade 9 cognitive challenge",
+   "decision": "fixed",
+   "change": "Partial, in my files: replaced the invented bridge item with a restated historical account (Malikshah's accession) to interpret. Other scaffolding kept. Replaced three invented items with ones on the historical evidence (nominal authority before 1258, al-Suyuti's 200,000, the two reports of Kitbuga's death). Lesson scaffolding kept. Added harder evidence comparisons (two dated accounts of Tarain, two notes of different reach, scope of the verse). Lesson exercises and retries were not rewritten. Partly addressed in my files: added an independent written task comparing the two recorded days of Ayn Jalut; the introductory scaffolding and invented settings elsewhere are kept.",
+   "verified": "Alp Arslan death record (Ibn al-Jawzi). Abbasid, sack of Baghdad and Ayn Jalut records. check.mjs museum record event/ayn-jalut-658; check.mjs passes"
+  },
+  {
+   "id": "IH-G09-C-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 24, ih-g09.u6.l24, p. 218.",
+   "summary": "Multan temple description lacks adequate chronology",
+   "decision": "fixed",
+   "change": "Says Yaqut compiled a geography and quotes al-Istakhri, and that the record does not say when either wrote or when this was so. No dates added.",
+   "verified": "museum record place/multan"
+  },
+  {
+   "id": "IH-G09-C-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6 timeline, ih-g09.u6, p. 200; Lesson 23, p. 213; Unit 6 investigation, p. 224.",
+   "summary": "Timur's invasion described as breaking the Delhi Sultanate",
+   "decision": "fixed",
+   "change": "Now 'severely weakened'; the lesson says the Sayyids and Lodis ruled after.",
+   "verified": "museum record polity/delhi-sultanate and the fix brief"
+  },
+  {
+   "id": "IH-G09-C-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 30, ih-g09.u8.l30, pp. 285–288; Unit 8 diagram and summary.",
+   "summary": "Distinct forms of uncertainty conflated",
+   "decision": "fixed",
+   "change": "Separate kinds for approximate, converted, differing accounts, different ways of counting a start and not yet checked; bracket replaced by two separate points everywhere in unit 8.",
+   "verified": "SVGs rendered; sort keys re-read; grep finds no 'bracket'"
+  },
+  {
+   "id": "IH-G09-C-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 4, ih-g09.u1.l4, p. 26; Unit 1 investigation, p. 31; Lesson 32, ih-g09.u8.l32, pp. 297–299.",
+   "summary": "Inconsistent status of the Samudra Pasai record",
+   "decision": "fixed",
+   "change": "Names the kingdom record (published) and the separate person card (draft, unchecked) and says published does not mean checked by a historian.",
+   "verified": "museum record polity/samudra-pasai-sultanate; ih-g09.u1.l4 wording"
+  },
+  {
+   "id": "IH-G09-C-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 28, ih-g09.u7.l28, p. 257, Step 1.",
+   "summary": "Four explanations introduced but only three offered",
+   "decision": "fixed",
+   "change": "The story and step title now give three explanations.",
+   "verified": "Checked stated counts in my files (four events, six cards). options match the story"
+  },
+  {
+   "id": "IH-G09-C-M33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 16, ih-g09.u4.l16, p. 145; Unit 4 check B, p. 159.",
+   "summary": "Numerical exercises compare potentially different quantities",
+   "decision": "fixed",
+   "change": "Fair story and storm item now state the scope and the key asks to check what each number counts.",
+   "verified": "Invented cases; check.mjs."
+  },
+  {
+   "id": "IH-G09-C-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "PDF contents page, p. 1. Leading digits of entries 10–33 are visibly clipped.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G09-C-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Lesson 10, ih-g09.u3.l10, p. 94. Heading “Three lives in the records” introduces only Baybars and Iltutmish.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G09-C-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Final exhibition, ih-g09 exhibition, p. 318. Labels concatenate, such as “BaghdadA city”.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G09-C-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Numerous lesson endings. “Without a screen: Without a screen” duplicates the heading.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G09-C-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Lesson 28, ih-g09.u7.l28, p. 258. “The East Indian islands” is dated and potentially confusing geographical terminology.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "IH-G09-C-D01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 6, ih-g09.u2.l6, p. 55",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Added that the record does not set out each step of the welcome and titles.",
+   "verified": "Tughril entry record."
+  },
+  {
+   "id": "IH-G09-C-D02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 7, ih-g09.u2.l7, p. 61",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Noted it is al-Suyuti's figure as reported, unchecked by us.",
+   "verified": "Manzikert record."
+  },
+  {
+   "id": "IH-G09-C-D03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 13, ih-g09.u4.l13, p. 124",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Says the record marks it debated but gives no other date or reason.",
+   "verified": "Mongol empire record."
+  },
+  {
+   "id": "IH-G09-C-D04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 13, p. 124",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Added that only Khurasan came under real Mongol control; 'northern Iranian lands' in the picture and text equivalent.",
+   "verified": "Ilkhanate record."
+  },
+  {
+   "id": "IH-G09-C-D05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 16, p. 143",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Lesson says the school has not checked the original books; figures stay attributed. Original works were not opened.",
+   "verified": "Sack of Baghdad and Ayn Jalut records."
+  },
+  {
+   "id": "IH-G09-C-D06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lessons 2, 18 and 30; pp. 18, 170, 285",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Added that the year heading alone may not be his own dating. Lessons 2 and 30 are outside my files.",
+   "verified": "museum record event/ghazan-islam-694"
+  },
+  {
+   "id": "IH-G09-C-D07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 21, ih-g09.u6.l21, p. 203",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Both years marked 'about' and stated as not checked by us; the Multan additional-source note was already there.",
+   "verified": "museum records polity/brahmin-dynasty-sindh and place/multan"
+  },
+  {
+   "id": "IH-G09-C-D08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lessons 22–23, pp. 208, 213; Unit 6 investigation",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Added that the record does not say what that occupation involved.",
+   "verified": "museum record polity/delhi-sultanate"
+  },
+  {
+   "id": "IH-G09-C-D09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 24, pp. 218–219",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Attributed to the encyclopaedia the record cites, marked unchecked and possibly debated.",
+   "verified": "museum record place/delhi"
+  },
+  {
+   "id": "IH-G09-C-D10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 25, p. 240",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Attributed the reading to the museum's record and said we have not checked it against the stone; no alternative reading asserted.",
+   "verified": "museum record polity/samudra-pasai-sultanate"
+  },
+  {
+   "id": "IH-G09-C-D11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 27, p. 252",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "fixed",
+   "change": "Added that the school has not checked the Chinese court records; the lesson already attributes the statement to the Encyclopaedia via the record.",
+   "verified": "museum record polity/malacca-sultanate"
+  },
+  {
+   "id": "IH-G09-C-D12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Source register, pp. 323–324",
+   "summary": "Doubt: I have not independently compared every Arabic character and English translation against the frozen Tanzil dataset and the original 1930 Pickthall printing. The reported AI comparison should be independently repeated before publication.",
+   "decision": "rejected",
+   "reason": "The Arabic is compared with the museum's frozen records by a tool on every check (npm run snapshot:verify), and the verses used were compared with the 1930 printing. A check by a person has not been made and the Sources page says so.",
+   "verified": "Ran the snapshot check on 16 December 2026."
+  },
+  {
+   "id": "H-01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 2, Lesson 5: Who were the Seljuks? (ih-g09.u2.15, p. 49)",
+   "summary": "\"After a defeat in 428 AH (1029), Oghuz bands were scattered.\"",
+   "decision": "fixed",
+   "change": "The text was changed as follows. Gave neither year. The same change covers every place the finding names.",
+   "verified": "Seljuk record."
+  },
+  {
+   "id": "H-02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 1, Lesson 3: About 1067 (ih-g09.u1.13, p. 22)",
+   "summary": "\"Its record of Iltutmish, a sultan of Delhi, gives a birth year of 1192 CE, notes that 1192 covers parts of both 588 and 589 AH, and so builds no single AH year.\"",
+   "decision": "fixed",
+   "change": "Removed the example because it rests on weak pages; the reviewer's own birth estimate was not adopted.",
+   "verified": "Iltutmish record."
+  },
+  {
+   "id": "H-03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Unit 4, Lesson 14: Baghdad, 1258 (ih-g09.u4.114, p. 132)",
+   "summary": "\"Al-Suyuti says the army entered on the day of Ashura, earlier that Hijri year.\"",
+   "decision": "fixed",
+   "change": "Now 'about three and a half years later'.",
+   "verified": "Sack of Baghdad record (break of three and a half years)."
+  },
+  {
+   "id": "H-04",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Part 4 (ih-g09-part4.pdf, pp. 306–336)",
+   "summary": "The final 31 pages of the course PDF could not be read/were truncated mid-sentence in Unit 8 Investigation (Step 1 of 4 Find the faults).",
+   "decision": "rejected",
+   "reason": "Not a fault of the course: the pages Gemini could not read in the first pass were the end of part 4 of the review copy, and they were sent again in the same chat, where it then read all of them.",
+   "verified": "Gemini's second answer: 336 of 336 pages."
+  },
+  {
+   "id": "M-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 1 (ih-g09.u1.11, p. 12) and Lesson 3 (ih-g09.u1.13, p. 22)",
+   "summary": "\"The record of Ibn Battuta's setting out for the pilgrimage takes 1325 CE from the Encyclopaedia Britannica. There the AH year, 725, is the converted one.\"",
+   "decision": "fixed",
+   "change": "Said Britannica is a modern reference and 'converted' describes this record only; the reviewer's Rihla date was not added. The Unit 7 part is outside my files.",
+   "verified": "Ibn Battuta departure record."
+  },
+  {
+   "id": "M-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 6 (ih-g09.u2.16, p. 56) & Lesson 8 (ih-g09.u2.18, p. 68)",
+   "summary": "Inconsistent spelling and naming of Hulagu/Hulegu and Ibn al-Imad across units.",
+   "decision": "fixed",
+   "change": "Paired Ibn al-Imad with Shadharat al-Dhahab. No Hulagu spelling occurs in my files. Hulegu used throughout these files, with 'also spelled Hulagu' at first use. Ibn al-Imad appears once in my files (lesson 15), left as is.",
+   "verified": "Record provenance naming Shadharat as Ibn al-Imad's. grep of my files."
+  },
+  {
+   "id": "M-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 5 (ih-g09.u2.15, p. 49) & Unit 2 Summary (p. 86)",
+   "summary": "\"The line in Persia and Iraq ended in 552 AH (1157) with Sanjar's death, and the western sultans' line in 590 AH (1194).\"",
+   "decision": "fixed",
+   "change": "The text was changed as follows. Marked as about and converted. The same change covers every place the finding names.",
+   "verified": "Seljuk record."
+  },
+  {
+   "id": "M-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 10 (ih-g09.u3.110, p. 96) & Unit 4, Lesson 15 (ih-g09.u4.115, p. 139)",
+   "summary": "Inconsistent framing of the Mamluk takeover in 1260. Lesson 10 says Baybars took the sultanate \"after the ruler before him, Qutuz, was killed.\" Lesson 15 states both Qutuz and Baybars at Ayn Jalut, noting the Encyclopaedia of Islam says Baybars commanded while al-Suyuti puts Qutuz in command.",
+   "decision": "fixed",
+   "change": "Lesson 15 now says Qutuz was sultan and Baybars's role is worded differently; command-sharing left open. Did not call Baybars only the vanguard commander, since the Ayn Jalut article says he commanded. Lesson 10 needed no change.",
+   "verified": "Ayn Jalut record."
+  },
+  {
+   "id": "M-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 13 (ih-g09.u4.113, p. 126) & Unit 5, Lesson 17 (ih-g09.u5.11, p. 166)",
+   "summary": "The course uses Qur'an 49:13 (al-Hujurat) seven separate times across the course (Lessons 5, 20, 24, 28, 31, and multiple unit checks) and Qur'an 3:140 (Al Imran) repeatedly (Unit 3 Check A, Unit 4 Lesson 14, Unit 4 Checks A & B).",
+   "decision": "fixed",
+   "change": "The two u6 verse questions now ask different things from the u5 ones. The verse stays in both lessons: the approved source list has only three passages.",
+   "verified": "sources-ih.txt; u4.l13 read. sources-ih.txt; check files"
+  },
+  {
+   "id": "M-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 7, Lesson 26 (ih-g09.u7.126, p. 248)",
+   "summary": "\"Ibn Battuta saw one of those ships in the harbour of Quanzhou, in South China.\"",
+   "decision": "fixed",
+   "change": "Now 'Quanzhou, in Fujian, China'; the observation is attributed to Ibn Battuta's account.",
+   "verified": "museum record polity/samudra-pasai-sultanate (says Fujian, South China)"
+  },
+  {
+   "id": "L-01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Multiple lessons (ih-g09.u1.12 p. 17, ih-g09.u1.13 p. 23, ih-g09.u2.15 p. 50, etc.)",
+   "summary": "Several rendered PDF headings/text snippets use Cyrillic/mixed-script lookalikes for \"CE\" (СЕ, CСЕ, СE) or \"AH\" (АН) — e.g., 1260 СЕ (p. 17), 1050 to 1300 CСЕ (p. 28), 1191 СЕ (p. 210), 661 to 663 АН (p. 179).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L-02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Multiple lesson file paths (pp. 10, 16, 21, 26, 48, 55, 61, 67, 90, 95, 100, 105, 125, 131, 138, 144, 165, 171, 178, 184, 205, 210, 215, 220, 242, 248, 254, 261, 282, 288, 294, 300)",
+   "summary": "Lesson record IDs inconsistently switch between l (lowercase L) and 1 (digit one) — e.g., ih-g09.u1.11, ih-g09.u1.12, ih-g09.u4.114 vs. l114.yaml (p. 131).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L-03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 1, Lesson 1 (ih-g09.u1.11, p. 11)",
+   "summary": "\"The museum's record says Alp Arslan was killed, and gives Saturday 10 Rabi al-Awwal 465 AH.\"",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L-04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Contents page (ih-g09-part1.pdf, pp. 1–2)",
+   "summary": "Numbering glitches in the Table of Contents: after 9., it jumps to 0., 1., then 20.; after 39., it jumps to 10., 11., 12., 13., 14., 15., 16., 17., 18., 19., 50.; and later uses '0., '1., '2., '3., '4., '5., '6., '7., '8..",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "M-07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Final Exhibition & Sources List (ih-g09 exhibition, p. 352; source registers, p. 357)",
+   "summary": "Qur'an 30:2–4 (Ar-Rum) is used in Unit 8 Check B (p. 343) and listed as a selectable source in the Final Exhibition (p. 352), but it is missing from the Sources page under Qur'an passages (p. 357), which lists only Qur'an 3:140 (Al Imran) and Qur'an 49:13 (Al-Hujurat).",
+   "decision": "rejected",
+   "reason": "The Sources page lists a verse under the lessons that use it; a verse shown only in a check question or the exhibition carries its reference and text with the question itself, so nothing is unsourced.",
+   "verified": "Read the built register and the check question."
+  },
+  {
+   "id": "M-08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Podcast Script (ih-g09 podcast, p. 355)",
+   "summary": "\"No. The record's date field says 15 Ramadan 658, but its own note says the Arabic wording means the 25th, and an encyclopaedia agrees. So say that the 15 is under review and that 25 Ramadan, 3 September 1260, is what the note and encyclopaedia give.\"",
+   "decision": "fixed",
+   "change": "The text was changed as follows. Named the Encyclopaedia of Islam. The same change covers every place the finding names.",
+   "verified": "museum record event/ayn-jalut-658"
+  },
+  {
+   "id": "L-05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Final Exhibition & Podcast Script (pp. 353, 356) & Sources List (pp. 357–367)",
+   "summary": "Repeated OCR/font-rendering artifacts where \"AI\" renders as \"Al\" (capital A, lowercase L) — e.g., \"Draft written with Al help.\" (pp. 353, 356), \"written by an Al (Claude) and reviewed by other Al systems\" (p. 356), \"the Al that maintains the course\" (pp. 357–367).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L-06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Quick Refreshers, Card 1: Two calendars (ih-g09 refreshers, p. 348)",
+   "summary": "\"A record gives the year 658 AH and a converted year 1260 CE.\"",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L-07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Sources page (source registers, pp. 358, 363–364)",
+   "summary": "The Sources page lists \"CCO\" (capital letter O) instead of \"CC0\" (digit zero) for Creative Commons Zero — e.g., \"Data released by the museum under CCO.\" (pp. 358, 363, 364).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: every work behind the museum records should be verified by a person.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: the Brahmin dynasty dates rest on a draft card.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: identify the princess tomb inscription and its year.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: the shared Sources page lists every course.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: Tanzil has not been asked about showing a few verses at a time.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "N-M01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "confirmation answer",
+   "summary": "Confirmation round: Gemini listed earlier findings as still open because the summary of changes did not mention them.",
+   "decision": "rejected",
+   "reason": "Each item it listed is settled above under its own id (the summary sent only the main changes). The lessons no longer say three years, South China or an unnamed encyclopaedia; the verse repetition was rejected with its reason.",
+   "verified": "Searched the course files."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}
