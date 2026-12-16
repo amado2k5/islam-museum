@@ -1,6 +1,6 @@
 # Islam Museum School
 
-`school.islam.museum`: a free, open school of Islamic learning from Islam Museum. One course so far, as a
+`school.islam.museum`: a free, open school of Islamic learning from Islam Museum. The first course, as a
 pilot: **Islamic Studies for Grade 6, "Faith in everyday life"** (32 lessons in eight units, in English, with
 menus in seven languages).
 
@@ -37,11 +37,30 @@ npm run serve      # http://localhost:4321/
 | `npm run snapshot:verify` | Confirms the Qur'an text is unchanged from the museum's records. |
 | `node tools/screens.mjs` | Takes evidence pictures of a built school. |
 
+## One course or several
+
+The generator takes the courses `content/catalog.yaml` lists and never names one. With one course, the
+school-wide pages (home, explore, practice, parents and teachers) are that course's. With several:
+
+- the home page shows a card for each course, and the menu's "Courses" leads to the grade page;
+- `/en/explore/`, `/en/practice/` and `/en/parents-and-teachers/` list the courses, and each course has its own
+  pages at `<course>explore/`, `<course>practice/` and `<course>parents-and-teachers/`;
+- `/en/sources/`, `/en/my-work/`, search, the offline copy and `llms.txt` cover every course;
+- the grade page suggests ways to study, each only when every course it names is released;
+- school-wide pages show the newest of the courses' editions.
+
+Messages only a school with several courses shows are under `many:` in `i18n/`. To try it before a second
+course exists: `SCHOOL_E2E_ROOT=courses npm run e2e` (a temporary school of three copies).
+
+A course is added by listing it in `content/catalog.yaml`, marking its row in `planning/courses.yaml`
+`pilot` or `published`, and recording its review. The tools take a course id: `node tools/review-pdf.mjs
+<id> --out <folder>`, `node tools/screens.mjs --course <id>`; `npm run coverage` counts every course.
+
 ## Where things are
 
 | Path | What |
 | --- | --- |
-| `content/` | The course: `catalog.yaml`, fixed pages, and `courses/is-g06/` (units, lessons, exhibition, podcast script, adults' guide). |
+| `content/` | `catalog.yaml`, fixed pages, and one folder per course, such as `courses/is-g06/` (units, lessons, exhibition, podcast script, adults' guide). |
 | `sources/` | The frozen Qur'an snapshot, the hadith register, the works register. Qur'an text is never typed. |
 | `assets/` | Original drawings and their register (alt text, text equivalents, status). |
 | `i18n/` | Menu dictionaries: English (source) and six translations, all unreviewed. |

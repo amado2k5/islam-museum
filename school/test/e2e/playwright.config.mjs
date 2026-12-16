@@ -2,6 +2,7 @@
 //   npm run e2e                                   bundled Chromium (CI installs it)
 //   SCHOOL_E2E_CHANNEL=chrome npm run e2e         the Chrome already on this machine
 //   SCHOOL_E2E_ROOT=unit1 npm run e2e             only the finished Unit 1
+//   SCHOOL_E2E_ROOT=courses npm run e2e           a temporary school of three courses
 import { defineConfig } from "@playwright/test";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -22,7 +23,7 @@ export default defineConfig({
   outputDir: join(tmpdir(), "school-e2e-results"),
   timeout: 30_000,
   use: { baseURL: `http://localhost:${PORT}`, channel, locale: "en-GB", trace: "off", screenshot: "off", video: "off" },
-  webServer: { command: "node server.mjs", cwd: here, port: PORT, reuseExistingServer: false, timeout: 90_000, stdout: "pipe" },
+  webServer: { command: "node server.mjs", cwd: here, port: PORT, reuseExistingServer: false, timeout: 180_000, stdout: "pipe" },
   projects: [
     { name: "desktop", use: { viewport: { width: 1280, height: 800 } } },
     { name: "phone", use: { viewport: { width: 375, height: 812 }, hasTouch: true, isMobile: true } },

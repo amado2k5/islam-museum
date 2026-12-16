@@ -1,7 +1,7 @@
 // A learner's whole first lesson: found from the home page, done with the keyboard alone, with
 // useful feedback on a wrong answer, and with nothing saved or sent unless they ask.
 import { test, expect } from "@playwright/test";
-import { open, LESSON1, COURSE, choose, currentStep, goStep, storageOf, watchNetwork } from "./support.mjs";
+import { open, LESSON1, COURSE, intoCourse, choose, currentStep, goStep, storageOf, watchNetwork } from "./support.mjs";
 
 /** Press Tab until `target` has focus: proves the control is in the tab order, in a sensible place. */
 async function tabTo(page, target, max = 150) {
@@ -36,6 +36,8 @@ async function nextByKeyboard(page) {
 test("the home page leads to the first lesson in one action", async ({ page }) => {
   await open(page, "/en/");
   await expect(page.locator("h1")).toHaveCount(1);
+  // With several courses the home page offers the courses first: one more action.
+  await intoCourse(page);
   await page.getByRole("link", { name: /Start the first case/ }).click();
   await expect(page).toHaveURL(new RegExp(`${LESSON1}$`));
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("The missing box");
@@ -217,7 +219,8 @@ test.describe("without scripts", () => {
 
   test("the course can be walked from page to page", async ({ page }) => {
     await page.goto("/en/");
-    await page.getByRole("link", { name: /See all \d+ units?/ }).click();
+    const all = page.getByRole("link", { name: /See all \d+ units?/ });
+    if (await all.count()) await all.click(); else await intoCourse(page);
     await expect(page).toHaveURL(new RegExp(`${COURSE}$`));
     await page.getByRole("link", { name: /What makes words helpful\?/ }).first().click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("The nickname");

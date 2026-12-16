@@ -15,7 +15,7 @@ const plan = YAML.parse(readFileSync(join(SCHOOL, "planning/courses.yaml"), "utf
 const catalog = YAML.parse(readFileSync(join(SCHOOL, "content/catalog.yaml"), "utf8"));
 const everyFile = (dir) => readdirSync(dir).flatMap((n) => { const p = join(dir, n); return statSync(p).isDirectory() ? everyFile(p) : [p]; });
 
-test("the plan reserves 60 grade-course pairs with stable, unique ids, and one of them is the pilot", () => {
+test("the plan reserves 60 grade-course pairs with stable, unique ids, and the catalogue holds exactly those no longer planned", () => {
   const core = catalog.subjects.filter((s) => s.kind === "core").map((s) => s.id);
   assert.equal(core.length, 5);
   assert.equal(catalog.grades.length, 12);
@@ -23,9 +23,11 @@ test("the plan reserves 60 grade-course pairs with stable, unique ids, and one o
   assert.equal(new Set(plan.courses.map((c) => c.id)).size, 60, "ids are unique");
   for (const g of catalog.grades) for (const s of core) assert.equal(plan.courses.filter((c) => c.grade === g.id && c.subject === s).length, 1, `${g.id} ${s}`);
   for (const c of plan.courses) assert.match(c.id, new RegExp(`^[a-z]{2}-${c.grade}$`), c.id);
-  assert.deepEqual(plan.courses.filter((c) => c.status !== "planned").map((c) => c.id), ["is-g06"]);
-  // What the site builds is exactly the pilot.
-  assert.deepEqual(catalog.courses, ["is-g06"]);
+  assert.deepEqual(plan.status_values, ["planned", "pilot", "published"]);
+  for (const c of plan.courses) assert.ok(plan.status_values.includes(c.status), `${c.id}: status "${c.status}"`);
+  // What the site builds is exactly the courses that are no longer only planned.
+  assert.equal(new Set(catalog.courses).size, catalog.courses.length, "the catalogue lists each course once");
+  assert.deepEqual([...catalog.courses].sort(), plan.courses.filter((c) => c.status !== "planned").map((c) => c.id).sort());
   for (const e of plan.electives) assert.equal(catalog.subjects.find((s) => s.id === e.subject)?.kind, "elective", e.id);
 });
 

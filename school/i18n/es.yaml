@@ -410,3 +410,17 @@ sources:
   snapshot: "{n} aleyas copiadas sin cambios de los registros del museo en el commit {commit}."
   checked: "Comprobado:"
   open: "Sigue pendiente:"
+# Used only when the school has more than one released course (not sent to the browser before then).
+many:
+  courses: "Cursos"
+  english: "Cursos en inglés"
+  searchLabel: "Buscar en todos los cursos"
+  exploreLede: "Busca en todos los cursos, o abre uno para recorrer sus palabras, preguntas y fuentes."
+  courseExploreLede: "Recorre las palabras, preguntas y fuentes de este curso."
+  adultsLede: "Cómo usar estos cursos con un niño, una niña o una clase. No hay registro ni lista de clase, y no se envían calificaciones a ningún sitio."
+  sourcesLede: "Todas las fuentes que usan estos cursos, cómo se comprobaron y qué sigue pendiente."
+  offlineIntro: "Guarda todos los cursos en este dispositivo para que se abran sin conexión. Solo se guardan los archivos de los cursos. No se envía nada sobre ti."
+  ways: "Formas de estudiar"
+  wayOne: "Un curso"
+  wayRegular: "Estudio regular"
+  wayFull: "Programa completo"
