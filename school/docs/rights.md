@@ -187,3 +187,7 @@ Pickthall's 1930 English. No recording is used or made.
   Nuzhat al-Nazar, Jami al-Ulum wa-al-Hikam, Tafsir Ibn Kathir): public domain works read as OpenITI digital texts of
   named editions and restated; nothing is quoted.
 - **Qur'an:** whole verses from the frozen records; Pickthall 1930.
+
+## Hadith 12 (`hd-g12`), 16 December 2026
+
+Same rules as above. Reports are restated in the school's own words with collection, number and narrator, read in the open dataset named in `sources/hadith.yaml`; no translation is reproduced. Verses are shown from the frozen snapshot. Drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.

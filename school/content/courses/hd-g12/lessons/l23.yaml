@@ -1,0 +1,135 @@
+id: hd-g12.u6.l23
+unit: hd-g12.u6
+number: 23
+slug: correcting-yourself-aloud
+title: Correcting yourself aloud
+question: How do you correct yourself in public?
+outcome:
+  id: hd-g12.u6.o23
+  can: write a public correction that names the error, gives the right version and says how it was checked
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: correction, term: correction, plain: "a clear notice that says what was wrong and what is right" }
+  - { id: verify, term: verify, plain: "to check that something is true before relying on it" }
+sources: ["q:49:6", "q:33:70-71"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor posted that a certain report came from Sahih al-Bukhari. A classmate asks for the number. Noor checks and finds that she cannot trace it there. Her post has been shared by others.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best next move?
+        options:
+          - { id: say, text: "Post a clear correction where the first post was seen.", correct: true, feedback: "Good first thought. People who saw the error need to see the fix." }
+          - { id: del, text: "Delete the post quietly and say nothing more about it to anyone.", feedback: "Those who saw or shared it may still believe it came from Bukhari." }
+          - { id: edit, text: "Change the post without saying that it changed.", feedback: "A silent edit leaves earlier readers unaware." }
+        unsure: "Who still believes the first version, and how would they hear otherwise?"
+        hint: "Think of the people who saw it before."
+
+  - id: read
+    title: Read and plan
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells believers that if an evil-liver brings them news, they should verify it, so that they do not harm people in ignorance and then regret what they did.
+        applies: |
+          Noor is not that person, and the verse speaks of news, not of posts. Our step: check before passing on, and repair what you passed on wrongly.
+      - type: source
+        ref: "q:33:70-71"
+        teach: |
+          These verses tell believers to guard their duty to Allah and speak words straight to the point, and say that Allah will set right their works and forgive their sins.
+      - type: gloss
+        term: correction
+      - type: gloss
+        term: verify
+      - type: figure
+        asset: hd-g12-u6-correction
+      - type: text
+        text: |
+          A correction has four parts: what I said, what is wrong with it, what I can say now, and how I checked. Say only what the check showed. "I could not find it" is different from "it does not exist."
+      - type: example
+        title: A worked example
+        setup: "Noor writes her correction."
+        moves:
+          - { label: I said, text: "Yesterday I said a report was in Sahih al-Bukhari." }
+          - { label: Error, text: "I had not checked, and I cannot trace it there." }
+          - { label: Now, text: "Please do not pass it on as from Bukhari." }
+          - { label: Checked, text: "I searched an open dataset, not every book or edition." }
+      - type: safety
+        title: If replies turn harsh
+        text: |
+          If you or someone else is being hurt, threatened or controlled, tell a trusted adult; if that person does not help, tell another. In immediate danger, contact the local emergency services as soon as it is safe. You do not need to prove anything first. Do not meet or privately message people you only know online.
+
+  - id: try
+    title: Order the parts
+    minutes: 4
+    blocks:
+      - type: order
+        id: fix-order
+        evidence: guided
+        prompt: "Put the four parts of a correction in the order the lesson teaches."
+        items:
+          - { id: said, text: "\"Last week I wrote that the report is number 40.\"" }
+          - { id: wrong, text: "\"That number is wrong.\"" }
+          - { id: now, text: "\"The right number is 45.\"" }
+          - { id: how, text: "\"I checked today: Sahih Muslim 45, in the open hadith dataset.\"" }
+        orders: [[said, wrong, now, how]]
+        why: "A reader first hears which statement is meant, then that it was wrong, then the fix, then how it was found."
+        hint: "Begin with what was said before."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "A correction makes me look foolish." A reader can trust someone more who says plainly when they were wrong. You do not need long apologies or excuses. State the error and the fix.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Karim told a study group that al-Albani graded a certain report weak. The record shows that al-Albani called it sound. Which correction works?"
+        options:
+          - { id: clear, text: "I said al-Albani called it weak. That is wrong: the open dataset records sound. I checked today.", correct: true, feedback: "Yes. It names the error, gives the right label, the place and the check." }
+          - { id: vague, text: "Some of what I said earlier about that report may have been a little unclear. Please look into it for yourselves.", feedback: "Nobody can tell what was wrong or what is right." }
+          - { id: blame, text: "The dataset confused me, so the mistake about al-Albani really is not mine. Be careful of it.", feedback: "Nothing shows the dataset was wrong. A correction owns what was said." }
+          - { id: swap, text: "Ignore what I said. In my own view the report is sound, so there is nothing more to discuss.", feedback: "His view replaces al-Albani's, and the original error is never named." }
+        reason:
+          prompt: Why say how you checked?
+          options:
+            - { id: test, text: "So others can check the fix and see its limits.", correct: true, feedback: "Yes. A correction is also a claim." }
+            - { id: proud, text: "So that others can see how much work you put into it.", feedback: "It is about checking, not effort." }
+            - { id: end, text: "So that nobody is able to question it again.", feedback: "A good check invites others to repeat it." }
+        unsure: "Which version would let a reader repair their own notes?"
+        hint: "Look for the old claim, the right one and the check."
+        retry:
+          prompt: "Another one. Lina wrote \"Sahih Muslim 55 is narrated by Abu Hurayrah\". It is Tamim al-Dari. Which correction works?"
+          options:
+            - { id: ok, text: "Correction: Muslim 55 is from Tamim al-Dari, not Abu Hurayrah. I checked the dataset.", correct: true, feedback: "Yes. Old, new and check, in one line." }
+            - { id: half, text: "Correction: there was a small slip about a narrator in my earlier post.", feedback: "It does not say which narrator or what is right." }
+            - { id: none, text: "Correction: which narrator it is does not really matter, since the meaning stays the same.", feedback: "The narrator is part of the reference and was stated wrongly." }
+
+recall:
+  - { id: hd-g12.u6.l23.r1, q: "What four parts does a correction have?", a: "What I said, what is wrong with it, what I can say now, and how I checked." }
+  - { id: hd-g12.u6.l23.r2, q: "What does Qur'an 49:6 tell believers to do with news brought by an evil-liver?", a: "To verify it, so as not to harm people in ignorance and then regret it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent one mistake about a reference. Write a correction of four short lines. Read it as a stranger would: can they tell what to change in their notes?

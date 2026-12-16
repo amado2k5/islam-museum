@@ -1,0 +1,108 @@
+id: hd-g12.u4.l15
+unit: hd-g12.u4
+number: 15
+slug: unusual-and-fair
+title: Unusual and fair
+question: "What do the collector's words \"unusual\" and \"fair\" mean here?"
+outcome:
+  id: hd-g12.u4.o15
+  can: read unusual and fair as al-Tirmidhi's own judgements and set them beside other named gradings
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: grading, term: grading, plain: "a named scholar's or collector's judgement about a report" }
+  - { id: unusual, term: unusual, plain: "the Arabic gharib: in these two remarks, a transmission al-Tirmidhi knows by only one route" }
+  - { id: route, term: route, plain: "one path of narrators by which a report reached a collector" }
+sources: ["h:tirmidhi-2007", "h:tirmidhi-1987"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Dana reads that al-Tirmidhi calls a report fair and unusual. She writes in her notes: A strange report, but it passes.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might be risky about reading these words as everyday English?
+        options:
+          - { id: tech, text: "A scholar may use them with a sense of his own.", correct: true, feedback: "Keep this guess. Look for what the collector says he means." }
+          - { id: old, text: "Old books cannot be read in modern language at all.", feedback: "They can be read, with care about particular words." }
+          - { id: mild, text: "Nothing, as strange and passing are close enough.", feedback: "Test it: the reading gives a reason for unusual that is not about strangeness." }
+        unsure: "Think of a word that means one thing in a workshop and another at home."
+        hint: "Ask who is using the words and for what."
+  - id: read
+    title: Two reports, two sets of words
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: grading
+      - type: source
+        ref: "h:tirmidhi-2007"
+        teach: "Jami al-Tirmidhi 2007, from Hudhayfah: do not be people with no mind of their own, who do good or wrong as others do; resolve to do good when people do good, and not to act unjustly when they do. Al-Tirmidhi calls it fair and unusual, known to him only through this route."
+      - type: gloss
+        term: route
+      - type: gloss
+        term: unusual
+      - type: source
+        ref: "h:tirmidhi-1987"
+        teach: "Jami al-Tirmidhi 1987, from Abu Dharr: be mindful of Allah wherever you are, follow a bad deed with a good one that wipes it out, and treat people with good character. Al-Tirmidhi calls it fair and sound."
+      - type: text
+        text: |
+          So unusual here is about routes, not about odd content. Fair is his verdict word. This lesson does not define its technical limits. Others judge too: for 2007, the open dataset records al-Albani calling it weak and Bashar Awwad Maruf fair.
+
+          A grading is someone's judgement, not a property you can read off the words of a report. So always write the name beside the word. If two names give two words, write both. If you do not know who said it, say that the judge is not named, and do not guess. Where a book or a site shows a word without a name, look for who gave it.
+  - id: model
+    title: Read a grading line
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Our own note on report 2007."
+        moves:
+          - { label: The collector, text: "Al-Tirmidhi: fair and unusual, known to him only this way." }
+          - { label: Others, text: "Al-Albani and Ahmad Shakir: weak. Bashar Awwad Maruf: fair." }
+          - { label: Where from, text: "Recorded in an open dataset, not a printed scholarly edition." }
+      - type: choice
+        id: rewrite
+        evidence: guided
+        prompt: Which rewrite of Dana's note is best?
+        options:
+          - { id: named, text: "Al-Tirmidhi: fair; knows one route. Al-Albani: weak.", correct: true, feedback: "Yes. Each judgement has its owner, and unusual is explained by the route." }
+          - { id: odd, text: "A fair report with strange content, so read it warily.", feedback: "Unusual here speaks of the route he knows, not of the content." }
+          - { id: average, text: "Some say weak and some fair, so it is partly reliable.", feedback: "Gradings are not averaged. Report who said what." }
+        unsure: "Who said each word, and what was it about?"
+        hint: "Look for names and for what unusual refers to."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A friend shows you a note: Report 1987 is sound. No name is beside the word. You have the lesson's description of 1987.
+      - type: choice
+        id: note
+        evidence: independent
+        prompt: What is the best repair?
+        options:
+          - { id: who, text: "Write that al-Tirmidhi calls it fair and sound.", correct: true, feedback: "Yes. It names the judge and keeps both of his words." }
+          - { id: agree, text: "Write that it is sound by every scholar's agreement.", feedback: "Nothing shown says that all agree." }
+          - { id: mine, text: "Write that you have checked it and find it sound.", feedback: "A learner reports gradings and does not make them." }
+        unsure: "Whose word is sound in the description?"
+        hint: "Ask who said it and exactly what was said."
+        retry:
+          prompt: "A second note reads: Report 2007 is graded fair. Nothing else is written. What is the best repair?"
+          options:
+            - { id: both, text: "Say who calls it fair and who calls it weak.", correct: true, feedback: "Yes. Al-Tirmidhi and Maruf call it fair; al-Albani and Shakir call it weak, as recorded." }
+            - { id: drop, text: "Delete the grading, because scholars disagree on it.", feedback: "A disagreement is something to report, with names." }
+            - { id: pick, text: "Keep only the grading that you find more convincing.", feedback: "That hides a recorded view and puts your choice in its place." }
+
+recall:
+  - { id: hd-g12.u4.l15.r1, q: "What does al-Tirmidhi's unusual refer to for report 2007?", a: "He knows the report only through this route." }
+  - { id: hd-g12.u4.l15.r2, q: "Who grades report 2007 weak, as recorded in the open dataset?", a: "Ahmad Shakir and al-Albani." }
+paper:
+  title: A grading table
+  text: "Make a table with columns for report number, who judged, and the word used. Fill it for 2007 and 1987 from memory, then check against the lesson. In one line, say what unusual was about."

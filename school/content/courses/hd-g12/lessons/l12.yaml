@@ -1,0 +1,107 @@
+id: hd-g12.u3.l12
+unit: hd-g12.u3
+number: 12
+slug: one-word-five-recipients
+title: One word, five recipients
+question: What is nasihah, and why is one English word not enough?
+outcome:
+  id: hd-g12.u3.o12
+  can: explain nasihah by who it is owed to in a cited report, instead of giving a single English word
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: nasihah, term: nasihah, plain: "the word in these reports that this school renders as sincere good will" }
+  - { id: recipient, term: recipient, plain: "the one to whom something is owed or given" }
+  - { id: gloss, term: gloss, plain: "a short word or phrase offered to explain a term" }
+sources: ["h:muslim-55"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra is preparing a two-minute talk. Her card says: Nasihah means advice. Then she reads the list of those to whom it is owed.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which item in a list would test the word advice hardest?
+        options:
+          - { id: god, text: "Allah, to whom nobody can offer counsel about anything.", correct: true, feedback: "Keep this guess. A gloss has to work for every recipient, not only the easiest one." }
+          - { id: people, text: "The people in general, who often give each other advice.", feedback: "Advice fits them quite well. Look for where it stops fitting." }
+          - { id: leaders, text: "The leaders, who may already have advisers around them.", feedback: "Advising a leader still makes sense. Look further up the list." }
+        unsure: "Try saying 'I advise' in front of each name."
+        hint: "Ask where the word stops making sense."
+  - id: read
+    title: Who it is owed to
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: nasihah
+      - type: source
+        ref: "h:muslim-55"
+        teach: "Sahih Muslim, number 55, from Tamim al-Dari: religion is nasihah, sincere good will. Asked to whom, Prophet Muhammad answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general."
+      - type: gloss
+        term: recipient
+      - type: gloss
+        term: gloss
+      - type: text
+        text: |
+          The list shows how wide the word is. It reaches Allah, a book, a messenger, leaders and ordinary people. Whatever nasihah is, it must make sense toward all five. Advice to a friend can be one way of showing good will to people, but it cannot be the whole word.
+
+          The report names the recipients. It does not spell out an act for each. Scholars have explained what each of the five asks; this lesson does not build those meanings, and a teacher can point you to their explanations. When you give an example, say that it is your own. A listener can then tell the report apart from your thinking.
+
+          A common mistake is to pick a word that sounds warm and stop there. Test any gloss on every name. If it fails on one, keep looking, or use two words and say which recipient each fits. Then read your sentence again and ask what it adds that the report did not say.
+  - id: model
+    title: Explain by recipients
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Our own short explanation. The examples are ours, not the report's."
+        moves:
+          - { label: The claim, text: "Muslim 55 says religion is nasihah, sincere good will." }
+          - { label: The five, text: "It names Allah, His Book, His Messenger, the Muslims' leaders and their people." }
+          - { label: One example of ours, text: "Toward people, it could mean telling a friend of a mistake kindly and privately." }
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: Yusra rewrites her card. Which line explains the word best?
+        options:
+          - { id: five, text: "Sincere good will, owed to all five whom the report names.", correct: true, feedback: "Yes. It gives a rendering and then lets the recipients show its width." }
+          - { id: advice, text: "Advice, which the report says is owed to all five of those named.", feedback: "Advice cannot sensibly be given to Allah, so the gloss breaks on the list." }
+          - { id: kind, text: "Being pleasant, so that no listener is ever upset by you.", feedback: "Being pleasant can leave out honesty, and it says nothing about the other recipients." }
+        unsure: "Test each line against every name on the list."
+        hint: "Ask which line works for all the recipients and adds nothing."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In a made-up workshop, a learner named Idris meets another broad word. An invented handbook says a good steward owes care to the hall, its books, its visitors and the team.
+      - type: choice
+        id: care
+        evidence: independent
+        prompt: Which way of explaining care follows the method of this lesson?
+        options:
+          - { id: each, text: "Test one meaning against all four, then mark his own examples.", correct: true, feedback: "Yes. The recipients set the width of the word, and his examples stay labelled." }
+          - { id: first, text: "Take what care means for the books and apply that to all four of them.", feedback: "One recipient cannot set the whole meaning, as visitors are not stored on shelves." }
+          - { id: swap, text: "Replace care with whichever single word sounds most modern.", feedback: "A newer word has the same problem unless it is tested against every recipient." }
+        unsure: "Which recipients would a one-word meaning fail to fit?"
+        hint: "Ask what the list of recipients can do that one word cannot."
+        retry:
+          prompt: "An invented rule says a captain owes loyalty to the team, its promises and its younger players. How best to explain loyalty?"
+          options:
+            - { id: all, text: "Ask what it would look like toward each of the three.", correct: true, feedback: "Yes. A meaning that fits only one of them is too narrow." }
+            - { id: cheer, text: "Say it means cheering, which is clearest at a match.", feedback: "Cheering a promise makes no sense, so the gloss is too narrow." }
+            - { id: none, text: "Say the word cannot be explained because it is broad.", feedback: "Broad words can be explained, one recipient at a time." }
+
+recall:
+  - { id: hd-g12.u3.l12.r1, q: "Who are the recipients of nasihah in Sahih Muslim 55?", a: "Allah, His Book, His Messenger, the leaders of the Muslims and their people in general." }
+  - { id: hd-g12.u3.l12.r2, q: "Why is advice not enough as the meaning of nasihah here?", a: "The word must fit every recipient in the list, and nobody gives advice to Allah." }
+paper:
+  title: A two-minute explanation
+  text: "Write five lines, one for each recipient in Muslim 55, saying what sincere good will could mean there. Mark every example as your own. Say it aloud once, timing two minutes, and remove any line that claims the report said more than the list."
