@@ -9,10 +9,7 @@ outcome:
   can: state the subject of Abu Dawud's Sunan and what he says he left out of it
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: subject
   term: subject
@@ -59,14 +56,14 @@ steps:
     term: ruling
   - type: text
     text: |-
-      In his letter to the people of Makkah, Abu Dawud says what kind of book the Sunan is. He put into it only reports that bear on legal rulings.
+      In his letter to the people of Makkah, Abu Dawud says what kind of book the Sunan is. He says he put into it only reports that bear on legal rulings.
 
-      He did not make it a book about self-restraint, or about the merits of good deeds. Those are real subjects with reports of their own. They are simply not the subject of this book.
+      He says it is not a book about self-restraint, or about the merits of good deeds. Those are real subjects with reports of their own. They are simply not the subject of this book.
   - type: gloss
     term: self-restraint
   - type: text
     text: |-
-      He also gives the size: about 4,800 reports, and in addition about 600 sent reports. A sent report is one that a person of a later generation passes on from Prophet Muhammad without naming who told them.
+      He also gives figures: about 4,800 reports and about 600 sent reports. A sent report is one that a successor, someone who met a companion as a Muslim, passes on from Prophet Muhammad without naming who told them.
 
       So if you look in the Sunan for a report about a merit and do not find it, you cannot conclude that Abu Dawud did not know it or rejected it. It may simply lie outside what he set out to gather.
   - type: text

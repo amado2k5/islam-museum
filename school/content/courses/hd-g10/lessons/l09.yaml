@@ -9,10 +9,7 @@ outcome:
   can: state the three conditions al-Tirmidhi gives for calling a report hasan in his book
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: compiler
   term: compiler
@@ -67,7 +64,7 @@ steps:
   - type: text
     text: 'First, no narrator in the chain is accused of lying. Second, the report is not irregular: it does not go against what others report. Third, it comes by more than one route, with a like sense. A route is one path of narrators by which a report has travelled.'
   - type: text
-    text: Notice the limits of what you have read. This is al-Tirmidhi explaining his own use. It does not tell you how every scholar uses the word, and it does not turn you into someone who can test a chain.
+    text: Notice the limits of what you have read. This is al-Tirmidhi explaining his own use. Scholars have explained his combined terms, such as *hasan gharib*, in different ways. His explanation does not tell you how every scholar uses the word, and it does not turn you into someone who can test a chain.
   - type: example
     title: A worked example
     setup: 'A pupil writes: "Al-Tirmidhi''s hasan means a report that sounds beautiful."'
@@ -137,11 +134,11 @@ steps:
       correct: true
       feedback: Yes. It reports the word, says whose meaning it is and points to the conditions.
     - id: liked
-      text: '"He calls it hasan, so he found the teaching of the report pleasing to him."'
-      feedback: The conditions he gives are about narrators, agreement and routes, not about taste.
+      text: '"He calls it hasan; that means what hasan means in later books of hadith terms."'
+      feedback: A later definition may differ from his. Ask what he says about his own book.
     - id: all
-      text: '"He calls it hasan, so every scholar must have graded it in the same way."'
-      feedback: His explanation is about his own book. It cannot tell you what others decided.
+      text: '"He calls it hasan; in his book that means he found it by one route and judged it good."'
+      feedback: His third condition asks for more than one route, so this turns it round.
     unsure: Which note says only what his explanation can support?
     hint: Look for a note that names whose meaning is being used.
 - id: transfer

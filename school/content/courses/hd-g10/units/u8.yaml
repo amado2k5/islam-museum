@@ -37,13 +37,13 @@ investigation:
       clues:
       - id: report
         label: The report
-        reveal: 'al-Tirmidhi, report 1987: be mindful of God wherever you are, follow a bad deed with a good one, treat people with good character.'
+        reveal: 'al-Tirmidhi, report 1987: be mindful of God wherever you are, follow a bad deed with a good one that wipes it out, treat people with good character.'
       - id: grade
         label: The grading
         reveal: The printed edition used here has hasan sahih. Ibn Rajab records hasan, with hasan sahih in some copies.
       - id: doubt
         label: The doubt
-        reveal: Ibn Rajab says hasan stands and finds sound far-fetched; chain narrated different ways; hearing of Maymun from any companion not established.
+        reveal: Ibn Rajab records hasan without challenging it there and finds sound far-fetched; chain narrated different ways; hearing of Maymun from any companion not established.
       - id: routes
         label: Other routes
         reveal: He reports related words of this advice through other routes.
@@ -83,13 +83,13 @@ investigation:
       setup: The first two sentences of one draft.
       moves:
       - label: Report
-        text: al-Tirmidhi's book has a report, number 1987, advising mindfulness of God and good character.
+        text: al-Tirmidhi's book has a report, number 1987, advising mindfulness of God, a good deed to wipe out a bad one, and good character.
       - label: Grading
         text: The edition used here calls it hasan sahih; Ibn Rajab records hasan, with hasan sahih in some copies.
     - type: teachback
       id: draft
       prompt: 'Write the rest: Ibn Rajab''s view in two sentences, then a limits paragraph of two or three.'
-      model: 'Ibn Rajab says the grading of hasan stands but finds sound far-fetched: the chain was narrated in different ways, and Maymun''s hearing from any companion is not established. He also reports related advice by other routes. His doubt does not say the advice is false. I have not learned how each other route is graded, I have not opened the books myself, and this gives no ruling.'
+      model: 'Ibn Rajab records the grading hasan but finds sound far-fetched: the chain was narrated in different ways, and Maymun''s hearing from any companion is not established. He also reports related advice by other routes. His doubt does not say the advice is false. I have not learned how each other route is graded, I have not opened the books myself, and this gives no ruling.'
       criteria:
       - Every judgement has its owner's name.
       - No word is stronger than his.
@@ -185,7 +185,7 @@ checks:
       - id: own
         text: Say when you do not know instead of answering anyway.
         correct: true
-        feedback: Yes. The report warns about answering without knowledge.
+        feedback: Yes. It warns of religious verdicts given without knowledge; a writer can borrow that caution.
       - id: others
         text: Name people around you who answer without knowledge.
         feedback: The report is not given to put labels on people.
@@ -202,16 +202,16 @@ checks:
       prompt: A draft says, "Ibn Rajab disproved the report." Which revision is right?
       options:
       - id: far
-        text: Ibn Rajab questioned calling it sound and said hasan stands.
+        text: Ibn Rajab questioned calling it sound, not the grade hasan.
         correct: true
-        feedback: Yes. It names the point and the part he accepts.
+        feedback: Yes. It names the point he questioned and keeps it to its size.
       - id: weak
         text: Ibn Rajab may have had some doubts about the report.
         feedback: This is vague and hides which grading he questioned.
       - id: 'false'
         text: Ibn Rajab said that the report was probably false.
         feedback: He did not say that.
-      unsure: What exactly did he question, and what did he accept?
+      unsure: What exactly did he question, and what did he not?
       hint: Ask what his judgement was about.
     - id: hd-g10.u8.ca.5
       goal: transfer
@@ -305,10 +305,10 @@ checks:
       kind: apply
       rationale: A new overclaim.
       type: choice
-      prompt: A draft says, "Every scholar agrees." The source is one named scholar. What should the draft say?
+      prompt: A draft says, "Every scholar agrees." The source is one invented scholar, Nadir, on page 12 of his book Notes. What should the draft say?
       options:
       - id: one
-        text: The named scholar holds this, in the book I cite.
+        text: Nadir holds this (Notes, page 12).
         correct: true
         feedback: Yes. The number of people now matches the source.
       - id: most
@@ -339,7 +339,4 @@ checks:
       unsure: Who decided how many stars the report gets?
       hint: Ask who made the judgement.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

@@ -9,20 +9,17 @@ outcome:
   can: locate the missing link in a drawn chain, and say whether it is suspended or sent
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: suspended
   term: suspended report
-  plain: one with one or more links missing from the start of the chain, at the compiler's end
+  plain: one with one link, several or even the whole chain missing, from the compiler's end
 - id: sent
   term: sent report
   plain: one where a successor tells what Prophet Muhammad said or did without naming who told them
 - id: successor
   term: successor
-  plain: a person of the generation after the companions
+  plain: in Ibn Hajar's use, one who met a companion as a Muslim and died one
 sources:
 - w:ibn-hajar-nuzha
 steps:
@@ -62,16 +59,16 @@ steps:
   - type: figure
     asset: hd-g10-u4-chain-gaps
   - type: text
-    text: Ibn Hajar explains these terms in a short book. A *suspended* report has one or more links missing from the start of the chain, meaning the end nearest the compiler, who has chosen to leave them out.
+    text: Ibn Hajar explains these terms in a short book. A *suspended* report has links missing from the start of the chain, meaning the end nearest the compiler, who has chosen to leave them out. He may leave out one, several or all of them, for instance by writing only that Prophet Muhammad said something.
   - type: text
     text: A *sent* report is different. A *successor* says that Prophet Muhammad said or did something, without naming who told them. Ibn Hajar counts it among the rejected kinds because the missing person is unknown. That person could be a companion, or it could be another successor.
   - type: text
     text: Scholars differ about using sent reports as proof. So the name tells you the kind of gap. It does not settle every question about what a scholar would do with the report.
   - type: text
-    text: To find a gap, picture the chain as a line. At one end stands the compiler, who writes the report down. At the other end stands Prophet Muhammad, whose words or acts are reported. Next to him, going back toward the compiler, come the companions, then the successors, and then later people. A gap near the compiler and a gap just after a successor are in different places, and so they have different names.
+    text: To find a gap, picture the chain as a line. At one end stands the compiler, who writes the report down. At the other end stands Prophet Muhammad, whose words or acts are reported. Next to him, going back toward the compiler, come the companions, then the successors, and then later people. A gap near the compiler and a gap just after a successor are in different places, and so they have different names. One chain can have both, so the names can overlap. The examples here show one gap at a time.
   - type: example
     title: A worked example
-    setup: 'Invented chain: a compiler writes, "A successor said that Prophet Muhammad did this," and gives the successor''s teachers as none.'
+    setup: 'Invented chain: a compiler names every link from himself to a successor, who says Prophet Muhammad did this and names no one between.'
     moves:
     - label: Start at the end
       text: Who reports from Prophet Muhammad? A successor.
@@ -100,11 +97,11 @@ steps:
       label: No gap shown
     items:
     - id: i1
-      text: The compiler gives a saying but leaves out his own teachers.
+      text: The compiler leaves out his own teachers and names the rest, back to Prophet Muhammad.
       category: susp
       feedback: Links are missing at the start, at the compiler's end.
     - id: i2
-      text: A successor reports Prophet Muhammad's act and names no one in between.
+      text: The compiler names his links to a successor, who reports an act of Prophet Muhammad and names no source.
       category: sent
       feedback: The successor has not said who told them.
     - id: i3
@@ -112,11 +109,11 @@ steps:
       category: none
       feedback: Every link is named.
     - id: i4
-      text: The compiler skips two people nearest to himself.
+      text: The compiler skips the two people nearest to himself and names all the others.
       category: susp
       feedback: More than one missing link at the start still makes it suspended.
     - id: i5
-      text: A successor says Prophet Muhammad said something, without naming a companion or anyone else.
+      text: Every link to a successor is named; he then gives a saying of Prophet Muhammad with no companion or other source.
       category: sent
       feedback: The person between is not named.
     hint: Find the empty place first. Is it next to the compiler, or between a successor and Prophet Muhammad?
@@ -178,7 +175,7 @@ steps:
 recall:
 - id: hd-g10.u4.l14.r1
   q: Where is the gap in a suspended report?
-  a: 'At the start of the chain, at the compiler''s end: one or more links are missing there.'
+  a: 'At the start of the chain, at the compiler''s end: one link, several or the whole chain may be missing.'
 - id: hd-g10.u4.l14.r2
   q: What is a sent report, and why did Ibn Hajar count it among rejected kinds?
   a: A successor reports from Prophet Muhammad without naming who told them. The missing person is unknown and could be a companion or another successor.

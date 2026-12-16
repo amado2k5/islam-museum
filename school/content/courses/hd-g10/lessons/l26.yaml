@@ -9,7 +9,7 @@ outcome:
   can: keep a comment on a chain apart from a claim about the wording or the teaching
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: chain, term: chain, plain: "the line of named narrators through whom a report was passed on" }
   - { id: wording, term: wording, plain: "the particular words in which a report is given" }
@@ -55,7 +55,7 @@ steps:
       - type: more
         title: The case of one report
         text: |
-          Ibn Rajab discusses a report al-Tirmidhi related, on being mindful of God. He says the chain was narrated in different ways, and that the grading of *sound* found in some copies is far-fetched, while al-Tirmidhi's grading of it as *hasan* stands. He also says this advice is reported from Prophet Muhammad to Muadh and Abu Dharr through other routes, and cites several with related words.
+          Ibn Rajab discusses a report al-Tirmidhi related, on being mindful of God. He says the chain was narrated in different ways, and that the grading of *sound* found in some copies is far-fetched. He records al-Tirmidhi's grading of it as *hasan* without challenging it there. He also says this advice is reported from Prophet Muhammad to Muadh and Abu Dharr through other routes, and cites several with related words.
         source: "w:ibn-rajab-jami"
       - type: text
         text: |

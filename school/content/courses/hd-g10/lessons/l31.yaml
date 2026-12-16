@@ -9,7 +9,7 @@ outcome:
   can: write a limits paragraph that names what an assessment leaves open, without guessing the answers
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: limits, term: limits paragraph, plain: "a part of your explanation saying what the assessment does not decide" }
   - { id: open, term: open question, plain: "a question your sources have not answered" }
@@ -49,14 +49,14 @@ steps:
         ref: "h:bukhari-100"
         teach_heading: A warning about answers without knowledge
         teach: |
-          A report in Sahih al-Bukhari (number 100), narrated by Abd Allah ibn Amr, says that Allah takes knowledge away through the death of scholars, until people take ignorant leaders who answer without knowledge when asked, go astray and lead others astray.
+          A report in Sahih al-Bukhari (number 100), narrated by Abd Allah ibn Amr, says that Allah takes knowledge away through the death of scholars, until, when no scholar remains, people take ignorant leaders who, when asked, give religious verdicts without knowledge, go astray and lead others astray.
         applies: |
-          We take one caution for a writer: do not give answers you have no knowledge for. The report is not a label to put on any person or group.
+          The report speaks of religious verdicts. We borrow one caution for a writer: do not give answers you have no knowledge for. The report is not a label to put on any person or group.
       - type: source
         ref: "q:16:43"
         teach_heading: Asking
         teach: |
-          This verse says that earlier messengers were men whom God inspired, and tells listeners to ask the followers of the Remembrance if they do not know.
+          This verse says that earlier messengers were men whom God inspired, and tells listeners to ask the followers of the Remembrance, whom many commentators understand as people who knew the earlier scriptures, if they do not know.
         applies: |
           We apply it to open questions: they are things to ask about. The verse itself is about messengers, not about reports.
       - type: gloss

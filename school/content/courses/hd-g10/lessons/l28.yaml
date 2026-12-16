@@ -9,7 +9,7 @@ outcome:
   can: check a forwarded grading by asking who graded, where, and about which wording
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: forwarded, term: forwarded message, plain: "a message passed on by someone who did not write it" }
   - { id: confident, term: confident, plain: "said as if it were certain" }
@@ -29,7 +29,7 @@ steps:
         prompt: What does the sure tone of the message tell Adam about the grading?
         options:
           - id: tone
-            text: How the writer feels, not where the grading comes from.
+            text: How it is said, not what supports it or where it is from.
             correct: true
             feedback: "Read on and test it with three questions."
           - id: more
@@ -64,7 +64,7 @@ steps:
 
           **Where**? A book, with an edition or number.
 
-          **Which wording**? A grading belongs to a particular report and route, and a message may paste other words beneath it.
+          **Which wording**? A scholar may grade one chain, one wording, or a report in the light of several routes. A message may paste other words beneath the grade.
 
           Until you can answer, do not pass it on as graded. Saying "I could not trace this" is a complete and honest result.
       - type: example
@@ -77,7 +77,7 @@ steps:
       - type: safety
         title: If a message pushes you
         text: |
-          If a message says something bad will happen unless you send it on, or makes you feel frightened, do not send it. Tell a parent or another adult you trust.
+          If a message threatens or frightens you, do not forward it, follow its links or give personal details. Tell a trusted adult; if that one does not help, tell another. In immediate danger, contact emergency services when it is safe. You need not prove a threat is real before asking for help.
 
   - id: try
     title: Put the checks in order

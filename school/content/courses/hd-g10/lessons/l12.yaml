@@ -9,10 +9,7 @@ outcome:
   can: choose where to look for a question, using how a collection is arranged
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: topics
   term: arranged by topics
@@ -58,7 +55,7 @@ steps:
   - type: text
     text: You may have met the idea that some collections are *arranged by topics* and others by narrator. Here you use it to choose. The museum's records say that the Sahih of al-Bukhari is arranged by topics, and the Sahih of Muslim by chapters. The Musnad of Ahmad ibn Hanbal is *arranged by first narrator* name, not by topic.
   - type: text
-    text: The collections of Abu Dawud, al-Tirmidhi, al-Nasai and Ibn Majah, with those of al-Bukhari and Muslim, make the Six Books. The records describe the Muwatta of Malik as an early book of reports and law.
+    text: The collections of Abu Dawud, al-Tirmidhi, al-Nasai and Ibn Majah, with those of al-Bukhari and Muslim, are the ones most often called the Six Books, though scholars did not always name the same sixth. The records describe the Muwatta of Malik as an early book of reports and law.
   - type: text
     text: A compiler's purpose also tells you what not to expect. Abu Dawud wrote that he put into his Sunan only reports on legal rulings, not books on self-restraint or the merits of deeds. So it is a poor first place for those.
   - type: text
@@ -131,11 +128,11 @@ steps:
       correct: true
       feedback: Yes. Where a report is placed and how it was judged are different questions.
     - id: head
-      text: The heading shows the grade only when it is printed in large letters.
-      feedback: Size of print says nothing about a grading.
+      text: Nothing, if the book is one of the Six, since those share one standard of grading.
+      feedback: Being one of the Six gives no grade by heading. Each compiler had his own method.
     - id: name
-      text: Only books arranged by narrator give certain reports.
-      feedback: Neither layout makes a report certain by itself.
+      text: He should check a second book; if both file it under fasting, that settles its grade.
+      feedback: Two headings show where two compilers placed it. Neither heading is a grading.
     unsure: What job does a heading do on a page?
     hint: Separate finding a report from judging it.
 - id: transfer

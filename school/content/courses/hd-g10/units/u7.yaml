@@ -32,7 +32,7 @@ investigation:
     minutes: 8
     blocks:
     - type: story
-      text: 'An invented post says: "PROVEN. Scholars graded this report sound, so every version of it is sound and nobody can question it." Below it is a report about being mindful of God, following a bad deed with a good one, and good character.
+      text: 'An invented post says: "PROVEN. Scholars graded this report sound, so every version of it is sound and nobody can question it." Below it is a report about being mindful of God, following a bad deed with a good one that wipes it out, and good character.
 
 
         No book, number or name is given.'
@@ -48,7 +48,7 @@ investigation:
         reveal: Ibn Rajab records that al-Tirmidhi called it hasan, with hasan sahih in some copies.
       - id: chain
         label: 'Note C: the chain'
-        reveal: Ibn Rajab finds the grading of sound far-fetched and says hasan stands. He discusses problems in how the chain was narrated.
+        reveal: Ibn Rajab finds the grading of sound far-fetched and records hasan without challenging it there. He discusses problems in how the chain was narrated.
       - id: routes
         label: 'Note D: other routes'
         reveal: Ibn Rajab also reports that related words of this advice come through other routes.
@@ -108,7 +108,7 @@ investigation:
     - type: teachback
       id: reply
       prompt: 'Write a three-sentence reply: what was graded and by whom, what was questioned and by whom, and what stays open.'
-      model: The printed edition of al-Tirmidhi's book used here gives report 1987 as hasan sahih. Ibn Rajab records hasan, with hasan sahih in some copies; he finds the word sound far-fetched and says hasan stands. This does not settle every version or what anyone must do, and I have not opened the books myself.
+      model: The printed edition of al-Tirmidhi's book used here gives report 1987 as hasan sahih. Ibn Rajab records hasan, with hasan sahih in some copies; and he finds the word sound far-fetched. This does not settle every version or what anyone must do, and I have not opened the books myself.
       criteria:
       - It names where the grading stands and who questioned it.
       - It keeps the question to what was questioned.
@@ -222,7 +222,7 @@ checks:
       - id: who
         text: Ask who graded it and where.
         correct: true
-        feedback: Yes. Without these there is nothing to check.
+        feedback: Yes. Until then the grading cannot be verified, though you can search and note what you cannot show.
       - id: share
         text: Pass it on with the word maybe added.
         feedback: Adding maybe does not check anything, and it spreads the claim.
@@ -259,12 +259,12 @@ checks:
       kind: recall
       rationale: The same recall with a new example.
       type: choice
-      prompt: A printed edition shows "hasan sahih" and a note says other copies show "hasan". What should your reference say?
+      prompt: You read "hasan sahih" in the Shakir edition. A handout says other copies show "hasan" but names none. What should your reference say?
       options:
       - id: both
-        text: Both wordings, and which edition each comes from.
+        text: Both wordings, the edition read, and that the handout names no copy.
         correct: true
-        feedback: Yes. It records the difference and where each was read.
+        feedback: Yes. It records where each was read and what you do not know.
       - id: print
         text: The printed wording alone, since it can be seen.
         feedback: That hides a known difference.
@@ -311,7 +311,7 @@ checks:
       - id: verify
         text: Check the news before acting on it.
         correct: true
-        feedback: Yes. The verse tells believers to verify, so that they do not harm others unknowingly.
+        feedback: Yes. The verse tells believers to check a wrongdoer's news; we borrow that habit for other news.
       - id: refuse
         text: Refuse every piece of news from others.
         feedback: The verse asks for checking, not for rejecting everything.
@@ -359,7 +359,4 @@ checks:
       unsure: What exactly was graded here?
       hint: Ask what was graded and what was added.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

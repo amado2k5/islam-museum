@@ -9,17 +9,14 @@ outcome:
   can: say what Abu Dawud says about sent reports and how strong they are
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: connected
   term: connected
-  plain: with every person in the chain named, each receiving it from the one before
+  plain: each person in the chain really received the report from the one before
 - id: successor
   term: successor
-  plain: a person of the generation after the companions of Prophet Muhammad
+  plain: in Ibn Hajar's use, one who met a companion as a Muslim, and died one
 - id: sent
   term: sent report
   plain: a successor says Prophet Muhammad said or did something, without naming who told him
@@ -65,6 +62,8 @@ steps:
     text: Abu Dawud discusses sent reports in his letter. He writes that earlier scholars such as Sufyan al-Thawri, Malik and al-Awzai used them as proof. Then al-Shafi'i questioned them, and Ahmad ibn Hanbal and others followed him.
   - type: text
     text: |-
+      A list of names alone does not show a connection; scholars have to establish each link.
+
       His own position is this. If there is no connected report, a sent one is used, though it is not as strong as a connected one.
 
       He also says that some reports in the Sunan are not connected: some are sent, and some have a gap that is hidden. He uses them where sound connected reports are not found.
@@ -147,9 +146,9 @@ steps:
     prompt: 'A fictional family account says: "A cousin says Great-grandfather planted the orchard." The cousin was born long after. A written land record names the planter and who saw it. Which use is fair?'
     options:
     - id: a
-      text: Rely first on the fuller record; treat the cousin's account as weaker.
+      text: The record gives more to check. Ask where the cousin heard it, and test both.
       correct: true
-      feedback: Yes. It is not thrown away, but it has a gap.
+      feedback: Yes. A source we can trace is not yet proved right, and a gap may still be filled.
     - id: b
       text: Treat both as equally strong, since both speak of the same orchard.
       feedback: The same subject does not give them the same support.

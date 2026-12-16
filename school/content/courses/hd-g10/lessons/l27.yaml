@@ -9,11 +9,11 @@ outcome:
   can: tell apart what a pupil may do with a grading and what is scholars' work
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: grading, term: grading, plain: "a scholar's judgement of how strongly a report is established" }
   - { id: qualified, term: qualified, plain: "trained for the work and recognised as able to do it" }
-sources: ["q:16:43"]
+sources: ["q:16:43", "w:tafsir-ibn-kathir-arabic"]
 
 steps:
   - id: open
@@ -29,7 +29,7 @@ steps:
         prompt: What can Hana honestly say from what she has done?
         options:
           - id: read
-            text: She has read the names and can report a scholar's grading.
+            text: That she has read these names; a grading needs a named source.
             correct: true
             feedback: "Read on. Reading names and judging them are different tasks."
           - id: sound
@@ -49,9 +49,13 @@ steps:
         ref: "q:16:43"
         teach_heading: What the verse says
         teach: |
-          This verse says that the messengers sent before Prophet Muhammad were men whom God inspired, and tells the listeners to ask the followers of the Remembrance if they do not know.
+          This verse says that the messengers sent before Prophet Muhammad were men whom God inspired, and tells the listeners to ask the followers of the Remembrance if they do not know. The commentator Ibn Kathir explains them as people who knew the earlier scriptures.
         applies: |
           We draw one habit from it: when you do not know, ask someone who does. The verse speaks about messengers and does not mention hadith grading, so that step is our application.
+      - type: more
+        title: Who says who is meant
+        text: "Tafsir Ibn Kathir, volume 4, page 573, restated and not quoted."
+        source: "w:tafsir-ibn-kathir-arabic"
       - type: gloss
         term: grading
       - type: gloss

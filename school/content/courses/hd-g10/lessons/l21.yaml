@@ -9,10 +9,10 @@ outcome:
   can: set out a report, the named links of one chain for it, and al-Tirmidhi's grading with its source
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: chain, term: chain, plain: "the line of people who passed a report on, one to the next" }
-  - { id: link, term: link, plain: "one person in a chain, taking the report from the person before" }
+  - { id: link, term: link, plain: "one person named in a chain as having the report from another" }
 sources: ["h:tirmidhi-1987", "w:ibn-rajab-jami"]
 
 steps:
@@ -49,7 +49,7 @@ steps:
         ref: "h:tirmidhi-1987"
         teach_heading: What the report says
         teach: |
-          In al-Tirmidhi's book (number 1987), Abu Dharr narrates that Prophet Muhammad told him to be mindful of God wherever he is, to follow a bad deed with a good one that wipes it out, and to treat people with good character. In the edition read for this course, al-Tirmidhi's grade is hasan sahih.
+          In al-Tirmidhi's book (number 1987), Abu Dharr narrates that Prophet Muhammad told him to be mindful of God wherever he is, to follow a bad deed with a good one that wipes it out, and to treat people with good character. In the edition read for this course, al-Tirmidhi's grade is hasan sahih, a combined term that scholars have explained in different ways.
       - type: text
         text: |
           Ibn Rajab al-Hanbali, a later scholar, discussed this report. He says al-Tirmidhi called it hasan, and that some copies of the book say hasan sahih. He says al-Tirmidhi related it through Sufyan al-Thawri, from Habib, from Maymun ibn Abi Shabib, from Abu Dharr.
@@ -63,7 +63,7 @@ steps:
         title: A worked example
         setup: "A short record of the report."
         moves:
-          - { label: Report, text: "Be mindful of God; follow a bad deed with a good one; show good character." }
+          - { label: Report, text: "Be mindful of God; follow a bad deed with a good one that wipes it out; show good character." }
           - { label: Named links, text: "Sufyan al-Thawri, Habib, Maymun ibn Abi Shabib, Abu Dharr." }
           - { label: Grading, text: "Al-Tirmidhi: hasan sahih in the edition read; Ibn Rajab: hasan, with hasan sahih in some copies." }
       - type: more
@@ -82,19 +82,19 @@ steps:
       - type: order
         id: chain
         evidence: guided
-        prompt: "Using Ibn Rajab's account, put the links in order, starting with the man who took it directly from the companion."
+        prompt: "Using Ibn Rajab's account, put the links in order, starting with the name the chain gives just before Abu Dharr."
         items:
           - { id: maymun, text: "Maymun ibn Abi Shabib" }
           - { id: habib, text: "Habib" }
           - { id: sufyan, text: "Sufyan al-Thawri" }
         orders:
           - [maymun, habib, sufyan]
-        why: "The account reads Sufyan from Habib, Habib from Maymun, Maymun from Abu Dharr. So, starting nearest the companion, the order is Maymun, Habib, Sufyan."
+        why: "The account reads Sufyan from Habib, Habib from Maymun, Maymun from Abu Dharr. So the order is Maymun, Habib, Sufyan. This is the chain as reported; it does not show that each heard the next."
         hint: "\"From\" tells you who took the report from whom."
         unsure: "Read the chain sentence again. Which name stands right before Abu Dharr?"
       - type: text
         text: |
-          A chain is read from the compiler back toward Prophet Muhammad, one person at a time. Each name took the report from the next. When you draw it, write only the names your source gives you.
+          A chain is read from the compiler back toward Prophet Muhammad, one person at a time. The chain says each name had it from the next. Whether each really heard it is a further question. When you draw it, write only the names your source gives you.
 
   - id: transfer
     title: Try somewhere new

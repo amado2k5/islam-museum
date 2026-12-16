@@ -1,6 +1,6 @@
 id: hd-g10.podcast
 episode: HD-G10-EN-01
-course_edition: 2026.12-draft.1
+course_edition: 2026.12-ai.1
 title: Who judged it, and what did they judge?
 language: en
 target_minutes: 5
@@ -53,7 +53,7 @@ chapters:
   - who: learner
     text: How do we know what the collectors meant to do?
   - who: guide
-    text: Some of them told us. Muslim wrote an introduction to his Sahih. He said he would first bring reports from the most upright and accurate narrators, and after them some whose narrators were upright and truthful but not as strong in memory.
+    text: Some of them told us. Muslim wrote an introduction to his Sahih. He said he would first bring reports from the most upright and accurate narrators, and after them some whose narrators were upright and truthful but not as strong in memory. He said he leaves out others, such as those accused of inventing reports.
   - who: guide
     text: Abu Dawud wrote a letter to the people of Makkah. He said his Sunan collects reports on legal rulings. He usually gave one or two on a topic, to keep the book useful, not because there were no others.
   - who: learner
@@ -71,7 +71,7 @@ chapters:
   - who: learner
     text: If Abu Dawud said nothing about a report, is it certain?
   - who: guide
-    text: 'He wrote that where there is severe weakness he explains it, and that what he says nothing about is fit, with some sounder than others. That is his own statement, and it has limits: he also says he may leave something he did not understand, or not notice a defect.'
+    text: 'He wrote that where there is severe weakness he explains it, and that what he says nothing about is fit, with some sounder than others. That is his own statement, and it has limits: he also says he may leave something he did not understand, or that there were things he did not come upon or understand.'
   - who: learner
     text: So silence is not a guarantee.
   - who: guide
@@ -87,7 +87,7 @@ chapters:
   - who: learner
     text: What does hasan mean?
   - who: guide
-    text: Ask who is writing. Al-Tirmidhi said that in his book a hasan report has no narrator accused of lying, does not go against what others report, and comes by more than one route. Other writers define terms in their own way.
+    text: Ask who is writing. Al-Tirmidhi said that in his book a hasan report has no narrator accused of lying, does not go against what others report, and comes by more than one route with a similar meaning. Other writers define terms in their own way.
   - who: guide
     text: He also gave a report that many later passed on, though it came through one person at an early point. Widely known is not the same as many early routes.
 - id: hd-g10.podcast.c5
@@ -112,11 +112,11 @@ chapters:
   - hd-g10.u7.l26
   lines:
   - who: guide
-    text: Al-Tirmidhi's book has a report that asks a person to be mindful of God wherever they are. The edition used calls it hasan sahih.
+    text: Al-Tirmidhi's book has a report that asks a person to be mindful of God wherever they are, to follow a bad deed with a good one that wipes it out, and to treat people with good character. The edition used calls it hasan sahih.
   - who: learner
     text: And then?
   - who: guide
-    text: Ibn Rajab, who died in 795 of the Hijra, noted that some copies say only hasan, and judged the grading of sound far-fetched, because the chain was narrated in different ways and one narrator's hearing from companions was not established. He also cited related words through other routes.
+    text: Ibn Rajab, who died in 795 of the Hijra, recorded that al-Tirmidhi graded it hasan, with hasan sahih in some copies, and called the grading of sound far-fetched. He said the chain was narrated in different ways, and that one narrator's hearing from any companion is not established. He also cited related words through other routes.
   - who: learner
     text: So is it false?
   - who: guide
@@ -158,7 +158,4 @@ sources:
 - w:ibn-rajab-jami
 disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

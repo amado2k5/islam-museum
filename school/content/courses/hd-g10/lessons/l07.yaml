@@ -9,10 +9,7 @@ outcome:
   can: separate the weaknesses Abu Dawud says he points out from what he says nothing about
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: abandoned
   term: abandoned narrator
@@ -60,7 +57,7 @@ steps:
   - type: gloss
     term: fit
   - type: text
-    text: Abu Dawud states several things about what he marks. He says the Sunan has nothing from a narrator whose reports were abandoned. Where there is a rejected report, he says so. Where a report has a severe weakness, he has explained it, and some reports have unsound chains.
+    text: Abu Dawud states several things about what he marks. He says the Sunan has nothing from a narrator whose reports were abandoned. Where there is a report he calls *munkar*, a word of rejection, he says he points it out as such, and that there is nothing else like it in the chapter. Where a report has a severe weakness, he has explained it, and some reports have unsound chains.
   - type: text
     text: |-
       Then comes the sentence readers remember. What he said nothing about is fit, and some of these are sounder than others.
@@ -70,7 +67,7 @@ steps:
     text: |-
       Notice how careful you have to be with a silence. A reader could turn it into approval of the highest kind, or into no information at all. Both miss what the compiler wrote.
 
-      The word fit is also his own word, used in his own sense. Do not quietly swap it for a grading word from a later book. When you report it, say that it is Abu Dawud's description of what he passed over. That keeps his meaning and his name together.
+      The word fit is also his own word, used in his own sense. Do not quietly swap it for a grading word from a later book. When you report it, say that it is Abu Dawud's description of what he passed over. That keeps his meaning and his name together. Scholars have differed over what fit covers, and this course does not decide.
   - type: example
     title: A worked example
     setup: A reader says, "He is silent about this report, so it is certainly sound."
@@ -104,7 +101,7 @@ steps:
       category: marks
       feedback: He says he has explained it.
     - id: i2
-      text: A rejected report.
+      text: A munkar report, with nothing else like it in the chapter.
       category: marks
       feedback: He says that he states it.
     - id: i3
@@ -115,7 +112,7 @@ steps:
       text: A second unmarked report, stronger than the first.
       category: silent
       feedback: Also passed over. His sentence allows differences among them.
-    hint: 'Ask of each: does it have a severe weakness or rejected label, or is nothing said?'
+    hint: 'Ask of each: is there a severe weakness or a munkar report, or is nothing said?'
   - type: choice
     id: abandon
     evidence: guided

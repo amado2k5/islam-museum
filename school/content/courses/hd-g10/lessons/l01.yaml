@@ -9,10 +9,7 @@ outcome:
   can: tell a compiler's own statement about his method from a later reader's claim about him
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: compiler
   term: compiler
@@ -68,7 +65,7 @@ steps:
     text: |-
       A later reader may also make a claim about him. Such a claim can be right. To check it, set it beside what the compiler wrote, and beside the book itself.
 
-      A compiler's statement has limits too. It tells us what he says he did. It does not by itself show that he managed it on every page. In the same letter Abu Dawud admits that there were things he sometimes did not notice.
+      A compiler's statement has limits too. It tells us what he says he did. It does not by itself show that he managed it on every page. In the same letter Abu Dawud admits that there were things he sometimes did not come upon or did not understand.
   - type: example
     title: A worked example
     setup: 'A study note says: "Abu Dawud put only sound reports in his Sunan."'
@@ -106,7 +103,7 @@ steps:
     - id: i2
       text: Every line of the Sunan is beyond question.
       category: later
-      feedback: He speaks of weak chains and of things he did not notice. Nothing he says matches this.
+      feedback: He speaks of weak chains and of things he did not come upon or understand. Nothing he says matches this.
     - id: i3
       text: Where a report has a severe weakness, he has explained it.
       category: own

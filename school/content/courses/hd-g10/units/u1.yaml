@@ -13,7 +13,7 @@ likely_error: Thinking that a famous book has one method, the same as every othe
 repair: Read what that compiler says about his own book.
 summary_points:
 - A compiler's own statement shows what he says he set out to do. It does not by itself show that he did it everywhere.
-- Muslim says he brings first the reports of the most accurate narrators, then reports with some narrators of lesser memory who are still truthful.
+- Muslim says he brings first the reports of the most accurate narrators, then reports with some narrators of lesser memory who are still truthful. He says he leaves out the accused and the mostly mistaken.
 - Passing on everything you hear hands on the wrong things too. Check before you rely on news.
 - Abu Dawud says his Sunan holds reports on legal rulings, not books on self-restraint or the merits of deeds.
 key_visual: hd-g10-u1-two-voices
@@ -35,9 +35,9 @@ investigation:
       text: |-
         Choose your compiler.
 
-        Muslim, in his introduction, says he brings first the reports of narrators freest of faults and accurate, then reports whose chains include some with less memory and accuracy who are still known for good conduct and truthfulness.
+        Muslim, in his introduction, says he brings first the reports of narrators freest of faults and accurate, then reports whose chains include some with less memory and accuracy who are still known for good conduct and truthfulness. He leaves out those accused, for instance of inventing, and those mostly mistaken.
 
-        Abu Dawud, in his letter, answers a question about how sound his reports are, says he explains a severe weakness, and admits there were things he sometimes did not notice.
+        Abu Dawud, in his letter, answers a question about how sound his reports are, says he explains a severe weakness, and admits there were things he sometimes did not come upon or understand.
     - type: sort
       id: source
       evidence: guided
@@ -264,7 +264,7 @@ checks:
         correct: true
         feedback: Yes. This matches the first kind.
       - id: b
-        text: One who is truthful but often mixes up the details.
+        text: One who is truthful but now and then less exact than the best.
         feedback: This fits the kind that comes after.
       - id: c
         text: One whose account is the longest and fullest of all.
@@ -277,12 +277,12 @@ checks:
       show: q:49:6
       rationale: Uses a different verse on checking news before acting.
       type: choice
-      prompt: A fictional pupil is told something about a classmate. Which step matches the verse shown?
+      prompt: A fictional pupil is told something about a classmate. Which step applies the habit in the verse shown?
       options:
       - id: a
         text: Check the news before acting on it.
         correct: true
-        feedback: Yes. The verse asks believers to check so that they do not harm people unknowingly.
+        feedback: Yes. The verse tells believers to check a wrongdoer's news, lest they harm people unknowingly. We borrow that habit.
       - id: b
         text: Act at once and check later if anyone complains.
         feedback: The verse puts checking before acting, to avoid harm and regret.
@@ -330,7 +330,4 @@ checks:
       unsure: Which book did the preface belong to?
       hint: Ask what evidence you have about the second book.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

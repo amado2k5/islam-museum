@@ -9,7 +9,7 @@ outcome:
   can: write two scholars' assessments accurately, say what was not doubted, and name no winner
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: fair, term: fair report, plain: "one each side would recognise as what they said, with no winner added" }
 sources: ["h:tirmidhi-1987", "w:ibn-rajab-jami"]
@@ -48,10 +48,10 @@ steps:
         ref: "h:tirmidhi-1987"
         teach_heading: The first assessment
         teach: |
-          The report advises being mindful of God, following a bad deed with a good one and showing good character. In the edition read, al-Tirmidhi grades it hasan sahih.
+          The report advises being mindful of God, following a bad deed with a good one that wipes it out, and showing good character. In the edition read, al-Tirmidhi grades it hasan sahih.
       - type: text
         text: |
-          Ibn Rajab al-Hanbali says al-Tirmidhi called it hasan, with hasan sahih in some copies. He says the grading of good stands. He finds the grading of sound far-fetched. He records that the chain was also narrated in a sent form, which al-Daraqutni preferred. He calls al-Hakim's grading of sound a mistake, since it is not established that Maymun heard from any companion.
+          Ibn Rajab al-Hanbali says al-Tirmidhi called it hasan, with hasan sahih in some copies, and does not challenge the grading of good there. He finds the grading of sound far-fetched. He records that the chain was also narrated in a sent form, which al-Daraqutni preferred. He calls al-Hakim's grading of sound, on the conditions of al-Bukhari and Muslim, a mistake: al-Bukhari's Sahih does not use Maymun, Muslim uses him only in his introduction, and his hearing from any companion is not established.
 
           Ibn Rajab does not say the report is false. He also cites other routes with related words.
       - type: gloss
@@ -61,8 +61,8 @@ steps:
         setup: "A fair account in three sentences."
         moves:
           - { label: One side, text: "Al-Tirmidhi graded the report; the edition read says hasan sahih, and some copies differ." }
-          - { label: Other side, text: "Ibn Rajab said good stands but sound is far-fetched, and raised difficulties about the chain." }
-          - { label: Not doubted, text: "He did not call the report false, and accepted that good stands." }
+          - { label: Other side, text: "Ibn Rajab recorded good, found sound far-fetched and raised difficulties about the chain." }
+          - { label: Not doubted, text: "He did not call the report false, or challenge the good grading there." }
       - type: more
         title: Where this comes from
         source: "w:ibn-rajab-jami"
@@ -70,7 +70,7 @@ steps:
           The course restates Ibn Rajab's discussion, pages 394 to 396 of the first volume of the edition used. It quotes nothing and names no winner.
       - type: text
         text: |
-          Read the two assessments as two records. Each has an owner. Where they agree, say so: both accept that the report can be called good. Where they differ, say which word is in question and the reason given. You do not need to choose between them.
+          Read the two assessments as two records. Each has an owner. Say where they meet: the grading good is al-Tirmidhi's own, and Ibn Rajab records it without challenging it there. Where they differ, say which word is in question and the reason given. You do not need to choose between them.
 
   - id: try
     title: Spot the overreach
@@ -82,7 +82,7 @@ steps:
         prompt: Which sentence reports Ibn Rajab's position accurately?
         options:
           - id: ok
-            text: He let the grading of good stand and found that of sound far-fetched.
+            text: He recorded the good grading without challenge and found sound far-fetched.
             correct: true
             feedback: "Yes. It keeps both halves of what he said."
           - id: false
@@ -91,7 +91,7 @@ steps:
           - id: same
             text: He agreed with every grading that had been given to this report.
             feedback: "He disputes the grading of sound and calls al-Hakim's grading a mistake."
-        unsure: "He treats two grading words differently. Which does he accept?"
+        unsure: "He treats two grading words differently. Which does he question?"
         hint: "Look for what he says about each grading word."
       - type: text
         text: |
@@ -130,7 +130,7 @@ steps:
 
 recall:
   - { id: hd-g10.u6.l24.r1, q: "What three things should a fair report of a doubt say?", a: "Who doubted, what was doubted, and what was not doubted." }
-  - { id: hd-g10.u6.l24.r2, q: "Does Ibn Rajab say this report is false?", a: "No. He questions the grading of sound and keeps that of good." }
+  - { id: hd-g10.u6.l24.r2, q: "Does Ibn Rajab say this report is false?", a: "No. He questions the grading of sound and records that of good without challenging it there." }
 
 paper:
   title: Without a screen

@@ -14,8 +14,8 @@ likely_error: Weak means made up.
 repair: Each word names a particular gap or problem. A missing link or a disagreement does not by itself say that anyone invented the report.
 summary_points:
 - Ibn al-Salah names sound, good and weak; a sound report has a connected chain of upright, accurate narrators and is neither irregular nor defective.
-- A suspended report lacks links at the compiler's end; a sent report lacks the name of who told the successor.
-- A hidden defect is a concealed harmful flaw; an irregular report has a narrator disagreeing with someone stronger.
+- A suspended report lacks one link, several or the whole chain from the compiler's end; a sent report lacks the name of who told the successor.
+- A hidden defect is a concealed harmful flaw; an irregular report has an accepted narrator going against someone stronger.
 - Scholars can differ on whether a report has a quality, or on whether a condition is required.
 key_visual: hd-g10-u4-chain-gaps
 handout:
@@ -65,7 +65,7 @@ investigation:
       - id: i5
         text: Irregular
         category: flaw
-        feedback: A disagreement with a stronger narrator.
+        feedback: An accepted narrator goes against a stronger one.
       hint: 'Ask of each: is something missing, something wrong, or neither?'
   - id: draw
     title: Draw and invent
@@ -123,7 +123,7 @@ investigation:
         prompt: A reader says, "Irregular and hidden defect are the same word twice." What is the best answer?
         options:
         - id: two
-          text: One is a disagreement with a stronger narrator; the other is a concealed harmful flaw.
+          text: One is an accepted narrator against a stronger one; the other is a concealed harmful flaw.
           correct: true
           feedback: Yes. Give the two definitions side by side.
         - id: 'yes'
@@ -207,7 +207,7 @@ checks:
       kind: apply
       rationale: Sorting one new case, lesson 15.
       type: choice
-      prompt: 'Invented case: a narrator''s detail differs from what a more relied-on narrator reports. Which term fits?'
+      prompt: 'Invented case: an accepted narrator''s detail cannot be squared with what a more relied-on narrator reports. Which term fits?'
       options:
       - id: irr
         text: Irregular, on the definition of disagreeing with someone stronger.
@@ -271,7 +271,7 @@ checks:
       prompt: What does it mean to call a report suspended?
       options:
       - id: start
-        text: One or more links are missing from the start of the chain, at the compiler's end.
+        text: One, several or all links are missing, starting from the compiler's end.
         correct: true
         feedback: Yes. That is Ibn Hajar's definition.
       - id: after
@@ -293,7 +293,7 @@ checks:
       - id: check
         text: Check who said so, and where, before passing it on or acting on it.
         correct: true
-        feedback: Yes. The verse asks believers to verify news from an untrustworthy bringer.
+        feedback: Yes. The verse tells believers to check a wrongdoer's news; here we borrow that habit.
       - id: pass
         text: Pass it on at once, because a technical word shows that it is true.
         feedback: A technical word does not check the news.
@@ -341,7 +341,4 @@ checks:
       unsure: Do they both see the same gap?
       hint: Ask whether they disagree about the fact or the requirement.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

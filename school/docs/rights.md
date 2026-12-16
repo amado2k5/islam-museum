@@ -130,3 +130,13 @@ exists. This is not legal advice.
   wa-al-Naql, al-Muwafaqat, Tafsir Ibn Kathir): public domain works, read as OpenITI digital texts of named
   editions and restated; no editor's note, translation or verbatim passage is reproduced.
 - **Museum records:** facts on theology, pasture reserves and endowments, CC0.
+
+## Hadith 10 (`hd-g10`), 16 December 2026
+
+- **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5; CC BY-SA 4.0. No third-party
+  picture, photograph or recording.
+- **Reports:** cited by collection and number in the school's words; no translation is reproduced.
+- **Classical Arabic works** (Muslim's introduction, Abu Dawud's letter, al-Tirmidhi's al-Ilal al-Saghir, Ibn al-Salah,
+  Nuzhat al-Nazar, Jami al-Ulum wa-al-Hikam, Tafsir Ibn Kathir): public domain works read as OpenITI digital texts of
+  named editions and restated; nothing is quoted.
+- **Qur'an:** whole verses from the frozen records; Pickthall 1930.

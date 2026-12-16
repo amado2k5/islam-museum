@@ -9,10 +9,10 @@ outcome:
   can: restate a scholar's assessment in plain words, with his name on every claim and nothing added
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: restate, term: restate, plain: "to say what someone said in your own words, keeping its meaning" }
-  - { id: sent, term: sent report, plain: "a report someone after the Companions gives from Prophet Muhammad without naming who told him" }
+  - { id: sent, term: sent report, plain: "one a successor, who met a companion as a Muslim, gives from Prophet Muhammad, naming no source" }
 sources: ["w:ibn-rajab-jami"]
 
 steps:
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          An invented pupil, Lama, writes: "Ibn Rajab rejected this report." She has in front of her a page saying that he accepted one of its gradings.
+          An invented pupil, Lama, writes: "Ibn Rajab rejected this report." She has in front of her a page saying that he called one of its grading words far-fetched.
       - type: choice
         id: predict
         evidence: predict
@@ -34,7 +34,7 @@ steps:
             feedback: "Read on and see how much he actually says."
           - id: less
             text: It only leaves out the date on which he wrote.
-            feedback: "Keep this guess, and ask whether rejected matches accepting one grading."
+            feedback: "Keep this guess, and ask whether rejected matches doubting one grading word."
           - id: name
             text: It should not name him in a sentence about a report.
             feedback: "Keep this guess, and see how the course treats naming a scholar."
@@ -52,13 +52,13 @@ steps:
       - type: more
         title: The points, in order
         text: |
-          Ibn Rajab says that al-Tirmidhi's grading it *hasan* stands, but that the grading *sound*, found in some copies, is far-fetched. He says the chain was narrated in different ways, some from Maymun straight from Prophet Muhammad, and that al-Daraqutni preferred that sent form. He says Maymun's hearing from any companion is not established, and that al-Bukhari and Muslim did not use him in this way. He calls al-Hakim's grading of it as sound on their conditions a mistake.
+          Ibn Rajab records that al-Tirmidhi graded it *hasan*, does not challenge that there, and calls the grading *sound*, found in some copies, far-fetched. He says the chain was narrated in different ways, some from Maymun straight from Prophet Muhammad, and that al-Daraqutni preferred that sent form. He says Maymun's hearing from any companion is not established. He calls al-Hakim's grading of it as sound on the conditions of al-Bukhari and Muslim a mistake: al-Bukhari did not use Maymun in his Sahih, and Muslim used him only in his introduction.
         source: "w:ibn-rajab-jami"
       - type: text
         text: |
           Set it out in three parts.
 
-          His judgement: Ibn Rajab holds that calling the report *hasan* stands, and that calling it *sound* is far-fetched.
+          His judgement: Ibn Rajab holds that calling the report *sound* is far-fetched. He records al-Tirmidhi's *hasan* without challenging it there.
 
           His reasons about the chain: it was narrated in different ways, including a sent form; and Maymun's hearing from any companion is not established.
 
@@ -90,7 +90,7 @@ steps:
           - { id: keep, label: "Keeps it" }
           - { id: change, label: "Changes it" }
         items:
-          - { id: i1, text: "He says calling it hasan stands.", category: keep, feedback: "This matches his judgement." }
+          - { id: i1, text: "He records that al-Tirmidhi graded it hasan.", category: keep, feedback: "This matches, and claims no more." }
           - { id: i2, text: "He proves the report was invented.", category: change, feedback: "He does not say this at all." }
           - { id: i3, text: "He finds the grading of sound far-fetched.", category: keep, feedback: "This keeps his strength of language." }
           - { id: i4, text: "He says Maymun never met any companion.", category: change, feedback: "Not established is weaker than never. The sentence hardens his claim." }
@@ -129,7 +129,7 @@ steps:
             - { id: vague, text: "Some people like the longer wording of this report better than the other one.", feedback: "Her name is lost, and others are added who were not mentioned." }
 
 recall:
-  - { id: hd-g10.u8.l30.r1, q: "What does Ibn Rajab say about the two grading words?", a: "That al-Tirmidhi's grading it hasan stands, but that calling it sound, as some copies do, is far-fetched." }
+  - { id: hd-g10.u8.l30.r1, q: "What does Ibn Rajab say about the two grading words?", a: "He records al-Tirmidhi's hasan without challenging it there, and finds sound, in some copies, far-fetched." }
   - { id: hd-g10.u8.l30.r2, q: "Why keep not established rather than writing false?", a: "False is a stronger claim than he made. A restatement keeps the strength of the original." }
 
 paper:

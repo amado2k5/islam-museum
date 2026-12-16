@@ -60,11 +60,20 @@ investigation:
       title: Write your sheet
       minutes: 12
       blocks:
+        - type: example
+          title: A worked first row
+          setup: "The row for al-Tirmidhi 3713."
+          moves:
+            - { label: Whose words and narrator, text: "Reported from Prophet Muhammad; narrated by Zayd ibn Arqam or Abu Sarihah." }
+            - { label: Compiler, text: "Al-Tirmidhi, number 3713." }
+            - { label: Gradings, text: "Al-Tirmidhi, as his book prints it: hasan gharib. Ahmad Shakir and al-Albani, in the dataset: sahih." }
         - type: teachback
           id: fill
-          prompt: "Write the sheet for al-Tirmidhi 3713: whose words, narrator, compiler, and each grading with its owner."
+          prompt: "Now write the other three rows: Sahih al-Bukhari 1 and 165, and Sunan Abi Dawud 4398."
           model: |
-            Words reported from Prophet Muhammad. Narrator: Zayd ibn Arqam or Abu Sarihah. Compiler: al-Tirmidhi, number 3713. Al-Tirmidhi, as his book prints it: hasan gharib. Ahmad Shakir and al-Albani, as recorded in an open hadith dataset: sahih.
+            Bukhari 1: reported from Prophet Muhammad; narrator Umar ibn al-Khattab; compiler al-Bukhari; no grading given in this unit.
+            Bukhari 165: Abu Hurayrah's own advice and a warning reported from Prophet Muhammad; narrator Abu Hurayrah; compiler al-Bukhari; no grading given in this unit.
+            Abu Dawud 4398: reported from Prophet Muhammad; narrator Aishah; compiler Abu Dawud; al-Albani: sahih (sunnah.com); Abd al-Hamid and al-Arnaut: sound, and Zubayr Ali Zai: weak (the dataset).
           criteria:
             - "It names the narrator and the compiler separately."
             - "Each grading has a named owner."
@@ -176,7 +185,7 @@ checks:
         show: "h:abudawud-4398"
         rationale: "Source use from lesson 20: what the report says and who graded it."
         type: choice
-        prompt: "Read the report shown. A card says: \"Abu Dawud 4398, weak.\" What must be added before this card can be used?"
+        prompt: "Recorded gradings: al-Albani sahih; Abd al-Hamid and al-Arnaut sound; Zubayr Ali Zai weak. With the report shown, fix this card: \"Abu Dawud 4398, weak.\""
         options:
           - { id: who, text: "Who graded it weak, and that others are recorded as grading it sound.", correct: true, feedback: "Yes. Zubayr Ali Zai is listed as grading it weak, and others, including al-Albani, as grading it sound." }
           - { id: ad, text: "That Abu Dawud himself graded it weak, since the report is in his book.", feedback: "Being in his book does not make a later grading his. Nothing here gives him that word." }
@@ -211,4 +220,4 @@ checks:
         unsure: "Where does the quotation end, and where does the mayor's own sentence end?"
         hint: "Ask which words would be given to the mayor by a reader."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

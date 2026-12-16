@@ -9,17 +9,14 @@ outcome:
   can: sort invented cases into hidden defect, irregular, or neither
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: defect
   term: hidden defect
   plain: a concealed flaw in a report that harms it
 - id: irregular
   term: irregular report
-  plain: one in which a narrator disagrees with someone stronger; other definitions are given too
+  plain: an accepted narrator goes against one to be preferred; there are other definitions
 - id: stronger
   term: stronger narrator
   plain: one whom scholars rely on more than the other in the comparison
@@ -31,7 +28,7 @@ steps:
   minutes: 3
   blocks:
   - type: story
-    text: Two invented reports look tidy. Every name is in place. A specialist studies the first and finds a flaw nobody saw at once. In the second, one narrator tells a part differently from a more reliable one.
+    text: Two invented reports look tidy. Every name is in place. A specialist studies the first and finds a flaw nobody saw at once. In the second, an accepted narrator says something that cannot be squared with what a more reliable one says.
   - type: choice
     id: predict
     evidence: predict
@@ -60,17 +57,17 @@ steps:
   - type: gloss
     term: stronger
   - type: text
-    text: Ibn Hajar describes two problems. A report with a *hidden defect* carries a flaw that is not on the surface, and the flaw harms the report. An *irregular* report is one in which a narrator goes against someone *stronger*. He also notes that another definition is used.
+    text: Ibn Hajar describes two problems. A report with a *hidden defect* carries a flaw that is not on the surface, and the flaw harms the report. An *irregular* report is one in which a narrator whom scholars accept goes against someone *stronger*, meaning more to be preferred. He also notes that another definition is used.
   - type: text
-    text: 'The two can be easy to mix up, since both are problems a tidy list of names may not show. For sorting here, ask: does the case speak of a concealed flaw, or of a disagreement with a stronger narrator? Real cases need specialists; yours are invented and state their clue.'
+    text: 'The two can be easy to mix up, since both are problems a tidy list of names may not show. For sorting here, ask: does the case speak of a concealed flaw, or of an accepted narrator against a stronger one, where both cannot be right? Real cases need specialists; yours are invented and state their clue.'
   - type: text
     text: 'Neither definition says that anyone lied. An accurate person can still make a slip. The words name what was found: a concealed harmful flaw, or a disagreement with someone stronger. When you read such a word, ask who said it, about which report, and what problem the word points to. Keep your sentence to that problem and no further. That is a sentence you can defend. If you do not know, say so.'
   - type: example
     title: A worked example
-    setup: 'Invented case: "Narrator A reports that the meeting was on the first day. Narrator B, whom scholars rely on more, reports the second."'
+    setup: 'Invented case: "Narrator A, whom scholars accept, says the only meeting was on the first day. Narrator B, relied on more, says the second."'
     moves:
     - label: Look for a clue
-      text: Two narrators disagree, and one is stronger.
+      text: An accepted narrator and a stronger one cannot both be right.
     - label: Name the term
       text: A's report is irregular, on the definition given.
     - label: Say the limit
@@ -100,7 +97,7 @@ steps:
       category: hidden
       feedback: The flaw is concealed and harmful.
     - id: i2
-      text: A trusted narrator words a detail one way; a stronger narrator words it differently.
+      text: A trusted narrator says the only meeting was on Monday; a stronger one says it was on Friday.
       category: irr
       feedback: He disagrees with someone stronger.
     - id: i3
@@ -112,7 +109,7 @@ steps:
       category: neither
       feedback: Nothing in the case shows either problem.
     - id: i5
-      text: Narrator C adds a number that contradicts what a more reliable narrator reports.
+      text: Narrator C, usually accepted, gives a number that cannot be squared with a more reliable narrator's.
       category: irr
       feedback: A disagreement with a stronger narrator is the clue.
     hint: Is there a clue about concealment, about a disagreement with someone stronger, or about neither?
@@ -126,7 +123,7 @@ steps:
     prompt: 'A note says: "Irregular means that the narrator lied." Which correction is best?'
     options:
     - id: diff
-      text: It means he disagreed with someone stronger; that alone does not show lying.
+      text: It means an accepted narrator went against a stronger one; that alone does not show lying.
       correct: true
       feedback: Yes. A mistake and a lie are different things.
     - id: same
@@ -159,7 +156,7 @@ steps:
     unsure: Did the case speak of two people disagreeing, or of something concealed?
     hint: Look for the words that describe how the problem was found.
     retry:
-      prompt: 'Invented: a careful scorer writes 12 for a match; a scorer the club relies on more writes 15 for the same match. Which term is nearest?'
+      prompt: 'Invented: an accepted scorer writes 12 as a match total; a scorer the club relies on more writes 15 for the same match. Which term is nearest?'
       options:
       - id: irr
         text: 'Irregular: one disagrees with someone relied on more.'
@@ -177,7 +174,7 @@ recall:
   a: A concealed flaw in a report that harms it.
 - id: hd-g10.u4.l15.r2
   q: What makes a report irregular in Ibn Hajar's main definition?
-  a: A narrator disagrees with someone stronger. He also notes another definition.
+  a: An accepted narrator goes against someone stronger. He also notes another definition.
 paper:
   title: Without a screen
-  text: 'Write six invented cases on slips: two with a concealed flaw, two with a disagreement with a stronger narrator, and two with neither. Shuffle, sort them into three piles and check each pile against the two definitions.'
+  text: 'Write six invented cases on slips: two with a concealed flaw, two where an accepted narrator clashes with a stronger one, and two with neither. Shuffle, sort them into three piles and check each pile against the two definitions.'

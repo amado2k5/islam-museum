@@ -13,7 +13,7 @@ lessons:
 likely_error: Reading al-Tirmidhi's words with a later definition.
 repair: Ask what this writer says he means. His explanation covers his own book; a different definition elsewhere may not fit it.
 summary_points:
-- 'For al-Tirmidhi, hasan in his book means a chain he judges good: no narrator accused of lying, not irregular, more than one route.'
+- 'For al-Tirmidhi, hasan in his book means a chain he judges good: no narrator accused of lying, not irregular, more than one route with a like sense.'
 - Gharib is used for more than one reason; one is that a report is narrated by one route only.
 - In his example a report became well known through many who took it from Hammad, yet rested on Hammad at an early point.
 - A book's arrangement helps you find a report; it does not tell you its grade.
@@ -228,7 +228,7 @@ checks:
         correct: true
         feedback: Yes. The narrow point is before the sixty.
       - id: sixty
-        text: It has sixty routes from the first speaker down to the present.
+        text: It has sixty separate routes, sharing no one, back to the first speaker.
         feedback: The sixty all depend on the woman, so the paths are not separate before her.
       - id: none
         text: It cannot be widely known, since only one woman heard it first.
@@ -355,7 +355,4 @@ checks:
       unsure: Which compiler told you what subject his book holds?
       hint: Match your question's subject with a stated purpose.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

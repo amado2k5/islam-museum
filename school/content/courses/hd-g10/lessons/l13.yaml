@@ -9,10 +9,7 @@ outcome:
   can: match each of Ibn al-Salah's conditions for a sound report to what it rules out
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: sound
   term: sound report
@@ -148,10 +145,10 @@ steps:
   - type: choice
     id: transfer
     evidence: independent
-    prompt: An invented museum says a label is reliable only if each person who copied it was careful, none is missing, and it matches the other copies. A label has careful copiers, but one copier is unknown. What can you say?
+    prompt: An invented museum says a label is reliable only if each person who copied it was careful, none is missing, and it matches the other copies. A label has careful copiers, but one step is left out, so nobody is named between the second copy and the fourth. What can you say?
     options:
     - id: gap
-      text: 'It fails one condition: a link is missing, though the copiers known were careful.'
+      text: 'It fails one condition: a link is missing, though the copiers named were careful.'
       correct: true
       feedback: Yes. One failed condition is enough to say the standard is not met.
     - id: pass

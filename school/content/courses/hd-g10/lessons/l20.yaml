@@ -9,7 +9,7 @@ outcome:
   can: attribute a grading of a report to a named scholar and to where it is recorded
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: grading, term: grading, plain: "a scholar's judgement on how strong a report is" }
 sources: ["h:tirmidhi-3713", "h:abudawud-4398"]
@@ -48,14 +48,14 @@ steps:
         ref: "h:tirmidhi-3713"
         teach_heading: One report, several graders
         teach: |
-          This report is in al-Tirmidhi's book (number 3713), narrated by Zayd ibn Arqam or Abu Sarihah. It says that Prophet Muhammad said whoever had him as mawla had Ali as mawla. As the book prints it, al-Tirmidhi called it hasan gharib. An open hadith dataset records that the later scholars Ahmad Shakir and al-Albani graded it sahih.
+          This report is in al-Tirmidhi's book (number 3713), narrated by Zayd ibn Arqam or Abu Sarihah. It says that Prophet Muhammad said whoever had him as mawla had Ali as mawla. As the book prints it, al-Tirmidhi called it hasan gharib. The open dataset fawazahmed0/hadith-api records that the later scholars Ahmad Shakir and al-Albani graded it sahih.
         applies: |
           "Al-Tirmidhi calls it sahih" would be wrong here. That word belongs to the later scholars.
       - type: source
         ref: "h:abudawud-4398"
         teach_heading: Scholars who differ
         teach: |
-          This report in Sunan Abi Dawud (number 4398), narrated by Aishah, says the pen is lifted from three: a sleeper, a person who has lost the use of reason, and a child. The website the course checked shows al-Albani's grading, sahih. An open dataset lists Abd al-Hamid and al-Arnaut as grading it sound, and Zubayr Ali Zai as grading it weak.
+          This report in Sunan Abi Dawud (number 4398), narrated by Aishah, says the pen is lifted from three: a sleeper until they wake, a person who has lost the use of reason until it returns, and a child until puberty. It is about religious accountability; it does not say that children can do no harm or need not put it right. The website sunnah.com shows al-Albani's grading, sahih. The open dataset fawazahmed0/hadith-api lists Abd al-Hamid and al-Arnaut as grading it sound, and Zubayr Ali Zai as grading it weak.
       - type: gloss
         term: grading
       - type: example

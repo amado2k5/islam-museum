@@ -6,12 +6,12 @@ title: A question about one link
 question: What did Ibn Rajab question, and why?
 outcome:
   id: hd-g10.u6.o2
-  can: state which link Ibn Rajab doubted, what he accepted and what he called far-fetched
+  can: state which link Ibn Rajab doubted, which grading he recorded without challenge and which he called far-fetched
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
-  - { id: sent, term: sent report, plain: "one where a successor, of the generation after the companions, quotes him without naming who told them" }
+  - { id: sent, term: sent report, plain: "one where a successor, who met a companion as a Muslim, quotes Prophet Muhammad and names no source" }
   - { id: farfetched, term: far-fetched, plain: "unlikely to be right" }
 sources: ["w:ibn-rajab-jami"]
 
@@ -49,9 +49,9 @@ steps:
         text: |
           Al-Tirmidhi graded a report that advises being mindful of God. Ibn Rajab al-Hanbali looked at its chain, which includes Maymun ibn Abi Shabib taking it from a companion.
 
-          Ibn Rajab says the chain was narrated in different ways. Some narrate it from Maymun straight from Prophet Muhammad, which makes it a sent report, and al-Daraqutni preferred that sent form. He says al-Tirmidhi's calling it good stands, but that the grade of sound found in some copies is far-fetched.
+          Ibn Rajab says the chain was narrated in different ways. Some narrate it from Maymun straight from Prophet Muhammad, which makes it a sent report, and al-Daraqutni preferred that sent form. He records that al-Tirmidhi graded it good, does not challenge that there, and calls the grade of sound found in some copies far-fetched.
 
-          Al-Hakim also graded it sound, on the conditions of al-Bukhari and Muslim. Ibn Rajab calls that a mistake. He says it is not established that Maymun heard from any companion, citing several critics, and that al-Bukhari and Muslim did not use him in this way.
+          Al-Hakim also graded it sound, on the conditions of al-Bukhari and Muslim. Ibn Rajab calls that a mistake. Al-Bukhari did not use Maymun in his Sahih at all, and Muslim used him only in his introduction. Nor, says Ibn Rajab, citing critics, is it established that Maymun heard from any companion.
       - type: gloss
         term: sent
       - type: gloss
@@ -60,9 +60,9 @@ steps:
         title: A worked example
         setup: "Turn a loose sentence into an exact one: \"Ibn Rajab rejected the report.\""
         moves:
-          - { label: What he accepts, text: "He says al-Tirmidhi's grading of it as good stands." }
+          - { label: What he records, text: "Al-Tirmidhi graded it good; he does not challenge that there." }
           - { label: What he doubts, text: "The grading of sound, and Maymun's hearing from a companion." }
-          - { label: The exact sentence, text: "Ibn Rajab accepted good but found sound far-fetched." }
+          - { label: The exact sentence, text: "Ibn Rajab records al-Tirmidhi's grade of good and finds sound far-fetched." }
       - type: more
         title: Where this comes from
         source: "w:ibn-rajab-jami"
@@ -72,7 +72,7 @@ steps:
         text: |
           So Ibn Rajab sets out two difficulties about the chain. One concerns the join between Maymun and a
           companion. The other is that the chain was also narrated in a sent form. Both are about how the report
-          travelled, and he still lets the grading of good stand.
+          travelled, and he does not challenge the grading of good there.
       - type: figure
         asset: hd-g10-u6-one-join
 
@@ -85,14 +85,14 @@ steps:
         evidence: guided
         prompt: Sort each statement by what Ibn Rajab does with it.
         categories:
-          - { id: stands, label: "He says it stands" }
+          - { id: stands, label: "Recorded without challenge there" }
           - { id: doubts, label: "He doubts or rejects it" }
         items:
-          - { id: i1, text: "Al-Tirmidhi's grading of the report as good.", category: stands, feedback: "He says this grading stands." }
+          - { id: i1, text: "Al-Tirmidhi's grading of the report as good.", category: stands, feedback: "He records it and does not challenge it in this discussion." }
           - { id: i2, text: "The grading of sound found in some copies.", category: doubts, feedback: "He calls it far-fetched." }
           - { id: i3, text: "Al-Hakim's grading on the conditions of al-Bukhari and Muslim.", category: doubts, feedback: "He calls this a mistake." }
-        after: "Notice that the same scholar accepts one grading and doubts another."
-        hint: "He speaks about each grading separately. Which one does he let stand?"
+        after: "Notice that one discussion records one grading without challenge and doubts another."
+        hint: "He speaks about each grading separately. Which one does he question?"
       - type: text
         text: |
           When you report a doubt, keep its size. A doubt about one grade is not a doubt about every grade, and a doubt about a chain is not a statement that the words are false.
@@ -130,9 +130,9 @@ steps:
 
 recall:
   - { id: hd-g10.u6.l22.r1, q: "Which step in the chain does Ibn Rajab say is not established?", a: "Maymun ibn Abi Shabib's hearing from any companion." }
-  - { id: hd-g10.u6.l22.r2, q: "Which grading does he say stands, and which does he find far-fetched?", a: "Good stands. Sound, found in some copies, is far-fetched." }
+  - { id: hd-g10.u6.l22.r2, q: "What does he do with the two grading words?", a: "He records good without challenging it there, and finds sound, found in some copies, far-fetched." }
 
 paper:
   title: Without a screen
   text: |
-    Draw the line Abu Dharr, Maymun, Habib, Sufyan al-Thawri. Put a question mark on the join between Abu Dharr and Maymun. Under it, write what Ibn Rajab accepts and what he doubts.
+    Draw the line Abu Dharr, Maymun, Habib, Sufyan al-Thawri. Put a question mark on the join between Abu Dharr and Maymun. Under it, write what Ibn Rajab records without challenge and what he doubts.

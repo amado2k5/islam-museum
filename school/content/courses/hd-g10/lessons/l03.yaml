@@ -9,10 +9,7 @@ outcome:
   can: explain the warning about passing on all one hears and apply it to a new message
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: warning
   term: warning
@@ -99,7 +96,7 @@ steps:
       feedback: Yes. He checks first, and nothing unchecked travels through him.
     - id: b
       text: 'Send it on to everyone with the words: I am only passing this along to you.'
-      feedback: The words do not check anything. People may still take it as true.
+      feedback: Those words do not say the news is unchecked, and sending it to everyone may spread worry for nothing.
     - id: c
       text: Send it only to a few close friends, so that not many people will see it.
       feedback: Fewer people hear it, but it is still handed on unchecked, and they may pass it further.
@@ -136,6 +133,9 @@ steps:
   title: Somewhere new
   minutes: 4
   blocks:
+  - type: safety
+    title: If someone may be hurt
+    text: Holding back from publishing is not keeping quiet about danger. Tell a responsible adult or the right authority at once, and say that you have not checked it.
   - type: choice
     id: transfer
     evidence: independent

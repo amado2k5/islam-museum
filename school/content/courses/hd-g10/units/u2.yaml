@@ -15,7 +15,7 @@ summary_points:
 - He wrote one or two reports on a topic to keep the book useful, and repeated or shortened some for stated reasons.
 - He uses a sent report where no connected one exists, though it is not as strong.
 - He says he explains severe weakness. What he passed over is fit, and some are sounder than others.
-- He admits he sometimes did not notice things, and does not set out every defect for ordinary readers.
+- He says he sometimes did not come upon or understand something, and does not set out every defect for ordinary readers.
 key_visual: hd-g10-u2-letter
 handout:
   title: Promise and limit
@@ -32,7 +32,7 @@ investigation:
     minutes: 10
     blocks:
     - type: text
-      text: Here is what the school reports from his letter. He wrote one or two reports on a topic to keep the book useful. He repeated for added wording and shortened so the legal point could be seen. A sent report is used where no connected one exists, though it is weaker. He points out severe weakness. What he passed over is fit, and some are sounder than others. He admits there were things he did not notice, and he does not set out every defect for ordinary readers.
+      text: Here is what the school reports from his letter. He wrote one or two reports on a topic to keep the book useful. He repeated for added wording and shortened so the legal point could be seen. A sent report is used where no connected one exists, though it is weaker. He points out severe weakness. What he passed over is fit, and some are sounder than others. He admits there were things he did not come upon or understand, and he does not set out every defect for ordinary readers.
     - type: sort
       id: kind
       evidence: guided
@@ -56,7 +56,7 @@ investigation:
         category: did
         feedback: He says he did this.
       - id: i4
-        text: Sometimes he did not notice something.
+        text: Sometimes he did not come upon or understand something.
         category: limit
         feedback: It limits what silence can show.
       hint: Ask whether the sentence says what was done, or what we cannot conclude.
@@ -77,7 +77,7 @@ investigation:
     - type: teachback
       id: table
       prompt: 'Write a three-row table about Abu Dawud: promise, limit, claim you must not make.'
-      model: 'Promise: he explains severe weakness. Limit: he sometimes did not notice things. Do not claim: every unmarked report is certainly sound.'
+      model: 'Promise: he explains severe weakness. Limit: he sometimes did not come upon or understand something. Do not claim: every unmarked report is certainly sound.'
       criteria:
       - Each promise is one the school reported from the letter.
       - Each limit is admitted or follows from his words.
@@ -325,7 +325,4 @@ checks:
       unsure: Which two things does she say about the unnoted ones?
       hint: Look for both halves of her sentence.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

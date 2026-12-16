@@ -9,10 +9,7 @@ outcome:
   can: say that gharib can describe something uncommon about a report's chain, such as its being narrated by one route only
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: gharib
   term: gharib
@@ -63,7 +60,7 @@ steps:
     teach: A report in al-Tirmidhi's book (number 3713), narrated by Zayd ibn Arqam or Abu Sarihah, says that Prophet Muhammad said that whoever had him as mawla had Ali as mawla. As the edition the course used prints it, al-Tirmidhi called it hasan gharib.
     applies: This lesson looks only at the words al-Tirmidhi used about the report. It does not explain the report itself; for its meaning, ask a teacher or scholar you trust.
   - type: text
-    text: Here hasan and gharib stand together. So do not read gharib as if it cancelled hasan, or as if it meant made up. How the two words fit together in any one case is a further question, which this lesson does not settle.
+    text: Here hasan and gharib stand together. So do not read gharib as if it cancelled hasan, or as if it meant made up. Scholars have explained his combined terms in different ways, and this lesson does not settle how.
   - type: example
     title: A worked example
     setup: 'A note says: "Al-Tirmidhi calls this report gharib, so he thought it was false."'

@@ -9,7 +9,7 @@ outcome:
   can: find where a claim goes beyond its source, rewrite it, and say why you changed it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: overclaim, term: overclaim, plain: "a statement that says more than its source supports" }
   - { id: revise, term: revise, plain: "to change a draft after checking it again" }
@@ -62,14 +62,14 @@ steps:
 
           The most common strong words are about number, such as *all* or *scholars*, and about force, such as *proved*, *false* or *certainly*. Each needs something in the source that says as much. If nothing does, use a smaller word or remove it.
 
-          Rania's source says that Ibn Rajab accepts the grading *hasan* and finds the grading *sound*, in some copies, far-fetched. So "wrong about this report" is too broad, and "scholars" is too many.
+          Rania's source says that Ibn Rajab records the grading *hasan* and finds the grading *sound*, in some copies, far-fetched. So "wrong about this report" is too broad, and "scholars" is too many.
       - type: example
         title: A worked example
         setup: "First draft: scholars showed that al-Tirmidhi was wrong."
         moves:
           - { label: Name the person, text: "Ibn Rajab, one later scholar." }
-          - { label: Narrow the point, text: "He questions the word sound, and says hasan stands." }
-          - { label: Revised line, text: "Ibn Rajab finds the grading of sound, in some copies, far-fetched; he says hasan stands." }
+          - { label: Narrow the point, text: "He questions the word sound, and does not challenge hasan there." }
+          - { label: Revised line, text: "Ibn Rajab records al-Tirmidhi's hasan and finds sound, in some copies, far-fetched." }
           - { label: Why, text: "My source gives one scholar and one part of the grading." }
 
   - id: try
@@ -122,11 +122,11 @@ steps:
         unsure: "Check two things: how many people, and how strong a word."
         hint: "Ask whether the reason points to something in the note."
         retry:
-          prompt: "Another invented case. A draft says, \"This report is certainly sound.\" The source says one named scholar graded it hasan. What is the sound revision?"
+          prompt: "Another invented case. A draft says, \"This report is certainly sound.\" The source says an invented scholar, Nadir, graded it hasan on page 12 of his book Notes. What is the sound revision?"
           options:
-            - { id: ok, text: "A named scholar graded it hasan, in the book I cite.", correct: true, feedback: "Yes. It gives his word, his name and the place, and adds no grade." }
-            - { id: up, text: "A named scholar graded it sound, in the book I cite.", feedback: "His word was hasan. Changing it gives him a grading he did not give." }
-            - { id: me, text: "I think it is sound, since a named scholar graded it.", feedback: "This adds your own grade, which is not your task." }
+            - { id: ok, text: "Nadir graded it hasan (Notes, page 12).", correct: true, feedback: "Yes. It gives his word, his name and the place, and adds no grade." }
+            - { id: up, text: "Nadir graded it sound (Notes, page 12).", feedback: "His word was hasan. Changing it gives him a grading he did not give." }
+            - { id: me, text: "I think it is sound, since Nadir graded it.", feedback: "This adds your own grade, which is not your task." }
 
 recall:
   - { id: hd-g10.u8.l32.r1, q: "What are the four moves of revising an overclaim?", a: "Underline the strong words, find what each needs in the source, change the word to match, and write why." }
@@ -135,4 +135,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Write this draft: Everyone knows this report has been disproved. Underline three strong words. Rewrite it using only this: Ibn Rajab questions calling the report sound and says hasan stands. Write one line saying why you changed each word.
+    Write this draft: Everyone knows this report has been disproved. Underline three strong words. Rewrite it using only this: Ibn Rajab records the grading hasan and questions calling the report sound. Write one line saying why you changed each word.

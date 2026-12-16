@@ -9,7 +9,7 @@ outcome:
   can: record the grading words a copy gives, say where you read them, and note that other copies differ
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: copy, term: copy, plain: "one version of a book's text, written by hand or printed" }
   - { id: edition, term: edition, plain: "a printed version of a book prepared by named editors" }
@@ -65,7 +65,7 @@ steps:
         text: |
           Ibn Rajab, a later scholar, records that al-Tirmidhi called this report *hasan*, and that some copies of the book say *hasan sahih*. The printed edition this course used says *hasan sahih*. So the two pupils in the story may both have read correctly.
 
-          The difference matters, because the words are not the same and Ibn Rajab judges them differently. The course does not tell you why the copies differ.
+          The difference matters, because the words are not the same, and Ibn Rajab calls the stronger one far-fetched. The course does not tell you why the copies differ.
       - type: example
         title: A worked example
         setup: "An invented note: al-Tirmidhi graded this report hasan sahih."
@@ -88,7 +88,7 @@ steps:
         items:
           - { id: i1, text: "Shakir edition, report 1987: hasan sahih.", category: trace, feedback: "It names the edition, the number and the words." }
           - { id: i2, text: "Everyone knows it is hasan sahih.", category: repair, feedback: "No book, edition or person is named." }
-          - { id: i3, text: "Ibn Rajab says al-Tirmidhi called it hasan, and that some copies have hasan sahih.", category: trace, feedback: "It names who reports the difference and what each wording is." }
+          - { id: i3, text: "Ibn Rajab, Jami al-Ulum, vol. 1, pp. 394-395, 2001 printing: hasan; some copies hasan sahih.", category: trace, feedback: "It names who reports the difference, the book, printing and pages, and both wordings." }
           - { id: i4, text: "al-Tirmidhi said sahih, I think.", category: repair, feedback: "The wording is shortened and no place is given." }
           - { id: i5, text: "It says hasan somewhere.", category: repair, feedback: "A reader cannot find it or know what copy was read." }
         hint: "Ask whether another reader could open the same place and check the words."
@@ -131,4 +131,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Write two cards. Card A: Shakir edition, report 1987, hasan sahih. Card B: Ibn Rajab's report, al-Tirmidhi called it hasan; some copies hasan sahih. Under them write one sentence that uses both and picks no winner. Check: does your sentence say where each wording comes from?
+    Write two cards. Card A: Shakir edition, report 1987, hasan sahih. Card B: Ibn Rajab, Jami al-Ulum, vol. 1, pp. 394-395: al-Tirmidhi called it hasan; some copies hasan sahih. Under them write one sentence that uses both and picks no winner. Check: does your sentence say where each wording comes from?

@@ -9,10 +9,7 @@ outcome:
   can: list the limits Abu Dawud admits in his statements and questions they do not settle
 minutes: 20
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
 - id: limit
   term: limit
@@ -59,11 +56,11 @@ steps:
     term: defect
   - type: text
     text: |-
-      Near the end of his letter, Abu Dawud admits limits. He may leave out a report that he did not understand. Sometimes he wrote such a report and explained it. And sometimes, he says, he simply did not notice.
+      Near the end of his letter, Abu Dawud admits limits. He may leave out a report that he did not understand. Sometimes he wrote such a report and explained it. And there were things, he says, that he sometimes did not come upon or did not understand.
 
       He also says that he holds back from exposing every defect to ordinary readers, because their knowledge falls short of it.
   - type: text
-    text: So his silence about a report is not a promise that no defect of any kind exists. His statements also do not tell you, for any one unmarked report, how strong it is compared with another. He says some are sounder than others, without saying which in this sentence.
+    text: So his silence about a report is not a promise that no defect of any kind exists. His statements also do not tell you, for any one unmarked report, how strong it is compared with another. He says some are sounder than others, without saying which. Scholars have also differed over what fit covers.
   - type: gloss
     term: settle
   - type: text
@@ -78,11 +75,11 @@ steps:
     setup: A pupil writes, "Abu Dawud found every defect and told every reader."
     moves:
     - label: Compare
-      text: He says sometimes he did not notice, and he holds back some defects from ordinary readers.
+      text: He says he sometimes did not come upon or understand something, and he holds back some defects from ordinary readers.
     - label: Problem
       text: The sentence says far more than he does.
     - label: Rewrite
-      text: '"Abu Dawud says he explains severe weakness, and admits limits to what he noticed and published."'
+      text: '"Abu Dawud says he explains severe weakness, and admits limits to what he understood and published."'
   - type: safety
     title: Your own questions
     text: If a report seems to concern what you should do, do not decide from a book's silence. Ask a teacher or qualified scholar you trust.
@@ -109,7 +106,7 @@ steps:
       category: admits
       feedback: He says this about himself.
     - id: i2
-      text: Sometimes he did not notice something.
+      text: Sometimes he did not come upon or understand something.
       category: admits
       feedback: He says so.
     - id: i3
@@ -162,7 +159,7 @@ steps:
 recall:
 - id: hd-g10.u2.l8.r1
   q: Name two limits Abu Dawud admits.
-  a: He may leave a report he did not understand, and sometimes he did not notice. He also holds back some defects from ordinary readers.
+  a: He may leave a report he did not understand, and sometimes there was something he did not come upon or understand. He also holds back some defects from ordinary readers.
 - id: hd-g10.u2.l8.r2
   q: What does his statement that some are sounder than others not tell you by itself?
   a: Which unmarked report is sounder than which.

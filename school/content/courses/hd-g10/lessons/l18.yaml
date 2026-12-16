@@ -9,7 +9,7 @@ outcome:
   can: say what inserted words are, where they can sit, and how a lack of marking lets them arise
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
 terms:
   - { id: inserted, term: inserted words, plain: "words placed in a report that are not part of it" }
   - { id: unmarked, term: unmarked, plain: "with nothing to show where one speaker stops and another starts" }
@@ -76,6 +76,8 @@ steps:
       - type: text
         text: |
           An inserted sentence need not be false or unkind. The problem is that a reader can no longer tell who said it. A clear mark, such as "he added", keeps the two apart.
+
+          In Sahih al-Bukhari 165 a companion's words stand beside those of Prophet Muhammad, and the report shows whose each is.
       - type: choice
         id: join
         evidence: guided
