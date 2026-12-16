@@ -1,0 +1,150 @@
+id: qr-g06.u4.l13
+unit: qr-g06.u4
+number: 13
+slug: verses-five-to-nine
+title: What the last verses say
+question: What do verses 5 to 9 say?
+outcome:
+  id: qr-g06.u4.o13
+  can: restate verses 5 to 9 of al-Humazah calmly, keeping to what they say
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: kindled, term: kindled, plain: "set alight" }
+  - { id: convey, term: convey, plain: "in this old English, to tell or make known" }
+  - { id: columns, term: columns, plain: "tall upright posts" }
+sources: ["q:104:4", "q:104:5", "q:104:6-7", "q:104:8-9", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: source
+        ref: "q:104:4"
+        teach_heading: Where we are
+        teach: |
+          Verse 4 answered a proud thought with No. It named the Consuming One. The next five verses say more about it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect verse 5 to do with the name the Consuming One?
+        options:
+          - { id: tell, text: "Draw attention to it and then tell what it is.", correct: true, feedback: "Yes. Verse 5 draws attention to it, and verse 6 begins to answer." }
+          - { id: leave, text: "Leave it and speak of something else.", feedback: "That could happen in a new surah. Here the name has only just appeared. Read on." }
+          - { id: deny, text: "Say that there is no such thing.", feedback: "Verse 4 has just given a warning about it. Read on to see what follows." }
+        unsure: "When a speaker names something new, what often comes next?"
+        hint: "Think about what a listener would want to know after hearing a new name."
+
+  - id: read
+    title: Read verses 5 to 9
+    minutes: 5
+    blocks:
+      - type: safety
+        title: Read calmly
+        text: |
+          These verses warn about punishment. We read them honestly and do not try to picture them. If they make you feel worried or frightened, tell a trusted adult.
+      - type: source
+        ref: "q:104:5"
+        teach_heading: Verse 5
+        teach: |
+          This asks what will tell you what the Consuming One is. It draws your attention before the answer.
+      - type: source
+        ref: "q:104:6-7"
+        teach_heading: Verses 6 and 7
+        teach: |
+          It is the fire of Allah, set alight. It rises over the hearts.
+      - type: source
+        ref: "q:104:8-9"
+        teach_heading: Verses 8 and 9
+        teach: |
+          It is closed in on them, in outstretched columns. Ibn Kathir reports different explanations of these columns, and this course does not choose one.
+      - type: more
+        title: About the columns
+        text: "Ibn Kathir's commentary reports different explanations of the outstretched columns."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          Read the verses in order and follow with your finger. Verse 5 asks a question. Verses 6 and 7 answer it. Verses 8 and 9 go on with what happens. These lines are short, so you can say each one alone before you join them.
+
+          When you restate them, use the plain words of the translation. Do not add sights, sounds or stories. The verses are serious as they stand.
+      - type: gloss
+        term: convey
+      - type: gloss
+        term: kindled
+      - type: gloss
+        term: columns
+      - type: example
+        title: A worked example
+        setup: "A pupil restates verses 6 and 7."
+        moves:
+          - { label: Find what is said, text: "Whose fire it is, that it is kindled, and that it rises over hearts." }
+          - { label: Say it plainly, text: "\"It is Allah's fire, set alight, and it rises over the hearts.\"" }
+          - { label: Check, text: "No added picture, sound or story." }
+
+      - type: text
+        text: |
+          Verse 104:1 gave the warning, and verses 104:2 and 104:3 described what this person did and thought. Keep that in mind, so that nobody hears these verses as being about every person who makes a mistake. We do not decide who any verse falls on. Each of us can turn from hurting others and ask Allah's forgiveness.
+  - id: try
+    title: Put the verses in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: Put the ideas in the order of verses 5 to 8.
+        items:
+          - { id: fire, text: "It is the fire of Allah, kindled." }
+          - { id: closed, text: "It is closed in on them." }
+          - { id: ask, text: "What will tell you what it is?" }
+          - { id: hearts, text: "It rises over the hearts." }
+        orders:
+          - [ask, fire, hearts, closed]
+        why: "A question draws attention, then verse 6 names the fire, verse 7 speaks of hearts and verse 8 says it is closed."
+        hint: "Which idea is the question that the others answer?"
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"I know exactly what the columns are made of.\" What is the careful reply?"
+        options:
+          - { id: differ, text: "\"Scholars have reported different explanations, so let us keep to the verse.\"", correct: true, feedback: "Yes. Ibn Kathir reports differing views. The verse speaks of outstretched columns." }
+          - { id: iron, text: "\"Yes, the verse says clearly that they are made of iron.\"", feedback: "Read the translation of verse 9 again. Does it name any material?" }
+          - { id: guess, text: "\"Choose the material that sounds most likely to you.\"", feedback: "A guess is not the meaning of a verse. Keep to what the verse says and name views as views." }
+        unsure: "Read verse 9 once more. Which words does it actually use?"
+        hint: "Ask what the translation names, and what it does not."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: You write one line about verses 8 and 9 for a class display. Which line is the most faithful?
+        options:
+          - { id: faithful, text: "\"It is closed in on them, in outstretched columns.\"", correct: true, feedback: "Yes. It says what the verses say." }
+          - { id: room, text: "\"They sit in a dark locked room with a heavy iron door.\"", feedback: "The room, darkness and door are added. The verses do not say them." }
+          - { id: all, text: "\"Anyone who has done wrong is closed in for ever.\"", feedback: "These verses follow the warning in verses 1 to 3 about particular behaviour. This line says much more than they do, and it judges people we cannot judge." }
+        unsure: "For each line, try to find every part of it in the translation."
+        hint: "A faithful line adds nothing and widens nothing."
+        retry:
+          prompt: "Now one line about verse 6. Which is the most faithful?"
+          options:
+            - { id: plain, text: "\"It is the fire of Allah, kindled.\"", correct: true, feedback: "Yes. That is what the verse says in the translation." }
+            - { id: big, text: "\"It is a fire as high as the tallest mountain.\"", feedback: "No height is given in the verse." }
+            - { id: none, text: "\"It is a way of saying a person feels sorry.\"", feedback: "The verse says it is the fire of Allah. This line replaces that with something else." }
+
+recall:
+  - { id: qr-g06.u4.l13.r1, q: "What question does verse 104:5 ask, in plain words?", a: "What will tell you what the Consuming One is?" }
+  - { id: qr-g06.u4.l13.r2, q: "What do verses 104:8 and 104:9 say?", a: "It is closed in on them, in outstretched columns." }
+
+paper:
+  title: Without a screen
+  text: |
+    Number lines 5 to 9 down a page. Beside each number write one short, plain sentence that restates that verse. Draw no picture. Underline any word you added that is not in the verse, and take it out.

@@ -1,0 +1,142 @@
+id: qr-g06.u4.l15
+unit: qr-g06.u4
+number: 15
+slug: holding-money
+title: Open hands
+question: How should money and things be held?
+outcome:
+  id: qr-g06.u4.o15
+  can: choose a generous use of money or things that does not hurt the person helped
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: generous, term: generous, plain: "ready to give or share" }
+  - { id: reproach, term: reproach, plain: "words that blame or remind someone in a hurtful way" }
+sources: ["q:104:2-3", "q:2:262", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil has a full box of coloured pencils. A classmate has none today. The pupil thinks, "These are mine, so I will count them again and keep the lid shut."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might be a better way to hold those pencils?
+        options:
+          - { id: share, text: "Lend some, and look after the rest.", correct: true, feedback: "Yes. A thing can be yours and still be shared." }
+          - { id: give, text: "Throw them all away.", feedback: "Losing them helps nobody. Think about how they could be used." }
+          - { id: lock, text: "Count them twice as often.", feedback: "Counting does not help anyone. Think about what the pencils are for." }
+        unsure: "Think about what pencils are for and who needs them now."
+        hint: "Ask who could be helped."
+
+  - id: read
+    title: Read the verses
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:104:2-3"
+        teach_heading: A warning about trusting wealth
+        teach: |
+          These verses describe a person who gathered wealth and arranged it, and who thinks it will make them immortal. Verse 4 rejects that thought.
+      - type: text
+        text: |
+          Ma'arif al-Qur'an explains that having wealth is not wrong in itself. The fault is in greed, holding back what is owed, pride and forgetting duties.
+      - type: more
+        title: Ma'arif al-Qur'an on wealth
+        text: "The commentary explains that wealth itself is not the fault."
+        source: "w:maarif-al-quran"
+      - type: text
+        text: |
+          So ask two questions about anything you have. What do I expect it to do for me? Can it help someone else? A thing that you keep, share or lend can all be held well, when it does not make you proud or mean.
+      - type: source
+        ref: "q:2:262"
+        teach_heading: Giving without hurting
+        teach: |
+          This verse speaks of those who spend their wealth for Allah and do not follow it with reproach or injury. Their reward is with their Lord, and they will have no fear and will not grieve.
+        applies: |
+          We learn from it that giving should not be followed by hurtful reminders.
+      - type: gloss
+        term: generous
+      - type: gloss
+        term: reproach
+      - type: example
+        title: A worked example
+        setup: "You lend a ruler to a classmate who forgot theirs."
+        moves:
+          - { label: Give or lend, text: "Hand it over kindly." }
+          - { label: Do not hurt, text: "Do not say, \"You always forget, you owe me.\"" }
+          - { label: Keep care, text: "Ask for it back politely when you need it." }
+      - type: text
+        text: |
+          Generous does not mean giving what is not yours. Ask a parent or trusted adult before you give away money or things from home.
+
+      - type: text
+        text: |
+          Small things count too. Lending a pencil, sharing a seat or helping with your time are ways to be open-handed, even if you have little money. Choose what you can really do, and ask an adult when the thing is not only yours.
+  - id: try
+    title: Sort the choices
+    minutes: 3
+    blocks:
+      - type: sort
+        id: hold
+        evidence: guided
+        prompt: Is the choice generous and kind, or does it miss something?
+        categories:
+          - { id: good, label: "Generous and kind" }
+          - { id: miss, label: "Misses something" }
+        items:
+          - { id: a, text: "Sharing lunch and saying nothing more about it.", category: good, feedback: "It helps and does not hurt." }
+          - { id: b, text: "Giving a pencil, then reminding everyone that you gave it.", category: miss, feedback: "The reminders can hurt the person who was helped." }
+          - { id: c, text: "Putting some saved coins into a collection, with an adult's agreement.", category: good, feedback: "This uses money to help." }
+          - { id: d, text: "Refusing to lend a spare sheet so your pile stays the biggest.", category: miss, feedback: "Keeping the pile large matters more here than a classmate's need." }
+        hint: "Ask two things: who is helped, and is anyone hurt?"
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"Because of this surah, saving for a bicycle is bad.\" What is a fair reply?"
+        options:
+          - { id: fair, text: "\"Saving is not the fault here. The fault is greed and pride in wealth.\"", correct: true, feedback: "Yes. Ma'arif al-Qur'an says wealth is not wrong in itself." }
+          - { id: bad, text: "\"Right, anyone who saves is warned in the surah.\"", feedback: "The surah does not say that. Read what the person in verse 3 thinks." }
+          - { id: any, text: "\"Saving is fine, so nothing else about money matters.\"", feedback: "Money still matters: greed and holding back what is owed are faults." }
+        unsure: "What exactly is wrong in verses 2 and 3: saving, or what the saver thinks?"
+        hint: "Compare the pupil's plan with the thought in verse 3."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: You have a spare raincoat you no longer need. An adult at home agrees you may give it. Which way is best?
+        options:
+          - { id: quiet, text: "Give it politely and leave it at that.", correct: true, feedback: "Yes. It is generous and does not hurt." }
+          - { id: proud, text: "Give it and ask for thanks in front of others each week.", feedback: "Asking for thanks in front of others can hurt and shame." }
+          - { id: keep, text: "Keep it in the cupboard so that your things stay many.", feedback: "Nobody is helped, and the number of things becomes the aim." }
+        unsure: "Think of the person receiving. What would feel kind?"
+        hint: "Ask what happens after the gift is given."
+        retry:
+          prompt: "A friend borrows your book and returns it late. Which reply is generous and honest?"
+          options:
+            - { id: calm, text: "\"Thanks for bringing it back. Next time, please tell me if you'll be late.\"", correct: true, feedback: "Yes. It is honest and does not humiliate." }
+            - { id: shame, text: "\"I was so good to lend it, and you can't even be on time.\"", feedback: "This follows the kindness with reproach." }
+            - { id: never, text: "\"I will never lend anything to anyone again.\"", feedback: "One late book need not close your hands to everyone." }
+
+recall:
+  - { id: qr-g06.u4.l15.r1, q: "According to Ma'arif al-Qur'an, is having wealth wrong in itself?", a: "No. The fault is in greed, holding back what is owed, pride and forgetting duties." }
+  - { id: qr-g06.u4.l15.r2, q: "What does Qur'an 2:262 say givers do not follow their giving with?", a: "Reproach and injury." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw an open hand shape or a simple box. Inside it, write three things you could share with an adult's agreement. Beside each, write one kind sentence to say when you share it.

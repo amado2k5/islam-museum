@@ -1,0 +1,161 @@
+id: qr-g06.u8.l30
+unit: qr-g06.u8
+number: 30
+slug: marking-a-pattern
+title: Mark it clearly
+question: How do you mark a pattern clearly?
+outcome:
+  id: qr-g06.u8.o30
+  can: mark one pattern with its verse, word number, letter and action
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pattern, term: pattern, plain: "something in the sound that you can find again in the text" }
+  - { id: echo, term: echo, plain: "a small bounce on certain letters with no vowel" }
+sources: ["q:67:4", "q:67:5", "q:67:13", "w:muqaddima-jazariyya", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: A vague note
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A guide says, "There is an echo somewhere in this passage." Your friend looks at the page and does not know where.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which note would let your friend find the place?
+        options:
+          - id: exact
+            text: "\"Verse 67:4, word 5: the ba has no vowel, so give it a small echo.\""
+            correct: true
+            feedback: "Yes. It says where, which letter, why and what to do."
+          - id: kind
+            text: "\"Somewhere near the middle there is a letter that wants an echo.\""
+            feedback: "Friendly, but your friend still has to hunt. A verse and word number would end the hunt."
+          - id: rule
+            text: "\"Some letters echo when they have no vowel. Look out for them.\""
+            feedback: "The rule is true, but it names no place. Your friend still does not know where to look."
+        unsure: "Imagine your friend with a finger on the page. Which note tells the finger where to go?"
+        hint: "Ask what your friend still does not know after reading each note."
+
+  - id: read
+    title: What a clear mark holds
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: pattern
+      - type: gloss
+        term: echo
+      - type: text
+        text: |
+          A clear mark has four things: the verse, the word number, the letter and what to do.
+
+          Three patterns are in this course. A ba, jim or dal with no vowel gets a small echo. A doubled nun or mim gets a hum. The l of al- is heard before a moon letter and not before a sun letter.
+      - type: text
+        text: |
+          Follow a clear mark with your finger. First find the verse. Then count along to the word number, right to left. Then look for the letter and read what to do.
+
+          The echo is heard when the letter has no vowel. In the text, a small sign shows that the letter is still. The hum is on a nun or mim with a doubling sign. You can see these signs, but you cannot hear them on the page.
+      - type: verse
+        ref: "q:67:4"
+        marks:
+          - { words: [5], label: "Ba with no vowel: a small echo." }
+        teach: |
+          The word is marked with a letter, not only a colour, so it can be found on a black and white copy.
+      - type: more
+        title: Sources of the rules
+        source: "w:muqaddima-jazariyya"
+        text: "Al-Muqaddima al-Jazariyya names the letters that echo. Tuhfat al-Atfal gives the rules for the hum and for the l of al-."
+      - type: example
+        title: A worked example
+        setup: "Mark the hum in verse 67:5."
+        moves:
+          - { label: Verse, text: "67:5." }
+          - { label: Word, text: "Word 2." }
+          - { label: Letter, text: "Nun with a doubling sign." }
+          - { label: Do, text: "Hold it with a hum." }
+      - type: verse
+        ref: "q:67:5"
+        marks:
+          - { words: [2], label: "Doubled nun: a hum." }
+      - type: text
+        text: |
+          Keep your notes short and the same shape each time, so your friend learns where to look.
+
+          After you make a mark, test it. Ask someone to find the word using only your note. If they go to another word, check your count again.
+      - type: more
+        title: The hum
+        source: "w:tuhfat-al-atfal"
+        text: "Tuhfat al-Atfal asks for a humming sound through the nose on a nun or mim that is doubled."
+
+  - id: try
+    title: Read the mark again
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:5"
+        numbered: true
+      - type: sort
+        id: check
+        evidence: guided
+        prompt: In verse 67:5, which pattern is in each word? Word 9 has a dal with no vowel. Word 3 begins with al- before a sun letter. Word 2 has a doubled nun.
+        categories:
+          - { id: echo, label: "Echo" }
+          - { id: hum, label: "Hum" }
+          - { id: sun, label: "Silent l before a sun letter" }
+        items:
+          - { id: w9, text: "Word 9.", category: echo, feedback: "Its dal has no vowel, so it gets a small echo." }
+          - { id: w2, text: "Word 2.", category: hum, feedback: "Its nun is doubled, so it gets a hum." }
+          - { id: w3, text: "Word 3.", category: sun, feedback: "Its al- comes before a sun letter, so the l is not heard." }
+        hint: "Match each word number with what the question says about that word."
+
+  - id: transfer
+    title: Mend a mark
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:13"
+        numbered: true
+        teach: |
+          Verse 13 has a jim with no vowel in word 4.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which mark for this echo is clear and correct?
+        options:
+          - id: full
+            text: "\"67:13, word 4: jim with no vowel. Give it a small echo.\""
+            correct: true
+            feedback: "Yes. Verse, word, letter and action are all there."
+          - id: noword
+            text: "\"67:13: there is a jim with no vowel. Give it a small echo.\""
+            feedback: "Without a word number the reader has to search the whole verse."
+          - id: wrong
+            text: "\"67:13, word 4: jim with no vowel. Do not let it be heard.\""
+            feedback: "The place is right, but the action is not. This letter gets a small echo."
+        reason:
+          prompt: Why put a word number?
+          options:
+            - { id: find, text: "The reader can find the word again at once.", correct: true, feedback: "Right. A number sends the finger to one place." }
+            - { id: louder, text: "The number tells the reader to say it more loudly.", feedback: "A word number says where, not how loud." }
+            - { id: count, text: "The number shows how long to hold the sound.", feedback: "A word number is only an address." }
+        unsure: "Check the four things: verse, word, letter, action."
+        hint: "Test each note against the four things, one at a time."
+        retry:
+          prompt: "Verse 67:3 has a ba with no vowel in word 3. Which mark is clear and correct?"
+          options:
+            - { id: ok, text: "\"67:3, word 3: ba with no vowel. Give it a small echo.\"", correct: true, feedback: "Yes. It holds all four things." }
+            - { id: num, text: "\"67:3: a ba with no vowel is in there. Give it an echo.\"", feedback: "Which word? The reader cannot tell without a number." }
+            - { id: hum, text: "\"67:3, word 3: ba with no vowel. Hum it through the nose.\"", feedback: "The hum is for a doubled nun or mim. A ba with no vowel gets the echo." }
+
+recall:
+  - { id: qr-g06.u8.l30.r1, q: "What four things does a clear mark hold?", a: "The verse, the word number, the letter and what to do." }
+  - { id: qr-g06.u8.l30.r2, q: "Why not mark a pattern by colour alone?", a: "A black and white copy, or a reader who cannot tell colours apart, would lose it. A letter or number stays." }
+
+paper:
+  title: Without a screen
+  text: |
+    On your guide sheet, add a strip called Pattern. Choose one: the hum in 67:5 word 2, or the echo in 67:4 word 5. Write the verse, word number, letter and action. Underline the word number twice.

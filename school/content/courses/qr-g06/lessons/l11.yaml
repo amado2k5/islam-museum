@@ -1,0 +1,149 @@
+id: qr-g06.u3.l11
+unit: qr-g06.u3
+number: 11
+slug: the-surahs-answer
+title: The answer is No
+question: What does the surah answer?
+outcome:
+  id: qr-g06.u3.o11
+  can: restate verse 4 of al-Humazah calmly and say which idea it answers
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verily, term: verily, plain: "an old English word meaning truly or surely" }
+  - { id: flung, term: flung, plain: "thrown" }
+  - { id: pause-mark, term: pause mark, plain: "a small sign in the text that guides where you may stop" }
+sources: ["q:104:3", "q:104:4", "w:tafsir-ibn-kathir-abridged", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: source
+        ref: "q:104:3"
+        teach_heading: The thought being answered
+        teach: |
+          This verse tells what a person thinks: that wealth will make them immortal.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: How do you think the next verse will treat this thought?
+        options:
+          - { id: reject, text: "It will say the thought is wrong.", correct: true, feedback: "Yes. Verse 4 begins with a firm No. Read it." }
+          - { id: agree, text: "It will agree and add more detail.", feedback: "That is worth checking. Read the first word of verse 4 in English." }
+          - { id: skip, text: "It will change to a new subject.", feedback: "A new subject is possible in a book, but here the next verse answers the thought. Read it." }
+        unsure: "Can wealth keep anyone alive for ever? Think about that, then read on."
+        hint: "Ask whether the thought in verse 3 is true."
+
+  - id: read
+    title: Read verse 4
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:104:4"
+        numbered: true
+        marks:
+          - { words: [1], label: "The answer, in English: Nay, that is, No." }
+          - { words: [4], label: "The name the English gives as the Consuming One." }
+      - type: source
+        ref: "q:104:4"
+        teach_heading: What this verse says
+        teach: |
+          The verse says No to the thought. Then it says that this person will surely be flung to the Consuming One. Ibn Kathir explains that this is a name of the Fire, because it crushes.
+        applies: |
+          This is a serious warning. We say what the verse says and do not try to picture it. We do not say which real person it applies to. Only Allah knows what is in a person's heart.
+      - type: gloss
+        term: verily
+      - type: gloss
+        term: flung
+      - type: text
+        text: |
+          After word 1 there is a small pause sign. Tanzil's note on pause marks explains this one: you may stop there, but it is better to carry on. So word 1 is the No, and the rest of the verse follows it.
+      - type: more
+        title: About the pause sign
+        text: "Tanzil's note on pause marks says this sign allows a stop, though carrying on is better."
+        source: "w:tanzil-pause-marks"
+      - type: more
+        title: About the name
+        text: "Ibn Kathir explains the name in verse 4 as a name of the Fire."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: gloss
+        term: pause-mark
+      - type: text
+        text: |
+          Follow the verse as you listen. Notice that the answer comes first, in one word, and the warning comes after it. The translation is old English: *Nay* means no. *Verily* and *will be flung* tell that this is certain and serious. Read it calmly, at the same speed as the other verses. Then say its meaning in one or two plain sentences.
+      - type: example
+        title: A worked example
+        setup: "A pupil restates verse 4 for a younger friend."
+        moves:
+          - { label: Start with the answer, text: "\"No.\" The thought that wealth makes a person live for ever is rejected." }
+          - { label: Add only the verse, text: "\"That person will surely be thrown to the Consuming One.\"" }
+          - { label: Stop there, text: "No extra story and no picture is added." }
+      - type: safety
+        title: If a warning worries you
+        text: |
+          Some verses warn. If this one makes you feel worried or frightened, tell a trusted adult. You do not need to keep it to yourself.
+
+  - id: try
+    title: Put the thought and the answer in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: Put these ideas in the order of verses 2, 3 and 4.
+        items:
+          - { id: no, text: "No. The person will surely be flung to the Consuming One." }
+          - { id: gather, text: "A person gathers wealth and arranges it." }
+          - { id: think, text: "The person thinks wealth will make them immortal." }
+        orders:
+          - [gather, think, no]
+        why: "Verse 2 tells what was done, verse 3 what was thought, and verse 4 answers the thought."
+        hint: "An answer comes after the idea it answers."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil retells verse 4 with a long frightening description of their own. What should you say?"
+        options:
+          - { id: keep, text: "\"Keep to the words of the verse and leave out what we made up.\"", correct: true, feedback: "Yes. Retelling should not add to the Qur'an." }
+          - { id: more, text: "\"Add even more, so that others take it seriously.\"", feedback: "Extra details are not in the verse and can frighten people. The verse is serious as it stands." }
+          - { id: none, text: "\"Skip the verse, so that nobody has to hear a warning.\"", feedback: "The verse can be said calmly and truthfully. Leaving it out loses the answer to verse 3." }
+        unsure: "Compare what the pupil said with the translation. What was added?"
+        hint: "Ask which parts you could point to in the translation."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Someone says, "Rich people can buy themselves out of everything, even the end of life." Which reply uses verses 3 and 4 fairly?
+        options:
+          - { id: answer, text: "\"The surah says No to thinking wealth makes a person live for ever.\"", correct: true, feedback: "Yes. It answers the thought with No, without adding anything." }
+          - { id: judge, text: "\"Every rich person is certainly bound for the Fire.\"", feedback: "The verses speak of a person warned for what verses 1 to 3 describe. They do not judge all rich people, and we never judge a heart." }
+          - { id: agree, text: "\"Money can do that if the person is careful with it.\"", feedback: "Verse 4 rejects the idea that wealth makes a person immortal. Read it again." }
+        unsure: "Which thought does the word No answer?"
+        hint: "Match the claim to the verse that tells a thought, then look at the answer."
+        retry:
+          prompt: "A pupil says, \"Verse 4 is about someone I know who has a new bag.\" What is a fair reply?"
+          options:
+            - { id: notus, text: "\"We cannot say that. A new bag does not show what someone thinks.\"", correct: true, feedback: "Yes. The verse follows a warning about hurting others and trusting wealth. We do not judge hearts." }
+            - { id: yes, text: "\"Yes, anyone with something new is described here.\"", feedback: "Having a new thing is not what the verses describe. Read verses 1 to 3." }
+            - { id: maybe, text: "\"Probably, if the bag cost a lot of money.\"", feedback: "Price does not show what a person believes or how they treat others. Leave the judging to Allah." }
+
+recall:
+  - { id: qr-g06.u3.l11.r1, q: "Which idea does verse 104:4 answer with No?", a: "The thought that wealth will make a person immortal." }
+  - { id: qr-g06.u3.l11.r2, q: "What does the pause sign after word 1 of verse 104:4 allow?", a: "You may stop there, but it is better to carry on." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page in half. On the left write the thought from verse 3 in your own words. On the right write the answer of verse 4, starting with "No." Keep to what the verses say and draw no picture.

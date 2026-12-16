@@ -1,0 +1,157 @@
+id: qr-g06.u7.l27
+unit: qr-g06.u7
+number: 27
+slug: the-maker-knows
+title: The Maker knows
+question: Why does the One who made us know us?
+outcome:
+  id: qr-g06.u7.o27
+  can: restate verse 67:14 and say how it joins creating with knowing
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: create, term: create, plain: "to make something that was not there" }
+  - { id: aware, term: aware, plain: "knowing what there is to know" }
+sources: ["q:67:13", "q:67:14", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: The one who made it
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil builds a model from card and glue. A visitor asks how it stands up. The pupil knows where every fold is, because the pupil made it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A person knows much about a thing they made. What do you think this might show about the Creator and people?
+        options:
+          - id: whole
+            text: The One who created people knows them.
+            correct: true
+            feedback: "That is the link to look for. Verse 67:14 joins creating and knowing. A pupil knows only some things about a model. The verse speaks of Allah."
+          - id: same
+            text: He knows people only about as well as a pupil knows a model.
+            feedback: "The story is a small picture only. A pupil can forget a fold. Read the verse and see what it says about Him."
+          - id: stops
+            text: After making people, He no longer needs to know about them.
+            feedback: "A maker can walk away from a model. Check whether the verse says anything like that."
+        unsure: "Start with the story: why does the pupil know about the folds?"
+        hint: "Find what the pupil did before the pupil could know."
+
+  - id: read
+    title: Read two verses
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:67:13"
+        teach: |
+          This verse comes just before. It says that whether people keep their words secret or say them openly, He knows what is in the breasts.
+      - type: verse
+        ref: "q:67:14"
+        numbered: true
+        teach: |
+          Verse 14 asks a question: should He not know what He created? The question expects the answer that He does. Then it says that He is the Subtile, the Aware. Subtile is Pickthall's old spelling of Subtle.
+      - type: gloss
+        term: create
+      - type: gloss
+        term: aware
+      - type: text
+        text: |
+          So the two verses fit together. Verse 13 says that He knows. Verse 14 gives a reason to see why: He created.
+      - type: text
+        text: |
+          Verse 14 is short: seven words. Follow them from right to left as you listen. Word 3 and word 4 are about the one He created. Words 5 to 7 give the two names.
+
+          A question like this one does not wait for you to answer out loud. It invites you to see that the answer is yes. You can say the answer in your own words, and stay close to the verse when you do.
+      - type: example
+        title: A worked example
+        setup: "Make one careful line from verse 67:14."
+        moves:
+          - { label: The words, text: "Should He not know what He created?" }
+          - { label: The reason, text: "He made it, and so He knows it." }
+          - { label: The careful line, text: "The verse says the Creator knows what He created, and calls Him Subtle and Aware." }
+          - { label: Not claimed, text: "The line does not try to explain how He knows." }
+
+  - id: try
+    title: Put the thought in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: chain
+        evidence: guided
+        prompt: Put these ideas in the order verses 67:13 and 67:14 give them.
+        items:
+          - { id: words, text: "People keep their words secret or say them openly." }
+          - { id: knows, text: "He knows what is in the breasts." }
+          - { id: ask, text: "Should He not know what He created?" }
+          - { id: names, text: "He is the Subtle, the Aware." }
+        orders:
+          - [words, knows, ask, names]
+        why: "Verse 13 speaks of words and then of His knowing. Verse 14 asks the question and ends with the two names."
+        hint: "Read verse 13 from start to end, then verse 14."
+
+  - id: pattern
+    title: Two kinds of l
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:67:14"
+        marks:
+          - { words: [6], label: "A sun letter: the l of al- is not heard, and the next letter is doubled." }
+          - { words: [7], label: "A moon letter: the l of al- is heard." }
+      - type: text
+        text: |
+          Word 6 and word 7 both begin with al-. In word 6 the doubling sign shows on the letter after the l. In word 7 a small mark sits on the l itself.
+      - type: more
+        title: Where the rule comes from
+        source: "w:tuhfat-al-atfal"
+        text: "Tuhfat al-Atfal gives two ways for the l of al-: it is shown clearly before the moon letters, and merged into the sun letters."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil says, "I can hide my worry. Nobody knows what I am like inside, not even the One who made me."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What would verse 67:14 help you say kindly?
+        options:
+          - id: made
+            text: "\"The verse says the Creator knows what He created. He made you, so He knows you.\""
+            correct: true
+            feedback: "Yes. It keeps to the verse and speaks gently. A worry can also be told to a trusted adult."
+          - id: forgot
+            text: "\"The verse says that He made you, but it does not say He knows you now.\""
+            feedback: "The verse asks whether He should not know what He created, and calls Him Aware. It does not end His knowing."
+          - id: blame
+            text: "\"The verse says you are wrong to feel worried, so stop feeling it.\""
+            feedback: "The verse speaks about His knowledge. It does not tell anyone that a worry is wrong."
+        reason:
+          prompt: What is the link the verse makes?
+          options:
+            - { id: link, text: "He created, and He knows what He created.", correct: true, feedback: "Right. Creating and knowing are joined in one question." }
+            - { id: words, text: "He knows only the things that people say aloud.", feedback: "Verse 13 has already said that secret words are known too." }
+            - { id: far, text: "He made people, and then they became hidden.", feedback: "The verse does not say that anything became hidden." }
+        unsure: "Read the question in verse 14 again. What does it connect?"
+        hint: "Find the two actions that the verse's question holds together."
+        retry:
+          prompt: "A new case. A pupil says, \"I cannot explain what I feel, so it cannot be known.\" What does verse 67:14 help you say?"
+          options:
+            - { id: still, text: "\"He created you, and the verse says the Creator knows what He created.\"", correct: true, feedback: "Yes. The pupil does not need the right words for Him to know. A trusted adult can help with finding words too." }
+            - { id: explain, text: "\"He will know only after you have found the right words for it.\"", feedback: "Verse 13 says He knows what is in the breasts, and verse 14 rests His knowing on creating." }
+            - { id: small, text: "\"A feeling is too small a thing for the verse to be about.\"", feedback: "The verse speaks of what He created and sets no smallest size." }
+
+recall:
+  - { id: qr-g06.u7.l27.r1, q: "What question does verse 67:14 ask?", a: "Should He not know what He created?" }
+  - { id: qr-g06.u7.l27.r2, q: "Which two names does verse 67:14 give Him in Pickthall's English?", a: "The Subtile (Subtle) and the Aware." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write "Created" on one card and "Knows" on another. Lay them side by side with a line of string or a drawn line between them. Under the line, write the question of verse 67:14 in Pickthall's words. Then write one sentence of your own that begins: "The verse joins..."

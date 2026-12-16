@@ -1,0 +1,236 @@
+id: qr-g06.u7
+number: 7
+slug: unit-7
+title: Nothing is hidden from Him
+question: What does Allah know, and what follows for us?
+intro: |
+  In this unit you follow verses 12, 13 and 14 of surah al-Mulk, and then look back over verses 1 to 14. You meet a promise for those who fear their Lord in secret, learn that He knows both quiet and open words, and see why the verses join creating and knowing. Along the way you find patterns of sound you can see in the text.
+lessons: [qr-g06.u7.l25, qr-g06.u7.l26, qr-g06.u7.l27, qr-g06.u7.l28]
+likely_error: "Thinking that only what other people see or hear matters, because quiet or hidden things are not known."
+repair: "Read verses 12 to 14. They speak of fearing one's Lord in secret, say that He knows what is in the breasts, whether words are secret or open, and ask: should He not know what He created?"
+summary_points:
+  - "Verse 67:12 says those who fear their Lord in secret will have forgiveness and a great reward."
+  - "Verse 67:13 says that whether people keep words secret or say them openly, He knows what is in the breasts."
+  - "Verse 67:14 asks whether He should not know what He created, and calls Him Subtle and Aware."
+  - "Across al-Mulk 1 to 14, ideas such as creating, knowing and forgiveness come back, and a thread needs words at both ends."
+key_visual: qr-u7-three-verses
+handout:
+  title: Three verses, three cards
+  task: |
+    Fold a sheet into three columns headed 12, 13 and 14. In each, write one plain sentence saying what that verse says, using your own words. Under the columns, draw one thread between two of them and write on it the idea they share. Finish with one kind or honest thing a pretend pupil could do when nobody is looking.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g06.u7.inv
+  title: What is hidden, what is known
+  minutes: 20
+  brief: "A class wants a small poster about verses 67:12 and 67:13, and later verse 14. Your job is to make sure every line on it says what the verse says, and no more."
+  steps:
+    - id: two
+      title: Start with two verses
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:67:12-13"
+          teach: |
+            Verse 12: those who fear their Lord in secret will have forgiveness and a great reward. Verse 13: whether words are kept secret or said openly, He knows what is in the breasts.
+        - type: sort
+          id: lines
+          evidence: guided
+          prompt: Which poster lines keep to these two verses?
+          categories:
+            - { id: keep, label: "Keeps to the verses" }
+            - { id: more, label: "Says more than the verses" }
+          items:
+            - { id: p1, text: "Those who fear their Lord in secret will have forgiveness.", category: keep, feedback: "Verse 12 says this." }
+            - { id: p2, text: "He knows what is in the breasts.", category: keep, feedback: "Verse 13 ends with this." }
+            - { id: p3, text: "Quiet words are better than loud ones.", category: more, feedback: "Verse 13 names both and ranks neither." }
+            - { id: p4, text: "Whoever does good in secret will be praised by everyone.", category: more, feedback: "Verse 12 speaks of forgiveness and reward, not praise from people." }
+          hint: "Find the words in the verses that carry each line."
+    - id: example
+      title: Draft two lines
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Turn verse 13 into a poster line."
+          moves:
+            - { label: Verse, text: "Secret or open, He knows what is in the breasts." }
+            - { label: Line, text: "He knows what you say quietly and what you say aloud." }
+            - { label: Check, text: "Both ways of speaking are there, and nothing is ranked." }
+        - type: teachback
+          id: draft
+          prompt: "Write or say two poster lines, one for verse 12 and one for verse 13."
+          model: |
+            Verse 12: Those who fear their Lord in secret will have forgiveness and a great reward.
+
+            Verse 13: Whether we speak quietly or openly, He knows what is inside us.
+          criteria:
+            - "Each line says what its verse says."
+            - "No line adds a promise or a ranking."
+            - "Each line shows its verse number."
+    - id: add
+      title: Add verse 14
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:14"
+          teach: |
+            The verse asks whether He should not know what He created, and calls Him Subtle and Aware.
+        - type: choice
+          id: third
+          evidence: independent
+          prompt: Which third line keeps to verse 14?
+          options:
+            - { id: ok, text: "He created, so He knows what He created. He is Subtle and Aware.", correct: true, feedback: "Yes. It keeps the link between creating and knowing and the two names." }
+            - { id: how, text: "He knows us only after He has watched what we do each day.", feedback: "The verse joins knowing to creating. It says nothing about waiting and watching." }
+            - { id: none, text: "He made us, and after that our thoughts are hidden from Him.", feedback: "The verse asks whether He should not know what He created, and verse 13 says He knows what is inside." }
+          unsure: "Read the question in verse 14 again. What does it join?"
+          hint: "Test each line against the question the verse asks."
+          retry:
+            prompt: "Another line for the same poster: what should a line about verse 14 avoid?"
+            options:
+              - { id: add, text: "Saying anything about how He knows that the verse does not say.", correct: true, feedback: "Yes. A line can be short and true without explaining more." }
+              - { id: name, text: "Using the two names Subtle and Aware from the verse.", feedback: "The names are in the verse, so using them is fair." }
+              - { id: link, text: "Joining creating and knowing in one sentence.", feedback: "The verse itself joins them." }
+  product: "A small poster with three lines, one for each of verses 12, 13 and 14, each with its verse number."
+  self_check:
+    - "Each line says what its verse says."
+    - "Each line shows its verse number."
+    - "No line ranks quiet words and loud words."
+  paper: "Draw three boxes on a sheet, number them 12, 13 and 14, and write one line in each."
+checks:
+  a:
+    id: qr-g06.u7.ca
+    title: Check A
+    items:
+      - id: qr-g06.u7.ca.1
+        goal: qr-g06.u7.o25
+        kind: recall
+        rationale: "Recall of the two promises of verse 67:12, taught in lesson 25."
+        type: choice
+        prompt: "Verse 67:12 speaks of those who fear their Lord in secret. What does it say will be theirs?"
+        options:
+          - { id: two, text: "Forgiveness and a great reward.", correct: true, feedback: "Yes. These are the two things the verse names." }
+          - { id: ease, text: "A life with no hard days.", feedback: "The verse does not promise that. Think of the two things it does name." }
+          - { id: praise, text: "Praise from the people around.", feedback: "The verse speaks of doing right in secret, and it names no praise from people." }
+        unsure: "There are two things. One is about wrong being pardoned."
+        hint: "Recall the end of verse 12: what is theirs?"
+      - id: qr-g06.u7.ca.2
+        goal: qr-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of proclaim, from lesson 26."
+        type: choice
+        prompt: "In \"keep your opinion secret or proclaim it\", what does proclaim mean?"
+        options:
+          - { id: open, text: "Say it openly, for others to hear.", correct: true, feedback: "Yes. It is the opposite of keeping it secret." }
+          - { id: hide, text: "Keep it inside and tell nobody.", feedback: "That is keeping it secret, the other choice in the verse." }
+          - { id: write, text: "Write it down so it is not lost.", feedback: "The verse does not speak of writing." }
+        unsure: "The verse puts it opposite to secret."
+        hint: "Think about what the verse places on the other side of secret."
+      - id: qr-g06.u7.ca.3
+        goal: qr-g06.u7.o27
+        kind: source
+        show: "q:67:14"
+        rationale: "Source use from lesson 27: the link between creating and knowing."
+        type: choice
+        prompt: "Read the verse. What does its question connect?"
+        options:
+          - { id: link, text: "His creating and His knowing.", correct: true, feedback: "Yes. The question asks whether He should not know what He created." }
+          - { id: speak, text: "His speaking and our hearing.", feedback: "Look at the two verbs in the question." }
+          - { id: time, text: "The past and the future.", feedback: "The verse does not speak of past or future here." }
+        unsure: "Find the two actions in the question."
+        hint: "What did He do, and what does the question say He should surely do?"
+      - id: qr-g06.u7.ca.4
+        goal: qr-g06.u7.o28
+        kind: apply
+        rationale: "Application of lesson 28: a thread needs words at both ends."
+        type: sort
+        prompt: "Verse 2 calls Him the Forgiving, and verse 12 speaks of forgiveness. Verse 14 speaks of creating, and verse 2 says He created. Put each pair on its thread."
+        categories:
+          - { id: forgive, label: "Forgiveness" }
+          - { id: create, label: "Creating" }
+          - { id: none, label: "Not a thread from these words" }
+        items:
+          - { id: a, text: "Verse 2 with verse 12, by the word about pardon.", category: forgive, feedback: "Both verses speak of forgiveness." }
+          - { id: b, text: "Verse 2 with verse 14, by what He made.", category: create, feedback: "Both speak of creating." }
+          - { id: c, text: "Verse 12 with verse 14, by a great reward.", category: none, feedback: "Verse 12 speaks of a great reward, but verse 14 does not mention one." }
+        hint: "Ask which words each pair actually shares."
+      - id: qr-g06.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A pupil thinks, \"If I copy a few answers quietly and no one sees, nothing about it is known.\" What fits verses 67:13 and 67:14?"
+        options:
+          - { id: known, text: "Quiet things are still known to the One who created us.", correct: true, feedback: "Yes. Verse 13 says He knows what is inside, and verse 14 asks whether He should not know what He created." }
+          - { id: quiet, text: "Quiet things are counted less than loud ones, so it matters little.", feedback: "The verses do not say quiet things count less." }
+          - { id: seen, text: "Things are known only when a person finds them out.", feedback: "Verse 13 speaks of what is in the breasts, which no person has found." }
+        unsure: "Ask whose knowing verse 13 speaks about."
+        hint: "Think about whether the verses wait for a person to notice."
+  b:
+    id: qr-g06.u7.cb
+    title: Check B
+    items:
+      - id: qr-g06.u7.cb.1
+        goal: qr-g06.u7.o26
+        kind: recall
+        rationale: "Recall of verse 67:13 from lesson 26."
+        type: choice
+        prompt: "Verse 67:13 says that people may keep words secret or say them openly. What does it then say He knows?"
+        options:
+          - { id: in, text: "All that is in the breasts.", correct: true, feedback: "Yes. That is the end of the verse." }
+          - { id: aloud, text: "Only what is said aloud.", feedback: "The verse says more than that: He knows what is inside." }
+          - { id: after, text: "Only what will happen tomorrow.", feedback: "The verse speaks of what is inside people, not of tomorrow." }
+        unsure: "Think of where secret words are kept before they are said."
+        hint: "Recall the last part of verse 13."
+      - id: qr-g06.u7.cb.2
+        goal: qr-g06.u7.o25
+        kind: meaning
+        rationale: "Meaning of fearing one's Lord in secret, from lesson 25 as Ibn Kathir explains it."
+        type: choice
+        prompt: "Lesson 25 says how Ibn Kathir explains fearing one's Lord in secret. Which is it?"
+        options:
+          - { id: right, text: "Keeping from wrong and doing right even when no one can see.", correct: true, feedback: "Yes. That is how the lesson reports the explanation." }
+          - { id: hide, text: "Hiding from other people whenever something feels frightening.", feedback: "The explanation is about doing right unseen, not about hiding from people." }
+          - { id: silent, text: "Never speaking of one's faith to any other person at all.", feedback: "The lesson does not say that. Think about what a person does when alone." }
+        unsure: "Think of the story of the coin and the empty classroom."
+        hint: "It is about what a person does, when unwatched."
+      - id: qr-g06.u7.cb.3
+        goal: qr-g06.u7.o28
+        kind: source
+        show: "q:67:8-10"
+        rationale: "Source use from lesson 28: threads drawn from the words of the verses."
+        type: choice
+        prompt: "Read the verses. A thread about a warner fits which of these?"
+        options:
+          - { id: warner, text: "Verse 8 asks about a warner and verse 9 answers that one came.", correct: true, feedback: "Yes. Both ends are in the words." }
+          - { id: listen, text: "Verse 8 and verse 10 both say that the warner was welcomed.", feedback: "Neither says he was welcomed. Verse 9 says they denied him." }
+          - { id: none, text: "Verse 9 says that no warner came to them.", feedback: "Verse 9 begins with yes." }
+        unsure: "Find the word warner, then look for the answer to the question."
+        hint: "Which words appear at both ends of your line?"
+      - id: qr-g06.u7.cb.4
+        goal: qr-g06.u7.o27
+        kind: apply
+        rationale: "Application of lesson 27 to a fictional modern case."
+        type: choice
+        prompt: "A pupil who has just moved school says, \"Nobody here knows what I am like.\" Which reply uses verse 67:14 gently and truthfully?"
+        options:
+          - { id: maker, text: "\"The One who created you knows you. It can also help to tell a teacher how you feel.\"", correct: true, feedback: "Yes. It keeps to the verse and points to a person who can help." }
+          - { id: none, text: "\"Verse 14 means that classmates already know everything about you.\"", feedback: "The verse speaks about the Creator's knowing, not about classmates." }
+          - { id: stop, text: "\"Verse 14 means you should not wish for anyone else to know you.\"", feedback: "The verse says nothing against wishing to be known by people." }
+        unsure: "Whose knowing does verse 14 speak about?"
+        hint: "Check that the reply says only what the verse says about who knows."
+      - id: qr-g06.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different setting."
+        type: choice
+        prompt: "A pupil waters the class plant only on days when the teacher is looking. Which thought from verses 67:12 and 67:13 challenges this?"
+        options:
+          - { id: unseen, text: "Doing right in secret matters, and He knows what is inside.", correct: true, feedback: "Yes. The care does not need a watcher." }
+          - { id: seen, text: "Care counts when someone important sees it happen.", feedback: "Verse 12 speaks of those who fear their Lord in secret." }
+          - { id: loud, text: "Care counts more when a person tells the class about it.", feedback: "Verse 13 does not rank open words above hidden ones." }
+        unsure: "What changes when the teacher leaves the room, and what does not?"
+        hint: "Ask whether the verses wait for someone to watch."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

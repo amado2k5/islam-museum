@@ -1,0 +1,151 @@
+id: qr-g06.u5.l20
+unit: qr-g06.u5
+number: 20
+slug: lamps-in-the-nearest-heaven
+title: Lamps in the nearest heaven
+question: What does verse 5 say about the lamps?
+outcome:
+  id: qr-g06.u5.o20
+  can: restate what verse 5 says about the lamps and find three patterns of sound in it by word number
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: lamps, term: lamps, plain: "lights; two commentaries say the lamps of verse 5 are the stars" }
+  - { id: missiles, term: missiles, plain: "an old word for things that are thrown" }
+sources: ["q:67:5", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran", "w:tuhfat-al-atfal", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On a clear night Noor looks up. "So many little lights," she says. Verse 5 of Surah al-Mulk speaks of lamps in the sky. It comes just after the two verses that tell the reader to look, and to look again.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the verse to say first about the lamps?
+        options:
+          - id: beauty
+            text: They make the nearest heaven beautiful.
+            correct: true
+            feedback: "Yes. That is the first thing it says. Read on to find the rest."
+          - id: warm
+            text: They keep the earth warm at night.
+            feedback: "The verse does not speak of warmth. Read it and see what it says."
+          - id: hours
+            text: They tell people what hour it is.
+            feedback: "The verse does not speak of hours. Read it and see what it says."
+        unsure: "What is a lamp often chosen for, apart from giving light? Then read."
+        hint: "Think about what Noor enjoys as she looks."
+
+  - id: read
+    title: Read and understand
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:67:5"
+        teach: |
+          The verse says that Allah has made the nearest heaven beautiful with *lamps*. He has made them *missiles* for the devils. And for the devils He has prepared the punishment of the flame.
+        applies: |
+          The verse says these things plainly, and we repeat them plainly. It is not a science lesson about stars, so we add no facts about their size or distance. It speaks of the devils. It does not say that the lamps are thrown at people.
+      - type: gloss
+        term: lamps
+      - type: gloss
+        term: missiles
+      - type: more
+        title: What two commentaries explain
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Both Ibn Kathir and Ma'arif al-Qur'an explain the lamps as stars. They say that the stars themselves are not thrown: something comes from them, and they stay. Ibn Kathir calls what is thrown meteors.
+      - type: more
+        title: Fire from the stars
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif al-Qur'an speaks of fire that comes from the stars while the stars remain in place.
+      - type: verse
+        ref: "q:67:5"
+        numbered: true
+
+  - id: patterns
+    title: Find three patterns
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Now follow the verse with your finger, from right to left, and watch the small signs. Three patterns appear in it. Find each one by its word number, and keep your finger under that word as you look.
+
+          Lam of "al-": before a sun letter the l is not heard, and the next letter is doubled. Hum: a nun with a doubling sign is held with a hum. Echo: a dal with no vowel gets a small bounce.
+      - type: more
+        title: Where these rules come from
+        source: "w:tuhfat-al-atfal"
+        text: |
+          Tuhfat al-Atfal, a short poem on recitation, gives the rule for the lam and for the hum on a doubled nun or mim.
+      - type: more
+        title: The echo letters
+        source: "w:muqaddima-jazariyya"
+        text: |
+          Ibn al-Jazari's poem names five echo letters: qaf, ta (the heavy one), ba, jim and dal. Dal is the one you meet in this verse.
+      - type: example
+        title: A worked example
+        setup: "A pupil looks at word 12 of verse 5."
+        moves:
+          - { label: Find al-, text: "The word begins with al-, followed by the letter sin." }
+          - { label: Check the signs, text: "The lam has no mark, and the sin has a doubling sign." }
+          - { label: Decide, text: "Sin is a sun letter here: the l is not heard and the sin is doubled." }
+      - type: sort
+        id: sounds
+        evidence: guided
+        prompt: Which pattern does each word of verse 5 show? Use the clue and the rules.
+        categories:
+          - { id: lam, label: "l not heard" }
+          - { id: hum, label: "Hum" }
+          - { id: echo, label: "Echo" }
+        items:
+          - { id: w2, text: "Word 2: a nun with a doubling sign.", category: hum, feedback: "A doubled nun is held with a hum." }
+          - { id: w3, text: "Word 3: al- before a doubled sin.", category: lam, feedback: "The sin is doubled and the l is not heard." }
+          - { id: w4, text: "Word 4: al- before a doubled dal.", category: lam, feedback: "Here dal is doubled after al-, so the l is not heard. It is not an echo: this dal has a vowel." }
+          - { id: w9, text: "Word 9: a dal with no vowel.", category: echo, feedback: "Dal is an echo letter, and here it has no vowel." }
+        hint: "Ask of each clue: is there an al-, a doubled nun, or a letter with no vowel?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A friend says, "Verse 5 is about pretty stars, and nothing else."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply is fair to the whole verse?
+        options:
+          - id: whole
+            text: "The lamps beautify the nearest heaven, and the verse also speaks of the devils and their punishment."
+            correct: true
+            feedback: "Yes. It keeps both parts, in the order the verse gives them."
+          - id: half
+            text: "The lamps beautify every one of the heavens, and the verse speaks of nothing but their beauty."
+            feedback: "The verse names the nearest heaven, and it goes on after the lamps."
+          - id: changed
+            text: "The lamps beautify the nearest heaven, and they are thrown at anyone who does something wrong."
+            feedback: "The verse says devils. It does not say anyone who does wrong."
+        unsure: "Read the meaning again to the end. How many things does it say?"
+        hint: "A fair reply keeps every part and changes no name."
+        retry:
+          prompt: "Another one. In verse 5, word 1 ends with a dal that has no vowel. A friend asks what to listen for. What do you say?"
+          options:
+            - { id: bounce, text: "A small bounce on the dal. Let us check it with a teacher or a recitation.", correct: true, feedback: "Yes. A dal with no vowel echoes, and a listener can check the sound." }
+            - { id: hum, text: "A long hum through the nose on the dal. Hold it before going to word 2.", feedback: "The hum belongs to a doubled nun or mim. This letter is dal." }
+            - { id: silent, text: "Nothing at all, because a letter with no vowel is always left silent.", feedback: "A letter with no vowel is still said. An echo letter is given a small bounce." }
+
+recall:
+  - { id: qr-g06.u5.l20.r1, q: "What does verse 5 say about the lamps?", a: "Allah has made the nearest heaven beautiful with them, and has made them missiles for the devils." }
+  - { id: qr-g06.u5.l20.r2, q: "Name the clue for a hum and the clue for an echo.", a: "A hum: a nun or mim with a doubling sign. An echo: qaf, ta (the heavy one), ba, jim or dal with no vowel." }
+
+paper:
+  title: Without a screen
+  text: |
+    Using the print pack's copy of verse 5 with numbered words, make three boxes labelled "l not heard", "hum" and "echo". Write the word numbers 2, 3, 4 and 9 in the right boxes. Check with the rules on this page, then listen with a teacher or a recitation you know.

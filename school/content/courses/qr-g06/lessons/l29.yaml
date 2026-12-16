@@ -1,0 +1,150 @@
+id: qr-g06.u8.l29
+unit: qr-g06.u8
+number: 29
+slug: parts-of-a-reading-guide
+title: The parts of a guide
+question: What goes in a reading guide?
+outcome:
+  id: qr-g06.u8.o29
+  can: plan a reading guide with a reference, numbered verses, a pattern, a meaning and a limit
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: guide, term: reading guide, plain: "a page that helps someone follow a passage and understand it" }
+  - { id: reference, term: reference, plain: "the surah and verse numbers that say where words are" }
+sources: ["q:103:1-3"]
+
+steps:
+  - id: open
+    title: A friend who is lost
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend wants to follow a short passage with a recitation. Your friend keeps losing the place and does not know what the verses say. You will make a page that helps.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which page would help your friend most?
+        options:
+          - id: find
+            text: One that says where the passage is, numbers the words and explains it simply.
+            correct: true
+            feedback: "Yes. It helps with both troubles: finding the place and knowing the meaning."
+          - id: facts
+            text: One that collects many interesting facts about recitation from all over.
+            feedback: "Facts can be nice, but your friend is lost in this passage. Start with the place and the meaning."
+          - id: pretty
+            text: One with a beautiful border and a large title, drawn with great care.
+            feedback: "A nice page is welcome. Still, ask whether it helps your friend find the word or understand the verse."
+        unsure: "Name your friend's two troubles. Which page deals with both?"
+        hint: "The story names two things your friend cannot yet do."
+
+  - id: read
+    title: Five parts
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: guide
+      - type: gloss
+        term: reference
+      - type: text
+        text: |
+          A good guide for one passage can have five parts.
+
+          1. The reference: surah and verse numbers.
+          2. The verses, shown from a trusted text, with a number under each word.
+          3. One or more patterns of sound, marked by word number.
+          4. The meaning, restated in plain words.
+          5. A limit: what the guide cannot check.
+
+          The words of the Qur'an are never written from memory. A guide shows them from a trusted printed or digital copy.
+      - type: text
+        text: |
+          Think of the five parts as steps a reader takes. First the reader finds the place. Next the reader follows the words, one number at a time. Then the reader notices a sound, learns what is meant, and knows where to ask for help.
+
+          Each part should be short. A long page can make a new reader lose the place again. If a line does not help the reader do one of these steps, leave it out.
+      - type: verse
+        ref: "q:103:1"
+        numbered: true
+      - type: figure
+        asset: qr-u8-guide-parts
+      - type: example
+        title: A worked example
+        setup: "The start of a guide to verse 103:1."
+        moves:
+          - { label: Reference, text: "Surah al-Asr, verse 1, written 103:1." }
+          - { label: Words, text: "One word, numbered 1." }
+          - { label: Meaning, text: "An oath by the declining day." }
+          - { label: Limit, text: "This page cannot check how you say it. A teacher or a recitation can help." }
+
+  - id: try
+    title: Sort the page
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:103:1-3"
+        teach: |
+          Surah al-Asr is short. It begins with an oath by the declining day. It says that man is in a state of loss, except those who believe, do good works, and urge one another to truth and to endurance, which is often called patience.
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Which part of the guide does each line belong to?
+        categories:
+          - { id: ref, label: "Reference" }
+          - { id: mean, label: "Meaning" }
+          - { id: limit, label: "Limit" }
+        items:
+          - { id: a, text: "Surah 103, verses 1 to 3.", category: ref, feedback: "This tells the reader where to look." }
+          - { id: b, text: "People are in loss, except those the third verse describes.", category: mean, feedback: "This restates what the verses say." }
+          - { id: c, text: "This page cannot hear you. Ask someone who reads well to listen.", category: limit, feedback: "This says honestly what the page cannot do." }
+          - { id: d, text: "Al-Asr, the third verse.", category: ref, feedback: "A surah name and a verse number point to a place." }
+          - { id: e, text: "The verses speak of urging one another to patience.", category: mean, feedback: "This says what the passage says." }
+        hint: "Ask of each line: does it point to a place, say what is meant, or say what cannot be done?"
+
+  - id: transfer
+    title: A guide with a gap
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Another pupil's guide shows verse 103:2 with numbered words. It says "Surah 103, verse 2" at the top and explains the meaning well. It says nothing about listening.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which addition fills the most important gap?
+        options:
+          - id: limit
+            text: "\"This page cannot check how you say it. Please ask a good reader to listen.\""
+            correct: true
+            feedback: "Yes. The other parts are there, and this adds the honest limit."
+          - id: sure
+            text: "\"If you follow this page, your recitation will be completely correct.\""
+            feedback: "A page cannot hear a voice, so it cannot promise this."
+          - id: more
+            text: "\"Here is a long list of other surahs you might enjoy reading next.\""
+            feedback: "That may be kind, but it does not mend a gap in this guide."
+        reason:
+          prompt: Why does a guide need that part?
+          options:
+            - { id: hear, text: "A page can show a place but cannot hear a reader.", correct: true, feedback: "Right. Sounds need a listener." }
+            - { id: hard, text: "A page makes reading look too hard for most people.", feedback: "The limit is not about difficulty. It is about what a page can do." }
+            - { id: long, text: "A page with more lines is always a better guide.", feedback: "A short, honest guide can be better than a long one." }
+        unsure: "Go through the five parts one by one. Which one is missing?"
+        hint: "Count the five parts against what the pupil's page already has."
+        retry:
+          prompt: "A new one. A guide has the reference, a meaning and a limit, but no numbered verse. A reader cannot tell where to look. What should be added?"
+          options:
+            - { id: verse, text: "The verse from a trusted text, with a number under each word.", correct: true, feedback: "Yes. Numbered words let the reader follow and find a word again." }
+            - { id: memory, text: "The words of the verse, written out by hand from memory.", feedback: "Qur'an words are never written from memory. Show them from a trusted copy." }
+            - { id: skip, text: "A note saying that the reader can simply guess where the words are.", feedback: "Guessing is what a guide is meant to prevent." }
+
+recall:
+  - { id: qr-g06.u8.l29.r1, q: "Name the five parts of a reading guide.", a: "The reference, the numbered verses from a trusted text, patterns marked by word number, the meaning, and a limit." }
+  - { id: qr-g06.u8.l29.r2, q: "Why should a guide say what it cannot check?", a: "A page cannot hear a reader, so a teacher or recitation is needed for sound." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into five strips. Write one part on each: Reference, Verses, Pattern, Meaning, Limit. Fill in the reference and the limit for surah 103. Keep the sheet: the next lessons help you fill the rest.

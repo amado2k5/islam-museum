@@ -1,0 +1,129 @@
+id: qr-g06.u2.l5
+unit: qr-g06.u2
+number: 5
+slug: the-oath-of-al-asr
+title: An oath by time
+question: What does al-'Asr open with?
+outcome:
+  id: qr-g06.u2.o5
+  can: say what the first two verses of al-Asr mean, and keep a commentary's explanation apart from the verse
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: oath, term: oath, plain: "a solemn way of saying that something is true" }
+  - { id: commentary, term: commentary, plain: "a scholar's book that explains the Qur'an" }
+sources: ["q:103:1-2", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: A strong start
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          When a friend says, "I promise, listen to this," you pay attention. Surah al-Asr also begins in a way that makes you stop and listen.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The surah is called al-Asr. What do you think it swears by?
+        options:
+          - { id: time, text: "A time or part of the day.", correct: true, feedback: "Yes. The first verse is an oath by it. Read on to see how the English puts it." }
+          - { id: place, text: "A famous city or a mountain.", feedback: "Some surahs do mention places. Look at the first verse of this one." }
+          - { id: book, text: "A book or a pen.", feedback: "Read the first verse and see what it names." }
+        unsure: "The name of the surah is a clue. Read the first verse next."
+        hint: "Ask what the name of the surah might be about."
+
+  - id: read
+    title: Two short verses
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:103:1-2"
+        teach: |
+          The first verse is an oath. Pickthall's English says it is by the declining day. The second verse says that people are in a state of loss.
+      - type: gloss
+        term: oath
+      - type: gloss
+        term: commentary
+      - type: text
+        text: |
+          Two commentaries help here. Ibn Kathir says the word in verse 1 means time, the span in which people do good and bad. He also reports an early view that it means evening, and prefers "time".
+
+          Ma'arif al-Qur'an explains that time is like a person's capital, what you start with and spend. It keeps running out. A life not used for good is like capital that is lost.
+      - type: text
+        text: |
+          Both commentaries help us think about time. If you wonder how it applies to you, ask a teacher you trust.
+
+          Notice that the verses use few words. A careful reader does not fill the gaps with extra ideas and then call them the verse.
+      - type: more
+        title: A picture from Ma'arif
+        text: "Ma'arif al-Qur'an tells of a seller of ice. Whatever is not sold melts away. Time is a little like that, which is why verse 2 speaks of loss."
+        source: "w:maarif-al-quran"
+      - type: more
+        title: More from Ibn Kathir
+        text: "Ibn Kathir's explanation is about time as the span in which deeds are done. Verse 3 of the surah then names those who are not in loss."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: text
+        text: |
+          When you say a meaning, keep the two sources apart. Begin with "The verse says" for what is in the verse, and "Ibn Kathir explains" or "Ma'arif explains" for what a commentary adds. Then a listener knows whose words are whose.
+      - type: example
+        title: A worked example
+        setup: "A pupil says: \"Time runs out like ice, so the surah says so.\""
+        moves:
+          - { label: In the verses, text: "An oath by time, or the declining day. People are in loss." }
+          - { label: From a commentary, text: "The picture of capital or melting ice comes from Ma'arif al-Qur'an." }
+          - { label: A careful sentence, text: "\"The verses say people are in loss. Ma'arif compares time to capital that runs out.\"" }
+
+  - id: try
+    title: Where did it come from?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: where
+        evidence: guided
+        prompt: Is each statement in the two verses, from a commentary, or neither?
+        categories:
+          - { id: verse, label: "In verses 1 and 2" }
+          - { id: scholar, label: "A commentary explains it" }
+          - { id: neither, label: "Neither one says it" }
+        items:
+          - { id: i1, text: "There is an oath.", category: verse, feedback: "Verse 1 swears by the declining day, or time." }
+          - { id: i2, text: "People are in a state of loss.", category: verse, feedback: "Verse 2 says this." }
+          - { id: i3, text: "Time is like capital that runs out.", category: scholar, feedback: "Ma'arif al-Qur'an gives this picture. The verse does not." }
+          - { id: i4, text: "A person who is in loss can never change.", category: neither, feedback: "Nothing shown here says this. Verse 3 goes on to name an exception." }
+        after: "Keep the verse and the explanation in separate sentences."
+        hint: "Point to the words that carry each statement, and ask whose they are."
+      - type: text
+        text: |
+          Verse 3 names people who are not in loss. So the surah does not stop at loss: it goes on to show the way out.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A poster needs one line for verses 1 and 2. Which line keeps to them?
+        options:
+          - { id: a, text: "By time: people are in loss.", correct: true, feedback: "Yes. It keeps the oath and the statement about loss, and adds nothing." }
+          - { id: b, text: "By time: people who are busy are in loss.", feedback: "The verse does not say \"busy\" people. It speaks of people." }
+          - { id: c, text: "By time: people will be rich one day.", feedback: "The verses speak of loss, and nothing about riches to come." }
+        unsure: "Put each poster line beside the two verses. Which adds a word they do not have?"
+        hint: "Check every word of the line against the two verses."
+        retry:
+          prompt: "Another one. A pupil says, \"Ibn Kathir thinks the word in verse 1 is only about evening.\" What is careful?"
+          options:
+            - { id: a, text: "He mentions that view but prefers the meaning \"time\".", correct: true, feedback: "Yes. He reports the early view about evening and prefers \"time\"." }
+            - { id: b, text: "He says it is evening and rejects the meaning \"time\".", feedback: "It is the other way round: he prefers \"time\"." }
+            - { id: c, text: "He says nothing about what the word could mean.", feedback: "He does say what he thinks it means." }
+
+recall:
+  - { id: qr-g06.u2.l5.r1, q: "What do verses 1 and 2 of al-Asr say?", a: "There is an oath by time, or the declining day, and people are in a state of loss." }
+  - { id: qr-g06.u2.l5.r2, q: "What does Ma'arif al-Qur'an compare time to?", a: "To capital that keeps running out, like a seller's ice that melts." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. In the first, write the two verses in your own words. In the second, write what a commentary adds, with the name of the commentary.

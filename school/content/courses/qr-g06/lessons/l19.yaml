@@ -1,0 +1,148 @@
+id: qr-g06.u5.l19
+unit: qr-g06.u5
+number: 19
+slug: look-again
+title: Look again
+question: What are you asked to see in the sky?
+outcome:
+  id: qr-g06.u5.o19
+  can: restate verses 3 and 4, saying what the reader is told to look for and what the sight comes back with
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: rift, term: rift, plain: "a crack or a split" }
+  - { id: harmony, term: in harmony, plain: "fitting together well" }
+sources: ["q:67:3-4", "w:maarif-al-quran", "w:muqaddima-jazariyya", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami checks a new bowl for cracks. He looks once. Then he turns it in his hands and looks again, slowly.
+
+          Two verses of Surah al-Mulk also speak of looking more than once, at something far bigger than a bowl.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might the reader be told to look for in the heavens?
+        options:
+          - id: flaw
+            text: Any crack or fault.
+            correct: true
+            feedback: "Yes. Read the two verses below and find the question they ask."
+          - id: count
+            text: The number of the stars.
+            feedback: "Counting is one way of looking. Read the verses and see what they ask for."
+          - id: name
+            text: The names of the stars.
+            feedback: "Naming is another way of looking. See what the verses ask."
+        unsure: "Think of why Sami looked at the bowl twice."
+        hint: "A second, careful look is often used to find one kind of thing."
+
+  - id: read
+    title: Read and follow
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:67:3-4"
+        teach: |
+          Verse 3 says that Allah created seven heavens *in harmony*. You can see no fault in the creation of the Beneficent One. Look again: can you see any *rifts*? Verse 4 says to look again and yet again. Your sight will come back to you weak and dim.
+        applies: |
+          Pickthall writes "Thou", an old word for you, and adds the name Muhammad in brackets. A reader today can also look up. The verses speak of the heavens. They do not say that life is never hard.
+      - type: gloss
+        term: harmony
+      - type: gloss
+        term: rift
+      - type: more
+        title: Another way of looking
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif al-Qur'an says that the looking here may also mean thinking deeply about what is seen.
+      - type: verse
+        ref: "q:67:4"
+        numbered: true
+      - type: text
+        text: |
+          Two things to notice in verse 4. In word 1, the mim has a doubling sign, so it is held with a hum. In word 5, the last letter is ba with no vowel, so it gets a small bounce, called an echo. Listen for both with a teacher or a recitation you know. This course cannot check your sound.
+      - type: more
+        title: Where the echo rule comes from
+        source: "w:muqaddima-jazariyya"
+        text: |
+          Ibn al-Jazari's poem on recitation names five letters that echo when they carry no vowel: qaf, ta (the heavy one), ba, jim and dal.
+      - type: text
+        text: |
+          In verse 3, small pause signs stand after word 5 and word 12. This sign means you may stop, but it is better to carry on.
+      - type: more
+        title: Where the meaning of the sign comes from
+        source: "w:tanzil-pause-marks"
+        text: |
+          Tanzil, which provides the Qur'an text used here, lists this sign among its pause marks.
+      - type: example
+        title: A worked example
+        setup: "A pupil says: \"Verse 3 asks me to count seven heavens at night.\""
+        moves:
+          - { label: What the verse says, text: "Allah created seven heavens in harmony." }
+          - { label: What it asks, text: "Look again for any rift." }
+          - { label: Repair, text: "\"The verse tells me there are seven heavens, and asks me to look for a fault.\"" }
+
+  - id: try
+    title: Order the looking
+    minutes: 3
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put these in the order in which verses 3 and 4 give them.
+        items:
+          - { id: rifts, text: "A question: can you see any rifts?" }
+          - { id: made, text: "Seven heavens are created in harmony." }
+          - { id: back, text: "The sight comes back weak and dim." }
+          - { id: again, text: "Look again and yet again." }
+        orders:
+          - [made, rifts, again, back]
+        why: "Verse 3 begins with the seven heavens and then asks about rifts. Verse 4 says to look again and yet again, and ends with the tired sight."
+        hint: "Verse 3 comes before verse 4. Read each one from its start."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A pupil is writing a caption for a photo of the evening sky to go beside verses 3 and 4.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which caption keeps to the two verses?
+        options:
+          - id: fair
+            text: "We are told to look, and look again, for any fault in the heavens Allah created."
+            correct: true
+            feedback: "Yes. It says who made them and what the looking is for."
+          - id: proof
+            text: "We are told that this one photo shows all seven heavens that Allah created."
+            feedback: "The verses do not say what a photo shows. This puts a new claim under their name."
+          - id: easy
+            text: "We are told that because the sky has no fault, no day of ours will be hard."
+            feedback: "The verses speak of the heavens. Verse 2, just before them, calls life a test."
+        unsure: "Which caption could you support by pointing to words in the two verses?"
+        hint: "Keep to what is looked at, and why."
+        retry:
+          prompt: "Another one. A caption says: verse 4 tells us to look once and be done. What is the repair?"
+          options:
+            - { id: again, text: "It tells us to look again and yet again, and the sight returns weak and dim.", correct: true, feedback: "Yes. The verse asks for repeated looking." }
+            - { id: never, text: "It tells us never to look up, because looking only makes our eyes weak and dim.", feedback: "The verse tells the reader to look. The weak sight comes after the looking it asks for." }
+            - { id: two, text: "It tells us to look two times, and after that we will find the fault we missed.", feedback: "The verses say no fault can be seen. Read the end of verse 4 again." }
+
+recall:
+  - { id: qr-g06.u5.l19.r1, q: "What question about the heavens does verse 3 ask?", a: "After telling the reader to look again, it asks whether any rifts, or cracks, can be seen." }
+  - { id: qr-g06.u5.l19.r2, q: "According to verse 4, how does the sight come back?", a: "Weak and dim, after looking again and yet again." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four strips of paper: "seven heavens in harmony", "can you see any rifts?", "look again and yet again", "the sight comes back weak and dim". Mix them, then put them in order. Check your order against verses 3 and 4 in the print pack.

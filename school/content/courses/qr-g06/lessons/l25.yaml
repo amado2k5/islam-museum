@@ -1,0 +1,159 @@
+id: qr-g06.u7.l25
+unit: qr-g06.u7
+number: 25
+slug: fear-their-lord-in-secret
+title: When nobody is looking
+question: What is promised to those who fear their Lord unseen?
+outcome:
+  id: qr-g06.u7.o25
+  can: say who verse 67:12 speaks about and the two things it says will be theirs
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: forgiveness, term: forgiveness, plain: "when wrong is pardoned" }
+  - { id: reward, term: reward, plain: "something good given for what was done" }
+sources: ["q:67:12", "w:tafsir-ibn-kathir-abridged", "w:tuhfat-al-atfal", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: An empty room
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is alone in the classroom at break. A coin lies on the floor beside a friend's bag. No teacher is there. No classmate is watching. The pupil picks up the coin and thinks for a moment.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read the verse, what do you think? Does it matter what the pupil does when nobody is watching?
+        options:
+          - id: matters
+            text: Yes. What we do matters, even when no person sees it.
+            correct: true
+            feedback: "That is a good guess to carry into the verse. Verse 67:12 speaks about people who fear their Lord in secret."
+          - id: watched
+            text: Only if somebody finds out about it later on.
+            feedback: "Many people feel this way. Keep the idea in mind and see whether the verse waits for anyone to find out."
+          - id: small
+            text: Only if the thing is big, and one coin is very small.
+            feedback: "Size can feel important. The verse you will read says nothing about size. It speaks about who a person fears when unseen."
+        unsure: "Think of one good thing a person might do that nobody would ever hear about. Is it still good?"
+        hint: "Ask yourself who the pupil could be doing this for, when no classmate is there."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:67:12"
+        numbered: true
+        teach: |
+          Follow from word 1 to word 9, from right to left. The verse says that those who fear their Lord in secret will have forgiveness and a great reward. The two things promised are at the end: word 7 is forgiveness, and words 8 and 9 are a great reward.
+      - type: gloss
+        term: forgiveness
+      - type: gloss
+        term: reward
+      - type: text
+        text: |
+          The verse speaks of fearing one's Lord *in secret*. Ibn Kathir, a well known commentator, explains that such people keep away from wrong and do what is right even when no one can see them.
+
+          If the word fear sounds heavy, notice that the same verse speaks of forgiveness and then of a great reward. If a worry about Allah or about punishment stays with you, talk to a parent or a teacher you trust.
+      - type: text
+        text: |
+          Read the verse in two halves. The first half says who is meant. The second half says what is theirs.
+      - type: more
+        title: Charity that nobody sees
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "In explaining this verse, Ibn Kathir mentions a report about people whom Allah will shade. One of them is a person who gives charity so quietly that hardly anyone knows."
+      - type: example
+        title: A worked example
+        setup: "A pupil finds a page torn in a library book. Nobody saw it happen, and the pupil tore it by accident."
+        moves:
+          - { label: What is hidden, text: "No person knows who tore the page." }
+          - { label: What verse 12 speaks of, text: "Fearing one's Lord in secret." }
+          - { label: One right step, text: "Tell the librarian, even though nobody would have found out." }
+
+  - id: try
+    title: Keep to the verse
+    minutes: 3
+    blocks:
+      - type: sort
+        id: promised
+        evidence: guided
+        prompt: Which of these does verse 67:12 say?
+        categories:
+          - { id: says, label: "The verse says this" }
+          - { id: not, label: "The verse does not say this" }
+        items:
+          - { id: forgive, text: "Those who fear their Lord in secret will have forgiveness.", category: says, feedback: "This is the first promise in the verse." }
+          - { id: great, text: "Their reward is great.", category: says, feedback: "The verse says forgiveness and a great reward." }
+          - { id: rich, text: "They will become rich this year.", category: not, feedback: "The verse promises forgiveness and a great reward. It names no money and no date." }
+          - { id: never, text: "They never make a mistake.", category: not, feedback: "The verse does not say that. It speaks of forgiveness, which is for wrong." }
+        hint: "Put your finger on the words of the English meaning that carry each line. If there are none, the verse does not say it."
+
+  - id: pattern
+    title: Listen for two sounds
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:67:12"
+        marks:
+          - { words: [1], label: "A doubled nun: hold it with a hum." }
+          - { words: [8], label: "A jim with no vowel: give it a small echo." }
+        teach: |
+          These are two patterns of sound. You can see where they are. Only a listener can tell you whether they sound right.
+      - type: more
+        title: Where these two rules come from
+        source: "w:tuhfat-al-atfal"
+        text: "The poem Tuhfat al-Atfal asks the reader to hum a nun or mim that is doubled. The echo on jim comes from another poem, al-Muqaddima al-Jazariyya, which names five letters that echo when they carry no vowel."
+      - type: more
+        title: The echo letters
+        source: "w:muqaddima-jazariyya"
+        text: "The five letters are qaf, the heavy ta, ba, jim and dal."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your friend is tidying the sports cupboard alone. The helper who asked for it has gone home and will not check.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which choice is closest to what verse 67:12 speaks about?
+        options:
+          - id: care
+            text: Tidy it properly, although nobody will look, because your Lord knows.
+            correct: true
+            feedback: "Yes. This is doing right when no person sees, which is how Ibn Kathir explains fearing one's Lord in secret."
+          - id: show
+            text: Tidy it properly, and take a picture so that everyone can praise the work.
+            feedback: "Tidying well is good. But this step is built around being seen. The verse speaks of what a person does in secret."
+          - id: quick
+            text: Push everything behind the door, since the helper has gone and will not know.
+            feedback: "Here the work depends on who is watching. The verse speaks of people whose fear of their Lord does not stop when others leave."
+        reason:
+          prompt: Why does that choice fit the verse?
+          options:
+            - { id: secret, text: "It does not depend on a person watching.", correct: true, feedback: "Right. The verse says in secret." }
+            - { id: praise, text: "It is sure to be praised by people soon.", feedback: "The verse names forgiveness and a great reward, not praise from people." }
+            - { id: easy, text: "It takes the least effort of the three.", feedback: "Effort is not what the verse speaks about." }
+        unsure: "Cover the helper with your hand. Which choice would stay the same?"
+        hint: "Ask of each choice: what would change if someone walked in?"
+        retry:
+          prompt: "A new case. A pupil marks their own spelling test at the back of the room. Nobody checks the marks. Which choice is closest to verse 67:12?"
+          options:
+            - { id: honest, text: "Mark each wrong word as wrong, even though nobody will check.", correct: true, feedback: "Yes. The honesty stays when no person is looking." }
+            - { id: fix, text: "Change two letters quietly, as no one will ever know.", feedback: "No classmate may know, but the verse speaks of fearing one's Lord in secret. This step leans on being unseen." }
+            - { id: wait, text: "Mark honestly only when the teacher walks near the desk.", feedback: "That depends on a person watching. Think of what stays the same when nobody is near." }
+
+recall:
+  - { id: qr-g06.u7.l25.r1, q: "Who does verse 67:12 speak about?", a: "Those who fear their Lord in secret." }
+  - { id: qr-g06.u7.l25.r2, q: "Which two things does verse 67:12 say will be theirs?", a: "Forgiveness and a great reward." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes. Label one "Who" and the other "What is theirs". In the first write: those who fear their Lord in secret. In the second write: forgiveness, a great reward. Under the boxes, write one kind or honest thing a pretend pupil could do with nobody watching. Keep it about the pretend pupil, not about yourself.

@@ -1,0 +1,142 @@
+id: qr-g06.u2.l6
+unit: qr-g06.u2
+number: 6
+slug: four-things
+title: Four things in one verse
+question: Who is not in a state of loss?
+outcome:
+  id: qr-g06.u2.o6
+  can: name the four things verse 3 lists and say what each asks of a person
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: exception, term: exception, plain: "someone or something that is not included in what was just said" }
+  - { id: endurance, term: endurance, plain: "patience: keeping on calmly when something is hard" }
+sources: ["q:103:3", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: A way out
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Verse 2 of al-Asr says people are in loss. Then verse 3 opens with a word that means "except". Who do you think is left out of the loss?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, which of these do you expect the verse to list?
+        options:
+          - { id: act, text: "What people believe and do, also for each other.", correct: true, feedback: "Yes. Read the verse and count the things it names." }
+          - { id: own, text: "What people own and how much they earn.", feedback: "Have a look. The verse does not list things people own." }
+          - { id: place, text: "Where people live and where they were born.", feedback: "Read the verse and see what it speaks of." }
+        unsure: "That is fine. Read the verse and count what it names."
+        hint: "Ask what kind of thing a person can choose."
+
+  - id: read
+    title: Verse three
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:103:3"
+        marks:
+          - { words: [3], label: "Those who believe." }
+          - { words: [4, 5], label: "And do good works." }
+          - { words: [6, 7], label: "And urge one another to truth." }
+          - { words: [8, 9], label: "And urge one another to endurance." }
+        teach: |
+          This verse names those who are not in loss: those who believe, do good works, urge one another to truth and urge one another to endurance. The four come together.
+      - type: gloss
+        term: exception
+      - type: gloss
+        term: endurance
+      - type: figure
+        asset: qr-u2-four-things
+      - type: text
+        text: |
+          Read the four in order. Believing is named first. Doing good works is next: something a person does. Then come two things that people do for one another. To urge someone is to encourage them.
+
+          Urging one another to truth means helping each other hold to what is true. Urging one another to endurance means helping each other stay patient.
+      - type: more
+        title: How two commentaries explain patience
+        text: "Ibn Kathir explains faith as held in the heart and good works as done with the limbs. He explains patience as bearing harm from people who dislike being called to good. Ma'arif al-Qur'an takes it more widely: holding yourself to good and away from wrong."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: Two for yourself, two for others
+        text: "Ma'arif al-Qur'an says faith and good works make a person better, and urging truth and patience helps others."
+        source: "w:maarif-al-quran"
+      - type: text
+        text: |
+          Two commentaries do not explain patience in the same way. Ibn Kathir takes it more narrowly and Ma'arif more widely. It is fine to say that they differ.
+      - type: safety
+        title: Patience does not mean staying silent
+        text: |
+          If someone hurts you, frightens you or makes you feel unsafe, tell a trusted adult. You do not need proof. Telling is not being impatient, and it is not backbiting.
+      - type: text
+        text: |
+          We can name what a person does. This lesson never asks you to judge what is in someone's heart, or to decide who believes.
+
+          Each of the four is something you can think about quietly for yourself.
+      - type: example
+        title: A worked example
+        setup: "A pupil helps a neighbour and also reminds a friend kindly to tell the truth."
+        moves:
+          - { label: Good works, text: "Helping the neighbour is a good deed." }
+          - { label: Urging truth, text: "The kind reminder to a friend is urging one another to truth." }
+          - { label: Careful limit, text: "We can name the deed. We cannot see anyone's faith or judge it." }
+
+  - id: try
+    title: Match the four
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which part of the verse does each action show?
+        categories:
+          - { id: deed, label: "Doing good works" }
+          - { id: truth, label: "Urging one another to truth" }
+          - { id: patient, label: "Urging one another to endurance" }
+        items:
+          - { id: i1, text: "A child helps tidy a shared room without being asked.", category: deed, feedback: "A helpful action is a good work." }
+          - { id: i2, text: "A friend says kindly, \"Let's tell what really happened.\"", category: truth, feedback: "This encourages truth." }
+          - { id: i3, text: "A friend says, \"Keep going, we will finish it calmly.\"", category: patient, feedback: "This encourages patience." }
+        after: "The fourth thing, believing, is inside a person. We do not sort or judge what someone believes."
+        hint: "Ask: is the action doing something, or helping someone else to do something?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A poster for verse 3 says: \"Believe. Do good works. Urge one another to truth.\" What needs adding?"
+        options:
+          - { id: a, text: "Urging one another to endurance.", correct: true, feedback: "Yes. Verse 3 names four things, and patience is the one left out." }
+          - { id: b, text: "Urging one another to kindness.", feedback: "Kindness is good, but verse 3 does not name it among the four. Look for what is missing from the list." }
+          - { id: c, text: "Thanking one another for help.", feedback: "Thanking is good, but verse 3 does not name it among the four." }
+        unsure: "Count the things on the poster and compare them with the verse."
+        hint: "Count what the verse names and what the poster names."
+        retry:
+          prompt: "Another one. A card says: \"Do good works, urge one another to truth and to endurance.\" What is missing?"
+          options:
+            - { id: a, text: "Believing.", correct: true, feedback: "Yes. The verse begins with those who believe." }
+            - { id: b, text: "Urging one another to kindness.", feedback: "Verse 3 names truth and endurance, not kindness." }
+            - { id: c, text: "Saying thank you.", feedback: "Thanking is good, but it is not one of the four named." }
+
+recall:
+  - { id: qr-g06.u2.l6.r1, q: "Which four things does verse 3 name?", a: "Believing, doing good works, urging one another to truth and urging one another to endurance." }
+  - { id: qr-g06.u2.l6.r2, q: "How does Ibn Kathir explain patience here, and how does Ma'arif take it?", a: "Ibn Kathir: bearing harm from people who dislike being called to good. Ma'arif more widely: holding yourself to good and away from wrong." }
+
+explore:
+  - title: One to think about
+    text: "Which of the four helps someone else, and which starts inside you? Look at what Ma'arif al-Qur'an says, then think about it privately."
+    source: "w:maarif-al-quran"
+    answer: "Ma'arif says faith and good works make a person better, and urging truth and patience helps others."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes. Write one of the four things in each. Under each, write one small example, using made-up names.

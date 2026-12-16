@@ -1,0 +1,192 @@
+id: qr-g06.podcast
+episode: QR-G06-EN-01
+course_edition: "2026.12-ai.1"
+title: "Where are we? Following a passage and saying what it means"
+language: en
+target_minutes: 11
+question: Can you follow it, and say what it means?
+summary: |
+  A learner can hear a recitation but has lost the place. In about eleven minutes, two voices show how to find a word by number, notice three patterns of sound and say a meaning without adding to it. You are asked to pause and answer six times. Nothing here is a recitation.
+key_ideas:
+  - A verse is found by surah and verse number, and a word by counting from the right.
+  - Three patterns can be seen in the text, but only a listener can say whether your sound is right.
+  - A fair meaning keeps every part of the verse, adds nothing, and names a commentary when it uses one.
+pause_questions:
+  - What would you tell someone who has lost the place?
+  - How would you say the meaning without adding to it?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Qur'an meaning: Pickthall, 1930. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: qr-g06.podcast.c1
+    start: "0:00"
+    title: A lost place
+    action: Pause and say how to find word 1.
+    lessons: [qr-g06.u1.l1, qr-g06.u1.l3]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Qur'an 6, Listen, follow, understand. It lasts about eleven minutes. The course teaches from within mainstream Sunni Islam, and it gives no personal rulings. Nothing you hear from us is a recitation. When we share a meaning, we read it in English. Six times I will ask you to pause and answer, aloud or in your head.
+      - who: learner
+        text: I have a problem. Someone is listening to a recitation with me, and I have a page open. I can hear it, but I do not know where we are.
+      - who: guide
+        text: Following is a skill, and you can learn it in small steps. Start with the two numbers. In 103, verse 2, the first number is the surah, which is a chapter. The second number is the ayah, which is a verse. Inside a verse, this course also counts words. Word 1 is at the right-hand end of the first line, because Arabic runs from right to left. You count towards the left, and when the line ends you start again at the right.
+      - who: guide
+        text: Pause here. A note says 67, verse 1, word 1. Where do you put your finger?
+      - who: learner
+        text: Surah 67, verse 1, at the right-hand end of its first line. And if I lose my place again?
+      - who: guide
+        text: Wait for the reader to reach the end of a verse, then join again at the next number. It also helps to take one verse at a time. Listen, follow with a finger, stop at the end, say it back, explain it, and come back to it on another day.
+      - who: learner
+        text: Can this page tell me if I said it well?
+      - who: guide
+        text: No. A page cannot hear you, and this course has no recording. You can check a reference or a word number yourself. How your voice sounded needs a teacher, or someone who knows the rules well.
+  - id: qr-g06.podcast.c2
+    start: "2:00"
+    title: An oath and a way out
+    action: Say the four things in verse 3.
+    lessons: [qr-g06.u2.l5, qr-g06.u2.l6]
+    lines:
+      - who: guide
+        text: Our first passage is surah 103, al-Asr. It has three short verses. Here are the first two, in Pickthall's English meaning.
+      - who: guide
+        quote: "q:103:1"
+      - who: guide
+        quote: "q:103:2"
+      - who: learner
+        text: So the surah begins with an oath, and then says that people are in loss. Is that the end of it?
+      - who: guide
+        text: No. Listen to the third verse.
+      - who: guide
+        quote: "q:103:3"
+      - who: guide
+        text: Pause. Name the four things that verse lists.
+      - who: learner
+        text: Believing, doing good works, urging one another to truth, and urging one another to endurance, or patience.
+      - who: guide
+        text: All four come together. Two commentaries help us with them. Ibn Kathir explains patience here as bearing harm from people who dislike being called to good. Ma'arif al-Qur'an takes it more widely, as holding yourself to good and away from wrong. It is fine to say that they differ. And patience never means staying silent when someone is hurting you. Tell a trusted adult. You do not need proof.
+  - id: qr-g06.podcast.c3
+    start: "3:50"
+    title: Three patterns you can see
+    action: Say which pattern a mark shows.
+    lessons: [qr-g06.u2.l7, qr-g06.u2.l8, qr-g06.u3.l12]
+    lines:
+      - who: learner
+        text: When I listen, sometimes I hear the l in the word for the, al, and sometimes it seems to vanish.
+      - who: guide
+        text: The letter after the l decides. Before what is called a moon letter, the l is heard, and in our text it carries a small mark of its own. Before a sun letter, the l is not heard. It has no mark, and the next letter carries a doubling sign. In verse 2 of al-Asr, word 2 is a moon case. In verse 3, word 9 is a sun case.
+      - who: guide
+        text: The second pattern is a hum through the nose, on a nun or a mim that has a doubling sign. We look only inside a word. Word 1 of verse 103, 2 has a doubled nun.
+      - who: guide
+        text: The third is a small echo. It belongs to five letters, qaf, the emphatic ta, ba, jim and dal, when the letter has no vowel. Our passages show only ba, jim and dal. Word 9 of verse 103, 3 has a ba with no vowel.
+      - who: learner
+        text: So that one word has a silent l and an echo.
+      - who: guide
+        text: It does. Pause. A note says, a doubled nun inside a word. What do you do?
+      - who: learner
+        text: I hold it with a hum. But how long, and how strong?
+      - who: guide
+        text: Ask a teacher, or listen to a recitation your family already uses. These rules come from two short poems on recitation, one by al-Jamzuri and one by Ibn al-Jazari. Our page shows you where to listen. It cannot do the listening.
+  - id: qr-g06.podcast.c4
+    start: "5:50"
+    title: A warning, heard calmly
+    action: Say the thought and the answer, adding nothing.
+    lessons: [qr-g06.u3.l9, qr-g06.u3.l10, qr-g06.u3.l11]
+    lines:
+      - who: guide
+        text: Surah 104, al-Humazah, begins with a warning about how people treat one another.
+      - who: guide
+        quote: "q:104:1"
+      - who: guide
+        text: The commentaries help us notice that people can be hurt behind their back or to their face, by words or by gestures. Then the surah describes a person who gathered wealth, and tells what that person thinks.
+      - who: guide
+        quote: "q:104:3"
+      - who: learner
+        text: So is it wrong to have money?
+      - who: guide
+        text: Ma'arif al-Qur'an explains that having wealth is not wrong in itself. The fault is in greed, holding back what is owed, pride and forgetting duties. Now the surah answers the thought.
+      - who: guide
+        quote: "q:104:4"
+      - who: guide
+        text: Pause. Say the thought, and then the answer, in your own words.
+      - who: learner
+        text: The person thinks wealth will make him live for ever. The answer is no, and it is a serious warning.
+      - who: guide
+        text: That keeps to the verses. We do not add pictures or stories, and we do not say which real person it applies to. Only Allah knows what is in a heart. If a warning worries you, tell a trusted adult.
+  - id: qr-g06.podcast.c5
+    start: "7:40"
+    title: The kingdom, and what is inside
+    action: Say what the test in verse 2 looks for.
+    lessons: [qr-g06.u5.l17, qr-g06.u5.l18, qr-g06.u7.l25, qr-g06.u7.l26]
+    lines:
+      - who: guide
+        text: The last passage is the first fourteen verses of surah 67, al-Mulk. It opens like this.
+      - who: guide
+        quote: "q:67:1"
+      - who: guide
+        quote: "q:67:2"
+      - who: guide
+        text: Pause. Does the test look for the most deeds, or the best?
+      - who: learner
+        text: The best in conduct. Ten jobs done in a hurry are not the same as one done with care.
+      - who: guide
+        text: The surah then asks the reader to look at the heavens, and to look again. In its middle verses it warns those who disbelieve in their Lord of punishment, and tells that they were asked whether no warner had come. Then come these words of hope.
+      - who: guide
+        quote: "q:67:12"
+      - who: guide
+        text: Verse 13 says that whether words are kept secret or said openly, He knows all that is in the breasts. Verse 14 asks a question.
+      - who: guide
+        quote: "q:67:14"
+      - who: learner
+        text: So a quiet thought is known too. Does that mean I need not tell anyone about a worry?
+      - who: guide
+        text: Allah knows what is inside you. The people who look after you do not, unless you tell them. So tell a parent, a teacher or another adult you trust.
+  - id: qr-g06.podcast.c6
+    start: "9:40"
+    title: Make a guide
+    action: Say the five parts of a reading guide.
+    lessons: [qr-g06.u8.l29, qr-g06.u8.l32]
+    lines:
+      - who: guide
+        text: Now go back to your lost place. You could make a small guide for one passage. It has five parts. The reference. The verses, from a trusted printed or digital copy, with a number under each word. One or more patterns, marked by verse, word, letter and action. The meaning in plain words. And a limit, which says what your page cannot check.
+      - who: guide
+        text: Pause. Which part would help someone who cannot find the word?
+      - who: learner
+        text: The numbered verses. And I will not write the words from memory.
+      - who: guide
+        text: Good. Count each word number again, and read your meaning beside the verse. If a line says more than the verse, mend it. At the end of the course there is a final task, A guide for one short passage. You can do it on paper, and nobody collects it. Then let someone who reads well listen to you. Thank you for listening, and for pausing.
+pronunciation:
+  - { term: "surah", say: "SOO-rah" }
+  - { term: "ayah", say: "AA-yah" }
+  - { term: "al-Asr", say: "al-ASR" }
+  - { term: "al-Humazah", say: "al-HOO-ma-zah" }
+  - { term: "al-Mulk", say: "al-MOOLK" }
+  - { term: "Ibn Kathir", say: "IB-n ka-THEER" }
+  - { term: "Ma'arif al-Qur'an", say: "ma-AA-rif al-qur-AAN" }
+  - { term: "al-Jamzuri", say: "al-jam-ZOO-ree" }
+  - { term: "Ibn al-Jazari", say: "IB-n al-JA-za-ree" }
+  - { term: "qaf", say: "QAAF" }
+prohibited:
+  - No voice recites the Qur'an, in Arabic or in imitation of recitation, and no voice demonstrates a tajwid sound on Qur'an words. The English meaning is read as a reading.
+  - No machine voice is offered as a model of how to read.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar. Explanations are reported by the guide.
+  - The learner is played by an adult or a disclosed synthetic voice. No real pupil is recorded or imitated.
+  - The verses of warning are read calmly, with no sound effects or dramatic delivery.
+  - No sentence tells a learner that their reading is correct.
+  - No request to comment, subscribe, sign in or send anything. No music or sound taken from a service without a written licence.
+sources:
+  - "q:103:1-3"
+  - "q:104:1"
+  - "q:104:3-4"
+  - "q:67:1-2"
+  - "q:67:12-14"
+  - "w:tafsir-ibn-kathir-abridged"
+  - "w:maarif-al-quran"
+  - "w:tuhfat-al-atfal"
+  - "w:muqaddima-jazariyya"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher, a scholar or a reciter. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

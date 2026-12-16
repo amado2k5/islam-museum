@@ -1,0 +1,78 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: qr-g06.bridge.place
+    title: Find your place
+    minutes: 2
+    idea: |
+      A place in the Qur'an is written with two numbers. The first is the *surah* and the second is the *ayah*, or verse.
+
+      Inside a verse, this course also counts words. Word 1 is at the right-hand end of the first line. You count towards the left, and when a line ends you start again at the right of the next one.
+    question:
+      id: place
+      prompt: A note says "67:4, word 1". Where do you look?
+      options:
+        - { id: right, text: "Surah 67, verse 4, at the right-hand end of its first line.", correct: true, feedback: "Yes. Surah first, then verse, and counting starts at the right." }
+        - { id: left, text: "Surah 67, verse 4, at the left-hand end of its first line.", feedback: "The numbers are read well. Arabic lines begin at the other side." }
+        - { id: swap, text: "Surah 4, verse 67, at the right-hand end of its first line.", feedback: "The side is right, but the two numbers have changed places. The surah comes first." }
+      unsure: "Take the note in two parts: the two numbers, then the word number."
+      hint: "Ask which number names the surah, and which way Arabic runs."
+    example: |
+      "103:2, word 1" means surah 103, verse 2, and the first word at the right.
+    used_in: Every unit, and most of all unit 1.
+  - id: qr-g06.bridge.patterns
+    title: Three patterns of sound
+    minutes: 2
+    idea: |
+      The l of "al-" is heard before a moon letter. Before a sun letter it is not heard, and the next letter is doubled.
+
+      A nun or mim with a doubling sign is held with a hum. A qaf, ta (the emphatic one), ba, jim or dal with no vowel gets a small echo. The passages in this course show that echo only on ba, jim and dal.
+    question:
+      id: pattern
+      prompt: A guide says, "This word has a dal with no vowel." Which pattern is that?
+      options:
+        - { id: echo, text: "The small echo.", correct: true, feedback: "Yes. Dal is one of the five letters, and here it has no vowel." }
+        - { id: hum, text: "The hum through the nose.", feedback: "The hum belongs to a nun or mim with a doubling sign. Which letter does the guide name?" }
+        - { id: lam, text: "The l of al- that is not heard.", feedback: "That pattern is about al- before a sun letter. The note speaks of a letter with no vowel." }
+      unsure: "Look for two things in the note: the letter's name and what it lacks. Then find them above."
+      hint: "Match the letter and its sign to one of the rules."
+    example: |
+      In verse 104:5, word 2 has a dal with no vowel. In verse 103:2, word 1 has a doubled nun, which hums.
+    used_in: Units 2, 3, 4, 5, 6, 7 and 8.
+  - id: qr-g06.bridge.meaning
+    title: Saying the meaning without adding
+    minutes: 2
+    idea: |
+      To *restate* a verse is to say its meaning again in your own words. Keep every main part and add nothing.
+
+      If you add what a commentary explains, say which commentary it is.
+    question:
+      id: restate
+      prompt: Verse 104:3 says, in meaning, that a person thinks his wealth will make him immortal. Which line restates it fairly?
+      options:
+        - { id: think, text: "He thinks that his wealth will make him live for ever.", correct: true, feedback: "Yes. It keeps what he thinks, and adds nothing." }
+        - { id: does, text: "His wealth will certainly make him live for ever.", feedback: "The verse tells what he thinks. It does not say the thought is true." }
+        - { id: all, text: "Every person with money thinks he will live for ever.", feedback: "The verse speaks of one kind of person, the one warned in this surah, not of everyone with money." }
+      unsure: "Ask two things of each line: who is it about, and is it a thought or a fact?"
+      hint: "Put each line beside the verse, word by word."
+    example: |
+      "He has money" is too little. "He buys a house so that he will not die" adds a house. "He thinks his wealth will make him live for ever" keeps to the verse.
+    used_in: Units 3, 4 and 8.
+  - id: qr-g06.bridge.check
+    title: What a page can check
+    minutes: 2
+    idea: |
+      Some things you can check yourself because you can see them: a reference, a word number, a pause sign, a mark in the text.
+
+      How your reading sounds needs a *qualified listener*, such as a teacher who knows the rules. This course has no recording and cannot hear you.
+    question:
+      id: ears
+      prompt: Which of these needs someone to hear you?
+      options:
+        - { id: hum, text: "Whether your hum on a nun sounded right.", correct: true, feedback: "Yes. A page can show where the nun is, but it cannot hear your voice." }
+        - { id: number, text: "Whether you counted to the right word.", feedback: "You can check this on the page by counting again from the right." }
+        - { id: sign, text: "Whether there is a pause sign after word 1.", feedback: "A sign can be seen in the text, so you can check it yourself." }
+      unsure: "Which of the three happens in your voice, and not on the page?"
+      hint: "Ask of each: could a silent reader settle it?"
+    example: |
+      "I found word 1 of verse 103:2 and its doubling sign. Nobody has heard me say it yet."
+    used_in: Unit 1 and unit 8.

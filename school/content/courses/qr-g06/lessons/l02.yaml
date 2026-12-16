@@ -1,0 +1,147 @@
+id: qr-g06.u1.l2
+unit: qr-g06.u1
+number: 2
+slug: small-signs
+title: Small signs on the line
+question: What do the small signs in the text do?
+outcome:
+  id: qr-g06.u1.o2
+  can: notice the two pause signs in these verses, say what each allows, and check before guessing
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pause-sign, term: pause sign, plain: "a small mark between words that guides where a reader may stop" }
+  - { id: verse-number, term: verse number, plain: "the number that tells you which verse of a surah you are in" }
+sources: ["q:104:4", "q:67:2", "q:67:5", "q:67:13", "w:tanzil-pause-marks", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: A tiny mark
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil spots a very small raised sign between two words. "What is that?" the pupil asks. "Is it a letter I have to say?"
+
+          Small signs are easy to skip. It is better to ask than to guess.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: You meet a small sign you do not know. What is the best first step?
+        options:
+          - { id: ask, text: "Look up its meaning or ask a teacher.", correct: true, feedback: "Yes. A sign has a set meaning, and someone who knows can tell you." }
+          - { id: decide, text: "Decide what it looks like it means.", feedback: "The shape alone will not tell you. A guess can become a habit that is hard to undo." }
+          - { id: stop, text: "Stop there every time you see it.", feedback: "Not every small sign asks you to stop. Find out what this one says first." }
+        unsure: "Who or what could tell you what a mark means, instead of your own guess?"
+        hint: "Ask what would make you sure, not just fairly sure."
+
+  - id: read
+    title: Two signs
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: pause-sign
+      - type: gloss
+        term: verse-number
+      - type: verse
+        ref: "q:104:4"
+        marks:
+          - { words: [1], label: "The first pause sign comes just after this word." }
+        teach: |
+          This verse rejects a wrong idea and speaks of punishment. Here we look only at the small sign after word 1. If anything worries you, talk with a trusted adult.
+      - type: verse
+        ref: "q:67:2"
+        marks:
+          - { words: [8], label: "The second pause sign comes just after this word." }
+        teach: |
+          This verse says Allah created death and life to try people, to see who is best in conduct, and that He is Mighty and Forgiving. Look at the sign after word 8.
+      - type: text
+        text: |
+          Tanzil, the project whose text is shown here, explains the two signs:
+
+          The sign in 104:4: you may stop, but it is better to carry on.
+
+          The sign in 67:2: stopping and carrying on are both fine.
+
+          The verse number is something else: it tells you where you are in the surah.
+      - type: text
+        text: |
+          A sign like this does not add a word to the verse, so you do not say it. It sits between words and helps a reader decide where a stop keeps the meaning clear.
+
+          A small sign is easy to miss on a small screen. Make the text larger if you need to.
+      - type: more
+        title: Is a stop ever a must?
+        text: "A well-known poem on recitation by Ibn al-Jazari says that no stop in the Qur'an is in itself required or forbidden, unless there is a reason for it. So the signs guide you, and a teacher can explain the reasons."
+        source: "w:muqaddima-jazariyya"
+      - type: more
+        title: Where the two meanings come from
+        text: "The list of pause signs on the Tanzil website gives these two meanings. Other copies of the Qur'an may print other signs too, so check the list in your copy."
+        source: "w:tanzil-pause-marks"
+      - type: example
+        title: A worked example
+        setup: "You reach the sign after word 1 of verse 104:4."
+        moves:
+          - { label: Spot, text: "A small raised mark stands between word 1 and word 2." }
+          - { label: Match, text: "It is the first kind, the one in 104:4." }
+          - { label: Act, text: "Stopping is allowed, but carrying on is better." }
+
+  - id: try
+    title: Match the sign
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:5"
+        marks:
+          - { words: [8], label: "A pause sign comes just after this word. Which kind is it?" }
+        teach: |
+          This verse tells of the lamps that adorn the lowest sky. For now, look only at the sign after word 8.
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Compare the three signs by their shape. Which group does each belong to?
+        categories:
+          - { id: better, label: "Like 104:4: better to carry on" }
+          - { id: equal, label: "Like 67:2: either is fine" }
+        items:
+          - { id: i1, text: "The sign after word 1 of verse 104:4.", category: better, feedback: "This is the first sign itself." }
+          - { id: i2, text: "The sign after word 8 of verse 67:2.", category: equal, feedback: "This is the second sign itself." }
+          - { id: i3, text: "The sign after word 8 of verse 67:5.", category: better, feedback: "Its shape matches the sign in 104:4, not the one in 67:2." }
+        after: "The position tells you where to look. The shape tells you what the sign says."
+        hint: "Look closely at the shapes of the two examples first."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:13"
+        marks:
+          - { words: [5], label: "A pause sign comes just after this word." }
+        teach: |
+          This verse says that whether you speak secretly or openly, Allah knows what is in hearts.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A reader reaches the sign after word 5 of this verse. Compare it with the sign in 104:4. What does it allow?
+        options:
+          - { id: a, text: "A stop is allowed, but carrying on is better.", correct: true, feedback: "Yes. It matches the sign in 104:4, so you may stop, but carrying on is better." }
+          - { id: b, text: "Stopping and carrying on are equally good.", feedback: "That is what the other sign, in 67:2, says. Compare the two shapes again." }
+          - { id: c, text: "The reader must stop and take a breath.", feedback: "Neither of these signs makes a stop compulsory. Look at what Tanzil says about each." }
+        unsure: "Which of the two examples does this shape look like?"
+        hint: "First match the shape, then recall what that example said."
+        retry:
+          prompt: "Another one. A sign looks like the one after word 8 of verse 67:2. What may the reader do?"
+          options:
+            - { id: a, text: "Stop or carry on, either one.", correct: true, feedback: "Yes. That is what the sign in 67:2 allows." }
+            - { id: b, text: "Stop, though carrying on is better.", feedback: "That belongs to the sign in 104:4." }
+            - { id: c, text: "Carry on without any stop.", feedback: "This sign gives a choice. It does not forbid a stop." }
+
+recall:
+  - { id: qr-g06.u1.l2.r1, q: "What are the two pause signs in this lesson and what does each allow?", a: "One, as in 104:4, allows a stop but prefers carrying on. The other, as in 67:2, allows stopping or carrying on equally." }
+  - { id: qr-g06.u1.l2.r2, q: "What should you do with a sign you do not know?", a: "Look up its meaning or ask a teacher. Do not guess." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two small cards. On one write "104:4: stop allowed, carrying on better". On the other write "67:2: stop or carry on". When you next follow a verse, hold up the card that matches the sign.

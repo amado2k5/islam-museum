@@ -1,0 +1,158 @@
+id: qr-g06.u3.l12
+unit: qr-g06.u3
+number: 12
+slug: the-echo-letters
+title: The echo letters
+question: Where is the echo letter?
+outcome:
+  id: qr-g06.u3.o12
+  can: find a letter with an echo in the text by checking both the letter and its sign
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: qalqalah, term: qalqalah, plain: "a small echo or bounce on one of five letters when it has no vowel" }
+  - { id: vowel, term: vowel, plain: "a short sound such as a, i or u, shown by a small sign on a letter" }
+  - { id: no-vowel, term: no-vowel sign, plain: "the small sign that shows a letter has no vowel" }
+sources: ["q:103:3", "q:104:4", "q:104:5", "q:104:9", "q:67:3", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend hears a recitation and says, "Some letters seem to bounce." You want to find where this can happen on the page.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might make a letter bounce?
+        options:
+          - { id: both, text: "Which letter it is, and whether it has a vowel.", correct: true, feedback: "Yes. Both matter. Now see the rule." }
+          - { id: end, text: "Only that it comes at the end of a verse.", feedback: "Place can matter for how clear a sound is, but it is not the whole rule. Read on." }
+          - { id: long, text: "Only that the word is long.", feedback: "The length of a word is not part of the rule. Read on." }
+        unsure: "Think about what might change the sound of one letter."
+        hint: "Ask what you could see on one letter of one word."
+
+  - id: read
+    title: The rule of the echo
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The echo is called qalqalah. It belongs to five letters: qaf, ta (the emphatic one), ba, jim and dal. When one of them has no vowel, give it a small bounce. In this text, a letter with no vowel carries a small no-vowel sign above it.
+
+          The passages in this course show only ba, jim and dal in this way.
+      - type: text
+        text: |
+          To find an echo, look for two things on the same letter. First, is it one of the five? Second, does it have no vowel? If one answer is no, there is no echo of this kind. A letter with a vowel is said with that vowel, so it does not get the echo.
+
+          The echo is a small one. Do not add a whole new vowel after the letter. Listen to a teacher or a recitation to hear how small it is.
+      - type: gloss
+        term: qalqalah
+      - type: gloss
+        term: vowel
+      - type: gloss
+        term: no-vowel
+      - type: more
+        title: Where the rule comes from
+        text: "A short poem on recitation by Ibn al-Jazari names these five letters and says to make the echo clear when the letter has no vowel."
+        source: "w:muqaddima-jazariyya"
+      - type: figure
+        asset: qr-u3-echo
+      - type: example
+        title: A worked example
+        setup: "Look for the echo in word 9 of verse 103:3."
+        moves:
+          - { label: Which letter, text: "The word has a ba. Ba is one of the five." }
+          - { label: Which sign, text: "The ba has the no-vowel sign." }
+          - { label: Result, text: "Both tests pass, so the ba gets a small echo." }
+      - type: verse
+        ref: "q:103:3"
+        marks:
+          - { words: [9], label: "A ba with the no-vowel sign." }
+        teach: |
+          Listen with a teacher or a recitation your family uses. This course cannot check your sound.
+
+      - type: text
+        text: |
+          Where are the echo letters in this surah? Verses 104:1 to 104:4 have none of this kind. Verse 104:5 has one, which you will find at the end of this lesson. Surah al-Asr, just before it, has one in verse 103:3. Finding none in a verse is a real result, so do not force one.
+  - id: try
+    title: Two tests
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:104:4"
+        numbered: true
+      - type: sort
+        id: tests
+        evidence: guided
+        prompt: Does the letter get an echo? Use both tests.
+        categories:
+          - { id: echo, label: "Echo" }
+          - { id: none, label: "No echo" }
+        items:
+          - { id: a, text: "Word 4 of verse 104:4: the lam, which has the no-vowel sign.", category: none, feedback: "It has no vowel, but lam is not one of the five letters." }
+          - { id: b, text: "Word 2 of verse 104:4: the ba, which has a vowel.", category: none, feedback: "Ba is one of the five, but here it has a vowel." }
+          - { id: c, text: "Word 9 of verse 103:3: the ba, which has the no-vowel sign.", category: echo, feedback: "One of the five, with no vowel. Both tests pass." }
+        after: "Verses 104:1 to 104:4 have no echo letter of this kind."
+        hint: "Ask first whether the letter is one of the five, then look at its sign."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"Every ba bounces, because ba is on the list.\" What do you say?"
+        options:
+          - { id: sign, text: "\"Check the sign too. A ba with a vowel does not bounce.\"", correct: true, feedback: "Yes. The letter and the sign both matter." }
+          - { id: all, text: "\"Yes, the list is the whole rule.\"", feedback: "The list is only the first test. The rule also says the letter has no vowel." }
+          - { id: never, text: "\"No, ba never bounces in the Qur'an.\"", feedback: "It does when it has no vowel, as in word 9 of verse 103:3." }
+        unsure: "Look back at the two tests in the worked example."
+        hint: "The rule has two parts. Which part did the pupil leave out?"
+
+  - id: transfer
+    title: Find it in a new verse
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:104:5"
+        marks:
+          - { words: [2], label: "This word has a dal." }
+          - { words: [4], label: "This word has an emphatic ta." }
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Look at the sign on each marked letter in verse 104:5. Which gets an echo?
+        options:
+          - { id: dal, text: "Only the dal in word 2.", correct: true, feedback: "Yes. The dal has the no-vowel sign. The emphatic ta has a vowel." }
+          - { id: ta, text: "Only the emphatic ta in word 4.", feedback: "It is one of the five letters. Now look at the sign on it." }
+          - { id: both, text: "Both of them.", feedback: "Both letters are on the list. Test the sign on each one." }
+        unsure: "Look for the small no-vowel sign. Which marked letter carries it?"
+        hint: "Both letters pass the first test. What is the second?"
+        retry:
+          prompt: "Now look at the sign on the ba in word 3 of verse 67:3, and on the dal in word 2 of verse 104:9. Which gets an echo?"
+          options:
+            - { id: ba, text: "Only the ba in 67:3.", correct: true, feedback: "Yes. Ba is one of the five, and it has no vowel here." }
+            - { id: dal, text: "Only the dal in 104:9.", feedback: "Dal is one of the five. Look again at the sign on it: it shows a vowel." }
+            - { id: both, text: "Both of them.", feedback: "Both letters are on the list. Test the sign on each one." }
+      - type: verse
+        ref: "q:67:3"
+        marks:
+          - { words: [3], label: "For your second try: this word has a ba." }
+      - type: verse
+        ref: "q:104:9"
+        marks:
+          - { words: [2], label: "For your second try: this word has a dal." }
+
+recall:
+  - { id: qr-g06.u3.l12.r1, q: "Name the five echo letters.", a: "Qaf, ta (emphatic), ba, jim and dal." }
+  - { id: qr-g06.u3.l12.r2, q: "What two tests tell you a letter gets the echo?", a: "It is one of the five letters, and it has no vowel." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the five letter names in a row. Under them, write the two tests as two questions. Then test these: a ba with no vowel, a dal with a vowel, a sin with no vowel. Write "echo" or "no echo" beside each.
