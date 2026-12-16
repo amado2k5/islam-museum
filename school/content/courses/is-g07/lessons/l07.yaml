@@ -1,0 +1,163 @@
+id: is-g07.u2.l7
+unit: is-g07.u2
+number: 7
+slug: what-luqman-asked
+title: Words to a son
+question: What did Luqman ask of his son?
+outcome:
+  id: is-g07.u2.o3
+  can: retell Qur'an 31:16-17 and tell apart what Luqman asks his son to do from what he tells him about Allah
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: enjoin, term: enjoin, plain: "to urge or instruct someone to do something" }
+  - { id: iniquity, term: iniquity, plain: "wrong" }
+  - { id: persevere, term: persevere, plain: "to keep going when something is hard" }
+sources: ["q:31:16-17"]
+
+steps:
+  - id: open
+    title: A parent's words
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maryam, a pupil in a story, has to tell her group what Luqman asks of his son in two verses of the Qur'an. Her friend says, "It will just be a long list of things that are forbidden."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the two verses to hold?
+        options:
+          - id: both
+            text: Something about what Allah knows, and also things for the son to do.
+            correct: true
+            feedback: "Yes, you will find both. Watch for where one ends and the other begins."
+          - id: forbid
+            text: Only a list of things the son must never do, with nothing to do instead.
+            feedback: "Some words are about wrong, but read on: the son is also asked to do things."
+          - id: family
+            text: Only advice about how the son should earn a living when he is older.
+            feedback: "Work is a fair thing for a parent to talk about, but look for what these two verses name."
+        unsure: "Guess first, then read. What might a parent most want a child to know and to do?"
+        hint: "Ask whether a parent's advice is usually only about stopping, or also about starting."
+
+  - id: read
+    title: Read the two verses
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:31:16-17"
+        teach_heading: What the two verses say
+        teach: |
+          These verses are in Surah Luqman, and Luqman speaks to his son. First he says that even something as small as a grain of mustard-seed, hidden in a rock, in the heavens or in the earth, Allah will bring out. Allah is Subtile and Aware.
+
+          Then he asks his son to keep up the prayer (the word here is worship, and it means salah), to urge what is recognised as right, to forbid what is wrong, and to persevere whatever happens to him. He says this belongs to steadfastness of heart.
+        applies: |
+          The lesson uses these verses to see how a parent teaches a child about duties before adult life. It does not set a task or an age for you.
+      - type: gloss
+        term: enjoin
+      - type: gloss
+        term: iniquity
+      - type: gloss
+        term: persevere
+      - type: example
+        title: A worked example
+        setup: "How to tell a request from a piece of news in any advice. Sample: \"The bus is often early. Leave at eight.\""
+        moves:
+          - { label: Telling, text: "\"The bus is often early\" gives information. Nothing is asked." }
+          - { label: Asking, text: "\"Leave at eight\" asks the listener to act." }
+          - { label: Joining them, text: "The information helps explain why the request is worth following." }
+      - type: safety
+        title: Speaking against wrong, safely
+        text: |
+          Forbidding wrong does not mean that a child must face someone who is dangerous, and persevering does not mean keeping quiet about being hurt. If anyone is in danger, hurt or frightened, tell a trusted adult straight away.
+
+  - id: try
+    title: Sort the words
+    minutes: 4
+    blocks:
+      - type: sort
+        id: asks
+        evidence: guided
+        prompt: Which lines ask the son to act, and which tell him something about Allah?
+        categories:
+          - { id: asks, label: "Asks the son to act" }
+          - { id: tells, label: "Tells him about Allah" }
+        items:
+          - { id: i1, text: "Allah will bring out even what is as small as a mustard seed.", category: tells, feedback: "This says what Allah will do. It does not tell the son to do anything." }
+          - { id: i2, text: "Establish worship.", category: asks, feedback: "This is one of the requests in verse 17." }
+          - { id: i3, text: "Enjoin kindness.", category: asks, feedback: "He is asked to urge what is kind and right." }
+          - { id: i4, text: "Allah is Aware.", category: tells, feedback: "This describes Allah." }
+          - { id: i5, text: "Forbid iniquity.", category: asks, feedback: "He is asked to speak against serious wrong." }
+          - { id: i6, text: "Persevere whatever happens to you.", category: asks, feedback: "He is asked to stay steady through what comes." }
+        after: "Four lines ask. The words about Allah come first in the passage."
+        hint: "Ask of each line: is the son the one who has to do something?"
+
+  - id: repair
+    title: More than a list of don'ts
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: Maryam's friend said it would be a list of forbidden things. What can Maryam answer?
+        options:
+          - id: more
+            text: He tells his son about Allah, and asks him to worship, urge good, oppose wrong and keep going.
+            correct: true
+            feedback: "Yes. This holds both parts of the passage and keeps the four requests."
+          - id: small
+            text: He tells his son that small things pass unnoticed, so only large wrongs matter.
+            feedback: "The verse says the opposite: even something tiny, Allah will bring out."
+          - id: alone
+            text: He asks his son only to worship privately, and to leave other people's actions alone.
+            feedback: "Worship is there, but so are urging what is kind and forbidding what is wrong."
+        unsure: "Say the four requests again. Is any of them about other people?"
+        hint: "Ask: does the answer keep every part, or drop some?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a story, a pupil keeps a promise to tidy the book corner although others have gone to play, and nobody is there to see.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which part of the two verses speaks most directly about what nobody else sees?
+        options:
+          - id: seed
+            text: The words that Allah will bring out even what is as small and hidden as a seed.
+            correct: true
+            feedback: "Yes. However small or hidden a thing is, the verse says that Allah will bring it out."
+          - id: kind
+            text: The words asking the son to enjoin kindness, which means urging what is good.
+            feedback: "That is about urging other people to good. The question is about what is not seen."
+          - id: forbid
+            text: The words asking the son to forbid iniquity, which means serious wrong.
+            feedback: "That is about speaking against wrong. Look for the words about something hidden."
+        reason:
+          prompt: Why does that part fit?
+          options:
+            - { id: hidden, text: "It speaks of something tiny, wherever it is hidden.", correct: true, feedback: "Yes. A grain in a rock is small and out of sight." }
+            - { id: praise, text: "It promises that other people will find out and praise it.", feedback: "The verse speaks of Allah bringing it out. It does not promise praise from people." }
+            - { id: easy, text: "It says that a small task is easy to finish well.", feedback: "The verse is not about how easy a task is." }
+        unsure: "Which part talks about where something might be hidden?"
+        hint: "Ask which words mention size and hiding places."
+        retry:
+          prompt: "Another one. A pupil keeps trying at a fair but hard task after a bad day. Which request in verse 17 is nearest?"
+          options:
+            - { id: persevere, text: "Persevere through whatever happens to you.", correct: true, feedback: "Yes. Persevering is keeping steady when something is hard." }
+            - { id: enjoin, text: "Enjoin kindness among the people around you.", feedback: "This is about urging others to good. The pupil is keeping on with a hard thing." }
+            - { id: iniquity, text: "Forbid iniquity when you come across it.", feedback: "This is about serious wrong. Nothing wrong is being done in this story." }
+
+recall:
+  - { id: is-g07.u2.l7.r1, q: "What four things does Luqman ask of his son in Qur'an 31:17?", a: "To establish worship, to enjoin kindness, to forbid iniquity, and to persevere whatever happens to him." }
+  - { id: is-g07.u2.l7.r2, q: "What does Qur'an 31:16 say about something as small as a mustard seed?", a: "Wherever it is, in a rock, in the heavens or in the earth, Allah will bring it out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a small seed in the middle of a sheet. Around it write the three places verse 16 names. Below, draw four boxes and write one request from verse 17 in each. Cover the sheet and say all of it from memory, then check. For one box, write a calm and safe example for a made-up pupil.

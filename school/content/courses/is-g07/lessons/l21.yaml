@@ -1,0 +1,150 @@
+id: is-g07.u6.l21
+unit: is-g07.u6
+number: 21
+slug: musk-and-bellows
+title: The musk and the bellows
+question: How does a companion change you?
+outcome:
+  id: is-g07.u6.o1
+  can: retell the example of the musk carrier and the bellows worker, and check what may be rubbing off from a group
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: companion, term: companion, plain: "someone you spend time with" }
+  - { id: musk, term: musk, plain: "a substance with a strong, pleasant scent, used as perfume" }
+  - { id: bellows, term: bellows, plain: "a tool that pushes air into a blacksmith's fire to make it hotter" }
+sources: ["h:bukhari-5534"]
+
+steps:
+  - id: open
+    title: A new group
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Haris joins a new group for a school garden project. Two weeks later, he hears himself say, "That's a useless idea," to his younger cousin. He stops. He never used to talk like that. In the garden group, people say it many times a day.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think spending a lot of time with people can do?
+        options:
+          - id: rubs
+            text: Some of their ways can rub off on you, even when you did not plan it.
+            correct: true
+            feedback: "This is the idea the lesson looks at. Notice the word can: it is something that may happen, and you still have choices."
+          - id: nothing
+            text: Nothing changes in you unless you first decide that you want it to change.
+            feedback: "Deciding matters, but habits of speech can creep in before anyone decides. Haris noticed the words only after he had said them."
+          - id: copy
+            text: You are sure to become just like them in every way, whatever you decide.
+            feedback: "That goes too far. Haris noticed what he said and stopped. Being influenced is not the same as having no choice."
+        unsure: "Think about a word or a joke that travels round a group. Did each person choose to learn it?"
+        hint: "Ask whether people only learn from others on purpose, and whether they can still choose afterwards."
+
+  - id: read
+    title: Read the comparison
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-5534"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 5534), narrated by Abu Musa al-Ashari, compares a good companion and a bad companion to someone carrying musk and someone working a blacksmith's bellows. From the first you gain a gift, a purchase or a pleasant scent. The second may burn your clothes, or leave you with a bad smell.
+        applies: |
+          Our lesson uses the comparison for habits, such as the way people speak. The report does not give us a list of which pupils are good or bad. A group can also pass on kind habits, such as waiting for a turn. And noticing a habit is different from blaming the people you learned it from.
+      - type: gloss
+        term: companion
+      - type: gloss
+        term: musk
+      - type: gloss
+        term: bellows
+      - type: figure
+        asset: is-g07-u6-musk-bellows
+      - type: example
+        title: A worked example
+        setup: "Haris wants to know what is really happening before he acts."
+        moves:
+          - { label: What he observed, text: "He said, \"That's a useless idea.\" His group often says the same words." }
+          - { label: What he infers, text: "He may have picked them up from the group. That is likely, but it is not proved." }
+          - { label: How he checks safely, text: "For a week, he listens to his own words, and notices when the phrase comes out. He blames nobody." }
+          - { label: What he chooses, text: "He says, \"I see a problem with that idea,\" and then explains the problem." }
+
+  - id: try
+    title: Choose what to do
+    minutes: 5
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: In the garden group, someone calls a new member's idea useless. What could Haris do next?
+        note: Open any choice. You can try the others too.
+        branches:
+          - id: join
+            label: Laugh, so that he fits in
+            outcome: "The new member stops offering ideas. Laughing along has made the habit a little stronger in the group and in Haris."
+            follow:
+              type: choice
+              id: after
+              prompt: Haris wants to put it right. Which step helps most?
+              options:
+                - id: ask
+                  text: Ask the new member to say the idea again, and listen to all of it.
+                  correct: true
+                  feedback: "Yes. It gives back what the laughter took away: a chance to be heard. Haris can also say he is sorry for laughing."
+                - id: blame
+                  text: Tell the group that they are bad companions who made him laugh.
+                  feedback: "The laugh was still his own. Calling others bad does nothing for the person who was hurt."
+              unsure: "Who lost something when the group laughed?"
+              hint: "Ask what the new member needs now."
+          - id: speak
+            label: Say, "Let's hear the whole idea first"
+            outcome: "The group pauses. The new member explains, and one part of the idea turns out to be useful. A good habit can travel too."
+          - id: step
+            label: Spend more of the project time with other classmates
+            outcome: "Haris hears the words less often. It can be a fair choice to step back. He can still be polite to everyone, and speak up if someone is being hurt."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Noor practises with a reading partner who reads each question twice before answering. After a month, Noor's brother says, "You never used to do that."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the most careful thing to say about this?
+        options:
+          - id: likely
+            text: Noor may have picked up a good habit. Asking when it began would help check.
+            correct: true
+            feedback: "Yes. It keeps what was seen apart from the explanation, and suggests a simple way to check."
+          - id: sure
+            text: Noor's partner certainly caused it, since the two of them practise together.
+            feedback: "It is likely, but practising together does not prove it. Something else may have helped, such as advice from a teacher."
+          - id: only
+            text: It has nothing to do with the partner, because only bad habits are passed on.
+            feedback: "The report has two sides. The musk carrier stands for the good that can come from a companion."
+        reason:
+          prompt: Which part of the comparison would this be like, if the partner did pass on the habit?
+          options:
+            - { id: musk, text: "The musk carrier: something good comes from being near.", correct: true, feedback: "Yes. A careful reading habit is something good to gain." }
+            - { id: bellows, text: "The bellows worker: something is damaged by being near.", feedback: "The bellows side is about harm, like burnt clothes or a bad smell. Reading with care harms nothing." }
+        unsure: "Separate two things: what the brother saw, and why it might have happened."
+        hint: "Ask what has been seen, what is only likely, and whether a companion can pass on good as well as harm."
+        retry:
+          prompt: "Another one. Since joining a game team, a pupil has begun shouting at people who make mistakes. What is the most careful first step?"
+          options:
+            - { id: notice, text: "Notice when the shouting happens and whether the team does the same, then change it.", correct: true, feedback: "Yes. It checks what is happening and still takes responsibility for the pupil's own voice." }
+            - { id: team, text: "Decide that every team member is a bad person, and tell the whole class about them.", feedback: "Shouting is something to change. It does not show what kind of people they are, and spreading talk about them does harm." }
+            - { id: wait, text: "Keep playing as before, since a habit picked up from others is their responsibility.", feedback: "Others may have influenced the pupil, but the pupil can still choose what to say." }
+
+recall:
+  - { id: is-g07.u6.l21.r1, q: "What are the two people in the report's comparison, and what may you get from each?", a: "A musk carrier: a gift, a purchase or a pleasant scent. A bellows worker: burnt clothes or a bad smell. They stand for a good and a bad companion." }
+  - { id: is-g07.u6.l21.r2, q: "You think a group has changed how you speak. What can you check before blaming anyone?", a: "What you have really heard yourself say, when it happens, and whether you said it before. Then you can choose what to change." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Musk" and "Bellows". For an invented group, write two habits in each column: one gained by being near, and one that does damage. Under each, write what you would see or hear, not what kind of person someone is. Circle one habit and write how to keep it or change it.

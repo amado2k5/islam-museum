@@ -1,0 +1,142 @@
+id: is-g07.u3.l12
+unit: is-g07.u3
+number: 12
+slug: before-the-shout
+title: Before the shout
+question: How can you stop before you hurt someone?
+outcome:
+  id: is-g07.u3.o4
+  can: make a simple pause plan for a moment of anger
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: self-control, term: self-control, plain: "keeping charge of what you say and do, even when a feeling is strong" }
+  - { id: pause-plan, term: pause plan, plain: "a few steps chosen ahead of time for stopping before you act" }
+sources: ["h:bukhari-6114"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maryam has worked on a painting all afternoon. Her classmate Jonah reaches across and knocks a cup of water over it. Maryam feels very angry and is about to shout an insult.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these do you think shows the most strength?
+        options:
+          - { id: hold, text: "Maryam stops the insult, takes a moment, and then says what is wrong.", correct: true, feedback: "Yes. She stays in charge of herself and still speaks honestly." }
+          - { id: loud, text: "Maryam shouts louder than Jonah, so that he will be more careful.", feedback: "It may look powerful, but the anger is now in charge, and someone gets hurt by the words." }
+          - { id: never, text: "Maryam acts as if nothing happened and decides never to mention it.", feedback: "Holding back an insult is good. But she can still say, calmly, that her painting is spoiled." }
+        unsure: "Ask who is in charge in each picture: Maryam, or her anger."
+        hint: "Think about what each choice does for Maryam, for Jonah and for the painting."
+
+  - id: read
+    title: Read about strength
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6114"
+        teach: |
+          A report in Sahih al-Bukhari (number 6114), narrated by Abu Hurayrah, says that the strong person is not the one who throws others down. The strong person is the one who controls themselves when angry.
+      - type: gloss
+        term: self-control
+      - type: text
+        text: |
+          The report does not say that a strong person never feels angry. It speaks of what a person does at that moment. It does not list any steps. The plan below is this lesson's own way of practising self-control.
+      - type: gloss
+        term: pause-plan
+      - type: example
+        title: A worked example
+        setup: "Yusuf's little brother has pulled down the tower Yusuf built. Yusuf has a pause plan."
+        moves:
+          - { label: Notice, text: "I am getting angry." }
+          - { label: Stop, text: "My mouth and hands wait." }
+          - { label: Make space, text: "I step back and take a slow breath." }
+          - { label: Speak or get help, text: "I say what is wrong, or I ask an adult to help." }
+      - type: text
+        text: |
+          A pause plan is chosen while you are calm, so that it is ready when you are not. It does not always work the first time. If hurtful words slip out, you can still turn back: admit it and be sorry, stop and mean not to repeat it, ask pardon and repair.
+      - type: safety
+        title: A pause is not putting up with harm
+        text: |
+          If someone is hurting or frightening you or anyone else, tell a trusted adult straight away. If anger ever feels too big to manage, a trusted adult can help with that too.
+
+  - id: try
+    title: Build Maryam's plan
+    minutes: 4
+    blocks:
+      - type: case
+        id: cup
+        evidence: guided
+        prompt: The water is spreading over the painting. What does Maryam do first?
+        note: You can open every choice and change your mind.
+        branches:
+          - id: pause
+            label: Hold the words back and step away from Jonah
+            outcome: "Nobody is insulted. The painting is still wet, and Maryam is still upset."
+            follow:
+              type: choice
+              id: speak
+              prompt: She is a little calmer. What can she say?
+              options:
+                - { id: clear, text: "\"My painting is spoiled and I am upset. Please help me dry it.\"", correct: true, feedback: "Yes. It is honest about the harm and asks for a repair, without an insult." }
+                - { id: sharp, text: "\"You always ruin things. Nobody should ever sit near you.\"", feedback: "The pause happened, but these words attack Jonah himself. Speak about what happened." }
+                - { id: hidden, text: "\"It is fine, it does not matter at all. I did not like it.\"", feedback: "That is not true, and it leaves Jonah with no chance to help put it right." }
+              unsure: "Which sentence tells the truth without attacking anyone?"
+              hint: "Ask whether each sentence is about the painting or about what sort of person Jonah is."
+          - id: shout
+            label: Shout the insult
+            outcome: "Jonah shouts back. Now there is a spoiled painting and a quarrel."
+            follow:
+              type: choice
+              id: mend
+              prompt: Maryam regrets the insult. What is a good next step?
+              options:
+                - { id: own, text: "Stop, say the insult was wrong, ask pardon, and then talk about the painting.", correct: true, feedback: "Yes. Her own words are hers to put right, even though Jonah spilled the water." }
+                - { id: wait, text: "Wait for Jonah to apologise, and keep the quarrel going until he does it.", feedback: "Jonah has something to put right, and so does Maryam. Her part need not wait for his." }
+                - { id: excuse, text: "Explain that he caused it, so the insult was his fault and not really hers.", feedback: "He spilled the water. The words were still her choice." }
+              unsure: "Which choice deals with the part that Maryam herself did?"
+              hint: "Separate what Jonah did from what Maryam did."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Adam's team loses a game. A teammate says it was all Adam's fault. Adam is getting angry and wants to push the chair in front of him at the teammate.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which pause plan is the best for Adam?
+        options:
+          - { id: full, text: "Notice the anger, keep hands off the chair, step back, then speak calmly or get an adult.", correct: true, feedback: "Yes. It stops the harm first, makes space and then deals with what was said." }
+          - { id: words, text: "Notice the anger, leave the chair alone, then answer at once with a sharper insult back.", feedback: "Nobody is pushed, but the plan moves the hurt into words. It needs to stop those too." }
+          - { id: store, text: "Say nothing now, remember what was said, and pay the teammate back at a later time.", feedback: "The harm is only delayed. A pause is for choosing something good, not for planning a payback." }
+        reason:
+          prompt: According to the report, who is the strong person?
+          options:
+            - { id: control, text: "One who keeps control of themselves when angry.", correct: true, feedback: "Yes. The report puts strength in self-control." }
+            - { id: throw, text: "One who can throw others down in a struggle.", feedback: "The report says this is not what makes the strong person." }
+            - { id: none, text: "One who has never once in life felt any anger.", feedback: "The report speaks of control when angry. It does not say the person never feels it." }
+        unsure: "Which plan leaves nobody hurt, now or later?"
+        hint: "Follow each plan to its end. Who gets hurt, and when?"
+        retry:
+          prompt: "Another one. Hafsa reads a message from a friend that upsets her, and she starts typing a cruel reply. What is the best pause plan?"
+          options:
+            - { id: put, text: "Stop typing, put the device down, and reply when calm or ask a trusted adult.", correct: true, feedback: "Yes. Nothing hurtful is sent, and she still has a way to deal with the message." }
+            - { id: send, text: "Send the cruel reply quickly, and then delete it before very much time goes by.", feedback: "The friend may already have read it. The pause has to come before sending." }
+            - { id: others, text: "Stop typing to the friend, and send the cruel words to other people instead.", feedback: "The words would still hurt, and now more people would see them." }
+
+recall:
+  - { id: is-g07.u3.l12.r1, q: "In the report (Bukhari 6114), what makes a person strong?", a: "Controlling themselves when angry. It is not throwing others down." }
+  - { id: is-g07.u3.l12.r2, q: "What are the four parts of the pause plan in this lesson?", a: "Notice, stop, make space, then speak or get help. The plan is the lesson's own, not part of the report." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a small card, write the four parts of the pause plan: Notice, Stop, Make space, Speak or get help. Beside each, write what Maryam could do or say when the water spills. Then read her last line aloud and check that it has no insult in it.
