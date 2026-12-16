@@ -1,0 +1,100 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: is-g07.bridge.sources
+    title: Qur'an and hadith
+    minutes: 2
+    idea: |
+      Muslims believe that the **Qur'an** is the word of Allah, revealed to Prophet Muhammad. A **hadith** is a report of what Prophet Muhammad said, did or approved. Narrators passed reports on, and scholars gathered them in collections.
+
+      A Qur'an passage is cited by chapter and verse: "Qur'an 9:71". A hadith is cited by its collection and number: "Sahih al-Bukhari 5534".
+    question:
+      id: kind
+      prompt: "A lesson cites \"Qur'an 17:36\". Where would you look?"
+      options:
+        - id: surah
+          text: In the Qur'an, chapter 17, verse 36.
+          correct: true
+          feedback: "Yes. The first number is the chapter, called a surah, and the second is the verse, called an ayah."
+        - id: swapped
+          text: In the Qur'an, chapter 36, verse 17.
+          feedback: "The chapter always comes first. Swapping the numbers would take you somewhere else."
+        - id: collection
+          text: In a hadith collection, at report number 1736.
+          feedback: "A hadith is cited with a collection's name. Two numbers with a colon point to the Qur'an."
+      unsure: "Which number sits before the colon, and which after it?"
+      hint: "The bigger unit is named first."
+    example: |
+      "Qur'an 99:7-8" means chapter 99, verses 7 to 8. "Sahih Muslim 2626" means report number 2626 in the collection made by Muslim. Each lesson shows or describes its sources beside the reference.
+    used_in: "Every lesson."
+  - id: is-g07.bridge.check
+    title: Seen or guessed?
+    minutes: 2
+    idea: |
+      Keep two things apart. An **observation** is what you can see, hear or read for yourself. An **inference** is what you work out or suppose from it. An inference can be sensible and still wrong, so check it before you act on it or pass it on.
+    question:
+      id: seen
+      prompt: "A pupil's chair is empty at lunch. Which sentence is only an observation?"
+      options:
+        - id: empty
+          text: "Their chair is empty at lunch today."
+          correct: true
+          feedback: "Yes. It says what anyone looking could see, and nothing more."
+        - id: upset
+          text: "They are upset with us, so they stayed away."
+          feedback: "That is an explanation somebody has supposed. The empty chair does not show why."
+        - id: ill
+          text: "They must be ill, because they were here yesterday."
+          feedback: "Being here yesterday does not show why the chair is empty today. \"Must be\" marks a guess."
+      unsure: "Which sentence could two people check by looking?"
+      hint: "Ask which sentence adds a reason."
+    example: |
+      "The bus is not at the stop at 8:00" is seen. "The bus is not coming" is inferred. A timetable or the bus company can check it.
+    used_in: "Lessons about speaking, judging and helping."
+  - id: is-g07.bridge.worship
+    title: Prayer and fasting, by name
+    minutes: 2
+    idea: |
+      Muslims pray five times each day and night. This prayer is called **salah**. In the month of **Ramadan**, those who have the duty and are able fast from dawn until sunset. The details of who must do what are learned from a teacher or scholar you trust.
+    question:
+      id: fast
+      prompt: "What does this card call the daily prayer, and when is the Ramadan fast kept?"
+      options:
+        - id: right
+          text: "Salah; from dawn until sunset in the month of Ramadan."
+          correct: true
+          feedback: "Yes. One is five times every day and night, and the other belongs to a month."
+        - id: swapped
+          text: "Ramadan; from sunset until dawn in the month of salah."
+          feedback: "The two names are swapped, and the fast is kept in daylight, from dawn."
+        - id: allday
+          text: "Salah; all day and all night in the month of Ramadan."
+          feedback: "The daily prayer is salah, but the fast ends at sunset. It does not go through the night."
+      unsure: "Read the card again. One word names a prayer and one names a month."
+      hint: "Which word is a month and which is an act?"
+    example: |
+      A made-up family wakes before dawn in Ramadan to eat, then keeps the fast until sunset. The five prayers go on all year.
+    used_in: "Units 4 and 5."
+  - id: is-g07.bridge.words
+    title: Kind words and repair
+    minutes: 2
+    idea: |
+      Words can help or hurt. Before speaking about someone, ask: is it true, is it needed, and is there a kind way to say it? If words have hurt, repair starts by admitting it honestly and asking pardon, without making the other person feel they must answer at once. If they never heard the words, ask a trusted adult how to put it right, so that you do not hurt them again.
+    question:
+      id: repair
+      prompt: "You said something unkind about a classmate, and they heard about it. Which first step is a repair?"
+      options:
+        - id: admit
+          text: "Tell them honestly that you said it and that you are sorry."
+          correct: true
+          feedback: "Yes. It owns the act and does not ask them to make you feel better."
+        - id: excuse
+          text: "Explain that everyone else was saying it, so it was not really you."
+          feedback: "This moves the blame. The words you said are still yours."
+        - id: wait
+          text: "Say nothing and be extra friendly until they forget."
+          feedback: "Friendliness is good, but the wrong is never named and they may still be hurt."
+      unsure: "Which choice names what you did?"
+      hint: "Look for the one that takes responsibility."
+    example: |
+      "I said your drawing was silly. That was unkind, and I am sorry." It is short, honest and leaves the other person free to reply when ready.
+    used_in: "Units 3, 6, 7 and 8."

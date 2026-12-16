@@ -19,7 +19,8 @@
     "e2e": "playwright test -c test/e2e/playwright.config.mjs",
     "coverage": "node tools/coverage.mjs",
     "measure": "node tools/measure.mjs",
-    "snapshot:verify": "node tools/snapshot-quran.mjs --verify"
+    "snapshot:verify": "node tools/snapshot-quran.mjs --verify",
+    "blocked:verify": "node tools/sync-blocked.mjs --verify"
   },
   "dependencies": {
     "yaml": "^2.9.1"

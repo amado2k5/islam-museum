@@ -1,0 +1,220 @@
+id: is-g07.u7.l25
+unit: is-g07.u7
+number: 25
+slug: visitors-on-science-morning
+title: Visitors on science morning
+question: What has Allah honoured in people?
+outcome:
+  id: is-g07.u7.o1
+  can: retell what Qur'an 17:70 says about the children of Adam and apply it to people who are unlike oneself
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: honour, term: honour, plain: "to give someone worth and treat them as having it" }
+  - { id: observation, term: observation, plain: "something you can actually see or hear" }
+  - { id: inference, term: inference, plain: "an idea you work out from what you see or hear, which could be wrong" }
+sources: ["q:17:70"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          It is science morning at school, and your group is serving water in the hall. Three visitors arrive together: the head teacher's guest in a smart jacket, a driver bringing a box of equipment, and a family talking to one another in a language you do not know.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these visitors should be greeted politely and offered water?
+        options:
+          - id: all
+            text: All of them, because each one is a person who has come into the hall.
+            correct: true
+            feedback: "That is the idea this lesson tests against its source. Keep your answer in mind as you read."
+          - id: guest
+            text: Mainly the guest, because the school invited this visitor to see the work.
+            feedback: "An invitation may decide who gets a tour. Does it decide who is worth a greeting? Read the verse and look for the word invited."
+          - id: known
+            text: Mainly those you can talk with, because a greeting needs shared words.
+            feedback: "Shared words help. But a smile, a nod and an offered cup need no shared language. Read on."
+        unsure: "Think about what a greeting is for. Does a person have to earn it first?"
+        hint: "Ask what a visitor would need to have done to deserve basic politeness."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:17:70"
+        teach_heading: What this verse says
+        teach: |
+          Here Allah says that He has honoured the children of Adam, meaning human beings. He carries them on land and sea, has given them good things to live on, and has preferred them clearly above many of those He created.
+        applies: |
+          The verse speaks about the children of Adam as a whole. Its words name no language, money, clothing or skill as a condition for this honour. We use it for one question: how to treat a person who is unlike you. It does not say that everything a person does is good.
+      - type: gloss
+        term: honour
+      - type: gloss
+        term: observation
+      - type: gloss
+        term: inference
+      - type: example
+        title: A worked example
+        setup: "The driver puts the box down and does not answer your greeting."
+        moves:
+          - { label: Observation, text: "You said hello. You heard no reply." }
+          - { label: Inference, text: "\"This driver is rude.\" Perhaps the hall was too noisy, or the driver was busy with a heavy box." }
+          - { label: Safe way to act, text: "Stay polite. Leave a cup nearby and let the driver choose." }
+
+  - id: try
+    title: At the water table
+    minutes: 4
+    blocks:
+      - type: case
+        id: table
+        evidence: guided
+        prompt: Only a few clean cups are left, and more are on the way. What do you do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: turn
+            label: Serve people in the order they arrived
+            outcome: "The driver gets a cup before the guest. A classmate whispers that the guest should have come first."
+            follow:
+              type: choice
+              id: answer-whisper
+              prompt: What is a fair answer to the classmate?
+              options:
+                - id: both
+                  text: "\"Both are honoured people. The next clean cups are coming, and nobody is being left out.\""
+                  correct: true
+                  feedback: "Yes. It keeps the order fair and speaks of nobody as less. A host may still take care of a guest in other ways."
+                - id: swap
+                  text: "\"You're right. I will take the cup back from the driver and give it to our guest.\""
+                  feedback: "Taking it back tells the driver, in front of others, that they matter less. Look for a way that lowers nobody."
+                - id: guests
+                  text: "\"The verse means that guests and drivers must always be treated in the very same way.\""
+                  feedback: "The verse says the children of Adam are honoured. It gives no rule about cups or queues. Keep the verse and your own plan apart."
+              unsure: "Can the order stay fair without anyone being lowered?"
+              hint: "Ask what each reply tells the driver."
+          - id: save
+            label: Save the last cups for important visitors
+            outcome: "The family waits beside a table with cups on it, and then walks away."
+            follow:
+              type: choice
+              id: missing
+              prompt: What did this plan get wrong?
+              options:
+                - id: rank
+                  text: It ranked people by how important they seemed, and left some without welcome.
+                  correct: true
+                  feedback: "Yes. \"Important\" was an inference from how people looked. The verse honours the children of Adam, not only some of them."
+                - id: count
+                  text: It only went wrong because the cups were not counted before the doors opened.
+                  feedback: "Counting would help. But with any number of cups, the plan still sorts people into those who matter and those who do not."
+                - id: serve
+                  text: It was wrong to serve anyone at all until there were cups for every visitor.
+                  feedback: "Waiting for a full set helps nobody who is thirsty now. The trouble was how people were chosen."
+              unsure: "Who decided which visitors were important, and from what?"
+              hint: "Ask what the plan used to choose between people."
+          - id: unsure
+            label: I am unsure
+            outcome: "A good place to start is to separate what you know from what you are guessing."
+            follow:
+              type: sort
+              id: seen
+              prompt: Observation or inference?
+              categories:
+                - { id: obs, label: Observation }
+                - { id: inf, label: Inference }
+              items:
+                - { id: i1, text: "The family is speaking to one another.", category: obs, feedback: "You can hear this." }
+                - { id: i2, text: "The family does not want to talk to us.", category: inf, feedback: "Nothing you heard says what they want." }
+                - { id: i3, text: "The driver is carrying a box.", category: obs, feedback: "You can see this." }
+                - { id: i4, text: "The driver has not come to see the science.", category: inf, feedback: "A person can deliver a box and still be interested. You have not asked." }
+              after: "Now go back and open the other choices."
+              hint: "Ask of each sentence: did I see or hear exactly this?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to think that respect is for people like us: our language, our school, our way of dressing. The verse speaks of the children of Adam. Someone unlike you is one of them.
+      - type: choice
+        id: claim
+        evidence: guided
+        prompt: "A pupil says, \"The verse honours people, so I must agree with whatever a visitor says.\" What is wrong with this?"
+        options:
+          - id: agree
+            text: Honouring a person is not the same as agreeing. You can disagree and stay respectful.
+            correct: true
+            feedback: "Yes. The verse speaks of honour given to people. It does not tell you to accept every idea you hear."
+          - id: nothing
+            text: Nothing is wrong. Disagreeing with a person takes away the honour Allah gave them.
+            feedback: "The verse says Allah honoured the children of Adam. It does not say that a polite disagreement removes that."
+          - id: some
+            text: The honour is only for visitors you agree with, so the pupil has to decide that first.
+            feedback: "The verse sets no test of agreement. It speaks of the children of Adam."
+        unsure: "Can you think of speaking politely to someone while holding a different view?"
+        hint: "Ask whether the verse is about people or about opinions."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your school hosts a friendly ball game. The visiting team arrives in old, faded shirts. A teammate says, "Give them the wobbly bench. They won't expect better." There is room on the good benches for both teams.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do you say?
+        options:
+          - id: share
+            text: "\"There is room on the good benches for both teams. Let's make space for them.\""
+            correct: true
+            feedback: "Yes. It treats the visitors as people to be welcomed, and it solves the seating without a speech about anyone."
+          - id: kind
+            text: "\"Use the wobbly bench, but let's be extra cheerful so that they do not mind it.\""
+            feedback: "Cheerfulness is good. It still gives them less because of how their shirts look, when a good seat is free."
+          - id: ask
+            text: "\"First let's find out whether their school is a good one, and then choose a bench.\""
+            feedback: "This makes welcome something a visitor has to earn. The verse names no such test."
+        reason:
+          prompt: Why is that the right reply?
+          options:
+            - id: honoured
+              text: They are children of Adam, and faded shirts do not change the welcome they are owed.
+              correct: true
+              feedback: "Right. The reply rests on who they are, not on a guess about them."
+            - id: win
+              text: A well treated team is less likely to play roughly against your side in the game.
+              feedback: "That treats respect as a tool for getting something. The visitors are owed it either way."
+            - id: rich
+              text: Their old shirts show that they are poor, and poor people must get the best of all.
+              feedback: "Old shirts are an observation. \"Poor\" is an inference. And the reply only needs them to be people."
+        unsure: "What would you want to know about the team before giving them a sound seat? Is there anything?"
+        hint: "Ask what in your teammate's sentence is seen and what is assumed."
+        retry:
+          prompt: "Another one. At a shared craft day, a pupil from another class speaks with an accent you have not heard. The last pair of good scissors is free and it is that pupil's turn. What do you do?"
+          options:
+            - { id: turn, text: "Pass the scissors over politely, as you would to anyone whose turn it is.", correct: true, feedback: "Yes. The turn is theirs, and an unfamiliar way of speaking changes nothing about it." }
+            - { id: first, text: "Let your own classmates go first and give the pupil the next turn after them.", feedback: "That moves someone back because they are not from your group." }
+            - { id: slow, text: "Keep the scissors and offer to do the cutting, in case the pupil cannot follow.", feedback: "An accent shows only how someone sounds. It does not show what they can do. You could ask whether they would like help." }
+
+recall:
+  - { id: is-g07.u7.l25.r1, q: "What does Qur'an 17:70 say Allah has done for the children of Adam?", a: "Honoured them, carried them on land and sea, given them good things, and preferred them clearly above many of those He created." }
+  - { id: is-g07.u7.l25.r2, q: "What is the difference between an observation and an inference?", a: "An observation is what you actually see or hear. An inference is an idea you work out from it, and it could be wrong." }
+
+explore:
+  - title: A welcome without words
+    text: |
+      Plan three things a host could do for a visitor who does not share a language with them. Check each one: could it embarrass the visitor?
+    answer: "For example: point to the water and let the visitor choose, pull out a chair, and show the way with a simple sign. None of these singles anyone out."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "I observe" and "I infer". Put these in the right column: "The visitor has not sat down." "The visitor does not like our school." "The family is speaking another language." "The family will not understand a smile." Then write one polite thing to do that needs no inference. The answers are on the answer page for this lesson.

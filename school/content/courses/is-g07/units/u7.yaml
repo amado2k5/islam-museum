@@ -1,0 +1,258 @@
+id: is-g07.u7
+number: 7
+slug: unit-7
+title: Owed respect
+question: Why is every person owed respect?
+intro: |
+  Some people are like you and some are not. In this unit you read what the Qur'an says about the children of Adam, a report about a funeral that passed, and verses on words and on giving. Then you check whether a welcome, a remark or a plan for helping leaves every person their dignity.
+lessons: [is-g07.u7.l25, is-g07.u7.l26, is-g07.u7.l27, is-g07.u7.l28]
+likely_error: "Thinking respect is only for people like ourselves."
+repair: "The verse honours the children of Adam, and the report asks whether the person who had died was not a soul. Someone unlike you is still a person who is owed respect."
+summary_points:
+  - "Qur'an 17:70 says that Allah has honoured the children of Adam. It names no language, money or skill as a condition."
+  - "Prophet Muhammad stood for a funeral. Told that the dead person was a Jew, he asked whether it was not a soul."
+  - "Qur'an 49:11 tells believers not to mock, defame or insult one another with nicknames. Comment on the work, not against the person."
+  - "Help keeps dignity when nobody is put on show to get it and nobody is reminded of the favour."
+  - "Keep what you observe apart from what you infer, especially about people who are unlike you."
+key_visual: is-g07-u7-three-checks
+handout:
+  title: The dignity check
+  task: |
+    Choose an imaginary event, such as a book swap. Write three headings: Who is welcomed? What is said? Who is seen needing help? Under each, write one thing that could go wrong and one change that would prevent it. Do not write about real people.
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u7.inv
+  title: Checking the family evening
+  minutes: 20
+  brief: "A made-up school is planning a family evening. Read the draft plan, find where someone could lose dignity, and repair it on paper."
+  steps:
+    - id: welcome
+      title: Who is welcomed?
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The draft plan says: "Front seats are for families who have helped the school before. Other families can stand at the back. There are chairs for everyone if they are all put out."
+        - type: figure
+          asset: is-g07-u7-three-checks
+        - type: choice
+          id: seats
+          evidence: guided
+          prompt: Which change makes the welcome fair to every family?
+          options:
+            - id: chairs
+              text: Put out all the chairs, and let families sit where they find a place.
+              correct: true
+              feedback: "Yes. There are chairs for everyone, so nobody has to be ranked. A seat needed for access can still be kept free."
+            - id: new
+              text: Give the front seats to new families, and let past helpers stand instead.
+              feedback: "This only changes who is ranked lower. Chairs are available for all."
+            - id: sign
+              text: Keep the plan, and add a friendly sign that thanks those at the back.
+              feedback: "A kind sign does not give anyone a seat, and it points out who is standing."
+          unsure: "Does anyone need to stand, if all the chairs are put out?"
+          hint: "Ask what the plan uses to decide who sits."
+    - id: mourning
+      title: A quiet moment
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            The evening will begin with a quiet minute for a school cook who has died. A note on the plan says: "The cook was not of the same religion as most families, so this may be skipped if time is short." A report in Sahih al-Bukhari (number 1312) says that Prophet Muhammad stood as a funeral passed, and asked, on being told the dead person was a Jew, whether it was not a soul.
+        - type: sort
+          id: claims
+          evidence: guided
+          prompt: Which of these are stated in the text above, and which are inferences or guesses?
+          categories:
+            - { id: stated, label: Stated in the text }
+            - { id: worked, label: Inferred or guessed }
+          items:
+            - { id: s1, text: "The cook's religion differed from that of most families.", category: stated, feedback: "The note says so." }
+            - { id: s2, text: "Most families would not care if the minute were dropped.", category: worked, feedback: "Nothing above says what families think." }
+            - { id: s3, text: "Prophet Muhammad asked whether it was not a soul.", category: stated, feedback: "The report gives this question." }
+            - { id: s4, text: "A person of another religion is still owed dignity.", category: worked, feedback: "This is a sound inference from the report, but it is our conclusion, not its words." }
+          hint: "Ask of each: can I point to these words, or did someone work it out?"
+    - id: repair
+      title: Repair the plan
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "The draft says: \"Families who cannot pay for supper should tell the person at the door.\""
+          moves:
+            - { label: What could happen, text: "Others in the queue hear who cannot pay." }
+            - { label: The change, text: "Every family returns the same private reply form beforehand, and everyone gets the same supper ticket." }
+        - type: teachback
+          id: words
+          prompt: "The draft also says: \"The host will introduce the pupil who always forgets lines as Mr Forgetful.\" Write or say a repair, and give your reason in two sentences."
+          model: |
+            The host introduces each pupil by name and does not mention mistakes. A nickname made from a weakness mocks a person, and Qur'an 49:11 tells believers not to insult one another with nicknames.
+          criteria:
+            - "It removes the nickname and uses the pupil's name."
+            - "It gives a reason about the person's dignity."
+            - "It puts no new label on anyone."
+        - type: choice
+          id: newcomer
+          evidence: independent
+          prompt: "A late note says, \"A family new to the area may come. They won't know our customs, so there is no need to greet them.\" What do you change?"
+          options:
+            - id: greet
+              text: Greet them as every family is greeted, and offer to show them round.
+              correct: true
+              feedback: "Yes. Unfamiliar customs do not lessen the welcome they are owed. An offer lets them choose."
+            - id: wait
+              text: Wait for them to greet someone first, so that no custom is broken.
+              feedback: "That leaves them to make the first move in a new place. A polite greeting can be simple."
+            - id: announce
+              text: Ask the host to announce from the front that a new family is here.
+              feedback: "That may put them on show. A quiet greeting welcomes them without an audience."
+          unsure: "What would the family notice when they walk in?"
+          hint: "Ask whether the note states a fact about the family or a guess."
+          retry:
+            prompt: "Another one. A note says, \"The bus driver waiting outside is not a parent, so no supper.\" There is plenty of food. What do you change?"
+            options:
+              - { id: offer, text: "Ask an organiser to offer the driver supper politely.", correct: true, feedback: "Yes. There is food, and being unlike the families is no reason to leave someone out. The organiser is the right person to arrange it." }
+              - { id: leftovers, text: "Offer the driver only what is left after the families go.", feedback: "With plenty of food, this ranks the driver last for no need." }
+              - { id: none, text: "Leave the note, since the evening is meant for families.", feedback: "The evening is for families, but offering food to someone waiting takes nothing from them." }
+  product: "A repaired evening plan with changes to seating, the quiet minute, the introductions and supper."
+  self_check:
+    - "Every change says who could lose dignity and how it is prevented."
+    - "I kept what is stated apart from what I inferred."
+    - "No person in my plan is named by a weakness or shown to be in need."
+  paper: "Copy the draft lines about seats, the quiet minute, supper and introductions onto four strips. Under each, write who could be hurt and one change."
+checks:
+  a:
+    id: is-g07.u7.ca
+    title: Check A
+    items:
+      - id: is-g07.u7.ca.1
+        goal: is-g07.u7.o2
+        kind: recall
+        rationale: "Recall of the question in the funeral report, lesson 26."
+        type: choice
+        prompt: "Prophet Muhammad stood for a funeral and was told the dead person was a Jew. What did he ask?"
+        options:
+          - { id: soul, text: "Whether it was not a soul.", correct: true, feedback: "Yes. That is the question the report gives." }
+          - { id: known, text: "Whether anyone there had known him.", feedback: "The report mentions no question about who knew the person." }
+          - { id: good, text: "Whether he had been a good neighbour.", feedback: "The report asks nothing about how the person had behaved." }
+        unsure: "The question is very short and is about what the dead person was."
+        hint: "Ask what reason for respect would apply to any human being."
+      - id: is-g07.u7.ca.2
+        goal: is-g07.u7.o1
+        kind: meaning
+        rationale: "Meaning of the honour in 17:70, lesson 25."
+        type: choice
+        prompt: "What does it mean for daily life that Allah has honoured the children of Adam, as this unit uses the verse?"
+        options:
+          - { id: every, text: "Each person is owed basic respect, including those unlike you.", correct: true, feedback: "Yes. The verse speaks of the children of Adam and names no condition such as language or wealth." }
+          - { id: agree, text: "Each person's opinions are correct and should not be questioned.", feedback: "Honour given to people does not make every opinion right. You can disagree politely." }
+          - { id: earn, text: "Each person gains respect after showing what they are able to do.", feedback: "That makes respect a prize. The verse speaks of honour Allah has given." }
+        unsure: "Think of a visitor about whom you know nothing."
+        hint: "Ask who is included in the words children of Adam."
+      - id: is-g07.u7.ca.3
+        goal: is-g07.u7.o3
+        kind: source
+        show: "q:49:11"
+        rationale: "Source use from lesson 27: what the verse names, without adding to it."
+        type: choice
+        prompt: "Which of these does the verse shown name directly?"
+        options:
+          - { id: nick, text: "Insulting one another with nicknames.", correct: true, feedback: "Yes. The verse says this in so many words." }
+          - { id: share, text: "Leaving a person out of a shared activity.", feedback: "That can be unkind, but this verse does not name it." }
+          - { id: boast, text: "Boasting to others about your own marks.", feedback: "Read the verse again: it does not speak of boasting about marks." }
+        unsure: "Go through the verse one instruction at a time."
+        hint: "Ask of each option: which words in the verse would I point to?"
+      - id: is-g07.u7.ca.4
+        goal: is-g07.u7.o4
+        kind: apply
+        rationale: "Application of lesson 28 to a new way of giving help."
+        type: choice
+        prompt: "A club wants to lend calculators to pupils who do not have one. Which way keeps dignity best?"
+        options:
+          - { id: tray, text: "A tray that anyone may borrow from at the start, with a sign-out sheet the leader keeps.", correct: true, feedback: "Yes. Borrowing is open to all, and the record is not on show." }
+          - { id: hands, text: "The leader asks those without a calculator to raise a hand, then brings one to each.", feedback: "Raising a hand shows everyone who is without." }
+          - { id: board, text: "Borrowers write their names on the board so that the calculators are not lost.", feedback: "The record is needed, but it need not be public." }
+        unsure: "In which plan can a pupil borrow without others learning why?"
+        hint: "Ask where each plan puts the information, and who reads it."
+      - id: is-g07.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: respect for someone outside one's own group."
+        type: choice
+        prompt: "In a shared game online for a school project, a partner from a far-off school types slowly in your language. A teammate calls it \"just one of them\" and wants to ignore the partner's ideas. What do you do?"
+        options:
+          - { id: listen, text: "Give the partner time to finish, and weigh the idea as you would anyone's.", correct: true, feedback: "Yes. Slow typing in another language tells you nothing about a person's worth or their idea." }
+          - { id: agree, text: "Accept whatever the partner suggests, to make up for what the teammate said.", feedback: "Respect means listening fairly. It does not mean agreeing with every idea." }
+          - { id: after, text: "Ask your own group first, and hear the partner if there is any time left.", feedback: "That still puts the partner last because of being from elsewhere." }
+        unsure: "How would you treat the same idea from a friend who typed slowly?"
+        hint: "Ask what the teammate observed and what was only assumed."
+  b:
+    id: is-g07.u7.cb
+    title: Check B
+    items:
+      - id: is-g07.u7.cb.1
+        goal: is-g07.u7.o3
+        kind: recall
+        rationale: "Recall of what 49:11 tells believers, lesson 27."
+        type: choice
+        prompt: "What reason does Qur'an 49:11 give against one group making fun of another?"
+        options:
+          - { id: better, text: "Those being mocked may be better than those mocking.", correct: true, feedback: "Yes. The verse says this about groups and about women." }
+          - { id: back, text: "Those being mocked may one day return the mockery.", feedback: "The verse does not give that reason." }
+          - { id: fewer, text: "Those being mocked may be fewer than those mocking.", feedback: "Numbers are not mentioned in the verse." }
+        unsure: "The reason is about something the mockers cannot be sure of."
+        hint: "Ask what the mockers might be wrong about."
+      - id: is-g07.u7.cb.2
+        goal: is-g07.u7.o4
+        kind: meaning
+        rationale: "Meaning of discreet help, lesson 28."
+        type: choice
+        prompt: "What does it mean to give help discreetly?"
+        options:
+          - { id: care, text: "To give it so that the person is not put on show.", correct: true, feedback: "Yes. The care is for the person who receives." }
+          - { id: hide, text: "To give it without telling the person it is there.", feedback: "People need to know help exists, or they cannot use it." }
+          - { id: small, text: "To give it in small amounts so that it is not noticed.", feedback: "Discreet is about how it is given, not how much." }
+        unsure: "Think of the named bags. What did they protect?"
+        hint: "Ask who the care is meant to protect."
+      - id: is-g07.u7.cb.3
+        goal: is-g07.u7.o2
+        kind: source
+        show: "h:bukhari-1312"
+        rationale: "Source use from lesson 26: separating the report from an addition."
+        type: choice
+        prompt: "A speaker says, \"Prophet Muhammad stood for a Jew's funeral and asked whether it was not a soul, so he had known the man well.\" Which part is added?"
+        options:
+          - { id: knew, text: "That he had known the man well.", correct: true, feedback: "Yes. The report shown says nothing of this." }
+          - { id: stood, text: "That he stood for the funeral.", feedback: "This is in the report shown." }
+          - { id: asked, text: "That he asked whether it was not a soul.", feedback: "This is the question the report gives." }
+        unsure: "Compare the sentence with the report, part by part."
+        hint: "Ask which words you cannot find in the report shown."
+      - id: is-g07.u7.cb.4
+        goal: is-g07.u7.o1
+        kind: apply
+        rationale: "Application of lesson 25: observation and inference about an unfamiliar person."
+        type: sort
+        prompt: "You see a visitor take off their shoes at the library door and leave them there. Sort each sentence."
+        categories:
+          - { id: obs, label: Observation }
+          - { id: inf, label: Inference }
+        items:
+          - { id: p1, text: "The visitor took off their shoes.", category: obs, feedback: "This is what was seen." }
+          - { id: p2, text: "The visitor thinks our floor is special.", category: inf, feedback: "Nobody saw what the visitor thinks." }
+          - { id: p3, text: "The visitor left the shoes by the door.", category: obs, feedback: "This can be seen." }
+          - { id: p4, text: "The visitor does not understand school rules.", category: inf, feedback: "This is a guess about what the person knows." }
+        hint: "Ask of each sentence: could a camera by the door show this?"
+      - id: is-g07.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a younger pupil from another group."
+        type: choice
+        prompt: "A younger pupil from a different club drops a box of beads in your club's room. A friend says, \"Not one of ours. Leave it to them.\" What do you do?"
+        options:
+          - { id: help, text: "Offer to help pick up the beads, without remarking on the spill.", correct: true, feedback: "Yes. The pupil's club does not change what they are owed, and no remark is needed." }
+          - { id: wait, text: "Wait politely for someone from their club to arrive, so that you do not interfere.", feedback: "It sounds polite, but the pupil is left alone with the spill while you could help now." }
+          - { id: remind, text: "Help, and then suggest that their club leader teaches them to carry boxes safely.", feedback: "The help comes with a correction nobody asked for, and can make a small accident feel like a failing." }
+        unsure: "Would your friend say the same if the beads belonged to someone in your own club?"
+        hint: "Ask whether each reply leaves the pupil as respected as before."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

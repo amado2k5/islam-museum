@@ -162,6 +162,7 @@ test("in forced colours (high contrast) the controls and the focus ring are stil
 });
 
 test("pictures have words: every figure carries a text equivalent", async ({ page, request }) => {
+  test.setTimeout(180_000); // it opens every page of a course, which took more than the default half minute
   for (const path of (await allPages(request)).filter((p) => p.startsWith(COURSE))) {
     await open(page, path);
     const figs = page.locator("figure.fig");

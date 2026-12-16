@@ -1,0 +1,123 @@
+id: is-g07.u8.l29
+unit: is-g07.u8
+number: 29
+slug: two-plans-for-one-garden
+title: Two plans for one garden
+question: Why do people differ?
+outcome:
+  id: is-g07.u8.o1
+  can: say what Qur'an 11:118 and 5:48 say about difference and about good deeds
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: differ, term: differ, plain: "to not be the same in what people think or do" }
+  - { id: community, term: community, plain: "a group of people who belong together" }
+  - { id: good-works, term: good works, plain: "good deeds: right things that a person actually does" }
+sources: ["q:11:118", "q:5:48"]
+
+steps:
+  - id: open
+    title: Two plans
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class is planning a small garden. One group wants herbs. Another wants flowers. Each group has read about its plants and thinks its plan is better. A pupil says, "If people were sensible, nobody would ever disagree."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect to be true about people, even sensible ones?
+        options:
+          - { id: still, text: "They can still differ, so it matters what they do when that happens.", correct: true, feedback: "That is a good start. Now compare your idea with two verses." }
+          - { id: never, text: "If they are sensible, they will sooner or later agree about everything.", feedback: "Both groups may be thinking carefully and still want different things. Keep this idea in mind as you read." }
+          - { id: one-wrong, text: "When two differ, one of them has always stopped caring about what is good.", feedback: "Nothing in the story shows that. Both groups want a good garden. A difference alone does not show what someone cares about." }
+        unsure: "Think of two people who both try hard. Must they end up with the same idea?"
+        hint: "Ask what the story shows about each group, and what it does not show."
+
+  - id: read
+    title: Read two verses
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:11:118"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that if your Lord had willed, He would have made mankind one nation. Yet people do not stop differing. The sentence goes on in the next verse, about those on whom Allah has mercy and about judgement; ask a teacher about it.
+      - type: source
+        ref: "q:5:48"
+        teach_heading: What the verse says
+        teach: |
+          This verse is spoken to Prophet Muhammad. It says the Scripture was revealed to him with the truth, confirming earlier scripture and watching over it. He is to judge by what Allah revealed and not follow people's desires away from the truth. It says a law and a way were appointed for each. Allah could have made one community, but He tries people by what He has given them. So compete in good works. All will return to Allah, who will tell them about what they differed over.
+        applies: |
+          This lesson takes one thing for daily life: when people differ, you can still be busy doing good. The verse does not say that every idea is right.
+      - type: gloss
+        term: differ
+      - type: gloss
+        term: community
+      - type: gloss
+        term: good-works
+      - type: example
+        title: A worked example
+        setup: "Two pupils differ about the best way to thank a helper. One wants a card, one wants to tidy the helper's room."
+        moves:
+          - { label: What I can see, text: "They suggest different things." }
+          - { label: What I must not guess, text: "That one of them does not care." }
+          - { label: A good work now, text: "Each can do a kind thing while they talk it over." }
+
+  - id: try
+    title: Which does a verse say?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: Which sentences are said by these two verses, and which are not?
+        categories:
+          - { id: yes, label: "The verses say this" }
+          - { id: no, label: "The verses do not say this" }
+        items:
+          - { id: i1, text: "If Allah had willed, He could have made people one community.", category: yes, feedback: "Both verses speak of this." }
+          - { id: i2, text: "People should compete with one another in good works.", category: yes, feedback: "Qur'an 5:48 says this." }
+          - { id: i3, text: "Since people differ, it does not matter what anyone believes.", category: no, feedback: "Qur'an 5:48 speaks of truth that was revealed. It does not say that belief is unimportant." }
+          - { id: i4, text: "Everyone will return to Allah, who will inform them about their differences.", category: yes, feedback: "Qur'an 5:48 says this near its end." }
+          - { id: i5, text: "A person should win every argument before doing any good.", category: no, feedback: "Neither verse asks for this. The call in 5:48 is to good works." }
+        hint: "For each sentence, ask: can I point to the words in one of the two verses shown above?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a club, two pupils disagree about how to collect books for a shared shelf. One says boxes by the door. The other says a sign-up list. The talk is getting long, and no books have been collected.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which response uses the idea of competing in good works?
+        options:
+          - { id: act, text: "Each brings a book today, and they agree a time to settle the method calmly.", correct: true, feedback: "Yes. They still differ, and good is being done. The question of method stays open for a fair talk." }
+          - { id: win, text: "Each keeps arguing until the other gives in, so that only the best plan is used.", feedback: "A good plan matters, but no good work happens while the aim is only to win." }
+          - { id: drop, text: "They drop the whole shelf, because a project with any disagreement cannot go well.", feedback: "Differing is not a reason to stop doing good. The verses show that people can differ." }
+        reason:
+          prompt: Why does that response fit?
+          options:
+            - { id: good, text: "It puts effort into doing good while a difference remains.", correct: true, feedback: "Yes. That is the part of 5:48 this lesson applies." }
+            - { id: same, text: "It shows that both methods are exactly as good as each other.", feedback: "Nothing has shown that yet. One method may work better. That can be tried and discussed." }
+        unsure: "Which response leaves more good done at the end of the day?"
+        hint: "Ask of each reply: what good actually gets done?"
+        retry:
+          prompt: "Another one. Two neighbours disagree about the best day to clean a shared path, and the path is slippery with leaves. What fits?"
+          options:
+            - { id: sweep, text: "Sweep part of it now where it is safe, and agree the usual day afterwards.", correct: true, feedback: "Yes. Good is done, and the difference can be talked over." }
+            - { id: wait, text: "Leave the leaves until one neighbour admits that the other had the better day.", feedback: "The path stays slippery while they try to win. Look for the good that can be done now." }
+            - { id: blame, text: "Tell others that the neighbour with another day does not really want a clean path.", feedback: "That guesses at what is in the neighbour's mind. A different day does not show that." }
+
+recall:
+  - { id: is-g07.u8.l29.r1, q: "What does Qur'an 11:118 say about people and difference?", a: "If Allah had willed, He would have made mankind one nation, yet people do not stop differing." }
+  - { id: is-g07.u8.l29.r2, q: "What does Qur'an 5:48 call people to do, and what does it say will happen about differences?", a: "To compete in good works. All will return to Allah, who will inform them about what they differed over." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "The verses say" and "The verses do not say". Write these in the right column: "Allah could have made one community." "Belief does not matter." "Compete in good works." "Win every argument first." Then write one good deed two people could do while they still disagree about something small.

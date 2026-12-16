@@ -8,11 +8,13 @@ test.beforeEach(async ({ request }) => {
   test.skip(res.status() === 404, "this school has one course");
 });
 
-test("the menu leads to the courses, and each card to its course", async ({ page }, info) => {
-  await open(page, "/en/");
+test("the menu leads to the courses, and each card to its course", async ({ page, request }, info) => {
+  // While every course is of one grade, "Courses" opens that grade's list; with a second grade it opens the home page's cards.
+  const several = (await request.get("/en/grades/7/")).ok();
+  await open(page, several ? "/en/help/" : "/en/");
   const nav = info.project.name === "phone" ? page.locator("nav.tabbar") : page.locator("header.site-head nav.main-nav");
   await nav.getByRole("link", { name: "Courses" }).click();
-  await expect(page).toHaveURL(/\/en\/grades\/6\/$/);
+  await expect(page).toHaveURL(several ? /\/en\/$/ : /\/en\/grades\/6\/$/);
   await intoCourse(page);
   await expect(page).toHaveURL(new RegExp(`${COURSE}$`));
 });
