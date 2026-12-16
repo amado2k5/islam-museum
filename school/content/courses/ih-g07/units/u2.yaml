@@ -1,0 +1,248 @@
+id: ih-g07.u2
+number: 2
+slug: unit-2
+title: Regions and camps
+question: How did new towns begin?
+intro: |
+  Two camps in Iraq, two marks on the ground in North Africa, and a state that reached very far. In this unit you ask how places began, how they grew, and what a record can and cannot tell you about them.
+lessons: [ih-g07.u2.l5, ih-g07.u2.l6, ih-g07.u2.l7, ih-g07.u2.l8]
+likely_error: "A camp was a city from the first day."
+repair: "Towns grew. Say which time a sentence is about: the start, or a later day when the place had changed."
+summary_points:
+  - "Kufa and Basra, in Iraq, began as garrison camps, both traced to 17 AH or 638 CE."
+  - "A later description shows the later place. It is not by itself a picture of the first day."
+  - "At al-Qayrawan the sites of the Great Mosque and government house were marked first, about 670 CE; the mosque's present form is later."
+  - "Umayyad rule reached from al-Andalus to Central Asia. That did not mean that everyone believed or spoke alike."
+key_visual: ih-g07-u2-kufa-centre
+handout:
+  title: From camp to town
+  task: |
+    Fold a sheet into three columns headed Kufa, Basra and al-Qayrawan. In each, write how it began, one later thing the record says about it, and one thing the record here does not say. Ring every date and write "about" where the lesson does.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g07.u2.inv
+  title: A file on new towns
+  minutes: 20
+  brief: "A fictional pupil, Noor, has mixed up her notes on new towns. Check each note against the record lines given here, keep early and later times apart, and make a clean file."
+  steps:
+    - id: notes
+      title: Check the Iraq notes
+      minutes: 6
+      blocks:
+        - type: story
+          text: |
+            Record lines: "Kufa and Basra both began as garrison camps, traced to 638 CE." "Sad ibn Abi Waqqas started Kufa." "Umar ibn al-Khattab ordered Basra." "Basra's first houses were reed huts, later rebuilt in mud after a fire." "Umayyad Kufa had no ramparts."
+        - type: sort
+          id: place-sort
+          evidence: guided
+          prompt: Which place is each of Noor's notes about? Use only the record lines.
+          categories:
+            - { id: kufa, label: Kufa }
+            - { id: basra, label: Basra }
+            - { id: both, label: Both }
+          items:
+            - { id: camp, text: Began as a garrison camp, category: both, feedback: "The first line says this of both." }
+            - { id: sad, text: Started by Sad ibn Abi Waqqas, category: kufa, feedback: "The second line is about Kufa." }
+            - { id: huts, text: First houses of reeds, category: basra, feedback: "The record line says Basra's." }
+            - { id: walls, text: No ramparts in Umayyad times, category: kufa, feedback: "The last line is about Umayyad Kufa." }
+          hint: "Find the line that each note came from."
+    - id: times
+      title: Start or later?
+      minutes: 6
+      blocks:
+        - type: sort
+          id: time-sort
+          evidence: guided
+          prompt: "Is each note about the start, about a later time, or not in the record lines?"
+          categories:
+            - { id: start, label: The start }
+            - { id: later, label: A later time }
+            - { id: none, label: Not in the lines }
+          items:
+            - { id: reeds, text: "Basra's first houses were reed huts.", category: start, feedback: "The line calls them the first houses." }
+            - { id: mud, text: "Basra's houses were rebuilt in mud.", category: later, feedback: "The line puts this after a fire, later on." }
+            - { id: walls, text: "Kufa had no ramparts in Umayyad times.", category: later, feedback: "Umayyad times came after 638." }
+            - { id: big, text: "Both camps were already great cities in 638.", category: none, feedback: "No line says this. The lines speak of camps." }
+          hint: "Look for words in the lines that tell you when."
+    - id: file
+      title: Make the file
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Noor's note says: \"Basra was always a city of mud houses.\""
+          moves:
+            - { label: Compare, text: "The line says reed huts came first, and mud after a fire." }
+            - { label: Fix, text: "\"Basra's first houses were reed huts. Later they were rebuilt in mud.\"" }
+        - type: story
+          text: |
+            One more record line: "At al-Qayrawan, Uqba ibn Nafi first marked the sites of the Great Mosque and the government house, about 670 CE. The mosque took its present form in the 9th century."
+        - type: teachback
+          id: file-report
+          prompt: "Write a file with one short entry each for Kufa, Basra and al-Qayrawan. For each, give how it began and one later thing, if the lines give one."
+          model: |
+            Kufa began as a garrison camp, traced to 638 CE; in Umayyad times it had no ramparts. Basra began as a garrison camp of the same date; its first reed huts were later rebuilt in mud. At al-Qayrawan the sites of the mosque and government house were marked first, about 670; the mosque's present form is from the 9th century.
+          criteria:
+            - "Each entry keeps the start apart from the later thing."
+            - "No fact has moved from one place to another."
+            - "The al-Qayrawan date says \"about\"."
+        - type: choice
+          id: file-check
+          evidence: independent
+          prompt: "Noor wants to end the file, \"All three were cities from the first day.\" What is the best reply?"
+          options:
+            - { id: grew, text: "The lines show starts and later changes, so write that places grew and changed.", correct: true, feedback: "Yes. The file itself shows things that came later." }
+            - { id: keep, text: "Keep it, since each of the three is named in the record with a date.", feedback: "A date for a start does not show that the place was already a city." }
+            - { id: none, text: "Write that none of them ever grew, since the lines give no size.", feedback: "No size is given, but that does not show that nothing grew." }
+          unsure: "What does each entry say came later?"
+          hint: "Ask what changed between the start and the later line."
+          retry:
+            prompt: "Another one. Someone writes, \"The mosque of al-Qayrawan looked in 670 as it did in the 9th century.\" What is fair?"
+            options:
+              - { id: form, text: "The record says its present form came in the 9th century, so do not say that.", correct: true, feedback: "Yes. The site is early; the present form is later." }
+              - { id: same, text: "It is fair, since the record gives the same mosque at both of the dates.", feedback: "The same mosque can change its form. The record gives a later time for the present one." }
+              - { id: gone, text: "Say there was no site at all until the 9th century, when the building began.", feedback: "The record says the site was marked first, about 670." }
+  product: "A three-entry file that keeps each town's start apart from what came later."
+  self_check:
+    - "Each fact sits under the right place."
+    - "I kept starts and later times apart."
+    - "I wrote \"about\" for the al-Qayrawan date."
+    - "I added nothing the record lines do not say."
+  paper: "Copy the record lines onto slips. Sort them into three piles, one for each place, then lay each pile out from the start to later."
+checks:
+  a:
+    id: ih-g07.u2.ca
+    title: Check A
+    items:
+      - id: ih-g07.u2.ca.1
+        goal: ih-g07.u2.o2
+        kind: recall
+        rationale: "Recall of who the record connects with Kufa's start, from lesson 6."
+        type: choice
+        prompt: "Who does the record say started Kufa?"
+        options:
+          - { id: sad, text: "Sad ibn Abi Waqqas.", correct: true, feedback: "Yes. The record names him for Kufa." }
+          - { id: umar, text: "Umar ibn al-Khattab.", feedback: "The record says Umar ordered Basra. It names someone else for Kufa." }
+          - { id: uqba, text: "Uqba ibn Nafi.", feedback: "Uqba is named for al-Qayrawan, in North Africa." }
+        unsure: "Three places each have a name beside them. Which name goes with Kufa?"
+        hint: "Ask which person the record links to each of the three places."
+      - id: ih-g07.u2.ca.2
+        goal: ih-g07.u2.o1
+        kind: meaning
+        rationale: "Meaning of garrison, from lesson 5."
+        type: choice
+        prompt: "What is a garrison?"
+        options:
+          - { id: soldiers, text: "A group of soldiers that is kept in a place.", correct: true, feedback: "Yes. It is about the soldiers being kept there." }
+          - { id: wall, text: "A thick wall that is built all round a place.", feedback: "That is closer to ramparts. Umayyad Kufa had none." }
+          - { id: market, text: "A market that serves the people of a place.", feedback: "Kufa had markets at its centre, but that is not what garrison means." }
+        unsure: "Think of the sentence \"began as a garrison camp\". Who was in the camp?"
+        hint: "Ask whether the word is about people, a structure or trade."
+      - id: ih-g07.u2.ca.3
+        goal: ih-g07.u2.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to the habit of not adding to a record, from lessons 6 and 7."
+        type: choice
+        prompt: "A pupil is about to write that Kufa had high walls, but has read nothing that says so. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked about." }
+          - { id: likely, text: "You may follow what you do not know, if it feels likely to you; only actions are asked about.", feedback: "The verse says not to follow it, and it names hearing, sight and heart." }
+          - { id: eyes, text: "Follow only what you have seen yourself; what you hear from others is never asked about.", feedback: "The verse names hearing as one of the things that will be asked about." }
+        unsure: "Read the verse twice. What is not to be followed, and what is named as asked about?"
+        hint: "Check each statement against both sentences of the verse."
+      - id: ih-g07.u2.ca.4
+        goal: ih-g07.u2.o4
+        kind: apply
+        rationale: "Applying the difference between reach of rule and what people believed or spoke, from lesson 8."
+        type: choice
+        prompt: "A made-up label on a map reads, \"Ruled by one state.\" A pupil says it shows everyone there had one faith. What is fair?"
+        options:
+          - { id: rule, text: "The label is about rule; faith would need evidence of its own.", correct: true, feedback: "Yes. A label answers the question it names." }
+          - { id: one, text: "The pupil is right; one state means that there is one faith.", feedback: "The label says who ruled. It does not say what people believed." }
+          - { id: many, text: "The pupil is wrong; a wide state always has many faiths.", feedback: "The label does not show many faiths either. It does not speak of faith." }
+        unsure: "What question does the label answer?"
+        hint: "Ask what the words on the label are about."
+      - id: ih-g07.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a camp was a city from the first day."
+        type: choice
+        prompt: "A made-up note: \"Lake Post began as a camp. Eighty years later it had a library.\" Which keeps to the note?"
+        options:
+          - { id: grew, text: "It started as a camp, and by eighty years later a library was there.", correct: true, feedback: "Yes. You kept the start and the later time apart." }
+          - { id: first, text: "It was a town with a library from the day that the camp was set up.", feedback: "The library is reported eighty years later, not on the first day." }
+          - { id: stayed, text: "It stayed a plain camp for eighty years and then changed in one day.", feedback: "The note says nothing about the years between." }
+        unsure: "Which thing is told about the start, and which about later?"
+        hint: "Ask what the note gives for each of its two times."
+  b:
+    id: ih-g07.u2.cb
+    title: Check B
+    items:
+      - id: ih-g07.u2.cb.1
+        goal: ih-g07.u2.o3
+        kind: recall
+        rationale: "Recall of what was marked first at al-Qayrawan, from lesson 7."
+        type: choice
+        prompt: "Which sites were marked first at al-Qayrawan?"
+        options:
+          - { id: two, text: "The Great Mosque and the government house.", correct: true, feedback: "Yes. The record names these two." }
+          - { id: walls, text: "The city walls and the four gates.", feedback: "The record of al-Qayrawan here names no walls or gates." }
+          - { id: market, text: "The markets and the open ground.", feedback: "Those are in the record's description of the centre of Umayyad Kufa." }
+        unsure: "One building is for gathering to pray. The other is for governing."
+        hint: "Ask which two places the record names before anything else there."
+      - id: ih-g07.u2.cb.2
+        goal: ih-g07.u2.o4
+        kind: meaning
+        rationale: "Meaning of 'took generations', from lesson 8."
+        type: choice
+        prompt: "The record says a change \"took generations\". What does that mean?"
+        options:
+          - { id: long, text: "It went on across the lives of parents, children and later people.", correct: true, feedback: "Yes. It was not finished in a short time." }
+          - { id: order, text: "It was done at once, by an order that every family had to obey.", feedback: "That would not take generations, and the record says it was not simply imposed." }
+          - { id: first, text: "It happened only in the first family that met the new rulers.", feedback: "Generations means a span across people born one after another, not one family." }
+        unsure: "What is a generation?"
+        hint: "Ask how long it takes for children to grow up and have children."
+      - id: ih-g07.u2.cb.3
+        goal: ih-g07.u2.o2
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, linked to the habit of checking before passing a claim on."
+        type: choice
+        prompt: "Someone known for causing trouble says a classmate tore a friend's drawing. Which statement keeps to what this verse says?"
+        options:
+          - { id: verify, text: "If a wrongdoer brings news, check it, so as not to harm people through not knowing.", correct: true, feedback: "Yes. It gives the action and the reason." }
+          - { id: reject, text: "If a wrongdoer brings news, treat it as false at once, so that no one is misled.", feedback: "The verse says to verify it. It does not say it must be false." }
+          - { id: after, text: "If a wrongdoer brings news, act on it first and check later, so no time is lost.", feedback: "The verse puts checking before the harm, and warns of being sorry afterwards." }
+        unsure: "What does the verse say to do with the news, and why?"
+        hint: "Find the action the verse asks for, then the harm it warns against."
+      - id: ih-g07.u2.cb.4
+        goal: ih-g07.u2.o1
+        kind: apply
+        rationale: "Keeping a camp's beginning apart from a later description, from lesson 5."
+        type: sort
+        prompt: "A card says: \"Pine Cross began as a garrison camp. Much later it had two markets and no walls.\" Sort the sentences."
+        categories:
+          - { id: start, label: About the start }
+          - { id: later, label: About later }
+          - { id: none, label: The card does not say }
+        items:
+          - { id: camp, text: "Soldiers were kept there in a camp.", category: start, feedback: "The card says it began as a garrison camp." }
+          - { id: markets, text: "There were two markets.", category: later, feedback: "The card puts these much later." }
+          - { id: walls, text: "There were no walls.", category: later, feedback: "This is also in the much later sentence." }
+          - { id: huts, text: "The soldiers lived in huts.", category: none, feedback: "The card says nothing about their homes." }
+        hint: "For each one, find the words on the card that give its time."
+      - id: ih-g07.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a picture as the stimulus."
+        type: choice
+        prompt: "A pupil sees a modern photo of a busy old city and reads that it began as a camp. Which is safest to say?"
+        options:
+          - { id: change, text: "The photo shows it now; the record of its start does not say it looked like this.", correct: true, feedback: "Yes. The photo and the start speak for different times." }
+          - { id: same, text: "The camp must have been just as busy, as the city stands on the same ground now.", feedback: "The same ground can hold very different places at different times." }
+          - { id: empty, text: "The camp must have been empty land, since the busy streets are all recent ones.", feedback: "A camp had soldiers, and the photo does not date each street." }
+        unsure: "Which time does a modern photo show?"
+        hint: "Ask what time each piece of evidence speaks for."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }

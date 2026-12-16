@@ -1,0 +1,140 @@
+id: ih-g07.u7.l26
+unit: ih-g07.u7
+number: 26
+slug: drawing-baghdad-800
+title: Four gates on paper
+question: How do we draw Baghdad in 800?
+outcome:
+  id: ih-g07.u7.o2
+  can: place the recorded features of Baghdad on a sketch for 800 and keep later changes off it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: bank, term: bank, plain: "the land along one side of a river" }
+  - { id: key, term: key, plain: "a small list on a map that says what each mark means" }
+sources: [ "w:museum-baghdad" ]
+
+steps:
+  - id: open
+    title: Which date?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A group wants to draw Baghdad in the year 800. They have a list of things from the city's history. One item is a change to the Round City mosque made in 807.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Should the mosque change of 807 be drawn on a map of the year 800?
+        options:
+          - id: later
+            text: No. It had not happened yet in 800, so it stays off this map.
+            correct: true
+            feedback: "Yes. A map for one date keeps out what came after it."
+          - id: real
+            text: Yes. It really happened, so any map of the city should show it.
+            feedback: "It did happen, but seven years after the date of this map."
+          - id: ruler
+            text: Yes. The same caliph ruled in 800, so his changes belong on it.
+            feedback: "Harun al-Rashid did rule in 800, yet this change came in 807. The date decides."
+        unsure: "Put 800 and 807 on a line. Which comes first?"
+        hint: "Ask whether a person looking at the city in 800 could have seen it."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: text
+        text: |-
+          The museum's record says al-Mansur founded Baghdad on the Tigris. Work began in 762 (145 AH), and the Round City was finished by 766. It had a ditch, walls and four equally spaced gates, with the caliph's palace and the great mosque at the centre. It stood on the west bank.
+
+          In 773 the markets moved out to al-Karkh, south of the Round City. A quarter called al-Rusafa grew on the east bank from 768 to 773, with a palace, mosque and markets.
+
+          Harun al-Rashid, caliph from 786 to 809, rebuilt the Round City mosque in 807. Being built before 800 is not quite enough: also ask whether anything says the place had gone by then.
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
+      - type: gloss
+        term: bank
+      - type: figure
+        asset: ih-g07-u7-baghdad-800
+      - type: gloss
+        term: key
+      - type: example
+        title: A worked example
+        setup: "Placing the Khurasan Gate."
+        moves:
+          - { label: Find the clue, text: "The record puts it on the north-east side." }
+          - { label: Set the compass, text: "Draw an arrow for north, pointing up." }
+          - { label: Mark it, text: "Put the gate up and to the right on the circle, and write its name." }
+      - type: text
+        text: |
+          Draw in this order: north arrow, river, Round City, gates, centre, then al-Karkh and al-Rusafa. Add a short key and the words "Not to scale".
+
+          The record gives sides and banks, not lengths. So you choose how big to draw each part.
+
+          Write that choice in your key.
+
+  - id: try
+    title: Place the gates
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-gates
+        evidence: guided
+        prompt: "North is at the top. The gates stood so: Khurasan Gate north-east, Basra Gate south-east, Syria Gate north-west, Kufa Gate south-west. (The sides of the Basra and Kufa gates follow the historian Le Strange.) Which half of your circle does each go on?"
+        categories:
+          - { id: upper, label: Top half }
+          - { id: lower, label: Bottom half }
+        items:
+          - { id: khurasan, text: Khurasan Gate, category: upper, feedback: "North-east is in the top half, on the right." }
+          - { id: syria, text: Syria Gate, category: upper, feedback: "North-west is in the top half, on the left." }
+          - { id: basra, text: Basra Gate, category: lower, feedback: "South-east is in the bottom half, on the right." }
+          - { id: kufa, text: Kufa Gate, category: lower, feedback: "South-west is in the bottom half, on the left." }
+        hint: "Ask whether the direction begins with north or with south."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might draw the circle and write "Baghdad" across it, as if the circle were the whole city. The record shows more: al-Karkh to the south and al-Rusafa across the river. By 800 the city had spread beyond the round walls.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up town's notes say: a school built in 1960, west of the river; a hall added in 1985, east of the river. You are drawing the town in 1970. What do you draw?"
+        options:
+          - { id: school, text: "The school on the west side, and no hall on the sketch.", correct: true, feedback: "Yes. The school was there by 1970. The hall came after." }
+          - { id: both, text: "The school and the hall, since both belong to the town.", feedback: "Both belong to the town's history, but the hall was not there in 1970." }
+          - { id: swap, text: "The school on the east side, and no hall on the sketch.", feedback: "The date is handled well, but the notes put the school west of the river." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: date, text: "A map for 1970 shows what the notes place there by 1970.", correct: true, feedback: "Yes. Check the date first, then the position." }
+            - { id: newer, text: "A newer building always replaces an older one on a map.", feedback: "A hall and a school can stand at the same time. The question is when each arrived." }
+            - { id: river, text: "Only things on the west side of a river can be drawn.", feedback: "Either bank can be drawn. Dates and notes decide what goes there." }
+        unsure: "For each building, ask: was it there in 1970, and on which side?"
+        hint: "Check two things for every building: its year and its side."
+        retry:
+          prompt: "Another one. A park's notes say: a fountain put in the north corner in 2001, a shed put in the south corner in 2012. What goes on a sketch of the park in 2005?"
+          options:
+            - { id: fountain, text: "The fountain in the north corner, without the shed.", correct: true, feedback: "Yes. Only the fountain was there by 2005." }
+            - { id: both, text: "The fountain in the north corner, with the shed.", feedback: "The shed arrived in 2012, after the date of this sketch." }
+            - { id: flip, text: "The fountain in the south corner, without the shed.", feedback: "The notes put the fountain in the north corner." }
+
+recall:
+  - { id: ih-g07.u7.l26.r1, q: "Name the four gates of the Round City and their sides.", a: "Khurasan north-east, Basra south-east, Syria north-west, Kufa south-west." }
+  - { id: ih-g07.u7.l26.r2, q: "What two areas outside the Round City go on the sketch for 800, and where?", a: "Al-Karkh to the south of the Round City, and al-Rusafa on the east bank of the Tigris." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a north arrow. Draw a river from top to bottom. On its west bank draw a circle with four gates, and a palace and mosque in the middle. Add al-Karkh below the circle and al-Rusafa across the river. Write the gate names, a key and "Not to scale". Check your sketch against the record in the lesson.

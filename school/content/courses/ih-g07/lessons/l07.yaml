@@ -1,0 +1,153 @@
+id: ih-g07.u2.l7
+unit: ih-g07.u2
+number: 7
+slug: two-marks-on-the-ground
+title: Two marks on the ground
+question: What was laid out first at al-Qayrawan?
+outcome:
+  id: ih-g07.u2.o3
+  can: say what was marked first at al-Qayrawan and keep its start apart from its later mosque
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: site, term: site, plain: "the place where something stands or is going to stand" }
+  - { id: laid-out, term: laid out, plain: "marked where the parts of a place would go" }
+  - { id: century, term: century, plain: "a span of a hundred years; the 9th century is roughly the years 801 to 900" }
+sources: ["w:museum-qayrawan", "w:museum-kufa-basra"]
+
+steps:
+  - id: open
+    title: A photo and a claim
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rayan sees a modern photo of the Great Mosque of al-Qayrawan. He says, "So that is the building they put up when the city began."
+
+          Hana says, "A photo shows what stands now. It cannot tell us by itself when each part was made."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A very old city has a famous mosque today. What is the safest guess before reading?
+        options:
+          - id: may
+            text: The building may have changed since the city began, so we need a record.
+            correct: true
+            feedback: "Yes. You have not said it changed. You have said that you need to find out."
+          - id: same
+            text: The building is surely the first one, because old cities keep their buildings.
+            feedback: "Some buildings are changed or rebuilt. A guess about old cities does not settle this one."
+          - id: none
+            text: Nothing can be learned about the start, because the city is far too old.
+            feedback: "Records can tell us some things. The aim is to find out which things."
+        unsure: "What can a photo taken now show you about a day long ago?"
+        hint: "Ask what you would need in order to know when a building took its shape."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Al-Qayrawan is in North Africa. The museum's record says that Uqba ibn Nafi *laid out* the city. He first marked the site of the Great Mosque and the site of the government house.
+
+          The museum dates this to about 670 CE, and says the date still needs a further source. So say "about", not an exact day or month.
+
+          Notice the two kinds of thing here. A marked site shows where a building is to go. It does not tell you how that building later looked. The record gives no account here of the first walls or roof.
+
+          The record also says that the mosque took its present form in the 9th century. That is well over a hundred years after the city was laid out.
+      - type: gloss
+        term: site
+      - type: gloss
+        term: laid-out
+      - type: gloss
+        term: century
+      - type: figure
+        asset: ih-g07-u2-dates
+      - type: more
+        title: Where this comes from
+        source: "w:museum-qayrawan"
+        text: "These facts are from the Islam Museum record on the Great Mosque of al-Qayrawan, told in the school's words. It gives no description here of what the first buildings looked like."
+      - type: example
+        title: A worked example
+        setup: "A card says: \"Uqba built today's mosque in 670.\""
+        moves:
+          - { label: Check the person, text: "The record says Uqba marked the site. It does not say he made the present building." }
+          - { label: Check the date, text: "The present form is from the 9th century; 670 is only about the laying out." }
+          - { label: Say it better, text: "\"Uqba marked the mosque's site about 670. Its present form is later.\"" }
+      - type: more
+        title: Compare with two other camps
+        source: "w:museum-kufa-basra"
+        text: "The museum's record traces Kufa and Basra, in Iraq, to 638 CE. It says that they began as garrison camps. It does not give al-Qayrawan's beginning in the same words, so this lesson does not call it one."
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Three cards: "Kufa and Basra are traced to 638 CE." "Al-Qayrawan's sites are marked, about 670 CE." "Al-Qayrawan's mosque takes its present form, in the 9th century."
+      - type: order
+        id: order-dates
+        evidence: guided
+        prompt: Put the cards in order of time, earliest first. Use their dates.
+        items:
+          - { id: form, text: The mosque takes its present form. }
+          - { id: camps, text: Kufa and Basra begin. }
+          - { id: marks, text: The sites at al-Qayrawan are marked. }
+        orders:
+          - [camps, marks, form]
+        why: "638 comes before about 670, and the 9th century, roughly 801 to 900, comes after both."
+        hint: "Find the date on each card, then turn the century into years."
+
+  - id: repair
+    title: Two times, one building
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The mosque of al-Qayrawan" can point to a *site* marked at the start and to a *building* whose present form came later. One name can cover both. Ask which one a sentence means.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up note says: \"The town hall's site was marked in the town's first year. The hall took its present form 150 years later.\" Which sentence keeps to the note?"
+        options:
+          - id: both
+            text: The place was chosen early, and the hall as it is now comes from much later.
+            correct: true
+            feedback: "Yes. You kept the site and the present form apart."
+          - id: early
+            text: The hall as it is now was finished in the first year, on the marked site.
+            feedback: "The note puts the present form 150 years after the first year."
+          - id: moved
+            text: The hall stands on a new site, chosen 150 years after the town began.
+            feedback: "The note gives a later date for the form. It says nothing about moving the site."
+        reason:
+          prompt: What in the note supports this?
+          options:
+            - { id: two, text: "It gives one time for marking the site and another for the present form.", correct: true, feedback: "Yes. Two events, two times." }
+            - { id: always, text: "Public buildings are nearly always rebuilt after enough years have passed.", feedback: "That is a general guess. Use what the note says about this hall." }
+            - { id: name, text: "The hall has kept the same name, so it has kept the same walls.", feedback: "The note says nothing about names or walls." }
+        unsure: "Find the two times in the note. What happened at each?"
+        hint: "Ask what each time in the note is attached to."
+        retry:
+          prompt: "Another one. \"A garden's plot was marked in spring. Its present paths were laid four years later.\" Which keeps to the note?"
+          options:
+            - { id: later, text: "The plot was marked first, and today's paths came four years after that.", correct: true, feedback: "Yes. The mark and the present paths have their own times." }
+            - { id: spring, text: "Today's paths were laid in the spring when the plot was first marked.", feedback: "The note puts the paths four years later." }
+            - { id: none, text: "There were no paths of any kind until the present paths were laid.", feedback: "The note speaks only of the present paths. It does not say what was there before." }
+
+recall:
+  - { id: ih-g07.u2.l7.r1, q: "What did Uqba ibn Nafi mark first at al-Qayrawan?", a: "The sites of the Great Mosque and of the government house." }
+  - { id: ih-g07.u2.l7.r2, q: "When did the mosque of al-Qayrawan take its present form?", a: "In the 9th century, later than the laying out of about 670 CE." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line for time. Mark 638, about 670 and the 9th century, and label each. Under the line write one sentence about al-Qayrawan that uses the word "site" and one that uses the words "present form".

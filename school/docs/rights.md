@@ -119,6 +119,13 @@ Facts about the collections come from the museum's records, which cite reference
 those works. No translation is reproduced. 16 drawings were written as SVG code by an AI system. No recording
 exists. This is not legal advice.
 
+## Islamic History 7 (`ih-g07`), 16 December 2026
+
+Text and drawings are the school's own (CC BY-SA 4.0). The facts come from the museum's records (CC0 data, CC BY-SA
+4.0 prose) listed in `sources/register.yaml`, and, for the Baghdad gate directions, from Guy Le Strange, *Baghdad
+during the Abbasid Caliphate* (1900, out of copyright; read in a scan, described in the school's words). The verses
+are the museum's frozen Tanzil records; no recording is used and no picture of a person was made.
+
 ## Islamic Studies 10 (`is-g10`), 16 December 2026
 
 - **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5, for this course; CC BY-SA 4.0.
