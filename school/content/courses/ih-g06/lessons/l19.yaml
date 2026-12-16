@@ -2,7 +2,7 @@ id: ih-g06.u5.l19
 unit: ih-g06.u5
 number: 19
 slug: a-pair-for-each-newcomer
-title: A pair for each newcomer
+title: How newcomers were paired with hosts
 question: How were newcomers paired with hosts?
 outcome:
   id: ih-g06.u5.o19
@@ -30,15 +30,15 @@ steps:
         prompt: What do you think helped the Muslims who came from Makkah?
         options:
           - id: pair
-            text: Each one being joined with a particular person who lived there.
+            text: Help from one particular person who lived there.
             correct: true
-            feedback: "Yes. The records describe emigrants and helpers joined in pairs. Read how."
+            feedback: "Yes. One account in the records tells of ninety men paired, half from each side. Read how."
           - id: alone
             text: Each one managing alone, so that nobody in the town was troubled.
             feedback: "The records describe something different: the people of the town took a share of the need."
           - id: apart
             text: All of them living far away from the town until they had made their own homes.
-            feedback: "The newcomers were received into the town. Read how they were joined to people there."
+            feedback: "The newcomers were received into the town. Read what the records say about pairs."
         unsure: "Think of the first day somewhere new. What would make it easier to ask for help?"
         hint: "Think about the difference between many kind people and one person who is yours to ask."
 

@@ -78,7 +78,7 @@ steps:
         moves:
           - { label: Name, text: "Cave of Thawr, south of Makkah." }
           - { label: Date, text: "September 622 CE, the traditional date." }
-          - { label: Source, text: "The museum's place and event records." }
+          - { label: Source, text: "The Islam Museum's record of the three nights in the cave of Thawr." }
           - { label: Certainty, text: "The date comes from tradition." }
       - type: more
         title: Where these details come from
@@ -113,7 +113,7 @@ steps:
         items:
           - { id: i1, text: "al-Hudaybiyyah", category: name, feedback: "This tells the reader which place is meant." }
           - { id: i2, text: "March 628 CE (6 AH)", category: date, feedback: "This tells when. AH years are counted from the Hijrah." }
-          - { id: i3, text: "Museum place and event records", category: source, feedback: "This tells the reader where to look." }
+          - { id: i3, text: "Islam Museum record of the Treaty of al-Hudaybiyyah", category: source, feedback: "This tells the reader where to look." }
           - { id: i4, text: "The point on the map is approximate", category: sure, feedback: "This says how sure we are, and about what: the position." }
         hint: "Match each line with a question: which, when, from where, how sure?"
 
@@ -195,4 +195,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw one dot. Beside it write four short lines that begin Name, Date, Source and Certainty. Fill them in for the cave of Thawr: Cave of Thawr; September 622 CE; museum records; the date comes from tradition. Then cover one line and ask what a reader can no longer know.
+    Draw one dot. Beside it write four short lines that begin Name, Date, Source and Certainty. Fill them in for the cave of Thawr: Cave of Thawr; September 622 CE; the Islam Museum's record of the three nights in the cave of Thawr; the date comes from tradition. Then cover one line and ask what a reader can no longer know.

@@ -4,7 +4,7 @@ slug: unit-3
 title: Makkah and its people
 question: Why did people travel to Makkah?
 intro: |
-  Makkah stood in a valley with no farming in it, yet people came and went. In this unit you find the city and its tribe, follow the caravans of winter and summer, hear the account of the Year of the Elephant and visit the old fairs. As you go, ask which source tells you each thing.
+  Makkah stood in a valley with no farming in it, yet people came and went. In this unit you find the city and its tribe, follow the journeys of winter and summer, hear the account of the Year of the Elephant and visit the old fairs. As you go, ask which source tells you each thing.
 lessons: [ih-g06.u3.l9, ih-g06.u3.l10, ih-g06.u3.l11, ih-g06.u3.l12]
 likely_error: "Treating a date that comes from tradition as certain."
 repair: "Say \"the tradition places it in...\" and say what other evidence shows. For the march of the Elephant: the tradition places it about 570 CE. An inscription of about 552 CE records an expedition by Abraha, but does not show it was this march."
@@ -45,22 +45,22 @@ investigation:
           teach: |
             The surah speaks of the Quraysh and their journeys of winter and summer.
           applies: |
-            Use it for the two seasons only. For places and goods, use the diagram, which follows al-Razi's commentary.
+            Use it for the two seasons and the safety it speaks of. For places, use the diagram, which follows al-Razi's commentary.
         - type: figure
           asset: ih-u3-two-journeys
         - type: sort
           id: pack
           evidence: guided
-          prompt: Pack the trader's loads. Which journey brings each, according to al-Razi's commentary?
+          prompt: Sort your trader's notes. Which can the verses settle, and which need the commentary?
           categories:
-            - { id: winter, label: "Winter, from Yemen" }
-            - { id: summer, label: "Summer, from al-Sham" }
+            - { id: verses, label: "The verses settle it" }
+            - { id: other, label: "Needs the commentary" }
           items:
-            - { id: frank, text: "Frankincense", category: winter, feedback: "The diagram puts it on the winter journey." }
-            - { id: oil, text: "Oil", category: summer, feedback: "The diagram puts it on the summer journey." }
-            - { id: perfume, text: "Perfumes", category: winter, feedback: "The diagram puts them on the winter journey." }
-            - { id: grain, text: "Grain", category: summer, feedback: "The diagram puts it on the summer journey." }
-          hint: "Follow each arrow in the diagram and read the list beside it."
+            - { id: two, text: "There were journeys in winter and summer.", category: verses, feedback: "The surah names both seasons." }
+            - { id: yemen, text: "The winter journey was to Yemen.", category: other, feedback: "The verses name no place. Al-Razi names Yemen." }
+            - { id: fear, text: "Their Lord made them safe from fear.", category: verses, feedback: "The last verse says this." }
+            - { id: sham, text: "The summer journey was to al-Sham.", category: other, feedback: "The verses name no place. Al-Razi names al-Sham." }
+          hint: "Try to point to words in the four verses for each note."
         - type: example
           title: A worked line
           setup: "How to write one line on your page."
@@ -73,7 +73,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            The four sacred months, when by custom the Arabs held back from fighting, were Dhu al-Qa'dah, Dhu al-Hijjah, Muharram and Rajab. The Sealed Nectar, a modern book, says the fairs were held in them. Ukaz, near Ta'if, was for trade and poetry. Dhu al-Majaz, near Makkah, was visited in the pilgrimage season. Accounts differ on the exact weeks of Ukaz. Add these to your page in their own box, apart from winter and summer.
+            The four sacred months, when by custom the Arabs held back from fighting, were Dhu al-Qa'dah, Dhu al-Hijjah, Muharram and Rajab. The Sealed Nectar, a modern book, says the fairs were held in them. Ukaz, near Ta'if, was for trade and poetry. Dhu al-Majaz, near Makkah, was visited in the pilgrimage season. One account puts Ukaz in Dhu al-Qa'dah, a sacred month. Another puts it in Shawwal, which is not a sacred month. Add these to your page in their own box, apart from winter and summer.
         - type: choice
           id: season
           evidence: independent
@@ -129,8 +129,8 @@ checks:
         prompt: Read the four verses. Which sentence do they support?
         options:
           - { id: fed, text: "The Quraysh were fed against hunger and made safe from fear.", correct: true, feedback: "Yes. The last verse says their Lord did this." }
-          - { id: yemen, text: "The winter caravan of the Quraysh went each year to Yemen.", feedback: "Other books say this. Can you find Yemen in the verses?" }
-          - { id: goods, text: "The summer caravan of the Quraysh carried oil and grain.", feedback: "Other books list goods. The verses do not." }
+          - { id: yemen, text: "The Quraysh went each winter to Yemen.", feedback: "Other books say this. Can you find Yemen in the verses?" }
+          - { id: once, text: "The Quraysh made their journey only in the spring.", feedback: "Which seasons do the verses name?" }
         unsure: "Put a finger on the words in the verses that carry each sentence."
         hint: "Look for the words themselves, not what you know from other places."
       - id: ih-g06.u3.ca.4
@@ -182,7 +182,7 @@ checks:
         options:
           - { id: market, text: "A gathering at a known time, to trade and to hear poetry.", correct: true, feedback: "Yes. It was a place to trade and to talk." }
           - { id: court, text: "A palace where a king of the Quraysh gave orders to the tribes.", feedback: "No single king ruled, and a fair was a gathering, not a palace." }
-          - { id: caravan, text: "The group of camels that carried goods from Makkah to Yemen.", feedback: "That is a caravan. A fair is where people gathered." }
+          - { id: caravan, text: "A group of camels and people travelling from Makkah to Yemen.", feedback: "That is a caravan. A fair is where people gathered." }
         unsure: "Think about what people came to Ukaz to do."
         hint: "Ask whether it was a place to gather, a ruler or a way of travelling."
       - id: ih-g06.u3.cb.3
@@ -206,11 +206,11 @@ checks:
         kind: apply
         rationale: "Application of lesson 10: crediting each source with what it says."
         type: choice
-        prompt: "A pupil is making a poster about the caravans. Which line is written most carefully?"
+        prompt: "A pupil is making a poster about the journeys. Which line is written most carefully?"
         options:
           - { id: split, text: "\"Surah 106 names winter and summer; al-Razi adds Yemen and al-Sham.\"", correct: true, feedback: "Yes. Each source is credited with what it says." }
           - { id: merged, text: "\"Surah 106 names winter and summer, and also Yemen and al-Sham.\"", feedback: "The surah names no place. Those come from al-Razi and other books." }
-          - { id: swapped, text: "\"History books add that the winter caravan went north to al-Sham.\"", feedback: "In the books, winter is Yemen and summer is al-Sham." }
+          - { id: swapped, text: "\"History books add that the winter journey went north to al-Sham.\"", feedback: "In the books, winter is Yemen and summer is al-Sham." }
         unsure: "Check two things: who says it, and which season goes where."
         hint: "For each line ask which source it names, and whether that source says it."
       - id: ih-g06.u3.cb.5

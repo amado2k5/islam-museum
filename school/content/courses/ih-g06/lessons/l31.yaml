@@ -61,7 +61,7 @@ steps:
           So an AH date on your map counts years from that move. Write the CE year beside it.
       - type: text
         text: |
-          The arrival was in Rabi' al-Awwal, September 622. That falls in year 1 AH. Year 1 starts at the first month of that year, not on the day of arrival.
+          Prophet Muhammad reached Quba in September 622, in Rabi' al-Awwal. That falls in year 1 AH. Year 1 starts at the first month of that year, not on the day of arrival.
 
           Number your places by date. A number shows order of time. It does not say that one traveller went from each point to the next.
       - type: example
@@ -69,7 +69,7 @@ steps:
         setup: "Three events from the museum's records, to number on a map."
         moves:
           - { label: "1", text: "Mina: a pledge to Prophet Muhammad, June 622, the traditional date." }
-          - { label: "2", text: "Madinah: he moves into the town after reaching Quba, September 622 (1 AH)." }
+          - { label: "2", text: "Madinah: he moves into the town after reaching Quba, 622 (1 AH)." }
           - { label: "3", text: "Al-Hudaybiyyah: an agreement, March 628 (6 AH)." }
       - type: more
         title: Why some years say about
@@ -95,7 +95,7 @@ steps:
         items:
           - { id: tabuk, text: "Tabuk: a written agreement with the people of Ayla is made there, 630 CE (9 AH)." }
           - { id: aksum, text: "Aksum: some early Muslims take refuge in that land, about 615 CE." }
-          - { id: madinah, text: "Madinah: Prophet Muhammad arrives, September 622 CE." }
+          - { id: madinah, text: "Madinah: Prophet Muhammad arrives, 622 CE." }
           - { id: hud, text: "Al-Hudaybiyyah: an agreement is made, March 628 CE (6 AH)." }
         orders:
           - [aksum, madinah, hud, tabuk]

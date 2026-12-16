@@ -57,9 +57,11 @@ steps:
         caption: "A teaching diagram of a map key. The three marks are this course's choice."
       - type: text
         text: |
-          This course uses three marks. A mark is about the claim itself. **Certain** is for something we can check, such as where Makkah is today. **Approximate** is for something roughly right. **Believed** is for something people hold because of faith or tradition. Always say who believes it.
+          This course uses three marks. A mark is about the claim itself. **Certain** means the evidence is strong and it can be checked, such as where Makkah is today. **Approximate** is for something roughly right. **Believed** is for something people hold because of faith or tradition. Always say who believes it.
 
-          Believed does not mean false. It tells the reader what kind of claim this is. A claim can be both believed and approximate, such as a traditional date known only to the month. Then write both.
+          Where people disagree, or nobody knows, write "not known" instead of a mark.
+
+          Believed does not mean false. A claim can be both believed and approximate, such as a traditional date known only to the month. Then write both.
       - type: source
         ref: "q:2:127"
         teach_heading: A belief with its source
@@ -86,7 +88,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Before you choose a mark, say the claim in one sentence. What exactly are you claiming: where something is, when it happened, or what took place? Mark that claim, not the sentence that says who holds it.
+          Before you choose a mark, say the claim in one sentence: where something is, when it happened, or what took place. Mark that claim.
 
           Then ask how you know it. Can you check it today? Does your source call it rough or approximate? Does it rest on faith or on a tradition passed down? The answer gives you the mark.
       - type: sort

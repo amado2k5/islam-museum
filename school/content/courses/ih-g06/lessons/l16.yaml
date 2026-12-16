@@ -72,11 +72,11 @@ steps:
           A date given in one calendar can be worked out in the other. The museum calculates these conversions, and marks them. An old account may not give enough to name an exact day. Then we give the month or the year, and say the date was converted.
       - type: example
         title: A worked example
-        setup: "Read this from the museum's records: \"Dhu al-Qa'dah 6 AH, March 628 CE (converted).\""
+        setup: "A label made from the museum's date: \"Dhu al-Qa'dah 6 AH, about March to April 628 CE (converted).\""
         moves:
           - { label: Month, text: "Dhu al-Qa'dah, the eleventh month." }
           - { label: Hijri year, text: "Year 6 counted from the Hijrah." }
-          - { label: CE, text: "About March 628, worked out from the Hijri date." }
+          - { label: CE, text: "About March to April 628. A Hijri month spans two CE months." }
       - type: text
         text: |
           Ask three things of any Hijri date. Which month is it? Which year from the Hijrah? Was the CE date given by the source, or converted?
@@ -129,7 +129,7 @@ steps:
     blocks:
       - type: story
         text: |
-          On a new label you see: "Rabi' al-Awwal 1 AH (September 622 CE, converted)."
+          On a new label you see: "Rabi' al-Awwal 1 AH (about September to October 622 CE, converted)."
       - type: choice
         id: label
         evidence: independent
@@ -161,4 +161,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Write three cards: "Rabi' al-Awwal 1 AH", "Dhu al-Qa'dah 6 AH" and "72 AH". Put them in order. On the back of each, write the CE date: September 622, March 628, and 691 to 692. Mark each CE date "converted".
+    Write three cards: "Rabi' al-Awwal 1 AH", "Dhu al-Qa'dah 6 AH" and "72 AH". Put them in order. On the back of each, write the CE date: about September to October 622, about March to April 628, and 691 to 692. Mark each CE date "converted".

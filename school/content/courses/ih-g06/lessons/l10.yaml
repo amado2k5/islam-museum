@@ -51,18 +51,18 @@ steps:
         term: ilaf
       - type: text
         text: |
-          Al-Razi's commentary on this surah, which the museum's records use, adds more. In winter the Quraysh caravan went to Yemen and brought perfumes, frankincense and cloth. In summer it went to al-Sham, a region wider than today's Syria, and brought oil, grain and fabrics. The same record also names Abyssinia, a separate route across the sea.
+          Al-Razi's commentary on this surah, which the museum's records use, adds more. It says that the Quraysh went to Yemen in winter and to al-Sham, a region wider than today's Syria, in summer. It explains that the Quraysh, as the people of the House, were not raided, so they travelled in safety. That safety is how it explains *ilaf*.
 
-          A journey with goods had to be safe. The Encyclopaedia of Islam says that the merchants had to make agreements with rulers and nomad chiefs along the way. Al-Razi explains that the Quraysh, as the people of the House, were not raided.
+          A caravan's journey had to be safe. The Encyclopaedia of Islam says that the merchants had to make agreements with rulers and nomad chiefs along the way.
       - type: figure
         asset: ih-u3-two-journeys
       - type: example
         title: A worked example
-        setup: "Where does this sentence come from: \"The summer caravan went to al-Sham\"?"
+        setup: "Where does this sentence come from: \"The summer journey was to al-Sham\"?"
         moves:
           - { label: Look in the surah, text: "It says summer, but not al-Sham." }
           - { label: Look further, text: "Al-Razi's commentary names al-Sham." }
-          - { label: Write it carefully, text: "\"Al-Razi says the summer caravan went to al-Sham.\"" }
+          - { label: Write it carefully, text: "\"Al-Razi says the summer journey was to al-Sham.\"" }
 
   - id: try
     title: Where does it come from?
@@ -79,7 +79,7 @@ steps:
           - { id: seasons, text: "There were journeys in winter and summer.", category: surah, feedback: "The verses name both seasons." }
           - { id: yemen, text: "The winter journey was to Yemen.", category: books, feedback: "No place is named in the four verses." }
           - { id: fed, text: "Their Lord fed them against hunger.", category: surah, feedback: "The last verse says this." }
-          - { id: goods, text: "Oil and grain came on the summer journey.", category: books, feedback: "The verses list no goods." }
+          - { id: goods, text: "The summer journey was to al-Sham.", category: books, feedback: "The verses name no place." }
           - { id: safe, text: "Their Lord made them safe from fear.", category: surah, feedback: "The last verse says this too." }
         hint: "Go back to the four verses and try to point to words for each sentence."
         after: "Both kinds of source are useful. Say which one you are using."
@@ -90,33 +90,33 @@ steps:
     blocks:
       - type: story
         text: |
-          A museum label beside a model camel says: "Surah 106 tells us that Quraysh carried frankincense to Syria every summer."
+          A museum label beside a model camel says: "Surah 106 tells us that Quraysh travelled to al-Sham every summer."
       - type: choice
         id: label
         evidence: independent
         prompt: Which new label is fair to both the surah and the other books?
         options:
-          - { id: split, text: "\"Surah 106 speaks of winter and summer journeys. Other books say what went where.\"", correct: true, feedback: "Yes. Each source is given only what it says." }
-          - { id: swap, text: "\"Surah 106 tells us that Quraysh brought frankincense from Yemen every winter.\"", feedback: "The goods, place and direction now match al-Razi, but the label still says the surah tells us them." }
-          - { id: none, text: "\"Nothing is known about where the Quraysh went or what they carried.\"", feedback: "The other books do say. The label only needs to credit them, not the surah." }
+          - { id: split, text: "\"Surah 106 speaks of winter and summer journeys. Al-Razi says where they went.\"", correct: true, feedback: "Yes. Each source is given only what it says." }
+          - { id: swap, text: "\"Surah 106 tells us that Quraysh travelled to Yemen every winter.\"", feedback: "The place and season now match al-Razi, but the label still says the surah tells us them." }
+          - { id: none, text: "\"Nothing is known about where the Quraysh went.\"", feedback: "The commentary does say. The label only needs to credit it, not the surah." }
         reason:
           prompt: What was the problem with the old label?
           options:
-            - { id: credit, text: "It gave the surah details that the verses do not contain.", correct: true, feedback: "Right. And al-Razi says frankincense was brought from Yemen on the winter journey." }
-            - { id: camel, text: "It named frankincense, which no record links with the caravans.", feedback: "Al-Razi does name frankincense, on the winter journey from Yemen." }
+            - { id: credit, text: "It gave the surah details that the verses do not contain.", correct: true, feedback: "Right. The surah names the seasons, and al-Razi names the places." }
+            - { id: camel, text: "It named al-Sham, which no record links with the journeys.", feedback: "Al-Razi does name al-Sham, for the summer journey." }
             - { id: season, text: "It mentioned summer, which the surah never mentions.", feedback: "The surah does mention summer. Look at the other details." }
         unsure: "Which words in the label can you find in the four verses?"
-        hint: "Test each part of the label: season, goods, place."
+        hint: "Test each part of the label: season, place and who says it."
         retry:
-          prompt: "Another one. A card says: \"Surah 106 says the caravans went to Abyssinia.\" What is the fair version?"
+          prompt: "Another one. A card says: \"Surah 106 says their Lord kept the Quraysh safe from raids on the road to Yemen.\" What is the fair version?"
           options:
-            - { id: books, text: "\"Al-Razi also names Abyssinia, across the sea. The surah names no place.\"", correct: true, feedback: "Yes. The detail is kept and credited to the right source." }
-            - { id: keep, text: "\"The surah says the caravans crossed the sea to Abyssinia.\"", feedback: "Adding the sea does not help. The surah still names no country." }
-            - { id: deny, text: "\"The surah says the caravans did not go to Abyssinia at all.\"", feedback: "Not naming a place is different from saying nobody went there." }
+            - { id: books, text: "\"Surah 106 speaks of safety from fear. Al-Razi links it with journeys to Yemen and al-Sham.\"", correct: true, feedback: "Yes. Each source is credited with what it says." }
+            - { id: keep, text: "\"The surah says the Quraysh were safe on the road to Yemen.\"", feedback: "The surah names no road and no country." }
+            - { id: deny, text: "\"The surah says nothing about safety.\"", feedback: "The last verse does speak of safety from fear." }
 
 recall:
-  - { id: ih-g06.u3.l10.r1, q: "What does Surah 106 say about the journeys?", a: "That the Quraysh had journeys in winter and summer. It names no place and no goods." }
-  - { id: ih-g06.u3.l10.r2, q: "According to al-Razi's commentary, where did the two caravans go?", a: "In winter to Yemen, and in summer to al-Sham. It also names Abyssinia, across the sea." }
+  - { id: ih-g06.u3.l10.r1, q: "What does Surah 106 say about the journeys?", a: "That the Quraysh had journeys in winter and summer. It names no place." }
+  - { id: ih-g06.u3.l10.r2, q: "According to al-Razi's commentary, where did the two journeys go?", a: "In winter to Yemen, and in summer to al-Sham." }
 
 explore:
   - title: Who began the journeys?
@@ -128,4 +128,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Draw three boxes in a column: "al-Sham" at the top, "Makkah" in the middle and "Yemen" at the bottom. Draw an arrow from Makkah to each end. Label one "summer" and one "winter" and write two goods beside each. Under the drawing write: "A diagram, not a map. The seasons are in Surah 106. The places and goods are from other books."
+    Draw three boxes in a column: "al-Sham" at the top, "Makkah" in the middle and "Yemen" at the bottom. Draw an arrow from Makkah to each end. Label the arrow to al-Sham "summer" and the arrow to Yemen "winter". Under the drawing write: "A diagram, not a map. The seasons are in Surah 106. The places are from al-Razi's commentary."
