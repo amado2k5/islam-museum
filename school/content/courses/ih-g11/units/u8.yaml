@@ -32,11 +32,11 @@ investigation:
     minutes: 8
     blocks:
     - type: text
-      text: 'Pair one: the convention of Algiers, 1830, and Tocqueville''s report, 1847. Pair two: the 1858 Proclamation and Naoroji, 1901. The sources'' words are below.'
+      text: 'Pair one: the convention of Algiers, 1830, and Tocqueville''s report, 1847. Pair two: the 1858 Proclamation and Naoroji, 1896. The sources'' words are below.'
     - type: text
-      text: '1830, school''s translation: "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed." Tocqueville, a supporter of French rule, reports in 1847 that the French took the revenues of charitable and teaching foundations and let schools fall in Algeria.'
+      text: '1830, school''s translation: "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed." Tocqueville, a supporter of French rule, reports in 1847 that the French took over the revenues of charitable and teaching foundations, partly diverting them, and let schools fall in Algeria.'
     - type: text
-      text: '1858: none should be "molested or disquieted, by reason of their religious faith or observances", all alike enjoy "the equal and impartial protection of the law", and, so far as may be, qualified subjects of any race or creed be admitted to offices. Naoroji, 1901: "every solemn pledge given for equality of British citizenship" was being "flagrantly broken".'
+      text: '1858: none should be "molested or disquieted, by reason of their religious faith or observances", all alike enjoy "the equal and impartial protection of the law", and, so far as may be, qualified subjects of any race or creed be admitted to offices. Naoroji, 1896: "every solemn pledge given for equality of British citizenship" was being "flagrantly broken".'
     - type: more
       title: The first pair
       source: w:capitulation-algiers-1830
@@ -77,7 +77,7 @@ investigation:
     - type: teachback
       id: lay-out
       prompt: 'On paper, make three columns for your pair: claim, evidence, silence. Fill at least two rows.'
-      model: 'Row: property. Claim in 1830: property would not be harmed. Claim in 1847: revenues of foundations were taken. Evidence shown here: the report itself. Silence: what happened to other property in the city.'
+      model: 'Pair one. Property: 1830 says it shall not be harmed; 1847 says foundation revenues were taken over. Evidence: one writer''s report, not checked against city records. Silence: other property. Schools: not named in 1830; 1847 says they were let fall. Silence: which schools. Pair two. Offices: 1858 says admission so far as may be, for the qualified; 1896 says equality pledges were broken. Evidence: his letter and reasons. Silence: who was appointed. Faith: 1858 protects all alike; the 1896 words do not speak of it.'
       criteria:
       - Each row names the matter.
       - Claims are retold without adding.
@@ -89,7 +89,7 @@ investigation:
     - type: teachback
       id: conclude
       prompt: Write one limited conclusion, then check it and change one thing.
-      model: Tocqueville, a supporter of French rule, reported in 1847 that revenues of charitable and teaching foundations in Algeria had been taken, which suggests they were not left alone; it cannot show that every clause of 1830 was broken in the city of Algiers.
+      model: Tocqueville, a supporter of French rule, reported in 1847 that revenues of charitable and teaching foundations in Algeria had been taken over, which suggests they were not left alone; it cannot show that every clause of 1830 was broken in the city of Algiers.
       criteria:
       - It names writer, date and place.
       - It says only what the sources carry.
@@ -122,9 +122,9 @@ checks:
         feedback: The Dey belongs to the 1830 convention.
       - id: nao
         text: Dadabhai Naoroji.
-        feedback: Naoroji wrote about India in 1901.
+        feedback: Naoroji wrote about India in 1896.
       unsure: Think of the report about Algerian affairs.
-      hint: Which writer reported to a parliamentary commission?
+      hint: Which writer presented a parliamentary commission's report?
     - id: ih-g11.u8.ca.2
       goal: ih-g11.u8.o2
       kind: meaning
@@ -298,20 +298,20 @@ checks:
       kind: apply
       rationale: 'Transfer: one account and a promise, with a limit on place and time.'
       type: choice
-      prompt: A made-up 1920 promise covers a whole province. A 1935 account reports one town's school closed. Which conclusion fits?
+      prompt: 'Tocqueville supported French rule, yet reported harm done in Algeria. How should a historian weigh this?'
       options:
       - id: town
-        text: The account reports a closed school in one town by 1935; it does not show what happened elsewhere.
+        text: His position makes the admission worth noticing, but his claims still need checking against other records, and they concern Algeria, not only Algiers.
         correct: true
-        feedback: Yes. It holds to the place and date.
+        feedback: Yes. It uses his position as a reason for attention, not as proof.
       - id: prov
-        text: Every school in the province was closed.
-        feedback: One town is not the province.
+        text: It must be accurate, because a supporter of French rule had no reason to report anything that did not happen.
+        feedback: A writer may have reasons of his own, such as arguing for a change of method. Position is not proof.
       - id: 'false'
-        text: The promise was never made.
-        feedback: The account does not say that.
-      unsure: How far does the account reach?
-      hint: Compare the size of the promise with the size of the report.
+        text: It should be set aside, because a report written to persuade a commission cannot be used as evidence.
+        feedback: A persuasive report is still a source. Use it with care.
+      unsure: Does a writer's position settle whether he is right?
+      hint: Ask what his position adds and what it cannot do.
 updated: '2026-12-16'
 review:
   status: draft

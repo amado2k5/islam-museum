@@ -43,13 +43,17 @@ steps:
         text: |
           Choose an *item*, then ask what each text says. Watch for *silence*.
 
-          Property: the convention says inhabitants' property shall not be harmed. Tocqueville says the French took the revenues of pious foundations. These meet, though neither text settles whether a foundation's revenues count as inhabitants' property under the clause.
+          Liberty: the convention says inhabitants' liberty shall not be harmed. The lines used here from the report do not speak of it.
+
+      - type: text
+        text: |
+          Property: the convention says inhabitants' property shall not be harmed. Tocqueville says the French took over the revenues of pious foundations. These meet, though neither text settles whether a foundation's revenues count as inhabitants' property under the clause.
 
           Religion: the convention says Muslim practice shall remain free. Tocqueville writes of pious foundations and seminaries. The lines used here do not say whether worship was stopped.
 
           Schools: the clause does not name them. The report does.
 
-          Trade and industry: the clause names them. The lines used here say nothing about them.
+          Trade and industry: the clause names them. The lines used here say nothing about them either.
 
           A table helps you see that one promise has several parts and that evidence may reach only some of them.
       - type: gloss
@@ -101,6 +105,7 @@ steps:
           - { id: rep, label: "Only the report names it" }
         items:
           - { id: i1, text: "Property and revenues.", category: both, feedback: "The clause names property; the report speaks of foundations' revenues." }
+          - { id: i5, text: "The liberty of inhabitants.", category: conv, feedback: "The clause names it. The report lines used here do not speak of it." }
           - { id: i2, text: "Trade and industry.", category: conv, feedback: "The clause names them. The lines used here from the report do not." }
           - { id: i3, text: "Schools.", category: rep, feedback: "The report speaks of schools. The quoted clause does not name them." }
           - { id: i4, text: "Religion, in the form of religious institutions and practice.", category: both, feedback: "Both touch religion, but in different ways: free practice, and foundations and seminaries." }
@@ -131,10 +136,10 @@ steps:
             - { id: safe, text: "The boats were left alone, since the letter would have said if not.", feedback: "A letter need not mention everything. Its silence does not show safety." }
 
 recall:
-  - { id: ih-g11.u2.l7.r1, q: "Which promised things do the lines used from the report not mention?", a: "Trade and industry. They also do not say whether worship was stopped." }
+  - { id: ih-g11.u2.l7.r1, q: "Which promised things do the lines used from the report not mention?", a: "Liberty, trade and industry. They also do not say whether worship was stopped." }
   - { id: ih-g11.u2.l7.r2, q: "Why compare item by item?", a: "Because a claim about one promised thing does not show what happened to another." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a table with the rows religion, property, schools, trade and industry, and the columns "Clause 1830" and "Report 1847". Write "silent in what I read" wherever that is the case. Circle the rows where the two texts meet.
+    Draw a table with the rows liberty, religion, property, schools, and trade and industry, and the columns "Clause 1830" and "Report 1847". Write "silent in what I read" wherever that is the case. Circle the rows where the two texts meet.

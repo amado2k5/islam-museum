@@ -53,7 +53,7 @@ steps:
           > "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
       - type: text
         text: |
-          In 1847 (about 1263 AH, converted), Tocqueville, a supporter of French rule, reported that the French had taken the revenues of charitable and teaching foundations and let schools fall. His report covers Algeria. The city of Constantine came under French rule in 1837, so the report speaks of places beyond Algiers. It does not show that each clause of 1830 was broken in Algiers.
+          In 1847 (about 1263 AH, converted), Tocqueville, a supporter of French rule, reported that the French had taken over the revenues of charitable and teaching foundations, partly diverting them, and let schools fall. His report covers Algeria. The city of Constantine came under French rule in 1837, so the report speaks of places beyond Algiers. It does not show that each clause of 1830 was broken in Algiers.
       - type: text
         text: |
           Words that stretch a claim include all, always, never, everywhere and proves. Words that show its reach include reports, suggests, in this place, by this year and does not show. A limited conclusion is not a weak one: it says exactly what the reader can check. It also leaves room for new evidence, such as a second writer or a record from the city itself, to change the picture.
@@ -66,15 +66,15 @@ steps:
         title: The account
         source: "w:tocqueville-rapport-1847"
         text: |
-          Only the first part of the report was read, online. The report is one writer's account to a parliamentary commission.
+          Only the first part of the report was read, online. The report is one writer's account, presented for a commission to the Chamber of Deputies.
       - type: example
         title: A worked revision
         setup: "Start with: the promise was broken."
         moves:
-          - { label: Which clause, text: "Property of foundations." }
-          - { label: Whose account, text: "Tocqueville reports that revenues were taken." }
+          - { label: Which words, text: "The protection of inhabitants' property. Whether it covered foundation revenues needs more evidence." }
+          - { label: Whose account, text: "Tocqueville reports that revenues were taken over." }
           - { label: Where and when, text: "Algeria, as of 1847, not only Algiers." }
-          - { label: Result, text: "His report suggests the foundations were not left alone, but it cannot show that every clause was broken in the city." }
+          - { label: Result, text: "His report suggests the foundations were not left alone, which may bear on the property words, but cannot show that every clause was broken in the city." }
 
   - id: try
     title: Which conclusion fits
@@ -85,7 +85,7 @@ steps:
         evidence: guided
         prompt: Which conclusion goes only as far as the two sources?
         options:
-          - { id: fit, text: "Tocqueville's 1847 report suggests charitable foundations in Algeria lost revenues, which sits uneasily with the 1830 promise; it does not settle what happened to every clause in Algiers.", correct: true, feedback: "Yes. It names the writer, the matter, the place and the gap." }
+          - { id: fit, text: "Tocqueville's 1847 report suggests charitable foundations in Algeria lost revenues, which may bear on the 1830 words about property; it does not settle what happened to every clause in Algiers.", correct: true, feedback: "Yes. It names the writer, the matter, the place and the gap." }
           - { id: all, text: "Every clause of the 1830 convention was broken in the city of Algiers, as Tocqueville proves.", feedback: "The report covers Algeria and, as we have it, speaks of foundations and schools. It does not show that." }
           - { id: none, text: "Nothing can be said, because Tocqueville supported French rule.", feedback: "A writer's position matters, but it does not erase what he reports." }
         unsure: "Check each option against place, clause and writer."
@@ -97,13 +97,13 @@ steps:
     blocks:
       - type: story
         text: |
-          A made-up agreement of 1900 promises that a harbour will charge no fees to fishers. A made-up inspector in 1915 writes that fees were charged at the north pier.
+          A made-up agreement of 1900 promises that a harbour will charge no fees to fishers. A made-up inspector in 1915 writes that fishers were charged fees at the north pier.
       - type: choice
         id: new
         evidence: independent
         prompt: Which conclusion is limited well?
         options:
-          - { id: pier, text: "The inspector reports fees at the north pier by 1915, which conflicts with the promise there; it says nothing about other piers or earlier years.", correct: true, feedback: "Yes. It keeps the place and date, and names what is unknown." }
+          - { id: pier, text: "The inspector reports fees charged to fishers at the north pier by 1915, which conflicts with the promise there; it says nothing about other piers or earlier years.", correct: true, feedback: "Yes. It keeps the place and date, and names what is unknown." }
           - { id: whole, text: "The harbour charged every fisher fees from 1900.", feedback: "The note is about one pier and a later year." }
           - { id: ok, text: "The promise was kept, because most piers are not mentioned.", feedback: "Silence about other piers is not evidence that the promise was kept." }
         unsure: "Which pier, which year, which writer?"

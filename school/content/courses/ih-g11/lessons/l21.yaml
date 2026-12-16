@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Nana Asma'u (1793 to 1864, about 1207 to 1281 AH, converted) was a scholar, poet and teacher in West Africa, in the Sokoto Caliphate. She wrote more than sixty works in Arabic, Fula, Hausa and Tamacheq. Writing in local languages took her learning to people who did not read Arabic, including women in the countryside.
+          Nana Asma'u (born 1793, died 1864 or 1865; about 1207 to 1281 or 1282 AH, converted) was a scholar, poet and teacher in West Africa, in the Sokoto Caliphate. The museum record says she wrote more than sixty works, in Arabic, Fula, Hausa and Tamacheq. The school has not checked that against a list of her surviving works, above all for Tamacheq. Writing in local languages took her learning to people who did not read Arabic, including women in the countryside.
       - type: text
         text: |
           From about 1830 (about 1246 AH, converted) she built the 'Yan Taru, a *network* of women teachers called jajis. They travelled and taught women in their homes, using her poems and *memory verses*. She gave each a special hat and a red turban as signs of the role.
@@ -62,7 +62,7 @@ steps:
         term: mnemonic
       - type: more
         title: What the museum records say
-        text: "These facts come from the Islam Museum record on Nana Asma'u, told in the school's words. One scholar's book title gives her years as 1793 to 1865."
+        text: "Museum record person/nana-asmau draws on the English and Arabic Wikipedia articles, Wikidata and Mack and Boyd, One Woman's Jihad (2000). The school did not open that book. Jean Boyd's 1989 book title gives her years as 1793 to 1865."
         source: w:museum-records
       - type: example
         title: A worked example
@@ -104,9 +104,9 @@ steps:
         prompt: What can be said about how far the cook's rhymes reached?
         options:
           - id: unknown
-            text: "Further than the cook's own visits, but we are not told how many families."
+            text: "The rhymes reached families through the neighbours, but the story does not say how many."
             correct: true
-            feedback: "Yes. The plan widens reach, and the number stays unknown."
+            feedback: "Yes. The teaching is passed on, and the number stays unknown."
           - id: ten
             text: "To exactly ten families, one for each neighbour."
             feedback: "Ten is the number of neighbours, not of families. Each may visit more, or none."

@@ -59,7 +59,7 @@ steps:
         title: Where these facts come from
         source: "w:museum-records"
         text: |
-          The museum's record of Mohammed V, a draft built on encyclopedia articles, says he played an important part in restoring independence. That is the record's judgement. No historian has checked this lesson.
+          The museum's record person/mohammed-v-of-morocco, built on English, Arabic and Urdu Wikipedia articles, says he played an important part in restoring independence. That is the record's judgement. No historian has checked this lesson.
       - type: example
         title: A worked example
         setup: "Turn the story into a short chronology with one limit."
@@ -92,7 +92,7 @@ steps:
         evidence: guided
         prompt: What can this chronology support about the return?
         options:
-          - { id: before, text: "It came before the independence talks and the new title.", correct: true, feedback: "Yes. That is what the order of dates shows." }
+          - { id: before, text: "It came before the 1956 independence agreements and the title of king in 1957.", correct: true, feedback: "Yes. That is what the order of dates shows." }
           - { id: everyone, text: "It made every person in Morocco pleased.", feedback: "The record shows nothing about every person's view." }
           - { id: only, text: "It was the single cause of independence.", feedback: "Coming first is not the same as being the only cause." }
         unsure: "Which option is about order only?"

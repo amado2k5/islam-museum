@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: mission, term: student mission, plain: "a group sent abroad to study" }
   - { id: translation, term: translation, plain: "putting writing from one language into another" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:tdv-tahtawi"]
 
 steps:
   - id: open
@@ -48,14 +48,19 @@ steps:
         term: translation
       - type: text
         text: |
-          Back in Egypt, he led work in *translation*. He directed a translation school, which he renamed the School of Languages in 1835 (about 1251 AH, converted). He also worked on the newspaper al-Waqa'i' al-Misriyya. He died in Cairo in 1873 (about 1290 AH, converted).
+          Back in Egypt, he led work in *translation*. He directed a translation school, which he renamed the School of Languages in 1835 (about 1251 AH, converted). He also worked on the newspaper al-Waqa'i' al-Misriyya, and was put in charge of it from 1841 (about 1257 AH, converted). He died in Cairo in 1873 (about 1290 AH, converted).
 
-          Records differ about that newspaper. One reference work says he founded it. Another says it was issued in 1828 (about 1243 AH, converted) under Muhammad Ali Pasha, and that al-Tahtawi later made it all Arabic. A careful reader says the records differ and does not pick by guessing.
+          Records differ about who began it. A biographical dictionary says he founded it. Other works say Muhammad Ali Pasha began it in 1828 (about 1243 AH, converted) with Hasan al-Attar as its first editor, before al-Tahtawi ran it. The later, editing work is better supported, so a careful reader does not call him its founder without saying who says so.
       - type: more
         title: Where these facts come from
         text: |
-          The museum's records on al-Tahtawi cite an Arabic biographical dictionary by al-Zirikli, and the Turkish TDV Encyclopaedia of Islam. No historian has checked these records for this course.
+          Museum records person/rifaa-al-tahtawi (citing al-Zirikli's dictionary al-A'lam and the Turkish TDV Encyclopaedia of Islam), person/hasan-al-attar (Encyclopaedia of Islam, vol. 1, p. 804) and job/sahafi (TDV article on the press). The school also read the TDV article on al-Tahtawi, not al-Zirikli or the Encyclopaedia of Islam. No historian has checked them.
         source: "w:museum-records"
+      - type: more
+        title: The article read
+        text: |
+          The TDV article on al-Tahtawi says he was put in charge of the newspaper from 1841, and that Hasan al-Attar had been its first editor.
+        source: "w:tdv-tahtawi"
       - type: text
         text: |
           Travel alone changed nothing for readers at home. What could reach them was what he brought back and wrote down in their language. The facts above come from records, so we can follow the steps, but they do not tell us what he felt or what every reader made of his work.
@@ -65,7 +70,7 @@ steps:
         moves:
           - { label: What agrees, text: "He is linked with al-Waqa'i' al-Misriyya." }
           - { label: What differs, text: "Who started it, and what his part was." }
-          - { label: Careful sentence, text: "Al-Tahtawi worked on al-Waqa'i'; records differ on whether he founded it." }
+          - { label: Careful sentence, text: "Al-Tahtawi later ran al-Waqa'i'; one dictionary says he founded it, other works say it began under Muhammad Ali Pasha." }
 
   - id: try
     title: Put the steps in order
@@ -110,8 +115,8 @@ steps:
             - { id: drop, text: "There was no school, because the dates clash.", feedback: "A clash about her part does not remove the school." }
 
 recall:
-  - { id: ih-g11.u4.l13.r1, q: "What did al-Tahtawi do in France and after his return?", a: "He went as imam of a student mission from 1826 to 1831, learned French, then led translation work and worked on a newspaper." }
-  - { id: ih-g11.u4.l13.r2, q: "Where do records differ about al-Waqa'i'?", a: "On whether al-Tahtawi founded it, or whether it began under Muhammad Ali Pasha in 1828 and he later made it all Arabic." }
+  - { id: ih-g11.u4.l13.r1, q: "What did al-Tahtawi do in France and after his return?", a: "He went as imam of a student mission from 1826 to 1831, learned French, then led translation work and later ran a newspaper." }
+  - { id: ih-g11.u4.l13.r2, q: "Where do records differ about al-Waqa'i'?", a: "On who began it: one dictionary says al-Tahtawi; other works say Muhammad Ali Pasha in 1828, and that al-Tahtawi ran it later." }
 
 paper:
   title: Without a screen

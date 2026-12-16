@@ -9,7 +9,7 @@ lessons: [ih-g11.u4.l13, ih-g11.u4.l14, ih-g11.u4.l15, ih-g11.u4.l16]
 likely_error: "Telling one story of progress for all."
 repair: "Name each person, place and aim. Say what each one did and what the records do not show about the results."
 summary_points:
-  - "Al-Tahtawi went to France with a student mission, returned to lead translation work and worked on a newspaper; records differ on whether he founded it."
+  - "Al-Tahtawi went to France with a student mission, returned to lead translation work and later ran a newspaper; other works say it was begun by Muhammad Ali Pasha, not by him."
   - "Khayr al-Din argued in a book for constitutional government and modern education, and founded the Sadiqi College in 1875."
   - "Gasprinsky used a new method of teaching reading and the newspaper Terciman; subscribers do not show how many learned."
   - "Reform covered different aims and means, so name them before comparing."
@@ -219,26 +219,26 @@ checks:
         type: sort
         prompt: "Sort these made-up projects by means."
         categories:
-          - { id: write, label: "Through writing" }
-          - { id: teach, label: "Through a place of teaching" }
-          - { id: print, label: "Through a regular paper" }
+          - { id: write, label: "Through a book or handbook" }
+          - { id: teach, label: "Through a teaching institution" }
+          - { id: print, label: "Through a periodical" }
         items:
           - { id: q1, text: "A book arguing that town rules should change.", category: write, feedback: "A book is written work." }
           - { id: q2, text: "An evening school in a market hall.", category: teach, feedback: "It is a place where people are taught." }
-          - { id: q3, text: "A weekly sheet sent to homes.", category: print, feedback: "It comes out again and again as a paper." }
+          - { id: q3, text: "A weekly sheet sent to homes.", category: print, feedback: "It comes out again and again, so it is a periodical." }
           - { id: q4, text: "A translated handbook on farming.", category: write, feedback: "The work here is written translation." }
         hint: "Ask how each reaches people."
       - id: ih-g11.u4.cb.5
         goal: transfer
         kind: apply
-        rationale: "Aimed at the likely error of one story of progress, in a new setting."
+        rationale: "Aimed at the likely error of one story of progress, using the unit's own cases."
         type: choice
-        prompt: "A made-up museum timeline has four projects and the title \"One road forward\". What is the fairest fix?"
+        prompt: "Al-Tahtawi led a school of languages (1835), Khayr al-Din founded a college (1875) and Gasprinsky began a newspaper (1883). A writer concludes that all three pursued one programme of reform. Which reply is strongest?"
         options:
-          - { id: retitle, text: "Retitle it to name the projects and say their aims differed or are not all known.", correct: true, feedback: "Yes. The title should not claim more than the cards show." }
-          - { id: keep, text: "Keep the title, since a timeline shows one direction.", feedback: "Time moves one way, but that does not make aims alike." }
-          - { id: remove, text: "Remove the timeline because people differ.", feedback: "A timeline can still help if the title is honest." }
-        unsure: "Does a line of dates say where each project was heading?"
-        hint: "Ask what the title adds beyond the cards."
+          - { id: means, text: "All three are linked with learning, but the records give different means and aims. One programme would need evidence that they shared it.", correct: true, feedback: "Yes. It grants what is shared and says what the stronger claim still needs." }
+          - { id: schools, text: "The claim holds, because each of them opened or led an institution that spread new knowledge to others.", feedback: "Similar kinds of work do not show one shared programme. A newspaper is also not a school." }
+          - { id: apart, text: "The claim fails, because people in different countries and decades cannot have held any aim in common.", feedback: "Distance in time and place does not rule out a shared aim. It means evidence is needed." }
+        unsure: "Which reply says what evidence would be needed?"
+        hint: "Separate what is shared from what is claimed to be shared."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

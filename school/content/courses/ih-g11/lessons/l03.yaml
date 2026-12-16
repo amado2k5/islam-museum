@@ -12,7 +12,7 @@ band: "9-12"
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: colonial, term: colonial rule, plain: "rule over a land and its people by a government from somewhere else" }
+  - { id: colonial, term: colonial rule, plain: "control of a land by a government based somewhere else, in which the people of the land have less power than it does" }
   - { id: judgement, term: judgement, plain: "a view that something was good, bad, fair or unfair" }
 sources: ["w:museum-records"]
 
@@ -41,7 +41,7 @@ steps:
     blocks:
       - type: text
         text: |
-          In this course, *colonial rule* means rule over a land and its people by a government from somewhere else. The definition says who holds power. It does not by itself say what was good or bad. That is a *judgement*, and in this course a judgement is given with the name of the person who makes it.
+          In this course, *colonial rule* means that a government based somewhere else takes control of a land, and the people of that land have less power than it does. Sharing a ruler with another land is not enough. The definition says who holds power. It does not by itself say what was good or bad. That is a *judgement*, and in this course a judgement is given with the name of the person who makes it.
 
       - type: text
         text: |
@@ -112,7 +112,7 @@ steps:
             - { id: notax, text: "No tax can be shown, because a poet is the one who wrote about it.", feedback: "The record says a tax was collected. The poet only adds a view about it." }
 
 recall:
-  - { id: ih-g11.u1.l3.r1, q: "What does colonial rule mean in this course?", a: "Rule over a land and its people by a government from somewhere else." }
+  - { id: ih-g11.u1.l3.r1, q: "What does colonial rule mean in this course?", a: "Control of a land by a government based somewhere else, in which the people of the land have less power than it does." }
   - { id: ih-g11.u1.l3.r2, q: "Give an example with a place and a date.", a: "France took Algiers in 1830, about 1246 AH, converted." }
 
 paper:

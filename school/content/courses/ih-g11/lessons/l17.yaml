@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: periodical, term: periodical, plain: "a journal or magazine that comes out again and again" }
   - { id: converted, term: converted date, plain: "a year worked out from one calendar into another, so it can be a year out" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:amu-history"]
 
 steps:
   - id: open
@@ -53,7 +53,7 @@ steps:
           In 1864 (about 1281 AH, converted) he founded a Scientific Society to translate Western knowledge into Urdu. He also published a *periodical* called Tahdhib al-Akhlaq.
       - type: text
         text: |
-          At Aligarh, in northern India, he set up the Muhammadan Anglo-Oriental College. One museum record dates it to 1875 (about 1292 AH, converted). Another says a high school opened in 1875 and became a college in 1878 (about 1295 AH, converted). So this course says: in the 1870s. The college became a university in 1920 (about 1338 AH, converted). In 1886 (about 1303 AH, converted) he also founded an educational conference.
+          At Aligarh, in northern India, he set up the Muhammadan Anglo-Oriental College. A high school opened in 1875 (about 1292 AH, converted). The university's own history says he founded the college on 7 January 1877 (about 1293 AH, converted), while a museum record dates the college to 1878 (about 1295 AH, converted). So this course says: in the 1870s. The college became a university in 1920 (about 1338 AH, converted). In 1886 (about 1303 AH, converted) he also founded an educational conference.
       - type: text
         text: "When you read two years like these, do not choose by habit. Ask what each year belongs to: an idea, a collection of money, an opening or a new rank. Then write which you mean. If you cannot tell, say that the records differ. A reader can then check for themselves, and nobody is misled by a confident single number. The same care applies to any project that grows in stages."
       - type: gloss
@@ -62,15 +62,19 @@ steps:
         term: converted
       - type: more
         title: What the museum records say
-        text: "These facts come from Islam Museum records on Sir Sayyid Ahmad Khan and on Aligarh, told in the school's words. The records disagree about one year for the college, and this lesson shows that."
+        text: "These facts come from Islam Museum records person/sir-sayyid-ahmad-khan and place/aligarh, which cite the Encyclopaedia of Islam (vol. 1, pp. 309-310 and 425-426). The school did not open that work."
         source: w:museum-records
+      - type: more
+        title: The university's own history
+        text: "Aligarh Muslim University's history page gives 7 January 1877 as the day the college was founded."
+        source: w:amu-history
       - type: example
         title: A worked example
         setup: "Turn \"He built a college in 1875\" into a sentence that is honest about the records."
         moves:
           - { label: What, text: "The Muhammadan Anglo-Oriental College at Aligarh." }
-          - { label: When, text: "In the 1870s. One record gives 1875, another 1878 for the college." }
-          - { label: Why two, text: "The second record puts a high school in 1875 and the college in 1878." }
+          - { label: When, text: "In the 1870s. The university's history gives 1877, a museum record 1878; a school opened in 1875." }
+          - { label: Why two, text: "A school and a college are different stages, and records mark them differently." }
           - { label: Limit, text: "Neither year says who studied there." }
 
   - id: try
@@ -125,10 +129,10 @@ steps:
             - { id: one, text: "The library began in 1913, when it had a proper building.", feedback: "That drops note A and changes what began." }
 
 recall:
-  - { id: ih-g11.u5.l17.r1, q: "What did Sir Sayyid Ahmad Khan set up at Aligarh, and in which decade?", a: "The Muhammadan Anglo-Oriental College, in the 1870s. One record gives 1875 and another 1878." }
+  - { id: ih-g11.u5.l17.r1, q: "What did Sir Sayyid Ahmad Khan set up at Aligarh, and in which decade?", a: "The Muhammadan Anglo-Oriental College, in the 1870s. A school opened in 1875; sources give 1877 or 1878 for the college." }
   - { id: ih-g11.u5.l17.r2, q: "What should you do when two records give different years?", a: "Find out what event each year belongs to, and say openly that they differ." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a line and mark 1864, 1875, 1878, 1886 and 1920. Write one project next to each. Put a circle round the two years that belong to the college question, and write one sentence that explains them. Add the word "converted" next to any AH year you write.
+    Draw a line and mark 1864, 1875, 1877, 1878, 1886 and 1920. Write one project next to each. Put a circle round the three years that belong to the college question, and write one sentence that explains them. Add the word "converted" next to any AH year you write.

@@ -42,17 +42,19 @@ steps:
     blocks:
       - type: text
         text: |
-          Alexis de Tocqueville was a French writer. He supported French rule. In 1847 (about 1263 AH, converted) he reported to a commission of the French parliament. That is his *position*.
+          Alexis de Tocqueville was a French writer. He was a deputy who supported continued French rule in Algeria. In 1847 (about 1263 AH, converted) he presented a report to the Chamber of Deputies on behalf of a parliamentary commission. That is his *position*.
 
       - type: text
         text: |
           Knowing his position helps you read him. A writer who supports French rule and still reports harm is not simply attacking the side he belongs to. It is still his own account, and his claims need checking like any others.
 
-          His report makes these *claims*. Algerian Muslim society had *pious foundations* that paid for charity and teaching. The French took the revenues of these foundations. They let schools fall and dispersed seminaries, which are places of higher religious study.
+          His report makes these *claims*. Algerian Muslim society had *pious foundations* that paid for charity and teaching. The French took over the revenues of these foundations, turning them partly from their old uses. They reduced charitable establishments, let schools fall and dispersed seminaries, which are places of higher religious study.
 
           Then comes a judgement. In the school's translation from French: "we have made Muslim society much more wretched, more disordered, more ignorant and more barbarous than it was before it knew us."
 
-          He also calls the earlier civilisation backward. That is his view, not this course's.
+      - type: text
+        text: |
+          He also says that this earlier society was not uncivilised, but that its civilisation was backward and imperfect. Both halves are his view, not this course's.
 
           When you pass on what he says, keep his name with it. Then a reader knows whose words they are and can weigh them.
       - type: gloss
@@ -72,7 +74,7 @@ steps:
         title: What was read
         source: "w:tocqueville-rapport-1847"
         text: |
-          The course read the first part of the report in an online copy of the collected works. The printed volume was not seen.
+          The judgement in French: « nous avons rendu la société musulmane beaucoup plus misérable, plus désordonnée, plus ignorante et plus barbare qu'elle n'était avant de nous connaître. » The course read the first part of the report in an online copy of the collected works. The printed volume was not seen.
 
   - id: try
     title: Claim or addition
@@ -86,7 +88,7 @@ steps:
           - { id: his, label: "He reports this" }
           - { id: not, label: "Added by someone else" }
         items:
-          - { id: i1, text: "The French took the revenues of pious foundations.", category: his, feedback: "This is one of his claims." }
+          - { id: i1, text: "The French took over the revenues of pious foundations.", category: his, feedback: "This is one of his claims." }
           - { id: i2, text: "Seminaries were dispersed.", category: his, feedback: "He says this along with the fall of schools." }
           - { id: i3, text: "Every Algerian child stopped learning to read.", category: not, feedback: "He says schools were let fall. He does not say this about every child." }
           - { id: i4, text: "French rule should therefore end.", category: not, feedback: "He supported French rule. This conclusion is not his." }
@@ -117,8 +119,8 @@ steps:
             - { id: foe, text: "An opponent of the road reports that one village became harder to reach.", feedback: "The writer is described as a supporter. Criticising one result does not change that." }
 
 recall:
-  - { id: ih-g11.u2.l6.r1, q: "Who was Tocqueville and what was he doing in 1847?", a: "A French writer who supported French rule, reporting to a parliamentary commission." }
-  - { id: ih-g11.u2.l6.r2, q: "What did he report about pious foundations and schools?", a: "That the French took the foundations' revenues, let schools fall and dispersed seminaries." }
+  - { id: ih-g11.u2.l6.r1, q: "Who was Tocqueville and what was he doing in 1847?", a: "A French deputy who supported French rule, presenting a commission's report to the Chamber of Deputies." }
+  - { id: ih-g11.u2.l6.r2, q: "What did he report about pious foundations and schools?", a: "That the French took over the foundations' revenues, partly turning them from their old uses, reduced charitable establishments, let schools fall and dispersed seminaries." }
 
 paper:
   title: Without a screen

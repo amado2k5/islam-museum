@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: proclamation, term: proclamation, plain: "a public announcement made in the name of a ruler or government" }
   - { id: clause, term: clause, plain: "one part of a document that makes its own point" }
-sources: ["w:proclamation-1858"]
+sources: ["w:proclamation-1858", "w:museum-records"]
 
 steps:
   - id: open
@@ -41,7 +41,9 @@ steps:
     blocks:
       - type: text
         text: |
-          On 1 November 1858 (about 1275 AH, converted), the British Crown issued a *proclamation* to the princes, chiefs and people of India.
+          Until 1858 the East India Company, a British trading company, governed large parts of India. In 1857 there was a large uprising against that rule. In 1858 the British Parliament moved the government to the Crown.
+
+          On 1 November 1858 (about 1275 AH, converted), the Crown issued a *proclamation* to the princes, chiefs and people of India to announce this change.
       - type: gloss
         term: proclamation
       - type: gloss
@@ -56,6 +58,11 @@ steps:
         text: |
           The short quotations are from the Proclamation by the Queen in Council, 1 November 1858, as printed on English Wikisource. The two conditions on public posts are put in the school's own words.
         source: "w:proclamation-1858"
+      - type: more
+        title: The year of the uprising
+        text: |
+          The year 1857 is taken from the museum's records, such as event/sepoy-revolt-at-meerut-1857. The transfer of government from the Company is stated in the Proclamation itself.
+        source: "w:museum-records"
       - type: example
         title: A worked example
         setup: "A retelling: \"The Proclamation said the law would protect Hindus only.\""

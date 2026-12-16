@@ -42,9 +42,9 @@ steps:
     blocks:
       - type: text
         text: |
-          Dadabhai Naoroji lived from 1825 to 1917. In 1901 (about 1319 AH, converted) his book Poverty and Un-British Rule in India was published in London.
+          Dadabhai Naoroji (1825 to 1917) campaigned on India's costs. On 15 February 1896 (about 1313 AH, converted) he wrote a letter to Lord Welby for a commission examining Indian spending. In 1901 the letter was printed in his book Poverty and Un-British Rule in India.
 
-          On pages 362 and 363, writing about India's costs, he speaks of "every solemn pledge given for equality of British citizenship" being "flagrantly broken". "Solemn" means serious and formal. "Flagrantly" means openly and badly.
+          He argues that Indians pay for spending on which they have no vote, and are held back from higher posts. On pages 362 and 363 he concludes that "every solemn pledge given for equality of British citizenship" is "flagrantly broken". "Solemn" means serious and formal. "Flagrantly" means openly and badly.
       - type: gloss
         term: argument
       - type: gloss
@@ -53,11 +53,11 @@ steps:
         term: purpose
       - type: text
         text: |
-          This is his *argument*. His *position* is that of a writer who says pledges of equality were broken. His *purpose* is to make a case to readers. These words alone do not tell you how many cases he had in mind, or what each one was.
+          This is his *argument*. His *position* is that of an Indian speaking for Indians' claim to equal treatment. His *purpose* is to persuade the commission to share the costs more fairly. The closing words alone do not tell you how many cases he had in mind.
       - type: more
         title: Where these words come from
         text: |
-          Only the passage at pages 362 and 363 of the book was read for this course. The book is much longer, and this course does not summarise the rest of it.
+          Pages 361 to 363 of the book, part of the letter of 15 February 1896, were read for this course. The book is much longer, and this course does not summarise the rest of it.
         source: "w:naoroji-poverty-1901"
       - type: text
         text: |
@@ -66,7 +66,7 @@ steps:
         title: A worked example
         setup: "A sentence: \"Naoroji says the pledges were broken.\""
         moves:
-          - { label: Who speaks, text: "Naoroji, a writer in 1901." }
+          - { label: Who speaks, text: "Naoroji, writing to a commission in 1896." }
           - { label: What he claims, text: "Pledges of equality of British citizenship were flagrantly broken." }
           - { label: What it is, text: "A judgement that argues a case. It is not yet a tested finding." }
       - type: text
@@ -86,7 +86,7 @@ steps:
           - { id: not, label: "Not shown here" }
         items:
           - { id: i1, text: "Naoroji wrote that solemn pledges of equality were flagrantly broken.", category: shown, feedback: "These are his words as given." }
-          - { id: i2, text: "The book was published in 1901.", category: shown, feedback: "The date of publication is given." }
+          - { id: i2, text: "The letter was later printed in a book in 1901.", category: shown, feedback: "The date of printing is given. It is not the date of writing." }
           - { id: i3, text: "Every pledge ever made in India was broken.", category: not, feedback: "His words are his claim about pledges of equality. They are not a tested count of all pledges." }
           - { id: i4, text: "All people in India agreed with him.", category: not, feedback: "Nothing shown tells us what others thought." }
           - { id: i5, text: "He wrote these words while writing about India's costs.", category: shown, feedback: "The lesson says this is where the passage sits." }
@@ -117,7 +117,7 @@ steps:
             - { id: none, text: "The letter shows that nothing happened to any shop.", feedback: "Doubting a wide claim does not show the opposite." }
 
 recall:
-  - { id: ih-g11.u3.l10.r1, q: "What did Naoroji say about pledges of equality?", a: "In 1901 he wrote that every solemn pledge given for equality of British citizenship was flagrantly broken. This is his argument." }
+  - { id: ih-g11.u3.l10.r1, q: "What did Naoroji say about pledges of equality?", a: "In a letter of 1896, printed in his 1901 book, he wrote that every solemn pledge given for equality of British citizenship was flagrantly broken. This is his argument." }
   - { id: ih-g11.u3.l10.r2, q: "Why keep a writer's name with a judgement?", a: "It shows whose view it is, so that a reader can ask what evidence supports it." }
 
 paper:

@@ -4,13 +4,13 @@ slug: unit-3
 title: "India: the Proclamation and a critic"
 question: What does "equal protection" say, and who later judged it?
 intro: |
-  You read two clauses of a proclamation of 1858, then a sentence by a writer who judged British pledges in 1901. You separate what was promised, what one man argued, and what evidence you would still need.
+  You read two clauses of a proclamation of 1858, then a sentence by a writer who judged British pledges in 1896. You separate what was promised, what one man argued, and what evidence you would still need.
 lessons: [ih-g11.u3.l9, ih-g11.u3.l10, ih-g11.u3.l11, ih-g11.u3.l12]
 likely_error: "Treating a critic's sentence as a count of what happened."
 repair: "It is a judgement by a named writer. Ask which pledge, which people, when and where, and what could be counted."
 summary_points:
   - "The 1858 clauses speak of equal and impartial protection of the law and of admission to posts, so far as may be, for people qualified by education, ability and integrity."
-  - "Naoroji argued in 1901 that solemn pledges of equal British citizenship were flagrantly broken."
+  - "In a letter of 1896, printed in his 1901 book, Naoroji argued that solemn pledges of equal British citizenship were flagrantly broken."
   - "A promise does not show it was kept, and a criticism does not show it was broken in every case."
   - "Testing a claim means naming the pledge and looking for records that could support, weaken or narrow it."
 key_visual: ih-g11-u3-two-texts
@@ -23,7 +23,7 @@ investigation:
   id: ih-g11.u3.inv
   title: The claim-and-evidence table
   minutes: 30
-  brief: "Set a promise of 1858 beside a judgement of 1901. Build a table that keeps the claim as a claim and shows what could test it."
+  brief: "Set a promise of 1858 beside a judgement of 1896. Build a table that keeps the claim as a claim and shows what could test it."
   steps:
     - id: texts
       title: Read the two cards
@@ -34,7 +34,7 @@ investigation:
           prompt: Open each card and read it slowly.
           clues:
             - { id: promise, label: "Card A · 1858", reveal: "Subjects \"of whatever race or creed\" were to be admitted to offices, so far as may be, if qualified for their duties." }
-            - { id: judge, label: "Card B · 1901", reveal: "Naoroji wrote that \"every solemn pledge given for equality of British citizenship\" was \"flagrantly broken\"." }
+            - { id: judge, label: "Card B · 1896", reveal: "Naoroji wrote that \"every solemn pledge given for equality of British citizenship\" was \"flagrantly broken\"." }
         - type: sort
           id: kinds
           evidence: guided
@@ -81,18 +81,18 @@ investigation:
           id: table
           prompt: "Write your own table for the claim about posts: the claim, who said it, what would support it, what would weaken it, and one thing you do not know."
           model: |
-            Claim: Naoroji (1901) said pledges of equality were flagrantly broken. About posts, the pledge is the 1858 clause on posts, so far as may be, for the qualified. Support: rules or refusals that shut out qualified people for race or creed. Weaken: records of qualified people of different creeds appointed alike. Not known: what such records show.
+            Claim: Naoroji (1896) said pledges of equality were flagrantly broken. About posts, the pledge is the 1858 clause on posts, so far as may be, for the qualified. Support: rules or refusals that shut out qualified people for race or creed. Weaken: records of qualified people of different creeds appointed alike. Not known: what such records show.
           criteria:
             - "The claim is kept with its speaker and year."
-            - "Support and weakening evidence are both records, not opinions."
+            - "Support and weakening evidence can be checked, such as records or first-hand accounts; the claim is not counted as its own test."
             - "One honest gap is stated."
         - type: choice
           id: fair
           evidence: independent
           prompt: "A classmate adds a row: \"Proof: Naoroji said it.\" What should be done with that row?"
           options:
-            - { id: move, text: "Move it to the claim column. A writer's saying it does not prove it.", correct: true, feedback: "Yes. It shows who made the claim, not that it holds." }
-            - { id: keep, text: "Keep it, because he was writing in 1901 and knew.", feedback: "His view matters and can be tested, but it is not the test." }
+            - { id: move, text: "Move it to the claim column. A writer's saying it does not prove it.", correct: true, feedback: "Yes. His word is testimony, a kind of evidence, but one writer's saying so is not enough to prove it." }
+            - { id: keep, text: "Keep it, because he was writing in 1896 and knew.", feedback: "His view matters and can be tested, but it is not the test." }
             - { id: cut, text: "Delete every mention of him from the table.", feedback: "Keep him as the person who made the claim." }
           unsure: "Is the row evidence that tests the claim, or the claim itself?"
           hint: "Ask what would still be true if he had said nothing."

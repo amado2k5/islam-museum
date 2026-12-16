@@ -32,7 +32,7 @@ investigation:
     minutes: 8
     blocks:
     - type: text
-      text: 'Here are the five facts. Indonesia: independence proclaimed 1945 (in 1364 AH, converted), recognised by the Netherlands 1949 (about 1369). Libya: a king proclaimed 1951 (in 1371). Morocco: independence negotiated 1956 (about 1375). Nigeria: independence 1960 (in 1380). Algeria: independence 1962 (about 1382). Hijri years are converted.'
+      text: 'Here are the five facts. Indonesia: independence proclaimed 1945 (in 1364 AH, converted), recognised by the Netherlands 1949 (about 1369). Libya: independence proclaimed and a king named 1951 (in 1371). Morocco: independence negotiated 1956 (about 1375). Nigeria: independence 1960 (in 1380). Algeria: independence 1962 (about 1382). Hijri years are converted.'
     - type: more
       title: Where these facts come from
       source: w:museum-records
@@ -60,7 +60,7 @@ investigation:
       - id: k3
         text: Libya, 1951.
         category: ann
-        feedback: A king was proclaimed.
+        feedback: Independence was proclaimed, and a king named.
       - id: k4
         text: Morocco, 1956.
         category: neg
@@ -316,20 +316,20 @@ checks:
       kind: apply
       rationale: 'Transfer: reading a date that marks only one step.'
       type: choice
-      prompt: 'A made-up record: "1952: a treaty was signed. 1953: the former rulers left." A pupil writes "Orrin was free in 1952 and nothing changed later." What is wrong?'
+      prompt: 'One writer says Indonesia became independent in 1945, another says 1949. Which judgement is best?'
       options:
       - id: two
-        text: It treats one step as the whole story and ignores the later step.
+        text: Each can be defended if it says what it dates, the proclamation of 1945 or the Dutch acceptance at the end of 1949.
         correct: true
-        feedback: Yes. The record shows a later event.
-      - id: year
-        text: 1952 cannot be a year of a treaty.
-        feedback: The record gives 1952 for the treaty.
-      - id: none
-        text: Nothing is wrong, since a date is exact.
-        feedback: Exact is not complete.
-      unsure: How many events does the record give?
-      hint: Compare the pupil's claim with each line of the record.
+        feedback: Yes. The two years mark different steps, so say which one you mean.
+      - id: later
+        text: Only 1949 is right, since a state is not independent until its former ruler agrees that it is.
+        feedback: That is one position on what counts. It needs to be argued, not assumed from the date.
+      - id: first
+        text: Only 1945 is right, since what a people declare settles the matter and later steps add nothing to it.
+        feedback: That also takes a position without arguing it, and leaves out what followed.
+      unsure: What happened in each of the two years?
+      hint: Ask what kind of step each year marks.
 updated: '2026-12-16'
 review:
   status: draft

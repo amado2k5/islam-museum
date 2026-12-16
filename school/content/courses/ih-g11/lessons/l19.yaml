@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: access, term: access, plain: "the real chance to get in and take part" }
   - { id: enrol, term: enrolment, plain: "how many people are signed up to study" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:wikipedia-amu"]
 
 steps:
   - id: open
@@ -50,10 +50,10 @@ steps:
         text: |
           The museum's record says that entry to the college at Aligarh was never restricted to Muslims. Teaching was in English, except in religious subjects. In 1904 (about 1322 AH, converted) there were 353 boys in the school, 269 students in the college and 36 law students, and Hindus were among those counted.
 
-          The same record says women were admitted to some degrees in 1938 (about 1357 AH, converted).
+          The same record says women were admitted to some degrees in 1938 (about 1357 AH, converted). That is not the same step as the women's college, which became part of the university as an undergraduate college in 1937.
       - type: text
         text: |
-          Gasprinsky's daughter Shefiqa studied at his new-method school. In 1906 (about 1324 AH, converted) he also began a women's magazine.
+          Gasprinsky's daughter Shefiqa studied at his new-method school. In 1906 (about 1324 AH, converted) he also began a women's magazine, Alem-i Nisvan (Women's World), and Shefiqa edited it.
 
           These facts tell you something about *access*. They give *enrolment* for one place in one year. They do not tell you the fees, how many poor children came, or how many girls attended the new-method schools. Write what is missing as missing.
       - type: text
@@ -64,8 +64,12 @@ steps:
         term: enrol
       - type: more
         title: What the museum records say
-        text: "These facts come from Islam Museum records on Aligarh, Ismail Gasprinsky and Shefiqa Gasprinskaya, told in the school's words."
+        text: "Museum records place/aligarh (Encyclopaedia of Islam, vol. 1, pp. 425-426), person/ismail-gasprinsky and person/sefika-gasprinskaya (Wikipedia and Wikidata). The school did not open the Encyclopaedia."
         source: w:museum-records
+      - type: more
+        title: The women's college
+        text: "Wikipedia's article on Aligarh Muslim University says the girls' school begun in 1906 became an undergraduate college of the university in 1937."
+        source: w:wikipedia-amu
       - type: example
         title: A worked example
         setup: "Someone says, \"The college taught everyone in India.\" Test it."

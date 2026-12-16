@@ -30,7 +30,7 @@ steps:
         evidence: predict
         prompt: Why might the gaps matter?
         options:
-          - { id: show, text: "They show what neither text can tell you.", correct: true, feedback: "Yes. A comparison is more honest when it marks what is missing." }
+          - { id: show, text: "They show what one or both texts do not tell you.", correct: true, feedback: "Yes. A comparison is more honest when it marks what is missing, and in which text." }
           - { id: same, text: "A gap means the two texts agree.", feedback: "Saying nothing is not agreeing." }
           - { id: false, text: "A gap means the text is false.", feedback: "A text can be truthful and still leave things out." }
         unsure: "If a text is quiet about something, what have you learned from it?"
@@ -51,10 +51,10 @@ steps:
           On 1 November 1858 (about 1275 AH, converted), a Proclamation in the name of the British Queen said none should be "molested or disquieted, by reason of their religious faith or observances, but that all alike shall enjoy the equal and impartial protection of the law". It also said that, so far as may be, subjects of whatever race or creed be "freely and impartially admitted to offices in our service", for work they were qualified to do by education, ability and integrity.
       - type: text
         text: |
-          In 1901 (about 1319 AH, converted), Dadabhai Naoroji, writing about India's costs, said that "every solemn pledge given for equality of British citizenship" was being "flagrantly broken". He is one writer arguing a case. The few words here do not say which pledges he means.
+          In a letter of 1896 (about 1313 AH, converted), printed in his 1901 book, Dadabhai Naoroji argued that Indians paid for spending they had no vote on and were held back from higher posts. He concluded that "every solemn pledge given for equality of British citizenship" was "flagrantly broken". He is one writer arguing a case, and he names the Proclamation on examinations for Indian services.
       - type: text
         text: |
-          Take the rows one matter at a time: faith, law, offices, citizenship. For each row ask three questions. What does the Proclamation say? What do the words from Naoroji say? What does neither of them show? Keep conditions such as so far as may be, because dropping them changes the claim. A gap in a row is a finding, and you should write it down.
+          Take the rows one matter at a time: faith, law, offices, citizenship. For each row ask three questions. What does the Proclamation say? What does Naoroji say, as given here? What does neither of them show? Keep conditions such as so far as may be, because dropping them changes the claim. A gap in a row is a finding, and you should write it down.
       - type: more
         title: The Proclamation
         source: "w:proclamation-1858"
@@ -64,7 +64,7 @@ steps:
         title: Naoroji's book
         source: "w:naoroji-poverty-1901"
         text: |
-          The course read pages 362 and 363 of a scan of the book. The rest of the book was not read.
+          The course read pages 361 to 363 of a scan of the book. The rest of the book was not read.
       - type: example
         title: A worked row
         setup: "One row of the table, on religious faith."
@@ -88,14 +88,14 @@ steps:
           - { id: s1, text: "Subjects should be admitted to offices whatever their race or creed, so far as may be.", category: claim, feedback: "The Proclamation says this." }
           - { id: s2, text: "A pledge of equality was being flagrantly broken.", category: claim, feedback: "Naoroji claims this." }
           - { id: s3, text: "How many people of each creed held offices.", category: silence, feedback: "Neither text gives a number." }
-          - { id: s4, text: "Which exact pledges Naoroji means.", category: silence, feedback: "The words given do not name them." }
+          - { id: s4, text: "Whether Naoroji means that every clause of the Proclamation was broken.", category: silence, feedback: "He names it on examinations. His closing words do not go clause by clause." }
         hint: "Can you find the sentence that says it? If not, it belongs with the gaps."
       - type: choice
         id: evid
         evidence: guided
-        prompt: What evidence do the given words from Naoroji offer that the pledge was broken?
+        prompt: What evidence do the quoted words from Naoroji, taken alone, offer that the pledge was broken?
         options:
-          - { id: none, text: "None by themselves; they state his judgement and would need support.", correct: true, feedback: "Yes. A strong sentence is a claim, not a count. His book may offer support, but the words given do not." }
+          - { id: none, text: "None by themselves; they state his judgement and would need support.", correct: true, feedback: "Yes. A strong sentence is a claim, not a count. His letter gives reasons and is testimony, but the quoted words alone do not test them." }
           - { id: count, text: "A count of officials from each creed.", feedback: "No count appears in the words given." }
           - { id: proof, text: "The word flagrantly proves it.", feedback: "A forceful word shows how sure he sounds, not that it is proved." }
         unsure: "Look for numbers or examples in the quoted words."

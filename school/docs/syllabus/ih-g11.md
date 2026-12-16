@@ -19,7 +19,7 @@ picture of any real person. Do not name: al-Qassam, Deoband or Mahmud Hasan, Say
 or Seku Amadu, Darul Islam, Rashid Rida, Hasan al-Banna, Padri War, Mahdist Sudan, Usman dan Fodio's campaigns.
 
 **Dates:** write the CE year first with the Hijri year in brackets, marked converted: "1830 (about 1246 AH,
-converted)". Year conversions: 1830=1246, 1847=1263, 1851=1267, 1858=1275, 1875=1292, 1883=1300, 1895=1312,
+converted)". Year conversions: 1830=1246, 1847=1263, 1851=1267, 1858=1275, 1875=1292, 1883=1300, 1895=1312, 1896=1313,
 1901=1319, 1916=1334, 1945=1364, 1951=1371, 1956=1375, 1960=1380, 1962=1382. Maps are sketches, not to scale.
 
 ## Documents (read by the course's AI; register ids in `sources/register.yaml`)
@@ -28,16 +28,17 @@ converted)". Year conversions: 1830=1246, 1847=1263, 1851=1267, 1858=1275, 1875=
 « L'exercice de la religion mahométane restera libre : la liberté des habitans de toutes classes, leur religion,
 leurs propriétés, leur commerce et leur industrie ne recevront aucune atteinte » The school's translation: "The
 practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion,
-property, trade and industry shall not be harmed." Always call it the school's translation. It concerns the city of
+property, trade and industry shall not be harmed." Always call it the school's translation. It is only the first part of a sentence, which goes on to a
+pledge about women; say that it is an excerpt. It concerns the city of
 Algiers.
 
-**B. `w:tocqueville-rapport-1847`**, a later account by Alexis de Tocqueville, a French writer who supported French
-rule, reporting to a parliamentary commission. He says Algerian Muslim society had pious foundations for charity and
-teaching; that the French took their revenues, let schools fall and dispersed seminaries; and, in French: « nous
+**B. `w:tocqueville-rapport-1847`**, a later account by Alexis de Tocqueville, a French deputy who supported French
+rule, presenting a report to the Chamber of Deputies on behalf of a parliamentary commission. He says Algerian Muslim society had pious foundations for charity and
+teaching; that the French took over their revenues, partly diverting them, reduced charities, let schools fall and dispersed seminaries; and, in French: « nous
 avons rendu la société musulmane beaucoup plus misérable, plus désordonnée, plus ignorante et plus barbare qu'elle
 n'était avant de nous connaître. » School translation: "we have made Muslim society much more wretched, more
-disordered, more ignorant and more barbarous than it was before it knew us." He also calls the earlier civilisation
-"arriérée" (backward): quote nothing of that without framing it as his view, and do not repeat it as the school's.
+disordered, more ignorant and more barbarous than it was before it knew us." He says the earlier society was not uncivilised but calls its civilisation
+"arriérée" (backward) and imperfect: quote nothing of that without framing it as his view, and do not repeat it as the school's.
 The report covers Algeria, not only the city, and Constantine was taken in 1837, so it does not show that each
 clause of 1830 was broken in Algiers.
 
@@ -46,7 +47,7 @@ should be "molested or disquieted, by reason of their religious faith or observa
 the equal and impartial protection of the law"; and that subjects "of whatever race or creed" be "freely and
 impartially admitted to offices in our service". The offices clause is limited: "so far as may be", and to duties people are qualified for "by their education, ability, and integrity". Keep both conditions whenever it is stated. Keep each quotation under 40 words.
 
-**D. `w:naoroji-poverty-1901`**, pages 362-363: Dadabhai Naoroji, writing about India's costs, speaks of "every
+**D. `w:naoroji-poverty-1901`**, pages 361-363, a letter of 15 February 1896 (about 1313 AH) to Lord Welby, printed in the 1901 book: Dadabhai Naoroji, writing about India's costs (and naming the 1858 Proclamation on examinations, p. 361), speaks of "every
 solemn pledge given for equality of British citizenship" being "flagrantly broken". It is one writer arguing a case.
 
 ## Museum records (cite `w:museum-records`; read with `git show origin/main:data/person/<id>.yaml` and content/en)
@@ -54,11 +55,11 @@ solemn pledge given for equality of British citizenship" being "flagrantly broke
 Abd al-Qadir al-Jaza'iri (surrendered 1847; died Damascus 1883; do not use the record's word "jihad": say
 "resistance"); Rifa'a al-Tahtawi (1801-1873; student mission to France; head of translation; founded al-Waqa'i'
 al-Misriyya); Khayr al-Din al-Tunisi (1822-1890; wrote on political reform; Sadiqi College 1875, check the record);
-Sir Sayyid Ahmad Khan (1817-1898; college at Aligarh, 1875 in one record and 1878 in another: say "in the 1870s");
-Ismail Gasprinsky (1851-1914; newspaper Terciman 1883; new-method schools); Nana Asma'u (1793-1864; her teaching
+Sir Sayyid Ahmad Khan (1817-1898; school at Aligarh 1875; college 7 January 1877 in the university's history, 1878 in a museum record: say "in the 1870s");
+Ismail Gasprinsky (1851-1914; newspaper Terciman 1883; new-method schools); Nana Asma'u (born 1793, died 1864 or 1865; her teaching
 network of women; do not dwell on the Sokoto wars); Rokeya Sakhawat Hossain (1880-1932; girls' school in Calcutta;
 women's association 1916); Amadou Bamba (1853-1927; peaceful resistance; exiles 1895-1902 and 1903-1907);
-Indonesia's independence proclaimed 1945 (Sukarno); Libya, Idris proclaimed king 24 December 1951; Morocco,
+Indonesia's independence proclaimed 1945 after the Japanese occupation (Sukarno), Dutch acceptance end of 1949; Libya's independence proclaimed and Idris king 24 December 1951; Morocco,
 Mohammed V, exiled 1953, returned 1955, independence 1956; Nigeria 1960 and Algeria 1962 (place records).
 
 ## Unit 1. A document and a later account

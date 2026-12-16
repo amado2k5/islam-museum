@@ -12,7 +12,7 @@ band: "9-12"
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: document, term: document, plain: "a text made at the time, as part of the thing that was happening" }
+  - { id: document, term: document, plain: "here, a text made at the time, as part of the thing that was happening" }
   - { id: account, term: later account, plain: "a text in which someone describes or judges events afterwards" }
   - { id: source, term: source, plain: "anything we use to find out about the past" }
 sources: ["w:capitulation-algiers-1830", "w:tocqueville-rapport-1847", "q:17:36"]
@@ -46,7 +46,7 @@ steps:
         text: |
           A *source* is anything we use to find out about the past. This course often uses two kinds.
 
-          A *document* is made at the time, as part of what is happening. The first text is an agreement of 5 July 1830 between the French command and the Dey of Algiers, the city's ruler. It is called a capitulation, which means a surrender on agreed terms. It shows what was written down as agreed. It does not show what happened next.
+          A *document*, as this course uses the word, was made at the time, as part of what was happening. A later report is also a document in the wider sense, so we call it an account. The first text is an agreement of 5 July 1830 between the French command and the Dey of Algiers, the city's ruler. It is called a capitulation, which means a surrender on agreed terms. It shows what was written down as agreed. It does not show what happened next.
 
           A *later account* describes or judges events afterwards. The second text is a report of 1847 by Alexis de Tocqueville, a French writer who supported French rule. It shows what he claimed and judged. It does not prove that every claim is right.
 
@@ -74,7 +74,7 @@ steps:
         title: About the report
         source: "w:tocqueville-rapport-1847"
         text: |
-          Tocqueville lived from 1805 to 1859. He wrote the report for a commission of the French parliament.
+          Tocqueville lived from 1805 to 1859. He was a French deputy. In 1847 he presented this report to the Chamber of Deputies on behalf of a parliamentary commission.
 
   - id: try
     title: Sort the questions

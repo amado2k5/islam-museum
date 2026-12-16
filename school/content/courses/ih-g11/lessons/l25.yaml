@@ -15,7 +15,7 @@ terms:
   - { id: resistance, term: resistance, plain: "refusing or standing against a rule that someone else puts over you" }
   - { id: surrender, term: surrender, plain: "to stop a struggle, sometimes on agreed terms" }
   - { id: exile, term: exile, plain: "being made to live away from your own land" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:tdv-abdulkadir"]
 
 steps:
   - id: open
@@ -48,22 +48,27 @@ steps:
         term: exile
       - type: text
         text: |
-          **Abd al-Qadir al-Jaza'iri** was a scholar and poet. When the French entered Algiers in 1830 (about 1246 AH, converted), Algerians gave him their allegiance to lead them against French rule. The record says this struggle lasted fifteen years. He struck coins and set up workshops. He surrendered on terms in 1847 (about 1263 AH, converted) and was exiled to France. Later he was released, settled in Damascus, and died there in 1883 (about 1300 AH, converted).
+          **Abd al-Qadir al-Jaza'iri** was a scholar and poet. The French took Algiers in 1830 (about 1246 AH, converted). In 1832 (about 1248 AH, converted) local tribes gave him their allegiance, and he led armed resistance to French rule until 1847, fifteen years. He struck coins and set up workshops. He surrendered on terms in 1847 (about 1263 AH, converted) and was exiled to France. Later he was released, settled in Damascus, and died there in 1883 (about 1300 AH, converted).
       - type: text
         text: |
-          **Amadou Bamba** (1853 to 1927) was a Sufi shaykh in Senegal. He founded the Muridiyya order and the city of Touba. The record says he led a peaceful spiritual struggle against French colonialism, not armed war. The French exiled him to Gabon from 1895 to 1902 (about 1312 to 1320 AH, converted) and then to Mauritania from 1903 to 1907, and afterwards kept him under watch.
+          **Amadou Bamba** (1853 to 1927) was a Sufi shaykh in Senegal. He founded the Muridiyya order and the city of Touba. The record says he resisted French colonial rule by a peaceful spiritual struggle, not by armed war. The French exiled him to Gabon from 1895 to 1902 (about 1312 to 1320 AH, converted) and then to Mauritania from 1903 to 1907, and afterwards kept him under watch.
       - type: more
         title: Where these facts come from
         source: "w:museum-records"
         text: |
-          The first account rests on the museum's record of Abd al-Qadir, which cites a biographical dictionary. The second rests on its record of Amadou Bamba, which draws largely on encyclopedia articles. Both records are marked as drafts. No historian has checked these lessons.
+          The first account rests on museum record person/abd-al-qadir-al-jazairi (al-Zirikli, al-A'lam, pp. 140-141; TDV Encyclopaedia of Islam). The second rests on person/amadou-bamba, which draws largely on encyclopedia articles. Both records are marked as drafts. No historian has checked these lessons.
+      - type: more
+        title: The year 1832
+        source: "w:tdv-abdulkadir"
+        text: |
+          The TDV article dates his taking the title of commander of the faithful to 22 November 1832.
       - type: example
         title: A worked example
         setup: "Compare one point for the two people: what each did about French rule."
         moves:
-          - { label: Person one, text: "Abd al-Qadir led a struggle against French rule until his surrender in 1847." }
-          - { label: Person two, text: "Amadou Bamba led a peaceful spiritual struggle." }
-          - { label: The careful sentence, text: "Both are recorded as opposing French rule, and the records describe different ways. Neither is ranked." }
+          - { label: Person one, text: "Abd al-Qadir led armed resistance to French rule until his surrender in 1847." }
+          - { label: Person two, text: "Amadou Bamba resisted by a peaceful spiritual struggle." }
+          - { label: The careful sentence, text: "Both are recorded as opposing French rule, one by arms and one peacefully. Neither is ranked." }
 
   - id: try
     title: Sort by what the record says

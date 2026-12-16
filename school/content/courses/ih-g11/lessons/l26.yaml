@@ -14,8 +14,8 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: independence, term: independence, plain: "a country ruling itself, no longer ruled by a colonial power" }
   - { id: proclaim, term: proclaim, plain: "to announce something formally and in public" }
-  - { id: negotiate, term: negotiate, plain: "to talk and bargain until an agreement is reached" }
-sources: ["w:museum-records"]
+  - { id: negotiate, term: negotiate, plain: "to discuss and bargain in an attempt to reach an agreement" }
+sources: ["w:museum-records", "w:wikipedia-libya", "w:wikipedia-indonesian-revolution"]
 
 steps:
   - id: open
@@ -48,18 +48,28 @@ steps:
         term: negotiate
       - type: text
         text: |
-          On 17 August 1945 (in 1364 AH, converted), Sukarno and Mohammad Hatta **proclaimed** Indonesia's independence from Dutch rule. The Netherlands recognised it in 1949 (about 1369 AH, converted).
+          Japan occupied Indonesia from 1942 to 1945. On 17 August 1945 (in 1364 AH, converted), as Japan surrendered, Sukarno and Mohammad Hatta **proclaimed** independence. The Netherlands sought to restore its rule, and recognised independence at the end of 1949 (about 1369 AH, converted).
       - type: text
         text: |
-          On 24 December 1951 (in 1371 AH, converted), Idris was proclaimed king of Libya. In 1956 (about 1375 AH, converted), Mohammed V negotiated Morocco's independence with France and Spain. Nigeria's record gives 1 October 1960 (in 1380 AH, converted) as its independence, and the museum's account of Algeria gives independence in 1962 (about 1382 AH, converted).
+          On 24 December 1951 (in 1371 AH, converted), Libya's independence was proclaimed and Idris became king. In 1956 (about 1375 AH, converted), Mohammed V negotiated Morocco's independence with France and Spain. Nigeria's record gives 1 October 1960 (in 1380 AH, converted) as its independence, and the museum's account of Algeria gives independence in 1962 (about 1382 AH, converted).
       - type: text
         text: |
-          Read each sentence for its verb. A proclamation is an announcement: a person or group says, in public, that something is so. A negotiation is talk between sides that ends in an agreement. A recognition is one side accepting what has been claimed. A list of bare years hides these differences. When the source gives the verb, keep it. When it gives only the word independence, as in the accounts of Nigeria and Algeria here, do not guess how it came about.
+          Read each sentence for its verb. A proclamation is an announcement: a person or group says, in public, that something is so. A negotiation is talk between sides that aims at an agreement. A recognition is one side accepting what has been claimed. A list of bare years hides these differences. When the source gives the verb, keep it. When it gives only the word independence, as in the accounts of Nigeria and Algeria here, do not guess how it came about.
       - type: more
         title: Where these facts come from
         source: "w:museum-records"
         text: |
-          The dates come from the museum's records of Sukarno, Idris of Libya and Mohammed V, from the record of Nigeria's first prime minister, and from the record of Algeria. These records are drafts, and no historian has checked these lessons.
+          The dates come from the museum's records of Sukarno, Idris of Libya and Mohammed V, from the record of Nigeria's first prime minister, and from the record of Algeria: person/sukarno, person/idris-senussi, person/mohammed-v-of-morocco, person/abubakar-tafawa-balewa and place/algeria. These records are drafts, and no historian has checked these lessons.
+      - type: more
+        title: Libya and Indonesia
+        source: "w:wikipedia-libya"
+        text: |
+          Wikipedia's article on Libya says independence was declared on 24 December 1951.
+      - type: more
+        title: The end of 1949
+        source: "w:wikipedia-indonesian-revolution"
+        text: |
+          Wikipedia's article on the Indonesian National Revolution says the Netherlands transferred sovereignty at the end of 1949.
       - type: example
         title: A worked example
         setup: "Take one date and say what it marks."
@@ -81,7 +91,7 @@ steps:
           - { id: mor, text: "Morocco: a ruler negotiates independence with France and Spain, after Libya has a king." }
           - { id: ind, text: "Indonesia: two leaders proclaim independence, before any of the others here." }
           - { id: nig, text: "Nigeria: independence on 1 October, after Morocco's." }
-          - { id: lib, text: "Libya: a king is proclaimed, before Morocco's agreement." }
+          - { id: lib, text: "Libya: independence is proclaimed and a king named, before Morocco's agreement." }
         orders:
           - [ind, lib, mor, nig, alg]
         why: "Indonesia is first (1945), then Libya (1951), Morocco (1956), Nigeria (1960) and Algeria (1962)."
@@ -115,7 +125,7 @@ steps:
 
 recall:
   - { id: ih-g11.u7.l26.r1, q: "Give the five years in order with their places.", a: "1945 Indonesia, 1951 Libya, 1956 Morocco, 1960 Nigeria, 1962 Algeria." }
-  - { id: ih-g11.u7.l26.r2, q: "What happened in 1945 and in 1949 in the Indonesian record?", a: "Independence was proclaimed in 1945, and the Netherlands recognised it in 1949." }
+  - { id: ih-g11.u7.l26.r2, q: "What happened in 1945 and in 1949 in the Indonesian record?", a: "Independence was proclaimed in 1945 as the Japanese occupation ended, and the Netherlands recognised it at the end of 1949." }
 
 paper:
   title: Without a screen

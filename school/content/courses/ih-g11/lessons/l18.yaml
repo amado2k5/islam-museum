@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: method, term: method, plain: "a way of doing something, such as a way of teaching" }
   - { id: mother-tongue, term: mother tongue, plain: "the language a person learns first, at home" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:tdv-gaspirali"]
 
 steps:
   - id: open
@@ -50,10 +50,10 @@ steps:
         text: |
           Ismail Gasprinsky (1851 to 1914, about 1267 to 1332 AH, converted) was a Crimean Tatar teacher and publisher. Crimea was then part of the Russian Empire.
 
-          He criticised the older way of teaching in Muslim schools, which focused much on religion. He devised a new *method*, known as usul-u jadid. It taught children to read well in their *mother tongue*, and it changed what was taught.
+          He criticised the older way of teaching in Muslim schools, which focused much on religion. He devised a new *method*, known as usul-u jadid. It taught letters by their sounds (in Turkish, usul-i savtiyye, the sound method), so that children could read well in their *mother tongue*. It also changed what was taught.
       - type: text
         text: |
-          In 1883 (1300 AH, converted) he began a newspaper called Terciman, meaning "the translator". It lasted until 1918. He used a simplified Turkic language in his publishing, so that more people could follow it. Terciman had readers in the Caucasus, among other Muslims of the Russian Empire, and in Egypt and Iran.
+          In 1883 (1300 AH, converted) he began a newspaper called Terciman, meaning "the translator". It lasted until 1918. He used a simplified Turkic language in his publishing, so that more people could follow it. Terciman had subscribers in the Caucasus, among other Muslims of the Russian Empire, and in Egypt and Iran.
       - type: text
         text: "Keep the two projects separate while you read, then ask how they relate. A school teaches a child in a room. A newspaper reaches people who can already read, or who have someone to read it to them. Both can spread ideas, but in different ways and to different people. The record shows one person who cared about both. It does not show how much either one changed daily life."
       - type: gloss
@@ -62,8 +62,12 @@ steps:
         term: mother-tongue
       - type: more
         title: What the museum records say
-        text: "These facts come from Islam Museum records on Ismail Gasprinsky, told in the school's words. The records give the newspaper's years and readers, not how many copies each reader saw."
+        text: "Museum record person/ismail-gasprinsky draws on Wikipedia and Wikidata. It gives the newspaper's years and where it had subscribers, not how many people read it."
         source: w:museum-records
+      - type: more
+        title: The sound method
+        text: "The Turkish TDV Encyclopaedia of Islam says Gasprinsky used a method he called usul-i savtiyye, teaching by sounds, in his first new school."
+        source: w:tdv-gaspirali
       - type: example
         title: A worked example
         setup: "A pupil writes, \"The newspaper was his school method.\" Separate the two."
@@ -129,7 +133,7 @@ steps:
             - { id: none, text: "The bulletin and class cannot be connected in any way at all.", feedback: "They share a maker. That is a real connection." }
 
 recall:
-  - { id: ih-g11.u5.l18.r1, q: "What did Gasprinsky's new method teach children to do?", a: "To read well in their mother tongue, with changes to what was taught." }
+  - { id: ih-g11.u5.l18.r1, q: "What did Gasprinsky's new method teach children to do?", a: "To read well in their mother tongue by learning the letters' sounds, with changes to what was taught." }
   - { id: ih-g11.u5.l18.r2, q: "What was Terciman, and when did it begin?", a: "A newspaper that Gasprinsky began in 1883, about 1300 AH converted." }
 
 paper:

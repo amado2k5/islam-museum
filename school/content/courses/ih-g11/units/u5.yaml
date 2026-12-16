@@ -12,7 +12,7 @@ lessons:
 likely_error: Assuming that a college, or a new school method, reached everyone.
 repair: Say what the record shows about who came in, and name plainly what it does not show, such as fees or numbers of learners.
 summary_points:
-- Sir Sayyid Ahmad Khan set up a college at Aligarh in the 1870s; two records give 1875 and 1878.
+- Sir Sayyid Ahmad Khan set up a college at Aligarh in the 1870s; a school opened in 1875, and sources give 1877 or 1878 for the college.
 - Ismail Gasprinsky devised a new method that taught children to read in their mother tongue, and began the newspaper Terciman in 1883.
 - 'Permission to enter is not the same as access: time, language or cost may matter, and the record may be silent.'
 - Compare projects by aim, means and place, and do not rank them without a measure and evidence.
@@ -32,7 +32,7 @@ investigation:
     minutes: 8
     blocks:
     - type: text
-      text: 'Card A, from the museum''s records: Sir Sayyid Ahmad Khan set up a college at Aligarh, in India, in the 1870s. One record gives 1875 (about 1292 AH, converted) and another 1878 (about 1295 AH, converted). Entry was not limited to Muslims. Teaching was in English, except in religious subjects.'
+      text: 'Card A, from the museum''s records: Sir Sayyid Ahmad Khan set up a college at Aligarh, in India, in the 1870s. A school opened in 1875 (about 1292 AH, converted); the university''s history gives 1877 (about 1293 AH, converted) and a museum record 1878 (about 1295 AH, converted) for the college. Entry was not limited to Muslims. Teaching was in English, except in religious subjects.'
     - type: text
       text: 'Card B, from the museum''s records: Ismail Gasprinsky, in Crimea in the Russian Empire, devised a new method that taught children to read in their mother tongue. In 1883 (1300 AH, converted) he began the newspaper Terciman.'
   - id: chart
@@ -87,7 +87,7 @@ investigation:
   product: A comparison chart of two projects with one stated difference and one stated limit.
   self_check:
   - Each box has a fact from the cards or the words "not shown".
-  - I kept the two years for the college, or wrote the 1870s.
+  - I kept the different years for the college, or wrote the 1870s.
   - I did not rank the two projects without a measure.
   paper: Draw the chart on paper and copy the facts from the cards into it. The unit handout sets the same task out for printing.
 checks:
@@ -103,9 +103,9 @@ checks:
       prompt: What did Sir Sayyid Ahmad Khan set up at Aligarh, and when?
       options:
       - id: college
-        text: A college, in the 1870s; records give 1875 and 1878.
+        text: A college, in the 1870s; sources differ on the year.
         correct: true
-        feedback: Yes. It names the thing, the decade and the difference.
+        feedback: Yes. It names the thing, the decade and the disagreement.
       - id: press
         text: A newspaper, in 1883, called Terciman.
         feedback: Terciman was Gasprinsky's newspaper, in another place.
@@ -287,19 +287,19 @@ checks:
       kind: apply
       rationale: A new setting aimed at the unit's likely error.
       type: choice
-      prompt: A made-up poster says a new online library is "for everyone". Which question should come first?
+      prompt: 'The record says entry to the Aligarh college was never restricted to Muslims, teaching was mainly in English, and Hindus were counted among the students in 1904. A writer concludes that Indians of every background had equal access. What is the best judgement?'
       options:
       - id: who
-        text: Who lacks a way to use it, and does the poster say?
+        text: It shows the college was not closed to others, but language, cost and distance could still limit who came, and these are not measured.
         correct: true
-        feedback: Yes. It asks about barriers without guessing.
-      - id: best
-        text: Is it the best library anywhere?
-        feedback: That asks for a ranking, not who can use it.
-      - id: colour
-        text: What colour is the poster?
-        feedback: The colour says nothing about who can use the library.
-      unsure: What would a person need to use it?
-      hint: Think about what stands between a claim and a user.
+        feedback: Yes. It keeps what the record shows and names what equal access would still need.
+      - id: counts
+        text: It is right, because Hindus studied there, which shows that every community could take part on the same terms.
+        feedback: Some Hindus attending does not show that everyone could attend on the same terms.
+      - id: english
+        text: It is wrong, because teaching in English proves that only families with money could ever send a child there.
+        feedback: Language may be a barrier, but the record does not show who had money or who came.
+      unsure: What is the difference between not being shut out and having equal access?
+      hint: Think about what the record counts and what it does not.
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

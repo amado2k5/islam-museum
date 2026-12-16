@@ -7,7 +7,7 @@ intro: |
   Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people in your own examples.
 steps:
   - title: Choose a pair.
-    text: "Choose a document card and an account card that speak to the same matter. Note who made each, when and why. About 8 minutes."
+    text: "Choose one source card. It sets your pair: Algiers 1830 goes with Tocqueville 1847, and the Proclamation 1858 goes with Naoroji 1896. Then choose one place for your reader and one made-up case to test your conclusion against. Note who made each source, when and why. About 8 minutes."
   - title: Retell each fairly.
     text: "Write one or two sentences for each, adding nothing. Keep any quotation short. About 10 minutes."
   - title: Compare.
@@ -18,10 +18,10 @@ steps:
     text: "Read the two models and the checklist. Change one sentence, then keep your page somewhere private. About 10 minutes."
 cards:
   sources:
-    - { id: src-cap, label: "Algiers, 1830", ref: "w:capitulation-algiers-1830", prompt: "What did the convention say about religion, property, trade and industry?" }
-    - { id: src-toc, label: "Tocqueville, 1847", ref: "w:tocqueville-rapport-1847", prompt: "What did he say happened to charitable and teaching foundations?" }
-    - { id: src-proc, label: "Proclamation, 1858", ref: "w:proclamation-1858", prompt: "What did it say about faith, law and offices?" }
-    - { id: src-nao, label: "Naoroji, 1901", ref: "w:naoroji-poverty-1901", prompt: "What did he say happened to a pledge of equal citizenship?" }
+    - { id: src-cap, label: "Algiers, 1830 (with 1847)", ref: "w:capitulation-algiers-1830", prompt: "What did the convention say about religion, property, trade and industry?" }
+    - { id: src-toc, label: "Tocqueville, 1847 (with 1830)", ref: "w:tocqueville-rapport-1847", prompt: "What did he say happened to charitable and teaching foundations?" }
+    - { id: src-proc, label: "Proclamation, 1858 (with 1896)", ref: "w:proclamation-1858", prompt: "What did it say about faith, law and offices?" }
+    - { id: src-nao, label: "Naoroji, 1896 (with 1858)", ref: "w:naoroji-poverty-1901", prompt: "What did he say happened to a pledge of equal citizenship?" }
   places:
     - { id: place-archive, label: "An archive", prompt: "A place where documents are kept.", caution: "Keeping a document does not make its promises true." }
     - { id: place-reading, label: "A reading room", prompt: "Where later accounts are read.", caution: "A book on a shelf has not been checked until you read the passage." }
@@ -36,14 +36,14 @@ example:
   source: "The Algiers convention of 1830."
   place: A made-up reading room.
   case: A friend says the promise proves nothing went wrong.
-  link: The document records a promise; Tocqueville's report of 1847 says something different happened to foundations and schools.
+  link: The document records a promise; Tocqueville's report of 1847 says foundation revenues were taken over and schools let fall.
 models:
   - level: clear
-    label: "The 1830 convention said religion and property would not be harmed. Tocqueville, in 1847, said France took foundation revenues. Limit: he wrote about Algeria, not only Algiers."
-    comment: "Clear: two sources, faithfully retold, with one limit."
+    label: "The 1858 Proclamation said qualified people of any race or creed should be admitted to offices, so far as may be. Naoroji, writing for India's claims in 1896, said pledges of equal British citizenship were flagrantly broken. Limit: his words are one writer's case and do not show who was appointed."
+    comment: "Clear: two sources, faithfully retold with conditions, one meeting point and one limit."
   - level: strong
-    label: "The convention of 5 July 1830, made for the city of Algiers, set down that religion and property would not be harmed. Tocqueville, a supporter of French rule, reported in 1847 that France had taken the revenues of charitable and teaching foundations and let schools fall, across Algeria. His report suggests the foundations were not left alone, but it cannot by itself show that each clause was broken in Algiers, and it is one writer's account."
-    comment: "Strong: purposes, places, dates and limits are all visible."
+    label: "1830 terms of surrender for Algiers: religion and property not harmed. In 1847 Tocqueville, a deputy backing French rule, reporting to the Chamber, said foundation revenues were partly diverted and schools let fall across Algeria. Silent: trade. This may bear on property, but does not show each clause broken in the city. Needed: records of particular foundations."
+    comment: "Strong: purposes, places, dates, a silence, a limit and the further evidence needed are all visible."
 rubric:
   - { criterion: Sources, look: Are both placed?, clear: "Names maker and date.", strong: "Adds purpose and position." }
   - { criterion: Retelling, look: Is it faithful?, clear: "Nothing added.", strong: "Keeps conditions and place." }

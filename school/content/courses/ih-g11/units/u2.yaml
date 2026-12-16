@@ -10,14 +10,14 @@ likely_error: "Using one report to judge every clause of a promise."
 repair: "Match each claim to its evidence, place and date. Where the report says nothing about a promised thing, say that the question is still open."
 summary_points:
   - "The 1830 clause says Muslim practice stays free, and that inhabitants' liberty, religion, property, trade and industry shall not be harmed."
-  - "Tocqueville, a supporter of French rule, reported in 1847 that foundations' revenues were taken, schools let fall and seminaries dispersed."
+  - "Tocqueville, a supporter of French rule, reported in 1847 that foundations' revenues were taken over and partly diverted, charities reduced, schools let fall and seminaries dispersed."
   - "The two texts meet on some items. On others one of them is silent in what we read."
   - "The report covers Algeria and one writer's view, so it does not settle every clause for the city."
 key_visual: ih-g11-u2-item-table
 handout:
   title: Two columns
   task: |
-    Draw two columns headed "Convention, 5 July 1830" and "Report, 1847". Make rows for religion, property, schools, trade and industry. Fill each box with a short restatement or the words "silent in what I read". Under the table, write one conclusion with its limits of place, time and writer.
+    Draw two columns headed "Convention, 5 July 1830" and "Report, 1847". Make rows for liberty, religion, property, schools, and trade and industry. Fill each box with a short restatement or the words "silent in what I read". Under the table, write one conclusion with its limits of place, time and writer.
   needs: Paper, a ruler and a pen.
 investigation:
   id: ih-g11.u2.inv
@@ -33,7 +33,7 @@ investigation:
           text: |
             Convention, 5 July 1830 (about 14 Muharram 1246 AH, converted), for the city of Algiers, in the school's translation: "The practice of the Muslim religion shall remain free; the liberty of inhabitants of all classes, their religion, property, trade and industry shall not be harmed."
 
-            Report, 1847 (about 1263 AH, converted), by Tocqueville, a French writer who supported French rule, about Algeria: Muslim society had pious foundations for charity and teaching; the French took their revenues, let schools fall and dispersed seminaries.
+            Report, 1847 (about 1263 AH, converted), by Tocqueville, a French deputy who supported French rule, about Algeria: Muslim society had pious foundations for charity and teaching; the French took over their revenues, partly turning them from old uses, reduced charitable establishments, let schools fall and dispersed seminaries.
         - type: sort
           id: whose
           evidence: guided
@@ -53,9 +53,9 @@ investigation:
       blocks:
         - type: teachback
           id: table
-          prompt: "On paper, make two columns and the rows religion, property, schools, trade and industry. Restate each text in its own column, marking silences."
+          prompt: "On paper, make two columns and the rows liberty, religion, property, schools, and trade and industry. Restate each text in its own column, marking silences."
           model: |
-            Religion: practice stays free and religion not harmed / foundations and seminaries affected; silent on whether worship was stopped. Property: not to be harmed / foundations' revenues taken. Schools: not named / let fall. Trade and industry: not to be harmed / silent in what I read.
+            Liberty: not to be harmed / silent in what I read. Religion: practice stays free and religion not harmed / foundations and seminaries affected; silent on whether worship was stopped. Property: not to be harmed / foundations' revenues taken over. Schools: not named / let fall. Trade and industry: not to be harmed / silent in what I read.
           criteria:
             - "Every row has something in both columns, even if it is 'silent'."
             - "No restatement is wider than its text."
@@ -101,8 +101,8 @@ checks:
         type: choice
         prompt: "What was Tocqueville's position when he wrote about Algeria in 1847?"
         options:
-          - { id: sup, text: "A French writer who supported French rule, reporting to a commission.", correct: true, feedback: "Yes. His criticism comes from someone who supported French rule." }
-          - { id: opp, text: "A French writer who wanted French rule ended, writing to the Dey.", feedback: "He supported French rule, and he reported to a parliamentary commission." }
+          - { id: sup, text: "A French deputy who supported French rule, presenting a commission's report.", correct: true, feedback: "Yes. His criticism comes from someone who supported French rule." }
+          - { id: opp, text: "A French writer who wanted French rule ended, writing to the Dey.", feedback: "He supported French rule, and he presented a parliamentary commission's report." }
           - { id: off, text: "An official of the Dey who had signed the agreement of 1830.", feedback: "He was a French writer reporting in 1847, not a signer for the Dey." }
         unsure: "Whom was he reporting to, and did he support French rule?"
         hint: "Think about his nationality, his view and his audience."
