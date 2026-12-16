@@ -39,6 +39,9 @@ export function loadSite(opts = {}) {
       const file = join(dir, `${extra}.yaml`);
       course[extra] = exists(file) ? withFile(read(file), `${course.dir}/${extra}.yaml`) : null;
     }
+    // Set only where the file exists: an empty key would change the hash of a course that has none.
+    const vocabulary = join(dir, "vocabulary.yaml");
+    if (exists(vocabulary)) course.vocabulary = withFile(read(vocabulary), `${course.dir}/vocabulary.yaml`);
     courses.push(course);
   }
 

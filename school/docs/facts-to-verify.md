@@ -319,3 +319,18 @@ checked any of it.
 - **Numbering:** that editions count some reports differently; the in-book headings in the register.
 - **Narrator of al-Bukhari 6094:** the chain says only "Abdullah"; the register reads it as Ibn Masud.
 
+## Islamic Studies 7 (`is-g07`), 16 December 2026: for a scholar or teacher
+
+No person has checked any of these.
+
+- **Abu Dawud 4398:** the gradings given (al-Albani and others sound, Zubayr Ali Zai weak) against printed editions.
+- **Religious maturity:** the lesson says scholars call the stage religious maturity and gives no sign or age.
+- **Repentance:** the four-step teaching plan against al-Nawawi's conditions.
+- **2:184:** the wording about the ransom, resting on al-Bukhari 4505 and 4507; a passing and a lasting illness.
+- **Shortening the prayer:** "four units prayed as two", and "the schools differ on some details".
+- **Forgetting while fasting:** "scholars differ on some details".
+- **5:6 and tayammum:** water that would harm; details by school.
+- **31:17:** reading "worship" as the prayer. **60:8, 5:8, 4:101:** the statements about peaceful people and justice.
+- **The course's own applications** of each source to school life, labelled as such in the lessons.
+- **Safeguarding:** lessons 24 and 27 and the unit 2 cards on whom to ask.
+

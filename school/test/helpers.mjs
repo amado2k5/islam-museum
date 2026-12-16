@@ -176,3 +176,28 @@ export function standInRecording(root, status = "recorded", { file = "is-g06-en-
   editYaml(root, `${COURSE}/podcast.yaml`, (p) => { p.audio = { status, file, bytes: data.length, seconds: 720, sha256: sha256(data), published: "2027-01-20", performers: "Fixture voices (test only)." }; });
   return data;
 }
+
+/** Stand-in vocabulary for tests: ordinary course-written Arabic and two words of 1:2. No such course exists. */
+export const TEST_WORDS = [
+  { id: "kitab", ar: "كِتَابٌ", translit: "kitabun", meaning: "a book", verified: "Fixture entry used only by the automated tests." },
+  { id: "jadid", ar: "هٰذَا كِتَابٌ جَدِيدٌ", translit: "hadha kitabun jadid", meaning: "this is a new book", note: "A fixture sentence.", verified: "Fixture entry used only by the automated tests." },
+  { id: "rabb", quran: "1:2", word: 3, translit: "rabbi", meaning: "Lord", verified: "Fixture entry used only by the automated tests." },
+];
+
+/**
+ * Give the temporary school's first course a vocabulary, and use both mechanisms in lesson 1 (and in the
+ * episode, when it is there): tokens in a title, a story and an option, a `words` block and a `verse` block.
+ */
+export function addWords(root) {
+  writeYaml(root, `${COURSE}/vocabulary.yaml`, { id: "is-g06.vocabulary", updated: "2026-12-16", review: { status: "draft", authored_by: "Test fixture", human_review: "none" }, entries: structuredClone(TEST_WORDS) });
+  editYaml(root, `${COURSE}/lessons/l01.yaml`, (l) => {
+    l.title = "The missing {w:kitab}";
+    l.sources.push("q:1:2");
+    const blocks = l.steps[0].blocks;
+    blocks[0].text += " Your friend says {w:kitab} and points at {w:rabb} on a page.";
+    blocks.find((b) => b.type === "choice").options[0].text += " ({w:kitab})";
+    blocks.push({ type: "words", title: "Words for this lesson", entries: ["kitab", "jadid", "rabb"] });
+    blocks.push({ type: "verse", ref: "q:1:2", numbered: true, marks: [{ words: [3, 4], label: "The two words about whom He is Lord of." }], teach: "Count the words from the right." });
+  });
+  if (existsSync(join(root, COURSE, "podcast.yaml"))) editYaml(root, `${COURSE}/podcast.yaml`, (p) => { p.chapters[0].lines[0].text += " Say {w:jadid} with me."; });
+}

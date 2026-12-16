@@ -38,11 +38,11 @@ roles:
   - id: teacher
     title: Qualified classroom teacher
     scope: record
-    kinds: [course, unit, lesson, bridges, exhibition, podcast, adults, page]
+    kinds: [course, unit, lesson, bridges, exhibition, podcast, adults, page, vocabulary]
   - id: scholar
     title: Scholar qualified in the tradition the course teaches
     scope: record
-    kinds: [unit, lesson, bridges, exhibition, podcast, sources]
+    kinds: [unit, lesson, bridges, exhibition, podcast, sources, vocabulary]
   - id: safeguarding
     title: Principal or safeguarding lead
     scope: release
