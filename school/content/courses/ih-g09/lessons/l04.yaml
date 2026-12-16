@@ -1,0 +1,134 @@
+id: ih-g09.u1.l4
+unit: ih-g09.u1
+number: 4
+slug: layers-of-time
+title: Many places at once
+question: What is a layered timeline?
+outcome:
+  id: ih-g09.u1.o4
+  can: put events from three regions on separate layers of one timeline without claiming that one caused another
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: timeline, term: timeline, plain: "a line that shows events in the order of their dates" }
+  - { id: layer, term: layer, plain: "a separate row of a timeline, for one region or topic" }
+  - { id: cause, term: cause, plain: "something that helped to bring about something else" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One crowded line
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Huda puts four events on a single line: two in Baghdad, one at Multan in South Asia, one in Sumatra in Southeast Asia. A reader thinks they are one story, each leading to the next.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What change would help most?
+        options:
+          - { id: rows, text: Give each region its own row., correct: true, feedback: "Yes. The dates still line up, but the places stay apart." }
+          - { id: fewer, text: Remove the events outside Baghdad., feedback: "Then the timeline could not compare regions at all." }
+          - { id: arrows, text: Draw arrows from each event to the next., feedback: "Arrows would claim links that nothing here has shown." }
+        unsure: "How could one drawing show both when and where?"
+        hint: "Ask what a single line mixes together."
+  - id: read
+    title: Rows that share one scale
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A layered *timeline* has one time scale and several rows. Each *layer* holds one region. An event's position left to right shows when; its row shows where.
+
+          Look at the drawing. In West Asia, the museum's record has Tughril Beg entering Baghdad in 447 AH (about 1055 CE, converted), and Mongol forces taking Baghdad in 656 AH (about 1258 CE, converted). In South Asia, Iltutmish takes Multan in 625 AH (about 1228 CE, converted). In Southeast Asia, Malik al-Salih, a ruler of Samudra Pasai in Sumatra, dies in 1297 CE.
+
+          That last date comes from a different kind of record: it gives no AH year, and the museum's card on him is a draft whose book entry is unchecked. A layer can carry such a warning.
+
+          Being above or below another event means "at about the same time". It never means one was the *cause* of the other. A cause needs its own evidence.
+      - type: gloss
+        term: timeline
+      - type: gloss
+        term: layer
+      - type: gloss
+        term: cause
+      - type: figure
+        asset: ih-g09-u1-timeline
+      - type: example
+        title: "A worked example: placing one event"
+        setup: "A new card: Alp Arslan's army defeated the Byzantines at Manzikert, 463 AH (about 1071 CE, converted)."
+        moves:
+          - { label: Which row, text: "Manzikert is in Anatolia, so it goes on the West Asia row." }
+          - { label: Where along, text: "About 1071 (converted), after about 1055." }
+          - { label: What to write, text: "The AH year, the converted CE year and al-Suyuti as the account." }
+      - type: more
+        title: Where these dates come from
+        source: "w:museum-records"
+        text: |
+          The museum cites al-Salabi for Tughril Beg's entry, al-Suyuti and others for Baghdad in 656, the Encyclopaedia of Islam for Multan, and for Samudra Pasai an article in the same encyclopaedia. The school did not open those books.
+  - id: try
+    title: Sort into layers
+    minutes: 4
+    blocks:
+      - type: sort
+        id: rows
+        evidence: guided
+        prompt: On which layer does each event belong?
+        categories:
+          - { id: west, label: West Asia }
+          - { id: south, label: South Asia }
+          - { id: southeast, label: Southeast Asia }
+        items:
+          - { id: i1, text: "The Nizamiyya school in Baghdad is completed (459 AH).", category: west, feedback: "Baghdad is on the West Asia row." }
+          - { id: i2, text: "The battle of Tarain in India (588 AH).", category: south, feedback: "The record places it in South Asia." }
+          - { id: i3, text: "Malik al-Salih of Samudra Pasai dies (1297 CE).", category: southeast, feedback: "Samudra Pasai was on Sumatra." }
+          - { id: i4, text: "Iltutmish takes Multan (625 AH).", category: south, feedback: "Multan is in South Asia." }
+        hint: "Ask where each place is, not when."
+  - id: repair
+    title: Near in time is not linked
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Two marks close together invite a story. Before you write "because", ask what evidence connects them. If none has been shown, write "in the same century" or similar.
+      - type: choice
+        id: link
+        evidence: guided
+        prompt: "Multan (about 1228) and Baghdad (about 1258) are about thirty years apart on the drawing. Which sentence can the drawing support?"
+        options:
+          - { id: after, text: "Multan was taken before Baghdad was.", correct: true, feedback: "Yes. The drawing shows order in time." }
+          - { id: caused, text: "Taking Multan led to the fall of Baghdad.", feedback: "Order is not cause. Nothing here links the two." }
+          - { id: same, text: "Both events were led by one ruler.", feedback: "The record names different people, and the drawing shows no leader." }
+        unsure: "What does left-to-right position actually show?"
+        hint: "Ask what the drawing measures."
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami is making an invented family-reading-club timeline: a book fair in one town, a library opening in another, a new bus route in a third. All happened within two years.
+      - type: choice
+        id: towns
+        evidence: independent
+        prompt: How should he draw them?
+        options:
+          - { id: layers, text: "One time scale, a row for each town, and no cause arrows.", correct: true, feedback: "Yes. Readers can compare the towns without being told of a link." }
+          - { id: line, text: "One line, with arrows from the fair to the library to the bus.", feedback: "The arrows invent a chain." }
+          - { id: three, text: "Three separate drawings, each with its own scale.", feedback: "Different scales make it hard to see what happened at the same time." }
+        unsure: "What must be shared so readers can compare, and what must be kept apart?"
+        hint: "Think about which part should be common to all rows."
+        retry:
+          prompt: "Two invented clubs have events in the same month. Sami has no evidence of a link. Which caption fits?"
+          options:
+            - { id: same, text: "\"Both happened that month.\"", correct: true, feedback: "Yes. It says only what the dates show." }
+            - { id: led, text: "\"One club's event set off the other's.\"", feedback: "That is a cause claim without evidence." }
+            - { id: apart, text: "\"The two clubs never had any contact.\"", feedback: "Missing evidence of a link does not prove there was none." }
+recall:
+  - { id: ih-g09.u1.l4.r1, q: "In a layered timeline, what does the row show and what does the left-to-right position show?", a: "The row shows the region or topic; the position shows when." }
+  - { id: ih-g09.u1.l4.r2, q: "Two events sit close together on different layers. What may you not conclude?", a: "That one caused the other. That needs its own evidence." }
+paper:
+  title: Without a screen
+  text: |
+    Rule three rows on paper: West Asia, South Asia, Southeast Asia. Draw one scale from 1050 to 1300 below them. Mark Tughril Beg in Baghdad (about 1055), Multan (about 1228) and the death of Malik al-Salih (1297). Write beside one mark what is uncertain about it.

@@ -1,0 +1,159 @@
+id: qr-g07.u1.l2
+unit: qr-g07.u1
+number: 2
+slug: the-nun-with-no-vowel
+title: The nun with no vowel
+question: What is a nun sakinah?
+outcome:
+  id: qr-g07.u1.o2
+  can: find a nun with no vowel in a printed verse, with or without a written sukun
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: vowel-mark, term: vowel mark, plain: "a small mark above or below a letter that shows a short vowel after it" }
+  - { id: sukun, term: sukun, plain: "a small mark that shows a letter has no vowel; its shape differs between printings" }
+  - { id: nun-sakinah, term: nun sakinah, plain: "a nun that has no vowel" }
+sources: ["q:67:15", "q:67:20", "q:67:18", "q:67:25"]
+
+steps:
+  - id: open
+    title: A missing mark
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils are looking for a nun with no vowel. One says, "I only count a nun with a little round mark on it." The other is not sure that is enough.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A nun has no mark on it at all. Could it still be a nun with no vowel?
+        options:
+          - { id: yes, text: "Yes, if it has no vowel mark, even with no round mark.", correct: true, feedback: "Yes. In this printed text a nun sakinah is often left bare." }
+          - { id: no, text: "No, a nun sakinah always has a round mark written on it.", feedback: "Not in this printed text. Read how the text prints it." }
+          - { id: any, text: "Yes, any nun counts, whatever marks it has on it.", feedback: "A nun with a vowel mark has a vowel. Ask which nuns are left." }
+        unsure: "Guess, then compare the verses below."
+        hint: "Ask what is missing from the nun: a mark for a vowel, or a round mark."
+
+  - id: read
+    title: Read the letters
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A **nun sakinah** is a nun with no vowel. A nun with any **vowel mark**, above or below, is not one. A nun with a shadda is doubled and has its own rule, so it is not one either.
+
+          In this printed text a nun sakinah carries a small round **sukun** before six letters made in the throat. Before other letters it is usually bare. So you must check for a missing vowel mark, not just look for a sukun.
+      - type: text
+        text: |
+          Find the letter first, then ask about its vowel. The order matters: a nun with a vowel looks like a nun too.
+      - type: words
+        title: The letter to find
+        entries: [l-nun]
+      - type: gloss
+        term: vowel-mark
+      - type: gloss
+        term: sukun
+      - type: gloss
+        term: nun-sakinah
+      - type: text
+        text: |
+          A sukun is a helpful clue when you see it. When you do not see it, do not stop looking.
+      - type: figure
+        asset: qr-g07-u1-finding-chart
+      - type: verse
+        ref: "q:67:20"
+        numbered: true
+        marks:
+          - { words: [1], label: "A nun with a sukun." }
+          - { words: [8], label: "A bare nun, no vowel." }
+          - { words: [9], label: "A nun with a vowel mark below." }
+        teach: |
+          This verse asks who could be an army to help you instead of the Beneficent. It says that those who disbelieve are only in illusion. We judge no real person by it.
+      - type: example
+        title: A worked example
+        setup: "Look at words 8 and 9 of verse 67:20."
+        moves:
+          - { label: Find, text: "Each word has a nun." }
+          - { label: Check, text: "The nun in word 8 has no vowel mark and no sukun. The nun in word 9 has a mark below it." }
+          - { label: Decide, text: "Word 8 has a nun sakinah. Word 9 does not." }
+
+  - id: try
+    title: Vowel or no vowel?
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        marks:
+          - { words: [9, 11, 14], label: "Three words that each hold a nun." }
+        teach: |
+          Look closely at the nun in each marked word. This verse speaks of the earth and of the raising of the dead.
+      - type: sort
+        id: nuns
+        evidence: guided
+        prompt: "In verse 67:15, does the nun in each word have a vowel?"
+        categories:
+          - { id: none, label: "No vowel (sakinah)" }
+          - { id: vowel, label: "Has a vowel" }
+        items:
+          - { id: a, text: "The nun in word 9", category: vowel, feedback: "It carries a short mark above." }
+          - { id: b, text: "The nun in word 11", category: none, feedback: "It is bare: no vowel mark is on it." }
+          - { id: c, text: "The nun in word 14", category: vowel, feedback: "It carries a vowel mark with a doubling sign, so it has a vowel." }
+        hint: "Look above and below the nun itself, not at its neighbours."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A classmate says, \"Word 11 of verse 67:15 has no round mark, so it has no nun sakinah.\" What is a good reply?"
+        options:
+          - { id: bare, text: "\"Check for a vowel mark. A nun can be sakinah with no sukun written.\"", correct: true, feedback: "Yes. A bare nun in this text is usually a nun sakinah." }
+          - { id: agree, text: "\"Correct. Without a round mark we should leave the word out.\"", feedback: "That would miss many places. The round mark is written mainly before throat letters." }
+          - { id: all, text: "\"Count every nun, even those with marks above or below.\"", feedback: "A nun with a vowel mark has a vowel, so it is not sakinah." }
+        unsure: "What does a nun sakinah lack?"
+        hint: "Ask what the definition says must be missing."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:18"
+        numbered: true
+        teach: |
+          This verse says that people before them denied, and it calls attention to what followed. Here, look only at the letters.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In verse 67:18, which words hold a nun sakinah?"
+        options:
+          - { id: four, text: "Only word 4, the one bare nun.", correct: true, feedback: "Yes. The nun in word 4 has no vowel. The other nuns have vowel marks." }
+          - { id: threefour, text: "Words 3 and 4, both short of a sukun.", feedback: "Word 3 has a vowel mark on its nun. Lacking a sukun is not enough." }
+          - { id: allnuns, text: "Words 3, 4, 7 and 8, every word with a nun.", feedback: "Not every nun is sakinah. Check each one for a vowel mark." }
+          - { id: none, text: "No word, because no nun has a round mark.", feedback: "A sakinah nun can be bare. Check for a vowel mark instead." }
+        unsure: "Check each nun for a mark above or below, one at a time."
+        hint: "Ask of each nun: does it carry a vowel mark?"
+        retry:
+          prompt: "Now look at verse 67:25, shown below the question. Which words hold a nun sakinah?"
+          options:
+            - { id: fivesix, text: "Words 5 and 6, the two bare nuns.", correct: true, feedback: "Yes. Neither has a vowel mark." }
+            - { id: onlyfive, text: "Word 5 only, as it is a whole short word.", feedback: "A nun sakinah can also sit inside a longer word. Check word 6 too." }
+            - { id: every, text: "Words 1, 5, 6 and 7, every word with a nun.", feedback: "The nuns in words 1 and 7 carry vowel marks." }
+      - type: verse
+        ref: "q:67:25"
+        numbered: true
+        teach: |
+          This verse is for the second try. It says that people ask when the promise will be fulfilled.
+
+recall:
+  - { id: qr-g07.u1.l2.r1, q: "What is a nun sakinah?", a: "A nun with no vowel." }
+  - { id: qr-g07.u1.l2.r2, q: "Why is looking only for a sukun not enough in this text?", a: "Many nuns with no vowel are printed bare, so you check that there is no vowel mark." }
+
+paper:
+  title: Without a screen
+  text: |
+    With a printed copy of verse 67:20 and a finger, find each nun. Say "vowel" or "no vowel" for each one, and write the numbers of the words with no vowel. A qualified listener can help you with how to say them.

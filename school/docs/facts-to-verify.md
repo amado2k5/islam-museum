@@ -431,6 +431,16 @@ No person has checked any of these.
   record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
 - **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.
 
+## Qur'an 7 (`qr-g07`), 16 December 2026: for a reciter or teacher
+
+1. Every tajwid statement, and the key of cases for 67:15 to 30 (lesson 31). No reciter has checked any of it.
+2. The nasal sound in ikhfa rests on standard teaching; the poem's line does not state it.
+3. The small mark after the last word of 67:30 is not explained. Someone who knows the Tanzil encoding should say
+   what it is.
+4. Pickthall's "Him who is in the heaven" (67:16 and 17) may need a note so that a child does not picture Allah as
+   inside a created place (ChatGPT's doubt).
+5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
+
 ## Islamic History 8 (`ih-g08`), 16 December 2026: for a historian
 
 No person has checked any of these. Arabic works are cited only through the museum's records.
@@ -441,3 +451,4 @@ No person has checked any of these. Arabic works are cited only through the muse
 - **Songhay:** that Umar was the city's chief; 1468 and 1469.
 - **Lee's translation:** old and made from an abridgement; the Mogadishu welcome, Mombasa, Kilwa.
 - **Museum records that look wrong** (not edited by the school): `polity/ghana-empire` gives Ghana a first Muslim king, Barmandana, whom reviewers place with Mali; `place/gao` identifies Ibn Battuta's city of Mali with Gao; the English of `event/mansa-musa-hajj-724` says "attendants" where the Arabic says concubines; the giraffe embassy's sender differs between `person/mansa-musa` and `event/mali-giraffe-embassy-762`.
+

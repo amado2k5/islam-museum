@@ -1,0 +1,143 @@
+id: ih-g09.u6.l22
+unit: ih-g09.u6
+number: 22
+slug: ghurids-and-tarain
+title: The road to Tarain
+question: "Who were the Ghurids, and what was Tarain?"
+outcome:
+  id: ih-g09.u6.o22
+  can: "describe the Ghurid campaign to Tarain, keeping what happened apart from praise or blame"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: campaign, term: campaign, plain: "a set of military moves made towards one aim" }
+  - { id: iqta, term: "iqta'", plain: "land or its income granted by a ruler to an officer for service" }
+  - { id: occupation, term: military occupation, plain: "holding places by armed force, without yet ruling the whole land" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two accounts of a year
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two accounts in the museum's record tell of the Ghurid leader losing a battle and later winning one. Ibn al-Athir dates the earlier defeat to 583 AH. The Encyclopaedia of Islam dates a defeat at Tarain to 587 AH (about 1191 CE).
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a careful thing to do with the two years?
+        options:
+          - id: both
+            text: Record both, each with the name of its account.
+            correct: true
+            feedback: "Yes. A reader can then see the disagreement and who stands where."
+          - id: average
+            text: Write a year halfway between them.
+            feedback: "A halfway year is in neither account. It would be our own invention."
+          - id: pick
+            text: Keep the earlier year and drop the later one without a note.
+            feedback: "Being earlier in number does not make it right. The difference should stay visible."
+        unsure: "Think about what a reader loses if one year disappears."
+        hint: "Ask whether you have any reason to reject either account."
+
+  - id: read
+    title: From Ghur to Delhi
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          The Ghurids were kings from the land of Ghur, whose rule grew strong from Firuzkuh. The historian Ibn Khaldun, as the museum's record reports him, says that in 547 AH Ala al-Din Husayn took Ghazna and burned it. His nephews, Ghiyath al-Din and Shihab al-Din, then held the state.
+
+          Their *campaign* reached India. The Encyclopaedia of Islam, as cited by the record, says that taking Lahore in about 1186 ended Ghaznavid rule there. It calls the leader Mu'izz al-Din Muhammad ibn Sam, while Ibn al-Athir speaks of Shihab al-Din. The record links both names to the same battle.
+      - type: gloss
+        term: campaign
+      - type: text
+        text: |
+          The encyclopaedia says that in 587 AH (about 1191) the Chauhans under Prithviraj defeated him at Tarain. He returned the next year and won on the same ground, and Delhi was occupied in 588 AH (about 1192). The record does not say what that occupation involved, or why Ibn al-Athir's 583 differs.
+
+          Ibn al-Athir also says that Prithviraj was captured and that he was killed. Ajmer was taken and granted as an *iqta'* to Qutb al-Din Aybak, one of the leader's mamluks, soldiers bought as slaves and trained for service.
+      - type: gloss
+        term: iqta
+      - type: example
+        title: A worked example
+        setup: "Turn a loaded sentence into a careful one."
+        moves:
+          - { label: Loaded, text: "The glorious hero crushed his foes." }
+          - { label: The act, text: "The Ghurid army defeated Prithviraj's army at Tarain." }
+          - { label: The source, text: "Delhi was occupied in 588 AH, according to the account the record cites." }
+      - type: more
+        title: How firm was the hold
+        text: |
+          The leader was assassinated in 602 AH (about 1206 CE). The historian P. Hardy, author of the Encyclopaedia article, judges that the Ghurid position in India was then a precarious *military occupation* of the chief towns of the Punjab, Sind and the Ganges-Jumna plain.
+        source: "w:museum-records"
+      - type: gloss
+        term: occupation
+      - type: safety
+        title: War and death
+        text: |
+          This lesson speaks briefly of battle and killing. If it upsets you, stop and talk to a trusted adult.
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: road
+        evidence: guided
+        prompt: Put these in order, using the Encyclopaedia's account in the lesson.
+        items:
+          - { id: lahore, text: "Lahore is taken and Ghaznavid rule in India ends." }
+          - { id: first, text: "The Ghurid leader is defeated at Tarain." }
+          - { id: second, text: "He returns and wins at Tarain." }
+          - { id: death, text: "The leader is assassinated." }
+        orders: [[lahore, first, second, death]]
+        why: "In the lesson, Lahore was taken in about 1186, the defeat came in about 1191, the return the next year, and the assassination in about 1206."
+        hint: "Ask which year each line carries in the lesson."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In an invented history, the army of Oru took the town of Tell. One invented writer calls this a splendid victory. Another calls it a dreadful day. Both say the army took the town in spring.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence should a museum label use?
+        options:
+          - id: act
+            text: "In spring the army of Oru took Tell. Writers judged this very differently."
+            correct: true
+            feedback: "Yes. It states what both report and leaves the judgements with their writers."
+          - id: splendid
+            text: "In spring the army of Oru won a splendid victory at Tell."
+            feedback: "This takes one writer's judgement as the label's own voice."
+          - id: skip
+            text: "Writers disagree about Tell, so nothing can be said about it."
+            feedback: "They disagree about the value, not about what both report."
+        reason:
+          prompt: What did you keep apart?
+          options:
+            - { id: actview, text: "What happened, and what each writer thought of it.", correct: true, feedback: "Yes. That is the skill." }
+            - { id: names, text: "The army's name, and the town's name.", feedback: "Both belong in the account. The split is elsewhere." }
+            - { id: long, text: "The shorter account, and the longer account.", feedback: "Length does not tell you which words are judgement." }
+        unsure: "Which words do both writers share?"
+        hint: "Ask which words report an event and which rate it."
+        retry:
+          prompt: "Another one. One invented writer calls a ruler's tax wise, another calls it cruel. Both say it was set at one coin a year. Which label fits?"
+          options:
+            - { id: fact, text: "The ruler set a tax of one coin a year. Writers disagree about it.", correct: true, feedback: "Yes. Shared fact first, judgements attributed." }
+            - { id: cruel, text: "The ruler set a cruel tax of one coin a year.", feedback: "Cruel is one writer's verdict, not yours." }
+            - { id: wise, text: "The ruler wisely set a tax of one coin a year.", feedback: "Wisely is one writer's verdict, not yours." }
+
+recall:
+  - { id: ih-g09.u6.l22.r1, q: "What happened at Tarain in about 1191 and 1192, according to the encyclopaedia the record cites?", a: "The Chauhans under Prithviraj defeated the Ghurid leader in about 1191. He returned and won in about 1192, and Delhi was occupied. Ibn al-Athir dates an earlier defeat to 583 AH." }
+  - { id: ih-g09.u6.l22.r2, q: "Why describe a battle without praise or blame in your own voice?", a: "So a reader can see what happened and who judged it. This is our own working rule." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: What happened, and Who judged it. Put one sentence about Tarain in the first. In the second, write the name of an account that the lesson mentions for that sentence. Under the table, note that Ibn al-Athir gives 583 AH and the encyclopaedia 587 AH for a defeat.
