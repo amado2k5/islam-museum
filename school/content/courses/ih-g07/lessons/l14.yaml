@@ -1,0 +1,149 @@
+id: ih-g07.u4.l14
+unit: ih-g07.u4
+number: 14
+slug: four-named-gates
+title: Four named gates
+question: Where did the four gates lead?
+outcome:
+  id: ih-g07.u4.o2
+  can: say what the names of the four gates record and label where their roads went as an inference
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: observe, term: observation, plain: "something you can see or read directly in what is in front of you" }
+  - { id: infer, term: inference, plain: "something you work out from clues, which could turn out wrong" }
+  - { id: equal, term: equally spaced, plain: "with the same distance between each one and the next" }
+sources: [ "w:museum-baghdad", "w:lestrange-baghdad-1900" ]
+
+steps:
+  - id: open
+    title: A name on a gate
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On a school trip in a made-up town, Sami sees an arch with the words "River Gate". He says, "So the road through here goes to the river."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Sami has read only the name on the arch. What kind of statement has he made?
+        options:
+          - id: inf
+            text: A sensible guess from the name, which he still needs to check.
+            correct: true
+            feedback: "Yes. The name is a clue. A map or a walk along the road could check it."
+          - id: seen
+            text: Something he has seen, because the word "River" is written there.
+            feedback: "He saw the word. He did not see where the road goes."
+          - id: wild
+            text: A claim with nothing behind it, because names never tell us anything.
+            feedback: "The name is a real clue. It just does not settle the matter alone."
+        unsure: "What did Sami actually see, and what did he work out?"
+        hint: "Separate the words on the arch from the road beyond it."
+
+  - id: read
+    title: Read about the gates
+    minutes: 4
+    blocks:
+      - type: text
+        text: "The record says the Round City had four equally spaced gates. Each had a name: Khurasan, Basra, Syria and Kufa. The Khurasan gate was to the north-east and the Syria gate to the north-west. The Basra and Kufa gates were on the southern side. The record used here does not describe each gate's road or say how far it went. An older study by Guy Le Strange does describe roads from the gates, but this course uses it only for the gates' directions. So this lesson treats each destination as something to work out, then check."
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
+      - type: gloss
+        term: equal
+      - type: gloss
+        term: observe
+      - type: gloss
+        term: infer
+      - type: text
+        text: |
+          Khurasan and Syria are lands. Basra and Kufa are towns in Iraq. A gate named after a place gives a good reason to think that the way through it was used to set out towards that place. That is an inference.
+
+          The Basra gate was to the south-east and the Kufa gate to the south-west. One care point: a museum record read for this course gives these two the other way round. The older study by Guy Le Strange gives them as above, from the way the river ran and where the roads led. When two sources disagree, compare them and note who says what.
+      - type: more
+        title: A second source on the gates
+        text: "Guy Le Strange, Baghdad during the Abbasid Caliphate (1900), places the Khurasan gate north-east, the Basra gate south-east, the Kufa gate south-west and the Syria gate north-west."
+        source: "w:lestrange-baghdad-1900"
+      - type: figure
+        asset: ih-g07-u4-round-city
+      - type: example
+        title: A worked example
+        setup: "Take the Khurasan gate."
+        moves:
+          - { label: Recorded, text: "A gate called Khurasan stood on the north-east side." }
+          - { label: Inferred, text: "Travellers for Khurasan probably left that way." }
+          - { label: How to check, text: "Look for a named work that describes the road from that gate." }
+
+  - id: try
+    title: Sort the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: gate-sort
+        evidence: guided
+        prompt: Using this lesson's record, sort each statement.
+        categories:
+          - { id: rec, label: The record says it }
+          - { id: inf, label: An inference from a name }
+          - { id: gap, label: Neither }
+        items:
+          - { id: four, text: The Round City had four gates., category: rec, feedback: "The record states the number." }
+          - { id: nw, text: A gate named Syria was to the north-west., category: rec, feedback: "The record gives this name and direction." }
+          - { id: road, text: People going to Kufa used the Kufa gate., category: inf, feedback: "It is reasonable from the name, but the record used here does not describe who used it." }
+          - { id: busy, text: The Syria gate was the busiest of the four., category: gap, feedback: "Neither the record nor a gate name tells how busy a gate was." }
+          - { id: days, text: It took ten days to reach Basra from the city., category: gap, feedback: "No time or distance is in the record, and a name cannot give one." }
+        hint: "Ask: is it written, or worked out from a name, or neither?"
+
+  - id: repair
+    title: A guess can be good
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          An inference is not a mistake. Careful readers make them all the time. The mistake is to say it as if the record had said it. Words such as "probably" or "the name suggests" tell your reader which kind of statement it is.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A plan of a made-up town shows a door marked "Orchard Door" on its west wall. It shows nothing outside the wall. What can you fairly say?
+        options:
+          - id: fair
+            text: There is a door on the west wall; an orchard may have lain that way.
+            correct: true
+            feedback: "Yes. You report what the plan shows and mark the rest as a maybe."
+          - id: sure
+            text: There is a door on the west wall, and an orchard stood just outside it.
+            feedback: "The first part is on the plan. The orchard is not shown, so it cannot be stated as fact."
+          - id: nothing
+            text: There is a door on the west wall, and its name can tell us nothing.
+            feedback: "A name is a clue worth mentioning, as long as you call it a clue."
+        reason:
+          prompt: Why is that fair?
+          options:
+            - { id: split, text: "It keeps what the plan shows apart from what the name only suggests.", correct: true, feedback: "Yes. Both are given, each with its own strength." }
+            - { id: trust, text: "Names on old plans are usually right, so the orchard is very likely real.", feedback: "Nothing here shows how often such names are right." }
+            - { id: safe, text: "It mentions an orchard without saying anything that a person could check.", feedback: "It can be checked: a second plan or an account might show what lay outside." }
+        unsure: "Which part is drawn on the plan, and which part comes from the name?"
+        hint: "Look for the answer that labels each part."
+        retry:
+          prompt: "Another one. A list names a \"Mill Path\" but does not say where it ends. What can you fairly say?"
+          options:
+            - { id: may, text: "There was a path with that name; it may have led to a mill.", correct: true, feedback: "Yes. The name is reported and the destination is a maybe." }
+            - { id: did, text: "There was a path with that name, and it ended at the town mill.", feedback: "The end of the path is not given." }
+            - { id: no, text: "There was no mill, because the list does not say where the path ends.", feedback: "A missing detail does not show that there was no mill." }
+
+recall:
+  - { id: ih-g07.u4.l14.r1, q: "What were the names of the four gates of the Round City?", a: "Khurasan, Basra, Syria and Kufa." }
+  - { id: ih-g07.u4.l14.r2, q: "Why is \"people going to Khurasan used this gate\" an inference?", a: "It is worked out from the gate's name. The record used here names the gate but does not describe who used it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a circle with north at the top. Mark the Khurasan gate north-east and the Syria gate north-west. Mark the Basra gate south-east and the Kufa gate south-west. Under the circle write one recorded statement and one inference, each labelled.

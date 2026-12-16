@@ -1,0 +1,159 @@
+id: ih-g07.u8.l30
+unit: ih-g07.u8
+number: 30
+slug: rulers-on-each-sketch
+title: Names on each sketch
+question: Which rulers and places belong to each map?
+outcome:
+  id: ih-g07.u8.o2
+  can: match rulers and places to the Baghdad sketch or the Córdoba sketch for 800
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: key, term: key, plain: "a list beside a map that says what each mark or label means" }
+  - { id: line, term: line, plain: "rulers from one family, one after another" }
+  - { id: independent, term: independent, plain: "not taking orders from another ruler" }
+sources: ["w:museum-baghdad", "w:museum-cordoba-mosque", "w:museum-abbasids", "w:museum-al-hakam-i"]
+
+steps:
+  - id: open
+    title: A label that needs checking
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sam is writing the *key* for his sketch of Córdoba in 800. He knows that Abd al-Rahman I belonged to the Umayyad family. He also knows that the Abbasids replaced the Umayyads as caliphs in 750.
+
+          Sam writes, "Córdoba was ruled by the Abbasid caliph in Baghdad."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you do with Sam's sentence?
+        options:
+          - id: check
+            text: Check what the record says about who ruled Córdoba before keeping it.
+            correct: true
+            feedback: "Yes. A new ruling family in one place does not show who ruled every other place."
+          - id: keep
+            text: Keep it, because the Abbasids were caliphs in the year that the map shows.
+            feedback: "They were caliphs then. That does not by itself show that they ruled Córdoba."
+          - id: damascus
+            text: Change it, so that Córdoba is ruled from Damascus by the Umayyad caliph.
+            feedback: "The Umayyad caliphate of Damascus is dated 661 to 750. Ask what the record says about 800."
+        unsure: "Which part of Sam's sentence has not been shown yet?"
+        hint: "Ask what the record says about Córdoba's own rulers."
+
+  - id: read
+    title: Who belongs where
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          **Baghdad.** The Abbasids ruled as caliphs from 750. Al-Mansur founded Baghdad. Harun al-Rashid was caliph from 786 to 809, so he was caliph in 800. Places for this sketch include the Tigris, the Round City on the west bank, the markets of al-Karkh to the south and al-Rusafa on the east bank.
+
+          **Córdoba.** It lies in al-Andalus (the Arabic name for the Muslim-ruled lands of Spain and Portugal), in southern Spain, on the right bank of the Guadalquivir. Abd al-Rahman I, a member of the Umayyad family, ruled from 756. His *line* ruled *independently* of the Abbasids until the early 11th century. So in 800 Córdoba belonged to that line. Places for this sketch include the river and the Great Mosque.
+
+          The emir of Córdoba in the year 800 was al-Hakam I, grandson of Abd al-Rahman I, who ruled from 796 to 822.
+      - type: more
+        title: The emir in 800
+        text: "The museum's record of al-Hakam I, following al-Maqqari, says he ruled in Córdoba from 180 to 206 in the Hijri calendar, which is about 796 to 822 CE."
+        source: "w:museum-al-hakam-i"
+      - type: gloss
+        term: key
+      - type: gloss
+        term: line
+      - type: gloss
+        term: independent
+      - type: example
+        title: A worked example
+        setup: "Can the key for Baghdad in 800 say \"Caliph: al-Mansur\"?"
+        moves:
+          - { label: What the record says, text: "Al-Mansur founded Baghdad, with work beginning in 762." }
+          - { label: Who was caliph in 800, text: "Harun al-Rashid, caliph from 786 to 809." }
+          - { label: A better key, text: "\"Founder: al-Mansur. Caliph in 800: Harun al-Rashid.\" Two different jobs, two labels." }
+      - type: more
+        title: The Abbasids
+        text: "The museum's record says the Abbasids ruled as caliphs from 750 to 1258."
+        source: "w:museum-abbasids"
+      - type: more
+        title: Baghdad's places
+        text: "The museum's record of Baghdad gives the Round City, al-Karkh, al-Rusafa and the years of Harun al-Rashid."
+        source: "w:museum-baghdad"
+      - type: more
+        title: Córdoba's rulers
+        text: "The museum's record of the Great Mosque of Córdoba describes Abd al-Rahman I and his line."
+        source: "w:museum-cordoba-mosque"
+
+  - id: try
+    title: Put each label on its sketch
+    minutes: 4
+    blocks:
+      - type: sort
+        id: label-sort
+        evidence: guided
+        prompt: Which key does each label belong to, for the year 800?
+        categories:
+          - { id: bag, label: Baghdad key }
+          - { id: cor, label: Córdoba key }
+        items:
+          - { id: harun, text: "Caliph in 800: Harun al-Rashid", category: bag, feedback: "He was Abbasid caliph from 786 to 809." }
+          - { id: line, text: "Ruled by the line of Abd al-Rahman I", category: cor, feedback: "His line ruled independently of the Abbasids." }
+          - { id: tigris, text: "The river Tigris", category: bag, feedback: "Baghdad was founded on the Tigris." }
+          - { id: guad, text: "The river Guadalquivir", category: cor, feedback: "Córdoba lies on the right bank of this river." }
+          - { id: karkh, text: "Markets of al-Karkh", category: bag, feedback: "The markets moved there in 773." }
+          - { id: andalus, text: "In al-Andalus", category: cor, feedback: "Al-Andalus is where Córdoba lies, in southern Spain." }
+        hint: "Ask which city the lesson's record connects with each name."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The Abbasids were the caliphs, so al-Andalus was ruled from Baghdad." The record says otherwise: Córdoba's rulers in this line were independent of the Abbasids.
+
+          A second slip is to read "Umayyad" and think of Damascus. Abd al-Rahman I came from that family, but his rule was in al-Andalus, after the Umayyad caliphate of Damascus had ended.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up record says: \"Lady Oren built the town of Fell. Her grandson Tav governed it in year 50. The town of Brook was governed by its own family, not by Tav.\" Which key is right for year 50?"
+        options:
+          - id: right
+            text: "Fell: built by Oren, governed by Tav. Brook: governed by its own family."
+            correct: true
+            feedback: "Yes. It keeps builder and governor apart, and keeps the two towns apart."
+          - id: builder
+            text: "Fell: built and governed by Oren. Brook: governed by its own family."
+            feedback: "The record names Tav as the governor in year 50. Building a town and governing it in a later year are different."
+          - id: both
+            text: "Fell: built by Oren, governed by Tav. Brook: also governed by Tav."
+            feedback: "The record says Brook had its own governing family, not Tav."
+        reason:
+          prompt: What did you have to check?
+          options:
+            - { id: each, text: "Who held each job, in which town, and in which year the key shows.", correct: true, feedback: "Yes. Name, job, place and year each need checking." }
+            - { id: fame, text: "Which person is named first in the record, since that one leads the town.", feedback: "The order of names does not say who governed. Read what each sentence says." }
+            - { id: family, text: "Whether the two towns are close, since close towns share one governor.", feedback: "The record says nothing about distance, and it says Brook had its own family." }
+        unsure: "Read one sentence at a time. Who does what, and where?"
+        hint: "Separate the person who built from the person who governed in that year."
+        retry:
+          prompt: "Another one. \"Sefa founded the club. In its fifth year Jon led it. The other club chose its own leader.\" Which label is right for year five?"
+          options:
+            - { id: jon, text: "First club: founded by Sefa, led by Jon. Other club: its own leader.", correct: true, feedback: "Yes. Founder and leader are kept apart, and so are the clubs." }
+            - { id: sefa, text: "First club: founded and led by Sefa. Other club: its own leader.", feedback: "The note says Jon led the first club in year five." }
+            - { id: shared, text: "First club: founded by Sefa, led by Jon. Other club: led by Jon too.", feedback: "The note says the other club chose its own leader." }
+
+recall:
+  - { id: ih-g07.u8.l30.r1, q: "Who was the Abbasid caliph in Baghdad in 800?", a: "Harun al-Rashid, caliph from 786 to 809." }
+  - { id: ih-g07.u8.l30.r2, q: "Was Córdoba under the Abbasids in 800?", a: "No. The line of Abd al-Rahman I ruled there independently of the Abbasids." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two boxes, "Baghdad key" and "Córdoba key". Write these on slips and place them: Harun al-Rashid; the line of Abd al-Rahman I; Tigris; Guadalquivir; al-Karkh; al-Andalus. Then write one sentence on who did not rule Córdoba in 800.

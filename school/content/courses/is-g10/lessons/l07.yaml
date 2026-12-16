@@ -1,0 +1,144 @@
+id: is-g10.u2.l7
+unit: is-g10.u2
+number: 7
+slug: maturidi-why-copying-is-not-proof
+title: Why copying was not enough
+question: What did al-Maturidi say about copying and about proof?
+outcome:
+  id: is-g10.u2.o3
+  can: explain why, for al-Maturidi, following others without proof was not enough
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: taqlid, term: taqlid, plain: "following others in a belief without proof of your own" }
+  - { id: proof, term: proof, plain: "reasoning and evidence that show what is true" }
+sources: ["w:maturidi-kitab-al-tawhid"]
+
+steps:
+  - id: open
+    title: Two families of answers
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, two people disagree about religion. Each says, "I am right and you are wrong." Each adds, "My forebears held this before me." A listener wants to know whether the second sentence can settle the quarrel.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Both people can say their forebears held their view. What do you expect this to do for the quarrel?
+        options:
+          - id: nothing
+            text: It cannot settle it, since both can say it.
+            correct: true
+            feedback: "Yes. This is the heart of al-Maturidi's point, as you will read."
+          - id: older
+            text: It settles it for the side with older forebears.
+            feedback: "Age of a family's view is not shown to make it true. The reading looks for something else."
+          - id: both
+            text: It shows that both views must be true together.
+            feedback: "The two views are opposed. A reason given by both sides does not make both true."
+        unsure: "If one sentence works equally well for two opposite views, what can it tell you about which is true?"
+        hint: "Swap the two speakers. Does the argument from forebears change?"
+
+  - id: read
+    title: al-Maturidi's argument
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: taqlid
+      - type: gloss
+        term: proof
+      - type: text
+        text: |
+          Abu Mansur al-Maturidi, who died in 333 AH, is the scholar after whom the Maturidi school of theology is named. He opens his book on divine oneness, Kitab al-Tawhid, with a plain observation.
+
+          People differ about religion. Yet each group says that it is right and that others are wrong. Each also has forebears whom it follows.
+
+          From this he concluded that following others, or taqlid, does not excuse a person, unless the one followed has a proof of reason by which his truth is known. His subject is the foundations of religion, that is, belief, not following a qualified scholar on a question of practice. The reason is simple to test: someone holding the opposite view can follow others in exactly the same way. What counts, he wrote, is a proof from reason and evidence that shows the truth.
+
+      - type: text
+        text: |
+          He also said that there are two roots by which religion is known. One is hearing, meaning report that has been passed on. The other is reason. So he was not setting report aside.
+      - type: example
+        title: A worked example
+        setup: "Test this argument: \"Our forebears held it, so it is true.\""
+        moves:
+          - { label: Swap the sides, text: "The other group can say the same about its forebears." }
+          - { label: See what follows, text: "The sentence supports two opposite views, so it cannot show which is true." }
+          - { label: Ask for what is missing, text: "A proof from reason and evidence that shows what is true." }
+      - type: more
+        title: Where this comes from
+        text: "Kitab al-Tawhid, pages 3 to 4, in the edition the course uses. The lesson restates the opening and does not quote it."
+        source: "w:maturidi-kitab-al-tawhid"
+      - type: safety
+        title: A question of your own
+        text: "This lesson reports an argument about how religion is known. It is not advice to set aside your teachers. If you have a question about your own faith or duties, take it to a parent, teacher or qualified scholar you trust."
+
+  - id: try
+    title: Sort the support
+    minutes: 4
+    blocks:
+      - type: sort
+        id: support
+        evidence: guided
+        prompt: Each invented sentence offers support for a claim. Which kind is it?
+        categories:
+          - { id: copy, label: "Only follows others" }
+          - { id: offer, label: "Offers reasoning or evidence" }
+        items:
+          - { id: fathers, text: "\"My grandparents said so, and that is enough for me.\"", category: copy, feedback: "The other side can say the same about its grandparents." }
+          - { id: crowd, text: "\"Everyone I know holds it, so I hold it too.\"", category: copy, feedback: "A different crowd can hold the opposite." }
+          - { id: argue, text: "\"Here is why the claim follows from what we both accept.\"", category: offer, feedback: "This gives reasoning the other person can examine." }
+          - { id: check, text: "\"Here is what we can look at, and why it counts in favour.\"", category: offer, feedback: "This offers evidence and says how it bears on the claim." }
+        hint: "Ask: could the opposite side use the very same sentence about its own people?"
+
+  - id: transfer
+    title: A new quarrel
+    minutes: 5
+    blocks:
+      - type: choice
+        id: newquarrel
+        evidence: independent
+        prompt: Two invented students hold opposite views about how a disputed old map was made. Each says, "My teacher told me." Using al-Maturidi's test, what is missing?
+        options:
+          - id: proof
+            text: Reasoning or evidence that shows which view is true.
+            correct: true
+            feedback: "Yes. Both have a teacher, so the teachers alone cannot decide between them."
+          - id: count
+            text: A count of which teacher has more students.
+            feedback: "A count of followers is still following. The other side could grow too."
+          - id: loud
+            text: A promise from each student that they are sure.
+            feedback: "Both can be equally sure. Sureness does not show which view is true."
+        reason:
+          prompt: Why does "my teacher told me" not decide it?
+          options:
+            - id: mirror
+              text: Each side can say it about an opposite view.
+              correct: true
+              feedback: "Yes. A support that fits both sides cannot separate them."
+            - id: lies
+              text: Teachers usually say things that are false.
+              feedback: "Nothing in the case shows that, and al-Maturidi's argument does not need it."
+            - id: young
+              text: Students are too young to hold any view.
+              feedback: "Age is not part of the argument. Look at what the sentence can do for either side."
+        unsure: "Could the second student say the first student's sentence word for word?"
+        hint: "Try the swap test: does the sentence work just as well for the other side?"
+        retry:
+          prompt: "Two invented neighbours disagree about which of two dates a family event happened. Each says, \"That is what we have always said.\" What would help to separate them?"
+          options:
+            - { id: record, text: "Something dated from the time, and a reason it fits one date.", correct: true, feedback: "Yes. This is evidence that can count for one side and against the other." }
+            - { id: repeat, text: "Each household repeating its date more often than before.", feedback: "Repetition is still the same support, and both households can repeat." }
+            - { id: elder, text: "Asking whichever neighbour speaks with more confidence.", feedback: "Confidence does not show which date is right." }
+
+recall:
+  - { id: is-g10.u2.l7.r1, q: "Why did al-Maturidi say following others does not excuse a person?", a: "Because people holding opposite views can follow their forebears in the same way, unless the one followed has a proof of reason. This concerns the foundations of belief." }
+  - { id: is-g10.u2.l7.r2, q: "Which two roots of knowing religion did he name?", a: "Hearing, meaning report passed on, and reason." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one argument for an invented claim that rests only on who holds it. Now rewrite it for the opposite claim, changing only the claim. If it still works, it cannot decide. Then write a second argument that gives a reason or a piece of evidence. Check: your first pair should look the same apart from the claim; your second argument should say what counts in favour and why.

@@ -1,0 +1,139 @@
+id: is-g10.u7.l28
+unit: is-g10.u7
+number: 28
+slug: hima-and-waqf
+title: Reserved pasture and lasting gifts
+question: How did institutions protect pasture and hold property for good?
+outcome:
+  id: is-g10.u7.o4
+  can: describe hima and waqf and their conditions as the sources report them
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: hima, term: hima, plain: "unused land that a ruler keeps for particular herds" }
+  - { id: waqf, term: waqf, plain: "property dedicated to a named benefit, ordinarily kept and not sold or inherited as private property" }
+  - { id: yield, term: yield, plain: "what a property brings in, such as crops or rent" }
+sources: ["h:bukhari-2370", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Two puzzles
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, one field is fenced for the weak animals of the poor. A well-wisher also wants her orchard to go on helping others after she dies.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would an arrangement need, so that the orchard keeps helping and is not sold away?
+        options:
+          - id: held
+            text: A promise that the orchard is held and its fruit goes to named people.
+            correct: true
+            feedback: "A good idea to test. Look at what the second institution does."
+          - id: sold
+            text: A sale of the orchard, with the money shared out once among neighbours.
+            feedback: "That helps once. Look for something that goes on helping."
+          - id: heirs
+            text: A wish that her heirs will probably keep helping if they can.
+            feedback: "A hope can fail. Look for something that binds the property itself."
+        unsure: "What happens to property when someone dies, and how could that be changed?"
+        hint: "Ask what must be kept and what may be used."
+
+  - id: read
+    title: Hima and waqf
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-2370"
+        teach_heading: A report about reserves
+        teach: |
+          A report in Sahih al-Bukhari (number 2370), narrated by al-Sa'b ibn Jaththamah, says that no reserve of pasture may be set aside except for Allah and His Messenger.
+        applies: |
+          The report limits who may claim pasture for a reserve. What scholars are reported to allow a ruler is set out below. This lesson does not have their reasoning for how the two fit together, so it does not guess.
+      - type: gloss
+        term: hima
+      - type: gloss
+        term: waqf
+      - type: gloss
+        term: yield
+      - type: text
+        text: |
+          The museum's records, drawing on a Kuwaiti encyclopaedia of jurisprudence, say that most jurists allow a ruler to keep a *hima*, for example for camels given as zakat and for weak herds. The conditions they report: the ruler sets it, it serves Muslims as a public purpose, it is not private property, and it is small, so that it does not crowd others out. The ruler may not keep it for himself. A later ruler's reserve may be lifted when the public interest needs it.
+      - type: text
+        text: |
+          A *waqf* is different. A person who intends a good deed sets property aside and names who benefits from its yield. Ordinarily the property is preserved, not sold or inherited as private property. The schools of law differ on conditions, on ending it and on exchanging the property.
+      - type: more
+        title: Examples the records give
+        source: "w:museum-records"
+        text: |
+          The records say that reports have Prophet Muhammad protecting al-Naqi' and al-Rabadha, and Umar and Uthman doing the same. For waqf, they give Umar's land at Khaybar as an example, and say that schools, fountains and bridges were run from such endowments.
+      - type: figure
+        asset: is-g10-u7-waqf
+      - type: example
+        title: A worked example
+        setup: "An invented merchant says a shop is waqf and its rent pays for a well."
+        moves:
+          - { label: What is held, text: "The shop: ordinarily kept, not sold or inherited as private property." }
+          - { label: What is used, text: "The rent, which is the yield." }
+          - { label: Who benefits, text: "Those the founder named, here the users of the well." }
+
+  - id: try
+    title: Which is which?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Is each description about a hima or a waqf, as this lesson reports them?
+        categories:
+          - { id: hima, label: "Hima" }
+          - { id: waqf, label: "Waqf" }
+        items:
+          - { id: i1, text: "A ruler keeps a small piece of unused land for weak herds.", category: hima, feedback: "A ruler setting aside unused land for herds is a hima." }
+          - { id: i2, text: "A person names who benefits from the rent of a house held for good.", category: waqf, feedback: "Holding property and naming who benefits from its yield is waqf." }
+          - { id: i3, text: "A reserve may be lifted when the public interest needs it.", category: hima, feedback: "This is said of a later ruler and a reserve." }
+          - { id: i4, text: "The property is ordinarily not inherited as private property.", category: waqf, feedback: "This is part of how waqf holds property." }
+        hint: "Ask: is it land kept for herds, or property held so that its yield is given?"
+
+  - id: transfer
+    title: Test a claim
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In an invented history, a ruler fences a very large plain and grazes only his own horses there. A poet calls it a hima for the public.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Using the conditions reported above, what is the most careful reply?
+        options:
+          - id: fails
+            text: It does not fit the conditions reported, since it is large and kept for himself.
+            correct: true
+            feedback: "Yes. Two of the reported conditions are missing. You judged the case against the report, not the man's heart."
+          - id: fits
+            text: It fits the conditions reported, since a ruler is the person who set it aside.
+            feedback: "Being set by a ruler is one condition. Check the others."
+          - id: waqf
+            text: It is a waqf, since the plain is now held back and not used by everyone.
+            feedback: "Waqf means property set aside with a named beneficiary of its yield. Nothing here says so."
+        unsure: "List the reported conditions and check the case against each."
+        hint: "One condition met does not mean all are met."
+        retry:
+          prompt: "An invented family says: we have set aside our mill as waqf, but we will sell it next year. What is the careful reply?"
+          options:
+            - { id: clash, text: "An ordinary sale does not fit waqf; ask a scholar about exceptions.", correct: true, feedback: "Yes. A waqf is ordinarily kept, and the schools differ on ending and exchanging it." }
+            - { id: fine, text: "Selling fits waqf, since the founders own the mill and may decide.", feedback: "The account you read says waqf property is ordinarily not sold as private property." }
+            - { id: hima, text: "It is a hima, since the family has set the mill aside for now.", feedback: "A hima in this lesson is land a ruler keeps for herds." }
+
+recall:
+  - { id: is-g10.u7.l28.r1, q: "What conditions do the museum's records report for a ruler's hima?", a: "Set by the ruler, serving Muslims, not private property, small so as not to crowd others out, and not kept by the ruler for himself. A later ruler's reserve may be lifted when the public interest needs it." }
+  - { id: is-g10.u7.l28.r2, q: "What is a waqf?", a: "Property a person sets aside as a good deed, ordinarily kept and not sold or inherited as private property, with the yield going to those named. Schools differ on conditions, ending and exchange." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards, hima and waqf. On each write who sets it up, what is held and who benefits, using this lesson. Then add the report numbered 2370 in your own words. Check: did you say that the hima conditions come from the museum's records, and that schools differ on details of waqf?

@@ -1,0 +1,133 @@
+id: is-g11.u4.l14
+unit: is-g11.u4
+number: 14
+slug: nothing-hidden
+title: Nothing hidden
+question: What counts as hiding the truth in a deal?
+outcome:
+  id: is-g11.u4.o2
+  can: spot concealment in a sale and rewrite a notice so that nothing that matters is hidden
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: defect, term: defect, plain: "a fault that makes something less good than it appears" }
+  - { id: conceal, term: conceal, plain: "to keep something hidden that the other person needs to know" }
+sources: ["q:83:1-3", "q:17:35", "h:muslim-102"]
+
+steps:
+  - id: open
+    title: A crate of apples
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a fictional school fair, a stall sells crates of apples. The top layer is bright. Under it, several apples are bruised. The sign says, "Fresh apples." The seller says, "Nothing on my sign is false."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Can a sale be unfair if every word on the sign is true?
+        options:
+          - id: yes
+            text: Yes, if something important is hidden.
+            correct: true
+            feedback: "The report you read next is about exactly such a heap."
+          - id: no
+            text: No, because only false words make a sale unfair.
+            feedback: "Look at what the buyer believes after seeing the top layer. Then read on."
+          - id: price
+            text: Only if the price is very high.
+            feedback: "Price matters in some ways, but think about what the buyer knows."
+        unsure: "What would the buyer expect to find under the top layer?"
+        hint: "Think about the difference between what is shown and what is there."
+
+  - id: read
+    title: Verses and a report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:83:1-3"
+        teach: |
+          The verses warn the defrauders: those who demand full measure when they take from people, but cause them loss when they measure or weigh for them.
+      - type: source
+        ref: "q:17:35"
+        teach: |
+          People are told to give full measure when they measure and to weigh with a right balance. That is fitting, and better in the end.
+      - type: source
+        ref: "h:muslim-102"
+        teach: |
+          A report in Sahih Muslim (number 102), narrated by Abu Hurayrah, says that Prophet Muhammad passed a heap of food for sale, found it wet inside, and told the seller to put the wet part where buyers could see it: whoever deceives is not of me.
+        applies: |
+          Hiding a fault that matters is deceit, even without a false word. The last words are a grave warning about conduct. We do not use them to judge any real person's faith.
+      - type: text
+        text: |
+          A useful test is to ask what the buyer would do if they knew everything you know. If they would pay less, choose another item or walk away, then the fact matters. Pointing it out costs the seller something, but it lets the other person decide freely. A faint note, a confusing phrase or silence until someone asks does not do that job.
+      - type: text
+        text: |
+          Telling about a fault is honesty, but it does not make an unsafe thing safe. Something that could hurt a person should not be sold or used until it has been checked or repaired.
+      - type: gloss
+        term: defect
+      - type: gloss
+        term: conceal
+      - type: example
+        title: A worked example
+        setup: "A fictional notice: \"Backpack for sale. Recently cleaned.\" The inside zip is broken."
+        moves:
+          - { label: Check, text: "Would a buyer choose differently if they knew about the zip?" }
+          - { label: Spot it, text: "The broken zip is hidden behind a true statement about cleaning." }
+          - { label: Rewrite, text: "\"Backpack for sale. Recently cleaned. The inside zip is broken.\"" }
+
+  - id: try
+    title: Spot concealment
+    minutes: 5
+    blocks:
+      - type: sort
+        id: spot
+        evidence: guided
+        prompt: Which sales hide something that matters?
+        categories:
+          - { id: hide, label: Hides something that matters }
+          - { id: open, label: Nothing important hidden }
+        items:
+          - { id: a, text: "A box of pens is sold as new; some are dry and the seller knows.", category: hide, feedback: "The buyer would want to know." }
+          - { id: b, text: "A scratched phone case is shown, with the scratch pointed out.", category: open, feedback: "The fault is visible and stated." }
+          - { id: c, text: "A seller weighs grain with a thumb resting on the scale.", category: hide, feedback: "This shortchanges the buyer by measure." }
+          - { id: d, text: "A secondhand book is sold with a note that a page is missing.", category: open, feedback: "The defect is made clear." }
+        hint: "Ask whether the buyer can know before choosing."
+
+  - id: use
+    title: Rewrite a notice
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional stall sells a wooden box with a deep scratch inside the lid. Which notice hides nothing that matters?
+        options:
+          - id: clear
+            text: "\"Wooden box. Deep scratch inside the lid.\""
+            correct: true
+            feedback: "Yes. It names the fault plainly, so a buyer can decide."
+          - id: tiny
+            text: "\"Wooden box. Closes well.\" with a note about the scratch on the underside."
+            feedback: "A note placed where few will look still hides the fault."
+          - id: vague
+            text: "\"Wooden box with character.\""
+            feedback: "A vague phrase does not tell the buyer what is wrong."
+        unsure: "Which notice lets the buyer decide with the truth?"
+        hint: "Ask where the fault is shown and how plain the words are."
+        retry:
+          prompt: "A new one. A fictional box of new notebooks has water-stained ones underneath. What should the seller do?"
+          options:
+            - { id: show, text: "Put the stained notebooks where they can be seen and label them.", correct: true, feedback: "Yes. It follows the report's example of making the hidden part visible." }
+            - { id: cover, text: "Keep them underneath and hope they sell first.", feedback: "This keeps the fault hidden." }
+            - { id: say, text: "Answer honestly only if a buyer happens to ask.", feedback: "Waiting for a question still hides it from most buyers." }
+
+recall:
+  - { id: is-g11.u4.l14.r1, q: "What did the report about the wet heap tell the seller to do?", a: "To put the wet part where buyers could see it." }
+  - { id: is-g11.u4.l14.r2, q: "What do 83:1-3 warn against?", a: "Taking full measure for oneself but causing others loss when measuring or weighing for them." }
+paper:
+  title: Without a screen
+  text: |
+    Write a sales notice for an imaginary used item that has one fault. Show it once hiding the fault and once showing it. Underline what changed and say why a buyer needs it.

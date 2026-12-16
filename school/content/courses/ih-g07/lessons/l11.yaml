@@ -1,0 +1,158 @@
+id: ih-g07.u3.l11
+unit: ih-g07.u3
+number: 11
+slug: a-capital-on-the-tigris
+title: A city after a change
+question: Why did a new capital follow?
+outcome:
+  id: ih-g07.u3.o3
+  can: put the change of 750 and the founding of Baghdad in order, and tell a recorded fact from a guess about reasons
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: capital, term: capital, plain: "the city that is the centre of rule" }
+  - { id: inference, term: inference, plain: "something you work out from clues but are not told" }
+sources: ["w:museum-baghdad", "w:museum-abbasids"]
+
+steps:
+  - id: open
+    title: A why question
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Hana, reads two lines. "750: the Abbasids replace the Umayyads." "762: work begins on Baghdad." She says, "I know why they built it. They disliked the old capital."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Hana's two lines tell her about why Baghdad was built?
+        options:
+          - id: order
+            text: That it came after the change of rule, but not the reason for it.
+            correct: true
+            feedback: "Yes. The lines give an order in time. A reason would need a further clue."
+          - id: dislike
+            text: That the new rulers built it because they disliked the old capital.
+            feedback: "Neither line says what anyone liked or disliked. That would be a guess."
+          - id: none
+            text: That the two events cannot be connected with each other in any way.
+            feedback: "They may well be connected. The lines alone do not show how."
+        unsure: "Look for the word 'because' in either line."
+        hint: "Ask what comes first, and whether any line gives a reason."
+
+  - id: read
+    title: Read what is recorded
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Al-Mansur founded Baghdad on the river Tigris. Work began in 762, which is 145 in the Hijri calendar. The palace, mosque and offices were finished by 763, and the Round City by 766. It was called Madinat al-Salam. It was built on the west bank, where a village called Baghdad had been. So the place already had a name and some history before the new city rose there.
+
+          Baghdad became the new *capital*. The record says the Abbasids looked east for a capital that would stand for their family, and that al-Mansur was not satisfied with the places tried before. It also gives reasons for the *site*: a fertile plain on both sides of the river, the road to Khurasan, caravan routes meeting there, canals that could help defend it, a central position and a mild climate. Report these as what the record says. Anything beyond them is your own *inference*, and you should label it so.
+      - type: gloss
+        term: capital
+      - type: gloss
+        term: inference
+      - type: more
+        title: Where these facts come from
+        text: "They come from the Islam Museum's record of Baghdad. The school has not opened the older books that the record cites."
+        source: "w:museum-baghdad"
+      - type: more
+        title: The family that came to power
+        text: "The record of the Abbasid caliphate gives the year 750 for the change of rule."
+        source: "w:museum-abbasids"
+      - type: example
+        title: A worked example
+        setup: "Hana wants to say something about why. Here is a careful way."
+        moves:
+          - { label: Recorded, text: "Work on Baghdad began in 762, after the change of 750." }
+          - { label: Reported, text: "The record says the new family looked east for a capital that would stand for it." }
+          - { label: Guess, text: "Perhaps al-Mansur also wanted to be far from his rivals. This is my inference." }
+          - { label: How to check, text: "For the guess, look for a source that states it, and ask who wrote it and when." }
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: "Put these events in order, earliest first. Use the dates in the lesson."
+        items:
+          - { id: done, text: The Round City is finished. }
+          - { id: change, text: The Abbasids replace the Umayyads. }
+          - { id: offices, text: "The palace, mosque and offices are finished." }
+          - { id: start, text: Work begins on Baghdad. }
+        orders:
+          - [change, start, offices, done]
+        why: "The dates are 750, then 762, then by 763, then by 766."
+        hint: "Find the year that belongs to each line before you move any of them."
+      - type: choice
+        id: label
+        evidence: guided
+        prompt: "Which of these sentences is an inference?"
+        options:
+          - id: guess
+            text: "\"The new rulers disliked everyone who lived in Kufa.\""
+            correct: true
+            feedback: "Yes. It speaks of what someone wanted, and no clue in the lesson states that."
+          - id: river
+            text: "\"Baghdad was founded on the river Tigris.\""
+            feedback: "The lesson states this as part of the record."
+          - id: year
+            text: "\"Work on the city began in the year 762.\""
+            feedback: "The lesson states this year from the record."
+        unsure: "Which sentence did the lesson not tell you?"
+        hint: "Ask of each sentence: is it stated, or worked out?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "After" is not the same as "because". The city came twelve years after the change of rule. That fits more than one explanation. You may offer a guess if you say it is a guess and say what would test it. A writer who says "perhaps" has told you honestly how sure to be.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up club diary says: \"January: Rayan becomes leader. March: the club moves to the hall.\" A pupil says Rayan moved it to get more space. What is the best reply?"
+        options:
+          - id: check
+            text: The move came later; the diary gives no reason, so space is only a guess.
+            correct: true
+            feedback: "Yes. You kept the order, marked the guess and left it open to checking."
+          - id: space
+            text: That must be right, since a hall has more space and the move came later.
+            feedback: "A hall may well be larger, but that does not show why the club moved."
+          - id: wrong
+            text: That must be wrong, since the diary does not mention space anywhere.
+            feedback: "Silence does not show that the guess is false. It shows that it is untested."
+        reason:
+          prompt: What would help most to test the guess?
+          options:
+            - { id: note, text: "A note from the time that says why the club moved.", correct: true, feedback: "Yes. A statement about the reason is what is missing." }
+            - { id: size, text: "A plan that shows how large the hall and the old room are.", feedback: "Sizes show the hall could give more space, not that this was why." }
+            - { id: date, text: "A second diary that gives the same two months and nothing else.", feedback: "That supports the order. It says nothing about the reason." }
+        unsure: "Does the diary say why anything happened?"
+        hint: "Separate three things: the order, the guess and the proof."
+        retry:
+          prompt: "Another one. \"May: new head gardener. June: a pond is dug.\" Someone says the gardener wanted frogs. What is the best reply?"
+          options:
+            - { id: guess, text: "The pond came later; wanting frogs is a guess until something says so.", correct: true, feedback: "Yes. Order is recorded and the motive is not." }
+            - { id: yes, text: "It is right, as a pond is where frogs live and the dates fit well.", feedback: "Ponds have many uses. The notes give no motive." }
+            - { id: no, text: "It is wrong, as two short notes can never tell us anything at all.", feedback: "The notes do tell the order and that a pond was dug." }
+
+recall:
+  - { id: ih-g07.u3.l11.r1, q: "When did work on Baghdad begin, and on which river is the city?", a: "In 762 (145 in the Hijri calendar), on the Tigris." }
+  - { id: ih-g07.u3.l11.r2, q: "What is the difference between a recorded fact and an inference?", a: "A recorded fact is stated by the source. An inference is worked out from clues, and should be labelled as yours, with the clues." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write 750, 762, 763 and 766 down the left of a page. Beside each, write what the record says. Under the list, write one guess about why the city was built. Start it with "I guess that", and add what you would look for to test it.

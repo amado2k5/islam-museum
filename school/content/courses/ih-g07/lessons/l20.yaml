@@ -1,0 +1,149 @@
+id: ih-g07.u5.l20
+unit: ih-g07.u5
+number: 20
+slug: gaps-in-the-library-record
+title: The gaps in the record
+question: What can we not know about it?
+outcome:
+  id: ih-g07.u5.o4
+  can: tell apart what is recorded, what the record calls uncertain and what it does not mention
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: uncertain, term: uncertain, plain: "not settled: the evidence does not let us say for sure" }
+  - { id: silent, term: silent, plain: "of a record: it says nothing either way about a point" }
+  - { id: check, term: check, plain: "to look for good evidence before saying something is so" }
+sources: [ "w:museum-bayt-al-hikma" ]
+
+steps:
+  - id: open
+    title: A model of the library
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra is making a model of the House of Wisdom for a class display. She plans a round hall, a blue door and fifty desks. "We know all about it," she says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Yusra do about the round hall, the blue door and the fifty desks?
+        options:
+          - id: label
+            text: Check a record, and label anything she still has to make up as made up.
+            correct: true
+            feedback: "Yes. A model may need choices, but a viewer should know which parts are her own."
+          - id: keep
+            text: Keep them all, because a model is allowed to show whatever looks likely.
+            feedback: "Looking likely is not evidence. A viewer could take her choices as facts."
+          - id: drop
+            text: Stop the model, because nothing about the library can ever be shown.
+            feedback: "Some things are recorded, such as that it was a library with copying. Those can be shown."
+        unsure: "Imagine a visitor asking about the blue door. What could Yusra honestly answer?"
+        hint: "Ask how a viewer would know which parts came from a source."
+
+  - id: read
+    title: Read for the gaps
+    minutes: 4
+    blocks:
+      - type: text
+        text: The House of Wisdom was a library in Baghdad. Al-Rashid laid its foundation and al-Mamun developed it. Books on medicine and other subjects were translated, from Greek and Persian, and scribes copied. The record says that its system and exact place are uncertain. The record does not mention a round hall, a door colour or desks. That does not show there were none.
+      - type: more
+        title: What the record says, and what it leaves open
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-bayt-al-hikma
+      - type: gloss
+        term: uncertain
+      - type: gloss
+        term: silent
+      - type: gloss
+        term: check
+      - type: example
+        title: A worked example
+        setup: "Where does \"It had fifty desks\" belong?"
+        moves:
+          - { label: Look, text: "Is a number of desks in the record? No." }
+          - { label: Name the kind, text: "The record is silent. It does not call this point uncertain; it does not raise it." }
+          - { label: Say it safely, text: "\"I have not found anything about desks in this record.\"" }
+      - type: text
+        text: |
+          When people enjoy a story about a famous place, details tend to gather round it. A picture, a film or a confident speaker can make a guess feel like memory. The way to check safely is to ask where each detail comes from.
+
+          If you find no source, you do not have to say the detail is false. Say that you have not seen evidence for it. Then you can look in another reliable work, or ask a teacher or librarian to help you find one.
+
+  - id: try
+    title: Three kinds of answer
+    minutes: 4
+    blocks:
+      - type: sort
+        id: three-kinds
+        evidence: guided
+        prompt: Sort each point about the House of Wisdom.
+        categories:
+          - { id: recorded, label: Recorded }
+          - { id: unsure-kind, label: Called uncertain }
+          - { id: silent, label: Not mentioned }
+        items:
+          - { id: copy, text: "Whether scribes copied", category: recorded, feedback: "The record says scribes copied." }
+          - { id: place, text: "Exactly where it stood", category: unsure-kind, feedback: "The record itself says the exact place is uncertain." }
+          - { id: system, text: "What system it had", category: unsure-kind, feedback: "The record itself says the system is uncertain." }
+          - { id: colour, text: "The colour of its door", category: silent, feedback: "Nothing about a door is raised." }
+          - { id: med, text: "Whether books on medicine were translated", category: recorded, feedback: "Medicine is named." }
+          - { id: desks, text: "How many desks it had", category: silent, feedback: "No desks are mentioned." }
+        hint: "Ask: is it told, is it called uncertain, or is it never raised?"
+
+  - id: repair
+    title: Silent is not no
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The record does not say" is different from "it was not there". A silent record gives no answer either way. It is also different from giving up: we can still say firmly what is recorded, and look for other reliable evidence about the rest.
+      - type: figure
+        asset: ih-g07-u5-library-three-boxes
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An old club notebook says the club met in a room with a piano. It says nobody is sure which room. It says nothing about chairs.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A friend says, "So the club had no chairs." What is the best reply?
+        options:
+          - id: silent
+            text: "\"The notebook says nothing about chairs, so it cannot show that either way.\""
+            correct: true
+            feedback: "Yes. It separates silence from a denial."
+          - id: agree
+            text: "\"That must be right, since a careful writer would have listed the chairs.\""
+            feedback: "Writers leave out many ordinary things. A missing item is not a statement that it was missing."
+          - id: surely
+            text: "\"That is wrong, since a club room with a piano would surely have chairs.\""
+            feedback: "It may be likely, but the notebook does not settle it. Likely is not the same as recorded."
+        reason:
+          prompt: Which point does the notebook call uncertain?
+          options:
+            - { id: room, text: "Which room the club met in.", correct: true, feedback: "Yes. It says nobody is sure of it." }
+            - { id: chairs, text: "Whether there were chairs.", feedback: "It does not raise chairs at all, so it does not call them uncertain." }
+            - { id: piano, text: "Whether there was a piano.", feedback: "It states the room had a piano." }
+        unsure: "Look for three things: what is told, what is called unsure, and what is missing."
+        hint: "Ask whether the notebook denies chairs or simply never raises them."
+        retry:
+          prompt: "Another one. A diary says a class grew beans, that the harvest date is unsure, and nothing about watering. A friend says, \"Nobody watered them.\" What is best?"
+          options:
+            - { id: quiet, text: "\"The diary is silent on watering, so it does not show that.\"", correct: true, feedback: "Yes. No statement either way." }
+            - { id: yes, text: "\"Right, or the diary would surely have mentioned it.\"", feedback: "Ordinary jobs often go unwritten." }
+            - { id: no, text: "\"Wrong, because beans cannot grow without water.\"", feedback: "That uses what you know about plants. It does not tell who did it, and the diary still says nothing." }
+
+recall:
+  - { id: ih-g07.u5.l20.r1, q: "Which two things about the House of Wisdom does the record call uncertain?", a: "Its system and its exact place." }
+  - { id: ih-g07.u5.l20.r2, q: "What is the difference between uncertain and not mentioned?", a: "Uncertain: the record raises the point and says it is not settled. Not mentioned: the record says nothing either way." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes: "Recorded", "Called uncertain", "Not mentioned". Sort these: it was a library; scribes copied; its exact place; its system; the colour of a door; the number of desks. Under the boxes write one sentence that begins "We can firmly say" and one that begins "We cannot say".

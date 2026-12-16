@@ -1,0 +1,165 @@
+id: is-g11.u5.l17
+unit: is-g11.u5
+number: 17
+slug: held-in-trust
+title: Held in trust
+question: What does it mean to hold wealth as a trust?
+outcome:
+  id: is-g11.u5.o17
+  can: explain wealth as a trust using two verses, and say what the word trust does not allow
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: trust, term: trust, plain: "something put in your care that you must answer for" }
+  - { id: steward, term: steward, plain: "a person who looks after something and uses it responsibly" }
+  - { id: interpret, term: interpretation, plain: "a reader's explanation of what a text means or how it applies" }
+sources: ["q:57:7", "q:2:30"]
+
+steps:
+  - id: open
+    title: A question about ownership
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up town of Larkfield, Nadim earns money repairing clocks. A friend tells him, "You worked for it, so it is yours and nobody can ask anything of you." Another says, "It is held in trust, so really it belongs to everyone."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, which idea do you expect the word trust to carry?
+        options:
+          - id: answer
+            text: The holder has it in care and has duties about how it is used.
+            correct: true
+            feedback: "That is the idea the lesson will test against the verses. Keep it as a prediction until you have read them."
+          - id: shared
+            text: The holder keeps it only until another person asks to have it.
+            feedback: "That would make it easy for anyone to claim anything. As you read, look for whether either verse says so."
+          - id: free
+            text: The holder may use it in any way at all, because it was earned.
+            feedback: "A trust usually comes with something to answer for. Check the verses for who the holder is asked to think of."
+        unsure: "Think of a key lent to a caretaker. What may the caretaker do with it, and what may they not do?"
+        hint: "Ask what changes when something is put in your care."
+
+  - id: read
+    title: Two verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:57:7"
+        teach_heading: What this verse says
+        teach: |
+          The verse tells people to believe in Allah and His messenger and to spend from what He has made them *trustees* of. It adds that those who believe and spend rightly will have a great reward.
+        applies: |
+          The verse speaks to the one holding wealth and asks that person to spend. It does not say how much, on whom, or in what form.
+      - type: gloss
+        term: trust
+      - type: source
+        ref: "q:2:30"
+        teach_heading: What this verse says
+        teach: |
+          Allah tells the angels that He is about to place a viceroy, a deputy, in the earth. The angels ask about the harm that may be done there. Allah answers that He knows what they do not.
+        applies: |
+          This verse does not mention money. Reading it beside 57:7, as this course does, is an *interpretation*: human beings have a role on earth, and what they hold is part of it.
+      - type: gloss
+        term: interpret
+      - type: text
+        text: |
+          Put together, the two verses support the idea of a *steward*. A steward may use what is in their care, yet cannot treat that care as free of any duty.
+      - type: gloss
+        term: steward
+      - type: figure
+        asset: is-g11-u5-held-in-care
+      - type: example
+        title: A worked example
+        setup: "Nadim has some money left after paying for what he needs."
+        moves:
+          - { label: Source says, text: "57:7 asks trustees to spend from what they have been made trustees of." }
+          - { label: I infer, text: "Spending some of what is left on others fits the idea of a trust." }
+          - { label: Not settled, text: "Neither verse fixes an amount for Nadim or names who should receive it." }
+
+  - id: try
+    title: Say what is supported
+    minutes: 4
+    blocks:
+      - type: sort
+        id: supported
+        evidence: guided
+        prompt: Sort each sentence about the two verses.
+        categories:
+          - { id: says, label: "A verse says this" }
+          - { id: reads, label: "A reader adds this" }
+        items:
+          - { id: s1, text: "People are told to spend from what they have been made trustees of.", category: says, feedback: "This is in 57:7." }
+          - { id: s2, text: "Allah said He was about to place a viceroy in the earth.", category: says, feedback: "This is in 2:30." }
+          - { id: s3, text: "A trustee must give away exactly half of what is left.", category: reads, feedback: "Neither verse gives any amount. A number here is the reader's own." }
+          - { id: s4, text: "Being a viceroy includes how a person handles money.", category: reads, feedback: "This may be a fair interpretation, but 2:30 does not mention money." }
+          - { id: s5, text: "Those who believe and spend rightly are promised a great reward.", category: says, feedback: "This is in 57:7." }
+        hint: "For each sentence, ask: can I point to these words, or did someone draw a conclusion?"
+
+  - id: repair
+    title: What trust does not mean
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to hear that wealth is a trust and conclude that anyone may take it. The verses do not say that. 57:7 asks the trustee to spend. It does not hand the trustee's goods to a passer-by.
+      - type: choice
+        id: take
+        evidence: guided
+        prompt: A neighbour says, "Your bicycle is only a trust, so I can borrow it without asking." What is the best reply?
+        options:
+          - id: ask
+            text: A trust gives me duties. It does not give you a right to take it.
+            correct: true
+            feedback: "Yes. The verse addresses the holder. Nothing in it lets someone else take what the holder has."
+          - id: agree
+            text: That is right, because nothing held in trust has any real holder.
+            feedback: "57:7 speaks to particular people as trustees, so there are holders. Read who is being asked to spend."
+          - id: never
+            text: No one may ever benefit from anything that another person holds.
+            feedback: "The verse asks for spending, so others can benefit. It is the holder who is asked to give."
+        unsure: "Who is being spoken to in 57:7, and what are they asked to do?"
+        hint: "Ask whom the verse asks to act."
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The made-up Elm Street garden club has a shed of tools. Its keeper, Sana, is asked to look after them.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan treats the tools as a trust?
+        options:
+          - id: care
+            text: Sana lends them for club work, keeps them repaired and records where each one is.
+            correct: true
+            feedback: "Yes. She uses them for their purpose, looks after them and can answer for them."
+          - id: keep
+            text: Sana locks them away so that nothing can break, and lends none to anyone.
+            feedback: "Nothing gets broken, but the tools do not serve their purpose. A steward is asked to use things well, not only to guard them."
+          - id: own
+            text: Sana takes the best ones home to keep, since she is the one who holds the key.
+            feedback: "Holding the key is not the same as owning. She has a duty about the tools, not a claim on them."
+        unsure: "Ask two things: are the tools used for their purpose, and can Sana answer for them?"
+        hint: "Which keeper could give a good account at the end of the year?"
+        retry:
+          prompt: "Another one. Omar is asked to hold the club's seed money until spring. Which plan treats it as a trust?"
+          options:
+            - { id: book, text: "He writes down every amount and spends it only as the club agreed.", correct: true, feedback: "Yes. It is used as agreed and he can show what happened to it." }
+            - { id: lend, text: "He lends it to a cousin for a while, meaning to put it back later.", feedback: "The money was put in his care for the club. Using it for something else is not what he was trusted with." }
+            - { id: mine, text: "He spends a little on himself, because he does the work of keeping it.", feedback: "Doing the work of keeping it does not make it his. Nothing was agreed about paying him." }
+
+recall:
+  - { id: is-g11.u5.l17.r1, q: "What does 57:7 ask people to do with what they are made trustees of?", a: "To spend from it, with belief in Allah and His messenger. The verse does not fix an amount." }
+  - { id: is-g11.u5.l17.r2, q: "Why is it an interpretation to apply 2:30 to money?", a: "The verse speaks of placing a viceroy in the earth and does not mention money. Linking it to wealth is a reader's conclusion." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "A verse says" and "I infer". Write two sentences under each about wealth as a trust, using 57:7 and 2:30. Then add one line that begins "Neither verse settles".

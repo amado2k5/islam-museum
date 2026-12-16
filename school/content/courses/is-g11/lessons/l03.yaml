@@ -1,0 +1,167 @@
+id: is-g11.u1.l3
+unit: is-g11.u1
+number: 3
+slug: when-faith-differs
+title: Two faiths, one tie
+question: What changes when parents and a child differ in faith?
+outcome:
+  id: is-g11.u1.o3
+  can: explain how a passage and a report keep kindness together with faithfulness
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: faithfulness, term: faithfulness, plain: "staying true to what you believe" }
+  - { id: ties, term: family ties, plain: "the links of care and contact between relatives" }
+  - { id: obey, term: obey, plain: "to do what someone tells you to do" }
+sources: ["q:31:14-15", "h:bukhari-2620"]
+
+steps:
+  - id: open
+    title: A hard either-or
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a fictional story, Samira has come to believe something her mother does not. A classmate tells the story's narrator, "Now Samira has only two choices: give up her faith, or give up her mother."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the sources to show?
+        options:
+          - { id: both, text: "A way to hold to belief and still treat a parent well.", correct: true, feedback: "That is worth testing. Read the passage and report to see whether they support it, and where they stop." }
+          - { id: faith, text: "That a different faith ends the duty to be kind.", feedback: "Keep that as a guess to test. Look for what the passage says about life in this world." }
+          - { id: yield, text: "That a child must accept whatever a parent believes.", feedback: "Keep that as a guess to test. Look for what the passage says about obeying." }
+        unsure: "Is it possible to say no to one request and yes to kindness?"
+        hint: "Think of refusing one thing while still caring for the person who asked."
+
+  - id: read
+    title: Read the passage and the report
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:31:14-15"
+        teach_heading: What the passage says
+        teach: |
+          God enjoins people concerning their parents, recalling what a mother bears in carrying a child, with weaning in two years, and says to give thanks to Him and to parents. The journey ends with Him. If parents strive to make you give God a partner of which you have no knowledge, do not obey them; yet keep them company kindly in this world, and follow the path of those who turn back to God. All return to Him, and He will tell them what they did.
+        applies: |
+          Refusing one thing and keeping kind company appear in the same verse.
+      - type: source
+        ref: "h:bukhari-2620"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2620), narrated by Asma bint Abi Bakr, says that her mother, who did not share her faith, came to her. She asked whether she should keep good ties with her, and Prophet Muhammad said yes.
+        applies: |
+          It is one case, of a mother and her daughter. It does not describe every situation.
+      - type: gloss
+        term: faithfulness
+      - type: gloss
+        term: ties
+      - type: gloss
+        term: obey
+      - type: text
+        text: |
+          The verse names one thing to refuse: worshipping partners with God. It does not list every request a parent might make, and scholars discuss other cases.
+      - type: example
+        title: A worked example
+        setup: "A fictional parent asks a son to join in worship of something besides God."
+        moves:
+          - { label: Faithfulness, text: "He does not obey that request." }
+          - { label: Kindness, text: "He still keeps them company kindly." }
+          - { label: Limit, text: "The verse gives no script for the conversation." }
+
+  - id: try
+    title: Choose a reply
+    minutes: 4
+    blocks:
+      - type: case
+        id: visit
+        evidence: guided
+        prompt: A fictional mother, who does not share her son's faith, is coming to visit. What does he plan?
+        note: Open any choice. Nothing is marked against you.
+        branches:
+          - id: close
+            label: Refuse to see her
+            outcome: "The door stays shut. Nothing in the passage asked him to shut it."
+            follow:
+              type: choice
+              id: close-why
+              prompt: Which words in the passage speak against this?
+              options:
+                - { id: company, text: "The words about keeping them company kindly in this world.", correct: true, feedback: "Yes. They come right after the words about not obeying." }
+                - { id: thanks, text: "The words saying all people will return to God.", feedback: "Those words are there, but they do not tell the son how to treat her now." }
+                - { id: refuse, text: "The words about not obeying a request to join partners.", feedback: "Those words are about one request. They do not ask for distance." }
+              unsure: "Read what follows \"obey them not\"."
+              hint: "Find the words that are about this world."
+          - id: welcome
+            label: Welcome her and keep his belief
+            outcome: "He greets her warmly, and keeps to what he believes."
+            follow:
+              type: choice
+              id: welcome-why
+              prompt: Which source tells of a daughter told to keep good ties?
+              options:
+                - { id: asma, text: "The report of Asma bint Abi Bakr, Bukhari 2620.", correct: true, feedback: "Yes. Her mother did not share her faith, and the answer was yes." }
+                - { id: ties, text: "Verse 4:1, which names family ties in general.", feedback: "That verse speaks of ties, but it tells no story of a daughter asking." }
+                - { id: mother, text: "Bukhari 5971, about who deserves good company.", feedback: "That report is about mother and father, not about a difference of faith." }
+              unsure: "Which source has a mother who believed differently?"
+              hint: "Look for a question asked by a daughter."
+      - type: safety
+        title: Being kind is not being unsafe
+        text: |
+          Pressure that makes you feel unsafe counts too. If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: repair
+    title: Repair the either-or
+    minutes: 3
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: Which sentence repairs the classmate's claim?
+        options:
+          - { id: and, text: "The passage rejects one request and keeps kindness, so the two need not clash.", correct: true, feedback: "Yes. It names both and does not claim that every case is easy." }
+          - { id: easy, text: "The passage shows that differences of faith never cause any difficulty.", feedback: "The verse speaks of parents striving, so it expects difficulty." }
+          - { id: agree, text: "The passage shows that a kind child should agree with a parent to keep the peace.", feedback: "The verse says not to obey in this matter. Kindness is not agreement." }
+        unsure: "Say the verse's two instructions in your own words."
+        hint: "Is there a \"yet\" in the passage?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In another story, Karim's grandfather holds a different belief from him. A friend says, "The verse only talks about parents, so you know nothing from it about how to speak with him, and you may be as cold as you like."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer is most careful?
+        options:
+          - { id: limit, text: "The verse is about parents. Its words do not permit coldness to anyone.", correct: true, feedback: "Yes. It keeps the verse to its subject and refuses a conclusion the verse never gives. What a tie asks here can be drawn from other texts, such as 4:1." }
+          - { id: same, text: "The verse plainly gives grandparents exactly the same rules as parents.", feedback: "Perhaps a scholar would argue that with reasons, but the verse shown names parents." }
+          - { id: cold, text: "Your friend is right, because whatever is not named is permitted.", feedback: "Silence about grandparents is not permission to be unkind. Other texts, such as 4:1, speak about family ties." }
+        reason:
+          prompt: What is the friend's mistake?
+          options:
+            - { id: silence, text: "Treating what a verse does not name as permission.", correct: true, feedback: "Yes. A limit on one source is not a verdict." }
+            - { id: parents, text: "Saying that the verse is about parents.", feedback: "That part is accurate. Look at what comes after it." }
+            - { id: speak, text: "Thinking that speaking with a grandfather matters.", feedback: "The friend does not think it matters. That is part of the trouble." }
+        unsure: "Does being silent about a thing allow it?"
+        hint: "Ask what a verse not naming someone can and cannot tell you."
+        retry:
+          prompt: "Another one. A post says, \"Asma was told to keep ties, so she must have accepted her mother's beliefs.\" Which answer is most careful?"
+          options:
+            - { id: ties, text: "The report is about keeping good ties. It does not say she changed her faith.", correct: true, feedback: "Yes. Good ties and shared belief are different things." }
+            - { id: yes, text: "Keeping ties with someone means taking on what that person believes.", feedback: "The report itself says her mother did not share her faith." }
+            - { id: unknown, text: "The report tells us nothing, because it describes only one family.", feedback: "It does tell us something: she was told yes. One case has limits, but it is not empty." }
+
+recall:
+  - { id: is-g11.u1.l3.r1, q: "What two things does 31:15 keep together?", a: "Not obeying parents who strive to make you give God a partner, and keeping them company kindly in this world." }
+  - { id: is-g11.u1.l3.r2, q: "What did Asma bint Abi Bakr ask, and what was the answer?", a: "Whether to keep good ties with her mother, who did not share her faith. Prophet Muhammad said yes." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes side by side. In one write what 31:15 says not to do. In the other write what it says to do instead. Under both, write one question that the verse does not answer.
