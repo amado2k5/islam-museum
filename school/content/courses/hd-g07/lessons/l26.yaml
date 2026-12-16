@@ -1,0 +1,121 @@
+id: hd-g07.u7.l26
+unit: hd-g07.u7
+number: 26
+slug: a-better-answer-to-unkindness
+title: A better answer
+question: What if a neighbour is unkind?
+outcome:
+  id: hd-g07.u7.o2
+  can: choose a better answer to an unkind act without accepting harm
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: repel, term: repel, plain: "push back or turn away something" }
+  - { id: enmity, term: enmity, plain: "being enemies, with strong ill feeling between people" }
+sources: ["q:41:34"]
+
+steps:
+  - id: open
+    title: A sharp word
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lena is chalking on the path. The boy next door says her drawing is silly and scuffs part of it with his shoe. Lena is cross. A bucket of water stands beside her, and his chalk drawing is just across the path.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might make the quarrel smaller?
+        options:
+          - { id: calm, text: "Say calmly that she did not like that, and ask him to stop.", correct: true, feedback: "Yes. It is honest, and it gives the quarrel nothing new to feed on." }
+          - { id: same, text: "Wash away his drawing, so that he learns how it feels to lose one.", feedback: "Now there are two spoiled drawings and two cross people. He may answer again." }
+          - { id: false, text: "Smile and tell him he was right that her drawing is silly.", feedback: "That is not truthful, and it leaves her drawing open to being spoiled again." }
+        unsure: "Imagine what he might do next after each choice."
+        hint: "Ask what each choice gives him to answer."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:41:34"
+        teach_heading: What this verse says
+        teach: |
+          This verse says that the good deed and the evil deed are not alike. It says to repel the evil deed with one which is better, and that then the person with whom there was enmity becomes like a close friend.
+        applies: |
+          We use it for Lena's path: answer the wrong with something better, not with the same wrong. Do not count on a change by a set day. A better answer is not the same as putting up with harm.
+      - type: gloss
+        term: repel
+      - type: gloss
+        term: enmity
+      - type: figure
+        asset: hd-g07-u7-better-answer
+      - type: example
+        title: A worked example
+        setup: "A neighbour's child calls Ravi a rude name over the fence."
+        moves:
+          - { label: Do not copy, text: "Ravi does not send a rude name back." }
+          - { label: Choose better, text: "He says, \"Please don't call me that,\" and goes on with what he was doing." }
+          - { label: If it goes on, text: "He tells a parent, who can speak to the other family." }
+
+  - id: try
+    title: Choose a path
+    minutes: 4
+    blocks:
+      - type: case
+        id: ball
+        evidence: guided
+        prompt: "A neighbour keeps Zaid's ball when it lands in her yard and says, \"Play somewhere else.\" What should Zaid try?"
+        branches:
+          - { id: polite, label: "Ask politely, with a parent beside him, and offer to play further from her yard.", outcome: "This answers a sharp word with something better. She may give the ball back or she may not; either way Zaid has not added to the quarrel, and an adult can help further." }
+          - { id: shout, label: "Shout that she is unfair until she hands the ball back.", outcome: "Shouting is a new wrong. The quarrel is likely to grow. Zaid can stop, and try a calm request with a parent." }
+          - { id: sneak, label: "Climb into her yard when she is not looking and take it.", outcome: "This enters her space without asking, and he could be hurt climbing. A better way is to ask, with a parent's help." }
+
+  - id: repair
+    title: Better is not putting up with harm
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some people think, "A better answer means I must say nothing and let it continue." Telling a trusted adult is not hitting back. It can stop harm.
+      - type: safety
+        title: If someone hurts or frightens you
+        text: |
+          If anyone hits, threatens, follows or frightens you, or asks you to keep a secret that worries you, move away and tell a trusted adult straight away. You do not need proof. It can be someone at home or outside it, such as a teacher or school counsellor. If the danger is happening now, call the emergency number or ask an adult to.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Each week a neighbour leaves bags that block Amira's door a little. Today she made a rude remark about them. What is a better next step?"
+        options:
+          - { id: ask, text: "With a parent, ask the neighbour politely to leave the doorway clear.", correct: true, feedback: "Yes. It deals with the problem in a calm way and does not copy the rudeness." }
+          - { id: same, text: "Put her own family's bags against the neighbour's door for the week.", feedback: "That copies the wrong. It also blocks another doorway." }
+          - { id: quiet, text: "Say nothing to anyone and keep climbing over the bags each week.", feedback: "Patience can be good, but a blocked door can be unsafe. An adult should know." }
+        reason:
+          prompt: Why is that step better?
+          options:
+            - { id: both, text: "It answers with something better and also gets the blocked door dealt with.", correct: true, feedback: "Yes. It does not return the wrong, and it does not leave the problem in place." }
+            - { id: win, text: "It shows the neighbour that Amira's family is the more polite of the two.", feedback: "The aim is to mend the problem, not to win." }
+            - { id: silent, text: "A better answer always means waiting until the neighbour stops by herself.", feedback: "Qur'an 41:34 speaks of an answer that is better. It does not tell Amira to leave a doorway blocked." }
+        unsure: "There are two things to change: the quarrel and the blocked door."
+        hint: "Ask which step avoids a new wrong and still helps with the problem."
+        retry:
+          prompt: "Another one. A boy on the street keeps pushing Kofi off his bike. What should Kofi do?"
+          options:
+            - { id: tell, text: "Get away safely and tell a trusted adult straight away.", correct: true, feedback: "Yes. This is harm. Getting help is right, and it is not hitting back." }
+            - { id: push, text: "Push the boy harder so that he does not try it again.", feedback: "That can hurt someone and make the trouble bigger." }
+            - { id: kind, text: "Keep riding past him and give him a sweet each time.", feedback: "Kindness alone does not make this safe. An adult needs to know." }
+
+recall:
+  - { id: hd-g07.u7.l26.r1, q: "What does Qur'an 41:34 say to repel the evil deed with?", a: "With one which is better. It says the good deed and the evil deed are not alike." }
+  - { id: hd-g07.u7.l26.r2, q: "Does a better answer mean accepting harm?", a: "No. Tell a trusted adult straight away when someone hurts or frightens you." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a path that forks. On one branch write an answer that copies an unkind act, and what might happen next. On the other write a better answer. Under both, write the name of the kind of adult you would tell if the act hurt or frightened a made-up pupil.

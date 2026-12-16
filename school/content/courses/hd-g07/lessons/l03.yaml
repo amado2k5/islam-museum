@@ -1,0 +1,142 @@
+id: hd-g07.u1.l3
+unit: hd-g07.u1
+number: 3
+slug: for-those-who-were-away
+title: For those who were away
+question: Why should those present tell those absent?
+outcome:
+  id: hd-g07.u1.o3
+  can: retell the request to pass words to the absent and the reason the report gives
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: present, term: present, plain: "there when something is said or done" }
+  - { id: absent, term: absent, plain: "not there when something is said or done" }
+  - { id: reason, term: reason, plain: "what is given as the why of something" }
+sources: ["h:bukhari-67"]
+
+steps:
+  - id: open
+    title: The empty chair
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          During a talk about caring for the school garden, one pupil, Yan, is away. The others hear every word. Yan is often the one who spots what a plan means for the plants.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is there any point in the others telling Yan what was said?
+        options:
+          - id: yes
+            text: Yes. Yan would get it, and might see something in it that the others missed.
+            correct: true
+            feedback: "Yes. Being away does not mean that a person has less to notice."
+          - id: heard
+            text: No. Those who were there heard it first, so they understand it best.
+            feedback: "Hearing first is not the same as understanding most. Think about what the story says Yan often does."
+          - id: late
+            text: No. Once the talk is over, the words are only for those who attended.
+            feedback: "Nothing in the story limits the words to those in the room. Ask who else could use them."
+        unsure: "Look at the last sentence of the story."
+        hint: "Ask what could happen when Yan thinks about the words."
+
+  - id: read
+    title: A request in a speech
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-67"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 67), narrated by Abu Bakrah, says that in a speech Prophet Muhammad asked those present to pass on what he said to those absent. The reason given is that an absent person may understand it better than one who heard it.
+        applies: |
+          The word *may* matters. The report does not say that absent people always understand better. This lesson uses it to think about why telling others is worth the care.
+      - type: gloss
+        term: present
+      - type: gloss
+        term: absent
+      - type: gloss
+        term: reason
+      - type: text
+        text: |
+          So there are two groups. One group was there and heard. The other was not there. The request asks the first group to act for the second. The reason does not praise either group. It says what may happen when the words reach someone who was away: that person may grasp them better than one of those who heard.
+      - type: example
+        title: A worked example
+        setup: "Retell the report in two parts, so that nothing is added."
+        moves:
+          - { label: The request, text: "Those present are asked to pass the words to those absent." }
+          - { label: The reason, text: "An absent person may understand them better than one who heard." }
+          - { label: Not added, text: "It does not say that hearing in person is worth less, or that the absent are cleverer." }
+
+  - id: try
+    title: Keep the may
+    minutes: 3
+    blocks:
+      - type: sort
+        id: may-sort
+        evidence: guided
+        prompt: Which retellings keep to the report, and which change it?
+        categories:
+          - { id: keeps, label: Keeps to the report }
+          - { id: changes, label: Changes it }
+        items:
+          - { id: ask, text: Those who were there were asked to tell those who were not., category: keeps, feedback: "This is the request in plain words." }
+          - { id: may, text: Someone who was away might understand the words better., category: keeps, feedback: "Might keeps the same care as may." }
+          - { id: always, text: People who were away always understand the words better., category: changes, feedback: "Always turns a possibility into a certainty." }
+          - { id: few, text: "Only those with the best memory were asked to pass it on.", category: changes, feedback: "The request is to those present. The report names no special few." }
+        hint: "Ask: does the line say more, or less, than the report?"
+
+  - id: repair
+    title: When a listener thinks "it is for me"
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might think, "I was there, so I have it, and that is enough." The request looks further: those present have a job towards those who were not. Telling it carefully is how the words reach a person who may see their meaning well.
+
+          It also helps to keep the reason as modest as the report makes it. Say may, not will. A teller can do the job of passing on without deciding who will understand best.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Amir hears a coach explain the new order for packing away the kit. His teammate missed it. What fits the idea in the report?"
+        options:
+          - id: share
+            text: Pass on what the coach said, since his teammate may understand it well.
+            correct: true
+            feedback: "Yes. The words reach the absent person, who may grasp them well."
+          - id: skip
+            text: Say nothing, since his teammate did not hear it and so cannot follow it.
+            feedback: "Not hearing it at first is the reason to tell him, not a reason to stay silent."
+          - id: claim
+            text: Tell him that only people who were there can really understand the step.
+            feedback: "The report gives the opposite possibility: an absent person may understand it better."
+        reason:
+          prompt: Which reason comes from the report?
+          options:
+            - { id: may, text: "A person who was not there may understand the words better.", correct: true, feedback: "Yes. That is the reason the report gives." }
+            - { id: praise, text: "Telling others shows that you were the one who was paying attention.", feedback: "The report's reason is about the absent person's understanding, not the teller's image." }
+            - { id: sure, text: "A person who was not there will always understand the words better.", feedback: "The report says may, not always." }
+        unsure: "Think about the word may."
+        hint: "Ask what the report says about the person who was not there."
+        retry:
+          prompt: "Another one. Lena hears how the class will share the new paints. Her table partner is away. What fits?"
+          options:
+            - { id: tell, text: "Tell her partner what was said when the partner returns.", correct: true, feedback: "Yes. The absent partner gets it and may see something useful in it." }
+            - { id: wait, text: "Leave the partner to work it out by watching the others.", feedback: "Watching may mislead. Lena can pass on what was said." }
+            - { id: own, text: "Tell her partner a new plan of her own as if it were said.", feedback: "That would be Lena's idea, not what was said." }
+
+recall:
+  - { id: hd-g07.u1.l3.r1, q: "What request does the report of Sahih al-Bukhari (number 67) describe?", a: "That those present pass on what Prophet Muhammad said to those absent." }
+  - { id: hd-g07.u1.l3.r2, q: "What reason does the report give?", a: "An absent person may understand it better than one who heard it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write "The request" and "The reason" on two lines, and fill them in your own words. Then write one sentence that adds something the report does not say, cross it out, and explain the change in a few words.

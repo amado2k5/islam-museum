@@ -1,0 +1,137 @@
+id: hd-g07.u2.l6
+unit: hd-g07.u2
+number: 6
+slug: the-writer-and-the-teller
+title: Memory and writing
+question: Did anyone write reports down?
+outcome:
+  id: hd-g07.u2.o2
+  can: say that both remembering and writing are reported, without adding to the report
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: narrate, term: narrate, plain: "to pass a report on by telling it" }
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad, believed in him and died a Muslim" }
+sources: ["h:bukhari-113"]
+
+steps:
+  - id: open
+    title: Two ways to keep a message
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils help at a garden club. Leo writes each watering instruction in a small notebook. Amal does not write anything, but she tells the instructions to newcomers week after week. The newcomers learn from both of them. One day the club leader asks, "Which of you can tell me how the instructions were kept?" The two pupils have different answers, and each answer is true about that pupil.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what do you expect about reports from the time of Prophet Muhammad?
+        options:
+          - id: both
+            text: Some people may have written them, and some may have kept them without writing.
+            correct: true
+            feedback: "A careful guess. Now read what one report says."
+          - id: none
+            text: Nobody could have written them, so people must only have remembered them.
+            feedback: "Check this against the report you are about to read. It speaks of someone writing."
+          - id: all
+            text: Everyone who heard one must have written it down before telling anyone.
+            feedback: "Check this against the report. It speaks of someone who did not write."
+        unsure: "Think of Leo and Amal. Do people keep messages in only one way?"
+        hint: "Ask whether there is one way to keep words or more than one."
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-113"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 113), narrated by Abu Hurayrah, says that no Companion narrated more reports than he did, except Abdullah ibn Amr, who used to write them down while Abu Hurayrah did not.
+        applies: |
+          This shows that writing and narrating without writing are both reported. It does not say how much was written, what happened to the writing, or what everyone else did. When you pass this on, keep the two names apart: each habit belongs to the person the report gives it to.
+      - type: gloss
+        term: narrate
+      - type: gloss
+        term: companion
+      - type: example
+        title: A worked example
+        setup: "Test a sentence: \"Abdullah ibn Amr used to write reports down.\""
+        moves:
+          - { label: Find it, text: "The report says he used to write them down." }
+          - { label: Test more, text: "\"He wrote every report there was.\" The report does not say this." }
+          - { label: Keep, text: "Keep the first sentence and drop the second." }
+
+  - id: try
+    title: Said or not said
+    minutes: 4
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: Sort each sentence. Use only the report in Sahih al-Bukhari, number 113.
+        categories:
+          - { id: says, label: The report says it }
+          - { id: not, label: The report does not say it }
+        items:
+          - { id: writes, text: Abdullah ibn Amr used to write reports down., category: says, feedback: "The report says this about him." }
+          - { id: hurayrah, text: Abu Hurayrah did not write them down., category: says, feedback: "Abu Hurayrah says this about himself." }
+          - { id: count, text: Abdullah ibn Amr wrote exactly one thousand reports., category: not, feedback: "The report gives no number." }
+          - { id: better, text: Written reports are always better than remembered ones., category: not, feedback: "The report names two habits. It does not rank them." }
+          - { id: only, text: Nobody else among the Companions ever wrote anything down., category: not, feedback: "The report names Abdullah ibn Amr's writing. It says nothing either way about all others." }
+        hint: "For each sentence ask: which part of the report would support it?"
+
+  - id: repair
+    title: Watch the jump
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to jump from "one person did not write" to "nobody wrote", or from "one person wrote" to "it was all written". One report about two people cannot carry either jump.
+
+          When you hear a claim like that, ask two things: *Which words in the source say it?* and *Whom do those words speak about?* Say who, say what they did, and stop there.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A club diary says: \"Ravi writes the bird sightings down. Mina tells them to the group but writes none.\" Which sentence keeps to the diary?"
+        options:
+          - id: two
+            text: In this club, sightings are written by Ravi and told by Mina.
+            correct: true
+            feedback: "Yes. It gives both habits and claims nothing beyond them."
+          - id: all
+            text: In this club, every sighting ends up written in Ravi's book.
+            feedback: "The diary says Ravi writes sightings down, not that he gets every one."
+          - id: none
+            text: In this club, Mina forgets sightings because she writes none.
+            feedback: "Not writing is not forgetting. The diary says she tells them."
+        reason:
+          prompt: How did you decide?
+          options:
+            - { id: words, text: "I kept the sentence whose every part is in the diary entry.", correct: true, feedback: "Yes. That is the test for keeping to a source." }
+            - { id: likely, text: "I kept the sentence that seems most likely to happen in clubs.", feedback: "Likely is not the same as stated. Check the entry itself." }
+            - { id: write, text: "I kept the sentence that gives the most weight to writing.", feedback: "The entry does not weigh one habit above the other." }
+        unsure: "Check each sentence word by word against the diary entry."
+        hint: "Ask which sentence adds nothing."
+        retry:
+          prompt: "Another one. A note says: \"Grandad wrote the soup recipe on a card. Aunt Bea cooks it without the card.\" Which sentence keeps to the note?"
+          options:
+            - { id: keep, text: "The recipe was written on a card, and Aunt Bea cooks without it.", correct: true, feedback: "Yes. Both parts are in the note." }
+            - { id: exact, text: "Aunt Bea remembers every line on the card exactly as written.", feedback: "Cooking without the card does not show she recalls every line exactly." }
+            - { id: lost, text: "The card has been lost, so Aunt Bea has to cook from memory.", feedback: "The note does not say the card was lost." }
+
+recall:
+  - { id: hd-g07.u2.l6.r1, q: "In Sahih al-Bukhari (number 113), what did Abdullah ibn Amr do that Abu Hurayrah did not?", a: "He used to write reports down." }
+  - { id: hd-g07.u2.l6.r2, q: "What two habits are reported there?", a: "Writing reports down, and narrating many without writing them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "The report says" and "The report does not say". Write three sentences about report 113 in the first only if you can point to each. Then write two tempting sentences in the second, and say why each goes too far.

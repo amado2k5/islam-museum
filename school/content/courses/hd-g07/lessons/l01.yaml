@@ -1,0 +1,144 @@
+id: hd-g07.u1.l1
+unit: hd-g07.u1
+number: 1
+slug: taking-turns-to-learn
+title: One day each
+question: How did a neighbour help a neighbour learn?
+outcome:
+  id: hd-g07.u1.o1
+  can: retell how Umar and his neighbour took turns to learn and shared the news
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: report, term: report, plain: "an account that someone passes on of what was said or done" }
+  - { id: narrator, term: narrator, plain: "a person who tells a report to others" }
+  - { id: ansar, term: Ansar, plain: "the people of Madinah who helped Muslims who moved there from Makkah" }
+sources: ["h:bukhari-89"]
+
+steps:
+  - id: open
+    title: A missed session
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two neighbours, Dina and Sam, both want to follow a weekly gardening talk. Each of them can go only every other week. They do not want to miss what is said on the other weeks.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which plan would let both of them learn what is said every week?
+        options:
+          - id: share
+            text: They go on different weeks, and each tells the other what was said.
+            correct: true
+            feedback: "Yes. One of them is at each talk, and the telling carries it to the other."
+          - id: split
+            text: They go on different weeks, and each keeps notes to read alone later.
+            feedback: "Notes help the one who wrote them. Ask how the other one, who stayed away, would get them."
+          - id: same
+            text: They go on the same weeks, so that they always hear the same things.
+            feedback: "They would agree about what they heard, but the other weeks would be missed by both."
+        unsure: "Ask yourself: for one week, who is there, and how could the other find out?"
+        hint: "Ask how words from one talk could reach a person who was not there."
+
+  - id: read
+    title: Umar and his neighbour
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-89"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 89), narrated by Umar ibn al-Khattab, says that Umar and a neighbour from the Ansar took turns to go to Prophet Muhammad, one day each. Each brought the other the news of that day. The report goes on to another matter.
+        applies: |
+          Here we study only the taking of turns. The report does not set a rule about how you must learn. We borrow one idea from it: a person who was there can help one who was not.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: ansar
+      - type: text
+        text: |
+          Look at what each turn does. One person is there and takes in the news. The other is away. Then the one who was there passes it on. On the next turn the two may swap places, so each has a job both as a listener and as a teller. Neither has to be at every meeting to hear the news of it.
+      - type: figure
+        asset: hd-g07-u1-turns
+      - type: example
+        title: A worked example
+        setup: "Retell one day in three moves, using a day when it was Umar's turn."
+        moves:
+          - { label: Who went, text: "Umar went to Prophet Muhammad." }
+          - { label: Who stayed away, text: "His neighbour did not go that day." }
+          - { label: How the news moved, text: "Umar brought his neighbour the news of that day." }
+
+  - id: try
+    title: Retell the other day
+    minutes: 3
+    blocks:
+      - type: sort
+        id: other-day
+        evidence: guided
+        prompt: Now it is a day when the neighbour takes the turn. Sort each line by what the report tells us.
+        categories:
+          - { id: happens, label: The report tells us this }
+          - { id: silent, label: The report as told here does not say }
+        items:
+          - { id: goes, text: The neighbour goes to Prophet Muhammad that day., category: happens, feedback: "They took turns, one day each, and this is the neighbour's day." }
+          - { id: brings, text: The neighbour brings Umar the news of that day., category: happens, feedback: "Each brought the other the news of the day on which he went." }
+          - { id: first, text: The neighbour was the one who took the very first turn., category: silent, feedback: "Taking turns does not tell us who started." }
+          - { id: wrote, text: The neighbour wrote the news down before telling it., category: silent, feedback: "The news was brought to Umar. Nothing here says how it was kept." }
+        hint: "For each line, ask: can I point to words in the report that say it?"
+
+  - id: repair
+    title: A small mistake to mend
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A pupil might say, "Umar heard everything himself, because the report is from him." Look again. They went one day each. On the neighbour's days, Umar learned from the neighbour. A good retelling says who was there and who passed it on.
+
+          Keep a retelling to what the report says. If you wonder why they chose this plan, say that you wonder. Do not put a guess in as if it were part of the report.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Mina and Leo take turns at a cooking class, one lesson each, and pass on what was taught. Today Leo went. What completes the pattern?"
+        options:
+          - id: leo
+            text: Leo tells Mina what was taught, and Mina goes to the next lesson.
+            correct: true
+            feedback: "Yes. The one who went passes it on, and then the turn changes."
+          - id: mina
+            text: Mina tells Leo what was taught, and Leo goes to the next lesson.
+            feedback: "Mina was not at today's lesson. Ask who has the news to give."
+          - id: both
+            text: Leo keeps what was taught until both of them can attend together.
+            feedback: "Then Mina gets nothing from today. In the pattern, the news is passed on."
+        reason:
+          prompt: Why does this match the report?
+          options:
+            - { id: there, text: "Whoever had the turn brings the news to the one who did not go.", correct: true, feedback: "Yes. That is how both get the news of each day." }
+            - { id: older, text: "Whoever knows more about the subject should do all the telling.", feedback: "The report speaks of turns, not of who knows more." }
+            - { id: equal, text: "Each of them should attend every lesson so that neither relies on the other.", feedback: "Umar and his neighbour went one day each and relied on each other for the news." }
+        unsure: "Who was in today's lesson?"
+        hint: "Ask who holds the news right now."
+        retry:
+          prompt: "Another one. Ravi and Noor take turns at a club meeting. Noor went on Monday, so whose turn is next, and who tells whom about Monday?"
+          options:
+            - { id: ravi, text: "Ravi goes next, and Noor tells Ravi about Monday.", correct: true, feedback: "Yes. Noor was there on Monday, and the turn passes to Ravi." }
+            - { id: noor, text: "Noor goes next, and Ravi tells Noor about Monday.", feedback: "Ravi did not go on Monday, and taking turns means the other goes next." }
+            - { id: none, text: "Ravi goes next, and nobody needs to tell about Monday.", feedback: "Then Ravi never learns what happened on Monday." }
+
+recall:
+  - { id: hd-g07.u1.l1.r1, q: "How did Umar and his neighbour learn from each other, in the report of Sahih al-Bukhari (number 89)?", a: "They took turns to go to Prophet Muhammad, one day each, and each brought the other the news of that day." }
+  - { id: hd-g07.u1.l1.r2, q: "Who narrated that report, and from which group of people was the neighbour?", a: "Umar ibn al-Khattab narrated it. The neighbour was from the Ansar." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns, "A day Umar goes" and "A day the neighbour goes". In each, write who goes, who stays away and who brings the news to whom. Under the columns, write one thing the report as told in this lesson does not say.
