@@ -1,0 +1,215 @@
+id: is-g07.u7.l27
+unit: is-g07.u7
+number: 27
+slug: the-fallen-bridge
+title: The fallen bridge
+question: How can words take away dignity?
+outcome:
+  id: is-g07.u7.o3
+  can: spot mockery and a hurtful name, tell them apart from honest comment, and choose a repair
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: deride, term: deride, plain: "to laugh at someone in a way that looks down on them" }
+  - { id: defame, term: defame, plain: "to say things that damage a person's good name" }
+  - { id: repent, term: repent, plain: "to turn back from a wrong you have done" }
+sources: ["q:49:11"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a model bridge challenge, Samir's team's bridge gives way under the second weight. A few minutes later, someone has written "Captain Collapse" beside Samir's name on the results board. People keep saying it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these takes away Samir's dignity?
+        options:
+          - id: name
+            text: The name on the board, because it turns one fallen bridge into a label for Samir.
+            correct: true
+            feedback: "That is the difference this lesson examines: talking about a bridge, and naming a person."
+          - id: fail
+            text: The fallen bridge, because everyone in the room saw that the design did not work.
+            feedback: "A failed test can be disappointing. But a design can fail without anyone being made smaller. What was added afterwards?"
+          - id: score
+            text: The recorded result, because it shows Samir's team lower than some other teams.
+            feedback: "An honest result describes what the bridge held. Look for words that describe Samir instead."
+        unsure: "Which part is about the bridge, and which part is about the boy?"
+        hint: "Ask what would still be there if nobody had said a word."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:49:11"
+        teach_heading: What this verse says
+        teach: |
+          This verse speaks to believers. It tells them that one group should not make fun of another, who may be better than they are, and says the same to women about women. It tells them not to defame one another or insult one another with nicknames. It says that a name for wrongdoing is a bad thing after faith, and that those who do not repent are doing wrong.
+        applies: |
+          The verse addresses how believers treat one another. This lesson also asks you to speak with respect to every classmate, which fits the honour Allah gave the children of Adam (17:70). We use the verse to check our own words, never to call a classmate a wrongdoer. Honest comment about a piece of work is still possible: the question is whether your words help with the work or run down the person.
+      - type: gloss
+        term: deride
+      - type: gloss
+        term: defame
+      - type: gloss
+        term: repent
+      - type: example
+        title: A worked example
+        setup: "Test this sentence: \"Samir couldn't build anything that stands up.\""
+        moves:
+          - { label: What was seen, text: "One bridge gave way in one test." }
+          - { label: What the sentence claims, text: "That Samir can never build. Nobody observed that." }
+          - { label: A fair comment, text: "\"The middle of this bridge bent first. It may need another support.\"" }
+
+  - id: try
+    title: At the results board
+    minutes: 4
+    blocks:
+      - type: case
+        id: board
+        evidence: guided
+        prompt: The name is on the board and your team is beside it. What do you do?
+        note: "You can open every choice and change your mind. Nothing is marked against you. If the name keeps being used, or anyone feels unsafe, tell a trusted adult."
+        branches:
+          - id: rub
+            label: Ask the teacher if the name can be wiped off
+            outcome: "The teacher wipes it off. At the next table someone still calls, \"Captain Collapse!\""
+            follow:
+              type: choice
+              id: still
+              prompt: The words are gone from the board but not from the room. What helps now?
+              options:
+                - id: own
+                  text: "Call him Samir yourself, and tell the teacher that the name is still being used."
+                  correct: true
+                  feedback: "Yes. You give him back his name, and someone who can stop it hears about it."
+                - id: done
+                  text: "Treat the matter as finished, since the written words have now been wiped away."
+                  feedback: "The verse warns against insulting nicknames, spoken ones too. Samir is still hearing it."
+                - id: trade
+                  text: "Give the caller an unkind name in return, so they learn how it feels to have one."
+                  feedback: "That makes two hurtful names. The verse says not to insult one another by nicknames."
+              unsure: "What is Samir still hearing? Who can stop it?"
+              hint: "Ask what each choice changes for Samir."
+          - id: wrote
+            label: Suppose you wrote it, and now regret it
+            outcome: "You see Samir reading the board. Your joke does not look funny from here."
+            follow:
+              type: choice
+              id: mend
+              prompt: Which repair is the fullest?
+              options:
+                - id: full
+                  text: "Wipe it, tell Samir you were wrong and are sorry, and stop using the name."
+                  correct: true
+                  feedback: "Yes. It removes the words, speaks to the person hurt and ends your part. If others took up the name, you can ask them to stop too."
+                - id: joke
+                  text: "Wipe it, and tell Samir it was only a joke that he should not take to heart."
+                  feedback: "This asks Samir to change how he feels and does not admit a wrong."
+                - id: quiet
+                  text: "Feel sorry about it privately, and leave the board so as not to draw eyes to it."
+                  feedback: "Feeling sorry matters, but Samir cannot see it, and the name stays up."
+              unsure: "What did your act do, and to whom? What would undo some of it?"
+              hint: "Count the places the harm now is."
+          - id: unsure
+            label: I am unsure
+            outcome: "Then sort what people are saying."
+            follow:
+              type: sort
+              id: words
+              prompt: Which are comments about the bridge, and which hurt a person?
+              categories:
+                - { id: work, label: About the bridge }
+                - { id: person, label: Hurts a person }
+              items:
+                - { id: i1, text: "\"The left side gave way first.\"", category: work, feedback: "It describes what happened to the model." }
+                - { id: i2, text: "\"Trust Samir to wreck it, he's useless.\"", category: person, feedback: "It runs down Samir himself." }
+                - { id: i3, text: "\"Here comes Captain Collapse.\"", category: person, feedback: "It is a nickname made from a failure." }
+                - { id: i4, text: "\"More glue on the joints might help next time.\"", category: work, feedback: "It is a suggestion about the model." }
+              after: "Now go back and open the other choices."
+              hint: "Ask of each: what is it describing?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: choice
+        id: friends
+        evidence: guided
+        prompt: "A pupil says, \"It's fine. We only mock people who aren't in our group.\" What is wrong with this?"
+        options:
+          - id: group
+            text: The verse warns one group against mocking another, who may be better than they are.
+            correct: true
+            feedback: "Yes. Being outside your group does not make someone a fair target."
+          - id: name
+            text: Nothing is wrong, provided that the people mocked do not hear what is being said.
+            feedback: "The verse does not make mocking acceptable because it is out of earshot."
+          - id: hurt
+            text: The only problem is that someone from that group might one day mock you back.
+            feedback: "The verse gives a different reason to stop: they may be better than those mocking."
+        unsure: "Look again at whom the verse says a group should not make fun of."
+        hint: "Ask whether the verse stops at the edge of one's own circle."
+      - type: safety
+        title: If words are hurting someone
+        text: |
+          If you or someone else is being mocked, called names or frightened, tell a trusted adult straight away. You do not need proof, and telling is a way of getting help.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At cooking club, Hana's flat cake comes out of the oven. A pupil starts singing a little song that calls her "Pancake Hana". Two others join in.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do you do?
+        options:
+          - id: stop
+            text: Say "Her name is Hana", leave the song alone, and tell the club leader.
+            correct: true
+            feedback: "Yes. It refuses the nickname without adding another, and it brings in someone who can stop it."
+          - id: soft
+            text: Sing along quietly so that the song sounds friendly and not like an attack.
+            feedback: "One more voice makes the nickname stronger, however softly it is sung."
+          - id: back
+            text: Make up a song about the first singer's own cooking to even things out.
+            feedback: "Then two people are being mocked. The verse says not to insult one another by nicknames."
+        reason:
+          prompt: Why is the song a problem?
+          options:
+            - id: label
+              text: It makes fun of Hana and fastens a hurtful name to her.
+              correct: true
+              feedback: "Right. The joke is at her, not only about a cake."
+            - id: noise
+              text: It is noisy and takes attention away from the cooking.
+              feedback: "The noise is a smaller matter. The same words said softly would still name her."
+            - id: true
+              text: It is untrue, since a cake is not really a pancake.
+              feedback: "The trouble is not accuracy. Even a true detail can be turned into a name that hurts."
+        unsure: "Which choice leaves nobody with a new name?"
+        hint: "Ask what happens to the nickname after each choice."
+        retry:
+          prompt: "Another one. A classmate shows you a drawing of a team-mate's lopsided kite with the words \"World's worst maker\" and asks you to hand it round. What do you do?"
+          options:
+            - { id: refuse, text: "Do not pass it on, say why briefly if it is safe, and tell a trusted adult.", correct: true, feedback: "Yes. You stop your part of it, and someone who can stop the rest hears about it now." }
+            - { id: pass, text: "Pass it on only to people who will not show it to the team-mate.", feedback: "The drawing still damages the team-mate's good name with each new reader." }
+            - { id: fix, text: "Change the words to \"World's second worst\" so that it is gentler.", feedback: "It is still mockery of a person. A comment about the kite would be a different thing." }
+
+recall:
+  - { id: is-g07.u7.l27.r1, q: "Name two things Qur'an 49:11 tells believers not to do.", a: "Any two of these: make fun of others, defame one another, insult one another with nicknames." }
+  - { id: is-g07.u7.l27.r2, q: "How can you tell a fair comment from mockery?", a: "A fair comment describes the work or the act and can help. Mockery runs down the person or gives them a hurtful label." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write these on four slips: "The roof of the model sagged." "You're hopeless." "Here comes Wobbly." "Try a wider base." Sort them into "About the work" and "Hurts a person". Then rewrite one hurtful slip as a fair comment about the work, or cross it out if nothing fair is in it. The answers are on the answer page for this lesson.
