@@ -22,7 +22,7 @@ cards:
   sources:
     - { id: src-baghdad, label: "Founding Baghdad", ref: "w:museum-baghdad", prompt: "Work began in 762; the Round City was finished by 766. What does that fix for a map of 800?" }
     - { id: src-cordoba, label: "The Great Mosque", ref: "w:museum-cordoba-mosque", prompt: "Abd al-Rahman I began it in 787-788; Hisham I completed it. Was it there in 800?" }
-    - { id: src-rulers, label: "Who ruled where", ref: "w:museum-abbasids", prompt: "Córdoba's rulers were independent of the Abbasids. Retell that." }
+    - { id: src-rulers, label: "Who ruled where", ref: "w:museum-cordoba-mosque", prompt: "Córdoba's rulers were independent of the Abbasids. Retell that." }
     - { id: src-books, label: "A library", ref: "w:museum-bayt-al-hikma", prompt: "What does the record say about the House of Wisdom, and what is uncertain?" }
   places:
     - { id: place-gate, label: "A city gate", prompt: "A gate on a road. What can it tell you about where people went?", caution: "Do not invent traffic." }
@@ -45,7 +45,7 @@ models:
     label: "Both cities had a great mosque by 800. Baghdad's sits at the centre of the Round City; Córdoba's is near the river. My sketches are not to scale. One thing I do not know: how big Córdoba's mosque was in 800 compared with later."
     comment: "Clear. It names a likeness, places each mosque and admits an unknown. To make it strong, cite a source for each feature."
   - level: strong
-    label: "Likeness: each city had a great mosque by 800 (Baghdad finished 766; Córdoba's begun 787-788 and completed by Hisham I, who ruled to 796). Difference: Baghdad had a round walled centre with four gates; my records give no round plan for Córdoba. Unsure: the palace west of the Córdoba mosque is recorded later. Sketches not to scale. I removed \"Córdoba was smaller\": no source here says so."
+    label: "Likeness: each city had a great mosque by 800 (Baghdad finished 766, museum record of Baghdad; Córdoba's begun 787-788 and completed by Hisham I, who ruled to 796, museum record of the Great Mosque). Difference: an Abbasid caliph ruled in Baghdad, while Córdoba's emirs ruled independently of the Abbasids (the same record of the Great Mosque). Unsure: the palace west of the Córdoba mosque is recorded later. Sketches not to scale. I removed \"Córdoba was smaller\": no source here says so."
     comment: "Strong. Each feature has a date and source, unknowns are marked and an unsupported claim was removed."
 rubric:
   - criterion: One date

@@ -11,7 +11,7 @@ minutes: 15
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: al-andalus, term: al-Andalus, plain: "the name used for the land in southern Spain where Córdoba lies" }
+  - { id: al-andalus, term: al-Andalus, plain: "the Arabic name for the lands of Spain and Portugal under Muslim rule; Córdoba is in the south" }
   - { id: observation, term: observation, plain: "something you can point to in the record or see for yourself" }
   - { id: inference, term: inference, plain: "something you work out from clues, which the record does not say outright" }
 sources: [ "w:museum-umayyads", "w:museum-cordoba" ]
@@ -47,7 +47,7 @@ steps:
     minutes: 4
     blocks:
       - type: text
-        text: The museum's record places Córdoba in al-Andalus, in southern Spain, on a river called the Guadalquivir.
+        text: The museum's record places Córdoba in al-Andalus, in southern Spain, on a river called the Guadalquivir. The year rule entered, 711, is the year Muslim armies of the Umayyad caliphate crossed into Iberia and began to take control of it.
       - type: more
         title: Where it is
         text: These facts are from the Islam Museum record, told in the school's words.

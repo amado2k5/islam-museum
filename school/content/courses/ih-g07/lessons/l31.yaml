@@ -101,7 +101,7 @@ steps:
         items:
           - { id: river, text: "Built beside a river.", category: both, feedback: "The table names a river for each city." }
           - { id: mosque, text: "Had a great mosque.", category: both, feedback: "The table has a mosque for each." }
-          - { id: round, text: "Was laid out as a round city.", category: one, feedback: "The table describes this for Baghdad. It gives no overall plan for Córdoba." }
+          - { id: round, text: "Had a round walled centre.", category: one, feedback: "The table describes this for Baghdad. It gives no overall plan for Córdoba." }
           - { id: caliph, text: "Was the seat of an Abbasid caliph.", category: one, feedback: "This is Baghdad. Córdoba's rulers were of another line." }
           - { id: people, text: "Had the same number of people.", category: neither, feedback: "The table gives no number of people for either city." }
           - { id: stone, text: "Had mosques built of the same stone.", category: neither, feedback: "The table says nothing about materials." }

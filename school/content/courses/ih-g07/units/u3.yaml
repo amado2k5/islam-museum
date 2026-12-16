@@ -9,7 +9,7 @@ lessons: [ih-g07.u3.l9, ih-g07.u3.l10, ih-g07.u3.l11, ih-g07.u3.l12]
 likely_error: "Thinking that a new dynasty means everything changed at once."
 repair: "A change of ruling family is one change. Some things carried on: the rulers were still called caliphs, and an Umayyad line ruled in al-Andalus from 756. Ask for evidence about each thing."
 summary_points:
-  - "The Abbasids, descended from al-Abbas, uncle of Prophet Muhammad, ruled as caliphs from 750 to 1258."
+  - "The Abbasids, descended from al-Abbas, uncle of Prophet Muhammad, ruled as caliphs in Iraq from 750 to 1258; a later line sat in Cairo."
   - "In 750 they replaced the Umayyads. Their movement was directed from Kufa and aimed at Khurasan."
   - "Not everything changed at once: the title caliph carried on, and an Umayyad ruled in al-Andalus from 756."
   - "Work on Baghdad began in 762. That it came after 750 does not by itself tell why it was built."
@@ -143,7 +143,7 @@ checks:
         show: "q:17:36"
         rationale: "Reading 17:36 for what it says, linked to the habit of marking what you know, from lesson 12."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A pupil wants to say why al-Mansur disliked Kufa, without having read anything about it. Which statement keeps to what this verse says?"
         options:
           - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both parts of the verse and adds nothing." }
           - { id: ask, text: "Do not speak about anything until every other person has agreed that it is true.", feedback: "The verse speaks of knowledge, not of everyone agreeing." }
@@ -158,7 +158,7 @@ checks:
         prompt: "A card says: \"The Abbasids came to rule in 750. Work on Baghdad began in 762.\" Which sentence can you write from the card alone?"
         options:
           - { id: after, text: "Work on Baghdad began some years after the Abbasids came to rule.", correct: true, feedback: "Yes. The two years give the order." }
-          - { id: cause, text: "Baghdad was built because the old capital was unsafe for the new rulers.", feedback: "The card gives no reason and says nothing about safety." }
+          - { id: cause, text: "Baghdad was built because the old capital was unsafe for the new rulers.", feedback: "This card gives no reason and says nothing about safety." }
           - { id: first, text: "Baghdad was the first thing the new rulers did when they came to rule.", feedback: "Twelve years lie between the two dates, and the card does not list what else happened." }
         unsure: "What do two years on their own let you compare?"
         hint: "Look for the sentence that needs no clue beyond the two years."
@@ -208,7 +208,7 @@ checks:
         show: "q:49:6"
         rationale: "Reading 49:6 for what it says, linked to checking before accepting a claim, from lesson 11."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A pupil who often stirs up quarrels brings news that another club has insulted yours. Which statement keeps to what this verse says?"
         options:
           - { id: verify, text: "Check news brought by a wrongdoer, so as not to harm people in ignorance.", correct: true, feedback: "Yes. It tells to verify, and gives the reason." }
           - { id: reject, text: "Reject news brought by a wrongdoer at once, without looking into it.", feedback: "The verse says to verify it, which means looking into it." }
@@ -220,7 +220,7 @@ checks:
         kind: apply
         rationale: "Applying the two parts of Abbasid rule to a new year, from lesson 9."
         type: choice
-        prompt: "Abbasid caliphs ruled from 750 to 1258. Up to about 945 their authority slowly declined; after that their power was mostly nominal. What fits the year 1000?"
+        prompt: "Abbasid caliphs ruled from 750 to 1258. Up to about 945 their authority slowly declined; after that their power was mostly nominal for long stretches. What fits the year 1000?"
         options:
           - { id: name, text: "There was an Abbasid caliph, with power that was mostly in name.", correct: true, feedback: "Yes. 1000 is inside the span and after about 945." }
           - { id: full, text: "There was an Abbasid caliph, with all the power of the early years.", feedback: "1000 is after about 945." }

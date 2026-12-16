@@ -55,7 +55,7 @@ investigation:
         - type: case
           id: library-case
           evidence: guided
-          prompt: "Adam also wants to add the House of Wisdom. The record says al-Rashid, caliph from 786 to 809, laid its foundation, and its exact place is uncertain. Choose what he does."
+          prompt: "Adam also wants to add the House of Wisdom. The record says al-Rashid, caliph from 786 to 809, laid its foundation in a year it does not give, and its exact place is uncertain. Choose what he does."
           branches:
             - { id: note, label: Write a note beside the map, outcome: "The reader learns about the library and also that its place is uncertain. This keeps to the record." }
             - { id: spot, label: Put a mark in the middle of the circle, outcome: "A reader would think the library stood there. The record gives no such place, so the mark would be invented." }
@@ -138,7 +138,7 @@ checks:
         show: "q:17:36"
         rationale: "Reading 17:36 for what it says, linked to the habit of saying how we know, from lesson 28."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A pupil wants to add a tall tower to a sketch map because it would look good. Which statement keeps to what this verse says?"
         options:
           - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked." }
           - { id: seen, text: "Follow only what you have seen yourself, since what you hear from others will not be asked about.", feedback: "The verse names hearing together with sight and heart." }
@@ -203,7 +203,7 @@ checks:
         show: "q:49:6"
         rationale: "Reading 49:6 for what it says, linked to checking before acting on a claim, from lesson 25."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A boy who likes starting arguments says your partner has been laughing at your map. Which statement keeps to what this verse says?"
         options:
           - { id: verify, text: "If a wrongdoer brings news, check it, so you do not harm people unknowingly and then regret it.", correct: true, feedback: "Yes. It gives the case, the action and the reason." }
           - { id: refuse, text: "If a wrongdoer brings news, reject it at once, so you never need to spend time checking any of it.", feedback: "The verse says to verify it, not to reject it unchecked." }

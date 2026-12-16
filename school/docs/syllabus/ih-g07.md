@@ -63,6 +63,18 @@ and built the minaret. Later rulers enlarged it (Abd al-Rahman II, al-Hakam II, 
 Alcázar, a palace west of the mosque, when describing the mid-9th century: say it is recorded then, not that it
 stood in 800.
 
+**Added after the AI reviews of 16 December 2026** (museum records, re-read that day):
+
+- Marwan II, the last Umayyad caliph, held his court at Harran (Umayyad caliphate record).
+- al-Walid I built the great mosque of Damascus and enlarged the mosque of Prophet Muhammad at Madinah.
+- The Baghdad record says the Abbasids looked east for a capital to stand for their family, and that al-Mansur had
+  the markets moved to al-Karkh for security. Lessons 11 and 15 had said no reason was recorded; that was wrong.
+- **w:museum-hisham-i** — Hisham I (emir 172 to 180 AH) finished his father's mosque and renewed the bridge of
+  Córdoba (al-Maqqari, as the record reports). The bridge is therefore drawn on the sketch for 800.
+- **w:museum-al-hakam-i** — al-Hakam I ruled in Córdoba from 180 to 206 AH (about 796 to 822).
+- al-Hurr ibn Abd al-Rahman al-Thaqafi is the governor who moved the capital to Córdoba.
+- al-Nasir tried to restore the Abbasid caliph's authority; a later Abbasid line sat in Cairo after 1258.
+
 ## Units
 
 | Unit | Unit question | Lessons (question) | Works |

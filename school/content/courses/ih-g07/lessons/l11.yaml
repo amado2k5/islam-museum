@@ -49,7 +49,7 @@ steps:
         text: |
           Al-Mansur founded Baghdad on the river Tigris. Work began in 762, which is 145 in the Hijri calendar. The palace, mosque and offices were finished by 763, and the Round City by 766. It was called Madinat al-Salam. It was built on the west bank, where a village called Baghdad had been. So the place already had a name and some history before the new city rose there.
 
-          Baghdad became the new *capital*. The record also gives reasons for the *site*: al-Mansur explored and chose it for military, economic and climate reasons, such as a fertile plain on both sides of the river, the road to Khurasan, caravan routes meeting there, canals that could help defend it, a central position and a mild climate. It does not say that the new family wanted a new centre. That would be an *inference*, and we should label it so.
+          Baghdad became the new *capital*. The record says the Abbasids looked east for a capital that would stand for their family, and that al-Mansur was not satisfied with the places tried before. It also gives reasons for the *site*: a fertile plain on both sides of the river, the road to Khurasan, caravan routes meeting there, canals that could help defend it, a central position and a mild climate. Report these as what the record says. Anything beyond them is your own *inference*, and you should label it so.
       - type: gloss
         term: capital
       - type: gloss
@@ -67,8 +67,9 @@ steps:
         setup: "Hana wants to say something about why. Here is a careful way."
         moves:
           - { label: Recorded, text: "Work on Baghdad began in 762, after the change of 750." }
-          - { label: Guess, text: "Perhaps a new ruling family wanted a centre of its own. This is my inference." }
-          - { label: How to check, text: "Look for a source that states a reason, and ask who wrote it and when." }
+          - { label: Reported, text: "The record says the new family looked east for a capital that would stand for it." }
+          - { label: Guess, text: "Perhaps al-Mansur also wanted to be far from his rivals. This is my inference." }
+          - { label: How to check, text: "For the guess, look for a source that states it, and ask who wrote it and when." }
 
   - id: try
     title: Put it in order
@@ -93,7 +94,7 @@ steps:
         prompt: "Which of these sentences is an inference?"
         options:
           - id: guess
-            text: "\"The new rulers wanted a city that was clearly their own.\""
+            text: "\"The new rulers disliked everyone who lived in Kufa.\""
             correct: true
             feedback: "Yes. It speaks of what someone wanted, and no clue in the lesson states that."
           - id: river
@@ -149,7 +150,7 @@ steps:
 
 recall:
   - { id: ih-g07.u3.l11.r1, q: "When did work on Baghdad begin, and on which river is the city?", a: "In 762 (145 in the Hijri calendar), on the Tigris." }
-  - { id: ih-g07.u3.l11.r2, q: "What is the difference between a recorded fact and an inference?", a: "A recorded fact is stated by the source. An inference is worked out from clues, and should be labelled as a guess." }
+  - { id: ih-g07.u3.l11.r2, q: "What is the difference between a recorded fact and an inference?", a: "A recorded fact is stated by the source. An inference is worked out from clues, and should be labelled as yours, with the clues." }
 
 paper:
   title: Without a screen

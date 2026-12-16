@@ -144,7 +144,7 @@ checks:
         show: "q:17:36"
         rationale: "Reading 17:36 for what it says, linked to the habit of not adding to a record, from lessons 6 and 7."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A pupil is about to write that Kufa had high walls, but has read nothing that says so. Which statement keeps to what this verse says?"
         options:
           - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked about." }
           - { id: likely, text: "You may follow what you do not know, if it feels likely to you; only actions are asked about.", feedback: "The verse says not to follow it, and it names hearing, sight and heart." }
@@ -209,7 +209,7 @@ checks:
         show: "q:49:6"
         rationale: "Reading 49:6 for what it says, linked to the habit of checking before passing a claim on."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "Someone known for causing trouble says a classmate tore a friend's drawing. Which statement keeps to what this verse says?"
         options:
           - { id: verify, text: "If a wrongdoer brings news, check it, so as not to harm people through not knowing.", correct: true, feedback: "Yes. It gives the action and the reason." }
           - { id: reject, text: "If a wrongdoer brings news, treat it as false at once, so that no one is misled.", feedback: "The verse says to verify it. It does not say it must be false." }

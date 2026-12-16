@@ -125,7 +125,7 @@ steps:
           - id: same
             text: Find what each town had in one chosen year, and count the wells for that year.
             correct: true
-            feedback: "Yes. Then a difference in the count is a difference between the towns at that time."
+            feedback: "Yes. Then, if both lists also cover the same kind of thing and count it in the same way, a difference in the count can be a difference between the towns at that time."
           - id: newer
             text: Count the wells on both drawings, and trust the newer drawing more than the older.
             feedback: "Newer does not make the years match. Twenty-nine years lie between the two drawings."

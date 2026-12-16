@@ -6,7 +6,7 @@ title: Markets on the move
 question: Why did the markets move?
 outcome:
   id: ih-g07.u4.o3
-  can: say when and where the markets moved, and label any reason you suggest as a guess to be checked
+  can: say when and where the markets moved, report the reason the record gives, and label other ideas as guesses
 minutes: 15
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -47,10 +47,10 @@ steps:
     minutes: 4
     blocks:
       - type: text
-        text: The record says that in 773 CE the markets were moved out to al-Karkh, south of the Round City. The Round City had been finished by 766, so this was some years later. The record as used here says when and where. It does not give a reason. So this lesson does not give one as fact.
+        text: "The record says that al-Mansur had the markets moved out of the Round City to al-Karkh, to the south, and that he did it for security: to keep a restless crowd and possible spies away from the centre. The move was in 773 CE, some years after the Round City was finished in 766."
       - type: more
         title: What the record says
-        text: These facts are from the Islam Museum record, told in the school's words.
+        text: These facts are from the Islam Museum record, told in the school's words. The record takes the reason from an article in the Encyclopaedia of Islam, which the school has not opened.
         source: w:museum-baghdad
       - type: gloss
         term: market
@@ -60,16 +60,16 @@ steps:
         term: guess
       - type: text
         text: |
-          A move raises a fair question: why? You may suggest possible reasons. Perhaps there was not enough room. Perhaps those in charge wanted the centre kept apart. These are ideas, not findings. Another work may give a reason. To check, find that work, note who wrote it and when, and say "this writer says".
+          A stated reason is reported with its source: "The record says it was for security." That does not show it was the only reason. You may suggest others, such as lack of room, but those are your ideas until a source states them.
       - type: figure
         asset: ih-g07-u4-two-banks
       - type: example
         title: A worked example
         setup: "A pupil writes: \"The markets moved because there was no room.\""
         moves:
-          - { label: What is recorded, text: "In 773 the markets moved to al-Karkh." }
+          - { label: What is recorded, text: "In 773 the markets moved to al-Karkh. The record gives security as the reason." }
           - { label: What is added, text: "The part about room is the pupil's own idea." }
-          - { label: A better line, text: "\"In 773 the markets moved to al-Karkh. Lack of room is one possible reason, not yet checked.\"" }
+          - { label: A better line, text: "\"The record says the markets moved to al-Karkh in 773 for security. Lack of room is my own idea, not yet checked.\"" }
 
   - id: try
     title: Choose a next step
@@ -82,21 +82,21 @@ steps:
         branches:
           - id: ask
             label: Ask where that comes from.
-            outcome: "A good start. If the classmate can name a work, you can read it and report what it says. If not, the smell stays a guess."
+            outcome: "A good start. You can add that the record gives a different reason, security. If the classmate can name a source for the smell, read it and report who says what."
           - id: copy
             label: Write it in your notes as the reason.
-            outcome: "Now a guess sits among your facts, and a reader cannot tell them apart. You can still repair it by adding \"a classmate's idea, not checked\"."
+            outcome: "Now a guess sits where the record's reason should be. Repair it: give the record's reason with its source, and mark the smell as a classmate's idea."
           - id: deny
             label: Say the smell certainly had nothing to do with it.
-            outcome: "That also goes too far. The record gives no reason, so it cannot rule this one out."
+            outcome: "That goes too far. The record gives a reason, security, but it does not rule out every other one."
 
   - id: repair
-    title: Silence about a reason
+    title: One reason is not every reason
     minutes: 2
     blocks:
       - type: text
         text: |
-          "The record gives no reason" does not mean "nobody can ever know", and it does not mean "there was none". It means this much: from what we have read, we cannot yet say. That is an honest answer, and it shows where to look next.
+          "The record gives security as the reason" does not mean "there was no other reason". And when a source gives no reason at all, that does not mean there was none. Say what is stated, who states it, and what is your own idea.
 
   - id: transfer
     title: Somewhere new
@@ -137,7 +137,7 @@ steps:
 
 recall:
   - { id: ih-g07.u4.l15.r1, q: "When were Baghdad's markets moved, and where to?", a: "In 773 CE, out to al-Karkh, south of the Round City." }
-  - { id: ih-g07.u4.l15.r2, q: "What does the record used here say about why the markets moved?", a: "It gives no reason. Any reason we suggest is a guess until a named work is checked." }
+  - { id: ih-g07.u4.l15.r2, q: "What reason does the record give for moving the markets?", a: "Security: to keep a restless crowd and possible spies away from the centre. Other reasons would be guesses until a source states them." }
 
 paper:
   title: Without a screen

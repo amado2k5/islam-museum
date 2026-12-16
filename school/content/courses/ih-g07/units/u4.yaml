@@ -12,7 +12,7 @@ summary_points:
   - "Work on Baghdad began in 762 CE (145 AH) and the Round City was finished by 766, on the west bank of the Tigris."
   - "It had a ditch, walls and four named gates, with the caliph's palace and great mosque at the centre."
   - "A gate's name is recorded; where its road went is something we infer."
-  - "The markets moved to al-Karkh in 773. The record used here gives no reason."
+  - "The markets moved to al-Karkh in 773. The record gives security as the reason."
   - "Al-Rusafa grew on the east bank, so the Round City was one part of Baghdad."
 key_visual: ih-g07-u4-round-city
 handout:
@@ -58,7 +58,7 @@ investigation:
           text: |
             Record card 3: From 768 to 773 al-Mahdi's quarter, al-Rusafa, grew on the east bank, with a palace, mosque and markets.
 
-            Record card 4: In 773 the markets of the Round City were moved out to al-Karkh, to the south.
+            Record card 4: In 773 the markets of the Round City were moved out to al-Karkh, to the south. The card gives no reason.
         - type: choice
           id: all-line
           evidence: guided
@@ -78,12 +78,12 @@ investigation:
           setup: "A line to repair: \"The markets moved because they were crowded.\""
           moves:
             - { label: Keep, text: "The markets moved to al-Karkh in 773." }
-            - { label: Mark, text: "Crowding is a possible reason. No card gives a reason." }
+            - { label: Mark, text: "Crowding is my own idea; these cards give no reason, so check the record." }
         - type: teachback
           id: guide-page
           prompt: "Write a short guidebook page on Baghdad by 800 with a sketch. Include the Round City, one inference about a gate and both areas beyond the walls."
           model: |
-            By 766 al-Mansur's Round City stood on the west bank of the Tigris, with a ditch, walls, four named gates and the palace and great mosque at the centre. The road from the Khurasan gate probably led towards Khurasan. Al-Rusafa grew on the east bank from 768 to 773. In 773 markets moved to al-Karkh, south of the circle; the cards give no reason. (Sketch, not to scale.)
+            By 766 al-Mansur's Round City stood on the west bank of the Tigris, with a ditch, walls, four named gates and the palace and great mosque at the centre. The road from the Khurasan gate probably led towards Khurasan (an inference from the name). Al-Rusafa grew on the east bank from 768 to 773. In 773 markets moved to al-Karkh, south of the circle; the cards give no reason. (Sketch, not to scale.)
           criteria:
             - "The sketch shows the circle, al-Karkh to the south and al-Rusafa on the east bank."
             - "An inference is marked with a word such as probably."
@@ -93,7 +93,7 @@ investigation:
           evidence: independent
           prompt: "A reader asks, \"Why did the markets move?\" Which answer matches the cards?"
           options:
-            - { id: gap, text: "The cards say when and where they moved, but give no reason.", correct: true, feedback: "Yes. You can add that another named work would need checking." }
+            - { id: gap, text: "These cards say when and where they moved, but give no reason.", correct: true, feedback: "Yes. You can add that another named work would need checking." }
             - { id: room, text: "The cards show that the circle had grown too small for trading.", feedback: "No card speaks of size or room." }
             - { id: rus, text: "The cards show that they moved so as to serve al-Rusafa's people.", feedback: "Al-Karkh is to the south; al-Rusafa had its own markets. No card links them." }
           unsure: "Look at card 4 again. Is there a \"because\"?"
@@ -108,7 +108,7 @@ investigation:
   self_check:
     - "My sketch shows parts of the city outside the circle."
     - "I marked my inference so a reader can tell it from a recorded fact."
-    - "I gave no reason for the markets moving as if it were known."
+    - "I gave no reason for the markets moving that my sources do not give."
   paper: "Copy the four cards onto slips. Sort the page's lines under them, then write and draw your corrected page on a clean sheet."
 checks:
   a:
@@ -143,9 +143,9 @@ checks:
         goal: ih-g07.u4.o3
         kind: source
         show: "q:17:36"
-        rationale: "Reading 17:36 for what it says and linking it to not stating unchecked reasons, from lesson 15."
+        rationale: "Reading 17:36 for what it says and linking it to not stating unchecked reasons of your own, from lesson 15."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A pupil is sure the Round City had six gates, but cannot say where that came from. Which statement keeps to what this verse says?"
         options:
           - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It states the instruction and what will be asked about." }
           - { id: silent, text: "Do not speak about anything from the past, since nobody today saw or heard it happen.", feedback: "The verse speaks of following without knowledge. It does not forbid speaking about the past." }

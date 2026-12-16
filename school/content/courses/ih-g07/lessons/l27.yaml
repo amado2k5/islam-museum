@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: dashed, term: dashed line, plain: "a line made of short pieces with gaps, used here to say: do not read this as known" }
   - { id: alcazar, term: Alcázar, plain: "the name in this record for a palace in Córdoba, west of the Great Mosque" }
-sources: [ "w:museum-cordoba-mosque", "w:museum-cordoba" ]
+sources: [ "w:museum-cordoba-mosque", "w:museum-hisham-i" ]
 
 steps:
   - id: open
@@ -61,11 +61,11 @@ steps:
       - type: gloss
         term: alcazar
       - type: text
-        text: Al-Maqqari's account mentions the famous mosque and the bridge over the river. Our record gives no date for the bridge. Later writers describe a palace-city, Madinat al-Zahra, built in the 10th century.
+        text: Al-Maqqari's account says that Hisham I, who ruled from 788 to 796, renewed the bridge of Córdoba over the river. So there was a bridge before 800, and nothing read for this course says it had gone by then. Later writers describe a palace-city, Madinat al-Zahra, built in the 10th century.
       - type: more
         title: The bridge and the palace-city
-        text: These facts are from the Islam Museum record, told in the school's words.
-        source: w:museum-cordoba
+        text: These facts are from the Islam Museum records of Hisham I and of Córdoba, told in the school's words.
+        source: w:museum-hisham-i
       - type: example
         title: A worked example
         setup: "Deciding how to draw the Great Mosque."
@@ -75,7 +75,7 @@ steps:
           - { label: Limit, text: "Later rulers enlarged it, so do not copy a later size." }
       - type: text
         text: |
-          On this sketch the river's direction across the page is a drawing choice. So are the sizes of the buildings and the distance between them. The record says that the palace is west of the mosque, so keep them on those sides of each other. Write your notes next to the dashed lines, where a reader will see them.
+          The *right bank* is the bank on your right when you face the way the water flows. On this sketch the river's direction across the page is a drawing choice. So are the sizes of the buildings and the distance between them. The record says that the palace is west of the mosque, so keep them on those sides of each other. Write your notes next to the dashed lines, where a reader will see them.
 
   - id: try
     title: Solid, dashed or off
@@ -92,7 +92,7 @@ steps:
         items:
           - { id: mosque, text: "The Great Mosque, completed under Hisham I, who ruled until 796", category: solid, feedback: "It was completed before 800." }
           - { id: palace, text: "The Alcázar, spoken of for the middle of the 9th century", category: dashed, feedback: "It is mentioned for a later time, so mark it with that note." }
-          - { id: bridge, text: "The bridge in al-Maqqari's account, with no date given here", category: dashed, feedback: "It is mentioned, but this record does not date it." }
+          - { id: bridge, text: "The bridge that Hisham I renewed before 796", category: solid, feedback: "It was renewed before 800, so it can be drawn." }
           - { id: zahra, text: "Madinat al-Zahra, built in the 10th century", category: off, feedback: "It was built long after 800." }
         hint: "For each one, ask: built after 800, shown for 800, or neither shown?"
 
@@ -142,4 +142,4 @@ paper:
 explore:
   - title: A later sketch
     text: "Make a list of what you would need to change to draw Córdoba in a later century. For each change, write what you would have to find in a record first."
-    source: "w:museum-cordoba"
+    source: "w:museum-hisham-i"

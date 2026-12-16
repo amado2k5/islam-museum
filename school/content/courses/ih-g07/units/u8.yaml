@@ -46,7 +46,7 @@ investigation:
             - { id: minaret, text: "Hisham I, ruler from 788 to 796, built the minaret of Córdoba's Great Mosque.", category: draw, feedback: "His rule ended before 800, so the minaret was built by then." }
             - { id: rebuild, text: "Harun al-Rashid rebuilt the Round City mosque in 807.", category: later, feedback: "807 is after 800." }
             - { id: zahra, text: "Madinat al-Zahra was built in the 10th century.", category: later, feedback: "The 10th century is after 800." }
-            - { id: bridge, text: "An account mentions a bridge at Córdoba. The card gives no date.", category: note, feedback: "With no date, the card does not show that the bridge stood in 800, or that it did not." }
+            - { id: bridge, text: "A statue at Córdoba is mentioned on a card with no date (made up for practice).", category: note, feedback: "With no date, the card does not show that it stood in 800, or that it did not." }
           hint: "For each card ask: is there a date, and is it before or after 800?"
     - id: labels
       title: Label the right city
@@ -83,9 +83,9 @@ investigation:
           title: A worked example
           setup: "A first line of a note for the Córdoba sketch."
           moves:
-            - { label: Feature, text: "The bridge over the river." }
-            - { label: Why not drawn, text: "The facts used give no date for it." }
-            - { label: Source, text: "The museum's record of Córdoba." }
+            - { label: Feature, text: "The palace called the Alcázar." }
+            - { label: Why not drawn, text: "The record speaks of it for the middle of the 800s, not for 800." }
+            - { label: Source, text: "The museum's record of the Great Mosque." }
         - type: teachback
           id: folder-report
           prompt: "Draw the two sketches for 800 with a key and an uncertain note. Then write one likeness and one difference, each with its source."
@@ -137,7 +137,7 @@ checks:
         show: "q:17:36"
         rationale: "Reading 17:36 for what it says, linked to the habit of testing a claim in lesson 31."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A pupil finishing a report wants to add a fact nobody in the group has checked. Which statement keeps to what this verse says?"
         options:
           - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will each be asked about.", correct: true, feedback: "Yes. It gives both parts of the verse. In history work, we too try not to claim what we do not know." }
           - { id: eyes, text: "Follow only what you have seen for yourself; of all your powers, sight alone will be asked about.", feedback: "The verse names hearing and the heart as well, and it speaks of knowledge, not only of seeing." }
@@ -202,7 +202,7 @@ checks:
         show: "q:49:6"
         rationale: "Reading 49:6 for what it says, linked to the habit of checking before claiming in lesson 31."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "Someone who has misled you before says your group has been left out of the display. Which statement keeps to what this verse says?"
         options:
           - { id: verify, text: "Check news a wrongdoer brings, so that you do not harm people in ignorance and then regret it.", correct: true, feedback: "Yes. It names whose news, what to do and why. Checking is a good habit for a map note too." }
           - { id: reject, text: "Turn away all news a wrongdoer brings, since nothing that such a person says can be true.", feedback: "The verse says to verify it. It does not say that it is always false." }

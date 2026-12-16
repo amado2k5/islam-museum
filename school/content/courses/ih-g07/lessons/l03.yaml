@@ -47,7 +47,7 @@ steps:
     minutes: 4
     blocks:
       - type: text
-        text: In the time of Abd al-Malik, who ruled from 685 to 705, and al-Walid I, from 705 to 715, the first properly Islamic coins appeared and government records began to be kept in Arabic. The Dome of the Rock was built in 691 to 692. The mosques of Damascus and Madinah date from this time.
+        text: In the time of Abd al-Malik, who ruled from 685 to 705, and al-Walid I, from 705 to 715, new coins with Arabic writing replaced the older Byzantine and Sasanian kinds and government records began to be kept in Arabic. The Dome of the Rock was built in 691 to 692. In this time al-Walid I built the great mosque of Damascus and enlarged the mosque of Prophet Muhammad at Madinah, which was founded long before, in his own lifetime.
       - type: more
         title: What the museum record says
         text: These facts are from the Islam Museum record, told in the school's words.
@@ -85,7 +85,7 @@ steps:
           - { id: yes, label: The record supports it }
           - { id: far, label: Goes further than the record }
         items:
-          - { id: coins, text: "The first properly Islamic coins appeared in this period.", category: yes, feedback: "The record states this." }
+          - { id: coins, text: "New coins with Arabic writing were made in this period.", category: yes, feedback: "The record states this." }
           - { id: arabic, text: "Government records began to be kept in Arabic.", category: yes, feedback: "Stated, with the word began." }
           - { id: dome, text: "The Dome of the Rock was built in 691 to 692.", category: yes, feedback: "Stated, with these years." }
           - { id: speak, text: "Everyone in the state now spoke Arabic.", category: far, feedback: "Records are government writing. The record also says change took generations." }
@@ -138,7 +138,7 @@ steps:
             - { id: readers, text: "Most readers there now find books by looking at pictures.", feedback: "The note says nothing about how readers search." }
 
 recall:
-  - { id: ih-g07.u1.l3.r1, q: "Name two changes the record puts in the time of Abd al-Malik and al-Walid I.", a: "The first properly Islamic coins appeared, and government records began to be kept in Arabic." }
+  - { id: ih-g07.u1.l3.r1, q: "Name two changes the record puts in the time of Abd al-Malik and al-Walid I.", a: "New coins with Arabic writing were made, and government records began to be kept in Arabic." }
   - { id: ih-g07.u1.l3.r2, q: "What does the record say about how Islam and Arabic spread in these lands?", a: "It is said this first began on a significant scale in the Umayyad period. It took generations and was not simply imposed or simply borrowed." }
 
 paper:

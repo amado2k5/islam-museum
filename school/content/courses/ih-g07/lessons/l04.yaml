@@ -14,7 +14,7 @@ terms:
   - { id: tradition, term: tradition, plain: "what has been handed down and told over a long time" }
   - { id: account, term: account, plain: "a telling of what happened, spoken or written" }
   - { id: judgement, term: judgement, plain: "a view about whether something or someone was good or bad" }
-sources: [ "w:museum-umayyads" ]
+sources: [ "w:museum-umayyads", "q:49:6" ]
 
 steps:
   - id: open
@@ -47,7 +47,7 @@ steps:
     minutes: 4
     blocks:
       - type: text
-        text: "The image of this dynasty in Muslim tradition is largely negative, with milder voices: for example, Umar II, one of its rulers, is often praised. Historians note that most surviving accounts were written later."
+        text: "The image of this dynasty in Muslim tradition is generally negative, though some more favourable material softens it: for example, Umar II, one of its rulers, is often praised. Historians note that most surviving accounts were written later."
       - type: more
         title: What the museum record says
         text: These facts are from the Islam Museum record, told in the school's words.
@@ -62,7 +62,14 @@ steps:
         text: |
           Written later does not mean false. It means asking more: who wrote, how long after, and what did they have to go on?
 
-          Also separate a judgement from a recorded change. That the first properly Islamic coins appeared in this period is one kind of statement. That a ruler was good is another. This lesson gives no verdict on the dynasty.
+          Also separate a judgement from a recorded change. That new coins with Arabic writing replaced the older Byzantine and Sasanian kinds in this period is one kind of statement. That a ruler was good is another. This lesson gives no verdict on the dynasty.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells believers to verify news brought by a wrongdoer, so that they do not harm people in ignorance and then regret it.
+        applies: |
+          The verse does not speak about the writers of history. We link it to one habit: check before you repeat.
       - type: example
         title: A worked example
         setup: "Rewrite the sentence \"Everyone agrees the Umayyads were bad.\""

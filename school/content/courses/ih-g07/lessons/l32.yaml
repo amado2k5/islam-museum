@@ -14,7 +14,7 @@ terms:
   - { id: sketch, term: sketch map, plain: "a simple drawing that shows a few chosen features and is not to scale" }
   - { id: difference, term: difference, plain: "something that is not the same in two things" }
   - { id: uncertain, term: uncertain, plain: "not settled by the record you are using" }
-sources: ["w:museum-baghdad", "w:museum-cordoba-mosque", "w:museum-abbasids", "w:museum-cordoba"]
+sources: ["w:museum-baghdad", "w:museum-cordoba-mosque", "w:museum-abbasids", "w:museum-hisham-i", "w:museum-al-hakam-i"]
 
 steps:
   - id: open
@@ -52,9 +52,16 @@ steps:
         text: |
           **Baghdad.** The Round City stands on the west bank of the Tigris. It has a ditch and walls, with the caliph's palace and the great mosque at the centre. Its gates are Khurasan (north-east), Basra (south-east), Syria (north-west) and Kufa (south-west). (Basra and Kufa: Le Strange.) Al-Karkh, with the markets, lies to the south. Al-Rusafa is on the east bank. The caliph in 800 was the Abbasid Harun al-Rashid.
 
-          **Córdoba.** It lies on the right bank of the Guadalquivir. The Great Mosque, completed under Hisham I, is drawn near the river. The city was ruled by the line of Abd al-Rahman I, independently of the Abbasids.
+          **Córdoba.** It lies on the right bank of the Guadalquivir. The Great Mosque, completed under Hisham I, is drawn near the river. The emir in 800 was al-Hakam I, of the line of Abd al-Rahman I, ruling independently of the Abbasids.
+      - type: text
+        text: |
+          **The bridge.** Al-Maqqari says Hisham I renewed it, so it was there before 800 and can be drawn.
 
-          **Left off Córdoba.** One account mentions a bridge over the river, and a record speaks of a palace, the Alcázar, when describing the middle of the 800s. The facts used here do not show either one for the year 800. So they go in the note as *uncertain* for that year.
+          **Left off Córdoba.** A record speaks of a palace, the Alcázar, when describing the middle of the 800s. The facts used here do not show it for the year 800. So it goes in the note as *uncertain* for that year.
+      - type: more
+        title: The emir in 800
+        text: "The museum's record of al-Hakam I, following al-Maqqari, says he ruled in Córdoba from 180 to 206 in the Hijri calendar, which is about 796 to 822 CE."
+        source: "w:museum-al-hakam-i"
       - type: gloss
         term: sketch
       - type: gloss
@@ -82,8 +89,8 @@ steps:
         source: "w:museum-cordoba-mosque"
       - type: more
         title: The bridge
-        text: "The museum's record of Córdoba says that al-Maqqari's account mentions the mosque and the bridge over the river. The facts used here give no date for the bridge."
-        source: "w:museum-cordoba"
+        text: "The museum's record of Hisham I reports from al-Maqqari that he finished his father's mosque and renewed the bridge of Córdoba."
+        source: "w:museum-hisham-i"
 
   - id: try
     title: Answer a friend's idea
@@ -96,7 +103,7 @@ steps:
         branches:
           - { id: palace, label: "Draw the Alcázar beside the mosque as a sure feature.", outcome: "The record mentions it when describing the middle of the 800s. A solid mark would claim it stood in 800, which these facts do not show. Put it in the note instead." }
           - { id: round, label: "Draw a round wall with four gates, to match Baghdad.", outcome: "The two sketches would look alike because one was copied onto the other. Nothing used here gives Córdoba that plan." }
-          - { id: note, label: "Add a note: bridge and Alcázar not shown for 800 by these facts.", outcome: "The drawing stays honest and the reader learns what is uncertain. A later search could settle it." }
+          - { id: note, label: "Add a note: the Alcázar is not shown for 800 by these facts.", outcome: "The drawing stays honest and the reader learns what is uncertain. A later search could settle it." }
 
   - id: repair
     title: Meet a mistake
@@ -142,7 +149,7 @@ steps:
       - type: teachback
         id: compare-report
         prompt: "On paper, write three sentences about Baghdad and Córdoba in 800: one likeness, one difference and one thing that is uncertain. Name the source for each."
-        model: "Likeness: each city was beside a river (museum records of Baghdad and of the Great Mosque of Córdoba). Difference: an Abbasid caliph ruled in Baghdad, while Córdoba's rulers were independent of the Abbasids (the same records). Uncertain: these facts do not show whether the bridge at Córdoba stood in 800 (museum record of Córdoba)."
+        model: "Likeness: each city was beside a river (museum records of Baghdad and of the Great Mosque of Córdoba). Difference: an Abbasid caliph ruled in Baghdad, while Córdoba's rulers were independent of the Abbasids (the same records). Uncertain: these facts do not show whether the Alcázar at Córdoba stood in 800 (museum record of the Great Mosque)."
         criteria:
           - "The likeness is supported for both cities."
           - "The difference rests on what is recorded, not on a blank space."

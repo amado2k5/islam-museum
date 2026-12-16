@@ -9,11 +9,11 @@ lessons: [ih-g07.u1.l1, ih-g07.u1.l2, ih-g07.u1.l3, ih-g07.u1.l4]
 likely_error: "Thinking that an empire means everyone there believed and spoke alike."
 repair: "Change took generations. A wide reach, new coins or Arabic records do not show what every person believed or spoke."
 summary_points:
-  - "The Umayyad caliphate ruled from 41 to 132 AH (661 to 750 CE), centred in Syria, with its capital at Damascus."
+  - "The Umayyad caliphate ruled from 41 to 132 AH (661 to 750 CE), centred in Syria. Damascus was its capital for most of that time; the last caliph held his court at Harran."
   - "Keep what a record says apart from a reason someone supposes. The records used here do not say why Damascus was chosen."
-  - "In the time of Abd al-Malik and al-Walid I, the first properly Islamic coins appeared and government records began to be kept in Arabic."
+  - "In the time of Abd al-Malik and al-Walid I, new coins with Arabic writing appeared and government records began to be kept in Arabic."
   - "The spread of Islam and Arabic took generations. It was not simply imposed or simply borrowed."
-  - "The dynasty's image in Muslim tradition is largely negative, with milder voices; most surviving accounts were written later."
+  - "The dynasty's image in Muslim tradition is generally negative, softened by more favourable material; most surviving accounts were written later."
 key_visual: ih-g07-u1-wide-land
 handout:
   title: One centre, a wide reach
@@ -84,7 +84,7 @@ investigation:
           id: write-label
           prompt: "Write a label of three or four lines about Damascus: where and when, one more fact from the cards, and one thing the cards do not say."
           model: |
-            Damascus, a very old city in Syria, was the capital of the Umayyad caliphate from 661 to 750 CE. Al-Walid I built its Great Mosque. These cards do not say why the city was chosen. Source: the museum's records.
+            Damascus, a very old city in Syria, was the capital of the Umayyad caliphate for most of the years from 661 to 750 CE. Al-Walid I built its Great Mosque. These cards do not say why the city was chosen. Source: the museum's records.
           criteria:
             - "It gives a place and years that match the cards."
             - "It states no reason for the choice as if it were known."
@@ -129,7 +129,7 @@ checks:
         options:
           - { id: right, text: "Damascus; from 661 to 750 CE.", correct: true, feedback: "Yes. These are 41 to 132 AH in the other count." }
           - { id: walid, text: "Damascus; from 705 to 715 CE.", feedback: "Those are the years of one ruler, al-Walid I, not of the whole caliphate." }
-          - { id: madinah, text: "Madinah; from 661 to 750 CE.", feedback: "A mosque at Madinah dates from this period, but the capital was in Syria." }
+          - { id: madinah, text: "Madinah; from 661 to 750 CE.", feedback: "The mosque at Madinah was enlarged in this period, but the capital was in Syria." }
         unsure: "The caliphate was centred in Syria. Which city there?"
         hint: "Ask two things: which city ruled, and whether the years cover the whole dynasty."
       - id: ih-g07.u1.ca.2
@@ -164,7 +164,7 @@ checks:
         type: choice
         prompt: "A pupil writes: \"All Muslim tradition praises the Umayyads.\" Which correction keeps to the record?"
         options:
-          - { id: right, text: "Its image there is largely negative, though there are milder voices.", correct: true, feedback: "Yes. It gives the main weight and the other voices." }
+          - { id: right, text: "Its image there is generally negative, though some material is more favourable.", correct: true, feedback: "Yes. It gives the main weight and the other voices." }
           - { id: all, text: "Its image there is wholly negative, with no ruler ever praised.", feedback: "The record says Umar II is often praised." }
           - { id: none, text: "Its image there is unknown, since nothing about the rulers survives.", feedback: "Accounts survive; most were written later." }
         unsure: "Think of the word largely. What does it leave room for?"
@@ -192,7 +192,7 @@ checks:
         type: choice
         prompt: "Which pair does the record put in the time of Abd al-Malik and al-Walid I?"
         options:
-          - { id: right, text: "First properly Islamic coins, and Arabic government records.", correct: true, feedback: "Yes. Both belong to their time." }
+          - { id: right, text: "New Arabic-inscribed coins, and Arabic government records.", correct: true, feedback: "Yes. Both belong to their time." }
           - { id: founding, text: "The founding of the caliphate, and the rule of Muawiya.", feedback: "Muawiya founded it and ruled from 661 to 680, before these two." }
           - { id: end, text: "The first day in Damascus, and the end of the caliphate.", feedback: "The rule from Damascus began in 661 and ended in 750, outside their years." }
         unsure: "Think of something you could hold and something an office writes."

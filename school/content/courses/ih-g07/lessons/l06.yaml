@@ -24,7 +24,7 @@ steps:
         text: |
           Zara has two cards, one headed Kufa and one headed Basra. Her loose note says, "First houses were reed huts." She is not sure which card it belongs to.
 
-          "They started in the same year," says her partner, "so put it on both."
+          "The record traces both to the same year," says her partner, "so put it on both."
       - type: choice
         id: predict
         evidence: predict
@@ -125,7 +125,7 @@ steps:
             correct: true
             feedback: "Yes. The wood is reported for East Camp alone."
           - id: wood
-            text: They were wooden too, since the two camps began in the very same year.
+            text: They were wooden too, since the record traces both camps to the very same year.
             feedback: "The shared year does not pass the wood across. Look at which camp the note names."
           - id: stone
             text: They were not wooden, or else the note would have named both camps together.

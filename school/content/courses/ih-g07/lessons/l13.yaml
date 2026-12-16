@@ -32,7 +32,7 @@ steps:
         prompt: Nadia wants her drawing to show the city as a record describes it. What should she do first?
         options:
           - id: list
-            text: List what the record says is there, then draw only those things as certain.
+            text: List what the record says is there, then draw those things as recorded, with the record's name, since a record can be wrong too.
             correct: true
             feedback: "Yes. Start from the record. Anything she adds herself needs to be marked as imagined."
           - id: usual

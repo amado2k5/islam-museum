@@ -138,7 +138,7 @@ checks:
         show: "q:17:36"
         rationale: "Reading 17:36 for what it says, beside the habit of not claiming what one does not know, from lesson 20."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "A pupil wants to draw what stood inside the House of Wisdom, though nothing read describes it. Which statement keeps to what this verse says?"
         options:
           - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. Both halves are in the verse." }
           - { id: all, text: "Believe whatever you hear and see, because your ears and eyes will be asked about it.", feedback: "The verse says not to follow what you have no knowledge of. It does not say to believe all you hear." }
@@ -203,7 +203,7 @@ checks:
         show: "q:49:6"
         rationale: "Reading 49:6 for what it says, beside the habit of checking before passing a claim on, from lessons 19 and 20."
         type: choice
-        prompt: "Which statement keeps to what this verse says?"
+        prompt: "Someone known for making things up says a neighbour has broken the garden gate. Which statement keeps to what this verse says?"
         options:
           - { id: check, text: "If a wrongdoer brings news, check it, so that you do not harm people in ignorance.", correct: true, feedback: "Yes. It gives the case, the action and the reason." }
           - { id: reject, text: "If anyone at all brings news, reject it, so that you never regret believing it.", feedback: "The verse says to verify, not to reject, and it speaks of one who does wrong." }
