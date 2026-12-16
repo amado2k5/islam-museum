@@ -14,6 +14,7 @@ import { buildSite } from "../src/build.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
 import { walk } from "../src/lib/util.mjs";
+import { compareSnapshot } from "../src/lib/snapshot-check.mjs";
 import { makeRoot, tempDir, editYaml, readYaml } from "./helpers.mjs";
 
 const CORRECTIONS = "sources/translation-corrections.yaml";
@@ -228,4 +229,25 @@ test("a surah's first verse says that its Arabic begins with the surah's opening
   const school = new URL("..", import.meta.url).pathname;
   for (const lang of ["en", "ar", "ur", "fr", "es", "tr", "id"]) assert.equal(typeof readYaml(school, `i18n/${lang}.yaml`).source.opening, "string", `${lang} has the note`);
   assert.doesNotMatch(readFileSync(new URL("../src/lib/render/blocks.mjs", import.meta.url), "utf8"), /[\u0600-\u06FF]/);
+});
+
+test("the snapshot check holds on a shallow checkout, where the commit cannot be worked out", () => {
+  // The first release build on GitHub after the snapshot began to record its commit failed here: a workflow
+  // checks out one commit, `git log` then names that commit, and the rebuilt snapshot differed by one line.
+  const stored = readFileSync(new URL("../sources/quran.snapshot.json", import.meta.url), "utf8");
+  const recorded = JSON.parse(stored).source.commit;
+  const rebuiltWith = (commit, change = (s) => s) => { const s = JSON.parse(stored); s.source.commit = commit; change(s); return JSON.stringify(s, null, 1) + "\n"; };
+  const head = "f".repeat(40);
+  assert.equal(rebuiltWith(recorded), stored, "the stored file is in the tool's own format");
+  // Full history: byte for byte, the commit included.
+  assert.deepEqual(compareSnapshot(stored, rebuiltWith(recorded), { shallow: false }), { ok: true, commitChecked: true });
+  assert.equal(compareSnapshot(stored, rebuiltWith(head), { shallow: false }).ok, false, "with full history another commit is a difference");
+  // Shallow: the commit is taken as recorded and said not to be checked; everything else still counts.
+  assert.deepEqual(compareSnapshot(stored, rebuiltWith(head), { shallow: true }), { ok: true, commitChecked: false });
+  const changed = (s) => { s.verses["103:2"].text += " "; };
+  for (const shallow of [true, false]) assert.equal(compareSnapshot(stored, rebuiltWith(shallow ? head : recorded, changed), { shallow }).ok, false, `a changed verse is caught (shallow: ${shallow})`);
+  const otherBlob = (s) => { s.verses["1:1"].record_blob = "0".repeat(40); };
+  assert.equal(compareSnapshot(stored, rebuiltWith(head, otherBlob), { shallow: true }).ok, false, "a different record is caught on a shallow checkout");
+  // A stored snapshot with no commit is refused either way.
+  for (const shallow of [true, false]) assert.match(compareSnapshot(rebuiltWith(undefined), rebuiltWith(head), { shallow }).why, /does not record the commit/);
 });
