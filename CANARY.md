@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Islam Museum School can now teach Arabic words and point at words of a Qur'an verse, ready for its Qur'an and Arabic courses. Arabic is typed only in a course's checked vocabulary file, which may not repeat three words in a row of any verse; verses are always shown whole from the frozen text, with words numbered, lettered and underlined, and everything reads without scripts and in print. No course uses it yet, the pages of the two existing courses are unchanged, and nothing is deployed.
 - Islam Museum School has its second course in the repository: Hadith for Grade 6 (32 lessons on finding a report, the hadith of Jibril, intentions, speech, and how a report travelled). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
 - CANARY
 - Four event pages from the records' own sides and dates: فتح جرومنها سنة 1170م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية جرومنها; حصار شنترين سنة 1171م بين قوات أبو يعقوب يوسف بن عبد المؤمن وحامية شنترين; حصار فارو سنة 1249م بين قوات المرتضى عمر الموحدي وحامية فارو; حصار شلب سنة 1190م بين قوات يعقوب المنصور الموحدي وحامية شلب. Record regions for geographic spread: andalus-europe. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

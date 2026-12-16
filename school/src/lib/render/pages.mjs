@@ -233,7 +233,7 @@ export function lessonPage(ctx, c, l) {
   const lessons = allLessons(c); const i = lessons.indexOf(l);
   const next = lessons[i + 1], prev = lessons[i - 1];
   const inUnit = lessonsOf(c, u); const pos = inUnit.indexOf(l) + 1;
-  const bctx = { ...ctx, recordId: l.id, outcomeId: l.outcome.id, terms: l.terms, h: 3 };
+  const bctx = { ...ctx, course: c, recordId: l.id, outcomeId: l.outcome.id, terms: l.terms, h: 3 };
   const total = l.steps.length;
   const unitHref = u ? ctx.url("unit", c, u) : ctx.url("course", c);
   const stepGo = (k) => {
@@ -331,7 +331,7 @@ ${contents}
 // ---- investigation -----------------------------------------------------------------------------
 export function investigationPage(ctx, c, u) {
   const { U } = ctx; const v = u.investigation;
-  const bctx = { ...ctx, recordId: v.id, outcomeId: null, terms: [], h: 3 };
+  const bctx = { ...ctx, course: c, recordId: v.id, outcomeId: null, terms: [], h: 3 };
   const main = `<article class="lesson investigation" data-record="${v.id}">
 <header class="lesson-head">
 <p class="eyebrow"><a href="${ctx.url("unit", c, u)}">${U("unit.n", { n: u.number })} · <span lang="en">${inline(u.title)}</span></a> · ${U("unit.investigation")}${draftTag(ctx, u)}</p>
@@ -442,7 +442,7 @@ ${x.models.map((m) => `<figure class="model model-${m.level}"><figcaption>${U("r
 ${reviewNote(ctx, x)}
 </article>`;
   const path = ctx.url("exhibition", c);
-  return { path, html: shell(ctx, { path, kind: "exhibition", section: "course", title: plain(x.title), desc: plain(x.intro).slice(0, 200), crumbs: [crumbHome(ctx), crumbCourse(ctx, c), here(U("course.exhibition"))], main }) };
+  return { path, html: shell(ctx, { path, kind: "exhibition", section: "course", title: plain(x.title), desc: ctx.latin(plain(x.intro)).slice(0, 200), crumbs: [crumbHome(ctx), crumbCourse(ctx, c), here(U("course.exhibition"))], main }) };
 }
 
 // ---- answers -----------------------------------------------------------------------------------
@@ -484,6 +484,7 @@ export function printPage(ctx, c) {
       case "compare": return `<table class="compare"><thead><tr><td></td>${b.columns.map((x) => `<th>${inline(x)}</th>`).join("")}</tr></thead><tbody>${b.rows.map((r) => `<tr><th>${inline(r.label)}</th>${r.cells.map((x) => `<td>${inline(x)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
       case "sequence": return `${b.title ? `<p><strong>${inline(b.title)}</strong></p>` : ""}<ol>${b.items.map((x) => `<li>${x.label ? `<strong>${inline(x.label)}</strong> ` : ""}${inline(x.text)}</li>`).join("")}</ol>`;
       case "more": return "";
+      case "verse": case "words": return renderBlock(b, { ...ctx, course: c, h: 4 });
       default: return "";
     }
   };
