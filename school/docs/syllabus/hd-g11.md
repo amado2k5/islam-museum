@@ -37,9 +37,9 @@ not presented as medical fact. A real personal question goes to a qualified scho
 `w:fath-al-bari`:
 - Fasting on a journey (vol. 4, pp. 183-185): the "not goodness" report is tied to hardship. Views: fasting better if
   easy (Malik, al-Shafii, Abu Hanifah, the majority); breaking it better (al-Awzai, Ahmad, Ishaq); free choice, or
-  whichever is easier (Umar ibn Abd al-Aziz, Ibn al-Mundhir); some Zahiris held that the fast does not count.
+  free choice as its own view; whichever is easier (Umar ibn Abd al-Aziz, selected by Ibn al-Mundhir); some Zahiris held that the fast does not count.
 - Drinking standing (vol. 10, pp. 82-84): approaches: preferring the permission reports (al-Athram); abrogation of
-  the ban (al-Athram, Ibn Shahin; Ibn Hazm argues the reverse); reinterpreting "standing" (walking, or about not
+  the ban (al-Athram, Ibn Shahin; Ibn Hazm argues the reverse); reinterpreting "standing" (walking, Abu al-Faraj al-Thaqafi; or about not
   saying God's name, al-Tahawi); mild dislike (al-Khattabi, Ibn Battal and others), which Ibn Hajar judges best;
   Qadi Iyad questioned the ban reports and Ibn Hajar answers him.
 - Writing reports (vol. 1, p. 208): the same options as al-Nawawi; he judges abrogation nearest, which is compatible

@@ -52,7 +52,7 @@ steps:
           A report in Sahih Muslim (number 3000), narrated by Abu Bakrah, says a man praised another before Prophet Muhammad, who said he had broken his friend's neck, and that one who must praise should say he thinks him so, for Allah knows him well.
       - type: text
         text: |
-          Al-Nawawi explains that the warning concerns exaggeration, or a risk of *conceit* in the person praised. He adds a *condition* in the other direction: without those, praise can even be recommended if it encourages good.
+          Al-Nawawi explains that the warning concerns exaggeration, or a risk of *conceit* or similar harm in the person praised. He adds a *condition* in the other direction: without those, praise can even be recommended if it encourages good.
 
           Ibn Hajar, in his commentary on Sahih al-Bukhari, reports that Ibn Battal and al-Ghazali say similar things about when praise is harmful.
 
@@ -113,7 +113,7 @@ steps:
         prompt: Which sentence states al-Nawawi's view fairly?
         options:
           - id: full
-            text: "The warning concerns exaggeration or a risk of conceit; otherwise praise can even be recommended if it encourages good."
+            text: "The warning concerns exaggeration or a risk of conceit or similar harm; otherwise praise can even be recommended if it encourages good."
             correct: true
             feedback: "Yes. It keeps both halves, including the words \"if it encourages good\"."
           - id: short
@@ -154,7 +154,7 @@ steps:
             - { id: never, text: "They say it is never harmful.", feedback: "They take the harm seriously. They ask when it happens." }
 
 recall:
-  - { id: hd-g11.u6.l23.r1, q: "What does al-Nawawi say the warning concerns?", a: "Exaggeration or a risk of conceit; otherwise praise can even be recommended if it encourages good." }
+  - { id: hd-g11.u6.l23.r1, q: "What does al-Nawawi say the warning concerns?", a: "Exaggeration or a risk of conceit or similar harm; otherwise praise can even be recommended if it encourages good." }
   - { id: hd-g11.u6.l23.r2, q: "Whom does Ibn Hajar report on this?", a: "Ibn Battal and al-Ghazali, who say similar things about when praise is harmful." }
 
 paper:

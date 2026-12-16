@@ -57,7 +57,7 @@ steps:
       - type: source
         ref: "h:bukhari-6061"
         teach: |
-          A report in Sahih al-Bukhari (number 6061), narrated by Abu Bakrah, speaks of praising a man too much: you have cut your friend's neck. If you must praise, say you think he is so, for no one can declare anyone pure before Allah.
+          A report in Sahih al-Bukhari (number 6061), narrated by Abu Bakrah, speaks of praising a man too much: you have cut your friend's neck. If you must praise, and see that he is so, say you think he is so, for no one can declare anyone pure before Allah.
       - type: text
         text: |
           Look at what happens in each. In 6062, Abu Bakr speaks about his own wrapper, and Prophet Muhammad answers him to his face with a good word about him: he is not one who does it out of pride. In 6061 the concern is praise that goes too far. The two reports do not describe the same act. Whether and how they fit is what commentators explain.
@@ -118,10 +118,10 @@ steps:
       - type: choice
         id: newcase
         evidence: independent
-        prompt: A pupil worries that leaving a meeting early looked rude. A friend says, "I know you did not mean to be rude." Which comment is fairest?
+        prompt: A pupil worries that leaving a meeting early looked rude. A friend says, "It did not seem to me that you meant to be rude." Which comment is fairest?
         options:
           - id: fair
-            text: It answers one point with a good word, which is different from piling up praise.
+            text: It answers one point with what the friend saw, without claiming to know the heart or piling up praise.
             correct: true
             feedback: "Yes. It speaks to one concern and does not praise the person without limit."
           - id: same
@@ -133,7 +133,7 @@ steps:
         unsure: "Is the friend adding praise without limit, or answering one point?"
         hint: "Compare the size of the comment with what was being answered."
         retry:
-          prompt: "Another: a pupil worries his late reply hurt a friend, who says, \"You are not the sort to ignore people.\" Which is fairest?"
+          prompt: "Another: a pupil worries his late reply hurt a friend, who says, \"It did not seem to me that you were ignoring me.\" Which is fairest?"
           options:
             - { id: worry, text: "It answers a single point; it does not heap up praise.", correct: true, feedback: "Yes. It stays with the concern raised." }
             - { id: flat, text: "It is certainly wrong because it praises.", feedback: "Not all good words are excess." }

@@ -49,10 +49,10 @@ steps:
       - type: source
         ref: "h:muslim-3004"
         teach: |
-          This is the report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri: Prophet Muhammad told them not to write from him other than the Qur'an, to erase what had been written, and to narrate from him.
+          This is the report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri: Prophet Muhammad told them not to write from him other than the Qur'an, to erase what had been written, that there is no harm in narrating from him, and gravely warned against lying about him.
       - type: text
         text: |
-          Ibn Hajar works through the same options that al-Nawawi sets out. He judges that *abrogation* is the nearest answer: the ban came first and was later replaced. He says this can sit together with the readings that tie the ban to a particular time or to writing both on one sheet.
+          Ibn Hajar discusses several readings, which overlap with al-Nawawi's. The ban may concern only the time when the Qur'an was being revealed, or only writing other words with the Qur'an on one surface. He judges *abrogation* nearest: the ban came first and permission later replaced it. He says this does not clash with those two readings. He also mentions the reading about a person who might rely on writing.
 
           He also records another view. Some, al-Bukhari among them, held that the report in Sahih Muslim is really Abu Said's own saying, not words of Prophet Muhammad.
       - type: gloss
@@ -129,7 +129,7 @@ steps:
         prompt: Which summary of the two commentators is fair?
         options:
           - id: fair
-            text: "Ibn Hajar works through the same options and judges abrogation nearest. He also records that some held the report is Abu Said's own saying."
+            text: "Ibn Hajar discusses several readings and judges abrogation nearest. He also records that some held the report is Abu Said's own saying."
             correct: true
             feedback: "Yes. It names the preference as his and keeps the other view."
           - id: verdict

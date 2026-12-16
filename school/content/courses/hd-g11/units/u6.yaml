@@ -7,9 +7,9 @@ intro: |
   A report warns strongly about praising someone too much. Another shows a good word said to a man's face. You read both, meet what two commentators say, and practise praise that names an act and leaves the judging of hearts alone.
 lessons: [hd-g11.u6.l21, hd-g11.u6.l22, hd-g11.u6.l23, hd-g11.u6.l24]
 likely_error: "Concluding that one should never praise anyone."
-repair: "The concern is excess and conceit, as al-Nawawi explains it. He says praise can even be recommended if it encourages good."
+repair: "The concern is excess and conceit, as al-Nawawi explains it. He says praise without these can even be recommended if it encourages good."
 summary_points:
-  - "The warning says, in a strong figure of speech, that excessive praise harms; one who must praise says he thinks so and leaves judgement to Allah."
+  - "The warning says, in a strong figure of speech, that excessive praise harms; one who must praise speaks only of what he knows, says he thinks so and leaves judgement to Allah."
   - "In Bukhari 6062 Prophet Muhammad told Abu Bakr that he was not one who drags garments out of pride."
   - "Al-Nawawi ties the warning to exaggeration or a risk of conceit; otherwise praise can even be recommended if it encourages good."
   - "Ibn Hajar reports that Ibn Battal and al-Ghazali say similar things about when praise is harmful."
@@ -36,7 +36,7 @@ investigation:
         - type: sort
           id: draft
           evidence: guided
-          prompt: Which parts of the draft should go, and which could stay?
+          prompt: "Which lines should go, and which could stay? The line starting I think is a suggested addition, not part of Rayan's draft."
           categories:
             - { id: go, label: "Goes too far" }
             - { id: stay, label: "Could stay" }
@@ -70,7 +70,7 @@ investigation:
           prompt: Which explanation of your card is best attributed?
           options:
             - id: named
-              text: "Al-Nawawi ties the warning to exaggeration or conceit, and says praise that encourages good can even be recommended."
+              text: "Al-Nawawi ties the warning to exaggeration or conceit, and says praise without these can even be recommended if it encourages good."
               correct: true
               feedback: "Yes. It names who holds it and keeps the condition."
             - id: bare
@@ -106,7 +106,7 @@ checks:
         type: choice
         prompt: "What should the one who must praise say, according to the warning report?"
         options:
-          - { id: think, text: "That he thinks the person is so, leaving the final judgement to Allah.", correct: true, feedback: "Yes." }
+          - { id: think, text: "That he thinks the person is so, if he knows that of him, leaving the final judgement to Allah.", correct: true, feedback: "Yes." }
           - { id: sure, text: "That he is certain the person is perfect.", feedback: "The advice does the opposite: it leaves the judgement open." }
           - { id: quiet, text: "That nothing good can ever be said.", feedback: "The report speaks of one who must praise." }
         unsure: "What words come after the warning?"
@@ -155,7 +155,7 @@ checks:
         type: choice
         prompt: "A group decides never to thank anyone, saying any kind word causes conceit. What is wrong?"
         options:
-          - { id: wide, text: "The concern is excess and conceit; al-Nawawi says praise that encourages good can even be recommended.", correct: true, feedback: "Yes. A blanket ban is wider than the reports and this reading." }
+          - { id: wide, text: "The concern is excess and conceit; al-Nawawi says praise without these can even be recommended if it encourages good.", correct: true, feedback: "Yes. A blanket ban is wider than the reports and this reading." }
           - { id: right, text: "Nothing, because the warning covers every kind word.", feedback: "The report gives a way to praise." }
           - { id: flip, text: "They should praise without any limit instead.", feedback: "The warning is about excess." }
         unsure: "What is the warning really about?"
@@ -185,7 +185,7 @@ checks:
         options:
           - { id: figure, text: "As a strong picture of how harmful such praise can be.", correct: true, feedback: "Yes. It is a figure of speech." }
           - { id: literal, text: "As a report that someone was physically hurt.", feedback: "It is about words of praise, not a physical act." }
-          - { id: joke, text: "As a light joke with no serious meaning.", feedback: "The report repeats it, which shows it is serious." }
+          - { id: joke, text: "As a sign that the man praised had done something wrong.", feedback: "The warning is addressed to the one who praised." }
         unsure: "Were any blows struck?"
         hint: "Words can be pictures."
       - id: hd-g11.u6.cb.3
@@ -196,7 +196,7 @@ checks:
         type: choice
         prompt: "A note says the report shown states that praise is harmful only when there is a risk of conceit. What is true?"
         options:
-          - { id: com, text: "That condition comes from al-Nawawi's explanation, not from the report's words.", correct: true, feedback: "Yes. The report gives the warning and the advice; the condition is commentary." }
+          - { id: com, text: "The report does not state it. Al-Nawawi, explaining it, names exaggeration, or a risk of conceit or similar harm.", correct: true, feedback: "Yes. The report gives the warning and the advice; the conditions are commentary, and there is more than one." }
           - { id: rep, text: "The report itself states that condition.", feedback: "Read it again. It does not mention conceit." }
           - { id: none, text: "No one has ever mentioned conceit.", feedback: "Al-Nawawi does." }
         unsure: "Is the word conceit in the report?"

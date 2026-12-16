@@ -35,10 +35,10 @@ investigation:
     - type: source
       ref: h:bukhari-2662
       teach_heading: The report
-      teach: A report in Sahih al-Bukhari (number 2662), narrated by Abu Bakrah, says that a man praised another before Prophet Muhammad, who said several times that he had cut his companion's neck. He said that whoever must praise should say he thinks the person is so, leaving the final judgement to Allah.
+      teach: A report in Sahih al-Bukhari (number 2662), narrated by Abu Bakrah, says that a man praised another before Prophet Muhammad, who said several times that he had cut his companion's neck. He said that whoever must praise should say he thinks the person is so, if he knows that of him, leaving the final judgement to Allah.
       applies: Put this on the top part of your card.
     - type: text
-      text: In al-Minhaj (volume 18, page 126), al-Nawawi explains that the warning about praise concerns exaggeration or a risk of conceit. Otherwise praise can even be recommended if it encourages good. Put this in the middle of the card, with his name.
+      text: In al-Minhaj (volume 18, page 126), al-Nawawi explains that the warning about praise concerns exaggeration, or a risk of conceit or similar harm. Without these, praise can even be recommended if it encourages good. Put this in the middle of the card, with his name.
   - id: sort
     title: Check your labels
     minutes: 7
@@ -60,7 +60,7 @@ investigation:
         category: top
         feedback: This is in the report.
       - id: b
-        text: Praise can even be recommended if it encourages good.
+        text: Praise free of exaggeration and risk of conceit can even be recommended if it encourages good.
         category: mid
         feedback: This is al-Nawawi's explanation.
       - id: c
@@ -98,7 +98,7 @@ investigation:
         feedback: Being on the same card does not move words into the report.
       - id: c
         text: No, praise is never recommended anywhere.
-        feedback: Al-Nawawi does say it can be recommended if it encourages good.
+        feedback: Al-Nawawi does say it can be recommended if it encourages good and carries no exaggeration or risk of conceit.
       unsure: Which part of your card holds that idea?
       hint: Find the name written above the sentence.
       retry:
@@ -237,11 +237,11 @@ checks:
         correct: true
         feedback: Yes. Each has its own label.
       - id: b
-        text: The report, the collection and the library shelf.
-        feedback: A collection and a shelf are not voices explaining or reading.
+        text: The report's words, the narrator's name and the report's number.
+        feedback: The name and number help you find the report. The explanation and your idea are missing.
       - id: c
-        text: The commentator, the printer and the translator.
-        feedback: This leaves out the report and the reader.
+        text: The report, one commentator and a second commentator.
+        feedback: This leaves out the reader's own idea.
       unsure: Think of who says what when you read an explained report.
       hint: One voice is the source, one explains it, one reads it.
     - id: hd-g11.u1.cb.2

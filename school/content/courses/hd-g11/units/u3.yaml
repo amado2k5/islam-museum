@@ -9,7 +9,7 @@ likely_error: "Turning one report into the rule for everyone."
 repair: "State its situation: who was there and what was happening, and who explains it in which way."
 summary_points:
   - "Bukhari 1943 gives one asker a choice; 1946 gives a crowded scene and a saying; 1947 shows travellers who did not blame one another."
-  - "Ibn Hajar and al-Nawawi connect the saying in 1946 with hardship."
+  - "Ibn Hajar and al-Nawawi connect the saying in 1946 with hardship, and both favour the majority view, with care for hardship."
   - "Scholars held different views, and each view should be named with its holder."
   - "A real question about a trip goes to a qualified scholar, and health to a doctor."
 key_visual: hd-g11-u3-three-scenes
@@ -53,7 +53,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Ibn Hajar records: fasting is better if easy (Malik, al-Shafii, Abu Hanifah and the majority); breaking it is better (al-Awzai, Ahmad, Ishaq); free choice or whichever is easier (Umar ibn Abd al-Aziz, Ibn al-Mundhir); some Zahiris held the fast does not count. Al-Nawawi favours the majority view for one who finds fasting easy. Both tie the saying in 1946 to hardship.
+            Ibn Hajar records: fasting is better if easy (Malik, al-Shafii, Abu Hanifah and the majority); breaking it is better (al-Awzai, Ahmad, Ishaq); a free choice (others, not named here); whichever is easier is better (Umar ibn Abd al-Aziz; Ibn al-Mundhir chose it); some Zahiri scholars held that a fast on a journey does not fulfil the Ramadan duty, so the days are made up later. Ibn Hajar judges the majority view stronger, though breaking the fast may be better for one who finds it very hard or is harmed. Al-Nawawi favours the majority view for one who finds fasting easy. Both tie the saying in 1946 to hardship.
         - type: sort
           id: owners
           evidence: guided
@@ -61,11 +61,11 @@ investigation:
           categories:
             - { id: easy, label: Fasting better if easy }
             - { id: brk, label: Breaking the fast better }
-            - { id: notc, label: The fast does not count }
+            - { id: notc, label: Does not fulfil the Ramadan duty }
           items:
             - { id: j1, text: "Abu Hanifah", category: easy, feedback: "Named with the majority." }
             - { id: j2, text: "Al-Awzai", category: brk, feedback: "Named with Ahmad and Ishaq." }
-            - { id: j3, text: "Some Zahiris", category: notc, feedback: "This view is recorded for some of them." }
+            - { id: j3, text: "Some Zahiris", category: notc, feedback: "This view is recorded for some of them, about the Ramadan fast." }
           hint: "Read the paragraph and find which view each name follows."
     - id: draw
       title: Draw your map

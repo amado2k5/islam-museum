@@ -21,6 +21,7 @@ terms:
 sources:
 - h:bukhari-1472
 - h:bukhari-1473
+- w:fath-al-bari
 steps:
 - id: open
   title: Asking and receiving
@@ -52,7 +53,7 @@ steps:
   - type: source
     ref: h:bukhari-1472
     teach_heading: The first report
-    teach: A report in Sahih al-Bukhari (number 1472), narrated by Hakim ibn Hizam, says that Hakim asked Prophet Muhammad more than once and was given. Prophet Muhammad told him that whoever takes wealth without greed is blessed in it, and that the upper hand is better than the lower. The report goes on to say that Hakim afterwards would not accept anything from anyone.
+    teach: A report in Sahih al-Bukhari (number 1472), narrated by Hakim ibn Hizam, says that Hakim asked Prophet Muhammad more than once and was given. Prophet Muhammad told him that whoever takes wealth without greed is blessed in it, and that the upper hand is better than the lower. The report goes on to say that Hakim then vowed to take nothing from anyone after Prophet Muhammad, and later declined even his own share of public funds when Abu Bakr and Umar offered it.
     applies: The act at the start is asking. The report ends with what Hakim did afterwards.
   - type: source
     ref: h:bukhari-1473
@@ -62,7 +63,11 @@ steps:
   - type: gloss
     term: act
   - type: text
-    text: The situations differ. One man asked more than once; the other was offered without asking. Hakim's later refusal is told as something he did. In this description, nobody tells him to refuse, and it does not say others should. Different acts are not automatically a clash.
+    text: One man asked more than once; the other was offered without asking. Why did one later refuse and the other get told to take? Hakim's refusal was his own vow, about money due to him. Ibn Hajar (Fath al-Bari, volume 3, page 336) says Hakim feared that getting used to taking would lead him further than he wished. Umar was told to take money that came unasked. Nothing tells others to copy Hakim, so no clash is shown.
+  - type: more
+    title: Where this comes from
+    text: "Restated in the school's words from Ibn Hajar's Fath al-Bari, volume 3, page 336. No scholar has checked the reading."
+    source: "w:fath-al-bari"
   - type: example
     title: A worked example
     setup: 'Checking two sentences: "Sit down" to a tired guest, and "Stand up" to a runner.'
@@ -114,7 +119,7 @@ steps:
     prompt: Which sentence repairs Rana's claim fairly?
     options:
     - id: diff
-      text: One report begins with asking; the other is about an unasked gift, so they are not shown to clash.
+      text: Hakim's refusal was his own vow after asking; Umar was told what to do with money that came unasked. They are not shown to clash.
       correct: true
       feedback: Yes. The claim now names the acts.
     - id: copy

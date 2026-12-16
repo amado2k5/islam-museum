@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: application, term: application, plain: "carrying an idea from a text to a new case" }
   - { id: advice, term: advice, plain: "a suggestion to a particular person about a choice they face" }
-  - { id: ruling, term: ruling, plain: "a statement that something is required, allowed or forbidden" }
+  - { id: ruling, term: ruling, plain: "a religious ruling: a scholar's judgement that something is required, allowed or forbidden in the religion" }
 sources: ["h:bukhari-1427"]
 
 steps:
@@ -43,9 +43,9 @@ steps:
       - type: source
         ref: "h:bukhari-1427"
         teach: |
-          A report in Sahih al-Bukhari (number 1427), narrated by Hakim ibn Hizam, says that the giving hand is better than the receiving one, that one begins with those one supports, that the best charity is from what remains after one's needs, and that Allah helps whoever refrains from asking.
+          A report in Sahih al-Bukhari (number 1427), narrated by Hakim ibn Hizam, says that the giving hand is better than the receiving one, that one begins with those one supports, that the best charity is from what remains after one's needs, and that Allah helps whoever refrains from asking. The subject is charity and money.
         applies: |
-          It does not say what a particular person should give today, or what someone in need must do. Those are questions about real cases, and reading one report does not answer them.
+          It does not say what a particular person should give today, or what someone in need must do. It does not discourage asking for ordinary help, medical care or protection. Those are questions about real cases, and reading one report does not answer them.
       - type: gloss
         term: application
       - type: gloss
@@ -56,7 +56,7 @@ steps:
         asset: hd-g11-u7-three-boxes
       - type: text
         text: |
-          Three kinds of statement look alike. *Study* says what a text says and how scholars explain it. *Advice* suggests something to a particular person. A *ruling* says what is required or forbidden, and it needs a qualified scholar.
+          Three kinds of statement look alike. *Study* says what a text says and how scholars explain it. *Advice* suggests something to a particular person. A religious *ruling* judges what is required, allowed or forbidden in the religion, and it needs a qualified scholar. A school rule or a family request is not one, and you may report a scholar's ruling with its source.
 
           A responsible application says which kind it is, keeps to what was read and leaves open what is open. If you carry an idea to a new case, say that you are the one carrying it, so that a reader does not mistake your idea for the words of the report.
       - type: example
@@ -65,7 +65,7 @@ steps:
         moves:
           - { label: Study, text: "\"Bukhari 1427 says that the giving hand is better than the receiving one.\"" }
           - { label: Advice, text: "\"You have two rulers. Would you like to share one?\"" }
-          - { label: Ruling, text: "\"You are required to share your ruler.\" A pupil is not the one to say this." }
+          - { label: Ruling, text: "\"Religion requires you to share your ruler.\" A pupil is not the one to say this." }
 
   - id: try
     title: Sort the sentences
@@ -82,9 +82,9 @@ steps:
         items:
           - { id: s1, text: "The report says one begins with those one supports.", category: study, feedback: "It reports what the text says." }
           - { id: s2, text: "Perhaps you could offer your brush to the new member.", category: advice, feedback: "It suggests a choice to one person." }
-          - { id: s3, text: "You are forbidden to ask your teacher for help.", category: ruling, feedback: "It declares a ban. The report gives no such ban, and a pupil cannot issue one." }
+          - { id: s3, text: "Religion forbids you to ask your teacher for help.", category: ruling, feedback: "It declares a ban. The report gives no such ban, and a pupil cannot issue one." }
           - { id: s4, text: "The report speaks of charity from what remains after one's needs.", category: study, feedback: "It stays with the text." }
-          - { id: s5, text: "Everyone must give away their lunch today.", category: ruling, feedback: "It sets a duty for people. That is far beyond the report." }
+          - { id: s5, text: "Religion requires everyone to give away their lunch today.", category: ruling, feedback: "It sets a duty for people. That is far beyond the report." }
           - { id: s6, text: "If it helps, you might think about what you can spare.", category: advice, feedback: "It is a gentle suggestion, not a duty." }
         hint: "Ask of each: does it report, suggest or command?"
 
@@ -113,7 +113,7 @@ steps:
         retry:
           prompt: "Another one. A made-up friend asks, \"Am I wrong to ask for help with my bag?\" You know the report. What is fair?"
           options:
-            - { id: fair, text: "Say the report does not settle their case, and suggest asking someone qualified if it troubles them.", correct: true, feedback: "Yes. You do not decide their case from one line." }
+            - { id: fair, text: "Say this report is about charity and money, and that asking for ordinary help, care or protection is never discouraged: go ahead and ask.", correct: true, feedback: "Yes. You keep the report to its subject and do not put anyone off asking for help." }
             - { id: wrong, text: "Say it is wrong, since Allah helps those who do not ask.", feedback: "The report speaks of help for whoever refrains. It does not call every request wrong." }
             - { id: duty, text: "Say they must never ask anyone for anything again.", feedback: "That is a ruling that the report does not give." }
 

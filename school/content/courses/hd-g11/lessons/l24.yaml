@@ -53,7 +53,7 @@ steps:
       - type: source
         ref: "h:bukhari-2662"
         teach: |
-          Report 2662 in Sahih al-Bukhari, narrated by Abu Bakrah, adds that whoever must praise should say he thinks the person is so, leaving the final judgement to Allah.
+          Report 2662 in Sahih al-Bukhari, narrated by Abu Bakrah, adds that whoever must praise should say he thinks the person is so, if he knows that of him, leaving the final judgement to Allah.
       - type: gloss
         term: excess
       - type: text
@@ -109,7 +109,7 @@ steps:
         prompt: "A pupil decides, \"I will never praise anyone, so I can never cause conceit.\" What does the lesson add?"
         options:
           - id: concern
-            text: The concern is excess and conceit; al-Nawawi says praise that encourages good can even be recommended.
+            text: The concern is excess and conceit; al-Nawawi says truthful praise with no risk of conceit can even be recommended if it encourages good.
             correct: true
             feedback: "Yes. The answer to excess is care, not necessarily silence."
           - id: rule
@@ -151,7 +151,7 @@ steps:
 
 recall:
   - { id: hd-g11.u6.l24.r1, q: "What makes a fair praise card specific?", a: "It names one act someone saw, and can say what it did." }
-  - { id: hd-g11.u6.l24.r2, q: "Why is never praising not the only answer?", a: "The concern is excess and conceit; al-Nawawi says praise that encourages good can even be recommended." }
+  - { id: hd-g11.u6.l24.r2, q: "Why is never praising not the only answer?", a: "The concern is excess and conceit; al-Nawawi says truthful praise with no risk of conceit can even be recommended if it encourages good." }
 
 paper:
   title: Without a screen

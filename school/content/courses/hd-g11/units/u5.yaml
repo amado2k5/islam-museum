@@ -9,7 +9,7 @@ lessons: [hd-g11.u5.l17, hd-g11.u5.l18, hd-g11.u5.l19, hd-g11.u5.l20]
 likely_error: "Proving that nothing was written from one report."
 repair: "Read all the reports on the matter and name the readings, with whoever gives each one."
 summary_points:
-  - "Muslim 3004 tells them not to write from Prophet Muhammad other than the Qur'an, and to narrate from him."
+  - "Muslim 3004 tells them not to write from Prophet Muhammad other than the Qur'an, and says there is no harm in narrating from him."
   - "Bukhari 113 and 2434 mention writing: Abdullah ibn Amr wrote, and Prophet Muhammad told them to write for Abu Shah."
   - "Al-Nawawi passes on early disagreement followed by consensus that writing is allowed, and sets out readings of the ban."
   - "Ibn Hajar judges abrogation nearest, and records that some held the report is Abu Said's own saying."
@@ -113,7 +113,7 @@ checks:
         options:
           - { id: shah, text: "A man asked for words to be written for him, and Prophet Muhammad agreed.", correct: true, feedback: "Yes. That is the end of Bukhari 2434." }
           - { id: burn, text: "Every Companion kept a full book of reports.", feedback: "No report read in this unit says this. One names a single writer." }
-          - { id: ban, text: "Passing on reports aloud was forbidden.", feedback: "Muslim 3004 tells them to narrate from him." }
+          - { id: ban, text: "Passing on reports aloud was forbidden.", feedback: "Muslim 3004 says there is no harm in narrating from him." }
         unsure: "Think of the three reports one at a time."
         hint: "Which option is about one man's request?"
       - id: hd-g11.u5.ca.2
@@ -161,8 +161,8 @@ checks:
         prompt: "An article quotes one report saying a certain act was once stopped, and concludes it never happened afterwards. What should you ask first?"
         options:
           - { id: others, text: "Do other reports mention it happening or being allowed?", correct: true, feedback: "Yes. One report cannot show \"never afterwards\" on its own." }
-          - { id: length, text: "Is the quoted report the longest one?", feedback: "Length does not decide this." }
-          - { id: popular, text: "How many people agree with the article?", feedback: "Agreement among readers is not support." }
+          - { id: length, text: "Is its narrator well known enough for the report to settle it alone?", feedback: "A narrator does not show what other reports say." }
+          - { id: popular, text: "Does a commentator prefer abrogation somewhere else, so that it applies here too?", feedback: "A judgement about one question does not carry over to another." }
         unsure: "Which part of the conclusion goes further than the report?"
         hint: "Look for what the article did not read."
   b:
@@ -201,8 +201,8 @@ checks:
         type: choice
         prompt: "Which retelling of the report shown keeps what it says?"
         options:
-          - { id: both, text: "Do not write other than the Qur'an, erase what was written, but narrate from him, with a warning against lying about him.", correct: true, feedback: "Yes. It keeps every part." }
-          - { id: half, text: "Do not write or pass on anything from him.", feedback: "It drops the instruction to narrate." }
+          - { id: both, text: "Do not write other than the Qur'an, erase what was written; there is no harm in narrating from him; lying about him is gravely warned against.", correct: true, feedback: "Yes. It keeps every part." }
+          - { id: half, text: "Do not write or pass on anything from him.", feedback: "It drops the permission to narrate." }
           - { id: swap, text: "Write everything from him, including the Qur'an.", feedback: "This reverses the instruction." }
         unsure: "Read the report's parts in order."
         hint: "Check for an instruction to narrate."

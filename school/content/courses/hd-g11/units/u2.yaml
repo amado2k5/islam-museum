@@ -4,7 +4,7 @@ slug: unit-2
 title: When two reports seem to disagree
 question: What should a careful reader do first?
 intro: |
-  Two honest reports can look opposed. In this unit you compare their time, people, situations and words, learn the name and order of the study of seeming conflicts, and notice when two reports are simply about different acts.
+  Two honest reports can look opposed. In this unit you compare their time, people, situations and words, learn the name of the study of seeming conflicts and the order Ibn Hajar describes, and notice when two reports are simply about different acts.
 lessons:
 - hd-g11.u2.l5
 - hd-g11.u2.l6
@@ -14,7 +14,7 @@ likely_error: Calling every difference a contradiction.
 repair: Check the act, the person and the situation before naming a conflict.
 summary_points:
 - Before calling two reports opposed, compare time, person, situation and wording.
-- 'Mukhtalif al-hadith studies seeming conflicts: reconcile, then abrogation, then preference, then suspend judgement.'
+- 'Mukhtalif al-hadith studies seeming conflicts. Ibn Hajar describes the order: reconcile, abrogation, preference, suspend judgement.'
 - A fair record asks both reports the same questions and marks what is not said.
 - Reports about different acts, such as asking and accepting, need not clash.
 key_visual: hd-g11-u2-order-of-steps
@@ -131,7 +131,7 @@ checks:
       kind: recall
       rationale: Recall of the order of steps from lesson 6.
       type: choice
-      prompt: Which order do scholars follow when two acceptable reports seem to conflict?
+      prompt: Which order does Ibn Hajar describe for two acceptable reports that seem to conflict?
       options:
       - id: a
         text: Reconcile, consider abrogation, consider preference, suspend judgement.
@@ -157,8 +157,8 @@ checks:
         correct: true
         feedback: Yes. What is going on differs.
       - id: b
-        text: 'Spelling: the two sentences use different letters.'
-        feedback: Every pair of different sentences has different letters. That is not the point.
+        text: 'Person: one is for beginners and the other for experts.'
+        feedback: Neither sentence says who it is for. Do not add that.
       - id: c
         text: There is no difference, because both are about walking.
         feedback: Sharing a topic does not remove the difference.
@@ -238,11 +238,11 @@ checks:
         correct: true
         feedback: Yes. Any of these may separate them.
       - id: b
-        text: Length, age of the reader, font and page number.
-        feedback: These do not tell what a report is about.
+        text: Collection, report number, length and narrator.
+        feedback: These help you find a report. They do not show whether two reports are opposed.
       - id: c
-        text: Which one you like, which is shorter and which came first in your notebook.
-        feedback: Taste and layout do not show a clash.
+        text: Topic, shared words, collection and chapter.
+        feedback: A shared topic or chapter does not show a clash.
       unsure: Think of what can differ between two honest sentences.
       hint: Who, when, what was happening, and which words.
     - id: hd-g11.u2.cb.2

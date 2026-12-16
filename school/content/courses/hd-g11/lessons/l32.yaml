@@ -53,14 +53,14 @@ steps:
         term: revise
       - type: text
         text: |
-          The museum's record on reports that seem to clash gives an order: reconcile, then abrogation (a later one replacing an earlier one), then preference, then suspension. Reconcile means to show how both can stand.
+          The museum's record on reports that seem to clash gives the order Ibn Hajar describes: reconcile, then abrogation (a later one replacing an earlier one), then preference, then suspension. Reconcile means to show how both can stand.
 
           Here al-Nawawi and Ibn Hajar tie the saying of report 1946 to hardship. Our own note, not theirs: read that way, the saying speaks about a hard case, so it need not cancel what report 1947 describes. Keep a note like this apart from what the commentators say.
 
           A model is a help for checking. Your wording may differ from it and still be good.
       - type: more
         title: Read more about the order
-        text: "The order is a scholars' method. A pupil can name it, but does not apply it to reach a ruling."
+        text: "The order is Ibn Hajar's account of a scholarly method. A pupil can name it, but does not apply it to reach a ruling."
         source: "w:museum-records"
       - type: figure
         asset: hd-g11-u8-comparison-sheet
@@ -68,9 +68,9 @@ steps:
         title: A model comparison
         setup: "A short comparison of reports 1946 and 1947."
         moves:
-          - { label: The reports, text: "1946: a saying made over a shaded, fasting man. 1947: travellers of both kinds found no fault." }
-          - { label: Context and readings, text: "Al-Nawawi and Ibn Hajar tie 1946 to hardship. Scholars differ on which is better when fasting is easy." }
-          - { label: Caveats, text: "Both reports are in Sahih al-Bukhari and I did not grade them. This settles no one's case. I am a learner reporting views." }
+          - { label: The reports, text: "Sahih al-Bukhari 1946 (Jabir): a saying made over a shaded, fasting man. 1947 (Anas): travellers of both kinds found no fault." }
+          - { label: Context and readings, text: "Al-Nawawi and Ibn Hajar tie 1946 to hardship. Scholars differ on which is better when fasting is easy; both commentators favour the majority view that it is then better." }
+          - { label: Caveats, text: "I did not grade the reports and read them in this course's words. This settles no one's case. I am a learner reporting views." }
 
   - id: try
     title: Check a weak draft
@@ -102,7 +102,7 @@ steps:
           - "Each report has its collection, number and narrator."
           - "Each reading has a named holder."
           - "No line says which report or view wins."
-          - "The caveats cover strength, application and my role."
+          - "The caveats cover source and checking, application and my role."
 
   - id: transfer
     title: Try somewhere new
@@ -126,7 +126,7 @@ steps:
             - { id: drop, text: "Drop every mention of other people.", feedback: "Holders that your source names should stay." }
 
 recall:
-  - { id: hd-g11.u8.l32.r1, q: "What order does the museum's record give for reports that seem to clash?", a: "Reconcile, then consider abrogation, then preference, then suspend judgement." }
+  - { id: hd-g11.u8.l32.r1, q: "What order does Ibn Hajar describe, in the museum's record, for reports that seem to clash?", a: "Reconcile, then consider abrogation, then preference, then suspend judgement." }
   - { id: hd-g11.u8.l32.r2, q: "What is one sign that a comparison needs repair?", a: "It gives a verdict, or claims agreement or a fact that the writer's sources do not show." }
 
 paper:

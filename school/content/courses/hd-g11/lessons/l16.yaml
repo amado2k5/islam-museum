@@ -106,7 +106,7 @@ steps:
         prompt: Which reply should Huda send?
         options:
           - id: fair
-            text: "The reports and commentators discuss manners here. I have not seen medical evidence for the health claim, so ask a doctor about that."
+            text: "Al-Nawawi and Ibn Hajar read the warning as guidance on manners. I have not seen medical evidence for the health claim, so ask a doctor about that."
             correct: true
             feedback: "Yes. It separates the two and says where each can be checked."
           - id: proof

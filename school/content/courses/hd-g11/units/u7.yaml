@@ -10,8 +10,8 @@ likely_error: "Issuing a ruling from one report."
 repair: "Say what you read, say what it does not settle, and say whom to ask. Study reports; it does not decide another person's case."
 summary_points:
   - "A report about asking and a report about accepting speak about different acts, so check the act before calling it a clash."
-  - "Al-Nawawi says most scholars recommend accepting an unasked gift, with disagreement about gifts from rulers. Ibn Hajar explains Hakim's refusing as self-discipline."
-  - "Study says what a text says, advice suggests to a person, and a ruling declares what is required or forbidden."
+  - "Al-Nawawi says most scholars recommend accepting money neither asked for nor eagerly hoped for, if it is not from a ruler. Ibn Hajar explains Hakim's refusing as self-discipline."
+  - "Study says what a text says, advice suggests to a person, and a religious ruling judges what is required, allowed or forbidden."
   - "A good caveat names what was read, what stays open and whom to ask."
 key_visual: hd-g11-u7-three-boxes
 handout:
@@ -39,7 +39,7 @@ investigation:
         - type: sort
           id: support
           evidence: guided
-          prompt: Which of the post's claims does the report itself hold?
+          prompt: "Which statements does the report hold? Two come from the post; the other two are lines to test against the report."
           categories:
             - { id: held, label: "The report holds it" }
             - { id: added, label: "The post added it" }
@@ -55,7 +55,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Al-Nawawi says that the majority recommend accepting a gift one did not ask for, and notes disagreement about gifts from rulers. Ibn Hajar explains that Hakim, who accepted nothing afterwards, refused out of self-discipline, and he gives al-Tabari's view that accepting is recommended.
+            Al-Nawawi says that the majority recommend accepting money one neither asked for nor eagerly hoped for, when it is not from a ruler. This is about money, and you may always say no to a gift you do not want. Ibn Hajar explains that Hakim, who accepted nothing afterwards, refused out of self-discipline, and he gives al-Tabari's view that accepting is recommended.
         - type: choice
           id: strength
           evidence: guided
@@ -74,7 +74,7 @@ investigation:
           id: rewrite
           prompt: "Rewrite the post in three or four sentences with what was read, its limits and whom to ask."
           model: |
-            In Bukhari 1473, Umar is told to take what comes without asking or craving, and not to chase what does not come. Al-Nawawi says most scholars recommend accepting such a gift, though there is disagreement about some gifts. This does not decide every case. Ask a qualified scholar about your own.
+            In Bukhari 1473, Umar is told to take what comes without asking or craving, and not to chase what does not come. Al-Nawawi says most scholars recommend accepting money neither asked for nor eagerly hoped for, if it is not from a ruler. This does not decide every case. Ask a qualified scholar about your own.
           criteria:
             - "It says what was read, with the report's number."
             - "It keeps the strength of the commentator's word and names him."
@@ -95,9 +95,9 @@ checks:
         kind: recall
         rationale: "Recall of al-Nawawi's statement from lesson 26."
         type: choice
-        prompt: "What does al-Nawawi say about accepting a gift one did not ask for?"
+        prompt: "What does al-Nawawi say about money neither asked for nor eagerly hoped for?"
         options:
-          - { id: maj, text: "Most scholars recommend accepting it, and there is disagreement about some gifts.", correct: true, feedback: "Yes. Majority and recommended are both part of it." }
+          - { id: maj, text: "Most scholars recommend accepting it if it is not from a ruler.", correct: true, feedback: "Yes. The majority, the recommendation and the condition are all part of it." }
           - { id: all, text: "Every scholar requires accepting it.", feedback: "He speaks of the majority and of a recommendation, not of all and a duty." }
           - { id: ref, text: "Most scholars recommend refusing it.", feedback: "That is the opposite of what he says." }
         unsure: "Try to recall two words: how many scholars, and how strong."
@@ -109,7 +109,7 @@ checks:
         type: choice
         prompt: "Which sentence is a ruling?"
         options:
-          - { id: must, text: "\"You are not allowed to borrow a classmate's glue.\"", correct: true, feedback: "Yes. It declares what is not allowed." }
+          - { id: must, text: "\"In religion it is forbidden for you to borrow a classmate's glue.\"", correct: true, feedback: "Yes. It declares what the religion forbids." }
           - { id: try, text: "\"You could try asking before you borrow.\"", feedback: "This is advice to one person." }
           - { id: says, text: "\"The handbook page says members share glue.\"", feedback: "This reports what a text says, which is study." }
         unsure: "Which sentence says what is permitted or forbidden?"
@@ -164,7 +164,7 @@ checks:
         options:
           - { id: given, text: "He was given something he had not asked for, and suggested someone poorer.", correct: true, feedback: "Yes. It begins with a gift." }
           - { id: asked, text: "He asked several times until he was given.", feedback: "That is the start of the report about Hakim." }
-          - { id: refused, text: "He had already refused all gifts.", feedback: "Nothing in the report says this." }
+          - { id: refused, text: "He asked once, was given, and was then told not to ask again.", feedback: "Nothing in the report says this." }
         unsure: "Think about which report starts with asking."
         hint: "Ask who asked and who was offered something."
       - id: hd-g11.u7.cb.2
@@ -202,7 +202,7 @@ checks:
           - { id: nawawi, label: "Al-Nawawi" }
           - { id: ibnhajar, label: "Ibn Hajar" }
         items:
-          - { id: n1, text: "There is disagreement about gifts from rulers.", category: nawawi, feedback: "Al-Nawawi notes this." }
+          - { id: n1, text: "About payments from rulers, scholars differ.", category: nawawi, feedback: "Al-Nawawi notes this." }
           - { id: h1, text: "Hakim refused out of self-discipline.", category: ibnhajar, feedback: "Ibn Hajar explains it this way." }
           - { id: h2, text: "Al-Tahawi said the gift to Umar was not charity.", category: ibnhajar, feedback: "Ibn Hajar gives al-Tahawi's point." }
         hint: "Remember which commentator wrote on which collection and what each said about Hakim."

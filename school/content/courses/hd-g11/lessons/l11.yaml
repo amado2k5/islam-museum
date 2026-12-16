@@ -49,7 +49,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Ibn Hajar (Fath al-Bari, volume 4, pages 183 to 185) records several views on fasting on a journey. He also connects the saying that fasting on a journey is not part of goodness with hardship.
+          Ibn Hajar (Fath al-Bari, volume 4, pages 183 to 185) records several views on fasting on a journey. He also connects the saying that fasting on a journey is not part of goodness with hardship. He judges the majority view the stronger, adding that breaking the fast may be better for someone who finds it very hard, is harmed by it or seems to be turning away from the allowance.
       - type: text
         text: |
           Al-Nawawi, in al-Minhaj, his commentary on Sahih Muslim (volume 7, pages 229 and 230), also reports a range of views. He favours the majority view that fasting is better for someone who finds it easy. He also ties the saying to hardship.
@@ -69,8 +69,9 @@ steps:
         rows:
           - { label: A, cells: ["Fasting is better if it is easy.", "Malik, al-Shafii, Abu Hanifah and the majority"] }
           - { label: B, cells: ["Breaking the fast is better.", "Al-Awzai, Ahmad and Ishaq"] }
-          - { label: C, cells: ["A free choice, or whichever is easier.", "Umar ibn Abd al-Aziz and Ibn al-Mundhir"] }
-          - { label: D, cells: ["The fast on a journey does not count.", "Some scholars called Zahiris"] }
+          - { label: C, cells: ["A free choice between the two.", "Others, not named here"] }
+          - { label: D, cells: ["Whichever is easier is better.", "Umar ibn Abd al-Aziz; Ibn al-Mundhir chose it"] }
+          - { label: E, cells: ["The fast does not fulfil the Ramadan duty, so those days are made up later.", "Some Zahiri scholars"] }
       - type: gloss
         term: view
       - type: gloss
@@ -79,7 +80,7 @@ steps:
         term: attribute
       - type: text
         text: |
-          So the answer to Lina is no: they did not all agree. Some views depend on how easy the fast is for the traveller, one prefers breaking it, one leaves the choice open, and one says the fast does not count. These are views of past scholars, reported by commentators. This lesson records them and does not choose one. If you want to check a name, the table shows it and the volume and pages show where Ibn Hajar discusses it. A majority view is the view of more scholars. That word describes who held it. It is not the lesson's verdict.
+          So the answer to Lina is no: they did not all agree. Some views depend on how easy the fast is for the traveller, one prefers breaking it, one leaves the choice open, one prefers whichever is easier, and one says a Ramadan fast on a journey does not fulfil the duty. These are views of past scholars, reported by commentators. This lesson records them and does not choose one. If you want to check a name, the table shows it and the volume and pages show where Ibn Hajar discusses it. A majority view is the view of more scholars. That word describes who held it. It is not the lesson's verdict.
       - type: example
         title: A worked example
         setup: "A fictional sentence says: \"Breaking the fast is better.\""
@@ -99,11 +100,11 @@ steps:
         categories:
           - { id: fast, label: Fasting better if easy }
           - { id: break, label: Breaking the fast better }
-          - { id: choose, label: "Choice, or whichever is easier" }
+          - { id: choose, label: "Whichever is easier" }
         items:
           - { id: a, text: "Malik", category: fast, feedback: "Ibn Hajar names Malik with the majority view." }
           - { id: b, text: "Ahmad", category: break, feedback: "Ahmad is named with al-Awzai and Ishaq." }
-          - { id: c, text: "Ibn al-Mundhir", category: choose, feedback: "He is named with Umar ibn Abd al-Aziz." }
+          - { id: c, text: "Ibn al-Mundhir", category: choose, feedback: "He chose the view of Umar ibn Abd al-Aziz." }
           - { id: d, text: "Al-Shafii", category: fast, feedback: "Al-Shafii is in the majority group." }
           - { id: e, text: "Ishaq", category: break, feedback: "Ishaq is named with al-Awzai and Ahmad." }
         hint: "Go back to the table and ask which row names each person."
@@ -138,8 +139,8 @@ steps:
 
 recall:
   - { id: hd-g11.u3.l11.r1, q: "Which view does al-Nawawi favour, and for whom?", a: "That fasting on a journey is better, for someone who finds it easy. It is the majority view." }
-  - { id: hd-g11.u3.l11.r2, q: "Name one other view that Ibn Hajar records and who held it.", a: "For example, that breaking the fast is better (al-Awzai, Ahmad, Ishaq), or a free choice or whichever is easier (Umar ibn Abd al-Aziz, Ibn al-Mundhir)." }
+  - { id: hd-g11.u3.l11.r2, q: "Name one other view that Ibn Hajar records and who held it.", a: "For example, that breaking the fast is better (al-Awzai, Ahmad, Ishaq), or whichever is easier (Umar ibn Abd al-Aziz, chosen by Ibn al-Mundhir)." }
 paper:
   title: Without a screen
   text: |
-    On paper, draw four circles, one for each view. Write the view inside and the names of those who held it beside it. Write the source under the drawing. Check yourself: every view has a holder, and no circle is marked as the winner.
+    On paper, draw five circles, one for each view. Write the view inside and its holders beside it; write not named where no name is given. Write the source under the drawing. Check yourself: every view has a holder, and no circle is marked as the winner.

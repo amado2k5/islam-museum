@@ -6,13 +6,13 @@ title: Standing and drinking
 question: "What do the reports say?"
 outcome:
   id: hd-g11.u4.o1
-  can: set out the reports that discourage drinking while standing and the reports of it being done
+  can: set out the reports that warn against drinking while standing and the reports of it being done
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: discourage, term: discourage, plain: "to advise against doing something" }
+  - { id: warn, term: warn against, plain: "to tell people not to do something" }
   - { id: added-remark, term: added remark, plain: "a comment from someone who passed a report on" }
 sources: ["h:muslim-2024", "h:muslim-2025", "h:bukhari-1637", "h:bukhari-5615"]
 
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          At a fictional youth club in Larkfield, two pupils make cards about drinking. Card one says drinking while standing was discouraged. Card two says Prophet Muhammad drank standing. Each pupil thinks the other card must be wrong.
+          At a fictional youth club in Larkfield, two pupils make cards about drinking. Card one says drinking while standing was warned against. Card two says Prophet Muhammad drank standing. Each pupil thinks the other card must be wrong.
       - type: choice
         id: predict
         evidence: predict
@@ -49,7 +49,7 @@ steps:
       - type: source
         ref: "h:muslim-2024"
         teach: |
-          A report in Sahih Muslim (number 2024), narrated by Anas ibn Malik, says that Prophet Muhammad discouraged drinking while standing.
+          A report in Sahih Muslim (number 2024), narrated by Anas ibn Malik, says that Prophet Muhammad sternly warned against drinking while standing.
       - type: source
         ref: "h:muslim-2025"
         teach: |
@@ -57,18 +57,18 @@ steps:
       - type: source
         ref: "h:bukhari-1637"
         teach: |
-          A report in Sahih al-Bukhari (number 1637), narrated by Ibn Abbas, says that Ibn Abbas gave Prophet Muhammad Zamzam water and he drank it standing. A later passer-on adds that Ikrimah swore he was on a camel that day.
+          A report in Sahih al-Bukhari (number 1637), narrated by Ibn Abbas, says that Ibn Abbas gave Prophet Muhammad Zamzam water and he drank it standing. Asim, who passes the report on, adds that Ikrimah swore Prophet Muhammad was on a camel that day.
       - type: source
         ref: "h:bukhari-5615"
         teach: |
           A report in Sahih al-Bukhari (number 5615), from al-Nazzal about Ali ibn Abi Talib, says that Ali drank water standing, said that some people dislike this, and said he had seen Prophet Muhammad do as he had done.
       - type: gloss
-        term: discourage
+        term: warn
       - type: gloss
         term: added-remark
       - type: text
         text: |
-          Two reports discourage or warn. Two speak of drinking while standing. The added remark in number 1637 is not the same as Ibn Abbas's own report, so keep the two apart. None of this yet says how scholars fit them together.
+          Two reports warn against it; how strong that warning is, scholars read differently. Two speak of drinking while standing. In number 1637, Ikrimah's oath that Prophet Muhammad was mounted raises a question about Ibn Abbas's word standing. Keep the two apart: this lesson does not settle how they relate. These four are a selection; commentators discuss further reports.
 
           Notice also the narrators. Two reports of warning come from Anas ibn Malik and Abu Said al-Khudri. The reports of drinking while standing are told through Ibn Abbas and through an account of Ali. Writing the narrator beside each number helps a reader check which report says what.
       - type: example
@@ -88,10 +88,10 @@ steps:
         evidence: guided
         prompt: What does each statement report?
         categories:
-          - { id: against, label: Discourages or warns }
+          - { id: against, label: Warns against it }
           - { id: done, label: Tells of drinking while standing }
         items:
-          - { id: a, text: "Muslim 2024", category: against, feedback: "Anas ibn Malik reports discouragement." }
+          - { id: a, text: "Muslim 2024", category: against, feedback: "Anas ibn Malik reports a warning." }
           - { id: b, text: "Muslim 2025", category: against, feedback: "Abu Said al-Khudri reports a warning." }
           - { id: c, text: "Bukhari 1637", category: done, feedback: "Ibn Abbas reports Prophet Muhammad drinking Zamzam standing." }
           - { id: d, text: "Bukhari 5615", category: done, feedback: "Ali drank standing and referred to what he had seen." }
@@ -104,7 +104,7 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: A new fictional card says, "The reports only discourage." Which reply is best?
+        prompt: A new fictional card says, "The reports only warn against it." Which reply is best?
         options:
           - id: both
             text: There are also reports of drinking while standing, so both kinds should be shown.
@@ -126,7 +126,7 @@ steps:
             - { id: delete, text: "Remove the oath from the card, because it is confusing.", feedback: "Removing it hides part of what was read. Label it instead." }
 
 recall:
-  - { id: hd-g11.u4.l13.r1, q: "Which two reports discourage or warn against drinking while standing?", a: "Sahih Muslim 2024 (Anas ibn Malik) and 2025 (Abu Said al-Khudri)." }
+  - { id: hd-g11.u4.l13.r1, q: "Which two reports warn against drinking while standing?", a: "Sahih Muslim 2024 (Anas ibn Malik) and 2025 (Abu Said al-Khudri)." }
   - { id: hd-g11.u4.l13.r2, q: "What did Ali say he had seen?", a: "Prophet Muhammad doing as he had done, drinking while standing (Sahih al-Bukhari 5615)." }
 paper:
   title: Without a screen

@@ -13,7 +13,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: report, term: report, plain: "an account passed on about what was said or done, here found in a hadith collection" }
-  - { id: companion, term: Companion, plain: "a believer who met Prophet Muhammad" }
+  - { id: companion, term: Companion, plain: "someone who met Prophet Muhammad while believing in him and died as a Muslim" }
 sources: ["h:muslim-3004", "h:bukhari-113", "h:bukhari-2434"]
 
 steps:
@@ -49,7 +49,7 @@ steps:
       - type: source
         ref: "h:muslim-3004"
         teach: |
-          A report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri, says that Prophet Muhammad told them not to write from him anything other than the Qur'an, to erase what had been written, and to narrate from him. It also warns whoever lies about him.
+          A report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri, says that Prophet Muhammad told them not to write from him anything other than the Qur'an, to erase what had been written, and that there is no harm in narrating from him. It gives a grave warning against lying about him.
       - type: source
         ref: "h:bukhari-113"
         teach: |
@@ -91,7 +91,7 @@ steps:
           - { id: i1, text: "Erase what had been written from him other than the Qur'an.", category: m3004, feedback: "This instruction to erase belongs to report 3004." }
           - { id: i2, text: "Abdullah ibn Amr used to write reports down.", category: b113, feedback: "Report 113 compares the two Companions." }
           - { id: i3, text: "Write for Abu Shah.", category: b2434, feedback: "This comes at the end of report 2434, after a man asked." }
-          - { id: i4, text: "Narrate from me.", category: m3004, feedback: "The same report that says not to write also says to narrate from him." }
+          - { id: i4, text: "There is no harm in narrating from me.", category: m3004, feedback: "The same report that says not to write also says there is no harm in narrating from him." }
         hint: "Ask of each statement: is it about a ban, a habit of a Companion, or one man's request?"
 
   - id: repair
@@ -104,12 +104,12 @@ steps:
         prompt: "Someone says: \"Report 3004 tells people not to pass on his words at all.\" What is wrong with this?"
         options:
           - id: narrate
-            text: The same report tells them to narrate from him.
+            text: The same report says there is no harm in narrating from him.
             correct: true
             feedback: "Yes. The report separates writing from telling others. Leaving out the second half changes the report."
           - id: true
             text: Nothing. A ban on writing is a ban on passing on words.
-            feedback: "Writing and telling aloud are different acts. Read what the report asks them to do as well as what it tells them not to do."
+            feedback: "Writing and telling aloud are different acts. Read what the report permits as well as what it tells them not to do."
           - id: quran
             text: It should say the ban was on writing the Qur'an.
             feedback: "Look again. The report says not to write from him anything other than the Qur'an. The Qur'an is the exception."
@@ -150,7 +150,7 @@ steps:
             - { id: no, text: "The claim is wrong, because report 113 says nobody wrote.", feedback: "The report says Abdullah ibn Amr used to write." }
 
 recall:
-  - { id: hd-g11.u5.l17.r1, q: "What does report 3004 say about writing and about narrating?", a: "It says not to write from Prophet Muhammad anything other than the Qur'an, to erase what had been written, and to narrate from him." }
+  - { id: hd-g11.u5.l17.r1, q: "What does report 3004 say about writing and about narrating?", a: "It says not to write from Prophet Muhammad anything other than the Qur'an, to erase what had been written, that there is no harm in narrating from him, and gravely warns against lying about him." }
   - { id: hd-g11.u5.l17.r2, q: "Which two reports mention writing being asked for or done?", a: "Bukhari 2434, where Abu Shah asked and Prophet Muhammad agreed, and Bukhari 113, which mentions that Abdullah ibn Amr wrote." }
 
 paper:

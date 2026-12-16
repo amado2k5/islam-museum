@@ -12,7 +12,7 @@ band: "9-12"
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: consensus, term: consensus, plain: "agreement among scholars on a question" }
+  - { id: consensus, term: consensus, plain: "in the standard Sunni sense, agreement of all the qualified scholars of an age on a religious question" }
   - { id: abrogation, term: abrogation, plain: "a later instruction replacing an earlier one" }
   - { id: reading, term: reading, plain: "one way of understanding what a text means" }
 sources: ["h:muslim-3004", "w:al-minhaj-nawawi"]
@@ -50,7 +50,7 @@ steps:
       - type: source
         ref: "h:muslim-3004"
         teach: |
-          This is the report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri. Prophet Muhammad told them not to write from him other than the Qur'an, to erase what had been written, and to narrate from him, with a warning to whoever lies about him.
+          This is the report in Sahih Muslim (number 3004), narrated by Abu Said al-Khudri. Prophet Muhammad told them not to write from him other than the Qur'an, to erase what had been written, and that there is no harm in narrating from him, with a grave warning against lying about him.
       - type: gloss
         term: reading
       - type: text
@@ -93,7 +93,7 @@ steps:
           - { id: rep, label: "In report 3004" }
           - { id: com, label: "In al-Nawawi's explanation" }
         items:
-          - { id: i1, text: "Narrate from me.", category: rep, feedback: "These are part of what the report says." }
+          - { id: i1, text: "There is no harm in narrating from me.", category: rep, feedback: "These are part of what the report says." }
           - { id: i2, text: "The ban may have been for someone who might rely on writing.", category: com, feedback: "This is a reading al-Nawawi sets out." }
           - { id: i3, text: "Erase what had been written.", category: rep, feedback: "The report says this." }
           - { id: i4, text: "Writing was later agreed to be allowed.", category: com, feedback: "Al-Nawawi passes this on from Qadi Iyad." }

@@ -64,7 +64,8 @@ steps:
           - { label: Prefer, cells: ["Give priority to the reports of permission.", "al-Athram"] }
           - { label: Replace, cells: ["The warning was replaced by permission.", "al-Athram, Ibn Shahin"] }
           - { label: Reverse, cells: ["The other way round: the warning is the later one.", "Ibn Hazm"] }
-          - { label: Reread, cells: ["Read standing differently, as walking, or link it to not saying God's name.", "al-Tahawi"] }
+          - { label: Walking, cells: ["Read standing as meaning walking.", "Abu al-Faraj al-Thaqafi"] }
+          - { label: God's name, cells: ["Link the warning to not saying God's name.", "al-Tahawi"] }
           - { label: Mild dislike, cells: ["Advised against, not forbidden.", "al-Khattabi, Ibn Battal and others"] }
       - type: gloss
         term: approach
@@ -72,7 +73,7 @@ steps:
         term: abrogation
       - type: text
         text: |
-          The approaches work in different ways. One gives priority to one group of reports. One says that a later instruction replaced an earlier one. One asks what the word standing means. One keeps both reports and reads the warning as gentle advice. Some names appear near more than one approach, and two readers can use the idea of replacement in opposite directions. Ibn Hajar also answers Qadi Iyad, who had questioned the reports that warn. Ibn Hajar's page is therefore useful even to a reader who does not accept every approach: it shows what was argued, and it also shows who argued it. So the second commentary shows a discussion, not one voice. A reader should report it as that.
+          The approaches work in different ways. One gives priority to one group of reports. One says that a later instruction replaced an earlier one. One asks what the word standing means, and another what the warning is aimed at. One keeps both reports and reads the warning as gentle advice. Some names appear near more than one approach, and two readers can use the idea of replacement in opposite directions. These lessons show a selection of the reports; the commentators discuss more. Ibn Hajar also answers Qadi Iyad, who had questioned the reports that warn. Ibn Hajar's page is therefore useful even to a reader who does not accept every approach: it shows what was argued, and it also shows who argued it. So the second commentary shows a discussion, not one voice. A reader should report it as that.
       - type: example
         title: A worked example
         setup: "A fictional note says: \"Scholars think one instruction replaced the other.\""
@@ -91,12 +92,13 @@ steps:
         prompt: Which approach is each scholar named with?
         categories:
           - { id: replace, label: "One instruction replaced the other" }
-          - { id: reread, label: Read the wording differently }
+          - { id: reread, label: Read the report differently }
           - { id: mild, label: Mild dislike }
         items:
           - { id: a, text: "Ibn Shahin", category: replace, feedback: "Ibn Shahin is named for replacement of the warning." }
           - { id: b, text: "Ibn Hazm", category: replace, feedback: "Ibn Hazm argues replacement in the reverse direction." }
-          - { id: c, text: "Al-Tahawi", category: reread, feedback: "He is named with reading the standing differently." }
+          - { id: c, text: "Al-Tahawi", category: reread, feedback: "He links the warning to not saying God's name." }
+          - { id: f, text: "Abu al-Faraj al-Thaqafi", category: reread, feedback: "He reads standing as walking." }
           - { id: d, text: "Al-Khattabi", category: mild, feedback: "He is named for mild dislike." }
           - { id: e, text: "Ibn Battal", category: mild, feedback: "He is named for mild dislike." }
         hint: "Find each name in the table and read its row."
@@ -130,9 +132,9 @@ steps:
             - { id: not, text: "Ibn Hazm has nothing to do with these reports.", feedback: "Ibn Hajar mentions him in this discussion." }
 
 recall:
-  - { id: hd-g11.u4.l15.r1, q: "Name two approaches Ibn Hajar records besides mild dislike.", a: "For example, preferring the permission reports, or saying that one instruction replaced the other, or reading standing differently." }
+  - { id: hd-g11.u4.l15.r1, q: "Name two approaches Ibn Hajar records besides mild dislike.", a: "For example, preferring the permission reports, or saying that one instruction replaced the other, reading standing as walking, or linking the warning to not saying God's name." }
   - { id: hd-g11.u4.l15.r2, q: "Which approach does Ibn Hajar judge best?", a: "Mild dislike, held by al-Khattabi, Ibn Battal and others. It is his judgement." }
 paper:
   title: Without a screen
   text: |
-    Draw five boxes and title each with one approach from the table. Write the names that belong in each. Then add one note in the margin: "Ibn Hajar judges mild dislike best". Check: Ibn Hazm's box shows the reverse direction, and no box is ticked as the answer.
+    Draw a box for each approach in the table and title it. Write the names that belong in each. Then add one note in the margin: "Ibn Hajar judges mild dislike best". Check: Ibn Hazm's box shows the reverse direction, and no box is ticked as the answer.

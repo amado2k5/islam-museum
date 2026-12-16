@@ -6,7 +6,7 @@ title: A study of seeming conflicts
 question: What is the study of seemingly conflicting reports?
 outcome:
   id: hd-g11.u2.o6
-  can: name the study of seemingly conflicting reports and its order of steps
+  can: name the study of seemingly conflicting reports and the order of steps Ibn Hajar describes
 minutes: 20
 band: 9-12
 updated: '2026-12-16'
@@ -58,7 +58,7 @@ steps:
     text: |-
       The Islamic sciences have a study called mukhtalif al-hadith. It looks at two acceptable reports that seem to conflict but can be reconciled without strain.
 
-      The museum's record, which cites Ibn Hajar's Nuzhat al-Nazar (pages 71-75), gives the scholars' order: first reconcile, then consider abrogation, then preference, and then suspend judgement. To suspend judgement means to hold back from deciding.
+      The museum's record, which cites Ibn Hajar's Nuzhat al-Nazar (pages 71-75), gives the order Ibn Hajar describes: first reconcile, then consider abrogation, then preference, and then suspend judgement. To suspend judgement means to hold back from deciding. It is his account. This course has not checked how other scholarly traditions arrange the steps.
 
       Al-Shafii wrote a book on the subject, followed by Ibn Qutaybah and al-Tahawi.
   - type: more
@@ -73,11 +73,11 @@ steps:
     term: preference
   - type: text
     text: |-
-      The order matters. Reconciling comes first because it keeps both reports. Only if that fails do scholars look at the later steps. Each step needs training and evidence.
+      His order matters. Reconciling comes first because it keeps both reports. Only if that fails do scholars look at the later steps. Each step needs training and evidence.
 
       Notice what the words acceptable and without strain do. The study is about reports that scholars accept, and about explanations that do not have to twist the words. A forced explanation is not a fair reconciliation. When an explanation feels stretched, a careful reader says so and leaves the question to trained scholars.
 
-      Our course does not carry out these steps to reach a ruling, and no pupil grades a report. We learn the order so that we can understand what a commentator is doing.
+      Our course does not carry out these steps to reach a ruling, and no pupil grades a report. We learn his order so that we can understand what a commentator is doing.
   - type: example
     title: A worked example
     setup: A school has two notices about lending books.
@@ -95,7 +95,7 @@ steps:
   - type: order
     id: steps
     evidence: guided
-    prompt: Arrange the scholars' order. Start with the step that keeps both reports. Look at whether one replaced the other before comparing strength.
+    prompt: Arrange the order Ibn Hajar describes. Start with the step that keeps both reports. Look at whether one replaced the other before comparing strength.
     items:
     - id: susp
       text: Suspend judgement.
@@ -142,7 +142,7 @@ steps:
   - type: choice
     id: transfer
     evidence: independent
-    prompt: Which response follows the order's first step?
+    prompt: Which response follows the first step of Ibn Hajar's order?
     options:
     - id: rec
       text: Read them as a general rule and a special case that can both stand.
@@ -187,7 +187,7 @@ recall:
   q: What is mukhtalif al-hadith about?
   a: Two acceptable reports that seem to conflict but can be reconciled without strain.
 - id: hd-g11.u2.l6.r2
-  q: Give the scholars' order of steps.
+  q: Give the order of steps Ibn Hajar describes.
   a: Reconcile, then consider abrogation, then preference, then suspend judgement.
 explore:
 - title: A careful order

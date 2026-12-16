@@ -12,7 +12,7 @@ band: "9-12"
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: strength, term: strength, plain: "how firmly scholars accept that a report has been passed on correctly" }
+  - { id: strength, term: source limit, plain: "what you checked, and did not, about where the words came from" }
   - { id: role, term: role, plain: "the part you play, such as a learner who compares" }
 sources: ["h:bukhari-2662"]
 
@@ -42,7 +42,7 @@ steps:
       - type: source
         ref: "h:bukhari-2662"
         teach: |
-          A report in Sahih al-Bukhari (number 2662), narrated by Abu Bakrah, says that a man praised another before Prophet Muhammad, who said several times that he had cut his companion's neck, and that whoever must praise should say he thinks the person is so, leaving the final judgement to Allah.
+          A report in Sahih al-Bukhari (number 2662), narrated by Abu Bakrah, says that a man praised another before Prophet Muhammad, who said several times that he had cut his companion's neck, and that whoever must praise should say he thinks the person is so, if he knows that of him, leaving the final judgement to Allah.
         applies: |
           This report is about praising a person, not about writing comparisons. We notice one habit in it: saying "I think" and leaving the final judgement to Allah. It goes no further than that.
       - type: gloss
@@ -53,7 +53,7 @@ steps:
         text: |
           A comparison in this course needs three limits.
 
-          **Strength.** Say which collection each report is in, and that you did not grade it yourself. Also say that you read an account in this course's words.
+          **Source.** Say which collection each report is in, that you did not grade it yourself and that you read an account in this course's words. This limits what you checked; it does not change how scholars class the report.
 
           **Application.** Say that the comparison does not decide anyone's case. A real question goes to a qualified scholar.
 
@@ -62,7 +62,7 @@ steps:
         title: A worked example
         setup: "Caveats under a made-up comparison."
         moves:
-          - { label: Strength, text: "\"Both reports are in Sahih al-Bukhari. I did not grade them, and I read them as this course reports them.\"" }
+          - { label: Source, text: "\"Both reports are in Sahih al-Bukhari. I did not grade them, and I read them as this course reports them.\"" }
           - { label: Application, text: "\"This does not say what you should do. Ask a qualified scholar.\"" }
           - { label: Role, text: "\"I am a learner. I report views and do not choose between them.\"" }
 
@@ -75,7 +75,7 @@ steps:
         evidence: guided
         prompt: Which kind of limit is each sentence?
         categories:
-          - { id: strength, label: Strength }
+          - { id: strength, label: Source and checking }
           - { id: application, label: Application }
           - { id: role, label: Your role }
         items:
@@ -109,17 +109,17 @@ steps:
         unsure: "Which option tells the reader who is speaking and what that person may decide?"
         hint: "Look for the writer's part."
         retry:
-          prompt: "Another one. A made-up comparison of two museum labels says nothing about where the labels were read. What would be the best caveat about strength?"
+          prompt: "Another one. A made-up comparison of two museum labels says nothing about where the labels were read. What would be the best caveat about source and checking?"
           options:
             - { id: source, text: "\"I read both labels in a photo and did not check them against the originals.\"", correct: true, feedback: "Yes. It says how the words reached you and what you did not check." }
             - { id: sure, text: "\"Both labels are certainly correct.\"", feedback: "That claims more than you checked." }
             - { id: skip, text: "\"Labels do not need checking.\"", feedback: "A reader still needs to know what you checked." }
 
 recall:
-  - { id: hd-g11.u8.l31.r1, q: "What three limits does a comparison need?", a: "Strength, application and your own role." }
+  - { id: hd-g11.u8.l31.r1, q: "What three limits does a comparison need?", a: "Source and checking, application and your own role." }
   - { id: hd-g11.u8.l31.r2, q: "What habit of speech does report 2662 show?", a: "Saying one thinks a person is so and leaving the final judgement to Allah. The report is about praise." }
 
 paper:
   title: Without a screen
   text: |
-    Under your two boxes and readings, write three short caveats headed Strength, Application and My role. Read each aloud and cross out any word that claims more than you know.
+    Under your two boxes and readings, write three short caveats headed Source, Application and My role. Read each aloud and cross out any word that claims more than you know.

@@ -2,7 +2,7 @@ id: hd-g11.u4.l14
 unit: hd-g11.u4
 number: 14
 slug: what-mild-dislike-means
-title: A gentle discouragement
+title: How strong is the warning?
 question: "What does mild dislike mean?"
 outcome:
   id: hd-g11.u4.o2
@@ -23,21 +23,21 @@ steps:
     blocks:
       - type: story
         text: |
-          In a fictional classroom, a pupil reads that drinking while standing was discouraged and says, "So it is forbidden, and anyone who does it has done something serious." Another pupil says, "Are we sure that is what the word means?"
+          In a fictional classroom, a pupil reads that drinking while standing was warned against and says, "So it is forbidden, and anyone who does it has done something serious." Another pupil says, "Are we sure that is what the word means?"
       - type: choice
         id: predict
         evidence: predict
         prompt: What should the class check?
         options:
           - id: how
-            text: How a commentator reads the discouragement, and who that commentator is.
+            text: How a commentator reads the warning, and who that commentator is.
             correct: true
             feedback: "Yes. The same words can be read with more than one strength."
           - id: guess
             text: How serious it sounds to the loudest person.
             feedback: "A feeling about a word is not an explanation of it."
           - id: nothing
-            text: Nothing, since discouraged and forbidden always mean the same.
+            text: Nothing, since a warning always means forbidden.
             feedback: "They need not. Check what a commentator says."
         unsure: "Is every piece of advice against something a ban?"
         hint: "Think about who could tell you how strong the wording is."
@@ -49,7 +49,7 @@ steps:
       - type: source
         ref: "h:muslim-2024"
         teach: |
-          A report in Sahih Muslim (number 2024), narrated by Anas ibn Malik, says that Prophet Muhammad discouraged drinking while standing.
+          A report in Sahih Muslim (number 2024), narrated by Anas ibn Malik, says that Prophet Muhammad sternly warned against drinking while standing.
       - type: source
         ref: "h:bukhari-1637"
         teach: |
@@ -60,7 +60,7 @@ steps:
 
           Al-Nawawi (al-Minhaj, volume 13, pages 195 and 196) reads the prohibition as mild dislike. He says that Prophet Muhammad's drinking while standing shows that it is permitted. He rejects the claim that one instruction replaced the other, and rejects the claim that the reports are weak.
 
-          This is al-Nawawi's reading. It joins both kinds of report: a discouragement, and an act showing permission. It is not a ruling given to you by this lesson.
+          This is al-Nawawi's reading. It joins both kinds of report: a warning, and an act showing permission. It is not a ruling given to you by this lesson.
       - type: more
         title: "Where this comes from"
         source: "w:al-minhaj-nawawi"
@@ -73,7 +73,7 @@ steps:
         text: |
           Say "al-Nawawi reads it as mild dislike" rather than "it is mildly disliked". The first tells readers who holds the view. The next lesson shows that other approaches were offered too.
 
-          Look at how his reading works. There is a report that discourages and a report of the act being done. Al-Nawawi does not throw either one away. He reads the act as showing that drinking standing is allowed, and the discouragement as a mild one. That is why his reading can keep both.
+          Look at how his reading works. There is a report that warns and a report of the act being done. Al-Nawawi does not throw either one away. He reads the act as showing that drinking standing is allowed, and the warning as a mild dislike. That is why his reading can keep both.
       - type: example
         title: A worked example
         setup: "A fictional sentence says: \"Drinking standing is banned.\""
@@ -94,7 +94,7 @@ steps:
           - { id: yes, label: Fits his reading }
           - { id: no, label: He does not say this }
         items:
-          - { id: a, text: "The discouragement is a mild one.", category: yes, feedback: "This is how he reads the prohibition." }
+          - { id: a, text: "The warning is a mild dislike.", category: yes, feedback: "This is how he reads the prohibition." }
           - { id: b, text: "The warning reports are weak and can be ignored.", category: no, feedback: "He rejects the claim that they are weak." }
           - { id: c, text: "The act of drinking standing shows permission.", category: yes, feedback: "He says this shows it is permitted." }
           - { id: d, text: "One instruction cancelled the other.", category: no, feedback: "He rejects the claim of abrogation, which means one replacing the other." }

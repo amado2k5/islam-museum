@@ -7,7 +7,7 @@ intro: |
   Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people in any example, and do not write about your own family.
 steps:
   - title: Choose a pair.
-    text: "Choose one pair from the source cards. Note the collection, number and narrator of each. About 5 minutes."
+    text: "Choose one pair from the source cards; each names two reports and where the commentators discuss them. Note the collection, number and narrator of each. About 5 minutes."
   - title: Retell each report.
     text: "Write what each says in your own words, adding nothing and dropping nothing. About 10 minutes."
   - title: Add context.
@@ -15,17 +15,17 @@ steps:
   - title: Attribute two readings.
     text: "Write how al-Nawawi or Ibn Hajar explains them, naming who holds each view. About 10 minutes."
   - title: Write your caveats.
-    text: "Say what you did not read, what stays disputed and that this is not a ruling. About 5 minutes."
+    text: "Say what you checked and did not, that this is not a ruling, and what your role is. About 5 minutes."
   - title: Check and revise.
     text: "Read the two models and the checklist. Change one sentence, then keep your page somewhere private. About 10 minutes."
 cards:
   sources:
-    - { id: src-fast, label: "Fasting: three reports", ref: "h:bukhari-1946", prompt: "What was happening when Prophet Muhammad said it is not part of goodness to fast on a journey?" }
-    - { id: src-choice, label: "Fasting: a choice", ref: "h:bukhari-1943", prompt: "What choice did Prophet Muhammad give Hamzah ibn Amr?" }
-    - { id: src-drink, label: "Drinking standing", ref: "h:muslim-2024", prompt: "What does this report discourage, and which other report shows him doing it?" }
-    - { id: src-zamzam, label: "Zamzam", ref: "h:bukhari-1637", prompt: "What did Ibn Abbas report, and what did Ikrimah swear?" }
-    - { id: src-write, label: "Writing", ref: "h:muslim-3004", prompt: "What does this report tell people not to write, and what may they do?" }
-    - { id: src-praise, label: "Praise", ref: "h:bukhari-2662", prompt: "What does this report say a person who must praise should say?" }
+    - { id: src-fast, label: "Fasting: 1946 and 1947", ref: "h:bukhari-1946", prompt: "Card: Bukhari 1946 (Jabir) with 1947 (Anas: neither group faulted the other). Commentary: Fath al-Bari 4/183-185; al-Minhaj 7/229-230. How do they differ?" }
+    - { id: src-choice, label: "Fasting: 1943 and 1946", ref: "h:bukhari-1943", prompt: "Card: Bukhari 1943 (Aishah: a choice) with 1946 (Jabir: a shaded man). Commentary: Fath al-Bari 4/183-185; al-Minhaj 7/229-230. How do they differ?" }
+    - { id: src-drink, label: "Drinking: Muslim 2024 and Bukhari 1637", ref: "h:muslim-2024", prompt: "Card: Muslim 2024 (Anas: a warning) with Bukhari 1637 (Ibn Abbas: drunk standing). Commentary: Fath al-Bari 10/82-84; al-Minhaj 13/195-196." }
+    - { id: src-write, label: "Writing: Muslim 3004 and Bukhari 2434", ref: "h:muslim-3004", prompt: "Card: Muslim 3004 (Abu Said: do not write) with Bukhari 2434 (Abu Hurayrah: write for Abu Shah). Commentary: Fath al-Bari 1/208; al-Minhaj 18/129-130." }
+    - { id: src-praise, label: "Praise: Bukhari 6061 and 6062", ref: "h:bukhari-6061", prompt: "Card: Bukhari 6061 (Abu Bakrah: a warning) with 6062 (Ibn Umar: a good word to Abu Bakr). Commentary: Fath al-Bari 10/477-479; al-Minhaj 18/126." }
+    - { id: src-wealth, label: "Wealth: Bukhari 1472 and 1473", ref: "h:bukhari-1472", prompt: "Card: Bukhari 1472 (Hakim: a vow to take nothing) with 1473 (Umar: take what comes unasked). Commentary: Fath al-Bari 3/336-338; al-Minhaj 7/134-135." }
   places:
     - { id: place-note, label: "A study notebook", prompt: "A page where you keep each source apart.", caution: "A notebook only keeps notes. It does not make a claim true." }
     - { id: place-circle, label: "A study circle", prompt: "A made-up group that reads together.", caution: "A group can help you check, but agreement is not evidence." }
@@ -43,10 +43,10 @@ example:
   link: The setting of one report changes how it is read, and the friend's own case goes to a scholar.
 models:
   - level: clear
-    label: "1946 says it is not part of goodness to fast on a journey; 1947 says neither those who fasted nor those who did not faulted the other. Ibn Hajar ties the first to hardship. Caveat: I read only these two reports."
-    comment: "Clear: both reports are retold, a reading is attributed and a limit is stated."
+    label: "Bukhari 1946 (Jabir): not goodness to fast on a journey. 1947 (Anas): neither group faulted the other. Ibn Hajar ties 1946 to hardship; most hold fasting better if easy, while Ahmad holds breaking it better. Caveats: I read this course's words and graded nothing; this is no ruling; I am a learner."
+    comment: "Clear: both reports are cited, two readings have holders and three limits are stated."
   - level: strong
-    label: "1946: a crowd round a shaded man who was fasting; he said it is not part of goodness to fast on a journey. 1947: neither group faulted the other. Ibn Hajar ties 1946 to hardship and records that most scholars hold fasting better for one who finds it easy, while others, including Ahmad, hold breaking it better. Al-Nawawi favours the majority. Caveats: this compares two reports and two commentators; it is not a ruling; a real trip is a question for a qualified scholar, and health for a doctor."
+    label: "Sahih al-Bukhari 1946 (Jabir): a crowd round a shaded man who was fasting; he said it is not part of goodness to fast on a journey. 1947 (Anas): neither group faulted the other. Ibn Hajar ties 1946 to hardship and records that most scholars hold fasting better for one who finds it easy, while others, including Ahmad, hold breaking it better. Al-Nawawi and Ibn Hajar favour the majority. Caveats: I read this course's words and graded nothing; this is not a ruling; I am a learner; a real trip is a question for a qualified scholar, and health for a doctor."
     comment: "Strong: the situation, the attributed views and the limits are all visible."
 rubric:
   - { criterion: Words, look: Are the reports retold faithfully?, clear: "Both retold with numbers.", strong: "Conditions and setting kept." }

@@ -11,7 +11,7 @@ repair: "Say who holds what, say what you do not know, and stop. A comparison do
 summary_points:
   - "Start with what each report says, kept apart, with collection, number and narrator."
   - "Add the setting and at least two readings, each with its holder."
-  - "Write limits on strength, application and your own role."
+  - "Write limits on source and checking, application and your own role."
   - "Check the draft against a model and remove any verdict."
 key_visual: hd-g11-u8-comparison-sheet
 handout:
@@ -56,7 +56,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Al-Nawawi and Ibn Hajar both tie the saying of 1946 to hardship. Ibn Hajar reports that most scholars, including Malik, al-Shafii and Abu Hanifah, hold fasting is better when it is easy, while al-Awzai, Ahmad and Ishaq hold breaking the fast is better.
+            Al-Nawawi and Ibn Hajar both tie the saying of 1946 to hardship. Ibn Hajar reports that most scholars, including Malik, al-Shafii and Abu Hanifah, hold fasting is better when it is easy, while al-Awzai, Ahmad and Ishaq hold breaking the fast is better. Both commentators favour the majority view, and Ibn Hajar adds that breaking the fast may be better for one who finds it very hard.
         - type: choice
           id: named
           evidence: guided
@@ -75,11 +75,11 @@ investigation:
           id: draft
           prompt: "Write your draft: the two reports, the context, two named readings and three caveats."
           model: |
-            Report 1946 (Jabir) tells of a saying made when a shaded man was fasting. Report 1947 (Anas) says travellers of both kinds found no fault. Al-Nawawi and Ibn Hajar tie the saying to hardship. Ibn Hajar reports that most scholars prefer fasting when it is easy, and that al-Awzai, Ahmad and Ishaq prefer breaking it. I did not grade the reports, this decides no one's case, and I am a learner.
+            Sahih al-Bukhari 1946 (Jabir) tells of a saying made when a shaded man was fasting. Sahih al-Bukhari 1947 (Anas) says travellers of both kinds found no fault. Al-Nawawi and Ibn Hajar tie the saying to hardship. Ibn Hajar reports that most scholars prefer fasting when it is easy, and that al-Awzai, Ahmad and Ishaq prefer breaking it. I did not grade the reports and read them in this course's words; this decides no one's case; and I am a learner.
           criteria:
             - "Each report is listed with its number and what it says."
             - "Two readings have named holders."
-            - "There are caveats on strength, application and role, and no verdict."
+            - "There are caveats on source and checking, application and role, and no verdict."
     - id: check
       title: Check before you keep it
       minutes: 5
@@ -123,7 +123,7 @@ checks:
         prompt: "Which sentence is a caveat about your role?"
         options:
           - { id: role, text: "\"I am a learner setting out views, not a scholar ruling.\"", correct: true, feedback: "Yes. It says what part you play." }
-          - { id: strength, text: "\"I did not check the chains of the reports.\"", feedback: "That is a limit on strength." }
+          - { id: strength, text: "\"I did not check the chains of the reports.\"", feedback: "That is a limit on source and checking." }
           - { id: apply, text: "\"This does not decide your own case.\"", feedback: "That is a limit on application." }
         unsure: "Which sentence is about you rather than about the reports or a case?"
         hint: "Ask what each sentence is about."
@@ -178,9 +178,9 @@ checks:
         type: choice
         prompt: "Which set names the three kinds of limit a comparison needs?"
         options:
-          - { id: three, text: "Strength, application and your own role.", correct: true, feedback: "Yes. These three." }
-          - { id: other, text: "Length, neatness and spelling.", feedback: "These may matter for a page but are not limits on what it shows." }
-          - { id: partial, text: "Strength, winner and speed.", feedback: "A winner is not a limit, and it is what a comparison avoids." }
+          - { id: three, text: "Source and checking, application and your own role.", correct: true, feedback: "Yes. These three." }
+          - { id: other, text: "Collection, number and narrator.", feedback: "These identify a report. They do not say what your work leaves unchecked or undecided." }
+          - { id: partial, text: "Source, application and the better report.", feedback: "A winner is not a limit, and it is what a comparison avoids." }
         unsure: "Think of the three questions a reader asked."
         hint: "Think about what a reader asks: how sure, what to do, and who."
       - id: hd-g11.u8.cb.2
