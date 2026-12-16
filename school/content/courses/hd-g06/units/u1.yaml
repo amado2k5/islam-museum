@@ -9,7 +9,7 @@ lessons: [hd-g06.u1.l1, hd-g06.u1.l2, hd-g06.u1.l3, hd-g06.u1.l4]
 likely_error: "Treating \"Bukhari\" as the person speaking in a report."
 repair: "Al-Bukhari gathered reports into a collection. Ask three things of any report: whose words or actions are these, who narrated it, and who compiled the collection?"
 summary_points:
-  - "A hadith is a report about something Prophet Muhammad said, did or accepted. It is not a verse of the Qur'an."
+  - "A hadith is a report about something Prophet Muhammad said, did or accepted, and sometimes about what he was like. It is not a verse of the Qur'an."
   - "Qur'an 33:21 says there is a good example in the messenger of Allah. So it matters that reports about him are passed on truly."
   - "A reference names the collection and the number. The book, a named part of the collection, is a helpful extra clue."
   - "The speaker, the narrator and the compiler have different jobs. Al-Bukhari compiled; he is not the speaker."
@@ -36,7 +36,7 @@ investigation:
         - type: source
           ref: "h:bukhari-10"
           teach: |
-            The heading gives a collection and a number. So this is a report, not a verse of the Qur'an. The words in it are Prophet Muhammad's. They say who a Muslim is and who a migrant is.
+            The heading gives a collection and a number. So this is a report, not a verse of the Qur'an. The words in it are Prophet Muhammad's. They describe good conduct: they are not a test for saying someone is not a Muslim. To migrate here is to leave what Allah forbade, not to move house.
         - type: choice
           id: kind
           evidence: guided
@@ -246,4 +246,4 @@ checks:
         unsure: "The collection is named after a person. What job did that person have?"
         hint: "Separate the person inside the story from the person who gathered it."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

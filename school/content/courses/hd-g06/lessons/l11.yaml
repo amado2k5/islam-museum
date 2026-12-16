@@ -9,12 +9,12 @@ outcome:
   can: sort the report's actions under islam and its beliefs under iman
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: islam, term: islam, plain: "in this report, the five actions named when the visitor asks about islam" }
   - { id: iman, term: iman, plain: "in this report, the six beliefs named when the visitor asks about iman" }
   - { id: testify, term: testify, plain: "to say openly that something is true" }
-sources: ["h:muslim-8"]
+sources: ["h:muslim-8", "h:muslim-35"]
 
 steps:
   - id: open
@@ -65,7 +65,11 @@ steps:
 
           A question helps you sort them. Is this something a person does or says, or something a person believes? Then check that the answer really names it. A good deed can be real and still not be named in either of these two lists.
 
-          The two answers are different, and both come in the same report. It does not tell us to choose one and leave the other.
+          In this conversation the two answers are given separately. Belief and good actions belong together.
+      - type: source
+        ref: "h:muslim-35"
+        teach: |
+          A report in Sahih Muslim (number 35), narrated by Abu Hurayrah, says iman has more than seventy, or more than sixty, branches. Removing something harmful from the road is one. So other reports use iman in a wider way.
       - type: example
         title: A worked example
         setup: "Where does \"giving zakat\" go?"

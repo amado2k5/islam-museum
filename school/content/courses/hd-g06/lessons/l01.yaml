@@ -9,9 +9,9 @@ outcome:
   can: tell a verse of the Qur'an from a report about Prophet Muhammad, and say why reports matter to Muslims
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
-  - { id: hadith, term: hadith, plain: "a report about something Prophet Muhammad said, did or accepted" }
+  - { id: hadith, term: hadith, plain: "a report about something Prophet Muhammad said, did or accepted, and sometimes about what he was like" }
   - { id: verse, term: verse, plain: "a numbered part of a surah, which is a chapter of the Qur'an" }
 sources: ["q:33:21", "h:bukhari-6018"]
 
@@ -137,7 +137,7 @@ steps:
             - { id: any, text: "Either shelf is fine, since both speak about good things.", feedback: "The shelves sort by kind of text, not by topic. Which kind is this?" }
 
 recall:
-  - { id: hd-g06.u1.l1.r1, q: "What is a hadith?", a: "A report about something Prophet Muhammad said, did or accepted. It is not a verse of the Qur'an." }
+  - { id: hd-g06.u1.l1.r1, q: "What is a hadith?", a: "A report about something Prophet Muhammad said, did or accepted, and sometimes about what he was like. It is not a verse of the Qur'an." }
   - { id: hd-g06.u1.l1.r2, q: "Qur'an 33:21 speaks of a good example. How does that help explain care over reports?", a: "It says there is a good example in the messenger of Allah. To learn from an example, people want to know truly what he said and did." }
 
 paper:

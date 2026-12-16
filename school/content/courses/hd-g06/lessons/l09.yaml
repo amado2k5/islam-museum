@@ -9,12 +9,12 @@ outcome:
   can: name the six beliefs that the report in Sahih Muslim number 8 lists as iman
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: iman, term: iman, plain: "belief or faith. In this report, what a Muslim believes in" }
   - { id: angel, term: angel, plain: "a being created by Allah. Belief in angels is part of iman" }
   - { id: decree, term: the decree, plain: "what Allah has decided. The report names both its good and its bad" }
-sources: ["h:muslim-8"]
+sources: ["h:muslim-8", "q:76:3"]
 
 steps:
   - id: open
@@ -67,10 +67,14 @@ steps:
 
           These are things a person believes. The same report also asks other questions, and their answers are not part of this list.
 
-          The report names the decree, good and bad. This lesson does not explain more than that. If you have questions about it, ask a teacher or scholar you trust.
+          The report names the decree, good and bad. People are still responsible for what they choose. Believing in the decree does not mean that Allah approves of harm. Scholars explain more, so ask a teacher or scholar you trust.
+      - type: source
+        ref: "q:76:3"
+        teach: |
+          This verse says that Allah has shown the human being the way, whether that person is grateful or ungrateful. The English shown says disbelieving.
       - type: example
         title: A worked example
-        setup: "A pupil's card says: \"Iman is believing in Allah, angels and books.\" Check it against the report."
+        setup: "A pupil's card says: \"Iman is believing in Allah, angels and books.\" Check it against the source box."
         moves:
           - { label: Tick what is there, text: "Allah, His angels and His books are on the card." }
           - { label: Find what is missing, text: "His messengers, the Last Day, and the decree with its good and its bad." }

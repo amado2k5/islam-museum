@@ -9,7 +9,7 @@ outcome:
   can: retell the answer about ihsan in both of its halves
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: ihsan, term: ihsan, plain: "in this report, worshipping Allah as though you see Him, knowing that He sees you" }
 sources: ["h:muslim-8", "h:bukhari-50"]
@@ -55,11 +55,11 @@ steps:
         asset: hd-u4-two-halves
       - type: text
         text: |
-          The first half begins with the words *as though*. It does not say that the worshipper sees Allah. It asks the worshipper to act with the care of someone who does.
+          The first half begins with the words *as though*. It does not say that the worshipper sees Allah. It asks the worshipper to act with the care of someone who does. This does not ask anyone to picture Allah.
 
           The second half gives the reason this still makes sense. You may not see Him, but He sees you. So the care does not depend on your eyes.
 
-          When you retell the answer, keep both halves and keep their order. Then check your retelling against the report. If you have added a new idea, take it out, or say clearly that it is your own.
+          When you retell the answer, keep both halves and keep their order. Then check your retelling against the source box. If you have added a new idea, take it out, or say clearly that it is your own.
       - type: example
         title: A worked example
         setup: "A pupil retells the answer like this: \"Ihsan means worshipping Allah very carefully.\""
@@ -106,7 +106,7 @@ steps:
             - { id: easy, text: "It says that the first half can be skipped.", feedback: "Nothing is skipped. The second half supports the first." }
             - { id: people, text: "It says that other people should check you.", feedback: "The report gives nobody that job in this answer." }
         unsure: "Check each retelling for two things: what the worshipper does, and who sees."
-        hint: "Count the halves in each retelling, and compare each one with the report."
+        hint: "Count the halves in each retelling, and compare each one with the source box."
         retry:
           prompt: "Another one. A poster says: \"Ihsan: Allah sees you.\" What would make it a full retelling?"
           options:

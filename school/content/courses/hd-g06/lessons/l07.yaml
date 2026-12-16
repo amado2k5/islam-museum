@@ -9,11 +9,11 @@ outcome:
   can: name the five actions in the answer about islam and tell them apart from other good actions
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: testify, term: testify, plain: "to say openly that something is true" }
-  - { id: salah, term: salah, plain: "the prayer Muslims pray" }
-  - { id: zakat, term: zakat, plain: "a set share of wealth that is given, for example to people in need" }
+  - { id: salah, term: salah, plain: "the set prayer that Muslims pray" }
+  - { id: zakat, term: zakat, plain: "a share of certain kinds of wealth that must be given when set conditions are met, to people in need and others the Qur'an names" }
 sources: ["h:muslim-8", "h:bukhari-10", "h:bukhari-6018"]
 
 steps:
@@ -45,7 +45,7 @@ steps:
         teach: |
           Asked about islam, Prophet Muhammad names five actions: to testify that there is no god but Allah and that Muhammad is the Messenger of Allah; to establish salah; to give zakat; to fast in Ramadan; and to make Hajj to the House, for the one who is able to make the journey.
         applies: |
-          This lesson names the five. It does not decide anyone's own duties. For a question about yourself, ask a teacher or scholar you trust.
+          Hajj is the pilgrimage to the House, the Ka'bah in Makkah. Not all of these are asked of every child yet. This lesson names the five and makes no ruling about any child. For a question about yourself, ask a teacher or scholar you trust.
       - type: gloss
         term: testify
       - type: gloss

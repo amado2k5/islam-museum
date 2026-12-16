@@ -9,7 +9,7 @@ outcome:
   can: say that only Allah knows the time of the Hour, without guessing it or applying signs to today
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: hour, term: the Hour, plain: "the time when this world ends and the Last Day begins" }
   - { id: sign, term: sign, plain: "here, something the report mentions in connection with the Hour; it is not a date" }
@@ -44,7 +44,7 @@ steps:
         ref: "h:bukhari-50"
         teach_heading: The answer about the Hour
         teach: |
-          Prophet Muhammad answers that the one being asked knows no more about it than the one asking. In this report he also counts its time among five things that only Allah knows. Then he speaks of some signs.
+          Prophet Muhammad answers that the one being asked knows no more about it than the one asking. Then he speaks of some signs. After that he counts the Hour among five things that only Allah knows.
       - type: source
         ref: "h:muslim-8"
         teach_heading: Also in Sahih Muslim
@@ -56,7 +56,7 @@ steps:
         text: |
           Look at what the answer does. Prophet Muhammad does not make up a time to satisfy the person asking. He says plainly where his knowledge stops.
 
-          The report does mention signs. A sign is not a date. Scholars explain the signs in different ways. This course does not apply any of them to a place or a people today, and you do not need to.
+          The report does mention signs. A sign is not a date. This course does not explain the signs or apply them to any place or people, and you do not need to. Saying how much you do not know is part of being truthful.
 
           You can use the same honesty. When you do not know something, you may say: I do not know.
       - type: example

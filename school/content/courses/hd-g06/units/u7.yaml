@@ -7,12 +7,12 @@ intro: |
   A report comes with two things: the message, and the people who passed it on. In this unit you tell them apart, put a chain of names in order and compare two chains of one report. Then you read why care with reports matters. You will not judge any report. That is the work of trained scholars.
 lessons: [hd-g06.u7.l25, hd-g06.u7.l26, hd-g06.u7.l27, hd-g06.u7.l28]
 likely_error: "Thinking that a list of names proves a report by itself."
-repair: "A chain shows who passed the report to whom. Scholars study each person and each link. A pupil does not judge whether a report is sound."
+repair: "A chain shows who passed the report to whom. Scholars study the people, links and wording, and compare other tellings. A pupil does not judge whether a report is sound."
 summary_points:
   - "A report has two parts: the chain (isnad), which names who passed it on, and the text (matn), which is what it says."
-  - "A chain shows who passed a report to whom. The list alone does not judge it: scholars study each person and each link."
+  - "A chain shows who passed a report to whom. The list alone does not judge it: scholars study the people, links and wording, and compare other tellings."
   - "Sahih al-Bukhari numbers 1 and 54 have chains that meet at Yahya ibn Sa'id. Number 54 includes a sentence about migrating for Allah and His Messenger that number 1 does not."
-  - "Reports warn against lying about Prophet Muhammad, and Qur'an 17:36 says not to follow what you have no knowledge of. So pass on with care."
+  - "Reports warn against deliberate lies about Prophet Muhammad (an honest mistake put right is not one). Qur'an 17:36 says not to follow what you do not know."
 key_visual: hd-u7-two-parts
 handout:
   title: Two chains, one meeting place
@@ -162,7 +162,7 @@ checks:
         type: choice
         prompt: "A pupil wants to write a saying on a class poster as the words of Prophet Muhammad. The pupil does not know its source. What is the careful step?"
         options:
-          - { id: check, text: "Ask someone who can check it, and leave it off until then.", correct: true, feedback: "Yes. A warning stands against lying about him, so do not state what you do not know." }
+          - { id: check, text: "Ask someone who can check it, and leave it off until then.", correct: true, feedback: "Yes. Do not state what you do not know. Finding a report shows where it is; whether it is sound is for scholars." }
           - { id: small, text: "Write it in small letters, so that fewer people read it.", feedback: "Small letters make the same claim." }
           - { id: good, text: "Write it, because the saying asks people to do good.", feedback: "A good message can still be put under the wrong name." }
         unsure: "What does the poster claim, and do you know that claim?"
@@ -248,4 +248,4 @@ checks:
         unsure: "Draw the two paths. Where do they meet, and what comes before that point?"
         hint: "Think about where each friend got the message."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

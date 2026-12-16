@@ -80,8 +80,8 @@ One branch and pull request per course, in the order Hadith, Islamic History, Qu
 `content/catalog.yaml` on `main` only in the pull request that releases it.
 
 - Engine for several courses: merged (amado2k5/islam-museum#11658).
-- Hadith (`hd-g06`, branch `school/grade6-hadith`): written and checked by machine; **next: AI reviews**.
-- Islamic History, Qur'an, Arabic: not started.
+- Hadith (`hd-g06`): **released in the repository** on its AI review; `reviews/hd-g06/`, `docs/evidence/2026-12-16/checks-hd-g06.md`.
+- Next: Islamic History (`ih-g06`), then Qur'an, then Arabic.
 
 ## Next action
 

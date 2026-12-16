@@ -9,7 +9,7 @@ outcome:
   can: apply one report to a new situation, say where the application stops, and present it with its source
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: apply, term: apply, plain: "to use an idea in a new situation" }
   - { id: limit, term: limit, plain: "the place where a source stops and cannot tell you more" }
@@ -52,7 +52,7 @@ steps:
       - type: source
         ref: "h:bukhari-54"
         teach: |
-          Deeds are by intention, and each person has what they intended. Prophet Muhammad gives an example about people who migrated, which means they moved to live elsewhere. Some moved for Allah and His Messenger. Some moved for something of this world, or to marry. Each move was for what the person meant it for.
+          Deeds are by intention, and each person has what they intended. A person is credited for what they intended: it is how Allah values the deed, not a promise that a wish comes true. The example: whoever migrated, which means moved to live elsewhere, for Allah and His Messenger, or for something of this world or to marry, their migration was for that.
       - type: gloss
         term: apply
       - type: gloss
@@ -124,7 +124,7 @@ steps:
           options:
             - { id: limit, text: "It applies the point without saying what is in someone else's heart.", correct: true, feedback: "Yes. It stops where your knowledge stops." }
             - { id: kind, text: "It is the talk that sounds the friendliest to the group.", feedback: "Friendly words can still add to a report. Check what it claims." }
-            - { id: short, text: "It is brief, and brief talks cannot add anything.", feedback: "A short sentence can add a lot. Check each claim against the report." }
+            - { id: short, text: "It is brief, and brief talks cannot add anything.", feedback: "A short sentence can add a lot. Check each claim against the source box." }
         unsure: "For each talk, ask whom it is judging and what rule it adds."
         hint: "Which things can you know, and which belong to the report?"
         retry:

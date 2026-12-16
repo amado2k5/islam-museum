@@ -9,7 +9,7 @@ outcome:
   can: check both the intention and the action when a well-meant deed causes harm
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: intention, term: intention, plain: "what you mean or aim to do something for" }
   - { id: sincere, term: sincere, plain: "meaning it truly, not for show" }
@@ -50,22 +50,22 @@ steps:
       - type: source
         ref: "h:bukhari-54"
         teach: |
-          A report in Sahih al-Bukhari (number 54), narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended.
+          A report in Sahih al-Bukhari (number 54), narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended: a person is credited for what they meant.
       - type: source
         ref: "h:muslim-2564"
         teach_heading: Hearts and deeds
         teach: |
           A report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says Allah does not look at your appearances or your wealth, but looks at your hearts and your deeds.
         applies: |
-          Both are named: hearts and deeds. So a kind aim is not the only thing to check. We check the deed as well.
+          Allah knows and sees all things: looks and wealth are not what count with Him. Both hearts and deeds are named, so we check the deed as well as the aim.
       - type: gloss
         term: sincere
       - type: source
         ref: "q:98:5"
         teach: |
-          This verse says what some people were ordered to do: to serve Allah, keeping religion pure for Him, and to keep up prayer and pay the poor-due.
+          This verse says what some people were ordered to do: to serve Allah alone with sincere devotion, upright, to keep up prayer and pay the poor-due.
         applies: |
-          "Pure for Him" is about being sincere. Prayer and the poor-due are things people do. In this verse the two come together.
+          The lesson draws a narrower point from this: being sincere matters, and the verse names actions too.
       - type: example
         title: A worked example
         setup: "A pupil moves a friend's painting to keep it safe, and it smudges."
@@ -85,8 +85,8 @@ steps:
         note: You can open every choice and change your mind.
         branches:
           - id: own
-            label: Tell the neighbour what happened and say sorry
-            outcome: "Zara says why she took them, and that she should have asked. The neighbour listens."
+            label: Tell a trusted adult, then say sorry with their help
+            outcome: "Zara tells a parent or another trusted adult. With their help she tells the neighbour she should have asked, says sorry and offers to put things right."
             follow:
               type: choice
               id: own-why
@@ -110,23 +110,23 @@ steps:
             follow:
               type: choice
               id: quiet-why
-              prompt: What did Zara's kind aim not change?
+              prompt: Which harm to the neighbour is still there, even though Zara wanted to do something kind?
               options:
                 - id: harm
-                  text: That the neighbour lost the roses.
+                  text: The roses the neighbour grew are gone.
                   correct: true
                   feedback: "Yes. The loss is still there, whatever she hoped for."
-                - id: care
-                  text: That she cares about her grandfather.
-                  feedback: "Her care is real and it is part of the story. Look for what happened to someone else."
-                - id: weather
-                  text: That the roses were in a garden.
-                  feedback: "That was so before and after. Ask who was affected by the deed."
+                - id: none
+                  text: There is no harm, because the roses cheered someone up.
+                  feedback: "The neighbour grew them and was not asked. Cheering someone else does not give them back."
+                - id: found
+                  text: There is harm only if the neighbour finds out who took them.
+                  feedback: "The roses are gone whether or not anyone finds out who picked them."
               unsure: "Who was not asked?"
               hint: "Think about the person who grew the roses."
           - id: next
             label: Plan a way to cheer him that harms nobody
-            outcome: "Zara draws a picture of roses and reads her grandfather a story. She still tells the neighbour about the roses."
+            outcome: "Zara draws a picture of roses and reads her grandfather a story. She still tells a trusted adult about the roses, and with their help says sorry and puts things right."
             follow:
               type: choice
               id: next-why
@@ -151,7 +151,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Some people say, "I meant well, so it is fine." A kinder and fairer sentence is, "I meant well, and I still need to look at what I did."
+          Some people say, "I meant well, so it is fine." A kinder and fairer sentence is, "I meant well, and I still need to look at what I did." Zara can tell a parent or trusted adult, and with their help say sorry and put things right.
       - type: safety
         title: If someone is hurt
         text: |
@@ -213,4 +213,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Fold a sheet into three: "Aim", "Deed", "Who is affected". Fill it in for Zara and the roses. Under it, write one thing Zara can do to put it right.
+    Fold a sheet into three: "Aim", "Deed", "Who is affected". Fill it in for Zara and the roses. Under it, write one thing Zara can do, with a trusted adult's help, to put it right.

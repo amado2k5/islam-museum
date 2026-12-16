@@ -9,7 +9,7 @@ outcome:
   can: choose to check, ask or hold back a saying with no source, without calling it true or false
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: source, term: source, plain: "where a saying can be found, such as a collection and number" }
   - { id: hold-back, term: hold back, plain: "to wait and not pass something on yet" }
@@ -48,9 +48,9 @@ steps:
       - type: source
         ref: "h:bukhari-3461"
         teach: |
-          Prophet Muhammad asks people to pass on from him, even one verse. He permits relating from the Children of Israel. He warns that whoever deliberately lies about him should expect a place in the Fire.
+          Prophet Muhammad asks people to pass on from him, even one verse. He permits relating from the Children of Israel. The Children of Israel were the descendants of Prophet Yaqub, who is also called Israel. Being allowed to relate from them does not mean every story is true. He warns that whoever deliberately lies about him should expect a place in the Fire.
         applies: |
-          Passing on is good, and lying about him on purpose is very serious. We take care, so that we do not say he said something when we do not know it.
+          Passing on is good, and lying about him on purpose is very serious. An honest mistake that is put right is not a deliberate lie. We take care, so that we do not say he said something when we do not know it.
       - type: source
         ref: "q:17:36"
         teach: |
@@ -76,12 +76,13 @@ steps:
         title: A worked example
         setup: "A card says \"Prophet Muhammad said this\" and gives no source."
         moves:
-          - { label: Check, text: "Ask the writer for the collection and number. If there is one, look there." }
-          - { label: Ask, text: "Ask a teacher or someone else who knows how to look." }
+          - { label: Find, text: "Ask the writer for the collection and number. If there is one, look there." }
+          - { label: Compare, text: "If you find it, compare its words with the saying." }
+          - { label: Ask, text: "Ask a teacher or someone else who knows. Keep any explanation apart from the report." }
           - { label: Hold back, text: "Until you know, do not pass it on as a hadith." }
       - type: text
         text: |
-          Deciding whether a report is sound is work for trained scholars. You do not need to call the saying true or false. You can say, "I do not know where this is from yet."
+          Finding a report shows where it is. Deciding whether it is sound is work for trained scholars; the reports in this course are from the two Sahihs, ranked among the most reliable. You do not need to call the saying true or false. You can say, "I do not know where this is from yet."
 
           There are many collections. If you do not find a saying in one book, that does not settle it.
 

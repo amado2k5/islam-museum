@@ -9,7 +9,7 @@ outcome:
   can: tell the chain (isnad) of a report apart from its text (matn)
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: chain, term: chain (isnad), plain: "the people named as passing a report from one to the next" }
   - { id: matn, term: text (matn), plain: "what the report says: the message that was passed on" }
@@ -49,7 +49,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A hadith is a report about what Prophet Muhammad said, did or approved. A report has two parts.
+          A hadith is a report about something Prophet Muhammad said, did or accepted, and sometimes about what he was like. A report has two parts.
 
           One part is the *chain*, called the isnad. It names who passed the report to whom. The other part is the *text*, called the matn. It is what the report says.
       - type: figure
@@ -99,7 +99,7 @@ steps:
         prompt: These lines are about Sahih al-Bukhari, number 1. Does each belong to the chain or the text?
         categories:
           - { id: chain, label: "Chain (isnad)" }
-          - { id: matn, label: "Text (matn)" }
+          - { id: matn, label: "About the text (matn)" }
         items:
           - { id: i1, text: "Al-Bukhari heard it from al-Humaydi.", category: chain, feedback: "This says who passed the report to whom." }
           - { id: i2, text: "Actions are judged by the intentions behind them.", category: matn, feedback: "This is part of what the report says." }
@@ -172,4 +172,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Cut two strips of paper. Label one "Chain (isnad)" and the other "Text (matn)". Put each of these on the right strip: "Al-Bukhari heard it from al-Humaydi." "Actions are judged by the intentions behind them." "Alqamah had it from Umar." "Each person receives according to what they intended." The answers are on the answer page for this lesson.
+    The lines about what the report says are our short description, not its own words. Cut two strips of paper. Label one "Chain (isnad)" and the other "Text (matn)". Put each of these on the right strip: "Al-Bukhari heard it from al-Humaydi." "Actions are judged by the intentions behind them." "Alqamah had it from Umar." "Each person receives according to what they intended." The answers are on the answer page for this lesson.

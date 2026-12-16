@@ -6,14 +6,14 @@ title: The plan that was not done
 question: What happens to a good intention that is not carried out?
 outcome:
   id: hd-g06.u5.o19
-  can: state what Sahih al-Bukhari 6491 says about good and bad deeds meant, done or not done, without adding to it
+  can: state what Sahih al-Bukhari 6491 and 7501 say about good and bad deeds meant, done or not done, without adding to it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: intention, term: intention, plain: "what you mean or aim to do something for" }
   - { id: written, term: written down, plain: "the report's words for a deed being recorded with Allah" }
-sources: ["h:bukhari-6491"]
+sources: ["h:bukhari-6491", "h:bukhari-7501"]
 
 steps:
   - id: open
@@ -34,7 +34,7 @@ steps:
             feedback: "Hold that idea. The report you will read has an answer, and it is precise."
           - id: none
             text: Nothing is recorded, because only finished deeds can count.
-            feedback: "Many people would guess this. Check it against the report."
+            feedback: "Many people would guess this. Check it against the source box."
           - id: same
             text: Exactly the same is recorded as if the deed had been done.
             feedback: "Keep this guess and compare it with the two numbers in the report."
@@ -52,15 +52,20 @@ steps:
         teach_heading: Four cases
         teach: |
           A report in Sahih al-Bukhari (number 6491), narrated by Ibn Abbas, has Prophet Muhammad relating from his Lord. Whoever means to do a good deed and does not do it has one full good deed written. If they do it, ten good deeds up to seven hundred, and more, are written. Whoever means to do a bad deed and does not do it also has one full good deed written. If they do it, one bad deed is written.
+      - type: source
+        ref: "h:bukhari-7501"
+        teach_heading: Why it was left
+        teach: |
+          Another report, number 7501, narrated by Abu Hurayrah, says a bad deed meant is not written unless it is done. If the person leaves it for Allah's sake, a good deed is written.
       - type: figure
         asset: hd-u5-four-cases
       - type: text
         text: |
           Read it slowly, because it has four cases. There are two kinds of deed, good and bad. For each, a person either does it or does not.
 
-          The report does not say that meaning to do a good deed is the same as doing it. Doing it has far more written. The words here also give no reason why the person did not do it, so we do not add one.
+          Meaning to do a good deed is not the same as doing it: doing it has far more written. For a bad deed not done, number 7501 tells us the reason that counts: leaving it for Allah's sake. A passing thought that you do not want is not the same as choosing to do wrong.
 
-          The report speaks about what Allah writes. It is not a score card for us to use on each other. We cannot see what a classmate meant, so we do not guess. When you retell the report, say all four cases if you can.
+          These reports speak about what Allah writes. We cannot say what Allah has written for a real person, and we do not guess what a classmate meant. When you retell number 6491, say all four cases if you can.
       - type: example
         title: A worked example
         setup: "Lina means to share her crayons, and does not share them."
@@ -76,7 +81,7 @@ steps:
       - type: sort
         id: cases
         evidence: guided
-        prompt: In each made-up case, what does the report say is written?
+        prompt: In each made-up case, what do the reports say is written?
         categories:
           - { id: one-good, label: "One full good deed" }
           - { id: many-good, label: "Ten good deeds or more" }
@@ -84,10 +89,10 @@ steps:
         items:
           - { id: s1, text: "Sami means to help a classmate and does not do it.", category: one-good, feedback: "A good deed meant and not done: one full good deed." }
           - { id: s2, text: "Zara means to help a classmate and does it.", category: many-good, feedback: "A good deed done: ten good deeds up to seven hundred, and more." }
-          - { id: s3, text: "Rayan means to scribble on a poster and does not do it.", category: one-good, feedback: "A bad deed meant and not done: one full good deed is written." }
-          - { id: s4, text: "Dana means to scribble on a poster and does it.", category: one-bad, feedback: "A bad deed done: one bad deed." }
+          - { id: s3, text: "Rayan means to spoil a classmate's poster by scribbling on it without permission. He leaves it for Allah's sake.", category: one-good, feedback: "A bad deed meant and left for Allah's sake: a good deed is written." }
+          - { id: s4, text: "Dana means to spoil a classmate's poster by scribbling on it without permission, and does it.", category: one-bad, feedback: "A bad deed done: one bad deed." }
         after: "Four cases, three answers. Two of the cases have one full good deed."
-        hint: "For each, ask two things: was the deed good or bad, and was it done?"
+        hint: "For each, ask: was the deed good or bad, was it done, and if a bad deed was left, why was it left?"
 
   - id: repair
     title: Do not stretch it
@@ -117,37 +122,37 @@ steps:
     blocks:
       - type: story
         text: |
-          In a made-up story, Kareem means to say something unkind about a drawing. He stops and says nothing.
+          In a made-up story, Kareem means to say something unkind about a drawing. He stops and says nothing, for Allah's sake.
       - type: choice
         id: transfer
         evidence: independent
-        prompt: What does the report say about a case like this?
+        prompt: What do the reports say about a case like this?
         options:
           - id: good
-            text: "One full good deed is written, for a bad deed meant and not done."
+            text: "A good deed is written, for a bad deed left for Allah's sake."
             correct: true
-            feedback: "Yes. This is the third case in the report."
+            feedback: "Yes. Number 7501 speaks of a bad deed left for Allah's sake."
           - id: bad
             text: "One bad deed is written, because he thought of saying it."
-            feedback: "The report writes one bad deed when the bad deed is done. Kareem did not do it."
+            feedback: "One bad deed is written when the bad deed is done. Kareem did not do it."
           - id: blank
             text: "Nothing at all is written, because nothing happened that anyone heard."
-            feedback: "The report speaks about a bad deed meant and not done, and says one full good deed is written."
+            feedback: "The reports say that a bad deed left for Allah's sake has a good deed written."
         reason:
-          prompt: Which two facts put this case where it belongs?
+          prompt: Which facts put this case where it belongs?
           options:
             - id: both
-              text: The deed he meant was unkind, and he did not do it.
+              text: The deed he meant was unkind, and he left it for Allah's sake.
               correct: true
-              feedback: "Right. Kind of deed, and done or not done."
+              feedback: "Right. The kind of deed, that it was not done, and why it was left."
             - id: quiet
               text: Nobody heard him, and the drawing belonged to someone.
-              feedback: "The report does not speak about who heard. Look at the deed and whether it was done."
+              feedback: "The report does not speak about who heard. Look at the deed, whether it was done, and why it was left."
             - id: long
               text: He waited a long time, and the class had already ended.
               feedback: "The story and the report say nothing about how long he waited."
-        unsure: "Ask: was the thing meant good or bad? Was it done?"
-        hint: "Find the kind of deed first, then whether it happened."
+        unsure: "Ask: was the thing meant good or bad? Was it done? If a bad deed was left, why?"
+        hint: "Find the kind of deed, whether it happened, and why it was left."
         retry:
           prompt: "Another one. In a made-up story, Noor means to water the class plant and does not get round to it. What does the report say is written?"
           options:
@@ -157,7 +162,7 @@ steps:
 
 recall:
   - { id: hd-g06.u5.l19.r1, q: "According to Sahih al-Bukhari 6491, what is written for a good deed that is meant and not done?", a: "One full good deed." }
-  - { id: hd-g06.u5.l19.r2, q: "What is written for a bad deed that is meant and not done, and for a bad deed that is done?", a: "Not done: one full good deed. Done: one bad deed." }
+  - { id: hd-g06.u5.l19.r2, q: "What is written for a bad deed that is meant and then left for Allah's sake, and for a bad deed that is done?", a: "Not done, when it is left for Allah's sake: a good deed. Done: one bad deed." }
 
 explore:
   - title: Read the numbers again
@@ -168,4 +173,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Draw a square cut into four. Label the rows "Good deed" and "Bad deed". Label the columns "Not done" and "Done". Fill each box from memory, then check: one full good deed; ten up to seven hundred and more; one full good deed; one bad deed.
+    Draw a square cut into four. Label the rows "Good deed" and "Bad deed". Label the columns "Not done" and "Done". In the bad and not done box, add "left for Allah's sake". Fill each box from memory, then check: one full good deed; ten up to seven hundred and more; a good deed; one bad deed.

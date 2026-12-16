@@ -9,7 +9,7 @@ outcome:
   can: annotate a report with its collection, number, narrator, speaker, main points and one open question
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: annotate, term: annotate, plain: "to add short notes to a text that show what each part is" }
   - { id: speaker, term: speaker, plain: "the person whose words are in the report" }
@@ -70,7 +70,7 @@ steps:
           - { label: Collection and number, text: "Sahih al-Bukhari, number 6018." }
           - { label: Narrator, text: "Abu Hurayrah. He passed the report on." }
           - { label: Speaker, text: "Prophet Muhammad. The words are his." }
-          - { label: Main points, text: "Do not harm a neighbour. Be generous to a guest. Say what is good or stay silent." }
+          - { label: Main points, text: "For whoever believes in Allah and the Last Day: do not harm a neighbour, be generous to a guest, say what is good or stay silent." }
           - { label: Open question, text: "What are some ways to be generous to a guest?" }
       - type: figure
         asset: hd-u8-six-marks
@@ -105,7 +105,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Your friend shows you a page of notes on the same report. It says: "Sahih al-Bukhari, 6018. Speaker: Abu Hurayrah. Main points: be generous to a guest; say what is good or stay silent."
+          Your friend shows you a page of notes on the same report. It says: "Sahih al-Bukhari, 6018. Speaker: Abu Hurayrah. Main points, for whoever believes in Allah and the Last Day: be generous to a guest; say what is good or stay silent."
       - type: choice
         id: fix
         evidence: independent
@@ -124,10 +124,10 @@ steps:
         reason:
           prompt: How did you find the missing point?
           options:
-            - { id: count, text: "I compared the notes with each part of the report.", correct: true, feedback: "Yes. Going part by part shows what is missing." }
-            - { id: feel, text: "I asked which point sounded the most important to me.", feedback: "What feels important can leave parts out. Compare the notes with the report itself." }
-            - { id: long, text: "I checked that the page had enough writing on it.", feedback: "A long page can still miss a part. Compare it with the report." }
-        unsure: "Put the three parts of the report beside the page. Then look at the job given to each name."
+            - { id: count, text: "I compared the notes with each part in the source box.", correct: true, feedback: "Yes. Going part by part shows what is missing." }
+            - { id: feel, text: "I asked which point sounded the most important to me.", feedback: "What feels important can leave parts out. Compare the notes with the source box." }
+            - { id: long, text: "I checked that the page had enough writing on it.", feedback: "A long page can still miss a part. Compare it with the source box." }
+        unsure: "Put the three parts in the source box beside the page. Then look at the job given to each name."
         hint: "Which job did each person have? Has every part of the report been kept?"
         retry:
           prompt: "Another page says: \"Sahih al-Bukhari. Narrator: Abu Hurayrah. Speaker: Prophet Muhammad.\" Which mark would let a friend go to this exact report?"

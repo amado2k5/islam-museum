@@ -9,7 +9,7 @@ outcome:
   can: put the chain of a report in order and say what a chain can show
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: link, term: link, plain: "one step in a chain, where one person passes a report to the next" }
 sources: ["h:bukhari-1"]
@@ -33,7 +33,7 @@ steps:
             feedback: "Yes. It shows who passed it to whom. It does not settle every other question."
           - id: true
             text: That the report must be true, because people are named in it.
-            feedback: "Names show a path. Someone still has to study each person and each step before judging it."
+            feedback: "Names show a path. Scholars still study the people, the links and the wording, and compare other tellings."
           - id: feel
             text: How each person in the list felt when they heard the report.
             feedback: "A list of names does not tell feelings. Think about what a list of passes can record."
@@ -93,7 +93,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A chain shows who passed the report to whom. Writing the names down does not by itself settle whether the report is sound. Trained scholars study each person and each link. A pupil does not judge a report.
+          A chain shows who passed the report to whom. Writing the names down does not by itself settle whether the report is sound. Trained scholars study the people, the links and the wording, and compare it with other tellings. A pupil does not judge a report.
 
           You can still do a useful job. You can read the chain with care, say who passed the report to whom, and say which collection and number you used.
       - type: choice
@@ -102,7 +102,7 @@ steps:
         prompt: "A classmate says, \"It has a long list of names, so the list proves it.\" What is a careful reply?"
         options:
           - id: study
-            text: "\"The list shows the path. Scholars study each person and link to judge it.\""
+            text: "\"The list shows the path. Scholars study people, links and wording to judge it.\""
             correct: true
             feedback: "Yes. The names give scholars something to study. The list alone is not the judgement."
           - id: longer
@@ -152,7 +152,7 @@ steps:
             - { id: me, text: "The writer of the note.", feedback: "The writer was told by Mr Rao, not the other way round." }
 
 recall:
-  - { id: hd-g06.u7.l26.r1, q: "What can a chain show?", a: "Who passed the report to whom. It does not by itself judge the report: scholars study each person and each link." }
+  - { id: hd-g06.u7.l26.r1, q: "What can a chain show?", a: "Who passed the report to whom. It does not by itself judge the report: scholars study the people, the links and the wording, and compare other tellings." }
   - { id: hd-g06.u7.l26.r2, q: "In the chain of Sahih al-Bukhari, number 1, who did al-Bukhari hear the report from?", a: "From al-Humaydi, who had it from Sufyan." }
 
 paper:

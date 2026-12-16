@@ -9,7 +9,7 @@ outcome:
   can: recognise harm done by words or by hands, including on a screen, and choose a way that keeps people safe
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: harm, term: harm, plain: "hurt done to a person, to their things or to their good name" }
   - { id: apply, term: apply, plain: "to use a teaching on a new case that the words themselves may not name" }
@@ -51,7 +51,7 @@ steps:
         teach: |
           This report describes a Muslim as one from whose tongue and hand other Muslims are safe. It also says that one who migrates is one who leaves what Allah has forbidden.
         applies: |
-          The first part names other Muslims. It gives nobody leave to *harm* anyone else.
+          The first part names other Muslims. It gives nobody leave to *harm* anyone else. This report describes good conduct. It is not a test for saying someone is not a Muslim. Here, migrating means leaving what Allah forbade, not moving house.
       - type: gloss
         term: harm
       - type: source
@@ -115,7 +115,7 @@ steps:
       - type: safety
         title: If messages hurt or frighten
         text: |
-          If messages hurt or frighten you or someone else, tell a trusted adult straight away. Keep the messages to show them. Do not answer back, and do not pass them on to other people. You do not have to solve it alone, and you do not need proof that it is serious.
+          If messages hurt or frighten you or someone else, tell a trusted adult straight away. Show a trusted adult what is on your screen. Never copy, save or forward a rude or unsafe picture. You do not need to collect anything before asking for help. Do not answer back. You do not have to solve it alone, and you do not need proof that it is serious.
 
   - id: transfer
     title: Somewhere new

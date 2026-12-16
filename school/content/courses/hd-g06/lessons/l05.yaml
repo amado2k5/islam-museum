@@ -2,16 +2,16 @@ id: hd-g06.u2.l5
 unit: hd-g06.u2
 number: 5
 slug: the-unknown-visitor
-title: The visitor nobody knew
+title: The unknown visitor
 question: Who was the visitor who asked Prophet Muhammad questions?
 outcome:
   id: hd-g06.u2.o5
   can: put the main events of the report in order and say how Umar learned who the visitor was
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
-  - { id: companion, term: Companion, plain: "a person who knew Prophet Muhammad and believed in him" }
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad, believed in him and died a Muslim" }
   - { id: angel, term: angel, plain: "one of the beings Allah created, who do what He commands" }
 sources: ["h:muslim-8"]
 
@@ -49,7 +49,7 @@ steps:
         ref: "h:muslim-8"
         teach_heading: What happens in the report
         teach: |
-          Umar, a Companion, says that he and others were sitting with Prophet Muhammad one day. A man came whom none of them knew. He asked Prophet Muhammad about islam, then iman, then ihsan, then the Hour. Prophet Muhammad answered him. Then the man went away.
+          Umar, a Companion, says that he and others were sitting with Prophet Muhammad one day. A man came, and Umar says that none of the people sitting there knew him. He asked Prophet Muhammad about islam, then iman, then ihsan, then the Hour. Prophet Muhammad answered him. Then the man went away.
         applies: |
           This lesson follows the order of events. The next lessons look more closely at what was asked and answered.
       - type: text
@@ -58,7 +58,7 @@ steps:
 
           Prophet Muhammad told him: it was Jibril, who had come to teach them their religion. Jibril is an angel.
 
-          Notice how Umar learned this. He did not guess. He waited to be told by someone who knew. In your retelling, keep the two moments apart: the visit itself, when nobody there knew the man, and the time afterwards, when the answer came.
+          Notice how Umar learned this. He did not guess. He waited to be told by someone who knew. In your retelling, keep the two moments apart: the visit itself, when, as Umar says, none of the people sitting there knew him, and the time afterwards, when the answer came.
       - type: example
         title: A worked example
         setup: "How do we find the order of events in a report? Take this small one: a bell rang, the pupils lined up, and then the door opened."
@@ -79,7 +79,7 @@ steps:
           - { id: told, text: "Prophet Muhammad tells Umar that the visitor was Jibril." }
           - { id: islam, text: "The visitor asks about islam." }
           - { id: leave, text: "The visitor goes away." }
-          - { id: come, text: "A man whom the people do not know comes to Prophet Muhammad." }
+          - { id: come, text: "A man comes to Prophet Muhammad. Umar says none of those sitting there knew him." }
           - { id: ask, text: "Prophet Muhammad asks Umar whether he knows who the visitor was." }
           - { id: hour, text: "The visitor asks about the Hour." }
         orders:
@@ -92,7 +92,7 @@ steps:
         prompt: How did Umar learn that the visitor was Jibril?
         options:
           - { id: told, text: "Prophet Muhammad told him after the visitor had gone.", correct: true, feedback: "Yes. Prophet Muhammad asked him first whether he knew, and then told him." }
-          - { id: said, text: "The visitor gave his own name before he started asking.", feedback: "The report has the people not knowing the man. Look at what happens after he leaves." }
+          - { id: said, text: "The visitor gave his own name before he started asking.", feedback: "Umar says none of the people sitting there knew him. Look at what happens after he leaves." }
           - { id: worked, text: "Umar worked it out by himself from the questions.", feedback: "Umar answered that Allah and His Messenger know best. He did not claim to have worked it out." }
         unsure: "Look at the last part of the retelling. Who asks a question there, and who answers it?"
         hint: "Follow what each person says after the visitor has gone."
@@ -109,7 +109,7 @@ steps:
         evidence: independent
         prompt: Which correction keeps to the report?
         options:
-          - { id: after, text: "Umar did not know him then. Prophet Muhammad told him afterwards who the man was.", correct: true, feedback: "Yes. The report has nobody there knowing the man, and Umar learning the answer later." }
+          - { id: after, text: "Umar did not know him then. Prophet Muhammad told him afterwards who the man was.", correct: true, feedback: "Yes. Umar says none of the people sitting there knew him, and Umar learned the answer later." }
           - { id: never, text: "Umar did not know him then, and he never found out who the man had been.", feedback: "The first half is right. The report goes on: Prophet Muhammad asks Umar about the visitor and then tells him." }
           - { id: asked, text: "Umar did not know him, so he asked the man for his name before he left.", feedback: "The report, as retold here, has no such question from Umar. A retelling should not add one." }
         unsure: "Take the pupil's sentence in two halves: what Umar knew, and when."

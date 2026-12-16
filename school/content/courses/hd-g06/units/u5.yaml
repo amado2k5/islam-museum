@@ -9,9 +9,9 @@ lessons: [hd-g06.u5.l17, hd-g06.u5.l18, hd-g06.u5.l19, hd-g06.u5.l20]
 likely_error: "Thinking \"I meant well, so it is fine\", as if a good intention settles everything about a deed."
 repair: "Sahih Muslim 2564 names hearts and deeds together. Check the aim and also what was done and who was affected. If a deed caused harm, own up and try to put it right."
 summary_points:
-  - "Sahih al-Bukhari 54 says deeds are by intention, and each person has what they intended. Its example is people who migrated for different things."
+  - "Bukhari 54: deeds are by intention, and a person is credited for what they intended. Example: whoever migrated for Allah and His Messenger, or for a worldly thing."
   - "Watching shows a deed, not the reason behind it. Sahih Muslim 2564 says Allah looks at hearts and deeds."
-  - "Sahih al-Bukhari 6491: a good deed meant and not done, one full good deed; done, ten to seven hundred and more. A bad deed meant and not done, one full good deed; done, one bad deed."
+  - "Bukhari 6491: good deed meant, not done, one good deed; done, ten to seven hundred and more. Bad deed not done, one good deed (7501: when left for Allah's sake); done, one bad deed."
   - "A kind aim does not remove harm that a deed causes. Check both, and put right what you can."
 key_visual: hd-u5-deed-and-reason
 handout:
@@ -32,11 +32,11 @@ investigation:
         - type: source
           ref: "h:bukhari-54"
           teach: |
-            This report, narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended. Its example is people who migrated for different things.
+            This report, narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended. Its example: whoever migrated for Allah and His Messenger, or for something of this world, or to marry.
         - type: source
           ref: "h:muslim-2564"
           teach: |
-            This report, narrated by Abu Hurayrah, says Allah does not look at appearances or wealth, but looks at hearts and deeds.
+            This report, narrated by Abu Hurayrah, says Allah does not look at appearances or wealth, but looks at hearts and deeds. Allah knows and sees all things: looks and wealth are not what count with Him.
     - id: diary
       title: Write three diary pages
       minutes: 10
@@ -95,7 +95,7 @@ checks:
         type: choice
         prompt: "The report about intentions gives an example. What is the example about?"
         options:
-          - { id: move, text: "People who migrated for different things.", correct: true, feedback: "Yes. Some for Allah and His Messenger, some for something of this world or to marry." }
+          - { id: move, text: "What a person who migrated moved for.", correct: true, feedback: "Yes. Whoever migrated for Allah and His Messenger, or for something of this world, or to marry." }
           - { id: give, text: "People who gave different amounts of money.", feedback: "The report's example is not about money given away. Think about what the people in it did." }
           - { id: pray, text: "People who prayed for different lengths of time.", feedback: "The report's example is not about how long anyone prayed. Think about what the people did." }
         unsure: "The example follows the words about deeds and intention."
@@ -144,8 +144,8 @@ checks:
         type: choice
         prompt: "Kareem shows the class a classmate's poem as a surprise, to praise it. The classmate is upset. Kareem says, \"I meant well, so it is fine.\" What is a good reply?"
         options:
-          - { id: ask, text: "\"You meant well. It still upset them, so say sorry and ask first next time.\"", correct: true, feedback: "Yes. This keeps his aim and takes the deed seriously." }
-          - { id: agree, text: "\"You meant well, so they should be pleased that you shared it with us.\"", feedback: "The classmate is the one who is upset. His aim does not decide how they feel." }
+          - { id: ask, text: "\"You say you meant well. It still upset them, so say sorry and ask first next time.\"", correct: true, feedback: "Yes. This keeps his aim and takes the deed seriously." }
+          - { id: agree, text: "\"You say you meant well, so they should be pleased that you shared it with us.\"", feedback: "The classmate is the one who is upset. His aim does not decide how they feel." }
           - { id: blame, text: "\"You did not mean well at all. You just wanted everyone to look at you.\"", feedback: "That guesses at his heart. We can speak about what he did without guessing why." }
         unsure: "Which reply looks at what happened without guessing at his heart?"
         hint: "Check each reply: does it look at the deed, and does it guess at anyone's aim?"
@@ -180,14 +180,14 @@ checks:
       - id: hd-g06.u5.cb.3
         goal: hd-g06.u5.o19
         kind: source
-        show: "h:bukhari-6491"
-        rationale: "Source use from lesson 19: a bad deed meant and not done."
+        show: "h:bukhari-7501"
+        rationale: "Source use from lesson 19: a bad deed meant and left for Allah's sake."
         type: choice
-        prompt: "A pupil means to do a bad deed and does not do it. What does this report say is written?"
+        prompt: "A pupil means to do a bad deed, then leaves it for Allah's sake. What does this report say is written?"
         options:
-          - { id: good, text: "One full good deed.", correct: true, feedback: "Yes. The report says so for a bad deed that is meant and not done." }
+          - { id: good, text: "A good deed.", correct: true, feedback: "Yes. The report says so for a bad deed left for Allah's sake." }
           - { id: bad, text: "One bad deed.", feedback: "One bad deed is for a bad deed that is done." }
-          - { id: none, text: "Nothing at all.", feedback: "Read the part about a bad deed that is meant and not done." }
+          - { id: none, text: "Nothing at all.", feedback: "Read what the report says happens when the person leaves it for Allah's sake." }
         unsure: "Find the sentence about a bad deed that is meant."
         hint: "Ask two things about the deed, then find that case in the report."
       - id: hd-g06.u5.cb.4
@@ -209,10 +209,10 @@ checks:
         type: choice
         prompt: "A pupil sends a whole class a made-up \"good news\" message to cheer them up. Some believe it and are let down. The pupil says, \"I only wanted to make people happy.\" What is a good reply?"
         options:
-          - { id: ask, text: "\"You wanted to cheer them. The message still misled people, so tell them it was made up.\"", correct: true, feedback: "Yes. The aim is heard, and the harm is put right." }
-          - { id: agree, text: "\"You wanted to cheer them, so there is nothing to fix. They will soon forget it.\"", feedback: "The people who believed it still believe something untrue until someone tells them." }
+          - { id: ask, text: "\"You say you wanted to cheer them. The message still misled people, so tell them it was made up.\"", correct: true, feedback: "Yes. The aim is heard, and the harm is put right." }
+          - { id: agree, text: "\"You say you wanted to cheer them, so there is nothing to fix. They will soon forget it.\"", feedback: "The people who believed it still believe something untrue until someone tells them." }
           - { id: blame, text: "\"You did not want to cheer anyone. You wanted to fool them and laugh.\"", feedback: "That guesses at the pupil's heart. Speak about what happened and how to mend it." }
         unsure: "What did the message do to the people who read it?"
         hint: "Ask what is still wrong, and who can put it right."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

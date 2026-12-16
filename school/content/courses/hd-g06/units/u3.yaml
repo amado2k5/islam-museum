@@ -211,7 +211,7 @@ checks:
         type: choice
         prompt: "What do the believers in this verse say or do about Allah's messengers?"
         options:
-          - { id: nodiff, text: "They make no distinction between any of them.", correct: true, feedback: "Yes. The verse says this about His messengers." }
+          - { id: nodiff, text: "They make no distinction between any of them.", correct: true, feedback: "Yes. The verse says this about His messengers: believers accept all of them and reject none." }
           - { id: one, text: "They believe in only one of them.", feedback: "The verse says \"His messengers\" and that no distinction is made between any of them." }
           - { id: rank, text: "They list them from first to last.", feedback: "No list or order of names appears in this verse." }
         unsure: "Find the words about messengers and read the sentence they are in."
@@ -225,7 +225,7 @@ checks:
         prompt: "What does this report say Allah looks at?"
         options:
           - { id: hd, text: "People's hearts and their deeds.", correct: true, feedback: "Yes. The report names both." }
-          - { id: aw, text: "People's appearances and wealth.", feedback: "The report says Allah does not look at these." }
+          - { id: aw, text: "People's appearances and wealth.", feedback: "Allah knows all things, but the report says these are not what count with Him." }
           - { id: heart, text: "Their hearts, and never anything they do.", feedback: "The report names deeds together with hearts." }
         unsure: "The report names two things Allah does not look at, and two that He does."
         hint: "Read for the two things on each side of the word \"but\"."
@@ -254,4 +254,4 @@ checks:
         unsure: "What does the note actually report, and what does it decide?"
         hint: "Look for the word \"so\". Does what comes before it prove what comes after?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: read a reference and find the collection, the number and the book
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: collection, term: collection, plain: "a work in which a scholar gathered many reports" }
   - { id: reference, term: reference, plain: "the details that tell a reader where to find something" }
@@ -71,7 +71,7 @@ steps:
       - type: source
         ref: "h:muslim-8"
         teach: |
-          This report is in another collection: Sahih Muslim. It is in the Book of Faith, and its number is 8. A number belongs to its own collection, so always say both together. Some editions count reports in other ways. If a number does not match, check again.
+          This report is in another collection: Sahih Muslim. It is in the Book of Faith, and its number is 8. A number belongs to its own collection, so always say both together. Editions can number reports differently. If a number does not match, check again.
 
   - id: try
     title: Sort the parts

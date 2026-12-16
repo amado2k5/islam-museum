@@ -9,7 +9,7 @@ outcome:
   can: connect careful checking of reports with the warning against lying about Prophet Muhammad
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: deliberately, term: deliberately, plain: "on purpose, knowing what you are doing" }
 sources: ["h:bukhari-107", "h:bukhari-3461", "q:17:36"]
@@ -53,7 +53,7 @@ steps:
       - type: source
         ref: "h:bukhari-3461"
         teach: |
-          This report says to pass on from Prophet Muhammad, even if it is one verse. It permits relating from the Children of Israel. It warns that whoever deliberately lies about him should expect a place in the Fire.
+          This report says to pass on from Prophet Muhammad, even if it is one verse. It permits relating from the Children of Israel. The Children of Israel were the descendants of Prophet Yaqub, who is also called Israel. Being allowed to relate from them does not mean every story is true. It warns that whoever deliberately lies about him should expect a place in the Fire.
       - type: gloss
         term: deliberately
       - type: source
@@ -71,7 +71,7 @@ steps:
         moves:
           - { label: What is known, text: "Someone said it was from Prophet Muhammad." }
           - { label: What is not known, text: "Whether he said it." }
-          - { label: Next step, text: "Ask someone who can check. Until then, do not state it as his." }
+          - { label: Next step, text: "Look for it, compare the words, and ask someone who knows. Keep explanation apart. Until then, do not state it as his." }
 
   - id: try
     title: Choose the careful step
@@ -116,7 +116,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Number 3461 speaks of a deliberate lie. If you pass something on and then find you were unsure or mistaken, say so plainly and put it right. Care does not mean staying silent about every report: the same number says to pass on.
+          Number 3461 speaks of a deliberate lie. An honest mistake that is put right is not one: if you find you were unsure, say so plainly. People can turn back and change, and we say nothing about where any person will end up. Care does not mean staying silent about every report: the same number says to pass on.
 
   - id: transfer
     title: Somewhere new
@@ -124,16 +124,16 @@ steps:
     blocks:
       - type: story
         text: |
-          For an assembly, a pupil has a report with a collection and number on one card, and a saying "from Prophet Muhammad" with no source on another.
+          For an assembly, a pupil has one card with a report from this course, Sahih al-Bukhari, number 6018, and a saying "from Prophet Muhammad" with no source on another.
       - type: choice
         id: transfer
         evidence: independent
         prompt: Which plan shows care?
         options:
           - id: split
-            text: Use the report after finding it, and hold back the other until someone checks it.
+            text: Find the report, compare the words and use it; hold back the other until someone who knows checks it.
             correct: true
-            feedback: "Yes. You pass on what you can trace, and you do not claim what you cannot."
+            feedback: "Yes. Finding a report shows where it is. Whether it is sound is for scholars; this course's reports are from the two Sahihs, ranked among the most reliable."
           - id: both
             text: Use both, and say that the second one is probably from him too.
             feedback: "\"Probably\" is not knowledge. The second card has nothing to show for its claim."

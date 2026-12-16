@@ -9,7 +9,7 @@ summary: |
   A message says "a hadith" and gives no source. Two voices walk through the course in about eleven minutes: finding a report, the visit of Jibril, intentions, speech, the chain of a report, and what to do with a saying you cannot trace. You are asked to pause and answer six times.
 key_ideas:
   - A reference names a collection and a number. The narrator passed the report on, and the compiler gathered it.
-  - A careful retelling keeps every part of a report and adds nothing.
+  - A careful retelling keeps every part of the passage it retells and adds nothing.
   - A saying with no source is not called true or false by a pupil. It is checked, and held back until someone who knows has looked.
 pause_questions:
   - What would you need to find this saying?
@@ -35,13 +35,13 @@ chapters:
       - who: guide
         text: Before you do, what is a hadith?
       - who: learner
-        text: A report about something Prophet Muhammad said, did or accepted. It is not a verse of the Qur'an.
+        text: A report about something Prophet Muhammad said, did or accepted, and sometimes about what he was like. It is not a verse of the Qur'an.
       - who: guide
         text: Good. So this message claims something about Prophet Muhammad. Pause here. What would you need in order to find the saying yourself?
       - who: learner
         text: A collection, and a number inside it. The message has neither.
       - who: guide
-        text: Exactly. A collection is a work in which a scholar gathered reports. Sahih al-Bukhari and Sahih Muslim are two. Each is divided into named books, and each report has a number. That is the report's address.
+        text: Exactly. A collection is a work in which a scholar gathered reports. Sahih al-Bukhari and Sahih Muslim are two. Each is divided into named books, and in an edition each report has a number. That is the report's address. Editions can number reports differently, so check again if a number does not match.
       - who: guide
         text: "Two more words. The narrator is a person who passed the report on. The compiler is the scholar who gathered reports into the collection. When a report is in Sahih al-Bukhari and narrated by Abu Hurayrah, Abu Hurayrah passed it on and al-Bukhari gathered it. Neither job makes the words theirs."
   - id: hd-g06.podcast.c2
@@ -51,7 +51,7 @@ chapters:
     lessons: [hd-g06.u2.l5, hd-g06.u3.l9, hd-g06.u4.l16]
     lines:
       - who: guide
-        text: One long report in Sahih Muslim, number 8, is told by Umar ibn al-Khattab. A man nobody there knew asks Prophet Muhammad questions, and hears the answers. Later Prophet Muhammad tells Umar that it was Jibril, who came to teach them their religion.
+        text: One long report in Sahih Muslim, number 8, is told by Umar ibn al-Khattab. A man asks Prophet Muhammad questions, and hears the answers. Umar says none of the people sitting there knew him. Later Prophet Muhammad tells Umar that it was Jibril, who came to teach them their religion.
       - who: learner
         text: What did he ask?
       - who: guide
@@ -79,9 +79,9 @@ chapters:
       - who: learner
         text: No.
       - who: guide
-        text: A report in Sahih al-Bukhari, number 54, says that deeds are by intention, and each person has what they intended. It gives an example about people who migrated. Some moved for Allah and His Messenger, and some for something of this world, or to marry. The journey can look the same while the reason differs.
+        text: A report in Sahih al-Bukhari, number 54, says that deeds are by intention, and each person has what they intended. A person is credited for what they intended, which is not a promise that a wish comes true. Its example is whoever migrated for Allah and His Messenger, or for something of this world, or to marry. The journey can look the same while the reason differs.
       - who: guide
-        text: Another report, in Sahih Muslim, number 2564, says that Allah does not look at your appearances or your wealth, but at your hearts and your deeds. So a kind aim matters, and what you actually do matters too.
+        text: Another report, in Sahih Muslim, number 2564, says that Allah does not look at your appearances or your wealth, but at your hearts and your deeds. Allah knows and sees all things; looks and wealth are not what count with Him. So a kind aim matters, and what you actually do matters too.
       - who: learner
         text: And if I meant to do something good and then could not?
       - who: guide
@@ -103,13 +103,13 @@ chapters:
       - who: guide
         text: Pause. What could you say instead?
       - who: learner
-        text: "\"You built the whole hull yourself. Shall I help with the sail?\""
+        text: "\"You have put a lot of work into this boat. Would you like a hand with the sail?\""
       - who: guide
         text: Those are good words. You could also keep quiet. One more thing. Staying silent is never right when someone is being hurt or is in danger. Then you tell a trusted adult straight away, and you do not need proof.
       - who: learner
         text: Is it wrong to say something about a person if it is true?
       - who: guide
-        text: A report in Sahih Muslim, number 2589, says that backbiting is mentioning your brother in a way he dislikes, even if it is true. If it is not true, it is slander. Telling a trusted adult in order to protect someone is not backbiting.
+        text: A report in Sahih Muslim, number 2589, says that backbiting is mentioning your brother in a way he dislikes, even if it is true. If it is not true, it is slander. Backbiting is usually about someone who is not there. Muslim scholars explain that it is allowed to tell someone who can help, to stop a wrong or protect a person.
   - id: hd-g06.podcast.c5
     start: "8:00"
     title: Who told whom
@@ -125,7 +125,7 @@ chapters:
       - who: guide
         text: Pause. What can a chain show, and what can it not settle by itself?
       - who: learner
-        text: It shows who passed it on. It does not judge the report. Trained scholars study each person and each link.
+        text: It shows who passed it on. It does not judge the report. Trained scholars study the people, the links and the wording, and compare it with other tellings.
   - id: hd-g06.podcast.c6
     start: "9:40"
     title: The message again
@@ -176,4 +176,4 @@ sources:
   - "q:17:36"
 disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

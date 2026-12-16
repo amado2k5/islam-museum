@@ -9,7 +9,7 @@ outcome:
   can: say what the report in Bukhari 6094 says about the habits of telling the truth and of lying
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: habit, term: habit, plain: "something you do again and again until it is your usual way" }
   - { id: truthfulness, term: truthfulness, plain: "telling what is so, without lying" }
@@ -51,7 +51,7 @@ steps:
         teach: |
           This report shows two paths. *Truthfulness* leads to goodness, and goodness leads to Paradise. A person who keeps telling the truth becomes truthful. Lying leads to wrongdoing, and wrongdoing leads to the Fire. A person who keeps lying is written down with Allah as a liar.
         applies: |
-          The report speaks of someone who keeps on. It is about what a repeated choice leads to. It is not a tool for calling a classmate a liar.
+          The report speaks of someone who keeps on. It is about what a repeated choice leads to. It is not a tool for calling a classmate a liar. An honest mistake that is put right is not a deliberate lie. People can turn back and change. We say nothing about where any person will end up.
       - type: gloss
         term: truthfulness
       - type: gloss
@@ -121,7 +121,7 @@ steps:
             text: The report is about serious matters only, so what is said in games does not count.
             feedback: "The report speaks of lying. It does not make an exception for games. Saying you did not cheat when you did is a lie."
         unsure: "Look for the answer that keeps the words about going on and on, and adds no exception."
-        hint: "Check each answer against the report: what has been added, and what left out?"
+        hint: "Check each answer against the source box: what has been added, and what left out?"
         retry:
           prompt: "Another one. Sara has started telling the truth about late homework, though it is awkward each time. What does the report suggest?"
           options:

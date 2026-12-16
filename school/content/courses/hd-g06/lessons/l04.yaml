@@ -9,7 +9,7 @@ outcome:
   can: retell a report in my own words, keeping every part and adding none
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: paraphrase, term: paraphrase, plain: "to say what something means in your own words, without changing it" }
   - { id: condition, term: condition, plain: "the part that says who or when something applies to" }
@@ -42,7 +42,7 @@ steps:
     blocks:
       - type: text
         text: |
-          To *paraphrase* is to say something in your own words. You may change the words. You must not change what it says.
+          To *paraphrase* is to say something in your own words. You may change the words. You must not change what it says. The source box here is a short description, not the report's own words.
 
           First, find who the words are about. Next, count the parts. Then say each part again, as strongly as before. Last, look for anything you added.
       - type: gloss
@@ -63,7 +63,7 @@ steps:
       - type: source
         ref: "h:bukhari-10"
         teach: |
-          Here "tongue" points to what a person says, and "hand" to what a person does. The report speaks here of other Muslims. Nothing in it allows harming anyone else.
+          Here "tongue" points to what a person says, and "hand" to what a person does. The report speaks here of other Muslims. Nothing in it allows harming anyone else. This report describes good conduct. It is not a test for saying someone is not a Muslim. Here, migrating means leaving what Allah forbade, not moving house.
 
   - id: try
     title: Fair or not?

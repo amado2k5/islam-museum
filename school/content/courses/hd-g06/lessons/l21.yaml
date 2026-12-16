@@ -9,7 +9,7 @@ outcome:
   can: choose good words or silence in a case, and know that silence is not the choice when someone is in danger
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: report, term: report, plain: "an account that passes on something about Prophet Muhammad, such as what he said" }
   - { id: weigh, term: weigh, plain: "to think carefully about something before you choose" }
@@ -68,7 +68,7 @@ steps:
         setup: "The crooked boat. Your first thought is: That looks messy."
         moves:
           - { label: Weigh it, text: "Is this good to say? As it stands, it only hurts." }
-          - { label: Look for good words, text: "You can truthfully say: You built the whole hull yourself. Do you want a hand with the sail?" }
+          - { label: Look for good words, text: "You can say: You have put a lot of work into this boat. Would you like a hand with the sail?" }
           - { label: Or stay silent, text: "If you cannot find good words yet, you can keep the sentence back." }
 
   - id: try

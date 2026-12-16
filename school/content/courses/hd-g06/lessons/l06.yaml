@@ -9,7 +9,7 @@ outcome:
   can: say what a question-and-answer report does for the people who hear it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: confirm, term: confirm, plain: "to say that something is right" }
 sources: ["h:muslim-8", "h:bukhari-50"]
@@ -41,7 +41,7 @@ steps:
         ref: "h:muslim-8"
         teach_heading: Questions in the report
         teach: |
-          A man whom the people did not know asked Prophet Muhammad questions, and Umar and others were there. After the answer about islam, the man said that Prophet Muhammad had spoken the truth. Umar says they were surprised: the man asked, and then confirmed the answer.
+          Umar and others were there when a man asked Prophet Muhammad questions. Umar says none of the people sitting there knew him. After the answer about islam, the man said that Prophet Muhammad had spoken the truth. Umar says they were surprised: the man asked, and then confirmed the answer.
         applies: |
           Usually a person asks because they do not know. Here something else was going on, and the end of the report says what.
       - type: gloss
@@ -114,6 +114,7 @@ steps:
           options:
             - { id: hear, text: "The listeners hear what was asked and what was answered.", correct: true, feedback: "Yes. Both halves reach them." }
             - { id: know, text: "The asker is shown to know more than the others.", feedback: "The aim was for the three to learn. Think about what reaches them." }
+            - { id: enough, text: "The question alone teaches them, even if no answer is given.", feedback: "A question opens a topic. Without the answer, the listeners still do not know it." }
         unsure: "Picture the three classmates. In which plan do they end up with the answer, and know what it answers?"
         hint: "Think about what each classmate would hear."
         retry:

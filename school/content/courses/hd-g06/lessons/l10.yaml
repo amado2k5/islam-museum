@@ -9,7 +9,7 @@ outcome:
   can: compare Qur'an 2:285 with the report's list and say what each one names
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: verse, term: verse, plain: "a numbered part of a surah of the Qur'an, also called an ayah" }
   - { id: scripture, term: scripture, plain: "a holy book. The verse speaks of Allah's scriptures" }
@@ -50,7 +50,7 @@ steps:
         ref: "q:2:285"
         teach_heading: What this verse says
         teach: |
-          The verse says the messenger believes in what has been sent down to him from his Lord, and so do the believers. Each one believes in Allah, His angels, His scriptures and His messengers. They make no difference between any of His messengers. They say that they hear and obey. They ask their Lord for forgiveness, and say that the journey is to Him.
+          The verse says the messenger believes in what has been sent down to him from his Lord, and so do the believers. Each one believes in Allah, His angels, His scriptures and His messengers. They make no difference between any of His messengers: they accept all of them and do not reject any. They say that they hear and obey. They ask their Lord for forgiveness, and say that the journey is to Him.
         applies: |
           Muslims understand the messenger here to be Prophet Muhammad. We use this verse to see what it names under belief.
       - type: gloss
@@ -94,7 +94,7 @@ steps:
           - { id: s1, text: "Allah.", category: both, feedback: "Both name belief in Allah." }
           - { id: s2, text: "His books or scriptures.", category: both, feedback: "The report's books and the verse's scriptures match." }
           - { id: s3, text: "The Last Day.", category: report, feedback: "The verse says the journey is to Allah, but its list does not use the name \"the Last Day\"." }
-          - { id: s4, text: "His messengers.", category: both, feedback: "Both name them. The verse adds that no difference is made between them." }
+          - { id: s4, text: "His messengers.", category: both, feedback: "Both name them. The verse adds that no difference is made between them: all are accepted, none rejected." }
           - { id: s5, text: "The decree, its good and its bad.", category: report, feedback: "This verse does not name it. The report does." }
         after: "The verse's list names four. The report names those four and two more."
         hint: "Go back to the sentence in the verse that begins with \"Each one\"."
@@ -131,7 +131,7 @@ steps:
         retry:
           prompt: "Another claim: \"The report in Sahih Muslim number 8 says believers make no difference between messengers.\" What is the careful reply?"
           options:
-            - { id: verse, text: "\"Those words are in Qur'an 2:285. The report's list names belief in Allah's messengers.\"", correct: true, feedback: "Yes. Each statement is put with the text that says it." }
+            - { id: verse, text: "\"Those words are in Qur'an 2:285. The report's list names belief in Allah's messengers.\"", correct: true, feedback: "Yes. Each statement is put with the text that says it. No difference means all are accepted and none rejected." }
             - { id: agree, text: "\"Right. Both texts mention messengers, so both must use those same words.\"", feedback: "Mentioning the same people does not mean using the same words. Check which text says it." }
             - { id: deny, text: "\"No. Neither text says anything at all about Allah's messengers.\"", feedback: "Both name messengers. The question is which one adds that no difference is made between them." }
 

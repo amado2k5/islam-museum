@@ -9,7 +9,7 @@ outcome:
   can: name the speaker, the narrator and the compiler of a report without mixing them
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: speaker, term: speaker, plain: "the person whose words you are reading in a report" }
   - { id: narrator, term: narrator, plain: "a person who passes a report on" }
@@ -34,7 +34,7 @@ steps:
         prompt: What does the heading tell you about Aishah?
         options:
           - { id: passed, text: "She passed the report on. The words inside may be another person's.", correct: true, feedback: "That is the idea to test as you read. A person can pass on what someone else said." }
-          - { id: speaks, text: "She is the one speaking, because her name stands in the heading.", feedback: "Think about passing on a message. Is every word in it your own? Keep your guess and check it against the report." }
+          - { id: speaks, text: "She is the one speaking, because her name stands in the heading.", feedback: "Think about passing on a message. Is every word in it your own? Keep your guess and check it against the source box." }
           - { id: wrote, text: "She put together the whole collection that the report is found in.", feedback: "The collection has another name on it. Read the heading again and then check below." }
         unsure: "Think of a time when you tell someone what a third person said."
         hint: "Ask what the word \"narrated\" means in ordinary talk."
@@ -101,7 +101,7 @@ steps:
         options:
           - { id: right, text: "Khadijah said it. Al-Bukhari later collected a report that tells of it.", correct: true, feedback: "Yes. The words are hers. Gathering a report is a different job from speaking in it." }
           - { id: aishah, text: "Aishah said it to him. Al-Bukhari later collected a report about her words.", feedback: "Aishah is the narrator here. The description names someone else as the one who reassured him." }
-          - { id: all, text: "All three said it together, since all three are linked to this one report.", feedback: "Being linked to a report does not make a person its speaker. Each had a different job." }
+          - { id: all, text: "Prophet Muhammad said it to Khadijah. Al-Bukhari later collected a report of his words.", feedback: "This turns it round. In the description, Khadijah reassured Prophet Muhammad, so the words are hers." }
         unsure: "Look at the description in the source box. Who reassured him?"
         hint: "Ask three things in turn: whose words, who passed them on, who gathered them."
 

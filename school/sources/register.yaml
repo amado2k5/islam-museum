@@ -25,9 +25,9 @@ works:
   - id: sahih-muslim
     title: "Sahih Muslim"
     holder: "Muslim ibn al-Hajjaj (d. 261 AH / 875 CE)"
-    use: "One report cited by number and described in the school's own words."
+    use: "Reports cited by number and described in the school's own words."
     rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
-    status: "Numbered as in the edition of Muhammad Fuad Abd al-Baqi. The AI that maintains the course read report 8 in full in an open hadith dataset on 16 December 2026. No scholar has confirmed it in a printed edition. An open question about the museum's own record of this report is listed under Sahih Muslim 8 on this page."
+    status: "Numbered as in the edition of Muhammad Fuad Abd al-Baqi. The AI that maintains the courses read the reports it cites in an open hadith dataset on 16 December 2026; each says what was read. No scholar has confirmed it in a printed edition. An open question about the museum's own record of this report is listed under Sahih Muslim 8 on this page."
   - id: museum-records
     title: "Islam Museum knowledge graph"
     holder: "Islam Museum"
@@ -46,21 +46,21 @@ works:
     title: "Tafsir Ibn Kathir, abridged, in English"
     holder: "Ibn Kathir (d. 774 AH / 1373 CE). The English abridgement is a modern publication, shown on quran.com as \"Ibn Kathir (Abridged)\""
     link: "https://quran.com"
-    use: "Read to check what a lesson says that scholars explain about a verse. Nothing is quoted from it."
+    use: "Read, for Islamic Studies 6, to check what a lesson says that scholars explain about a verse. Nothing is quoted from it."
     rights: "The English abridgement is in copyright. The school reproduces none of it: where a lesson reports an explanation, it does so in its own words and says that scholars explain it."
     status: "Read on quran.com on 16 December 2026 by the AI that revised the course, for Qur'an 1:1, 2:198, 2:200, 3:152, 9:40, 28:10, 48:1, 49:6, 49:12, 49:13, 59:9, 107:4-7 and 112:2. No scholar has checked these readings."
   - id: maarif-al-quran
     title: "Ma'arif al-Qur'an, in English"
     holder: "Muhammad Shafi (d. 1976). The English translation is a modern publication, shown on quran.com as \"Ma'arif al-Qur'an\""
     link: "https://quran.com"
-    use: "Read beside Ibn Kathir, to check what a lesson says that scholars explain about a verse. Nothing is quoted from it."
+    use: "Read for Islamic Studies 6 beside Ibn Kathir, to check what a lesson says that scholars explain about a verse. Nothing is quoted from it."
     rights: "The English translation is in copyright. The school reproduces none of it."
     status: "Read on quran.com on 16 December 2026 by the AI that revised the course, for Qur'an 22:29, 49:6, 49:12, 107:4-7 and 112:2. No scholar has checked these readings."
   - id: quranic-arabic-corpus
     title: "Quranic Arabic Corpus: dictionary"
     holder: "Kais Dukes, Language Research Group, University of Leeds; maintained by the quran.com team"
     link: "https://corpus.quran.com"
-    use: "One point in lesson 24: that the Arabic verb in Qur'an 48:1 can mean to open as well as to give victory."
+    use: "One point in lesson 24 of Islamic Studies 6: that the Arabic verb in Qur'an 48:1 can mean to open as well as to give victory."
     rights: "The site says the corpus is available under the GNU public licence with terms of use. The school copies nothing from it and restates one short dictionary gloss in its own words."
     status: "Read on 16 December 2026 by the AI that revised the course. No scholar of Arabic has confirmed the sentence in lesson 24."
   - id: school-course
@@ -83,3 +83,10 @@ works:
     use: "The text of the lessons, the Arabic and Urdu menus, and the Qur'an verses. Headings use a serif font that is already on your device."
     rights: "SIL Open Font Licence 1.1. The full licence text of each family is published beside the font files, at /assets/fonts/licences/ on this site."
     status: "The files are the unchanged ones published by the Fontsource project. None of these four families reserves its name."
+  - id: riyad-al-salihin
+    title: "Riyad al-Salihin"
+    holder: "Yahya ibn Sharaf al-Nawawi (d. 676 AH / 1277 CE)"
+    link: "https://sunnah.com/riyadussalihin/17"
+    use: "Cited in Hadith 6, lesson 23, for its chapter on cases where speaking of an absent person is allowed. Nothing is quoted from it."
+    rights: "The Arabic work is in the public domain. No modern translation is reproduced."
+    status: "On 16 December 2026 the AI that maintains the course read the heading of chapter 256 and the reports placed under it on sunnah.com. The author's preface listing the cases was not shown there; ChatGPT, one of the two AI reviewers, reported reading it in another edition, and the AI that maintains the course did not. No scholar has checked this."

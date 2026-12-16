@@ -3,6 +3,13 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Hadith 6, 16 December 2026
+
+The second course, Hadith for Grade 6 (`hd-g06`, 32 lessons), is released in the repository on the same route:
+reviewed by ChatGPT and Gemini, 92 findings settled or deferred, signed off by the AI. No teacher or scholar has
+reviewed it. It goes live only when you deploy a release build. Look first at: lesson 19 (abandoned intentions),
+lesson 23 (backbiting and telling), and `docs/facts-to-verify.md`.
+
 ## What exists
 
 A complete **draft** of the Grade 6 Islamic Studies pilot, the school's own build, tests, Worker and workflows,

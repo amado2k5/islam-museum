@@ -9,12 +9,12 @@ outcome:
   can: tell backbiting from slander, and both from telling a trusted adult to get help
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
-  - { id: backbiting, term: backbiting, plain: "mentioning someone in a way they would dislike, when what you say is true" }
-  - { id: slander, term: slander, plain: "saying something about someone, in a way they would dislike, that is not true" }
+  - { id: backbiting, term: backbiting, plain: "saying a true thing about someone, usually not there, that they would dislike" }
+  - { id: slander, term: slander, plain: "saying something bad about someone that is not true of them" }
   - { id: trusted-adult, term: trusted adult, plain: "a grown-up you trust who can help, such as a parent or a teacher" }
-sources: ["h:muslim-2589", "q:49:12"]
+sources: ["h:muslim-2589", "q:49:12", "q:4:148", "w:riyad-al-salihin"]
 
 steps:
   - id: open
@@ -61,10 +61,10 @@ steps:
         ref: "q:49:12"
         teach_heading: What the verse says
         teach: |
-          This verse tells believers to avoid much suspicion, because some suspicion is a sin. It tells them not to spy and not to backbite one another. It compares backbiting to eating the flesh of a dead brother, something a person hates.
+          This verse tells believers to avoid much suspicion, because some suspicion is a sin. It tells them not to spy and not to backbite one another. It compares backbiting to eating the flesh of a dead brother, something a person hates. The verse ends by telling believers to keep their duty to Allah, who is Relenting and Merciful. If we have spoken wrongly, we can stop, ask Allah to forgive us and try to put things right. Ask a trusted adult before telling that person, because it could hurt them more.
       - type: example
         title: A worked example
-        setup: "Hana says, at lunch, that Mira got a low mark."
+        setup: "Mira is not there. Hana says, at lunch, that Mira got a low mark."
         moves:
           - { label: Would Mira dislike it, text: "Yes." }
           - { label: Is it true, text: "Yes. So it is backbiting, not slander." }
@@ -83,24 +83,32 @@ steps:
           - { id: slander, label: "Slander" }
           - { id: help, label: "Telling to get help" }
         items:
-          - { id: i1, text: "For fun, Dana tells friends that Omar trips over words when he reads. It is true. Omar hates it being talked about.", category: back, feedback: "It is true and Omar dislikes it, so the report's name is backbiting." }
-          - { id: i2, text: "Dana tells friends that Omar cheated in a test. Omar did not cheat.", category: slander, feedback: "It is not true, so it is slander." }
-          - { id: i3, text: "Dana privately tells a teacher that someone keeps taking Omar's lunch, so that it stops.", category: help, feedback: "Dana tells someone who can act, to protect Omar. This is not backbiting." }
-          - { id: i4, text: "Dana tells the class that Lina broke a chair. Someone else broke it.", category: slander, feedback: "Lina did not do it, so the words are slander." }
-          - { id: i5, text: "At a party, Dana mimics how Lina really laughs, to make others giggle at her. Lina hates it.", category: back, feedback: "Dana mentions something real about Lina in a way she dislikes, while others laugh at her." }
+          - { id: i1, text: "Omar is not there. For fun, Dana tells friends that Omar trips over words when he reads. It is true. Omar hates it being talked about.", category: back, feedback: "Omar is not there, it is true and he dislikes it, so the report's name is backbiting." }
+          - { id: i2, text: "Omar is not there. Dana tells friends that Omar cheated in a test. Omar did not cheat.", category: slander, feedback: "It is not true, so it is slander." }
+          - { id: i3, text: "Dana privately tells a teacher that someone keeps taking Omar's lunch, so that it stops.", category: help, feedback: "Dana tells someone who can act, to protect Omar. This is allowed." }
+          - { id: i4, text: "Lina is away. Dana tells the class that Lina broke a chair. Someone else broke it.", category: slander, feedback: "Lina did not do it, so the words are slander." }
+          - { id: i5, text: "At a party that Lina is not at, Dana mimics how Lina really laughs, to make others giggle at her. Lina would hate it.", category: back, feedback: "Lina is not there. Dana shows something real about her in a way she would dislike." }
         hint: "Ask two things: why is it being said, and is it true?"
 
   - id: repair
     title: Telling to get help
     minutes: 2
     blocks:
+      - type: more
+        title: What one scholar wrote about this
+        text: "The scholar al-Nawawi, in his book Riyad al-Salihin, has a chapter about cases where backbiting is permitted. Seeking help against a wrong and protecting people are reasons scholars give."
+        source: "w:riyad-al-salihin"
       - type: text
         text: |
-          A worried pupil might think, "Someone is hurting my friend. If I tell, they will dislike it, so I must not." That is a mistake. This course teaches that telling a trusted adult, to protect someone, is not backbiting. Tell someone who can help, and tell what you saw or heard.
+          A worried pupil might think, "Someone is hurting my friend. If I tell, they will dislike it, so I must not." That is a mistake. Scholars explain that it is allowed to tell someone who can help, to stop a wrong or protect a person. Tell what you saw or heard. Backbiting is usually about someone who is not there. Mocking someone to their face is also wrong, but it is not the same word.
+      - type: source
+        ref: "q:4:148"
+        teach: |
+          This verse says that Allah does not love harsh speech spoken openly, except by one who has been wronged.
       - type: safety
         title: Tell when someone is hurt or unsafe
         text: |
-          If you or someone else is being hurt, is frightened or is unsafe, tell a *trusted adult* straight away. You do not need proof first. It is not tale-telling and it is not backbiting. If the first adult does not listen, tell another one.
+          If you or someone else is being hurt, is frightened or is unsafe, tell a *trusted adult* straight away. You may always ask a trusted adult for help, without first proving anything. It is not tale-telling, and telling to protect someone is allowed. If the first adult does not listen, tell another one.
 
   - id: transfer
     title: Somewhere new
@@ -108,7 +116,7 @@ steps:
     blocks:
       - type: story
         text: |
-          At a sports club, Ravi says to you, "Ben still cannot swim. It is true, so let us tell the others and have a laugh."
+          At a sports club, while Ben is not there, Ravi says to you, "Ben still cannot swim. It is true, so let us tell the others and have a laugh."
       - type: choice
         id: transfer
         evidence: independent
@@ -129,7 +137,7 @@ steps:
         retry:
           prompt: "Another one. Ravi says, \"Ben is frightened of the deep pool, and someone keeps pushing him towards it.\" What do you do?"
           options:
-            - { id: coach, text: "Tell the coach or another trusted adult now.", correct: true, feedback: "Yes. Ben may be in danger. Telling to protect him is not backbiting." }
+            - { id: coach, text: "Tell the coach or another trusted adult now.", correct: true, feedback: "Yes. Ben may be in danger. Telling to protect him is allowed." }
             - { id: silent, text: "Say nothing, because Ben would not like his fear talked about.", feedback: "His safety comes first. Tell an adult who can help, and nobody who does not need to know." }
             - { id: group, text: "Tell the whole team, so that everyone can watch out.", feedback: "That spreads his fear around. A trusted adult can protect him without the whole team hearing." }
 

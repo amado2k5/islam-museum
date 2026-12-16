@@ -9,7 +9,7 @@ outcome:
   can: separate the action that can be seen from the intention that cannot be seen by watching
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
 terms:
   - { id: intention, term: intention, plain: "what you mean or aim to do something for" }
   - { id: deed, term: deed, plain: "something a person does" }
@@ -55,13 +55,13 @@ steps:
         teach: |
           A report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says that Allah does not look at your appearances or your wealth, but looks at your hearts and your deeds.
         applies: |
-          The report names two things together: hearts and deeds. In this lesson, a deed is what a person does. What a person means by it is inside, and watching alone does not show it.
+          Allah knows and sees all things: looks and wealth are not what count with Him. In this lesson, a deed is what a person does. What a person means by it is inside, and watching alone does not show it.
       - type: gloss
         term: intention
       - type: source
         ref: "h:bukhari-54"
         teach: |
-          A report in Sahih al-Bukhari (number 54), narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended. Its example is people who migrated: some for Allah and His Messenger, some for something of this world or to marry.
+          A report in Sahih al-Bukhari (number 54), narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended. Its example: whoever migrated for Allah and His Messenger, or for something of this world, or to marry.
       - type: figure
         asset: hd-u5-deed-and-reason
       - type: example

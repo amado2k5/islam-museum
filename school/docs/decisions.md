@@ -78,6 +78,8 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 
 **D26. Hadith 6 rests on al-Bukhari and Muslim, with two tellings and two chains as its evidence work (16 December 2026).** The course `hd-g06` follows the plan's cell (the hadith of Jibril; intentions and speech; chain and text). Every report it cites is in one of the two Sahihs, so no grading dispute is put before a child and a pupil is never asked to judge a report. The two accounts of the visit of Jibril (Muslim 8 and al-Bukhari 50) are compared for what each contains, and the intentions report is read in two numbers (al-Bukhari 1 and 54), whose chains were read in Arabic in the open dataset and meet at Yahya ibn Sa'id. The visitor's appearance, which the report describes, is left out. No sign of the Hour is listed or applied to anything. Muslim's introduction was not cited: the open dataset's copy of it is incomplete. Terms (isnad, matn) come from the museum's records.
 
+**D27. Merges do not wait for the long checks (the founder, 16 December 2026, in chat: "do not wait for ci/build/test").** A course's pull request is merged without waiting for CI, the "Build School" run or the longer local test runs, including the browser tests. The build is still started after the merge and looked at once. Whatever had not finished at merge time is recorded as not run.
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.

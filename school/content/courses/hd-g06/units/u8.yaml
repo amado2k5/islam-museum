@@ -32,7 +32,7 @@ investigation:
         - type: source
           ref: "h:bukhari-10"
           teach: |
-            This is the first slip on your desk. The words are Prophet Muhammad's. Mark it: collection, number, narrator, speaker, main points and one open question. Write them on paper.
+            This is the first slip on your desk. The words are Prophet Muhammad's. Mark it: collection, number, narrator, speaker, main points and one open question. Write them on paper. Editions can number reports differently.
         - type: selfcheck
           id: marks
           prompt: Check your six marks.
@@ -58,7 +58,7 @@ investigation:
             - { id: p2, text: "For example, not pushing someone is one way of keeping them safe from your hand.", category: explain, feedback: "Pushing is not named in the box. It is an example." }
             - { id: p3, text: "I think every class should learn this report first.", category: opinion, feedback: "This is what the writer thinks should happen." }
             - { id: p4, text: "One who migrates is one who leaves what Allah has forbidden.", category: report, feedback: "This is the second part of the report." }
-            - { id: p5, text: "To migrate is to move away to live somewhere else.", category: explain, feedback: "This gives the meaning of a word." }
+            - { id: p5, text: "In everyday talk, to migrate is to move away to live somewhere else.", category: explain, feedback: "This gives the everyday meaning of a word. In this report it means leaving what Allah forbade." }
           hint: "Which sentences can you match to the box? For the rest, ask what job each one does."
     - id: decide
       title: The slip with no source
@@ -81,7 +81,7 @@ investigation:
             prompt: "The pupil brings a new slip: \"My uncle says it is in a big book, but he forgot which.\" What now?"
             options:
               - { id: ask, text: "Ask a teacher to help look, and keep it off the wall for now.", correct: true, feedback: "Yes. A memory of a book is a clue to follow, not yet a source." }
-              - { id: enough, text: "Pin it up, because a big book is a good enough source.", feedback: "No reader could find it from \"a big book\". A source needs a collection and a number." }
+              - { id: enough, text: "Pin it up, because a big book is a good enough source.", feedback: "No reader could find it from \"a big book\". A source usually needs a collection and a number." }
               - { id: wrong, text: "Tell the pupil that the uncle must have made it up.", feedback: "Forgetting a book's name is not making something up. Do not judge him. Just check." }
   product: "A sheet with one marked-up report, five sentences sorted into three kinds, and a note on the slip with no source."
   self_check:
@@ -226,4 +226,4 @@ checks:
           - { id: t4, text: "\"No source was given, so it is certainly false.\"", category: rush, feedback: "A missing source does not show that." }
         hint: "Does the reply claim more than the speaker of the reply can know?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
