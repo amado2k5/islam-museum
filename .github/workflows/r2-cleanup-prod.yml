@@ -2,8 +2,32 @@ name: R2 cleanup — PROD
 # Manual only. Dry-run by default. Deletes only objects NOT in the live
 # _r2-sync/manifest.json and older than retention_days. All prefixes scanned.
 on:
+  # Weekly reporting is read-only; deletion always requires a manual run.
+  schedule:
+    - cron: "0 7 * * 1"
   workflow_dispatch:
     inputs:
+      inventory_only:
+        description: "Read-only full S3 inventory with sizes and release classifications"
+        type: boolean
+        default: false
+      inventory_run_id:
+        description: "Successful inventory run ID to review/apply using S3 batches (blank: legacy cleanup)"
+        type: string
+        default: ""
+      cleanup_scope:
+        description: "Publisher ownership scope for saved-inventory cleanup"
+        type: choice
+        options: [museum, games, dive, university]
+        default: museum
+      max_objects:
+        description: "Maximum objects for a canary (0: all reviewed candidates)"
+        type: number
+        default: 0
+      pinned_releases:
+        description: "Additional comma-separated release prefixes to keep (application/r/release-id)"
+        type: string
+        default: ""
       dry_run:
         description: "Dry run (report only, delete nothing)"
         type: boolean
@@ -40,6 +64,10 @@ jobs:
         run: node scripts/r2-wait.mjs production
   cleanup:
     needs: wait
+    if: github.event_name == 'schedule' || inputs.inventory_only || inputs.cleanup_scope == '' || inputs.cleanup_scope == 'museum'
+    permissions:
+      contents: read
+      actions: read
     # Only the museum publisher can change the manifest or files eligible for deletion.
     concurrency:
       group: pages
@@ -53,7 +81,60 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        if: github.event_name == 'schedule' || inputs.inventory_only || inputs.inventory_run_id != ''
+        with:
+          python-version: '3.12'
+      - name: Install the inventory SDK
+        if: github.event_name == 'schedule' || inputs.inventory_only || inputs.inventory_run_id != ''
+        run: python3 -m pip install boto3==1.45.1
+      - name: Read-only inventory (all objects, sizes, manifests and release pointers)
+        if: github.event_name == 'schedule' || inputs.inventory_only
+        env:
+          R2_BUCKET: islam-museum-search
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: python3 scripts/r2_inventory.py --output r2-inventory
+      - name: Save inventory evidence
+        if: always() && (github.event_name == 'schedule' || inputs.inventory_only)
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2-inventory-prod
+          path: r2-inventory/
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: error
+      - name: Download the reviewed inventory
+        if: ${{ github.event_name != 'schedule' && !inputs.inventory_only && inputs.inventory_run_id != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: r2-inventory-prod
+          path: prior-inventory
+          run-id: ${{ inputs.inventory_run_id }}
+          github-token: ${{ github.token }}
+      - name: Plan or apply exact museum candidates from the saved inventory
+        if: ${{ github.event_name != 'schedule' && !inputs.inventory_only && inputs.inventory_run_id != '' }}
+        env:
+          R2_BUCKET: islam-museum-search
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          CONFIRM: ${{ inputs.confirm }}
+          RETENTION_DAYS: ${{ inputs.retention_days }}
+          MAX_OBJECTS: ${{ inputs.max_objects || 0 }}
+        run: python3 scripts/r2_s3_cleanup.py --inventory prior-inventory --output r2-cleanup --retention-days "$RETENTION_DAYS" --max-objects "$MAX_OBJECTS"
+      - name: Save candidate list and confirmed deletion receipts
+        if: always() && github.event_name != 'schedule' && !inputs.inventory_only && inputs.inventory_run_id != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2-cleanup-prod-museum
+          path: r2-cleanup/
+          retention-days: 30
+          if-no-files-found: warn
       - name: Clean old unreferenced R2 objects (islam-museum-search)
+        if: ${{ github.event_name != 'schedule' && !inputs.inventory_only && inputs.inventory_run_id == '' }}
         env:
           R2_BUCKET: islam-museum-search
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -62,3 +143,54 @@ jobs:
           RETENTION_DAYS: ${{ inputs.retention_days }}
           CONFIRM: ${{ inputs.confirm }}
         run: node scripts/r2-cleanup.mjs
+  release_cleanup:
+    needs: wait
+    if: ${{ github.event_name != 'schedule' && !inputs.inventory_only && inputs.cleanup_scope != '' && inputs.cleanup_scope != 'museum' }}
+    permissions:
+      contents: read
+      actions: read
+    concurrency:
+      group: ${{ inputs.cleanup_scope }}-deploy-production
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require a saved inventory
+        env:
+          INVENTORY_RUN: ${{ inputs.inventory_run_id }}
+        run: test -n "$INVENTORY_RUN"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install S3 SDK
+        run: python3 -m pip install boto3==1.45.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2-inventory-prod
+          path: prior-inventory
+          run-id: ${{ inputs.inventory_run_id }}
+          github-token: ${{ github.token }}
+      - name: Plan or apply old releases while holding this application's publish lock
+        env:
+          R2_BUCKET: islam-museum-search
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          CONFIRM: ${{ inputs.confirm }}
+          RETENTION_DAYS: ${{ inputs.retention_days }}
+          MAX_OBJECTS: ${{ inputs.max_objects || 0 }}
+          CLEANUP_SCOPE: ${{ inputs.cleanup_scope }}
+          R2_PINNED_RELEASES: ${{ inputs.pinned_releases }}
+        run: python3 scripts/r2_s3_cleanup.py --inventory prior-inventory --output r2-cleanup --scope "$CLEANUP_SCOPE" --retention-days "$RETENTION_DAYS" --max-objects "$MAX_OBJECTS"
+      - name: Save release candidates and confirmed deletion receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2-cleanup-prod-${{ inputs.cleanup_scope }}
+          path: r2-cleanup/
+          retention-days: 30
+          if-no-files-found: warn
