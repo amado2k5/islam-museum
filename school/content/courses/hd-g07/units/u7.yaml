@@ -89,7 +89,7 @@ investigation:
           evidence: independent
           prompt: "While Dana and her mother are at the door, they hear a shelf crash inside and Omar's small sister screaming. What matters most now?"
           options:
-            - { id: help, text: "Her mother calls to them to offer help, and calls emergency services if anyone is hurt.", correct: true, feedback: "Yes. A possible injury comes before the quarrel, and an adult takes the lead." }
+            - { id: help, text: "Her mother calls emergency services at once if someone may be badly hurt, and does what they say. Dana stays back and safe.", correct: true, feedback: "Yes. A possible injury comes before the quarrel, and an adult takes the lead." }
             - { id: finish, text: "Dana finishes her sorry first, so that the quarrel is settled before anything else.", feedback: "The apology can wait. Someone may be hurt now." }
             - { id: alone, text: "Dana runs inside on her own to find the child and lift the shelf off herself.", feedback: "She could be hurt too. The adult should act and call for help." }
           unsure: "Which could get worse if it waits?"
@@ -207,7 +207,7 @@ checks:
         show: "h:bukhari-6019"
         rationale: "Keeping to what Sahih al-Bukhari 6019 says, and keeping the lesson's application apart, from lesson 28."
         type: choice
-        prompt: "Which statement keeps to what this report says, without adding to it?"
+        prompt: "Which statement keeps to the description shown, without adding to it?"
         options:
           - { id: three, text: "A believer should be generous to the neighbour, honour the guest, and speak good or stay silent.", correct: true, feedback: "Yes. These are the three things it names." }
           - { id: alarm, text: "A believer should be generous to the neighbour, and call an adult when the neighbour is in danger.", feedback: "Calling an adult is this unit's application. The report does not mention it." }
@@ -242,4 +242,4 @@ checks:
         unsure: "Which answer is true, and which adds another untrue story?"
         hint: "Ask whether the answer copies what was done to her."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: compare what two reports about neighbours each say, without merging them
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: compare, term: compare, plain: "to look at two things together and notice what is alike and what is different" }
   - { id: merge, term: merge, plain: "to blend two things so that nobody can tell which part came from which" }
@@ -56,7 +56,7 @@ steps:
         ref: "h:muslim-2625"
         teach_heading: The second report
         teach: |
-          A report in Sahih Muslim (number 2625), narrated by Abu Dharr, gives this advice from Prophet Muhammad: when you make a broth, add water to it and give some of it to your neighbours, with kindness.
+          A report in Sahih Muslim (number 2625), narrated by Abu Dharr, gives this advice from Prophet Muhammad: when you make a broth, add water to it and give some of it to your neighbours, with kindness. It is in the parts of 2625 marked b and c.
       - type: gloss
         term: compare
       - type: gloss

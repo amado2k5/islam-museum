@@ -9,7 +9,7 @@ outcome:
   can: tell a trusted adult when a neighbour's need involves danger or is more than you can safely do
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: trusted, term: trusted adult, plain: "a grown-up who is safe to tell and can act, at home or outside it" }
   - { id: infer, term: inference, plain: "something you work out from what you noticed, but did not see for yourself" }
@@ -90,7 +90,7 @@ steps:
       - type: safety
         title: Danger now
         text: |
-          Tell a trusted adult straight away, and call the emergency number if the danger is happening now. Do not go in or step between people. If the adult you tell does not act, or is part of the problem, tell another: a teacher, a school counsellor or another adult outside the home.
+          Tell a trusted adult straight away. Smoke with an alarm, or someone who may be badly hurt, is a danger now: make sure emergency services are called at once. Stay away from the smoke. Do not go in or step between people. If the adult you tell does not act, or is part of the problem, tell another: a teacher, a school counsellor or another adult outside the home.
 
   - id: transfer
     title: Somewhere new

@@ -33,7 +33,7 @@ investigation:
           ref: "h:bukhari-6017"
           teach_heading: The report
           teach: |
-            A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even if it is only a sheep's trotter.
+            A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even if it is only a sheep's trotter.
         - type: story
           text: |
             Tariq's card reads: "6017. Abu Hurayrah. Give your neighbour fruit on Fridays. Is a very small gift still welcome today?"
@@ -66,7 +66,7 @@ investigation:
           id: clean-sheet
           prompt: "On paper, make a clean sheet for the report in Sahih al-Bukhari (number 6017): reference, narrator, main point and one open question."
           model: |
-            Reference: Sahih al-Bukhari, 6017. Narrator: Abu Hurayrah. Main point: Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even a sheep's trotter. Open question: What small gift would be welcome today?
+            Reference: Sahih al-Bukhari, 6017. Narrator: Abu Hurayrah. Main point: Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even a sheep's trotter. Open question: What small gift would be welcome today?
           criteria:
             - "The reference has both the collection and the number."
             - "The main point has no detail that the report does not name."
@@ -134,7 +134,7 @@ checks:
         type: choice
         prompt: "Which entry keeps to this report and labels the reader's idea?"
         options:
-          - { id: ok, text: "Report: do not think little of giving, even something very small. My example: a few figs.", correct: true, feedback: "Yes. The figs are clearly the reader's own." }
+          - { id: ok, text: "Report: do not think little of a gift, even a very small one. My example: a few figs.", correct: true, feedback: "Yes. The figs are clearly the reader's own." }
           - { id: figs, text: "Report: give a neighbour a few figs or some other very small thing. My example: on Monday.", feedback: "The report does not name figs. Only the day has been labelled." }
           - { id: big, text: "Report: a gift counts only when it is small and costs the giver very little. My example: figs.", feedback: "The report says not to think little of a small gift. It does not say larger gifts fail to count." }
         unsure: "Check the words after \"Report\" against the report shown."
@@ -227,7 +227,7 @@ checks:
         kind: apply
         rationale: "Transfer aimed at the unit's likely error, in a shared task."
         type: choice
-        prompt: "A group poster reads: \"Sahih Muslim 2625: share your toys with the children next door.\" What fix is best?"
+        prompt: "A group poster reads: \"Sahih Muslim 2625: share your toys with the children next door.\" The group wants its poster to teach the broth report accurately and keep toy sharing as its own idea. What fix is best?"
         options:
           - { id: fix, text: "State the broth advice under the reference, and label toy sharing as the group's example.", correct: true, feedback: "Yes. The report is restored and the group keeps its idea." }
           - { id: cut, text: "Remove the reference and keep the line, so that nothing false is said about the report.", feedback: "Then the reader loses the trail, and the report they meant to teach is gone." }
@@ -235,4 +235,4 @@ checks:
         unsure: "What does the report name, and what did the group supply?"
         hint: "Ask what belongs under the reference and what belongs under another heading."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

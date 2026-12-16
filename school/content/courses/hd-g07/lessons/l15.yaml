@@ -9,7 +9,7 @@ outcome:
   can: sort names into narrator and compiler and say what each one did
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: narrator, term: narrator, plain: "a person who passes a report on" }
   - { id: compiler, term: compiler, plain: "the scholar who gathered reports into a collection" }
@@ -63,7 +63,7 @@ steps:
           Muhammad ibn Ismail al-Bukhari, who died in 256 AH (870 CE), compiled the collection called Sahih al-Bukhari.
       - type: text
         text: |
-          Abu Shurayh is the *narrator* named for this report: it is passed on from him. Al-Bukhari is its *compiler*: he gathered it, with many others, into his collection. So "narrated by" points to someone who passed it on, and "collected by" points to the person who gathered it into a book. A compiler is not the first speaker of the report.
+          Abu Shurayh is the *narrator* named for this report: it is passed on from him. Al-Bukhari is its *compiler*: he gathered it, with many others, into his collection. So "narrated by" points to someone who passed it on, and "collected by" points to the person who gathered it into a book. A compiler is not the first speaker of the report. A compiler can also be one of the people who passed a report on; a short reference shows the two roles it needs: who it is narrated from and whose book it is in.
 
           Why does this matter to you? If you mix the jobs, a reader cannot tell who passed the report on and which book to open. When you meet a name, ask what that person did: did they pass the report on, or gather it into a collection? If a label does not tell you, do not guess. Check the reference.
       - type: example

@@ -1,7 +1,7 @@
 # The companion episode for Hadith 7: a script only; no audio exists.
 id: hd-g07.podcast
 episode: HD-G07-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "How did it reach us?"
 language: en
 target_minutes: 10
@@ -86,7 +86,7 @@ chapters:
       - who: guide
         text: "In a report numbered 113, Abu Hurayrah says that Abdullah ibn Amr used to write reports down, while he did not. Both ways are mentioned."
       - who: guide
-        text: "Each report comes with a chain: a list of who passed it to whom. A list of names shows who is said to have told whom. It does not by itself show that each person was reliable or that they met. Scholars study that."
+        text: "Many collections keep a chain with a report: a list of who passed it to whom. Some books shorten it or leave it out. A list of names shows who is said to have told whom. It does not by itself show that each person was reliable or that they met. Scholars study that."
       - who: learner
         text: "Which is safer, memory or writing?"
       - who: guide
@@ -168,7 +168,7 @@ chapters:
       - who: learner
         text: "Is there a right neighbour to start with?"
       - who: guide
-        text: "Aishah asked which of two neighbours to send a gift to, and was told: the one whose door is nearer. That is a report in Sahih al-Bukhari, number 6020. It helps you choose when you cannot do everything."
+        text: "Aishah asked which of two neighbours to send a gift to, and was told: the one whose door is nearer. That is a report in Sahih al-Bukhari, number 6020. It answers that one question about a gift; it is not a rule for emergencies."
       - who: learner
         text: "So start close, and start small."
   - id: hd-g07.podcast.c8
@@ -214,4 +214,4 @@ sources:
   - "q:4:36"
 disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

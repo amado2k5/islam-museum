@@ -9,7 +9,7 @@ outcome:
   can: plan the steps for checking an unsourced saying and say when to stop
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: trace, term: trace, plain: "follow something back to where it can be found" }
   - { id: source, term: source, plain: "the place a saying or fact comes from, such as a report in a collection" }
@@ -99,7 +99,7 @@ steps:
         branches:
           - id: match
             label: A collection and number, and the report says the same thing.
-            outcome: "Noor can share it with the collection, number and narrator, so others can check it too."
+            outcome: "If it is in al-Bukhari or Muslim, Noor can share it with the collection, number and narrator. From another collection, she first finds out what qualified scholars have said about its grading, and she does not present a weak or disputed report as reliably established."
           - id: other
             label: A collection and number, but the report says something else.
             outcome: "The reference does not support the words. Noor does not pass the saying on with that reference, and can tell the sender kindly."

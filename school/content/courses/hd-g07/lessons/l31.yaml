@@ -9,7 +9,7 @@ outcome:
   can: give a practical example of a report and label it apart from what the report says
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: practical, term: practical example, plain: "one real thing a person could do that shows an idea at work" }
   - { id: label, term: label, plain: "a short heading that tells a reader what kind of thing follows" }
@@ -49,7 +49,7 @@ steps:
         ref: "h:bukhari-6017"
         teach_heading: About small gifts
         teach: |
-          A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even if it is only a sheep's trotter.
+          A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even if it is only a sheep's trotter.
         applies: |
           The words were addressed to Muslim women. This lesson draws an idea for any reader, that a small gift can be worth giving, and marks that step as its own.
       - type: source
@@ -129,13 +129,13 @@ steps:
         retry:
           prompt: "Another one. Zara writes: \"Bukhari 6017 says to bake bread for the family next door.\" What is the best rewrite?"
           options:
-            - { id: split, text: "Report: do not think little of giving, even something very small. My example: bread.", correct: true, feedback: "Yes. The report's point stays, and the bread is marked as hers." }
+            - { id: split, text: "Report: do not think little of a gift, even a very small one. My example: bread.", correct: true, feedback: "Yes. The report's point stays, and the bread is marked as hers." }
             - { id: must, text: "Report: a gift of bread is better than a gift of a sheep's trotter to a neighbour.", feedback: "The report makes no such ranking and does not name bread." }
             - { id: plain, text: "Report: bake for neighbours, since baking is a very small thing anyone can give.", feedback: "Baking is still inside the report here, and the reason has been added too." }
 
 recall:
   - { id: hd-g07.u8.l31.r1, q: "Which two labels keep a report and your own example apart?", a: "\"The report says\" and \"My example\"." }
-  - { id: hd-g07.u8.l31.r2, q: "What does the report in Sahih al-Bukhari (number 6017) say about giving?", a: "Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even if it is only a sheep's trotter." }
+  - { id: hd-g07.u8.l31.r2, q: "What does the report in Sahih al-Bukhari (number 6017) say about giving?", a: "Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even if it is only a sheep's trotter." }
 
 paper:
   title: Without a screen

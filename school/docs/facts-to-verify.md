@@ -334,3 +334,14 @@ No person has checked any of these.
 - **The course's own applications** of each source to school life, labelled as such in the lessons.
 - **Safeguarding:** lessons 24 and 27 and the unit 2 cards on whom to ask.
 
+## Hadith 7 (`hd-g07`), 16 December 2026: for a scholar or teacher
+
+No person has checked any of these.
+
+- **Al-Bukhari 2463:** reading the Arabic word as timber, and no ruling given on whether allowing it is a duty.
+- **6016 and 6017:** how the course reads "does not believe" and the direction of the small gift.
+- **Collections (Unit 3):** dates, arrangement and the Six Books, taken from the museum's records.
+- **4:36, 60:8, 41:34, 24:27-28:** the applications to neighbours, and the line on enslavement citing 90:13.
+- **Definitions:** Companion, weak report, the chain of al-Bukhari 1.
+- **Safeguarding:** visits, gifts, food and emergencies in Units 6 and 7.
+

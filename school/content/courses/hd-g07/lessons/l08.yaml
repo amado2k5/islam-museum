@@ -9,7 +9,7 @@ outcome:
   can: separate what a list of names shows from what scholars must still study
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: sound, term: sound, plain: "judged by trained scholars to be reliably passed on" }
 sources: ["h:bukhari-1"]
@@ -48,7 +48,7 @@ steps:
         ref: "h:bukhari-1"
         teach_heading: One chain to look at
         teach: |
-          Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab, says that actions are judged by their intentions and that each person receives according to what they intended. The diagram shows the names in its chain.
+          Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab, says that what a deed is worth depends on its intention, and each person is judged by what they intended. The diagram shows the names in its chain.
         applies: |
           This lesson asks what names can show. It does not test this report, and it asks you to judge nothing about it.
       - type: figure

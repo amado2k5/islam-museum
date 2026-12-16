@@ -9,7 +9,7 @@ outcome:
   can: pick out the collection, number and narrator in a reference and say what each is for
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: reference, term: reference, plain: "the details that tell a reader where to find something" }
   - { id: collection, term: collection, plain: "a book, or set of books, in which a scholar gathered reports" }
@@ -63,7 +63,7 @@ steps:
         asset: hd-g07-u4-reference-tag
       - type: text
         text: |
-          The *collection* tells you which work to open. The *number* tells you which report in that work. The *narrator* named here tells you who the report is passed on from. What the report says is not part of the reference: it is what you find when you follow it.
+          The *collection* tells you which work to open. The *number* tells you which report in that work. Editions and websites can number reports differently, so if a number does not fit, check the narrator and the subject before deciding the reference is wrong. The *narrator* named here tells you who the report is passed on from. What the report says is not part of the reference: it is what you find when you follow it.
 
           Think of the three as directions. Without them, you may find a report that sounds alike and believe it is the same one. With them, you and a friend can open the same place and read the same words. A reference does not tell you that you have understood the report. It only helps you reach it, so that you can read with care.
       - type: example
@@ -125,7 +125,7 @@ steps:
           prompt: Why does that detail matter most here?
           options:
             - { id: pick, text: "It picks out one report among the many in the work she named.", correct: true, feedback: "Yes. Without it the reader has to search." }
-            - { id: trust, text: "It makes the poster look as if it has been carefully researched.", feedback: "How a poster looks is not the point. A reference is there so that someone can find the report." }
+            - { id: trust, text: "It names the narrator a second time, so the reader trusts it more.", feedback: "The number does not name a person. It points to one report inside a collection." }
             - { id: who, text: "It tells the reader which person first passed the report on.", feedback: "The narrator's name does that job. Ask what a number does." }
         unsure: "Read what she wrote. Which of collection, number and narrator is not there?"
         hint: "Check her words for each of the three parts."

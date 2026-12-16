@@ -43,7 +43,7 @@ investigation:
           items:
             - { id: uncle, text: His uncle on the left, category: kin, feedback: "He lives near and is family." }
             - { id: chen, text: Mrs Chen on the right, category: notkin, feedback: "She lives near and is not related." }
-            - { id: opposite, text: The family opposite whom he has not met, category: notkin, feedback: "They live near, and the story gives no family tie." }
+            - { id: opposite, text: The family opposite who are not related to him and whom he has not met, category: notkin, feedback: "They live near, and the story gives no family tie." }
             - { id: friend, text: His best friend across the city, category: other, feedback: "A friend, but nothing shows that this friend lives near." }
           hint: "Ask: near or not, and family or not?"
     - id: seen
@@ -250,4 +250,4 @@ checks:
         unsure: "Who is able to check safely?"
         hint: "Ask what Ali knows and who should be told."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

@@ -9,11 +9,11 @@ outcome:
   can: name the two kinds of neighbour the verse lists and apply them to a fictional street
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: kin, term: kin, plain: "your relatives, the people in your wider family" }
   - { id: wayfarer, term: wayfarer, plain: "a traveller who is on the road, away from home" }
-sources: ["q:4:36"]
+sources: ["q:4:36", "q:90:13"]
 
 steps:
   - id: open
@@ -51,7 +51,10 @@ steps:
         teach: |
           The verse tells people to serve Allah and join nothing with Him. It asks kindness to parents, near relatives, orphans, the needy, the neighbour who is kin, the neighbour who is not kin, the fellow-traveller, the wayfarer and people who were held as slaves at that time. It ends by saying that Allah does not love the proud and boastful.
         applies: |
-          This lesson looks closely at the neighbours. The part about people held as slaves, and the warning against pride, matter too, and a teacher can explain them. The verse gives no distance in steps or doors.
+          This lesson looks closely at the neighbours. The warning against pride matters too. The verse gives no distance in steps or doors. The English used here reads the two neighbours as kin and not kin; commentators have also explained them in other ways. The verse also asks kindness to people who were enslaved in that society. That is history, and it gives nobody a right to own or use another person; the Qur'an also speaks of freeing slaves (90:13).
+      - type: source
+        ref: "q:90:13"
+        teach: "In a list of good deeds, this verse names setting a slave free."
       - type: gloss
         term: kin
       - type: gloss

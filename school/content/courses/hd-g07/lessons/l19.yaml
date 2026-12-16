@@ -9,7 +9,7 @@ outcome:
   can: spot harm to a neighbour, including harm by noise, words and waste
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: harm, term: harm, plain: "hurt, damage or trouble done to someone" }
   - { id: infer, term: infer, plain: "to work something out from clues, without having seen it" }
@@ -51,7 +51,7 @@ steps:
         teach: |
           A report in Sahih al-Bukhari (number 6016), narrated by Abu Shurayh, says that Prophet Muhammad swore three times that a person does not truly believe. When asked who, he said it was one whose neighbour is not safe from their harm.
         applies: |
-          This is a strong warning about harm. It does not ask you to decide what is in anyone's heart. The report does not list kinds of harm, so noise, words and waste are this lesson's examples.
+          This is a very strong warning about harm. This course does not read it as a way to decide whether anyone, yourself included, is a Muslim, and it does not ask you to judge what is in a heart. The report does not list kinds of harm, so noise, words and waste are this lesson's examples.
       - type: gloss
         term: harm
       - type: gloss

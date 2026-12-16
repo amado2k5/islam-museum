@@ -9,7 +9,7 @@ outcome:
   can: spot an addition or a loss in a passed-on message and decide what to check before passing it on
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: addition, term: addition, plain: "something put into a message that was not in it before" }
   - { id: loss, term: loss, plain: "something that dropped out of a message" }
@@ -59,7 +59,7 @@ steps:
         teach: |
           This verse tells believers that if a wrongdoer brings news, they should verify it, so that they do not harm people without knowing and later regret what they did.
         applies: |
-          The verse speaks about news brought by a wrongdoer. This lesson borrows the habit of checking before acting. It does not call anyone who gives you a message a wrongdoer.
+          The verse speaks about news brought by a wrongdoer. This lesson borrows the habit of checking before acting. It does not call anyone who gives you a message a wrongdoer. The same care is sensible with news from someone you do not know; that is this lesson's step.
       - type: gloss
         term: addition
       - type: gloss

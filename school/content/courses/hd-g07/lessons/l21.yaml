@@ -9,7 +9,7 @@ outcome:
   can: choose a small, thoughtful act for a neighbour
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: trotter, term: trotter, plain: "the foot of a sheep, which can be cooked as food" }
   - { id: little, term: think little of, plain: "treat something as not worth much" }
@@ -50,9 +50,9 @@ steps:
         ref: "h:bukhari-6017"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even if it is only a sheep's trotter.
+          A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even if it is only a sheep's trotter.
         applies: |
-          The report speaks to Muslim women and names giving between neighbours. This lesson takes its point about small gifts and uses it for a pupil too. Choosing a gift that suits the person is the lesson's own advice.
+          The report speaks to Muslim women and names a gift between neighbours. Its words can be understood of offering a small gift and of receiving one. This lesson takes its point about small gifts and uses it for a pupil too. Choosing a gift that suits the person is the lesson's own advice.
       - type: gloss
         term: trotter
       - type: gloss
@@ -74,7 +74,7 @@ steps:
       - type: safety
         title: Before you give or visit
         text: |
-          Give nothing to a neighbour, and go to no one's home, unless a parent or carer knows. If anyone makes you feel unsafe, tell a trusted adult straight away, at home or outside it. If there is danger now, get emergency help.
+          Give nothing to a neighbour, and go to no one's home, unless a parent or carer agrees. Do not go into a home you do not know without a trusted adult with you; you may say no and leave at any time. If anyone makes you feel unsafe, tell a trusted adult straight away, at home or outside it. If there is danger now, get emergency help.
 
   - id: try
     title: Choose well
@@ -83,7 +83,7 @@ steps:
       - type: sort
         id: choose
         evidence: guided
-        prompt: "Mrs Amal next door has said that she cannot eat sugar and that she likes fresh herbs. A good act here is small, suits what she said and is agreed with a parent. Sort the ideas."
+        prompt: "Mrs Amal next door has said that she cannot eat sugar, that she likes fresh herbs and that her front gate is hard to open when she carries shopping. A good act here is small, suits what she said and is agreed with a parent. Sort the ideas."
         categories:
           - { id: fits, label: Fits all three }
           - { id: not, label: Misses something }
@@ -138,7 +138,7 @@ steps:
 
 recall:
   - { id: hd-g07.u6.l21.r1, q: "What does the report in Sahih al-Bukhari (number 6017) tell neighbours not to think little of?", a: "Giving to a neighbour, even if the gift is only a sheep's trotter." }
-  - { id: hd-g07.u6.l21.r2, q: "What three checks did the lesson use for a small act?", a: "It is small enough to do now, it suits the neighbour and a parent or carer knows." }
+  - { id: hd-g07.u6.l21.r2, q: "What three checks did the lesson use for a small act?", a: "It is small enough to do now, it suits the neighbour and a parent or carer agrees." }
 
 paper:
   title: Without a screen

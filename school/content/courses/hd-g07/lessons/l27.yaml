@@ -9,11 +9,11 @@ outcome:
   can: make yourself known and greet before entering a neighbour's home, and guard what is private there
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: announce, term: announce yourself, plain: "let the people inside know that you are there and who you are" }
   - { id: private, term: private, plain: "meant only for the people it belongs to, not to be looked at or passed on" }
-sources: ["q:24:27"]
+sources: ["q:24:27", "q:24:28"]
 
 steps:
   - id: open
@@ -44,7 +44,10 @@ steps:
         teach: |
           This verse tells believers not to enter houses other than their own without first announcing their presence and greeting the people there with peace. It says that this is better for them, so that they may be heedful.
         applies: |
-          In this lesson we also wait to be let in, and we do not look round or repeat what we see. Those steps are our application of respect for a home.
+          The next verse, 24:28, says not to enter if no one is there until permission is given, and to go away if asked to. So waiting to be let in comes from these verses. Not looking round and not repeating what you see are this lesson's application.
+      - type: source
+        ref: "q:24:28"
+        teach: "If you find no one in a house, do not go in until permission has been given. If you are told to go away again, go. That is purer for you."
       - type: gloss
         term: announce
       - type: gloss
@@ -85,7 +88,7 @@ steps:
     blocks:
       - type: text
         text: |
-          "We are close neighbours, so I can walk straight in." Closeness does not cancel the need to announce yourself. And go into another home only when your parent or carer knows where you are.
+          "We are close neighbours, so I can walk straight in." Closeness does not cancel the need to announce yourself. And go into another home only when your parent or carer has agreed to the visit, and not alone into a home you do not know. You may say no to an invitation, and you may leave at any time.
       - type: safety
         title: If something is wrong inside
         text: |

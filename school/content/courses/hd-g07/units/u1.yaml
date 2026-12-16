@@ -156,7 +156,7 @@ checks:
         show: "h:bukhari-67"
         rationale: "Reading Sahih al-Bukhari 67 for the reason it gives, from lesson 3."
         type: choice
-        prompt: "Which statement keeps to what this report says about the absent person?"
+        prompt: "Which statement keeps to the description shown about the absent person?"
         options:
           - { id: may, text: "Someone who was away may understand the words better than a hearer.", correct: true, feedback: "Yes. It keeps the may." }
           - { id: always, text: "Someone who was away will understand the words better than any hearer.", feedback: "The report says may, not will." }
@@ -224,7 +224,7 @@ checks:
         show: "h:bukhari-89"
         rationale: "Reading Sahih al-Bukhari 89 for what it says, from lesson 1."
         type: choice
-        prompt: "Which statement keeps to what this report says about the news?"
+        prompt: "Which statement keeps to the description shown about the news?"
         options:
           - { id: each, text: "Each neighbour brought the other the news of the day he went.", correct: true, feedback: "Yes. The news went both ways." }
           - { id: oneway, text: "Umar brought his neighbour the news and received none in return.", feedback: "The report says each brought the other the news." }
@@ -256,4 +256,4 @@ checks:
         unsure: "How do you know this news, and how sure can you be?"
         hint: "Ask where the words came from."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

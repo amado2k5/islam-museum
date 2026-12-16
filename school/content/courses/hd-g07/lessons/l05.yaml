@@ -9,7 +9,7 @@ outcome:
   can: ask a clear question when unsure of what was said
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: clear-question, term: clear question, plain: "a question that says exactly which part you are not sure about" }
 sources: ["h:bukhari-103"]
@@ -48,7 +48,7 @@ steps:
         ref: "h:bukhari-103"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 103), told about Aishah by Ibn Abi Mulaykah, says that whenever she heard something she did not understand, she asked again until she understood it. It gives a case: she did this about an account being examined. A teacher can explain that case.
+          A report in Sahih al-Bukhari (number 103), told about Aishah by Ibn Abi Mulaykah, says that whenever she heard something she did not understand, she asked again until she understood it. It gives a case: she asked about how people will be called to account before Allah on the Last Day, and how that fits a verse of the Qur'an. Prophet Muhammad explained the difference she was asking about.
         applies: |
           The report is about Aishah and what she heard. This lesson borrows her habit for everyday listening. It does not say that every question suits every moment.
       - type: gloss

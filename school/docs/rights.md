@@ -102,3 +102,10 @@ and others, weak by Zubayr Ali Zai); al-Nawawi's opening of the chapter on repen
 cited by number or name and described in the school's words; no translation is reproduced. The new verses of the
 Pickthall English were compared with the 1930 scan; one printed spelling (5:8) is recorded as a correction.
 13 drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.
+
+## Hadith 7 (`hd-g07`), 16 December 2026
+
+Same rules as above. Reports: al-Bukhari 1, 67, 87, 89, 103, 113, 2463, 6014 to 6017, 6019, 6020; Muslim 2625.
+Facts about the collections come from the museum's records, which cite reference works; the school read none of
+those works. No translation is reproduced. 16 drawings were written as SVG code by an AI system. No recording
+exists. This is not legal advice.

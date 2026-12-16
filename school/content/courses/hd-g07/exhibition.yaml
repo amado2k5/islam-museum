@@ -20,14 +20,14 @@ steps:
     text: "Read the two models and the checklist. Check your label against the source card. Rewrite one claim that says more, or less, than the report does. About 10 minutes."
 cards:
   sources:
-    - { id: src-urging, label: "Jibril and the neighbour", ref: "h:bukhari-6014", prompt: "What did Jibril keep urging, and what did Prophet Muhammad think might follow?" }
-    - { id: src-safe, label: "A neighbour who is safe", ref: "h:bukhari-6016", prompt: "Who does the report say does not truly believe?" }
-    - { id: src-gift, label: "No gift too small", ref: "h:bukhari-6017", prompt: "What does the report say about a small gift between neighbours?" }
-    - { id: src-door, label: "The nearest door", ref: "h:bukhari-6020", prompt: "Which neighbour was Aishah told to send a gift to?" }
-    - { id: src-broth, label: "More water in the broth", ref: "h:muslim-2625", prompt: "What should someone do when making a broth?" }
-    - { id: src-turns, label: "Taking turns to learn", ref: "h:bukhari-89", prompt: "How did the two neighbours share what they learned?" }
-    - { id: src-verse, label: "Neighbours near and far", ref: "q:4:36", prompt: "Which kinds of neighbour does the verse name?" }
-    - { id: src-better, label: "Answer with better", ref: "q:41:34", prompt: "What does the verse say to do in answer to an evil deed?" }
+    - { id: src-urging, label: "Jibril and the neighbour", ref: "h:bukhari-6014", prompt: "In short: Jibril kept urging good treatment of the neighbour, until Prophet Muhammad thought the neighbour would be made an heir. Retell it." }
+    - { id: src-safe, label: "A neighbour who is safe", ref: "h:bukhari-6016", prompt: "In short: swearing three times, Prophet Muhammad said one whose neighbour is not safe from their harm does not believe. Retell it." }
+    - { id: src-gift, label: "No gift too small", ref: "h:bukhari-6017", prompt: "In short: Muslim women were told that no neighbour should think little of a gift between neighbours, even a sheep's trotter." }
+    - { id: src-door, label: "The nearest door", ref: "h:bukhari-6020", prompt: "In short: Aishah asked which of two neighbours to send a gift to, and was told the one whose door was nearer to her." }
+    - { id: src-broth, label: "More water in the broth", ref: "h:muslim-2625", prompt: "In short (narrations b and c): when you make broth, add water and give some to your neighbours, with kindness." }
+    - { id: src-turns, label: "Taking turns to learn", ref: "h:bukhari-89", prompt: "In short: Umar and a neighbour took turns going to Prophet Muhammad, and each told the other the day's news." }
+    - { id: src-generous, label: "Neighbour, guest, speech", ref: "h:bukhari-6019", prompt: "In short (part): whoever believes should treat the neighbour generously, honour the guest, and speak good or stay silent." }
+    - { id: src-wall, label: "Wood in a wall", ref: "h:bukhari-2463", prompt: "In short: do not stop a neighbour from fixing a piece of wood, such as a timber, in your wall." }
   places:
     - { id: place-wall, label: "A shared wall", prompt: "A wall between two homes. What could each family need from it?", caution: "Do not decide what a law requires. Ask an adult." }
     - { id: place-pot, label: "A cooking pot", prompt: "A pot big enough for more than one home. What is it for?", caution: "The pot is only a thing. The teaching comes from the source." }
@@ -41,17 +41,17 @@ cards:
     - { id: case-post, label: "The poster", prompt: "A poster says \"Prophet Muhammad said neighbours must share every meal\" with no reference." }
 example:
   theme: "How does a teaching about neighbours reach us, and what does it ask?"
-  source: "Sahih al-Bukhari 6017, narrated by Abu Hurayrah, collected by al-Bukhari. Label: Muslim women are told that no neighbour should think little of giving to a neighbour, even something as small as a sheep's trotter."
+  source: "Sahih al-Bukhari 6017, narrated by Abu Hurayrah, collected by al-Bukhari. Label: Muslim women are told that no neighbour should think little of a gift between neighbours, even something as small as a sheep's trotter."
   place: "A cooking pot. Label: a pot for making food. It is only a thing; the teaching is in the report."
   case: "New next door. Label: with a parent, I could take a small plate of food and tell them when the bins are collected. This is my example, not the report's words."
   link: "The report praises a small gift. The pot could hold it. The case gives a chance to carry it out, with an adult."
 models:
   - level: clear
-    label: "Sahih al-Bukhari 6014, narrated by Aishah: Jibril kept urging good treatment of the neighbour. A shared wall touches two homes. With a parent, I would ask the new family if they need anything. My question: how can we make life easier next door?"
+    label: "Sahih al-Bukhari 6014, narrated by Aishah: Jibril kept urging good treatment of the neighbour until Prophet Muhammad thought the neighbour would be made an heir. A building notice board is where neighbours leave notes. With a parent, I would welcome the new family and tell them when the bins go out. My question: how can we make life easier next door?"
     comment: "Clear. The reference is given, the report is retold, and the example is the writer's. To make it strong, name the compiler and mark where the report stops."
   - level: strong
-    label: "Report: al-Bukhari collected it and Aishah narrated it (number 6014): Jibril kept urging good treatment of the neighbour until Prophet Muhammad thought the neighbour would be made an heir. Object: a shared wall, only a wall. Case: the report does not mention parcels; my example is to keep the parcel safe, tell a parent, and hand it over. My question: what makes a neighbour trust us? First I wrote \"the report says to keep parcels\". I removed it, because it does not."
-    comment: "Strong. It names compiler and narrator, keeps report and example apart and shows a revised claim."
+    label: "Al-Bukhari collected it and Aishah narrated it (6014): Jibril kept urging good treatment of the neighbour until Prophet Muhammad thought the neighbour would be made an heir. A notice board holds notes between neighbours. A parcel is at our door: the report does not mention parcels, so this is my example: keep it safe, tell a parent, hand it over, or leave a note on the board. Question: how does trust grow next door? First I wrote \"the report says keep parcels\". I removed it."
+    comment: "Strong. It names compiler and narrator, links report, object and case in one question, keeps report and example apart and shows a revised claim."
 rubric:
   - criterion: The attribution
     look: "My label gives no collection or narrator."
@@ -68,7 +68,7 @@ rubric:
   - criterion: The linking question
     look: "My labels sit side by side with nothing joining them."
     clear: "One question fits all three."
-    strong: "I revised one claim after comparing, and can say why."
+    strong: "My question truly links all three, and I can say how. I also revised one claim."
 paper: "Copy one card from each list by hand. Write three labels on a folded sheet, mark the report and your example, and write your question at the bottom."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

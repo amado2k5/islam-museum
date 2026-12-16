@@ -9,11 +9,11 @@ outcome:
   can: name the Six Books and give one fact about each
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: six, term: the Six Books, plain: "a name for six hadith collections: those of al-Bukhari and Muslim and four more" }
   - { id: grading, term: grading, plain: "saying how strong scholars judge a report to be" }
-  - { id: weak, term: weak report, plain: "a report graded as not strong enough to be counted as sound" }
+  - { id: weak, term: weak report, plain: "a report that does not meet the conditions of the accepted grades, such as sound or good" }
 sources: ["w:sahih-al-bukhari", "w:sahih-muslim", "w:sunan-abi-dawud", "w:jami-al-tirmidhi", "w:sunan-al-nasai", "w:sunan-ibn-majah"]
 
 steps:
@@ -48,15 +48,15 @@ steps:
     blocks:
       - type: text
         text: |
-          The *Six Books* are two Sahihs and four more collections.
+          The *Six Books* usually means two Sahihs and four more collections. Not every scholar has listed the same six: some counted Malik's al-Muwatta or Ahmad's al-Musnad instead of Ibn Majah's book. This course uses the common list.
 
           **Al-Bukhari** (194 to 256 AH, 810 to 870 CE): his Sahih is arranged by topics. **Muslim** (died 261 AH, 875 CE): his Sahih is arranged by chapters.
 
-          **Abu Dawud** (died 275 AH, 889 CE): his book, the *Sunan*, adds notes on the value of its reports. **Al-Tirmidhi** (died 279 AH, 892 CE): he explains his grading terms.
+          **Abu Dawud** (died 275 AH, 889 CE): his book, the *Sunan*, sometimes adds notes on the value of its reports. **Al-Tirmidhi** (died 279 AH, 892 CE): he explains his grading terms.
 
-          **Al-Nasai** died in 303 AH (915 CE). **Ibn Majah** died in 273 AH (887 CE). Some criticise his book for including weak reports.
+          **Al-Nasai** (died 303 AH, 915 CE): his Sunan is divided into chapters and sections. **Ibn Majah** died in 273 AH (887 CE). Some criticise his book for weak reports.
 
-          Each name comes with a different kind of fact. One tells how a book is arranged, one what it adds, one when the compiler died. A fact about a whole book does not tell you the strength of one report in it.
+          A fact about a whole book does not tell you the strength of one report in it.
       - type: gloss
         term: six
       - type: gloss
@@ -74,7 +74,7 @@ steps:
       - type: more
         title: Abu Dawud
         source: "w:sunan-abi-dawud"
-        text: "Abu Dawud's Sunan adds notes on the value of its reports."
+        text: "Abu Dawud's Sunan sometimes adds notes on the value of its reports."
       - type: more
         title: Al-Tirmidhi
         source: "w:jami-al-tirmidhi"
@@ -111,7 +111,7 @@ steps:
           - { id: nasai, label: Al-Nasai }
           - { id: majah, label: Ibn Majah }
         items:
-          - { id: notes, text: His Sunan adds notes on the value of its reports., category: dawud, feedback: "This is Abu Dawud's Sunan." }
+          - { id: notes, text: His Sunan sometimes adds notes on the value of its reports., category: dawud, feedback: "This is Abu Dawud's Sunan." }
           - { id: terms, text: He explains his grading terms., category: tirmidhi, feedback: "This is al-Tirmidhi." }
           - { id: year, text: He died in 303 AH., category: nasai, feedback: "This is al-Nasai." }
           - { id: weak, text: Some criticise his book for including weak reports., category: majah, feedback: "This is Ibn Majah." }

@@ -9,11 +9,11 @@ outcome:
   can: be kind and fair to a neighbour who believes differently, and stay clear about your own belief
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: just, term: deal justly, plain: "give a person what is fair and do them no wrong, whether or not you agree with them" }
   - { id: belief, term: belief, plain: "what a person holds to be true about God and life" }
-sources: ["q:60:8", "q:4:36"]
+sources: ["q:60:8", "q:4:36", "q:5:8"]
 
 steps:
   - id: open
@@ -44,12 +44,15 @@ steps:
         teach: |
           This verse says that Allah does not forbid you to show kindness to, and deal justly with, those who did not fight you because of religion and did not drive you out of your homes. It ends by saying that Allah loves those who deal justly.
         applies: |
-          Mr Danso has done neither of those things. So in this lesson's story, the verse leaves the way open to kindness and fairness towards him.
+          Mr Danso has done neither of those things. So in this lesson's story, the verse leaves the way open to kindness and fairness towards him. This does not mean that unfairness to others is allowed: another verse, 5:8, asks for justice even where there is hatred.
       - type: source
         ref: "q:4:36"
         teach_heading: Neighbours in a list of kindness
         teach: |
           This verse says to serve Allah and join no partner with Him. It asks kindness to parents, relatives, orphans, the needy, the neighbour who is kin and the neighbour who is not, the companion on a journey, the traveller, and those who were held as slaves at that time. It warns against pride and boasting. A teacher can explain these parts.
+      - type: source
+        ref: "q:5:8"
+        teach: "Believers are to be fair witnesses for Allah, and not to let hatred of any people lead them away from justice."
       - type: gloss
         term: just
       - type: gloss
@@ -89,7 +92,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Someone may think, "To be kind, I must hide what I believe, or join in everything." Kindness does not ask you to say what you do not believe. If you are unsure whether to join a neighbour's celebration or meal, ask a parent or a teacher you trust. You can stay friendly while you ask.
+          Someone may think, "To be kind, I must hide what I believe, or join in everything." Kindness does not ask you to say what you do not believe. If you are unsure whether to join a neighbour's celebration or meal, ask a parent or a teacher you trust. You can stay friendly while you ask. You may also say no, politely, to a gift, an invitation or a question, and you need not explain your beliefs or your home to anyone.
 
   - id: transfer
     title: Somewhere new

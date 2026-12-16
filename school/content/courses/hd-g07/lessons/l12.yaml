@@ -9,7 +9,7 @@ outcome:
   can: say how al-Muwatta, al-Musnad and Riyad al-Salihin differ
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: law, term: law, plain: "here, teaching about what to do and how to do it" }
   - { id: earlier, term: drawing on earlier collections, plain: "taking reports from books that other compilers made before" }
@@ -51,7 +51,7 @@ steps:
 
           **Al-Musnad** is by Ahmad ibn Hanbal, who died in 241 AH (855 CE). It is arranged by the name of the first narrator, the one who passed a report on from Prophet Muhammad. It is not arranged by topic. His son Abdullah gathered and arranged much of it.
 
-          **Riyad al-Salihin** is by al-Nawawi, who died in 676 AH (1277 CE). It is arranged by topic and draws on earlier collections.
+          **Riyad al-Salihin** is by al-Nawawi, who died in 676 AH (1277 CE). It is arranged by topic and draws on earlier collections: it gives chosen reports without their full chains, which the earlier books keep.
 
           So these three differ in what kind of book they are. One is early and holds law with reports. One is searched by narrator. One was made much later, from books that already existed, and is searched by topic.
       - type: text

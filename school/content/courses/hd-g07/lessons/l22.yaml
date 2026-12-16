@@ -9,7 +9,7 @@ outcome:
   can: stretch a meal or another resource so that a neighbour can have some
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: broth, term: broth, plain: "a thin soup, made by cooking food in water" }
   - { id: stretch, term: stretch, plain: "make something go further, so that more people can use it" }
@@ -51,7 +51,7 @@ steps:
         teach: |
           A report in Sahih Muslim (number 2625), narrated by Abu Dharr, says that when you make a broth, you should add water to it and give some of it to your neighbours, with kindness.
         applies: |
-          The report speaks about broth. Using the same idea for other things, such as time or tools, is this lesson's own example and not part of the report.
+          Online, the number 2625 has parts; the broth is in the parts marked b and c. The report speaks about broth. Using the same idea for other things, such as time or tools, is this lesson's own example and not part of the report.
       - type: gloss
         term: broth
       - type: gloss
@@ -71,7 +71,7 @@ steps:
       - type: safety
         title: Food and visits
         text: |
-          An adult cooks, carries hot food and decides what is safe to give, after asking what the neighbour cannot eat. Give nothing and visit no home unless a parent or carer knows.
+          An adult cooks, carries hot food and decides what is safe to give, after asking what the neighbour cannot eat, including allergies; if unsure, no food is offered. Give nothing and visit no home unless a parent or carer agrees.
 
   - id: try
     title: Make it go further
@@ -83,7 +83,7 @@ steps:
         prompt: "Samira's grandfather agrees to share. Choose what the family does next and see where it leads."
         branches:
           - id: water
-            label: Add some water, warm the pot through and set a bowl aside for next door.
+            label: Ask next door first what they cannot eat; then add water, warm the pot through and set a bowl aside for them.
             outcome: "There is now more to go round. This follows the report's two steps: add water, then give some to neighbours."
           - id: ask
             label: First ask next door, politely, whether they would like some and what they cannot eat.

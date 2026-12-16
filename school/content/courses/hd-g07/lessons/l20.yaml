@@ -9,7 +9,7 @@ outcome:
   can: give a practical example of generosity to a neighbour and keep it apart from the report
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
 terms:
   - { id: generous, term: generous, plain: "ready to give time, help or things freely" }
   - { id: guest, term: guest, plain: "a person who is visiting and being welcomed" }
@@ -60,7 +60,7 @@ steps:
         asset: hd-g07-u5-report-and-example
       - type: text
         text: |
-          The report names three things: the neighbour, the guest and speech. This lesson looks mostly at the neighbour. The other two are part of the same report.
+          The part we study names three things: the neighbour, the guest and speech; the full report says more about hosting a guest. This lesson looks mostly at the neighbour. The other two are part of the same report.
 
           A good example fits a real need. Notice what you can observe. Ask before you act. Check that it is safe and that you are allowed. Speaking kindly, or not telling others about someone's difficulty, can go with the help. If someone may be in danger, tell a trusted adult straight away.
       - type: example
