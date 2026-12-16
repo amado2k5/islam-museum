@@ -1,0 +1,139 @@
+id: is-g12.u2.l7
+unit: is-g12.u2
+number: 7
+slug: check-the-helper
+title: Check the helper
+question: What may an AI assistant do for you, and what must stay yours?
+outcome:
+  id: is-g12.u2.o3
+  can: check an assistant's claim against its source and write a short line saying how it was used
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: assistant, term: AI assistant, plain: "a computer program that writes answers in ordinary language when asked" }
+  - { id: verify, term: verify, plain: "to check that something is so before relying on it" }
+  - { id: disclosure, term: disclosure line, plain: "a short honest note of what help you used and what you did yourself" }
+sources: ["q:49:6", "q:17:36"]
+
+steps:
+  - id: open
+    title: A very smooth answer
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tariq asks an AI assistant about checking news. It answers in clean sentences and says verse 49:6 tells people never to listen to any report from someone they do not know. Tariq likes it and nearly pastes it into his essay.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should decide whether he uses that claim?
+        options:
+          - id: source
+            text: What the verse itself says when he reads it.
+            correct: true
+            feedback: "Yes. The source settles what the source says, however the answer sounds."
+          - id: smooth
+            text: How clear and confident the assistant's wording is.
+            feedback: "Fluent writing can be wrong. Confidence is not evidence."
+          - id: again
+            text: Whether the assistant repeats it when he asks again.
+            feedback: "Repeating a claim does not check it. Both answers come from the same place."
+        unsure: "Where could he look that does not depend on the assistant?"
+        hint: "Ask what the claim is about, and go there."
+
+  - id: read
+    title: Verify before you rely
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells believers that if a wrongdoer (the translation says "evil-liver", an old word for someone who does serious wrong) brings them news, they should check it, so that they do not harm people out of ignorance and regret it later.
+        applies: |
+          The verse tells believers to verify that news, not to refuse all reports. It does not speak of computer programs, and a program is not a wrongdoer. Checking an assistant's claims is this lesson's own step.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          This verse says not to follow what you have no knowledge of, and that hearing, sight and heart will each be asked about.
+      - type: gloss
+        term: assistant
+      - type: gloss
+        term: verify
+      - type: gloss
+        term: disclosure
+      - type: figure
+        asset: is-g12-u2-check-the-answer
+      - type: text
+        text: |
+          Follow the rules of whoever set the work first: some tasks allow no assistant at all. Where it is allowed, it may help you find questions, explain a hard word or point out unclear sentences. The judgement, the checking and the claims must stay yours. Never cite a source you have not opened.
+
+          To check a claim, find what it is about. A verse or report: open it. A fact: find a source you can name. If you cannot check it, leave it out.
+      - type: example
+        title: A worked example
+        setup: "Ines uses an assistant to find weak sentences in her paragraph."
+        moves:
+          - { label: Check, text: "She reads each suggestion against her notes and rejects one that changes her meaning." }
+          - { label: Disclose, text: "\"An AI assistant suggested clearer wording in one paragraph; I checked and chose the changes.\"" }
+
+  - id: try
+    title: Check an answer
+    minutes: 4
+    blocks:
+      - type: choice
+        id: check-claim
+        evidence: guided
+        prompt: "Tariq now reads 49:6. Which correction of the assistant's sentence is right?"
+        options:
+          - { id: verify, text: "The verse tells believers to check news brought by a wrongdoer.", correct: true, feedback: "Yes. It keeps who brings the news and what is asked: check it." }
+          - { id: ignore, text: "The verse tells believers to ignore news brought by a wrongdoer.", feedback: "It says to verify it, which is not to ignore it." }
+          - { id: all, text: "The verse tells believers to check news only when harm has come.", feedback: "The checking is meant to come first, so that harm is avoided." }
+        unsure: "What action does the verse ask for, and about whose news?"
+        hint: "Compare the action word in each with the verse."
+
+  - id: repair
+    title: Protect yourself and others
+    minutes: 2
+    blocks:
+      - type: safety
+        title: What not to type
+        text: |
+          Do not give an assistant names, addresses, health or family details, or anyone else's private words. It is not a trusted adult or a qualified scholar. If something is urgent or you feel unsafe, speak to a person.
+
+  - id: transfer
+    title: A new case
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An assistant gives Noor a book title and page for a claim in her project. She cannot find the book anywhere. What should she do?"
+        options:
+          - { id: drop, text: "Drop the reference; keep the claim only if another source shows it.", correct: true, feedback: "Yes. A reference she cannot open supports nothing." }
+          - { id: keep, text: "Keep the reference, adding that an assistant was the one that supplied it.", feedback: "Saying where it came from does not make the book or page checked." }
+          - { id: ask, text: "Ask the assistant to confirm the page and keep it if the answer is the same.", feedback: "The same tool saying it twice is not a check." }
+        reason:
+          prompt: Why does disclosure not fix an unchecked reference?
+          options:
+            - { id: two, text: "Naming your help and checking a claim are separate duties.", correct: true, feedback: "Yes. You owe both: honesty about help, and a source you have opened." }
+            - { id: hide, text: "Disclosure lines are only needed when an assistant wrote whole pages.", feedback: "Say what you used even for small help, and follow the task's rules." }
+            - { id: blame, text: "A disclosure line moves responsibility for errors onto the assistant.", feedback: "The work is yours, and so are its claims." }
+        unsure: "Has anyone actually seen the page that is cited?"
+        hint: "Separate two questions: who helped, and is it so?"
+        retry:
+          prompt: "Another one. The task says no assistant may be used. Pedro wants one to reword a paragraph. What fits?"
+          options:
+            - { id: not, text: "Do not use it; reword the paragraph himself.", correct: true, feedback: "Yes. The rule of the task comes first." }
+            - { id: note, text: "Use it, and write an honest disclosure line.", feedback: "Being open about breaking a rule does not make it allowed." }
+            - { id: small, text: "Use it for a few lines, as that hardly counts.", feedback: "The rule says none. A few lines is still use." }
+
+recall:
+  - { id: is-g12.u2.l7.r1, q: "What does verse 49:6 tell believers to do with news brought by a wrongdoer?", a: "Verify it, so that they do not harm people in ignorance and later regret it." }
+  - { id: is-g12.u2.l7.r2, q: "What two things do you owe when an assistant has helped?", a: "An honest line about the help, and your own check of every claim against a source you opened." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three made-up claims that an assistant might give. For each, write where you would check it. Then write a one-sentence disclosure for a made-up piece of work where the help was allowed.

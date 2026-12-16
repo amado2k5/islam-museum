@@ -1,0 +1,170 @@
+id: hd-g08.u5.l20
+unit: hd-g08.u5
+number: 20
+slug: how-far-does-it-reach
+title: How far does it reach?
+question: How far does a setting reach?
+outcome:
+  id: hd-g08.u5.o4
+  can: apply the words to a new case, mark that step as your own, and say what the words do not permit
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: apply, term: apply, plain: "to use a teaching in a new case that the report does not mention" }
+  - { id: own-step, term: own step, plain: "the part of an answer that comes from your reasoning, not from the report" }
+sources: ["h:muslim-1732"]
+
+steps:
+  - id: open
+    title: A new member
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new member joins the school's gardening group. The pupil asked to show her round has read a report about ease and good news. A friend says, "That was for people sent on a task long ago. It has nothing to do with us."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think about the friend's remark?
+        options:
+          - id: careful
+            text: The setting is worth knowing, and one may still apply the words with care.
+            correct: true
+            feedback: "Yes. The setting says when the words were said. Using them elsewhere is a step you take and should own."
+          - id: closed
+            text: A setting means the words belong to that occasion and to no other one.
+            feedback: "A report can tell when words were said without saying they were only for then."
+          - id: ignore
+            text: A setting makes no difference, so it can be left out of any account.
+            feedback: "It is part of what the report says. Leaving it out gives a thinner account."
+        unsure: "Does telling when something was said also say where it may not be used?"
+        hint: "Ask whether \"said on this occasion\" and \"only for this occasion\" are the same sentence."
+
+  - id: read
+    title: Read and reason
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-1732"
+        teach_heading: What the report says
+        teach: |
+          Sahih Muslim 1732, narrated by Abu Musa: when Prophet Muhammad sent one of his Companions on a task, he would say to give good news and not drive people away, and to make things easy and not make them hard.
+        applies: |
+          The report does not mention gardening groups or new members. Using its words there is our own step.
+      - type: gloss
+        term: apply
+      - type: gloss
+        term: own-step
+      - type: text
+        text: |
+          When you *apply* a report, say three things: what it says, the setting it gives, and your own step.
+
+          The words do not list their limits. But "do not drive people away" is about how others are treated. Neither half says that a duty may be dropped. So "make things easy" is not the same as "do whatever I like". Nor do these reports remove any allowance the religion itself gives, or shrink to good manners alone. This is the course's reading; ask a teacher about your own duties.
+      - type: example
+        title: A worked example
+        setup: "The pupil wants to use the report while showing the new member round."
+        moves:
+          - { label: The report, text: "It speaks of good news, ease, and not driving people away." }
+          - { label: The setting, text: "A Companion was being sent on a task." }
+          - { label: My own step, text: "I will show her one job at a time and tell her she is welcome to ask again." }
+
+  - id: try
+    title: Choose what helps
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: hd-g08-u5-three-parts
+      - type: case
+        id: directions
+        evidence: guided
+        prompt: The new member looks lost among the tools. The group's rule is that tools are cleaned before going home. What do you do?
+        note: You can open every choice and change your mind.
+        branches:
+          - id: show
+            label: Show her how to clean one tool, then let her try
+            outcome: "She has a clear start and knows the rule. You have made it easier without removing it. That is your own way of applying the words."
+          - id: excuse
+            label: Tell her the rule does not matter, to make things easy
+            outcome: "It feels easy today. Tomorrow others may have to clean her tools, and she may be told off for a rule you waved away. Nothing in the report gives that permission."
+          - id: list
+            label: Read her every rule at once before she touches anything
+            outcome: "Everything you say may be correct, yet a newcomer can feel pushed away. Try giving the next step first."
+          - id: unsure
+            label: I am unsure
+            outcome: "Ask two questions: would this help her do what is asked, and would it make her want to stay?"
+
+  - id: repair
+    title: Repair a misuse
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A pupil says, "The report says make things easy, so I can skip my turn on the rota." This takes four or five words and turns them into a permission for oneself. It drops the other half and the setting, and it passes the work to someone else.
+      - type: choice
+        id: rota
+        evidence: guided
+        prompt: Which reply corrects this without judging the pupil?
+        options:
+          - id: help
+            text: "\"It doesn't say to drop your turn. Shall we find a way that makes it easier?\""
+            correct: true
+            feedback: "Yes. It corrects the claim, offers help and says nothing about what kind of person they are."
+          - id: blame
+            text: "\"You are just using a report as an excuse because you are lazy.\""
+            feedback: "You cannot see why they said it. This judges the person and may drive them away."
+          - id: agree
+            text: "\"Fine, ease matters most, so skip any job that feels hard to you.\""
+            feedback: "This stretches the words into something the report does not say."
+        unsure: "Which reply talks about the claim, and which talks about the person?"
+        hint: "Imagine hearing each reply yourself. Which one leaves you able to carry on?"
+      - type: safety
+        title: If someone is being pushed out
+        text: |
+          If a newcomer is being mocked, shut out or hurt, do not only try kinder words. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
+
+  - id: somewhere-new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a reading club, a younger pupil arrives for the first time and has not finished the chapter. Members are meant to read it before they meet.
+      - type: choice
+        id: reading
+        evidence: independent
+        prompt: Which answer uses the report and marks the reader's own step?
+        options:
+          - id: marked
+            text: "\"The report says to make things easy. My idea here: give him a short summary and help him catch up.\""
+            correct: true
+            feedback: "Yes. The report's words and the speaker's plan are kept apart, and the reading is still expected."
+          - id: claimed
+            text: "\"The report says new members should be given a summary of the chapter before each meeting.\""
+            feedback: "This puts a plan of one's own into the report. The report mentions no chapters or summaries."
+          - id: waived
+            text: "\"My idea is that reading is never needed here, because the report says to make things easy.\""
+            feedback: "It marks an idea as its own, but the idea removes a duty, and the report gives no permission for that."
+        reason:
+          prompt: Why does it help to say "my idea here"?
+          options:
+            - { id: separate, text: "A listener can tell the report's words from your reasoning.", correct: true, feedback: "Yes. They can check the first and question the second." }
+            - { id: safe, text: "It means that nobody is allowed to disagree with the plan.", feedback: "It does the reverse: it shows which part others may question." }
+            - { id: weak, text: "It shows that the report itself is uncertain and can be ignored.", feedback: "The phrase is about your plan, not about the report." }
+        unsure: "Which answer lets you tell where the report stops?"
+        hint: "Look for the place where each speaker moves from the report to a plan."
+        retry:
+          prompt: "Another one. A new player at a board games club does not know the rules, and players take turns to pack away. Which answer is fair?"
+          options:
+            - { id: fair, text: "\"Ease is in the report. My step: teach one rule at a time, and pack away together.\"", correct: true, feedback: "Yes. It names the report's idea, marks the plan and keeps the shared job." }
+            - { id: stretch, text: "\"The report says new players never have to pack away until they feel ready.\"", feedback: "The report says nothing of the kind. A permission has been added to it." }
+            - { id: push, text: "\"Rules are rules, so learn them all tonight or wait until you have.\"", feedback: "This keeps the rules but may drive the newcomer away, which the report warns against." }
+
+recall:
+  - { id: hd-g08.u5.l20.r1, q: "What three things do you say when you apply a report to a new case?", a: "What the report says, the setting it gives, and your own step." }
+  - { id: hd-g08.u5.l20.r2, q: "Does \"make things easy\" in this report let you drop a duty?", a: "Nothing in the report says so. In this course's reading it is not permission to do whatever you like. Nor does it remove any allowance the religion itself gives, or shrink to manners alone." }
+
+paper:
+  title: Without a screen
+  text: |
+    Pick a made-up newcomer to a made-up club. Fold a page in three and head the parts "The report", "The setting" and "My own step". The report (Sahih Muslim 1732, Abu Musa) speaks of good news, not driving people away, ease and not making things hard; he would say it when sending a Companion on a task. Write one kind step that keeps the club's rules.

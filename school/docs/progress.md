@@ -100,7 +100,9 @@ Order: `is-g08`, `hd-g08`, `ih-g08`, `qr-g08`, `ar-g08`, one branch and pull req
 for the Grade 6 session's mechanisms on `main`.
 
 - Islamic Studies 8 (`is-g08`): **released in the repository** on its AI review; `reviews/is-g08/`,
-  `docs/evidence/2026-12-16/checks-is-g08.md`. Next: Hadith (`hd-g08`).
+  `docs/evidence/2026-12-16/checks-is-g08.md`. Merged as amado2k5/islam-museum#11674.
+- Hadith 8 (`hd-g08`): **released in the repository** on its AI review; `reviews/hd-g08/`,
+  `docs/evidence/2026-12-16/checks-hd-g08.md`. Next: Islamic History (`ih-g08`).
 
 
 ## Next action
@@ -136,3 +138,16 @@ Order: `is-g11`, `hd-g11`, `ih-g11`, `qr-g11`, `ar-g11`, one branch and pull req
 
 - Islamic Studies 11 (`is-g11`): **released in the repository** on its AI review; `reviews/is-g11/`,
   `docs/evidence/2026-12-16/checks-is-g11.md`. Next: Hadith (`hd-g11`).
+
+## Grade 12 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull request each.
+
+- Baseline on `f1143bf61ef`: checker no errors, 0 warnings (2 courses); snapshot 121 verses; types clean; unit tests
+  204 of 204; release build 256 pages, 294 files.
+- Readiness map: `docs/syllabus/g12-readiness.md`.
+- Grade 12: `is-g12` **released in the repository** on its AI review; `reviews/is-g12/`,
+  `docs/evidence/2026-12-16/checks-is-g12.md`. Next: `hd-g12` (syllabus drafted).
+
+- Grade 11, 16 December 2026: Hadith 11 (`hd-g11`) **released in the repository** on its AI review; `reviews/hd-g11/`,
+  `docs/evidence/2026-12-16/checks-hd-g11.md`. Next: Islamic History (`ih-g11`).

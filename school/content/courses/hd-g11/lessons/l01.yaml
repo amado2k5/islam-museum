@@ -1,0 +1,214 @@
+id: hd-g11.u1.l1
+unit: hd-g11.u1
+number: 1
+slug: three-voices-on-one-page
+title: Three voices on one page
+question: What is a commentary for?
+outcome:
+  id: hd-g11.u1.o1
+  can: separate a report's words, a commentator's explanation and a reader's own idea
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+- id: report
+  term: report
+  plain: an account of what was said or done, passed on by named people
+- id: commentary
+  term: commentary
+  plain: a scholar's written explanation of a book or text
+- id: commentator
+  term: commentator
+  plain: the scholar who writes a commentary
+sources:
+- h:bukhari-2662
+- h:muslim-3000
+- w:al-minhaj-nawawi
+steps:
+- id: open
+  title: A note with three voices
+  minutes: 3
+  blocks:
+  - type: story
+    text: In the fictional town of Fernleigh, a student named Rafiq is writing notes on praise. One line says, "The report says praise is fine if it makes someone do good." He heard that idea while someone was talking about a commentary. He is not sure whose idea it is.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is most likely wrong with Rafiq's line?
+    options:
+    - id: mix
+      text: It may give a commentator's explanation as if the report itself said it.
+      correct: true
+      feedback: Yes. Keep this worry in mind. Then look at what the report says and what a commentator adds.
+    - id: short
+      text: It is too short to be true, because reports are always long.
+      feedback: Length does not decide whether something is true. Reports can be very short. Look at who is speaking in the line.
+    - id: new
+      text: It mentions a commentary, and commentaries cannot be trusted at all.
+      feedback: A commentary can be a great help. The question is whether its words are being labelled as its own.
+    unsure: Ask who said the idea about doing good. Was it the report or someone explaining it?
+    hint: Look for the first three words of Rafiq's line. Who is being given the idea?
+- id: read
+  title: The report and the explanation
+  minutes: 7
+  blocks:
+  - type: source
+    ref: h:bukhari-2662
+    teach_heading: What the report says
+    teach: A report in Sahih al-Bukhari (number 2662), narrated by Abu Bakrah, says that a man praised another before Prophet Muhammad. Prophet Muhammad said several times that the speaker had cut his companion's neck. He said that whoever must praise should say he thinks the person is so, if he knows that of him, leaving the final judgement to Allah.
+    applies: These are the report's points. Nothing here says when praise is fine or when it helps someone.
+  - type: more
+    title: A matching report and its commentator
+    text: Sahih Muslim (number 3000) also has a report of this from Abu Bakrah. Al-Nawawi wrote a commentary on Sahih Muslim called al-Minhaj. In volume 18, page 126, he says the warning about praise concerns exaggeration, or a risk of conceit or similar harm, and that without these praise can even be recommended if it encourages good.
+    source: h:muslim-3000
+  - type: more
+    title: Where the explanation comes from
+    text: The explanation above is al-Nawawi's, restated in the school's words. It is not a translation of his text.
+    source: w:al-minhaj-nawawi
+  - type: gloss
+    term: report
+  - type: gloss
+    term: commentary
+  - type: gloss
+    term: commentator
+  - type: text
+    text: |-
+      A commentary helps a reader understand. It can say what a warning is about, and when it may not apply. It does not change the words of the report.
+
+      So there are three voices. The report tells what was said. The commentator, here al-Nawawi, explains. The reader adds ideas of their own. A careful reader labels each one.
+
+      The labels matter because readers treat the three differently. You check a report by asking what it says. You check an explanation by asking who gave it and where. You weigh your own idea by asking what reasons you have. When the voices are mixed, nobody can tell which question to ask.
+  - type: example
+    title: A worked example
+    setup: 'A line in a notebook reads: "Praise is allowed if it encourages good."'
+    moves:
+    - label: Is it in the report?
+      text: No. The report warns about praise and advises a careful wording.
+    - label: Whose is it?
+      text: 'It is al-Nawawi''s explanation: without exaggeration or a risk of conceit, praise can even be recommended if it encourages good.'
+    - label: A fair line
+      text: Al-Nawawi explains that, without exaggeration or a risk of conceit, praise can even be recommended if it encourages good.
+- id: try
+  title: Sort the voices
+  minutes: 4
+  blocks:
+  - type: figure
+    asset: hd-g11-u1-three-voices
+  - type: sort
+    id: voices
+    evidence: guided
+    prompt: Whose voice is each sentence?
+    categories:
+    - id: report
+      label: The report
+    - id: comm
+      label: The commentator
+    - id: reader
+      label: The reader
+    items:
+    - id: a
+      text: Whoever must praise should say he thinks the person is so.
+      category: report
+      feedback: The report gives this advice.
+    - id: b
+      text: The warning concerns exaggeration or a risk of conceit.
+      category: comm
+      feedback: This is al-Nawawi's explanation.
+    - id: c
+      text: I think this matters for how I speak to my classmates.
+      category: reader
+      feedback: '"I think" marks the reader''s own idea. It may be useful, but it is not the report.'
+    - id: d
+      text: Prophet Muhammad said the speaker had cut his companion's neck.
+      category: report
+      feedback: This is what the report says.
+    - id: e
+      text: So nobody should ever say a kind word to anyone.
+      category: reader
+      feedback: This is a reader's conclusion. Neither the report nor the commentator says it.
+    hint: 'Ask of each sentence: is it told in the report, explained by the scholar, or added by someone reading?'
+- id: repair
+  title: Repair Rafiq's line
+  minutes: 3
+  blocks:
+  - type: choice
+    id: repair
+    evidence: guided
+    prompt: Which rewrite keeps the voices apart?
+    options:
+    - id: labels
+      text: The report warns about praise. Al-Nawawi explains the warning concerns exaggeration or a risk of conceit.
+      correct: true
+      feedback: Yes. Each voice is named, so a reader can see which part comes from where.
+    - id: merge
+      text: The report warns that exaggeration is bad and that good praise is recommended.
+      feedback: This puts al-Nawawi's explanation inside the report. The report does not say the second half.
+    - id: drop
+      text: The report warns about praise, so the commentator's explanation should be left out.
+      feedback: Leaving it out loses useful help. It only needs to be labelled.
+    unsure: Check whether each part of the line says who is speaking.
+    hint: 'A fair rewrite answers two questions: what is said, and by whom?'
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: A poster in Fernleigh library says, "The club handbook says we should drink slowly, because a great scholar explained that this is healthier."
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the fairest comment on the poster?
+    options:
+    - id: split
+      text: The poster should show what the handbook says, and name the scholar's added reason as the scholar's.
+      correct: true
+      feedback: Yes. The two need separate labels, and any health claim needs its own evidence.
+    - id: fine
+      text: The poster is fine, because a scholar's explanation counts as part of the handbook.
+      feedback: An explanation stays the scholar's words. It does not become part of the handbook.
+    - id: never
+      text: The poster should remove all mention of scholars, since only handbooks matter.
+      feedback: A commentator can help a reader. The aim is to label, not to erase.
+    unsure: Count the voices in the poster sentence.
+    hint: Ask who said to drink slowly and who said why.
+    reason:
+      prompt: Why does the labelling matter?
+      options:
+      - id: who
+        text: A reader needs to know which words come from where before weighing them.
+        correct: true
+        feedback: Yes. That is the point of keeping the voices apart.
+      - id: short
+        text: Labels make the poster shorter and easier to remember.
+        feedback: Labels usually make it a little longer. Their job is to show who speaks.
+      - id: win
+        text: Labels help the writer win an argument about drinking.
+        feedback: The aim is honesty, not winning.
+    retry:
+      prompt: Another one. A card reads, "The club rule says to welcome new members, and it means once a week." The writer added the weekly rule. What is the fairest comment?
+      options:
+      - id: add
+        text: '"Once a week" is the writer''s own idea and should be labelled as such.'
+        correct: true
+        feedback: Yes. The weekly rule did not come from the rule.
+      - id: in
+        text: '"Once a week" is part of the rule, because it follows naturally from welcoming.'
+        feedback: Seeming natural does not put words into a rule.
+      - id: all
+        text: The card should be thrown away, because it has any added words at all.
+        feedback: Added ideas are fine when they are labelled as the writer's own.
+recall:
+- id: hd-g11.u1.l1.r1
+  q: What are the three voices a careful reader keeps apart?
+  a: The report's words, the commentator's explanation and the reader's own idea.
+- id: hd-g11.u1.l1.r2
+  q: How does al-Nawawi explain the warning about praise?
+  a: He says it concerns exaggeration, or a risk of conceit or similar harm. Without these, praise can even be recommended if it encourages good.
+explore:
+- title: Look at a label
+  text: Pick any book or poster that explains something. Without sharing anything personal, find one sentence that tells what a source says and one that explains it.
+  answer: A good answer marks which sentence reports and which explains, and says who explains.
+paper:
+  title: Without a screen
+  text: 'Draw three columns: Report, Commentator, Me. Write one sentence in each: the report''s advice on praise, al-Nawawi''s explanation, and your own thought. Check that nothing has moved from one column to another.'

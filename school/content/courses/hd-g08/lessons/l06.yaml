@@ -1,0 +1,141 @@
+id: hd-g08.u2.l6
+unit: hd-g08.u2
+number: 6
+slug: the-point-that-differs
+title: The point that differs
+question: What is in one list and not in the other?
+outcome:
+  id: hd-g08.u2.o6
+  can: name the point that differs between two reports without calling either report wrong
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: differ, term: differ, plain: "to be not the same" }
+  - { id: wording, term: wording, plain: "the words a report uses" }
+  - { id: reference, term: reference, plain: "the collection and number that let you find a report" }
+sources: ["h:bukhari-6136", "h:bukhari-6138"]
+
+steps:
+  - id: open
+    title: A quick verdict
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil reads two reports from Abu Hurayrah side by side. One speaks of a neighbour. The other speaks of relatives.
+
+          "One of them must be wrong," he says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does a different point in the second report show that the first is wrong?
+        options:
+          - id: "no"
+            text: No. A different point is not by itself a clash.
+            correct: true
+            feedback: "Yes. Honouring relatives does not cancel care for a neighbour. Read the two points and see."
+          - id: first
+            text: Yes. The report that was mentioned first is likely to be the right one.
+            feedback: "The order in which you met them tells you nothing about either report."
+          - id: second
+            text: Yes. Two reports from one narrator have to match point for point.
+            feedback: "Sharing a narrator does not mean two reports hold the same points. Check what each says."
+        unsure: "Ask whether a person could do both things the two points ask."
+        hint: "Put the two points next to each other. Does one forbid the other?"
+
+  - id: read
+    title: Read with care
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6136"
+        teach_heading: Bukhari 6136
+        teach: |
+          Narrated by Abu Hurayrah. Whoever believes in Allah and the Last Day should not harm a neighbour, should honour a guest, and should say what is good or stay silent.
+      - type: source
+        ref: "h:bukhari-6138"
+        teach_heading: Bukhari 6138
+        teach: |
+          Narrated by Abu Hurayrah. Whoever believes in Allah and the Last Day should honour a guest, should keep ties with relatives, and should say what is good or stay silent.
+      - type: gloss
+        term: differ
+      - type: gloss
+        term: wording
+      - type: gloss
+        term: reference
+      - type: text
+        text: |
+          The reports *differ* in one point each. Bukhari 6136 has the neighbour. Bukhari 6138 has ties with relatives. The two points they share also come in different places.
+
+          Why is the wording not the same? These two reports do not say. So the honest answer is: it is not known from these two. A guess is not an answer, and you do not need a verdict to describe the difference.
+      - type: example
+        title: A worked example
+        setup: "Here is a fair way to report the difference."
+        moves:
+          - { label: Name it, text: "Bukhari 6136 has a point about not harming a neighbour." }
+          - { label: Name the other, text: "Bukhari 6138 has a point about keeping ties with relatives." }
+          - { label: Stop honestly, text: "These two reports do not say why they differ." }
+
+  - id: try
+    title: Fair or unfair?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Which sentences only describe, and which claim more than the two reports show?
+        categories:
+          - { id: describes, label: Describes what is there }
+          - { id: more, label: Claims more than is shown }
+        items:
+          - { id: i1, text: "6138 mentions relatives and 6136 does not.", category: describes, feedback: "You can check this by reading both." }
+          - { id: i2, text: "6136 left out relatives, so it is the weaker report.", category: more, feedback: "Neither report says that. A point not being there is no mark against a report." }
+          - { id: i3, text: "Both reports mention a guest.", category: describes, feedback: "This is visible in each." }
+          - { id: i4, text: "The narrator forgot the neighbour the second time.", category: more, feedback: "Nothing in either report says anyone forgot, or which telling came second." }
+          - { id: i5, text: "6136 mentions a neighbour.", category: describes, feedback: "This is one of its three points." }
+        hint: "For each sentence, ask where you would point to show it."
+      - type: safety
+        title: If a tie does not feel safe
+        text: |
+          This is the course's own advice, not part of the reports. If any person, a relative included, hurts or frightens you, tell a trusted adult straight away. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A club has two packing notes from the same leader. One says: bring water, a hat and a pencil. The other says: bring water, a pencil and a coat. Neither note gives a reason.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which report of the difference is fair?
+        options:
+          - id: fair
+            text: "One note names a hat and the other a coat. They do not say why."
+            correct: true
+            feedback: "Yes. It names each point with its note and stops where the notes stop."
+          - id: weather
+            text: "The second note was written for colder weather, so a coat took the hat's place."
+            feedback: "That may sound likely, but neither note mentions weather or says which came second."
+          - id: wrong
+            text: "The leader made a mistake in one note, because the two do not match."
+            feedback: "A difference is not proof of a mistake. You could ask the leader before judging."
+        unsure: "Which option says only what you could point to on the two notes?"
+        hint: "Look for a reason that was added by the reader."
+        retry:
+          prompt: "Another one. One poster says: clean the brushes, stack the chairs. A second says: clean the brushes, shut the tap. No reason is given. Which is fair?"
+          options:
+            - { id: fair, text: "The first names the chairs and the second the tap. Both name the brushes.", correct: true, feedback: "Yes. It gives the difference and the shared point, and no reason that was not there." }
+            - { id: newer, text: "The second poster is newer, so the chairs no longer need stacking.", feedback: "Nothing shows which is newer, or that any job has ended." }
+            - { id: lazy, text: "Whoever wrote the second one did not care about the chairs.", feedback: "That judges a person's mind. The posters show nothing about that." }
+
+recall:
+  - { id: hd-g08.u2.l6.r1, q: "What point does each of Bukhari 6136 and 6138 have that the other does not?", a: "6136 has not harming a neighbour. 6138 has keeping ties with relatives." }
+  - { id: hd-g08.u2.l6.r2, q: "What do you say about why the two differ?", a: "These two reports do not say why, so it is not known from them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the two differing points on two slips, each with its report number. Under them write one sentence that starts "These two reports do not say". Read your three lines aloud and check that none of them calls a report right or wrong.

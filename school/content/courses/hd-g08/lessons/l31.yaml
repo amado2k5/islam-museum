@@ -1,0 +1,145 @@
+id: hd-g08.u8.l31
+unit: hd-g08.u8
+number: 31
+slug: the-added-story
+title: The added story
+question: What does an added story show?
+outcome:
+  id: hd-g08.u8.o3
+  can: keep a story with the telling that reports it, and say what it shows and what it does not
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: telling, term: telling, plain: "one way a report is passed on, with its own wording" }
+  - { id: inference, term: inference, plain: "what you work out from the words, beyond what they say outright" }
+sources: ["h:muslim-2593", "h:muslim-2594"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sara hears that one telling about gentleness includes a camel. She draws a camel beside both of her cards, Muslim 2593 and Muslim 2594.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Sara check before the camel goes on both cards?
+        options:
+          - id: where
+            text: Which report actually tells about the camel.
+            correct: true
+            feedback: "Yes. A detail belongs where it is reported until you find it somewhere else."
+          - id: topic
+            text: Whether the two cards are about the same topic.
+            feedback: "They are, but a shared topic does not carry a story from one report to another."
+          - id: narrator
+            text: Whether the two cards have the same narrator.
+            feedback: "Both are narrated by Aishah. That still does not put the camel in both."
+        unsure: "Who told Sara about the camel, and in which report is it?"
+        hint: "Ask where a detail was found before asking where else it might go."
+
+  - id: read
+    title: Read the further telling
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-2594"
+        teach: |
+          A report in Sahih Muslim (number 2594), narrated by Aishah, has two tellings. The first gives the saying: gentleness makes a thing beautiful, and taking it away spoils the thing. The further telling adds that Aishah was riding a difficult camel and began turning it back and forth, and Prophet Muhammad told her to be gentle. It then refers to the saying.
+      - type: source
+        ref: "h:muslim-2593"
+        teach: |
+          A report in Sahih Muslim (number 2593), also narrated by Aishah, says that Allah is gentle and loves gentleness, and gives for it what He does not give for harshness or anything else. It has no camel.
+      - type: gloss
+        term: telling
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          The story shows one setting in which Aishah was told to be gentle: she was turning a difficult camel back and forth. The telling does not say how she felt. We may make the *inference* that the advice was about how she was handling it. It does not tell us that the saying is only about animals, or when report 2593 was said.
+
+          A story can help you picture a saying. Still, the story and the saying do different jobs. The story shows one moment. The saying speaks of anything that has gentleness in it, or has it taken away. Keep the two apart, and say which telling you are using.
+      - type: example
+        title: A worked example
+        setup: "A note says: The bell rang while Huda was running, and a teacher asked her to walk."
+        moves:
+          - { label: Said, text: "Huda was running, and a teacher asked her to walk." }
+          - { label: Inference, text: "The request was about her running." }
+          - { label: Unsupported guess, text: "Huda was late for class." }
+
+  - id: try
+    title: Said, worked out or guessed?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: layers
+        evidence: guided
+        prompt: Sort each sentence about the further telling of 2594.
+        categories:
+          - { id: said, label: The telling says it }
+          - { id: infer, label: Worked out from it }
+          - { id: guess, label: Nothing supports it }
+        items:
+          - { id: s1, text: "Aishah turned a difficult camel back and forth.", category: said, feedback: "The telling states this." }
+          - { id: s2, text: "The advice had to do with how she was handling the camel.", category: infer, feedback: "He told her to be gentle while she was on a difficult camel. Linking the two is reasonable, but it is our step." }
+          - { id: s3, text: "Aishah was tired or cross.", category: guess, feedback: "The telling says what she did, not how she felt." }
+          - { id: s4, text: "Prophet Muhammad told her to be gentle.", category: said, feedback: "The telling states this." }
+          - { id: s5, text: "The camel had been hurt by someone.", category: guess, feedback: "Nothing in the telling says so." }
+        hint: "First look for the words. If they are not there, ask whether something that is there leads to it."
+
+  - id: repair
+    title: Put the camel back
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: hd-g08-u8-two-tellings
+      - type: choice
+        id: limit
+        evidence: guided
+        prompt: A pupil says the story proves the saying is only about animals. What is a fair reply?
+        options:
+          - id: wider
+            text: The saying speaks of anything, so one setting does not shrink it.
+            correct: true
+            feedback: "Yes. The saying says gentleness beautifies whatever it is in. The camel is one setting."
+          - id: agree
+            text: The story comes with the saying, so it sets the saying's limit.
+            feedback: "A setting shows one use of the words. The words here say anything."
+          - id: drop
+            text: The story should be ignored, since the first telling lacks it.
+            feedback: "The further telling reports it. Keep it, and say which telling it is from."
+        unsure: "Read the saying again. Does it name animals, or anything?"
+        hint: "Compare how wide the saying's words are with how narrow the story is."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: caption
+        evidence: independent
+        prompt: A display shows a drawing of a saddle. Which caption places the story fairly?
+        options:
+          - { id: fair, text: "A further telling of Muslim 2594 has Aishah told to be gentle on a difficult camel.", correct: true, feedback: "Yes. It names the telling and the report, and adds nothing." }
+          - { id: other, text: "Muslim 2593 has Aishah told, on a difficult camel, that Allah loves gentleness.", feedback: "Report 2593 has no camel. This carries the story into another report." }
+          - { id: cause, text: "Muslim 2594 says gentleness was first taught because of a difficult camel.", feedback: "No telling says it was the first time or the cause of the teaching." }
+        unsure: "Which report tells the story, and does it say anything about first times or causes?"
+        hint: "Check two things: the number beside the story, and any word that claims more than a setting."
+        retry:
+          prompt: "Another pair. Message 1: Please close the gate. Message 2: Yusra's goat got out, so please close the gate. Which sentence is fair?"
+          options:
+            - { id: two, text: "Only Message 2 mentions a goat getting out.", correct: true, feedback: "Yes. The detail stays with the message that has it." }
+            - { id: both, text: "Both messages were sent because a goat got out.", feedback: "Message 1 gives no reason. It may or may not be about the goat." }
+            - { id: never, text: "Message 1 shows that no goat ever got out.", feedback: "Saying nothing about a goat is not saying there was none." }
+
+recall:
+  - { id: hd-g08.u8.l31.r1, q: "What does the further telling of Sahih Muslim 2594 add?", a: "That Aishah was riding a difficult camel, turning it back and forth, and Prophet Muhammad told her to be gentle." }
+  - { id: hd-g08.u8.l31.r2, q: "What does that story not tell you?", a: "For example, that the saying is only about animals, or when report 2593 was said." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: Said, Worked out, Not supported. Place these: Aishah turned a difficult camel back and forth; she was told to be gentle; the advice was about her handling of the camel; she was tired. Then write one caption that names the report the story comes from.
