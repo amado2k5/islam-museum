@@ -92,6 +92,15 @@ Five courses in the order `is-g07`, `hd-g07`, `ih-g07`, `qr-g07`, `ar-g07`, one 
 - `hd-g07`: **released in the repository** on its AI review; `reviews/hd-g07/`, `docs/evidence/2026-12-16/checks-hd-g07.md`.
 - Next: `ih-g07`, then `qr-g07` and `ar-g07` (the Arabic and verse-word mechanism is now on `main`, D28).
 
+## Grade 8 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g08`, `hd-g08`, `ih-g08`, `qr-g08`, `ar-g08`, one branch and pull request each. Qur'an and Arabic wait
+for the Grade 6 session's mechanisms on `main`.
+
+- Islamic Studies 8 (`is-g08`): **released in the repository** on its AI review; `reviews/is-g08/`,
+  `docs/evidence/2026-12-16/checks-is-g08.md`. Next: Hadith (`hd-g08`).
+
+
 ## Next action
 
 As of 16 December 2026: the founder starts "Build School" with the target `release` and then "Deploy School"

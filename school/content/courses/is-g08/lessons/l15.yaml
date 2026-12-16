@@ -1,0 +1,162 @@
+id: is-g08.u4.l15
+unit: is-g08.u4
+number: 15
+slug: honest-advice
+title: Kind, true and private
+question: Why does a report call religion sincere advice?
+outcome:
+  id: is-g08.u4.o3
+  can: choose honest advice over flattery and over public shaming
+minutes: 15
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+- id: nasihah
+  term: nasihah
+  plain: an Arabic word for sincere good will, often translated as sincere advice
+- id: flattery
+  term: flattery
+  plain: pleasing praise that is not honest
+- id: shaming
+  term: public shaming
+  plain: making someone feel disgraced in front of others
+sources:
+- h:muslim-55
+steps:
+- id: open
+  title: The poster
+  minutes: 2
+  blocks:
+  - type: story
+    text: Your friend shows you a poster they made for a hall event. It looks bright, but the day of the event is wrong. Your friend asks, "It's perfect, isn't it?"
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which answer shows care for your friend?
+    options:
+    - id: quiet
+      text: '"I like the colours. The day looks wrong; shall we check it?"'
+      correct: true
+      feedback: It is honest about a problem your friend can fix, and it does not mock.
+    - id: perfect
+      text: '"Yes, it''s perfect. You should put it up right now."'
+      feedback: This pleases your friend for a moment. People may then come on the wrong day.
+    - id: loud
+      text: '"Everyone, look, the day on this poster is wrong!"'
+      feedback: The mistake is true, but announcing it may shame your friend.
+    unsure: Think about what your friend will feel tomorrow, not only now.
+    hint: 'Ask two things: is it true, and who needs to hear it?'
+- id: read
+  title: Read the report
+  minutes: 5
+  blocks:
+  - type: source
+    ref: h:muslim-55
+    teach_heading: What this can teach us
+    teach: 'A report in Sahih Muslim (number 55), narrated by Tamim al-Dari, says that religion is nasihah, sincere good will. Prophet Muhammad was asked to whom, and answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general.'
+    applies: 'The report names to whom. It does not spell out a reason, and it covers far more than giving advice. We use one part of it here: good will towards people includes being honest with them in a caring way. Towards Allah, sincere good will cannot mean giving advice. This course explains it as being sincere in faith and worship.'
+  - type: gloss
+    term: nasihah
+  - type: gloss
+    term: flattery
+  - type: gloss
+    term: shaming
+  - type: text
+    text: 'So why might a report put so much weight on one word? Here is our inference, not words from the report: good will is meant to run through how a person deals with Allah, revelation, the Messenger and other people, not to be a small extra.
+
+
+      Between people, two mistakes are easy. *Flattery* hides the truth to stay liked. *Public shaming* may tell the truth in a way that hurts more than it helps. Honest advice says what is needed, to the person who can act, with respect.'
+  - type: example
+    title: A worked example
+    setup: A teammate keeps arriving late and asks, "Am I doing fine?"
+    moves:
+    - label: Flattery
+      text: '"You''re great, no problem at all."'
+    - label: Shaming
+      text: '"Late again!" said in front of the team.'
+    - label: Honest advice
+      text: 'In private: "We start late when you''re not here. Can we find a way?"'
+- id: try
+  title: Sort the replies
+  minutes: 4
+  blocks:
+  - type: sort
+    id: replies
+    evidence: guided
+    prompt: A classmate reads their speech to you. It is too long for the time allowed. Sort each reply.
+    categories:
+    - id: honest
+      label: Honest advice
+    - id: flat
+      label: Flattery
+    - id: shame
+      label: Public shaming
+    items:
+    - id: h
+      text: 'In private: "It runs over time. Could we cut one example?"'
+      category: honest
+      feedback: It tells the truth, to them, with something they can do.
+    - id: f
+      text: '"Don''t change a word. It''s the best speech ever."'
+      category: flat
+      feedback: It pleases but hides the problem with time.
+    - id: s
+      text: 'In front of the class: "That was so long we all nearly fell asleep."'
+      category: shame
+      feedback: It mocks them before others.
+    - id: h2
+      text: 'Quietly: "Your opening is clear. The middle repeats; shall I show you where?"'
+      category: honest
+      feedback: It is true, specific and offers help.
+    - id: f2
+      text: '"Time limits don''t matter for someone as good as you."'
+      category: flat
+      feedback: Praise is used to avoid saying what is true.
+    hint: 'Ask of each reply: is it true about the problem, and who is listening?'
+- id: new
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: safety
+    title: Some things need an adult, not only advice
+    text: If a friend is being hurt, is in danger or talks of hurting themselves, do not keep it to a private word. Tell a trusted adult straight away.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A neighbour's child shows you a bracelet they plan to sell at a school fair. The clasp keeps opening. What do you say?
+    options:
+    - id: tell
+      text: Tell them privately that the clasp opens, and test it together.
+      correct: true
+      feedback: They learn what is wrong in time to mend it, without an audience.
+    - id: praise
+      text: Say the bracelet is lovely and leave the clasp for buyers to notice.
+      feedback: It is lovely, perhaps, but silence leaves them and buyers with a problem.
+    - id: warn
+      text: Warn other pupils at the fair that the bracelet will break.
+      feedback: This goes past the person who can mend it and may shame them.
+    unsure: Who can fix the clasp, and when would they most need to know?
+    hint: 'Check each reply for two things: the truth and the person who hears it.'
+    retry:
+      prompt: A friend's drawing of a map has two labels swapped. They ask if it is ready to hand in. What helps?
+      options:
+      - id: show
+        text: Point to the two labels quietly and let them check.
+        correct: true
+        feedback: Honest, specific and respectful.
+      - id: ready
+        text: Say it is ready, since they worked so hard on it.
+        feedback: Hard work is real, but the labels are still swapped.
+      - id: laugh
+        text: Hold it up so others can laugh at the mix-up with them.
+        feedback: They did not ask for an audience. This can shame them.
+recall:
+- id: is-g08.u4.l15.r1
+  q: To whom does the report in Sahih Muslim, number 55, say sincere good will is owed?
+  a: To Allah, His Book, His Messenger, the leaders of the Muslims and their people in general.
+- id: is-g08.u4.l15.r2
+  q: How is honest advice different from flattery and public shaming?
+  a: It tells the truth that is needed, to the person who can act, with respect. Flattery hides it and public shaming hurts in front of others.
+paper:
+  title: Without a screen
+  text: Write one flattering reply, one shaming reply and one honest reply to a friend whose model bridge wobbles. Underline what makes your honest reply useful.

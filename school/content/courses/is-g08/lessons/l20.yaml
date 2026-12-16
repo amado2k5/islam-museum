@@ -1,0 +1,142 @@
+id: is-g08.u5.l20
+unit: is-g08.u5
+number: 20
+slug: the-spilled-display
+title: "The spilled display"
+question: "How can you help without taking over or shaming?"
+outcome:
+  id: is-g08.u5.o20
+  can: "choose help that keeps a person's dignity and safety"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: dignity, term: "dignity", plain: "the worth a person has, which deserves respect" }
+  - { id: hardship, term: "hardship", plain: "something that makes life difficult for a person" }
+sources: ["h:bukhari-2442", "q:5:2", "q:60:8"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Samir is making a display for the hall. His pot of glue tips over the pictures. Two pupils laugh. A third, Dana, wants to help. Samir has not asked anyone for anything.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might Dana do first?
+        options:
+          - { id: take, text: "Gather up the pictures and remake the display.", feedback: "It is quick, but it is Samir's work. He has not been asked what he wants." }
+          - { id: ask, text: "Ask him quietly whether he would like a hand.", correct: true, feedback: "Yes. He keeps the choice, and no extra attention falls on him." }
+          - { id: call, text: "Call others over to see how much help he needs.", feedback: "More people looking can make him feel worse." }
+        unsure: "Whose display is it, and who is watching?"
+        hint: "Think about what Samir keeps, and what he loses, with each move."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-2442"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2442), narrated by Abdullah ibn Umar, says that a Muslim is the brother of a Muslim: he does not wrong him or hand him over to harm. Whoever sees to a brother's need, Allah sees to their need. Whoever relieves a Muslim of a hardship, or covers a Muslim's fault, Allah will do the same for them on the Day of Resurrection.
+        applies: |
+          We learn from it to meet a need and not to spread someone's mistake. The report speaks of Muslim brotherhood. We also treat classmates of other faiths kindly and justly, in keeping with Qur'an 60:8.
+      - type: source
+        ref: "q:5:2"
+        teach: |
+          This long verse includes a command to believers: help one another in righteousness and in keeping duty to Allah, and do not help one another in sin and transgression.
+        applies: |
+          So we ask two things about any help: is the aim good, and is the way of doing it good?
+      - type: more
+        title: Kindness and justice
+        text: Qur'an 60:8 says Allah does not forbid kindness and justice towards those who have not fought you over religion or driven you from your homes.
+        source: "q:60:8"
+      - type: gloss
+        term: dignity
+      - type: gloss
+        term: hardship
+      - type: example
+        title: A worked example
+        setup: "A pupil drops a tray of beads, and you want to help."
+        moves:
+          - { label: Ask, text: "Would you like help picking these up?" }
+          - { label: Follow, text: "If they say yes, ask which part. If they say no, give them room." }
+          - { label: Keep it small, text: "Do not turn it into a story to tell later." }
+
+  - id: try
+    title: Choose the help
+    minutes: 3
+    blocks:
+      - type: case
+        id: glue
+        evidence: guided
+        prompt: Samir says, "Yes, but I want to finish it myself." What does Dana do?
+        branches:
+          - id: cloth
+            label: Bring a cloth and hold pictures where he asks
+            outcome: "The table is cleared, and Samir decides where each picture goes. It is still his display."
+          - id: redo
+            label: Rearrange the pictures in a better way
+            outcome: "The layout may look neat, but it is no longer what he chose. He said he wanted to finish it himself."
+          - id: story
+            label: Tell friends later how she rescued him
+            outcome: "His bad moment travels further, and he is shown as someone who could not cope."
+
+  - id: repair
+    title: When not to cover
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "Covering a fault" does not make every kind of hiding helpful. We do not use it to keep quiet while someone is being harmed.
+      - type: choice
+        id: hide
+        evidence: guided
+        prompt: A friend breaks a shared stool and asks you to help hide it under a cloth. What is good help?
+        options:
+          - { id: cover, text: "Help hide it, so your friend is not embarrassed.", feedback: "Someone could sit on it and get hurt. That is helping with something wrong." }
+          - { id: together, text: "Offer to go with your friend to tell an adult.", correct: true, feedback: "Yes. The stool gets made safe, and your friend does not face it alone." }
+          - { id: announce, text: "Tell the whole room who broke the stool.", feedback: "People need to know the stool is unsafe. They do not need your friend shamed." }
+        unsure: "Who could be harmed, and how can your friend be spared a scene?"
+        hint: "Look for help that protects the next person and your friend's dignity."
+      - type: safety
+        title: Safety comes first
+        text: |
+          If someone is being hurt, is unsafe or is frightened, tell a trusted adult straight away, even if they asked you not to. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A new teammate keeps breaking one rule of a game. Others are starting to groan.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which help fits best?
+        options:
+          - { id: aside, text: "At a pause, offer to go through the rule with them.", correct: true, feedback: "Yes. It meets the need, away from an audience, and they can accept or not." }
+          - { id: shout, text: "Call out the rule loudly each time they break it.", feedback: "They may learn it, but in front of everyone and with growing shame." }
+          - { id: bench, text: "Suggest they just watch, to spare them mistakes.", feedback: "It sounds protective, but it takes away their part in the game." }
+        unsure: "What does the teammate need, and what could they lose?"
+        hint: "Ask whether the person can still take part and still choose."
+        retry:
+          prompt: "Another one. A classmate's voice shakes during a talk and they lose their place. You sit at the front and have a copy of their notes."
+          options:
+            - { id: read, text: "Stand up and read the rest of the talk for them.", feedback: "It takes over. They may be able to carry on once they find the line." }
+            - { id: point, text: "Quietly show them the line they had reached.", correct: true, feedback: "Yes. Small help lets them finish their own talk." }
+            - { id: cheer, text: "Say aloud, \"Don't be so nervous!\"", feedback: "It draws every eye to the thing they find hard." }
+
+recall:
+  - { id: is-g08.u5.l20.r1, q: "What two things does Qur'an 5:2 say about helping one another?", a: "Help one another in righteousness and pious duty, and do not help one another in sin and transgression." }
+  - { id: is-g08.u5.l20.r2, q: "How can help keep a person's dignity?", a: "Ask first, give the help they want, avoid an audience and do not retell their mistake. If there is danger, tell a trusted adult." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three strips labelled "Ask", "Do" and "Do not". Fill them for Samir: what Dana asks him, what she does after he says he wants to finish it himself, and one thing she does not do. Then write what you would do about the broken stool.

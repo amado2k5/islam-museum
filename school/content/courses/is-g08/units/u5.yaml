@@ -1,0 +1,238 @@
+id: is-g08.u5
+number: 5
+slug: unit-5
+title: In your care
+question: "What should a person do with something that others rely on them for?"
+intro: |
+  A box of pens, a key, a shelf for a club. In this unit you work out whose a thing is, how a group can decide about what it shares, what a role includes, and how to help someone without taking over.
+lessons: [is-g08.u5.l17, is-g08.u5.l18, is-g08.u5.l19, is-g08.u5.l20]
+likely_error: "Treating \"I was only holding it\" as meaning no duty."
+repair: "Holding something is being trusted with it. Ask whose it is, what you agreed to do, and when it goes back. If something has happened to it, tell the owner."
+summary_points:
+  - "Qur'an 4:58 commands that what is left with people be given back to its owners."
+  - "Qur'an 42:38 names counsel as part of how believers handle their affairs. A fair group makes room for quiet members."
+  - "A report in Sahih al-Bukhari (number 893) says each of you is responsible for those in your care."
+  - "Good help asks first where it can, keeps a person's dignity and never helps with wrong or hides danger."
+  - "Keeping a thing safe for someone and borrowing it both involve trust."
+key_visual: is-g08-u5-cupboard-key
+handout:
+  title: The key card
+  task: |
+    Draw a tag for a shared cupboard key. On it write: who owns it, who is holding it now, what the holder may use it for, when it goes back and to whom. Then write two sentences a holder could send if the key goes missing: what is known and what will happen next.
+  needs: Paper and a pen.
+investigation:
+  id: is-g08.u5.inv
+  title: The lost cupboard key
+  minutes: 20
+  brief: "A community group's cupboard is locked and its key is not on the hook. Find out what is known, what is not, and what the person who held it should do."
+  steps:
+    - id: clues
+      title: Read the file
+      minutes: 5
+      blocks:
+        - type: figure
+          asset: is-g08-u5-cupboard-key
+        - type: inspect
+          id: file
+          prompt: Open each clue and read it slowly.
+          clues:
+            - { id: sheet, label: "Clue A · the key sheet", reveal: "\"Monday, 4:00 p.m. Key given to Rami to lock the cupboard. To be hung on the hook the same day.\" Signed by Rami and Mrs Huda, the organiser." }
+            - { id: hook, label: "Clue B · the hook", reveal: "Tuesday, 9:00 a.m. Mrs Huda finds the hook empty. The cupboard is locked." }
+            - { id: message, label: "Clue C · a message from Rami", reveal: "\"I locked it. I think I left the key on the hall table. I was only holding it for a minute.\"" }
+    - id: known
+      title: Known, or not shown?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: shown
+          evidence: guided
+          prompt: What do the clues establish, and what is still open?
+          categories:
+            - { id: known, label: "The clues show this" }
+            - { id: open, label: "Still open" }
+          items:
+            - { id: s1, text: "Rami was given the key on Monday.", category: known, feedback: "Clue A records it, with two signatures." }
+            - { id: s2, text: "Rami was to hang it on the hook that day.", category: known, feedback: "Clue A says so." }
+            - { id: s3, text: "The key is on the hall table now.", category: open, feedback: "Rami says he thinks he left it there. Nobody has looked and reported." }
+            - { id: s4, text: "The hook was empty on Tuesday morning.", category: known, feedback: "Clue B records what Mrs Huda found." }
+            - { id: s5, text: "Someone else took the key on purpose.", category: open, feedback: "No clue shows this. It is a guess that could harm someone." }
+          hint: "A thought or a memory with \"I think\" is not yet a checked fact."
+        - type: choice
+          id: only
+          evidence: guided
+          prompt: "Rami says he was only holding it. What fits the clues?"
+          options:
+            - { id: none, text: "He has no duty, as the cupboard is not his.", feedback: "The cupboard is not his, and that is why the group relied on him to return the key." }
+            - { id: duty, text: "He accepted the key, so returning it was his task.", correct: true, feedback: "Yes. Clue A shows what he agreed to. Holding it was being trusted with it." }
+            - { id: guilty, text: "He is to blame for whatever is missing inside.", feedback: "No clue says anything is missing from inside. Keep to the key." }
+          unsure: "What did Rami sign for?"
+          hint: "Look at the sheet, not at how long he says he had it."
+    - id: repair
+      title: Put it right
+      minutes: 8
+      blocks:
+        - type: teachback
+          id: message
+          prompt: "Write the message Rami could send Mrs Huda: what he did, what he does not know, and what he will do."
+          model: |
+            I was given the key on Monday to lock the cupboard and hang it on the hook, and I did not hang it there. I think I left it on the hall table, but I do not know where it is now. Can I come with you, or another adult, to look, and help with what needs doing next?
+          criteria:
+            - "It says what Rami agreed to and what did not happen."
+            - "It marks what he does not know."
+            - "It offers a next step and blames nobody."
+        - type: choice
+          id: spare
+          evidence: independent
+          prompt: "A week later you are asked to carry the group's new key to the hall. Which plan treats it as a trust?"
+          options:
+            - { id: pocket, text: "Carry it now and hang it up when you remember.", feedback: "Nothing fixes when it goes back, which is how a key gets left on a table." }
+            - { id: agree, text: "Agree where and when to return it, then do that.", correct: true, feedback: "Yes. The owner, the place and the time are clear, and you follow them." }
+            - { id: pass, text: "Pass it to a friend who is going that way.", feedback: "You were asked to carry it. Ask the organiser before anyone else takes it." }
+          unsure: "What would have helped Rami on Monday?"
+          hint: "Ask who, where and when."
+          retry:
+            prompt: "Another one. You are holding the key and have to leave before the cupboard is locked."
+            options:
+              - { id: leave, text: "Leave the key in the cupboard door for the next person.", feedback: "Nobody has agreed to take it on, so it is left with no one." }
+              - { id: hand, text: "Tell the organiser and hand it to whoever she names.", correct: true, feedback: "Yes. The trust passes with the organiser's knowledge." }
+              - { id: home, text: "Take it home and mention it some time later.", feedback: "The group needs the key and will not know where it is." }
+  product: "A three-sentence message about a lost key, sorted from known facts and open questions."
+  self_check:
+    - "My message says what Rami agreed to."
+    - "I marked what nobody has checked yet."
+    - "My message offers a safe next step."
+    - "My message does not accuse anyone."
+  paper: "Copy the three clues onto cards. Make two piles of sentences: shown and still open. Then write Rami's three-sentence message underneath."
+checks:
+  a:
+    id: is-g08.u5.ca
+    title: Check A
+    items:
+      - id: is-g08.u5.ca.1
+        goal: is-g08.u5.o18
+        kind: recall
+        rationale: "Recall of the verse on consultation, from lesson 2."
+        type: choice
+        prompt: "Qur'an 42:38 describes some people's affairs. How are they handled?"
+        options:
+          - { id: leader, text: "By the oldest person among them.", feedback: "The verse does not mention age." }
+          - { id: counsel, text: "By counsel among them.", correct: true, feedback: "Yes. Their affairs are a matter of counsel." }
+          - { id: loud, text: "By whoever feels most sure.", feedback: "Feeling sure is not what the verse names. Think of the word shura." }
+        unsure: "Which Arabic word did you meet for this?"
+        hint: "The answer involves more than one person speaking."
+      - id: is-g08.u5.ca.2
+        goal: is-g08.u5.o17
+        kind: meaning
+        rationale: "Meaning of returning what is left with you, from lesson 1."
+        type: choice
+        prompt: "Rida leaves her scarf with you for safe keeping. What does returning a trust mean here?"
+        options:
+          - { id: back, text: "Getting the scarf back to Rida.", correct: true, feedback: "Yes. It goes back to its owner." }
+          - { id: any, text: "Giving it to any friend of hers.", feedback: "A friend of the owner is not the owner. Only Rida can ask you to give it to someone else." }
+          - { id: new, text: "Keeping it until she has forgotten it.", feedback: "Forgetting does not change whose scarf it is." }
+        unsure: "Whose scarf is it?"
+        hint: "Think about who the owner is."
+      - id: is-g08.u5.ca.3
+        goal: is-g08.u5.o19
+        kind: source
+        show: "h:bukhari-893"
+        rationale: "Reading the report on care without adding to it, from lesson 3."
+        type: choice
+        prompt: "Which sentence does the report shown support?"
+        options:
+          - { id: one, text: "Only leaders are responsible for others.", feedback: "The report names leaders and others too, and says each of you." }
+          - { id: each, text: "Each person has some care to answer for.", correct: true, feedback: "Yes. It says each of you is a shepherd and responsible." }
+          - { id: all, text: "Each person is responsible for every problem they see.", feedback: "The report speaks of those in your care. It does not give everyone every job." }
+        unsure: "Read the first words of the report again."
+        hint: "Check how many people it speaks to, and for what."
+      - id: is-g08.u5.ca.4
+        goal: is-g08.u5.o20
+        kind: apply
+        rationale: "Choosing help that keeps dignity, from lesson 4."
+        type: choice
+        prompt: "A classmate is struggling to carry a stack of chairs, one at a time, and is falling behind. What is the best help?"
+        options:
+          - { id: grab, text: "Take the chairs from them and finish the job.", feedback: "It takes over without asking." }
+          - { id: offer, text: "Ask whether they would like you to carry some.", correct: true, feedback: "Yes. It offers help and leaves them the choice." }
+          - { id: joke, text: "Joke aloud that they need a helper.", feedback: "A joke in front of others can shame them." }
+        unsure: "Which move leaves the choice with them?"
+        hint: "Think about asking, taking over and an audience."
+      - id: is-g08.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting for the unit's likely error: holding something is being trusted with it."
+        type: choice
+        prompt: "At a fair, you are asked to watch a stall's cash tin for five minutes. You wander off and coins go missing. You say, \"I was only watching it.\" What is a fair reply?"
+        options:
+          - { id: fine, text: "That is right, since the money was never yours.", feedback: "It was not yours, which is why someone relied on you to watch it." }
+          - { id: trust, text: "Watching it was the thing you were trusted to do.", correct: true, feedback: "Yes. Agreeing to watch it put it in your care. Tell the stallholder what happened." }
+          - { id: thief, text: "You must be the one who took the coins.", feedback: "Nothing shows who took them. Leaving your watch and taking money are different." }
+        unsure: "What did you agree to do?"
+        hint: "Separate owning something from agreeing to look after it."
+  b:
+    id: is-g08.u5.cb
+    title: Check B
+    items:
+      - id: is-g08.u5.cb.1
+        goal: is-g08.u5.o17
+        kind: recall
+        rationale: "Recall of 8:27, from lesson 1."
+        type: choice
+        prompt: "What does Qur'an 8:27 tell believers about their trusts?"
+        options:
+          - { id: not, text: "Not to betray them knowingly.", correct: true, feedback: "Yes. That is what the verse says about trusts." }
+          - { id: few, text: "To accept as few of them as they can.", feedback: "The verse does not tell people to avoid trusts." }
+          - { id: write, text: "To write each one down with a witness.", feedback: "Writing things down may help, but this verse does not say it." }
+        unsure: "Think of the word betray."
+        hint: "The verse forbids something. What?"
+      - id: is-g08.u5.cb.2
+        goal: is-g08.u5.o20
+        kind: meaning
+        rationale: "Meaning of help that keeps dignity, from lesson 4."
+        type: choice
+        prompt: "What does it mean to help someone and keep their dignity?"
+        options:
+          - { id: secret, text: "Hiding whatever they do, even if someone gets hurt.", feedback: "Dignity does not ask you to hide danger. Tell a trusted adult." }
+          - { id: respect, text: "Meeting the need while treating them with respect.", correct: true, feedback: "Yes. They are helped without being made to look small." }
+          - { id: all, text: "Doing the whole task so they need not try.", feedback: "That can take away their part and their choice." }
+        unsure: "Think of the display and the glue."
+        hint: "Ask how the person is treated while the need is met."
+      - id: is-g08.u5.cb.3
+        goal: is-g08.u5.o18
+        kind: source
+        show: "q:42:38"
+        rationale: "Reading 42:38 without adding rules to it, from lesson 2."
+        type: choice
+        prompt: "A pupil reads the verse shown and says it orders every group to vote by raising hands. What is the fair answer?"
+        options:
+          - { id: yes, text: "Yes, because counsel means a show of hands.", feedback: "Counsel means talking and asking views. The verse names no way of counting." }
+          - { id: no, text: "The verse names counsel but no voting method.", correct: true, feedback: "Yes. Hands may be a sensible method, but it is the group's choice, not words in the verse." }
+          - { id: none, text: "The verse has nothing to do with groups deciding.", feedback: "It does say that their affairs are a matter of counsel among them." }
+        unsure: "Look for any word about hands or numbers."
+        hint: "Separate what the verse says from a method someone adds."
+      - id: is-g08.u5.cb.4
+        goal: is-g08.u5.o19
+        kind: apply
+        rationale: "Mapping a role, from lesson 3."
+        type: choice
+        prompt: "Your card says: \"Set out the chairs. The caretaker moves the tables.\" A table is blocking the door. What do you do?"
+        options:
+          - { id: lift, text: "Drag the table yourself, as chairs are your job.", feedback: "Tables are on the caretaker's side of the card, and dragging one may hurt you." }
+          - { id: tell, text: "Tell the caretaker, or another adult, that the door is blocked.", correct: true, feedback: "Yes. It is not your task to move it, but it matters that someone knows." }
+          - { id: leave, text: "Say nothing, as tables are not your job.", feedback: "A blocked door can be unsafe. You can still tell someone." }
+        unsure: "Whose task is the table?"
+        hint: "A thing can be outside your task and still worth reporting."
+      - id: is-g08.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error with a shared object in a new setting."
+        type: choice
+        prompt: "You agree to hold the team's only ball over the weekend. You leave it in a park and say, \"I was just holding it for a bit.\" What follows?"
+        options:
+          - { id: own, text: "Tell the team and help look for it.", correct: true, feedback: "Yes. Holding it was being trusted with it, so you tell those who rely on you." }
+          - { id: wait, text: "Wait until someone asks where it is.", feedback: "The team is relying on the ball and does not know it is missing." }
+          - { id: swap, text: "Say another member should have taken it home.", feedback: "You were the one who agreed to hold it." }
+        unsure: "Who is relying on you, and what do they not know?"
+        hint: "Think about what you agreed to."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

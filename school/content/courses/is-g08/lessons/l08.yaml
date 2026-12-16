@@ -1,0 +1,160 @@
+id: is-g08.u2.l8
+unit: is-g08.u2
+number: 8
+slug: speaking-about-other-beliefs
+title: A sentence they would recognise
+question: How can people speak respectfully about beliefs they do not share?
+outcome:
+  id: is-g08.u2.o4
+  can: rewrite an unfair sentence about a belief so that description is kept apart from judgement
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: describe, term: describe, plain: "to say what someone believes or does, without rating them" }
+  - { id: judge, term: judge a person, plain: "to say someone is good, bad or foolish, or to guess their hidden reasons" }
+sources: ["q:29:46", "q:60:8"]
+
+steps:
+  - id: open
+    title: A line in a draft
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class is writing a booklet about neighbours of different faiths. One draft line says: "The people next door only keep their festival because they never think about it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main problem with the line?
+        options:
+          - id: mind
+            text: It claims to know what goes on in their minds.
+            correct: true
+            feedback: "Yes. The writer cannot see whether they think about it. The line guesses a hidden reason."
+          - id: short
+            text: It is too short to say which festival is meant.
+            feedback: "Naming the festival would help, but the guess about their thinking would remain."
+          - id: faith
+            text: It mentions that neighbours have another faith.
+            feedback: "Saying that people have different faiths can be fair. Look at what the line claims about them."
+        unsure: "Which words in the line could nobody check by watching?"
+        hint: "Look at the word because."
+
+  - id: read
+    title: Read two verses
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: describe
+      - type: gloss
+        term: judge
+      - type: source
+        ref: "q:29:46"
+        teach: |
+          Believers are told not to argue with the People of the Scripture except in a better way, apart from those of them who do wrong. They are told to say that they believe in what was revealed to them and to the others, that their God and the others' God is One, and that they surrender to Him.
+        applies: |
+          People of the Scripture is the verse's name for people given earlier books, which this lesson reads as including Jews and Christians. The verse tells believers how to speak with them. The exception is not permission to insult, threaten or mistreat anyone.
+      - type: source
+        ref: "q:60:8"
+        teach: |
+          Allah does not forbid you to show kindness and deal justly with those who did not fight you over religion or drive you from your homes. Allah loves those who deal justly.
+        applies: |
+          The verse names who it is about. We use two of its ideas, kindness and justice, for how to write about neighbours who have done neither thing.
+      - type: text
+        text: |
+          A fair sentence says who holds a belief and uses words they would accept. Where the accounts differ, say so plainly, once. For example: most Christians believe that Jesus is the Son of God; Muslims believe that he was a prophet and messenger, and not God's son.
+      - type: example
+        title: A worked example
+        setup: "Draft: \"Jews are old-fashioned because they still keep their Sabbath.\""
+        moves:
+          - { label: Take out the judgement, text: "Remove old-fashioned and the guessed reason." }
+          - { label: Name who holds it, text: "Jews who keep the Sabbath rest from work from Friday evening to Saturday evening." }
+          - { label: Check, text: "Ask someone who keeps it, or a reliable reference, whether the words are right." }
+
+  - id: try
+    title: Describe or judge?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Does each sentence describe, or judge the people?
+        categories:
+          - { id: desc, label: Describes }
+          - { id: judg, label: Judges }
+        items:
+          - { id: church, text: "Many Christians go to church on Sunday.", category: desc, feedback: "It says who does what." }
+          - { id: fast, text: "Muslims fast in the month of Ramadan when they are able to.", category: desc, feedback: "It says who does what, without rating anyone." }
+          - { id: silly, text: "Their way of praying is silly.", category: judg, feedback: "Silly rates the people and their practice." }
+          - { id: gifts, text: "They only celebrate because they like presents.", category: judg, feedback: "It guesses a hidden reason." }
+          - { id: torah, text: "Many Jews hear the Torah read in the synagogue.", category: desc, feedback: "It says what is done and where." }
+        hint: "Ask: could the people named agree that this is what they do?"
+
+  - id: repair
+    title: Repair a line
+    minutes: 2
+    blocks:
+      - type: choice
+        id: rewrite
+        evidence: guided
+        prompt: "Which rewrite is fair for: \"Jews are stuck in the past because they follow the Torah\"?"
+        options:
+          - id: hold
+            text: Many Jews follow the Torah, which they believe God gave to them.
+            correct: true
+            feedback: "Yes. It names who believes what and adds no rating."
+          - id: better
+            text: Many Jews follow an old book, although others know better now.
+            feedback: "Know better judges them, only more politely."
+          - id: same
+            text: Many Jews follow the Torah in just the way Muslims would follow it.
+            feedback: "It sounds friendly, but it speaks for them and hides the differences."
+        unsure: "Which line could a Jewish neighbour read and say, yes, that is what we believe?"
+        hint: "Friendly is not the same as accurate."
+      - type: safety
+        title: When words become harm
+        text: |
+          If someone is mocked, pushed around or threatened because of what they believe, or if that happens to you, tell a trusted adult straight away. You do not need proof first. If someone threatens you, move away.
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: newsletter
+        evidence: independent
+        prompt: A pupil's newsletter is about Easter, which her neighbours keep. Which sentence is fit to print?
+        options:
+          - id: told
+            text: My Christian neighbours told me that at Easter they celebrate Jesus rising from the dead.
+            correct: true
+            feedback: "Yes. It says who holds the belief and where the writer learned it."
+          - id: eggs
+            text: My Christian neighbours say it is about Jesus, but really they just enjoy the food.
+            feedback: "The second half guesses their real reason and judges them."
+          - id: all
+            text: Everyone in the world knows that at Easter people remember that Jesus rose.
+            feedback: "Not everyone holds this belief. A fair line says who does."
+        reason:
+          prompt: Why does naming who believes it matter?
+          options:
+            - { id: who, text: "It reports their belief without claiming that all people share it.", correct: true, feedback: "Yes. The writer can report honestly without agreeing or mocking." }
+            - { id: blame, text: "It lets the writer put the blame on them if the belief is doubted.", feedback: "Naming them is for accuracy, not for blame." }
+        unsure: "Who believes this, and how does the writer know?"
+        hint: "Look for the holder of the belief in each line."
+        retry:
+          prompt: "Now Passover. Which sentence is fit to print?"
+          options:
+            - { id: seder, text: "Many Jews keep Passover to remember the Israelites leaving Egypt.", correct: true, feedback: "Yes. It says who keeps it and what they remember." }
+            - { id: odd, text: "Many Jews keep Passover, with rules that nobody could really enjoy.", feedback: "The second half judges and guesses how others feel." }
+            - { id: ours, text: "Passover is the same festival as Eid, under a Jewish name.", feedback: "It erases what many Jews say their festival is about." }
+
+recall:
+  - { id: is-g08.u2.l8.r1, q: "How does 29:46 tell believers to argue with the People of the Scripture, and who is excepted?", a: "Only in a better way, apart from those of them who do wrong. The exception does not allow anyone to mistreat them." }
+  - { id: is-g08.u2.l8.r2, q: "What makes a sentence about a belief fair?", a: "It says who holds the belief, uses words they would accept, and keeps judgement of people out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one unfair sentence about an invented club's rules. Cross out every word that judges or guesses. Rewrite it so that the club members could say, "Yes, that is what we do."
