@@ -1,0 +1,153 @@
+id: hd-g07.u3.l12
+unit: hd-g07.u3
+number: 12
+slug: muwatta-musnad-and-riyad
+title: Three more on the shelf
+question: "What other collections are there?"
+outcome:
+  id: hd-g07.u3.o4
+  can: say how al-Muwatta, al-Musnad and Riyad al-Salihin differ
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: law, term: law, plain: "here, teaching about what to do and how to do it" }
+  - { id: earlier, term: drawing on earlier collections, plain: "taking reports from books that other compilers made before" }
+sources: ["w:muwatta-malik", "w:musnad-ahmad", "w:riyad-al-salihin"]
+
+steps:
+  - id: open
+    title: A book that was not on the list
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil learns the names of the Six Books. Then he sees a reference to *Riyad al-Salihin* and says, "That is not one of the six. So it is not a real hadith book."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you predict is the careful answer to him?"
+        options:
+          - id: more
+            text: There are collections outside the six, and they can be different kinds of book.
+            correct: true
+            feedback: "Yes. A list of six is not a list of every collection."
+          - id: only
+            text: Only the six count, so any other title is a mistake or a made-up book.
+            feedback: "A name for six books does not say that no other books exist."
+          - id: same
+            text: It must be one of the six under a different title, so he can relax.
+            feedback: "Nothing shows that. Check the compiler and what kind of book it is."
+        unsure: "If a team has six players in a photo, does that mean nobody else can play?"
+        hint: "Ask what a list of six does and does not rule out."
+
+  - id: read
+    title: Three books
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          **Al-Muwatta** is by Malik, who died in 179 AH (795 CE). It is an early book of reports and law.
+
+          **Al-Musnad** is by Ahmad ibn Hanbal, who died in 241 AH (855 CE). It is arranged by the name of the first narrator, the one who passed a report on from Prophet Muhammad. It is not arranged by topic. His son Abdullah gathered and arranged much of it.
+
+          **Riyad al-Salihin** is by al-Nawawi, who died in 676 AH (1277 CE). It is arranged by topic and draws on earlier collections: it gives chosen reports without their full chains, which the earlier books keep.
+
+          So these three differ in what kind of book they are. One is early and holds law with reports. One is searched by narrator. One was made much later, from books that already existed, and is searched by topic.
+      - type: text
+        text: |
+          Keep what you see apart from what you work out. A title on a reference shows which book someone read. It does not, on its own, show where the report came from before that book, or how strong it is.
+      - type: gloss
+        term: law
+      - type: gloss
+        term: earlier
+      - type: more
+        title: Al-Muwatta
+        source: "w:muwatta-malik"
+        text: "Malik's al-Muwatta is an early book of reports and law."
+      - type: more
+        title: Al-Musnad
+        source: "w:musnad-ahmad"
+        text: "Ahmad's al-Musnad is arranged by the name of the first narrator."
+      - type: more
+        title: Riyad al-Salihin
+        source: "w:riyad-al-salihin"
+        text: "Al-Nawawi's Riyad al-Salihin is arranged by topic and draws on earlier collections."
+      - type: compare
+        title: Side by side
+        columns: [Al-Muwatta, Al-Musnad, Riyad al-Salihin]
+        rows:
+          - { label: Compiler, cells: [Malik, Ahmad ibn Hanbal, Al-Nawawi] }
+          - { label: Died, cells: [179 AH, 241 AH, 676 AH] }
+          - { label: Notice, cells: ["Early; reports and law", "By first narrator", "By topic; uses earlier books"] }
+      - type: example
+        title: A worked example
+        setup: "You read a report in Riyad al-Salihin."
+        moves:
+          - { label: What you observed, text: "It is in al-Nawawi's book." }
+          - { label: What you can work out, text: "The book draws on earlier collections, and al-Nawawi came centuries after al-Bukhari." }
+          - { label: A safe next step, text: "Look for the earlier collection it was taken from, and its number there." }
+
+  - id: try
+    title: Which book?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: "Put each clue with the book it describes."
+        categories:
+          - { id: muwatta, label: Al-Muwatta }
+          - { id: musnad, label: Al-Musnad }
+          - { id: riyad, label: Riyad al-Salihin }
+        items:
+          - { id: law, text: An early book of reports and law, category: muwatta, feedback: "This is Malik's book." }
+          - { id: names, text: Look under the first narrator's name, category: musnad, feedback: "Al-Musnad is arranged that way." }
+          - { id: later, text: Arranged by topic and uses earlier collections, category: riyad, feedback: "This is al-Nawawi's book." }
+          - { id: son, text: The compiler's son gathered and arranged much of it, category: musnad, feedback: "Abdullah, Ahmad's son, did this work." }
+        hint: "Ask: is the clue about its age and content, its order, or where its reports came from?"
+
+  - id: repair
+    title: Different aims, no league table
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          These books are different kinds of work, so asking "which is best at everything?" is not helpful. Ask what you need: an early book of reports and law, a search by first narrator, or a later topic book. Being in any of them does not by itself settle how strong a report is.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Three made-up books: A sorts sayings by who first told them. B sorts by subject and copies from older books. C is an old book mixing reports with teaching on what to do. Which is most like Riyad al-Salihin?"
+        keep_order: true
+        options:
+          - { id: a, text: "Book A.", feedback: "A is sorted by who first told each saying, which is more like al-Musnad." }
+          - { id: b, text: "Book B.", correct: true, feedback: "Yes. It is arranged by subject and draws on older books." }
+          - { id: c, text: "Book C.", feedback: "C is more like al-Muwatta: early, with reports and law." }
+        reason:
+          prompt: Which features did you use?
+          options:
+            - { id: two, text: "It is sorted by subject and takes material from older books.", correct: true, feedback: "Yes. Both features match what was said about Riyad al-Salihin." }
+            - { id: old, text: "It is the oldest of the three, so it must be the closest match.", feedback: "Age does not match: Riyad al-Salihin is much later than the other two." }
+            - { id: best, text: "It sounds like the most useful of the three books to have.", feedback: "Usefulness is an opinion. Match the features instead." }
+        unsure: "Recall two things about al-Nawawi's book: its order and where its reports come from."
+        hint: "Match features one at a time."
+        retry:
+          prompt: "Another one. A made-up book is arranged under the names of those who first told each story. Which of the three real books is arranged in a similar way?"
+          options:
+            - { id: musnad, text: "Al-Musnad.", correct: true, feedback: "Yes. It is arranged by first narrator." }
+            - { id: riyad, text: "Riyad al-Salihin.", feedback: "That one is arranged by topic." }
+            - { id: muwatta, text: "Al-Muwatta.", feedback: "The lesson describes it as an early book of reports and law, not as arranged by names." }
+
+recall:
+  - { id: hd-g07.u3.l12.r1, q: "Who compiled al-Muwatta, al-Musnad and Riyad al-Salihin?", a: "Malik, Ahmad ibn Hanbal and al-Nawawi." }
+  - { id: hd-g07.u3.l12.r2, q: "Why is it wise to look for an earlier collection when you read a report in Riyad al-Salihin?", a: "It draws on earlier collections, so you can trace the report back to one of them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three book covers with no pictures of people. Write on each the title, the compiler, the year he died and one thing to notice about it. Then make up one reason a reader might open each book.

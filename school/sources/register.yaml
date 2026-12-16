@@ -2,6 +2,7 @@
 # quran.snapshot.json and hadith.yaml. Everything here is printed on the public Sources page, so it
 # is written for a reader: no file names, and nothing that is not true today.
 works:
+
   - id: tanzil-quran
     title: "Tanzil Quran Text (Uthmani, version 1.1)"
     holder: Tanzil Project
@@ -21,13 +22,13 @@ works:
     holder: "Muhammad ibn Ismail al-Bukhari (d. 256 AH / 870 CE)"
     use: "Reports cited by number and described in the school's own words."
     rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
-    status: "Numbering follows the widely used continuous numbering. The AI that wrote the course checked each report's number, narrator and subject in an open hadith dataset. No scholar has confirmed them in a printed edition."
+    status: "Numbering follows the widely used continuous numbering. The AI that wrote the course checked each report's number, narrator and subject in an open hadith dataset. No scholar has confirmed them in a printed edition. For Hadith 7, the compiler's dates and the arrangement come from the museum's records, which cite the Encyclopaedia of Islam, volume 1, page 1360."
   - id: sahih-muslim
     title: "Sahih Muslim"
     holder: "Muslim ibn al-Hajjaj (d. 261 AH / 875 CE)"
     use: "Reports cited by number and described in the school's own words."
     rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
-    status: "Numbered as in the edition of Muhammad Fuad Abd al-Baqi. The AI that maintains the courses read the reports it cites in an open hadith dataset on 16 December 2026; each says what was read. No scholar has confirmed it in a printed edition. Where the museum's own record of a report has an open question, the source list of the course that cites it says so."
+    status: "Numbered as in the edition of Muhammad Fuad Abd al-Baqi. The AI that maintains the courses read the reports it cites in an open hadith dataset on 16 December 2026; each says what was read. No scholar has confirmed it in a printed edition. Where the museum's own record of a report has an open question, the source list of the course that cites it says so. For Hadith 7, the compiler's dates and the arrangement come from the museum's records, which cite the Encyclopaedia of Islam, volume 7, pages 690 and 745."
   - id: museum-records
     title: "Islam Museum knowledge graph"
     holder: "Islam Museum"
@@ -96,7 +97,37 @@ works:
     link: "https://sunnah.com/abudawud"
     use: "One report in Islamic Studies 7, about when a person becomes answerable, cited by number and described in the school's own words."
     rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
-    status: "Unlike al-Bukhari and Muslim, this collection holds reports of different strength, so the grading is stated. The AI that writes the courses read the report and al-Albani's grading on sunnah.com on 16 December 2026. No scholar has checked it for the school."
+    status: "Unlike al-Bukhari and Muslim, this collection holds reports of different strength, so the grading is stated. The AI that writes the courses read the report and al-Albani's grading on sunnah.com on 16 December 2026. No scholar has checked it for the school. For Hadith 7, the facts about the compiler and the book come from the museum's record of Abu Dawud, which cites the Encyclopaedia of Islam, volume 1, page 133; the school did not open the reference work."
+  - id: jami-al-tirmidhi
+    title: "Al-Jami of al-Tirmidhi"
+    holder: "Abu Isa Muhammad al-Tirmidhi (d. 279 AH / 892 CE)"
+    use: "Named in Hadith 7 as one of the Six Books. No report is quoted from it."
+    rights: "The Arabic work is in the public domain. No translation is reproduced."
+    status: "The facts about it (author, dates, how it is arranged) were taken from the museum's records, which cite reference works. The AI that writes the courses did not read the collection itself for this course. Those records cite the Encyclopaedia of Islam, volume 10, page 579; the school did not open the reference work."
+  - id: sunan-al-nasai
+    title: "Sunan al-Nasai"
+    holder: "Ahmad ibn Shuayb al-Nasai (d. 303 AH / 915 CE)"
+    use: "Named in Hadith 7 as one of the Six Books. No report is quoted from it."
+    rights: "The Arabic work is in the public domain. No translation is reproduced."
+    status: "The facts about it (author, dates, how it is arranged) were taken from the museum's records, which cite reference works. The AI that writes the courses did not read the collection itself for this course. Those records cite the Encyclopaedia of Islam, volume 7, page 1023; the school did not open the reference work."
+  - id: sunan-ibn-majah
+    title: "Sunan Ibn Majah"
+    holder: "Muhammad ibn Yazid ibn Majah (d. 273 AH / 887 CE)"
+    use: "Named in Hadith 7 as counted by most later scholars as the sixth of the Six Books. No report is quoted from it."
+    rights: "The Arabic work is in the public domain. No translation is reproduced."
+    status: "The facts about it (author, dates, how it is arranged) were taken from the museum's records, which cite reference works. The AI that writes the courses did not read the collection itself for this course. Those records cite the Oxford Dictionary of Islam and the TDV Islam Encyclopaedia; the school did not open the reference work."
+  - id: muwatta-malik
+    title: "Al-Muwatta"
+    holder: "Malik ibn Anas (d. 179 AH / 795 CE)"
+    use: "Named in Hadith 7 as an early book of reports and law. No report is quoted from it."
+    rights: "The Arabic work is in the public domain. No translation is reproduced."
+    status: "The facts about it (author, dates, how it is arranged) were taken from the museum's records, which cite reference works. The AI that writes the courses did not read the collection itself for this course. Those records cite the Encyclopaedia of Islam; the school did not open the reference work."
+  - id: musnad-ahmad
+    title: "Al-Musnad"
+    holder: "Ahmad ibn Hanbal (d. 241 AH / 855 CE)"
+    use: "Named in Hadith 7 as a collection arranged by the first narrator. No report is quoted from it."
+    rights: "The Arabic work is in the public domain. No translation is reproduced."
+    status: "The facts about it (author, dates, how it is arranged) were taken from the museum's records, which cite reference works. The AI that writes the courses did not read the collection itself for this course. Those records cite the Encyclopaedia of Islam, volume 1, page 295; the school did not open the reference work."
   - id: shia-ghadir
     title: "Ghadir Khumm: Meaning and Implication"
     holder: "Ahlul Bayt Digital Islamic Library Project (al-islam.org), with excerpts from Shi'i scholars"

@@ -8,6 +8,13 @@ uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 `ih-g06` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, 113 findings settled or
 deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
 the succession unit, the Elephant year and the treaty lessons.
+## Hadith 7, 16 December 2026
+
+`hd-g07` ("How did it reach us?", 32 lessons) is released in the repository on the same route: ChatGPT and Gemini
+reviewed all of it, every medium or worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed
+it off as an AI. No teacher or scholar has reviewed it. A person should look first at lesson 24 (the report about
+wood set in a neighbour's wall), the facts about the collections in Unit 3, the reading of 6016 and 6017, and the
+safety wording about visits and emergencies in Units 6 and 7. It goes live only at your next school deploy.
 
 ## Islamic Studies 7, 16 December 2026
 

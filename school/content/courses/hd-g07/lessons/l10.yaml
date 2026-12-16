@@ -1,0 +1,171 @@
+id: hd-g07.u3.l10
+unit: hd-g07.u3
+number: 10
+slug: by-topic-or-by-first-narrator
+title: Two ways to fill a shelf
+question: "How can a book be arranged?"
+outcome:
+  id: hd-g07.u3.o2
+  can: compare a book arranged by topic with one arranged by first narrator
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: topic, term: arranged by topic, plain: "reports are placed by what they are about" }
+  - { id: first, term: first narrator, plain: "here, the person who passed the report on from Prophet Muhammad, at the start of its chain" }
+sources: ["h:bukhari-6014", "h:bukhari-6015", "w:sahih-al-bukhari", "w:musnad-ahmad"]
+
+steps:
+  - id: open
+    title: A box of cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up class has a box of advice cards. Each card has a subject, such as "sharing" or "tidying", and the name of the person who first gave the advice. The class wants to make the cards into a book.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Mina wants to read every card about sharing. Which order of pages would help her most?"
+        options:
+          - id: subject
+            text: Pages grouped by subject, with the sharing cards placed together.
+            correct: true
+            feedback: "Yes. The order of the pages matches what she is looking for."
+          - id: person
+            text: Pages grouped by who gave the advice, with each person's cards together.
+            feedback: "That helps when you know the person. Mina knows the subject, and sharing cards could sit under many names."
+          - id: date
+            text: Pages kept in the order in which the cards happened to go into the box.
+            feedback: "That order says nothing about subject, so she would have to look at each page."
+        unsure: "What does Mina already know: a subject or a name?"
+        hint: "Ask what she would look for first."
+
+  - id: read
+    title: Two real books
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Al-Bukhari's *Sahih* is arranged by topics. Ahmad ibn Hanbal, who died in 241 AH (855 CE), has a collection called *al-Musnad*. It is arranged by the name of the first narrator, not by topic. His son Abdullah gathered and arranged much of it.
+
+          A reference gives a collection, a number and a narrator. The arrangement is a different thing: it is the plan that decides which report sits next to which.
+      - type: text
+        text: |
+          Think about what you bring to a shelf. If you know the subject, a topic book gives you a place to start. If you know who first passed a report on, a book by narrator does. Neither plan is better for every search.
+      - type: gloss
+        term: topic
+      - type: gloss
+        term: first
+      - type: more
+        title: A book by topic
+        source: "w:sahih-al-bukhari"
+        text: "Sahih al-Bukhari is arranged by topics, so reports on one subject can be looked for together."
+      - type: more
+        title: A book by narrator
+        source: "w:musnad-ahmad"
+        text: "In al-Musnad, you look for the name of the first narrator. A subject can appear under more than one name."
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: One teaching, first narrator Aishah
+        teach: |
+          Sahih al-Bukhari, number 6014, narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir.
+      - type: source
+        ref: "h:bukhari-6015"
+        teach_heading: The same teaching, another narrator
+        teach: |
+          Sahih al-Bukhari, number 6015, is the same teaching about Jibril and the neighbour, narrated by Ibn Umar.
+      - type: example
+        title: A worked example
+        setup: "Imagine filing these two reports in two made-up folders."
+        moves:
+          - { label: Folder by topic, text: "Both go behind the tab \"neighbours\", side by side." }
+          - { label: Folder by narrator, text: "One goes behind \"Aishah\" and the other behind \"Ibn Umar\"." }
+          - { label: Take care, text: "This is a teaching sketch. It does not show where any real book puts them." }
+      - type: figure
+        asset: hd-g07-u3-two-orders
+
+  - id: try
+    title: Which way in?
+    minutes: 3
+    blocks:
+      - type: case
+        id: way-in
+        evidence: guided
+        prompt: "You are searching a book. Choose what you already know."
+        branches:
+          - id: subject
+            label: I know the subject, but no names.
+            outcome: "A book arranged by topic lets you go to the subject. In a book arranged by first narrator, the subject could be under many names."
+            follow:
+              type: choice
+              id: subject-book
+              prompt: "Which of the two books is arranged in a way that starts from the subject?"
+              options:
+                - { id: bukhari, text: "Al-Bukhari's Sahih.", correct: true, feedback: "Yes. It is arranged by topics." }
+                - { id: musnad, text: "Ahmad's al-Musnad.", feedback: "Al-Musnad is arranged by the name of the first narrator." }
+              unsure: "One of the two is arranged by topics."
+              hint: "Ask which book is ordered by what a report is about."
+          - id: name
+            label: I know the first narrator, but not the subject.
+            outcome: "A book arranged by first narrator lets you go to the name. In a book arranged by topic, that name could turn up in many places."
+            follow:
+              type: choice
+              id: name-book
+              prompt: "Which of the two books is arranged in a way that starts from the first narrator?"
+              options:
+                - { id: musnad, text: "Ahmad's al-Musnad.", correct: true, feedback: "Yes. It is arranged by the first narrator's name." }
+                - { id: bukhari, text: "Al-Bukhari's Sahih.", feedback: "His Sahih is arranged by topics." }
+              unsure: "One of the two is arranged by names."
+              hint: "Ask which book is ordered by who passed the report on."
+
+  - id: repair
+    title: Order is not strength
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might think, "A tidy book by topic must hold stronger reports." The order of pages does not tell you that. It tells you how to find things. How strong a report is belongs to scholars' study, and the shelf order cannot answer it.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up club book of bicycle tips is arranged by who gave each tip. Sam wants all the tips about brakes and does not know who gave them. What must Sam expect?"
+        options:
+          - id: several
+            text: To look through several people's sections, since brake tips may be in any of them.
+            correct: true
+            feedback: "Yes. The order follows people, so one subject can be spread out."
+          - id: together
+            text: To find the brake tips together, since books always group a subject in one place.
+            feedback: "Not every book does. This one is arranged by who gave each tip."
+          - id: none
+            text: To find no brake tips, since a book arranged by people does not include subjects.
+            feedback: "The tips still have subjects. The pages are just not sorted by them."
+        reason:
+          prompt: Why?
+          options:
+            - { id: order, text: "The pages are sorted by giver, so the subject does not set the place.", correct: true, feedback: "Yes. You reasoned from the arrangement that was stated." }
+            - { id: weak, text: "Books arranged by people hold weaker tips that are harder to find.", feedback: "Nothing about the order tells you how good a tip is." }
+            - { id: long, text: "Brake tips are long, so they are usually split between many people.", feedback: "Nothing says anything about their length." }
+        unsure: "What decides which page a tip goes on in this book?"
+        hint: "Ask what the book was sorted by, and what Sam knows."
+        retry:
+          prompt: "Another one. A made-up cookery book is arranged by dish type. Noor knows only that her uncle gave some recipes. What must Noor expect?"
+          options:
+            - { id: many, text: "To look through several dish sections for his name.", correct: true, feedback: "Yes. The order follows dishes, so one person's recipes can be spread out." }
+            - { id: one, text: "To find all of his recipes side by side at the front.", feedback: "Nothing puts them together. The book is arranged by dish type." }
+            - { id: never, text: "To find no names, because the book is sorted by dish.", feedback: "A book sorted by dish can still name who gave each recipe." }
+
+recall:
+  - { id: hd-g07.u3.l10.r1, q: "How are al-Bukhari's Sahih and Ahmad's al-Musnad arranged?", a: "The Sahih is arranged by topics. Al-Musnad is arranged by the name of the first narrator." }
+  - { id: hd-g07.u3.l10.r2, q: "Does the order of a book show how strong its reports are?", a: "No. The order shows how to find reports. Judging strength is scholars' work." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write six slips of made-up advice. Give each a subject and a made-up giver. Lay them out by subject, then by giver. Each time, find all the slips about one subject and count how many places you had to look.
