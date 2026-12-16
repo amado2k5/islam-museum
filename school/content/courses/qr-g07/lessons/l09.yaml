@@ -1,0 +1,145 @@
+id: qr-g07.u3.l9
+unit: qr-g07.u3
+number: 9
+slug: birds-held-above
+title: Birds held above
+question: What should we notice about the birds?
+outcome:
+  id: qr-g07.u3.o1
+  can: tell what can be seen about the birds apart from what verse 67:19 teaches about them
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: uphold, term: uphold, plain: "to hold something up, so that it does not fall" }
+  - { id: beneficent, term: the Beneficent, plain: "a name of Allah in this translation, about His great goodness and mercy" }
+  - { id: observe, term: observe, plain: "to notice something carefully with your senses" }
+sources: ["q:67:19", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Two notes about one sky
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class reading corner has a task about surah al-Mulk. One pupil writes, "A bird opens its wings and closes them." Another writes, "Nothing holds the bird up except Allah, the Beneficent." A third asks, "Are these the same kind of sentence?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect is different about the first two notes?
+        options:
+          - { id: kinds, text: "One can be checked by watching; the other is what a verse teaches.", correct: true, feedback: "That is the difference to look for. Now read the verse and see how it holds both together." }
+          - { id: opposite, text: "One is about real birds and the other is about birds in a story.", feedback: "Both notes are about birds in the sky. Ask how a person would come to know each one." }
+          - { id: length, text: "One is a full sentence and the other is only a heading for it.", feedback: "Both are full sentences. Ask how a person would come to know each one." }
+        unsure: "Ask yourself: how would I find out whether each note is right?"
+        hint: "Ask of each note: how do I know this?"
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:19"
+        teach_heading: What this verse says
+        teach: |
+          The verse asks whether they have not seen the birds above them, spreading out their wings and closing them. It says that nothing upholds them except the Beneficent, and that He is the Seer of all things.
+        applies: |
+          The lesson uses the verse to practise two steps: look carefully, then read what the verse teaches about what you see. The verse is not a lesson in how wings work.
+      - type: gloss
+        term: uphold
+      - type: gloss
+        term: beneficent
+      - type: gloss
+        term: observe
+      - type: text
+        text: |
+          Ibn Kathir explains that the birds spread and fold their wings and are held by the mercy of Allah. So the movement you can watch and the care the verse speaks of belong together.
+      - type: more
+        title: Ibn Kathir's commentary
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir explains this verse by speaking of birds that spread their wings and fold them in the air, held there by the mercy of Allah."
+      - type: text
+        text: |
+          A safe way to check a sentence is to ask where it came from. If your eyes gave it to you, it is something you observed. If the verse gave it, read the verse again and compare the words. If neither gave it, treat it as a guess and leave it out.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"The bird stretches out its wings, and Allah sees it.\""
+        moves:
+          - { label: Split, text: "There are two ideas: the wings stretch out, and Allah sees." }
+          - { label: Watch, text: "A person can observe the wings stretching out." }
+          - { label: Read, text: "That Allah sees comes from the verse, which calls Him the Seer of all things." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Before you sort, keep one idea in mind. A sentence can be true and still be in the wrong column. The question here is how you came to know it.
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Where does each sentence come from?
+        categories:
+          - { id: watch, label: "You can observe it" }
+          - { id: verse, label: "The verse says it" }
+          - { id: added, label: "Someone added it" }
+        items:
+          - { id: a, text: "A pigeon over the yard flapped its wings twice.", category: watch, feedback: "This is one thing seen at one time. The verse does not report it." }
+          - { id: b, text: "That pigeon then landed on the fence.", category: watch, feedback: "You could watch this happen. The verse does not report it." }
+          - { id: c, text: "Nothing upholds the birds except the Beneficent.", category: verse, feedback: "This is what the verse says about what you see." }
+          - { id: d, text: "Allah is the Seer of all things.", category: verse, feedback: "The verse ends with this." }
+          - { id: e, text: "Only large birds are meant by this verse.", category: added, feedback: "The verse speaks of the birds above them and picks out no size." }
+        hint: "Ask: can my eyes check it, do the words of the verse give it, or neither?"
+
+  - id: repair
+    title: Mend a mix-up
+    minutes: 2
+    blocks:
+      - type: choice
+        id: mixup
+        evidence: guided
+        prompt: "A classmate says, \"I watched a bird and could see its wings, so the whole verse is only about what eyes can see.\" What is a good reply?"
+        options:
+          - { id: both, text: "\"The wings can be seen, and the verse also teaches who upholds the birds and sees all things.\"", correct: true, feedback: "Yes. Watching gives one part. The verse says more than the eye reports." }
+          - { id: eyes, text: "\"That is right, because a verse that mentions seeing is only asking us to look and nothing more.\"", feedback: "The verse asks about seeing and then goes on to say who upholds the birds. Read to the end." }
+          - { id: skip, text: "\"Then there is no need to watch birds, since the verse has nothing to do with what we can see.\"", feedback: "The verse points to birds that can be seen, spreading and closing their wings." }
+        unsure: "Which words of the verse come after the part about the wings?"
+        hint: "Ask what the verse says after it mentions the wings."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Your group makes a poster with a column headed \"What we watched\". Which sentence belongs in it?"
+        options:
+          - { id: glide, text: "A bird kept its wings spread while it moved across the sky.", correct: true, feedback: "Yes. This reports only a movement that eyes can check." }
+          - { id: held, text: "A bird was upheld by nothing except the Beneficent.", feedback: "This is true to the verse, but it is what the verse teaches. Put it in a column for the verse." }
+          - { id: felt, text: "A bird spread its wings because it felt glad that day.", feedback: "No one watching can see why a bird felt anything. This adds a guess." }
+        reason:
+          prompt: Why does your sentence belong there?
+          options:
+            - { id: eye, text: "Eyes can check it, and it adds no cause or meaning.", correct: true, feedback: "Yes. That is what a watched sentence does." }
+            - { id: verse, text: "It uses the same idea as the verse, so it must be seen.", feedback: "A verse can teach what eyes do not report." }
+            - { id: nice, text: "It is the most interesting sentence to put on a poster.", feedback: "Interest does not show how we know a sentence." }
+        unsure: "Could a person who has not read the verse report this after watching?"
+        hint: "Ask: could eyes alone check every part of it?"
+        retry:
+          prompt: "The next column is headed \"What the verse teaches\". Which sentence belongs in it?"
+          options:
+            - { id: seer, text: "Allah is the Seer of all things.", correct: true, feedback: "Yes. The verse ends by saying this." }
+            - { id: three, text: "Three birds flew past the window.", feedback: "That is something a person watched, and the verse gives no number." }
+            - { id: tired, text: "Birds close their wings when tired.", feedback: "The verse mentions closing wings but gives no such reason." }
+
+recall:
+  - { id: qr-g07.u3.l9.r1, q: "What two movements of wings does verse 67:19 mention?", a: "Spreading them out and closing them." }
+  - { id: qr-g07.u3.l9.r2, q: "According to verse 67:19, who upholds the birds?", a: "Only the Beneficent. The verse also says He is the Seer of all things." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "I can observe" and "The verse teaches". Put two sentences about birds in each. Check the second column against verse 67:19 in a printed translation or with a trusted adult, and cross out anything you added. You do not need to watch a real bird; if you do, watch from where you already are.

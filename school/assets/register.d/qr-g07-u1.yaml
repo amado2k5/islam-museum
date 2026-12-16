@@ -1,0 +1,38 @@
+# Qur'an 7, unit 1 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: qr-g07-u1-tag-card
+    kind: diagram
+    file: qr-g07-u1-tag-card.svg
+    status: original
+    title: The four parts of a tag
+    concept: "A tag records the place, what was found, the next letter and the rule."
+    alt_before: "A diagram of a card with four numbered rows: 1 Place, verse and word numbers. 2 Found, nun sakinah or tanwin. 3 Next letter, the letter that follows. 4 Rule, fill in later."
+    text_equivalent:
+      - "The first row is the place: the verse and the word numbers."
+      - "The second row is what was found: a nun sakinah or a tanwin."
+      - "The third row is the next letter, the one that follows."
+      - "The fourth row is the rule, to be filled in later."
+    caption: "A teaching sketch of a tag card. It is a study aid, not a rule book."
+    misconception: "That filling in a card checks how the verse is recited."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher of recitation to confirm the four parts are a sound way to record a place, and that the card reads at phone width."
+    used_in: [qr-g07.u1, qr-g07.u1.l4]
+  - id: qr-g07-u1-finding-chart
+    kind: diagram
+    file: qr-g07-u1-finding-chart.svg
+    status: original
+    title: Is it a nun sakinah?
+    concept: "A nun is sakinah when it carries no vowel mark; a written sukun is not required."
+    alt_before: "A flow chart. It starts at: you see a nun. A question asks: does it carry a vowel mark, or a doubled mark? If yes, it is not a nun sakinah. If no, it is a nun sakinah, with or without a small round sukun."
+    text_equivalent:
+      - "Start when you see a nun letter."
+      - "Ask: does it carry a vowel mark, single or doubled?"
+      - "If yes, it is not a nun sakinah. A doubled mark means tanwin."
+      - "If no, it is a nun sakinah, whether or not a small round sukun is written."
+    caption: "A teaching sketch for this printed text. Other printings may mark things differently."
+    misconception: "That only a nun with a written sukun counts."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher of recitation to confirm the test matches how this Tanzil text prints a nun, and that the chart reads at phone width."
+    used_in: [qr-g07.u1.l2]

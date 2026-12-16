@@ -161,3 +161,10 @@ Same rules as above. Reports: al-Bukhari 13, 39, 52, 59, 100, 893, 2320, 2363, 2
 reproduced. The new verses of the Pickthall English were compared with the 1930 scan (5:2 and 29:46 are shown as
 printed). Ibn Kathir (abridged) on quran.com was read for 16:43 and 76:8 and nothing is quoted from it. 16 drawings
 were written as SVG code by an AI system. No recording exists. This is not legal advice.
+
+## Qur'an 7 (`qr-g07`), 16 December 2026
+
+Text and drawings are the school's own (CC BY-SA 4.0). Verses 67:15 to 30 are the museum's frozen Tanzil records,
+shown unchanged, with Pickthall's 1930 English (67:22 restored from the printed page). The four rules are restated
+from al-Jamzuri's Tuhfat al-Atfal (public domain); Ibn Kathir's abridged commentary was read and nothing quoted. No
+recording is used or made.

@@ -16,3 +16,5 @@ mark.qw { background: var(--gold-tint); color: inherit; text-decoration: underli
 @media print {
   mark.qw { background: none; }
 }
+/* Room for small recitation marks under a marked or numbered word. */
+.verse-words .quran { line-height: 2.8; }
