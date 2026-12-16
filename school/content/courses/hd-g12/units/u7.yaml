@@ -31,7 +31,7 @@ investigation:
       blocks:
         - type: story
           text: |
-            Four adult students share a kitchen. Omar has missed his cleaning turn twice. On the wall, Zara has written that none of you truly has faith until they love for their brother what they love for themselves, and under it: "So Omar, what does that make you?" Nobody has asked Omar why he missed his turns.
+            Four students share a kitchen. Omar has missed his cleaning turn twice. On the wall, Zara has written that true belief is tied to wanting for one's brother the good one wants for oneself, and under it: "So Omar, what does that make you?" Nobody has asked Omar why he missed his turns.
         - type: sort
           id: kitchen
           evidence: guided
@@ -53,7 +53,7 @@ investigation:
         - type: source
           ref: "h:bukhari-13"
           teach: |
-            A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves.
+            A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that true belief is tied to wanting for one's brother the good one wants for oneself.
         - type: source
           ref: "h:muslim-47"
           teach: |
@@ -192,7 +192,7 @@ checks:
         type: choice
         prompt: "Which sentence cites this report fairly to a friend who asked about it?"
         options:
-          - { id: keep, text: "Leave what is not your concern; al-Tirmidhi calls this report unusual.", correct: true, feedback: "Yes. It gives the teaching and keeps the collector's remark as his." }
+          - { id: keep, text: "Tirmidhi 2317 urges leaving what is not your concern; he calls it unusual, al-Albani sound, Zubayr Ali Zai weak (open dataset).", correct: true, feedback: "Yes. It gives the teaching and keeps the collector's remark as his." }
           - { id: sure, text: "It orders you to stay out of other people's lives, and nobody at all doubts that.", feedback: "It adds an order and removes the dispute." }
           - { id: false, text: "It is unusual, which means al-Tirmidhi says it should not be repeated.", feedback: "His remark is about the route he knows it by, not a ban." }
         unsure: "What does the report say, and what does its collector say about it?"

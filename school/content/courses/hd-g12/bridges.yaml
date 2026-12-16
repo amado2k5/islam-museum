@@ -15,7 +15,7 @@ cards:
       unsure: "In which books could a number 45 be found?"
       hint: "Ask what the number counts within."
     example: |
-      "Sahih Muslim 45, narrated by Anas ibn Malik, read in the open hadith dataset, 16 December 2026."
+      "Sahih Muslim 45, narrated by Anas ibn Malik, read in the fawazahmed0 hadith-api dataset, commit df57907, 16 December 2026."
     used_in: "Units 1, 2 and 8."
   - id: hd-g12.bridge.voices
     title: Quotation, paraphrase, comment
@@ -32,7 +32,7 @@ cards:
       unsure: "Whose thought is the sentence?"
       hint: "Ask who is speaking."
     example: |
-      For a made-up leaflet: quotation, "Bring a bottle." Paraphrase: the leaflet asks visitors to carry water. Comment: the hall could offer a tap.
+      For a made-up leaflet: quotation, "Bring a bottle of water." Paraphrase: the leaflet asks visitors to carry water. Comment: the hall could offer a tap.
     used_in: "Units 3, 6 and 8."
   - id: hd-g12.bridge.chain
     title: Chain and text
@@ -55,12 +55,12 @@ cards:
     title: What a grading is
     minutes: 2
     idea: |
-      A **grading** is a scholar's judgement of how reliably a report has reached us, such as sound (sahih), fair (hasan) or weak (daif). It belongs to the scholar who gave it. Two scholars may judge one chain differently. A learner reports gradings and does not give them.
+      A **grading** is a scholar's judgement of how reliably a report has reached us, such as sound (sahih), fair (hasan) or weak (daif). You may also meet da'if written for weak, gharib (unusual: known by one route), hasan sahih (al-Tirmidhi's own double label, whose meaning scholars discuss) and sahih li-ghayrihi (sound because of other supporting reports). A grading belongs to the scholar who gave it. Two scholars may judge one chain differently. A learner reports gradings and does not give them.
     question:
       id: whose
       prompt: "Which sentence reports a grading honestly?"
       options:
-        - { id: named, text: "\"A named scholar calls this chain weak; I read that in a dataset.\"", correct: true, feedback: "Yes. It says who judged and where you read it." }
+        - { id: named, text: "\"Zubayr Ali Zai grades Tirmidhi 2317 weak; I read that in the open hadith dataset.\"", correct: true, feedback: "Yes. It says who judged and where you read it." }
         - { id: mine, text: "\"This chain looks weak to me, since it is rather long.\"", feedback: "Length does not show weakness, and judging a chain needs training." }
         - { id: all, text: "\"Everyone knows this report is weak, so do not use it.\"", feedback: "No scholar is named, so the claim cannot be checked." }
       unsure: "Whose judgement is each sentence?"

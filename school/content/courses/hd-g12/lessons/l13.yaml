@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: chain, term: chain, plain: "the list of people who passed a report on, one to the next" }
   - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad as a believer and died as one" }
-  - { id: mursal, term: mursal, plain: "a report that a person of a later generation gives from Prophet Muhammad without naming who was between them" }
+  - { id: mursal, term: mursal, plain: "a report that a Successor (a person who met Companions but not Prophet Muhammad) gives from him without naming who was between them" }
 sources: ["h:tirmidhi-2318"]
 
 steps:
@@ -45,14 +45,14 @@ steps:
       - type: source
         ref: "h:tirmidhi-2318"
         teach: "Jami al-Tirmidhi 2318 reports that leaving what does not concern one is part of the excellence of a person's Islam. Ali ibn al-Husayn, a man of a later generation, relates it and names no Companion between himself and Prophet Muhammad."
-        applies: "Al-Tirmidhi also says that others report it this way, and that to him this is more correct than a chain through Abu Salamah. He adds that Ali ibn al-Husayn did not meet Ali ibn Abi Talib."
+        applies: "Al-Tirmidhi also says that others report it this way, and that to him this is more correct than a chain through Abu Salamah."
       - type: gloss
         term: mursal
       - type: text
         text: |
           The chain as read is: Qutaybah, from Malik, from al-Zuhri, from Ali ibn al-Husayn. Then comes Prophet Muhammad, with no name in between.
 
-          Such a report is called mursal. The gap is a fact about the chain on the page. It is not, by itself, a verdict that the teaching is false, and a learner does not give one.
+          Such a report is commonly called mursal when the person is a Successor, someone of the generation after the Companions; scholars have also used the word more widely. More than one name may be missing. The gap is a fact about the chain on the page. It is not, by itself, a verdict that the teaching is false, and a learner does not give one.
 
           Some argue that a gap should not trouble a reader if the teaching is good. Others would say that a chain is how we ask who heard it. Both points matter, and neither lets you fill the name in. Your honest note says which name is missing, where you read the chain, and that an open dataset is not a printed scholarly edition.
       - type: figure

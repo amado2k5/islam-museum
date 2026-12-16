@@ -43,7 +43,7 @@ steps:
         ref: "h:tirmidhi-2007"
         teach_heading: What the report and its labels say
         teach: |
-          Jami al-Tirmidhi 2007, narrated by Hudhayfah, says not to be people with no mind of their own, who do whatever others do, good or wrong. Make up your mind to do good when people do, and not to do wrong when they do. Al-Tirmidhi calls it fair and unusual, known to him only by this route.
+          Jami al-Tirmidhi 2007, narrated by Hudhayfah, says not to be people with no mind of their own, who do whatever others do, good or wrong. Make up your mind to do good when people do, and not to act unjustly when they do. Al-Tirmidhi calls it fair and unusual, known to him only by this route.
         applies: |
           As recorded in the open dataset: Ahmad Shakir and al-Albani call it weak, Bashar Awwad Maruf fair, and Zubayr Ali Zai calls its chain fair.
       - type: gloss
@@ -54,7 +54,7 @@ steps:
         text: |
           A sentence that carries a dispute has five parts: what the report says, in your words; collection, number and narrator; the collector's remark; the named gradings; and where you read it.
 
-          Note one difference. Zubayr Ali Zai's label here is about the chain. Keep that word.
+          Recording that a disputed report exists, passing on a teaching that stands on other firm ground, and relying on the disputed report itself are three different things; the last needs scholarly judgement beyond this course. Note one difference. Zubayr Ali Zai's label here is about the chain. Keep that word.
 
           Your sentence does not have to settle anything. Its job is to let a reader see, at once, that judgements differ and whose they are, and then to go and check. If space is short, keep two named gradings and say that others are listed.
       - type: example
@@ -110,7 +110,7 @@ steps:
         evidence: independent
         prompt: "Samir posts to a school reading group about following the crowd. Which line cites well?"
         options:
-          - { id: full, text: "Tirmidhi 2007, from Hudhayfah: al-Albani calls it weak, Bashar Awwad Maruf fair (open dataset).", correct: true, feedback: "Yes. Reference, two named views and the place read, in one line." }
+          - { id: full, text: "Tirmidhi 2007, Hudhayfah, against blind following: he calls it fair and unusual; al-Albani weak, Maruf fair (open dataset).", correct: true, feedback: "Yes. Reference, two named views and the place read, in one line." }
           - { id: soft, text: "Tirmidhi 2007, from Hudhayfah: this report is fair and unusual, so anyone can rely on it fully.", feedback: "Fair and unusual is al-Tirmidhi's remark. It is stated as the writer's own and hides the weak labels." }
           - { id: hard, text: "Tirmidhi 2007, from Hudhayfah: a report that scholars have rejected, so do not quote it.", feedback: "Not all the named people call it weak, and telling others what not to do goes beyond citing." }
           - { id: bare, text: "Hudhayfah said to think for yourself, according to many books of hadith and scholars.", feedback: "No number, no collection and vague support." }

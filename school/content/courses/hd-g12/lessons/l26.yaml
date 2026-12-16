@@ -27,7 +27,7 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: The report is real. Is that enough reason to say it to him tonight?
+        prompt: The saying is recorded, and scholars grade it differently. Is finding it reason enough to say it to him tonight?
         options:
           - { id: no, text: "No. Saying something true can still hurt, so the moment matters.", correct: true, feedback: "Yes. Whether to cite is a separate question from whether the report exists." }
           - { id: yes, text: "Yes. A real report helps whoever hears it, at any time and in any tone.", feedback: "A true thing said as a jab can push a person away from it. Think about what Zara is trying to do." }
@@ -98,7 +98,7 @@ steps:
       - type: safety
         title: When you must speak
         text: |
-          If someone may be in danger, or is being hurt or threatened, do not stay quiet. Tell a trusted adult or the emergency services. Leaving what does not concern you never means ignoring a person who is unsafe.
+          If you or someone else is being hurt, threatened or controlled, tell a trusted adult; if that person does not help, tell another. In immediate danger, contact the local emergency services as soon as it is safe. You do not need to prove anything first. Do not meet or privately message people you only know online.
 
   - id: transfer
     title: Try somewhere new

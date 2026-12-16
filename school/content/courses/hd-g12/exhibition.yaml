@@ -4,7 +4,7 @@ minutes: 90
 intro: |
   This is the last piece of the course, and it is yours. You choose one report about everyday conduct, trace it in at least two collections, compare what each says, record any grading with its author, and write an annotated dossier with an essay of about 700 to 1,000 words. Then you give a three-minute talk and revise once.
 
-  Take several sittings; 90 minutes is a minimum. Use only the reports on this page or in the course. Nobody collects your work and there is nothing to upload. It is worth asking a teacher or another adult you trust to read it.
+  Take several sittings; 90 minutes is a minimum. The two models below are short excerpts, not a whole dossier. If you can open a printed edition or the dataset with a trusted adult, compare one entry yourself and record what you opened; if not, say that you worked from the course's descriptions. Use only the reports on this page or in the course. Nobody collects your work and there is nothing to upload. It is worth asking a teacher or another adult you trust to read it.
 steps:
   - title: Choose a report.
     text: "Pick one source card, one place card and one case card. Write the question your dossier answers. About 10 minutes."
@@ -23,9 +23,9 @@ cards:
     - { id: src-love, label: "Loving for one's brother", ref: "h:bukhari-13", prompt: "Which other collections carry this report, and where does a narrator hesitate over a word?" }
     - { id: src-nasihah, label: "Religion is sincere good will", ref: "h:muslim-55", prompt: "To whom is the good will owed, and how do other versions word the list?" }
     - { id: src-speech, label: "Good words or silence", ref: "h:muslim-47", prompt: "What does this version say a believer does?" }
-    - { id: src-concern, label: "Leaving what does not concern you", ref: "h:tirmidhi-2317", prompt: "What do different scholars say about this chain, and what did al-Tirmidhi say?" }
-    - { id: src-follow, label: "Not following blindly", ref: "h:tirmidhi-2007", prompt: "What do the named scholars say, and how would you cite this honestly?" }
-    - { id: src-character, label: "Good character", ref: "h:tirmidhi-1987", prompt: "What three things does this report ask?" }
+    - { id: src-love-muslim, label: "Brother or neighbour", ref: "h:muslim-45", prompt: "Compare this with another collection's wording." }
+    - { id: src-nasihah-hurayrah, label: "Good will, from another Companion", ref: "h:tirmidhi-1926", prompt: "What differs from the version in Sahih Muslim?" }
+    - { id: src-speech-bukhari, label: "Speech, in al-Bukhari", ref: "h:bukhari-6018", prompt: "How does it compare with the version in Sahih Muslim?" }
   places:
     - { id: place-library, label: "A library desk", prompt: "Where could you look up a printed edition, and whom could you ask?", caution: "Say what you actually opened. A catalogue entry is not the book." }
     - { id: place-table, label: "A family table", prompt: "Someone quotes a saying with no source. How do you respond kindly?", caution: "Do not embarrass anyone." }
@@ -38,14 +38,14 @@ cards:
     - { id: case-notfound, label: "Not found", prompt: "You cannot find a saying your relative often repeats." }
 example:
   theme: "How can I pass on a report about wishing others well without overstating it?"
-  source: "Sahih al-Bukhari 13, narrated by Anas ibn Malik, read in the open hadith dataset, 16 December 2026."
+  source: "Sahih al-Bukhari 13, narrated by Anas ibn Malik, read in the fawazahmed0 hadith-api dataset, commit df57907, 16 December 2026."
   place: "A shared chat. Note: a short message needs its reference and nothing more than the report says."
   case: "The forwarded saying. Seen: a message calls it a hadith. Not yet known: where it is recorded."
   link: "Tracing comes before passing on, and the post says what was checked."
 models:
   - level: clear
-    label: "Sahih al-Bukhari 13 and Sahih Muslim 45, both from Anas ibn Malik, say that a believer loves for his brother what he loves for himself; Muslim 45 records that a narrator was unsure between brother and neighbour. I read both in the open dataset on 16 December 2026 and checked no printed edition."
-    comment: "Clear. Two collections, the narrator, the hesitation and the limit of checking are stated. To make it strong, add the chain names, a reader's question and your own step, kept apart."
+    label: "Sahih al-Bukhari 13 and Sahih Muslim 45, both from Anas ibn Malik, say that belief is tied to wanting for one's brother what one wants for oneself; Muslim 45 records that a narrator was unsure between brother and neighbour. I read only the course's descriptions of them; I opened no dataset and no printed edition."
+    comment: "Write what you yourself opened: if you read the dataset, say so with your own date. Clear. Two collections, the narrator, the hesitation and the limit of checking are stated. To make it strong, add the chain names, a reader's question and your own step, kept apart."
   - level: strong
     label: "Excerpt: the report is in al-Bukhari 13, Muslim 45, al-Tirmidhi 2515, al-Nasai 5016 and Ibn Majah 66, from Anas through Qatadah; Muslim 45 and Ibn Majah 66 keep a doubt between brother and neighbour. Al-Tirmidhi calls 2515 sound. My own step: I apply it to a shared chat, which no version mentions. A reader may ask whether 'brother' includes people of other faiths; I have not traced a scholar's answer, so I leave it open."
     comment: "Strong. It traces widely, keeps each claim to what was read, names a grader, marks the writer's step and leaves an open question honestly."
@@ -65,7 +65,7 @@ rubric:
   - criterion: Passing on
     look: "My talk or post says more than the report."
     clear: "My talk keeps the report, my comment and my step apart."
-    strong: "I answer a careful listener's question, say what I checked and how any AI help was used, and revise."
+    strong: "My essay argues from what I traced and meets the strongest other view; I answer a careful listener, say what I checked and how any AI help was used, and revise."
 paper: "Fold two sheets into five headed parts: reference table, wordings, chain names, gradings, essay. Write the talk in notes on the back and mark every change in a second colour."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

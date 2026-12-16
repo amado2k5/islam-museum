@@ -122,7 +122,7 @@ checks:
         prompt: "Which short line keeps to the report shown?"
         options:
           - { id: full, text: "Good will is owed to God, His Book, His Messenger, Muslim leaders and people.", correct: true, feedback: "Yes. All five are kept." }
-          - { id: some, text: "Good will is owed to God and to His Messenger, and to nobody else at all besides them.", feedback: "The report names three more and says nothing of nobody else." }
+          - { id: some, text: "Good will is owed to Allah and to His Messenger, and to nobody else at all besides them.", feedback: "The report names three more and says nothing of nobody else." }
           - { id: self, text: "Good will is owed first to yourself, then to Muslim leaders and people.", feedback: "Yourself is not among those named." }
         unsure: "Count the recipients the report names."
         hint: "Check each line against the report's list."

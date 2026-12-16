@@ -9,7 +9,7 @@ lessons: [hd-g12.u4.l13, hd-g12.u4.l14, hd-g12.u4.l15, hd-g12.u4.l16]
 likely_error: "Thinking that a chain with every name filled in is enough to show that a report is sound."
 repair: "Names show a claimed path. Judging it calls on training and wide knowledge of routes and narrators, so report the named scholars' gradings and give none of your own."
 summary_points:
-  - "In a mursal report, a person of a later generation gives it from Prophet Muhammad and no name stands between."
+  - "In a mursal report, a Successor gives it from Prophet Muhammad without naming who passed it on to them."
   - "Al-Tirmidhi compares two chains and finds one more correct. Keep it his, and keep it a comparison."
   - "In the remarks here, unusual means known through one route. Fair and weak are named scholars' judgements."
   - "A learner traces and reports. A learner does not grade a chain or choose between scholars."
@@ -114,7 +114,7 @@ checks:
         type: choice
         prompt: "Which description fits a mursal report?"
         options:
-          - { id: later, text: "Given from Prophet Muhammad with no name between.", correct: true, feedback: "Yes. A person of a later generation relates it directly." }
+          - { id: later, text: "A Successor gives it from Prophet Muhammad, naming nobody between.", correct: true, feedback: "Yes. A person of a later generation relates it directly." }
           - { id: many, text: "Carried by so many people that they could not all be wrong.", feedback: "That concerns number of carriers, not a gap." }
           - { id: one, text: "Found in one printed book and nowhere else.", feedback: "That concerns books, not the names in a chain." }
         unsure: "Think of the man of a later generation."

@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: grading, term: grading, plain: "a named scholar's or collector's judgement about a report" }
-  - { id: unusual, term: unusual, plain: "in the two remarks used here, known to al-Tirmidhi through only one route" }
+  - { id: unusual, term: unusual, plain: "the Arabic gharib: in these two remarks, a transmission al-Tirmidhi knows by only one route" }
   - { id: route, term: route, plain: "one path of narrators by which a report reached a collector" }
 sources: ["h:tirmidhi-2007", "h:tirmidhi-1987"]
 
@@ -42,7 +42,7 @@ steps:
         term: grading
       - type: source
         ref: "h:tirmidhi-2007"
-        teach: "Jami al-Tirmidhi 2007, from Hudhayfah: do not be people with no mind of their own, who do good or wrong as others do; resolve to do good when people do good, and not to do wrong when they do wrong. Al-Tirmidhi calls it fair and unusual, known to him only through this route."
+        teach: "Jami al-Tirmidhi 2007, from Hudhayfah: do not be people with no mind of their own, who do good or wrong as others do; resolve to do good when people do good, and not to act unjustly when they do. Al-Tirmidhi calls it fair and unusual, known to him only through this route."
       - type: gloss
         term: route
       - type: gloss

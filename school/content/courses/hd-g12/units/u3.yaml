@@ -71,7 +71,7 @@ investigation:
             - { label: Limit, text: "Read in this school's descriptions, not in a printed edition." }
         - type: teachback
           id: build
-          prompt: "Make the full page: the three columns, rows for the recipients, a note on Abu Dawud 4944 (Tamim al-Dari, with two groups of leaders and people), and two sentences on what you do not know."
+          prompt: "Make the full page: the three columns, rows for the recipients, a note on Abu Dawud 4944 (Tamim al-Dari, which words the leaders and people twice), and two sentences on what you do not know."
           model: |
             Columns carry collection, number and narrator. Rows show Allah, His Book, His Messenger, leaders and people, and whether said three times. 4944 names leaders of the believers and of the Muslims. I do not know why the wordings differ, and I read descriptions, not an edition.
           criteria:
@@ -85,7 +85,7 @@ investigation:
           options:
             - { id: desc, text: "Read in a school's descriptions on 3 March; no edition opened.", correct: true, feedback: "Yes. It says what she saw and what she did not see." }
             - { id: orig, text: "Read in the original printed collections on 3 March.", feedback: "She read descriptions. This claims something she did not do." }
-            - { id: web, text: "Read online on 3 March, as everyone now does with reports like these.", feedback: "It names no publisher, edition or date, and says nothing a reader could check." }
+            - { id: web, text: "Read online on 3 March, as everyone now does with reports like these.", feedback: "It gives a day without a year, names no site or edition, and says nothing a reader could check." }
           unsure: "What did she actually have in front of her?"
           hint: "Ask what a reader could check from the line."
           retry:

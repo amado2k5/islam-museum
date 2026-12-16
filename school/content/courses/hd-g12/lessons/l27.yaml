@@ -14,7 +14,7 @@ terms:
   - { id: misuse, term: misuse, plain: "using something in a way that does harm or says more than it does" }
   - { id: suspicion, term: suspicion, plain: "believing something bad about someone without knowing it" }
   - { id: repair, term: repair, plain: "putting right what was said, to the people who heard it" }
-sources: ["q:49:12", "h:muslim-55"]
+sources: ["q:49:12", "h:muslim-55", "h:muslim-2589"]
 
 steps:
   - id: open
@@ -92,13 +92,17 @@ steps:
     title: Put it right
     minutes: 2
     blocks:
+      - type: more
+        title: What backbiting is
+        source: "h:muslim-2589"
+        text: "A report in Sahih Muslim (number 2589), narrated by Abu Hurayrah, says that backbiting is mentioning your brother in a way he dislikes, even if it is true, and that saying what is not true of him is slander. Telling a responsible person about abuse, a threat or harm, so that someone can be protected, is not something this course asks you to hold back."
       - type: text
         text: |
           If you have misused a report, repair it where the harm was done. Say what you claimed, say that the report does not say it, and apologise to the person. Do not demand that they accept at once.
       - type: safety
         title: If it is aimed at you
         text: |
-          If religious words are used to shame, control or frighten you or someone else, you do not have to answer alone. Talk to a trusted adult or a qualified person. If anyone is in danger, seek help at once.
+          If you or someone else is being hurt, threatened or controlled, tell a trusted adult; if that person does not help, tell another. In immediate danger, contact the local emergency services as soon as it is safe. You do not need to prove anything first. Do not meet or privately message people you only know online.
 
   - id: transfer
     title: Try somewhere new

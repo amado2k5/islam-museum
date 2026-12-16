@@ -174,7 +174,7 @@ checks:
         prompt: "Which three things does a careful note keep apart?"
         options:
           - { id: mcs, text: "Meaning, chain and source.", correct: true, feedback: "Yes. What it says, who passed it on and where you read it." }
-          - { id: aaa, text: "Author, title and year of the website.", feedback: "These can help with a source, but they are not the three." }
+          - { id: aaa, text: "Collection, number and narrator.", feedback: "These are the parts of a reference, which locate the source only." }
           - { id: ooo, text: "Opinion, ruling and advice to the reader.", feedback: "A note on a report does not give a ruling." }
         unsure: "Think of the three questions: what, who, where."
         hint: "Ask which set covers what is said and how you found it."
@@ -186,8 +186,8 @@ checks:
         prompt: "In this course, what does it mean to call a report disputed?"
         options:
           - { id: diff, text: "Named people have judged it differently.", correct: true, feedback: "Yes. The names and labels are part of the report's account." }
-          - { id: false, text: "Somebody has shown that it is certainly false.", feedback: "Disputed does not mean shown to be false." }
-          - { id: none, text: "No one has ever given it a grading.", feedback: "A dispute needs judgements that differ." }
+          - { id: false, text: "Its chain has a name missing from it.", feedback: "A missing name is a fact about a chain. Disputed speaks of differing judgements." }
+          - { id: none, text: "Its collector calls it unusual.", feedback: "Unusual is one collector's remark about routes, not a disagreement." }
         unsure: "Think about what has to exist for people to differ."
         hint: "Ask whether it speaks of difference or of a verdict."
       - id: hd-g12.u5.cb.3

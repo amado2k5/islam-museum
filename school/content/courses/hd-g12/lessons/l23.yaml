@@ -70,7 +70,7 @@ steps:
       - type: safety
         title: If replies turn harsh
         text: |
-          Post the correction once. You do not have to answer insults or messages from strangers. If someone frightens or threatens you, stop, keep what was sent and tell a trusted adult or someone you trust.
+          If you or someone else is being hurt, threatened or controlled, tell a trusted adult; if that person does not help, tell another. In immediate danger, contact the local emergency services as soon as it is safe. You do not need to prove anything first. Do not meet or privately message people you only know online.
 
   - id: try
     title: Order the parts
@@ -83,8 +83,8 @@ steps:
         items:
           - { id: said, text: "\"Last week I wrote that the report is number 40.\"" }
           - { id: wrong, text: "\"That number is wrong.\"" }
-          - { id: now, text: "\"The number I can confirm is the one on the page I opened.\"" }
-          - { id: how, text: "\"I opened the collection page today to check.\"" }
+          - { id: now, text: "\"The right number is 45.\"" }
+          - { id: how, text: "\"I checked today: Sahih Muslim 45, in the open hadith dataset.\"" }
         orders: [[said, wrong, now, how]]
         why: "A reader first hears which statement is meant, then that it was wrong, then the fix, then how it was found."
         hint: "Begin with what was said before."

@@ -87,7 +87,7 @@ steps:
           - { id: m1, text: "It asks people to leave alone what is not their concern.", category: mean, feedback: "This says what the report teaches." }
           - { id: c1, text: "Ali ibn al-Husayn names no Companion.", category: chain, feedback: "This is about who passed it on." }
           - { id: s1, text: "I read it in the open dataset.", category: src, feedback: "This says where you read it." }
-          - { id: c2, text: "Zubayr Ali Zai calls it weak.", category: chain, feedback: "A grading speaks to the report's standing, which rests on its passing on." }
+          - { id: c2, text: "Zubayr Ali Zai calls it weak.", category: chain, feedback: "A grading speaks to the report's standing, which rests on how it was passed on, by this chain or with others." }
           - { id: s2, text: "It is number 2318 in Jami al-Tirmidhi.", category: src, feedback: "This locates it." }
         hint: "Ask whether the sentence tells what is said, who passed it on, or where to find it."
 
@@ -108,7 +108,7 @@ steps:
         evidence: independent
         prompt: "Karim wants to mention 2318 in a talk about minding one's own business. Which sentence keeps the three apart?"
         options:
-          - { id: three, text: "\"Its advice is to leave what is not yours; the chain is debated; I read Tirmidhi 2318 online.\"", correct: true, feedback: "Yes. Meaning, chain and source each get their own part." }
+          - { id: three, text: "\"Its advice is to leave what does not concern you; the chain is debated; I read Tirmidhi 2318 online.\"", correct: true, feedback: "Yes. Meaning, chain and source each get their own part." }
           - { id: proof, text: "\"Because the advice is clearly right, Prophet Muhammad certainly said these words, in Tirmidhi 2318.\"", feedback: "Agreeing with the advice does not show who said it." }
           - { id: reject, text: "\"The chain is debated, so the advice in Tirmidhi 2318 is wrong and should not be followed.\"", feedback: "A debate about the chain is not a verdict on the advice." }
           - { id: borrow, text: "\"Bukhari 6018 also advises silence, so Tirmidhi 2318 is just as sound as that report.\"", feedback: "A shared theme does not pass one report's standing to another." }

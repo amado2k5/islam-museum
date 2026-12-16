@@ -48,7 +48,7 @@ steps:
         ref: "h:tirmidhi-2318"
         teach_heading: The second chain
         teach: |
-          Number 2318 gives the same teaching from Ali ibn al-Husayn, a man of a later generation, who names no Companion. Al-Tirmidhi says others report it this way, that to him this is more correct than the first chain, and that Ali ibn al-Husayn did not meet Ali ibn Abi Talib.
+          Number 2318 gives the same teaching from Ali ibn al-Husayn, a man of a later generation, who names no Companion. Al-Tirmidhi says others report it this way, that to him this is more correct than the first chain.
       - type: gloss
         term: chain
       - type: gloss
@@ -83,7 +83,7 @@ steps:
           - { id: one, text: "Al-Tirmidhi knows 2317 from Abu Salamah only by this route.", category: given, feedback: "This is his own remark." }
           - { id: comp, text: "The chain of 2318 names no Companion.", category: given, feedback: "The report's chain as cited stops with a later man." }
           - { id: why, text: "Zubayr Ali Zai calls 2318 weak because no Companion is named.", category: guess, feedback: "It may sound likely, but the record gives the label and not this reason." }
-          - { id: supp, text: "Ahmad Shakir calls 2318 sound because of other supports.", category: given, feedback: "The dataset records this reason for him." }
+          - { id: supp, text: "Ahmad Shakir calls 2318 sound because of other supports.", category: given, feedback: "His recorded label means sound through other supports; what they are and how he weighed them was not read." }
           - { id: same, text: "Al-Albani had the same reason as Ahmad Shakir.", category: guess, feedback: "The same label does not show the same reason." }
         hint: "Ask: was this written down, or did someone fill a gap?"
 

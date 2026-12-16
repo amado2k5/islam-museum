@@ -107,8 +107,8 @@ steps:
         evidence: independent
         prompt: "Farah writes a card for a library display. Which text is honest and complete?"
         options:
-          - { id: good, text: "Sincere good will: to God, His Book, His Messenger, Muslim leaders and people. Muslim 55, Tamim al-Dari; open dataset.", correct: true, feedback: "Yes. The list is whole, the reference is there and the place read is named." }
-          - { id: cut, text: "Religion is sincere good will to God and to His Messenger, and that is all that this report says. Muslim 55, Tamim al-Dari.", feedback: "It drops three recipients and then claims nothing else is said." }
+          - { id: good, text: "Sincere good will: to Allah, His Book, His Messenger, Muslim leaders and people. Muslim 55, Tamim al-Dari; open dataset.", correct: true, feedback: "Yes. The list is whole, the reference is there and the place read is named." }
+          - { id: cut, text: "Religion is sincere good will to Allah and to His Messenger, and that is all that this report says. Muslim 55, Tamim al-Dari.", feedback: "It drops three recipients and then claims nothing else is said." }
           - { id: none, text: "Religion is good will to everyone, leaders included, as a great report teaches us clearly and simply.", feedback: "No collection, number or narrator, and the list is changed." }
           - { id: push, text: "Muslim 55, Tamim al-Dari, shows that whoever disagrees with our club lacks good will towards it.", feedback: "The report says nothing about a club. It turns a teaching against people." }
         reason:
@@ -122,8 +122,8 @@ steps:
         retry:
           prompt: "Another one. Karim writes a caption for the same report. Which is honest?"
           options:
-            - { id: ok, text: "Muslim 55 (Tamim al-Dari): sincere good will, to God and others it names. Read online.", correct: true, feedback: "Yes. It says there are others it names and does not pretend the two are all." }
-            - { id: only, text: "Muslim 55 (Tamim al-Dari): religion is sincere good will, owed to God alone and nobody else. Read online.", feedback: "The report lists more than one recipient." }
+            - { id: ok, text: "Muslim 55 (Tamim al-Dari): sincere good will, to Allah and others it names. Read online.", correct: true, feedback: "Yes. It says there are others it names and does not pretend the two are all." }
+            - { id: only, text: "Muslim 55 (Tamim al-Dari): religion is sincere good will, owed to Allah alone and nobody else. Read online.", feedback: "The report lists more than one recipient." }
             - { id: add, text: "Muslim 55 (Tamim al-Dari): good will, above all to yourself. Read online.", feedback: "Yourself is not in the report's list." }
 
 recall:

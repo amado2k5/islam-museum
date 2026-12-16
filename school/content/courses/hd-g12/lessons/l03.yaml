@@ -45,7 +45,7 @@ steps:
         ref: "h:bukhari-13"
         teach_heading: The report being cited
         teach: |
-          Sahih al-Bukhari 13, narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves. The school read it in Arabic and English in an open dataset on 16 December 2026.
+          Sahih al-Bukhari 13, narrated by Anas ibn Malik, says that true belief is tied to wanting for one's brother the good one wants for oneself. The school read it in Arabic and English in an open dataset on 16 December 2026.
         applies: |
           The school's record also says that a scholar's check against a printed edition is still pending. So the school claims the dataset reading and no more.
       - type: gloss
@@ -64,7 +64,7 @@ steps:
         setup: "A learner read the report in the open dataset only."
         moves:
           - { label: Reference, text: "Sahih al-Bukhari 13, narrated by Anas ibn Malik." }
-          - { label: Read-on line, text: "Read in an open hadith dataset, 16 December 2026." }
+          - { label: Read-on line, text: "Read in the fawazahmed0 hadith-api dataset (commit df57907), 16 December 2026." }
           - { label: Limit, text: "Not checked in a printed edition." }
       - type: safety
         title: While you search
